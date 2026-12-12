@@ -1,0 +1,157 @@
+KÖR DENETİM RAPORU - SB.7.2.1 OYSS 1-2-3
+Kazanım: Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme (a inceler, b dönüştürür, c yeniden ifade eder)
+Kaynaklar: /tmp/kor721_O1-3.md, betikler s7_2_1_O1-3.py, /tmp/onizle/7_SB.7.2.1_O1-3/*.png (tümü açılıp incelendi)
+
+GENEL
+- Puan toplamları: O1 = 14+10+12+14+10+12+12+16 = 100; O2 = 14+10+12+12+12+12+12+16 = 100; O3 = 14+14+14+12+14+12+20 = 100. Hepsi TAMAM.
+- Görsel-cevap uyumu: harita renkleri (O1-S1), grafik değerleri (O1-S6, O2-S3, O3-S2, O3-S5), kargo tarihleri (O2-S7), duman yönü (O2-S1) beklenen cevaplarla tutarlı. KRİTİK düzeyde bir çelişki bulunamadı.
+- TÜİK verisi kontrolü (O3-S2): 2010 %41,6 / 2015 %69,5 / 2020 %90,7 / 2024 %95,5. Yuvarlanmış 42/70/91/96 değerleri doğru.
+- UNESCO bilgisi (O3-S6): Türk kahvesi kültürü ve geleneği 2013'te listeye alındı. Bilgi doğru.
+- Bileşen dağılımı (KÜÇÜK, meta veri): O3'te "c" etiketli puan yalnızca 6 (S2c). O3-S7 yeniden ifade/dönüştürme maddesi "b" etiketli; "c" olarak etiketlenirse denge düzelir (c = 26). O2'de "b" toplamı yalnızca 16.
+
+======================================================================
+OYSS 1
+======================================================================
+
+S1 (harita, 4+6+4) - KÜÇÜK
+Görsel kontrolü: Kırmızı (hava) çizgiler 1, 2, 3 ve 7'ye, mavi (deniz) çizgiler 4, 5 ve 6'ya gidiyor. "1, 2, 3, 7" cevabı doğru.
+SORUN 1: 1c'nin rubriği yalnızca 4 ya da 0 puan veriyor ve sadece ulaşıma dayalı açıklamayı tanıyor. "Dünya küçüldü" mecazı iletişimle de açıklanabilir.
+ÖNERİ: Rubriğe şunu ekleyin: "İletişimin hızlanmasıyla uzaktaki insanların birbirine yakınlaştığını anlatan ifade de kabul edilir. Anlamı doğru ama eksik ifade (ör. yalnızca 'Ulaşım hızlandı.') 2 puan alır."
+SORUN 2 (sızıntı): 1b'nin ilk beklenen etkisi "uzak yerlere kısa sürede ulaşılması", S4 modelinde aynen veriliyor ("İnsanlar uzak yerlere kısa sürede ulaşabilir."). Çözüm S4 bölümünde.
+
+S2 (üretim zinciri, 4+6) - KÜÇÜK
+SORUN: Görselde Çin'deki sarı noktanın üstünde açıklanmayan bir "1" işareti var (betikte v02 isaret={0:"1"}). Kökte bu numaraya hiç atıf yok; öğrenci "1 numaralı ülke" sorulacak mı diye kafası karışabilir.
+ÖNERİ: İşareti kaldırın: v02() içinde isaret=None yapın. İçerik ve rubrik TAMAM.
+
+S3 (konteyner gemisi, 9+3) - KÜÇÜK
+SORUN 1: 3b "yazdığınız etkileri" özetletiyor, ama rubrik sabit bir model cümle veriyor. 3a'da hata yapmış öğrencinin 3b'si nasıl puanlanacak belli değil. Kısmi puan da yalnızca 3 ya da 1.
+ÖNERİ: Rubriğe şunu ekleyin: "3b, öğrencinin 3a'da yazdığı etkilerle tutarlılığına göre puanlanır. Olumlu ve olumsuz yönü birlikte, abartısız veren özet 3 puan. Yalnızca bir yönü veren özet 2 puan. Abartılı genelleme içeren özet 1 puan."
+SORUN 2 (sızıntı): S4 modelindeki olumsuz etki ("Uçakların kullandığı yakıt hava kirliliğini artırır"), 3a'nın olumsuz cevabını ("yakıt kullanımıyla hava kirliliği") hazır veriyor.
+
+S4 (kartlar, 8+6) - ORTA
+SORUN 1 (sızıntı): Model cümleler S1b ve S3a'nın cevaplarını veriyor (yukarıya bakın).
+ÖNERİ: Modeli 1 numaralı karttan 6 numaralı karta (gemi) taşımak da S3 ile çakışıyor. Bunun yerine modeli 5 numaralı karta (e-kitap) verin ve 4a'yı 2 ve 4 numaralı kartlarla koruyun. Model metni: "5 (e-kitap) · Olumlu etki: Farklı ülkelerde yazılmış kitaplara kolayca ulaşılabilir. · Olumsuz etki: Uzun süre ekrandan okumak göz sağlığını olumsuz etkileyebilir."
+SORUN 2: Kökte görseldeki yeşil (✓) ve kırmızı (✗) kutulardan söz edilmiyor; öğrenci cevabını nereye yazacağını bilmeyebilir.
+ÖNERİ: 4a'nın sonuna şunu ekleyin: "Olumlu etkileri yeşil kutuya, olumsuz etkileri kırmızı kutuya kart numarasıyla birlikte yazınız."
+SORUN 3: 4 numaralı kart (cips + gazlı içecek) için olumlu etki bulmak zor; rubrikteki "zaman kazandırma" zayıf.
+ÖNERİ: Rubriğe şu kabulü ekleyin: "Farklı ülkelerin ürünlerini tanıma/tatma, ürün çeşitliliğinin artması, ürünlere her yerde ulaşılabilmesi kabul edilir."
+
+S5 (Ali'nin genellemesi, 4+6) - TAMAM
+Kök açık, rubrik ve kabul edilen örnekler yeterli.
+
+S6 (sütun grafik 5-9-14-20) - TAMAM
+Artışlar sırasıyla 4, 5, 6. Doğru cevaplar: 2022-2024 dönemi ve 6 ülke; en az 10 ülkeye satış yapılan yıllar 2022 ve 2024. Grafikle uyumlu. (KÜÇÜK not: 6a rubriğine "'2022'den 2024'e' biçimindeki yazım da kabul edilir" eklenebilir.)
+
+S7 (metinden tabloya, 12) - ORTA
+SORUN 1: Kökte "alan" için bir liste verilmiyor, ama rubrik tek bir alan adı bekliyor (İletişim/Ekonomi/Kültür). "Teknoloji", "aile/sosyal hayat", "ticaret", "medya" gibi makul alternatifler belirsiz kalıyor.
+SORUN 2: İkinci cümle iki yönlü: büyük mağazaların açılması tüketici için olumlu, yerel dükkânlar için olumsuz. "Büyük şirket mağazalarının açılması · olumlu" yazan öğrencinin durumu belirsiz.
+ÖNERİ: Köke şunu ekleyin: "Alan sütununa ekonomi, iletişim, kültür, çevre alanlarından birini yazınız." Rubriğe şunu ekleyin: "İletişim yerine 'teknoloji', ekonomi yerine 'ticaret' kabul edilir. 2. satırda değişim 'büyük mağazaların açılması' olarak yazılır ve olumlu yön gerekçelendirilirse (ürün çeşidi artar vb.) tam puan; 'hem olumlu hem olumsuz' cevabı da kabul edilir."
+SORUN 3 (sızıntı, küçük): S8'deki kod tablosu (Ekonomi/İletişim/Kültür/Çevre), S7'nin alan sütununun cevaplarını veriyor. Yukarıdaki köke eklenecek listeyle bu sızıntı zaten etkisiz kalır.
+
+S8 (kodlama, 16) - KÜÇÜK
+Cevap anahtarı doğru, maddeler tek anlamlı.
+SORUN: 8 ezber düzeyindeki kodlamaya 16 puan veriliyor; bu, setin en ağır maddesi. Bu bir ağırlık meselesi.
+ÖNERİ (isteğe bağlı): Her koda 1,5 puan verin (12 puan) ve artan 4 puanı S5b'ye ya da S4b'ye aktarın. Ya da madde olduğu gibi bırakılabilir.
+
+======================================================================
+OYSS 2
+======================================================================
+
+S1 (duman haritası, 4+4+6) - ORTA
+Görsel kontrolü: Ok doğuya (hafif kuzeydoğuya) uzanıyor. Duman Avusturya, Macaristan, Slovakya ve Ukrayna yönünde birkaç ülkenin üzerinden geçiyor. "Doğuya" cevabı doğru.
+SORUN 1: 1a'nın "nedenini yazınız" kısmının cevabı ("rüzgâr") hem kökte hem görselin altındaki bantta yazıyor ("rüzgârla taşınması"). Bu 2 puan bedava.
+ÖNERİ: Kökü şöyle değiştirin: "Haritada bir fabrikadan çıkan dumanın taşınması gösterilmiştir." Görsel bandını da kaldırın ya da "Fabrika dumanının yayılışı" yapın. Alternatif olarak 1a'yı yalnızca yön sorusuna çevirip (2 puan) kalan 2 puanı 1b'ye ekleyin.
+SORUN 2: Haritada yön oku (K) yok. Rubrik ayrıca "kuzeydoğu" cevabını kabul etmiyor.
+ÖNERİ: Görsele bir kuzey oku ekleyin. Rubriği şöyle yazın: "Doğuya / kuzeydoğuya (2)."
+SORUN 3 (sızıntı): S8'deki Cümle 2 ("Çevre sorunları ülke sınırlarını aştığı için ülkelerin iş birliği yapması gerekmektedir.") 1b ve 1c'nin özünü veriyor. S5'teki tablo da bu durumu adıyla anıyor ("Fabrika dumanının komşu ülkelere taşınması"). Çözüm S5 ve S8 bölümlerinde.
+
+S2 (geçmiş/günümüz panelleri, 4+6) - TAMAM
+(KÜÇÜK not: 2. panelde ekranda görünen kız Elif. Bu, sahnenin büyükanne tarafından görüldüğü izlenimini verebilir; anlamı bozmuyor.)
+
+S3 (restoran grafiği 60/15/10/25) - KÜÇÜK
+Değerler doğru: 15+10+25 = 50, fark 10.
+SORUN 1: "Hazır yiyecek" bir ülke mutfağı değil. Türk hazır yiyeceği (döner vb.) de bu kategoriye girebilir. "Türk mutfağı dışındaki" toplam ve 3c yorumu bu yüzden tartışmalı.
+ÖNERİ: Sütun etiketini "Hamburger/Fast food" ya da "Amerikan" yapın.
+SORUN 2: Grafik tek bir yılı gösteriyor; değişim gösterilmediği için "yer edinmiş" yorumu doğrudan çıkarılamıyor.
+ÖNERİ: Rubriğe şunu ekleyin: "Farklı ülke mutfaklarının ilçede bulunduğunu, ama Türk mutfağının en yaygın olduğunu belirten yorum tam puan alır." Değişim ifadesi şart koşulmamalı.
+
+S4 (yiyecek kartları, 6+6) - ORTA
+SORUN 1 (olgu/sınıflama): Dondurma Türkiye'de geleneksel olarak (ör. Maraş dondurması) yaygın; küreselleşmeyle yaygınlaşmış bir "hazır yiyecek" örneği değil. Sandviç de zayıf bir örnek. 4-6 grubunda ekmek evrensel bir yiyecek, "sebze tabağı" da geleneksel bir Türk yemeği değil. 4a'yı dondurmayla yanıtlayan öğrenci küreselleşmenin rolünü açıklamakta zorlanır.
+ÖNERİ: Kartları şöyle değiştirin (v07 adlar): ("Pizza", "Hamburger", "Patates kızartması", "Simit", "Mercimek çorbası", "Çay"). Görseller buna göre yenilenmeli. Kök değişmeden kalabilir.
+SORUN 2: Yalnızca kart seçmek 2 puan getiriyor.
+ÖNERİ: Rubriği şöyle yazın: "Seçim (1) ve açıklama (5). Açıklama yoksa seçime puan verilmez." Aynısı 4b için de geçerli.
+
+S5 (Emre'nin tablosu, 12) - ORTA
+Cevap anahtarı doğru (internet alışverişi → Ekonomi, duman → Çevre).
+SORUN 1 (set içi sızıntı): Tablo satırları S1'in (duman → Çevre), S2'nin (görüntülü konuşma) ve S7'nin (yurt dışından internet alışverişi → Ekonomi) konularını aynen veriyor. S7b'nin "küreselleşmeyle ilişkisi" cevabının ekonomi boyutu da hazır veriliyor.
+ÖNERİ: Tabloyu şöyle değiştirin.
+  "Bir şirketin farklı ülkelerde fabrika açması · Kültür" (hata → Ekonomi)
+  "Farklı ülkelerin dizilerinin izlenmesi · Kültür" (doğru)
+  "Okyanuslarda plastik atıkların birikmesi · Ekonomi" (hata → Çevre)
+  "Haberlerin sosyal medyada hızla yayılması · İletişim" (doğru)
+SORUN 2: Kökte alan listesi verilmiyor. Rubrik yalnızca "Ticaret" alternatifini tanıyor.
+ÖNERİ: Rubriğe şunu ekleyin: "Çevre yerine 'doğa', 'çevre kirliliği' de kabul edilir." Ayrıca "hatayı bulma 2 + düzeltme 4" ağırlığını "bulma 3 + düzeltme 3" yapın; asıl zihinsel iş hatayı fark etmek.
+
+S6 (çevrim içi ders, 12) - TAMAM
+(KÜÇÜK: "yüz yüze etkileşimin azalması" S2b ile örtüşüyor, ama kabul edilebilir.)
+
+S7 (kargo belgesi, 6+6) - KÜÇÜK
+Görsel kontrolü: Sipariş 3 Mart, teslim 9 Mart, taşıma uçakla. Cevap doğru.
+SORUN: "…günü arasında kaç gün vardır?" ifadesi iki biçimde anlaşılabilir: arada kalan günler (4-8 Mart = 5 gün) ya da fark (6 gün).
+ÖNERİ: Soruyu şöyle yazın: "Ürünün, sipariş tarihinden kaç gün sonra teslim edilmesi beklenmektedir?" Rubrik 6 gün olarak kalır.
+
+S8 (yeniden ifade, 16) - ORTA (yalnızca sızıntı nedeniyle; rubrik iyi)
+SORUN: Cümle 2, S1b ve S1c'nin cevabını veriyor. Cümle 1 ("yerel üreticilerin zorlanması") da S7b için ipucu.
+ÖNERİ: Cümle 2'yi şöyle değiştirin: "Ulaşımın hızlanması turizmi artırmış, ancak bazı tarihî yerlerde aşırı kalabalığa yol açmıştır." Rubrik örneğini de şöyle yazın: "Ulaşım hızlandıkça daha çok insan gezmeye başladı ama bazı tarihî yerler çok kalabalıklaştı." Cümle 1 olduğu gibi kalabilir; S5 değişirse ve S7b ile arasındaki örtüşme düşükse sorun değil.
+
+======================================================================
+OYSS 3
+======================================================================
+
+S1 (market, 8+6) - TAMAM
+(KÜÇÜK: 1b rubriğine "meyvelerin taze olmaması / besin değerinin azalabilmesi" kabulü eklenebilir.)
+
+S2 (internet erişimi çizgi grafiği) - KÜÇÜK
+Görsel kontrolü: K ≈ 42, L ≈ 70, M ≈ 91, N ≈ 96. Artışlar 28 / 21 / 5. 2010-2015 cevabı doğru.
+SORUN 1: Grafiğin başlığı ve y ekseni etiketi yok; "%" birimi yalnızca kökte geçiyor.
+ÖNERİ: Grafiğe "Türkiye'de internet erişimi olan hanelerin oranı" başlığını ve "Hane oranı (%)" eksen etiketini ekleyin.
+SORUN 2: 2b rubriği "yaklaşık 28 puan" diyor. 7. sınıf öğrencisi büyük olasılıkla "%28" yazacak. 2a'da ±2 tolerans verildiği için 2b'de 26-30 arası değerler de çıkabilir.
+ÖNERİ: Rubriği şöyle yazın: "Yaklaşık 28 (yüzde 28 / %28 / 28 puan yazımları kabul edilir; öğrencinin 2a'daki okumalarıyla tutarlı 26-30 arası değerler kabul edilir)."
+
+S3 (uydu, kodlama 12+2) - ORTA
+Cevap anahtarı doğru (1 E, 2 G, 3 E, 4 G, 5 G, 6 E).
+SORUN 1: Görseldeki dünya üzerinde "1" (ABD) ve "2" (Türkiye) işaretleri var. 3b ise "1 numaralı örneğin" diye soruyor. Öğrenci 3b'deki "1"i görseldeki 1 numaralı nokta sanabilir.
+ÖNERİ: Görseldeki işaretleri kaldırın ya da harfe çevirin (A, B). 3b'yi de şöyle yazın: "Görselden yararlanarak canlı maç yayınının (1. örnek) uzak ülkelerde aynı anda izlenebilmesinin nasıl mümkün olduğunu bir cümleyle açıklayınız."
+SORUN 2: Kuralın cümle yapısı bozuk ("…bağlantıdaysa (E: eş zamanlı), değilse (G: gecikmeli) ile kodlanır").
+ÖNERİ: Şöyle yazın: "Kural: İletişimde iki taraf aynı anda bağlantıdaysa (karşılıklı konuşma ya da canlı yayın) E (eş zamanlı), değilse G (gecikmeli) yazılır."
+(KÜÇÜK: 6 ikili kodlamaya 12 puan veriliyor ve şansla doğru cevaplama olasılığı yüksek. Bu bir ağırlık konusu.)
+
+S4 (kavram haritası, 12) - KÜÇÜK
+Kök ve rubrik açık.
+SORUN (sızıntı): Diğer maddeler bu maddenin cevaplarını veriyor. S6 metni kültür alanını (yabancı müzik, kahve türleri), S5 ekonomi alanını (e-ticaret), S3 iletişim alanını (görüntülü konuşma, canlı yayın) karşılıyor. S4 "kolay" bir madde olduğu için etki sınırlı.
+ÖNERİ: Rubriğe şunu ekleyin: "Diğer maddelerde geçen örnekler de kabul edilir." Ya da maddeyi setin başına taşıyın; kâğıt üzerinde etkisi az olur. Değişiklik zorunlu değil.
+
+S5 (çarşı grafiği 4-12-18-21, toplam 30) - TAMAM
+30 - 21 = 9. Yarısı 15 olduğundan cevap 2023 ve 2025. Grafik başlığı kökle uyumlu.
+
+S6 (kültürel etkileşim metni, 12) - ORTA
+Olgu doğru (UNESCO, 2013).
+SORUN: Metinde "yerelden dünyaya" sütununa uyan üç aday var: UNESCO listesine alınma, yurt dışındaki Türk kahvesi kafeleri ve Türk dizileri. "UNESCO listesine alınmasını" yazan öğrencinin puanı belirsiz.
+ÖNERİ: Rubriğe şunu ekleyin: "Türk kahvesi kültürünün UNESCO listesine alınarak dünyada tanınması da 'Yerel kültürden dünyaya' sütununda kabul edilir. Bu sütuna yazılan herhangi iki doğru örnek tam puan alır."
+
+S7 (haber başlığı/açıklama, 20) - KÜÇÜK
+Oranlar doğru: 90/40 = 2,25 ("iki katından fazla"), 90/30 = 3.
+SORUN 1: "'Uçuşlar üç katına çıktı' gibi başlık 0 puan alır" ifadesi, 0 puanın başlığa mı (4) yoksa dönüşümün tamamına mı (10) ait olduğunu belirtmiyor.
+SORUN 2: Sayı ya da oran içermeyen ama doğru bir başlığın ("Uluslararası uçuş sayısı arttı") ve "50 bin arttı" gibi fark ifadelerinin puanı tanımlı değil.
+ÖNERİ: Rubriği şöyle yazın: "Sayıya uymayan başlık, başlık puanından (4) 0 alır; açıklama ayrıca puanlanır. Fark kullanan doğru başlıklar ('Uçuşlar üç yılda 50 bin arttı', 'Kursa katılan öğrenci 60 kişi arttı') tam puan alır. Doğru ama sayı/oran içermeyen başlık 2 puan alır." Ayrıca bileşen etiketini "b"den "c"ye çevirin (genel bölüme bakın).
+
+======================================================================
+ÖZET TABLO
+======================================================================
+KRİTİK: yok
+ORTA  : O1-S4 (sızıntı + kutu yönergesi), O1-S7 (alan belirsizliği / iki yönlü cümle),
+        O2-S1 (neden kökte veriliyor, yön oku yok), O2-S4 (dondurma/ekmek/sebze tabağı sınıflaması),
+        O2-S5 (S1/S2/S7'ye sızıntı), O2-S8 (Cümle 2, S1'e sızıntı),
+        O3-S3 (görseldeki 1/2 numaraları örnek numaralarıyla karışıyor), O3-S6 (UNESCO örneğinin kabulü)
+KÜÇÜK : O1-S1, O1-S2, O1-S3, O1-S8, O2-S3, O2-S7, O3-S2, O3-S4, O3-S7, bileşen etiket dağılımı
+TAMAM : O1-S5, O1-S6, O2-S2, O2-S6, O3-S1, O3-S5

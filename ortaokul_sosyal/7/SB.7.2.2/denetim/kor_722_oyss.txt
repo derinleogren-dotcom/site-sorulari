@@ -1,0 +1,182 @@
+SB.7.2.2 OYSS KÖR ÇÖZÜM DENETİMİ (O1, O2, O3)
+Kazanım: Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme (a çözümleme, b sınıflandırma, c yorum)
+İncelenen: /tmp/kor722_O1.md, _O2.md, _O3.md; betikler s7_2_2_O1/O2/O3.py (yalnızca okundu); tüm önizleme görselleri açıldı.
+
+GENEL KONTROLLER
+- Puan toplamları: O1 = 14+12+12+12+13+10+12+15 = 100. O2 = 14+10+12+12+12+12+12+16 = 100. O3 = 14+14+14+14+14+16+14 = 100. Üç set de 100 puan.
+- Hesaplar: O1 S3 (300 kg; 80 kg), O2 S6 (30; 7-B ve 7-D; 150, eksik 50), O2 S7 (3-14 Şubat = 12 gün), O3 S5 (en çok 2. hafta, en az 4. hafta, fark 90; 150'den fazla yalnızca 2. hafta) doğru. Grafiklerdeki değerler cevap anahtarıyla aynı.
+- Bilgiler: Karadeniz tahıl koridoru (Temmuz 2022, Türkiye ve BM arabuluculuğu, İstanbul'da Ortak Koordinasyon Merkezi), Arabuluculuk Dostları Grubu (2010, Türkiye ve Finlandiya, BM), 30 Mart Uluslararası Sıfır Atık Günü (BM Genel Kurulu kararı, Aralık 2022, Türkiye öncülüğünde), Libya'ya sahra hastanesi taşıyan gemiler (Eylül 2023), Paris Anlaşması'nın onaylanması (Ekim 2021), Türkiye'nin BM, NATO ve Avrupa Konseyi üyeliği doğru. "En çok sığınmacıya ev sahipliği yapan ülkelerden biri" ifadesi doğru ve dikkatli.
+- Ortak eksik: Birçok yorum maddesi tek puanlı, "ya hep ya hiç" yazılmış ("Uygun yorum (4)" gibi). Bunlar aşağıda KÜÇÜK olarak tek tek gösterildi. Önerilen genel kural: "Doğru ama gerekçesiz ya da yüzeysel cevap puanın yarısını alır."
+
+======================================================================
+OYSS 1
+======================================================================
+
+S1 (Yardım haritası, a/b/c) - ORTA
+Sorun 1 (görsel): 1 numaralı ok Etiyopya'nın Ogaden bölgesinde bitiyor. 1 numaralı işaret de Somali-Etiyopya sınırının üzerinde duruyor. Lejantta "1 Somali" yazdığı için cevap değişmiyor. Yine de harita, öğrencide yardımın Etiyopya'ya gittiği izlenimini bırakıyor. 2 numaralı okun ucu da Afganistan-Pakistan sınırında kalıyor (işaret Pakistan'ın içinde).
+Düzeltme: v01() içinde 1 numaralı ok ucunu ve işareti Mogadişu çevresine (yaklaşık 45,3 D; 2 K), yani Somali kıyısının güneyine taşıyın. 2 numaralı ok ucunu Pakistan'ın içine (yaklaşık 70 D; 30 K) uzatın.
+Sorun 2 (a puanlaması, KÜÇÜK): "Her doğru yerleştirme 1 puan, en çok 4 (5'ten 4'ü doğruysa tam puan)" kuralı, bir hatayı cezasız bırakıyor.
+Düzeltme: "5 ülke doğru: 4 puan; 4 doğru: 3; 3 doğru: 2; 1-2 doğru: 1 puan."
+Sorun 3 (b, KÜÇÜK): Anahtar iyi. Ek olarak kabul edilmeli: "Türkiye'nin yardım ulaştırabilecek kurumlara ve imkânlara (AFAD, Kızılay, TİKA) sahip olması" ve "zor günde yardım edilenlerin ileride de dost kalması".
+
+S2 (Tahıl koridoru, Selin) - ORTA
+Sorun: Kökte savaş ve Ukrayna hiç geçmiyor. 1 numaralı liman da adlandırılmamış. Buna karşın Selin "yalnızca Ukrayna'yı ilgilendiren" diyor. b anahtarı da "savaş hâlindeki tarafların uzlaşmasına yardım" bekliyor. 12 yaşındaki bir öğrenci bu bağlamı kökten çıkaramaz.
+Düzeltme (kök): "2022 yılında Rusya ile Ukrayna arasındaki savaş nedeniyle Ukrayna limanlarından tahıl taşınamaz hâle gelmişti. Türkiye ve Birleşmiş Milletlerin arabuluculuğuyla İstanbul'da imzalanan anlaşmalarla Karadeniz tahıl koridoru açıldı. Haritada 1 numaralı nokta Ukrayna'daki Odesa Limanı'nı, 2 numaralı nokta İstanbul Boğazı'nı göstermektedir. Tahıl gemileri bu yoldan geçerek dünyanın farklı ülkelerine ulaşmıştır."
+b için ek kabul (KÜÇÜK): "Türkiye'nin iki tarafla da konuşabilen, güvenilen bir ülke olması" ve "Karadeniz'e kıyısı olması". Bu ikincisi "coğrafi konum" ile aynı yön sayılır.
+
+S3 (Sıfır atık grafiği) - KÜÇÜK
+Sorun 1: Grafikte başlık, birim ve kategori adı yok. Türler yalnızca kök metindeki renk kodundan çıkarılıyor; renk ayırt etme güçlüğü olan öğrenci için risk taşıyor. Değerler (120, 80, 60, 40) ızgara çizgilerine tam oturuyor ve okunabiliyor.
+Düzeltme: Grafiğe "Bir ayda toplanan atık miktarı" başlığı ve "Miktar (kg)" eksen etiketi ekleyin. Kutuların altına "Kâğıt / Plastik / Cam / Metal" yazın ya da sütunlara değerleri yazdırın (deger_yaz=True).
+Sorun 2 (b): Puanlamada "1 tür doğru" durumu tanımsız.
+Düzeltme: "3 tür: 4 puan; 2 tür: 2 puan; 1 tür: 1 puan; metal eklenirse 1 puan düşülür (puan 0'ın altına inmez)."
+Sorun 3 (c): Ya hep ya hiç puanlanıyor.
+Düzeltme: "Yalnızca 'çevre temiz kalır' gibi küresel bağlantısı kurulmamış yorum: 2 puan."
+
+S4 (Kodlama İ/A/K/Ç) - ORTA
+Sorun: "3) Yoksul bir bölgede okul ve hastane yapılması" örneği, hastane kelimesi yüzünden "İ" (insani yardım) olarak da savunulabilir. Anahtar yalnızca K kabul ediyor.
+Düzeltme (tercih edilen): Örneği şöyle değiştirin: "3) Yoksul bir bölgede gençlere meslek öğretecek bir okul yapılması". Bu durumda yalnızca K doğru olur. Alternatif: Örneği aynen bırakıp anahtara "3 için İ yazılırsa 1 puan" ekleyin.
+Not: 4. örnek (Paris) S7'deki metinde de geçiyor. Bu bir sızıntı değil, ama aynı bilgi tekrar ediyor.
+
+S5 (Kuraklıkta yardım akışı) - KÜÇÜK
+Sorun 1 (sızıntı): S7'deki metinde "Bir Afrika ülkesindeki uzun süreli kuraklıkta Türkiye su kuyuları açmıştır" cümlesi geçiyor. Bu, S5a'nın 4. adım anahtar cevabını (su kuyusu açılması) hazır veriyor.
+Düzeltme: S7'nin üçüncü cümlesini değiştirin (aşağıda S7'ye bakın).
+Sorun 2: Akışın 4. kutusundaki görsel okul binası. Kuraklık bağlamında kalıcı çözüm için su kuyusu ya da su deposu görseli daha uygun olur. Bu, isteğe bağlı bir değişiklik.
+Sorun 3: a'daki "Adımla uyumsuz örnek puan almaz" kuralı, adıma uygun ama kuraklıkla ilgisiz örneği tanımlamıyor. b de ya hep ya hiç puanlanıyor.
+Düzeltme: a için "Adıma uygun ama kuraklık bağlamına uymayan örnek 1 puan". b için "Yalnızca 'kalıcı olduğu için' diyen, gerekçesiz cevap 2 puan".
+
+S6 (Zeynep'in düşüncesi) - KÜÇÜK
+Sorun 1: Balondaki "Küresel sorunlar yalnızca o sorunu yaşayan ülkenin çabasıyla çözülür" ifadesi kendiyle çelişiyor; küresel sorunu tek bir ülke yaşamaz. Bu, öğrencinin kafasını karıştırabilir.
+Düzeltme (balon metni): "İklim değişikliği gibi küresel sorunları her ülke kendi başına çözebilir; ülkelerin birlikte çalışmasına gerek yoktur."
+Sorun 2: b anahtarında başka ülkelere yapılan insani yardım örnekleri (Somali'ye gıda, Libya'ya sahra hastanesi) yok. Oysa bunlar da "diğer ülkeler katkı sağlar" iddiasını destekler.
+Düzeltme: Anahtara ekleyin: "Afet ya da kıtlık yaşayan ülkelere insani yardım ulaştırması (ülkelerin birbirine destek olduğunu gösterdiği için kabul)."
+Sorun 3: a ya hep ya hiç puanlanıyor.
+Düzeltme: "Yalnızca 'yanlış' deyip gerekçe yazmayan cevap 0; iş birliği gerektiğini söyleyip nedenini yazmayan cevap 2 puan."
+Not: Setin S2, S4 ve S7 maddeleri b için örnek sağlıyor. b örnek seçmeyi ve bağlantı kurmayı ölçtüğü için bu kabul edilebilir.
+
+S7 (Sorunlar tablosu) - KÜÇÜK
+Sorun 1: Anahtardaki "Göç için 'küresel' yazılır ve gerekçelendirilirse kabul edilir" kuralı uygulanamaz, çünkü tabloda gerekçe yazılacak yer yok. Ayrıca metnin ilk cümlesi "kuraklık ve sellerin artması"nı küresel bir soruna bağlıyor. Bu yüzden "Afrika'daki kuraklık" için "küresel" yazan öğrencinin durumu belirsiz kalıyor.
+Düzeltme: "Göç (iç savaş) için 'bölgesel' ya da 'küresel' yazılması kabul edilir. Afrika ülkesindeki kuraklık için 'bölgesel' beklenir; 'küresel' yazılırsa o hücre 0 puan alır." Anahtara şu satırı da ekleyin: "Sorun sütununda 'iç savaş' ya da 'göç' yazılması kabul edilir."
+Sorun 2 (S5 sızıntısı): Üçüncü cümleyi şöyle değiştirin: "Bir Asya ülkesinde yaşanan büyük selde Türkiye çadır, gıda ve ilaç göndermiştir." Anahtar satırı: "Sel · bölgesel · çadır, gıda ve ilaç gönderilmesi."
+
+S8 (Okulda yapılabilecek üç çalışma) - TAMAM
+Puanlama (3+2 ×3) açık, örnekler yeterli ve tekrar kuralı var.
+
+======================================================================
+OYSS 2
+======================================================================
+
+S1 (Bölgesel/küresel sorun kartları) - ORTA
+Sorun: S4'teki şema, selin küresel ısınmanın bir sonucu olduğunu öğretiyor. Bu yüzden S1a'da 1 numaralı kartı (sel) "küresel" kutusuna koyan öğrencinin yanlışı tartışmaya açık hâle geliyor; anahtar ise yalnızca "bölgesel" kabul ediyor. Kart metni "bir şehirdeki sel" olsa da görselde yalnızca sel resmi var.
+Düzeltme: Kök metindeki kart 1'i "1 yalnızca bir şehri etkileyen sel" olarak değiştirin. Görsel kartın altına da kısa etiketler ekleyin (1 Şehirdeki sel, 4 Köydeki heyelan, 5 Dünyanın ısınması, 6 Bölgedeki deprem). Anahtara şu notu ekleyin: "Bir sorunun bölgesel ya da küresel olması, nedenine göre değil, etkilediği alana göre belirlenir; 1 bölgeseldir."
+b: Anahtar iyi; iki durumu ayrı ayrı 3'er puanla değerlendirmesi adil.
+
+S2 (Çadır kent, Kerem) - KÜÇÜK
+Görsel kökle uyumlu (çadırlar ve yardım kolileri). b'nin cevapları görselden kısmen okunuyor (barınma, gıda); bu kabul edilebilir.
+Sorun: a ya hep ya hiç puanlanıyor (6 puan).
+Düzeltme: "Barışa katkıyı gerekçesiyle açıklayan cevap 6; yalnızca 'insanlar mutlu olur, yardım iyidir' gibi barışla bağı kurulmamış cevap 2-3 puan."
+
+S3 (Su kuyusu) - KÜÇÜK
+Görsel uygun: kurak arazi, el pompalı kuyu ve Türk bayrağı.
+Sorun: "Acil yardım" seçen ama gerekçesini doğru kuran öğrencinin (ör. "insanlar susuz kalmıştı, hemen su sağlandı") durumu tanımsız.
+Düzeltme: "'Acil yardım' seçilip yalnızca suyun hemen sağlandığı gerekçe gösterilirse 2 puan."
+
+S4 (Küresel ısınma şeması) - KÜÇÜK
+Görsel kökle uyumlu (sel, kuraklık, çadır/göç ve "?" kutusu).
+Sorun: a'da görseldeki üç sonuçtan birini (sel, kuraklık, göç) tekrar yazan öğrencinin durumu tanımsız.
+Düzeltme: "Görselde zaten verilmiş sonuçlar (sel, kuraklık, göç) puan almaz." Ayrıca S1 ile oluşan sel çelişkisine yukarıdaki S1 maddesine bakın.
+
+S5 (Ozan'ın tablosu) - TAMAM
+Görselde 2. ve 3. satırların katkıları gerçekten yer değiştirmiş. Anahtar doğru, puanlama (bulma 3 + düzeltme 3, ×2) açık.
+
+S6 (Battaniye grafiği) - TAMAM
+Değerler 35, 50, 20 ve 45. Cevaplar 30; 7-B ve 7-D; 150 ve 50. Kısmi puanlar tanımlı.
+
+S7 (Kampanya duyurusu) - KÜÇÜK
+a ve b doğru ve görselle uyumlu.
+Sorun: c (3-14 Şubat = 12 gün) yalnızca gün sayma işlemi; kazanımla bağı yok. O2'deki S6a, S6c ve S7c ile birlikte toplam 12 puan saf aritmetiğe gidiyor. Ayrıca yazım "dahil" değil, "dâhil" olmalı.
+Düzeltme: c'yi şöyle değiştirin: "Bu kampanyada neden battaniye ve kışlık mont istendiğini kampanya tarihini dikkate alarak açıklayınız. (4 puan)". Anahtar: "Kampanya şubat ayında, yani kış mevsiminde yapılmaktadır; afet bölgesindeki insanların soğuktan korunması gerekir (4). Yalnızca 'soğuk olduğu için' 2 puan." Mevcut c korunacaksa yazımı "ilk ve son gün dâhil" olarak düzeltin.
+
+S8 (Model yorum: Arabuluculuk Dostları ve Sıfır Atık Günü) - KÜÇÜK
+Bilgiler doğru.
+Sorun 1: Olay 2 için verilen örnek yorum ("ülke içinde başlattığı çevre çalışmalarını dünyaya örnek göstererek") olayda geçmeyen bir bilgiye dayanıyor. Bu, anahtardaki "olaydaki bilgiyle uyum" ölçütüyle çelişiyor.
+Düzeltme (örnek yorum 2): "Türkiye, atıkların azaltılması konusunda dünyada farkındalık oluşturulmasına öncülük ederek küresel çevre sorunlarının çözümüne katkı sağlamaktadır."
+Sorun 2: 12 yaşındaki öğrenci için "Arabuluculuk Dostları Grubu" kavramı açıklamasız kalıyor.
+Düzeltme (Olay 1): "Türkiye ve Finlandiya'nın öncülüğünde 2010'da Birleşmiş Milletlerde, anlaşmazlıkların konuşarak çözülmesini destekleyen ülkelerden oluşan Arabuluculuk Dostları Grubu kuruldu."
+
+======================================================================
+OYSS 3
+======================================================================
+
+S1 (Arama kurtarma ekibi, Melis) - ORTA
+Sorun 1 (aritmetik): a'da "Her öğe ve işlevi 3 puan (öğe 1, işlev 2), en çok 8 puan" yazıyor. Üç öğe 3 × 3 = 9 puan ediyor; 8'lik tavan, hangi puanın kırılacağını belirsiz bırakıyor.
+Düzeltme (tercih edilen): a = 9 puan (3 öğe × (öğe 1 + işlev 2)), b = 5 puan. Soru toplamı 14'te kalır. b anahtarı: "Uygun gerekçe 5; yalnızca 'yardım edilince dost olunur' gibi gerekçesiz cevap 2."
+Alternatif: a = 8 puan kalır ve şöyle puanlanır: "1. ve 2. öğe 3'er puan (öğe 1 + işlev 2), 3. öğe 2 puan (öğe 1 + işlev 1)."
+Sorun 2 (görsel, KÜÇÜK): Kök "büyük bir depremin yaşandığı" diyor. Oysa görselde yalnızca tek bir çatlak bina var; çevredeki evler, trafik lambası ve yaya geçidi sağlam, enkaz da yok denecek kadar az. Anahtardaki "enkazda arama yapar" işlevi görselle tam örtüşmüyor.
+Düzeltme: Kök metnini "Görselde, depremden etkilenen bir ülkeye Türkiye'den gönderilen arama kurtarma ekibi gösterilmiştir" olarak değiştirin. Anahtara "hasarlı binayı kontrol eder" işlevini de ekleyin.
+Sorun 3: Melis'in sözü O3 S7b'nin cevabını veriyor (aşağıda S7'ye bakın).
+
+S2 (Arabuluculuk masası A/B/C) - KÜÇÜK
+Turuncu bayrakçık gerçekten B'nin önünde ve B ortada; anahtar doğru.
+Sorun 1: a anahtarında "B tarafların ortasında oturmaktadır" yazıyor, ama görselde üç kişi de ayakta.
+Düzeltme: "... B tarafların ortasında durmaktadır". Anahtara şunu da ekleyin: "Bayrakçık gerekçesi tek başına 1 puan için yeterlidir."
+Sorun 2: Görseldeki ortam bir oturma odası (koltuk, halı, kitaplık). C'de laboratuvar önlüğü ve gözlük, A'da ekose gömlek var. Bu görünüm diplomatik bir görüşmeyi çağrıştırmıyor ve öğrencinin dikkatini dağıtabilir.
+Düzeltme: A ve C'ye takım elbise giydirin. Arka planı toplantı salonu yapın (koltuk ve halıyı kaldırın).
+Sorun 3 (b): Anahtardaki "tarafsız olmak" ve "iki tarafa da eşit davranmak" neredeyse aynı fikir. Öğrenci ikisini yazıp 6 puan alabilir.
+Düzeltme: "Tarafsızlık ile iki tarafa eşit davranma tek özellik sayılır."
+
+S3 (Uluslararası kuruluş binası) - ORTA
+Sorun 1 (görsel): Bina, Ankara'daki Birinci Meclis binasına benzeyen taş bir yapı. Arka planda minareli bir cami ve konutlar var; bayraklar ise boş renkli kartlar. Görsel "uluslararası bir kuruluşun binası" yerine Türkiye'deki ulusal bir yapı (TBMM) izlenimi veriyor ve öğrenciyi yanıltabilir. Kökteki "ülkelerin bayraklarını temsil eden renkli bayraklar" ifadesi de dolambaçlı.
+Düzeltme: Görseli değiştirin: cam cepheli, yüksek, modern bir yapı ve önünde dizili bayraklar (BM Genel Merkezi'ne benzer); cami ve yerel konutlar olmasın. Kök: "Görselde, önünde farklı ülkeleri temsil eden bayrakların dalgalandığı uluslararası bir kuruluşun binası gösterilmiştir."
+Sorun 2 (KÜÇÜK): 14 puanlık tek alt soru, farklı ağırlıklarla (Türkiye'ye 3'er, dünyaya 4'er) puanlanıyor ve aynı fikir iki tarafa yazılabiliyor.
+Düzeltme: Soruyu ikiye bölün. "a) Türkiye'nin uluslararası kuruluşlarda yer almasının Türkiye'ye İKİ katkısını yazınız. (6 puan)" ve "b) Türkiye'nin bu kuruluşlar aracılığıyla dünyaya İKİ katkısını yazınız. (8 puan)". Anahtara "Aynı fikir hem a'da hem b'de yazılırsa bir kez puanlanır" notunu ekleyin.
+
+S4 (Yardım süreci metni ve uçak görseli) - ORTA
+Sorun 1 (a): Aşama sayısı belirsiz. Metinde "kamyonlarla havalimanına taşındı ve uçağa yüklendi" tek cümle. Öğrenci 4, 5 ya da 6 aşama çıkarabilir. Anahtar 5 aşama ve "her aşama 2 puan" bekliyor; 4 aşamayı doğru sıralayan öğrenci 8 puan alıyor.
+Düzeltme (soru): "Metindeki yardım sürecinin BEŞ aşamasını sırasıyla bir tablo çizerek gösteriniz (Sıra · Aşama)." Anahtara ekleyin: "Sıra doğru olduğu sürece aşamaların farklı bölünmesi kabul edilir (ör. 'uçağın inmesi' ayrı aşama yazılabilir)."
+Sorun 2 (b): Görselde pistte bir uçak ve kamyonun yanında koliler var. Bu sahne "kolilerin havalimanına getirilip uçağa yüklenmesi" kadar "uçağın afet bölgesine inmesi ve kolilerin dağıtım için kamyona aktarılması" olarak da okunabilir. Anahtar yalnızca ilkini kabul ediyor.
+Düzeltme: Anahtara ekleyin: "Görseldeki öğeyle gerekçelendirilirse 'uçağın bölgeye inmesi / kolilerin dağıtıma götürülmesi' aşaması da tam puan alır." Ya da görsele ayırt edici bir öğe ekleyin, örneğin kolilere doğru uzanan bir yükleme rampası ve "KALKIŞ" tabelası.
+
+S5 (Sahra hastanesi grafiği) - KÜÇÜK
+Değerler (120, 180, 150, 90) ve anahtar doğru. b'deki "150, 150'den fazla değildir" notu iyi.
+Sorun: a'da "(2)" puanının iki hafta için nasıl dağıtılacağı yazmıyor.
+Düzeltme: "En çok hafta 1, en az hafta 1, fark 2 puan."
+
+S6 (Kural: iş birliği cümleleri) - TAMAM
+Ölçütler (3+3+2) açık, örnekler yaşa uygun, tek ülkeli sorun için tavan puan tanımlı.
+
+S7 (Ece'nin düşüncesi) - ORTA
+Sorun 1 (sızıntı): S1'deki Melis'in sözü ("Arama kurtarma ekiplerinin yurt dışına gönderilmesi, ülkeler arasındaki dostluğu güçlendirir") S7b anahtarının ilk maddesini ("ülkeler arasında dostluk ve güvenin artması") doğrudan veriyor. S3'teki "Türkiye'ye katkılar" da (saygınlık, iş birliği) S7b ile örtüşüyor.
+Düzeltme: S7b'yi şöyle yazın: "Ülkeler arasındaki dostluğun güçlenmesi dışında, yardımların Türkiye'ye sağlayabileceği İKİ yararı yazınız. (8 puan)". Anahtardan "dostluk ve güven" maddesini çıkarın; "uluslararası saygınlık", "bölgede barış ve göç baskısının azalması", "ticari ve kültürel ilişkilerin gelişmesi" ve "Türkiye zor durumda kaldığında başka ülkelerin de yardıma gelmesi" kalsın.
+Sorun 2: a ya hep ya hiç puanlanıyor.
+Düzeltme: "Yardımın Türkiye'ye de yarar sağladığını söyleyip nasıl sağladığını yazmayan cevap 3 puan."
+
+======================================================================
+ÖZET TABLO
+======================================================================
+Set | Soru | Düzey  | Kısa sorun
+O1  | S1   | ORTA   | 1 numaralı ok Etiyopya'yı gösteriyor, 2 numaralı ok ucu sınırda; a'da tek hata cezasız
+O1  | S2   | ORTA   | Kökte savaş ve Ukrayna bağlamı yok ama Selin'in sözü ve b anahtarı bu bilgiyi gerektiriyor
+O1  | S3   | KÜÇÜK  | Grafikte başlık, birim ve tür etiketi yok; b'de 1 tür durumu ve c'de kısmi puan tanımsız
+O1  | S4   | ORTA   | 3. örnek (okul ve hastane) hem K hem İ olarak savunulabilir
+O1  | S5   | KÜÇÜK  | S7 metni 4. adım cevabını (su kuyusu) veriyor; kısmi puan eksik; 4. kutuda okul görseli
+O1  | S6   | KÜÇÜK  | Zeynep'in sözü kendiyle çelişiyor; b'ye insani yardım örnekleri eklenmeli
+O1  | S7   | KÜÇÜK  | "Gerekçelendirilirse" kuralı tabloda uygulanamıyor; S5'e sızıntı yapıyor
+O1  | S8   | TAMAM  | -
+O2  | S1   | ORTA   | Sel S1'de bölgesel, S4'te küresel ısınmanın sonucu; kart etiketleri görselde yok
+O2  | S2   | KÜÇÜK  | a'da kısmi puan yok
+O2  | S3   | KÜÇÜK  | "Acil yardım" seçen ama gerekçe kuran öğrencinin durumu tanımsız
+O2  | S4   | KÜÇÜK  | a'da görselde zaten verilen sonucun tekrarı tanımsız
+O2  | S5   | TAMAM  | -
+O2  | S6   | TAMAM  | -
+O2  | S7   | KÜÇÜK  | c saf gün sayma, kazanım dışı; yazım "dâhil" olmalı
+O2  | S8   | KÜÇÜK  | Örnek yorum 2 olayda olmayan bilgiye dayanıyor; kavram açıklaması eksik
+O3  | S1   | ORTA   | a'da 3 × 3 = 9 puan ama tavan 8; görselde "büyük deprem" ve enkaz yok
+O3  | S2   | KÜÇÜK  | Anahtarda "oturmaktadır" yazıyor ama kişiler ayakta; ortam diplomatik değil; b'de aynı fikir iki kez sayılabiliyor
+O3  | S3   | ORTA   | Görsel TBMM benzeri bina ve cami gösteriyor, uluslararası kuruluş değil; 14 puanlık tek alt soru
+O3  | S4   | ORTA   | a'da aşama sayısı belirsiz; b'deki görsel iki aşamaya da uyuyor
+O3  | S5   | KÜÇÜK  | a'daki 2 puanın dağılımı tanımsız
+O3  | S6   | TAMAM  | -
+O3  | S7   | ORTA   | Melis'in sözü (S1) S7b cevabını (dostluk) sızdırıyor; a'da kısmi puan yok
+
+Sayılar: KRİTİK 0, ORTA 8, KÜÇÜK 11, TAMAM 4.
+(Puan toplamları, aritmetik ve olgusal bilgiler üç sette de doğru; kritik bulgu yok.)
