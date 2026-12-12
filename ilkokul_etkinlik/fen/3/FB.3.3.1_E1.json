@@ -1,0 +1,243 @@
+{
+ "ders_kod": "fen",
+ "sinif": 3,
+ "kod": "FB.3.3.1",
+ "no": "06",
+ "kazanim": "Kayaçlar, madenler ve mineraller ile ilgili tümdengelimsel akıl yürütebilme",
+ "baslik": "Taş Dedektifleri",
+ "sure": "2 ders saati",
+ "bicim": "grup",
+ "sayfalar": [
+  [
+   {
+    "tip": "gorsel",
+    "ikon": "dusun",
+    "yonerge": "<b>Kural:</b> Çiviyle çizilebilen kayaç yumuşaktır, çizilemeyen kayaç serttir. Resimde iki kayaç çiviyle çizilmeye çalışılıyor. Tabloyu doldur.",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V03.png",
+    "gyuk": 34,
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "",
+       "Çizildi mi?",
+       "Sert mi, yumuşak mı?"
+      ],
+      "satir_yuk": 9,
+      "satirlar": [
+       [
+        "1. kayaç",
+        {
+         "cevap": "Evet (çizik var)"
+        },
+        {
+         "cevap": "Yumuşak"
+        }
+       ],
+       [
+        "2. kayaç",
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Sert"
+        }
+       ]
+      ]
+     }
+    ],
+    "cevap": "1. kayaç çizildi, yumuşak · 2. kayaç çizilmedi, sert"
+   },
+   {
+    "tip": "gorsel",
+    "genislik": "yarim",
+    "ikon": "deney",
+    "yonerge": "<b>Kural:</b> İçinde çok küçük boşluk olan kayaçlar hafiftir, suda yüzebilir. Hangi bardaktaki kayaç boşluklu olabilir? Neden?",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V08.png",
+    "gyuk": 30,
+    "satir": 2,
+    "cevap": "1. bardaktaki. Çünkü suda yüzüyor (sünger taşı gibi)."
+   },
+   {
+    "tip": "gorsel",
+    "genislik": "yarim",
+    "ikon": "gozle",
+    "yonerge": "Soldaki kutuya yalnız katmanlı (çizgili) taşlar, sağdakine benekli taşlar konacaktı. Yanlış yerdeki taşı bul. Nereye taşınmalı?",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V07.png",
+    "gyuk": 30,
+    "satir": 2,
+    "cevap": "Sol kutunun alt sırasındaki gri, benekli taş. Sağdaki kutuya taşınmalı."
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "yaz",
+    "yonerge": "Resimde bir maden ocağı var. Madenler nereden çıkarılır? Çalışan neden kask takmış?",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V05.png",
+    "gyuk": 40,
+    "satir": 2,
+    "cevap": "Madenler yer altındaki kayaçların içinden, maden ocaklarından çıkarılır. Çalışan başını düşebilecek taşlara karşı korumak için kask takar."
+   }
+  ],
+  [
+   {
+    "tip": "gorsel",
+    "ikon": "isaretle",
+    "yonerge": "<b>Kural:</b> Madenler kayaçların içinden çıkarılır. Altın, bakır ve kömür birer madendir. Nesneleri yapıldıkları malzemeye göre ayır.",
+    "gyuk": 28,
+    "gsutun": 20,
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V04.png",
+      "kirp": [
+       0,
+       0,
+       0.3333,
+       0.5
+      ],
+      "etiket": "A"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V04.png",
+      "kirp": [
+       0.6667,
+       0,
+       1,
+       0.5
+      ],
+      "etiket": "B"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V04.png",
+      "kirp": [
+       0,
+       0.5,
+       0.3333,
+       1
+      ],
+      "etiket": "C"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V04.png",
+      "kirp": [
+       0.3333,
+       0.5,
+       0.6667,
+       1
+      ],
+      "etiket": "D"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.1/FB.3.3.1_V04.png",
+      "kirp": [
+       0.6667,
+       0.5,
+       1,
+       1
+      ],
+      "etiket": "E"
+     }
+    ],
+    "alt": [
+     {
+      "tip": "siniflandir",
+      "gruplar": [
+       {
+        "ad": "Kayaçtan yapılmış",
+        "cevap": "A, B"
+       },
+       {
+        "ad": "Madenden yapılmış ya da madeni kullanıyor",
+        "cevap": "C, D, E"
+       }
+      ],
+      "yuk": 11
+     }
+    ],
+    "cevap": "Kayaç: A (mermer heykel), B (taş köprü) · Maden: C (altın), D (bakır tel), E (kömür sobası)"
+   },
+   {
+    "tip": "tablo",
+    "ikon": "grup",
+    "rozet": "Grup",
+    "yonerge": "Taş avı! Grubunuzla bahçeden üç farklı taş toplayın. Öğretmeninizle birlikte test edip tabloyu doldurun.",
+    "satir_yuk": 9,
+    "baslik": [
+     "Taş",
+     "Çivi çizdi mi?",
+     "Suda yüzdü mü?",
+     "Katmanlı mı, benekli mi?"
+    ],
+    "satirlar": [
+     [
+      "1",
+      {
+       "cevap": "Örn. evet"
+      },
+      {
+       "cevap": "hayır"
+      },
+      {
+       "cevap": "katmanlı"
+      }
+     ],
+     [
+      "2",
+      {
+       "cevap": "Örn. hayır"
+      },
+      {
+       "cevap": "hayır"
+      },
+      {
+       "cevap": "benekli"
+      }
+     ]
+    ],
+    "cevap": "Toplanan taşlara göre değişir."
+   },
+   {
+    "tip": "dy",
+    "ikon": "isaretle",
+    "yonerge": "Doğru ifadeler için D, yanlış ifadeler için Y harfini daire içine al.",
+    "ifadeler": [
+     {
+      "ifade": "Bütün kayaçların rengi ve sertliği aynıdır.",
+      "cevap": "Y"
+     },
+     {
+      "ifade": "Kayaçlar mineral denen parçalardan oluşur.",
+      "cevap": "D"
+     }
+    ],
+    "duzeltme": "1. Kayaçların rengi, deseni ve sertliği farklıdır."
+   }
+  ]
+ ],
+ "oz_degerlendirme": [
+  "Bir kuralı kullanarak kayaçlar hakkında sonuç çıkarabiliyorum.",
+  "Kayaç ile madeni ayırt edebiliyorum.",
+  "Taşları özelliklerine göre gruplayabiliyorum."
+ ],
+ "ogretmen": {
+  "amac": "Öğrenci kayaç, maden ve mineral ile ilgili genel bir kuraldan (sertlik, boşluk, katman, madenin kaynağı) yola çıkarak özel durumlar için sonuç çıkarır (tümdengelim).",
+  "materyal": [
+   "Farklı taşlar (grup başına 3)",
+   "Çivi (yalnız öğretmende)",
+   "Su dolu şeffaf kap",
+   "Büyüteç",
+   "Varsa sünger taşı (ponza) ve mermer parçası"
+  ],
+  "uygulama": [
+   "Bir sünger taşı ve bir mermer parçası gösterip “Hangisi suda yüzer?” diye tahmin aldırın.",
+   "1-3. görevlerde önce kuralı birlikte okuyun, sonra “Kural bu duruma ne söylüyor?” diye sorun. Bu, tümdengelim adımıdır.",
+   "4. görevde madenlerin kayaçların içinden çıkarıldığını vurgulayın.",
+   "6. görevde çiviyi yalnız siz kullanın; taşları yıkattırıp kurulattırın. Bulguları kuralla karşılaştırtın.",
+   "7. görevi birlikte kontrol edin."
+  ],
+  "farklilastirma": {
+   "destek": "Kuralı resimli kartla verin (çizik = yumuşak). Öğrenci yalnız iki taşı karşılaştırsın.",
+   "zengin": "Öğrenci kendi kuralını yazsın (ör. “Koyu renkli taşlar ağırdır.”) ve taşlarla doğru olup olmadığını sınasın."
+  },
+  "olcme": "Öğrenci kuralı yeni duruma doğru uyguluyor mu? Gerekçesini kurala dayandırıyor mu? Kayaç ve maden kavramlarını karıştırıyor mu?"
+ }
+}
