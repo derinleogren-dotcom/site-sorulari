@@ -55,6 +55,7 @@
 | 5 · T.D.5.2 (dinleme stratejisi ve tekniği) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓ |
 | 5 · T.D.5.3 (dinleme öncesi tahmin) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 18/20 (S2-S3 çözücü kaydırması, içerik doğru); PDF ✓ |
 | 5 · T.D.5.4 (dinlediğinde bilinmeyen sözcük) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 20/20, grafik kökü netleştirildi; PDF ✓ |
+| 5 · T.D.5.5 (dinlediğinin yüzey anlamı) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 20/20; PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
