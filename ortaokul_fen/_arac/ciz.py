@@ -903,3 +903,42 @@ def is_ciz(durumlar):
         for i,d in enumerate(durumlar): _is_tek(ax,i*3.8,**d)
         ax.set_xlim(-.4,len(durumlar)*3.8-.4); ax.set_ylim(-1.0,2.6); ax.set_aspect("equal"); ax.axis("off")
     return (f,(min(2.6*len(durumlar)+.4,9.5),2.4))
+def raf_ciz(cisimler,olcek=True):
+    """cisimler: [(et, h, kutle_et, r)] h metre (0-4)"""
+    def f(ax):
+        n=len(cisimler); ax.plot([-.5,n*2.0+.1],[0,0],c="#555",lw=2)
+        for i,(e,h,m,r) in enumerate(cisimler):
+            x=i*2.0+.5
+            if h>0: ax.plot([x-.5,x+.5],[h,h],c="#795548",lw=4); ax.plot([x+.45,x+.45],[0,h],c="#a1887f",lw=1.5)
+            ax.add_patch(Circle((x,h+r),r,fc="#90caf9",ec="#1565c0",lw=1.2)); ax.text(x,h+2*r+.12,e,ha="center",fontsize=11,weight="bold")
+            if m: ax.text(x,h+r,m,ha="center",va="center",fontsize=8)
+            if olcek and h>0: ax.annotate("",(x-.6,h),(x-.6,0),arrowprops=dict(arrowstyle="<->",color="#666")); ax.text(x-.68,h/2,f"{h:g} m".replace(".",","),ha="right",va="center",fontsize=8,color="#444")
+        ax.set_xlim(-1.1,n*2.0); ax.set_ylim(-.2,max(c[1] for c in cisimler)+1.0); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(min(1.5*len(cisimler)+.8,9),2.8))
+def araba_ciz(arabalar):
+    """arabalar: [(et, kutle_et, hiz_et, ok_uzunluk)]"""
+    def f(ax):
+        for i,(e,m,v,L) in enumerate(arabalar):
+            y=-i*1.3
+            ax.plot([-.3,5.2],[y-.05,y-.05],c="#777",lw=1.5)
+            ax.add_patch(Rectangle((0,y+.15),1.4,.45,fc="#ef9a9a",ec="#b71c1c")); ax.add_patch(Rectangle((.3,y+.6),.8,.3,fc="#ef9a9a",ec="#b71c1c"))
+            for wx in (.3,1.1): ax.add_patch(Circle((wx,y+.12),.13,fc="#333"))
+            ax.text(.7,y+.37,m,ha="center",va="center",fontsize=8)
+            ax.text(-.5,y+.4,e,ha="right",va="center",fontsize=12,weight="bold")
+            if L>0: ax.annotate("",(1.6+L,y+.4),(1.6,y+.4),arrowprops=dict(arrowstyle="-|>",lw=2,color="#2e7d32")); ax.text(1.6+L/2,y+.58,v,ha="center",fontsize=9,color="#2e7d32")
+            else: ax.text(2.2,y+.4,v,va="center",fontsize=9,color="#555")
+        ax.set_xlim(-1.1,5.4); ax.set_ylim(-1.3*(len(arabalar)-1)-.4,1.2); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(4.6,1.0+1.0*len(arabalar)))
+def yay_ciz(yaylar):
+    """yaylar: [(et, durum, miktar_et)] durum: normal|sikisik|gergin"""
+    def f(ax):
+        for i,(e,d,m) in enumerate(yaylar):
+            y=-i*1.3; L={"normal":2.4,"sikisik":1.6,"cok_sikisik":.9,"gergin":3.2,"cok_gergin":4.0}[d]
+            ax.add_patch(Rectangle((-.25,y-.5),.25,1.0,fc="#bcaaa4",ec="#5d4037",hatch="//"))
+            xs=np.linspace(0,L,200); ax.plot(xs,y+.22*np.sin(xs/L*2*np.pi*9),c="#455a64",lw=1.4)
+            ax.add_patch(Rectangle((L,y-.3),.6,.6,fc="#ffcc80",ec="#e65100"))
+            ax.plot([2.4,2.4],[y-.5,y+.5],c="#999",ls=":",lw=1)
+            ax.text(-.45,y,e,ha="right",va="center",fontsize=12,weight="bold")
+            if m: ax.text(L+.8,y,m,va="center",fontsize=9)
+        ax.set_xlim(-1,6.6); ax.set_ylim(-1.3*(len(yaylar)-1)-.6,.7); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(4.8,.9+1.0*len(yaylar)))
