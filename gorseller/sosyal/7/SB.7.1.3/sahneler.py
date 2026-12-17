@@ -43,7 +43,7 @@ def V05():  # 2023 depremleri: 11 il kırmızı, diğer bölgelerden yardım okl
 def V06():  # Zaman şeridi: mermi (1915), kağnı (1919-22), gemi (1974), hasarlı bina (1999), koli (2023)
     s = Sahne(1600, 760); y = 400
     s.ekle(ok(30, y, 1570, y, P["koyu_gri"], 8, 30))
-    for i, ad in enumerate(["top_mermisi", "kagni", "gemi", "catlak_bina", "yardim_kolisi"]):
+    for i, ad in enumerate(["top_mermisi", "kagni", "zirhli_savas_gemisi", "catlak_bina", "yardim_kolisi"]):
         x = 180 + i * 300; s.ekle(circle(x, y, 18, P["kirmizi"], sw=3), daire_ikon(x, y - 170, 115, ad, P["acik_sari"]))
         s.etiket_bandi(x - 100, y + 40, 200, 55); s.etiket_bandi(x - 135, y + 110, 270, 170)
     kaydet(s, OUT, K + "V06")
