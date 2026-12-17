@@ -759,3 +759,34 @@ def teleskop_ciz(tur="mercekli",et=None,parca=None):
             if p.get("goz"): ax.annotate(p["goz"],(.15,1.0),(.9,1.4),ha="center",fontsize=11,fontweight="bold",arrowprops=dict(arrowstyle="-"))
         if et: ax.text(0,-1.3,et,ha="center",fontsize=10,fontweight="bold")
     return (f,(4.4,2.2))
+def _uydu(ax,x,y,s=.18,c="#c9c9c9",kirik=False):
+    ax.add_patch(Rectangle((x-s/2,y-s/2),s,s,fc=c,ec="k",lw=.8,zorder=5))
+    if kirik: ax.add_patch(Rectangle((x+s/2,y-s/4),s*.9,s/2,angle=25,fc="#8aa",ec="k",lw=.6,zorder=5))
+    else:
+        for d in (-1,1): ax.add_patch(Rectangle((x+d*s/2-(s*1.2 if d<0 else 0),y-s/4),s*1.2,s/2,fc="#3f6fb5",ec="k",lw=.6,zorder=5))
+def cop_ciz(et=None,yorungeler=(1.9,),n_cop=40,tohum=3,kus=None):
+    """et: [(etiket,(x,y),tur)] tur: uydu|olu|roket|parca"""
+    def f(ax):
+        ax.set_facecolor("#0b1026"); ax.set_xlim(-3,3); ax.set_ylim(-2.4,2.4); ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([])
+        dunya(ax,0,0,1)
+        for r in yorungeler: ax.add_patch(Circle((0,0),r,fc="none",ec="#888",ls="--",lw=.8))
+        rng=np.random.default_rng(tohum)
+        for _ in range(n_cop):
+            r=rng.choice(yorungeler)+rng.normal(0,.08); a=rng.uniform(0,2*np.pi)
+            ax.plot(r*np.cos(a),r*np.sin(a),"o",ms=rng.uniform(1.5,3.5),c="#f0a050",zorder=4)
+        for lab,(x,y),tur in (et or []):
+            if tur=="uydu": _uydu(ax,x,y)
+            elif tur=="olu": _uydu(ax,x,y,c="#7a7a7a",kirik=True)
+            elif tur=="roket": ax.add_patch(Rectangle((x-.08,y-.25),.16,.5,angle=30,fc="#ddd",ec="k",zorder=5))
+            else: ax.plot(x,y,"*",ms=12,c="#ff7043",zorder=5)
+            ax.text(x+.25,y+.2,lab,color="w",fontsize=11,weight="bold",zorder=6)
+        if kus: ax.text(-2.9,-2.3,kus,color="w",fontsize=8,va="bottom")
+    return (f,(5,4))
+def iz_foto(n_iz=2,tohum=1):
+    def f(ax):
+        ax.set_facecolor("black"); ax.set_xlim(0,10); ax.set_ylim(0,6); ax.set_xticks([]); ax.set_yticks([])
+        rng=np.random.default_rng(tohum)
+        ax.scatter(rng.uniform(0,10,160),rng.uniform(0,6,160),s=rng.uniform(.5,8,160),c="w")
+        for i in range(n_iz):
+            y0=rng.uniform(0,6); y1=rng.uniform(0,6); ax.plot([0,10],[y0,y1],c="#e0e0e0",lw=1.6,alpha=.9)
+    return (f,(5,3))
