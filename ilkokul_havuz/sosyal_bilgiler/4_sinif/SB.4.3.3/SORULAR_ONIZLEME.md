@@ -165,7 +165,7 @@ D) 18
 
 ## 10. (K3 · olumsuz kök · orta · SB.4.3.3_V05.png)
 
-Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor.
+Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor. Beş yerde boş halka var: teknenin yelkeninde, kayalığın üstünde, deniz fenerinin üstünde, iskelenin üstünde ve denizin üstünde.
 
 Kerem’in sahilde gördüğü unsurlardan hangisi doğal unsur değildir?
 
@@ -364,7 +364,7 @@ D) 1-a, 2-a, 3-b, 4-b
 
 ## 21. (BG · bağlam · zor · SB.4.3.3_V05.png)
 
-Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor. Kerem “Bu sahilde gördüğüm beşerî unsurların sayısı doğal unsurlardan azdır.” dedi.
+Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor. Beş yerde boş halka var: teknenin yelkeninde, kayalığın üstünde, deniz fenerinin üstünde, iskelenin üstünde ve denizin üstünde. Kerem “Bu sahilde gördüğüm beşerî unsurların sayısı doğal unsurlardan azdır.” dedi.
 
 Kerem bu sonuca hangi unsurları sayarak ulaşmıştır?
 
@@ -724,7 +724,7 @@ D) Yer şekli
 
 ## 41. (K2 · tek doğru · kolay · SB.4.3.3_V05.png)
 
-Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor.
+Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor. Beş yerde boş halka var: teknenin yelkeninde, kayalığın üstünde, deniz fenerinin üstünde, iskelenin üstünde ve denizin üstünde.
 
 Resimdeki unsurlardan hangisi insanlar tarafından yapılmıştır?
 
@@ -843,7 +843,7 @@ D) 1-a, 2-b, 3-a, 4-b
 
 ## 48. (K9 · doğru-yanlış · zor · SB.4.3.3_V05.png)
 
-Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor.
+Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor. Beş yerde boş halka var: teknenin yelkeninde, kayalığın üstünde, deniz fenerinin üstünde, iskelenin üstünde ve denizin üstünde.
 
 Bu resimle ilgili hangisi doğrudur?
 
@@ -907,7 +907,7 @@ Resimde iki sıra hâlinde sekiz kare var; kareler üst sıradan başlayarak sol
 
 ## O2. (sahil · kolay · 4 puan · SB.4.3.3_V05.png)
 
-Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor.
+Resimde bir sahil var. Kerem kumsalda duruyor. Denizde kırmızı bir yelkenli tekne ve tahtadan yapılmış bir iskele var. Sağda denizin içindeki kayalıkların üstünde kırmızı-beyaz çizgili bir deniz feneri var. Gökyüzünde güneş ve bir bulut görülüyor. Beş yerde boş halka var: teknenin yelkeninde, kayalığın üstünde, deniz fenerinin üstünde, iskelenin üstünde ve denizin üstünde.
 
 1) Resimdeki iki doğal unsuru yazınız. (2 p)
    - Beklenen: Deniz, kumsal, kayalık, güneş, bulut.

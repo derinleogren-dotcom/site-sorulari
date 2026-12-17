@@ -4,7 +4,7 @@ Sosyal Bilgiler 4 · 50 test + 15 OYSS · görselli test: 39/50 · kalıplar: BG
 
 ## 1. (K9 · doğru-yanlış · zor · SB.4.4.1_V02.png)
 
-Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
+Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve hortumlu elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
 
 Kutularla ilgili hangisi doğrudur?
 
@@ -21,7 +21,7 @@ D) Radyo araba simgeli kutudadır.
 
 ## 2. (K3 · olumsuz kök · orta · SB.4.4.1_V03.png)
 
-Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde kırmızı bir elektrikli süpürge, sehpanın üstünde televizyon ve televizyonun sağında bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
+Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde hortumlu ve emme uçlu kırmızı bir elektrikli süpürge, dolabın üstünde televizyon ve televizyonun sağındaki küçük sehpanın üstünde bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
 
 Salondaki ürünlerden hangisi iletişim amacıyla kullanılmaz?
 
@@ -55,7 +55,7 @@ D) Otobüs
 
 ## 4. (K10 · hata bulma · kolay · SB.4.4.1_V02.png)
 
-Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
+Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve hortumlu elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
 
 Hangi ürün yanlış kutuya konmuştur?
 
@@ -341,7 +341,7 @@ D) Otobüs ev işlerinde kullanılır.
 
 ## 20. (US · uzun şıklı · orta · SB.4.4.1_V03.png)
 
-Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde kırmızı bir elektrikli süpürge, sehpanın üstünde televizyon ve televizyonun sağında bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
+Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde hortumlu ve emme uçlu kırmızı bir elektrikli süpürge, dolabın üstünde televizyon ve televizyonun sağındaki küçük sehpanın üstünde bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
 
 Salondaki ürünlerle ilgili en doğru açıklama hangisidir?
 
@@ -375,7 +375,7 @@ D) Tren
 
 ## 22. (K2 · tek doğru · kolay · SB.4.4.1_V03.png)
 
-Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde kırmızı bir elektrikli süpürge, sehpanın üstünde televizyon ve televizyonun sağında bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
+Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde hortumlu ve emme uçlu kırmızı bir elektrikli süpürge, dolabın üstünde televizyon ve televizyonun sağındaki küçük sehpanın üstünde bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
 
 Salonda yerde duran kırmızı ürün hangi iş için kullanılır?
 
@@ -606,7 +606,7 @@ D) İletişim
 
 ## 35. (K8 · boşluk doldurma · orta · SB.4.4.1_V02.png)
 
-Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
+Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve hortumlu elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
 
 “Ütü, ...... simgeli kutuya konmalıydı.”
 
@@ -725,7 +725,7 @@ D) 20
 
 ## 42. (K11 · etkinlik · zor · SB.4.4.1_V02.png)
 
-Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var. Bu kutular sınıfta yapılan bir sınıflandırma etkinliğine aittir.
+Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve hortumlu elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var. Bu kutular sınıfta yapılan bir sınıflandırma etkinliğine aittir.
 
 Etkinliği doğru tamamlamak için ne yapılmalıdır?
 
@@ -822,7 +822,7 @@ D) 1-a, 2-c, 3-b
 
 ## 47. (K10 · hata bulma · zor · SB.4.4.1_V03.png)
 
-Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde kırmızı bir elektrikli süpürge, sehpanın üstünde televizyon ve televizyonun sağında bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var. Kerem salondaki ürünler için şunları söyledi:
+Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde hortumlu ve emme uçlu kırmızı bir elektrikli süpürge, dolabın üstünde televizyon ve televizyonun sağındaki küçük sehpanın üstünde bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var. Kerem salondaki ürünler için şunları söyledi:
 
 (1) “Elektrikli süpürge ev temizliğinde kullanılır.”
 
@@ -959,7 +959,7 @@ Sütun grafiği Ayşe’nin evindeki teknolojik ürünlerin kullanım alanların
 
 ## O6. (kutular · orta · 5 puan · SB.4.4.1_V02.png)
 
-Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
+Resimde üstünde birer simge bulunan dört kutu var. Soldan sağa: ev simgeli kutuda çamaşır makinesi ve hortumlu elektrikli süpürge; konuşma balonu (iletişim) simgeli kutuda akıllı telefon ve radyo; araba (ulaşım) simgeli kutuda otobüs ve ütü; açık kitap (eğitim) simgeli kutuda dizüstü bilgisayar ve hesap makinesi var.
 
 1) Yanlış kutuya konan ürünü ve konduğu kutuyu yazınız. (2 p)
    - Beklenen: Ütü, araba (ulaşım) kutusu.
@@ -981,7 +981,7 @@ Tablonun satırlarında yukarıdan aşağı çamaşır makinesi, akıllı telefo
 
 ## O8. (salon · orta · 5 puan · SB.4.4.1_V03.png)
 
-Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde kırmızı bir elektrikli süpürge, sehpanın üstünde televizyon ve televizyonun sağında bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
+Resimde bir salon var. Soldan sağa masa lambası, kanepenin üstünde dizüstü bilgisayar, yerde hortumlu ve emme uçlu kırmızı bir elektrikli süpürge, dolabın üstünde televizyon ve televizyonun sağındaki küçük sehpanın üstünde bir akıllı telefon görülüyor. Her ürünün üstünde boş bir halka var.
 
 1) Salondaki ürünlerden ev işlerinde kullanılan birini yazınız. (2 p)
    - Beklenen: Elektrikli süpürge (masa lambası da kabul).

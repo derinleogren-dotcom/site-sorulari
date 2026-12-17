@@ -167,7 +167,7 @@ D) Bulundukları ortamın her yerine yayılmasıyla
 
 ## 10. (K11 · etkinlik · kolay · F.4.4.3.1_V06.png)
 
-Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde yayılıp kenardan yere dökülüyor.
+Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde aşağı doğru akıp tepsinin alçak ucundan yere dökülüyor.
 
 Yusuf aynı deneyi tahta blok yerine bir silgiyle yapmak istiyor.
 
@@ -315,7 +315,7 @@ D) 2, 3, 1
 
 ## 18. (US · uzun şıklı · orta · F.4.4.3.1_V06.png)
 
-Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde yayılıp kenardan yere dökülüyor.
+Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde aşağı doğru akıp tepsinin alçak ucundan yere dökülüyor.
 
 Bu iki tepsiden çıkarılabilecek en doğru sonuç hangisidir?
 
@@ -570,7 +570,7 @@ D) Bulundukları kabın şeklini almaları
 
 ## 33. (K2 · tek doğru · orta · F.4.4.3.1_V06.png)
 
-Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde yayılıp kenardan yere dökülüyor.
+Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde aşağı doğru akıp tepsinin alçak ucundan yere dökülüyor.
 
 Bu karşılaştırma, sıvıların hangi özelliğini gösterir?
 
@@ -885,7 +885,7 @@ D) Yalnız Yusuf
 
 ## 50. (K9 · doğru-yanlış · orta · F.4.4.3.1_V06.png)
 
-Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde yayılıp kenardan yere dökülüyor.
+Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde aşağı doğru akıp tepsinin alçak ucundan yere dökülüyor.
 
 Bu resimle ilgili hangisi doğrudur?
 
@@ -965,7 +965,7 @@ Resimde bir çizelge var. Satırlarda taş (katı), su damlası (sıvı) ve dağ
 
 ## O6. (eğik tepsi · kolay · 4 puan · F.4.4.3.1_V06.png)
 
-Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde yayılıp kenardan yere dökülüyor.
+Resimde iki eğik tepsi var. Soldaki eğik tepsinin üzerindeki tahta blok yerinde duruyor. Sağdaki eğik tepsiye dökülen su tepsi üzerinde aşağı doğru akıp tepsinin alçak ucundan yere dökülüyor.
 
 1) Hangi madde akmıştır? Yazınız. (1 p)
    - Beklenen: Su.

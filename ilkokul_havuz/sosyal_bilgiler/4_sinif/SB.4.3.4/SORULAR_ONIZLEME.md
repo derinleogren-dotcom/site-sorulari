@@ -72,7 +72,7 @@ D) Hafta sonunda bir kez bakıp bütün günleri buna göre yazmak
 
 ## 5. (K2 · tek doğru · orta · SB.4.3.4_V05.png)
 
-Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor. Kerem bu günü hava durumu çizelgesine kaydedecek.
+Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem elinde tuttuğu kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor. Kerem bu günü hava durumu çizelgesine kaydedecek.
 
 Kerem hangi simgeyi çizmelidir?
 
@@ -89,7 +89,7 @@ D) Altından yağmur damlaları düşen bulut
 
 ## 6. (K5 · karşılaştırma · orta · SB.4.3.4_V09.png)
 
-Resimde kar yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
+Resimde altı kollu yıldız biçiminde kar taneleri yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
 
 Resimdeki gün ile yağmurlu bir gün karşılaştırıldığında hangisi doğrudur?
 
@@ -123,7 +123,7 @@ D) Ece yağmurlu günleri grafiğe hiç çizmemiştir; bu yüzden yağmurlu sat�
 
 ## 8. (K13 · görüş · zor · SB.4.3.4_V09.png)
 
-Resimde kar yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
+Resimde altı kollu yıldız biçiminde kar taneleri yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
 
 Yusuf: “Bugünü çizelgeye altından kar taneleri düşen bulut simgesiyle kaydetmeliyiz.”
 
@@ -203,7 +203,7 @@ D) Güneşli
 
 ## 12. (K2 · tek doğru · kolay · SB.4.3.4_V07.png)
 
-Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde bulut simgesi var ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
+Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde altından birkaç seyrek damla düşen bulut simgesi var (bulutlu, hafif yağmurlu gün) ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
 
 Hangi günde kapta en çok su birikmiştir?
 
@@ -216,7 +216,7 @@ D) Bulutlu günde
 
 - B: Su düzeyleri farklıdır.
 - C: Güneşli gündeki kap boştur.
-- D: Bulutlu günde kabın dibinde az su vardır.
+- D: Bulutlu, hafif yağmurlu günde kabın dibinde az su vardır.
 
 ## 13. (K4 · sayma · orta · SB.4.3.4_V04.png)
 
@@ -521,7 +521,7 @@ D) 11
 
 ## 30. (BG · bağlam · kolay · SB.4.3.4_V05.png)
 
-Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
+Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem elinde tuttuğu kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
 
 Resimde hangi hava olayı görülmektedir?
 
@@ -572,7 +572,7 @@ D) Sis
 
 ## 33. (K9 · doğru-yanlış · zor · SB.4.3.4_V05.png)
 
-Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
+Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem elinde tuttuğu kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
 
 Bu resimle ilgili hangisi doğrudur?
 
@@ -623,7 +623,7 @@ D) Sağdaki bölümde
 
 ## 36. (K8 · boşluk doldurma · kolay · SB.4.3.4_V09.png)
 
-Resimde kar yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
+Resimde altı kollu yıldız biçiminde kar taneleri yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
 
 “Resimde gökyüzünden ...... yağmaktadır.”
 
@@ -659,7 +659,7 @@ D) 5
 
 ## 38. (K13 · görüş · orta · SB.4.3.4_V05.png)
 
-Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
+Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem elinde tuttuğu kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
 
 Kerem: “Şemsiye almam bugünkü havaya uygun bir davranış.”
 
@@ -729,7 +729,7 @@ D) Bu hafta en çok güneşli hava görülmüştür.
 
 ## 42. (K3 · olumsuz kök · orta · SB.4.3.4_V07.png)
 
-Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde bulut simgesi var ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
+Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde altından birkaç seyrek damla düşen bulut simgesi var (bulutlu, hafif yağmurlu gün) ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
 
 Bu gözlemle ilgili hangisi söylenemez?
 
@@ -780,7 +780,7 @@ D) 16
 
 ## 45. (BG · bağlam · kolay · SB.4.3.4_V09.png)
 
-Resimde kar yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
+Resimde altı kollu yıldız biçiminde kar taneleri yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
 
 Resimde hangi hava olayı görülmektedir?
 
@@ -797,7 +797,7 @@ D) Fırtına
 
 ## 46. (K11 · etkinlik · zor · SB.4.3.4_V07.png)
 
-Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde bulut simgesi var ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
+Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde altından birkaç seyrek damla düşen bulut simgesi var (bulutlu, hafif yağmurlu gün) ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
 
 Ece’nin gözleminin güvenilir olması için hangisine dikkat etmesi gerekir?
 
@@ -852,7 +852,7 @@ D) Fırtına
 
 ## 49. (K7 · sıralama · orta · SB.4.3.4_V07.png)
 
-Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde bulut simgesi var ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
+Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde altından birkaç seyrek damla düşen bulut simgesi var (bulutlu, hafif yağmurlu gün) ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
 
 Kapların içindeki suyun azdan çoğa doğru sıralanışı hangisidir?
 
@@ -929,7 +929,7 @@ Sütun grafiği Ayşe’nin bir ay boyunca yaptığı hava gözlemlerini göster
 
 ## O4. (yağmurlu gün · kolay · 4 puan · SB.4.3.4_V05.png)
 
-Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
+Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çantalı Kerem elinde tuttuğu kırmızı bir şemsiyeyle yürüyor. Yerde bir su birikintisi var; arkada bir apartman görülüyor.
 
 1) Resimde gözlenen hava olayını yazınız. (2 p)
    - Beklenen: Yağmur.
@@ -940,7 +940,7 @@ Resimde gökyüzü koyu gri bulutlarla kaplı ve yağmur yağıyor. Sırt çanta
 
 ## O5. (karlı gün · kolay · 4 puan · SB.4.3.4_V09.png)
 
-Resimde kar yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
+Resimde altı kollu yıldız biçiminde kar taneleri yağıyor; yerler ve çam ağaçlarının tepeleri karla kaplı. Kırmızı kazaklı Yusuf ile yeşil ceketli Ayşe, şapkalı ve havuç burunlu bir kardan adamın iki yanında duruyor.
 
 1) Resimdeki hava olayını yazınız. (2 p)
    - Beklenen: Kar.
@@ -976,7 +976,7 @@ Resimde iki bölüm var. Her bölümde direğe bağlı turuncu-beyaz çizgili bi
 
 ## O8. (yağış gözlemi · orta · 5 puan · SB.4.3.4_V07.png)
 
-Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde bulut simgesi var ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
+Ece okul bahçesine, üç farklı günde, üzerinde çizgi işaretleri olan aynı boyda birer kap bıraktı. Her kabın üstünde o günün hava simgesi var. Soldaki kabın üstünde altından birkaç seyrek damla düşen bulut simgesi var (bulutlu, hafif yağmurlu gün) ve kabın dibinde az su birikmiş. Ortadaki kabın üstünde yağmur simgesi var ve kap yarısından fazla suyla dolu. Sağdaki kabın üstünde güneş simgesi var ve kap boş.
 
 1) Kaplardaki suyu çoktan aza doğru sıralayınız. (2 p)
    - Beklenen: Yağmurlu, bulutlu, güneşli.

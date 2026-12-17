@@ -55,7 +55,7 @@ D) 10
 
 ## 4. (K13 · görüş · kolay · F.4.4.2.1_V10.png)
 
-Resimde Kerem bir masanın yanında duruyor. Masada içinde su olan bir ölçü kabı ve içinde 2. çentiğe kadar su olan bir dereceli silindir var.
+Resimde Kerem bir masanın yanında duruyor ve elini masadaki, içinde su olan ölçü kabına uzatmış, ona dokunuyor. Masada ayrıca içinde 2. çentiğe kadar su olan bir dereceli silindir var.
 
 Ayşe: “Masadaki iki araçla da sıvıların hacmi ölçülür.”
 
@@ -394,7 +394,7 @@ D) Taş ile pamuk aynı kütledendir; terazi rastgele bir yöne eğilmiştir.
 
 ## 23. (BG · bağlam · orta · F.4.4.2.1_V10.png)
 
-Resimde Kerem bir masanın yanında duruyor. Masada içinde su olan bir ölçü kabı ve içinde 2. çentiğe kadar su olan bir dereceli silindir var. Kerem, ölçü kabına döktüğü portakal suyunun ne kadar yer kapladığını ölçmek istiyor.
+Resimde Kerem bir masanın yanında duruyor ve elini masadaki, içinde su olan ölçü kabına uzatmış, ona dokunuyor. Masada ayrıca içinde 2. çentiğe kadar su olan bir dereceli silindir var. Kerem, ölçü kabına döktüğü portakal suyunun ne kadar yer kapladığını ölçmek istiyor.
 
 Kerem’in yaptığı ölçüm hangi özelliği belirler?
 
@@ -659,7 +659,7 @@ D) Araba ve ayıcık
 
 ## 38. (K11 · etkinlik · zor · F.4.4.2.1_V10.png)
 
-Resimde Kerem bir masanın yanında duruyor. Masada içinde su olan bir ölçü kabı ve içinde 2. çentiğe kadar su olan bir dereceli silindir var.
+Resimde Kerem bir masanın yanında duruyor ve elini masadaki, içinde su olan ölçü kabına uzatmış, ona dokunuyor. Masada ayrıca içinde 2. çentiğe kadar su olan bir dereceli silindir var.
 
 Kerem bir taşın hacmini bulmak istiyor.
 
@@ -1000,7 +1000,7 @@ Grafikte Ece’nin birim küplerle ölçtüğü kütleler var: kitap 8, kalem 1,
 
 ## O10. (Kerem’in deneyi · orta · 5 puan · F.4.4.2.1_V10.png)
 
-Resimde Kerem bir masanın yanında duruyor. Masada içinde su olan bir ölçü kabı ve içinde 2. çentiğe kadar su olan bir dereceli silindir var.
+Resimde Kerem bir masanın yanında duruyor ve elini masadaki, içinde su olan ölçü kabına uzatmış, ona dokunuyor. Masada ayrıca içinde 2. çentiğe kadar su olan bir dereceli silindir var.
 
 1) Masadaki araçların ortak olarak neyi ölçtüğünü yazınız. (2 p)
    - Beklenen: Hacmi.

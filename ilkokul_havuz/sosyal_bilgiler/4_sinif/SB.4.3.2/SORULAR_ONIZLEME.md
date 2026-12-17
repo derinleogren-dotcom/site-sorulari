@@ -4,7 +4,7 @@ Sosyal Bilgiler 4 · 50 test + 15 OYSS · görselli test: 39/50 · kalıplar: BG
 
 ## 1. (K4 · sayma · kolay · SB.4.3.2_V07.png)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede alışveriş arabası simgeli küçük kantin, sağ altta basketbol sahası, binanın altında bayrak direği, alt duvarın ortasında bahçe kapısı var. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka bayrak direğinin altında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
 
 Krokide kaç ağaç vardır?
 
@@ -55,7 +55,7 @@ D) 20
 
 ## 4. (K11 · etkinlik · zor · SB.4.3.2_V04.png)
 
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt ve bir kalem var. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı). Kerem krokisini sınıfta arkadaşlarına gösterecek.
+Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı). Kerem krokisini sınıfta arkadaşlarına gösterecek.
 
 Arkadaşlarının sembolleri kolayca tanıması için Kerem krokisine ne eklemelidir?
 
@@ -72,7 +72,7 @@ D) Odasının önden çekilmiş bir fotoğrafı
 
 ## 5. (US · uzun şıklı · orta · SB.4.3.2_V06.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
 
 Krokiye bakan biri yemek pişirilen bölümü nasıl bulur?
 
@@ -123,7 +123,7 @@ D) ölçü
 
 ## 8. (K3 · olumsuz kök · orta · SB.4.3.2_V06.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
 
 Krokiye göre hangisi yanlıştır?
 
@@ -326,7 +326,7 @@ D) a-3, b-1, c-2
 
 ## 19. (K2 · tek doğru · kolay · SB.4.3.2_V06.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
 
 4. halka evin hangi bölümündedir?
 
@@ -396,7 +396,7 @@ D) Yatak
 
 ## 23. (BG · bağlam · kolay · SB.4.3.2_V04.png)
 
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt ve bir kalem var. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
+Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
 
 Kerem’in kâğıdındaki çizim nedir?
 
@@ -430,7 +430,7 @@ D) Yukarıdan
 
 ## 25. (K3 · olumsuz kök · zor · SB.4.3.2_V07.png)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede alışveriş arabası simgeli küçük kantin, sağ altta basketbol sahası, binanın altında bayrak direği, alt duvarın ortasında bahçe kapısı var. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka bayrak direğinin altında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
 
 Krokiye göre hangisi söylenemez?
 
@@ -481,7 +481,7 @@ D) Sınıfın ve parkın krokisini çizenler eşittir.
 
 ## 28. (K2 · tek doğru · orta · SB.4.3.2_V07.png)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede alışveriş arabası simgeli küçük kantin, sağ altta basketbol sahası, binanın altında bayrak direği, alt duvarın ortasında bahçe kapısı var. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka bayrak direğinin altında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
 
 Yön okuna göre basketbol sahası bahçenin hangi yönündedir?
 
@@ -517,7 +517,7 @@ D) Yalnız Kerem
 
 ## 30. (BG · bağlam · kolay · SB.4.3.2_V07.png)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede alışveriş arabası simgeli küçük kantin, sağ altta basketbol sahası, binanın altında bayrak direği, alt duvarın ortasında bahçe kapısı var. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka bayrak direğinin altında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde. Ece bahçe kapısından girip kantine gidecek.
+Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde. Ece bahçe kapısından girip kantine gidecek.
 
 Ece hangi halkadan hangi halkaya gider?
 
@@ -534,7 +534,7 @@ D) 1. halkadan 2. halkaya
 
 ## 31. (K4 · sayma · kolay · SB.4.3.2_V06.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
 
 Krokide toplam kaç pencere vardır?
 
@@ -795,7 +795,7 @@ D) Park
 
 ## 46. (BG · bağlam · orta · SB.4.3.2_V04.png)
 
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt ve bir kalem var. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
+Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
 
 Kerem’in çiziminde eşyalar nasıl gösterilmiştir?
 
@@ -948,7 +948,7 @@ Resimde bir sınıfın kuşbakışı krokisi var. Üst duvarda yeşil tahta, sol
 
 ## O7. (ev krokisi · orta · 5 puan · SB.4.3.2_V06.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
 
 1) 1., 3. ve 5. halkaların hangi bölümde olduğunu yazınız. (3 p)
    - Beklenen: 1 salon, 3 çocuk odası, 5 yatak odası.
@@ -959,7 +959,7 @@ Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe 
 
 ## O8. (okul bahçesi · orta · 5 puan · SB.4.3.2_V07.png)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede alışveriş arabası simgeli küçük kantin, sağ altta basketbol sahası, binanın altında bayrak direği, alt duvarın ortasında bahçe kapısı var. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka bayrak direğinin altında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
 
 1) Okul binasının ve kantinin bahçenin hangi yönünde olduğunu yazınız. (3 p)
    - Beklenen: Bina kuzeybatı, kantin kuzeydoğu.
@@ -981,7 +981,7 @@ Resimde bir parkın kuşbakışı krokisi var. Sağ alttaki yön okunun kırmız
 
 ## O10. (Kerem’in çizimi · orta · 5 puan · SB.4.3.2_V04.png)
 
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt ve bir kalem var. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
+Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
 
 1) Kerem’in çiziminin kroki olduğunu gösteren iki özellik yazınız. (3 p)
    - Beklenen: Yukarıdan çizilmiş, eşyalar basit şekillerle (sembollerle) gösterilmiş, ölçüsüz.

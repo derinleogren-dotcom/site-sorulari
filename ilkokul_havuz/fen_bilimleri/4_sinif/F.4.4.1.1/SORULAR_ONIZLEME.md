@@ -38,7 +38,7 @@ D) Cisimler rengine ve biçimine göre gruplanabilir.
 
 ## 3. (K10 · hata bulma · zor · F.4.4.1.1_V06.png)
 
-Resimde Kerem’in gözleri bağlı. Kerem ile Ece’nin arasında bir portakal var; portakaldan koku çizgileri yükseliyor.
+Resimde Kerem’in gözleri bağlı. Ece elindeki portakalı Kerem’in burnuna yakın tutuyor; portakaldan koku çizgileri yükseliyor.
 
 Ayşe’nin notları: (1) Kerem portakalın rengini göremez. (2) Kerem portakalın kokusunu alabilir. (3) Kerem portakala dokunursa yuvarlak olduğunu anlar. (4) Kerem portakalın kokusunu kulağıyla duyar.
 
@@ -532,20 +532,20 @@ D) plastik kaba
 
 ## 31. (K11 · etkinlik · zor · F.4.4.1.1_V08.png)
 
-Resimde Ayşe laboratuvarda, ağzında tıpası duran bir şişeden uzakta duruyor. Şişeden koku çizgileri yükseliyor; kesikli bir ok kokunun şişeden çevreye yayıldığını gösteriyor.
+Resimde Ayşe laboratuvarda, ağzı açık bir şişeden biraz uzakta duruyor; şişenin tıpası yanda masanın üzerinde. Ayşe bir elini şişenin ağzının üstünde sallıyor. Şişeden koku çizgileri yükseliyor; kesikli bir ok kokunun Ayşe’nin burnuna doğru geldiğini gösteriyor.
 
-Ayşe şişedeki maddenin kokusunu güvenle almak için ne yapmalıdır?
+Ayşe’nin şişedeki maddenin kokusunu alırken yaptığı davranış hangisidir?
 
-A) Şişenin ağzını burnuna dayayıp derin nefes almalıdır.
-B) Şişeyi yüzünden uzak tutup eliyle yelpaze gibi sallayarak kokuyu burnuna doğru getirmelidir.
-C) Maddeye eliyle dokunup elini koklamalıdır.
-D) Maddenin biraz tadına bakmalıdır.
+A) Şişenin ağzını burnuna dayayıp derin nefes alıyor.
+B) Yüzünü şişeye yaklaştırmadan eliyle yelpaze gibi sallayarak kokuyu burnuna doğru getiriyor.
+C) Maddeye eliyle dokunup elini kokluyor.
+D) Maddenin biraz tadına bakıyor.
 
 **Cevap: B.** Bilinmeyen maddelerin kokusu yelpazeleme yöntemiyle alınır.
 
-- A: Zararlı olabilir.
-- C: Bilinmeyen maddeye çıplak elle dokunulmaz.
-- D: Bilinmeyen madde tadılmaz.
+- A: Resimde Ayşe şişeden uzaktadır; bu davranış zararlı olabilir.
+- C: Eli şişenin üstünde sallanıyor, maddeye dokunmuyor.
+- D: Resimde tatma yoktur; bilinmeyen madde tadılmaz.
 
 ## 32. (K3 · olumsuz kök · orta · F.4.4.1.1_V02.png)
 
@@ -600,7 +600,7 @@ D) Sünger
 
 ## 35. (BG · bağlam · zor · F.4.4.1.1_V06.png)
 
-Resimde Kerem’in gözleri bağlı. Kerem ile Ece’nin arasında bir portakal var; portakaldan koku çizgileri yükseliyor. Ece oyunun ikinci turunda portakalın yerine aynı büyüklükte turuncu bir plastik top koydu.
+Resimde Kerem’in gözleri bağlı. Ece elindeki portakalı Kerem’in burnuna yakın tutuyor; portakaldan koku çizgileri yükseliyor. Ece oyunun ikinci turunda portakalın yerine aynı büyüklükte turuncu bir plastik top koydu.
 
 Kerem, gözleri bağlıyken topun portakal olmadığını en kolay nasıl anlar?
 
@@ -655,7 +655,7 @@ D) 1-b, 2-a, 3-c
 
 ## 38. (BG · bağlam · zor · F.4.4.1.1_V08.png)
 
-Resimde Ayşe laboratuvarda, ağzında tıpası duran bir şişeden uzakta duruyor. Şişeden koku çizgileri yükseliyor; kesikli bir ok kokunun şişeden çevreye yayıldığını gösteriyor.
+Resimde Ayşe laboratuvarda, ağzı açık bir şişeden biraz uzakta duruyor; şişenin tıpası yanda masanın üzerinde. Ayşe bir elini şişenin ağzının üstünde sallıyor. Şişeden koku çizgileri yükseliyor; kesikli bir ok kokunun Ayşe’nin burnuna doğru geldiğini gösteriyor.
 
 Ayşe’nin şişeye yaklaşıp burnunu şişenin ağzına dayamaması neden doğru bir davranıştır?
 
@@ -691,7 +691,7 @@ D) el
 
 ## 40. (BG · bağlam · orta · F.4.4.1.1_V06.png)
 
-Resimde Kerem’in gözleri bağlı. Kerem ile Ece’nin arasında bir portakal var; portakaldan koku çizgileri yükseliyor.
+Resimde Kerem’in gözleri bağlı. Ece elindeki portakalı Kerem’in burnuna yakın tutuyor; portakaldan koku çizgileri yükseliyor.
 
 Kerem portakala dokunmadan ve tadına bakmadan, onu hangi duyu organıyla tanıyabilir?
 
@@ -951,7 +951,7 @@ Resmin 1. karesinde iki el, halka biçimindeki bir lastiği iki yana çekiyor ve
 
 ## O7. (gözü bağlı · orta · 4 puan · F.4.4.1.1_V06.png)
 
-Resimde Kerem’in gözleri bağlı. Kerem ile Ece’nin arasında bir portakal var; portakaldan koku çizgileri yükseliyor.
+Resimde Kerem’in gözleri bağlı. Ece elindeki portakalı Kerem’in burnuna yakın tutuyor; portakaldan koku çizgileri yükseliyor.
 
 1) Kerem portakalı hangi duyu organıyla tanıyabilir? Yazınız. (1 p)
    - Beklenen: Burun.
@@ -1012,10 +1012,10 @@ Ayşe’nin elinde bir madde var: sarı renkli, uzun ve hafif eğri biçimli, ta
 
 ## O12. (laboratuvar güvenliği · zor · 5 puan · F.4.4.1.1_V08.png)
 
-Resimde Ayşe laboratuvarda, ağzında tıpası duran bir şişeden uzakta duruyor. Şişeden koku çizgileri yükseliyor; kesikli bir ok kokunun şişeden çevreye yayıldığını gösteriyor.
+Resimde Ayşe laboratuvarda, ağzı açık bir şişeden biraz uzakta duruyor; şişenin tıpası yanda masanın üzerinde. Ayşe bir elini şişenin ağzının üstünde sallıyor. Şişeden koku çizgileri yükseliyor; kesikli bir ok kokunun Ayşe’nin burnuna doğru geldiğini gösteriyor.
 
-1) Ayşe şişedeki maddenin kokusunu nasıl almalıdır? Açıklayınız. (2 p)
-   - Beklenen: Şişeyi yüzünden uzak tutup eliyle yelpazeleyerek kokuyu burnuna getirmelidir.
+1) Ayşe şişedeki maddenin kokusunu hangi yöntemle alıyor? Bu yöntem neden güvenlidir? Açıklayınız. (2 p)
+   - Beklenen: Yüzünü şişeye yaklaştırmadan eliyle yelpazeleyerek kokuyu burnuna getiriyor; böylece zararlı olabilecek maddeyi doğrudan solumaz.
    - Ölçüt: Uygun açıklama 2 p.
 2) Ayşe bu maddenin tadına bakmalı mıdır? Nedenini yazınız. (2 p)
    - Beklenen: Hayır; bilinmeyen madde zararlı olabilir.
