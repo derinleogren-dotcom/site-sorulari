@@ -534,3 +534,17 @@ def disi_sema(et=("Yumurtalık","Yumurta kanalı","Rahim","Doğum kanalı")):
             if not t: continue
             ax.annotate(t,p,q,fontsize=11,fontweight="bold",ha="center",arrowprops=dict(arrowstyle="-",lw=1))
     return (f,(4.6,3.0))
+
+def beyin_sema(et=("Büyük beyin","Beyincik","Omurilik soğanı","Omurilik")):
+    """Şematik merkezi sinir sistemi (yandan)."""
+    def f(ax):
+        bos(ax,(-3.4,3.6),(-3.6,2.2))
+        from matplotlib.patches import Ellipse
+        ax.add_patch(Ellipse((-.2,.9),3.6,2.2,fc="#f8bbd0",ec="#333",lw=1.5))
+        ax.add_patch(Ellipse((1.1,-.35),1.3,.8,fc="#ce93d8",ec="#333",lw=1.5))
+        ax.add_patch(Rectangle((.05,-.9),.5,.8,fc="#ffcc80",ec="#333",lw=1.5))
+        ax.add_patch(Rectangle((.12,-3.3),.36,2.4,fc="#fff59d",ec="#333",lw=1.5))
+        L=[((-.6,1.1),(-2.4,1.9),et[0]),((1.3,-.35),(2.6,.5),et[1]),((.3,-.6),(-1.8,-.9),et[2]),((.3,-2.4),(1.8,-2.6),et[3])]
+        for p,q,t in L:
+            if t: ax.annotate(t,p,q,fontsize=11,fontweight="bold",ha="center",arrowprops=dict(arrowstyle="-",lw=1))
+    return (f,(4.2,3.4))
