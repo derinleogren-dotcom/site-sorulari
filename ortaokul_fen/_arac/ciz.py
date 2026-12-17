@@ -653,3 +653,27 @@ def ayna_uclu(et=("K","L","M"),sira=("duz","cukur","tumsek"),isin=True):
             sub=ax.inset_axes([k/3,0,1/3,1]); ayna_ciz(tr,isin,e)[0](sub)
         ax.axis("off")
     return (f,(8,2.4))
+
+def madde_isik(tur="saydam",et=None):
+    """Işık maddeye soldan gelir. tur: saydam|yarisaydam|opak|siyah"""
+    def f(ax):
+        bos(ax,(-3,3),(-1.4,1.4))
+        renk={"saydam":"#e1f5fe","yarisaydam":"#cfd8dc","opak":"#8d6e63","siyah":"#212121"}[tur]
+        ax.add_patch(Rectangle((-.3,-1),.6,2,fc=renk,ec="#333",lw=1.3,alpha=.9))
+        ax.annotate("",(-.3,0),(-2.8,0),arrowprops=dict(arrowstyle="-|>",color="#f9a825",lw=3))
+        if tur=="saydam": ax.annotate("",(2.8,0),(.3,0),arrowprops=dict(arrowstyle="-|>",color="#f9a825",lw=3))
+        if tur=="yarisaydam":
+            for dy in (-.5,0,.5): ax.annotate("",(2.2,dy*1.6),(.3,dy*.3),arrowprops=dict(arrowstyle="-|>",color="#f9a825",lw=1.2))
+        if tur=="opak":
+            ax.annotate("",(-2.4,.9),(-.3,.1),arrowprops=dict(arrowstyle="-|>",color="#f9a825",lw=1.8))
+        if tur=="siyah":
+            for k in range(3): ax.text(-.05+0*k,.6-.6*k,"≈",color="#ff7043",fontsize=14,ha="center")
+        if et: ax.text(0,-1.3,et,ha="center",fontsize=11,fontweight="bold")
+    return (f,(3.6,1.8))
+
+def madde_uclu(et=("K","L","M"),sira=("saydam","yarisaydam","opak")):
+    def f(ax):
+        for k,(tr,e) in enumerate(zip(sira,et)):
+            sub=ax.inset_axes([k/3,0,1/3,1]); madde_isik(tr,e)[0](sub)
+        ax.axis("off")
+    return (f,(8.4,1.9))
