@@ -942,3 +942,58 @@ def yay_ciz(yaylar):
             if m: ax.text(L+.8,y,m,va="center",fontsize=9)
         ax.set_xlim(-1,6.6); ax.set_ylim(-1.3*(len(yaylar)-1)-.6,.7); ax.set_aspect("equal"); ax.axis("off")
     return (f,(4.8,.9+1.0*len(yaylar)))
+def sarkac_ciz(et=("K","L","M"),aci=35,top_at=0):
+    def f(ax):
+        L=3; ax.plot([-1.5,1.5],[0,0],c="#5d4037",lw=4)
+        a=np.radians(aci); P=[(-L*np.sin(a),-L*np.cos(a)),(0,-L),(L*np.sin(a),-L*np.cos(a))]
+        t=np.linspace(-a,a,60); ax.plot(L*np.sin(t),-L*np.cos(t),c="#999",ls=":")
+        for i,((x,y),e) in enumerate(zip(P,et)):
+            ax.plot([0,x],[0,y],c="#555",lw=1 if i!=top_at else 1.6,ls="-" if i==top_at else "--",alpha=1 if i==top_at else .5)
+            ax.add_patch(Circle((x,y),.22,fc="#90caf9" if i==top_at else "#e3f2fd",ec="#1565c0"))
+            ax.text(x,y-.45,e,ha="center",va="top",fontsize=12,weight="bold")
+        ax.set_xlim(-2.6,2.6); ax.set_ylim(-3.8,.3); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(3.6,3))
+def dusme_ciz(et=("K","L","M"),yuk=(3,1.8,.6)):
+    def f(ax):
+        ax.plot([-1,1.5],[0,0],c="#555",lw=2)
+        for i in range(12): ax.plot([-.9+i*.2,-1.05+i*.2],[0,-.15],c="#888",lw=.8)
+        for i,(e,h) in enumerate(zip(et,yuk)):
+            ax.add_patch(Circle((0,h+.2),.2,fc="#ffab91" if i==0 else "#ffe0d6",ec="#bf360c",ls="-" if i==0 else "--"))
+            ax.text(.35,h+.2,e,va="center",fontsize=12,weight="bold")
+        ax.annotate("",(-.5,yuk[-1]+.1),(-.5,yuk[0]+.1),arrowprops=dict(arrowstyle="-|>",color="#666",ls="--"))
+        ax.set_xlim(-1.2,1.6); ax.set_ylim(-.3,max(yuk)+.6); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(2.2,3))
+def ray_ciz(h,et,olcek=False,top=0):
+    """h: noktaların yükseklikleri; ray bu noktalardan geçer"""
+    def f(ax):
+        x=np.arange(len(h))*2.0; xs=np.linspace(x[0],x[-1],300)
+        k=np.minimum((xs//2.0).astype(int),len(h)-2); u=(xs-x[k])/2.0; w=(1-np.cos(np.pi*u))/2
+        ys=np.array(h)[k]*(1-w)+np.array(h)[k+1]*w
+        ax.fill_between(xs,ys,-.3,color="#eceff1"); ax.plot(xs,ys,c="#37474f",lw=2.5)
+        ax.plot([x[0]-.5,x[-1]+.5],[0,0],c="#555",lw=1)
+        for i,(xx,hh,e) in enumerate(zip(x,h,et)):
+            ax.plot(xx,hh,"o",ms=5,c="#37474f")
+            ax.text(xx,hh+.45 if i!=top else hh+.75,e,ha="center",fontsize=11,weight="bold")
+            if olcek: ax.text(xx,-.25,f"{hh:g} m".replace(".",","),ha="center",va="top",fontsize=8,color="#555")
+        ax.add_patch(Circle((x[top],h[top]+.22),.22,fc="#ef5350",ec="#b71c1c",zorder=5))
+        ax.set_xlim(x[0]-.7,x[-1]+.7); ax.set_ylim(-.7,max(h)+1.1); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(min(1.4*len(h)+1,9),2.8))
+def cift_cubuk(kat,s1,s2,e1,e2,yl,renk=("#64b5f6","#ffb74d")):
+    def f(ax):
+        x=np.arange(len(kat)); w=.38
+        ax.bar(x-w/2,s1,w,color=renk[0],ec="k",label=e1); ax.bar(x+w/2,s2,w,color=renk[1],ec="k",label=e2)
+        for i,(a,b) in enumerate(zip(s1,s2)):
+            ax.text(i-w/2,a+1,f"{a:g}",ha="center",fontsize=8); ax.text(i+w/2,b+1,f"{b:g}",ha="center",fontsize=8)
+        ax.set_xticks(x); ax.set_xticklabels(kat); ax.set_ylabel(yl); ax.legend(fontsize=8); ax.spines[["top","right"]].set_visible(False)
+        ax.set_ylim(0,max(max(s1),max(s2))*1.2)
+    return (f,(5.2,3))
+def kilcik(bas,ustler,altlar):
+    def f(ax):
+        ax.annotate("",(9,0),(0,0),arrowprops=dict(arrowstyle="-|>",lw=2.5,color="#37474f"))
+        ax.text(9.1,0,bas,va="center",fontsize=10,weight="bold",bbox=dict(fc="#fff9c4",ec="#555"))
+        for i,e in enumerate(ustler):
+            x=1.5+i*2.3; ax.plot([x-1,x],[1.3,0],c="#555"); ax.text(x-1,1.4,e,ha="center",va="bottom",fontsize=8.5,bbox=dict(fc="#e3f2fd",ec="#90caf9"))
+        for i,e in enumerate(altlar):
+            x=1.5+i*2.3; ax.plot([x-1,x],[-1.3,0],c="#555"); ax.text(x-1,-1.4,e,ha="center",va="top",fontsize=8.5,bbox=dict(fc="#fce4ec",ec="#f48fb1"))
+        ax.set_xlim(-.8,12.5); ax.set_ylim(-2.3,2.3); ax.axis("off")
+    return (f,(8,2.8))
