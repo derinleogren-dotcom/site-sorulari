@@ -1,0 +1,19 @@
+"""İTA.8.2.6 ortak metin ve veri."""
+MISAK1 = ["Misakımillî'den (1920)", "“Mondros Ateşkes Antlaşması'nın imzalandığı tarihte ordularımızın elinde bulunan, Türk ve Müslüman çoğunluğun yaşadığı yerler hiçbir şekilde birbirinden ayrılamaz bir bütündür.”"]
+MISAK6 = ["Misakımillî'den (1920)", "“Siyasi, adli ve mali gelişmemizi engelleyen sınırlamalar kaldırılmalıdır. Millî ve iktisadi gelişmemiz için tam bağımsız olmamız gerekir.”"]
+NISAN24 = ["“Hükûmet kurmak zorunludur. Geçici bir hükûmet başkanı tanımak ya da padişahın yerine bir vekil koymak doğru değildir. Meclisin üstünde bir güç yoktur.” (TBMM'nin 24 Nisan 1920 kararlarından)"]
+MART19 = ["“İstanbul'un işgali üzerine millet temsilcilerinin olağanüstü yetkilerle Ankara'da toplanacak bir meclise katılması gerekmektedir. İstanbul'dan ayrılabilen Mebusan Meclisi üyeleri de bu meclise katılabilecektir.” (Mustafa Kemal'in 19 Mart 1920 genelgesinden, sadeleştirilmiştir)"]
+UYE = (["Yeni seçilenler", "İstanbul'dan gelenler"], [240, 90])
+GELEN = (["Nisan", "Mayıs", "Haziran", "Temmuz"], [120, 180, 240, 300])
+MESLEK = [("Memur", 35), ("Asker", 20), ("Din adamı", 15), ("Diğer meslekler", 30)]
+KANUN = (["Nisan", "Mayıs", "Haziran", "Temmuz"], [2, 6, 9, 11])
+KONU = [("Savunma", 40), ("İç güvenlik", 25), ("Ekonomi", 20), ("Eğitim", 15)]
+MISAK4 = ["Misakımillî'den (1920)", "“İstanbul ve Marmara Denizi'nin güvenliği her türlü tehlikeden uzak tutulmalıdır. Bu şart sağlanırsa Boğazların dünya ticaretine açılması konusunda ilgili devletlerle birlikte verilecek karar geçerlidir.”"]
+TELG = (["Nisan", "Mayıs", "Haziran", "Temmuz"], [40, 70, 90, 120])
+SANCAK = (["Ankara", "Konya", "Sivas", "Kastamonu"], [5, 8, 6, 7])
+MART19B = ["“Toplanacak meclise her sancaktan beşer üye seçilecektir. Seçimler en kısa sürede ve serbestçe yapılacak, seçilenler hemen Ankara'ya gönderilecektir.” (19 Mart 1920 genelgesinden, sadeleştirilmiştir)"]
+YAS = [("30-39 yaş", 30), ("40-49 yaş", 35), ("50-59 yaş", 25), ("60 yaş ve üzeri", 10)]
+BOLGE = (["İç Anadolu", "Karadeniz", "Doğu", "Batı"], [90, 70, 60, 50])
+GAZ = (["Ocak", "Şubat", "Mart", "Nisan"], [500, 800, 1200, 2000])
+YOL = (["Demiryolu", "Kara yolu", "Deniz ve kara yolu"], [60, 45, 15])
+BAGLI = (["Nisan", "Mayıs", "Haziran", "Temmuz"], [20, 35, 45, 55])
