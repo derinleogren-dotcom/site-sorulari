@@ -440,3 +440,39 @@ def ureme_sema(tur,et=None):
             for x in (4.5,7.5): ax.plot([x,x],[-1.0,.2],c="#2e7d32",lw=2); ax.add_patch(matplotlib.patches.Ellipse((x+.3,.2),.6,.25,fc="#4caf50"))
             if et: ax.text(4.5,1.0,et[0],ha="center",fontsize=9,weight="bold")
     return (f,(5.2,1.7))
+def cicek(et=None,vurgu=None):
+    """Çiçek kesiti. et: dict yapı->etiket. yapılar: tac, canak, basicik, sapcik, tepecik, boru, yumurtalik, tohum_tasi, sap"""
+    E=et or {}
+    def f(ax):
+        bos(ax,(-3,3),(-2.6,2.6)); P=matplotlib.patches
+        ax.plot([0,0],[-2.6,-1.3],c="#2e7d32",lw=4)
+        for s in (-1,1):
+            ax.add_patch(P.Polygon([(0,-1.2),(s*1.0,-1.0),(s*.5,-.7)],fc="#66bb6a",ec="#2e7d32"))
+            ax.add_patch(P.Ellipse((s*1.35,.6),1.1,2.6,angle=s*28,fc="#f8bbd0",ec="#c2185b",alpha=.9))
+            ax.plot([s*.45,s*.75],[-.7,1.4],c="#8d6e63",lw=2); ax.add_patch(P.Ellipse((s*.78,1.55),.32,.5,fc="#fbc02d",ec="#a17c00"))
+        ax.add_patch(P.Ellipse((0,-.6),.9,1.0,fc="#aed581",ec="#33691e"))
+        for yy in (-.8,-.45): ax.add_patch(Circle((0,yy),.1,fc="#fff",ec="#33691e"))
+        ax.plot([0,0],[-.1,1.5],c="#7cb342",lw=5); ax.add_patch(P.Ellipse((0,1.65),.5,.25,fc="#7cb342",ec="#33691e"))
+        pos={"tac":(-1.6,1.4),"canak":(-.8,-1.0),"basicik":(.78,1.6),"sapcik":(.62,.6),"tepecik":(0,1.68),"boru":(0,.8),"yumurtalik":(.25,-.6),"tohum_tasi":(0,-.8),"sap":(0,-2.0)}
+        yer={"tac":(-2.7,2.2),"canak":(-2.7,-1.5),"basicik":(2.4,2.2),"sapcik":(2.4,.6),"tepecik":(-1.2,2.4),"boru":(-2.7,.4),"yumurtalik":(2.4,-.6),"tohum_tasi":(-2.7,-.6),"sap":(2.4,-2.0)}
+        for k,v in E.items():
+            if k not in pos: continue
+            x,y=pos[k]; tx,ty=yer[k]
+            ax.plot([x,tx+(.2 if tx<0 else -.2)],[y,ty],c="#c00",lw=1); ax.plot(x,y,"o",c="#c00",ms=3)
+            ax.text(tx,ty,v,ha="right" if tx<0 else "left",va="center",fontsize=10,weight="bold")
+    return (f,(3.4,3.0))
+def bitki_saksi(liste):
+    """liste: [(boy(0-1), yaprak_renk, etiket, durum_metni)]"""
+    def f(ax):
+        n=len(liste); bos(ax,(-.8,n*2.2-1.2),(-1.9,2.3))
+        for i,(h,rk,e,d) in enumerate(liste):
+            x=i*2.2; P=matplotlib.patches
+            ax.add_patch(P.Polygon([(x-.6,-1.2),(x+.6,-1.2),(x+.45,-.3),(x-.45,-.3)][::-1] and [(x-.5,-1.2),(x+.5,-1.2),(x+.65,-.3),(x-.65,-.3)],fc="#c97c4a",ec="#7a4520"))
+            ax.add_patch(Rectangle((x-.65,-.38),1.3,.12,fc="#5d4037"))
+            H=.2+1.9*h; ax.plot([x,x],[-.3,-.3+H],c="#558b2f" if rk!="#e6d36b" else "#b8a33c",lw=2.5)
+            for j in range(int(1+h*4)):
+                yy=-.1+(H-.2)*(j+1)/(int(1+h*4)+.5); sg=1 if j%2 else -1
+                ax.add_patch(P.Ellipse((x+sg*.28,yy),.5,.2,angle=sg*25,fc=rk,ec="#33691e"))
+            ax.text(x,-1.55,e,ha="center",fontsize=9,weight="bold")
+            if d: ax.text(x,2.15,d,ha="center",fontsize=7.5)
+    return (f,(1.35*len(liste)+.3,2.3))
