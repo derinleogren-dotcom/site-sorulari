@@ -52,7 +52,7 @@ def merdiven_giris(x, y, rampa=False, serit=False):
 def V01():  # Okul girişi önce (yalnız merdiven) / sonra (rampa, tutamak, sarı hissedilebilir şerit)
     s = Sahne(1600, 760)
     panel(s, 20, 20, 770, 560, [k("okul", 385, 420, 380), merdiven_giris(300, 545)], arka="ap_okul_bahce")
-    panel(s, 810, 20, 770, 560, [k("okul", 385, 420, 380), f'<g transform="translate(0,0)">' + merdiven_giris(500, 545, True, False) + "</g>", rect(40, 548, 70, 12, SARI, sw=0)], arka="ap_okul_bahce")
+    panel(s, 810, 20, 770, 560, [k("gm_okul_rampa", 385, 548, 500)], arka="ap_okul_bahce")
     s.ekle(circle(65, 65, 28, P["beyaz"], sw=3), circle(855, 65, 28, P["beyaz"], sw=3))
     s.etiket_bandi(20, 600, 770, 140); s.etiket_bandi(810, 600, 770, 140); kaydet(s, OUT, K + "V01")
 
