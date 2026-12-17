@@ -625,3 +625,31 @@ def kanun_ciz(gelme=40,et=("Gelen ışın","Normal","Yansıyan ışın"),aci_et=
         if yansiyan and et[2]: ax.text(-sx+.1,sy+.12,et[2],ha="center",fontsize=10,fontweight="bold",color="#1565c0")
         if ayna_et: ax.text(2.4,-.2,ayna_et,fontsize=9,ha="center",va="center")
     return (f,(4,3))
+
+def ayna_ciz(tur="cukur",isin=True,et=None):
+    """Yandan ayna kesiti; soldan gelen paralel ışınlar. tur: duz|cukur|tumsek"""
+    def f(ax):
+        bos(ax,(-3.4,1.4),(-1.6,1.8))
+        ys=np.linspace(-1.2,1.2,50)
+        if tur=="duz": xs=np.zeros_like(ys)
+        elif tur=="cukur": xs=-.3*(ys/1.2)**2
+        else: xs=-.3*(1-(ys/1.2)**2)
+        ax.plot(xs,ys,color="#37474f",lw=4)
+        for yy in (-.8,0,.8):
+            xm=np.interp(yy,ys,xs)
+            if isin: ax.annotate("",(xm,yy),(-3,yy),arrowprops=dict(arrowstyle="-|>",color="#e53935",lw=1.6))
+            if isin==True:
+                if tur=="duz": ex,ey=-3,yy
+                elif tur=="cukur": ex,ey=-2.6,-yy*1.5
+                else: ex,ey=-3,yy*2.0
+                if yy==0: ex,ey=-3,0
+                ax.annotate("",(ex,ey) if tur!="duz" else (-2.2,yy+.15),(xm,yy),arrowprops=dict(arrowstyle="-|>",color="#1e88e5",lw=1.4,ls="--"))
+        if et: ax.text(.6,-1.5,et,ha="center",fontsize=11,fontweight="bold")
+    return (f,(3.4,2.4))
+
+def ayna_uclu(et=("K","L","M"),sira=("duz","cukur","tumsek"),isin=True):
+    def f(ax):
+        for k,(tr,e) in enumerate(zip(sira,et)):
+            sub=ax.inset_axes([k/3,0,1/3,1]); ayna_ciz(tr,isin,e)[0](sub)
+        ax.axis("off")
+    return (f,(8,2.4))
