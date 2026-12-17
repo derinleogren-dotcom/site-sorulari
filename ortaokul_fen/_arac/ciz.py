@@ -368,3 +368,22 @@ def duzenek(sira=("lamba","kucuk","buyuk"),et=None,isik=True,yukseklik=(0,0,0),m
             else: ax.add_patch(Circle((x,y),.2,fc="#ddd",ec="#666"))
             ax.text(x,-1.45,e,ha="center",fontsize=9,weight="bold")
     return (f,(5,1.9))
+def rota(noktalar,et=None,olcek="1 kare = 10 m",yd=True,gen=(4,3)):
+    """noktalar: [(x,y),...] kare ızgarada yol; yd: başlangıç-bitiş yer değiştirme oku (kesikli)"""
+    def f(ax):
+        xs=[p[0] for p in noktalar]; ys=[p[1] for p in noktalar]
+        x0,x1,y0,y1=min(xs)-1,max(xs)+1,min(ys)-1,max(ys)+1
+        ax.set_xlim(x0,x1); ax.set_ylim(y0,y1); ax.set_aspect("equal"); ax.set_xticks(range(x0,x1+1)); ax.set_yticks(range(y0,y1+1))
+        ax.grid(c="#ccc",lw=.8); ax.tick_params(labelbottom=False,labelleft=False,length=0)
+        cz=list(noktalar); kay=0
+        for i,(a,b) in enumerate(zip(noktalar,noktalar[1:])):
+            if i>0 and a[1]==b[1]==noktalar[i-1][1] and (b[0]-a[0])*(a[0]-noktalar[i-1][0])<0: kay-=.35
+            a2=(a[0],a[1]+(kay if i>0 and kay else 0)); b2=(b[0],b[1]+kay)
+            if kay and a2!=(cz[i][0],cz[i][1]): ax.plot([a[0],a2[0]],[cz[i][1],a2[1]],c="#c00",lw=1,ls=":")
+            ok(ax,a2,b2,c="#c00"); cz[i+1]=b2
+        if yd and noktalar[0]!=noktalar[-1]: ax.annotate("",xy=noktalar[-1],xytext=noktalar[0],arrowprops=dict(arrowstyle="-|>",ls="--",color="#246",lw=1.5))
+        noktalar_=noktalar
+        for i,p in enumerate(cz):
+            if et and i<len(et) and et[i]: ax.plot(*p,"o",c="k",ms=5); ax.text(p[0]+.15,p[1]+.15,et[i],fontsize=10,weight="bold")
+        ax.set_title(olcek,fontsize=8)
+    return (f,gen)
