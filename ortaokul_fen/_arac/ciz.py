@@ -717,3 +717,21 @@ def isik_birlesim(et=None,renk=True):
         L=et or {"Kırmızı":(0,1.2),"Yeşil":(-1.25,-.8),"Mavi":(1.25,-.8)}
         for t_,(x,y) in L.items(): ax.text(x,y,t_,color="white" if t_!="?" else "black",ha="center",fontsize=10,fontweight="bold",bbox=dict(fc="black",alpha=.35,ec="none") if t_!="?" else dict(fc="white",ec="black"))
     return (f,(3,3))
+
+RK={"kırmızı":"#e53935","yeşil":"#43a047","mavi":"#1e88e5","beyaz":"#ffffff","siyah":"#212121","sarı":"#fdd835","turuncu":"#fb8c00","mor":"#8e24aa","gri":"#9e9e9e"}
+def renk_yansima(cisim="kırmızı",gelen=("kırmızı","yeşil","mavi"),yansiyan=("kırmızı",),et=None,cisim_goster=True,goz=True):
+    """Soldan üstten gelen ışık renkleri cisme çarpar; yansıyanlar göze gider."""
+    def f(ax):
+        bos(ax,(-3.2,3.2),(-1.8,2.6))
+        fc=RK.get(cisim,"#bdbdbd") if cisim_goster else "#e0e0e0"
+        ax.add_patch(Rectangle((-1,-1.2),2,1.2,fc=fc,ec="#333",lw=1.5))
+        if not cisim_goster: ax.text(0,-.6,"?",ha="center",va="center",fontsize=16,fontweight="bold")
+        for k,c in enumerate(gelen):
+            x0=-2.9+k*.18; ax.annotate("",(-.3+k*.15,0),(x0,2.3-k*.08),arrowprops=dict(arrowstyle="-|>",color=RK[c] if c!="beyaz" else "#bdbdbd",lw=2.2))
+        for k,c in enumerate(yansiyan):
+            ax.annotate("",(2.5-k*.18,2.2-k*.08),(.3+k*.15,0),arrowprops=dict(arrowstyle="-|>",color=RK[c] if c!="beyaz" else "#bdbdbd",lw=2.2,ls="--"))
+        if goz:
+            from matplotlib.patches import Ellipse
+            ax.add_patch(Ellipse((2.8,2.35),.55,.32,fc="white",ec="#333")); ax.add_patch(Circle((2.8,2.35),.1,fc="#333"))
+        if et: ax.text(0,-1.6,et,ha="center",fontsize=10,fontweight="bold")
+    return (f,(3.6,2.6))
