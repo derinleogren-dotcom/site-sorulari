@@ -174,3 +174,27 @@ def hucreler(liste,gen=None):
             hucre_ciz(ax,i*5.6,0,tu,e)
             if b: ax.text(i*5.6,1.55,b,ha="center",fontsize=10,weight="bold")
     return (f,(gen or 3*len(liste),2.2))
+def duzey_ciz(ax,x,y,tur,s=1.0,renk="#e99"):
+    if tur=="hucre": ax.add_patch(Circle((x,y),.35*s,fc=renk,ec="k")); ax.add_patch(Circle((x,y),.12*s,fc="#a7c",ec="k"))
+    elif tur=="doku":
+        for i in range(4):
+            for j in range(3): ax.add_patch(Rectangle((x-.8*s+i*.4*s,y-.6*s+j*.4*s),.4*s,.4*s,fc=renk,ec="k",lw=.6)); ax.add_patch(Circle((x-.6*s+i*.4*s,y-.4*s+j*.4*s),.06*s,fc="#a7c"))
+    elif tur=="kalp":
+        t=np.linspace(0,2*np.pi,100); xx=16*np.sin(t)**3; yy=13*np.cos(t)-5*np.cos(2*t)-2*np.cos(3*t)-np.cos(4*t); ax.fill(x+xx*.045*s,y+yy*.045*s,fc="#d44",ec="k")
+    elif tur=="yaprak":
+        t=np.linspace(0,np.pi,50); ax.fill(np.concatenate([x-.9*s+1.8*s*t/np.pi,(x-.9*s+1.8*s*t/np.pi)[::-1]]),np.concatenate([y+.45*s*np.sin(t),(y-.45*s*np.sin(t))[::-1]]),fc="#5a5",ec="k"); ax.plot([x-.9*s,x+.9*s],[y,y],c="#264",lw=1)
+    elif tur=="mide":
+        t=np.linspace(-.3,np.pi+.3,60); ax.fill(x+.7*s*np.cos(t),y-.5*s*np.sin(t)*1.0,fc="#e9a",ec="k"); ax.plot([x-.65*s,x-.6*s],[y+.2*s,y+.7*s],c="k",lw=3)
+    elif tur=="sistem":
+        ax.plot([x,x],[y+.8*s,y-.8*s],c="#c33",lw=3); ax.plot([x-.5*s,x,x+.5*s],[y-.2*s,y+.3*s,y-.2*s],c="#c33",lw=2); ax.plot([x-.5*s,x-.5*s],[y-.2*s,y-.8*s],c="#33c",lw=2); ax.plot([x+.5*s,x+.5*s],[y-.2*s,y-.8*s],c="#33c",lw=2); duzey_ciz(ax,x,y+.3*s,"kalp",.25*s)
+    elif tur=="insan":
+        ax.add_patch(Circle((x,y+.6*s),.22*s,fc="#f2c9a0",ec="k")); ax.plot([x,x],[y+.38*s,y-.3*s],c="k",lw=2); ax.plot([x-.4*s,x,x+.4*s],[y,y+.2*s,y],c="k",lw=2); ax.plot([x-.3*s,x,x+.3*s],[y-.9*s,y-.3*s,y-.9*s],c="k",lw=2)
+    elif tur=="agac":
+        ax.add_patch(Rectangle((x-.1*s,y-.9*s),.2*s,.8*s,fc="#864",ec="k")); ax.add_patch(Circle((x,y+.3*s),.6*s,fc="#5a5",ec="k"))
+def duzeyler(turler,etiketler,oklu=True,renk="#e99"):
+    def f(ax):
+        n=len(turler); bos(ax,(-1.2,n*2.4-1.2),(-1.5,1.3))
+        for i,(tu,e) in enumerate(zip(turler,etiketler)):
+            duzey_ciz(ax,i*2.4,0,tu,renk=renk); ax.text(i*2.4,-1.35,e,ha="center",fontsize=9,weight="bold")
+            if oklu and i<n-1: ok(ax,(i*2.4+1.0,0),(i*2.4+1.4,0),c="#555")
+    return (f,(1.3*len(turler)+.4,1.7))
