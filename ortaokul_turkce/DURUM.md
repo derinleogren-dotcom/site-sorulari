@@ -250,3 +250,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.8.2.2 (hazırlıksız konuşma): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 19/20 → görsel tarifi düzeltildi; PDF ✓
 - T.8.2.3 (konuşma stratejileri): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
 - T.8.2.4 (konuşmada beden dili): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %60; kör çözüm 20/20; PDF ✓
+- T.8.2.5 (kelimeleri anlamına uygun kullanma): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
