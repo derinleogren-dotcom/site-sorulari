@@ -1,0 +1,146 @@
+# M.4.1.3.3 Çıkarma işleminin sonucunu tahmin eder, tahminini işlem sonucuyla karşılaştırır · 4. sınıf · 50 test + 15 OYSS
+import sys; sys.path.insert(0, '/mnt/project-files/ilkokul_havuz/_betikler')
+from sozel3 import S, O, derle
+SD = "Sayı doğrusu 3600'den 3800'e kadar onar çentiklenmiş; 3600, 3700 ve 3800 yazılı. 3680 mavi noktayla gösterilmiş."
+YL = "Üstte 6820 − 2390 işlemi var. Sol ok 7000 − 2000'e, sağ ok 6800 − 2400'e gidiyor; iki sonuç kutusu boş."
+BS = "Mavi tişörtlü Kerem'in yanında 5000 ₺ kartı var. Bisikletin etiketinde 2890 ₺ yazıyor. Kalan para için \"≈\" kutusu boş."
+TB = "Tabloda üç işlem var: 4712 − 1385, 8095 − 3910, 6504 − 2498. \"≈\" (tahmin) ve \"=\" (sonuç) sütunlarındaki altı hücre boş."
+AY = "Pembe tokalı Ayşe tahtaya \"7960 − 3120 ≈ 4000\" yazmış."
+OK = "Sayı doğrusu 3000'den 3500'e kadar ellişer çentiklenmiş. Turuncu nokta 3000'i (tahmin), mavi nokta 3327'yi (gerçek sonuç) gösteriyor; aralarındaki çift yönlü okun kutusu boş."
+KT = "Kitaplığın üstündeki kartta 4850 kitap yazıyor. Masadaki kitap yığınının kartında − 1975 yazıyor. \"≈\" kutusu boş."
+BN = "Sayı doğrusu 0'dan 6000'e kadar biner çentikli. Mavi bant 2000-3000, yeşil bant 3000-4000, turuncu bant 4000-5000 arasını gösteriyor. Üstte 5210 − 1890 kartı var."
+KY = "Ortada 6380 − 2970 kartı var. Soldaki Kerem'in altında \"≈ 3000\", sağdaki Yusuf'un altında \"≈ 3400\" yazıyor. Sonuç kutusu boş."
+DG = "Dağın zirvesinde 3916 m, yamaçtaki bayraklı noktada 1780 m yazıyor. Kalan yükseklik için \"≈\" kutusu boş."
+q = lambda c, s: c + "<br><b>" + s + "</b>"
+T = [
+# K1 yüzlükle tahmin (7)
+S('K1 · yüzlükle', 'kolay', 'görsel', q(SD, "Mavi noktadaki sayı en yakın yüzlüğe yuvarlanırsa hangi sayı olur?"),
+  '3700', [('3600', '3680, 3700\'e daha yakın.'), ('3800', '3680 &lt; 3750.'), ('3680', 'Yuvarlanınca onlar 0 olur.')], '3680 ≈ 3700.', gorsel='V01'),
+S('K1 · yüzlükle', 'kolay', 'görsel', q(YL, "Sağ okun sonuç kutusuna hangi sayı yazılmalıdır?"),
+  '4400', [('5000', 'Bu sol okun sonucu.'), ('4430', 'Bu gerçek sonuç.'), ('4200', '6800 − 2400 = 4400.')], '6800 − 2400.', gorsel='V02'),
+S('K1 · yüzlükle', 'kolay', 'metin', "<b>890 − 310 işleminin sonucu en yakın yüzlüklerle tahmin edilirse kaç bulunur?</b>",
+  '600', [('500', '900 − 300 = 600.'), ('580', 'Bu gerçek sonuç.'), ('700', '900 − 300 = 600.')], '900 − 300.'),
+S('K1 · yüzlükle', 'orta', 'görsel', q(KY, "Yusuf tahminini nasıl yapmıştır?"),
+  'Sayıları en yakın yüzlüğe yuvarlamıştır.', [('Sayıları en yakın bine yuvarlamıştır.', 'Bu 3000 verir.'), ('Sayıları yuvarlamamıştır.', 'Gerçek sonuç 3410.'), ('Sayıları en yakın onluğa yuvarlamıştır.', 'Bu 6380 − 2970 = 3410 verir.')], '6400 − 3000 = 3400.', gorsel='V09'),
+S('K1 · yüzlükle', 'orta', 'metin', "<b>5340 − 2160 işleminin sonucu en yakın yüzlüklerle tahmin edilirse kaç bulunur?</b>",
+  '3100', [('3200', '5300 − 2200 = 3100.'), ('3000', 'Bu bine yuvarlama.'), ('3180', 'Bu gerçek sonuç.')], '5300 − 2200.'),
+S('K1 · yüzlükle', 'zor', 'görsel', q(TB, "Üçüncü satırdaki işlem en yakın yüzlüklerle tahmin edilirse tahmin ile gerçek sonuç arasındaki fark kaç olur?"),
+  '6', [('0', '6500 − 2500 = 4000; gerçek 4006.'), ('4', '4006 − 4000 = 6.'), ('94', '4006 − 4000 = 6.')], '4006 − 4000.', gorsel='V04'),
+S('K1 · yüzlükle', 'zor', 'metin', "<b>Hangi işlemin en yakın yüzlüklerle yapılan tahmini 2500'dür?</b>",
+  '4760 − 2290', [('4740 − 2260', '4700 − 2300 = 2400.'), ('4860 − 2290', '4900 − 2300 = 2600.'), ('4760 − 2350', '4800 − 2400 = 2400.')], '4800 − 2300 = 2500.'),
+# K2 binlikle tahmin (7)
+S('K2 · binlikle', 'kolay', 'görsel', q(YL, "Sol okun sonuç kutusuna hangi sayı yazılmalıdır?"),
+  '5000', [('4400', 'Bu sağ okun sonucu.'), ('9000', 'Çıkarma.'), ('4000', '7000 − 2000 = 5000.')], '7000 − 2000.', gorsel='V02'),
+S('K2 · binlikle', 'kolay', 'görsel', q(BS, "Kerem bisikleti alırsa yaklaşık kaç lirası kalır? (En yakın binlerle)"),
+  '2000', [('3000', '2890 ≈ 3000; 5000 − 3000.'), ('2110', 'Bu gerçek sonuç.'), ('8000', 'Çıkarma.')], '5000 − 3000 = 2000.', gorsel='V03'),
+S('K2 · binlikle', 'kolay', 'görsel', q(DG, "Kalan yükseklik en yakın binlerle tahmin edilirse kaç m bulunur?"),
+  '2000', [('3000', '4000 − 2000 = 2000.'), ('2136', 'Bu gerçek sonuç.'), ('1000', '1780 ≈ 2000.')], '4000 − 2000.', gorsel='V10'),
+S('K2 · binlikle', 'orta', 'görsel', q(KT, "Masadaki kitaplar çıkarılınca kalan kitap sayısı en yakın binlerle tahmin edilirse kaç bulunur?"),
+  '3000', [('2000', '4850 ≈ 5000.'), ('2875', 'Bu gerçek sonuç.'), ('4000', '5000 − 2000 = 3000.')], '5000 − 2000.', gorsel='V07'),
+S('K2 · binlikle', 'orta', 'görsel', q(AY, "Ayşe'nin işleminin en yakın binlerle doğru tahmini kaçtır?"),
+  '5000', [('4000', '7960 ≈ 8000.'), ('4840', 'Bu gerçek sonuç.'), ('6000', '8000 − 3000 = 5000.')], '8000 − 3000.', gorsel='V05'),
+S('K2 · binlikle', 'orta', 'metin', "<b>9120 − 4870 işleminin sonucu en yakın binlerle tahmin edilirse kaç bulunur?</b>",
+  '4000', [('5000', '4870 ≈ 5000.'), ('4250', 'Bu gerçek sonuç.'), ('3000', '9000 − 5000 = 4000.')], '9000 − 5000.'),
+S('K2 · binlikle', 'zor', 'görsel', q(KY, "Kerem'in tahmini gerçek sonuçtan kaç eksiktir?"),
+  '410', [('10', 'Bu Yusuf\'un farkı.'), ('400', '3410 − 3000 = 410.'), ('3410', 'Fark sorulmuş.')], '6380 − 2970 = 3410.', gorsel='V09'),
+# K4 karşılaştırma (8)
+S('K4 · karşılaştırma', 'kolay', 'görsel', q(OK, "Çift yönlü okun kutusuna hangi sayı yazılmalıdır?"),
+  '327', [('3327', 'Fark yazılır.'), ('273', '3327 − 3000 = 327.'), ('300', '3327 − 3000 = 327.')], '3327 − 3000.', gorsel='V06'),
+S('K4 · karşılaştırma', 'orta', 'görsel', q(OK, "Hangisi doğrudur?"),
+  'Tahmin gerçek sonuçtan küçüktür.', [('Tahmin gerçek sonuçtan büyüktür.', '3000 &lt; 3327.'), ('Tahmin gerçek sonuca eşittir.', 'Fark 327.'), ('Gerçek sonuç 3000\'dir.', 'Gerçek sonuç mavi nokta.')], '3000 &lt; 3327.', gorsel='V06'),
+S('K4 · karşılaştırma', 'orta', 'görsel', q(YL, "Hangi okun tahmini gerçek sonuca daha yakındır?"),
+  'sağ ok', [('sol ok', '5000 − 4430 = 570; 4430 − 4400 = 30.'), ('İkisi eşit yakın', '30 ≠ 570.'), ('Hiçbiri; ikisi de 1000 uzak', 'Farklar 570 ve 30.')], 'Gerçek 4430.', gorsel='V02'),
+S('K4 · karşılaştırma', 'zor', 'görsel', q(YL, "Gerçek sonuç ile sol okun tahmini arasındaki fark kaçtır?"),
+  '570', [('30', 'Bu sağ okla fark.'), ('430', '5000 − 4430 = 570.'), ('670', '5000 − 4430 = 570.')], '5000 − 4430.', gorsel='V02'),
+S('K4 · karşılaştırma', 'orta', 'görsel', q(BS, "Kerem'in gerçekte kalan parası, binlerle yapılan tahminden kaç fazladır?"),
+  '110', [('10', '2110 − 2000 = 110.'), ('210', '2110 − 2000 = 110.'), ('890', '2110 − 2000 = 110.')], '5000 − 2890 = 2110.', gorsel='V03'),
+S('K4 · karşılaştırma', 'zor', 'görsel', q(DG, "Gerçek kalan yükseklik ile tahmin arasındaki fark kaç metredir?"),
+  '136', [('236', '2136 − 2000 = 136.'), ('220', '2136 − 2000 = 136.'), ('36', '2136 − 2000 = 136.')], '3916 − 1780 = 2136.', gorsel='V10'),
+S('K4 · karşılaştırma', 'kolay', 'metin', "<b>Ece 802 − 398 için 400 tahmin etti, gerçek sonucu 404 buldu. Hangisi doğrudur?</b>",
+  'Tahmini gerçek sonuca çok yakındır.', [('Tahmini gerçek sonuçtan büyüktür.', '400 &lt; 404.'), ('Gerçek sonucu yanlıştır.', '802 − 398 = 404.'), ('Tahmini 100 eksiktir.', 'Fark 4.')], 'Fark 4.'),
+S('K4 · karşılaştırma', 'zor', 'görsel', q(KT, "Gerçek kalan kitap sayısı ile binlerle yapılan tahmin arasındaki fark kaçtır?"),
+  '125', [('25', '3000 − 2875 = 125.'), ('875', '3000 − 2875 = 125.'), ('225', '3000 − 2875 = 125.')], '4850 − 1975 = 2875.', gorsel='V07'),
+# K5 aralık-bant (5)
+S('K5 · aralık', 'kolay', 'görsel', q(BN, "Karttaki işlemin sonucu hangi renkli bantta yer alır?"),
+  'yeşil', [('mavi', '3320, 2000-3000 arasında değil.'), ('turuncu', '3320 &lt; 4000.'), ('Hiçbiri', '3320 yeşil bantta.')], '5210 − 1890 = 3320.', gorsel='V08'),
+S('K5 · aralık', 'orta', 'görsel', q(BN, "Karttaki eksilen (5210) 1000 artırılırsa sonuç hangi bantta olur?"),
+  'turuncu', [('yeşil', '6210 − 1890 = 4320.'), ('mavi', 'Sonuç artar.'), ('Bant dışında', '4320, 4000-5000 arasında.')], '4320.', gorsel='V08'),
+S('K5 · aralık', 'zor', 'görsel', q(BN, "Karttaki çıkan sayının yerine hangisi yazılırsa sonuç mavi banttadır?"),
+  '2500', [('1500', '5210 − 1500 = 3710: yeşil.'), ('1000', '4210: turuncu.'), ('1890', '3320: yeşil.')], '5210 − 2500 = 2710.', gorsel='V08'),
+S('K5 · aralık', 'orta', 'metin', "<b>4▢▢▢ − 2▢▢▢ işleminin sonucu hangisi olamaz?</b>".replace('olamaz', '<u>olamaz</u>'),
+  '3200', [('1001', 'ör. 4000 − 2999.'), ('2500', 'ör. 4500 − 2000.'), ('2999', 'ör. 4999 − 2000.')], 'En çok 4999 − 2000 = 2999.'),
+S('K5 · aralık', 'zor', 'metin', "<b>Bir sayı 6000 ile 7000 arasında, diğeri 2000 ile 3000 arasındadır. Büyükten küçük çıkarılınca sonuç hangi aralıkta olur?</b>",
+  '3000 ile 5000 arası', [('4000 ile 5000 arası', 'ör. 6100 − 2900 = 3200.'), ('3000 ile 4000 arası', 'ör. 6900 − 2100 = 4800.'), ('2000 ile 3000 arası', 'En az 3000 civarı.')], '6000 − 3000 ile 7000 − 2000 arası.'),
+# K6 hata (5)
+S('K6 · hata', 'kolay', 'görsel', q(AY, "Ayşe'nin tahmini için hangisi doğrudur?"),
+  'Yanlıştır; tahmin yaklaşık 5000 olmalı.', [('Doğrudur.', 'Gerçek 4840; 4000 uzak.'), ('Yanlıştır; 3000 olmalı.', '8000 − 3000 = 5000.'), ('Doğrudur; tahmin hep küçük olur.', 'Tahmin gerçeğe yakın olmalı.')], '8000 − 3000 = 5000.', gorsel='V05'),
+S('K6 · hata', 'orta', 'görsel', q(AY, "Ayşe sayıları nasıl ele almış olabilir?"),
+  'Binler basamağını alıp gerisini atmış: 7000 − 3000.', [('En yakın bine yuvarlamış.', 'Bu 8000 − 3000 verir.'), ('En yakın yüzlüğe yuvarlamış.', 'Bu 8000 − 3100 = 4900 verir.'), ('Sayıları yukarı yuvarlamış.', 'Bu 8000 − 4000 verir.')], '7000 − 3000 = 4000.', gorsel='V05'),
+S('K6 · hata', 'zor', 'görsel', q(AY, "Gerçek sonuç, Ayşe'nin tahmininden kaç fazladır?"),
+  '840', [('160', '4840 − 4000 = 840.'), ('960', '7960 − 3120 = 4840.'), ('1000', '4840 − 4000 = 840.')], '4840 − 4000.', gorsel='V05'),
+S('K6 · hata', 'orta', 'metin', "<b>Can 6140 − 2860 işlemini en yakın yüzlüklerle tahmin ederken 6100 − 2800 = 3300 yazdı. Can'ın hatası nedir?</b>",
+  '2860\'ı 2900\'e yuvarlamalıydı; tahmin 3200 olur.', [('Hata yoktur.', '2860 ≈ 2900.'), ('6140\'ı 6200\'e yuvarlamalıydı.', '6140 ≈ 6100.'), ('Bine yuvarlamalıydı.', 'Yüzlükle tahmin istendi; yuvarlama yanlış.')], '6100 − 2900 = 3200.'),
+S('K6 · hata', 'zor', 'metin', "<b>Elif 5020 − 1980 için 3000 tahmin etti ve gerçek sonucu 4040 buldu. Elif'e ne söylenmelidir?</b>",
+  'Tahmin 3000\'e yakın; 4040 yanlış, doğru sonuç 3040.', [('Tahmini yanlış; 4000 olmalı.', '5000 − 2000 = 3000.'), ('İkisi de doğru.', '4040 tahminden çok uzak.'), ('Gerçek sonuç 3960.', '5020 − 1980 = 3040.')], 'Tahmin hatayı yakalamaya yarar.'),
+# K7 tablo (5)
+S('K7 · tablo', 'kolay', 'görsel', q(TB, "Birinci satırın \"≈\" hücresine en yakın binlerle yapılan tahmin yazılırsa hangi sayı yazılır?"),
+  '4000', [('3000', '5000 − 1000 = 4000.'), ('3327', 'Bu gerçek sonuç.'), ('6000', 'Çıkarma.')], '4712 ≈ 5000, 1385 ≈ 1000.', gorsel='V04'),
+S('K7 · tablo', 'orta', 'görsel', q(TB, "İkinci satırın \"=\" hücresine hangi sayı yazılmalıdır?"),
+  '4185', [('4285', '8095 − 3910 = 4185.'), ('5815', 'Bozma yapılmalı.'), ('4175', '8095 − 3910 = 4185.')], '8095 − 3910.', gorsel='V04'),
+S('K7 · tablo', 'zor', 'görsel', q(TB, "Satırlar en yakın yüzlüklerle tahmin edilirse hangi satırda tahmin gerçek sonuçtan büyük olur?"),
+  'ikinci satır', [('birinci satır', '4700 − 1400 = 3300 &lt; 3327.'), ('üçüncü satır', '6500 − 2500 = 4000 &lt; 4006.'), ('Hiçbirinde', '8100 − 3900 = 4200 &gt; 4185.')], '4200 &gt; 4185.', gorsel='V04'),
+S('K7 · tablo', 'orta', 'görsel', q(SD, "3680 − 1290 işleminin en yakın yüzlüklerle tahmini kaçtır?"),
+  '2400', [('2300', '3700 − 1300 = 2400.'), ('2390', 'Bu gerçek sonuç.'), ('2000', 'Bu bine yuvarlama.')], '3700 − 1300.', gorsel='V01'),
+S('K7 · tablo', 'kolay', 'metin', "<b>Hangi işlemin sonucu yaklaşık 500'dür?</b>",
+  '812 − 298', [('812 − 98', 'Yaklaşık 700.'), ('612 − 398', 'Yaklaşık 200.'), ('912 − 198', 'Yaklaşık 700.')], '800 − 300 = 500.'),
+# K8 strateji (5)
+S('K8 · strateji', 'kolay', 'görsel', q(KY, "İşlemin gerçek sonucu kaçtır?"),
+  '3410', [('3400', 'Bu Yusuf\'un tahmini.'), ('3000', 'Bu Kerem\'in tahmini.'), ('3510', '6380 − 2970 = 3410.')], '6380 − 2970.', gorsel='V09'),
+S('K8 · strateji', 'orta', 'görsel', q(SD, "Mavi noktadaki sayı neden 3600'e değil 3700'e yuvarlanır?"),
+  '3700\'e 20, 3600\'e 80 birim uzaktır.', [('Onlar basamağı 5\'ten küçüktür.', 'Onlar 8.'), ('Birler basamağı 0\'dır.', 'Yüzlüğe yuvarlarken onlara bakılır.'), ('Hep yukarı yuvarlanır.', 'Onlar 5\'ten küçükse aşağı.')], '80 &gt; 20.', gorsel='V01'),
+S('K8 · strateji', 'zor', 'görsel', q(BS, "Kerem \"Tahminim 2000 ₺, o yüzden 2100 ₺'lik bir kask da alabilirim.\" diyor. Kerem'e ne söylenmelidir?"),
+  'Gerçekte 2110 ₺ kalır; kaskı alabilir ama tahmine göre karar vermemeli.', [('Haklısın; tahmin kesindir.', 'Tahmin yaklaşık değerdir.'), ('Kaskı alamaz; 2000 &lt; 2100.', 'Gerçekte 2110 ₺ kalır.'), ('Hiç parası kalmaz.', '5000 − 2890 = 2110.')], '2110 &gt; 2100.', gorsel='V03'),
+S('K8 · strateji', 'orta', 'metin', "<b>Bir depoda 3020 kg pirinç vardı; 980 kg satıldı. Kalanı zihinden en kolay nasıl tahmin edilir?</b>",
+  '3000 − 1000 = 2000', [('3020 − 900 = 2120', '980 ≈ 1000.'), ('4000 − 1000 = 3000', '3020 ≈ 3000.'), ('3000 + 1000 = 4000', 'Çıkarma.')], 'Gerçek 2040.'),
+S('K8 · strateji', 'zor', 'metin', "<b>2504 − 1497 işlemi en yakın yüzlüklerle tahmin edildiğinde tahmin gerçek sonuçtan kaç farklı çıkar?</b>",
+  '7', [('3', '2500 − 1500 = 1000; gerçek 1007.'), ('0', 'Gerçek 1007.'), ('93', '1007 − 1000 = 7.')], '1007 − 1000.'),
+# K9 bağlam (4)
+S('K9 · bağlam', 'kolay', 'görsel', q(KT, "Masadaki kitaplar çıkarılınca gerçekte kaç kitap kalır?"),
+  '2875', [('3000', 'Bu tahmin.'), ('2975', '4850 − 1975 = 2875.'), ('3125', '4850 − 1975 = 2875.')], '4850 − 1975.', gorsel='V07'),
+S('K9 · bağlam', 'kolay', 'görsel', q(DG, "Bayraklı noktadan zirveye gerçekte kaç metre vardır?"),
+  '2136', [('2000', 'Bu tahmin.'), ('2236', '3916 − 1780 = 2136.'), ('5696', 'Çıkarma.')], '3916 − 1780.', gorsel='V10'),
+S('K9 · bağlam', 'zor', 'görsel', q(BS, "Bisikletin fiyatı 1000 ₺ indirime girerse Kerem'e kalan para yaklaşık kaç lira olur? (En yakın binlerle)"),
+  '3000', [('2000', 'Bisiklet 1890 ≈ 2000; 5000 − 2000.'), ('4000', '5000 − 2000 = 3000.'), ('3110', 'Bu gerçek sonuç.')], '5000 − 2000 = 3000.', gorsel='V03'),
+S('K9 · bağlam', 'orta', 'metin', "<b>Bir stadyumda 7850 kişi vardı; maç bitmeden 2150 kişi çıktı. Stadyumda yaklaşık kaç kişi kaldı? (En yakın binlerle)</b>",
+  '6000', [('5000', '8000 − 2000 = 6000.'), ('5700', 'Bu gerçek sonuç.'), ('10 000', 'Çıkarma.')], '8000 − 2000.'),
+# K3 olumsuz (3)
+S('K3 · olumsuz', 'kolay', 'görsel', q(OK, "Hangisi <u>yanlıştır</u>?"),
+  'Gerçek sonuç tahminden küçüktür.', [('Tahmin 3000\'dir.', 'Doğru.'), ('Gerçek sonuç 3327\'dir.', 'Doğru.'), ('Aradaki fark 327\'dir.', 'Doğru.')], '3327 &gt; 3000.', gorsel='V06'),
+S('K3 · olumsuz', 'zor', 'görsel', q(DG, "Hangisi kalan yüksekliğin tahmini olarak <u>uygun değildir</u>?"),
+  '1000 m', [('2000 m', 'Binlerle tahmin.'), ('2100 m', 'Yüzlüklerle: 3900 − 1800.'), ('2140 m', 'Onluklarla: 3920 − 1780.')], 'Gerçek 2136; 1000 çok uzak.', gorsel='V10'),
+S('K3 · olumsuz', 'zor', 'metin', "<b>Hangi işlemin en yakın binlerle tahmini 3000 <u>değildir</u>?</b>",
+  '5600 − 2400', [('5400 − 2400', '5000 − 2000.'), ('4800 − 1700', '5000 − 2000.'), ('6200 − 3100', '6000 − 3000.')], '6000 − 2000 = 4000.'),
+S('K4 · karşılaştırma', 'orta', 'görsel', q(OK, "Tahmin yüzlüklerle yapılıp 3300 bulunsaydı gerçek sonuçla fark kaç olurdu?"),
+  '27', [('327', 'Bu 3000 ile fark.'), ('73', '3327 − 3300 = 27.'), ('127', '3327 − 3300 = 27.')], '3327 − 3300.', gorsel='V06'),
+]
+O_ = [
+O('sayı doğrusu', 'kolay', SD, [("3680'i en yakın yüzlüğe yuvarla.", 2, '3700', 'Doğru 2 p.'), ("3680 − 1290'ı tahmin et.", 2, '3700 − 1300 = 2400', 'Doğru 2 p.')], gorsel='V01'),
+O('iki yol', 'kolay', YL, [("İki okun sonuçlarını yaz.", 2, '5000 ve 4400', 'Her doğru 1 p.'), ("Gerçek sonucu bul.", 2, '4430', 'Doğru 2 p.')], gorsel='V02'),
+O('bisiklet', 'kolay', BS, [("Kalan parayı tahmin et.", 2, '5000 − 3000 = 2000', 'Doğru 2 p.'), ("Gerçek kalanı bul.", 2, '2110', 'Doğru 2 p.')], gorsel='V03'),
+O('kitaplar', 'kolay', KT, [("Kalan kitapları tahmin et.", 2, '3000', 'Doğru 2 p.'), ("Gerçek sonucu bul ve karşılaştır.", 2, '2875; tahmin 125 fazla', 'Sonuç 1 p, karşılaştırma 1 p.')], gorsel='V07'),
+O('dağ', 'kolay', DG, [("Kalan yüksekliği tahmin et.", 2, '2000', 'Doğru 2 p.'), ("Gerçek sonucu bul.", 2, '2136', 'Doğru 2 p.')], gorsel='V10'),
+O('tablo', 'orta', TB, [("Tahmin sütununu yüzlüklerle doldur.", 3, '3300, 4200, 4000', 'Her doğru 1 p.'), ("Sonuç sütununu doldur.", 1, '3327, 4185, 4006', 'Üçü doğruysa 1 p.')], gorsel='V04'),
+O('Ayşe', 'orta', AY, [("Ayşe'nin tahminini değerlendir.", 2, 'Uygun değil; 5000 olmalı.', 'Uygun 2 p.'), ("Gerçek sonucu bul.", 2, '4840', 'Doğru 2 p.')], gorsel='V05'),
+O('fark', 'orta', OK, [("Ok kutusuna farkı yaz.", 2, '327', 'Doğru 2 p.'), ("Daha yakın bir tahmin nasıl yapılır?", 2, 'Yüzlüklerle yuvarlamak: 4700 − 1400 = 3300', 'Uygun 2 p.')], gorsel='V06'),
+O('bantlar', 'orta', BN, [("Sonuç hangi bantta?", 2, 'yeşil', 'Doğru 2 p.'), ("İşlemi yaparak kontrol et.", 2, '3320', 'Doğru 2 p.')], gorsel='V08'),
+O('kim yakın', 'orta', KY, [("Gerçek sonucu bul.", 2, '3410', 'Doğru 2 p.'), ("Kimin tahmini daha yakın? Açıkla.", 2, 'Yusuf; fark 10.', 'Uygun 2 p.')], gorsel='V09'),
+O('bütçe', 'zor', "Okulun 6000 ₺ bütçesi var. 2480 ₺'lik bir projeksiyon alınacak.", [("Kalan parayı tahmin et.", 2, '6000 − 2500 = 3500', 'Uygun 2 p.'), ("Gerçek kalanı bul ve tahminle karşılaştır.", 2, '3520; 20 fark', 'Sonuç 1 p, karşılaştırma 1 p.')]),
+O('iki tahmin', 'zor', "Ece 7350 − 2680 işlemini iki farklı yolla tahmin edecek.", [("Binlerle ve yüzlüklerle tahmin et.", 2, '7000 − 3000 = 4000; 7400 − 2700 = 4700', 'Her doğru 1 p.'), ("Gerçek sonucu bul; hangisi yakın?", 2, '4670; yüzlükle tahmin', 'Uygun 2 p.')]),
+O('hata yakala', 'zor', "Can 8020 − 3990 = 5030 buldu.", [("Tahminle kontrol et.", 2, '8000 − 4000 = 4000; 5030 çok uzak', 'Uygun 2 p.'), ("Doğru sonucu bul.", 2, '4030', 'Doğru 2 p.')]),
+O('oluştur', 'zor', "Tahmini 2000 olan bir çıkarma işlemi yazılacak.", [("Dört basamaklı iki sayıyla bir işlem yaz.", 2, 'ör. 4120 − 1980', 'Uygun 2 p.'), ("Gerçek sonucu bul ve tahminle karşılaştır.", 2, 'ör. 2140; 140 fark', 'Uygun 2 p.')]),
+O('yol', 'zor', "Bir otobüs 4560 km'lik yolun 1890 km'sini gitti.", [("Kalan yolu tahmin et.", 2, '4600 − 1900 = 2700 ya da 5000 − 2000 = 3000', 'Uygun 2 p.'), ("Gerçek kalanı bul.", 2, '2670', 'Doğru 2 p.')]),
+]
+derle(kod='M.4.1.3.3', cikti='Doğal sayılarla yapılan çıkarma işleminin sonucunu tahmin eder, tahminini işlem sonucuyla karşılaştırır.',
+      ders='Matematik', ders_kod='matematik', ders_klasor='matematik_ilk', konu='Çıkarma işlemi', T=T, O_=O_, seed=41133,
+      gorsel_hedef=0.65, sinif=4, gorsel_max=4,
+      not_='Çıkarmada yüzlük/binlikle tahmin, tahmin-sonuç karşılaştırma, aralık bantları, tahminle hata yakalama, bağlam. Görseller vektör (gorseller/matematik_ilk/4/M.4.1.3.3).')
