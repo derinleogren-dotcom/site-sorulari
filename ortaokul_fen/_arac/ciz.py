@@ -1152,3 +1152,40 @@ def model_ciz(durumlar,et=None):
             if et: ax.text(x0,-3.3,et[i],ha="center",fontsize=12,weight="bold")
         bos(ax,(-2.2,4.6*len(durumlar)-2.4),(-3.7,3.2))
     return (f,(2.5*len(durumlar),3.0))
+BS_POS={"bobrek":(-1.5,3.0),"ureter":(-.95,1.6),"kese":(0,.35),"uretra":(0,-.55),"atar":(-.12,3.8),"toplar":(.25,3.8)}
+def bosaltim_sema(et,damar=True):
+    def f(ax):
+        from matplotlib.patches import Ellipse
+        if damar:
+            ax.plot([-.12,-.12],[4.6,.9],c="#e53935",lw=5); ax.plot([.25,.25],[4.6,.9],c="#1e88e5",lw=5)
+            for s in (-1,1): ax.plot([-.12,s*1.2],[3.15,3.15],c="#e53935",lw=2.5); ax.plot([.25,s*1.2],[2.85,2.85],c="#1e88e5",lw=2.5)
+        for s in (-1,1):
+            ax.add_patch(Ellipse((s*1.5,3.0),1.0,1.7,fc="#a1887f",ec="#4e342e",lw=1.5)); ax.add_patch(Ellipse((s*1.15,3.0),.3,.6,fc="#ffe0b2",ec="#4e342e"))
+            ax.plot([s*1.1,s*.9,s*.35],[2.7,1.6,.6],c="#f9a825",lw=3)
+        ax.add_patch(Ellipse((0,.3),1.1,.9,fc="#fff59d",ec="#f9a825",lw=1.5)); ax.plot([0,0],[-.15,-.9],c="#f9a825",lw=3)
+        for k,lab in et.items():
+            x,y=BS_POS[k]; sag=k in("kese","uretra","toplar")
+            if k=="ureter": x,y=-.92,1.6
+            tx=2.7 if sag else -2.7
+            ax.plot([x,tx-(.1 if sag else -.1)],[y,y],c="#555",lw=.8); ax.plot(x,y,"o",ms=3,c="#333")
+            ax.text(tx,y,lab,ha="left" if sag else "right",va="center",fontsize=10,weight="bold")
+        ax.set_xlim(-5,5); ax.set_ylim(-1.1,4.8); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(4.0,2.6))
+def atik_organ(organlar,et=None,atik=None):
+    """organlar: listesi ('bobrek','deri','akciger','karaciger','kalin'); basit ikonlarla yan yana"""
+    def f(ax):
+        from matplotlib.patches import Ellipse, Rectangle, Polygon
+        for i,o in enumerate(organlar):
+            x=i*2.6
+            if o=="bobrek": ax.add_patch(Ellipse((x,0),1.0,1.6,fc="#a1887f",ec="#4e342e"))
+            elif o=="deri":
+                ax.add_patch(Rectangle((x-.9,-.6),1.8,1.0,fc="#ffccbc",ec="#bf360c"))
+                for d in (-.5,0,.5): ax.add_patch(Circle((x+d,.6),.12,fc="#4fc3f7",ec="none"))
+            elif o=="akciger":
+                for s in (-1,1): ax.add_patch(Ellipse((x+s*.45,0),.75,1.5,fc="#f8bbd0",ec="#ad1457"))
+            elif o=="karaciger": ax.add_patch(Polygon([(x-1,.6),(x+1,.4),(x+.3,-.6),(x-.9,-.5)],closed=True,fc="#8d6e63",ec="#4e342e"))
+            elif o=="kalin": ax.plot([x-.8,x-.8,x+.8,x+.8],[-.7,.6,.6,-.7],c="#ad1457",lw=10); ax.plot([x-.8,x-.8,x+.8,x+.8],[-.7,.6,.6,-.7],c="#f8bbd0",lw=7)
+            if et: ax.text(x,-1.25,et[i],ha="center",fontsize=11,weight="bold")
+            if atik: ax.text(x,1.25,atik[i],ha="center",fontsize=9,bbox=dict(fc="#fffde7",ec="#999"))
+        bos(ax,(-1.4,2.6*len(organlar)-1.2),(-1.6,1.7))
+    return (f,(1.7*len(organlar),2.2))
