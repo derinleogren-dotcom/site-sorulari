@@ -41,6 +41,7 @@
 | 5 · T.O.5.11 (sınıflandırma) | test01 (20) + OYSS01 (5) | 13 mantık, en çok %20, görsel %90; G01; kör çözüm 20/20 ✓ (S12 kutu kuralları köke yazıldı, S15 netleştirildi); PDF ✓. Üretici: `gen5/o11_testler.py` + `gen5/ortak5.py` |
 | 5 · T.O.5.13 (hikâye unsurları) | test01 (20) + OYSS01 (5) | 15 mantık, en çok %10, görsel %85; G01; kör çözüm 20/20 ✓ (şema kişileri köke yazıldı); PDF ✓ |
 | 5 · T.O.5.16 (metnin bölümleri) | test01 (20) + OYSS01 (5) | 13 mantık, en çok %10, görsel %75; kör çözüm 19/20, S1 çeldiricileri netleştirildi; PDF ✓ |
+| 5 · T.O.5.17 (şiirin biçimi) | test01 (20) + OYSS01 (5) | 16 mantık, en çok %10, görsel %65; kör çözüm 19/20, S2 çeldiricisi ve S10 uyağı düzeltildi; PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
