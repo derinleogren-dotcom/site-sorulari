@@ -49,6 +49,7 @@
 | 5 · T.Y.5.5 (yaratıcı yazı) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %70; G01; kör çözüm 19/20 (S14 çözücü hatası; sayısal şıklar artık 1-2-3-4 sabit sırada); PDF ✓ |
 | 5 · T.Y.5.8 (bakış açısıyla yeniden ifade) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %70; kör çözüm 20/20 ✓; PDF ✓ |
 | 5 · T.Y.5.15 (bağlantı ifadeleri) | test01 (20) + OYSS01 (5) | 16 mantık, en çok %20, görsel %60; kör çözüm 19/20, S7 şıkları düzeltildi; PDF ✓ |
+| 5 · T.Y.5.16 (yazım ve noktalama) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %60; kör çözüm 19/20, S1 çeldiricisi ve S18 (seslenme virgülü) düzeltildi; PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
