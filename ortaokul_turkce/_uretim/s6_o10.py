@@ -1,7 +1,7 @@
 """6 · T.O.6.10 · Okuduklarını karşılaştırabilme · Test 01 (20) + OYSS 01 (5)."""
 import sys; sys.path.insert(0, "/mnt/project-files/ortaokul_turkce/_calisma/gen5")
 from ortak5 import *
-K = "T.O.6.10"; MET = "Okuduklarını karşılaştırabilme"
+K = "T.O.6.10"; MET = "Metin içi karşılaştırma yapabilme"
 H = "2. Tema Bağımsızlık Yolu · 6-12. hafta · karşılaştırma"
 GK = "/mnt/project-files/gorseller/turkce/6/T.O.6.10/"
 ETIKETLI = {"V01": None, "V03": None, "V06": None}

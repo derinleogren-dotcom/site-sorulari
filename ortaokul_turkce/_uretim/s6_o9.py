@@ -1,7 +1,7 @@
 """6 · T.O.6.9 · Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme · Test 01 (20) + OYSS 01 (5)."""
 import sys; sys.path.insert(0, "/mnt/project-files/ortaokul_turkce/_calisma/gen5")
 from ortak5 import *
-K = "T.O.6.9"; MET = "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+K = "T.O.6.9"; MET = "Metnin derin anlamını belirlemeye yönelik üst düzey çıkarımlar yapabilme"
 H = "2-3. Tema Bağımsızlık Yolu / Farklı Dünyalar · 6-18. hafta · üst düzey çıkarım"
 GK = "/mnt/project-files/gorseller/turkce/6/T.O.6.9/"
 ETIKETLI = {"V03": None}
