@@ -16,4 +16,15 @@ def cizim(kaz, v, tarif):
 ortak5.bagla = bagla; ortak5.cizim = cizim; gorsel_bag.bagla = bagla
 def plan(K):
     import re; t = open(f"/mnt/project-files/gorseller/turkce/8/{K}/GORSEL_PLANI.md").read()
-    return {m.group(1): m.group(2).strip() for m in re.finditer(r"^\| T8_\d+_\d+_(V\d+) \| (.+?) \|?$", t, re.M)}
+    return {m.group(1): m.group(2).strip() for m in re.finditer(r"^\| T8_\d+_\d+_(V\d+) \| ([^|]+)", t, re.M)}
+R = "Görseli inceleyiniz.\n\n"
+def betim(K, ek=None):
+    d = {k: "Görsel: " + v.rstrip(". ") + ".\n\n" for k, v in plan(K).items()}
+    for k, v in (ek or {}).items(): d[k] = "Görsel: " + v + "\n\n"
+    return d
+def yapici(K, ILKE, beceri, D, V):
+    def q(z, kal, v, metin, kok_, o, veri, c, mantik, tur="görselli", **k):
+        return Q(z, [tur] + kal, "grafik" if tur == "grafikli" else "resim", R + D[v] + metin + kok_, o, "A", ILKE, veri, "Doğru cevap A'dır.", c, beceri=beceri, mantik=mantik, **k, **V(v))
+    def t(z, kal, kok_, o, veri, c, mantik, **k):
+        return Q(z, ["metin"] + kal, "metin", kok_, o, "A", ILKE, veri, "Doğru cevap A'dır.", c, beceri=beceri, mantik=mantik, **k)
+    return q, t
