@@ -1075,3 +1075,13 @@ def kan_tup(et=("Plazma","Kan hücreleri"),oran=(55,45),yuzde=True):
         ax.plot([1.05,1.4],[(4-p)/2]*2,c="#555",lw=.8); ax.text(1.45,(4-p)/2,et[1]+(f" (%{oran[1]})" if yuzde else ""),va="center",fontsize=10)
         ax.set_xlim(-.5,5.2); ax.set_ylim(-.2,4.6); ax.set_aspect("equal"); ax.axis("off")
     return (f,(3.4,2.8))
+SAPKA_R={"beyaz":"#ffffff","kirmizi":"#e53935","siyah":"#212121","sari":"#fdd835","yesil":"#43a047","mavi":"#1e88e5"}
+def sapka_ciz(renkler,et):
+    def f(ax):
+        for i,(r,e) in enumerate(zip(renkler,et)):
+            x=i*2.2; c=SAPKA_R.get(r,"#eeeeee")
+            ax.add_patch(matplotlib.patches.Ellipse((x,0),1.9,.45,fc=c,ec="#333",lw=1.3))
+            ax.add_patch(matplotlib.patches.FancyBboxPatch((x-.55,0),1.1,.9,boxstyle="round,pad=0,rounding_size=.25",fc=c,ec="#333",lw=1.3))
+            ax.text(x,-.6,e,ha="center",va="top",fontsize=10,weight="bold")
+        ax.set_xlim(-1.2,(len(et)-1)*2.2+1.2); ax.set_ylim(-1.3,1.1); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(min(1.4*len(et)+.4,9),1.6))
