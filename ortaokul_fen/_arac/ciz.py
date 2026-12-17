@@ -997,3 +997,27 @@ def kilcik(bas,ustler,altlar):
             x=1.5+i*2.3; ax.plot([x-1,x],[-1.3,0],c="#555"); ax.text(x-1,-1.4,e,ha="center",va="top",fontsize=8.5,bbox=dict(fc="#fce4ec",ec="#f48fb1"))
         ax.set_xlim(-.8,12.5); ax.set_ylim(-2.3,2.3); ax.axis("off")
     return (f,(8,2.8))
+SD_POS={"agiz":(0,9.0),"yemek_borusu":(.15,7.2),"mide":(1.3,5.2),"karaciger":(-1.3,5.5),"safra":(-.75,4.55),"pankreas":(.75,4.15),
+ "ince":(0,2.6),"kalin":(-1.7,2.6),"anus":(.25,.15),"dil":(0,8.95)}
+def sindirim_sema(et):
+    """et: {organ: etiket}; sol taraftaki etiketler sola, sağdakiler sağa yazılır"""
+    def f(ax):
+        from matplotlib.patches import Ellipse, Polygon
+        ax.add_patch(Ellipse((0,9.0),1.3,.6,fc="#f8bbd0",ec="#ad1457"))
+        ax.plot([0,.05,.3],[8.7,7.5,6.0],c="#ad1457",lw=7,solid_capstyle="round"); ax.plot([0,.05,.3],[8.7,7.5,6.0],c="#f8bbd0",lw=4.5,solid_capstyle="round")
+        t=np.linspace(0,1,40); mx=.3+1.6*np.sin(t*np.pi*.9)*.9; my=6.0-1.7*t
+        w=.15+.55*np.sin(np.pi*t); ax.fill(np.r_[mx+w,mx[::-1]-w[::-1]],np.r_[my,my[::-1]],fc="#f48fb1",ec="#ad1457")
+        ax.add_patch(Polygon([(-2.3,6.1),(.1,6.0),(-.3,4.9),(-2.2,4.7)],closed=True,fc="#8d6e63",ec="#4e342e"))
+        ax.add_patch(Ellipse((-.75,4.55),.45,.3,fc="#81c784",ec="#2e7d32"))
+        ax.add_patch(Ellipse((.75,4.15),1.5,.32,angle=-8,fc="#ffe082",ec="#f9a825"))
+        xs=np.linspace(-1.1,1.1,200); 
+        for k,y0 in enumerate([3.4,2.9,2.4,1.9]): ax.plot(xs,y0+.18*np.sin(xs*7+k),c="#ec407a",lw=3.5)
+        ax.plot([-1.7,-1.7,1.6,1.6,.25,.25],[1.2,3.8,3.8,1.2,.9,.25],c="#ad1457",lw=9,solid_capstyle="round"); ax.plot([-1.7,-1.7,1.6,1.6,.25,.25],[1.2,3.8,3.8,1.2,.9,.25],c="#f8bbd0",lw=6,solid_capstyle="round")
+        for k,lab in et.items():
+            x,y=SD_POS[k]; sag=x>=.2 or k in("agiz","ince","anus","yemek_borusu")
+            tx=3.0 if sag else -3.1
+            if k=="ince": x,y=1.0,2.6
+            ax.plot([x,tx-(.1 if sag else -.1)],[y,y],c="#555",lw=.8); ax.plot(x,y,"o",ms=3,c="#333")
+            ax.text(tx,y,lab,ha="left" if sag else "right",va="center",fontsize=10,weight="bold")
+        ax.set_xlim(-5.2,5.2); ax.set_ylim(-.2,9.6); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(4.2,4.0))
