@@ -505,3 +505,32 @@ def dongu(asamalar,baslik="",renk="#fff3e0"):
         for (x,y),e in zip(P,asamalar):
             ax.text(x,y,e,ha="center",va="center",fontsize=9,weight="bold",bbox=dict(boxstyle="round,pad=.35",fc=renk,ec="#e65100"))
     return (f,(3.4,3.0))
+
+def akis(adim,renk="#e3f2fd",dikey=False):
+    n=len(adim)
+    def f(ax):
+        w=2.2;g=0.8
+        for i,a in enumerate(adim):
+            x=i*(w+g)
+            ax.add_patch(Rectangle((x,0),w,1,fc=renk if a!="?" else "#fff9c4",ec="#333",lw=1.4))
+            ax.text(x+w/2,.5,a,ha="center",va="center",fontsize=10,wrap=True)
+            if i<n-1: ax.annotate("",(x+w+g-.05,.5),(x+w+.05,.5),arrowprops=dict(arrowstyle="-|>",lw=1.6))
+        ax.set_xlim(-.2,n*(w+g)-g+.2);ax.set_ylim(-.2,1.2);ax.set_aspect("equal");ax.axis("off")
+    return (f,(min(1.6*n+.6,9.5),1.5))
+
+def disi_sema(et=("Yumurtalık","Yumurta kanalı","Rahim","Doğum kanalı")):
+    """Şematik dişi üreme sistemi; et: (yumurtalık, kanal, rahim, doğum kanalı) etiketleri."""
+    def f(ax):
+        bos(ax,(-4.2,4.2),(-3.2,2.2))
+        from matplotlib.patches import Polygon,Ellipse
+        ax.add_patch(Polygon([(-1,1),(1,1),(.45,-1),(-.45,-1)],fc="#f8bbd0",ec="#333",lw=1.5))
+        ax.add_patch(Rectangle((-.3,-2.4),.6,1.4,fc="#f48fb1",ec="#333",lw=1.5))
+        for s in (-1,1):
+            xs=np.linspace(1,2.6,30);ys=1+.5*np.sin((xs-1)/1.6*np.pi)
+            ax.plot(s*xs,ys,color="#333",lw=5);ax.plot(s*xs,ys,color="#f8bbd0",lw=3)
+            ax.add_patch(Ellipse((s*2.6,.35),.9,.6,fc="#ce93d8",ec="#333",lw=1.5))
+        L=[((2.6,.35),(3.4,-.6),et[0]),((1.8,1.5),(2.6,1.9),et[1]),((0,.2),(-2.4,-1.3),et[2]),((0,-2),(1.8,-2.6),et[3])]
+        for (p,q,t) in L:
+            if not t: continue
+            ax.annotate(t,p,q,fontsize=11,fontweight="bold",ha="center",arrowprops=dict(arrowstyle="-",lw=1))
+    return (f,(4.6,3.0))
