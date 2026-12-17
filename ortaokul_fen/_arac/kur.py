@@ -12,10 +12,13 @@ from reportlab.lib.fonts import addMapping; addMapping("D",0,0,"D"); addMapping(
 plt.rcParams["font.family"]="DejaVu Sans"
 d=sys.argv[1]; spec=importlib.util.spec_from_file_location("s",os.path.join(d,"sorular.py")); S=importlib.util.module_from_spec(spec); spec.loader.exec_module(S)
 L="ABCD"; os.makedirs(f"{d}/gorseller",exist_ok=True)
-def harfler(n,seed):
+def harfler(n,seed,sabit={}):
     r=random.Random(seed)
     while True:
-        h=list("ABCD"*(n//4+1))[:n]; r.shuffle(h)
+        h=list("ABCD"*(n//4+1))[:n]
+        for v in sabit.values(): h.remove(v)
+        r.shuffle(h)
+        for i in sorted(sabit): h.insert(i,sabit[i])
         if all(not(h[i]==h[i-1]==h[i-2]) for i in range(2,n)): return h
 def ciz(ad):
     p=f"{d}/gorseller/{ad}.png"
@@ -23,7 +26,7 @@ def ciz(ad):
         fig,ax=plt.subplots(figsize=S.CIZ[ad][1] if isinstance(S.CIZ[ad],tuple) else (5,3)); fn=S.CIZ[ad][0] if isinstance(S.CIZ[ad],tuple) else S.CIZ[ad]
         fn(ax); fig.tight_layout(); fig.savefig(p,dpi=200); plt.close(fig)
     return f"gorseller/{ad}.png"
-T=[]; H=harfler(len(S.T),S.KOD)
+T=[]; H=harfler(len(S.T),S.KOD,{i:L[x["s"].index(x["dogru"])] for i,x in enumerate(S.T) if x.get("sira")})
 for i,(x,h) in enumerate(zip(S.T,H),1):
     s=x["s"]
     if x.get("sira"):  # sıralı şıklar: doğru şık yerinde kalır, harf ona göre

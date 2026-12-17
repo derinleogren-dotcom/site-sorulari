@@ -1,0 +1,104 @@
+import numpy as np
+from matplotlib.patches import Circle, FancyArrowPatch, Rectangle, Wedge
+from matplotlib.patches import Circle, FancyArrowPatch, Rectangle, Wedge
+ONC=["Yalnız I","I ve II","I ve III","II ve III"]; ONC2=["Yalnız II","I ve III","II ve III","I, II ve III"]
+def bos(ax,x=(-1,1),y=(-1,1)): ax.set_xlim(*x); ax.set_ylim(*y); ax.set_aspect("equal"); ax.axis("off")
+def ok(ax,a,b,c="k",cs="arc3,rad=0"): ax.add_patch(FancyArrowPatch(a,b,arrowstyle="-|>",mutation_scale=14,color=c,connectionstyle=cs,lw=1.6))
+def ay(ax,x,y,r,leke=True,yuz=None):
+    ax.add_patch(Circle((x,y),r,fc="#c9c9c9",ec="#555"))
+    if leke:
+        rng=np.random.RandomState(int(abs(x*100+y*10))+3)
+        for _ in range(6):
+            a,b=rng.uniform(-.55,.55,2); ax.add_patch(Circle((x+a*r,y+b*r),r*rng.uniform(.08,.18),fc="#a5a5a5",ec="#777",lw=.6))
+    if yuz is not None:  # bayrak: Dünya'ya bakan yüz yönü (derece)
+        t=np.radians(yuz); ax.plot([x+r*np.cos(t),x+1.6*r*np.cos(t)],[y+r*np.sin(t),y+1.6*r*np.sin(t)],c="r",lw=2)
+def dunya(ax,x,y,r): ax.add_patch(Circle((x,y),r,fc="#4a90d9",ec="#1f4f7f")); ax.add_patch(Circle((x-.3*r,y+.2*r),.35*r,fc="#5cb85c",ec="none"))
+def yorunge(konum,bayrak=True,etiket=True,ok_yon=1,baslik=""):
+    def f(ax):
+        bos(ax,(-1.5,1.5),(-1.4,1.4)); dunya(ax,0,0,.25)
+        t=np.linspace(0,2*np.pi,200); ax.plot(np.cos(t),np.sin(t),"--",c="#888",lw=1)
+        for i,(ad,a) in enumerate(konum):
+            r=np.radians(a); ay(ax,np.cos(r),np.sin(r),.13,leke=False,yuz=(a+180) if bayrak else None)
+            if etiket: ax.text(1.32*np.cos(r),1.32*np.sin(r),ad,ha="center",va="center",fontsize=12,weight="bold")
+        ok(ax,(np.cos(.3),np.sin(.3)) if ok_yon>0 else (np.cos(.9),np.sin(.9)),(np.cos(.9),np.sin(.9)) if ok_yon>0 else (np.cos(.3),np.sin(.3)),cs=f"arc3,rad={.15*ok_yon}")
+        ax.text(0,-.42,"Dünya",ha="center",fontsize=9)
+        if baslik: ax.set_title(baslik,fontsize=10)
+    return f
+def tablo(baslik,satir,gen=(5.4,2.2),renk=None):
+    def f(ax):
+        ax.axis("off"); t=ax.table(cellText=satir,colLabels=baslik,loc="center",cellLoc="center")
+        t.auto_set_font_size(False); t.set_fontsize(10); t.scale(1,1.6)
+        for (i,j),c in t.get_celld().items():
+            if i==0: c.set_facecolor("#dbe8f5"); c.set_text_props(weight="bold")
+    return (f,gen)
+def cubuk(ad,de,yl,renk="#4a90d9",ylim=None,yatay=None):
+    def f(ax):
+        ax.bar(ad,de,color=renk,ec="k"); ax.set_ylabel(yl); ax.spines[["top","right"]].set_visible(False)
+        if ylim: ax.set_ylim(*ylim)
+        if yatay is not None: ax.axhline(yatay,c="k",lw=.8)
+        for i,v in enumerate(de): ax.text(i,v+(max(de)-min(0,min(de)))*.03 if v>=0 else v-(max(de)-min(de))*.08,str(v),ha="center",fontsize=9)
+    return (f,(5,3))
+def cizgi(x,ys,etik,xl,yl,stil=("-o","-s")):
+    def f(ax):
+        for y,e,s in zip(ys,etik,stil): ax.plot(x,y,s,label=e)
+        ax.set_xlabel(xl); ax.set_ylabel(yl); ax.grid(alpha=.3); ax.legend(fontsize=8); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.2,3))
+def yuzey(ayak=True,krater=True,gok="black",bayrak=False):
+    def f(ax):
+        bos(ax,(0,10),(0,5)); ax.add_patch(Rectangle((0,0),10,5,fc=gok))
+        ax.add_patch(Rectangle((0,0),10,1.6,fc="#9a9a9a"))
+        if krater:
+            for x,w in [(2,1.6),(6.5,2.4),(8.8,1)]: ax.add_patch(Wedge((x,1.6),w/2,180,360,fc="#777",ec="#555"))
+        if ayak:
+            for i in range(5): ax.add_patch(Rectangle((3.6+i*.55,1.1+(i%2)*.18),.35,.14,fc="#666"))
+        if bayrak: ax.plot([5,5],[1.6,3.6],c="w",lw=2); ax.add_patch(Rectangle((5,3),1.1,.6,fc="#d33"))
+        if gok=="black":
+            rng=np.random.RandomState(1); ax.scatter(rng.uniform(0,10,40),rng.uniform(2,5,40),s=2,c="w")
+            dunya(ax,8.3,4,.45)
+    return (f,(5,2.5))
+def gunes_dunya_ay(ay_aci=0,isik=True):
+    def f(ax):
+        bos(ax,(-3.2,1.6),(-1.2,1.2)); ax.add_patch(Circle((-2.8,0),.5,fc="#f5c518",ec="#d49b00")); ax.text(-2.8,-.75,"Güneş",ha="center",fontsize=9)
+        dunya(ax,0,0,.25); r=np.radians(ay_aci); x,y=np.cos(r),np.sin(r)
+        ax.add_patch(Circle((x,y),.13,fc="#222",ec="#555")); ax.add_patch(Wedge((x,y),.13,90,270,fc="#eee",ec="#555"))
+        if isik:
+            for yy in (-.6,0,.6): ok(ax,(-2.2,yy),(-1.2,yy),c="#e6a700")
+        ax.text(x,y-.28,"Ay",ha="center",fontsize=9)
+    return (f,(5,2.4))
+def kure_terazi(d_kg,ay_kg):
+    def f(ax):
+        bos(ax,(0,10),(0,4))
+        for x,ad,v,c in [(2.5,"Dünya'da",d_kg,"#4a90d9"),(7.5,"Ay'da",ay_kg,"#999")]:
+            ax.add_patch(Rectangle((x-1.3,.3),2.6,.9,fc="#eee",ec="k")); ax.text(x,.75,f"{v} N",ha="center",va="center",fontsize=12,weight="bold")
+            ax.add_patch(Rectangle((x-.6,1.2),1.2,1.2,fc="#c66",ec="k")); ax.text(x,2.9,ad,ha="center",fontsize=10)
+    return (f,(5,2.2))
+def ay_bayrak_dizi(n=4,yuzler=(270,270,270,270),aci=(0,90,180,270)):
+    return yorunge([(str(i+1),a) for i,a in enumerate(aci)])
+def evre_ciz(ax,x,y,r,f,sag=True):
+    """f: aydınlık oran 0..1 (0 yeni ay, 1 dolunay); sag=True büyüyen (sağ taraf aydınlık, Kuzey Yarım Küre)"""
+    ax.add_patch(Circle((x,y),r,fc="#1b1b1b",ec="#555"))
+    t=np.linspace(-np.pi/2,np.pi/2,100); k=1-2*f
+    xs=np.concatenate([r*np.cos(t), (k*r*np.cos(t))[::-1]]); ys=np.concatenate([r*np.sin(t),(r*np.sin(t))[::-1]])
+    if not sag: xs=-xs
+    ax.fill(x+xs,y+ys,color="#f3f0d8",lw=0)
+EV={"yeni ay":(0,True),"hilal":(.25,True),"ilk dördün":(.5,True),"şişkin ay (büyüyen)":(.75,True),"dolunay":(1,True),"şişkin ay (küçülen)":(.75,False),"son dördün":(.5,False),"hilal (küçülen)":(.25,False)}
+def evre_dizi(adlar,etiketler=None,baslik=""):
+    def f(ax):
+        n=len(adlar); bos(ax,(0,n*1.3),(-.9,.8))
+        for i,a in enumerate(adlar):
+            fr,s=EV[a]; evre_ciz(ax,.65+i*1.3,0,.5,fr,s)
+            ax.text(.65+i*1.3,-.78,etiketler[i] if etiketler else a,ha="center",fontsize=9)
+        if baslik: ax.set_title(baslik,fontsize=10)
+    return (f,(1.2*len(adlar)+.6,1.8))
+def evre_yorunge(isaret,goster_evre=False):
+    """isaret: [(etiket, aci)] Güneş solda; Ay yörüngede, Güneş'e bakan yarısı aydınlık"""
+    def f(ax):
+        bos(ax,(-3.2,1.6),(-1.5,1.5)); ax.add_patch(Circle((-2.9,0),.45,fc="#f5c518",ec="#d49b00")); ax.text(-2.9,-.7,"Güneş ışınları",ha="center",fontsize=8)
+        for yy in (-.9,0,.9): ok(ax,(-2.4,yy),(-1.6,yy),c="#e6a700")
+        dunya(ax,0,0,.22); tt=np.linspace(0,2*np.pi,200); ax.plot(np.cos(tt),np.sin(tt),"--",c="#888",lw=1)
+        for ad,a in isaret:
+            r=np.radians(a); x,y=np.cos(r),np.sin(r)
+            ax.add_patch(Circle((x,y),.12,fc="#1b1b1b",ec="#555")); ax.add_patch(Wedge((x,y),.12,90,270,fc="#f3f0d8",ec="#555"))
+            ax.text(1.33*x,1.33*y,ad,ha="center",va="center",fontsize=11,weight="bold")
+        ok(ax,(np.cos(-.25),np.sin(-.25)),(np.cos(.25),np.sin(.25)),cs="arc3,rad=.2")
+    return (f,(5,3))
