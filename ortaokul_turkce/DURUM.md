@@ -63,6 +63,7 @@
 | 5 · T.D.5.17 (dinlediğinden söz varlığı) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 20/20; PDF ✓ |
 | 5 · T.D.5.18 (çoklu ortam ögeleri) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 20/20; PDF ✓ |
 | 5 · T.D.5.20 (dinleme sürecini değerlendirme) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓ |
+| 5 · T.K.5.1 (konuşma sürecini yönetme) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %80; kör çözüm 19/20 (S14 çözücü grafik okuma hatası; sütun değerleri yazılı); PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
