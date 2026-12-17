@@ -121,6 +121,7 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.D.6.4 (Bilinmeyen sözcüğün anlamını tahmin): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 19/20 (2. soruda çözücü hatası, soru net); PDF ✓
 - T.D.6.5 (Dinlediğinin yüzey anlamı): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 19/20 (9. soruda kim-ne-dedi çeldiricisine düşüldü, soru net); PDF ✓
 - T.D.6.6 (Görselle iletilen anlam): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
+- T.D.6.7 (Dinlediğinden basit çıkarım): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
 - Not: 6. sınıf kazanım adları ve numaraları resmî 2026-27 yıllık plana göre (yillik_planlar/okunur/Turkce_6.md); program PDF metnindeki eski numaralar kullanılmadı.
 - Cevap harfi dağılımı: q6.dengele6 (tohumlu rastgele, eşit kota, üst üste en çok 2 aynı harf, ABC/BCD ardışığı yok). 6.1-6.4 yeniden üretildi; uzun doğru şık denetimi (doğru şık ikinciden %25+ uzun olamaz) 6.1-6.4 için temiz.
 
