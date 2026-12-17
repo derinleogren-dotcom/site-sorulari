@@ -75,6 +75,7 @@
 | 5 · T.K.5.17 (Söz varlığını kullanma) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓ |
 | 5 · T.K.5.19 (Bağlantı ifadeleri) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓ |
 | 5 · T.K.5.20 (Beden dili) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 19/20 (13. soru netleştirildi); PDF ✓ |
+| 5 · T.K.5.21 (Konuşma sürecini değerlendirme) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
