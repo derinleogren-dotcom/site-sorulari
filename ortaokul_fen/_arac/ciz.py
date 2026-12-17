@@ -347,3 +347,21 @@ def gorunumler(liste):
             elif tu=="gunes": ax.add_patch(Circle((x,0),.7,fc="#ffc92e",ec="#f39c12"))
             ax.text(x,-1.45,e,ha="center",fontsize=9,weight="bold")
     return (f,(1.3*len(liste)+.2,1.5))
+def duzenek(sira=("lamba","kucuk","buyuk"),et=None,isik=True,yukseklik=(0,0,0),masa=True):
+    """Sınıf modeli: lamba (Güneş), büyük top, küçük top; yan görünüm."""
+    def f(ax):
+        bos(ax,(-.5,10),(-1.6,2.2))
+        if masa: ax.add_patch(Rectangle((-.4,-1.0),10.2,.15,fc="#a76",ec="#654"))
+        xs=[.8,4.8,8.4]
+        for x,o,h,e in zip(xs,sira,yukseklik,et or [""]*3):
+            y=.4+h
+            ax.plot([x,x],[-.85,y-(.5 if o=="lamba" else .45 if o=="buyuk" else .2)],c="#555",lw=2)
+            if o=="lamba":
+                ax.add_patch(Circle((x,y),.5,fc="#fff3a0",ec="#e0a800",lw=2))
+                if isik:
+                    for a in (-20,0,20):
+                        r=np.radians(a); ax.plot([x+.6*np.cos(r),x+1.6*np.cos(r)],[y+.6*np.sin(r),y+1.6*np.sin(r)],c="#e0a800",lw=1.5)
+            elif o=="buyuk": ax.add_patch(Circle((x,y),.45,fc="#7fb3e6",ec="#246"))
+            else: ax.add_patch(Circle((x,y),.2,fc="#ddd",ec="#666"))
+            ax.text(x,-1.45,e,ha="center",fontsize=9,weight="bold")
+    return (f,(5,1.9))
