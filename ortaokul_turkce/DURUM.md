@@ -173,3 +173,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 
 ## 7. sınıf (1. dönem, 1-18. hafta) · üretim: ortaokul_turkce/_uretim/s7_*.py
 - T.O.7.1 (Materyal seçimi): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓
+- T.O.7.2 (Okuma stratejisi seçimi): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %75; kör çözüm 20/20; PDF ✓
