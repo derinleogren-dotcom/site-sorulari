@@ -58,6 +58,7 @@
 | 5 · T.D.5.5 (dinlediğinin yüzey anlamı) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 20/20; PDF ✓ |
 | 5 · T.D.5.6 (izlediğinden basit çıkarım) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 19/20 (S13 çözücü kaydırması), S14 kökü netleştirildi; PDF ✓ |
 | 5 · T.D.5.11 (dinlenen öyküde hikâye unsurları) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %75; kör çözüm 20/20, S12 görselle eşitlendi; PDF ✓ |
+| 5 · T.D.5.13 (dinlediğinin anahtar kelimeleri) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
