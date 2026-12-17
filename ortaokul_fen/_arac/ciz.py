@@ -677,3 +677,43 @@ def madde_uclu(et=("K","L","M"),sira=("saydam","yarisaydam","opak")):
             sub=ax.inset_axes([k/3,0,1/3,1]); madde_isik(tr,e)[0](sub)
         ax.axis("off")
     return (f,(8.4,1.9))
+
+RENK7=[("Kırmızı","#e53935"),("Turuncu","#fb8c00"),("Sarı","#fdd835"),("Yeşil","#43a047"),("Mavi","#1e88e5"),("Lacivert","#3949ab"),("Mor","#8e24aa")]
+def prizma_ciz(cikis=True,et=None,giris="Beyaz ışık",ters=False,etiket_renk=True):
+    """Beyaz ışık prizmada renklere ayrılır. et: çıkış ışınlarına etiket listesi (7) ya da None."""
+    from matplotlib.patches import Polygon
+    def f(ax):
+        bos(ax,(-3.2,4.2),(-1.6,2.2))
+        ax.add_patch(Polygon([(-.9,-1.2),(.9,-1.2),(0,1.6)],fc="#e3f2fd",ec="#37474f",lw=1.5,alpha=.9))
+        ax.plot([-3,-.45],[.0,.2],color="#9e9e9e",lw=4); ax.plot([-3,-.45],[.0,.2],color="white",lw=2)
+        ax.text(-2.4,.35,giris,fontsize=9,fontweight="bold")
+        if cikis:
+            for k,(ad,c) in enumerate(RENK7):
+                y=.6-k*.32 if not ters else -1.32+k*.32
+                ax.plot([.45,3.2],[.15,y],color=c,lw=2.4)
+                lab=(et[k] if et else (ad if etiket_renk else None))
+                if lab: ax.text(3.3,y,lab,fontsize=8.5,va="center",fontweight="bold")
+    return (f,(4.4,2.4))
+
+def renk_carki(renkler=None,et=None,n=7):
+    def f(ax):
+        bos(ax,(-1.3,1.3),(-1.3,1.3))
+        rr=renkler or [c for _,c in RENK7[:n]]
+        for i,c in enumerate(rr):
+            ax.add_patch(Wedge((0,0),1.1,i*360/len(rr),(i+1)*360/len(rr),fc=c,ec="white",lw=1.5))
+        ax.add_patch(Circle((0,0),.08,fc="#333"))
+        if et: ax.text(0,-1.27,et,ha="center",fontsize=10,fontweight="bold")
+    return (f,(2.6,2.6))
+
+def isik_birlesim(et=None,renk=True):
+    """Kırmızı, yeşil, mavi ışıkların toplamsal karışımı (gerçek renklerle)."""
+    def f(ax):
+        n=300; xs=np.linspace(-2,2,n); X,Y=np.meshgrid(xs,np.linspace(1.9,-1.9,n))
+        img=np.zeros((n,n,3))
+        for k,(cx,cy) in enumerate([(0,.55),(-.55,-.4),(.55,-.4)]):
+            img[...,k]+=((X-cx)**2+(Y-cy)**2<.81)
+        if not renk: img=np.where(img.sum(-1,keepdims=True)>0,.25,0)*np.ones(3)
+        ax.imshow(np.clip(img,0,1),extent=(-2,2,-1.9,1.9)); ax.axis("off")
+        L=et or {"Kırmızı":(0,1.2),"Yeşil":(-1.25,-.8),"Mavi":(1.25,-.8)}
+        for t_,(x,y) in L.items(): ax.text(x,y,t_,color="white" if t_!="?" else "black",ha="center",fontsize=10,fontweight="bold",bbox=dict(fc="black",alpha=.35,ec="none") if t_!="?" else dict(fc="white",ec="black"))
+    return (f,(3,3))
