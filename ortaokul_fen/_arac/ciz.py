@@ -103,3 +103,34 @@ def evre_yorunge(isaret,goster_evre=False):
             ax.text(1.33*x,1.33*y,ad,ha="center",va="center",fontsize=11,weight="bold")
         ok(ax,(np.cos(-.25),np.sin(-.25)),(np.cos(.25),np.sin(.25)),cs="arc3,rad=.2")
     return (f,(5,3))
+def dinamo_ciz(ax,x,deger,maks=10,bolme=1,yuk="",ust="",h=3.0,renk="#c66",sifir_kayik=0):
+    """x merkezli dikey dinamometre; deger N"""
+    top=h+.6; ax.plot([x,x],[top+.4,top],c="k",lw=1.5); ax.add_patch(Rectangle((x-.28,.6),.56,h,fc="#eef",ec="k"))
+    n=int(round(maks/bolme))
+    for i in range(n+1):
+        y=top-.1-(h-.3)*i/n; ax.plot([x-.28,x-.12 if i%max(1,n//5) else x-.02],[y,y],c="k",lw=.7)
+        if i%max(1,n//5)==0: ax.text(x+.32,y,f"{i*bolme:g}".replace(".",","),fontsize=7,va="center")
+    yy=top-.1-(h-.3)*(deger+sifir_kayik)/maks; ax.plot([x-.25,x+.22],[yy,yy],c="r",lw=2)
+    ax.plot([x,x],[.6,.25],c="k",lw=1.2)
+    if yuk!=None: ax.add_patch(Rectangle((x-.3,-.35),.6,.6,fc=renk,ec="k")); ax.text(x,-.05,yuk,ha="center",va="center",fontsize=9,weight="bold")
+    if ust: ax.text(x,top+.55,ust,ha="center",fontsize=10,weight="bold")
+    ax.text(x,.4+h+.25,"N",fontsize=7,ha="center")
+def dinamolar(liste,genislik=None):
+    """liste: [(deger,maks,bolme,yuk,ust)]"""
+    def f(ax):
+        n=len(liste); bos(ax,(-.2,n*1.5),(-.6,4.6))
+        for i,d in enumerate(liste): dinamo_ciz(ax,.7+i*1.5,*d)
+    return (f,(genislik or 1.3*len(liste)+.5,3))
+def kuvvet_ok(cisim="kutu",oklar=[("→",3,"F")],zemin=True):
+    """oklar: (yön '→' '←' '↑' '↓', uzunluk, etiket)"""
+    def f(ax):
+        bos(ax,(-5,5),(-2.2,2.6))
+        if zemin: ax.add_patch(Rectangle((-5,-1.6),10,.2,fc="#bbb"))
+        ax.add_patch(Rectangle((-.8,-1.4),1.6,1.4,fc="#d9a45b",ec="k")); ax.text(0,-.7,cisim,ha="center",va="center",fontsize=9)
+        for y,(yon,L,e) in enumerate(oklar):
+            if yon=="→": a,b=(.8,-.7+.3*y),(.8+L,-.7+.3*y)
+            elif yon=="←": a,b=(-.8,-.7+.3*y),(-.8-L,-.7+.3*y)
+            elif yon=="↑": a,b=(.2*y,0),(.2*y,L*.6)
+            else: a,b=(.2*y,1.8),(.2*y,.05)
+            ok(ax,a,b,c="#c00"); ax.text((a[0]+b[0])/2,(a[1]+b[1])/2+.25,e,ha="center",fontsize=9,c="#c00")
+    return (f,(5,2.6))
