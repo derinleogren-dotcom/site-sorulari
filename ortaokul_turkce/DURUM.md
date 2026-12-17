@@ -68,6 +68,7 @@
 | 5 · T.K.5.3 (konuşmada amaç ve içerik) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓ |
 | 5 · T.K.5.4 (iletişimi sürdürmek için soru sorma) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓ |
 | 5 · T.K.5.6 (Yaratıcı konuşma) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓ |
+| 5 · T.K.5.7 (Hazırlıksız konuşma) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %80; kör çözüm 20/20; PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
