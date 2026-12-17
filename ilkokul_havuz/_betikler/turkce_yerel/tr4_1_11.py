@@ -1,0 +1,220 @@
+# T.4.1.11 Dinlediklerinin/izlediklerinin içeriğini değerlendirir · 4. sınıf Türkçe · 50 test + 15 OYSS
+import sys; sys.path.insert(0, '/home/user/tr4_betik')
+from yerel import derle
+from sozel3 import S, O
+from tr4_ciz import *
+KOD = 'T.4.1.11'
+G = 'gorseller/turkce/5/'
+K16 = lambda n: G + f'T.K.5.16/T5_K16_V{n:02d}.png'
+C = lambda n: f'gorseller/turkce/4/{KOD}/{KOD}_C{n:02d}.png'
+B = "<br><b>"; E = "</b>"
+def M(t): return "<i>Dinleme metni:</i> “" + t + "”"
+
+afis(C(1), 'SÜPER ZIP Ayakkabı', ['Giyen herkes uçar gibi koşar!', 'Bir günde şampiyon olursunuz!', 'Hafif tabanı sayesinde ayağınızı yormaz.', 'Bütün numaraları mağazamızda.'], alt='Radyo reklamından', renk=3)
+tablo(C(2), ['Dinlenen haber', 'Bilginin kaynağı söylendi mi?', 'Tarih/yer belli mi?'],
+      [['1. Kütüphane yenilendi', 'Evet (okul müdürü)', 'Evet'], ['2. Yarın kar tatili', 'Hayır (“duydum ki”)', 'Hayır'],
+       ['3. Parka yeni bank kondu', 'Evet (belediye)', 'Evet'], ['4. Dev bir yılan görülmüş', 'Hayır (“söylentiye göre”)', 'Hayır']], baslik='Sınıfta dinlenen haberleri değerlendirme', sutun_en=[2.2, 2, 1.4])
+telefon(C(3), [('Selin', 'Yarın okul tatilmiş! Kuzenimin arkadaşı söyledi.'), ('Ben', 'Bunu kim açıkladı peki?'),
+               ('Arda', 'Okulun resmî sayfasına baktım: Yarın okul açık, ders programı aynı.'), ('Selin', 'Hmm, ben kimseye sormadan yazmışım.')], baslik='Sınıf grubu')
+kartlar(C(4), [('1', 'Kedi pencerenin önünde güneşlenerek uyudu.'), ('2', 'Kedi pelerin takıp şehrin üzerinde uçtu.'),
+               ('3', 'Kedinin sahibi ona mama verdi.'), ('4', 'Kedi bulutlarla konuşup yağmuru durdurdu.')], sutun=2, baslik='İzlenen çizgi filmden sahneler', kart_h=110, fs=11)
+sutun(C(5), ['Kahvaltı\nyapıyor', 'Kahvaltı\nyapmıyor'], [20, 6], baslik='Sınıfımızda sabah kahvaltısı anketi', ybaslik='Öğrenci sayısı')
+diyalog(C(6), [('Ece', 'Diş hekimimiz, şekerli yiyecekleri çok yersek dişlerimizin çürüyebileceğini söyledi.'),
+               ('Can', 'Bence şeker hiç zararlı değil, ben her gün yiyorum ve dişim ağrımıyor.'),
+               ('Defne', 'Can, senin dişlerin ağrımıyor diye herkes için aynı sonuç çıkmaz.')], baslik='Dinlenen sağlık söyleşisinden sonra')
+
+ORM = M("Ormanda yaşayan bir tavşan, havuçlarını kış için saklıyormuş. Bir gün havuçlarını sayarken onlarla sohbet etmiş. Havuçlar ona ‘Bizi paylaşırsan kış daha sıcak geçer.’ demiş. Tavşan da komşularıyla paylaşmış.")
+ARI = M("Bal arıları kovanlarında birlikte yaşar. Bir kovanda binlerce arı bulunabilir. Arılar çiçeklerden topladıkları nektardan bal yapar. Arılar olmasaydı birçok bitki tozlaşamazdı.")
+HAB = M("Okulumuzun bahçesine 30 fidan dikildi. Fidanları dördüncü sınıf öğrencileri ve öğretmenleri birlikte dikti. Okul müdürü, fidanların her sınıfa birer tane bakmak üzere verileceğini açıkladı.")
+SUN = M("Arkadaşlar, her gün yeterince su içmeliyiz. Okul hemşiremizin anlattığına göre vücudumuzun büyük bölümü sudur. Bir arkadaşım su içmeyi unuttuğu gün başının ağrıdığını söyledi. Bu yüzden yanınızda su matarası taşıyın.")
+
+T = [
+# ---------- C01 reklam
+S('K2 · tek doğru', 'kolay', 'görsel', "Görselde bir radyo reklamında söylenenler yazılmıştır." + B + "Reklamdaki hangi söz abartılıdır?" + E,
+  'Bir günde şampiyon olursunuz!', [('Hafif tabanı sayesinde ayağınızı yormaz.', 'Denetlenebilir bir özellik.'), ('Bütün numaraları mağazamızda.', 'Bilgi veriyor.'), ('Ayakkabının adı Süper Zıp’tır.', 'Bilgi veriyor.')],
+  'Bir ayakkabı kimseyi bir günde şampiyon yapamaz.', gorsel=C(1)),
+S('K3 · olumsuz kök', 'orta', 'görsel', "Görseldeki reklamı dinleyen öğrenciler değerlendirme yaptı." + B + "Hangi değerlendirme <u>doğru değildir</u>?" + E,
+  'Reklamdaki bütün sözler kesin gerçeklerdir.', [('Reklam ürünü satmak için abartı kullanıyor.', 'Doğru.'), ('“Uçar gibi koşar” sözü gerçeği yansıtmıyor.', 'Doğru.'), ('Tabanın hafifliği denenerek anlaşılabilir.', 'Doğru.')],
+  'Reklamda abartılı sözler vardır.', gorsel=C(1)),
+S('T3k · karar', 'zor', 'görsel', "Görseldeki reklamı dinleyen Mert ayakkabıyı hemen almak istiyor." + B + "Mert’in içeriği değerlendirerek vereceği en doğru karar hangisidir?" + E,
+  'Abartılı sözlere değil, ayakkabıyı deneyip rahatlığına bakarak karar vermek', [('Reklam söylediğine göre hemen almak', 'Abartıya kanar.'), ('Bütün reklamların yalan olduğunu düşünüp hiç ayakkabı almamak', 'Aşırı bir genelleme.'), ('Reklamı daha çok dinleyip ezberlemek', 'Değerlendirme değil.')],
+  'Reklam içeriği eleştirel dinlenmeli, bilgi denenerek doğrulanmalıdır.', gorsel=C(1)),
+# ---------- C02 haber tablosu
+S('GR · tablo okuma', 'kolay', 'görsel', "Tabloda sınıfta dinlenen dört haber değerlendirilmiştir." + B + "Kaynağı söylenen haberler hangileridir?" + E,
+  '1 ve 3', [('2 ve 4', 'Bunların kaynağı yok.'), ('1 ve 2', '2. haberin kaynağı yok.'), ('3 ve 4', '4. haberin kaynağı yok.')],
+  'Okul müdürü ve belediye kaynak olarak verilmiştir.', gorsel=C(2)),
+S('K6 · neden-sonuç', 'orta', 'görsel', "Tabloda 2. ve 4. haberler “güvenilirliği şüpheli” olarak işaretlenmiştir." + B + "Bunun nedeni nedir?" + E,
+  'Kaynakları ve tarih/yer bilgileri belli değildir.', [('Konuları ilginç değildir.', 'İlgi güvenilirliği belirlemez.'), ('Çok kısa haberlerdir.', 'Kısalık ölçüt değil.'), ('Hayvanlarla ilgilidir.', '2. haber hayvanla ilgili değil.')],
+  '“Duydum ki, söylentiye göre” gibi ifadeler kaynağın belirsiz olduğunu gösterir.', gorsel=C(2)),
+S('K10 · hata bulma', 'zor', 'görsel', "Tabloyu gören Batu: “4. haber çok ilginç, mutlaka doğrudur; hemen herkese anlatalım.” dedi." + B + "Batu’nun değerlendirmesindeki hata nedir?" + E,
+  'Haberin ilginç olmasını doğru olmasının kanıtı saymıştır.', [('Haberi yeterince ilginç bulmamıştır.', 'Tersine çok ilginç bulmuştur.'), ('Haberin kaynağını belirtmiştir.', 'Kaynak yok.'), ('Haberi kimseye anlatmamıştır.', 'Anlatmak istiyor.')],
+  'Bir haberin doğruluğu kaynağıyla anlaşılır, ilginçliğiyle değil.', gorsel=C(2)),
+# ---------- C03 telefon
+S('BG · bilgi', 'kolay', 'görsel', "Görselde öğrencilerin yazışması verilmiştir." + B + "Hangi öğrenci bilgiyi güvenilir bir kaynaktan almıştır?" + E,
+  'Arda', [('Selin', 'Kuzeninin arkadaşından duymuş.'), ('Ben', 'Bilgi vermiyor, soru soruyor.'), ('Hiçbiri', 'Arda resmî sayfaya bakmış.')],
+  'Okulun resmî sayfası güvenilir bir kaynaktır.', gorsel=C(3)),
+S('K13 · görüş', 'orta', 'görsel', "Yazışmadaki “Bunu kim açıkladı peki?” sorusu hakkında iki görüş:<br>Ali: “Bu soru, haberin kaynağını sorgulamaktır.”<br>Ece: “Bu soru gereksizdir, Selin’e güvenmeliyiz.”" + B + "Hangi görüş doğrudur?" + E,
+  'Yalnız Ali’nin', [('Yalnız Ece’nin', 'Kaynak sorgulamak gereklidir.'), ('İkisinin de', 'Ece’nin görüşü yanlış.'), ('Hiçbirinin', 'Ali haklı.')],
+  'Duyulan bilginin kaynağını sormak içerik değerlendirmenin parçasıdır.', gorsel=C(3)),
+S('US · uzun şıklı', 'zor', 'görsel', "Yazışmanın sonunda Selin “Kimseye sormadan yazmışım.” diyor." + B + "Selin bu durumdan hangi dersi çıkarmalıdır?" + E,
+  'Duyduğu bir bilgiyi paylaşmadan önce güvenilir bir kaynaktan doğrulamalıdır.',
+  [('Kuzeninin arkadaşlarından gelen bilgileri hemen herkesle paylaşmaya devam etmelidir.', 'Doğrulamadan paylaşmak yanlış bilgi yayar.'), ('Sınıf grubunda hiçbir zaman mesaj yazmamalı, sadece okumalıdır.', 'Aşırı bir sonuç.'), ('Resmî sayfalara bakmanın gereksiz olduğunu düşünmelidir.', 'Tersine resmî sayfa doğru bilgiyi verdi.')],
+  'Bilgi paylaşılmadan önce doğrulanmalıdır.', gorsel=C(3)),
+# ---------- C04 gerçek/hayal
+S('K2 · tek doğru', 'kolay', 'görsel', "Görselde izlenen bir çizgi filmden sahneler verilmiştir." + B + "Hangi sahne gerçek hayatta olabilir?" + E,
+  '3', [('2', 'Kediler uçamaz.'), ('4', 'Kedi bulutlarla konuşamaz.'), ('2 ve 4', 'İkisi de hayalî.')],
+  'Kediye mama verilmesi gerçek hayatta olur.', gorsel=C(4)),
+S('K9 · doğru-yanlış', 'orta', 'görsel', "Çizgi film sahneleri için şu yargılar yazılmıştır:<br>1. 2. sahne hayal ürünüdür.<br>2. 4. sahne gerçek hayatta olabilir.<br>3. 3. sahne gerçek hayatta olabilir." + B + "Yargıların doğru (D) ya da yanlış (Y) olma sırası hangisidir?" + E,
+  'D, Y, D', [('D, D, D', 'Kedi bulutlarla konuşamaz.'), ('Y, Y, D', 'Kedi pelerinle uçamaz; hayalîdir.'), ('D, Y, Y', 'Mama vermek gerçektir.')],
+  'Gerçek ve hayalî ögeler ayırt edilmelidir.', gorsel=C(4)),
+S('K13 · görüş', 'zor', 'görsel', "Sahnelerden sonra iki öğrenci şunu söyledi:<br>Duru: “Hayalî sahneler olduğu için bu film değersizdir.”<br>Kaan: “Hayalî sahneler filmi eğlenceli yapıyor; ama gerçek olmadıklarını bilmeliyiz.”" + B + "Hangi öğrencinin değerlendirmesi daha yerindedir?" + E,
+  'Kaan’ın', [('Duru’nun', 'Hayal ögeleri bir eseri değersiz yapmaz.'), ('İkisinin de', 'Duru’nun yargısı aşırıdır.'), ('Hiçbirinin', 'Kaan dengeli değerlendirmiştir.')],
+  'Hayalî ögeler eğlendirir; gerçekle karıştırılmamalıdır.', gorsel=C(4)),
+# ---------- C05 grafik
+S('GR · grafik okuma', 'kolay', 'görsel', "Grafikte bir sınıfın kahvaltı anketi sonuçları gösterilmiştir." + B + "Kahvaltı yapan öğrenci sayısı kaçtır?" + E,
+  '20', [('6', 'Kahvaltı yapmayanların sayısı.'), ('26', 'Toplam öğrenci sayısı.'), ('14', 'Fark.')],
+  'Grafikte “Kahvaltı yapıyor” sütunu 20’dir.', gorsel=C(5)),
+S('K10 · hata bulma', 'orta', 'görsel', "Bir öğrenci sunumunda bu grafiği gösterip “Sınıfımızın çoğu kahvaltı yapmıyor.” dedi." + B + "Bu konuşmanın içeriğiyle ilgili hangisi doğrudur?" + E,
+  'Konuşmacının sözü grafikteki verilerle çelişmektedir.', [('Konuşmacı grafiği doğru yorumlamıştır.', '20 > 6; çoğu kahvaltı yapıyor.'), ('Grafikte kahvaltı bilgisi yoktur.', 'Var.'), ('Konuşmacı kaynak göstermemiştir.', 'Grafiği göstermiştir; sorun yorumdadır.')],
+  'Söylenen ile gösterilen veri uyumlu olmalıdır.', gorsel=C(5)),
+S('K8 · boşluk doldurma', 'zor', 'görsel', "Grafiğe göre konuşmacının cümlesi düzeltilecektir: “Sınıfımızda her ...... öğrenciden yaklaşık üçü kahvaltı yapıyor.”" + B + "Boşluğa hangisi gelmelidir?" + E,
+  'dört', [('iki', 'Her iki öğrenciden üçü olamaz.'), ('on', 'Oran uymaz.'), ('altı', '26’da 20 için uygun değil.')],
+  '20/26 yaklaşık 3/4’tür.', gorsel=C(5)),
+# ---------- C06 diyalog
+S('K2 · tek doğru', 'orta', 'görsel', "Görselde öğrencilerin dinledikleri söyleşi sonrası konuşmaları verilmiştir." + B + "Hangi öğrenci görüşünü yalnızca kendi deneyimine dayandırmıştır?" + E,
+  'Can', [('Ece', 'Ece diş hekiminin sözünü aktarıyor.'), ('Defne', 'Defne Can’ın yanılgısını gösteriyor.'), ('Ece ve Defne', 'Yalnız Can kendi deneyimine dayanıyor.')],
+  'Can “dişim ağrımıyor” diyerek kendi durumunu genelliyor.', gorsel=C(6)),
+S('K6 · neden-sonuç', 'zor', 'görsel', "Diyalogda Defne, Can’ın görüşüne itiraz etmiştir." + B + "Defne’nin itirazının gerekçesi nedir?" + E,
+  'Bir kişinin deneyiminden herkes için geçerli bir sonuç çıkarılamaz.', [('Can diş hekimine gitmemiştir.', 'Söylenmiyor.'), ('Şeker her zaman dişleri hemen ağrıtır.', 'Defne böyle demiyor.'), ('Ece diş hekimi değildir.', 'İlgisiz.')],
+  'Defne, tek örnekten genelleme yapılamayacağını söylüyor.', gorsel=C(6)),
+S('BG · bilgi', 'orta', 'görsel', "Diyalogda Ece, söyleşideki bilgiyi aktarmıştır." + B + "Ece’nin aktardığı bilginin güvenilir olmasının nedeni nedir?" + E,
+  'Konusunda uzman birinden, diş hekiminden alınmış olması', [('Ece’nin çok konuşması', 'Ölçüt değil.'), ('Bilginin kısa olması', 'Ölçüt değil.'), ('Can’ın bu bilgiye katılması', 'Can katılmıyor.')],
+  'Uzman kaynaklar bilgiye güvenilirlik katar.', gorsel=C(6)),
+# ---------- K16 V01 daire grafik
+S('GS · resim okuma', 'kolay', 'görsel', "Görselde bir öğrenci su tüketimi hakkında konuşurken panodaki daire grafiği gösteriyor." + B + "Konuşmacının grafik kullanması içeriğe ne katar?" + E,
+  'Söylediklerini sayısal verilerle destekler.', [('Konuşmayı gereksiz uzatır.', 'Grafik içeriği güçlendirir.'), ('Dinleyicilerin dikkatini dağıtır.', 'Amaç bu değil.'), ('Konuşmanın konusunu değiştirir.', 'Konuyu destekler.')],
+  'Veri, konuşmanın inandırıcılığını artırır.', gorsel=K16(1)),
+S('K3 · olumsuz kök', 'zor', 'görsel', "Görseldeki öğrenci: “Grafikte görüldüğü gibi evlerde suyun en büyük bölümü banyoda harcanıyor.” dedi. Grafikte en büyük dilim mavidir ama grafikte renklerin ne anlama geldiği yazılmamıştır." + B + "Bu sunumu dinleyen biri için hangisi <u>söylenemez</u>?" + E,
+  'Grafik, mavi dilimin banyoyu gösterdiğini açıkça kanıtlamaktadır.', [('Grafikte bir dilim diğerlerinden büyüktür.', 'Görselde görülür.'), ('Dilimlerin anlamı açıklanmalıdır.', 'Doğru bir değerlendirme.'), ('Konuşmacı sözünü veriyle desteklemeye çalışmıştır.', 'Doğru.')],
+  'Renklerin anlamı yazılmadığı için grafik tek başına bunu kanıtlamaz.', gorsel=K16(1)),
+S('T3k · karar', 'orta', 'görsel', "Görseldeki sunumu dinleyen Zeynep, konuşmacının verilerini nereden aldığını merak ediyor." + B + "Zeynep ne yapmalıdır?" + E,
+  'Sunum bitince verilerin kaynağını sormalıdır.', [('Konuşmayı yarıda keserek itiraz etmelidir.', 'Saygısızlık.'), ('Grafiği görmezden gelmelidir.', 'Değerlendirme değil.'), ('Verilerin yanlış olduğunu kesin olarak söylemelidir.', 'Kanıtsız yargı.')],
+  'Kaynak sormak içeriği değerlendirmenin yoludur.', gorsel=K16(1)),
+# ---------- K16 V02 örnekler
+S('GS · resim okuma', 'orta', 'görsel', "Görseldeki öğrenci geri dönüşümü anlatırken masadaki nesneleri tek tek gösteriyor." + B + "Bu konuşmacı içeriğini nasıl desteklemiştir?" + E,
+  'Somut örnekler göstererek', [('Sayısal veri sunarak', 'Grafik ya da sayı yok.'), ('Bir uzmanın sözünü aktararak', 'Alıntı yok.'), ('Kendi deneyimini anlatarak', 'Nesneleri gösteriyor.')],
+  'Gazete, konserve ve matara somut örneklerdir.', gorsel=K16(2)),
+S('K10 · hata bulma', 'zor', 'görsel', "Görseldeki öğrenci masadaki nesneleri göstererek: “Gördüğünüz gibi bütün eşyalar geri dönüştürülebilir.” dedi." + B + "Bu sözün değerlendirilmesinde hangisi doğrudur?" + E,
+  'Üç örnekten bütün eşyalar için genelleme yapmak yanlıştır.', [('Söz tamamen doğrudur; örnekler bunu kanıtlar.', 'Az örnekle genelleme yapılmış.'), ('Masadaki nesneler geri dönüştürülemez.', 'Bunlar geri dönüştürülebilir.'), ('Konuşmacı hiç örnek göstermemiştir.', 'Üç örnek göstermiştir.')],
+  'Az sayıda örnek, “bütün” sözünü kanıtlamaz.', gorsel=K16(2)),
+S('K7 · sıralama', 'kolay', 'görsel', "Görseldeki öğrencinin masasında üç nesne vardır." + B + "Konuşmacının gösterdiği nesneler hangi konuyla ilgili bir içeriği desteklemektedir?" + E,
+  'Geri dönüşüm', [('Uzay', 'İlgisiz.'), ('Spor', 'İlgisiz.'), ('Trafik', 'İlgisiz.')],
+  'Gazete, konserve kutusu ve matara geri dönüşümle ilgilidir.', gorsel=K16(2)),
+# ---------- K16 V03 karşılaştırma
+S('GS · resim okuma', 'orta', 'görsel', "Görselde güneş alan bitki ile karanlıktaki bitki karşılaştırılıyor." + B + "Konuşmacı bu karşılaştırmayla hangi düşünceyi desteklemektedir?" + E,
+  'Bitkilerin sağlıklı büyümesi için ışığa ihtiyacı vardır.', [('Bitkiler karanlıkta daha iyi büyür.', 'Karanlıktaki bitki sararmış.'), ('Bitkilere su verilmemelidir.', 'Su konusu yok.'), ('Saksı rengi büyümeyi etkiler.', 'Görselde böyle bir şey yok.')],
+  'Güneşteki bitki yeşil, karanlıktaki sararmıştır.', gorsel=K16(3)),
+S('K9 · doğru-yanlış', 'zor', 'görsel', "Görseldeki sunumla ilgili şu yargılar yazılmıştır:<br>1. Konuşmacı iki durumu karşılaştırarak kanıt sunmuştur.<br>2. Karanlıktaki bitki daha sağlıklı görünmektedir.<br>3. Karşılaştırma, sözlerin inandırıcılığını artırmıştır." + B + "Yargıların doğru (D) ya da yanlış (Y) olma sırası hangisidir?" + E,
+  'D, Y, D', [('D, D, D', 'Karanlıktaki bitki sararmış.'), ('Y, Y, D', 'Karşılaştırma yapılmıştır.'), ('D, Y, Y', 'Karşılaştırma inandırıcılığı artırır.')],
+  'Kanıt olarak karşılaştırma sunulmuştur.', gorsel=K16(3)),
+S('US · uzun şıklı', 'kolay', 'görsel', "Görseldeki sunumu dinleyen öğrencilerden hangisi içeriği doğru değerlendirmiştir?" + B + "Doğru cevap hangisidir?" + E,
+  'İki bitkiyi yan yana göstermesi, ışığın önemini anlamamı kolaylaştırdı.',
+  [('Sunumda hiç kanıt yoktu, sadece konuşmacının fikirleri anlatıldı.', 'Karşılaştırma bir kanıttır.'), ('Bitkilerin ikisi de aynı durumdaydı, bu yüzden fark anlaşılmadı.', 'Biri yeşil, biri sararmış.'), ('Sunumda bitkiler değil, hayvanlar anlatıldı ve resimleri gösterildi.', 'Bitkiler gösterildi.')],
+  'Karşılaştırma içeriği somutlaştırmıştır.', gorsel=K16(3)),
+# ---------- K16 V04 alıntı
+S('BG · bilgi', 'kolay', 'görsel', "Görseldeki öğrenci elindeki kitaptan bir bilim insanının sözünü aktarıyor." + B + "Konuşmacı içeriğini nasıl desteklemiştir?" + E,
+  'Uzman bir kişinin sözünü aktararak', [('Masadaki nesneleri göstererek', 'Bu V02’deki yöntem; burada kitap ve alıntı var.'), ('Kendi rüyasını anlatarak', 'İlgisiz.'), ('Şarkı söyleyerek', 'İlgisiz.')],
+  'Panoda bilim insanı portresi ve tırnak işareti vardır.', gorsel=K16(4)),
+S('K13 · görüş', 'orta', 'görsel', "Görseldeki sunumu dinleyen iki öğrenci:<br>Ela: “Bilim insanının sözü konuşmayı daha güvenilir yaptı.”<br>Tan: “Konuşmacı, sözün hangi kitaptan alındığını da söylemeliydi.”" + B + "Hangisi doğrudur?" + E,
+  'İkisi de yerinde bir değerlendirme yapmıştır.', [('Yalnız Ela haklıdır.', 'Kaynağın adını vermek de önemlidir.'), ('Yalnız Tan haklıdır.', 'Uzman sözü güvenilirliği artırır.'), ('İkisi de haksızdır.', 'İki değerlendirme de yerindedir.')],
+  'Uzman alıntısı güvenilirliği artırır; kaynağın adı da belirtilmelidir.', gorsel=K16(4)),
+S('K6 · neden-sonuç', 'zor', 'görsel', "Görseldeki öğrenci bir bilim insanının sözünü aktardı ama söz, konuşmanın konusuyla ilgili değildi." + B + "Bunun sonucu ne olur?" + E,
+  'Alıntı konuşmayı desteklemez, dinleyicinin kafası karışır.', [('Konuşma daha inandırıcı olur.', 'İlgisiz alıntı inandırmaz.'), ('Konuşmanın konusu netleşir.', 'Tersine dağılır.'), ('Dinleyiciler hemen ikna olur.', 'Olmaz.')],
+  'Alıntı, konuyla ilgili olduğunda içeriği destekler.', gorsel=K16(4)),
+# ---------- K16 V05 tanımlama
+S('GS · resim okuma', 'kolay', 'görsel', "Görseldeki öğrenci kürsüde konuşurken ekranda sözlük, ok ve pusula resmi vardır." + B + "Konuşmacı büyük olasılıkla ne yapmaktadır?" + E,
+  'Pusulanın ne olduğunu tanımlamaktadır.', [('Pusulanın fiyatını söylemektedir.', 'Görselde fiyat yok.'), ('Sözlüğün rengini anlatmaktadır.', 'Amaç bu değil.'), ('Bir masal okumaktadır.', 'Görselde tanım düzeni var.')],
+  'Sözlük → pusula, bir kavramın tanımlandığını gösterir.', gorsel=K16(5)),
+S('K2 · tek doğru', 'zor', 'görsel', "Görseldeki öğrenci “Pusula, yön bulmaya yarayan bir araçtır.” dedi. Dinleyen Defne, sözün doğruluğunu kontrol etmek istiyor." + B + "Defne’nin en uygun davranışı hangisidir?" + E,
+  'Sözlüğe ya da güvenilir bir ansiklopediye bakmak', [('En yakın arkadaşına sormak', 'Bilgisi doğru olmayabilir.'), ('Konuşmacıya kesinlikle yanıldığını söylemek', 'Kanıtsız yargı.'), ('Hiçbir şey yapmadan unutmak', 'Değerlendirme yapılmaz.')],
+  'Tanımlar güvenilir kaynaklardan doğrulanır.', gorsel=K16(5)),
+S('K8 · boşluk doldurma', 'orta', 'görsel', "Görseldeki konuşmacı yeni bir kelimeyi açıklamak için sözlükten yararlanmıştır. Bu, konuşmanın ...... artırır." + B + "Boşluğa hangisi gelmelidir?" + E,
+  'anlaşılırlığını', [('süresini', 'Amaç süre değildir.'), ('gürültüsünü', 'İlgisiz.'), ('karışıklığını', 'Tersine azaltır.')],
+  'Tanımlama, bilinmeyen kelimeleri açıklar.', gorsel=K16(5)),
+# ---------- sözel
+S('K2 · tek doğru', 'kolay', 'sözel', ORM + B + "Bu metindeki hangi olay gerçek hayatta olamaz?" + E,
+  'Havuçların tavşanla konuşması', [('Tavşanın havuç saklaması', 'Olabilir.'), ('Tavşanın ormanda yaşaması', 'Gerçek.'), ('Komşularla paylaşmak', 'Gerçek hayatta olabilir.')],
+  'Havuçlar konuşamaz; hayalî ögedir.'),
+S('K3 · olumsuz kök', 'kolay', 'sözel', ARI + B + "Bu metinle ilgili hangisi <u>söylenemez</u>?" + E,
+  'Metinde hayalî ögeler ağırlıktadır.', [('Metin bilgi vermektedir.', 'Doğru.'), ('Arıların doğaya katkısından söz edilmektedir.', 'Doğru.'), ('Metindeki bilgiler gerçeğe dayanır.', 'Doğru.')],
+  'Metin bilgilendiricidir, hayalî öge yoktur.'),
+S('K9 · doğru-yanlış', 'kolay', 'sözel', HAB + "<br>Bu haber için şu yargılar yazılmıştır:<br>1. Haberde dikilen fidan sayısı verilmiştir.<br>2. Haberde bilginin kaynağı belirtilmiştir.<br>3. Haber bir masaldır." + B + "Yargıların doğru (D) ya da yanlış (Y) olma sırası hangisidir?" + E,
+  'D, D, Y', [('D, Y, Y', 'Okul müdürü kaynak olarak verilmiştir.'), ('Y, D, Y', '30 fidan denmiştir.'), ('D, D, D', 'Haber gerçek bir olayı anlatır.')],
+  'Haber gerçek bir olayı kaynak ve sayıyla aktarır.'),
+S('BG · bilgi', 'zor', 'sözel', SUN + B + "Konuşmacının sözlerinden hangisi en zayıf kanıttır?" + E,
+  'Bir arkadaşının su içmediği gün başının ağrıması', [('Okul hemşiresinin anlattıkları', 'Uzman kaynak.'), ('Vücudun büyük bölümünün su olması', 'Bilimsel bilgi.'), ('Hemşirenin su içmeyi önermesi', 'Uzman önerisi; metinde dolaylı.')],
+  'Tek kişinin deneyimi genelleme için zayıftır.'),
+S('K6 · neden-sonuç', 'kolay', 'sözel', SUN + B + "Konuşmacı neden okul hemşiresinin sözünü aktarmıştır?" + E,
+  'Söylediklerini güvenilir bir kaynakla desteklemek için', [('Konuşmayı uzatmak için', 'Amaç bu değil.'), ('Hemşireyi tanıtmak için', 'Asıl amaç bu değil.'), ('Dinleyicileri güldürmek için', 'Mizah yok.')],
+  'Uzman kaynağı içeriği güçlendirir.'),
+S('US · uzun şıklı', 'orta', 'sözel', M("Yeni çıkan ‘Akıllı Kalem’ ile ödevleriniz kendiliğinden yapılır! Hemen alın, bir daha hiç çalışmayın!") + B + "Bu reklamı dinleyen bir öğrencinin en doğru değerlendirmesi hangisidir?" + E,
+  'Hiçbir kalem ödevi kendiliğinden yapamaz; reklam ürünü satmak için abartı kullanıyor.',
+  [('Bu kalemi alırsam gerçekten hiç çalışmama gerek kalmaz, hemen almalıyım.', 'Abartıya inanmak.'), ('Reklamda kalemin rengi söylenmediği için reklam yalandır.', 'Gerekçe ilgisiz.'), ('Reklamlardaki her söz bilimsel olarak kanıtlanmış gerçeklerdir.', 'Yanlış genelleme.')],
+  'Reklamlar eleştirel dinlenmelidir.'),
+S('T3k · karar', 'kolay', 'sözel', "Teneffüste bir öğrenci: “Duyduğuma göre okulun kantini kapanacakmış.” dedi." + B + "Bunu dinleyen biri ne yapmalıdır?" + E,
+  'Bilginin doğruluğunu öğretmenine ya da okul yönetimine sormalıdır.', [('Hemen herkese yaymalıdır.', 'Doğrulanmamış.'), ('Kantine bir daha gitmemelidir.', 'Doğrulanmadan karar.'), ('Bilgiyi kesin doğru kabul etmelidir.', '“Duyduğuma göre” belirsiz.')],
+  'Kaynağı belirsiz bilgi doğrulanmalıdır.'),
+S('K7 · sıralama', 'orta', 'sözel', "Bir haberi dinlerken içeriği değerlendirmek için şu adımlar izlenecek: kaynağı kim? → bilgi kanıtlanabilir mi? → başka kaynakla karşılaştır." + B + "Ali bir haberi dinledi ve kaynağının bir haber ajansı olduğunu öğrendi. Sıradaki adımı nedir?" + E,
+  'Bilginin kanıtlanabilir olup olmadığını düşünmek', [('Kaynağı tekrar sormak', 'Bu adım tamamlandı.'), ('Haberi hemen paylaşmak', 'Adımlarda yok.'), ('Başka kaynakla karşılaştırmayı atlamak', 'Son adım atlanmamalı.')],
+  'Kaynak öğrenildikten sonra kanıt düşünülür.'),
+S('K10 · hata bulma', 'orta', 'sözel', ARI + "<br>Kerem: “Metinde ‘Bir kovanda binlerce arı bulunabilir.’ deniyor; bu bir görüştür.”" + B + "Kerem’in değerlendirmesindeki hata nedir?" + E,
+  'Kanıtlanabilir bir bilgiyi görüş sanmıştır.', [('Metni hiç dinlememiştir.', 'Cümleyi doğru aktarmıştır.'), ('Cümleyi hayal ürünü saymıştır.', 'Böyle demiyor.'), ('Cümlede sayı olduğunu fark etmemiştir.', 'Asıl hata bilgi/görüş ayrımı.')],
+  'Arı sayısı araştırılıp doğrulanabilir; bilgidir.'),
+S('K13 · görüş', 'kolay', 'sözel', ORM + "<br>Ece: “Bu metin bir masal; konuşan havuçlar hayal ürünü.”<br>Can: “Bu metin bir haber; olaylar gerçekten yaşanmış.”" + B + "Hangi öğrencinin değerlendirmesi doğrudur?" + E,
+  'Ece’nin', [('Can’ın', 'Havuçların konuşması gerçek değil.'), ('İkisinin de', 'Can yanılıyor.'), ('Hiçbirinin', 'Ece haklı.')],
+  'Hayalî ögeler metnin masal olduğunu gösterir.'),
+S('GR · tablo okuma', 'zor', 'sözel', "Dinlenen iki habere ait bilgiler: 1. haber: kaynak: belediye, tarih: 5 Mart. 2. haber: kaynak: “bir tanıdık”, tarih: yok." + B + "Bu bilgilere göre hangi değerlendirme doğrudur?" + E,
+  '1. haber daha güvenilirdir çünkü kaynağı ve tarihi bellidir.', [('2. haber daha güvenilirdir çünkü bir tanıdıktan gelmiştir.', 'Tanıdık resmî kaynak değildir.'), ('İki haber de aynı derecede güvenilirdir.', 'Kaynakları farklı.'), ('Hiçbir haber değerlendirilemez.', 'Kaynak ve tarih değerlendirme sağlar.')],
+  'Kaynağı ve tarihi belli olan haber daha güvenilirdir.'),
+S('K7 · sıralama', 'zor', 'sözel', HAB + B + "Bu haberin içeriği değerlendirilirken hangi soru <b>ilk</b> olarak sorulmalıdır?" + E,
+  'Bu bilgiyi kim açıklamış?', [('Fidanlar ne renk?', 'İçerik değerlendirmesi için önemsiz.'), ('Haber kaç dakika sürdü?', 'Önemsiz.'), ('Bu haber ilginç mi?', 'Güvenilirliği göstermez.')],
+  'Önce bilginin kaynağı sorgulanır.'),
+S('K2 · tek doğru', 'orta', 'sözel', M("Bilim insanları, Ay’ın Dünya’nın çevresinde yaklaşık bir ayda dolandığını belirtiyor. Ay’da hava olmadığı için orada ses yayılmaz.") + B + "Bu metnin içeriğiyle ilgili hangisi doğrudur?" + E,
+  'Metin, bilim insanlarına dayanan bilgiler içermektedir.', [('Metin bir masaldır.', 'Hayalî öge yok.'), ('Metindeki bilgiler bir söylentidir.', 'Kaynak bilim insanlarıdır.'), ('Metin bir reklamdır.', 'Ürün tanıtılmıyor.')],
+  'Bilgi, kaynağıyla birlikte verilmiştir.'),
+S('K3 · olumsuz kök', 'orta', 'sözel', M("Kardeşim dün akşam bana ‘Ben dünyanın en hızlı koşucusuyum!’ dedi. Sonra bahçede benimle yarıştı ve ben kazandım.") + B + "Bu metinle ilgili hangisi <u>söylenemez</u>?" + E,
+  'Kardeşin sözü olaylarla kanıtlanmıştır.', [('Kardeşin sözü abartılıdır.', 'Doğru.'), ('Yarış, kardeşin sözünü çürütmüştür.', 'Doğru.'), ('Anlatıcı yarışı kazanmıştır.', 'Doğru.')],
+  'Yarışı kaybetmesi, sözünün doğru olmadığını gösterir.'),
+S('K8 · boşluk doldurma', 'orta', 'sözel', "Dinlediğimiz bir metindeki bilgilerin doğru olup olmadığını anlamak için bilgiyi başka ...... kaynaklarla karşılaştırırız." + B + "Boşluğa hangisi gelmelidir?" + E,
+  'güvenilir', [('eğlenceli', 'Eğlence doğruluğu göstermez.'), ('renkli', 'İlgisiz.'), ('kısa', 'İlgisiz.')],
+  'Bilgi güvenilir kaynaklarla doğrulanır.'),
+S('US · uzun şıklı', 'zor', 'sözel', M("Dinlediğimiz radyo programında konuşmacı, ‘Kışın soğuk havada dışarı çıkan herkes kesinlikle hasta olur.’ dedi. Bunun için hiçbir kanıt ya da uzman görüşü göstermedi.") + B + "Bu sözün değerlendirmesi hangisidir?" + E,
+  'Söz kanıtsız ve “herkes, kesinlikle” gibi kelimelerle aşırı genelleme içerdiği için güvenilir değildir.',
+  [('Söz radyoda söylendiği için mutlaka doğrudur, sorgulamaya gerek yoktur.', 'Kanalın adı kanıt değildir.'), ('Söz kışla ilgili olduğu için yaz aylarında da geçerlidir.', 'İlgisiz.'), ('Söz kısa olduğu için anlaşılmaz ve değerlendirilemez.', 'Değerlendirilebilir.')],
+  'Kanıtsız genellemeler güvenilir değildir.'),
+S('K6 · neden-sonuç', 'zor', 'sözel', M("Okul gazetesinde ‘Öğrencilerimizin yarısı her gün kitap okuyor.’ yazıyordu. Haberin altında, ankete okuldaki 400 öğrencinin katıldığı belirtilmişti.") + B + "Haberin güvenilir bulunmasının nedeni nedir?" + E,
+  'Bilginin çok sayıda öğrenciyle yapılan bir ankete dayanması', [('Haberin okul gazetesinde olması', 'Tek başına yeterli değil.'), ('Haberin kitapla ilgili olması', 'Konu güvenilirliği belirlemez.'), ('Haberin kısa olması', 'İlgisiz.')],
+  'Anket ve katılımcı sayısı kanıt sunar.'),
+]
+
+O_ = [
+O('reklam', 'kolay', "Görseldeki reklamı inceleyiniz.", [("Reklamdaki abartılı iki sözü yazınız.", 2, 'Uçar gibi koşar; bir günde şampiyon', 'Her biri 1 p.'), ("Denenerek doğrulanabilecek bir sözü yazınız.", 2, 'Hafif taban', '2 p.')], gorsel=C(1)),
+O('haber tablosu', 'kolay', "Tabloyu inceleyiniz.", [("Hangi haberler güvenilirdir?", 2, '1 ve 3', '2 p.'), ("Bir haberin güvenilir olup olmadığını anlamak için iki ölçüt yazınız.", 2, 'Kaynak, tarih/yer', '2 p.')], gorsel=C(2)),
+O('yazışma', 'kolay', "Yazışmayı inceleyiniz.", [("Hangi öğrencinin bilgisi doğrudur?", 1, 'Arda', '1 p.'), ("Selin’e bir öneride bulununuz.", 3, 'Paylaşmadan önce doğrula.', '3 p.')], gorsel=C(3)),
+O('gerçek-hayal', 'kolay', "Sahneleri inceleyiniz.", [("Hayalî sahnelerin numaralarını yazınız.", 2, '2, 4', '2 p.'), ("Gerçek hayatta olabilecek bir sahne de siz yazınız.", 2, 'Açık uçlu', '2 p.')], gorsel=C(4)),
+O('grafik', 'kolay', "Grafiği inceleyiniz.", [("Konuşmacının “Çoğu kahvaltı yapmıyor.” sözü doğru mu? Neden?", 4, 'Hayır; 20 yapıyor, 6 yapmıyor.', 'Cevap 1, gerekçe 3 p.')], gorsel=C(5)),
+O('şeker', 'orta', "Diyaloğu inceleyiniz.", [("Hangi öğrencinin bilgisi uzman kaynağa dayanır?", 1, 'Ece', '1 p.'), ("Can’ın değerlendirmesindeki yanlışı açıklayınız.", 3, 'Tek kişilik deneyimden genelleme', '3 p.')], gorsel=C(6)),
+O('veri', 'orta', "Görseldeki sunumu inceleyiniz.", [("Konuşmacı içeriğini neyle desteklemiş?", 2, 'Daire grafikle', '2 p.'), ("Grafikte eksik gördüğünüz bir şeyi yazınız.", 2, 'Renklerin anlamı/kaynak', '2 p.')], gorsel=K16(1)),
+O('örnek', 'orta', "Görseldeki sunumu inceleyiniz.", [("Konuşmacının gösterdiği örnekleri yazınız.", 3, 'Gazete, konserve, matara', 'Her biri 1 p.'), ("Örnek göstermek konuşmaya ne katar?", 1, 'Somutlaştırır', '1 p.')], gorsel=K16(2)),
+O('karşılaştırma', 'orta', "Görseldeki sunumu inceleyiniz.", [("Konuşmacının vardığı sonucu yazınız.", 2, 'Bitkiler ışığa ihtiyaç duyar.', '2 p.'), ("Bu sonuç sizce inandırıcı mı? Neden?", 2, 'Evet, karşılaştırma var.', '2 p.')], gorsel=K16(3)),
+O('alıntı', 'orta', "Görseldeki sunumu inceleyiniz.", [("Alıntının konuşmaya katkısını yazınız.", 2, 'Güvenilirlik', '2 p.'), ("Alıntı yaparken nelere dikkat edilmelidir? İki madde yazınız.", 2, 'Kaynağı belirtmek, konuyla ilgili olmak', '2 p.')], gorsel=K16(4)),
+O('tanım', 'zor', "Görseldeki sunumu inceleyiniz.", [("Konuşmacının yaptığı açıklamanın türü nedir?", 1, 'Tanımlama', '1 p.'), ("Bu tanımın doğruluğunu nasıl kontrol edersiniz?", 3, 'Sözlük/ansiklopedi', '3 p.')], gorsel=K16(5)),
+O('masal', 'zor', ORM, [("Metindeki gerçek ve hayalî birer ögeyi yazınız.", 2, 'Gerçek: tavşan havuç saklar; Hayal: havuçlar konuşur', '2 p.'), ("Metnin türünü gerekçesiyle yazınız.", 2, 'Masal; hayalî öge var', '2 p.')]),
+O('su', 'zor', SUN, [("Konuşmacının en güçlü ve en zayıf kanıtını yazınız.", 2, 'Hemşire / arkadaşın baş ağrısı', '2 p.'), ("Konuşmayı daha inandırıcı yapmak için bir öneri yazınız.", 2, 'Veri, uzman görüşü', '2 p.')]),
+O('haber', 'zor', HAB, [("Haberdeki kanıtlanabilir iki bilgiyi yazınız.", 2, '30 fidan; 4. sınıflar dikti', '2 p.'), ("Haberin kaynağı kimdir? Güvenilir mi?", 2, 'Okul müdürü; evet', '2 p.')]),
+O('söylenti', 'zor', "Bir arkadaşınız: “Söylentiye göre yarın sınav yokmuş.” diyor.", [("Bu bilginin güvenilirliğini değerlendiriniz.", 2, 'Kaynak belirsiz; güvenilmez', '2 p.'), ("Bilgiyi doğrulamak için ne yaparsınız?", 2, 'Öğretmene sorarım.', '2 p.')]),
+]
+
+derle(kod=KOD, cikti='Dinlediklerinin/izlediklerinin içeriğini değerlendirir.', ders='Türkçe', ders_kod='turkce',
+      ders_klasor='turkce', konu='İçeriği değerlendirme', T=T, O_=O_, seed=4111, gorsel_hedef=0.6, sinif=4,
+      not_='4. sınıf, 2019 programı; 4 şık. Dinleme/izleme metinleri kökte verilmiştir.')
