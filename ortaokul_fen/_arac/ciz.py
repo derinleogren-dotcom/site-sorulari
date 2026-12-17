@@ -271,3 +271,24 @@ def duruslar(liste):
         n=len(liste); bos(ax,(-.9,n*2.1-.9),(-1.65,1.05))
         for i,(tu,e) in enumerate(liste): durus_ciz(ax,i*2.1,0,tu); ax.text(i*2.1+.1,-1.55,e,ha="center",fontsize=9,weight="bold")
     return (f,(1.35*len(liste)+.3,1.9))
+GEZ=["Merkür","Venüs","Dünya","Mars","Jüpiter","Satürn","Uranüs","Neptün"]
+GR={"Merkür":(.16,"#9a9a9a"),"Venüs":(.24,"#e0c27a"),"Dünya":(.25,"#4a90d9"),"Mars":(.2,"#c1440e"),"Jüpiter":(.55,"#d8a46a"),"Satürn":(.47,"#e8cf8f"),"Uranüs":(.36,"#8fd3e0"),"Neptün":(.35,"#3f6fd1")}
+def gunes_sis(etiket=None,kusak=True,vurgu=(),yorunge_ciz=False,gunes=True):
+    """etiket: 8 uzunlukta liste (None -> ad), '' -> yazısız"""
+    et=etiket or GEZ
+    def f(ax):
+        bos(ax,(-1.6,17.2),(-1.5,1.3))
+        if gunes: ax.add_patch(Wedge((-1.6,0),1.5,-90,90,fc="#ffc92e",ec="#f39c12")); ax.text(-.9,-1.35,"Güneş",ha="center",fontsize=8)
+        xs=[1,2.3,3.6,4.9,7.6,10.2,12.8,15.4]
+        if kusak:
+            r=np.random.RandomState(5)
+            for _ in range(70): ax.plot(r.uniform(5.7,6.5),r.uniform(-.9,.9),".",ms=2,c="#776")
+        for i,(g,x) in enumerate(zip(GEZ,xs)):
+            rr,c=GR[g]
+            if yorunge_ciz: ax.plot([x,x],[-1.1,1.1],c="#ccc",lw=.6,zorder=0)
+            ax.add_patch(Circle((x,0),rr,fc=c,ec="k" if i in vurgu else "#555",lw=2.5 if i in vurgu else .6,zorder=3))
+            if g=="Satürn": ax.add_patch(matplotlib.patches.Ellipse((x,0),rr*3.2,rr*.8,fill=False,ec="#b89b5e",lw=2,zorder=4))
+            if g in("Jüpiter","Uranüs","Neptün"): ax.add_patch(matplotlib.patches.Ellipse((x,0),rr*2.6,rr*.5,fill=False,ec="#998",lw=.7,zorder=4))
+            if g=="Dünya": ax.add_patch(Circle((x+.22,.32),.07,fc="#ccc",ec="#666",zorder=4))
+            if et[i]: ax.text(x,-1.3,et[i],ha="center",fontsize=8.5,weight="bold")
+    return (f,(9,1.6))
