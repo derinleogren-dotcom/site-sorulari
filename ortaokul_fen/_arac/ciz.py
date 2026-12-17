@@ -983,7 +983,7 @@ def cift_cubuk(kat,s1,s2,e1,e2,yl,renk=("#64b5f6","#ffb74d")):
         x=np.arange(len(kat)); w=.38
         ax.bar(x-w/2,s1,w,color=renk[0],ec="k",label=e1); ax.bar(x+w/2,s2,w,color=renk[1],ec="k",label=e2)
         for i,(a,b) in enumerate(zip(s1,s2)):
-            ax.text(i-w/2,a+1,f"{a:g}",ha="center",fontsize=8); ax.text(i+w/2,b+1,f"{b:g}",ha="center",fontsize=8)
+            m_=max(max(s1),max(s2))*.02; ax.text(i-w/2,a+m_,f"{a:g}",ha="center",fontsize=8); ax.text(i+w/2,b+m_,f"{b:g}",ha="center",fontsize=8)
         ax.set_xticks(x); ax.set_xticklabels(kat); ax.set_ylabel(yl); ax.legend(fontsize=8); ax.spines[["top","right"]].set_visible(False)
         ax.set_ylim(0,max(max(s1),max(s2))*1.2)
     return (f,(5.2,3))
@@ -1021,3 +1021,12 @@ def sindirim_sema(et):
             ax.text(tx,y,lab,ha="left" if sag else "right",va="center",fontsize=10,weight="bold")
         ax.set_xlim(-5.2,5.2); ax.set_ylim(-.2,9.6); ax.set_aspect("equal"); ax.axis("off")
     return (f,(4.2,4.0))
+def tabak_ciz(dilim,baslik=""):
+    """dilim: [(ad, pay, renk)]"""
+    def f(ax):
+        ad=[d[0] for d in dilim]; pay=[d[1] for d in dilim]; rn=[d[2] for d in dilim]
+        ax.pie(pay,labels=ad,colors=rn,startangle=90,wedgeprops=dict(ec="w",lw=2),textprops=dict(fontsize=9))
+        ax.add_patch(Circle((0,0),1.12,fc="none",ec="#9e9e9e",lw=3))
+        if baslik: ax.set_title(baslik,fontsize=10)
+        ax.set_aspect("equal")
+    return (f,(3.8,3.2))
