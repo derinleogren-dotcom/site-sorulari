@@ -493,3 +493,15 @@ def cim_kap(liste):
             ax.text(x,-1.55,e,ha="center",fontsize=9,weight="bold")
             if u: ax.text(x,1.4,u,ha="center",fontsize=7.5)
     return (f,(1.35*n+.3 if (n:=len(liste)) else 2,2.3))
+def dongu(asamalar,baslik="",renk="#fff3e0"):
+    """Yaşam döngüsü: kutular çember üzerinde, oklarla."""
+    def f(ax):
+        n=len(asamalar); bos(ax,(-2.3,2.3),(-1.9,2.1))
+        if baslik: ax.text(0,0,baslik,ha="center",va="center",fontsize=9,style="italic")
+        P=[(1.45*np.sin(2*np.pi*i/n),1.3*np.cos(2*np.pi*i/n)) for i in range(n)]
+        for i,(x,y) in enumerate(P):
+            a,b=P[i],P[(i+1)%n]; d=np.array(b)-np.array(a); u=d/np.linalg.norm(d)
+            ok(ax,tuple(np.array(a)+u*.55),tuple(np.array(b)-u*.55),c="#555",cs="arc3,rad=-.2")
+        for (x,y),e in zip(P,asamalar):
+            ax.text(x,y,e,ha="center",va="center",fontsize=9,weight="bold",bbox=dict(boxstyle="round,pad=.35",fc=renk,ec="#e65100"))
+    return (f,(3.4,3.0))
