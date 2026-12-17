@@ -1,3 +1,4 @@
+import matplotlib, matplotlib.patches
 import numpy as np
 from matplotlib.patches import Circle, FancyArrowPatch, Rectangle, Wedge
 from matplotlib.patches import Circle, FancyArrowPatch, Rectangle, Wedge
@@ -143,3 +144,33 @@ def terazi(sol="",sag="",egim=0,sol_r="#c66",sag_r="#69c"):
             ax.plot([sx-.5,sx,sx+.5],[yy-1,yy,yy-1],c="k",lw=1); ax.plot([sx-.7,sx+.7],[yy-1,yy-1],c="k",lw=3)
             if lab: ax.add_patch(Rectangle((sx-.4,yy-.98),.8,.6,fc=r,ec="k")); ax.text(sx,yy-.68,lab,ha="center",va="center",fontsize=8,weight="bold")
     return (f,(4,2.4))
+def hucre_ciz(ax,x,y,tur="bitki",etiket=None,s=1.0):
+    """etiket: {parça: harf}. parçalar: duvar, zar, sitoplazma, cekirdek, koful, kloroplast, mitokondri, sentrozom"""
+    E=etiket or {}; pos={}
+    if tur=="bitki":
+        ax.add_patch(Rectangle((x-1.6*s,y-1.1*s),3.2*s,2.2*s,fc="#cfe8b0",ec="#3a6b1f",lw=3)); pos["duvar"]=(x+1.6*s,y+1.0*s)
+        ax.add_patch(Rectangle((x-1.5*s,y-1.0*s),3.0*s,2.0*s,fc="#eaf6d8",ec="#6a9",lw=1)); pos["zar"]=(x+1.5*s,y-.95*s); pos["sitoplazma"]=(x-1.3*s,y-.8*s)
+        ax.add_patch(Rectangle((x-.6*s,y-.65*s),1.7*s,1.3*s,fc="#cde9f7",ec="#58a",lw=1)); pos["koful"]=(x+.25*s,y)
+        ax.add_patch(Circle((x-1.05*s,y+.45*s),.32*s,fc="#b38bd1",ec="k")); pos["cekirdek"]=(x-1.05*s,y+.45*s)
+        for cx,cy in [(-1.2,-.3),(1.3,.7),(1.3,-.7),(-.3,.85),(.6,-.85)]: ax.add_patch(matplotlib.patches.Ellipse((x+cx*s,y+cy*s),.32*s,.16*s,fc="#3c9a3c",ec="k",lw=.5))
+        pos["kloroplast"]=(x+1.3*s,y+.7*s)
+    else:
+        t=np.linspace(0,2*np.pi,80); r=1.2*s*(1+.06*np.sin(5*t)); ax.fill(x+r*np.cos(t)*1.15,y+r*np.sin(t),fc="#f6dede",ec="#a55",lw=1.2)
+        pos["zar"]=(x+1.38*s,y); pos["sitoplazma"]=(x+.6*s,y-.75*s)
+        ax.add_patch(Circle((x-.15*s,y+.1*s),.38*s,fc="#b38bd1",ec="k")); pos["cekirdek"]=(x-.15*s,y+.1*s)
+        for cx,cy in [(.55,.55),(-.8,-.5)]: ax.add_patch(Circle((x+cx*s,y+cy*s),.12*s,fc="#cde9f7",ec="#58a")); 
+        pos["koful"]=(x+.55*s,y+.55*s)
+        for cx,cy in [(-.7,.55),(.75,-.25)]: ax.add_patch(matplotlib.patches.Ellipse((x+cx*s,y+cy*s),.34*s,.16*s,fc="#e98a3a",ec="k",lw=.5))
+        pos["mitokondri"]=(x+.75*s,y-.25*s); ax.plot([x+.25*s,x+.35*s],[y-.55*s,y-.45*s],c="k",lw=2); ax.plot([x+.3*s,x+.4*s],[y-.6*s,y-.5*s],c="k",lw=2); pos["sentrozom"]=(x+.33*s,y-.52*s)
+    if tur=="bitki": ax.add_patch(matplotlib.patches.Ellipse((x-.35*s,y-.75*s),.3*s,.14*s,fc="#e98a3a",ec="k",lw=.5)); pos["mitokondri"]=(x-.35*s,y-.75*s)
+    for p,h in E.items():
+        px,py=pos[p]; tx=x+2.3*s if px>=x else x-2.3*s; ty=py
+        ax.annotate(h,(px,py),(tx,ty),fontsize=10,weight="bold",ha="center",va="center",arrowprops=dict(arrowstyle="-|>",lw=.8,color="#c00",mutation_scale=9)); ax.plot(px,py,"o",ms=3,c="#c00")
+def hucreler(liste,gen=None):
+    """liste: [(tur, etiket dict, başlık)]"""
+    def f(ax):
+        n=len(liste); bos(ax,(-2.8,n*5.6-2.8),(-1.6,1.8))
+        for i,(tu,e,b) in enumerate(liste):
+            hucre_ciz(ax,i*5.6,0,tu,e)
+            if b: ax.text(i*5.6,1.55,b,ha="center",fontsize=10,weight="bold")
+    return (f,(gen or 3*len(liste),2.2))
