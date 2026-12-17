@@ -548,3 +548,18 @@ def beyin_sema(et=("Büyük beyin","Beyincik","Omurilik soğanı","Omurilik")):
         for p,q,t in L:
             if t: ax.annotate(t,p,q,fontsize=11,fontweight="bold",ha="center",arrowprops=dict(arrowstyle="-",lw=1))
     return (f,(4.2,3.4))
+
+BEZ_YER={"hipofiz":(0,3.15),"tiroit":(0,2.35),"timus":(0,1.6),"bobrekustu":(.55,.55),"pankreas":(-.35,.25),"esey":(0,-.75)}
+def bez_sema(et):
+    """et: {bez_anahtar: etiket}; vücut silueti üzerinde bez noktaları."""
+    def f(ax):
+        bos(ax,(-3,3),(-1.3,4))
+        from matplotlib.patches import FancyBboxPatch
+        ax.add_patch(Circle((0,3.2),.55,fc="#ffe0b2",ec="#555",lw=1.3))
+        ax.add_patch(Rectangle((-.2,2.0),.4,.7,fc="#ffe0b2",ec="#555",lw=1.3))
+        ax.add_patch(FancyBboxPatch((-1,-1),2,3,boxstyle="round,pad=0.1",fc="#ffe0b2",ec="#555",lw=1.3))
+        for i,(k,t) in enumerate(et.items()):
+            x,y=BEZ_YER[k]; ax.add_patch(Circle((x,y),.13,fc="#e53935",ec="#333",zorder=3))
+            sx=2.3 if x>0 else (-2.3 if x<0 else (-2.3 if i%2==0 else 2.3))
+            ax.annotate(t,(x,y),(sx,y),fontsize=11,fontweight="bold",ha="center",va="center",arrowprops=dict(arrowstyle="-",lw=1))
+    return (f,(3.6,3.4))
