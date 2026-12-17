@@ -1,0 +1,24 @@
+"""İTA.8.2.7 ortak metin ve veri."""
+HARITA7 = "(1 Biga, 2 Hendek, 3 Bolu, 4 Yozgat, 5 Zara, 6 Bozkır, 7 Kütahya; kırmızı nokta Ankara)"
+FETVA_IST = "“Kuvâ-yı Millîye'ye katılanlar padişaha isyan etmiştir; bunlarla savaşmak dinen gereklidir.” (Şeyhülislam fetvasından, Nisan 1920, sadeleştirilmiştir)"
+FETVA_ANK = "“Halife düşman elinde esirdir; baskı altında verilen fetva geçersizdir. Vatanı kurtarmak için savaşmak dinî bir görevdir.” (Ankara müftülerinin fetvasından, Nisan 1920, sadeleştirilmiştir)"
+HIYANET = ["Hıyanet-i Vataniye Kanunu (29 Nisan 1920)", "“Meclisin meşruluğuna karşı söz, yazı ya da davranışla karşı çıkanlar vatan haini sayılır ve cezalandırılır.” (sadeleştirilmiştir)"]
+AYK = (["İstanbul ve İtilaf kışkırtması", "Azınlık ayaklanmaları", "Kuvâ-yı Millîye'den çıkanlar"], [12, 5, 2])
+DAVA = (["Eylül", "Ekim", "Kasım", "Aralık"], [40, 90, 130, 150])
+BOLGE7 = [("Marmara", 30), ("İç Anadolu", 35), ("Karadeniz", 20), ("Diğer", 15)]
+FIRAR = (["Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim"], [2000, 1800, 1500, 900, 500])
+AYLIK = (["Mart", "Nisan", "Mayıs", "Haziran", "Temmuz"], [1, 4, 6, 3, 2])
+SEYYARE = (["Düzce-Hendek", "Yozgat", "Konya"], [3000, 2000, 1000])
+FIRARI_KANUN = ["Firariler Hakkında Kanun (11 Eylül 1920)", "“Askerlikten kaçanları ve onlara yardım edenleri yargılamak üzere TBMM üyelerinden oluşan İstiklal Mahkemeleri kurulmuştur. Bu mahkemelerin kararları kesindir.” (sadeleştirilmiştir)"]
+DAVA_TUR = [("Firarilik", 60), ("Ayaklanmaya katılma", 25), ("Casusluk", 10), ("Diğer", 5)]
+KATILIM = (["İstanbul hükûmeti yanlıları", "Azınlıklar", "Ethem'in kuvvetleri"], [5000, 2500, 1000])
+ORDU = (["Ekim 1920", "Kasım 1920", "Aralık 1920", "Ocak 1921"], [("Düzenli ordu", [10000, 14000, 20000, 28000], 0), ("Kuvâ-yı Seyyare", [6000, 5000, 3000, 500], 2)])
+SURE = (["Düzce", "Çapanoğulları", "Delibaş Mehmet"], [45, 60, 30])
+GUC = [("İç ayaklanmalar", 40), ("Batı Cephesi", 35), ("Doğu Cephesi", 15), ("Güney Cephesi", 10)]
+BAGLILIK = (["Nisan", "Mayıs", "Haziran", "Temmuz"], [40, 80, 140, 200])
+DIVAN = ["Divan-ı Harp kararı (Mayıs 1920)", "“Mustafa Kemal ve arkadaşları, vatana ihanet ettikleri gerekçesiyle gıyaplarında idama mahkûm edilmişlerdir.” (sadeleştirilmiştir)"]
+YARGI = (["Ankara", "Konya", "Eskişehir"], [300, 200, 100])
+KUVVET = [("Kuvâ-yı Seyyare", 45), ("Düzenli birlikler", 35), ("Yerel millî kuvvetler", 20)]
+HABER = (["Nisan", "Haziran", "Ağustos", "Ekim"], [10, 25, 40, 60])
+VERGI = (["Haziran", "Ağustos", "Ekim", "Aralık"], [120, 160, 220, 300])
+YIL = (["1919", "1920", "1921"], [3, 14, 4])
