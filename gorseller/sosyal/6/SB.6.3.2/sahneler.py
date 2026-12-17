@@ -4,7 +4,7 @@ sys.path.insert(0, "/mnt/project-files/gorseller/sosyal")
 from harita import *
 OUT = os.path.dirname(os.path.abspath(__file__)); K = "SB.6.3.2_"
 U = ulkeler()
-SEHIR = {"mekke": (39.8, 21.4), "medine": (39.6, 24.5), "sam": (36.3, 33.5), "bagdat": (44.4, 33.3), "kahire": (31.2, 30.0), "kurtuba": (-4.8, 37.9),
+SEHIR = {"mekke": (39.8, 21.4), "medine": (39.6, 24.5), "sam": (36.6, 33.5), "bagdat": (44.4, 33.3), "kahire": (31.2, 30.0), "kurtuba": (-4.8, 37.9),
          "buhara": (64.4, 39.8), "semerkant": (66.97, 39.65), "nisabur": (58.8, 36.2), "palermo": (13.4, 38.1), "paris": (2.35, 48.85), "bolonya": (11.3, 44.5)}
 BB = (-12, 14, 75, 52)
 
@@ -19,7 +19,7 @@ def harita_(s, x, y, w, h, kid="m"):
 def V01():  # İlim ve kültür merkezleri: 9 şehirde boş işaret
     s = Sahne(1600, 1000); pr = harita_(s, 20, 20, 1560, 880)
     for ad in ("mekke", "medine", "sam", "bagdat", "kahire", "kurtuba", "buhara", "semerkant", "nisabur"):
-        X, Y = pr(*SEHIR[ad]); s.ekle(isaret(X, Y, 20, P["sari"]))
+        X, Y = pr(*SEHIR[ad]); s.ekle(isaret(X, Y, 15 if ad in ("buhara", "semerkant") else 20, P["sari"]))
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V01")
 
 def usturlap(cx, cy, R):
@@ -151,7 +151,7 @@ def V12():  # Kâğıdın batıya yolculuğu: Semerkant → Bağdat → Kahire �
     X1, Y1 = pr(*SEHIR["palermo"]); X2, Y2 = pr(*SEHIR["bolonya"]); s.ekle(ok(X1, Y1, X2, Y2, P["mavi"], 5, 22))
     for ad in yol_ + ["palermo"]:
         X, Y = pr(*SEHIR[ad]); s.ekle(isaret(X, Y, 20, P["sari"]))
-    s.ekle(parca("parsomen", 1450, 820, yukseklik=110)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V12")
+    s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V12")
 
 if __name__ == "__main__":
     for fn in (V01, V02, V03, V04, V05, V06, V07, V08, V09, V10, V11, V12):

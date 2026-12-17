@@ -7,7 +7,7 @@ KAZ = "SB.7.3.2"; OC = "SB.7.3.2 Değişen dünya dengeleri karşısında Osmanl
 BAS = "Sosyal Bilgiler 7 · SB.7.3.2 Değişen Dünya Dengeleri ve Osmanlı Yenilikleri · "
 def vv(kod, **kw): return vg("SB.7.3.2_" + kod, **kw)
 # Bileşenler: a yeniliklerin nedenlerini inceler · b etkilediği unsurları inceler · c etkilerini sorgular · ç neden ve sonuçlarını bilgilere dayanarak ifade eder
-# V01 harita: kırmızı eski yol (Hindistan → Osmanlı toprakları → Avrupa), mavi deniz yolu (Avrupa → Afrika'nın güneyi → Hindistan); i0 Hindistan, i1 Avrupa (Batı Avrupa/İtalya kıyısı), i2 Ümit Burnu; turuncu Anadolu; bant 0
+# V01 harita: kırmızı eski yol (Hindistan → Osmanlı toprakları → Avrupa), mavi deniz yolu (Avrupa → Afrika'nın güneyi → Hindistan); i0 Hindistan, i1 Avrupa (Batı Avrupa/İtalya kıyısı), i2 Ümit Burnu; turuncu XVI-XVIII. yy Osmanlı toprakları (temsilî: Anadolu, Balkanlar, Suriye, Irak, Mısır); bant 0
 # V02 önce/sonra: el yazması (rulo, kalem, mürekkep) / baskı makinesi + kitaplar; i0, i1; bant 0, 1
 # V03 önce/sonra: köyde el tezgâhı / şehirde fabrika, buharlı gemi, lokomotif; i0, i1; bant 0, 1
 # V04 zaman şeridi: baskı makinesi, asker (yeni düzen ordusu), belge rulosu, telgraf, meclis binası; yıl bantları 0,2,4,6,8; açıklama 1,3,5,7,9
