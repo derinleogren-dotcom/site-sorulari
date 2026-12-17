@@ -292,3 +292,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.8.4.8 (mizahi ögeler): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20 (S5 oran ifadesi düzeltildi); PDF ✓
 - T.8.4.9 (anlatım biçimleri): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20 (görsel uyumu düzeltildi); PDF ✓
 - T.8.4.10 (yabancı sözcüklerin Türkçesi): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 19/20 (S2 çeldiricisi netleştirildi); PDF ✓
+- T.8.4.11 (form doldurma): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 19/20 (S3, S10 netleştirildi); PDF ✓
