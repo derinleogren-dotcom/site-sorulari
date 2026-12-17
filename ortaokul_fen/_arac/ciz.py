@@ -1030,3 +1030,48 @@ def tabak_ciz(dilim,baslik=""):
         if baslik: ax.set_title(baslik,fontsize=10)
         ax.set_aspect("equal")
     return (f,(3.8,3.2))
+def dolasim_sema(et=None,ok_et=None,renkli=True):
+    """et: {kalp, akciger, vucut, kucuk, buyuk}; ok_et: {1:akciğere giden,2:akciğerden gelen,3:vücuda giden,4:vücuttan gelen}"""
+    et=et or {}; ok_et=ok_et or {}
+    R,B=("#e53935","#1e88e5") if renkli else ("#555","#555")
+    def f(ax):
+        from matplotlib.patches import FancyBboxPatch
+        def kutu(x,y,w,h,c,lab):
+            ax.add_patch(FancyBboxPatch((x-w/2,y-h/2),w,h,boxstyle="round,pad=.05,rounding_size=.25",fc=c,ec="#444"))
+            if lab: ax.text(x,y,lab,ha="center",va="center",fontsize=10,weight="bold")
+        kutu(0,3.3,3.2,1.0,"#f8bbd0",et.get("akciger","Akciğerler"))
+        kutu(0,-3.3,3.2,1.0,"#ffe0b2",et.get("vucut","Vücut hücreleri"))
+        ax.add_patch(Circle((0,0),.75,fc="#ef9a9a",ec="#b71c1c",lw=1.5)); ax.text(0,0,et.get("kalp","Kalp"),ha="center",va="center",fontsize=10,weight="bold")
+        A=dict(arrowstyle="-|>",lw=2.5)
+        ax.annotate("",(-1.0,2.75),(-.55,.55),arrowprops=dict(A,color=B,connectionstyle="arc3,rad=.25"))
+        ax.annotate("",(.55,.55),(1.0,2.75),arrowprops=dict(A,color=R,connectionstyle="arc3,rad=.25"))
+        ax.annotate("",(1.0,-2.75),(.55,-.55),arrowprops=dict(A,color=R,connectionstyle="arc3,rad=.25"))
+        ax.annotate("",(-.55,-.55),(-1.0,-2.75),arrowprops=dict(A,color=B,connectionstyle="arc3,rad=.25"))
+        P={1:(-1.55,1.6),2:(1.55,1.6),3:(1.55,-1.6),4:(-1.55,-1.6)}
+        for k,v in ok_et.items(): x,y=P[k]; ax.text(x+(-.15 if x<0 else .15),y,v,ha="right" if x<0 else "left",va="center",fontsize=10,weight="bold")
+        if "kucuk" in et: ax.text(2.0,2.0,et["kucuk"],fontsize=12,weight="bold",ha="left")
+        if "buyuk" in et: ax.text(2.0,-2.0,et["buyuk"],fontsize=12,weight="bold",ha="left")
+        ax.set_xlim(-4.2,4.6); ax.set_ylim(-4.0,4.0); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(3.8,3.6))
+def damar_ciz(et=("K","L","M"),sira=("atar","toplar","kilcal"),ad=False):
+    AD={"atar":"Atardamar","toplar":"Toplardamar","kilcal":"Kılcal damar"}
+    def f(ax):
+        for i,(e,d) in enumerate(zip(et,sira)):
+            x=i*3.0
+            if d=="atar": ax.add_patch(Circle((x,0),1.0,fc="#c62828",ec="#7f0000")); ax.add_patch(Circle((x,0),.45,fc="#ffcdd2",ec="#7f0000"))
+            elif d=="toplar":
+                ax.add_patch(matplotlib.patches.Ellipse((x,0),2.1,1.6,fc="#1565c0",ec="#0d47a1")); ax.add_patch(matplotlib.patches.Ellipse((x,0),1.75,1.25,fc="#bbdefb",ec="#0d47a1"))
+                ax.plot([x-.85,x-.1],[.3,-.05],c="#0d47a1",lw=2); ax.plot([x+.85,x+.1],[.3,-.05],c="#0d47a1",lw=2)
+            else: ax.add_patch(Circle((x,0),.35,fc="#ffcdd2",ec="#c62828",lw=1)); ax.add_patch(Circle((x,0),.1,fc="#e57373",ec="none"))
+            ax.text(x,-1.35,e+(("\n"+AD[d]) if ad else ""),ha="center",va="top",fontsize=11,weight="bold")
+        ax.set_xlim(-1.4,(len(et)-1)*3.0+1.4); ax.set_ylim(-2.2,1.2); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(min(2.2*len(et)+.4,8),2.2))
+def kan_tup(et=("Plazma","Kan hücreleri"),oran=(55,45),yuzde=True):
+    def f(ax):
+        p=oran[0]/100*4
+        ax.add_patch(Rectangle((0,0),1,4-p,fc="#b71c1c",ec="none")); ax.add_patch(Rectangle((0,4-p),1,p,fc="#fff59d",ec="none"))
+        ax.add_patch(Rectangle((0,0),1,4.4,fc="none",ec="#555",lw=1.5))
+        ax.plot([1.05,1.4],[4-p/2]*2,c="#555",lw=.8); ax.text(1.45,4-p/2,et[0]+(f" (%{oran[0]})" if yuzde else ""),va="center",fontsize=10)
+        ax.plot([1.05,1.4],[(4-p)/2]*2,c="#555",lw=.8); ax.text(1.45,(4-p)/2,et[1]+(f" (%{oran[1]})" if yuzde else ""),va="center",fontsize=10)
+        ax.set_xlim(-.5,5.2); ax.set_ylim(-.2,4.6); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(3.4,2.8))
