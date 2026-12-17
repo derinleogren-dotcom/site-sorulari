@@ -160,6 +160,7 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.Y.6.11 (Yorumu yazılı ifade etme): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓
 - T.Y.6.17 (Düşünceyi geliştirme yolları): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 20/20 (S1 kökü tek yola indirildi); PDF ✓
 - T.Y.6.18 (Söz varlığıyla zenginleştirme): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 19/20 → S20 III. öncül veriye dayalı yapıldı; PDF ✓
+- T.Y.6.21 (Yazım ve noktalama): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 17/20 → S6 ve S19 çeldiricileri tekilleştirildi, S20 (TDK'nin) çözücü bilgi hatası; PDF ✓
 - Not: 6. sınıf kazanım adları ve numaraları resmî 2026-27 yıllık plana göre (yillik_planlar/okunur/Turkce_6.md); program PDF metnindeki eski numaralar kullanılmadı.
 - Cevap harfi dağılımı: q6.dengele6 (tohumlu rastgele, eşit kota, üst üste en çok 2 aynı harf, ABC/BCD ardışığı yok). 6.1-6.4 yeniden üretildi; uzun doğru şık denetimi (doğru şık ikinciden %25+ uzun olamaz) 6.1-6.4 için temiz.
 
