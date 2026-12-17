@@ -44,6 +44,7 @@ def cizgi(x,ys,etik,xl,yl,stil=("-o","-s")):
     def f(ax):
         for y,e,s in zip(ys,etik,stil): ax.plot(x,y,s,label=e)
         lo=min(min(y) for y in ys); hi=max(max(y) for y in ys); ax.set_ylim(min(0,lo*1.1),max(hi*1.1,1))
+        if len(x)<=12: ax.set_xticks(x)
         ax.set_xlabel(xl); ax.set_ylabel(yl); ax.grid(alpha=.3); ax.legend(fontsize=8); ax.spines[["top","right"]].set_visible(False)
     return (f,(5.2,3))
 def yuzey(ayak=True,krater=True,gok="black",bayrak=False):
