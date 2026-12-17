@@ -300,3 +300,50 @@ def meteor_ciz(et=("K","L","M")):
         ax.plot([4.2,5.6],[3.0,1.8],c="#ffb347",lw=4,solid_capstyle="round"); ax.plot([4.0,4.2],[3.15,3.0],c="#ffe08a",lw=2); ax.text(5.2,2.6,et[1],weight="bold")
         ax.add_patch(matplotlib.patches.Ellipse((8,.75),.7,.4,fc="#555",ec="k")); ax.text(8,1.1,et[2],ha="center",weight="bold")
     return (f,(4.2,2.5))
+def tutulma(tur="gunes",et=None,golge=True,ay_y=0.0,ad=True):
+    """tur: gunes (G-A-D), ay (G-D-A). et: 3 etiket (Güneş, ortadaki, sondaki) ya da None -> adlar"""
+    def f(ax):
+        bos(ax,(-.2,10.2),(-1.6,1.6)); ax.add_patch(Rectangle((-.2,-1.6),10.4,3.2,fc="#0b1a3a"))
+        ax.add_patch(Circle((.6,0),1.3,fc="#ffc92e",ec="#f39c12"))
+        if tur=="gunes":
+            mx,mr,sx,sr=5.4,.22,8.6,.6
+            golge_=golge and abs(ay_y)<.2
+            if golge_: ax.add_patch(matplotlib.patches.Polygon([(mx,mr),(mx,-mr),(sx-.5,-.08),(sx-.5,.08)],fc="#000",ec="#555",alpha=.9))
+            if golge_: ax.add_patch(matplotlib.patches.Polygon([(mx,mr),(mx,-mr),(sx-.45,-.5),(sx-.45,.5)],fc="#444",alpha=.45))
+            ax.add_patch(Circle((mx,ay_y),mr,fc="#bbb",ec="#777")); dunya(ax,sx,0,sr)
+            ad_=["Güneş","Ay","Dünya"]; xs=[.6,mx,sx]
+        else:
+            ex,er,mx,mr=5.0,.6,8.9,.22
+            if golge: ax.add_patch(matplotlib.patches.Polygon([(ex,er),(ex,-er),(9.8,-.3),(9.8,.3)],fc="#000",ec="#555",alpha=.85))
+            dunya(ax,ex,0,er); ax.add_patch(Circle((mx,ay_y),mr,fc="#a33" if (golge and abs(ay_y)<.2) else "#ddd",ec="#777"))
+            ad_=["Güneş","Dünya","Ay"]; xs=[.6,ex,mx]
+        for x,a in zip(xs,et or ad_):
+            if a and ad: ax.text(x,-1.45,a,ha="center",color="w",fontsize=9,weight="bold")
+    return (f,(5.2,1.7))
+def tutulma_gorunum(tur):
+    """tur: tam_gunes, parcali_gunes, ay, halkali? -> tam_gunes, parcali_gunes, tam_ay, normal"""
+    def f(ax):
+        bos(ax,(-1.2,1.2),(-1.2,1.2)); ax.add_patch(Rectangle((-1.2,-1.2),2.4,2.4,fc="#0b1a3a"))
+        if tur=="tam_gunes":
+            ax.add_patch(Circle((0,0),.85,fc="#ffe9a8",ec="none",alpha=.5)); ax.add_patch(Circle((0,0),.7,fc="#111",ec="#ffe9a8",lw=2))
+        elif tur=="parcali_gunes":
+            ax.add_patch(Circle((0,0),.7,fc="#ffc92e")); ax.add_patch(Circle((.45,.3),.7,fc="#0b1a3a"))
+        elif tur=="tam_ay": ax.add_patch(Circle((0,0),.7,fc="#a33",ec="#622"))
+        elif tur=="dolunay": ax.add_patch(Circle((0,0),.7,fc="#eee",ec="#999"))
+        elif tur=="gunes": ax.add_patch(Circle((0,0),.7,fc="#ffc92e",ec="#f39c12"))
+    return (f,(1.6,1.6))
+def gorunumler(liste):
+    def f(ax):
+        n=len(liste); bos(ax,(-1.2,n*2.6-1.4),(-1.6,1.2))
+        for i,(tu,e) in enumerate(liste):
+            g=tutulma_gorunum(tu)[0]; x=i*2.6
+            import matplotlib.transforms as mt
+            ax.add_patch(Rectangle((x-1.1,-1.1),2.2,2.2,fc="#0b1a3a"))
+            if tu=="tam_gunes": ax.add_patch(Circle((x,0),.85,fc="#ffe9a8",alpha=.5)); ax.add_patch(Circle((x,0),.7,fc="#111",ec="#ffe9a8",lw=2))
+            elif tu=="parcali_gunes": ax.add_patch(Circle((x,0),.7,fc="#ffc92e")); ax.add_patch(Circle((x+.45,.3),.7,fc="#0b1a3a"))
+            elif tu=="tam_ay": ax.add_patch(Circle((x,0),.7,fc="#a33",ec="#622"))
+            elif tu=="parcali_ay": ax.add_patch(Circle((x,0),.7,fc="#ddd",ec="#999")); ax.add_patch(Circle((x-.5,.25),.75,fc="#622",alpha=.9))
+            elif tu=="dolunay": ax.add_patch(Circle((x,0),.7,fc="#eee",ec="#999"))
+            elif tu=="gunes": ax.add_patch(Circle((x,0),.7,fc="#ffc92e",ec="#f39c12"))
+            ax.text(x,-1.45,e,ha="center",fontsize=9,weight="bold")
+    return (f,(1.3*len(liste)+.2,1.5))
