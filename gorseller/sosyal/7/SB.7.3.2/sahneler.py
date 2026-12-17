@@ -35,11 +35,13 @@ def medrese(x, y, w):
     o += path(f"M{x+w*0.2},{y-h} A{w*0.14},{w*0.14} 0 0 1 {x+w*0.48},{y-h} Z", "#7FA9C9", sw=3)
     return o
 
+OSM = ['Turkey', 'Syria', 'Iraq', 'Egypt', 'Greece', 'Bulgaria', 'Romania', 'Serbia', 'Bosnia and Herz.', 'Albania', 'North Macedonia', 'Montenegro', 'Kosovo', 'Lebanon', 'Israel', 'Palestine', 'Jordan', 'Cyprus', 'Hungary', 'Moldova', 'Kuwait']  # XVI-XVIII. yy Osmanlı toprakları (temsilî, bugünkü sınırlarla)
+
 def V01():  # Coğrafi keşifler: eski yol (Osmanlı toprakları üzerinden, kırmızı) ve yeni deniz yolu (Afrika'nın güneyinden, mavi)
     s = Sahne(1600, 1000); pr = Proj((-25, -40, 95, 50), 20, 20, 1560, 880, pay=0.0); g = [rect(20, 20, 1560, 880, A["deniz"], sw=0)]
     for n, geo in U.items():
         b = bbox_of([geo])
-        if b[2] > -35 and b[0] < 105 and b[3] > -50 and b[1] < 60: g.append(sekil(geo, pr, A["vurgu"] if n == "Turkey" else A["kara"], sw=0.8))
+        if b[2] > -35 and b[0] < 105 and b[3] > -50 and b[1] < 60: g.append(sekil(geo, pr, A["vurgu"] if n in OSM else A["kara"], sw=0.8))
     s.ekle(kirp("ck", 20, 20, 1560, 880, "\n".join(g)), cerceve(20, 20, 1560, 880, renk=P["koyu_gri"], sw=3))
     eski = [(77, 12), (58, 22), (48, 29), (38, 35), (30, 39), (20, 40), (12, 44), (2, 47)]
     yeni = [(77, 12), (60, 0), (40, -25), (20, -36), (5, -25), (-15, 0), (-18, 20), (-12, 35), (-9, 40), (-5, 46), (2, 47)]
@@ -66,7 +68,7 @@ def V03():  # Sanayi İnkılabı: el tezgâhı / fabrika, buharlı gemi, tren
 def V04():  # Zaman şeridi: 1727 baskı, 1793 asker, 1839 belge, 1855 telgraf, 1876 meclis
     s = Sahne(1600, 760); y = 400
     s.ekle(ok(30, y, 1570, y, P["koyu_gri"], 8, 30))
-    for i, ad in enumerate(["BASKI", "osmanli_asker", "parsomen", "telgraf", "eski_meclis"]):
+    for i, ad in enumerate(["BASKI", "gm_nizamicedit_askeri", "parsomen", "telgraf", "eski_meclis"]):
         x = 180 + i * 300; s.ekle(circle(x, y, 18, P["kirmizi"], sw=3))
         s.ekle(circle(x, y - 170, 115, P["acik_sari"], sw=3) + f'<g transform="translate({x},{y-80}) scale(0.42) translate({-x},{-(y-80)})">' + baski_makinesi(x, y - 80, 1) + "</g>" if ad == "BASKI" else daire_ikon(x, y - 170, 115, ad, P["acik_sari"]))
         s.etiket_bandi(x - 100, y + 40, 200, 55); s.etiket_bandi(x - 135, y + 110, 270, 170)
@@ -118,7 +120,7 @@ def V10():  # Sorgulama tablosu: satır simgeleri (baskı, asker, meclis, tren) 
     s = Sahne(1600, 1220); x0, y0, kw, cw, rh = 40, 40, 300, 400, 260
     s.ekle(rect(x0 + kw, y0, cw * 3, 100, "#FFF6E8", sw=3))
     for j in range(3): s.etiket_bandi(x0 + kw + j * cw + 20, y0 + 20, cw - 40, 60)
-    for i, ad in enumerate(["BASKI", "osmanli_asker", "eski_meclis", "LOKO"]):
+    for i, ad in enumerate(["BASKI", "gm_nizamicedit_askeri", "eski_meclis", "LOKO"]):
         yy = y0 + 100 + i * rh; s.ekle(rect(x0, yy, kw, rh, "#F3F7FA", sw=3))
         s.ekle(f'<g transform="translate({x0+kw/2},{yy+rh-20}) scale(0.5) translate({-(x0+kw/2)},{-(yy+rh-20)})">' + baski_makinesi(x0 + kw / 2, yy + rh - 20, 1) + "</g>" if ad == "BASKI" else lokomotif(x0 + kw / 2, yy + rh - 30, 120) if ad == "LOKO" else k(ad, x0 + kw / 2, yy + rh - 25, min(200, 250 / oran(ad))))
         for j in range(3): s.ekle(rect(x0 + kw + j * cw, yy, cw, rh, P["beyaz"], sw=3))

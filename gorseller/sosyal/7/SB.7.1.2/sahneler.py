@@ -52,13 +52,13 @@ def merdiven_giris(x, y, rampa=False, serit=False):
 def V01():  # Okul girişi önce (yalnız merdiven) / sonra (rampa, tutamak, sarı hissedilebilir şerit)
     s = Sahne(1600, 760)
     panel(s, 20, 20, 770, 560, [k("okul", 385, 420, 380), merdiven_giris(300, 545)], arka="ap_okul_bahce")
-    panel(s, 810, 20, 770, 560, [k("okul", 385, 420, 380), f'<g transform="translate(0,0)">' + merdiven_giris(500, 545, True, False) + "</g>", rect(40, 548, 70, 12, SARI, sw=0)], arka="ap_okul_bahce")
+    panel(s, 810, 20, 770, 560, [k("gm_okul_rampa", 385, 548, 500)], arka="ap_okul_bahce")
     s.ekle(circle(65, 65, 28, P["beyaz"], sw=3), circle(855, 65, 28, P["beyaz"], sw=3))
     s.etiket_bandi(20, 600, 770, 140); s.etiket_bandi(810, 600, 770, 140); kaydet(s, OUT, K + "V01")
 
 def V02():  # Kaldırımda sarı hissedilebilir yüzey; üzerinde engeller (direk, çöp kutusu) — 3 işaret
     s = Sahne(1600, 900)
-    serit = rect(0, 760, 1600, 70, SARI, sw=2) + "".join(line(30 + i * 50, 768, 30 + i * 50, 822, sw=5, color="#C99A10") for i in range(32))
+    serit = rect(0, 700, 1600, 200, "#D9D4CC", sw=0) + rect(0, 700, 1600, 14, "#B9B2A6", sw=2) + rect(0, 760, 1600, 70, SARI, sw=2) + "".join(line(30 + i * 50, 768, 30 + i * 50, 822, sw=5, color="#C99A10") for i in range(32))
     dizi_sahne(s, "ap_sokak", [("defne_yan_yuruyen", 1350, 420, True)], y=800, bant=False, ek=[serit])
     s.ekle(rect(500, 560, 26, 250, P["koyu_gri"], sw=2), circle(513, 550, 26, P["kirmizi"], sw=2), cop_kutusu(870, 800, "#6FA86F", 1.1))
     for x in (513, 870, 250): s.ekle(isaret(x, 470 if x != 250 else 795, 26))
@@ -74,8 +74,8 @@ def V03():  # Erişilebilirlik simgeleri 6 kart
 
 def V04():  # Otobüs kapısından açılan rampa, yanında boş tekerlekli sandalye
     s = Sahne(1600, 900)
-    dizi_sahne(s, "ap_sokak", [("otobus", 560, 400)], y=840, bant=False)
-    s.ekle(f'<path d="M600,800 L720,800 L790,870 L530,870 Z" fill="#9AA3AD" stroke="{P["kontur"]}" stroke-width="3"/>', sandalye(1300, 840, 1.0), eris_ikon(1460, 200, 70, "sandalye"))
+    dizi_sahne(s, "ap_sokak", [("otobus", 560, 400)], y=840, bant=False, ek=[rect(740, 820, 860, 80, "#D9D4CC", sw=0) + rect(740, 820, 860, 12, "#B9B2A6", sw=2)])
+    s.ekle(rect(800, 800, 800, 100, "#D9D4CC", sw=0) + rect(800, 800, 800, 12, "#B9B2A6", sw=2), f'<path d="M600,800 L720,800 L820,860 L530,870 Z" fill="#9AA3AD" stroke="{P["kontur"]}" stroke-width="3"/>', sandalye(1300, 840, 1.0), eris_ikon(1460, 200, 70, "sandalye"))
     s.etiket_bandi(20, 910, 1560, 80) if False else None
     kaydet(s, OUT, K + "V04")
 
@@ -124,13 +124,13 @@ def V09():  # Bina kesiti: merdiven ve asansör boşluğu, girişte rampa; 3 iş
         yb = 980 - fl * 200
         for st in range(6): s.ekle(rect(360 + st * 40, yb - (st + 1) * 31, 40, (st + 1) * 31 if st == 5 else 31, "#C9C3B8", sw=1.5))
     s.ekle(rect(850, 180, 200, 800, "#DDE3EA", sw=3), rect(870, 600, 160, 170, "#9AA3AD", sw=3), line(950, 180, 950, 600, sw=3, color=P["koyu_gri"]))
-    s.ekle(f'<path d="M1100,980 L1380,980 L1100,920 Z" fill="#B8B2A6" stroke="{P["kontur"]}" stroke-width="3"/>' if False else f'<path d="M30,980 L300,915 L300,980 Z" fill="#B8B2A6" stroke="{P["kontur"]}" stroke-width="3"/>')
+    s.ekle(f'<path d="M1100,980 L1380,980 L1100,920 Z" fill="#B8B2A6" stroke="{P["kontur"]}" stroke-width="3"/>' if False else f'<path d="M30,980 L300,915 L300,980 Z" fill="#B8B2A6" stroke="{P["kontur"]}" stroke-width="3"/>' + rect(305, 790, 80, 125, "#8C6A3E", sw=3) + rect(300, 912, 90, 8, "#9AA3AD", sw=2))
     for (x, y) in [(480, 120), (950, 120), (150, 880)]: s.ekle(isaret(x, y, 30))
     kaydet(s, OUT, K + "V09")
 
 def V10():  # Yaya geçidinde sesli uyarılı trafik ışığı ve hissedilebilir yüzey
     s = Sahne(1600, 900)
-    serit = rect(1060, 790, 300, 60, SARI, sw=2) + "".join(line(1080 + i * 40, 796, 1080 + i * 40, 844, sw=4, color="#C99A10") for i in range(7))
+    serit = rect(0, 740, 1600, 160, "#D9D4CC", sw=0) + rect(0, 740, 1600, 14, "#B9B2A6", sw=2) + rect(1060, 790, 300, 60, SARI, sw=2) + "".join(line(1080 + i * 40, 796, 1080 + i * 40, 844, sw=4, color="#C99A10") for i in range(7))
     dizi_sahne(s, "ap_sokak", [("trafik_isigi", 1250, 520)], y=800, bant=False, ek=[serit])
     for r in (40, 70, 100): s.ekle(f'<path d="M{1330+r*0.2},{560-r} A{r},{r} 0 0 1 {1330+r*0.2},{560+r}" stroke="{MAVI}" stroke-width="6" fill="none"/>')
     s.ekle(rect(1270, 530, 50, 60, P["koyu_gri"], rx=6, sw=2), isaret(1210, 380, 26), isaret(1430, 560, 26), isaret(1210, 820, 26))

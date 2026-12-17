@@ -52,7 +52,7 @@ def V03():  # İskân: Anadolu'dan Rumeli'ye oklar, köy evi simgeleri
 
 def V04():  # Tımar döngüsü: kale (devlet) → tarla (toprak) → çiftçi (vergi/üretim) → asker (sipahi) → kale
     s = Sahne(1600, 1100); cx, cy, R = 800, 540, 360
-    nok = [(cx, cy - R, "kale_surlari"), (cx + R, cy, "bugday_tarla"), (cx, cy + R, "ciftci_on_duz"), (cx - R, cy, "osmanli_asker")]
+    nok = [(cx, cy - R, "kale_surlari"), (cx + R, cy, "bugday_tarla"), (cx, cy + R, "ciftci_on_duz"), (cx - R, cy, "gm_atli_sipahi")]
     for i, (x, y, ad) in enumerate(nok):
         x2, y2, _ = nok[(i + 1) % 4]
         s.ekle(f'<path d="M{f(x+(x2-x)*0.3)},{f(y+(y2-y)*0.3)} Q{f((x+x2)/2+(x+x2-2*cx)*0.25)},{f((y+y2)/2+(y+y2-2*cy)*0.25)} {f(x+(x2-x)*0.7)},{f(y+(y2-y)*0.7)}" stroke="{P["koyu_gri"]}" stroke-width="7" fill="none"/>')
@@ -71,12 +71,12 @@ def V05():  # Akdeniz'de deniz gücü: Osmanlı gemisi simgeleri ve işaretler (
 
 def V06():  # Ticaret yolları: İpek yolu (kırmızı) Tebriz-Bursa-İstanbul; Baharat yolu (mavi) Basra-Halep / Kahire; kervansaraylar
     s = Sahne(1600, 1000); pr = genis(s, 20, 20, 1560, 880, lambda n: A["kara"], bb=(20, 26, 58, 46), kid="t")
-    ipek = [(58, 38), C["tebriz"], (40, 39.9), (35.5, 39.5), C["bursa"], C["istanbul"]]
+    ipek = [(58, 37.2), (53.5, 36.5), (49.5, 36.9), C["tebriz"], (40, 39.9), (35.5, 39.5), C["bursa"], C["istanbul"]]
     bah = [(57, 27), C["basra"], (44, 33.3), C["halep"], (36.1, 36.6)]
     for yol_, c in ((ipek, P["kirmizi"]), (bah, P["mavi"])):
         pts = [pr(*p) for p in yol_]
         s.ekle('<path d="M' + " L".join(f"{f(a)},{f(b)}" for a, b in pts) + f'" stroke="{c}" stroke-width="7" stroke-dasharray="18 10" fill="none"/>')
-    X1, Y1 = pr(34, 29.5); X2, Y2 = pr(*C["kahire"]); s.ekle(f'<path d="M{f(pr(43,15)[0])},{f(pr(43,15)[1])} L{f(X1)},{f(Y1)} L{f(X2)},{f(Y2)}" stroke="{P["mavi"]}" stroke-width="7" stroke-dasharray="18 10" fill="none"/>')
+    X1, Y1 = pr(34, 29.5); X2, Y2 = pr(*C["kahire"]); s.ekle(f'<path d="M{f(pr(35.3,26.4)[0])},{f(pr(35.3,26.4)[1])} L{f(X1)},{f(Y1)} L{f(X2)},{f(Y2)}" stroke="{P["mavi"]}" stroke-width="7" stroke-dasharray="18 10" fill="none"/>')
     for p in (C["bursa"], C["halep"], C["tebriz"], (40, 39.9)): X, Y = pr(*p); s.ekle(k("kervansaray", X, Y - 8, 55))
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V06")
 

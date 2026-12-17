@@ -1,0 +1,146 @@
+# M.4.1.2.4 Doğal sayılarla toplama işlemini gerektiren problemleri çözer · 4. sınıf · 50 test + 15 OYSS
+import sys; sys.path.insert(0, '/mnt/project-files/ilkokul_havuz/_betikler')
+from sozel3 import S, O, derle
+SR = "Şerit modelinde iki parça var: 1245 ve 2380. Bütünü gösteren kesik kutu boş."
+FR = "Kitap fuarında üç günde satılan kitaplar kartlarda yazıyor: 1. gün 1480, 2. gün 2135, 3. gün 1960."
+OK = "Dört okulun diktiği fidan sayıları binaların altında yazıyor: kırmızı okul 865, mavi okul 1240, yeşil okul 975, sarı okul 1120."
+HR = "Harita şeridinde A şehrinden B şehrine 685 km, B şehrinden C şehrine 1240 km yazıyor."
+AD = "Mavi tişörtlü Kerem'in şeridinde 1350 adım yazıyor. Pembe tokalı Ayşe'nin şeridi Kerem'inkinden uzun; uzantı kısmında 475 yazıyor."
+TR = "İki tribünün tabelalarında 2875 ve 3460 seyirci yazıyor. Stadyum kapısındaki kartta \"kapasite 7000\" yazıyor."
+BT = "Şerit modelinde bütün 5000. Parçalar soldan sağa 1860, soru işareti ve 1250."
+FS = "Kasadaki fişte üç ürünün fiyatı yazıyor: 1245 ₺, 870 ₺ ve 2090 ₺. Toplam satırı boş."
+KT = "Okul kütüphanesinde geçen yıl 2470 kitap vardı. Oklarla gösterildiği gibi bu yıl 385 kitap bağışlandı ve 1150 kitap satın alındı."
+PZ = "Pazar tezgâhındaki kasaların kartlarında elma 1250, armut 980, portakal 1475 kg yazıyor. Mavi tişörtlü Yusuf tezgâhın yanında duruyor."
+q = lambda c, s: c + "<br><b>" + s + "</b>"
+T = [
+# K1 tek adım (8)
+S('K1 · tek adım', 'kolay', 'görsel', q(SR, "Kesik kutuya hangi sayı yazılmalıdır?"),
+  '3625', [('3525', 'Onlardan yüzlere elde: 4 + 8 = 12.'), ('2625', '1 + 2 = 3 binlik.'), ('3615', '5 + 0 = 5.')], '1245 + 2380 = 3625.', gorsel='V01'),
+S('K1 · tek adım', 'kolay', 'görsel', q(HR, "A şehrinden C şehrine B üzerinden kaç km gidilir?"),
+  '1925', [('1825', 'Yüzlere elde var: 6 + 2 + 1 = 9.'), ('555', 'Toplanır, çıkarılmaz.'), ('1915', '5 + 0 = 5.')], '685 + 1240 = 1925.', gorsel='V04'),
+S('K1 · tek adım', 'kolay', 'görsel', q(AD, "Ayşe kaç adım atmıştır?"),
+  '1825', [('875', 'Ayşe daha çok adım attı.'), ('1725', 'Onlar: 5 + 7 = 12, yüzlere elde.'), ('1820', '0 + 5 = 5.')], '1350 + 475 = 1825.', gorsel='V05'),
+S('K1 · tek adım', 'orta', 'görsel', q(TR, "İki tribünde toplam kaç seyirci vardır?"),
+  '6335', [('5335', 'Yüzlerden binlere elde var.'), ('6235', 'Onlardan yüzlere elde var.'), ('6325', '5 + 0 = 5.')], '2875 + 3460 = 6335.', gorsel='V06'),
+S('K1 · tek adım', 'kolay', 'metin', "<b>Bir çiftlikte 1350 tavuk ve 640 ördek var. Çiftlikte toplam kaç kanatlı hayvan vardır?</b>",
+  '1990', [('1890', '3 + 6 = 9.'), ('710', 'Toplanır.'), ('2990', '1 + 0 = 1 binlik.')], '1350 + 640.'),
+S('K1 · tek adım', 'orta', 'metin', "<b>Bir sinema salonunda cumartesi 1785, pazar 1468 bilet satıldı. İki günde kaç bilet satıldı?</b>",
+  '3253', [('3153', 'Onlardan yüzlere elde.'), ('2253', 'Yüzlerden binlere elde.'), ('3243', 'Birlerden onlara elde.')], '1785 + 1468 = 3253.'),
+S('K1 · tek adım', 'orta', 'görsel', q(OK, "Mavi ve sarı okulların diktiği fidanların toplamı kaçtır?"),
+  '2360', [('2260', 'Onlar: 4 + 2 = 6; yüzler 2 + 1 = 3.'), ('2350', '1240 + 1120 = 2360.'), ('2460', '1240 + 1120 = 2360.')], '1240 + 1120.', gorsel='V03'),
+S('K1 · tek adım', 'zor', 'görsel', q(PZ, "Elma ve portakal kasalarının toplamı armut kasasından kaç kg fazladır?"),
+  '1745', [('2725', 'Bu elma ile portakalın toplamı.'), ('3705', 'Bu üç kasanın toplamı.'), ('1845', '2725 − 980 = 1745.')], '1250 + 1475 = 2725; 2725 − 980 = 1745.', gorsel='V10'),
+# K2 çok adımlı (8)
+S('K2 · çok adım', 'kolay', 'görsel', q(FR, "Üç günde toplam kaç kitap satılmıştır?"),
+  '5575', [('5475', 'Yüzlerde elde: 4 + 1 + 9 + 1 = 15.'), ('4575', 'Binlerde elde.'), ('5565', '0 + 5 + 0 = 5.')], '1480 + 2135 + 1960 = 5575.', gorsel='V02'),
+S('K2 · çok adım', 'orta', 'görsel', q(OK, "Dört okul toplam kaç fidan dikmiştir?"),
+  '4200', [('4100', 'Eldeler eklenmeli.'), ('4300', '865 + 1240 + 975 + 1120 = 4200.'), ('3200', 'Binlere elde geçer.')], '2105 + 2095 = 4200.', gorsel='V03'),
+S('K2 · çok adım', 'orta', 'görsel', q(FS, "Fişin toplam satırına hangi sayı yazılmalıdır?"),
+  '4205', [('4105', 'Yüzlerde elde: 2 + 8 + 0 + 1 = 11.'), ('3205', 'Binlere elde geçer.'), ('4215', '5 + 0 + 0 = 5.')], '1245 + 870 + 2090 = 4205.', gorsel='V08'),
+S('K2 · çok adım', 'orta', 'görsel', q(KT, "Bu yıl kütüphanede kaç kitap vardır?"),
+  '4005', [('3905', 'Yüzlerde elde var.'), ('2855', '1150 de eklenir.'), ('3620', '385 de eklenir.')], '2470 + 385 + 1150 = 4005.', gorsel='V09'),
+S('K2 · çok adım', 'zor', 'görsel', q(AD, "Kerem ve Ayşe birlikte kaç adım atmıştır?"),
+  '3175', [('1825', 'Bu yalnız Ayşe.'), ('2175', 'Ayşe 1825 adım: 1350 + 1825.'), ('3075', 'Onlardan yüzlere elde.')], '1350 + 1825 = 3175.', gorsel='V05'),
+S('K2 · çok adım', 'zor', 'görsel', q(HR, "Bir otobüs A'dan C'ye gidip aynı yoldan A'ya dönerse kaç km yol yapar?"),
+  '3850', [('1925', 'Bu yalnız gidiş.'), ('3750', '1925 + 1925 = 3850.'), ('2610', 'Gidiş ve dönüş toplanır.')], '1925 + 1925.', gorsel='V04'),
+S('K2 · çok adım', 'zor', 'metin', "<b>Elif'in 1250, Can'ın Elif'ten 340 fazla, Deniz'in Can'dan 520 fazla pulu var. Deniz'in kaç pulu vardır?</b>",
+  '2110', [('1590', 'Bu Can\'ın pulu.'), ('1770', 'Deniz, Can\'dan 520 fazla.'), ('2010', '1590 + 520 = 2110.')], '1250 + 340 = 1590; 1590 + 520 = 2110.'),
+S('K2 · çok adım', 'kolay', 'metin', "<b>Bir manav sabah 345, öğle 280, akşam 175 kg meyve sattı. Toplam kaç kg sattı?</b>",
+  '800', [('700', 'Eldeler eklenmeli.'), ('790', '5 + 0 + 5 = 10.'), ('900', '345 + 280 + 175 = 800.')], '625 + 175 = 800.'),
+# K4 kapasite-yeter mi (6)
+S('K4 · kapasite', 'kolay', 'görsel', q(TR, "Tribünlerdeki seyirciler stadyumun kapasitesini aşıyor mu?"),
+  'Aşmıyor; 6335 &lt; 7000.', [('Aşıyor; 6335 &gt; 7000.', '6335 &lt; 7000.'), ('Tam dolu; 7000 seyirci var.', 'Toplam 6335.'), ('Aşıyor; 7335 seyirci var.', '2875 + 3460 = 6335.')], '6335 &lt; 7000.', gorsel='V06'),
+S('K4 · kapasite', 'orta', 'görsel', q(TR, "Stadyumun dolması için kaç seyirci daha gelmelidir?"),
+  '665', [('765', '7000 − 6335 = 665.'), ('1665', '7000 − 6335 = 665.'), ('6335', 'Bu mevcut seyirci.')], '7000 − 6335 = 665.', gorsel='V06'),
+S('K4 · kapasite', 'zor', 'görsel', q(TR, "Maç başladıktan sonra birinci tribüne 450, ikinci tribüne 280 kişi daha geliyor. Stadyumun kapasitesi aşılır mı?"),
+  'Aşılır; 65 kişi fazla olur.', [('Aşılmaz; 65 kişilik yer kalır.', '6335 + 730 = 7065 &gt; 7000.'), ('Tam dolar.', '7065 ≠ 7000.'), ('Aşılır; 730 kişi fazla olur.', '7065 − 7000 = 65.')], '6335 + 450 + 280 = 7065.', gorsel='V06'),
+S('K4 · kapasite', 'orta', 'metin', "<b>Bir otobüste 45 kişilik yer var. 28 yolcu biniyor, sonraki durakta 15 yolcu daha biniyor. Kaç boş koltuk kalır?</b>",
+  '2', [('17', '28 + 15 = 43; 45 − 43 = 2.'), ('43', 'Bu yolcu sayısı.'), ('0', '43 &lt; 45.')], '45 − 43 = 2.'),
+S('K4 · kapasite', 'zor', 'metin', "<b>Bir depoya 2450 kg ve 1875 kg un konacak. Deponun kapasitesi 4000 kg'dır. Hangisi doğrudur?</b>",
+  'Un sığmaz; 325 kg fazladır.', [('Un sığar; 325 kg yer kalır.', '2450 + 1875 = 4325.'), ('Un tam sığar.', '4325 ≠ 4000.'), ('Un sığmaz; 425 kg fazladır.', '4325 − 4000 = 325.')], '4325 − 4000 = 325.'),
+S('K4 · kapasite', 'kolay', 'görsel', q(FS, "Ali'nin 4500 ₺'si var. Fişteki ürünleri almaya parası yeter mi?"),
+  'Yeter; 295 ₺ artar.', [('Yetmez; 295 ₺ eksik.', '4205 &lt; 4500.'), ('Tam yeter.', '4500 − 4205 = 295.'), ('Yeter; 395 ₺ artar.', '4500 − 4205 = 295.')], '4500 − 4205 = 295.', gorsel='V08'),
+# K5 eksik parça (5)
+S('K5 · eksik parça', 'orta', 'görsel', q(BT, "Soru işaretli parça kaçtır?"),
+  '1890', [('3110', '1860 + 1250 = 3110; 5000 − 3110.'), ('1990', '5000 − 3110 = 1890.'), ('8110', 'Parçalar bütüne eklenmez.')], '5000 − 1860 − 1250 = 1890.', gorsel='V07'),
+S('K5 · eksik parça', 'kolay', 'görsel', q(BT, "Bilinen iki parçanın toplamı kaçtır?"),
+  '3110', [('3010', 'Onlardan yüzlere elde: 6 + 5 = 11.'), ('2110', '1 + 1 + 1 = 3 binlik.'), ('3100', '0 + 0 = 0; 60 + 50 = 110.')], '1860 + 1250 = 3110.', gorsel='V07'),
+S('K5 · eksik parça', 'zor', 'görsel', q(BT, "Soru işaretli parça 200 artırılırsa bütünün 5000 kalması için 1250'lik parça kaç olmalıdır?"),
+  '1050', [('1450', 'Bir parça artarsa diğeri azalmalı.'), ('1250', 'Değişmesi gerekir.'), ('850', '1250 − 200 = 1050.')], '1250 − 200 = 1050.', gorsel='V07'),
+S('K5 · eksik parça', 'orta', 'metin', "<b>Bir kumbarada 2365 ₺ var. Kaç lira eklenirse 3000 ₺ olur?</b>",
+  '635', [('735', '2365 + 635 = 3000.'), ('645', '2365 + 635 = 3000.'), ('5365', 'Eksik parça sorulmuş.')], '3000 − 2365 = 635.'),
+S('K5 · eksik parça', 'zor', 'metin', "<b>Üç sayının toplamı 4800'dür. İki sayı 1650 ve 1825'tir. Üçüncü sayı kaçtır?</b>",
+  '1325', [('3475', 'Bu iki sayının toplamı.'), ('1425', '4800 − 3475 = 1325.'), ('1225', '4800 − 3475 = 1325.')], '4800 − 3475 = 1325.'),
+# K6 problem kurma / ifade (5)
+S('K6 · ifade', 'kolay', 'görsel', q(KT, "Bu yılki kitap sayısını bulmak için hangi işlem yapılmalıdır?"),
+  '2470 + 385 + 1150', [('2470 − 385 + 1150', 'Bağış eklenir.'), ('2470 + 385', 'Satın alınanlar da eklenir.'), ('1150 − 385', 'Geçen yılki kitaplar da var.')], 'Hepsi toplanır.', gorsel='V09'),
+S('K6 · ifade', 'orta', 'görsel', q(SR, "Hangi problem bu şerit modeline uyar?"),
+  'Bir okulda 1245 kız ve 2380 erkek öğrenci var. Okulda kaç öğrenci var?', [('Bir okulda 2380 öğrenci var; 1245\'i kız. Kaç erkek öğrenci var?', 'Modelde bütün bilinmiyor.'), ('Bir okulda 1245 öğrenci var. 2380 öğrenci ayrılıyor. Kaç öğrenci kalır?', 'Çıkarma problemi.'), ('İki okulda 1245\'er öğrenci var. Toplam kaç öğrenci var?', 'İkinci parça 2380.')], 'Parçalar toplanır.', gorsel='V01'),
+S('K6 · ifade', 'zor', 'görsel', q(PZ, "Yusuf'un konuşma balonuna hangi soru yazılırsa cevabı 2455 olur?"),
+  'Armut ve portakal kasalarındaki meyveler toplam kaç kg?', [('Elma ve armut kasalarındaki meyveler toplam kaç kg?', '1250 + 980 = 2230.'), ('Elma ve portakal kasalarındaki meyveler toplam kaç kg?', '1250 + 1475 = 2725.'), ('Üç kasadaki meyveler toplam kaç kg?', '3705.')], '980 + 1475 = 2455.', gorsel='V10'),
+S('K6 · ifade', 'orta', 'metin', "<b>\"Bir kitapçıda 1240 roman ve 865 hikâye kitabı var.\" Bu bilgiyle hangi soru toplama gerektirir?</b>",
+  'Kitapçıda toplam kaç kitap var?', [('Romanlar hikâyelerden kaç fazla?', 'Çıkarma gerektirir.'), ('Kaç roman satılmış?', 'Bilgi yok.'), ('Hikâye kitapları kaç rafta?', 'Bilgi yok.')], '1240 + 865 = 2105.'),
+S('K6 · ifade', 'kolay', 'metin', "<b>\"Kerem 1560 m, Ece ondan 280 m fazla koştu.\" Ece'nin koştuğu yolu bulmak için hangi işlem yapılır?</b>",
+  '1560 + 280', [('1560 − 280', 'Ece daha çok koştu.'), ('280 + 280', 'Kerem\'in yolu eklenir.'), ('1560 + 1560', 'Fark 280.')], '"Fazla" toplama.'),
+# K7 hata (5)
+S('K7 · hata', 'kolay', 'görsel', q(FR, "Deniz üç günün toplamını 4575 buldu. Deniz'in hatası nedir?"),
+  'Yüzlerden binlere geçen eldeyi eklememiş.', [('Hata yoktur.', 'Toplam 5575.'), ('Bir günü toplamamış.', 'İki gün toplamı 3615.'), ('Onlardan yüzlere eldeyi unutmuş.', 'Fark 1000; hata binlerde.')], 'Doğru toplam 5575.', gorsel='V02'),
+S('K7 · hata', 'orta', 'görsel', q(FS, "Kasiyer toplamı 3335 ₺ yazdı. Kasiyer hangi ürünü toplama katmamıştır?"),
+  '870 ₺\'lik ürünü', [('1245 ₺\'lik ürünü', '870 + 2090 = 2960.'), ('2090 ₺\'lik ürünü', '1245 + 870 = 2115.'), ('Hepsini katmıştır', 'Toplam 4205.')], '1245 + 2090 = 3335.', gorsel='V08'),
+S('K7 · hata', 'zor', 'görsel', q(KT, "Ece \"Bu yıl 2470 + 1150 = 3620 kitap var.\" diyor. Ece'nin cevabı doğru sonuçtan kaç eksiktir?"),
+  '385', [('1150', 'Ece bağışları unuttu.'), ('285', '4005 − 3620 = 385.'), ('0', 'Bağışlar eklenmedi.')], '4005 − 3620 = 385.', gorsel='V09'),
+S('K7 · hata', 'orta', 'metin', "<b>Can \"Ali'nin 860 bilyesi var, Veli'nin Ali'den 240 az bilyesi var; ikisinin toplam bilyesi 1100.\" diyor. Can'ın hatası nedir?</b>",
+  'Veli\'nin bilyesini 620 değil 240 almış; toplam 1480 olmalı.', [('Hata yoktur.', 'Veli 620; toplam 1480.'), ('240\'ı toplamalıydı: 1340.', 'Veli 620 bilyeli.'), ('Çıkarma yapmalıydı: 620.', 'Toplam soruluyor.')], 'Veli 860 − 240 = 620; 860 + 620 = 1480.'),
+S('K7 · hata', 'zor', 'görsel', q(OK, "Ali \"En çok fidanı mavi okul dikti, yeşil okul ikinci.\" diyor. Ali'nin hatası nedir?"),
+  'İkinci sırada sarı okul var (1120).', [('En çok fidanı sarı okul dikti.', '1240 &gt; 1120.'), ('Hata yoktur.', '1120 &gt; 975.'), ('İkinci sırada kırmızı okul var.', '865 en az.')], '1240 &gt; 1120 &gt; 975 &gt; 865.', gorsel='V03'),
+# K8 tahmin-kontrol (5)
+S('K8 · tahmin', 'kolay', 'görsel', q(SR, "Bütünün yaklaşık değeri en yakın yüzlüklerle kaçtır?"),
+  '3600', [('3500', '1200 + 2400 = 3600.'), ('4000', 'Yüzlüklerle.'), ('3625', 'Bu gerçek sonuç.')], '1200 + 2400.', gorsel='V01'),
+S('K8 · tahmin', 'orta', 'görsel', q(FR, "Üç günün toplamı en yakın binlerle tahmin edilirse kaç bulunur?"),
+  '5000', [('6000', '1000 + 2000 + 2000 = 5000.'), ('4000', '1960 ≈ 2000.'), ('5575', 'Bu gerçek sonuç.')], '1000 + 2000 + 2000.', gorsel='V02'),
+S('K8 · tahmin', 'zor', 'görsel', q(FR, "Satışların her biri en yakın yüzlüğe yuvarlanıp toplanırsa gerçek toplamdan kaç fark eder?"),
+  '25', [('75', '5600 − 5575 = 25.'), ('425', '1500 + 2100 + 2000 = 5600.'), ('0', 'Tahmin 5600.')], '5600 − 5575 = 25.', gorsel='V02'),
+S('K8 · tahmin', 'orta', 'görsel', q(AD, "Kerem ile Ayşe'nin toplam adımı yaklaşık kaçtır? (En yakın yüzlüklerle)"),
+  '3200', [('3100', '1400 + 1800 = 3200.'), ('3000', 'Yüzlüklerle.'), ('3175', 'Bu gerçek sonuç.')], '1350 ≈ 1400, 1825 ≈ 1800.', gorsel='V05'),
+S('K8 · tahmin', 'zor', 'metin', "<b>Bir pastanede sabah 1290, öğle 1310 kurabiye satıldı. Görevli \"yaklaşık 2600\" dedi. Gerçek toplam ile tahmin arasındaki fark kaçtır?</b>",
+  '0', [('10', '1290 + 1310 = 2600.'), ('100', 'Gerçek toplam 2600.'), ('20', 'Fark yok.')], '2600 − 2600 = 0.'),
+# K9 tablo-grafik okuma (4)
+S('K9 · tablo', 'kolay', 'görsel', q(PZ, "Tezgâhta toplam kaç kg meyve vardır?"),
+  '3705', [('3605', 'Yüzlerde elde: 2 + 9 + 4 + 1 = 16.'), ('2705', 'Binlere elde geçer.'), ('3715', '0 + 0 + 5 = 5.')], '1250 + 980 + 1475 = 3705.', gorsel='V10'),
+S('K9 · tablo', 'zor', 'görsel', q(OK, "Kırmızı ve yeşil okulların fidanları toplamı, mavi okulun fidanlarından kaç fazladır?"),
+  '600', [('1840', 'Bu kırmızı ve yeşilin toplamı.'), ('500', '1840 − 1240 = 600.'), ('700', '1840 − 1240 = 600.')], '865 + 975 = 1840; 1840 − 1240 = 600.', gorsel='V03'),
+S('K9 · tablo', 'zor', 'görsel', q(HR, "C şehrinden 450 km daha ileride D şehri var. A'dan D'ye kaç km yol vardır?"),
+  '2375', [('2275', '1925 + 450 = 2375.'), ('1925', 'Bu A-C.'), ('1690', 'A-B de eklenir.')], '685 + 1240 + 450 = 2375.', gorsel='V04'),
+S('K9 · tablo', 'kolay', 'metin', "<b>Bir sınıf kermesinde 1. gün 1250 ₺, 2. gün 1500 ₺ toplandı. Toplam kaç lira toplandı?</b>",
+  '2750', [('2650', '2 + 5 = 7 yüzlük.'), ('250', 'Toplanır.'), ('2700', '50 + 0 = 50.')], '1250 + 1500.'),
+# K3 olumsuz (4)
+S('K3 · olumsuz', 'orta', 'görsel', q(SR, "Hangisi bu modele uyan bir işlem <u>değildir</u>?"),
+  '2380 − 1245 = 3625', [('1245 + 2380 = 3625', 'Uyar.'), ('2380 + 1245 = 3625', 'Uyar.'), ('3625 − 1245 = 2380', 'Uyar.')], 'Parçaların farkı bütün değildir.', gorsel='V01'),
+S('K3 · olumsuz', 'zor', 'görsel', q(AD, "Hangisi <u>yanlıştır</u>?"),
+  'Kerem, Ayşe\'den 475 adım fazla atmıştır.', [('Ayşe 1825 adım atmıştır.', 'Doğru.'), ('İkisi toplam 3175 adım atmıştır.', 'Doğru.'), ('Ayşe\'nin adımları Kerem\'inkinden fazladır.', 'Doğru.')], 'Ayşe fazla attı.', gorsel='V05'),
+S('K3 · olumsuz', 'orta', 'metin', "<b>Hangi problem toplama ile çözülmez?</b>".replace('çözülmez', '<u>çözülmez</u>'),
+  'Ali\'nin 950 pulu var; 320\'sini verdi. Kaç pulu kaldı?', [('Ali\'nin 950 pulu var; 320 pul daha aldı. Kaç pulu oldu?', 'Toplama.'), ('Ali 950, Ece 320 pul topladı. Toplam kaç pul?', 'Toplama.'), ('Ece, Ali\'den 320 fazla pul topladı; Ali 950. Ece kaç pul?', 'Toplama.')], 'Verdi → çıkarma.'),
+S('K3 · olumsuz', 'kolay', 'görsel', q(FS, "Fişle ilgili hangisi <u>yanlıştır</u>?"),
+  'En pahalı ürün 1245 ₺\'dir.', [('Toplam 4205 ₺\'dir.', 'Doğru.'), ('En ucuz ürün 870 ₺\'dir.', 'Doğru.'), ('Fişte üç ürün vardır.', 'Doğru.')], 'En pahalı 2090 ₺.', gorsel='V08'),
+]
+O_ = [
+O('şerit', 'kolay', SR, [("Bütünü bul.", 2, '3625', 'Doğru 2 p.'), ("Bu modele uygun bir problem yaz.", 2, 'İki parçanın toplandığı bir problem', 'Uygun 2 p.')], gorsel='V01'),
+O('fuar', 'kolay', FR, [("Üç günün toplamını bul.", 2, '5575', 'Doğru 2 p.'), ("En çok satış hangi gün?", 2, '2. gün', 'Doğru 2 p.')], gorsel='V02'),
+O('harita', 'kolay', HR, [("A'dan C'ye kaç km?", 2, '1925', 'Doğru 2 p.'), ("Gidiş-dönüş kaç km?", 2, '3850', 'Doğru 2 p.')], gorsel='V04'),
+O('adımlar', 'kolay', AD, [("Ayşe kaç adım attı?", 2, '1825', 'Doğru 2 p.'), ("İkisi toplam kaç adım attı?", 2, '3175', 'Doğru 2 p.')], gorsel='V05'),
+O('fiş', 'kolay', FS, [("Toplamı bul.", 2, '4205', 'Doğru 2 p.'), ("5000 ₺ verilirse kaç lira para üstü alınır?", 2, '795', 'Doğru 2 p.')], gorsel='V08'),
+O('fidanlar', 'orta', OK, [("Dört okulun toplamını bul.", 2, '4200', 'Doğru 2 p.'), ("İşini kolaylaştıran bir gruplama yaz.", 2, 'ör. 865 + 975 = 1840, 1240 + 1120 = 2360', 'Uygun 2 p.')], gorsel='V03'),
+O('stadyum', 'orta', TR, [("Toplam seyirciyi bul.", 2, '6335', 'Doğru 2 p.'), ("Kaç kişilik yer boş?", 2, '665', 'Doğru 2 p.')], gorsel='V06'),
+O('eksik parça', 'orta', BT, [("Soru işaretli parçayı bul.", 2, '1890', 'Doğru 2 p.'), ("Nasıl bulduğunu yaz.", 2, '1860 + 1250 = 3110; 5000 − 3110', 'Uygun 2 p.')], gorsel='V07'),
+O('kütüphane', 'orta', KT, [("Bu yılki kitap sayısını bul.", 2, '4005', 'Doğru 2 p.'), ("Tahmin et ve sonucu kontrol et.", 2, '2500 + 400 + 1200 = 4100; gerçek 4005', 'Uygun 2 p.')], gorsel='V09'),
+O('pazar', 'orta', PZ, [("Üç kasadaki meyveyi topla.", 2, '3705', 'Doğru 2 p.'), ("Yusuf için cevabı 2455 olan bir soru yaz.", 2, 'Armut ve portakal toplam kaç kg?', 'Uygun 2 p.')], gorsel='V10'),
+O('problem', 'zor', "Bir köyde 1450 koyun, koyunlardan 380 fazla keçi var.", [("Kaç keçi var?", 2, '1830', 'Doğru 2 p.'), ("Toplam kaç hayvan var?", 2, '3280', 'Doğru 2 p.')]),
+O('bütçe', 'zor', "Ayşe'nin ailesi tatil için otele 2850 ₺, yola 1275 ₺, yemeğe 960 ₺ harcayacak. Bütçeleri 5000 ₺.", [("Toplam harcamayı bul.", 2, '5085', 'Doğru 2 p.'), ("Bütçe yeter mi? Açıkla.", 2, 'Yetmez; 85 ₺ eksik', 'Uygun 2 p.')]),
+O('problem kur', 'zor', "Sayılar: 1360 ve 845.", [("Bu sayılarla bir toplama problemi yaz.", 2, 'Uygun problem', 'Uygun 2 p.'), ("Problemini çöz.", 2, '2205', 'Doğru 2 p.')]),
+O('iki adım', 'zor', "Bir kırtasiye ocakta 1280, şubatta ocaktan 470 fazla defter sattı.", [("Şubatta kaç defter satıldı?", 2, '1750', 'Doğru 2 p.'), ("İki ayda kaç defter satıldı?", 2, '3030', 'Doğru 2 p.')]),
+O('hata', 'zor', "Can, \"1675 + 2480 + 845\" işlemini 4900 buldu.", [("Can'ın sonucunu kontrol et.", 2, 'Yanlış; doğru 5000', 'Uygun 2 p.'), ("Kolay bir toplama sırası öner.", 2, '1675 + 845 = 2520; 2520 + 2480 = 5000', 'Uygun 2 p.')]),
+]
+derle(kod='M.4.1.2.4', cikti='Doğal sayılarla toplama işlemini gerektiren problemleri çözer.',
+      ders='Matematik', ders_kod='matematik', ders_klasor='matematik_ilk', konu='Toplama işlemi', T=T, O_=O_, seed=41124,
+      gorsel_hedef=0.65, sinif=4, gorsel_max=4,
+      not_='Tek ve çok adımlı toplama problemleri, şerit modeli, kapasite kararları, eksik parça, problem kurma, tahmin-kontrol, hata analizi. Görseller vektör (gorseller/matematik_ilk/4/M.4.1.2.4).')

@@ -17,7 +17,7 @@ def V01():  # Dağ yolunda kağnı ve cephane sandıkları/mermi (kişi yok)
 
 def V02():  # Uçak bağışı kampanyası: kumbara, bozuk paralar → uçak
     s = Sahne(1600, 700)
-    s.ekle(k("bagis_kumbarasi", 300, 560, 320), k("bozuk_para", 520, 560, 90), ok(640, 360, 900, 360, P["koyu_gri"], 9, 32), k("ucak", 1220, 470, 260), turk_bayragi(80, 60, 120))
+    s.ekle(k("bagis_kumbarasi", 300, 560, 320), k("bozuk_para", 520, 560, 90), ok(640, 360, 900, 360, P["koyu_gri"], 9, 32), k("gm_cift_kanat_ucak", 1220, 470, 240), turk_bayragi(80, 60, 120))
     s.etiket_bandi(20, 600, 1560, 90); kaydet(s, OUT, K + "V02")
 
 def V03():  # Deprem bölgesine yardım: kamyona koli taşıyan öğrenciler, hasarlı bina arkada
@@ -43,7 +43,7 @@ def V05():  # 2023 depremleri: 11 il kırmızı, diğer bölgelerden yardım okl
 def V06():  # Zaman şeridi: mermi (1915), kağnı (1919-22), gemi (1974), hasarlı bina (1999), koli (2023)
     s = Sahne(1600, 760); y = 400
     s.ekle(ok(30, y, 1570, y, P["koyu_gri"], 8, 30))
-    for i, ad in enumerate(["top_mermisi", "kagni", "gemi", "catlak_bina", "yardim_kolisi"]):
+    for i, ad in enumerate(["top_mermisi", "kagni", "gm_cikarma_gemisi", "catlak_bina", "yardim_kolisi"]):
         x = 180 + i * 300; s.ekle(circle(x, y, 18, P["kirmizi"], sw=3), daire_ikon(x, y - 170, 115, ad, P["acik_sari"]))
         s.etiket_bandi(x - 100, y + 40, 200, 55); s.etiket_bandi(x - 135, y + 110, 270, 170)
     kaydet(s, OUT, K + "V06")
@@ -84,7 +84,7 @@ def V10():  # Geçmiş / günümüz dayanışması: kağnı-mermi / kamyon-koli
 
 def V11():  # Yangın sonrası fidan dikimi: yanmış alan (kahverengi), fidanlar, öğrenciler ve itfaiye eri
     s = Sahne(1600, 900)
-    zemin = f'<path d="M0,620 Q500,580 900,630 T1600,610 L1600,900 L0,900 Z" fill="#8F7A62"/>' + "".join(rect(80 + i * 140, 520 + (i % 3) * 20, 14, 120, "#4A3B2C", sw=0) for i in range(5))
+    zemin = f'<path d="M0,620 Q500,580 900,630 T1600,610 L1600,900 L0,900 Z" fill="#8F7A62"/>' + parca("gm_yanmis_orman", 260, 700, yukseklik=330)
     dizi_sahne(s, "ap_orman", [("emre_yan_egilmis", 760, 380), ("elif_yan_duz", 1080, 410, True), ("itfaiye_yan_duz", 1400, 540, True)], y=860, ek=[zemin])
     for x in (560, 660, 900, 960, 1220): s.ekle(fidan(x, 860 - (x % 3) * 6, 0.9))
     kaydet(s, OUT, K + "V11")

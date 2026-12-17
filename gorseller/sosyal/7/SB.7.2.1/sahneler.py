@@ -12,6 +12,8 @@ def dunya(s, x, y, w, h, kid="w", tr=True):
     for n, geo in U.items(): g.append(sekil(geo, pr, A["vurgu"] if (tr and n == "Turkey") else A["kara"], sw=0.6))
     s.ekle(kirp(f"{kid}{x}{y}", x, y, w, h, "\n".join(g)), cerceve(x, y, w, h, renk=P["koyu_gri"], sw=3))
     return pr
+DENIZ_YOL = {'lagos': [(29, 41), (28.9, 40.9), (27, 40.6), (26.3, 40.1), (25.5, 38.5), (24.5, 36.3), (20, 35.5), (14, 36.3), (10.5, 37.8), (5, 38.3), (0, 37.6), (-5.6, 35.95), (-10, 35), (-19, 22), (-20, 12), (-15, 7), (-8, 3.5), (3.4, 6.2)], 'sao': [(29, 41), (28.9, 40.9), (27, 40.6), (26.3, 40.1), (25.5, 38.5), (24.5, 36.3), (20, 35.5), (14, 36.3), (10.5, 37.8), (5, 38.3), (0, 37.6), (-5.6, 35.95), (-10, 35), (-20, 20), (-30, 0), (-36, -8), (-40, -20), (-46.3, -24.1)], 'sydney': [(29, 41), (28.9, 40.9), (27, 40.6), (26.3, 40.1), (25.5, 38.5), (26, 35.3), (32.3, 31.6), (32.5, 29.9), (34.5, 27), (39, 20), (43.4, 12.6), (51, 12.5), (65, 8), (80, 3), (95, -3), (105, -12), (112, -28), (115, -36), (130, -38), (145, -39.5), (151.4, -34.0)]}
+
 def yay(a, b, renk, k=4, yuk=120):
     (x1, y1), (x2, y2) = a, b
     return f'<path d="M{f(x1)},{f(y1)} Q{f((x1+x2)/2)},{f(min(y1,y2)-yuk)} {f(x2)},{f(y2)}" stroke="{renk}" stroke-width="{k}" fill="none" stroke-dasharray="12 8"/>'
@@ -20,7 +22,11 @@ def V01():  # Dünya: İstanbul'dan büyük kentlere uçuş/deniz bağlantılar�
     s = Sahne(1600, 900); pr = dunya(s, 20, 20, 1560, 780)
     o = pr(*SEH["ist"])
     for k_, c in (("ny", P["kirmizi"]), ("lon", P["kirmizi"]), ("tokyo", P["kirmizi"]), ("sao", P["mavi"]), ("sydney", P["mavi"]), ("lagos", P["mavi"]), ("sangay", P["kirmizi"])):
-        s.ekle(yay(o, pr(*SEH[k_]), c, 4, 90), isaret(*pr(*SEH[k_]), 14, P["sari"]))
+        if k_ in DENIZ_YOL:
+            pts = [pr(*q) for q in DENIZ_YOL[k_]]
+            s.ekle('<path d="M' + " L".join(f"{f(x)},{f(y)}" for x, y in pts) + f'" stroke="{c}" stroke-width="4" fill="none" stroke-dasharray="12 8" stroke-linejoin="round"/>')
+        else: s.ekle(yay(o, pr(*SEH[k_]), c, 4, 90))
+        s.ekle(isaret(*pr(*SEH[k_]), 14, P["sari"]))
     s.ekle(circle(*o, 14, P["kirmizi"], sw=3), k("ucak", 300, 120, 70), k("gemi", 1450, 760, 60))
     s.etiket_bandi(20, 815, 1560, 70); kaydet(s, OUT, K + "V01")
 

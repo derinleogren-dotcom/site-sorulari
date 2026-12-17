@@ -1,0 +1,146 @@
+# M.4.1.3.1 En çok dört basamaklı doğal sayılarla çıkarma işlemini yapar · 4. sınıf · 50 test + 15 OYSS
+import sys; sys.path.insert(0, '/mnt/project-files/ilkokul_havuz/_betikler')
+from sozel3 import S, O, derle
+AA = "Alt alta yazılmış 5432 − 1658 işleminde sonuç kutuları boş."
+SF = "Alt alta yazılmış 4000 − 1275 işleminde sonuç kutuları boş."
+BL = "Masada 3 binlik, 2 yüzlük ve 4 birlik blok var; onluk blok yok. Binlik bloklardan biri kesik çizgiyle çevrilmiş ve okla 10 yüzlük bloğa dönüştürülmüş."
+ER = "Alt alta çıkarma işleminde iki rakam kutuyla gizlenmiş: 7▢25 − 24▢8 = 4667."
+AY = "Pembe tokalı Ayşe tahtaya 6304 − 2158 = 4254 yazmış. Ayşe her basamakta büyük rakamdan küçük rakamı çıkarmış."
+YY = "Sayı doğrusunda 2680'den 5000'e üç yay çizilmiş: +20 ile 2700'e, +300 ile 3000'e, +2000 ile 5000'e."
+KN = "Kartta 3725 − 1489 = 2236 yazıyor. Altında 2236 + 1489 = ▢ kontrol işlemi var."
+AB = "Soldaki abaküste binler, yüzler, onlar, birler çubuklarında 5, 0, 3, 6; sağdaki abaküste 2, 4, 1, 8 boncuk var. Abaküslerin arasında eksi işareti, sonda boş kutu var."
+DG = "Kartlarda 5000 − 1999 ve 5001 − 2000 işlemleri yazıyor; aralarındaki daire boş."
+RK = "Masada 0, 2, 3, 5, 6, 7, 8, 9 rakam kartları ve dört basamaklı iki sayının alt alta çıkarılacağı boş şablon var."
+q = lambda c, s: c + "<br><b>" + s + "</b>"
+T = [
+# K1 işlem (9)
+S('K1 · işlem', 'kolay', 'görsel', q(AA, "İşlemin sonucu kaçtır?"),
+  '3774', [('4226', 'Her basamakta büyükten küçüğü çıkarmak yanlış.'), ('3874', 'Yüzlerden onluk bozulunca yüzler 3 kalır.'), ('3784', 'Onlar: 12 − 5 = 7.')], '5432 − 1658 = 3774.', gorsel='V01'),
+S('K1 · işlem', 'kolay', 'metin', "<b>4865 − 2341 işleminin sonucu kaçtır?</b>",
+  '2524', [('2534', '6 − 4 = 2.'), ('2424', '8 − 3 = 5.'), ('7206', 'Çıkarma yapılmalı.')], 'Onluk bozmadan çıkarma.'),
+S('K1 · işlem', 'kolay', 'görsel', q(SF, "İşlemin sonucu kaçtır?"),
+  '2725', [('3275', 'Her basamakta büyükten küçüğü çıkarmak yanlış.'), ('2735', 'Sıfırlı sayıdan çıkarmada bozma gerekir.'), ('2825', '4000 − 1275 = 2725.')], '3999 − 1275 + 1 = 2725.', gorsel='V02'),
+S('K1 · işlem', 'orta', 'görsel', q(AB, "Boş kutuya hangi sayı yazılmalıdır?"),
+  '2618', [('3422', 'Büyükten küçüğü çıkarmak yanlış.'), ('2628', 'Birler: 16 − 8 = 8; onlar 2 − 1 = 1.'), ('3618', 'Yüzlerde 0: binlik bozulur.')], '5036 − 2418 = 2618.', gorsel='V08'),
+S('K1 · işlem', 'orta', 'metin', "<b>7003 − 2546 işleminin sonucu kaçtır?</b>",
+  '4457', [('5543', 'Büyükten küçüğü çıkarmak yanlış.'), ('4467', '7003 − 2546 = 4457.'), ('4557', 'Bozmada binler 6 kalır.')], '6999 − 2546 + 4 = 4457.'),
+S('K1 · işlem', 'orta', 'metin', "<b>9000 − 1 işleminin sonucu kaçtır?</b>",
+  '8999', [('9999', '9000\'den küçük olmalı.'), ('8000', '1 çıkarılıyor.'), ('8099', '9000 − 1 = 8999.')], '9000 − 1 = 8999.'),
+S('K1 · işlem', 'zor', 'metin', "<b>6250 − 1875 − 1375 işleminin sonucu kaçtır?</b>",
+  '3000', [('4375', 'Bu ilk çıkarmanın sonucu.'), ('3100', '4375 − 1375 = 3000.'), ('2900', '4375 − 1375 = 3000.')], '6250 − 1875 = 4375; 4375 − 1375 = 3000.'),
+S('K1 · işlem', 'zor', 'görsel', q(AA, "İşlemde kaç basamakta bozma yapılır?"),
+  '3', [('1', 'Birler, onlar ve yüzlerde bozma var.'), ('2', 'Yüzlerde de bozma var: 3 − 6.'), ('4', 'Binlerde bozma yok.')], '2 − 8, 2 − 5, 3 − 6: üç bozma.', gorsel='V01'),
+S('K1 · işlem', 'orta', 'görsel', q(SF, "Bu işlemde 4000'in binlik bloğu bozulduğunda yüzler basamağında kaç yüzlük olur?"),
+  '10', [('9', 'Önce 10 yüzlük olur; sonra biri onluğa bozulur.'), ('4', 'Binlik 10 yüzlüktür.'), ('0', 'Bozma sonrası 10 yüzlük.')], '1 binlik = 10 yüzlük.', gorsel='V02'),
+# K2 model (6)
+S('K2 · model', 'kolay', 'görsel', q(BL, "Masadaki bloklar hangi sayıyı gösteriyor?"),
+  '3204', [('3240', 'Onluk blok yok.'), ('324', 'Binlikler 3000.'), ('9', 'Blok sayısı değil.')], '3000 + 200 + 4.', gorsel='V03'),
+S('K2 · model', 'orta', 'görsel', q(BL, "Binlik blok bozulduktan sonra masada kaç yüzlük blok olur?"),
+  '12', [('2', 'Bozulan binlikten 10 yüzlük geldi.'), ('10', 'Önceden 2 yüzlük vardı.'), ('11', '2 + 10 = 12.')], '2 + 10 = 12.', gorsel='V03'),
+S('K2 · model', 'zor', 'görsel', q(BL, "Bloklardan 1530 çıkarılırsa geriye kalan sayı kaçtır?"),
+  '1674', [('1774', '3204 − 1530 = 1674.'), ('2326', 'Büyükten küçüğü çıkarmak yanlış.'), ('1664', '3204 − 1530 = 1674.')], '3204 − 1530 = 1674.', gorsel='V03'),
+S('K2 · model', 'kolay', 'görsel', q(AB, "Soldaki abaküste gösterilen sayı kaçtır?"),
+  '5036', [('5360', 'Yüzlerde boncuk yok: 0.'), ('536', 'Dört basamaklı: 5036.'), ('6305', 'Çubuklar binlerden birlere.')], '5 0 3 6.', gorsel='V08'),
+S('K2 · model', 'zor', 'görsel', q(AB, "İşlem yapılırken soldaki abaküsün yüzler çubuğu boş olduğu için hangi bozma yapılır?"),
+  'Binler çubuğundan 1 boncuk alınıp yüzler çubuğuna 10 boncuk konur.', [('Onlar çubuğundan 1 boncuk alınıp yüzlere 10 konur.', 'Bozma büyük basamaktan yapılır.'), ('Hiç bozma yapılmaz.', '0 − 4 yapılamaz.'), ('Birler çubuğundan yüzlere 1 konur.', 'Küçük basamaktan bozma yapılmaz.')], '1 binlik = 10 yüzlük.', gorsel='V08'),
+S('K2 · model', 'orta', 'görsel', q(YY, "Yaylar 5000 − 2680 işleminin sonucunu nasıl gösteriyor?"),
+  '20 + 300 + 2000 = 2320', [('2680 + 5000 = 7680', 'Yaylar farkı gösterir.'), ('20 + 300 = 320', '+2000 de var.'), ('5000 − 300 = 4700', 'Yayların toplamı fark.')], 'Üste sayma.', gorsel='V06'),
+# K4 eksik rakam (5)
+S('K4 · eksik rakam', 'orta', 'görsel', q(ER, "Birinci kutuya hangi rakam yazılmalıdır?"),
+  '1', [('2', 'Fark 4767 olur.'), ('0', 'Fark 4567 olur.'), ('7', '4667 + 2458 = 7125.')], '4667 + 2458 = 7125.', gorsel='V04'),
+S('K4 · eksik rakam', 'zor', 'görsel', q(ER, "İkinci kutuya hangi rakam yazılmalıdır?"),
+  '5', [('6', '7125 − 2468 = 4657.'), ('4', '7125 − 2448 = 4677.'), ('8', '7125 − 4667 = 2458.')], '7125 − 4667 = 2458.', gorsel='V04'),
+S('K4 · eksik rakam', 'kolay', 'metin', "<b>▢ − 1500 = 2300 ise ▢ kaçtır?</b>",
+  '3800', [('800', 'Eksilen = fark + çıkan.'), ('3700', '2300 + 1500 = 3800.'), ('2800', '2300 + 1500 = 3800.')], '2300 + 1500.'),
+S('K4 · eksik rakam', 'orta', 'metin', "<b>5000 − ▢ = 3275 ise ▢ kaçtır?</b>",
+  '1725', [('1825', '5000 − 3275 = 1725.'), ('8275', 'Çıkan bulunur.'), ('2725', '5000 − 3275 = 1725.')], '5000 − 3275.'),
+S('K4 · eksik rakam', 'zor', 'metin', "<b>7▢05 − ▢468 = 4537 eşitliğinde kutulara soldan sağa hangi rakamlar yazılmalıdır?</b>",
+  '0 ve 2', [('1 ve 2', '7105 − 2468 = 4637.'), ('0 ve 3', '7005 − 3468 = 3537.'), ('2 ve 0', 'Çıkan dört basamaklı olmalı.')], '7005 − 2468 = 4537.'),
+# K5 hata (5)
+S('K5 · hata', 'kolay', 'görsel', q(AY, "Ayşe'nin hatası nedir?"),
+  'Bozma yapacağı yerde rakamların yerini değiştirip büyükten küçüğü çıkarmış.', [('Toplama yapmış.', 'Sonuç küçülmüş; çıkarma yapılmış.'), ('Basamakları kaydırmış.', 'Basamaklar hizalı.'), ('Hata yoktur.', 'Doğru sonuç 4146.')], '4 − 8 için onluk bozulmalı.', gorsel='V05'),
+S('K5 · hata', 'orta', 'görsel', q(AY, "İşlemin doğru sonucu kaçtır?"),
+  '4146', [('4254', 'Ayşe\'nin yanlış sonucu.'), ('4156', 'Onlar: 9 − 5 = 4.'), ('3146', 'Binler: 6 − 2 = 4.')], '6304 − 2158 = 4146.', gorsel='V05'),
+S('K5 · hata', 'zor', 'görsel', q(AY, "Ayşe'nin bulduğu sonuç doğru sonuçtan kaç fazladır?"),
+  '108', [('118', '4254 − 4146 = 108.'), ('8', '4254 − 4146 = 108.'), ('208', '4254 − 4146 = 108.')], '4254 − 4146.', gorsel='V05'),
+S('K5 · hata', 'orta', 'metin', "<b>Can 3000 − 1458 işleminin sonucunu 2458 buldu. Can'ın hatası nedir?</b>",
+  'Sıfırlardan bozma yapmadan 0\'dan çıkarınca alttaki rakamı yazmış; doğru sonuç 1542.', [('Hata yoktur.', '2458 + 1458 ≠ 3000.'), ('Toplama yapmış.', 'Toplam 4458 olurdu.'), ('Sonuç 1652 olmalı.', '3000 − 1458 = 1542.')], 'Doğru sonuç 1542.'),
+S('K5 · hata', 'zor', 'metin', "<b>Elif 5263 − 1847 işleminde birler için onlar basamağından 1 onluk bozdu ama onlar basamağında yine 6 − 4 yaptı. Elif hangi sonucu bulur?</b>",
+  '3426', [('3416', 'Bu doğru sonuç.'), ('4426', 'Yüzlerde bozma için binler 4 olur.'), ('3436', 'Onlar 6 − 4 = 2.')], 'Birler 6, onlar 2, yüzler 4, binler 3 → 3426.'),
+# K6 bağlam (6)
+S('K6 · bağlam', 'kolay', 'metin', "<b>Bir kütüphanede 3650 kitap vardı. 1240 kitap okullara verildi. Kütüphanede kaç kitap kaldı?</b>",
+  '2410', [('4890', 'Kitaplar azaldı.'), ('2420', 'Onlar: 5 − 4 = 1.'), ('2310', 'Yüzler: 6 − 2 = 4.')], '3650 − 1240.'),
+S('K6 · bağlam', 'orta', 'metin', "<b>Bir dağın yüksekliği 4058 m, başka bir dağın yüksekliği 2879 m'dir. Yükseklik farkı kaç metredir?</b>",
+  '1179', [('2221', 'Büyükten küçüğü çıkarmak yanlış.'), ('1279', '4058 − 2879 = 1179.'), ('1189', '4058 − 2879 = 1179.')], '4058 − 2879.'),
+S('K6 · bağlam', 'orta', 'görsel', q(YY, "Ece'nin 2680 ₺'si var, 5000 ₺'lik bir bisiklet almak istiyor. Kaç lira daha biriktirmelidir?"),
+  '2320', [('2420', '20 + 300 + 2000 = 2320.'), ('7680', 'Fark bulunur.'), ('2300', '+20 de var.')], '5000 − 2680 = 2320.', gorsel='V06'),
+S('K6 · bağlam', 'zor', 'metin', "<b>Bir depoda 6000 kg un vardı. Pazartesi 1875 kg, salı 2350 kg un satıldı. Depoda kaç kg un kaldı?</b>",
+  '1775', [('4125', 'Salı satışı da çıkarılır.'), ('1875', '6000 − 4225 = 1775.'), ('1675', '6000 − 4225 = 1775.')], '1875 + 2350 = 4225; 6000 − 4225 = 1775.'),
+S('K6 · bağlam', 'kolay', 'görsel', q(AA, "Bu işlem bir köyde yaşayan 5432 kişiden 1658 çocuğun çıkarılmasını gösteriyor. Köyde kaç yetişkin yaşar?"),
+  '3774', [('7090', 'Çocuklar çıkarılır.'), ('3874', '5432 − 1658 = 3774.'), ('4226', 'Bozma yapılmalı.')], '5432 − 1658.', gorsel='V01'),
+S('K6 · bağlam', 'zor', 'görsel', q(SF, "Bu işlem 4000 m'lik yarışta Kerem'in kalan yolunu buluyor. Kerem 1275 m koştu ve Ece'den 800 m önde. Ece'nin bitişe kaç metresi kalmıştır?"),
+  '3525', [('2725', 'Bu Kerem\'in kalan yolu.'), ('475', 'Ece 475 m koştu; kalan sorulmuş.'), ('1925', 'Ece 475 m koştu: 4000 − 475.')], 'Ece 1275 − 800 = 475 m koştu; 4000 − 475 = 3525.', gorsel='V02'),
+# K7 kontrol (5)
+S('K7 · kontrol', 'kolay', 'görsel', q(KN, "Kontrol işleminin sonucu kaç olmalıdır?"),
+  '3725', [('3615', '2236 + 1489 = 3725.'), ('747', 'Toplama yapılır.'), ('3715', 'Birler 6 + 9 = 15.')], 'Fark + çıkan = eksilen.', gorsel='V07'),
+S('K7 · kontrol', 'orta', 'görsel', q(KN, "Kontrol işlemi neden toplama ile yapılır?"),
+  'Fark ile çıkan toplanınca eksilen bulunur.', [('Çıkarma ile kontrol yapılamaz.', 'Eksilen − fark ile de kontrol edilir.'), ('Sonuç her zaman toplamdır.', 'Fark + çıkan = eksilen.'), ('Rastgele seçilmiştir.', 'Çıkarmanın tersi toplamadır.')], 'Ters işlem.', gorsel='V07'),
+S('K7 · kontrol', 'zor', 'görsel', q(KN, "Başka bir kontrol yolu olarak hangisi kullanılabilir?"),
+  '3725 − 2236 = 1489', [('3725 + 2236 = 1489', 'Toplam 5961.'), ('1489 − 2236 = 3725', 'Küçükten büyük çıkarılmaz.'), ('2236 − 1489 = 3725', 'Sonuç 747.')], 'Eksilen − fark = çıkan.', gorsel='V07'),
+S('K7 · kontrol', 'orta', 'metin', "<b>Ali 4520 − 1385 = 3135 buldu. Kontrol için hangi işlemi yapmalıdır?</b>",
+  '3135 + 1385', [('4520 + 1385', 'Eksilen ile çıkan toplanmaz.'), ('3135 − 1385', 'Fark + çıkan.'), ('4520 + 3135', 'Toplam eksileni vermez.')], '3135 + 1385 = 4520.'),
+S('K7 · kontrol', 'zor', 'metin', "<b>Deniz bir çıkarma işleminin sonucunu toplama ile kontrol etti: 1847 + 2965 = 4812. Deniz'in yaptığı çıkarma işlemi hangisi olabilir?</b>",
+  '4812 − 2965', [('2965 − 1847', 'Sonuç 1118.'), ('1847 − 2965', 'Yapılamaz.'), ('4812 + 1847', 'Toplama.')], 'Eksilen 4812.'),
+# K8 özellik (5)
+S('K8 · özellik', 'kolay', 'görsel', q(DG, "Daireye hangi sembol gelmelidir?"),
+  '=', [('&gt;', 'İki fark da 3001.'), ('&lt;', 'İki fark da 3001.'), ('+', 'Karşılaştırma sembolü.')], 'İki sayıya 1 eklenince fark değişmez.', gorsel='V09'),
+S('K8 · özellik', 'orta', 'görsel', q(DG, "Hangi işlem zihinden daha kolay yapılır ve sonucu kaçtır?"),
+  '5001 − 2000; 3001', [('5000 − 1999; 2999', 'Sonuç 3001.'), ('5001 − 2000; 7001', 'Çıkarma.'), ('İkisi de zor; 3101', 'Sonuç 3001.')], 'Yuvarlak sayıdan çıkarmak kolay.', gorsel='V09'),
+S('K8 · özellik', 'zor', 'görsel', q(DG, "Aynı fikirle 7000 − 2998 işlemi hangi işleme dönüştürülebilir?"),
+  '7002 − 3000', [('7000 − 3000', 'İki sayıya da 2 eklenmeli.'), ('6998 − 3000', 'Eksilene de 2 eklenmeli.'), ('7002 − 2996', 'Çıkana da 2 eklenmeli.')], 'Fark: 4002.', gorsel='V09'),
+S('K8 · özellik', 'kolay', 'metin', "<b>Hangisi 3450 − 0 işleminin sonucudur?</b>",
+  '3450', [('0', 'Sayıdan 0 çıkarınca sayı değişmez.'), ('345', 'Sayı değişmez.'), ('3449', '0 çıkarıldı.')], 'a − 0 = a.'),
+S('K2 · model', 'orta', 'görsel', q(BL, "Binlik blok bozulduktan sonra masadaki bloklar nasıl ifade edilir?"),
+  '2 binlik, 12 yüzlük, 4 birlik', [('3 binlik, 12 yüzlük, 4 birlik', 'Bir binlik bozuldu: 2 kaldı.'), ('2 binlik, 2 yüzlük, 4 birlik', '10 yüzlük eklendi.'), ('2 binlik, 12 onluk, 4 birlik', 'Binlik yüzlüklere bozulur.')], 'Sayı yine 3204.', gorsel='V03'),
+S('K4 · eksik rakam', 'kolay', 'görsel', q(ER, "Kutular doğru doldurulunca eksilen sayı kaçtır?"),
+  '7125', [('7025', 'Birinci kutu 1.'), ('7225', '7225 − 2458 = 4767.'), ('4667', 'Bu fark.')], '4667 + 2458 = 7125.', gorsel='V04'),
+S('K2 · model', 'zor', 'görsel', q(YY, "Aynı yöntemle 6000 − 2680 bulunmak istense son yayın üstüne hangi sayı yazılmalıdır?"),
+  '+3000', [('+2000', '3000\'den 6000\'e +3000.'), ('+4000', '3000 + 3000 = 6000.'), ('+3320', 'İlk iki yay aynı kalır.')], '20 + 300 + 3000 = 3320.', gorsel='V06'),
+# K9 rakam kartları (4)
+S('K9 · rakam kartları', 'orta', 'görsel', q(RK, "Kartlarla yazılabilecek en büyük dört basamaklı sayı hangisidir?"),
+  '9876', [('9875', '6 &gt; 5.'), ('8976', '9 en büyük.'), ('9678', 'Büyükten küçüğe.')], '9 8 7 6.', gorsel='V10'),
+S('K9 · rakam kartları', 'zor', 'görsel', q(RK, "Kartların hepsi birer kez kullanılarak oluşturulabilecek en büyük fark kaçtır?"),
+  '7841', [('7839', '9876 − 2035 = 7841.'), ('9876', 'Fark sorulmuş.'), ('7641', '9876 − 2035 = 7841.')], 'En büyük 9876, kalan kartlarla en küçük 2035.', gorsel='V10'),
+S('K9 · rakam kartları', 'kolay', 'görsel', q(RK, "Kartlarla yazılabilecek en küçük dört basamaklı sayı hangisidir?"),
+  '2035', [('0235', 'Sayı 0 ile başlamaz.'), ('2053', '3 &lt; 5.'), ('2305', '0 ikinci basamağa.')], '2 0 3 5.', gorsel='V10'),
+S('K9 · rakam kartları', 'zor', 'metin', "<b>4, 0, 7, 2 rakamlarıyla yazılabilecek en büyük ve en küçük dört basamaklı sayıların farkı kaçtır?</b>",
+  '5373', [('7420', 'Fark sorulmuş.'), ('5473', '7420 − 2047 = 5373.'), ('5383', '7420 − 2047 = 5373.')], '7420 − 2047 = 5373.'),
+# K3 olumsuz (3)
+S('K3 · olumsuz', 'kolay', 'metin', "<b>Hangisinin sonucu 2000 <u>değildir</u>?</b>",
+  '4500 − 2000', [('5000 − 3000', '2000.'), ('3500 − 1500', '2000.'), ('2999 − 999', '2000.')], '4500 − 2000 = 2500.'),
+S('K3 · olumsuz', 'orta', 'görsel', q(AA, "Bu işlemle ilgili hangisi <u>yanlıştır</u>?"),
+  'Binler basamağında da bozma gerekir.', [('Birler basamağında bozma gerekir.', 'Doğru: 2 − 8.'), ('Sonucun yüzler basamağı 7\'dir.', 'Doğru: 3774.'), ('Sonuç 4000\'den küçüktür.', 'Doğru.')], 'Binlerde 4 − 1, bozma yok.', gorsel='V01'),
+S('K3 · olumsuz', 'kolay', 'görsel', q(SF, "Hangisi bu işlemin sonucunu kontrol etmek için <u>kullanılamaz</u>?"),
+  '4000 + 1275', [('2725 + 1275', 'Kontrol eder.'), ('4000 − 2725', 'Çıkanı verir.'), ('1275 + 2725', 'Kontrol eder.')], 'Eksilen + çıkan kontrol değildir.', gorsel='V02'),
+]
+O_ = [
+O('alt alta', 'kolay', AA, [("İşlemi yap.", 2, '3774', 'Doğru 2 p.'), ("Toplama ile kontrol et.", 2, '3774 + 1658 = 5432', 'Doğru 2 p.')], gorsel='V01'),
+O('sıfırlı', 'kolay', SF, [("İşlemi yap.", 2, '2725', 'Doğru 2 p.'), ("Bozmayı açıkla.", 2, '1 binlik 10 yüzlüğe, 1 yüzlük 10 onluğa, 1 onluk 10 birliğe bozuldu.', 'Uygun 2 p.')], gorsel='V02'),
+O('bloklar', 'kolay', BL, [("Bloklar kaçı gösteriyor?", 2, '3204', 'Doğru 2 p.'), ("Binlik bozulunca kaç yüzlük olur?", 2, '12', 'Doğru 2 p.')], gorsel='V03'),
+O('üste sayma', 'kolay', YY, [("5000 − 2680 kaçtır?", 2, '2320', 'Doğru 2 p.'), ("Yayları neden bu sayılarla seçtin?", 2, 'Önce yüzlüğe, sonra bine tamamlamak için.', 'Uygun 2 p.')], gorsel='V06'),
+O('kontrol', 'kolay', KN, [("Kontrol işlemini yap.", 2, '3725', 'Doğru 2 p.'), ("İşlem doğru mu?", 2, 'Evet; toplam eksilene eşit.', 'Uygun 2 p.')], gorsel='V07'),
+O('hata', 'orta', AY, [("Ayşe'nin hatasını açıkla.", 2, 'Bozma yerine büyükten küçüğü çıkardı.', 'Uygun 2 p.'), ("Doğru sonucu bul.", 2, '4146', 'Doğru 2 p.')], gorsel='V05'),
+O('eksik rakam', 'orta', ER, [("Kutuları doldur.", 2, '1 ve 5', 'Her doğru 1 p.'), ("Nasıl bulduğunu yaz.", 2, '4667 + 2458 = 7125', 'Uygun 2 p.')], gorsel='V04'),
+O('abaküs', 'orta', AB, [("İşlemi yap.", 2, '2618', 'Doğru 2 p.'), ("Yüzler çubuğu boşken ne yaptın?", 2, 'Binlerden 1 boncuk bozup yüzlere 10 boncuk koydum.', 'Uygun 2 p.')], gorsel='V08'),
+O('eşit fark', 'orta', DG, [("İki işlemin sonucunu bul.", 2, '3001 ve 3001', 'Her doğru 1 p.'), ("Sonuçlar neden eşit?", 2, 'İki sayıya da 1 eklendi.', 'Uygun 2 p.')], gorsel='V09'),
+O('kartlar', 'orta', RK, [("En büyük farkı veren işlemi yaz.", 2, '9876 − 2035', 'Doğru 2 p.'), ("Farkı bul.", 2, '7841', 'Doğru 2 p.')], gorsel='V10'),
+O('problem', 'zor', "Bir okulun 5000 ₺ bütçesi var. 1875 ₺'lik kitap ve 1460 ₺'lik spor malzemesi alınacak.", [("Toplam harcamayı bul.", 2, '3335', 'Doğru 2 p.'), ("Bütçeden kaç lira kalır?", 2, '1665', 'Doğru 2 p.')]),
+O('eksik', 'zor', "6403 − ▢ = 3528", [("Kutuya gelecek sayıyı bul.", 2, '2875', 'Doğru 2 p.'), ("Toplama ile kontrol et.", 2, '3528 + 2875 = 6403', 'Doğru 2 p.')]),
+O('hata', 'zor', "Can 7000 − 3456 = 4456 buldu.", [("Can'ın sonucunu kontrol et.", 2, 'Yanlış; 4456 + 3456 ≠ 7000', 'Uygun 2 p.'), ("Doğru sonucu bul.", 2, '3544', 'Doğru 2 p.')]),
+O('kolay yol', 'zor', "Ece 6000 − 2997 işlemini zihinden yapmak istiyor.", [("Kolay bir yol öner.", 2, '6003 − 3000 ya da 6000 − 3000 + 3', 'Uygun 2 p.'), ("Sonucu bul.", 2, '3003', 'Doğru 2 p.')]),
+O('fark', 'zor', "İki sayının farkı 1250'dir. Büyük sayı 4100'dür.", [("Küçük sayıyı bul.", 2, '2850', 'Doğru 2 p.'), ("İki sayıya 100 eklenirse fark ne olur? Açıkla.", 2, '1250; ikisi de aynı artar.', 'Uygun 2 p.')]),
+]
+derle(kod='M.4.1.3.1', cikti='En çok dört basamaklı doğal sayılarla çıkarma işlemini yapar.',
+      ders='Matematik', ders_kod='matematik', ders_klasor='matematik_ilk', konu='Çıkarma işlemi', T=T, O_=O_, seed=41131,
+      gorsel_hedef=0.65, sinif=4, gorsel_max=4,
+      not_='Bozmalı-bozmasız çıkarma, sıfırlı sayılardan çıkarma, bloklar, abaküs, eksik rakam, üste sayma, toplama ile kontrol, eşit fark, hata analizi. Görseller vektör (gorseller/matematik_ilk/4/M.4.1.3.1).')

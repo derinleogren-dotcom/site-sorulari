@@ -15,7 +15,7 @@ def telefon_ekran(x, y, w, h, balonlar):
 def V01():  # İki panel: aktif dinleme (yüz yüze) / telefona bakan dinleyici
     s = Sahne(1600, 700)
     panel(s, 20, 20, 770, 520, [k("zeynep_yan_duz", 260, 500, 400), k("ali_yan_duz", 520, 500, 400, True)], arka="ap_okul_bahce")
-    panel(s, 810, 20, 770, 520, [k("zeynep_yan_duz", 260, 500, 400), k("ali_yan_egilmis", 520, 500, 380), k("akilli_telefon", 600, 330, 70)], arka="ap_okul_bahce")
+    panel(s, 810, 20, 770, 520, [k("zeynep_yan_duz", 260, 500, 400), k("gm_telefonlu_cocuk", 520, 500, 390)], arka="ap_okul_bahce")
     s.ekle(circle(65, 65, 28, P["beyaz"], sw=3), circle(855, 65, 28, P["beyaz"], sw=3))
     s.etiket_bandi(20, 560, 770, 120); s.etiket_bandi(810, 560, 770, 120); kaydet(s, OUT, K + "V01")
 
@@ -49,9 +49,9 @@ def V04():  # Grup çalışması: 4 öğrenci masada, 4 boş balon
 
 def V05():  # Beden dili kartları: 4 duruş
     s = Sahne(1600, 900)
-    for i, ad in enumerate(["can_on_duz", "defne_arka", "emre_on_gosteren", "zeynep_yan_yukari"]):
+    for i, ad in enumerate(["can_on_duz", "defne_arka", "gm_kizgin_isaret", "zeynep_yan_yukari"]):
         x = 30 + i * 392
-        s.ekle(rect(x, 30, 370, 700, "#F3F7FA", rx=18, sw=3), k(ad, x + 185, 700, 600), circle(x + 40, 70, 24, P["beyaz"], sw=3))
+        s.ekle(rect(x, 30, 370, 700, "#F3F7FA", rx=18, sw=3), k(ad, x + 185, 700, 520 if ad.startswith("gm_") else 600), circle(x + 40, 70, 24, P["beyaz"], sw=3))
         s.etiket_bandi(x, 750, 370, 120)
     kaydet(s, OUT, K + "V05")
 
@@ -69,14 +69,14 @@ def V06():  # Sınıf anketi: iletişimde en sık yaşanan sorun (5 sütun, renk
 
 def V07():  # Gürültülü sokakta konuşmaya çalışan iki çocuk: iş makinesi/kamyon ve gürültü dalgaları
     s = Sahne(1600, 900)
-    dizi_sahne(s, "ap_sokak", [("kamyon", 420, 330), ("ali_yan_duz", 1050, 420), ("can_yan_duz", 1300, 420, True)], y=870)
+    dizi_sahne(s, "ap_sokak", [("kamyon", 420, 330), ("gm_kaldirimda_iki", 1180, 430)], y=870)
     s.ekle(gurultu(640, 600, 1.6), gurultu(700, 400, 1.2), balon(1000, 60, 360, 170, 1180, 470))
     kaydet(s, OUT, K + "V07")
 
 def V08():  # İki panel: sakin konuşma / suçlayan konuşma (işaret eden), balonlar boş
     s = Sahne(1600, 760)
     panel(s, 20, 20, 770, 560, [k("elif_yan_duz", 250, 540, 380), k("zeynep_yan_duz", 520, 540, 380, True), balon(60, 30, 330, 120, 250, 160)], arka="ap_sinif")
-    panel(s, 810, 20, 770, 560, [k("emre_on_gosteren", 230, 540, 400), k("can_yan_duz", 530, 540, 380, True), balon(40, 30, 330, 120, 220, 150)], arka="ap_sinif")
+    panel(s, 810, 20, 770, 560, [k("gm_kizgin_isaret", 230, 540, 400), k("can_yan_duz", 530, 540, 380, True), balon(40, 30, 330, 120, 220, 150)], arka="ap_sinif")
     s.ekle(circle(65, 535, 28, P["beyaz"], sw=3), circle(855, 535, 28, P["beyaz"], sw=3))
     s.etiket_bandi(20, 600, 770, 140); s.etiket_bandi(810, 600, 770, 140); kaydet(s, OUT, K + "V08")
 

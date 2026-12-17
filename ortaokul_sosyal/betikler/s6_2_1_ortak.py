@@ -5,7 +5,7 @@ BAS = "Sosyal Bilgiler 6 · SB.6.2.1 Ülkemizin, Kıtaların ve Okyanusların Ko
 def vv(kod, **kw): return vg("SB.6.2.1_" + kod, **kw)
 # Bileşenler: a belirler · b görselleştirir · c özetler (göreceli konum + mutlak konum)
 # V01 dünya: isaret 0 K.Amerika, 1 G.Amerika, 2 Avrupa, 3 Afrika, 4 Asya, 5 Okyanusya, 6 Pasifik (batı), 7 Atlas, 8 Hint, 9 Pasifik (güneydoğu Pasifik, sol alt), 10 Antarktika; bant 0 alt; sağ üstte pusula
-# V02 Türkiye ızgara: bant 0-3 paraleller aşağıdan yukarı (36,38,40,42), bant 4-10 meridyenler soldan sağa (26,29,32,35,38,41,44); isaret 0 batı uç, 1 doğu uç, 2 kuzey uç (Sinop), 3 güney uç (Hatay)
+# V02 Türkiye ızgara: bant 0-3 paraleller aşağıdan yukarı (36,38,40,42), bant 4-9 meridyenler soldan sağa (26,30,34,38,42,45); isaret 0 batı uç, 1 doğu uç, 2 kuzey uç (Sinop), 3 güney uç (Hatay)
 # V03 küre: bant 0 sağdaki ok (Ekvator), 1 üstteki ok (Başlangıç meridyeni), 2 alt
 # V04: isaret 0 Avrupa, 1 Asya, 2 Afrika, 3 Akdeniz, 4 Karadeniz, 5 Hazar; bant 0 alt
 # V05: üst panel kuzey yarım küre gölgeli + Ekvator (bant 0 sol, 1 sağ alt yazı), alt panel doğu yarım küre gölgeli + Başlangıç meridyeni (bant 2, 3); Türkiye kırmızı nokta
@@ -30,7 +30,7 @@ def anahtar(S, yeni):
         q["sonuc"] = q["sonuc"].replace(f"Cevap {e}.", f"Cevap {y}.")
 N11 = {i: str(i + 1) for i in range(11)}
 PAR = {0: "36° K", 1: "38° K", 2: "40° K", 3: "42° K"}
-MER = {4 + i: f"{26 + 3 * i}° D" for i in range(7)}
+MER = {4 + i: f"{v}° D" for i, v in enumerate((26, 30, 34, 38, 42, 45))}
 
 # Yatay sütun grafiği: uzun etiketler çakışmasın diye (kör çözüm düzeltmesi)
 from havuz_lib import txt as _txt, svg as _svg, ANA as _ANA, K as _K, KOYU as _KOYU

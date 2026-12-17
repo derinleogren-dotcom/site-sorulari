@@ -16,7 +16,7 @@ def vv(kod, **kw): return vg("SB.6.3.4_" + kod, **kw)
 # V07 kale önünde ordugâh (otağ, çadırlar, kırmızı sancaklar), kişi yok
 # V08 8 kart: i0 kılıç, i1 antlaşma belgesi (parşömen), i2 kale, i3 sikke, i4 ordugâh çadırı, i5 mektup, i6 otağ, i7 kervansaray; bant 0 mavi kutu, 1 turuncu kutu
 # V09 Türkmen göçü: isaret 0 Horasan (oklar başı), kırmızı nokta Malazgirt; bant 0
-# V10 İznik → Konya kesik ok, kale simgeleri, İstanbul mor nokta; bant 0
+# V10 İznik → Konya kesik ok, kale simgeleri; bant 0
 # V11 Moğol okları (mor, doğudan), isaret 0 Kösedağ; bant 0
 # V12 tablo: satır simgeleri kılıç, kale, kılıç, kılıç; bant 0-2 sütun başlığı; hücreler v12()
 def v05_bos(t, fs=60): return yaz_kutu(vv("V05"), [(1150, 670, 400, 260, t)], fs=fs)
