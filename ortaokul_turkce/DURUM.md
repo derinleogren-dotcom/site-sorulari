@@ -295,3 +295,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.8.4.11 (form doldurma): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 19/20 (S3, S10 netleştirildi); PDF ✓
 - T.8.4.12 (haber, günlük, anı): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
 - T.8.4.13 (başlık belirleme): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
+- T.8.4.14 (araştırma raporu): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
