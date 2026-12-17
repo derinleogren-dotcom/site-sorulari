@@ -198,3 +198,76 @@ def duzeyler(turler,etiketler,oklu=True,renk="#e99"):
             duzey_ciz(ax,i*2.4,0,tu,renk=renk); ax.text(i*2.4,-1.35,e,ha="center",fontsize=9,weight="bold")
             if oklu and i<n-1: ok(ax,(i*2.4+1.0,0),(i*2.4+1.4,0),c="#555")
     return (f,(1.3*len(turler)+.4,1.7))
+def kemik_ciz(ax,x,y,tur,s=1.0):
+    c="#efe6cf"
+    if tur=="uzun":
+        ax.add_patch(Rectangle((x-.12*s,y-.8*s),.24*s,1.6*s,fc=c,ec="k"))
+        for yy in (-.85,.85):
+            ax.add_patch(Circle((x-.13*s,y+yy*s),.17*s,fc=c,ec="k")); ax.add_patch(Circle((x+.13*s,y+yy*s),.17*s,fc=c,ec="k"))
+    elif tur=="kisa": ax.add_patch(matplotlib.patches.FancyBboxPatch((x-.3*s,y-.25*s),.6*s,.5*s,boxstyle="round,pad=0.05",fc=c,ec="k"))
+    elif tur=="yassi": ax.add_patch(matplotlib.patches.Ellipse((x,y),1.4*s,.9*s,fc=c,ec="k")); ax.add_patch(matplotlib.patches.Ellipse((x,y),1.3*s,.8*s,fc="none",ec="#aa9",lw=.5))
+def kas_ciz(ax,x,y,tur,s=1.0):
+    if tur=="cizgili":
+        for i in range(3):
+            ax.add_patch(Rectangle((x-.9*s,y-.45*s+i*.32*s),1.8*s,.26*s,fc="#e88",ec="k",lw=.6))
+            for k in range(12): ax.plot([x-.85*s+k*.15*s]*2,[y-.43*s+i*.32*s,y-.21*s+i*.32*s],c="#933",lw=.6)
+            ax.add_patch(Circle((x-.6*s+i*.5*s,y-.32*s+i*.32*s),.05*s,fc="#539"))
+    elif tur=="duz":
+        for i in range(3):
+            t=np.linspace(-1,1,40); ax.fill(x+.8*s*t+(i-1)*.25*s,y+(i-1)*.3*s+.12*s*np.sqrt(1-t**2),fc="#f9b",ec="k",lw=.6); ax.fill(x+.8*s*t+(i-1)*.25*s,y+(i-1)*.3*s-.12*s*np.sqrt(1-t**2),fc="#f9b",ec="k",lw=.6)
+            ax.add_patch(Circle((x+(i-1)*.25*s,y+(i-1)*.3*s),.05*s,fc="#539"))
+    elif tur=="kalp":
+        for (a,b,c2,d) in [(-.9,-.3,.9,-.3),(-.9,.25,.9,.25),(-.2,-.3,.1,.25),(.4,.25,.6,-.3)]:
+            ax.plot([x+a*s,x+c2*s],[y+b*s,y+d*s],c="#c44",lw=7,solid_capstyle="round")
+        for k in range(14): ax.plot([x-.85*s+k*.13*s]*2,[y-.35*s,y-.25*s],c="#822",lw=.5); ax.plot([x-.85*s+k*.13*s]*2,[y+.2*s,y+.3*s],c="#822",lw=.5)
+def eklem_ciz(ax,x,y,tur,s=1.0):
+    c="#efe6cf"
+    if tur=="oynamaz":
+        ax.add_patch(matplotlib.patches.Ellipse((x,y),1.6*s,1.2*s,fc=c,ec="k")); xx=np.linspace(-.6,.6,30); ax.plot(x+xx*s,y+.08*s*np.sin(xx*25),c="k",lw=1)
+    elif tur=="yari":
+        for i in range(3): ax.add_patch(Rectangle((x-.4*s,y-.9*s+i*.65*s),.8*s,.45*s,fc=c,ec="k")); 
+        for i in range(2): ax.add_patch(Rectangle((x-.35*s,y-.45*s+i*.65*s),.7*s,.2*s,fc="#9cf",ec="k"))
+    elif tur=="oynar":
+        ax.add_patch(Rectangle((x-.15*s,y),.3*s,.9*s,fc=c,ec="k")); ax.add_patch(Circle((x,y),.25*s,fc=c,ec="k"))
+        ax.add_patch(Rectangle((x-.15*s,y-.95*s),.3*s,.7*s,fc=c,ec="k")); ax.add_patch(Wedge((x,y),.38*s,200,340,fc=c,ec="k"))
+def destek_dizi(liste):
+    """liste: [(fn_ad, tur, etiket)] fn_ad: kemik/kas/eklem"""
+    F={"kemik":kemik_ciz,"kas":kas_ciz,"eklem":eklem_ciz}
+    def f(ax):
+        n=len(liste); bos(ax,(-1.2,n*2.4-1.2),(-1.5,1.3))
+        for i,(fn,tu,e) in enumerate(liste): F[fn](ax,i*2.4,0,tu); ax.text(i*2.4,-1.35,e,ha="center",fontsize=9,weight="bold")
+    return (f,(1.3*len(liste)+.4,1.7))
+def durus_ciz(ax,x,y,tur,s=1.0):
+    """Çöp adam duruşları: dik_dur, dik_otur, kambur_otur, cift_omuz, tek_omuz, belden_egil, dizden_kaldir, telefon_egik"""
+    L=lambda p,c="k",w=2.2: ax.plot([x+a*s for a,b in p],[y+b*s for a,b in p],c=c,lw=w,solid_capstyle="round")
+    H=lambda a,b: ax.add_patch(Circle((x+a*s,y+b*s),.18*s,fc="#fde2c4",ec="k",lw=1.5))
+    kutu=lambda a,b,w=.45,h=.35,c="#c96": ax.add_patch(Rectangle((x+a*s,y+b*s),w*s,h*s,fc=c,ec="k"))
+    if tur in("dik_dur","cift_omuz","tek_omuz","telefon_egik"):
+        L([(-.25,-1.2),(0,-.3),(.25,-1.2)])
+        if tur=="tek_omuz":
+            L([(0,-.3),(.1,.5)]); L([(-.25,.32),(.32,.45)]); H(.13,.72)
+            L([(.32,.45),(.38,-.25)]); L([(-.25,.32),(-.3,-.3)]); kutu(.3,-.35,.32,.55,"#69c"); L([(.32,.45),(.45,.2)],"#246",1.5)
+        elif tur=="telefon_egik":
+            L([(0,-.3),(.05,.45)]); H(.32,.6); L([(.05,.38),(.3,.1),(.42,.25)]); kutu(.4,.18,.1,.16,"#333")
+        else:
+            L([(0,-.3),(0,.5)]); H(0,.72); L([(-.25,.4),(-.3,-.25)]); L([(.25,.4),(.3,-.25)]); L([(-.25,.4),(.25,.4)])
+            if tur=="cift_omuz": kutu(-.62,-.15,.35,.6,"#69c"); L([(-.28,.42),(-.05,.4)],"#246",1.5)
+        ax.plot([x-.6*s,x+.7*s],[y-1.2*s]*2,c="#888",lw=1)
+    elif tur in("dik_otur","kambur_otur"):
+        kutu(-.35,-.55,.65,.08,"#a76"); L([(-.3,-.55),(-.3,-1.2)],"#a76"); L([(.25,-.55),(.25,-1.2)],"#a76"); L([(-.35,-.47),(-.35,.5)],"#a76",3)
+        if tur=="dik_otur": L([(-.25,-.4),(-.25,.4)]); H(-.25,.62); L([(-.25,.3),(.2,0)])
+        else:
+            import numpy as _n; t=_n.linspace(0,1,15); L(list(zip(-.15+.25*_n.sin(t*_n.pi*.9),-.4+.75*t))); H(.25,.45); L([(.05,.25),(.35,0)])
+        L([(-.25,-.4),(.4,-.4),(.45,-1.2)])
+        ax.plot([x-.6*s,x+.7*s],[y-1.2*s]*2,c="#888",lw=1)
+    elif tur=="belden_egil":
+        L([(-.1,-1.2),(0,-.35),(.1,-1.2)]); L([(0,-.35),(.6,.0)]); H(.78,.05); L([(.5,-.05),(.55,-.85)]); kutu(.35,-1.2,.45,.35)
+        ax.plot([x-.6*s,x+1.0*s],[y-1.2*s]*2,c="#888",lw=1)
+    elif tur=="dizden_kaldir":
+        L([(-.2,-1.2),(.2,-.75),(-.15,-.5)]); L([(.15,-1.2),(.35,-.75),(-.15,-.5)]); L([(-.15,-.5),(-.05,.25)]); H(-.02,.47); L([(-.05,.15),(.35,-.7)]); kutu(.3,-1.2,.45,.35)
+        ax.plot([x-.6*s,x+1.0*s],[y-1.2*s]*2,c="#888",lw=1)
+def duruslar(liste):
+    def f(ax):
+        n=len(liste); bos(ax,(-.9,n*2.1-.9),(-1.65,1.05))
+        for i,(tu,e) in enumerate(liste): durus_ciz(ax,i*2.1,0,tu); ax.text(i*2.1+.1,-1.55,e,ha="center",fontsize=9,weight="bold")
+    return (f,(1.35*len(liste)+.3,1.9))
