@@ -790,3 +790,51 @@ def iz_foto(n_iz=2,tohum=1):
         for i in range(n_iz):
             y0=rng.uniform(0,6); y1=rng.uniform(0,6); ax.plot([0,10],[y0,y1],c="#e0e0e0",lw=1.6,alpha=.9)
     return (f,(5,3))
+YS_POS={"bulutsu":(0,0),"onyildiz":(1.7,0),"kucuk":(3.4,.95),"dev":(5.1,.95),"gb":(6.8,.95),"bc":(8.5,.95),
+ "buyuk":(3.4,-.95),"superdev":(5.1,-.95),"sn":(6.8,-.95),"notron":(8.5,-.35),"kd":(8.5,-1.5)}
+YS_AD={"bulutsu":"Bulutsu","onyildiz":"Önyıldız","kucuk":"Küçük kütleli\nyıldız","dev":"Kırmızı dev","gb":"Gezegenimsi\nbulutsu","bc":"Beyaz cüce",
+ "buyuk":"Büyük kütleli\nyıldız","superdev":"Kırmızı\nsüperdev","sn":"Süpernova","notron":"Nötron yıldızı","kd":"Kara delik"}
+YS_OK=[("bulutsu","onyildiz"),("onyildiz","kucuk"),("onyildiz","buyuk"),("kucuk","dev"),("dev","gb"),("gb","bc"),("buyuk","superdev"),("superdev","sn"),("sn","notron"),("sn","kd")]
+def _ys_obje(ax,k,x,y,s=1.0):
+    if k=="bulutsu":
+        for i,(dx,dy,r) in enumerate([(-.15,.05,.32),(.12,-.06,.28),(0,.12,.22)]): ax.add_patch(matplotlib.patches.Ellipse((x+dx*s,y+dy*s),2*r*s,1.4*r*s,fc="#b39ddb",ec="none",alpha=.55))
+    elif k=="onyildiz": ax.add_patch(Circle((x,y),.17*s,fc="#ffb74d",ec="#e65100"))
+    elif k=="kucuk": ax.add_patch(Circle((x,y),.2*s,fc="#ffeb3b",ec="#f9a825"))
+    elif k=="dev": ax.add_patch(Circle((x,y),.36*s,fc="#ef5350",ec="#b71c1c"))
+    elif k=="gb": ax.add_patch(Circle((x,y),.33*s,fc="none",ec="#4dd0e1",lw=5*s)); ax.add_patch(Circle((x,y),.05*s,fc="w",ec="k"))
+    elif k=="bc": ax.add_patch(Circle((x,y),.09*s,fc="white",ec="#555"))
+    elif k=="buyuk": ax.add_patch(Circle((x,y),.27*s,fc="#90caf9",ec="#1565c0"))
+    elif k=="superdev": ax.add_patch(Circle((x,y),.45*s,fc="#c62828",ec="#7f0000"))
+    elif k=="sn":
+        a=np.linspace(0,2*np.pi,25); r=np.where(np.arange(25)%2==0,.42,.2)*s
+        ax.fill(x+r*np.cos(a),y+r*np.sin(a),fc="#fff176",ec="#ff6f00")
+    elif k=="notron": ax.add_patch(Circle((x,y),.06*s,fc="#b3e5fc",ec="#01579b"))
+    elif k=="kd": ax.add_patch(Circle((x,y),.2*s,fc="none",ec="#ff9800",lw=3*s)); ax.add_patch(Circle((x,y),.15*s,fc="black",ec="black"))
+def yasam_ciz(et=None,goster=None,ad=True):
+    """et: {anahtar: etiket} (ad yerine), goster: gösterilecek düğümler"""
+    gs=set(goster or YS_POS)
+    def f(ax):
+        for a,b in YS_OK:
+            if a in gs and b in gs:
+                (x1,y1),(x2,y2)=YS_POS[a],YS_POS[b]; ax.annotate("",(x2-.45,y2+(y1-y2)*.25),(x1+.45,y1+(y2-y1)*.25),arrowprops=dict(arrowstyle="-|>",lw=1.3,color="#444"))
+        for k in gs:
+            x,y=YS_POS[k]; _ys_obje(ax,k,x,y)
+            lab=(et or {}).get(k, YS_AD[k] if ad else "")
+            if lab: ax.text(x,y-.52 if k!="notron" else y-.12,lab,ha="center",va="top",fontsize=8.5,weight="bold" if len(lab)<=2 else None)
+        xs=[YS_POS[k][0] for k in gs]; ax.set_xlim(min(xs)-.7,max(xs)+.8); ax.set_ylim(-2.1,1.6); ax.set_aspect("equal"); ax.axis("off")
+    w=max(3,(max(YS_POS[k][0] for k in gs)-min(YS_POS[k][0] for k in gs))*.95+1.6)
+    return (f,(min(w,9.5),3.2))
+def yildiz_sira(anahtarlar,et=None):
+    def f(ax):
+        for i,k in enumerate(anahtarlar):
+            _ys_obje(ax,k,i*1.6,0)
+            ax.text(i*1.6,-.6,(et[i] if et else YS_AD[k]),ha="center",va="top",fontsize=10,weight="bold")
+        ax.set_xlim(-.7,(len(anahtarlar)-1)*1.6+.7); ax.set_ylim(-1.1,.6); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(1.5*len(anahtarlar)+.5,1.8))
+def renk_yildiz(renkler,et):
+    def f(ax):
+        for i,(c,e) in enumerate(zip(renkler,et)):
+            ax.add_patch(Circle((i*1.4,0),.4,fc=c,ec="#333")); ax.text(i*1.4,-.6,e,ha="center",va="top",fontsize=10,weight="bold",color="w")
+        ax.set_xlim(-.6,(len(et)-1)*1.4+.6); ax.set_ylim(-1,.55); ax.set_aspect("equal"); ax.set_facecolor("#0b1026"); ax.set_xticks([]); ax.set_yticks([])
+        for e in et: pass
+    return (f,(1.4*len(et)+.4,1.6))
