@@ -1,0 +1,66 @@
+# Ortaokul Türkçe · Durum (11 Aralık 2026 akşamı)
+
+## Kurallar (onaylı)
+- Çeşitlilik ve görsel oranı: `CESITLILIK_STANDARDI.md` (20 soruluk sette ≥10 farklı mantık, hiçbiri %25'i geçmez; Türkçe görsel uyaran %60–65).
+- Sayfa: A düzeni (`/mnt/project-files/sayfa_duzeni/kod/a_duzeni.py`, Türkçe kırmızısı).
+- Hedef (Mert, 11.12 17:00): kazanım başına **50 test + 15 OYSS** (100+30 iptal). Çok dar kazanımlar (ör. selamlaşma) birleştirilebilir. Öncelik 1. dönem (plan haftaları 1–18).
+- 50 soru = 20+20+10. Çeşitlilik: 50'de en az 12 farklı mantık, hiçbiri %20'yi geçmez; tekrar eden bağlam yok.
+- Kazanım listeleri: `meb_belgeleri/yillik_planlar/okunur/Turkce_{5,6,7,8}.md`. 5–7 Maarif, 8 eski program (LGS); yazım hepsinde Maarif tarzı.
+
+## Yazılanlar
+| Kazanım | Set | Durum |
+|---|---|---|
+| 5 · T.O.5.20 (söz varlığı) | test01 (Tema 1: eş/yakın/zıt anlam, eş sesli, yabancı sözcük karşılığı) | 20 soru, kör çözüm 20/20 ✓, PDF ✓, görseller vektör (V01-03, V19-20) |
+| 5 · T.O.5.20 | test02 (Tema 2: çağrışım, ikileme, pekiştirme) | 20 soru, kör çözüm 20/20 ✓ (S3 öncülleri ve V23 düzeltildi, yeniden çözüldü), PDF ✓, vektör görseller |
+| 5 · T.O.5.20 | test03 (Tema 3: deyim, atasözü, kalıp söz) | 10 soru, 10 mantık, kör çözüm 10/10 ✓, PDF ✓ → **50 test tamam** |
+| 5 · T.O.5.20 | `OYSS/`: oyss01 (1-8) + oyss02 (9-15), havuz.json | 15 OYSS, her set 100 puan, son madde yazma görevi, PDF ✓ |
+| 5 · T.O.5.7 (görsel okuma) | test01 (20) + test02 (20) + test03 (10) | 50 soru; setlerde 12/14/10 farklı mantık; görsel %90-100; kör çözüm 50/50 ✓ (1. turda belirsiz çıkan 13 soru için V02, V03, V06, V07, V14, V15, V16 düzeltildi ve yeniden çözüldü); PDF ✓ |
+| 5 · T.O.5.7 | `OYSS/`: oyss01 (1-8) + oyss02 (9-15), havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (resimli öykü, afiş tasarımı), PDF ✓ |
+| 5 · T.O.5.4 (okuma öncesi tahmin) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 11/13/10 farklı mantık; görsel %80-100; 2 yeni grafik (G01, G02); kör çözüm 50/50 ✓ (V06, V08, V11, V12, V14 düzeltildi); PDF ✓ |
+| 5 · T.O.5.4 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (arka kapaktan devam hikâyesi, kitap tanıtım panosu), PDF ✓ |
+| 5 · T.O.5.6 (yüzey anlamı, 5N1K) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 13/14/10 farklı mantık; görsel %70-90; G01 fidan grafiği; kör çözüm 50/50 + düzeltme sonrası 20/20 ✓ (metin-görsel uyumu: V01-V03, V05, V07, V10-V12, V14, V15 düzeltildi; V11'e gerçek Türkiye haritası); PDF ✓ |
+| 5 · T.O.5.6 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (şenlik haberi, sahil günlüğü), PDF ✓ |
+| 5 · T.O.5.5 (bilinmeyen sözcüğün anlamını tahmin) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 15/15/10 farklı mantık; görsel %80-95; G01 (ilk ne yaparsın), G02 (doğru tahmin sayıları); kör çözüm 50/50 + düzeltme sonrası 20/20 ✓ (V02, V04, V05, V07, V09→çıkrık, V10, V12, V15 düzeltildi); PDF ✓ |
+| 5 · T.O.5.5 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (tezgâh metni, hattat dede yazısı), PDF ✓ |
+| 5 · T.O.5.15 (anahtar kelimeler) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 15/15/10 farklı mantık; görsel %80-90; G01, G02 (kelime sayımı grafikleri); kör çözüm 50/50 + düzeltme sonrası 19/19 ✓ (tartışmalı 5 soru netleştirildi; V01, V05, V06, V07, V14 düzeltildi); PDF ✓ |
+| 5 · T.O.5.15 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (su kavram haritasından metin, göçmen kuşlar pano yazısı), PDF ✓ |
+| 5 · T.O.5.3 (okuma yöntem ve teknikleri) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 15/14/10 farklı mantık; görsel %80-95; G01, G02 (okuma yöntemi / zorlanılan durum grafikleri); kör çözüm 50/50 + düzeltme sonrası 24/24 ✓ (V01, V02, V03, V04, V07, V08, V12, V13, V15 düzeltildi); PDF ✓ |
+| 5 · T.O.5.3 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (kitap kapağından soru ve tahmin, "Her Metin Kendi Yöntemiyle Okunur"), PDF ✓ |
+| 5 · T.O.5.2 (akıcı okuma) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 15/15/10 farklı mantık; görsel %80-90; V09-V11 grafik (okuma hızı, hata sayısı, tekrarlı okuma süresi; değer etiketli); kör çözüm 50/50 + düzeltme sonrası 22/22 ✓ (V01, V06, V08, V12 düzeltildi; vurgu şeridine sözcükler yazıldı); PDF ✓ |
+| 5 · T.O.5.2 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (kendimi dinliyorum planı, "Akıcı Okumanın Sırları"), PDF ✓ |
+| 5 · T.Y.5.1 (yazma sürecini yönetme) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 14/14/10 farklı mantık; görsel %80-90; G01, G02 (yazma yolu / yazmadan önce yapılan); kör çözüm 50/50 + düzeltme sonrası 18/18 ✓ (V02, V04, V07, V08, V10, V11, V12 düzeltildi; kedi tanımı görsele uyduruldu); PDF ✓ |
+| 5 · T.Y.5.1 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (kayıp kedi duyurusu, kütüphane buluşması yazışması), PDF ✓ |
+| 5 · T.Y.5.2 (yazma teknikleri) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 15/14/10 farklı mantık; görsel %80-95; G01, G02 (kullanılan teknik / zorlanılan aşama); kör çözüm 50/50 + düzeltme sonrası 14/14 ✓ (V07, V08, V10 düzeltildi; metinler görsele uyduruldu); PDF ✓ |
+| 5 · T.Y.5.2 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (deniz feneri tablosundan planlı hikâye, "Okulumuzun Bahçesi" planlı yazı), PDF ✓ |
+| 5 · T.Y.5.3 (içerik ve yapı seçimleri) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 15/15/10 farklı mantık; görsel %90-95; G01, G02 (yazı türü / eksik bölüm); kör çözüm 50/50 ✓ (V02, V03, V12 düzeltildi; D05, D10 ve test03 S2 metni görsele uyduruldu); PDF ✓ |
+| 5 · T.Y.5.3 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (Defne'nin fidan öyküsünü sonuyla tamamlama, okul konulu yapı seçerek planlı yazı), PDF ✓ |
+| 5 · T.Y.5.6 (yazıda tahmin) | test01 (20) + test02 (20) + test03 (10) | 50 soru; 18/16/10 farklı mantık; görsel %90-95; G01, G02 (yağış olasılığı / başlıktan tahmin); kör çözüm 50/50 ✓; görseller programa göre yeniden çizildi (V13-V24 tahmin; eski V01-V12 karşılaştırma görselleri T.Y.5.7 için saklandı); PDF ✓ |
+| 5 · T.Y.5.6 | `OYSS/`: oyss01 + oyss02, havuz.json | 15 OYSS, her set 100 puan, son maddeler yazma görevi (yuvadaki yumurtalar için tahmin yazısı, "Bir İp Bul, Oyuna Başla!" için okuma öncesi tahmin yazısı), PDF ✓ |
+| 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
+
+Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
+
+## Görseller (5. sınıf)
+Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör görselleri `gorseller/turkce/5/<kaz>/` içinde (447 PNG). Etiketli bağlama: `_calisma/gen5/gorsel_bag.py`.
+
+## Kaldığım yer / sıradaki (5. sınıf)
+1. T.O.5.20, T.O.5.7, T.O.5.4, T.O.5.6, T.O.5.5, T.O.5.15, T.O.5.3, T.O.5.2, T.Y.5.1, T.Y.5.2, T.Y.5.3, T.Y.5.6 tamam. Sıradaki: T.Y.5.13, sonra plan sırasıyla 1. dönem (hafta 1-6, 6-12, 13-18).
+2. Dinleme/konuşma kazanımları için 50+15 mi, birleştirme mi: Mert'e sade sorulacak; varsayılan dar olanları birleştirmek.
+
+## Düzeltme notu (11.12 gece)
+`havuz.dengele` şıkları karıştırınca çözüm metnindeki "A'dır" gibi harf atıfları eski harfte kalıyordu; T.O.5.20/5.7/5.4'teki 38 açıklama `_calisma/gen5/harf_duzelt.py` ile düzeltildi ve çözümlü PDF'ler yeniden üretildi. gen5 üreticileri artık bunu kendisi uyguluyor; `gen/o20v2_*` yeniden çalıştırılırsa ardından `harf_duzelt.py` çalıştırılmalı. Cevap harfi dengesi için `gen5/dengele5.py` (sabit sıralı soruları sayarak dengeler).
+
+## Kod
+`_calisma/gen/`: `havuz.py` (Q, gem, yaz + çeşitlilik denetimi), `sema.py` (kavram haritası, D/Y ağacı SVG), `o20v2_s01.py`, `o20v2_s02.py`. 5. sınıf: `_calisma/gen5/` (`gorsel_bag.py`, `oyss.py`, `paket.py`, `o20_s03.py`, `o20_oyss.py`, `o7_testler.py`, `o7_oyss.py`; `gorsel_bag.bagla` artık `kareler=` ile özel etiket yerleri alır). Kör çözüm çıktıları `_calisma/kor/`.
+
+## 6. sınıf (1. dönem, Tema 1-3) · ayrı iş parçacığı
+- Görseller: gorseller/turkce/6/ (66 kazanım, 414 PNG, her klasörde GORSEL_PLANI.md).
+- Soru üretimi: _calisma/gen6/ (q6.py ortak araçlar, gorsel_bag6.py, oN_testler.py + oN_oyss.py). Çıktı: 6_sinif/<KAZ>/test01-03 + OYSS/oyss01-02, A düzeni PDF'ler.
+- Kör çözüm: _calisma/kor/T6_*_kor.json.
+- T.O.6.1 tamam: 50 test + 15 OYSS; kör çözüm 50/50 uyumlu; denetçi notlarıyla V03/V05/V08 çizimleri ve 8 soru metni düzeltildi.
+- T.O.6.2 tamam: 50 test + 15 OYSS; kör çözüm 49/50 (uyuşmayan soru yeniden yazıldı), V12 yeniden çizildi, metinler görsellerle eşlendi.
+- T.O.6.3 tamam: 50 test + 15 OYSS; kör çözüm 50/50; metinler görsellere göre düzeltildi, uzun doğru şıklar dengelendi.
+- T.O.6.4 tamam: 50 test + 15 OYSS; kör çözüm 50/50; V03 (ok uçları) ve V06 (çamura saplanan tekerlek) yeniden çizildi, uzun doğru şıklar dengelendi.
+- T.O.6.5 tamam: 50 test + 15 OYSS; kör çözüm 50/50; V04/V05/V09 numara yerleri düzeltildi, V06 harf yuvarlakları kaldırıldı. 6.4 setlerine grafikli soru (G01, G02) eklendi.
+- T.O.6.6 tamam: 50 test + 15 OYSS; kör çözüm 50/50; metinler görsellerle eşlendi (V03 kar, V04 kız, V09 kürekler, V11 fotoğraf).
+- Cevap harfi dağılımı: q6.dengele6 (tohumlu rastgele, eşit kota, üst üste en çok 2 aynı harf, ABC/BCD ardışığı yok). 6.1-6.4 yeniden üretildi; uzun doğru şık denetimi (doğru şık ikinciden %25+ uzun olamaz) 6.1-6.4 için temiz.

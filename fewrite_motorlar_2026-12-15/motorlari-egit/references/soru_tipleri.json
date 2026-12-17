@@ -1,0 +1,2996 @@
+{
+ "surum": "2.3 (07.12.2026)",
+ "kapsam": "Ders bağımsız soru tipi standardı. Örnekler kimyadan (pilot branş).",
+ "kaynaklar": [
+  "Orbital TYT Soru Bankası 2026 (Maarif) – 312 sayfa, örüntü sayımı",
+  "Miray 9 ve 11 SB, BS 10 SB, Aydın TYT SB – karşılaştırma sayımı",
+  "MEB – TYMM Bağlam Temelli Çoktan Seçmeli Soru Yazım Kılavuzu (Mart 2026)",
+  "DiVERT (EMNLP 2024) – çeldiriciye götüren düşünme adımı",
+  "Ferrum 9-10-11 Özel Ders Kitabı – UYGULA / BAĞLAM KUR stili",
+  "Kimya Dersi Öğretim Programı (13 Mayıs 2026 güncellemesi) – FBAB/KB beceri kodları",
+  "MEB OYSS Uygulama Kılavuzu ve 2026 Yazılıya Hazırlanıyorum örnekleri"
+ ],
+ "eksenler": {
+  "soru_sinifi": "Neyi ve ne kadarını kapsıyor, kaç soru (Sınıf1–Sınıf5)",
+  "soru_turu": "Nasıl kurulmuş (T01–T03; birincil tür + ek_uyaran)"
+ },
+ "siniflar": [
+  {
+   "kod": "Sınıf1",
+   "ad": "Öğrenme Çıktısı Sorusu",
+   "kapsam": "Yalnız hedef çıktı (ÖÇₙ); ön bilgi destek olarak kullanılabilir",
+   "soru_sayisi": "1 (varsayılan) · test modunda N",
+   "bicim": "Çoktan seçmeli",
+   "tanim": "Tek bir öğrenme çıktısını ölçer; o çıktı öğretilirken kullanılır (Ferrum UYGULA).",
+   "kurallar": [
+    "Her yargı, seçenek ve hesap yalnız ÖÇₙ alt başlıklarına dayanır; test modunda alt başlıklara dağıtılır.",
+    "Aynı temadaki önceki çıktılar ölçülmez; hedef çıktı ya da program açıklaması ona dayanıyorsa ara adım olabilir, çeldirici ondan üretilmez.",
+    "Ön bilgi (önceki sınıf düzeyleri) destek olarak kullanılabilir; ölçülen ÖÇₙ'dir.",
+    "Sonraki çıktının ya da ÖÇₙ derinliğini aşan bilgi kullanılmaz (ör. redoksta yükseltgenme basamağı hesabı).",
+    "Öncüllüde üç öncül de ÖÇₙ'den.",
+    "Temsil düzeyleri: test modunda makro, sembolik ve mikro düzeyin üçü de bulunur.",
+    "Analoji bağlamında eşleme tek ve tutarlı; yanlış genelleme taşımaz.",
+    "Günlük hayat/teknoloji değerleri gerçek veriyle uyumlu.",
+    "Model/genel gösterimde sonucu belirleyen varsayım gövdede verilir.",
+    "Test modu: 8 ve üstü soruda en az 4 farklı Tip; aynı Tip art arda en fazla 2 (Tip'i öğretmen seçtiyse aranmaz).",
+    "Test modu: aynı cevap harfi art arda en fazla 2.",
+    "Olumsuz kök: testte ≤ %25, kitapta ≤ %15."
+   ],
+   "onay": "06.12.2026",
+   "ornekler": [
+    {
+     "bicim": "Tip3g · makro",
+     "govde": "Bir öğrenci mutfakta yaptığı gözlemleri not ediyor:",
+     "oncul": [
+      "Karbonat ile sirke karıştırılınca kabarcık çıkması",
+      "Buz erirken çevreden ısı alınması",
+      "Kesilen elmanın yüzeyinin zamanla kahverengiye dönmesi"
+     ],
+     "kok": "Bu gözlemlerden hangileri kimyasal değişime kanıt olarak kullanılabilir?",
+     "secenekler": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "cevap": "D"
+    },
+    {
+     "bicim": "Tip3b Çıkarım · makro + mikro",
+     "govde": "Kapalı bir kapta magnezyum şerit yakıldığında parlak bir ışık çıkıyor ve beyaz bir katı oluşuyor. Kabın toplam kütlesi değişmiyor.",
+     "kok": "Buna göre aşağıdaki yorumlardan hangisi yapılabilir?",
+     "secenekler": [
+      "Oluşan beyaz katı, magnezyumdan farklı bir maddedir.",
+      "Işık çıkışı tepkimenin ısı aldığını gösterir.",
+      "Kütle değişmediğine göre kimyasal değişim gerçekleşmemiştir.",
+      "Magnezyum atomları başka bir elementin atomlarına dönüşmüştür.",
+      "Beyaz katının oluşması fiziksel değişimin göstergesidir."
+     ],
+     "cevap": "A"
+    }
+   ]
+  },
+  {
+   "kod": "Sınıf2",
+   "ad": "Tema Sorusu",
+   "kapsam": "ÖÇₙ + aynı temadaki önceki çıktılardan en az biri",
+   "soru_sayisi": "1 (varsayılan) · tema testinde N (≥ %50 birleştirici)",
+   "bicim": "Çoktan seçmeli",
+   "tanim": "Aynı temada hedef çıktıyı önceki çıktılarla birleştirir; sonraki çıktılar sorulmaz.",
+   "kurallar": [
+    "ÖÇₙ zorunlu; önceki çıktılardan en az biri birleşir. Kapsanan çıktı sayısında üst sınır yok.",
+    "Sonraki çıktılar kapsanmaz; gerekirse veri hazır verilir (denkleştirilmiş denklem, doğrudan miktar).",
+    "Başka temanın bilgisi yalnız veri olarak verilirse kullanılır; ezberden istenirse yasak.",
+    "Çıktılar gerçekten birleşir: zincir | öncül dağılımı | veri + kural | tek model çok yorum.",
+    "Tema testi: ≥ %50 birleştirici soru; kalanlar ÖÇ₁…ÖÇₙ'den tek çıktılı olabilir; her çıktı en az bir kez.",
+    "Tema bölümü seçilebilir: kapsam ÖÇₐ…ÖÇₙ.",
+    "Sınıf1 içerik kuralları geçerli (temsil, analoji, gerçek veri, model varsayımı).",
+    "Kimya bağı zorunlu (kariyer/disiplin sorusunda bile).",
+    "Güncel ve güvenli malzeme/terim (amyant tel → seramikli tel).",
+    "'Ulaşılabilir' kökünde yargı verinin desteklediği kadar; görsel metinle çelişmez.",
+    "Test: 8 ve üstü soruda en az 4 Tip; aynı Tip (öğretmen seçmediyse) ve aynı harf art arda ≤ 2; olumsuz kök ≤ %25."
+   ],
+   "onay": "06.12.2026",
+   "ornekler": [
+    {
+     "bicim": "Tip6d · ÖÇₙ 10.1.5 + 10.1.3",
+     "govde": "Bakır tel, gümüş nitrat çözeltisine daldırılıyor. Bir süre sonra telin yüzeyinde gümüş metali birikiyor ve çözelti maviye dönüyor. Tepkimede 0,2 mol gümüş oluşuyor. Cu(k) + 2AgNO₃(suda) → Cu(NO₃)₂(suda) + 2Ag(k)",
+     "giris": "Buna göre",
+     "oncul": [
+      "Çözeltinin maviye dönmesi, gerçekleşen redoks tepkimesinin gözlemlenebilir bir göstergesidir.",
+      "Oluşan gümüş atomu sayısı 1,204×10²³'tür.",
+      "Telin yüzeyinde biriken katı, bakır atomlarının gümüş atomlarına dönüşmesiyle oluşmuştur."
+     ],
+     "kok": "yargılarından hangileri doğrudur? (Avogadro sayısı: 6,02×10²³)",
+     "secenekler": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "cevap": "C"
+    }
+   ]
+  },
+  {
+   "kod": "Sınıf3",
+   "ad": "Bağlam Sorusu – Tek Çıktı",
+   "kapsam": "Yalnız ÖÇₙ",
+   "soru_sayisi": "2–6 (öğretmen seçer; varsayılan 2, tam sayfada 4–6)",
+   "bicim": "Çoktan seçmeli set",
+   "tanim": "Tek bağlama bağlı N soruluk set; hepsi yalnız ÖÇₙ'den (Ferrum BAĞLAM KUR). 3a otantik bağlam, 3b veri uyaranı.",
+   "kurallar": [
+    "Giriş yalnız 'a–b. soruları aşağıdaki bilgilere göre cevaplayınız.'; set üstüne 'Bağlam Kur' yazılmaz.",
+    "3a'da bağlam gerçekçi; 3b'de aranmaz. İşlevsellik testi her ikisinde: veri okunmadan çözülemez.",
+    "Her bağlamlı maddede hedef süreç bileşeni, kullanılan veri ve veri çıkarılınca yapılamayan işlem kaydedilir. Ortak sette cevap sızıntısı, ayrıca sınıf düzeyi ve tarafsızlık denetlenir.",
+    "Bağlamdaki bütün veriler kullanılır; değerler gerçek veriyle uyumlu.",
+    "Birim/gösterim tutarlı; görsel metinle uyumlu.",
+    "Her soru yalnız ÖÇₙ; bir soru bile başka çıktıyı ölçerse set Sınıf4 olur. Öncül/seçenek ÖÇₙ dışı bilgi gerektirmez (hedef çıktının dayandığı önceki çıktı hariç).",
+    "Bağımsızlık: başka sorunun kökündeki veriye ya da cevabına muhtaç soru yok.",
+    "İpucu ve tekrar yasağı: aynı ifade iki soruda geçmez.",
+    "N ≥ 3 ise en az iki farklı Tip.",
+    "Zorluk kademeli: kolayla başlar, zorla biter (N=2: K, Z; N=3: K, O, Z; N=4: K, O, O, Z; N=6: K, K, O, O, Z, Z); üst düzey testte ortayla başlar.",
+    "Cevap harfi art arda gelmez; sette en fazla 2 kez.",
+    "Olumsuz kök sette en fazla 1.",
+    "Çeldiriciler kavram yanılgısından, gerçek hesap hatasından ya da doğru ama veriden çıkmayan bilgiden."
+   ],
+   "onay": "06.12.2026",
+   "alt_bicimler": [
+    {
+     "kod": "3a",
+     "ad": "Otantik bağlam",
+     "secenek": "deney/gözlem kaydı, günlük hayat, gerçek olay"
+    },
+    {
+     "kod": "3b",
+     "ad": "Veri uyaranı",
+     "secenek": "model, diyagram, veri kesiti"
+    }
+   ],
+   "ornekler": [
+    {
+     "bicim": "3a · S1 · K · Tip5d · 11.1.6c",
+     "govde": "Sabit sıcaklıkta seyreltik HCl'ye fazla Mg şerit atılıyor; toplanan H₂ hacmi 20 s'de bir kaydediliyor. Mg(k) + 2HCl(suda) → MgCl₂(suda) + H₂(g)",
+     "tablo": [
+      [
+       "Zaman (s)",
+       "0",
+       "20",
+       "40",
+       "60",
+       "80"
+      ],
+      [
+       "H₂ hacmi (mL)",
+       "0",
+       "30",
+       "50",
+       "62",
+       "68"
+      ]
+     ],
+     "kok": "İlk 20 saniyede H₂ gazının ortalama oluşma hızı kaç mL/s'dir?",
+     "secenekler": [
+      "0,3",
+      "1,0",
+      "1,5",
+      "2,5",
+      "3,4"
+     ],
+     "cevap": "C"
+    },
+    {
+     "bicim": "3a · S2 · O · Tip5a · 11.1.6a-b",
+     "govde": "(Aynı bağlam)",
+     "oncul": [
+      "0–40 s arasındaki ortalama hız, 40–80 s arasındakinden büyüktür.",
+      "Tepkime hızı zamanla azalmaktadır.",
+      "80. saniyede tepkime tamamen durmuştur."
+     ],
+     "kok": "yargılarından hangileri veriye dayalıdır?",
+     "secenekler": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+     ],
+     "cevap": "D"
+    },
+    {
+     "bicim": "3a · S3 · Z · Tip3j · 11.1.6ç",
+     "govde": "(Aynı bağlam)",
+     "kok": "Gaz hacmindeki artışın zamanla yavaşlamasının nedeni aşağıdakilerden hangisidir?",
+     "secenekler": [
+      "Magnezyum yüzeyinin zamanla genişlemesi",
+      "H⁺ derişiminin zamanla azalması",
+      "Taneciklerin kinetik enerjisinin zamanla azalması",
+      "Tepkime ilerledikçe aktivasyon enerjisinin artması",
+      "Oluşan H₂'nin tepkimeyi geri yönde ilerletmesi"
+     ],
+     "cevap": "B"
+    }
+   ]
+  },
+  {
+   "kod": "Sınıf4",
+   "ad": "Bağlam Sorusu – Tema",
+   "kapsam": "ÖÇₙ + önceki çıktılar",
+   "soru_sayisi": "2–6 (öğretmen seçer; varsayılan 2, tam sayfada 4–6)",
+   "bicim": "Çoktan seçmeli set",
+   "tanim": "Sınıf3 yapısında N soruluk set; tema ya da tema bölümünden (ÖÇₐ…ÖÇₙ) en az 2 çıktı ölçer.",
+   "kurallar": [
+    "En az 2 farklı çıktı; ÖÇₙ en az bir soruda. Tek çıktıysa set Sınıf3.",
+    "N ≥ 3 ise en az bir birleştirici soru (iki çıktı aynı çözümde).",
+    "Sonraki çıktılar yok; başka tema/sınıf bilgisi yalnız metinde veri olarak verilirse.",
+    "Önerilen sıra: önceki çıktıdan ÖÇₙ'ye; zorluk artarak.",
+    "Disiplinlerarası bağlam serbest; öteki disiplinin bilgisi metinde verilir, ölçülmez.",
+    "Metni yeniden ifade eden öncül yok; cevap ezbere dayanmaz.",
+    "Doğru cevap bağlamdaki koşulda da doğru; diyagram verileri gerçek sıralamaya uygun.",
+    "Yaygın yanılgıyı doğru gibi kuran bağlam yok.",
+    "Karar/uygulama sorusu önerilir.",
+    "Sınıf3 set kuralları geçerli (bağımsızlık, ipucu yasağı, harf, olumsuz kök ≤ 1, zorluk)."
+   ],
+   "onay": "06.12.2026",
+   "alt_bicimler": [
+    {
+     "kod": "4a",
+     "ad": "Otantik bağlam",
+     "secenek": "endüstri, sağlık, doğa, deney, disiplinlerarası"
+    },
+    {
+     "kod": "4b",
+     "ad": "Veri uyaranı",
+     "secenek": "model, diyagram, veri kesiti"
+    }
+   ],
+   "ornekler": [
+    {
+     "bicim": "4a · S1 · K · Tip1 · 10.1.8",
+     "govde": "Bir bisikletçi, lastiğini sabah serin havada şişiriyor. Öğleye kadar sıcak asfaltta bekleyen lastikteki hava ısınıyor. Hacmin değişmediği, havanın sızmadığı kabul ediliyor.",
+     "giris": "Lastikteki havanın sıcaklığı arttığında",
+     "oncul": [
+      "taneciklerin ortalama hızı artar.",
+      "taneciklerin lastik çeperine birim zamanda çarpma sayısı artar.",
+      "taneciklerin boyutu büyür."
+     ],
+     "kok": "yargılarından hangileri doğrudur?",
+     "secenekler": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "I, II ve III"
+     ],
+     "cevap": "D"
+    },
+    {
+     "bicim": "4a · S2 · O · Tip3h · 10.1.9",
+     "govde": "(Aynı bağlam)",
+     "kok": "Lastikteki havanın basıncı (P) ile mutlak sıcaklığı (T) arasındaki matematiksel model hangisidir? (k: sabit)",
+     "secenekler": [
+      "P·T = k",
+      "P + T = k",
+      "P/T = k",
+      "P − T = k",
+      "P/T² = k"
+     ],
+     "cevap": "C"
+    },
+    {
+     "bicim": "4a · S3 · Z · Tip1 · birleştirici 10.1.9 + 10.1.5 + 10.1.8",
+     "govde": "Başka bir gün, basıncı 3,3 atm olan bu lastikten hava boşaltılarak basınç 3,0 atm'ye düşürülüyor. Sıcaklık ve hacim değişmiyor.",
+     "giris": "Buna göre",
+     "oncul": [
+      "Lastikteki havanın mol sayısı azalmıştır.",
+      "Birim hacimdeki tanecik sayısı azalmıştır.",
+      "Taneciklerin ortalama kinetik enerjisi azalmıştır."
+     ],
+     "kok": "yargılarından hangileri doğrudur?",
+     "secenekler": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "cevap": "B"
+    }
+   ]
+  },
+  {
+   "kod": "Sınıf5",
+   "ad": "OYSS Sorusu (Açık Uçlu)",
+   "kapsam": "Ana soru başına tek ÖÇₙ + bir beceri (FBAB); önceki çıktılar yalnız ön bilgi",
+   "soru_sayisi": "1 bağlam + alt maddeler (sınır yok, en az 1) · sınav modunda 6–7 ana soru (senaryo varsa senaryodaki sayı), toplam 100",
+   "bicim": "Açık uçlu / kısa cevaplı + puanlama anahtarı",
+   "tanim": "MEB OYSS tarzı beceri temelli açık uçlu soru; bağlam + çıktının süreç bileşenlerini izleyen alt maddeler + puanlama anahtarı.",
+   "kurallar": [
+    "Çoktan seçmeli, eşleştirme, doğru-yanlış yok.",
+    "Her ana soru tek ÖÇ ve bir FBAB; aynı ÖÇ birden fazla ana soruda olabilir.",
+    "Alt maddeler ÖÇ'nin süreç bileşenlerini (a, b, c, ç, d …) sırayla izler.",
+    "Numaralama 1.1 → a, b, c; gerekirse iç içe alt bağlam 2.1 → 2.1.1.",
+    "Her parça tek görevli; çok görevli alt maddede cevap alanı başlıklı tabloyla bölünür.",
+    "Alt maddeler bağımsız puanlanır; aynı içerik tekrar sorulmaz.",
+    "Bağlamda yorum yok; soru kökü bağlamda olmayan veriye başvurmaz.",
+    "Bilinçli yanlış önerme ile model sınama önerilir.",
+    "Tarih/keşif bilgileri tutarlı; bilimsel gösterim doğru.",
+    "Puanlama: TAM (+ alternatif) / KISMİ analitik '(1/1/1 PUAN)' ya da dereceli düzeyler / SIFIR; not satırı.",
+    "Yaratıcı görevde ölçüt listesi + Örnek 1/2; veriyi kopyalamak tek başına puan almaz.",
+    "Puan aralığı: belirleme 3–6, açıklama/hesap 4–8, tasarım 6–9, modelleme 10–12.",
+    "Sınav modu: ÖÇ–Soru–Beceri tablosu + Puanlama Tablosu, toplam 100."
+   ],
+   "onay": "06.12.2026",
+   "oyss_ornek": {
+    "cikti": "KİM.11.1.7",
+    "beceri": "Bilimsel sorgulama",
+    "toplam": 20,
+    "baglam": "Özdeş efervesan tabletlerle üç deney: (1) bütün, 20 °C, 200 mL → 60 s; (2) bütün, 40 °C, 200 mL → 30 s; (3) toz, 20 °C, 200 mL → 25 s (gaz çıkışının bitme süresi).",
+    "alt_maddeler": [
+     {
+      "no": "1.1",
+      "surec": "a–b",
+      "puan": 4,
+      "gorev": "Deney 1 ve 2'ye göre araştırılabilir soru yazınız ve hipotez kurunuz.",
+      "kismi": "2/2: araştırılabilir soru · test edilebilir hipotez"
+     },
+     {
+      "no": "1.2",
+      "surec": "c",
+      "puan": 5,
+      "gorev": "Temas yüzeyinin etkisi için karşılaştırılacak iki deneyi ve değişkenleri yazınız.",
+      "kismi": "1/1/1/1/1: Deney 1–3 · bağımsız · bağımlı · sıcaklık · su hacmi + tablet miktarı"
+     },
+     {
+      "no": "1.3",
+      "surec": "ç",
+      "puan": 4,
+      "gorev": "Tablodaki sürelerden yararlanarak sıcaklığın ve temas yüzeyinin etkisini açıklayınız.",
+      "kismi": "2/2: sıcaklık arttı, süre kısaldı · toz hâlde süre kısaldı"
+     },
+     {
+      "no": "1.4",
+      "surec": "d–e",
+      "puan": 7,
+      "gorev": "a) Deney 3'ü tanecik düzeyinde açıklayınız. b) Deney 2'yi çarpışma teorisiyle ilişkilendiriniz.",
+      "kismi": "a 1/1/1 · b 1/2/1; 'aktivasyon enerjisi düşer' puan almaz"
+     }
+    ]
+   }
+  }
+ ],
+ "turler": [
+  {
+   "kod": "T01",
+   "ad": "Öncüllü",
+   "tanim": "I-II-III yargıları; doğru/ulaşılabilir olanların birleşimi sorulur.",
+   "kaliplar": [
+    "… yargılarından hangileri doğrudur?",
+    "… hangilerine kesinlikle ulaşılabilir?"
+   ],
+   "kurallar": [
+    "Her öncül tek yargı, benzer uzunlukta.",
+    "Seçenek sırası: tekler → ikililer → üçlü.",
+    "Her öncül en az iki seçenekte.",
+    "Doğru öncül sayısı dağılımı ≈ %30 / %50 / %20 (1 / 2 / 3)."
+   ],
+   "cesitler": [
+    "Klasik I-II-III",
+    "Diyalog öncüllü",
+    "Eşleştirme öncüllü"
+   ]
+  },
+  {
+   "kod": "T02",
+   "ad": "Görselli",
+   "tanim": "Çözüm için görsel okuması zorunlu; görsel metinde olmayan veriyi taşır.",
+   "kaliplar": [
+    "Görseldeki … ile ilgili …",
+    "Düzenekte … beklenir?"
+   ],
+   "kurallar": [
+    "Görsel çıkarılınca soru çözülemez.",
+    "Parçalar numaralı/harfli; tanecik modelinde lejant.",
+    "Görsel tarifi (gorsel_tarifi) zorunlu."
+   ],
+   "cesitler": [
+    "G1 Tanecik modeli",
+    "G2 Deney düzeneği",
+    "G3 Molekül/Lewis",
+    "G4 Atom/orbital",
+    "G5 Periyodik tablo kesiti",
+    "G6 Günlük hayat",
+    "G7 Şema/kavram haritası",
+    "G8 Güvenlik/malzeme"
+   ]
+  },
+  {
+   "kod": "T03",
+   "ad": "Tablo ya da Grafikli",
+   "tanim": "Çözüm için tablo/grafik verisinin okunup yorumlanması zorunlu.",
+   "kaliplar": [
+    "Tablodaki verilere göre …",
+    "Grafiğe göre …"
+   ],
+   "kurallar": [
+    "Tablo en fazla 5×4, birimler başlıkta; tek tabloya ad konmaz.",
+    "Grafik 2B, eksen adı+birim, değerler ızgarada.",
+    "Veri makine okunur tutulur (veri alanı)."
+   ],
+   "cesitler": [
+    "TB-a Ölçüm verisi",
+    "TB-b Özellik karşılaştırma",
+    "TB-c Boşluklu",
+    "TB-d Hesap tablosu",
+    "TB-e Evet/Hayır (✓/✗) matrisi",
+    "GR-a Çoklu eğri",
+    "GR-b Sütun",
+    "GR-c Doğrusal ilişki",
+    "GR-d Boş eksen şablonu",
+    "GR-e Nokta/kategori",
+    "GR-f Zaman, ısıtma, çözünürlük, enerji"
+   ]
+  }
+ ],
+ "tur_karar_kurali": "Öncül varsa T01; yoksa görsel okuması gerekiyorsa T02; yoksa tablo/grafik okuması gerekiyorsa T03; hiçbiri yoksa Sözel. Diğer unsurlar ek_uyaran etiketiyle.",
+ "kalite_standardi": [
+  {
+   "grup": "Bağlam",
+   "kurallar": [
+    {
+     "kod": "B1",
+     "kural": "Bağlam işlevseldir: metin/görsel okunmadan soru çözülemez (işlevsellik testi)."
+    },
+    {
+     "kod": "B2",
+     "kural": "Cevap metinde doğrudan yazılı değildir; bağlam + alan bilgisi birlikte gerekir."
+    },
+    {
+     "kod": "B3",
+     "kural": "Herkesin erişebileceği ortak bağlamlar (okul, mutfak, park, laboratuvar); sosyoekonomik ayrım yaratan senaryo yok."
+    },
+    {
+     "kod": "B4",
+     "kural": "Gerçekçi ve hayatın olağan akışına uygun; zorlama kurgu yok."
+    },
+    {
+     "kod": "B5",
+     "kural": "Kültür, cinsiyet, bölge, din açısından tarafsız."
+    }
+   ]
+  },
+  {
+   "grup": "Soru kökü",
+   "kurallar": [
+    {
+     "kod": "S1",
+     "kural": "Kök kalın yazılır; son satırda 'Buna göre …' ile bağlanır."
+    },
+    {
+     "kod": "S2",
+     "kural": "Olumsuz ifade tek ve vurgulu; çift olumsuz yasak."
+    },
+    {
+     "kod": "S3",
+     "kural": "Kökte konu anlatımı sürdürülmez; bilgi bağlama, istek köke yazılır."
+    },
+    {
+     "kod": "S4",
+     "kural": "Öznel ifade yok ('sizce'); bağlama referans verilir."
+    },
+    {
+     "kod": "S5",
+     "kural": "Gerekli sabitler/atom kütleleri parantez içinde soruda verilir."
+    }
+   ]
+  },
+  {
+   "grup": "Seçenek ve çeldirici",
+   "kurallar": [
+    {
+     "kod": "C1",
+     "kural": "'Hepsi', 'Hiçbiri', 'A ve B' seçeneği yok. (Öncüllüde 'I, II ve III' serbest.)"
+    },
+    {
+     "kod": "C2",
+     "kural": "Çeldirici kavram yanılgısından, tipik işlem hatasından ya da doğru ama veriden çıkmayan bilgiden türetilir; bariz yanlış yok."
+    },
+    {
+     "kod": "C3",
+     "kural": "Seçenekler uzunluk, dil yapısı ve karmaşıklık bakımından benzer."
+    },
+    {
+     "kod": "C4",
+     "kural": "Metindeki ifade seçenekte aynen tekrarlanmaz; anlamca özdeşi kullanılır."
+    },
+    {
+     "kod": "C5",
+     "kural": "Tek ve kesin doğru cevap; sayısal seçenekler sıralı."
+    },
+    {
+     "kod": "C7",
+     "kural": "Editör kaydında her çeldiricinin kaynağı, seçeneğe götüren düşünme veya işlem adımı ve öğrenci gözleminin dayanağı ya da aday durumu belirtilir."
+    },
+    {
+     "kod": "C6",
+     "kural": "Havuzda cevap harfleri eşit dağılır (100 soruda her harf 20)."
+    }
+   ]
+  },
+  {
+   "grup": "Görsel ve dizgi",
+   "kurallar": [
+    {
+     "kod": "G1",
+     "kural": "Görsel dekor değildir; metinde olmayan veri taşır (set ve keşif sahnesi hariç)."
+    },
+    {
+     "kod": "G2",
+     "kural": "Grafikler 2B, eksen adı + birimli, etiketler okunaklı."
+    },
+    {
+     "kod": "G3",
+     "kural": "Bağlam ve ona ait sorular aynı görsel alanda (sayfa bölünmez)."
+    }
+   ]
+  },
+  {
+   "grup": "Bağlam seti",
+   "kurallar": [
+    {
+     "kod": "T1",
+     "kural": "Set soruları birbirinden bağımsız çözülür; 'önceki soruda bulduğunuz' yasak."
+    },
+    {
+     "kod": "T2",
+     "kural": "Bir sorunun içeriği diğerinin cevabına ipucu vermez."
+    },
+    {
+     "kod": "T3",
+     "kural": "Set içinde farklı soru türleri ve kademeli zorluk."
+    }
+   ]
+  },
+  {
+   "grup": "Etiketleme",
+   "kurallar": [
+    {
+     "kod": "E1",
+     "kural": "Her soru: sınıf, tür (+ek_uyaran), zorluk, beceri kodu, hedef çıktı ve kapsanan çıktılar etiketi taşır."
+    },
+    {
+     "kod": "E2",
+     "kural": "Bilimsel doğruluk ve dil (yazım, noktalama) kontrolünden geçer."
+    }
+   ]
+  }
+ ],
+ "v1_kutuphane": {
+  "kokler": [
+   {
+    "kod": "K1",
+    "ad": "Öncüllü (I-II-III)",
+    "hedef": 22,
+    "siklik": "Çok sık (Orbital ~355)",
+    "zorluk": "K-O-Z",
+    "tanim": "Üç numaralı yargı verilir; doğru/yanlış/ulaşılabilir olanların birleşimi sorulur.",
+    "kaliplar": [
+     "… ile ilgili I. … II. … III. … yargılarından hangileri doğrudur?",
+     "Buna göre I. … II. … III. … ifadelerinden hangilerine kesinlikle ulaşılabilir?"
+    ],
+    "secenek": "Yalnız I / Yalnız II / I ve II / I ve III / II ve III (veya I, II ve III)",
+    "ne_zaman": "Bir konunun birden çok yönünü tek soruda yoklamak için.",
+    "beceri": "Çıkarım yapma, yorumlama",
+    "kurallar": [
+     "Her öncül tek bir yargı taşır; 've' ile iki yargı birleştirilmez.",
+     "Öncüller benzer uzunlukta olur.",
+     "Doğru öncül sayısı soru soruya değişir (her zaman 2 değil)."
+    ],
+    "uyarlama": "Tüm derslerde kullanılır (Tarih: kaynaktan çıkarımlar; Biyoloji: deney sonuçları).",
+    "ornek": {
+     "govde": "Oda koşullarında bulunan H₂O ve H₂S molekülleri ile ilgili",
+     "oncul": [
+      "H₂O'nun kaynama noktası daha yüksektir.",
+      "Her iki molekül de polardır.",
+      "H₂S molekülleri arasında hidrojen bağı bulunur."
+     ],
+     "kok": "yargılarından hangileri doğrudur?",
+     "secenekler": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "cevap": "C"
+    }
+   },
+   {
+    "kod": "K2",
+    "ad": "Tek Doğru / En Uygun",
+    "hedef": 14,
+    "siklik": "Sık",
+    "zorluk": "K-O",
+    "tanim": "Beş bağımsız seçenekten doğru ya da kesin olan tek yargı seçilir.",
+    "kaliplar": [
+     "Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "… en uygun açıklama aşağıdakilerden hangisidir?"
+    ],
+    "secenek": "5 tam cümle, benzer uzunlukta",
+    "ne_zaman": "Bir bağlamdan tek bir sonuç ya da açıklama istendiğinde.",
+    "beceri": "Bilimsel çıkarım (FBAB8), açıklama",
+    "kurallar": [
+     "Doğru seçenek en uzun ya da en ayrıntılı seçenek olmaz.",
+     "Çeldiriciler kavram yanılgılarından türetilir."
+    ],
+    "uyarlama": "Ders bağımsız.",
+    "ornek": {
+     "govde": "Kapalı bir kapta N₂(g) + 3H₂(g) ⇄ 2NH₃(g) tepkimesi dengedeyken sabit sıcaklıkta kaba bir miktar H₂ gazı ekleniyor.",
+     "kok": "Buna göre yeni denge kurulduğunda aşağıdakilerden hangisi kesinlikle doğrudur?",
+     "secenekler": [
+      "NH₃ derişimi artar.",
+      "Denge sabiti (Kc) büyür.",
+      "N₂ derişimi artar.",
+      "H₂ derişimi ilk dengedekinden küçük olur.",
+      "Tepkime girenler yönüne kayar."
+     ],
+     "cevap": "A"
+    }
+   },
+   {
+    "kod": "K3",
+    "ad": "Olumsuz Kök",
+    "hedef": 12,
+    "siklik": "Çok sık (Orbital ~240)",
+    "zorluk": "K-O",
+    "tanim": "Yanlış olan, ulaşılamayan ya da beklenmeyen tek seçenek bulunur.",
+    "kaliplar": [
+     "… ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "Buna göre aşağıdakilerden hangisine ulaşılamaz?"
+    ],
+    "secenek": "5 tam cümle",
+    "ne_zaman": "Bir kavramın sınırlarını ve sık yanılgıları yoklamak için.",
+    "beceri": "Değerlendirme",
+    "kurallar": [
+     "Olumsuz kelime altı çizili ya da kalın yazılır.",
+     "Çift olumsuz kök yasaktır ('… olmadığı söylenemez').",
+     "Havuzdaki payı %15'i aşmaz."
+    ],
+    "uyarlama": "Ders bağımsız.",
+    "ornek": {
+     "govde": "Katalizörler ile ilgili",
+     "kok": "aşağıdaki ifadelerden hangisi yanlıştır?",
+     "secenekler": [
+      "Tepkimenin aktivasyon enerjisini düşürür.",
+      "Tepkime ısısını (ΔH) değiştirir.",
+      "İleri ve geri tepkimeleri eşit oranda hızlandırır.",
+      "Tepkime mekanizmasını değiştirir.",
+      "Tepkime sonunda kimyasal olarak değişmeden kalır."
+     ],
+     "cevap": "B"
+    }
+   },
+   {
+    "kod": "K4",
+    "ad": "Hesaplamalı",
+    "hedef": 12,
+    "siklik": "Sık (BS10 ~356)",
+    "zorluk": "O-Z",
+    "tanim": "Sayısal sonuç istenir; seçenekler sayıdır.",
+    "kaliplar": [
+     "… kaç gramdır? / kaç moldür? / kaçtır? (H: 1, C: 12, O: 16)"
+    ],
+    "secenek": "5 sayı, küçükten büyüğe sıralı",
+    "ne_zaman": "İlke ya da formülün uygulanmasını ölçmek için.",
+    "beceri": "Matematiksel akıl yürütme, problem çözme (KB3.2)",
+    "kurallar": [
+     "Sabitler ve atom kütleleri soru içinde verilir.",
+     "Sonuç temiz bir sayıdır (0,25 / 12,8 / 1,2NA).",
+     "Çeldiriciler tipik işlem hatalarından gelir (katsayı unutma, birim karışıklığı)."
+    ],
+    "uyarlama": "Fizik, Matematik, Kimya; diğer derslerde oran-yüzde yorumu olarak.",
+    "ornek": {
+     "govde": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g) tepkimesine göre 0,2 mol CH₄ gazının tamamen yanması için gereken O₂ gazı",
+     "kok": "kaç gramdır? (O: 16)",
+     "secenekler": [
+      "3,2",
+      "6,4",
+      "9,6",
+      "12,8",
+      "16,0"
+     ],
+     "cevap": "D"
+    }
+   },
+   {
+    "kod": "K5",
+    "ad": "Çok Sütunlu Seçenek",
+    "hedef": 8,
+    "siklik": "Sık (Miray9 ~75 'hangisinde doğru verilmiştir')",
+    "zorluk": "O",
+    "tanim": "Birden çok niceliğin durumu birlikte sorulur; seçenekler tablo biçimindedir.",
+    "kaliplar": [
+     "… nasıl değişir?",
+     "X, Y ve Z için aşağıdakilerden hangisi doğru verilmiştir?"
+    ],
+    "secenek": "2–3 sütunlu tablo (Artar / Azalır / Değişmez ya da kavram adları)",
+    "ne_zaman": "Bir değişikliğin birden çok değişkene etkisini ölçmek için.",
+    "beceri": "İlişkilendirme, tahmin (FBAB4)",
+    "kurallar": [
+     "Sütun başlıkları altı çizili ya da kalın.",
+     "Her sütunda en az iki farklı değer geçer."
+    ],
+    "uyarlama": "Ders bağımsız (Coğrafya: iklim etmenleri; Fizik: devre değişkenleri).",
+    "ornek": {
+     "govde": "Sabit sıcaklıkta pistonlu bir kaptaki ideal gazın hacmi yarıya indiriliyor.",
+     "kok": "Buna göre gazın basıncı ve özkütlesi nasıl değişir?",
+     "sutunlar": [
+      "Basınç",
+      "Özkütle"
+     ],
+     "secenekler": [
+      [
+       "Artar",
+       "Artar"
+      ],
+      [
+       "Artar",
+       "Değişmez"
+      ],
+      [
+       "Azalır",
+       "Artar"
+      ],
+      [
+       "Değişmez",
+       "Artar"
+      ],
+      [
+       "Artar",
+       "Azalır"
+      ]
+     ],
+     "cevap": "A"
+    }
+   },
+   {
+    "kod": "K6",
+    "ad": "Eşleştirme",
+    "hedef": 5,
+    "siklik": "Orta (Orbital 23)",
+    "zorluk": "K-O",
+    "tanim": "İki listedeki öğeler eşleştirilir.",
+    "kaliplar": [
+     "Buna göre yapılan eşleştirme aşağıdakilerden hangisinde doğru verilmiştir?",
+     "… eşleştirmelerinden hangileri doğrudur?"
+    ],
+    "secenek": "1-a, 2-c, 3-b biçimi",
+    "ne_zaman": "Sınıflandırma ve kavram-örnek ilişkisi için.",
+    "beceri": "Sınıflandırma (FBAB2)",
+    "kurallar": [
+     "Liste sayıları eşit olabilir ya da bir fazla seçenek olabilir.",
+     "En az 3 eşleşme."
+    ],
+    "uyarlama": "Ders bağımsız.",
+    "ornek": {
+     "govde": "Madde: 1. Yemek tuzu  2. Şeker  3. Elmas — Katı türü: a. İyonik  b. Kovalent ağ  c. Moleküler",
+     "kok": "Maddeler ile katı türlerinin doğru eşleştirilmesi aşağıdakilerden hangisidir?",
+     "secenekler": [
+      "1-a, 2-b, 3-c",
+      "1-a, 2-c, 3-b",
+      "1-b, 2-c, 3-a",
+      "1-c, 2-a, 3-b",
+      "1-b, 2-a, 3-c"
+     ],
+     "cevap": "B"
+    }
+   },
+   {
+    "kod": "K7",
+    "ad": "Sıralama / Karşılaştırma",
+    "hedef": 5,
+    "siklik": "Orta",
+    "zorluk": "O-Z",
+    "tanim": "Üç ya da daha fazla öğe bir niceliğe göre sıralanır.",
+    "kaliplar": [
+     "… büyükten küçüğe sıralanışı aşağıdakilerden hangisinde doğru verilmiştir?"
+    ],
+    "secenek": "I > II > III biçimi; eşitlik (=) içerebilir",
+    "ne_zaman": "Bir etkenin göreli etkisini ölçmek için.",
+    "beceri": "Karşılaştırma, tümdengelimsel akıl yürütme (FBAB11)",
+    "kurallar": [
+     "En az bir seçenekte eşitlik kullanılarak çeldirici güçlendirilir."
+    ],
+    "uyarlama": "Ders bağımsız (Tarih: kronoloji; Coğrafya: değer sıralaması).",
+    "ornek": {
+     "govde": "Aynı ortamda saf su, 1 M tuzlu su ve 2 M tuzlu su örnekleri ısıtılıyor.",
+     "kok": "Örneklerin kaynamaya başlama sıcaklıklarının büyükten küçüğe sıralanışı aşağıdakilerden hangisinde doğru verilmiştir?",
+     "secenekler": [
+      "Saf su > 1 M > 2 M",
+      "2 M > 1 M > Saf su",
+      "Saf su = 1 M = 2 M",
+      "2 M > Saf su > 1 M",
+      "2 M = 1 M > Saf su"
+     ],
+     "cevap": "B"
+    }
+   },
+   {
+    "kod": "K8",
+    "ad": "Boşluk Doldurma",
+    "hedef": 5,
+    "siklik": "Orta (Orbital ~12 tabloda, Miray9 30)",
+    "zorluk": "K-O",
+    "tanim": "Tablo, şema ya da metindeki harfli boşluklara gelecek ifadeler sorulur.",
+    "kaliplar": [
+     "Tablodaki K, L ve M boşluklarına gelmesi gerekenler aşağıdakilerden hangisinde doğru verilmiştir?"
+    ],
+    "secenek": "Çok sütunlu (K | L | M)",
+    "ne_zaman": "Kavram ağlarını ve tanımları birlikte yoklamak için.",
+    "beceri": "Yapılandırma, kavramsal ilişki",
+    "kurallar": [
+     "Boşluklar birbirinin ipucu olmaz.",
+     "En fazla 3 boşluk."
+    ],
+    "uyarlama": "Ders bağımsız.",
+    "ornek": {
+     "govde": "Element | Grup | Sınıf — ₁₁Na | 1A | K ;  ₁₇Cl | L | Ametal ;  ₁₈Ar | 8A | M",
+     "kok": "Tablodaki K, L ve M boşluklarına gelmesi gerekenler aşağıdakilerden hangisinde doğru verilmiştir?",
+     "sutunlar": [
+      "K",
+      "L",
+      "M"
+     ],
+     "secenekler": [
+      [
+       "Metal",
+       "7A",
+       "Soy gaz"
+      ],
+      [
+       "Metal",
+       "7A",
+       "Ametal"
+      ],
+      [
+       "Ametal",
+       "1A",
+       "Soy gaz"
+      ],
+      [
+       "Metal",
+       "8A",
+       "Soy gaz"
+      ],
+      [
+       "Yarı metal",
+       "7A",
+       "Metal"
+      ]
+     ],
+     "cevap": "A"
+    }
+   },
+   {
+    "kod": "K9",
+    "ad": "Doğru / Yanlış Dizisi",
+    "hedef": 4,
+    "siklik": "Orta",
+    "zorluk": "O",
+    "tanim": "Yargılar sırasıyla D/Y olarak işaretlenir ya da işaretli bir tablodaki hatalar bulunur.",
+    "kaliplar": [
+     "Yargılar sırasıyla doğru (D) ya da yanlış (Y) olarak değerlendirildiğinde aşağıdakilerden hangisi elde edilir?",
+     "Tablodaki hangi numaralı satırlarda D ve Y işaretleri yer değiştirmelidir?"
+    ],
+    "secenek": "D-Y-D dizisi ya da satır numaraları",
+    "ne_zaman": "Dört–beş kısa bilgiyi aynı anda taramak için.",
+    "beceri": "Değerlendirme",
+    "kurallar": [
+     "3–5 yargı.",
+     "Hepsi D ya da hepsi Y olan seçenek doğru cevap yapılmaz."
+    ],
+    "uyarlama": "Ders bağımsız.",
+    "ornek": {
+     "govde": "• Fiziksel değişimlerde maddenin kimliği değişmez.  • Paslanma bir fiziksel değişimdir.  • Erime endotermik bir olaydır.",
+     "kok": "Yargılar sırasıyla doğru (D) ya da yanlış (Y) olarak değerlendirildiğinde aşağıdakilerden hangisi elde edilir?",
+     "secenekler": [
+      "D - D - Y",
+      "D - Y - D",
+      "Y - Y - D",
+      "D - Y - Y",
+      "Y - D - D"
+     ],
+     "cevap": "B"
+    }
+   },
+   {
+    "kod": "K10",
+    "ad": "Hata Bulma",
+    "hedef": 4,
+    "siklik": "Orta (Aydın 47 kavram haritası)",
+    "zorluk": "O-Z",
+    "tanim": "Kavram haritası, öğrenci çözümü ya da numaralı bilgi içinde hatalı olan bulunur.",
+    "kaliplar": [
+     "Kavram haritasında numaralanmış bilgilerden hangisi __hatalıdır__?",
+     "Öğrencinin çözümünde hangi numaralı basamakta hata yapılmıştır?"
+    ],
+    "secenek": "Numaralar: 1 / 2 / 3 / 4 / 5",
+    "ne_zaman": "Üst bilişi ve kavram yanılgısı tanılamayı ölçmek için.",
+    "beceri": "Eleştirel düşünme, kanıt kullanma (FBAB12)",
+    "kurallar": [
+     "Tek hata olur.",
+     "Hata tipik bir kavram yanılgısıdır."
+    ],
+    "uyarlama": "Ders bağımsız (Matematik: çözüm basamağı; Türkçe: anlatım bozukluğu).",
+    "ornek": {
+     "govde": "Ece'nin asitlerle ilgili kavram haritası: (1) Suda H⁺ iyonu oluşturur. (2) Mavi turnusolü kırmızıya çevirir. (3) pH değeri 7'den büyüktür. (4) Aktif metallerle H₂ gazı oluşturur. (5) Bazlarla nötralleşme tepkimesi verir.",
+     "kok": "Kavram haritasındaki numaralı bilgilerden hangisi __hatalıdır__?",
+     "secenekler": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "cevap": "C"
+    }
+   },
+   {
+    "kod": "K11",
+    "ad": "Bilimsel Süreç (Hipotez / Değişken / Deney Tasarımı)",
+    "hedef": 5,
+    "siklik": "Orta (hipotez/değişken 8–32)",
+    "zorluk": "O-Z",
+    "tanim": "Bir araştırmanın hipotezi, değişkenleri ya da en uygun deney tasarımı sorulur.",
+    "kaliplar": [
+     "Bu deneyin temel hipotezi aşağıdakilerden hangisidir?",
+     "Bu deneyde bağımsız değişken aşağıdakilerden hangisidir?",
+     "… test etmek için önerilebilecek en uygun deneysel yaklaşım aşağıdakilerden hangisidir?"
+    ],
+    "secenek": "5 tam cümle ya da değişken adı",
+    "ne_zaman": "Maarif'in bilimsel süreç becerilerini doğrudan ölçmek için.",
+    "beceri": "Hipotez oluşturma (FBAB6), deney yapma (FBAB7), sorgulama (KB2.8)",
+    "kurallar": [
+     "Gözlem verisi verilir, sonuç hazır verilmez.",
+     "Hatalı düzenek kurgusunda yalnızca bir koşul farklıdır."
+    ],
+    "uyarlama": "Fen dersleri; sosyal derslerde 'araştırma sorusu / kaynak seçimi' biçiminde (KB2.8).",
+    "ornek": {
+     "govde": "Mert, eşit kütlede şekerin aynı hacimdeki 20 °C, 40 °C ve 60 °C sudaki çözünme sürelerini ölçüyor.",
+     "kok": "Bu deneyde bağımsız değişken aşağıdakilerden hangisidir?",
+     "secenekler": [
+      "Şekerin kütlesi",
+      "Suyun hacmi",
+      "Suyun sıcaklığı",
+      "Çözünme süresi",
+      "Şekerin türü"
+     ],
+     "cevap": "C"
+    }
+   },
+   {
+    "kod": "K12",
+    "ad": "Tanılayıcı Dallanmış Ağaç",
+    "hedef": 2,
+    "siklik": "Az (Orbital'e özgü)",
+    "zorluk": "O",
+    "tanim": "Öğrenci D/Y kararlarıyla bir ağaçta ilerler; ulaştığı çıkış numarası sorulur.",
+    "kaliplar": [
+     "Yargıları doğru (D) ya da yanlış (Y) olarak değerlendiren öğrenci kaç numaralı çıkışa ulaşır?"
+    ],
+    "secenek": "Çıkış numaraları (ör. 1–8 arasından 5 tanesi)",
+    "ne_zaman": "Ünite sonu tarama; tek soruda 3 yargı.",
+    "beceri": "Değerlendirme",
+    "kurallar": [
+     "3 yargı → 8 çıkış.",
+     "Dizgide ağaç görseli zorunlu (U4)."
+    ],
+    "uyarlama": "Ders bağımsız.",
+    "ornek": {
+     "govde": "1. yargı: İzotopların proton sayıları eşittir. → 2. yargı: İzotopların kimyasal özellikleri aynıdır. → 3. yargı: İzotopların kütle numaraları eşittir.",
+     "kok": "Yargıları doğru (D) ya da yanlış (Y) olarak değerlendiren öğrenci kaç numaralı çıkışa ulaşır? (D yukarı, Y aşağı dal)",
+     "secenekler": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "cevap": "B"
+    }
+   },
+   {
+    "kod": "K13",
+    "ad": "Görüş / Diyalog Değerlendirme",
+    "hedef": 2,
+    "siklik": "Az–Orta",
+    "zorluk": "O",
+    "tanim": "Karakterlerin (öğrenci/öğretmen) görüşleri verilir; doğru söyleyenler seçilir.",
+    "kaliplar": [
+     "Buna göre hangi öğrencilerin söyledikleri doğrudur?"
+    ],
+    "secenek": "Yalnız Ali / Yalnız Ece / Ali ve Can / … (öncüllü gibi)",
+    "ne_zaman": "Tartışma ve kanıta dayalı değerlendirme bağlamlarında.",
+    "beceri": "Kanıt kullanma, eleştirel düşünme",
+    "kurallar": [
+     "Karakter adları kısa ve yerel; cinsiyet dengesi gözetilir.",
+     "Görüşler eşit uzunlukta."
+    ],
+    "uyarlama": "Ders bağımsız.",
+    "ornek": {
+     "govde": "Sönmemiş kirecin (CaO) suyla tepkimesi üzerine öğrenciler şunları söylüyor. Ali: Oluşan çözelti baziktir. Ece: Tepkime ekzotermiktir. Can: Tepkimede hidrojen gazı çıkar.",
+     "kok": "Buna göre hangi öğrencilerin söyledikleri doğrudur?",
+     "secenekler": [
+      "Yalnız Ali",
+      "Yalnız Can",
+      "Ali ve Ece",
+      "Ece ve Can",
+      "Ali, Ece ve Can"
+     ],
+     "cevap": "C"
+    }
+   }
+  ],
+  "uyaranlar": [
+   {
+    "kod": "U1",
+    "ad": "Sözel",
+    "hedef": 20,
+    "tanim": "Bilgi yalnızca metinle verilir; ek veri sunumu yoktur.",
+    "kurallar": [
+     "Metin 1–4 cümle; çözüm için gereken bilgi dışında ayrıntı yok.",
+     "Kavram/ilke bilgisini ölçer; bağlam zorunlu değildir."
+    ]
+   },
+   {
+    "kod": "U2",
+    "ad": "Tablolu",
+    "hedef": 20,
+    "tanim": "Veri satır-sütun tablosunda sunulur (ölçüm, özellik, karşılaştırma).",
+    "kurallar": [
+     "Tabloda yalnızca soruda kullanılacak sütunlar olur.",
+     "Birimler başlıkta parantez içinde verilir.",
+     "Tablo okunmadan soru çözülemiyorsa tablo işlevseldir."
+    ]
+   },
+   {
+    "kod": "U3",
+    "ad": "Grafikli",
+    "hedef": 15,
+    "tanim": "Veri çizgi/sütun grafiğiyle sunulur (zaman, sıcaklık, derişim vb.).",
+    "kurallar": [
+     "İki boyutlu, sade grafik; 3B kullanılmaz.",
+     "Eksen adı ve birimi her zaman yazılır.",
+     "Eğriler birbirine girmez; etiketler okunaklı."
+    ]
+   },
+   {
+    "kod": "U4",
+    "ad": "Görsel / Model",
+    "hedef": 15,
+    "tanim": "Şekil, tanecik modeli, yapı formülü, kart ya da fotoğraf.",
+    "kurallar": [
+     "Görsel metni tekrar etmez, metinde olmayan veriyi taşır.",
+     "Numaralı ya da harfli parçalar (1, 2, 3 / K, L, M) soru kökünde kullanılır."
+    ]
+   },
+   {
+    "kod": "U5",
+    "ad": "Deney / Düzenek",
+    "hedef": 10,
+    "tanim": "Deney düzeneği, basamakları ya da gözlem sonuçları verilir.",
+    "kurallar": [
+     "Koşullar (sıcaklık, miktar, süre) açıkça belirtilir.",
+     "Sonuç hazır verilmez; gözlem verilir, çıkarım istenir."
+    ]
+   },
+   {
+    "kod": "U6",
+    "ad": "Bağlam Seti",
+    "hedef": 20,
+    "tanim": "Tek bir gerçek hayat bağlamına bağlı 2 ya da 4–6 soruluk küme.",
+    "kurallar": [
+     "Giriş: 'a–b. soruları aşağıdaki bilgilere göre cevaplayınız.'",
+     "Sorular birbirinden bağımsız çözülebilir; ipucu zinciri yok.",
+     "Set içinde kök tipleri çeşitlenir (ör. öncüllü + hesap + olumsuz + süreç).",
+     "Zorluk sette kademeli artar: kolayla başlar, zorla biter."
+    ]
+   }
+  ],
+  "eksenler": {
+   "uyaran": "Sorunun neye dayandığı (veri/sunum biçimi). Her soruda tam 1 uyaran kodu.",
+   "kok": "Öğrenciden istenen zihinsel iş ve seçenek biçimi. Her soruda tam 1 kök kodu.",
+   "zorluk": "K (kolay) / O (orta) / Z (zor). Havuz hedefi: 30 / 45 / 25.",
+   "beceri": "Programdaki beceri kodu (kimyada FBAB/KB). Ders bağımsız alan: beceri_kodu.",
+   "cikti": "Öğretim programı öğrenme çıktısı kodu (ör. KİM.10.1.4)."
+  }
+ },
+ "tipler": [
+  {
+   "kod": "Tip1",
+   "ad": "Günlük Hayat Öncüllü",
+   "aile": "T01",
+   "onay": "06.12.2026",
+   "tanim": "Kısa gündelik bağlamdaki kimyasal veri ve kullanım bilgisinden üç görevli öncülle çıkarım.",
+   "kaliplar": [
+    "Buna göre <özne> ile ilgili … ifadelerinden hangileri doğrudur?",
+    "Buna göre bu durumun … sonuçlarından hangilerine yol açabileceği söylenebilir?"
+   ],
+   "ornekler": [
+    {
+     "govde": "Fırın temizleyicilerinin etiketinde sodyum hidroksit (NaOH) içerdiği ve \"Eldivensiz ve alüminyum yüzeylerde kullanmayınız.\" uyarısı yer almaktadır.",
+     "giris": "Buna göre fırın temizleyicileri ile ilgili",
+     "oncul": [
+      "Bazik özellik gösterir.",
+      "Alüminyum ile tepkimeye girebilir.",
+      "Sirke ile karıştırılması temizleme gücünü artırır."
+     ],
+     "kok": "ifadelerinden hangileri doğrudur?",
+     "secenekler": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "cevap": "B"
+    },
+    {
+     "govde": "Kireçli suyun kaynatıldığı çaydanlıkların iç yüzeyinde zamanla beyaz bir kireç (CaCO₃) tabakası birikir.",
+     "giris": "Buna göre bu durumun",
+     "oncul": [
+      "Suyun daha geç kaynamasına",
+      "Enerji tüketiminin artmasına",
+      "Suyun asitliğinin artmasına"
+     ],
+     "kok": "sonuçlarından hangilerine yol açabileceği söylenebilir?",
+     "secenekler": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "cevap": "C"
+    }
+   ],
+   "bolumler": [
+    {
+     "baslik": "Bağlam",
+     "maddeler": [
+      "1–2 cümle, en fazla 3 satır",
+      "Gündelik ürün/durum (temizlik, gıda, ilaç, mutfak…)",
+      "Tam olarak bir kimyasal veri",
+      "Kullanım bilgisi/uyarı isteğe bağlı, önerilir",
+      "Görsel, tablo, grafik yok"
+     ]
+    },
+    {
+     "baslik": "Öncül görevleri (zorunlu)",
+     "maddeler": [
+      "Kavram: veriden kimyasal sınıf/özellik/etki",
+      "Kullanım/uyarı: uygulamanın kimyasal sonucu",
+      "Sağlık/güvenlik/sonuç: sağlık, güvenlik, çevre ya da durumun sonucu"
+     ]
+    },
+    {
+     "baslik": "Seçenek / cevap",
+     "maddeler": [
+      "Yanlış öncül: Her zaman gündelik bir kavram yanılgısı",
+      "Doğru öncül sayısı: 1, 2 ya da 3; havuzda dengeli",
+      "Seçenek sırası: tekler → ikililer → üçlü"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "Tip2",
+   "ad": "Eşleştirme",
+   "aile": "T03 (görsel listede +T02)",
+   "onay": "06.12.2026",
+   "tanim": "İki listedeki öğeler (kavram ↔ tanım/örnek/alan/anlam) eşleştirilir. Dört seçenek biçimi: Tip2a Çizgi, Tip2b Sütun, Tip2c Kod, Tip2d Dikey.",
+   "alt_bicimler": [
+    {
+     "kod": "Tip2a",
+     "ad": "Çizgi",
+     "secenek": "Nokta sütunları arası çizgiler"
+    },
+    {
+     "kod": "Tip2b",
+     "ad": "Sütun",
+     "secenek": "1/2/3 ya da X/Y/Z başlıklı sütunlar"
+    },
+    {
+     "kod": "Tip2c",
+     "ad": "Kod",
+     "secenek": "1-c, 2-a, 3-b"
+    },
+    {
+     "kod": "Tip2d",
+     "ad": "Dikey",
+     "secenek": "Alt alta 1-c / 2-d / …; görsel listede tercih edilir"
+    }
+   ],
+   "kaliplar": [
+    "… eşleştirilmesi aşağıdakilerin hangisinde doğru verilmiştir?",
+    "Buna göre sırası ile verilen … hangisinde doğru olarak sınıflandırılmıştır?",
+    "Tabloda yer alan X, Y ve Z … aşağıdakilerden hangisi olabilir?",
+    "… doğru eşleştirildiği seçenek aşağıdakilerden hangisidir?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Uyaran",
+     "maddeler": [
+      "Tek tabloda iki sütun, iki ayrı tablo (1,2,3 / a,b,c) ya da görsel liste",
+      "Satırlar karıştırılır; tablo sırası doğru eşleşmeyi vermez",
+      "Sağ sütunda dilbilgisi/uzunluk ipucu yok"
+     ]
+    },
+    {
+     "baslik": "Eşleşme sayısı",
+     "maddeler": [
+      "Üst sınır yok; en az 3 (5 farklı seçenek için)",
+      "5 ve üzerinde Tip2c ya da Tip2d"
+     ]
+    },
+    {
+     "baslik": "Seçenek / çeldirici",
+     "maddeler": [
+      "Doğru cevap hiçbir zaman birebir sıra (1-a, 2-b, 3-c) değildir",
+      "Yalnızca listedeki öğeler kullanılır; listede olmayan kavram yasak",
+      "Her seçenek geçerli bir eşleştirme; beşi birbirinden farklı",
+      "3 eşleşmede 6 sıralamanın 5'i; 4+ eşleşmede en az iki kısmi doğru çeldirici"
+     ]
+    }
+   ],
+   "ornekler": [
+    {
+     "govde": "Aşağıda bazı tepkime türleri ve tepkime denklemleri verilmiştir.",
+     "tablo": [
+      [
+       "Tepkime türü",
+       "Tepkime denklemi"
+      ],
+      [
+       "1. İndirgenme-yükseltgenme",
+       "a. AgNO₃(suda) + NaCl(suda) → AgCl(k) + NaNO₃(suda)"
+      ],
+      [
+       "2. Çökelme",
+       "b. HCl(suda) + NaOH(suda) → NaCl(suda) + H₂O(s)"
+      ],
+      [
+       "3. Nötralleşme",
+       "c. Zn(k) + CuSO₄(suda) → ZnSO₄(suda) + Cu(k)"
+      ]
+     ],
+     "kok": "Buna göre tepkime türleri ile denklemlerin doğru eşleştirildiği seçenek aşağıdakilerden hangisidir?",
+     "secenekler": [
+      "1-a, 2-b, 3-c",
+      "1-b, 2-c, 3-a",
+      "1-c, 2-a, 3-b",
+      "1-c, 2-b, 3-a",
+      "1-a, 2-c, 3-b"
+     ],
+     "cevap": "C",
+     "bicim": "Tip2c"
+    }
+   ]
+  },
+  {
+   "kod": "Tip3",
+   "ad": "Yargı Seçenekli (+ Problem, Bilgi Öncüllü, Kavram, İlişki, Neden, Karar, Sözel Sütunlu)",
+   "aile": "Sözel (+T02 şema/görsel, +T03 veri)",
+   "onay": "06.12.2026",
+   "tanim": "Beş bağımsız seçenek; kök türüne göre on iki alt tip (3a–3l).",
+   "alt_bicimler": [
+    {
+     "kod": "Tip3a",
+     "ad": "Olumsuz",
+     "secenek": "hangisi yanlıştır?"
+    },
+    {
+     "kod": "Tip3b",
+     "ad": "Çıkarım",
+     "secenek": "verilerden hangisine ulaşılır?"
+    },
+    {
+     "kod": "Tip3c",
+     "ad": "Varsayım",
+     "secenek": "… doğru olsaydı hangisi beklenirdi?"
+    },
+    {
+     "kod": "Tip3d",
+     "ad": "Düzeltme",
+     "secenek": "uygun hâle getirmek için hangisi yapılmalıdır?"
+    },
+    {
+     "kod": "Tip3e",
+     "ad": "Doğru",
+     "secenek": "hangisi doğrudur?"
+    },
+    {
+     "kod": "Tip3f",
+     "ad": "Problem",
+     "secenek": "sözel sayısal problem; 5 sıralı sayı"
+    },
+    {
+     "kod": "Tip3g",
+     "ad": "Bilgi Öncüllü",
+     "secenek": "bağlamsız I-II-III"
+    },
+    {
+     "kod": "Tip3h",
+     "ad": "Kavram/Örnek",
+     "secenek": "5 kısa kavram/örnek; hangisidir / hangisi olabilir"
+    },
+    {
+     "kod": "Tip3i",
+     "ad": "İlişki/Sıralama",
+     "secenek": "X > Y > Z bağıntıları"
+    },
+    {
+     "kod": "Tip3j",
+     "ad": "Neden/Açıklama",
+     "secenek": "durumun temel nedeni hangisidir?"
+    },
+    {
+     "kod": "Tip3k",
+     "ad": "Karar/En Uygun Seçim",
+     "secenek": "ölçütlere göre en uygun tercih"
+    },
+    {
+     "kod": "Tip3l",
+     "ad": "Sözel Sütunlu",
+     "secenek": "altı çizili başlıklı 2–3 sütun"
+    }
+   ],
+   "kaliplar": [
+    "… ile ilgili aşağıdaki bilgilerden hangisi (bilimsel açıdan) yanlıştır?",
+    "Bu veriler dikkate alındığında … hangisine ulaşılır?",
+    "… tamamen doğru olsaydı … hangisinin gözlenmesi beklenirdi?",
+    "… uygun hâle getirilmesi için aşağıdakilerden hangisi yapılmalıdır?",
+    "… ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "Buna göre … kaç gramdır / moldür / litredir?",
+    "… ile ilgili I. … II. … III. … yargılarından hangileri doğrudur?",
+    "Bu olay / süreç aşağıdakilerden hangisidir? · X aşağıdakilerden hangisi olabilir?",
+    "… arasındaki ilişki aşağıdakilerin hangisinde doğru verilmiştir?",
+    "Bu durumun temel nedeni aşağıdakilerden hangisidir?",
+    "Bu verilere göre … için en uygun tercih aşağıdakilerden hangisidir?",
+    "… aşağıdakilerin hangisinde doğru verilmiştir? (sözel sütunlu)"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Seçenekler",
+     "maddeler": [
+      "Beş tam cümle, aynı yapı (istisna: 3c, 3f, 3g, 3h, 3i, 3l)",
+      "Her seçenek farklı alt kavram/özne (teori, şema, ilke)",
+      "Uzunluklar benzer; şemada etiketlere (a–e, I–IV) başvurulur"
+     ]
+    },
+    {
+     "baslik": "Alt tip kuralları",
+     "maddeler": [
+      "3a: yanlış seçenek klasik yanılgı; olumsuz kökler havuzda ≤ %15",
+      "3b: çeldiriciler doğru ama veriden çıkarılamaz",
+      "3c: doğru cevap varsayılan modelin sonucu",
+      "3d: tek işlem bütün kuralları sağlar; diğerleri birini düzeltip diğerini bozar",
+      "3e: dört yanlış, dört farklı yanılgı"
+     ]
+    },
+    {
+     "baslik": "Uyaran",
+     "maddeler": [
+      "İsteğe bağlı: yok / kısa veri / model görseli / şema",
+      "Görsel varsa gorsel_tarifi zorunlu"
+     ]
+    },
+    {
+     "baslik": "Eklenen alt tipler (06.12.2026)",
+     "maddeler": [
+      "3f Problem: 2–4 cümle sözel durum, bütün veri metinde; sabitler kökte; çeldiriciler hesap hatalarından; hesap doğrulama zorunlu",
+      "3g Bilgi Öncüllü: bağlamsız; T01 kuralları; öncüller farklı alt başlıklardan; doğru sayısı 1–3"
+     ]
+    },
+    {
+     "baslik": "Piyasa analiziyle eklenenler (06.12.2026)",
+     "maddeler": [
+      "3h Kavram/Örnek: Tip4d'nin sözel hâli; aynı kategoriden seçenekler; 'olabilir' kökünde tek öğe bütün koşulları sağlar; testte en çok 2",
+      "3i İlişki/Sıralama: beş farklı sıralama, en az biri eşitlikli; doğru sıra en az iki ilke/veriyle bulunur; grafikliyse Tip5d",
+      "3j Neden/Açıklama: çeldiriciler doğru ama bu durumu açıklamayan bilgiler + bir yanılgı",
+      "3k Karar: ölçütler açık; doğru seçenek hepsini karşılar, her çeldirici birini ihlal eder",
+      "3l Sözel Sütunlu: Tip4b kuralları, görselsiz",
+      "Kural eki: 'hangisi olabilir' olası durum kökü Tip3b/6d'de; yer değiştirme ile düzeltme Tip3d'de"
+     ]
+    }
+   ],
+   "ornekler": [
+    {
+     "govde": "",
+     "kok": "İyonik bağlı bileşikler ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+     "secenekler": [
+      "Katı hâlde elektrik akımını iletmez.",
+      "Erimiş hâlde elektrik akımını iletir.",
+      "Kristal örgü yapısında bulunur.",
+      "Moleküllerden oluşur.",
+      "Erime noktaları genellikle yüksektir."
+     ],
+     "cevap": "D",
+     "bicim": "Tip3a"
+    },
+    {
+     "govde": "",
+     "kok": "Su molekülleri arasında hidrojen bağı bulunmasaydı aşağıdakilerden hangisinin gerçekleşmesi beklenirdi?",
+     "secenekler": [
+      "Buzun sıvı suyun üzerinde yüzmesi",
+      "Suyun oda koşullarında gaz hâlinde bulunması",
+      "Suyun kaynama noktasının yükselmesi",
+      "Suyun yüzey geriliminin artması",
+      "Suyun buharlaşma ısısının artması"
+     ],
+     "cevap": "B",
+     "bicim": "Tip3c"
+    },
+    {
+     "govde": "Bir öğrenci laboratuvarda 0,2 mol metan (CH₄) gazını tamamen yakıyor. CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(s)",
+     "kok": "Buna göre tepkimede oluşan su kaç gramdır? (H: 1, O: 16 g/mol)",
+     "secenekler": [
+      "1,8",
+      "3,6",
+      "5,4",
+      "7,2",
+      "9,0"
+     ],
+     "cevap": "D",
+     "bicim": "Tip3f"
+    }
+   ]
+  },
+  {
+   "kod": "Tip4",
+   "ad": "Görselli (model, şema, fotoğraf)",
+   "aile": "T02",
+   "onay": "06.12.2026",
+   "tanim": "Görsel (model, şema, fotoğraf) sorunun tek veri kaynağı; seçenek biçimine göre dört alt tip.",
+   "alt_bicimler": [
+    {
+     "kod": "Tip4a",
+     "ad": "Öncüllü",
+     "secenek": "I-II-III"
+    },
+    {
+     "kod": "Tip4b",
+     "ad": "Sütunlu",
+     "secenek": "1/2/3 ya da K/L/M sütunları"
+    },
+    {
+     "kod": "Tip4c",
+     "ad": "Yargı",
+     "secenek": "Beş tam cümle"
+    },
+    {
+     "kod": "Tip4d",
+     "ad": "Kavram",
+     "secenek": "Beş tek kelime kavram"
+    }
+   ],
+   "kaliplar": [
+    "… modellerine / görsele göre I. … II. … III. … yargılarından hangileri doğrudur?",
+    "… hangi seçenekte doğru verilmiştir / sınıflandırılmıştır?",
+    "Görseldeki verileri inceleyen bir öğrencinin yaptığı aşağıdaki yorumlardan hangisi bilimsel olarak yanlıştır?",
+    "Gerçekleşen bu olayı tanımlamak için aşağıdaki kavramlardan hangisi en uygundur?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Görsel çeşitleri",
+     "maddeler": [
+      "G-a Karşılaştırmalı model (değerli)",
+      "G-b Periyodik tablo kesiti",
+      "Grafikler Tip5'e taşındı",
+      "G-d Etkileşim/süreç şeması (numaralı)",
+      "G-e İki model karşılaştırma (lejantlı)",
+      "G-f Molekül modeli (formül etiketli)",
+      "G-g Günlük hayat fotoğrafı + madde işaretli bilgi",
+      "G-h Tanecik modeli (kap içi, lejantlı)",
+      "G-i Algoritma / karar ağacı (Evet–Hayır; set uyaranı)",
+      "G-j Kavram haritası (numaralı kutular)",
+      "Deney düzeneği → Tip6"
+     ]
+    },
+    {
+     "baslik": "Görsel kuralları",
+     "maddeler": [
+      "Görsel kaldırılınca soru çözülemez",
+      "Metin görseli tekrar etmez: 'Aşağıda … verilmiştir.'",
+      "Etiket zorunlu: değer / numara / lejant / formül",
+      "Değerler gerçek veriyle uyumlu; cevap gerçek veriyle çelişmez",
+      "gorsel_tarifi zorunlu"
+     ]
+    },
+    {
+     "baslik": "Kök",
+     "maddeler": [
+      "Görsele açık atıf",
+      "Atom numaraları kök sonunda parantezde",
+      "Olumsuz kökte 'yanlıştır' altı çizili, kalın"
+     ]
+    }
+   ],
+   "ornekler": [
+    {
+     "govde": "Aşağıda K, L ve M kaplarındaki maddelerin tanecik modelleri verilmiştir. (● : X atomu, ○ : Y atomu) [Görsel tarifi: K: altı ●●; L: altı ●○; M: üç ●● + üç ○○ karışık]",
+     "kok": "Buna göre K, L ve M kaplarındaki maddeler aşağıdakilerden hangisinde doğru sınıflandırılmıştır?",
+     "secenekler": [
+      "Bileşik / Element / Karışım",
+      "Element / Karışım / Bileşik",
+      "Karışım / Bileşik / Element",
+      "Element / Bileşik / Karışım",
+      "Bileşik / Karışım / Element"
+     ],
+     "cevap": "D",
+     "bicim": "Tip4b"
+    }
+   ]
+  },
+  {
+   "kod": "Tip5",
+   "ad": "Grafikli / Tablolu",
+   "aile": "T03",
+   "onay": "06.12.2026",
+   "tanim": "Grafik ya da veri tablosu tek veri kaynağı (parametre: grafik | tablo). Seçenek biçimine göre dört alt tip; Tablo Yorumlama bu tipe eklendi.",
+   "alt_bicimler": [
+    {
+     "kod": "Tip5a",
+     "ad": "Öncüllü",
+     "secenek": "I-II-III"
+    },
+    {
+     "kod": "Tip5b",
+     "ad": "Sütunlu",
+     "secenek": "y ekseni / x ekseni ya da X/Y/Z sütunları"
+    },
+    {
+     "kod": "Tip5c",
+     "ad": "Yargı",
+     "secenek": "Beş tam cümle, çoğu hesaplı (hesap serbestse)"
+    },
+    {
+     "kod": "Tip5d",
+     "ad": "İlişki",
+     "secenek": "Bağıntı (M_Y = 5/3·M_X) ya da sayı"
+    }
+   ],
+   "kaliplar": [
+    "Grafiğe göre I. … II. … III. … yargılarından hangileri doğrudur?",
+    "… verilen nicelikler grafiğin hangi eksenlerine yerleştirilmelidir?",
+    "… verileri dikkate alındığında aşağıdaki ifadelerden hangisi yanlıştır?",
+    "Grafikteki verilere göre X ve Y'nin … arasındaki ilişki aşağıdakilerden hangisidir?",
+    "Tablodaki verilere göre …"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Grafik çeşitleri",
+     "maddeler": [
+      "GR-a Çoklu eğri",
+      "GR-b Sütun (değer üstte)",
+      "GR-c Doğrusal ilişki (eğim)",
+      "GR-d Boş eksen şablonu",
+      "GR-e Nokta/kategori",
+      "GR-f Isıtma, çözünürlük, derişim–zaman, PE, M-B"
+     ]
+    },
+    {
+     "baslik": "Tablo çeşitleri ve kuralları",
+     "maddeler": [
+      "TB-a Ölçüm verisi · TB-b Özellik karşılaştırma · TB-c Boşluklu · TB-d Başlangıç/değişim/son · TB-e Evet/Hayır (✓/✗) matrisi, lejantlı",
+      "Tek tabloya ad konmaz; birimler sütun başlığında; en fazla 5×4",
+      "Bütün sayısal veri tabloda; veri alanı makine okunur",
+      "Eşleştirme listesi tablosu → Tip2; deneyle gelen tablo → Tip6"
+     ]
+    },
+    {
+     "baslik": "Grafik kuralları",
+     "maddeler": [
+      "Bütün sayısal veri grafikte; grafik kaldırılınca çözülemez",
+      "Eksen adı + birim",
+      "Okunacak değerler kılavuz çizgi/etiketle belli; ara değer yok",
+      "Seriler doğrudan etiketli",
+      "veri alanı makine okunur"
+     ]
+    },
+    {
+     "baslik": "Hesap doğrulama (zorunlu)",
+     "maddeler": [
+      "Hesaplı her seçenek/öncül tek tek hesaplanır, çözüm notuna yazılır",
+      "Tek doğru (olumsuzda tek yanlış) kanıtlanır"
+     ]
+    }
+   ],
+   "ornekler": [
+    {
+     "govde": "X ve Y tuzlarının sudaki çözünürlüklerinin sıcaklıkla değişimi grafikte verilmiştir. [Grafik verisi: X (20;30)→(60;70), Y (20;40)→(60;50); y: Çözünürlük (g/100 g su), x: Sıcaklık (°C)]",
+     "giris": "Buna göre",
+     "oncul": [
+      "Sıcaklık artışı X'in çözünürlüğünü Y'ninkinden daha fazla artırır.",
+      "60 °C'de 100 g suda 60 g X çözünerek hazırlanan çözelti doymuştur.",
+      "20 °C'de 100 g su ile hazırlanan doygun Y çözeltisi 60 °C'ye ısıtılırsa doymamış hâle gelir."
+     ],
+     "kok": "yargılarından hangileri doğrudur?",
+     "secenekler": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "cevap": "D",
+     "bicim": "Tip5a"
+    },
+    {
+     "govde": "Aşağıda bazı saf maddelerin kütleleri ve mol sayıları verilmiştir.",
+     "tablo": [
+      [
+       "Madde",
+       "Kütle (g)",
+       "Mol sayısı"
+      ],
+      [
+       "X",
+       "12",
+       "0,5"
+      ],
+      [
+       "Y",
+       "20",
+       "0,5"
+      ]
+     ],
+     "kok": "Tablodaki verilere göre X ve Y maddelerinin mol kütleleri (M_A) arasındaki ilişki aşağıdakilerden hangisidir?",
+     "secenekler": [
+      "M_X = M_Y",
+      "M_X > M_Y",
+      "M_Y = 2·M_X",
+      "M_Y = 5/3·M_X",
+      "M_X = 5/3·M_Y"
+     ],
+     "cevap": "D",
+     "bicim": "Tip5d · tablo"
+    }
+   ]
+  },
+  {
+   "kod": "Tip6",
+   "ad": "Deney Yorumlama",
+   "aile": "T02 (+T03 veri tablosu)",
+   "onay": "06.12.2026",
+   "tanim": "Düzenek görseli + deney metni; varsayılan tek soru. Sorunun odağına göre beş alt tip; seçenek biçimi serbest.",
+   "alt_bicimler": [
+    {
+     "kod": "Tip6a",
+     "ad": "Gözlem/Kanıt",
+     "secenek": "gözlem ↔ değişim/ilke"
+    },
+    {
+     "kod": "Tip6b",
+     "ad": "Hesap",
+     "secenek": "deney verisinden sayısal sonuç"
+    },
+    {
+     "kod": "Tip6c",
+     "ad": "Düzenek İşleyişi",
+     "secenek": "düzenekte ne olur"
+    },
+    {
+     "kod": "Tip6d",
+     "ad": "Sonuç/Çıkarım",
+     "secenek": "gözlemden madde/durum çıkarma"
+    },
+    {
+     "kod": "Tip6e",
+     "ad": "Bilimsel Süreç",
+     "secenek": "hipotez, değişkenler, karşılaştırma"
+    }
+   ],
+   "kaliplar": [
+    "… kimyasal değişime kanıt olarak aşağıdakilerden hangisi en uygundur?",
+    "Buna göre … kaç molardır?",
+    "Tablodaki veriler dikkate alındığında aşağıdaki ifadelerden hangisi yanlıştır?",
+    "Buna göre I. … II. … III. … yargılarından hangileri doğrudur / yanlıştır?",
+    "… etkisini incelemek için karşılaştırılması gereken … hangisidir?"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Soru sayısı",
+     "maddeler": [
+      "Varsayılan tek soru",
+      "Set yalnızca açıkça istenirse (Sınıf3/Sınıf4); sorular bağımsız"
+     ]
+    },
+    {
+     "baslik": "Deney metni",
+     "maddeler": [
+      "Sıra: kişi + amaç → düzenek/malzeme (kalın etiket) → işlem → gözlem/veri → (denklem)",
+      "Sonuç yorumu verilmez",
+      "Bilinmeyen terim metinde açıklanır"
+     ]
+    },
+    {
+     "baslik": "Görsel ve veri",
+     "maddeler": [
+      "Düzenek görseli zorunlu (koşullar tabloyla verildiyse aranmaz), parçalar etiketli, düzenekler numaralı",
+      "Ölçüm aletinin konumu öncüllerle tutarlı (termometre: buhar mı çözelti mi)",
+      "gorsel_tarifi zorunlu",
+      "Hesap doğrulama zorunlu; sabitler kökte"
+     ]
+    }
+   ],
+   "ornekler": [
+    {
+     "govde": "Elif, mermer (CaCO₃) ile HCl tepkimesinin hızını incelemek için üç deney yapıyor; balonların 1 dakikadaki şişmesini gözlüyor. 1. erlen: 5 g parça mermer + 50 mL 1 M HCl, 25 °C · 2. erlen: 5 g toz mermer + 50 mL 1 M HCl, 25 °C · 3. erlen: 5 g toz mermer + 50 mL 1 M HCl, 40 °C. Gözlem: şişme 3 > 2 > 1.",
+     "kok": "Yüzey alanının tepkime hızına etkisini incelemek için karşılaştırılması gereken erlenler ve bu karşılaştırmada sabit tutulan değişkenlerden biri aşağıdakilerden hangisidir?",
+     "secenekler": [
+      "1 ve 2 — Sıcaklık",
+      "1 ve 3 — Sıcaklık",
+      "2 ve 3 — Yüzey alanı",
+      "1 ve 2 — Yüzey alanı",
+      "1 ve 3 — Asit derişimi"
+     ],
+     "cevap": "A",
+     "bicim": "Tip6e"
+    }
+   ]
+  }
+ ],
+ "format_eslemesi": {
+  "Metin Temelli Çoktan Seçmeli": "Tip3a–3e, Tip3g (günlük hayat bağlamı → Tip1)",
+  "Metin Temelli Problem": "Tip3f",
+  "Görsel Destekli Çoktan Seçmeli": "Tip4",
+  "Şekil Yorumlama": "Tip4",
+  "Metin/Görsel Temelli Çoktan Seçmeli": "Tip4",
+  "Grafik Yorumlama": "Tip5 (grafik)",
+  "Tablo Yorumlama": "Tip5 (tablo)",
+  "Deney/Şekil Yorumlama": "Tip6",
+  "Kavram/örnek seçme": "Tip3h (görselliyse Tip4d)",
+  "İlişki/sıralama seçenekli": "Tip3i (grafikliyse Tip5d)",
+  "Neden/amaç": "Tip3j",
+  "Karar/en uygun tercih": "Tip3k",
+  "Sözel sütunlu": "Tip3l (görselliyse Tip4b, grafikliyse Tip5b)"
+ },
+ "test_yapisi": {
+  "onay": "06.12.2026",
+  "dayanak": "6 piyasa kitabı, 5.082 soru, 2.570 cevap anahtarı kaydı (Soru_Bankasi_Analizi.md)",
+  "ortak": [
+   {
+    "kod": "A1",
+    "kural": "Cevap harfi: N ≥ 10 her harf en az 1, en çok ⌈N/seçenek⌉+1; N 5–9 en az 4 farklı harf; havuzda her harf %20 ± 2, A en az %18",
+    "piyasa": "A %10–17"
+   },
+   {
+    "kod": "A2",
+    "kural": "Aynı harf ve aynı Tip art arda en çok 2 (Tip'i öğretmen seçtiyse aranmaz)",
+    "piyasa": "3–4'lü seriler"
+   },
+   {
+    "kod": "A3",
+    "kural": "Olumsuz kök test başına ≤ %25 (kitapta ≤ %15); art arda değil; ilk soru değil",
+    "piyasa": "%13–24"
+   },
+   {
+    "kod": "A4",
+    "kural": "Öncüllü (I-II-III) ≤ %40",
+    "piyasa": "%50–57"
+   },
+   {
+    "kod": "A5",
+    "kural": "N ≥ 8: en az 4 Tip; hiçbir Tip > %40; Tip3h en çok 2",
+    "piyasa": "düşük çeşitlilik"
+   },
+   {
+    "kod": "A6",
+    "kural": "N ≥ 8: en az 1 grafik/tablo ve 1 görsel/deney; bağlamsız ≤ %25",
+    "piyasa": "bağlamsız %13–34"
+   },
+   {
+    "kod": "A7",
+    "kural": "Zorluk 30/45/25 (üst düzey testte ve Konu Tarama'da 0/40/60; bir ÖÇ'nün ilk ve son testinde TK5); ilk 2 soru kolay/orta; son çeyrekte en az 1 zor; set içi kademeli",
+    "piyasa": "belirsiz"
+   },
+   {
+    "kod": "A8",
+    "kural": "Programın hesap istediği ÖÇ'de hesap ≥ %15",
+    "piyasa": "%5–17"
+   },
+   {
+    "kod": "A9",
+    "kural": "Her soruda ÖÇ, FBAB/KB, Tip, Sınıf, zorluk, cevap; test sonunda dağılım tablosu",
+    "piyasa": "yalnız denemede"
+   },
+   {
+    "kod": "A10",
+    "kural": "Cevap anahtarı; üretim sonrası A1–A3 otomatik denetim, ihlal varsa seçenek sırası karıştırılır (sıralı seçenekte soru yer değiştirir)",
+    "piyasa": ""
+   }
+  ],
+  "turler": [
+   {
+    "kod": "konu",
+    "ad": "Konu (ÖÇ) testi",
+    "sinif": "Sınıf1",
+    "n": "10–12",
+    "yapi": "Tek ÖÇ; sonda isteğe bağlı 1 mini set (2 soru, Sınıf3)"
+   },
+   {
+    "kod": "beceri_baglam",
+    "ad": "Beceri/Bağlam testi",
+    "sinif": "Sınıf3 / Sınıf4",
+    "n": "4–6 (tek set) ya da 8 (2 set × 4)",
+    "yapi": "1. set 3a, 2. set 3b ya da 4a/4b"
+   },
+   {
+    "kod": "tema",
+    "ad": "Tema testi",
+    "sinif": "Sınıf2",
+    "n": "10–12",
+    "yapi": "Birleştirici ≥ %50; her ÖÇ en az 1; en az 1 set"
+   },
+   {
+    "kod": "sarmal",
+    "ad": "Sarmal test",
+    "sinif": "Sınıf1 + Sınıf2",
+    "n": "8–10",
+    "yapi": "%60 güncel tema, %40 önceki temalar (her birinden ≥ 1); eski ÖÇ kendi derinliğinde"
+   },
+   {
+    "kod": "deneme",
+    "ad": "Branş denemesi",
+    "sinif": "Karma",
+    "n": "TYT 7 · AYT 13 · LGS Fen 20",
+    "yapi": "ÖÇ tekrarı D5'e göre; müfredat sırası; ≥ 4 FBAB (kapsamda o kadar yoksa hepsi); en çok 1 set (2 soru); konu–kazanım tablosu"
+   },
+   {
+    "kod": "yazili",
+    "ad": "Yazılı (OYSS)",
+    "sinif": "Sınıf5",
+    "n": "6–7 ana soru (senaryo varsa senaryodaki sayı) / 100 puan",
+    "yapi": "Sınıf5 kuralları"
+   }
+  ],
+  "test_motoru_eslemesi": {
+   "Konu (ÖÇ) testi": "TTür1",
+   "Beceri/Bağlam testi": "TTür2",
+   "Tema testi": "TTür3",
+   "Sarmal test": "TTür4",
+   "Üst Düzey Test": "TTür5 (yalnız Test Motoru)"
+  }
+ },
+ "etkinlik": {
+  "onay": "06.12.2026",
+  "dayanak": "107 kitap, 1.998 etkinlik (Etkinlik_Analizi.md); ayrıntı: Etkinlik_Katalogu.md",
+  "anatomi": [
+   "Künye: No, Adı, Amacı (ÖÇ süreç bileşeni; ESınıf1'de terimsiz), Süresi, çalışma biçimi ikonu",
+   "ÖÇ kodu + FBAB/KB kodu (zorunlu; piyasada 3/1998)",
+   "Güvenlik işaretleri (deneyde zorunlu)",
+   "Numaralı yönerge, eylem fiiliyle",
+   "Uyaran",
+   "Görevler ve yanıt alanı",
+   "Ölçme aracı (ESınıf4–6 zorunlu): 3 düzeyli dereceli puanlama; öz ve akran formu ESınıf5b'de, öz değerlendirme ESınıf6'da zorunlu",
+   "Öğretmen sürümü: beklenen yanıt, alternatifler, yanılgılar",
+   "Etkileşimli uzantı (isteğe bağlı)"
+  ],
+  "ortak_yasak": "Etkinliğe çoktan seçmeli soru konmaz (istisna ETip9b şifre kod kâğıdı).",
+  "calisma_bicimi": [
+   "Bireysel",
+   "Grup (3–6 kişi)",
+   "Deney"
+  ],
+  "siniflar": [
+   {
+    "kod": "ESınıf1",
+    "ad": "Keşif / Hazırlık",
+    "yer": "Konudan önce",
+    "kapsam": "1 ÖÇ + ön bilgi",
+    "sure": "5–10 dk",
+    "kurallar": [
+     "Konunun terimi metinde geçmez; gerçek olay/gözlem uyaranı",
+     "Görev sırası: gözlem → tahmin → gerekçe (→ günlük örnek)",
+     "Tahmin tablosu: Tahminim | Gerekçem | Konu sonunda doğru muydu? | Düzeltmem (geri dönüş zorunlu)",
+     "Puanlanmaz; öğretmen sürümünde 2–3 yanılgı ve çürütücü bilgi"
+    ],
+    "tipler": "ETip7a (varsayılan), 2a, 4a, 10b",
+    "demo": "Kış Sabahı Gelen Uyarı — KİM.10.1.9 · KB2.11 (lastik basıncı 2,4 → 2,1 bar)"
+   },
+   {
+    "kod": "ESınıf2",
+    "ad": "Yapılandırma",
+    "yer": "Konu sırasında",
+    "kapsam": "1 ÖÇ, süreç bileşenleri sırasıyla",
+    "sure": "20–40 dk",
+    "kurallar": [
+     "Kural metinde yok; öğrenci veriden çıkarır (tümdengelim hariç)",
+     "Akışı ÖÇ becerisi belirler (tümevarım / tümdengelim / veriye dayalı tahmin)",
+     "≥4 gerçek veri, örnek satır",
+     "Genelleme öğrencinin cümlesiyle; ≥2 yeni örnekle sınama zorunlu"
+    ],
+    "tipler": "ETip5a (varsayılan), 5c, 6a, 7a, 4b, 11a",
+    "demo": "İyonlar Hangi Düzene Uyuyor? — KİM.9.1.7 (a, b) · FBAB10"
+   },
+   {
+    "kod": "ESınıf3",
+    "ad": "Pekiştirme",
+    "yer": "Konu bitince",
+    "kapsam": "1 ÖÇ",
+    "sure": "10–15 dk (mini 5 dk)",
+    "kurallar": [
+     "2–3 görev, farklı ETip'ler (mini biçimde tek görev; sonraki iki kural aranmaz)",
+     "En az bir gerekçe/düzeltme görevi zorunlu",
+     "En az iki temsil düzeyi",
+     "Kendini denetleme önerilir; yanlış maddeler yanılgıya dayanır",
+     "Madde başına 1 puan"
+    ],
+    "tipler": "ETip1, 2, 3, 4, 5b, 6, 7a, 9, 11",
+    "demo": "Hangi Tepkime, Hangi İz? — KİM.10.1.3 (a) · FBAB1"
+   },
+   {
+    "kod": "ESınıf4",
+    "ad": "Deney / Gözlem",
+    "yer": "Laboratuvar",
+    "kapsam": "1 ÖÇ",
+    "sure": "40 dk (+ gözlem)",
+    "kurallar": [
+     "Bölüm sırası: künye → güvenlik → malzeme (grup başı) → hazırlık (hipotez, değişkenler; deney tasarlatan, araştırma planlatan ya da hipotez kurduran ÖÇ'de öğrenci yazar) → hazır basamaklar → veri tablosu → sonuç → atık",
+     "Tehlikeli madde öğrenci elinde değil (gösteri/video)",
+     "Alternatif yol zorunlu (video/simülasyon/veri seti)",
+     "4–5 ölçütlü dereceli puanlama"
+    ],
+    "tipler": "ETip8 (varsayılan), 5b, 6a, 7c, 11b",
+    "demo": "Balonlar Neden Farklı Hızda Söner? — KİM.10.1.11 (a, b) · FBAB7"
+   },
+   {
+    "kod": "ESınıf5a",
+    "ad": "Bağlam / Problem / Karar",
+    "yer": "Konu sonu, tema",
+    "kapsam": "1–2+ ÖÇ",
+    "sure": "30–40 dk",
+    "kurallar": [
+     "Başka disiplin bilgisi yalnız kart/metin verisi",
+     "3–5 kanıt kartı, aynı şablon; biri yanıltıcı ama gerçek",
+     "Akış: veri/hesap → ölçüt → sınama → karar (iddia–kanıt–gerekçe) → kararın sınırı",
+     "Tek savunulabilir karar; sağlık/güvenlikte 'tavsiye değildir' notu",
+     "Dereceli puanlama"
+    ],
+    "tipler": "ETip7b (varsayılan), 5b, 10a, 10b, 4a",
+    "demo": "Eczanede Bir Karar — KİM.10.1.7 (a, b, c) · FBAB12 (Mg(OH)₂, 2 tablet)"
+   },
+   {
+    "kod": "ESınıf5b",
+    "ad": "Proje / Performans Görevi",
+    "yer": "1–3 hafta",
+    "kapsam": "ÖÇ'nün bütün süreç bileşenleri",
+    "sure": "1–3 hafta",
+    "kurallar": [
+     "Süreç bileşenleri tarihli aşamalara dönüşür",
+     "Ürün ölçütleri önceden; ≥2 güvenilir kaynak",
+     "Öğrenci ürünleri açmaz/karıştırmaz",
+     "Rubrik + öz + akran formu; görev dağılımı"
+    ],
+    "tipler": "ETip10c (varsayılan), 4a, 7a",
+    "demo": "Evimin Kimyasal Güvenlik Rehberi — KİM.9.1.2 (a–d) · KB3.2"
+   },
+   {
+    "kod": "ESınıf6",
+    "ad": "Bütünleştirme / Değerlendirme",
+    "yer": "Bölüm/tema sonu",
+    "kapsam": "Bölüm/tema ÖÇ'leri",
+    "sure": "30–40 dk",
+    "kurallar": [
+     "Her ÖÇ en az bir görevde",
+     "Sıra: bağlantı (kavram haritası) → tanılama (D/Y+düzelt) → birleştirici (≥2 ÖÇ) → öz değerlendirme → çıkış bileti",
+     "D/Y dengesi %40–60",
+     "Telafi rehberi: her yanlış ilgili ÖÇ'ye"
+    ],
+    "tipler": "ETip1c, 2b, 2c, 3, 5b, 7a, 9",
+    "demo": "Atomdan Periyodik Tabloya: Toparlanma — KİM.9.1.3–9.1.8 · FBAB8"
+   }
+  ],
+  "tipler": [
+   {
+    "kod": "ETip1",
+    "ad": "Boşluk Doldurma",
+    "alt": [
+     "1a Havuzlu (boşluk+2 öğe)",
+     "1b Havuzsuz",
+     "1c Şema boşluğu"
+    ],
+    "kural": "Boşluk anahtar kavram; cümle başına ≤1; 5–8 madde",
+    "ornek": "…atom yarıçapı genellikle ……… (azalır)"
+   },
+   {
+    "kod": "ETip2",
+    "ad": "Doğru/Yanlış",
+    "alt": [
+     "2a Liste",
+     "2b Yanlışı düzelt",
+     "2c Tanılayıcı dallanmış ağaç (3/7 yargı)"
+    ],
+    "kural": "Tek yargı; D %40–60; yanlışlar yanılgıya dayanır; 2b'de doğru maddede de bir sözcük altı çizilir",
+    "ornek": "I D → II Y → Çıkış 2"
+   },
+   {
+    "kod": "ETip3",
+    "ad": "Eşleştirme",
+    "alt": [
+     "3a Numara–harf ızgarası",
+     "3b Görsel–kavram",
+     "3c Sembol–model"
+    ],
+    "kural": "Sol 4–6, sağ +1; homojen; birebir",
+    "ornek": "GHS piktogramı ↔ anlamı"
+   },
+   {
+    "kod": "ETip4",
+    "ad": "Sınıflandırma / İşaretleme",
+    "alt": [
+     "4a ✓ matrisi",
+     "4b Görsel kartla gruplama",
+     "4c Venn / kutu"
+    ],
+    "kural": "Ölçüt yönergede açık (ESınıf2'de öğrenci bulur)",
+    "ornek": "Fiziksel / kimyasal değişim kartları"
+   },
+   {
+    "kod": "ETip5",
+    "ad": "Tablo Tamamlama",
+    "alt": [
+     "5a Örnek satırlı",
+     "5b Hesap tablosu",
+     "5c Zaman çizelgeli"
+    ],
+    "kural": "Birim başlıkta; hesap doğrulama zorunlu",
+    "ornek": "CO₂ 88 g → 2 mol → 1,204·10²⁴"
+   },
+   {
+    "kod": "ETip6",
+    "ad": "Çizim / Model / Grafik",
+    "alt": [
+     "6a Grafik çiz",
+     "6b Tanecik/molekül modeli",
+     "6c Lewis/orbital şeması"
+    ],
+    "kural": "Eksen/lejant hazır; 5–10 gerçek veri; yorum sorusu",
+    "ornek": "P–V verisi; ters orantı (P·V = sabit)"
+   },
+   {
+    "kod": "ETip7",
+    "ad": "Veri / Kanıt Yorumlama",
+    "alt": [
+     "7a Uyaran + açık uçlu",
+     "7b Kanıt kartları",
+     "7c Deney düzeneği soruları"
+    ],
+    "kural": "Sorular uyaransız yanıtlanamaz; iddia–kanıt–gerekçe",
+    "ornek": "Na₂CO₃ + HCl düzeneği, kireç suyu"
+   },
+   {
+    "kod": "ETip8",
+    "ad": "Deney Föyü",
+    "alt": [
+     "8a Gösteri",
+     "8b Grup deneyi",
+     "8c Mikro ölçek / ev deneyi"
+    ],
+    "kural": "ESınıf4 bölüm sırası ve güvenlik kuralları",
+    "ornek": "Balon efüzyon deneyi"
+   },
+   {
+    "kod": "ETip9",
+    "ad": "Oyunlaştırılmış",
+    "alt": [
+     "9a Bulmaca",
+     "9b Şifre/kod",
+     "9c Etaplı oyun",
+     "9d Kelime avı"
+    ],
+    "kural": "Etkinlikte ≤1 oyun; veri gerçekçi",
+    "ornek": "₉F → şifre 972"
+   },
+   {
+    "kod": "ETip10",
+    "ad": "Tartışma / Argüman / Ürün",
+    "alt": [
+     "10a Grup tartışması",
+     "10b Görüş + gerekçe",
+     "10c Araştırma / poster / sunum"
+    ],
+    "kural": "Kanıt kimyasal; ürün ölçütleri önceden; rubrik",
+    "ornek": "Çamaşır suyu + kireç çözücü → Cl₂"
+   },
+   {
+    "kod": "ETip11",
+    "ad": "Sıralama / Akış",
+    "alt": [
+     "11a Kronoloji",
+     "11b İşlem basamağı",
+     "11c Akış şeması"
+    ],
+    "kural": "Tek doğru sıra; güvenlik basamağı dahil",
+    "ornek": "250 mL 0,1 M NaCl: 1,46 g"
+   }
+  ]
+ },
+ "deneme": {
+  "onay": "06.12.2026",
+  "dayanak": "Kullanıcı tanımı · MEB ODSGM 2026-2027 1. dönem konu-soru dağılım tabloları (Kimya 9–12) · LGS dağılımı · ÖSYM YKS yapısı (2028 ve sonrası için kullanıcı teyitli) · Kimya programı ders saatleri · Ayrıntı: Deneme_Katalogu.md",
+  "turler": [
+   {
+    "kod": "DTür1",
+    "ad": "Konu Denemesi",
+    "kapsam": "Yalnız o konu (içerik çerçevesi)",
+    "zaman": "Konu bitince",
+    "kurallar": [
+     "Konunun her ÖÇ'si 7'lik blokta en az 1 kez (ÖÇ > 7 ise kitaba dağıtılır)",
+     "Soru payı ÖÇ ders saati ağırlığıyla; ÖÇ başına soru sınırı yok (farklı süreç bileşenleri sorulur)",
+     "Kitap: konu başına 2–4 deneme + Konu Tarama"
+    ],
+    "profiller": "TYT · AYT · LGS"
+   },
+   {
+    "kod": "DTür2",
+    "ad": "Gelişim İzleme Sınavı (GİS)",
+    "kapsam": "Sarmal: işlenen konu + öncesindeki bütün konular (önceki sınıflar dahil)",
+    "zaman": "GİS-1 1D-1Y öncesi · GİS-2 dönem sonu · GİS-3 2D-1Y öncesi · GİS-4 yıl sonu",
+    "kurallar": [
+     "Dağılım = tam YKS konu paylarının işlenen konulara yeniden ölçeklenmiş hâli; güncel konuya ek ağırlık yok",
+     "Konu ağırlığı = tema ders saati × konu ÖÇ / tema ÖÇ; yarım konu işlenen ÖÇ oranıyla",
+     "Yuvarlama: en büyük kalan; kitap genelinde paylar korunur (rotasyon)",
+     "AYT'de 9–10 ön koşul havuzu sabit 2 soru, kalan 11 soru 11–12 konularına",
+     "İlk GİS en az 2 konu ya da 5 ÖÇ (11. sınıfta 6) sonra; ÖÇ başına en çok 2 soru",
+     "Hesap oranı (A8) kitap genelinde (D13)"
+    ],
+    "profiller": "TYT · AYT · LGS"
+   },
+   {
+    "kod": "DTür3",
+    "ad": "OYSS Hazırlık",
+    "kapsam": "MEB ortak yazılı senaryolarındaki ÖÇ'ler",
+    "zaman": "1D-1Y · 1D-2Y · 2D-1Y · 2D-2Y öncesi",
+    "kurallar": [
+     "Her senaryo için bir prova yazılı; kitapçık tüm senaryoları içerir",
+     "Soru sayısı = senaryo toplamı (kimyada 5–9), 100 puan",
+     "Sınıf5 (Yazılı) kuralları: ÖÇ–Soru–Beceri tablosu, puanlama anahtarı, kısmi puan",
+     "Aynı ÖÇ'ye 2–3 soru düşerse farklı Tip ve bağlam",
+     "12. sınıf 2026-27 tablosu eski kazanım kodlarıyla; aynen kullanılır"
+    ],
+    "profiller": "OYSS"
+   },
+   {
+    "kod": "DTür4",
+    "ad": "ÖSYM / Merkezî Sınav Denemesi",
+    "kapsam": "Sınavın tam formatı ya da branş bölümü",
+    "zaman": "Dönem içi, tatil, mezun",
+    "kurallar": [
+     "Dağılım ÖSYM/MEB tablosuyla birebir",
+     "9–11: işlenen ÖÇ'ler; 12 ve mezun: tam müfredat",
+     "Kimya şablonu = GİS tablosunun 'yıl sonu' satırı (AYT şablonu 12. sınıf ve mezun için)",
+     "Sorular iki sütun; kapak (ÖSYM sırasıyla) ve optik form istenirse ayrı sayfa"
+    ],
+    "profiller": "TYT · AYT · LGS"
+   }
+  ],
+  "profiller": [
+   {
+    "kod": "P-TYT",
+    "kime": "9–10. sınıf (ve TYT'ye hazırlanan 11–12/mezun)",
+    "blok": "Kimya 7",
+    "secenek": "5 (A–E)",
+    "net": "4Y = 1D",
+    "sure": "≈1,4 dk/soru → 7 soru 10 dk"
+   },
+   {
+    "kod": "P-AYT",
+    "kime": "11–12. sınıf / mezun",
+    "blok": "Kimya 13",
+    "secenek": "5 (A–E)",
+    "net": "4Y = 1D",
+    "sure": "≈1,1 dk/soru → 13 soru 15 dk"
+   },
+   {
+    "kod": "P-LGS",
+    "kime": "8. sınıf (5–7 LGS tarzı)",
+    "blok": "Fen 20",
+    "secenek": "4 (A–D)",
+    "net": "3Y = 1D",
+    "sure": "2 dk/soru → 20 soru 40 dk"
+   },
+   {
+    "kod": "P-OYSS",
+    "kime": "9–12 okul yazılısı",
+    "blok": "Senaryo: 5–9 soru / 100 puan",
+    "secenek": "Açık uçlu ya da kısa cevaplı",
+    "net": "Puan",
+    "sure": "40 dk"
+   },
+   {
+    "kod": "P-OLİ1",
+    "kime": "Olimpiyat sınıfı: Hazırlık, 9, 10, 11 (TÜBİTAK 1. Aşama)",
+    "blok": "Tam 32 · mini 16",
+    "secenek": "5 (A–E)",
+    "net": "Çağrıda yok; yıllık duyurudan doğrula",
+    "sure": "≈3 dk/soru → 32 soru 100 dk, 16 soru 50 dk; hesap makinesi serbest",
+    "hesap_yasagi": false,
+    "kapsam": "brans/olimpiyat",
+    "onay": "09.12.2026"
+   },
+   {
+    "kod": "P-OLİ2",
+    "kime": "Olimpiyat 2. Aşama hazırlığı",
+    "blok": "Çok adımlı problem",
+    "secenek": "Açık uçlu",
+    "net": "Kısmi puan",
+    "sure": "20–30 dk/problem",
+    "hesap_yasagi": false,
+    "kapsam": "brans/olimpiyat",
+    "onay": "09.12.2026"
+   }
+  ],
+  "tam_dagilim": [
+   {
+    "sinav": "TYT",
+    "toplam": "120 soru · 165 dk",
+    "dagilim": "Türkçe 40 · Sosyal 20 (Tarih 5, Coğrafya 5, Felsefe 5, Din 5) · Temel Matematik 40 · Fen 20 (Fizik 7, Kimya 7, Biyoloji 6)",
+    "gecerlilik": "2028 ve sonrası (teyitli)"
+   },
+   {
+    "sinav": "AYT",
+    "toplam": "160 soru · 180 dk",
+    "dagilim": "Matematik 40 · Fen 40 (Fizik 14, Kimya 13, Biyoloji 13) · TDE-Sos1 40 (Edebiyat 24, Tarih-1 10, Coğrafya-1 6) · Sos2 40 (Tarih-2 11, Coğrafya-2 11, Felsefe grubu 12, Din 6)",
+    "gecerlilik": "2028 ve sonrası (teyitli)"
+   },
+   {
+    "sinav": "LGS",
+    "toplam": "90 soru · 75 + 80 dk",
+    "dagilim": "Sözel 50: Türkçe 20, İnkılap 10, Din 10, Yabancı Dil 10 · Sayısal 40: Matematik 20, Fen 20"
+   }
+  ],
+  "konu_paylari": {
+   "TYT_kimya_7": [
+    [
+     "K1 Kimya Hayattır",
+     "9.1.1–2",
+     0.28,
+     5.5
+    ],
+    [
+     "K2 Atomdan Periyodik Tabloya",
+     "9.1.3–8",
+     0.85,
+     16.5
+    ],
+    [
+     "K3 Etkileşimler",
+     "9.2.1–6",
+     0.9,
+     17.5385
+    ],
+    [
+     "K4 Etkileşimden Maddeye",
+     "9.2.7–13",
+     1.05,
+     20.4615
+    ],
+    [
+     "K5 Nanoparçacıklar ve Ekolojik Sürd.",
+     "9.3.1–2",
+     0.41,
+     8
+    ],
+    [
+     "K6 Kimyasal Tepkimeler",
+     "10.1.1–7",
+     1.05,
+     20.3636
+    ],
+    [
+     "K7 Gazlar",
+     "10.1.8–11",
+     0.6,
+     11.6364
+    ],
+    [
+     "K8 Çözeltiler",
+     "10.2.1–8",
+     1.34,
+     26
+    ],
+    [
+     "K9 Yeşil Kimya, Çevresel ve Ekolojik Sürd.",
+     "10.3.1–2",
+     0.51,
+     10
+    ]
+   ],
+   "AYT_kimya_13": [
+    [
+     "Ön koşul havuzu (9–10)",
+     "Gazlar, Çözeltiler, Orbital/Periyodik",
+     2.0,
+     null
+    ],
+    [
+     "A1 Enerji",
+     "11.1.1–4",
+     0.96,
+     24
+    ],
+    [
+     "A2 Tepkimelerde Hız",
+     "11.1.5–8",
+     0.96,
+     24
+    ],
+    [
+     "A3 Denge",
+     "11.2.1–5",
+     1.0,
+     25
+    ],
+    [
+     "A4 Asit ve Baz Çözeltilerinde Denge",
+     "11.2.6–12",
+     1.39,
+     35
+    ],
+    [
+     "A5 Çözünürlük Dengesi",
+     "11.2.13–14",
+     0.4,
+     10
+    ],
+    [
+     "A6 Nanoteknoloji ve Sürd.",
+     "11.3.1–3",
+     0.8,
+     20
+    ],
+    [
+     "A7 Redoks Tepkimeleri",
+     "12.1.1–2",
+     0.43,
+     10.6667
+    ],
+    [
+     "A8 Elektrokimyasal Hücreler",
+     "12.1.3–9",
+     1.49,
+     37.3333
+    ],
+    [
+     "A9 Organik Kimyaya Giriş",
+     "12.2.1–3",
+     0.7,
+     17.5
+    ],
+    [
+     "A10 Organik Bileşikler",
+     "12.2.4–12",
+     2.09,
+     52.5
+    ],
+    [
+     "A11 Nanobilim, Yeşil Kimya, Sürd.",
+     "12.3.1–3",
+     0.8,
+     20
+    ]
+   ]
+  },
+  "gis_ornek": [
+   [
+    "9. sınıf, K4 bitti",
+    "K1 1 · K2 2 · K3 2 · K4 2"
+   ],
+   [
+    "10. sınıf, K6'nın 5/7'si",
+    "K2 1 · K3 2 · K4 2 · K5 1 · K6 1"
+   ],
+   [
+    "10. sınıf, K8 bitti",
+    "K2 1 · K3 1 · K4 1 · K5 1 · K6 1 · K7 1 · K8 1"
+   ],
+   [
+    "Yıl sonu = tam TYT",
+    "K2 1 · K3 1 · K4 1 · K6 1 · K7 1 · K8 1 · K9 1 (K1, K5 rotasyon)"
+   ],
+   [
+    "11. sınıf, A5 bitti (AYT)",
+    "Ön k. 2 · A1 2 · A2 2 · A3 3 · A4 3 · A5 1"
+   ]
+  ],
+  "ortak": [
+   [
+    "D1",
+    "Soru sayısı profilden gelir, değiştirilmez; sığmazsa sayfa eklenir (öğretmen başka sayı isterse 'öğretmen tercihi')"
+   ],
+   [
+    "D2",
+    "Süre profil oranıyla; öğretmen bölümünde (kapak istenirse kapakta da)"
+   ],
+   [
+    "D3",
+    "Seçenek: TYT/AYT 5, LGS 4, OYSS yok"
+   ],
+   [
+    "D4",
+    "Kapsam türün kuralına uyar; kapsam dışı ÖÇ yok"
+   ],
+   [
+    "D5",
+    "ÖÇ tekrarı: 7'likte en çok 1 (zorunluysa 2); 13 ve 20'likte en çok 2; konu denemesinde sınır yok"
+   ],
+   [
+    "D6",
+    "Test Yapısı A1–A10 geçerli; harf dengesi kitap genelinde %20±2 (LGS %25±2); denemede aynı harf ≤2 (13'lükte 3, 20'likte 6), seri yok"
+   ],
+   [
+    "D7",
+    "Müfredat sırası; tam denemede ÖSYM test sırası"
+   ],
+   [
+    "D8",
+    "Zorluk 30/45/25 (Konu Tarama'da 0/40/60); ilk soru kolay/orta, son ikiden biri zor"
+   ],
+   [
+    "D9",
+    "Kitapta bağlam/kök tekrarı yok; kapsamdaki ÖÇ'lerin %100'ü sorulur"
+   ],
+   [
+    "D10",
+    "Cevap anahtarı + kazanım dağılım tablosu yalnız öğretmen sayfasında; kapak ve optik istenirse ayrı sayfa"
+   ],
+   [
+    "D11",
+    "Bağlam paylaşan set en çok 1 (2 soru)"
+   ],
+   [
+    "D12",
+    "Karne: net, ÖÇ bazında D/Y/B, tekrar listesi"
+   ],
+   [
+    "D13",
+    "GİS'te hesap oranı (A8) kitap genelinde denetlenir"
+   ]
+  ],
+  "parametreler": "deneme_turu: konu|gis|oyss|osym · profil: TYT|AYT|LGS|OYSS · sinif: 5–12|mezun · kapsam_bitis · konu · yazili: 1D1Y|1D2Y|2D1Y|2D2Y · senaryo · bicim: brans|tam · adet",
+  "demolar": [
+   [
+    "DTür2 · P-TYT",
+    "10. Sınıf GİS-1 (kapsam 10.1.5'e kadar), 7 soru tam yazılı; cevaplar B C B D A E A"
+   ],
+   [
+    "DTür1 · P-TYT",
+    "10. Sınıf Gazlar konu denemesi planı (10.1.8–11)"
+   ],
+   [
+    "DTür3 · P-OYSS",
+    "9. Sınıf 1D-1Y hazırlık kitapçığı: 5 senaryo → 5 prova yazılı"
+   ],
+   [
+    "DTür4 · P-TYT",
+    "10. Sınıf tam TYT denemesi (2. dönem), kimya 7 YKS uyarlamalı"
+   ]
+  ]
+ },
+ "motorlari_egit": {
+  "onay": "06.12.2026",
+  "amac": "Öğrenciye değil motorlara öğretir: yüklenen kaynaklardan soru, etkinlik ve deneme motorlarını (ve skill'lerini) geliştirir; onaylı çerçeveyi bozmaz.",
+  "durumlar": [
+   [
+    "Ö1",
+    "Kimyaya yeni doküman",
+    "Derinleştirme: eksenlere eşle, oranları güncelle, yeni alt biçim/kural eki öner"
+   ],
+   [
+    "Ö2",
+    "Başka branştan örnek",
+    "Branş uyarlaması: kimya çerçevesi şablon, farklar kaynaktan öğrenilir (🟡 → 🟢)"
+   ],
+   [
+    "Ö3",
+    "Örneksiz branş",
+    "Aktarım: kimya becerileri branş programına uygulanır; çıktılar 'aktarım' etiketli (🟡)"
+   ]
+  ],
+  "guven": [
+   [
+    "🟢",
+    "Doğrulandı",
+    "Branş örneğiyle sınandı"
+   ],
+   [
+    "🟡",
+    "Aktarım",
+    "Kimyadan taşındı, sınanmadı"
+   ],
+   [
+    "⚪",
+    "Taslak",
+    "Onay bekliyor"
+   ]
+  ],
+  "katmanlar": [
+   [
+    "K0",
+    "Çekirdek",
+    "Eksenler, kodlama, anatomi, onay akışı, temel yasaklar",
+    "Yalnız açık onayla (⚠ Çekirdek değişikliği)"
+   ],
+   [
+    "K1",
+    "Parametre",
+    "Oranlar, sınırlar, konu payları, süreler, piyasa sütunları",
+    "Veriyle ayarlanır, önce/sonra gösterilir, toplu onay"
+   ],
+   [
+    "K2",
+    "Uzantı",
+    "Yeni alt biçim, uyaran, kural eki, ETip alt biçimi, demo",
+    "Eklenir, eskisi silinmez, toplu onay"
+   ],
+   [
+    "K3",
+    "Branş profili",
+    "ÖÇ, beceri kodları, konu ağırlıkları, sınav payı, uyarlamalar",
+    "Branş kaynağı geldikçe büyür"
+   ]
+  ],
+  "koruma": [
+   [
+    "KK1",
+    "Onaylı kural sessizce değişmez; her değişiklik öğrenme raporunda"
+   ],
+   [
+    "KK2",
+    "Eklenen eskiyi silmez; eski kural arşive iner"
+   ],
+   [
+    "KK3",
+    "Her kural ve oranın kaynak izi var"
+   ],
+   [
+    "KK4",
+    "Çelişkide: resmî > onaylı standart > piyasa çoğunluğu > tek piyasa kaynağı"
+   ],
+   [
+    "KK5",
+    "Piyasa hatası kurala dönüşmez, tashih listesine girer"
+   ]
+  ],
+  "akis": [
+   "Yükle ve künye (ders, sınıf, kaynak türü, resmî/piyasa)",
+   "Ayrıştır (metin+görsel, parçala, tekrar ayıkla)",
+   "Eşle (eksenlere sınıfla; eşlenemeyen → aday)",
+   "Karşılaştır (sapma, boşluk, tashih)",
+   "Öğrenme raporu (kanıt, örnek sayısı, katman, etki)",
+   "Onay → işle (katalog, JSON, kart, skill; sürüm + günlük)"
+  ],
+  "esikler": [
+   [
+    "Yeni alt biçim/uyaran (K2)",
+    "≥2 kaynak ve ≥5 örnek ya da 1 resmî kaynak"
+   ],
+   [
+    "Oran değişikliği (K1)",
+    "≥3 kaynak ortalaması ±5 puan sapıyor, resmîyle çelişmiyor"
+   ],
+   [
+    "Çekirdek (K0)",
+    "Resmî kaynak gerektiriyorsa ya da kullanıcı açıkça isterse; ikisinde de ayrıca onay sorulur"
+   ],
+   [
+    "Tashih",
+    "Tek örnek yeter; doğrulama zorunlu"
+   ]
+  ],
+  "aktarim": [
+   [
+    "Eksenler (Sınıf/Tip, ESınıf/ETip, DTür)",
+    "Aynen",
+    ""
+   ],
+   [
+    "A1–A3, A9–A10",
+    "Aynen",
+    ""
+   ],
+   [
+    "A8 hesap ≥%15",
+    "Uyarla",
+    "Mat/fizikte işlem oranı; Türkçe/tarihte metin/belge uyaranı oranı 🟡"
+   ],
+   [
+    "FBAB",
+    "Uyarla",
+    "Fizik/biyolojide ortak; diğer derslerde o dersin alan becerileri"
+   ],
+   [
+    "Tip6 / ETip8 deney",
+    "Uyarla",
+    "Tarih/coğrafya: belge/harita föyü; Türkçe: metin inceleme föyü 🟡"
+   ],
+   [
+    "G/TB uyaranlar",
+    "Uyarla",
+    "Harita, zaman çizelgesi, metin, geometrik şekil adayları 🟡"
+   ],
+   [
+    "GİS YKS formülü",
+    "Aynen",
+    "Konu ağırlıkları branş programından"
+   ],
+   [
+    "DTür4 dağılım",
+    "Aynen",
+    "Branş payı (ör. Fizik TYT 7, AYT 14)"
+   ],
+   [
+    "OYSS senaryo",
+    "Aynen",
+    "Branş MEB tablosu yüklenince"
+   ],
+   [
+    "Doğruluk kontrolleri",
+    "Yeniden",
+    "Her branşa ayrı liste"
+   ]
+  ],
+  "rapor_sablonu": [
+   "Eşleme özeti",
+   "Sapma tablosu",
+   "Öneriler (Ekle/Ayarla/Uyar/Tashih/Aktar · katman · kanıt · etki)",
+   "Tashih listesi",
+   "Değişmeyenler ve gerekçe",
+   "Onay sorusu (K0 ayrı)"
+  ],
+  "brans_profilleri": [
+   [
+    "Kimya",
+    "🟢",
+    "brans/kimya.json"
+   ]
+  ],
+  "gunluk": "Ogrenme_Gunlugu.md",
+  "skiller": [
+   "soru-motoru",
+   "etkinlik-motoru",
+   "deneme-motoru",
+   "test-motoru",
+   "motorlari-egit"
+  ]
+ },
+ "test_motoru": {
+  "onay": "06.12.2026",
+  "amac": "Tek test ve test kitabı (soru bankası): hangi test, hangi sırayla, kaç soruyla, kitabın neresinde. Soruyu soru-motoru standartları yazar.",
+  "dayanak": "Test_Yapisi_Standardi A1–A10 · Soru_Bankasi_Analizi (6 kitap, 5.082 soru) · Kimya programı ders saatleri · Ayrıntı: Test_Motoru_Katalogu.md",
+  "sinir": "Deneme ve yazılı hazırlık deneme motorunda; test kitabı yalnız bağlantı verir.",
+  "turler": [
+   {
+    "kod": "TTür1",
+    "ad": "Öğrenme Testi (ÖÇ testi)",
+    "sinif": "Sınıf1 (+ Sınıf3 mini set)",
+    "soru": "10–12",
+    "kapsam": "Tek ÖÇ; sonda mini set (2 soru)",
+    "esleme": "Test Yapısı 'Konu testi'"
+   },
+   {
+    "kod": "TTür2",
+    "ad": "Beceri / Bağlam Testi",
+    "sinif": "Sınıf3 / Sınıf4",
+    "soru": "4–6 (tek set) ya da 8 (2 set × 4)",
+    "kapsam": "1. set otantik bağlam (3a), 2. set veri uyaranı (3b) ya da 4a/4b"
+   },
+   {
+    "kod": "TTür3",
+    "ad": "Bölüm / Tema Testi",
+    "sinif": "Sınıf2 (+ Sınıf4 set)",
+    "soru": "10–12",
+    "kapsam": "Her ÖÇ en az 1 kez; birleştirici ≥ %50; en az 1 set"
+   },
+   {
+    "kod": "TTür4",
+    "ad": "Sarmal Test",
+    "sinif": "Sınıf1 + Sınıf2",
+    "soru": "8–10",
+    "kapsam": "%60 güncel tema, %40 önceki temalar; önceki her temadan en az 1"
+   },
+   {
+    "kod": "TTür5",
+    "ad": "Üst Düzey Test",
+    "sinif": "Sınıf4 + Sınıf2",
+    "soru": "6–8",
+    "kapsam": "Bölüm ya da tema; zorluk 0/40/60; Tip3k/Tip6/çoklu uyaran ≥ %50; her tema sonunda 1"
+   }
+  ],
+  "profiller": [
+   {
+    "kod": "KP-Okul",
+    "kime": "9–12 okul kitabı",
+    "secenek": 5,
+    "sure_dk": 1.5,
+    "not": "Sınıf5 yazılıya hazırlık sayfası isteğe bağlı"
+   },
+   {
+    "kod": "KP-TYT",
+    "kime": "9–10 ÖÇ, TYT hazırlık",
+    "secenek": 5,
+    "sure_dk": 1.4,
+    "not": "Kitap sonunda deneme bağlantısı"
+   },
+   {
+    "kod": "KP-AYT",
+    "kime": "11–12 + 9–10 ön koşul",
+    "secenek": 5,
+    "sure_dk": 1.1,
+    "not": "Kitap sonunda ön koşul tarama"
+   },
+   {
+    "kod": "KP-LGS",
+    "kime": "5–8. sınıf",
+    "secenek": 4,
+    "sure_dk": 2.0,
+    "not": "Harf dengesi %25 ± 2"
+   }
+  ],
+  "kitap_akisi": [
+   "Tema → Bölüm → ÖÇ sırası",
+   "ÖÇ başına TTür1 × kᵢ",
+   "Bölüm sonu: TTür2 × 1 + TTür3 bölüm testi × 1",
+   "Tema sonu: TTür3 tema testi + TTür5 × 1 + TTür4 sarmal (2. temadan itibaren)",
+   "Kitap sonu → deneme motoru (DTür1–4)"
+  ],
+  "k_formulu": "kᵢ = max(1, round(ÖÇ saati / 3)); ÖÇ saati = tema ders saati / temadaki ÖÇ; hesap ya da çok yasa içeren ÖÇ'ye +1 (gerekçeli)",
+  "kurallar": [
+   {
+    "kod": "TK1",
+    "kural": "Kapsam: kitaptaki ÖÇ'lerin %100'ü en az bir öğrenme testinde; sonraki ÖÇ yok; sarmal yalnız geriye bakar"
+   },
+   {
+    "kod": "TK2",
+    "kural": "Test künyesi: basılı sayfada onaylı başlık; soru sayısı, süre ve zorluk öğretmen bölümünde"
+   },
+   {
+    "kod": "TK3",
+    "kural": "Her test A1–A10; kitap genelinde harf %20 ± 2 (LGS %25 ± 2), A ≥ %18, hiçbir Tip > %30, öncüllü ≤ %40, olumsuz ≤ %15"
+   },
+   {
+    "kod": "TK4",
+    "kural": "Aynı bağlam, veri seti ya da kök–sayı kombinasyonu kitapta tekrar etmez; etkinlik ve deneme demolarıyla çakışmaz"
+   },
+   {
+    "kod": "TK5",
+    "kural": "ÖÇ içi zorluk eğrisi: ilk test 40/45/15, son test 20/45/35 (A7'nin istisnası; tek testli ÖÇ'de yok); kitap ortalaması 30/45/25"
+   },
+   {
+    "kod": "TK6",
+    "kural": "Kitap geneli uyaran: grafik/tablo ≥ %20, görsel/deney ≥ %15, bağlamsız ≤ %25"
+   },
+   {
+    "kod": "TK7",
+    "kural": "Sayfa: 9–12 soru 2 sayfa, 4–8 soru 1 sayfa; iki sütun; set sağ sütun ya da tam sayfa (2 setli beceri testi ve üst düzey test 2 sayfa)"
+   },
+   {
+    "kod": "TK8",
+    "kural": "Cevap anahtarı test altında (Okul) ya da kitap sonunda (TYT/AYT); kitap sonunda kazanım dağılım tablosu"
+   },
+   {
+    "kod": "TK9",
+    "kural": "Her soruya çözüm notu ve çeldirici gerekçesi; karekod alanı"
+   },
+   {
+    "kod": "TK10",
+    "kural": "Karne: ÖÇ bazında D/Y/B; sarmalda düşen eski ÖÇ'ler için tekrar listesi"
+   }
+  ],
+  "dagilim_modlari": {
+   "betik": "araclar/test_plan.py",
+   "modlar": [
+    {
+     "kod": "Mod-O",
+     "ad": "Otomatik (varsayılan)",
+     "girdi": "Yalnız soru sayısı (+ tür, ÖÇ)",
+     "cikti": "Set, Soru Sınıfı, uyaran, kök biçimi, Tip, zorluk dağılımı öğrenilmiş oranlardan"
+    },
+    {
+     "kod": "Mod-S",
+     "ad": "Öğretmen seçimli",
+     "girdi": "Tip / sınıf-set / uyaran / biçim / zorluk sayıları (kısmi olabilir)",
+     "cikti": "Seçilen sayılar aynen; kalan Mod-O ile; oran ihlali '⚠ öğretmen tercihi'"
+    }
+   ],
+   "varsayilan_oranlar_ttur1": {
+    "set": 0.25,
+    "uyaran": {
+     "bağlamsız": 0.2,
+     "metin": 0.25,
+     "görsel": 0.15,
+     "deney": 0.15,
+     "grafik": 0.125,
+     "tablo": 0.125
+    },
+    "onculu": 0.3,
+    "olumsuz": 0.15,
+    "hesap": 0.2,
+    "zorluk": "30/45/25"
+   },
+   "tur_farklari": {
+    "TTür2": "set %100 (4–6 soruluk tek set ya da 4 + 4), 1. set metin, 2. set veri tablosu",
+    "TTür3": "set %25 Sınıf4 (ikişer soru), birleştirici ≥ %50",
+    "TTür4": "set yok, Sınıf1 %70 / Sınıf2 %30",
+    "TTür5": "4 soruluk 1 set Sınıf4 (başta), bağlamsız yok, Tip3k önce, zorluk 0/40/60"
+   },
+   "tip_eslemesi": {
+    "bağlamsız": {
+     "öncüllü": "Tip3g",
+     "olumsuz": "Tip3a",
+     "hesap": "Tip3f",
+     "tek": "Tip3e·3i·2c·3h·3l"
+    },
+    "metin": {
+     "öncüllü": "Tip1",
+     "olumsuz": "Tip3a",
+     "hesap": "Tip3f",
+     "tek": "Tip3j·3b·3k·3c"
+    },
+    "görsel": {
+     "öncüllü": "Tip4a",
+     "olumsuz": "Tip4c",
+     "hesap": "—",
+     "tek": "Tip4d·4b"
+    },
+    "deney": {
+     "öncüllü": "Tip6c·6d",
+     "olumsuz": "Tip6c",
+     "hesap": "Tip6b",
+     "tek": "Tip6a·6e"
+    },
+    "grafik": {
+     "öncüllü": "Tip5a",
+     "olumsuz": "Tip5c",
+     "hesap": "Tip5d",
+     "tek": "Tip5d·5b"
+    },
+    "tablo": {
+     "öncüllü": "Tip5a",
+     "olumsuz": "Tip5c",
+     "hesap": "Tip5d",
+     "tek": "Tip2b·5b"
+    }
+   },
+   "buyuk_n": "24 soruya (beceride 8'e) kadar tek test (A kuralları oransal); daha çoğu türün aralığındaki testlere bölünür, açıklar sonraki teste aktarılır, kitap toplamı oranları korur; 'tek blok' istenirse bölünmez",
+   "olcek": [
+    {
+     "soru": 10,
+     "yapi": "1 test",
+     "set": "1 (2)",
+     "uyaran": "2·3·2·1·1·1",
+     "bicim": "3·2·2",
+     "zorluk": "3/5/2"
+    },
+    {
+     "soru": 20,
+     "yapi": "1 test",
+     "set": "2 (2+2)",
+     "uyaran": "4·5·3·3·3·2",
+     "bicim": "6·3·4",
+     "zorluk": "6/9/5"
+    },
+    {
+     "soru": 50,
+     "yapi": "5 × 10",
+     "set": "5",
+     "uyaran": "10·13·8·7·6·6",
+     "bicim": "15·7·10",
+     "zorluk": "15/23/12"
+    },
+    {
+     "soru": 100,
+     "yapi": "9 test (12 + 8 × 11)",
+     "set": "9",
+     "uyaran": "18·26·15·15·13·13",
+     "bicim": "30·15·20",
+     "zorluk": "30/45/25"
+    }
+   ],
+   "olcek_aciklama": "uyaran = bağlamsız·metin·görsel·deney·grafik·tablo; biçim = öncüllü·olumsuz·hesap",
+   "degismez": [
+    "Kapsam (sonraki ÖÇ yok)",
+    "Program sınırı (yasak hesap yazılmaz, hesapsız benzeri önerilir)",
+    "A1–A2 harf dengesi ve harf serisi",
+    "A3 sıra (ilk soru olumsuz değil, art arda değil)",
+    "A9–A10",
+    "TK4 tekrar yasağı",
+    "Bilimsel doğruluk"
+   ]
+  },
+  "parametreler": {
+   "test_turu": "ogrenme | beceri_baglam | bolum | tema | sarmal | ust_duzey",
+   "kitap_profili": "okul | tyt | ayt | lgs",
+   "sinif": "5–12",
+   "kapsam": "ÖÇ / bölüm / tema / kitap",
+   "soru_sayisi": "sayı (boşsa türün varsayılanı)",
+   "mod": "tek_test | bolum_plani | kitap_plani | kitap",
+   "dagilim": "otomatik | ogretmen",
+   "secim": "ör. set:0, grafik:4, onculu:4, Tip6b:2",
+   "bolme": "var | yok"
+  },
+  "demolar": [
+   {
+    "ad": "Demo 1 · TTür2 tek set · KİM.10.1.9 sıcak hava balonu",
+    "soru": 4,
+    "cevaplar": "B C D A",
+    "tipler": "Tip3j · Tip3h · Tip1 · Tip3c"
+   },
+   {
+    "ad": "Demo 2 · 10. sınıf Gazlar bölüm planı",
+    "soru": 105,
+    "test": 10,
+    "sayfa": 20
+   },
+   {
+    "ad": "Demo 3 · 9. sınıf kitap iskeleti",
+    "soru": 431,
+    "ogrenme_testi": 25,
+    "sayfa": 84
+   },
+   {
+    "ad": "Demo 4 · Mod-O 10 soru öğrenme testi",
+    "dagilim": "8 tekil + 1 set (2) · öncüllü 3 · olumsuz 1 · hesap 0 (program 10.1.9'da yasaklar) · 10 farklı Tip · K/O/Z 3/5/2"
+   },
+   {
+    "ad": "Demo 5 · Mod-S 'set yok, 4 grafik, 4 öncüllü, 2 Tip6b'",
+    "dagilim": "10 Sınıf1 · grafik 4 · öncüllü 4 · hesap 2 · A3–A8 ✓"
+   }
+  ]
+ },
+ "dizgi": {
+  "surum": "1.2",
+  "durum": "onaylı",
+  "standart": "Dizgi_Standardi.md",
+  "arac": "araclar/ferrum_dizgi.py",
+  "baglam_yerlesimi": {
+   "sag": "sağ sütunun tamamı, 2 soru",
+   "tam": "tam sayfa, 4–6 soru"
+  }
+ },
+ "baglam_bankasi": {
+  "surum": "1.1",
+  "durum": "onaylı (07.12.2026)",
+  "motor": "baglam-motoru",
+  "standart": "../soru-havuzu/baglam-bankasi/Baglam_Kurallari.md",
+  "veri": "../soru-havuzu/baglam-bankasi/baglam_bankasi.json",
+  "arac": "../soru-havuzu/baglam-bankasi/bul.py",
+  "kimlik": "B-<ÖÇ>-<sıra>, ör. B-10.1.9-04",
+  "kurallar": [
+   {
+    "kod": "BK5",
+    "kural": "Önce bankaya bak: olay, hikâye, deney ya da gerçek veri isteyen soru ve etkinlikte bağlam bankadan seçilir."
+   },
+   {
+    "kod": "BK6",
+    "kural": "Kapsamı istek belirler: kayıt öneridir; hedef ÖÇ'yü aşan kısım alınmaz, Dikkat satırı bağlayıcıdır."
+   },
+   {
+    "kod": "BK7",
+    "kural": "Metin yeniden yazılır, gerçek ölçüm gibi sunulan sayı yalnız Veri satırından ya da doğrulanmış kaynaktan gelir."
+   },
+   {
+    "kod": "BK8",
+    "kural": "Bir kimlik aynı testte, kitapta ya da deneme kitabında bir kez kullanılır (TK4, D9)."
+   },
+   {
+    "kod": "BK9",
+    "kural": "Kimlik yalnız öğretmene yazılır: anahtarın altında 'Bağlam: …' satırı, JSON'da banka alanı."
+   }
+  ]
+ }
+}
