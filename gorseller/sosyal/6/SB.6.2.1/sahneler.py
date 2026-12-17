@@ -39,11 +39,11 @@ def V02():  # Türkiye: paralel-meridyen ağı 36-42 K, 26-45 D; uç noktalara i
     pr = turkiye(s, 120, 40, 1420, 820, bb=bb)
     g = ""
     for la in range(36, 43, 2): g += enlem_cizgisi(pr, la, 24.5, 46, P["mavi"], 3, True)
-    for lo in range(26, 46, 3): g += boylam_cizgisi(pr, lo, 34.8, 43.2, P["kirmizi"], 3, True)
+    for lo in (26, 30, 34, 38, 42, 45): g += boylam_cizgisi(pr, lo, 34.8, 43.2, P["kirmizi"], 3, True)
     s.ekle(kirp("ag", 120, 40, 1420, 820, g))
     for la in range(36, 43, 2): _, Y = pr(0, la); s.etiket_bandi(20, Y - 22, 95, 44)
-    for lo in range(26, 46, 3): X, _ = pr(lo, 0); s.etiket_bandi(X - 45, 870, 90, 44)
-    for lo, la in [(26.05, 40.6), (44.8, 39.7), (35.0, 42.1), (36.15, 35.82)]:
+    for lo in (26, 30, 34, 38, 42, 45): X, _ = pr(lo, 0); s.etiket_bandi(X - 45, 870, 90, 44)
+    for lo, la in [(25.67, 40.17), (44.8, 39.7), (35.0, 42.1), (36.15, 35.82)]:
         X, Y = pr(lo, la); s.ekle(isaret(X, Y, 18, P["sari"]))
     s.ekle(pusula_gulu(1470, 120, 45)); kaydet(s, OUT, K + "V02")
 
@@ -126,7 +126,12 @@ def V07():  # Altı kıta silüet kartı (Antarktika hariç), her kartta boş ba
         x = 30 + (i % 3) * 520; y = 30 + (i // 3) * 560
         s.ekle(rect(x, y, 500, 530, P["beyaz"], rx=18, sw=3))
         pr = Proj(bbs[kt], x + 20, y + 20, 460, 400, pay=0.04)
-        g = [sekil(geo, pr, KR[kt], sw=1) for geo in KITA[kt]]
+        g = [sekil(geo, pr, KR[kt], sw=1) for geo in KITA[kt] if not (kt == "Asia" and geo == U["Turkey"])]
+        if kt in ("Asia", "Europe"):  # Türkiye: Anadolu Asya kartında, Trakya Avrupa kartında
+            cut = [(26.0, 40.0), (26.7, 40.4), (27.5, 40.95), (28.9, 41.0), (29.1, 41.25), (29.2, 42.6)]
+            poly = cut + ([(60, 42.6), (60, 30), (20, 30), (20, 40.0)] if kt == "Asia" else [(20, 42.6), (20, 40.0)])
+            d = "M" + " L".join(f"{pr(lo, la)[0]:.1f},{pr(lo, la)[1]:.1f}" for lo, la in poly) + " Z"
+            g.append(f'<clipPath id="trk{i}"><path d="{d}"/></clipPath><g clip-path="url(#trk{i})">{sekil(U["Turkey"], pr, KR[kt], sw=1)}</g>')
         if kt == "Asia":
             xr, _ = pr(60, 0); g.append(kirp(f"ru{i}", xr, y, x + 500 - xr, 440, sekil(U["Russia"], pr, KR[kt], sw=1)))
         s.ekle(kirp(f"c{i}", x + 10, y + 10, 480, 420, "\n".join(g)), circle(x + 40, y + 40, 24, P["beyaz"], sw=3))

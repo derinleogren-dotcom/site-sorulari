@@ -39,9 +39,9 @@ def kurgan(x, y, w):
 
 def V02():  # Önce/sonra tablosu: 4 satır; sol eski (taş yazıt, otağ, koyun-çadır, ?) sağ yeni (kitap, cami, kervansaray, boş)
     s = Sahne(1600, 1250); x0, y0, cw, rh = 200, 40, 560, 290
-    sol = [lambda x, y: stel(x, y + 110, 150, 230), lambda x, y: parca("sultan_cadiri", x, y + 120, yukseklik=230),
+    sol = [lambda x, y: stel(x, y + 110, 150, 230), lambda x, y: parca("gm_kece_otag", x, y + 120, yukseklik=230),
            lambda x, y: parca("kamp_cadiri", x, y + 110, yukseklik=180), lambda x, y: kurgan(x, y + 100, 320)]
-    sag = [lambda x, y: parca("kitap_acik", x, y + 90, yukseklik=170), lambda x, y: parca("cami_dis", x, y + 120, yukseklik=240),
+    sag = [lambda x, y: parca("kitap_acik", x, y + 90, yukseklik=170), lambda x, y: parca("gm_selcuklu_cami", x, y + 120, yukseklik=240),
            lambda x, y: parca("kervansaray", x, y + 110, yukseklik=200), None]
     for i in range(4):
         y = y0 + i * rh
@@ -84,7 +84,7 @@ def V05():  # İki panel: bozkırda otağ obası → kentte cami, kervansaray, m
 def V06():  # Kaynak kartları: yazıtlı taş, kitap, sikke, kervansaray, çini, kümbet — yazılı/yazısız ayrımı için 2 kutu
     s = Sahne(1600, 1250)
     ic = [lambda x, y: stel(x, y + 130, 130, 250), lambda x, y: parca("eski_kitap", x, y + 110, yukseklik=200), lambda x, y: sikke(x - 40, y, 70) + sikke(x + 60, y + 30, 60, "#C9CCD2"),
-          lambda x, y: parca("kervansaray", x, y + 110, yukseklik=190), lambda x, y: parca("cini_tabak", x, y, yukseklik=210, capa="merkez"), lambda x, y: kumbet(x, y + 150, 140)]
+          lambda x, y: parca("kervansaray", x, y + 110, yukseklik=190), lambda x, y: parca("gm_luster_tabak", x, y, yukseklik=210, capa="merkez"), lambda x, y: parca("gm_kumbet", x, y + 150, yukseklik=230)]
     for i, fn in enumerate(ic):
         x = 30 + (i % 3) * 520; y = 30 + (i // 3) * 370
         s.ekle(rect(x, y, 500, 340, P["beyaz"], rx=18, sw=3), fn(x + 250, y + 170), circle(x + 40, y + 40, 24, P["beyaz"], sw=3))
@@ -117,8 +117,8 @@ def V09():  # Ticaret yolu: Semerkant-Buhara-Merv-Nişabur-Rey-Bağdat-Konya; ke
 
 def V10():  # Otağ çadırı ↔ kümbet biçim benzerliği
     s = Sahne(1600, 800)
-    s.ekle(rect(20, 20, 760, 560, "#EEF5FA", rx=18, sw=3), parca("sultan_cadiri", 400, 540, yukseklik=440),
-           rect(820, 20, 760, 560, "#EEF5FA", rx=18, sw=3), kumbet(1200, 545, 235), circle(60, 60, 26, P["beyaz"], sw=3), circle(860, 60, 26, P["beyaz"], sw=3))
+    s.ekle(rect(20, 20, 760, 560, "#EEF5FA", rx=18, sw=3), parca("gm_kece_otag", 400, 540, yukseklik=440),
+           rect(820, 20, 760, 560, "#EEF5FA", rx=18, sw=3), parca("gm_kumbet", 1200, 545, yukseklik=470), circle(60, 60, 26, P["beyaz"], sw=3), circle(860, 60, 26, P["beyaz"], sw=3))
     s.etiket_bandi(20, 600, 760, 170); s.etiket_bandi(820, 600, 760, 170); kaydet(s, OUT, K + "V10")
 
 def V11():  # Günümüze yansıma: iftar sofrası, bayram şekeri, ramazan pidesi, cami (2x2 kart)

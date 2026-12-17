@@ -78,7 +78,7 @@ def V06():  # Ticaret: Konya-Kayseri-Sivas kervan yolu + Antalya, Alanya, Sinop 
     X1, Y1 = pr(*S["sivas"]); X2, Y2 = pr(*S["sinop"]); s.ekle(f'<path d="M{f(X1)},{f(Y1)} L{f(X2)},{f(Y2)}" stroke="{P["kirmizi"]}" stroke-width="6" stroke-dasharray="18 10"/>')
     for a, b in zip(pts, pts[1:]): s.ekle(parca("kervansaray", (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 20, yukseklik=55))
     for ad in ("antalya", "alanya", "sinop"):
-        X, Y = pr(*S[ad]); s.ekle(parca("gemi", X + (0 if ad == "sinop" else 10), Y + (-20 if ad == "sinop" else 75), yukseklik=50), isaret(X, Y, 16, P["sari"]))
+        X, Y = pr(*S[ad]); s.ekle(parca("gm_kadirga", X + (0 if ad == "sinop" else 10), Y + (-20 if ad == "sinop" else 75), yukseklik=50), isaret(X, Y, 16, P["sari"]))
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V06")
 
 def kale_kod(x, y, w, h):
@@ -113,7 +113,7 @@ def V08():  # Siyasi / askerî sınıflama: 8 kart + 2 kutu
 
 def V09():  # Türkmen göçü: Horasan'dan Anadolu'ya oklar
     s = Sahne(1600, 900); pr = genis(s, 20, 20, 1560, 780, (24, 30, 66, 45), "g", {"Turkey": "#F7D9B5"})
-    for (a, b), (c, d) in [((59, 37.5), (44, 39.5)), ((58, 35.5), (42, 37.5)), ((44, 39.5), (33, 39.5)), ((42, 37.5), (31, 38))]:
+    for (a, b), (c, d) in [((59, 37.5), (52.5, 36.2)), ((52.5, 36.2), (44, 39.5)), ((58, 35.0), (42, 37.3)), ((44, 39.5), (33, 39.5)), ((42, 37.3), (31, 38))]:
         X1, Y1 = pr(a, b); X2, Y2 = pr(c, d); s.ekle(ok(X1, Y1, X2, Y2, P["turuncu"], 9, 32))
     X, Y = pr(*S["horasan"]); s.ekle(isaret(X, Y, 22, P["sari"]))
     X, Y = pr(*S["malazgirt"]); s.ekle(circle(X, Y, 18, P["kirmizi"], sw=3))
@@ -124,12 +124,11 @@ def V10():  # Başkent değişimi: İznik → Konya (kale simgesi ile)
     (X1, Y1), (X2, Y2) = pr(*S["iznik"]), pr(*S["konya"])
     s.ekle(f'<path d="M{f(X1)},{f(Y1)} Q{f(X1+120)},{f(Y2-180)} {f(X2)},{f(Y2)}" stroke="{P["kirmizi"]}" stroke-width="7" stroke-dasharray="18 10" fill="none"/>')
     s.ekle(parca("kale_surlari", X1, Y1 - 10, yukseklik=90), parca("kale_surlari", X2, Y2 - 10, yukseklik=90))
-    X, Y = pr(*S["istanbul"]); s.ekle(circle(X, Y, 18, "#7B5EA7", sw=3))
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V10")
 
 def V11():  # Moğol baskısı: doğudan Anadolu'ya mor oklar; Kösedağ
     s = Sahne(1600, 900); pr = genis(s, 20, 20, 1560, 780, (24, 30, 66, 48), "m", {"Turkey": "#F7D9B5"})
-    for (a, b), (c, d) in [((64, 44), (48, 41)), ((60, 38), (46, 38.5)), ((48, 41), (39.5, 40.2))]:
+    for (a, b), (c, d) in [((64, 39.5), (54, 36.6)), ((54, 36.6), (46, 38.5)), ((46, 38.5), (39.5, 40.2))]:
         X1, Y1 = pr(a, b); X2, Y2 = pr(c, d); s.ekle(ok(X1, Y1, X2, Y2, "#7B5EA7", 9, 32))
     X, Y = pr(*S["kosedag"]); s.ekle(circle(X, Y, 34, P["beyaz"], sw=3), f'<g transform="translate({f(X)},{f(Y)}) scale(0.26)">' + capraz_kilic(0, -40) + "</g>")
     s.etiket_bandi(20, 820, 1560, 70); kaydet(s, OUT, K + "V11")

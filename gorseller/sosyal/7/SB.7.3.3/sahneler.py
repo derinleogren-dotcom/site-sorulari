@@ -37,6 +37,7 @@ def cesme(x, y, w):
     return o
 
 def sadaka_tasi(x, y, h):
+    return parca("gm_sadaka_tasi", x, y, yukseklik=h)
     return rect(x - h * 0.15, y - h, h * 0.3, h, TAS, sw=3) + f'<ellipse cx="{x}" cy="{y-h}" rx="{h*0.16}" ry="{h*0.05}" fill="#8F8573" stroke="{P["kontur"]}" stroke-width="2"/>'
 
 def V03():  # Vakıf eserleri: çeşme, sadaka taşı, kervansaray, şadırvan
@@ -49,10 +50,7 @@ def V03():  # Vakıf eserleri: çeşme, sadaka taşı, kervansaray, şadırvan
 def V04():  # Gölge oyunu perdesi: ışıklı perde, iki soyut kukla gölgesi, arkadan izleyen çocuklar
     s = Sahne(1600, 900)
     s.ekle(rect(0, 0, 1600, 900, "#3A2E3F", sw=0), rect(300, 100, 1000, 520, "#8C6A3E", rx=10, sw=4), rect(330, 130, 940, 460, "#FFF2C6", sw=2))
-    for (cx, ay) in [(620, 1), (980, -1)]:
-        sil = (circle(cx, 300, 50, "#4A3B2C", sw=0) + path(f"M{cx-60},{360} L{cx+60},{360} L{cx+70},{520} L{cx-70},{520} Z", "#4A3B2C", sw=0)
-               + rect(cx - 6, 520, 12, 90, "#6B4F33", sw=0) + line(cx + ay * 60, 380, cx + ay * 140, 300, sw=12, color="#4A3B2C"))
-        s.ekle(sil)
+    s.ekle(parca("gm_karagoz_hacivat", 800, 585, yukseklik=430))
     s.ekle(k("ali_arka", 520, 900, 300), k("zeynep_arka", 800, 900, 300), k("emre_arka", 1080, 900, 310))
     kaydet(s, OUT, K + "V04")
 

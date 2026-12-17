@@ -3,8 +3,8 @@ G = {}; S = []; T = "O1"
 
 G[f"{T}_01"] = vv("V02", bant={**PAR, **MER}, isaret={i: str(i + 1) for i in range(4)})
 S.append(OQ("Görselde Türkiye haritası üzerinde bazı paraleller (mavi) ve meridyenler (kırmızı) gösterilmiştir. Türkiye'nin en batı, en doğu, en kuzey ve en güney uç noktaları numaralarla işaretlenmiştir.\n\nAşağıdaki soruları cevaplayınız.",
-            [("a", "En batı ve en doğu uç noktaların hangi meridyene, en kuzey ve en güney uç noktaların hangi paralele yakın olduğunu numaralarıyla birlikte yazınız.", "1: 26° doğu meridyeni (en batı), 2: 44°–45° doğu meridyeni (en doğu; haritadaki son çizgi 44°, gerçek değer yaklaşık 45°, ikisi de kabul), 3: 42° kuzey paraleli (en kuzey), 4: 36° kuzey paraleli (en güney). Her doğru değer 2 puan; yön (kuzey/doğu) yazılmazsa o değer için 1 puan.", 8, "a"),
-             ("b", "Bu bilgileri kullanarak Türkiye'nin mutlak konumunu bir cümleyle yazınız.", "Türkiye 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri arasında yer alır (haritaya dayanarak 26°–44° yazan öğrenciye de tam puan). Paralel aralığı 3, meridyen aralığı 3 puan.", 6, "c")],
+            [("a", "En batı ve en doğu uç noktaların hangi meridyene, en kuzey ve en güney uç noktaların hangi paralele yakın olduğunu numaralarıyla birlikte yazınız.", "1: 26° doğu meridyeni (en batı), 2: 45° doğu meridyeni (en doğu; 44°–45° kabul), 3: 42° kuzey paraleli (en kuzey), 4: 36° kuzey paraleli (en güney). Her doğru değer 2 puan; yön (kuzey/doğu) yazılmazsa o değer için 1 puan.", 8, "a"),
+             ("b", "Bu bilgileri kullanarak Türkiye'nin mutlak konumunu bir cümleyle yazınız.", "Türkiye 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri arasında yer alır. Paralel aralığı 3, meridyen aralığı 3 puan.", 6, "c")],
             "orta", "K5", f"gorseller/{T}_01.svg", "harita", "Mutlak konum, bir yerin paralel ve meridyenlere göre yeridir.", "", cizim=cz("harita", "Türkiye paralel-meridyen (V02)")))
 
 G[f"{T}_02"] = vv("V07", isaret={i: str(i + 1) for i in range(6)})

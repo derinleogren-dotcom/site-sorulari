@@ -1,3 +1,4 @@
+import math
 """SB.7.2.2 · Bölgesel ve küresel sorunların çözümünde ülkemizin rolü — görseller (yazısız, gerçek kişi yok)."""
 import sys, os
 sys.path.insert(0, "/mnt/project-files/gorseller/sosyal")
@@ -20,8 +21,9 @@ def bayrakcik(x, y, renk, w=60):
 def V01():  # Türkiye'den yardım okları: Somali, Pakistan, Afganistan, Suriye, Libya
     s = Sahne(1600, 1000); pr = bolge(s, 20, 20, 1560, 880, (5, -5, 80, 48), "y", {"Turkey": A["vurgu"]})
     o = pr(34, 39)
-    for lo, la in [(45.3, 4), (69, 30), (66, 34), (38, 35), (17, 28)]:
-        X, Y = pr(lo, la); s.ekle(ok(o[0], o[1], o[0] + (X - o[0]) * 0.92, o[1] + (Y - o[1]) * 0.92, P["kirmizi"], 6, 24), isaret(X, Y, 20, P["sari"]))
+    for lo, la in [(47.5, 6.0), (70.5, 28.8), (66, 34), (38, 35), (17, 28)]:
+        X, Y = pr(lo, la); L = math.hypot(X - o[0], Y - o[1]); t = (L - 26) / L
+        s.ekle(ok(o[0], o[1], o[0] + (X - o[0]) * t, o[1] + (Y - o[1]) * t, P["kirmizi"], 6, 24), isaret(X, Y, 20, P["sari"]))
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V01")
 
 def V02():  # Karadeniz tahıl koridoru: Odesa'dan boğazlardan Akdeniz'e gemi rotası, buğday
