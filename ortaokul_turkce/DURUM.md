@@ -46,6 +46,7 @@
 | 5 · T.O.5.19 (söz sanatları) | test01 (20) + OYSS01 (5) | 16 mantık, en çok %10, görsel %65; kör çözüm 19/20, S7'ye benzeyen/benzetilen tanımı eklendi; PDF ✓ |
 | 5 · T.O.5.22 (okuma sürecini değerlendirme) | test01 (20) + OYSS01 (5) | 17 mantık, en çok %10, görsel %70; kör çözüm 20/20 ✓; PDF ✓ |
 | 5 · T.Y.5.4 (çoklu ortam ögeleri) | test01 (20) + OYSS01 (5) | 19 mantık, en çok %10, görsel %75; G01; kör çözüm 20/20 ✓; PDF ✓ |
+| 5 · T.Y.5.5 (yaratıcı yazı) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %70; G01; kör çözüm 19/20 (S14 çözücü hatası; sayısal şıklar artık 1-2-3-4 sabit sırada); PDF ✓ |
 | 5 · Tema 1 pilot | `5_sinif/tema1_oyun_dunyasi/` | Eski düzen pilot (12 test + 4 OYSS); referans |
 
 Eski tek mantıklı 4 set (80 soru) `_calisma/eski_setler/` içinde arşivde; kullanılmayacak.
@@ -77,3 +78,6 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 
 ## KARAR 17.12 (Mert)
 1. dönem bütün kazanımlar (5-8), kazanım başına **20 test + 5 OYSS**. Dinleme/konuşma kazanımları dışarıda kalmaz; ayrı yazılamıyorsa okuma/yazma kazanımıyla birleştirilir (setin başlığında iki kod). `oyss.yaz_oyss(..., bolumler=[(0, 5)])` tek 5'lik set yazar. Kalıp: `_calisma/gen5/ortak5.py` (kur/bar/bitir; cevap dengesi dengele6) + `oNN_testler.py` (test + OYSS tek dosyada). Kör çözüm: haiku alt ajanı, `_calisma/kor/<onek>_paket.md`.
+
+## 17.12 öğle: proje klasörü doldu
+Çıktılar artık doğrudan bu depoya (`ortaokul_turkce/`), üretici kodlar `ortaokul_turkce/_uretim/`. `ortak5.py`: TR_KOK ortam değişkeni, yeni grafikler `/home/user/yerel_gorsel`. Bütün 20'lik setlerde tek haneli sayısal şıklar 1-2-3-4 sırasında sabitlendi; setler yeniden üretildi.
