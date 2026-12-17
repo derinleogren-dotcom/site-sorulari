@@ -596,3 +596,32 @@ def iki_yuzey(et1="K",et2="L",ters=False):
             sub=ax.inset_axes([k*.5,0,.5,1]); yansima_ciz(tur,et=et)[0](sub)
         ax.axis("off")
     return (f,(7.6,2.6))
+
+def kanun_ciz(gelme=40,et=("Gelen ışın","Normal","Yansıyan ışın"),aci_et=("i","r"),yansiyan=True,yuzey_aci=False,ayna_et="Ayna"):
+    """Düz aynada yansıma kanunu: normal kesikli, açılar normalle."""
+    import math
+    def f(ax):
+        bos(ax,(-3.3,3.3),(-.7,3.2))
+        ax.add_patch(Rectangle((-3,-.3),6,.3,fc="#b0bec5",ec="#333",lw=1.2))
+        for x in np.arange(-2.9,3,.35): ax.plot([x,x-.2],[-.3,-.55],color="#555",lw=.8)
+        ax.plot([0,0],[0,2.9],"--",color="#333",lw=1.3)
+        a=math.radians(gelme); L=2.7
+        sx,sy=-L*math.sin(a),L*math.cos(a)
+        ax.annotate("",(0,0),(sx,sy),arrowprops=dict(arrowstyle="-|>",color="#e53935",lw=2))
+        if yansiyan: ax.annotate("",(-sx,sy),(0,0),arrowprops=dict(arrowstyle="-|>",color="#1e88e5",lw=2))
+        from matplotlib.patches import Arc
+        r=.9
+        if aci_et[0]:
+            ax.add_patch(Arc((0,0),2*r,2*r,theta1=90,theta2=90+gelme,color="#e53935"))
+            ax.text(-r*1.4*math.sin(a/2),r*1.4*math.cos(a/2),aci_et[0],ha="center",va="center",fontsize=11,fontweight="bold")
+        if yansiyan and aci_et[1]:
+            ax.add_patch(Arc((0,0),2*r,2*r,theta1=90-gelme,theta2=90,color="#1e88e5"))
+            ax.text(r*1.4*math.sin(a/2),r*1.4*math.cos(a/2),aci_et[1],ha="center",va="center",fontsize=11,fontweight="bold")
+        if yuzey_aci:
+            ax.add_patch(Arc((0,0),1.3,1.3,theta1=180-(90-gelme),theta2=180,color="#6a1b9a"))
+            ax.text(-1.0,.18,yuzey_aci,fontsize=11,fontweight="bold",color="#6a1b9a")
+        if et[0]: ax.text(sx-.1,sy+.12,et[0],ha="center",fontsize=10,fontweight="bold",color="#c62828")
+        if et[1]: ax.text(0,3.0,et[1],ha="center",fontsize=10,fontweight="bold")
+        if yansiyan and et[2]: ax.text(-sx+.1,sy+.12,et[2],ha="center",fontsize=10,fontweight="bold",color="#1565c0")
+        if ayna_et: ax.text(2.4,-.2,ayna_et,fontsize=9,ha="center",va="center")
+    return (f,(4,3))
