@@ -101,13 +101,13 @@ Q("S3", "K2 Röportaj", "orta",
   g=TB("ING6_T1S_G11", ["______", "At seven o'clock."]), tarif="Zeynep röportaj yapıyor.", beceri="soru sorma")
 # 12
 Q("S3", "K7 Diyalog sıralama", "zor",
-  "Look at the four pictures. They show a dialogue but the order is mixed.\n\n(1) \"Good morning, Mr Demir!\"\n(2) \"Can you give out the books, please?\"\n(3) \"Thank you, Emre. Well done!\"\n(4) \"Sure. Here you are.\"\n\n**Which is the correct order of the dialogue?**",
+  "Emre is talking to his teacher in the classroom. The lines of the dialogue are mixed.\n\n(1) \"Good morning, Mr Demir!\"\n(2) \"Can you give out the books, please?\"\n(3) \"Thank you, Emre. Well done!\"\n(4) \"Sure. Here you are.\"\n\n**Which is the correct order of the dialogue?**",
   "1 – 2 – 4 – 3",
   [("1 – 3 – 2 – 4", "Teşekkür en sonda."),
    ("2 – 1 – 4 – 3", "Selam önce."),
    ("1 – 4 – 2 – 3", "Rica önce gelir.")],
-  "Diyalog: selam → rica → kabul → teşekkür.", "Paneller karışık.", "1-2-4-3.",
-  g=TB("ING6_T1S_G12", ["A", "B", "C", "D"]), tarif="4 panel karışık diyalog.", beceri="diyalog düzenleme")
+  "Diyalog: selam → rica → kabul → teşekkür.", "Replikler karışık.", "1-2-4-3.",
+  beceri="diyalog düzenleme")
 # 13
 Q("S4", "K10 Sunum", "orta",
   "Can is presenting his daily routine to the class with a poster.\n\n**Which sentence is the best for his presentation?**",
@@ -119,11 +119,11 @@ Q("S4", "K10 Sunum", "orta",
   g=TB("ING6_T1S_G13"), tarif="Can rutin sunumu yapıyor.", beceri="sunum")
 # 14
 Q("S5", "K2 Tercih", "orta",
-  "Elif is at the club fair. Look at the tables.\n\n**What does Elif say to the club leader?**",
-  "I'd like to join the chess club. When do you meet?",
+  "Elif is at the club fair. She loves painting. Look at the tables.\n\n**What does Elif say to the club leader?**",
+  "I'd like to join the art club. When do you meet?",
   [("I'd like a cheese sandwich, please.", "Kantin bağlamı."),
    ("I want to go home now.", "Kulüp tercihi yok."),
-   ("Chess is a fruit.", "Anlamsız.")],
+   ("Painting is a fruit.", "Anlamsız.")],
   "Tercih bildirme + bilgi isteme.", "Satranç, gitar, resim masaları.", "Kulübe katılma isteği.",
   g=TB("ING6_T1S_G14", ["______"]), tarif="Kulüp tanıtım standları.", beceri="tercih bildirme")
 # 15

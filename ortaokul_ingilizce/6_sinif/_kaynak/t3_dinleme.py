@@ -15,7 +15,7 @@ Q("L1", "K2 Tahmin", "kolay",
   g=SC(kisiler4(["ayse", "kerem", "ece", "yusuf"], "on_montlu_bereli")), tarif="Montlu bereli dört çocuk.", beceri="dinlemeye hazırlık")
 # 2
 Q("L2", "K6 Kişi seçme", "orta",
-  "Listen to Kerem describing his friend.\n\nKerem: \"My best friend has got long brown hair. She is wearing a red jacket and blue jeans.\"\n\n**Who is Kerem's best friend?**",
+  "Listen to Kerem describing his friend.\n\nKerem: \"My best friend has got long red hair. She is wearing a red jacket and blue jeans.\"\n\n**Who is Kerem's best friend?**",
   "the fourth girl",
   [("the first girl", "Pembe elbise."),
    ("the second girl", "Sarı kazak."),
@@ -135,11 +135,11 @@ Q("L1", "K5 Farklı olan", "kolay",
   kt="olumsuz", uyaran="metin", beceri="dinlemeye hazırlık")
 # 14
 Q("L3", "Görsel seçenek", "orta",
-  "Listen: \"The boy is wearing a hat and sunglasses. He is holding a ball.\"\n\n**Which picture is it?**",
-  "C",
-  [("A", "Şapka yok."),
-   ("B", "Top yok."),
-   ("A and B", "Yalnız C.")],
+  "Listen: \"There is a sun hat and a pair of sunglasses near the boy. There is also a ball next to him.\"\n\n**Which picture is it?**",
+  "Picture C",
+  [("Picture A", "Şapka yok."),
+   ("Picture B", "Top yok."),
+   ("Pictures A and B", "Yalnız C.")],
   "Tüm ayrıntılar kontrol edilir.", "Şapka + gözlük + top.", "C.",
   g=SC(dict(tur="panel", sutun=3, satir=1, bant=0.14, paneller=[
       dict(bg="ap_sahil", kisiler=[("kerem", "on_duz", 0.4, 0.62)], nesneler=[("futbol_topu", 0.75, 0.97, 0.12)]),

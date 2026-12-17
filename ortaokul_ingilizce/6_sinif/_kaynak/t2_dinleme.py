@@ -32,7 +32,7 @@ Q("L2", "K8 Sıra sayısı", "orta",
   g=TABLO(["September", "October"], [["!kitaplik:?", "!mikroskop:?"]], punto=40), uyaran="tablo", tarif="Takvim kartları: kütüphane ve mikroskop, tarihleri soru işaretli.", beceri="sıra sayısı + tarih")
 # 4
 Q("L3", "K1 Öncüllü", "orta",
-  "Listen to Can talking about his study routine.\n\nCan: \"I study for one hour every day after school. First, I do my Maths homework. Then I read twenty pages of my storybook. On Sundays, I don't study; I go swimming.\"\n\n**I.** Can studies on Sundays.\n**II.** Can does his Maths homework first.\n**III.** Can reads twenty pages every day after school.\n\n**Which of the sentences above are correct?**",
+  "Listen to Can talking about his study routine.\n\nCan: \"I study for one hour every day after school. First, I do my Maths homework. Then I read twenty pages of my storybook. On Sundays, I don't study; I go swimming.\"\n\n**I.** Can studies on Sundays.\n**II.** Can does his Maths homework first.\n**III.** Can reads his storybook after his Maths homework.\n\n**Which of the sentences above are correct?**",
   "II and III",
   [("Only II", "III de doğru."),
    ("I and II", "Pazar çalışmıyor."),

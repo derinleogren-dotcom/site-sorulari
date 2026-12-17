@@ -91,7 +91,7 @@ Q("V1", "Grafikli", "orta",
   g=CUBUK([480, 240, 360, 120], ["okul", "okul", "okul", "okul"], 500, 5, adlar=["A", "B", "C", "D"], baslik="Students in four schools"), uyaran="grafik", tarif="Okul öğrenci sayıları grafiği.", beceri="sayılar")
 # 9
 Q("V1", "K8 Sıra sayısı", "orta",
-  "Look at the line. Ayşe is the fifth student.\n\n**Which number shows Ayşe?**",
+  "Look at the line. Count from the left. Ayşe is the fifth student from the left.\n\n**Which number shows Ayşe?**",
   "5",
   [("4", "fourth."),
    ("3", "third."),
