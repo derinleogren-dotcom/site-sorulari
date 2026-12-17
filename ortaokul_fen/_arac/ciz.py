@@ -838,3 +838,43 @@ def renk_yildiz(renkler,et):
         ax.set_xlim(-.6,(len(et)-1)*1.4+.6); ax.set_ylim(-1,.55); ax.set_aspect("equal"); ax.set_facecolor("#0b1026"); ax.set_xticks([]); ax.set_yticks([])
         for e in et: pass
     return (f,(1.4*len(et)+.4,1.6))
+TAKIM={"buyukayi":([(0,0),(1,.25),(1.9,.2),(2.8,0),(3.0,-.8),(4.1,-.9),(4.2,-.1)],[(0,1),(1,2),(2,3),(3,4),(4,5),(5,6),(6,3)],"Büyükayı"),
+ "kucukayi":([(0,0),(.9,-.2),(1.7,-.2),(2.4,-.5),(2.5,-1.2),(3.4,-1.3),(3.3,-.6)],[(0,1),(1,2),(2,3),(3,4),(4,5),(5,6),(6,3)],"Küçükayı"),
+ "kralice":([(0,0),(1,-.9),(2,-.3),(3,-1.1),(4,-.1)],[(0,1),(1,2),(2,3),(3,4)],"Kraliçe"),
+ "avci":([(0,2),(2,2.1),(.7,.9),(1,.8),(1.3,.7),(.1,-.5),(2.1,-.6),(1,2.7)],[(0,2),(1,4),(2,3),(3,4),(2,5),(4,6),(0,7),(1,7)],"Avcı")}
+def takim_ciz(adlar,et=None,ad=False,kutup=False):
+    def f(ax):
+        ax.set_facecolor("#0b1026"); ax.set_xticks([]); ax.set_yticks([]); x0=0
+        for i,a in enumerate(adlar):
+            P,L,n=TAKIM[a]; xs=[p[0] for p in P]; ys=[p[1] for p in P]; mx=min(xs); my=(max(ys)+min(ys))/2; sc=2.2/max(max(xs)-mx,max(ys)-min(ys))
+            Q=[(x0+(x-mx)*sc,(y-my)*sc) for x,y in P]
+            for u,v in L: ax.plot([Q[u][0],Q[v][0]],[Q[u][1],Q[v][1]],c="#6f8fbf",lw=1)
+            for j,(x,y) in enumerate(Q): ax.plot(x,y,"*",ms=13 if (kutup and a=="kucukayi" and j==0) else 8,c="#ffe082" if (kutup and a=="kucukayi" and j==0) else "w")
+            lab=(et[i] if et else "")+((" "+n) if ad else "")
+            ax.text(x0+1.1,-1.65,lab.strip(),color="w",ha="center",fontsize=11,weight="bold")
+            x0+=3.1
+        ax.set_xlim(-.4,x0-.5); ax.set_ylim(-2,1.6); ax.set_aspect("equal")
+    return (f,(min(2.2*len(adlar)+.4,9.5),2.4))
+def ic_ice(et=("Evren","Samanyolu Galaksisi","Güneş Sistemi","Dünya"),renk=("#e8eaf6","#c5cae9","#fff59d","#90caf9")):
+    def f(ax):
+        n=len(et)
+        for i,(e,c) in enumerate(zip(et,renk)):
+            w=8-i*1.9; h=4.6-i*1.1
+            ax.add_patch(matplotlib.patches.FancyBboxPatch((-w/2,-h/2-i*.2),w,h,boxstyle="round,pad=0,rounding_size=.5",fc=c,ec="#333",lw=1.2))
+            ax.text(0,h/2-i*.2-.3,e,ha="center",va="top",fontsize=10,weight="bold")
+        ax.set_xlim(-4.2,4.2); ax.set_ylim(-2.8,2.5); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(5,3.2))
+def galaksi_ciz(isaret=None,et=None,yan=False):
+    def f(ax):
+        ax.set_facecolor("#0b1026"); ax.set_xticks([]); ax.set_yticks([]); rng=np.random.default_rng(2)
+        if yan:
+            x=rng.normal(0,1.6,2500); y=rng.normal(0,.12,2500)*(1+2*np.exp(-x**2/.5)); ax.scatter(x,y,s=.6,c="#fff8e1",alpha=.7)
+        else:
+            for k in range(2):
+                t=np.linspace(.3,3.2,900); r=.35*np.exp(.55*t); a=t+k*np.pi
+                ax.scatter(r*np.cos(a)+rng.normal(0,.12,900),r*np.sin(a)+rng.normal(0,.12,900),s=.8,c="#cfd8dc",alpha=.8)
+            ax.scatter(rng.normal(0,.25,600),rng.normal(0,.25,600),s=1.2,c="#fff3c4")
+        if isaret:
+            ax.plot(*isaret,"o",ms=7,mfc="none",mec="#ff5252",mew=2); ax.annotate(et or "",isaret,(max(-2.2,min(1.6,isaret[0]-1.2)),-1.95 if isaret[1]<0 else 1.85),color="w",ha="center",fontsize=10,weight="bold",arrowprops=dict(arrowstyle="->",color="#ff5252"))
+        ax.set_xlim(-3,3); ax.set_ylim(-2.2 if not yan else -1.2,2.2 if not yan else 1.2); ax.set_aspect("equal")
+    return (f,(4.4,3.3) if not yan else (5,2))
