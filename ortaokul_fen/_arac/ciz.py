@@ -1085,3 +1085,70 @@ def sapka_ciz(renkler,et):
             ax.text(x,-.6,e,ha="center",va="top",fontsize=10,weight="bold")
         ax.set_xlim(-1.2,(len(et)-1)*2.2+1.2); ax.set_ylim(-1.3,1.1); ax.set_aspect("equal"); ax.axis("off")
     return (f,(min(1.4*len(et)+.4,9),1.6))
+SL_POS={"burun":(.35,9.1),"yutak":(-.25,8.5),"girtlak":(0,7.6),"soluk_borusu":(0,6.6),"brons":(.75,5.35),"bronscuk":(-1.6,4.4),"akciger":(2.2,4.2),"diyafram":(0,2.05),"alveol":(-2.3,3.4)}
+def solunum_sema(et,iki_yon=None):
+    """et: {yapı: etiket}"""
+    def f(ax):
+        from matplotlib.patches import Ellipse, Polygon
+        ax.add_patch(Polygon([(-.2,9.5),(.6,9.3),(.4,8.9),(-.2,8.8)],closed=True,fc="#ffccbc",ec="#bf360c"))
+        ax.plot([-.25,-.25,0,0],[8.9,8.2,7.9,5.8],c="#bf360c",lw=9,solid_capstyle="round"); ax.plot([-.25,-.25,0,0],[8.9,8.2,7.9,5.8],c="#ffccbc",lw=6)
+        ax.add_patch(Ellipse((0,7.6),.6,.45,fc="#ffab91",ec="#bf360c"))
+        for k in range(8): ax.plot([-.13,.13],[7.2-k*.18]*2,c="#bf360c",lw=1)
+        for s in (-1,1):
+            ax.add_patch(Ellipse((s*1.75,4.1),2.6,3.7,fc="#f8bbd0",ec="#ad1457",lw=1.5,alpha=.9))
+            ax.plot([0,s*.9],[5.8,5.0],c="#bf360c",lw=6); ax.plot([0,s*.9],[5.8,5.0],c="#ffccbc",lw=3.5)
+            for a in (-.6,0,.6):
+                x2,y2=s*(.9+.7),5.0-.9+a; ax.plot([s*.9,x2],[5.0,y2],c="#ad1457",lw=2)
+                for b in (-.25,.25): ax.plot([x2,x2+s*.45],[y2,y2+b],c="#ad1457",lw=1); ax.add_patch(Circle((x2+s*.5,y2+b*1.1),.09,fc="#e91e63",ec="none"))
+        t=np.linspace(-3.4,3.4,60); ax.plot(t,2.05+.0*t+ (0.45*np.cos(t/3.4*np.pi/2)),c="#6d4c41",lw=4)
+        for k,lab in et.items():
+            x,y=SL_POS[k]; sag=x>=0 and k not in("yutak",)
+            if k=="diyafram": y=2.4; x=1.5
+            tx=3.9 if sag else -3.9
+            ax.plot([x,tx-(.1 if sag else -.1)],[y,y],c="#555",lw=.8); ax.plot(x,y,"o",ms=3,c="#333")
+            ax.text(tx,y,lab,ha="left" if sag else "right",va="center",fontsize=10,weight="bold")
+        ax.set_xlim(-6,6); ax.set_ylim(1.4,9.8); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(4.4,3.8))
+def alveol_ciz(et=("O₂","CO₂"),ad=True,oksuz=False):
+    def f(ax):
+        ax.add_patch(Circle((0,0),1.6,fc="#fce4ec",ec="#ad1457",lw=2)); ax.plot([0,0],[1.6,3],c="#ad1457",lw=6); ax.plot([0,0],[1.6,3],c="#fce4ec",lw=4)
+        t=np.linspace(-.9*np.pi,-.1*np.pi,60); ax.plot(1.85*np.cos(t),1.85*np.sin(t),c="#1e88e5",lw=10,alpha=.7)
+        ax.plot(1.85*np.cos(t[:30]),1.85*np.sin(t[:30]),c="#1e88e5",lw=10); ax.plot(1.85*np.cos(t[30:]),1.85*np.sin(t[30:]),c="#e53935",lw=10)
+        if not oksuz:
+            ok(ax,(-.3,-.6),(-.5,-1.75),"#e53935"); ax.text(-.25,-.35,et[0],fontsize=12,weight="bold",color="#e53935",ha="center")
+            ok(ax,(.9,-1.75),(.6,-.6),"#1e88e5"); ax.text(.75,-.35,et[1],fontsize=12,weight="bold",color="#1e88e5",ha="center")
+        if ad:
+            ax.text(0,.6,"Alveol",ha="center",fontsize=11,weight="bold"); ax.text(-2.4,-1.4,"Kılcal\ndamar",ha="right",fontsize=10)
+        bos(ax,(-3.6,3.0),(-2.4,3.1))
+    return (f,(3.6,3.0))
+def nefes_ciz(durumlar,et=None):
+    """durumlar: 'al' veya 'ver' listesi; göğüs kafesi, akciğer, diyafram"""
+    def f(ax):
+        for i,d in enumerate(durumlar):
+            x0=i*5; sk=1.15 if d=="al" else .85
+            ax.add_patch(Ellipse((x0,0),4.0*(1.08 if d=="al" else 1),4.6,fc="none",ec="#8d6e63",lw=2))
+            for k in range(5): ax.add_patch(Ellipse((x0,1.4-k*.65),3.9*(1.08 if d=="al" else 1),.5,fc="none",ec="#bcaaa4",lw=1.2))
+            for s in (-1,1): ax.add_patch(Ellipse((x0+s*.85,.3),1.3*sk,2.6*sk,fc="#f8bbd0",ec="#ad1457"))
+            ax.plot([x0,x0],[2.4,1.4],c="#bf360c",lw=4)
+            xs=np.linspace(-2,2,40); h=.15 if d=="al" else .9
+            ax.plot(x0+xs,-1.9+h*np.cos(xs/2*np.pi/2),c="#6d4c41",lw=4)
+            if d=="al": ok(ax,(x0,3.3),(x0,2.5),"#1e88e5"); ok(ax,(x0,-1.4),(x0,-2.1),"#6d4c41")
+            else: ok(ax,(x0,2.5),(x0,3.3),"#e53935"); ok(ax,(x0,-2.1),(x0,-1.3),"#6d4c41")
+            if et: ax.text(x0,-3.0,et[i],ha="center",fontsize=12,weight="bold")
+        bos(ax,(-2.6,5*len(durumlar)-2.4),(-3.4,3.5))
+    from matplotlib.patches import Ellipse
+    return (f,(2.6*len(durumlar),3.0))
+def model_ciz(durumlar,et=None):
+    """fanus modeli: balonlar akciğer, lastik zar diyafram. durum 'cek' (aşağı) / 'it' (yukarı)"""
+    def f(ax):
+        from matplotlib.patches import Ellipse
+        for i,d in enumerate(durumlar):
+            x0=i*4.6; ax.plot([x0-1.6,x0-1.6,x0-.3],[-1.5,1.8,2.4],c="#546e7a",lw=2); ax.plot([x0+1.6,x0+1.6,x0+.3],[-1.5,1.8,2.4],c="#546e7a",lw=2)
+            ax.plot([x0,x0],[2.9,1.2],c="#795548",lw=3); ax.plot([x0,x0-.5],[1.2,.9],c="#795548",lw=2); ax.plot([x0,x0+.5],[1.2,.9],c="#795548",lw=2)
+            r=.65 if d=="cek" else .35
+            for s in (-1,1): ax.add_patch(Ellipse((x0+s*.6,.9-r),r*1.3,r*2,fc="#f48fb1",ec="#ad1457"))
+            yy=-2.1 if d=="cek" else -.9; ax.plot([x0-1.6,x0,x0+1.6],[-1.5,yy,-1.5],c="#ff7043",lw=3)
+            ax.plot([x0,x0],[yy,yy-.7],c="#333",lw=2); ok(ax,(x0+.5,yy-.1),(x0+.5,yy-.8) if d=="cek" else (x0+.5,yy+.6),"#333")
+            if et: ax.text(x0,-3.3,et[i],ha="center",fontsize=12,weight="bold")
+        bos(ax,(-2.2,4.6*len(durumlar)-2.4),(-3.7,3.2))
+    return (f,(2.5*len(durumlar),3.0))
