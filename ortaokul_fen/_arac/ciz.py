@@ -134,3 +134,12 @@ def kuvvet_ok(cisim="kutu",oklar=[("→",3,"F")],zemin=True):
             else: a,b=(.2*y,1.8),(.2*y,.05)
             ok(ax,a,b,c="#c00"); ax.text((a[0]+b[0])/2,(a[1]+b[1])/2+.25,e,ha="center",fontsize=9,c="#c00")
     return (f,(5,2.6))
+def terazi(sol="",sag="",egim=0,sol_r="#c66",sag_r="#69c"):
+    """egim>0: sol kefe aşağı"""
+    def f(ax):
+        bos(ax,(-3.2,3.2),(-.3,3.4)); ax.add_patch(Rectangle((-1,0),2,.2,fc="#777")); ax.plot([0,0],[.2,2.4],c="k",lw=3)
+        a=np.radians(8*egim); dx,dy=2.4*np.cos(a),2.4*np.sin(a); ax.plot([-dx,dx],[2.4-dy,2.4+dy],c="k",lw=3)
+        for sx,yy,lab,r in [(-dx,2.4-dy,sol,sol_r),(dx,2.4+dy,sag,sag_r)]:
+            ax.plot([sx-.5,sx,sx+.5],[yy-1,yy,yy-1],c="k",lw=1); ax.plot([sx-.7,sx+.7],[yy-1,yy-1],c="k",lw=3)
+            if lab: ax.add_patch(Rectangle((sx-.4,yy-.98),.8,.6,fc=r,ec="k")); ax.text(sx,yy-.68,lab,ha="center",va="center",fontsize=8,weight="bold")
+    return (f,(4,2.4))
