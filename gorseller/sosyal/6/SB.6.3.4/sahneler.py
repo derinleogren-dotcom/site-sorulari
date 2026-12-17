@@ -78,7 +78,7 @@ def V06():  # Ticaret: Konya-Kayseri-Sivas kervan yolu + Antalya, Alanya, Sinop 
     X1, Y1 = pr(*S["sivas"]); X2, Y2 = pr(*S["sinop"]); s.ekle(f'<path d="M{f(X1)},{f(Y1)} L{f(X2)},{f(Y2)}" stroke="{P["kirmizi"]}" stroke-width="6" stroke-dasharray="18 10"/>')
     for a, b in zip(pts, pts[1:]): s.ekle(parca("kervansaray", (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 20, yukseklik=55))
     for ad in ("antalya", "alanya", "sinop"):
-        X, Y = pr(*S[ad]); s.ekle(parca("gemi", X + (0 if ad == "sinop" else 10), Y + (-20 if ad == "sinop" else 75), yukseklik=50), isaret(X, Y, 16, P["sari"]))
+        X, Y = pr(*S[ad]); s.ekle(parca("gm_kadirga", X + (0 if ad == "sinop" else 10), Y + (-20 if ad == "sinop" else 75), yukseklik=50), isaret(X, Y, 16, P["sari"]))
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V06")
 
 def kale_kod(x, y, w, h):

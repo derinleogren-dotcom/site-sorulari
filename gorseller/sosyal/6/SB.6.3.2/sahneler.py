@@ -102,7 +102,7 @@ def vitrin(x, y, w, h, ic):
 
 def V07():  # Müzede 3 vitrin: çini tabak, eski kitap, usturlap; öğrenciler
     s = Sahne(1600, 900)
-    ek = [vitrin(140, 380, 300, 280, parca("cini_tabak", 290, 520, yukseklik=200, capa="merkez")),
+    ek = [vitrin(140, 380, 300, 280, parca("gm_luster_tabak", 290, 520, yukseklik=200, capa="merkez")),
           vitrin(650, 380, 300, 280, parca("eski_kitap", 800, 520, yukseklik=190, capa="merkez")),
           vitrin(1160, 380, 300, 280, usturlap(1310, 530, 110))]
     dizi_sahne(s, "ap_salon", [], y=880, ek=ek, bant=False)

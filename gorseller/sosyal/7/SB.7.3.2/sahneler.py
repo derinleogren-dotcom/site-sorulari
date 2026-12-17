@@ -68,7 +68,7 @@ def V03():  # Sanayi İnkılabı: el tezgâhı / fabrika, buharlı gemi, tren
 def V04():  # Zaman şeridi: 1727 baskı, 1793 asker, 1839 belge, 1855 telgraf, 1876 meclis
     s = Sahne(1600, 760); y = 400
     s.ekle(ok(30, y, 1570, y, P["koyu_gri"], 8, 30))
-    for i, ad in enumerate(["BASKI", "osmanli_asker", "parsomen", "telgraf", "eski_meclis"]):
+    for i, ad in enumerate(["BASKI", "gm_nizamicedit_askeri", "parsomen", "telgraf", "eski_meclis"]):
         x = 180 + i * 300; s.ekle(circle(x, y, 18, P["kirmizi"], sw=3))
         s.ekle(circle(x, y - 170, 115, P["acik_sari"], sw=3) + f'<g transform="translate({x},{y-80}) scale(0.42) translate({-x},{-(y-80)})">' + baski_makinesi(x, y - 80, 1) + "</g>" if ad == "BASKI" else daire_ikon(x, y - 170, 115, ad, P["acik_sari"]))
         s.etiket_bandi(x - 100, y + 40, 200, 55); s.etiket_bandi(x - 135, y + 110, 270, 170)
@@ -120,7 +120,7 @@ def V10():  # Sorgulama tablosu: satır simgeleri (baskı, asker, meclis, tren) 
     s = Sahne(1600, 1220); x0, y0, kw, cw, rh = 40, 40, 300, 400, 260
     s.ekle(rect(x0 + kw, y0, cw * 3, 100, "#FFF6E8", sw=3))
     for j in range(3): s.etiket_bandi(x0 + kw + j * cw + 20, y0 + 20, cw - 40, 60)
-    for i, ad in enumerate(["BASKI", "osmanli_asker", "eski_meclis", "LOKO"]):
+    for i, ad in enumerate(["BASKI", "gm_nizamicedit_askeri", "eski_meclis", "LOKO"]):
         yy = y0 + 100 + i * rh; s.ekle(rect(x0, yy, kw, rh, "#F3F7FA", sw=3))
         s.ekle(f'<g transform="translate({x0+kw/2},{yy+rh-20}) scale(0.5) translate({-(x0+kw/2)},{-(yy+rh-20)})">' + baski_makinesi(x0 + kw / 2, yy + rh - 20, 1) + "</g>" if ad == "BASKI" else lokomotif(x0 + kw / 2, yy + rh - 30, 120) if ad == "LOKO" else k(ad, x0 + kw / 2, yy + rh - 25, min(200, 250 / oran(ad))))
         for j in range(3): s.ekle(rect(x0 + kw + j * cw, yy, cw, rh, P["beyaz"], sw=3))

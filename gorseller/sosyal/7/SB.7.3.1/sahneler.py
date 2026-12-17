@@ -52,7 +52,7 @@ def V03():  # İskân: Anadolu'dan Rumeli'ye oklar, köy evi simgeleri
 
 def V04():  # Tımar döngüsü: kale (devlet) → tarla (toprak) → çiftçi (vergi/üretim) → asker (sipahi) → kale
     s = Sahne(1600, 1100); cx, cy, R = 800, 540, 360
-    nok = [(cx, cy - R, "kale_surlari"), (cx + R, cy, "bugday_tarla"), (cx, cy + R, "ciftci_on_duz"), (cx - R, cy, "osmanli_asker")]
+    nok = [(cx, cy - R, "kale_surlari"), (cx + R, cy, "bugday_tarla"), (cx, cy + R, "ciftci_on_duz"), (cx - R, cy, "gm_atli_sipahi")]
     for i, (x, y, ad) in enumerate(nok):
         x2, y2, _ = nok[(i + 1) % 4]
         s.ekle(f'<path d="M{f(x+(x2-x)*0.3)},{f(y+(y2-y)*0.3)} Q{f((x+x2)/2+(x+x2-2*cx)*0.25)},{f((y+y2)/2+(y+y2-2*cy)*0.25)} {f(x+(x2-x)*0.7)},{f(y+(y2-y)*0.7)}" stroke="{P["koyu_gri"]}" stroke-width="7" fill="none"/>')

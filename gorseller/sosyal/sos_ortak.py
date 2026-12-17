@@ -23,6 +23,10 @@ from vektorkit.core import rect, circle, ellipse, path, line, poly, f, kontur
 from vektorkit.parcalar import zemin_seridi, cerceve, kirp, ic_kutu
 from vektorkit.nesne import mantar_pano, raptiye
 D = dizin()
+# Gemini parçaları (17.12): ortak kütüphaneye dosya eklenemediği için GitHub'daki ortaokul_sosyal/gorsel_parcalar/ klasöründen okunur
+GM = os.environ.get("GM_PARCA", "/tmp/site-sorulari/ortaokul_sosyal/gorsel_parcalar")
+for _a, _w, _h in [("gm_kece_otag",487,417),("gm_selcuklu_cami",415,520),("gm_luster_tabak",498,497),("gm_kumbet",390,520),("gm_kadirga",520,392),("gm_atli_sipahi",422,520),("gm_nizamicedit_askeri",208,520),("gm_sadaka_tasi",302,520),("gm_karagoz_hacivat",449,520)]:
+    D[_a] = {"ad": _a, "dosya": os.path.join(GM, _a + ".svg"), "w": _w, "h": _h, "tur": "parca"}
 _n = [0]
 def oran(ad): return D[ad]["w"] / D[ad]["h"]
 
