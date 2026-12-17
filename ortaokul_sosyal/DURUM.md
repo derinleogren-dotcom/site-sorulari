@@ -232,3 +232,9 @@
 - OYSS denetimi: kritik 1 (O2'de paylaşma bileşeni yoktu; O2-S3 ve S6b "c" bileşenine çevrildi), orta 6 (O1-S8 sızıntı → ürün tasarımı K7; O2-S1b kitabe ipucu; O2-S4 çizgi eşleştirme → alan + metinde geçmeyen örnek; O3-S1 kök cevabı veriyordu; O3-S4 kutulara "Kaynak/Hazırlayan" etiketi; O3-S5 1. kanıt hamam), hepsi uygulandı.
 - Yeniden çizim listesi (PNG yasağı kalkınca): sadaka taşı düz silindir; gölge oyunu figürleri Karagöz-Hacivat'a benzemiyor; V08 grafikte değer etiketi yok; vazo amfora gibi; kervansaray Selçuklu tipi.
 - Raporlar: 7/SB.7.3.3/denetim/ (kor_733_a, kor_733_b, kor_733_oyss).
+
+## SB.7.4.1 Türkiye Cumhuriyeti'nin temel nitelikleri — TAMAM (17.12)
+- Test T01–T06 (84 soru, tohum 3771–3776), görselli %71. Kör çözüm 84/84. Anahtarlar: T01 DBCACABACCDDBD · T02 BAABCADBBADCCD · T03 DCDADABDCCACBB · T04 ABDBCACBABDCDA · T05 DDCAABBAABCDCB · T06 ABACADBCDCBDDC
+- OYSS O1 (8, %87), O2 (8, %87), O3 (7, %85); her biri 100 puan; her alt maddede puanlama.tam/kismi/sifir.
+- Kör çözüm düzeltmeleri: T03 S1 dava/adliye netleşti, T02 S10 laiklik tanımı tamamlandı, T04 S11 ✔→X, T05 S3/S6, 1924 Anayasası adı, O2 S2'ye 7. kart. 12 görselin her biri 3 soruda.
+- 17.12 kural taraması (29 kazanım, 262 set): harf tekrarı temiz (3'lü yok); 107 soruya `kaynak` etiketi, 1.354 OYSS alt maddesine KISMİ PUAN ölçütü (puanlama.tam/tam_cevap/kismi/sifir, oy_no 1.1.) ve 89 alt maddeye emir kipli görev cümlesi eklendi. Bu değişiklikler doğrudan sorular.json'a yapıldı; betikler yeniden çalıştırılırsa kaybolur, önce normalizasyon yeniden uygulanmalı.
