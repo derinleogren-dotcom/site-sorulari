@@ -103,6 +103,7 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.O.6.4 tamam: 50 test + 15 OYSS; kör çözüm 50/50; V03 (ok uçları) ve V06 (çamura saplanan tekerlek) yeniden çizildi, uzun doğru şıklar dengelendi.
 - T.O.6.5 tamam: 50 test + 15 OYSS; kör çözüm 50/50; V04/V05/V09 numara yerleri düzeltildi, V06 harf yuvarlakları kaldırıldı. 6.4 setlerine grafikli soru (G01, G02) eklendi.
 - T.O.6.6 tamam: 50 test + 15 OYSS; kör çözüm 50/50; metinler görsellerle eşlendi (V03 kar, V04 kız, V09 kürekler, V11 fotoğraf).
+- T.O.6.7 (Görselle iletilen anlam): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %75; kör çözüm 20/20; PDF ✓ (17.12 kararıyla 20+5 düzeni)
 - Cevap harfi dağılımı: q6.dengele6 (tohumlu rastgele, eşit kota, üst üste en çok 2 aynı harf, ABC/BCD ardışığı yok). 6.1-6.4 yeniden üretildi; uzun doğru şık denetimi (doğru şık ikinciden %25+ uzun olamaz) 6.1-6.4 için temiz.
 
 ## KARAR 17.12 (Mert)
