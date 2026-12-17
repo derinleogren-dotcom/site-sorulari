@@ -735,3 +735,27 @@ def renk_yansima(cisim="kırmızı",gelen=("kırmızı","yeşil","mavi"),yansiya
             ax.add_patch(Ellipse((2.8,2.35),.55,.32,fc="white",ec="#333")); ax.add_patch(Circle((2.8,2.35),.1,fc="#333"))
         if et: ax.text(0,-1.6,et,ha="center",fontsize=10,fontweight="bold")
     return (f,(3.6,2.6))
+
+def teleskop_ciz(tur="mercekli",et=None,parca=None):
+    """Şematik teleskop. tur: mercekli|aynali. parca: {'obj':'K','goz':'L'} gibi etiket."""
+    from matplotlib.patches import Ellipse
+    def f(ax):
+        bos(ax,(-3.4,3.4),(-1.5,1.6))
+        ax.add_patch(Rectangle((-2.6,-.55),4.6,1.1,fc="#eceff1",ec="#37474f",lw=1.5))
+        for y in (.35,0,-.35): ax.annotate("",(-2.0 if tur=="mercekli" else 1.85,y),(-3.3,y),arrowprops=dict(arrowstyle="-|>",color="#fbc02d",lw=1.4))
+        p=parca or {}
+        if tur=="mercekli":
+            ax.add_patch(Ellipse((-2.3,0),.3,1.05,fc="#81d4fa",ec="#01579b",lw=1.4))
+            ax.add_patch(Rectangle((2.0,-.2),.6,.4,fc="#eceff1",ec="#37474f")); ax.add_patch(Ellipse((2.6,0),.12,.38,fc="#81d4fa",ec="#01579b"))
+            for y in (.35,-.35): ax.plot([-2.2,1.9],[y,0],color="#fbc02d",lw=1)
+            if p.get("obj"): ax.annotate(p["obj"],(-2.3,.5),(-2.3,1.3),ha="center",fontsize=11,fontweight="bold",arrowprops=dict(arrowstyle="-"))
+            if p.get("goz"): ax.annotate(p["goz"],(2.6,.2),(2.6,1.1),ha="center",fontsize=11,fontweight="bold",arrowprops=dict(arrowstyle="-"))
+        else:
+            ax.plot(2.0-.18*(np.linspace(-.5,.5,30)/.5)**2,np.linspace(-.5,.5,30),color="#37474f",lw=4)
+            ax.plot([0,0.3],[-.12,.12],color="#37474f",lw=3)
+            for y in (.35,-.35): ax.plot([1.85,0.15],[y,0],color="#fbc02d",lw=1)
+            ax.plot([.15,.15],[0,.95],color="#fbc02d",lw=1); ax.add_patch(Rectangle((-.05,.55),.4,.45,fc="#eceff1",ec="#37474f"))
+            if p.get("obj"): ax.annotate(p["obj"],(2.0,-.4),(2.8,-1.2),ha="center",fontsize=11,fontweight="bold",arrowprops=dict(arrowstyle="-"))
+            if p.get("goz"): ax.annotate(p["goz"],(.15,1.0),(.9,1.4),ha="center",fontsize=11,fontweight="bold",arrowprops=dict(arrowstyle="-"))
+        if et: ax.text(0,-1.3,et,ha="center",fontsize=10,fontweight="bold")
+    return (f,(4.4,2.2))
