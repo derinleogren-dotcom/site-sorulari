@@ -214,3 +214,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.D.7.18 (söz sanatları): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓
 - T.D.7.19 (ikna teknikleri): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓
 - T.D.7.20 (söz varlığı): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓
+- T.D.7.23 (dinlediğini değerlendirme): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
