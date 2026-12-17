@@ -387,3 +387,56 @@ def rota(noktalar,et=None,olcek="1 kare = 10 m",yd=True,gen=(4,3)):
             if et and i<len(et) and et[i]: ax.plot(*p,"o",c="k",ms=5); ax.text(p[0]+.15,p[1]+.15,et[i],fontsize=10,weight="bold")
         ax.set_title(olcek,fontsize=8)
     return (f,gen)
+def _hucre(ax,x,y,r,c="#9ad",cek=True):
+    ax.add_patch(Circle((x,y),r,fc=c,ec="#246",lw=1.2))
+    if cek: ax.add_patch(Circle((x,y),r*.3,fc="#5a7fb0",ec="#246",lw=.8))
+def _yildiz(ax,x,y,r,kol=5,eksik=(),yeni=(),c="#f08a4b"):
+    for i in range(5):
+        a=np.radians(90+72*i)
+        if i in eksik: continue
+        L=r*(.45 if i in yeni else 1)
+        ax.add_patch(matplotlib.patches.Polygon([(x+.25*r*np.cos(a+.6),y+.25*r*np.sin(a+.6)),(x+L*np.cos(a),y+L*np.sin(a)),(x+.25*r*np.cos(a-.6),y+.25*r*np.sin(a-.6))],fc=c,ec="#a5501c"))
+    ax.add_patch(Circle((x,y),.27*r,fc=c,ec="none"))
+def ureme_sema(tur,et=None):
+    """tur: bolunme, tomurcuk, rejenerasyon, eseyli, spor, vejetatif"""
+    def f(ax):
+        bos(ax,(0,10),(-1.6,1.6))
+        if tur=="bolunme":
+            _hucre(ax,1,0,.7); ok(ax,(1.9,0),(2.9,0)); ax.add_patch(matplotlib.patches.Ellipse((4.1,0),1.8,1.1,fc="#9ad",ec="#246")); ax.add_patch(Circle((3.6,0),.2,fc="#5a7fb0")); ax.add_patch(Circle((4.6,0),.2,fc="#5a7fb0"))
+            ok(ax,(5.2,0),(6.2,0)); _hucre(ax,7.1,.6,.5); _hucre(ax,7.1,-.7,.5)
+            for i,x in enumerate((1,4.1,7.1)):
+                if et: ax.text(x,-1.5,et[i],ha="center",fontsize=9,weight="bold")
+        elif tur=="tomurcuk":
+            for i,(x,s) in enumerate(((1.2,0),(4.6,.3),(8,.6))):
+                ax.add_patch(matplotlib.patches.Ellipse((x,0),1.4,1.0,fc="#e8d38a",ec="#8a6d1c"))
+                if s: ax.add_patch(Circle((x+.7+s*.4,.35),.18+s*.45,fc="#e8d38a",ec="#8a6d1c"))
+                if i<2: ok(ax,(x+1.5,0),(x+2.4,0))
+                if et: ax.text(x,-1.5,et[i],ha="center",fontsize=9,weight="bold")
+        elif tur=="rejenerasyon":
+            _yildiz(ax,1.2,0,1.1,eksik=(2,3)); ok(ax,(2.6,0),(3.6,0)); _yildiz(ax,5,0,1.1,yeni=(2,3)); ok(ax,(6.4,0),(7.4,0)); _yildiz(ax,8.7,0,1.1)
+            if et:
+                for i,x in enumerate((1.2,5,8.7)): ax.text(x,-1.5,et[i],ha="center",fontsize=9,weight="bold")
+        elif tur=="eseyli":
+            ax.text(.9,1.2,"Dişi",ha="center",fontsize=9); ax.text(.9,-1.2,"Erkek",ha="center",fontsize=9)
+            _hucre(ax,.9,.5,.4,c="#f7b6c8",cek=False); _hucre(ax,.9,-.5,.4,c="#b6d0f7",cek=False)
+            ok(ax,(1.4,.5),(2.8,.3)); ok(ax,(1.4,-.5),(2.8,-.3))
+            _hucre(ax,3.4,.45,.35,c="#f7b6c8"); ax.add_patch(matplotlib.patches.Ellipse((3.4,-.45),.35,.2,fc="#b6d0f7",ec="#246")); ax.plot([3.58,3.95],[-.45,-.5],c="#246")
+            ax.text(3.4,1.05,(et or ["Yumurta","Sperm","Zigot","Yavru"])[0],ha="center",fontsize=8); ax.text(3.6,-.95,(et or ["","Sperm"])[1],ha="center",fontsize=8)
+            ok(ax,(4.2,0),(5.4,0)); ax.text(4.8,.25,"Döllenme",ha="center",fontsize=7.5); _hucre(ax,6.1,0,.45,c="#d7b6f7"); ax.text(6.1,-.8,(et or ["","","Zigot"])[2],ha="center",fontsize=8)
+            ok(ax,(6.8,0),(7.9,0)); _hucre(ax,8.8,0,.7,c="#d7b6f7"); ax.text(8.8,-1.0,(et or ["","","","Yavru"])[3],ha="center",fontsize=8)
+        elif tur=="spor":
+            ax.plot([1.5,1.5],[-1.2,.3],c="#555",lw=2); ax.add_patch(Circle((1.5,.6),.45,fc="#6b6b6b",ec="k"))
+            r=np.random.RandomState(2)
+            for _ in range(14): ax.add_patch(Circle((2.3+r.uniform(0,2.5),r.uniform(-.6,1.1)),.07,fc="#444"))
+            ok(ax,(5.2,0),(6.4,0))
+            for x in (7.3,8.4,9.3): ax.plot([x,x],[-1.2,-.2],c="#555",lw=1.5); ax.add_patch(Circle((x,0),.22,fc="#6b6b6b"))
+            if et:
+                ax.text(1.5,-1.5,et[0],ha="center",fontsize=9,weight="bold"); ax.text(3.5,-1.5,et[1],ha="center",fontsize=9,weight="bold"); ax.text(8.3,-1.5,et[2],ha="center",fontsize=9,weight="bold")
+        elif tur=="vejetatif":
+            ax.add_patch(Rectangle((0,-1.6),10,.5,fc="#8b5a2b"))
+            ax.plot([1.5,1.5],[-1.1,1.2],c="#2e7d32",lw=3)
+            for yy in (.4,.9): ax.add_patch(matplotlib.patches.Ellipse((1.85,yy),.7,.3,fc="#4caf50"))
+            ax.plot([1.5,4.5,7.5],[-1.05,-.95,-1.05],c="#2e7d32",lw=2)
+            for x in (4.5,7.5): ax.plot([x,x],[-1.0,.2],c="#2e7d32",lw=2); ax.add_patch(matplotlib.patches.Ellipse((x+.3,.2),.6,.25,fc="#4caf50"))
+            if et: ax.text(4.5,1.0,et[0],ha="center",fontsize=9,weight="bold")
+    return (f,(5.2,1.7))
