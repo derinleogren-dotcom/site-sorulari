@@ -142,12 +142,12 @@ Q("G1", "K4 Doğru cümle", "orta",
   kt="olumsuz", uyaran="metin", beceri="have/has")
 # 16
 Q("G1", "K8 Boşluk doldurma", "zor",
-  "Read Kerem's routine.\n\n\"I ______ (get up) at seven. My sister ______ (get up) at half past six. We ______ (not / walk) to school; we take the bus.\"\n\n**Which completes the text?**",
-  "get up – gets up – don't walk",
-  [("gets up – get up – doesn't walk", "Özneler ters."),
-   ("get up – gets up – doesn't walk", "we → don't."),
-   ("get up – get up – don't walk", "sister → gets up.")],
-  "Özneye göre fiil biçimi.", "I, my sister, we.", "get up – gets up – don't walk.",
+  "Read Kerem's routine.\n\n\"I ______ (get up) at seven. My sister ______ (get up) at half past six. We ______ (walk) to school together.\"\n\n**Which completes the text?**",
+  "get up – gets up – walk",
+  [("gets up – get up – walks", "Özneler ters."),
+   ("get up – gets up – walks", "we → walk."),
+   ("get up – get up – walk", "sister → gets up.")],
+  "Özneye göre fiil biçimi.", "I, my sister, we.", "get up – gets up – walk.",
   g=SC(dict(bg="ap_sokak", arka_nesne=[("otobus", 0.7, 0.95, 0.4)], kisiler=[("kerem", "yan_yuruyen", 0.2, 0.55), ("ece", "yan_yuruyen", 0.33, 0.52)])),
   uzun=True, tarif="Kerem ve kardeşi otobüse gidiyor.", beceri="geniş zaman uyumu")
 # 17

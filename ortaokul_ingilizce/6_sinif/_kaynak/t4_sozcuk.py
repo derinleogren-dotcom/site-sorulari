@@ -79,9 +79,9 @@ Q("V1", "K3 Görsel-sözcük", "orta", "Look at the picture.\n\n**Which word des
   [("modern", "Ahşap."), ("glass", "Ahşap."), ("tall", "Tek katlı/iki kat.")],
   "Sıfat seçimi.", "Ahşap ev.", "wooden.", g=SC(dict(bg="ap_orman", nesneler=[("ahsap_ev", 0.5, 0.58, 0.4, "merkez")])), tarif="Ormanda ahşap ev.", beceri="sıfat")
 # 18
-Q("V1", "K12 Bağlam", "orta", "Ali's mum fixes cars in a garage.\n\n**What is her job?**", "mechanic",
+Q("V1", "K12 Bağlam", "orta", "Ali's dad fixes cars like this one in his garage.\n\n**What is his job?**", "mechanic",
   [("dentist", "Diş."), ("lawyer", "Hukuk."), ("baker", "Ekmek.")],
-  "Bağlamdan meslek.", "fixes cars.", "mechanic.", g=SC(dict(bg="ap_sokak", nesneler=[("araba_kirmizi", 0.55, 0.7, 0.3, "merkez")], kisiler=[("isci", "yan_gosteren", 0.22, 0.62)])), tarif="Arabayı gösteren işçi.", beceri="bağlam")
+  "Bağlamdan meslek.", "fixes cars.", "mechanic.", g=SC(dict(bg="ap_sokak", nesneler=[("araba_kirmizi", 0.55, 0.7, 0.3, "merkez")])), tarif="Tamir edilecek araba.", beceri="bağlam")
 # 19
 Q("V1", "K11 Tablo", "orta", "Look at the table.\n\n**Which word goes in the empty box?**", "shop assistant",
   [("farmer", "Tarla."), ("surgeon", "Hastane."), ("pilot", "Havalimanı.")],

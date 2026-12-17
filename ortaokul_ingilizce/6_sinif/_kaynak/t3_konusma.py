@@ -66,7 +66,7 @@ Q("S3", "K6 Mesaj ↔ yanıt", "orta",
 # 8
 Q("S1", "K3 Görsel", "kolay",
   "Defne wants to talk about the picture.\n\n**Which sentence should she start with?**",
-  "In this picture, a girl is wearing a raincoat and holding an umbrella.",
+  "In this picture, a girl is wearing a jacket and holding an umbrella.",
   [("In this picture, it is very sunny.", "Yağmur."),
    ("In this picture, a boy is swimming.", "Yok."),
    ("In this picture, there is a cat.", "Yok.")],
@@ -74,7 +74,7 @@ Q("S1", "K3 Görsel", "kolay",
   g=SC(dict(bg="ap_sokak", kisiler=[("ayse", "yan_semsiyeli", 0.5, 0.62)])), tarif="Yağmurda şemsiyeli kız.", beceri="görsel anlatma", uzun=True)
 # 9
 Q("S6", "K6 Duygu", "orta",
-  "Ali got a bad mark and he looks sad.\n\n**Which is the kindest thing to say?**",
+  "Ali got a bad mark in the Maths exam today.\n\n**Which is the kindest thing to say?**",
   "Don't worry. You can do better next time.",
   [("Ha ha, you're bad at Maths!", "Kaba."),
    ("I don't care.", "Kaba."),
