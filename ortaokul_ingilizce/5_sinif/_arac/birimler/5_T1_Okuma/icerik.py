@@ -1,0 +1,217 @@
+# 5. sınıf · Theme 1 School Life · Okuma (R1–R4) · 20 test + 5 OYSS
+D = "ENG.5.1_Okuma/"
+
+T("K2 En uygun", "kolay", "R2",
+  "Ali and Elif are looking at a poster on the school board. Look at the picture and read the poster quickly.\n\n**What is the poster about?**",
+  "a school music club",
+  [("a sports day at school", "Afişte gitar ve şarkı var; spor bilgisi yok."),
+   ("the library rules", "Kural afişi değil; davet afişi."),
+   ("a national day celebration", "Tarih/bayram bilgisi yok.")],
+  "Hızlı okumada başlık ve resim konuyu verir.", "Afiş: 'MUSIC CLUB · Do you like singing or playing the guitar? Join us!'",
+  "Afiş müzik kulübü hakkındadır.",
+  g=havuz(D + "ING5_T1R_G01.png"), belge=dict(baslik="MUSIC CLUB", satirlar=[["", "Do you like singing or playing the guitar? Join us!"], ["When", "Every Monday, 3.30 p.m."], ["Where", "Music Room"], ["Teacher", "Ms. Arslan"]]),
+  cizim="Okul panosunda gitarlı kulüp afişi; afişe bakan Ali ve Elif.", uyaran="afiş", beceri="göz gezdirerek konu bulma")
+
+T("K1 Öncüllü", "orta", "R3",
+  "Read the lab rules on the poster.\n\nI. Students can eat sandwiches in the lab.\nII. Taking photos is not allowed in the lab.\nIII. Students can't play football in the lab.\n\n**Which of the statements above are correct?**",
+  "II and III",
+  [("I only", "'Don't eat in the lab' kuralını ters anlama."),
+   ("I and II", "Yiyecek yasağını kaçırma."),
+   ("III only", "Fotoğraf yasağını (kamera) atlama.")],
+  "Her ifadeyi afişteki kuralla tek tek karşılaştır.", "Kurallar: telefon yok, yemek yok, top yok, fotoğraf yok.", "II ve III doğru.",
+  g=havuz(D + "ING5_T1R_G02.png"), belge=dict(baslik="LAB RULES", satirlar=[["1", "Don't use your phone."], ["2", "Don't eat in the lab."], ["3", "Don't play ball."], ["4", "Don't take photos."]]),
+  cizim="Kural afişi: telefon, sandviç, top, kamera yasak işaretleri.", uyaran="afiş", beceri="kural metninden ayrıntı")
+
+T("K9 D/Y dizisi", "orta", "R3",
+  "Read Zeynep's student card.\n\n1. Zeynep is in class 5/C.\n2. Zeynep is in the art club.\n3. Zeynep is from Türkiye.\n4. Zeynep's surname is Atatürk.\n\n**Which of the following shows True (T) and False (F) for the sentences in order?**",
+  "T – F – T – F",
+  [("T – T – T – F", "Kulübü (Science) yanlış okuma."),
+   ("T – F – T – T", "Okul adını soyadı sanma."),
+   ("F – F – T – F", "Sınıf bilgisini kaçırma.")],
+  "Her cümleyi kartın ilgili satırıyla karşılaştır.", "Kart: Zeynep Kaya, Atatürk Secondary School, 5/C, Science club, Turkish.", "T – F – T – F.",
+  g=havuz(D + "ING5_T1R_G03.png"), belge=dict(baslik="STUDENT CARD", satirlar=[["Name", "Zeynep Kaya"], ["School", "Atatürk Secondary School"], ["Class", "5/C"], ["Club", "Science club"], ["Nationality", "Turkish"]]),
+  cizim="Öğrenci kimlik kartı: Zeynep'in fotoğrafı, okul simgesi.", uyaran="belge", beceri="kimlik kartından bilgi")
+
+T("K8 Boşluk doldurma", "kolay", "R3",
+  "Emre gets an e-mail from his new pen friend. Read it.\n<i>Hi Emre!</i> My name is Marco. I'm from Italy, so I'm ______. I'm eleven years old. I'm in the football club at my school. Write soon!\n\n**Which of the following completes the e-mail?**",
+  "Italian",
+  [("Italy", "Ülke adı; 'I'm ...' kalıbında milliyet gerekir."),
+   ("German", "Ülke ile milliyet uyumsuz."),
+   ("Turkish", "Marco İtalya'dan; Emre'nin milliyeti ile karıştırma.")],
+  "'I'm from + ülke, so I'm + milliyet' uyumu.", "I'm from Italy, so I'm ______.", "Italy → Italian.",
+  g=havuz(D + "ING5_T1R_G04.png"), cizim="E-posta penceresi; yanda dünya küresi ve Emre'nin portresi.", uyaran="e-posta", beceri="ülke-milliyet")
+
+T("K7 Sıralama", "orta", "R2",
+  "Read the programme for the 23 April celebration at Cumhuriyet Secondary School.\na) Students read poems.\nb) Students do folk dances.\nc) Everybody sings the National Anthem.\n\n**Which is the correct order of these events?**",
+  "c – a – b",
+  [("a – b – c", "Programdaki saatleri dikkate almama."),
+   ("c – b – a", "Şiir ile halk oyununu yer değiştirme."),
+   ("a – c – b", "İstiklal Marşı'nın açılışta olduğunu kaçırma.")],
+  "Programdaki saatlere bakarak olayları sırala.", "09.00 anthem, 09.30 poems, 10.00 folk dances.", "c – a – b.",
+  g=havuz(D + "ING5_T1R_G05.png"),
+  belge=dict(baslik="23 APRIL PROGRAMME", satirlar=[["09.00", "The National Anthem"], ["09.15", "Opening speech by the principal"], ["09.30", "Poems by 5th grade students"], ["10.00", "Folk dances"], ["10.30", "Songs by children from other countries"]]),
+  cizim="Bayram programı afişi: bayrak dizisi, balon, davul-zurna ikonları.", uyaran="program", beceri="programdan sıra")
+
+T("K6 Eşleştirme", "orta", "R2",
+  "Look at the school brochure. Its sections from left to right are I, II and III. Read the texts.\na) You can borrow books and read quietly here.\nb) You can do experiments with microscopes here.\nc) You can run and play football here.\n\n**Which of the following matches the texts with sections I, II and III in order?**",
+  "b – a – c",
+  [("a – b – c", "Laboratuvar ile kütüphaneyi karıştırma."),
+   ("b – c – a", "Kütüphane ile spor sahasını karıştırma."),
+   ("c – a – b", "Bölüm sırasını tersten okuma.")],
+  "Her metnin anahtar sözcüğünü (books, microscopes, football) bölümdeki resimle eşle.",
+  "I laboratuvar, II kütüphane, III spor sahası.", "b – a – c.",
+  g=havuz(D + "ING5_T1R_G06.png"), cizim="Üç bölmeli broşür: laboratuvar, kütüphane, spor sahası fotoğrafları.", uyaran="broşür", beceri="metni bölümle eşleme")
+
+T("K5 Çok sütunlu", "zor", "R3",
+  "This is Ali's timetable. The icons show the lessons: book = Turkish, calculator = Maths, globe = Social Studies, microscope = Science, guitar = Music, paints = Art, ball = PE.\n\n**Which of the following is correct?**",
+  ["Monday and Wednesday", "PE"],
+  [(["Monday and Wednesday", "Maths"], "Cuma ilk dersi yanlış okuma."),
+   (["Tuesday and Thursday", "PE"], "Müzik ile fen ikonlarını karıştırma."),
+   (["Monday and Thursday", "Science"], "Satır ve sütunu karıştırma.")],
+  "Önce gitar ikonlu günleri, sonra Cuma sütununun ilk satırını bul.", "Gitar: Pazartesi 4. ve Çarşamba 2. ders; Cuma 1. ders top (PE).",
+  "Music days: Monday and Wednesday; first lesson on Friday: PE.",
+  g=program([["kitap_acik", "mikroskop", "kure", "hesap_makinesi", "futbol_topu"], ["hesap_makinesi", "kitap_acik", "gitar", "mikroskop", "kure"],
+             ["kure", "futbol_topu", "kitap_acik", "boya_paleti", "hesap_makinesi"], ["gitar", "hesap_makinesi", "boya_paleti", "kitap_acik", "mikroskop"]],
+            ["Mon", "Tue", "Wed", "Thu", "Fri"], ["1st", "2nd", "3rd", "4th"]),
+  sutun=["Music days", "First lesson on Friday"], cizim="Ders programı: 5 gün × 4 ders, ikonlu.", uyaran="tablo", beceri="programdan iki bilgi")
+
+T("K3 Olumsuz kök", "orta", "R3", kt="olumsuz",
+  kok="The club list shows four students. The rows from top to bottom are Emre, Elif, Ali and Zeynep. The columns are the chess club, the art club and the science club (✓ = member).\n\n**Which of the following is <u>NOT</u> true?**",
+  dogru="Zeynep and Elif are in the same club.",
+  celd=[("Emre is in the chess club and the science club.", "Tabloda doğru."), ("Elif is only in the art club.", "Tabloda doğru."),
+        ("Ali and Emre are both in the chess club.", "Tabloda doğru.")],
+  ilke="Her ifadeyi satır satır sına.", veri="Emre: satranç, bilim · Elif: resim · Ali: satranç, resim · Zeynep: bilim.",
+  sonuc="Zeynep bilim, Elif resim kulübünde; aynı kulüpte değiller.",
+  g=havuz(D + "ING5_T1R_G08.png"), cizim="4 öğrenci × 3 kulüp tik/çarpı çizelgesi.", uyaran="tablo", beceri="çizelgeden bilgi")
+
+T("K13 Görüş değerlendirme", "zor", "R4", kt="görüş", grafik=True,
+  kok="The chart shows what the students at Gazi Secondary School buy at the canteen at lunch: sandwiches, pizza, salad and fruit juice. Four students commented on it.\n"
+  "<i>Ece:</i> Sandwiches are the most popular.\n<i>Kerem:</i> More students buy salad than fruit juice.\n<i>Yusuf:</i> Pizza and salad together are as popular as sandwiches and fruit juice together.\n<i>Ayşe:</i> Salad is the least popular.\n\n**Whose comments are correct?**",
+  dogru="Ece and Ayşe",
+  celd=[("Ece, Kerem and Ayşe", "Salata (%15) ile meyve suyunu (%20) karşılaştırmama."),
+        ("Ece, Yusuf and Ayşe", "30+15=45 ile 35+20=55'i eşit sanma."),
+        ("Kerem and Yusuf", "En büyük ve en küçük dilimi karıştırma.")],
+  ilke="Her yorumu yüzdelerle sına.", veri="Sandviç %35, pizza %30, salata %15, meyve suyu %20.", sonuc="Ece ve Ayşe doğru.",
+  g=pasta([35, 30, 15, 20], ["sandvic", "pizza", "salata", "meyve_suyu"]), cizim="Daire grafiği: sandviç 35, pizza 30, salata 15, meyve suyu 20.", uyaran="grafik", beceri="grafiği yorumlama")
+
+T("Görsel seçenek", "kolay", "R2",
+  "Read the poster text quickly.\n\"Are you good at thinking games? Do you want to be a champion? Come to Room 12 on Wednesdays!\"\n\n**Which poster does the text belong to?**",
+  "II",
+  [("I", "Müzik kulübü afişi."), ("III", "Resim kulübü afişi."), ("IV", "Bilim kulübü afişi.")],
+  "'thinking games' satranca işaret eder.", "I müzik, II satranç, III resim, IV bilim.", "II.",
+  g=havuz(D + "ING5_T1R_G10.png", [bant(4, 1, 0.14, ["I", "II", "III", "IV"])]), cizim="4 küçük kulüp afişi (müzik, satranç, resim, bilim).", uyaran="resim", beceri="metni afişle eşleme")
+
+T("K10 Hata bulma", "orta", "R3", kt="olumsuz",
+  kok="Read the letter from the school.\n\n**Which sentence does <u>NOT</u> fit the letter?**",
+  dogru="III",
+  celd=[("I", "Mektubun konusu (bayram)."), ("II", "Tören yeri ve saati."), ("IV", "Velilere uygun istek.")],
+  ilke="Mektubun konusu ve amacıyla ilgisiz cümleyi bul.", veri="Konu: Cumhuriyet Bayramı töreni; (III) 'My favourite food is pizza.'", sonuc="III konudan kopuk.",
+  g=havuz(D + "ING5_T1R_G14.png"),
+  belge=dict(baslik="Dear Parents,", satirlar=[["(I)", "On 29 October, we celebrate Republic Day at our school."], ["(II)", "The ceremony starts at 10 a.m. in the school garden."],
+                                              ["(III)", "My favourite food is pizza."], ["(IV)", "Please send your children in their school uniforms."], ["", "Principal Ayşe Demir"]]),
+  cizim="Okul simgeli mektup kâğıdı.", uyaran="mektup", beceri="metnin bütünlüğü")
+
+T("K2 En uygun", "kolay", "R1",
+  "Before reading, look at the picture and the title of the text: \"SCHOOL NEWS: Our New Chess Club!\"\n\n**What is the text probably about?**",
+  "a new club at school",
+  [("a football match", "Başlıktaki 'Chess' sözcüğünü atlama."), ("a trip to another country", "Başlıkta ülke bilgisi yok."), ("the canteen menu", "Resim ve başlıkla ilgisiz.")],
+  "Okuma öncesi başlık ve resimden konu tahmin edilir.", "Başlık: 'Our New Chess Club!'; resimde gazete okuyan Ali ve satranç tahtası.", "Metin yeni satranç kulübü hakkındadır.",
+  g=sahne(dict(bg="ap_kutuphane", masa=[(0.3, 0.62, 0.45)], kisiler=[("ali", "yan_oturan", 0.22, 0.56)], nesneler=[("gazete", 0.4, 0.625, 0.1), ("satranc", 0.6, 0.625, 0.12)])), cizim="Kütüphanede okul gazetesi okuyan Ali; masada satranç tahtası.", uyaran="resim", beceri="okuma öncesi tahmin")
+
+T("K1 Öncüllü (grafik)", "zor", "R3", grafik=True,
+  kok="The chart shows the students at an international school in İstanbul and their countries.\n\nI. The biggest group of students is from Türkiye.\nII. There are more students from England than from Germany.\nIII. Twelve students are from other countries.\n\n**Which of the statements above are correct?**",
+  dogru="I, II and III",
+  celd=[("I only", "İngiltere-Almanya karşılaştırmasını yapmama."), ("I and II", "4+3+5=12 toplamını yapmama."), ("II and III", "En uzun sütunu gözden kaçırma.")],
+  ilke="Her yargıyı sütun değerleriyle sına; III için toplama yap.", veri="Türkiye 10, Germany 4, Japan 3, England 5.", sonuc="Üçü de doğru.",
+  g=cubuk([10, 4, 3, 5], ["kure", "kure", "kure", "kure"], ["Türkiye", "Germany", "Japan", "England"], 12, 6),
+  cizim="Sütun grafiği: Türkiye 10, Almanya 4, Japonya 3, İngiltere 5.", uyaran="grafik", beceri="grafikten çıkarım")
+
+T("K2 En uygun", "zor", "R4", uzun=True,
+  kok="Read Elif's post on the school website.\n\"Hi! I'm Elif from 5/B. I'm in the drama club. We meet every Friday after school. Last week we started a play about 23 April. I love acting, and I make new friends in the club.\"\n\n**Which comment is the best reply to Elif's post?**",
+  dogru="I love acting too! Can I join your drama club and watch your play about 23 April?",
+  celd=[("I'm from 5/A and my favourite lesson is Maths, so I study every day.", "Elif'in yazısıyla ilgisiz; tepki değil."),
+        ("You mustn't use your phone in the library, so please be quiet there.", "Kural bildirimi; yazıya yanıt değil."),
+        ("The football club meets on Monday, and we play in the sports field.", "Başka kulüp bilgisi; yazıyla bağ kurmaz.")],
+  ilke="Okuduğuna kendi düşünce ve isteğiyle tepki veren cümle seçilir.", veri="Elif: drama club, Friday, play about 23 April.", sonuc="Yazıyla doğrudan bağ kuran ilk seçenek.",
+  uyaran="metin", beceri="okuduğuna tepki")
+
+T("K6 Eşleştirme", "orta", "R3",
+  "Look at the notice board. The cards from left to right are I, II and III. Read the notes.\n1. Please bring your library books back by Friday.\n2. We are visiting Anıtkabir on 10 November. The bus leaves at 8 a.m.\n3. Football match: 5/A and 5/B, Thursday after lunch.\n\n**Which of the following matches the notes with the cards?**",
+  "1 – II, 2 – III, 3 – I",
+  [("1 – I, 2 – III, 3 – II", "Futbol ile kütüphane kartını karıştırma."),
+   ("1 – II, 2 – I, 3 – III", "Gezi otobüsü ile maç kartını karıştırma."),
+   ("1 – III, 2 – II, 3 – I", "Kitap ile otobüs ikonunu karıştırma.")],
+  "Her notun anahtar sözcüğünü (books, bus, football) kart ikonuyla eşle.", "I futbol, II kütüphane, III otobüs.", "1–II, 2–III, 3–I.",
+  g=havuz(D + "ING5_T1R_G09.png"), cizim="Mantar panoda 3 not kartı: futbol topu, kitap, otobüs ikonları.", uyaran="duyuru panosu", beceri="notu kartla eşleme")
+
+T("Tip3k Karar", "orta", "R3",
+  "Read the club days under the pictures and Kerem's note.\n<i>Kerem:</i> I'm only free on Tuesdays. I don't like painting, but I love nature and experiments.\n\n**Which club does Kerem choose?**",
+  "the science club",
+  [("the art club", "Salı günü ama resim sevmiyor."), ("the music club", "Pazartesi; gün şartına uymaz."), ("the chess club", "Perşembe; gün şartına uymaz.")],
+  "Gün ve ilgi şartını birlikte uygula.", "Music Monday, Science Tuesday, Chess Thursday, Art Tuesday.", "Salı + deney = bilim kulübü.",
+  g=ikon_satiri(["gitar", "mikroskop", "satranc", "boya_paleti"], ["Monday", "Tuesday", "Thursday", "Tuesday"]),
+  cizim="4 kulüp ikonu ve altında günleri.", uyaran="resim", beceri="bilgiye göre karar")
+
+T("K8 Boşluk doldurma", "orta", "R3",
+  "Ece and Yusuf are texting about a new student.\n\n**Which of the following completes Ece's second message?**",
+  "Can she speak English?",
+  [("Where is she from?", "Bu bilgi önceki mesajda verilmiş; 'Yes' cevabına uymaz."),
+   ("What's her name?", "Ad zaten verilmiş; 'Yes' ile cevaplanmaz."),
+   ("How old is she?", "'Yes, she speaks…' cevabıyla uyumsuz.")],
+  "Boşluktaki soru sonraki 'Yes, …' cevabına uymalı.", "Yusuf: 'Yes, she speaks Japanese and a little English.'", "Evet/hayır sorusu 'Can she speak English?'.",
+  g=sohbet("ece", "yusuf", [("sol", "Where is the new student from?"), ("sag", "She's from Japan. Her name is Yuki."), ("sol", "______"), ("sag", "Yes, she speaks Japanese and a little English.")]),
+  cizim="Ece ile Yusuf'un mesajlaşma ekranı; Ece'nin ikinci mesajı boş.", uyaran="sohbet ekranı", beceri="mesajdaki boşluk")
+
+T("K3 Olumsuz kök", "kolay", "R2", kt="olumsuz",
+  kok="Look quickly at the school web page.\n\n**Which information can you <u>NOT</u> find on this page?**",
+  dogru="the canteen menu",
+  celd=[("the school clubs", "Sayfada 'Our clubs' bölümü var."), ("the school rules", "Sayfada 'Our rules' bölümü var."), ("the national days at school", "Sayfada 'Our national days' bölümü var.")],
+  ilke="Göz gezdirerek başlıkları tara.", veri="Başlıklar: Our clubs, Our rules, Our national days.", sonuc="Kantin menüsü yok.",
+  belge=dict(baslik="Welcome to Gazi Secondary School!", satirlar=[["Our clubs", "chess, music, drama, science"], ["Our rules", "Be on time. Respect your friends. Keep the school clean."],
+                                                                  ["Our national days", "29 October, 23 April, 19 May"]]),
+  uyaran="web sayfası", beceri="göz gezdirme")
+
+T("K1 Öncüllü", "orta", "R4",
+  "Read Defne's diary.\n\"Today was my first day at my new school. I was nervous in the morning. Then I met Can in the canteen. He is in the chess club, like me! Now I'm happy. I love my new school.\"\n\nI. Defne felt nervous at first.\nII. Defne made a new friend.\nIII. Defne doesn't like her new school.\n\n**Which of the statements above are correct?**",
+  "I and II",
+  [("I only", "Can ile tanışmayı kaçırma."), ("II and III", "Son cümleyi ters anlama."), ("I, II and III", "'I love my new school' cümlesini atlama.")],
+  "Duyguları ve olayları metinle karşılaştır.", "nervous in the morning; met Can; I love my new school.", "I ve II doğru.",
+  uyaran="günlük", beceri="metindeki duyguları yorumlama")
+
+T("K7 Sıralama", "kolay", "R3",
+  "The sentences of Yuki's e-mail are mixed up.\nI. My school is big. I'm in the art club.\nII. Hi Elif, I'm Yuki. I'm from Japan.\nIII. Please write soon and tell me about your school!\nIV. I'm eleven years old, and I'm in class 5/A.\n\n**Which is the correct order?**",
+  "II – IV – I – III",
+  [("II – I – IV – III", "Kişisel bilgiyi okul bilgisinden sonra koyma."), ("IV – II – I – III", "Selamı ortaya koyma."), ("II – IV – III – I", "Kapanışı ortaya koyma.")],
+  "E-posta: selam ve tanıtım → kişisel bilgi → okul → kapanış.", "II selam, IV yaş ve sınıf, I okul, III kapanış.", "II – IV – I – III.",
+  uyaran="e-posta", beceri="metin düzeni")
+
+# ---------------- OYSS
+O("kolay", "R3", "Read Zeynep's student card.",
+  [("Write Zeynep's class.", "5/C", 2, None), ("Write the name of her club.", "the science club", 2, None),
+   ("Write her school and her nationality.", "Atatürk Secondary School; Turkish", 4, "Yalnız biri doğru ise 2 puan.")],
+  "Kart satırlarından bilgi bulunur.", g=havuz(D + "ING5_T1R_G03.png"),
+  belge=dict(baslik="STUDENT CARD", satirlar=[["Name", "Zeynep Kaya"], ["School", "Atatürk Secondary School"], ["Class", "5/C"], ["Club", "Science club"], ["Nationality", "Turkish"]]),
+  cizim="Öğrenci kimlik kartı.", uyaran="belge", beceri="belgeden bilgi")
+O("orta", "R3", "Read Marco's e-mail to Emre.\n<i>Hi Emre!</i> My name is Marco. I'm from Italy. I'm eleven years old. My school is in Rome. I'm in the football club. We play every Tuesday. What about you?",
+  [("Write where Marco is from.", "He is from Italy. / Italy", 2, None), ("Write Marco's age and his club.", "He is eleven. He is in the football club.", 4, "Yalnız biri doğru ise 2 puan."),
+   ("Answer Marco's question. Write two sentences about your school club.", "I'm in the chess club. We meet on Wednesdays. (İçerik 2 + dil 2 puan.)", 4, "Tek cümle ya da dil hatalı ise 2 puan.")],
+  "E-postadan bilgi bulma ve soruya yanıt.", g=havuz(D + "ING5_T1R_G04.png"), cizim="E-posta penceresi, küre, Emre portresi.", uyaran="e-posta", beceri="e-postaya yanıt")
+O("orta", "R2", "Look at the chart about lunch at the canteen.",
+  [("Write the most popular food.", "sandwiches (35%)", 2, None), ("Write the least popular food.", "salad (15%)", 2, None),
+   ("What do you buy at your school canteen? Write one sentence.", "I buy a sandwich and fruit juice. (Uygun cümle 2 puan.)", 2, None)],
+  "Grafikten en çok/en az ve kişisel yanıt.", g=pasta([35, 30, 15, 20], ["sandvic", "pizza", "salata", "meyve_suyu"]), cizim="Kantin öğle tercihleri daire grafiği.", uyaran="grafik", beceri="grafikten bilgi")
+O("zor", "R4", "Read Defne's diary.\n\"It's my first week at my new school. In the mornings, I'm a bit nervous. At break time, I play chess with Can in the canteen. He is in the chess club, like me! Now I'm happy at school.\"",
+  [("Write how Defne feels in the mornings.", "She is (a bit) nervous.", 2, None), ("Write why Defne is happy now.", "Because she has a new friend, Can. They are both in the chess club / They play chess at break time.", 3, "x"),
+   ("Write 2–3 sentences about your new school. How do you feel there? Why?", "I'm happy at my new school. My teacher is kind. I have new friends. (İçerik 3 + dil 2 puan.)", 5, "İçerik var, dil hatalı ise 3 puan.")],
+  "Metindeki duyguları bulup kendi deneyimini yazma.", uyaran="günlük", beceri="okuduğunu kendine uyarlama")
+O("zor", "R3", "Look at the rules poster for the school lab.",
+  [("Write two rules for the lab. Use \"Don't …\".", "Don't use your phone. Don't eat in the lab. / Don't play ball. / Don't take photos.", 4, "Bir kural doğru ise 2 puan."),
+   ("Write one new rule for your classroom.", "Keep the classroom clean. / Don't run in the classroom. (Uygun kural 3 puan.)", 3, "Kural uygun ama cümle hatalı ise 1 puan.")],
+  "Resimli kurallardan kural cümlesi yazma.", g=havuz(D + "ING5_T1R_G02.png"), cizim="Yasak işaretli kural afişi.", uyaran="afiş", beceri="kural cümlesi")
+T_LIST[9], T_LIST[10] = T_LIST[10], T_LIST[9]
+
+# Kısmi puan ölçütleri (her alt maddenin kendi cevabına göre)
+_KISMI = {(1, 3): 'Yalnız okul adını (Atatürk Secondary School) ya da yalnız milliyeti (Turkish) yazar: 2 puan.', (2, 2): 'Yalnız yaşı (eleven) ya da yalnız kulübü (the football club) yazar: 2 puan.', (2, 3): 'Kulübünü tek cümleyle yazar ya da iki cümlede dil hatası var: 2 puan.', (4, 2): 'Yeni arkadaşını (Can) yazar ama kulüp/satranç bilgisini vermez: 2 puan.', (4, 3): 'Duygusunu ve nedenini yazar ama cümlelerde dil hatası var: 3 puan; yalnız duygusunu yazar: 2 puan.', (5, 1): "Resimdeki yasaklardan yalnız biri doğru (ör. 'Don't use your phone.'): 2 puan.", (5, 2): "Sınıfa uygun kuralı yazar ama cümle hatalı (ör. 'No run classroom'): 1 puan."}
+for (_i, _j), _k in _KISMI.items():
+    _p = O_LIST[_i - 1]["parts"][_j - 1]
+    O_LIST[_i - 1]["parts"][_j - 1] = (_p[0], _p[1], _p[2], _k)
