@@ -24,7 +24,7 @@
      "beklenen": "Mektup, kısa mesaj <i>(Ölçüt: Her doğru 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Mektup, kısa mesaj",
-      "kismi": "İstenenlerden yalnız biri doğruysa 1 p.",
+      "kismi": "Her doğru doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -34,11 +34,11 @@
      "soru": "Ali'nin dedesine neden mektup yazmış olabileceğini açıklayınız.",
      "puan": 2,
      "cevap": "Dedesi mektup okumayı seviyor olabilir / telefon kullanmıyor olabilir.",
-     "olcut": "Uygun açıklama 2 p.",
-     "beklenen": "Dedesi mektup okumayı seviyor olabilir / telefon kullanmıyor olabilir. <i>(Ölçüt: Uygun açıklama 2 p.)</i>",
+     "olcut": "Uygun açıklama 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Dedesi mektup okumayı seviyor olabilir / telefon kullanmıyor olabilir»).",
+     "beklenen": "Dedesi mektup okumayı seviyor olabilir / telefon kullanmıyor olabilir. <i>(Ölçüt: Uygun açıklama 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Dedesi mektup okumayı seviyor olabilir / telefon kullanmıyor olabilir»).)</i>",
      "puanlama": {
       "tam": "2 p: Dedesi mektup okumayı seviyor olabilir / telefon kullanmıyor olabilir.",
-      "kismi": "Doğru yönde ama eksik ya da belirsiz açıklama 1 p.",
+      "kismi": "Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Dedesi mektup okumayı seviyor olabilir / telefon kullanmıyor olabilir»).",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -66,7 +66,7 @@
      "beklenen": "şiir, anı, hikâye, bilgilendirici <i>(Ölçüt: Her iki doğru 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: şiir, anı, hikâye, bilgilendirici",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "Her doğru iki doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -80,7 +80,7 @@
      "beklenen": "Hikâye; arkadaşlarım hayal dünyamı tanısın. <i>(Ölçüt: Tür 1 p., neden 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Hikâye; arkadaşlarım hayal dünyamı tanısın.",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "Yalnız tür doğruysa 1 p; yalnız neden doğruysa 1 p.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -132,11 +132,11 @@
      "soru": "Can'ın yazısını daha çok kişiye ulaştırması için bir öneri yazınız.",
      "puan": 2,
      "cevap": "Okul dergisine de gönderebilir.",
-     "olcut": "Uygun öneri 2 p.",
-     "beklenen": "Okul dergisine de gönderebilir. <i>(Ölçüt: Uygun öneri 2 p.)</i>",
+     "olcut": "Uygun öneri 2 p. Kısmi: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+     "beklenen": "Okul dergisine de gönderebilir. <i>(Ölçüt: Uygun öneri 2 p. Kısmi: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.)</i>",
      "puanlama": {
       "tam": "2 p: Okul dergisine de gönderebilir.",
-      "kismi": "Doğru yönde ama eksik ya da belirsiz açıklama 1 p.",
+      "kismi": "Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -160,11 +160,11 @@
      "soru": "Ekim ile Aralık arasında yazı sayısının kaç arttığını yazınız.",
      "puan": 2,
      "cevap": "6",
-     "olcut": "Doğru 2 p.",
-     "beklenen": "6 <i>(Ölçüt: Doğru 2 p.)</i>",
+     "olcut": "Doğru 2 p. Kısmi: İşlemi doğru kurup («6») hesaplama hatası yapan cevaba 1 p verilir.",
+     "beklenen": "6 <i>(Ölçüt: Doğru 2 p. Kısmi: İşlemi doğru kurup («6») hesaplama hatası yapan cevaba 1 p verilir.)</i>",
      "puanlama": {
       "tam": "2 p: 6",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "İşlemi doğru kurup («6») hesaplama hatası yapan cevaba 1 p verilir.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -174,11 +174,11 @@
      "soru": "Yazı sayısının artmasının bir nedenini tahmin ederek yazınız.",
      "puan": 2,
      "cevap": "Öğrenciler yazılarının dergide çıkmasından hoşlandı.",
-     "olcut": "Uygun tahmin 2 p.",
-     "beklenen": "Öğrenciler yazılarının dergide çıkmasından hoşlandı. <i>(Ölçüt: Uygun tahmin 2 p.)</i>",
+     "olcut": "Uygun tahmin 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Öğrenciler yazılarının dergide çıkmasından hoşlandı»).",
+     "beklenen": "Öğrenciler yazılarının dergide çıkmasından hoşlandı. <i>(Ölçüt: Uygun tahmin 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Öğrenciler yazılarının dergide çıkmasından hoşlandı»).)</i>",
      "puanlama": {
       "tam": "2 p: Öğrenciler yazılarının dergide çıkmasından hoşlandı.",
-      "kismi": "Doğru yönde ama eksik ya da belirsiz açıklama 1 p.",
+      "kismi": "Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Öğrenciler yazılarının dergide çıkmasından hoşlandı»).",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -220,7 +220,7 @@
      "beklenen": "Hikâyene biraz daha heyecanlı olaylar eklersen daha çok ilgi çekebilir. <i>(Ölçüt: Nazik 1 p., öneri içeriyor 2 p.)</i>",
      "puanlama": {
       "tam": "3 p: Hikâyene biraz daha heyecanlı olaylar eklersen daha çok ilgi çekebilir.",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "Yalnız nazik doğruysa 1 p; yalnız öneri içeriyor doğruysa 2 p.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -248,7 +248,7 @@
      "beklenen": "Yazı size ait olmalı; adınızı ve sınıfınızı yazınız. <i>(Ölçüt: Her doğru 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Yazı size ait olmalı; adınızı ve sınıfınızı yazınız.",
-      "kismi": "İstenenlerden yalnız biri doğruysa 1 p.",
+      "kismi": "Her doğru doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -258,11 +258,11 @@
      "soru": "Başkasının yazısını kendi adıyla göndermenin neden yanlış olduğunu açıklayınız.",
      "puan": 2,
      "cevap": "Başkasının emeğini sahiplenmek olur; dürüst değildir.",
-     "olcut": "Uygun açıklama 2 p.",
-     "beklenen": "Başkasının emeğini sahiplenmek olur; dürüst değildir. <i>(Ölçüt: Uygun açıklama 2 p.)</i>",
+     "olcut": "Uygun açıklama 2 p. Kısmi: Yargıyı/sonucu doğru verip («Başkasının emeğini sahiplenmek olur») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 p verilir.",
+     "beklenen": "Başkasının emeğini sahiplenmek olur; dürüst değildir. <i>(Ölçüt: Uygun açıklama 2 p. Kısmi: Yargıyı/sonucu doğru verip («Başkasının emeğini sahiplenmek olur») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 p verilir.)</i>",
      "puanlama": {
       "tam": "2 p: Başkasının emeğini sahiplenmek olur; dürüst değildir.",
-      "kismi": "Doğru yönde ama eksik ya da belirsiz açıklama 1 p.",
+      "kismi": "Yargıyı/sonucu doğru verip («Başkasının emeğini sahiplenmek olur») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 p verilir.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -290,7 +290,7 @@
      "beklenen": "Sesi duyuldu; noktalama işaretlerine uydu. <i>(Ölçüt: Her doğru 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Sesi duyuldu; noktalama işaretlerine uydu.",
-      "kismi": "İstenenlerden yalnız biri doğruysa 1 p.",
+      "kismi": "Her doğru doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -304,7 +304,7 @@
      "beklenen": "Göz teması: arada dinleyicilere bakmalı. Dinleme: görüşleri sabırla dinlemeli. <i>(Ölçüt: Her doğru 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Göz teması: arada dinleyicilere bakmalı. Dinleme: görüşleri sabırla dinlemeli.",
-      "kismi": "İstenenlerden yalnız biri doğruysa 1 p.",
+      "kismi": "Her doğru doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -342,11 +342,11 @@
      "soru": "Bu maddeyi doğru hâle getirerek yeniden yazınız.",
      "puan": 3,
      "cevap": "Yazımın altına ev adresimi ve telefon numaramı yazmam.",
-     "olcut": "Doğru düzeltme 3 p.",
-     "beklenen": "Yazımın altına ev adresimi ve telefon numaramı yazmam. <i>(Ölçüt: Doğru düzeltme 3 p.)</i>",
+     "olcut": "Doğru düzeltme 3 p. Kısmi: Beklenen cevabın ana fikrini («Yazımın altına ev adresimi ve telefon numaramı yazmam») içerip öğelerin bir kısmını eksik bırakan cevaba 1 p verilir.",
+     "beklenen": "Yazımın altına ev adresimi ve telefon numaramı yazmam. <i>(Ölçüt: Doğru düzeltme 3 p. Kısmi: Beklenen cevabın ana fikrini («Yazımın altına ev adresimi ve telefon numaramı yazmam») içerip öğelerin bir kısmını eksik bırakan cevaba 1 p verilir.)</i>",
      "puanlama": {
       "tam": "3 p: Yazımın altına ev adresimi ve telefon numaramı yazmam.",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "Beklenen cevabın ana fikrini («Yazımın altına ev adresimi ve telefon numaramı yazmam») içerip öğelerin bir kısmını eksik bırakan cevaba 1 p verilir.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -370,11 +370,11 @@
      "soru": "Arkadaşınızın yazısına yazabileceğiniz bir beğeni notu yazınız.",
      "puan": 2,
      "cevap": "Kahramanını çok güzel anlatmışsın.",
-     "olcut": "Uygun not 2 p.",
-     "beklenen": "Kahramanını çok güzel anlatmışsın. <i>(Ölçüt: Uygun not 2 p.)</i>",
+     "olcut": "Uygun not 2 p. Kısmi: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+     "beklenen": "Kahramanını çok güzel anlatmışsın. <i>(Ölçüt: Uygun not 2 p. Kısmi: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.)</i>",
      "puanlama": {
       "tam": "2 p: Kahramanını çok güzel anlatmışsın.",
-      "kismi": "Doğru yönde ama eksik ya da belirsiz açıklama 1 p.",
+      "kismi": "Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -384,11 +384,11 @@
      "soru": "Arkadaşınızın yazısına yazabileceğiniz bir öneri notu yazınız.",
      "puan": 2,
      "cevap": "Sonuna bir cümle eklersen merak giderilir.",
-     "olcut": "Uygun öneri 2 p.",
-     "beklenen": "Sonuna bir cümle eklersen merak giderilir. <i>(Ölçüt: Uygun öneri 2 p.)</i>",
+     "olcut": "Uygun öneri 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Sonuna bir cümle eklersen merak giderilir»).",
+     "beklenen": "Sonuna bir cümle eklersen merak giderilir. <i>(Ölçüt: Uygun öneri 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Sonuna bir cümle eklersen merak giderilir»).)</i>",
      "puanlama": {
       "tam": "2 p: Sonuna bir cümle eklersen merak giderilir.",
-      "kismi": "Doğru yönde ama eksik ya da belirsiz açıklama 1 p.",
+      "kismi": "Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Sonuna bir cümle eklersen merak giderilir»).",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -416,7 +416,7 @@
      "beklenen": "Gelişimimi görürüm; yazılarımı kolayca paylaşırım. <i>(Ölçüt: Her doğru 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Gelişimimi görürüm; yazılarımı kolayca paylaşırım.",
-      "kismi": "İstenenlerden yalnız biri doğruysa 1 p.",
+      "kismi": "Her doğru doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -430,7 +430,7 @@
      "beklenen": "Ailemle; gelişimimi görsünler. <i>(Ölçüt: Kişi 1 p., neden 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Ailemle; gelişimimi görsünler.",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "Yalnız kişi doğruysa 1 p; yalnız neden doğruysa 1 p.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -472,7 +472,7 @@
      "beklenen": "Anlaşılır ses; dinleyicilere bakmak. <i>(Ölçüt: Her doğru 1 p.)</i>",
      "puanlama": {
       "tam": "2 p: Anlaşılır ses; dinleyicilere bakmak.",
-      "kismi": "İstenenlerden yalnız biri doğruysa 1 p.",
+      "kismi": "Her doğru doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -514,7 +514,7 @@
      "beklenen": "Duyuru: pano; davetiye: arkadaşlara vermek; anı: okul dergisi <i>(Ölçüt: Her uygun eşleştirme 1 p.)</i>",
      "puanlama": {
       "tam": "3 p: Duyuru: pano; davetiye: arkadaşlara vermek; anı: okul dergisi",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "Her doğru uygun eşleştirme için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -552,11 +552,11 @@
      "soru": "Kaan'ın vermesi gereken uygun cevabı yazınız.",
      "puan": 2,
      "cevap": "Teşekkür ederim, sonunu biraz daha geliştireceğim.",
-     "olcut": "Nazik ve uygun cevap 2 p.",
-     "beklenen": "Teşekkür ederim, sonunu biraz daha geliştireceğim. <i>(Ölçüt: Nazik ve uygun cevap 2 p.)</i>",
+     "olcut": "Nazik ve uygun cevap 2 p. Kısmi: Beklenen cevabın ana fikrini («Teşekkür ederim, sonunu biraz daha geliştireceğim») içerip öğelerin bir kısmını eksik bırakan cevaba 1 p verilir.",
+     "beklenen": "Teşekkür ederim, sonunu biraz daha geliştireceğim. <i>(Ölçüt: Nazik ve uygun cevap 2 p. Kısmi: Beklenen cevabın ana fikrini («Teşekkür ederim, sonunu biraz daha geliştireceğim») içerip öğelerin bir kısmını eksik bırakan cevaba 1 p verilir.)</i>",
      "puanlama": {
       "tam": "2 p: Teşekkür ederim, sonunu biraz daha geliştireceğim.",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "Beklenen cevabın ana fikrini («Teşekkür ederim, sonunu biraz daha geliştireceğim») içerip öğelerin bir kısmını eksik bırakan cevaba 1 p verilir.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     },
@@ -566,11 +566,11 @@
      "soru": "Arkadaş görüşlerinin yazıya katkısını açıklayınız.",
      "puan": 2,
      "cevap": "Fark etmediğimiz eksikleri görmemizi sağlar.",
-     "olcut": "Uygun açıklama 2 p.",
-     "beklenen": "Fark etmediğimiz eksikleri görmemizi sağlar. <i>(Ölçüt: Uygun açıklama 2 p.)</i>",
+     "olcut": "Uygun açıklama 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Fark etmediğimiz eksikleri görmemizi sağlar»).",
+     "beklenen": "Fark etmediğimiz eksikleri görmemizi sağlar. <i>(Ölçüt: Uygun açıklama 2 p. Kısmi: Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Fark etmediğimiz eksikleri görmemizi sağlar»).)</i>",
      "puanlama": {
       "tam": "2 p: Fark etmediğimiz eksikleri görmemizi sağlar.",
-      "kismi": "Doğru yönde ama eksik ya da belirsiz açıklama 1 p.",
+      "kismi": "Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 p verilir (tam puan için «Fark etmediğimiz eksikleri görmemizi sağlar»).",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -612,7 +612,7 @@
      "beklenen": "ev adresi, telefon numarası, okul adı <i>(Ölçüt: Her doğru 1 p.)</i>",
      "puanlama": {
       "tam": "3 p: ev adresi, telefon numarası, okul adı",
-      "kismi": "İstenenlerden yalnız biri doğruysa 1 p.",
+      "kismi": "Her doğru doğru için 1 p; eksik ya da hatalı olanlar puan almaz.",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
@@ -640,7 +640,7 @@
      "beklenen": "Anısını yazar, yanlışlarını düzeltir, temize çeker, öğretmenine teslim eder. <i>(Ölçüt: Her doğru adım (sırasıyla) 1 p.)</i>",
      "puanlama": {
       "tam": "4 p: Anısını yazar, yanlışlarını düzeltir, temize çeker, öğretmenine teslim eder.",
-      "kismi": "Yol/yöntem doğru, sonuç hatalıysa 1 p.",
+      "kismi": "İstenen 4 öğeden her doğru öğe için 1 p verilir (beklenen öğeler «Anısını yazar, yanlışlarını düzeltir, temize çeker, öğretmenine teslim eder»).",
       "sifir": "0 p: boş, ilgisiz ya da yanlış cevap."
      }
     }
