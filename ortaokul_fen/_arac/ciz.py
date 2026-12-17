@@ -878,3 +878,28 @@ def galaksi_ciz(isaret=None,et=None,yan=False):
             ax.plot(*isaret,"o",ms=7,mfc="none",mec="#ff5252",mew=2); ax.annotate(et or "",isaret,(max(-2.2,min(1.6,isaret[0]-1.2)),-1.95 if isaret[1]<0 else 1.85),color="w",ha="center",fontsize=10,weight="bold",arrowprops=dict(arrowstyle="->",color="#ff5252"))
         ax.set_xlim(-3,3); ax.set_ylim(-2.2 if not yan else -1.2,2.2 if not yan else 1.2); ax.set_aspect("equal")
     return (f,(4.4,3.3) if not yan else (5,2))
+_YON={"sag":(1,0),"sol":(-1,0),"yukari":(0,1),"asagi":(0,-1),"capraz":(.75,.66)}
+def _is_tek(ax,x0,kuvvet=None,hareket=None,duvar=False,et=None,cisim="kutu",yuk=0):
+    ax.plot([x0-.2,x0+3.2],[0,0],c="#555",lw=2)
+    for i in range(14): ax.plot([x0-.1+i*.24,x0-.25+i*.24],[0,-.15],c="#888",lw=.8)
+    bx=x0+1.0; by=yuk
+    if duvar: ax.add_patch(Rectangle((x0+2.0,0),.35,2.0,fc="#bcaaa4",ec="#5d4037",hatch="//"))
+    if cisim=="kutu": ax.add_patch(Rectangle((bx,by),1.0,.8,fc="#ffcc80",ec="#e65100",lw=1.4))
+    elif cisim=="top": ax.add_patch(Circle((bx+.5,by+.4),.4,fc="#ef9a9a",ec="#b71c1c"))
+    cx,cy=bx+.5,by+.4
+    if kuvvet:
+        d,lab=kuvvet
+        s_,e_={"sag":((bx-.9,cy),(bx,cy)),"sol":((bx+1.9,cy),(bx+1.0,cy)),"yukari":((cx,by+.8),(cx,by+1.7)),"asagi":((cx,by+1.7),(cx,by+.8))}[d]
+        ax.annotate("",e_,s_,arrowprops=dict(arrowstyle="-|>",lw=2.2,color="#d32f2f"))
+        ax.text((s_[0]+e_[0])/2+(.2 if d in("yukari","asagi") else 0),(s_[1]+e_[1])/2+(.12 if d in("sag","sol") else 0),lab,color="#d32f2f",fontsize=11,weight="bold",ha="left" if d in("yukari","asagi") else "center")
+    if hareket:
+        d,lab=hareket; dx,dy=_YON[d]
+        if dy==0: ax.annotate("",(cx+dx*1.0,-.45),(cx-dx*1.0,-.45),arrowprops=dict(arrowstyle="-|>",lw=1.5,ls="--",color="#1565c0")); ax.text(cx,-.75,lab,ha="center",color="#1565c0",fontsize=10)
+        else: ax.annotate("",(bx+1.35,by+.4+dy*1.1),(bx+1.35,by+.4-dy*.1),arrowprops=dict(arrowstyle="-|>",lw=1.5,ls="--",color="#1565c0")); ax.text(bx+1.5,by+.9,lab,color="#1565c0",fontsize=10)
+    if et: ax.text(x0+1.5,2.3,et,ha="center",fontsize=12,weight="bold")
+def is_ciz(durumlar):
+    """durumlar: [dict(kuvvet=("sag","F"),hareket=("sag","x"),duvar=False,et="K",cisim="kutu",yuk=0)]"""
+    def f(ax):
+        for i,d in enumerate(durumlar): _is_tek(ax,i*3.8,**d)
+        ax.set_xlim(-.4,len(durumlar)*3.8-.4); ax.set_ylim(-1.0,2.6); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(min(2.6*len(durumlar)+.4,9.5),2.4))
