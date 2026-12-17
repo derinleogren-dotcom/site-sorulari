@@ -1189,3 +1189,42 @@ def atik_organ(organlar,et=None,atik=None):
             if atik: ax.text(x,1.25,atik[i],ha="center",fontsize=9,bbox=dict(fc="#fffde7",ec="#999"))
         bos(ax,(-1.4,2.6*len(organlar)-1.2),(-1.6,1.7))
     return (f,(1.7*len(organlar),2.2))
+KR_N={"Hava":1.0,"Su":1.33,"Cam":1.5,"Elmas":2.4,"Zeytinyağı":1.47,"Alkol":1.36,"X":1.2,"Y":1.6,"K":1.0,"L":1.5}
+KR_R={"Hava":"#ffffff","Su":"#bbdefb","Cam":"#cfd8dc","Elmas":"#e1bee7","Zeytinyağı":"#fff59d","Alkol":"#e0f7fa","X":"#e8f5e9","Y":"#c8e6c9","K":"#ffffff","L":"#cfd8dc"}
+def _kr(ax,x0,ust,alt,aci,secenek=None,kirilan=True,normal=True,et_aci=False,ok_yon=1,ad=True,L=2.2):
+    import math
+    n1,n2=KR_N[ust],KR_N[alt]
+    ax.add_patch(Rectangle((x0-2.6,0),5.2,2.6,fc=KR_R[ust],ec="none")); ax.add_patch(Rectangle((x0-2.6,-2.6),5.2,2.6,fc=KR_R[alt],ec="none"))
+    ax.plot([x0-2.6,x0+2.6],[0,0],c="#333",lw=1.5)
+    if normal: ax.plot([x0,x0],[-2.4,2.4],c="#777",ls="--",lw=1)
+    a=math.radians(aci); sx,sy=x0-L*math.sin(a),L*math.cos(a)
+    ok(ax,(sx,sy),(x0-.02,0.02),"#e53935"); ax.plot([sx,x0],[sy,0],c="#e53935",lw=2)
+    if kirilan:
+        s=n1/n2*math.sin(a); b=math.asin(min(1,s))
+        ex,ey=x0+L*math.sin(b),-L*math.cos(b); ax.plot([x0,ex],[0,ey],c="#e53935",lw=2); ok(ax,(x0+(ex-x0)*.5,ey*.5),(ex,ey),"#e53935")
+    if secenek:
+        for lab,ang in secenek:
+            b=math.radians(ang); ex,ey=x0+L*math.sin(b),-L*math.cos(b); ax.plot([x0,ex],[0,ey],c="#1e88e5",lw=1.6,ls="-")
+            ax.text(ex+.15*math.sin(b),ey-.2,lab,fontsize=11,weight="bold",color="#1565c0",ha="center")
+    if ad:
+        ax.text(x0+2.5,1.0,ust,ha="right",fontsize=10,weight="bold"); ax.text(x0+2.5,-1.0,alt,ha="right",fontsize=10,weight="bold")
+    if et_aci: ax.text(x0-.45,.75,"α",fontsize=12,color="#c62828"); ax.text(x0+.25,-.9,"β",fontsize=12,color="#c62828")
+def kirilma_ciz(paneller,et=None,gen=None):
+    """paneller: [(ust,alt,aci,dict(opsiyonlar))]"""
+    def f(ax):
+        for i,p in enumerate(paneller):
+            ust,alt,aci=p[:3]; kw=p[3] if len(p)>3 else {}
+            _kr(ax,i*5.8,ust,alt,aci,**kw)
+            if et: ax.text(i*5.8,-3.1,et[i],ha="center",fontsize=12,weight="bold")
+        ax.set_xlim(-2.8,5.8*len(paneller)-3.0); ax.set_ylim(-3.5 if et else -2.8,2.8); ax.set_aspect("equal"); ax.axis("off")
+    return (f,gen or (2.6*len(paneller),2.6))
+def kalem_bardak(et=None,su=True):
+    def f(ax):
+        ax.plot([-1,-1,1,1],[2.2,-1.5,-1.5,2.2],c="#555",lw=2)
+        if su: ax.add_patch(Rectangle((-1,-1.5),2,2.3,fc="#bbdefb",ec="none")); ax.plot([-1,1],[.8,.8],c="#1e88e5",lw=1.5)
+        ax.plot([-1.4,-.15],[3.0,.8],c="#f9a825",lw=6,solid_capstyle="round")
+        if su: ax.plot([.1,.75],[.8,-1.3],c="#f9a825",lw=6,solid_capstyle="round")
+        else: ax.plot([-.15,.95],[.8,-1.1],c="#f9a825",lw=6,solid_capstyle="round")
+        if et: ax.text(0,-2.1,et,ha="center",fontsize=11,weight="bold")
+        bos(ax,(-2.2,2.2),(-2.5,3.3))
+    return (f,(2.2,2.6))
