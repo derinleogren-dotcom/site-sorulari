@@ -170,3 +170,6 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 
 ## 17.12 öğle: proje klasörü doldu
 Çıktılar artık doğrudan bu depoya (`ortaokul_turkce/`), üretici kodlar `ortaokul_turkce/_uretim/`. `ortak5.py`: TR_KOK ortam değişkeni, yeni grafikler `/home/user/yerel_gorsel`. Bütün 20'lik setlerde tek haneli sayısal şıklar 1-2-3-4 sırasında sabitlendi; setler yeniden üretildi.
+
+## 7. sınıf (1. dönem, 1-18. hafta) · üretim: ortaokul_turkce/_uretim/s7_*.py
+- T.O.7.1 (Materyal seçimi): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %70; kör çözüm 20/20; PDF ✓
