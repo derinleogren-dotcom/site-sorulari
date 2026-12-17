@@ -128,12 +128,14 @@ def kuvvet_ok(cisim="kutu",oklar=[("→",3,"F")],zemin=True):
         bos(ax,(-5,5),(-2.2,2.6))
         if zemin: ax.add_patch(Rectangle((-5,-1.6),10,.2,fc="#bbb"))
         ax.add_patch(Rectangle((-.8,-1.4),1.6,1.4,fc="#d9a45b",ec="k")); ax.text(0,-.7,cisim,ha="center",va="center",fontsize=9)
-        for y,(yon,L,e) in enumerate(oklar):
-            if yon=="→": a,b=(.8,-.7+.3*y),(.8+L,-.7+.3*y)
-            elif yon=="←": a,b=(-.8,-.7+.3*y),(-.8-L,-.7+.3*y)
-            elif yon=="↑": a,b=(.2*y,0),(.2*y,L*.6)
-            else: a,b=(.2*y,1.8),(.2*y,.05)
-            ok(ax,a,b,c="#c00"); ax.text((a[0]+b[0])/2,(a[1]+b[1])/2+.25,e,ha="center",fontsize=9,c="#c00")
+        say={}
+        for yon,L,e in oklar:
+            j=say.get(yon,0); say[yon]=j+1
+            if yon=="→": y=-.35-.4*j; a,b=(.8,y),(.8+L,y); tx,ty,ha=b[0]+.1,y,"left"
+            elif yon=="←": y=-.35-.4*j; a,b=(-.8,y),(-.8-L,y); tx,ty,ha=b[0]-.1,y,"right"
+            elif yon=="↑": x=-.35-.7*j; a,b=(x,0),(x,L*.6); tx,ty,ha=x-.12,b[1]*.7,"right"
+            else: x=.35+.7*j; a,b=(x,1.9),(x,.05); tx,ty,ha=x+.12,1.3,"left"
+            ok(ax,a,b,c="#c00"); ax.text(tx,ty,e,ha=ha,va="center",fontsize=9,c="#c00",weight="bold")
     return (f,(5,2.6))
 def terazi(sol="",sag="",egim=0,sol_r="#c66",sag_r="#69c"):
     """egim>0: sol kefe aşağı"""
