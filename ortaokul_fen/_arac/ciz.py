@@ -476,3 +476,20 @@ def bitki_saksi(liste):
             ax.text(x,-1.55,e,ha="center",fontsize=9,weight="bold")
             if d: ax.text(x,2.15,d,ha="center",fontsize=7.5)
     return (f,(1.35*len(liste)+.3,2.3))
+def cim_kap(liste):
+    """liste: [(su:'nemli'|'kuru'|'dolu', cimlendi:bool, etiket, ust_yazi)]"""
+    def f(ax):
+        n=len(liste); bos(ax,(-.9,n*2.2-1.3),(-1.8,2.1)); P=matplotlib.patches
+        for i,(su,cim,e,u) in enumerate(liste):
+            x=i*2.2
+            ax.add_patch(Rectangle((x-.7,-1.2),1.4,2.2,fc="#f3f8fc",ec="#567",lw=1.5))
+            ax.add_patch(Rectangle((x-.68,-1.18),1.36,.45,fc="#fff" if su!="nemli" else "#e3f0fb",ec="#bbb",hatch="..." ))
+            if su=="dolu": ax.add_patch(Rectangle((x-.68,-1.18),1.36,1.9,fc="#90caf9",alpha=.55,ec="none"))
+            for dx in (-.35,0,.35):
+                ax.add_patch(P.Ellipse((x+dx,-.65),.25,.16,fc="#a1887f",ec="#5d4037"))
+                if cim:
+                    ax.plot([x+dx,x+dx+.02],[-.6,-.15],c="#43a047",lw=2); ax.add_patch(P.Ellipse((x+dx+.08,-.1),.18,.09,fc="#66bb6a"))
+                    ax.plot([x+dx,x+dx-.05],[-.72,-.95],c="#efebe9",lw=1.5)
+            ax.text(x,-1.55,e,ha="center",fontsize=9,weight="bold")
+            if u: ax.text(x,1.4,u,ha="center",fontsize=7.5)
+    return (f,(1.35*n+.3 if (n:=len(liste)) else 2,2.3))
