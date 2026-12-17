@@ -564,3 +564,35 @@ def bez_sema(et):
             sx=2.3 if x>0 else (-2.3 if x<0 else (-2.3 if i%2==0 else 2.3))
             ax.annotate(t,(x,y),(sx,y),fontsize=11,fontweight="bold",ha="center",va="center",arrowprops=dict(arrowstyle="-",lw=1))
     return (f,(3.6,3.4))
+
+def yansima_ciz(tur="duzgun",n=3,et=None,yansiyan=True,aci=40):
+    """Paralel ışınların düz (düzgün) veya pürüzlü (dağınık) yüzeyden yansıması."""
+    import math
+    def f(ax):
+        bos(ax,(-3.2,3.2),(-.8,3.2))
+        if tur=="duzgun":
+            ax.add_patch(Rectangle((-3,-.35),6,.35,fc="#b0bec5",ec="#333",lw=1.2))
+            ax.plot([-3,3],[0,0],color="#333",lw=2)
+        else:
+            xs=np.linspace(-3,3,25); ys=np.array([.0 if i%2==0 else .22 for i in range(25)])
+            ax.fill_between(xs,ys,-.35,color="#bcaaa4",ec="#333")
+        a=math.radians(aci); L=2.6
+        rng=np.random.RandomState(3)
+        for i in range(n):
+            x0=-1.2+i*1.0; y0=.0 if tur=="duzgun" else .11
+            sx,sy=x0-L*math.sin(a),y0+L*math.cos(a)
+            ax.annotate("",(x0,y0),(sx,sy),arrowprops=dict(arrowstyle="-|>",color="#e53935",lw=1.8))
+            if yansiyan:
+                b=a if tur=="duzgun" else math.radians([-35,10,55,-10,30][i%5])
+                ex,ey=x0+L*.9*math.sin(b),y0+L*.9*math.cos(b)
+                ax.annotate("",(ex,ey),(x0,y0),arrowprops=dict(arrowstyle="-|>",color="#1e88e5",lw=1.8))
+        if et: ax.text(0,-.65,et,ha="center",fontsize=11,fontweight="bold")
+    return (f,(4,2.6))
+
+def iki_yuzey(et1="K",et2="L",ters=False):
+    def f(ax):
+        sr=[("duzgun",et1),("puruzlu",et2)] if not ters else [("puruzlu",et1),("duzgun",et2)]
+        for k,(tur,et) in enumerate(sr):
+            sub=ax.inset_axes([k*.5,0,.5,1]); yansima_ciz(tur,et=et)[0](sub)
+        ax.axis("off")
+    return (f,(7.6,2.6))
