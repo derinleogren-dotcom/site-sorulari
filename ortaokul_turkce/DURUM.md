@@ -191,3 +191,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.O.7.23 (Özetleme): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %60; kör çözüm 19/20 (S20 kökü netleştirildi); PDF ✓
 - T.O.7.28 (Okumada öz yansıtma): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
 - T.Y.7.1 (Yazma süreci): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %60; kör çözüm 20/20; PDF ✓
+- T.Y.7.2 (Yazma strateji ve teknikleri): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %60; kör çözüm 20/20; PDF ✓
