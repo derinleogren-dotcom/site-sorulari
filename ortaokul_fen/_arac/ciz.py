@@ -27,7 +27,7 @@ def yorunge(konum,bayrak=True,etiket=True,ok_yon=1,baslik=""):
 def tablo(baslik,satir,gen=(5.4,2.2),renk=None):
     def f(ax):
         ax.axis("off"); t=ax.table(cellText=satir,colLabels=baslik,loc="center",cellLoc="center")
-        t.auto_set_font_size(False); t.set_fontsize(10); t.scale(1,1.6)
+        t.auto_set_font_size(False); t.set_fontsize(9); t.auto_set_column_width(list(range(len(baslik)))); t.scale(1,1.6)
         for (i,j),c in t.get_celld().items():
             if i==0: c.set_facecolor("#dbe8f5"); c.set_text_props(weight="bold")
     return (f,gen)
@@ -36,7 +36,8 @@ def cubuk(ad,de,yl,renk="#4a90d9",ylim=None,yatay=None):
         ax.bar(ad,de,color=renk,ec="k"); ax.set_ylabel(yl); ax.spines[["top","right"]].set_visible(False)
         if ylim: ax.set_ylim(*ylim)
         if yatay is not None: ax.axhline(yatay,c="k",lw=.8)
-        for i,v in enumerate(de): ax.text(i,v+(max(de)-min(0,min(de)))*.03 if v>=0 else v-(max(de)-min(de))*.08,str(v),ha="center",fontsize=9)
+        import matplotlib.ticker as mt; ax.yaxis.set_major_formatter(mt.FuncFormatter(lambda v,_: f"{v:,.10g}".replace(",", " ").replace(".", ",")))
+        for i,v in enumerate(de): ax.text(i,v+(max(de)-min(0,min(de)))*.03 if v>=0 else v-(max(de)-min(de))*.08,f"{v:,.10g}".replace(","," ").replace(".",","),ha="center",fontsize=9)
     return (f,(5,3))
 def cizgi(x,ys,etik,xl,yl,stil=("-o","-s")):
     def f(ax):
