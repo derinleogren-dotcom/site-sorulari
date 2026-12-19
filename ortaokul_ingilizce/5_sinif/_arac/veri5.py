@@ -262,8 +262,9 @@ def tablo(basliklar, satirlar, W=1600, H=1000, baslik=None, renk=MAVI, sol_gen=N
                     sa, dk = map(int, h[5:].split(":")); t.saat(cx, cy, min(rh * 0.42, 60), sa, dk)
                 else:
                     if c == 0 and satir_ikon and satir_ikon[r]:
-                        t.avatar(satir_ikon[r], xs[0] + rh * 0.45 + 6, cy, rh * 0.4)
-                        t.text(xs[0] + rh * 0.95, y + 4, gen[0] - rh, rh - 8, h, punto, True)
+                        ar = min(rh * 0.38, 46)
+                        t.avatar(satir_ikon[r], xs[0] + ar + 12, cy, ar)
+                        t.text(xs[0] + 2 * ar + 24, y + 4, gen[0] - 2 * ar - 30, rh - 8, h, punto, True)
                     else:
                         t.text(xs[c] + 12, y + 4, gen[c] - 24, rh - 8, h, punto, c == 0, hiza="l" if c == 0 else "c")
         for x in xs[1:-1]: t.line([(x, y0 + bh), (x, y0 + bh + nr * rh)], "#C9D3DD", 2)
