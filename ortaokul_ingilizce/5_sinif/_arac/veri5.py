@@ -210,7 +210,7 @@ def eposta(kimden, kime, konu, govde, W=1600, H=1000, ikonlar=()):
             t.text(80, y, 190, 56, et, 34, True, GRI); t.text(270, y, W - 400, 56, de, 36, et == "Subject:")
             y += 62; t.line([(80, y - 4), (W - 80, y - 4)], "#DDE2E7", 2)
         gx = W - 80 - (300 if ikonlar else 0)
-        t.text(80, y + 20, gx - 120, H - y - 90, "\n".join(govde), 38, dikey="u", aralik=1.38)
+        t.text(80, y + 20, gx - 120, H - y - 90, "\n".join(govde), 46, dikey="u", aralik=1.38)
         for i, a in enumerate(ikonlar): t.ikon(a, W - 230, y + 120 + i * 230, 190)
         return t.kaydet(yol)
     return fn
@@ -378,8 +378,8 @@ def grafik(etiketler, degerler, maks, adim, W=1600, H=1000, baslik=None, ikonlar
             cx = gx0 + bw * (i + 0.5); top = gy1 - (gy1 - gy0) * v / maks
             rk = (renkler or RENKLER)[i % len(renkler or RENKLER)]
             t.rect(cx - bw * 0.3, top, bw * 0.6, gy1 - top, fill=rk, r=8)
-            if ikonlar and ikonlar[i]: t.ikon(ikonlar[i], cx, gy1 + 50, 76)
-            t.text(cx - bw / 2 + 4, H - (95 if ikonlar else 100), bw - 8, 85 if ikonlar else 90, etiketler[i], 34, True, hiza="c")
+            if ikonlar and ikonlar[i]: t.ikon(ikonlar[i], cx, gy1 + 58, 96)
+            t.text(cx - bw / 2 + 4, H - (82 if ikonlar else 100), bw - 8, 75 if ikonlar else 90, etiketler[i], 36, True, hiza="c")
         t.line([(gx0, gy0 - 10), (gx0, gy1), (gx1, gy1)], INK, 4)
         return t.kaydet(yol)
     return fn
