@@ -1,970 +1,860 @@
 # HB.1.1.4 Bireysel özelliklerini açıklayabilme
 
-Hayat Bilgisi 1 · 50 test + 15 OYSS · görselli test: 45/50 · kalıplar: BG 5, GR 3, K10 4, K13 5, K2 8, K4 4, K6 7, K7 5, K8 5, K9 4
+Hayat Bilgisi 1 · 50 test + 15 OYSS · görselli test: 31/50 · kalıplar: BL 1, BO 4, BS 3, BY 1, DG 1, DV 3, EŞ 3, GR 2, GÖ 2, HT 4, KS 6, SN 7, SR 3, SY 2, TB 3, ÖL 1, ÖZ 4
 
-## 1. (K7 · karşılaştırma · orta · HB.1.1.4_V08.png)
+## 1. (BO · belge/kart okuma · kolay · HB.1.1.4_P01.png)
 
-Grafikte sınıftaki öğrencilerin saç renkleri var. Her yuvarlak bir öğrencidir. Satırlar sırayla kahverengi, siyah, sarı ve kızıl saçlıdır.
+Kerem bu yıl okulumuza yeni geldi. Arkadaşları onu tanısın diye panoya bir kart astı.
 
-Sınıfta en çok hangi saç rengi vardır?
+Karta göre Kerem en iyi hangi işi yapar?
 
-A) Siyah
-B) Sarı
-C) Kahverengi
+A) Resim yapmak
+B) Hızlı koşmak
+C) Şarkı söylemek
 
-**Cevap: A.** Siyah saç satırında 8 yuvarlak var; en uzun satır budur.
+**Cevap: B.** Kartın son satırında “İyi yaptığım iş: hızlı koşmak” yazıyor. Kerem en iyi hızlı koşar.
 
-- B: Sarı 3 öğrencidir.
-- C: Kahverengi 6, siyah 8.
+- A: Kartta resim yapmaktan söz edilmiyor.
+- C: Kartta şarkı söylemek yazmıyor.
 
-## 2. (K2 · tek doğru · orta · HB.1.1.4_V09.png)
+## 2. (DV · uygun davranış · kolay · görselsiz)
 
-Ece'nin doğum günü kutlanıyor. Pastadaki mum sayısı Ece'nin yaşını gösteriyor.
+Sınıfa yeni bir öğrenci geldi. Bazı kelimeleri bizden farklı söylüyor.
 
-Ece kaç yaşına girmiştir?
+Kerem bu arkadaşına nasıl davranmalıdır?
 
-A) 6
-B) 7
-C) 8
+A) Konuşmasını taklit edip gülmeli.
+B) Onu dinleyip arkadaşlık etmeli.
+C) Onunla hiç konuşmamalı.
 
-**Cevap: B.** Pastada 7 mum var. Ece 7 yaşına girmiştir.
+**Cevap: B.** Herkesin konuşması, görünüşü ve sevdikleri farklı olabilir. Farklılıklara saygı duyar, yeni arkadaşımızı dinleriz.
 
-- A: Bir mum eksik sayılmış.
-- C: Bir mum fazla sayılmış.
+- A: Taklit edip gülmek arkadaşımızı üzer; farklılıklarla alay edilmez.
+- C: Farklı konuşan biriyle de arkadaş olabiliriz; onu yalnız bırakmak doğru değildir.
 
-## 3. (K13 · görüş · kolay · HB.1.1.4_V06.png)
+## 3. (KS · karşılaştırma · kolay · HB.1.1.4_P02.png)
 
-Ece: "Kerem ile Yusuf'un saç renkleri farklı."
+Okul hemşiresi Nur Hanım, 1-A sınıfındaki çocukların boyunu ölçtü.
 
-Ayşe: "Kerem ile Yusuf'un kıyafet renkleri farklı."
+Boy cetveline göre en uzun çocuk kimdir?
 
-Kimin söylediği doğrudur?
+A) Yusuf
+B) Ece
+C) Kerem
 
-A) Yalnız Ayşe
-B) İkisi de
-C) Yalnız Ece
+**Cevap: C.** Boylar: Ece 118 cm, Kerem 125 cm, Ayşe 112 cm, Yusuf 121 cm. En büyük sayı 125'tir; en uzun çocuk Kerem'dir.
 
-**Cevap: B.** Kerem siyah saçlı ve mavi tişörtlü; Yusuf sarı saçlı ve kırmızı kazaklı.
+- A: Yusuf 121 cm'dir; Kerem 125 cm ile ondan uzundur.
+- B: Ece 118 cm'dir; Kerem'den kısadır.
 
-- A: Saçları da farklı: siyah ve sarı.
-- C: Kıyafetleri de farklı: mavi ve kırmızı.
+## 4. (GR · resimli grafik · orta · HB.1.1.4_P03.png)
 
-## 4. (GR · grafik · kolay · HB.1.1.1_V15.png)
+1-A sınıfının öğrencileri göz renklerini saydı ve sonucu bir grafikle gösterdi.
 
-Sınıf en sevdiği oyunu seçti. Her resim bir öğrencinin seçimidir. Satırlar sırayla futbol, atlama ipi, uçurtma ve legodur.
+Grafiğe göre sınıfta en az hangi renk göz vardır?
 
-En az seçilen oyun hangisidir?
+A) Mavi
+B) Yeşil
+C) Siyah
 
-A) Atlama ipi
-B) Uçurtma
-C) Lego
+**Cevap: A.** Her göz resmi bir öğrencidir. Kahverengi 9, siyah 5, yeşil 3, mavi 2. En kısa satır mavidir.
 
-**Cevap: C.** Lego satırında yalnız 2 resim var; en kısa satır budur.
+- B: Yeşil gözlü 3 öğrenci var; mavi gözlü 2 öğrenciden fazladır.
+- C: Siyah gözlü 5 öğrenci var; az olan renk bu değildir.
 
-- A: Atlama ipini 3 öğrenci seçmiş, legodan fazla.
-- B: Uçurtmayı 4 öğrenci seçmiş.
+## 5. (BS · boşluk doldurma · kolay · görselsiz)
 
-## 5. (K13 · görüş · orta · HB.1.1.4_V10.png)
+Öğretmen tahtaya iki cümle yazdı: “Hepimizin görünüşü ve sevdiği şeyler … olabilir. Bu farklılıklar bizi özel yapar.”
 
-Kerem: "Boyum ölçüldü, büyüdükçe boyum uzayacak."
-
-Yusuf: "Boyum hiç değişmez."
-
-Kimin söylediği doğrudur?
-
-A) İkisi de
-B) Yalnız Yusuf
-C) Yalnız Kerem
-
-**Cevap: C.** Büyüdükçe boyumuz uzar. Boy cetveli bu değişimi izlemeye yarar.
-
-- A: Yusuf'un söylediği yanlıştır.
-- B: Çocuklar büyüdükçe boyları uzar.
-
-## 6. (K6 · eşleştirme · kolay · HB.1.1.4_V02.png)
-
-Dört çocuğun yüz resmi var.
-
-Saçı en açık renkli (sarı) olan çocuk kaçıncı resimdedir?
-
-A) 1. resim
-B) 2. resim
-C) 4. resim
-
-**Cevap: C.** Dördüncü resimdeki çocuğun saçı sarı.
-
-- A: Birinci çocuğun saçı kahverengi ve iki kuyruklu.
-- B: İkinci çocuğun saçı siyah ve kısa.
-
-## 7. (K2 · tek doğru · kolay · HB.1.1.1_V12.png)
-
-Teneffüste çocuklar bahçede oynuyor.
-
-Uçurtma uçuran çocuk hangisidir?
-
-A) Kırmızı kazaklı çocuk
-B) Yeşil hırkalı kız
-C) Pembe elbiseli kız
-
-**Cevap: C.** Uçurtmanın ipi pembe elbiseli kızın elinde.
-
-- A: Onun yanında top var.
-- B: Onun yanında atlama ipi var.
-
-## 8. (K8 · boşluk · zor)
-
-"Herkesin sevdiği şeyler ... olabilir. Bu farklılıklara saygı duyarız."
-
-Noktalı yere ne gelmelidir?
+Noktalı yere hangisi gelmelidir?
 
 A) yasak
 B) farklı
 C) aynı
 
-**Cevap: B.** İnsanların sevdikleri birbirinden farklı olabilir; bu farklılıklara saygı gösteririz.
+**Cevap: B.** İnsanların görünüşleri ve sevdikleri birbirinden farklı olabilir. İkinci cümledeki “farklılıklar” sözü de bunu gösterir.
 
-- A: Sevdiğimiz şeyler yasak değildir.
-- C: Cümlenin devamı farklılıklardan söz ediyor.
+- A: Görünüşümüz ya da sevdiğimiz şeyler yasak değildir.
+- C: İkinci cümle “farklılıklar” diyor; bu yüzden “aynı” uymaz.
 
-## 9. (K2 · tek doğru · orta · HB.1.1.4_V10.png)
+## 6. (TB · tablo okuma · orta · HB.1.1.4_P04.png)
 
-Öğretmen boy cetveliyle Kerem'in boyunu ölçüyor.
+Beslenme saatinden önce öğretmen, çocuklara hangi yiyecekleri sevdiklerini sordu ve cevapları bir tabloya işaretledi.
 
-Kırmızı çizgi neyi gösterir?
+Tablodaki işaretlere göre havucu seven iki çocuk kimdir?
 
-A) Kerem'in boyunu
-B) Öğretmenin boyunu
-C) Kerem'in yaşını
+A) Kerem ve Ayşe
+B) Ece ve Yusuf
+C) Ece ve Ayşe
 
-**Cevap: A.** Kırmızı çizgi Kerem'in başının hizasında; cetvel boyu ölçer.
+**Cevap: B.** “Havuç” sütununda yukarıdan aşağı bakarız. Tik yalnız Ece ile Yusuf'un satırında var.
 
-- B: Çizgi Kerem'in başının üstünde.
-- C: Yaş boy cetveliyle ölçülmez.
+- A: Kerem'in de Ayşe'nin de havuç kutusunda çarpı var; ikisi de havucu sevmez.
+- C: Ece havucu sever ama Ayşe'nin havuç kutusunda çarpı var.
 
-## 10. (K13 · görüş · zor)
+## 7. (SY · sayma/sayı okuma · orta · HB.1.1.4_P05.png)
 
-İki arkadaş farklılıklar hakkında konuşuyor.
+Yusuf'un doğum günü için arkadaşları evine geldi. Pastadaki her mum, Yusuf'un bir yaşını gösteriyor.
 
-Duru: "Herkes benim gibi olmalı."
+Pastaya göre Yusuf gelecek yıl kaç yaşına girecek?
 
-Kaan: "Farklı olmamız bizi özel yapar."
+A) 8
+B) 7
+C) 9
 
-Kimin söylediği doğrudur?
+**Cevap: A.** Pastada 7 mum var. Yusuf bugün 7 yaşına girdi. Bir yıl sonra 1 yaş daha büyür ve 8 yaşına girer.
 
-A) Yalnız Duru
-B) İkisi de
-C) Yalnız Kaan
+- B: Pastada 7 mum var; 7, Yusuf'un bugün girdiği yaştır.
+- C: Gelecek yıl yalnız 1 yaş büyür; 7'den sonra 8 gelir.
 
-**Cevap: C.** Her insan kendine özgüdür. Farklılıklarımız bizi özel yapar.
+## 8. (ÖZ · özellik belirleme · kolay · görselsiz)
 
-- A: İnsanlar birbirinden farklıdır; herkes aynı olamaz.
-- B: Duru'nun söylediği yanlıştır.
+Yusuf yeni sınıfında kendini tanıtıyor: “Adım Yusuf. Yedi yaşındayım.” Şimdi de görünüşünü anlatmak istiyor.
 
-## 11. (K8 · boşluk · zor · HB.1.1.4_V07.png)
+Yusuf hangisini söylerse görünüşünü anlatmış olur?
 
-Tabloda çocukların elma, pizza ve süt için ne düşündüğü var. Gülen yüz sevdiğini, üzgün yüz sevmediğini gösterir. Satırlar sırayla Ece, Kerem, Ayşe ve Yusuf'undur.
+A) Elma yemeyi severim.
+B) Saçlarım açık kahverengi.
+C) Hızlı koşarım.
 
-Ece: "Ben elmayı ve sütü severim ama ... sevmem."
+**Cevap: B.** Görünüşümüz; saçımız, gözümüz, boyumuz gibi gözle görülen özelliklerimizdir. Saç rengi bir görünüş özelliğidir.
 
-Noktalı yere ne gelmelidir?
+- A: Bu cümle Yusuf'un sevdiği bir şeyi anlatır, görünüşünü değil.
+- C: Bu cümle Yusuf'un yapabildiği bir işi anlatır, görünüşünü değil.
 
-A) elmayı
-B) sütü
-C) pizzayı
+## 9. (BY · büyüme ve değişim · kolay · HB.1.1.4_P06.png)
 
-**Cevap: C.** Ece'nin satırında pizza altında üzgün yüz var.
+Ece hafta sonu annesiyle birlikte eski fotoğraflarına baktı.
 
-- A: Ece elmayı sevdiğini söylüyor.
-- B: Ece sütü sevdiğini söylüyor.
+Albümdeki fotoğraflara göre Ece büyüdükçe ne değişmiştir?
 
-## 12. (K8 · boşluk · orta · HB.1.1.4_V06.png)
+A) Boyu
+B) Adı
+C) Göz sayısı
 
-Kerem ile Yusuf kendilerini karşılaştırıyor.
+**Cevap: A.** Fotoğrafların altında 75 cm, 102 cm ve 118 cm yazıyor. Ece büyüdükçe boyu uzamıştır.
 
-Yusuf: "Benim saçım sarı, Kerem'in saçı ... ."
+- B: Albümün adı her sayfada “Ece”dir; adı değişmemiştir.
+- C: Göz sayımız büyüyünce değişmez; Ece'nin her fotoğrafta iki gözü var.
 
-Noktalı yere ne gelmelidir?
+## 10. (KS · karşılaştırma · orta · HB.1.1.4_P07.png)
 
-A) kızıl
-B) siyah
-C) sarı
+Spor dersinden önce çocuklar ayakkabılarını rafa bıraktı. Öğretmen her ayakkabının altına numarasını yazdı.
 
-**Cevap: B.** Kerem'in saçı siyah.
+Raftaki numaralara göre ayağı en küçük çocuk kimdir?
 
-- A: Kerem'in saçı kızıl değil.
-- C: Sarı saçlı olan Yusuf'tur.
+A) Ece
+B) Kerem
+C) Ayşe
 
-## 13. (GR · grafik · zor · HB.1.1.4_V08.png)
+**Cevap: C.** Ayakkabı numarası küçüldükçe ayak da küçüktür. Numaralar 30, 32, 29 ve 31. En küçük numara 29, Ayşe'nindir.
 
-Grafikte sınıftaki öğrencilerin saç renkleri var. Her yuvarlak bir öğrencidir. Satırlar sırayla kahverengi, siyah, sarı ve kızıl saçlıdır.
+- A: Ece'nin ayakkabısı 30 numaradır; 29'dan büyüktür.
+- B: Kerem'in ayakkabısı 32 numaradır; en büyük ayak onundur.
 
-Siyah saçlılar sarı saçlılardan kaç fazladır?
+## 11. (GÖ · görüş değerlendirme · orta · görselsiz)
 
-A) 3
-B) 5
-C) 11
+Resim dersinde iki arkadaş konuşuyor. Ece: “Herkes benim gibi resim yapmayı sevmeli.” Ayşe: “Herkesin sevdiği şey farklı olabilir.”
 
-**Cevap: B.** 8 - 3 = 5 fazla.
+Hangi çocuğun düşüncesi doğrudur?
 
-- A: Sarı saçlıların sayısı yazılmış.
-- C: İki sayı toplanmış.
+A) Yalnız Ayşe'nin
+B) Yalnız Ece'nin
+C) İkisinin de
 
-## 14. (K6 · eşleştirme · kolay · HB.1.1.1_V05.png)
+**Cevap: A.** İnsanların ilgileri ve sevdikleri farklı olabilir. Kimseyi kendimiz gibi olmaya zorlamayız.
 
-Soldan sırayla Ece, Kerem, Ayşe ve Yusuf, en sevdikleri eşyanın yanında duruyor.
+- B: Herkesin aynı şeyi sevmesi gerekmez; Ece'nin düşüncesi yanlıştır.
+- C: Ece'nin düşüncesi yanlış olduğu için ikisi birden doğru olamaz.
 
-Topu seven çocuk kimdir?
+## 12. (EŞ · eşleştirme · orta · HB.1.1.4_P08.png)
+
+Okulda resim sergisi açılacak. Selin Öğretmen sergi için resim yapacak bir öğrenci seçmek istiyor.
+
+Panodaki bilgilere göre bu iş için en uygun öğrenci kimdir?
+
+A) Ayşe
+B) Yusuf
+C) Ece
+
+**Cevap: C.** Panoda Ece'nin kartında “Resim yaparım.” yazıyor. Resim sergisi için en uygun öğrenci Ece'dir.
+
+- A: Panoya göre Ayşe şarkı söylemeyi iyi yapar.
+- B: Panoya göre Yusuf legodan kule yapmayı iyi yapar.
+
+## 13. (KS · karşılaştırma · kolay · HB.1.1.4_P09.png)
+
+Teneffüste Kerem ile Yusuf bahçede top oynamaya hazırlanıyor. Bir yandan da sevdikleri şeyleri anlatıyorlar.
+
+Konuşmaya göre iki çocuğun da sevdiği şey hangisidir?
+
+A) Elma
+B) Futbol
+C) Muz
+
+**Cevap: B.** Kerem “Futbolu ve elmayı severim.”, Yusuf “Ben futbolu ve muzu severim.” diyor. İkisinin balonunda da futbol var.
+
+- A: Elmayı yalnız Kerem seviyor.
+- C: Muzu yalnız Yusuf seviyor.
+
+## 14. (SN · sonuç çıkarma · orta · görselsiz)
+
+Kerem bisiklete binmeyi bilmiyordu. Her akşam babasıyla parkta çalıştı.
+
+Kerem'in bu çalışmasının sonucu ne olur?
+
+A) Bisikletten hiç hoşlanmaz.
+B) Bisiklete binmeyi öğrenir.
+C) Boyu birden uzar.
+
+**Cevap: B.** Yapamadığımız bir işi düzenli çalışarak öğrenebiliriz. Kerem her akşam çalıştığı için bisiklete binmeyi öğrenir.
+
+- A: Çalışmak bir işi sevmemize engel olmaz; bu sonuç metinden çıkmaz.
+- C: Bisiklet çalışması boyu uzatmaz; boyumuz büyüdükçe yavaş yavaş uzar.
+
+## 15. (BL · balon tamamlama · zor · HB.1.1.4_P10.png)
+
+Ayşe okula gitmeden önce aynanın karşısına geçti. Kendini anlatan bir cümle söyleyecek.
+
+Ayşe'nin balonuna hangisi yazılabilir?
+
+A) Hırkam yeşil, saçım kısa.
+B) Elbisem pembe, saçım örgülü.
+C) Kazağım kırmızı, saçım sarı.
+
+**Cevap: A.** Aynada Ayşe'nin yeşil hırkası ve kısa, koyu saçı görünüyor. Balona bu özellikleri anlatan cümle yazılır.
+
+- B: Ayşe'nin üstünde pembe elbise yok, saçı da örgülü değil.
+- C: Ayşe kırmızı kazak giymiyor; saçı sarı değil, koyu renklidir.
+
+## 16. (TB · tablo okuma · kolay · HB.1.1.4_P11.png)
+
+1-A sınıfına sabah gelen her öğrenci, o gün nasıl hissettiğini panoya adını asarak gösterdi.
+
+Panoya göre bu sabah üzgün olan öğrenci kimdir?
+
+A) Ece
+B) Kerem
+C) Ayşe
+
+**Cevap: B.** “ÜZGÜN” yazan sütunda yalnız Kerem'in adı var.
+
+- A: Ece'nin adı “MUTLU” sütununda.
+- C: Ayşe'nin adı “ŞAŞKIN” sütununda.
+
+## 17. (HT · hata bulma · kolay · görselsiz)
+
+Teneffüste Ayşe, arkadaşı Ece'nin yüzündeki çillere bakıp “Yüzün lekeli!” diyerek güldü.
+
+Ayşe'nin yanlışı nedir?
+
+A) Arkadaşıyla teneffüse çıkması
+B) Arkadaşının görünüşüyle alay etmesi
+C) Arkadaşının yüzüne bakması
+
+**Cevap: B.** Çil, saç rengi, boy gibi görünüş özellikleri kişiden kişiye değişir. Bu özelliklerle alay etmek arkadaşımızı üzer.
+
+- A: Teneffüse arkadaşla çıkmak yanlış değildir.
+- C: Bakmak yanlış değildir; yanlış olan gülüp alay etmektir.
+
+## 18. (SY · sayma/sayı okuma · orta · HB.1.1.4_P12.png)
+
+1-A sınıfında her öğrenci en sevdiği oyunu seçti. Sonuçlar bir sütun grafiğiyle gösterildi.
+
+Grafiğe göre ip atlamayı kaç öğrenci seçmiştir?
+
+A) 6
+B) 8
+C) 4
+
+**Cevap: C.** “İp atlama” sütununun üst ucu, soldaki sayılardan 4'ün hizasındadır.
+
+- A: 6, saklambacı seçen öğrenci sayısıdır.
+- B: 8, futbolu seçen öğrenci sayısıdır.
+
+## 19. (TB · tablo okuma · zor · HB.1.1.4_P13.png)
+
+Kerem, geçen yıl ve bu yıl yapabildiği işleri bir tabloya işaretledi.
+
+Tabloya göre Kerem hangi işi hâlâ yapamıyor?
+
+A) Yüzmek
+B) Bisiklete binmek
+C) Ayakkabı bağlamak
+
+**Cevap: A.** “Bu yıl” sütununda çarpı olan tek iş yüzmektir. Kerem yüzmeyi henüz öğrenmemiştir.
+
+- B: “Bu yıl” sütununda bisiklete binmek için tik var; artık yapabiliyor.
+- C: Ayakkabı bağlamayı bu yıl öğrenmiş; tik var.
+
+## 20. (SN · sonuç çıkarma · orta · görselsiz)
+
+Yusuf yüzmeyi bilmiyor ama çok güzel resim yapıyor. Kerem çok iyi yüzüyor ama resim yaparken zorlanıyor.
+
+Buna göre hangisi söylenebilir?
+
+A) Yusuf hiçbir işi iyi yapamaz.
+B) Kerem her işi çok iyi yapar.
+C) Herkesin iyi yaptığı işler farklı olabilir.
+
+**Cevap: C.** Her çocuğun iyi yaptığı ve zorlandığı işler vardır. Yusuf resimde, Kerem yüzmede iyidir.
+
+- A: Yusuf resim yapmayı çok iyi yapıyor.
+- B: Kerem resim yaparken zorlanıyor.
+
+## 21. (SN · sonuç çıkarma · zor · HB.1.1.4_P14.png)
+
+Fen köşesinde dört arkadaş parmaklarını mürekkebe bastırıp kâğıda bastı.
+
+Kâğıttaki izlere bakan bir öğrenci hangi sonuca ulaşır?
+
+A) Kızların parmak izleri aynıdır.
+B) Erkeklerin parmak izi yoktur.
+C) Herkesin parmak izi farklıdır.
+
+**Cevap: C.** Dört izin çizgileri birbirinden farklıdır. Parmak izi her insanda başkadır.
+
+- A: Ece ile Ayşe'nin izleri birbirine benzemiyor.
+- B: Kerem ile Yusuf'un da izleri kâğıtta var.
+
+## 22. (ÖL · ölçü okuma · orta · HB.1.1.4_P15.png)
+
+Yusuf'un ailesi, her doğum gününde Yusuf'un boyunu kapının kenarına işaretliyor.
+
+İşaretlere göre Yusuf 6 yaşındayken boyu kaç santimetreydi?
+
+A) 115
+B) 109
+C) 121
+
+**Cevap: A.** Kapının yanındaki “6 yaş” işaretinde 115 cm yazıyor.
+
+- B: 109 cm, Yusuf'un 5 yaşındaki boyudur.
+- C: 121 cm, Yusuf'un 7 yaşındaki boyudur.
+
+## 23. (DV · uygun davranış · orta · görselsiz)
+
+Ayşe çok güzel şarkı söylüyor ama okul gösterisinde sahneye çıkmaktan çekiniyor.
+
+Öğretmeni hangisini söylerse Ayşe cesaret bulur?
+
+A) Sen sahneye hiç çıkamazsın.
+B) Senin yerine başkası söylesin.
+C) Sesin çok güzel, bir dene!
+
+**Cevap: C.** İyi yaptığımız işleri başkalarıyla paylaşmak için cesaretlendirilmeye ihtiyaç duyarız. Güzel bir söz Ayşe'ye güven verir.
+
+- A: Bu söz Ayşe'yi üzer ve daha çok çekinmesine yol açar.
+- B: Bu söz Ayşe'ye kendini denemesi için fırsat vermez.
+
+## 24. (EŞ · eşleştirme · kolay · HB.1.1.4_P16.png)
+
+Selin Öğretmen derste bir bilmece oyunu oynatıyor. Bilmeceyi tahtaya yazdı.
+
+Tahtadaki bilmecenin cevabı hangi çocuktur?
+
+A) Ece
+B) Ayşe
+C) Kerem
+
+**Cevap: A.** Saçı iki kuyruklu ve pembe elbiseli çocuk Ece'dir.
+
+- B: Ayşe'nin saçı kısadır, pembe elbise de giymiyor.
+- C: Kerem'in saçı kısadır, mavi tişört giyiyor.
+
+## 25. (KS · karşılaştırma · orta · HB.1.1.4_P17.png)
+
+Ece ile Ayşe aynı sırada oturuyor. İkisi birbirine benzeyen ve benzemeyen yönlerini bir tabloda karşılaştırdı.
+
+Tabloya göre iki kızın aynı olan özelliği hangisidir?
+
+A) Saçı
+B) Sevdiği renk
+C) Yaşı
+
+**Cevap: C.** Tabloda iki sütunda da aynı yazan tek satır “Yaşı”dır: ikisi de 7 yaşında.
+
+- A: Ece'nin saçı uzun, Ayşe'nin saçı kısadır.
+- B: Ece pembeyi, Ayşe yeşili seviyor.
+
+## 26. (BS · boşluk doldurma · orta · görselsiz)
+
+Kerem kardeşine şöyle dedi: “Ben bebekken yürüyemiyordum. Şimdi koşabiliyorum. Çünkü ben … .”
+
+Kerem'in cümlesindeki boşluğa hangisi gelmelidir?
+
+A) büyüdüm
+B) küçüldüm
+C) uyudum
+
+**Cevap: A.** Büyüdükçe vücudumuz gelişir ve yeni işler yapmayı öğreniriz. Kerem büyüdüğü için koşabiliyor.
+
+- B: İnsan zamanla küçülmez; büyür.
+- C: Uyumak, Kerem'in koşmayı öğrenmesinin nedeni değildir.
+
+## 27. (BO · belge/kart okuma · zor · HB.1.1.4_P18.png)
+
+Okulda kulüp seçimi yapılıyor. Kerem ilgi duyduğu bir kulübe yazılmak istiyor.
+
+Afişe göre Kerem hangi gün kulübe gidecek?
+
+A) Salı
+B) Cuma
+C) Perşembe
+
+**Cevap: C.** Kerem “Satranç oynamayı çok severim.” diyor. Afişte satranç kulübü perşembe günüdür.
+
+- A: Salı günü resim kulübü var; Kerem satranç oynamayı seviyor.
+- B: Cuma günü futbol kulübü var; Kerem'in sözünde futbol yok.
+
+## 28. (HT · hata bulma · orta · HB.1.1.4_P19.png)
+
+Ayşe bir süredir tekerlekli sandalye kullanıyor. Parkta arkadaşları top oynuyor.
+
+Konuşmalara göre Ayşe'yi üzen çocuk kimdir?
+
+A) Ece
+B) Kerem
+C) Yusuf
+
+**Cevap: C.** Yusuf “Sen bizimle oynayamazsın!” diyor. Bu söz Ayşe'yi oyundan dışlar ve üzer.
+
+- A: Ece, Ayşe'yi oyuna çağırıyor.
+- B: Kerem topu Ayşe'ye atıyor, onu oyuna katıyor.
+
+## 29. (GÖ · görüş değerlendirme · zor · görselsiz)
+
+Kerem ile Yusuf büyüyünce nelerin değişeceğini konuşuyor. Kerem: “Büyüyünce boyum uzayacak.” Yusuf: “Büyüyünce göz rengim değişecek.”
+
+Hangi çocuğun söylediği doğrudur?
+
+A) Yalnız Yusuf'un
+B) Yalnız Kerem'in
+C) İkisinin de
+
+**Cevap: B.** Büyüdükçe boyumuz uzar. Göz rengimiz ise değişmez.
+
+- A: Göz rengimiz büyüyünce değişmez.
+- C: Yusuf'un söylediği yanlış olduğu için ikisi birden doğru olamaz.
+
+## 30. (BO · belge/kart okuma · kolay · HB.1.1.4_P20.png)
+
+1-A sınıfında her ay, o ay doğan öğrencilerin doğum günü kutlanıyor. Adlar bir takvime yazıldı.
+
+Takvime göre mart ayında kimin doğum günü vardır?
 
 A) Ece
 B) Yusuf
 C) Kerem
 
-**Cevap: C.** Top soldan ikinci çocuğun, Kerem'in yanında.
+**Cevap: C.** Takvimde “Mart” yazan kutuda Kerem'in adı var.
 
-- A: Ece'nin yanında boya paleti var.
-- B: Yusuf'un yanında uçurtma var.
+- A: Ece'nin adı ocak ayında yazıyor.
+- B: Yusuf'un adı ekim ayında yazıyor.
 
-## 15. (K9 · doğru-yanlış · zor · HB.1.1.4_V09.png)
+## 31. (SN · sonuç çıkarma · kolay · HB.1.1.4_P21.png)
 
-1. Pastadaki mum sayısı Ece'nin yaşını gösterir.
+Kerem dolabını toplarken eski bir tişört buldu.
 
-2. Ece altı yaşına girmiştir.
+Annesinin sözüne göre tişört Kerem'e neden küçük gelir?
 
-Bu cümleler doğru mu, yanlış mı?
+A) Kerem bir yaşından beri büyüdü.
+B) Tişört yıkanınca büyüdü.
+C) Kerem bir yaşına yeni girdi.
 
-A) 1. Doğru, 2. Yanlış
-B) 1. Yanlış, 2. Doğru
-C) 1. Doğru, 2. Doğru
+**Cevap: A.** Annesi “Bunu bir yaşındayken giyerdin.” diyor. Kerem o zamandan beri büyüdüğü için tişört ona küçük gelir.
 
-**Cevap: A.** Pastada 7 mum var. Ece yedi yaşına girmiştir.
+- B: Tişört büyümemiş; Kerem'e küçük geliyor.
+- C: Annesi tişörtü bir yaşındayken giydiğini söylüyor; Kerem şimdi daha büyük.
 
-- B: Mumlar yaşı gösterir; 1. cümle doğru.
-- C: Pastada 7 mum var; Ece 7 yaşında.
+## 32. (SR · sıralama · orta · görselsiz)
 
-## 16. (K7 · karşılaştırma · kolay · HB.1.1.4_V01.png)
+Bir bebek büyürken yeni işler yapmayı öğrenir.
 
-Çocuklar boy cetvelinin önünde duruyor. Soldan sırayla Ece, Kerem, Ayşe ve Yusuf'tur.
+Bebeğin bu işleri öğrenme sırası hangisidir?
 
-En kısa boylu çocuk kimdir?
+A) Koşmak, emeklemek, yürümek
+B) Yürümek, koşmak, emeklemek
+C) Emeklemek, yürümek, koşmak
+
+**Cevap: C.** Bebek önce emekler, sonra yürür, en son koşar.
+
+- A: Bebek yürümeyi öğrenmeden koşamaz.
+- B: Emeklemek, yürümekten önce öğrenilir.
+
+## 33. (SR · sıralama · zor · HB.1.1.4_P22.png)
+
+Okulda yetenek şenliği yapılacak. Çocuklar programdaki sıraya göre sahneye çıkacak.
+
+Programa göre şarkı söyleyecek çocuktan hemen önce kim sahneye çıkacak?
+
+A) Kerem
+B) Yusuf
+C) Ece
+
+**Cevap: B.** Şarkıyı 3. sıradaki Ayşe söyleyecek. Ondan hemen önce, 2. sırada Yusuf var.
+
+- A: Kerem 4. sırada; şarkı söyleyen Ayşe'den sonra çıkacak.
+- C: Ece 1. sırada; Ayşe'den hemen önce değil.
+
+## 34. (BO · belge/kart okuma · zor · HB.1.1.4_P23.png)
+
+Ayşe yeni okuluna başladığı gün bir tanıtım formu doldurdu.
+
+Formda Ayşe'nin hangi bilgisi yoktur?
+
+A) Boyu
+B) Sevdiği yemek
+C) Sevdiği hayvan
+
+**Cevap: B.** Formda adı, yaşı, boyu, göz rengi, sevdiği hayvan ve sevdiği oyun var. Sevdiği yemek yazmıyor.
+
+- A: Formda “Boyu: 112 cm” yazıyor.
+- C: Formda “Sevdiği hayvan: kedi” yazıyor.
+
+## 35. (ÖZ · özellik belirleme · zor · HB.1.1.4_P24.png)
+
+Öğretmen “Kendinizi bir cümleyle anlatın.” dedi. Dört öğrenci sırayla konuştu.
+
+Hangi öğrenci bir duygusunu anlatmıştır?
 
 A) Ayşe
-B) Kerem
-C) Yusuf
+B) Ece
+C) Kerem
 
-**Cevap: A.** Ayşe'nin başı en aşağıda.
+**Cevap: A.** Korku bir duygudur. Ayşe “Karanlıkta biraz korkarım.” diyerek duygusunu anlatıyor.
 
-- B: Kerem en uzun çocuktur.
-- C: Yusuf, Ayşe'den uzundur.
+- B: Ece saçını anlatıyor; bu bir görünüş özelliğidir.
+- C: Kerem sevdiği oyunu anlatıyor; bu bir ilgisidir.
 
-## 17. (K6 · eşleştirme · orta · HB.1.1.4_V02.png)
+## 36. (HT · hata bulma · orta · görselsiz)
 
-Dört çocuğun yüz resmi var.
+Sınıfta yakalamaç oynanacak. Kerem “Saçı kısa olanlar oynayamaz!” dedi.
 
-1. İki kuyruklu saç &nbsp;&nbsp; 2. Küt kesim siyah saç
+Kerem'in davranışındaki yanlış nedir?
 
-Bu özellikler hangi resimlerdedir?
+A) Oyun oynamak istemesi
+B) Arkadaşlarını görünüşü yüzünden oyundan dışlaması
+C) Arkadaşlarıyla konuşması
 
-A) 1 → 1. resim, 2 → 2. resim
-B) 1 → 3. resim, 2 → 1. resim
-C) 1 → 1. resim, 2 → 3. resim
+**Cevap: B.** Saç uzunluğu bir görünüş özelliğidir. Kimse görünüşü yüzünden oyundan dışlanmaz.
 
-**Cevap: C.** İki kuyruklu saç birinci resimde, küt kesim siyah saç üçüncü resimde.
+- A: Oyun oynamak istemek yanlış değildir.
+- C: Arkadaşlarla konuşmak yanlış değildir; yanlış olan söylediği sözdür.
 
-- A: 2. resimdeki çocuğun saçı kısa, küt değil.
-- B: Eşleştirme ters yapılmış.
+## 37. (EŞ · eşleştirme · zor · HB.1.1.4_P25.png)
 
-## 18. (K2 · tek doğru · zor)
+Ece kendini anlatan kartları üç kutuya ayırıyor. Elinde son bir kart kaldı.
 
-Elif: "Benim saçım kıvırcık, gözlerim kahverengi. Resim yapmayı çok severim."
+Ece elindeki kartı hangi kutuya koymalıdır?
 
-Elif'in söylediklerinden hangisi sevdiği bir şeydir?
+A) “Sevdiklerim” kutusuna
+B) “Görünüşüm” kutusuna
+C) “Yapabildiklerim” kutusuna
 
-A) Kıvırcık saç
-B) Resim yapmak
-C) Kahverengi göz
+**Cevap: C.** Ece'nin elindeki kartta “Ayakkabımı bağlarım.” yazıyor. Bu, Ece'nin yapabildiği bir iştir.
 
-**Cevap: B.** Saç ve göz dış görünüşümüzü anlatır. "Severim" dediği şey resim yapmaktır.
+- A: Kartta sevdiği bir şey değil, yapabildiği bir iş yazıyor.
+- B: Ayakkabı bağlamak gözle görülen bir özellik değil, bir iştir.
 
-- A: Bu Elif'in bir dış görünüş özelliğidir.
-- C: Bu Elif'in bir dış görünüş özelliğidir.
+## 38. (SR · sıralama · kolay · HB.1.1.4_P26.png)
 
-## 19. (BG · bağlam · zor · HB.1.1.1_V02.png)
+Spor dersinde koşu yarışı yapıldı. Yarışta ilk üçe giren çocuklar kürsüye çıktı.
 
-Kerem kendini sınıfa tanıtıyor.
-
-Kerem kendini tanıtırken hangisini söylerse bir özelliğini anlatmış olur?
-
-A) Bugün hava güneşli.
-B) Okulumuz çok büyük.
-C) Futbol oynamayı severim.
-
-**Cevap: C.** Bireysel özellik kişinin kendisiyle ilgilidir: sevdikleri, görünüşü, yapabildikleri.
-
-- A: Bu havayı anlatır.
-- B: Bu okulu anlatır, Kerem'i değil.
-
-## 20. (K6 · eşleştirme · zor · HB.1.1.1_V05.png)
-
-Soldan sırayla Ece, Kerem, Ayşe ve Yusuf, en sevdikleri eşyanın yanında duruyor. Yusuf'un tanıtım kartında balık ve uçurtma resmi var.
-
-Yusuf'un yanındaki eşya hangisidir?
-
-A) Kitap
-B) Uçurtma
-C) Top
-
-**Cevap: B.** Yusuf en sağda, kırmızı kazaklı; yanında uçurtma var. Kartındaki uçurtma da bunu gösterir.
-
-- A: Kitap, Ayşe'nin yanında duruyor.
-- C: Top, Kerem'in yanında duruyor.
-
-## 21. (K2 · tek doğru · zor · HB.1.1.4_V07.png)
-
-Tabloda çocukların elma, pizza ve süt için ne düşündüğü var. Gülen yüz sevdiğini, üzgün yüz sevmediğini gösterir. Satırlar sırayla Ece, Kerem, Ayşe ve Yusuf'undur.
-
-Her yiyeceği seven çocuk kimdir?
+Kürsüye göre yarışta ikinci olan çocuk kimdir?
 
 A) Yusuf
-B) Ayşe
-C) Ece
-
-**Cevap: A.** Yalnız Yusuf'un satırındaki üç yüz de gülüyor.
-
-- B: Ayşe sütü sevmiyor.
-- C: Ece pizzayı sevmiyor.
-
-## 22. (K4 · sayma · kolay · HB.1.1.1_V15.png)
-
-Sınıf en sevdiği oyunu seçti. Her resim bir öğrencinin seçimidir. Satırlar sırayla futbol, atlama ipi, uçurtma ve legodur.
-
-Futbolu kaç öğrenci seçmiştir?
-
-A) 3
-B) 4
-C) 5
-
-**Cevap: C.** Futbol satırında 5 top var.
-
-- A: Atlama ipini 3 öğrenci seçmiş.
-- B: Uçurtmayı 4 öğrenci seçmiş.
-
-## 23. (BG · bağlam · orta · HB.1.1.4_V06.png)
-
-Kerem ile Yusuf yan yana duruyor.
-
-İki çocuğun farklı olan özelliği hangisidir?
-
-A) Göz sayısı
-B) El sayısı
-C) Saç rengi
-
-**Cevap: C.** Kerem'in saçı siyah, Yusuf'un saçı sarı. Saç rengi kişiden kişiye değişir.
-
-- A: İkisinin de iki gözü var.
-- B: İkisinin de iki eli var.
-
-## 24. (K2 · tek doğru · kolay · HB.1.1.4_V01.png)
-
-Çocuklar boy cetvelinin önünde duruyor. Soldan sırayla Ece, Kerem, Ayşe ve Yusuf'tur.
-
-En uzun boylu çocuk kimdir?
-
-A) Kerem
-B) Ayşe
-C) Ece
-
-**Cevap: A.** Kerem'in başı en yukarıda, kesik çizgilere göre en uzun o.
-
-- B: Ayşe en kısa çocuktur.
-- C: Ece'nin başı Kerem'inkinden aşağıda.
-
-## 25. (K6 · eşleştirme · kolay · HB.1.1.4_V04.png)
-
-Üstte soldan Ece, Kerem, Ayşe ve Yusuf'un resmi var. Alttaki kartlar karışık verildi. Her kartta çocuğun en sevdiği renk, hayvan ve etkinlik var. Kartın rengi, çocuğun giysisinin rengiyle aynıdır.
-
-Kırmızı renkli kart kimindir?
-
-A) Kerem'in
-B) Yusuf'un
-C) Ece'nin
-
-**Cevap: B.** Kırmızı kazak giyen Yusuf'tur. Kırmızı kartta balık ve uçurtma var.
-
-- A: Kerem mavi tişörtlü; onun kartı mavi.
-- C: Ece pembe elbise giyiyor; onun kartı pembe.
-
-## 26. (GR · grafik · orta · HB.1.1.1_V15.png)
-
-Sınıf en sevdiği oyunu seçti. Her resim bir öğrencinin seçimidir. Satırlar sırayla futbol, atlama ipi, uçurtma ve legodur.
-
-Bu grafik öğrencilerin hangi özelliğini gösterir?
-
-A) Boylarını
-B) Sevdikleri oyunları
-C) Saç renklerini
-
-**Cevap: B.** Grafikte oyun eşyaları var; her öğrenci sevdiği oyunu seçmiş.
-
-- A: Grafikte boy ölçüsü yok.
-- C: Grafikte saç resmi yok.
-
-## 27. (K7 · karşılaştırma · orta · HB.1.1.4_V01.png)
-
-Çocuklar boy cetvelinin önünde duruyor. Soldan sırayla Ece, Kerem, Ayşe ve Yusuf'tur.
-
-Hangisi doğrudur?
-
-A) Ece, Kerem'den uzundur.
-B) Yusuf, Ayşe'den uzundur.
-C) Ayşe, Kerem'den uzundur.
-
-**Cevap: B.** Yusuf'un başı Ayşe'ninkinden yukarıda.
-
-- A: Kerem, Ece'den uzundur.
-- C: Kerem en uzundur.
-
-## 28. (K10 · hata bulma · orta)
-
-Can, arkadaşı Nil'in gözlüğüne bakıp ona güldü.
-
-Can'ın hatası nedir?
-
-A) Arkadaşına bakması
-B) Arkadaşıyla konuşması
-C) Arkadaşının farklı özelliğiyle alay etmesi
-
-**Cevap: C.** Herkesin özellikleri farklıdır. Farklılıklarla alay edilmez, saygı duyulur.
-
-- A: Bakmak hata değildir.
-- B: Konuşmak hata değildir.
-
-## 29. (K2 · tek doğru · kolay · HB.1.1.4_V05.png)
-
-Ece aynaya bakıyor.
-
-Ece'nin elbisesi hangi renktir?
-
-A) Mavi
-B) Yeşil
-C) Pembe
-
-**Cevap: C.** Hem Ece'nin hem aynadaki görüntüsünün elbisesi pembe.
-
-- A: Mavi tişörtü Kerem giyer; Ece'nin elbisesi pembe.
-- B: Ece'nin elbisesi yeşil değil.
-
-## 30. (BG · bağlam · kolay · HB.1.1.4_V03.png)
-
-Ayşe kendini tanıtan bir kart hazırladı. Kartta sevdiği renk, yiyecek, etkinlik ve hayvan var.
-
-Ayşe'nin en sevdiği hayvan hangisidir?
-
-A) Köpek
-B) Balık
-C) Kedi
-
-**Cevap: C.** Kartın son karesinde kedi resmi var.
-
-- A: Kartta köpek resmi yok.
-- B: Kartta balık resmi yok.
-
-## 31. (K7 · sıralama · zor · HB.1.1.4_V08.png)
-
-Grafikte sınıftaki öğrencilerin saç renkleri var. Her yuvarlak bir öğrencidir. Satırlar sırayla kahverengi, siyah, sarı ve kızıl saçlıdır.
-
-Saç renkleri azdan çoğa doğru nasıl sıralanır?
-
-A) Sarı, kızıl, kahverengi, siyah
-B) Siyah, kahverengi, sarı, kızıl
-C) Kızıl, sarı, kahverengi, siyah
-
-**Cevap: C.** Kızıl 2, sarı 3, kahverengi 6, siyah 8.
-
-- A: Kızıl 2, sarı 3; kızıl daha azdır.
-- B: Bu çoktan aza sıralamadır.
-
-## 32. (BG · bağlam · orta · HB.1.1.4_V03.png)
-
-Ayşe kendini tanıtan bir kart hazırladı.
-
-Ayşe boş zamanında ne yapmayı sever?
-
-A) Kitap okumayı
-B) Resim yapmayı
-C) Top oynamayı
-
-**Cevap: A.** Karttaki açık kitap resmi Ayşe'nin kitap okumayı sevdiğini gösterir.
-
-- B: Kartta boya resmi yok.
-- C: Kartta top resmi yok.
-
-## 33. (K9 · doğru-yanlış · orta · HB.1.1.4_V07.png)
-
-Tabloda çocukların elma, pizza ve süt için ne düşündüğü var. Gülen yüz sevdiğini, üzgün yüz sevmediğini gösterir. Satırlar sırayla Ece, Kerem, Ayşe ve Yusuf'undur.
-
-1. Kerem elmayı sever.
-
-2. Ayşe pizzayı sever.
-
-Bu cümleler doğru mu, yanlış mı?
-
-A) 1. Yanlış, 2. Doğru
-B) 1. Doğru, 2. Doğru
-C) 1. Doğru, 2. Yanlış
-
-**Cevap: A.** Kerem elmayı sevmiyor, Ayşe pizzayı seviyor.
-
-- B: Kerem'in elma kutusunda üzgün yüz var.
-- C: Ayşe'nin pizza kutusunda gülen yüz var.
-
-## 34. (K7 · karşılaştırma · zor · HB.1.1.4_V01.png)
-
-Çocuklar boy cetvelinin önünde duruyor. Soldan sırayla Ece, Kerem, Ayşe ve Yusuf'tur.
-
-Çocuklar uzundan kısaya sıralanırsa ikinci kim olur?
-
-A) Ayşe
-B) Yusuf
-C) Ece
-
-**Cevap: B.** Uzundan kısaya: Kerem, Yusuf, Ece, Ayşe.
-
-- A: Ayşe en kısadır, sonda yer alır.
-- C: Ece, Yusuf'tan kısadır.
-
-## 35. (BG · bağlam · zor)
-
-Arda: "Ben hızlı koşarım ama ip atlamakta zorlanırım. Kardeşim ise ip atlamayı çok iyi yapar."
-
-Arda'nın sözlerinden hangisi çıkarılabilir?
-
-A) Arda hiçbir oyunu sevmez.
-B) Herkesin iyi yaptığı işler farklı olabilir.
-C) Kardeşi hızlı koşamaz.
-
-**Cevap: B.** Arda koşmada, kardeşi ip atlamada iyidir. İnsanların yetenekleri farklı olabilir.
-
-- A: Arda koşmada iyi olduğunu söylüyor.
-- C: Kardeşinin koşusu hakkında bilgi yok.
-
-## 36. (K13 · görüş · zor · HB.1.1.4_V09.png)
-
-Doğum günü sahnesine bakan iki öğrenci konuşuyor.
-
-Mina: "Ece bir yıl sonra 8 yaşına girecek."
-
-Efe: "Ece bir yıl önce 6 yaşındaydı."
-
-Kimin söylediği doğrudur?
-
-A) İkisi de
-B) Yalnız Mina
-C) Yalnız Efe
-
-**Cevap: A.** Pastada 7 mum var. 7 + 1 = 8, 7 - 1 = 6. İkisi de doğru.
-
-- B: Ece şimdi 7 yaşında; bir yıl önce 6 yaşındaydı.
-- C: Bir yıl sonra 8 yaşına girecek; Mina da doğru.
-
-## 37. (K9 · doğru-yanlış · kolay · HB.1.1.4_V10.png)
-
-1. Öğretmen çocuğun boyunu ölçüyor.
-
-2. Çocuk kırmızı tişört giyiyor.
-
-Bu cümleler doğru mu, yanlış mı?
-
-A) 1. Doğru, 2. Yanlış
-B) 1. Doğru, 2. Doğru
-C) 1. Yanlış, 2. Yanlış
-
-**Cevap: A.** Öğretmen boy cetveliyle çocuğun boyunu ölçüyor. Çocuk mavi tişört giyiyor.
-
-- B: Çocuğun tişörtü mavi.
-- C: Öğretmen boy cetveliyle ölçüm yapıyor; 1. cümle doğru.
-
-## 38. (K4 · sayma · orta · HB.1.1.1_V05.png)
-
-Soldan sırayla Ece, Kerem, Ayşe ve Yusuf, en sevdikleri eşyanın yanında duruyor.
-
-Kaç çocuk etek ya da elbise giyiyor?
-
-A) 1
-B) 2
-C) 3
-
-**Cevap: B.** Ece elbise, Ayşe etek giyiyor: 2 çocuk.
-
-- A: Ece elbise, Ayşe etek giyiyor; ikisi de sayılmalı.
-- C: Kerem ve Yusuf pantolon giyiyor.
-
-## 39. (K6 · eşleştirme · orta · HB.1.1.4_V04.png)
-
-Üstte soldan Ece, Kerem, Ayşe ve Yusuf'un resmi var. Alttaki kartlar karışık verildi. Her kartta çocuğun en sevdiği renk, hayvan ve etkinlik var. Kartın rengi, çocuğun giysisinin rengiyle aynıdır.
-
-Köpeği en çok seven çocuk kimdir?
-
-A) Kerem
-B) Yusuf
+B) Kerem
 C) Ayşe
 
-**Cevap: A.** Köpek mavi kartta. Mavi tişörtlü Kerem'in kartıdır.
+**Cevap: A.** Kürsüde 2 yazan basamakta Yusuf duruyor.
 
-- B: Yusuf'un kartında balık var.
-- C: Ayşe'nin kartında kedi var.
+- B: Kerem 1 yazan basamakta; birinci olmuş.
+- C: Ayşe 3 yazan basamakta; üçüncü olmuş.
 
-## 40. (K2 · tek doğru · kolay · HB.1.1.4_V05.png)
+## 39. (SN · sonuç çıkarma · zor · görselsiz)
 
-Ece aynaya bakıyor.
+Ece ile ikiz kardeşi Ela'nın yüzleri birbirine çok benziyor. Ece kitap okumayı, Ela ise top oynamayı seviyor.
 
-Ece aynada ne görür?
+Ece ile Ela için hangisi söylenebilir?
 
-A) Annesini
-B) Kendini
-C) Kerem'i
+A) İkizlerin sevdiği her şey aynıdır.
+B) Birbirine benzeyenlerin sevdikleri farklı olabilir.
+C) Ela da en çok kitap okumayı sever.
 
-**Cevap: B.** Ayna önündekini gösterir. Ece aynada kendi görüntüsünü görüyor.
+**Cevap: B.** Görünüşleri benzeyen kişilerin ilgileri farklı olabilir. Ece ile Ela buna örnektir.
 
-- A: Aynanın önünde yalnız Ece var.
-- C: Odada Kerem yok.
+- A: Ece ile Ela ikiz ama farklı şeyler seviyor.
+- C: Ela'nın sevdiği şey top oynamaktır.
 
-## 41. (K4 · sayma · zor · HB.1.1.4_V07.png)
+## 40. (SN · sonuç çıkarma · orta · HB.1.1.4_P27.png)
 
-Tabloda çocukların elma, pizza ve süt için ne düşündüğü var. Gülen yüz sevdiğini, üzgün yüz sevmediğini gösterir. Satırlar sırayla Ece, Kerem, Ayşe ve Yusuf'undur.
+Kerem her akşam günlüğüne o gün yaşadıklarını yazıyor.
 
-Tabloda kaç üzgün yüz vardır?
+Günlüğe göre Kerem'i sevindiren olay hangisidir?
 
-A) 2
+A) Gol atması
+B) Resim yapması
+C) Günlük yazması
+
+**Cevap: A.** Günlüğün sağ sayfasında “Gol attım. Çok sevindim!” yazıyor.
+
+- B: Günlükte resmi güzel olmadığı için üzüldüğünü yazıyor.
+- C: Günlükte bu konuda bir duygu yazmıyor.
+
+## 41. (SN · sonuç çıkarma · zor · HB.1.1.4_P28.png)
+
+Yusuf, arkadaşı Ece'ye odasını gösteriyor. Odasında en sevdiği eşyalar var.
+
+Odadaki eşyalara göre Yusuf'un ilgi duyduğu şey hangisi olabilir?
+
+A) Yüzme
+B) Yemek yapmak
+C) Müzik
+
+**Cevap: C.** Odada gitar, piyano ve nota resmi var. Bunlar müzikle ilgili eşyalardır.
+
+- A: Odada yüzmeyle ilgili bir eşya yok.
+- B: Odada mutfak eşyası yok.
+
+## 42. (KS · karşılaştırma · kolay · görselsiz)
+
+Kerem 7 yaşında. Kardeşi Can ise 4 yaşında.
+
+Kerem ile kardeşi için hangisi doğrudur?
+
+A) Kerem, kardeşinden büyüktür.
+B) Can, Kerem'den büyüktür.
+C) İkisi aynı yaştadır.
+
+**Cevap: A.** 7, 4'ten büyüktür. Bu yüzden Kerem kardeşi Can'dan büyüktür.
+
+- B: 4, 7'den küçüktür; Can daha küçüktür.
+- C: Biri 7, diğeri 4 yaşında; yaşları farklıdır.
+
+## 43. (GR · resimli grafik · zor · HB.1.1.4_P29.png)
+
+1-A sınıfındaki her öğrenci en sevdiği mevsimi seçti. Seçimler resimli bir grafikle gösterildi.
+
+Grafiğe göre ilkbaharı seçenler, kışı seçenlerden kaç kişi fazladır?
+
+A) 6
 B) 3
-C) 4
+C) 9
 
-**Cevap: B.** Ece-pizza, Kerem-elma ve Ayşe-süt: 3 üzgün yüz.
+**Cevap: B.** İlkbaharı 6, kışı 3 öğrenci seçmiş. 6 - 3 = 3. İlkbaharı seçenler 3 kişi fazladır.
 
-- A: Bir üzgün yüz eksik sayılmış.
-- C: Bir yüz fazla sayılmış.
+- A: 6, ilkbaharı seçenlerin sayısıdır; fark değildir.
+- C: 9, iki sayının toplamıdır; fark sorulmuştur.
 
-## 42. (K8 · boşluk · kolay · HB.1.1.4_V05.png)
+## 44. (KS · karşılaştırma · orta · HB.1.1.4_P30.png)
 
-Ece aynaya bakıp kendini anlatıyor.
+Çocuklar ellerini kâğıda koyup çevresini çizdi. Sonra her elin boyunu cetvelle ölçtü.
 
-Ece: "Saçlarım ... ve kuyruklu."
+Ölçümlere göre eli en büyük olan çocuk kimdir?
 
-Noktalı yere ne gelmelidir?
+A) Kerem
+B) Yusuf
+C) Ece
 
-A) sarı
-B) kahverengi
-C) kızıl
+**Cevap: A.** Ölçümler: Ece 12 cm, Kerem 14 cm, Ayşe 11 cm, Yusuf 13 cm. En büyük sayı 14'tür.
 
-**Cevap: B.** Aynadaki Ece'nin saçı kahverengi ve kuyruklu.
+- B: Yusuf'un eli 13 cm; Kerem'in eli 14 cm ile daha büyük.
+- C: Ece'nin eli 12 cm; en büyük değildir.
 
-- A: Sarı saçlı olan Yusuf'tur.
-- C: Ece'nin saçı kızıl değil.
+## 45. (ÖZ · özellik belirleme · orta · görselsiz)
 
-## 43. (K9 · doğru-yanlış · kolay · HB.1.1.4_V06.png)
+Yusuf yeni okulunda ilk gün sınıfın önüne çıktı. Kendini tanıtacak.
 
-1. Kerem mavi tişört giyiyor.
+Yusuf hangi cümleyi söylerse kendini tanıtmış olur?
 
-2. Yusuf'un saçı siyah.
+A) Bugün hava çok güneşli.
+B) Okulumuzun bahçesi çok büyük.
+C) Adım Yusuf, futbol oynamayı severim.
 
-Bu cümleler doğru mu, yanlış mı?
+**Cevap: C.** Kendimizi tanıtırken adımızı ve bir özelliğimizi (sevdiğimiz bir şey, görünüşümüz) söyleriz.
 
-A) 1. Doğru, 2. Yanlış
-B) 1. Doğru, 2. Doğru
-C) 1. Yanlış, 2. Yanlış
+- A: Bu cümle havayı anlatır, Yusuf'u değil.
+- B: Bu cümle okulu anlatır, Yusuf'u değil.
 
-**Cevap: A.** Kerem mavi tişörtlü, siyah saçlı; Yusuf kırmızı kazaklı, sarı saçlı.
+## 46. (DG · duygu tanıma · kolay · HB.1.1.4_P31.png)
 
-- B: Yusuf'un saçı sarı.
-- C: Kerem mavi tişört giyiyor; 1. cümle doğru.
+Teneffüste Ece'nin dondurması elinden kayıp yere düştü.
 
-## 44. (K10 · hata bulma · kolay · HB.1.1.4_V02.png)
+Ece'nin yüzüne göre Ece şu anda nasıl hissediyor?
 
-Dört çocuğun yüz resmi var. Dördüncü resimdeki çocuk "Benim saçım siyah." dedi.
+A) Mutlu
+B) Üzgün
+C) Şaşkın
 
-Bu çocuğun hatası nedir?
+**Cevap: B.** Ece'nin dudakları aşağı bakıyor, başı önde. Dondurması düştüğü için üzgündür.
 
-A) Saçı siyah değil, açık renklidir (sarıdır).
-B) Saçı iki kuyrukludur.
-C) Saçı siyah değil, kızıldır.
+- A: Gülen Kerem'dir; Ece'nin yüzü asık ve başı önde.
+- C: Ece'nin ağzı açık değil; yüzü üzgün görünüyor.
 
-**Cevap: A.** Dördüncü resimdeki çocuğun saçı sarı.
+## 47. (HT · hata bulma · zor · görselsiz)
 
-- B: İki kuyruklu saç birinci resimdeki çocuktadır.
-- C: Resimde kızıl saçlı çocuk yok.
+Kerem arkadaşlarına “Ben 7 yaşındayım, gelecek yıl 6 yaşında olacağım.” dedi.
 
-## 45. (K10 · hata bulma · orta · HB.1.1.4_V03.png)
+Kerem'in sözündeki yanlış nedir?
 
-Ayşe kartını gösterip "En sevdiğim hayvan köpektir." dedi.
+A) Şimdi 6 yaşındadır.
+B) Gelecek yıl 8 yaşında olacak.
+C) Yaşı hiç değişmez.
 
-Ayşe'nin söylediğindeki hata nedir?
+**Cevap: B.** Yaşımız her yıl bir artar. 7 yaşındaki Kerem gelecek yıl 8 yaşında olacak.
 
-A) Kartında köpek değil kedi var.
-B) Kartında renk yok.
-C) Kartında hayvan yok.
+- A: Kerem şimdi 7 yaşında olduğunu söylüyor; yanlış olan gelecek yılla ilgili sözü.
+- C: Yaşımız her yıl bir artar.
 
-**Cevap: A.** Ayşe'nin kartında kedi resmi var.
+## 48. (BS · boşluk doldurma · zor · görselsiz)
 
-- B: Kartın ilk karesi yeşil renk.
-- C: Kartın son karesinde hayvan var.
+Kerem resim yapmakta zorlanıyor. Öğretmenine şöyle dedi: “… çalışırsam resim yapmayı daha iyi öğrenirim.”
 
-## 46. (K13 · görüş · orta · HB.1.1.4_V04.png)
+Noktalı yere hangisi gelmelidir?
 
-Kartlara bakan iki öğrenci konuşuyor. Üstte soldan Ece, Kerem, Ayşe ve Yusuf'un resmi var. Alttaki kartlar karışık verildi. Her kartta çocuğun en sevdiği renk, hayvan ve etkinlik var. Kartın rengi, çocuğun giysisinin rengiyle aynıdır.
+A) Her gün
+B) Hiç
+C) Hiçbir zaman
 
-Ali: "Ece ile Ayşe aynı hayvanı seviyor."
+**Cevap: A.** Zorlandığımız bir işi düzenli çalışarak geliştirebiliriz. “Her gün çalışırsam” cümlesi anlamlıdır.
 
-Ela: "Kerem ile Yusuf aynı etkinliği seviyor."
+- B: “Hiç çalışırsam” cümlesi anlamsızdır; çalışmadan öğrenemeyiz.
+- C: Hiçbir zaman çalışmayan biri daha iyi öğrenemez.
 
-Kimin söylediği doğrudur?
+## 49. (ÖZ · özellik belirleme · kolay · görselsiz)
 
-A) Yalnız Ali
-B) Yalnız Ela
-C) İkisi de
+Öğretmen “Görünüşüm” adlı bir resim yapmamızı istedi. Ece de kendini çizecek.
 
-**Cevap: A.** Ece ve Ayşe'nin kartında kedi var. Kerem'in kartında top, Yusuf'unkinde uçurtma var.
+Ece resmine hangisini çizerse görünüşünü göstermiş olur?
 
-- B: Kerem top, Yusuf uçurtma seviyor; aynı değil.
-- C: Ela'nın söylediği yanlıştır.
+A) En sevdiği şarkıyı
+B) Korktuğu karanlığı
+C) Kuyruklu saçlarını
 
-## 47. (K10 · hata bulma · orta · HB.1.1.1_V15.png)
+**Cevap: C.** Görünüşümüz saçımız, gözümüz, boyumuz gibi gözle görülen özelliklerimizdir.
 
-Sınıf en sevdiği oyunu seçti. Her resim bir öğrencinin seçimidir. Satırlar sırayla futbol, atlama ipi, uçurtma ve legodur.
+- A: Sevdiği şarkı bir ilgidir, görünüş değildir.
+- B: Korku bir duygudur, görünüş değildir.
 
-Yusuf grafiğe bakıp "En çok uçurtma seçilmiş." dedi.
+## 50. (DV · uygun davranış · zor · görselsiz)
 
-Yusuf'un hatası nedir?
+Sınıfa yeni gelen Mina kendini tanıtırken çok heyecanlandı ve sesi titredi. Bazı çocuklar gülmeye başladı.
 
-A) En çok futbol seçilmiştir.
-B) Hata yoktur.
-C) En çok lego seçilmiştir.
+Ece bu durumda ne yapmalıdır?
 
-**Cevap: A.** Futbol satırında 5, uçurtma satırında 4 resim var. En çok futbol seçilmiş.
+A) Mina'yı dinleyip onu alkışlamalı.
+B) Diğer çocuklarla birlikte gülmeli.
+C) Mina'ya “Sesin komik.” demeli.
 
-- B: Uçurtma 4, futbol 5 öğrenci; futbol daha çok.
-- C: Lego en az seçilen oyundur.
+**Cevap: A.** Heyecanlanmak herkesin yaşayabileceği bir duygudur. Arkadaşımızı dinleyip desteklemek ona güven verir.
 
-## 48. (K4 · sayma · zor · HB.1.1.4_V08.png)
+- B: Gülmek Mina'yı daha çok utandırır ve üzer.
+- C: Bu söz Mina ile alay etmektir.
 
-Grafikte sınıftaki öğrencilerin saç renkleri var. Her yuvarlak bir öğrencidir. Satırlar sırayla kahverengi, siyah, sarı ve kızıl saçlıdır.
+# OYSS
 
-Sınıfta kaç öğrenci vardır?
+## 1. (belge okuma · kolay · HB.1.1.4_P32.png)
 
-A) 17
-B) 19
-C) 20
+Yusuf, sınıf panosuna kendini tanıtan bir kart astı.
 
-**Cevap: B.** 6 + 8 + 3 + 2 = 19 öğrenci.
+1.1. Karta göre Yusuf kaç yaşındadır ve en sevdiği hayvan hangisidir? Söyleyiniz. (2 puan) — Yusuf 7 yaşındadır. En sevdiği hayvan köpektir.
+1.2. Siz de Yusuf gibi kendinizi tanıtınız: bir görünüş özelliğinizi ve sevdiğiniz bir şeyi söyleyiniz. (3 puan) — Örnek: “Saçım siyah ve kısa. En sevdiğim yemek pilav.”
 
-- A: Kızıl saçlı 2 öğrenci eksik sayılmış.
-- C: Bir öğrenci fazla sayılmış.
+## 2. (karşılaştırma · orta · HB.1.1.4_P33.png)
 
-## 49. (K6 · eşleştirme · zor · HB.1.1.4_V04.png)
+1-B sınıfında dört öğrencinin boyu ölçüldü ve sonuçlar bir grafiğe işlendi.
 
-Üstte soldan Ece, Kerem, Ayşe ve Yusuf'un resmi var. Alttaki kartlar karışık verildi. Her kartta çocuğun en sevdiği renk, hayvan ve etkinlik var. Kartın rengi, çocuğun giysisinin rengiyle aynıdır.
+2.1. Grafiğe göre en uzun ve en kısa öğrenci kimdir? Söyleyiniz. (2 puan) — En uzun öğrenci Efe'dir (124 cm). En kısa öğrenci Mina'dır (109 cm).
+2.2. Kendi boyunuzu nasıl öğrenebileceğinizi anlatınız. (2 puan) — Duvardaki boy cetvelinin önünde dik durup başımın hizasındaki sayıya bakarım; ya da bir büyüğüm mezurayla ölçer.
 
-Kediyi seven iki çocuk kimdir?
+## 3. (grafik okuma · orta · HB.1.1.4_P34.png)
 
-A) Ece ve Kerem
-B) Ayşe ve Yusuf
-C) Ece ve Ayşe
+1-A sınıfında öğrenciler saç renklerine göre gruplandı ve resimli bir grafik yapıldı.
 
-**Cevap: C.** Pembe (Ece) ve yeşil (Ayşe) kartlarda kedi var.
+3.1. Sınıfta en çok hangi renk saç vardır? Söyleyiniz. (2 puan) — Siyah saç en çoktur (8 öğrenci).
+3.2. Sınıfta toplam kaç öğrenci olduğunu bulunuz ve nasıl bulduğunuzu açıklayınız. (3 puan) — 8 + 7 + 3 + 2 = 20 öğrenci vardır. Her satırdaki resimleri sayıp topladım.
 
-- A: Kerem'in kartında köpek var.
-- B: Yusuf'un kartında balık var.
+## 4. (karşılaştırma · kolay · HB.1.1.4_P35.png)
 
-## 50. (K8 · boşluk · orta · HB.1.1.4_V03.png)
+Kerem ile Ayşe, sevdikleri şeyleri birer karta yazdı.
 
-Ayşe kartına bakarak kendini tanıtıyor.
+4.1. İki çocuğun da sevdiği şey nedir? Söyleyiniz. (2 puan) — İkisi de elmayı sever.
+4.2. Kerem ile Ayşe'nin farklı sevdiği bir şeyi söyleyiniz. Sizin bunlardan hangisini sevdiğinizi de belirtiniz. (3 puan) — Örnek: Kerem kediyi, Ayşe köpeği seviyor. Ben kediyi daha çok severim.
 
-Ayşe: "En sevdiğim renk ..., en sevdiğim meyve elma."
+## 5. (büyüme ve değişim · orta · HB.1.1.4_P36.png)
 
-Noktalı yere ne gelmelidir?
+Ece'nin annesi, Ece'nin farklı yaşlarda giydiği ayakkabıları saklamış.
 
-A) yeşil
-B) mavi
-C) kırmızı
+5.1. Ece büyüdükçe ayakkabı numarası nasıl değişmiştir? Açıklayınız. (2 puan) — Numara büyümüştür: 18, 25, 30. Ece büyüdükçe ayağı da büyümüştür.
+5.2. Büyüdükçe sizde değişen bir özelliği ve değişmeyen bir özelliği söyleyiniz. (3 puan) — Değişen: boyum, ayak numaram, dişlerim. Değişmeyen: göz rengim, parmak izim.
 
-**Cevap: A.** Kartın ilk karesi yeşil renk.
+## 6. (duygu tanıma · orta · HB.1.1.4_P37.png)
 
-- B: Kartta mavi kare yok.
-- C: Elma kırmızı ama sevdiği renk karesi yeşil.
+Yusuf parkta uçurtma uçururken uçurtması ağaca takıldı.
 
-# OYSS (açık uçlu)
+6.1. Yusuf şu anda nasıl hissediyor? Bunu nereden anladığınızı söyleyiniz. (2 puan) — Üzgün hissediyor. Başı önde, yüzü asık.
+6.2. Kerem, Yusuf'un yanına geliyor. Kerem'in Yusuf'a ne söyleyebileceğini söyleyiniz. (2 puan) — Örnek: “Üzülme, birlikte bir büyüğümüzden yardım isteyelim.”
 
-## O1. (karşılaştırma · kolay · 4 puan · HB.1.1.4_V01.png)
+## 7. (yetenek belirleme · kolay · HB.1.1.4_P38.png)
 
-Çocuklar boy cetvelinin önünde duruyor. Soldan sırayla Ece, Kerem, Ayşe ve Yusuf'tur.
+1-A sınıfında her hafta bir öğrencinin iyi yaptığı işler panoya yazılıyor.
 
-1) En uzun ve en kısa çocuk kim? (2 p)
-   - Beklenen: En uzun Kerem, en kısa Ayşe.
-   - Ölçüt: Her doğru 1 p.
-2) Senin boyun sınıfta kimlere yakın? Nasıl öğrenirsin? (2 p)
-   - Beklenen: Yan yana durarak ya da boy cetveliyle ölçerek.
-   - Ölçüt: Uygun yöntem 2 p.
+7.1. Panoya göre Ayşe'nin iyi yaptığı iki işi söyleyiniz. (2 puan) — İp atlamak, şarkı öğretmek ve resim yapmak (herhangi ikisi).
+7.2. Sizin iyi yaptığınız bir işi ve daha iyi yapmak istediğiniz bir işi söyleyiniz. (3 puan) — Örnek: “Ben hızlı koşarım. Yüzmeyi daha iyi yapmak istiyorum.”
 
-## O2. (anlatma · kolay · 5 puan · HB.1.1.4_V02.png)
+## 8. (farklılıklara saygı · zor · HB.1.1.4_P39.png)
 
-Dört çocuğun yüz resmi.
+Yusuf evde oyuncak bebeğiyle oynuyor. Kerem ile Ece de odada.
 
-1) Her çocuğun saçını anlat. (4 p)
-   - Beklenen: Ece kahverengi iki kuyruk, Kerem kısa siyah, Ayşe küt siyah, Yusuf sarı.
-   - Ölçüt: Her doğru 1 p.
-2) Senin saçın nasıl? (1 p)
-   - Beklenen: Kendi saç özelliği.
-   - Ölçüt: Uygun cevap 1 p.
+8.1. Hangi çocuğun sözü doğrudur? Nedenini açıklayınız. (3 puan) — Ece'nin sözü doğrudur. Herkes sevdiği oyuncakla oynayabilir; oyuncaklar kız ya da erkek için ayrılmaz.
+8.2. Kerem'in yerinde olsaydınız Yusuf'a ne söylerdiniz? Söyleyiniz. (2 puan) — Örnek: “Bebeğin çok güzel, ben de seninle oynayabilir miyim?”
 
-## O3. (belge · orta · 6 puan · HB.1.1.4_V03.png)
+## 9. (grafik okuma · kolay · HB.1.1.4_P40.png)
 
-Ayşe'nin tanıtım kartı.
+1-A sınıfında herkes en sevdiği hayvanı seçti ve sonuç resimli bir grafikle gösterildi.
 
-1) Kartı okuyarak Ayşe'yi tanıt. (4 p)
-   - Beklenen: Yeşili sever, elmayı sever, kitap okumayı sever, kediyi sever.
-   - Ölçüt: Her doğru bilgi 1 p.
-2) Kendi kartını yapsan hangi dört resmi koyarsın? (2 p)
-   - Beklenen: Kendi sevdiği renk, yiyecek, etkinlik, hayvan.
-   - Ölçüt: Uygun dört seçim 2 p.
+9.1. En çok seçilen hayvan hangisidir? Kaç öğrenci seçmiştir? Söyleyiniz. (2 puan) — En çok kedi seçilmiştir; 7 öğrenci seçmiştir.
+9.2. Sizin en sevdiğiniz hayvanı ve onu neden sevdiğinizi söyleyiniz. (2 puan) — Örnek: “Köpeği severim, çünkü çok sadık ve oyuncudur.”
 
-## O4. (eşleştirme · orta · 6 puan · HB.1.1.4_V04.png)
+## 10. (kendini tanıtma · kolay · görselsiz)
 
-Üstte soldan Ece, Kerem, Ayşe ve Yusuf'un resmi var. Alttaki kartlar karışık verildi. Her kartta çocuğun en sevdiği renk, hayvan ve etkinlik var. Kartın rengi, çocuğun giysisinin rengiyle aynıdır.
+Sınıfınıza yeni bir öğretmen geldi. Öğretmen her öğrencinin kendini tanıtmasını istiyor.
 
-1) Kartları çocuklarla eşleştir. (4 p)
-   - Beklenen: Kırmızı-Yusuf, pembe-Ece, mavi-Kerem, yeşil-Ayşe.
-   - Ölçüt: Her doğru eşleştirme 1 p.
-2) Hangi ipucunu kullandın? (2 p)
-   - Beklenen: Kartın rengi ile çocuğun kıyafet rengi aynı.
-   - Ölçüt: Uygun ipucu 2 p.
+10.1. Adınızı, yaşınızı ve bir görünüş özelliğinizi söyleyiniz. (3 puan) — Örnek: “Adım Elif. 7 yaşındayım. Saçlarım kıvırcık.”
+10.2. Boş zamanlarınızda yapmayı sevdiğiniz bir şeyi söyleyiniz. (2 puan) — Örnek: “Boş zamanlarımda resim yapmayı severim.”
 
-## O5. (anlatma · kolay · 4 puan · HB.1.1.4_V05.png)
+## 11. (farklılıklara saygı · orta · görselsiz)
 
-Ece aynaya bakıyor.
+Sınıfa yeni gelen Efe konuşurken bazı sesleri tekrar ediyor. Birkaç öğrenci ona güldü.
 
-1) Ece aynada kendini görünce neler söyleyebilir? (2 p)
-   - Beklenen: Saçım kahverengi ve kuyruklu; pembe elbise giydim.
-   - Ölçüt: İki özellik 2 p.
-2) Sen aynada kendini anlatsan neler söylersin? (2 p)
-   - Beklenen: Kendi görünüş özellikleri.
-   - Ölçüt: İki özellik 2 p.
+11.1. Efe'ye gülmek doğru mudur? Nedenini açıklayınız. (2 puan) — Doğru değildir. Gülmek Efe'yi üzer; herkesin konuşması farklı olabilir.
+11.2. Efe ile nasıl arkadaşlık edebileceğinizi iki örnekle anlatınız. (3 puan) — Örnek: Konuşurken sözünü kesmeden dinlerim. Teneffüste onu oyunumuza çağırırım.
 
-## O6. (karşılaştırma · orta · 4 puan · HB.1.1.4_V06.png)
+## 12. (karşılaştırma · orta · görselsiz)
 
-Kerem ile Yusuf yan yana.
+Her insanın başkalarına benzeyen ve benzemeyen yönleri vardır.
 
-1) İki çocuğun iki farkını söyle. (2 p)
-   - Beklenen: Saç rengi (siyah-sarı), kıyafet rengi (mavi-kırmızı).
-   - Ölçüt: Her fark 1 p.
-2) İki çocuğun iki benzerliğini söyle. (2 p)
-   - Beklenen: İkisi de erkek, ikisinin de iki gözü, iki eli var; ikisi de pantolon giyiyor.
-   - Ölçüt: Her benzerlik 1 p.
+12.1. En iyi arkadaşınıza benzeyen bir yönünüzü söyleyiniz. (2 puan) — Örnek: “İkimiz de futbol oynamayı severiz.”
+12.2. Arkadaşınızdan farklı olan bir yönünüzü söyleyiniz. (2 puan) — Örnek: “Benim saçım kısa, arkadaşımın saçı uzun.”
 
-## O7. (tablo · zor · 6 puan · HB.1.1.4_V07.png)
+## 13. (büyüme ve değişim · zor · görselsiz)
 
-Tabloda çocukların elma, pizza ve süt için ne düşündüğü var. Gülen yüz sevdiğini, üzgün yüz sevmediğini gösterir. Satırlar sırayla Ece, Kerem, Ayşe ve Yusuf'undur.
+Bebekken yapamadığımız birçok işi büyüdükçe öğreniriz.
 
-1) Pizzayı kimler seviyor? (3 p)
-   - Beklenen: Kerem, Ayşe, Yusuf.
-   - Ölçüt: Her doğru ad 1 p.
-2) Ayşe hangi yiyeceği sevmiyor? (1 p)
-   - Beklenen: Süt
-   - Ölçüt: Doğru 1 p.
-3) Tabloya kendi satırını eklesen ne olurdu? (2 p)
-   - Beklenen: Kendi sevdiği/sevmediği yiyecekler.
-   - Ölçüt: Üç işaret 2 p.
+13.1. Bebekken yapamayıp şimdi yapabildiğiniz iki işi söyleyiniz. (2 puan) — Örnek: Yürümek, kendi başıma yemek yemek, konuşmak, ayakkabımı bağlamak.
+13.2. Şimdi yapamayıp büyüyünce yapmak istediğiniz bir işi ve onu öğrenmek için ne yapabileceğinizi söyleyiniz. (3 puan) — Örnek: “Yüzmeyi öğrenmek istiyorum. Yüzme kursuna gidip her hafta çalışırım.”
 
-## O8. (grafik · zor · 6 puan · HB.1.1.4_V08.png)
+## 14. (yetenek ve çaba · zor · görselsiz)
 
-Grafikte sınıftaki öğrencilerin saç renkleri var. Her yuvarlak bir öğrencidir. Satırlar sırayla kahverengi, siyah, sarı ve kızıl saçlıdır.
+Kerem arkadaşlarına “Ben şarkı söylemeyi beceremiyorum. Bir daha hiç denemeyeceğim.” dedi.
 
-1) Her saç renginden kaç öğrenci var? (4 p)
-   - Beklenen: Kahverengi 6, siyah 8, sarı 3, kızıl 2.
-   - Ölçüt: Her doğru sayı 1 p.
-2) Sınıfta kaç öğrenci var? (1 p)
-   - Beklenen: 19
-   - Ölçüt: Doğru 1 p.
-3) Sen hangi satıra bir yuvarlak eklersin? (1 p)
-   - Beklenen: Kendi saç rengi.
-   - Ölçüt: Uygun cevap 1 p.
+14.1. Kerem'e ne önerirsiniz? Söyleyiniz. (2 puan) — Örnek: “Vazgeçme, her gün biraz çalışırsan daha iyi söylersin.”
+14.2. Sizin zorlandığınız bir işi ve bu işte nasıl daha iyi olabileceğinizi anlatınız. (3 puan) — Örnek: “Ayakkabımı bağlamakta zorlanıyorum. Annemle her sabah deneyerek öğrenebilirim.”
 
-## O9. (durum · orta · 4 puan · HB.1.1.4_V09.png)
+## 15. (duygular · orta · görselsiz)
 
-Ece'nin doğum günü.
+Duygularımız yaşadığımız olaylara göre değişir.
 
-1) Ece kaç yaşına girdi? Nasıl anladın? (2 p)
-   - Beklenen: 7; pastada 7 mum var.
-   - Ölçüt: Yaş 1 + gerekçe 1 p.
-2) Ece iki yıl sonra kaç yaşında olacak? (2 p)
-   - Beklenen: 9
-   - Ölçüt: Doğru 2 p.
-
-## O10. (durum · zor · 5 puan · HB.1.1.4_V10.png)
-
-Öğretmen Kerem'in boyunu ölçüyor.
-
-1) Öğretmen ne yapıyor? (1 p)
-   - Beklenen: Kerem'in boyunu ölçüyor.
-   - Ölçüt: Doğru 1 p.
-2) Kerem'in boyu bir yıl sonra ölçülse ne değişir? (2 p)
-   - Beklenen: Boyu uzamış olur, çizgi daha yukarıda olur.
-   - Ölçüt: Uygun cevap 2 p.
-3) Büyümemiz için neler yapmalıyız? (2 p)
-   - Beklenen: Dengeli beslenmek, uyumak, spor yapmak.
-   - Ölçüt: İki uygun cevap 2 p.
-
-## O11. (anlatma · kolay · 4 puan)
-
-Kendini tanıt.
-
-1) Adın ne, kaç yaşındasın? (2 p)
-   - Beklenen: Kendi adı ve yaşı.
-   - Ölçüt: Her bilgi 1 p.
-2) Neleri yapmayı seversin? İki şey söyle. (2 p)
-   - Beklenen: Kendi sevdiği iki etkinlik.
-   - Ölçüt: Her etkinlik 1 p.
-
-## O12. (durum · zor · 5 puan)
-
-Sınıfa gözlük takan yeni bir öğrenci geldi. Bazı çocuklar ona güldü.
-
-1) Gülen çocuklar doğru mu yaptı? Neden? (2 p)
-   - Beklenen: Hayır; farklılıklarla alay edilmez, arkadaşımız üzülür.
-   - Ölçüt: Değerlendirme 1 + gerekçe 1 p.
-2) Sen yeni arkadaşına nasıl davranırsın? (2 p)
-   - Beklenen: Onunla tanışır, oyuna çağırırım.
-   - Ölçüt: Uygun davranış 2 p.
-3) Gözlük ne işe yarar? (1 p)
-   - Beklenen: Daha iyi görmemizi sağlar.
-   - Ölçüt: Doğru 1 p.
-
-## O13. (karşılaştırma · orta · 5 puan · HB.1.1.1_V05.png)
-
-Soldan sırayla Ece, Kerem, Ayşe ve Yusuf, en sevdikleri eşyanın yanında duruyor.
-
-1) Her çocuğun sevdiği eşyayı söyle. (4 p)
-   - Beklenen: Ece boya paleti, Kerem top, Ayşe kitap, Yusuf uçurtma.
-   - Ölçüt: Her doğru 1 p.
-2) Neden herkes farklı şey seviyor olabilir? (1 p)
-   - Beklenen: Her insanın ilgisi, zevki farklıdır.
-   - Ölçüt: Uygun cevap 1 p.
-
-## O14. (anlatma · kolay · 4 puan)
-
-Sen ve en iyi arkadaşın.
-
-1) Arkadaşınla bir benzerliğinizi söyle. (2 p)
-   - Beklenen: İkimiz de top oynamayı severiz…
-   - Ölçüt: Uygun benzerlik 2 p.
-2) Arkadaşınla bir farkınızı söyle. (2 p)
-   - Beklenen: Onun saçı sarı, benimki siyah…
-   - Ölçüt: Uygun fark 2 p.
-
-## O15. (grafik · zor · 4 puan · HB.1.1.1_V15.png)
-
-Sınıfın en sevdiği oyunlar grafiği: futbol, atlama ipi, uçurtma, lego.
-
-1) Bu grafik öğrencilerin hangi özelliğini anlatır? (2 p)
-   - Beklenen: Sevdikleri oyunları.
-   - Ölçüt: Doğru 2 p.
-2) Grafikten bir bilgi söyle. (2 p)
-   - Beklenen: En çok futbol, en az lego seçilmiş…
-   - Ölçüt: Doğru bilgi 2 p.
+15.1. Sizi mutlu eden bir olayı söyleyiniz. (2 puan) — Örnek: “Ailemle pikniğe gittiğimizde çok mutlu olurum.”
+15.2. Kızgın olduğunuzda sakinleşmek için ne yaparsınız? Söyleyiniz. (2 puan) — Örnek: Derin nefes alırım, biraz beklerim, bir büyüğüme anlatırım.

@@ -1,1081 +1,363 @@
-# SB.4.1.4 Kendisini farklı özelliklere sahip diğer bireylerin yerine koyar.
-
-Sosyal Bilgiler 4 · 50 test + 15 OYSS · görselli test: 33/50 · kalıplar: BG 5, GR 3, K10 2, K11 3, K13 4, K2 7, K3 4, K4 3, K6 4, K7 3, K8 4, K9 4, US 4
-
-## 1. (K6 · eşleştirme · zor · SB.4.1.4_V02.png)
-
-Resimde iki kare var. Birinci karede tekerlekli sandalye kullanan Yusuf merdivenli bir binanın önünde bekliyor. İkinci karede binaya bir rampa yapılmış ve Yusuf rampadan çıkıyor.
-
-(1) Birinci kare (2) İkinci kare
-
-(a) Yusuf binaya kendi başına girebilir. (b) Yusuf binaya girmek için başkalarının yardımını beklemek zorundadır.
-
-Doğru eşleştirme hangisidir?
-
-A) 1-a, 2-b
-B) 1-b, 2-a
-C) 1-b, 2-b
-D) 1-a, 2-a
-
-**Cevap: B.** Rampa tekerlekli sandalye kullananların kendi başına girmesini sağlar.
-
-- A: Merdivenden sandalyeyle çıkılamaz.
-- C: İkinci karede rampa var.
-- D: Birinci karede rampa yok.
-
-## 2. (K10 · hata bulma · zor · SB.4.1.4_V14.png)
-
-Resimde nine masada açık bir kitabın başında oturuyor. Nine uzağı gördüğü gözlüğünü takmış; okuma gözlüğü ise masanın yanında, yerde duruyor. Ayşe odaya girmiş, nineye bakıyor. Ayşe durumu şöyle anlattı:
-
-(1) “Nine kitap okumak istiyor.”
-
-(2) “Ninenin okuma gözlüğü masanın üstünde duruyor.”
-
-(3) “Nine gözlüğü olmadan zor okuyabilir.”
-
-(4) “Gözlüğü bulup nineye vermeliyim.”
-
-Ayşe hangi cümlesinde hata yapmıştır?
-
-A) 1
-B) 2
-C) 3
-D) 4
-
-**Cevap: B.** Okuma gözlüğü masanın üstünde değil, yerdedir.
-
-- A: Nine kitabın başındadır.
-- C: Bu doğrudur.
-- D: Bu doğrudur.
-
-## 3. (US · uzun şıklı · zor · SB.4.1.4_V11.png)
-
-Resimde okul bahçesinde Kerem ve Ece topla oynuyor: Kerem topa doğru ilerliyor, Ece topu bekliyor. Tekerlekli sandalye kullanan Yusuf onları uzaktan izliyor; Yusuf’un üstünde boş bir düşünce balonu var.
-
-Bu resimle ilgili en doğru açıklama hangisidir?
-
-A) Yusuf’un yerine kendimizi koyarsak, oyunu izlemek yerine oyuna katılmak isteyebileceğini anlarız; bu yüzden herkesin oynayabileceği bir oyun bulunabilir.
-B) Tekerlekli sandalye kullanan kişiler hiçbir oyuna katılamaz; Yusuf yalnızca izleyebilir.
-C) Kerem ve Ece’nin oyunu hemen bırakıp eve gitmesi Yusuf’u en çok sevindirecek davranıştır.
-D) Yusuf top oyunlarından hiç hoşlanmaz; bu yüzden onu oyuna çağırmaya gerek yoktur.
-
-**Cevap: A.** Empati, arkadaşımızın isteğini anlayıp onu katmaktır.
-
-- B: Uygun oyunlara katılabilirler.
-- C: Bu Yusuf’u oyuna katmaz.
-- D: Böyle bir bilgi yoktur.
-
-## 4. (K2 · tek doğru · kolay · SB.4.1.4_V03.png)
-
-Resimde görme engelli bir dede, elinde beyaz bastonla kaldırımdaki sarı kabartmalı yolda (kılavuz yüzeyde) yürüyor; karşısında Ece duruyor.
-
-Kaldırımdaki sarı kabartmalı yol ne işe yarar?
-
-A) Arabaların park etmesine
-B) Bisikletlilerin yarış yapmasına
-C) Kaldırımın süslenmesine
-D) Görme engelli kişilerin yolunu ayaklarıyla ve bastonlarıyla hissederek güvenle yürümesine
-
-**Cevap: D.** Kılavuz yüzey görme engellilere yol gösterir.
-
-- A: Kaldırım araba için değildir.
-- B: Bu yol görme engelliler içindir.
-- C: Kabartmaların bir görevi vardır.
-
-## 5. (K13 · görüş · kolay · SB.4.1.4_V09.png)
-
-Resimde otobüste Kerem ve Ece koltuklarda oturuyor. Yaşlı bir dede ise ayakta, tutunarak yolculuk ediyor; otobüste boş koltuk yok.
-
-Ayşe: “Kerem dedeye yerini verirse dede rahat eder.”
-
-Yusuf: “Dede yaşlı olduğu için ayakta durmak onu yorabilir.”
-
-Hangi çocukların söylediği doğrudur?
-
-A) Ayşe ve Yusuf
-B) İkisi de yanlış söylemiştir.
-C) Yalnız Ayşe
-D) Yalnız Yusuf
-
-**Cevap: A.** Kendimizi dedenin yerine koyarsak ikisini de anlarız.
-
-- B: İkisi de doğrudur.
-- C: Yusuf’un söylediği de doğrudur.
-- D: Ayşe’nin söylediği de doğrudur.
-
-## 6. (K4 · sayma · kolay · SB.4.1.4_V13.png)
-
-Resimde üç kare var: 1. Kerem’in topu patlamış. 2. Ece’nin önünde ona verilmiş bir hediye paketi var. 3. Ayşe’nin uçurtması ağacın tepesine takılmış. Çocukların yüz ifadelerine değil, başlarına gelen olaylara göre düşününüz.
-
-Bu karelerdeki çocuklardan kaçı büyük olasılıkla üzgündür?
-
-A) 0
-B) 1
-C) 2
-D) 3
-
-**Cevap: C.** Kerem ve Ayşe üzgündür.
-
-- A: Patlak top ve takılan uçurtma üzer.
-- B: Kerem ve Ayşe üzgündür.
-- D: Ece hediye aldığı için sevinçlidir.
-
-## 7. (BG · bağlam · kolay · SB.4.1.4_V09.png)
-
-Resimde otobüste Kerem ve Ece koltuklarda oturuyor. Yaşlı bir dede ise ayakta, tutunarak yolculuk ediyor; otobüste boş koltuk yok.
-
-Kerem veya Ece’nin yapması gereken en uygun davranış hangisidir?
-
-A) Pencereden dışarı bakıp dedeyi görmezden gelmek
-B) Yerini yaşlı dedeye vermek
-C) Dedeye daha sıkı tutunmasını söylemek
-D) Çantasını yan koltuğa koymak
-
-**Cevap: B.** Kendimizi dedenin yerine koyarsak yerimizi veririz.
-
-- A: Dede ayakta zorlanabilir.
-- C: Yer vermek daha uygundur.
-- D: Boş koltuk yoktur, bu da yanlıştır.
-
-## 8. (K13 · görüş · zor · SB.4.1.4_V11.png)
-
-Resimde okul bahçesinde Kerem ve Ece topla oynuyor: Kerem topa doğru ilerliyor, Ece topu bekliyor. Tekerlekli sandalye kullanan Yusuf onları uzaktan izliyor; Yusuf’un üstünde boş bir düşünce balonu var.
-
-Ece: “Yusuf da katılabilsin diye top oyununun kurallarını herkesin oynayabileceği biçimde değiştirebiliriz.”
-
-Kerem: “Yusuf oynayamaz, o yüzden ona sormamıza gerek yok.”
-
-Hangi çocuğun söylediği doğrudur?
-
-A) Yalnız Ece
-B) Yalnız Kerem
-C) Ece ve Kerem
-D) İkisi de yanlış söylemiştir.
-
-**Cevap: A.** Herkesin katılabileceği oyunlar kurulabilir.
-
-- B: Yusuf’a sorulmalı ve oyuna katılması sağlanmalıdır.
-- C: Kerem’in söylediği yanlıştır.
-- D: Ece doğru söylemiştir.
-
-## 9. (K2 · tek doğru · kolay · SB.4.1.4_V06.png)
-
-Resimde kabartma yazıyla (Braille alfabesiyle) yazılmış açık bir kitap var. Sayfalarda kabarık noktalar bulunuyor ve iki parmak bu noktaların üzerinde duruyor.
-
-Bu kitabı kimler parmaklarıyla dokunarak okuyabilir?
-
-A) Yalnızca bebekler
-B) Hiç kimse
-C) Yalnızca öğretmenler
-D) Görme engelli kişiler
-
-**Cevap: D.** Braille alfabesi görme engellilerin dokunarak okuduğu yazıdır.
-
-- A: Bebekler okuma bilmez.
-- B: Kabartma yazı parmakla okunur.
-- C: Bu yazı herkes içindir, özellikle görme engelliler.
-
-## 10. (GR · çizelge · zor · SB.4.1.4_V08.png)
-
-Resimde soldan sağa 1’den 5’e kadar numaralanmış beş duygu yüzü var. Öğretmen sınıfa “Bir arkadaşınız sizinle alay etse ne hissedersiniz?” diye sordu. Öğrenciler resimdeki yüzlerden birini seçti ve sonuçlar çizelgeye yazıldı.
-
-Çizelgeye göre hangisi söylenebilir?
-
-A) Öğrencilerin çoğu alay edildiğinde üzülür ya da kızar.
-B) Üzgün ve kızgın yüzü seçenler eşittir.
-C) Öğrencilerin çoğu alay edilmekten mutlu olur.
-D) Hiçbir öğrenci şaşırmaz.
-
-**Cevap: A.** Üzgün 12 + kızgın 8 = 20 öğrenci; sınıfın çoğudur.
-
-- B: 12 ve 8 eşit değildir.
-- C: Mutlu yüzü seçen yalnızca 1 öğrencidir.
-- D: 3 öğrenci şaşkın yüzü seçmiştir.
-
-## 11. (K7 · sıralama · kolay · SB.4.1.4_V14.png)
-
-Resimde nine masada açık bir kitabın başında oturuyor. Nine uzağı gördüğü gözlüğünü takmış; okuma gözlüğü ise masanın yanında, yerde duruyor. Ayşe odaya girmiş, nineye bakıyor. Ayşe’nin yaptıkları karışık verilmiştir:
-
-(1) Gözlüğü nineye uzattı.
-
-(2) Yerdeki gözlüğü gördü.
-
-(3) Eğilip gözlüğü aldı.
-
-Doğru sıra hangisidir?
-
-A) 2 - 1 - 3
-B) 2 - 3 - 1
-C) 1 - 2 - 3
-D) 3 - 2 - 1
-
-**Cevap: B.** Görme → alma → verme.
-
-- A: Almadan uzatamaz.
-- C: Görmeden uzatamaz.
-- D: Görmeden alamaz.
-
-## 12. (US · uzun şıklı · zor)
-
-Sınıfta gözlük kullanan ve tahtayı uzaktan zor gören bir öğrenci en arka sırada oturuyor.
-
-Bu öğrencinin yerine kendini koyan bir öğretmenin yapacağı en uygun davranış hangisidir?
-
-A) Tahtaya daha küçük harflerle yazarak bütün sınıfı aynı biçimde zorlamak
-B) Öğrenciye tahtadaki yazıları görmese de olacağını söyleyip yerini değiştirmemek
-C) Öğrenciyle konuşup tahtayı daha rahat görebileceği öndeki bir sıraya oturmasını sağlamak
-D) Öğrencinin gözlüğünü çıkarıp sıra arkadaşına vermesini istemek
-
-**Cevap: C.** Öğrencinin ihtiyacını anlamak, yerini ona göre düzenlemeyi gerektirir.
-
-- A: Bu öğrenciyi daha çok zorlar.
-- B: Öğrencinin ihtiyacı dikkate alınmamış olur.
-- D: Gözlük kişiye özeldir.
-
-## 13. (K8 · boşluk doldurma · kolay)
-
-“Başkasının duygularını anlamak için kendimizi onun ...... koyarız.”
-
-Boşluğa hangisi gelmelidir?
-
-A) önüne
-B) arkasına
-C) üstüne
-D) yerine
-
-**Cevap: D.** Kendimizi başkasının yerine koyarız.
-
-- A: Deyim “yerine koymak”tır.
-- B: Deyim “yerine koymak”tır.
-- C: Deyim “yerine koymak”tır.
-
-## 14. (BG · bağlam · kolay · SB.4.1.4_V05.png)
-
-Resimde yaşlı bir nine apartmanın merdivenlerinin önünde duruyor; ayağının dibindeki basamakta dolu bir alışveriş sepeti var; Kerem ona doğru yürüyor.
-
-Kerem’in nine için yapabileceği en uygun davranış hangisidir?
-
-A) Merdivenden koşarak inip çıkmak
-B) Ninenin sepetindekileri karıştırmak
-C) Nineyi görmeden yürüyüp gitmek
-D) Sepeti taşımak için yardım teklif etmek
-
-**Cevap: D.** Yaşlıların yükünü taşımasına yardım ederiz.
-
-- A: Bu nineyi rahatsız eder.
-- B: Bu saygısızlıktır.
-- C: Nine yardıma ihtiyaç duyabilir.
-
-## 15. (BG · bağlam · orta · SB.4.1.4_V04.png)
-
-Resimde sınıfa yeni gelen Ayşe sırasında yalnız oturuyor. Ece, Kerem ve Yusuf sınıfın öbür ucunda kendi aralarında konuşuyor. Ayşe’nin üstünde boş bir düşünce balonu var.
-
-Ayşe’nin bu sırada ne hissettiği en büyük olasılıkla hangisidir?
-
-A) Çok kızgın hissediyor.
-B) Yalnız ve dışarıda kalmış hissediyor.
-C) Çok mutlu ve neşeli hissediyor.
-D) Çok yorgun hissediyor.
-
-**Cevap: B.** Yeni gelen ve yalnız kalan biri kendini dışarıda kalmış hissedebilir.
-
-- A: Kızgın olması için bir neden görülmüyor.
-- C: Yalnız oturuyor.
-- D: Resim yalnızlığı gösteriyor.
-
-## 16. (K4 · sayma · zor)
-
-Bir okulda 4 kat var ve katlar arasında yalnızca merdiven bulunuyor. Okula her kata çıkan bir asansör yapılacak. Tekerlekli sandalye kullanan Yusuf’un sınıfı 3. katta.
-
-Yusuf zemin kattan sınıfına çıkarken asansör kaç kat yukarı çıkar?
-
-A) 1
-B) 2
-C) 3
-D) 4
-
-**Cevap: C.** Zemin kattan 3. kata 3 kat çıkılır.
-
-- A: Zemin kattan 3. kata 3 kat çıkılır.
-- B: Zemin kattan 3. kata 3 kat çıkılır.
-- D: Bu toplam kat sayısıdır.
-
-## 17. (K2 · tek doğru · zor)
-
-Sınıfta işitme engelli bir öğrenci var. Öğretmen konuşurken bu öğrenci öğretmenin yüzünü görerek dudaklarını okuyor.
-
-Bu öğrenciyi düşünen bir arkadaşın yapması en uygun olan hangisidir?
-
-A) Onunla hiç konuşmamak
-B) Ağzını eliyle kapatarak konuşmak
-C) Onunla konuşurken yüzünü ona dönerek yavaş ve açık konuşmak
-D) Onunla konuşurken arkasını dönmek
-
-**Cevap: C.** Dudak okuyan biri konuşanın yüzünü görmelidir.
-
-- A: Bu onu yalnız bırakır.
-- B: Dudaklarını göremez.
-- D: Dudaklarını göremez.
-
-## 18. (K9 · doğru-yanlış · orta · SB.4.1.4_V07.png)
-
-Resimde iki kare var. İki karede de Ayşe’nin kitapları ve kalemliği yere düşmüş, Ayşe eğilmiş. Birinci karede Kerem Ayşe’yi parmağıyla gösterip gülüyor. İkinci karede Kerem eğilip Ayşe’nin eşyalarını toplamasına yardım ediyor.
-
-Bu iki kareyle ilgili hangisi yanlıştır?
-
-A) İkinci karede Kerem Ayşe’ye yardım etmektedir.
-B) İki karede de Ayşe’nin eşyaları yere düşmüştür.
-C) Birinci karede Kerem, Ayşe’nin duygularını düşünerek davranmıştır.
-D) Birinci karedeki davranış Ayşe’yi üzebilir.
-
-**Cevap: C.** Gülmek empati kurmadığını gösterir.
-
-- A: Bu doğrudur.
-- B: Bu doğrudur.
-- D: Bu doğrudur.
-
-## 19. (K7 · sıralama · orta · SB.4.1.4_V05.png)
-
-Resimde yaşlı bir nine apartmanın merdivenlerinin önünde duruyor; ayağının dibindeki basamakta dolu bir alışveriş sepeti var; Kerem ona doğru yürüyor. Kerem’in yaptıkları karışık verilmiştir:
-
-(1) Sepeti nineyle birlikte kapıya kadar taşıdı.
-
-(2) Nineye “Size yardım edebilir miyim?” diye sordu.
-
-(3) Nineyi selamladı.
-
-(4) Nine teşekkür edince “Rica ederim.” dedi.
-
-Doğru sıra hangisidir?
-
-A) 3 - 2 - 1 - 4
-B) 3 - 1 - 2 - 4
-C) 2 - 3 - 1 - 4
-D) 1 - 2 - 3 - 4
-
-**Cevap: A.** Selam → yardım teklifi → taşıma → teşekkür.
-
-- B: Önce izin istenir.
-- C: Önce selam verilir.
-- D: Sormadan taşınmaz.
-
-## 20. (K2 · tek doğru · kolay)
-
-“Kendimizi başkasının yerine koymak” ne demektir?
-
-A) Başkası gibi giyinmek
-B) Başkasının eşyalarını almak
-C) Başkasının sırasına oturmak
-D) Başkasının ne hissettiğini ve neye ihtiyaç duyduğunu anlamaya çalışmak
-
-**Cevap: D.** Empati, başkasının duygularını anlamaya çalışmaktır.
-
-- A: Bu anlamı karşılamaz.
-- B: Bu doğru değildir.
-- C: Burada anlam mecazdır.
-
-## 21. (K3 · olumsuz kök · orta · SB.4.1.4_V01.png)
-
-Resimde tekerlekli sandalye kullanan Yusuf bir binanın önünde duruyor. Binanın kapısına yalnızca merdivenle çıkılıyor; rampa yok.
-
-Yusuf’un binaya girmesini kolaylaştıracak düzenlemelerden hangisi değildir?
-
-A) Kapıyı tekerlekli sandalyenin geçeceği kadar geniş yapmak
-B) Binaya asansör yaptırmak
-C) Girişe rampa yapmak
-D) Merdivene bir basamak daha eklemek
-
-**Cevap: D.** Basamak eklemek girişi daha da zorlaştırır.
-
-- A: Geniş kapı kolaylaştırır.
-- B: Asansör kolaylaştırır.
-- C: Rampa girişi kolaylaştırır.
-
-## 22. (K3 · olumsuz kök · orta)
-
-Görme engelli bir kişinin yaşamını kolaylaştıran düzenlemelerden hangisi değildir?
-
-A) Kabartma yazılı kitap
-B) Sesli trafik ışığı
-C) Kılavuz yüzey
-D) Rampa
-
-**Cevap: D.** Rampa en çok tekerlekli sandalye kullananlar içindir.
-
-- A: Görme engellilere yardım eder.
-- B: Görme engellilere yardım eder.
-- C: Görme engellilere yardım eder.
-
-## 23. (K13 · görüş · zor)
-
-Ece: “Yeni taşınan ve Türkçeyi az bilen bir arkadaşımıza yavaş konuşup resimlerle anlatabiliriz.”
-
-Kerem: “Türkçeyi az bilen bir arkadaşımızla oyun oynayamayız.”
-
-Hangi çocuğun söylediği doğrudur?
-
-A) Yalnız Kerem
-B) Yalnız Ece
-C) İkisi de yanlış söylemiştir.
-D) Ece ve Kerem
-
-**Cevap: B.** Farklı dili konuşan arkadaşlarımızla anlaşmanın yollarını buluruz.
-
-- A: Dil farkı oyun oynamaya engel değildir.
-- C: Ece doğru söylemiştir.
-- D: Kerem’in söylediği yanlıştır.
-
-## 24. (K3 · olumsuz kök · kolay)
-
-Hangisi kendimizi başkasının yerine koyduğumuzu gösteren bir davranış değildir?
-
-A) Üzgün arkadaşımızı teselli etmek
-B) Yaşlılara yer vermek
-C) Düşen arkadaşımıza gülmek
-D) Yeni gelen öğrenciyi oyuna çağırmak
-
-**Cevap: C.** Düşen arkadaşa gülmek onu üzer.
-
-- A: Bu empatidir.
-- B: Bu empatidir.
-- D: Bu empatidir.
-
-## 25. (K6 · eşleştirme · orta · SB.4.1.4_V13.png)
-
-Resimde üç kare var: 1. Kerem’in topu patlamış. 2. Ece’nin önünde ona verilmiş bir hediye paketi var. 3. Ayşe’nin uçurtması ağacın tepesine takılmış. Çocukların yüz ifadelerine değil, başlarına gelen olaylara göre düşününüz. Bu durumlardaki çocukların büyük olasılıkla hissettikleri duygular eşleştirilecek.
-
-(a) sevinç (b) üzüntü
-
-Doğru eşleştirme hangisidir?
-
-A) 1-b, 2-a, 3-b
-B) 1-a, 2-b, 3-a
-C) 1-b, 2-b, 3-a
-D) 1-a, 2-a, 3-b
-
-**Cevap: A.** Patlak top ve takılan uçurtma üzüntü, hediye sevinç verir.
-
-- B: Patlak top ve takılan uçurtma üzüntü verir.
-- C: Hediye almak sevindirir.
-- D: Topu patlayan üzülür.
-
-## 26. (K7 · sıralama · zor)
-
-Sınıfa yeni gelen Ayşe’ye yardım etmek isteyen Ece’nin yaptıkları karışık verilmiştir:
-
-(1) Ayşe’yi teneffüste oyuna çağırdı.
-
-(2) Ayşe’nin yalnız oturduğunu fark etti.
-
-(3) Yanına gidip kendini tanıttı.
-
-(4) Kendini Ayşe’nin yerine koyup nasıl hissettiğini düşündü.
-
-Doğru sıra hangisidir?
-
-A) 2 - 4 - 3 - 1
-B) 3 - 2 - 4 - 1
-C) 4 - 2 - 3 - 1
-D) 2 - 3 - 4 - 1
-
-**Cevap: A.** Fark etme → empati → tanışma → oyuna çağırma.
-
-- B: Fark etmeden yanına gitmez.
-- C: Önce durumu fark etmelidir.
-- D: Önce düşünür, sonra davranır.
-
-## 27. (K11 · etkinlik · kolay · SB.4.1.4_V12.png)
-
-Resimde kütüphanede kısa boylu Ece başını kaldırmış, üst raflardaki kitaplara bakıyor; uzun boylu Kerem yanında duruyor. Öğretmen “Yardımlaşma Haftası”nda öğrencilerden kütüphanede birbirlerine yardım etmelerini istedi.
-
-Kerem’in bu etkinliğe en uygun katılımı hangisidir?
-
-A) Ece’nin istediği kitabı kendisi almak için yarışmak
-B) Ece’nin uzanamadığı kitabı üst raftan almak
-C) Kütüphanede yüksek sesle konuşmak
-D) Kitapları rafa karışık dizmek
-
-**Cevap: B.** Boyu uzun olan Kerem Ece’ye yardım edebilir.
-
-- A: Bu yardım değildir.
-- C: Kütüphanede sessiz olunur.
-- D: Bu düzeni bozar.
-
-## 28. (K6 · eşleştirme · orta · SB.4.1.4_V07.png)
-
-Resimde iki kare var. İki karede de Ayşe’nin kitapları ve kalemliği yere düşmüş, Ayşe eğilmiş. Birinci karede Kerem Ayşe’yi parmağıyla gösterip gülüyor. İkinci karede Kerem eğilip Ayşe’nin eşyalarını toplamasına yardım ediyor.
-
-(1) Birinci kare (2) İkinci kare
-
-(a) Arkadaşının yerine kendini koymuştur. (b) Arkadaşının duygusunu düşünmemiştir.
-
-Doğru eşleştirme hangisidir?
-
-A) 1-b, 2-b
-B) 1-b, 2-a
-C) 1-a, 2-a
-D) 1-a, 2-b
-
-**Cevap: B.** Yardım eden empati kurar, gülen kurmaz.
-
-- A: İkinci karede Kerem yardım ediyor.
-- C: Birinci karede Kerem alay ediyor.
-- D: Gülmek arkadaşı üzer.
-
-## 29. (K2 · tek doğru · orta · SB.4.1.4_V14.png)
-
-Resimde nine masada açık bir kitabın başında oturuyor. Nine uzağı gördüğü gözlüğünü takmış; okuma gözlüğü ise masanın yanında, yerde duruyor. Ayşe odaya girmiş, nineye bakıyor. Nine kitabını okumak istiyor ama okuma gözlüğünü bulamıyor.
-
-Ayşe’nin yapması gereken en uygun davranış hangisidir?
-
-A) Ninenin kitabını alıp götürmek
-B) Yerdeki okuma gözlüğünü alıp nineye vermek
-C) Nineyi kendi hâline bırakıp odadan çıkmak
-D) Gözlüğün yerini söylemeden izlemek
-
-**Cevap: B.** Kendimizi ninenin yerine koyarsak ona yardım ederiz.
-
-- A: Bu nineyi üzer.
-- C: Ayşe yardım edebilir.
-- D: Ninenin işi zorlaşır.
-
-## 30. (K9 · doğru-yanlış · orta)
-
-Aşağıdakilerden hangisi yanlıştır?
-
-A) Bir arkadaşımız üzgünken onu görmezden gelmek empatidir.
-B) Yaşlılara otobüste yer vermek güzel bir davranıştır.
-C) Kılavuz yüzeyler görme engellilere yol gösterir.
-D) Rampalar tekerlekli sandalye kullananların işini kolaylaştırır.
-
-**Cevap: A.** Empati, üzgün arkadaşımızı anlamaya çalışmaktır.
-
-- B: Bu doğrudur.
-- C: Bu doğrudur.
-- D: Bu doğrudur.
-
-## 31. (K2 · tek doğru · kolay · SB.4.1.4_V01.png)
-
-Resimde tekerlekli sandalye kullanan Yusuf bir binanın önünde duruyor. Binanın kapısına yalnızca merdivenle çıkılıyor; rampa yok.
-
-Yusuf’un binaya girebilmesi için bu binada ne eksiktir?
-
-A) Bina önüne bir bank
-B) Daha çok basamak
-C) Rampa
-D) Daha büyük bir pencere
-
-**Cevap: C.** Tekerlekli sandalye kullananlar rampa ile binalara girebilir.
-
-- A: Bank girişi kolaylaştırmaz.
-- B: Basamaklar Yusuf’un işini zorlaştırır.
-- D: Pencere girişi kolaylaştırmaz.
-
-## 32. (K6 · eşleştirme · kolay · SB.4.1.4_V08.png)
-
-Resimde soldan sağa 1’den 5’e kadar numaralanmış beş duygu yüzü var.
-
-(a) Arkadaşı hasta olduğu için oyuna gelemeyen çocuk (b) Doğum günü partisine çağrılan çocuk
-
-Bu çocukların duygularına en uygun yüzlerin eşleştirmesi hangisidir?
-
-A) a-2, b-1
-B) a-1, b-2
-C) a-2, b-4
-D) a-3, b-1
-
-**Cevap: A.** 2. yüz üzgün, 1. yüz mutludur.
-
-- B: Hasta arkadaş için üzülünür.
-- C: 4. yüz şaşkındır.
-- D: 3. yüz kızgındır.
-
-## 33. (K3 · olumsuz kök · zor · SB.4.1.4_V10.png)
-
-Resimde bir sınıfın yukarıdan görünüşünü gösteren iki plan var. Kahverengi dikdörtgenler sıraları, mavi daire tekerlekli sandalye kullanan Yusuf’u, kırmızı kesikli çizgi Yusuf’un tahtaya gitmek için izleyeceği yolu gösteriyor. 1. planda iki sıra sütunu arasındaki koridor dar, 2. planda geniştir.
-
-Bu planlarla ilgili hangisi söylenemez?
-
-A) Sınıf düzeni farklı özellikteki öğrenciler düşünülerek yapılabilir.
-B) 2. planda Yusuf tahtaya daha rahat ulaşır.
-C) 1. plandaki dar koridor Yusuf’un tahtaya gitmesini kolaylaştırır.
-D) İki planda da sıra sayısı aynıdır.
-
-**Cevap: C.** Dar koridor geçişi zorlaştırır.
-
-- A: Bu doğrudur.
-- B: Bu doğrudur.
-- D: Bu doğrudur.
-
-## 34. (K9 · doğru-yanlış · kolay)
-
-Aşağıdakilerden hangisi doğrudur?
-
-A) Farklı özelliklere sahip insanların da ihtiyaçları ve duyguları vardır.
-B) Yaşlılara yardım etmek gereksizdir.
-C) Herkesin özellikleri aynıdır.
-D) Engelli insanlar hiçbir işi kendi başlarına yapamaz.
-
-**Cevap: A.** Herkesin duyguları ve ihtiyaçları vardır.
-
-- B: Yardıma ihtiyaçları olabilir.
-- C: İnsanlar farklıdır.
-- D: Uygun düzenlemelerle birçok işi yapabilirler.
-
-## 35. (BG · bağlam · zor)
-
-Kerem’in kolu kırıldığı için alçıya alındı. Kerem bir ay boyunca sağ elini kullanamayacak.
-
-Kerem’in yerine kendini koyan bir arkadaşı nasıl davranır?
-
-A) Teneffüste Kerem’in çantasını taşır ve not tutmasına yardım eder.
-B) Kerem’in kolundaki alçıya izinsiz resim çizer.
-C) Kerem’i maçta oynatmadığı için onunla konuşmaz.
-D) Kerem’in yavaş yazmasıyla alay eder.
-
-**Cevap: A.** Empati kuran kişi arkadaşının zorlandığı işlerde ona yardım eder.
-
-- B: İzinsiz yapılmaz.
-- C: Bu Kerem’i üzer.
-- D: Bu saygısızlıktır.
-
-## 36. (US · uzun şıklı · orta · SB.4.1.4_V02.png)
-
-Resimde iki kare var. Birinci karede tekerlekli sandalye kullanan Yusuf merdivenli bir binanın önünde bekliyor. İkinci karede binaya bir rampa yapılmış ve Yusuf rampadan çıkıyor.
-
-Bu iki kareyle ilgili en doğru açıklama hangisidir?
-
-A) Rampa yapıldıktan sonra binaya artık kimse merdivenden çıkamaz.
-B) Rampa yapılmadan önce de Yusuf binaya merdivenden kolayca girebiliyordu.
-C) Binaya rampa yapılması, tekerlekli sandalye kullanan Yusuf’un kimseye ihtiyaç duymadan binaya girmesini sağlamıştır.
-D) Rampa binayı güzelleştirmek için yapılmıştır; kimsenin işine yaramaz.
-
-**Cevap: C.** Düzenlemeler farklı özellikteki insanların yaşamını kolaylaştırır.
-
-- A: Merdiven hâlâ vardır.
-- B: Merdivenden sandalyeyle çıkılamaz.
-- D: Rampa ulaşımı kolaylaştırır.
-
-## 37. (K8 · boşluk doldurma · kolay · SB.4.1.4_V04.png)
-
-Resimde sınıfa yeni gelen Ayşe sırasında yalnız oturuyor. Ece, Kerem ve Yusuf sınıfın öbür ucunda kendi aralarında konuşuyor. Ayşe’nin üstünde boş bir düşünce balonu var.
-
-Ayşe’nin balonuna şu cümle yazılacak: “Keşke biri gelip benimle ...... .”
-
-Boşluğa en uygun ifade hangisidir?
-
-A) kavga etse
-B) alay etse
-C) sırasını alsa
-D) tanışsa
-
-**Cevap: D.** Yalnız kalan yeni öğrenci tanışmak ister.
-
-- A: Ayşe yalnızdır, arkadaş istiyor.
-- B: Kimse alay edilmek istemez.
-- C: Bu Ayşe’yi üzer.
-
-## 38. (GR · çizelge · orta)
-
-Bir mahallede farklı özellikteki insanlar için yapılan düzenlemeler çizelgede verilmiştir.
-
-Çizelgedeki hangi satırda yanlışlık vardır?
-
-A) 3. satır
-B) 2. satır
-C) 1. satır
-D) 4. satır
-
-**Cevap: A.** Kabartma yazılı tabela görme engelliler içindir, işitme engelliler için değildir.
-
-- B: Kılavuz yüzey görme engelliler içindir.
-- C: Rampa tekerlekli sandalye kullananlar içindir.
-- D: Sesli trafik ışığı görme engelliler içindir.
-
-## 39. (K10 · hata bulma · zor · SB.4.1.4_V07.png)
-
-Resimde iki kare var. İki karede de Ayşe’nin kitapları ve kalemliği yere düşmüş, Ayşe eğilmiş. Birinci karede Kerem Ayşe’yi parmağıyla gösterip gülüyor. İkinci karede Kerem eğilip Ayşe’nin eşyalarını toplamasına yardım ediyor. Öğrenciler kareleri yorumladı:
-
-(1) Ece: “İkinci karede Kerem yardımseverdir.”
-
-(2) Ayşe: “Birinci karede Kerem arkadaşını üzecek bir davranış yapmıştır.”
-
-(3) Yusuf: “Birinci karede Kerem, Ayşe’nin yerine kendini koymuştur.”
-
-(4) Kerem: “İkinci karede Ayşe’nin işi kolaylaşmıştır.”
-
-Hangi yorum yanlıştır?
-
-A) 1
-B) 2
-C) 3
-D) 4
-
-**Cevap: C.** Birinci karede Kerem gülüyor; empati kurmamıştır.
-
-- A: Bu doğrudur.
-- B: Bu doğrudur.
-- D: Bu doğrudur.
-
-## 40. (K11 · etkinlik · orta)
-
-Öğretmen “Bir Gün Onun Yerinde Olsaydım” adlı bir yazı etkinliği verdi.
-
-Bu etkinlikte yazılacak en uygun yazı hangisidir?
-
-A) Sınıfımızdaki sıraların sayısını anlatan yazı
-B) En sevdiğim yemeğin tarifini anlatan yazı
-C) Tekerlekli sandalye kullanan bir çocuğun okula gelirken nelerle karşılaştığını ve neler hissettiğini anlatan yazı
-D) Hafta sonu izlediğim filmin özetini anlatan yazı
-
-**Cevap: C.** Etkinlik, başkasının duygularını ve yaşadıklarını anlamayı amaçlar.
-
-- A: Konu empatidir.
-- B: Konu başkasının yerine kendini koymaktır.
-- D: Konu empatidir.
-
-## 41. (K8 · boşluk doldurma · zor · SB.4.1.4_V11.png)
-
-Resimde okul bahçesinde Kerem ve Ece topla oynuyor: Kerem topa doğru ilerliyor, Ece topu bekliyor. Tekerlekli sandalye kullanan Yusuf onları uzaktan izliyor; Yusuf’un üstünde boş bir düşünce balonu var.
-
-Yusuf’un balonuna şu cümle yazılacak: “Ben de oyuna katılabileceğim bir ...... oynamak isterdim.”
-
-Boşluğa en uygun ifade hangisidir?
-
-A) koşu yarışı
-B) oyun
-C) ip atlama
-D) saklambaç kavgası
-
-**Cevap: B.** Yusuf herkesin katılabileceği bir oyun ister.
-
-- A: Yusuf tekerlekli sandalye kullanıyor; herkesin katılabileceği bir oyun ister.
-- C: Yusuf ip atlayamaz.
-- D: Böyle bir oyun yoktur.
-
-## 42. (K9 · doğru-yanlış · zor · SB.4.1.4_V09.png)
-
-Resimde otobüste Kerem ve Ece koltuklarda oturuyor. Yaşlı bir dede ise ayakta, tutunarak yolculuk ediyor; otobüste boş koltuk yok.
-
-Bu durumla ilgili hangisi doğrudur?
-
-A) Yer vermek yalnızca otobüs şoförünün görevidir.
-B) Dede ayakta durmayı sevdiği için ona yer verilmemelidir.
-C) Çocuklar hiçbir zaman ayakta yolculuk etmemelidir.
-D) Yaşlı dedenin ayakta yolculuk etmesi onu yorabilir; ona yer verilmelidir.
-
-**Cevap: D.** Yaşlıların ihtiyaçlarını düşünerek yer veririz.
-
-- A: Yolcular da yer verebilir.
-- B: Resimde böyle bir bilgi yok.
-- C: Gerektiğinde ayakta durabilirler.
-
-## 43. (K11 · etkinlik · kolay · SB.4.1.4_V06.png)
-
-Resimde kabartma yazıyla (Braille alfabesiyle) yazılmış açık bir kitap var. Sayfalarda kabarık noktalar bulunuyor ve iki parmak bu noktaların üzerinde duruyor. Öğretmen sınıfta “Gözlerim Kapalı” etkinliği yaptı: Öğrenciler gözlerini kapatıp bu kitabın sayfalarına dokundu.
-
-Bu etkinliğin amacı en çok hangisidir?
-
-A) Gözlerimizi dinlendirmek
-B) Görme engelli kişilerin nasıl okuduğunu anlamak ve onların yerine kendimizi koymak
-C) Kitabın kaç sayfa olduğunu saymak
-D) Kitabı en hızlı kimin bitireceğini yarıştırmak
-
-**Cevap: B.** Etkinlik görme engellilerle empati kurmayı sağlar.
-
-- A: Etkinliğin amacı empatidir.
-- C: Amaç bu değildir.
-- D: Amaç yarışma değildir.
-
-## 44. (K8 · boşluk doldurma · orta)
-
-“Görme engelli kişilerin parmaklarıyla dokunarak okuduğu kabartma yazıya ...... alfabesi denir.”
-
-Boşluğa hangisi gelmelidir?
-
-A) Braille
-B) Mors
-C) Latin
-D) işaret
-
-**Cevap: A.** Kabartma yazı Braille alfabesidir.
-
-- B: Mors bir iletişim kodudur.
-- C: Latin alfabesi gözle okunur.
-- D: İşaret dili işitme engelliler içindir.
-
-## 45. (GR · çizelge · zor)
-
-Ece bir hafta boyunca farklı kişilere yaptığı yardımları çizelgeye yazdı.
-
-Çizelgeye göre hangisi söylenebilir?
-
-A) Ece hafta boyunca 5 yardım yapmıştır.
-B) Ece’nin yardımlarının yarısından fazlası yaşlılara yöneliktir.
-C) Ece komşusuna hiç yardım etmemiştir.
-D) Ece en çok sınıf arkadaşlarına yardım etmiştir.
-
-**Cevap: B.** Yaşlılara 4 yardım vardır; 7’nin yarısından fazladır.
-
-- A: Toplam 7 yardım vardır.
-- C: Komşusuna 1 yardım vardır.
-- D: Sınıf arkadaşlarına 2 yardım vardır.
-
-## 46. (K2 · tek doğru · orta · SB.4.1.4_V10.png)
-
-Resimde bir sınıfın yukarıdan görünüşünü gösteren iki plan var. Kahverengi dikdörtgenler sıraları, mavi daire tekerlekli sandalye kullanan Yusuf’u, kırmızı kesikli çizgi Yusuf’un tahtaya gitmek için izleyeceği yolu gösteriyor. 1. planda iki sıra sütunu arasındaki koridor dar, 2. planda geniştir.
-
-Yusuf için hangi planın daha uygun olduğu ve nedeni hangisidir?
-
-A) 1. plan, çünkü sıralar daha çoktur.
-B) İki plan da aynıdır.
-C) 1. plan, çünkü koridor dardır.
-D) 2. plan, çünkü koridor tekerlekli sandalyenin geçebileceği kadar geniştir.
-
-**Cevap: D.** Geniş koridor tekerlekli sandalyenin geçmesini sağlar.
-
-- A: İki planda sıra sayısı aynıdır.
-- B: Koridor genişlikleri farklıdır.
-- C: Dar koridordan sandalye geçemez.
-
-## 47. (US · uzun şıklı · orta · SB.4.1.4_V01.png)
-
-Resimde tekerlekli sandalye kullanan Yusuf bir binanın önünde duruyor. Binanın kapısına yalnızca merdivenle çıkılıyor; rampa yok.
-
-Bu durumla ilgili en doğru açıklama hangisidir?
-
-A) Yusuf binaya girmek istemediği için kapının önünde beklemektedir.
-B) Yusuf merdivenden tekerlekli sandalyesiyle kolayca çıkabilir; bu yüzden rampaya gerek yoktur.
-C) Binanın kapısı kapalı olduğu için kimse binaya giremez; Yusuf’un durumu diğerlerinden farklı değildir.
-D) Binada rampa olmadığı için Yusuf binaya kendi başına giremez; binalar farklı özellikteki insanlar düşünülerek yapılmalıdır.
-
-**Cevap: D.** Binalar herkesin girebileceği şekilde düzenlenmelidir.
-
-- A: Böyle bir bilgi yoktur.
-- B: Sandalye ile merdiven çıkılamaz.
-- C: Sorun merdivendir.
-
-## 48. (K13 · görüş · orta · SB.4.1.4_V02.png)
-
-Resimde iki kare var. Birinci karede tekerlekli sandalye kullanan Yusuf merdivenli bir binanın önünde bekliyor. İkinci karede binaya bir rampa yapılmış ve Yusuf rampadan çıkıyor.
-
-Ece: “Rampa, Yusuf’un binaya kimseye ihtiyaç duymadan girmesini sağlar.”
-
-Kerem: “Rampa yalnızca Yusuf’un işine yarar; bebek arabası olanlar kullanamaz.”
-
-Hangi çocuğun söylediği doğrudur?
-
-A) Yalnız Kerem
-B) İkisi de yanlış söylemiştir.
-C) Ece ve Kerem
-D) Yalnız Ece
-
-**Cevap: D.** Rampalar birçok kişinin işini kolaylaştırır.
-
-- A: Rampayı bebek arabalı kişiler de kullanır.
-- B: Ece doğru söylemiştir.
-- C: Kerem’in söylediği yanlıştır.
-
-## 49. (K4 · sayma · orta)
-
-Bir apartmanın girişinde 8 basamaklı bir merdiven var. Yöneticiler tekerlekli sandalye kullananlar için merdivenin yanına rampa yaptırdı. Basamakların her biri 15 cm yüksekliğindedir.
-
-Rampanın çıkması gereken toplam yükseklik kaç santimetredir?
-
-A) 23
-B) 105
-C) 120
-D) 150
-
-**Cevap: C.** 8 × 15 = 120 cm.
-
-- A: 8 ile 15 toplanmaz, çarpılır.
-- B: Bu 7 basamaktır.
-- D: Bu 10 basamaktır.
-
-## 50. (BG · bağlam · orta · SB.4.1.4_V12.png)
-
-Resimde kütüphanede kısa boylu Ece başını kaldırmış, üst raflardaki kitaplara bakıyor; uzun boylu Kerem yanında duruyor.
-
-Kerem’in Ece için yapabileceği en uygun davranış hangisidir?
-
-A) Ece’nin kısa boyuyla alay etmek
-B) Ece’nin istediği kitabı sorup üst raftan almasına yardım etmek
-C) Ece’ye kitap okumamasını söylemek
-D) Üst raftaki bütün kitapları yere indirmek
-
-**Cevap: B.** Farklı özelliklerdeki arkadaşlarımıza ihtiyaç duydukları yardımı yaparız.
-
-- A: Farklılıklarla alay edilmez.
-- C: Bu Ece’yi üzer.
-- D: Bu gereksiz ve düzensizdir.
-
-# OYSS (açık uçlu)
-
-## O1. (merdiven · kolay · 4 puan · SB.4.1.4_V01.png)
-
-Resimde tekerlekli sandalye kullanan Yusuf bir binanın önünde duruyor. Binanın kapısına yalnızca merdivenle çıkılıyor; rampa yok.
-
-1) Yusuf binaya neden giremiyor? (2 p)
-   - Beklenen: Girişte yalnızca merdiven var, rampa yok.
-   - Ölçüt: 2 puan.
-2) Bu sorunu çözmek için ne yapılabilir? (2 p)
-   - Beklenen: Rampa ya da asansör yapılabilir.
-   - Ölçüt: 2 puan.
-
-## O2. (kılavuz yüzey · kolay · 4 puan · SB.4.1.4_V03.png)
-
-Resimde görme engelli bir dede, elinde beyaz bastonla kaldırımdaki sarı kabartmalı yolda (kılavuz yüzeyde) yürüyor; karşısında Ece duruyor.
-
-1) Dedenin elindeki beyaz baston ne işe yarar? (2 p)
-   - Beklenen: Yolunu yoklayarak bulmasına.
-   - Ölçüt: 2 puan.
-2) Kaldırımdaki sarı yolun üzerine eşya koymak neden yanlıştır? (2 p)
-   - Beklenen: Görme engellilerin yolunu kapatır, düşebilirler.
-   - Ölçüt: 2 puan.
-
-## O3. (kabartma kitap · kolay · 4 puan · SB.4.1.4_V06.png)
-
-Resimde kabartma yazıyla (Braille alfabesiyle) yazılmış açık bir kitap var. Sayfalarda kabarık noktalar bulunuyor ve iki parmak bu noktaların üzerinde duruyor.
-
-1) Bu kitap hangi alfabeyle yazılmıştır? (2 p)
-   - Beklenen: Braille.
-   - Ölçüt: 2 puan.
-2) Bu kitabı kimler kullanır? (2 p)
-   - Beklenen: Görme engelliler.
-   - Ölçüt: 2 puan.
-
-## O4. (otobüs · kolay · 4 puan · SB.4.1.4_V09.png)
-
-Resimde otobüste Kerem ve Ece koltuklarda oturuyor. Yaşlı bir dede ise ayakta, tutunarak yolculuk ediyor; otobüste boş koltuk yok.
-
-1) Dede neden zorlanıyor olabilir? (2 p)
-   - Beklenen: Yaşlı olduğu ve ayakta durduğu için.
-   - Ölçüt: 2 puan.
-2) Siz Kerem’in yerinde olsaydınız ne yapardınız? (2 p)
-   - Beklenen: Yerimi dedeye verirdim.
-   - Ölçüt: 2 puan.
-
-## O5. (duygular · kolay · 4 puan · SB.4.1.4_V13.png)
-
-Resimde üç kare var: 1. Kerem’in topu patlamış. 2. Ece’nin önünde ona verilmiş bir hediye paketi var. 3. Ayşe’nin uçurtması ağacın tepesine takılmış. Çocukların yüz ifadelerine değil, başlarına gelen olaylara göre düşününüz.
-
-1) Ece ne hissediyor olabilir? (2 p)
-   - Beklenen: Sevinç.
-   - Ölçüt: 2 puan.
-2) Ayşe’yi sevindirmek için ne yapabilirsiniz? (2 p)
-   - Beklenen: Uçurtmayı indirmesine yardım etmek, birlikte yeni uçurtma yapmak.
-   - Ölçüt: 2 puan.
-
-## O6. (rampa · orta · 5 puan · SB.4.1.4_V02.png)
-
-Resimde iki kare var. Birinci karede tekerlekli sandalye kullanan Yusuf merdivenli bir binanın önünde bekliyor. İkinci karede binaya bir rampa yapılmış ve Yusuf rampadan çıkıyor.
-
-1) İki kare arasındaki fark nedir? (2 p)
-   - Beklenen: İkinci karede rampa yapılmıştır.
-   - Ölçüt: 2 puan.
-2) Rampadan Yusuf dışında kimler yararlanabilir? İki örnek yazınız. (3 p)
-   - Beklenen: Bebek arabalılar, yaşlılar, bavul taşıyanlar.
-   - Ölçüt: Her biri 1,5 puan.
-
-## O7. (yeni öğrenci · orta · 5 puan · SB.4.1.4_V04.png)
-
-Resimde sınıfa yeni gelen Ayşe sırasında yalnız oturuyor. Ece, Kerem ve Yusuf sınıfın öbür ucunda kendi aralarında konuşuyor. Ayşe’nin üstünde boş bir düşünce balonu var.
-
-1) Ayşe ne hissediyor olabilir? (2 p)
-   - Beklenen: Yalnız, dışlanmış.
-   - Ölçüt: 2 puan.
-2) Ayşe’nin kendini iyi hissetmesi için neler yapılabilir? (3 p)
-   - Beklenen: Tanışmak, oyuna çağırmak, okulu gezdirmek.
-   - Ölçüt: İki öneri 3 puan.
-
-## O8. (nine ve sepet · orta · 5 puan · SB.4.1.4_V05.png)
-
-Resimde yaşlı bir nine apartmanın merdivenlerinin önünde duruyor; ayağının dibindeki basamakta dolu bir alışveriş sepeti var; Kerem ona doğru yürüyor.
-
-1) Nine neden yardıma ihtiyaç duyabilir? (2 p)
-   - Beklenen: Sepet ağır ve merdiven çıkacak.
-   - Ölçüt: 2 puan.
-2) Kerem yardım teklif ederken ne söyleyebilir? (3 p)
-   - Beklenen: “Size yardım edebilir miyim?”
-   - Ölçüt: Kibar teklif 3 puan.
-
-## O9. (duygu yüzleri · orta · 5 puan · SB.4.1.4_V08.png)
-
-Resimde soldan sağa 1’den 5’e kadar numaralanmış beş duygu yüzü var.
-
-1) Arkadaşı onu oyuna çağırmayan bir çocuk hangi yüzü seçebilir? Neden? (2 p)
-   - Beklenen: 2 (üzgün); dışlanmış hisseder.
-   - Ölçüt: Seçim ve gerekçe 2 puan.
-2) Bir arkadaşınızın yüzü 2. yüz gibiyse ne yaparsınız? (3 p)
-   - Beklenen: Yanına gider, ne olduğunu sorar, teselli ederim.
-   - Ölçüt: 3 puan.
-
-## O10. (oyun · orta · 5 puan · SB.4.1.4_V11.png)
-
-Resimde okul bahçesinde Kerem ve Ece topla oynuyor: Kerem topa doğru ilerliyor, Ece topu bekliyor. Tekerlekli sandalye kullanan Yusuf onları uzaktan izliyor; Yusuf’un üstünde boş bir düşünce balonu var.
-
-1) Yusuf’un balonuna ne yazılabilir? (2 p)
-   - Beklenen: “Ben de oynamak isterdim.”
-   - Ölçüt: 2 puan.
-2) Yusuf’un da katılabileceği bir oyun öneriniz. (3 p)
-   - Beklenen: Top atma, pas oyunu, masa oyunları.
-   - Ölçüt: Uygun oyun 3 puan.
-
-## O11. (kütüphane · zor · 5 puan · SB.4.1.4_V12.png)
-
-Resimde kütüphanede kısa boylu Ece başını kaldırmış, üst raflardaki kitaplara bakıyor; uzun boylu Kerem yanında duruyor.
-
-1) Ece neden zorlanıyor? (2 p)
-   - Beklenen: Kısa boylu olduğu için üst rafa uzanamıyor.
-   - Ölçüt: 2 puan.
-2) Kütüphanede kısa boylu çocuklar için nasıl bir düzenleme yapılabilir? (3 p)
-   - Beklenen: Basamaklı tabure, çocuk kitaplarını alt raflara koymak.
-   - Ölçüt: Uygun öneri 3 puan.
-
-## O12. (gözlük · zor · 5 puan · SB.4.1.4_V14.png)
-
-Resimde nine masada açık bir kitabın başında oturuyor. Nine uzağı gördüğü gözlüğünü takmış; okuma gözlüğü ise masanın yanında, yerde duruyor. Ayşe odaya girmiş, nineye bakıyor.
-
-1) Ninenin okuma gözlüğü nerededir? (1 p)
-   - Beklenen: Masanın yanında, yerde.
-   - Ölçüt: 1 puan.
-2) Ayşe’nin yerinde olsaydınız ne yapardınız? (2 p)
-   - Beklenen: Gözlüğü alıp nineye verirdim.
-   - Ölçüt: 2 puan.
-3) Yaşlıların günlük yaşamda zorlanabileceği iki durum yazınız. (2 p)
-   - Beklenen: Merdiven çıkmak, ağır yük taşımak, küçük yazıları okumak.
-   - Ölçüt: Her biri 1 puan.
-
-## O13. (işitme engelli arkadaş · zor · 5 puan)
-
-Sınıfa işitme cihazı kullanan bir öğrenci geldi.
-
-1) Bu arkadaşla konuşurken nelere dikkat edersiniz? (3 p)
-   - Beklenen: Yüzüme bakmasını sağlamak, açık ve yavaş konuşmak, gürültüyü azaltmak.
-   - Ölçüt: İki öneri 3 puan.
-2) Sınıfta onun için nasıl bir düzenleme yapılabilir? (2 p)
-   - Beklenen: Öğretmene yakın oturması.
-   - Ölçüt: 2 puan.
-
-## O14. (alçılı kol · zor · 5 puan)
-
-Kerem’in kolu kırıldı ve bir ay boyunca alçıda kalacak.
-
-1) Kerem hangi işlerde zorlanabilir? İki örnek yazınız. (2 p)
-   - Beklenen: Yazı yazmak, çanta taşımak, giyinmek.
-   - Ölçüt: Her biri 1 puan.
-2) Kendinizi Kerem’in yerine koyarak ona nasıl yardım edeceğinizi yazınız. (3 p)
-   - Beklenen: Çantasını taşımak, not tutmak.
-   - Ölçüt: Uygun öneriler 3 puan.
-
-## O15. (farklılıklar · zor · 5 puan)
-
-Öğretmen “Herkes farklıdır ama herkesin duyguları vardır.” dedi.
-
-1) Bu söz ne anlatıyor? (2 p)
-   - Beklenen: Farklı özellikteki insanların da duyguları ve ihtiyaçları vardır.
-   - Ölçüt: 2 puan.
-2) Farklı özellikteki biriyle empati kurduğunuz bir durum yazınız. (3 p)
-   - Beklenen: Kişisel cevap.
-   - Ölçüt: Uygun örnek 3 puan.
+# SB.4.1.4 · Soru önizleme (yeniden yazım 19.12.2026)
+
+**1.** (kolay · K8 · boşluk doldurma) [görsel: SB.4.1.4_P01.png]  
+Öğretmen, sınıf panosuna “Kendimi Onun Yerine Koyuyorum” başlıklı bir köşe hazırladı. Ece üçüncü adımın kartını yazmayı unuttu.  
+Panodaki adımların sırasına göre soru işaretli karta hangisi yazılmalıdır?  
+A) Onun hatalarını herkese anlatırım.  B) Kendi isteğimi her zaman önce yaparım.  C) Konuyu hemen başka bir şeye getiririm.  D) Ona nasıl yardım edebileceğimi düşünürüm.  
+**Cevap: D**
+
+**2.** (kolay · K2 · veri okuma) [görsel: SB.4.1.4_P02.png]  
+Görme engelli Hasan Dede her sabah bu sokaktan fırına yürüyor. Bastonunu yere dokundurarak ve ayaklarıyla hissederek yolunu buluyor.  
+Sokaktaki numaralı düzenlemelerden hangisi Hasan Dede’nin kaldırımda bastonu ve ayaklarıyla izlediği yoldur?  
+A) 1  B) 2  C) 3  D) 4  
+**Cevap: A**
+
+**3.** (kolay · BG · bağlam davranış) [görsel: SB.4.1.4_P03.png]  
+Kerem okuldan dönerken otobüste turuncu koltuğa oturdu. Bir durakta elleri poşet dolu bir nine bindi. Otobüste boş koltuk yoktu.  
+Koltuğun üstündeki levhaya göre Kerem ne yapmalıdır?  
+A) Nineye poşetlerini yere koymasını söylemelidir.  B) Pencereden dışarı bakıp nineyi görmezden gelmelidir.  C) Başka bir yolcunun kalkmasını beklemelidir.  D) Ayağa kalkıp yerini nineye vermelidir.  
+**Cevap: D**
+
+**4.** (orta · GR · grafik okuma) [görsel: SB.4.1.4_P04.png]  
+4-B sınıfının öğretmeni, sınıfa yeni bir öğrenci gelmeden önce öğrencilere “Yeni bir sınıfa ilk gün gitsen ne hissedersin?” diye sordu. Her öğrenci tek bir duygu seçti.  
+Grafikteki sonuçlara göre aşağıdakilerden hangisi söylenebilir?  
+A) Öğrencilerin çoğu, yeni bir sınıfta ilk gün kendini rahat hissetmeyeceğini düşünüyor.  B) En çok seçilen duygu yalnız hissetmektir.  C) Rahat olurum diyenler, endişelenirim diyenlerden fazladır.  D) Ankete 20 öğrenci katılmıştır.  
+**Cevap: A**
+
+**5.** (orta · K13 · görüş değerlendirme) [görsel: SB.4.1.4_P05.png]  
+Öğretmen, Türkçeyi yeni öğrenen bir öğrencinin yarın sınıfa katılacağını söyledi. Ece, Kerem ve Yusuf bu arkadaşları için düşündüklerini anlattı.  
+Konuşma balonlarına göre hangi çocuklar kendini yeni gelecek öğrencinin yerine koyarak düşünmüştür?  
+A) Ece ve Kerem  B) Kerem ve Yusuf  C) Yalnız Kerem  D) Ece ve Yusuf  
+**Cevap: D**
+
+**6.** (orta · K7 · sıralama) [görsel: SB.4.1.4_P06.png]  
+Kerem’in apartmanda yaşadığı bir olay dört karede anlatıldı ama kareler karıştı.  
+Kareler olayların oluş sırasına göre dizilirse hangisi elde edilir?  
+A) N - L - K - M  B) L - K - N - M  C) L - N - K - M  D) K - N - L - M  
+**Cevap: C**
+
+**7.** (zor · K4 · çıkarım) [görsel: SB.4.1.4_P07.png]  
+Tekerlekli sandalye kullanan Yusuf servisten indi. Okula kimseden yardım almadan girmek istiyor.  
+Krokiye ve lejanta göre Yusuf okula hangi kapıdan girebilir?  
+A) A kapısı  B) B kapısı  C) C kapısı  D) Hiçbir kapıdan  
+**Cevap: C**
+
+**8.** (kolay · BG · bağlam davranış) [görsel: SB.4.1.4_P08.png]  
+Ece akşam ödevini yaparken sınıf arkadaşı Ayşe’den mesajlar geldi.  
+Ayşe’nin mesajlarına göre Ece’nin yapabileceği en yararlı yardım hangisidir?  
+A) Derste işlenen konuları ve ödevleri her gün Ayşe’ye göndermek  B) Ayşe’ye bacağının nasıl kırıldığını sorup durmak  C) Ayşe iyileşene kadar ona hiç mesaj yazmamak  D) Ayşe’nin gelemeyeceğini öğretmenden saklamak  
+**Cevap: A**
+
+**9.** (orta · K10 · hata bulma) [görsel: SB.4.1.4_P09.png]  
+Ece, farklı özellikteki insanlara nasıl yardım edebileceğimizi bir tabloya yazdı. Öğretmeni tablodaki bir satırın yanlış olduğunu söyledi.  
+Tablonun hangi satırında yanlış bir davranış yazılmıştır?  
+A) 1  B) 2  C) 3  D) 4  
+**Cevap: C**
+
+**10.** (zor · K4 · çıkarım) [görsel: SB.4.1.4_P10.png]  
+Kerem, beden eğitimi dersinden sonra o gün yaşadıklarını günlüğüne yazdı.  
+Günlükteki yazıya göre Kerem’in Ayşe’nin duygularını kolayca anlamasını sağlayan durum hangisidir?  
+A) Takımları o gün kendisinin seçmiş olması  B) Ayşe’nin ona duygularını anlatmış olması  C) Ayşe’nin sınıfın en iyi oyuncusu olması  D) Geçen yıl kendisinin de benzer bir durumu yaşamış olması  
+**Cevap: D**
+
+**11.** (orta · K6 · eşleştirme) [görsel: SB.4.1.4_P11.png]  
+Belediye, şehirde yaşayanların ve şehre gelen konukların işini kolaylaştırmak için üç düzenleme yaptı.  
+Kartlardaki kişilerle onların işini en çok kolaylaştıran düzenlemeler hangi seçenekte doğru eşleştirilmiştir?  
+A) 1-a, 2-b, 3-c  B) 1-b, 2-c, 3-a  C) 1-c, 2-a, 3-b  D) 1-c, 2-b, 3-a  
+**Cevap: C**
+
+**12.** (orta · GR · tablo okuma) [görsel: SB.4.1.4_P12.png]  
+Okul meclisi, okulun farklı özellikteki öğrenciler için hazır olup olmadığını inceledi ve sonuçları tabloya yazdı.  
+Tabloya göre okulda hangi öğrenciler için henüz hiçbir düzenleme yapılmamıştır?  
+A) Görme engelli öğrenciler  B) Tekerlekli sandalye kullanan öğrenciler  C) Boyu kısa öğrenciler  D) Hiçbir öğrenci grubu  
+**Cevap: A**
+
+**13.** (kolay · K1 · kavram)  
+Ayşe, arkadaşı Ece’nin kedisi kaybolunca “Benim kedim kaybolsaydı ben de çok üzülürdüm.” dedi ve Ece’yle birlikte kediyi aradı.  
+Ayşe’nin bu davranışı hangi kavramla açıklanır?  
+A) Rekabet  B) Tasarruf  C) Merak  D) Empati  
+**Cevap: D**
+
+**14.** (orta · K4 · çıkarım) [görsel: SB.4.1.4_P13.png]  
+Okul kütüphanesine en çok 1. sınıf öğrencileri ve tekerlekli sandalye kullanan Yusuf geliyor. Kütüphane görevlisi, en çok okunan kitapları herkesin kolayca alabileceği bir yere koymak istiyor.  
+Raf düzenine ve ödünç alma tablosuna göre en uygun değişiklik hangisidir?  
+A) Dergileri en üst rafa taşımak  B) Ansiklopedileri en alt rafa indirmek  C) Masal kitaplarını en alt rafa, sözlükleri en üst rafa koymak  D) Sözlükleri kütüphaneden kaldırmak  
+**Cevap: C**
+
+**15.** (orta · K3 · olumsuz kök)  
+Sınıfa işitme cihazı kullanan bir öğrenci geldi. Öğretmen, öğrencilerle bu arkadaşla nasıl konuşabileceklerini konuştu.  
+Aşağıdakilerden hangisi bu arkadaşla konuşurken yapılması gereken davranışlardan biri değildir?  
+A) Ağzını eliyle kapatarak hızlı hızlı konuşmak  B) Yüzünü ona dönerek konuşmak  C) Gerektiğinde söylediğini yazarak anlatmak  D) Omzuna hafifçe dokunarak dikkatini çekmek  
+**Cevap: A**
+
+**16.** (kolay · BG · bağlam davranış) [görsel: SB.4.1.4_P14.png]  
+Teneffüste Kerem ile Ece okul bahçesinde top oynuyor. Tekerlekli sandalye kullanan Yusuf kenardan onları izliyor.  
+Yusuf’un düşünce balonundakileri öğrenen Ece’nin yapabileceği en uygun davranış hangisidir?  
+A) Oyunu bırakıp sınıfa dönmek  B) Yusuf’a izlemenin daha eğlenceli olduğunu söylemek  C) Topu Yusuf’un olmadığı tarafa atmak  D) Yusuf’un da katılabileceği, topu elle atıp tuttukları bir oyun önermek  
+**Cevap: D**
+
+**17.** (orta · K6 · eşleştirme) [görsel: SB.4.1.4_P15.png]  
+Öğretmen “Onun yerinde olsaydın ne hissederdin?” etkinliği yaptı. Öğrenciler karelerdeki olayları yaşayan çocukların yerine kendilerini koydu.  
+Karelerdeki olayları yaşayan çocukların hissedebileceği duygular hangi seçenekte uygun verilmiştir?  
+A) 1: Sevinçli · 2: Üzgün · 3: Kızgın  B) 1: Üzgün · 2: Kızgın · 3: Sevinçli  C) 1: Üzgün · 2: Sevinçli · 3: Kızgın  D) 1: Kızgın · 2: Sevinçli · 3: Sevinçli  
+**Cevap: C**
+
+**18.** (zor · K2 · veri okuma) [görsel: SB.4.1.4_P16.png]  
+Hasan Dede, kaldırımdaki kılavuz yüzeyi izleyerek evinden fırına yürüyor. Bir sabah yürürken bastonu iki kez bir şeye çarptı.  
+Krokiye göre Hasan Dede’nin bastonunun çarptığı engeller hangi harflerle gösterilmiştir?  
+A) K ve M  B) L ve N  C) K ve L  D) M ve N  
+**Cevap: A**
+
+**19.** (orta · K7 · sıralama) [görsel: SB.4.1.4_P17.png]  
+Ece, sınıfa yeni gelen Ayşe için yapacaklarını kartlara yazıp panoya astı. Kartlar karışık asıldı.  
+Kartlar en uygun sırayla dizilirse hangisi elde edilir?  
+A) P - R - T - S  B) T - R - S - P  C) R - P - S - T  D) R - T - P - S  
+**Cevap: D**
+
+**20.** (orta · K3 · olumsuz kök) [görsel: SB.4.1.4_P18.png]  
+Ece ve Yusuf belediye kütüphanesine gitti. Girişteki afişi okudular ve binanın kapısına baktılar.  
+Afişe ve binanın girişine göre kütüphanede hangi okurlar için bir düzenleme yapılmamıştır?  
+A) Görme engelli okurlar  B) Tekerlekli sandalye kullanan okurlar  C) Gözü iyi görmeyen yaşlı okurlar  D) Okumayı yeni öğrenen çocuklar  
+**Cevap: B**
+
+**21.** (zor · K13 · görüş değerlendirme) [görsel: SB.4.1.4_P19.png]  
+Öğretmen, “Engelli bir arkadaşımıza yardım ederken nelere dikkat etmeliyiz?” diye sordu. Dört öğrenci düşüncesini söyledi.  
+Konuşma balonlarındaki düşüncelerden hangisi engelli bir arkadaşın duygularını göz ardı etmektedir?  
+A) Ece’nin  B) Kerem’in  C) Ayşe’nin  D) Yusuf’un  
+**Cevap: B**
+
+**22.** (orta · GR · grafik okuma) [görsel: SB.4.1.4_P20.png]  
+4-C sınıfı, bir hafta boyunca okul yolundaki kaldırımları inceledi ve gördükleri sorunları saydı. Sınıf, en sık görülen sorun için belediyeye mektup yazacak.  
+Grafikteki sonuçlara göre mektupta hangi istek yer almalıdır?  
+A) Kırık kaldırım taşlarının onarılması  B) Kılavuz yüzeydeki eşyaların kaldırılması  C) Kaldırımlara araç park edilmesinin önlenmesi  D) Kaldırımlara rampa yapılması  
+**Cevap: C**
+
+**23.** (orta · K2 · veri okuma) [görsel: SB.4.1.4_P21.png]  
+Ece, görme engelli kuzeni Deniz’e kabartma yazıyla bir kart hazırladı. Karta tek bir kelime yazdı.  
+Alfabe bölümündeki harflere göre Ece’nin kartında hangi kelime yazmaktadır?  
+A) KALE  B) KEDİ  C) LALE  D) ELMA  
+**Cevap: A**
+
+**24.** (zor · K10 · hata bulma) [görsel: SB.4.1.4_P22.png]  
+Ece, sınıfa görme engelli bir öğrenci geleceğini öğrenince bir afiş hazırladı. Arkadaşı Yusuf, maddelerden birinin işe yaramayacağını söyledi.  
+Afişteki hangi madde görme engelli bir arkadaşa yardım etmez?  
+A) 1  B) 2  C) 3  D) 4  
+**Cevap: B**
+
+**25.** (orta · K4 · çıkarım) [görsel: SB.4.1.4_P23.png]  
+Ece, apartmandaki komşularını daha iyi tanımak için onlarla ilgili kartlar hazırladı.  
+Kartlardaki bilgilere göre Fatma Nine’nin en çok zorlanacağı iş hangisidir?  
+A) Radyodan haber dinlemek  B) Öğlen evde dinlenmek  C) Evden çalışıp bilgisayar kullanmak  D) Pazardan aldıklarını merdivenle evine taşımak  
+**Cevap: D**
+
+**26.** (kolay · BG · bağlam davranış) [görsel: SB.4.1.4_P24.png]  
+Ayşe bu sabah yeni okuluna başladı. Teneffüste Ece, Kerem ve Yusuf sınıfın öbür ucunda kendi aralarında konuşmaya başladı.  
+Ayşe’nin düşünce balonuna göre bu sırada en çok neye ihtiyacı vardır?  
+A) Tahtadaki yazının silinmesine  B) Arkadaşlarının yanına gelip onunla tanışmasına  C) Sınıfın tamamen sessiz kalmasına  D) Başka bir sıraya oturmasına  
+**Cevap: B**
+
+**27.** (zor · US · uzun şıklı) [görsel: SB.4.1.4_P25.png]  
+Belediye, mahalledeki parkı yeniledi. Parkın yenilemeden önceki ve sonraki hâli çizildi.  
+Önce ve sonra çizimlerine göre aşağıdakilerden hangisi söylenebilir?  
+A) Yenilemede salıncak kaldırılmış, yerine çeşme yapılmıştır; park artık yalnız yetişkinler içindir.  B) Merdiven kaldırılmış, parka yalnızca rampadan girilebilir hâle gelmiştir.  C) Yenilemede tekerlekli sandalye kullananlar, görme engelliler ve boyu kısa çocuklar gibi farklı özellikteki insanlar düşünülmüştür.  D) Yeni çeşme eskisinin yerine yapılmış, eski çeşme kaldırılmıştır.  
+**Cevap: C**
+
+**28.** (kolay · BG · bağlam davranış) [görsel: SB.4.1.4_P26.png]  
+Ece akşam aile mesaj grubuna baktığında ninesinin yazdıklarını gördü.  
+Ninesinin mesajlarına göre Ece’nin yapabileceği en uygun yardım hangisidir?  
+A) Nineye telefonun yazılarını büyütmeyi göstermek ve ona sesli mesaj göndermek  B) Gruba daha uzun ve daha çok mesaj yazmak  C) Ninesine yeni bir gözlük almasını söyleyip konuyu kapatmak  D) Ninesini mesaj grubundan çıkarmak  
+**Cevap: A**
+
+**29.** (orta · K9 · doğru-yanlış) [görsel: SB.4.1.4_P27.png]  
+Kerem, farklı özellikteki insanlarla ilgili bir çalışma kâğıdını doldurdu. Öğretmeni kâğıtta bir işaretlemenin hatalı olduğunu söyledi.  
+Kerem çalışma kâğıdında hangi numaralı ifadeyi hatalı işaretlemiştir?  
+A) 1  B) 2  C) 3  D) 4  
+**Cevap: B**
+
+**30.** (zor · K4 · çıkarım) [görsel: SB.4.1.4_P28.png]  
+Tekerlekli sandalye kullanan Yusuf, bir hafta boyunca okula varış saatini ve yoldaki durumu not etti.  
+Tablodaki bilgilere göre Yusuf’un bazı günler derse geç kalmasının nedeni en çok hangisi olabilir?  
+A) Yağmurlu havalarda daha yavaş gitmesi  B) Haftanın ilk günü olduğu için yorgun olması  C) Güneşli günlerde yolda oyalanması  D) Kaldırıma park eden araçlar yüzünden yolunu değiştirmek zorunda kalması  
+**Cevap: D**
+
+**31.** (zor · US · uzun şıklı)  
+Kerem’in kolu kırıldı ve sağ eli bir ay alçıda kalacak. Sınıf arkadaşları Kerem için neler yapabileceklerini konuştu.  
+Aşağıdakilerden hangisi Kerem’in yerine kendini koyan bir arkadaşın davranışıdır?  
+A) Kerem’in alçısına ondan izin almadan resim çizmek ve bunu şaka olarak görmek  B) Kerem oynayamaz diye onu bir ay boyunca hiçbir oyuna çağırmamak  C) Teneffüste Kerem’in çantasını taşımak ve derste Kerem’in yazamadığı notları onunla paylaşmak  D) Kerem’in sol eliyle yavaş yazmasına gülüp onu yazı yarışına çağırmak  
+**Cevap: C**
+
+**32.** (orta · K2 · veri okuma) [görsel: SB.4.1.4_P29.png]  
+Yusuf, doğum günü için arkadaşlarına davetiye gönderdi. Davetiyenin altına bir not ekledi.  
+Davetiyedeki nota göre Yusuf hangi arkadaşının farklı bir özelliğini düşünerek hazırlık yapmıştır?  
+A) Ece’nin  B) Kerem’in  C) Ayşe’nin  D) Hiçbirinin  
+**Cevap: B**
+
+**33.** (orta · GR · grafik okuma) [görsel: SB.4.1.4_P30.png]  
+Ayşe, apartmandaki yaşlı komşularına hangi işte yardım istediklerini sordu. Her komşu tek bir iş seçti. Ayşe sonuçları resimli bir grafikle gösterdi.  
+Sınıf, telefon kullanmayı öğreten bir “Teknoloji Saati” düzenlerse resimli grafiğe göre kaç komşunun isteği karşılanmış olur?  
+A) 3  B) 6  C) 8  D) 10  
+**Cevap: B**
+
+**34.** (zor · K4 · çıkarım) [görsel: SB.4.1.4_P31.png]  
+4-A sınıfı bir geziye gidecek. Sınıf başkanı Kerem, gezi yerini seçerken bütün arkadaşlarının rahatça katılabilmesini istiyor.  
+Tablodaki bilgilere göre Kerem hangi gezi yerini önermelidir?  
+A) Bilim Müzesi  B) Tarihî Kale  C) Orman Parkı  D) Üçü de uygundur  
+**Cevap: A**
+
+**35.** (kolay · K8 · boşluk doldurma)  
+Öğretmen tahtaya şu cümleyi yazdı: “Bir arkadaşımızın ne hissettiğini anlamak için kendimizi onun ...... koyarız.”  
+Tahtadaki cümlede boş bırakılan yere hangisi gelmelidir?  
+A) önüne  B) arkasına  C) yerine  D) üstüne  
+**Cevap: C**
+
+**36.** (orta · K11 · etkinlik) [görsel: SB.4.1.4_P32.png]  
+Ece, okul gazetesinde kendi sınıfının yaptığı bir etkinlikle ilgili haberi okudu.  
+Gazetedeki habere göre bu etkinliğin amacı en çok hangisidir?  
+A) Ayakkabı bağlama yarışmasında birinci olmak  B) Farklı özellikteki insanların günlük işlerde yaşadığı zorlukları anlamak  C) Kulaklıkla müzik dinlemeyi öğrenmek  D) Gözü kapalı oyun oynayarak eğlenmek  
+**Cevap: B**
+
+**37.** (kolay · BG · bağlam davranış) [görsel: SB.4.1.4_P33.png]  
+Kerem annesiyle markette kasa sırasında bekliyor. Önlerindeki nine, parasını yavaş yavaş sayıyor. Sıranın sonundaki bir müşteri seslendi.  
+Müşterinin balondaki sözüne karşın Kerem’in ninenin duygularını düşünerek yapabileceği en uygun davranış hangisidir?  
+A) Ninenin acele etmeden ödeme yapmasını sabırla beklemek  B) Müşteriye katılıp nineye “Çabuk olun!” demek  C) Ninenin paralarını elinden alıp kasiyere kendisi saymak  D) Nineye bakıp arkadaşıyla gülmek  
+**Cevap: A**
+
+**38.** (kolay · K2 · veri okuma) [görsel: SB.4.1.4_P34.png]  
+Ece ve Ayşe bir alışveriş merkezinin girişinde numaralı levhaları inceliyor.  
+Levhalara göre 3 numaralı levha en çok kimlerin ihtiyacı düşünülerek asılmıştır?  
+A) Görme engelli kişilerin  B) Tekerlekli sandalye kullananların  C) Yaşlı kişilerin  D) İşitme engelli kişilerin  
+**Cevap: D**
+
+**39.** (kolay · BG · bağlam davranış)  
+Ayşe gözlük kullanıyor ve en arka sıradan tahtadaki yazıları zor görüyor. Bunu öğretmenine söylemekten çekindiğini Ece’ye anlattı.  
+Ece’nin Ayşe’yi anlayarak yapabileceği en uygun davranış hangisidir?  
+A) Ayşe’ye tahtayı görmese de olacağını söylemek  B) Ayşe’yle birlikte öğretmene gidip ön sıraya geçme isteğine destek olmak  C) Ayşe’nin gözlüğünü takıp tahtayı görüp görmediğini denemek  D) Durumu sınıfa yüksek sesle anlatmak  
+**Cevap: B**
+
+**40.** (orta · K9 · doğru-yanlış)  
+Öğretmen, farklı özelliklere sahip insanlar konusunu işledikten sonra öğrencilerden doğru bilgiyi bulmalarını istedi.  
+Aşağıdakilerden hangisi doğru bir bilgidir?  
+A) Görme engelli kişiler hiçbir zaman kitap okuyamaz.  B) Farklı dil konuşan insanlar birbirini asla anlayamaz.  C) Tekerlekli sandalye kullanan biri de uygun düzenlemelerle spor yapabilir.  D) Engelli bireylerin oyun oynamaya ihtiyacı yoktur.  
+**Cevap: C**
+
+**41.** (zor · US · uzun şıklı)  
+Uzun boylu Kerem, kütüphanede üst raftaki bir kitabı kolayca aldı ve “Raflar hiç yüksek değil, herkes buradan kitap alabilir.” dedi.  
+Kerem’in sözündeki yanlışlık en iyi hangisiyle açıklanır?  
+A) Kerem kendi boyuna göre düşünmüş; boyu kısa olanların ya da tekerlekli sandalye kullananların bu rafa uzanamayacağını düşünmemiştir.  B) Kerem kitabı görevliden izin almadan aldığı için kütüphane kurallarına uymamıştır.  C) Kerem rafların yüksekliğini cetvelle ölçmeden konuşmuştur; ölçseydi sözü doğru olurdu.  D) Kerem kütüphanede yüksek sesle konuştuğu için arkadaşlarını rahatsız etmiştir.  
+**Cevap: A**
+
+**42.** (orta · K8 · boşluk doldurma)  
+Ece, görme engelli kuzeni Deniz’in parmaklarıyla dokunarak kitap okuduğunu gördü. Annesi şöyle açıkladı: “Görme engellilerin dokunarak okuduğu kabarık noktalı yazıya ...... alfabesi denir.”  
+Annesinin açıklamasında boş bırakılan yere hangisi gelmelidir?  
+A) Mors  B) işaret dili  C) Latin  D) Braille  
+**Cevap: D**
+
+**43.** (kolay · BG · bağlam davranış)  
+Yusuf, okuldaki resim yarışmasında ödül alamadı. Teneffüste sırasında başını öne eğmiş, sessizce oturuyor.  
+Yusuf’un yanına giden bir arkadaşın söyleyebileceği en uygun söz hangisidir?  
+A) “Zaten iyi çizemiyordun, üzülmene gerek yok.”  B) “Üzüldüğünü anlıyorum. İstersen resmini bana da gösterir misin?”  C) “Ben ödül aldım, sen de benim gibi çizseydin.”  D) “Kalk hadi, teneffüse çıkıyoruz, unut gitsin.”  
+**Cevap: B**
+
+**44.** (orta · K3 · olumsuz kök)  
+Ayşe’nin dedesi 80 yaşında ve onlarla birlikte yaşıyor. Ayşe, dedesinin günlük yaşamını kolaylaştırmak için neler yapabileceğini düşünüyor.  
+Aşağıdakilerden hangisi dedenin günlük yaşamını kolaylaştıran davranışlardan biri değildir?  
+A) İlaç saatlerini ona hatırlatmak  B) Merdivenden inerken koluna girmek  C) Dedesi konuşurken sözünü kesip hızlı hızlı cevap vermek  D) Gazetedeki küçük yazıları ona okumak  
+**Cevap: C**
+
+**45.** (zor · K4 · çıkarım)  
+Yusuf, “Kerem bu sabah bana hiç selam vermedi, bana kızmış olmalı.” diye düşündü. Oysa Kerem o sabah dişi çok ağrıdığı için kimseyle konuşmamıştı.  
+Bu olaydan hangi sonuca ulaşılabilir?  
+A) Birinin davranışını yorumlamadan önce onun içinde bulunduğu durumu anlamaya çalışmalıyız.  B) Dişi ağrıyan kişiler kimseye selam vermemelidir.  C) Bize selam vermeyen arkadaşlarımıza biz de selam vermemeliyiz.  D) Kerem, Yusuf’a gerçekten kızmıştır.  
+**Cevap: A**
+
+**46.** (orta · K11 · etkinlik)  
+Öğretmen, “Bir Gün Onun Yerinde Olsaydım” başlıklı bir kompozisyon ödevi verdi.  
+Aşağıdaki kompozisyon konularından hangisi bu başlığa en uygundur?  
+A) Okulumuzdaki sıraların sayısını ve renklerini anlatmak  B) En sevdiğim yemeğin nasıl yapıldığını anlatmak  C) Hafta sonu izlediğim filmin konusunu özetlemek  D) Türkçe bilmeyen bir çocuğun yeni okulundaki ilk gününü onun gözünden anlatmak  
+**Cevap: D**
+
+**47.** (kolay · K1 · kavram)  
+Ece, sınıf panosuna şu cümleyi yazdı: “Herkes farklıdır; kimimizin boyu uzun, kimimiz gözlük takar, kimimiz başka bir dil konuşur.”  
+Ece’nin cümlesinden çıkarılabilecek en doğru düşünce hangisidir?  
+A) Gözlük takan kişiler hiçbir şeyi iyi göremez.  B) İnsanların farklı özellikleri olabilir ve bu farklılıklara saygı göstermeliyiz.  C) Boyu uzun olanlar herkesten daha başarılıdır.  D) Başka dil konuşanlarla arkadaş olunmaz.  
+**Cevap: B**
+
+**48.** (zor · US · uzun şıklı)  
+Beden eğitimi öğretmeni, herkesin katılabilmesi için oyunun kurallarını değiştirmek istiyor. Sınıfta tekerlekli sandalye kullanan Yusuf ve astımı olduğu için uzun süre koşamayan Ece var.  
+Aşağıdaki kural değişikliklerinden hangisi öğretmenin amacına en uygundur?  
+A) Oyunu hızlandırıp en çok koşanın kazandığı bir yarışa çevirmek; böylece oyun daha heyecanlı olur.  B) Yusuf ile Ece’yi oyundan çıkarıp onlara skor tutturmak; böylece kimse yorulmaz.  C) Topu ayakla değil elle paslaşarak oynamak ve oyunu kısa bölümlere ayırıp aralarda dinlenmek; böylece Yusuf da Ece de oyuna katılabilir.  D) Oyunu yalnız teneffüslerde oynamak; böylece ders süresi oyuna harcanmaz.  
+**Cevap: C**
+
+**49.** (orta · BG · bağlam davranış)  
+Başka bir şehirden gelen Kerem’in konuşması sınıftaki bazı öğrencilere farklı geliyor. Kerem derste konuşurken birkaç öğrenci gülmeye başladı.  
+Kerem’in yerine kendini koyan bir öğrencinin yapacağı en uygun davranış hangisidir?  
+A) Gülen arkadaşlarına, herkesin konuşmasının farklı olabileceğini ve gülmenin Kerem’i üzeceğini söylemek  B) Kerem’e bundan sonra derste hiç konuşmamasını önermek  C) Arkadaşlarıyla birlikte gülmeye devam etmek  D) Kerem’in konuşmasını taklit ederek sınıfı eğlendirmek  
+**Cevap: A**
+
+**50.** (zor · K13 · görüş değerlendirme)  
+Öğretmen, “Kendimizi başkasının yerine koymak ne demektir?” diye sordu. Ece: “Onun her istediğini yapmak demektir.” Kerem: “Onun ne hissettiğini ve neye ihtiyaç duyduğunu anlamaya çalışmak demektir.”  
+Öğrencilerden hangisinin açıklaması doğrudur?  
+A) Yalnız Ece  B) Yalnız Kerem  C) Ece ve Kerem  D) İkisi de yanlış söylemiştir.  
+**Cevap: B**
+
+## OYSS
+
+**1.** (kolay) [görsel: SB.4.1.4_P35.png] Tekerlekli sandalye kullanan Yusuf, mahalledeki kütüphaneden aldığı kitabı geri vermeye geldi.  
+a) Yusuf’un kütüphaneye kendi başına neden giremediğini yazınız. (2 p) — Kütüphanenin girişinde yalnız merdiven var; rampa ya da asansör yok. Tekerlekli sandalye merdivenden çıkamaz.  
+b) Kütüphanenin herkes için kullanışlı olması için yapılabilecek iki düzenleme yazınız. (3 p) — Girişe rampa yapmak; asansör ya da kaldırma platformu koymak; kapının önüne görevliyi çağıran bir zil koymak; kapıyı genişletmek.  
+
+**2.** (kolay) [görsel: SB.4.1.4_P36.png] Görme engelli Hasan Dede, kaldırımdaki kılavuz yüzeyi izleyerek fırına gidiyor. Ece de aynı kaldırımda yürüyor.  
+a) Hasan Dede’nin yolda karşılaşacağı iki engeli yazınız. (2 p) — Kılavuz yüzeyin üstüne bırakılmış bisiklet ve saksı.  
+b) Ece’nin bu durumda Hasan Dede için yapabileceklerini yazınız. (3 p) — Bisikleti ve saksıyı yüzeyin üstünden kenara çekmek ya da sahiplerine haber vermek; Hasan Dede’ye kendini tanıtıp yardım isteyip istemediğini sormak; isterse kolunu uzatıp birlikte yürümek.  
+
+**3.** (kolay) [görsel: SB.4.1.4_P37.png] Kerem, kolu kırıldıktan sonra sınıf grubuna mesaj yazdı.  
+a) Kerem’in okulda zorlanabileceği iki işi yazınız. (2 p) — Çantasını taşımak, defterine yazı yazmak, beslenme kutusunu açmak, ceketini giymek, ayakkabısını bağlamak.  
+b) Kerem’in yerine kendinizi koyarak ona okulda nasıl yardım edeceğinizi iki örnekle yazınız. (3 p) — Çantasını servisten sınıfa taşırım; derste yazamadığı notları ona veririm; beslenmesini açarım; teneffüste elini kullanmadan oynanabilecek bir oyun öneririm.  
+
+**4.** (orta) [görsel: SB.4.1.4_P38.png] Bir okulda o yıl okula yeni gelen 25 öğrenciye “İlk hafta seni en çok ne sevindirdi?” diye soruldu. Her öğrenci tek bir seçenek işaretledi.  
+a) Grafiğe göre yeni öğrencileri en çok sevindiren şeyi ve bunu kaç öğrencinin seçtiğini yazınız. (2 p) — Oyuna çağrılmak; 10 öğrenci.  
+b) Grafikten yararlanarak sınıfınıza yeni gelecek bir öğrenci için yapabileceğiniz iki şeyi yazınız. (3 p) — Teneffüste onu oyuna çağırırım; adını öğrenip ona adıyla seslenirim; ona okulu gezdiririm.  
+
+**5.** (orta) [görsel: SB.4.1.4_P39.png] Ece, komşusu Fatma Nine’nin bu haftaki işlerini ve onu zorlayan durumları bir tabloya yazdı.  
+a) Tabloya göre Fatma Nine’nin hangi günlerde yardıma ihtiyacı olabileceğini yazınız. (3 p) — Pazartesi, Çarşamba ve Cuma.  
+b) Bu günlerden birini seçerek Ece’nin Fatma Nine’ye nasıl yardım edebileceğini yazınız. (2 p) — Pazartesi: Poşetlerini taşımasına yardım eder. Çarşamba: Otobüse binerken elinden tutar ya da annesiyle ona eşlik eder. Cuma: Faturayı telefondan ödemeyi ona adım adım gösterir.  
+
+**6.** (orta) [görsel: SB.4.1.4_P40.png] Teneffüste çocuklar futbol oynayacak. Tekerlekli sandalye kullanan Yusuf da onların yanında.  
+a) Hangi çocuğun Yusuf’un yerine kendini koyarak konuştuğunu, nedeniyle birlikte yazınız. (2 p) — Ece. Çünkü Yusuf’un ne istediğini ona soruyor ve oyunu Yusuf’la birlikte değiştirmeyi öneriyor; Kerem ise Yusuf’a sormadan onu hakem yapıyor.  
+b) Yusuf’un da oynayabileceği bir oyun ya da kural değişikliği öneriniz. (3 p) — Topu elle paslaşmak; kaleye ayakla değil elle atış yapmak; herkesin oturarak oynadığı bir top oyunu; Yusuf’un topu tekerlekli sandalyesinin önüyle sürmesine izin vermek.  
+
+**7.** (orta) [görsel: SB.4.1.4_P41.png] Yemekhanede üç karelik bir olay yaşandı.  
+a) 2. karede Ayşe’nin ne hissettiğini, nedeniyle birlikte yazınız. (2 p) — Üzgün ve utanmış hissediyor; çünkü tepsisi yere düştü ve bazı arkadaşları ona güldü.  
+b) 1. karede gülen çocukların yerinde olsaydınız ne yapacağınızı yazınız. (3 p) — Gülmezdim; Ayşe’nin yanına gidip yere düşenleri toplamasına yardım ederdim ve “Geçmiş olsun, herkesin başına gelebilir.” derdim.  
+
+**8.** (zor) [görsel: SB.4.1.4_P42.png] Öğretmen, tekerlekli sandalye kullanan Yusuf sınıfa gelmeden önce sıraları nasıl dizeceğini düşündü ve iki düzen çizdi.  
+a) Yusuf’un tahtaya kendi başına gidebileceği düzenin hangisi olduğunu, nedeniyle birlikte yazınız. (3 p) — 2. düzen. Çünkü sıraların ortasında geniş bir koridor var; Yusuf kapıdan tahtaya kadar hiçbir sıraya çarpmadan gidebilir.  
+b) 1. düzende Yusuf’un karşılaşacağı sorunu yazınız. (2 p) — Sıralar birbirine çok yakın; aralarda tekerlekli sandalyenin geçeceği kadar yer yok. Yusuf’un yolu bir sıraya takılıyor.  
+
+**9.** (zor) [görsel: SB.4.1.4_P43.png] Belediye, parkın girişine “Herkes İçin Park” afişi astı. Afişin bir kutusu henüz boş.  
+a) Afişteki üç düzenlemenin kimlerin işini kolaylaştırdığını yazınız. (3 p) — Girişe rampa: tekerlekli sandalye kullananlar (bebek arabalılar da). Gölgeli dinlenme bankı: yaşlılar. Kabartma yazılı tabela: görme engelliler.  
+b) Boş kutuya eklenebilecek bir düzenleme ve bu düzenlemenin kimin için olduğunu yazınız. (2 p) — Ör. Alçak çeşme: boyu kısa çocuklar ve tekerlekli sandalye kullananlar için. Sesli yön tabelası: görme engelliler için. Resimli kurallar panosu: okuma bilmeyen küçük çocuklar ve yabancılar için.  
+
+**10.** (zor) [görsel: SB.4.1.4_P44.png] Ece’nin görme engelli kuzeni Deniz, Ece’ye sesli mesaj gönderdi. Annesi mesajı yazıya döktü.  
+a) Deniz’in mesajında anlattığı iki zorluğu yazınız. (2 p) — Kılavuz yüzeyin üstüne motosiklet park edilmesi, bastonunun çarpıp yolunu kaybetmesi; arkadaşlarının yol tarif ederken “şurada” demesi ve yeri anlayamaması.  
+b) Deniz’in arkadaşlarının ona yol tarif ederken nasıl konuşması gerektiğini bir örnekle yazınız. (3 p) — Yön ve uzaklığı açıkça söylemeliler. Ör. “Beş adım düz yürü, sonra sağa dön; kapı sol elinin hizasında.”  
+
+**11.** (kolay) Sınıfınıza işitme cihazı kullanan bir öğrenci geldi.  
+a) Bu arkadaşınızla konuşurken dikkat edeceğiniz iki şeyi yazınız. (2 p) — Yüzümü ona dönerek konuşurum; yavaş ve açık konuşurum; ağzımı kapatmam; gerekirse yazarak anlatırım; dikkatini çekmek için omzuna hafifçe dokunurum.  
+b) Gürültülü bir teneffüste bu arkadaşınızın nasıl hissedebileceğini, nedeniyle birlikte yazınız. (3 p) — Yalnız ya da dışarıda kalmış hissedebilir; çünkü gürültüde arkadaşlarının söylediklerini anlamakta zorlanır, konuşmalara katılamaz.  
+
+**12.** (orta) Sınıfa başka bir ülkeden gelen ve Türkçeyi yeni öğrenen bir öğrenci katıldı.  
+a) Bu öğrencinin ilk günlerde yaşayabileceği iki zorluğu yazınız. (2 p) — Dersleri anlamakta zorlanır; arkadaş edinmekte zorlanır; istediğini söyleyemez; okulda yolunu bulamaz.  
+b) Onunla Türkçe bilmeden de anlaşmanın iki yolunu yazınız. (3 p) — Resim çizerek ya da resim göstererek; el ve yüz işaretleriyle; nesneleri göstererek adlarını söyleyerek; birlikte oyun oynayarak.  
+
+**13.** (orta) Yusuf’un dedesi bazı şeyleri unutmaya başladı. Bazen gözlüğünü nereye koyduğunu, bazen ilacını içip içmediğini hatırlamıyor.  
+a) Dedenin bu durumda nasıl hissedebileceğini yazınız. (2 p) — Üzgün, kaygılı ya da utanmış hissedebilir; bir şeyleri hatırlayamamak onu tedirgin eder.  
+b) Yusuf’un dedesine yardım etmek için yapabileceği iki şeyi yazınız. (3 p) — İlaç saatlerini bir çizelgeye yazıp hatırlatmak; gözlük için sabit bir yer belirlemek; onunla sabırla konuşmak, unuttuğu için onu azarlamamak.  
+
+**14.** (zor) Ayşe sol elini kullanıyor. Sınıftaki makasların hepsi sağ elle kullanılacak biçimde yapılmış; kesme etkinliğinde Ayşe zorlanıyor.  
+a) Ayşe’nin bu etkinlikte neler hissedebileceğini yazınız. (2 p) — Üzgün, kızgın ya da kendini yetersiz hissedebilir; çünkü arkadaşları kolayca keserken o zorlanıyor.  
+b) Sınıfta Ayşe gibi sol elini kullanan öğrenciler için yapılabilecek iki düzenleme yazınız. (3 p) — Sınıfa sol el makası almak; sıra arkadaşını, kolları çarpışmayacak biçimde sol tarafına oturtmak; etkinlikte ona daha çok zaman vermek.  
+
+**15.** (zor) Öğretmen tahtaya “Herkes farklıdır ama herkesin duyguları vardır.” yazdı.  
+a) Bu sözün ne anlattığını kendi cümlelerinizle yazınız. (2 p) — İnsanların görünüşü, yetenekleri, dilleri, yaşları farklı olabilir; ama hepimiz sevinir, üzülür, incinebiliriz. Bu yüzden herkese saygıyla davranmalıyız.  
+b) Farklı özellikteki biriyle kendinizi onun yerine koyduğunuz bir durumu anlatınız. (3 p) — Ör. Sınıfa yeni gelen bir arkadaşın teneffüste yalnız kaldığını gördüm. Ben de ilk gün yalnız kalsam üzülürdüm diye düşündüm ve onu oyuna çağırdım.  
