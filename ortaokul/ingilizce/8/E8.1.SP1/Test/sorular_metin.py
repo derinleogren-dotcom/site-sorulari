@@ -1,4 +1,5 @@
 # E8.1.SP1 · 20 soru. Karakterler: Can (mor kapüşonlu, gözlüklü), Elif (sarı kazak), Defne (kırmızı ceket), Emre (çizgili tişört).
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 G06K = [(0.325, 0.19, 0.205, 0.10), (0.37, 0.32, 0.2, 0.10), (0.325, 0.45, 0.205, 0.14), (0.37, 0.63, 0.2, 0.10), (0.325, 0.75, 0.205, 0.10)]
 GUN7 = [kutu(0.25 + i * 0.103, 0.25, 0.103, 0.07, g, kalin=True, maks=30) for i, g in enumerate(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"])]
 G04S = [kutu(x, y - 0.09, 0.11, 0.08, v, kalin=True, maks=44) for x, y, v in [(0.2, 0.18, "6"), (0.38, 0.37, "4"), (0.56, 0.46, "3"), (0.74, 0.56, "2")]]
@@ -34,7 +35,7 @@ Q("K2 En uygun açıklama", "kolay", "resim",
    ("Because I watched a film all evening.", "Resimde film yok; ayrıca kabul edilebilir bir özür değil."),
    ("Yes, I did. Here it is.", "Ödevi yapmadığı soruyla çelişir.")],
   "Özür + resme uygun gerekçe.", "Emre'nin balonunda doktor portresi.", "Doktora gittiği için ödev yapamadı.",
-  g=lambda n: gorsel(n, "ING8_E81SP_G03", [balon(0.02, 0.02, 0.3, 0.2, "?")]), cizim="Sınıfta Emre ve öğretmen; balonda doktor.", beceri="özür + gerekçe", uzun=True)
+  g=lambda n: O8.emre_doktor(GD, n), cizim="Sınıfta Emre ve öğretmen; balonda doktor.", beceri="özür + gerekçe", uzun=True)
 
 # 4
 Q("K1 Öncüllü · grafikli", "zor", "grafik",
@@ -45,7 +46,7 @@ Q("K1 Öncüllü · grafikli", "zor", "grafik",
    ("I, II and III", "Maç ve aile çubuklarını karıştırma.")],
   "Toplam = çubukların toplamı; en sık neden = en uzun çubuk.", "6 + 4 + 3 + 2 = 15; ders çalışma 6, aile 4, maç 3, hastalık 2.",
   "I ve II doğru, III yanlış.",
-  g=lambda n: gorsel(n, "ING8_E81SP_G04", G04S), cizim="Partiye gelememe nedenleri sütun grafiği.", beceri="grafikten gerekçe yorumlama")
+  g=lambda n: O8.grafik_parti(GD, n), cizim="Partiye gelememe nedenleri sütun grafiği.", beceri="grafikten gerekçe yorumlama")
 
 # 5
 Q("K7 Panel-cümle sıralama", "orta", "resim",

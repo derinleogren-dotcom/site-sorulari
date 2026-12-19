@@ -1,13 +1,14 @@
 # E8.3.W1 · 5 OYSS maddesi (TAM / KISMİ / SIFIR).
 exec(open("/home/user/ing8/ortak8.py", encoding="utf-8").read().replace("GD,", "U.GD,").replace("K.", "U.K.").replace("etiketle(", "U.etiketle(").replace("kutu(", "U.kutu("))
 
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 O("kolay", "resim", "Look at the steps for making menemen.",
   [p("a", "Write the process in FOUR sentences. Use 'first', 'then', 'after that' and 'finally'.",
      "First, chop the peppers and tomatoes. Then, fry the peppers in oil. After that, add the tomatoes. Finally, break the eggs and stir.", 4,
      "Dört doğru adım + bağlaçlar: 4 puan.", "Her doğru adım 1 puan; bağlaç eksikse yarım puan düşülür.", "İlgisiz: 0 puan."),
    p("b", "Add ONE sentence about how to serve it.", "Serve it hot with fresh bread.", 1, "Uygun cümle: 1 puan.", "—", "Yok: 0 puan.")],
   "Görsel adımlardan bağlaçlı süreç yazma.",
-  g=lambda n: adimlar(n, ["sebze_tabak", "zeytinyagi_sise", None, "yumurta_ikili"], adlar=("1 chop", "2 fry peppers", "3 add tomatoes", "4 eggs")),
+  g=lambda n: O8.adim_menemen(U.GD, n),
   cizim="Menemen adımları.", beceri="süreç yazma")
 
 O("orta", "metin", "Ali wrote this text, but he didn't use any linkers:\n\"Wash the rice. Fry it in butter. Add hot water and salt. Cook it for fifteen minutes. Wait for five minutes before you serve it.\"",

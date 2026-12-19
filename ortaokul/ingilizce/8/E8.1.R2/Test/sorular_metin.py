@@ -1,4 +1,5 @@
 # E8.1.R2 · 20 soru (davetiye, kart, e-posta okuma).
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 from PIL import Image as _I, ImageDraw as _D
 _TMP = "/tmp/r2b/"; os.makedirs(_TMP, exist_ok=True)
 
@@ -109,9 +110,7 @@ Q("Mesaj · çıkarım", "zor", "resim",
    ("Can is going to buy a new phone.", "İlgisiz.")],
   "Ret mesajı + düşünce balonundaki kitaplar + 'Good luck' → sınav.", "Ali: müzeye davet; Can: 'Sorry, I can't. I have to study.'; Ali: 'Oh, OK. Good luck!'",
   "Can ders çalışacak; Ali sınavı için iyi dilekte bulunuyor.",
-  g=lambda n: kart(n, "ING8_E81RR_G08", [], [kutu(0.39, 0.19, 0.185, 0.27, "Hi Can! We're going to the science museum on Saturday. Do you want to come?", maks=26),
-                                            kutu(0.425, 0.5, 0.19, 0.15, "Sorry, I can't. I have to study.", maks=26),
-                                            kutu(0.39, 0.69, 0.185, 0.15, "Oh, OK. Good luck!", maks=26)]),
+  g=lambda n: O8.can_telefon(GD, n),
   cizim="Can'ın telefonu; balonda kitaplar.", beceri="mesajdan çıkarım", uzun=True)
 
 # 9
@@ -129,7 +128,7 @@ Q("Görsel seçenek", "kolay", "resim",
   "D",
   [("A", "Doğum günü; tahta ve taş yok."), ("B", "Piknik; takım oyunu ve tahta yok."), ("C", "Konser; müzik dinlenir.")],
   "'board and pieces' satranç tahtası ve taşlarıdır.", "D davetiyesinde satranç simgesi.", "Satranç turnuvası (D).",
-  g=lambda n: gorsel(n, "ING8_E81RR_G10", [bant(4, 1, 0.13, ["A", "B", "C", "D"])]), cizim="4 küçük davetiye.", beceri="metin-davetiye eşleme")
+  g=lambda n: O8.davetiyeler(GD, n), cizim="4 küçük davetiye.", beceri="metin-davetiye eşleme")
 
 # 11
 Q("Yer bulma", "kolay", "resim",

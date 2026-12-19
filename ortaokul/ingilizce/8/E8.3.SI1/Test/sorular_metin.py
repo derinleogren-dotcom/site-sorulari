@@ -1,5 +1,6 @@
 # E8.3.SI1 · 20 soru (bir sürecin nasıl yapıldığı hakkında soru sorma ve yanıtlama).
 exec(open("/home/user/ing8/ortak8.py", encoding="utf-8").read())
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 B2b = [(0.03, 0.04, 0.38, 0.2, 0.3, 0.33), (0.59, 0.04, 0.38, 0.2, 0.7, 0.33)]
 
 # 1
@@ -145,8 +146,7 @@ Q("Konuşma balonu", "kolay", "resim",
   "What should I do after I put the dough in the tray?",
   [("I don't like bread at all.", "Adım sorusu değil."), ("I bought this bread last week.", "Geçmiş; süreç değil."), ("Bread is cheap.", "Bilgi; soru değil.")],
   "Süreç içinde sonraki adımı sorma.", "Ali fırın tepsisi başında.", "Sonraki adım sorusu.",
-  g=lambda n: sahne(n, dict(bg="ap_mutfak", kisiler=[("ali", "yan_gosteren", 0.35, 0.9), ("baba", "yan_duz", 0.78, 0.9, True)], balon=[(0.44, 0.04, 0.3, 0.18, 0.38, 0.26)]),
-                    ogeler=[balon(0.44, 0.04, 0.3, 0.18, "?")]),
+  g=lambda n: O8.ali_hamur(GD, n),
   cizim="Mutfakta Ali ve babası.", beceri="sonraki adım")
 
 # 18

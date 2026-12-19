@@ -1,4 +1,5 @@
 # E8.1.R1 · 20 soru (arkadaşlık temalı kısa metinler).
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 G01N = [kutu(x, y, 0.18, 0.06, a, kalin=True, maks=40) for x, y, a in [(0.2, 0.07, "Can"), (0.69, 0.07, "Elif"), (0.2, 0.56, "Emre"), (0.69, 0.56, "Defne")]]
 G03S = [kutu(x, y - 0.09, 0.11, 0.08, v, kalin=True, maks=44) for x, y, v in [(0.2, 0.16, "8"), (0.38, 0.38, "5"), (0.56, 0.23, "7"), (0.74, 0.52, "3")]]
 G08S = [kutu(0.35, 0.09, 0.1, 0.07, "15%", kalin=True, maks=44), kutu(0.72, 0.34, 0.1, 0.07, "40%", kalin=True, maks=44),
@@ -14,7 +15,7 @@ Q("Okuma · eşleştirme", "kolay", "resim",
    ("Emre", "Emre'nin kartında top ve kamera var; gitar yok."),
    ("Defne", "Defne'nin kartında pasta ve kamera var; 'He' ile uyuşmaz.")],
   "Metindeki ipuçları (gitar, satranç, he) kartlardaki ikonlarla eşlenir.", "Can: gitar + satranç.", "Yazarın arkadaşı Can.",
-  g=lambda n: gorsel(n, "ING8_E81R_G01", G01N), cizim="4 profil kartı, ikişer hobi ikonu.", beceri="metin-görsel eşleme")
+  g=lambda n: O8.profil4(GD, n), cizim="4 profil kartı, ikişer hobi ikonu.", beceri="metin-görsel eşleme")
 
 # 2
 Q("K6 Eşleştirme", "orta", "resim",
