@@ -61,10 +61,14 @@ def _olc(c, metin, boy, w, kalin=False):
 
 
 # ------------------------------------------------------------------ telefon sohbeti
-def telefon(GD, n, kisi_adi, mesajlar, avatar_ad=None, sahip=None, saat="", baslik_alt="online", W=1600, H=1000, grup=False,
+def telefon(GD, n, kisi_adi, mesajlar, avatar_ad=None, sahip=None, saat="", baslik_alt="online", W=1600, H=None, grup=False,
             yanina=None, not_=None):
     """Akıllı telefon sohbet ekranı. mesajlar: [(yan 'sol'|'sag', metin, saat_str_or_None, ad_or_None)].
     yanina: ekranın yanında duran karakter (ad). not_: telefonun yanında küçük not kartı (başlık, metin)."""
+    if H is None:   # mesaj yüksekliğine göre ekran boyu (boşluk kalmasın)
+        _tw = W * (0.56 if not (yanina or not_) else 0.5); _bw = _tw * 0.9 * 0.78
+        _top = sum((satir_say(m[1], 36, _bw - 36) + (1 if (grup and len(m) > 3 and m[3] and m[0] == "sol") else 0)) * 36 * 1.3 + 22 + 36 * 0.8 + 14 for m in mesajlar)
+        H = int(min(1150, max(620 if not not_ else 700, (_top + 40) / (0.96 * 0.92 * 0.775))))
     c = Tuval(W, H)
     tw = W * 0.56 if not (yanina or not_) else W * 0.5
     tx = (W - tw) / 2 if not (yanina or not_) else W * 0.03
@@ -116,8 +120,8 @@ def telefon(GD, n, kisi_adi, mesajlar, avatar_ad=None, sahip=None, saat="", basl
         if st: c.yaz(x + w - 110, y + h - boy * 0.85, 98, boy * 0.75, st, boy=boy * 0.65, renk=GRI_YAZI, hiza="sag")
     if not_:
         nb, nm = not_
-        nx, ny, nw = W * 0.57, H * 0.1, W * 0.4
-        nh = min(H * 0.8, 150 + satir_say(nm, 38, nw - 50) * 38 * 1.3)
+        nx, ny, nw = W * 0.57, H * 0.06, W * 0.4
+        nh = min(H * 0.88, 150 + satir_say(nm, 38, nw - 50) * 38 * 1.3)
         k = c.k
         c.d.rounded_rectangle([nx * k, ny * k, (nx + nw) * k, (ny + nh) * k], radius=16 * k, fill=(255, 246, 200), outline=(120, 110, 80), width=3)
         c.yaz(nx + 25, ny + 20, nw - 50, 60, nb, boy=40, kalin=True)
@@ -240,24 +244,32 @@ def davetiye(GD, n, baslik, satirlar, renk="turuncu", ikon_ad="balonlar", alt=No
 
 # ------------------------------------------------------------------ tablo / program / planlayıcı
 def tablo(GD, n, baslik, sutunlar, satirlar, satir_bas=None, avatarlar=None, renk="mavi", W=1600, H=1000, ilk_gen=None, not_=None,
-          vurgu=None, boy=34):
+          vurgu=None, boy=40):
     """Genel tablo. sutunlar: başlık metinleri (ilk sütun başlığı dahil). satirlar: hücre listeleri.
     Hücre değeri 'OK'/'X' ise tik/çarpı rozeti, 'ikon:ad' ise ikon çizilir. avatarlar: ilk sütunda portre (satır başına ad)."""
     c = Tuval(W, H); rk = P.get(renk, renk)
     bas_h = 90 if baslik else 0; alt_h = 70 if not_ else 0
     x, y, w, h = 40, 20 + bas_h, W - 80, H - 40 - bas_h - alt_h
     ns = len(sutunlar); nr = len(satirlar)
+    bos_bas = not any(sutunlar)
+    if bos_bas:   # başlık satırı yok: ilk satır başlık bandına kayar
+        satirlar = [list(satirlar[0])] + [list(r) for r in satirlar[1:]]
     ilk = ilk_gen or (0.26 if ns > 2 else 0.4)
     cw0 = w * ilk; cw = (w - cw0) / max(1, ns - 1)
-    rh = h / (nr + 1)
-    c.ekle(rect(0, 0, W, H, BEYAZ, sw=0.01), rect(x, y, w, h, BEYAZ, rx=14, sw=3), rect(x, y, w, rh, AC.get(renk, "#E3EFF9"), rx=14, sw=3))
+    rh = h / (nr + (0 if bos_bas else 1))
+    if bos_bas: y -= rh
+    if bos_bas:
+        c.ekle(rect(0, 0, W, H, BEYAZ, sw=0.01), rect(x, y + rh, w, h, BEYAZ, rx=14, sw=3), rect(x + 3, y + rh + 3, cw0 - 3, h - 6, AC.get(renk, "#E3EFF9"), rx=12, sw=0.01))
+    else:
+        c.ekle(rect(0, 0, W, H, BEYAZ, sw=0.01), rect(x, y, w, h, BEYAZ, rx=14, sw=3), rect(x, y, w, rh, AC.get(renk, "#E3EFF9"), rx=14, sw=3))
     for r in range(nr):
         if vurgu is not None and r in (vurgu if isinstance(vurgu, (list, tuple)) else [vurgu]):
             c.ekle(rect(x + 3, y + (r + 1) * rh + 3, w - 6, rh - 6, "#FFF6D6", sw=0.01))
-        elif r % 2: c.ekle(rect(x + 3, y + (r + 1) * rh + 2, w - 6, rh - 4, "#F7F9FB", sw=0.01))
-    for i in range(1, nr + 1): c.ekle(line(x, y + i * rh, x + w, y + i * rh, sw=2))
-    c.ekle(line(x + cw0, y, x + cw0, y + h, sw=2))
-    for j in range(1, ns - 1): c.ekle(line(x + cw0 + j * cw, y, x + cw0 + j * cw, y + h, sw=2))
+        elif r % 2 and not bos_bas: c.ekle(rect(x + 3, y + (r + 1) * rh + 2, w - 6, rh - 4, "#F7F9FB", sw=0.01))
+    for i in range(2 if bos_bas else 1, nr + 1): c.ekle(line(x, y + i * rh, x + w, y + i * rh, sw=2))
+    y_l = y + (rh if bos_bas else 0)
+    c.ekle(line(x + cw0, y_l, x + cw0, y_l + h, sw=2))
+    for j in range(1, ns - 1): c.ekle(line(x + cw0 + j * cw, y_l, x + cw0 + j * cw, y_l + h, sw=2))
     ek_yazi = []
     for r, sat in enumerate(satirlar):
         cy = y + (r + 1.5) * rh
@@ -273,7 +285,7 @@ def tablo(GD, n, baslik, sutunlar, satirlar, satir_bas=None, avatarlar=None, ren
     if baslik: c.yaz(x, 15, w, bas_h, baslik, boy=44, kalin=True, hiza="orta", dikey="orta")
     if sutunlar[0]: c.yaz(x + 15, y, cw0 - 30, rh, sutunlar[0], boy=boy, kalin=True, dikey="orta")
     for j, s in enumerate(sutunlar[1:], 1):
-        if not (isinstance(s, str) and s.startswith("ikon:")):
+        if not bos_bas and not (isinstance(s, str) and s.startswith("ikon:")):
             c.yaz(x + cw0 + (j - 1) * cw + 10, y, cw - 20, rh, s, boy=boy, kalin=True, hiza="orta", dikey="orta")
     for r, sat in enumerate(satirlar):
         yy = y + (r + 1) * rh
@@ -391,11 +403,17 @@ def sahne(GD, n, bg=None, kisiler=(), nesneler=(), balonlar=(), etiketler=(), W=
     c.kaydet(_ad(GD, n)); return _don(n)
 
 
-def kartlar(GD, n, ogeler, sutun=2, W=1600, H=1000, etiket=True, renkler=None, boy=30):
-    """Kart ızgarası: ogeler [(baslik, avatar_ya_da_ikon, metin)] — avatar 'elif' ya da 'ikon:kek'. Kart köşesinde I, II... etiketi."""
-    c = Tuval(W, H); RM = ["I", "II", "III", "IV", "V", "VI"]
+def kartlar(GD, n, ogeler, sutun=2, W=1600, H=None, etiket=True, renkler=None, boy=34):
+    """Kart ızgarası: ogeler [(baslik, avatar_ya_da_ikon, metin)] — avatar 'elif' ya da 'ikon:kek'. Kart köşesinde I, II... etiketi.
+    Yükseklik en uzun kart metnine göre."""
+    RM = ["I", "II", "III", "IV", "V", "VI"]
     rr = renkler or ["mavi", "turuncu", "yesil", "mor", "sari", "kirmizi"]
     nn = len(ogeler); satir = math.ceil(nn / sutun); g = 24
+    if H is None:
+        _kw = (W - g * (sutun + 1)) / sutun
+        _mx = max(satir_say(o[2], boy, _kw - 50) for o in ogeler)
+        H = int(g * (satir + 1) + satir * (135 + _mx * boy * 1.3 + 10))
+    c = Tuval(W, H)
     kw = (W - g * (sutun + 1)) / sutun; kh = (H - g * (satir + 1)) / satir
     c.ekle(rect(0, 0, W, H, "#EEF2F6", sw=0.01))
     kut = []
@@ -411,7 +429,7 @@ def kartlar(GD, n, ogeler, sutun=2, W=1600, H=1000, etiket=True, renkler=None, b
         bx = x + (115 if av else 25)
         c.yaz(bx, y + 8, kw - (bx - x) - 85, 76, bas, boy=34, kalin=True, dikey="orta")
         if etiket: c.yaz(x + kw - 75, y + 16, 60, 60, RM[i], boy=28, kalin=True, hiza="orta", dikey="orta", renk=(255, 255, 255))
-        c.yaz(x + 25, y + 110, kw - 50, kh - 125, met, boy=boy, dikey="orta")
+        c.yaz(x + 25, y + 110, kw - 50, kh - 120, met, boy=boy, dikey="ust")
     c.kaydet(_ad(GD, n)); return _don(n)
 
 
@@ -523,3 +541,28 @@ def birlestir(GD, n, parcalar, sutun=2, etiketler=None, W=1600):
             d.text((x + cw / 2, y + ch + eh / 2), t, font=fn, fill=KOY, anchor="mm")
     yol = _ad(GD, n); q = out.quantize(256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE); q.save(yol, optimize=True)
     return _don(n)
+
+
+def ikon_panel(GD, n, paneller, W=1600, H=None, etiketler=None):
+    """Yan yana paneller: her panel (kisi_ya_da_None, ikon, 'OK'|'X'|None, ad_ya_da_None).
+    Üstte portre + ad, ortada büyük ikon, köşede tik/çarpı rozeti, altta I, II... etiketi."""
+    RM = etiketler or ["I", "II", "III", "IV", "V", "VI"]
+    nn = len(paneller); g = 22; pw = (W - g * (nn + 1)) / nn
+    ust = any(p[0] for p in paneller)
+    ph = pw * (1.55 if ust else 1.15); H = H or int(ph + 2 * g)
+    c = Tuval(W, H); c.ekle(rect(0, 0, W, H, BEYAZ, sw=0.01))
+    for i, (ks, ik, dur, ad) in enumerate(paneller):
+        x = g + i * (pw + g); y = g
+        c.ekle(rect(x, y, pw, ph, "#F7F9FB", rx=16, sw=3), line(x, y + ph - 70, x + pw, y + ph - 70, sw=2))
+        iy = y + (pw * 0.55 if ust else 0)
+        if ks: c.ekle(avatar(ks, x + pw / 2, y + pw * 0.24, pw * 0.36))
+        if ik.endswith("_on_duz"): c.ekle(avatar(ik[:-7], x + pw / 2, iy + (ph - 70 - (iy - y)) / 2, pw * 0.5, zemin="#E3EFF9"))
+        else: c.ekle(ikon(ik, x + pw / 2, iy + (ph - 70 - (iy - y)) / 2, pw * 0.5))
+        if dur == "OK": c.ekle(tik(x + pw - 42, iy + 42 if ust else y + 42, 30))
+        elif dur == "X": c.ekle(carpi(x + pw - 42, iy + 42 if ust else y + 42, 30))
+    c.ciz()
+    for i, (ks, ik, dur, ad) in enumerate(paneller):
+        x = g + i * (pw + g); y = g
+        c.yaz(x, y + ph - 70, pw, 70, RM[i], boy=40, kalin=True, hiza="orta", dikey="orta")
+        if ad: c.yaz(x, y + pw * 0.43, pw, 50, ad, boy=32, kalin=True, hiza="orta", dikey="orta")
+    c.kaydet(_ad(GD, n)); return _don(n)

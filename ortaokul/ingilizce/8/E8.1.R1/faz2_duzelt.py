@@ -36,7 +36,7 @@ T = {
  14: dict(kok="The table shows what four classmates do for their friends. Ece writes about one of them in her English homework:\n\"My friend doesn't help me with my homework, and he never gives me presents. But he always shares his sandwiches with me, and we play football together at break.\"\n\n**According to the table, who is Ece writing about?**",
           g=lambda GD, n: tablo(GD, n, "What do they do for their friends?", ["", "help with homework", "share food", "play football", "give presents"],
                                 [["Elif", "OK", "OK", "X", "OK"], ["Emre", "X", "OK", "OK", "X"], ["Defne", "OK", "X", "OK", "OK"], ["Can", "X", "OK", "X", "X"]],
-                                avatarlar=["elif", "emre", "defne", "can"], boy=30),
+                                avatarlar=["elif", "emre", "defne", "can"], boy=36),
           celdiriciler={"A": "Elif ödevde yardım ediyor ve hediye veriyor; ayrıca 'he' denmiş.", "B": "Defne yemek paylaşmıyor ve ödevde yardım ediyor.", "D": "Can yemek paylaşıyor ama futbol oynamıyor; dört bilgiden biri tutmuyor."},
           veri="Emre: homework ✗, food ✓, football ✓, presents ✗. Can: football ✗.", ilke="Dört bilginin tümü aynı satırda doğrulanmalı; 'he' kız adlarını eler.",
           cizim="4 öğrenci (portre + ad) × 4 davranış (yazılı başlık) tik/çarpı tablosu."),
