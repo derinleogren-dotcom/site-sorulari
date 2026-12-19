@@ -152,3 +152,4 @@ def kur():
 
 if __name__ == "__main__":
     kur()
+    import subprocess as _sp; _sp.run([sys.executable, "-I", os.path.join(BURA, "..", "..", "_onarim", "faz2.py"), os.path.basename(os.path.dirname(BURA))])  # 2. aşama düzeltmeleri
