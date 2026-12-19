@@ -1,1049 +1,1028 @@
 # SB.4.3.2 Günlük yaşamında kullandığı mekânların krokisini çizer.
 
-Sosyal Bilgiler 4 · 50 test + 15 OYSS · görselli test: 39/50 · kalıplar: BG 4, GR 3, K10 2, K11 3, K13 3, K2 8, K3 4, K4 5, K5 3, K6 2, K7 2, K8 3, K9 4, US 4
+Sosyal Bilgiler 4 · 50 test + 15 OYSS · görselli test: 35/50 · kalıplar: K1 · kavram 6, K10 · grafik 1, K10 · tablo 2, K11 · görüş değerlendirme 4, K12 · boşluk doldurma 1, K13 · olumsuz kök 1, K2 · konum okuma 5, K2 · yön bulma 2, K3 · güzergâh 4, K4 · önden-yukarıdan 4, K5 · lejant okuma 4, K6 · hata bulma 3, K7 · uygun kroki seçimi 2, K8 · sayma 3, K9 · çizim süreci 4, US · çıkarım 4
 
-## 1. (K4 · sayma · kolay · SB.4.3.2_V07.png)
+## 1. (K1 · kavram · kolay · görselsiz)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Öğretmen, okul bahçesini tahtaya yukarıdan bakılmış gibi çizdi. Çiziminde cetvel kullanmadı; binayı, ağaçları ve bahçe kapısını basit şekillerle gösterdi.
 
-Krokide kaç ağaç vardır?
+Öğretmenin tahtaya yaptığı bu çizime ne ad verilir?
 
-A) 4
-B) 5
-C) 6
-D) 7
+A) Kroki
+B) Fotoğraf
+C) Manzara resmi
+D) Sütun grafiği
 
-**Cevap: C.** 2 + 4 = 6 ağaç.
+**Cevap: A.** Bir yerin yukarıdan bakılarak, ölçü kullanılmadan basit şekillerle çizilmesine kroki denir.
 
-- A: Üst kenardaki iki ağaç da sayılmalıdır.
-- B: Altı ağaç vardır.
-- D: Altı ağaç vardır.
+- B: Fotoğraf makineyle çekilir; elle, basit şekillerle çizilmez.
+- C: Manzara resmi bir yeri önden ya da yandan, ayrıntılı gösterir.
+- D: Grafik sayıları karşılaştırır; bir yerin planını göstermez.
 
-## 2. (K2 · tek doğru · kolay · SB.4.3.2_V05.png)
+## 2. (K2 · konum okuma · kolay · SB.4.3.2_P01.png)
 
-Resimde iki bölüm var. Solda eşyalar önden görülüyor: soldan sağa içinde su olan bir bardak, üst üste konmuş iki kitap (altta kırmızı, üstte mavi) ve turuncu bir top. Sağda aynı eşyalar bir masanın üstünde yukarıdan (kuşbakışı) görülüyor: solda iç içe iki daire, ortada kırmızı kenarlı mavi bir dikdörtgen, sağda turuncu bir daire.
+Ece okula gitti ama matematik defterini evde unuttu. Annesini arayıp defterin çalışma masasının üstünde olduğunu söyledi. Annesi, Ece’nin odasının krokisine bakarak masayı bulacak.
 
-Sağdaki bölümde turuncu daire hangi eşyayı göstermektedir?
+Annesi krokide hangi harfle gösterilen eşyaya gitmelidir?
 
-A) Kitapları
-B) Bardağı
-C) Topu
-D) Masayı
+A) L
+B) M
+C) N
+D) P
 
-**Cevap: C.** Top her yönden daire görünür; turuncu daire toptur.
+**Cevap: A.** Lejantta masa, açık kahverengi dikdörtgenle gösterilmiştir. Krokide bu sembol pencerenin önündedir, önünde bir sandalye durur ve üstünde L harfi vardır.
 
-- A: Kitaplar dikdörtgendir.
-- B: Bardak iç içe iki dairedir.
-- D: Masa en büyük dikdörtgendir.
+- B: M harfi, iki kapaklı dolabın sembolündedir.
+- C: N harfi, yastığı görünen yatağın sembolündedir.
+- D: P harfi, renkli şeritli kitaplığın sembolündedir.
 
-## 3. (K4 · sayma · orta · SB.4.3.2_V03.png)
+## 3. (K2 · yön bulma · kolay · SB.4.3.2_P02.png)
 
-Resimde bir sınıfın kuşbakışı krokisi var. Üst duvarda yeşil tahta, sol üstte öğretmen masası, sağ üst köşede dolap, sağ duvarda pencere, sol alt köşede kapı, sağ alt köşede saksıda bitki var. Ortada üç sıra hâlinde dokuz öğrenci masası, her masanın alt kenarında iki sandalye bulunuyor. Sağdaki açıklama bölümünde yukarıdan aşağıya masa, sandalye, pencere, kapı, dolap ve bitki sembolleri ile her birinin yanında boş bir kutu var.
+Teneffüste basketbol oynayan Kerem susadı ve su almak için kantine gidecek. Kerem, okul bahçesinin krokisinde önce basketbol sahasını buldu.
 
-Krokide öğrenciler için kaç sandalye vardır?
+Kerem basketbol sahasından kantine gitmek için hangi yöne yürümelidir?
 
-A) 9
-B) 12
-C) 18
-D) 20
+A) Güney
+B) Kuzey
+C) Doğu
+D) Batı
 
-**Cevap: C.** 9 × 2 = 18 sandalye.
+**Cevap: B.** Yön okunun K harfli kırmızı ucu kuzeyi, yani krokinin üst tarafını gösterir. Kantin, basketbol sahasının tam üstündedir; bu yüzden sahadan kantine kuzeye yürünür.
 
-- A: Bu masa sayısıdır.
-- B: Her masada iki sandalye vardır.
-- D: Dokuz masada ikişer sandalye vardır.
+- A: Sahanın güneyinde bahçe duvarı vardır; kantin sahanın üst tarafındadır.
+- C: Sahanın doğusunda bahçe duvarı vardır.
+- D: Sahanın batısında yürüme yolu ve ağaçlar vardır; kantin orada değildir.
 
-## 4. (K11 · etkinlik · zor · SB.4.3.2_V04.png)
+## 4. (K2 · konum okuma · kolay · SB.4.3.2_P03.png)
 
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı). Kerem krokisini sınıfta arkadaşlarına gösterecek.
+Yusuf yeni okulunda ilk gününü geçiriyor. Öğretmeni ona “Tahtaya en yakın sırada, pencere kenarında oturacaksın.” dedi.
 
-Arkadaşlarının sembolleri kolayca tanıması için Kerem krokisine ne eklemelidir?
+Yusuf’un oturacağı sıra krokide hangi harfle gösterilmiştir?
 
-A) Her sembolün neyi gösterdiğini anlatan bir açıklama bölümü
-B) Daha büyük bir kâğıt
-C) Eşyaların fiyat listesi
-D) Odasının önden çekilmiş bir fotoğrafı
+A) L
+B) M
+C) N
+D) P
 
-**Cevap: A.** Açıklama bölümü sembollerin anlamını gösterir.
+**Cevap: D.** Lejanta göre açık mavi çizgiler pencereleri gösterir; pencereler sağ duvardadır. Tahtaya en yakın sıra ön sıradır. Hem ön sırada hem de sağ duvarın yanında olan sıra P’dir.
 
-- B: Kâğıdın boyu sembolleri açıklamaz.
-- C: Fiyatın kroki ile ilgisi yoktur.
-- D: Fotoğraf krokinin parçası değildir.
+- A: L tahtaya yakındır ama pencerelerden en uzak sıradır.
+- B: M tahtaya yakındır ama ortadaki sıradır; pencere kenarında değildir.
+- C: N pencere kenarındadır ama en arka sıradadır.
 
-## 5. (US · uzun şıklı · orta · SB.4.3.2_V06.png)
+## 5. (K4 · önden-yukarıdan · kolay · SB.4.3.2_P04.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Kerem, masasının üstündeki bardağı, kitapları ve topu önce önden görüldüğü gibi çizdi. Sonra aynı eşyaların masanın tam üstünden nasıl göründüğünü çizmek için dört deneme yaptı.
 
-Krokiye bakan biri yemek pişirilen bölümü nasıl bulur?
+Hangi çizimde eşyalar hem yukarıdan görüldüğü gibi hem de doğru sırayla çizilmiştir?
 
-A) Sağ üstteki bölümde ocak ve buzdolabı sembolleri olduğu için orasının mutfak olduğunu anlar.
-B) Sol üstteki bölümde koltuk ve televizyon olduğu için orasının mutfak olduğunu anlar.
-C) Alt ortadaki bölümde küvet olduğu için orasının mutfak olduğunu anlar.
-D) Krokide bölümlerin hangisi olduğu anlaşılamaz, mutlaka eve gidip bakmak gerekir.
+A) 1. çizim
+B) 2. çizim
+C) 3. çizim
+D) 4. çizim
 
-**Cevap: A.** Eşya sembolleri bölümün ne işe yaradığını gösterir.
+**Cevap: C.** Yukarıdan bakınca bardak iç içe iki daire, top bir daire, üst üste duran kitaplar ise en üstteki kitabın dikdörtgeni olarak görünür. Önden görünüşte sıra soldan sağa bardak, kitaplar, toptur. Bu iki koşula uyan 3. çizimdir.
 
-- B: Koltuk ve televizyon salonu gösterir.
-- C: Küvet banyoyu gösterir.
-- D: Semboller bölümleri anlamamızı sağlar.
+- A: Şekiller doğrudur ama sıra terstir: top solda, bardak sağda çizilmiştir.
+- B: Bardak önden görünüşüyle çizilmiştir; yukarıdan bakınca bardak daire görünür.
+- D: Kitaplar üst üste, önden görünüşüyle çizilmiştir; yukarıdan yalnız en üstteki mavi kitap görünür.
 
-## 6. (K7 · sıralama · kolay · SB.4.3.2_V09.png)
+## 6. (K4 · önden-yukarıdan · orta · SB.4.3.2_P05.png)
 
-Resimde Ece’nin odasının krokisini çizerken yaptığı üç aşama karışık sırayla verilmiştir; kareler soldan sağa 1, 2 ve 3 diye numaralandırılmıştır. 1. karede oda sınırı, pencere ve kapının yanında yatak, çalışma masası ve dolap çizilmiş. 2. karede bunlara sandalye, bitki ve halı da eklenmiş. 3. karede yalnızca oda sınırı, pencere ve kapı çizilmiş.
+Ayşe, salonlarının önden görünüşünü çizdikten sonra aynı salonun krokisini çizdi. Kardeşi, krokideki harflerin hangi eşyaları gösterdiğini bulmaya çalışıyor.
 
-Ece’nin krokiyi çizerken yaptığı aşamaların doğru sırası hangisidir?
+Krokide N harfiyle gösterilen eşya hangisidir?
 
-A) 2 - 1 - 3
-B) 3 - 2 - 1
-C) 1 - 2 - 3
-D) 3 - 1 - 2
+A) Koltuk
+B) Televizyon ünitesi
+C) Sehpa
+D) Saksıdaki bitki
 
-**Cevap: D.** Oda sınırı → büyük eşyalar → küçük eşyalar.
+**Cevap: B.** Önden görünüşte televizyon ünitesi pencerenin sağında, arka duvarın önündedir. Krokide arka duvar üst kenardır; pencerenin sağında, üstünde siyah ekran şeridi olan uzun dikdörtgen N’dir.
 
-- A: Tamamlanmış kroki en sondadır.
-- B: Büyük eşyalar küçüklerden önce çizilir.
-- C: Önce oda sınırı çizilir.
+- A: Koltuk pencerenin solundaki mavi eşyadır; krokide L ile gösterilmiştir.
+- C: Sehpa odanın ortasında, halının üstündedir; krokide M ile gösterilmiştir.
+- D: Bitki sağ köşededir; krokide yaprak desenli daire olan P’dir.
 
-## 7. (K8 · boşluk doldurma · kolay)
+## 7. (K5 · lejant okuma · kolay · SB.4.3.2_P06.png)
 
-“Krokide eşyaları göstermek için kullanılan basit şekillere ...... denir.”
+Kerem’lerin evine uzun bir yolculuktan sonra gelen dedesi duş almak istiyor. Kerem ona evin krokisini gösterdi ve lejanta bakmasını söyledi.
 
-Boşluğa hangisi gelmelidir?
+Dedenin gitmesi gereken bölüm krokide hangi harfle gösterilmiştir?
 
-A) renk
-B) sembol
-C) yön
-D) ölçü
+A) L
+B) M
+C) P
+D) R
 
-**Cevap: B.** Eşyaları gösteren basit şekiller semboldür.
+**Cevap: C.** Lejantta küvet, içi mavi, köşeleri yuvarlak bir dikdörtgendir. Küvet, lavabo ve klozet P bölümündedir; P banyodur.
 
-- A: Renk şeklin adı değildir.
-- C: Yön kuzey, güney gibi taraflardır.
-- D: Kroki ölçüsüzdür.
+- A: L bölümünde koltuk ve televizyon vardır; burası salondur.
+- B: M bölümünde ocak ve buzdolabı vardır; burası mutfaktır.
+- D: R bölümünde büyük yatak ve dolap vardır; burası yatak odasıdır.
 
-## 8. (K3 · olumsuz kök · orta · SB.4.3.2_V06.png)
+## 8. (K3 · güzergâh · orta · SB.4.3.2_P07.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Ayşe, arkadaşı Ece ile parkta buluşacak. Ece telefonda şöyle dedi: “Girişten kuzeye doğru yürü. Havuza gelince doğuya dön ve yolun sonunda beni bekle.”
 
-Krokiye göre hangisi yanlıştır?
+Ece krokide hangi harfle gösterilen yerde beklemektedir?
 
-A) Mutfaktaki masanın iki sandalyesi vardır.
-B) Salonda bir koltuk vardır.
-C) Yatak odasında bir dolap vardır.
-D) Çocuk odasının duvarında bir pencere vardır.
+A) L
+B) M
+C) N
+D) P
 
-**Cevap: D.** Krokide çocuk odasına pencere çizilmemiştir.
+**Cevap: C.** Giriş parkın güneyindedir. Kuzeye yürüyen Ayşe havuza ulaşır. Yön okuna göre doğu sağ taraftır; havuzdan sağa giden yolun sonunda salıncaklar ve N harfi vardır.
 
-- A: Bu doğrudur.
-- B: Bu doğrudur.
-- C: Bu doğrudur.
+- A: L havuzun batısındadır; Ayşe havuzdan doğuya dönmelidir.
+- B: M havuzun kuzeyindeki kaydıraktır; havuzdan sonra kuzeye devam edilmez.
+- D: P’ye giden yol havuza varmadan ayrılır; tarif ise havuza gelince dönmeyi söyler.
 
-## 9. (K10 · hata bulma · zor · SB.4.3.2_V05.png)
+## 9. (K3 · güzergâh · zor · SB.4.3.2_P08.png)
 
-Resimde iki bölüm var. Solda eşyalar önden görülüyor: soldan sağa içinde su olan bir bardak, üst üste konmuş iki kitap (altta kırmızı, üstte mavi) ve turuncu bir top. Sağda aynı eşyalar bir masanın üstünde yukarıdan (kuşbakışı) görülüyor: solda iç içe iki daire, ortada kırmızı kenarlı mavi bir dikdörtgen, sağda turuncu bir daire. Ece şunları yazdı:
+Kerem her sabah okuluna yürüyerek gidiyor. Annesi, Kerem’in her gün izlediği yolu mahalle krokisinin üstüne kırmızı kesik çizgiyle çizdi.
 
-(1) “Önden bakınca iki kitabın da kalınlığı görülür.”
+Kerem okula giderken hangisinin önünden geçmez?
 
-(2) “Yukarıdan bakınca üstteki mavi kitap, alttaki kırmızı kitabın çoğunu örter.”
+A) Fırın
+B) Eczane
+C) Market
+D) Kütüphane
 
-(3) “Yukarıdan bakınca bardak daire biçiminde görünür.”
+**Cevap: D.** Kırmızı çizgi Kerem’in evinden çıkar; fırın ve eczanenin önünden geçer, köşede döner, marketin yanından geçerek okula ulaşır. Kütüphane, Kerem’in döndüğü köşeden sonra, yolun hiç uğramadığı tarafta kalır.
 
-(4) “Yukarıdan bakınca bardaktaki suyun yüksekliği görülür.”
+- A: Kerem sokağa çıkıp yürümeye başlayınca önce fırının önünden geçer.
+- B: Fırından sonra eczanenin önünden geçer.
+- C: Köşeden dönünce marketin yanından geçer.
 
-Ece hangi cümlesinde hata yapmıştır?
+## 10. (K6 · hata bulma · orta · SB.4.3.2_P09.png)
 
-A) 1
-B) 2
-C) 3
-D) 4
+Ece, odasının önden görünüşüne bakarak krokisini çizdi. Krokiyi kontrol eden öğretmeni, ögelerden birinin yerinin yanlış gösterildiğini söyledi.
 
-**Cevap: D.** Yükseklik yukarıdan görülmez; önden görülür.
+Ece krokisinde hangi ögenin yerini yanlış göstermiştir?
 
-- A: Bu doğrudur.
-- B: Bu doğrudur.
-- C: Bu doğrudur.
+A) Pencere
+B) Yatak
+C) Dolap
+D) Halı
 
-## 10. (US · uzun şıklı · zor · SB.4.3.2_V08.png)
+**Cevap: A.** Önden görünüşte pencere, çalışma masasının üstündeki duvardadır. Krokide ise pencere yatağın üstündeki duvara çizilmiştir.
 
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda Ece’nin bu oda için çizdiği kroki var; krokide pencere yatağın üstündeki duvara çizilmiş, diğer eşyalar odadaki yerlerindedir.
+- B: Yatak önden görünüşte de krokide de sol taraftadır.
+- C: Dolap iki çizimde de sağ köşededir.
+- D: Halı iki çizimde de odanın ortasında, masanın önündedir.
 
-Ece’nin yaptığı hatadan çıkarılabilecek en doğru sonuç hangisidir?
+## 11. (K7 · uygun kroki seçimi · zor · SB.4.3.2_P10.png)
 
-A) Kroki çizerken pencere gibi küçük ayrıntıların hiçbir önemi yoktur, istenen yere çizilebilir.
-B) Krokide eşyaların yerleri değil, yalnızca renkleri doğru olmalıdır.
-C) Kroki çizilirken oda önden çizilmeli, yukarıdan bakılmamalıdır.
-D) Kroki çizerken her eşya, odada gerçekten durduğu yere ve diğer eşyalara göre konumuna dikkat edilerek çizilmelidir.
+Ayşe, yeni sınıfını telefonda dedesine anlattı: “Tahta, kapının karşısındaki duvarda. Tahtaya bakarken pencereler sağ tarafta kalıyor. Öğretmen masası da tahtanın önünde, pencere tarafında.”
 
-**Cevap: D.** Kroki doğru konumu göstermelidir.
+Ayşe’nin anlattığı sınıfın krokisi hangisidir?
 
-- A: Yanlış yerdeki pencere krokiyi yanıltır.
-- B: Kroki konum göstermek için çizilir.
-- C: Kroki kuşbakışı çizilir.
-
-## 11. (US · uzun şıklı · zor)
-
-Kerem ve Ayşe aynı sınıfın krokisini çizdi. Kerem sandalyeleri küçük karelerle, Ayşe küçük dairelerle gösterdi.
-
-Bu durumla ilgili en doğru açıklama hangisidir?
-
-A) Krokide herkes farklı semboller kullanabilir; önemli olan her sembolün neyi gösterdiğinin açıklama bölümünde yazılmasıdır.
-B) Aynı sınıf çizildiği için iki krokideki bütün şekillerin birebir aynı olması gerekir.
-C) Ayşe’nin krokisi yanlıştır, çünkü sandalyeler krokide yalnızca kareyle gösterilebilir.
-D) Sembol kullanmak yanlıştır, sandalyeler önden görünüşleriyle çizilmelidir.
-
-**Cevap: A.** Sembol seçimi serbesttir; açıklama bölümü bunu anlaşılır kılar.
-
-- B: Semboller farklı olabilir.
-- C: Sembol seçimi serbesttir.
-- D: Krokide sembol kullanılır.
-
-## 12. (K5 · görselli şık · zor · SB.4.3.2_V02.png)
-
-Resimde Ece’nin odası için çizilmiş dört kroki var; numaralar resimde yazılı değildir: üst sırada soldaki 1., sağdaki 2.; alt sırada soldaki 3., sağdaki 4. krokidir. Ece’nin odasında yatak sol üst köşede, pencere çalışma masasının üstündeki duvarda, iki kapaklı dolap sağ üst tarafta, bitki masa ile dolap arasındadır; kapı alt duvarın sağ tarafındadır.
-
-Hangi krokide yatak ve dolap odadaki yerlerinin tam ters tarafına çizilmiştir?
-
-A) 3. kroki
-B) 1. kroki
-C) 2. kroki
+A) 1. kroki
+B) 2. kroki
+C) 3. kroki
 D) 4. kroki
 
-**Cevap: D.** 4. krokide yatak sağ üste, dolap sol üste çizilmiştir.
+**Cevap: B.** Bütün krokilerde tahta üst duvardadır. Kapının alt duvarda, pencerelerin sağ duvarda, öğretmen masasının sağ önde olduğu tek kroki 2. krokidir.
 
-- A: Yatak sol üst köşededir.
-- B: Yatak solda, dolap sağdadır.
-- C: Yatak solda, dolap sağdadır.
+- A: Kapı tahtanın karşısında değil, sol duvardadır.
+- C: Pencereler sol duvardadır.
+- D: Öğretmen masası pencerenin olmadığı sol taraftadır.
 
-## 13. (K8 · boşluk doldurma · kolay · SB.4.3.2_V09.png)
+## 12. (K2 · konum okuma · orta · SB.4.3.2_P11.png)
 
-Resimde Ece’nin odasının krokisini çizerken yaptığı üç aşama karışık sırayla verilmiştir; kareler soldan sağa 1, 2 ve 3 diye numaralandırılmıştır. 1. karede oda sınırı, pencere ve kapının yanında yatak, çalışma masası ve dolap çizilmiş. 2. karede bunlara sandalye, bitki ve halı da eklenmiş. 3. karede yalnızca oda sınırı, pencere ve kapı çizilmiş.
+Yusuf, kütüphaneden aldığı kitabı sınıf öğretmenine göstermek istiyor. Öğretmeni, kütüphanenin koridorun öbür yanında tam karşısına düşen odada bekliyor.
 
-“Kroki çizmeye başlarken önce ...... çizilir.”
+Yusuf’un öğretmeni hangi bölümde beklemektedir?
 
-Boşluğa hangisi gelmelidir?
+A) Müdür odası
+B) Tuvaletler
+C) 4-B Sınıfı
+D) Öğretmenler odası
 
-A) yatak ve dolap
-B) odanın sınırları
-C) sandalye
-D) halı ve bitki
+**Cevap: D.** Krokide kütüphane koridorun üst tarafındadır. Koridorun alt tarafında, kütüphanenin tam karşısına denk gelen oda öğretmenler odasıdır.
 
-**Cevap: B.** 3. karede yalnız oda sınırı vardır; ilk adım budur.
+- A: Müdür odası kütüphanenin yanındadır, karşısında değildir.
+- B: Tuvaletler koridorun öbür yanındadır ama kütüphanenin çaprazında kalır.
+- C: 4-B sınıfı kütüphanenin yanındaki odadır.
 
-- A: Büyük eşyalar sınırdan sonra çizilir.
-- C: Küçük eşyalar sonra çizilir.
-- D: Küçük eşyalar sonra çizilir.
+## 13. (K8 · sayma · zor · SB.4.3.2_P12.png)
 
-## 14. (K9 · doğru-yanlış · orta)
+Bugün Kerem’in sınıfında herkes okula gelmiş. Her öğrenci bir sandalyede oturuyor ve boş öğrenci sandalyesi kalmamış.
 
-Kroki ile ilgili hangisi yanlıştır?
+Krokiye göre bugün sınıfta kaç öğrenci vardır?
 
-A) Kroki elle, basitçe çizilebilir.
-B) Krokide eşyalar önden görünüşleriyle çizilir.
-C) Krokiye yön oku eklenebilir.
-D) Krokide semboller kullanılabilir.
+A) 9
+B) 14
+C) 16
+D) 17
 
-**Cevap: B.** Krokide eşyalar yukarıdan görünüşleriyle çizilir.
+**Cevap: C.** Krokide 9 sıra vardır. 7 sırada ikişer, 2 sırada birer sandalye bulunur: 7 × 2 + 2 = 16. Öğretmen masasının sandalyesi sayılmaz.
 
-- A: Bu doğrudur.
-- C: Bu doğrudur.
-- D: Bu doğrudur.
+- A: 9, sıra sayısıdır; sıraların çoğunda iki öğrenci oturur.
+- B: Yalnızca iki sandalyeli sıralar sayılmış, tek sandalyeli iki sıra unutulmuştur.
+- D: Öğretmen masasındaki sandalye de sayılmıştır; o sandalye öğretmenindir.
 
-## 15. (K6 · eşleştirme · zor)
+## 14. (K10 · grafik · kolay · SB.4.3.2_P13.png)
 
-(1) Kroki (2) Önden görünüş (3) Açıklama bölümü
+4-A sınıfının öğretmeni, her öğrencinin günlük yaşamında kullandığı bir mekânın krokisini çizmesini istedi. Öğrencilerin seçtiği mekânları sütun grafiğinde gösterdi.
 
-(a) Sembollerin neyi gösterdiğini anlatır. (b) Bir yerin yukarıdan bakılarak basitçe çizilmesidir. (c) Eşyaların yüksekliğini görmemizi sağlar.
+Grafiğe göre okul bahçesinin krokisini çizenler, parkın krokisini çizenlerden kaç kişi fazladır?
 
-Doğru eşleştirme hangisidir?
+A) 3
+B) 4
+C) 7
+D) 10
 
-A) 1-b, 2-c, 3-a
-B) 1-b, 2-a, 3-c
-C) 1-c, 2-b, 3-a
-D) 1-a, 2-c, 3-b
+**Cevap: B.** Okul bahçesi sütunu 7’de, park sütunu 3’te biter: 7 − 3 = 4.
 
-**Cevap: A.** Kroki kuşbakışı çizim, önden görünüş yüksekliği, açıklama sembolleri gösterir.
+- A: 3, parkın krokisini çizen öğrenci sayısıdır.
+- C: 7, okul bahçesinin krokisini çizenlerin sayısıdır; fark değildir.
+- D: 10, iki sayının toplamıdır; soru farkı sormaktadır.
 
-- B: Açıklama bölümü sembolleri anlatır.
-- C: Yükseklik önden görülür.
-- D: Kroki yukarıdan çizimdir.
+## 15. (K11 · görüş değerlendirme · orta · SB.4.3.2_P14.png)
 
-## 16. (K3 · olumsuz kök · zor · SB.4.3.2_V03.png)
+Sosyal bilgiler dersinde dört arkadaş, kroki çizerken nelere dikkat edeceklerini konuşuyor.
 
-Resimde bir sınıfın kuşbakışı krokisi var. Üst duvarda yeşil tahta, sol üstte öğretmen masası, sağ üst köşede dolap, sağ duvarda pencere, sol alt köşede kapı, sağ alt köşede saksıda bitki var. Ortada üç sıra hâlinde dokuz öğrenci masası, her masanın alt kenarında iki sandalye bulunuyor. Sağdaki açıklama bölümünde yukarıdan aşağıya masa, sandalye, pencere, kapı, dolap ve bitki sembolleri ile her birinin yanında boş bir kutu var.
+Hangi öğrencinin söylediği kroki için doğru değildir?
 
-Krokideki hangi ögenin sembolü açıklama bölümünde yoktur?
+A) Ece
+B) Kerem
+C) Ayşe
+D) Yusuf
 
-A) Dolap
-B) Pencere
-C) Kapı
-D) Tahta
+**Cevap: C.** Kroki ölçü kullanılmadan, kabataslak çizilir. Eşyaları cetvelle ölçüp gerçek boyutlarında çizmek gerekmez; bu yüzden Ayşe’nin sözü yanlıştır.
 
-**Cevap: D.** Açıklamada masa, sandalye, pencere, kapı, dolap, bitki var; tahta yok.
+- A: Kroki kuşbakışı, yani yukarıdan bakılmış gibi çizilir; Ece doğru söylemiştir.
+- B: Sembollerin anlamı lejantta açıklanır; Kerem doğru söylemiştir.
+- D: Krokiye kuzeyi gösteren yön oku eklenebilir; Yusuf doğru söylemiştir.
 
-- A: Dolap sembolü açıklamada vardır.
-- B: Pencere sembolü açıklamada vardır.
-- C: Kapı sembolü açıklamada vardır.
+## 16. (K9 · çizim süreci · orta · SB.4.3.2_P15.png)
 
-## 17. (K8 · boşluk doldurma · orta · SB.4.3.2_V01.png)
+Kerem odasının krokisini dört aşamada çizdi. Her aşamanın sonunda çiziminin fotoğrafını çekti ama fotoğrafların sırası karıştı.
 
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda aynı odanın kuşbakışı krokisi var.
+Fotoğrafların çizim sırasına göre dizilişi hangisidir?
 
-“Önden bakınca masanın ayakları görünür; krokide ise masa ...... gösterilmiştir.”
+A) 2 - 4 - 1 - 3
+B) 4 - 2 - 1 - 3
+C) 2 - 1 - 4 - 3
+D) 1 - 2 - 4 - 3
 
-Boşluğa hangisi gelmelidir?
+**Cevap: A.** Önce odanın sınırı (2. fotoğraf), sonra kapı ve pencere (4. fotoğraf), sonra büyük eşyalar (1. fotoğraf), en son küçük eşyalar (3. fotoğraf) çizilmiştir.
 
-A) dört ince çizgi ile
-B) bir daire ile
-C) bir üçgen ile
-D) bir dikdörtgen ile
+- B: Kapı ve pencere, duvarlar çizilmeden çizilemez; ilk aşama yalnız duvarların olduğu 2. fotoğraftır.
+- C: 1. fotoğrafta kapı ve pencere zaten vardır; 4. fotoğraf ondan önce gelmelidir.
+- D: Eşyaların çizildiği bir fotoğraf ilk aşama olamaz; önce sınırlar çizilir.
 
-**Cevap: D.** Yukarıdan bakınca masanın üst yüzü dikdörtgen görünür.
+## 17. (K4 · önden-yukarıdan · kolay · SB.4.3.2_P16.png)
 
-- A: Yukarıdan bakınca masanın üst yüzü görünür.
-- B: Krokide daire halı ve bitkidedir.
-- C: Krokide üçgen yoktur.
+Ece rafındaki eşyaları krokisine çizecek. Önce her eşyanın yukarıdan bakınca nasıl görüneceğini düşünüyor.
 
-## 18. (K6 · eşleştirme · orta · SB.4.3.2_V03.png)
+Hangi iki eşya yukarıdan bakıldığında daire biçiminde görünür?
 
-Resimde bir sınıfın kuşbakışı krokisi var. Üst duvarda yeşil tahta, sol üstte öğretmen masası, sağ üst köşede dolap, sağ duvarda pencere, sol alt köşede kapı, sağ alt köşede saksıda bitki var. Ortada üç sıra hâlinde dokuz öğrenci masası, her masanın alt kenarında iki sandalye bulunuyor. Sağdaki açıklama bölümünde yukarıdan aşağıya masa, sandalye, pencere, kapı, dolap ve bitki sembolleri ile her birinin yanında boş bir kutu var.
+A) L ve M
+B) M ve P
+C) N ve P
+D) L ve N
 
-(a) Duvardaki açık mavi ince dikdörtgen (b) Kesik çizgili çeyrek daire olan sembol (c) Ortası yeşil yapraklı daire
+**Cevap: D.** Top (L) her yönden daire görünür. Bardağın (N) ağzı yuvarlak olduğu için yukarıdan daire görünür.
 
-(1) Kapı (2) Bitki (3) Pencere
+- A: M kolidir; yukarıdan kare ya da dikdörtgen görünür.
+- B: Koli ve dik duran kitap yukarıdan dikdörtgen görünür.
+- C: P dik duran kitaptır; yukarıdan ince bir dikdörtgen görünür.
 
-Doğru eşleştirme hangisidir?
+## 18. (K5 · lejant okuma · kolay · SB.4.3.2_P17.png)
 
-A) a-1, b-3, c-2
-B) a-3, b-2, c-1
-C) a-2, b-1, c-3
-D) a-3, b-1, c-2
+Yusuf annesiyle mahalle marketine gitti. Annesi kasada beklerken Yusuf’tan bir paket peynir getirmesini istedi.
 
-**Cevap: D.** Pencere mavi ince şekil, kapı çeyrek daire, bitki yapraklı dairedir.
+Yusuf peyniri bulmak için hangi harfle gösterilen reyona gitmelidir?
 
-- A: Çeyrek daire kapının açılışını gösterir.
-- B: Yeşil yapraklı daire bitkidir.
-- C: Açık mavi ince şekil penceredir.
+A) L
+B) M
+C) N
+D) P
 
-## 19. (K2 · tek doğru · kolay · SB.4.3.2_V06.png)
+**Cevap: D.** Peynir bir süt ürünüdür. Lejantta süt ürünleri açık mavi renkle gösterilmiştir. Krokide açık mavi reyon arka duvar boyuncadır ve üzerinde P harfi vardır.
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+- A: L yeşil reyondur; lejanta göre meyve-sebze reyonudur.
+- B: M açık kahverengi reyondur; ekmek reyonudur.
+- C: N turuncu reyondur; içecek reyonudur.
 
-4. halka evin hangi bölümündedir?
+## 19. (K5 · lejant okuma · orta · SB.4.3.2_P18.png)
 
-A) Mutfak
-B) Banyo
-C) Salon
-D) Çocuk odası
+Ayşe odasının krokisini çizdi ve yanına lejant ekledi. Arkadaşı Ece krokiyi incelerken bir sembolün ne anlama geldiğini bulamadı.
 
-**Cevap: B.** Küvet, lavabo ve klozet banyoyu gösterir.
+Krokide hangi harfle gösterilen sembolün anlamı lejantta yer almamaktadır?
 
-- A: Mutfak sağ üsttedir.
-- C: Salon sol üsttedir.
-- D: Çocuk odası sol alttadır.
+A) L
+B) M
+C) N
+D) P
 
-## 20. (K2 · tek doğru · kolay)
+**Cevap: B.** M harfindeki renkli şeritli dikdörtgenin karşılığı lejantta yoktur. Ayşe bu sembolü (kitaplık) lejanta eklemelidir.
 
-Bir yerin yukarıdan bakılarak, ölçü kullanmadan basitçe çizilmiş hâline ne denir?
+- A: L’deki sembol lejantta “Dolap” olarak açıklanmıştır.
+- C: N’nin yanındaki yapraklı daire lejantta “Bitki”dir.
+- D: P’deki sembol lejantta “Masa”dır.
 
-A) Manzara resmi
-B) Grafik
-C) Kroki
-D) Fotoğraf
+## 20. (K10 · tablo · kolay · SB.4.3.2_P19.png)
 
-**Cevap: C.** Kroki kuşbakışı, ölçüsüz, basit çizimdir.
+Öğretmen, öğrencilerin çizdiği krokileri bir kontrol listesiyle inceledi. Dört maddenin hepsini karşılayan krokiye yıldız verecek.
 
-- A: Manzara resmi önden görünüşü çizer.
-- B: Grafik sayıları gösterir.
-- D: Fotoğraf makineyle çekilir.
+Yıldızı hangi öğrenci alacaktır?
 
-## 21. (K13 · görüş · orta · SB.4.3.2_V02.png)
+A) Ece
+B) Kerem
+C) Ayşe
+D) Yusuf
 
-Resimde Ece’nin odası için çizilmiş dört kroki var; numaralar resimde yazılı değildir: üst sırada soldaki 1., sağdaki 2.; alt sırada soldaki 3., sağdaki 4. krokidir. Ece’nin odasında yatak sol üst köşede, pencere çalışma masasının üstündeki duvarda, iki kapaklı dolap sağ üst tarafta, bitki masa ile dolap arasındadır; kapı alt duvarın sağ tarafındadır.
+**Cevap: C.** Dört sütunun hepsinde onay işareti olan tek satır Ayşe’ninkidir.
 
-Yusuf: “3. krokide dolap ile çalışma masasının yeri değiştirilmiştir.”
+- A: Ece’nin krokisinde eşyalar doğru yerde değildir.
+- B: Kerem krokisine lejant eklememiştir.
+- D: Yusuf krokisine yön oku eklememiştir.
 
-Ayşe: “1. krokide pencere yatağın üstüne çizilmiştir.”
+## 21. (K10 · tablo · orta · SB.4.3.2_P19.png)
 
-Hangi çocukların söylediği doğrudur?
+Veli toplantısına gelen Ece’nin annesi, panoya asılan krokileri inceledi. Krokilerden birindeki şekillerin neyi gösterdiğini anlayamadı.
 
-A) İkisi de yanlış söylemiştir.
-B) Yusuf ve Ayşe
-C) Yalnız Yusuf
-D) Yalnız Ayşe
+Ece’nin annesinin anlamakta zorlandığı kroki büyük olasılıkla kimindir?
 
-**Cevap: B.** İki çocuk da krokilerdeki hatayı doğru görmüştür.
+A) Ece
+B) Kerem
+C) Ayşe
+D) Yusuf
 
-- A: İkisi de doğrudur.
-- C: Ayşe de doğru söylemiştir.
-- D: Yusuf da doğru söylemiştir.
+**Cevap: B.** Şekillerin (sembollerin) neyi gösterdiği lejanttan öğrenilir. Kontrol listesinde “Lejant eklendi” sütununda çarpı olan tek öğrenci Kerem’dir.
 
-## 22. (K10 · hata bulma · kolay · SB.4.3.2_V08.png)
+- A: Ece’nin krokisinde lejant vardır; şekillerin anlamı okunabilir.
+- C: Ayşe’nin krokisi bütün maddeleri karşılar; lejantı vardır.
+- D: Yusuf’un krokisinde yön oku eksiktir ama lejantı vardır.
 
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda Ece’nin bu oda için çizdiği kroki var; krokide pencere yatağın üstündeki duvara çizilmiş, diğer eşyalar odadaki yerlerindedir.
+## 22. (K2 · yön bulma · zor · SB.4.3.2_P20.png)
 
-Ece krokisinde hangi ögenin yerini yanlış çizmiştir?
+Dede, bahçesine yeni bir elma fidanı dikecek. Fidanı evin doğusuna ve çeşmenin kuzeyine dikmek istiyor.
 
-A) Halı
-B) Dolap
-C) Pencere
-D) Yatak
+Dede fidanı hangi harfle gösterilen yere dikmelidir?
 
-**Cevap: C.** Pencere masanın üstünde olmalıydı.
+A) L
+B) M
+C) N
+D) P
 
-- A: Halı ortada, doğru yerdedir.
-- B: Dolap sağda, doğru yerdedir.
-- D: Yatak sol üstte, doğru yerdedir.
+**Cevap: A.** Yön okuna göre doğu sağ, kuzey yukarıdır. Hem evin sağında hem de çeşmenin tam yukarısında olan yer L’dir.
 
-## 23. (BG · bağlam · kolay · SB.4.3.2_V04.png)
+- B: M çeşmenin güneyindedir.
+- C: N evin güneyinde ve çeşmenin batısındadır.
+- D: P çeşmenin doğusundadır, kuzeyinde değildir.
 
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
+## 23. (K2 · konum okuma · orta · SB.4.3.2_P21.png)
 
-Kerem’in kâğıdındaki çizim nedir?
+Sınıfa yeni bir öğrenci geldi. Öğretmen boş sıraları harflerle işaretledi ve “Yeni arkadaşımız Kerem’in hemen arkasında, Ayşe’nin yanında oturacak.” dedi.
 
-A) Bir odanın krokisi
-B) Bir sütun grafiği
-C) Türkiye haritası
-D) Bir odanın önden resmi
+Yeni öğrenci hangi harfle gösterilen sırada oturacaktır?
 
-**Cevap: A.** Yukarıdan basitçe çizilmiş oda bir krokidir.
+A) L
+B) M
+C) N
+D) P
 
-- B: Çizimde sütun yoktur.
-- C: Çizimde oda eşyaları var.
-- D: Eşyalar yukarıdan çizilmiştir.
+**Cevap: C.** Öğrenciler tahtaya bakarak oturur; bir sıranın arkası tahtadan uzak olan taraftır. Kerem’in hemen arkasındaki sıra N’dir ve N, Ayşe’nin sırasının yanındadır.
 
-## 24. (K2 · tek doğru · kolay · SB.4.3.2_V01.png)
+- A: L, Kerem’in arkasındaki sıranın da arkasındadır; Ayşe’nin yanında değildir.
+- B: M, Ayşe’nin yanındadır ama Kerem’in arkasında değildir.
+- D: P, Kerem’in yanındadır, arkasında değildir.
 
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda aynı odanın kuşbakışı krokisi var.
+## 24. (K3 · güzergâh · zor · SB.4.3.2_P22.png)
 
-Sağdaki kroki odaya nereden bakılarak çizilmiştir?
+Kerem, evinden okula giden üç yolu kareli kâğıda çizdi. Yolların uzunluğunu karşılaştırmak için her yolun kaç kare kenarı boyunca uzandığını saydı.
+
+Kerem okula en kısa yoldan gitmek için hangi yolu seçmelidir?
+
+A) 1. yol
+B) 2. yol
+C) 3. yol
+D) Üç yol da aynı uzunluktadır.
+
+**Cevap: B.** 1. yol: 6 + 10 + 1 = 17; 2. yol: 3 + 2 + 4 + 3 + 3 = 15; 3. yol: 2 + 11 + 7 + 1 = 21. En kısası 2. yoldur.
+
+- A: 1. yol 6 + 10 + 1 = 17 kare kenarıdır.
+- C: 3. yol 2 + 11 + 7 + 1 = 21 kare kenarıdır; en uzun yoldur.
+- D: Yolların kare kenarı sayıları farklıdır: 17, 15 ve 21.
+
+## 25. (K1 · kavram · kolay · SB.4.3.2_P23.png)
+
+Ece’nin öğretmeni, evlerinin bahçesini kuşbakışı gösteren bir çizimi ödev olarak getirmesini istedi. Ece evde dört farklı çizim buldu.
+
+Ece ödevi için hangi çizimi seçmelidir?
+
+A) 1. çizim
+B) 2. çizim
+C) 3. çizim
+D) 4. çizim
+
+**Cevap: D.** Ev, ağaçlar, çeşme ve bank yukarıdan bakılmış gibi basit şekillerle çizilen 4. çizim bir krokidir.
+
+- A: 1. çizim evin önden görünüşüdür; yukarıdan çizilmemiştir.
+- B: 2. çizim bir sütun grafiğidir; bir yeri göstermez.
+- C: 3. çizim dünya küresidir; ev bahçesini göstermez.
+
+## 26. (K11 · görüş değerlendirme · zor · SB.4.3.2_P24.png)
+
+Ece ve Kerem aynı odanın krokisini ayrı ayrı çizdi. Sonra krokilerini yan yana koyup karşılaştırdılar.
+
+İki kroki karşılaştırıldığında aşağıdakilerden hangisi söylenebilir?
+
+A) Eşyaların yerleri iki krokide de aynıdır; yalnızca semboller farklıdır.
+B) Kerem’in krokisinde dolap gösterilmemiştir.
+C) Semboller farklı olduğu için krokilerden biri mutlaka yanlıştır.
+D) İki krokide de kuzeyi gösteren yön oku vardır.
+
+**Cevap: A.** İki krokide de yatak sol üstte, masa pencerenin önünde, dolap sağ üstte, halı ortadadır. Ece ve Kerem bu eşyaları farklı sembollerle göstermiş, sembollerin anlamını lejantta açıklamıştır.
+
+- B: Kerem dolabı mor çizgili dikdörtgenle göstermiş, lejantına da yazmıştır.
+- C: Herkes farklı sembol kullanabilir; sembolün anlamı lejantta açıklandıkça kroki doğrudur.
+- D: Yön oku yalnızca Ece’nin krokisinde vardır.
+
+## 27. (K2 · konum okuma · orta · SB.4.3.2_P25.png)
+
+Müdür yardımcısı, teneffüs nöbetinde öğrencilerin nerede duracağını belirleyip panoya astı. Kantinde sıra olunca kantinin önündeki nöbetçiden yardım istenecek.
+
+Kantin önünde nöbet tutan öğrenci kimdir?
+
+A) Ece
+B) Kerem
+C) Ayşe
+D) Yusuf
+
+**Cevap: D.** Lejantta kantin, çizgili tenteli sembolle gösterilmiştir. Kantinin hemen önünde L harfi vardır. Nöbet çizelgesine göre L’de Yusuf nöbet tutar.
+
+- A: Ece M’de, bahçe kapısının yanında nöbet tutar.
+- B: Kerem P’de, basketbol sahasının yanında nöbet tutar.
+- C: Ayşe N’de, çeşmenin yanında nöbet tutar.
+
+## 28. (K6 · hata bulma · kolay · SB.4.3.2_P26.png)
+
+Kerem okul bahçesinin krokisini çizip öğretmenine gösterdi. Öğretmeni krokide bir yanlışlık görüp krokiyi yeniden çizdi.
+
+Öğretmen Kerem’in krokisinde neyi değiştirmiştir?
+
+A) Kantinin yerini
+B) Basketbol sahasının yerini
+C) Ağaçların sayısını
+D) Bayrak direğinin yerini
+
+**Cevap: A.** Kerem kantini okul binasının soluna çizmişti; öğretmen kantini binanın sağına taşımıştır. Diğer bütün ögeler iki krokide aynıdır.
+
+- B: Basketbol sahası iki krokide de sağ alttadır.
+- C: İki krokide de iki ağaç vardır.
+- D: Bayrak direği iki krokide de binanın önündedir.
+
+## 29. (K6 · hata bulma · zor · SB.4.3.2_P27.png)
+
+Ayşe odasının krokisini çizdi. Krokiye bakan annesi “Odandaki eşyalar böyle görünmüyor ki!” dedi.
+
+Ayşe’nin krokisi için yapılabilecek en doğru uyarı hangisidir?
+
+A) Eşyaları birbirine göre yaklaşık büyüklükleriyle çizmelisin; yatak saksıdaki bitkiden küçük görünmemeli.
+B) Eşyaların önden görünüşünü çizmelisin; krokide eşyalar yandan görünmeli.
+C) Her eşyayı cetvelle ölçüp tam boyutunda çizmelisin.
+D) Lejantı silmelisin; kroki lejantsız daha kolay anlaşılır.
+
+**Cevap: A.** Krokide yatak çok küçük, saksıdaki bitki ise çok büyük çizilmiştir. Kroki ölçüsüz çizilse de eşyaların büyüklükleri birbirine göre yaklaşık doğru olmalıdır.
+
+- B: Krokide eşyalar yukarıdan bakılmış gibi çizilir.
+- C: Kroki ölçü kullanılmadan çizilir; büyüklüklerin birbirine göre yaklaşık doğru olması yeterlidir.
+- D: Lejant sembollerin anlamını gösterir; silinirse kroki zor anlaşılır.
+
+## 30. (K8 · sayma · orta · SB.4.3.2_P28.png)
+
+Kerem, sınıfının krokisini çizmeden önce sınıftaki eşyaları sayıp çetele tablosuna işledi. Sonra krokisini çizdi ama bir eşyayı eksik çizdiğini fark etti.
+
+Kerem krokisini tamamlamak için hangisini eklemelidir?
+
+A) 1 dolap
+B) 1 pencere
+C) 2 sıra
+D) 1 bitki
+
+**Cevap: B.** Çetelede pencere için 3 çizgi vardır. Krokide ise sağ duvarda yalnızca 2 pencere çizilmiştir; 1 pencere eksiktir.
+
+- A: Tabloda 2 dolap vardır; krokide de 2 dolap çizilmiştir.
+- C: Tabloda 8 sıra vardır; krokide de 8 sıra vardır.
+- D: Tabloda 2 bitki vardır; krokide de 2 bitki vardır.
+
+## 31. (K3 · güzergâh · zor · SB.4.3.2_P29.png)
+
+Ece, ninesinin sevdiği ekmek kadayıfını almak için pastaneye gidecek. Ninesi pastanenin yerini tarif etti.
+
+Ninenin tarif ettiği pastane krokide hangi harfle gösterilmiştir?
+
+A) L
+B) M
+C) N
+D) P
+
+**Cevap: C.** Ece evden çıkıp parkın ve eczanenin önünden geçer. Eczane köşesinden okula doğru döner. Okul kapısı bu sokağa açılır ve kapının tam karşısındaki bina N’dir.
+
+- A: L okulun hemen yanındadır; okul kapısının karşısında değildir.
+- B: M okulun karşı köşesindedir ama okul kapısı başka sokağa açılır.
+- D: P, Ece’nin evinin karşısındadır; Ece eczane köşesinden dönmeden P’nin önünden geçer.
+
+## 32. (K8 · sayma · zor · SB.4.3.2_P30.png)
+
+Belediye, parktaki her bankın yanında bir çöp kutusu olmasını istiyor. Bu iş için parkın krokisini inceliyor.
+
+Belediyenin parka kaç çöp kutusu daha koyması gerekir?
+
+A) 2
+B) 4
+C) 6
+D) 8
+
+**Cevap: B.** Lejanta göre parkta 6 bank ve 2 çöp kutusu vardır. Çöp kutularının ikisi de bir bankın yanındadır: 6 − 2 = 4 çöp kutusu daha gerekir.
+
+- A: 2, parkta şu an bulunan çöp kutusu sayısıdır.
+- C: 6, bank sayısıdır; iki bankın yanında zaten çöp kutusu vardır.
+- D: 8, bankların ve çöp kutularının toplamıdır.
+
+## 33. (K7 · uygun kroki seçimi · zor · SB.4.3.2_P31.png)
+
+Yusuf, hafta sonu gittiği parkı arkadaşlarına anlattı: “Havuz parkın tam ortasında, banklar havuzun dört yanında. Kaydırak da salıncağın hemen yanında.”
+
+Yusuf’un anlattığı parkı doğru gösteren kroki hangisidir?
+
+A) 1. kroki
+B) 2. kroki
+C) 3. kroki
+D) 4. kroki
+
+**Cevap: D.** Havuzun ortada olduğu, bankların havuzun dört yanını çevirdiği ve kaydırakla salıncağın yan yana durduğu tek kroki 4. krokidir.
+
+- A: Kaydırak salıncaktan uzakta, sol üst köşededir.
+- B: Havuz parkın ortasında değil, köşededir.
+- C: Banklar havuzun çevresinde değil, parkın kenarındadır.
+
+## 34. (K4 · önden-yukarıdan · zor · SB.4.3.2_P32.png)
+
+Ayşe salonun dört farklı yerinden fotoğraf çekmeyi planladı ve bu yerleri krokide işaretledi. Çektiği fotoğraflardan biri krokinin yanında duruyor.
+
+Ayşe bu fotoğrafı krokide hangi harfle gösterilen yerden bakarak çekmiştir?
+
+A) L
+B) M
+C) N
+D) P
+
+**Cevap: D.** Fotoğrafta koltuk solda, pencere ortada, bitki sağdadır. Bu üç öge krokide sağ duvardadır. Sağ duvara P’den bakan birinin solunda koltuk, sağında bitki kalır.
+
+- A: L’den bakınca üst duvardaki kitaplık ve televizyon görünür.
+- B: M’den bakınca sol duvardaki dolap görünür.
+- C: N’den bakınca alt duvardaki masa ve kapı görünür.
+
+## 35. (K9 · çizim süreci · orta · SB.4.3.2_P33.png)
+
+Yusuf, mahallesindeki parkın krokisini çizmeden önce defterine bir plan yazdı. Planın bir adımını yazmayı unuttu.
+
+Yusuf’un planındaki boşluğa hangisi yazılmalıdır?
+
+A) Mekânın sınırlarını ve girişini çizerim.
+B) Eşyaların önden görünüşlerini ayrıntılı çizerim.
+C) Krokiyi bitirince lejantı silerim.
+D) Her eşyanın fiyatını öğrenip yazarım.
+
+**Cevap: A.** Plan gözlemle başlar. Ayrıntılar çizilmeden önce mekânın sınırları ve girişi çizilir; sonra ögeler sembollerle yerleştirilir, en son lejant ve yön oku eklenir.
+
+- B: Krokide yerler yukarıdan bakılmış gibi, basit şekillerle çizilir.
+- C: Lejant krokinin anlaşılması için gereklidir; 4. adımda zaten eklenmektedir.
+- D: Fiyat bilgisi krokide gösterilmez.
+
+## 36. (K11 · görüş değerlendirme · zor · SB.4.3.2_P34.png)
+
+Sınıf panosuna asılan okul bahçesi krokisini inceleyen Kerem ve Ece, krokiyle ilgili fikirlerini söyledi.
+
+Kerem ve Ece’nin söyledikleriyle ilgili hangisi doğrudur?
+
+A) Yalnız Kerem doğru söylemiştir.
+B) Yalnız Ece doğru söylemiştir.
+C) İkisi de doğru söylemiştir.
+D) İkisi de yanlış söylemiştir.
+
+**Cevap: B.** Krokide yön oku bulunmadığı için Kerem’in sözü yanlıştır. Ağaçlar yukarıdan bakılınca göründüğü gibi daire şeklinde çizildiği için Ece’nin sözü doğrudur.
+
+- A: Panodaki krokide yön oku yoktur; Kerem’in sözü krokiye uymaz.
+- C: Ece doğru söylemiştir ama Kerem’in sözü krokiye uymaz.
+- D: Ağaçlar gerçekten daire şeklinde çizilmiştir; Ece doğru söylemiştir.
+
+## 37. (K1 · kavram · kolay · görselsiz)
+
+Kerem, apartmanın en üst katındaki balkondan aşağıdaki oyun parkına baktı. Gördüklerini kâğıda çizdi; kaydırağı, salıncağı ve kum havuzunu basit şekillerle gösterdi.
+
+Kerem parkı hangi bakış açısıyla çizmiştir?
 
 A) Önden
-B) Kapının arkasından
-C) Sol yandan
-D) Yukarıdan
+B) Yandan
+C) Kuşbakışı (yukarıdan)
+D) Arkadan
 
-**Cevap: D.** Kroki kuşbakışı, yani yukarıdan bakılarak çizilir.
+**Cevap: C.** Yüksek bir yerden aşağıya bakan kişi, bir kuşun gördüğü gibi yukarıdan görür. Bu bakışa kuşbakışı denir; krokiler de böyle çizilir.
 
-- A: Önden görünüş soldaki resimdir.
-- B: Kroki kuşbakışı çizilir.
-- C: Krokide eşyaların üstü görülüyor.
+- A: Önden bakan kişi parkın karşısında, aynı yükseklikte durur.
+- B: Kerem parkın yanında değil, üstündeki balkondadır.
+- D: Arkadan bakmak için parkın arka tarafında durmak gerekir.
 
-## 25. (K3 · olumsuz kök · zor · SB.4.3.2_V07.png)
+## 38. (K5 · lejant okuma · orta · görselsiz)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Ayşe, odasının krokisinde yatağı mavi dikdörtgenle, dolabı kahverengi kareyle, bitkiyi yeşil daireyle gösterdi. Krokiye bakan Yusuf şekillerin neyi gösterdiğini anlayamadı.
 
-Krokiye göre hangisi söylenemez?
+Ayşe krokisini anlaşılır kılmak için ne yapmalıdır?
 
-A) Ağaçların çoğu bahçenin batı tarafındadır.
-B) Kantin bahçenin güneybatısındadır.
-C) Okul binası bahçenin kuzeybatısındadır.
-D) Bahçe kapısı bahçenin güney kenarındadır.
+A) Her sembolün ne anlama geldiğini gösteren bir lejant eklemelidir.
+B) Şekilleri daha koyu renklerle boyamalıdır.
+C) Krokiyi daha büyük bir kâğıda çizmelidir.
+D) Eşyaları önden görünüşleriyle çizmelidir.
 
-**Cevap: B.** Kantin sağ üstte, yani kuzeydoğudadır.
+**Cevap: A.** Sembollerin anlamı lejantta (açıklama bölümünde) yazılır. Lejanta bakan herkes şekillerin neyi gösterdiğini anlar.
 
-- A: Altı ağacın dördü batıdadır; bu doğrudur.
-- C: Bina sol üsttedir; bu doğrudur.
-- D: Kapı alt kenardadır; bu doğrudur.
+- B: Renk değişse de şeklin neyi gösterdiği anlaşılmaz.
+- C: Kâğıdın büyüklüğü sembollerin anlamını açıklamaz.
+- D: Krokide eşyalar yukarıdan görünüşleriyle çizilir.
 
-## 26. (K11 · etkinlik · orta · SB.4.3.2_V08.png)
+## 39. (US · çıkarım · kolay · görselsiz)
 
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda Ece’nin bu oda için çizdiği kroki var; krokide pencere yatağın üstündeki duvara çizilmiş, diğer eşyalar odadaki yerlerindedir.
+Ece doğum günü partisine sınıf arkadaşlarını evine davet ediyor. Arkadaşları Ece’nin evine daha önce hiç gitmemiş.
 
-Ece krokisini düzeltmek için ne yapmalıdır?
+Ece davetiyesine hangisini eklerse arkadaşlarının evi bulmasına en çok yardım eder?
 
-A) Yatağı odanın sağ köşesine taşımalıdır.
-B) Halıyı krokiden silmelidir.
-C) Pencereyi çalışma masasının üstündeki duvara çizmelidir.
-D) Dolabı odanın sol tarafına çizmelidir.
+A) Doğum günü pastasının resmi
+B) Türkiye haritası
+C) Okuldan evine giden yolu gösteren bir kroki
+D) Evinin önden çekilmiş bir fotoğrafı
 
-**Cevap: C.** Yanlış çizilen öge pencere olduğu için yalnız o düzeltilir.
+**Cevap: C.** Kroki, bir yere giden yolu ve yol üzerindeki yerleri basitçe gösterir. Bu yüzden arkadaşlarının evi bulmasına en çok kroki yardım eder.
 
-- A: Yatak zaten doğru yerdedir.
-- B: Halı odada vardır.
-- D: Dolap sağda olmalıdır.
+- A: Pasta resmi eve giden yolu göstermez.
+- B: Türkiye haritası mahalledeki sokakları göstermez.
+- D: Fotoğraf evi tanımaya yarar ama eve hangi sokaklardan gidileceğini göstermez.
 
-## 27. (GR · grafik · zor · SB.4.3.2_V11.png)
+## 40. (US · çıkarım · zor · görselsiz)
 
-Sütun grafiği Yusuf’un sınıfındaki öğrencilerin krokisini çizdiği mekânları gösteriyor. Her öğrenci bir mekân seçmiştir. Sütunlar: oda 9, sınıf 6, okul bahçesi 4, park 5 öğrenci.
+Yusuf, öğretmeninin verdiği ödev için okul bahçesinin krokisini çizecek. Bunun için teneffüste bahçeyi gezmeye karar verdi.
 
-Grafiğe göre hangisi söylenebilir?
+Yusuf bahçeyi gezerken öncelikle hangi bilgiyi edinmelidir?
 
-A) Odanın krokisini çizenler, okul bahçesinin krokisini çizenlerden 5 kişi fazladır.
-B) En az öğrenci parkın krokisini çizmiştir.
-C) Parkın krokisini çizenler, sınıfın krokisini çizenlerden fazladır.
-D) Sınıfın ve parkın krokisini çizenler eşittir.
+A) Okulun hangi yıl yapıldığını
+B) Bahçede kaç öğrencinin oynadığını
+C) Okul duvarlarının hangi renge boyandığını
+D) Bina, kantin ve kapı gibi yerlerin birbirine göre nerede olduğunu
 
-**Cevap: A.** 9 − 4 = 5.
+**Cevap: D.** Kroki, yerlerin birbirine göre konumunu gösterir. Bu yüzden Yusuf önce bina, kantin, kapı gibi yerlerin nerede olduğunu gözlemlemelidir.
 
-- B: En az okul bahçesidir (4).
-- C: Park 5, sınıf 6’dır.
-- D: 6 ile 5 eşit değildir.
+- A: Yapım yılı krokide gösterilmez.
+- B: Öğrenciler sürekli yer değiştirir; krokide gösterilmez.
+- C: Duvar rengi, yerlerin konumunu göstermez.
 
-## 28. (K2 · tek doğru · orta · SB.4.3.2_V07.png)
+## 41. (K1 · kavram · orta · görselsiz)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Kerem “Kroki ile harita aynı şeydir, ikisi de yukarıdan çizilir.” dedi. Öğretmeni ikisinin de yukarıdan çizildiğini doğruladı ama aralarında önemli bir fark olduğunu söyledi.
 
-Yön okuna göre basketbol sahası bahçenin hangi yönündedir?
+Krokiyi haritadan ayıran özellik hangisidir?
 
-A) Kuzeydoğu
-B) Kuzeybatı
-C) Güneydoğu
-D) Güneybatı
+A) Kroki ölçü kullanılmadan, kabataslak çizilir.
+B) Krokide yön gösterilemez.
+C) Krokide semboller kullanılmaz.
+D) Kroki yalnızca uzak ülkeleri göstermek için çizilir.
 
-**Cevap: C.** Sağ alt taraf güneydoğudur.
+**Cevap: A.** Harita ölçekli ve ayrıntılı çizilir. Kroki ise ölçü kullanılmadan, basitçe (kabataslak) çizilir.
 
-- A: Kuzeydoğuda kantin vardır.
-- B: Kuzeybatıda okul binası vardır.
-- D: Saha sağ alttadır.
+- B: Krokiye de yön oku eklenebilir.
+- C: Krokide de semboller kullanılır.
+- D: Kroki genellikle oda, okul, mahalle gibi yakın çevre için çizilir.
 
-## 29. (K13 · görüş · orta)
+## 42. (K12 · boşluk doldurma · kolay · görselsiz)
 
-Ece: “Krokiye yön oku eklenirse yerleri bulmak kolaylaşır.”
+Öğretmen tahtaya şu cümleyi yazdı: “Krokide yatak, masa, ağaç gibi ögeleri yukarıdan bakınca görülen basit şekillerle gösteririz. Bu basit şekillere ........ denir.”
 
-Kerem: “Kroki çizerken eşyaları gerçek renklerinin aynısıyla boyamak şarttır.”
+Cümledeki boşluğa hangi sözcük gelmelidir?
 
-Hangi çocuğun söylediği doğrudur?
+A) yön
+B) sembol
+C) ölçek
+D) başlık
 
-A) İkisi de yanlış söylemiştir.
-B) Ece ve Kerem
-C) Yalnız Ece
-D) Yalnız Kerem
+**Cevap: B.** Krokide ögeleri gösteren basit şekillere sembol denir.
 
-**Cevap: C.** Yön oku krokiyi kullanışlı yapar; renk şart değildir.
+- A: Yön kuzey, güney gibi tarafların adıdır.
+- C: Ölçek haritada kullanılan küçültme oranıdır; krokide kullanılmaz.
+- D: Başlık krokinin hangi yeri gösterdiğini yazar; şekillerin adı değildir.
 
-- A: Ece doğru söylemiştir.
-- B: Kerem’in söylediği yanlıştır.
-- D: Renk kullanmak şart değildir.
+## 43. (K9 · çizim süreci · orta · görselsiz)
 
-## 30. (BG · bağlam · kolay · SB.4.3.2_V07.png)
+Ayşe sınıfının krokisini çizerken şu işleri yapacak:
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde. Ece bahçe kapısından girip kantine gidecek.
+1) Sınıfın duvarlarını çizmek
 
-Ece hangi halkadan hangi halkaya gider?
+2) Sıraları ve öğretmen masasını çizmek
 
-A) 5. halkadan 4. halkaya
-B) 3. halkadan 1. halkaya
-C) 5. halkadan 2. halkaya
-D) 1. halkadan 2. halkaya
+3) Lejant eklemek
 
-**Cevap: C.** Kapı 5. halka, kantin 2. halkadır.
+4) Kapı ve pencerelerin yerini göstermek
 
-- A: 4. halka basketbol sahasıdır.
-- B: Ece kapıdan girip kantine gidiyor.
-- D: 1. halka binadır.
+Ayşe bu işleri hangi sırayla yapmalıdır?
 
-## 31. (K4 · sayma · kolay · SB.4.3.2_V06.png)
-
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
-
-Krokide toplam kaç pencere vardır?
-
-A) 2
-B) 3
-C) 4
-D) 5
-
-**Cevap: B.** Salon, mutfak ve yatak odasında birer pencere: 3.
-
-- A: Yatak odasının sağ duvarındaki pencere de sayılmalıdır.
-- C: Çocuk odasında ve banyoda pencere yoktur.
-- D: Her bölümde pencere yoktur.
-
-## 32. (K4 · sayma · kolay · SB.4.3.2_V10.png)
-
-Resimde bir parkın kuşbakışı krokisi var. Sağ alttaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Biri yukarıdan aşağıya, biri soldan sağa giden iki yol parkın ortasında kesişiyor. Sol üstte mavi bir havuz, sağ üstte üç ağaç, sol altta üç ağaç, sağ altta renkli oyun aracı sembollerinin bulunduğu oyun alanı, yolların kesiştiği yerin yakınında üç bank var. Ayşe havuzun sağ (doğu) kenarında duruyor.
-
-Parkta kaç bank vardır?
-
-A) 2
-B) 3
-C) 4
-D) 6
-
-**Cevap: B.** Yolların kesiştiği yerin yakınında üç bank vardır.
-
-- A: Yolun üstünde de bir bank vardır.
-- C: Üç bank vardır.
-- D: Bu ağaç sayısıdır.
-
-## 33. (K5 · görselli şık · orta · SB.4.3.2_V02.png)
-
-Resimde Ece’nin odası için çizilmiş dört kroki var; numaralar resimde yazılı değildir: üst sırada soldaki 1., sağdaki 2.; alt sırada soldaki 3., sağdaki 4. krokidir. Ece’nin odasında yatak sol üst köşede, pencere çalışma masasının üstündeki duvarda, iki kapaklı dolap sağ üst tarafta, bitki masa ile dolap arasındadır; kapı alt duvarın sağ tarafındadır.
-
-Ece’nin odasını doğru gösteren kroki hangisidir?
-
-A) 2. kroki
-B) 4. kroki
-C) 3. kroki
-D) 1. kroki
-
-**Cevap: A.** Eşyaların yeri odadakiyle aynı olan kroki 2. krokidir.
-
-- B: Yatak sağa, dolap sola çizilmiştir.
-- C: Dolap ile masanın yeri değişmiştir.
-- D: Pencere yatağın üstüne çizilmiştir.
-
-## 34. (K2 · tek doğru · zor · SB.4.3.2_V01.png)
-
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda aynı odanın kuşbakışı krokisi var.
-
-Soldaki resimde görünmediği hâlde krokide gösterilen hangisidir?
-
-A) Halı
-B) Bitki
-C) Pencere
-D) Kapı
-
-**Cevap: D.** Kroki odanın tamamını yukarıdan gösterdiği için önden görünmeyen kapı da çizilir.
-
-- A: Halı iki bölümde de vardır.
-- B: Bitki iki bölümde de vardır.
-- C: Pencere iki bölümde de vardır.
-
-## 35. (US · uzun şıklı · orta)
-
-Krokinin günlük yaşamdaki yararını en iyi anlatan cümle hangisidir?
-
-A) Kroki, evimizdeki, okulumuzdaki ya da mahallemizdeki yerleri başkalarına tarif ederken aranan yerin kolayca bulunmasını sağlar.
-B) Kroki bir yerin fotoğrafı olduğu için o yerin renklerini öğrenmemizi sağlar.
-C) Kroki yalnızca resim dersinde güzel bir çizim yapmak için kullanılır, başka bir işe yaramaz.
-D) Kroki yalnızca uzak ülkeleri göstermek için çizilir, yakın çevremiz için çizilmez.
-
-**Cevap: A.** Kroki yer bulmayı ve tarif etmeyi kolaylaştırır.
-
-- B: Kroki fotoğraf değildir.
-- C: Kroki yer tarif etmeye yarar.
-- D: Kroki yakın çevre için çizilir.
-
-## 36. (K2 · tek doğru · kolay)
-
-Kroki çizerken kullanılan “kuşbakışı” sözü ne anlama gelir?
-
-A) Önden bakarak görme
-B) Yukarıdan bakarak görme
-C) Uzaktan dürbünle bakma
-D) Yandan bakarak görme
-
-**Cevap: B.** Kuş gibi yukarıdan bakmaya kuşbakışı denir.
-
-- A: Önden görünüş kuşbakışı değildir.
-- C: Kuşbakışı yukarıdan bakmaktır.
-- D: Yandan görünüş kuşbakışı değildir.
-
-## 37. (K13 · görüş · zor · SB.4.3.2_V10.png)
-
-Resimde bir parkın kuşbakışı krokisi var. Sağ alttaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Biri yukarıdan aşağıya, biri soldan sağa giden iki yol parkın ortasında kesişiyor. Sol üstte mavi bir havuz, sağ üstte üç ağaç, sol altta üç ağaç, sağ altta renkli oyun aracı sembollerinin bulunduğu oyun alanı, yolların kesiştiği yerin yakınında üç bank var. Ayşe havuzun sağ (doğu) kenarında duruyor.
-
-Kerem: “Krokide yön oku olduğu için Ayşe’nin havuzun doğusunda durduğunu söyleyebiliriz.”
-
-Yusuf: “Bu krokide ağaçlar gerçek boyutlarıyla çizilmiştir.”
-
-Hangi çocuğun söylediği doğrudur?
-
-A) Yalnız Kerem
-B) Yalnız Yusuf
-C) İkisi de yanlış söylemiştir.
-D) Kerem ve Yusuf
-
-**Cevap: A.** Yön oku yönleri bulmayı sağlar; kroki ölçüsüzdür.
-
-- B: Krokide gerçek boyut kullanılmaz.
-- C: Kerem doğru söylemiştir.
-- D: Yusuf’un söylediği yanlıştır.
-
-## 38. (K7 · sıralama · zor)
-
-Kerem odasının krokisini çizecek. Yapacakları karışık verilmiştir:
-
-(1) Sembollerin neyi gösterdiğini açıklama bölümüne yazmak
-
-(2) Odanın sınırlarını, kapı ve pencereyi çizmek
-
-(3) Yatak, dolap gibi büyük eşyaları çizmek
-
-(4) Sandalye, bitki gibi küçük eşyaları çizmek
-
-Doğru sıra hangisidir?
-
-A) 3 - 2 - 4 - 1
-B) 2 - 4 - 3 - 1
+A) 1 - 4 - 2 - 3
+B) 2 - 1 - 4 - 3
 C) 1 - 2 - 3 - 4
-D) 2 - 3 - 4 - 1
+D) 4 - 1 - 2 - 3
 
-**Cevap: D.** Sınır → büyük eşyalar → küçük eşyalar → açıklama.
+**Cevap: A.** Önce sınırlar (duvarlar), sonra kapı ve pencereler, sonra eşyalar çizilir; en son sembollerin anlamı lejantta açıklanır.
 
-- A: Önce oda sınırı çizilir.
-- B: Büyük eşyalar küçüklerden önce çizilir.
-- C: Açıklama semboller çizildikten sonra yazılır.
+- B: Sıralar duvarlardan önce çizilirse yerleri doğru belirlenemez.
+- C: Kapı ve pencereler duvarlarla birlikte, eşyalardan önce gösterilir; lejant en sona kalır.
+- D: Kapı ve pencere, duvarlar çizilmeden gösterilemez.
 
-## 39. (K9 · doğru-yanlış · orta · SB.4.3.2_V05.png)
+## 44. (K9 · çizim süreci · zor · görselsiz)
 
-Resimde iki bölüm var. Solda eşyalar önden görülüyor: soldan sağa içinde su olan bir bardak, üst üste konmuş iki kitap (altta kırmızı, üstte mavi) ve turuncu bir top. Sağda aynı eşyalar bir masanın üstünde yukarıdan (kuşbakışı) görülüyor: solda iç içe iki daire, ortada kırmızı kenarlı mavi bir dikdörtgen, sağda turuncu bir daire.
+Kerem odasının krokisini çizerken önce yatak ve dolap gibi büyük eşyaları, sonra sandalye ve bitki gibi küçük eşyaları çizdi.
 
-Bu resimle ilgili hangisi doğrudur?
+Kerem’in bu sırayı izlemesinin en önemli yararı nedir?
 
-A) Kitaplar yukarıdan bakılınca iki ayrı yerde görünür.
-B) Yukarıdan bakılınca alttaki kırmızı kitabın tamamı görünür.
-C) Top yukarıdan bakılınca kare biçiminde görünür.
-D) Bardak yukarıdan bakılınca daire biçiminde görünür.
+A) Küçük eşyaları çizmesine hiç gerek kalmaz.
+B) Krokisi ölçekli bir haritaya dönüşür.
+C) Büyük eşyalar yerleşince küçük eşyaların yerini onlara göre kolayca belirler.
+D) Lejant eklemesine gerek kalmaz.
 
-**Cevap: D.** Bardağın ağzı yukarıdan daire görünür.
+**Cevap: C.** Büyük eşyalar odada çok yer kaplar. Önce onlar yerleşince küçük eşyaların yeri, büyük eşyalara göre (yanında, önünde) kolayca belirlenir.
 
-- A: Üst üste oldukları için tek yerde görünürler.
-- B: Üstteki mavi kitap onu büyük ölçüde örter.
-- C: Top daire görünür.
+- A: Küçük eşyalar da krokide gösterilir.
+- B: Çizim sırası krokiyi ölçekli yapmaz.
+- D: Sembollerin anlamı yine lejantta açıklanmalıdır.
 
-## 40. (K4 · sayma · kolay · SB.4.3.2_V03.png)
+## 45. (K13 · olumsuz kök · orta · görselsiz)
 
-Resimde bir sınıfın kuşbakışı krokisi var. Üst duvarda yeşil tahta, sol üstte öğretmen masası, sağ üst köşede dolap, sağ duvarda pencere, sol alt köşede kapı, sağ alt köşede saksıda bitki var. Ortada üç sıra hâlinde dokuz öğrenci masası, her masanın alt kenarında iki sandalye bulunuyor. Sağdaki açıklama bölümünde yukarıdan aşağıya masa, sandalye, pencere, kapı, dolap ve bitki sembolleri ile her birinin yanında boş bir kutu var.
+Yusuf, mahallesindeki halk kütüphanesinin krokisini çizmeye hazırlanıyor.
 
-Krokide kaç öğrenci masası vardır?
+Yusuf’un krokide göstermesi gerekmeyen bilgi hangisidir?
 
-A) 6
-B) 9
-C) 12
-D) 18
+A) Rafların yerleri
+B) Okuma masalarının yerleri
+C) Giriş kapısının yeri
+D) Raflardaki kitapların sayfa sayıları
 
-**Cevap: B.** 3 × 3 = 9 masa.
+**Cevap: D.** Krokide yerlerin ve eşyaların konumu gösterilir. Kitapların sayfa sayısı bir konum bilgisi değildir.
 
-- A: Üç sırada üçer masa vardır.
-- C: Üç sırada üçer masa vardır.
-- D: Bu sandalye sayısıdır.
+- A: Raflar kütüphanenin en önemli ögeleridir; krokide gösterilir.
+- B: Masaların yeri krokide gösterilir.
+- C: Kapı, krokiyi kullanan kişinin içeri gireceği yeri gösterir.
 
-## 41. (BG · bağlam · zor · SB.4.3.2_V09.png)
+## 46. (K1 · kavram · kolay · görselsiz)
 
-Resimde Ece’nin odasının krokisini çizerken yaptığı üç aşama karışık sırayla verilmiştir; kareler soldan sağa 1, 2 ve 3 diye numaralandırılmıştır. 1. karede oda sınırı, pencere ve kapının yanında yatak, çalışma masası ve dolap çizilmiş. 2. karede bunlara sandalye, bitki ve halı da eklenmiş. 3. karede yalnızca oda sınırı, pencere ve kapı çizilmiş.
+Öğretmen “Günlük yaşamınızda sık kullandığınız bir mekânın krokisini çizin.” dedi. Ece kendi odasını, Kerem sınıfını, Ayşe belgeselde gördüğü uzak bir ülkedeki sarayı, Yusuf mahallesindeki parkı seçti.
 
-2. karede, 1. kareye göre hangi ögeler eklenmiştir?
+Hangi öğrencinin seçimi bu ödeve uygun değildir?
 
-A) Pencere ve kapı
-B) Yalnızca halı
-C) Sandalye, bitki ve halı
-D) Yatak, masa ve dolap
+A) Ece
+B) Kerem
+C) Ayşe
+D) Yusuf
 
-**Cevap: C.** Küçük eşyalar en son eklenmiştir.
+**Cevap: C.** Ayşe’nin seçtiği saray hiç gitmediği uzak bir yerdedir; günlük yaşamında kullandığı bir mekân değildir.
 
-- A: Bunlar 1. karede de vardır.
-- B: Sandalye ve bitki de eklenmiştir.
-- D: Bunlar 1. karede de vardır.
+- A: Oda her gün kullanılan bir mekândır.
+- B: Sınıf her gün kullanılan bir mekândır.
+- D: Mahalledeki park sık gidilen bir yerdir.
 
-## 42. (K2 · tek doğru · orta · SB.4.3.2_V10.png)
+## 47. (US · çıkarım · zor · görselsiz)
 
-Resimde bir parkın kuşbakışı krokisi var. Sağ alttaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Biri yukarıdan aşağıya, biri soldan sağa giden iki yol parkın ortasında kesişiyor. Sol üstte mavi bir havuz, sağ üstte üç ağaç, sol altta üç ağaç, sağ altta renkli oyun aracı sembollerinin bulunduğu oyun alanı, yolların kesiştiği yerin yakınında üç bank var. Ayşe havuzun sağ (doğu) kenarında duruyor.
+Kerem, sınıfının krokisinde kapıyı yanlışlıkla pencerelerin olduğu duvara çizdi. Bu krokiyi, okula yeni gelen ve sınıfı hiç görmemiş bir öğrenci kullanacak.
 
-Ayşe oyun alanına gitmek için hangi yöne yürümelidir?
+Kerem’in hatası yeni öğrenciyi nasıl etkileyebilir?
 
-A) Kuzeydoğu
-B) Güneydoğu
-C) Güneybatı
-D) Kuzeybatı
+A) Sınıftaki sıraların sayısını yanlış bulur.
+B) Sınıfın girişini yanlış duvarda arayabilir.
+C) Tahtanın rengini öğrenemez.
+D) Hiç etkilenmez; kapının yeri önemli değildir.
 
-**Cevap: B.** Ayşe’ye göre oyun alanı aşağıda ve sağda: güneydoğu.
+**Cevap: B.** Krokiyi kullanan kişi kapıyı krokide gösterilen yerde arar. Kapı yanlış duvara çizildiği için yeni öğrenci girişi yanlış yerde arayabilir.
 
-- A: Kuzeydoğuda ağaçlar vardır.
-- C: Oyun alanı doğu tarafındadır.
-- D: Oyun alanı sağ alttadır.
+- A: Kapının yeri sıra sayısını değiştirmez.
+- C: Kroki renk bilgisi vermek için çizilmez; hata da renkle ilgili değildir.
+- D: Kapı, bir mekâna girmek için en önemli ögedir.
 
-## 43. (K3 · olumsuz kök · orta)
+## 48. (US · çıkarım · orta · görselsiz)
 
-Hangisi kroki çizerken gerekli değildir?
+Ece, okul bahçesinin krokisinin bir köşesine, kırmızı ucunda “K” harfi yazan bir ok çizdi.
 
-A) Eşyaların gölgelerini çizmek
-B) Eşyaları gerçek yerlerine çizmek
-C) Sembollerin anlamını açıklamak
-D) Odanın sınırlarını çizmek
+Ece’nin çizdiği ok krokiye bakan kişiye ne sağlar?
 
-**Cevap: A.** Kroki basit çizimdir; gölge gerekmez.
+A) Yerler arasındaki uzaklığı metre olarak ölçebilmesini
+B) Sembollerin anlamını öğrenebilmesini
+C) Krokiyi kimin çizdiğini anlayabilmesini
+D) Yerlerin hangi yönde olduğunu bulabilmesini
 
-- B: Gereklidir.
-- C: Gereklidir.
-- D: Gereklidir.
+**Cevap: D.** Bu ok yön okudur; “K” ucu kuzeyi gösterir. Kuzey bilinince diğer yönler de bulunur ve yerlerin hangi yönde olduğu söylenebilir.
 
-## 44. (K11 · etkinlik · zor)
+- A: Yön oku uzaklık ölçmeye yaramaz.
+- B: Sembollerin anlamı lejantta yazar.
+- C: Yön oku çizen kişiyi göstermez.
 
-Öğretmen “Okulumuzun krokisini çizelim” etkinliği verdi.
+## 49. (K11 · görüş değerlendirme · zor · görselsiz)
 
-Yusuf krokiyi çizebilmek için önce hangi bilgiyi toplamalıdır?
+Ece ile Kerem aynı odanın krokisini çizdi. Ece kapıyı yay biçiminde bir çizgiyle, Kerem ise kahverengi bir dikdörtgenle gösterdi. İkisi de krokisine kapı sembolünü açıklayan bir lejant ekledi.
 
-A) Bina, kantin, kapı gibi yerlerin birbirine göre nerede olduğunu
-B) Okul duvarlarının hangi renge boyandığını
-C) Okulun hangi yıl yapıldığını
-D) Okulda kaç öğretmen çalıştığını
+Bu durumla ilgili hangisi doğrudur?
 
-**Cevap: A.** Kroki yerlerin konumunu gösterir.
+A) İki kroki de doğru olabilir; çünkü sembolün anlamı lejantta açıklanmıştır.
+B) Kerem’in krokisi yanlıştır; kapı yalnızca yay biçiminde gösterilebilir.
+C) Ece’nin krokisi yanlıştır; çünkü kapı dikdörtgen biçimindedir.
+D) Aynı oda çizildiği için iki krokideki bütün semboller aynı olmalıdır.
 
-- B: Kroki için konum gerekir.
-- C: Bu bilgi krokide gösterilmez.
-- D: Bu bilgi krokide gösterilmez.
+**Cevap: A.** Krokide herkes farklı semboller kullanabilir. Önemli olan sembolün anlamının lejantta açıklanmasıdır; ikisi de lejant eklediği için iki kroki de doğru olabilir.
 
-## 45. (GR · grafik · kolay · SB.4.3.2_V11.png)
+- B: Kapı için tek bir sembol zorunlu değildir.
+- C: Kapının sembolü serbesttir; lejantta açıklanması yeterlidir.
+- D: Herkes kendi sembolünü seçebilir.
 
-Sütun grafiği Yusuf’un sınıfındaki öğrencilerin krokisini çizdiği mekânları gösteriyor. Her öğrenci bir mekân seçmiştir. Sütunlar: oda 9, sınıf 6, okul bahçesi 4, park 5 öğrenci.
+## 50. (K1 · kavram · kolay · görselsiz)
 
-Grafiğe göre en çok hangi mekânın krokisi çizilmiştir?
+Kerem krokisinin köşesine küçük bir kutu çizdi. Kutunun içine krokide kullandığı her sembolü çizip yanına ne anlama geldiğini yazdı.
 
-A) Oda
-B) Sınıf
-C) Okul bahçesi
-D) Park
+Kerem’in çizdiği bu kutuya ne ad verilir?
 
-**Cevap: A.** En uzun sütun odadır (9).
+A) Yön oku
+B) Lejant
+C) Başlık
+D) Grafik
 
-- B: Sınıf 6’dır.
-- C: En kısa sütundur.
-- D: Park 5’tir.
+**Cevap: B.** Sembollerin anlamını açıklayan bölüme lejant (açıklama) denir.
 
-## 46. (BG · bağlam · orta · SB.4.3.2_V04.png)
-
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
-
-Kerem’in çiziminde eşyalar nasıl gösterilmiştir?
-
-A) Gerçek boyutlarıyla
-B) Yukarıdan bakınca görünen basit şekillerle
-C) Önden bakınca görünen şekilleriyle
-D) Yalnızca yazılarla
-
-**Cevap: B.** Krokide eşyalar kuşbakışı sembollerle gösterilir.
-
-- A: Kâğıda gerçek boyutta oda sığmaz.
-- C: Yatağın ve dolabın yalnız üstü görünüyor.
-- D: Çizimde yazı yoktur, şekil vardır.
-
-## 47. (K5 · görselli şık · zor · SB.4.3.2_V02.png)
-
-Resimde Ece’nin odası için çizilmiş dört kroki var; numaralar resimde yazılı değildir: üst sırada soldaki 1., sağdaki 2.; alt sırada soldaki 3., sağdaki 4. krokidir. Ece’nin odasında yatak sol üst köşede, pencere çalışma masasının üstündeki duvarda, iki kapaklı dolap sağ üst tarafta, bitki masa ile dolap arasındadır; kapı alt duvarın sağ tarafındadır.
-
-Hangi krokide yalnızca pencerenin yeri yanlış çizilmiştir?
-
-A) 4. kroki
-B) 1. kroki
-C) 2. kroki
-D) 3. kroki
-
-**Cevap: B.** 1. krokide pencere masanın değil yatağın üstündedir; diğer eşyalar doğrudur.
-
-- A: Burada yatak ve dolap ters taraflara çizilmiştir.
-- C: Bu kroki doğrudur.
-- D: Burada dolap ile masanın yeri de değişmiştir.
-
-## 48. (GR · grafik · orta · SB.4.3.2_V11.png)
-
-Sütun grafiği Yusuf’un sınıfındaki öğrencilerin krokisini çizdiği mekânları gösteriyor. Her öğrenci bir mekân seçmiştir. Sütunlar: oda 9, sınıf 6, okul bahçesi 4, park 5 öğrenci.
-
-Grafiğe göre bu çalışmaya kaç öğrenci katılmıştır?
-
-A) 20
-B) 22
-C) 24
-D) 26
-
-**Cevap: C.** 9 + 6 + 4 + 5 = 24.
-
-- A: 9 + 6 + 4 + 5 = 24.
-- B: 9 + 6 + 4 + 5 = 24.
-- D: 9 + 6 + 4 + 5 = 24.
-
-## 49. (K9 · doğru-yanlış · orta · SB.4.3.2_V01.png)
-
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda aynı odanın kuşbakışı krokisi var.
-
-Bu resimle ilgili hangisi doğrudur?
-
-A) Krokide eşyalar yukarıdan görünen basit şekillerle gösterilmiştir.
-B) Krokide pencere yatağın üstündeki duvardadır.
-C) Krokide dolap odanın sol tarafındadır.
-D) Krokide halı gösterilmemiştir.
-
-**Cevap: A.** Krokide eşyalar sembolle ve gerçek yerlerine çizilir.
-
-- B: Pencere masanın üstündeki duvardadır.
-- C: Dolap sağ taraftadır.
-- D: Halı ortada pembe şekille gösterilmiştir.
-
-## 50. (K9 · doğru-yanlış · zor · SB.4.3.2_V10.png)
-
-Resimde bir parkın kuşbakışı krokisi var. Sağ alttaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Biri yukarıdan aşağıya, biri soldan sağa giden iki yol parkın ortasında kesişiyor. Sol üstte mavi bir havuz, sağ üstte üç ağaç, sol altta üç ağaç, sağ altta renkli oyun aracı sembollerinin bulunduğu oyun alanı, yolların kesiştiği yerin yakınında üç bank var. Ayşe havuzun sağ (doğu) kenarında duruyor.
-
-Krokiye göre hangisi doğrudur?
-
-A) Parkta yalnızca bir yol vardır.
-B) Ağaçların hepsi parkın doğusundadır.
-C) Havuz parkın kuzeybatısındadır.
-D) Oyun alanı parkın kuzeybatısındadır.
-
-**Cevap: C.** Havuz sol üstte, yani kuzeybatıdadır.
-
-- A: İki yol kesişiyor.
-- B: Üç ağaç sol alttadır (batı).
-- D: Oyun alanı güneydoğudadır.
+- A: Yön oku kuzeyi gösterir; sembolleri açıklamaz.
+- C: Başlık krokinin hangi yeri gösterdiğini belirtir.
+- D: Grafik sayısal bilgileri gösterir.
 
 # OYSS (açık uçlu)
 
-## O1. (oda krokisi · kolay · 4 puan · SB.4.3.2_V01.png)
+## O1. (önden görünüşten kroki · kolay · 5 puan · SB.4.3.2_P35.png)
 
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda aynı odanın kuşbakışı krokisi var.
+Kerem, odasının krokisini çizmeden önce odasının önden görünüşünü çizdi.
 
-1) Krokide dolabın odanın hangi tarafında olduğunu yazınız. (2 p)
-   - Beklenen: Sağ tarafta (sağ üstte).
-   - Ölçüt: 2 puan.
-2) Soldaki resimde görünmeyen ama krokide gösterilen ögeyi yazınız. (2 p)
-   - Beklenen: Kapı.
-   - Ölçüt: 2 puan.
+1) Kitaplığın, halının ve saksının yukarıdan bakıldığında hangi şekilde görüneceğini yazınız. (3 p)
+   - Beklenen: Kitaplık: ince, uzun bir dikdörtgen; halı: dikdörtgen; saksı: daire.
+   - Ölçüt: 3 p: Üç eşyanın yukarıdan görünüşünü doğru yazan öğrenci 3 puan alır. İki eşyayı doğru yazana 2 p, bir eşyayı doğru yazana 1 p verilir. Halıyı yamuk olarak yazan o eşyadan puan almaz (yamukluk önden bakıştan doğar).
+2) Kerem’in krokisinde pencerenin hangi duvarda ve hangi eşyanın hizasında gösterilmesi gerektiğini yazınız. (2 p)
+   - Beklenen: Karşıdaki (arka) duvarda, çalışma masasının üstünde/hizasında.
+   - Ölçüt: 2 p: Duvarı (arka duvar) ve eşyayı (masa) birlikte doğru yazan 2 puan alır. Yalnız “arka duvar” ya da yalnız “masanın üstünde” yazan öğrenciye 1 p verilir.
 
-## O2. (önden-yukarıdan · kolay · 4 puan · SB.4.3.2_V05.png)
+## O2. (okul bahçesi krokisi · kolay · 5 puan · SB.4.3.2_P36.png)
 
-Resimde iki bölüm var. Solda eşyalar önden görülüyor: soldan sağa içinde su olan bir bardak, üst üste konmuş iki kitap (altta kırmızı, üstte mavi) ve turuncu bir top. Sağda aynı eşyalar bir masanın üstünde yukarıdan (kuşbakışı) görülüyor: solda iç içe iki daire, ortada kırmızı kenarlı mavi bir dikdörtgen, sağda turuncu bir daire.
+Yusuf, okul bahçesinin krokisini çizdi ve bazı yerleri harflerle işaretledi.
 
-1) Bardağın yukarıdan bakılınca hangi şekilde göründüğünü yazınız. (2 p)
-   - Beklenen: Daire (iç içe iki daire).
-   - Ölçüt: 2 puan.
-2) Topun önden ve yukarıdan görünüşünü karşılaştırınız. (2 p)
-   - Beklenen: İkisinde de daire görünür.
-   - Ölçüt: 2 puan.
+1) L ve N harfleriyle gösterilen yerlerin adlarını yazınız. (2 p)
+   - Beklenen: L: Kantin; N: Bayrak direği.
+   - Ölçüt: 2 p: İki yeri de doğru yazan 2 puan alır. Yalnız birini doğru yazan öğrenciye 1 p verilir.
+2) Bahçe kapısından giren birine kantine nasıl gideceğini yön oku yardımıyla tarif ediniz. (3 p)
+   - Beklenen: Kapıdan girince yürüme yolunda doğuya yürü; okul binasının önüne gelince güneye dön; kantin yolun sonundadır.
+   - Ölçüt: 3 p: Doğuya yürümeyi ve güneye dönmeyi doğru sırayla yazan 3 puan alır. İki yönden yalnız birini doğru yazana 2 p; yönler yerine sağ-sol kullanarak doğru yolu anlatana 2 p; yalnız “binanın yanında” gibi genel bir ifade yazana 1 p verilir.
 
-## O3. (çizim aşamaları · kolay · 4 puan · SB.4.3.2_V09.png)
+## O3. (kroki grafiği · kolay · 4 puan · SB.4.3.2_P37.png)
 
-Resimde Ece’nin odasının krokisini çizerken yaptığı üç aşama karışık sırayla verilmiştir; kareler soldan sağa 1, 2 ve 3 diye numaralandırılmıştır. 1. karede oda sınırı, pencere ve kapının yanında yatak, çalışma masası ve dolap çizilmiş. 2. karede bunlara sandalye, bitki ve halı da eklenmiş. 3. karede yalnızca oda sınırı, pencere ve kapı çizilmiş.
+4-B sınıfındaki her öğrenci, günlük yaşamında kullandığı bir mekânın krokisini çizdi. Öğretmen sonuçları grafikle gösterdi.
 
-1) Kareleri doğru sıraya koyarak yazınız. (2 p)
-   - Beklenen: 3 - 1 - 2.
-   - Ölçüt: 2 puan.
-2) En son eklenen üç ögeyi yazınız. (2 p)
-   - Beklenen: Sandalye, bitki, halı.
-   - Ölçüt: Üçü 2 puan, ikisi 1 puan.
+1) En çok ve en az öğrencinin krokisini çizdiği mekânları yazınız. (2 p)
+   - Beklenen: En çok: Sınıf (8 öğrenci); en az: Market (2 öğrenci).
+   - Ölçüt: 2 p: İki mekânı da doğru yazan 2 puan alır. Yalnız birini doğru yazana 1 p verilir.
+2) Bu çalışmaya kaç öğrencinin katıldığını işlemle gösteriniz. (2 p)
+   - Beklenen: 6 + 8 + 5 + 4 + 2 = 25 öğrenci.
+   - Ölçüt: 2 p: İşlemi ve sonucu (25) doğru yazan 2 puan alır. Beş sayıyı doğru okuyup toplamada hata yapana ya da işlemsiz yalnız 25 yazana 1 p verilir.
 
-## O4. (grafik · kolay · 4 puan · SB.4.3.2_V11.png)
+## O4. (kroki nedir · kolay · 4 puan · görselsiz)
 
-Sütun grafiği Yusuf’un sınıfındaki öğrencilerin krokisini çizdiği mekânları gösteriyor. Her öğrenci bir mekân seçmiştir. Sütunlar: oda 9, sınıf 6, okul bahçesi 4, park 5 öğrenci.
+Ece, kuzeni Yusuf’a ödev için çizdiği krokiyi gösterdi. Yusuf “Kroki ne demek?” diye sordu.
 
-1) En az öğrencinin krokisini çizdiği mekânı yazınız. (2 p)
-   - Beklenen: Okul bahçesi (4).
-   - Ölçüt: 2 puan.
-2) Sınıfın krokisini çizen kaç öğrenci olduğunu yazınız. (2 p)
-   - Beklenen: 6.
-   - Ölçüt: 2 puan.
+1) Ece’nin Yusuf’a krokiyi nasıl tanımlaması gerektiğini yazınız. (2 p)
+   - Beklenen: Kroki, bir yerin yukarıdan (kuşbakışı) bakılarak ölçü kullanılmadan basitçe çizilmiş taslağıdır.
+   - Ölçüt: 2 p: “Yukarıdan bakılarak” ve “ölçüsüz, basit çizim” öğelerini birlikte yazan 2 puan alır. Bu iki öğeden yalnız birini yazana 1 p verilir.
+2) Günlük yaşamınızda kullandığınız ve krokisini çizebileceğiniz iki mekân yazınız. (2 p)
+   - Beklenen: Örneğin: odam, sınıfım, evim, okul bahçesi, mahallemdeki park.
+   - Ölçüt: 2 p: Günlük yaşamda kullanılan iki uygun mekân yazan 2 puan alır. Yalnız bir uygun mekân yazana 1 p verilir; uzak ülke, gezegen gibi günlük kullanılmayan yerler puan almaz.
 
-## O5. (kroki nedir · kolay · 4 puan)
+## O5. (ev krokisi · orta · 5 puan · SB.4.3.2_P38.png)
 
-Ece, kuzeni Yusuf’a “kroki” sözünün ne anlama geldiğini anlatacak.
+Ayşe, ailesiyle yaşadığı dairenin krokisini çizdi ama lejant eklemeyi unuttu. Bölümleri harflerle işaretledi.
 
-1) Krokiyi kendi cümlenizle tanımlayınız. (2 p)
-   - Beklenen: Bir yerin yukarıdan (kuşbakışı) bakılarak ölçüsüz, basitçe çizilmesi.
-   - Ölçüt: “Yukarıdan” ve “basit çizim” birlikte 2 puan.
-2) Krokisini çizebileceğiniz iki mekân yazınız. (2 p)
-   - Beklenen: Oda, sınıf, ev, okul bahçesi, park.
-   - Ölçüt: Her biri 1 puan.
+1) L, M ve P harfleriyle gösterilen bölümlerin adlarını yazınız. (3 p)
+   - Beklenen: L: Mutfak; M: Banyo; P: Yatak odası (anne-baba odası).
+   - Ölçüt: 3 p: Üç bölümü doğru yazan 3 puan alır. Doğru yazılan her bölüm için 1 p verilir (iki doğru 2 p, bir doğru 1 p).
+2) M bölümünü hangi sembollerden tanıdığınızı yazınız. (2 p)
+   - Beklenen: Küvet, klozet ve lavabo sembollerinden.
+   - Ölçüt: 2 p: Bu sembollerden en az ikisini yazan 2 puan alır. Yalnız bir sembol yazana 1 p verilir.
 
-## O6. (açıklama bölümü · orta · 5 puan · SB.4.3.2_V03.png)
+## O6. (yönlerle konum · orta · 4 puan · SB.4.3.2_P39.png)
 
-Resimde bir sınıfın kuşbakışı krokisi var. Üst duvarda yeşil tahta, sol üstte öğretmen masası, sağ üst köşede dolap, sağ duvarda pencere, sol alt köşede kapı, sağ alt köşede saksıda bitki var. Ortada üç sıra hâlinde dokuz öğrenci masası, her masanın alt kenarında iki sandalye bulunuyor. Sağdaki açıklama bölümünde yukarıdan aşağıya masa, sandalye, pencere, kapı, dolap ve bitki sembolleri ile her birinin yanında boş bir kutu var.
+Ece ve ailesi hafta sonu mesire alanına gitti. Ece, girişteki panoda mesire alanının krokisini inceliyor.
 
-1) Açıklama bölümündeki boş kutulara yukarıdan aşağıya hangi adların yazılması gerektiğini sırasıyla yazınız. (3 p)
-   - Beklenen: Masa, sandalye, pencere, kapı, dolap, bitki.
-   - Ölçüt: Altısı 3 puan; 4-5 doğru 2 puan; 2-3 doğru 1 puan.
-2) Açıklama bölümünün krokiye ne yararı olduğunu açıklayınız. (2 p)
-   - Beklenen: Sembollerin neyi gösterdiğini anlatır, krokiyi herkesin anlamasını sağlar.
-   - Ölçüt: 2 puan.
+1) Kaydırağın ve piknik masalarının göletin hangi yönünde olduğunu yazınız. (2 p)
+   - Beklenen: Kaydırak göletin doğusunda; piknik masaları göletin güneyinde.
+   - Ölçüt: 2 p: İki yönü de doğru yazan 2 puan alır. Yalnız birini doğru yazana 1 p verilir.
+2) Krokide yön oku olmasaydı Ece’nin yukarıdaki soruyu cevaplarken nasıl bir sorun yaşayacağını açıklayınız. (2 p)
+   - Beklenen: Kuzeyin hangi taraf olduğunu bilemez; bu yüzden yerlerin hangi yönde olduğunu söyleyemez, yalnızca “sağında, altında” gibi ifadeler kullanabilir.
+   - Ölçüt: 2 p: Yönlerin bulunamayacağını ve nedenini (kuzeyin bilinmemesi) birlikte yazan 2 puan alır. Yalnız “yönleri bulamaz” yazıp nedenini açıklamayana 1 p verilir.
 
-## O7. (ev krokisi · orta · 5 puan · SB.4.3.2_V06.png)
+## O7. (hatalı kroki · orta · 6 puan · SB.4.3.2_P40.png)
 
-Resimde bir evin kuşbakışı krokisi var. Sol üstte salon (mor koltuk, pembe halı, saksıda bitki, alt duvarın önünde siyah televizyon), sağ üstte mutfak (ocak, buzdolabı, iki sandalyeli masa), sol altta çocuk odası (pembe tek kişilik yatak, çalışma masası ve sandalye), alt ortada banyo (lavabo, klozet, küvet), sağ altta yatak odası (büyük mavi yatak, dolap) var. Salonun ve mutfağın üst duvarında, yatak odasının sağ duvarında birer pencere var. Evin giriş kapısı salonun üst duvarındadır ve salona açılır; salondan mutfağa, yatak odasına, çocuk odasına ve banyoya birer kapı boşluğu ile geçilir. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka salondaki halının sağ ucunda, 2. halka mutfak ile yatak odasını ayıran duvarın üstünde, 3. halka çocuk odasında yatağın üstündeki boşlukta, 4. halka banyoda küvetin üst kenarında, 5. halka yatak odasının ortasında.
+Yusuf, odasının önden görünüşüne bakarak krokisini çizdi. Öğretmeni krokide iki hata olduğunu söyledi.
 
-1) 1., 3. ve 5. halkaların hangi bölümde olduğunu yazınız. (3 p)
-   - Beklenen: 1 salon, 3 çocuk odası, 5 yatak odası.
-   - Ölçüt: Her biri 1 puan.
-2) Mutfağı hangi sembollerden tanıdığınızı yazınız. (2 p)
-   - Beklenen: Ocak, buzdolabı (masa ve sandalyeler).
-   - Ölçüt: İki sembol 2 puan.
+1) Yusuf’un krokisindeki iki hatayı yazınız. (4 p)
+   - Beklenen: 1) Dolap sağ köşede olması gerekirken sol köşeye çizilmiştir. 2) Masanın üstündeki duvarda bulunan pencere krokide gösterilmemiştir.
+   - Ölçüt: 4 p: İki hatayı da yerleriyle birlikte doğru yazan 4 puan alır. Her hata için 2 p verilir. Hatayı adlandırıp nerede olduğunu belirtmeyen (ör. yalnız “dolap yanlış”) o hata için 1 p alır.
+2) Bu hataların krokiyi kullanan birini nasıl yanıltabileceğini bir örnekle açıklayınız. (2 p)
+   - Beklenen: Krokiye bakan kişi dolabı odanın sol köşesinde arar ya da odada pencere olmadığını düşünür.
+   - Ölçüt: 2 p: Hatalardan birine dayanan uygun bir örnek veren 2 puan alır. Örnek vermeden yalnız “yanlış yeri arar” gibi genel bir ifade yazana 1 p verilir.
 
-## O8. (okul bahçesi · orta · 5 puan · SB.4.3.2_V07.png)
+## O8. (mahalle krokisinde yol · orta · 5 puan · SB.4.3.2_P41.png)
 
-Resimde bir okul bahçesinin kuşbakışı krokisi var. Sağdaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Sol üstte üzerinde bayrak çizili büyük dikdörtgen okul binası, sağ üst köşede çizgili tenteli ve tezgâhlı küçük kantin (büfe), sağ altta basketbol sahası, alt duvarın ortasında bahçe kapısı var. Bahçede yalnızca bir bayrak direği vardır; o da binanın üzerinde çizilmiştir. Altı ağacın ikisi üst kenarın ortasında, dördü bahçenin sol (batı) tarafındadır. Beş boş halka var; numaraları resimde yazılı değildir: 1. halka binanın üzerinde, 2. halka kantinin üzerinde, 3. halka soldaki ağaç sırasının yanında, 4. halka basketbol sahasının ortasında, 5. halka bahçe kapısının önünde.
+Ece, mahallesinin krokisini kullanarak evinden kütüphaneye gidecek.
 
-1) Okul binasının ve kantinin bahçenin hangi yönünde olduğunu yazınız. (3 p)
-   - Beklenen: Bina kuzeybatı, kantin kuzeydoğu.
-   - Ölçüt: Biri doğru 1, ikisi doğru 3 puan.
-2) Yön okunun krokiye ne yararı olduğunu açıklayınız. (2 p)
-   - Beklenen: Krokideki yerlerin yönünü bulmamızı sağlar.
-   - Ölçüt: 2 puan.
+1) Ece’nin evinden kütüphaneye giden kısa bir yolu, önünden geçtiği yerleri sırayla yazarak tarif ediniz. (3 p)
+   - Beklenen: Evden çıkınca önümdeki sokağa çıkarım; yaya geçidinden karşıya geçip sokak boyunca fırına doğru yürürüm; marketin önünden geçerim; marketin hemen yanındaki bina kütüphanedir.
+   - Ölçüt: 3 p: Sokağı, karşıya geçişi ve yol üzerindeki yerleri (market) doğru sırayla yazan 3 puan alır. Yolu doğru gösterip önünden geçilen yerleri sırasız ya da eksik yazana 2 p; yalnız “kütüphaneye giderim” gibi yol göstermeyen ama hedefi doğru belirten cevaba 1 p verilir.
+2) Kütüphanenin yanındaki ve karşısındaki yerleri yazınız. (2 p)
+   - Beklenen: Yanında market vardır; sokağın karşısında fırın vardır.
+   - Ölçüt: 2 p: İki yeri de doğru yazan 2 puan alır. Yalnız birini doğru yazana 1 p verilir.
 
-## O9. (park · orta · 5 puan · SB.4.3.2_V10.png)
+## O9. (çizim adımları · orta · 6 puan · görselsiz)
 
-Resimde bir parkın kuşbakışı krokisi var. Sağ alttaki yön okunun kırmızı ucu kuzeyi (yukarıyı) gösteriyor. Biri yukarıdan aşağıya, biri soldan sağa giden iki yol parkın ortasında kesişiyor. Sol üstte mavi bir havuz, sağ üstte üç ağaç, sol altta üç ağaç, sağ altta renkli oyun aracı sembollerinin bulunduğu oyun alanı, yolların kesiştiği yerin yakınında üç bank var. Ayşe havuzun sağ (doğu) kenarında duruyor.
+Kerem, okul kütüphanesinin krokisini çizecek.
 
-1) Ayşe’ye göre oyun alanının hangi yönde olduğunu yazınız. (2 p)
-   - Beklenen: Güneydoğu.
-   - Ölçüt: 2 puan.
-2) Ayşe’nin oyun alanına gidişini yolları kullanarak tarif ediniz. (3 p)
-   - Beklenen: Havuzdan güneye inip yatay yola çıkar, doğuya yürüyüp yolların kesiştiği yerden geçer, sonra güneydoğudaki oyun alanına gider.
-   - Ölçüt: Yön ve yol birlikte 3 puan.
+1) Kerem’in krokiyi çizerken izlemesi gereken adımları sırasıyla yazınız. (4 p)
+   - Beklenen: 1) Kütüphaneyi gezip rafların, masaların ve kapının yerine bakar. 2) Duvarları, kapıyı ve pencereleri çizer. 3) Rafları ve masaları sembollerle yerlerine çizer. 4) Lejant ve yön oku ekler.
+   - Ölçüt: 4 p: Dört adımı doğru sırayla yazan 4 puan alır. Doğru sırada yazılan her adım için 1 p verilir; sırası karışık adımlar puan almaz.
+2) Kerem’in krokisine başlık yazmasının yararını açıklayınız. (2 p)
+   - Beklenen: Krokiye bakan kişi krokinin hangi yeri gösterdiğini hemen anlar.
+   - Ölçüt: 2 p: Başlığın krokinin hangi yeri gösterdiğini belirttiğini yazan 2 puan alır. “Daha güzel olur” gibi yalnızca görünüşle ilgili bir yarar yazana 1 p verilir.
 
-## O10. (Kerem’in çizimi · orta · 5 puan · SB.4.3.2_V04.png)
+## O10. (fotoğraf ve kroki · orta · 6 puan · görselsiz)
 
-Resimde Kerem masasının başında sandalyede oturuyor. Masanın üstünde bir kâğıt var; Kerem elindeki kalemle kâğıda çizim yapıyor. Kâğıttaki çizim yandaki büyük yuvarlağın içinde büyütülmüş: bir odanın kuşbakışı krokisi (yatak, çalışma masası, sandalye, bitki, dolap, halı, pencere ve kapı).
+Yusuf, okul bahçesinin hem fotoğrafını çekti hem de krokisini çizdi.
 
-1) Kerem’in çiziminin kroki olduğunu gösteren iki özellik yazınız. (3 p)
-   - Beklenen: Yukarıdan çizilmiş, eşyalar basit şekillerle (sembollerle) gösterilmiş, ölçüsüz.
-   - Ölçüt: İki özellik 3 puan.
-2) Krokinin daha anlaşılır olması için Kerem’e bir öneri yazınız. (2 p)
-   - Beklenen: Açıklama bölümü ya da yön oku eklemesi.
-   - Ölçüt: 2 puan.
+1) Fotoğraf ile kroki arasındaki iki farkı yazınız. (4 p)
+   - Beklenen: 1) Fotoğraf genellikle önden ya da yandan çekilir; kroki yukarıdan (kuşbakışı) çizilir. 2) Fotoğrafta her ayrıntı görünür; krokide yalnız önemli ögeler basit sembollerle gösterilir. (Krokide lejant ve yön oku bulunması da kabul edilir.)
+   - Ölçüt: 4 p: İki doğru farkı yazan 4 puan alır. Her doğru fark için 2 p verilir; farkı yalnızca bir tarafı söyleyerek yazan (ör. “kroki yukarıdan çizilir”) o fark için 1 p alır.
+2) Bahçede bir yeri birine tarif ederken hangisinin daha kullanışlı olduğunu yazınız ve nedenini açıklayınız. (2 p)
+   - Beklenen: Kroki; çünkü bütün bahçeyi yukarıdan gösterir, yerlerin birbirine göre konumu ve yönler görülür.
+   - Ölçüt: 2 p: Krokiyi seçip konum ya da yön gerekçesi yazan 2 puan alır. Krokiyi seçip gerekçe yazmayana 1 p verilir.
 
-## O11. (hatalı kroki · zor · 5 puan · SB.4.3.2_V08.png)
+## O11. (eksik lejant · zor · 5 puan · SB.4.3.2_P42.png)
 
-Resimde iki bölüm var. Solda Ece’nin odası önden görülüyor: solda mavi örtülü yatak, ortada pencerenin altında çalışma masası ve sandalyesi, masa ile dolap arasında saksıda bir bitki, sağda iki kapaklı dolap, yerde pembe bir halı var. Sağda Ece’nin bu oda için çizdiği kroki var; krokide pencere yatağın üstündeki duvara çizilmiş, diğer eşyalar odadaki yerlerindedir.
+Kerem okul bahçesinin krokisini çizdi. Lejantı hazırlarken bir sembolün adını yazmayı unuttu ve yerine soru işareti koydu.
 
-1) Ece’nin krokisindeki hatayı bulunuz. (2 p)
-   - Beklenen: Pencere yatağın üstüne çizilmiş; masanın üstünde olmalı.
-   - Ölçüt: 2 puan.
-2) Bu hatanın krokiyi kullanan birini nasıl yanıltabileceğini açıklayınız. (3 p)
-   - Beklenen: Pencerenin yerini yanlış sanır, odayı tanıyamaz ya da yeri yanlış tarif eder.
-   - Ölçüt: 3 puan.
+1) Soru işaretli sembolün neyi gösterebileceğini yazınız ve bunu krokideki hangi ipucundan çıkardığınızı açıklayınız. (3 p)
+   - Beklenen: Çeşme (su içme yeri). İçi su rengi gibi mavidir ve yuvarlaktır; kantinin ve ağaçların yakınında, öğrencilerin su içebileceği yerlere çizilmiştir.
+   - Ölçüt: 3 p: “Çeşme” ya da “su içme yeri” yazıp renk ya da konum ipucunu açıklayan 3 puan alır. Çeşme yazıp ipucu açıklamayana 2 p; su ile ilgili başka bir öge (ör. küçük havuz) yazıp mavi rengi ipucu olarak gösterene 1 p verilir.
+2) Kerem’in krokisine eklenmesi gereken bir öge daha öneriniz ve nedenini yazınız. (2 p)
+   - Beklenen: Yön oku; çünkü krokide yönler gösterilmemiştir, yerlerin hangi yönde olduğu bulunamaz. (Başlık önerisi ve gerekçesi de kabul edilir.)
+   - Ölçüt: 2 p: Uygun bir öge (yön oku ya da başlık) ve gerekçesini birlikte yazan 2 puan alır. Ögeyi doğru önerip gerekçe yazmayana 1 p verilir.
 
-## O12. (dört kroki · zor · 5 puan · SB.4.3.2_V02.png)
+## O12. (sınıfa yeni sıra · zor · 5 puan · SB.4.3.2_P43.png)
 
-Resimde Ece’nin odası için çizilmiş dört kroki var; numaralar resimde yazılı değildir: üst sırada soldaki 1., sağdaki 2.; alt sırada soldaki 3., sağdaki 4. krokidir. Ece’nin odasında yatak sol üst köşede, pencere çalışma masasının üstündeki duvarda, iki kapaklı dolap sağ üst tarafta, bitki masa ile dolap arasındadır; kapı alt duvarın sağ tarafındadır.
+4-C sınıfına gelecek hafta iki yeni öğrenci katılacak. Öğretmen hazırlık için sınıfın krokisini inceliyor.
 
-1) Ece’nin odasını doğru gösteren krokinin numarasını yazınız. (1 p)
-   - Beklenen: 2.
-   - Ölçüt: 1 puan.
-2) Diğer üç krokideki hataları yazınız. (3 p)
-   - Beklenen: 1: pencere yatağın üstünde; 3: dolap ile masa yer değiştirmiş; 4: yatak ve dolap ters taraflarda.
-   - Ölçüt: Her biri 1 puan.
-3) Krokiyi kontrol ederken neye dikkat edilmesi gerektiğini yazınız. (1 p)
-   - Beklenen: Eşyaların odadaki gerçek yerlerine ve birbirine göre konumuna.
-   - Ölçüt: 1 puan.
+1) Krokiye göre sınıfta şu anda kaç öğrencinin oturabileceğini işlemle gösteriniz. (2 p)
+   - Beklenen: 10 sıra × 2 sandalye = 20 öğrenci.
+   - Ölçüt: 2 p: İşlemi ve sonucu (20) doğru yazan 2 puan alır. Sıra sayısını (10) doğru bulup sandalye sayısını yanlış hesaplayana 1 p verilir.
+2) İki yeni öğrenci için bir sıra daha konacak. Sıranın krokide nereye konmasını önerirsiniz? Nedenini açıklayınız. (3 p)
+   - Beklenen: Arka sırada, pencere tarafındaki (sağ alttaki) boş alana. Çünkü orası boştur, sıralar düzenli dizilir; kapının ve dolabın önü kapanmaz.
+   - Ölçüt: 3 p: Boş alanı (arka sıra, pencere tarafı) gösterip uygun bir gerekçe yazan 3 puan alır. Krokide başka uygun bir boş yer önerip gerekçelendirene 2 p; yeri doğru gösterip gerekçe yazmayana 1 p verilir.
 
-## O13. (kendi odam · zor · 5 puan)
+## O13. (renk ve ölçü tartışması · zor · 5 puan · SB.4.3.2_P44.png)
 
-Yusuf kendi odasının krokisini çizecek.
+Ece ile Kerem parkta krokilerini karşılaştırırken krokide renk ve ölçünün gerekli olup olmadığını tartıştı.
 
-1) Kendi odanızın krokisini çiziniz. (3 p)
-   - Beklenen: Oda sınırı, kapı, pencere ve en az üç eşya kuşbakışı sembolle, doğru yerlerinde.
-   - Ölçüt: Sınır+kapı/pencere 1, eşyalar doğru yerde 1, kuşbakışı semboller 1 puan.
-2) Krokinize bir açıklama bölümü ekleyiniz. (2 p)
-   - Beklenen: Her sembolün yanında adı yazılı.
-   - Ölçüt: Tamamı 2 puan, eksik 1 puan.
+1) Hangi çocuğun görüşüne katıldığınızı yazınız ve nedenini açıklayınız. (3 p)
+   - Beklenen: Kerem’in görüşüne katılırım. Kroki ölçü kullanılmadan, kabataslak çizilir; boyamak zorunlu değildir. Önemli olan yerlerin doğru gösterilmesi ve sembollerin lejantla anlaşılır olmasıdır.
+   - Ölçüt: 3 p: Kerem’i seçip hem ölçü hem renk konusunda doğru gerekçe yazan 3 puan alır. Kerem’i seçip yalnız bir gerekçe yazana 2 p; Kerem’i seçip gerekçe yazmayana 1 p verilir.
+2) Ece’nin krokisini daha anlaşılır yapması için ona iki öneri yazınız. (2 p)
+   - Beklenen: Lejant eklemesi; eşyaları doğru yerlerine ve birbirine göre uygun büyüklükte çizmesi; yön oku ya da başlık eklemesi.
+   - Ölçüt: 2 p: İki uygun öneri yazan 2 puan alır. Yalnız bir uygun öneri yazana 1 p verilir; “daha çok boyasın” gibi öneriler puan almaz.
 
-## O14. (çizim sırası · zor · 5 puan)
+## O14. (kendi sınıfım · zor · 6 puan · görselsiz)
 
-Ayşe sınıfının krokisini çizecek.
+Öğretmeniniz, okula yeni başlayacak öğrenciler için sınıfınızın krokisini hazırlamanızı istiyor.
 
-1) Ayşe’nin krokiyi çizerken izlemesi gereken adımları sırasıyla yazınız. (3 p)
-   - Beklenen: Sınıfın sınırları, kapı ve pencere → tahta, dolap, masalar gibi büyük eşyalar → sandalye, bitki gibi küçük eşyalar → açıklama bölümü (ve yön oku).
-   - Ölçüt: Doğru sırada dört adım 3 puan; üç adım 2 puan.
-2) Önce büyük eşyaların çizilmesinin nedenini açıklayınız. (2 p)
-   - Beklenen: Büyük eşyalar yer kapladığı için önce onlar yerleştirilir; küçük eşyalar aralarına doğru yerleştirilir.
-   - Ölçüt: 2 puan.
+1) Sınıfınızın krokisini çiziniz. Krokinizde tahta, kapı, pencereler ve sıralar yer alsın. (4 p)
+   - Beklenen: Kuşbakışı çizilmiş; tahta, kapı, pencereler ve sıralar gerçek yerlerine yakın konumda sembollerle gösterilmiş kroki.
+   - Ölçüt: 4 p: Dört ögenin hepsi yukarıdan bakılmış gibi ve doğru yerlerinde çizilmişse 4 puan verilir. Doğru yerinde ve kuşbakışı çizilen her öge için 1 p verilir; önden görünüşüyle çizilen ögeler puan almaz.
+2) Krokinize lejant ve yön oku ekleyiniz. (2 p)
+   - Beklenen: Sembollerin anlamını açıklayan lejant ve kuzeyi gösteren yön oku.
+   - Ölçüt: 2 p: Lejantı ve yön okunu doğru ekleyen 2 puan alır. Yalnız birini doğru ekleyene 1 p verilir.
 
-## O15. (yol krokisi · zor · 5 puan)
+## O15. (yol krokisi · zor · 5 puan · görselsiz)
 
-Kerem, evinden okuluna giden yolu yeni taşınan arkadaşı Ece’ye anlatmak için bir kroki çizecek.
+Ayşe’nin kuzeni hafta sonu ilk kez Ayşe’lerin evine gelecek. Kuzeni otobüs durağında inip eve yürüyecek. Ayşe ona durak ile ev arasındaki yolu gösteren bir kroki gönderecek.
 
-1) Bu krokide bulunması gereken üç ögeyi yazınız. (3 p)
-   - Beklenen: Ev, okul, yollar, önemli yerler (park, cami, market), yön oku, açıklama bölümü.
-   - Ölçüt: Her biri 1 puan.
-2) Krokinin Ece’ye nasıl yardımcı olacağını açıklayınız. (2 p)
-   - Beklenen: Yolu ve yerleri görerek okulu kolayca bulur, kaybolmaz.
-   - Ölçüt: 2 puan.
+1) Ayşe’nin krokisinde bulunması gereken üç ögeyi yazınız. (3 p)
+   - Beklenen: Otobüs durağı, Ayşe’lerin evi, aradaki sokaklar; yol üzerindeki belirgin yerler (market, park, eczane gibi); yön oku; lejant.
+   - Ölçüt: 3 p: Yolu bulmaya yarayan üç uygun öge yazan 3 puan alır. Her uygun öge için 1 p verilir; “evin rengi” gibi yolu bulmaya yaramayan ögeler puan almaz.
+2) Bu krokinin kuzenine nasıl yardımcı olacağını açıklayınız. (2 p)
+   - Beklenen: Kuzeni sokakları ve önünden geçeceği yerleri görerek kaybolmadan, kimseye sormadan evi bulur.
+   - Ölçüt: 2 p: Krokinin yolu ve yol üzerindeki yerleri gösterdiğini açıklayan 2 puan alır. Yalnız “evi bulur” yazıp nasıl bulacağını açıklamayana 1 p verilir.
