@@ -33,8 +33,8 @@ def sprite(ad):
     yol = os.path.join(SPR, ad.replace(":", "__") + ".png")
     if not os.path.exists(yol):
         if ad.startswith("kisi:"):
-            _, k, p = ad.split(":"); s = K.Sahne(700, 1000); s.ekle(K.kisi(k, p, 350, 990, 980))
-            W, H = 700, 1000
+            _, k, p = ad.split(":"); s = K.Sahne(1600, 1000); s.ekle(K.kisi(k, p, 800, 990, 980))
+            W, H = 1600, 1000
         else:
             s = K.Sahne(800, 800); s.ekle(K.ikon(ad)(400, 400, 760)); W, H = 800, 800
         svg = s.svg()
@@ -111,9 +111,10 @@ class Tuval:
         x = int(cx * Z - sp.width / 2); y = int(cy * Z - sp.height / 2) if capa == "m" else int(cy * Z - sp.height)
         self.im.paste(sp, (x, y), sp)
 
-    def kisi(self, ad, cx, alt_y, boy, poz="on_duz"):
+    def kisi(self, ad, cx, alt_y, boy, poz="on_duz", maxw=None):
         sp = sprite(f"kisi:{ad}:{poz}"); k = boy * Z / sp.height
-        sp = sp.resize((max(1, int(sp.width * k)), int(boy * Z)), Image.LANCZOS)
+        if maxw and sp.width * k > maxw * Z: k = maxw * Z / sp.width
+        sp = sp.resize((max(1, int(sp.width * k)), max(1, int(sp.height * k))), Image.LANCZOS)
         self.im.paste(sp, (int(cx * Z - sp.width / 2), int(alt_y * Z - sp.height)), sp)
 
     def avatar(self, ad, cx, cy, r, renk="#FBE38E"):
@@ -324,7 +325,7 @@ def kartlar(kart, sutun=None, W=1600, H=None, punto=34, ikon_boy=None):
             iy = y + 92
             if k.get("ikon"): t.ikon(k["ikon"], x + cw / 2, iy + ib / 2, ib)
             elif k.get("avatar"): t.avatar(k["avatar"], x + cw / 2, iy + ib / 2, ib / 2)
-            elif k.get("kisi"): t.kisi(k["kisi"], x + cw / 2, iy + ib, ib, k.get("poz", "on_duz"))
+            elif k.get("kisi"): t.kisi(k["kisi"], x + cw / 2, iy + ib, ib, k.get("poz", "on_duz"), maxw=cw - 40)
             else: ib = -10
             if k.get("etiket"):
                 t.ellipse(x + 44, y + 120, 34, 34, fill=SARI, line=INK, sw=2); t.text(x + 10, y + 90, 68, 60, k["etiket"], 34, True, hiza="c")
