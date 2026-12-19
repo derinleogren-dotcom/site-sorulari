@@ -1,4 +1,5 @@
 # E8.1.W1 · 20 soru (davete özür ve gerekçe mektubu yazma).
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 from PIL import Image as _I, ImageDraw as _D
 _TMP = "/tmp/w1b/"; os.makedirs(_TMP, exist_ok=True)
 
@@ -149,7 +150,7 @@ Q("Görsel seçenek", "orta", "resim",
   "B",
   [("A", "Yolculuk gerekçesi değil."), ("C", "Ders çalışma değil."), ("D", "Maç değil.")],
   "'hospital… check-up' → doktor.", "Gerekçe: hastane kontrolü.", "B (doktor).",
-  g=lambda n: gorsel(n, "ING8_E81W_G12", [bant(4, 1, 0.13, ["A", "B", "C", "D"])]), cizim="4 gerekçe ikonu.", beceri="gerekçe-görsel")
+  g=lambda n: O8.gerekce4(GD, n), cizim="4 gerekçe ikonu.", beceri="gerekçe-görsel")
 
 # 13
 Q("Kartpostal okuma", "zor", "resim",

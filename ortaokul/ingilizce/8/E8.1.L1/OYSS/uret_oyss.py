@@ -4,6 +4,7 @@ Görsel yardımcıları test üreticisinden (../../8_E8.1.L1/uret.py) alınır; 
 """
 import sys, os, json, importlib.util
 BURA = os.path.dirname(os.path.abspath(__file__))
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 TEST = os.path.join(BURA, "..", "..", "8_E8.1.L1", "uret.py")
 spec = importlib.util.spec_from_file_location("uret_test", TEST); U = importlib.util.module_from_spec(spec); spec.loader.exec_module(U)
 U.GD = os.path.join(BURA, "gorseller"); os.makedirs(U.GD, exist_ok=True)
@@ -75,7 +76,7 @@ O("orta", "grafik", "Ms. Yıldız asked the students in 8/B: \"Why did you say n
    p("b", "How many students refused because of sports practice?", "Four (4). (2 puan.)", 2),
    p("c", "Write a sentence to refuse an invitation. Use the most common reason in the chart.", "Sorry, I can't come because I'm visiting my relatives this weekend. (Ret 2 + doğru gerekçe 2 puan.)", 4)],
   "En uzun çubuk en sık nedendir.",
-  g=lambda n: U.grafik_cubuk(f"{n:02d}", [5, 8, 2, 4], ["kitap_yigini", "nine_on_duz", "doktor_on_duz", "futbol_topu"], 10, 5),
+  g=lambda n: O8.grafik_ret_8b(U.GD, n),
   cizim="Sütun grafiği: ders 5, akraba ziyareti 8, hastalık 2, spor 4.", beceri="grafikten bilgi + ret cümlesi")
 
 O("orta", "belge", "Read the phone conversation.",

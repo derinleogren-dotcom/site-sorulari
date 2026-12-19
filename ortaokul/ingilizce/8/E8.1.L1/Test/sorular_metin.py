@@ -1,6 +1,7 @@
 # E8.1.L1 · 50 soru metni (uret.py içinden exec edilir). Her Q: kalıp, zorluk, uyaran, kök, doğru şık, [(çeldirici, gerekçe)×3], ilke, veri, sonuç.
 # Görselli sorularda g = lambda n: gorsel(n, taban, [bindirmeler]); grafikler grafik_* ile çizilir.
 
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 def agac_gorsel(n, kutular, cikis):
     s = K.Sahne(1600, 1200); s.ekle(K.agac(0, 0, 1600, 1200)); ad = f"{n:02d}"
     yol = os.path.join(GD, ad); s.kaydet(yol)
@@ -70,7 +71,7 @@ Q("K3 Olumsuz kök", "orta", "grafik",
    ("Twenty-five students answered Mr. Demir's question.", "Doğru bilgi: 9+6+3+7 = 25; toplama yapmayan öğrenci şüphelenir.")],
   "Grafikte en uzun çubuk en sık nedeni gösterir.", "Ders çalışma 9, akraba ziyareti 6, hastalık 3, spor antrenmanı 7.",
   "En sık neden ders çalışmadır (9); akraba ziyareti (6) değildir.", kt="olumsuz", uzun=True,
-  g=lambda n: grafik_cubuk(f"{n:02d}", [9, 6, 3, 7], ["kitap_yigini", "nine_on_duz", "doktor_on_duz", "futbol_topu"], 10, 5),
+  g=lambda n: O8.grafik_ret_8a(GD, n),
   cizim="Sütun grafiği: ders çalışma 9, akraba ziyareti (nine portresi) 6, hastalık (doktor) 3, spor (top) 7; y ekseni 0–10.", beceri="grafik okuma, karşılaştırma")
 
 Q("K6 Eşleştirme", "zor", "resim",
@@ -449,7 +450,7 @@ Q("K9 D/Y dizisi", "orta", "grafik",
   "T – T – F – T",
   [("T – F – F – T", "Otobüs çubuğunu 6 okuyan öğrenci."), ("T – T – T – F", "Yağmur ve trafik çubuklarını karıştıran, toplamı hesaplamayan öğrenci."), ("F – T – F – T", "En uzun çubuğu otobüs sanan öğrenci.")],
   "Çubukları karşılaştır ve topla.", "Uyuyakalma 10, otobüs 8, yağmur 4, trafik 6.", "D, D, Y (4 < 6), D (10+8+4+6 = 28).", kt="D/Y dizisi",
-  g=lambda n: grafik_cubuk(f"{n:02d}", [8, 10, 4, 6], ["okul_servisi", "saat_duvar", "yagmur_bulutu", "trafik_isigi"], 12, 6),
+  g=lambda n: O8.grafik_gec_8d(GD, n),
   cizim="Sütun grafiği: kaçırılan servis 8, uyuyakalma (saat) 10, yağmur 4, trafik 6; y ekseni 0–12.", beceri="grafikten D/Y")
 
 Q("K2 En uygun", "orta", "metin",

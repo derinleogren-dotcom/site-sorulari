@@ -1,6 +1,7 @@
 # E8.3.SP1 · 20 soru (bir süreci basitçe betimleme).
 exec(open("/home/user/ing8/ortak8.py", encoding="utf-8").read())
 
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 # 1
 Q("Adımlar → anlatım", "kolay", "resim",
   "Look at the steps. Mert is describing how he makes a cheese sandwich.\n**Which description matches the pictures?**",
@@ -24,7 +25,7 @@ Q("Eksik adım", "orta", "resim",
   "Cover the pot and wait until the popping stops.",
   [("Wash the corn in cold water.", "Yağa konduktan sonra yıkanmaz."), ("Eat the popcorn with your friends.", "Son adımdan sonra."), ("Buy some corn from the market.", "1. adımdan önce.")],
   "Adımlar arasındaki mantıksal geçiş.", "Yağ → mısır → ? → kâse + tuz.", "Kapak kapatıp beklemek.",
-  g=lambda n: adimlar(n, ["zeytinyagi_sise", None, None, None], adlar=("heat oil", "add corn", "?", "bowl & salt")),
+  g=lambda n: O8.adim_misir(GD, n),
   cizim="Patlamış mısır adımları; 3. boş.", beceri="eksik adımı anlatma")
 
 # 4

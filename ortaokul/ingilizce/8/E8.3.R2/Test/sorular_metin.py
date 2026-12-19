@@ -1,6 +1,7 @@
 # E8.3.R2 · 20 soru (metinden bilinmeyen sözcüklerin anlamını tahmin etme).
 exec(open("/home/user/ing8/ortak8.py", encoding="utf-8").read())
 
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 
 def kelime(n, bg, nesneler, metin, kx=(0.08, 0.06, 0.6, 0.34)):
     return ilan(n, dict(bg=bg, nesneler=nesneler), kx, metin)
@@ -80,7 +81,7 @@ Q("Sahne · sözcük", "orta", "resim",
   "a piece of clothing you wear over your clothes in the kitchen",
   [("a big pot for soup", "Giyilmez."), ("a kind of oven", "Giyilmez."), ("a recipe book", "Giyilmez.")],
   "'wears' + 'keeps clothes clean'.", "Mutfakta nine.", "Önlük.",
-  g=lambda n: sahne(n, dict(bg="ap_mutfak", kisiler=[("nine", "yan_gosteren", 0.4, 0.9)], nesneler=[("corba_kase", 0.75, 0.62, 0.1)])),
+  g=lambda n: O8.nine_onluk(GD, n),
   cizim="Mutfakta yemek yapan nine.", beceri="bağlamdan anlam")
 
 # 10
@@ -139,8 +140,7 @@ Q("Panel · sözcük", "orta", "resim",
   "not fresh anymore",
   [("very soft and warm", "Taze ekmek."), ("very expensive", "Fiyat değil."), ("made at home", "Yer değil.")],
   "'hard and dry … a week old'.", "Bayat.", "Bayat.",
-  g=lambda n: sahne(n, dict(tur="panel", sutun=2, satir=1, bant=0.12, paneller=[dict(bg="ap_mutfak", nesneler=[("ekmek", 0.5, 0.75, 0.35)]), dict(bg="ap_mutfak", nesneler=[("ekmek", 0.5, 0.75, 0.35)])]), 1600, 800,
-                    ogeler=[bant(2, 1, 0.12, ["I fresh", "II one week later"])]),
+  g=lambda n: O8.ekmek_taze_bayat(GD, n),
   cizim="I taze ekmek, II bir hafta sonra.", beceri="karşıtlıkla anlam")
 
 # 17
@@ -149,7 +149,7 @@ Q("Sözcük ailesi", "orta", "metin",
   "cut into thin flat pieces",
   [("bake in the oven", "Bıçak bağlamı."), ("wash with water", "Uyumsuz."), ("buy from a bakery", "Uyumsuz.")],
   "'knife' + 'cut'.", "Dilimlemek.", "Dilimlemek.",
-  g=lambda n: sahne(n, dict(bg="ap_mutfak", kisiler=[("baba", "yan_gosteren", 0.35, 0.9)], nesneler=[("ekmek", 0.72, 0.6, 0.15)])), cizim="Mutfakta baba ve ekmek.", beceri="bağlamdan anlam")
+  g=lambda n: O8.baba_bicak(GD, n), cizim="Mutfakta baba ve ekmek.", beceri="bağlamdan anlam")
 
 # 18
 Q("Sahne · sözcük", "orta", "resim",

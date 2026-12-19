@@ -1,5 +1,6 @@
 # E8.4.W1 · 20 soru (kısa ve basit konuşmalar yazma).
 exec(open("/home/user/ing8/ortak8.py", encoding="utf-8").read())
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 P4 = lambda n, pan: sahne(n, dict(tur="panel", sutun=4, satir=1, bant=0.14, paneller=pan), 1800, 700, ogeler=[bant(4, 1, 0.14, ["A", "B", "C", "D"])])
 BOS = "______________"
 
@@ -122,7 +123,7 @@ Q("Plan → satır", "orta", "resim",
   "The film starts at 4 p.m. Let's meet at 3.30.",
   [("Hello, Ali! It's Yusuf.", "Adım 1."), ("Bye! See you tomorrow.", "Adım 4."), ("Would you like to see a film?", "Adım 2.")],
   "Plana göre satır.", "Saat/buluşma bilgisi.", "Adım 3.",
-  g=lambda n: adimlar(n, ["akilli_telefon", "bilet_bos", "kum_saati", None], adlar=("1 greet", "2 invite", "3 ?", "4 bye")),
+  g=lambda n: O8.adim_telefon(GD, n),
   cizim="Konuşma planı: telefon, bilet, kum saati, boş.", beceri="planla yazma")
 
 # 15

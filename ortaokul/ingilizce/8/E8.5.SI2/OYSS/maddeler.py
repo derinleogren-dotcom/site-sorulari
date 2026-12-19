@@ -1,6 +1,7 @@
 # E8.5.SI2 · 5 OYSS maddesi (TAM / KISMİ / SIFIR).
 exec(open("/home/user/ing8/ortak8.py", encoding="utf-8").read().replace("GD,", "U.GD,").replace("K.", "U.K.").replace("etiketle(", "U.etiketle(").replace("kutu(", "U.kutu("))
 
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 O("kolay", "resim", "Look at the poster about the Internet. Your friend asks you questions about it.",
   [p("a", "Friend: \"How many people use the Internet?\" Write your answer.", "More than five billion people use it.", 1, "Doğru: 1 puan.", "—", "Yanlış: 0 puan."),
    p("b", "Friend: \"What do people mostly do online?\" Write your answer.", "They mostly watch videos.", 2, "Doğru ve tam: 2 puan.", "Bilgi doğru, yapı hatalı: 1 puan.", "Yanlış: 0 puan."),
@@ -37,5 +38,5 @@ O("orta", "resim", "Look at the picture. Elif's little brother wants to start us
      "Üç öneri: 3 puan.", "Her öneri 1 puan.", "Yok: 0 puan."),
    p("b", "Write ONE useful thing he can do online.", "He can watch science videos for his lessons.", 2, "Uygun: 2 puan.", "Kısmen: 1 puan.", "Yok: 0 puan.")],
   "Öneri verme.",
-  g=lambda n: bilgisayarda(n, "elif", "ap_salon", "Can I use the Internet too? What should I know?"),
+  g=lambda n: O8.elif_kardes(U.GD, n),
   cizim="Elif bilgisayar başında; kardeşinin sorusu.", beceri="öneri")

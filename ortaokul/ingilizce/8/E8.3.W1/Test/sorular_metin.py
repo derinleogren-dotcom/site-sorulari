@@ -1,6 +1,7 @@
 # E8.3.W1 · 20 soru (bağlaçlarla süreç yazma).
 exec(open("/home/user/ing8/ortak8.py", encoding="utf-8").read())
 
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(BURA, "..", "..", "_onarim")); import onar8 as O8   # denetim ing78 onarımı
 # 1
 Q("Adımlar → yazı", "kolay", "resim",
   "Selin is writing how to make a cup of tea. Look at the steps.\n**Which paragraph should she write?**",
@@ -8,7 +9,7 @@ Q("Adımlar → yazı", "kolay", "resim",
   [("First, add sugar. Then, boil the water. Finally, put a tea bag in a cup.", "Sıra yanlış."), ("Boil the water because the tea bag is in the cup.", "Bağlaç yanlış."),
    ("I like tea very much, and I drink it every morning.", "Süreç değil.")],
   "Görsel sıra + sıralama bağlaçları.", "1 kaynat, 2 poşet, 3 dök, 4 şeker.", "Doğru paragraf.",
-  g=lambda n: adimlar(n, ["cay_takimi", None, None, "kup_seker"], adlar=("1 boil water", "2 tea bag", "3 pour", "4 sugar")),
+  g=lambda n: O8.adim_cay(GD, n),
   cizim="Çay adımları.", beceri="görselden süreç yazma", uzun=True)
 
 # 2
