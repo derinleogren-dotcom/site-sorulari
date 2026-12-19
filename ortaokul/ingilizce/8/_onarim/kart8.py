@@ -516,10 +516,11 @@ def ekran(GD, n, baslik, satirlar, alt=None, W=1600, H=1000, renk="#34507A", iko
     for i in range(1, nn): c.ekle(line(120, y0 + i * sh, W - 120, y0 + i * sh, sw=1.2, color=P["acik_gri"]))
     c.ciz()
     c.yaz(130, 70, W - 360, 95, baslik, boy=46, kalin=True, renk=(255, 255, 255), dikey="orta")
+    lw = 330 if any(isinstance(s, (list, tuple)) and len(s[0]) > 6 for s in satirlar) else 110
     for i, s in enumerate(satirlar):
         if isinstance(s, (list, tuple)):
-            c.yaz(130, y0 + i * sh, 330, sh, s[0], boy=36, kalin=True, dikey="orta", renk=(52, 80, 122))
-            c.yaz(470, y0 + i * sh, W - 600, sh, s[1], boy=36, dikey="orta")
+            c.yaz(130, y0 + i * sh, lw, sh, s[0], boy=36, kalin=True, dikey="orta", renk=(52, 80, 122))
+            c.yaz(140 + lw, y0 + i * sh, W - 270 - lw, sh, s[1], boy=36, dikey="orta")
         else:
             c.yaz(130, y0 + i * sh, W - 260, sh, s, boy=36, dikey="orta")
     if alt: c.yaz(130, y1 + 5, W - 260, 60, alt, boy=30, italik=True, dikey="orta", renk=GRI_YAZI)
