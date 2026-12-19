@@ -31,7 +31,7 @@ def soru_cumlesi(k):
 
 def dhash(p, n=16):
     """Küçük gri vektör (96x60); iki görselin farkı = ortalama mutlak fark (0-255)."""
-    return np.asarray(Image.open(p).convert("L").resize((96, 60), Image.BILINEAR)).astype(float)
+    return np.asarray(Image.open(p).convert("L").resize((240, 150), Image.BILINEAR)).astype(float)
 
 
 def fark(a, b):
@@ -84,7 +84,7 @@ def calis(birim, yaz=False, pdf=False):
                 if q.get("gorsel") and o.get("gorsel"):
                     p1 = os.path.join(cik, k, q["gorsel"]); p2 = os.path.join(REPO, birim, k, o["gorsel"])
                     if os.path.exists(p2):
-                        gd = fark(dhash(p1), dhash(p2)) > 4
+                        gd = fark(dhash(p1), dhash(p2)) > 2
                         if not gd: shutil.copy(p2, p1)   # görsel aynı: repodaki baytları koru
                 elif bool(q.get("gorsel")) != bool(o.get("gorsel")): gd = True
                 q["surum"] = o.get("surum", 1) + (1 if (degisti or gd) else 0)
@@ -97,9 +97,9 @@ def calis(birim, yaz=False, pdf=False):
     ky = list(yeni)
     for i in range(len(ky)):
         for j in range(i + 1, len(ky)):
-            if fark(yeni[ky[i]], yeni[ky[j]]) < 3: uyari.append(f"TEKRAR birim içi: {ky[i]} ~ {ky[j]}")
+            if fark(yeni[ky[i]], yeni[ky[j]]) < 1.5: uyari.append(f"TEKRAR birim içi: {ky[i]} ~ {ky[j]}")
         for e, eh in eski_hash.items():
-            if fark(yeni[ky[i]], eh) < 3: uyari.append(f"TEKRAR: {ky[i]} ~ {e}")
+            if fark(yeni[ky[i]], eh) < 1.5: uyari.append(f"TEKRAR: {ky[i]} ~ {e}")
     print("en sık açılış oranı:", oranlar)
     for u in uyari: print("  !", u)
     if yaz:
