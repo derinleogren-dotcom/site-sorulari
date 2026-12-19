@@ -3,7 +3,7 @@ exec(open(KOK + "/birimler/_t4ortak.py", encoding="utf-8").read())
 
 # 1
 T("K2 En uygun", "kolay", "L3",
-  "Elif is talking to her mother in the living room. Look at the picture and read Elif's question.\n\n**Which of the following is the best answer from her mother?**",
+  "On Sunday morning, Elif asks her mother a question about her father in the living room.\n\n**Which of the following is the best answer from her mother?**",
   "He plays chess with Grandpa.",
   [("He is a teacher at my school.", "Meslek bildirir; 'Pazar günleri ne yapar?' sorusuna cevap değil."),
    ("She cooks dinner every evening.", "'Dad' için 'she' kullanılmış; kişi uyumsuz."),
@@ -16,9 +16,9 @@ T("K2 En uygun", "kolay", "L3",
 
 # 2
 T("K6 Eşleştirme", "orta", "L2",
-  "Listen to Can. He talks about his family's hobbies. Look at the pictures (I–IV).\n"
+  "Can talks about his family's hobbies on the school radio. The pictures (I–IV) show his family.\n"
   "<i>Can:</i> My family loves free time! 1) My father rides his bike in the park. 2) My grandmother reads books in the living room. "
-  "3) My grandfather plays chess every evening. 4) My mother bakes cakes at the weekend.\n\n**Which of the following matches the sentences with the pictures correctly?**",
+  "3) My grandfather plays chess every evening. 4) My mother bakes cakes at the weekend.\n\n**Which matching of Can's sentences and the pictures is correct?**",
   "1 – I, 2 – II, 3 – III, 4 – IV",
   [("1 – I, 2 – III, 3 – II, 4 – IV", "Büyükanne ile büyükbabanın hobilerini karıştırma."),
    ("1 – IV, 2 – II, 3 – III, 4 – I", "Baba ile annenin hobilerini karıştırma."),
@@ -36,7 +36,7 @@ T("K6 Eşleştirme", "orta", "L2",
 
 # 3
 T("K1 Öncüllü", "orta", "L2",
-  "Look at Zeynep's mother's daily routine. Listen to Zeynep.\n"
+  "Zeynep talks about her mother's daily routine. Her mother's day is also on a picture strip.\n"
   "<i>Zeynep:</i> My mother brushes her teeth at seven o'clock. She goes to work by bus at eight. She has lunch at half past one. She goes to bed at nine o'clock.\n\n"
   "I. Picture I shows the time she brushes her teeth.\nII. Picture II shows how she goes to work.\nIII. Picture III shows the time she has lunch.\n\n**Which of the statements above are correct?**",
   "I, II and III",
@@ -50,7 +50,7 @@ T("K1 Öncüllü", "orta", "L2",
 
 # 4
 T("K3 Olumsuz kök", "orta", "L3", kt="olumsuz",
-  kok="Look at the picture and listen to Kerem.\n<i>Kerem:</i> It's Sunday evening. My family is in the living room. My father is reading a newspaper. My grandmother is watching TV. My sister and I are playing with our cat.\n\n**Which of the following is <u>NOT</u> correct according to the picture and Kerem's words?**",
+  kok="Kerem sends a voice message and a photo to his cousin.\n<i>Kerem:</i> It's Sunday evening. My family is in the living room. My father is reading a newspaper. My grandmother is watching TV. My sister and I are playing with our cat.\n\n**Which of the following is <u>NOT</u> correct according to the picture and Kerem's words?**",
   dogru="Kerem's grandmother is reading a newspaper in the kitchen.",
   celd=[("Kerem's father reads a newspaper in the evening.", "Konuşmada açıkça var."),
         ("The family is in the living room.", "Resim ve konuşma doğrular."),
@@ -63,7 +63,7 @@ T("K3 Olumsuz kök", "orta", "L3", kt="olumsuz",
 
 # 5
 T("K8 Boşluk doldurma", "kolay", "L3",
-  "Ali and his grandfather are talking. Look at the picture.\n\n**Which of the following completes Grandpa's answer?**",
+  "Ali visits his grandfather and asks him about his mornings.\n\n**Which of the following completes Grandpa's answer?**",
   "I water the flowers in the garden.",
   [("I sleep in my bed.", "Resimdeki etkinlikle çelişir."),
    ("I go to school by bus.", "Büyükbabanın sabah rutini değil; resimle ilgisiz."),
@@ -77,7 +77,7 @@ T("K8 Boşluk doldurma", "kolay", "L3",
 
 # 6
 T("Tip3k Karar", "orta", "L3",
-  "Look at the Demir family's weekend plan. Then listen to Defne.\n<i>Defne:</i> I want to go to the park with my father, but on Saturday morning he plays football. On Sunday afternoon he is free!\n\n**When does Defne go to the park with her father?**",
+  "Defne checks the Demir family's weekend plan on the fridge and talks to her friend.\n<i>Defne:</i> I want to go to the park with my father, but on Saturday morning he plays football. On Sunday afternoon he is free!\n\n**When does Defne go to the park with her father?**",
   "on Sunday afternoon",
   [("on Saturday morning", "Babanın futbol saatini boş sanma."),
    ("on Saturday afternoon", "Planda alışveriş var; konuşmayı dikkate almama."),
@@ -90,7 +90,7 @@ T("Tip3k Karar", "orta", "L3",
 
 # 7
 T("K5 Çok sütunlu", "zor", "L2",
-  "The table shows the hobbies of four family members. The rows from top to bottom are Mum, Dad, Grandma and Grandpa (✓ = likes it). Listen to two of them.\n"
+  "Four family members fill in a hobby table (✓ = likes it). The rows from top to bottom are Mum, Dad, Grandma and Grandpa. Two of them talk about their hobbies.\n"
   "<i>Speaker 1:</i> I love music. I play the guitar, and I ride my bike on Sundays.\n"
   "<i>Speaker 2:</i> I don't like sports. I play chess and I read books.\n\n**Who are the speakers?**",
   ["Dad", "Grandpa"],
@@ -146,7 +146,7 @@ T("K13 Görüş değerlendirme", "zor", "L4", kt="görüş", grafik=True,
 
 # 11
 T("Görsel seçenek", "kolay", "L3",
-  "Listen to Ayşe.\n<i>Ayşe:</i> My grandmother has a hobby. She likes plants and flowers. She waters them every morning.\n\n**Which picture shows Ayşe's grandmother's hobby?**",
+  "Ayşe talks about her grandmother in class.\n<i>Ayşe:</i> My grandmother has a hobby. She likes plants and flowers. She waters them every morning.\n\n**Which picture shows Ayşe's grandmother's hobby?**",
   "II",
   [("I", "Kitap okumayı seçme."), ("III", "Yemek yapmayı seçme."), ("IV", "Örgü ya da müzik sanma.")],
   "'plants, flowers, waters' sözcükleri bahçe işini gösterir.", "I kitap, II sulama kabı ve saksı, III tencere/çorba, IV gitar.", "Cevap II.",
@@ -155,15 +155,15 @@ T("Görsel seçenek", "kolay", "L3",
 
 # 12
 T("K9 D/Y dizisi", "orta", "L3",
-  "Listen to Defne.\n<i>Defne:</i> I live with my parents and my little brother. My mother is a doctor. She works at a hospital and she comes home at six o'clock. My father cooks dinner every evening. On Sundays, we always visit my grandparents.\n\n"
-  "1. Defne has a little brother.\n2. Defne's father is a doctor.\n3. Defne's father cooks dinner in the evening.\n4. The family visits the grandparents on Saturdays.\n\n**Which of the following shows True (T) and False (F) for the sentences in order?**",
+  "Defne introduces her family in a short video for her new classmates.\n<i>Defne:</i> I live with my parents and my little brother. My mother is a doctor. She works at a hospital and she comes home at six o'clock. My father cooks dinner every evening. On Sundays, we always visit my grandparents.\n\n"
+  "1. Defne has a little brother.\n2. Defne's father is a doctor.\n3. Defne's father cooks dinner in the evening.\n4. The family visits the grandparents on Saturdays.\n\n**According to Defne's video, which shows True (T) and False (F) for the sentences in order?**",
   "T – F – T – F",
   [("T – T – T – F", "Mesleği babaya verme."),
    ("T – F – T – T", "'Sundays' yerine 'Saturdays' kabul etme."),
    ("F – F – T – F", "'little brother' bilgisini kaçırma.")],
   "Her cümleyi konuşmadaki ilgili bilgiyle karşılaştır.", "Anne doktor; baba akşam yemeği pişirir; Pazar ziyareti.", "Sıra T – F – T – F.",
-  g=sahne(dict(bg="ap_mutfak", kisiler=[("baba", "yan_duz", 0.4, 0.72), ("defne", "yan_duz", 0.75, 0.56, True)])),
-  cizim="Mutfakta akşam yemeği hazırlayan baba ve Defne.", uyaran="resim", beceri="dinlenen metinde D/Y")
+  g=V.kartlar([dict(baslik="Mum", avatar="anne", satirlar=["a doctor", "home at 6:00"], renk=V.MAVI), dict(baslik="Dad", avatar="baba", satirlar=["cooks dinner", "every evening"], renk=V.TURUNCU), dict(baslik="Sundays", avatar="dede", satirlar=["visit Grandma", "and Grandpa"], renk=V.YESIL)], sutun=3, punto=42, ikon_boy=220),
+  cizim="Defne'nin video kartları: anne doktor, 6.00'da eve gelir; baba her akşam yemek pişirir; pazarları büyükanne-büyükbaba ziyareti.", uyaran="resim", beceri="dinlenen metinde D/Y")
 
 # 13
 T("K10 Hata bulma", "orta", "L1", kt="olumsuz",
@@ -213,7 +213,7 @@ T("K3 Olumsuz kök", "kolay", "L1", kt="olumsuz",
 
 # 17
 T("K1 Öncüllü", "orta", "L3",
-  "Listen to Can talking about his grandparents.\n<i>Can:</i> My grandparents live in a village. My grandfather gets up very early, at six o'clock. He feeds the chickens. My grandmother makes bread every morning. In the evening, they usually watch TV.\n\n"
+  "Can tells the class about his grandparents' life in the village.\n<i>Can:</i> My grandparents live in a village. My grandfather gets up very early, at six o'clock. He feeds the chickens. My grandmother makes bread every morning. In the evening, they usually watch TV.\n\n"
   "I. Can's grandparents live in the city.\nII. Can's grandmother makes bread in the morning.\nIII. Can's grandfather gets up at six o'clock.\n\n**Which of the statements above are correct?**",
   "II and III",
   [("I only", "'village' bilgisini kaçırma."), ("I and II", "Köy ile şehri karıştırma."), ("III only", "Büyükannenin rutinini atlama.")],
@@ -231,7 +231,7 @@ T("K7 Sıralama", "orta", "L2",
 
 # 19
 T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
-  kok="Look at the picture and listen to Zeynep.\n<i>Zeynep:</i> This is my family on Saturday morning. My father is cleaning the floor. My mother is watering the plants. I'm helping her.\n"
+  kok="Zeynep sends a photo of her family to her friend and says:\n<i>Zeynep:</i> This is my family on Saturday morning. My father is cleaning the floor. My mother is watering the plants. I'm helping her.\n"
   "Four students commented.\n<i>Ali:</i> Zeynep's father is cleaning.\n<i>Can:</i> Zeynep's mother is cooking breakfast.\n<i>Ece:</i> Zeynep is helping her mother.\n<i>Emre:</i> The family is in the park.\n\n**Whose comments are correct?**",
   dogru="Ali and Ece",
   celd=[("Ali and Can", "Annenin etkinliğini karıştırma."), ("Ece and Emre", "Yeri park sanma."), ("Ali, Can and Ece", "Can'ın yorumunu sınamama.")],
@@ -257,20 +257,16 @@ T("K6 Eşleştirme", "zor", "L4",
 
 # ---------------- OYSS
 O("kolay", "L2",
-  "Look at the pictures and listen to Can.\n<i>Can:</i> My father rides his bike in the park. My grandmother reads books in the living room.",
+  "Can talks about his family's hobbies on the phone.\n<i>Can:</i> My father rides his bike in the park. My grandmother reads books in the living room.",
   [("Write the hobby of Can's father.", "riding a bike / He rides his bike.", 2, None),
    ("Write where Can's grandmother reads books.", "in the living room", 2, None),
    ("Look at pictures III and IV. Write one sentence about each person's hobby.",
     "Grandpa plays chess. Mum makes/bakes cakes. (Her cümle 2 puan.)", 4, "Yalnız 'Grandpa plays chess' ya da yalnız 'Mum makes cakes' doğruysa 2 puan.")],
   "Resim ve dinleme metninden hobi bilgisi.",
-  g=panel([hobi("baba", "yan_duz", "ap_park", "bisiklet", nh=0.35),
-           hobi("nine", "yan_oturan", "ap_salon", "kitap_acik", kx=0.35, nx=0.5, ny=0.5, nh=0.16, capa="merkez"),
-           dict(bg="ap_salon", masa=[(0.42, 0.66, 0.36)], kisiler=[("dede", "yan_oturan", 0.3, 0.6)], nesneler=[("satranc", 0.62, 0.665, 0.18)]),
-           dict(bg="ap_mutfak", kisiler=[("anne", "yan_duz", 0.3, 0.72)], masa=[(0.45, 0.66, 0.4)], nesneler=[("kek", 0.62, 0.665, 0.24)])],
-          2, 2, ["I", "II", "III", "IV"]),
-  cizim="4 panel aile hobisi.", uyaran="resim", beceri="dinlenen hobiyi yazma")
+  g=V.kartlar([dict(baslik=e, ikon=ik, renk=r) for e, ik, r in (("I · Dad", "bisiklet", V.MAVI), ("II · Grandma", "kitap_acik", V.YESIL), ("III · Grandpa", "satranc", V.TURUNCU), ("IV · Mum", "kek", V.PEMBE))], sutun=4, ikon_boy=230),
+  cizim="Dört hobi kartı: I Dad bisiklet, II Grandma kitap, III Grandpa satranç, IV Mum kek.", uyaran="resim", beceri="dinlenen hobiyi yazma")
 O("orta", "L3",
-  "Listen to Elif's mother.\n<i>Mother:</i> I'm a nurse. I work at a hospital. I get up at half past six and I start work at eight. I come home at five o'clock. In the evening, I usually read a book or play the piano.",
+  "Elif's mother talks about her job and her day at the school's career day.\n<i>Mother:</i> I'm a nurse. I work at a hospital. I get up at half past six and I start work at eight. I come home at five o'clock. In the evening, I usually read a book or play the piano.",
   [("Write the job of Elif's mother.", "She is a nurse.", 2, None),
    ("Write the time she starts work and the time she comes home.", "At eight o'clock; at five o'clock.", 4, "İşe başlama (eight) ya da eve gelme (five) saatinden yalnız biri doğruysa 2 puan."),
    ("Write two things she does in the evening.", "She reads a book and plays the piano.", 4, "'reads a book' ya da 'plays the piano'dan yalnız biri yazılmışsa 2 puan.")],
@@ -283,10 +279,10 @@ O("orta", "L1",
    ("Write when the family is free.", "on Sunday afternoon", 2, None),
    ("Write two words you can hear in the talk.", "football, shopping, grandpa, park, Sunday … (her doğru sözcük 2 puan)", 4, "Plandaki etkinliklere uygun yalnız bir sözcük (ör. football) yazılmışsa 2 puan.")],
   "Dinleme öncesi plandan bilgi ve tahmin edilecek sözcükler.",
-  g=program([["futbol_topu", "dede_on_duz"], ["alisveris_sepeti", None]], ["Saturday", "Sunday"], ["morning", "afternoon"]),
-  cizim="Hafta sonu aile planı.", uyaran="tablo", beceri="dinleme öncesi hazırlık")
+  g=V.tablo(["Day", "Morning", "Afternoon"], [["Saturday", "ikon:futbol_topu", "ikon:alisveris_sepeti"], ["Sunday", "ikon:dede_on_duz", "free"]], baslik="The Demir Family · Weekend", renk=V.MOR, punto=44),
+  cizim="Demir ailesi hafta sonu tablosu: Cmt sabah futbol, öğleden sonra alışveriş; Paz sabah dede ziyareti, öğleden sonra boş.", uyaran="tablo", beceri="dinleme öncesi hazırlık")
 O("zor", "L4",
-  "Listen to Emre.\n<i>Emre:</i> My grandfather is seventy years old. He lives with us. Every morning he walks in the park. In the afternoon, he plays chess with me. I love spending time with him because he tells funny stories.",
+  "Emre talks about his grandfather in a class presentation.\n<i>Emre:</i> My grandfather is seventy years old. He lives with us. Every morning he walks in the park. In the afternoon, he plays chess with me. I love spending time with him because he tells funny stories.",
   [("Write two things Emre's grandfather does every day.", "He walks in the park. He plays chess with Emre.", 4, "'walks in the park' ya da 'plays chess'ten yalnız biri yazılmışsa 2 puan."),
    ("Why does Emre love spending time with his grandfather? Write one sentence.", "Because he tells funny stories.", 2, None),
    ("Now write about a family member you love (2–3 sentences): who, what he/she does, and why you love him/her.",
@@ -295,11 +291,11 @@ O("zor", "L4",
   g=sahne(dict(bg="ap_park", kisiler=[("dede", "yan_duz", 0.35, 0.68), ("emre", "yan_yuruyen", 0.65, 0.56, True)])),
   cizim="Parkta yürüyen büyükbaba ve Emre.")
 O("zor", "L4",
-  "The chart shows the favourite free-time activities of the families in 5/C.",
+  "The students in 5/C ask their families about their favourite free-time activity and make a chart.",
   [("Which activity is the most popular? Write it.", "watching TV (10)", 2, None),
    ("How many families like cycling? Write the number.", "four (4)", 2, None),
    ("What does your family do in its free time? Write one sentence and give a reason.",
     "We go cycling at the weekend because it is fun. (Etkinlik 2 + gerekçe 2.)", 4, "Aile etkinliği yazılmış ama 'because …' gerekçesi yoksa 2 puan.")],
   "Grafikten en çok ve sayı okuma, ardından kişisel bilgi.", uyaran="grafik", beceri="grafik yorumu ve kişisel görüş",
-  g=cubuk([10, 8, 6, 4], ["televizyon", "kitap_acik", "sulama_kabi", "bisiklet"], ["TV", "Reading", "Gardening", "Cycling"], 12, 6),
-  cizim="Aile serbest zaman etkinlikleri sütun grafiği.")
+  g=V.grafik(["TV", "Reading", "Gardening", "Cycling"], [10, 8, 6, 4], 12, 2, baslik="5/C Families · Favourite Free-Time Activity", ikonlar=["televizyon", "kitap_acik", "sulama_kabi", "bisiklet"], eksen="families"),
+  cizim="5/C aileleri serbest zaman grafiği: TV 10, okuma 8, bahçe 6, bisiklet 4.")
