@@ -1,110 +1,925 @@
 KOD="FB.7.3.6"; AD="Solunum sistemini oluşturan yapı ve organların görevlerini açıklayabilme"
-import sys,os; sys.path.insert(0,os.path.join(os.path.dirname(__file__),"../../_arac")); from ciz import *
-S=solunum_sema;A=akis
+from ciz import *
+import textwrap
+import matplotlib.patches as mp
+
+# ---------------------------------------------------------------- ortak yardımcılar (yalnız bu kazanım)
+def _kutu(ax,x,y,t,fc="#e3f2fd",ec="#1565c0",fs=9,w=None,stil="round,pad=.35",**kw):
+    ax.text(x,y,t if w is None else textwrap.fill(t,w),ha="center",va="center",fontsize=fs,
+            bbox=dict(boxstyle=stil,fc=fc,ec=ec,lw=1.2),zorder=3,**kw)
+def _ok(ax,a,b,et=None,fs=8,c="#444",dy=0,cs="arc3,rad=0"):
+    ax.annotate("",b,a,arrowprops=dict(arrowstyle="-|>",lw=1.3,color=c,connectionstyle=cs),zorder=2)
+    if et: ax.text((a[0]+b[0])/2,(a[1]+b[1])/2+dy,et,ha="center",va="center",fontsize=fs,style="italic",color="#333",
+                   bbox=dict(fc="white",ec="none",pad=.6),zorder=4)
+
+def agac(ifade,gen=(6.4,4.6)):
+    """Tanılayıcı dallanmış ağaç: 7 ifade (BFS sırası), 8 çıkış."""
+    def f(ax):
+        ax.set_xlim(-.1,12.6); ax.set_ylim(.2,7.8); ax.axis("off")
+        X=[1.55,5.15,8.75]; ys=[[4],[6,2],[7,5,3,1]]; k=0
+        for lv in range(3):
+            for j,y in enumerate(ys[lv]):
+                _kutu(ax,X[lv],y,ifade[k],w=19,fs=7.6,stil="round,pad=.3"); k+=1
+                hed=[(X[lv+1]-1.5,yy) for yy in ys[lv+1][2*j:2*j+2]] if lv<2 else [(11.3,y+.42),(11.3,y-.42)]
+                for n,((tx,ty),et) in enumerate(zip(hed,("D","Y"))):
+                    a=(X[lv]+1.5,y); ax.annotate("",(tx,ty),a,arrowprops=dict(arrowstyle="-|>",lw=1.0,color="#555"))
+                    ax.text((a[0]+tx)/2,(a[1]+ty)/2+(.22 if et=="D" else -.22),et,ha="center",va="center",fontsize=8,weight="bold",
+                            color="#2e7d32" if et=="D" else "#c62828")
+                    if lv==2: ax.text(tx+.45,ty,str(2*j+n+1),ha="center",va="center",fontsize=9,weight="bold",
+                                      bbox=dict(boxstyle="circle,pad=.22",fc="#fff9c4",ec="#555"))
+        ax.text(11.75,7.7,"Çıkış",ha="center",fontsize=8.5,weight="bold")
+    return (f,gen)
+
+def kartlar(kart,sutun=2,gen=(6,2.6),fc="#fffde7",ec="#f9a825",w=34,fs=9):
+    """kart: [(etiket, metin)] ızgara hâlinde numaralı kartlar"""
+    def f(ax):
+        n=len(kart); sat=(n+sutun-1)//sutun; ax.set_xlim(0,sutun); ax.set_ylim(0,sat); ax.axis("off")
+        for i,(e,m) in enumerate(kart):
+            r,c=divmod(i,sutun); x=c+.5; y=sat-r-.5
+            ax.add_patch(mp.FancyBboxPatch((c+.04,sat-r-.92),.92,.84,boxstyle="round,pad=0,rounding_size=.06",fc=fc,ec=ec,lw=1.3))
+            ax.text(c+.1,y,e,ha="left",va="center",fontsize=fs+1.5,weight="bold")
+            ax.text(x+.07,y,textwrap.fill(m,w),ha="center",va="center",fontsize=fs)
+    return (f,gen)
+
+def yilan(adim,sutun=3,gen=(6,2.6),fc="#e3f2fd",ec="#1565c0",fs=9,w=16):
+    """Akış: kutular satır satır, oklar sırayı izler (satır sonunda aşağı iner)."""
+    def f(ax):
+        n=len(adim); sat=(n+sutun-1)//sutun; ax.set_xlim(-.1,sutun*2-.2); ax.set_ylim(-.15,sat*1.2-.25); ax.axis("off")
+        P=[]
+        for i,a in enumerate(adim):
+            r,c=divmod(i,sutun); c=c if r%2==0 else sutun-1-c; x=c*2+.85; y=(sat-1-r)*1.2+.45; P.append((x,y))
+            _kutu(ax,x,y,a,fc=fc,ec=ec,fs=fs,w=w)
+        for (x1,y1),(x2,y2) in zip(P,P[1:]):
+            if y1==y2: s=1 if x2>x1 else -1; _ok(ax,(x1+s*.72,y1),(x2-s*.72,y2))
+            else: _ok(ax,(x1,y1-.3),(x2,y2+.3))
+    return (f,gen)
+
+def grafik(x,seriler,xl,yl,gen=(5.6,3.0),ylim=None,xt=None,deger=False,leg=True,isaret=None):
+    """seriler: [(y, ad, stil, renk)]"""
+    def f(ax):
+        for y,ad,st,rk in seriler:
+            ax.plot(x,y,st,label=ad,color=rk,ms=4.5)
+            if deger:
+                for a,b in zip(x,y): ax.text(a,b+(ylim[1]-ylim[0])*.035 if ylim else b,f"{b:g}".replace(".",","),ha="center",fontsize=8.5,color=rk)
+        if ylim: ax.set_ylim(*ylim)
+        if xt is not None: ax.set_xticks(xt)
+        if isaret:
+            for xx,t in isaret: ax.axvline(xx,ls="--",c="#999",lw=.9); ax.text(xx,ax.get_ylim()[1],t,ha="center",va="bottom",fontsize=8.5)
+        ax.set_xlabel(xl,fontsize=9.5); ax.set_ylabel(yl,fontsize=9.5); ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
+        if leg and len(seriler)>1: ax.legend(fontsize=8.5)
+    return (f,gen)
+
+def harita(dugum,bag,gen=(6,3.4),xlim=(0,10),ylim=(0,6)):
+    """dugum: {ad: (x, y, metin, harf_mi)}, bag: [(a, b, etiket)]"""
+    def f(ax):
+        ax.set_xlim(*xlim); ax.set_ylim(*ylim); ax.axis("off")
+        for a,b,et in bag:
+            (x1,y1),(x2,y2)=dugum[a][:2],dugum[b][:2]; d=np.hypot(x2-x1,y2-y1); ux,uy=(x2-x1)/d,(y2-y1)/d
+            _ok(ax,(x1+ux*.75,y1+uy*.45),(x2-ux*.75,y2-uy*.45),et,fs=7.8,dy=.3)
+        for k,(x,y,t,h) in dugum.items():
+            ax.text(x,y,t,ha="center",va="center",fontsize=12 if h else 9,weight="bold",
+                    bbox=dict(boxstyle="circle,pad=.35" if h else "round4,pad=.35",fc="#fff59d" if h else "#e1f5fe",ec="#555",lw=1.2),zorder=3)
+    return (f,gen)
+
+def tb(baslik,satir,gen=(6,None),fs=9,sar=None):
+    """Genişliğe sığan tablo: uzun sütunlar sarılır, sütun genişliği içerikle orantılı, yükseklik satır sayısından."""
+    butce=int(gen[0]*72/(fs*.62))-3*len(baslik)
+    K=[[str(b)]+[str(r[j]) for r in satir] for j,b in enumerate(baslik)]
+    gw=[None]*len(K)
+    def uzun(j):
+        return max(max(len(l)*(1.2 if i==0 else 1) for l in (textwrap.fill(x,gw[j]) if gw[j] else x).split("\n")) for i,x in enumerate(K[j]))
+    for _ in range(200):
+        uz=[uzun(j) for j in range(len(K))]
+        if sum(uz)<=butce: break
+        j=uz.index(max(uz)); ham=max(len(l) for x in K[j] for l in (textwrap.fill(x,gw[j]) if gw[j] else x).split("\n")); gw[j]=max(5,ham-2)
+        if gw[j]==5 and ham<=5: break
+    C=[[textwrap.fill(x,gw[j]) if gw[j] else x for x in K[j]] for j in range(len(K))]
+    uz=[uzun(j)+2 for j in range(len(K))]; W=[u/sum(uz) for u in uz]
+    B=[c[0] for c in C]; S=[[C[j][i] for j in range(len(C))] for i in range(1,len(C[0]))]
+    sat=[max(x.count("\n")+1 for x in r) for r in [B]+S]; H=sum(sat)+.45*len(sat)
+    def f(ax):
+        ax.axis("off")
+        t=ax.table(cellText=S,colLabels=B,colWidths=W,cellLoc="center",bbox=[0,0,1,1])
+        t.auto_set_font_size(False); t.set_fontsize(fs)
+        for (i,j),c in t.get_celld().items():
+            c.set_height((sat[i]+.45)/H)
+            if i==0: c.set_facecolor("#dbe8f5"); c.set_text_props(weight="bold")
+    return (f,(gen[0],0.21*H+.1))
+
+# ---------------------------------------------------------------- bu kazanıma özgü çizimler
+def gaz_cubuk():
+    kat=["Oksijen","Karbondioksit","Azot"]; s1=[21,0.04,78]; s2=[16,4,78]
+    def f(ax):
+        x=np.arange(3); w=.38
+        ax.bar(x-w/2,s1,w,color="#64b5f6",ec="k",label="Soluk alınan hava"); ax.bar(x+w/2,s2,w,color="#ffb74d",ec="k",label="Soluk verilen hava")
+        for i,(a,b) in enumerate(zip(s1,s2)):
+            ax.text(i-w/2,a+1.5,f"{a:g}".replace(".",","),ha="center",fontsize=9); ax.text(i+w/2,b+1.5,f"{b:g}".replace(".",","),ha="center",fontsize=9)
+        ax.set_xticks(x); ax.set_xticklabels(kat,fontsize=9.5); ax.set_ylabel("Havadaki oranı (yaklaşık %)",fontsize=9.5)
+        ax.set_ylim(0,95); ax.legend(fontsize=8.5,loc="upper left"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.4,3.0))
+
+def kosu_grafik():
+    x=list(range(0,25,2)); y=[14,14,15,30,38,40,40,39,28,20,16,15,14]
+    def f(ax):
+        ax.axvspan(5,15,color="#e0e0e0",zorder=0); ax.text(10,44.5,"Koşu",ha="center",fontsize=9.5,weight="bold")
+        ax.plot(x,y,"-o",c="#c62828",ms=4.5)
+        ax.set_xticks(x); ax.set_ylim(0,48); ax.set_xlabel("Zaman (dakika)",fontsize=9.5); ax.set_ylabel("Bir dakikadaki soluk sayısı",fontsize=9.5)
+        ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.6,3.0))
+
+def hacim_grafik():
+    t=np.linspace(0,20,400); v=2.75-0.25*np.cos(2*np.pi*t/5)
+    def f(ax):
+        ax.plot(t,v,c="#1565c0",lw=2); ax.set_xticks(range(0,21,2)); ax.set_yticks([2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1])
+        ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda a,_: f"{a:.1f}".replace(".",",")))
+        ax.set_ylim(2.4,3.1); ax.set_xlabel("Zaman (saniye)",fontsize=9.5); ax.set_ylabel("Akciğerlerdeki hava (L)",fontsize=9.5)
+        ax.grid(alpha=.35); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.6,2.9))
+
+def basinc_grafik():
+    t=np.linspace(0,5,300); p=np.where(t<=2,-np.sin(np.pi*t/2),np.sin(np.pi*(t-2)/3))
+    def f(ax):
+        ax.plot(t,p,c="#6a1b9a",lw=2); ax.axhline(0,c="k",lw=.9)
+        ax.set_xticks(range(0,6)); ax.set_yticks([-1,0,1]); ax.set_ylim(-1.35,1.35)
+        ax.set_xlabel("Zaman (saniye)",fontsize=9.5); ax.set_ylabel("Basınç farkı (birim)",fontsize=9.5)
+        ax.text(.05,.75,"Akciğer içi basınç\ndış ortamdan yüksek",fontsize=8,va="center",ha="left",color="#555")
+        ax.text(5.05,-.75,"Akciğer içi basınç\ndış ortamdan düşük",fontsize=8,va="center",ha="right",color="#555")
+        ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.6,2.9))
+
+def kilcal_grafik():
+    x=[0,1,2,3,4,5]; o2=[40,80,95,100,100,100]; co2=[46,42,40,40,40,40]
+    def f(ax):
+        ax.plot(x,o2,"-o",c="#c62828",label="Oksijen",ms=4.5); ax.plot(x,co2,"-s",c="#1565c0",label="Karbondioksit",ms=4.5)
+        ax.set_xticks(x); ax.set_xticklabels(["Başı","","","","","Sonu"],fontsize=9.5); ax.set_ylim(0,115)
+        ax.set_xlabel("Kılcal damar boyunca konum (kan soldan sağa akar)",fontsize=9.5); ax.set_ylabel("Kandaki miktar (temsilî birim)",fontsize=9.5)
+        ax.legend(fontsize=8.5,loc="center right"); ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.6,3.0))
+
+def derin_grafik():
+    t=np.linspace(0,24,600)
+    v=np.where(t<12,2.75-0.25*np.cos(2*np.pi*t/4),0)
+    d=(t>=12)&(t<16); v=np.where(d,2.5+2.0*np.sin(np.pi*(t-12)/4)**1,v)
+    e=(t>=16)&(t<20); v=np.where(e,2.5-1.2*np.sin(np.pi*(t-16)/4),v)
+    g=t>=20; v=np.where(g,2.75-0.25*np.cos(2*np.pi*(t-20)/4),v)
+    def f(ax):
+        ax.plot(t,v,c="#2e7d32",lw=2); ax.set_xticks(range(0,25,2)); ax.set_yticks(range(1,6))
+        ax.set_ylim(0.8,5); ax.set_xlabel("Zaman (saniye)",fontsize=9.5); ax.set_ylabel("Akciğerlerdeki hava (L)",fontsize=9.5)
+        ax.grid(alpha=.35); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.8,3.0))
+
 CIZ={
- "G01":S({"burun":"K","girtlak":"L","soluk_borusu":"M","akciger":"N"}),
- "G02":S({"soluk_borusu":"X"}),
- "G03":S({"brons":"1","bronscuk":"2","alveol":"3"}),
- "G04":S({"diyafram":"?"}),
- "G05":alveol_ciz(("X","Y")),
- "G06":alveol_ciz(oksuz=True),
- "G07":nefes_ciz(["al","ver"],["K","L"]),
- "G08":nefes_ciz(["ver"],["?"]),
- "G09":model_ciz(["cek","it"],["1","2"]),
- "G10":model_ciz(["cek"],["Lastik zar çekildi"]),
- "G11":cift_cubuk(["Oksijen","Karbondioksit"],[21,0.04],[16,4],"Alınan hava","Verilen hava","Gaz oranı (%)",renk=("#90caf9","#ef9a9a")),
- "G12":A(["Burun","Yutak","Gırtlak","?","Bronş","Bronşçuk","Alveol"],"#e3f2fd"),
- "G13":tablo(["Yapı","Görevi"],[["Burun","Havayı ısıtır, nemlendirir, temizler"],["Gırtlak","?"],["Alveol","Gaz değişimi"]],gen=(5.6,1.4)),
- "G14":cizgi([0,1,2,3,4,5],[[16,16,28,32,30,18]],["Dakikadaki soluk sayısı"],"Dakika (koşu: 2-4. dk)","Soluk/dk"),
- "G15":tablo(["Özellik","Soluk alma","Soluk verme"],[["Diyafram","Kasılır, düzleşir","?"],["Göğüs hacmi","Artar","Azalır"]],gen=(6.0,1.2)),
- "G16":A(["Diyafram kasılır","Göğüs boşluğu\ngenişler","?","Hava akciğerlere\ndolar"],"#e8f5e9"),
- "G17":tablo(["Analoji","Benzetilen yapı"],[["Ağacın dalları","?"],["Üzüm salkımındaki taneler","Alveoller"],["Körük","Akciğerler"]],gen=(5.4,1.4)),
- "G18":cubuk(["Burun\nkılları","Mukus","Kıkırdak\nhalkalar"],[1,1,0],"Havayı temizler (1: evet)",renk="#4db6ac",ylim=(0,1.3)),
- "G19":tablo(["Kan","Oksijen","Karbondioksit"],[["Alveole gelen","Az","Çok"],["Alveolden ayrılan","?","Az"]],gen=(5.4,1.0)),
- "G20":S({"burun":"Hava girişi","akciger":"Gaz değişimi organı"}),
- "G21":cubuk(["Burun","Yutak","Soluk\nborusu","Alveol"],[0,0,0,1],"Gaz değişimi yapılır (1: evet)",renk="#ba68c8",ylim=(0,1.3)),
- "G22":tablo(["Nefes alma","Doğru mu?"],[["Burundan, yavaş ve derin","?"],["Ağızdan, hızlı ve yüzeysel","?"]],gen=(5.4,1.0)),
- "G23":S({"yutak":"P","girtlak":"R"}),
- "G24":cizgi([1,2,3,4,5,6],[[3.0,3.3,3.6,3.9,4.2,4.5],[3.0,3.0,3.0,3.0,3.0,3.0]],["Nefes egzersizi yapan","Yapmayan"],"Ay","Akciğer kapasitesi (L, temsilî)"),
- "G25":S({"burun":"A","yutak":"B","brons":"C","diyafram":"D"}),
- "G26":tablo(["Deney","Kireç suyu (başta)","Kireç suyu (sonra)"],[["Pipetle nefes üflendi","Berrak","Bulanık"],["Pompayla oda havası verildi","Berrak","Berrak"]],gen=(6.4,1.2)),
- "G27":nefes_ciz(["al"],["Hıçkırık anı"]),
- "G28":model_ciz(["it"],["Eldiven bırakıldı"]),
- "G29":A(["Toz ve mikrop\nsoluk borusuna girer","Mukusa yapışır","?","Öksürük ile\ndışarı atılır"],"#fff3e0"),
- "G30":cubuk(["Dinlenme","Yürüyüş","Koşu"],[0.5,1.5,3.0],"Bir soluktaki hava (L, temsilî)",renk="#64b5f6",ylim=(0,3.5)),
- "G31":alveol_ciz(("1","2"),ad=False),
- "O1":S({"burun":"1","yutak":"2","girtlak":"3","soluk_borusu":"4","brons":"5","alveol":"6"}),
- "O2":alveol_ciz(("?","?")),
- "O3":nefes_ciz(["al","ver"],["1","2"]),
- "O4":cift_cubuk(["Oksijen","Karbondioksit"],[21,0.04],[16,4],"K havası","L havası","Gaz oranı (%)",renk=("#a5d6a7","#ffcc80")),
- "O5":model_ciz(["cek","it"],["K","L"]),
+ "P02":gaz_cubuk(),
+ "P04":yilan(["Burun","Gırtlak","Yutak","Soluk borusu","Bronşlar","Bronşçuklar","Alveoller"],sutun=4,gen=(6.0,2.0),w=12),
+ "P05":agac(["Gaz değişimi bronşlarda gerçekleşir.","Yutak, hem havanın hem besinin geçtiği yoldur.","Ses telleri gırtlakta bulunur.",
+             "Alveol duvarı tek kat hücreden oluşur.","Soluk borusunda kıkırdak halkalar vardır.","Soluk alırken diyafram gevşeyip kubbeleşir.",
+             "Burun, alınan havayı ısıtır ve nemlendirir."]),
+ "P07":tb(["Yapı","Kıkırdak desteği","Duvar yapısı","Gaz değişimi"],
+             [["Soluk borusu","Halka biçiminde var","Kalın, çok katlı","Olmaz"],["Bronş","Var","Kalın, çok katlı","Olmaz"],
+              ["Bronşçuk","Yok","İnce","Olmaz"],["Alveol","Yok","Tek kat hücre","Olur"]],gen=(5.6,2.0)),
+ "P09":kosu_grafik(),
+ "P10":tb(["Yapı","Benzetme","Gerekçe"],
+             [["Burun","Klima filtresi","Havayı süzer, ısıtır ve nemlendirir."],["Soluk borusu","Halkalı süpürge hortumu","Halkalar yolun kapanmasını önler."],
+              ["Alveol","Liman","Gazlar burada kan ile hava arasında yer değiştirir."],["Diyafram","Kapı","Yutkunurken soluk borusunun girişini kapatır."]],gen=(6.2,2.0)),
+ "P11":tb(["Malzeme","İçi boş mu?","Bükülünce yolu kapanır mı?","Hava geçirir mi?"],
+             [["Düz pipet","Evet","Evet, katlanıp kapanır","Evet"],["Halkalı spiral hortum","Evet","Hayır, açık kalır","Evet"],
+              ["Cam boru","Evet","Bükülemez, kırılır","Evet"],["Kumaş şerit","Hayır","İçinde yol yok","Hayır"]],gen=(6.0,2.0)),
+ "P13":tb(["Tüp","Kireç suyuna gönderilen hava","Süre","Gözlem"],
+             [["1","Pompayla oda havası","2 dakika","Berrak kaldı"],["2","Dinlenirken verilen soluk","2 dakika","Hafif bulanıklaştı"],
+              ["3","Merdiven çıktıktan hemen sonra verilen soluk","2 dakika","Çok bulanıklaştı"]],gen=(6.2,1.7)),
+ "P15":kartlar([("1","Hava burun ve ağızdan akciğerlere dolar."),("2","Diyafram kasılıp düzleşir ve aşağı iner."),
+                ("3","Akciğerlerdeki basınç dış ortamın basıncından düşük olur."),("4","Göğüs boşluğunun hacmi artar.")],gen=(6.0,2.2),w=30),
+ "P17":hacim_grafik(),
+ "P18":solunum_sema({"yutak":"K","girtlak":"L","soluk_borusu":"M","bronscuk":"N","diyafram":"P"}),
+ "P20":tb(["Kan örneği","Oksijen (birim)","Karbondioksit (birim)"],
+             [["Akciğere gelen kan (dinlenme)","15","52"],["Akciğerden ayrılan kan (dinlenme)","20","48"],
+              ["Koşan bir kişinin bacak kasından dönen kan","12","56"]],gen=(5.6,1.6)),
+ "P23":tb(["Öğrenci","Normal (cm)","Derin soluk aldıktan sonra (cm)","Derin soluk verdikten sonra (cm)"],
+             [["Ali","72","77","70"],["Berk","75","79","73"],["Can","70","76","67"],["Duru","68","72","66"]],gen=(6.0,1.9)),
+ "P24":tb(["No","İfade","Kaan'ın cevabı"],
+             [["1","Soluk borusu akciğerlere girerken iki bronşa ayrılır.","D"],["2","Soluk verirken kaburgalar yukarı ve dışa doğru hareket eder.","D"],
+              ["3","Yutak, burun ve ağız boşluğunun arkasındaki ortak yoldur.","D"],["4","Bronşçukların ucunda alveoller bulunur.","Y"],
+              ["5","Ses telleri soluk borusunun içinde bulunur.","Y"]],gen=(6.0,2.3)),
+ "P26":tb(["Teknik","Dakikadaki soluk sayısı","Bir solukta alınan hava (L)","Omuz hareketi"],
+             [["Göğüsten hızlı nefes","20","0,4","Belirgin"],["Diyafram nefesi","8","0,9","Çok az"],["Ağızdan kesik nefes","24","0,3","Belirgin"]],gen=(6.0,1.6)),
+ "P29":basinc_grafik(),
+ "P30":cubuk(["Dış ortam","Yutak","Soluk borusu","Alveol"],[-5,25,32,37],"Havanın sıcaklığı (°C)",renk="#ef9a9a",ylim=(-10,42),yatay=0),
+ "P32":tb(["Deneme","Lastik zarın çekildiği mesafe (cm)","Balonların çapı (cm)"],
+             [["1","0","3"],["2","1","4"],["3","2","5,5"],["4","3","7"]],gen=(5.0,1.9)),
+ "P36":kilcal_grafik(),
+ "P37":harita({"bu":(1.0,5.2,"Burun",False),"K":(4.0,5.2,"K",True),"be":(4.0,3.1,"Besin",False),"L":(7.0,5.2,"L",True),
+               "sb":(9.0,3.6,"Soluk\nborusu",False),"br":(6.6,2.0,"Bronşçuk",False),"M":(3.4,1.0,"M",True),"kd":(0.8,1.0,"Kılcal\ndamar",False)},
+              [("bu","K","ısıtılmış hava"),("be","K","lokma"),("K","L","yalnız hava"),("L","sb",""),("sb","br","dallanır"),("br","M","ucunda"),("M","kd","O₂ verir")],
+              gen=(6.0,3.4),xlim=(-.2,10.2),ylim=(.2,6)),
+ # OYSS
+ "P39":tb(["Kişi","Kireç suyuna gönderilen hava","Bulanıklaşma süresi"],
+             [["Pompa","Oda havası","10 dakikada değişmedi"],["Selin","Dinlenirken verilen soluk","90 saniye"],
+              ["Selin","20 kez çömelip kalktıktan sonra verilen soluk","45 saniye"]],gen=(5.8,1.6)),
+ "P41":derin_grafik(),
+ "P42":tb(["Yapı","Kıkırdak var","Gaz değişimi olur","Hava ile besinin ortak yolu","Ses telleri bulunur"],
+             [["Yutak","✗","✗","✓","✗"],["Gırtlak","✓","✗","✗","✗"],["Soluk borusu","✓","✓","✗","✗"],["Alveol","✗","✓","✗","✗"]],gen=(6.0,1.9)),
+ "P43":yilan(["Burun: havayı ısıtır ve nemlendirir","Gırtlak: hava ile besinin ortak yolu","Yutak: ses tellerini taşır",
+               "Soluk borusu: kıkırdak halkalarla desteklenir","Alveol: gaz değişimi burada olur","Bronş: soluk borusundan ayrılıp akciğere girer"],
+              sutun=3,gen=(6.2,2.4),w=17,fs=8.6,fc="#fff8e1",ec="#f57f17"),
+ "P47":cubuk(["İnsan derisi","Sınıf tabanı","Alveollerin\ntoplam yüzeyi","Voleybol sahası"],[2,60,70,162],"Yüzey alanı (m²)",renk="#a5d6a7",ylim=(0,185)),
 }
+
+# ---------------------------------------------------------------- Gemini istemleri
+_MOD="a classroom lung model made from a clear plastic bottle with its bottom cut off: a Y-shaped plastic straw goes down through a rubber stopper in the bottle's neck, the single stem sticks out above the stopper, and each of the two lower arms ends inside the bottle in one small pink balloon; a stretchy rubber sheet (cut from a glove) is tied tightly over the open bottom of the bottle, with a small knob of rubber in its centre to pull or push it"
+_ISARET="Markers are small solid dark-grey geometric symbols (star, triangle, circle, square), each placed outside the object with a thin dark-grey leader line whose end touches the part; use each symbol only once."
+_GOVDE="a simple front-view textbook schematic of the human respiratory system inside a light-grey clothed upper-body outline (head in side-profile is not needed; head shown from the front as a plain outline): nasal cavity, mouth, pharynx behind them, larynx at the top of the neck, trachea with visible horizontal cartilage rings going down the middle, splitting into two bronchi entering two pink lungs, thin branching bronchioles drawn inside the lungs, and a dome-shaped diaphragm muscle under the lungs"
+GEM={
+ "P01":("Single scene on a plain white table, front view: "+_MOD+". The rubber sheet is flat (neutral). No hands, no people. "+_ISARET+" Place a star on the upper left pointing at the single straw stem above the stopper; a triangle on the right pointing at the RIGHT balloon; a circle at the lower left pointing at the rubber sheet stretched over the bottom; a square on the left pointing at the middle of the bottle's side wall. No text, letters or numbers.",[]),
+ "P03":("Four equal square panels in one row, thin grey borders, same simple textbook diagram style, all four structures drawn at about the same display size (not to scale). Panel 1: the inside of a lung shown as a pale pink outline with a branching tree of tubes inside: two medium tubes dividing into many thinner and thinner tubes. Panel 2: a front view of the larynx: a short wide tube made of light cartilage plates, with a leaf-shaped flap on top, and a small round window cut in the front showing two pale vocal folds inside. Panel 3: a tiny cluster of round air sacs like a bunch of grapes at the end of one thin tube, each sac wrapped in a fine red-and-blue net of capillaries. Panel 4: a side-view cross-section of the nose: the nasal cavity with curled shelves on its side wall, many tiny hairs at the nostril entrance, a thin moist lining. No text, letters or numbers; leave an empty band under the panels.",["K","L","M","N"]),
+ "P06":("Single magnified textbook schematic: one round alveolus (thin-walled pink air sac) attached at its top to the end of a thin air tube. A single capillary wraps around the lower half of the alveolus like a U-shaped band. Blood enters the capillary at its LEFT end and leaves at its RIGHT end: draw one short thick dark arrow beside the left end pointing INTO the capillary and one beside the right end pointing OUT of it. The left half of the capillary is filled with dark purplish-red colour, the right half with bright red colour (two flat colours, no gradient), with a few tiny round red blood cells inside. "+_ISARET+" Place a star at the far left end of the capillary and a triangle at the far right end of the capillary. No text, letters, numbers or gas symbols.",[]),
+ "P08":("Single scene on a plain white table, front view: "+_MOD+". The rubber sheet is flat (neutral). On the side wall of the bottle, halfway between the stopper and the rubber sheet, there is one clearly visible round hole about the size of a fingertip, open to the outside air, with nothing covering it; the balloons themselves are whole and undamaged. No hands, no people. No text, letters or numbers.",[]),
+ "P12":("Single scene on a lab bench, front view. Two identical clear test tubes stand side by side in a wooden rack; both are filled to exactly the SAME height with clear colourless liquid. Left tube: a thin rubber hose from a small hand-squeezed rubber air pump bulb lying on the bench dips to the bottom of the liquid, small bubbles rise. Right tube: a middle-school boy in a plain school shirt, seen from the side, blows gently through a long straw that dips to the bottom of the liquid; small bubbles of the same size rise. A simple stopwatch lies on the bench between the tubes. No text, letters or numbers; leave an empty band under the image.",["1. tüp","2. tüp"]),
+ "P14":("Two equal panels side by side, same scene in both: a middle-school girl in a plain long-sleeved school tracksuit lies on her back on a blue gym mat, side view, eyes closed, one closed hardback book resting flat on her belly. A thin dashed horizontal reference line runs across BOTH panels at exactly the same height. Panel 1: her belly is clearly raised and the book sits ABOVE the dashed line; her chest and shoulders are relaxed. Panel 2: her belly is flat and the book sits clearly BELOW the dashed line. Everything else identical. No arrows. No text, letters or numbers; leave an empty band under the panels.",["1. an","2. an"]),
+ "P16":("Single magnified textbook schematic of a short vertical piece of the trachea cut lengthwise so its inner surface is visible. At the TOP end, draw a small simple larynx shape (the throat side); at the BOTTOM end, the tube splits into two short bronchi (the lung side). The inner wall is lined with many tiny hair-like cilia. On top of the cilia lies a thin, sticky, pale-yellow mucus layer in which several small dark dust and soot particles are trapped. Along the mucus layer, draw five small dark arrows, ALL pointing UPWARD toward the larynx end. No text, letters or numbers.",[]),
+ "P19":("Two equal panels side by side, textbook side-view schematic of the human chest shown isolated (no skin, no face): the rib cage drawn as curved rib bars attached to the backbone, two pink lungs inside, and the diaphragm drawn as a thick reddish-brown muscle band under the lungs. Panel 1: the ribs are raised upward and outward, the diaphragm is flattened and LOW, the lungs are large. Panel 2: the ribs are lowered downward and inward, the diaphragm is a high dome, the lungs are smaller. Same scale in both panels. No arrows of any kind. No text, letters or numbers; leave an empty band under the panels.",["1. an","2. an"]),
+ "P21":("Two equal panels side by side. Left panel: a bunch of green grapes hanging from a main stalk, with clearly visible thin branching stalks ending in round grapes. Right panel: a magnified textbook schematic of the end of a thin air tube inside the lung that branches into thinner tubes, each ending in a cluster of tiny round air sacs. "+_ISARET+" Only in the LEFT panel: place a star pointing at ONE single grape and a triangle pointing at ONE thin branching stalk. No markers in the right panel. No text, letters or numbers.",[]),
+ "P22":("Single textbook schematic of a horizontal cross-section of the human neck seen from above, isolated organs only (no skin details): in the FRONT, the trachea as a round open air tube surrounded by a C-shaped light-blue cartilage ring whose OPEN gap faces BACKWARD, the gap closed by a thin soft pink muscle band; directly BEHIND it, the oesophagus as a soft pink tube containing one round brown food bolus that bulges the oesophagus slightly forward against the soft gap of the trachea; the backbone further behind. "+_ISARET+" Place a star pointing at the C-shaped cartilage ring and a triangle pointing at the oesophagus. No text, letters or numbers.",[]),
+ "P25":("Single textbook side-view midline schematic of the head and neck, isolated (simple outline, no realistic skin): nasal cavity, mouth with tongue, pharynx behind them, the entrance of the larynx in front at the top of the neck, and the oesophagus behind the trachea. A small flap at the larynx entrance is folded DOWN and covers the opening of the larynx. A round brown food bolus is shown passing down the pharynx into the oesophagus, behind the closed flap. "+_ISARET+" Place a star pointing at the folded flap. No text, letters or numbers.",[]),
+ "P27":("Single image: "+_GOVDE+". On the right side add a magnified circle showing a cluster of alveoli wrapped in capillaries, connected by a thin line to the end of a bronchiole in the right lung. "+_ISARET+" Place a star pointing at the alveoli cluster inside the magnified circle, a triangle pointing at the larynx, a circle pointing at the RIGHT main bronchus, and a square pointing at the nasal cavity. No text, letters or numbers.",[]),
+ "P28":("Two equal panels side by side on a plain white background, each showing the same "+_MOD+". Panel 1: the rubber sheet is pushed UP into the bottle by a finger and both balloons are small and wrinkled. Panel 2: the rubber sheet is pulled DOWN by a hand holding its knob and both balloons are clearly inflated and round. Only hands, no other body parts. No arrows. No text, letters or numbers; leave an empty band under the panels.",["1. durum","2. durum"]),
+ "P31":("Two equal panels side by side, each showing the same traditional hand bellows (two wooden boards with handles joined by a pleated leather side, a metal nozzle at the front) held by two hands. Panel 1: the handles are pulled APART, the leather pleats are stretched and the bellows is wide open. Panel 2: the handles are pressed TOGETHER and the bellows is flat; a few short curved lines at the nozzle tip show air leaving. No people other than hands. No text, letters or numbers; leave an empty band under the panels.",["1. durum","2. durum"]),
+ "P33":("Two equal panels side by side on a plain white table. Panel 1: a grey ribbed (spiral-reinforced) vacuum-cleaner hose bent into a U shape; at the bend its round cross-section stays fully open; a small cross-section view of the bend is shown as a round open ring. Panel 2: a soft thin transparent plastic tube of the same diameter bent into the same U shape; at the bend it is pinched and collapsed flat; its small cross-section view at the bend is a flat closed slit. No people. No text, letters or numbers; leave an empty band under the panels.",["1. hortum","2. hortum"]),
+ "P34":("Three equal panels side by side, each showing one middle-school student in plain school clothes sitting on a classroom chair at a desk, side view, during a breathing exercise. Panel 1 (a girl): sits upright with a straight back, feet flat on the floor, mouth closed, one hand resting on her belly, belly slightly rounded, shoulders relaxed and low. Panel 2 (a boy): hunched forward over the desk, back curved, mouth wide open, shoulders clearly raised up toward the ears. Panel 3 (a girl): slumped back in the chair, head bent down looking at a phone in her lap, mouth open. No text, letters or numbers; leave an empty band under the panels.",["Lale","Okan","Pınar"]),
+ "P35":("Three equal circular microscope-style fields of view side by side, each with a thin black ring edge and a very light background, schematic textbook style. Field 1: cross-section of a WIDE tube with a thick wall that contains a C-shaped light-blue cartilage piece, and an inner lining covered with tiny hair-like cilia. Field 2: cross-section of a NARROW tube with a thin muscular pink wall, no cartilage at all, no cilia. Field 3: one tiny round air sac whose wall is a single very thin layer of flat cells, tightly surrounded by several small capillaries containing red blood cells. No text, letters or numbers; leave an empty band under the fields.",["K","L","M"]),
+ # OYSS
+ "P38":("Single image: "+_GOVDE+". "+_ISARET+" Place a star pointing at the nasal cavity, a triangle pointing at the larynx, a circle pointing at the trachea (at its cartilage rings), and a square pointing at the diaphragm. No text, letters or numbers.",[]),
+ "P40":("Two equal panels side by side on a plain white background, each showing the same "+_MOD+". Panel 1: the rubber sheet is flat and both balloons are small. Panel 2: the rubber sheet is pulled DOWN by a hand holding its knob and both balloons are clearly inflated. Only a hand, no other body parts. No arrows. No text, letters or numbers; leave an empty band under the panels.",["1. durum","2. durum"]),
+ "P44":("Two equal panels side by side, side view of the same standing middle-school boy in a plain t-shirt, singing in a school choir pose with hands relaxed. Panel 1: his shoulders are raised high toward his ears and his upper chest is puffed up, while his belly is flat and pulled in. Panel 2: his shoulders are low and relaxed, his chest is calm, and his belly is visibly expanded forward. A faint dashed outline of the dome-shaped diaphragm is NOT shown. No arrows. No text, letters or numbers; leave an empty band under the panels.",["1. duruş","2. duruş"]),
+ "P45":("Single magnified textbook side-view cross-section of the human nasal cavity, isolated (simple outline of the nose and face profile only): many short hairs at the nostril entrance; a moist pale-yellow mucus lining along the inner walls with a few dark dust particles stuck to it; a dense network of thin red blood vessels drawn just under the lining of the curled shelves on the side wall; a wavy arrow of incoming air entering from the nostril. "+_ISARET+" Place a star pointing at the hairs at the nostril entrance, a triangle pointing at the mucus lining with trapped dust, and a circle pointing at the network of blood vessels under the lining. No text, letters or numbers.",[]),
+ "P46":("Single magnified textbook schematic: one round thin-walled alveolus attached at the top to a thin air tube, with a capillary wrapped closely around its lower half, red blood cells inside. Two kinds of small coloured balls show gas movement across the thin wall: a group of small ORANGE balls with short arrows moving from the air inside the alveolus INTO the capillary, and a group of small GREY balls with short arrows moving from the capillary INTO the alveolus. "+_ISARET+" Place a star pointing at the orange balls and a triangle pointing at the grey balls. No text, letters, numbers or chemical symbols.",[]),
+ "P48":("Two equal panels side by side, each a textbook schematic top view looking down into the larynx: a round opening framed by light cartilage, with two pale vocal folds running from front to back. Panel 1: the two vocal folds are spread wide apart in a V shape, leaving a large triangular dark opening between them. Panel 2: the two vocal folds are pressed close together, leaving only a very thin slit, and a few short wavy vibration lines are drawn along their edges. No text, letters or numbers; leave an empty band under the panels.",["1. görünüm","2. görünüm"]),
+}
+
+# ---------------------------------------------------------------- TEST
 T=[]
 def t(**k): T.append(k)
-t(tip="organlar",kalip="görselli",z="kolay",g="G01",k="Şekilde solunum sisteminin bazı yapı ve organları harflerle gösterilmiştir.\n\n**Gaz değişiminin gerçekleştiği organ hangi harfle gösterilmiştir?**",s=["N","K","L","M"],cel=[None,"Burun.","Gırtlak.","Soluk borusu."],coz="Akciğer.")
-t(tip="soluk borusu",kalip="görselli",z="orta",g="G02",k="Şekilde X ile gösterilen yapının duvarında kıkırdak halkalar bulunur.\n\n**Bu halkaların görevi hangisidir?**",s=["Borunun kapanmasını önleyerek hava geçişini sürekli kılmak","Gaz değişimi yapmak","Ses oluşturmak","Besinleri mideye iletmek"],cel=[None,"Alveol.","Gırtlak.","Yemek borusu."],coz="Açık tutar.")
-t(tip="bronş-alveol",kalip="görselli",z="orta",g="G03",k="Şekilde akciğer içindeki yapılar numaralarla gösterilmiştir.\n\n**1, 2 ve 3 numaralı yapılar sırasıyla hangisidir?**",s=["Bronş, bronşçuk, alveol","Alveol, bronş, bronşçuk","Bronşçuk, alveol, bronş","Soluk borusu, alveol, bronş"],cel=[None,"Ters.","Karışık.","1 bronş."],coz="Dallanma sırası.")
-t(tip="diyafram",kalip="görselli",z="kolay",g="G04",k="Şekilde göğüs boşluğunu karın boşluğundan ayıran kas \"?\" ile gösterilmiştir.\n\n**Bu yapı hangisidir?**",s=["Diyafram","Alveol","Gırtlak","Bronş"],cel=[None,"Akciğerde.","Boyunda.","Akciğerde."],coz="Diyafram.")
-t(tip="gaz değişimi",kalip="görselli",z="orta",g="G05",k="Şekilde bir alveol ve çevresindeki kılcal damar gösterilmiştir. X alveolden kana, Y kandan alveole geçen gazdır.\n\n**X ve Y hangisidir?**",s=["X: Oksijen, Y: Karbondioksit","X: Karbondioksit, Y: Oksijen","X: Azot, Y: Oksijen","X: Su buharı, Y: Azot"],cel=[None,"Ters.","Y yanlış.","İlgisiz."],coz="O₂ kana geçer.")
-t(tip="gaz değişimi",kalip="görselli",z="zor",g="G06",k="Şekilde alveol ve kılcal damar gösterilmiştir. Alveol duvarı tek kat hücreden oluşur ve çevresi kılcal damar ağıyla sarılıdır.\n\n**Bu yapısal özelliklerin ortak yararı hangisidir?**",s=["Gazların alveol ile kan arasında hızlı ve kolay geçişini sağlamak","Havayı ısıtmak","Ses oluşturmak","Besinleri sindirmek"],cel=[None,"Burun.","Gırtlak.","Sindirim."],coz="Kolay difüzyon.")
-t(tip="soluk alma-verme",kalip="görselli",z="orta",g="G07",k="Şekilde solunumun iki evresinde göğüs kafesi, akciğer ve diyaframın durumu gösterilmiştir.\n\n**K ve L evreleri hangisidir?**",s=["K: Soluk alma, L: Soluk verme","K: Soluk verme, L: Soluk alma","İkisi de soluk alma","İkisi de soluk verme"],cel=[None,"Ters.","L'de hava çıkıyor.","K'de hava giriyor."],coz="K: diyafram düz, akciğer büyük.")
-t(tip="soluk alma-verme",kalip="görselli",z="zor",g="G08",k="Şekilde solunumun bir evresi gösterilmiştir.\n\n**Bu evrede gerçekleşen olaylarla ilgili hangisi doğrudur?**",s=["Diyafram gevşeyip kubbeleşir, göğüs hacmi azalır ve hava dışarı çıkar.","Diyafram kasılıp düzleşir, hava içeri girer.","Göğüs hacmi artar.","Kaburgalar yukarı ve dışa doğru hareket eder."],cel=[None,"Alma.","Alma.","Alma."],coz="Soluk verme.")
-t(tip="model",kalip="görselli",z="orta",g="G09",k="Şekilde solunum sistemi modeli verilmiştir. Balonlar akciğerleri, alttaki lastik zar diyaframı temsil eder.\n\n**1 ve 2 numaralı durumlar hangi olayı modellemektedir?**",s=["1: Soluk alma, 2: Soluk verme","1: Soluk verme, 2: Soluk alma","İkisi de soluk alma","İkisi de soluk verme"],cel=[None,"Ters.","2'de balon küçük.","1'de balon büyük."],coz="Zar çekilince balon şişer.")
-t(tip="model",kalip="görselli",z="zor",g="G10",k="Şekildeki modelde lastik zar aşağı çekildiğinde balonlar şişmiştir.\n\n**Bu gözlem soluk alma ile ilgili hangi açıklamayı destekler?**",s=["Diyaframın aşağı inmesi göğüs boşluğunun hacmini artırır ve hava akciğerlere dolar.","Diyafram yukarı çıkınca hava girer.","Hava girişinin diyaframla ilgisi yoktur.","Akciğerler kendi kaslarıyla şişer."],cel=[None,"Ters.","İlgili.","Kası yok."],coz="Hacim artışı.")
-t(tip="gaz değişimi",kalip="grafikli",z="orta",g="G11",k="Grafikte solunumda alınan ve verilen havadaki oksijen ve karbondioksit oranları verilmiştir.\n\n**Grafiğe göre hangisi söylenebilir?**",s=["Verilen havada oksijen azalmış, karbondioksit artmıştır.","Verilen havada oksijen artmıştır.","İki havanın gaz oranları aynıdır.","Verilen havada karbondioksit azalmıştır."],cel=[None,"Azalmış.","Farklı.","Artmış."],coz="O₂ 21→16, CO₂ 0,04→4.")
-t(tip="organlar",kalip="görselli",z="kolay",g="G12",k="Şemada havanın vücuda girerken izlediği yol verilmiştir.\n\n**Soru işareti yerine hangisi gelmelidir?**",s=["Soluk borusu","Yemek borusu","Mide","Diyafram"],cel=[None,"Sindirim.","Sindirim.","Kas."],coz="Soluk borusu.")
-t(tip="organlar",kalip="görselli",z="kolay",g="G13",k="Tabloda solunum sisteminin bazı yapıları ve görevleri verilmiştir.\n\n**Soru işareti yerine hangisi gelmelidir?**",s=["Ses tellerini taşır, sesin oluşmasını sağlar.","Gaz değişimi yapar.","Havayı akciğerlere dağıtır.","Göğüs boşluğunu karından ayırır."],cel=[None,"Alveol.","Bronş.","Diyafram."],coz="Ses telleri.")
-t(tip="soluk alma-verme",kalip="grafikli",z="orta",g="G14",k="Grafikte koşan bir öğrencinin dakikadaki soluk sayısı verilmiştir.\n\n**Koşu sırasında soluk sayısının artmasının nedeni hangisidir?**",s=["Kasların artan oksijen ihtiyacını karşılamak ve fazla karbondioksiti atmak","Akciğerlerin dinlenmesi","Oksijen ihtiyacının azalması","Diyaframın çalışmayı bırakması"],cel=[None,"Ters.","Artar.","Çalışır."],coz="O₂ ihtiyacı.")
-t(tip="diyafram",kalip="görselli",z="kolay",g="G15",k="Tabloda soluk alma ve verme sırasında bazı değişimler verilmiştir.\n\n**Soru işareti yerine hangisi gelmelidir?**",s=["Gevşer, kubbeleşir","Kasılır, düzleşir","Hiç değişmez","Kaybolur"],cel=[None,"Alma.","Değişir.","Yanlış."],coz="Verme.")
-t(tip="soluk alma-verme",kalip="görselli",z="orta",g="G16",k="Şemada soluk alma sırasında gerçekleşen olaylar verilmiştir.\n\n**Soru işareti yerine hangisi gelmelidir?**",s=["Akciğerlerdeki basınç dış ortamdan düşük olur","Akciğerlerdeki basınç artar","Diyafram gevşer","Kaburgalar aşağı iner"],cel=[None,"Verme.","Verme.","Verme."],coz="Basınç farkı.")
-t(tip="analoji",kalip="görselli",z="kolay",g="G17",k="Tabloda solunum sistemi yapılarıyla ilgili analojiler verilmiştir.\n\n**Soru işareti yerine hangisi gelmelidir?**",s=["Bronş ve bronşçuklar","Burun","Gırtlak","Diyafram"],cel=[None,"Dallanmaz.","Dallanmaz.","Kas."],coz="Dallanma.")
-t(tip="burun",kalip="grafikli",z="orta",g="G18",k="Grafikte solunum yolundaki bazı yapıların havayı temizleyip temizlemediği gösterilmiştir.\n\n**Kıkırdak halkaların temizleme görevi yapmamasının nedeni hangisidir?**",s=["Görevleri soluk borusunun kapanmasını önlemektir.","Gaz değişimi yaparlar.","Ses oluştururlar.","Besin taşırlar."],cel=[None,"Alveol.","Gırtlak.","Yemek borusu."],coz="Destek.")
-t(tip="gaz değişimi",kalip="görselli",z="zor",g="G19",k="Tabloda alveole gelen ve alveolden ayrılan kanın gaz içeriği verilmiştir.\n\n**Soru işareti yerine hangisi gelmelidir ve nedeni nedir?**",s=["Çok; alveoldeki oksijen kana geçmiştir.","Az; kan oksijen vermiştir.","Az; alveolde gaz değişimi olmaz.","Çok; karbondioksit oksijene dönüşmüştür."],cel=[None,"Ters.","Olur.","Dönüşmez."],coz="O₂ alınır.")
-t(tip="organlar",kalip="görselli",z="kolay",g="G20",k="Şekilde solunum sisteminin iki organı ve görevleri etiketlenmiştir.\n\n**Hava girişinden gaz değişimi organına kadar olan yolla ilgili hangisi doğrudur?**",s=["Hava burundan girip soluk yolu boyunca akciğerlere ulaşır.","Hava önce akciğere sonra buruna gider.","Hava yemek borusundan geçer.","Hava doğrudan kana karışır."],cel=[None,"Ters.","Sindirim.","Alveolde."],coz="Burun→akciğer.")
-t(tip="gaz değişimi",kalip="grafikli",z="kolay",g="G21",k="Grafikte solunum sisteminin bazı yapılarında gaz değişimi yapılıp yapılmadığı gösterilmiştir.\n\n**Gaz değişimi hangi yapıda gerçekleşir?**",s=["Alveol","Burun","Yutak","Soluk borusu"],cel=[None,"0.","0.","0."],coz="1.")
-t(tip="doğru nefes",kalip="görselli",z="orta",g="G22",k="Tabloda iki nefes alma biçimi verilmiştir.\n\n**Tablodaki soru işaretlerine sırasıyla hangisi gelmelidir?**",s=["Evet, Hayır","Hayır, Evet","Evet, Evet","Hayır, Hayır"],cel=[None,"Ters.","İkincisi yanlış.","Birincisi doğru."],coz="Burundan, derin.")
-t(tip="organlar",kalip="görselli",z="zor",g="G23",k="Şekilde P ve R ile iki yapı gösterilmiştir. P hem havanın hem besinin geçtiği ortak yoldur; R'nin girişindeki kapak yutkunurken kapanır.\n\n**P ve R ile R'deki kapağın görevi hangisidir?**",s=["P: Yutak, R: Gırtlak; kapak besinlerin soluk borusuna kaçmasını önler.","P: Gırtlak, R: Yutak; kapak sesi oluşturur.","P: Yutak, R: Gırtlak; kapak havayı ısıtır.","P: Burun, R: Bronş; kapak gaz değişimi yapar."],cel=[None,"Ters.","Burun ısıtır.","Yanlış."],coz="Gırtlak kapağı.")
-t(tip="doğru nefes",kalip="grafikli",z="orta",g="G24",k="Grafikte düzenli nefes egzersizi yapan ve yapmayan iki öğrencinin akciğer kapasiteleri verilmiştir.\n\n**Grafiğe göre hangisi söylenebilir?**",s=["Düzenli nefes egzersizi akciğer kapasitesini artırmıştır.","Egzersiz kapasiteyi azaltmıştır.","Egzersiz yapmayanın kapasitesi artmıştır.","İki öğrencinin kapasitesi her ay eşittir."],cel=[None,"Artmış.","Sabit.","Ayrışmış."],coz="3,0→4,5.")
-t(tip="burun",kalip="bağlam",z="kolay",g=None,k="Burun boşluğunda kıllar, mukus salgılayan hücreler ve çok sayıda kılcal damar bulunur.\n\n**Bu yapılar sayesinde havaya ne olur?**",s=["Temizlenir, nemlendirilir ve ısıtılır.","Oksijeni kana verilir.","Ses oluşturulur.","Karbondioksite dönüştürülür."],cel=[None,"Alveol.","Gırtlak.","Dönüşmez."],coz="Temizleme, nemlendirme, ısıtma.")
-t(tip="doğru nefes",kalip="bağlam",z="kolay",g=None,k="Öğretmen, soğuk ve tozlu bir havada ağızdan değil burundan nefes alınmasını önermiştir.\n\n**Bu önerinin nedeni hangisidir?**",s=["Burun havayı ısıtıp temizlediği için akciğerler korunur.","Ağız daha çok oksijen alır.","Burun gaz değişimi yapar.","Ağızdan nefes almak imkânsızdır."],cel=[None,"Değil.","Alveol.","Mümkün."],coz="Koruma.")
-t(tip="organlar",kalip="öncüllü",z="orta",g=None,k="Solunum sistemiyle ilgili şu ifadeler veriliyor:\n\nI. Soluk borusu akciğerlere girerken bronşlara ayrılır.\nII. Gaz değişimi bronşlarda gerçekleşir.\nIII. Gırtlakta ses telleri bulunur.\n\n**İfadelerden hangileri doğrudur?**",s=["I ve III","Yalnız II","I ve II","I, II ve III"],cel=[None,"Alveolde.","II yanlış.","II yanlış."],coz="Gaz değişimi alveolde.")
-t(tip="bronş-alveol",kalip="bağlam",z="zor",g=None,k="Bir yetişkinin akciğerlerinde yaklaşık 300 milyon alveol bulunur ve bunların toplam yüzeyi bir tenis kortunun yarısı kadardır.\n\n**Bu özelliğin solunuma katkısı hangisidir?**",s=["Geniş yüzey alanı sayesinde birim zamanda çok miktarda gaz değişimi yapılabilir.","Havanın ısıtılmasını sağlar.","Akciğerlerin ağırlaşmasını sağlar.","Ses tellerinin titreşmesini sağlar."],cel=[None,"Burun.","İlgisiz.","Gırtlak."],coz="Yüzey alanı.")
-t(tip="analoji",kalip="uzun şıklı",z="orta",g=None,k="Bir öğrenci akciğerleri bir körüğe benzetmektedir.\n\n**Bu analojinin en doğru açıklaması hangisidir?**",s=["Körük genişleyince içine hava dolar, daralınca hava çıkar; akciğerler de göğüs hacmi arttığında hava alır, azaldığında verir.","Körük gaz değişimi yaptığı için akciğere benzer.","Körüğün içinde alveoller olduğu için akciğere benzer.","Körük ses çıkardığı için gırtlağa benzer."],cel=[None,"Yapmaz.","Yok.","Akciğer analojisi."],coz="Hacim-hava ilişkisi.")
-t(tip="soluk alma-verme",kalip="öncüllü",z="orta",g=None,k="Soluk alma sırasında gerçekleşen olaylarla ilgili:\n\nI. Diyafram kasılarak aşağı iner.\nII. Kaburgalar yukarı ve dışa doğru hareket eder.\nIII. Göğüs boşluğunun hacmi azalır.\n\n**Hangileri doğrudur?**",s=["I ve II","Yalnız III","II ve III","I, II ve III"],cel=[None,"Artar.","III yanlış.","III yanlış."],coz="Hacim artar.")
-t(tip="soluk borusu",kalip="görselli",z="orta",g="G29",k="Şemada soluk borusunun havayı temizleme süreci verilmiştir.\n\n**Soru işareti yerine hangisi gelmelidir?**",s=["Siller mukusu yukarı, gırtlağa doğru taşır","Mukus alveollere iner","Toz kana karışır","Siller tozu akciğere iter"],cel=[None,"Yanlış.","Yanlış.","Ters yön."],coz="Temizleme.")
-t(tip="doğru nefes",kalip="uzun şıklı",z="zor",g=None,k="Bir yüzücü yarıştan önce burnundan yavaşça derin nefes alıp karnının şiştiğini, sonra ağzından yavaşça nefes verdiğini hissediyor.\n\n**Bu nefes tekniğiyle ilgili en doğru açıklama hangisidir?**",s=["Diyaframın etkin kullanıldığı derin nefes, akciğerlere daha fazla hava girmesini sağlar.","Karnın şişmesi havanın mideye girdiğini gösterir.","Hızlı ve yüzeysel nefes daha çok oksijen sağlar.","Burundan nefes almak akciğer kapasitesini azaltır."],cel=[None,"Diyafram iner.","Ters.","Ters."],coz="Diyafram nefesi.")
-t(tip="gaz değişimi",kalip="görselli",z="orta",g="G26",k="Tabloda kireç suyuyla yapılan iki deneyin sonuçları verilmiştir. Kireç suyu karbondioksitle bulanıklaşır.\n\n**Deney sonuçlarına göre hangisi söylenebilir?**",s=["Verilen havadaki karbondioksit oranı oda havasından fazladır.","Verilen havada hiç gaz yoktur.","Verilen hava saf oksijendir.","Oda havasında karbondioksit daha fazladır."],cel=[None,"Var.","Değil.","Ters."],coz="CO₂ atılır.")
-t(tip="diyafram",kalip="görselli",z="orta",g="G27",k="Hıçkırık, diyaframın istemsiz ve ani kasılmasıyla oluşur. Şekilde hıçkırık anındaki durum gösterilmiştir.\n\n**Bu bilgiye göre diyaframın kasılması neye yol açar?**",s=["Göğüs hacminin artmasına ve havanın içeri girmesine","Havanın dışarı atılmasına","Göğüs hacminin azalmasına","Ses tellerinin kopmasına"],cel=[None,"Verme.","Ters.","Yanlış."],coz="Kasılma = alma.")
-t(tip="organlar",kalip="uzun şıklı",z="kolay",g=None,k="Bir öğrenci solunum sistemi maketi hazırlamaktadır.\n\n**Maketteki yapıların havanın geçiş sırasına göre doğru dizilişi hangisidir?**",s=["Burun → yutak → gırtlak → soluk borusu → bronş → bronşçuk → alveol","Burun → bronş → yutak → gırtlak → alveol → soluk borusu","Alveol → bronşçuk → bronş → soluk borusu → gırtlak → burun","Burun → soluk borusu → gırtlak → yutak → alveol → bronş"],cel=[None,"Karışık.","Ters.","Karışık."],coz="Doğru yol.")
-t(tip="model",kalip="görselli",z="orta",g="G28",k="Şekildeki model pet şişe, iki balon, Y şeklinde pipet ve lastik eldivenden yapılmıştır.\n\n**Bu modelde Y şeklindeki pipet hangi yapıları temsil eder?**",s=["Soluk borusu ve bronşları","Diyaframı","Alveolleri","Göğüs kafesini"],cel=[None,"Eldiven.","Balon değil.","Şişe."],coz="Dallanan boru.")
-t(tip="burun",kalip="öncüllü",z="kolay",g=None,k="Burnun görevleriyle ilgili:\n\nI. Havayı ısıtır.\nII. Havayı nemlendirir.\nIII. Gaz değişimi yapar.\n\n**Hangileri burnun görevidir?**",s=["I ve II","Yalnız III","I ve III","I, II ve III"],cel=[None,"Alveol.","III yanlış.","III yanlış."],coz="Isıtma, nemlendirme.")
-t(tip="bronş-alveol",kalip="bağlam",z="kolay",g=None,k="Akciğerlerin içinde bronşçukların ucunda üzüm salkımına benzeyen küçük hava keseleri bulunur.\n\n**Bu hava keselerinin adı hangisidir?**",s=["Alveol","Bronş","Gırtlak","Yutak"],cel=[None,"Boru.","Boyun.","Ortak yol."],coz="Alveol.")
-t(tip="gaz değişimi",kalip="uzun şıklı",z="zor",g=None,k="Akciğerlerin temel görevi kandaki karbondioksit ve oksijen değişimini sağlamaktır.\n\n**Bu değişimin vücut için önemini en iyi açıklayan hangisidir?**",s=["Hücrelerin enerji üretimi için gereken oksijen kana alınır, hücrelerde oluşan karbondioksit ise vücuttan uzaklaştırılır.","Oksijen vücuttan atılır, karbondioksit hücrelere taşınır.","Değişim yalnızca sesin oluşması için gereklidir.","Bu değişim sindirim sisteminde gerçekleşir."],cel=[None,"Ters.","Gırtlak.","Solunum."],coz="Enerji, atık.")
-t(tip="doğru nefes",kalip="öncüllü",z="orta",g=None,k="Doğru nefes alma ile ilgili şu davranışlar veriliyor:\n\nI. Burundan nefes almak\nII. Dik oturarak göğüs kafesine yer açmak\nIII. Sürekli ağızdan hızlı nefes almak\n\n**Hangileri doğru nefes alma alışkanlığıdır?**",s=["I ve II","Yalnız III","II ve III","I, II ve III"],cel=[None,"Yanlış.","III yanlış.","III yanlış."],coz="Burun, duruş.")
-t(tip="analoji",kalip="bağlam",z="zor",g=None,k="Bir öğrenci alveolleri \"Kanın oksijen yüklediği liman\" olarak benzetiyor.\n\n**Bu analojide gemiler ve yük neyi temsil eder?**",s=["Gemiler kanı, yük ise oksijeni temsil eder.","Gemiler alveolü, yük karbondioksiti temsil eder.","Gemiler diyaframı, yük besini temsil eder.","Gemiler burnu, yük tozu temsil eder."],cel=[None,"Liman alveol.","İlgisiz.","İlgisiz."],coz="Kan oksijen yükler.")
-t(tip="soluk borusu",kalip="bağlam",z="kolay",g=None,k="Boyunda dokunulduğunda halka halka hissedilen ve gırtlaktan sonra gelen boru şeklindeki yapı vardır.\n\n**Bu yapı hangisidir?**",s=["Soluk borusu","Yemek borusu","Bronşçuk","Alveol"],cel=[None,"Arkada, halkasız.","Akciğerde.","Akciğerde."],coz="Kıkırdak halkalı.")
-t(tip="diyafram",kalip="uzun şıklı",z="zor",g=None,k="Bir kaza sonucu diyaframı hareket edemeyen bir hastanın solunumu makineyle desteklenmektedir.\n\n**Bu durumun en olası açıklaması hangisidir?**",s=["Diyafram kasılıp gevşeyemediği için göğüs hacmi yeterince değişmez ve hava akciğerlere giremez.","Diyafram gaz değişimi yaptığı için kan oksijen alamaz.","Diyafram havayı ısıttığı için hasta üşür.","Diyaframın solunumla hiçbir ilgisi yoktur."],cel=[None,"Alveol.","Burun.","İlgili."],coz="Hacim değişimi.")
-t(tip="organlar",kalip="bağlam",z="orta",g=None,k="Şarkı söylerken sesimizin oluşmasında, havanın geçerken titreştirdiği yapılar rol oynar.\n\n**Bu yapılar hangi organda bulunur?**",s=["Gırtlak","Burun","Alveol","Bronş"],cel=[None,"Değil.","Değil.","Değil."],coz="Ses telleri.")
-t(tip="bronş-alveol",kalip="öncüllü",z="zor",g=None,k="Alveollerle ilgili:\n\nI. Duvarları tek kat hücreden oluşur.\nII. Çevreleri kılcal damarlarla sarılıdır.\nIII. Duvarlarında kıkırdak halkalar bulunur.\n\n**Hangileri gaz değişimini kolaylaştıran özelliklerdir?**",s=["I ve II","Yalnız III","II ve III","I, II ve III"],cel=[None,"Soluk borusu.","III yanlış.","III yanlış."],coz="İnce duvar, kılcal.")
-t(tip="soluk alma-verme",kalip="bağlam",z="kolay",g=None,k="Elinizi göğsünüze koyup derin nefes aldığınızda göğsünüzün kalktığını hissedersiniz.\n\n**Bunun nedeni hangisidir?**",s=["Soluk almada kaburgalar yukarı ve dışa doğru hareket eder.","Soluk vermede göğüs hacmi artar.","Kalp büyür.","Mide havayla dolar."],cel=[None,"Azalır.","İlgisiz.","Akciğer."],coz="Kaburga hareketi.")
-t(tip="model",kalip="uzun şıklı",z="zor",g=None,k="Bir öğrencinin solunum modelinde balonlar hiç şişmemektedir. Lastik zar sağlam, pipet ise ağzından bantla tamamen kapatılmıştır.\n\n**Balonların şişmemesinin nedeni ve gerçek vücuttaki karşılığı hangisidir?**",s=["Hava girişi kapalıdır; vücutta da soluk yolu tıkanırsa akciğerlere hava ulaşamaz.","Lastik zar sağlam olduğu için; vücutta diyafram sağlamsa hava girmez.","Balonlar gaz değişimi yaptığı için; alveoller hava almaz.","Pipet çok uzun olduğu için; soluk borusu uzadıkça hava girmez."],cel=[None,"Sağlam zar çalışır.","Yapmaz.","İlgisiz."],coz="Yol tıkalı.")
-t(tip="model",kalip="görselli",z="orta",g="G25",k="Şekilde solunum sisteminin bazı yapıları harflerle gösterilmiştir.\n\n**Hem hava hem besin geçişinde ortak yol olarak kullanılan yapı hangisidir?**",s=["B","A","C","D"],cel=[None,"Burun.","Bronş.","Diyafram."],coz="Yutak.")
-t(tip="burun",kalip="grafikli",z="orta",g="G30",k="Grafikte bir öğrencinin farklı etkinliklerde bir soluk ile aldığı hava miktarı verilmiştir.\n\n**Grafiğe göre hangisi söylenebilir?**",s=["Etkinlik ağırlaştıkça her solukta akciğerlere alınan hava miktarı artmıştır.","Koşuda alınan hava azalmıştır.","Her etkinlikte alınan hava aynıdır.","Dinlenmede en çok hava alınmıştır."],cel=[None,"Artmış.","Farklı.","En az."],coz="0,5→3,0.")
-t(tip="analoji",kalip="görselli",z="orta",g="G31",k="Şekilde bir alveol ve kılcal damar gösterilmiştir. Bir öğrenci 1 ve 2 numaralı geçişleri \"bir kargo merkezinde paket alıp verme\" olayına benzetmiştir.\n\n**Bu analojide 1 ve 2 ile taşınan \"paketler\" hangisidir?**",s=["1: Oksijen, 2: Karbondioksit","1: Karbondioksit, 2: Oksijen","1: Besin, 2: Su","1: Azot, 2: Oksijen"],cel=[None,"Ters.","İlgisiz.","İlgisiz."],coz="Kana O₂, alveole CO₂.")
+
+t(tip="model-benzetme",kalip="görselli",z="kolay",g="P01",
+  k="Okulun bilim şenliği için Ahmet; altı kesik bir pet şişe, Y biçimli bir pipet, iki küçük balon ve şişenin altına gerdiği eldiven lastiğiyle bir solunum modeli yaptı. Ahmet modelin dört parçasını farklı işaretlerle gösterdi.\n\n**Ahmet'in modelinde diyaframı temsil eden parça hangi işaretle gösterilmiştir?**",
+  s=["Daire","Yıldız","Üçgen","Kare"],
+  cel=[None,"Yıldız, pipetin şişe dışında kalan tek borulu kısmını gösterir; bu kısım soluk borusunu temsil eder.",
+       "Üçgen balonlardan birini gösterir; balonlar akciğerleri temsil eder, diyaframı değil.",
+       "Kare şişenin yan duvarını gösterir; şişe göğüs kafesini ve göğüs boşluğunu temsil eder."],
+  coz="Modelde şişenin altına gerilen lastik, aşağı çekilip yukarı itilerek şişenin iç hacmini değiştirir; bu görev, göğüs boşluğunun tabanındaki diyaframın görevidir. Daire bu lastiği göstermektedir. Üçgenle gösterilen balon en sık seçilen çeldiricidir; balonlar hacmi değişen akciğerleri temsil eder, hacmi değiştiren kası değil.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P02",
+  k="Fen bilimleri öğretmeni Selma Hanım, soluk alınan ve soluk verilen havadaki bazı gazların yaklaşık oranlarını sütun grafiğiyle tahtaya yansıttı.\n\n**Sütun grafiğine göre aşağıdaki yorumlardan hangisi doğrudur?**",
+  s=["Verilen havada oksijen azalmış, karbondioksit artmış, azotun oranı değişmemiştir.",
+     "Verilen havada hiç oksijen kalmamış, oksijenin tamamı karbondioksite dönüşmüştür.",
+     "Azot vücutta kullanıldığı için verilen havadaki oranı azalmıştır.",
+     "Soluk alınan havanın en büyük bölümünü oksijen oluşturmaktadır."],
+  cel=[None,"Grafikte verilen havada da yaklaşık %16 oksijen vardır; alınan oksijenin yalnız bir kısmı kana geçer.",
+       "Azot sütunları iki havada da 78'dir; azot solunumda kullanılmaz.",
+       "Alınan havada en yüksek sütun azota (78) aittir; oksijen yaklaşık %21'dir."],
+  coz="Grafikte oksijen alınan havada 21, verilen havada 16; karbondioksit ise 0,04'ten 4'e çıkmıştır. Bu fark, akciğerlerde oksijenin kana geçtiğini, karbondioksitin de kandan havaya verildiğini gösterir. Azot sütunları eşit olduğundan azot vücutta kullanılmaz. 'Hiç oksijen kalmamıştır' çeldiricisi, verilen havadaki %16'lık oksijen sütununu gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="sıralama-süreç",kalip="görselli",z="orta",g="P03",
+  k="Bir fen bilimleri ders kitabında solunum sistemine ait dört yapı ayrı ayrı çizilmiş ve K, L, M, N harfleriyle adlandırılmıştır.\n\n**Dışarıdan alınan hava bu yapılardan hangi sırayla geçer?**",
+  s=["N - L - K - M","L - N - K - M","N - K - L - M","N - L - M - K"],
+  cel=[None,"L, ses tellerini taşıyan gırtlaktır; hava gırtlağa ancak burundan (N) ve yutaktan geçtikten sonra ulaşır.",
+       "K'deki dallanmış borular akciğer içindeki bronş ve bronşçuklardır; hava bunlara gırtlaktan (L) ve soluk borusundan geçtikten sonra ulaşır.",
+       "M'deki hava keseleri bronşçukların ucundadır; hava önce K'deki dallanmış borulardan geçer."],
+  coz="N, kıllı girişi ve kıvrımlı duvarıyla burun boşluğudur; hava önce buraya girer. L, kapağı ve ses telleriyle gırtlaktır. K, akciğer içinde gittikçe incelen borulardan, yani bronş ve bronşçuklardan oluşur; M ise bronşçukların ucundaki, kılcal damarlarla sarılı alveollerdir. Bu yüzden sıra N - L - K - M'dir. 'N - L - M - K' çeldiricisi, alveollerin dallanan boruların ucunda bulunduğunu gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="neden-sonuç",kalip="bağlam",z="kolay",
+  k="Erzurum'da sıcaklığın −15 °C olduğu bir sabah, okula yürüyen Burak burnu tıkalı olduğu için ağzından soluk alıyor. Kısa süre sonra boğazı kuruyor ve yanmaya başlıyor.\n\n**Burak'ın yaşadığı durumun en uygun açıklaması hangisidir?**",
+  s=["Hava burundan geçmediği için ısıtılıp nemlendirilmeden soluk yollarına ulaşmıştır.",
+     "Ağızdan alınan soğuk havanın oksijeni azaldığı için boğaz kurumuştur.",
+     "Ağızdan alınan hava gırtlağa uğramadan doğrudan akciğerlere gitmiştir.",
+     "Burun tıkanınca diyafram çalışmamış, soluk alma ağız kaslarıyla yapılmıştır."],
+  cel=[None,"Havanın oksijen oranı ağızdan ya da burundan alınmasına göre değişmez.",
+       "Ağızdan alınan hava da yutaktan sonra gırtlak ve soluk borusundan geçer.",
+       "Soluk almayı burun tıkalı olsa da diyafram ve kaburga kasları sağlar."],
+  coz="Burnun iç yüzeyindeki mukus havayı nemlendirir, yüzeye yakın kılcal damarlar da havayı ısıtır. Burak ağzından soluk aldığı için dondurucu ve kuru hava bu işlemlerden geçmeden boğazına ulaşmış, boğazı kurumuştur. 'Gırtlağa uğramaz' çeldiricisi yanlıştır; ağızdan alınan hava da yutak, gırtlak ve soluk borusu yolunu izler.")
+
+t(tip="hata bulma",kalip="görselli",z="kolay",g="P04",
+  k="Ödevinde soluk alırken havanın izlediği yolu akış şemasıyla gösteren Efe, şemasını öğretmenine teslim etti.\n\n**Öğretmen bu akış şemasında hangi düzeltmeyi yapmalıdır?**",
+  s=["Yutak ile gırtlağın yerleri değiştirilmelidir.","Bronşçuklar bronşlardan önce yazılmalıdır.",
+     "Alveoller soluk borusundan hemen sonra yazılmalıdır.","Şemaya burundan sonra yemek borusu eklenmelidir."],
+  cel=[None,"Soluk borusu önce bronşlara ayrılır, bronşlar dallanarak bronşçukları oluşturur; şemadaki bu sıra doğrudur.",
+       "Alveoller bronşçukların ucundadır; soluk borusundan sonra önce bronş ve bronşçuklar gelir.",
+       "Yemek borusu sindirim sistemine aittir; hava yemek borusundan geçmez."],
+  coz="Hava burundan sonra burun ve ağız boşluğunun arkasındaki yutağa, oradan ses tellerinin bulunduğu gırtlağa geçer. Efe'nin şemasında gırtlak yutaktan önce yazılmıştır; bu iki kutunun yeri değişmelidir. Şemanın geri kalanı (soluk borusu, bronşlar, bronşçuklar, alveoller) doğru sıradadır. 'Bronşçuklar bronşlardan önce' çeldiricisi, dallanmanın kalından inceye doğru olduğunu bilmeyen öğrenciyi yakalar.")
+
+t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",
+  k="Fen öğretmeni Deniz Bey, ünite sonunda bir tanılayıcı dallanmış ağaç etkinliği hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
+  s=["6","5","7","1"],
+  cel=[None,"Soluk alırken diyaframın gevşediğini sanan öğrenci son ifadeye D der ve 5. çıkışa ulaşır.",
+       "Ses tellerinin gırtlakta olduğunu bilmeyen öğrenci ikinci basamakta Y der; burun ifadesine D diyerek 7. çıkışa ulaşır.",
+       "Gaz değişiminin bronşlarda olduğunu sanan öğrenci ilk ifadeye D der ve sonraki iki doğru ifadeyle 1. çıkışa ulaşır."],
+  coz="Gaz değişimi bronşlarda değil alveollerde olur; ilk ifade yanlıştır ve Y okuyla 'Ses telleri gırtlakta bulunur.' ifadesine geçilir. Bu ifade doğrudur; D okuyla 'Soluk alırken diyafram gevşeyip kubbeleşir.' ifadesine ulaşılır. Soluk alırken diyafram kasılıp düzleşir, bu ifade yanlış olduğu için Y okuyla 6. çıkışa varılır. 5. çıkış en güçlü çeldiricidir; diyaframın soluk alma ve verme sırasındaki hareketini karıştıran öğrenciyi yakalar.")
+
+t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P06",
+  k="Akciğerin büyütülmüş bir bölümünü gösteren çizimde bir alveol ve onu saran kılcal damar yer alıyor. Kanın akış yönü oklarla belirtilmiş, kılcal damarın iki ucu yıldız ve üçgenle işaretlenmiştir.\n\n**Üçgenle gösterilen uçtaki kan, yıldızla gösterilen uçtaki kanla karşılaştırıldığında hangisi doğrudur?**",
+  s=["Oksijeni daha fazla, karbondioksiti daha azdır.","Oksijeni daha az, karbondioksiti daha fazladır.",
+     "İki uçtaki kanın oksijen ve karbondioksit miktarları aynıdır.","Hem oksijeni hem karbondioksiti daha fazladır."],
+  cel=[None,"Bu durum, kanın akış yönü ters okunduğunda ortaya çıkar; kan yıldızlı uçtan girip üçgenli uçtan çıkmaktadır.",
+       "Kan alveolün yanından geçerken gaz değişimi olur; iki uçtaki kan aynı olamaz.",
+       "Alveolde kan karbondioksit verir; çıkış ucunda karbondioksit artmaz."],
+  coz="Çizimdeki oklar kanın yıldızlı uçtan girip üçgenli uçtan çıktığını gösterir. Kan alveolün çevresinden geçerken alveoldeki havadan oksijen alır, karbondioksiti alveole bırakır; bu yüzden üçgenli uçta oksijen fazla, karbondioksit azdır. Koyu renkli kanın girişte, açık kırmızı kanın çıkışta çizilmesi de bunu destekler. Ters karşılaştırma yapan seçenek, okların yönüne bakmayan öğrenciyi yakalar.")
+
+t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P07",
+  k="Zeynep, solunum sistemindeki bazı yapıları ders kitabından araştırıp özelliklerini bir tabloda topladı.\n\n**Zeynep'in tablosuna göre hangi karşılaştırma doğrudur?**",
+  s=["Gaz değişimi yalnız duvarı tek kat hücreden oluşan yapıda gerçekleşir.",
+     "Kıkırdak desteği olan yapılarda gaz değişimi de gerçekleşir.",
+     "Bronşçuk, soluk borusu gibi kıkırdakla desteklenir.",
+     "Alveolün duvarı, tablodaki yapıların en kalın duvarıdır."],
+  cel=[None,"Tabloda kıkırdak desteği olan soluk borusu ve bronşta gaz değişimi 'Olmaz' yazılıdır.",
+       "Tabloda bronşçuğun kıkırdak desteği 'Yok' olarak verilmiştir.",
+       "Alveolün duvarı tek kat hücreden oluşur; tablodaki en ince duvardır."],
+  coz="Tabloda gaz değişimi sütununda 'Olur' yazan tek yapı alveoldür ve duvar yapısı 'Tek kat hücre'dir. Kıkırdakla desteklenen soluk borusu ve bronşta gaz değişimi gerçekleşmez; bu yapılar yalnız havayı iletir. 'Kıkırdak desteği olan yapılarda gaz değişimi olur' çeldiricisi, tablonun son sütununu okumayan öğrenciyi yakalar.")
+
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="I ve II",
+  k="Ses ve konuşma üzerine sunum hazırlayan Melike, gırtlakla ilgili şu bilgileri not etti:\nI. Ses telleri gırtlakta bulunur.\nII. Yutkunurken gırtlak kapağı soluk borusunun girişini kapatır.\nIII. Oksijen, gırtlağın duvarından kana geçer.\n\n**Melike'nin notlarından hangileri bilimsel olarak doğrudur?**",
+  s=ONC,
+  cel=["II. not da doğrudur; gırtlak kapağı yutkunurken lokmanın soluk borusuna kaçmasını önler.",None,
+       "III. not yanlıştır; oksijen gırtlakta değil, alveollerde kana geçer.",
+       "III. not yanlıştır; ayrıca I. not doğru olduğu hâlde bu seçenekte yer almaz."],
+  coz="Gırtlakta ses telleri bulunur ve hava geçerken bu teller titreşerek sesi oluşturur (I doğru). Yutkunurken gırtlak kapağı soluk borusunun girişini kapatır, lokma yemek borusuna yönelir (II doğru). Gaz değişimi gırtlakta değil, duvarı tek kat hücreden oluşan alveollerde olur; III yanlıştır. 'I ve III' çeldiricisi, havanın geçtiği her yerde gaz değişimi olduğunu sanan öğrenciyi yakalar.")
+
+t(tip="varsayım",kalip="görselli",z="zor",g="P08",
+  k="Doğa bilimleri atölyesinde Kerem, arkadaşının hazırladığı solunum modelini inceledi ve modelin şişe kısmında bir sorun fark etti.\n\n**Bu modelde lastik zar aşağı çekilirse ne gözlenmesi beklenir?**",
+  s=["Hava şişeye delikten girdiği için balonlar belirgin biçimde şişmez.",
+     "Balonlar her zamankinden daha hızlı ve daha çok şişer.",
+     "Balonlar şişer, bu sırada şişedeki hava delikten dışarı çıkar.",
+     "Şişenin içi hava dolu olduğu için lastik zar hiç çekilemez."],
+  cel=[None,"Delik şişenin iç basıncının düşmesini engeller; balonların daha çok şişmesi için bir neden yoktur.",
+       "Lastik çekilince şişenin hacmi artar; hava delikten dışarı değil, içeri girer.",
+       "Lastik zar esnektir ve çekilebilir; sorun çekmede değil, basınç farkının oluşmamasındadır."],
+  coz="Çizimde balonlar sağlamdır ama şişenin yan duvarında açık bir delik vardır. Lastik aşağı çekilince şişenin hacmi artar; delik olmasaydı şişedeki basınç düşer ve hava pipetten balonlara dolardı. Delik olduğu için hava şişeye doğrudan delikten girer, basınç farkı oluşmaz ve balonlar belirgin biçimde şişmez. Bu durum, göğüs boşluğunun kapalı bir boşluk olmasının soluk alma için önemini gösterir. 'Hava delikten dışarı çıkar' çeldiricisi hava akışının yönünü ters kuran öğrenciyi yakalar.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P09",
+  k="Beden eğitimi dersinde Arda dinlenme, koşu ve yeniden dinlenme sırasında iki dakikada bir, bir dakikadaki soluk sayısını ölçtü; koşu, grafikte gri bantla gösterilen sürede yapıldı.\n\n**Arda'nın çizgi grafiğine göre hangi yorum yapılabilir?**",
+  s=["Koşu başlayınca soluk sayısı artmış, koşu bitince birkaç dakikada dinlenme değerine yaklaşmıştır.",
+     "Soluk sayısı en yüksek değerine koşu bittikten sonra ulaşmıştır.",
+     "Koşu biter bitmez soluk sayısı dinlenme değerine inmiştir.",
+     "Soluk sayısı yalnız koşunun son dakikalarında artmaya başlamıştır."],
+  cel=[None,"En yüksek değer (40) koşunun 10. ve 12. dakikalarında ölçülmüştür; koşudan sonra değer düşmüştür.",
+       "Koşu 15. dakikada bitmiştir; 16. dakikada değer 28'dir ve dinlenme değerine (14) ancak 24. dakikada inmiştir.",
+       "Koşu başladıktan hemen sonra, 6. dakikada soluk sayısı 30'a çıkmıştır."],
+  coz="Grafikte dinlenmede 14-15 olan soluk sayısı, koşu başladıktan sonra 6. dakikada 30'a, 10-12. dakikalarda 40'a çıkmıştır. Koşu 15. dakikada bitince değer hemen değil, 16. dakikada 28, 20. dakikada 16 olacak biçimde azalarak 24. dakikada 14'e dönmüştür. Koşuda kasların oksijen ihtiyacı ve ürettiği karbondioksit arttığı için soluk sayısı artar. 'Koşu biter bitmez dinlenme değerine iner' çeldiricisi, 16-22. dakikalardaki düşüşü gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="model-benzetme",kalip="görselli",z="kolay",g="P10",
+  k="Sınıfta \"benzetme panosu\" hazırlayan öğrenciler, solunum yapılarını günlük hayattan nesnelere benzetip gerekçelerini tabloya yazdılar.\n\n**Panodaki benzetmelerden hangisi gerekçesiyle birlikte hatalıdır?**",
+  s=["Diyafram - Kapı","Burun - Klima filtresi","Soluk borusu - Halkalı süpürge hortumu","Alveol - Liman"],
+  cel=[None,"Burun gerçekten havayı süzer, ısıtır ve nemlendirir; filtre benzetmesi gerekçesiyle uyumludur.",
+       "Soluk borusundaki kıkırdak halkalar borunun kapanmasını önler; halkalı hortum benzetmesi uygundur.",
+       "Alveolde oksijen kana, karbondioksit havaya geçer; yük alıp verilen liman benzetmesi uygundur."],
+  coz="Bir benzetmenin uygun olması için nesnenin görevi ile yapının görevi örtüşmelidir. Tabloda diyafram için yazılan gerekçe ('yutkunurken soluk borusunun girişini kapatır') gırtlak kapağının görevidir; diyafram ise göğüs boşluğunun tabanındaki kastır ve kasılıp gevşeyerek soluk alıp vermeyi sağlar. Diğer üç satırda gerekçeler yapının gerçek göreviyle uyumludur.")
+
+t(tip="olumsuz kök",kalip="bağlam",z="kolay",
+  k="Okulun sağlık köşesine burunla ilgili bilgi kartları hazırlanıyor.\n\n**Hazırlanan kartlardan hangisindeki bilgi yanlıştır?**",
+  s=["Burunda oksijen kana geçer ve gaz değişimi burada başlar.","Burun kılları havadaki toz ve mikropları tutar.",
+     "Burnun iç yüzeyindeki mukus havayı nemlendirir.","Burnun iç yüzeyine yakın kılcal damarlar havayı ısıtır."],
+  cel=[None,"Bu kart doğrudur; kıllar havadaki iri parçacıkları tutan ilk süzgeçtir.",
+       "Bu kart doğrudur; mukus hem nemlendirir hem de toz parçacıklarını yapıştırır.",
+       "Bu kart doğrudur; kılcal damarlardaki sıcak kan, geçen havayı ısıtır."],
+  coz="Burun havayı süzer (kıllar ve mukus), nemlendirir (mukus) ve ısıtır (kılcal damarlar). Gaz değişimi ise burunda değil, akciğerlerdeki alveollerde gerçekleşir; bu yüzden ilk karttaki bilgi yanlıştır. Bu soruda en sık yapılan hata, havanın temas ettiği her yapıda oksijenin kana geçtiğini sanmaktır.")
+
+t(tip="karar-tercih",kalip="görselli",z="orta",g="P11",
+  k="Solunum sistemi maketi yapan Berra, soluk borusunu temsil edecek malzemeyi seçmek için elindeki malzemeleri denedi ve sonuçları tabloya yazdı. Gerçek soluk borusu, boyun hareket ettikçe bükülebilir.\n\n**Berra'nın tablosuna göre soluk borusunu en iyi temsil eden malzeme hangisidir?**",
+  s=["Halkalı spiral hortum","Düz pipet","Cam boru","Kumaş şerit"],
+  cel=[None,"Pipet bükülünce katlanıp kapanır; kıkırdak halkaları olan soluk borusu ise bükülse de açık kalır.",
+       "Cam borunun içi boştur ama bükülemez; boyun hareketlerine uyum sağlayamaz.",
+       "Kumaş şeridin içinde hava yolu yoktur; havayı iletemez."],
+  coz="Soluk borusu içi boş bir hava yoludur, boyunla birlikte bükülebilir ve kıkırdak halkaları sayesinde bükülse de kapanmaz. Tabloda içi boş olan, hava geçiren ve bükülünce yolu açık kalan tek malzeme halkalı spiral hortumdur. Düz pipet en güçlü çeldiricidir; içi boş ve hava geçirir, ancak bükülünce kapanması halkaların görevini temsil edemediğini gösterir.")
+
+t(tip="deney tasarımı",kalip="görselli",z="zor",g="P12",
+  k="Kireç suyunun karbondioksitle bulanıklaştığını bilen Nehir, verdiği soluktaki karbondioksiti oda havasındakiyle karşılaştırmak için bir düzenek kurdu.\n\n**Nehir'in düzeneğinde bağımsız değişken ve sabit tutulan değişken hangi seçenekte doğru verilmiştir?**",
+  s=["Bağımsız: tüpe gönderilen havanın türü; sabit: tüplerdeki kireç suyu miktarı",
+     "Bağımsız: kireç suyunun bulanıklaşması; sabit: tüpe gönderilen havanın türü",
+     "Bağımsız: tüplerdeki kireç suyu miktarı; sabit: kireç suyunun bulanıklaşması",
+     "Bağımsız: tüpe gönderilen havanın türü; sabit: kireç suyunun bulanıklaşması"],
+  cel=[None,"Bulanıklaşma deneyde gözlenen sonuçtur, yani bağımlı değişkendir; havanın türü ise iki tüpte farklıdır.",
+       "Kireç suyu miktarı iki tüpte de aynı yüksekliktedir; değiştirilen değil, sabit tutulan değişkendir.",
+       "Bulanıklaşma sabit tutulamaz; deneyde ölçülen sonuçtur."],
+  coz="Düzenekte 1. tüpe pompayla oda havası, 2. tüpe pipetle verilen soluk gönderilmektedir; deneyde bilerek değiştirilen bu olduğu için bağımsız değişken havanın türüdür. İki tüpteki kireç suyu aynı yüksekliktedir, yani miktar sabit tutulmuştur; kronometre de sürenin eşit tutulacağını gösterir. Kireç suyunun bulanıklaşması ölçülen sonuçtur (bağımlı değişken). Son seçenek en güçlü çeldiricidir; bağımlı değişkeni sabit sanan öğrenciyi yakalar.")
+
+t(tip="hipotez sınama",kalip="görselli",z="zor",g="P13",
+  k="Bir araştırma grubu, kireç suyuna farklı havalar gönderip sonuçları tabloya kaydetti. Kireç suyu, içinden geçen karbondioksit miktarı arttıkça daha çok bulanıklaşır.\n\n**Tablodaki sonuçlar aşağıdaki hipotezlerden hangisini destekler?**",
+  s=["Hareketten sonra verilen solukta karbondioksit, dinlenirken verilen soluktakinden fazladır.",
+     "Oda havasında hiç karbondioksit bulunmaz.",
+     "Hareket ettikçe verilen soluktaki oksijen miktarı artar.",
+     "Kireç suyunun bulanıklaşması, havanın gönderildiği süreye bağlıdır."],
+  cel=[None,"Oda havasında az miktarda karbondioksit vardır; 2 dakikada fark edilir bir bulanıklık oluşturmaması 'hiç yok' anlamına gelmez.",
+       "Deneyde kullanılan kireç suyu oksijeni değil karbondioksiti gösterir; oksijen hakkında sonuç çıkarılamaz.",
+       "Sürenin etkisi sınanmamıştır; süre üç tüpte de 2 dakika olarak sabit tutulmuştur."],
+  coz="Üç tüpte de süre 2 dakikadır; değişen yalnız gönderilen havadır. Dinlenirken verilen soluk kireç suyunu hafif, merdiven çıktıktan sonra verilen soluk çok bulanıklaştırmıştır; bu da hareketten sonra verilen solukta daha fazla karbondioksit olduğunu destekler. Süreye bağlılık hipotezi en güçlü çeldiricidir; tabloda süre sabit tutulduğu için bu hipotez bu verilerle sınanamaz.")
+
+t(tip="görüş değerlendirme",kalip="bağlam",z="orta",
+  k="Fen kulübünde öğrenciler, derin bir soluk alırken vücutta neler olduğunu tartışıyor.\nAyşe: \"Akciğerler kendiliğinden şişer, kaburgaları ve diyaframı iter.\"\nMert: \"Diyafram kasılıp aşağı iner, göğüs boşluğu büyür; hava bu yüzden içeri dolar.\"\nSena: \"Diyafram gevşeyip yukarı çıkınca hava akciğerlere dolar.\"\nUmut: \"Kaburgalar aşağı ve içe doğru hareket ederek akciğerlere yer açar.\"\n\n**Hangi öğrencinin açıklaması bilimsel olarak doğrudur?**",
+  s=["Mert","Ayşe","Sena","Umut"],
+  cel=[None,"Akciğerlerde kas yoktur, kendiliğinden genişleyemez; göğüs boşluğu genişledikçe akciğerler de genişler.",
+       "Diyaframın gevşeyip yukarı çıkması soluk vermede olur; bu sırada hava dışarı çıkar.",
+       "Soluk alırken kaburgalar yukarı ve dışa doğru hareket eder; aşağı ve içe hareket soluk vermede olur."],
+  coz="Soluk alırken diyafram kasılıp düzleşerek aşağı iner, kaburgalar yukarı ve dışa doğru hareket eder; göğüs boşluğunun hacmi artar, akciğerlerdeki basınç düşer ve hava içeri dolar. Mert bu süreci doğru açıklamıştır. Ayşe'nin görüşü en yaygın yanılgıdır; akciğerler havayı kendisi çekmez, göğüs boşluğunu genişleten kaslar sayesinde genişler.")
+
+t(tip="gözlem yorumlama",kalip="görselli",z="kolay",g="P14",
+  k="Yoga kulübünde eğitmen, doğru nefes alma tekniğini göstermek için öğrencilerin sırt üstü uzanıp karınlarına bir kitap koymalarını istedi. Gülsüm'ün iki farklı andaki durumu çizildi.\n\n**1. anda Gülsüm'ün diyaframının durumu ve yaptığı solunum olayı hangisidir?**",
+  s=["Diyafram kasılıp aşağı inmiştir; soluk almaktadır.","Diyafram gevşeyip yukarı çıkmıştır; soluk almaktadır.",
+     "Diyafram gevşeyip kubbeleşmiştir; soluk vermektedir.","Diyafram kasılıp yukarı çıkmıştır; soluk vermektedir."],
+  cel=[None,"Diyafram yukarı çıktığında karın içe çekilir; çizimde 1. anda kitap yükselmiştir.",
+       "Bu durum 2. andaki görüntüye uyar; 1. anda karın ve kitap yükselmiştir.",
+       "Diyafram kasılınca düzleşip aşağı iner, yukarı çıkmaz."],
+  coz="1. anda kitap kesikli çizginin üstüne çıkmış, yani karın şişmiştir. Diyafram nefesinde soluk alırken diyafram kasılıp aşağı iner, karın organlarını aşağı ve öne iter; bu yüzden karın ve üzerindeki kitap yükselir. 2. anda kitap çizginin altındadır; diyafram gevşeyip kubbeleşmiş, soluk verilmiştir. 'Diyafram gevşeyip kubbeleşmiştir' çeldiricisi iki anı karıştıran öğrenciyi yakalar.")
+
+t(tip="sıralama-süreç",kalip="görselli",z="zor",g="P15",
+  k="Fen bilimleri öğretmeni, soluk alma sırasında gerçekleşen olayları dört karta yazıp karışık biçimde dağıttı. Aybüke kartları doğru sıraya dizmeye çalışıyor.\n\n**Kartlar hangi sırayla dizilirse soluk alma doğru anlatılmış olur?**",
+  s=["2 - 4 - 3 - 1","1 - 2 - 4 - 3","2 - 3 - 4 - 1","4 - 2 - 1 - 3"],
+  cel=[None,"Hava akciğerlere kendiliğinden dolmaz; havanın dolması kasların hareketinin sonucudur, ilk olay olamaz.",
+       "Basınç, hacim arttığı için düşer; hacmin artması (4) basıncın düşmesinden (3) önce gelir.",
+       "Göğüs boşluğunun hacmini artıran, diyaframın kasılmasıdır; 2. kart 4. karttan önce gelmelidir."],
+  coz="Soluk alma, diyaframın kasılıp düzleşerek aşağı inmesiyle başlar (2). Bunun sonucunda göğüs boşluğunun hacmi artar (4), akciğerlerdeki basınç dış ortamın basıncından düşük olur (3) ve hava burun ve ağızdan akciğerlere dolar (1). '2 - 3 - 4 - 1' çeldiricisi, basıncın neden düştüğünü (hacim artışı) gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P16",
+  k="Bir sağlık belgeselinde soluk borusunun iç yüzeyi büyütülerek çizilmiş; yüzeydeki tüy benzeri yapılar, üzerlerindeki yapışkan sıvı tabakası ve tabakanın hareket yönü oklarla gösterilmiştir.\n\n**Belgeseldeki çizime göre bu yapıların birlikte yaptığı görev aşağıdakilerden hangisidir?**",
+  s=["Tozları yapışkan sıvıda tutup gırtlağa doğru taşıyarak akciğerlerden uzaklaştırmak",
+     "Tozları akciğerlere taşıyıp alveollerde kana geçirmek",
+     "Havadaki oksijeni tutup soluk borusunun duvarından kana geçirmek",
+     "Soluk borusunun kapanmasını önleyerek havanın sürekli geçmesini sağlamak"],
+  cel=[None,"Çizimdeki oklar akciğerlere doğru değil, gırtlağa doğru yukarıyı göstermektedir.",
+       "Soluk borusunda gaz değişimi olmaz; oksijen alveollerde kana geçer.",
+       "Borunun açık kalmasını kıkırdak halkalar sağlar; çizimdeki tüyler ve sıvı tabakası bu görevi yapmaz."],
+  coz="Çizimde toz parçacıkları yapışkan sıvı tabakasına yapışmış, oklar da bu tabakanın gırtlağa doğru yukarı taşındığını göstermektedir. Tüy benzeri yapılar sürekli hareket ederek tozlu sıvıyı akciğerlerden uzaklaştırır; böylece akciğerlere temiz hava ulaşır. 'Borunun kapanmasını önlemek' çeldiricisi, soluk borusunun iki farklı yapısını (kıkırdak halkalar ve iç yüzeydeki tüyler) karıştıran öğrenciyi yakalar.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P17",
+  k="Bir spor hekimi, dinlenen bir öğrencinin akciğerlerindeki hava miktarının 20 saniye boyunca nasıl değiştiğini cihazla ölçtü.\n\n**Cihazın çizdiği grafiğe göre bu öğrenci bir dakikada kaç kez soluk alır?**",
+  s=["12","4","5","20"],
+  cel=[None,"Grafikte 20 saniyede 4 soluk vardır; bu sayı bir dakikaya değil 20 saniyeye aittir.",
+       "5, iki soluk arasındaki süredir (saniye); soluk sayısı değildir.",
+       "20, grafiğin gösterdiği toplam süredir (saniye); soluk sayısı değildir."],
+  coz="Grafikte akciğerlerdeki hava miktarı her 5 saniyede bir en yüksek değere (yaklaşık 3,0 L) çıkıp yeniden 2,5 L'ye inmektedir; yani her 5 saniyede bir soluk alınıp verilmektedir. 20 saniyede 4 soluk olduğuna göre 60 saniyede 4 × 3 = 12 soluk alınır. '4' çeldiricisi, grafiğin bir dakikayı değil 20 saniyeyi gösterdiğini gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="yapı-görev eşleştirme",kalip="görselli",z="orta",g="P18",
+  k="Bir ders kitabındaki solunum sistemi şemasında beş yapı harflerle gösterilmiştir.\n\n**Harflerle gösterilen yapılardan hangisinin görevi doğru verilmiştir?**",
+  s=["L: Ses tellerini taşır, kapağı yutkunurken soluk borusunu kapatır.",
+     "K: Kanla hava arasında gaz alışverişini sağlar.",
+     "P: Havayı ısıtıp nemlendirerek akciğerlere iletir.",
+     "N: Halka biçimli kıkırdaklarıyla boyundaki hava yolunu açık tutar."],
+  cel=[None,"K, burun ve ağız boşluğunun arkasındaki yutaktır; gaz alışverişi alveollerde olur.",
+       "P, akciğerlerin altındaki diyaframdır; havayı ısıtıp nemlendiren yapı burundur.",
+       "N, akciğerin içindeki ince bronşçuktur; boyundaki kıkırdak halkalı yol soluk borusudur (M)."],
+  coz="Şemada K yutağı, L boyundaki gırtlağı, M kıkırdak halkalı soluk borusunu, N akciğer içindeki bronşçukları, P de akciğerlerin altındaki diyaframı göstermektedir. Gırtlakta ses telleri bulunur ve gırtlak kapağı yutkunurken soluk borusunun girişini kapatır; bu yüzden L için verilen görev doğrudur. N seçeneği en güçlü çeldiricidir; verilen görev doğrudur ama M ile gösterilen soluk borusuna aittir.")
+
+t(tip="karşılaştırma",kalip="görselli",z="zor",g="P19",
+  k="Bir animasyondan alınan iki karede, solunumun iki farklı anında göğüs kafesi, akciğerler ve diyaframın durumu görülüyor.\n\n**İki kare karşılaştırıldığında aşağıdakilerden hangisi doğrudur?**",
+  s=["1. an soluk alma anıdır; göğüs boşluğu genişlediği için hava akciğerlere dolar.",
+     "2. anda diyafram kasılmış, hava akciğerlere dolmaktadır.",
+     "1. anda kaburgalar aşağı inmiş, hava dışarı çıkmaktadır.",
+     "2. anda göğüs boşluğunun hacmi artmış, hava akciğerlere dolmaktadır."],
+  cel=[None,"2. anda diyafram kubbe biçimindedir, yani gevşemiştir; bu soluk verme anıdır.",
+       "1. anda kaburgalar yukarı ve dışa kalkmıştır; bu soluk alma anıdır.",
+       "2. anda kaburgalar inmiş, diyafram yükselmiştir; göğüs boşluğunun hacmi azalmıştır."],
+  coz="1. karede kaburgalar yukarı ve dışa kalkmış, diyafram düzleşerek aşağı inmiş, akciğerler büyümüştür; göğüs boşluğu genişlediği için akciğerlerdeki basınç düşer ve hava içeri dolar. 2. karede kaburgalar inmiş, diyafram kubbeleşmiş, akciğerler küçülmüştür; bu soluk verme anıdır. '2. anda diyafram kasılmıştır' çeldiricisi, kubbe biçimli diyaframı kasılmış sanan öğrenciyi yakalar.")
+
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="orta",g="P20",sira=True,dogru="I ve II",
+  k="Bir laboratuvar çalışmasında kandaki oksijen ve karbondioksit miktarları temsilî birimlerle ölçülüp tabloya yazıldı. Çalışmayı inceleyen öğrenciler şu çıkarımları yaptı:\nI. Akciğerden ayrılan kanda oksijen miktarı artmıştır.\nII. Karbondioksit, akciğerde kandan havaya geçmiştir.\nIII. Koşan kişinin bacak kasından dönen kanda oksijen, dinlenmede akciğere gelen kandakinden fazladır.\n\n**Tablodaki ölçümler bu çıkarımlardan hangilerini destekler?**",
+  s=ONC,
+  cel=["II de desteklenir; akciğerden ayrılan kanda karbondioksit 52'den 48'e düşmüştür.",None,
+       "III desteklenmez; bacak kasından dönen kanda oksijen 12, akciğere gelen kanda 15'tir.",
+       "III desteklenmez; ayrıca I desteklendiği hâlde bu seçenekte yer almaz."],
+  coz="Akciğere gelen kanda oksijen 15, akciğerden ayrılan kanda 20'dir; oksijen artmıştır (I). Karbondioksit 52'den 48'e düştüğüne göre kandan alveoldeki havaya geçmiştir (II). Koşan kişinin bacak kasından dönen kanda oksijen 12'dir ve 15'ten azdır; çalışan kas oksijeni daha çok kullandığı için III desteklenmez. 'I ve III' çeldiricisi, tablonun son satırını yanlış karşılaştıran öğrenciyi yakalar.")
+
+t(tip="karar-tercih",kalip="uzun şıklı",z="orta",
+  k="Yüzme antrenörü Hakan Bey, yarış öncesi heyecanlanan sporcularına doğru nefes alma tekniğini anlatacak.\n\n**Hakan Bey'in sporcularına vereceği en uygun öneri hangisidir?**",
+  s=["Dik durup burnunuzdan yavaş ve derin soluk alın; karnınızın şiştiğini hissedin, sonra ağzınızdan yavaşça verin.",
+     "Ağzınızdan hızlı ve kısa soluklar alın; omuzlarınızı her solukta yukarı kaldırarak göğsünüzü şişirin.",
+     "Soluğunuzu olabildiğince uzun tutun; karnınızı içeri çekerek diyaframı yukarıda sabit tutun.",
+     "Öne eğilip burnunuzdan hızlı soluk alın; soluk verirken karnınızı dışarı doğru itin."],
+  cel=[None,"Hızlı ve kısa soluklar akciğerleri tam doldurmaz; omuzları kaldırmak diyaframı devre dışı bırakır.",
+       "Diyaframı yukarıda tutmak göğüs boşluğunu daraltır; soluk tutmak heyecanı azaltmaz.",
+       "Öne eğilmek göğüs boşluğunu daraltır; soluk verirken karın dışarı değil içeri doğru hareket eder."],
+  coz="Doğru nefes alma tekniğinde dik durulur, hava burundan alınarak ısıtılıp süzülür; diyafram kasılıp aşağı indiği için karın şişer ve akciğerler derinlemesine dolar. Soluk ağızdan yavaşça verilirken diyafram gevşer. İkinci seçenek en güçlü çeldiricidir; göğüs ve omuzla yapılan hızlı nefes yüzeyseldir ve diyaframın asıl görevini kullanmaz.")
+
+t(tip="model-benzetme",kalip="görselli",z="kolay",g="P21",
+  k="Kübra, akciğerin içini anlatmak için bir üzüm salkımı ile akciğerin büyütülmüş bir bölümünü yan yana çizdi ve salkımın iki kısmını işaretledi.\n\n**Yıldız ve üçgenle gösterilen kısımlar akciğerdeki hangi yapılara karşılık gelir?**",
+  s=["Yıldız: alveol; üçgen: bronşçuk","Yıldız: bronşçuk; üçgen: alveol","Yıldız: alveol; üçgen: soluk borusu","Yıldız: bronş; üçgen: gırtlak"],
+  cel=[None,"Eşleştirme ters kurulmuştur; yuvarlak taneler hava keselerine, ince saplar bu keselere giden borulara karşılık gelir.",
+       "Üçgen, salkımın ince ve dallanmış sapını gösterir; soluk borusu tek ve kalın bir borudur.",
+       "Tek bir üzüm tanesi bronşa, sap da gırtlağa benzemez; gırtlak boyundadır, akciğerin içinde değildir."],
+  coz="Çizimde akciğer bölümünde ince borular dallanıp uçlarında küçük yuvarlak keselerle bitmektedir. Salkımdaki ince saplar bu dallanan bronşçuklara, saplara bağlı yuvarlak taneler de bronşçukların ucundaki alveollere benzer. Ters eşleştirme yapan seçenek en güçlü çeldiricidir; alveoller dallanmanın sonundaki keselerdir.")
+
+t(tip="hipotez sınama",kalip="uzun şıklı",z="orta",
+  k="Ecrin, \"Spor yaptıktan sonra bir dakikadaki soluk sayısı artar.\" hipotezini sınamak istiyor.\n\n**Ecrin'in bu hipotezi sınamak için yapacağı en uygun çalışma hangisidir?**",
+  s=["Aynı kişinin dinlenirken ve 3 dakika ip atladıktan hemen sonra bir dakikadaki soluk sayısını sayıp karşılaştırmak",
+     "Farklı kişilerin dinlenirken bir dakikadaki soluk sayılarını sayıp en yüksek olanı belirlemek",
+     "Spor yapan bir kişinin ip atladıktan sonra bir dakikadaki soluk sayısını bir kez sayıp kaydetmek",
+     "Ip atlayan arkadaşlarına spordan sonra kendilerini nasıl hissettiklerini sorup yanıtları not etmek"],
+  cel=[None,"Bu çalışmada spor yapılmamaktadır; spor öncesi ve sonrası karşılaştırılamaz.",
+       "Karşılaştırma yapılacak dinlenme değeri ölçülmediği için artış olup olmadığı anlaşılamaz.",
+       "Duygular ölçülebilir bir veri değildir; soluk sayısı sayılmadan hipotez sınanamaz."],
+  coz="Bir hipotezi sınamak için yalnız incelenen değişken (spor yapıp yapmamak) değiştirilmeli, sonuç (soluk sayısı) ölçülüp karşılaştırılmalıdır. Aynı kişinin dinlenmede ve ip atladıktan hemen sonra soluk sayısını sayması, kişi farkını ortadan kaldırarak bu koşulu sağlar. Üçüncü seçenek en güçlü çeldiricidir; spordan sonraki değer ölçülmüş ama karşılaştırılacak dinlenme değeri yoktur.")
+
+t(tip="gözlem yorumlama",kalip="görselli",z="zor",g="P22",
+  k="Anatomi atlasında boynun yatay kesiti çizilmiş; soluk borusunun kıkırdağı yıldızla, hemen arkasındaki yemek borusu üçgenle gösterilmiştir.\n\n**Kesitte kıkırdağın açık tarafının yemek borusuna bakmasının yararı aşağıdakilerden hangisidir?**",
+  s=["Lokma geçerken yemek borusunun genişleyebilmesine izin vermesi, soluk borusunu da açık tutması",
+     "Lokmanın soluk borusuna geçip akciğerlere ulaşmasını kolaylaştırması",
+     "Soluk borusunun yutkunma sırasında tamamen kapanmasını sağlaması",
+     "Kıkırdağın açık kısmından oksijenin yemek borusuna geçmesini sağlaması"],
+  cel=[None,"Lokmanın soluk borusuna kaçması istenmeyen bir durumdur; yumuşak bölge lokmanın geçişine değil, yemek borusunun genişlemesine yer açar.",
+       "Soluk borusunu yutkunmada gırtlak kapağı korur; kıkırdağın biçimi borunun kapanmasını değil açık kalmasını sağlar.",
+       "Soluk borusunda gaz değişimi olmaz; oksijen alveollerde kana geçer."],
+  coz="Kesitte kıkırdak C biçimindedir: ön ve yanlarda sert halka soluk borusunu açık tutar, arka taraf ise yumuşak bir bantla kapanır. Çizimde yemek borusundaki lokma bu yumuşak bölgeye doğru hafifçe şişmiştir; arka tarafın sert olmaması, lokma geçerken yemek borusunun genişleyebilmesine olanak verir. 'Soluk borusunun tamamen kapanması' çeldiricisi, kıkırdağın görevini gırtlak kapağının göreviyle karıştıran öğrenciyi yakalar.")
+
+t(tip="varsayım",kalip="bağlam",z="zor",
+  k="Alveollerin duvarı tek kat hücreden oluşur ve her alveol sık bir kılcal damar ağıyla sarılıdır. Fen kulübündeki Doruk, \"Alveol duvarı kalın ve çok katlı olsaydı ne olurdu?\" diye soruyor.\n\n**Doruk'un sorusuna verilebilecek en uygun cevap hangisidir?**",
+  s=["Oksijenin havadan kana, karbondioksitin kandan havaya geçişi zorlaşırdı.",
+     "Alveollere giren hava miktarı artar, gaz değişimi hızlanırdı.",
+     "Gaz değişimi alveoller yerine soluk borusunda gerçekleşirdi.",
+     "Kan, karbondioksiti alveollere daha kolay bırakırdı."],
+  cel=[None,"Duvar kalınlığı alveole giren hava miktarını artırmaz; kalın duvar gazların geçişini yavaşlatır.",
+       "Soluk borusunun duvarı da kalındır ve kılcal damar ağıyla sarılı değildir; gaz değişimi oraya kaymaz.",
+       "Kalın duvar gazların iki yöndeki geçişini de zorlaştırır."],
+  coz="Gazlar alveol ile kılcal damar arasındaki ince duvardan geçer; duvar ne kadar inceyse geçiş o kadar kolay ve hızlıdır. Duvar kalın ve çok katlı olsaydı oksijenin kana, karbondioksitin havaya geçişi zorlaşır, vücut hücrelerine yeterli oksijen ulaşamazdı. 'Gaz değişimi soluk borusunda olurdu' çeldiricisi, gaz değişiminin yerini belirleyen özelliğin ince duvar ve kılcal ağ olduğunu bilmeyen öğrenciyi yakalar.")
+
+t(tip="veri yorumlama",kalip="görselli",z="kolay",g="P23",
+  k="Mezurayla göğüs çevresi ölçümü yapan dört öğrenci, sonuçları bir ölçüm tablosuna yazdı.\n\n**Ölçüm tablosuna göre derin soluk alma ile derin soluk verme arasında göğüs kafesi en çok genişleyip daralan öğrenci kimdir?**",
+  s=["Can","Ali","Berk","Duru"],
+  cel=[None,"Ali'de fark 77 − 70 = 7 cm'dir; Can'daki 9 cm'lik farktan azdır.",
+       "Berk'in göğüs çevresi en büyüktür ama farkı 79 − 73 = 6 cm'dir.",
+       "Duru'da fark 72 − 66 = 6 cm'dir."],
+  coz="Göğüs kafesinin genişleyip daralma miktarı, derin soluk aldıktan sonraki değer ile derin soluk verdikten sonraki değer arasındaki farktır. Farklar Ali 7, Berk 6, Can 9, Duru 6 cm'dir; en büyük fark Can'a aittir. Berk en güçlü çeldiricidir; göğüs çevresi en büyük olan öğrenci, göğsü en çok genişleyen öğrenci değildir.")
+
+t(tip="D-Y değerlendirme",kalip="görselli",z="orta",g="P24",
+  k="Fen dersindeki doğru-yanlış etkinliğinde Kaan'ın verdiği cevaplar tabloya işlenmiştir.\n\n**Kaan tablodaki ifadelerden kaç tanesini doğru değerlendirmiştir?**",
+  s=["3","2","4","5"],
+  cel=[None,"1, 3 ve 5. ifadelerin değerlendirmesi doğrudur; doğru sayısı 2 değil 3'tür.",
+       "2. ve 4. ifadeler hatalı değerlendirilmiştir; doğru sayısı 4 olamaz.",
+       "Soluk verirken kaburgalar aşağı ve içe hareket eder; 2. ifadeye D demek hatalıdır."],
+  coz="1. ifade doğrudur (D doğru), 2. ifade yanlıştır çünkü soluk verirken kaburgalar aşağı ve içe hareket eder (D yanlış), 3. ifade doğrudur (D doğru), 4. ifade doğrudur çünkü alveoller bronşçukların ucundadır (Y yanlış), 5. ifade yanlıştır çünkü ses telleri gırtlaktadır (Y doğru). Kaan 1, 3 ve 5. ifadeleri doğru değerlendirmiştir. 4 cevabı, 4. ifadenin doğru olduğunu gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="neden-sonuç",kalip="görselli",z="kolay",g="P25",
+  k="Yutkunmayı anlatan bir şemada lokmanın yolu çizilmiş ve bir yapı yıldızla işaretlenmiştir.\n\n**Yemek yerken gülüp konuşmak lokmanın yanlış yola kaçmasına yol açabilir; bunun nedeni yıldızlı yapıyla ilgili hangi durumdur?**",
+  s=["Konuşurken açık kaldığı için lokmanın soluk borusuna geçmesini önleyememesi",
+     "Konuşurken kasılarak lokmayı mideye iten hareketleri durdurması",
+     "Konuşurken burun boşluğunu kapatarak havanın girişini engellemesi",
+     "Lokmayı sindirip küçük parçalara ayırma görevini yapamaması"],
+  cel=[None,"Yıldızlı yapı gırtlak kapağıdır; lokmayı mideye iten kasılmalar yemek borusunda olur.",
+       "Gırtlak kapağı burun boşluğunu kapatmaz; gırtlağın girişini örter.",
+       "Gırtlak kapağı sindirim yapmaz; yalnız soluk yolunun girişini kapatır."],
+  coz="Yıldız, gırtlağın girişini örten gırtlak kapağını göstermektedir; şemada yutkunma sırasında kapak kapanmış, lokma arkadaki yemek borusuna geçmektedir. Konuşurken ve gülerken hava gırtlaktan geçtiği için kapak açık kalır; bu sırada yutkunulursa lokma soluk borusuna kaçabilir. 'Mideye iten hareketleri durdurması' çeldiricisi, gırtlak kapağını yemek borusuyla karıştıran öğrenciyi yakalar.")
+
+t(tip="karar-tercih",kalip="görselli",z="orta",g="P26",
+  k="Bir nefes çalıştırıcısı, üç farklı nefes alma tekniğini aynı kişiye uygulatıp ölçümlerini tabloya yazdı.\n\n**Ölçümlere göre önerilmesi gereken teknik ve gerekçesi hangisidir?**",
+  s=["Diyafram nefesi; daha seyrek soluk alınmasına rağmen her solukta daha fazla hava alınmaktadır.",
+     "Ağızdan kesik nefes; dakikadaki soluk sayısı en fazla olduğu için en çok hava bu teknikte alınır.",
+     "Göğüsten hızlı nefes; omuzlar belirgin hareket ettiği için akciğerler daha çok genişler.",
+     "Diyafram nefesi; dakikadaki soluk sayısı en fazla olan teknik budur."],
+  cel=[None,"Bu teknikte bir solukta yalnız 0,3 L hava alınır; soluk sayısının fazla olması derin soluk alındığını göstermez.",
+       "Omuz hareketi akciğerin derin bölümlerine hava ulaştırmaz; bir solukta alınan hava 0,4 L'de kalmıştır.",
+       "Diyafram nefesinde dakikadaki soluk sayısı (8) en azdır; gerekçe tabloyla çelişir."],
+  coz="Tabloda diyafram nefesinde dakikada 8 soluk alınırken her solukta 0,9 L hava alınmıştır; diğer tekniklerde soluk sayısı 20-24'e çıkmasına rağmen bir solukta yalnız 0,3-0,4 L hava alınmıştır. Daha az ve derin soluk, kişiyi daha az yorar ve akciğerlerin derin bölümlerine hava ulaştırır. Ağızdan kesik nefes en güçlü çeldiricidir; sık soluk almak her solukta az hava alındığını gizleyebilir.")
+
+t(tip="sıralama-süreç",kalip="görselli",z="zor",g="P27",
+  k="Vücut hücrelerinde oluşan bir karbondioksit molekülü kanla akciğere ulaşıyor ve verilen solukla dışarı atılıyor. Solunum sistemi şemasında bazı yapılar işaretlenmiştir.\n\n**Bu molekül akciğere ulaştıktan sonra işaretli yapılardan hangi sırayla geçer?**",
+  s=["Yıldız - Daire - Üçgen - Kare","Kare - Üçgen - Daire - Yıldız","Yıldız - Üçgen - Daire - Kare","Daire - Yıldız - Üçgen - Kare"],
+  cel=[None,"Bu sıra, dışarıdan alınan havanın izlediği yoldur; karbondioksit ters yönde ilerler.",
+       "Bronş (daire) akciğerin içindedir; molekül gırtlağa (üçgen) bronştan geçtikten sonra ulaşır.",
+       "Karbondioksit kandan önce alveole (yıldız) geçer; bronşa ancak alveolden sonra ulaşır."],
+  coz="Kanla akciğere gelen karbondioksit önce kılcal damardan alveole (yıldız) geçer. Verilen solukla alveolden bronşçuklara, oradan sağ ana bronşa (daire), soluk borusundan gırtlağa (üçgen), yutaktan sonra da burun boşluğuna (kare) ulaşıp dışarı atılır. 'Kare - Üçgen - Daire - Yıldız' çeldiricisi, alınan havanın yolunu verilen havanınkiyle karıştıran öğrenciyi yakalar.")
+
+t(tip="olumsuz kök",kalip="görselli",z="orta",g="P28",
+  k="Sınıfta pet şişe, balon ve lastik zarla yapılan solunum modeli iki farklı durumda gösterildi.\n\n**İki duruma ait aşağıdaki yorumlardan hangisi yanlıştır?**",
+  s=["1. durumda lastik zar yukarı itildiği için balonlar şişmiştir.",
+     "2. durumda lastik zarın aşağı çekilmesi diyaframın kasılmasını temsil eder.",
+     "Balonlar akciğerleri, Y biçimli pipet soluk borusu ile bronşları temsil eder.",
+     "1. durumda şişenin iç hacmi azaldığı için balonlardaki hava dışarı çıkmıştır."],
+  cel=[None,"Bu yorum doğrudur; 2. durumda lastik aşağı çekilmiş ve balonlar şişmiştir, bu da kasılıp aşağı inen diyaframa karşılık gelir.",
+       "Bu yorum doğrudur; balonlar havayla dolup boşalan akciğerleri, tek borudan ikiye ayrılan pipet de soluk borusu ve bronşları gösterir.",
+       "Bu yorum doğrudur; lastik itilince şişenin hacmi azalır, basınç artar ve balonlar söner."],
+  coz="Çizimde 1. durumda lastik yukarı itilmiş ve balonlar buruşmuştur; 2. durumda lastik aşağı çekilmiş ve balonlar şişmiştir. Bu nedenle '1. durumda balonlar şişmiştir' yorumu yanlıştır. Lastiğin itilmesi diyaframın gevşeyip kubbeleşmesini, çekilmesi kasılıp aşağı inmesini temsil eder; hacim azalınca hava dışarı çıkar, artınca içeri dolar.")
+
+t(tip="görüş değerlendirme",kalip="grafikli",z="zor",g="P29",
+  k="Bir soluk alıp verme sırasında akciğer içindeki basıncın dış ortam basıncından farkı ölçülüp grafiğe aktarıldı. Grafiği inceleyen öğrenciler şunları söyledi:\nBora: \"0-2. saniyeler arasında hava akciğerlere girmektedir.\"\nNil: \"2-5. saniyeler arasında diyafram kasılmış durumdadır.\"\nTuna: \"Basınç farkının sıfır olduğu anlarda hava akışı durur.\"\n\n**Grafiğe göre hangi öğrencilerin söyledikleri doğrudur?**",
+  s=["Bora ve Tuna","Yalnız Bora","Bora ve Nil","Nil ve Tuna"],
+  cel=[None,"Tuna da haklıdır; basınçlar eşitken hava ne içeri ne dışarı akar.",
+       "2-5. saniyelerde akciğer içi basınç dış ortamdan yüksektir, yani soluk verilmektedir; bu sırada diyafram gevşer.",
+       "Nil'in söylediği yanlıştır; soluk vermede diyafram gevşeyerek kubbeleşir."],
+  coz="0-2. saniyeler arasında grafik sıfırın altındadır; akciğer içi basınç dış ortamdan düşük olduğu için hava içeri girer (Bora doğru). 2-5. saniyeler arasında grafik sıfırın üstündedir; hava dışarı çıkar, yani soluk verilmektedir ve bu sırada diyafram gevşemiş durumdadır (Nil yanlış). Hava, basınç yüksek yerden düşük yere aktığı için basınçların eşit olduğu anlarda akış durur (Tuna doğru).")
+
+t(tip="karşılaştırma",kalip="uzun şıklı",z="kolay",
+  k="Yutak ile gırtlağı karıştıran Tolga'ya, iki yapının farkını en iyi anlatan açıklamayı seçmesi söylendi.\n\n**Tolga'nın seçmesi gereken açıklama hangisidir?**",
+  s=["Yutak hem havanın hem besinin geçtiği ortak yoldur; gırtlak yalnız havanın geçtiği, ses tellerini taşıyan yapıdır.",
+     "Gırtlak hem havanın hem besinin geçtiği ortak yoldur; yutak yalnız havanın geçtiği, ses tellerini taşıyan yapıdır.",
+     "Yutak yalnız besinin geçtiği yoldur; gırtlak ise besin ile havayı birbirinden ayıran kıkırdak halkalı bir borudur.",
+     "Yutak ve gırtlak aynı yapının iki adıdır; ikisi de havayı ısıtıp nemlendiren kıllarla kaplıdır."],
+  cel=[None,"Görevler ters eşleştirilmiştir; ses telleri yutakta değil gırtlaktadır.",
+       "Yutaktan hava da geçer; kıkırdak halkalı boru ise soluk borusudur.",
+       "Yutak ve gırtlak farklı yapılardır; havayı ısıtıp nemlendiren kıllı yapı burundur."],
+  coz="Yutak, burun ve ağız boşluğunun arkasındaki ortak yoldur; buradan hem hava hem besin geçer. Gırtlak yutaktan sonra gelir, yalnız havanın geçtiği yoldur; ses telleri burada bulunur ve kapağı yutkunurken kapanır. Ters eşleştirme yapan seçenek en güçlü çeldiricidir; iki adın benzerliği bu karışıklığa yol açar.")
+
+t(tip="deney tasarımı",kalip="bağlam",z="orta",
+  k="Mehmet, verilen solukta su buharı bulunduğunu göstermek için buzdolabından çıkardığı soğuk bir aynaya birkaç kez nefes verdi ve aynanın buğulandığını gördü.\n\n**Mehmet'in sonucunun güvenilir olması için ayrıca ne yapması gerekir?**",
+  s=["Aynı sıcaklıktaki ikinci bir aynayı nefes vermeden aynı süre oda havasında bekletmek",
+     "Aynı aynaya bu kez ağzını kapatıp burnundan nefes vermek",
+     "Aynayı ısıttıktan sonra üzerine yeniden nefes vermek",
+     "Deneyi farklı bir gün, başka büyüklükte bir aynayla tekrarlamak"],
+  cel=[None,"Burundan ya da ağızdan verilen soluk aynı türden havadır; bu deneme buğunun kaynağını ayırt etmez.",
+       "Aynayı ısıtmak sıcaklığı değiştirir; iki deneme arasında birden fazla değişken farklı olur.",
+       "Ayna büyüklüğü ve gün değiştiğinde iki deneme arasında birden fazla koşul farklılaşır."],
+  coz="Soğuk ayna oda havasındaki nem nedeniyle de buğulanabilir; bu yüzden buğunun verilen soluktan geldiğini göstermek için bir kontrol gerekir. Aynı sıcaklıktaki ikinci ayna nefes verilmeden aynı süre bekletilirse ve buğulanmazsa, buğunun verilen soluktaki su buharından kaynaklandığı anlaşılır. 'Aynayı ısıtıp yeniden nefes vermek' çeldiricisi, sıcaklığı da değiştirdiği için sonucu belirsizleştirir.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P30",
+  k="Kış günü −5 °C'lik havada yürüyen bir kişinin soluk yolunun farklı yerlerinde havanın sıcaklığı ölçülmüş ve sütun grafiğinde gösterilmiştir.\n\n**Bu sütun grafiği hangi yapının görevini en açık biçimde destekler?**",
+  s=["Burnun, alınan havayı ısıtması","Alveolün, oksijeni kana geçirmesi","Gırtlağın, ses oluşturması","Diyaframın, kasılarak göğüs boşluğunu genişletmesi"],
+  cel=[None,"Grafik sıcaklık değişimini gösterir; oksijenin kana geçişiyle ilgili veri içermez.",
+       "Grafikte ses ya da ses telleriyle ilgili bir ölçüm yoktur.",
+       "Grafik göğüs boşluğunun hacmini değil, havanın sıcaklığını göstermektedir."],
+  coz="Grafikte dış ortamda −5 °C olan hava, burundan geçip yutağa ulaştığında 25 °C'ye çıkmıştır; sonraki yapılarda ise artış daha azdır (32 ve 37 °C). En büyük ısınmanın havanın burundan geçtiği bölümde olması, burnun alınan havayı ısıttığını destekler. Diğer seçenekler doğru bilgiler içerse de grafikteki sıcaklık verisiyle desteklenmez.")
+
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",sira=True,dogru="I, II ve III",
+  k="Bilim olimpiyatına hazırlanan Elçin, soluk verme sırasında gerçekleşen olayları defterine yazdı:\nI. Diyafram gevşeyerek kubbe biçimini alır.\nII. Kaburgalar aşağı ve içe doğru hareket eder.\nIII. Akciğerlerdeki basınç dış ortam basıncından yüksek olur.\n\n**Elçin'in yazdıklarından hangileri soluk verme için doğrudur?**",
+  s=ONC2,
+  cel=["I ve III de doğrudur; diyafram gevşer ve hacim azaldığı için akciğer içi basınç yükselir.",
+       "II de doğrudur; soluk vermede kaburgalar aşağı ve içe doğru hareket eder.",
+       "I de doğrudur; soluk vermede diyafram gevşeyip kubbeleşir.",None],
+  coz="Soluk vermede diyafram gevşeyerek kubbe biçimini alır (I) ve kaburgalar aşağı ve içe doğru hareket eder (II). Bu hareketlerle göğüs boşluğunun hacmi azalır, akciğerlerdeki basınç dış ortamdan yüksek olur (III) ve hava dışarı çıkar. 'II ve III' çeldiricisi, diyaframın soluk vermede kasıldığını sanan öğrenciyi yakalar.")
+
+t(tip="hata bulma",kalip="uzun şıklı",z="orta",
+  k="Fen dersinde \"Solunum sistemim\" başlıklı paragraf yazan Irmak'ın metninde bir bilimsel hata bulunuyor:\n(1) Soluk aldığımda hava burnumda ısınıp nemlenir. (2) Hava yutak ve gırtlaktan geçerek soluk borusuna ulaşır. (3) Soluk borusu ikiye ayrılarak bronşları oluşturur. (4) Oksijen, bronşların duvarından kana geçer.\n\n**Irmak'ın metnindeki hatalı cümle ve doğru düzeltmesi hangi seçenekte verilmiştir?**",
+  s=["4. cümle; oksijen, bronşçukların ucundaki alveollerin duvarından kana geçer.",
+     "1. cümle; hava burunda soğutulup kurutulur, böylece akciğerler korunur.",
+     "2. cümle; hava önce gırtlaktan sonra yutaktan geçerek soluk borusuna ulaşır.",
+     "3. cümle; soluk borusu ikiye ayrılarak doğrudan alveolleri oluşturur."],
+  cel=[None,"Burun havayı soğutmaz ve kurutmaz; tersine ısıtır ve nemlendirir, 1. cümle doğrudur.",
+       "Hava önce yutaktan sonra gırtlaktan geçer; 2. cümledeki sıra doğrudur.",
+       "Soluk borusu bronşlara ayrılır; alveoller bronşçukların ucundadır, 3. cümle doğrudur."],
+  coz="Irmak'ın ilk üç cümlesi solunum yolunu doğru anlatmaktadır. 4. cümlede oksijenin bronş duvarından kana geçtiği yazılmıştır; oysa bronşların duvarı kalındır ve gaz değişimi bronşçukların ucundaki, duvarı tek kat hücreden oluşan alveollerde gerçekleşir. 3. cümleyi hatalı sanıp 'doğrudan alveolleri oluşturur' diye düzelten seçenek, yeni bir hata eklediği için en güçlü çeldiricidir.")
+
+t(tip="model-benzetme",kalip="görselli",z="zor",g="P31",
+  k="Demirci ocağında kullanılan bir körüğün iki durumu çizilmiştir. Öğretmen, körüğün akciğerlere benzetilebileceğini ama benzetmenin dikkatle kurulması gerektiğini söyledi.\n\n**Körük ile akciğerler arasındaki benzetmeyi en doğru kuran açıklama hangisidir?**",
+  s=["Körüğü eller açıp kapatır; akciğerleri de kendileri değil, diyafram ve kaburgalar arasındaki kaslar genişletip daraltır.",
+     "Körük kendi kendine açılıp kapanır; akciğerler de kendi kaslarıyla kasılarak havayı içeri çeker.",
+     "Körük açılınca hava dışarı çıkar; akciğerler de genişleyince içlerindeki hava dışarı atılır.",
+     "Körüğün içinde havanın oksijeni tutulur; akciğerler de havayı uzun süre depolar."],
+  cel=[None,"Çizimde körüğü eller açıp kapatmaktadır; akciğerlerde de kas yoktur.",
+       "1. durumda körük açılmış ve içine hava dolmaktadır; hava 2. durumda, körük kapanınca çıkar.",
+       "Körük havayı depolamaz, iter; akciğerler de havayı depolamaz, sürekli alıp verir."],
+  coz="Çizimde körüğün kolları ellerle ayrılınca körük genişlemekte, kollar birleştirilince havanın uçtan çıktığı görülmektedir. Akciğerlerde de kas yoktur; diyafram ve kaburgalar arasındaki kaslar göğüs boşluğunu genişletince akciğerler genişleyip hava alır, daralınca hava verir. 'Akciğerler kendi kaslarıyla kasılır' çeldiricisi, en yaygın kavram yanılgısını temsil eder.")
+
+t(tip="hipotez sınama",kalip="görselli",z="kolay",g="P32",
+  k="Solunum modeliyle çalışan Ufuk, lastik zarı farklı mesafelerde aşağı çekip balonların çapını ölçtü.\n\n**Ufuk'un ölçümleri hangi hipotezi destekler?**",
+  s=["Lastik zar ne kadar çok aşağı çekilirse balonlara o kadar çok hava dolar.",
+     "Balonların çapı lastik zarın çekilme mesafesinden etkilenmez.",
+     "Lastik zar aşağı çekildikçe balonlar söner.",
+     "Balonların büyüklüğü yalnız pipetin uzunluğuna bağlıdır."],
+  cel=[None,"Tabloda mesafe 0'dan 3 cm'ye çıktıkça çap 3'ten 7 cm'ye çıkmıştır; çap mesafeden etkilenmiştir.",
+       "Lastik çekildikçe balonların çapı azalmamış, artmıştır.",
+       "Pipetin uzunluğu bu denemelerde değiştirilmemiştir; bu hipotez sınanmamıştır."],
+  coz="Tabloda lastiğin çekildiği mesafe 0, 1, 2 ve 3 cm'ye çıktıkça balonların çapı 3, 4, 5,5 ve 7 cm'ye çıkmıştır. Lastik daha çok çekildikçe şişenin hacmi daha çok artar, balonlara daha çok hava dolar. Bu durum diyafram ne kadar aşağı inerse akciğerlere o kadar çok hava dolduğunu modellemektedir. Pipet uzunluğuyla ilgili çeldirici, sınanmayan bir değişkene dayanır.")
+
+t(tip="varsayım",kalip="görselli",z="orta",g="P33",
+  k="Bir mühendislik kulübünde öğrenciler, iki hortumu aynı biçimde bükerek içinden hava geçip geçmediğini denedi.\n\n**Soluk borusundaki kıkırdak halkalar olmasaydı soluk borusu hangi hortuma benzerdi ve bunun sonucu ne olurdu?**",
+  s=["2. hortuma; soluk borusu kolayca kapanır, hava akciğerlere ulaşamazdı.",
+     "1. hortuma; soluk borusu hiç kapanmaz, hava geçişi kolaylaşırdı.",
+     "2. hortuma; hava geçişi değişmez, yalnız ses çıkarmak zorlaşırdı.",
+     "1. hortuma; soluk borusu bükülemez, boyun hareket edemezdi."],
+  cel=[None,"1. hortum halkalı olduğu için açık kalmıştır; halkalar olmasaydı soluk borusu bu hortuma değil 2. hortuma benzerdi.",
+       "Çizimde 2. hortum büküldüğünde yassılaşıp kapanmıştır; hava geçişi değişmez denemez.",
+       "Halkalı hortum bükülebilmektedir; halkalar bükülmeyi değil kapanmayı engeller."],
+  coz="Çizimde halkalı 1. hortum büküldüğünde kesiti yuvarlak ve açık kalmış, halkasız 2. hortum ise bükülme yerinde yassılaşıp kapanmıştır. Soluk borusundaki kıkırdak halkalar da borunun kapanmasını önler. Halkalar olmasaydı soluk borusu 2. hortum gibi kolayca kapanır, hava akciğerlere ulaşamazdı. '1. hortuma' çeldiricisi, görseldeki iki hortumu karıştıran öğrenciyi yakalar.")
+
+t(tip="olumsuz kök",kalip="bağlam",z="zor",
+  k="Sağlık sınıfına konuk olan hemşire, akciğerlerin gaz değişimine uygun yapısını anlatırken bazı özellikleri saydı.\n\n**Aşağıdakilerden hangisi alveollerde gaz değişimini kolaylaştıran bir özellik değildir?**",
+  s=["Duvarlarının kıkırdak halkalarla desteklenmesi","Sayılarının çok fazla olması ve geniş bir yüzey oluşturması",
+     "Duvarlarının tek kat hücreden oluşması","Her birinin sık bir kılcal damar ağıyla sarılı olması"],
+  cel=[None,"Bu özellik gaz değişimini kolaylaştırır; çok sayıda alveol gazların geçtiği yüzeyi büyütür.",
+       "Bu özellik gaz değişimini kolaylaştırır; ince duvardan gazlar kolay geçer.",
+       "Bu özellik gaz değişimini kolaylaştırır; kılcal damarlar kanı alveolün hemen yanına getirir."],
+  coz="Alveollerin sayısının çok olması geniş bir yüzey, duvarlarının tek kat hücre olması kısa bir geçiş yolu, kılcal damar ağıyla sarılı olmaları da kanla yakın temas sağlar; bunların hepsi gaz değişimini kolaylaştırır. Kıkırdak halkalar ise alveollerde değil soluk borusu ve bronşlarda bulunur; görevleri borunun kapanmasını önlemektir. Bu soruda en sık yapılan hata, soluk borusunun özelliğini alveole yüklemektir.")
+
+t(tip="karar-tercih",kalip="görselli",z="kolay",g="P34",
+  k="Rehber öğretmen, sınav kaygısını azaltmak için sınıfa bir nefes egzersizi yaptırdı; egzersiz sırasında üç öğrencinin oturuşu çizildi.\n\n**Çizime göre doğru nefes alma tekniğini uygulayan öğrenci ve gerekçesi hangisidir?**",
+  s=["Lale; dik oturup ağzı kapalıyken diyaframını kullanarak soluk almaktadır.",
+     "Okan; öne eğilip omuzlarını kaldırdığı için akciğerleri daha çok genişler.",
+     "Pınar; geriye yaslanıp ağzından soluk aldığı için hava daha hızlı girer.",
+     "Okan; ağzından soluk aldığı için hava ısıtılmadan hızlıca akciğerlere ulaşır."],
+  cel=[None,"Öne eğilmek göğüs boşluğunu daraltır; omuzları kaldırarak alınan nefes yüzeyseldir.",
+       "Çökük oturuş göğüs boşluğunu daraltır; ağızdan alınan hava süzülmeden ve ısıtılmadan girer.",
+       "Havanın ısıtılmadan girmesi bir üstünlük değildir; burun havayı süzer, ısıtır ve nemlendirir."],
+  coz="Çizimde Lale dik oturmakta, ağzı kapalıdır; eli karnındadır ve karnı hafifçe şişmiştir, omuzları rahattır. Bu, burundan alınan ve diyaframın kasılıp aşağı indiği doğru nefes alma tekniğidir. Okan'ın omuzları kalkmış ve öne eğilmiştir, Pınar ise çökük oturup ağzından soluk almaktadır; iki durumda da göğüs boşluğu yeterince genişleyemez. Okan'ı seçen ilk çeldirici, omuz hareketini derin nefes sanan öğrenciyi yakalar.")
+
+t(tip="neden-sonuç",kalip="bağlam",z="kolay",
+  k="Kahkahalarla gülen Yiğit'i birden hıçkırık tuttu. Hıçkırık, diyaframın istemsiz ve ani biçimde kasılmasıyla oluşur.\n\n**Diyaframın ani kasılması sırasında göğüs boşluğunda ne olur?**",
+  s=["Göğüs boşluğunun hacmi aniden artar ve hava hızla içeri çekilir.",
+     "Göğüs boşluğunun hacmi aniden azalır ve hava hızla dışarı atılır.",
+     "Göğüs boşluğunun hacmi değişmez, yalnız ses telleri titreşir.",
+     "Akciğerler kendiliğinden büzülür ve diyaframı yukarı çeker."],
+  cel=[None,"Hacmin azalması diyaframın gevşeyip kubbeleştiği soluk vermede olur.",
+       "Diyafram kasılınca aşağı iner; göğüs boşluğunun hacmi değişir.",
+       "Akciğerlerde kas yoktur; diyaframı yukarı çekemez."],
+  coz="Diyafram kasıldığında düzleşip aşağı iner ve göğüs boşluğunun hacmi artar; bu, soluk almadaki olaydır. Hıçkırıkta kasılma ani olduğu için hava da hızla içeri çekilir. 'Hacim azalır' çeldiricisi, diyaframın kasılması ile gevşemesinin sonuçlarını karıştıran öğrenciyi yakalar.")
+
+t(tip="karşılaştırma",kalip="görselli",z="orta",g="P35",
+  k="Mikroskop görüntülerinden çizilen üç kesitte, solunum sistemine ait üç farklı yapının duvarı görülüyor.\n\n**Kesitler için yapılan eşleştirmelerden hangisi doğrudur?**",
+  s=["K: soluk borusu, L: bronşçuk, M: alveol","K: alveol, L: bronşçuk, M: soluk borusu",
+     "K: bronşçuk, L: soluk borusu, M: alveol","K: soluk borusu, L: alveol, M: bronşçuk"],
+  cel=[None,"K'nin duvarı kalın ve kıkırdaklıdır; alveolün duvarı ise tek kat hücreden oluşur.",
+       "L'de kıkırdak yoktur ve boru dardır; kıkırdaklı geniş boru K'dir.",
+       "L bir borudur; çevresi kılcal damarlarla sarılı ince duvarlı kese M'dir."],
+  coz="K'de geniş bir borunun kalın duvarında C biçimli kıkırdak ve iç yüzeyde tüy benzeri yapılar vardır; bu soluk borusudur. L'de kıkırdaksız, ince ve dar bir boru görülür; bu bronşçuktur. M'de tek kat hücreden oluşan ince duvarlı bir kese, sık kılcal damarlarla sarılmıştır; bu alveoldür. K ile L'nin yerini değiştiren seçenek, kıkırdak desteğinin kalın borulara özgü olduğunu bilmeyen öğrenciyi yakalar.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P36",
+  k="Bir alveolün çevresindeki kılcal damar boyunca kandaki oksijen ve karbondioksit miktarları ölçülerek çizgi grafikte gösterilmiştir.\n\n**Kılcal damar grafiğine dayanarak yapılan yorumlardan hangisi doğrudur?**",
+  s=["Gaz değişiminin büyük bölümü kan kılcal damarın ilk kısmındayken gerçekleşir.",
+     "Kandaki oksijen miktarı kılcal damar boyunca sürekli azalır.",
+     "Karbondioksit miktarı kılcal damarın sonunda başlangıçtakinden fazladır.",
+     "Oksijen ve karbondioksit miktarları kılcal damar boyunca aynı hızla artar."],
+  cel=[None,"Grafikte oksijen 40'tan 100'e artmıştır; azalma yoktur.",
+       "Karbondioksit 46'dan 40'a düşmüştür; sonundaki miktar başlangıçtakinden azdır.",
+       "Oksijen artarken karbondioksit azalmıştır; ikisi aynı yönde değişmez."],
+  coz="Grafikte kandaki oksijen kılcal damarın başında 40 iken ilk iki bölümde 95'e çıkmış, sonra 100'de sabitlenmiştir; karbondioksit de 46'dan 40'a ilk bölümlerde inip sabit kalmıştır. Değişimin ilk kısımda tamamlanması, gaz değişiminin büyük bölümünün kan alveolün yanına gelir gelmez gerçekleştiğini gösterir. 'Aynı hızla artar' çeldiricisi, iki çizginin zıt yönde değiştiğini gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",g="P37",sira=True,dogru="I ve III",
+  k="Kavram haritası hazırlayan Damla, bazı yapıların adlarını K, L ve M harfleriyle gizledi ve arkadaşına şu ifadeleri değerlendirmesini söyledi:\nI. K, hem havanın hem lokmanın geçtiği ortak yoldur.\nII. L, yutkunurken açık kalarak lokmanın geçmesini sağlar.\nIII. M'nin duvarından oksijen kana geçer.\n\n**Damla'nın kavram haritasına göre bu ifadelerden hangileri doğrudur?**",
+  s=ONC,
+  cel=["III de doğrudur; M bronşçuğun ucundaki alveoldür ve oksijeni kılcal damara verir.",
+       "II yanlıştır; L gırtlaktır ve yutkunurken kapağı kapanarak lokmanın soluk yoluna girmesini önler.",None,
+       "II yanlıştır; ayrıca I doğru olduğu hâlde bu seçenekte yer almaz."],
+  coz="Haritada K'ye hem burundan ısıtılmış hava hem de lokma gelmektedir; K yutaktır ve ortak yoldur (I doğru). K'den L'ye yalnız hava geçer ve L'den soluk borusuna gidilir; L gırtlaktır, yutkunurken kapağı kapanır, lokmanın geçmesini sağlamaz (II yanlış). M bronşçuğun ucundadır ve kılcal damara oksijen verir; M alveoldür (III doğru).")
+
+# ---------------------------------------------------------------- OYSS
 O=[]
 def o(**k): O.append(k)
-o(tip="organlar",z="orta",g="O1",k="Şekilde solunum sisteminin yapıları numaralarla gösterilmiştir.",p=[("1-6 numaralı yapıların adlarını yazınız.","1 burun, 2 yutak, 3 gırtlak, 4 soluk borusu, 5 bronş, 6 alveol.",6,"Her doğru ad 1 puan."),("Gaz değişiminin yapıldığı yapının numarasını yazınız.","6",1,"Kısmi puan yoktur.")])
-o(tip="gaz değişimi",z="orta",g="O2",k="Şekilde bir alveol ve kılcal damar gösterilmiştir; oklarla gösterilen gazların adları yazılmamıştır.",p=[("Alveolden kana ve kandan alveole geçen gazları yazınız.","Alveolden kana oksijen, kandan alveole karbondioksit.",2,"Her doğru gaz 1 puan."),("Alveolün gaz değişimine uygun iki özelliğini yazınız.","Tek kat hücreli ince duvar, kılcal ağ, geniş yüzey.",2,"Her özellik 1 puan.")])
-o(tip="soluk alma-verme",z="zor",g="O3",k="Şekilde solunumun iki evresi gösterilmiştir.",p=[("1 ve 2 numaralı evrelerin adlarını yazınız.","1 soluk alma, 2 soluk verme.",2,"Her doğru ad 1 puan."),("Her evrede diyafram ve göğüs hacmindeki değişimi açıklayınız.","Almada diyafram kasılır düzleşir, hacim artar; vermede gevşer kubbeleşir, hacim azalır.",4,"Her evre için diyafram 1, hacim 1 puan.")])
-o(tip="gaz değişimi",z="zor",g="O4",k="Grafikte K ve L havalarındaki gaz oranları verilmiştir.",p=[("Hangisinin alınan, hangisinin verilen hava olduğunu gerekçesiyle yazınız.","K alınan (O₂ fazla), L verilen (CO₂ fazla).",2,"Gerekçesiz 1 puan."),("Verilen havadaki karbondioksitin kaynağını açıklayınız.","Hücrelerde enerji üretimi sonucu oluşur, kanla alveole taşınır.",2,"Eksik 1 puan.")])
-o(tip="model",z="orta",g="O5",k="Şekildeki modelde balonlar akciğerleri, lastik zar diyaframı temsil eder.",p=[("K ve L durumlarının hangi solunum evresini modellediğini yazınız.","K soluk alma, L soluk verme.",2,"Her doğru evre 1 puan."),("Modelin bir eksik yönünü yazınız.","Kaburga hareketi, alveoller, gaz değişimi gösterilmez.",1,"Kısmi puan yoktur.")])
-o(tip="burun",z="kolay",g=None,k="Burundan nefes almak ağızdan nefes almaktan daha sağlıklıdır.",p=[("Burnun havaya yaptığı üç işlemi yazınız.","Isıtır, nemlendirir, temizler.",3,"Her işlem 1 puan.")])
-o(tip="organlar",z="orta",g=None,k="Solunum sisteminin bazı organları: gırtlak, soluk borusu, bronş.",p=[("Her organın birer görevini yazınız.","Gırtlak: ses, hava geçişi; soluk borusu: havayı iletir, temizler; bronş: havayı akciğere dağıtır.",3,"Her görev 1 puan.")])
-o(tip="analoji",z="orta",g=None,k="Solunum sistemini bir ağaca benzetebiliriz.",p=[("Ağacın gövdesi, dalları ve yaprakları hangi yapılara karşılık gelir?","Gövde soluk borusu, dallar bronş/bronşçuk, yapraklar alveol.",3,"Her eşleştirme 1 puan.")])
-o(tip="doğru nefes",z="orta",g=None,k="Doğru nefes alma tekniği sağlıklı solunum için önemlidir.",p=[("Doğru nefes alma tekniğini iki adımda açıklayınız.","Burundan yavaş ve derin alınır, diyafram kullanılır; ağızdan yavaşça verilir.",2,"Her adım 1 puan."),("Bu tekniğin bir yararını yazınız.","Akciğerlere daha çok hava girer, hava temizlenir.",1,"Kısmi puan yoktur.")])
-o(tip="soluk borusu",z="kolay",g=None,k="Soluk borusunun duvarında kıkırdak halkalar, iç yüzeyinde mukus ve siller bulunur.",p=[("Kıkırdak halkaların ve mukus-sillerin görevlerini yazınız.","Halkalar borunun kapanmasını önler; mukus ve siller tozu tutar, dışarı iletir.",2,"Her görev 1 puan.")])
-o(tip="diyafram",z="orta",g=None,k="Diyafram solunumda önemli rol oynayan bir kastır.",p=[("Diyaframın vücuttaki konumunu yazınız.","Göğüs ve karın boşluğu arasında.",1,"Kısmi puan yoktur."),("Diyafram kasıldığında solunumda ne olacağını açıklayınız.","Düzleşir, aşağı iner, göğüs hacmi artar, hava girer.",2,"Eksik 1 puan.")])
-o(tip="bronş-alveol",z="zor",g=None,k="Akciğerlerde çok sayıda küçük alveol bulunması, az sayıda büyük alveol bulunmasından daha avantajlıdır.",p=[("Bu durumun nedenini açıklayınız.","Çok sayıda küçük alveol toplam yüzey alanını artırır, gaz değişimi hızlanır.",2,"Eksik 1 puan.")])
-o(tip="gaz değişimi",z="kolay",g=None,k="Pipetle kireç suyuna nefes üfleyen öğrenci kireç suyunun bulanıklaştığını görmüştür.",p=[("Bulanıklaşmaya neden olan gazı yazınız.","Karbondioksit.",1,"Kısmi puan yoktur."),("Bu gazın vücutta nerede oluştuğunu yazınız.","Hücrelerde.",1,"Kısmi puan yoktur.")])
-o(tip="model",z="zor",g=None,k="Pet şişe, balon, pipet ve lastik eldivenle bir solunum modeli tasarlayacaksınız.",p=[("Her malzemenin hangi yapıyı temsil ettiğini yazınız.","Şişe göğüs kafesi, balon akciğer, pipet soluk borusu/bronş, eldiven diyafram.",4,"Her eşleştirme 1 puan."),("Soluk almayı modelde nasıl göstereceğinizi yazınız.","Eldiveni aşağı çekerim, balonlar şişer.",1,"Kısmi puan yoktur.")])
-o(tip="organlar",z="kolay",g=None,k="Yemek yerken konuşmak bazen öksürüğe neden olur.",p=[("Bunun nedenini gırtlak kapağı ile açıklayınız.","Konuşurken gırtlak kapağı açık kalır, besin soluk borusuna kaçabilir.",2,"Eksik 1 puan.")])
+
+o(tip="yapı-görev",z="orta",g="P38",
+  k="Ders kitabındaki solunum sistemi şemasında dört yapı yıldız, üçgen, daire ve kare işaretleriyle gösterilmiştir.",
+  p=[("Yıldız ve kare ile gösterilen yapıların adlarını ve solunumdaki birer görevini yazınız.",
+      "Yıldız: burun (burun boşluğu); havayı süzer, ısıtır ve nemlendirir. Kare: diyafram; kasılıp aşağı inerek soluk almayı, gevşeyip kubbeleşerek soluk vermeyi sağlar.",4,
+      "İki yapıyı doğru adlandırıp yalnız birinin görevini yazan öğrenciye 3 puan; yalnız iki adı doğru yazana 2 puan; diyaframın görevini yalnız 'nefes almayı sağlar' diye kasılma-gevşemeye değinmeden yazana o kısım için 1 puan verilir."),
+     ("Üçgen ile gösterilen yapının adını yazınız. Bu yapının hem konuşmada hem yutkunmada nasıl görev yaptığını açıklayınız.",
+      "Gırtlak. Konuşurken içinden geçen hava ses tellerini titreştirerek ses oluşturur; yutkunurken gırtlak kapağı kapanarak lokmanın soluk borusuna kaçmasını önler.",3,
+      "Adı doğru yazıp yalnız ses tellerinden ya da yalnız kapaktan söz eden öğrenciye 2 puan; adı yanlış ama iki görevi doğru açıklayan öğrenciye 2 puan verilir."),
+     ("Daire ile gösterilen yapının duvarındaki halkaların görevini yazınız.",
+      "Daire soluk borusudur; duvarındaki kıkırdak halkalar borunun kapanmasını önleyerek havanın sürekli geçmesini sağlar.",3,
+      "Halkaları 'kıkırdak' olarak belirtip görevi 'boruyu sağlamlaştırır' diye kapanmayı önlediğine değinmeden yazan öğrenciye 1 puan verilir.")])
+
+o(tip="deney tasarımı",z="zor",g="P39",
+  k="Selin, verdiği soluktaki karbondioksiti incelemek için kireç suyuyla bir çalışma yaptı. Her seferinde 20 mL kireç suyu kullanıp havayı bir pipetle aynı hızda gönderdi ve kireç suyunun bulanıklaşma süresini ölçtü. Kireç suyu, karbondioksit ne kadar fazlaysa o kadar çabuk bulanıklaşır.",
+  p=[("Selin'in çalışmasındaki bağımsız değişkeni ve bağımlı değişkeni yazınız.",
+      "Bağımsız değişken: kireç suyuna gönderilen havanın türü (oda havası, dinlenirken verilen soluk, egzersizden sonra verilen soluk). Bağımlı değişken: kireç suyunun bulanıklaşma süresi.",3,
+      "İki değişkeni yer değiştirerek yazan öğrenciye 1 puan; yalnız birini doğru yazana 2 puan verilir."),
+     ("Tablodaki sonuçları karşılaştırarak soluk verilen havadaki karbondioksit miktarı hakkında iki sonuç çıkarınız.",
+      "1) Verilen soluk, kireç suyunu oda havasından çok daha çabuk bulanıklaştırmıştır; verilen solukta oda havasından daha fazla karbondioksit vardır. 2) 20 kez çömelip kalktıktan sonra bulanıklaşma süresi 90 saniyeden 45 saniyeye inmiştir; hareketten sonra verilen solukta karbondioksit daha fazladır.",4,
+      "İki sonuçtan yalnız birini tablo verisiyle doğru açıklayan öğrenciye 2 puan; iki sonucu yazıp tablodaki sürelere değinmeyen öğrenciye 3 puan verilir."),
+     ("Selin sonuçlarının güvenilirliğini artırmak için çalışmasını nasıl geliştirebilir? İki öneri yazınız.",
+      "Örnek öneriler: Her ölçümü birkaç kez tekrarlayıp ortalama almak; aynı ölçümleri başka öğrencilerle de yapmak; tüpleri aynı sıcaklıkta tutmak; havayı pompa ya da aynı pipetle aynı sürede göndermek; bulanıklaşmayı arkasına konulan aynı işaretli kâğıdın görünmez olduğu anla belirlemek.",3,
+      "Uygun tek bir öneri yazan öğrenciye 2 puan; değişkenleri değiştiren (ör. her seferde farklı miktarda kireç suyu kullanmak) bir öneri o kısım için puan almaz.")])
+
+o(tip="model yorumlama",z="orta",g="P40",
+  k="Fen dersinde pet şişe, Y biçimli pipet, iki balon ve lastik zarla yapılmış bir solunum modeli iki farklı durumda incelendi.",
+  p=[("Modeldeki şişe, Y biçimli pipet, balonlar ve lastik zar solunum sisteminde hangi yapıları temsil eder?",
+      "Şişe: göğüs kafesi (göğüs boşluğu); Y biçimli pipet: soluk borusu ve bronşlar; balonlar: akciğerler; lastik zar: diyafram.",4,
+      "Dört eşleştirmeden üçünü doğru yapan öğrenciye 3 puan; ikisini doğru yapana 2 puan, birini doğru yapana 1 puan verilir."),
+     ("2. durumda balonların şişmesinin nedenini hacim ve basınç kavramlarını kullanarak açıklayınız.",
+      "Lastik zar aşağı çekilince şişenin iç hacmi artar, şişe içindeki basınç dış ortamdan düşük olur; dış ortamdaki hava pipetten balonlara dolar ve balonlar şişer.",3,
+      "Yalnız hacim artışından ya da yalnız basınç düşmesinden söz edip havanın içeri girdiğini yazan öğrenciye 2 puan; 'lastik çekildiği için' diye gerekçesiz açıklayana 1 puan verilir."),
+     ("Bu modelin gerçek solunum sistemini temsil edemediği iki yönü yazınız.",
+      "Örnek: Modelde gaz değişimi (oksijen ve karbondioksit alışverişi) yoktur; göğüs kafesini temsil eden şişe sert olduğu için kaburgaların hareketi gösterilemez; modelde burun, yutak, gırtlak gibi yapılar yoktur; gerçekte diyafram kubbe biçimlidir ve kasılarak düzleşir, lastik ise elle çekilir.",3,
+      "Uygun tek bir yön yazan öğrenciye 2 puan verilir.")])
+
+o(tip="veri yorumlama",z="zor",g="P41",
+  k="Bir spor hekimi, dinlenen bir öğrencinin akciğerlerindeki hava miktarını 24 saniye boyunca ölçtü. Öğrenci önce normal soluk alıp verdi, sonra hekimin isteğiyle bir kez olabildiğince derin soluk aldı ve ardından olabildiğince çok soluk verdi.",
+  p=[("Grafiğe göre normal bir soluk alışta akciğerlere yaklaşık kaç litre hava girer? Bu öğrenci normal soluk alırken bir dakikada kaç kez soluk alır?",
+      "Normal soluklarda hava miktarı 2,5 L ile 3,0 L arasında değiştiği için bir solukta yaklaşık 0,5 L hava girer. Her soluk 4 saniye sürdüğünden bir dakikada 60 / 4 = 15 kez soluk alır.",4,
+      "İki değerden yalnız birini doğru bulan öğrenciye 2 puan; soluk sayısını yalnız 12 saniyelik bölümdeki soluk sayısı (3) olarak yazan öğrenciye o kısım için puan verilmez."),
+     ("Grafikteki 12-14. saniyeler arasında diyafram ve kaburgaların durumunu açıklayınız.",
+      "Bu aralıkta derin soluk alınmaktadır; diyafram güçlü biçimde kasılıp aşağı iner, kaburgalar yukarı ve dışa doğru kalkar; göğüs boşluğu en çok genişler.",3,
+      "Diyafram ya da kaburgalardan yalnız birinin hareketini doğru yazan öğrenciye 2 puan verilir."),
+     ("Öğrenci olabildiğince çok soluk verdiği hâlde akciğerlerindeki hava miktarı sıfıra inmemiştir. Grafikte bunu gösteren değeri yazınız ve bu durumun solunum için önemini bir cümleyle açıklayınız.",
+      "En düşük değer yaklaşık 1,3 L'dir. Akciğerlerde her zaman bir miktar hava kaldığı için alveoller tamamen sönmez ve soluk verirken de gaz değişimi sürebilir.",3,
+      "Değeri doğru okuyup önemi açıklamayan öğrenciye 1 puan; önemi doğru açıklayıp değeri yanlış okuyan öğrenciye 2 puan verilir.")])
+
+o(tip="hata bulma",z="orta",g="P42",
+  k="Bir öğrenci, solunum yapılarının özelliklerini bir anlam çözümleme tablosunda ✓ (var) ve ✗ (yok) işaretleriyle gösterdi. Öğretmen tabloda iki hata olduğunu söyledi.",
+  p=[("Tablodaki iki hatalı işareti bulunuz; her birinin doğrusunu gerekçesiyle yazınız.",
+      "1) Soluk borusunda gaz değişimi olmaz; işaret ✗ olmalıdır, çünkü duvarı kalındır ve gaz değişimi yalnız alveollerde olur. 2) Gırtlakta ses telleri bulunur; işaret ✓ olmalıdır.",4,
+      "Bir hatayı gerekçesiyle doğru bulan öğrenciye 2 puan; iki hatayı bulup gerekçe yazmayan öğrenciye 3 puan verilir."),
+     ("Tablodaki 'Hava ile besinin ortak yolu' sütununda yalnız yutağın işaretli olması neden doğrudur?",
+      "Yutak, burun ve ağız boşluğunun arkasında bulunur; buradan hem hava hem besin geçer. Gırtlak, soluk borusu ve alveol yalnız hava yoludur; besin yutaktan yemek borusuna geçer.",3,
+      "Yalnız 'yutaktan hem hava hem besin geçer' yazıp diğer yapıların neden işaretsiz olduğuna değinmeyen öğrenciye 2 puan verilir."),
+     ("Tabloya 'Burun' satırı eklenecek olsa dört sütuna hangi işaretler konmalıdır?",
+      "Kıkırdak var: ✓ (burunun ön kısmında kıkırdak bulunur), Gaz değişimi olur: ✗, Hava ile besinin ortak yolu: ✗, Ses telleri bulunur: ✗.",3,
+      "Dört işaretten üçünü doğru koyan öğrenciye 2 puan; gaz değişimi ve ses telleri sütunlarını doğru, kıkırdak sütununu yanlış işaretleyen öğrenciye 2 puan verilir.")])
+
+o(tip="hata bulma",z="orta",g="P43",
+  k="Ümran, soluk alırken havanın izlediği yolu ve yapıların görevlerini bir akış şemasıyla gösterdi. Öğretmeni şemada iki sıralama hatası olduğunu söyledi; kutulardaki görev açıklamaları ise bulundukları sıraya göre doğrudur.",
+  p=[("Şemadaki iki hatayı bulunuz ve nasıl düzeltilmesi gerektiğini yazınız.",
+      "1) İkinci ve üçüncü kutuların adları yer değiştirmiştir: 'Hava ile besinin ortak yolu' yutak, 'Ses tellerini taşır' gırtlaktır; sıra burun, yutak, gırtlak olmalıdır. 2) Alveol ile bronşun yeri değişmelidir: soluk borusundan sonra bronş, en sonda alveol gelmelidir.",4,
+      "Hatalardan birini bulup doğru düzelten öğrenciye 2 puan; iki hatayı bulup düzeltmeyi yalnız biri için doğru yazan öğrenciye 3 puan verilir."),
+     ("Düzeltilmiş şemaya bronş ile alveol arasına eklenmesi gereken yapının adını ve özelliğini yazınız.",
+      "Bronşçuk; bronşların akciğer içinde dallanarak oluşturduğu ince borulardır, uçlarında alveoller bulunur.",3,
+      "Yalnız adı doğru yazan öğrenciye 2 puan verilir."),
+     ("Şemanın son kutusuna 'gaz değişimi burada olur' yazılmıştır. Bu kutudaki yapıda gaz değişiminin nasıl gerçekleştiğini açıklayınız.",
+      "Alveoldeki havadaki oksijen, alveolün tek kat hücreden oluşan ince duvarından geçerek çevresindeki kılcal damarlardaki kana geçer; kandaki karbondioksit ise alveoldeki havaya geçer ve verilen solukla dışarı atılır.",3,
+      "Yalnız oksijenin kana geçtiğini ya da yalnız karbondioksitin havaya geçtiğini yazan öğrenciye 2 puan verilir.")])
+
+o(tip="karşılaştırma",z="kolay",g="P44",
+  k="Okul korosunun öğretmeni, şarkı söylerken nefesin nasıl alınması gerektiğini göstermek için bir öğrencinin iki farklı duruşunu çizdi.",
+  p=[("Hangi duruşta diyafram nefesi yapılmaktadır? Çizimdeki iki ipucunu yazınız.",
+      "2. duruşta; omuzlar aşağıda ve rahattır, karın öne doğru şişmiştir.",3,
+      "Duruşu doğru seçip tek bir ipucu yazan öğrenciye 2 puan; gerekçesiz doğru seçime 1 puan verilir."),
+     ("Diyafram nefesinde soluk alırken diyaframın hareketini ve bu hareketin karnın şişmesiyle ilişkisini açıklayınız.",
+      "Diyafram kasılıp düzleşerek aşağı iner; karın organlarını aşağı ve öne ittiği için karın şişer. Bu sırada göğüs boşluğu genişler ve akciğerler derinlemesine dolar.",4,
+      "Diyaframın kasılıp aşağı indiğini yazıp karnın neden şiştiğini açıklamayan öğrenciye 2 puan verilir."),
+     ("Koro öğretmeni öğrencilerin 1. duruştaki gibi nefes almasını neden istemez?",
+      "1. duruşta omuzlar ve göğsün üst kısmı kalkarak yüzeysel nefes alınır; akciğerlerin alt bölümleri yeterince dolmaz, alınan hava azalır ve kişi çabuk yorulur, sesi kesik kesik çıkar.",3,
+      "Yalnız 'yanlış nefestir' deyip nedenini açıklamayan öğrenciye puan verilmez; akciğerin yeterince dolmadığını yazan öğrenciye 2 puan verilir.")])
+
+o(tip="deney tasarımı",z="zor",
+  k="Fen kulübündeki Batuhan, \"Verdiğimiz solukta su buharı vardır.\" hipotezini sınamak için bir deney tasarlamak istiyor. Elinde iki özdeş ayna, buzdolabı, kronometre ve bir pipet bulunuyor.",
+  p=[("Batuhan'ın deneyinin basamaklarını sırasıyla yazınız.",
+      "1) İki aynayı aynı süre buzdolabında bekletip soğutmak. 2) Aynalardan birine pipetle 10 saniye boyunca soluk vermek. 3) Diğer aynayı aynı süre, aynı yerde oda havasında bekletmek (soluk vermeden). 4) İki aynanın yüzeyini karşılaştırıp buğulanma olup olmadığını gözlemek ve kaydetmek.",5,
+      "Basamakları doğru sırada yazıp kontrol aynasını unutan öğrenciye 3 puan; kontrol aynasını kullanıp aynaların eşit sıcaklıkta olmasına ya da sürelerin eşit tutulmasına değinmeyen öğrenciye 4 puan verilir."),
+     ("Bu deneyde kontrol düzeneği hangisidir ve neden gereklidir?",
+      "Soluk verilmeden bekletilen ayna kontrol düzeneğidir; buğunun oda havasındaki nemden değil, verilen soluktaki su buharından kaynaklandığını gösterebilmek için gereklidir.",3,
+      "Kontrol düzeneğini doğru belirtip gerekliliğini açıklamayan öğrenciye 1 puan verilir."),
+     ("Hipotezin desteklenmesi için hangi sonuç gözlenmelidir?",
+      "Soluk verilen ayna buğulanmalı, kontrol aynası buğulanmamalı (ya da çok daha az buğulanmalı) dır.",2,
+      "Yalnız soluk verilen aynanın buğulanacağını yazıp kontrol aynasından söz etmeyen öğrenciye 1 puan verilir.")])
+
+o(tip="model tasarımı",z="orta",
+  k="Ayaz, performans görevi için atık malzemelerden bir solunum sistemi maketi yapacak. Elinde büyük bir pet şişe, halkalı spiral bir hortum parçası, iki pipet, üç balon, bir paket kabarcıklı ambalaj naylonu, bir eldiven ve bant bulunuyor.",
+  p=[("Ayaz'ın soluk borusu, bronşlar ve akciğerler için hangi malzemeleri seçmesi uygun olur? Her seçimi bir gerekçeyle yazınız.",
+      "Soluk borusu: halkalı spiral hortum (halkaları soluk borusunun kıkırdak halkaları gibidir, bükülse de kapanmaz). Bronşlar: iki pipet (soluk borusundan ayrılan iki ince boru gibidir). Akciğerler: iki balon (hava dolunca genişler, boşalınca küçülür).",4,
+      "Üç eşleştirmeyi doğru yapıp gerekçe yazmayan öğrenciye 2 puan; iki eşleştirmeyi gerekçesiyle doğru yapan öğrenciye 3 puan verilir."),
+     ("Alveolleri göstermek için hangi malzemeyi kullanabilir? Bu malzemenin alveollere benzeyen yönünü açıklayınız.",
+      "Kabarcıklı ambalaj naylonu; çok sayıda küçük, içi hava dolu kabarcıktan oluşur. Alveoller de çok sayıda küçük hava kesesidir ve birlikte geniş bir yüzey oluşturur.",3,
+      "Malzemeyi doğru seçip benzerliği açıklamayan öğrenciye 1 puan verilir."),
+     ("Maketin soluk alıp vermeyi gösterebilmesi için diyaframı hangi malzemeyle nasıl temsil etmesi gerektiğini yazınız.",
+      "Pet şişenin alt kısmı kesilip eldivenden kesilen lastik bu açıklığa gerilmeli ve bantla sabitlenmelidir; lastik aşağı çekilince balonlar şişer (soluk alma), yukarı itilince söner (soluk verme).",3,
+      "Lastiği diyafram olarak seçip nasıl yerleştirileceğini ya da nasıl çalıştırılacağını yazmayan öğrenciye 1 puan verilir.")])
+
+o(tip="yapı-görev",z="kolay",g="P45",
+  k="Bir sağlık broşüründe burun boşluğunun kesiti çizilmiş ve üç yapı işaretlenmiştir.",
+  p=[("Yıldız, üçgen ve daire ile gösterilen yapıların alınan hava üzerindeki etkilerini yazınız.",
+      "Yıldız (kıllar): havadaki iri toz ve parçacıkları tutar. Üçgen (mukus tabakası): havayı nemlendirir, küçük toz ve mikropları yapıştırarak tutar. Daire (kılcal damarlar): içlerindeki sıcak kanla havayı ısıtır.",6,
+      "Her doğru açıklanan yapı için 2 puan verilir; üçgen için yalnız 'tozları tutar' yazıp nemlendirmeden söz etmeyen öğrenciye o yapı için 1 puan verilir."),
+     ("Çizimdeki yapılara dayanarak burundan soluk almanın ağızdan soluk almaktan neden daha sağlıklı olduğunu açıklayınız.",
+      "Ağızda bu yapılar bulunmadığından ağızdan alınan hava süzülmeden, ısıtılmadan ve nemlendirilmeden soluk yollarına ulaşır; burundan alınan hava ise temizlenmiş, ısınmış ve nemlenmiş olarak akciğerlere gider.",4,
+      "Burnun üç işlevinden yalnız birini gerekçe olarak yazan öğrenciye 2 puan; ikisini yazana 3 puan verilir.")])
+
+o(tip="gözlem yorumlama",z="orta",g="P46",
+  k="Akciğerdeki bir alveolün büyütülmüş çiziminde iki farklı gaz turuncu ve gri toplarla gösterilmiş; toplar ince alveol duvarından okların yönünde geçmektedir.",
+  p=[("Turuncu ve gri toplar hangi gazları temsil eder? Gerekçenizi çizimdeki okların yönüyle açıklayınız.",
+      "Turuncu toplar oksijendir; alveoldeki havadan kana geçmektedir. Gri toplar karbondioksittir; kandan alveoldeki havaya geçmekte ve verilen solukla dışarı atılacaktır.",4,
+      "İki gazı doğru adlandırıp gerekçe yazmayan öğrenciye 2 puan; gazları ters adlandırıp yönleri doğru açıklayan öğrenciye 1 puan verilir."),
+     ("Alveolün duvarının ince olması ve çevresinin kılcal damarlarla sarılı olması gaz değişimini nasıl kolaylaştırır?",
+      "İnce duvar gazların geçmesi gereken yolu kısaltır, gazlar hızlı geçer. Kılcal damarlar kanı alveolün hemen yanına getirir; böylece oksijen kana, karbondioksit havaya kolayca geçer.",3,
+      "İki özellikten yalnız birinin etkisini açıklayan öğrenciye 2 puan verilir."),
+     ("Koşu sırasında bu alveolde turuncu ve gri topların geçiş miktarı nasıl değişir? Nedenini yazınız.",
+      "İkisinin geçişi de artar. Koşuda kaslar daha çok oksijen kullanır ve daha çok karbondioksit üretir; soluk sayısı da artar, bu yüzden alveolde daha çok oksijen kana, daha çok karbondioksit havaya geçer.",3,
+      "Artışı yalnız bir gaz için belirten ya da nedeni açıklamayan öğrenciye 1 puan verilir.")])
+
+o(tip="görüş değerlendirme",z="zor",
+  k="Fen bilimleri dersinde iki öğrenci soluk verme hakkında şunları söyledi:\nYasin: \"Soluk verdiğimizde akciğerlerimizdeki havanın tamamı dışarı çıkar, akciğerlerimiz bomboş kalır.\"\nŞevval: \"Soluk verdiğimiz havada hiç oksijen yoktur; aldığımız oksijenin hepsi kana geçer.\"",
+  p=[("Yasin'in görüşünü değerlendiriniz; hatalıysa düzelterek yazınız.",
+      "Yanlıştır. En çok soluk verildiğinde bile akciğerlerde bir miktar hava kalır; alveoller tamamen sönmez ve gaz değişimi soluk verme sırasında da sürer.",3,
+      "'Yanlış' deyip akciğerlerde hava kaldığını belirtmeyen öğrenciye 1 puan verilir."),
+     ("Şevval'in görüşünü değerlendiriniz; verilen havadaki oksijen hakkında bildiklerinizle açıklayınız.",
+      "Yanlıştır. Alınan havadaki oksijenin yalnız bir kısmı kana geçer; verilen havada da yaklaşık %16 oksijen bulunur. Verilen havada oksijen azalmış, karbondioksit artmıştır.",4,
+      "'Yanlış' deyip verilen havada oksijen bulunduğunu belirten ama oksijenin azaldığına ya da karbondioksitin arttığına değinmeyen öğrenciye 2 puan verilir."),
+     ("Şevval'in görüşünü sınamak için hangi bilgiyi araştırması ya da hangi ölçümü yapması gerekir?",
+      "Soluk alınan ve verilen havadaki oksijen oranlarını gösteren güvenilir bir kaynağa (ders kitabı, bilimsel kaynak) bakmalı ya da oksijen ölçer gibi bir cihazla iki havadaki oksijen oranını ölçüp karşılaştırmalıdır.",3,
+      "Yalnız 'araştırmalı' deyip neyi karşılaştıracağını belirtmeyen öğrenciye 1 puan verilir.")])
+
+o(tip="veri yorumlama",z="orta",g="P47",
+  k="Bir yetişkinin akciğerlerinde yaklaşık 300 milyon alveol bulunur. Bir bilim dergisinde bu alveollerin toplam yüzeyi, bazı yüzeylerle karşılaştırılarak sütun grafiğiyle gösterilmiştir.",
+  p=[("Grafiğe göre alveollerin toplam yüzeyi hangi yüzeylerden büyüktür? Alveollerin toplam yüzeyi insan derisinin yüzeyinin kaç katıdır?",
+      "İnsan derisinden ve sınıf tabanından büyüktür (voleybol sahasından küçüktür). 70 / 2 = 35 katıdır.",3,
+      "Karşılaştırmayı doğru yapıp katını hesaplamayan ya da yanlış hesaplayan öğrenciye 2 puan verilir."),
+     ("Akciğerlerin çok sayıda küçük alveolden oluşmasının gaz değişimi için önemini açıklayınız.",
+      "Çok sayıda küçük alveol, akciğerlerin hacmi küçük olduğu hâlde çok geniş bir yüzey oluşturur. Yüzey genişledikçe aynı anda kandan havaya ve havadan kana geçen gaz miktarı artar; vücudun oksijen ihtiyacı karşılanır.",4,
+      "Geniş yüzeyden söz edip bunun gaz geçişini artırdığına değinmeyen öğrenciye 2 puan verilir."),
+     ("Bir kişinin alveollerinin bir kısmı birleşip daha az sayıda büyük keseye dönüşseydi gaz değişimi nasıl etkilenirdi?",
+      "Toplam yüzey küçülürdü; aynı sürede kana geçen oksijen ve havaya verilen karbondioksit azalırdı. Kişi daha çabuk yorulur, daha sık soluk almak zorunda kalırdı.",3,
+      "Gaz değişiminin azalacağını yazıp yüzeyin küçülmesine değinmeyen öğrenciye 1 puan verilir.")])
+
+o(tip="gözlem yorumlama",z="kolay",g="P48",
+  k="Bir kulak burun boğaz hekiminin kamerasıyla yukarıdan gırtlağın içine bakıldığında ses tellerinin iki farklı görünümü kaydedilmiş ve çizilmiştir.",
+  p=[("Hangi görünüm konuşma anına aittir? Çizimdeki ipucuyla açıklayınız.",
+      "2. görünüm; ses telleri birbirine yaklaşmış ve kenarlarında titreşim çizgileri vardır. Konuşurken ses telleri yaklaşır ve aralarından geçen hava onları titreştirir.",3,
+      "Görünümü doğru seçip ipucu yazmayan öğrenciye 1 puan verilir."),
+     ("1. görünümde ses tellerinin arasındaki açıklığın geniş olması solunum için neden önemlidir?",
+      "Soluk alıp verirken hava ses tellerinin arasındaki açıklıktan geçerek soluk borusuna ve akciğerlere ulaşır; açıklığın geniş olması havanın rahatça geçmesini sağlar.",3,
+      "Yalnız 'hava geçer' yazıp açıklığın genişliğinin önemine değinmeyen öğrenciye 1 puan verilir."),
+     ("Ses tellerinin bulunduğu yapının adını yazınız ve bu yapının yutkunma sırasındaki görevini açıklayınız.",
+      "Gırtlak. Yutkunma sırasında gırtlak kapağı kapanarak lokmanın soluk borusuna kaçmasını önler; lokma yemek borusuna yönelir.",4,
+      "Yalnız 'gırtlak' adını yazan öğrenciye 2 puan; adı yazmadan kapağın görevini doğru açıklayan öğrenciye 2 puan verilir.")])
+
+o(tip="varsayım",z="zor",
+  k="Fen öğretmeni solunum sistemiyle ilgili iki varsayım kartı hazırladı.\n1. kart: Bir kişinin gırtlak kapağı yutkunurken kapanmıyor.\n2. kart: Bir kişinin diyaframı kasılamıyor, yalnız kaburgalar arasındaki kaslar çalışıyor.",
+  p=[("1. karttaki kişi yemek yerken hangi sorunla karşılaşabilir? Nedenini açıklayınız.",
+      "Lokma ya da sıvı soluk borusuna kaçabilir; kişi öksürür ve soluk alıp vermesi güçleşir. Çünkü yutkunurken soluk borusunun girişini kapatan gırtlak kapağı görevini yapamamaktadır.",4,
+      "Sorunu doğru yazıp gırtlak kapağının görevine değinmeyen öğrenciye 2 puan verilir."),
+     ("2. karttaki kişide soluk alma nasıl etkilenir? Göğüs boşluğunun hacmindeki değişimi kullanarak açıklayınız.",
+      "Soluk alma zayıflar; kaburgalar kalkıp göğüs boşluğunu biraz genişletse de diyafram aşağı inemediği için hacim yeterince artmaz, akciğerlere daha az hava dolar. Kişi daha sık ve yüzeysel soluk alır.",4,
+      "Soluk almanın zayıflayacağını yazıp hacmin yeterince artmamasıyla ilişkilendirmeyen öğrenciye 2 puan verilir."),
+     ("İki karttaki durumlardan hangisi doğrudan solunum yolunun korunmasıyla, hangisi soluk alıp verme hareketleriyle ilgilidir?",
+      "1. kart solunum yolunun korunmasıyla (lokmanın soluk yoluna kaçmasının önlenmesi), 2. kart soluk alıp verme hareketleriyle ilgilidir.",2,
+      "Yalnız birini doğru eşleştiren öğrenciye 1 puan verilir.")])

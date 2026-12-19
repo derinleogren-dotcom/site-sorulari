@@ -93,6 +93,10 @@ for i, (x, h) in enumerate(zip(S.T, H), 1):
         for j in range(4):
             if sec[j] is None: sec[j] = next(kal)
     cel = {L[j]: x["cel"][s.index(t)] for j, t in enumerate(sec) if L[j] != h}
+    if not hasattr(S, "_harf_duzelt") and not x.get("sira"):  # kaynakta harf = x["s"] sırası; çıktıdaki harfe çevir
+        es = {L[k]: L[sec.index(t)] for k, t in enumerate(s)}
+        rx = re.compile(r"\b([ABCD])\b(?=(?:\)?(?:,| ve| ile| veya) [ABCD]\b)*\)? (?:seçene|şık))")
+        x = dict(x, coz=rx.sub(lambda m: es[m.group(1)], x["coz"])); cel = {k: (rx.sub(lambda m: es[m.group(1)], v) if v else v) for k, v in cel.items()}
     q = dict(no=i, kazanim=S.KOD, kaynak="özgün (FeWrite, Maarif tarzı, v2)", kalip=x["kalip"], tip=x["tip"], zorluk=x["z"],
              baglam=True, kok=x["k"], secenekler=sec, cevap=h, cozum=x["coz"], celdiriciler=cel)
     if x.get("g"): q["gorsel"] = ciz(x["g"])
