@@ -62,15 +62,15 @@ def _olc(c, metin, boy, w, kalin=False):
 
 # ------------------------------------------------------------------ telefon sohbeti
 def telefon(GD, n, kisi_adi, mesajlar, avatar_ad=None, sahip=None, saat="", baslik_alt="online", W=1600, H=None, grup=False,
-            yanina=None, not_=None):
+            yanina=None, not_=None, gen=None):
     """Akıllı telefon sohbet ekranı. mesajlar: [(yan 'sol'|'sag', metin, saat_str_or_None, ad_or_None)].
     yanina: ekranın yanında duran karakter (ad). not_: telefonun yanında küçük not kartı (başlık, metin)."""
     if H is None:   # mesaj yüksekliğine göre ekran boyu (boşluk kalmasın)
-        _tw = W * (0.56 if not (yanina or not_) else 0.5); _bw = _tw * 0.9 * 0.78
+        _tw = W * (gen or (0.56 if not (yanina or not_) else 0.5)); _bw = _tw * 0.9 * 0.78
         _top = sum((satir_say(m[1], 36, _bw - 36) + (1 if (grup and len(m) > 3 and m[3] and m[0] == "sol") else 0)) * 36 * 1.3 + 22 + 36 * 0.8 + 14 for m in mesajlar)
         H = int(min(1150, max(620 if not not_ else 700, (_top + 40) / (0.96 * 0.92 * 0.775))))
     c = Tuval(W, H)
-    tw = W * 0.56 if not (yanina or not_) else W * 0.5
+    tw = W * (gen or (0.56 if not (yanina or not_) else 0.5))
     tx = (W - tw) / 2 if not (yanina or not_) else W * 0.03
     ty = H * 0.02; th = H * 0.96
     c.ekle(rect(0, 0, W, H, "#F4F7FA", sw=0.01))
