@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T01",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
@@ -21,7 +21,7 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at the picture.\n\n**Which question completes the conversation?**",
+   "kok": "Two friends meet at the swimming pool on a Saturday morning, and one of them asks a question.\n\n**Which question completes the conversation in the picture?**",
    "secenekler": [
     "Where do you go swimming?",
     "Do you like swimming?",
@@ -46,7 +46,7 @@
   },
   {
    "no": 2,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T02",
    "tip": "Görselli · çizelge",
    "kalip": "Görselli · çizelge",
@@ -55,66 +55,66 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at the chart. Ece asks Defne a question. Defne answers: *\"Twice a week, on Tuesdays and Saturdays.\"*\n\n**What is Ece's question?**",
+   "kok": "Defne shows her weekly activity chart to Ece. Ece asks a question, and Defne answers: <i>\"Twice a week, on Tuesdays and Saturdays.\"</i>\n\n**What is Ece's question, according to Defne's chart?**",
    "secenekler": [
-    "Do you play football every day?",
     "How often do you play table tennis?",
-    "When do you go swimming?",
+    "Do you play football every day?",
+    "How often do you go swimming?",
     "How often do you ride your bike?"
    ],
-   "cevap": "B",
-   "ilke": "Soru, cevaptaki bilgiye ve kişinin sporuna uymalı.",
-   "veri": "Defne: masa tenisi Tue, Sat.",
-   "sonuc": "How often … table tennis? Cevap B.",
+   "cevap": "A",
+   "ilke": "Cevaptaki günler çizelgede hangi etkinliğe aitse soru o etkinliği sorar.",
+   "veri": "Defne: masa tenisi salı-cumartesi; yüzme pazartesi-çarşamba-cuma; bisiklet pazar.",
+   "sonuc": "Salı ve cumartesi masa tenisidir. Cevap A.",
    "celdiriciler": {
-    "A": "Defne masa tenisi oynuyor; cevap 'Yes/No' değil.",
-    "C": "Yüzme Zeynep'in.",
-    "D": "Bisiklet Emre'nin ve hiç sürmüyor."
+    "B": "Futbol çizelgede yok; cevap da 'every day' değil.",
+    "C": "Yüzme haftada üç gün.",
+    "D": "Bisiklet yalnız pazar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T02.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 3,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T03",
    "tip": "Bağlam · kısa cevap",
    "kalip": "Bağlam · kısa cevap",
    "beceri": "kısa cevap",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Read the conversation.\n\n**Can:** Do you always go to school by bus?\n**Elif:** ______ Sometimes my dad takes me by car.\n\n**Which answer completes it?**",
+   "kok": "Elif marks how she goes to school on a weekly plan for a class project. Can sees it and asks her: <i>\"Do you always go to school by bus?\"</i>\n\n**Which answer is correct, according to Elif's plan?**",
    "secenekler": [
     "Yes, always.",
-    "No, not always.",
+    "No, not always. I sometimes go by car.",
     "Yes, I am.",
-    "Never by car."
+    "No, I never take the bus."
    ],
    "cevap": "B",
-   "ilke": "Kısa cevap devamındaki bilgiyle tutarlı olmalı.",
-   "veri": "Bazen arabayla gidiyor → her zaman otobüsle değil.",
-   "sonuc": "No, not always. Cevap B.",
+   "ilke": "Çizelgedeki ulaşım günleri 'always' sorusuyla karşılaştırılır; 'Do you…?' sorusu 'do/don't' ile cevaplanır.",
+   "veri": "Plan: Pzt, Çrş, Per otobüs; Sal, Cum araba.",
+   "sonuc": "Elif her gün otobüsle gitmiyor; iki gün arabayla gidiyor. Cevap B.",
    "celdiriciler": {
-    "A": "Devamı 'sometimes by car' — çelişir.",
-    "C": "'Do you…?' 'do' ile cevaplanır.",
-    "D": "Devamıyla çelişir."
+    "A": "Salı ve cuma araba ile gidiyor.",
+    "C": "'Do you' sorusuna 'I am' ile cevap verilmez.",
+    "D": "Üç gün otobüsle gidiyor."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T03.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 4,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T04",
    "tip": "Görselli · rutin",
    "kalip": "Görselli · rutin",
@@ -123,7 +123,7 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at Kerem's daily routine. Ali asks: *\"What time do you usually get up?\"*\n\n**What does Kerem answer?**",
+   "kok": "Kerem shows his daily routine in four pictures for a class presentation. Ali asks: <i>\"What time do you usually get up?\"</i>\n\n**What does Kerem answer, according to his routine?**",
    "secenekler": [
     "I usually get up at eight o'clock.",
     "I never get up early.",
@@ -148,7 +148,7 @@
   },
   {
    "no": 5,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T05",
    "tip": "Görselli · rutin",
    "kalip": "Görselli · rutin",
@@ -157,7 +157,7 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at Kerem's routine again.\n\n**Which question can you ask Kerem about the fourth picture?**",
+   "kok": "Selin prepares four pictures about her Saturdays for the class magazine. You want to ask her about one of them.\n\n**Which question can you ask Selin about picture IV?**",
    "secenekler": [
     "How often do you go to bed?",
     "What do you eat for breakfast?",
@@ -165,24 +165,24 @@
     "How often do you play football after school?"
    ],
    "cevap": "D",
-   "ilke": "Soru, işaret edilen resme uygun olmalı.",
-   "veri": "4. resim: futbol topu.",
-   "sonuc": "Futbol sorusu. Cevap D.",
+   "ilke": "Resimdeki etkinlik ve saat, uygun sıklık sorusunu belirler.",
+   "veri": "I 08.00 kahvaltı, II 10.00 yüzme kursu, III 13.00 büyükanneyle öğle yemeği, IV 15.00 basketbol.",
+   "sonuc": "IV. resim basketbol; uygun soru 'How often do you play basketball on Saturdays?'. Cevap D.",
    "celdiriciler": {
-    "A": "Dördüncü resim futbol.",
-    "B": "İkinci resim.",
-    "C": "Üçüncü resim."
+    "A": "Uyku resimlerde yok.",
+    "B": "Kahvaltı I. resimdir.",
+    "C": "Okul ulaşımı cumartesi resimlerinde yok."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T05.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 6,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T06",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -191,7 +191,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Which of the following questions ask about frequency?\n\nI. How often do you visit your grandparents?\nII. How many times a week do you play tennis?\nIII. Where do you usually play tennis?\nIV. Do you ever go skiing?\n\n**Which questions are about frequency?**",
+   "kok": "For a class survey, Ece writes four questions on a card, but her teacher wants only questions about frequency.\n\nI. How often do you visit your grandparents?\nII. How many times a week do you play tennis?\nIII. Where do you usually play tennis?\nIV. Do you ever go skiing?\n\n**Which of Ece's questions are about frequency?**",
    "secenekler": [
     "I and III",
     "II only",
@@ -216,7 +216,7 @@
   },
   {
    "no": 7,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T07",
    "tip": "Görselli · çizelge",
    "kalip": "Görselli · çizelge",
@@ -225,32 +225,32 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at the chart. **Which question has the answer \"Never\"?**",
+   "kok": "Four friends fill in a sports chart. Their teacher reads four questions aloud and the students answer them.\n\n**Which question has the answer \"Never\", according to the chart?**",
    "secenekler": [
-    "How often does Kerem go running?",
-    "How often does Can play chess?",
-    "How often does Ece skip rope?",
-    "How often does Elif go to the gym?"
+    "How often does Ayşe skip rope?",
+    "How often does Yusuf go to the gym?",
+    "How often does Mert go cycling?",
+    "How often does Selin go running?"
    ],
-   "cevap": "D",
-   "ilke": "Boş satır 'never' demektir.",
-   "veri": "Elif satırı boş.",
-   "sonuc": "Elif sorusu. Cevap D.",
+   "cevap": "C",
+   "ilke": "Boş satır 'never' cevabına karşılık gelir.",
+   "veri": "Ayşe ip atlama 3 gün; Mert bisiklet 0 gün; Yusuf spor salonu 1 gün; Selin koşu 5 gün.",
+   "sonuc": "Mert'in satırı boştur. Cevap C.",
    "celdiriciler": {
-    "A": "5 gün → usually.",
-    "B": "4 gün → often.",
-    "C": "1 gün → rarely."
+    "A": "Ayşe 3 gün ip atlıyor (often).",
+    "B": "Yusuf cumartesi spor salonuna gidiyor (rarely).",
+    "D": "Selin 5 gün koşuyor (usually)."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T07.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 8,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T08",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -259,7 +259,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Read the conversation.\n\n**Zeynep:** ______\n**Ece:** I go there on Saturdays. My coach is very good.\n\n**Which question is the most suitable?**",
+   "kok": "Zeynep sees Ece with a sports bag at the bus stop and asks her a question.\n\n**Zeynep:** ______\n**Ece:** I go there on Saturdays. My coach is very good.\n\n**Which question is the most suitable for Zeynep?**",
    "secenekler": [
     "Who is your coach?",
     "How often do you go to the sports centre?",
@@ -284,7 +284,7 @@
   },
   {
    "no": 9,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T09",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -293,7 +293,7 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ms Arslan asked the class a question and made this graph.\n\n**What was her question?**",
+   "kok": "Ms Arslan asked her class a question and showed the answers on a graph.\n\n**What was Ms Arslan's question, according to the graph?**",
    "secenekler": [
     "How often do you eat fast food?",
     "What is your favourite food?",
@@ -318,7 +318,7 @@
   },
   {
    "no": 10,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T10",
    "tip": "Görselli · tek doğru",
    "kalip": "Görselli · tek doğru",
@@ -327,7 +327,7 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at the picture. Can and Ali are talking.\n\n**Which answer is the most suitable for Ali?**",
+   "kok": "Can and Ali are talking in the school garden. Can asks a question about Ali's hobby.\n\n**Which answer is the most suitable for Ali in the speech bubble?**",
    "secenekler": [
     "At school.",
     "With my brother.",
@@ -352,7 +352,7 @@
   },
   {
    "no": 11,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T11",
    "tip": "Bağlam · olumsuz kök",
    "kalip": "Bağlam · olumsuz kök",
@@ -361,7 +361,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Kerem: *\"I go cycling on Saturdays and Sundays.\"*\n\n**Which question can NOT be answered with this information?**",
+   "kok": "Kerem tells his new classmate: <i>\"I go cycling on Saturdays and Sundays.\"</i>\n\n**Which question can NOT be answered with Kerem's information?**",
    "secenekler": [
     "Who do you go cycling with?",
     "How often do you go cycling?",
@@ -386,7 +386,7 @@
   },
   {
    "no": 12,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T12",
    "tip": "Bağlam · dil yapısı",
    "kalip": "Bağlam · dil yapısı",
@@ -395,7 +395,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "**Which question is grammatically correct?**",
+   "kok": "Ayşe is preparing questions for a school survey about sports, and she wants to check her grammar.\n\n**Which question is grammatically correct?**",
    "secenekler": [
     "How often does your sister play volleyball?",
     "How often your sister plays volleyball?",
@@ -420,7 +420,7 @@
   },
   {
    "no": 13,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T13",
    "tip": "Görselli · olumsuz kök",
    "kalip": "Görselli · olumsuz kök",
@@ -429,100 +429,100 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Look at the chart. Ali asks his friends questions.\n\n**Which answer is NOT correct?**",
+   "kok": "Ali asks four friends how often they do their sports. Then he checks their answers with the class sports chart.\n\n**Which answer is NOT correct, according to the chart?**",
    "secenekler": [
-    "Ali: \"I play football every day.\"",
-    "Zeynep: \"I go swimming three times a week.\"",
-    "Defne: \"I play table tennis twice a week.\"",
-    "Emre: \"I usually ride my bike.\""
+    "Kerem: \"I play football every day.\"",
+    "Ece: \"I go swimming three times a week.\"",
+    "Can: \"I play table tennis twice a week.\"",
+    "Elif: \"I usually ride my bike.\""
    ],
    "cevap": "D",
-   "ilke": "Çizelgeye aykırı cevap aranır.",
-   "veri": "Emre hiç bisiklet sürmüyor.",
-   "sonuc": "Emre'nin cevabı yanlış. Cevap D.",
+   "ilke": "Her cevaptaki sıklık, çizelgedeki gün sayısıyla denetlenir.",
+   "veri": "Kerem futbol 7 gün; Ece yüzme 3 gün; Can masa tenisi 2 gün; Elif bisiklet 1 gün.",
+   "sonuc": "Elif yalnız pazar bisiklete biniyor (rarely); 'usually' yanlış. Cevap D.",
    "celdiriciler": {
-    "A": "Doğru.",
-    "B": "Doğru.",
-    "C": "Doğru."
+    "A": "Kerem her gün oynuyor.",
+    "B": "Ece pazartesi, çarşamba, cuma yüzüyor.",
+    "C": "Can salı ve cumartesi oynuyor."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T13.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 14,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T14",
    "tip": "Görselli · park",
    "kalip": "Görselli · park",
    "beceri": "amaca uygun soru",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at the picture. You meet Emre in the park. He is running.\n\n**Which question is the best to start a conversation about his routine?**",
+   "kok": "You meet Emre in the park. He is running, and he shows you the running app on his phone. You ask him: <i>\"How often do you come here to run?\"</i>\n\n**Which answer can Emre give, according to his running app?**",
    "secenekler": [
-    "Do you often come here to run?",
-    "Are you running now?",
-    "What's your name?",
-    "Where is the park?"
+    "Every day.",
+    "Four times a week.",
+    "Twice a month.",
+    "Never."
    ],
-   "cevap": "A",
-   "ilke": "Rutin için sıklık zarflı soru sorulur.",
-   "veri": "Amaç: rutin hakkında konuşmak.",
-   "sonuc": "Do you often…? Cevap A.",
+   "cevap": "B",
+   "ilke": "'How often' sorusunun cevabı uygulamadaki işaretli gün sayısından çıkarılır.",
+   "veri": "Uygulama: koşu pazartesi, çarşamba, cuma, pazar (4 gün).",
+   "sonuc": "Haftada dört gün koşuyor. Cevap B.",
    "celdiriciler": {
-    "B": "Rutin değil, şu an soruluyor.",
-    "C": "Rutinle ilgili değil.",
-    "D": "Zaten parktalar."
+    "A": "Salı, perşembe ve cumartesi koşmuyor.",
+    "C": "Ayda iki değil, haftada dört kez.",
+    "D": "Şu anda koşuyor; never olamaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T14.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 15,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T15",
    "tip": "Bağlam · diyalog tamamlama",
    "kalip": "Bağlam · diyalog tamamlama",
    "beceri": "tutarlı cevap",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Read the conversation.\n\n**Elif:** Do you ever play chess?\n**Can:** Yes, ______ . I play with my grandpa every evening.\n\n**Which word completes the answer?**",
+   "kok": "Elif sees Can's evening calendar on the fridge and asks him: <i>\"Do you ever play chess?\"</i>\n\n**Can:** Yes, ______ . I play with my grandpa after dinner.\n\n**Which word completes Can's answer, according to the calendar?**",
    "secenekler": [
     "never",
     "rarely",
-    "always",
-    "sometimes"
+    "sometimes",
+    "always"
    ],
-   "cevap": "C",
-   "ilke": "'every evening' always anlamındadır.",
-   "veri": "Her akşam.",
-   "sonuc": "always. Cevap C.",
+   "cevap": "D",
+   "ilke": "Takvimdeki her günde satranç varsa sıklık 'always' olur.",
+   "veri": "Takvim: pazartesiden pazara her akşam 'chess with Grandpa'.",
+   "sonuc": "Yedi gün → always. Cevap D.",
    "celdiriciler": {
-    "A": "'Yes' ve her akşam oynuyor.",
-    "B": "Her akşam oynuyor.",
-    "D": "Her akşam daha sık."
+    "A": "'Yes' ile 'never' çelişir; takvimde her gün var.",
+    "B": "Bir gün değil, her gün.",
+    "C": "İki gün değil, her gün."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T15.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 16,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T16",
    "tip": "Uzun şıklı · bağlam",
    "kalip": "Uzun şıklı · bağlam",
@@ -531,7 +531,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "You want to learn about your new classmate's weekend routine.\n\n**Which group of questions is the most suitable?**",
+   "kok": "A new student has joined your class, and you want to learn about his weekend routine.\n\n**Which group of questions is the most suitable?**",
    "secenekler": [
     "What's your name? Where are you from?",
     "Did you go to the cinema yesterday? Was it fun?",
@@ -556,7 +556,7 @@
   },
   {
    "no": 17,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T17",
    "tip": "Görselli · çizelge",
    "kalip": "Görselli · çizelge",
@@ -565,7 +565,7 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at the chart. Can asks Kerem: *\"Do you go running at the weekend?\"*\n\n**What is Kerem's answer?**",
+   "kok": "Can looks at Deniz's weekly sports chart and asks him: <i>\"Do you go running at the weekend?\"</i>\n\n**What is Deniz's answer, according to the chart?**",
    "secenekler": [
     "Yes, I do. I run every day.",
     "No, I don't. I only run on weekdays.",
@@ -573,24 +573,24 @@
     "No, I don't. I never run."
    ],
    "cevap": "B",
-   "ilke": "Hafta sonu sütunları kontrol edilir.",
-   "veri": "Kerem: Mon–Fri.",
-   "sonuc": "No, only weekdays. Cevap B.",
+   "ilke": "Çizelgede koşu günleri hafta içi mi hafta sonu mu, ona bakılır; 'Do you' sorusu do/don't ile cevaplanır.",
+   "veri": "Koşu: pazartesi-cuma; cumartesi yüzme, pazar tenis.",
+   "sonuc": "Hafta sonu koşmuyor, yalnız hafta içi koşuyor. Cevap B.",
    "celdiriciler": {
-    "A": "Hafta sonu boş.",
-    "C": "'Do you' 'I do' ile cevaplanır; bilgi de yanlış.",
-    "D": "Hafta içi koşuyor."
+    "A": "Hafta sonu koşmuyor; 'every day' yanlış.",
+    "C": "'Do you' sorusuna 'I am' ile cevap verilmez.",
+    "D": "Hafta içi beş gün koşuyor."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T17.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 18,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T18",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -599,7 +599,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Put the conversation in order.\n\n1. Twice a week. On Mondays and Thursdays.\n2. How often do you go to the gym?\n3. Do you go alone?\n4. No, I go with my sister.\n\n**Which order is correct?**",
+   "kok": "Two friends are chatting after school, but their lines are mixed up.\n\n1. Twice a week. On Mondays and Thursdays.\n2. How often do you go to the gym?\n3. Do you go alone?\n4. No, I go with my sister.\n\n**Which order makes a correct conversation?**",
    "secenekler": [
     "1 – 2 – 3 – 4",
     "2 – 3 – 1 – 4",
@@ -624,7 +624,7 @@
   },
   {
    "no": 19,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T19",
    "tip": "Görselli · rutin",
    "kalip": "Görselli · rutin",
@@ -633,7 +633,7 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Look at Kerem's routine. Ali asks him: *\"How do you go to school?\"*\n\n**What does Kerem say?**",
+   "kok": "In four pictures, Mert presents his morning routine. Ali asks him: <i>\"How do you go to school?\"</i>\n\n**What does Mert say, according to the pictures?**",
    "secenekler": [
     "I usually walk.",
     "I usually go by school bus.",
@@ -641,24 +641,24 @@
     "I go by bike every day."
    ],
    "cevap": "B",
-   "ilke": "Şeritteki 3. resim okul servisi.",
-   "veri": "school bus.",
-   "sonuc": "By school bus. Cevap B.",
+   "ilke": "'How do you go…' ulaşım aracını sorar; resim ve saat bilgisi cevabı verir.",
+   "veri": "I 07.00 kalkış, II 07.30 kahvaltı, III 08.00 okul servisi (Mon–Fri), IV 08.30 okul.",
+   "sonuc": "Hafta içi her gün okul servisiyle gidiyor. Cevap B.",
    "celdiriciler": {
-    "A": "Resimde servis var.",
-    "C": "Araba yok.",
-    "D": "Bisiklet yok."
+    "A": "Resimde yürüme yok.",
+    "C": "Araba değil, okul servisi.",
+    "D": "Bisiklet resmi yok."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": "gorseller/T19.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "cizim_tarif": null,
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
   },
   {
    "no": 20,
-   "surum": 1,
+   "surum": 2,
    "soru_kodu": "ING7_2SI1_T20",
    "tip": "Bağlam · uygun tepki",
    "kalip": "Bağlam · uygun tepki",
@@ -667,7 +667,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne says: *\"I go to the swimming pool every morning before school.\"*\n\n**Which follow-up question is the most suitable?**",
+   "kok": "During the break, Defne tells her friends: <i>\"I go to the swimming pool every morning before school.\"</i>\n\n**Which follow-up question is the most suitable?**",
    "secenekler": [
     "Really? What time do you get up then?",
     "How often do you go swimming?",

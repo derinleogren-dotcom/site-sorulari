@@ -1,0 +1,118 @@
+"""E7.3.R1 · faz2 — okuma metinleri belgeye taşındı; metni tekrar eden süs görseller kaldırıldı ya da veri görseliyle değişti."""
+from f2kit import *
+
+AZ = "Aziz Sancar was born in Savur, Mardin, in 1946. He studied medicine at İstanbul University and graduated in 1969. Then he went to the USA and got his PhD in 1977. In 2015, he won the Nobel Prize in Chemistry with two other scientists, Tomas Lindahl and Paul Modrich."
+CA = "Cahit Arf was born in Thessaloniki in 1910. His family moved to İzmir when he was a child. He studied mathematics in Paris and Germany. He was a professor in İstanbul for many years. In 2009, his picture appeared on the 10 Turkish lira note. He died in 1997."
+BM = "Barış Manço was born in İstanbul on 2 January 1943. He started his first band when he was in high school. Later, he became famous for his songs and his TV programme \"7'den 77'ye\". He travelled to many countries for the show. He died on 1 February 1999."
+DI = "Dear Diary, Friday, 26 June 2026 – Today was the last day of school. In the morning, our teacher Ms Arslan gave us our report cards. At noon, we had a picnic in the school garden. My best friend Ece won the drawing competition! In the evening, I went to Defne's house."
+MY = "Mehmet Yılmaz was born in Rize in 1948. He worked as a fisherman for forty years. In 1975, he married Ayşe Hanım. They had three children: Murat, Selin and Kemal. He retired in 2008."
+IN = "<i>School History Day – Come and listen to Mr Demir's talk about Mimar Sinan. Date: 21 November. Time: 10 a.m. Place: School Hall.</i>"
+
+
+def ip(ikon, boy=0.6):
+    def fn(x, y, w, h):
+        return rect(x, y, w, h, "#EAF4FB", sw=0.01) + K.ikon(ikon)(x + w / 2, y + h * 0.55, h * boy)
+    return fn
+
+
+S = {
+1: dict(kok="The science magazine \"Curious Minds\" has an article about a Turkish scientist.\n\n**When did Aziz Sancar graduate from university, according to the article?**",
+       uyaran="belge",
+       gorsel=lambda y: belge(y, "From Mardin to the Nobel Prize", AZ, ust="Curious Minds · Science magazine · page 12", renk=P["mavi"], ikonlar=["mikroskop"])),
+2: dict(kok="Aziz Sancar won the Nobel Prize in Chemistry in 2015 together with two other scientists. Elif finds an information card about the prize on a website.\n\n**Who shared the Nobel Prize with Aziz Sancar, according to the information card?**",
+       ilke="Karttaki kişi satırları okunur; kurum ve yer adları kişi değildir.",
+       veri="Kart: Nobel Prize in Chemistry 2015 · Tomas Lindahl (Sweden) · Paul Modrich (USA) · Aziz Sancar (Türkiye / USA).",
+       sonuc="Ödülü paylaşanlar Tomas Lindahl ve Paul Modrich. Cevap A.",
+       celdiriciler={"B": "İstanbul Üniversitesi bir kurumdur.", "C": "Savur ve Mardin yer adlarıdır.", "D": "Kartta öğretmenlerinden söz edilmiyor."},
+       uyaran="tablo",
+       gorsel=lambda y: tablo(y, "Nobel Prize in Chemistry · 2015", ["Winner", "Country"], [["Tomas Lindahl", "Sweden"], ["Paul Modrich", "USA"], ["Aziz Sancar", "Türkiye / USA"]],
+                              renk=P["sari"], ikon_baslik="kupa")),
+3: dict(kok="Can reads a short text about Aziz Sancar for his homework:\n\n<i>" + AZ + "</i>\n\n**Which information is NOT in the text?**", gorsel=None, uyaran="metin"),
+4: dict(kok="The Maths club makes a table about the places in Cahit Arf's life. Under the table, they write: <i>\"His family moved to another city when he was a child.\"</i>\n\n**Where did Cahit Arf's family move, according to the table?**",
+       ilke="Tablodaki 'when' sütunu çocukluk dönemini gösterir; o satırdaki şehir aranır.",
+       veri="Thessaloniki: born 1910 · İzmir: childhood · Paris: studied · Göttingen: PhD · İstanbul: professor.",
+       sonuc="Çocukken taşındıkları şehir İzmir. Cevap B.",
+       celdiriciler={"A": "Paris'te üniversitede okudu.", "C": "Thessaloniki doğduğu şehirdir.", "D": "Almanya'da doktora yaptı."},
+       uyaran="tablo",
+       gorsel=lambda y: tablo(y, "Places in Cahit Arf's life", ["City", "When?", "What?"],
+                              [["Thessaloniki", "1910", "was born"], ["İzmir", "as a child", "lived with his family"], ["Paris", "1932", "studied maths"], ["Göttingen", "1938", "got his PhD"], ["İstanbul", "many years", "worked as a professor"]],
+                              renk=P["yesil"])),
+5: dict(kok="An encyclopedia for kids has a short entry about Cahit Arf:\n\n<i>" + CA + "</i>\n\nI. Cahit Arf studied in two countries.\nII. He was a professor in İzmir.\nIII. His picture was on a banknote after he died.\n\n**Which statements are correct, according to the entry?**", gorsel=None, uyaran="metin"),
+6: dict(kok="For a music project, Defne makes a table about Barış Manço's life.\n\n**How old was Barış Manço when he died, according to Defne's table?**",
+       ilke="Doğum ve ölüm tarihleri karşılaştırılır; doğum günü ölüm tarihinden önce geldiği için tam yaş hesaplanır.",
+       veri="Born: 2 January 1943 · Died: 1 February 1999.",
+       sonuc="1999 − 1943 = 56; 2 Ocak geçtiği için 56 yaşındaydı. Cevap A.",
+       celdiriciler={"B": "43 doğum yılının son iki hanesidir.", "C": "Yanlış hesap (1999 − 1933).", "D": "99 ölüm yılının son iki hanesidir."},
+       uyaran="tablo",
+       gorsel=lambda y: tablo(y, "Barış Manço · life in dates", ["", "Information"],
+                              [["Born", "2 January 1943, İstanbul"], ["First band", "in high school"], ["TV programme", "7'den 77'ye"], ["Died", "1 February 1999"]], renk=P["turuncu"], ikon_baslik="radyo")),
+7: dict(kok="A music website has a short biography of Barış Manço:\n\n<i>" + BM + "</i>\n\n**When did Barış Manço start his first band, according to the biography?**"),
+8: dict(kok="An encyclopedia for kids has an entry about a famous Turkish woman.\n\n**Which sentence is correct, according to the encyclopedia entry?**",
+       uyaran="belge",
+       gorsel=lambda y: belge(y, "Sabiha Gökçen", "Sabiha Gökçen was born in Bursa on 22 March 1913. She loved planes and flying. She became the first Turkish female military pilot. Today, an airport in İstanbul has her name.",
+                              ust="Encyclopedia for Kids · Famous people · S", renk=P["mor"], ikonlar=["ucak"])),
+9: dict(kok="Zeynep writes in her diary on the last day of school:\n\n<i>" + DI + "</i>\n\n**Who won the drawing competition, according to Zeynep's diary?**", gorsel=None, uyaran="metin"),
+10: dict(kok="Zeynep made a photo strip of her last day of school and wrote a time under each photo.\n\n**What happened at noon, according to the photo strip?**",
+         ilke="'At noon' saat 12.00'dir; o saatin altındaki fotoğraf okunur.",
+         veri="09.00 karneler, 12.00 okul bahçesinde piknik, 15.00 resim yarışması sonucu, 19.00 Defne'nin evi.",
+         sonuc="Öğlen piknik yaptılar. Cevap C.",
+         celdiriciler={"A": "Karneler sabah 09.00'da.", "B": "Defne'nin evine akşam gitti.", "D": "Ece yarış değil resim yarışması kazandı; saat 15.00."},
+         uyaran="resim",
+         gorsel=lambda y: paneller(y, [ip("kitap_acik"), ip("sepet"), ip("boya_paleti"), ip("mustakil_ev")], sutun=4, etiketler=["1", "2", "3", "4"], H=380,
+                                   alt_yazilar=["09.00 · report cards from Ms Arslan", "12.00 · picnic in the school garden", "15.00 · Ece wins the drawing competition", "19.00 · at Defne's house"])),
+11: dict(kok="Zeynep's diary page is on her desk.\n\n**When did Zeynep write the diary, according to the diary page?**",
+         secenekler=["on 26 July 2026", "on 26 June 2026", "on the first day of school", "in the evening of 27 June"], cevap="B",
+         ilke="Günlük sayfasının başındaki tarih okunur; 'the last day of school' ifadesi ilk günle karıştırılmaz.",
+         veri="Sayfa: Dear Diary, Friday, 26 June 2026 – Today was the last day of school.",
+         sonuc="Günlük 26 Haziran 2026'da yazıldı. Cevap B.",
+         celdiriciler={"A": "Ay temmuz değil haziran.", "C": "Okulun son günüdür, ilk günü değil.", "D": "Tarih 27 değil 26 Haziran."},
+         uyaran="belge",
+         gorsel=lambda y: belge(y, "My Diary", DI, renk=P["kirmizi"], cizgili=True, avatar_ad="zeynep")),
+12: dict(kok="The school newsletter has a short text and a graph about visits to the science museum:\n\n<i>In 2023, 20 students visited the science museum. In 2024, the number was 35. In 2025, it was the highest. In 2026, it was 30.</i>\n\n**How many students visited the museum in 2025, according to the graph?**"),
+13: dict(kok="Ahmet writes about his grandpa for a school project: <i>\"Mehmet Yılmaz was born in Rize in 1948. He worked as a fisherman for forty years.\"</i> He also adds his family tree.\n\n**Which name is NOT one of Grandpa Mehmet's children, according to the family tree?**",
+         ilke="Aile ağacında 'children' satırı ile eş ve torun satırları ayırt edilir.",
+         veri="Grandpa: Mehmet Yılmaz · Grandma: Ayşe Hanım (married 1975) · Children: Murat, Selin, Kemal · Grandchild: Ahmet.",
+         sonuc="Ayşe Hanım çocuğu değil, eşidir. Cevap C.",
+         celdiriciler={"A": "Murat çocukları satırında.", "B": "Selin çocukları satırında.", "D": "Kemal çocukları satırında."},
+         uyaran="tablo",
+         gorsel=lambda y: tablo(y, "The Yılmaz family tree", ["", "Name"],
+                                [["Grandpa", "Mehmet Yılmaz (born 1948, Rize)"], ["Grandma", "Ayşe Hanım (married 1975)"], ["Children", "Murat, Selin, Kemal"], ["Grandchild", "Ahmet (Murat's son)"]],
+                                avatarlar=["dede", "nine", None, "ali"], renk=P["kahve"])),
+14: dict(kok="Ahmet's school project about his grandpa continues:\n\n<i>" + MY + "</i>\n\n**When did Mehmet Yılmaz start working as a fisherman?**"),
+15: dict(kok="At an art museum, there is a timeline about the sculptor Selin Ak.\n\n**What happened seven years after Selin started art school, according to the timeline?**",
+         ilke="Başlangıç yılına 7 eklenir ve çizelgedeki olay bulunur.",
+         veri="1962 Bursa'da doğdu; 1980 sanat okulu; 1987 ilk sergi; 1994 Roma'ya taşındı; 2010 müze açtı.",
+         sonuc="1980 + 7 = 1987 → ilk sergi. Cevap D.",
+         celdiriciler={"A": "1962 doğum yılıdır.", "B": "Roma 1994'te.", "C": "Okulu bitirme yılı çizelgede yok."},
+         secenekler=["She was born.", "She moved to Rome.", "She finished art school.", "She had her first exhibition."], cevap="D",
+         uyaran="zaman çizelgesi",
+         gorsel=lambda y: zaman(y, "Selin Ak · sculptor", [(1962, "was born in Bursa"), (1980, "started art school"), (1987, "had her first exhibition"), (1994, "moved to Rome"), (2010, "opened a museum")], avatar_ad="anne")),
+16: dict(kok="Before 29 October, the school puts a new poster on the main board.\n\n**What is the poster mainly about?**",
+         ilke="Afişteki cümlelerin ortak konusu ana fikri verir.",
+         veri="Afiş: 29 Ekim 1923'te Cumhuriyet kuruldu; Atatürk ilk Cumhurbaşkanı oldu; her yıl Cumhuriyet Bayramı kutlanır.",
+         sonuc="Afiş Türkiye Cumhuriyeti'nin kuruluşunu anlatıyor. Cevap A.",
+         celdiriciler={"B": "Atatürk'ün çocukluğundan söz edilmiyor.", "C": "Spor etkinliği yok.", "D": "Çocuk Bayramı 23 Nisan'dır; afiş 29 Ekim'i anlatıyor."},
+         uyaran="afiş",
+         gorsel=lambda y: afis(y, "29 OCTOBER · REPUBLIC DAY", ["On 29 October 1923, the Republic of Türkiye was founded.", "Mustafa Kemal Atatürk became the first President.", "Every year we celebrate this day as Republic Day."],
+                               ana_ikon="turk_bayragi", renk=P["kirmizi"], alt="School ceremony · 29 October · 10.00")),
+17: dict(kok="A history book for children has this short paragraph:\n\n<i>On 29 October 1923, the Republic of Türkiye was founded. Mustafa Kemal Atatürk became the first President.</i>\n\n**Who became the first President, according to the paragraph?**"),
+18: dict(kok="A music website has a short biography of Barış Manço:\n\n<i>" + BM + "</i>\n\n**Which sentence is correct according to the biography?**", gorsel=None, uyaran="metin"),
+19: dict(kok="An invitation card is on the classroom door.\n\n**Who is giving the talk, according to the invitation?**",
+         uyaran="kart",
+         gorsel=lambda y: afis(y, "SCHOOL HISTORY DAY", [("Talk", "\"The Great Architect: Mimar Sinan\""), ("Speaker", "Mr Demir, history teacher"), ("Date", "21 November"), ("Time", "10 a.m."), ("Place", "School Hall")],
+                               alt_baslik="Come and listen!", ana_ikon="cami_dis", renk=P["mor"])),
+20: dict(kok="The invitation for School History Day says:\n\n" + IN + "\n\n**Which question can NOT be answered with the invitation?**"),
+}
+
+O = {
+1: dict(kok="The science club has a fact file about Aziz Sancar on its board.",
+        gorsel=lambda y: kartlar(y, [dict(ad="Aziz Sancar", ikon="mikroskop", satirlar=[("Born", "Savur, Mardin, 1946"), ("University", "İstanbul University (1969)"), ("PhD", "the USA (1977)"),
+                                                                                    ("Nobel Prize", "Chemistry, 2015, with Tomas Lindahl and Paul Modrich")])],
+                                 sutun=1, baslik="FACT FILE · Science Club", boy=34, ikon_boy=150)),
+2: dict(kok="An encyclopedia for kids has an entry about Cahit Arf. Read the entry and complete the information.",
+        gorsel=lambda y: belge(y, "Cahit Arf", CA, ust="Encyclopedia for Kids · Famous people · A", renk=P["yesil"], ikonlar=["hesap_makinesi"])),
+3: dict(kok="Zeynep writes in her diary on the last day of school.\n\n<i>" + DI + "</i>"),
+4: dict(kok="Ahmet writes about his grandpa for a school project.\n\n<i>" + MY + "</i>"),
+5: dict(kok="A music magazine has an article about Barış Manço. Write T or F. Correct the false ones.",
+        gorsel=lambda y: belge(y, "A Legend for Ages 7 to 77", BM, ust="Music World · magazine · page 8", renk=P["turuncu"], ikonlar=["radyo"])),
+}
