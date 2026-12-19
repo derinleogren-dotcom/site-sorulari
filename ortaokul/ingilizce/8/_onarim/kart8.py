@@ -567,3 +567,16 @@ def ikon_panel(GD, n, paneller, W=1600, H=None, etiketler=None):
         c.yaz(x, y + ph - 70, pw, 70, RM[i], boy=40, kalin=True, hiza="orta", dikey="orta")
         if ad: c.yaz(x, y + pw * 0.43, pw, 50, ad, boy=32, kalin=True, hiza="orta", dikey="orta")
     c.kaydet(_ad(GD, n)); return _don(n)
+
+
+def zarf(GD, n, kimden, kime, W=1600, H=950, pul="ikon:turk_bayragi"):
+    """Mektup zarfı: sol üstte gönderen (kimden: çok satır), ortada alıcı, sağ üstte pul."""
+    c = Tuval(W, H)
+    c.ekle(rect(0, 0, W, H, "#EEF2F6", sw=0.01), rect(60, 50, W - 120, H - 100, "#FFF6DF", rx=14, sw=3),
+           f'<path d="M60,50 L{W/2},{H*0.48} L{W-60},50" fill="none" stroke="#C9B48A" stroke-width="3"/>',
+           rect(W - 310, 90, 200, 230, "#FFFFFF", rx=6, sw=3), rect(W - 295, 105, 170, 200, "#E3EFF9", rx=4, sw=1.5))
+    if pul.startswith("ikon:"): c.ekle(ikon(pul[5:], W - 210, 205, 130))
+    c.ciz()
+    c.yaz(110, 85, 700, 240, kimden, boy=40)
+    c.yaz(W * 0.42, H * 0.55, W * 0.5, H * 0.38, kime, boy=48, kalin=False)
+    c.kaydet(_ad(GD, n)); return _don(n)
