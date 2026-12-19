@@ -117,7 +117,10 @@ Q("R2", "K6 Eşleştirme", "orta",
    ("C", "Spor."),
    ("B and C", "Kış için A.")],
   "Anahtar sözcük: winter, coats.", "Winter Sale.", "A.",
-  g=SC(dict(bg="ap_sehir", kisiler=[("ece", "yan_yuruyen", 0.3, 0.55)], nesneler=[("mont", 0.75, 0.55, 0.3, "merkez")])), tarif="Şehirde kış.", beceri="göz gezdirme")
+  g=SCY(dict(bg="ap_sehir", kisiler=[("ece", "yan_yuruyen", 0.5, 0.5)],
+             ham=[lambda W, H: "".join(K.rect((0.04 + i * 0.32) * W, 0.05 * H, 0.28 * W, 0.24 * H, c, rx=14, sw=3) + K.rect((0.04 + i * 0.32 + 0.025) * W, 0.29 * H, 0.012 * W, 0.12 * H, "#8A8F98", sw=2) + K.rect((0.04 + i * 0.32 + 0.243) * W, 0.29 * H, 0.012 * W, 0.12 * H, "#8A8F98", sw=2)
+                                       for i, c in enumerate(["#D6EAF8", "#FFF4B8", "#D5F5E3"]))]),
+       [("metin", (0.05 + i * 0.32, 0.06, 0.26, 0.22), ["**" + a + "**", t], {"punto": 40, "hiza": "orta", "temiz": False, "aralik": 1.45}) for i, (a, t) in enumerate([("A", "Winter Sale! Coats 300 TL"), ("B", "Summer Shoes – Sandals 150 TL"), ("C", "Sports Corner – Trainers")])]), tarif="Şehirde kış.", beceri="göz gezdirme")
 # 13
 Q("R1", "K5 Farklı olan", "kolay",
   "You are going to read \"My Grandmother\".\n\n**Which word will you probably <u>NOT</u> read?**",
@@ -135,7 +138,7 @@ Q("R3", "Uzun şıklı", "zor",
    ("Defne prefers painting and Elif is sporty.", "Ters."),
    ("The girls are completely the same.", "different.")],
   "Benzerlik/farklılık okunur.", "both honest; Defne sporty.", "Doğru seçenek.",
-  g=SC(dict(bg="ap_park", kisiler=[("defne", "yan_kosan", 0.3, 0.6), ("elif", "yan_duz", 0.7, 0.55, True)], nesneler=[("tuval_sovale", 0.88, 0.97, 0.4)])), uzun=True, tarif="Defne koşuyor, Elif resim.", beceri="karşılaştırma")
+  g=SC(dict(bg="ap_park", kisiler=[("ayse", "yan_kosan", 0.3, 0.64), ("elif", "yan_gosteren", 0.66, 0.5)], nesneler=[("tuval_sovale", 0.88, 0.97, 0.4)], ham=AD_ETIKET([("Defne", 0.3, 0.26), ("Elif", 0.66, 0.4)])[0]), AD_ETIKET([("Defne", 0.3, 0.26), ("Elif", 0.66, 0.4)])[1]), uzun=True, tarif="Defne koşuyor, Elif resim.", beceri="karşılaştırma")
 # 15
 Q("R4", "K2 Görüş", "orta",
   "Kerem read a story about a boy who was rude. He writes: \"I think we should always be polite to others.\"\n\n**What is Kerem's opinion?**",

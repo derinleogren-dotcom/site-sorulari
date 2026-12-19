@@ -435,16 +435,17 @@ def GOREV(tur, ad, bg="ap_sinif", x=0.3, h=0.6, kutu_ad="cop_kutusu", alici="ali
     raise ValueError(tur)
 
 
-def HASTA_ODASI(ad, ek_nesne=(), ek_ham=()):
+def HASTA_ODASI(ad, ek_nesne=(), ek_ham=(), x=0.19, ayakli=None):
     """Evde hasta yatan çocuk: uyuyan pozunun yatağı odadaki yatağın üstüne tam oturtulur, ayak ucu tablası ve ayaklar eklenir
     (yarım/havada yatak sorunu); ilaç ve termometre masada."""
     def ayak(W, H):
         c = "#D3DDE4"
         return (K.rect(0.315 * W, 0.69 * H, 0.02 * W, 0.075 * H, c, rx=3, sw=2.5) +
                 K.rect(0.378 * W, 0.52 * H, 0.016 * W, 0.245 * H, c, rx=5, sw=2.5))
-    return dict(bg="ap_yatak_oda", kisiler=[(ad, "yan_uyuyan", 0.19, 0.44, False, 0.77)],
+    if ayakli is None: ayakli = ad in ("elif", "zeynep", "defne", "can", "ali", "emre_") # kütüphane: bu çizimlerde yatak ayak ucu yok
+    return dict(bg="ap_yatak_oda", kisiler=[(ad, "yan_uyuyan", x, 0.44, False, 0.77)],
                 nesneler=[("ilac_seti", 0.9, 0.475, 0.07), ("termometre", 0.86, 0.488, 0.09, "merkez", 90)] + list(ek_nesne),
-                ham=[ayak] + list(ek_ham))
+                ham=([ayak] if ayakli else []) + list(ek_ham))
 
 
 def MASA_HAM(x, y, w, zemin=0.97, renk="#C8935F"):
