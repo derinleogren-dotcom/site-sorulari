@@ -1,10 +1,10 @@
 # 5. sınıf · Theme 3 Personal Life · Dinleme (L1–L4) · 20 test + 5 OYSS (dinleme metni kâğıtta verilir)
-exec(open("/home/user/ing5/birimler/_t3ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t3ortak.py", encoding="utf-8").read())
 B2 = [(0.03, 0.04, 0.38, 0.22), (0.59, 0.04, 0.38, 0.22)]
 
 # 1
 T("K2 En uygun", "kolay", "L3",
-  "Listen to Mert. He is talking about his best friend.\n<i>Mert:</i> My best friend has got curly black hair and glasses. Today he is wearing a purple hoodie and jeans.\n\n**Which picture shows Mert's best friend?**",
+  "Mert is talking about his best friend on the school radio.\n<i>Mert:</i> My best friend has got curly black hair and glasses. Today he is wearing a purple hoodie and jeans.\n\n**Which picture shows Mert's best friend?**",
   "III",
   [("I", "Kot pantolona bakıp gözlük ve kıvırcık saç ipucunu atlama."),
    ("II", "Konuşmacının erkek arkadaşından söz ettiğini ve gözlüğü atlama."),
@@ -16,7 +16,7 @@ T("K2 En uygun", "kolay", "L3",
 
 # 2
 T("K6 Eşleştirme", "orta", "L2",
-  "Listen to four students. Look at the pictures (I–IV).\n1. \"I'm wearing a striped T-shirt and beige trousers.\"\n2. \"I've got long red hair. I'm wearing a red jacket.\"\n3. \"I'm wearing a yellow jumper and a red hairband.\"\n4. \"I've got very short hair. My T-shirt is blue.\"\n\n**Which of the following matches the speakers with the pictures correctly?**",
+  "On the first day of a school trip, four students introduce themselves on the bus.\n1. \"I'm wearing a striped T-shirt and beige trousers.\"\n2. \"I've got long red hair. I'm wearing a red jacket.\"\n3. \"I'm wearing a yellow jumper and a red hairband.\"\n4. \"I've got very short hair. My T-shirt is blue.\"\n\n**Which matching of the speakers and the pictures (I–IV) is correct?**",
   "1 – II, 2 – III, 3 – I, 4 – IV",
   [("1 – II, 2 – I, 3 – III, 4 – IV", "Kırmızı ceketi kırmızı saç bandıyla karıştırma."),
    ("1 – IV, 2 – III, 3 – I, 4 – II", "Çizgili tişört ile mavi tişörtü karıştırma."),
@@ -24,13 +24,13 @@ T("K6 Eşleştirme", "orta", "L2",
   "Her konuşmacının kıyafet ve saç ipucunu resimle eşle.",
   "I sarı kazaklı saç bantlı kız, II çizgili tişörtlü çocuk, III kızıl saçlı kırmızı ceketli kız, IV mavi tişörtlü kısa saçlı çocuk.",
   "1–II, 2–III, 3–I, 4–IV.",
-  g=dizi([("elif", "on_duz"), ("emre", "on_duz"), ("defne", "on_duz"), ("kerem", "on_duz")], ["I", "II", "III", "IV"]),
-  cizim="Dört öğrenci (I–IV): Elif, Emre, Defne, Kerem.", uyaran="resim", beceri="konuşmacıyı resimle eşleme")
+  g=V.kartlar([dict(baslik=e, kisi=a, poz="on_duz", renk=r) for e, a, r in (("I", "elif", V.TURUNCU), ("II", "emre", V.YESIL), ("III", "defne", V.KIRMIZI), ("IV", "kerem", V.MAVI))], sutun=4, ikon_boy=330),
+  cizim="Dört kart (I–IV): Elif, Emre, Defne, Kerem tam boy.", uyaran="resim", beceri="konuşmacıyı resimle eşleme")
 
 # 3
 T("K1 Öncüllü", "orta", "L3",
-  "Listen to Zeynep and look at her daily routine.\n<i>Zeynep:</i> I get up at seven o'clock and brush my teeth. I go to school by school bus at half past seven. I have lunch at half past twelve. I go to bed at nine o'clock in the evening.\n\n"
-  "I. Zeynep brushes her teeth at seven o'clock.\nII. Zeynep has lunch at half past one.\nIII. Zeynep goes to school at half past seven.\n\n**Which of the statements above are correct?**",
+  "Zeynep tells the class about her daily routine. Her routine is also on a poster.\n<i>Zeynep:</i> I get up at seven o'clock and brush my teeth. I go to school by school bus at half past seven. I have lunch at half past twelve. I go to bed at nine o'clock in the evening.\n\n"
+  "I. Zeynep brushes her teeth at seven o'clock.\nII. Zeynep has lunch at half past one.\nIII. Zeynep goes to school at half past seven.\n\n**Which statements are correct about Zeynep's routine?**",
   "I and III",
   [("I only", "Okula gidiş saatini (7.30) atlama."),
    ("II and III", "Öğle yemeği saatini yanlış okuma (12.30)."),
@@ -67,7 +67,7 @@ T("Tip3k Karar", "zor", "L4",
 
 # 6
 T("K3 Olumsuz kök", "orta", "L3", kt="olumsuz",
-  kok="Look at the picture and listen to Yusuf.\n<i>Yusuf:</i> Hello! I'm Yusuf. I've got short hair. Today I'm wearing a red jumper and jeans.\n\n**Which of the following is <u>NOT</u> true about Yusuf?**",
+  kok="Yusuf introduces himself in a video for his new pen friend.\n<i>Yusuf:</i> Hello! I'm Yusuf. I've got short hair. Today I'm wearing a red jumper and jeans.\n\n**Which of the following is <u>NOT</u> true about Yusuf?**",
   dogru="He is wearing glasses and a hat.",
   celd=[("He has got short hair.", "Hem resimde hem konuşmada var."),
         ("He is wearing a red jumper.", "Konuşmada ve resimde var."),
@@ -128,8 +128,8 @@ T("K13 Görüş değerlendirme", "zor", "L4", kt="görüş", grafik=True,
 
 # 11
 T("K9 D/Y dizisi", "orta", "L3",
-  "Look at the picture and listen to Ayşe.\n<i>Ayşe:</i> Hi, I'm Ayşe. I've got short black hair and brown eyes. Today I'm wearing a green cardigan and a brown skirt. I go to school on foot every day.\n\n"
-  "1. Ayşe has got long hair.\n2. Ayşe is wearing a skirt.\n3. Her cardigan is green.\n4. Ayşe goes to school by bus.\n\n**Which of the following shows True (T) and False (F) for the sentences in order?**",
+  "Ayşe sends a voice message and a photo to her new classmates.\n<i>Ayşe:</i> Hi, I'm Ayşe. I've got short black hair and brown eyes. Today I'm wearing a green cardigan and a brown skirt. I go to school on foot every day.\n\n"
+  "1. Ayşe has got long hair.\n2. Ayşe is wearing a skirt.\n3. Her cardigan is green.\n4. Ayşe goes to school by bus.\n\n**According to Ayşe's message, which shows True (T) and False (F) for the sentences in order?**",
   "F – T – T – F",
   [("T – T – T – F", "'short hair' bilgisini atlama."), ("F – T – F – F", "Hırka rengini kaçırma."), ("F – T – T – T", "'on foot' ile 'by bus'ı karıştırma.")],
   "Her cümleyi konuşma ve resimle karşılaştır.", "Kısa siyah saç, yeşil hırka, kahverengi etek, okula yürüyerek.", "Sıra F – T – T – F.",
@@ -182,7 +182,7 @@ T("K3 Olumsuz kök", "kolay", "L1", kt="olumsuz",
 
 # 16
 T("K6 Eşleştirme", "orta", "L3",
-  "Listen to the PE teacher and look at the students (I–IV).\na) \"Jump!\"\nb) \"Open your arms!\"\nc) \"Wave your hand!\"\nd) \"Put your hand on your heart!\"\n\n**Which of the following matches the instructions with the students correctly?**",
+  "In the PE lesson, the teacher gives four instructions, and the students (I–IV) follow them.\na) \"Jump!\"\nb) \"Open your arms!\"\nc) \"Wave your hand!\"\nd) \"Put your hand on your heart!\"\n\n**Which matching of the instructions and the students is correct?**",
   "a – III, b – I, c – IV, d – II",
   [("a – III, b – IV, c – I, d – II", "Kolları açmak ile el sallamayı karıştırma."), ("a – I, b – III, c – IV, d – II", "Zıplama ile kol açmayı karıştırma."),
    ("a – III, b – I, c – II, d – IV", "El sallama ile eli kalbe koymayı karıştırma.")],
@@ -192,7 +192,7 @@ T("K6 Eşleştirme", "orta", "L3",
 
 # 17
 T("Görsel seçenek", "kolay", "L3",
-  "Listen to the weather report and to Ali's mother.\n<i>Reporter:</i> It's rainy and windy in Ankara tomorrow.\n<i>Mum:</i> Ali, don't forget to take this to school tomorrow!\n\n**What does Ali take to school?**",
+  "Ali hears the weather report on the radio at breakfast. Then his mother says something to him.\n<i>Reporter:</i> It's rainy and windy in Ankara tomorrow.\n<i>Mum:</i> Ali, don't forget to take this to school tomorrow!\n\n**What does Ali take to school?**",
   "I",
   [("II", "Güneşli hava giysisi (güneş gözlüğü)."), ("III", "Yazlık şort; yağmura uygun değil."), ("IV", "Sandalet; yağmura uygun değil.")],
   "Yağmurlu havada yağmurluk giyilir.", "I yağmurluk, II güneş gözlüğü, III şort, IV sandalet.", "Cevap I.",
@@ -219,7 +219,7 @@ T("K2 En uygun", "kolay", "L1",
 
 # 20
 T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
-  kok="Look at the picture and listen to the teacher.\n<i>Teacher:</i> It's snowy today. Kerem is ready for school. He's wearing a blue coat, a woolly hat and a red scarf.\nFour students commented.\n"
+  kok="It's snowy today. The teacher describes Kerem in the school garden.\n<i>Teacher:</i> Kerem is ready for school. He's wearing a blue coat, a woolly hat and a red scarf.\nFour students commented.\n"
   "<i>Ali:</i> Kerem's scarf is red.\n<i>Ece:</i> Kerem is wearing a T-shirt and shorts.\n<i>Can:</i> Kerem is wearing gloves.\n<i>Elif:</i> Kerem's coat is green.\n\n**Whose comments are correct?**",
   dogru="Ali and Can",
   celd=[("Ali and Elif", "Mont rengini karıştırma."), ("Can and Ece", "Kış kıyafetini görmeyip yazlık kıyafet sanma."), ("Ali, Can and Elif", "Elif'in yorumunu sınamama.")],
@@ -229,38 +229,38 @@ T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
 
 # ---------------- OYSS
 O("kolay", "L3",
-  "Look at the pictures and listen to the students.\n<i>Ece:</i> I'm wearing a pink dress today.\n<i>Can:</i> I've got curly black hair and I wear glasses.",
+  "Ece and Can describe themselves in a class video.\n<i>Ece:</i> I'm wearing a pink dress today.\n<i>Can:</i> I've got curly black hair and I wear glasses.",
   [("Write the number of the picture for Ece.", "II", 2, None),
    ("Write the number of the picture for Can.", "III", 2, None),
    ("Describe picture I. Write two sentences.", "He has got short brown hair. He is wearing an orange T-shirt and jeans. (Her doğru cümle 2 puan.)", 4, "Saç rengi/uzunluğu ya da kıyafetten (orange T-shirt, jeans) yalnız biri doğru cümleyle verilmişse 2 puan.")],
   "Dinlenen betimlemeyi resimle eşleme ve benzer betimleme yazma.",
-  g=dizi([("ali", "on_duz"), ("ece", "on_duz"), ("can", "on_duz"), ("ayse", "on_duz")], ["I", "II", "III", "IV"]),
-  cizim="Dört öğrenci (I–IV).", uyaran="resim", beceri="betimlemeyi eşleme")
+  g=V.kartlar([dict(baslik=e, kisi=a, poz="on_duz", renk=V.MOR) for e, a in (("I", "ali"), ("II", "ece"), ("III", "can"), ("IV", "ayse"))], sutun=2, W=1400, ikon_boy=380),
+  cizim="2×2 kart (I–IV): Ali, Ece, Can, Ayşe tam boy.", uyaran="resim", beceri="betimlemeyi eşleme")
 O("orta", "L2",
-  "Look at Zeynep's daily routine and listen to her.\n<i>Zeynep:</i> I get up at seven o'clock. I go to school at half past seven. I have lunch at half past twelve. I go to bed at nine o'clock.",
+  "Zeynep talks about her daily routine in a voice message to her cousin.\n<i>Zeynep:</i> I get up at seven o'clock. I go to school at half past seven. I have lunch at half past twelve. I go to bed at nine o'clock.",
   [("Write the time Zeynep gets up.", "At seven o'clock.", 2, None),
    ("Write what Zeynep does at half past twelve.", "She has lunch.", 3, "'have lunch' eylemi doğru ama saat ya da özne eksik (ör. yalnız 'lunch') ise 1 puan."),
    ("Write two sentences about your own daily routine. Use times.", "I get up at half past seven. I go to bed at ten o'clock. (Her cümle 2 puan.)", 4, "Saatli iki rutin cümlesinden biri doğruysa ya da iki cümle saatsiz yazılmışsa 2 puan.")],
   "Rutin şeridinden saat-eylem eşleme; kendi rutinini yazma.",
-  g=rutin([(7, 0), (7, 30), (12, 30), (9, 0)], ["dis_fircasi", "okul_servisi", "sandvic", "yatak_yan"], gece=[3]),
-  cizim="Zeynep'in günlük rutin şeridi.", uyaran="resim", beceri="rutin bilgisi")
+  g=V.zaman_seridi([("7:00", "dis_fircasi", "get up"), ("7:30", "okul_servisi", "go to school"), ("12:30", "sandvic", "have lunch"), ("9:00", "yatak_yan", "go to bed (evening)")], baslik="Zeynep's Day", renk=V.YESIL, H=720),
+  cizim="Zeynep'in zaman şeridi: 7.00 kalkış, 7.30 okul, 12.30 öğle yemeği, akşam 9.00 yatma.", uyaran="resim", beceri="rutin bilgisi")
 O("orta", "L1",
-  "You are going to listen to a PE lesson. Look at the picture first.",
+  "You are going to hear a PE lesson. Before listening, you prepare the body words with a picture of Zeynep.",
   [("Write the names of the numbered body parts (1–5).", "1 hair, 2 eye, 3 arm, 4 leg, 5 foot (her doğru ad 1 puan).", 5, "1 hair, 2 eye, 3 arm, 4 leg, 5 foot adlarından her doğru ad 1 puan."),
    ("Write one instruction you can hear in a PE lesson.", "Touch your toes! / Move your arms! / Stamp your feet!", 3, "Vücut bölümü içeren emir cümlesi ('Touch your…') yazılmış ama fiil ya da 'your' eksikse 1 puan.")],
   "Dinleme öncesi vücut bölümü sözcüklerini hazırlama.",
-  g=vucut("ali", [("1", (0.5, 0.05), "sol"), ("2", (0.4, 0.13), "sag"), ("3", (0.1, 0.52), "sol"), ("4", (0.62, 0.75), "sag"), ("5", (0.3, 0.97), "sol")]),
-  cizim="Numaralı vücut bölümleri (Ali).", uyaran="resim", beceri="dinleme öncesi hazırlık")
+  g=vucut("zeynep", [("1", (0.5, 0.05), "sag"), ("2", (0.6, 0.13), "sol"), ("3", (0.9, 0.52), "sag"), ("4", (0.38, 0.75), "sol"), ("5", (0.7, 0.97), "sag")]),
+  cizim="Zeynep'in önden çizimi; 1 saç, 2 göz, 3 kol, 4 bacak, 5 ayak numaralı (etiketler ters yanda).", uyaran="resim", beceri="dinleme öncesi hazırlık")
 O("zor", "L4",
-  "Listen to Emre.\n<i>Emre:</i> I'm always tired at school. I play computer games until midnight, and I get up at seven. I don't have breakfast because I haven't got time.",
+  "Emre talks to the school counsellor about his routine.\n<i>Emre:</i> I'm always tired at school. I play computer games until midnight, and I get up at seven. I don't have breakfast because I haven't got time.",
   [("Write two problems in Emre's routine.", "He goes to bed very late. He doesn't have breakfast. (Her sorun 2 puan.)", 4, "'goes to bed late' ya da 'doesn't have breakfast' sorunlarından yalnız biri yazılmışsa 2 puan."),
    ("Write two pieces of advice for Emre.", "Go to bed early. Have breakfast every morning. (Her öneri 2 puan.)", 4, "'Go to bed early' ya da 'Have breakfast' önerilerinden yalnız biri yazılmışsa 2 puan.")],
   "Dinlenen rutindeki sorunu bulup öneri yazma.", uyaran="dinleme metni", beceri="dinlediğine göre öneri")
 O("zor", "L4",
-  "The chart shows the bedtimes of the students in 5/C.",
+  "Mr. Aksoy shares the results of the bedtime survey of 5/C with the parents.",
   [("Write the time most students go to bed.", "At half past nine.", 2, None),
    ("How many students go to bed at ten o'clock? Write the number.", "Six (6).", 2, None),
    ("What time do you go to bed? Is it early or late? Write two sentences.", "I go to bed at ten o'clock. It's a little late. (Saat 2 + yorum 2 puan.)", 4, "Yatma saati yazılmış ama 'early/late' yorumu yoksa 2 puan.")],
   "Grafikten bilgi ve kişisel yorum.",
-  g=cubuk([8, 12, 6, 2], ["saat_9", "saat_9_30", "saat_10", "saat_10_30"], ["9.00", "9.30", "10.00", "10.30"], 12, 6),
-  cizim="Yatma saatleri sütun grafiği.", uyaran="grafik", beceri="grafik yorumu")
+  g=V.grafik(["9:00", "9:30", "10:00", "10:30"], [8, 12, 6, 2], 12, 2, baslik="5/C · What time do you go to bed?", ikonlar=["yatak_yan"] * 4),
+  cizim="5/C yatma saatleri sütun grafiği: 9.00→8, 9.30→12, 10.00→6, 10.30→2.", uyaran="grafik", beceri="grafik yorumu")

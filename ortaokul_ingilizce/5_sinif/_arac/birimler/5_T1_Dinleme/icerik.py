@@ -5,7 +5,7 @@ B2 = [(0.03, 0.04, 0.36, 0.2), (0.61, 0.04, 0.36, 0.2)]
 
 # 1
 T("K2 En uygun", "kolay", "L3",
-  "Ali arrives at school in the morning. He greets his teacher, Ms. Yılmaz. Look at the picture and read Ali's words.\n\n**Which of the following is the best reply from Ms. Yılmaz?**",
+  "Ali arrives at school in the morning. He greets his teacher, Ms. Yılmaz, at the school gate.\n\n**Which reply fits the empty speech bubble of Ms. Yılmaz best?**",
   "Good morning, Ali. Welcome to school!",
   [("Good night, Ali. Sleep well!", "Sabah karşılamasında akşam vedası (selamlaşma kalıbını karıştırma)."),
    ("I'm from Türkiye. I'm Turkish.", "Selama yanıt değil; ülke sorusunun cevabı."),
@@ -18,11 +18,11 @@ T("K2 En uygun", "kolay", "L3",
 
 # 2
 T("K6 Eşleştirme", "orta", "L2",
-  "Listen to four students. Where are they? Read the speakers' words and look at the pictures (I–IV).\n"
+  "On the school tour day, four students speak in four different places (I–IV).\n"
   "1. <i>Elif:</i> I'm hungry. I want a sandwich and some juice.\n"
   "2. <i>Ali:</i> I love running and playing football here.\n"
   "3. <i>Zeynep:</i> Shh! Be quiet, please. People are reading here.\n"
-  "4. <i>Emre:</i> Look at this microscope! I love experiments.\n\n**Which of the following matches the speakers with the pictures correctly?**",
+  "4. <i>Emre:</i> Look at this microscope! I love experiments.\n\n**Which option matches the speakers with the places in the pictures?**",
   "1 – III, 2 – IV, 3 – I, 4 – II",
   [("1 – III, 2 – I, 3 – IV, 4 – II", "Spor sahası ile kütüphaneyi karıştırma."),
    ("1 – II, 2 – IV, 3 – I, 4 – III", "Kantin ile laboratuvarı karıştırma."),
@@ -34,9 +34,9 @@ T("K6 Eşleştirme", "orta", "L2",
 
 # 3
 T("K1 Öncüllü", "orta", "L2",
-  "Mr. Kaya talks to the students in the school library. Read his speech and look at the signs (I–IV).\n"
+  "Mr. Kaya talks to the students on their first visit to the school library. There are four signs (I–IV) near the door.\n"
   "<i>Mr. Kaya:</i> Welcome to our library! Please be quiet here. You can't use your phones in the library. And you can't eat or drink here, please.\n\n"
-  "I. Sign I shows a library rule.\nII. Sign II shows a library rule.\nIII. Sign III shows a library rule.\n\n**Which of the statements above are correct?**",
+  "I. Sign I shows a library rule.\nII. Sign II shows a library rule.\nIII. Sign III shows a library rule.\n\n**According to Mr. Kaya's speech, which statements about the signs are correct?**",
   "I and II",
   [("I only", "İçecek yasağını ('you can't eat or drink') kaçırma."),
    ("II and III", "Telefon kuralını kaçırıp top işaretini kural sanma."),
@@ -48,7 +48,7 @@ T("K1 Öncüllü", "orta", "L2",
 
 # 4
 T("K3 Olumsuz kök", "orta", "L3", kt="olumsuz",
-  kok="Look at the picture and listen to the teacher.\n<i>Mr. Demir:</i> Today is 29 October, Republic Day. We are in the school garden. There are flags and balloons everywhere. Let's sing our songs together!\n\n**Which of the following is <u>NOT</u> correct according to the picture and the speech?**",
+  kok="The students of Atatürk Secondary School are at a celebration. Their teacher speaks to them.\n<i>Mr. Demir:</i> Today is 29 October, Republic Day. We are in the school garden. There are flags and balloons everywhere. Let's sing our songs together!\n\n**Which of the following is <u>NOT</u> correct according to the picture and the speech?**",
   dogru="The students are celebrating Republic Day in their classroom.",
   celd=[("There are balloons and flags in the school garden.", "Resimde ve konuşmada açıkça var; doğru ifade."),
         ("The students are celebrating a national day at school.", "Konuşmadaki 'Republic Day' ile doğrulanır."),
@@ -60,7 +60,7 @@ T("K3 Olumsuz kök", "orta", "L3", kt="olumsuz",
 
 # 5
 T("K8 Boşluk doldurma", "kolay", "L3",
-  "Can meets a new student at school. Look at the picture.\n\n**Which of the following completes Lena's answer?**",
+  "Can meets Lena, a new student, in the school garden.\n\n**Which sentence completes Lena's answer in the speech bubble?**",
   "I'm from Germany.",
   [("I'm from Italy.", "Arkasından gelen 'I'm German' ile çelişir (ülke-milliyet uyumsuzluğu)."),
    ("I'm ten years old.", "Yaş bildirir; 'Where are you from?' sorusunun cevabı değil."),
@@ -73,7 +73,7 @@ T("K8 Boşluk doldurma", "kolay", "L3",
 
 # 6
 T("Tip3k Karar", "orta", "L3",
-  "Look at the club timetable. Then read what Zeynep says.\n<i>Zeynep:</i> I want to join a club. I'm only free on Wednesdays and Fridays. I don't like sports, but I love thinking games.\n\n**Which club does Zeynep join?**",
+  "Zeynep is standing next to the club timetable in the corridor.\n<i>Zeynep:</i> I want to join a club. I'm only free on Wednesdays and Fridays. I don't like sports, but I love thinking games.\n\n**According to the club timetable, which club does Zeynep join?**",
   "the chess club",
   [("the football club", "Cuma boş ama spor sevmiyor; ikinci şartı atlama."),
    ("the music club", "Pazartesi kulübü; boş günler şartını atlama."),
@@ -85,9 +85,9 @@ T("Tip3k Karar", "orta", "L3",
 
 # 7
 T("K5 Çok sütunlu", "zor", "L2",
-  "The table shows the clubs of four students. The rows from top to bottom are Ali, Zeynep, Elif and Emre (✓ = in the club). Listen to two of them.\n"
+  "The club teacher has a table of four students' clubs. The rows from top to bottom are Ali, Zeynep, Elif and Emre (✓ = in the club). Two of them introduce themselves at the club fair.\n"
   "<i>Speaker 1:</i> I'm in two clubs. I play chess and I paint pictures.\n"
-  "<i>Speaker 2:</i> I'm very busy! I'm in three clubs: music, chess and football.\n\n**Who are the speakers?**",
+  "<i>Speaker 2:</i> I'm very busy! I'm in three clubs: music, chess and football.\n\n**According to the club table, who are the speakers?**",
   ["Zeynep", "Emre"],
   [(["Elif", "Emre"], "Elif yalnız resim kulübünde; 'two clubs' bilgisini atlama."),
    (["Zeynep", "Ali"], "Ali iki kulüpte (müzik, futbol); 'three clubs' ile çelişir."),
@@ -99,8 +99,8 @@ T("K5 Çok sütunlu", "zor", "L2",
 
 # 8
 T("K7 Sıralama", "kolay", "L2",
-  "Ali talks about his school day. The sentences are mixed up.\n"
-  "a) It's break time. I'm hungry, so I buy a sandwich.\nb) Good morning! I'm at the school gate now.\nc) Now we're in the classroom. Our teacher is starting the lesson.\n\n**Which order of the sentences matches pictures I, II and III?**",
+  "Ali records a video about his school day. His sentences are mixed up.\n"
+  "a) It's break time. I'm hungry, so I buy a sandwich.\nb) Good morning! I'm at the school gate now.\nc) Now we're in the classroom. Our teacher is starting the lesson.\n\n**Which order of Ali's sentences matches pictures I, II and III?**",
   "b – c – a",
   [("c – b – a", "Sınıf sahnesini okul kapısından önce koyma."),
    ("b – a – c", "Teneffüs ile dersi yer değiştirme."),
@@ -112,7 +112,7 @@ T("K7 Sıralama", "kolay", "L2",
 
 # 9
 T("K2 En uygun (grafik)", "orta", "L4", grafik=True,
-  kok="The chart shows the number of students in four school clubs. Ms. Aydın talks about it.\n<i>Ms. Aydın:</i> The ______ club is the most popular club in our school, and the ______ club has eight members.\n\n**Which of the following completes her sentence?**",
+  kok="Ms. Aydın shows the students a chart of the members of four school clubs.\n<i>Ms. Aydın:</i> The ______ club is the most popular club in our school, and the ______ club has eight members.\n\n**Which option completes Ms. Aydın's sentence about the chart?**",
   dogru="music – chess",
   celd=[("art – chess", "Resim kulübünü (10) en kalabalık sanma."),
         ("music – science", "Bilim kulübünün sayısını (6) yanlış okuma."),
@@ -124,9 +124,9 @@ T("K2 En uygun (grafik)", "orta", "L4", grafik=True,
 
 # 10
 T("K13 Görüş değerlendirme", "zor", "L4", kt="görüş", grafik=True,
-  kok="The chart shows the favourite places of the students at Atatürk Secondary School: the sports field, the library, the canteen and the lab. Four students commented on it.\n"
+  kok="The school radio talks about a survey: \"What is your favourite place at school?\" The results for the sports field, the library, the canteen and the lab are on a pie chart. Four students comment on it.\n"
   "<i>Ece:</i> Half of the students like the sports field best.\n<i>Kerem:</i> The canteen is more popular than the library.\n"
-  "<i>Yusuf:</i> The lab is the least popular place.\n<i>Ayşe:</i> The library and the lab together are less popular than the sports field.\n\n**Whose comments are correct?**",
+  "<i>Yusuf:</i> The lab is the least popular place.\n<i>Ayşe:</i> The library and the lab together are less popular than the sports field.\n\n**According to the pie chart, whose comments are correct?**",
   dogru="Kerem, Yusuf and Ayşe",
   celd=[("Ece and Kerem", "%40'ı 'yarı' sanma."),
         ("Ece, Yusuf and Ayşe", "Kantin %25 ile kütüphane %20'yi karşılaştırmama."),
@@ -138,7 +138,7 @@ T("K13 Görüş değerlendirme", "zor", "L4", kt="görüş", grafik=True,
 
 # 11
 T("Görsel seçenek", "kolay", "L3",
-  "Listen to the school librarian.\n<i>Librarian:</i> Shh! You must be quiet here. You can take two books, and you can keep them for two weeks.\n\n**Where is the librarian?**",
+  "On the first day of school, a woman speaks to a group of students.\n<i>Woman:</i> Shh! You must be quiet here. You can take two books, and you can keep them for two weeks.\n\n**In which picture is the woman speaking?**",
   "III",
   [("I", "Sınıfı seçme: 'books' sözcüğüne takılma."),
    ("II", "Laboratuvarı seçme."),
@@ -149,21 +149,20 @@ T("Görsel seçenek", "kolay", "L3",
 
 # 12
 T("K9 D/Y dizisi", "orta", "L3",
-  "Listen to Elif.\n<i>Elif:</i> Hi! I'm Elif. I'm from Türkiye. We celebrate National Sovereignty and Children's Day on 23 April. Children from different countries visit Türkiye on this day. My pen friend Yuki is from Japan. She is coming to my school this year!\n\n"
-  "1. Elif celebrates a national day in April.\n2. Yuki is Turkish.\n3. Yuki is Elif's pen friend.\n4. Children from other countries come to Türkiye on 23 April.\n\n**Which of the following shows True (T) and False (F) for the sentences in order?**",
+  "Elif talks about a special day in a video for her pen friend's school. Her pen friend's profile card is on the screen next to her.\n<i>Elif:</i> Hi! I'm Elif. I'm from Türkiye. We celebrate National Sovereignty and Children's Day on 23 April. Children from different countries visit Türkiye on this day. This year my pen friend Yuki is visiting my school!\n\n"
+  "1. Elif celebrates a national day in April.\n2. Yuki is Turkish.\n3. Yuki is Elif's pen friend.\n4. Yuki is eleven years old.\n\n**According to Elif's talk and the profile card, which option shows True (T) and False (F) for the sentences in order?**",
   "T – F – T – T",
-  [("T – T – T – F", "Yuki'nin Japonya'dan olduğunu kaçırma."),
+  [("T – T – T – F", "Karttaki 'Japanese' bilgisini kaçırma."),
    ("F – F – T – T", "23 Nisan'ı Nisan ayında görmeme."),
    ("T – F – F – T", "'pen friend' bilgisini kaçırma.")],
-  "Her cümleyi konuşmadaki ilgili bilgiyle karşılaştır.", "23 April; Yuki from Japan; pen friend; children from different countries.",
+  "Her cümleyi konuşmadaki ya da karttaki ilgili bilgiyle karşılaştır.", "Konuşma: 23 April, pen friend Yuki. Kart: Japan, Japanese, age 11.",
   "Sıra T – F – T – T.",
-  g=sahne(dict(bg="ap_okul_bahce", nesneler=[("bayrak_dizisi", 0.5, 0.22, 0.12, "merkez"), ("turk_bayragi", 0.18, 0.5, 0.18, "merkez")],
-               kisiler=[("elif", "on_el_sallama", 0.55, 0.66)])),
-  cizim="Bayraklarla süslü okul bahçesinde el sallayan Elif.", uyaran="resim", beceri="dinlenen metinde D/Y")
+  g=V.form("PEN FRIEND PROFILE", [("Name", "Yuki Sato"), ("Country", "Japan"), ("Nationality", "Japanese"), ("Age", "11"), ("Visit", "Elif's school · April")], foto="zeynep", renk=V.PEMBE),
+  cizim="Yuki'nin mektup arkadaşı profil kartı: ad, ülke Japonya, milliyet, yaş 11, ziyaret.", uyaran="belge", beceri="dinlenen metin + kart ile D/Y")
 
 # 13
 T("K10 Hata bulma", "orta", "L1", kt="olumsuz",
-  kok="Kerem meets the new school principal. Read the conversation.\n\n**Which line does <u>NOT</u> fit the conversation?**",
+  kok="Kerem meets the new school principal at the school gate. One of Kerem's lines is wrong.\n\n**Which of Kerem's lines does <u>NOT</u> fit the conversation?**",
   dogru="III",
   celd=[("I", "Tanışmaya uygun selam; doğru satır."), ("II", "İsim sorusuna uygun cevap."), ("IV", "Sınıf sorusuna uygun cevap.")],
   ilke="Her satırın kendinden önceki soruya cevap olup olmadığına bak.",
@@ -176,7 +175,7 @@ T("K10 Hata bulma", "orta", "L1", kt="olumsuz",
 
 # 14
 T("K2 En uygun", "zor", "L4", uzun=True,
-  kok="Your new classmate Tom is from England. In the break, he says: \"I love chess. I play it every day with my dad.\" You are in the school chess club, and the club meets every Wednesday.\n\n**What do you say to Tom?**",
+  kok="Your new classmate Tom is from England. In the break, he says: \"I love chess. I play it every day with my dad.\" You are in the school chess club, and the club meets every Wednesday.\n\n**Which reply to Tom fits the situation best?**",
   dogru="That's great! Come and join our chess club. We play every Wednesday after lunch.",
   celd=[("Really? I don't like sports at all, so I never go to the football club.", "Satranç ile ilgisiz; konuşmayı sürdürmez."),
         ("Nice to meet you. I'm from Türkiye, and my best friend is from England too.", "Tanışma kalıbı; Tom'un ilgisine yanıt değil."),
@@ -187,7 +186,7 @@ T("K2 En uygun", "zor", "L4", uzun=True,
 
 # 15
 T("K8 Boşluk doldurma", "kolay", "L2",
-  "Defne and Kerem are texting about school clubs.\n\n**Which of the following completes Defne's message?**",
+  "Defne and Kerem are texting in the evening about the new school clubs.\n\n**Which message completes Defne's empty message on the screen?**",
   "I want to join the music club. I play the guitar.",
   [("I want to join the football club. I love sports.", "Kerem'in 'you love music' cevabıyla çelişir."),
    ("I'm from Türkiye. I'm Turkish.", "Kulüp sorusunun cevabı değil."),
@@ -199,7 +198,7 @@ T("K8 Boşluk doldurma", "kolay", "L2",
 
 # 16
 T("K3 Olumsuz kök", "kolay", "L1", kt="olumsuz",
-  kok="Before listening to a talk about school clubs, look at the pictures.\n\n**Which word will you <u>NOT</u> probably hear in the talk?**",
+  kok="The club teacher is going to give a talk about school clubs. Before the talk, the students see four pictures (I–IV) on the screen.\n\n**Which word will the students probably <u>NOT</u> hear in the talk?**",
   dogru="swimming",
   celd=[("guitar", "I. resimde gitar var."), ("chess", "II. resimde satranç var."), ("microscope", "IV. resimde mikroskop var.")],
   ilke="Dinleme öncesi resimlerden konuyu ve sözcükleri tahmin et.", veri="Resimler: gitar, satranç, resim, mikroskop.",
@@ -209,8 +208,8 @@ T("K3 Olumsuz kök", "kolay", "L1", kt="olumsuz",
 
 # 17
 T("K1 Öncüllü", "orta", "L3",
-  "Listen to the school announcement.\n<i>Announcer:</i> Good morning, students! Tomorrow is 29 October, Republic Day. Please wear your school uniforms and bring a Turkish flag. The celebration starts at ten o'clock in the school garden.\n\n"
-  "I. The celebration is in the school garden.\nII. The students wear their own clothes.\nIII. The celebration is in the morning.\n\n**Which of the statements above are correct?**",
+  "On 28 October, the students hear an announcement in the morning.\n<i>Announcer:</i> Good morning, students! Tomorrow is 29 October, Republic Day. Please wear your school uniforms and bring a Turkish flag. The celebration starts at ten o'clock in the school garden.\n\n"
+  "I. The celebration is in the school garden.\nII. The students wear their own clothes.\nIII. The celebration is in the morning.\n\n**Which statements about the announcement are correct?**",
   "I and III",
   [("I only", "'ten o'clock' sabah saatini atlama."),
    ("II and III", "'school uniforms' bilgisini kaçırma."),
@@ -221,7 +220,7 @@ T("K1 Öncüllü", "orta", "L3",
 
 # 18
 T("K7 Sıralama", "orta", "L2",
-  "Hans is a new student. The sentences of his first conversation are mixed up.\nI. Nice to meet you, Hans. Where are you from?\nII. Hi! I'm Hans. I'm new here.\nIII. I'm from Germany. And you?\nIV. I'm from Türkiye. Welcome to our school!\n\n**Which is the correct order?**",
+  "Hans is a new student. Ali writes down their first conversation, but the lines are mixed up.\nI. Nice to meet you, Hans. Where are you from?\nII. Hi! I'm Hans. I'm new here.\nIII. I'm from Germany. And you?\nIV. I'm from Türkiye. Welcome to our school!\n\n**Which is the correct order of the conversation lines?**",
   "II – I – III – IV",
   [("I – II – III – IV", "Tanışmadan önce 'Nice to meet you' deme."),
    ("II – III – I – IV", "Soru sorulmadan ülke söyleme."),
@@ -231,8 +230,8 @@ T("K7 Sıralama", "orta", "L2",
 
 # 19
 T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
-  kok="Look at the picture and read the conversation in the library.\n<i>Elif:</i> Excuse me, I'm looking for a book about countries.\n<i>Librarian:</i> Books about countries are on that shelf, next to the window.\n"
-  "Four students commented.\n<i>Ali:</i> Elif wants a book about countries.\n<i>Can:</i> The librarian is showing the shelf.\n<i>Ece:</i> Elif is borrowing a book about animals.\n<i>Emre:</i> They are in the school canteen.\n\n**Whose comments are correct?**",
+  kok="Elif is in the school library after lessons.\n<i>Elif:</i> Excuse me, I'm looking for a book about countries.\n<i>Librarian:</i> Books about countries are on that shelf, next to the window.\n"
+  "Four students commented.\n<i>Ali:</i> Elif wants a book about countries.\n<i>Can:</i> The librarian is showing the shelf.\n<i>Ece:</i> Elif is borrowing a book about animals.\n<i>Emre:</i> They are in the school canteen.\n\n**According to the conversation and the picture, whose comments are correct?**",
   dogru="Ali and Can",
   celd=[("Ali and Ece", "Kitabın konusunu karıştırma."), ("Can and Emre", "Yeri kantin sanma."), ("Ali, Can and Ece", "Ece'nin yorumunu sınamama.")],
   ilke="Her yorumu konuşmayla ve resimle karşılaştır.", veri="Elif ülkeler hakkında kitap istiyor; görevli rafı gösteriyor; yer kütüphane.",
@@ -242,8 +241,8 @@ T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
 
 # 20
 T("K6 Eşleştirme", "zor", "L4",
-  "Four students talk about their favourite part of school.\n1. \"I love reading stories, so I go there every break.\"\n2. \"I like experiments. Science is my favourite lesson.\"\n3. \"I play football with my friends there after lunch.\"\n4. \"I'm always hungry at break time!\"\n"
-  "a) the canteen  b) the library  c) the sports field  d) the lab\n\n**Which of the following is correct?**",
+  "Four students answer a question on the school radio: \"Where do you like spending time at school?\"\n1. \"I love reading stories, so I go there every break.\"\n2. \"I like experiments. Science is my favourite lesson.\"\n3. \"I play football with my friends there after lunch.\"\n4. \"I'm always hungry at break time!\"\n"
+  "a) the canteen  b) the library  c) the sports field  d) the lab\n\n**Which option matches the students with the places?**",
   "1 – b, 2 – d, 3 – c, 4 – a",
   [("1 – b, 2 – a, 3 – c, 4 – d", "Laboratuvar ile kantini karıştırma."),
    ("1 – c, 2 – d, 3 – b, 4 – a", "Kütüphane ile spor sahasını ters eşleme."),
@@ -254,32 +253,33 @@ T("K6 Eşleştirme", "zor", "L4",
 
 # ---------------- OYSS
 O("kolay", "L2",
-  "Look at the pictures and read what the students say.\n<i>Ali:</i> I play football here after lunch.\n<i>Zeynep:</i> I read books here. I must be quiet.",
-  [("Write the name of the place for Ali.", "the sports field (spor sahası)", 2, None),
-   ("Write the name of the place for Zeynep.", "the library", 2, None),
+  "Two students talk about their favourite places at school. A new student looks for these places on the school map.\n<i>Ali:</i> I play football here after lunch.\n<i>Zeynep:</i> I read books here. I must be quiet.",
+  [("Find Ali's place on the school map. Write its letter and its name.", "D – the sports field", 2, None),
+   ("Find Zeynep's place on the school map. Write its letter and its name.", "A – the library", 2, None),
    ("Write one rule for the library.", "You must be quiet. / You can't eat or drink. / Don't use your phone. (Kurala uygun cümle 2, dil 1 puan.)", 3,
     "Kural doğru ama cümle eksik/hatalı ise 1 puan.")],
   "Konuşmacının ipucu sözcüğü (football, read) yeri belirler; kütüphane kuralı yazılır.",
-  g=havuz(D + "ING5_T1L_G03.png", [bant(2, 2, 0.12, ["library", "lab", "canteen", "sports field"])]),
-  cizim="4 panel okul yeri (adlarıyla).", uyaran="resim", beceri="dinlenen ipucundan yer adı")
+  g=V.kat_plani([("A", "kitap_yigini"), ("B", "sandvic"), ("C", "mikroskop"), ("D", "futbol_topu"), ("E", "gitar"), ("F", "boya_paleti"), ("G", "bilgisayar"), ("H", "saksi_bitki")], baslik="School Map"),
+  cizim="Okul haritası: A–H harfli 8 alan, her alanda yerin eşyası; yer adı yazmaz.", uyaran="resim", beceri="dinlenen ipucundan yer adı")
 O("orta", "L3",
-  "Read the school announcement.\n<i>Announcer:</i> Hello, students! On 23 April, we have a big celebration for National Sovereignty and Children's Day. It starts at nine o'clock in the school hall. Please bring a flag. Children from Japan and Germany are coming to our school!",
+  "The principal makes an announcement in the morning. Then she puts the programme on the notice board.\n<i>Principal:</i> Hello, students! On 23 April, we have a big celebration for National Sovereignty and Children's Day. Please bring a flag. Children from Japan and Germany are coming to our school!",
   [("Write the date of the celebration.", "23 April", 2, None),
-   ("Write the place and time of the celebration.", "In the school hall, at nine o'clock.", 4, "Yer ya da saatten yalnız biri doğru ise 2 puan."),
-   ("Write the names of two countries in the announcement.", "Japan and Germany", 4, "Yalnız bir ülke doğru ise 2 puan.")],
-  "Duyurudan tarih, yer, saat ve ülke bilgisi bulunur.", uyaran="duyuru", beceri="duyurudan ayrıntı",
-  g=sahne(dict(bg="ap_okul_bahce", nesneler=[("bayrak_dizisi", 0.5, 0.2, 0.12, "merkez"), ("balonlar", 0.1, 0.8, 0.4)], kisiler=[("ogrt_e", "on_duz", 0.7, 0.7)])),
-  cizim="Bayram için süslenmiş okul bahçesi ve öğretmen.")
+   ("Write the place and time of the start of the celebration. Use the programme.", "In the school hall, at nine o'clock.", 4, None),
+   ("Write the names of two countries in the announcement.", "Japan and Germany", 4, None)],
+  "Duyurudan tarih ve ülke, programdan yer ve saat bilgisi bulunur.", uyaran="duyuru", beceri="duyurudan ayrıntı",
+  g=V.pano("23 APRIL · OUR PROGRAMME", [(None, "9:00 · Welcome · school hall"), (None, "10:00 · Songs and poems · school hall"), (None, "11:00 · Folk dances · school garden"), (None, "12:00 · Lunch with our guests · canteen")], renk=V.KIRMIZI, punto=46),
+  cizim="Panoda 23 Nisan programı: saat, etkinlik, yer (dört satır).")
 O("orta", "L1",
-  "You are going to listen to a talk about school clubs. Look at the club timetable first.",
+  "Before a talk about school clubs, the students check the weekly club timetable on the school website.",
   [("Write the club on Wednesday.", "the chess club", 2, None),
    ("Write the free day in the timetable.", "Tuesday", 2, None),
-   ("Write two words you can hear in the talk.", "guitar, chess, paint, football, music, art … (her doğru sözcük 2 puan)", 4, "Bir sözcük doğru ise 2 puan.")],
+   ("Write two words you can hear in the talk.", "guitar, chess, paint, football, music, art … (her doğru sözcük 2 puan)", 4, None)],
   "Dinleme öncesi programdan bilgi ve tahmin edilecek sözcükler.",
-  g=havuz(D + "ING5_T1L_G09.png", [kutu(0.22 + i * 0.15, 0.22, 0.15, 0.08, d, kalin=True, maks=30) for i, d in enumerate(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"])]),
-  cizim="5 günlük kulüp programı.", uyaran="tablo", beceri="dinleme öncesi hazırlık")
+  g=V.tablo(["Day", "Club", "Room", "Time"], [["Monday", "ikon:gitar", "Music room", "3:30"], ["Tuesday", "—", "—", "—"], ["Wednesday", "ikon:satranc", "Room 12", "3:30"],
+                                              ["Thursday", "ikon:boya_paleti", "Art room", "3:30"], ["Friday", "ikon:futbol_topu", "Sports field", "4:00"]], baslik="Club Timetable", renk=V.YESIL, punto=40),
+  cizim="Haftalık kulüp çizelgesi: gün, kulüp resmi, oda, saat; Salı boş.", uyaran="tablo", beceri="dinleme öncesi hazırlık")
 O("zor", "L4",
-  "Listen to Can.\n<i>Can:</i> Hi, I'm Can. I'm in 5/A. I'm from Türkiye. My favourite place at school is the lab because I love experiments. I'm in the science club. It meets on Thursdays.",
+  "Can introduces himself at the science club meeting.\n<i>Can:</i> Hi, I'm Can. I'm in 5/A. I'm from Türkiye. My favourite place at school is the lab because I love experiments. I'm in the science club. It meets on Thursdays.",
   [("Write Can's class and his favourite place at school.", "He is in 5/A. His favourite place is the lab.", 4, "Yalnız biri doğru ise 2 puan."),
    ("Why does Can like the lab? Write one sentence.", "Because he loves experiments.", 2, None),
    ("Now write about yourself: your favourite place at school and your club (2–3 sentences).",
@@ -287,17 +287,17 @@ O("zor", "L4",
     "İçerik var, dil hatalı ise 3 puan.")],
   "Dinlenen modeli kendi okul hayatına uyarlayarak yazma.", uyaran="dinleme metni", beceri="dinlediğini kendine uyarlama")
 O("zor", "L4",
-  "The chart shows the club members at Cumhuriyet Secondary School.",
-  [("Which club has the most members? Write it.", "the music club (12)", 2, None),
-   ("Which club has the fewest members? Write it.", "the science club (6)", 2, None),
-   ("Which club do you want to join? Write one sentence and give a reason.", "I want to join the art club because I love painting. (Kulüp 2 + gerekçe 2 puan.)", 4,
+  "At a parents' meeting, the head of Cumhuriyet Secondary School talks about the clubs and shows a chart of the club members.",
+  [("Which club has the most members? Write it.", "the chess club (14)", 2, None),
+   ("Which club has the fewest members? Write it.", "the art club (7)", 2, None),
+   ("Which club do you want to join? Write one sentence and give a reason.", "I want to join the music club because I love playing the guitar. (Kulüp 2 + gerekçe 2 puan.)", 4,
     "Gerekçesiz cevap 2 puan.")],
   "Grafikten en çok/en az, ardından kişisel tercih.", uyaran="grafik", beceri="grafik yorumu ve kişisel görüş",
-  g=cubuk([12, 8, 10, 6], ["gitar", "satranc", "boya_paleti", "mikroskop"], ["Music", "Chess", "Art", "Science"], 12, 6),
-  cizim="Kulüp üye sayıları sütun grafiği.")
+  g=V.grafik(["Music", "Chess", "Art", "Science"], [9, 14, 7, 11], 16, 2, baslik="Cumhuriyet Secondary School · Club Members", ikonlar=["gitar", "satranc", "boya_paleti", "mikroskop"], eksen="members"),
+  cizim="Kulüp üyeleri sütun grafiği: müzik 9, satranç 14, resim 7, bilim 11.")
 
 # Kısmi puan ölçütleri (her alt maddenin kendi cevabına göre)
-_KISMI = {(1, 3): "Kütüphane kuralı doğru ama cümle eksik/hatalı (ör. 'phone no', 'quiet'): 1 puan.", (2, 2): "Yalnız yeri (school hall) ya da yalnız saati (nine o'clock) yazar: 2 puan.", (2, 3): "Japan ya da Germany'den yalnız birini yazar: 2 puan.", (3, 3): "Programdan çıkarılabilen tek bir uygun sözcük yazar (ör. yalnız 'chess'): 2 puan.", (4, 1): 'Yalnız sınıfı (5/A) ya da yalnız favori yeri (the lab) yazar: 2 puan.', (4, 3): "Favori yer ve kulübü yazar ama cümle yapısı hatalı (ör. 'My favourite place library'): 3 puan; yalnız biri doğru cümleyle: 2 puan."}
+_KISMI = {(1, 3): "Kütüphane kuralı doğru ama cümle eksik/hatalı (ör. 'phone no', 'quiet'): 1 puan.", (2, 2): "Programdan yalnız yeri (school hall) ya da yalnız saati (nine o'clock) yazar: 2 puan.", (2, 3): "Japan ya da Germany'den yalnız birini yazar: 2 puan.", (3, 3): "Programdan çıkarılabilen tek bir uygun sözcük yazar (ör. yalnız 'chess'): 2 puan.", (4, 1): 'Yalnız sınıfı (5/A) ya da yalnız favori yeri (the lab) yazar: 2 puan.', (4, 3): "Favori yer ve kulübü yazar ama cümle yapısı hatalı (ör. 'My favourite place library'): 3 puan; yalnız biri doğru cümleyle: 2 puan."}
 for (_i, _j), _k in _KISMI.items():
     _p = O_LIST[_i - 1]["parts"][_j - 1]
     O_LIST[_i - 1]["parts"][_j - 1] = (_p[0], _p[1], _p[2], _k)

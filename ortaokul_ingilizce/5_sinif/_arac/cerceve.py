@@ -11,8 +11,11 @@ import ingkit as K
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import yazi as Y   # gri yer tutucu yerine gerçek metin
+import veri5 as V   # 2. aşama: veri taşıyan görseller
 
-KOK = "/home/user/ing5"
+KOK = os.path.dirname(os.path.abspath(__file__))
+CIKTI = os.environ.get("ING5_CIKTI") or os.path.join(KOK, "cikti")
+PDF_KOK = os.environ.get("ING5_PDF") or os.path.join(KOK, "pdf")
 HAVUZ = "/mnt/project-files/gorseller/ingilizce/5/"
 OC_JSON = "/mnt/project-files/ortaokul/ingilizce/ogrenme_ciktilari.json"
 TEMA_ICERIK = {
@@ -45,16 +48,16 @@ T_LIST, O_LIST = [], []
 
 
 def T(kalip, z, oc, kok, dogru, celd, ilke, veri, sonuc, g=None, cizim="", uyaran="metin", beceri="", uzun=False,
-      kt="olumlu", sutun=None, belge=None, tablo=None, bag=True, grafik=False):
+      kt="olumlu", sutun=None, belge=None, tablo=None, bag=True, grafik=False, durum="cizildi", uretici=None):
     """Test sorusu. celd: [(metin, gerekçe)]×3. g: görsel üretici fn(yol) ya da None. oc: 'L2' gibi kısa kod."""
     assert len(celd) == 3
     T_LIST.append(dict(kalip=kalip, z=z, oc=oc, kok=kok, dogru=dogru, celd=celd, ilke=ilke, veri=veri, sonuc=sonuc, g=g, cizim=cizim,
-                       uyaran=uyaran, beceri=beceri, uzun=uzun, kt=kt, sutun=sutun, belge=belge, tablo=tablo, bag=bag, grafik=grafik))
+                       uyaran=uyaran, beceri=beceri, uzun=uzun, kt=kt, sutun=sutun, belge=belge, tablo=tablo, bag=bag, grafik=grafik, durum=durum, uretici=uretici))
 
 
-def O(z, oc, kok, parts, ilke, g=None, cizim="", uyaran="metin", beceri="", belge=None, tablo=None):
+def O(z, oc, kok, parts, ilke, g=None, cizim="", uyaran="metin", beceri="", belge=None, tablo=None, durum="cizildi", uretici=None):
     """OYSS maddesi. parts: [(görev, beklenen, puan, kismi_ya_da_None)]; görev İngilizce emir kipinde."""
-    O_LIST.append(dict(z=z, oc=oc, kok=kok, parts=parts, ilke=ilke, g=g, cizim=cizim, uyaran=uyaran, beceri=beceri, belge=belge, tablo=tablo))
+    O_LIST.append(dict(z=z, oc=oc, kok=kok, parts=parts, ilke=ilke, g=g, cizim=cizim, uyaran=uyaran, beceri=beceri, belge=belge, tablo=tablo, durum=durum, uretici=uretici))
 
 
 # ------------------------------------------------------------------ görsel üreticiler
@@ -246,7 +249,7 @@ def kur(birim, pdf=False):
     kodlar = [f"ENG.5.{tema}.{c}" for c in GRUP[grup]]
     oc = {c: f"ENG.5.{tema}.{c} {oc_metin(f'ENG.5.{tema}.{c}')}" for c in GRUP[grup]}
     kisa = f"T{tema}{grup[:3].upper()}"
-    cik = os.path.join(KOK, "cikti", "ortaokul_ingilizce", "5_sinif", birim)
+    cik = os.path.join(CIKTI, birim)
     hatalar = []
     # ---------------- test
     td = os.path.join(cik, "test"); gd = os.path.join(td, "gorseller"); os.makedirs(gd, exist_ok=True)
@@ -287,7 +290,7 @@ def kur(birim, pdf=False):
         if q["g"]:
             p = q["g"](os.path.join(gd, f"{i:02d}")); _kucult(p)
             d["gorsel"] = f"gorseller/{i:02d}.png"
-            d["cizim"] = dict(tur=q["uyaran"], uretici="vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum="cizildi")
+            d["cizim"] = dict(tur=q["uyaran"], uretici=q.get("uretici") or "vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum=q.get("durum") or "cizildi")
         d["kaynak"] = f"Program {oc[q['oc']].split(' ', 1)[0]} · {oc[q['oc']].split(' ', 1)[1]} — dayanak"
         out.append(d)
     # denetimler
@@ -332,7 +335,7 @@ def kur(birim, pdf=False):
         if q["g"]:
             p = q["g"](os.path.join(ogd, f"{i:02d}")); _kucult(p)
             d["gorsel"] = f"gorseller/{i:02d}.png"
-            d["cizim"] = dict(tur=q["uyaran"], uretici="vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum="cizildi")
+            d["cizim"] = dict(tur=q["uyaran"], uretici=q.get("uretici") or "vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum=q.get("durum") or "cizildi")
         d["kaynak"] = f"Program {oc[q['oc']].split(' ', 1)[0]} · {oc[q['oc']].split(' ', 1)[1]} — dayanak"
         oo.append(d)
     og = sum(1 for d in oo if d.get("gorsel"))
@@ -343,7 +346,7 @@ def kur(birim, pdf=False):
               open(os.path.join(od, "sorular.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{birim}: test {n} (görselli {gorselli}, zorluk {zor}, harf {''.join(hs)}, kalıp {len(kal)}), OYSS {len(oo)} (görselli {og})")
     if pdf:
-        pd = os.path.join(KOK, "pdf", birim); os.makedirs(pd, exist_ok=True)
+        pd = os.path.join(PDF_KOK, birim); os.makedirs(pd, exist_ok=True)
         A = "/mnt/project-files/sayfa_duzeni/kod/a_duzeni.py"
         for ad, kl in (("Test", td), ("OYSS", od)):
             for coz in (False, True):

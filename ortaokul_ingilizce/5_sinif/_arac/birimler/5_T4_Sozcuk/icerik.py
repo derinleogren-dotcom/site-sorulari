@@ -1,9 +1,9 @@
 # 5. sınıf · Theme 4 Family Life · Sözcük (V1) · 20 test + 5 OYSS
-exec(open("/home/user/ing5/birimler/_t4ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t4ortak.py", encoding="utf-8").read())
 
 # 1
 T("Görsel seçenek", "kolay", "V1",
-  "Read the sentence.\nMy grandmother loves <b>knitting</b>. She makes warm scarves for us every winter.\n\n**Which picture shows the hobby in bold?**",
+  "Ali's grandmother has a special hobby. Ali writes about her in his diary:\nMy grandmother loves <b>knitting</b>. She makes warm scarves for us every winter.\n\n**Which picture shows the hobby in bold?**",
   "III",
   [("I", "Bahçe işini seçme."), ("II", "Yüzmeyi seçme."), ("IV", "Resim yapmayı seçme.")],
   "'knitting' örgü örmek demektir; atkı ipucudur.", "I sulama kabı, II mayo, III atkı, IV boya paleti.", "Cevap III.",
@@ -12,7 +12,7 @@ T("Görsel seçenek", "kolay", "V1",
 
 # 2
 T("K6 Eşleştirme", "orta", "V1",
-  "Look at the pictures (I–IV) and read the words.\n1. gardening  2. knitting  3. cooking  4. cycling\n\n**Which of the following matches the words with the pictures correctly?**",
+  "A family magazine shows four hobby pictures (I–IV) and four hobby words.\n1. gardening  2. knitting  3. cooking  4. cycling\n\n**Which option matches the words with the pictures correctly?**",
   "1 – III, 2 – I, 3 – IV, 4 – II",
   [("1 – I, 2 – III, 3 – IV, 4 – II", "Örgü ile bahçe işini karıştırma."),
    ("1 – III, 2 – I, 3 – II, 4 – IV", "Yemek ile bisikleti karıştırma."),
@@ -24,16 +24,17 @@ T("K6 Eşleştirme", "orta", "V1",
 
 # 3
 T("K8 Boşluk doldurma", "kolay", "V1",
-  "Read Ali's text about his family.\nMy mother's brother is my ______. His name is Murat. He has two children. They are my cousins.\n\n**Which word completes the text?**",
+  "Ali is making a family album. He writes a short text under the cards.\nMy mother's brother is my ______. His name is Murat. He has two children. They are my cousins.\n\n**According to the album cards, which word completes Ali's text?**",
   "uncle",
   [("aunt", "Kadın akraba; 'brother' ve 'His' ile çelişir."), ("grandfather", "Annenin babası; kardeşi değil."), ("cousin", "Kuzen, dayının çocuğudur.")],
   "Annenin erkek kardeşi 'uncle'dır.", "mother's brother, His name.", "uncle.",
-  g=sahne(dict(bg="ap_salon", kisiler=[("anne", "yan_duz", 0.3, 0.68), ("baba", "yan_duz", 0.6, 0.72, True), ("ali", "on_duz", 0.85, 0.5)])),
-  cizim="Salonda anne, dayı (erkek yetişkin) ve Ali.", uyaran="resim", beceri="akrabalık sözcükleri")
+  g=V.kartlar([dict(baslik="Leyla", avatar="anne", satirlar=["**Ali's mother**"], renk=V.PEMBE), dict(baslik="Murat", avatar="baba", satirlar=["**Leyla's brother**", "2 children"], renk=V.MAVI),
+               dict(baslik="Ali", avatar="ali", satirlar=["**Murat is my …?**"], renk=V.YESIL)], sutun=3, punto=38),
+  cizim="Albüm kartları: Leyla (Ali'nin annesi), Murat (Leyla'nın erkek kardeşi, 2 çocuk), Ali (Murat is my …?).", uyaran="kart", beceri="akrabalık sözcükleri")
 
 # 4
 T("K3 Olumsuz kök", "orta", "V1", kt="olumsuz",
-  kok="Look at Elif's morning routine.\n\n**Which phrase does <u>NOT</u> describe a picture?**",
+  kok="Every school day, Elif follows the same morning routine. Her mum puts it on a chart with times.\n\n**Which phrase does <u>NOT</u> describe a picture on the chart?**",
   dogru="go to bed",
   celd=[("brush my teeth", "I. resimde diş fırçası var."), ("go to school by bus", "II. resimde okul servisi/otobüs var."),
         ("have breakfast", "III. resimde kahvaltı sofrası var.")],
@@ -53,7 +54,7 @@ T("K2 En uygun", "kolay", "V1",
 
 # 6
 T("Tip3k Karar", "orta", "V1",
-  "Look at the table. It shows how often Ece's family members do housework (✓ = every day). Ece says: \"My ______ <b>always</b> washes the dishes, but he <b>never</b> cleans the floor.\"\n\n**Who is Ece talking about?**",
+  "Ece's family shares the housework at home. Ece makes a table about it (✓ = every day) and says: \"My ______ <b>always</b> washes the dishes, but he <b>never</b> cleans the floor.\"\n\n**According to the table, who is Ece talking about?**",
   "grandfather",
   [("father", "Baba yer de temizliyor; 'never' ile çelişir."), ("mother", "'he' zamiriyle çelişir."), ("grandmother", "'he' zamiriyle çelişir.")],
   "Zamir (he) ve iki sıklık bilgisini birlikte kullan.", "Satırlar: Mum, Dad, Grandma, Grandpa; Dad bulaşık ✓, yer ✓; Grandpa bulaşık ✓, yer ✗.", "Grandpa.",
@@ -62,13 +63,14 @@ T("Tip3k Karar", "orta", "V1",
 
 # 7
 T("K5 Çok sütunlu", "zor", "V1",
-  "Read the sentences.\nYusuf <b>never</b> drinks coffee. He drinks tea <b>every morning</b>.\nHis sister <b>sometimes</b> plays the piano, but she <b>always</b> plays the guitar after dinner.\n\n**Which of the following is correct?**",
+  "Yusuf writes about his and his sister's habits. He also makes a table for one week.\nYusuf <b>never</b> drinks coffee. He drinks tea <b>every morning</b>.\nHis sister <b>sometimes</b> plays the piano, but she <b>always</b> plays the guitar after dinner.\n\n**Which option is correct according to Yusuf's text and table?**",
   ["tea", "the guitar"],
   [(["coffee", "the guitar"], "'never' anlamını ters alma."), (["tea", "the piano"], "'sometimes' ile 'always'ı karıştırma."), (["coffee", "the piano"], "İki sıklık zarfını da ters okuma.")],
   "Her gün/her zaman yapılanı bul.", "Yusuf her sabah çay; kardeşi her akşam gitar.", "tea – the guitar.",
   sutun=["Yusuf drinks … every day.", "His sister always plays …"],
-  g=ikon_satiri(["cay_takimi", "piyano_dik", "gitar"], ["tea", "piano", "guitar"], H=480),
-  cizim="Üç ikon kartı: çay takımı, piyano, gitar.", uyaran="resim", beceri="sıklık zarfları")
+  g=V.tablo(["", "Mon", "Tue", "Wed", "Thu", "Fri"], [["Yusuf · tea", "✓", "✓", "✓", "✓", "✓"], ["Yusuf · coffee", "✗", "✗", "✗", "✗", "✗"], ["Sister · piano", "✗", "✓", "✗", "✗", "✓"], ["Sister · guitar", "✓", "✓", "✓", "✓", "✓"]],
+             baslik="Yusuf's Week", renk=V.MOR, punto=34, sol_gen=420),
+  cizim="Haftalık tablo: Yusuf çay her gün, kahve hiç; kız kardeş piyano bazen, gitar her gün.", uyaran="tablo", beceri="sıklık zarfları")
 
 # 8
 T("K7 Sıralama", "kolay", "V1",
@@ -90,16 +92,16 @@ T("K2 En uygun (grafik)", "orta", "V1", grafik=True,
 
 # 10
 T("K13 Görüş değerlendirme", "zor", "V1", kt="görüş", grafik=True,
-  kok="Look at the chart in question 9 again. Four students commented.\n<i>Ali:</i> Knitting is more popular than cycling.\n<i>Elif:</i> Playing chess is the least popular hobby.\n<i>Can:</i> Nine grandparents like cycling.\n<i>Zeynep:</i> Gardening and chess together are as popular as knitting and cycling together.\n\n**Whose comments are correct?**",
+  kok="Ms Demir shows the same survey results on a new chart, and four students comment on it.\n<i>Ali:</i> Knitting is more popular than cycling.\n<i>Elif:</i> Playing chess is the least popular hobby.\n<i>Can:</i> Nine grandparents like cycling.\n<i>Zeynep:</i> Gardening and chess together are as popular as knitting and cycling together.\n\n**According to the new chart, whose comments are correct?**",
   dogru="Ali, Elif and Zeynep",
   celd=[("Ali and Can", "Bahçe sütununu balık sanma."), ("Elif and Can", "Can'ın yorumunu sınamama."), ("Ali and Elif", "9+3=12, 7+5=12 toplamasını yapmama.")],
   ilke="Her yorumu grafikle sına.", veri="bahçe 9, örgü 7, bisiklet 5, satranç 3.", sonuc="Ali, Elif, Zeynep doğru; Can yanlış.",
-  g=cubuk([9, 7, 5, 3], ["sulama_kabi", "atki", "bisiklet", "satranc"], ["9", "7", "5", "3"], 10, 5),
-  cizim="Aynı sütun grafiği.", uyaran="grafik", beceri="grafik yorumu")
+  g=V.grafik(["gardening", "knitting", "cycling", "playing chess"], [9, 7, 5, 3], 10, 1, baslik="5/A · Grandparents' Favourite Hobbies", ikonlar=["sulama_kabi", "atki", "bisiklet", "satranc"], eksen="grandparents"),
+  cizim="Etiketli sütun grafiği: gardening 9, knitting 7, cycling 5, playing chess 3.", uyaran="grafik", beceri="grafik yorumu")
 
 # 11
 T("K1 Öncüllü", "orta", "V1",
-  "Look at the family tree. Can is the boy.\n\nI. Ayşe is Can's aunt.\nII. Hasan is Can's grandfather.\nIII. Mert is Can's cousin.\n\n**Which of the statements above are correct?**",
+  "Can draws his family tree for a school project. Can is the boy at the bottom left.\n\nI. Ayşe is Can's aunt.\nII. Hasan is Can's grandfather.\nIII. Mert is Can's cousin.\n\n**According to the family tree, which statements are correct?**",
   "II and III",
   [("I only", "Annesini teyze sanma."), ("I and II", "Ayşe'nin Can'ın annesi olduğunu kaçırma."), ("I, II and III", "I'i sınamama.")],
   "Aile ağacındaki ilişkileri adım adım çöz.", "Hasan–Nur büyükanne-büyükbaba; çocukları Ayşe (Can'ın annesi) ve Ömer (dayı); Mert Ömer'in oğlu.",
@@ -117,7 +119,7 @@ T("K1 Öncüllü", "orta", "V1",
 
 # 12
 T("K9 D/Y dizisi", "orta", "V1",
-  "Look at the family tree in question 11 again.\n1. Nur is Mert's grandmother.\n2. Ömer is Can's uncle.\n3. Can and Mert are brothers.\n4. Ayşe is Hasan's daughter.\n\n**Which of the following shows True (T) and False (F) for the sentences in order?**",
+  "Can's teacher checks his family tree in question 11 and writes four sentences.\n1. Nur is Mert's grandmother.\n2. Ömer is Can's uncle.\n3. Can and Mert are brothers.\n4. Ayşe is Hasan's daughter.\n\n**Which shows True (T) and False (F) for the teacher's sentences in order?**",
   "T – T – F – T",
   [("T – T – T – T", "Kuzeni kardeş sanma."), ("F – T – F – T", "Nur'u Mert'in büyükannesi saymama."), ("T – F – F – T", "Ömer'i dayı saymama.")],
   "Her cümleyi aile ağacıyla karşılaştır.", "Nur iki çocuğun büyükannesi; Ömer Can'ın dayısı; Can-Mert kuzen; Ayşe Hasan'ın kızı.", "T – T – F – T.",
@@ -153,7 +155,7 @@ T("K8 Boşluk doldurma", "kolay", "V1",
 
 # 16
 T("K3 Olumsuz kök", "kolay", "V1", kt="olumsuz",
-  kok="Look at the pictures of Grandma's hobbies.\n\n**Which hobby is <u>NOT</u> in the pictures?**",
+  kok="Grandma has three favourite hobbies, and Ali draws them for his class poster.\n\n**Which hobby is <u>NOT</u> on Ali's poster?**",
   dogru="playing the piano",
   celd=[("knitting", "Atkı resmi var."), ("gardening", "Saksı resmi var."), ("reading", "Kitap resmi var.")],
   ilke="Her sözcüğü resimlerle karşılaştır.", veri="Resimler: atkı, saksı, kitap.", sonuc="Piyano yok.",
@@ -162,14 +164,14 @@ T("K3 Olumsuz kök", "kolay", "V1", kt="olumsuz",
 
 # 17
 T("K1 Öncüllü", "zor", "V1",
-  "Read the text.\nMy mother is a nurse. She works at night, so she <b>sometimes</b> sleeps in the afternoon. My father is a chef. He <b>usually</b> cooks at the restaurant, but he <b>never</b> cooks at home!\n\n"
-  "I. The mother works at a hospital.\nII. The father often cooks dinner at home.\nIII. The mother does not sleep every afternoon.\n\n**Which of the statements above are correct?**",
+  "Deniz writes about her parents' jobs for a class project. She adds a table for one week.\nMy mother is a nurse. She works at night, so she <b>sometimes</b> sleeps in the afternoon. My father is a chef. He <b>usually</b> cooks at the restaurant, but he <b>never</b> cooks at home!\n\n"
+  "I. The mother works at a hospital.\nII. The father often cooks dinner at home.\nIII. The mother does not sleep every afternoon.\n\n**According to Deniz's text and table, which statements are correct?**",
   "I and III",
   [("I only", "'sometimes' anlamından III'ü çıkaramama."), ("II and III", "'never' anlamını ters alma."), ("I, II and III", "II'yi sınamama.")],
   "Meslek sözcüğünden iş yerini, sıklık zarflarından sıklığı çıkar.", "nurse→hospital; never cooks at home; sometimes sleeps.", "I ve III doğru.",
-  g=panel([dict(bg="ap_hastane", kisiler=[("anne", "yan_duz", 0.4, 0.72)]), dict(bg="ap_mutfak", kisiler=[("baba", "yan_duz", 0.4, 0.72)])],
-          2, 1, ["mother", "father"], H=560),
-  cizim="2 panel: hastanede anne, mutfakta baba.", uyaran="resim", beceri="meslek ve sıklık sözcükleri")
+  g=V.tablo(["", "Mon", "Tue", "Wed", "Thu", "Fri"], [["Mum · sleeps in the afternoon", "✓", "✗", "✗", "✓", "✗"], ["Dad · cooks at the restaurant", "✓", "✓", "✓", "✗", "✓"], ["Dad · cooks at home", "✗", "✗", "✗", "✗", "✗"]],
+             baslik="Deniz's Parents · One Week", renk=V.YESIL, punto=32, sol_gen=520, satir_ikon=["ikon:anne_on_duz", "ikon:baba_on_duz", "ikon:baba_on_duz"]),
+  cizim="Haftalık tablo: anne öğleden sonra uyur (Pzt, Per); baba restoranda çoğu gün, evde hiç.", uyaran="tablo", beceri="meslek ve sıklık sözcükleri")
 
 # 18
 T("K7 Sıralama", "orta", "V1",
@@ -181,7 +183,7 @@ T("K7 Sıralama", "orta", "V1",
 
 # 19
 T("K13 Görüş değerlendirme", "zor", "V1", kt="görüş",
-  kok="Look at the picture. Four students described it.\n<i>Ali:</i> The grandmother is knitting.\n<i>Can:</i> The grandfather is reading a newspaper.\n<i>Ece:</i> The children are playing chess.\n<i>Emre:</i> The cat is sleeping on the sofa.\n\n**Whose descriptions are correct?**",
+  kok="On Sunday evening, the whole family is in the living room. Four students describe the scene.\n<i>Ali:</i> The grandmother is knitting.\n<i>Can:</i> The grandfather is reading a newspaper.\n<i>Ece:</i> The children are playing chess.\n<i>Emre:</i> The cat is sleeping on the sofa.\n\n**According to the picture, whose descriptions are correct?**",
   dogru="Ali, Can and Ece",
   celd=[("Ali and Can", "Çocukların etkinliğini kontrol etmeme."), ("Can, Ece and Emre", "Kedinin yerini sınamama."), ("Ali and Emre", "Kedinin yerini yanlış okuma.")],
   ilke="Her betimlemeyi resimle tek tek karşılaştır.", veri="Büyükanne örüyor, büyükbaba gazete okuyor, çocuklar satranç oynuyor, kedi yerde.",
@@ -193,8 +195,8 @@ T("K13 Görüş değerlendirme", "zor", "V1", kt="görüş",
 
 # 20
 T("K6 Eşleştirme", "orta", "V1",
-  "Match the words with their meanings.\n1. aunt  2. cousin  3. grandparents  4. parents\n"
-  "a) your mother and father  b) your mother's or father's sister  c) your aunt's or uncle's child  d) your parents' mother and father\n\n**Which of the following is correct?**",
+  "Ece is making a word list for her family project. She matches each word with its meaning.\n1. aunt  2. cousin  3. grandparents  4. parents\n"
+  "a) your mother and father  b) your mother's or father's sister  c) your aunt's or uncle's child  d) your parents' mother and father\n\n**Which option shows Ece's correct matches?**",
   "1 – b, 2 – c, 3 – d, 4 – a",
   [("1 – c, 2 – b, 3 – d, 4 – a", "Teyze/hala ile kuzeni karıştırma."), ("1 – b, 2 – c, 3 – a, 4 – d", "Büyükanne-büyükbaba ile anne-babayı karıştırma."),
    ("1 – b, 2 – d, 3 – c, 4 – a", "Kuzeni büyük ebeveyn sanma.")],
@@ -202,22 +204,16 @@ T("K6 Eşleştirme", "orta", "V1",
   uyaran="metin", beceri="akrabalık sözcükleri")
 
 # ---------------- OYSS
-O("kolay", "V1", "Look at the family tree.",
+O("kolay", "V1", "Can makes 'Who's who' cards for his family album. Each card shows how a person is related to the others.",
   [("Write who Hasan is to Can.", "He is Can's grandfather.", 2, None),
    ("Write who Ömer is to Can.", "He is Can's uncle.", 2, None),
    ("Write who Mert is to Can.", "He is Can's cousin.", 2, None)],
   "Aile ağacından akrabalık sözcükleri.",
-  g=sahne(dict(ham=[lambda W, H: K.ikon("dede_on_duz")(0.38 * W, 0.15 * H, 0.18 * H) + K.ikon("nine_on_duz")(0.62 * W, 0.15 * H, 0.18 * H)
-                    + K.line(0.5 * W, 0.2 * H, 0.5 * W, 0.33 * H, sw=4) + K.line(0.28 * W, 0.33 * H, 0.72 * W, 0.33 * H, sw=4)
-                    + K.line(0.28 * W, 0.33 * H, 0.28 * W, 0.42 * H, sw=4) + K.line(0.72 * W, 0.33 * H, 0.72 * W, 0.42 * H, sw=4)
-                    + K.ikon("anne_on_duz")(0.28 * W, 0.5 * H, 0.18 * H) + K.ikon("baba_on_duz")(0.72 * W, 0.5 * H, 0.18 * H)
-                    + K.line(0.28 * W, 0.6 * H, 0.28 * W, 0.7 * H, sw=4) + K.line(0.72 * W, 0.6 * H, 0.72 * W, 0.7 * H, sw=4)
-                    + K.ikon("can_on_duz")(0.28 * W, 0.79 * H, 0.18 * H) + K.ikon("emre_on_duz")(0.72 * W, 0.79 * H, 0.18 * H)]),
-        [kutu(0.18, 0.12, 0.12, 0.06, "Hasan", kalin=True, maks=34), kutu(0.7, 0.12, 0.12, 0.06, "Nur", kalin=True, maks=34),
-         kutu(0.1, 0.45, 0.12, 0.06, "Ayşe", kalin=True, maks=34), kutu(0.78, 0.45, 0.12, 0.06, "Ömer", kalin=True, maks=34),
-         kutu(0.1, 0.74, 0.12, 0.06, "Can", kalin=True, maks=34), kutu(0.78, 0.74, 0.12, 0.06, "Mert", kalin=True, maks=34)]),
-  cizim="Aile ağacı (Hasan–Nur, Ayşe, Ömer, Can, Mert).", uyaran="şema", beceri="akrabalık sözcükleri")
-O("orta", "V1", "Look at the pictures of the family's hobbies.",
+  g=V.kartlar([dict(baslik="Hasan", avatar="dede", satirlar=["Nur's husband"], renk=V.MAVI), dict(baslik="Nur", avatar="nine", satirlar=["Hasan's wife"], renk=V.PEMBE),
+               dict(baslik="Ayşe", avatar="anne", satirlar=["Hasan and Nur's", "daughter"], renk=V.PEMBE), dict(baslik="Ömer", avatar="baba", satirlar=["Hasan and Nur's", "son"], renk=V.MAVI),
+               dict(baslik="Can", avatar="can", satirlar=["Ayşe's son"], renk=V.YESIL), dict(baslik="Mert", avatar="emre", satirlar=["Ömer's son"], renk=V.YESIL)], sutun=3, punto=32),
+  cizim="'Who's who' kartları: Hasan, Nur, Ayşe (kızları), Ömer (oğulları), Can (Ayşe'nin oğlu), Mert (Ömer'in oğlu).", uyaran="kart", beceri="akrabalık sözcükleri")
+O("orta", "V1", "Four family members have different hobbies. Their photos are in the family album (I–IV).",
   [("Write the hobby in picture I.", "knitting", 2, None),
    ("Write the hobby in picture III.", "gardening", 2, None),
    ("Write a sentence about picture IV. Use a frequency word (always, usually, sometimes, never).", "Mum usually cooks soup for dinner. (Hobi 2 + sıklık zarfı 2.)", 4, "Annenin yemek pişirdiği doğru yazılmış ama always/usually/sometimes/never yoksa 2 puan.")],
@@ -225,19 +221,19 @@ O("orta", "V1", "Look at the pictures of the family's hobbies.",
   g=panel([p_orgu(kx=0.45, kisi="nine"), p_bisiklet(kx=0.45, kisi="yusuf"), p_sula(kx=0.22, kisi="baba"), p_yemek(kx=0.22, tabak=("corba_kase", "makarna_kase"))],
           2, 2, ["I", "II", "III", "IV"]),
   cizim="4 panel aile hobisi.", uyaran="resim", beceri="hobi sözcükleri")
-O("orta", "V1", "Look at Elif's evening routine.",
+O("orta", "V1", "Elif's evening routine is the same every school day. Her mum makes a chart for her.",
   [("Write what Elif does at 7 p.m.", "She has dinner.", 2, None),
    ("Write what Elif does at 10 p.m.", "She goes to bed.", 2, None),
    ("Write two sentences about your evening routine. Use a time in each sentence.", "I have dinner at seven o'clock. I go to bed at ten o'clock. (Her cümle 2 puan.)", 4, "Saat içeren yalnız bir akşam rutini cümlesi doğruysa 2 puan.")],
   "Rutin şeridinden ifade ve kişisel rutin.",
   g=rutin([(18, 0), (19, 0), (20, 0), (22, 0)], ["kapi_on", "yemek_sofrasi", "televizyon", "yatak_yan"]),
   cizim="Akşam rutini şeridi.", uyaran="resim", beceri="rutin ifadeleri")
-O("zor", "V1", "Read the words in the box.\n<b>always – usually – sometimes – never</b>",
+O("zor", "V1", "Your teacher writes four frequency words on the board. Use them to write about yourself and your family.\n<b>always – usually – sometimes – never</b>",
   [("Write a sentence about something you always do.", "I always brush my teeth before bed.", 2, None),
    ("Write a sentence about something you never do.", "I never drink coffee.", 2, None),
    ("Write two sentences about a family member's hobby. Use 'usually' or 'sometimes'.", "My grandfather usually goes fishing on Saturdays. He sometimes takes me with him. (Her cümle 2 puan.)", 4, "usually/sometimes içeren yalnız bir hobi cümlesi doğruysa 2 puan.")],
   "Sıklık zarflarını kişisel cümlelerde kullanma.", uyaran="sözcük kutusu", beceri="sıklık zarfları")
-O("zor", "V1", "Read the definitions.",
+O("zor", "V1", "Your English teacher gives you some definitions of family words.",
   [("Write the word: your mother's or father's brother.", "uncle", 2, None),
    ("Write the word: your aunt's or uncle's child.", "cousin", 2, None),
    ("Write a short paragraph (2–3 sentences) about one of your relatives. Use at least two family words.",
