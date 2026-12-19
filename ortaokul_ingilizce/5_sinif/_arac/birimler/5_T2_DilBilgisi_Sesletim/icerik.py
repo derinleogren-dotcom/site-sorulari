@@ -99,8 +99,8 @@ T("K13 Görüş değerlendirme", "zor", "G1", kt="görüş",
   dogru="Can, Defne and Kerem",
   celd=[("Can and Ayşe", "Soru işareti yok; soru değil."), ("Defne and Kerem", "Emir olduğunu belirten Can'ı atlama."), ("Can, Kerem and Ayşe", "Ayşe'nin yanlışını görmeme.")],
   ilke="Olumsuz emrin biçim ve işlevini düşün.", veri="'Don't + fiil' olumsuz emir; soru değil.", sonuc="Can, Defne, Kerem.",
-  g=sahne(dict(bg="ap_sinif", kisiler=[("ogrt_e", "yan_gosteren", 0.25, 0.76), ("emre", "yan_kosan", 0.7, 0.6, True)]),
-          [kutu(0.4, 0.06, 0.55, 0.12, "Don't run in the classroom.", kalin=True, maks=46)]),
+  g=sahne(dict(bg="ap_sinif", kisiler=[("ogrt_e", "yan_gosteren", 0.25, 0.76), ("emre", "yan_kosan", 0.62, 0.6, True)], ham=[levha(0.715, 0.07, 0.265, 0.2)]),
+          [kutu(0.72, 0.08, 0.255, 0.18, "Don't run in the classroom.", kalin=True, maks=44)]),
   cizim="Koşan Emre'yi uyaran öğretmen; üstte kural cümlesi.", uyaran="resim", beceri="olumsuz emrin işlevi")
 
 # 12

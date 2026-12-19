@@ -29,7 +29,7 @@ Q("V1", "K8 Vücut", "kolay",
    ("foot", "En altta."),
    ("elbow", "Kolda.")],
   "Vücut bölümü.", "En üst: baş.", "head.",
-  g=SC(dict(zemin_renk=K.P["acik_gri"], nesneler=[("insan_iskeleti_on", 0.5, 0.97, 0.9)], ham=[lambda W, H: f'<path d="M{0.56*W},{0.1*H} L{0.75*W},{0.1*H}" stroke="#C0392B" stroke-width="8"/>'])), tarif="İskelet, baş okla gösteriliyor.", beceri="vücut bölümleri")
+  g=SC(dict(zemin_renk=K.P["acik_gri"], nesneler=[("insan_iskeleti_on", 0.5, 0.97, 0.9)], ham=[lambda W, H: f'<path d="M{0.53*W},{0.12*H} L{0.72*W},{0.12*H}" stroke="#C0392B" stroke-width="8"/>' + K.circle(0.53 * W, 0.12 * H, 10, "#C0392B", sw=2)])), tarif="İskelet, baş okla gösteriliyor.", beceri="vücut bölümleri")
 # 3
 Q("V1", "K6 Zıt anlam", "kolay",
   "**Which pair is opposite?**",
@@ -47,7 +47,7 @@ Q("V1", "K8 Kişilik", "orta",
    ("selfish", "Tersi."),
    ("rude", "Tersi.")],
   "Davranış → sıfat.", "shares.", "generous.",
-  g=SC(dict(bg="ap_park", kisiler=[("ali", "yan_duz", 0.35, 0.55), ("emre", "yan_duz", 0.65, 0.55, True)], nesneler=[("kurabiye", 0.5, 0.55, 0.08, "merkez")])), tarif="Ali kurabiye paylaşıyor.", beceri="kişilik sıfatları")
+  g=SC(dict(bg="ap_park", kisiler=[("ali", "yan_gosteren", 0.36, 0.55), ("emre", "yan_duz", 0.62, 0.55, True)], ham=[lambda W, H: K.nesne("kurabiye", 0.435 * W, 0.51 * H, h=0.07 * H, capa="merkez")])), tarif="Ali kurabiye paylaşıyor.", beceri="kişilik sıfatları")
 # 5
 Q("V1", "K3 Kategori", "orta",
   "**Which group shows only personality words?**",
@@ -166,7 +166,7 @@ Q("V1", "K8 Boşluk doldurma", "orta",
    ("raincoat", "Yağmur."),
    ("scarf", "Soğuk.")],
   "Hava → aksesuar.", "sunny.", "sunglasses.",
-  g=SC(dict(bg="ap_sahil", kisiler=[("yusuf", "on_duz", 0.4, 0.6)], nesneler=[("gunes_gozlugu", 0.7, 0.5, 0.1, "merkez")])), tarif="Güneşli sahil.", beceri="aksesuarlar")
+  g=SC(dict(bg="ap_sahil", kisiler=[("yusuf", "on_duz", 0.4, 0.6)], nesneler=[("gunes_gozlugu", 0.68, 0.93, 0.06)])), tarif="Güneşli sahil.", beceri="aksesuarlar")
 # 18
 Q("V1", "K2 En uygun", "zor",
   "Defne gets angry very quickly and can't wait in a queue.\n\n**Which word describes her?**",

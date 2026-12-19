@@ -19,11 +19,8 @@ T("K6 Eşleştirme", "orta", "W1",
   "1 – II, 2 – IV, 3 – I, 4 – III",
   [("1 – IV, 2 – II, 3 – I, 4 – III", "Kitap ile bisikleti karıştırma."), ("1 – II, 2 – IV, 3 – III, 4 – I", "Piyano ile resmi karıştırma."), ("1 – I, 2 – IV, 3 – II, 4 – III", "Piyano ile kitabı karıştırma.")],
   "Notu resimdeki etkinlikle eşle.", "I piyano, II kitap, III tuval, IV bisiklet.", "1–II, 2–IV, 3–I, 4–III.",
-  g=panel([dict(bg="ap_salon", kisiler=[("anne", "yan_oturan", 0.3, 0.6)], nesneler=[("piyano_dik", 0.65, 0.97, 0.5)]),
-           hobi("dede", "yan_oturan", "ap_salon", "kitap_acik", kx=0.35, nx=0.5, ny=0.5, nh=0.16, capa="merkez"),
-           dict(bg="ap_salon", kisiler=[("nine", "yan_duz", 0.3, 0.68)], nesneler=[("tuval_sovale", 0.65, 0.97, 0.55)]),
-           hobi("baba", "yan_duz", "ap_park", "bisiklet", nh=0.35)], 2, 2, ["I", "II", "III", "IV"]),
-  cizim="4 panel: piyano başında anne, kitap okuyan büyükbaba, tuvalde büyükanne, bisikletli baba.", uyaran="resim", beceri="yazma notu hazırlama")
+  g=panel([p_piyano(), p_kitap(), p_resim(), p_bisiklet(kisi="yusuf")], 2, 2, ["I", "II", "III", "IV"]),
+  cizim="4 panel: piyano çalan anne, elinde kitapla okuyan büyükbaba, fırçayla tuvale resim yapan büyükanne, bisiklete binen çocuk.", uyaran="resim", beceri="yazma notu hazırlama")
 
 # 3
 T("K1 Öncüllü", "orta", "W2",
@@ -31,8 +28,7 @@ T("K1 Öncüllü", "orta", "W2",
   "I and II",
   [("I only", "Aile üyelerinin etkinliklerini görmeme."), ("II and III", "Başlığı fark etmeme; okul derslerini varsayma."), ("I, II and III", "III'ü sınamama.")],
   "Modelin parçalarını (başlık, kişiler, etkinlikler) tanı.", "Başlık 'My Family's Sunday'; her üyenin etkinliği var; ders yok.", "I ve II doğru.",
-  g=panel([dict(bg="ap_mutfak", kisiler=[("baba", "yan_duz", 0.4, 0.72)]), dict(bg="ap_park", kisiler=[("anne", "yan_duz", 0.35, 0.72)], nesneler=[("sulama_kabi", 0.6, 0.95, 0.2)]),
-           dict(bg="ap_salon", kisiler=[("nine", "yan_oturan", 0.4, 0.62)], nesneler=[("atki", 0.55, 0.55, 0.18, "merkez")]), dict(bg="ap_park", kisiler=[("emre", "yan_kosan", 0.4, 0.6)], nesneler=[("futbol_topu", 0.7, 0.95, 0.15)])],
+  g=panel([p_kahvalti(kx=0.2, h=0.62, a=0.625), p_sula(kx=0.18, h=0.62, a=0.625, kisi="anne"), p_orgu(kx=0.35, h=0.6, a=1.0), p_futbol(kx=0.3, h=0.55)],
           4, 1, ["Dad", "Mum", "Grandma", "Brother"], H=480),
   cizim="4 panel: kahvaltı hazırlayan baba, çiçek sulayan anne, örgü ören büyükanne, futbol oynayan ağabey.", uyaran="resim", beceri="modeli anlama")
 
@@ -205,8 +201,7 @@ O("orta", "W2", "Read Zeynep's model paragraph.\n\n" + MODEL,
    ("Write what Zeynep's father and mother do on Sundays.", "Her father makes breakfast. Her mother waters the flowers.", 4, "Babanın (breakfast) ya da annenin (flowers) etkinliğinden yalnız biri doğruysa 2 puan."),
    ("Write what the family does together in the evening.", "They watch a film together.", 2, None)],
   "Modeldeki başlık ve içerik öğeleri.", uyaran="metin", beceri="modeli anlama",
-  g=panel([dict(bg="ap_mutfak", kisiler=[("baba", "yan_duz", 0.4, 0.72)]), dict(bg="ap_park", kisiler=[("anne", "yan_duz", 0.35, 0.72)], nesneler=[("sulama_kabi", 0.6, 0.95, 0.2)]),
-           dict(bg="ap_salon", kisiler=[("nine", "yan_oturan", 0.4, 0.62)], nesneler=[("atki", 0.55, 0.55, 0.18, "merkez")]), dict(bg="ap_park", kisiler=[("emre", "yan_kosan", 0.4, 0.6)], nesneler=[("futbol_topu", 0.7, 0.95, 0.15)])],
+  g=panel([p_kahvalti(kx=0.25, h=0.66, a=0.625), p_sula(bg="ap_koy", kx=0.2, h=0.6, a=0.625, kisi="anne"), p_orgu(bg="ap_yatak_oda", kx=0.4, h=0.6, a=1.0), p_futbol(bg="ap_okul_bahce", kx=0.32, h=0.55)],
           4, 1, ["Dad", "Mum", "Grandma", "Brother"], H=480),
   cizim="Zeynep'in ailesi 4 panel.")
 O("orta", "W5", "Look at the table about Yusuf's family's weekend activities.",

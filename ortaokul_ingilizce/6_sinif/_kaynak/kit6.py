@@ -5,6 +5,8 @@ import sys, os, json, re, random, math, shutil, tempfile
 sys.path.insert(0, "/mnt/project-files/gorseller/ingilizce/_ortak")
 from etiketle import etiketle, balon, bant, telefon, kutu
 import ingkit as K
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import yazi as Y   # gri yer tutucu yerine gerçek metin
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 CIKTI = os.path.join(KOK, "cikti")
@@ -96,17 +98,35 @@ def SOHBET(sol, sag, mesajlar, renk=None):
     return fn
 
 
-def CUBUK(degerler, ikonlar, maks, izgara, adlar=None, baslik=None):
+def _cubuk_ikonsuz(x, y, w, h, degerler, mx, izgara, renk=None):
+    """ikonlu_cubuk ile aynı geometri, eksen altında ikon yok (ikon cevabı ele vermesin diye)."""
+    renk = renk or K.P["mavi"]; o = [K.rect(x, y, w, h, "#FFFFFF", sw=0.01)]
+    gx, gy, gw, gh = x + w * 0.1, y + h * 0.05, w * 0.86, h * 0.72
+    for i in range(izgara + 1):
+        yy = gy + gh - gh * i / izgara; o.append(K.line(gx, yy, gx + gw, yy, sw=1.2, color=K.P["acik_gri"]))
+    bw = gw / len(degerler)
+    for i, d in enumerate(degerler):
+        bh = gh * d / mx; o.append(K.rect(gx + i * bw + bw * 0.2, gy + gh - bh, bw * 0.6, bh, renk, sw=2))
+    o.append(K.line(gx, gy, gx, gy + gh, sw=3)); o.append(K.line(gx, gy + gh, gx + gw, gy + gh, sw=3))
+    return "".join(o)
+
+
+def CUBUK(degerler, ikonlar, maks, izgara, adlar=None, baslik=None, alt_adlar=None):
+    """ikonlar=None: eksen altında ikon çizilmez; alt_adlar: sütun adları eksenin altına yazılır."""
     def fn(yol):
         W, H = 1600, 1000; s = K.Sahne(W, H)
         top = 0.1 if baslik else 0
-        s.ekle(K.ikonlu_cubuk(0, top * H, W, H * (1 - top), degerler, ikonlar, max_deger=maks, izgara=izgara))
+        top += 0.07   # en yüksek sütunun adı üst sınıra binmesin
+        if ikonlar: s.ekle(K.ikonlu_cubuk(0, top * H, W, H * (1 - top), degerler, ikonlar, max_deger=maks, izgara=izgara))
+        else: s.ekle(_cubuk_ikonsuz(0, top * H, W, H * (1 - top), degerler, maks, izgara))
         gy, gh = 0.05 * (1 - top) + top, 0.72 * (1 - top)
         ek = [kutu(0.0, gy + gh - gh * i / izgara - 0.03, 0.09, 0.06, str(int(maks * i / izgara)), maks=34) for i in range(izgara + 1)]
         n_ = len(degerler); bw = 0.86 / n_
         for i, a in enumerate(adlar or []):
             top_y = gy + gh - gh * degerler[i] / maks
             ek.append(kutu(0.1 + (i + 0.5) * bw - bw / 2, top_y - 0.075, bw, 0.07, a, kalin=True, maks=40))
+        for i, a in enumerate(alt_adlar or []):
+            ek.append(kutu(0.1 + i * bw, gy + gh + 0.03, bw, 0.11, a, kalin=True, maks=44))
         if baslik: ek.append(kutu(0.1, 0.0, 0.8, 0.09, baslik, kalin=True, maks=46))
         _sahne_png(s, yol, ek, W, H)
     fn.kaynak = "kod"
@@ -321,6 +341,42 @@ def TB(kod, metinler=(), ek=(), numara=None):
     return fn
 
 
+def TBY(kod, islemler, ek=(), numara=None):
+    """Tema 1 havuz tabanındaki belge yer tutucularını (gri çizgi, boş başlık) gerçek metinle doldurur (yazi.uygula).
+    numara=(n, sütun): ikon ızgarasında sol üst dairelere 1..n (TB ile aynı)."""
+    g, sp = _spec(kod)
+    ek = list(ek)
+    if numara:
+        W, H = sp.get("_boyut", (1600, 1000)); n, su = numara; sa = math.ceil(n / su); cw, ch = W / su, H / sa
+        for i in range(n):
+            r, c = divmod(i, su)
+            ek.append(kutu((c * cw + 16) / W, (r * ch + 16) / H, 40 / W, 40 / H, str(i + 1), kalin=True, maks=30, ic=0.0))
+    def fn(yol):
+        Y.uygula(HAVUZ6 + f"ENG.6.1_{g}/{kod}.png", yol, islemler)
+        if ek: etiketle(yol, yol, list(ek))
+    fn.kaynak = "havuz:" + kod
+    return fn
+
+
+def TBX(kod, degis=None, ogeler=(), ek_ham=()):
+    """Tema 1 havuz sahnesini sahne tanımından yeniden çizer; degis ile anahtarlar (nesneler, kisiler…) değiştirilir,
+    ek_ham ile üstüne çizim eklenir (havada kalan nesneyi ele almak, levha/tabela eklemek için)."""
+    g, sp = _spec(kod)
+    sp = dict(sp); sp.update(degis or {})
+    if ek_ham: sp["ham"] = list(sp.get("ham", [])) + list(ek_ham)
+    W, H = sp.get("_boyut", (1600, 1000))
+    if "_boyut" not in sp and sp.get("tur") == "panel":
+        W, H = (1600, 1200) if sp.get("satir", 1) == 2 else ((1800, 700) if sp["sutun"] >= 3 else (1600, 800))
+    f_ = SC(sp, list(ogeler), boyut=(W, H)); f_.kaynak = "havuz sahnesi + kod:" + kod
+    return f_
+
+
+def AFIS_SATIR(baslik, satirlar, punto=60):
+    """Havuzdaki afis() düzeni (1200×1400): başlık bandı + 4 ikonlu satır."""
+    return [("baslik", (0.08, 0.03, 0.84, 0.13), baslik, {"punto": 84})] + \
+           [("metin", (0.29, 0.19 + i * 0.188 + 0.03, 0.6, 0.13), [t], {"punto": punto}) for i, t in enumerate(satirlar)]
+
+
 # poz kütüphanede yoksa en yakın poza düş (uyarı ver)
 from vektorkit.kutuphane import dizin as _dizin
 _kisi0 = K.kisi
@@ -334,3 +390,132 @@ def _kisi_guvenli(ad, poz, x, y, h, ayna=False):
                 print(f"  ! {ad}_{poz} yok → {ad}_{p}"); poz = p; break
     return _kisi0(ad, poz, x, y, h, ayna)
 K.kisi = _kisi_guvenli
+
+
+def AD_ETIKET(liste, w=0.11, h=0.06, maks=34):
+    """İsim etiketi: [(ad, cx, cy)] → (ek_ham listesi, kutu öğeleri). Kişilerin kim olduğunu görselde yazar."""
+    ham = lambda W, H: "".join(K.rect((cx - w / 2) * W, (cy - h / 2) * H, w * W, h * H, "#FFFFFF", rx=10, sw=2.5) for _, cx, cy in liste)
+    og = [kutu(cx - w / 2, cy - h / 2, w, h, ad, kalin=True, maks=maks) for ad, cx, cy in liste]
+    return [ham], og
+
+
+def ASKILIK(x0, x1, y_ust, y_zemin, renk="#8A8F98"):
+    """Ayaklı elbise askılığı (havada asılı kıyafet yerine): iki dikme + üst çubuk."""
+    def f(W, H):
+        o = []
+        for x in (x0, x1):
+            o.append(K.rect(x * W - 6, y_ust * H, 12, (y_zemin - y_ust) * H, renk, rx=4, sw=2))
+            o.append(K.rect(x * W - 40, y_zemin * H - 10, 80, 14, renk, rx=6, sw=2))
+        o.append(K.rect(x0 * W - 14, y_ust * H - 8, (x1 - x0) * W + 28, 16, renk, rx=7, sw=2))
+        return "".join(o)
+    return f
+
+
+def SU_DAMLASI(noktalar, r=0.008, renk="#6FB7E8"):
+    """Sulama kabından akan su damlaları: [(x, y)] oranları."""
+    return lambda W, H: "".join(K.circle(x * W, y * H, r * H, renk, sw=1.5) for x, y in noktalar)
+
+
+def GOREV(tur, ad, bg="ap_sinif", x=0.3, h=0.6, kutu_ad="cop_kutusu", alici="ali"):
+    """Eylemi gerçekten yapılan görev paneli (nesne elde): sula / supur / cop / kitap. Panel sahne tanımı döner."""
+    el_x, el_y = x - 0.008, 0.97 - 0.32 * h            # yan_egilmis: eller diz hizasında
+    if tur == "sula":
+        return dict(bg=bg, kisiler=[(ad, "yan_egilmis", x, h)], nesneler=[("saksi", x + 0.24, 0.97, 0.22)],
+                    ham=[lambda W, H: K.nesne("sulama_kabi", (el_x + 0.03) * W, el_y * H, h=0.12 * H, capa="merkez", aci=22),
+                         SU_DAMLASI([(x + 0.15, el_y + 0.05), (x + 0.16, el_y + 0.09), (x + 0.17, el_y + 0.13)], r=0.011)])
+    if tur == "supur":
+        return dict(bg=bg, kisiler=[(ad, "yan_egilmis", x, h)], nesneler=[("supurge", x + 0.1, 0.8, 0.44, "merkez", -28)])
+    if tur == "cop":
+        return dict(bg=bg, kisiler=[(ad, "yan_egilmis", x, h)], nesneler=[(kutu_ad, x + 0.13, 0.97, 0.22)],
+                    ham=[lambda W, H: K.nesne("mektup", (x + 0.1) * W, 0.7 * H, h=0.06 * H, capa="merkez", aci=35)])
+    if tur == "kitap":
+        return dict(bg=bg, masa=[(0.56, 0.68, 0.36)], kisiler=[(alici, "yan_oturan", 0.86, 0.58, True), (ad, "yan_gosteren", x - 0.05, h)],
+                    nesneler=[("kitap_yigini", 0.66, 0.685, 0.12)],
+                    ham=[lambda W, H: K.nesne("eski_kitap", (x - 0.05 + 0.215 * h * H / W) * W, (0.97 - 0.83 * h) * H, h=0.09 * H, capa="merkez")])
+    raise ValueError(tur)
+
+
+def HASTA_ODASI(ad, ek_nesne=(), ek_ham=(), x=0.19, ayakli=None):
+    """Evde hasta yatan çocuk: uyuyan pozunun yatağı odadaki yatağın üstüne tam oturtulur, ayak ucu tablası ve ayaklar eklenir
+    (yarım/havada yatak sorunu); ilaç ve termometre masada."""
+    def ayak(W, H):
+        c = "#D3DDE4"
+        return (K.rect(0.315 * W, 0.69 * H, 0.02 * W, 0.075 * H, c, rx=3, sw=2.5) +
+                K.rect(0.378 * W, 0.52 * H, 0.016 * W, 0.245 * H, c, rx=5, sw=2.5))
+    if ayakli is None: ayakli = ad in ("elif", "zeynep", "defne", "can", "ali", "emre_") # kütüphane: bu çizimlerde yatak ayak ucu yok
+    return dict(bg="ap_yatak_oda", kisiler=[(ad, "yan_uyuyan", x, 0.44, False, 0.77)],
+                nesneler=[("ilac_seti", 0.9, 0.475, 0.07), ("termometre", 0.86, 0.488, 0.09, "merkez", 90)] + list(ek_nesne),
+                ham=([ayak] if ayakli else []) + list(ek_ham))
+
+
+def MASA_HAM(x, y, w, zemin=0.97, renk="#C8935F"):
+    """Belirgin masa (tabla + ön kuşak + iki ayak); üstüne nesne koymak için y = tabla üstü."""
+    def f(W, H):
+        return (K.rect(x * W + 14, y * H + 20, 22, (zemin - y) * H - 20, renk, rx=4, sw=2.5) +
+                K.rect((x + w) * W - 36, y * H + 20, 22, (zemin - y) * H - 20, renk, rx=4, sw=2.5) +
+                K.rect(x * W, y * H, w * W, 26, renk, rx=6, sw=2.5) + K.rect(x * W + 10, y * H + 26, w * W - 20, 18, "#A9774A", rx=3, sw=2))
+    return f
+
+
+def SCY(spec, islemler, ogeler=None, boyut=None):
+    """SC + yazi.uygula: sahneyi çizip üstüne gerçek metin (not kâğıtları, tabelalar) yazar."""
+    f0 = SC(spec, ogeler, boyut)
+    def fn(yol):
+        f0(yol); Y.uygula(yol, yol, islemler)
+    fn.kaynak = getattr(f0, "kaynak", "kod")
+    return fn
+
+
+def PERDE(x, y, w, h):
+    """Projeksiyon perdesi (üst rulo + ip) ve üzerinde sunum slaytı: basit sütun grafiği."""
+    def f(W, H):
+        o = [K.rect((x - 0.01) * W, (y - 0.02) * H, (w + 0.02) * W, 0.025 * H, "#9AA3AD", rx=8, sw=2.5),
+             K.rect(x * W, y * H, w * W, h * H, "#FFFFFF", rx=4, sw=2.5),
+             K.rect((x + 0.04 * w) * W, (y + 0.06 * h) * H, 0.92 * w * W, 0.84 * h * H, "#EEF5FB", rx=4, sw=1.5)]
+        bx, by = x + 0.14 * w, y + 0.82 * h
+        for i, (v, c) in enumerate(zip([0.35, 0.6, 0.45, 0.7], ["#5B9BD5", "#ED7D31", "#70AD47", "#FFC000"])):
+            o.append(K.rect((bx + i * 0.19 * w) * W, (by - v * h) * H, 0.12 * w * W, v * h * H, c, rx=2, sw=2))
+        o.append(K.line((x + 0.1 * w) * W, by * H, (x + 0.9 * w) * W, by * H, sw=3))
+        o.append(K.line((x + 0.1 * w) * W, (y + 0.12 * h) * H, (x + 0.1 * w) * W, by * H, sw=3))
+        return "".join(o)
+    return f
+
+
+def FOTO_CERCEVE(k=0.03):
+    """Sahneyi fotoğraf gibi gösteren beyaz kenarlık (sınıf fotoğrafı soruları)."""
+    def f(W, H):
+        t = k * W
+        return (K.rect(-2, -2, W + 4, t + 2, "#FFFFFF", sw=0.01) + K.rect(-2, H - t, W + 4, t + 2, "#FFFFFF", sw=0.01) +
+                K.rect(-2, -2, t + 2, H + 4, "#FFFFFF", sw=0.01) + K.rect(W - t, -2, t + 2, H + 4, "#FFFFFF", sw=0.01) +
+                K.rect(t, t, W - 2 * t, H - 2 * t, "none", sw=3) + K.rect(1, 1, W - 2, H - 2, "none", sw=2))
+    return f
+
+
+def TUP(x, y, h=0.09, renk="#7FC8F8"):
+    """Elde tutulan deney tüpü (sıvılı) + kabarcıklar; (x, y) tutulan yer."""
+    def f(W, H):
+        w = 0.018 * W; t = y * H - h * H * 0.5
+        return (K.rect(x * W - w / 2, t, w, h * H, "#FFFFFF", rx=w / 2, sw=2.5) + K.rect(x * W - w / 2 + 3, t + h * H * 0.45, w - 6, h * H * 0.52, renk, rx=w / 2 - 3, sw=0.01) +
+                "".join(K.circle(x * W + dx * W, t - dy * H, 5, "#BFE6FF", sw=1.5) for dx, dy in ((0.004, 0.015), (-0.005, 0.03), (0.006, 0.045))))
+    return f
+
+
+def IGLO(cx, yb, r):
+    """Kodla çizilen iglo (kütüphanede yok): kubbe, buz blok çizgileri, giriş tüneli. cx, yb taban ortası; r yarıçap (W oranı)."""
+    def f(W, H):
+        R = r * W; x, y = cx * W, yb * H
+        o = [f'<path d="M{x-R},{y} A{R},{R} 0 0 1 {x+R},{y} Z" fill="#F4FAFF" stroke="#3A3A3A" stroke-width="4"/>']
+        for k in (0.33, 0.62, 0.85):          # yatay blok sıraları
+            h = R * k; hw = math.sqrt(max(R * R - h * h, 0))
+            o.append(f'<path d="M{x-hw},{y-h} L{x+hw},{y-h}" stroke="#9DB7CC" stroke-width="3"/>')
+        for j, k in enumerate((0, 0.33, 0.62)):
+            h0 = R * k; h1 = R * (0.33 if k == 0 else (0.62 if k == 0.33 else 0.85))
+            hw = math.sqrt(R * R - h1 * h1)
+            for t in range(-3, 4):
+                xx = x + (t + (0.5 if j % 2 else 0)) * hw / 3.2
+                if abs(xx - x) < hw * 0.95: o.append(f'<path d="M{xx},{y-h0} L{xx},{y-h1}" stroke="#9DB7CC" stroke-width="3"/>')
+        e = R * 0.38; ex = x + R * 0.55
+        o.append(f'<path d="M{ex-e},{y} L{ex-e},{y-e*0.6} A{e},{e*0.9} 0 0 1 {ex+e},{y-e*0.6} L{ex+e},{y} Z" fill="#F4FAFF" stroke="#3A3A3A" stroke-width="4"/>')
+        o.append(f'<path d="M{ex-e*0.55},{y} L{ex-e*0.55},{y-e*0.45} A{e*0.55},{e*0.6} 0 0 1 {ex+e*0.55},{y-e*0.45} L{ex+e*0.55},{y} Z" fill="#2E3A46"/>')
+        return "".join(o)
+    return f

@@ -72,7 +72,7 @@ Q("P1", "K9 Vurgu", "orta", "**Where is the stress in the word \"engineer\"?**",
 # 17
 Q("G1", "K12 Bağlam", "zor", "Look at the picture. Ece writes about her grandma.\n\n\"My grandma is retired. She ___ work now, but she ___ in the garden every morning.\"\n\n**Which completes it?**", "doesn't / works",
   [("don't / works", "3. tekil."), ("doesn't / work", "works."), ("isn't / working", "Geniş zaman.")],
-  "Olumsuz + olumlu geniş zaman.", "retired, garden.", "doesn't / works.", g=SC(dict(bg="ap_koy", kisiler=[("nine", "yan_gosteren", 0.4, 0.62)], nesneler=[("sulama_kabi", 0.65, 0.75, 0.1, "merkez")])), tarif="Bahçede nine.", beceri="dil bilgisi")
+  "Olumsuz + olumlu geniş zaman.", "retired, garden.", "doesn't / works.", g=SC(dict(bg="ap_koy", kisiler=[("nine", "yan_gosteren", 0.36, 0.62)], nesneler=[("cicek_saksi_pembe", 0.6, 0.97, 0.16), ("cicek_saksi_sari", 0.7, 0.97, 0.16), ("cicek_saksi_mor", 0.8, 0.97, 0.16)], ham=[lambda W, H: K.nesne("sulama_kabi", 0.49 * W, 0.5 * H, h=0.11 * H, capa="merkez", aci=28), SU_DAMLASI([(0.555, 0.57), (0.565, 0.62), (0.575, 0.67), (0.585, 0.72), (0.592, 0.77)], r=0.009)])), tarif="Bahçede nine.", beceri="dil bilgisi")
 # 18
 Q("G1", "K3 Tablo", "orta", "Look at the table.\n\n**Which question and answer are correct?**", "Where does Ali's aunt work? – At a bakery.",
   [("Where does Ali's aunt work? – She's a baker.", "Yer sorusu."), ("What does Ali's aunt do? – At a bakery.", "Meslek sorusu."), ("Where do Ali's aunt work? – At a bakery.", "does.")],
@@ -95,7 +95,7 @@ OY("G1", "OYSS (görselli)", "orta", "Look at Mr Demir's day.",
 OY("G1", "OYSS (görselli)", "orta", "Look at the picture.",
    [P("**Write** what this person does (job).", "He is a scientist.", 1),
     P("**Write** two sentences about her job routine.", "He works in a laboratory. He does experiments every day.", 4, "Her cümle 2 puan.")],
-   "Görselden rutin.", g=yer("ap_lab", [("bilimci", "yan_oturan", 0.4, 0.62)], [("mikroskop", 0.62, 0.55, 0.14, "merkez")]), tarif="Laboratuvarda oturan bilim insanı.", beceri="rutin")
+   "Görselden rutin.", g=SC(dict(bg="ap_lab", masa=[(0.47, 0.64, 0.3)], kisiler=[("bilimci", "yan_oturan", 0.4, 0.62)], nesneler=[("mikroskop", 0.56, 0.645, 0.17), ("kitap_acik", 0.7, 0.645, 0.06)])), tarif="Laboratuvarda oturan bilim insanı.", beceri="rutin")
 OY("P1", "OYSS (bağlam)", "orta", "Put the verbs into three groups: **works, plays, teaches, cooks, lives, fixes**",
    [P("**Write** the /s/ group.", "works, cooks", 2),
     P("**Write** the /z/ group.", "plays, lives", 2),

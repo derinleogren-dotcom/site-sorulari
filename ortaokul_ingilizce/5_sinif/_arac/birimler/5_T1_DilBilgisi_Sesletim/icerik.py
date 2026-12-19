@@ -40,7 +40,7 @@ T("K10 Hata bulma", "orta", "G1", kt="olumsuz",
   dogru="III",
   celd=[("I", "Sessiz harf → a book doğru."), ("II", "Sesli harf → an apple doğru."), ("IV", "Sessiz harf → a globe doğru.")],
   ilke="Sesli harfle başlayan sözcükten önce 'an', sessizden önce 'a' gelir.", veri="ice cream sesli harfle başlar.", sonuc="'an ice cream' olmalı.",
-  g=havuz(D + "ING5_T1G_G05.png"), cizim="a/an ızgarası: elma, uçak, kitap, saat, küre, dondurma.", uyaran="resim", beceri="a / an")
+  g=ikon_satiri(["kitap_acik", "elma", "dondurma_koni", "kure"], ["I", "II", "III", "IV"]), cizim="Kökteki sırayla dört nesne kartı (kitap, elma, dondurma, küre) ve altlarında I–IV.", uyaran="resim", beceri="a / an")
 
 T("K2 En uygun", "kolay", "G1",
   "Look at the picture. Each student is thinking about his or her favourite lesson. From left to right, the students are Ali, Zeynep, Emre and Elif.\n<i>Teacher:</i> What is your favourite lesson, Zeynep?\n\n**What does Zeynep say?**",

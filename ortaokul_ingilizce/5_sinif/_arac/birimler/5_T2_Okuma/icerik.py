@@ -178,7 +178,7 @@ T("K8 Boşluk doldurma", "orta", "R1",
   "board",
   [("kitchen", "Sınıfta mutfak yok."), ("garden", "Resim sınıf içi."), ("bed", "Sınıfla ilgisiz.")],
   "Başlık ve resimden metindeki sözcükleri tahmin et.", "Resim: sınıf, tahta, sıralar.", "board.",
-  g=sahne(dict(bg="ap_sinif", kisiler=[("ece", "yan_oturan", 0.75, 0.58, True)]), [kutu(0.25, 0.04, 0.5, 0.12, "Our Classroom", kalin=True, maks=56)]),
+  g=sahne(dict(bg="ap_sinif", kisiler=[("ece", "yan_oturan", 0.75, 0.58, True)], ham=[levha(0.715, 0.07, 0.265, 0.2)]), [kutu(0.72, 0.08, 0.255, 0.18, "Our Classroom", kalin=True, maks=56)]),
   cizim="'Our Classroom' başlıklı sınıf resmi, sırada Ece.", uyaran="resim", beceri="okuma öncesi tahmin")
 
 # 19

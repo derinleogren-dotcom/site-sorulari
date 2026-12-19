@@ -37,7 +37,7 @@ T("K1 Öncüllü", "orta", "L3",
    ("I, II and III", "'half past twelve' ile 'half past one'ı karıştırma.")],
   "Her ifadedeki saati konuşmayla ve saat kadranıyla karşılaştır.", "7.00 diş fırçalama, 7.30 servis, 12.30 öğle yemeği, 9.00 yatma.",
   "I ve III doğru.",
-  g=rutin([(7, 0), (7, 30), (12, 30), (9, 0)], ["dis_fircasi", "okul_servisi", "sandvic", "yatak_yan"]),
+  g=rutin([(7, 0), (7, 30), (12, 30), (9, 0)], ["dis_fircasi", "okul_servisi", "sandvic", "yatak_yan"], gece=[3]),
   cizim="Günlük rutin şeridi: 7.00 diş fırçası, 7.30 okul servisi, 12.30 sandviç, 9.00 yatak (analog saatler).", uyaran="resim", beceri="günlük rutinde saat bilgisi")
 
 # 4
@@ -242,7 +242,7 @@ O("orta", "L2",
    ("Write what Zeynep does at half past twelve.", "She has lunch.", 3, "'have lunch' eylemi doğru ama saat ya da özne eksik (ör. yalnız 'lunch') ise 1 puan."),
    ("Write two sentences about your own daily routine. Use times.", "I get up at half past seven. I go to bed at ten o'clock. (Her cümle 2 puan.)", 4, "Saatli iki rutin cümlesinden biri doğruysa ya da iki cümle saatsiz yazılmışsa 2 puan.")],
   "Rutin şeridinden saat-eylem eşleme; kendi rutinini yazma.",
-  g=rutin([(7, 0), (7, 30), (12, 30), (9, 0)], ["dis_fircasi", "okul_servisi", "sandvic", "yatak_yan"]),
+  g=rutin([(7, 0), (7, 30), (12, 30), (9, 0)], ["dis_fircasi", "okul_servisi", "sandvic", "yatak_yan"], gece=[3]),
   cizim="Zeynep'in günlük rutin şeridi.", uyaran="resim", beceri="rutin bilgisi")
 O("orta", "L1",
   "You are going to listen to a PE lesson. Look at the picture first.",

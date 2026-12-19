@@ -62,7 +62,10 @@ Q("P1", "K5 Sessiz harf", "zor",
    ("kite", "k okunur."),
    ("skirt", "k okunur.")],
   "kn- başında k okunmaz.", "knee /niː/.", "knee.",
-  g=SC(dict(zemin_renk=K.P["acik_gri"], kisiler=[("can", "yan_duz", 0.5, 0.85)], ham=[lambda W, H: K.circle(0.5 * W, 0.68 * H, 0.06 * H, "none", sw=6)])), tarif="Diz işaretli çocuk.", beceri="sessiz harf")
+  g=SC(dict(_boyut=(1600, 700), ham=[lambda W, H: "".join(K.rect((0.03 + i * 0.245) * W, 0.05 * H, 0.2 * W, 0.9 * H, "#FFFFFF", rx=18, sw=3) for i in range(4)),
+                                      lambda W, H: K.ikon("hediye_kutusu")(0.13 * W, 0.42 * H, 0.42 * H) + K.ikon("ucurtma")(0.375 * W, 0.42 * H, 0.46 * H) + K.ikon("etek")(0.62 * W, 0.42 * H, 0.42 * H),
+                                      lambda W, H: K.kisi("can", "yan_duz", 0.865 * W, 0.76 * H, 0.66 * H) + K.circle(0.868 * W, 0.6 * H, 0.05 * H, "none", sw=5).replace('stroke="#3A3A3A"', 'stroke="#E8453C"')]),
+       [kutu(0.03 + i * 0.245, 0.79, 0.2, 0.12, t, kalin=True, maks=44) for i, t in enumerate(["kind", "kite", "skirt", "knee"])]), tarif="Dört resimli sözcük kartı: kind, kite, skirt, knee (diz işaretli).", beceri="sessiz harf")
 # 8
 Q("G1", "K8 Soru", "orta",
   "\"______ your mother got brown eyes?\" – \"Yes, she has.\"\n\n**Which word completes the question?**",
@@ -134,7 +137,7 @@ Q("G1", "K8 Boşluk doldurma", "zor",
    ("is wearing – is wearing", "usually → geniş zaman."),
    ("wear – wear", "Ek eksik.")],
   "Şimdi vs genellikle.", "Look!, usually.", "is wearing – wears.",
-  g=SC(dict(bg="ap_salon", kisiler=[("ayse", "on_mutlu", 0.4, 0.6)], nesneler=[("elbise", 0.75, 0.5, 0.35, "merkez")])), uzun=True, tarif="Ayşe yeni elbisesiyle.", beceri="zaman karşılaştırma")
+  g=SC(dict(bg="ap_salon", kisiler=[("ece", "on_mutlu", 0.45, 0.62)], ham=AD_ETIKET([("Ayşe", 0.45, 0.28)])[0]), AD_ETIKET([("Ayşe", 0.45, 0.28)])[1]), uzun=True, tarif="Ayşe yeni elbisesiyle.", beceri="zaman karşılaştırma")
 # 16
 Q("P1", "K5 Ses", "orta",
   "**Which word has a different vowel sound?**",

@@ -214,4 +214,4 @@ OY("P1", "OYSS (bağlam)", "orta",
 OY("G1", "OYSS (görselli)", "zor",
    "Look at the classroom. **Write** sentences with there is / there are.",
    [P("**Write** three sentences about the classroom.", "There is a board. There are five desks. There is a plant.", 6, "Her doğru cümle 2 puan.")],
-   "There is/are.", g=SC(dict(bg="ap_sinif", nesneler=[("saksi_bitki", 0.3, 0.97, 0.2), ("okul_cantasi", 0.6, 0.97, 0.12), ("dunya_kure", 0.45, 0.6, 0.12)])), tarif="Sınıf nesneleri.", beceri="there is/are")
+   "There is/are.", g=SC(dict(bg="ap_sinif", nesneler=[("saksi_bitki", 0.3, 0.97, 0.2), ("okul_cantasi", 0.6, 0.97, 0.12), ("dunya_kure", 0.13, 0.605, 0.12)])), tarif="Sınıf nesneleri.", beceri="there is/are")

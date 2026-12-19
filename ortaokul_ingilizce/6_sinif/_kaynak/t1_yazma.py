@@ -45,7 +45,7 @@ Q("W4", "K2 En uygun", "kolay",
    ("Get well soon!", "Geçmiş olsun kartı."),
    ("Good luck in your exam!", "Sınav kartı.")],
   "Kart türü ve özel gün mesajı belirler.", "Kırmızı kart, bayrak, konfeti.", "Cumhuriyet Bayramı kutlaması.",
-  g=TB("ING6_T1W_G03"), uyaran="belge", tarif="Cumhuriyet Bayramı tebrik kartı şablonu.", beceri="kart yazma")
+  g=TBY("ING6_T1W_G03", [("metin", (0.54, 0.2, 0.38, 0.6), ["Dear Zeynep,", "______________________", "______________________", "______________________", "Love,", "Ece"], {"punto": 48, "aralik": 1.6})]), uyaran="belge", tarif="Cumhuriyet Bayramı tebrik kartı şablonu.", beceri="kart yazma")
 
 Q("W4", "K2 En uygun", "orta",
   "Yusuf is writing a Teachers' Day card.\n\n**Which message is the most suitable?**",
@@ -54,7 +54,7 @@ Q("W4", "K2 En uygun", "orta",
    ("Dear Mr Demir, can I borrow your pen?", "Kart mesajı değil."),
    ("Dear Mr Demir, I don't like homework.", "Uygunsuz.")],
   "Mesaj amaca (teşekkür, kutlama) uygun olmalı.", "Kart: hediye ve kalem ikonu.", "Teşekkür + kutlama.",
-  g=TB("ING6_T1W_G04"), uyaran="belge", uzun=True, tarif="Öğretmenler Günü kartı şablonu.", beceri="kart mesajı")
+  g=TBY("ING6_T1W_G04", [("baslik", (0.2112, 0.3592, 0.5776, 0.088), "HAPPY TEACHERS' DAY!", {"punto": 60}), ("metin", (0.2, 0.5, 0.6, 0.35), ["Dear Mr Demir,", "______________________________", "______________________________", "Yusuf"], {"punto": 46, "aralik": 1.6})]), uyaran="belge", uzun=True, tarif="Öğretmenler Günü kartı şablonu.", beceri="kart mesajı")
 
 Q("W5", "K7 Düzeltme", "orta",
   "Look at Can's draft and the clean copy. He corrected the mistakes.\n\nDraft: \"my sister go to school at eight\"\n\n**Which is the correct clean copy?**",
@@ -63,7 +63,11 @@ Q("W5", "K7 Düzeltme", "orta",
    ("My sister go to school at eight.", "-s eki eksik."),
    ("My sister goes to school in eight.", "Saatte 'at'.")],
   "Gözden geçirmede büyük harf, noktalama ve dil bilgisi düzeltilir.", "Taslakta kırmızı düzeltme işaretleri.", "My sister goes … at eight.",
-  g=TB("ING6_T1W_G05"), tarif="Taslak ve temiz kopya.", beceri="taslağı düzeltme")
+  g=SC(dict(ham=[lambda W, H: K.mektup_kagidi(0.04 * W, 0.05 * H, 0.44 * W, 0.9 * H, 9) + K.mektup_kagidi(0.52 * W, 0.05 * H, 0.44 * W, 0.9 * H, 9) +
+                 K.line(0.1 * W, 0.316 * H - 6, 0.16 * W, 0.316 * H - 6, sw=5, color=K.P["kirmizi"]) + K.line(0.265 * W, 0.316 * H - 6, 0.305 * W, 0.316 * H - 6, sw=5, color=K.P["kirmizi"]) +
+                 K.ikon("kalem")(0.9 * W, 0.12 * H, 0.1 * H)]),
+        [kutu(0.07, 0.06, 0.38, 0.09, "Draft", kalin=True, maks=44), kutu(0.55, 0.06, 0.3, 0.09, "Clean copy", kalin=True, maks=44),
+         kutu(0.09, 0.245, 0.37, 0.07, "my sister go to school at eight", maks=46, ic=0.0)]), tarif="Taslak ve temiz kopya.", beceri="taslağı düzeltme")
 
 Q("W5", "K10 E-posta", "zor",
   "Emre is writing an e-mail to his pen friend Tom about his school duty.\n\n**Which sentence should Emre write in the e-mail?**",
@@ -72,7 +76,7 @@ Q("W5", "K10 E-posta", "zor",
    ("Tom, you must clean your classroom now!", "Emir; e-posta amacına uymaz."),
    ("My recycling monitor this week is the bin.", "Anlamsız.")],
   "E-posta içeriği amaçla (kendi görevini anlatma) uyumlu olmalı.", "Resimde Emre ve süpürge + çöp kutusu.", "Görevini anlatan cümle.",
-  g=TB("ING6_T1W_G06"), uyaran="belge", uzun=True, tarif="E-posta penceresi; Emre ve görev nesneleri.", beceri="e-posta yazma")
+  g=TBY("ING6_T1W_G06", [("baslik", (0.0572, 0.1504 + i * 0.0644, 0.0816, 0.046), a, {"punto": 30}) for i, a in enumerate(["From", "To", "Subject"])] + [("metin", (0.1524, 0.1504 + i * 0.0644, 0.5304, 0.046), [v], {"punto": 30, "temiz": False, "ic": 0.02}) for i, v in enumerate(["emre@mail.com", "tom@mail.com", "My school duty"])] + [("metin", (0.058, 0.385, 0.625, 0.53), ["Hi Tom,", "How are you? I'm in 6B this year.", "______________________________________", "______________________________________", "Write soon,", "Emre"], {"punto": 40, "aralik": 1.5})]), uyaran="belge", uzun=True, tarif="E-posta penceresi; Emre ve görev nesneleri.", beceri="e-posta yazma")
 
 Q("W3", "K3 Plan", "orta",
   "Ece makes a word web before she writes about her school.\n\n**Which heading does <u>NOT</u> belong to her plan?**",
@@ -81,7 +85,7 @@ Q("W3", "K3 Plan", "orta",
    ("Duties", "Süpürge dalı var."),
    ("Celebrations", "Bayrak dalı var.")],
   "Plan dalları yazının alt başlıklarıdır.", "Dallar: zil-saat, süpürge, bayrak, satranç.", "Çizgi film yok.",
-  g=TB("ING6_T1W_G07"), kt="olumsuz", tarif="Yazma planı kelime ağı.", beceri="yazma planı")
+  g=TBY("ING6_T1W_G07", [("baslik", (x, y, 0.199, 0.049), t, {"punto": 34, "temiz": True}) for x, y, t in [(0.07, 0.351, "School times"), (0.73, 0.351, "Duties"), (0.07, 0.851, "Celebrations"), (0.73, 0.851, "Clubs")]]), kt="olumsuz", tarif="Yazma planı kelime ağı.", beceri="yazma planı")
 
 Q("W4", "K13 Resimli öykü", "orta",
   "Look at the four pictures of Elif's day. Elif is writing a sentence for picture III.\n\n**Which sentence is the best?**",
@@ -99,7 +103,7 @@ Q("W1", "K2 Hazırlık", "orta",
    ("eat sandwiches", "Afişte yok."),
    ("run in class", "Yasak değil izin afişi.")],
   "Afişteki ikon yazılacak kuralı gösterir.", "İzin: kitap, kalem, saksı.", "read books.",
-  g=TB("ING6_T1W_G12"), uyaran="belge", tarif="Kural afişi şablonu, 3 izin ikonu.", beceri="yazma öncesi plan")
+  g=TBY("ING6_T1W_G12", [("baslik", (0.08, 0.03, 0.84, 0.13), "OUR CLASS RULES", {"punto": 84})] + [("metin", (0.29, 0.245 + i * 0.2505, 0.6, 0.145), [f"{i + 1}.  ______________________"], {"punto": 60}) for i in range(3)]), uyaran="belge", tarif="Kural afişi şablonu, 3 izin ikonu.", beceri="yazma öncesi plan")
 
 Q("W6", "K10 Yansıtma", "orta",
   "Defne checks her writing with this checklist. She ticked two items.\n\n\"✓ I used capital letters.  ✓ I wrote the time correctly.  ☐ I checked the order of events.  ☐ I wrote about a national day.\"\n\n**What should Defne do next?**",
@@ -108,7 +112,12 @@ Q("W6", "K10 Yansıtma", "orta",
    ("Change all capital letters.", "Büyük harf tikli."),
    ("Stop writing because everything is done.", "İki madde eksik.")],
   "Yansıtma listesindeki boş maddeler sonraki adımı gösterir.", "2 tikli, 2 boş.", "Eksik maddeleri tamamlamalı.",
-  g=TB("ING6_T1W_G13"), uyaran="belge", uzun=True, tarif="Kontrol listesi.", beceri="yazmayı değerlendirme")
+  g=SC(dict(ham=[lambda W, H: K.rect(0.15 * W, 0.04 * H, 0.7 * W, 0.92 * H, "#FFFFFF", rx=14, sw=3) + K.rect(0.15 * W, 0.04 * H, 0.7 * W, 0.12 * H, K.P["acik_mavi"], rx=14, sw=3) +
+                 "".join(K.ikon(a)(0.22 * W, 0.28 * H + i * 0.18 * H, 0.1 * H) + K.rect(0.75 * W, 0.24 * H + i * 0.18 * H, 0.06 * W, 0.08 * H, "#FFFFFF", rx=4, sw=2.5) +
+                         (K.isaret(0.78 * W, 0.28 * H + i * 0.18 * H, 0.03 * H, "tik") if i in (0, 1) else "")
+                         for i, a in enumerate(["kalem", "saat_8", "kitap_acik", "turk_bayragi"]))]),
+        [kutu(0.15, 0.04, 0.7, 0.12, "MY WRITING CHECKLIST", kalin=True, maks=50)] +
+        [kutu(0.27, 0.235 + i * 0.18, 0.46, 0.09, t, maks=40, ic=0.02) for i, t in enumerate(["I used capital letters.", "I wrote the time correctly.", "I checked the order of events.", "I wrote about a national day."])]), uyaran="belge", uzun=True, tarif="Kontrol listesi.", beceri="yazmayı değerlendirme")
 
 Q("W4", "K2 En uygun", "kolay",
   "Ali is planning his writing. Look at his thought bubble.\n\n**What is Ali going to write about?**",

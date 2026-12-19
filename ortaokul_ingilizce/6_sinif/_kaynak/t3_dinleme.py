@@ -154,7 +154,7 @@ Q("L4", "K10 Bağlam", "zor",
    ("Ayşe will go to the party.", "Gelemiyor."),
    ("Ayşe must stay in bed for a week.", "İki gün.")],
   "Dinlenen mesaj özetlenir.", "sore throat, temperature, two days.", "Hasta, dinlenmeli.",
-  g=SC(dict(bg="ap_yatak_oda", kisiler=[("ayse", "yan_uyuyan", 0.45, 0.3, False, 0.62)], nesneler=[("termometre", 0.8, 0.6, 0.12)])), uzun=True, tarif="Ayşe yatakta hasta.", beceri="mesaj dinleme")
+  g=SC(HASTA_ODASI("ayse")), uzun=True, tarif="Ayşe yatakta hasta.", beceri="mesaj dinleme")
 # 16
 Q("L2", "K3 Tablo", "orta",
   "Listen: \"Kerem is wearing a green T-shirt. Ece is wearing a yellow skirt. Yusuf is wearing black trousers.\"\n\n**Which row is <u>NOT</u> correct?**",
@@ -191,7 +191,7 @@ Q("L4", "Uzun şıklı", "zor",
    ("Ece is shy and Ayşe loves dancing.", "Ters."),
    ("Both twins have short blond hair.", "Uzun kahverengi.")],
   "Görünüş/kişilik karşıtlığı.", "look the same, but different.", "Görünüş aynı, kişilik farklı.",
-  g=SC(dict(bg="ap_salon", kisiler=[("ayse", "on_duz", 0.35, 0.55), ("ayse", "on_duz", 0.65, 0.55)], nesneler=[("radyo", 0.88, 0.97, 0.12)])), uzun=True, tarif="İkizler ve radyo.", beceri="karşılaştırma dinleme")
+  g=SC(dict(bg="ap_salon", kisiler=[("elif", "on_el_sallama", 0.33, 0.58), ("elif", "on_duz", 0.62, 0.58)], nesneler=[("radyo", 0.88, 0.97, 0.12)], ham=[lambda W, H: K.nesne("kitap_acik", 0.62 * W, 0.66 * H, h=0.08 * H, capa="merkez")])), uzun=True, tarif="İkizler ve radyo.", beceri="karşılaştırma dinleme")
 # 20
 Q("L2", "K8 Boşluk doldurma", "orta",
   "Listen and complete Kerem's note.\n\nTeacher: \"For the school play, wear a white shirt and black shoes.\"\n\nNote: shirt: ______ / shoes: black\n\n**Which word completes it?**",

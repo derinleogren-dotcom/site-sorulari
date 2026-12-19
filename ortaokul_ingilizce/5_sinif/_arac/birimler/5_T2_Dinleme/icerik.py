@@ -61,8 +61,8 @@ T("K1 Öncüllü", "orta", "L2",
   "I and III",
   [("I only", "Gün bilgisini atlama."), ("II and III", "'Don't use' olumsuz yönergesini kaçırma."), ("I, II and III", "Hesap makinesi yasağını kaçırma.")],
   "Her ifadeyi konuşmadaki gün, eşya ve yasak bilgisiyle sına.", "Wednesday; notebooks and rulers; don't use calculators.", "I ve III doğru.",
-  g=sahne(dict(bg="ap_sinif", kisiler=[("ogrt_e", "yan_gosteren", 0.3, 0.75)], nesneler=[("cetvel", 0.65, 0.4, 0.06, "merkez"), ("hesap_makinesi", 0.85, 0.4, 0.22, "merkez")]),
-          [kutu(0.55, 0.04, 0.42, 0.12, "Maths · Wednesday", kalin=True, maks=40)]),
+  g=sahne(dict(bg="ap_sinif", masa=[(0.45, 0.68, 0.4)], kisiler=[("ogrt_e", "yan_gosteren", 0.3, 0.75)], nesneler=[("cetvel", 0.6, 0.685, 0.035), ("hesap_makinesi", 0.76, 0.685, 0.15)], ham=[levha(0.715, 0.07, 0.265, 0.2)]),
+          [kutu(0.72, 0.08, 0.255, 0.18, "Maths\nWednesday", kalin=True, maks=48)]),
   cizim="Sınıfta konuşan Mr. Kaya; yanda cetvel ve hesap makinesi, 'Maths · Wednesday' etiketi.", uyaran="resim", beceri="öğretmen konuşmasından ayrıntı")
 
 # 6
@@ -234,8 +234,8 @@ O("orta", "L2",
   [("Write the day and the two lessons.", "Monday; Maths and Science", 4, "Gün (Monday) doğru ama derslerden biri eksik ya da yanlış ise 2 puan; gün yanlış, iki ders (Maths, Science) doğru ise 2 puan."),
    ("Write two classroom rules from the talk.", "Don't talk. / Raise your hand to answer. / Open your books.", 4, "Konuşmadaki kurallardan (Don't talk / Raise your hand / Open your books) yalnız biri doğru yazılmışsa 2 puan.")],
   "Konuşmadan gün, ders ve kural bilgisi bulunur.",
-  g=sahne(dict(bg="ap_sinif", masa=[(0.45, 0.68, 0.4)], kisiler=[("ogrt_k", "yan_duz", 0.25, 0.75)], nesneler=[("kitap_acik", 0.6, 0.685, 0.12), ("hesap_makinesi", 0.75, 0.685, 0.15)]),
-          [kutu(0.5, 0.05, 0.45, 0.12, "Monday", kalin=True, maks=50)]),
+  g=sahne(dict(bg="ap_sinif", masa=[(0.45, 0.68, 0.4)], kisiler=[("ogrt_k", "yan_duz", 0.25, 0.75)], nesneler=[("kitap_acik", 0.6, 0.685, 0.12), ("hesap_makinesi", 0.75, 0.685, 0.15)], ham=[levha(0.715, 0.07, 0.265, 0.2)]),
+          [kutu(0.72, 0.08, 0.255, 0.18, "Monday", kalin=True, maks=56)]),
   cizim="Sınıfta öğretmen masası yanında Ms. Demir; masada kitap ve hesap makinesi; 'Monday' etiketi.", uyaran="resim", beceri="öğretmen konuşmasından bilgi")
 O("orta", "L4",
   "The chart shows the favourite school subjects of the students in 5/D.",

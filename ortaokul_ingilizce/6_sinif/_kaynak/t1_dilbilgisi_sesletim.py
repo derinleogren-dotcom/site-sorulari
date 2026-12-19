@@ -1,5 +1,23 @@
 from kit6 import *
 
+
+def _siklik(W, H):
+    """Süpürme çizelgesi: gün başlıkları + adlı 4 satır (Ali 7, Zeynep 5, Emre 2, Defne 0)."""
+    o = []; ch = 0.86 * H / 4
+    for r, (k, s) in enumerate(zip(["ali", "zeynep", "emre", "defne"], [set(range(7)), {0, 1, 2, 3, 4}, {1, 3}, set()])):
+        y = 0.13 * H + r * ch
+        o.append(K.ikon(k + "_on_duz")(0.075 * W, y + ch * 0.4, ch * 0.62))
+        o.append(K.rect(0.02 * W, y + ch * 0.74, 0.11 * W, ch * 0.24, "#FFFFFF", rx=8, sw=2))
+        for d in range(7):
+            x = 0.16 * W + d * 0.115 * W
+            o.append(K.rect(x, y + ch * 0.15, 0.1 * W, ch * 0.7, K.P["yesil"] if d in s else "#FFFFFF", rx=10, sw=2.5))
+            if d in s: o.append(K.isaret(x + 0.05 * W, y + ch / 2, ch * 0.22, "tik"))
+    return "".join(o)
+
+
+_SIK_YAZI = [kutu(0.16 + d * 0.115, 0.035, 0.1, 0.07, g, kalin=True, maks=34) for d, g in enumerate(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"])] + \
+            [kutu(0.02, (0.13 + r * 0.215 + 0.215 * 0.74), 0.11, 0.215 * 0.24, a, kalin=True, maks=30) for r, a in enumerate(["Ali", "Zeynep", "Emre", "Defne"])]
+
 Q("G1", "K8 Tablo → sıklık", "orta",
   "Look at the chart. It shows how many days the students sweep the classroom in a week.\n\n**Which sentence is correct?**",
   "Ali always sweeps the classroom.",
@@ -7,7 +25,7 @@ Q("G1", "K8 Tablo → sıklık", "orta",
    ("Emre usually sweeps the classroom.", "Emre 2/7: sometimes."),
    ("Defne sometimes sweeps the classroom.", "Defne 0/7: never.")],
   "Gün sayısı sıklık zarfına çevrilir.", "Ali 7/7, Zeynep 5/7, Emre 2/7, Defne 0/7.", "Ali always.",
-  g=TB("ING6_T1G_G01"), uyaran="tablo", tarif="4 öğrenci × 7 gün süpürme çizelgesi.", beceri="sıklık zarfları")
+  g=SC(dict(ham=[_siklik]), _SIK_YAZI), uyaran="tablo", tarif="4 öğrenci × 7 gün süpürme çizelgesi.", beceri="sıklık zarfları")
 
 Q("G1", "K7 Sıralama", "orta",
   "Look at the scale from 100% to 0%.\n\n**Which order is correct from 100% to 0%?**",
@@ -25,7 +43,7 @@ Q("G1", "K2 must / mustn't", "kolay",
    ("We mustn't read books in the library.", "Kitap okumak serbest."),
    ("We must eat sandwiches in the library.", "Yiyecek yasak.")],
   "İzin işareti must/can, yasak işareti mustn't.", "Sol: kitap, kalem (izin); sağ: telefon, yiyecek (yasak).", "Yemek yasak.",
-  g=TB("ING6_T1G_G03"), tarif="Kütüphane kuralları: izin/yasak.", beceri="must / mustn't")
+  g=TBY("ING6_T1G_G03", [("boya", (x - 0.003, y - 0.005, 0.386, 0.1)) for x in (0.06, 0.56) for y in (0.62, 0.77)] + [("metin", (0.06, 0.6, 0.38, 0.28), ["**Read books.**", "**Write with your pencil.**"], {"punto": 46, "hiza": "orta", "aralik": 2.3}), ("metin", (0.56, 0.6, 0.38, 0.28), ["**No phones!**", "**No food or drinks!**"], {"punto": 46, "hiza": "orta", "aralik": 2.3})]), tarif="Kütüphane kuralları: izin/yasak.", beceri="must / mustn't")
 
 Q("G1", "K8 3. tekil -s", "orta",
   "Look at the two students' days.\n\n**Which sentence is correct?**",
@@ -34,7 +52,7 @@ Q("G1", "K8 3. tekil -s", "orta",
    ("Elif walks to school at eight o'clock.", "Elif 7.30'da yürür."),
    ("Can paints pictures at four o'clock.", "Can 4'te futbol oynar.")],
   "Özne he/she iken fiil -s alır; bilgi resimle doğrulanır.", "Can: 7.00 kahvaltı, 8.00 servis, 4.00 futbol; Elif: 6.30 kahvaltı, 7.30 yürüyerek, 4.00 resim.", "Elif 6.30'da kahvaltı yapar.",
-  g=TB("ING6_T1G_G04"), uyaran="tablo", tarif="Can ve Elif'in günü karşılaştırması.", beceri="geniş zaman 3. tekil")
+  g=TBY("ING6_T1G_G04", [("metin", (0.33, 0.1, 0.14, 0.1), ["**Can**"], {"punto": 54}), ("metin", (0.81, 0.1, 0.14, 0.1), ["**Elif**"], {"punto": 54})] + [("metin", (x, 0.355 + r * 0.21, 0.1, 0.09), [t], {"punto": 34, "hiza": "orta"}) for x, ts in ((0.355, ["breakfast", "school bus", "football"]), (0.835, ["breakfast", "on foot", "painting"])) for r, t in enumerate(ts)]), uyaran="tablo", tarif="Can ve Elif'in günü karşılaştırması.", beceri="geniş zaman 3. tekil")
 
 Q("G1", "K3 Sınıflandırma", "orta",
   "Look at the three boxes: at – on – in.\n\n**Which group goes with \"on\"?**",
@@ -43,7 +61,7 @@ Q("G1", "K3 Sınıflandırma", "orta",
    ("October / autumn / 2026", "Ay, mevsim, yıl 'in' ile."),
    ("night / the weekend / lunch time", "'at' ile kullanılır.")],
   "Gün ve tarih 'on' ile, saat 'at', ay/mevsim 'in'.", "Kutular: saat (at), takvim günü (on), sonbahar ağacı (in).", "Günler/tarihler on.",
-  g=TB("ING6_T1G_G05"), uzun=True, tarif="at/on/in kutuları.", beceri="zaman edatları")
+  g=TBY("ING6_T1G_G05", [("baslik", (0.08 + i * 0.32, 0.1, 0.2, 0.1), t, {"punto": 64}) for i, t in enumerate(["at", "on", "in"])]), uzun=True, tarif="at/on/in kutuları.", beceri="zaman edatları")
 
 Q("P1", "K8 Hece", "orta",
   "Look at the pictures.\n\n**Which word has three syllables?**",
@@ -61,7 +79,11 @@ Q("G1", "K2 Özne-fiil uyumu", "kolay",
    ("Ali sweeps the floor. Zeynep and Emre waters the plants.", "Çoğul özne -s almaz."),
    ("Ali water the plants. Zeynep and Emre sweep the floor.", "Görevler ters.")],
   "Tekil özne fiil+s, çoğul özne yalın fiil.", "I: Ali süpürüyor; II: Zeynep ve Emre suluyor.", "sweeps / water.",
-  g=TB("ING6_T1G_G07", ["I", "II"]), uzun=True, tarif="Tek kişi / iki kişi paneli.", beceri="özne-fiil uyumu")
+  g=TBX("ING6_T1G_G07", dict(paneller=[
+      dict(bg="ap_sinif", kisiler=[("ali", "yan_egilmis", 0.4, 0.62)], nesneler=[("supurge", 0.5, 0.8, 0.46, "merkez", -28)]),
+      dict(bg="ap_sinif", kisiler=[("zeynep", "yan_egilmis", 0.22, 0.6), ("emre", "yan_egilmis", 0.8, 0.6, True)], nesneler=[("saksi", 0.44, 0.97, 0.2), ("saksi", 0.58, 0.97, 0.2), ("sulama_kabi", 0.33, 0.76, 0.11, "merkez", 20)],
+           ham=[lambda W, H: K.nesne("sulama_kabi", 0.69 * W, 0.76 * H, h=0.11 * H, capa="merkez", aci=-20, ayna=True), SU_DAMLASI([(0.39, 0.8), (0.4, 0.84), (0.41, 0.88), (0.63, 0.8), (0.62, 0.84), (0.61, 0.88)])])]),
+      [bant(2, 1, 0.14, ["I", "II"])]), uzun=True, tarif="Tek kişi / iki kişi paneli.", beceri="özne-fiil uyumu")
 
 Q("G1", "K8 have to", "orta",
   "Look at the chart. Each student has one duty this week.\n\n**Which question and answer are correct?**",
@@ -79,7 +101,7 @@ Q("G1", "K9 Doğru davranış", "kolay",
    ("Can must throw paper on the ground.", "Yanlış davranış must ile söylenmez."),
    ("Emre must throw paper on the ground.", "Kural değil.")],
   "Çarpı işaretli davranış mustn't ile anlatılır.", "Emre ✓ çöpü kutuya; Can ✗ kâğıdı yere.", "Can mustn't…",
-  g=TB("ING6_T1G_G09"), tarif="Bahçe kural sahnesi.", beceri="mustn't")
+  g=TBX("ING6_T1G_G09", ogeler=AD_ETIKET([("Emre", 0.22, 0.34), ("Can", 0.7, 0.36)])[1], ek_ham=AD_ETIKET([("Emre", 0.22, 0.34), ("Can", 0.7, 0.36)])[0]), tarif="Bahçe kural sahnesi.", beceri="mustn't")
 
 Q("G1", "K2 Soru kalıbı", "orta",
   "Look at the picture. Defne asks a question and Ali answers.\n\nAli: \"At half past seven. The school bus comes then.\"\n\n**What is Defne's question?**",
@@ -107,7 +129,8 @@ Q("G1", "K4 Doğru cümle", "orta",
    ("Zeynep is pointing at the board.", "Doğru."),
    ("Emre is watering the plants.", "Doğru.")],
   "Resimdeki eylemlerle cümleler karşılaştırılır.", "Ali kitap okuyor, Zeynep tahtayı gösteriyor, Emre bitki suluyor.", "Emre kitap okumuyor.",
-  g=TB("ING6_T1G_G12"), kt="olumsuz", tarif="Sınıfta üç eylem.", beceri="eylem cümleleri")
+  g=TBX("ING6_T1G_G12", dict(nesneler=[("kitap_acik", 0.22, 0.685, 0.08), ("saksi", 0.69, 0.97, 0.17)]), AD_ETIKET([("Ali", 0.1, 0.33), ("Zeynep", 0.48, 0.3), ("Emre", 0.8, 0.33)])[1],
+      AD_ETIKET([("Ali", 0.1, 0.33), ("Zeynep", 0.48, 0.3), ("Emre", 0.8, 0.33)])[0] + [lambda W, H: K.nesne("sulama_kabi", 0.765 * W, 0.79 * H, h=0.1 * H, capa="merkez", aci=-25, ayna=True), SU_DAMLASI([(0.715, 0.83), (0.71, 0.86), (0.705, 0.89)])]), kt="olumsuz", tarif="Sınıfta üç eylem.", beceri="eylem cümleleri")
 
 Q("P1", "K8 Vurgu", "zor",
   "Look at the stress cards. A big circle shows the stressed syllable.\n\n**In which word is the stress on the second syllable?**",
@@ -171,8 +194,8 @@ Q("G1", "K8 Boşluk doldurma", "kolay",
    ("doesn't", "Yardımcı fiil yanlış; you ile don't."),
    ("is", "Yapıya uymaz.")],
   "Kural = must.", "It's a school rule.", "must.",
-  g=SC(dict(bg="ap_okul_bahce", kisiler=[("ogrt_e", "yan_gosteren", 0.2, 0.72), ("kerem", "yan_duz", 0.55, 0.55, True), ("ece", "yan_duz", 0.75, 0.55, True)], nesneler=[("okul_uniformasi", 0.4, 0.5, 0.3, "merkez")])),
-  tarif="Öğretmen okul formasını gösteriyor.", beceri="must")
+  g=SC(dict(bg="ap_okul_bahce", ham=[ASKILIK(0.335, 0.465, 0.345, 0.93), lambda W, H: K.nesne("okul_uniformasi", 0.4 * W, 0.335 * H, h=0.3 * H, capa="ust")], kisiler=[("ogrt_e", "yan_gosteren", 0.2, 0.72), ("kerem", "yan_duz", 0.55, 0.55, True), ("ece", "yan_duz", 0.75, 0.55, True)])),
+  tarif="Öğretmen askılıktaki okul formasını gösteriyor.", beceri="must")
 
 Q("P1", "K2 Tonlama", "zor",
   "Zeynep is asking her classmates questions. Some questions end with a rising tone (↗).\n\n**Which question usually has a rising tone at the end?**",

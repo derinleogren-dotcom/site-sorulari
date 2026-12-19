@@ -57,7 +57,7 @@ Q("R1", "K2 Tahmin", "kolay",
    ("How to play football", "Top yasak işaretinde."),
    ("A new mobile phone", "Telefon da yasaklı; reklam değil.")],
   "Okuma öncesi resim/işaretler içerik tahmini sağlar.", "4 yasak işareti: telefon, yiyecek, top, çöp.", "Sınıf kuralları (yasaklar).",
-  g=TB("ING6_T1R_G13"), tarif="Sınıf kuralları afişi, 4 yasak işareti.", beceri="okumaya hazırlık")
+  g=TBY("ING6_T1R_G13", AFIS_SATIR("OUR CLASSROOM", ["Don't use your phone in class.", "Don't eat in the classroom.", "Don't play ball in the classroom.", "Don't bring crisps or fizzy drinks."], punto=52)), tarif="Sınıf kuralları afişi, 4 yasak işareti.", beceri="okumaya hazırlık")
 
 Q("R3", "K9 Doğru/Yanlış", "orta",
   "Read the notes from Mum on the fridge.\n\n**Which of the following is <u>NOT</u> correct?**",
@@ -76,7 +76,7 @@ Q("R2", "Grafikli", "orta",
    ("II", "İkinci yüksek müzik."),
    ("IV", "En kısa çubuk futbol; futbol sanattan az.")],
   "Metindeki sıralama ifadeleri grafikle eşlenir.", "Çubuklar: I 40, II 25, III 20, IV 15; futbol sanattan az.", "Sanat III (20).",
-  g=CUBUK([40, 25, 20, 15], ["satranc", "gitar", "boya_paleti", "futbol_topu"], 50, 5, adlar=["I", "II", "III", "IV"], baslik="School Clubs"),
+  g=CUBUK([40, 25, 20, 15], None, 50, 5, adlar=["I", "II", "III", "IV"], baslik="School Clubs"),
   uyaran="grafik", tarif="Kulüp çubuk grafiği; ikonlar ve I-IV.", beceri="metin + grafik")
 
 Q("R3", "K10 E-posta", "orta",
@@ -138,7 +138,7 @@ Q("R3", "Uzun şıklı", "zor",
    ("The younger students read poems about Atatürk.", "Şiiri Defne okudu."),
    ("The choir released white balloons before the ceremony.", "Balonları küçükler, törenden sonra ve kırmızı.")],
   "Uzun şıklarda kişi-eylem-zaman ayrıntıları tek tek kontrol edilir.", "decorated with flags; Defne poem; choir songs; younger students balloons.", "Sınıfları bayraklarla süslediler.",
-  g=TB("ING6_T1R_G03"), uyaran="belge", uzun=True, tarif="Okul gazetesi: 29 Ekim törenini gösteren fotoğraf.", beceri="ayrıntılı okuma")
+  g=TBY("ING6_T1R_G03", [("baslik", (0.12, 0.06, 0.759, 0.079), "OUR SCHOOL NEWS", {"punto": 80}), ("metin", (0.61, 0.2, 0.28, 0.33), ["**Republic Day at Our School**", "29th October", "Photo: Defne and Can in the school garden"], {"punto": 40, "aralik": 1.4}), ("metin", (0.11, 0.57, 0.38, 0.36), ["On 29th October, our school celebrated Republic Day. Students decorated the classrooms with red and white flags. Defne from 6A read a poem about Atatürk."], {"punto": 44, "aralik": 1.35, "dikey": "ust"}), ("metin", (0.51, 0.57, 0.38, 0.36), ["After the ceremony, the school choir sang songs and the younger students released red balloons. Everybody had a great day!"], {"punto": 44, "aralik": 1.35, "dikey": "ust"})]), uyaran="belge", uzun=True, tarif="Okul gazetesi: 29 Ekim törenini gösteren fotoğraf.", beceri="ayrıntılı okuma")
 
 Q("R4", "K2 Görüş", "orta",
   "Zeynep read a text about school roles. She writes:\n\n\"I think every student should have a duty. When we help, our school becomes cleaner and happier.\"\n\n**What is Zeynep's opinion?**",
@@ -168,7 +168,9 @@ Q("R2", "K6 Eşleştirme", "orta",
    ("Notice 3", "Temizlik haftası."),
    ("None of them", "Notice 2 kitap seven için uygun.")],
   "Hızlı okumada okur ihtiyacıyla duyuru eşlenir.", "Library helpers.", "Duyuru 2.",
-  g=SC(dict(bg="ap_sinif", nesneler=[("pano_bos", 0.5, 0.5, 0.55, "merkez")], kisiler=[("ali", "yan_gosteren", 0.15, 0.6)])),
+  g=SC(dict(bg="ap_sinif", nesneler=[("pano_bos", 0.5, 0.5, 0.55, "merkez")], kisiler=[("ali", "yan_gosteren", 0.15, 0.6)]),
+        [kutu(0.39, 0.275, 0.22, 0.045, "NOTICE BOARD", kalin=True, maks=27, ic=0.04), kutu(0.302, 0.375, 0.08, 0.15, "1\nChess Club", kalin=True, maks=24, ic=0.02),
+         kutu(0.413, 0.45, 0.08, 0.15, "2\nLibrary helpers", kalin=True, maks=24, ic=0.02), kutu(0.545, 0.53, 0.08, 0.14, "3\nClean School Week", kalin=True, maks=24, ic=0.02)]),
   tarif="Okul panosu önünde Ali.", beceri="göz gezdirme")
 
 Q("R3", "K13 Çıkarım", "zor",
@@ -213,7 +215,7 @@ OY("R2", "OYSS (görselli)", "kolay",
    "Look quickly at the classroom duties poster. Each line shows a duty.",
    [P("**Write** the four duties on the poster.", "sweep the floor, water the plants, put the rubbish in the bin / recycle, give out the books", 4, "Her doğru görev 1 puan."),
     P("**Write** which duty you want and why.", "I want to water the plants because I like flowers.", 2, "Görev var, gerekçe yoksa 1 puan.")],
-   "Afişteki ikonlardan görevler hızlıca çıkarılır.", g=TB("ING6_T1R_G02"), tarif="Sınıf görev afişi: süpürge, sulama, çöp, kitap ikonlu satırlar.", beceri="göz gezdirme")
+   "Afişteki ikonlardan görevler hızlıca çıkarılır.", g=TBY("ING6_T1R_G02", AFIS_SATIR("CLASSROOM DUTIES", ["Sweep the floor.", "Water the plants.", "Put the rubbish in the bin.", "Give out the books."])), tarif="Sınıf görev afişi: süpürge, sulama, çöp, kitap ikonlu satırlar.", beceri="göz gezdirme")
 
 OY("R3", "OYSS (tablo)", "orta",
    "Read the text and complete the table.\n\"Four students have duties this week. Ali waters the plants on Monday. Elif cleans the board on Tuesday. Kerem collects the rubbish on Wednesday. Ece gives out the books on Thursday.\"",

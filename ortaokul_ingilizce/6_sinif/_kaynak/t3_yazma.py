@@ -46,7 +46,7 @@ Q("W4", "K2 En uygun", "kolay",
    ("My sister is tall.", "Konu dışı."),
    ("It is sunny today.", "Konu dışı.")],
   "Konu cümlesi ana fikri verir.", "favourite clothes.", "Giysi cümlesi.",
-  g=SC(dict(bg="ap_yatak_oda", kisiler=[("kerem", "on_mutlu", 0.35, 0.62)], nesneler=[("tisort", 0.7, 0.55, 0.14, "merkez"), ("spor_ayakkabi", 0.82, 0.8, 0.1, "merkez")])), tarif="Kerem ve giysileri.", beceri="konu cümlesi")
+  g=SC(dict(bg="ap_yatak_oda", kisiler=[("kerem", "on_mutlu", 0.55, 0.62)], nesneler=[("tisort", 0.2, 0.6, 0.13), ("spor_ayakkabi", 0.75, 0.93, 0.08)])), tarif="Kerem ve giysileri.", beceri="konu cümlesi")
 # 6
 Q("W5", "K7 Düzeltme", "orta",
   "Yusuf's draft: \"my brother have got short hair and he wear glasses\"\n\n**Which is the correct version?**",
@@ -127,7 +127,7 @@ Q("W5", "K7 Düzeltme", "orta",
    ("\"She\" must be \"Her\".", "Özne doğru."),
    ("It needs a question mark.", "Soru değil.")],
   "Sıfat isimden önce gelir.", "dress red → red dress.", "Sıfat sırası.",
-  g=SC(dict(bg="ap_salon", kisiler=[("ece", "on_duz", 0.4, 0.62)], nesneler=[("elbise", 0.7, 0.5, 0.18, "merkez")])), tarif="Ece ve kırmızı elbise.", beceri="taslak düzeltme", uzun=True)
+  g=SC(dict(bg="ap_salon", kisiler=[("ece", "on_duz", 0.45, 0.62)])), tarif="Ece ve kırmızı elbise.", beceri="taslak düzeltme", uzun=True)
 # 15
 Q("W4", "K12 Bağlam", "zor",
   "Your new e-pal Tom is coming to Türkiye. He asks: \"How can I find you at the airport?\"\n\n**Which reply is the most helpful?**",
@@ -172,7 +172,7 @@ Q("W4", "K4 Tamamlama", "orta",
    ("long hair", "Görünüş."),
    ("a party", "Uyumsuz.")],
   "Bağlama uygun sözcük.", "Termometre, yatak.", "Ateş.",
-  g=SC(dict(bg="ap_yatak_oda", kisiler=[("emre", "yan_uyuyan", 0.45, 0.62)], nesneler=[("termometre", 0.72, 0.4, 0.3, "merkez")])), tarif="Emre yatakta, termometre.", beceri="bağlama uygun yazma")
+  g=SC(HASTA_ODASI("emre", x=0.225)), tarif="Emre yatakta, termometre.", beceri="bağlama uygun yazma")
 # 20
 Q("W6", "K1 Öncüllü", "orta",
   "Can checks his description before he gives it to the teacher.\n\n**I.** Did I use capital letters?\n**II.** Did I use \"has got\" correctly?\n**III.** Is my handwriting the biggest in class?\n\n**Which questions are useful for checking?**",

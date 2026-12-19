@@ -1,6 +1,8 @@
 # 5. sınıf · Theme 2 Classroom Life · Konuşma (S1–S6) · 20 test + 5 OYSS
 GUN5 = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
 B2 = [(0.03, 0.04, 0.36, 0.2), (0.61, 0.04, 0.36, 0.2)]
+ELX, ELY = 0.668, 0.757    # Ece (O1) elindeki kalem
+ELX2, ELY2 = 0.656, 0.74   # Elif (S2) elindeki cetvel
 
 # 1
 T("K2 En uygun", "kolay", "S1",
@@ -16,7 +18,7 @@ T("K8 Boşluk doldurma", "kolay", "S2",
   "Can I borrow your ruler?",
   [("Can I borrow your guitar?", "Elif'in elindeki cetvel; gitar değil."), ("Where are you from?", "Ödünç isteme değil."), ("What time is it?", "Saat sorusu; 'Here you are' ile uyuşmaz.")],
   "Model kalıp: Can I borrow your ...? — Sure, here you are.", "Elif cetvel uzatıyor: 'Sure, here you are.'", "Can I borrow your ruler?",
-  g=sahne(dict(bg="ap_sinif", kisiler=[("emre", "yan_duz", 0.3, 0.6), ("elif", "yan_duz", 0.68, 0.6, True)], nesneler=[("cetvel", 0.55, 0.45, 0.05, "merkez")], balon=[(*B2[0], 0.3, 0.38), (*B2[1], 0.68, 0.38)]),
+  g=sahne(dict(bg="ap_sinif", kisiler=[("emre", "yan_duz", 0.3, 0.6), ("elif", "yan_duz", 0.68, 0.6, True)], nesneler=[("cetvel", ELX2, ELY2, 0.03, "merkez", -8)], balon=[(*B2[0], 0.3, 0.38), (*B2[1], 0.68, 0.38)]),
           [balon(*B2[0], "______"), balon(*B2[1], "Sure, here you are.")]),
   cizim="Emre ve cetvel uzatan Elif; Emre'nin balonu boş.", uyaran="resim", beceri="model kalıbı kullanma")
 
@@ -159,7 +161,7 @@ T("K6 Eşleştirme", "zor", "S2",
   "1 – c, 2 – a, 3 – b",
   [("1 – a, 2 – c, 3 – b", "Ders ile gerekçeyi karıştırma."), ("1 – c, 2 – b, 3 – a", "Gerekçe ile zamanı karıştırma."), ("1 – b, 2 – a, 3 – c", "Zaman ile dersi karıştırma.")],
   "Soru sözcüğü (What, Why, When) cevabı belirler.", "What → It's Maths; Why → Because; When → On Mondays.", "1–c, 2–a, 3–b.",
-  g=sahne(dict(bg="ap_sinif", kisiler=[("defne", "yan_duz", 0.3, 0.6), ("yusuf", "yan_duz", 0.68, 0.6, True)], nesneler=[("hesap_makinesi", 0.5, 0.3, 0.18, "merkez")])),
+  g=sahne(dict(bg="ap_sinif", kisiler=[("defne", "yan_duz", 0.3, 0.6), ("yusuf", "yan_duz", 0.68, 0.6, True)], masa=[(0.42, 0.7, 0.16)], nesneler=[("hesap_makinesi", 0.5, 0.705, 0.12)])),
   cizim="Konuşan Defne ve Yusuf; üstte hesap makinesi.", uyaran="resim", beceri="model soru-cevap")
 
 # 18
@@ -168,7 +170,7 @@ T("K3 Olumsuz kök", "kolay", "S1", kt="olumsuz",
   dogru="What is your favourite food?",
   celd=[("What is in your classroom?", "Konuyla ilgili."), ("How many students are there?", "Konuyla ilgili."), ("Do you like your classroom?", "Konuyla ilgili.")],
   ilke="Konuşmanın konusuna uygun soruları belirle.", veri="Konu: sınıf.", sonuc="Yemek sorusu konu dışı.",
-  g=sahne(dict(bg="ap_sinif"), [kutu(0.25, 0.04, 0.5, 0.12, "My Classroom", kalin=True, maks=56)]), cizim="'My Classroom' başlıklı boş sınıf resmi.", uyaran="resim", beceri="konuşma planı")
+  g=sahne(dict(bg="ap_sinif", ham=[levha(0.715, 0.07, 0.265, 0.2)]), [kutu(0.72, 0.08, 0.255, 0.18, "My Classroom", kalin=True, maks=56)]), cizim="'My Classroom' başlıklı boş sınıf resmi.", uyaran="resim", beceri="konuşma planı")
 
 # 19
 T("K7 Sıralama", "zor", "S4",
@@ -196,7 +198,7 @@ O("kolay", "S2", "Look at the picture. Emre needs a pencil.",
    ("Write what Ece says when she gives it.", "Sure, here you are.", 2, None),
    ("Write what Emre says after that.", "Thank you!", 1, None)],
   "Ödünç isteme diyaloğu.",
-  g=sahne(dict(bg="ap_sinif", kisiler=[("emre", "yan_duz", 0.3, 0.6), ("ece", "yan_duz", 0.7, 0.6, True)], nesneler=[("kalem", 0.5, 0.45, 0.14, "merkez", 60)])),
+  g=sahne(dict(bg="ap_sinif", kisiler=[("emre", "yan_duz", 0.3, 0.6), ("ece", "yan_duz", 0.7, 0.6, True)], nesneler=[("kalem", ELX, ELY, 0.075, "merkez", 45)])),
   cizim="Emre ve Ece; aralarında kalem.", uyaran="resim", beceri="model diyalog")
 O("orta", "S3", "Read the situations. Write what you say.",
   [("You are late for the lesson.", "Sorry, I'm late. Can I come in?", 2, None),

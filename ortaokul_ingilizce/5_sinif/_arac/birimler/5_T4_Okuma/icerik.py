@@ -150,7 +150,7 @@ T("K10 Hata bulma", "orta", "R3", kt="olumsuz",
   dogru="III",
   celd=[("I", "Büyükanneyle ilgili; uyumlu."), ("II", "Büyükannenin rutini; uyumlu."), ("IV", "Büyükannenin hobisi; uyumlu.")],
   ilke="Metnin konusu büyükanne; konudan sapan cümleyi bul.", veri="(III) okul kütüphanesi.", sonuc="III konu dışı.",
-  g=sahne(dict(bg="ap_salon", kisiler=[("nine", "yan_oturan", 0.45, 0.6)], nesneler=[("atki", 0.58, 0.6, 0.15, "merkez")])),
+  g=sahne(dict(bg="ap_salon", kisiler=[("nine", "yan_oturan", 0.45, 0.6)], nesneler=[("atki", 0.53, 0.7, 0.13, "merkez")], ham=[orgu_sisi(0.525, 0.645, 0.05)])),
   cizim="Salonda atkı ören büyükanne.", uyaran="resim", beceri="metin bütünlüğü")
 
 # 14

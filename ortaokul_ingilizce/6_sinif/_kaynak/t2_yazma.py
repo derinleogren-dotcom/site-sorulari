@@ -48,7 +48,7 @@ Q("W4", "K2 En uygun", "kolay",
    ("Yesterday it rained.", "Konu dışı."),
    ("My bag is blue.", "Konu dışı.")],
   "Konu cümlesi yazının ana fikrini verir.", "favourite lesson.", "Science cümlesi.",
-  g=SC(dict(bg="ap_lab", kisiler=[("yusuf", "yan_duz", 0.3, 0.6)], nesneler=[("mikroskop", 0.6, 0.62, 0.2, "merkez")])), tarif="Yusuf laboratuvarda.", beceri="konu cümlesi")
+  g=SC(dict(bg="ap_lab", kisiler=[("yusuf", "yan_duz", 0.4, 0.6)], nesneler=[("mikroskop", 0.56, 0.49, 0.17), ("kitap_acik", 0.7, 0.49, 0.06)])), tarif="Yusuf laboratuvarda.", beceri="konu cümlesi")
 # 6
 Q("W5", "K7 Düzeltme", "orta",
   "Ece's draft: \"on the 2 of october we have a quiz\"\n\n**Which is the correct version?**",
@@ -66,7 +66,7 @@ Q("W4", "K13 Resimli", "orta",
    ("We are eating in the canteen.", "Lab sahnesi."),
    ("We are reading in the library.", "Lab sahnesi.")],
   "Resim cümleyle anlatılır.", "Lab, deney.", "Deney cümlesi.",
-  g=SC(dict(bg="ap_lab", kisiler=[("can", "yan_duz", 0.3, 0.6), ("elif", "yan_duz", 0.65, 0.6, True)], nesneler=[("deney_tupu_spor", 0.48, 0.62, 0.15, "merkez")])), tarif="Lab'da deney.", beceri="resim betimleme")
+  g=SC(dict(bg="ap_lab", kisiler=[("can", "yan_gosteren", 0.3, 0.6), ("elif", "yan_duz", 0.66, 0.6, True)], nesneler=[("deney_tupu_spor", 0.5, 0.49, 0.12), ("koruyucu_gozluk", 0.6, 0.49, 0.04)], ham=[TUP(0.383, 0.47)])), tarif="Lab'da deney.", beceri="resim betimleme")
 # 8
 Q("W5", "K10 E-posta", "zor",
   "Kerem writes to his pen friend about his classroom.\n\n**Which sentence should he add to give more information?**",
@@ -104,7 +104,7 @@ Q("W4", "K2 En uygun", "orta",
    ("Hi Ayşe! Where are you?", "Gerekli bilgi yok."),
    ("Hi Ayşe! Today is Monday.", "Bilgi yetersiz.")],
   "Not, okurun ihtiyacına göre bilgi verir.", "absent friend.", "Ödev bilgili not.",
-  g=SC(dict(bg="ap_salon", kisiler=[("ayse", "yan_oturan", 0.3, 0.56)], nesneler=[("akilli_telefon", 0.5, 0.4, 0.1, "merkez")])), uzun=True, tarif="Ayşe evde, telefon.", beceri="not yazma")
+  g=SC(dict(bg="ap_salon", masa=[(0.36, 0.68, 0.24)], kisiler=[("ece", "yan_oturan", 0.3, 0.56)], nesneler=[("kitap_acik", 0.45, 0.685, 0.07), ("kalem", 0.53, 0.685, 0.05, "alt", 75), ("akilli_telefon", 0.57, 0.685, 0.06)])), uzun=True, tarif="Ayşe evde, telefon.", beceri="not yazma")
 # 12
 Q("W5", "K3 Tablo → metin", "zor",
   "Look at the survey table.\n\n**Which sentence reports the table correctly?**",
@@ -141,7 +141,12 @@ Q("W4", "K8 Boşluk doldurma", "orta",
    ("sixth – two", "floor için sıra sayısı."),
    ("six – second", "grade için sıra sayısı.")],
   "Sıra bildiren yerlerde sıra sayısı.", "grade, floor.", "sixth, second.",
-  g=SC(dict(bg="ap_okul_bahce", arka_nesne=[("okul", 0.5, 0.9, 0.6)]), [kutu(0.7, 0.05, 0.25, 0.12, "6th grade", kalin=True, maks=50)]), tarif="Okul binası.", beceri="sıra sayıları yazımı")
+  g=SC(dict(bg="ap_okul_bahce", kisiler=[("kerem", "yan_duz", 0.2, 0.42)],
+             ham=[lambda W, H: K.circle(0.583 * W, 0.395 * H, 0.06 * H, "none", sw=6).replace('stroke="#3A3A3A"', 'stroke="#E8453C"'),
+                  lambda W, H: "".join(K.rect(0.885 * W, y * H, 0.09 * W, 0.06 * H, "#FFFFFF", rx=8, sw=2.5) for y in (0.49, 0.37, 0.25)),
+                  lambda W, H: K.rect(0.62 * W, 0.62 * H, 0.3 * W, 0.12 * H, "#FFFFFF", rx=10, sw=3) + K.rect(0.765 * W, 0.74 * H, 0.012 * W, 0.2 * H, "#8A8F98", sw=2)]),
+       [kutu(0.885, 0.49, 0.09, 0.06, "1st", kalin=True, maks=34), kutu(0.885, 0.37, 0.09, 0.06, "2nd", kalin=True, maks=34), kutu(0.885, 0.25, 0.09, 0.06, "3rd", kalin=True, maks=34),
+        kutu(0.62, 0.62, 0.3, 0.12, "6th grade: 6-A", kalin=True, maks=46)]), tarif="Okul binası.", beceri="sıra sayıları yazımı")
 # 16
 Q("W6", "Grafikli", "zor",
   "6B students answered: \"Which part of writing do you need help with?\"\n\n**Which conclusion is correct?**",
@@ -186,7 +191,7 @@ Q("W1", "K2 Hazırlık", "orta",
    ("A birthday party", "Yok."),
    ("A holiday by the sea", "Yok.")],
   "Resim yazının konusunu verir.", "Sunum yapan öğrenci, izleyenler.", "Sunum günü.",
-  g=SC(dict(bg="ap_sinif", kisiler=[("ece", "on_gosteren", 0.5, 0.62), ("ali", "arka", 0.2, 0.45), ("defne", "arka", 0.8, 0.45)], nesneler=[("projeksiyon", 0.85, 0.3, 0.12, "merkez")])), tarif="Sınıf sunumu.", beceri="konu belirleme")
+  g=SC(dict(bg="ap_sinif", kisiler=[("ece", "on_gosteren", 0.5, 0.62), ("ali", "arka", 0.2, 0.45), ("defne", "arka", 0.8, 0.45)], nesneler=[("projeksiyon", 0.85, 0.045, 0.12, "ust")], ham=[PERDE(0.3, 0.07, 0.38, 0.25), FOTO_CERCEVE()])), tarif="Sınıf sunumu.", beceri="konu belirleme")
 
 # ---------------- OYSS
 OY("W4", "OYSS (görselli)", "orta",

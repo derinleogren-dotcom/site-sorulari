@@ -184,7 +184,7 @@ Q("V1", "K8 Boşluk doldurma", "orta",
    ("early", "Hasta-evde ile çelişir."),
    ("ready", "Uygun değil.")],
   "Bağlam: hasta, evde.", "ill, at home.", "absent.",
-  g=SC(dict(bg="ap_yatak_oda", kisiler=[("elif", "yan_uyuyan", 0.45, 0.25, False, 0.62)], nesneler=[("termometre", 0.75, 0.6, 0.12)])), tarif="Elif yatakta hasta.", beceri="sınıf sözcükleri")
+  g=SC(HASTA_ODASI("elif")), tarif="Elif yatakta hasta.", beceri="sınıf sözcükleri")
 # 19
 Q("V1", "K2 En uygun", "orta",
   "**Which sentence uses \"revise\" correctly?**",
