@@ -1,5 +1,5 @@
 # 5. sınıf · Theme 4 Family Life · Dinleme (L1–L4) · 20 test + 5 OYSS (dinleme metni kâğıtta verilir)
-exec(open("/home/user/ing5/birimler/_t4ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t4ortak.py", encoding="utf-8").read())
 
 # 1
 T("K2 En uygun", "kolay", "L3",

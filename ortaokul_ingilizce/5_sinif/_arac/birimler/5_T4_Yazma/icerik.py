@@ -1,5 +1,5 @@
 # 5. sınıf · Theme 4 Family Life · Yazma (W1–W6) · 20 test + 5 OYSS
-exec(open("/home/user/ing5/birimler/_t4ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t4ortak.py", encoding="utf-8").read())
 
 MODEL = ("<b>My Family's Sunday</b>\nHi! I'm Zeynep. There are five people in my family. On Sundays, my father gets up early and makes breakfast. "
          "My mother waters the flowers in the garden. My grandmother knits and my brother plays football. In the evening, we always watch a film together. I love Sundays!")

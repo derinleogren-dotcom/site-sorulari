@@ -1,5 +1,5 @@
 # 5. sınıf · Theme 4 Family Life · Dil bilgisi ve sesletim (G1, P1) · 20 test + 5 OYSS
-exec(open("/home/user/ing5/birimler/_t4ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t4ortak.py", encoding="utf-8").read())
 
 # 1
 T("K8 Boşluk doldurma", "kolay", "G1",

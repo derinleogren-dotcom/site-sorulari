@@ -1,5 +1,5 @@
 # 5. sınıf · Theme 3 Personal Life · Konuşma (S1–S6) · 20 test + 5 OYSS
-exec(open("/home/user/ing5/birimler/_t3ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t3ortak.py", encoding="utf-8").read())
 B2 = [(0.03, 0.04, 0.38, 0.22), (0.59, 0.04, 0.38, 0.22)]
 
 # 1

@@ -1,5 +1,5 @@
 # 5. sınıf · Theme 4 Family Life · Okuma (R1–R4) · 20 test + 5 OYSS
-exec(open("/home/user/ing5/birimler/_t4ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t4ortak.py", encoding="utf-8").read())
 
 AILE_PANEL = panel([dict(bg="ap_mutfak", kisiler=[("anne", "yan_duz", 0.35, 0.72)], masa=[(0.5, 0.66, 0.4)], nesneler=[("corba_kase", 0.68, 0.665, 0.22)]),
                     dict(bg="ap_park", kisiler=[("baba", "yan_yuruyen", 0.4, 0.72)], nesneler=[("kopek", 0.68, 0.95, 0.2)]),

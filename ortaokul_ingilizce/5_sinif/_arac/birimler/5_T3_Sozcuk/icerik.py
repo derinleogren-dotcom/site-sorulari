@@ -1,5 +1,5 @@
 # 5. sınıf · Theme 3 Personal Life · Sözcük (V1) · 20 test + 5 OYSS
-exec(open("/home/user/ing5/birimler/_t3ortak.py", encoding="utf-8").read())
+exec(open(KOK + "/birimler/_t3ortak.py", encoding="utf-8").read())
 B2 = [(0.03, 0.04, 0.38, 0.22), (0.59, 0.04, 0.38, 0.22)]
 V5 = [("1", (0.5, 0.05), "sol"), ("2", (0.4, 0.13), "sag"), ("3", (0.1, 0.52), "sol"), ("4", (0.62, 0.75), "sag"), ("5", (0.3, 0.97), "sol")]
 
