@@ -4,7 +4,7 @@ GUN5 = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
 
 # 1
 T("K8 Boşluk doldurma", "kolay", "L3",
-  "Ali is late for the English lesson. He knocks on the door. Look at the picture.\n\n**Which of the following completes Ali's words?**",
+  "Ali is late for the English lesson. He knocks on the door, and the teacher looks at him.\n\n**Which sentence completes Ali's empty speech bubble?**",
   "Sorry, I'm late. Can I come in?",
   [("Can I go out, please?", "Sınıfa giren öğrenci dışarı çıkmak istemez (giriş-çıkış kalıbını karıştırma)."),
    ("How do you spell it?", "Harf harf söyletme kalıbı; duruma uymaz."),
@@ -17,7 +17,7 @@ T("K8 Boşluk doldurma", "kolay", "L3",
 
 # 2
 T("K6 Eşleştirme", "orta", "L2",
-  "Listen to the teacher. She gives four instructions.\n1. \"Open your books, please.\"\n2. \"Raise your hand.\"\n3. \"Look up at the window, please.\"\n4. \"Be quiet, please.\"\n\n**Which of the following matches the instructions with the pictures (I–IV) correctly?**",
+  "At the start of the lesson, Ms. Aydın gives four instructions, and the students follow them in pictures I–IV.\n1. \"Open your books, please.\"\n2. \"Raise your hand.\"\n3. \"Look up at the window, please.\"\n4. \"Be quiet, please.\"\n\n**Which option matches Ms. Aydın's instructions with the pictures?**",
   "1 – II, 2 – IV, 3 – I, 4 – III",
   [("1 – II, 2 – III, 3 – I, 4 – IV", "'Raise your hand' ile 'Be quiet' resimlerini karıştırma."),
    ("1 – I, 2 – IV, 3 – II, 4 – III", "Kitap açma ile pencereye bakmayı ters eşleme."),
@@ -33,7 +33,7 @@ T("K6 Eşleştirme", "orta", "L2",
 
 # 3
 T("Tip3k Karar", "orta", "L3",
-  "Look at Zeynep's timetable. Then listen to her.\n<i>Zeynep:</i> I love music, so I take my guitar to school on that day. We also have Science on the same day.\n\n**Which day is Zeynep talking about?**",
+  "Zeynep shows her timetable to her new friend.\n<i>Zeynep:</i> I love music, so I take my guitar to school on that day. We also have Science on the same day.\n\n**According to the timetable, which day is Zeynep talking about?**",
   "Thursday",
   [("Monday", "Pazartesi müzik yok; fen dersi tek başına yetmez."),
    ("Tuesday", "Salı müzik var ama fen yok; ikinci şartı atlama."),
@@ -47,7 +47,7 @@ T("Tip3k Karar", "orta", "L3",
 
 # 4
 T("Görsel seçenek", "kolay", "L3",
-  "Listen to Can.\n<i>Can:</i> Oh no! I need my ruler for the Maths lesson. Where is it?\n\n**What is Can looking for?**",
+  "Can opens his schoolbag before the lesson.\n<i>Can:</i> Oh no! I need my ruler for the Maths lesson. Where is it?\n\n**Which picture shows the thing Can is looking for?**",
   "III",
   [("I", "Silgi; 'ruler' sözcüğünü tanımama."), ("II", "Kalemlik; nesneleri karıştırma."), ("IV", "Okul çantası; aranan nesne değil, aranan yer.")],
   "Dinlenen nesne adını (ruler) resimle eşle.", "I silgili kalem, II kalemlik, III cetvel, IV okul çantası.", "Cevap III.",
@@ -56,8 +56,8 @@ T("Görsel seçenek", "kolay", "L3",
 
 # 5
 T("K1 Öncüllü", "orta", "L2",
-  "Listen to Mr. Kaya at the beginning of the lesson.\n<i>Mr. Kaya:</i> Good morning, class! Today is Wednesday. We have two Maths lessons today. Please take out your notebooks and your rulers. Don't use your calculators.\n\n"
-  "I. The students need their rulers.\nII. The students can use calculators.\nIII. The lesson is on Wednesday.\n\n**Which of the statements above are correct?**",
+  "Mr. Kaya walks into the classroom at the beginning of the lesson.\n<i>Mr. Kaya:</i> Good morning, class! Today is Wednesday. We have two Maths lessons today. Please take out your notebooks and your rulers. Don't use your calculators.\n\n"
+  "I. The students need their rulers.\nII. The students can use calculators.\nIII. The lesson is on Wednesday.\n\n**According to Mr. Kaya's words, which statements are correct?**",
   "I and III",
   [("I only", "Gün bilgisini atlama."), ("II and III", "'Don't use' olumsuz yönergesini kaçırma."), ("I, II and III", "Hesap makinesi yasağını kaçırma.")],
   "Her ifadeyi konuşmadaki gün, eşya ve yasak bilgisiyle sına.", "Wednesday; notebooks and rulers; don't use calculators.", "I ve III doğru.",
@@ -67,7 +67,7 @@ T("K1 Öncüllü", "orta", "L2",
 
 # 6
 T("K3 Olumsuz kök", "orta", "L3", kt="olumsuz",
-  kok="Listen to Elif. She talks about the clocks (I–IV).\n<i>Elif:</i> I get up at seven o'clock. School starts at half past eight. Lunch is at twelve o'clock, and I go home at three o'clock.\n\n**Which time is <u>NOT</u> in Elif's talk?**",
+  kok="Elif makes a poster of her school day with four clocks (I–IV) and talks about it.\n<i>Elif:</i> I get up at seven o'clock. School starts at half past eight. Lunch is at twelve o'clock, and I go home at three o'clock.\n\n**Which clock on Elif's poster does <u>NOT</u> show a time in her talk?**",
   dogru="IV",
   celd=[("I", "Saat 7.00 konuşmada var."), ("II", "8.30 'half past eight'."), ("III", "12.00 öğle yemeği.")],
   ilke="Her saati konuşmadaki saatle karşılaştır.", veri="I 7.00, II 8.30, III 12.00, IV 4.00.", sonuc="16.00 (IV) konuşmada yok; eve dönüş 3.00.",
@@ -76,7 +76,7 @@ T("K3 Olumsuz kök", "orta", "L3", kt="olumsuz",
 
 # 7
 T("K2 En uygun (grafik)", "orta", "L4", grafik=True,
-  kok="The chart shows the favourite school subjects of the students in 5/C. Their teacher talks about it.\n<i>Teacher:</i> ______ is the most popular subject in our class, and only four students like ______ best.\n\n**Which of the following completes the teacher's sentence?**",
+  kok="The teacher of 5/C shows a chart of the students' favourite school subjects.\n<i>Teacher:</i> ______ is the most popular subject in our class, and only four students like ______ best.\n\n**Which option completes the teacher's sentence about the chart?**",
   dogru="Art – Maths",
   celd=[("Music – Maths", "Müzik (7) ile resmi (9) karıştırma."), ("Art – Science", "Fen (6) sayısını yanlış okuma."), ("Maths – Art", "En çok ile en azı ters okuma.")],
   ilke="En yüksek sütunu ve 4 değerindeki sütunu bul.", veri="Art 9, Music 7, Science 6, Maths 4.", sonuc="Art – Maths.",
@@ -85,7 +85,7 @@ T("K2 En uygun (grafik)", "orta", "L4", grafik=True,
 
 # 8
 T("K7 Sıralama", "kolay", "L2",
-  "Listen to Emre's school day. The sentences are mixed up.\na) At ten o'clock, we have PE. We play football.\nb) At half past eight, the first lesson starts. It's Maths.\nc) At twelve o'clock, I have lunch with my friends.\n\n**Which is the correct order?**",
+  "Emre talks about his school day on the school radio, but his sentences are mixed up here.\na) At ten o'clock, we have PE. We play football.\nb) At half past eight, the first lesson starts. It's Maths.\nc) At twelve o'clock, I have lunch with my friends.\n\n**According to the clocks, which is the correct order of Emre's sentences?**",
   "b – a – c",
   [("a – b – c", "Saatleri sıralamama."), ("b – c – a", "12.00'yi 10.00'dan önce koyma."), ("c – b – a", "Öğle yemeğini güne başlangıç sanma.")],
   "Saatlere göre (8.30 → 10.00 → 12.00) sırala.", "b 8.30, a 10.00, c 12.00.", "b – a – c.",
@@ -94,17 +94,16 @@ T("K7 Sıralama", "kolay", "L2",
 
 # 9
 T("K9 D/Y dizisi", "orta", "L3",
-  "Listen to Kerem.\n<i>Kerem:</i> My favourite day is Friday. On Fridays, we have English and IT. I love computers! But we don't have PE on Fridays. We have PE on Tuesdays.\n\n"
-  "1. Kerem likes Fridays best.\n2. Kerem has IT on Fridays.\n3. Kerem has PE on Fridays.\n4. Kerem likes computers.\n\n**Which of the following shows True (T) and False (F) for the sentences in order?**",
+  "Kerem talks about his week in a video call with his cousin. His timetable is on the wall behind him.\n<i>Kerem:</i> My favourite day is Friday. I love computers! I don't like Mondays because we have Maths in the first lesson.\n\n"
+  "1. Kerem likes Fridays best.\n2. Kerem has IT on Fridays.\n3. Kerem has PE on Fridays.\n4. Kerem likes computers.\n\n**According to Kerem's words and his timetable, which option shows True (T) and False (F) in order?**",
   "T – T – F – T",
-  [("T – T – T – T", "'don't have PE' olumsuzunu kaçırma."), ("F – T – F – T", "'favourite day' ifadesini anlamama."), ("T – F – F – T", "IT dersini kaçırma.")],
-  "Her cümleyi konuşmadaki bilgiyle karşılaştır.", "Friday favourite; English and IT; PE on Tuesdays; loves computers.", "T – T – F – T.",
-  g=sahne(dict(bg="ap_sinif", masa=[(0.4, 0.66, 0.4)], kisiler=[("kerem", "yan_oturan", 0.33, 0.6)], nesneler=[("bilgisayar", 0.6, 0.665, 0.22)])),
-  cizim="Sınıfta bilgisayar başında oturan Kerem.", uyaran="resim", beceri="dinlenen metinde D/Y")
+  [("T – T – T – T", "Programda beden eğitimi Salı'da; Cuma'da değil."), ("T – F – F – T", "Cuma 2. dersteki IT'yi görmeme."), ("F – T – F – T", "'My favourite day is Friday' cümlesini kaçırma.")],
+  "Her cümleyi konuşmadaki ya da programdaki bilgiyle karşılaştır.", "Konuşma: favori gün Cuma, bilgisayar sever. Program: Cuma English–IT, Salı PE–Science.", "T – T – F – T.",
+  g=V.tablo(["Day", "1st lesson", "2nd lesson"], [["Monday", "Maths", "Turkish"], ["Tuesday", "PE", "Science"], ["Wednesday", "Art", "Maths"], ["Thursday", "Music", "English"], ["Friday", "English", "IT"]], baslik="Kerem's Timetable · 5/C", renk=V.YESIL, punto=40),
+  cizim="Kerem'in haftalık programı: 5 gün × 2 ders.", uyaran="tablo", beceri="dinlenen metin + program ile D/Y")
 
-# 10
 T("K10 Hata bulma", "orta", "L1", kt="olumsuz",
-  kok="Read the conversation in the English lesson.\n\n**Which line does <u>NOT</u> fit the conversation?**",
+  kok="A student and the teacher talk in the English lesson. One of the student's lines is wrong.\n\n**Which line does <u>NOT</u> fit the conversation?**",
   dogru="II",
   celd=[("I", "'Can you repeat?' isteğine uygun."), ("III", "Harf harf söyleme isteğine uygun cevap."), ("IV", "Teşekküre uygun karşılık.")],
   ilke="Her satır önceki cümleye cevap olmalı.", veri="Öğretmen sözcüğü tekrar eder; Ayşe (II) 'It's half past nine.' der.",
@@ -116,7 +115,7 @@ T("K10 Hata bulma", "orta", "L1", kt="olumsuz",
 
 # 11
 T("K5 Çok sütunlu", "zor", "L2",
-  "Look at the timetable. Then read what two students say.\n<i>Ece:</i> On my favourite day, we have Art in the first lesson.\n<i>Yusuf:</i> I don't like the day with two Maths lessons.\n\n**Which days are they talking about?**",
+  "Ece and Yusuf are looking at their class timetable.\n<i>Ece:</i> On my favourite day, we have Art in the first lesson.\n<i>Yusuf:</i> I don't like the day with two Maths lessons.\n\n**According to the timetable, which days are Ece and Yusuf talking about?**",
   ["Wednesday", "Monday"],
   [(["Wednesday", "Thursday"], "Perşembe tek matematik; 'two Maths lessons' bilgisini atlama."),
    (["Tuesday", "Monday"], "Salı ilk ders müzik; Ece'yi yanlış bulma."),
@@ -131,8 +130,8 @@ T("K5 Çok sütunlu", "zor", "L2",
 
 # 12
 T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
-  kok="Look at the picture and listen to the teacher.\n<i>Ms. Demir:</i> Please put your schoolbags under your desks. Don't eat in the classroom. Now, look at the board.\n"
-  "Four students commented.\n<i>Ali:</i> The teacher is pointing at the board.\n<i>Elif:</i> The students can eat in the classroom.\n<i>Can:</i> Schoolbags go under the desks.\n<i>Defne:</i> The teacher is outside the classroom.\n\n**Whose comments are correct?**",
+  kok="The students come back to the classroom after the break.\n<i>Ms. Demir:</i> Please put your schoolbags under your desks. Don't eat in the classroom. Now, look at the board.\n"
+  "Four students commented.\n<i>Ali:</i> The teacher is pointing at the board.\n<i>Elif:</i> The students can eat in the classroom.\n<i>Can:</i> Schoolbags go under the desks.\n<i>Defne:</i> The teacher is outside the classroom.\n\n**According to the picture and Ms. Demir's words, whose comments are correct?**",
   dogru="Ali and Can",
   celd=[("Ali and Elif", "'Don't eat' yasağını kaçırma."), ("Can and Defne", "Resimdeki yeri yanlış okuma."), ("Ali, Elif and Can", "Elif'in yorumunu sınamama.")],
   ilke="Her yorumu konuşma ve resimle karşılaştır.", veri="Öğretmen tahtayı gösteriyor; yer sınıf; yemek yasak; çantalar sıranın altına.",
@@ -142,7 +141,7 @@ T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
 
 # 13
 T("K2 En uygun", "zor", "L4", uzun=True,
-  kok="In the Science lesson, your teacher speaks very fast. You don't understand the new word, and you want to hear it again.\n\n**What do you say to your teacher?**",
+  kok="In the Science lesson, your teacher speaks very fast. You don't understand the new word, and you want to hear it again.\n\n**Which sentence is the best to say to your teacher?**",
   dogru="Excuse me, teacher. Can you repeat the word, please? I didn't understand it.",
   celd=[("Excuse me, teacher. Can I go out, please? I want to drink some water.", "İzin isteme; tekrar isteği değil."),
         ("Good morning, teacher. Today is Monday, and we have Science and Maths.", "Selam ve bilgi; isteği karşılamaz."),
@@ -152,18 +151,16 @@ T("K2 En uygun", "zor", "L4", uzun=True,
 
 # 14
 T("K6 Eşleştirme", "orta", "L4",
-  "Four students talk about their favourite lessons.\n1. \"I love numbers and problems.\"\n2. \"I like singing songs and playing the guitar.\"\n3. \"I like painting pictures.\"\n4. \"I love running and playing football.\"\n"
-  "a) Music  b) PE  c) Maths  d) Art\n\n**Which of the following is correct?**",
+  "Four students talk about their favourite lessons on the school radio. The class timetable is on the classroom wall.\n1. \"My favourite lesson is on Monday at nine o'clock.\"\n2. \"I love the lesson on Tuesday at ten o'clock.\"\n3. \"My favourite is on Thursday at nine o'clock.\"\n4. \"I like the lesson on Friday at ten o'clock best.\"\n"
+  "a) Music  b) PE  c) Maths  d) Art\n\n**According to the timetable, which option matches the students with their favourite lessons?**",
   "1 – c, 2 – a, 3 – d, 4 – b",
-  [("1 – c, 2 – d, 3 – a, 4 – b", "Müzik ile resmi karıştırma."), ("1 – b, 2 – a, 3 – d, 4 – c", "Matematik ile beden eğitimini ters eşleme."),
-   ("1 – a, 2 – c, 3 – d, 4 – b", "'numbers' ve 'songs' ipuçlarını ters eşleme.")],
-  "Her konuşmadaki ipucu sözcüğü derse bağla.", "numbers → Maths, songs/guitar → Music, painting → Art, football → PE.", "1–c, 2–a, 3–d, 4–b.",
-  g=ikon_satiri(["hesap_makinesi", "gitar", "boya_paleti", "futbol_topu"], ["1", "2", "3", "4"]),
-  cizim="4 kart: hesap makinesi, gitar, boya paleti, futbol topu (1–4).", uyaran="resim", beceri="dersi ipucuyla eşleme")
+  [("1 – c, 2 – d, 3 – a, 4 – b", "Salı 10.00 ile Perşembe 9.00'ı karıştırma."), ("1 – b, 2 – a, 3 – d, 4 – c", "Pazartesi ile Cuma satırını karıştırma."), ("1 – c, 2 – a, 3 – b, 4 – d", "Perşembe ile Cuma'yı karıştırma.")],
+  "Her konuşmadaki gün ve saati programda bul, ders resmini adlandır.", "Mon 9 hesap makinesi (Maths), Tue 10 gitar (Music), Thu 9 palet (Art), Fri 10 top (PE).", "1–c, 2–a, 3–d, 4–b.",
+  g=V.tablo(["Time", "Mon", "Tue", "Wed", "Thu", "Fri"], [["9:00", "ikon:hesap_makinesi", "ikon:kitap_acik", "ikon:mikroskop", "ikon:boya_paleti", "ikon:kure"], ["10:00", "ikon:kure", "ikon:gitar", "ikon:bilgisayar", "ikon:kitap_acik", "ikon:futbol_topu"]], baslik="Class 5/A · Timetable", renk=V.MAVI, H=700),
+  cizim="Ders programı: 2 saat × 5 gün, ders resimleri; ders adı yazmaz.", uyaran="tablo", beceri="dinlediğini yorumlayıp ilişkilendirme")
 
-# 15
 T("K8 Boşluk doldurma", "kolay", "L2",
-  "Defne and Ece are texting about the timetable.\n\n**Which of the following completes Ece's message?**",
+  "Defne and Ece are texting about the next day's timetable.\n\n**Which message completes Ece's empty message on the screen?**",
   "We have Music and Science.",
   [("It's ten o'clock.", "Saat bildirir; 'What lessons' sorusunun cevabı değil."),
    ("I have a pencil and a ruler.", "Eşya bildirir; soruyla ilgisiz."),
@@ -175,7 +172,7 @@ T("K8 Boşluk doldurma", "kolay", "L2",
 
 # 16
 T("K3 Olumsuz kök", "kolay", "L1", kt="olumsuz",
-  kok="Before listening to a talk about classroom objects, look at the picture.\n\n**Which word will you <u>NOT</u> probably hear in the talk?**",
+  kok="The class is going to listen to a talk about the objects on a teacher's desk. The teacher shows a photo of the desk first.\n\n**Which word will the students probably <u>NOT</u> hear in the talk?**",
   dogru="ball",
   celd=[("ruler", "Resimde cetvel var."), ("schoolbag", "Resimde okul çantası var."), ("book", "Resimde kitap var.")],
   ilke="Dinleme öncesi resimdeki nesnelerden sözcük tahmin et.", veri="Masada kitap, cetvel, kalemlik; yerde okul çantası.", sonuc="Top resimde yok.",
@@ -184,8 +181,8 @@ T("K3 Olumsuz kök", "kolay", "L1", kt="olumsuz",
 
 # 17
 T("K1 Öncüllü", "zor", "L3",
-  "Listen to the school announcement.\n<i>Announcer:</i> Attention, students! Tomorrow is Tuesday. The Art lesson is not in the classroom. It's in the school garden at ten o'clock. Bring your paints and brushes. Don't forget your hats!\n\n"
-  "I. The Art lesson is on Tuesday.\nII. The students paint in the classroom.\nIII. The students need hats.\n\n**Which of the statements above are correct?**",
+  "On Monday afternoon, the students hear an announcement.\n<i>Announcer:</i> Attention, students! Tomorrow is Tuesday. The Art lesson is not in the classroom. It's in the school garden at ten o'clock. Bring your paints and brushes. Don't forget your hats!\n\n"
+  "I. The Art lesson is on Tuesday.\nII. The students paint in the classroom.\nIII. The students need hats.\n\n**Which statements about the announcement are correct?**",
   "I and III",
   [("I only", "Şapka bilgisini atlama."), ("II and III", "'not in the classroom' olumsuzunu kaçırma."), ("I, II and III", "Yer bilgisini yanlış anlama.")],
   "Duyurudaki gün, yer ve eşya bilgisini ayrı ayrı sına.", "Tuesday; school garden; paints, brushes, hats.", "I ve III doğru.",
@@ -195,7 +192,7 @@ T("K1 Öncüllü", "zor", "L3",
 
 # 18
 T("K7 Sıralama", "orta", "L2",
-  "The sentences of a classroom conversation are mixed up.\nI. Yes, of course. Here you are.\nII. Excuse me, Ali. Can I borrow your eraser?\nIII. You're welcome.\nIV. Thank you very much!\n\n**Which is the correct order?**",
+  "Elif needs an eraser in the Art lesson. The lines of her conversation with Ali are mixed up.\nI. Yes, of course. Here you are.\nII. Excuse me, Ali. Can I borrow your eraser?\nIII. You're welcome.\nIV. Thank you very much!\n\n**Which is the correct order of the conversation?**",
   "II – I – IV – III",
   [("I – II – IV – III", "Rica gelmeden vermek."), ("II – IV – I – III", "Teşekkürü vermeden önce koyma."), ("II – I – III – IV", "'You're welcome'ı teşekkürden önce koyma.")],
   "Rica → verme → teşekkür → karşılık sırası.", "II rica, I verme, IV teşekkür, III karşılık.", "II – I – IV – III.",
@@ -203,8 +200,8 @@ T("K7 Sıralama", "orta", "L2",
 
 # 19
 T("K9 D/Y dizisi", "zor", "L4", grafik=True,
-  kok="The chart shows how many students in 5/A forgot their things last week. Listen to the teacher's sentences.\n"
-  "1. \"Eight students forgot their rulers.\"\n2. \"More students forgot their pencils than their books.\"\n3. \"Erasers are the least forgotten things.\"\n4. \"Twenty students forgot something in total.\"\n\n**Which of the following shows True (T) and False (F) for the sentences in order?**",
+  kok="The teacher of 5/A draws a chart of the things students forgot last week and says four sentences about it.\n"
+  "1. \"Eight students forgot their rulers.\"\n2. \"More students forgot their pencils than their books.\"\n3. \"Erasers are the least forgotten things.\"\n4. \"Twenty students forgot something in total.\"\n\n**According to the chart, which option shows True (T) and False (F) for the teacher's sentences?**",
   dogru="F – T – T – T",
   celd=[("T – T – T – T", "Cetvel sütununu (6) 8 okuma."), ("F – T – F – T", "En küçük sütunu bulmama."), ("F – F – T – F", "Toplamı (6+8+4+2=20) hesaplamama.")],
   ilke="Her cümleyi grafikteki sayıyla sına; toplamı hesapla.", veri="Rulers 6, pencils 8, books 4, erasers 2.", sonuc="F – T – T – T.",
@@ -213,7 +210,7 @@ T("K9 D/Y dizisi", "zor", "L4", grafik=True,
 
 # 20
 T("K2 En uygun", "zor", "L1",
-  "You are going to listen to a dialogue between a teacher and a student. Look at the picture first. The girl is raising her hand.\n\n**What is the girl probably going to say?**",
+  "Before a listening activity, the students see a photo: in a classroom, a girl is raising her hand, and the teacher is looking at her.\n\n**What is the girl in the photo probably going to say?**",
   "Excuse me, can I answer the question?",
   [("Good night, see you tomorrow.", "Ders sırasında veda; resimle uyumsuz."), ("I'm from Germany.", "Konuyla ilgisiz."), ("Let's play football in the garden.", "Sınıf sahnesiyle uyumsuz.")],
   "Dinleme öncesi resimdeki eylemden (el kaldırma) konuşmayı tahmin et.", "Resim: sınıfta el kaldıran kız, tahtada soru işareti.", "Söz isteme cümlesi.",
@@ -223,14 +220,14 @@ T("K2 En uygun", "zor", "L1",
 
 # ---------------- OYSS
 O("kolay", "L3",
-  "Look at the clocks and listen to Ali.\n<i>Ali:</i> School starts at half past eight. We have lunch at twelve o'clock. School finishes at three o'clock.",
+  "Ali talks about his school day in a video for his e-pal.\n<i>Ali:</i> School starts at half past eight. We have lunch at twelve o'clock. School finishes at three o'clock.",
   [("Write the time school starts.", "half past eight (8.30)", 2, None),
    ("Write the time of lunch.", "twelve o'clock (12.00)", 2, None),
    ("Write the time school finishes.", "three o'clock (3.00)", 2, None)],
   "Konuşmadaki saatler saat kadranlarıyla eşleşir.",
   g=saatler([(8, 30), (12, 0), (3, 0)], ["start", "lunch", "finish"], H=560), cizim="Üç saat: 8.30, 12.00, 3.00.", uyaran="resim", beceri="saat dinleme")
 O("orta", "L2",
-  "Listen to Ms. Demir.\n<i>Ms. Demir:</i> Good morning! Today is Monday. We have Maths, then Science. Please open your books to page 12. Don't talk, and raise your hand to answer.",
+  "Ms. Demir starts the first lesson of the week.\n<i>Ms. Demir:</i> Good morning! Today is Monday. We have Maths, then Science. Please open your books to page 12. Don't talk, and raise your hand to answer.",
   [("Write the day and the two lessons.", "Monday; Maths and Science", 4, "Gün (Monday) doğru ama derslerden biri eksik ya da yanlış ise 2 puan; gün yanlış, iki ders (Maths, Science) doğru ise 2 puan."),
    ("Write two classroom rules from the talk.", "Don't talk. / Raise your hand to answer. / Open your books.", 4, "Konuşmadaki kurallardan (Don't talk / Raise your hand / Open your books) yalnız biri doğru yazılmışsa 2 puan.")],
   "Konuşmadan gün, ders ve kural bilgisi bulunur.",
@@ -238,21 +235,21 @@ O("orta", "L2",
           [kutu(0.72, 0.08, 0.255, 0.18, "Monday", kalin=True, maks=56)]),
   cizim="Sınıfta öğretmen masası yanında Ms. Demir; masada kitap ve hesap makinesi; 'Monday' etiketi.", uyaran="resim", beceri="öğretmen konuşmasından bilgi")
 O("orta", "L4",
-  "The chart shows the favourite school subjects of the students in 5/D.",
+  "The students of 5/D vote for their favourite school subjects, and the class president shows the results on a chart.",
   [("Write the most popular subject.", "Music", 2, None),
    ("Write the number of students who like Art best.", "five (5)", 2, None),
    ("Write your favourite subject and give a reason (1–2 sentences).", "My favourite subject is Science because I like experiments. (Ders 2 + gerekçe 2 puan.)", 4, "Ders adı doğru yazılmış ama 'because …' gerekçesi yoksa 2 puan; gerekçe var ama ders adı bir ders değilse 2 puan.")],
   "Grafikten bilgi ve kişisel görüş.", g=cubuk([5, 10, 8, 3], ["boya_paleti", "gitar", "mikroskop", "hesap_makinesi"], ["Art", "Music", "Science", "Maths"], 10, 5),
   cizim="5/D sevilen ders grafiği: Art 5, Music 10, Science 8, Maths 3.", uyaran="grafik", beceri="grafik ve görüş")
 O("zor", "L1",
-  "You are going to listen to a talk about a classroom. Before listening, look at the picture.",
+  "Before a listening activity about a classroom, the teacher shows the class a photo of a classroom.",
   [("Write the names of three objects in the picture.", "globe, computer, schoolbag, board, desk (her doğru sözcük 1 puan, en çok 3)", 3, "Resimdeki nesnelerden (globe, computer, schoolbag, board, desk) her doğru yazılan 1 puan; yazımda tek harf hatası olan sözcük 1 puan alır."),
    ("Write one question you can ask about the classroom.", "Where is the globe? / What is on the desk? / Is there a computer?", 3, "Sınıftaki bir nesneyi soran soru anlaşılır ama soru yapısı bozuksa (ör. 'Where globe?') 1 puan.")],
   "Dinleme öncesi resimden sözcük ve soru üretme.",
   g=sahne(dict(bg="ap_sinif", masa=[(0.3, 0.68, 0.45)], nesneler=[("kure", 0.42, 0.685, 0.22), ("bilgisayar", 0.62, 0.685, 0.2), ("okul_cantasi", 0.88, 0.97, 0.28), ("akilli_tahta", 0.5, 0.3, 0.25, "merkez")])),
   cizim="Sınıfta masa üzerinde küre ve bilgisayar, yerde çanta, duvarda akıllı tahta.", uyaran="resim", beceri="dinleme öncesi hazırlık")
 O("zor", "L4",
-  "Listen to Yusuf.\n<i>Yusuf:</i> My favourite day is Thursday. We have IT and English. I don't like Mondays because we have two Maths lessons.",
+  "Yusuf talks about his week in the English club.\n<i>Yusuf:</i> My favourite day is Thursday. We have IT and English. I don't like Mondays because we have two Maths lessons.",
   [("Write Yusuf's favourite day and the reason.", "Thursday, because they have IT and English.", 4, "Gün (Thursday) doğru, gerekçede IT ve English'ten yalnız biri ya da hiçbiri yoksa 2 puan."),
    ("Write about your favourite school day (2–3 sentences).", "My favourite day is Friday. We have PE and Music. I love playing football. (Gün 2 + dersler 2 + dil 2.)", 6, "Gün ve o günün dersleri yazılmış ama 'We have' yapısında ya da gün adında hata varsa 4 puan; yalnız gün adı yazılmışsa 2 puan.")],
   "Dinlenen modeli kendine uyarlama.", uyaran="dinleme metni", beceri="dinlediğini kendine uyarlama")
