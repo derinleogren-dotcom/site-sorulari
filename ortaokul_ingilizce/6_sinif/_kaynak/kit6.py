@@ -358,6 +358,19 @@ def TBY(kod, islemler, ek=(), numara=None):
     return fn
 
 
+def TBX(kod, degis=None, ogeler=(), ek_ham=()):
+    """Tema 1 havuz sahnesini sahne tanımından yeniden çizer; degis ile anahtarlar (nesneler, kisiler…) değiştirilir,
+    ek_ham ile üstüne çizim eklenir (havada kalan nesneyi ele almak, levha/tabela eklemek için)."""
+    g, sp = _spec(kod)
+    sp = dict(sp); sp.update(degis or {})
+    if ek_ham: sp["ham"] = list(sp.get("ham", [])) + list(ek_ham)
+    W, H = sp.get("_boyut", (1600, 1000))
+    if "_boyut" not in sp and sp.get("tur") == "panel":
+        W, H = (1600, 1200) if sp.get("satir", 1) == 2 else ((1800, 700) if sp["sutun"] >= 3 else (1600, 800))
+    f_ = SC(sp, list(ogeler), boyut=(W, H)); f_.kaynak = "havuz sahnesi + kod:" + kod
+    return f_
+
+
 def AFIS_SATIR(baslik, satirlar, punto=60):
     """Havuzdaki afis() düzeni (1200×1400): başlık bandı + 4 ikonlu satır."""
     return [("baslik", (0.08, 0.03, 0.84, 0.13), baslik, {"punto": 84})] + \

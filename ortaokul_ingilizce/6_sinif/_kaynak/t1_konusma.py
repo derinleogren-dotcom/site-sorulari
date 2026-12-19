@@ -17,7 +17,7 @@ Q("S4", "K10 Seçim konuşması", "orta",
    ("Please give me your sandwiches.", "Uygunsuz."),
    ("My favourite colour is blue.", "İlgisiz.")],
   "Seçim konuşması vaat ve gerekçe içerir.", "Ali tahta önünde, duvarda seçim afişi.", "Vaat cümlesi.",
-  g=TB("ING6_T1S_G02", ["______"]), uzun=True, tarif="Ali'nin seçim konuşması.", beceri="ikna edici konuşma")
+  g=TBY("ING6_T1S_G02", [("baslik", (0.36, 0.08, 0.28, 0.07), "VOTE FOR ALI!", {"punto": 40}), ("metin", (0.385, 0.36, 0.23, 0.1), ["Class President 6B", "Vote on Friday!"], {"punto": 30, "aralik": 1.3})], ek=[balon(0.02, 0.04, 0.31, 0.18, "______")]), uzun=True, tarif="Ali'nin seçim konuşması.", beceri="ikna edici konuşma")
 # 3
 Q("S2", "K2 Saat sorma", "kolay",
   "Can asks Zeynep the time. Look at the clock.\n\n**What does Zeynep say?**",
@@ -35,7 +35,7 @@ Q("S3", "K6 Rol kartı", "orta",
    ("\"I water the plants every morning.\"", "Sulama-saksı kartı."),
    ("\"I put up the flags and balloons for celebrations.\"", "Bayrak-balon kartı.")],
   "Kart ikonları konuşmanın içeriğini belirler.", "Kartlar: çöp-süpürge, kitap-zil, sulama-saksı, bayrak-balon.", "Temizlik cümlesi.",
-  g=TB("ING6_T1S_G04"), uzun=True, tarif="4 rol kartı.", beceri="rolünü anlatma")
+  g=TBY("ING6_T1S_G04", [("baslik", (0.03 + 0.38 * 0.45 + c * 0.49, 0.04 + 0.08 * 0.42 + r_ * 0.48, 0.18, 0.0672), ad, {"punto": 40, "temiz": True}) for (c, r_), ad in zip([(0, 0), (1, 0), (0, 1), (1, 1)], ["Emre", "Zeynep", "Can", "Defne"])] + [("metin", (0.03 + 0.38 * 0.45 + c * 0.49, 0.04 + 0.56 * 0.42 + r_ * 0.48, 0.56 * 0.45, 0.17), [t], {"punto": 36}) for (c, r_), t in zip([(0, 0), (1, 0), (0, 1), (1, 1)], ["Cleaning monitor", "Library monitor", "Plant monitor", "Celebration helper"])]), uzun=True, tarif="4 rol kartı.", beceri="rolünü anlatma")
 # 5
 Q("S5", "K6 Mesaj ↔ yanıt", "orta",
   "Defne is texting her friend about her routine.\n\n**Which message completes the conversation?**",
@@ -71,7 +71,7 @@ Q("S5", "K2 Bilgi boşluğu", "zor",
    ("What time is it?", "İlgisiz."),
    ("Do you like Defne?", "Bilgi boşluğunu kapatmaz.")],
   "Bilgi boşluğu etkinliğinde eksik bilgi soruyla istenir.", "A kartında Defne'nin görevi boş.", "What does Defne do…?",
-  g=TB("ING6_T1S_G08"), tarif="A ve B bilgi kartları.", beceri="bilgi isteme")
+  g=TBY("ING6_T1S_G08", [("baslik", (x, 0.06, 0.43, 0.12), t, {"punto": 44}) for x, t in [(0.04, "Card A · Ece"), (0.53, "Card B · Kerem")]], ek=[kutu(x + 0.152, 0.25 + i * 0.17, 0.075, 0.1, ad, kalin=True, maks=34, ic=0.04) for x in (0.04, 0.53) for i, ad in enumerate(["Ali", "Elif", "Can", "Defne"])]), tarif="A ve B bilgi kartları.", beceri="bilgi isteme")
 # 9
 Q("S1", "K1 Hazırlık", "kolay",
   "Ali meets Defne at the school door. Look at Ali's thought bubble.\n\n**What is Ali going to talk about?**",
@@ -98,7 +98,7 @@ Q("S3", "K2 Röportaj", "orta",
    ("Is the sky blue?", "İlgisiz."),
    ("Do you like my camera?", "Röportaj amacına uymaz.")],
   "Röportaj sorusu kişinin işi/rutini hakkındadır.", "Kamera, temizlik görevlisi.", "İş saati sorusu.",
-  g=TB("ING6_T1S_G11", ["______", "At seven o'clock."]), tarif="Zeynep röportaj yapıyor.", beceri="soru sorma")
+  g=TBX("ING6_T1S_G11", dict(nesneler=[("kamera", 0.318, 0.745, 0.06, "merkez"), ("supurge", 0.7525, 0.785, 0.4, "merkez", -22.3)]), [balon(0.03, 0.04, 0.36, 0.2, "______"), balon(0.61, 0.04, 0.36, 0.2, "At seven o'clock.")]), tarif="Zeynep röportaj yapıyor.", beceri="soru sorma")
 # 12
 Q("S3", "K7 Diyalog sıralama", "zor",
   "Emre is talking to his teacher in the classroom. The lines of the dialogue are mixed.\n\n(1) \"Good morning, Mr Demir!\"\n(2) \"Can you give out the books, please?\"\n(3) \"Thank you, Emre. Well done!\"\n(4) \"Sure. Here you are.\"\n\n**Which is the correct order of the dialogue?**",
@@ -125,7 +125,7 @@ Q("S5", "K2 Tercih", "orta",
    ("I want to go home now.", "Kulüp tercihi yok."),
    ("Painting is a fruit.", "Anlamsız.")],
   "Tercih bildirme + bilgi isteme.", "Satranç, gitar, resim masaları.", "Kulübe katılma isteği.",
-  g=TB("ING6_T1S_G14", ["______"]), tarif="Kulüp tanıtım standları.", beceri="tercih bildirme")
+  g=TBX("ING6_T1S_G14", ogeler=[balon(0.58, 0.04, 0.36, 0.18, "______")] + [kutu(0.09 + i * 0.31, 0.755, 0.22, 0.07, t, kalin=True, maks=34) for i, t in enumerate(["CHESS CLUB", "MUSIC CLUB", "ART CLUB"])], ek_ham=[lambda W, H: "".join(K.rect((0.09 + i * 0.31) * W, 0.755 * H, 0.22 * W, 0.07 * H, "#FFFFFF", rx=8, sw=2.5) for i in range(3))]), tarif="Kulüp tanıtım standları.", beceri="tercih bildirme")
 # 15
 Q("S6", "K13 Anlatım", "orta",
   "Emre is talking to his grandfather at home about his school day.\n\n**Which sentence is Emre most probably saying?**",
