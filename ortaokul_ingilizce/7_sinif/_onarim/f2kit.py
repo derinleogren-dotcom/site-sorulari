@@ -181,7 +181,7 @@ def belge(yol, baslik, govde, ust=None, renk=None, boy=34, avatar_ad=None, ikonl
     gen = W - 260
     ik = 190 if ikonlar else 0
     hg = yukseklik(govde, boy, gen - ik)
-    H = 200 + hg + (60 if ust else 0) + (70 if alt else 0) + 20
+    H = 200 + hg + (60 if ust else 0) + (70 if alt else 0) + 50
     svg, Y = [], Yazi()
     svg.append(rect(30, 30, W - 60, H - 60, kagit, rx=20, sw=4))
     svg.append(rect(30, 30, 22, H - 60, renk, sw=0.01))
