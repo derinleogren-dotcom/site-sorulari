@@ -64,7 +64,8 @@ class Tuval:
     def poly(self, pts, fill=None, line=None, sw=3):
         self.d.polygon([(x * Z, y * Z) for x, y in pts], fill=fill, outline=line, width=int(sw * Z) if line else 0)
 
-    def font(self, s, b=False):
+    def font(self, s, b=False, dv=False):
+        if dv: return ImageFont.truetype(FD if b else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", max(8, int(s * Z)))
         return ImageFont.truetype(FB if b else F, max(8, int(s * Z)))
 
     def _sar(self, metin, f, gen):
@@ -80,9 +81,9 @@ class Tuval:
 
     def text(self, x, y, w, h, metin, size=40, b=False, color=INK, hiza="l", dikey="m", aralik=1.22, enaz=14):
         """Kutuya sar ve sığdır (punto küçülerek). Döndürür: kullanılan punto."""
-        s = size
+        s = size; dv = any(0x2190 <= ord(c) <= 0x2BFF for c in str(metin))
         while True:
-            f = self.font(s, b); sat = self._sar(metin, f, w)
+            f = self.font(s, b, dv); sat = self._sar(metin, f, w)
             if (len(sat) * s * aralik <= h and all(self.d.textlength(t, font=f) <= w * Z + 1 for t in sat)) or s <= enaz: break
             s -= 1
         lh = s * aralik; top = y + (h - lh * len(sat)) / 2 if dikey == "m" else (y if dikey == "u" else y + h - lh * len(sat))
