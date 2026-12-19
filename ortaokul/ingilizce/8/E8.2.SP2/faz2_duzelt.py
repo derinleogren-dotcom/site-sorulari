@@ -1,0 +1,51 @@
+# E8.2.SP2 · 2. aşama
+from kart8 import *
+from faz2 import sec
+
+T = {
+ 1: dict(kok="For a poster about healthy mornings, Kerem drew his school-day morning as a timeline with times.\n\n**Which sentence describes Kerem's routine correctly, according to the timeline?**",
+         g=lambda GD, n: akis(GD, n, ["7:00", "7:15", "7:30", "8:00"], baslik="Kerem's school-day morning", ikonlar=["yatak_yan", "dis_fircasi", "ekmek", "okul_servisi"]),
+         cizim="Kerem'in sabah zaman şeridi: 7.00 kalkış, 7.15 diş, 7.30 kahvaltı, 8.00 servis.", uyaran="şema"),
+ 2: dict(kok="In the evening, Ayşe calls Emre while he is in his room. There are lots of books on his desk.\n<i>Ayşe:</i> What do you usually do in the evenings, Emre?\n\n**According to the picture, what is Emre's best answer?**"),
+ 3: dict(kok="Zeynep is showing her afternoon on a timeline, but one picture is missing. She explains it to her class:\n\"I come home at four. At five I ______. Then I walk my dog at six and have dinner at seven.\"\n\n**Which phrase best completes the missing part of Zeynep's timeline?**",
+         g=lambda GD, n: akis(GD, n, ["4:00", "5:00  ?", "6:00", "7:00"], baslik="Zeynep's afternoon", ikonlar=["mustakil_ev", None, "kopek", "yemek_sofrasi"], renk="yesil"),
+         cizim="Zeynep'in öğleden sonra şeridi: 4 ev, 5 boş (?), 6 köpek, 7 akşam yemeği.", uyaran="şema"),
+ 4: dict(kok="On a radio programme about teenagers' days, Ali describes his school days: \"On school days I wake up at 6:30. I have a quick breakfast and catch the bus at 7:15. School finishes at 3:30. In the evening I help my dad in his shop.\"\nI. Ali gets up before seven on school days.\nII. Ali has a long breakfast.\nIII. Ali works with his father in the evening.\n\n**Which of the statements are true according to Ali's description?**"),
+ 5: dict(kok="In a health lesson, Defne recorded how many hours she spends on four activities on a school day and made a graph.\n\n**Which of the following is correct according to Defne's graph?**",
+         g=lambda GD, n: cubuk(GD, n, "Defne's school day: hours for each activity", ["school", "sleeping", "homework", "TV"], [9, 8, 2, 1], 10, 1, y_adi="Hours", ikonlar=["i:okul", "i:yatak_yan", "i:kitap_yigini", "i:televizyon"], renk="mor"),
+         cizim="Başlıklı sütun grafiği (saat): school 9, sleeping 8, homework 2, TV 1.", uyaran="grafik"),
+ 6: dict(kok="Yusuf's mum took two photos of him at the same time of day: Picture I on a school day and Picture II on a Saturday.\n\n**Which sentence describes the two pictures correctly?**"),
+ 7: dict(kok="Ece made a timeline of her evening, and she wrote four sentences about it, but the sentences are mixed up.\na) After that, I have a shower.\nb) First, I have dinner with my family.\nc) Finally, I read a book and go to sleep.\nd) Then, I watch TV for half an hour.\n\n**Which order of the sentences matches Ece's timeline?**",
+         g=lambda GD, n: akis(GD, n, ["7:00", "8:00", "8:30", "9:30"], baslik="Ece's evening", ikonlar=["corba_kase", "televizyon", "havlu", "kitap_acik"], renk="turuncu"),
+         cizim="Ece'nin akşam şeridi: 7 yemek, 8 TV, 8.30 duş, 9.30 kitap.", uyaran="şema"),
+ 8: dict(kok="Can wants to play basketball with Ali this week, so he sends him a message. Ali's weekly planner is on the screen next to the chat.\n\n**Which of the following is correct according to the chat and the planner?**",
+         g=lambda GD, n: telefon(GD, n, "Can", [("sol", "Are you free on Tuesday afternoon? Let's play basketball.", "13:05"), ("sag", "Sorry, I have piano lessons on Tuesday and Thursday afternoons.", "13:09"),
+                                                ("sag", "What about Wednesday?", "13:09")], avatar_ad="can", not_=("Ali's planner", "Tue: piano 3–5 p.m.\nWed: free\nThu: piano 3–5 p.m."), W=1100),
+         cizim="Can–Ali sohbeti ve Ali'nin planlayıcısı: salı ve perşembe piyano, çarşamba boş.", uyaran="ekran"),
+ 9: dict(kok="In the English class, the teacher asks the students about their evenings.\n<i>Teacher:</i> What do you usually do after dinner, Elif?\n<i>Elif:</i> I usually help my mum. I wash the dishes and then I relax.\n\n**Which of the pictures A–D shows what Elif does first after dinner?**"),
+ 10: dict(kok="Kerem prepared a timeline of his school day for a class display, and his friends wrote sentences about it.\n\n**Which sentence is NOT correct according to Kerem's timeline?**",
+          g=lambda GD, n: akis(GD, n, ["6:30 a.m.", "12:00 noon", "4:00 p.m.", "10:00 p.m."], baslik="Kerem's school day", ikonlar=["yatak_yan", "sandvic", "futbol_topu", "yatak_yan"], renk="lacivert"),
+          cizim="Kerem'in günü: 6.30 kalkış, 12.00 öğle yemeği, 16.00 futbol, 22.00 yatış.", uyaran="şema"),
+ 11: dict(kok="Zeynep spends her Sunday mornings with her grandpa in the village, and she is telling her friends about it. Her words are in the speech bubble.\n\n**Which sentence completes Zeynep's speech bubble?**"),
+ 12: dict(kok="On the first day of school, the class teacher talks to Defne in the schoolyard. Defne's answer is in the speech bubble.\n\n**Which question does the teacher ask Defne in the picture?**"),
+ 13: dict(kok="Students are writing sentences about their lunchtime for a school brochure. The teacher wants a sentence with a time, a place AND people.\n\n**Which sentence gives a full description of a daily activity with time, place AND company?**"),
+ 14: dict(kok="Mert wrote a sentence about his brother's morning for his homework, but two verbs are missing:\n\"Every morning, my brother ______ up at seven and ______ his face.\"\n\n**Which pair completes Mert's sentence?**"),
+ 15: dict(kok="Selin introduces herself in a short video for her new class: \"I'm a night owl. I usually stay up late and read comics. In the morning, my mum has to wake me up three times!\"\n\n**Which of the following is NOT true about Selin, according to her video?**"),
+ 16: dict(kok="The students in 8/C prepared question–answer cards about daily routines, but one card is wrong.\n\n**Which question–answer pair is NOT correct?**"),
+ 17: dict(kok="A student wrote about his father's job for the school newspaper:\n\"My dad is a baker. He gets up at four in the morning and goes to the bakery. He makes bread until nine. Then he sells it to the people in our neighbourhood. He comes home at three and has a short nap.\"\n\n**According to the article, what does the writer's dad do at nine?**"),
+ 18: dict(kok="After the first lesson, Kerem asks Ece about her Mondays.\n<i>Kerem:</i> Do you have a busy day on Mondays, Ece?\n<i>Ece:</i> (1) ______\n<i>Kerem:</i> What do you do after school?\n<i>Ece:</i> (2) ______\n\n**Which of the following completes the dialogue?**"),
+ 19: dict(kok="Emre's sister writes about his bedtime in her diary, but one word is missing:\n\"Emre ______ goes to bed after midnight. He goes to bed at ten every night.\"\n\n**Which word completes the diary entry?**"),
+ 20: dict(kok="Your new pen friend from Canada asks you a question in her first e-mail: \"What is a typical school day like for you?\"\n\n**Which answer is the best description of a typical school day?**"),
+}
+
+O = {
+ 1: dict(kok="Ayşe's little brother drew her Saturday morning as a timeline with times.",
+         g=lambda GD, n: akis(GD, n, ["9:00", "9:30", "10:00", "11:00"], baslik="Ayşe's Saturday morning", ikonlar=["yatak_yan", "yumurta", "bisiklet", "balonlar"], renk="mor"),
+         cizim="Ayşe'nin cumartesi sabahı: 9 kalkış, 9.30 kahvaltı, 10 bisiklet, 11 doğum günü partisi.", uyaran="şema"),
+ 2: dict(kok="Two photos from the family album show Can at 7 p.m.: one on a weekday and one on a Sunday."),
+ 3: dict(kok="Melis wrote about her day for the school magazine:\n\"I'm a vet's daughter, so my day starts early. I get up at six and feed our animals. Then I go to school. After school, I help my mum at the clinic. In the evening, I do my homework and call my best friend.\""),
+ 4: dict(kok="Kerem made a timeline of his afternoon for his English notebook, but one picture is missing.",
+         g=lambda GD, n: akis(GD, n, ["3:00", "4:00  ?", "5:00", "6:00"], baslik="Kerem's afternoon", ikonlar=["okul_cantasi", None, "gitar", "kalem"], renk="kirmizi"),
+         cizim="Kerem'in öğleden sonra şeridi: 3 eve dönüş, 4 boş (?), 5 gitar, 6 ödev.", uyaran="şema"),
+ 5: dict(kok="On an exchange website, a Turkish teenager and a British teenager describe a school day.\nOğuz (Türkiye): \"School starts at 8:30. We have lunch at school. I get home at 3:30.\"\nTom (UK): \"School starts at 9:00. I take a packed lunch. I get home at 4:00.\""),
+}
