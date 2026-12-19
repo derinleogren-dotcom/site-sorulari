@@ -27,7 +27,8 @@ Q("L2", "K1 Öncüllü", "orta",
    ("I and III", "Emre'nin satırında sulama çarpılı."),
    ("I, II and III", "III yanlış; Emre bitki sulamıyor.")],
   "Tablo satır satır okunur; tik = görev var.", "Ali: süpürge ✓, kitap ✓; Zeynep: sulama ✓; Emre: çöp ✓, kitap ✓; Defne: süpürge ✓, sulama ✓.", "I ve II doğru.",
-  g=TB("ING6_T1L_G03"), uyaran="tablo", tarif="4 öğrenci × 4 görev tik/çarpı çizelgesi.", beceri="dinlenen bilgiyi tabloyla doğrulama")
+  g=TBX("ING6_T1L_G03", ogeler=[kutu(0.04 + 0.184 * 0.5, 0.04 + (r + 1.5) * 0.184 - 0.03, 0.184 * 0.47, 0.06, a, kalin=True, maks=30) for r, a in enumerate(["Ali", "Zeynep", "Emre", "Defne"])],
+      ek_ham=[lambda W, H: "".join(K.rect(0.04 * W + 5, (0.04 + (r + 1) * 0.184) * H + 4, 0.184 * W - 10, 0.184 * H - 8, "#FFFFFF", sw=0.01) + K.ikon(k + "_on_duz")((0.04 + 0.184 * 0.27) * W, (0.04 + (r + 1.5) * 0.184) * H, 0.13 * H) for r, k in enumerate(["ali", "zeynep", "emre", "defne"]))]), uyaran="tablo", tarif="4 öğrenci × 4 görev tik/çarpı çizelgesi.", beceri="dinlenen bilgiyi tabloyla doğrulama")
 
 Q("L3", "K7 Sıralama", "orta",
   "Emre is talking about his school day. Look at his day.\n\nEmre: \"I get on the school bus at ______. The bell rings at half past eight. I have lunch at half past twelve. At three o'clock I read a book in the library and at four I play football.\"\n\n**Which time completes Emre's sentence?**",
@@ -108,7 +109,7 @@ Q("L2", "K6 Eşleştirme", "orta",
    ("I and IV", "IV Zeynep'in kitap görevi."),
    ("III and IV", "IV Can'ın değil Zeynep'in görevi.")],
   "Her kişi kendi görev nesnesiyle eşleşir.", "I sulama, II süpürme, III çöp, IV kitap.", "Can → II, Emre → III.",
-  g=TB("ING6_T1L_G12", ["I", "II", "III", "IV"]), tarif="4 panel: sulama, süpürme, çöp, kitap.", beceri="kişi ↔ görev eşleme")
+  g=SC(dict(tur="panel", sutun=2, satir=2, paneller=[GOREV("sula", "elif"), GOREV("supur", "can"), GOREV("cop", "emre", "ap_okul_bahce"), GOREV("kitap", "zeynep", alici="ali")]), [bant(2, 2, 0.12, ["I", "II", "III", "IV"])]), tarif="4 panel: sulama, süpürme, çöp, kitap.", beceri="kişi ↔ görev eşleme")
 
 Q("L3", "K8 Boşluk doldurma", "orta",
   "Ali is in the school library. Zeynep is the library monitor today.\n\n**Which of the following completes Zeynep's answer?**",
@@ -193,10 +194,7 @@ OY("L2", "OYSS (görselli)", "kolay",
    [P("**Write** the names under the pictures I–IV.", "I Zeynep, II Elif, III Emre, IV Can.", 4, "Her doğru ad 1 puan."),
     P("**Write** one sentence about Zeynep's task.", "Zeynep gives out the books (every day).", 2, "Fiil 3. tekil -s eki eksikse 1 puan.")],
    "Dinlenen görev cümleleri resimlerle eşlenir.", g=SC(dict(tur="panel", sutun=2, satir=2, paneller=[
-      dict(bg="ap_okul_bahce", kisiler=[("zeynep", "yan_egilmis", 0.35, 0.6)], nesneler=[("kitap_yigini", 0.65, 0.97, 0.18)]),
-      dict(bg="ap_sinif", kisiler=[("elif", "yan_duz", 0.35, 0.6)], nesneler=[("saksi_bitki", 0.62, 0.97, 0.25), ("sulama_kabi", 0.8, 0.97, 0.14)]),
-      dict(bg="ap_okul_bahce", kisiler=[("emre", "yan_egilmis", 0.35, 0.6)], nesneler=[("cop_torbasi", 0.65, 0.97, 0.2)]),
-      dict(bg="ap_sinif", kisiler=[("can", "yan_duz", 0.35, 0.6)], nesneler=[("supurge_cocuk", 0.6, 0.97, 0.45)])]), [bant(2, 2, 0.12, ["I", "II", "III", "IV"])]), tarif="4 panel: Zeynep kitaplar, Elif saksı, Emre çöp torbası, Can süpürge.", beceri="dinlenen görevi resimle eşleme")
+      GOREV("kitap", "zeynep", "ap_kutuphane", x=0.32, alici="defne"), GOREV("sula", "elif", "ap_okul_bahce", x=0.34), GOREV("cop", "emre", kutu_ad="cop_kutusu_sinif", x=0.33), GOREV("supur", "can", x=0.4)]), [bant(2, 2, 0.12, ["I", "II", "III", "IV"])]), tarif="4 panel: Zeynep kitaplar, Elif saksı, Emre çöp torbası, Can süpürge.", beceri="dinlenen görevi resimle eşleme")
 
 OY("L3", "OYSS (görselli)", "orta",
    "Look at Emre's school day and listen to him.\n\"I get on the school bus at half past seven. The bell rings at half past eight. I have lunch at half past twelve. After school, I read a book at three and I play football at four.\"",

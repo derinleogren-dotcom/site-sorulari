@@ -8,7 +8,7 @@ Q("S2", "K2 İzin isteme", "kolay",
    ("Where do you live?", "İlgisiz."),
    ("I don't like rulers.", "Rica yok.")],
   "Ödünç isteme kalıbı.", "Ali'nin cetveli yok.", "Can I borrow…?",
-  g=SC(dict(bg="ap_sinif", masa=[(0.15, 0.66, 0.7)], kisiler=[("ali", "yan_oturan", 0.2, 0.56), ("elif", "yan_oturan", 0.8, 0.56, True)], nesneler=[("cetvel", 0.7, 0.665, 0.03)], balon=[(0.03, 0.03, 0.4, 0.2, 0.22, 0.3)]),
+  g=SC(dict(bg="ap_sinif", masa=[(0.27, 0.66, 0.46)], kisiler=[("ali", "yan_oturan", 0.2, 0.56), ("elif", "yan_oturan", 0.8, 0.56, True)], nesneler=[("kitap_acik", 0.4, 0.665, 0.06), ("cetvel", 0.62, 0.665, 0.03)], balon=[(0.03, 0.03, 0.4, 0.2, 0.22, 0.3)]),
        [balon(0.03, 0.03, 0.4, 0.2, "______")]), tarif="Ali Elif'ten cetvel istiyor.", beceri="ödünç isteme")
 # 2
 Q("S2", "K2 Anlamadığını söyleme", "kolay",
@@ -63,7 +63,7 @@ Q("S3", "K7 Diyalog sıralama", "orta",
    ("2 – 4 – 1 – 3", "Cevap önce gelir."),
    ("2 – 1 – 3 – 4", "Teşekkür sonda.")],
   "Soru → cevap → tepki → teşekkür.", "Diyalog akışı.", "2-1-4-3.",
-  g=SC(dict(bg="ap_sinif", kisiler=[("ece", "yan_duz", 0.3, 0.55), ("ayse", "yan_duz", 0.7, 0.55, True)], nesneler=[("mikroskop", 0.5, 0.97, 0.18)])), tarif="Ece ve Ayşe konuşuyor.", beceri="diyalog düzenleme")
+  g=SC(dict(bg="ap_sinif", masa=[(0.4, 0.7, 0.2)], kisiler=[("ece", "yan_duz", 0.3, 0.55), ("ayse", "yan_duz", 0.7, 0.55, True)], nesneler=[("mikroskop", 0.5, 0.705, 0.17)])), tarif="Ece ve Ayşe konuşuyor.", beceri="diyalog düzenleme")
 # 8
 Q("S2", "K8 Model", "orta",
   "Read the model dialogue.\n\nA: \"How often do you go to the library?\"\nB: \"______\"\n\n**Which completes it?**",
@@ -122,7 +122,7 @@ Q("S6", "K2 Yansıtma", "orta",
    ("Thank you for listening.", "Kapanış."),
    ("My name is Ayşe.", "Tanıtım.")],
   "Yansıtma: değerlendirme + hedef.", "next time.", "Yansıtma cümlesi.",
-  g=SC(dict(bg="ap_sinif", kisiler=[("ayse", "on_duz", 0.5, 0.62)], nesneler=[("projeksiyon", 0.85, 0.3, 0.12, "merkez")])), uzun=True, tarif="Ayşe sunum sonrası.", beceri="yansıtma")
+  g=SC(dict(bg="ap_sinif", kisiler=[("ayse", "on_duz", 0.5, 0.62)], nesneler=[("projeksiyon", 0.85, 0.045, 0.12, "ust")], ham=[PERDE(0.3, 0.07, 0.38, 0.25)])), uzun=True, tarif="Ayşe sunum sonrası.", beceri="yansıtma")
 # 14
 Q("S2", "K2 Kibar rica", "orta",
   "Yusuf wants to open the window in class.\n\n**What does he say to the teacher?**",

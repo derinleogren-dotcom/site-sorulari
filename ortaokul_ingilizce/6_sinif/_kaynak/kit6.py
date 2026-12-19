@@ -390,3 +390,110 @@ def _kisi_guvenli(ad, poz, x, y, h, ayna=False):
                 print(f"  ! {ad}_{poz} yok → {ad}_{p}"); poz = p; break
     return _kisi0(ad, poz, x, y, h, ayna)
 K.kisi = _kisi_guvenli
+
+
+def AD_ETIKET(liste, w=0.11, h=0.06, maks=34):
+    """İsim etiketi: [(ad, cx, cy)] → (ek_ham listesi, kutu öğeleri). Kişilerin kim olduğunu görselde yazar."""
+    ham = lambda W, H: "".join(K.rect((cx - w / 2) * W, (cy - h / 2) * H, w * W, h * H, "#FFFFFF", rx=10, sw=2.5) for _, cx, cy in liste)
+    og = [kutu(cx - w / 2, cy - h / 2, w, h, ad, kalin=True, maks=maks) for ad, cx, cy in liste]
+    return [ham], og
+
+
+def ASKILIK(x0, x1, y_ust, y_zemin, renk="#8A8F98"):
+    """Ayaklı elbise askılığı (havada asılı kıyafet yerine): iki dikme + üst çubuk."""
+    def f(W, H):
+        o = []
+        for x in (x0, x1):
+            o.append(K.rect(x * W - 6, y_ust * H, 12, (y_zemin - y_ust) * H, renk, rx=4, sw=2))
+            o.append(K.rect(x * W - 40, y_zemin * H - 10, 80, 14, renk, rx=6, sw=2))
+        o.append(K.rect(x0 * W - 14, y_ust * H - 8, (x1 - x0) * W + 28, 16, renk, rx=7, sw=2))
+        return "".join(o)
+    return f
+
+
+def SU_DAMLASI(noktalar, r=0.008, renk="#6FB7E8"):
+    """Sulama kabından akan su damlaları: [(x, y)] oranları."""
+    return lambda W, H: "".join(K.circle(x * W, y * H, r * H, renk, sw=1.5) for x, y in noktalar)
+
+
+def GOREV(tur, ad, bg="ap_sinif", x=0.3, h=0.6, kutu_ad="cop_kutusu", alici="ali"):
+    """Eylemi gerçekten yapılan görev paneli (nesne elde): sula / supur / cop / kitap. Panel sahne tanımı döner."""
+    el_x, el_y = x - 0.008, 0.97 - 0.32 * h            # yan_egilmis: eller diz hizasında
+    if tur == "sula":
+        return dict(bg=bg, kisiler=[(ad, "yan_egilmis", x, h)], nesneler=[("saksi", x + 0.24, 0.97, 0.22)],
+                    ham=[lambda W, H: K.nesne("sulama_kabi", (el_x + 0.03) * W, el_y * H, h=0.12 * H, capa="merkez", aci=22),
+                         SU_DAMLASI([(x + 0.15, el_y + 0.05), (x + 0.16, el_y + 0.09), (x + 0.17, el_y + 0.13)], r=0.011)])
+    if tur == "supur":
+        return dict(bg=bg, kisiler=[(ad, "yan_egilmis", x, h)], nesneler=[("supurge", x + 0.1, 0.8, 0.44, "merkez", -28)])
+    if tur == "cop":
+        return dict(bg=bg, kisiler=[(ad, "yan_egilmis", x, h)], nesneler=[(kutu_ad, x + 0.13, 0.97, 0.22)],
+                    ham=[lambda W, H: K.nesne("mektup", (x + 0.1) * W, 0.7 * H, h=0.06 * H, capa="merkez", aci=35)])
+    if tur == "kitap":
+        return dict(bg=bg, masa=[(0.56, 0.68, 0.36)], kisiler=[(alici, "yan_oturan", 0.86, 0.58, True), (ad, "yan_gosteren", x - 0.05, h)],
+                    nesneler=[("kitap_yigini", 0.66, 0.685, 0.12)],
+                    ham=[lambda W, H: K.nesne("eski_kitap", (x - 0.05 + 0.215 * h * H / W) * W, (0.97 - 0.83 * h) * H, h=0.09 * H, capa="merkez")])
+    raise ValueError(tur)
+
+
+def HASTA_ODASI(ad, ek_nesne=(), ek_ham=()):
+    """Evde hasta yatan çocuk: uyuyan pozunun yatağı odadaki yatağın üstüne tam oturtulur, ayak ucu tablası ve ayaklar eklenir
+    (yarım/havada yatak sorunu); ilaç ve termometre masada."""
+    def ayak(W, H):
+        c = "#D3DDE4"
+        return (K.rect(0.315 * W, 0.69 * H, 0.02 * W, 0.075 * H, c, rx=3, sw=2.5) +
+                K.rect(0.378 * W, 0.52 * H, 0.016 * W, 0.245 * H, c, rx=5, sw=2.5))
+    return dict(bg="ap_yatak_oda", kisiler=[(ad, "yan_uyuyan", 0.19, 0.44, False, 0.77)],
+                nesneler=[("ilac_seti", 0.9, 0.475, 0.07), ("termometre", 0.86, 0.488, 0.09, "merkez", 90)] + list(ek_nesne),
+                ham=[ayak] + list(ek_ham))
+
+
+def MASA_HAM(x, y, w, zemin=0.97, renk="#C8935F"):
+    """Belirgin masa (tabla + ön kuşak + iki ayak); üstüne nesne koymak için y = tabla üstü."""
+    def f(W, H):
+        return (K.rect(x * W + 14, y * H + 20, 22, (zemin - y) * H - 20, renk, rx=4, sw=2.5) +
+                K.rect((x + w) * W - 36, y * H + 20, 22, (zemin - y) * H - 20, renk, rx=4, sw=2.5) +
+                K.rect(x * W, y * H, w * W, 26, renk, rx=6, sw=2.5) + K.rect(x * W + 10, y * H + 26, w * W - 20, 18, "#A9774A", rx=3, sw=2))
+    return f
+
+
+def SCY(spec, islemler, ogeler=None, boyut=None):
+    """SC + yazi.uygula: sahneyi çizip üstüne gerçek metin (not kâğıtları, tabelalar) yazar."""
+    f0 = SC(spec, ogeler, boyut)
+    def fn(yol):
+        f0(yol); Y.uygula(yol, yol, islemler)
+    fn.kaynak = getattr(f0, "kaynak", "kod")
+    return fn
+
+
+def PERDE(x, y, w, h):
+    """Projeksiyon perdesi (üst rulo + ip) ve üzerinde sunum slaytı: basit sütun grafiği."""
+    def f(W, H):
+        o = [K.rect((x - 0.01) * W, (y - 0.02) * H, (w + 0.02) * W, 0.025 * H, "#9AA3AD", rx=8, sw=2.5),
+             K.rect(x * W, y * H, w * W, h * H, "#FFFFFF", rx=4, sw=2.5),
+             K.rect((x + 0.04 * w) * W, (y + 0.06 * h) * H, 0.92 * w * W, 0.84 * h * H, "#EEF5FB", rx=4, sw=1.5)]
+        bx, by = x + 0.14 * w, y + 0.82 * h
+        for i, (v, c) in enumerate(zip([0.35, 0.6, 0.45, 0.7], ["#5B9BD5", "#ED7D31", "#70AD47", "#FFC000"])):
+            o.append(K.rect((bx + i * 0.19 * w) * W, (by - v * h) * H, 0.12 * w * W, v * h * H, c, rx=2, sw=2))
+        o.append(K.line((x + 0.1 * w) * W, by * H, (x + 0.9 * w) * W, by * H, sw=3))
+        o.append(K.line((x + 0.1 * w) * W, (y + 0.12 * h) * H, (x + 0.1 * w) * W, by * H, sw=3))
+        return "".join(o)
+    return f
+
+
+def FOTO_CERCEVE(k=0.03):
+    """Sahneyi fotoğraf gibi gösteren beyaz kenarlık (sınıf fotoğrafı soruları)."""
+    def f(W, H):
+        t = k * W
+        return (K.rect(-2, -2, W + 4, t + 2, "#FFFFFF", sw=0.01) + K.rect(-2, H - t, W + 4, t + 2, "#FFFFFF", sw=0.01) +
+                K.rect(-2, -2, t + 2, H + 4, "#FFFFFF", sw=0.01) + K.rect(W - t, -2, t + 2, H + 4, "#FFFFFF", sw=0.01) +
+                K.rect(t, t, W - 2 * t, H - 2 * t, "none", sw=3) + K.rect(1, 1, W - 2, H - 2, "none", sw=2))
+    return f
+
+
+def TUP(x, y, h=0.09, renk="#7FC8F8"):
+    """Elde tutulan deney tüpü (sıvılı) + kabarcıklar; (x, y) tutulan yer."""
+    def f(W, H):
+        w = 0.018 * W; t = y * H - h * H * 0.5
+        return (K.rect(x * W - w / 2, t, w, h * H, "#FFFFFF", rx=w / 2, sw=2.5) + K.rect(x * W - w / 2 + 3, t + h * H * 0.45, w - 6, h * H * 0.52, renk, rx=w / 2 - 3, sw=0.01) +
+                "".join(K.circle(x * W + dx * W, t - dy * H, 5, "#BFE6FF", sw=1.5) for dx, dy in ((0.004, 0.015), (-0.005, 0.03), (0.006, 0.045))))
+    return f

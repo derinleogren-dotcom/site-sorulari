@@ -82,7 +82,7 @@ Q("R1", "K2 Tahmin", "kolay",
    ("Brush your teeth twice a day.", "İlgisiz."),
    ("Go to bed early.", "İlgisiz.")],
   "Başlık içerik tahminini yönlendirir.", "Group work rules.", "Arkadaşını dinle.",
-  g=SC(dict(bg="ap_sinif", masa=[(0.2, 0.64, 0.6)], kisiler=[("ayse", "yan_oturan", 0.18, 0.56), ("yusuf", "yan_oturan", 0.82, 0.56, True), ("kerem", "on_duz", 0.5, 0.5, False, 0.66)], nesneler=[("pano_bos", 0.5, 0.2, 0.25, "merkez")])),
+  g=SC(dict(bg="ap_sinif", masa=[(0.25, 0.64, 0.5)], kisiler=[("ayse", "yan_oturan", 0.18, 0.56), ("yusuf", "yan_oturan", 0.82, 0.56, True)], nesneler=[("pano_bos", 0.5, 0.2, 0.25, "merkez"), ("kitap_acik", 0.42, 0.645, 0.07), ("kalem", 0.58, 0.645, 0.05, "alt", 70)])),
   tarif="Grup masası, arkada pano.", beceri="okumaya hazırlık")
 # 9
 Q("R3", "K9 Doğru/Yanlış", "orta",
@@ -121,7 +121,7 @@ Q("R3", "K3 Tablo", "zor",
    ("car – 5", "Doğru."),
    ("bike – 3", "Doğru.")],
   "Metinden tabloya aktarma kontrol edilir.", "walk = 10.", "Yürüme satırı yanlış.",
-  g=TABLO(["How?", "Students"], [["!otobus:bus", "12"], ["!yaya_gecidi:walk", "12"], ["!araba_mavi:car", "5"], ["!bisiklet:bike", "3"]], punto=40), kt="olumsuz", uyaran="tablo", tarif="Ulaşım tablosu.", beceri="metinden tabloya")
+  g=TABLO(["How?", "Students"], [["!otobus:bus", "12"], ["!can_yan_yuruyen:walk", "12"], ["!araba_mavi:car", "5"], ["!bisiklet:bike", "3"]], punto=40), kt="olumsuz", uyaran="tablo", tarif="Ulaşım tablosu.", beceri="metinden tabloya")
 # 13
 Q("R2", "K6 Eşleştirme", "orta",
   "Read the notices quickly.\n\nA: \"Lab closed on Friday.\"  B: \"Library: 100 new books!\"  C: \"Art room: bring your brushes.\"\n\n**Which notice is about painting?**",
@@ -130,7 +130,12 @@ Q("R2", "K6 Eşleştirme", "orta",
    ("B", "Kütüphane."),
    ("A and B", "Resim yalnız C.")],
   "Anahtar sözcük (brushes) eşleşir.", "brushes → painting.", "C.",
-  g=SC(dict(bg="ap_sinif", nesneler=[("pano_bos", 0.5, 0.45, 0.55, "merkez")]), [kutu(0.32, 0.25, 0.36, 0.08, "NOTICE BOARD", kalin=True, maks=44)]), tarif="Duyuru panosu.", beceri="göz gezdirme")
+  g=SCY(dict(bg="ap_sinif", nesneler=[("pano_bos", 0.5, 0.45, 0.55, "merkez")],
+             ham=[lambda W, H: "".join(K.rect(x * W, 0.33 * H, 0.125 * W, 0.3 * H, c, rx=4, sw=2.5) + K.circle((x + 0.0625) * W, 0.345 * H, 9, "#D9534F", sw=2) for x, c in ((0.295, "#FFFFFF"), (0.4375, "#FFF4B8"), (0.58, "#D6EAF8")))]),
+       [("metin", (0.3, 0.36, 0.115, 0.26), ["**A**", "Lab closed on Friday."], {"punto": 30, "hiza": "orta", "temiz": False, "aralik": 1.5}),
+        ("metin", (0.4425, 0.36, 0.115, 0.26), ["**B**", "Library: 100 new books!"], {"punto": 30, "hiza": "orta", "temiz": False, "aralik": 1.5}),
+        ("metin", (0.585, 0.36, 0.115, 0.26), ["**C**", "Art room: bring your brushes."], {"punto": 30, "hiza": "orta", "temiz": False, "aralik": 1.5})],
+       [kutu(0.32, 0.25, 0.36, 0.08, "NOTICE BOARD", kalin=True, maks=44)]), tarif="Duyuru panosu.", beceri="göz gezdirme")
 # 14
 Q("R1", "K5 Farklı olan", "kolay",
   "You are going to read \"My Study Routine\".\n\n**Which word will you <u>NOT</u> probably read?**",
