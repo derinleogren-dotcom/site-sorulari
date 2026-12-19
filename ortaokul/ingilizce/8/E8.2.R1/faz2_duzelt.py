@@ -1,0 +1,47 @@
+# E8.2.R1 · 2. aşama
+from kart8 import *
+from faz2 import sec
+
+BURAK = "\"Hi, I'm Burak. I'm fourteen and I live in Trabzon. I'm crazy about football. I train with my team three times a week, on Mondays, Wednesdays and Fridays. At weekends, I usually go to the seaside with my uncle.\""
+T = {
+ 1: dict(kok="Burak introduces himself on a pen-pal website:\n" + BURAK + "\n\n**Which of the pictures A–D shows what Burak usually does at weekends?**"),
+ 2: dict(kok="Burak's pen pal reads his introduction again before writing back:\n" + BURAK + "\n\n**According to Burak's introduction, how often does he train with his team?**"),
+ 3: dict(kok="Lale wrote a blog post about her week and made a planner for it, but she made one mistake in the planner.\n\"I have a busy week! I have guitar lessons twice a week, on Tuesdays and Thursdays. I go swimming every Saturday. On Sundays, I relax at home.\"\n\n**Which day is shown WRONG in Lale's planner?**"),
+ 4: dict(kok="The school website has a short article about one of its students:\n\"Nehir is a member of the school's nature club. Every Thursday after school, the club members meet in the garden. They plant trees and water the flowers. Nehir also takes photos of birds and shares them on the school website once a month.\"\nI. The nature club meets once a week.\nII. Nehir shares bird photos every week.\nIII. The club members work in the school garden.\n\n**Which of the statements are true according to the article?**"),
+ 5: dict(kok="Class 8/B wrote a report about their survey: \"We asked 32 students about their favourite after-school activity. Most of them like playing sports. Painting is the least popular. The same number of students chose music and reading.\"\n\n**Which of the following is correct according to the report and the graph?**",
+         g=lambda GD, n: cubuk(GD, n, "Our favourite after-school activity (32 students)", ["sports", "music", "reading", "painting"], [14, 7, 7, 4], 16, 2, ikonlar=["i:futbol_topu", "i:gitar", "i:kitap_acik", "i:boya_paleti"]),
+         cizim="Başlıklı sütun grafiği: sports 14, music 7, reading 7, painting 4 (32 öğrenci).", uyaran="grafik"),
+ 6: dict(kok="To show her brother's Saturday, Arda's little sister made a timeline, but one of her pictures is wrong.\n\"Every Saturday, Arda wakes up at eight and goes to the bakery to buy fresh bread. At ten, he cycles to the park with his friends. He has lunch at home at one. In the afternoon, at three, he plays chess with his grandpa.\"\n\n**Which part of the timeline is NOT correct?**",
+         g=lambda GD, n: akis(GD, n, ["8:00", "10:00", "1:00 p.m.", "3:00 p.m."], baslik="Arda's Saturday", ikonlar=["ekmek", "kitap_acik", "corba_kase", "satranc"]),
+         cizim="Arda'nın cumartesi zaman şeridi: 8.00 ekmek, 10.00 kitap (yanlış), 13.00 çorba, 15.00 satranç.", uyaran="şema"),
+ 7: dict(kok="A teen magazine has an article about summer holidays:\n\"Many teenagers in Türkiye spend their summer holidays in different ways. Some go to summer schools to learn new skills. Others help their families in the fields or in shops. Some of them travel with their parents, and some just relax and sleep a lot!\"\n\n**What is the article mainly about?**"),
+ 8: dict(kok="Three students wrote profiles for the school website.\nAyşe: \"I go to the library every day after school. I'm a bookworm!\"\nEmre: \"I practise the guitar for an hour every evening.\"\nDefne: \"I go jogging every morning before school.\"\n\n**According to the profiles, who is in the picture?**"),
+ 9: dict(kok="Elif is still at school at 4 p.m., and she is messaging her mother.\n\n**Why will Elif be late today, according to the messages?**"),
+ 10: dict(kok="Deniz writes about his cousin in an e-mail:\n\"My cousin Sinan is a real couch potato. He spends hours on the sofa watching series and eating crisps. He rarely goes out.\"\n\n**What does 'couch potato' mean in Deniz's e-mail?**"),
+ 11: dict(kok="Kerem's teacher describes his week: \"Kerem never plays computer games on school days. He reads every evening. He rides his bike only at weekends, and he plays football with his friends.\" The table shows three boys' activities on weekdays (Mon–Fri).\n\n**Which row of the table belongs to Kerem?**"),
+ 12: dict(kok="A village school's newspaper writes about one of its students:\n\"Zehra lives in a village. Every morning she feeds the chickens before school. In the afternoons, she helps her grandma in the garden.\"\n\n**What is Zehra doing in the picture?**"),
+ 13: dict(kok="Pelin writes about her Sundays on her blog:\n\"Hi! I'm Pelin. I go to an art course every Sunday morning. I love drawing animals. I don't like getting up early, but on Sundays I do it happily! After the course, I usually have lunch with my friends.\"\n\n**Which of the following is NOT true about Pelin, according to her blog?**"),
+ 14: dict(kok="Their mother writes about the twins in a family blog:\n\"Can and his twin sister Cansu are very different. Can goes to bed at ten and gets up early to jog. Cansu stays up late to chat with her friends online, so she often misses breakfast. But they both love animals, and every evening they take their dog for a walk together.\"\n\n**Which of the following can we understand from the blog post?**"),
+ 15: dict(kok="The class president wrote a note about the weekly timetable: \"Our class has P.E. on Mondays and Fridays. We have music once a week, on Wednesdays. We have art on Tuesdays.\"\n\n**According to the note and the timetable, which day has music?**"),
+ 16: dict(kok="A local newspaper has a short news story:\n\"Every Saturday, a group of teenagers in İzmir meet at the beach. They collect plastic bottles and bags. Then they take them to the recycling centre. They have been doing this for two years.\"\n\n**What is the best title for the news story?**"),
+ 17: dict(kok="The animal shelter has a notice about its 'Volunteer of the Month'.\n\n**Which question CANNOT be answered from the notice?**",
+          g=lambda GD, n: afis(GD, n, "Volunteer of the Month: Mert", [("pati_izi", "Mert is a volunteer at our shelter."), ("saat_duvar", "He comes here twice a week."), ("corba_kase", "He feeds the cats and dogs and cleans their cages."), ("kopek", "He also takes the dogs for a walk.")], renk="koyu_turuncu", alt="Happy Paws Animal Shelter · Thank you, Mert!"),
+          cizim="Hayvan barınağı panosu: Mert haftada iki kez geliyor, besliyor, temizliyor, köpekleri gezdiriyor; saat bilgisi yok.", uyaran="belge"),
+ 18: dict(kok="There is a new notice on the classroom wall.\n\n**What is the purpose of the notice?**",
+          g=lambda GD, n: afis(GD, n, "Join our Chess Club!", [("satranc", "We meet every Wednesday at 3:30 in Room 12."), ("kitap_yigini", "Learn new moves and play friendly games."), ("kupa", "Beginners are welcome. Bring a friend!")], renk="lacivert", alt="Talk to Mr. Demir to sign up."),
+          cizim="Satranç kulübü duyurusu: çarşamba 15.30, Oda 12, yeni başlayanlar davetli.", uyaran="belge"),
+ 19: dict(kok="Two students describe their weekdays in a class project.\nOzan: \"I get up at 6:30, go to school and come home at 4. Then I do my homework.\"\nIrmak: \"I get up at 7:30 because my school is near my house. I come home at 3:30 and go to my dance class.\"\n\n**Which of the following is correct according to the project?**"),
+ 20: dict(kok="Damla's English homework is a short text about her day, but the sentences are mixed up.\na) Then she has breakfast and catches the school bus at 7:30.\nb) After school, she goes to the basketball court with her team.\nc) Damla's day starts at 6:45 when her alarm rings.\nd) She comes home at 7 p.m., very tired but happy.\n\n**Which order of the sentences makes the correct text?**"),
+}
+
+O = {
+ 1: dict(kok="There is a new notice on the school board about a club.",
+         g=lambda GD, n: afis(GD, n, "GARDEN CLUB", [("saat_duvar", "We meet every Friday at 4 p.m."), ("okul", "Place: the school garden"), ("fidan", "We plant trees and grow vegetables."), ("sulama_kabi", "Everyone is welcome!")], renk="yesil"),
+         cizim="Bahçe kulübü duyurusu: cuma 16.00, okul bahçesi, ağaç dikme ve sebze yetiştirme.", uyaran="belge"),
+ 2: dict(kok="Baran has a new pen pal, and he sends her his first message."),
+ 3: dict(kok="A student wrote about teenagers' weekends for the school magazine:\n\"Most teenagers in my class have similar weekdays. They get up early, go to school and do homework in the evening. But their weekends are very different. Some do sports, some visit relatives and some work in their families' shops. My weekends are quiet: I read and draw comics.\""),
+ 4: dict(kok="Class 8/C kept a screen-time diary for one week and wrote: \"We wrote how many hours we spent on screens each day. On Saturday and Sunday the numbers were very high, but on Wednesday we had a 'screen-free day'.\"",
+         g=lambda GD, n: cubuk(GD, n, "Class 8/C · average screen time per student", ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], [3, 3, 0, 2, 4, 7, 6], 8, 1, y_adi="Hours", renk="mor"),
+         cizim="Başlıklı sütun grafiği: günlük ekran süresi (Mon 3 … Wed 0 … Sat 7, Sun 6).", uyaran="grafik"),
+ 5: dict(kok="Two teenagers wrote profiles for an online magazine.\nGizem: \"I live on a farm. I wake up at six and help with the animals. I love horses.\"\nSarp: \"I live in a big city. I take the metro to school. I go to a coding course on Saturdays.\""),
+}

@@ -9,8 +9,13 @@ sys.path.insert(0, "/mnt/project-files/gorseller/ingilizce/_ortak")
 from etiketle import etiketle, balon, bant, telefon, kutu   # noqa
 import ingkit as K
 from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import yazi as Y   # gri yer tutucu yerine gerçek metin
+import veri5 as V   # 2. aşama: veri taşıyan görseller
 
-KOK = "/home/user/ing5"
+KOK = os.path.dirname(os.path.abspath(__file__))
+CIKTI = os.environ.get("ING5_CIKTI") or os.path.join(KOK, "cikti")
+PDF_KOK = os.environ.get("ING5_PDF") or os.path.join(KOK, "pdf")
 HAVUZ = "/mnt/project-files/gorseller/ingilizce/5/"
 OC_JSON = "/mnt/project-files/ortaokul/ingilizce/ogrenme_ciktilari.json"
 TEMA_ICERIK = {
@@ -43,16 +48,16 @@ T_LIST, O_LIST = [], []
 
 
 def T(kalip, z, oc, kok, dogru, celd, ilke, veri, sonuc, g=None, cizim="", uyaran="metin", beceri="", uzun=False,
-      kt="olumlu", sutun=None, belge=None, tablo=None, bag=True, grafik=False):
+      kt="olumlu", sutun=None, belge=None, tablo=None, bag=True, grafik=False, durum="cizildi", uretici=None):
     """Test sorusu. celd: [(metin, gerekçe)]×3. g: görsel üretici fn(yol) ya da None. oc: 'L2' gibi kısa kod."""
     assert len(celd) == 3
     T_LIST.append(dict(kalip=kalip, z=z, oc=oc, kok=kok, dogru=dogru, celd=celd, ilke=ilke, veri=veri, sonuc=sonuc, g=g, cizim=cizim,
-                       uyaran=uyaran, beceri=beceri, uzun=uzun, kt=kt, sutun=sutun, belge=belge, tablo=tablo, bag=bag, grafik=grafik))
+                       uyaran=uyaran, beceri=beceri, uzun=uzun, kt=kt, sutun=sutun, belge=belge, tablo=tablo, bag=bag, grafik=grafik, durum=durum, uretici=uretici))
 
 
-def O(z, oc, kok, parts, ilke, g=None, cizim="", uyaran="metin", beceri="", belge=None, tablo=None):
+def O(z, oc, kok, parts, ilke, g=None, cizim="", uyaran="metin", beceri="", belge=None, tablo=None, durum="cizildi", uretici=None):
     """OYSS maddesi. parts: [(görev, beklenen, puan, kismi_ya_da_None)]; görev İngilizce emir kipinde."""
-    O_LIST.append(dict(z=z, oc=oc, kok=kok, parts=parts, ilke=ilke, g=g, cizim=cizim, uyaran=uyaran, beceri=beceri, belge=belge, tablo=tablo))
+    O_LIST.append(dict(z=z, oc=oc, kok=kok, parts=parts, ilke=ilke, g=g, cizim=cizim, uyaran=uyaran, beceri=beceri, belge=belge, tablo=tablo, durum=durum, uretici=uretici))
 
 
 # ------------------------------------------------------------------ görsel üreticiler
@@ -90,6 +95,33 @@ def havuz(goreli, yazilar=()):
     return fn
 
 
+def levha(x, y, w, h, renk="#FFFFFF"):
+    """Sınıf duvarına asılı ahşap çerçeveli levha (ham katmanı için); yazı kutu() ile aynı oranlara yazılır."""
+    return lambda W, H: (K.rect(x * W, y * H, w * W, h * H, K.P["ahsap"], rx=10, sw=3) +
+                         K.rect(x * W + 12, y * H + 12, w * W - 24, h * H - 24, renk, rx=6, sw=2))
+
+
+def orgu_sisi(x, y, boy=0.06):
+    """Örgü şişleri (ham katmanı): (x, y) ellerin hemen üstü, çapraz iki şiş + uçlarında topuz. Oranlar tuvale göre."""
+    def fn(W, H):
+        o = []
+        for dx in (-1, 1):
+            x1, y1, x2, y2 = (x - dx * boy * 0.55) * W, (y - boy) * H, (x + dx * boy * 0.35) * W, (y + boy * 0.35) * H
+            o.append(K.line(x1, y1, x2, y2, sw=6, color="#9AA3AD") + K.circle(x1, y1, 7, "#D9574F", sw=2))
+        return "".join(o)
+    return fn
+
+
+def belgeli(goreli, islemler, yazilar=()):
+    """Havuz görselindeki belge (afiş, kart, e-posta, mektup, pano) yer tutucularını gerçek metinle doldurur.
+    islemler: yazi.uygula biçimi [("metin", alan, satirlar, {...}) | ("baslik", alan, yazi, {...}) | ("temizle", alan)]"""
+    def fn(yol):
+        p = yol + ".png"; Y.uygula(HAVUZ + goreli, p, islemler)
+        if yazilar: etiketle(p, p, list(yazilar))
+        return p
+    return fn
+
+
 def sohbet(sol, sag, mesajlar, renk=None, W=1600, H=1000):
     """Mesajlaşma ekranı. sol/sag: karakter adı (ali, elif, can, zeynep, emre, defne, ece, kerem, yusuf, ayse, anne, baba, nine, dede).
     mesajlar: [("sol"|"sag", metin)]"""
@@ -113,15 +145,16 @@ def cubuk(degerler, ikonlar, adlar, maks, izgara, baslik=None, W=1600, H=1000):
     """İkonlu sütun grafiği; y ekseni sayıları ve sütun üstünde adlar yazılır."""
     def fn(yol):
         s = K.Sahne(W, H)
-        s.ekle(K.ikonlu_cubuk(0, 0, W, H, degerler, ikonlar, max_deger=maks, izgara=izgara))
+        ust = 0.1   # en yüksek sütunun adı grafiğin üst sınırına binmesin diye üst boşluk
+        s.ekle(K.ikonlu_cubuk(0, ust * H, W, H * (1 - ust), degerler, ikonlar, max_deger=maks, izgara=izgara))
         s.kaydet(yol)
         if os.path.exists(yol + ".svg"): os.remove(yol + ".svg")
-        gy, gh = 0.05, 0.72
+        gy, gh = ust + 0.05 * (1 - ust), 0.72 * (1 - ust)
         ek = [kutu(0.0, gy + gh - gh * i / izgara - 0.03, 0.09, 0.06, str(int(maks * i / izgara)), maks=34) for i in range(izgara + 1)]
         bw = 0.86 / len(degerler)
         for i, a in enumerate(adlar):
             top_y = gy + gh - gh * degerler[i] / maks
-            ek.append(kutu(0.1 + (i + 0.5) * bw - bw / 2, max(0.005, top_y - 0.075), bw, 0.07, a, kalin=True, maks=38))
+            ek.append(kutu(0.1 + (i + 0.5) * bw - bw / 2, top_y - 0.075, bw, 0.07, a, kalin=True, maks=38))
         etiketle(yol + ".png", yol + ".png", ek)
         return yol + ".png"
     return fn
@@ -216,7 +249,7 @@ def kur(birim, pdf=False):
     kodlar = [f"ENG.5.{tema}.{c}" for c in GRUP[grup]]
     oc = {c: f"ENG.5.{tema}.{c} {oc_metin(f'ENG.5.{tema}.{c}')}" for c in GRUP[grup]}
     kisa = f"T{tema}{grup[:3].upper()}"
-    cik = os.path.join(KOK, "cikti", "ortaokul_ingilizce", "5_sinif", birim)
+    cik = os.path.join(CIKTI, birim)
     hatalar = []
     # ---------------- test
     td = os.path.join(cik, "test"); gd = os.path.join(td, "gorseller"); os.makedirs(gd, exist_ok=True)
@@ -257,7 +290,7 @@ def kur(birim, pdf=False):
         if q["g"]:
             p = q["g"](os.path.join(gd, f"{i:02d}")); _kucult(p)
             d["gorsel"] = f"gorseller/{i:02d}.png"
-            d["cizim"] = dict(tur=q["uyaran"], uretici="vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum="cizildi")
+            d["cizim"] = dict(tur=q["uyaran"], uretici=q.get("uretici") or "vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum=q.get("durum") or "cizildi")
         d["kaynak"] = f"Program {oc[q['oc']].split(' ', 1)[0]} · {oc[q['oc']].split(' ', 1)[1]} — dayanak"
         out.append(d)
     # denetimler
@@ -302,7 +335,7 @@ def kur(birim, pdf=False):
         if q["g"]:
             p = q["g"](os.path.join(ogd, f"{i:02d}")); _kucult(p)
             d["gorsel"] = f"gorseller/{i:02d}.png"
-            d["cizim"] = dict(tur=q["uyaran"], uretici="vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum="cizildi")
+            d["cizim"] = dict(tur=q["uyaran"], uretici=q.get("uretici") or "vektör kit (kütüphane parçası + kod)", tarif=q["cizim"], sizdirma="Görselde cevap yazmaz.", durum=q.get("durum") or "cizildi")
         d["kaynak"] = f"Program {oc[q['oc']].split(' ', 1)[0]} · {oc[q['oc']].split(' ', 1)[1]} — dayanak"
         oo.append(d)
     og = sum(1 for d in oo if d.get("gorsel"))
@@ -313,7 +346,7 @@ def kur(birim, pdf=False):
               open(os.path.join(od, "sorular.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{birim}: test {n} (görselli {gorselli}, zorluk {zor}, harf {''.join(hs)}, kalıp {len(kal)}), OYSS {len(oo)} (görselli {og})")
     if pdf:
-        pd = os.path.join(KOK, "pdf", birim); os.makedirs(pd, exist_ok=True)
+        pd = os.path.join(PDF_KOK, birim); os.makedirs(pd, exist_ok=True)
         A = "/mnt/project-files/sayfa_duzeni/kod/a_duzeni.py"
         for ad, kl in (("Test", td), ("OYSS", od)):
             for coz in (False, True):

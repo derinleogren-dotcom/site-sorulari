@@ -1,0 +1,66 @@
+# E8.5.R2 · 2. aşama
+from kart8 import *
+from faz2 import sec, govde
+
+def uyari(GD, n, bg, kisi, metin, kalin=True):
+    return sahne(GD, n, bg=bg, W=1100, H=800, kisiler=[(kisi, "on_duz", 0.15, 0.99, 0.5)], nesneler=[("bilgisayar", 0.5, 0.97, 0.22)],
+                 etiketler=[(0.3, 0.05, 0.66, 0.32, metin, kalin)])
+
+T = {
+ 1: dict(kok="Can's printer is broken, so he goes to an Internet café near his school to finish his project. The price list is on the wall.\n\n**How much does Can pay for two hours, according to the price list?**",
+        g=lambda GD, n: afis(GD, n, "NET CAFÉ PRICES", [(None, "1 hour ........ 20 TL"), (None, "2 hours ....... 35 TL"), (None, "3 hours ....... 50 TL"), (None, "Printing ...... 2 TL a page")], renk="mavi", ikonlar=["bilgisayar"], kenar="pano", W=1100, H=800),
+        cizim="İnternet kafe fiyat panosu: 1 saat 20, 2 saat 35, 3 saat 50 TL, çıktı sayfası 2 TL.", uyaran="belge"),
+ 2: dict(kok="An online encyclopedia for children gives some facts about e-mail:\n\"Ray Tomlinson sent the first e-mail in 1971. He chose the @ symbol for e-mail addresses. Today, people send more than 300 billion e-mails every day.\"\n\n**When was the first e-mail sent?**"),
+ 3: dict(kok="During a weekend visit to her Aunt Selma, Elif wants to connect to the Internet. The chat is on Elif's phone.\n\n**What is the Wi-Fi password, according to the chat?**",
+        g=lambda GD, n: telefon(GD, n, "Aunt Selma", [("sag", "Hi Aunt Selma! What's your Wi-Fi password?", "14:02"), ("sol", "The network is 'SunnyHouse' and the password is 'sun2025'.", "14:04"), ("sag", "Thanks! It works!", "14:06")], avatar_ad="anne", gen=0.94, W=850),
+        cizim="Elif'in telefonunda Selma teyze sohbeti: ağ SunnyHouse, şifre sun2025.", uyaran="ekran"),
+ 4: dict(kok="The makers of the 'StudyBuddy' app share their monthly download numbers on their website.\n\n**In which month did 400 thousand people download the app, according to the graph?**",
+        g=lambda GD, n: cubuk(GD, n, "'StudyBuddy' downloads (thousands)", ["Jan", "Feb", "Mar", "Apr"], [100, 250, 400, 300], 450, 50, y_adi="Thousands", ikonlar=["i:akilli_telefon"] * 4, renk="mavi"),
+        cizim="Başlıklı grafik (bin): Oca 100, Şub 250, Mar 400, Nis 300.", uyaran="grafik"),
+ 5: dict(kok="Three friends signed up for online courses this term. The table shows their courses (book = English, guitar = guitar, camera = photography). Rows from top: Can, Elif, Emre.\n\n**Who takes BOTH the guitar and the photography course, according to the table?**"),
+ 6: dict(kok="The school website announces a new service for students:\n\"The school's new online library opens on 1 March. Students can borrow up to five e-books at a time for two weeks. They need their student number to log in.\"\nI. The opening date of the online library\nII. How many e-books students can borrow\nIII. The price of each e-book\n\n**Which information is given in the announcement?**"),
+ 7: dict(kok="Kerem's little brother loves computers. Kerem sees this poster in a shop window and takes a photo of it.\n\n**Where will the event on the poster take place?**",
+        g=lambda GD, n: afis(GD, n, "CODING DAY FOR KIDS", [(None, "Date: 12 April"), (None, "Time: 10 a.m. – 4 p.m."), (None, "Place: Science Centre"), (None, "Age: 10–15 · Free!")], renk="mor", ikonlar=["bilgisayar"], kenar="kagit", W=1100, H=800),
+        cizim="Kodlama günü afişi: 12 Nisan, 10–16, Bilim Merkezi, 10–15 yaş, ücretsiz.", uyaran="belge"),
+ 8: dict(kok="Emre wants to send his homework to his teacher, but this message appears on his computer screen.\n\n**What should Emre do first, according to the message?**",
+        g=lambda GD, n: uyari(GD, n, "ap_salon", "emre", "NO INTERNET CONNECTION\nPlease check your Wi-Fi and try again."),
+        cizim="Salonda Emre ve bilgisayar; büyük ekran kutusunda bağlantı hatası.", uyaran="ekran"),
+ 9: dict(kok="A news website shares the results of a new survey:\n\"A new survey shows that teenagers in Turkey spend about 6 hours online every day. Adults spend about 4 hours. Children under 10 spend about 2 hours.\"\n\n**How long do ADULTS spend online every day?**"),
+ 10: dict(kok="Ali ordered headphones from an online shop, but they haven't arrived yet. He writes to the shop, and the chat is on his phone.\n\n**When will Ali's package arrive, according to the chat?**",
+          g=lambda GD, n: telefon(GD, n, "TechShop Help", [("sag", "Hello, I ordered headphones on Monday. Where are they?", "10:15"), ("sol", "We sent them on Wednesday. They will arrive on Friday.", "10:20"), ("sag", "Great, thank you!", "10:21")], avatar_ad="ogrt_k", gen=0.94, W=850),
+          cizim="Ali'nin telefonunda mağaza sohbeti: pazartesi sipariş, çarşamba kargo, cuma teslim.", uyaran="ekran"),
+ 11: dict(kok="Zeynep reads a short text about Wikipedia for her research homework:\n\"Wikipedia started in 2001. Anyone can write or change its articles. Today, it has more than 60 million articles in over 300 languages. It is free and has no advertisements.\"\n\n**Which of the following is TRUE according to the text?**"),
+ 12: dict(kok="In a survey, Kerem's school asked students what they use the Internet for, and the results are on a chart in the school newspaper.\n\n**What percentage of students use the Internet for MUSIC?**",
+          g=lambda GD, n: pasta(GD, n, "What do we use the Internet for?", ["homework", "games", "music"], [50, 35, 15]),
+          cizim="Başlıklı pasta: ödev %50, oyun %35, müzik %15.", uyaran="grafik"),
+ 13: dict(kok="The leader of the school's science club writes in the school newsletter:\n\"Our school's online science club started last year with 12 members. This year, 18 more students joined, so now we have 30 members.\"\n\n**How many students joined the club this year?**"),
+ 14: dict(kok="Defne wants to use a computer at the city library this weekend, so she phones the librarian. Their phone call is in the pictures.\n\n**When does the computer room close on Saturdays?**"),
+ 15: dict(kok="Kerem is opening an account on the school website. Before he chooses a password, he reads the rules on the screen.\n\n**Which password follows ALL the rules on the screen?**",
+          g=lambda GD, n: ekran(GD, n, "PASSWORD RULES", [("1", "at least 8 characters"), ("2", "at least ONE capital letter (A, B, C …)"), ("3", "at least ONE number (1, 2, 3 …)")], tur="tv", ikon_ad="bilgisayar", renk="#7A3E9D", W=1100, H=700),
+          cizim="Ekranda şifre kuralları: en az 8 karakter, 1 büyük harf, 1 rakam (SI2 tekrarından ayrıştı).", uyaran="ekran"),
+ 16: dict(kok="A library website has an advertisement for a reading competition:\n\"Join our online reading competition and win a free E-READER! Read ten e-books before June.\"\n\n**Which of pictures A–D shows the prize?**"),
+ 17: dict(kok="On Tuesday evening, all students in 8/B get this e-mail from their classmate:\nFrom: zeynep.yildiz@mail.com\nTo: class8b@school.com\nSubject: Science project\n\"Hi everyone! Don't forget: we must upload our science projects to the school website by Thursday. — Zeynep\"\n\n**What must the students do by Thursday?**"),
+ 18: dict(kok="To practise English at home, Can looks for an app and finds 'WordFun' in the app store.\n\n**How much does the app cost, according to the app information?**",
+          g=lambda GD, n: ekran(GD, n, "WordFun · English Games", [("Rating", "4.5 / 5"), ("Size", "50 MB"), ("Age", "10+"), ("Price", "FREE")], tur="tv", ikon_ad="akilli_telefon", renk="#2F6B4F", W=1100, H=760),
+          cizim="Uygulama mağazası kartı: puan 4.5, 50 MB, 10+, ücretsiz.", uyaran="ekran"),
+ 19: dict(kok="The town council puts this announcement on its website:\n\"Our town's free Wi-Fi is now available in the main square and the city park. It works from 7 a.m. to 11 p.m. You need to sign up with your phone number.\"\n\n**Which question CANNOT be answered from the announcement?**"),
+ 20: dict(kok="Ece is doing her homework on the computer in the evening when a reminder appears on the screen.\n\n**What time does Ece's video call with Grandma start, according to the reminder?**",
+          g=lambda GD, n: uyari(GD, n, "ap_salon", "ece", "REMINDER (7.20 p.m.)\nYour video call with Grandma starts in 10 minutes, at 7.30 p.m."),
+          cizim="Salonda Ece ve bilgisayar; ekran kutusunda 19.20 hatırlatması, arama 19.30.", uyaran="ekran"),
+}
+
+O = {
+ 1: dict(kok="The city library puts up a poster about a workshop for teenagers.",
+         g=lambda GD, n: afis(GD, n, "INTERNET SAFETY WORKSHOP", [(None, "Date: 12 May"), (None, "Time: 2 p.m. – 5 p.m."), (None, "Place: City Library"), (None, "For students aged 12–16 · Free")], renk="yesil", ikonlar=["bilgisayar"], kenar="pano", W=1100, H=800),
+         cizim="Atölye afişi: 12 Mayıs, 14–17, Şehir Kütüphanesi, 12–16 yaş, ücretsiz.", uyaran="belge"),
+ 2: dict(kok="A technology magazine for teenagers gives some facts about YouTube:\n\"YouTube started in 2005. The first video was only 19 seconds long, and it was about elephants at a zoo. Today, people watch more than one billion hours of videos on YouTube every day.\""),
+ 3: dict(kok="The school librarian made a graph of how many students used the school's online library each month.",
+         g=lambda GD, n: cubuk(GD, n, "Students using our online library", ["January", "February", "March", "April"], [100, 250, 400, 300], 450, 50, ikonlar=["i:kitap_acik"] * 4, renk="yesil"),
+         cizim="Başlıklı grafik: Oca 100, Şub 250, Mar 400, Nis 300 öğrenci.", uyaran="grafik"),
+ 4: dict(kok="Can ordered something from an online shop and asks about it. The chat is on his phone, and his last reply is missing.",
+         g=lambda GD, n: telefon(GD, n, "TechShop Help", [("sag", "Hello, I ordered a keyboard on Tuesday. When will it arrive?", "11:00"), ("sol", "We sent it today. It will arrive on Saturday.", "11:05"), ("sag", "______", "11:06")], avatar_ad="ogrt_k", gen=0.94, W=850),
+         cizim="Can'ın telefonunda mağaza sohbeti: salı klavye siparişi, cumartesi teslim; son satır boş.", uyaran="ekran"),
+ 5: dict(kok="Your little brother wants a quiz app about space. You find 'PlanetQuiz' in the app store.",
+         g=lambda GD, n: ekran(GD, n, "PlanetQuiz · Space Games", [("Rating", "4.8 / 5"), ("Size", "80 MB"), ("Age", "8+"), ("Price", "FREE")], tur="tv", ikon_ad="teleskop", renk="#34507A", W=1100, H=760),
+         cizim="Uygulama kartı: puan 4.8, 80 MB, 8+, ücretsiz.", uyaran="ekran"),
+}

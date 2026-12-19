@@ -1,0 +1,147 @@
+"""E7.2.SP1 · faz2"""
+from f2kit import *
+
+GUN = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+KEY = "Key: always = every day · usually = 5–6 days · often = 3–4 days · sometimes = 2 days · rarely = 1 day · never = 0 days"
+
+
+def satirlar(adlar_ikon, gunler):
+    return [[(ik if g in gunler[i] else None) for g in range(7)] for i, ik in enumerate(adlar_ikon)]
+
+
+def saat(s, d=0):
+    def fn(x, y, w, h):
+        return rect(x, y, w, h, "#EAF4FB", sw=0.01) + K.saat_kadran(x + w / 2, y + h * 0.55, h * 0.6, s, d)
+    return fn
+
+
+def ip(ikon, boy=0.62):
+    def fn(x, y, w, h):
+        return rect(x, y, w, h, "#EAF4FB", sw=0.01) + K.ikon(ikon)(x + w / 2, y + h * 0.55, h * boy)
+    return fn
+
+
+S = {
+1: dict(kok="Zeynep is giving a short talk about her week, and she points at her activity chart.\n\n**What can Zeynep say, according to her chart?**\n<i>(always: every day · usually: 5–6 days · often: 3–4 days · sometimes: 2 days · rarely: 1 day · never: 0 days)</i>",
+       uyaran="tablo",
+       gorsel=lambda y: plan(y, "Zeynep's week", GUN, ["swimming", "piano"], ikonlar=satirlar(["zeynep_yan_yuzen", "piyano_dik"], [[0, 2, 4], [5]]), renk=P["mavi"])),
+2: dict(kok="Ayşe talks about her day at the school assembly and shows four pictures.\n\n**Which sentence can Ayşe say, according to the pictures?**",
+       secenekler=["I usually go to bed at half past nine.", "I usually go to bed at seven o'clock.", "I usually play volleyball at nine o'clock.", "I usually have lunch at five o'clock."], cevap="A",
+       ilke="Her resmin altındaki saat ile etkinlik birlikte okunur.",
+       veri="07.00 kalkış, 12.30 öğle yemeği, 17.00 voleybol, 21.30 yatma.",
+       sonuc="Yatma saati 21.30 = half past nine. Cevap A.",
+       celdiriciler={"B": "07.00 kalkış saatidir.", "C": "Voleybol 17.00'de.", "D": "Öğle yemeği 12.30'da."},
+       uyaran="resim",
+       gorsel=lambda y: paneller(y, [saat(7, 0), ip("yemek_sofrasi"), ip("top_oyuncak"), saat(9, 30)], sutun=4, etiketler=["I", "II", "III", "IV"], H=380,
+                                 alt_yazilar=["07.00 · get up", "12.30 · lunch", "17.00 · volleyball", "21.30 · go to bed"])),
+3: dict(kok="Elif keeps a drink diary for her science project. She shows it to the class and says: <i>\"I ______ drink cola ______ it is bad for my teeth.\"</i>\n\n**Which words complete Elif's sentence, according to her drink diary?**",
+       secenekler=["always / because", "never / but", "sometimes / so", "never / because"], cevap="D",
+       ilke="Zarf, günlükteki gün sayısından; bağlaç, cümlenin ikinci yarısının neden olmasından seçilir.",
+       veri="Günlük: su her gün, süt her sabah, meyve suyu cumartesi, kola hiç yok.",
+       sonuc="Kola satırı boş → never; 'kötü olduğu için' → because. Cevap D.",
+       celdiriciler={"A": "Kola hiç işaretlenmemiş.", "B": "'but' zıtlık bildirir, neden değil.", "C": "'so' sonuç bildirir; kola da hiç yok."},
+       tip="Görselli · iki boşluk", uyaran="tablo",
+       gorsel=lambda y: plan(y, "Elif's drink diary", GUN, ["water", "milk", "fruit juice", "cola"],
+                             ikonlar=satirlar(["su_matarasi", "sut_bardak", "meyve_suyu", "gazoz_kutu"], [[0, 1, 2, 3, 4, 5, 6], [0, 1, 2, 3, 4, 5, 6], [5], []]),
+                             renk=P["kirmizi"])),
+4: dict(kok="Yusuf is talking about his habits in front of the class, and his chart is on the board.\n\n**Which sentence is correct, according to Yusuf's chart?**"),
+5: dict(kok="Melis fills in a chart about her week for a health project.\n\n**Which sentence can Melis NOT say, according to her chart?**",
+       secenekler=["I watch TV only on Sundays.", "I play the piano on weekdays.", "I never eat fast food because it's unhealthy.", "I go swimming every day."], cevap="D",
+       ilke="Olumsuz kökte her cümle çizelgedeki satırla denetlenir.",
+       veri="Piyano Pzt-Cum; TV yalnız pazar; fast food yok; yüzme cumartesi-pazar.",
+       sonuc="Yüzme yalnız hafta sonu; 'every day' yanlış. Cevap D.",
+       celdiriciler={"A": "TV yalnız pazar işaretli.", "B": "Piyano hafta içi beş gün.", "C": "Fast food satırı boştur."},
+       uyaran="tablo",
+       gorsel=lambda y: plan(y, "Melis's week", GUN, ["piano", "TV", "fast food", "swimming"],
+                             ikonlar=satirlar(["piyano_dik", "televizyon", "pizza", "zeynep_yan_yuzen"], [[0, 1, 2, 3, 4], [6], [], [5, 6]]), renk=P["mor"])),
+6: dict(kok="The PE teacher made a small survey about football in 7-B and wrote the answers in a table.\n\n**Which sentence can Can say, according to the survey?**",
+       secenekler=["I often play football after school.", "I often play football because I love my team.", "I often play football because it keeps me fit.", "Football is a team sport."], cevap="B",
+       ilke="Tablodaki 'Why?' sütunu kişinin gerekçesini verir; gerekçe 'because' ile söylenir.",
+       veri="Ali: often · it keeps me fit. Can: often · I love my team. Ece: sometimes · my friends play it.",
+       sonuc="Can'ın gerekçesi 'I love my team'. Cevap B.",
+       celdiriciler={"A": "Gerekçe içermiyor.", "C": "Bu gerekçe Ali'ye aittir.", "D": "Can'ın rutini ya da gerekçesi değildir."},
+       uyaran="tablo",
+       gorsel=lambda y: tablo(y, "Football survey · 7-B", ["Name", "How often?", "Why?"],
+                              [["Ali", "often", "It keeps me fit."], ["Can", "often", "I love my team."], ["Ece", "sometimes", "My friends play it."]],
+                              avatarlar=["ali", "can", "ece"], renk=P["yesil"], ikon_baslik="futbol_topu")),
+7: dict(kok="Defne gives a short talk about her routine in the English club:\n\n<i>\"I usually get up early on weekdays. I sometimes play table tennis with my brother. I never miss my piano lesson on Fridays because I love music.\"</i>\n\nI. Defne gets up early most weekdays.\nII. Defne plays table tennis every day.\nIII. Defne goes to her piano lesson every Friday.\n\n**Which statements are correct, according to Defne's talk?**"),
+8: dict(kok="Can is talking about his free time. He says: <i>\"I rarely watch TV ______ .\"</i>\n\n**Which ending gives a logical reason for Can's sentence?**"),
+9: dict(kok="Ece made a graph about her week and talks about it in the English lesson.\n\n**Which sentence is correct, according to Ece's graph?**"),
+10: dict(kok="Emre's teacher writes four sentences on the board and asks the class to find the one with the correct word order.\n\n**Which sentence is correct?**"),
+11: dict(kok="Ece shows her weekend plan for March and talks about her free time: <i>\"There is a big park near my house. ______\"</i>\n\n**Which sentence completes Ece's speech, according to her plan?**",
+         ilke="Plandaki tekrar eden gün sıklık ifadesine, cümledeki 'because' gerekçeye dönüşür.",
+         veri="Plan: mart ayının dört cumartesisinde de park; pazar günleri büyükanne.",
+         sonuc="Her cumartesi parka gidiyor. Cevap C.",
+         celdiriciler={"A": "Geçmiş zaman; rutin anlatmıyor.", "B": "Yalnız yarın için plan; rutin değil.", "D": "Soru sormuyor, kendini anlatıyor."},
+         uyaran="tablo",
+         gorsel=lambda y: plan(y, "Ece's weekends · March", ["Week 1", "Week 2", "Week 3", "Week 4"], ["Saturday", "Sunday"],
+                               hucreler=[["park"] * 4, ["Grandma"] * 4], ikonlar=[["ucurtma"] * 4, ["nine_on_duz"] * 4], renk=P["yesil"])),
+12: dict(kok="Arda tells his class about his mornings: <i>\"I usually have a big breakfast because I need energy for school.\"</i>\n\n**Which sentence does NOT match Arda's routine?**"),
+13: dict(kok="Kerem explains his weekly chart to his friends in the sports club.\n\n**Which sentence is true, according to Kerem's chart?**",
+         secenekler=["Kerem often plays tennis, but never at the weekend.", "Kerem always plays tennis.", "Kerem plays tennis on Wednesdays.", "Kerem rarely plays tennis."], cevap="A",
+         ilke="Gün sayısı zarfı, işaretsiz günler 'never at the weekend' bilgisini verir.",
+         veri="Tenis: Pzt, Sal, Per, Cum (4 gün); çarşamba gitar dersi; hafta sonu boş.",
+         sonuc="4 gün → often; hafta sonu hiç oynamıyor. Cevap A.",
+         celdiriciler={"B": "Her gün oynamıyor.", "C": "Çarşamba gitar dersi var.", "D": "Bir değil dört gün oynuyor."},
+         uyaran="tablo",
+         gorsel=lambda y: plan(y, "Kerem's week", GUN, ["tennis", "guitar lesson"], ikonlar=satirlar(["masa_tenisi_raket", "gitar"], [[0, 1, 3, 4], [2]]),
+                               renk=P["turuncu"], alt=KEY)),
+14: dict(kok="Ali's sleep app shows his bedtimes and wake-up times for one week. He says: <i>\"I ______ go to bed late on school nights because I get up early.\"</i>\n\n**Which adverb completes Ali's sentence, according to the app?**",
+         secenekler=["always", "usually", "often", "never"], cevap="D",
+         ilke="Okul gecelerindeki yatma saatleri karşılaştırılır; geç yatılan okul gecesi yoksa zarf 'never' olur.",
+         veri="Pzt–Cuma yatma 21.30, kalkış 06.30; Cmt–Paz yatma 23.00.",
+         sonuc="Okul gecelerinde hiç geç yatmıyor. Cevap D.",
+         celdiriciler={"A": "Geç yattığı tek günler hafta sonu.", "B": "Hafta içi hiç geç yatmıyor.", "C": "Okul gecelerinde geç yatma yok."},
+         uyaran="tablo",
+         gorsel=lambda y: tablo(y, "SleepWell app · Ali", ["", "Mon–Fri", "Sat–Sun"], [["bedtime", "21.30", "23.00"], ["wake-up time", "06.30", "09.00"], ["sleep", "9 hours", "10 hours"]],
+                                renk=P["lacivert"], ikon_baslik="ali")),
+15: dict(kok="Kerem is giving a presentation about his routine:\n\n<i>\"I'm a member of the school running team. I go running five days a week. I never eat fast food because I want to be healthy. At the weekend, I usually rest.\"</i>\n\n**Why doesn't Kerem eat fast food, according to his presentation?**"),
+16: dict(kok="Yusuf marks how he goes to school on a weekly plan. He says: <i>\"I ______ go to school by school bus because my school is far.\"</i>\n\n**Which adverb completes Yusuf's sentence, according to the plan?**",
+         ilke="Beş okul gününden kaçında servis kullanıldığı sayılır.",
+         veri="Pzt-Sal-Çrş-Per okul servisi; Cuma babasının arabası.",
+         sonuc="Beş günün dördünde servis → usually. Cevap C.",
+         celdiriciler={"A": "Dört gün servisle gidiyor.", "B": "Yalnız bir gün değil.", "D": "İki değil, dört gün."},
+         uyaran="tablo",
+         gorsel=lambda y: plan(y, "How I go to school · Yusuf", GUN[:5], ["this week"], hucreler=[["school bus"] * 4 + ["Dad's car"]],
+                               ikonlar=[["okul_servisi"] * 4 + ["araba_kirmizi"]], renk=P["sari"], ikon_boy=90)),
+17: dict(kok="Emre is always tired in his morning lessons. His teacher asks: <i>\"Why are you always tired in the mornings, Emre?\"</i> Emre's game app shows his playing times this week.\n\n**Which answer gives a good explanation, according to the app?**",
+         ilke="Tablodaki saatler cevabın gerekçesini destekler: gece yarısı oynanan gün sayısı.",
+         veri="Uygulama: Pzt 00.10, Sal 23.50, Çrş 00.30, Per 21.00, Cum 00.15'e kadar oyun.",
+         sonuc="Beş günün dördünde gece yarısına kadar oynuyor. Cevap A.",
+         celdiriciler={"B": "Uygulama erken yatmadığını gösteriyor.", "C": "Yorgunluğu açıklamaz.", "D": "Soruya cevap değil."},
+         uyaran="tablo",
+         gorsel=lambda y: tablo(y, "GameZone · Emre's playing time", ["Day", "Started", "Stopped"],
+                                [["Monday", "20.00", "00.10"], ["Tuesday", "20.30", "23.50"], ["Wednesday", "21.00", "00.30"], ["Thursday", "20.00", "21.00"], ["Friday", "21.00", "00.15"]],
+                                renk=P["mor"], ikon_baslik="bilgisayar")),
+18: dict(kok="Four students put their sports on a weekly chart. One of them says: <i>\"I don't like water sports, and I don't like ball games. I never do any sport.\"</i>\n\n**According to the chart, who is talking?**",
+         secenekler=["Kerem", "Mert", "Ayşe", "Ece"], cevap="B",
+         ilke="Boş satır 'never' cümlesine uyar; diğer satırlar spor türüyle elenir.",
+         veri="Kerem futbol, Ayşe yüzme, Ece voleybol; Mert'in satırı boş.",
+         sonuc="Hiç spor yapmayan Mert'tir. Cevap B.",
+         celdiriciler={"A": "Kerem top oyunu (futbol) oynuyor.", "C": "Ayşe su sporu (yüzme) yapıyor.", "D": "Ece top oyunu (voleybol) oynuyor."},
+         uyaran="tablo",
+         gorsel=lambda y: plan(y, "Our sports chart", GUN, ["Kerem", "Mert", "Ayşe", "Ece"],
+                               ikonlar=satirlar(["futbol_topu", None, "zeynep_yan_yuzen", "top_oyuncak"], [[1, 3, 5], [], [0, 2], [4, 6]]), renk=P["yesil"])),
+19: dict(kok="Zeynep is telling the class about her day, but her notes are mixed up.\n\n1. Then I usually have breakfast with my family.\n2. I always get up at half past six.\n3. After that, I go to school by bus.\n4. In the evening, I sometimes go swimming.\n\n**Which order is correct for Zeynep's talk?**"),
+20: dict(kok="Selin tells her friends about her eating habits: <i>\"I hardly ever eat sweets. I usually eat fruit after dinner.\"</i>\n\n**What can we say about Selin?**"),
+}
+
+O = {
+1: dict(kok="Selin and Mert fill in a sports chart. Talk about them. Use frequency adverbs and the key under the chart.",
+        parts=[("Write a sentence about Selin.", "Selin often goes cycling.", 5, (2, "Doğru zarf ama yapı hatası olan cümleler.")),
+               ("Write a sentence about Mert.", "Mert sometimes plays tennis.", 5, (2, "Doğru zarf ama yapı hatası olan cümleler."))],
+        gorsel=lambda y: plan(y, "Sports chart", GUN, ["Selin", "Mert"], ikonlar=satirlar(["bisiklet", "masa_tenisi_raket"], [[0, 2, 5], [1, 4]]), renk=P["turuncu"], alt=KEY)),
+2: dict(kok="Deniz shows his day in four pictures. Write about his day as Deniz.",
+        parts=[("Write about his mornings. Use two pictures.", "I usually get up at quarter past seven. I have breakfast at quarter to eight.", 5, (2, "Bir resmi doğru anlatan cevaplar.")),
+               ("Write about his afternoons. Give a reason.", "I often play basketball at four because I love it.", 5, (2, "Gerekçe vermeyen ya da sıklık zarfı kullanmayan cevaplar."))],
+        gorsel=lambda y: paneller(y, [saat(7, 15), ip("yemek_sofrasi"), ip("top_oyuncak"), saat(10, 0)], sutun=4, etiketler=["I", "II", "III", "IV"], H=380,
+                                  alt_yazilar=["07.15 · get up", "07.45 · breakfast", "Mon, Wed, Fri 16.00 · basketball", "22.00 · go to bed"])),
+3: dict(kok="Your teacher gives you three sentences about healthy habits. Complete them with a reason."),
+4: dict(kok="Selin made a bar graph about her week.",
+        parts=[("What does Selin do most often?", "She plays basketball.", 2, None),
+               ("How often does she go cycling? Use an adverb.", "She often goes cycling. (three days a week)", 4, (2, "Doğru zarf ama yapı hatası olan cevaplar.")),
+               ("Compare chess and dancing.", "She dances more often than she plays chess.", 4, (2, "Doğru karşılaştırma ama yapı hatası olan cevaplar."))],
+        gorsel=lambda y: cubuk(y, "Selin's week (days)", ["basketball", "chess", "cycling", "dancing"], [5, 1, 3, 2], birim="days", ymax=7, adim=1, H=760,
+                               ikonlar=["top_oyuncak", "satranc", "bisiklet", "ayse_on_ziplayan"])),
+5: dict(kok="The English club is making a video about students' days. Prepare a short talk (4 sentences) about your daily routine. Use at least three frequency adverbs and one reason with \"because\"."),
+}
