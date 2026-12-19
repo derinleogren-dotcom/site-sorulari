@@ -306,7 +306,7 @@ def kartlar(kart, sutun=None, W=1600, H=None, punto=34, ikon_boy=None):
             gorselli = any(k.get("ikon") or k.get("avatar") or k.get("kisi") for k in kart)
             ib0 = (ikon_boy or min(cw * 0.5, 230)) if gorselli else -10
             ns = max(len(k.get("satirlar", [])) for k in kart)
-            ch = 92 + ib0 + 14 + ns * punto * 1.9 + 22
+            ch = 92 + ib0 + 14 + (punto * 3.2 if ns == 1 else ns * punto * 1.9) + 22
             HH = int(ch * sat + g * (sat + 1))
         else:
             HH = H; ch = (H - g * (sat + 1)) / sat
@@ -328,7 +328,7 @@ def kartlar(kart, sutun=None, W=1600, H=None, punto=34, ikon_boy=None):
                 t.ellipse(x + 44, y + 120, 34, 34, fill=SARI, line=INK, sw=2); t.text(x + 10, y + 90, 68, 60, k["etiket"], 34, True, hiza="c")
             sy = iy + ib + 14; satirlar = k.get("satirlar", [])
             if satirlar:
-                sh = min((y + ch - 16 - sy) / len(satirlar), punto * 1.9)
+                sh = min((y + ch - 16 - sy) / len(satirlar), punto * (3.2 if len(satirlar) == 1 else 1.9))
                 for j, s in enumerate(satirlar):
                     if s.startswith("**") and s.endswith("**") and s.count("**") == 2:
                         t.text(x + 22, sy + j * sh, cw - 44, sh, s.strip("*"), punto, True, hiza=k.get("hiza", "c"))
@@ -437,7 +437,7 @@ def form(baslik, alanlar, W=1600, H=1000, renk=MAVI, foto=None, ikon=None, punto
         n = len(alanlar); y0 = 175; sh = (H - 80 - y0) / n
         for i, (e, v) in enumerate(alanlar):
             y = y0 + i * sh
-            t.text(110, y, 360, sh, e + ":", punto, True, GRI)
+            t.text(110, y, 360, sh, e if e[-1:] in "?:…" else e + ":", punto, True, GRI)
             t.line([(470, y + sh * 0.78), (W - 130 - sag, y + sh * 0.78)], "#B8C2CC", 2)
             if v: t.text(480, y, W - 610 - sag, sh, v, punto + 2, dikey="m")
         return t.kaydet(yol)
