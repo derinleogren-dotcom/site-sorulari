@@ -594,3 +594,10 @@ def paneller(yol, icerikler, sutun=2, etiketler=None, alt_yazilar=None, H=None, 
             svg.append(line(x, y + ph, x + pw, y + ph, sw=2))
             Y(x + 15, y + ph + 10, pw - 30, ah - 15, alt_yazilar[i], boy=boy, hiza="orta")
     return ciz(yol, H, svg, Y)
+
+
+# ------------------------------------------------------------------ 13. resim ızgarası (A–D / E–H)
+def izgara(yol, ikonlar, etiketler, sutun=4, alt_yazilar=None, arka="#F3F8EC", boy_oran=0.62):
+    n = len(ikonlar); satir = math.ceil(n / sutun)
+    fns = [(lambda ad: (lambda x, y, w, h: K.ikon(ad)(x + w / 2, y + h / 2 + 18, min(w, h) * boy_oran)))(a) for a in ikonlar]
+    return paneller(yol, fns, sutun=sutun, etiketler=etiketler, alt_yazilar=alt_yazilar, H=satir * 400, arka=arka)
