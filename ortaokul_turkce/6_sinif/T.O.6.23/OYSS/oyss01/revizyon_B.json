@@ -1,0 +1,195 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T6_O23_OYSS_01.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "kolay",
+    "uyaran": "resim",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Asya'nın ayçiçeği yetiştirme hikâyesi dört karede, karışık sırayla verilmiştir.",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Kareleri olayların oluş sırasına göre numaralarıyla yazınız.",
+      "beklenen": "3 - 1 - 2 - 4",
+      "puan": 6
+     },
+     {
+      "label": "b",
+      "kok": "Karelerden yararlanarak hikâyeyi iki cümleyle özetleyiniz.",
+      "beklenen": "Örnek: Asya bir saksıya ayçiçeği tohumu eker ve fideyi her gün sular. Fırtınada eğilen fideyi bir çubukla destekler; ayçiçeği büyüyünce tohumlarını arkadaşlarıyla paylaşır.",
+      "puan": 6
+     }
+    ],
+    "puan": 12,
+    "beklenen": "a) 3 - 1 - 2 - 4; b) Örnek: Asya bir saksıya ayçiçeği tohumu eker ve fideyi her gün sular. Fırtınada eğilen fideyi bir çubukla destekler; ayçiçeği büyüyünce tohumlarını arkadaşlarıyla paylaşır.",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da tam sıra 6, iki karenin yeri doğruysa 3; b'de giriş-gelişme-sonucu kapsayan özet 6, eksik özet 3 puan.",
+     "sifir": "Sıralama ve özet yapılamamış."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Dört numaralı kare, karışık sıra: 1 Asya küçük fideyi suluyor; 2 fırtınada eğilen fideyi çubuğa bağlıyor; 3 pencere önünde saksıya tohum ekiyor; 4 kocaman ayçiçeğinin tohumlarını arkadaşlarına dağıtıyor.",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "kod": "T6_O23_OYSS_01",
+    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
+    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
+    "no": 1,
+    "gorsel": "gorseller/T6_O23_OYSS_01.png"
+   }
+  },
+  {
+   "no": 2,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T6_O23_OYSS_02.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "orta",
+    "uyaran": "resim",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Yusuf, aşağıdaki metin için bir özet haritası hazırlamış; ancak iki balona yanlış bilgi yazmıştır.\n\n\"(1) 2023 yazında Rize'nin bir yayla köyünde yaşayan Zehra Nine, köyün tek çeşmesinin kuruduğunu fark etti. (2) Bunun üzerine torunu Kuzey'le birlikte köylüleri köy kahvesinde topladı. (3) Köylüler, eski kaynaktan çeşmeye yeni bir boru döşemek için imece yaptı. (4) Bir hafta süren çalışmanın sonunda çeşme yeniden akmaya başladı ve köyde bayram havası esti.\"",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Haritada yanlış bilgi yazılmış iki balonu belirleyiniz ve neden yanlış olduklarını açıklayınız.",
+      "beklenen": "Nerede? balonu: Köy kahvesi yalnızca toplantının yapıldığı yerdir; olay Rize'nin bir yayla köyünde geçer. Neden? balonu: Bayram havası esmesi olayın sonucudur, nedeni değildir.",
+      "puan": 6
+     },
+     {
+      "label": "b",
+      "kok": "Bu iki balona yazılması gereken doğru bilgileri yazınız.",
+      "beklenen": "Nerede: Rize'de bir yayla köyü · Neden: Köyün tek çeşmesi kuruduğu için",
+      "puan": 6
+     }
+    ],
+    "puan": 12,
+    "beklenen": "a) Nerede? balonu: Köy kahvesi yalnızca toplantının yapıldığı yerdir; olay Rize'nin bir yayla köyünde geçer. Neden? balonu: Bayram havası esmesi olayın sonucudur, nedeni değildir.; b) Nerede: Rize'de bir yayla köyü · Neden: Köyün tek çeşmesi kuruduğu için",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da her balon ve gerekçesi 3; b'de her doğru bilgi 3 puan.",
+     "sifir": "Yanlış balonlar belirlenememiş."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Özet haritası: ortada \"Kuruyan çeşme\"; Kim, Ne, Nerede (yanlış: köy kahvesi), Ne zaman, Nasıl, Neden (yanlış: bayram havası estiği için).",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "kod": "T6_O23_OYSS_02",
+    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
+    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
+    "no": 2,
+    "gorsel": "gorseller/T6_O23_OYSS_02.png"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 3,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T6_O23_OYSS_03.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "orta",
+    "uyaran": "grafik",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "6-C sınıfındaki 32 öğrenciye \"Özet yazarken en çok hangi adımda zorlanıyorsunuz?\" diye sorulmuş, her öğrenci tek bir adım seçmiştir. Sonuçlar grafikte gösterilmiştir.",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Öğrencilerin en çok ve en az zorlandığı adımları öğrenci sayılarıyla yazınız.",
+      "beklenen": "En çok: Ana fikri bulmak (11) · En az: Olay sırasını kurmak (5)",
+      "puan": 6
+     },
+     {
+      "label": "b",
+      "kok": "En çok zorlanılan adım için sınıfa uygulanabilir bir öneri yazınız.",
+      "beklenen": "Örnek: Metni okuduktan sonra \"Yazar bize en çok ne anlatmak istiyor?\" sorusunu sorup cevabı tek cümleyle yazın.",
+      "puan": 6
+     }
+    ],
+    "puan": 12,
+    "beklenen": "a) En çok: Ana fikri bulmak (11) · En az: Olay sırasını kurmak (5); b) Örnek: Metni okuduktan sonra \"Yazar bize en çok ne anlatmak istiyor?\" sorusunu sorup cevabı tek cümleyle yazın.",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da her adım ve sayısı 3; b'de adımla ilgili uygulanabilir öneri 6, genel öneri 3 puan.",
+     "sifir": "Grafik okunamamış."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Sütun grafik: özet yazarken en çok zorlanılan adım (32 öğrenci): Ana fikri bulmak 11, Ayrıntıyı ayıklamak 9, Kendi cümleleriyle yazmak 7, Olay sırasını kurmak 5.",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "kod": "T6_O23_OYSS_03",
+    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
+    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
+    "no": 3,
+    "gorsel": "gorseller/T6_O23_OYSS_03.png"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 4,
+   "kaynak": "kart",
+   "gorsel": "gorseller/T6_O23_OYSS_04.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "zor",
+    "uyaran": "resim",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Ece, aşağıdaki metnin özetini yazmış ve not kartına geçirmiştir.\n\n\"(1) Kurtuluş Savaşı yıllarıydı. Anadolu'nun küçük bir köyünde yaşayan Hasan, cepheye gitmek için yola çıktı. (2) Hasan'ın beslediği Kır At, sahibinin gidişinden sonra ahırda huzursuzlandı, yemini yemedi. (3) Bir gece ipini koparıp karlı dağ yollarına düştü. (4) Günlerce kar ve soğukta yol aldı; yol kenarındaki çam ağaçları beyaza bürünmüştü. (5) Sonunda cepheye ulaştı ve cephane taşıyan kafileye katıldı. (6) Askerler, kimse getirmeden gelen bu sadık atı görünce çok sevindi.\"",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Ece'nin özetinde yer almaması gereken iki bölümü yazınız ve neden özete alınmamaları gerektiğini açıklayınız.",
+      "beklenen": "\"Yol kenarındaki çam ağaçları beyaza bürünmüştür\": olayın akışını etkilemeyen bir betimlemedir. \"Bence bu at, dünyanın en akıllı hayvanıdır\": kişisel yorumdur; özete yorum katılmaz.",
+      "puan": 6
+     },
+     {
+      "label": "b",
+      "kok": "Ece'nin özetini bu bölümlerden arındırarak yeniden yazınız.",
+      "beklenen": "Örnek: Kurtuluş Savaşı yıllarında sahibi Hasan cepheye gidince Kır At huzursuzlanır. Bir gece ipini koparıp karlı yollarda günlerce yürür, cepheye ulaşıp cephane kafilesine katılır ve askerleri sevindirir.",
+      "puan": 6
+     }
+    ],
+    "puan": 11,
+    "beklenen": "a) \"Yol kenarındaki çam ağaçları beyaza bürünmüştür\": olayın akışını etkilemeyen bir betimlemedir. \"Bence bu at, dünyanın en akıllı hayvanıdır\": kişisel yorumdur; özete yorum katılmaz.; b) Örnek: Kurtuluş Savaşı yıllarında sahibi Hasan cepheye gidince Kır At huzursuzlanır. Bir gece ipini koparıp karlı yollarda günlerce yürür, cepheye ulaşıp cephane kafilesine katılır ve askerleri sevindirir.",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da her bölüm ve gerekçesi 3; b'de iki hata da ayıklanmış, ana olaylar korunmuşsa 6, biri ayıklanmışsa 3 puan.",
+     "sifir": "Hatalar belirlenememiş."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "kart",
+     "tarif": "Not kartı: Ece'nin Kır At özeti; içinde çam ağaçları betimlemesi ve \"Bence...\" yorumu var.",
+     "durum": "cizildi",
+     "cizen": "kompoze.py"
+    },
+    "kod": "T6_O23_OYSS_04",
+    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
+    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
+    "no": 4,
+    "gorsel": "gorseller/T6_O23_OYSS_04.png"
+   },
+   "uygulandi": true
+  }
+ ]
+}

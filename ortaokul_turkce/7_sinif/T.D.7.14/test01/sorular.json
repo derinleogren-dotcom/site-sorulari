@@ -59,7 +59,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul bilim şenliğinde bir öğrenci, aşağıdaki slayda bakarak sunumunu anlatacaktır.\n\n<b>Bu slaytla yapılan sunumda en çok hangi geçiş ifadelerinin kullanılması beklenir?</b>",
+   "kok": "Ezgi, okul bilim şenliğinde yapacağı sunum için aşağıdaki notları hazırlamıştır.\n\n<b>Ezgi'nin bu notlarla yapacağı sunumda en çok hangi geçiş ifadelerini kullanması beklenir?</b>",
    "secenekler": [
     "\"önce, ardından, daha sonra, en sonunda\"",
     "\"buna karşın, oysa, benzer şekilde\"",
@@ -68,23 +68,22 @@
    ],
    "cevap": "A",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "Sıralama sinyalleri.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Notlar zaman sırasına göre numaralanmış dört adım.",
+   "sonuc": "Süreç (sıralama) yapısı sıra bildiren ifadeler gerektirir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Karşılaştırma.",
-    "C": "Neden-sonuç.",
-    "D": "Sorun-çözüm."
+    "B": "Karşılaştırma yapısının ifadeleri.",
+    "C": "Neden-sonuç yapısının ifadeleri.",
+    "D": "Sorun-çözüm yapısının ifadeleri."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K2 sinyal sözcük",
-   "gorsel": "gorseller/T7_D14_V01.png",
+   "gorsel": "gorseller/T7_D14_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sıralama slaydı: tohum, fidan, çınar, meyveli dal.",
+    "tur": "metin kartı",
+    "tarif": "Ezgi'nin dört adımlı sunum notu kartı: buğdaydan ekmeğe.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_V01.png"
+    "cizen": "kompoze.py (kart)"
    },
    "no": 2,
    "kod": "T7_D14_002",
@@ -101,7 +100,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Evcil hayvanları tanıtan bir sunumda tablonun satırları şöyle açıklanmıştır: ev simgesi \"evde beslenebilir\", top simgesi \"tek başına oyalanabilir\", saat simgesi \"her gün belli saatlerde yürüyüşe çıkarılmalıdır\", kalp simgesi \"sahibine bağlanır\".\n\n<b>Tabloya göre kedi ile köpeğin ortak özellikleri hangileridir?</b>",
+   "kok": "Evcil hayvanları tanıtan bir sunumda konuşmacı aşağıdaki karşılaştırma tablosunu kullanmıştır.\n\n<b>Tabloya göre kedi ile köpeğin ortak özellikleri hangileridir?</b>",
    "secenekler": [
     "Tek başına oyalanabilmeleri ve sahiplerine bağlanmaları",
     "Evde beslenebilmeleri ve sahiplerine bağlanmaları",
@@ -110,23 +109,22 @@
    ],
    "cevap": "B",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "İki tik satırları.",
+   "veri": "İkisinde de 'Evet': evde beslenme, sahibine bağlanma.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Köpek ✗.",
-    "C": "Kedi ✗.",
-    "D": "Farklılıklar."
+    "A": "Tek başına oyalanma yalnız kedide.",
+    "C": "Yürüyüş yalnız köpekte.",
+    "D": "İkisi de farklılık satırı."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K3 ortak özellik",
-   "gorsel": "gorseller/T7_D14_V02.png",
+   "gorsel": "gorseller/T7_D14_003.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Karşılaştırma slaydı: kedi ve köpek tablosu.",
+    "tur": "grafik",
+    "tarif": "Kedi-köpek karşılaştırma tablosu (Evet/Hayır).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_V02.png"
+    "cizen": "matplotlib"
    },
    "no": 3,
    "kod": "T7_D14_003",
@@ -143,7 +141,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sunucu, slayttaki tabloyu anlatırken satırları şöyle açıklamıştır: ev \"evde beslenebilir\", top \"tek başına oyalanabilir\", saat \"her gün belli saatlerde yürüyüşe çıkarılmalıdır\", kalp \"sahibine bağlanır\". Sunumu dinleyen Arda şunları not etmiştir:\n\nI. Köpek her gün belli saatlerde yürüyüşe çıkarılmalıdır.\nII. Kedi tek başına oyalanabilir.\nIII. Köpek sahibine bağlanmaz.\n\n<b>Arda'nın notlarından hangileri tabloyla uyumludur?</b>",
+   "kok": "Bir gezi programında konuşmacı, iki ulaşım yolunu karşılaştırma yapısıyla anlatmış ve tabloyu ekrana yansıtmıştır. Dinleyicilerden Arda şunları not etmiştir:\n\nI. Uçak yolculuğu trenden daha kısa sürer.\nII. Trenle yolculukta bagaj sınırı yoktur.\nIII. İki taşıtın da kalkış noktası şehir merkezindedir.\n\n<b>Arda'nın notlarından hangileri tablodaki bilgilerle uyumludur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -152,23 +150,22 @@
    ],
    "cevap": "B",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "III ters.",
-   "sonuc": "Doğru cevap B'dir.",
+   "veri": "Süre: uçak 1 sa 10 dk < tren 3 sa 30 dk; bagaj sınırı trende yok; havalimanı şehre 30 km.",
+   "sonuc": "I ve II doğru, III yanlış. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "II de.",
-    "C": "III yanlış.",
-    "D": "III yanlış."
+    "A": "II'deki 'Yok' bilgisi atlanmış.",
+    "C": "III'te havalimanının uzaklığı gözden kaçmış, I atlanmış.",
+    "D": "Kalkış noktası satırı okunmamış."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K4 öncüllü tablo",
-   "gorsel": "gorseller/T7_D14_V02.png",
+   "gorsel": "gorseller/T7_D14_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Karşılaştırma slaydı: kedi ve köpek tablosu.",
+    "tur": "grafik",
+    "tarif": "Ankara-İzmir tren/uçak karşılaştırma tablosu.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_V02.png"
+    "cizen": "matplotlib"
    },
    "no": 4,
    "kod": "T7_D14_004",
@@ -185,32 +182,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Gün boyu evde olmayan ve yürüyüşe zaman ayıramayan bir aile, evcil hayvan sunumunu dinlemiştir. Sunucu tablodaki simgeleri şöyle açıklamıştır: ev \"evde beslenebilir\", top \"tek başına oyalanabilir\", saat \"her gün belli saatlerde yürüyüşe çıkarılmalıdır\", kalp \"sahibine bağlanır\".\n\n<b>Sunumdaki bilgilere göre bu ailenin hangi hayvanı seçmesi daha uygundur?</b>",
+   "kok": "Selim'in ailesi kamp tanıtım toplantısını dinlemiştir. Selim robotikle ilgileniyor; ailesi en fazla 5.000 TL harcayabilir ve Selim bir haftadan uzun süre evden uzak kalamaz.\n\n<b>Tanıtımdaki tabloya göre Selim için en uygun seçim ve gerekçesi hangisidir?</b>",
    "secenekler": [
-    "İkisi de aynı ölçüde uygundur.",
-    "Köpek; sahibine bağlanır.",
-    "Köpek; evde beslenebilir.",
-    "Kedi; tek başına oyalanabilir ve yürüyüş gerektirmez."
+    "Doğa Kampı; daha ucuz olduğu için",
+    "Doğa Kampı; daha uzun sürdüğü için daha çok etkinlik sunar",
+    "İki kamp da bütçeye uygun olduğu için fark etmez",
+    "Bilim Kampı; ilgi alanına uygun, süresi bir haftayı aşmıyor ve bütçe içinde"
    ],
    "cevap": "D",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "Ayırt edici satırlar.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Ölçütler: ilgi (robotik), bütçe ≤5.000, süre ≤7 gün. Bilim: robotik, 4.500, 5 gün. Doğa: 10 gün.",
+   "sonuc": "Üç ölçütü birlikte karşılayan Bilim Kampı'dır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ortak özellik, ayırt etmez.",
-    "C": "Ortak.",
-    "A": "Farklılık var."
+    "A": "Yalnız ücrete bakılmış; süre ve ilgi göz ardı edilmiş.",
+    "B": "10 gün, bir haftalık sınırı aşar.",
+    "C": "Bütçe tek ölçüt sanılmış."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K5 karşılaştırmadan karar",
-   "gorsel": "gorseller/T7_D14_V02.png",
+   "gorsel": "gorseller/T7_D14_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Karşılaştırma slaydı: kedi ve köpek tablosu.",
+    "tur": "grafik",
+    "tarif": "İki yaz kampının karşılaştırma tablosu: süre, konaklama, etkinlik, ücret.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_V02.png"
+    "cizen": "matplotlib"
    },
    "no": 5,
    "kod": "T7_D14_005",
@@ -269,32 +265,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sunumu dinleyen Kaan, slayttaki okların neyi gösterdiğini anlamaya çalışmaktadır.\n\n<b>Slayttaki gri bulut kümesi, neden-sonuç zincirinde hangi bilgiyi temsil eder?</b>",
+   "kok": "Bir belgeseli dinleyen Gizem, duyduklarını soldan sağa ilerleyen bir neden-sonuç zinciriyle not etmiş, ancak ortadaki kutuyu boş bırakmıştır.\n\n<b>Gizem'in zincirinde 2. kutuya aşağıdakilerden hangisi yazılmalıdır?</b>",
    "secenekler": [
-    "Sorunun çözümü",
-    "Yağmurun yağacağı",
-    "Zincirin ilk nedeni",
-    "Dumanın havayı kirletmesi; neden ile sonuç arasındaki ara halka"
+    "Kesilen alanlara yeni fidanlar dikilmelidir.",
+    "Ormanlar birçok canlıya yuva olur.",
+    "Toprağı tutan kökler azalınca yağmur suyu toprağı kolayca sürükler.",
+    "Son yıllarda yağışlar her mevsim artmaktadır."
    ],
-   "cevap": "D",
+   "cevap": "C",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "Ortada.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "1. kutu neden, 3. kutu sonuç; ara halka ikisini bağlamalı.",
+   "sonuc": "Kesim → kök azalması/toprağın sürüklenmesi → sel ve heyelan. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Yüzey.",
-    "C": "İlk duman.",
-    "A": "Çözüm yok."
+    "A": "Çözüm önerisi; zincirin halkası değil.",
+    "B": "Genel tanım; nedenle sonucu bağlamaz.",
+    "D": "Ormanla ilgisi olmayan başka bir neden."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K7 ara halka",
-   "gorsel": "gorseller/T7_D14_V03.png",
+   "gorsel": "gorseller/T7_D14_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Neden-sonuç slaydı: fabrika dumanı, bulut, hasta yüz ve kurumuş ağaç.",
+    "tur": "metin kartı",
+    "tarif": "Üç kutulu neden-sonuç zinciri: 1 ormanlar kesiliyor, 2 ?, 3 sel ve toprak kayması artıyor.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_V03.png"
+    "cizen": "kompoze.py (kart)"
    },
    "no": 7,
    "kod": "T7_D14_007",
@@ -353,32 +348,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne'nin sunumunu dinleyen öğrencilerden not almaları istenmiştir.\n\n<b>Bu yapıdaki bir sunumu dinleyen biri, en önemli bilgileri hangi iki başlık altında not almalıdır?</b>",
+   "kok": "Yayını dinleyen öğrencilerden duyduklarını not almaları istenmiştir.\n\n<b>Yayın dökümüne göre bu metni dinleyen biri en önemli bilgileri hangi not şablonuyla almalıdır?</b>",
    "secenekler": [
-    "Benzerlik ve farklılık",
-    "Giriş ve teşekkür",
-    "Sorun ve çözüm",
-    "Tarih ve yer"
+    "Benzerlikler ve farklılıklar için iki sütun",
+    "Önce, sonra, en son bölümlerinden oluşan zaman çizelgesi",
+    "Sorun ve nedenleri ile çözüm önerileri için iki kutu",
+    "Kavramların tanımlarını içeren tek bir liste"
    ],
    "cevap": "C",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "Yapı.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "Sorun: israf; nedenler: iptal, fazla alım; çözümler: ön sipariş, kıtır ekmek.",
+   "sonuc": "Sorun-çözüm yapısı iki bölmeli şablonla en iyi izlenir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Önemsiz.",
-    "A": "Karşılaştırma.",
-    "D": "Haber."
+    "A": "Karşılaştırma yapısına uygun şablon.",
+    "B": "Sıralama yapısına uygun şablon.",
+    "D": "Tanımlama yapısına uygun şablon."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K9 yapıya göre not",
-   "gorsel": "gorseller/T7_D14_V04.png",
+   "gorsel": "gorseller/T7_D14_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sorun-çözüm slaydı: kumsal çöpü ve geri dönüşüm.",
+    "tur": "metin kartı",
+    "tarif": "Okul radyosu yayın dökümü kartı: kantinde ekmek israfı, nedenleri, çözüm önerileri.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_V04.png"
+    "cizen": "kompoze.py (kart)"
    },
    "no": 9,
    "kod": "T7_D14_009",
@@ -437,32 +431,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir bilim insanı, okul konferans salonunda öğrencilere sunum yapmaktadır.\n\n<b>Konuşmacının sunumdaki en önemli bilgiyi nasıl belirttiği anlaşılmaktadır?</b>",
+   "kok": "Bir uyku uzmanı, okul konferans salonunda öğrencilere konuşma yapmıştır.\n\n<b>Konuşmanın dökümüne göre konuşmacı en önemli bilgiyi dinleyicilere nasıl belirtmiştir?</b>",
    "secenekler": [
-    "Sunumu erken bitirerek",
-    "Tüm başlıkları aynı biçimde yazarak",
-    "İkinci ara başlığı renkle ve yıldızla vurgulayarak",
-    "Öğrencilere soru sorarak"
+    "Konuşmasını erken bitirerek",
+    "Bütün bilgileri aynı biçimde art arda sıralayarak",
+    "Bilgiyi \"unutmayın\" diye doğrudan işaret edip tekrar ederek",
+    "Dinleyicilere soru sorarak"
    ],
    "cevap": "C",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "Görsel vurgu.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "'şunu unutmayın' + 'Tekrar ediyorum' ifadeleri.",
+   "sonuc": "Doğrudan işaret ve tekrar, önemli bilgiyi belirtir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters.",
-    "A": "Yok.",
-    "D": "Yok."
+    "A": "Dökümde böyle bir bilgi yok.",
+    "B": "Son bilgi diğerlerinden ayrılarak verilmiş.",
+    "D": "Konuşmada soru sorulmamış."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K11 vurgu ipucu",
-   "gorsel": "gorseller/T7_D14_V06.png",
+   "gorsel": "gorseller/T7_D14_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sunumda vurgulanan ikinci başlık.",
+    "tur": "metin kartı",
+    "tarif": "Konferans konuşmasından döküm kartı: üç bilgi ve tekrar edilerek vurgulanan en önemli bilgi.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_V06.png"
+    "cizen": "kompoze.py (kart)"
    },
    "no": 11,
    "kod": "T7_D14_011",
@@ -521,32 +514,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Dinleme etkinliğine sınıftaki 30 öğrencinin tamamı katılmıştır.\n\n<b>Sıralama yapısını doğru belirleyemeyen öğrenci sayısı kaçtır?</b>",
+   "kok": "7/D sınıfındaki 28 öğrencinin tamamı dört dinleme metninin yapısını belirleme etkinliğine katılmıştır.\n\n<b>Grafiğe göre karşılaştırma yapısını doğru belirleyemeyen öğrenci sayısı kaçtır?</b>",
    "secenekler": [
-    "5",
-    "10",
-    "16",
-    "25"
+    "7",
+    "9",
+    "12",
+    "16"
    ],
-   "cevap": "A",
+   "cevap": "C",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "30-25.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "28 − 16 = 12.",
+   "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "D": "Doğru sayısı.",
-    "B": "Yanlış.",
-    "C": "Neden-sonuç yanlışı."
+    "A": "Sıralamanın tümleyeni (28−21).",
+    "B": "Sorun-çözümün tümleyeni (28−19).",
+    "D": "Doğru belirleyen sayısı yazılmış."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K13 grafik tümleyen",
-   "gorsel": "gorseller/T7_D14_G01.png",
+   "gorsel": "gorseller/T7_D14_013.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: öğrencilerin doğru belirlediği metin yapıları.",
+    "tarif": "Sütun grafik: 7/D sınıfında metin yapısını doğru belirleyen öğrenci sayısı (28 öğrenci).",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_G01.png"
+    "cizen": "matplotlib"
    },
    "no": 13,
    "kod": "T7_D14_013",
@@ -563,32 +555,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğretmen, sonuçlara bakarak doğru cevap sayısı 20'nin altında kalan yapılar için ek çalışma planlayacaktır.\n\n<b>Grafiğe göre öğretmenin ek çalışma yapması en uygun yapılar hangileridir?</b>",
+   "kok": "Öğretmen, ilk etkinlikten sonra bütün yapılar için ek çalışma yapmış, ardından ikinci bir dinleme etkinliği uygulamıştır.\n\n<b>Tablodaki sonuçlara göre ek çalışmadan yararlanmayan ve yeni bir yöntemle çalışılması gereken yapı hangisidir?</b>",
    "secenekler": [
-    "Neden-sonuç ve sorun-çözüm",
-    "Sıralama ve karşılaştırma",
-    "Sıralama ve neden-sonuç",
-    "Karşılaştırma ve sorun-çözüm"
+    "Sıralama",
+    "Karşılaştırma",
+    "Neden-sonuç",
+    "Sorun-çözüm"
    ],
-   "cevap": "A",
+   "cevap": "C",
    "ilke": "Bilgilendirici metinler sıralama, karşılaştırma, neden-sonuç, sorun-çözüm ve tanımlama/betimleme yapılarıyla düzenlenir; yapıyı fark eden dinleyici önemli bilgileri daha kolay belirler.",
-   "veri": "En düşük iki.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Değişim: sıralama +4, karşılaştırma +6, neden-sonuç −1, sorun-çözüm +9.",
+   "sonuc": "Gelişme göstermeyen tek yapı neden-sonuçtur. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "En yüksek.",
-    "C": "Sıralama yüksek.",
-    "D": "Karşılaştırma 20."
+    "A": "En az artış sanılmış; yine de 4 artmış.",
+    "B": "Orta düzey artış var.",
+    "D": "Yalnız 1. etkinliğe bakılmış (en düşük 14)."
    },
    "beceri": "metin yapısı",
    "surum": 1,
    "mantik": "K14 grafikten öneri",
-   "gorsel": "gorseller/T7_D14_G01.png",
+   "gorsel": "gorseller/T7_D14_014.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: öğrencilerin doğru belirlediği metin yapıları.",
+    "tarif": "Tablo: ek çalışma öncesi ve sonrası iki etkinlikte yapıyı doğru belirleyen öğrenci sayıları.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/7/T.D.7.14/T7_D14_G01.png"
+    "cizen": "matplotlib"
    },
    "no": 14,
    "kod": "T7_D14_014",

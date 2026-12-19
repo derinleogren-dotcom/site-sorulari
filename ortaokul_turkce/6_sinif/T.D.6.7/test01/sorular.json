@@ -491,32 +491,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Kararlılık ve fedakârlık, belgeseldeki nineye yüklenen olumlu kişilik özellikleridir.\n\n<b>Nineye olumlu bir kişilik özelliği yükleyen öğrenci sayısı kaçtır?</b>",
+   "kok": "Kır At'ın hikâyesini dinleyen 30 öğrencinin her biri, ata ilişkin bir özellik yazmıştır.\n\n<b>Grafiğe göre ata olumlu bir özellik (sadakat ya da cesaret) yükleyen öğrenci sayısı kaçtır?</b>",
    "secenekler": [
-    "12",
-    "17",
+    "13",
+    "18",
     "21",
-    "26"
+    "27"
    ],
    "cevap": "C",
-   "ilke": "İlgili sütunlar toplanır.",
-   "veri": "12 + 9 = 21",
+   "ilke": "Bir grubun toplamı, o gruba giren değerler toplanarak bulunur.",
+   "veri": "Sadakat 13 + cesaret 8 = 21.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Eksik adım: yalnız kararlılıktır.",
-    "B": "İşlem hatası: yorgunluk eklenmiştir.",
-    "D": "İşlem hatası: fazla toplanmıştır."
+    "A": "Yalnızca sadakat yazanlar alınmıştır.",
+    "B": "Değerler yanlış toplanmıştır.",
+    "D": "Yalnızca yaramazlık (3) çıkarılmış, inatçılık da olumlu sayılmıştır."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_D7_G01.png",
+   "gorsel": "gorseller/T6_D7_012.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: belgeseli izleyen öğrencilerin nineye ilişkin çıkarımları: kararlılık 12, fedakârlık 9, yorgunluk 5, korku 2.",
+    "tarif": "Sütun grafik: Kır At'a yüklenen özellik: sadakat 13, cesaret 8, inatçılık 6, yaramazlık 3.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/6/T.D.6.7/T6_D7_G01.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 12,
    "kod": "T6_D7_012",
@@ -534,7 +533,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "28 öğrencinin çıkarımlarını gösteren grafik için şu yorumlar yapılmıştır:\n\nI. Öğrencilerin çoğu nineyi olumlu özellikleriyle değerlendirmiştir.\nII. Nineyi korkmuş bulan öğrenci sayısı en azdır.\nIII. Öğrencilerin yarısı nineyi yorgun bulmuştur.\n\n<b>Bu yorumlardan hangileri grafikle desteklenir?</b>",
+   "kok": "Deniz feneri belgeselini izleyen 24 öğrencinin her biri, bekçinin duygusuna ilişkin bir çıkarım yapmıştır.\n\nI. En çok yapılan çıkarım \"sorumluluk\"tur.\nII. \"Kaygı\" çıkarımı yapanlar, \"yorgunluk\" ve \"mutluluk\" çıkarımı yapanların toplamından fazladır.\nIII. Öğrencilerin yarısından fazlası \"sorumluluk\" çıkarımı yapmıştır.\n\n<b>Bu yorumlardan hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -542,24 +541,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "21/28 olumlu (I), korku 2 (II); yorgunluk 5, yarısı 14 olurdu (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Grafik yorumunda her ifade, ilgili değerler hesaplanarak tek tek sınanır.",
+   "veri": "I: 11 en büyük değerdir. II: 7 > 6. III: 11 < 12, yanlış.",
+   "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "II'deki karşılaştırma (7 > 4 + 2) da doğrudur.",
+    "C": "III yanlıştır; 11, 24'ün yarısı olan 12'den azdır.",
+    "D": "III'ün yanlış olduğu fark edilmemiştir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T6_D7_G01.png",
+   "gorsel": "gorseller/T6_D7_013.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: belgeseli izleyen öğrencilerin nineye ilişkin çıkarımları: kararlılık 12, fedakârlık 9, yorgunluk 5, korku 2.",
+    "tarif": "Yatay sütun grafik: bekçinin duygusu: sorumluluk 11, kaygı 7, yorgunluk 4, mutluluk 2.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/6/T.D.6.7/T6_D7_G01.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 13,
    "kod": "T6_D7_013",

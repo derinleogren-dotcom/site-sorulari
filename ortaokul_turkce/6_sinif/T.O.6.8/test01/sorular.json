@@ -362,32 +362,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Okul kütüphanecisi, Eylül-Kasım arasında ödünç verilen tarih ve kahramanlık kitaplarını aylara göre saymıştır.\n\n<b>Kasım ayında ödünç alınan kitap sayısı, Eylül ayındakinden kaç fazladır?</b>",
+   "kok": "Okul kütüphanecisi, mart ayında yapılan Dünya Şiir Günü etkinliğinden önce ve sonra ödünç verilen şiir kitaplarını aylara göre saymıştır.\n\n<b>Grafiğe göre nisan ayında ödünç alınan şiir kitabı sayısı, şubat ayındakinden kaç fazladır?</b>",
    "secenekler": [
     "4",
-    "13",
-    "17",
-    "25"
+    "14",
+    "18",
+    "26"
    ],
-   "cevap": "C",
-   "ilke": "İki değerin farkı alınır.",
-   "veri": "25 - 8 = 17",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "Grafikten iki ayın değeri okunup farkı alınır.",
+   "veri": "Şubat 12, nisan 26.",
+   "sonuc": "26−12=14. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: Ekim ile Eylül farkıdır.",
-    "A": "Karıştırılan kavram: Kasım ile Ekim farkıdır.",
-    "D": "Karıştırılan kavram: Kasım değeridir."
+    "A": "Mart ile nisan arasındaki fark alınmıştır.",
+    "C": "Mart ile şubat arasındaki fark alınmıştır.",
+    "D": "Nisan değeri doğrudan yazılmıştır."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_O8_V05.png",
+   "gorsel": "gorseller/T6_O8_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: okul kütüphanesinden ödünç alınan tarih ve kahramanlık kitabı sayısı: Eylül 8, Ekim (müze gezisi) 21, Kasım 25.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: ödünç alınan şiir kitabı: Şubat 12, Mart (Dünya Şiir Günü) 30, Nisan 26.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.8/T6_O8_V05.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 9,
    "kod": "T6_O8_009",
@@ -405,7 +404,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Müze gezisinin ardından kütüphanedeki tarih ve kahramanlık kitabı ödünçlerini inceleyen öğrenciler şu yargılara varmıştır:\n\nI. Gezi ayında alınan kitap sayısı, bir önceki ayın iki katından fazladır.\nII. Üç ayda toplam 54 kitap ödünç alınmıştır.\nIII. Kasım ayındaki artış, Ekim ayındaki artıştan fazladır.\n\n<b>Öğrencilerin yargılarından hangileri grafikle desteklenir?</b>",
+   "kok": "Okulun küçük müzesini tanıtmak için 2. haftada koridorlara afişler asılmıştır. Öğrenciler, dört haftalık ziyaretçi grafiğini inceleyerek şu yargılara varmıştır:\n\nI. Afişlerin asıldığı hafta ziyaretçi sayısı, bir önceki haftanın iki katından fazladır.\nII. Dört haftada müzeyi toplam 315 kişi ziyaret etmiştir.\nIII. Ziyaretçi sayısı her hafta bir önceki haftadan fazladır.\n\n<b>Öğrencilerin yargılarından hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -413,24 +412,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "21 > 16 (I doğru). 8 + 21 + 25 = 54 (II doğru). Kasım artışı 4, Ekim artışı 13 (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Her yargı, grafikteki değerlerle tek tek sınanır.",
+   "veri": "1. hafta 40, 2. hafta 95, 3. hafta 110, 4. hafta 70.",
+   "sonuc": "95>80 olduğu için I doğru; 40+95+110+70=315 olduğu için II doğru; 4. haftada düşüş olduğu için III yanlıştır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "II'deki toplam hesaplanmamıştır.",
+    "C": "I'de iki kat karşılaştırması yapılmamış, III'te 4. hafta gözden kaçmıştır.",
+    "D": "4. haftadaki düşüş gözden kaçmıştır."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T6_O8_V05.png",
+   "gorsel": "gorseller/T6_O8_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: okul kütüphanesinden ödünç alınan tarih ve kahramanlık kitabı sayısı: Eylül 8, Ekim (müze gezisi) 21, Kasım 25.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: okul müzesinin haftalık ziyaretçi sayısı: 1. hafta 40, 2. hafta (afişler asıldı) 95, 3. hafta 110, 4. hafta 70.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.8/T6_O8_V05.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 10,
    "kod": "T6_O8_010",

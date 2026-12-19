@@ -319,32 +319,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Anıt müdürlüğü, yaz aylarında zafer anıtını ziyaret edenlerin sayısını grafikle duyurmuştur.\n\n<b>Ağustos ayındaki ziyaretçi sayısı, Temmuz ayındakinden kaç bin kişi fazladır?</b>",
+   "kok": "Bir şehir müzesinde her yıl 23 Nisan'da Çocuk Şenliği düzenlenmektedir. Müze müdürlüğü, yılın ilk beş ayındaki ziyaretçi sayılarını grafikle duyurmuştur.\n\n<b>Grafiğe göre nisan ayındaki ziyaretçi sayısı, mart ayındakinden kaç bin kişi fazladır?</b>",
    "secenekler": [
-    "33",
-    "36",
-    "38",
-    "48"
+    "18",
+    "16",
+    "22",
+    "27"
    ],
    "cevap": "A",
-   "ilke": "İki değerin farkı alınır.",
-   "veri": "48 - 15 = 33",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Çizgi grafikte iki noktanın değeri okunup farkı alınır.",
+   "veri": "Mart 9 bin, nisan 27 bin.",
+   "sonuc": "27−9=18 bin kişi. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: Ağustos ile Haziran farkıdır.",
-    "C": "Karıştırılan kavram: Ağustos ile Eylül farkıdır.",
-    "D": "Karıştırılan kavram: Ağustos değeridir."
+    "B": "Nisan ile mayıs arasındaki fark alınmıştır.",
+    "C": "Nisan ile şubat arasındaki fark alınmıştır.",
+    "D": "Nisan değeri doğrudan yazılmıştır."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_O9_V04.png",
+   "gorsel": "gorseller/T6_O9_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: bir zafer anıtını aylara göre ziyaret eden kişi sayısı (bin kişi): Haziran 12, Temmuz 15, Ağustos 48, Eylül 10.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik: şehir müzesinin aylık ziyaretçi sayısı (bin kişi): Ocak 6, Şubat 5, Mart 9, Nisan 27, Mayıs 11.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.9/T6_O9_V04.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 8,
    "kod": "T6_O9_008",
@@ -362,7 +361,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Zafer anıtının ziyaretçi grafiğini inceleyen Selim şu notları almıştır:\n\nI. Ziyaretçi sayısı Haziran'dan Ağustos'a kadar sürekli artmıştır.\nII. Ağustos'taki ziyaretçi sayısı, Haziran'dakinin dört katıdır.\nIII. Eylül'deki ziyaretçi sayısı, Haziran'dakinden fazladır.\n\n<b>Selim'in notlarından hangileri grafikle desteklenir?</b>",
+   "kok": "Okul kütüphanesinin beş haftalık ziyaretçi grafiğini inceleyen Selim, 4. haftanın sınav haftası olduğunu öğrenmiş ve şu notları almıştır:\n\nI. Ziyaretçi sayısı 1. haftadan 4. haftaya kadar her hafta artmıştır.\nII. 4. haftadaki ziyaretçi sayısı, 1. haftadakinin dört katıdır.\nIII. 5. haftadaki ziyaretçi sayısı, 1. haftadakinden fazladır.\n\n<b>Selim'in notlarından hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -370,24 +369,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "12 < 15 < 48 (I doğru). 48 = 4 × 12 (II doğru). 10 < 12 (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Her not, grafikteki değerlerle tek tek sınanır.",
+   "veri": "1. hafta 30, 2. hafta 45, 3. hafta 60, 4. hafta 120, 5. hafta 25.",
+   "sonuc": "I doğru (30→45→60→120); II doğru (120=4×30); III yanlış (25<30). Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "II'deki kat hesabı yapılmamıştır.",
+    "C": "I gözden kaçmış, 5. hafta yanlış okunmuştur.",
+    "D": "5. haftadaki düşüş gözden kaçmıştır."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T6_O9_V04.png",
+   "gorsel": "gorseller/T6_O9_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: bir zafer anıtını aylara göre ziyaret eden kişi sayısı (bin kişi): Haziran 12, Temmuz 15, Ağustos 48, Eylül 10.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik: okul kütüphanesinin haftalık ziyaretçi sayısı: 1. hafta 30, 2. hafta 45, 3. hafta 60, 4. hafta 120, 5. hafta 25.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.9/T6_O9_V04.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 9,
    "kod": "T6_O9_009",

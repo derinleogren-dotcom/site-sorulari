@@ -233,32 +233,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, saksıdan ne çıkacağını tahmin etti.\n\n<b>Can, tahmininin doğru olup olmadığını en iyi nasıl anlayabilir?</b>",
+   "kok": "Can, fen bilimleri dersinde arkadaşlarına bir tahminde bulundu ve bir deney planı hazırladı.\n\n<b>Deney planına göre Can, tahmininin doğru olup olmadığını en iyi nasıl anlayabilir?</b>",
    "secenekler": [
     "Arkadaşlarının tahminlerini sayarak",
     "Tahminini her gün yüksek sesle tekrarlayarak",
-    "Saksıyı hemen kazıp tohumu çıkararak",
-    "Saksıyı düzenli sulayıp birkaç hafta sonra neyin çıktığını gözlemleyerek"
+    "Buz küplerini hemen dondurucuya geri koyarak",
+    "İki tabağı aynı anda yerleştirip buzların erime süresini saatle ölçerek"
    ],
    "cevap": "D",
-   "ilke": "Tahmin, sonradan gözlem ya da bilgiyle doğrulanır.",
-   "veri": "Bitkinin çıkması zaman alır; gözlem gerekir.",
+   "ilke": "Bir tahmin, gözlem ve ölçümle doğrulanır.",
+   "veri": "Planda iki tabak, iki eş buz küpü ve saat vardır; D bunları kullanarak sonucu gözlemleyip ölçüyor.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: doğrulama yoktur.",
-    "C": "Ters ilişki: büyümeyi engeller.",
-    "A": "Karıştırılan kavram: çoğunluk doğruluğu göstermez."
+    "A": "Çoğunluk yanılgısı: başkalarının tahmini kanıt değildir.",
+    "B": "Tekrar yanılgısı: tekrarlamak tahmini doğrulamaz.",
+    "C": "Gözlemi engeller: deney yapılmadan sonuç görülemez."
    },
    "beceri": "tahmini doğrulama",
    "surum": 1,
    "mantik": "K7 uygulama",
-   "gorsel": "gorseller/T5_K9_V03.png",
+   "gorsel": "gorseller/T5_K9_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Can, içinde yeni tohum ekilmiş, henüz filiz vermemiş toprak bir saksıya bakıyor; düşünce balonunda bakla veren yeşil bezelye bitkisi.",
+    "tur": "kart",
+    "tarif": "Deney planı kartı: buz küpü tahmini",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.9/T5_K9_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 6,
    "kod": "T5_K9_006",
@@ -491,32 +490,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğretmen, kapak tahmininde tam isabet edemeyen öğrencilerle ek bir çalışma yapacak.\n\n<b>Tahmini tam olarak doğru çıkmayan öğrenci sayısı kaçtır?</b>",
+   "kok": "5-A sınıfındaki öğrenciler, izleyecekleri filmin konusunu afişine bakarak tahmin etti; filmden sonra tahminlerini değerlendirdiler. Öğretmen, tahmini tam olarak doğru çıkmayanlarla ek bir çalışma yapacak.\n\n<b>Grafiğe göre bu çalışmaya katılacak öğrenci sayısı kaçtır?</b>",
    "secenekler": [
-    "3",
-    "7",
-    "10",
-    "14"
+    "4",
+    "9",
+    "11",
+    "13"
    ],
-   "cevap": "C",
-   "ilke": "Kısmen doğru ve yanlış sütunları toplanır.",
-   "veri": "7 + 3 = 10",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "\"Tam doğru çıkmayan\" ifadesi, kısmen doğru ve yanlış tahminlerin toplamını kapsar.",
+   "veri": "Kısmen doğru 9, yanlış 4; 9 + 4 = 13.",
+   "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: yanlışlar eklenmemiştir.",
-    "A": "Eksik adım: kısmen doğrular eklenmemiştir.",
-    "D": "Ters ilişki: doğru tahmin sayısıdır."
+    "A": "Eksik okuma: yalnızca yanlış tahminler alınmış.",
+    "B": "Eksik okuma: yalnızca kısmen doğru tahminler alınmış.",
+    "C": "Yanlış sütun: doğru tahmin edenler sayılmış."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_K9_G01.png",
+   "gorsel": "gorseller/T5_K9_012.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-C sınıfında kitap kapağından konu tahmini sonuçları: doğru tahmin 14, kısmen doğru 7, yanlış 3.",
+    "tarif": "Sütun grafik: 5-A sınıfında film afişinden konu tahmini sonuçları (doğru 11, kısmen 9, yanlış 4)",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.9/T5_K9_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 12,
    "kod": "T5_K9_012",
@@ -534,7 +532,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "5-C sınıfı 24 öğrencidir. Grafiği inceleyen Ece şu notları aldı:\n\nI. Öğrencilerin yarısından fazlasının tahmini tam olarak doğru çıkmıştır.\nII. Kısmen doğru tahmin edenler, yanlış tahmin edenlerin iki katından fazladır.\nIII. Tahmini yanlış çıkanlar, sınıfın dörtte birinden fazladır.\n\n<b>Ece'nin notlarından hangileri grafikle doğrulanır?</b>",
+   "kok": "5-B sınıfındaki 30 öğrenci, okul turnuvasının final maçı için birer tahmin yaptı. Grafiği inceleyen Deniz şu notları aldı:\n\nI. Öğrencilerin yarısı kırmızı takımın kazanacağını tahmin etmiştir.\nII. Mavi takımın kazanacağını tahmin edenler, beraberlik tahmin edenlerin iki katıdır.\nIII. Beraberlik tahmin edenler, sınıfın dörtte birinden fazladır.\n\n<b>Grafikteki verilere göre Deniz'in notlarından hangileri doğrudur?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -542,24 +540,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "14 > 12 (I doğru). 7 > 6 (II doğru). 24'ün dörtte biri 6; 3 < 6 (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Notlar, grafikteki değerlerle ve toplam öğrenci sayısıyla karşılaştırılarak doğrulanır.",
+   "veri": "I: 15, 30'un yarısıdır (doğru). II: 10 = 2 × 5 (doğru). III: 30'un dörtte biri 7,5; 5 bundan azdır (yanlış).",
+   "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "Eksik doğrulama: II de grafikle desteklenir.",
+    "C": "Yanlış hesap: dörtte bir yanlış bulunmuş.",
+    "D": "Aşırı genelleme: III grafikle çelişir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_K9_G01.png",
+   "gorsel": "gorseller/T5_K9_013.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-C sınıfında kitap kapağından konu tahmini sonuçları: doğru tahmin 14, kısmen doğru 7, yanlış 3.",
+    "tarif": "Yatay sütun grafik: 5-B sınıfının (30 öğrenci) final maçı tahminleri (kırmızı 15, mavi 10, beraberlik 5)",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.9/T5_K9_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 13,
    "kod": "T5_K9_013",

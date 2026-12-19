@@ -534,32 +534,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf kütüphanesindeki kitaplar \"bilgi aramak için başvurulan kitaplar\" ve \"keyif için okunan kitaplar\" diye ikiye ayrılacak.\n\n<b>Aşağıdakilerin hangisinde yalnızca \"bilgi aramak için başvurulan kitaplar\" vardır?</b>",
+   "kok": "Sınıf kitaplığındaki kitapların adları kartlara yazıldı. Kitaplar \"bilgi aramak için başvurulan kitaplar\" ve \"keyif için okunan kitaplar\" diye ikiye ayrılacak.\n\n<b>Kartlardaki kitaplardan hangilerinin tamamı \"bilgi aramak için başvurulan kitaplar\" grubundadır?</b>",
    "secenekler": [
-    "Çizgi roman, şiir kitabı, masal kitabı",
-    "Sözlük, atlas, ansiklopedi",
-    "Sözlük, masal kitabı, atlas",
-    "Şiir kitabı, ansiklopedi"
+    "Uzay Kedisi, Şiirlerle Dört Mevsim, Keloğlan Masalları",
+    "Türkçe Sözlük, Türkiye Atlası, Çocuk Ansiklopedisi",
+    "Türkçe Sözlük, Keloğlan Masalları, Türkiye Atlası",
+    "Şiirlerle Dört Mevsim, Çocuk Ansiklopedisi"
    ],
    "cevap": "B",
    "ilke": "Kitaplar kullanım amacına göre gruplanabilir.",
-   "veri": "Sözlük, atlas ve ansiklopedi bilgiye başvurmak için kullanılır.",
+   "veri": "Sözlük, atlas ve ansiklopedi bilgi aramak için başvurulan kaynaklardır.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: bunlar keyif için okunur.",
-    "C": "Karıştırılan kavram: masal kitabı keyif içindir.",
-    "D": "Karıştırılan kavram: şiir kitabı keyif içindir."
+    "A": "Ters grup: hepsi keyif için okunan kitaplardır.",
+    "C": "Karışık grup: masal kitabı keyif için okunur.",
+    "D": "Karışık grup: şiir kitabı keyif için okunur."
    },
    "beceri": "gruplama",
    "surum": 1,
    "mantik": "K2 belirleme",
-   "gorsel": "gorseller/T5_O11_V11.png",
+   "gorsel": "gorseller/T5_O11_013.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sekiz kart: sözlük, atlas, ansiklopedi, çizgi roman, yemek kitabı, şiir kitabı (kalpli kapak), masal kitabı (şatolu kapak), e-kitap okuyucu.",
+    "tur": "kart",
+    "tarif": "Sınıf kitaplığındaki sekiz kitabın ad kartları",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.11/T5_O11_V11.png"
+    "cizen": "kompoze.py"
    },
    "no": 13,
    "kod": "T5_O11_013",
@@ -620,7 +619,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Şemadaki sol daire \"canlılar\", sağ daire \"uçabilenler\" grubudur. Şemayı genişletmek isteyen öğrenciler şunları söyledi:\n\nBerk: \"Tavuk şemaya eklenecek olsaydı sol dairenin yalnız kendine ait alanına yazılırdı.\"\nDefne: \"Şemaya arı eklenecek olsaydı ortak alana yazılırdı.\"\nKaan: \"Uçurtma ortak alana alınmalıdır, çünkü uçar.\"\n\n<b>Hangi öğrencilerin söyledikleri doğrudur?</b>",
+   "kok": "Elif'in hazırladığı şemayı genişletmek isteyen öğrenciler şunları söyledi:\n\nBerk: \"Ahtapot şemaya eklenecek olsaydı ortak alana yazılırdı.\"\nDefne: \"Kedi şemaya eklenecek olsaydı iki dairenin de dışında kalırdı.\"\nKaan: \"Yunus ortak alana alınmalıdır, çünkü suda yaşar.\"\n\n<b>Şemadaki gruplara göre hangi öğrencilerin söyledikleri doğrudur?</b>",
    "secenekler": [
     "Berk ve Defne",
     "Yalnız Defne",
@@ -628,24 +627,23 @@
     "Berk, Defne ve Kaan"
    ],
    "cevap": "A",
-   "ilke": "Bir unsur, uyduğu ölçütlerin hepsini gösteren alana yazılır.",
-   "veri": "Tavuk canlıdır ama uçamaz; yalnızca sol alana yazılır (Berk). Arı canlıdır ve uçar (Defne). Uçurtma canlı değildir; yalnızca sağ alandadır (Kaan yanlış).",
-   "sonuc": "Doğru söyleyenler Berk ve Defne'dir.",
+   "ilke": "Venn şemasında ortak alan, iki ölçütü birlikte taşıyan öğeleri gösterir.",
+   "veri": "Ahtapot hem suda yaşar hem yumurtlar (ortak alan). Kedi suda yaşamaz ve yumurtlamaz (dışarıda). Yunus suda yaşar ama yumurtlamaz; yalnız sol dairede kalır.",
+   "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: Berk de doğrudur.",
-    "C": "Karıştırılan kavram: uçurtma canlı değildir.",
-    "D": "Karıştırılan kavram: Kaan yanlıştır."
+    "B": "Eksik değerlendirme: Berk'in sözü de doğrudur.",
+    "C": "Tek ölçüte bakma: Kaan, yunusun yumurtlamadığını gözden kaçırmış.",
+    "D": "Aşırı genelleme: Kaan'ın sözü yanlıştır."
    },
    "beceri": "iki ölçütlü sınıflandırma",
    "surum": 1,
    "mantik": "K13 görüş",
-   "gorsel": "gorseller/T5_O11_V12.png",
+   "gorsel": "gorseller/T5_O11_015.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Venn şeması: sol daire kedi ve inek; kesişimde leylek ve serçe; sağ dairede uçak, uçurtma, balonlar.",
+    "tur": "grafik",
+    "tarif": "Venn şeması: Suda yaşayanlar / Yumurtlayanlar (yunus, balina | alabalık, yengeç | tavuk, yılan)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.11/T5_O11_V12.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 15,
    "kod": "T5_O11_015",
@@ -705,7 +703,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Oyun sayımının ardından sınıf başkanı şu notları aldı:\n\nI. En kalabalık grup kutu oyunlarıdır.\nII. Bahçe oyunları, kart oyunlarından fazladır.\nIII. Oyunlar türlerine göre dört gruba ayrılmıştır.\n\n<b>Sınıf başkanının notlarından hangileri grafikle desteklenir?</b>",
+   "kok": "5-D sınıfı, sınıf kitaplığındaki kitapları türlerine göre sınıflandırıp saydı. Sayımın ardından sınıf başkanı şu notları aldı:\n\nI. En kalabalık grup bilim kitaplarıdır.\nII. Şiir kitapları, roman kitaplarından fazladır.\nIII. Kitaplar türlerine göre dört gruba ayrılmıştır.\n\n<b>Grafikteki verilere göre sınıf başkanının notlarından hangileri doğrudur?</b>",
    "secenekler": [
     "I ve III",
     "Yalnız II",
@@ -713,24 +711,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Grafik verisi öncüllerle tek tek karşılaştırılır.",
-   "veri": "Kutu oyunu 9 ile en kalabalıktır (I). Bahçe 4, kart 6'dır (II yanlış). Grafikte dört tür vardır (III).",
-   "sonuc": "Doğru olanlar I ve III'tür.",
+   "ilke": "Notlar grafikteki sütun sayısı ve değerleriyle karşılaştırılarak doğrulanır.",
+   "veri": "I: Bilim 10 ile en fazladır (doğru). II: Şiir 5, roman 7 (yanlış). III: Grafikte dört tür vardır (doğru).",
+   "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: II yanlıştır.",
-    "C": "Grafik okuma hatası: II yanlıştır.",
-    "D": "Grafik okuma hatası: II yanlıştır."
+    "B": "Ters okuma: şiir ve roman değerleri karıştırılmış.",
+    "C": "Ters okuma: II yanlıştır.",
+    "D": "Aşırı genelleme: II grafikle çelişir."
    },
    "beceri": "grafik okuma",
    "surum": 1,
    "mantik": "K1 öncüllü grafik",
-   "gorsel": "gorseller/T5_O11_G01.png",
+   "gorsel": "gorseller/T5_O11_017.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-C sınıfının oyun kütüphanesindeki oyunlar: kutu oyunu 9, kart oyunu 6, zekâ oyunu 7, bahçe oyunu 4.",
+    "tarif": "Sütun grafik: 5-D sınıf kitaplığı, türlere göre kitap sayısı (masal 8, şiir 5, bilim 10, roman 7)",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.O.5.11/T5_O11_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 17,
    "kod": "T5_O11_017",

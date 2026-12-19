@@ -1,0 +1,391 @@
+{
+ "sorular": [
+  {
+   "no": 2,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_O16_002.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "orta",
+    "kalip": [
+     "görselli",
+     "metin",
+     "bölüm"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "\"Uçurtma\" öyküsünün resimleri panoya karışık sırayla asılmış. Öyküde Kerem bir sorunla karşılaşır ve bu sorun çözülür.\n\n<b>Öykünün sonuç bölümünü gösteren resim ve bu bölümün öykünün sorunuyla bağlantısı aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+    "secenekler": [
+     "2 · Kerem uçurtmasını ilk kez uçurur.",
+     "4 · Ağaç uçurtmayı yırtarak sorunu çözer.",
+     "1 · Yırtılan uçurtma dedesiyle onarılıp yeniden uçurularak sorun çözülür.",
+     "3 · Kerem uçurtmayı kendisi yırttığı için üzülür."
+    ],
+    "cevap": "C",
+    "ilke": "Sonuç bölümünde öykünün sorunu çözülür ve olaylar bağlanır.",
+    "veri": "Doğru sıra 2 - 4 - 3 - 1'dir. Sorun, uçurtmanın ağaca takılıp yırtılmasıdır; 1. resimde uçurtma onarılıp dedeyle uçuruluyor.",
+    "sonuc": "Doğru cevap C'dir.",
+    "celdiriciler": {
+     "A": "Giriş bölümü: 2. resim öykünün başlangıcıdır.",
+     "B": "Düğüm bölümü: 4. resim sorunu başlatır, çözmez.",
+     "D": "Yanlış yorum: uçurtmayı ağaç yırtmıştır, Kerem değil."
+    },
+    "beceri": "sonuç-sorun bağlantısı",
+    "surum": 1,
+    "mantik": "K5 çok sütunlu",
+    "gorsel": "gorseller/T5_O16_002.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Karışık dört kare \"Uçurtma\": 1 dede ile onarılmış uçurtmayı uçurma; 2 tepede yeni uçurtma; 3 yırtık uçurtmayla üzgün Kerem; 4 uçurtma ağaca takılıp yırtılıyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 2,
+    "kod": "T5_O16_002",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   }
+  },
+  {
+   "no": 4,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_O16_004.png",
+   "neden": "bilgisiz: gri çizgili sahte metin şeması",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "bilgilendirici"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Şema, \"Bal Arıları\" başlıklı bilgilendirici bir metnin paragraflarını renklerle ve ayraçlarla gruplamaktadır.\n\n<b>Şemadaki gruplamaya göre aşağıdakilerden hangisi söylenebilir?</b>",
+    "secenekler": [
+     "Metin serim, düğüm ve çözüm bölümlerinden oluşur.",
+     "Metin giriş, gelişme ve sonuç bölümlerinden oluşur; gelişme bölümü üç paragraftır.",
+     "Metnin her paragrafı ayrı bir konuyu anlatır.",
+     "Metnin sonuç bölümü üç paragraftır."
+    ],
+    "cevap": "B",
+    "ilke": "Bilgilendirici metinler giriş, gelişme ve sonuç bölümleriyle düzenlenir.",
+    "veri": "Mavi paragraf konuyu tanıtıyor (giriş), üç turuncu paragraf ayrıntıları veriyor (gelişme), yeşil paragraf \"Kısacası\" ile toparlıyor (sonuç).",
+    "sonuc": "Doğru cevap B'dir.",
+    "celdiriciler": {
+     "A": "Tür karıştırma: serim-düğüm-çözüm öyküleyici metinlerde kullanılır.",
+     "C": "Şemayla çelişir: bütün paragraflar bal arılarını anlatır.",
+     "D": "Yanlış okuma: sonuç bölümü tek paragraftır."
+    },
+    "beceri": "bilgilendirici metin bölümleri",
+    "surum": 1,
+    "mantik": "K12 şema okuma",
+    "gorsel": "gorseller/T5_O16_004.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Bilgilendirici metin şeması: \"Bal Arıları\", beş paragraf, 1 mavi, 2-4 turuncu, 5 yeşil, ayraçlarla gruplanmış",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 4,
+    "kod": "T5_O16_004",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 7,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_O16_007.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "öncüllü"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Öğrenciler, \"Patlak Lastik\" öyküsünün sıralı resimleri hakkında şunları söyledi:\n\nI. 1. resim serim bölümüdür; kişiler ve mekân tanıtılır.\nII. 3. resimdeki olay, 2. resimdeki olayın sonucudur.\nIII. 4. resim öykünün çözüm bölümüdür.\n\n<b>Resimlere göre öğrencilerin söylediklerinden hangileri doğrudur?</b>",
+    "secenekler": [
+     "Yalnız I",
+     "I ve III",
+     "II ve III",
+     "I, II ve III"
+    ],
+    "cevap": "D",
+    "ilke": "Bölümler birbirine neden-sonuç ilişkisiyle bağlanır.",
+    "veri": "1. resimde aile yolculukta tanıtılıyor (serim). 2. resimde lastik patlıyor; 3. resimde bu yüzden lastik değiştiriliyor. 4. resimde aile nineye kavuşuyor (çözüm).",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Eksik değerlendirme: II ve III de doğrudur.",
+     "B": "Neden-sonuç ilişkisini görememe: II gözden kaçmış.",
+     "C": "Serimi tanımama: I de doğrudur."
+    },
+    "beceri": "bölümler arası bağlantı",
+    "surum": 1,
+    "mantik": "K1 öncüllü",
+    "gorsel": "gorseller/T5_O16_007.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Sıralı dört kare \"Patlak Lastik\": 1 aile arabada şarkı söylüyor; 2 lastik patlıyor; 3 baba ve kız lastiği değiştiriyor; 4 aile nineye kavuşuyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 7,
+    "kod": "T5_O16_007",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   }
+  },
+  {
+   "no": 9,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_O16_009.png",
+   "neden": "bilgisiz: gri çizgili sahte gazete sayfası",
+   "soru": {
+    "zorluk": "kolay",
+    "kalip": [
+     "görselli",
+     "metin",
+     "haber"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Okul gazetesinin bu sayısında bir haber yer alıyor.\n\n<b>Haberin sarıyla vurgulanmış ilk paragrafında hangi bilgiler yer almaktadır?</b>",
+    "secenekler": [
+     "Haberle ilgisi olmayan bir anı",
+     "Haberi yazanın duyguları ve hayalleri",
+     "Olayın ne olduğu, kimin, nerede ve ne zaman yaptığı",
+     "Yangın tüpünün kullanım adımları"
+    ],
+    "cevap": "C",
+    "ilke": "Haber metninin girişinde olayın temel bilgileri (5N1K) verilir.",
+    "veri": "İlk paragrafta kim (Kadıköy İtfaiyesi ekibi), ne zaman (14 Mart Cuma), nerede (okul bahçesi) ve ne (yangın tatbikatı) bilgileri var.",
+    "sonuc": "Doğru cevap C'dir.",
+    "celdiriciler": {
+     "A": "Metinle çelişir: paragraf haberin kendisini anlatır.",
+     "B": "Tür karıştırma: haber, duygu ve hayal anlatmaz.",
+     "D": "Yanlış paragraf: yangın tüpü gelişmedeki 3. paragrafta anlatılır."
+    },
+    "beceri": "haber girişi",
+    "surum": 1,
+    "mantik": "K4 çıkarım",
+    "gorsel": "gorseller/T5_O16_009.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Okul gazetesi haber sayfası: başlık, sarıyla vurgulanmış ilk paragraf ve devam paragrafları (gerçek metinli)",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 9,
+    "kod": "T5_O16_009",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 11,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_O16_011.png",
+   "neden": "bilgisiz: gri çizgili sahte mektup şeması",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "mektup"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Şemada Kaan'ın dedesine yazdığı mektubun bölümleri renklerle gösterilmiştir. Kaan, mektubuna şu cümleyi de ekleyecek: \"Sevgili Dedeciğim,\"\n\n<b>Şemaya göre bu cümle hangi bölüme yazılmalıdır?</b>",
+    "secenekler": [
+     "Mavi renkli hitap satırına",
+     "Sağ üstteki tarih bölümüne",
+     "Turuncu gövde paragraflarından birine",
+     "Yeşil renkli kapanış satırına"
+    ],
+    "cevap": "A",
+    "ilke": "Mektup; tarih, hitap, gövde ve kapanış-imza bölümlerinden oluşur.",
+    "veri": "Mektupta hitap, tarihten sonra ve gövdeden önce gelen sol üstteki mavi satırdır.",
+    "sonuc": "Doğru cevap A'dır.",
+    "celdiriciler": {
+     "B": "Yanlış bölüm: sağ üstte tarih yazılıdır.",
+     "C": "Yanlış bölüm: gövde paragrafları mektubun konusunu anlatır.",
+     "D": "Yanlış bölüm: yeşil satır kapanış ve veda sözüdür."
+    },
+    "beceri": "mektup bölümleri",
+    "surum": 1,
+    "mantik": "K12 şema okuma",
+    "gorsel": "gorseller/T5_O16_011.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Mektup şeması: sağ üstte tarih, boş mavi hitap kutusu, üç turuncu gövde paragrafı, boş yeşil kapanış kutusu ve imza",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 11,
+    "kod": "T5_O16_011",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 17,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_O16_017.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "orta",
+    "kalip": [
+     "görselli",
+     "metin",
+     "karşılaştırma"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Resimler, eve döndüğünde kapıda kalan Eda'nın öyküsü için hazırlanmıştır. Öğretmen, 2. resmin öyküyle bağlantılı olmadığını söyledi. Bu resim çıkarılıp yerine yeni bir gelişme resmi konacak.\n\n<b>Yeni gelişme resminde aşağıdakilerden hangisinin anlatılması öykünün bölümlerini en iyi bağlar?</b>",
+    "secenekler": [
+     "Eda'nın kendi anahtarıyla kapıyı açması",
+     "Eda'nın lunaparkta eğlenmeye devam etmesi",
+     "Eda'nın okulda bir ödül alması",
+     "Eda'nın komşusu Nermin Teyze'nin kapısını çalıp yedek anahtarı istemesi"
+    ],
+    "cevap": "D",
+    "ilke": "Gelişme bölümü, girişteki sorunla sonuçtaki çözüm arasında bağlantı kurar.",
+    "veri": "1. resimde Eda anahtarını bulamıyor; 3. resimde Nermin Teyze yedek anahtarla kapıyı açıyor. Aradaki olay, Eda'nın komşudan yardım istemesidir.",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Resimle çelişir: Eda'nın anahtarı yoktur.",
+     "B": "İlgisiz olay: çıkarılan resmi sürdürür.",
+     "C": "İlgisiz olay: sorunla bağlantısı yok."
+    },
+    "beceri": "bölüm bağlantısı",
+    "surum": 1,
+    "mantik": "K17 bağlantı kurma",
+    "gorsel": "gorseller/T5_O16_017.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Üç kare \"Kapıda Kalan Eda\": 1 Eda çantasında anahtar bulamıyor; 2 lunaparkta eğlenen Eda (ilgisiz); 3 komşu kadın yedek anahtarla kapıyı açıyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 17,
+    "kod": "T5_O16_017",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   }
+  },
+  {
+   "no": 18,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_O16_018.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "görüş"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "\"Bir Fidan Diktik\" öyküsünün resimleri karışık sırayla verilmiştir. Resimler üzerine öğrenciler şunları söyledi:\n\nSelin: \"Öykünün doğru sırası 3 - 1 - 2'dir.\"\nKerem: \"2. resim öykünün sonuç bölümüdür.\"\nEce: \"1. resim girişten önce gelmelidir, çünkü fidan sulanmadan satın alınamaz.\"\n\n<b>Resimlere göre hangi öğrencilerin söyledikleri doğrudur?</b>",
+    "secenekler": [
+     "Selin ve Kerem",
+     "Yalnız Selin",
+     "Kerem ve Ece",
+     "Selin, Kerem ve Ece"
+    ],
+    "cevap": "A",
+    "ilke": "Bölümler, olayların mantıklı akışına göre sıralanır.",
+    "veri": "Önce fidan alınır (3), sonra dikilip sulanır (1), bir yıl sonra gölgesinde oturulur (2). Sıra 3 - 1 - 2'dir; 2. resim sonuçtur. Ece'nin söylediği olay sırasıyla çelişir.",
+    "sonuc": "Doğru cevap A'dır.",
+    "celdiriciler": {
+     "B": "Eksik değerlendirme: Kerem'in söylediği de doğrudur.",
+     "C": "Sıra hatası: Ece'nin söylediği yanlıştır.",
+     "D": "Aşırı genelleme: Ece'nin söylediği yanlıştır."
+    },
+    "beceri": "bölüm sıralama",
+    "surum": 1,
+    "mantik": "K13 görüş",
+    "gorsel": "gorseller/T5_O16_018.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Karışık üç kare \"Fidan\": 1 çocuklar fidanı sulayıp destek kazığı bağlıyor; 2 bir yıl sonra büyüyen ağacın gölgesinde oturuyorlar; 3 fidanlıktan fidan alıyorlar",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 18,
+    "kod": "T5_O16_018",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   }
+  },
+  {
+   "no": 19,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_O16_019.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "kolay",
+    "kalip": [
+     "görselli",
+     "metin",
+     "bağlam"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "\"Bisiklet Yarışı\" öyküsünün bölümleri resimlerde sırasıyla verilmiştir. Öyküden bir cümle: \"Yarışın ortasında Ali'nin bisikletinin zinciri birden yerinden çıktı.\"\n\n<b>Resimlere göre bu cümle öykünün hangi bölümünde yer alır?</b>",
+    "secenekler": [
+     "Çözüm (4. resim)",
+     "Serim (1. resim)",
+     "Düğüm (2. resim)",
+     "Gelişme (3. resim)"
+    ],
+    "cevap": "C",
+    "ilke": "Cümlenin bölümü, anlattığı olaydan anlaşılır.",
+    "veri": "Zincirin çıkması olayın akışını değiştiren sorundur ve 2. resimde gösterilmiştir; bu bölüm düğümdür.",
+    "sonuc": "Doğru cevap C'dir.",
+    "celdiriciler": {
+     "A": "Yanlış bölüm: 4. resimde sorun çözülmüştür.",
+     "B": "Yanlış bölüm: 1. resimde yarış başlıyor, sorun yok.",
+     "D": "Yanlış bölüm: 3. resimde sorun çözülmeye çalışılıyor."
+    },
+    "beceri": "cümle-bölüm",
+    "surum": 1,
+    "mantik": "K16 cümleden bölüm",
+    "gorsel": "gorseller/T5_O16_019.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Sıralı dört kare \"Bisiklet Yarışı\": 1 başlangıç çizgisi; 2 Ali'nin zinciri çıkıyor; 3 arkadaşı durup yardım ediyor; 4 birlikte bitiş çizgisi",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 19,
+    "kod": "T5_O16_019",
+    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri"
+   }
+  }
+ ]
+}

@@ -185,32 +185,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Bir öyküde olayların geçtiği mekânlara ayrılan sayfa payları hesaplanmıştır. Köyde geçen bölümlerin payı %45'tir.\n\n<b>Bu hesaplamaya göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
+   "kok": "80 sayfalık bir öyküde olayların geçtiği mekânlara ayrılan sayfa payları hesaplanmıştır.\n\n<b>Grafiğe göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
    "secenekler": [
-    "En az yer verilen mekân trendir.",
+    "Hastanede geçen bölüm 16 sayfadır.",
     "Öyküde dört farklı mekân vardır.",
     "Olayların yarısından fazlası köyde geçmektedir.",
-    "Okulda geçen bölüm, hastanede geçenden fazladır."
+    "Trende geçen bölüm, okulda geçen bölümün yarısından kısadır."
    ],
    "cevap": "C",
    "ilke": "Hikâye unsurları: olay örgüsü (birbirine bağlı olaylar dizisi; giriş-gelişme-sonuç), mekân (olayın geçtiği yer), zaman (olayın geçtiği vakit), şahıs ve varlık kadrosu (olaya katılan insanlar, hayvanlar, nesneler) ve anlatıcı (birinci kişi 'ben' anlatıcı ya da her şeyi bilen üçüncü kişi anlatıcı).",
-   "veri": "%45.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "Köyün payı %45'tir; bu, yarıdan (%50) azdır.",
+   "sonuc": "C söylenemez.",
    "celdiriciler": {
-    "B": "4.",
-    "A": "%10.",
-    "D": "25>20."
+    "A": "80'in %20'si 16'dır; doğru.",
+    "B": "Grafikte dört mekân vardır; doğru.",
+    "D": "%10, %25'in yarısından (%12,5) azdır; doğru."
    },
    "beceri": "hikâye unsurları",
    "surum": 1,
    "mantik": "K5 pasta olumsuz",
-   "gorsel": "gorseller/T8_3_20_V05.png",
+   "gorsel": "gorseller/T8_3_20_005.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Pasta grafik: bir öyküde olayların geçtiği mekânların sayfa payı — köy %45, okul %25, hastane %20, tren %10.",
+    "tarif": "Yüzde etiketli pasta grafik: 80 sayfalık bir öyküde mekânların sayfa payı (köy %45, okul %25, hastane %20, tren %10).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.20/T8_3_20_V05.png"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "no": 5,
    "kod": "T8_3_20_005",
@@ -269,32 +268,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir yolculuk öyküsünün olayları zaman çizelgesine yerleştirilecektir. Öyküden bir bölüm şöyledir:\n\n\"Güneş doğarken yola çıktılar; öğle sıcağında bir çeşme başında dinlendiler; güneş batarken köye vardılar ve gece yıldızların altında uyudular.\"\n\n<b>Bu bölümde zamanın anlatımıyla ilgili hangisi doğrudur?</b>",
+   "kok": "Okuma kulübü, okudukları bir öykünün bölümlerini anlatılış sırasıyla bir akış şemasına yerleştirmiştir.\n\n<b>Şemaya göre öyküde zamanın anlatımıyla ilgili hangisi doğrudur?</b>",
    "secenekler": [
-    "Zamana hiç değinilmemiştir.",
-    "Olaylar birkaç yıla yayılmıştır.",
-    "Olaylar bir gün içinde, zaman sırasına göre anlatılmıştır.",
-    "Olaylar geriye dönüşle anlatılmıştır."
+    "Olaylar, oluş sırasına göre anlatılmıştır.",
+    "Öykü şimdiki zamanla başlar, geriye dönüşle geçmiş anlatılır ve yeniden şimdiye dönülür.",
+    "Bütün olaylar aynı gün içinde geçmektedir.",
+    "Öyküde zaman belirtilmemiştir."
    ],
-   "cevap": "C",
+   "cevap": "B",
    "ilke": "Hikâye unsurları: olay örgüsü (birbirine bağlı olaylar dizisi; giriş-gelişme-sonuç), mekân (olayın geçtiği yer), zaman (olayın geçtiği vakit), şahıs ve varlık kadrosu (olaya katılan insanlar, hayvanlar, nesneler) ve anlatıcı (birinci kişi 'ben' anlatıcı ya da her şeyi bilen üçüncü kişi anlatıcı).",
-   "veri": "Sabah-gece.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "1. ve 4. bölüm 2024'te, 2. ve 3. bölüm 1975 ve 1982'de geçer.",
+   "sonuc": "Şimdiden geçmişe dönülüp yeniden şimdiye gelinir: B.",
    "celdiriciler": {
-    "B": "Bir gün.",
-    "A": "Var.",
-    "D": "Sıralı."
+    "A": "Oluş sırası 1975 → 1982 → 2024 olurdu; öykü 2024 ile başlar.",
+    "C": "Yalnız 1. ve 4. bölüm aynı gündedir.",
+    "D": "Her bölümde yıl ve mevsim belirtilmiştir."
    },
    "beceri": "hikâye unsurları",
    "surum": 1,
-   "mantik": "K7 zaman çizgisi",
-   "gorsel": "gorseller/T8_3_20_V08.png",
+   "mantik": "K7 akış şeması: geriye dönüş",
+   "gorsel": "gorseller/T8_3_20_007.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Zaman çizelgesi: yatay çizgi üzerinde dört nokta — sabah (doğan güneş), öğle (tepede güneş), akşam (batan güneş), gece (hilal); her noktanın altında boş olay bandı.",
+    "tarif": "Akış şeması: bir öykünün dört bölümü anlatılış sırasıyla; 2024 sonbahar sabahı → 1975 yazı → 1982 kışı → 2024 aynı akşam.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.20/T8_3_20_V08.png"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "no": 7,
    "kod": "T8_3_20_007",
@@ -353,7 +351,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf kitaplığındaki bir masal şöyle başlar:\n\n\"Kurt, leyleği yemeğe çağırdı; çorbayı düz bir tabakta sundu. Leylek uzun gagasıyla bir yudum bile alamadı. Ertesi gün leylek, kurdu dar boyunlu bir testiden yemeğe davet etti.\"\n\nI. Varlık kadrosu kurt ve leylekten oluşur.\nII. Olaylar arasında neden-sonuç ilişkisi vardır.\nIII. Anlatıcı, olayların içindeki 'ben'dir.\n\n<b>Masalla ilgili bu yargılardan hangileri doğrudur?</b>",
+   "kok": "Sınıf kitaplığındaki bir masalın başlangıcı karta yazılmıştır. Öğrenciler masalla ilgili şu yargıları ileri sürmüştür:\nI. Varlık kadrosu kurt ve leylekten oluşur.\nII. Olaylar arasında neden-sonuç ilişkisi vardır.\nIII. Anlatıcı, olayların içindeki \"ben\"dir.\n\n<b>Karttaki masala göre bu yargılardan hangileri doğrudur?</b>",
    "secenekler": [
     "II ve III",
     "Yalnız I",
@@ -362,23 +360,22 @@
    ],
    "cevap": "D",
    "ilke": "Hikâye unsurları: olay örgüsü (birbirine bağlı olaylar dizisi; giriş-gelişme-sonuç), mekân (olayın geçtiği yer), zaman (olayın geçtiği vakit), şahıs ve varlık kadrosu (olaya katılan insanlar, hayvanlar, nesneler) ve anlatıcı (birinci kişi 'ben' anlatıcı ya da her şeyi bilen üçüncü kişi anlatıcı).",
-   "veri": "III yanlış.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Kişileştirilmiş kurt ve leylek kadroyu oluşturur; leyleğin kurdu testiyle çağırması, kendisine yapılanın karşılığıdır.",
+   "sonuc": "Anlatıcı \"ben\" demez (üçüncü kişi): I ve II.",
    "celdiriciler": {
-    "B": "II de.",
-    "C": "III yanlış.",
-    "A": "III yanlış."
+    "A": "III yanlıştır; fiiller \"çağırdı, sundu\" biçimindedir.",
+    "B": "II de doğrudur.",
+    "C": "III yanlıştır."
    },
    "beceri": "hikâye unsurları",
    "surum": 1,
    "mantik": "K9 öncüllü masal",
-   "gorsel": "gorseller/T8_3_20_V10.png",
+   "gorsel": "gorseller/T8_3_20_009.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Masal sahnesi (varlık kadrosu): ormanda karşılıklı kurt ve leylek; kurdun ve leyleğin üstünde boş konuşma balonları; ağaçlar ve dere.",
+    "tarif": "Kart: kurt ile leyleğin masalı (üç cümle).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.20/T8_3_20_V10.png"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "no": 9,
    "kod": "T8_3_20_009",
@@ -479,32 +476,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir öyküden alınan bölüm şöyledir:\n\n\"Tren yavaşladığında pencereden dağların ardındaki köyümü gördüm. Günlüğüme 'Sonunda evdeyim.' diye yazdım ve biletimi cebime koydum.\"\n\n<b>Bu bölümün anlatıcısıyla ilgili hangisi doğrudur?</b>",
+   "kok": "Bir yazar, öyküsünün aynı sahnesini iki farklı biçimde yazmıştır.\n\n<b>Kartlardaki metinlerin anlatıcılarıyla ilgili hangisi doğrudur?</b>",
    "secenekler": [
-    "Olayları yaşayan kahraman, birinci kişi ağzından anlatmaktadır.",
-    "Her şeyi bilen üçüncü kişi anlatıcıdır.",
-    "Anlatıcı olaylara tanıklık etmeyen bir yazardır.",
-    "Metinde anlatıcı yoktur."
+    "İki metinde de anlatıcı, olayları yaşayan kahramandır.",
+    "1. metinde anlatıcı her şeyi bilen üçüncü kişidir; 2. metinde \"ben\" diyen kahraman anlatır.",
+    "1. metinde olayları yaşayan kahraman anlatır; 2. metinde kişilerin iç dünyasını bilen üçüncü kişi anlatıcı vardır.",
+    "İki metinde de anlatıcı yalnızca dışarıdan gördüklerini aktaran bir gözlemcidir."
    ],
-   "cevap": "A",
+   "cevap": "C",
    "ilke": "Hikâye unsurları: olay örgüsü (birbirine bağlı olaylar dizisi; giriş-gelişme-sonuç), mekân (olayın geçtiği yer), zaman (olayın geçtiği vakit), şahıs ve varlık kadrosu (olaya katılan insanlar, hayvanlar, nesneler) ve anlatıcı (birinci kişi 'ben' anlatıcı ya da her şeyi bilen üçüncü kişi anlatıcı).",
-   "veri": "Gördüm, yazdım.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "1. metinde \"gördüm, yazdım\" birinci kişi; 2. metinde anlatıcı, kadının kimseye söylemediği düşüncesini bilir.",
+   "sonuc": "C.",
    "celdiriciler": {
-    "B": "Ben var.",
-    "C": "Değil.",
-    "D": "Var."
+    "A": "2. metinde anlatıcı olayın kişisi değildir (\"Murat gördü\").",
+    "B": "Anlatıcılar ters eşleştirilmiştir.",
+    "D": "2. metindeki anlatıcı kadının içinden geçenleri de bilir; 1. metinde kahraman kendi duygusunu anlatır."
    },
    "beceri": "hikâye unsurları",
    "surum": 1,
    "mantik": "K12 birinci kişi",
-   "gorsel": "gorseller/T8_3_20_V13.png",
+   "gorsel": "gorseller/T8_3_20_012.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Kahramanın gözünden: tren penceresinden görünen manzara (dağ, köy evi); önde masada günlük ve bilet; kimse görünmüyor (birinci kişi bakış açısı çağrışımı).",
+    "tarif": "İki kart: aynı tren sahnesinin 1) birinci kişi ağzından, 2) kişilerin iç dünyasını bilen üçüncü kişi ağzından anlatımı.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.20/T8_3_20_V13.png"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "no": 12,
    "kod": "T8_3_20_012",
@@ -521,32 +517,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Okuma kulübü, bir öykünün kişilerini ilişki şemasında göstermiştir. Öyküden bir bölüm şöyledir:\n\n\"Elif'in en büyük destekçisi dedesiydi. Öğretmeni Gül Hanım ona kitap okuma sevgisi aşılamıştı. Sınıf arkadaşı Can ise Elif'in yarışmadaki rakibiydi.\"\n\n<b>Bu bölüme göre kişiler arasındaki ilişkilerle ilgili hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Okuma kulübü, okudukları bir öykünün kişilerini ve aralarındaki ilişkileri şemada göstermiştir.\n\n<b>Şemaya göre öyküyle ilgili hangisi <u>söylenemez</u>?</b>",
    "secenekler": [
-    "Can ile Elif yarışmada rakiptir.",
-    "Dede, Elif'i desteklemektedir.",
-    "Öğretmen, Elif'e okuma sevgisi kazandırmıştır.",
-    "Can, Elif'in en büyük destekçisidir."
+    "Şahıs kadrosunda insanların yanında bir hayvan da bulunur.",
+    "Elif ile Can arasında bir çatışma yaşanması beklenebilir.",
+    "Elif'in okuma sevgisinde öğretmeninin etkisi vardır.",
+    "Öykünün baş kahramanı Can'dır."
    ],
    "cevap": "D",
    "ilke": "Hikâye unsurları: olay örgüsü (birbirine bağlı olaylar dizisi; giriş-gelişme-sonuç), mekân (olayın geçtiği yer), zaman (olayın geçtiği vakit), şahıs ve varlık kadrosu (olaya katılan insanlar, hayvanlar, nesneler) ve anlatıcı (birinci kişi 'ben' anlatıcı ya da her şeyi bilen üçüncü kişi anlatıcı).",
-   "veri": "Destekçi dede.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Bütün ilişkiler Elif'e bağlanmıştır; öykü Elif'in çevresinde kurulmuştur.",
+   "sonuc": "Baş kahraman Elif'tir; D söylenemez.",
    "celdiriciler": {
-    "B": "Doğru.",
-    "C": "Doğru.",
-    "A": "Doğru."
+    "A": "Pamuk bir kedidir; varlık kadrosundadır.",
+    "B": "Rakiplik, çatışma doğurabilecek bir ilişkidir.",
+    "C": "Şemada açıkça belirtilmiştir."
    },
    "beceri": "hikâye unsurları",
    "surum": 1,
    "mantik": "K13 ilişki şeması olumsuz",
-   "gorsel": "gorseller/T8_3_20_V14.png",
+   "gorsel": "gorseller/T8_3_20_013.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Kişi kartları ilişki şeması: ortada Elif; çevresinde dede, öğretmen (kadın), Can ve köpek; bağlantı çizgilerinin ortasında boş bantlar (ilişki).",
+    "tarif": "Fikir şeması: merkezde Elif; dört dalda dede (en büyük destekçisi), Gül Öğretmen (okuma sevgisini aşılayan), Can (yarışmadaki rakibi), Pamuk (yarışma gecesi yanından ayrılmayan kedisi).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.20/T8_3_20_V14.png"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "no": 13,
    "kod": "T8_3_20_013",

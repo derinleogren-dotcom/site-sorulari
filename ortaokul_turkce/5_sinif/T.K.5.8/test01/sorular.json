@@ -61,32 +61,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kütüphanede ödev hazırlayan iki arkadaş birbirine bir şey söylüyor.\n\n<b>1. resimdeki öğrencilerin fısıldaşmasının en önemli nedeni hangisidir?</b>",
+   "kok": "Selin, hastanede yatan dedesini ziyarete gitti. Koridorda annesiyle fısıldayarak konuşuyor.\n\n<b>Koridordaki levhaya göre Selin'in fısıldamasının en önemli nedeni hangisidir?</b>",
    "secenekler": [
-    "Kitapların sesi duymasını engellemek",
-    "Birbirlerine kızgın olmaları",
-    "Seslerinin kısılmış olması",
-    "Kütüphanede çalışan diğer kişileri rahatsız etmemek"
+    "Annesine kızgın olması",
+    "Sesinin kısılmış olması",
+    "Ziyaret saatinin bitmek üzere olması",
+    "Dinlenen hastaları rahatsız etmemek"
    ],
    "cevap": "D",
-   "ilke": "Kütüphane sessiz çalışılan bir ortamdır.",
-   "veri": "Rafların ve çalışma masalarının olduğu bir kütüphanedirler.",
+   "ilke": "Ses şiddeti, bulunulan ortamın kurallarına ve oradaki insanların ihtiyacına göre ayarlanır.",
+   "veri": "Levhada bu katta ameliyat olmuş hastaların dinlendiği yazıyor.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Doğru ama ilgisiz: resimde ipucu yoktur.",
-    "C": "Doğru ama ilgisiz: resimde ipucu yoktur.",
-    "A": "Karıştırılan kavram: mantıksızdır."
+    "A": "Kanıtsız yorum: kızgınlıkla ilgili bilgi yok.",
+    "B": "Kanıtsız yorum: sesin kısıldığına dair bilgi yok.",
+    "C": "Yanlış ilişki: ziyaret saati, ses şiddetinin nedeni değildir."
    },
    "beceri": "ortamın kuralı",
    "surum": 1,
    "mantik": "K6 neden",
-   "gorsel": "gorseller/T5_K8_V01.png",
+   "gorsel": "gorseller/T5_K8_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: 1. panelde kütüphanede iki kız yakın durup fısıldaşıyor; 2. panelde okul bahçesinde Can uzaktaki birine el uzatıp sesleniyor, sesi dalgalarla gösterilmiş.",
+    "tur": "kart",
+    "tarif": "Hastane koridoru uyarı levhası",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.8/T5_K8_V01.png"
+    "cizen": "kompoze.py"
    },
    "no": 2,
    "kod": "T5_K8_002",
@@ -147,32 +146,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "I. Annesinin kulağına bir sır söylemek\nII. Sınıf arkadaşlarına bir kitabı tanıtmak\nIII. Maç sırasında sahanın öbür ucundaki takım arkadaşına seslenmek\n\n<b>Ali'nin karşılaştığı bu durumlar ile panellerdeki ses şiddetinin doğru eşleştirilmesi hangisidir?</b>",
+   "kok": "Ali'nin ses düzeyi göstergelerinde dolu çubuk sayısı arttıkça ses yükselmektedir. Ali şu durumlarla karşılaşıyor:\n\nI. Kardeşi yan odada uyurken telefonla konuşmak\nII. Grup arkadaşlarıyla masa başında proje tartışmak\nIII. Okul bahçesinde tatbikat sırasında sınıfını bir araya toplamak\n\n<b>Durumlar ile göstergelerdeki ses düzeylerinin doğru eşleştirilmesi hangisidir?</b>",
    "secenekler": [
-    "I: 1. panel · II: 2. panel · III: 3. panel",
-    "I: 2. panel · II: 1. panel · III: 3. panel",
-    "I: 1. panel · II: 3. panel · III: 2. panel",
-    "I: 3. panel · II: 2. panel · III: 1. panel"
+    "I: 3 · II: 1 · III: 2",
+    "I: 1 · II: 2 · III: 3",
+    "I: 3 · II: 2 · III: 1",
+    "I: 2 · II: 1 · III: 3"
    ],
    "cevap": "A",
-   "ilke": "Ses şiddeti dinleyicinin uzaklığı ve ortama göre artar ya da azalır.",
-   "veri": "Sır en kısık, sınıf orta, uzaktaki arkadaş en yüksek sesi gerektirir.",
+   "ilke": "Ses şiddeti ortama, dinleyici sayısına ve dinleyicinin uzaklığına göre ayarlanır.",
+   "veri": "Göstergelerde 1 numara orta (3 çubuk), 2 numara en yüksek (5 çubuk), 3 numara en düşük (1 çubuk) sesi gösteriyor. I en alçak, II orta, III en yüksek sesi gerektirir.",
    "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: I ile II karışmıştır.",
-    "C": "Karıştırılan kavram: II ile III karışmıştır.",
-    "D": "Ters ilişki: sıra tersine çevrilmiştir."
+    "B": "Sıra ezberi: göstergelerin numarası ses düzeyi sanılmış.",
+    "C": "Kısmi okuma: II ile III karıştırılmış.",
+    "D": "Yanlış okuma: çubuk sayıları ters okunmuş."
    },
    "beceri": "durum-ses eşleştirme",
    "surum": 1,
    "mantik": "Tip3k eşleştirme",
-   "gorsel": "gorseller/T5_K8_V02.png",
+   "gorsel": "gorseller/T5_K8_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç panel: Ali ve yanında beş kutulu ses çubuğu; 1. panelde 1 kutu dolu (yeşil), 2. panelde 3 kutu dolu (yeşil, yeşil, sarı), 3. panelde 5 kutu dolu (yeşilden kırmızıya).",
+    "tur": "grafik",
+    "tarif": "Numaralı üç ses düzeyi göstergesi: 1 → 3 çubuk, 2 → 5 çubuk, 3 → 1 çubuk",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.8/T5_K8_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 4,
    "kod": "T5_K8_004",
@@ -190,32 +188,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, aynı konuşmayı iki farklı biçimde prova etti.\n\n<b>Panellere göre Emre'nin konuşmasıyla ilgili hangisi söylenebilir?</b>",
+   "kok": "Emre, aynı konuşmayı iki kez prova etti. Arkadaşları her provanın ardından bir kart doldurdu.\n\n<b>Prova kartlarına göre Emre'nin konuşmasıyla ilgili hangisi söylenebilir?</b>",
    "secenekler": [
-    "2. panelde çok yavaş konuştuğu için konuşması yanlıştır.",
-    "1. paneldeki hızlı konuşma her zaman daha etkilidir.",
-    "1. panelde çok hızlı konuştuğu için anlaşılması zordur; 2. paneldeki gibi uygun hızda konuşması doğrudur.",
-    "Konuşma hızının anlaşılmaya hiçbir etkisi yoktur."
+    "2. provada daha yavaş konuştuğu için konuşması başarısızdır.",
+    "1. provadaki hızlı konuşma her zaman daha etkilidir.",
+    "1. provada çok hızlı konuştuğu için anlaşılması zorlaşmış; 2. provadaki hız daha uygundur.",
+    "Konuşma hızının dinleyicinin anlamasına hiçbir etkisi yoktur."
    ],
    "cevap": "C",
    "ilke": "Konuşma hızı dinleyicinin anlayabileceği düzeyde olmalıdır.",
-   "veri": "Tavşan ve sıkışık satırlar hızı; tik ve aralıklı satırlar uygun hızı gösterir.",
+   "veri": "1. provada dakikada 210 sözcük söylenmiş ve dinleyiciler anlayamamış; 2. provada 110 sözcükle rahatça anlamışlar.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: hızlı konuşma anlaşılmayı zorlaştırır.",
-    "A": "Ters ilişki: tik doğruyu gösterir.",
-    "D": "Ters ilişki: hız önemlidir."
+    "A": "Ters yorum: dinleyiciler 2. provayı rahatça anlamış.",
+    "B": "Aşırı genelleme: hızlı konuşma anlaşılmayı zorlaştırmış.",
+    "D": "Kartlarla çelişir: hız, anlamayı açıkça etkilemiş."
    },
    "beceri": "konuşma hızı",
    "surum": 1,
    "mantik": "K4b ipucu",
-   "gorsel": "gorseller/T5_K8_V03.png",
+   "gorsel": "gorseller/T5_K8_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: 1. panelde Emre'nin konuşma balonunda sık, sıkışık satırlar ve yanında tavşan; 2. panelde aralıklı, düzenli satırlar ve yeşil tik.",
+    "tur": "kart",
+    "tarif": "İki prova kartı: sözcük sayısı ve dinleyici notu",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.8/T5_K8_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 5,
    "kod": "T5_K8_005",
@@ -491,32 +488,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Dede, masalda kurdun kuzuyu korkuttuğu bölüme geldi.\n\n<b>Dedenin bu bölümü anlatırken sesini kullanma biçimi en uygun hangisidir?</b>",
+   "kok": "Defne, kütüphanedeki masal saatinde küçük çocuklara bir masal okuyacak. Okuyacağı bölüm kartta verilmiştir.\n\n<b>Masal metnindeki parantez içi açıklamalara göre Defne'nin bu bölümü okurken sesini kullanma biçimi en uygun hangisidir?</b>",
    "secenekler": [
-    "Kurdun sözlerini kalın ve tok, kuzunun sözlerini ince ve titrek bir sesle söylemek",
-    "Tüm karakterlerin sözlerini aynı tonla, hızlıca okumak",
-    "Bu bölümü sesini hiç değiştirmeden fısıldayarak anlatmak",
+    "Devin sözlerini kalın ve sert, farenin sözlerini ince ve titrek bir sesle söylemek",
+    "İki karakterin sözlerini aynı tonla ve hızlıca okumak",
+    "Bölümün tamamını sesini hiç değiştirmeden fısıldayarak okumak",
     "Korkutucu bölümü atlayıp masalın sonuna geçmek"
    ],
    "cevap": "A",
-   "ilke": "Karakterlere göre ses tonu değiştirmek anlatımı canlandırır.",
-   "veri": "Kurt ile kuzunun duyguları farklıdır.",
+   "ilke": "Masal anlatırken karakterlerin duygularına göre ses tonu değiştirilir.",
+   "veri": "Metinde dev için \"öfkeyle, gür bir sesle\", fare için \"korkuyla, titrek bir sesle\" yazıyor.",
    "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: tonlama yoktur.",
-    "C": "Eksik adım: canlandırma yoktur.",
-    "D": "Doğru ama ilgisiz: ses kullanımıyla ilgisi yoktur."
+    "B": "Tek düze anlatım: açıklamalar dikkate alınmamış.",
+    "C": "Yanlış ses kullanımı: devin gür sesi yansıtılmamış.",
+    "D": "Görevden kaçma: metnin bir bölümü atlanmış."
    },
    "beceri": "karaktere göre ses",
    "surum": 1,
    "mantik": "K13 içerik üretme",
-   "gorsel": "gorseller/T5_K8_V06.png",
+   "gorsel": "gorseller/T5_K8_012.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Oturma odasında dede masal anlatıyor; ağzından inişli çıkışlı sarı bir ses dalgası çıkıyor; Defne ve Can dinliyor.",
+    "tur": "kart",
+    "tarif": "Masal metni kartı: parantez içi ses açıklamalarıyla dev ve fare",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.8/T5_K8_V06.png"
+    "cizen": "kompoze.py"
    },
    "no": 12,
    "kod": "T5_K8_012",
@@ -577,32 +573,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Kulüp öğrencileri, teneffüste ölçülen sesin kulağı rahatsız etmeye başlayan 70 desibellik sınırla farkını hesaplıyor.\n\n<b>Teneffüste bağırma, bu sınırı kaç desibel aşmaktadır?</b>",
+   "kok": "Fen bilimleri kulübü, okulun dört ortamında ses düzeyini ölçtü ve sonuçları grafiğe işledi.\n\n<b>Grafiğe göre spor salonunda ölçülen ses, rahatsızlık sınırını kaç desibel aşmaktadır?</b>",
    "secenekler": [
-    "10",
-    "15",
+    "5",
+    "20",
     "25",
-    "35"
+    "55"
    ],
    "cevap": "B",
-   "ilke": "Değer ile sınır arasındaki fark alınır.",
-   "veri": "85 - 70 = 15",
+   "ilke": "Sınırın aşıldığı miktar, ölçülen değerden sınır değeri çıkarılarak bulunur.",
+   "veri": "Spor salonu 90 dB, sınır 70 dB; 90 − 70 = 20.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "C": "Karıştırılan kavram: bağırma ile sınıfta konuşma farkıdır.",
-    "D": "Karıştırılan kavram: bağırma ile sohbet farkıdır.",
-    "A": "Karıştırılan kavram: sınır ile sınıfta konuşma farkıdır."
+    "A": "Yanlış sütun: yemekhanenin farkı (75 − 70) alınmış.",
+    "C": "Yanlış karşılaştırma: spor salonu koridorla karşılaştırılmış (90 − 65).",
+    "D": "Yanlış karşılaştırma: spor salonu kütüphaneyle karşılaştırılmış (90 − 35)."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_K8_V07.png",
+   "gorsel": "gorseller/T5_K8_014.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: ortamlara göre ses düzeyi (desibel): fısıltı 30, sohbet 50, sınıfta konuşma 60, teneffüste bağırma 85; 70 desibelde kesikli bir sınır çizgisi.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: okul ortamlarında ses düzeyi (kütüphane 35, yemekhane 75, spor salonu 90, koridor 65) ve 70 dB sınır çizgisi",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.8/T5_K8_V07.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 14,
    "kod": "T5_K8_014",
@@ -620,7 +615,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Grafikteki kesikli çizgi, kulağı rahatsız etmeye başlayan 70 desibellik sınırdır. Ölçümlerden sonra kulüp üyeleri şunları söyledi:\n\nI. Sınıfta konuşma, sohbetten 10 desibel daha yüksektir.\nII. Fısıltı, rahatsızlık sınırının yarısından azdır.\nIII. Sınıfta konuşma rahatsızlık sınırını aşmaktadır.\n\n<b>Kulüp üyelerinin söylediklerinden hangileri grafikle desteklenir?</b>",
+   "kok": "Kulüp üyeleri, evdeki bazı aletlerin ses düzeyini ölçtü. Ölçümlerden sonra şunları söylediler:\n\nI. Elektrikli süpürgenin sesi, buzdolabının sesinin iki katı desibeldir.\nII. Rahatsızlık sınırını aşan iki alet vardır.\nIII. Televizyonun sesi, rahatsızlık sınırıyla aynı düzeydedir.\n\n<b>Grafikteki ölçümlere göre kulüp üyelerinin söylediklerinden hangileri doğrudur?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -628,24 +623,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "60 - 50 = 10 (I doğru). 70'in yarısı 35; 30 < 35 (II doğru). 60 < 70 (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Yargılar, grafikteki değerler ve sınır çizgisiyle tek tek karşılaştırılarak doğrulanır.",
+   "veri": "I: 80 = 2 × 40 (doğru). II: Süpürge (80) ve mikser (90) 70'i aşıyor (doğru). III: Televizyon 60 dB, sınır 70 dB (yanlış).",
+   "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "Eksik doğrulama: II de grafikle desteklenir.",
+    "C": "Yanlış okuma: televizyon sütunu sınır çizgisine ulaşmış sanılmış.",
+    "D": "Aşırı genelleme: III grafikle çelişir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_K8_V07.png",
+   "gorsel": "gorseller/T5_K8_015.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: ortamlara göre ses düzeyi (desibel): fısıltı 30, sohbet 50, sınıfta konuşma 60, teneffüste bağırma 85; 70 desibelde kesikli bir sınır çizgisi.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: ev aletlerinin ses düzeyi (buzdolabı 40, televizyon 60, elektrikli süpürge 80, mikser 90) ve 70 dB sınır",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.8/T5_K8_V07.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 15,
    "kod": "T5_K8_015",

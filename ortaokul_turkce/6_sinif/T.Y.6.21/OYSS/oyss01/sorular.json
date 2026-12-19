@@ -13,40 +13,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf panosunda numaralı sekiz noktalama kartı asılıdır.",
+   "kok": "Sınıf panosundaki noktalama tablosunda üç işaret numaralanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "3, 5 ve 6 numaralı işaretlerin birer işlevini yazınız.",
-     "beklenen": "3: soru cümlesi sonu · 5: açıklama/örnek öncesi · 6: aktarılan söz, eser adı",
+     "kok": "Tablodaki üç işaretin birer işlevini yazınız.",
+     "beklenen": "1: soru bildiren cümlelerin sonuna konur · 2: açıklama ya da örnek verilecek sözden önce konur · 3: başkasından aktarılan söz ya da eser adı için kullanılır",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "5 ve 6 numaralı işaretleri doğru kullandığınız birer cümle yazınız.",
-     "beklenen": "Kurallara uygun iki cümle",
+     "kok": "2 ve 3 numaralı işaretleri doğru kullandığınız birer cümle yazınız.",
+     "beklenen": "Kurallara uygun iki cümle. Örnek: Çantama şunları koydum: kalem, silgi, defter. / Annem \"Erken uyu.\" dedi.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) 3: soru cümlesi sonu · 5: açıklama/örnek öncesi · 6: aktarılan söz, eser adı; b) Kurallara uygun iki cümle",
+   "beklenen": "a) 1: soru bildiren cümlelerin sonuna konur · 2: açıklama ya da örnek verilecek sözden önce konur · 3: başkasından aktarılan söz ya da eser adı için kullanılır; b) Kurallara uygun iki cümle. Örnek: Çantama şunları koydum: kalem, silgi, defter. / Annem \"Erken uyu.\" dedi.",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her işlev 2; b her cümle 3.",
-    "sifir": "İşlevler yazılmamış."
+    "kismi": "a'da her işlev 2; b'de her cümle 3 puan.",
+    "sifir": "İşlevler yazılamamış."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sekiz kart, iki sıra: nokta, virgül, soru işareti, ünlem; iki nokta, tırnak, kesme işareti, üç nokta.",
+    "tur": "grafik",
+    "tarif": "Tablo: 1 soru işareti (?), 2 iki nokta (:), 3 tırnak işareti (\" \").",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL"
    },
    "kod": "T6_Y21_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1-3. Tema · 1-18. hafta · yazım kuralları ve noktalama",
    "no": 1,
-   "gorsel": "gorseller/T6_Y21_V01.png"
+   "gorsel": "gorseller/T6_Y21_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
@@ -54,12 +54,12 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Cadde üzerindeki dükkânların tabelalarına numara sırasıyla şu adlar yazılacaktır:\n1. Lezzet Fırını\n2. Kırtasiye Ece'nin Yeri\n3. Şifa eczanesi\n4. Kitap Dünyası",
+   "kok": "Yeni açılan alışveriş sokağındaki dükkânların tabela yazıları kartlarda verilmiştir.",
    "parts": [
     {
      "label": "a",
      "kok": "Yanlış yazılan tabelayı bulup doğrusunu yazınız.",
-     "beklenen": "3: Şifa Eczanesi",
+     "beklenen": "2: Yıldız Kitabevi",
      "puan": 6
     },
     {
@@ -70,24 +70,24 @@
     }
    ],
    "puan": 12,
-   "beklenen": "a) 3: Şifa Eczanesi; b) Örnek: Selin'in Çiçekçisi; kişi adına gelen ek kesmeyle ayrılır.",
+   "beklenen": "a) 2: Yıldız Kitabevi; b) Örnek: Selin'in Çiçekçisi; kişi adına gelen ek kesmeyle ayrılır.",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b tabela 3, açıklama 3.",
-    "sifir": "Yanlış bulunamamış."
+    "kismi": "a'da tabela 3, doğrusu 3; b'de tabela 3, açıklama 3 puan.",
+    "sifir": "Yanlış tabela bulunamamış."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Caddede dört dükkân; tabelalarda ekmek, kalem, artı, kitap simgeleri; tabela yazıları boş.",
+    "tur": "kart",
+    "tarif": "Dört tabela kartı: 1 Güneş Pastanesi, 2 Yıldız kitabevi, 3 Ahmet Usta'nın Fırını, 4 Bereket Manavı.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kompoze.py"
    },
    "kod": "T6_Y21_OYSS_02",
    "ogrenme_ciktisi": "T.Y.6.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1-3. Tema · 1-18. hafta · yazım kuralları ve noktalama",
    "no": 2,
-   "gorsel": "gorseller/T6_Y21_V02.png"
+   "gorsel": "gorseller/T6_Y21_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +95,40 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "6/B sınıfının yazılı sınavında en çok hata yapılan yazım ve noktalama konuları grafikte gösterilmiştir.",
+   "kok": "6/E sınıfının yazılı sınavında en çok hata yapılan yazım ve noktalama konuları grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
      "kok": "En çok hata yapılan iki konuyu ve hata sayılarını yazınız.",
-     "beklenen": "de/da 31, ki 24",
+     "beklenen": "Soru eki mi 27, de/da 22",
      "puan": 6
     },
     {
      "label": "b",
      "kok": "Bu iki konunun kuralını birer örnek cümleyle açıklayınız.",
-     "beklenen": "Bağlaç de/da ve ki ayrı yazılır; örnek cümleler",
+     "beklenen": "Soru eki \"mi\" ayrı yazılır (Geliyor musun?); bağlaç olan \"de/da\" ayrı yazılır (Ben de geldim.).",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) de/da 31, ki 24; b) Bağlaç de/da ve ki ayrı yazılır; örnek cümleler",
+   "beklenen": "a) Soru eki mi 27, de/da 22; b) Soru eki \"mi\" ayrı yazılır (Geliyor musun?); bağlaç olan \"de/da\" ayrı yazılır (Ben de geldim.).",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b her kural 3.",
+    "kismi": "a'da her konu ve sayı 3; b'de her kural ve örnek 3 puan.",
     "sifir": "Grafik okunamamış."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik, hata sayısı: de/da 31, ki 24, kesme işareti 18, soru eki mi 15, büyük harf 12, virgül 9.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: 6/E sınıfı hata sayıları: soru eki mi 27, de/da 22, büyük harf 16, ki 11, kesme işareti 8, virgül 6.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL"
    },
    "kod": "T6_Y21_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1-3. Tema · 1-18. hafta · yazım kuralları ve noktalama",
    "no": 3,
-   "gorsel": "gorseller/T6_Y21_V06.png"
+   "gorsel": "gorseller/T6_Y21_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +136,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali ile Elif'in karşılıklı konuşması bir kâğıda yazılacaktır; mavi çerçeveli satırlar Ali'nin, turuncu çerçeveli satırlar Elif'indir.",
+   "kok": "Mert ile Ada'nın telefon konuşmasının ilk satırı kâğıda yazılmış, diğer satırlar boş bırakılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali ile Elif arasında geçen dört satırlık bir konuşma yazınız; konuşma çizgilerini kullanınız.",
-     "beklenen": "Konuşma çizgili dört satır",
-     "puan": 5
+     "kok": "Konuşmayı Mert ile Ada arasında geçen dört satıra tamamlayınız; konuşma çizgilerini kullanınız.",
+     "beklenen": "Konuşma çizgisiyle başlayan, sırayla iki kişiye ait dört satır",
+     "puan": 6
     },
     {
      "label": "b",
      "kok": "Son satırda öğretmenin bir sözünü tırnak işaretiyle aktarınız.",
-     "beklenen": "Tırnak içinde aktarılmış söz",
+     "beklenen": "Örnek: — Öğretmenimiz \"Ödevinizi cuma gününe kadar getirin.\" dedi.",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Konuşma çizgili dört satır; b) Tırnak içinde aktarılmış söz",
+   "beklenen": "a) Konuşma çizgisiyle başlayan, sırayla iki kişiye ait dört satır; b) Örnek: — Öğretmenimiz \"Ödevinizi cuma gününe kadar getirin.\" dedi.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Diyalog yazılmamış."
+    "tam": "a ve b doğru: 12 puan.",
+    "kismi": "a'da her satır 1,5; b 6 puan.",
+    "sifir": "Konuşma çizgisi ve tırnak kullanılmamış."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Ali ile Elif arasında kâğıt: dört satır, her biri başında konuşma çizgisi, mavi ve turuncu çerçeveli sırayla; sonuncuda tırnak.",
+    "tur": "kart",
+    "tarif": "Konuşma kartı: ilk satır \"— Ada, Türkçe ödevini bitirdin mi?\"; üç satır boş (— ......).",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kompoze.py"
    },
    "kod": "T6_Y21_OYSS_04",
    "ogrenme_ciktisi": "T.Y.6.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1-3. Tema · 1-18. hafta · yazım kuralları ve noktalama",
    "no": 4,
-   "gorsel": "gorseller/T6_Y21_V05.png"
+   "gorsel": "gorseller/T6_Y21_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

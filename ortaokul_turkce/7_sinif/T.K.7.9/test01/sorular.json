@@ -59,7 +59,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mert'in üç farklı ses düzeyiyle yaptığı prova ve Elif'in tepkileri aşağıda gösterilmiştir.\n\nI. Çok alçak ses, dinleyicinin konuşmayı takip etmesini zorlaştırır.\nII. Çok yüksek ses, dinleyiciyi rahatsız eder.\nIII. Ses düzeyi dinleyicinin tepkisini etkilemez.\n\n<b>Bu yargılardan hangileri provadaki karelerle desteklenir?</b>",
+   "kok": "Mert, sunum provasında aynı cümleyi üç farklı ses düzeyiyle söylemiş; arka sırada oturan Elif her seferinde not almıştır.\n\nI. Çok alçak ses, dinleyicinin konuşmayı takip etmesini zorlaştırır.\nII. Çok yüksek ses, dinleyiciyi rahatsız eder.\nIII. Ses düzeyi dinleyicinin tepkisini etkilemez.\n\n<b>Tablodaki kayıtlara göre bu yargılardan hangileri desteklenir?</b>",
    "secenekler": [
     "I, II ve III",
     "Yalnız I",
@@ -68,23 +68,23 @@
    ],
    "cevap": "D",
    "ilke": "Konuşmacı; sesinin yüksekliğini, hızını, tonlamasını, vurgu ve duraklamalarını ortama, dinleyiciye ve anlatmak istediği anlama göre ayarlar.",
-   "veri": "III yanlış.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "45 dB: duyamadım; 65 dB: rahat takip; 85 dB: rahatsız oldum.",
+   "sonuc": "I ve II desteklenir; tepkiler ses düzeyine göre değiştiği için III çürütülür. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "II de.",
-    "C": "III yanlış.",
-    "A": "III yanlış."
+    "A": "III'ü de doğru saymıştır; oysa tepki her provada değişmiştir.",
+    "B": "3. provadaki rahatsızlık notunu değerlendirmemiştir.",
+    "C": "I'i atlamış, III'ü doğru saymıştır."
    },
    "beceri": "ses kullanımı",
    "surum": 1,
    "mantik": "K2 öncüllü ses düzeyi",
-   "gorsel": "gorseller/T7_K9_V01.png",
+   "gorsel": "gorseller/T7_K9_002.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Ses düzeyi göstergesi: alçak, uygun, yüksek.",
+    "tarif": "Tablo: Mert'in üç provadaki ses düzeyi (45, 65, 85 desibel) ve arka sıradaki dinleyicinin notları.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.K.7.9/T7_K9_V01.png"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K9_002.png"
    },
    "no": 2,
    "kod": "T7_K9_002",
@@ -139,11 +139,11 @@
     "görselli",
     "sonuç"
    ],
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kulüp panosundaki hız kadranlarından biri, bir öğrencinin sunumdaki konuşma hızını göstermek için kullanılmıştır.\n\n<b>3. kadrandaki hızla konuşan birinin dinleyicide yaratacağı en olası sorun hangisidir?</b>",
+   "kok": "Konuşma kulübünde üç öğrencinin sunumu kaydedilmiş ve bir dakikada kaç sözcük söyledikleri ölçülmüştür.\n\n<b>Grafiğe göre Cem'in konuşma hızının dinleyicide yaratacağı en olası sorun hangisidir?</b>",
    "secenekler": [
     "Söylenenlerin anlaşılamaması ve takip edilememesi",
     "Dinleyicinin uykusunun gelmesi",
@@ -152,23 +152,23 @@
    ],
    "cevap": "A",
    "ilke": "Konuşmacı; sesinin yüksekliğini, hızını, tonlamasını, vurgu ve duraklamalarını ortama, dinleyiciye ve anlatmak istediği anlama göre ayarlar.",
-   "veri": "Çok hızlı.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Cem dakikada 200 sözcükle uygun aralığın (110-150) çok üstündedir.",
+   "sonuc": "Çok hızlı konuşma, söylenenlerin anlaşılmasını ve takibini zorlaştırır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Yavaş.",
-    "C": "Ters.",
-    "D": "Düzey."
+    "B": "Uyku getiren, Ali'nin yavaş konuşmasıdır.",
+    "C": "Hızlı konuşma konuşmayı uzatmaz, kısaltır.",
+    "D": "Hız, sesin duyulup duyulmamasıyla ilgili değildir."
    },
    "beceri": "ses kullanımı",
    "surum": 1,
    "mantik": "K4 hızlı konuşma sonucu",
-   "gorsel": "gorseller/T7_K9_V02.png",
+   "gorsel": "gorseller/T7_K9_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Konuşma hızı kadranları.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: üç öğrencinin konuşma hızı (dakikada sözcük) — Ali 90, Banu 130, Cem 200; başlıkta uygun aralık 110-150.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.K.7.9/T7_K9_V02.png"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K9_004.png"
    },
    "no": 4,
    "kod": "T7_K9_004",
@@ -227,32 +227,32 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, tahtaya üç cümlenin söylenişini gösteren ton eğrilerini çizmiştir.\n\n<b>Numaralı satırlardaki ton eğrileri sırasıyla hangi cümle türlerine aittir?</b>",
+   "kok": "Öğretmen, tahtaya üç cümlenin söylenişini gösteren ton eğrilerini çizmiş ama cümleleri yazmamıştır.\n\n<b>Numaralı ton eğrileri sırasıyla hangi cümle türlerine aittir?</b>",
    "secenekler": [
     "Ünlem – Bildirme – Soru",
     "Bildirme – Soru – Ünlem",
-    "Soru – Bildirme – Ünlem",
+    "Bildirme – Ünlem – Soru",
     "Soru – Ünlem – Bildirme"
    ],
    "cevap": "C",
    "ilke": "Konuşmacı; sesinin yüksekliğini, hızını, tonlamasını, vurgu ve duraklamalarını ortama, dinleyiciye ve anlatmak istediği anlama göre ayarlar.",
-   "veri": "Simgeler.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "1: ses sona doğru alçalıyor; 2: ses birden yükselip yüksek kalıyor; 3: ses sonda yükseliyor.",
+   "sonuc": "Sonda alçalma bildirme, ani yükselme ünlem, sonda yükselme soru tonlamasıdır. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters.",
-    "A": "Ters.",
-    "D": "2-3 ters."
+    "A": "Alçalan ve ani yükselen eğrileri karıştırmıştır.",
+    "B": "Ünlem ve soru eğrilerini karıştırmıştır.",
+    "D": "Sonda yükselen ile sonda alçalan eğrileri ters okumuştur."
    },
    "beceri": "ses kullanımı",
    "surum": 1,
    "mantik": "K6 tonlama eşleme",
-   "gorsel": "gorseller/T7_K9_V04.png",
+   "gorsel": "gorseller/T7_K9_006.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Tonlama eğrileri: soru, bildirme, ünlem.",
+    "tarif": "Üç ton eğrisi (işaretsiz): 1 sonda alçalan, 2 başta birden yükselen, 3 sonda yükselen.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.K.7.9/T7_K9_V04.png"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K9_006.png"
    },
    "no": 6,
    "kod": "T7_K9_006",
@@ -269,32 +269,32 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Yarın okula geliyorsun\" sözü yalnızca tonlamayla soru cümlesine dönüştürülmek istenmektedir.\n\n<b>Bu söz hangi satırdaki ton eğrisiyle söylenmelidir?</b>",
+   "kok": "\"Yarın okula geliyorsun\" sözü, hiçbir sözcüğü değiştirilmeden üç farklı tonla söylenmiş ve ton eğrileri çizilmiştir.\n\n<b>Bu sözü soru cümlesi olarak söylemek için hangi satırdaki ton eğrisi kullanılmalıdır?</b>",
    "secenekler": [
     "1. satır",
     "2. satır",
     "3. satır",
     "Hiçbiri; tonlama anlamı değiştirmez"
    ],
-   "cevap": "A",
+   "cevap": "B",
    "ilke": "Konuşmacı; sesinin yüksekliğini, hızını, tonlamasını, vurgu ve duraklamalarını ortama, dinleyiciye ve anlatmak istediği anlama göre ayarlar.",
-   "veri": "Sonda yükselen.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Soru tonlamasında ses sözün sonunda yükselir: 2. satır.",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Bildirme.",
-    "C": "Ünlem.",
-    "D": "Değiştirir."
+    "A": "Sonda alçalan eğri bildirme tonlamasıdır.",
+    "C": "Ani yükselen eğri şaşkınlık ya da sevinç bildiren ünlem tonlamasıdır.",
+    "D": "Aynı söz yalnız tonlamayla soru, bildirme ya da ünlem olabilir."
    },
    "beceri": "ses kullanımı",
    "surum": 1,
    "mantik": "K7 tonlamayla anlam",
-   "gorsel": "gorseller/T7_K9_V04.png",
+   "gorsel": "gorseller/T7_K9_007.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Tonlama eğrileri: soru, bildirme, ünlem.",
+    "tarif": "Aynı söz (\"Yarın okula geliyorsun\") için üç ton eğrisi: 1 alçalan, 2 sonda yükselen, 3 ani yükselen.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.K.7.9/T7_K9_V04.png"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K9_007.png"
    },
    "no": 7,
    "kod": "T7_K9_007",
@@ -353,32 +353,32 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, sunumundaki bir cümlenin ses kaydını incelemektedir.\n\n<b>Kayıttaki kırmızı dikey çizgilerle işaretli boşlukların konuşmaya katkısı hangisidir?</b>",
+   "kok": "Zeynep, sunumunda okuyacağı metni duraklama işaretleriyle hazırlamıştır.\n\n<b>Kâğıttaki çift çizgiyle gösterilen uzun durağın konuşmaya katkısı hangisidir?</b>",
    "secenekler": [
     "Konuşmanın tekdüze olmasını sağlaması",
     "Konuşmayı hızlandırması",
     "Sesin yükselmesini sağlaması",
-    "Dinleyiciye düşünme fırsatı vererek anlamı belirginleştirmesi"
+    "Dinleyiciye düşünme fırsatı vererek iki dönem arasındaki karşıtlığı belirginleştirmesi"
    ],
    "cevap": "D",
    "ilke": "Konuşmacı; sesinin yüksekliğini, hızını, tonlamasını, vurgu ve duraklamalarını ortama, dinleyiciye ve anlatmak istediği anlama göre ayarlar.",
-   "veri": "Duraklama.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Uzun durak, dedenin çocukluğunu anlatan cümle ile bugünü anlatan cümle arasında.",
+   "sonuc": "Uzun duraklama geçmiş-bugün karşıtlığını vurgular ve dinleyiciye düşünme payı bırakır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters.",
-    "C": "Yok.",
-    "A": "Ters."
+    "A": "Duraklama tekdüzeliği kırar.",
+    "B": "Duraklama konuşmayı yavaşlatır.",
+    "C": "Duraklama ses düzeyiyle ilgili değildir."
    },
    "beceri": "ses kullanımı",
    "surum": 1,
    "mantik": "K9 duraklama",
-   "gorsel": "gorseller/T7_K9_V05.png",
+   "gorsel": "gorseller/T7_K9_009.png",
    "cizim": {
     "tur": "resim",
-    "tarif": "Vurgu ve duraklama.",
+    "tarif": "Zeynep'in okuma kâğıdı: tek ve çift eğik çizgiyle işaretlenmiş kısa ve uzun duraklar (dedenin okula yürümesi ile bugünkü uzaktan ders karşıtlığı).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.K.7.9/T7_K9_V05.png"
+    "cizen": "kompoze.py (kart)",
+    "kaynak": "gorseller/T7_K9_009.png"
    },
    "no": 9,
    "kod": "T7_K9_009",
@@ -479,32 +479,32 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Sunum geri bildirimleri sınıf panosunda grafikle duyurulmuştur; her sunuma bir geri bildirim verilmiştir.\n\n<b>Ses kullanımında sorun yaşadığı belirtilen öğrenci sayısı kaçtır?</b>",
+   "kok": "7/A ve 7/B sınıflarındaki her sunuma, arkadaşları ses kullanımıyla ilgili tek bir geri bildirim vermiştir.\n\n<b>Grafiğe göre iki sınıfta ses kullanımında sorun yaşadığı belirtilen toplam öğrenci sayısı kaçtır?</b>",
    "secenekler": [
     "12",
-    "17",
-    "22",
-    "34"
+    "23",
+    "11",
+    "35"
    ],
-   "cevap": "C",
+   "cevap": "B",
    "ilke": "Konuşmacı; sesinin yüksekliğini, hızını, tonlamasını, vurgu ve duraklamalarını ortama, dinleyiciye ve anlatmak istediği anlama göre ayarlar.",
-   "veri": "7+10+5.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "Çok alçak 6 + çok hızlı 11 + tekdüze 6 = 23; uygun 12.",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Uygun.",
-    "D": "Toplam.",
-    "B": "Yanlış."
+    "A": "Sorun yaşamayanların (uygun) sayısını vermiştir.",
+    "C": "Yalnız çok hızlı konuşanları toplamıştır.",
+    "D": "Bütün öğrencileri saymıştır."
    },
    "beceri": "ses kullanımı",
    "surum": 1,
    "mantik": "K12 grafik toplam",
-   "gorsel": "gorseller/T7_K9_G01.png",
+   "gorsel": "gorseller/T7_K9_012.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: sunumlarda ses kullanımıyla ilgili geri bildirimler.",
+    "tarif": "Gruplu sütun grafik: 7/A ve 7/B sunumlarına verilen ses geri bildirimleri — çok alçak 4/2, çok hızlı 6/5, tekdüze 3/3, uygun 5/7.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/7/T.K.7.9/T7_K9_G01.png"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K9_012.png"
    },
    "no": 12,
    "kod": "T7_K9_012",
@@ -521,7 +521,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Türkçe öğretmeni, 34 sunumun ses kullanımı geri bildirimlerine göre bir çalışma planlayacaktır.\n\n<b>Sınıfa verilecek en öncelikli ses eğitimi hangisi olmalıdır?</b>",
+   "kok": "Türkçe öğretmeni, sunumları dinleyen öğrencilere hangi anlarda konuşmacıyı anlamakta zorlandıklarını sormuş ve sonuçları grafiğe dökmüştür.\n\n<b>Grafiğe göre sınıfa verilecek en öncelikli ses eğitimi hangisi olmalıdır?</b>",
    "secenekler": [
     "Tonlama çalışması",
     "Konuşma hızını ayarlama çalışması",
@@ -530,23 +530,23 @@
    ],
    "cevap": "B",
    "ilke": "Konuşmacı; sesinin yüksekliğini, hızını, tonlamasını, vurgu ve duraklamalarını ortama, dinleyiciye ve anlatmak istediği anlama göre ayarlar.",
-   "veri": "En sık sorun.",
+   "veri": "En sık zorluk nedeni çok hızlı konuşmadır (14).",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "5.",
-    "C": "7.",
-    "D": "Veri yok."
+    "A": "Tonlama yalnız 3 dinleyicide sorun yaratmıştır.",
+    "C": "Ses düzeyi ikinci sıradadır (6).",
+    "D": "Mikrofon sorunu en az görülen nedendir."
    },
    "beceri": "ses kullanımı",
    "surum": 1,
    "mantik": "K13 grafikten öncelik",
-   "gorsel": "gorseller/T7_K9_G01.png",
+   "gorsel": "gorseller/T7_K9_013.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: sunumlarda ses kullanımıyla ilgili geri bildirimler.",
+    "tarif": "Yatay sütun grafik: dinleyicilerin sunumları anlamakta zorlandıkları anların nedenleri — çok hızlı konuşma 14, ses arka sıraya ulaşmadı 6, yanlış tonlama 3, mikrofon cızırtısı 2.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/7/T.K.7.9/T7_K9_G01.png"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K9_013.png"
    },
    "no": 13,
    "kod": "T7_K9_013",

@@ -13,40 +13,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma dosyanızdaki soru tablosunun her satırına bir soru yazılacaktır.",
+   "kok": "Okuma dosyanıza aşağıdaki metin eklenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablonun ilk iki satırına bir metinle ilgili iki bilgi sorusu yazınız.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "Metinle ilgili cevabı metinde açıkça bulunan iki soru yazıp cevaplayınız.",
+     "beklenen": "Ör. \"Hezarfen nereden havalandı?\" (Galata Kulesi); \"Nereye kadar süzüldü?\" (Üsküdar)",
+     "puan": 8
     },
     {
      "label": "b",
-     "kok": "Üçüncü satıra bir çıkarım sorusu yazınız.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "Metinle ilgili bir çıkarım sorusu yazınız.",
+     "beklenen": "Ör. \"Hezarfen kanatlarını rüzgâra göre denemesi onun nasıl bir kişi olduğunu gösterir?\"",
+     "puan": 4
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Uygun",
+   "beklenen": "a) Ör. \"Hezarfen nereden havalandı?\" (Galata Kulesi); \"Nereye kadar süzüldü?\" (Üsküdar); b) Ör. \"Hezarfen kanatlarını rüzgâra göre denemesi onun nasıl bir kişi olduğunu gösterir?\"",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
+    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Soru–cevap tablosu: üç satır; sol sütunda soru işareti simgeleri, orta sütunda kitap simgesi (cevap metinde), sağ sütun boş; başlık satırı boş.",
+    "tarif": "Kitap sayfası: Hezarfen Ahmet Çelebi'nin uçuşunu anlatan kısa metin.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "kod": "T8_3_15_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 1,
-   "gorsel": "gorseller/T8_3_15_V10.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +54,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfa bir soru kutusu konmuştur; öğrenciler okudukları kitaplarla ilgili sorularını kâğıda yazıp kutuya atmaktadır.",
+   "kok": "Sınıftaki soru kutusuna \"Küçük Prens\" kitabıyla ilgili sorular atılmış, öğretmen bunlardan dördünü panoya asmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Soru kutusuna atılacak, okunan bir kitapla ilgili iki soru yazınız.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "Panodaki her sorunun türünü (bilgi / çıkarım / değerlendirme) yazınız.",
+     "beklenen": "1) bilgi; 2) çıkarım; 3) değerlendirme; 4) bilgi",
+     "puan": 8
     },
     {
      "label": "b",
-     "kok": "Sorularınızın türünü (bilgi/çıkarım/değerlendirme) belirtiniz.",
-     "beklenen": "Doğru",
-     "puan": 6
+     "kok": "Bu kitapla ya da okuduğunuz başka bir kitapla ilgili bir değerlendirme sorusu yazınız.",
+     "beklenen": "Okurun görüşünü isteyen uygun bir soru",
+     "puan": 4
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Doğru",
+   "beklenen": "a) 1) bilgi; 2) çıkarım; 3) değerlendirme; 4) bilgi; b) Okurun görüşünü isteyen uygun bir soru",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
+    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Soru kutusu: sınıf köşesinde masada üstü yarıklı kutu; Elif kutuya katlanmış kâğıt atıyor; masada katlanmış birkaç kâğıt ve kalem.",
+    "tarif": "Soru kutusundan çıkan dört not: Küçük Prens hakkında öğrenci soruları.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "kod": "T8_3_15_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 2,
-   "gorsel": "gorseller/T8_3_15_V15.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +95,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıftaki soru kartlarının her biri bir soru sözcüğünü simgelemektedir.",
+   "kok": "Sınıftaki soru kartları kim, ne, nerede, ne zaman, nasıl ve niçin sorularını temsil etmektedir. Öğretmen bu kartlarla aşağıdaki haberin incelenmesini istemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "\"Ali, bayram sabahı köydeki dedesini ziyaret etti.\" cümlesine üç farklı kartla soru sorunuz.",
-     "beklenen": "Kim/ne zaman/nerede",
-     "puan": 9
+     "kok": "Habere kim, ne, nerede ve ne zaman soruları sorup cevaplarını yazınız.",
+     "beklenen": "Kim: ortaokul öğrencileri (45 öğrenci); Ne: çevre temizliği yaptı/30 torba atık topladı; Nerede: Uzungöl kıyısında; Ne zaman: 12 Mayıs Cumartesi sabahı",
+     "puan": 8
     },
     {
      "label": "b",
-     "kok": "Bu cümleye 'niçin' sorusu sorulabilir mi? Açıklayınız.",
-     "beklenen": "Cevap metinde yok",
-     "puan": 3
+     "kok": "Habere bir \"niçin\" sorusu yazınız ve bu sorunun haberden cevaplanıp cevaplanamayacağını açıklayınız.",
+     "beklenen": "Ör. \"Öğrenciler bu etkinliği niçin düzenledi?\" Haberde amaç belirtilmediği için cevaplanamaz.",
+     "puan": 4
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kim/ne zaman/nerede; b) Cevap metinde yok",
+   "beklenen": "a) Kim: ortaokul öğrencileri (45 öğrenci); Ne: çevre temizliği yaptı/30 torba atık topladı; Nerede: Uzungöl kıyısında; Ne zaman: 12 Mayıs Cumartesi sabahı; b) Ör. \"Öğrenciler bu etkinliği niçin düzenledi?\" Haberde amaç belirtilmediği için cevaplanamaz.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 9; b 3.",
-    "sifir": "Yanıt yok."
+    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
+    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Altı soru kartı (yazısız): her kartta bir simge — kişi silueti (kim), kutu (ne), harita iğnesi (nerede), saat (ne zaman), dişli (nasıl), ampul (niçin); numaralar.",
+    "tarif": "Gazete kupürü: Uzungöl kıyısında öğrencilerin çevre temizliği haberi.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "kod": "T8_3_15_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 3,
-   "gorsel": "gorseller/T8_3_15_V02.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +136,40 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma etkinliğinden önce ve sonra öğrencilerin sorduğu soruların türleri karşılaştırılmıştır.",
+   "kok": "İki sınıf aynı metni okuyup sorular hazırlamış; soruların türleri grafiğe işlenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Etkinlikten sonra azalan soru türünü ve azalma miktarını yazınız.",
-     "beklenen": "Bilgi sorusu, 8",
+     "kok": "Grafiğe göre hangi sınıfın üst düzey (çıkarım ve değerlendirme) soruları daha fazladır? Sayılarla gösteriniz.",
+     "beklenen": "8-B: 14+8=22; 8-A: 6+2=8",
      "puan": 5
     },
     {
      "label": "b",
-     "kok": "Bu değişimin öğrencilerin okuma becerisi hakkında ne gösterdiğini açıklayınız.",
-     "beklenen": "Üst düzey sorulara yönelme",
+     "kok": "8-A sınıfının üst düzey soru sorma becerisini geliştirmek için bir etkinlik önerip nedenini açıklayınız.",
+     "beklenen": "Ör. \"Neden?\", \"Sence?\" ile başlayan soru kartlarıyla soru yazma; metindeki ipuçlarını tartışma",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Bilgi sorusu, 8; b) Üst düzey sorulara yönelme",
+   "beklenen": "a) 8-B: 14+8=22; 8-A: 6+2=8; b) Ör. \"Neden?\", \"Sence?\" ile başlayan soru kartlarıyla soru yazma; metindeki ipuçlarını tartışma",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "Tüm bölümler doğru ve gerekçeli: 11 puan.",
+    "kismi": "a) 5 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Gruplanmış sütun: okuma etkinliğinden önce ve sonra öğrencilerin sorduğu soruların düzeyi (soru sayısı) — bilgi sorusu 30/22, çıkarım sorusu 8/18, değerlendirme sorusu 2/10.",
+    "tarif": "Gruplanmış sütun grafik: 8-A ve 8-B sınıflarının sorduğu soru türleri (bilgi 24/12, çıkarım 6/14, değerlendirme 2/8).",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kod (PIL/matplotlib)"
    },
    "kod": "T8_3_15_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 4,
-   "gorsel": "gorseller/T8_3_15_V11.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

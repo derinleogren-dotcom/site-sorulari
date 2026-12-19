@@ -13,40 +13,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta dinlenen konuşmalara verilecek tepkiler için yukarıdaki görüş kartları hazırlanmıştır.",
+   "kok": "\"Okul kantininde şekerli içecek satılmamalı.\" konulu bir konuşmayı dinleyen öğrenciler; katılıyorsa yeşil, kısmen katılıyorsa sarı, katılmıyorsa kırmızı kart kaldırmıştır. Sonuçlar grafikte verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Üç kartın altındaki kutulara birer görüş ifadesi yazınız.",
-     "beklenen": "Katılıyorum; kısmen; katılmıyorum",
+     "kok": "Grafiğe göre sınıfın konuşmadaki öneriye genel tutumunu sayılarla destekleyerek yazınız.",
+     "beklenen": "28 öğrenciden 14'ü (yarısı) tamamen katılıyor, 9'u kısmen; yalnız 5'i katılmıyor. Sınıfın çoğunluğu öneriyi destekliyor.",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bir konuşma hakkında hangi kartı neden kaldıracağınızı yazınız.",
-     "beklenen": "Gerekçeli seçim",
+     "kok": "Sarı kart kaldıran bir öğrenci olduğunuzu düşünerek görüşünüzü bir gerekçeyle yazınız.",
+     "beklenen": "Kısmen katılma ifadesi + gerekçe (ör. \"Kısmen katılıyorum; şekerli içecek azaltılmalı ama tamamen yasak yerine şekersiz seçenek eklenmeli.\")",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Katılıyorum; kısmen; katılmıyorum; b) Gerekçeli seçim",
+   "beklenen": "a) Çoğunluk destekliyor (14+9 karşı 5); b) Kısmen katılma + gerekçe",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "kismi": "a sayılarla doğru yorum 6; b kısmen katılma ve gerekçe 6 (gerekçesiz 3).",
+    "sifir": "Yanıt yok ya da konu dışı."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Üç görüş kartı (sopalı): yeşil kartta tik, sarı kartta yatay çizgi, kırmızı kartta çarpı; altlarında boş kutular.",
+    "tarif": "Sütun grafik: 'Kantinde şekerli içecek satılmamalı' konuşmasına kaldırılan kartlar: yeşil 14, sarı 9, kırmızı 5.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib"
    },
    "kod": "T8_1_10_OYSS_01",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
    "no": 1,
-   "gorsel": "gorseller/T8_1_10_V05.png"
+   "gorsel": "gorseller/T8_1_10_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +54,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görüş bildirmenin adımlarını gösteren zincir, panoya yukarıdaki gibi asılmıştır.",
+   "kok": "Ece, okul radyosunda yayımlanan \"Ekran ve Uyku\" programını dinlerken notları almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Zincirdeki üç kutuyu 'Ekran süresi sınırlanmalı.' görüşü için doldurunuz.",
-     "beklenen": "Görüş; açıklama; kaynak",
-     "puan": 8
+     "kok": "Ekran süresi hakkındaki görüşünüzü, notlardaki bir bilgiyi gerekçe olarak kullanarak yazınız.",
+     "beklenen": "Görüş cümlesi + nottan gerekçe (ör. \"Yatmadan önce telefon kullanılmamalı; çünkü öğrencilerin %62'si yatmadan telefona bakıyor ve uyku kalitesi düşüyor.\")",
+     "puan": 6
     },
     {
      "label": "b",
-     "kok": "Kaynak göstermenin görüşe katkısını yazınız.",
-     "beklenen": "İnandırıcılık",
-     "puan": 4
+     "kok": "Notlarda görüşünüzü destekleyecek kaynağı belirtip bu kaynağın neden güvenilir olduğunu yazınız.",
+     "beklenen": "Uzman (uyku uzmanı Dr. Aslı Yaman) ya da araştırma; uzmanlık alanı/araştırmanın veriye dayanması",
+     "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Görüş; açıklama; kaynak; b) İnandırıcılık",
+   "beklenen": "a) Görüş + nottan gerekçe; b) Kaynak + güvenilirlik gerekçesi",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
+    "kismi": "a 6 (gerekçesiz görüş 3); b 6 (kaynak var, güvenilirlik yok 3).",
     "sifir": "Yanıt yok."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Görüş zinciri: konuşma balonu → ampul → açık kitap, oklarla bağlı; her birinin altında boş kutu.",
+    "tarif": "Radyo programı not kartı: uzman sözü ve araştırma verisi (ekran süresi).",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kompoze.py"
    },
    "kod": "T8_1_10_OYSS_02",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
    "no": 2,
-   "gorsel": "gorseller/T8_1_10_V08.png"
+   "gorsel": "gorseller/T8_1_10_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +95,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Akşam yemeğinde televizyonda yerel yönetimle ilgili bir haber çıkar. Emre, haberi izledikten sonra ailesine düşüncesini anlatmak ister.",
+   "kok": "Akşam yemeğinde televizyonda yerel bir haber çıkar. Haberi izledikten sonra anne ve baba düşüncelerini söyler; Tarık da görüşünü bildirmek ister.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin televizyondaki haber hakkında görüş bildirirken kullanabileceği iki kalıp ifade yazınız.",
-     "beklenen": "Bence, bana göre, katılıyorum çünkü",
+     "kok": "Tarık'ın habere ilişkin görüşünü, görüş bildirme kalıplarından ikisini kullanarak yazınız.",
+     "beklenen": "\"Bence…\", \"Bana göre…\", \"Kanımca…\", \"Katılıyorum/katılmıyorum çünkü…\" kalıplarından ikisiyle habere dayalı görüş",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Ailesinden farklı düşünürse nasıl davranması gerektiğini yazınız.",
-     "beklenen": "Saygılı, gerekçeli",
+     "kok": "Tarık babasından farklı düşünüyorsa görüşünü nasıl dile getirmelidir? Bir örnek cümle yazınız.",
+     "beklenen": "Saygılı dil, babanın görüşünü dinleyip gerekçeyle karşı çıkma (ör. \"Seni anlıyorum baba ama bence park çocuklar için daha gerekli; çünkü…\")",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bence, bana göre, katılıyorum çünkü; b) Saygılı, gerekçeli",
+   "beklenen": "a) İki kalıp ifadeyle görüş; b) Saygılı, gerekçeli farklı görüş",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
+    "kismi": "a her kalıp 3; b saygılı dil 3, gerekçe 3.",
     "sifir": "Yanıt yok."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Akşam yemeği: sofrada baba, anne, Emre; duvardaki televizyonda haber (gazete simgesi ve şehir); Emre eliyle gösterip konuşuyor.",
+    "tarif": "Televizyon haber bandı kartı + anne ve babanın yorum kartları.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kompoze.py"
    },
    "kod": "T8_1_10_OYSS_03",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
    "no": 3,
-   "gorsel": "gorseller/T8_1_10_V09.png"
+   "gorsel": "gorseller/T8_1_10_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +136,40 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Teneffüsler 15 dakika olmalı\" önerisine katılıp katılmadıklarını belirten öğrencilerin oranları, 5. sınıftan 8. sınıfa kadar sınıf düzeylerine göre karşılaştırılmıştır.",
+   "kok": "Okul meclisinde \"Her gün ilk ders 20 dakikalık kütüphane saati olmalı.\" önerisi dinletildikten sonra öğrencilere görüşleri sorulmuş, sonuçlar sınıf düzeylerine göre karşılaştırılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sınıflara göre katılanların oranındaki değişimi yazınız.",
-     "beklenen": "80-70-60-45, azalıyor",
-     "puan": 5
+     "kok": "Sınıf düzeyi arttıkça öneriye katılanların oranındaki değişimi grafikteki verilerle yazınız.",
+     "beklenen": "Katılanlar 5. sınıfta %40, 6.'da %50, 7.'de %65, 8.'de %75; sınıf düzeyi arttıkça katılım artıyor.",
+     "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bu değişimin olası nedenine ilişkin görüşünüzü gerekçesiyle yazınız.",
-     "beklenen": "Gerekçeli görüş",
+     "kok": "Bu değişimin olası nedenine ilişkin görüşünüzü bir gerekçeyle yazınız.",
+     "beklenen": "Gerekçeli görüş (ör. üst sınıflar sınava hazırlandığı için okumanın önemini daha çok fark ediyor)",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) 80-70-60-45, azalıyor; b) Gerekçeli görüş",
+   "beklenen": "a) Katılım %40'tan %75'e artıyor; b) Gerekçeli görüş",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
+    "tam": "a ve b doğru: 12 puan.",
+    "kismi": "a sayılarla 6 (sayısız 3); b gerekçeli görüş 6.",
     "sifir": "Yanıt yok."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Gruplanmış sütun: \"Teneffüsler 15 dakika olmalı\" konuşmasından sonra sınıflara göre görüş (%) — 5. sınıf katılan 80/katılmayan 20, 6. sınıf 70/30, 7. sınıf 60/40, 8. sınıf 45/55.",
+    "tarif": "Gruplanmış sütun: 'Okulda kütüphane saati olmalı' konuşmasına sınıflara göre katılanlar/katılmayanlar (%).",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib"
    },
    "kod": "T8_1_10_OYSS_04",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
    "no": 4,
-   "gorsel": "gorseller/T8_1_10_V11.png"
+   "gorsel": "gorseller/T8_1_10_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

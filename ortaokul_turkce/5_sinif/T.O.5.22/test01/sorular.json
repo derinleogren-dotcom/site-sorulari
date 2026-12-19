@@ -18,7 +18,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece, bir ay boyunca kitap okuduğu günleri takvimde işaretledi.\n\n<b>Takvime göre Ece'nin okuma sürecinde gelişmeye açık yönü aşağıdakilerden hangisidir?</b>",
+   "kok": "Ece, kasım ayı boyunca kitap okuduğu günleri takvimde işaretledi.\n\n<b>Takvime göre Ece'nin okuma sürecinde gelişmeye açık yönü aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Ayın ikinci haftasında art arda birkaç gün okumaya ara vermesi",
     "Son hafta her gün okuması",
@@ -27,7 +27,7 @@
    ],
    "cevap": "A",
    "ilke": "Gelişmeye açık yön, okuma sürecinde aksayan ve iyileştirilmesi gereken durumdur.",
-   "veri": "İkinci haftada art arda 4 gün boş kalmıştır; düzenli okuma bozulmuştur.",
+   "veri": "2. haftada 9, 10, 11 ve 12 Kasım (Salı-Cuma) art arda boştur; 4. haftada ise her gün okunmuştur.",
    "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
     "B": "Ters ilişki: güçlü yöndür.",
@@ -37,13 +37,12 @@
    "beceri": "gelişmeye açık yön",
    "surum": 1,
    "mantik": "K2 belirleme",
-   "gorsel": "gorseller/T5_O22_V01.png",
+   "gorsel": "gorseller/T5_O22_001.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bir aylık okuma takvimi; okunan günlerde yeşil işaret; ikinci haftada art arda 4 gün boş; son hafta her gün işaretli.",
+    "tur": "grafik",
+    "tarif": "Ece'nin Kasım okuma takvimi: haftalar ve gün adları etiketli; 2. haftada 9-12 Kasım boş; 4. hafta her gün işaretli",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 1,
    "kod": "T5_O22_001",
@@ -61,32 +60,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece, okuma takvimine bakarak önümüzdeki ay için plan yapıyor.\n\n<b>Ece'nin takvimdeki aksamayı önümüzdeki ay önlemek için alabileceği en uygun tedbir hangisidir?</b>",
+   "kok": "Zeynep, bir hafta boyunca her gün kaç dakika kitap okuduğunu grafikte gösterdi ve okumasının aksadığı günleri fark etti.\n\n<b>Zeynep'in bu aksamayı gelecek hafta önlemek için alabileceği en uygun tedbir hangisidir?</b>",
    "secenekler": [
-    "Takvim tutmayı bırakmak",
-    "Okumayı yalnızca hafta sonlarına bırakmak",
-    "Her gün belirli bir saatte en az birkaç sayfa okumayı plan yapıp takvime yazmak",
-    "Okumadığı günleri takvimde işaretlememek"
+    "Okumayı yalnızca hafta sonuna bırakmak",
+    "Okuma süresini kaydetmeyi bırakmak",
+    "Hafta içi her gün belirli bir saatte en az 15 dakika okumayı planlamak",
+    "Hafta sonu okumayı da azaltmak"
    ],
    "cevap": "C",
-   "ilke": "Gelişmeye açık yönler için alınan tedbir, sorunun nedenine yönelik olmalıdır.",
-   "veri": "Sorun okumaya ara vermektir; günlük plan düzenli okumayı destekler.",
+   "ilke": "Okuma sürecindeki aksaklık belirlendikten sonra ona doğrudan çözüm getiren düzenli bir plan yapılır.",
+   "veri": "Grafikte çarşamba, perşembe ve cuma 0 dakikadır; aksama hafta içinin ortasındadır. Her gün belirli bir saatte okumak bu boşluğu kapatır.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: okuma daha da seyrekleşir.",
-    "A": "Ters ilişki: süreci izleme aracı kaybolur.",
-    "D": "Ters ilişki: değerlendirme yanıltıcı olur."
+    "A": "Aksamayı büyütme: hafta içi okuma tamamen biter.",
+    "B": "Değerlendirme aracını bırakma: aksamayı fark etmesini sağlayan kayıttan vazgeçilir.",
+    "D": "Ters tedbir: güçlü yönünü de zayıflatır."
    },
    "beceri": "tedbir alma",
    "surum": 1,
    "mantik": "K7 tedbir",
-   "gorsel": "gorseller/T5_O22_V01.png",
+   "gorsel": "gorseller/T5_O22_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bir aylık okuma takvimi; okunan günlerde yeşil işaret; ikinci haftada art arda 4 gün boş; son hafta her gün işaretli.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: Zeynep'in bir haftalık okuma süresi (Pzt 20, Salı 25, Çar 0, Per 0, Cuma 0, Cmt 40, Paz 45 dk)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 2,
    "kod": "T5_O22_002",
@@ -147,7 +145,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Ali'nin okuma grafiğini inceleyen arkadaşları şu yorumları yaptı:\n\nI. Ali'nin okuduğu sayfa sayısı genel olarak artmıştır.\nII. 4. haftada okuduğu sayfa sayısı bir önceki haftaya göre azalmıştır.\nIII. Ali, okumaya başladığı ilk haftadan itibaren hedefini hep aşmıştır.\n\n<b>Bu yorumlardan hangileri grafikle desteklenir?</b>",
+   "kok": "Emre, beş hafta boyunca okuduğu sayfa sayılarını grafikte gösterdi. Emre'nin hedefi haftada en az 60 sayfa okumaktır. Grafiği inceleyen arkadaşları şu yorumları yaptı:\n\nI. Emre'nin okuduğu sayfa sayısı genel olarak artmıştır.\nII. 4. haftada okuduğu sayfa sayısı bir önceki haftaya göre azalmıştır.\nIII. Emre, ilk haftadan itibaren hedefini hep aşmıştır.\n\n<b>Bu yorumlardan hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -156,23 +154,22 @@
    ],
    "cevap": "B",
    "ilke": "Okuma sürecini değerlendirirken veriler dikkatle yorumlanır.",
-   "veri": "60'tan 130'a artış vardır (I). 110'dan 90'a düşüş vardır (II). İlk iki hafta hedefin altındadır (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "veri": "Sayfa sayısı 40'tan 90'a çıkmıştır (I doğru). 3. hafta 70, 4. hafta 65 (II doğru). 1. hafta 40 ve 2. hafta 55, 60'ın altındadır (III yanlış).",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Eksik adım: II de doğrudur.",
-    "C": "Grafik okuma hatası: III yanlıştır.",
-    "D": "Grafik okuma hatası: III yanlıştır."
+    "A": "Eksik okuma: 4. haftadaki düşüş gözden kaçmış.",
+    "C": "Hedefi kontrol etmeme: ilk iki hafta hedefin altındadır.",
+    "D": "Aşırı genelleme: III grafikle çelişir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_O22_V02.png",
+   "gorsel": "gorseller/T5_O22_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Grafik: Ali'nin haftalık okuduğu sayfa sayısı: 1. hafta 60, 2. hafta 80, 3. hafta 110, 4. hafta 90, 5. hafta 120, 6. hafta 130; 100 sayfalık hedef çizgisi.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik: Emre'nin haftalık okuduğu sayfa (1. hafta 40, 2. 55, 3. 70, 4. 65, 5. 90)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 4,
    "kod": "T5_O22_004",
@@ -190,32 +187,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, okuma grafiğine bakarak kendini değerlendiriyor.\n\n<b>Ali'nin bu grafiğe göre güçlü yönü ve bunu sonraki çalışmalarına aktarma yolu aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "kok": "Defne, ay sonunda okuma kontrol listesini doldurdu.\n\n<b>Listeye göre Defne'nin güçlü yönlerinden biri ve bunu başka çalışmalarına aktarma yolu aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
    "secenekler": [
-    "Hedef koymaması · hedef koymadan okumak",
-    "İlk hafta az okuması · daha da az okumak",
-    "4. haftadaki düşüş · düşüşü her hafta tekrarlamak",
-    "Okuma miktarını giderek artırması · son haftalardaki düzenini sürdürüp hedefini yavaş yavaş yükseltmek"
+    "Sözcükleri not etmemesi · not almayı tamamen bırakmak",
+    "Okuma süresini kaydetmemesi · süreyi hiç önemsememek",
+    "Her gün okuması · yalnızca hafta sonları okumak",
+    "Okuduktan sonra özet çıkarması · bu alışkanlığı ders kitaplarını okurken de sürdürmek"
    ],
    "cevap": "D",
-   "ilke": "Güçlü yönler belirlenip sonraki çalışmalara aktarılırsa okur kimliği gelişir.",
-   "veri": "Grafikte genel bir artış vardır; Ali bu düzeni sürdürmelidir.",
+   "ilke": "Güçlü yön, öz değerlendirmede olumlu işaretlenen davranıştır; aktarma, bu davranışı yeni durumlarda sürdürmektir.",
+   "veri": "Listede \"Evet\" işaretli davranışlar her gün okumak ve özet çıkarmaktır. D'de güçlü yön doğru seçilmiş ve başka bir alana aktarılmıştır.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: gelişmeye açık yöndür.",
-    "C": "Ters ilişki: gelişmeye açık yöndür.",
-    "A": "Grafik okuma hatası: Ali'nin hedefi vardır."
+    "A": "Yön karıştırma: \"Hayır\" işaretli davranış güçlü yön sanılmış.",
+    "B": "Yön karıştırma: gelişmeye açık yön güçlü yön sanılmış.",
+    "C": "Yanlış aktarma: güçlü yön doğru ama aktarma yolu onu zayıflatıyor."
    },
    "beceri": "güçlü yönü aktarma",
    "surum": 1,
    "mantik": "K5 çok sütunlu",
-   "gorsel": "gorseller/T5_O22_V02.png",
+   "gorsel": "gorseller/T5_O22_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Grafik: Ali'nin haftalık okuduğu sayfa sayısı: 1. hafta 60, 2. hafta 80, 3. hafta 110, 4. hafta 90, 5. hafta 120, 6. hafta 130; 100 sayfalık hedef çizgisi.",
+    "tur": "grafik",
+    "tarif": "Tablo: Defne'nin okuma kontrol listesi (her gün okudum: Evet; özet çıkardım: Evet; sözcükleri not ettim: Hayır; süremi tuttum: Hayır)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 5,
    "kod": "T5_O22_005",
@@ -276,7 +272,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, Kaan'ın doldurduğu karta bakarak ona öneriler verecek. Kartta ampul anlamayı, kum saati okuma hızını, defter sözcük bilgisini, ses simgesi sesli okumayı gösterir.\n\n<b>Kaan'ın gelişmeye açık yönleri ve alabileceği tedbirler aşağıdakilerin hangisinde doğru eşleştirilmiştir?</b>",
+   "kok": "Öğretmen, Kaan'ın sesli okumasını gözlem formuna işledi ve ona öneriler verecek.\n\n<b>Forma göre Kaan'ın gelişmeye açık yönleri ve alabileceği tedbirler aşağıdakilerin hangisinde doğru eşleştirilmiştir?</b>",
    "secenekler": [
     "Okuma hızı: sözlük kullanmak · Sözcük bilgisi: süre tutmak",
     "Anlama: hızlı okumak · Sesli okuma: sessiz okumak",
@@ -285,7 +281,7 @@
    ],
    "cevap": "C",
    "ilke": "Tedbir, gelişmeye açık yönün niteliğine uygun olmalıdır.",
-   "veri": "Okuma hızı tekrarlı ve süreli okumayla, sözcük bilgisi sözlük kullanımıyla gelişir.",
+   "veri": "Formda \"Geliştirilmeli\" yazan ölçütler okuma hızı ve sözcük bilgisidir. Okuma hızı tekrarlı ve süreli okumayla, sözcük bilgisi sözlük kullanıp not almakla gelişir.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
     "B": "Karıştırılan kavram: anlama ve sesli okuma güçlü yönlerdir.",
@@ -295,13 +291,12 @@
    "beceri": "tedbir eşleştirme",
    "surum": 1,
    "mantik": "K6 eşleştirme",
-   "gorsel": "gorseller/T5_O22_V03.png",
+   "gorsel": "gorseller/T5_O22_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Simgeli öz değerlendirme kartı: anlama, okuma hızı, sözcük bilgisi, sesli okuma satırları; her satırda mutlu-orta-üzgün yüz, biri işaretli.",
+    "tur": "grafik",
+    "tarif": "Tablo: öğretmenin sesli okuma gözlem formu (telaffuz: İyi; okuma hızı: Geliştirilmeli; noktalama: İyi; sözcük bilgisi: Geliştirilmeli)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V03.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 7,
    "kod": "T5_O22_007",
@@ -319,7 +314,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, okuduğu her kitap için okuma günlüğüne bir sayfa ayırıyor.\n\n<b>Defne'nin okuma günlüğü tutması okuma sürecini değerlendirmesine nasıl katkı sağlar?</b>",
+   "kok": "Defne, okuduğu her kitap için okuma günlüğüne kartta görülen sayfayı dolduruyor.\n\n<b>Bu günlük sayfasının Defne'nin okuma sürecini değerlendirmesine katkısı aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Okuma süresini kısaltmasını sağlar.",
     "Kitabı okumadan özetini yazmasını sağlar.",
@@ -328,7 +323,7 @@
    ],
    "cevap": "D",
    "ilke": "Okuma günlüğü, okurun kendi okuma sürecini izlemesine yarayan bir araçtır.",
-   "veri": "Sayfada kitap kapağı, yıldız puanı, özet satırları ve saat simgesi vardır.",
+   "veri": "Sayfada kitabın adı, okuma süresi (10 gün), puan, öğrenilenler ve bir sonraki okuma için hedef yer alıyor; bunlar gelişimini izlemesini sağlar.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
     "B": "Ters ilişki: özet okuduktan sonra yazılır.",
@@ -338,13 +333,12 @@
    "beceri": "izleme aracı",
    "surum": 1,
    "mantik": "K4b amaç",
-   "gorsel": "gorseller/T5_O22_V04.png",
+   "gorsel": "gorseller/T5_O22_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okuma günlüğü sayfası: orman resimli kitap kapağı, beş yıldızdan dördü dolu, özet satırları, saat simgesi.",
+    "tur": "kart",
+    "tarif": "Okuma günlüğü sayfası kartı: kitap, tarih, puan, öğrendiklerim",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V04.png"
+    "cizen": "kompoze.py"
    },
    "no": 8,
    "kod": "T5_O22_008",
@@ -362,7 +356,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, Emre, Defne ve Can her hafta kütüphanede buluşup okudukları kitapları konuşuyor.\n\n<b>Bu kitap kulübü çalışmasının öğrencilerin okur kimliğine en önemli katkısı aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir grup öğrenci her hafta kütüphanede buluşup okudukları kitapları konuşuyor. Son toplantının notu kartta verilmiştir.\n\n<b>Nota göre bu kitap kulübünün öğrencilerin okur kimliğine en önemli katkısı aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Kitap okumadan konuşmaları",
     "Kitapları kimin daha hızlı bitirdiğini yarıştırmaları",
@@ -371,7 +365,7 @@
    ],
    "cevap": "D",
    "ilke": "Okuma deneyimini paylaşmak, okur kimliğini geliştirir.",
-   "veri": "Öğrenciler kitaplarını gösterip konuşmaktadır; birbirlerine kitap tanıtırlar.",
+   "veri": "Öğrenciler birbirinin önerdiği kitapları listelerine ekliyor; Emre ilk kez bir bilim kitabı okuyacak. Paylaşım yeni kitaplar tanımalarını ve okumaya istekli olmalarını sağlıyor.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
     "B": "Doğru ama ilgisiz: amaç yarış değildir.",
@@ -381,13 +375,12 @@
    "beceri": "okur kimliği",
    "surum": 1,
    "mantik": "K4 çıkarım",
-   "gorsel": "gorseller/T5_O22_V05.png",
+   "gorsel": "gorseller/T5_O22_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kütüphanede yuvarlak masa: Zeynep, Emre, Defne ve Can kitaplarını gösterip konuşuyor; biri yıldızlı kart tutuyor.",
+    "tur": "kart",
+    "tarif": "Kitap kulübü toplantı notu kartı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 9,
    "kod": "T5_O22_009",
@@ -448,32 +441,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Elif, okuduğu kitapların türlerini kesirle ifade etmek istiyor.\n\n<b>Elif'in bu dönem okuduğu kitapların kaçta kaçı masaldır?</b>",
+   "kok": "Selin, bu yıl okuduğu kitapları türlerine göre grafikte gösterdi ve macera kitaplarının payını kesirle ifade etmek istiyor.\n\n<b>Selin'in bu yıl okuduğu kitapların kaçta kaçı macera kitabıdır?</b>",
    "secenekler": [
-    "5'te 1'i",
-    "10'da 5'i",
-    "11'de 4'ü",
-    "11'de 5'i"
+    "4'te 1'i",
+    "8'de 4'ü",
+    "12'de 3'ü",
+    "12'de 4'ü"
    ],
    "cevap": "D",
    "ilke": "Bir türün oranı, o türün sayısının toplama bölünmesiyle bulunur.",
-   "veri": "Toplam 5 + 4 + 1 + 1 = 11; masal 5'tir.",
+   "veri": "Toplam kitap: 3 + 4 + 2 + 3 = 12. Macera: 4. Oran 12'de 4'üdür.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "İşlem hatası: toplam yanlış hesaplanmıştır.",
-    "C": "Karıştırılan kavram: maceranın sayısıdır.",
-    "A": "Karıştırılan kavram: tür sayısı ile kitap sayısı karışmıştır."
+    "A": "Tür sayısını kullanma: dört türden biri olduğu düşünülmüş.",
+    "B": "Yanlış bütün: yalnızca diğer türlerin toplamı (8) bütün alınmış.",
+    "C": "Yanlış tür: masal ya da bilim kitaplarının sayısı alınmış."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15b oran",
-   "gorsel": "gorseller/T5_O22_V06.png",
+   "gorsel": "gorseller/T5_O22_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Daire grafik: Elif'in bu dönem okuduğu kitapların türleri: masal 5, macera 4, bilim 1, biyografi 1.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: Selin'in bu yıl okuduğu kitaplar türlerine göre (masal 3, macera 4, şiir 2, bilim 3)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V06.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 11,
    "kod": "T5_O22_011",
@@ -701,32 +693,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Ece'nin okuma takvimindeki işaretler, kitap okuduğu günleri gösterir.\n\n<b>Takvime göre Ece'nin okuma alışkanlığındaki değişim aşağıdakilerden hangisidir?</b>",
+   "kok": "Ece, dönem boyunca her ay kaç kitap okuduğunu çizgi grafikte gösterdi.\n\n<b>Grafiğe göre Ece'nin okuma alışkanlığındaki değişim aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Son haftada hiç okumamıştır.",
-    "Ay boyunca her gün okumuştur.",
-    "İkinci haftadaki aradan sonra son haftada her gün okuyarak düzenini güçlendirmiştir.",
-    "Ayın başında her gün okumuş, sonra okumayı bırakmıştır."
+    "Aralıkta hiç kitap okumamıştır.",
+    "Her ay aynı sayıda kitap okumuştur.",
+    "Eylül ve ekimde ayda birer kitap okurken kasımdan itibaren okuduğu kitap sayısını artırmıştır.",
+    "Eylülde çok kitap okumuş, sonra okumayı bırakmıştır."
    ],
    "cevap": "C",
    "ilke": "Değerlendirmede süreç başından sonuna izlenir.",
-   "veri": "İkinci haftada art arda 4 gün boşluk, son haftada her gün işaret vardır.",
+   "veri": "Eylül 1, ekim 1, kasım 3, aralık 4 kitap: ilk iki ay sabit, sonra artış var.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: boş günler vardır.",
-    "A": "Ters ilişki: son hafta her gün okumuştur.",
-    "D": "Ters ilişki: son hafta düzenlidir."
+    "A": "Yanlış okuma: aralıkta 4 kitapla en yüksek değer vardır.",
+    "B": "Yanlış okuma: yalnızca eylül ve ekim eşittir.",
+    "D": "Ters okuma: grafik azalmayı değil artışı gösteriyor."
    },
    "beceri": "süreç izleme",
    "surum": 1,
    "mantik": "K12b şema okuma",
-   "gorsel": "gorseller/T5_O22_V01.png",
+   "gorsel": "gorseller/T5_O22_018.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bir aylık okuma takvimi; okunan günlerde yeşil işaret; ikinci haftada art arda 4 gün boş; son hafta her gün işaretli.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik: Ece'nin aylara göre okuduğu kitap sayısı (Eylül 1, Ekim 1, Kasım 3, Aralık 4)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 18,
    "kod": "T5_O22_018",
@@ -744,32 +735,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, okuma günlüğüne yazdığı her kitaba beş üzerinden puan veriyor.\n\n<b>Defne'nin bu kitaba verdiği puan ve bu puanın okuma sürecine katkısı aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "kok": "Defne, okuma günlüğüne yazdığı her kitaba beş üzerinden puan veriyor. Dönem sonunda günlüğünün özetini tablo hâline getirdi.\n\n<b>Tabloya göre Defne'nin en çok beğendiği tür ve verdiği puanların okuma sürecine katkısı aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
    "secenekler": [
-    "4 · Kitabın sayfa sayısını gösterir.",
-    "5 · Kitabı bir daha okumamasını sağlar.",
-    "4 · Hangi tür kitapları sevdiğini fark etmesine ve sonraki kitaplarını seçmesine yardım eder.",
-    "3 · Okuma hızını ölçer."
+    "Masal · Kitapların sayfa sayısını gösterir.",
+    "Macera · Okuma hızını ölçer.",
+    "Bilim · Hangi türleri sevdiğini fark etmesine ve sonraki kitaplarını seçmesine yardım eder.",
+    "Bilim · Okuduğu kitapları bir daha okumamasını sağlar."
    ],
    "cevap": "C",
    "ilke": "Okura ait puanlar, ilgi alanlarının farkına varmayı sağlar.",
-   "veri": "Beş yıldızdan dördü doludur; puanlar okurun zevkini gösterir ve seçimlerine yön verir.",
+   "veri": "Bilim kitaplarının ikisine de 5 puan verilmiş; masal 2 puan almış. Puanlar Defne'nin beğendiği türü gösterir ve kitap seçimine yol gösterir.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: dört yıldız doludur.",
-    "A": "Karıştırılan kavram: puan sayfa sayısı değildir.",
-    "D": "Grafik okuma hatası: dört yıldız doludur."
+    "A": "Yanlış okuma: masal en düşük puanı almıştır; puan sayfa sayısı göstermez.",
+    "B": "Yanlış okuma ve katkı: macera 4 puan almıştır; puan hız ölçmez.",
+    "D": "Yanlış katkı: tür doğru ama puanın katkısı yanlış."
    },
    "beceri": "izleme aracı",
    "surum": 1,
    "mantik": "K5b çok sütunlu",
-   "gorsel": "gorseller/T5_O22_V04.png",
+   "gorsel": "gorseller/T5_O22_019.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okuma günlüğü sayfası: orman resimli kitap kapağı, beş yıldızdan dördü dolu, özet satırları, saat simgesi.",
+    "tur": "grafik",
+    "tarif": "Tablo: Defne'nin okuma günlüğü özeti (kitap-tür-puan: Orman Kardeşliği macera 4; Uzay Yolculuğu bilim 5; Kralın Tacı masal 2; Denizaltı Gezisi bilim 5)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V04.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 19,
    "kod": "T5_O22_019",
@@ -787,7 +777,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kitap kulübünde Can şöyle dedi: \"Eskiden yalnızca macera kitabı okuyordum. Arkadaşlarımın önerileriyle bilim kitapları da okumaya başladım. ________\"\n\n<b>Can'ın sözlerini okuma sürecini değerlendirecek biçimde tamamlayan cümle hangisidir?</b>",
+   "kok": "Kitap kulübünde Can, tablodaki bilgilere dayanarak şöyle dedi: \"Eskiden yalnızca macera kitabı okuyordum. Arkadaşlarımın önerileriyle bilim kitapları da okumaya başladım. ________\"\n\n<b>Can'ın sözlerini okuma sürecini değerlendirecek biçimde tamamlayan cümle hangisidir?</b>",
    "secenekler": [
     "Kütüphanemiz çok büyüktür.",
     "Böylece hem farklı türleri tanıdım hem de bilgim arttı; bu türleri okumaya devam edeceğim.",
@@ -796,7 +786,7 @@
    ],
    "cevap": "B",
    "ilke": "Değerlendirme cümlesi, okurun kendi gelişimini ve sonraki adımını içerir.",
-   "veri": "A, değişimin kazancını (tür çeşitliliği) ve sonraki adımı belirtir.",
+   "veri": "1. dönemde hiç bilim kitabı yokken 2. dönemde 3 bilim kitabı okunmuş. Değerlendirme cümlesi bu değişimin kazancını ve sürdürme kararını içermelidir.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
     "A": "Doğru ama ilgisiz: değerlendirme içermez.",
@@ -806,13 +796,12 @@
    "beceri": "değerlendirme cümlesi",
    "surum": 1,
    "mantik": "K8 tamamlama",
-   "gorsel": "gorseller/T5_O22_V05.png",
+   "gorsel": "gorseller/T5_O22_020.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kütüphanede yuvarlak masa: Zeynep, Emre, Defne ve Can kitaplarını gösterip konuşuyor; biri yıldızlı kart tutuyor.",
+    "tur": "grafik",
+    "tarif": "Tablo: Can'ın okuduğu kitap türleri, 1. dönem (macera 6, bilim 0) ve 2. dönem (macera 4, bilim 3)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.22/T5_O22_V05.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 20,
    "kod": "T5_O22_020",

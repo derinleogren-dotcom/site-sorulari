@@ -60,7 +60,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mısır-Norveç karşılaştırma tablosunun ikinci satırı konut ölçütüne ayrılmıştır; piramitli sütun Mısır'ı, fiyortlu sütun Norveç'i gösterir.\n\n<b>Tablodaki konut satırına dayanarak yazılmış en uygun karşılaştırma cümlesi hangisidir?</b>",
+   "kok": "Zeynep, simgelerle hazırladığı tabloyu yazıya geçirmiş; Mısır ile Norveç'i beş ölçütte karşılaştırmıştır.\n\n<b>Tablodaki konut satırına dayanarak yazılmış en uygun karşılaştırma cümlesi hangisidir?</b>",
    "secenekler": [
     "Norveç'te insanlar kalın mont giyer.",
     "Mısır'daki evler çok güzeldir.",
@@ -69,7 +69,7 @@
    ],
    "cevap": "C",
    "ilke": "Karşılaştırma iki ögeyi aynı ölçütte ele alır.",
-   "veri": "Düz dam - dik çatı ve nedenleri.",
+   "veri": "Konut satırında Mısır için \"düz damlı evler\", Norveç için \"kar birikmesin diye dik çatılı evler\" yazmaktadır.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
     "B": "Eksik adım: tek ülke, ölçütsüz.",
@@ -79,13 +79,12 @@
    "beceri": "karşılaştırma cümlesi",
    "surum": 1,
    "mantik": "K2 cümle",
-   "gorsel": "gorseller/T6_Y9_V01.png",
+   "gorsel": "gorseller/T6_Y9_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Karşılaştırma tablosu, sütunlar piramit ve fiyort; satırlar: güneş-kar, düz damlı ev-dik çatılı ev, kayık-gemi, ince açık giysi-kalın mont, son yeşil satırda (kalp) iki sütunda da okul binası.",
+    "tur": "grafik",
+    "tarif": "Tablo: ölçüt / Mısır / Norveç: iklim sıcak ve kurak / soğuk ve yağışlı; konut düz damlı / dik çatılı; ulaşım Nil'de kayık / fiyortlarda gemi; giyim ince açık renk / kalın mont; eğitim okul / okul.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 2,
    "kod": "T6_Y9_002",
@@ -188,7 +187,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, aynı konudaki iki yazı planını tahtaya asmıştır; turuncu renk Mısır'la, mavi renk Norveç'le ilgili bölümleri gösterir.\n\n<b>Sağdaki planın soldakine göre üstünlüğü hangisidir?</b>",
+   "kok": "Öğretmen, Mısır ile Norveç'i karşılaştıran bir yazı için hazırlanmış iki planı bir tabloda göstermiştir.\n\n<b>2. planın 1. plana göre üstünlüğü hangisidir?</b>",
    "secenekler": [
     "Paragraf sayısı daha az olduğu için yazı daha kısa sürede biter.",
     "Her paragrafta iki ülke aynı ölçütte yan yana ele alındığı için okur farkları ve benzerlikleri kolayca görür.",
@@ -197,7 +196,7 @@
    ],
    "cevap": "B",
    "ilke": "Nokta nokta düzen doğrudan karşılaştırma sağlar.",
-   "veri": "Yarım turuncu, yarım mavi paragraflar.",
+   "veri": "1. planda önce Mısır, sonra Norveç anlatılır; 2. planda her paragrafta bir ölçüt ele alınır ve iki ülke birlikte anlatılır.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
     "A": "Görsel yanlış okunmuş: dört paragraf vardır.",
@@ -207,13 +206,12 @@
    "beceri": "düzen değerlendirme",
    "surum": 1,
    "mantik": "K6 üstünlük",
-   "gorsel": "gorseller/T6_Y9_V02.png",
+   "gorsel": "gorseller/T6_Y9_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki plan kâğıdı: solda önce iki turuncu sonra iki mavi paragraf; sağda her satırda turuncu ve mavi yarım şerit yan yana.",
+    "tur": "grafik",
+    "tarif": "Tablo: 1. plan: Mısır'ın iklimi ve konutları, Mısır'da ulaşım ve giyim, Norveç'in iklimi ve konutları, Norveç'te ulaşım ve giyim; 2. plan: iklim, konut, ulaşım, giyim (her paragrafta iki ülke).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 5,
    "kod": "T6_Y9_005",
@@ -231,32 +229,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, yazısında iki ülkeyi ayrı ayrı tanıttıktan sonra okurun farkları kendisinin bulmasını beklemiştir; okurlar ise karşılaştırmayı izleyemediklerini söylemiştir.\n\n<b>Ali'nin hangi planı kullandığı ve ne yapması gerektiği hangisinde doğru verilmiştir?</b>",
+   "kok": "Ali'nin yazısının paragraf düzeni ve okurlarından birinin yorumu kartlarda verilmiştir.\n\n<b>Ali'nin kullandığı düzen ve yapması gereken hangisinde doğru verilmiştir?</b>",
    "secenekler": [
-    "Sağdaki planı kullanmıştır; renkleri değiştirmelidir.",
-    "Sağdaki planı kullanmıştır; soldaki plana geçmelidir.",
-    "Soldaki planı kullanmıştır; paragraf sayısını artırmalıdır.",
-    "Soldaki planı kullanmıştır; yazısını sağdaki plana göre ölçüt ölçüt yeniden düzenlemelidir."
+    "Nokta nokta düzeni kullanmıştır; paragraflarını kısaltmalıdır.",
+    "Nokta nokta düzeni kullanmıştır; blok düzene geçmelidir.",
+    "Blok düzeni kullanmıştır; paragraf sayısını artırmalıdır.",
+    "Blok düzeni kullanmıştır; yazısını ölçüt ölçüt (nokta nokta) yeniden düzenlemelidir."
    ],
    "cevap": "D",
-   "ilke": "Blok düzen karşılaştırmayı okura bırakır.",
-   "veri": "Ayrı ayrı tanıtma soldaki düzendir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Blok düzende okur karşılaştırmayı kendisi kurmak zorunda kalır; nokta nokta düzen farkları ve benzerlikleri yan yana gösterir.",
+   "veri": "Ali önce Mısır'ı, sonra Norveç'i ayrı paragraflarda anlatmış; okur karşılaştırmakta zorlandığını yazmıştır.",
+   "sonuc": "Ali blok düzeni kullanmıştır; nokta nokta düzene geçmelidir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: plan karışmıştır.",
-    "C": "Eksik adım: sorun düzendedir.",
-    "A": "Doğru ama ilgisiz: renk sorun değildir."
+    "A": "Ali'nin düzeni yanlış adlandırılmıştır.",
+    "B": "Düzen yanlış adlandırılmış, öneri ters verilmiştir.",
+    "C": "Sorun paragraf sayısı değil, düzendir."
    },
    "beceri": "düzen önerisi",
    "surum": 1,
    "mantik": "K7 öneri",
-   "gorsel": "gorseller/T6_Y9_V02.png",
+   "gorsel": "gorseller/T6_Y9_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki plan kâğıdı: solda önce iki turuncu sonra iki mavi paragraf; sağda her satırda turuncu ve mavi yarım şerit yan yana.",
+    "tur": "kart",
+    "tarif": "İki kart: 1 Ali'nin paragraf düzeni (1. paragraf Mısır'ın iklimi, evleri, ulaşımı; 2. paragraf Norveç'in iklimi, evleri, ulaşımı); 2 okur yorumu: İki ülkeyi karşılaştırmakta zorlandım.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V02.png"
+    "cizen": "kompoze.py"
    },
    "no": 6,
    "kod": "T6_Y9_006",
@@ -273,7 +270,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Terazinin kefelerinde iglo ve kerpiç ev vardır. Öğrenciler yeşil kenarlı kartlara benzerlik, kırmızı kenarlı kartlara farklılık bildiren ifadeler yazacaktır.\n\n<b>Yeşil kenarlı kartlara yazılabilecek ifadeler hangisinde birlikte verilmiştir?</b>",
+   "kok": "İglo ile kerpiç evi karşılaştıran öğrenciler, kullandıkları ifadeleri ve kurdukları cümleleri bir tabloya yazmıştır.\n\n<b>Tablodaki ifadelerden benzerlik bildirenler hangisinde birlikte verilmiştir?</b>",
    "secenekler": [
     "\"ise\", \"farklı olarak\"",
     "\"oysa\", \"buna karşın\"",
@@ -282,7 +279,7 @@
    ],
    "cevap": "C",
    "ilke": "Yeşil kartlar benzerlik ifadeleridir.",
-   "veri": "Gibi ve her ikisinde de benzerlik bildirir.",
+   "veri": "1. ve 2. satırdaki cümleler ortak özellik bildirir; 3. ve 4. satırdakiler farkı gösterir.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
     "B": "Karıştırılan kavram: farklılık ifadeleridir.",
@@ -292,13 +289,12 @@
    "beceri": "bağlaç seçimi",
    "surum": 1,
    "mantik": "K8 bağlaç",
-   "gorsel": "gorseller/T6_Y9_V03.png",
+   "gorsel": "gorseller/T6_Y9_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Terazinin kefelerinde iglo ve kerpiç ev; altında iki yeşil kenarlı, iki kırmızı kenarlı boş kart.",
+    "tur": "grafik",
+    "tarif": "Tablo: ifade / cümle: gibi - İglo gibi kerpiç ev de aileyi korur.; her ikisinde de - Her ikisinde de yerel malzeme kullanılır.; oysa - İglo buzdan yapılır; oysa kerpiç ev çamurdan yapılır.; ise - İglo soğuk bölgededir, kerpiç ev ise sıcak bölgededir.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V03.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 7,
    "kod": "T6_Y9_007",
@@ -316,7 +312,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İglo ile kerpiç evi karşılaştıran etkinlikte kırmızı kenarlı kartlar farklılık bildiren ifadeler içindir.\n\n<b>Kırmızı kenarlı kartlardaki ifadelerden biriyle kurulmuş cümle hangisidir?</b>",
+   "kok": "Kerpiç ev ile igloyu karşılaştıran etkinlikte ifadeler iki karta ayrılmıştır.\n\n<b>Farklılık kartındaki ifadelerden biriyle kurulmuş cümle hangisidir?</b>",
    "secenekler": [
     "İglo ve kerpiç ev, yaşanılan iklime uygun evlerdir.",
     "İglo gibi kerpiç ev de ailesini barındırır.",
@@ -325,7 +321,7 @@
    ],
    "cevap": "D",
    "ilke": "Farklılık ifadeleri zıtlık kurar.",
-   "veri": "'ise' farklılık bildirir.",
+   "veri": "Farklılık kartında \"ise, oysa, buna karşın\" ifadeleri vardır.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
     "B": "Karıştırılan kavram: benzerliktir.",
@@ -335,13 +331,12 @@
    "beceri": "farklılık cümlesi",
    "surum": 1,
    "mantik": "K9 farklılık",
-   "gorsel": "gorseller/T6_Y9_V03.png",
+   "gorsel": "gorseller/T6_Y9_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Terazinin kefelerinde iglo ve kerpiç ev; altında iki yeşil kenarlı, iki kırmızı kenarlı boş kart.",
+    "tur": "kart",
+    "tarif": "İki kart: benzerlik bildiren ifadeler (gibi, her ikisinde de, ikisi de); farklılık bildiren ifadeler (ise, oysa, buna karşın).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 8,
    "kod": "T6_Y9_008",
@@ -444,7 +439,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir öğrenci, Mısır ve Norveç'in iklimini anlatan yazısında grafiklerdeki yuvarlatılmış verilerden yararlanacaktır.\n\n<b>Grafiklerdeki verileri kullanarak yazılmış en doğru karşılaştırma cümlesi hangisidir?</b>",
+   "kok": "Bir öğrenci, Mısır ve Norveç'in iklimini anlatan yazısında kullanacağı yuvarlatılmış verileri bir tabloda toplamıştır.\n\n<b>Tablodaki verileri kullanarak yazılmış en doğru karşılaştırma cümlesi hangisidir?</b>",
    "secenekler": [
     "Norveç'te yaz sıcaklığı Mısır'dakinden yüksektir; buna karşın Mısır'da daha çok yağış görülür.",
     "Mısır'da yaz ortalaması Norveç'tekinin iki katından fazladır; Norveç'te ise yağışlı gün sayısı Mısır'dakinin doksan katıdır.",
@@ -453,7 +448,7 @@
    ],
    "cevap": "B",
    "ilke": "Karşılaştırma verilerle tutarlı olmalıdır.",
-   "veri": "34 > 32; 180 = 2 × 90.",
+   "veri": "Ortalama yaz sıcaklığı Mısır 34 °C, Norveç 16 °C; yıllık yağışlı gün Mısır 2, Norveç 180.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
     "A": "Ters ilişki: değerler terstir.",
@@ -463,13 +458,12 @@
    "beceri": "veriye dayalı karşılaştırma",
    "surum": 1,
    "mantik": "K16 veri cümlesi",
-   "gorsel": "gorseller/T6_Y9_V04.png",
+   "gorsel": "gorseller/T6_Y9_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki sütun grafik: yaz sıcaklığı Mısır 34, Norveç 16 °C; yağışlı gün Mısır 2, Norveç 180.",
+    "tur": "grafik",
+    "tarif": "Tablo (temsilî): ortalama yaz sıcaklığı Mısır 34 °C, Norveç 16 °C; yıllık yağışlı gün sayısı Mısır 2, Norveç 180.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V04.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 11,
    "kod": "T6_Y9_011",
@@ -486,7 +480,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Mısır ve Norveç'in iklimine ilişkin yuvarlatılmış veriler grafiklerde gösterilmiştir.\n\nI. Norveç'te yıllık yağışlı gün sayısı 200'ün altındadır.\nII. Mısır'ın yaz sıcaklığı Norveç'inkinin iki katıdır.\nIII. Grafikler, iki ülkenin giyim alışkanlıklarındaki farkı açıklamaya yardım edebilir.\n\n<b>Grafiklere göre numaralanmış yargılardan hangileri doğrudur?</b>",
+   "kok": "Mısır ve Norveç'in iklimine ilişkin yuvarlatılmış, temsilî veriler iki grafikte gösterilmiştir.\n\nI. Norveç'te yıllık yağışlı gün sayısı 200'ün altındadır.\nII. Mısır'ın yaz sıcaklığı Norveç'inkinin tam iki katıdır.\nIII. Grafikler, iki ülkenin giyim alışkanlıklarındaki farkı açıklamaya yardım edebilir.\n\n<b>Grafiklere göre numaralanmış yargılardan hangileri doğrudur?</b>",
    "secenekler": [
     "I ve III",
     "Yalnız II",
@@ -494,24 +488,23 @@
     "II ve III"
    ],
    "cevap": "A",
-   "ilke": "Veriler hesapla denetlenir.",
-   "veri": "180 < 200; 34 ≠ 32; sıcaklık ve yağış giyimi etkiler.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Grafik verileri dikkatle okunmalı; oran yargıları hesapla sınanmalıdır.",
+   "veri": "Yaz sıcaklığı Mısır 36 °C, Norveç 15 °C; yağışlı gün Mısır 3, Norveç 190.",
+   "sonuc": "190<200 (I doğru); 36, 15'in iki katı (30) değildir (II yanlış); sıcaklık ve yağış giyimi etkiler (III doğru). Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "İşlem hatası: 34, 32 değildir.",
-    "C": "İşlem hatası: II yanlıştır.",
-    "D": "İşlem hatası: II yanlıştır."
+    "B": "Oran yanlış hesaplanmıştır.",
+    "C": "II'deki oran kontrol edilmemiştir.",
+    "D": "I'in doğruluğu gözden kaçmış, II doğru sanılmıştır."
    },
    "beceri": "grafik öncül",
    "surum": 1,
    "mantik": "K14 öncül grafik",
-   "gorsel": "gorseller/T6_Y9_V04.png",
+   "gorsel": "gorseller/T6_Y9_012.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki sütun grafik: yaz sıcaklığı Mısır 34, Norveç 16 °C; yağışlı gün Mısır 2, Norveç 180.",
+    "tur": "grafik",
+    "tarif": "İki sütun grafik (temsilî): ortalama yaz sıcaklığı Mısır 36, Norveç 15 °C; yıllık yağışlı gün Mısır 3, Norveç 190.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V04.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 12,
    "kod": "T6_Y9_012",
@@ -528,7 +521,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Defne, öğretmeninin işaretlediği karşılaştırma paragrafını düzeltmektedir. Ok işaretli satırda \"Norveç'te insanlar gemiyle yolculuk eder.\", soru işaretli satırda \"Mısır güzel, Norveç de güzel.\" yazmaktadır.\n\n<b>Ok işaretli satır için yapılması gereken düzeltme hangisidir?</b>",
+   "kok": "Defne'nin karşılaştırma paragrafındaki cümlelerin yanına öğretmeni kısa notlar yazmıştır.\n\n<b>2. cümle için yapılması gereken düzeltme hangisidir?</b>",
    "secenekler": [
     "Cümleyi ünlem işaretiyle bitirmek",
     "Cümleyi tamamen silmek",
@@ -537,7 +530,7 @@
    ],
    "cevap": "C",
    "ilke": "Karşılaştırmada iki taraf birlikte verilir.",
-   "veri": "Ok: yalnız bir ülke anlatılmış.",
+   "veri": "2. cümlede yalnızca Norveç'teki ulaşım anlatılmış; öğretmen \"Peki ya Mısır?\" notunu yazmıştır.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
     "B": "Aşırı genelleme: bilgi değerlidir.",
@@ -547,13 +540,12 @@
    "beceri": "taslak düzeltme",
    "surum": 1,
    "mantik": "K10 düzeltme",
-   "gorsel": "gorseller/T6_Y9_V05.png",
+   "gorsel": "gorseller/T6_Y9_013.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Defne masada paragrafını düzeltiyor; kenarda bir satırda ok, bir satırda soru işareti, son satırda yeşil tik.",
+    "tur": "kart",
+    "tarif": "Paragraf kartı: 1 Mısır'da yazlar çok sıcak geçerken Norveç'te serin geçer. (Öğretmen: Güzel!) 2 Norveç'te insanlar gemiyle yolculuk eder. (Peki ya Mısır?) 3 Mısır güzel, Norveç de güzel. (Hangi bakımdan?)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 13,
    "kod": "T6_Y9_013",
@@ -571,7 +563,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğretmen, Defne'nin paragrafındaki \"Mısır güzel, Norveç de güzel.\" satırının yanına işaret koymuş; ölçütün belirsiz olduğunu belirtmiştir.\n\n<b>Soru işaretli satırın düzeltilmiş hâli hangisidir?</b>",
+   "kok": "Öğretmen, Defne'nin paragrafındaki bir cümlenin altına ölçütün belirsiz olduğunu belirten bir not yazmıştır.\n\n<b>Bu cümlenin düzeltilmiş hâli hangisidir?</b>",
    "secenekler": [
     "Norveç'e gitmek istiyorum.",
     "Mısır ve Norveç çok güzel ülkelerdir.",
@@ -580,7 +572,7 @@
    ],
    "cevap": "D",
    "ilke": "Karşılaştırma ölçütü açıkça belirtilmelidir.",
-   "veri": "Tarihî - doğal güzellik ölçütü.",
+   "veri": "Cümle: \"Mısır güzel, Norveç de güzel.\" Not: Hangi bakımdan güzel? Bir ölçüt belirt.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
     "B": "Eksik adım: ölçüt yine yoktur.",
@@ -590,13 +582,12 @@
    "beceri": "ölçüt ekleme",
    "surum": 1,
    "mantik": "K11 ölçüt",
-   "gorsel": "gorseller/T6_Y9_V05.png",
+   "gorsel": "gorseller/T6_Y9_014.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Defne masada paragrafını düzeltiyor; kenarda bir satırda ok, bir satırda soru işareti, son satırda yeşil tik.",
+    "tur": "kart",
+    "tarif": "Kart: Defne'nin cümlesi: Mısır güzel, Norveç de güzel. Öğretmen notu: Hangi bakımdan güzel? Bir ölçüt belirt.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.9/T6_Y9_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 14,
    "kod": "T6_Y9_014",

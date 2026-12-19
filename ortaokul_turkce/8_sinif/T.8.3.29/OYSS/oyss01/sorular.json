@@ -10,43 +10,44 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Medya okuryazarlığı dersinde öğrencilere, satırlarında amaç simgeleri bulunan boş bir analiz tablosu dağıtılmıştır.",
+   "kok": "Medya okuryazarlığı dersinde öğrencilere, bazı hücreleri boş bırakılmış bir analiz tablosu dağıtılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablonun sütunlarını 'Amaç', 'Örnek medya metni', 'Kullanılan teknik' olarak düşünüp üç satırı doldurunuz.",
-     "beklenen": "Uygun",
+     "kok": "Tablodaki \"?\" ile gösterilen hücreleri uygun bilgilerle doldurunuz.",
+     "beklenen": "Hava durumu-teknik: harita, simge, sayısal veri; Şampuan reklamı-amaç: ikna etme; Çizgi film-amaç: eğlendirme, teknik: renkli karakterler, mizah, hareket; Belgesel-teknik: görüntü, uzman anlatımı, müzik, tanıklık",
      "puan": 9
     },
     {
      "label": "b",
-     "kok": "Bir medya metnini eleştirel izlemenin önemini yazınız.",
-     "beklenen": "Uygun",
+     "kok": "Tablodaki reklam örneğinden yola çıkarak bir medya metnini eleştirel izlemenin neden önemli olduğunu açıklayınız.",
+     "beklenen": "Örnek: Reklam ünlü kişiye duyulan hayranlığı ürüne aktarır; eleştirel izleyici ürünün gerçek niteliğini sorgular ve gereksiz alışverişten korunur.",
      "puan": 3
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Uygun",
+   "beklenen": "a) Hava durumu-teknik: harita, simge, sayısal veri; Şampuan reklamı-amaç: ikna etme; Çizgi film-amaç: eğlendirme, teknik: renkli karakterler, mizah, hareket; Belgesel-teknik: görüntü, uzman anlatımı, müzik, tanıklık; b) Örnek: Reklam ünlü kişiye duyulan hayranlığı ürüne aktarır; eleştirel izleyici ürünün gerçek niteliğini sorgular ve gereksiz alışverişten korunur.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 9; b 3.",
+    "tam": "a) Beş hücre doğru (her biri yaklaşık 1,5 puan, toplam 7); b) reklam örneğine dayalı gerekçe 5 puan: 12 puan.",
+    "kismi": "a) Her doğru hücre 1-2 puan; b) örneğe dayanmayan genel açıklama 2 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Medya analiz tablosu: satırlarda beş simge (ebru, karşıt balonlar, hava durumu, gülen yüz, yıldızlı ürün); üç boş sütun başlığı; hücreler boş.",
+    "tur": "grafik",
+    "tarif": "Tablo: dört medya metni (hava durumu bülteni, şampuan reklamı, çizgi film, halk oyunları belgeseli), amaç ve teknik sütunları; beş hücre \"?\".",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_29_OYSS_01.png"
    },
    "kod": "T8_3_29_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_29_V10.png"
+   "gorsel": "gorseller/T8_3_29_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
@@ -92,43 +93,44 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir spor malzemesi firması, yeni matarası için afiş hazırlamış ancak sloganını henüz yazmamıştır.",
+   "kok": "Yağız, bir spor mağazasının vitrinindeki reklam afişini fotoğraflayıp medya okuryazarlığı dersine getirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Reklam afişinin boş slogan bandına bir slogan yazınız.",
-     "beklenen": "Uygun",
+     "kok": "Afişte kullanılan iki ikna tekniğini, afişten örnek vererek yazınız.",
+     "beklenen": "Ünlü kişiyi kullanma (\"Ünlü atlet Selin Ak da giyiyor\"); aciliyet/sınırlı süre (\"Sadece bu hafta\", \"Stoklar tükenmeden\"); istatistikle güven verme (\"10 kişiden 9'u\"); başarı duygusuna seslenme (\"Okulun en hızlısı sen ol\") — bunlardan ikisi",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Afişte kullanılan iki ikna tekniğini belirtiniz.",
-     "beklenen": "Gülümseyen kişi, parlama/yıldız",
+     "kok": "Yıldızlı dipnotu dikkate alarak \"10 kişiden 9'u çok memnun!\" ifadesini eleştirel bir gözle değerlendiriniz.",
+     "beklenen": "Anket yalnızca 10 kişiyle ve firmanın kendi müşterileriyle yapılmıştır; örneklem küçük ve taraflıdır, bu yüzden ifade ürünün gerçekten iyi olduğunu kanıtlamaz.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Gülümseyen kişi, parlama/yıldız",
+   "beklenen": "a) Ünlü kişiyi kullanma (\"Ünlü atlet Selin Ak da giyiyor\"); aciliyet/sınırlı süre (\"Sadece bu hafta\", \"Stoklar tükenmeden\"); istatistikle güven verme (\"10 kişiden 9'u\"); başarı duygusuna seslenme (\"Okulun en hızlısı sen ol\") — bunlardan ikisi; b) Anket yalnızca 10 kişiyle ve firmanın kendi müşterileriyle yapılmıştır; örneklem küçük ve taraflıdır, bu yüzden ifade ürünün gerçekten iyi olduğunu kanıtlamaz.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
+    "tam": "a) İki teknik ve afişten örnek (her biri 3 puan); b) örneklemin küçüklüğü ve taraflılığı 6 puan: 12 puan.",
+    "kismi": "a) Örneksiz teknik 1-2 puan; b) yalnız \"inandırıcı değil\" demek 2 puan, tek gerekçe 3 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Reklam afişi: koşu kıyafetli gülümseyen Defne elinde su matarası; çevresinde yıldızlar ve parlama çizgileri; köşede boş fiyat/slogan bandı.",
+    "tur": "metin kartı",
+    "tarif": "Metin kartı: Zıpla koşu ayakkabısı reklam afişi — slogan, ünlü atlet, \"10 kişiden 9'u memnun*\" ve küçük yıldızlı dipnot, \"sadece bu hafta %50 indirim\".",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kompoze.py",
+    "kaynak": "gorseller/T8_3_29_OYSS_03.png"
    },
    "kod": "T8_3_29_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
    "no": 3,
-   "gorsel": "gorseller/T8_3_29_V08.png"
+   "gorsel": "gorseller/T8_3_29_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +138,41 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte, bir televizyon kanalının günlük yayın akışındaki programların amaçlarına göre süresi verilmiştir.",
+   "kok": "Sude, bir hafta boyunca izlediği içeriklerin sürelerini not edip amaçlarına göre grafikte göstermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az süre ayrılan amaçları yazınız.",
-     "beklenen": "Eğlendirme 9, olay yorumlama 2",
+     "kok": "Sude'nin bir haftada içerik izlemeye ayırdığı toplam süreyi saat olarak ve eğlendirmeye ayrılan sürenin toplamın yarısından fazla olup olmadığını yazınız.",
+     "beklenen": "Toplam 480 dakika = 8 saat; eğlendirme 300 dakika, 240'tan (yarı) fazladır.",
      "puan": 5
     },
     {
      "label": "b",
-     "kok": "Kanalın yayın akışını değerlendiren bir görüş yazınız.",
-     "beklenen": "Uygun",
+     "kok": "Grafiğe dayanarak Sude'nin medya kullanımını değerlendiriniz ve ona bir öneride bulununuz.",
+     "beklenen": "Örnek: Sude'nin izlediklerinin çoğu eğlendirme amaçlıdır; reklama maruz kaldığı süre kültür aktaran içeriklerin iki katıdır. Belgesel gibi bilgilendirici ve kültür aktaran içeriklere daha çok zaman ayırabilir.",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Eğlendirme 9, olay yorumlama 2; b) Uygun",
+   "beklenen": "a) Toplam 480 dakika = 8 saat; eğlendirme 300 dakika, 240'tan (yarı) fazladır.; b) Örnek: Sude'nin izlediklerinin çoğu eğlendirme amaçlıdır; reklama maruz kaldığı süre kültür aktaran içeriklerin iki katıdır. Belgesel gibi bilgilendirici ve kültür aktaran içeriklere daha çok zaman ayırabilir.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
+    "tam": "a) 8 saat ve yarıdan fazla olduğu 6 puan; b) veriye dayalı değerlendirme + öneri 6 puan: 12 puan.",
+    "kismi": "a) Yalnız toplam ya da yalnız karşılaştırma 3 puan; b) veriye dayanmayan öneri 3 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafiği: bir televizyon kanalının günlük yayın akışında amaçlara göre süre (saat) — eğlendirme 9, bilgilendirme 6, ikna (reklam) 4, kültür aktarma 3, olay yorumlama 2.",
+    "tur": "grafik",
+    "tarif": "Sütun grafiği: Sude'nin bir haftalık içerik süresi — eğlendirme 300, bilgilendirme 90, reklam 60, kültür aktarma 30 dakika.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_29_OYSS_04.png"
    },
    "kod": "T8_3_29_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_29_V04.png"
+   "gorsel": "gorseller/T8_3_29_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

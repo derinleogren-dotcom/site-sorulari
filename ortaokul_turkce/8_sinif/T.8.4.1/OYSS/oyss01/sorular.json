@@ -10,43 +10,44 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şiir atölyesinde öğrenciler, renkli kelime fişlerinden yararlanarak uyaklı bir şiir sayfası hazırlayacaktır.",
+   "kok": "Şiir atölyesinde öğrencilere, uyaklı bir dörtlük yazmaları için on kelime fişi dağıtılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kelime fişlerine yazacağınız dört uyaklı kelime çifti oluşturunuz.",
-     "beklenen": "Uygun",
+     "kok": "Fişlerdeki kelimelerden dört uyaklı kelime çifti oluşturunuz ve eşi olmayan iki kelimeyi belirtiniz.",
+     "beklenen": "yürek – gerek, yağmur – çamur, kalem – âlem, bahar – akar; eşi olmayanlar: okul, kitap",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bu kelimelerle abab düzeninde bir dörtlük yazınız.",
-     "beklenen": "Uygun",
+     "kok": "Oluşturduğunuz çiftlerden ikisini kullanarak abab düzeninde bir dörtlük yazınız.",
+     "beklenen": "Örnek: Pencereme vurur yağmur (a) / Okula koşar yürek (b) / Ayağımda kalmaz çamur (a) / Bilmek için ne gerek (b)… (1-3 ve 2-4. dizeler uyaklı olmalı.)",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Uygun",
+   "beklenen": "a) yürek – gerek, yağmur – çamur, kalem – âlem, bahar – akar; eşi olmayanlar: okul, kitap; b) Örnek: Pencereme vurur yağmur (a) / Okula koşar yürek (b) / Ayağımda kalmaz çamur (a) / Bilmek için ne gerek (b)… (1-3 ve 2-4. dizeler uyaklı olmalı.)",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
+    "tam": "a) Dört doğru çift ve iki eşsiz kelime 6 puan; b) abab düzenine uyan anlamlı dörtlük 6 puan: 12 puan.",
+    "kismi": "a) Her doğru çift 1,5 puan; b) uyak düzeni bir yerde bozuksa 3 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kelime havuzundan şiire: solda renkli boş kelime fişleri yığını, ortada ok, sağda dizeleri ve uyak işaretleri olan şiir sayfası; fişlerin renkleri dize sonlarındaki işaretlerle aynı.",
+    "tur": "grafik",
+    "tarif": "On kelime fişi: yürek, yağmur, kalem, okul, bahar, gerek, çamur, âlem, kitap, akar (dört uyaklı çift + iki çeldirici sözcük).",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_4_1_OYSS_01.png"
    },
    "kod": "T8_4_1_OYSS_01",
    "ogrenme_ciktisi": "T.8.4.1. Şiir yazar.",
    "hafta": "Yazma · şiir yazma",
    "no": 1,
-   "gorsel": "gorseller/T8_4_1_V15.png"
+   "gorsel": "gorseller/T8_4_1_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +137,41 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulun şiir yarışmasına gönderilen şiirler temalarına göre sayılmış ve sonuçlar grafiğe dökülmüştür.",
+   "kok": "Okulun şiir yarışmasına geçen yıl ve bu yıl gönderilen şiirler temalarına göre sayılıp grafikte karşılaştırılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az işlenen temaları sayılarıyla yazınız.",
-     "beklenen": "Vatan 18, öğretmen 6",
+     "kok": "Grafiğe göre geçen yıla göre en çok artan ve en çok azalan temaları, değişim miktarıyla birlikte yazınız.",
+     "beklenen": "En çok artan: doğa (15 → 22, 7 artış); en çok azalan: vatan (18 → 14, 4 azalış).",
      "puan": 5
     },
     {
      "label": "b",
-     "kok": "Yarışmaya katılacak olsaydınız hangi temayı seçeceğinizi gerekçelendiriniz.",
-     "beklenen": "Uygun",
+     "kok": "Gelecek yıl yarışmaya katılacak olsaydınız hangi temayı seçeceğinizi, grafikteki verilere dayanarak gerekçelendiriniz.",
+     "beklenen": "Örnek: Öğretmen temasını seçerim; iki yılda da en az işlenen tema (6 ve 5) olduğu için şiirim özgün olur ve dikkat çeker. (Grafikteki bir veriye dayanan her gerekçeli tercih kabul edilir.)",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Vatan 18, öğretmen 6; b) Uygun",
+   "beklenen": "a) En çok artan: doğa (15 → 22, 7 artış); en çok azalan: vatan (18 → 14, 4 azalış).; b) Örnek: Öğretmen temasını seçerim; iki yılda da en az işlenen tema (6 ve 5) olduğu için şiirim özgün olur ve dikkat çeker. (Grafikteki bir veriye dayanan her gerekçeli tercih kabul edilir.)",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
+    "tam": "a) İki tema ve değişim miktarları 5 puan; b) grafikteki veriye dayanan gerekçeli tercih 6 puan: 11 puan.",
+    "kismi": "a) Temalar doğru, miktarlar eksik 2-3 puan; b) veriye dayanmayan gerekçe 3 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafiği: okul şiir yarışmasına gönderilen şiirlerin teması — vatan 18, doğa 15, anne 12, arkadaşlık 9, öğretmen 6.",
+    "tur": "grafik",
+    "tarif": "Gruplanmış sütun grafiği: şiir yarışmasına gönderilen şiirler, temalara göre — geçen yıl: vatan 18, doğa 15, anne 12, arkadaşlık 9, öğretmen 6; bu yıl: 14, 22, 11, 13, 5.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_4_1_OYSS_04.png"
    },
    "kod": "T8_4_1_OYSS_04",
    "ogrenme_ciktisi": "T.8.4.1. Şiir yazar.",
    "hafta": "Yazma · şiir yazma",
    "no": 4,
-   "gorsel": "gorseller/T8_4_1_V04.png"
+   "gorsel": "gorseller/T8_4_1_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

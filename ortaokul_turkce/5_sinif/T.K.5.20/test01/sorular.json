@@ -491,32 +491,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "5-F sınıfında 20 öğrencinin sunumu izlenerek her birinin en belirgin beden dili hatası kaydedildi.\n\n<b>Sallanma ve sırt dönme hatası yapan öğrenci sayısı toplam kaçtır?</b>",
+   "kok": "24 kişilik 5-C sınıfında her öğrencinin sunumu izlenerek en belirgin beden dili hatası kaydedildi.\n\n<b>Sallanma ve sırt dönme hatası yapan öğrenci sayısı toplam kaçtır?</b>",
    "secenekler": [
-    "8",
+    "9",
     "10",
-    "12",
-    "14"
+    "11",
+    "15"
    ],
    "cevap": "B",
-   "ilke": "İlgili sütunlar toplanır.",
-   "veri": "6 + 4 = 10",
+   "ilke": "Grafikten istenen iki değer doğru okunur ve toplanır.",
+   "veri": "Sallanma 6 + sırt dönme 4 = 10.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Karıştırılan kavram: göz teması sütunudur.",
-    "C": "Karıştırılan kavram: göz teması ve sırt dönme toplamıdır.",
-    "D": "Karıştırılan kavram: göz teması ve sallanma toplamıdır."
+    "A": "Grafik okuma hatası: sallanma yerine kollarını kavuşturma (5) alınmıştır.",
+    "C": "Grafik okuma hatası: sırt dönme yerine kollarını kavuşturma (5) alınmıştır.",
+    "D": "Grafik okuma hatası: sırt dönme yerine göz teması kurmama (9) alınmıştır."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_K20_G01.png",
+   "gorsel": "gorseller/T5_K20_012.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-F sınıfında sunumlarda gözlenen beden dili hataları: göz teması kurmama 8, sallanma 6, dinleyiciye sırt dönme 4, kambur durma 2.",
+    "tarif": "Sütun grafik: 5-C sınıfında gözlenen beden dili hataları: göz teması kurmama 9, sallanma 6, kollarını kavuşturma 5, sırt dönme 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.20/T5_K20_G01.png"
+    "cizen": "matplotlib (B)"
    },
    "no": 12,
    "kod": "T5_K20_012",
@@ -534,7 +533,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğretmen, 20 kişilik 5-F sınıfının sunum gözlemlerini grafikle panoya astı. Öğrenciler şu yorumları yaptı:\n\nI. Göz teması kurmayanlar, kambur duranların dört katıdır.\nII. Sallanma ya da sırt dönme hatası yapanların toplamı 10 kişidir.\nIII. Sallanma hatası yapanlar, göz teması kurmayanlardan fazladır.\n\n<b>Öğrencilerin yorumlarından hangileri grafikle desteklenir?</b>",
+   "kok": "Öğretmen, 25 kişilik 5-D sınıfının sunum gözlemlerini grafikle panoya astı. Öğrenciler şu yorumları yaptı:\n\nI. Göz teması kurmayanlar, kambur duranların üç katından fazladır.\nII. Saçıyla oynayanlar ile kambur duranların toplamı 10 kişidir.\nIII. Sallananlar, saçıyla oynayanlardan fazladır.\n\n<b>Öğrencilerin yorumlarından hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -542,24 +541,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "8 = 4 × 2 (I doğru). 6 + 4 = 10 (II doğru). 6 < 8 (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Her yorum grafikteki sayılarla tek tek karşılaştırılır.",
+   "veri": "I: 10 > 3 × 3 = 9; doğru. II: 7 + 3 = 10; doğru. III: Sallanma 5, saçla oynama 7; yanlış.",
+   "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
     "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
+    "C": "Grafik okuma hatası: sallanma (5) saçla oynamadan (7) azdır.",
     "D": "Aşırı genelleme: III yanlıştır."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_K20_G01.png",
+   "gorsel": "gorseller/T5_K20_013.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-F sınıfında sunumlarda gözlenen beden dili hataları: göz teması kurmama 8, sallanma 6, dinleyiciye sırt dönme 4, kambur durma 2.",
+    "tarif": "Yatay sütun grafik: 5-D sınıfında gözlenen beden dili hataları: göz teması kurmama 10, saçıyla oynama 7, sallanma 5, kambur durma 3.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.20/T5_K20_G01.png"
+    "cizen": "matplotlib (B)"
    },
    "no": 13,
    "kod": "T5_K20_013",

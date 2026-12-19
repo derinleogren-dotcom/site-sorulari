@@ -13,40 +13,41 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ebru, \"Arılar\" konulu konuşmasına hazırlanırken bir pano kullanmaktadır. Sütun başlıklarındaki simgeler soldan sağa \"Biliyorum\", \"Öğrenmek istiyorum\" ve \"Öğrendim\" anlamına gelmektedir.",
+   "kok": "Nil, \"Kelebekler\" konulu konuşmasına hazırlanırken aşağıdaki tabloyu doldurmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Panonun üç sütununun işlevini yazınız.",
-     "beklenen": "Biliyorum, öğrenmek istiyorum, öğrendim",
+     "kok": "Tablonun üç sütununun işlevini yazınız. Nil'in konuşmaya hazırlığın hangi aşamasında olduğunu tablodan bir kanıtla açıklayınız.",
+     "beklenen": "Biliyorum: ön bilgi; Öğrenmek istiyorum: araştırılacak sorular; Öğrendim: araştırma sonrası bilgiler. Nil araştırmaya henüz başlamamıştır, çünkü \"Öğrendim\" sütunu boştur.",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "3. sütuna konuşmacının araştırma sonrası yazabileceği iki bilgi yazınız.",
-     "beklenen": "Arılar kovanda kraliçe, işçi… petekte bal üretir",
+     "kok": "Nil'in araştırma yaptıktan sonra \"Öğrendim\" sütununa yazabileceği, sorularından birini cevaplayan bir bilgi yazınız.",
+     "beklenen": "Örn. Kanatlardaki parlak renkler düşmanları uyarır ya da kelebeğin çevresine karışıp gizlenmesini sağlar. / Kelebeklerin çoğu türe göre birkaç hafta ile birkaç ay arasında yaşar.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Biliyorum, öğrenmek istiyorum, öğrendim; b) Arılar kovanda kraliçe, işçi… petekte bal üretir",
+   "beklenen": "a) Üç sütunun işlevi; \"Öğrendim\" boş olduğu için araştırma öncesi aşama. b) Sorulardan birini cevaplayan doğru bilgi.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "a'da işlevler ve kanıtlı aşama, b'de soruyla ilişkili doğru bilgi: 12 puan.",
+    "kismi": "a: işlevler 3 + aşama 3; b: bilgi doğru ama soruyla ilişkisizse 3.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "BİÖ panosu: biliyorum, istiyorum, öğrendim.",
+    "tarif": "BİÖ tablosu (Nil, Kelebekler): Biliyorum — tırtıldan dönüşür; Öğrenmek istiyorum — ne kadar yaşar, kanat renkleri neye yarar; Öğrendim — boş.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K4_OYSS_01.png"
    },
    "kod": "T7_K4_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 1,
-   "gorsel": "gorseller/T7_K4_V02.png"
+   "gorsel": "gorseller/T7_K4_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +55,41 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem, geçen derste Dünya'yı anlatmıştı; bugün yeni konusunu tahtadaki çizimle sunmaktadır.",
+   "kok": "Zehra, tarih kulübündeki ikinci sunumuna hazırlanmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kerem'in kullandığı ön bilgi kaynağını yazınız.",
-     "beklenen": "Önceki ders",
+     "kok": "Zehra'nın bu haftaki konuşmasında hangi ön bilgi kaynağından yararlanabileceğini yazınız ve bunun dinleyicilere yararını açıklayınız.",
+     "beklenen": "Önceki sunumdan (geçen haftaki Lale Devri sunumu); dinleyiciler yeni konuyu bildikleri bir bilgiye bağlayarak daha kolay anlar.",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Yeni konuyu önceki derse bağlayan bir giriş cümlesi yazınız.",
-     "beklenen": "Geçen derste Dünya'yı öğrendik; bugün…",
+     "kok": "Yeni konuyu geçen haftaki sunuma bağlayan bir giriş cümlesi yazınız.",
+     "beklenen": "Örn. Geçen hafta lalelerle süslenen İstanbul'u gezmiştik; bugün aynı dönemde İstanbul'da kurulan ilk Türk matbaasını tanıyacağız.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Önceki ders; b) Geçen derste Dünya'yı öğrendik; bugün…",
+   "beklenen": "a) Önceki sunum; yeni bilgiyi bilinenle ilişkilendirme. b) İki konuyu bağlayan giriş cümlesi.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "a'da kaynak ve yarar, b'de bağ kuran giriş: 12 puan.",
+    "kismi": "a: kaynak 3 + yarar 3; b: bağ kurulmamışsa 2.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Kerem önceki dersle bugünü bağlıyor.",
+    "tarif": "Tarih kulübü sunum programı: geçen hafta Zehra \"Lale Devri'nde İstanbul\", bu hafta Zehra \"İbrahim Müteferrika ve ilk Türk matbaası\".",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kompoze.py (kart)",
+    "kaynak": "gorseller/T7_K4_OYSS_02.png"
    },
    "kod": "T7_K4_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 2,
-   "gorsel": "gorseller/T7_K4_V04.png"
+   "gorsel": "gorseller/T7_K4_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +97,41 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, sınıfa hazırladığı zaman çizelgesiyle bir sunum yapmaktadır.",
+   "kok": "Mehmet, sınıfta yapacağı konuşma için aşağıdaki zaman çizelgesini hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Zaman çizelgesindeki duraklara uygun dört dönem adı yazınız.",
-     "beklenen": "Bebeklik, çocukluk, okula başlama, okuma",
+     "kok": "Mehmet'in bu çizelgeyle hangi ön bilgi kaynağından yararlandığını yazınız ve konuşması için uygun bir başlık öneriniz.",
+     "beklenen": "Kişisel yaşantısından. Başlık örn. \"Kitaplarla Büyüdüm\" / \"Okurluktan Yazarlığa\".",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bu çizelgeyle yapılacak bir konuşma için uygun bir başlık öneriniz.",
-     "beklenen": "Benim Büyüme Hikâyem",
+     "kok": "Çizelgedeki dönemlerden birini kullanarak dinleyicilerin ilgisini çekecek bir giriş cümlesi yazınız.",
+     "beklenen": "Örn. Altı yaşımdayken annemin okuduğu masallar bitmesin diye uyumamak için gözlerimi zorla açık tutardım.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bebeklik, çocukluk, okula başlama, okuma; b) Benim Büyüme Hikâyem",
+   "beklenen": "a) Kişisel yaşantı; uygun başlık. b) Çizelgeden bir döneme dayanan ilgi çekici giriş.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "a'da kaynak ve başlık, b'de çizelgeye dayalı giriş: 12 puan.",
+    "kismi": "a: kaynak 3 + başlık 3; b: çizelgeyle ilişki 3 + ilgi çekicilik 3.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Defne'nin kendi zaman çizelgesi.",
+    "tarif": "Zaman çizelgesi: Mehmet'in \"Kitapla yolculuğum\" — 6 yaş annesinin masalları, 8 yaş ilk kendi okuduğu kitap, 10 yaş kütüphane üyeliği, 12 yaş ilk öyküsü.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K4_OYSS_03.png"
    },
    "kod": "T7_K4_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 3,
-   "gorsel": "gorseller/T7_K4_V06.png"
+   "gorsel": "gorseller/T7_K4_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +139,41 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "30 kişilik 7/D sınıfında her öğrenciye konuşmalarında en çok yararlandığı ön bilgi kaynağı sorulmuştur; her öğrenci yalnızca bir kaynak belirtmiştir.",
+   "kok": "20 kişilik 8/B sınıfında her öğrenci konuşmalarında en çok yararlandığı tek ön bilgi kaynağını belirtmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az kullanılan kaynakları ve aralarındaki farkı yazınız.",
-     "beklenen": "Yaşantı 11, belgesel 4; fark 7",
-     "puan": 5
+     "kok": "En çok ve en az yararlanılan kaynakları yazınız; her birini seçen öğrenci sayısını hesaplayınız.",
+     "beklenen": "En çok kişisel yaşantı: %40 → 8 öğrenci; en az izlenen belgesel: %15 → 3 öğrenci.",
+     "puan": 6
     },
     {
      "label": "b",
-     "kok": "Belgeselden yararlanmanın konuşmaya bir katkısını yazınız.",
-     "beklenen": "Güncel, görsel bilgiyle konuşmayı zenginleştirir",
+     "kok": "Belgeselden yararlanmanın konuşmaya bir katkısını yazınız ve bunu bir konu örneğiyle açıklayınız.",
+     "beklenen": "Örn. Görsel ve güncel bilgi sağlar: \"Kutup ayıları\" konuşmasında bir belgeselde görülen erimiş buzullar dinleyiciye somut biçimde aktarılabilir.",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Yaşantı 11, belgesel 4; fark 7; b) Güncel, görsel bilgiyle konuşmayı zenginleştirir",
+   "beklenen": "a) Kişisel yaşantı 8, belgesel 3. b) Belgeselin katkısı ve örnek.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Grafik okunamamış."
+    "tam": "a'da iki kaynak ve doğru sayılar, b'de katkı ve örnek: 12 puan.",
+    "kismi": "a: kaynaklar 2 + sayılar 4; b: katkı 3 + örnek 3.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: konuşmalarda kullanılan ön bilgi kaynakları.",
+    "tarif": "Etiketli pasta grafik: 8/B (20 öğrenci) ön bilgi kaynakları — kişisel yaşantı %40, okunan kitap %25, önceki dersler %20, izlenen belgesel %15.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K4_OYSS_04.png"
    },
    "kod": "T7_K4_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 4,
-   "gorsel": "gorseller/T7_K4_G01.png"
+   "gorsel": "gorseller/T7_K4_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",
