@@ -719,3 +719,29 @@ def ILAN(baslik, satirlar, sahne=None, ikonlar=(), renk=None, W=1600, H=1000, pu
         _sol_metin(yol, (sx + sw_ + 40) / W, 210 / H, (W - sx - sw_ - 90) / W, (sh_ - 10) / H, satirlar, punto)
     fn.kaynak = "kod"
     return fn
+
+
+def KAT_PLANI(katlar, baslik=None, W=1600, H=1100, renk=None, punto=32):
+    """Bina kesiti: katlar üstten alta [(kat_adı, [(ikon|None, oda_adı, renk|None)])]; solda kat etiketi, odalarda ikon + ad."""
+    def fn(yol):
+        s = K.Sahne(W, H); Pr = K.P; ek = []
+        top = 110 if baslik else 30
+        if baslik:
+            s.ekle(K.rect(24, 20, W - 48, 76, renk or Pr["acik_mavi"], rx=14, sw=3)); ek.append(kutu(0.03, 20 / H, 0.94, 76 / H, baslik, kalin=True, maks=46))
+        # çatı
+        s.ekle(f'<path d="M60,{top + 70} L{W/2},{top} L{W-60},{top + 70} Z" fill="#C8574B" stroke="#333" stroke-width="4"/>')
+        y0 = top + 70; n = len(katlar); kh = (H - y0 - 40) / n
+        s.ekle(K.rect(60, y0, W - 120, H - y0 - 40, "#F3E3C3", sw=4), K.rect(0, H - 40, W, 40, "#9BC37A", sw=0.01))
+        for i, (kad, odalar) in enumerate(katlar):
+            y = y0 + i * kh
+            if i: s.ekle(K.rect(60, y - 5, W - 120, 10, "#8A8F98", sw=2))
+            s.ekle(K.rect(70, y + 14, 200, kh - 28, "#FFFFFF", rx=10, sw=2.5)); ek.append(kutu(70 / W, (y + 14) / H, 200 / W, (kh - 28) / H, kad, kalin=True, maks=punto))
+            m = len(odalar); ow = (W - 120 - 230) / m
+            for j, (ik, oad, rk) in enumerate(odalar):
+                x = 290 + j * ow
+                s.ekle(K.rect(x + 6, y + 14, ow - 12, kh - 28, rk or "#FFFFFF", rx=10, sw=2.5))
+                if ik: s.ekle(K.ikon(ik)(x + ow / 2, y + kh * 0.4, min(kh * 0.42, ow * 0.5)))
+                ek.append(kutu((x + 8) / W, (y + kh * 0.64) / H, (ow - 16) / W, kh * 0.28 / H, oad, kalin=True, maks=punto))
+        _sahne_png(s, yol, ek, W, H)
+    fn.kaynak = "kod"
+    return fn
