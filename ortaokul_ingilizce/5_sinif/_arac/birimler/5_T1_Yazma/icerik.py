@@ -13,7 +13,7 @@ T("K1 Öncüllü", "orta", "W2",
   "I, II and III",
   [("I and II", "'because' ile verilen gerekçeyi kaçırma."), ("II and III", "Okul adını kaçırma."), ("I only", "Gün ve gerekçe bilgisini kaçırma.")],
   "Model metnin bölümlerini (tanıtım, kulüp, zaman, gerekçe) bul.", "Atatürk Secondary School; Wednesdays; because it's a thinking game.", "Üçü de doğru.",
-  g=havuz(D + "ING5_T1W_G08.png"), cizim="Defterde satranç kulübü fotoğrafı ve metin satırları.", uyaran="model metin", beceri="modeli inceleme")
+  g=belgeli(D + "ING5_T1W_G08.png", [("metin", (0.17, 0.49, 0.68, 0.43), ["Hi! I'm Zeynep. I'm in 5/A at Atatürk Secondary School. I'm in the chess club. We meet on Wednesdays in Room 12. I love chess because it's a thinking game."], {"punto": 48, "cizgi": (0.5282, 0.05506)})]), cizim="Defterde satranç kulübü fotoğrafı ve metin satırları.", uyaran="model metin", beceri="modeli inceleme")
 
 T("K6 Eşleştirme", "orta", "W3",
   "Elif's mind map has four branches: people, places, rules and clubs. Read her notes.\n1. Ms. Arslan, Mr. Kaya\n2. Don't use your phone.\n3. library, canteen\n4. music, chess\n\n**Which of the following matches the notes with the branches?**",
@@ -34,14 +34,14 @@ T("K10 Hata bulma", "orta", "W6", kt="olumsuz",
   dogru="a place at school and his club",
   celd=[("his name and a school rule", "Bunlar işaretli; metinde var."), ("a school rule and his club", "Kural işaretli."), ("his name and his club", "Tanıtım işaretli.")],
   ilke="İşaretsiz maddeler metinde eksik olanlardır.", veri="Kutu 1 ve 3 işaretli; 2 ve 4 boş.", sonuc="Yer ve kulüp eksik.",
-  g=havuz(D + "ING5_T1W_G11.png"), cizim="Yazma kontrol listesi: 4 satır, 1. ve 3. kutu işaretli.", uyaran="kontrol listesi", beceri="yazmayı değerlendirme")
+  g=belgeli(D + "ING5_T1W_G11.png", [("baslik", (0.17, 0.04, 0.66, 0.12), "MY WRITING CHECKLIST", {"punto": 52})] + [("metin", (0.27, 0.215 + i * 0.18, 0.45, 0.13), [t], {"punto": 44}) for i, t in enumerate(["1. I introduced myself.", "2. I wrote about a place at school.", "3. I wrote a school rule.", "4. I wrote about my club."])]), cizim="Yazma kontrol listesi: 4 satır, 1. ve 3. kutu işaretli.", uyaran="kontrol listesi", beceri="yazmayı değerlendirme")
 
 T("Görsel seçenek", "kolay", "W5",
   "Read Defne's text.\n\"Happy 23 April! Today is a great day for all children. We are singing songs and dancing in the school garden.\"\n\n**Which poster is the best for Defne's text?**",
   "III",
   [("I", "Kurallar afişi."), ("II", "Kulüp afişi."), ("IV", "Ülkeler (küre) afişi.")],
   "Metnin türü ve konusu (bayram) afişle eşleşir.", "I kurallar, II kulüp, III bayram, IV ülkeler.", "III.",
-  g=havuz(D + "ING5_T1W_G12.png", [bant(4, 1, 0.14, ["I", "II", "III", "IV"])]), cizim="4 küçük afiş: kurallar, kulüp, bayram, küre.", uyaran="resim", beceri="metin türü")
+  g=belgeli(D + "ING5_T1W_G12.png", [("baslik", (0.0512 + i * 0.2467, 0.307, 0.148, 0.068), t, {"punto": 30}) for i, t in enumerate(["CLASS RULES", "MUSIC CLUB", "CHILDREN'S DAY", "PEN FRIENDS"])] + [("metin", (0.048 + i * 0.2467, 0.43, 0.16, 0.25), [m], {"punto": 34, "hiza": "orta"}) for i, m in enumerate(["Don't use your phone in class.", "Come and sing with us!", "Join the celebration!", "Write to a friend in another country!"])], [bant(4, 1, 0.14, ["I", "II", "III", "IV"])]), cizim="4 küçük afiş: kurallar, kulüp, bayram, küre.", uyaran="resim", beceri="metin türü")
 
 T("K7 Sıralama", "kolay", "W1",
   "Look at the pictures of Elif's writing process (I–III).\na) Elif reads her text to the class.\nb) Elif sits at the table and writes her text.\nc) Elif stands up and checks her text for mistakes.\n\n**Which order matches pictures I, II and III?**",
@@ -55,14 +55,14 @@ T("K3 Olumsuz kök", "orta", "W4", kt="olumsuz",
   dogru="Don't run in the corridor.",
   celd=[("Don't use your phone.", "Telefon işareti var."), ("Don't eat in class.", "Sandviç işareti var."), ("Don't take photos.", "Kamera işareti var.")],
   ilke="Her kuralı işaretle karşılaştır.", veri="İşaretler: telefon, sandviç, top, kamera.", sonuc="Koşma işareti yok.",
-  g=havuz(D + "ING5_T1W_G02.png"), cizim="Kurallar afişi: telefon, yiyecek, top, kamera yasak işaretleri.", uyaran="afiş", beceri="kural yazma")
+  g=belgeli(D + "ING5_T1W_G02.png", [("baslik", (0.08, 0.03, 0.84, 0.13), "OUR CLASS RULES", {"punto": 90})] + [("metin", (0.29, 0.19 + i * 0.188 + 0.03, 0.6, 0.13), [f"{i + 1}.  ______________________"], {"punto": 60}) for i in range(4)]), cizim="Kurallar afişi: telefon, yiyecek, top, kamera yasak işaretleri.", uyaran="afiş", beceri="kural yazma")
 
 T("K8 Boşluk doldurma", "orta", "W5",
   "Elif writes an e-mail to her new pen friend in England.\n\"Dear Lucy,\nMy name is Elif. I'm ______ Türkiye. I'm eleven years old. My school is in İzmir. I'm in the music club.\nBest wishes,\nElif\"\n\n**Which word completes the e-mail?**",
   "from",
   [("in", "'I'm in Türkiye' bulunduğu yeri anlatır; tanıtım kalıbı 'from'."), ("at", "Ülke adıyla kullanılmaz."), ("on", "Ülke adıyla kullanılmaz.")],
   "Kendini tanıtırken 'I'm from + ülke' kalıbı kullanılır.", "I'm ___ Türkiye.", "from.",
-  g=havuz(D + "ING5_T1W_G03.png"), cizim="E-posta penceresi; yanda küre ve Elif portresi.", uyaran="e-posta", beceri="e-posta yazma")
+  g=belgeli(D + "ING5_T1W_G03.png", [("baslik", (0.0572, 0.1504 + i * 0.0644, 0.0816, 0.046), a, {"punto": 30}) for i, a in enumerate(["From", "To", "Subject"])] + [("metin", (0.1524, 0.1504 + i * 0.0644, 0.5304, 0.046), [v], {"punto": 30, "temiz": False, "ic": 0.02}) for i, v in enumerate(["elif.demir@mail.com", "lucy.brown@mail.com", "My first e-mail"])] + [("metin", (0.058, 0.385, 0.625, 0.53), ["Dear Lucy,", "My name is Elif. I'm ______ Türkiye. I'm eleven years old. My school is in İzmir. I'm in the music club.", "Best wishes,", "Elif"], {"punto": 40, "aralik": 1.5})]), cizim="E-posta penceresi; yanda küre ve Elif portresi.", uyaran="e-posta", beceri="e-posta yazma")
 
 T("K2 En uygun", "orta", "W5",
   "Defne is writing a card for Republic Day. Look at the postcard.\n\n**Which sentence is the best for her card?**",

@@ -7,7 +7,7 @@ Q("V1", "K8 Resim ↔ sözcük", "kolay",
    ("bin", "Çöp kutusu resim 3."),
    ("watering can", "Sulama kabı resim 2.")],
   "Numaralı nesne adıyla eşlenir.", "1 süpürge, 2 sulama kabı, 3 çöp kutusu, 4 kitap yığını, 5 zil.", "1 = broom.",
-  g=TB("ING6_T1V_G01", numara=(8, 4)), tarif="2×4 numaralı görev nesneleri ızgarası.", beceri="nesne adı")
+  g=TBY("ING6_T1V_G01", [("boya", (0.033 + c * 0.25, y - 0.008, 0.184, 0.066)) for c in range(4) for y in (0.401, 0.901)], numara=(8, 4)), tarif="2×4 numaralı görev nesneleri ızgarası.", beceri="nesne adı")
 
 Q("V1", "K6 Eylem ↔ ifade", "kolay",
   "Look at the pictures I–IV.\n\n**Which picture shows \"give out the books\"?**",
@@ -35,7 +35,7 @@ Q("V1", "K8 Saat ↔ ifade", "orta",
    ("2", "7.30."),
    ("6", "3.00.")],
   "half past = buçuk.", "Saatler: 1 7.00, 2 7.30, 3 8.30, 4 10.00, 5 12.30, 6 3.00, 7 4.30, 8 9.00.", "5 numaralı saat.",
-  g=TB("ING6_T1V_G03", numara=(8, 4)), tarif="2×4 numaralı saat ızgarası.", beceri="saat ifadesi")
+  g=TBY("ING6_T1V_G03", [("boya", (0.033 + c * 0.25, y - 0.008, 0.184, 0.066)) for c in range(4) for y in (0.401, 0.901)], numara=(8, 4)), tarif="2×4 numaralı saat ızgarası.", beceri="saat ifadesi")
 
 Q("V1", "K8 Kişi ↔ rol", "orta",
   "Look at the badges of the four students.\n\n**Which student is the \"recycling monitor\"?**",
@@ -44,7 +44,7 @@ Q("V1", "K8 Kişi ↔ rol", "orta",
    ("the second student", "Rozetinde kitap (kütüphane)."),
    ("the fourth student", "Rozetinde sulama (bitki).")],
   "Rozet ikonu rol sözcüğüyle eşlenir.", "Rozetler: okul, kitap, çöp, sulama.", "Üçüncü öğrenci.",
-  g=TB("ING6_T1V_G04"), tarif="4 öğrenci portresi ve rol rozetleri.", beceri="rol sözcükleri")
+  g=TBY("ING6_T1V_G04", [("baslik", (0.045 + i * 0.25, 0.831, 0.159, 0.069), t, {"punto": 44}) for i, t in enumerate(["1st", "2nd", "3rd", "4th"])]), tarif="4 öğrenci portresi ve rol rozetleri.", beceri="rol sözcükleri")
 
 Q("V1", "K5 Farklı olan", "orta",
   "Look at the three rows of pictures.\n\n**In which row is the odd one out a kind of food?**",
@@ -80,7 +80,12 @@ Q("V1", "K8 Kişi ↔ meslek", "orta",
    ("the school nurse", "Revirde çalışır."),
    ("the teacher", "Ders verir.")],
   "Okul çalışanı rol sözcüğüyle eşlenir.", "Portreler: öğretmenler, işçi, esnaf, doktor, dede.", "Kantinci = esnaf.",
-  g=TB("ING6_T1V_G11"), tarif="Okul çalışanları portre ızgarası.", beceri="okul çalışanları")
+  g=SC(dict(ham=[lambda W, H: "".join(K.rect(c * W / 3 + 10, r * H / 2 + 10, W / 3 - 20, H / 2 - 20, "#FFFFFF", rx=16, sw=3) +
+                                             K.ikon(a + "_on_duz")(c * W / 3 + W / 6, r * H / 2 + H * 0.21, H * 0.3) +
+                                             K.ikon(n)(c * W / 3 + W / 6, r * H / 2 + H * 0.42, H * 0.11)
+                                             for i, (a, n) in enumerate(zip(["ogrt_k", "ogrt_e", "isci", "esnaf", "doktor", "dede"],
+                                                                            ["kitap_acik", "cetvel", "supurge_cocuk", "sandvic", "ilac_seti", "okul_zili"]))
+                                             for r, c in [divmod(i, 3)])])), tarif="Okul çalışanları portre ızgarası.", beceri="okul çalışanları")
 
 Q("V1", "K6 Nesne ↔ kutu", "orta",
   "Look at the recycling bins.\n\n**Which word completes the sentence?**\n\n\"We put old newspapers and books in the ______ bin.\"",
@@ -107,7 +112,7 @@ Q("V1", "Görsel seçenek", "orta",
    ("pencil case", "Kalemlik var."),
    ("water bottle", "Matara var.")],
   "Resimdeki nesneler tek tek kontrol edilir.", "kalem, silgi-kalem, kalemlik, çanta, cetvel, kitap, matara, beslenme.", "Makas yok.",
-  g=TB("ING6_T1V_G14", numara=(9, 3)), kt="olumsuz", tarif="3×3 okul eşyası ızgarası, bir hücre boş.", beceri="okul eşyaları")
+  g=TBY("ING6_T1V_G14", [("boya", (0.045 + c * 0.3335, y - 0.006, 0.243, 0.045)) for c in range(3) for y in (0.267, 0.601, 0.934)], numara=(9, 3)), kt="olumsuz", tarif="3×3 okul eşyası ızgarası, bir hücre boş.", beceri="okul eşyaları")
 
 Q("V1", "K6 Zıt anlam", "kolay",
   "Look at the two pictures of the classroom.\n\n**Which words describe picture I and picture II?**",
@@ -135,7 +140,7 @@ Q("V1", "Grafikli", "zor",
    ("plant monitor", "II ya da IV ile eşleşir; en az değil."),
    ("board monitor", "En az değil.")],
   "Grafikte en yüksek ve en düşük çubuk metinle eşlenir.", "I 12, II 8, III 3, IV 6.", "III en kısa → library monitor.",
-  g=CUBUK([12, 8, 3, 6], ["oy_sandigi", "saksi_bitki", "kitap_yigini", "silgi_kalem"], 14, 7, adlar=["I", "II", "III", "IV"], baslik="Roles in 6C"),
+  g=CUBUK([12, 8, 3, 6], None, 14, 7, adlar=["I", "II", "III", "IV"], baslik="Roles in 6C"),
   uyaran="grafik", tarif="Rol tercihi çubuk grafiği.", beceri="rol sözcükleri + grafik")
 
 Q("V1", "K1 Öncüllü", "zor",

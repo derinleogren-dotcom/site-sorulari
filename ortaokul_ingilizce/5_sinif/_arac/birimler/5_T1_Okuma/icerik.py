@@ -1,6 +1,22 @@
 # 5. sınıf · Theme 1 School Life · Okuma (R1–R4) · 20 test + 5 OYSS
 D = "ENG.5.1_Okuma/"
 
+# ---- belge metinleri: havuz görselindeki gri yer tutucular yerine gerçek metin (yazi.py) ----
+KART = [("Name", "Zeynep Kaya"), ("School", "Atatürk Secondary School"), ("Class", "5/C"), ("Club", "Science club"), ("Nationality", "Turkish")]
+def kart_g():
+    return belgeli(D + "ING5_T1R_G03.png", [("baslik", (0.25, 0.12, 0.62, 0.152), "STUDENT CARD", {}),
+                                            ("metin", (0.43, 0.35, 0.46, 0.47), KART, {"punto": 42})])
+def kurallar_g():
+    kur_ = ["Don't use your phone.", "Don't eat in the lab.", "Don't play ball.", "Don't take photos."]
+    return belgeli(D + "ING5_T1R_G02.png", [("baslik", (0.08, 0.03, 0.84, 0.13), "LAB RULES", {"punto": 90})] +
+                   [("metin", (0.29, 0.19 + i * 0.188 + 0.03, 0.6, 0.13), [k], {"punto": 66}) for i, k in enumerate(kur_)])
+def eposta_g(konu, govde):
+    al = [("baslik", (0.0572, 0.1504 + i * 0.0644, 0.0816, 0.046), a, {"punto": 30}) for i, a in enumerate(["From", "To", "Subject"])]
+    al += [("metin", (0.1524, 0.1504 + i * 0.0644, 0.5304, 0.046), [v], {"punto": 30, "temiz": False, "ic": 0.02}) for i, v in
+           enumerate(["marco.rossi@mail.com", "emre.yilmaz@mail.com", konu])]
+    return belgeli(D + "ING5_T1R_G04.png", al + [("metin", (0.058, 0.385, 0.625, 0.53), govde, {"punto": 40, "aralik": 1.5})])
+
+
 T("K2 En uygun", "kolay", "R2",
   "Ali and Elif are looking at a poster on the school board. Look at the picture and read the poster quickly.\n\n**What is the poster about?**",
   "a school music club",
@@ -9,7 +25,7 @@ T("K2 En uygun", "kolay", "R2",
    ("a national day celebration", "Tarih/bayram bilgisi yok.")],
   "Hızlı okumada başlık ve resim konuyu verir.", "Afiş: 'MUSIC CLUB · Do you like singing or playing the guitar? Join us!'",
   "Afiş müzik kulübü hakkındadır.",
-  g=havuz(D + "ING5_T1R_G01.png"), belge=dict(baslik="MUSIC CLUB", satirlar=[["", "Do you like singing or playing the guitar? Join us!"], ["When", "Every Monday, 3.30 p.m."], ["Where", "Music Room"], ["Teacher", "Ms. Arslan"]]),
+  g=belgeli(D + "ING5_T1R_G01.png", [("baslik", (0.371, 0.378, 0.258, 0.076), "MUSIC CLUB", {"punto": 46}), ("metin", (0.352, 0.47, 0.296, 0.37), ["Do you like singing or playing the guitar? Join us!", ("When", "Every Monday, 3.30 p.m."), ("Where", "Music Room"), ("Teacher", "Ms. Arslan")], {"punto": 30, "aralik": 1.45})]), belge=dict(baslik="MUSIC CLUB", satirlar=[["", "Do you like singing or playing the guitar? Join us!"], ["When", "Every Monday, 3.30 p.m."], ["Where", "Music Room"], ["Teacher", "Ms. Arslan"]]),
   cizim="Okul panosunda gitarlı kulüp afişi; afişe bakan Ali ve Elif.", uyaran="afiş", beceri="göz gezdirerek konu bulma")
 
 T("K1 Öncüllü", "orta", "R3",
@@ -19,7 +35,7 @@ T("K1 Öncüllü", "orta", "R3",
    ("I and II", "Yiyecek yasağını kaçırma."),
    ("III only", "Fotoğraf yasağını (kamera) atlama.")],
   "Her ifadeyi afişteki kuralla tek tek karşılaştır.", "Kurallar: telefon yok, yemek yok, top yok, fotoğraf yok.", "II ve III doğru.",
-  g=havuz(D + "ING5_T1R_G02.png"), belge=dict(baslik="LAB RULES", satirlar=[["1", "Don't use your phone."], ["2", "Don't eat in the lab."], ["3", "Don't play ball."], ["4", "Don't take photos."]]),
+  g=kurallar_g(), belge=dict(baslik="LAB RULES", satirlar=[["1", "Don't use your phone."], ["2", "Don't eat in the lab."], ["3", "Don't play ball."], ["4", "Don't take photos."]]),
   cizim="Kural afişi: telefon, sandviç, top, kamera yasak işaretleri.", uyaran="afiş", beceri="kural metninden ayrıntı")
 
 T("K9 D/Y dizisi", "orta", "R3",
@@ -29,7 +45,7 @@ T("K9 D/Y dizisi", "orta", "R3",
    ("T – F – T – T", "Okul adını soyadı sanma."),
    ("F – F – T – F", "Sınıf bilgisini kaçırma.")],
   "Her cümleyi kartın ilgili satırıyla karşılaştır.", "Kart: Zeynep Kaya, Atatürk Secondary School, 5/C, Science club, Turkish.", "T – F – T – F.",
-  g=havuz(D + "ING5_T1R_G03.png"), belge=dict(baslik="STUDENT CARD", satirlar=[["Name", "Zeynep Kaya"], ["School", "Atatürk Secondary School"], ["Class", "5/C"], ["Club", "Science club"], ["Nationality", "Turkish"]]),
+  g=kart_g(), belge=dict(baslik="STUDENT CARD", satirlar=[["Name", "Zeynep Kaya"], ["School", "Atatürk Secondary School"], ["Class", "5/C"], ["Club", "Science club"], ["Nationality", "Turkish"]]),
   cizim="Öğrenci kimlik kartı: Zeynep'in fotoğrafı, okul simgesi.", uyaran="belge", beceri="kimlik kartından bilgi")
 
 T("K8 Boşluk doldurma", "kolay", "R3",
@@ -39,7 +55,7 @@ T("K8 Boşluk doldurma", "kolay", "R3",
    ("German", "Ülke ile milliyet uyumsuz."),
    ("Turkish", "Marco İtalya'dan; Emre'nin milliyeti ile karıştırma.")],
   "'I'm from + ülke, so I'm + milliyet' uyumu.", "I'm from Italy, so I'm ______.", "Italy → Italian.",
-  g=havuz(D + "ING5_T1R_G04.png"), cizim="E-posta penceresi; yanda dünya küresi ve Emre'nin portresi.", uyaran="e-posta", beceri="ülke-milliyet")
+  g=eposta_g("Hello from Italy!", ["Hi Emre!", "My name is Marco. I'm from Italy, so I'm ______. I'm eleven years old. I'm in the football club at my school.", "Write soon!", "Marco"]), cizim="E-posta penceresi; yanda dünya küresi ve Emre'nin portresi.", uyaran="e-posta", beceri="ülke-milliyet")
 
 T("K7 Sıralama", "orta", "R2",
   "Read the programme for the 23 April celebration at Cumhuriyet Secondary School.\na) Students read poems.\nb) Students do folk dances.\nc) Everybody sings the National Anthem.\n\n**Which is the correct order of these events?**",
@@ -48,7 +64,7 @@ T("K7 Sıralama", "orta", "R2",
    ("c – b – a", "Şiir ile halk oyununu yer değiştirme."),
    ("a – c – b", "İstiklal Marşı'nın açılışta olduğunu kaçırma.")],
   "Programdaki saatlere bakarak olayları sırala.", "09.00 anthem, 09.30 poems, 10.00 folk dances.", "c – a – b.",
-  g=havuz(D + "ING5_T1R_G05.png"),
+  g=belgeli(D + "ING5_T1R_G05.png", [("baslik", (0.196, 0.3496, 0.608, 0.094), "23 APRIL PROGRAMME", {"punto": 80}), ("metin", (0.18, 0.49, 0.64, 0.4), [("09.00", "The National Anthem"), ("09.15", "Opening speech by the principal"), ("09.30", "Poems by 5th grade students"), ("10.00", "Folk dances"), ("10.30", "Songs by children from other countries")], {"punto": 52, "aralik": 1.7})]),
   belge=dict(baslik="23 APRIL PROGRAMME", satirlar=[["09.00", "The National Anthem"], ["09.15", "Opening speech by the principal"], ["09.30", "Poems by 5th grade students"], ["10.00", "Folk dances"], ["10.30", "Songs by children from other countries"]]),
   cizim="Bayram programı afişi: bayrak dizisi, balon, davul-zurna ikonları.", uyaran="program", beceri="programdan sıra")
 
@@ -60,7 +76,7 @@ T("K6 Eşleştirme", "orta", "R2",
    ("c – a – b", "Bölüm sırasını tersten okuma.")],
   "Her metnin anahtar sözcüğünü (books, microscopes, football) bölümdeki resimle eşle.",
   "I laboratuvar, II kütüphane, III spor sahası.", "b – a – c.",
-  g=havuz(D + "ING5_T1R_G06.png"), cizim="Üç bölmeli broşür: laboratuvar, kütüphane, spor sahası fotoğrafları.", uyaran="broşür", beceri="metni bölümle eşleme")
+  g=belgeli(D + "ING5_T1R_G06.png", [("baslik", (0.030 + i * 0.326, 0.521, 0.29, 0.059), t, {"punto": 44, "temiz": True}) for i, t in enumerate(["SCIENCE LAB", "LIBRARY", "SPORTS FIELD"])] + [("metin", (0.033 + i * 0.326, 0.625, 0.285, 0.28), m, {"punto": 34, "aralik": 1.55}) for i, m in enumerate([[("Where", "Second floor"), ("Open", "Monday to Friday"), ("Teacher", "Mr. Demir")], [("Where", "First floor"), ("Open", "8.30 – 16.00"), ("Librarian", "Ms. Öz")], [("Where", "Next to school"), ("Open", "After lessons"), ("Coach", "Mr. Kaya")]])]), cizim="Üç bölmeli broşür: laboratuvar, kütüphane, spor sahası fotoğrafları.", uyaran="broşür", beceri="metni bölümle eşleme")
 
 T("K5 Çok sütunlu", "zor", "R3",
   "This is Ali's timetable. The icons show the lessons: book = Turkish, calculator = Maths, globe = Social Studies, microscope = Science, guitar = Music, paints = Art, ball = PE.\n\n**Which of the following is correct?**",
@@ -99,14 +115,14 @@ T("Görsel seçenek", "kolay", "R2",
   "II",
   [("I", "Müzik kulübü afişi."), ("III", "Resim kulübü afişi."), ("IV", "Bilim kulübü afişi.")],
   "'thinking games' satranca işaret eder.", "I müzik, II satranç, III resim, IV bilim.", "II.",
-  g=havuz(D + "ING5_T1R_G10.png", [bant(4, 1, 0.14, ["I", "II", "III", "IV"])]), cizim="4 küçük kulüp afişi (müzik, satranç, resim, bilim).", uyaran="resim", beceri="metni afişle eşleme")
+  g=belgeli(D + "ING5_T1R_G10.png", [("baslik", (0.0512 + i * 0.2467, 0.307, 0.148, 0.068), t, {"punto": 30}) for i, t in enumerate(["MUSIC CLUB", "CHESS CLUB", "ART CLUB", "SCIENCE CLUB"])] + [("metin", (0.048 + i * 0.2467, 0.43, 0.16, 0.25), [m], {"punto": 34, "hiza": "orta"}) for i, m in enumerate(["Sing and play with us!", "Think, play and win!", "Paint and draw with us!", "Do experiments with us!"])], [bant(4, 1, 0.14, ["I", "II", "III", "IV"])]), cizim="4 küçük kulüp afişi (müzik, satranç, resim, bilim).", uyaran="resim", beceri="metni afişle eşleme")
 
 T("K10 Hata bulma", "orta", "R3", kt="olumsuz",
   kok="Read the letter from the school.\n\n**Which sentence does <u>NOT</u> fit the letter?**",
   dogru="III",
   celd=[("I", "Mektubun konusu (bayram)."), ("II", "Tören yeri ve saati."), ("IV", "Velilere uygun istek.")],
   ilke="Mektubun konusu ve amacıyla ilgisiz cümleyi bul.", veri="Konu: Cumhuriyet Bayramı töreni; (III) 'My favourite food is pizza.'", sonuc="III konudan kopuk.",
-  g=havuz(D + "ING5_T1R_G14.png"),
+  g=belgeli(D + "ING5_T1R_G14.png", [("baslik", (0.34, 0.07, 0.5, 0.059), "Atatürk Secondary School", {"punto": 46, "temiz": True}), ("metin", (0.17, 0.19, 0.68, 0.61), ["Dear Parents,", "(I) On 29 October, we celebrate Republic Day at our school.", "(II) The ceremony starts at 10 a.m. in the school garden.", "(III) My favourite food is pizza.", "(IV) Please send your children in their school uniforms."], {"punto": 46, "cizgi": (0.2070, 0.06423)}), ("baslik", (0.585, 0.86, 0.27, 0.049), "Principal Ayşe Demir", {"punto": 30, "temiz": True})]),
   belge=dict(baslik="Dear Parents,", satirlar=[["(I)", "On 29 October, we celebrate Republic Day at our school."], ["(II)", "The ceremony starts at 10 a.m. in the school garden."],
                                               ["(III)", "My favourite food is pizza."], ["(IV)", "Please send your children in their school uniforms."], ["", "Principal Ayşe Demir"]]),
   cizim="Okul simgeli mektup kâğıdı.", uyaran="mektup", beceri="metnin bütünlüğü")
@@ -142,7 +158,7 @@ T("K6 Eşleştirme", "orta", "R3",
    ("1 – II, 2 – I, 3 – III", "Gezi otobüsü ile maç kartını karıştırma."),
    ("1 – III, 2 – II, 3 – I", "Kitap ile otobüs ikonunu karıştırma.")],
   "Her notun anahtar sözcüğünü (books, bus, football) kart ikonuyla eşle.", "I futbol, II kütüphane, III otobüs.", "1–II, 2–III, 3–I.",
-  g=havuz(D + "ING5_T1R_G09.png"), cizim="Mantar panoda 3 not kartı: futbol topu, kitap, otobüs ikonları.", uyaran="duyuru panosu", beceri="notu kartla eşleme")
+  g=belgeli(D + "ING5_T1R_G09.png", [("metin", (x, 0.5, 0.25, 0.3), [t], {"punto": 56, "hiza": "orta", "aci": a}) for x, t, a in [(0.09, "SPORTS", -3), (0.372, "LIBRARY", 2), (0.667, "SCHOOL TRIP", -2)]]), cizim="Mantar panoda 3 not kartı: futbol topu, kitap, otobüs ikonları.", uyaran="duyuru panosu", beceri="notu kartla eşleme")
 
 T("Tip3k Karar", "orta", "R3",
   "Read the club days under the pictures and Kerem's note.\n<i>Kerem:</i> I'm only free on Tuesdays. I don't like painting, but I love nature and experiments.\n\n**Which club does Kerem choose?**",
@@ -189,13 +205,13 @@ T("K7 Sıralama", "kolay", "R3",
 O("kolay", "R3", "Read Zeynep's student card.",
   [("Write Zeynep's class.", "5/C", 2, None), ("Write the name of her club.", "the science club", 2, None),
    ("Write her school and her nationality.", "Atatürk Secondary School; Turkish", 4, "Yalnız biri doğru ise 2 puan.")],
-  "Kart satırlarından bilgi bulunur.", g=havuz(D + "ING5_T1R_G03.png"),
+  "Kart satırlarından bilgi bulunur.", g=kart_g(),
   belge=dict(baslik="STUDENT CARD", satirlar=[["Name", "Zeynep Kaya"], ["School", "Atatürk Secondary School"], ["Class", "5/C"], ["Club", "Science club"], ["Nationality", "Turkish"]]),
   cizim="Öğrenci kimlik kartı.", uyaran="belge", beceri="belgeden bilgi")
 O("orta", "R3", "Read Marco's e-mail to Emre.\n<i>Hi Emre!</i> My name is Marco. I'm from Italy. I'm eleven years old. My school is in Rome. I'm in the football club. We play every Tuesday. What about you?",
   [("Write where Marco is from.", "He is from Italy. / Italy", 2, None), ("Write Marco's age and his club.", "He is eleven. He is in the football club.", 4, "Yalnız biri doğru ise 2 puan."),
    ("Answer Marco's question. Write two sentences about your school club.", "I'm in the chess club. We meet on Wednesdays. (İçerik 2 + dil 2 puan.)", 4, "Tek cümle ya da dil hatalı ise 2 puan.")],
-  "E-postadan bilgi bulma ve soruya yanıt.", g=havuz(D + "ING5_T1R_G04.png"), cizim="E-posta penceresi, küre, Emre portresi.", uyaran="e-posta", beceri="e-postaya yanıt")
+  "E-postadan bilgi bulma ve soruya yanıt.", g=eposta_g("My school club", ["Hi Emre!", "My name is Marco. I'm from Italy. I'm eleven years old. My school is in Rome. I'm in the football club. We play every Tuesday.", "What about you?", "Marco"]), cizim="E-posta penceresi, küre, Emre portresi.", uyaran="e-posta", beceri="e-postaya yanıt")
 O("orta", "R2", "Look at the chart about lunch at the canteen.",
   [("Write the most popular food.", "sandwiches (35%)", 2, None), ("Write the least popular food.", "salad (15%)", 2, None),
    ("What do you buy at your school canteen? Write one sentence.", "I buy a sandwich and fruit juice. (Uygun cümle 2 puan.)", 2, None)],
@@ -207,7 +223,7 @@ O("zor", "R4", "Read Defne's diary.\n\"It's my first week at my new school. In t
 O("zor", "R3", "Look at the rules poster for the school lab.",
   [("Write two rules for the lab. Use \"Don't …\".", "Don't use your phone. Don't eat in the lab. / Don't play ball. / Don't take photos.", 4, "Bir kural doğru ise 2 puan."),
    ("Write one new rule for your classroom.", "Keep the classroom clean. / Don't run in the classroom. (Uygun kural 3 puan.)", 3, "Kural uygun ama cümle hatalı ise 1 puan.")],
-  "Resimli kurallardan kural cümlesi yazma.", g=havuz(D + "ING5_T1R_G02.png"), cizim="Yasak işaretli kural afişi.", uyaran="afiş", beceri="kural cümlesi")
+  "Resimli kurallardan kural cümlesi yazma.", g=kurallar_g(), cizim="Yasak işaretli kural afişi.", uyaran="afiş", beceri="kural cümlesi")
 T_LIST[9], T_LIST[10] = T_LIST[10], T_LIST[9]
 
 # Kısmi puan ölçütleri (her alt maddenin kendi cevabına göre)

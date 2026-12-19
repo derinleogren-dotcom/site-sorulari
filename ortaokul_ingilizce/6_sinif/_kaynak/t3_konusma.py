@@ -89,7 +89,7 @@ Q("S4", "K11 Grafik", "orta",
    ("Nobody thinks a friend should be kind.", "Kind 8."),
    ("Kind and funny have the same number.", "8 ≠ 6.")],
   "Grafikten sözlü rapor.", "honest 12, kind 8, funny 6.", "Dürüst en çok.",
-  g=CUBUK([12, 8, 6], ["kitap_acik", "kurabiye", "futbol_topu"], 14, 7, adlar=["honest", "kind", "funny"], baslik="The best quality in a friend"), uyaran="grafik", tarif="Arkadaş özelliği anketi.", beceri="sunum")
+  g=CUBUK([12, 8, 6], None, 14, 7, adlar=["honest", "kind", "funny"], baslik="The best quality in a friend"), uyaran="grafik", tarif="Arkadaş özelliği anketi.", beceri="sunum")
 # 11
 Q("S5", "K1 Öncüllü", "zor",
   "Your friend has got a cold. You give advice.\n\n**I.** You should drink warm water.\n**II.** You should stay in bed.\n**III.** You shouldn't go outside without a coat.\n**IV.** You should eat lots of ice cream.\n\n**Which pieces of advice are suitable?**",

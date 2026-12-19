@@ -36,7 +36,7 @@ T("K3 Olumsuz kök", "orta", "S4", kt="olumsuz",
   celd=[("My father is playing chess with my grandfather.", "Resimde var."), ("My mother is reading a book.", "Resimde var."), ("Our cat is on the carpet.", "Resimde var.")],
   ilke="Her cümleyi resimle karşılaştır.", veri="Baba ve büyükbaba satranç; anne kitap; kedi halıda.", sonuc="Büyükbaba uyumuyor.",
   g=sahne(dict(bg="ap_salon", kisiler=[("baba", "yan_oturan", 0.25, 0.58), ("dede", "yan_oturan", 0.55, 0.56, True), ("anne", "yan_oturan", 0.85, 0.58, True)],
-               masa=[(0.32, 0.66, 0.16)], nesneler=[("satranc", 0.4, 0.665, 0.08), ("kitap_acik", 0.77, 0.56, 0.1, "merkez"), ("kedi", 0.65, 0.97, 0.12)])),
+               masa=[(0.32, 0.66, 0.16)], nesneler=[("satranc", 0.4, 0.665, 0.08), ("kitap_acik", 0.787, 0.595, 0.075, "merkez", 14), ("kedi", 0.65, 0.97, 0.12)])),
   cizim="Salonda satranç oynayan baba ve büyükbaba, kitap okuyan anne, halıda kedi.", uyaran="resim", beceri="resmi anlatma")
 
 # 5
@@ -217,7 +217,7 @@ O("zor", "S4", "Look at the picture. Imagine this is your family on Sunday.",
    ("Write one sentence about how you feel on Sundays and why.", "I feel happy on Sundays because we are all together.", 2, None)],
   "Resimden sözlü anlatım cümleleri kurma.",
   g=sahne(dict(bg="ap_salon", kisiler=[("baba", "yan_oturan", 0.25, 0.58), ("dede", "yan_oturan", 0.55, 0.56, True), ("anne", "yan_oturan", 0.85, 0.58, True)],
-               masa=[(0.32, 0.66, 0.16)], nesneler=[("satranc", 0.4, 0.665, 0.08), ("kitap_acik", 0.77, 0.56, 0.1, "merkez"), ("kedi", 0.65, 0.97, 0.12)])),
+               masa=[(0.32, 0.66, 0.16)], nesneler=[("satranc", 0.4, 0.665, 0.08), ("kitap_acik", 0.787, 0.595, 0.075, "merkez", 14), ("kedi", 0.65, 0.97, 0.12)])),
   cizim="Pazar günü salonda aile.", uyaran="resim", beceri="resmi anlatma")
 O("zor", "S6", "You give a short talk about your family in class.",
   [("Write how you feel before and after a talk in class.", "I feel nervous before my talk, but I feel happy after it.", 3, "Önceki ya da sonraki duygudan yalnız biri yazılmışsa 1 puan."),

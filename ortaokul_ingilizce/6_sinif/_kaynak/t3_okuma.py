@@ -59,7 +59,7 @@ Q("R2", "Grafikli", "orta",
    ("II", "funny ikinci."),
    ("III", "honest > clever.")],
   "Karşılaştırma → çubuk.", "I 14, II 9, III 6, IV 3.", "IV.",
-  g=CUBUK([14, 9, 6, 3], ["kalp_kesit" if False else "hediye_kutusu", "kerem_on_duz", "el_acik_on", "ampul"], 16, 8, adlar=["I", "II", "III", "IV"], baslik="Best quality in a friend"), uyaran="grafik", tarif="Arkadaşlık özelliği grafiği.", beceri="metin + grafik")
+  g=CUBUK([14, 9, 6, 3], None, 16, 8, adlar=["I", "II", "III", "IV"], baslik="Best quality in a friend"), uyaran="grafik", tarif="Arkadaşlık özelliği grafiği.", beceri="metin + grafik")
 # 7
 Q("R1", "K2 Tahmin", "kolay",
   "Look at the title and picture: \"What's in My Wardrobe?\"\n\n**What will you read about?**",

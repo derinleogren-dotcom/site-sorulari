@@ -79,8 +79,8 @@ T("K7 Sıralama", "kolay", "V1",
   "II – I – IV – III",
   [("I – II – IV – III", "Eve gelmeden yemek yeme."), ("II – IV – III – I", "Yattıktan sonra yemek yeme."), ("III – II – I – IV", "Yatmayı başa koyma.")],
   "Akşam rutini: eve gelme → yemek → haberler → yatma.", "come home, have dinner, watch the news, go to bed.", "II – I – IV – III.",
-  g=rutin([(18, 0), (19, 0), (20, 0), (22, 0)], ["kapi_on", "yemek_sofrasi", "televizyon", "yatak_yan"]),
-  cizim="Akşam rutini şeridi: 18.00 kapı, 19.00 sofra, 20.00 televizyon, 22.00 yatak.", uyaran="resim", beceri="rutin sözcükleri")
+  g=ikon_satiri(["yemek_sofrasi", "kapi_on", "yatak_yan", "televizyon"], ["I", "II", "III", "IV"]),
+  cizim="Kökteki sırayla (I–IV) dört eylem kartı: sofra, kapı, yatak, televizyon; saat ve ok yok (sırayı vermez).", uyaran="resim", beceri="rutin sözcükleri")
 
 # 9
 T("K2 En uygun (grafik)", "orta", "V1", grafik=True,
@@ -190,7 +190,8 @@ T("K13 Görüş değerlendirme", "zor", "V1", kt="görüş",
   ilke="Her betimlemeyi resimle tek tek karşılaştır.", veri="Büyükanne örüyor, büyükbaba gazete okuyor, çocuklar satranç oynuyor, kedi yerde.",
   sonuc="Ali, Can, Ece doğru; Emre yanlış.",
   g=sahne(dict(bg="ap_salon", kisiler=[("nine", "yan_oturan", 0.12, 0.55), ("dede", "yan_oturan", 0.32, 0.55), ("ali", "yan_oturan", 0.6, 0.45), ("elif", "yan_oturan", 0.88, 0.45, True)],
-               masa=[(0.66, 0.66, 0.16)], nesneler=[("atki", 0.2, 0.6, 0.12, "merkez"), ("gazete", 0.4, 0.58, 0.12, "merkez"), ("satranc", 0.74, 0.665, 0.1), ("kedi", 0.5, 0.97, 0.12)])),
+               masa=[(0.66, 0.66, 0.16)], nesneler=[("atki", 0.19, 0.715, 0.12, "merkez"), ("gazete", 0.39, 0.6, 0.11, "merkez", -12), ("satranc", 0.74, 0.665, 0.1), ("kedi", 0.5, 0.97, 0.12)],
+               ham=[orgu_sisi(0.185, 0.665, 0.05)])),
   cizim="Salonda örgü ören büyükanne, gazete okuyan büyükbaba, satranç oynayan iki çocuk, yerde kedi.", uyaran="resim", beceri="betimleme sözcükleri")
 
 # 20

@@ -114,7 +114,7 @@ T("K7 Sıralama", "kolay", "L2",
    ("c – b – a", "Saatleri dikkate almama.")],
   "Saatlere (7.00, 7.30, 8.00) göre sırala; 'Then' bağlacı da ipucudur.",
   "b 7.00, a 7.30, c 8.00.", "Sıra b – a – c.",
-  g=saatler([(7, 0), (7, 30), (8, 0)], ["b", "a", "c"]),
+  g=saatler([(7, 0), (7, 30), (8, 0)], ["1st", "2nd", "3rd"]),
   cizim="Üç analog saat: 07.00, 07.30, 08.00 (altlarında cümle harfleri).", uyaran="resim", beceri="olay sırasını kurma")
 
 # 9
@@ -238,7 +238,9 @@ T("K13 Görüş değerlendirme", "zor", "L3", kt="görüş",
   ilke="Her yorumu konuşmayla ve resimle karşılaştır.", veri="Baba süpürüyor, anne çiçek suluyor, Zeynep yardım ediyor; yer ev.",
   sonuc="Ali ve Ece doğru.",
   g=sahne(dict(bg="ap_salon", kisiler=[("baba", "yan_duz", 0.2, 0.7), ("anne", "yan_duz", 0.62, 0.68, True), ("zeynep", "yan_duz", 0.85, 0.55, True)],
-               nesneler=[("supurge", 0.3, 0.97, 0.4), ("sulama_kabi", 0.5, 0.7, 0.12), ("saksi_bitki", 0.42, 0.97, 0.2)])),
+               masa=[(0.455, 0.8, 0.1)],
+               nesneler=[("supurge", 0.2547, 0.785, 0.4, "merkez", -31.5), ("saksi_bitki", 0.505, 0.805, 0.11), ("sulama_kabi", 0.572, 0.695, 0.11, "merkez", -22), ("cicek_saksi_pembe", 0.826, 0.752, 0.085, "merkez")],
+               ham=[lambda W, H: "".join(K.line(x * W, y * H, (x - 0.004) * W, (y + 0.025) * H, sw=4, color="#4FA3D8") for x, y in [(0.522, 0.69), (0.53, 0.705), (0.514, 0.705)])])),
   cizim="Salonda süpüren baba, çiçek sulayan anne, yardım eden Zeynep.", uyaran="resim", beceri="dinlenen metni yorumlama")
 
 # 20

@@ -62,7 +62,7 @@ Q("L2", "Grafikli", "orta",
    ("III", "150 çizgi roman."),
    ("None of them", "II = 300.")],
   "Dinlenen sayılar grafikteki çubuk boylarıyla eşlenir.", "I 450, II 300, III 150.", "II.",
-  g=CUBUK([450, 300, 150], ["kitap_acik", "mikroskop", "gazete"], 500, 5, adlar=["I", "II", "III"], baslik="Books borrowed last month"),
+  g=CUBUK([450, 300, 150], None, 500, 5, adlar=["I", "II", "III"], baslik="Books borrowed last month"),
   uyaran="grafik", tarif="Ödünç kitap grafiği.", beceri="sayı + grafik")
 # 7
 Q("L3", "K9 Doğru/Yanlış", "orta",
@@ -213,7 +213,7 @@ OY("L2", "OYSS (görselli)", "orta",
    "Listen to the librarian and look at the chart.\n\"This month, students read three hundred storybooks, two hundred comics and one hundred science books.\"",
    [P("**Write** the numbers in words for each bar.", "three hundred / two hundred / one hundred", 3, "Her doğru sayı 1 puan."),
     P("**Write** which type of book is the most popular.", "Storybooks are the most popular.", 2)],
-   "Dinlenen sayılar grafiğe aktarılır.", g=CUBUK([300, 200, 100], ["kitap_yigini", "gazete", "buyutec"], 400, 4, baslik="Books read this month"), uyaran="grafik", tarif="Kitap türü grafiği.", beceri="sayı dinleme")
+   "Dinlenen sayılar grafiğe aktarılır.", g=CUBUK([300, 200, 100], None, 400, 4, baslik="Books read this month", alt_adlar=["storybooks", "comics", "science books"]), uyaran="grafik", tarif="Kitap türü grafiği.", beceri="sayı dinleme")
 
 OY("L3", "OYSS (görselli)", "orta",
    "Listen to Yusuf's study routine.\n\"I get home at four. I have a snack and then I do my homework from half past four to half past five. After dinner, I read for thirty minutes.\"",

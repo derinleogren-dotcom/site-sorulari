@@ -5,6 +5,8 @@ import sys, os, json, re, random, math, shutil, tempfile
 sys.path.insert(0, "/mnt/project-files/gorseller/ingilizce/_ortak")
 from etiketle import etiketle, balon, bant, telefon, kutu
 import ingkit as K
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import yazi as Y   # gri yer tutucu yerine gerçek metin
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 CIKTI = os.path.join(KOK, "cikti")
@@ -96,17 +98,35 @@ def SOHBET(sol, sag, mesajlar, renk=None):
     return fn
 
 
-def CUBUK(degerler, ikonlar, maks, izgara, adlar=None, baslik=None):
+def _cubuk_ikonsuz(x, y, w, h, degerler, mx, izgara, renk=None):
+    """ikonlu_cubuk ile aynı geometri, eksen altında ikon yok (ikon cevabı ele vermesin diye)."""
+    renk = renk or K.P["mavi"]; o = [K.rect(x, y, w, h, "#FFFFFF", sw=0.01)]
+    gx, gy, gw, gh = x + w * 0.1, y + h * 0.05, w * 0.86, h * 0.72
+    for i in range(izgara + 1):
+        yy = gy + gh - gh * i / izgara; o.append(K.line(gx, yy, gx + gw, yy, sw=1.2, color=K.P["acik_gri"]))
+    bw = gw / len(degerler)
+    for i, d in enumerate(degerler):
+        bh = gh * d / mx; o.append(K.rect(gx + i * bw + bw * 0.2, gy + gh - bh, bw * 0.6, bh, renk, sw=2))
+    o.append(K.line(gx, gy, gx, gy + gh, sw=3)); o.append(K.line(gx, gy + gh, gx + gw, gy + gh, sw=3))
+    return "".join(o)
+
+
+def CUBUK(degerler, ikonlar, maks, izgara, adlar=None, baslik=None, alt_adlar=None):
+    """ikonlar=None: eksen altında ikon çizilmez; alt_adlar: sütun adları eksenin altına yazılır."""
     def fn(yol):
         W, H = 1600, 1000; s = K.Sahne(W, H)
         top = 0.1 if baslik else 0
-        s.ekle(K.ikonlu_cubuk(0, top * H, W, H * (1 - top), degerler, ikonlar, max_deger=maks, izgara=izgara))
+        top += 0.07   # en yüksek sütunun adı üst sınıra binmesin
+        if ikonlar: s.ekle(K.ikonlu_cubuk(0, top * H, W, H * (1 - top), degerler, ikonlar, max_deger=maks, izgara=izgara))
+        else: s.ekle(_cubuk_ikonsuz(0, top * H, W, H * (1 - top), degerler, maks, izgara))
         gy, gh = 0.05 * (1 - top) + top, 0.72 * (1 - top)
         ek = [kutu(0.0, gy + gh - gh * i / izgara - 0.03, 0.09, 0.06, str(int(maks * i / izgara)), maks=34) for i in range(izgara + 1)]
         n_ = len(degerler); bw = 0.86 / n_
         for i, a in enumerate(adlar or []):
             top_y = gy + gh - gh * degerler[i] / maks
             ek.append(kutu(0.1 + (i + 0.5) * bw - bw / 2, top_y - 0.075, bw, 0.07, a, kalin=True, maks=40))
+        for i, a in enumerate(alt_adlar or []):
+            ek.append(kutu(0.1 + i * bw, gy + gh + 0.03, bw, 0.11, a, kalin=True, maks=44))
         if baslik: ek.append(kutu(0.1, 0.0, 0.8, 0.09, baslik, kalin=True, maks=46))
         _sahne_png(s, yol, ek, W, H)
     fn.kaynak = "kod"
@@ -319,6 +339,29 @@ def TB(kod, metinler=(), ek=(), numara=None):
         etiketle(HAVUZ6 + f"ENG.6.1_{g}/{kod}.png", yol, og, taban_boyut=(W, H))
     fn.kaynak = "havuz:" + kod
     return fn
+
+
+def TBY(kod, islemler, ek=(), numara=None):
+    """Tema 1 havuz tabanındaki belge yer tutucularını (gri çizgi, boş başlık) gerçek metinle doldurur (yazi.uygula).
+    numara=(n, sütun): ikon ızgarasında sol üst dairelere 1..n (TB ile aynı)."""
+    g, sp = _spec(kod)
+    ek = list(ek)
+    if numara:
+        W, H = sp.get("_boyut", (1600, 1000)); n, su = numara; sa = math.ceil(n / su); cw, ch = W / su, H / sa
+        for i in range(n):
+            r, c = divmod(i, su)
+            ek.append(kutu((c * cw + 16) / W, (r * ch + 16) / H, 40 / W, 40 / H, str(i + 1), kalin=True, maks=30, ic=0.0))
+    def fn(yol):
+        Y.uygula(HAVUZ6 + f"ENG.6.1_{g}/{kod}.png", yol, islemler)
+        if ek: etiketle(yol, yol, list(ek))
+    fn.kaynak = "havuz:" + kod
+    return fn
+
+
+def AFIS_SATIR(baslik, satirlar, punto=60):
+    """Havuzdaki afis() düzeni (1200×1400): başlık bandı + 4 ikonlu satır."""
+    return [("baslik", (0.08, 0.03, 0.84, 0.13), baslik, {"punto": 84})] + \
+           [("metin", (0.29, 0.19 + i * 0.188 + 0.03, 0.6, 0.13), [t], {"punto": punto}) for i, t in enumerate(satirlar)]
 
 
 # poz kütüphanede yoksa en yakın poza düş (uyarı ver)

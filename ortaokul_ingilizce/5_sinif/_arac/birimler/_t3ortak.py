@@ -22,13 +22,17 @@ def dizi(kisiler, etiketler, W=1600, H=900, bg=None, yazilar=()):
     return sahne(spec, yz, W, H)
 
 
-def rutin(saatler, ikonlar, etiketler=None, bos=None, W=1600, H=700):
+def rutin(saatler, ikonlar, etiketler=None, bos=None, W=1600, H=700, gece=()):
+    """gece: akşam/gece olan adımların indeksleri; kartın köşesine ay çizilir (9.00 akşam ↔ sabah karışmasın)."""
     n = len(saatler)
     yz = []
     if etiketler:
         cw = 0.96 / n
         yz = [kutu(0.02 + i * cw, 0.87, cw, 0.08, e, kalin=True, maks=34) for i, e in enumerate(etiketler)]
-    return sahne(dict(ham=[lambda W_, H_: K.rutin_seridi(W_, H_, saatler, ikonlar, bos=bos)]), yz, W, H)
+    def ay(W_, H_):
+        cw_ = 0.96 * W_ / n
+        return "".join(K.ikon("ay_hilal_ilk")(0.02 * W_ + (i + 0.5) * cw_ + cw_ * 0.27, 0.6 * H_, 0.1 * H_) for i in gece)
+    return sahne(dict(ham=[lambda W_, H_: K.rutin_seridi(W_, H_, saatler, ikonlar, bos=bos), ay]), yz, W, H)
 
 
 def vucut(ad, isaretler, W=1600, H=1100):
