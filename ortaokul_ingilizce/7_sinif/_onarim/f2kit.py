@@ -525,13 +525,16 @@ def sahne(yol, kisiler, balonlar=(), arka=None, H=1000, nesneler=(), boy=32, eti
 
 
 # ------------------------------------------------------------------ 10. haftalık plan / takvim
-def plan(yol, baslik, sutunlar, satir_basliklari, hucreler, renk=None, boy=28, ikonlar=None):
+def plan(yol, baslik, sutunlar, satir_basliklari, hucreler=None, renk=None, boy=28, ikonlar=None, alt=None, ikon_boy=70):
     """hucreler[r][c]: metin ya da '' ; ikonlar[r][c]: parça adı ya da None"""
     renk = renk or P["yesil"]
     n, m = len(sutunlar), len(satir_basliklari)
+    hucreler = hucreler or [[""] * n for _ in range(m)]
     x0, gen = 40, W - 80; ilk = 230; cw = (gen - ilk) / n
-    rh = max(110 if ikonlar else 80, max(yukseklik(c, boy, cw - 20) for r in hucreler for c in r if c) + (90 if ikonlar else 24))
-    H = 110 + 70 + rh * m + 40
+    hs = [yukseklik(c, boy, cw - 20) for r in hucreler for c in r if c]
+    rh = max(110 if ikonlar else 80, (max(hs) if hs else 0) + (90 if ikonlar else 24))
+    ah = (yukseklik(alt, 26, gen) + 20) if alt else 0
+    H = 110 + 70 + rh * m + 40 + ah
     svg, Y = [], Yazi()
     baslik_bandi(svg, Y, x0, 20, gen, 76, baslik, renk, boy=36)
     y = 110
@@ -546,9 +549,10 @@ def plan(yol, baslik, sutunlar, satir_basliklari, hucreler, renk=None, boy=28, i
         for c in range(n):
             cx = x0 + ilk + cw * c
             ik = ikonlar[r][c] if ikonlar else None
-            if ik: svg.append(K.ikon(ik)(cx + cw / 2, yy + 46, 70))
+            if ik: svg.append(K.ikon(ik)(cx + cw / 2, yy + (46 if hucreler[r][c] else rh / 2), ikon_boy))
             if hucreler[r][c]:
                 Y(cx + 10, yy + (88 if ik else 6), cw - 20, rh - (92 if ik else 12), hucreler[r][c], boy=boy, hiza="orta", dikey="orta" if not ik else "ust")
+    if alt: Y(x0, y + 70 + rh * m + 14, gen, ah, alt, boy=26, italik=True, renk=(80, 80, 80))
     return ciz(yol, H, svg, Y)
 
 
