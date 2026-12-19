@@ -1,0 +1,68 @@
+# E8.4.R1 · 2. aşama
+from kart8 import *
+from faz2 import sec, govde
+
+G = lambda no: govde("E8.4.R1", "Test", no)
+son = lambda no: G(no).split("\n")[-1]
+
+T = {
+ 1: dict(kok="Can wants to talk to Elif about their science project, so he sends her a message.\n\n**Why can't Elif talk on the phone now, according to the chat?**",
+         g=lambda GD, n: telefon(GD, n, "Elif", [("sag", "Hi Elif! Can I call you now? It's about the project.", "15:10"), ("sol", "Sorry, I'm in the library. I can't talk here. Everyone must be quiet.", "15:12"),
+                                                 ("sag", "OK. When can I call you?", "15:12"), ("sol", "Call me back after 5, please.", "15:13")], avatar_ad="elif", gen=0.94, W=850),
+         cizim="Can–Elif sohbeti: Elif kütüphanede, sessiz olmalı; 5'ten sonra ara.", uyaran="ekran"),
+ 2: dict(kok="A science magazine for teenagers has a short article about the telephone:\n" + G(2) + "\n\n**What is the article mainly about?**"),
+ 3: dict(kok="Kerem sees an advertisement for a new phone in a shop window.\n\n**Which information is NOT in the advertisement?**",
+         g=lambda GD, n: afis(GD, n, "NEW! STAR X PHONE", [(None, "Big 6-inch screen"), (None, "Battery lasts 2 days!"), (None, "Great camera for selfies"), (None, "ONLY 1,999 TL")],
+                              renk="lacivert", alt="Call 0850 111 22 33", ikonlar=["akilli_telefon"], W=1100, H=800),
+         cizim="Telefon reklamı: 6 inç ekran, 2 gün pil, kamera, 1.999 TL; renk bilgisi yok.", uyaran="belge"),
+ 4: dict(kok="Mrs. Aydın writes about her morning in a message to her sister:\n" + G(4) + "\n\n**What does 'engaged' mean in her message?**"),
+ 5: dict(kok="A youth magazine wrote about a survey: \"We asked 100 teenagers how they usually contact their friends. Most of them send text messages. Phone calls are the second most popular. Only a few write e-mails.\" The graph shows the results, but the bars have no labels.\n\n**Which bar in the graph is for PHONE CALLS?**",
+         g=lambda GD, n: cubuk(GD, n, "How do 100 teenagers contact their friends?", ["?", "?", "?", "?"], [50, 35, 10, 5], 60, 10, y_adi="Teenagers", sayilar=True, renk="turuncu"),
+         cizim="Başlıklı, etiketsiz grafik: 50, 35, 10, 5 (çubuk adları ?).", uyaran="grafik"),
+ 6: dict(kok="A poster in the school corridor gives advice about phone manners:\n" + G(6).split("\n")[0] + "\nI. You should say who you are at the start of a call.\nII. It's OK to call people at midnight.\nIII. You should speak quietly on public transport.\n\n**Which of the statements are correct according to the poster?**"),
+ 7: dict(kok="Emre and Defne are making weekend plans in a chat.\n\n**When and where will Emre and Defne meet, according to the chat?**",
+         g=lambda GD, n: telefon(GD, n, "Defne", [("sag", "Let's meet on Saturday!", "19:00"), ("sol", "Sorry, I have a dance class on Saturday. What about Sunday?", "19:03"),
+                                                  ("sag", "OK, Sunday at 2 p.m.?", "19:04"), ("sol", "Great! In front of the cinema.", "19:05")], avatar_ad="defne", gen=0.94, W=850),
+         cizim="Emre–Defne sohbeti: cumartesi dans; pazar 14.00 sinema önü.", uyaran="ekran"),
+ 8: dict(kok="When Ece checks her phone after school, she finds a voicemail, and the phone shows it as text.\n\n**What should Ece do, according to the voicemail?**",
+         g=lambda GD, n: sayfa(GD, n, "VOICEMAIL · 9:15 a.m.", "\"Hello Ece, this is Dr. Kılıç's office. The doctor can't see you on Tuesday morning. Please call us back to choose a new time.\"", tarih="from: Dr. Kılıç's office", tur="not", W=1000, kenar_ikon="akilli_telefon"),
+         cizim="Sesli mesaj yazısı: doktor salı sabahı göremiyor, yeni saat için geri arayın.", uyaran="belge"),
+ 9: dict(kok="Selin writes about her grandfather on her blog:\n" + G(9) + "\n\n**What does 'it' refer to in the last sentence of the blog?**"),
+ 10: dict(kok="Three friends made a table of what their parents let them use on school days (✓ = allowed, ✗ = not allowed). One of them writes:\n" + son(10) + "\n\n**Whose row in the table matches the text?**",
+          g=lambda GD, n: tablo(GD, n, "On school days, I can use…", ["", "my phone", "the TV", "the computer"], [["Can", "OK", "X", "X"], ["Elif", "OK", "OK", "X"], ["Emre", "X", "X", "OK"]], avatarlar=["can", "elif", "emre"], renk="turuncu"),
+          cizim="Adlı izin tablosu: Can yalnız telefon; Elif telefon+TV; Emre bilgisayar.", uyaran="tablo"),
+ 11: dict(kok="Kerem sends an e-mail to his friend after the weekend:\n" + G(11) + "\n\n**What can we understand from Kerem's e-mail?**"),
+ 12: dict(kok="Zeynep sends a quick message from the bus, but something goes wrong.\n\n**What is the problem in the chat?**",
+          g=lambda GD, n: telefon(GD, n, "Ali", [("sag", "Mum, can you buy some bread on your way home?", "17:30"), ("sol", "Zeynep? This is Ali, not your mum! :)", "17:31"), ("sag", "Oh no! Sorry, Ali! Wrong person!", "17:31")], avatar_ad="ali", gen=0.94, W=850),
+          cizim="Zeynep annesine yazdığını sanıp Ali'ye mesaj atıyor.", uyaran="ekran"),
+ 13: dict(kok="The computer teacher put instructions for a video call on the board, and a student drew a picture for each step, but picture 3 is missing:\n" + G(13) + "\n\n**Which step is shown in picture 3 as a question mark?**",
+          g=lambda GD, n: ikon_panel(GD, n, [(None, "bilgisayar", None, None), (None, "akilli_telefon", None, None), (None, "", None, None), (None, "kamera", None, None)], etiketler=["1", "2", "3 ?", "4"]),
+          cizim="Görüntülü arama adımları: 1 bilgisayar, 2 uygulama, 3 boş (?), 4 kamera.", uyaran="şema"),
+ 14: dict(kok="A health website for families has a short article:\n" + G(14) + "\n\n**Which is the best title for the article?**"),
+ 15: dict(kok="Mehmet made a pie chart of his phone bill (computer = internet, phone = calls, letter = messages) and wrote a note:\n" + son(15) + "\n\n**Which slice of the chart shows the money for MOBILE INTERNET?**"),
+ 16: dict(kok="Emre calls Defne in the evening, but Defne is at a concert. The two pictures show their call.\n\n**Which of the following is TRUE according to the phone call?**"),
+ 17: dict(kok="A technology magazine for teenagers writes about smartphones:\n" + G(17) + "\n\n**According to the magazine, which is TRUE?**"),
+ 18: dict(kok="In a riddle game on the class board, the teacher wrote:\n" + G(18) + "\n\n**Which of the pictures A–D is the answer to the riddle?**"),
+ 19: dict(kok="Before the exams, the head teacher reads a message to the students:\n" + G(19) + "\n\n**What is the purpose of the head teacher's message?**"),
+ 20: dict(kok="When Kerem comes home from school, he finds a note from his mother on the kitchen table.\n\n**What time will Kerem's mother come home, according to the note?**",
+          g=lambda GD, n: sayfa(GD, n, "Kerem,", "Your friend Tom called. Please call him back before 5 p.m. There's soup in the fridge. I'll be home at 7.", tarih="Love, Mum", tur="not", W=1000, kenar_ikon="corba_kase"),
+          cizim="Annenin notu: Tom aradı, 5'ten önce ara; çorba buzdolabında; 7'de evde.", uyaran="belge"),
+}
+
+O = {
+ 1: dict(kok="Ali couldn't reach Kerem on the phone, so he sends him a message.",
+         g=lambda GD, n: telefon(GD, n, "Kerem", [("sag", "Kerem, I called you twice. Why didn't you answer?", "21:00"), ("sol", "Sorry! I was at the cinema. My phone was on silent.", "21:40"),
+                                                  ("sag", "No problem. Can you bring my football to school tomorrow?", "21:41"), ("sol", "Sure, I will!", "21:42")], avatar_ad="kerem", gen=0.94, W=850),
+         cizim="Ali–Kerem sohbeti: sinemada telefon sessizde; yarın topu getir.", uyaran="ekran"),
+ 2: dict(kok="A history magazine has a short text about phone boxes:\n" + govde("E8.4.R1", "OYSS", 2)),
+ 3: dict(kok="Class 8/A wrote about their survey: \"How many hours do students use their phones every day? 10 students use them for 1 hour, 8 students for 2 hours, 5 students for 3 hours, and 2 students for more than 3 hours.\" A student drew a graph, but one bar is wrong.",
+         g=lambda GD, n: cubuk(GD, n, "Daily phone time in 8/A", ["1 hour", "2 hours", "3 hours", "more than 3"], [10, 6, 5, 2], 12, 2, ikonlar=["i:akilli_telefon"] * 4, renk="mavi"),
+         cizim="Başlıklı grafik: 1 saat 10, 2 saat 6 (hatalı; 8 olmalı), 3 saat 5, 3+ 2.", uyaran="grafik"),
+ 4: dict(kok="There is a new notice at the school entrance.",
+         g=lambda GD, n: afis(GD, n, "PHONE RULES", [(None, "1. Turn off your phone in lessons."), (None, "2. Don't take photos in class."), (None, "3. You can use your phone in the garden at break.")],
+                              renk="kirmizi", alt="If you break the rules, your teacher will keep your phone until the end of the day.", ikonlar=["akilli_telefon"], W=1100, H=820),
+         cizim="Okul telefon kuralları panosu: derste kapat, fotoğraf yok, teneffüste bahçede serbest; ihlalde telefon gün sonuna kadar öğretmende.", uyaran="belge"),
+ 5: dict(kok="Zeynep finds a voicemail on her phone, and the phone shows it as text.",
+         g=lambda GD, n: sayfa(GD, n, "VOICEMAIL · 4:20 p.m.", "\"Hi Zeynep, this is Ms. Tan from the city library. The book you asked for is ready. You can collect it this week.\"", tarih="from: City Library", tur="not", W=1000, kenar_ikon="kitap_yigini"),
+         cizim="Kütüphane sesli mesajı: istediğin kitap hazır, bu hafta alabilirsin.", uyaran="belge"),
+}
