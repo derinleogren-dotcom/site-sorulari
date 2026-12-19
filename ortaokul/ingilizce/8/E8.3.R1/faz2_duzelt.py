@@ -1,0 +1,68 @@
+# E8.3.R1 · 2. aşama
+from kart8 import *
+from faz2 import sec, govde
+
+G = lambda no: govde("E8.3.R1", "Test", no)
+REC = "Chop an onion and two peppers. Fry them in olive oil. Add three tomatoes and cook for five minutes. Break four eggs into the pan and stir. Serve with bread."
+
+T = {
+ 1: dict(kok="A health magazine for teenagers describes a traditional drink:\n" + G(1) + "\n\n**Which of the pictures A–D shows the result of this process?**"),
+ 2: dict(kok="Mum left a recipe card on the fridge door for Elif's Sunday breakfast.\n\n**What does the recipe on the card make?**",
+         g=lambda GD, n: sayfa(GD, n, "Sunday breakfast", REC, tarih="Mum's recipe card", tur="not", W=1100, kenar_ikon="yumurta_ikili"),
+         cizim="Buzdolabında annenin tarif kartı: soğan-biber kızart, domates, 4 yumurta (menemen; ad yazmıyor).", uyaran="belge"),
+ 3: dict(kok="Kerem is watching a cooking show, and the chef's steps for a breakfast dish appear on the screen.\n\n**According to the screen, what do you do just before you add the eggs?**",
+         g=lambda GD, n: ekran(GD, n, "Breakfast with Chef Aylin", [("1", "Chop an onion and two peppers."), ("2", "Fry them in olive oil."), ("3", "Add three tomatoes and cook for five minutes."),
+                                                                    ("4", "Break four eggs into the pan and stir."), ("5", "Serve with bread.")], tur="tv", renk="#B5562B", W=1100, H=860),
+         cizim="TV ekranında 5 adım: doğra, kızart, domatesi 5 dk pişir, yumurta kır, ekmekle servis.", uyaran="ekran"),
+ 4: dict(kok="A science magazine for children has a short article about honey:\n" + G(4) + "\n\n**What is the article mainly about?**"),
+ 5: dict(kok="The school garden club put up instructions next to its compost pot, with four pictures:\n" + G(5) + "\n\n**Which picture is NOT a step in the instructions?**",
+         g=lambda GD, n: ikon_panel(GD, n, [(None, "muz", None, None), (None, "saksi_bos", None, None), (None, "alisveris_sepeti", None, None), (None, "sulama_kabi", None, None)], etiketler=["Picture 1", "Picture 2", "Picture 3", "Picture 4"]),
+         cizim="Kompost resimleri: 1 kabuk, 2 saksı, 3 alışveriş sepeti (ilgisiz), 4 sulama kabı.", uyaran="şema"),
+ 6: dict(kok="A travel guide explains how a famous Turkish sweet is made:\n" + G(6) + "\n\n**Which of the statements are true according to the guide?**"),
+ 7: dict(kok="A café menu gives the recipe for Turkish coffee:\n" + G(7) + "\nA student made a graph of the amounts for her project.\n\n**Which bar in the student's graph is NOT correct?**",
+         g=lambda GD, n: cubuk(GD, n, "Turkish coffee · one cup", ["water (ml)", "coffee (g)", "sugar (g)"], [70, 17, 5], 80, 10, y_adi="Amount", ikonlar=["i:sut_bardak", "i:cay_takimi", "i:kup_seker"], renk="kirmizi", sayilar=True),
+         cizim="Başlıklı grafik: water 70, coffee 17 (hatalı; 7 olmalı), sugar 5.", uyaran="grafik"),
+ 8: dict(kok="Grandma wrote down the steps of one of her summer recipes, and Zeynep drew a picture for each step:\n" + G(8).split("\n")[-1] + "\n\n**What is the best title for Grandma's steps?**",
+         g=lambda GD, n: akis(GD, n, ["wash and cut", "add sugar and lemon", "cook for 40 minutes", "pour into jars"], baslik="Grandma's summer recipe", ikonlar=["meyve_sepeti", "kup_seker", "corba_kase", "bal_kavanoz"], renk="kirmizi", boy=34, W=1100),
+         cizim="Ninenin adımları: yıka-kes, şeker-limon, 40 dk pişir, kavanoza koy.", uyaran="şema"),
+ 9: dict(kok="A new notice about a cooking workshop is on the school board.\n\n**According to the notice, what do students need to do FIRST?**",
+         g=lambda GD, n: afis(GD, n, "FREE PIZZA WORKSHOP!", [(None, "1) Sign up in Room 5 by Friday."), (None, "2) Bring an apron on Saturday."), (None, "3) Cook pizza with our chef at 10 a.m.")],
+                              renk="koyu_turuncu", alt="Places are limited: only 20 students!", ikonlar=["pizza"], W=1100, H=760),
+         cizim="Pizza atölyesi duyurusu: 1 Oda 5'te kayıt, 2 önlük getir, 3 şefle pizza.", uyaran="belge"),
+ 10: dict(kok="A cake recipe in a cookbook has this step:\n" + G(10) + "\n\n**What does 'melt' mean in the recipe?**"),
+ 11: dict(kok="A school textbook explains how olive oil is made, and the pictures I–III show the stages in a mixed order:\n" + G(11) + "\n\n**Which order of the pictures I–III matches the text?**"),
+ 12: dict(kok="Ece wants to cook dinner for her family tonight, and her grandma sends her some messages.\n\n**Why does Grandma write to Ece, according to the chat?**",
+          g=lambda GD, n: telefon(GD, n, "Grandma", [("sol", "Here is my tarhana soup recipe, dear!", "17:02"), ("sol", "Mix 3 spoons of tarhana with cold water. Then add it to boiling water.", "17:03"),
+                                                     ("sol", "Stir it for ten minutes. Add butter and mint.", "17:03"), ("sag", "Thank you, Grandma! I'll try it tonight.", "17:10")], avatar_ad="nine", gen=0.94, W=900),
+          cizim="Nine–Ece telefon sohbeti: tarhana çorbası tarifi adım adım.", uyaran="ekran"),
+ 13: dict(kok="A food website introduces a famous Turkish street food:\n" + G(13) + "\n\n**Which ingredient is NOT mentioned on the website?**"),
+ 14: dict(kok="An environmental poster at school explains what happens to old paper:\n" + G(14) + "\n\n**Which sentence summarises the poster best?**"),
+ 15: dict(kok="Before the class picnic, the class president wrote a note: \"Elif makes sandwiches, Kerem brings fruit juice, and Ali prepares a salad. Nobody bakes a cake.\" Then she made a table, but one row has a mistake.\n\n**Which row of the table is WRONG?**",
+          g=lambda GD, n: tablo(GD, n, "Class picnic · who brings what?", ["", "sandwiches", "fruit juice", "salad", "cake"],
+                                [["Elif", "OK", "X", "X", "X"], ["Kerem", "X", "OK", "X", "OK"], ["Ali", "X", "X", "OK", "X"]], avatarlar=["elif", "kerem", "ali"], renk="yesil"),
+          cizim="Adlı piknik görev tablosu: Kerem satırında fazladan kek (hatalı).", uyaran="tablo"),
+ 16: dict(kok="A short text is printed on the side of a box:\n" + G(16) + "\n\n**Who is this text probably for?**"),
+ 17: dict(kok="A village school's newspaper explains how Grandpa Hasan's family makes yoghurt:\n" + G(17) + "\n\n**Which step is Grandpa doing in the picture?**"),
+ 18: dict(kok="The school garden club wrote a short message on the school website:\n" + G(18) + "\n\n**What is the writer trying to do?**"),
+ 19: dict(kok="Can is going to cook pasta for the first time, so he reads the instructions on the back of the packet.\n\n**According to the packet, how long should Can cook the pasta?**",
+          g=lambda GD, n: afis(GD, n, "HOW TO COOK", [(None, "1. Boil 1 litre of water."), (None, "2. Add the pasta and a pinch of salt."), (None, "3. Cook for 8–10 minutes."), (None, "4. Drain. Heat the sauce for 2 minutes and serve.")],
+                               renk="kirmizi", ust="Pasta · 500 g", ikonlar=["makarna_kase"], kenar="kagit", W=1100, H=760),
+          cizim="Makarna paketi talimatı: 1 litre su kaynat, makarna+tuz, 8–10 dk, süz, sos 2 dk.", uyaran="belge"),
+ 20: dict(kok="An encyclopedia for children compares two popular drinks:\n" + G(20) + "\n\n**Which of the following is correct according to the encyclopedia?**"),
+}
+
+O = {
+ 1: dict(kok="Aunt Leyla keeps her favourite recipe on a card in the kitchen.",
+         g=lambda GD, n: sayfa(GD, n, "My favourite recipe", "Mix a cup of flour, a cup of milk and two eggs. Heat a little butter in a pan. Pour some of the mixture into the pan. Cook each side for one minute. Serve with honey or jam.",
+                               tarih="Aunt Leyla's recipe card", tur="not", W=1100, kenar_ikon="bal_kavanoz"),
+         cizim="Leyla Teyze'nin tarif kartı (krep; ad yazmıyor).", uyaran="belge"),
+ 2: dict(kok="A school science book explains how chocolate is made:\n" + govde("E8.3.R1", "OYSS", 2)),
+ 3: dict(kok="Kerem shares his smoothie recipe with Yusuf in a chat.",
+         g=lambda GD, n: telefon(GD, n, "Kerem", [("sol", "My smoothie recipe: cut a banana and put it in the blender.", "15:20"), ("sol", "Add a glass of milk.", "15:20"), ("sol", "Blend it for one minute. Done!", "15:21"),
+                                                  ("sag", "Didn't your mum say to add honey too?", "15:25")], avatar_ad="kerem", gen=0.94, W=900),
+         cizim="Kerem–Yusuf telefon sohbeti: smoothie adımları, Yusuf bal adımını hatırlatıyor.", uyaran="ekran"),
+ 4: dict(kok="The class wrote a report about a survey: \"In our class survey, most students said they help in the kitchen by setting the table. Fewer students wash the dishes. Only a few students cook.\" The graph shows the survey results.",
+         g=lambda GD, n: cubuk(GD, n, "How do you help in the kitchen?", ["set the table", "wash the dishes", "cook"], [15, 9, 4], 16, 2, ikonlar=["i:catal", "i:musluk_lavabo_acik", "i:corba_kase"], renk="mor"),
+         cizim="Başlıklı grafik: set the table 15, wash dishes 9, cook 4.", uyaran="grafik"),
+ 5: dict(kok="Two texts are from a family cookbook:\nText A: \"Wash the rice. Fry it in butter for two minutes. Add hot water and salt. Cook on low heat for fifteen minutes.\"\nText B: \"Pick ripe tomatoes. Wash and cut them. Boil them, then put them through a sieve. Pour the sauce into jars.\""),
+}
