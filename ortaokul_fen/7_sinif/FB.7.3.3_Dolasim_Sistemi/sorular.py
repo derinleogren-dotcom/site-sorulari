@@ -1,109 +1,909 @@
 KOD="FB.7.3.3"; AD="Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
-import sys,os; sys.path.insert(0,os.path.join(os.path.dirname(__file__),"../../_arac")); from ciz import *
-DS=dolasim_sema;DM=damar_ciz;A=akis
+from ciz import *
+import textwrap
+import matplotlib.patches as mp
+
+# ---------------------------------------------------------------- yardımcı çizimler (yalnız bu kazanım)
+_tw0=textwrap.fill
+def _tw(t,w,**k): return _tw0(t,w,break_long_words=False,break_on_hyphens=False)
+textwrap.fill=_tw
+def akis(adim,renk="#e3f2fd",fs=9,gen=None):
+    """Yatay akış şeması, en çok 6 inç."""
+    n=len(adim)
+    def f(ax):
+        ax.set_xlim(-.1,n*1.0-.1); ax.set_ylim(-.5,.5); ax.axis("off")
+        for i,a in enumerate(adim):
+            ax.text(i*1.0+.35,0,a,ha="center",va="center",fontsize=fs,linespacing=1.15,
+                    bbox=dict(boxstyle="round,pad=.4",fc=renk,ec="#333",lw=1.2))
+            if i<n-1: ax.annotate("",(i+1.0-.02,0),(i+.72,0),arrowprops=dict(arrowstyle="-|>",lw=1.4))
+    return (f,gen or (6.0,1.2))
+
+def tbl(bas,sat,gen=None,w=None,fs=9,maxw=6.0):
+    """Sarmalı tablo: sütun genişliği metne göre, en çok maxw inç."""
+    n=len(bas); rows=[bas]+[[str(c) for c in r] for r in sat]
+    if w is None:
+        w=[max(max(len(l) for l in str(r[j]).split("\n")) for r in rows) for j in range(n)]
+        w=[min(max(x,4),30) for x in w]
+    cw=fs*0.66/72  # inç / karakter
+    while sum(x*cw+.16 for x in w)>maxw:
+        i=w.index(max(w)); w[i]-=1
+    def sar(t,k): return "\n".join(textwrap.fill(p,k) for p in str(t).split("\n"))
+    cells=[[sar(c,w[j]) for j,c in enumerate(r)] for r in rows]
+    lh=[max(c.count("\n")+1 for c in r) for r in cells]
+    W=sum(x*cw+.16 for x in w); lin=fs*1.45/72; H=sum(l*lin+.12 for l in lh)
+    def f(ax):
+        ax.set_xlim(-.04,W+.04); ax.set_ylim(-.04,H+.04); ax.axis("off"); y=H
+        for i,r in enumerate(cells):
+            h=lh[i]*lin+.12; x=0
+            for j,c in enumerate(r):
+                cwj=w[j]*cw+.16
+                ax.add_patch(mp.Rectangle((x,y-h),cwj,h,fc="#dbe8f5" if i==0 else ("white" if i%2 else "#f7f9fb"),ec="#333",lw=1))
+                ax.text(x+cwj/2,y-h/2,c,ha="center",va="center",fontsize=fs,weight="bold" if i==0 else None,linespacing=1.25)
+                x+=cwj
+            y-=h
+    return (f,(W+.1,H+.1))
+def tablo(baslik,satir,gen=None,renk=None): return tbl(baslik,satir)
+def cizgi(x,ys,etik,xl,yl,stil=("-o","-s","-^"),ylim=None,gen=(5.4,3.4),renk=("#1e88e5","#fb8c00","#43a047")):
+    def f(ax):
+        for y,e,s,c in zip(ys,etik,stil,renk): ax.plot(x,y,s,label=e,color=c)
+        hi=max(max(y) for y in ys); ax.set_ylim(*(ylim or (0,hi*1.15)))
+        if len(x)<=12: ax.set_xticks(x)
+        ax.set_xlabel(xl); ax.set_ylabel(yl); ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
+        ax.legend(fontsize=8.5,loc="upper center",bbox_to_anchor=(.5,-.22),ncol=min(len(ys),2),frameon=False)
+    return (f,gen)
+def _kutu(ax,x,y,t,fc="#e3f2fd",ec="#1565c0",fs=9,w=None,stil="round,pad=.35",kalin=False):
+    ax.text(x,y,t if w is None else textwrap.fill(t,w),ha="center",va="center",fontsize=fs,weight="bold" if kalin else None,
+            bbox=dict(boxstyle=stil,fc=fc,ec=ec,lw=1.2),zorder=3)
+def _ok(ax,a,b,et=None,fs=8,c="#444",dy=0):
+    ax.annotate("",b,a,arrowprops=dict(arrowstyle="-|>",lw=1.3,color=c),zorder=2)
+    if et: ax.text((a[0]+b[0])/2,(a[1]+b[1])/2+dy,et,ha="center",va="center",fontsize=fs,style="italic",color="#333",
+                   bbox=dict(fc="white",ec="none",pad=.6),zorder=4)
+
+def agac(ifade):
+    """Tanılayıcı dallanmış ağaç: 7 ifade (BFS sırası), 8 çıkış; 6 inç genişlik."""
+    def f(ax):
+        ax.set_xlim(-.1,12.6); ax.set_ylim(.1,7.9); ax.axis("off")
+        X=[1.35,5.05,8.75]; ys=[[4],[6,2],[7,5,3,1]]; k=0
+        for lv in range(3):
+            for j,y in enumerate(ys[lv]):
+                _kutu(ax,X[lv],y,ifade[k],w=15,fs=9); k+=1
+                hed=[(X[lv+1]-1.35,yy) for yy in ys[lv+1][2*j:2*j+2]] if lv<2 else [(11.55,y+.42),(11.55,y-.42)]
+                for n,((tx,ty),et) in enumerate(zip(hed,("D","Y"))):
+                    a=(X[lv]+1.35,y); ax.annotate("",(tx,ty),a,arrowprops=dict(arrowstyle="-|>",lw=1.1,color="#555"))
+                    ax.text((a[0]+tx)/2,(a[1]+ty)/2+(.22 if et=="D" else -.22),et,ha="center",va="center",fontsize=9,weight="bold",
+                            color="#2e7d32" if et=="D" else "#c62828")
+                    if lv==2: ax.text(tx+.5,ty,str(2*j+n+1),ha="center",va="center",fontsize=9.5,weight="bold",
+                                      bbox=dict(boxstyle="circle,pad=.25",fc="#fff9c4",ec="#555"))
+        ax.text(12.05,7.75,"Çıkış",ha="center",fontsize=9,weight="bold")
+    return (f,(6.0,6.6))
+
+def ekran(arama,sonuc,gen=(6.0,4.0)):
+    """Arama motoru ekranı. sonuc: [(no, adres, başlık, açıklama)]"""
+    def f(ax):
+        ax.set_xlim(0,10); ax.set_ylim(0,10); ax.axis("off")
+        ax.add_patch(mp.FancyBboxPatch((.1,.1),9.8,9.8,boxstyle="round,pad=0,rounding_size=.4",fc="#fafafa",ec="#455a64",lw=2))
+        ax.add_patch(mp.FancyBboxPatch((.6,8.6),8.8,.8,boxstyle="round,pad=0,rounding_size=.35",fc="white",ec="#90a4ae",lw=1.2))
+        ax.text(1.0,9.0,"Ara:  "+arama,va="center",fontsize=9.5,color="#333")
+        n=len(sonuc); h=8.1/n
+        for i,(no,adr,bas,acik) in enumerate(sonuc):
+            y=8.2-i*h
+            ax.text(.55,y-.25,no,fontsize=10,weight="bold",va="top",bbox=dict(boxstyle="circle,pad=.2",fc="#fff9c4",ec="#555"))
+            ax.text(1.3,y-.15,adr,fontsize=8.5,color="#2e7d32",va="top")
+            ax.text(1.3,y-.65,bas,fontsize=9.5,color="#1a237e",weight="bold",va="top")
+            ax.text(1.3,y-1.15,textwrap.fill(acik,68),fontsize=8.5,color="#555",va="top")
+    return (f,gen)
+
+def kartlar(liste,gen=(6.4,2.6),renk=("#fff59d","#ffcc80","#c5e1a5","#b3e5fc","#f8bbd0","#d1c4e9")):
+    """Yapışkan not kartları: liste [(harf, metin)]"""
+    def f(ax):
+        n=len(liste); ax.set_xlim(0,n*3.2); ax.set_ylim(0,3.4); ax.axis("off")
+        for i,(h,t) in enumerate(liste):
+            x=i*3.2+.15
+            ax.add_patch(mp.Rectangle((x,.15),2.9,3.0,fc=renk[i%len(renk)],ec="#795548",lw=1.1))
+            ax.text(x+1.45,2.75,h,ha="center",va="center",fontsize=12,weight="bold")
+            ax.text(x+1.45,1.45,textwrap.fill(t,15),ha="center",va="center",fontsize=9)
+    return (f,gen)
+
+def izgara(hucre,gen=(6.2,4.0),sut=3):
+    """Yapılandırılmış grid: numaralı kutular"""
+    def f(ax):
+        n=len(hucre); sat=(n+sut-1)//sut; ax.set_xlim(0,sut*3.4); ax.set_ylim(0,sat*2.2); ax.axis("off")
+        for i,t in enumerate(hucre):
+            r,c=divmod(i,sut); x=c*3.4; y=(sat-1-r)*2.2
+            ax.add_patch(mp.Rectangle((x+.05,y+.05),3.3,2.1,fc="#f1f8e9" if (r+c)%2==0 else "#e3f2fd",ec="#37474f",lw=1.3))
+            ax.text(x+.3,y+1.9,str(i+1),fontsize=10,weight="bold",va="top",bbox=dict(boxstyle="circle,pad=.18",fc="#fff9c4",ec="#555"))
+            ax.text(x+1.75,y+.95,textwrap.fill(t,17),ha="center",va="center",fontsize=9)
+    return (f,gen)
+
+def takip(gunler,satir,gen=(6.4,2.4)):
+    """Alışkanlık takip çizelgesi: satir [(ad,[1/0...])]"""
+    def f(ax):
+        n=len(gunler); m=len(satir); ax.set_xlim(-4.2,n); ax.set_ylim(-.2,m+1); ax.axis("off")
+        for j,g in enumerate(gunler): ax.text(j+.5,m+.45,g,ha="center",va="center",fontsize=9,weight="bold")
+        for i,(ad,v) in enumerate(satir):
+            y=m-1-i; ax.text(-.15,y+.5,ad,ha="right",va="center",fontsize=9)
+            for j,b in enumerate(v):
+                ax.add_patch(mp.Rectangle((j,y),1,1,fc="#e8f5e9" if b else "#ffebee",ec="#555"))
+                ax.text(j+.5,y+.5,"✓" if b else "✗",ha="center",va="center",fontsize=11,color="#2e7d32" if b else "#c62828",weight="bold")
+    return (f,gen)
+
+def afis_sema(kutu,gen=(6.2,3.6)):
+    """Afiş taslağı: başlık + kutular [(başlık, metin)]"""
+    def f(ax):
+        ax.set_xlim(0,10); ax.set_ylim(0,6.4); ax.axis("off")
+        ax.add_patch(mp.Rectangle((.1,.1),9.8,6.2,fc="#fffde7",ec="#f57f17",lw=2))
+        ax.text(5,5.8,kutu[0],ha="center",va="center",fontsize=11,weight="bold",color="#e65100")
+        n=len(kutu)-1
+        for i,(b,t) in enumerate(kutu[1:]):
+            r,c=divmod(i,2); x=.4+c*4.8; y=3.0-r*2.6+.0
+            ax.add_patch(mp.FancyBboxPatch((x,y+.05),4.4,2.2,boxstyle="round,pad=0,rounding_size=.2",fc="white",ec="#8d6e63",lw=1.1))
+            ax.text(x+2.2,y+1.85,b,ha="center",va="center",fontsize=9.5,weight="bold")
+            ax.text(x+2.2,y+.9,textwrap.fill(t,30),ha="center",va="center",fontsize=8.6)
+    return (f,gen)
+
+def karar_akis(soru1,soru2,son,gen=(6.4,4.2)):
+    def f(ax):
+        ax.set_xlim(0,10.4); ax.set_ylim(-.4,6.6); ax.axis("off")
+        _kutu(ax,5.2,6.1,"Genel ağda bir bilgi bulundu",fc="#e3f2fd")
+        _kutu(ax,5.2,4.7,soru1,w=34,fc="#fff9c4",ec="#f9a825",stil="round4,pad=.45"); _ok(ax,(5.2,5.8),(5.2,5.2))
+        _kutu(ax,1.6,3.0,son[0],w=18,fc="#ffebee",ec="#c62828"); _ok(ax,(3.3,4.4),(2.0,3.4),"Hayır",dy=.18)
+        _kutu(ax,7.0,3.0,soru2,w=26,fc="#fff9c4",ec="#f9a825",stil="round4,pad=.45"); _ok(ax,(6.0,4.3),(6.8,3.5),"Evet",dy=.18)
+        _kutu(ax,4.6,.7,son[1],w=18,fc="#fff3e0",ec="#ef6c00"); _ok(ax,(6.2,2.5),(5.0,1.1),"Hayır",dy=.18)
+        _kutu(ax,8.8,.7,son[2],w=16,fc="#e8f5e9",ec="#2e7d32"); _ok(ax,(7.8,2.5),(8.6,1.1),"Evet",dy=.18)
+    return (f,gen)
+
+def zaman_serit(olay,gen=(6.4,2.0)):
+    """Günlük zaman şeridi: olay [(saat_float, metin, renk)]"""
+    def f(ax):
+        ax.set_xlim(6.5,24.4); ax.set_ylim(-.8,2.0); ax.axis("off")
+        ax.plot([7,24],[0,0],c="#455a64",lw=2)
+        for h in range(7,25,2): ax.plot([h,h],[-.12,.12],c="#455a64"); ax.text(h,-.45,f"{h:02d}.00" if h<24 else "24.00",ha="center",fontsize=8.5)
+        for i,(s,t,c) in enumerate(olay):
+            yy=0.75 if i%2==0 else 1.55
+            ax.plot([s,s],[0,yy*.7],c=c,lw=1.2); ax.plot(s,0,"o",c=c,ms=7)
+            ax.text(s,yy,t,ha="center",va="center",fontsize=8.6,bbox=dict(boxstyle="round,pad=.25",fc="white",ec=c))
+    return (f,gen)
+
+def iki_tabak(t1,t2,b1,b2):
+    def f(ax):
+        ax.set_xlim(-2.6,2.6+5.4); ax.set_ylim(-1.9,1.7); ax.set_aspect("equal"); ax.axis("off")
+        for cx,dil,b in ((0,t1,b1),(5.4,t2,b2)):
+            tot=sum(d[1] for d in dil); a0=90
+            for ad,pay,rn in dil:
+                a1=a0-360*pay/tot; ax.add_patch(mp.Wedge((cx,0),1.25,a1,a0,fc=rn,ec="white",lw=2))
+                m=np.radians((a0+a1)/2); ax.text(cx+.78*np.cos(m),.78*np.sin(m),f"{ad}\n%{pay}",ha="center",va="center",fontsize=8.3)
+                a0=a1
+            ax.add_patch(mp.Circle((cx,0),1.38,fc="none",ec="#9e9e9e",lw=3)); ax.text(cx,1.55,b,ha="center",fontsize=9.5,weight="bold")
+    return (f,(6.2,3.2))
+
+def eslestir(sol,sag,bag,gen=(6.0,2.8)):
+    def f(ax):
+        n=len(sol); ax.set_xlim(-.3,10.3); ax.set_ylim(-.6,n-.3); ax.axis("off")
+        for i,t in enumerate(sol): _kutu(ax,1.4,n-1-i,t,fc="#e3f2fd",fs=9.5)
+        for i,t in enumerate(sag): _kutu(ax,7.5,n-1-i,t,fc="#fce4ec",ec="#ad1457",fs=9)
+        for a,b in bag: ax.plot([2.75,5.0],[n-1-a,n-1-b],c="#333",lw=1.4); ax.plot([2.75,5.0],[n-1-a,n-1-b],"o",c="#333",ms=3)
+    return (f,gen)
+def venn(sol,orta,sag,b1,b2,gen=(6.0,3.6)):
+    def f(ax):
+        ax.set_xlim(-3.7,3.7); ax.set_ylim(-2.2,2.5); ax.set_aspect("equal"); ax.axis("off")
+        ax.add_patch(mp.Circle((-1.0,0),2.0,fc="#bbdefb",ec="#1565c0",alpha=.55,lw=1.5))
+        ax.add_patch(mp.Circle((1.0,0),2.0,fc="#ffcdd2",ec="#c62828",alpha=.55,lw=1.5))
+        ax.text(-1.8,2.2,b1,ha="center",fontsize=9.5,weight="bold"); ax.text(1.8,2.2,b2,ha="center",fontsize=9.5,weight="bold")
+        for xs,L,wd in ((-2.0,sol,13),(0,orta,10),(2.0,sag,13)):
+            for i,t in enumerate(L): ax.text(xs,1.0-.95*i,textwrap.fill(t,wd),ha="center",va="center",fontsize=9)
+    return (f,gen)
+def tarih(olay,gen=(6.2,3.6)):
+    """Bilim tarihi şeridi: olay [(yıl_konumu, üst_etiket, açıklama)]"""
+    def f(ax):
+        ax.set_xlim(1150,1750); ax.set_ylim(-2.7,2.7); ax.axis("off")
+        ax.annotate("",(1745,0),(1160,0),arrowprops=dict(arrowstyle="-|>",lw=2,color="#455a64"))
+        for y in range(1200,1701,100): ax.plot([y,y],[-.1,.1],c="#455a64"); ax.text(y-14,-.28,str(y),ha="center",fontsize=8.5,color="#455a64")
+        for i,(x,b,t) in enumerate(olay):
+            u=-1 if i%2==0 else 1; xt=min(max(x,1265),1640)
+            ax.plot(x,0,"o",ms=9,c="#c62828"); ax.plot([x,xt],[0,.6*u],c="#c62828",lw=1)
+            ax.text(xt,.65*u,b+"\n"+textwrap.fill(t,24),ha="center",va="top" if u<0 else "bottom",fontsize=8.6,bbox=dict(boxstyle="round,pad=.3",fc="#fff8e1",ec="#c62828"))
+    return (f,gen)
+
+_ISARET="Markers are small solid dark-grey geometric symbols (star, triangle, circle, square), each placed beside the object with a thin dark-grey leader line whose end touches it; use each symbol only once."
+_DOL="a simple front-view textbook schematic of the human circulatory system inside a light-grey outline silhouette of a standing, fully clothed child (no body details): a red rounded heart in the chest, two pink lungs on either side of the heart, red vessels branching from the heart to the head, arms, abdomen and legs, and blue vessels returning from these regions to the heart, with thin vessels connecting heart and lungs"
+
 CIZ={
- "G01":DS({"kucuk":"K","buyuk":"L"}),
- "G02":DS(ok_et={1:"1",2:"2",3:"3",4:"4"}),
- "G03":DS({"akciger":"?"}),
- "G04":DS(renkli=False,ok_et={2:"X",4:"Y"}),
- "G05":DM(),
- "G06":DM(("1","2","3"),("kilcal","atar","toplar")),
- "G07":kan_tup(),
- "G08":kan_tup(("X","Y"),yuzde=False),
- "G09":tablo(["Kan bileşeni","Görevi"],[["Alyuvar","Oksijen taşır"],["Akyuvar","Mikroplarla savaşır"],["Kan pulcuğu","?"]],gen=(5,1.4)),
- "G10":tablo(["Damar","Kanı taşıdığı yön"],[["Atardamar","Kalpten organlara"],["Toplardamar","?"],["Kılcal damar","Hücrelerle madde alışverişi"]],gen=(5.6,1.4)),
- "G11":A(["Kalp","Akciğerler","?"],"#fce4ec"),
- "G12":A(["Kalp","Vücut\nhücreleri","Kalp"],"#fff3e0"),
- "G13":cizgi([0,1,2,3,4,5],[[72,110,130,140,100,80]],["Nabız"],"Zaman (dk)","Nabız (atım/dk)"),
- "G14":cubuk(["Dinlenme","Yürüyüş","Koşu"],[70,95,140],"Nabız (atım/dk)",renk=["#a5d6a7","#ffcc80","#ef5350"]),
- "G15":tablo(["Özellik","K damarı","L damarı"],[["Duvar kalınlığı","Kalın, esnek","İnce"],["Kapakçık","Yok","Var"],["Kanı taşıdığı yön","Kalpten","Kalbe"]],gen=(5.6,1.4)),
- "G16":tablo(["Yer","Kandaki oksijen"],[["Akciğerden kalbe gelen kan","Çok"],["Vücuttan kalbe gelen kan","?"]],gen=(5.4,1.2)),
- "G17":cubuk(["Akciğere\ngiderken","Akciğerden\ndönerken"],[40,95],"Kandaki oksijen (göreli)",renk=["#64b5f6","#e57373"],ylim=(0,110)),
- "G18":tablo(["Bilim insanı","Katkısı"],[["İbnü'n Nefîs","?"]],gen=(5,.9)),
- "G19":DM(("K","L"),("atar","kilcal")),
- "G20":tablo(["Rol","Öğrencinin sözü"],[["Ali","\"Kalpten çıkan kanı organlara taşırım.\""],["Ece","\"Mikroplarla savaşırım.\""],["Can","\"Oksijeni taşırım.\""]],gen=(6.4,1.4)),
- "G21":kan_tup(("Sıvı kısım","Hücreler"),(55,45)),
- "G22":A(["Yara\noluşur","?","Kanama\ndurur"],"#ffebee"),
- "G23":cubuk(["Sağlıklı","Enfeksiyonlu"],[7000,15000],"Akyuvar sayısı (1 mm³'te, temsilî)",renk=["#90caf9","#ef9a9a"]),
- "G24":DS({"kalp":"?"}),
- "G25":tablo(["Dolaşım","Başlangıç","Uğradığı yer","Bitiş"],[["Küçük","Kalp","Akciğerler","Kalp"],["Büyük","Kalp","?","Kalp"]],gen=(6,1.2)),
- "G26":DM(("X",),("toplar",)),
- "G27":cizgi([1,2,3,4,5,6,7],[[4.8,4.8,4.7,4.9,4.8,5.6,6.0]],["Alyuvar sayısı"],"Hafta (6. haftadan itibaren dağda)","Milyon/mm³ (temsilî)"),
- "G28":tablo(["Gözlem (model)","Kaydedilen bilgi"],[["Kalp","Yumruk büyüklüğünde, kaslı"],["Atardamar","Kalın ve esnek duvarlı"],["Kılcal damar","?"]],gen=(6,1.4)),
- "G29":DS({"kucuk":"K","buyuk":"L"},renkli=False),
- "G30":tablo(["Damar","Duvar","Kapakçık","Nabız"],[["X","Kalın, esnek","Yok","Var"],["Y","İnce","Var","Yok"],["Z","Tek kat hücre","Yok","Yok"]],gen=(6,1.4)),
- "G31":cizgi([0,1,2,3],[[95,95,40,40]],["Kandaki oksijen (göreli)"],"Yol (0: akciğerden çıkış, 3: kalbe dönüş)","Oksijen"),
- "O1":DS(ok_et={1:"1",2:"2",3:"3",4:"4"}),
- "O2":DM(("K","L","M"),("toplar","kilcal","atar")),
- "O3":kan_tup(("?","?"),yuzde=False),
- "O4":cubuk(["Dinlenme","Merdiven çıkma"],[75,120],"Nabız (atım/dk)",renk=["#a5d6a7","#ef5350"]),
+ "P01":dolasim_sema(renkli=False,et={"akciger":"Akciğerler","vucut":"Vücut hücreleri"},ok_et={1:"K",2:"L",3:"M",4:"N"}),
+ "P02":cubuk(["Bilek\natardamarı","Kol\ntoplardamarı","Ayak\natardamarı","Ayak\ntoplardamarı"],[97,72,96,68],"Kanın oksijen doygunluğu (%)",renk=["#e53935","#1e88e5","#e53935","#1e88e5"],ylim=(0,110)),
+ "P03":damar_ciz(("K","L","M"),("atar","toplar","kilcal")),
+ "P05":kan_tup(("K","L"),(55,45),yuzde=True),
+ "P07":tablo(["Özellik","K damarı","L damarı","M damarı"],
+    [["Duvar yapısı","Çok ince, tek kat hücre","Kalın ve esnek","İnce, içinde kapakçıklar var"],
+     ["Kanın akış yönü","L ile M arasında","Kalpten organlara","Organlardan kalbe"],
+     ["Kan basıncı","Düşük","Yüksek","Düşük"]]),
+ "P08":cizgi(list(range(0,11)),[[80,80,80,110,135,148,150,128,110,100,95]],["Doruk'un nabzı"],"Zaman (dakika)","Nabız (atım/dakika)",ylim=(0,170)),
+ "P10":kartlar([("K","Kan akciğerlerde karbondioksit bırakır, oksijen alır."),("L","Oksijence fakir kan kalpten akciğerlere pompalanır."),
+                ("M","Oksijence zengin kan akciğerlerden kalbe döner."),("N","Vücuttan dönen oksijence fakir kan kalbe ulaşır.")]),
+ "P11":tarih([(1242,"İbnü'n Nefis (13. yüzyıl)","Kanın kalpten akciğerlere gidip kalbe döndüğünü tanımladı ve çizdi."),
+                (1628,"William Harvey (1628)","Kanın kalp tarafından pompalanıp vücutta dolaştığını deneylerle gösterdi."),
+                (1661,"Marcello Malpighi (1661)","Mikroskopla kılcal damarları gözlemledi.")]),
+ "P13":tablo(["Kişi","Alyuvar sayısı","Akyuvar sayısı","Kan pulcuğu sayısı"],
+    [["K","Normal","Normalden yüksek","Normal"],["L","Normalden düşük","Normal","Normal"],["M","Normal","Normal","Normalden düşük"]]),
+ "P15":dolasim_sema(renkli=False,et={"akciger":"Akciğerler","vucut":"Vücut hücreleri"},ok_et={1:"1",2:"2",3:"3",4:"4"}),
+ "P16":cubuk(["Dakikada\n20 sıkma","Dakikada\n40 sıkma","Dakikada\n60 sıkma"],[200,400,600],"Hortumdan akan su (mL/dakika)",renk="#ef5350",ylim=(0,700)),
+ "P18":agac(["Atardamarlar kanı kalpten organlara taşır.","Kılcal damarlarda madde alışverişi olur.","Toplardamar duvarı, atardamar duvarından kalındır.",
+             "Küçük kan dolaşımında kanın oksijen oranı azalır.","Akyuvarlar oksijen taşır.","Plazma kanın sıvı kısmıdır.","Kan pulcukları pıhtılaşmada görev alır."]),
+ "P20":tablo(["Kan bileşeni","Görevi"],
+    [["Plazma","Besin, su, atık madde ve ilaçları taşır."],["Alyuvar","Oksijen taşır."],
+     ["Akyuvar","Kanın pıhtılaşmasını sağlar."],["Kan pulcuğu","Vücuda giren mikroplarla savaşır."]]),
+ "P21":tablo(["Taşınan madde","Kana katıldığı yer","Kandan ayrıldığı yer"],
+    [["Oksijen","Akciğerler","Vücut hücreleri"],["Karbondioksit","Vücut hücreleri","Akciğerler"],
+     ["Besin","İnce bağırsak","Vücut hücreleri"],["Atık madde (üre)","Vücut hücreleri","Böbrekler"]]),
+ "P22":tablo(["Ölçüm","15 saniyede sayılan atım","Hesaplanan nabız (atım/dakika)"],
+    [["1","19","76"],["2","20","80"],["3","18","54"]]),
+ "P24":venn(["Kalp → akciğerler → kalp","Kanın oksijen oranı artar"],["Kalpte başlar, kalpte biter","K"],["Kalp → vücut → kalp","Kanın oksijen oranı azalır"],
+            "Küçük kan dolaşımı","Büyük kan dolaşımı"),
+ "P26":tablo(["Durak","Alyuvarın günlüğü"],
+    [["1. Kalp","Pompalanarak akciğerlere gönderildim."],["2. Akciğerdeki kılcal damarlar","Oksijen aldım, karbondioksit bıraktım."],
+     ["3. Kalp","Yeniden pompalanıp vücuda gönderildim."],["4. Bacak kasındaki kılcal damarlar","Oksijen aldım, karbondioksit bıraktım."],
+     ["5. Kalp","Toplardamarlarla kalbe geri döndüm."]]),
+ "P27":kartlar([("K","Akciğerlerden aldığım oksijeni vücut hücrelerine taşırım."),("L","Vücuda giren mikroplarla savaşırım."),
+                ("M","Yaralanınca kanın pıhtılaşmasına yardım ederim.")],gen=(5.4,2.6)),
+ "P28":cubuk(["Yeni doğan","5 yaş","12 yaş","Yetişkin"],[130,100,85,72],"Ortalama dinlenme nabzı\n(atım/dakika)",renk="#ec407a",ylim=(0,150)),
+ "P29":akis(["İnce\nbağırsak","Kan","Kalp","Atar-\ndamar","K","Kas\nhücresi"],"#fff3e0"),
+ "P30":tablo(["Kan örneği","Oksijen miktarı","Karbondioksit miktarı"],[["X","Yüksek","Düşük"],["Y","Düşük","Yüksek"],["Z","Yüksek","Düşük"]]),
+ "P31":tablo(["Dolaşım yapısı","Benzetme","Gerekçe"],
+    [["Kalp","Pompa istasyonu","Sıvıyı borulara basınçla iter."],["Atardamar","Merkezden mahallelere giden ana boru","Sıvıyı merkezden uzaklara taşır."],
+     ["Kılcal damar","Evlere uzanan ince borular","Sıvı ile kullanıcı arasında alışveriş yapılan yerdir."],["Toplardamar","Su deposu","Kanı uzun süre içinde bekletip saklar."]]),
+ "P32":eslestir(["Kalp","Atardamar","Toplardamar","Kılcal damar"],
+                ["Kanı organlardan kalbe taşır.","Kanı pompalar.","Hücrelerle madde alışverişi yapılır.","Kanı kalpten organlara taşır."],
+                [(0,1),(1,0),(2,3),(3,2)]),
 }
+
+GEM={
+ "P04":("Single scene on a school lab table, front view: a classroom model of blood circulation built from simple materials, no people except two hands. In the centre, a red rubber hand-pump bulb (like a blood-pressure bulb) is being squeezed by one hand. From the RIGHT end of the bulb, a THICK transparent plastic tube filled with red-coloured water goes out, runs to the right and splits into many very thin transparent tubes that wind through a kitchen sponge block on the far right. From the other side of the sponge the thin tubes join into a THINNER transparent tube with darker purplish water, which runs back along the bottom of the table and enters the LEFT end of the bulb, closing the loop. Small dark arrows printed along the tubes show the flow direction: out of the bulb into the thick tube, through the thin tubes in the sponge, back through the thinner tube into the bulb. "+_ISARET+" Place a star at the bulb, a triangle at the thick tube leaving the bulb, a circle at the thinner return tube near the bulb, and a square at the bundle of very thin tubes inside the sponge. No text, letters or numbers.",[]),
+ "P06":("Single scene: a sunny school yard where middle-school students act out blood circulation in a role-play game, seen from slightly above. A long red rope lies on the ground in a big closed loop. Three groups of students wearing coloured vests stand along the rope. Group A: three students in RED vests walk along the rope, each carrying a red ball in both hands. Group B: two students in WHITE vests run toward and catch a student dressed in a green spiky costume who has stepped inside the loop through a gap. Group C: three students in YELLOW vests stand shoulder to shoulder, holding hands to form a wall that closes a gap where the rope has been cut. "+_ISARET+" Place a star at group A, a triangle at group B, and a circle at group C. Do not use the square. No text, letters or numbers.",[]),
+ "P09":("Three equal panels in one row, each a close-up of a middle-school student measuring his or her own pulse while looking at a simple wall clock that has only a second hand and tick marks (no numerals). Panel K: the index and middle fingertips of the right hand are pressed lightly on the inner left wrist, on the thumb side. Panel L: the index and middle fingertips are pressed gently on the side of the neck, just below the jaw. Panel M: the THUMB of the right hand is pressed firmly on the inner left wrist, the other fingers are wrapped behind the wrist. No text, letters or numbers; leave an empty band under the panels.",["K","L","M"]),
+ "P12":("Single textbook schematic, magnified view of a small piece of muscle tissue drawn as a group of rounded pale-pink body cells. On the LEFT edge, a medium-sized red blood vessel enters and branches into a dense network of very thin capillaries that wind between the cells; on the RIGHT side the capillaries join together into a medium-sized blue blood vessel that leaves the picture. The capillaries change colour gradually from red on the left to purple-blue on the right. Small dark arrows inside the vessels show the flow from left to right. "+_ISARET+" Place a star at the red vessel on the left, a triangle at the capillary network in the middle, a circle at the blue vessel on the right, and a square at one of the body cells. No text, letters or numbers.",[]),
+ "P14":("Three equal panels in one row, close-up of the same child's knee, same scale and angle. Panel 1: a fresh small scrape with a few drops of bright red blood. Panel 2: the same scrape covered by a dry dark-red crust (scab); no fresh blood. Panel 3: the scab is gone and the skin is almost healed, only a faint pink mark. No text, letters or numbers; leave an empty band under the panels.",["1. gün","2. gün","7. gün"]),
+ "P17":("Three transparent laboratory tubes lying side by side on a white table, each cut open lengthwise at one end so the inside of the wall is visible, same length. Tube 1: a THICK-walled, stiff-looking rubber tube with a narrow opening, its wall clearly springy. Tube 2: a THIN-walled, soft, slightly flattened plastic tube with a wide opening; inside the cut-open part, several small pocket-like one-way flaps are attached to the inner wall, all pointing in the same direction. Tube 3: an extremely thin, hair-like glass capillary tube with a wall that is barely visible. No text, letters or numbers; leave an empty band under the tubes.",["1. hortum","2. hortum","3. hortum"]),
+ "P19":("Three equal panels in one row, the same 12-year-old girl in plain sports clothes. Panel K: she sits calmly on a sofa reading a book. Panel L: she walks slowly in a park. Panel M: she runs fast on a school running track, sweating. No text, letters or numbers; leave an empty band under the panels.",["K","L","M"]),
+ "P23":("Single image: "+_DOL+". "+_ISARET+" Place a star at the heart, a triangle at one of the lungs, a circle at the red vessels in the lower leg, and a square at the blue vessels in the upper arm. No text, letters or numbers.",[]),
+ "P25":("Two equal panels side by side, close-up of the same person's bare forearm and hand resting palm-up on a clinic table, seen from above, the elbow at the top of the picture and the hand at the bottom. Panel 1: no band; the forearm skin looks normal with faint thin bluish veins. Panel 2: a blue elastic rubber band is tied tightly around the upper part of the forearm just below the elbow; BELOW the band (between the band and the hand) the bluish veins are clearly swollen and raised under the skin; ABOVE the band (toward the elbow) the veins are not swollen. No text, letters or numbers; leave an empty band under the panels.",["1. durum","2. durum"]),
+}
+
 T=[]
 def t(**k): T.append(k)
-t(tip="dolaşım türleri",kalip="görselli",z="kolay",g="G01",k="Görselde insandaki kan dolaşımı gösterilmiştir.\n\n**K ve L ile gösterilen dolaşımlar hangileridir?**",s=["K: Küçük kan dolaşımı, L: Büyük kan dolaşımı","K: Büyük kan dolaşımı, L: Küçük kan dolaşımı","K ve L: Küçük kan dolaşımı","K ve L: Büyük kan dolaşımı"],cel=[None,"Ters.","L vücut.","K akciğer."],coz="Akciğer döngüsü küçük.")
-t(tip="oksijen",kalip="görselli",z="orta",g="G02",k="Görselde kan dolaşımında kanın izlediği yollar 1, 2, 3 ve 4 numaralı oklarla gösterilmiştir. Kırmızı oklar oksijence zengin, mavi oklar oksijence fakir kanı göstermektedir.\n\n**Oksijence zengin kan hangi numaralı yollarda taşınır?**",s=["2 ve 3","1 ve 4","1 ve 2","3 ve 4"],cel=[None,"Fakir.","1 fakir.","4 fakir."],coz="Akciğerden dönen ve vücuda giden.")
-t(tip="dolaşım türleri",kalip="görselli",z="kolay",g="G03",k="Görselde soru işaretiyle gösterilen organda kan oksijen alır ve karbondioksit verir.\n\n**Bu organ hangisidir?**",s=["Akciğerler","Mide","Böbrek","Karaciğer"],cel=[None,"Değil.","Değil.","Değil."],coz="Küçük dolaşım.")
-t(tip="oksijen",kalip="görselli",z="zor",g="G04",k="Görselde X ile akciğerlerden kalbe, Y ile vücut hücrelerinden kalbe gelen kan gösterilmiştir.\n\n**X ve Y'deki kanın oksijen miktarı için hangisi doğrudur?**",s=["X'teki kan Y'dekinden daha çok oksijen taşır.","Y'deki kan X'tekinden daha çok oksijen taşır.","İkisinde oksijen miktarı eşittir.","İkisinde de hiç oksijen yoktur."],cel=[None,"Ters.","Farklı.","Var."],coz="Akciğerden zengin döner.")
-t(tip="damarlar",kalip="görselli",z="kolay",g="G05",k="Görselde üç damarın enine kesiti gösterilmiştir. K'nin duvarı kalın ve esnektir, L'de kapakçık vardır, M ise çok incedir.\n\n**Hücrelerle madde alışverişinin yapıldığı damar hangisidir?**",s=["M","K","L","K ve L"],cel=[None,"Atardamar.","Toplardamar.","Değil."],coz="Kılcal damar.")
-t(tip="damarlar",kalip="görselli",z="orta",g="G06",k="Görselde 1, 2 ve 3 numaralı damarların enine kesitleri verilmiştir.\n\n**Damarların adları sırasıyla hangisidir?**",s=["Kılcal damar, atardamar, toplardamar","Atardamar, kılcal damar, toplardamar","Toplardamar, atardamar, kılcal damar","Kılcal damar, toplardamar, atardamar"],cel=[None,"1 kılcal.","1 kılcal.","2 kalın duvarlı."],coz="İnce; kalın; kapakçıklı.")
-t(tip="kan",kalip="görselli",z="kolay",g="G07",k="Görselde bekletilen bir tüpteki kanın bölümleri gösterilmiştir.\n\n**Kanın en büyük bölümünü oluşturan kısım hangisidir?**",s=["Plazma","Kan hücreleri","Alyuvar","Kan pulcuğu"],cel=[None,"%45.","Hücre.","Hücre."],coz="%55 plazma.")
-t(tip="kan",kalip="görselli",z="orta",g="G08",k="Görselde bekletilen kandaki X ve Y bölümleri gösterilmiştir. Y bölümü kırmızı renktedir ve alyuvar, akyuvar ve kan pulcuklarını içerir.\n\n**X bölümü hangisidir ve görevi nedir?**",s=["Plazma; besin ve atık maddelerin taşınmasını sağlar.","Alyuvar; oksijen taşır.","Akyuvar; mikroplarla savaşır.","Kan pulcuğu; pıhtılaşma sağlar."],cel=[None,"Y'de.","Y'de.","Y'de."],coz="Sıvı kısım.")
-t(tip="kan",kalip="görselli",z="kolay",g="G09",k="Tabloda kan bileşenleri ve görevleri verilmiştir.\n\n**Soru işaretli yere hangisi yazılmalıdır?**",s=["Kanın pıhtılaşmasını sağlar.","Oksijen taşır.","Mikroplarla savaşır.","Besin sindirir."],cel=[None,"Alyuvar.","Akyuvar.","Değil."],coz="Pıhtılaşma.")
-t(tip="damarlar",kalip="görselli",z="kolay",g="G10",k="Tabloda damarlar ve kanı taşıdıkları yönler verilmiştir.\n\n**Soru işaretli yere hangisi yazılmalıdır?**",s=["Organlardan kalbe","Kalpten organlara","Yalnızca akciğerlere","Kalpten mideye"],cel=[None,"Atardamar.","Eksik.","Değil."],coz="Toplardamar kalbe getirir.")
-t(tip="dolaşım türleri",kalip="görselli",z="kolay",g="G11",k="Şemada küçük kan dolaşımının yolu verilmiştir.\n\n**Soru işaretli kutuya hangisi yazılmalıdır?**",s=["Kalp","Vücut hücreleri","Böbrek","Beyin"],cel=[None,"Büyük dolaşım.","Değil.","Değil."],coz="Kalpte biter.")
-t(tip="dolaşım türleri",kalip="görselli",z="orta",g="G12",k="Şemada bir kan dolaşımı yolu verilmiştir.\n\n**Bu dolaşımla ilgili hangisi doğrudur?**",s=["Büyük kan dolaşımıdır; vücut hücrelerine oksijen ve besin götürülür.","Küçük kan dolaşımıdır; kan oksijen kazanır.","Yalnızca akciğerlerde gerçekleşir.","Kanın oksijen miktarı artar."],cel=[None,"Akciğer yok.","Değil.","Azalır."],coz="Vücut döngüsü.")
-t(tip="kalp",kalip="grafikli",z="orta",g="G13",k="Grafikte bir öğrencinin egzersiz öncesi, sırası ve sonrasında ölçtüğü nabız değerleri verilmiştir. Öğrenci 0. dakikada koşmaya başlamış, 3. dakikada durmuştur.\n\n**Grafiğe göre hangisi söylenebilir?**",s=["Egzersizde kalp daha hızlı çalışır, dinlenince nabız düşer.","Egzersiz nabzı düşürür.","Nabız hiç değişmez.","Durduktan sonra nabız artmaya devam eder."],cel=[None,"Ters.","Değişir.","Düşer."],coz="Hareketle artar.")
-t(tip="kalp",kalip="grafikli",z="kolay",g="G14",k="Grafikte bir öğrencinin farklı etkinliklerdeki nabız değerleri verilmiştir.\n\n**Koşu sırasında nabzın yükselmesinin nedeni hangisidir?**",s=["Hücrelerin daha çok oksijen ve besine ihtiyaç duyması","Kalbin durması","Kanın azalması","Akciğerlerin çalışmaması"],cel=[None,"Durmaz.","Azalmaz.","Çalışır."],coz="İhtiyaç artar.")
-t(tip="damarlar",kalip="görselli",z="orta",g="G15",k="Tabloda iki damarın özellikleri karşılaştırılmıştır.\n\n**K ve L damarları hangileridir?**",s=["K: Atardamar, L: Toplardamar","K: Toplardamar, L: Atardamar","K: Kılcal damar, L: Atardamar","K: Toplardamar, L: Kılcal damar"],cel=[None,"Ters.","Kalın değil.","Ters."],coz="Kalın, kalpten: atar.")
-t(tip="oksijen",kalip="görselli",z="kolay",g="G16",k="Tabloda kalbe gelen kanın oksijen durumu verilmiştir.\n\n**Soru işaretli yere hangisi yazılmalıdır?**",s=["Az","Çok","Hiç değişmez","Akciğerdekiyle aynı"],cel=[None,"Hücreler kullandı.","Değişir.","Farklı."],coz="Büyük dolaşımda azalır.")
-t(tip="oksijen",kalip="grafikli",z="orta",g="G17",k="Grafikte küçük kan dolaşımında kanın akciğere giderken ve akciğerden dönerken taşıdığı oksijen miktarları göreli olarak verilmiştir.\n\n**Grafiğe göre hangisi doğrudur?**",s=["Küçük kan dolaşımında kanın oksijen miktarı artar.","Küçük kan dolaşımında kanın oksijen miktarı azalır.","Akciğerde oksijen alışverişi olmaz.","Akciğere giden kan oksijence zengindir."],cel=[None,"Ters.","Olur.","Fakirdir."],coz="40 → 95.")
-t(tip="tarih",kalip="görselli",z="kolay",g="G18",k="Tabloda dolaşım sistemi alanında çalışmış bir bilim insanı verilmiştir.\n\n**Soru işaretli yere hangisi yazılmalıdır?**",s=["Küçük kan dolaşımını ilk kez keşfetmiş ve anatomik çizimini yapmıştır.","Teleskobu icat etmiştir.","Yer çekimini bulmuştur.","Kan gruplarını keşfetmiştir."],cel=[None,"Galileo.","Newton.","Değil."],coz="İbnü'n Nefîs.")
-t(tip="damarlar",kalip="öncüllü",z="zor",g="G19",k="Görselde K ve L damarlarının enine kesitleri verilmiştir.\n\nI. K'de nabız hissedilebilir.\nII. L'nin duvarı çok ince olduğundan madde alışverişi yapılır.\nIII. K, kanı organlardan kalbe taşır.\n\n**İfadelerden hangileri doğrudur?**",s=["I ve II","Yalnız I","I ve III","I, II ve III"],cel=[None,"II de.","III yanlış.","III yanlış."],coz="Atardamar kalpten götürür.")
-t(tip="rol oynama",kalip="görselli",z="orta",g="G20",k="Rol oynama etkinliğinde öğrenciler dolaşım sistemindeki yapıları canlandırmıştır.\n\n**Ali, Ece ve Can'ın canlandırdığı yapılar sırasıyla hangileridir?**",s=["Atardamar, akyuvar, alyuvar","Toplardamar, alyuvar, akyuvar","Kılcal damar, kan pulcuğu, plazma","Kalp, akyuvar, kan pulcuğu"],cel=[None,"Karışık.","Uymaz.","Uymaz."],coz="Görevlerden.")
-t(tip="kan",kalip="öncüllü",z="zor",g="G21",k="Görselde bekletilen kanın sıvı kısmı ve hücreleri gösterilmiştir.\n\nI. Sıvı kısım plazmadır.\nII. Besinler ve atık maddeler plazma ile taşınır.\nIII. Oksijenin büyük kısmı akyuvarlarla taşınır.\n\n**İfadelerden hangileri doğrudur?**",s=["I ve II","Yalnız I","I ve III","I, II ve III"],cel=[None,"II de.","III yanlış.","III yanlış."],coz="Oksijen alyuvarla.")
-t(tip="kan",kalip="görselli",z="orta",g="G22",k="Şemada yaralanma sonrası gerçekleşen bir süreç verilmiştir.\n\n**Soru işaretli kutuya hangisi yazılmalıdır?**",s=["Kan pulcukları pıhtılaşmayı başlatır.","Alyuvarlar mikroplarla savaşır.","Plazma oksijen taşır.","Akyuvarlar kanı pompalar."],cel=[None,"Akyuvar.","Alyuvar.","Kalp."],coz="Pıhtı.")
-t(tip="kan",kalip="grafikli",z="zor",g="G23",k="Grafikte sağlıklı bir kişi ile vücuduna mikrop girmiş bir kişinin kanındaki akyuvar sayıları temsilî olarak verilmiştir.\n\n**Bu farkın nedeni hangisidir?**",s=["Vücut mikroplarla savaşmak için daha çok akyuvar üretmiştir.","Akyuvarlar oksijen taşımak için artmıştır.","Akyuvarlar pıhtılaşma için artmıştır.","Enfeksiyon akyuvar sayısını azaltır."],cel=[None,"Alyuvar.","Pulcuk.","Ters."],coz="Savunma.")
-t(tip="kalp",kalip="görselli",z="kolay",g="G24",k="Görselde soru işaretiyle gösterilen organ, kanı damarlara pompalayan kaslı bir organdır.\n\n**Bu organ hangisidir?**",s=["Kalp","Akciğer","Mide","Böbrek"],cel=[None,"Değil.","Değil.","Değil."],coz="Kalp.")
-t(tip="dolaşım türleri",kalip="görselli",z="orta",g="G25",k="Tabloda küçük ve büyük kan dolaşımlarının yolları verilmiştir.\n\n**Soru işaretli yere hangisi yazılmalıdır?**",s=["Vücut hücreleri (organlar)","Akciğerler","Kalp","Yalnızca beyin"],cel=[None,"Küçük.","Başlangıç.","Eksik."],coz="Tüm vücut.")
-t(tip="damarlar",kalip="görselli",z="orta",g="G26",k="Görselde enine kesiti verilen X damarının içinde kanın geri akmasını önleyen kapakçıklar bulunmaktadır.\n\n**X damarı için hangisi doğrudur?**",s=["Kanı organlardan kalbe taşıyan toplardamardır.","Kanı kalpten organlara taşıyan atardamardır.","Madde alışverişi yapan kılcal damardır.","Kanı pompalayan kalptir."],cel=[None,"Kapakçık yok.","Kalın değil.","Organ."],coz="Toplardamar.")
-t(tip="kan",kalip="grafikli",z="zor",g="G27",k="Grafikte bir sporcunun kanındaki alyuvar sayısının haftalara göre değişimi temsilî olarak verilmiştir. Sporcu 6. haftadan itibaren oksijenin az olduğu yüksek bir dağda kamp yapmıştır.\n\n**Alyuvar sayısının artmasının nedeni hangisidir?**",s=["Az oksijenli ortamda vücut daha çok oksijen taşıyabilmek için alyuvar sayısını artırmıştır.","Dağda mikrop çok olduğu için alyuvarlar artmıştır.","Pıhtılaşma için alyuvarlar artmıştır.","Alyuvarlar besin taşımak için artmıştır."],cel=[None,"Akyuvar.","Pulcuk.","Plazma."],coz="Oksijen taşıma.")
-t(tip="model gözlem",kalip="görselli",z="orta",g="G28",k="Bir öğrenci dolaşım sistemi modelini inceleyerek gözlemlerini tabloya kaydetmiştir.\n\n**Soru işaretli yere hangisi yazılmalıdır?**",s=["Çok ince duvarlı, atar ve toplardamarlar arasında ağ oluşturur","Kapakçıklı ve kalbe kan getirir","Kalın duvarlı ve esnek","Kanı pompalar"],cel=[None,"Toplardamar.","Atardamar.","Kalp."],coz="Kılcal damar.")
-t(tip="kalp",kalip="bağlam",z="kolay",g=None,k="Kalp, hayatımız boyunca durmadan çalışan kaslı bir organdır.\n\n**Kalbin görevi hangisidir?**",s=["Kanı damarlar aracılığıyla vücuda pompalamak","Besinleri sindirmek","Oksijeni havadan almak","İdrarı oluşturmak"],cel=[None,"Sindirim.","Solunum.","Boşaltım."],coz="Pompa.")
-t(tip="damarlar",kalip="bağlam",z="orta",g=None,k="Bir öğrenci bileğine parmaklarını koyduğunda düzenli vuruşlar hissetmektedir.\n\n**Öğrencinin hissettiği bu vuruşlar hangi damarla ilgilidir ve neyi gösterir?**",s=["Atardamar; kalbin kasılmasıyla oluşan nabzı gösterir.","Toplardamar; kanın kalbe dönüşünü gösterir.","Kılcal damar; madde alışverişini gösterir.","Toplardamar; kapakçıkların açılmasını gösterir."],cel=[None,"Nabız yok.","Hissedilmez.","Nabız yok."],coz="Nabız atardamarda.")
-t(tip="kan",kalip="bağlam",z="orta",g=None,k="Kansızlık (anemi) yaşayan kişilerde halsizlik ve çabuk yorulma görülür; bu kişilerin kanında alyuvar sayısı azdır.\n\n**Bu belirtilerin nedeni hangisidir?**",s=["Hücrelere yeterince oksijen taşınamaması","Mikroplarla savaşılamaması","Kanın pıhtılaşmaması","Besinlerin sindirilmemesi"],cel=[None,"Akyuvar.","Pulcuk.","Sindirim."],coz="Alyuvar oksijen taşır.")
-t(tip="oksijen",kalip="uzun şıklı",z="zor",g=None,k="Büyük ve küçük kan dolaşımlarında kanın oksijen miktarı değişir.\n\n**Hangisi doğrudur?**",s=["Küçük dolaşımda kan akciğerlerde oksijen alır; büyük dolaşımda hücrelere oksijen verir ve oksijeni azalır.","Küçük dolaşımda kanın oksijeni azalır; büyük dolaşımda artar.","İki dolaşımda da kanın oksijeni artar.","İki dolaşımda da oksijen miktarı değişmez."],cel=[None,"Ters.","Yanlış.","Değişir."],coz="Artış ve azalış.")
-t(tip="damarlar",kalip="uzun şıklı",z="orta",g=None,k="Damar çeşitleri karşılaştırılmaktadır.\n\n**Hangisi doğrudur?**",s=["Atardamarlar kanı kalpten götürür; toplardamarlar kalbe getirir; kılcal damarlarda madde alışverişi olur.","Toplardamarlar kanı kalpten götürür.","Kılcal damarların duvarı en kalındır.","Atardamarlarda madde alışverişi yapılır."],cel=[None,"Ters.","En ince.","Kılcal."],coz="Görevler.")
-t(tip="dolaşım türleri",kalip="öncüllü",z="orta",g=None,k="Kan dolaşımı ile ilgili şu ifadeler veriliyor:\n\nI. Küçük kan dolaşımı kalpte başlar ve kalpte biter.\nII. Büyük kan dolaşımında kan vücut hücrelerine gider.\nIII. Küçük kan dolaşımında kan böbreklere gider.\n\n**İfadelerden hangileri doğrudur?**",s=["I ve II","Yalnız I","I ve III","I, II ve III"],cel=[None,"II de.","III yanlış.","III yanlış."],coz="Küçük dolaşım akciğere.")
-t(tip="kan",kalip="bağlam",z="kolay",g=None,k="Elini kesen bir çocuğun yarasındaki kanama kısa süre sonra durmuştur.\n\n**Kanamanın durmasını sağlayan kan bileşeni hangisidir?**",s=["Kan pulcukları","Alyuvarlar","Akyuvarlar","Plazma"],cel=[None,"Oksijen.","Savunma.","Taşıma."],coz="Pıhtılaşma.")
-t(tip="tarih",kalip="bağlam",z="orta",g=None,k="13. yüzyılda yaşamış bir bilim insanı, kanın kalpten akciğere gidip tekrar kalbe döndüğünü açıklamış ve bunun anatomik çizimini yapmıştır.\n\n**Bu bilim insanı ve keşfettiği dolaşım hangisidir?**",s=["İbnü'n Nefîs; küçük kan dolaşımı","İbnü'n Nefîs; büyük kan dolaşımı","İbn-i Sina; sindirim sistemi","Galileo; güneş sistemi"],cel=[None,"Akciğer küçük.","Değil.","Değil."],coz="İbnü'n Nefîs.")
-t(tip="model gözlem",kalip="bağlam",z="kolay",g=None,k="Öğrenciler steteskopla arkadaşlarının kalp sesini dinlemiştir.\n\n**Bu etkinlikle öğrencilerin en çok hangi organa odaklanması amaçlanmıştır?**",s=["Kalp","Mide","Böbrek","Karaciğer"],cel=[None,"Değil.","Değil.","Değil."],coz="Kalp sesi.")
-t(tip="kalp",kalip="uzun şıklı",z="zor",g=None,k="Düzenli spor yapan bir sporcunun dinlenme nabzı, spor yapmayan birine göre daha düşüktür.\n\n**Bunun en olası açıklaması hangisidir?**",s=["Kalp kası güçlendiği için her atımda daha çok kan pompalar, bu yüzden daha az atım yeterli olur.","Sporcunun kalbi daha az kan pompalar.","Sporcunun vücudu oksijene ihtiyaç duymaz.","Sporcunun kanı hiç dolaşmaz."],cel=[None,"Ters.","Duyar.","Dolaşır."],coz="Güçlü kalp.")
-t(tip="kan",kalip="uzun şıklı",z="orta",g=None,k="Kan, vücutta pek çok maddenin taşınmasını sağlar.\n\n**Kanın bileşenleri ve görevleri hangisinde doğru eşleştirilmiştir?**",s=["Alyuvar: oksijen taşıma; akyuvar: savunma; kan pulcuğu: pıhtılaşma; plazma: madde taşıma","Alyuvar: savunma; akyuvar: oksijen taşıma; kan pulcuğu: madde taşıma; plazma: pıhtılaşma","Alyuvar: pıhtılaşma; akyuvar: madde taşıma; kan pulcuğu: savunma; plazma: oksijen","Hepsi yalnızca oksijen taşır."],cel=[None,"Karışık.","Karışık.","Yanlış."],coz="Doğru eşleşme.")
-t(tip="damarlar",kalip="bağlam",z="zor",g=None,k="Kılcal damarların duvarı tek kat hücreden oluşur ve vücudun her yerinde ağ şeklinde bulunur.\n\n**Bu yapının dolaşım sistemine katkısı hangisidir?**",s=["Kan ile hücreler arasında madde alışverişini kolaylaştırır.","Kanın geri akmasını önler.","Kanı pompalar.","Nabız oluşturur."],cel=[None,"Toplardamar.","Kalp.","Atardamar."],coz="İnce duvar.")
-t(tip="rol oynama",kalip="bağlam",z="kolay",g=None,k="Rol oynama etkinliğinde bir öğrenci \"Ben vücuda giren mikroplarla savaşırım.\" demiştir.\n\n**Öğrencinin canlandırdığı yapı hangisidir?**",s=["Akyuvar","Alyuvar","Kan pulcuğu","Plazma"],cel=[None,"Oksijen.","Pıhtı.","Taşıma."],coz="Savunma.")
-t(tip="oksijen",kalip="bağlam",z="orta",g=None,k="Kas hücrelerine ulaşan kan, oksijenini hücrelere verip karbondioksit alır.\n\n**Bu olay hangi damarlarda ve hangi dolaşımda gerçekleşir?**",s=["Kılcal damarlarda, büyük kan dolaşımında","Atardamarlarda, küçük kan dolaşımında","Toplardamarlarda, küçük kan dolaşımında","Kalpte, küçük kan dolaşımında"],cel=[None,"Değil.","Değil.","Değil."],coz="Hücre düzeyi.")
-t(tip="model gözlem",kalip="öncüllü",z="orta",g=None,k="Kalp modelini inceleyen bir öğrenci şu notları almıştır:\n\nI. Kalp kaslı bir organdır.\nII. Kalp, göğüs boşluğunda iki akciğer arasında yer alır.\nIII. Kalp besinleri sindirir.\n\n**Notlardan hangileri doğrudur?**",s=["I ve II","Yalnız I","I ve III","I, II ve III"],cel=[None,"II de.","III yanlış.","III yanlış."],coz="Sindirim yapmaz.")
-t(tip="dolaşım türleri",kalip="bağlam",z="orta",g=None,k="Dolaşım sisteminin görevi vücuttaki maddelerin taşınmasıdır.\n\n**Hangisi dolaşım sisteminin taşıdığı maddelerden biri değildir?**",s=["Çiğnenmemiş besin lokması","Oksijen","Karbondioksit","Sindirilmiş besin"],cel=[None,"Taşır.","Taşır.","Taşır."],coz="Lokma sindirim kanalında.")
-t(tip="dolaşım türleri",kalip="görselli",z="zor",g="G29",k="Görselde renkler kaldırılarak K ve L dolaşımları gösterilmiştir.\n\n**K ve L dolaşımlarıyla ilgili hangisi doğrudur?**",s=["K'de kan oksijen kazanır, L'de hücrelere oksijen bırakır.","K'de kan hücrelere oksijen bırakır, L'de oksijen kazanır.","K ve L'de kan yalnızca oksijen kazanır.","K ve L'de kanın oksijen miktarı değişmez."],cel=[None,"Ters.","L'de azalır.","Değişir."],coz="Akciğer ve vücut.")
-t(tip="damarlar",kalip="görselli",z="zor",g="G30",k="Tabloda X, Y ve Z damarlarının bazı özellikleri verilmiştir.\n\n**Hangisi doğrudur?**",s=["X atardamar, Y toplardamar, Z kılcal damardır.","X toplardamar, Y atardamar, Z kılcal damardır.","X kılcal damar, Y toplardamar, Z atardamardır.","X ve Y kılcal damardır."],cel=[None,"Ters.","Karışık.","Değil."],coz="Özelliklerden.")
-t(tip="oksijen",kalip="grafikli",z="zor",g="G31",k="Grafikte kanın akciğerden çıkıp vücudu dolaştıktan sonra kalbe dönmesine kadar oksijen miktarının değişimi temsilî olarak verilmiştir.\n\n**Oksijen miktarının azaldığı aralıkta kan hangi damarlardan geçmektedir?**",s=["Kılcal damarlar","Yalnızca atardamarlar","Yalnızca toplardamarlar","Kalbin içi"],cel=[None,"Alışveriş yok.","Alışveriş yok.","Değil."],coz="Alışveriş kılcalda.")
-t(tip="kalp",kalip="bağlam",z="orta",g=None,k="Uyku sırasında bir kişinin nabzı gündüze göre daha düşüktür.\n\n**Bunun nedeni hangisidir?**",s=["Uykuda hücrelerin oksijen ve besin ihtiyacının azalması","Uykuda kalbin tamamen durması","Uykuda kanın azalması","Uykuda akciğerlerin çalışmaması"],cel=[None,"Durmaz.","Azalmaz.","Çalışır."],coz="İhtiyaç azalır.")
-t(tip="dolaşım türleri",kalip="uzun şıklı",z="zor",g=None,k="Bir öğrenci \"Kan akciğerlere oksijen bırakmak için gider.\" diyor.\n\n**Öğrencinin hatasını düzelten ifade hangisidir?**",s=["Kan akciğerlerde karbondioksit bırakıp oksijen almak için gider.","Kan akciğerlerde besin almak için gider.","Kan akciğerlere hiç gitmez.","Kan akciğerlerde sindirim yapar."],cel=[None,"Besin bağırsakta.","Gider.","Değil."],coz="Gaz alışverişi.")
-t(tip="model gözlem",kalip="bağlam",z="orta",g=None,k="Öğrenciler kalp maketini inceledikten sonra gözlemlerini bir tabloya kaydedecektir.\n\n**Bilimsel kayıt için en uygun bilgi hangisidir?**",s=["Kalbin kaslı yapıda ve yaklaşık yumruk büyüklüğünde olduğu","Kalbin en sevdiği renk","Maketin fiyatı","Maketi kimin getirdiği"],cel=[None,"İlgisiz.","İlgisiz.","İlgisiz."],coz="Gözlenen özellik.")
+
+t(tip="yapı-görev ilişkisi",kalip="görselli",z="orta",g="P01",
+  k="Fen öğretmeni, kanın kalp, akciğerler ve vücut hücreleri arasındaki yolunu renksiz bir şema olarak tahtaya çizdi; okların yönü kanın akış yönünü gösteriyor.\n\n**Şemadaki yollardan hangilerinde oksijence zengin kan taşınır?**",
+  s=["L ve M","K ve L","K ve N","M ve N"],
+  cel=[None,"K yolu kalpten akciğerlere gider; bu yoldaki kan vücuttan dönmüştür, oksijence fakirdir.",
+       "K ve N yollarındaki kan vücut hücrelerine oksijen bırakmış kandır; ikisi de oksijence fakirdir.",
+       "N yolu vücut hücrelerinden kalbe döner; kan hücrelere oksijen bıraktığı için oksijence fakirdir."],
+  coz="Kan akciğerlerde oksijen alır; bu nedenle akciğerlerden kalbe dönen L yolundaki kan oksijence zengindir. Kalp bu kanı M yoluyla vücut hücrelerine pompalar. K yolunda vücuttan dönen kan akciğerlere gider, N yolunda ise oksijenini hücrelere bırakmış kan kalbe döner. 'M ve N' çeldiricisi, vücut tarafındaki bütün yolların aynı kanı taşıdığını sanan öğrenciyi yakalar.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P02",
+  k="Bir hastanede hekim, aynı kişinin farklı damarlarından alınan kan örneklerinde oksijen doygunluğunu ölçtürdü. Doygunluk, kanın taşıyabileceği en fazla oksijenin yüzde kaçını taşıdığını gösterir.\n\n**Ölçüm grafiğine göre yapılabilecek en uygun açıklama hangisidir?**",
+  s=["Toplardamar kanında oksijen daha azdır; kan dokulardan geçerken hücrelere oksijen bırakmıştır.",
+     "Atardamarlar oksijeni kendileri üretip kana kattıkları için değerleri yüksektir.",
+     "Ayaktaki kan kalpten uzak olduğu için hiç oksijen taşımamaktadır.",
+     "Toplardamarlarda kan kalpten organlara doğru aktığı için oksijeni azdır."],
+  cel=[None,"Damarlar oksijen üretmez; kan oksijeni akciğerlerden alır.",
+       "Ayak toplardamarında bile doygunluk %68'dir; kan oksijen taşımaya devam etmektedir.",
+       "Toplardamarlar kanı organlardan kalbe getirir; akış yönü ters verilmiştir."],
+  coz="Grafikte atardamar örnekleri %96-97, toplardamar örnekleri %68-72 doygunluktadır. Atardamarlar kalpten organlara oksijence zengin kan taşır; kan kılcal damarlarda hücrelere oksijen bırakır ve toplardamarlarla kalbe döner. Bu nedenle toplardamar kanında oksijen azalmıştır; 'kalpten uzak olduğu için hiç oksijen yok' çeldiricisi grafikteki değeri gözden kaçırır.")
+
+t(tip="yapı-görev ilişkisi",kalip="görselli",z="kolay",g="P03",
+  k="Bir biyoloji kitabında üç damar türünün enine kesiti aynı ölçekte çizilmiştir.\n\n**Kan ile vücut hücreleri arasındaki madde alışverişinin gerçekleştiği damar hangi harfle gösterilmiştir?**",
+  s=["M","K","L","K ve L"],
+  cel=[None,"K'nin duvarı kalın ve kaslıdır; bu atardamardır ve kanı kalpten organlara taşır, madde alışverişi yapmaz.",
+       "L geniş ama ince duvarlı toplardamardır; kanı kalbe taşır.",
+       "Atardamar ve toplardamarın duvarları madde alışverişine uygun değildir."],
+  coz="Çizimde M en küçük çaplı ve çok ince duvarlı damardır; bu kılcal damardır. Kılcal damarların duvarı tek kat hücreden oluştuğu için oksijen, besin ve atık maddeler kan ile hücreler arasında buradan geçer. K kalın ve esnek duvarlı atardamar, L ince duvarlı ve geniş boşluklu toplardamardır.")
+
+t(tip="model-benzetme",kalip="görselli",z="orta",g="P04",
+  k="Fen kulübündeki öğrenciler, dolaşım sistemini puar, hortumlar ve sünger kullanarak modelledi. Puar sıkıldıkça hortumlardaki boyalı su oklar yönünde hareket ediyor.\n\n**Bu modelde kalbi ve kanı kalbe geri getiren damarı temsil eden parçalar sırasıyla hangi işaretlerle gösterilmiştir?**",
+  s=["Yıldız - Daire","Yıldız - Üçgen","Kare - Daire","Üçgen - Kare"],
+  cel=[None,"Üçgen, puardan çıkan kalın hortumdur; sıvıyı kalpten uzaklaştırdığı için atardamarı temsil eder.",
+       "Kare, süngerin içindeki çok ince hortumlardır; bunlar kılcal damarları temsil eder, kalbi değil.",
+       "Üçgen atardamarı, kare kılcal damarları temsil eder; kalp puardır."],
+  coz="Modelde sıvıyı iterek dolaştıran puar (yıldız) kalbi temsil eder. Oklara göre sıvı puardan kalın hortuma (üçgen, atardamar), oradan süngerdeki ince hortumlara (kare, kılcal damarlar) geçer ve daha ince duvarlı dönüş hortumuyla (daire) puara geri gelir. Kanı organlardan kalbe getiren damar toplardamar olduğundan cevap 'Yıldız - Daire'dir.")
+
+t(tip="yapı-görev ilişkisi",kalip="görselli",z="kolay",g="P05",
+  k="Hastane laboratuvarında bir kan örneği, ağır bileşenlerini dibe çöktüren bir cihazda döndürüldü. Tüpteki kan iki katmana ayrıldı ve katmanların tüp içindeki yaklaşık payları yazıldı.\n\n**Tüpte K ile gösterilen katmanın adı ve görevi hangi seçenekte doğru verilmiştir?**",
+  s=["Plazma; besin, su ve atık maddeleri taşır.","Alyuvarlar; oksijen taşır.",
+     "Plazma; mikroplarla savaşır.","Kan pulcukları; kanın pıhtılaşmasını sağlar."],
+  cel=[None,"Alyuvarlar ağır hücrelerdir; tüpün altında, L katmanında bulunur.",
+       "Katman doğru adlandırılmış ama görev yanlıştır; mikroplarla akyuvarlar savaşır.",
+       "Kan pulcukları hücre parçalarıdır; tüpün üstündeki sıvı katmanı oluşturmaz."],
+  coz="Döndürülen kan örneğinde kan hücreleri ağır olduğu için dibe çöker (L, yaklaşık %45); üstte kalan sarımsı sıvı (K, yaklaşık %55) plazmadır. Plazma suyun yanında besinleri, atık maddeleri ve ilaçları taşır; kan hücreleri de plazma içinde taşınır. 'Plazma; mikroplarla savaşır' çeldiricisi katmanı doğru adlandırıp görevi akyuvarlarla karıştırır.")
+
+t(tip="model-benzetme",kalip="görselli",z="kolay",g="P06",
+  k="Beden eğitimi ve fen öğretmenleri birlikte okul bahçesinde 'kan hücreleri' rol oyunu düzenledi. Yere serilen ip damarları, renkli yelekli öğrenci grupları kan hücrelerini canlandırıyor.\n\n**Rol oyununda kan pulcuklarını canlandıran öğrenci grubu hangi işaretle gösterilmiştir?**",
+  s=["Daire","Yıldız","Üçgen","Yıldız ve daire"],
+  cel=[None,"Yıldızlı grup kırmızı topları taşıyarak dolaşmaktadır; oksijen taşıyan alyuvarları canlandırır.",
+       "Üçgenli grup yeşil kostümlü 'mikrobu' yakalamaktadır; mikroplarla savaşan akyuvarları canlandırır.",
+       "Yıldızlı grup alyuvarları canlandırır; kan pulcukları yalnız ipteki kesik yeri kapatan gruptur."],
+  coz="Kan pulcukları, damar zarar gördüğünde kanın pıhtılaşmasını sağlayarak kan kaybını önler. Rol oyununda daire ile gösterilen sarı yelekli öğrenciler, ipin kesildiği yeri el ele tutuşarak kapatmaktadır; bu, yaralanan damarın pıhtıyla kapatılmasını canlandırır. Yıldızlı grup oksijen taşıyan alyuvarları, üçgenli grup mikroplarla savaşan akyuvarları temsil eder.")
+
+t(tip="sınıflandırma",kalip="görselli",z="orta",g="P07",
+  k="Elçin, ders kitabından üç damar türünün özelliklerini bir tabloya aktardı ancak damarların adlarını yazmayı unuttu.\n\n**Tablodaki K, L ve M damarları sırasıyla hangileridir?**",
+  s=["Kılcal damar - Atardamar - Toplardamar","Atardamar - Kılcal damar - Toplardamar",
+     "Kılcal damar - Toplardamar - Atardamar","Toplardamar - Atardamar - Kılcal damar"],
+  cel=[None,"K'nin duvarı tek kat hücredir ve atar ile toplardamar arasında yer alır; bu kılcal damardır.",
+       "L kanı kalpten organlara taşır ve basıncı yüksektir; bu atardamardır, toplardamar değildir.",
+       "K tek kat hücreli duvara sahiptir; toplardamarın duvarı birden çok katmanlıdır ve kapakçıklıdır."],
+  coz="Tabloda K'nin duvarı tek kat hücrelidir ve L ile M arasında bulunur; bu kılcal damardır. L kalın ve esnek duvarlıdır, kanı kalpten organlara yüksek basınçla taşır; bu atardamardır. M ince duvarlı ve kapakçıklıdır, kanı organlardan kalbe getirir; bu toplardamardır.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P08",
+  k="Doruk, nabzını ölçen bir saat takarak önce 2 dakika dinlendi, sonra 4 dakika koştu ve ardından 4 dakika oturdu. Saatin kaydettiği nabız değerleri grafikte verilmiştir.\n\n**Grafiğe göre aşağıdakilerden hangisi doğrudur?**",
+  s=["Koşu sırasında nabız artmış, koşu bittikten sonra azalmaya başlamıştır.",
+     "Koşu bittiği anda nabız hemen başlangıçtaki değerine dönmüştür.",
+     "Nabız koşu boyunca hiç değişmeden sabit kalmıştır.",
+     "En yüksek nabız değeri dinlenme döneminin sonunda ölçülmüştür."],
+  cel=[None,"10. dakikada nabız 95'tir; başlangıçtaki 80 değerine henüz dönmemiştir.",
+       "Koşu sırasında nabız 80'den 150'ye yükselmiştir.",
+       "En yüksek değer (150) koşunun son dakikasında, 6. dakikada ölçülmüştür."],
+  coz="Grafikte ilk iki dakikada nabız 80'dir; koşu başlayınca 6. dakikada 150'ye kadar yükselmiştir. Koşu bitince nabız düşmeye başlamış ama 10. dakikada 95 ile başlangıç değerinin hâlâ üstündedir. 'Hemen başlangıç değerine döner' çeldiricisi, kalbin hızının dinlenmeye geçince bir süre yüksek kaldığını gözden kaçırır.")
+
+t(tip="neden-sonuç",kalip="bağlam",z="kolay",
+  k="Basketbol antrenmanında oyuncular hızlı koşu yaptıktan sonra kalplerinin daha hızlı attığını fark ediyor.\n\n**Egzersiz sırasında kalbin daha hızlı atmasının nedeni hangisidir?**",
+  s=["Çalışan kaslara daha çok oksijen ve besin taşınması gerekir.",
+     "Kalp, egzersiz sırasında kanı vücuttan uzaklaştırıp depolar.",
+     "Egzersiz sırasında kan hücreleri sayıca hızla azalır.",
+     "Kasların oksijen ihtiyacı egzersiz sırasında azalır."],
+  cel=[None,"Kalp kanı depolamaz; kanı damarlar yoluyla sürekli dolaştırır.",
+       "Kısa bir egzersiz kan hücrelerinin sayısını hızla azaltmaz.",
+       "Kasların oksijen ihtiyacı egzersiz sırasında artar, azalmaz."],
+  coz="Egzersiz sırasında kas hücreleri daha çok çalışır; bunun için daha fazla oksijene ve besine ihtiyaç duyar, daha fazla karbondioksit üretir. Kalp daha hızlı atarak kasa birim zamanda daha çok kan pompalar. 'Oksijen ihtiyacı azalır' çeldiricisi durumu tersine çeviren bir yanılgıdır.")
+
+t(tip="hata bulma",kalip="görselli",z="orta",g="P09",
+  k="Beden eğitimi dersinde üç öğrenci, saniye ibreli duvar saatine bakarak kendi nabızlarını ölçüyor.\n\n**Hangi öğrencinin nabız ölçme yöntemi hatalıdır?**",
+  s=["M","K","L","K ve L"],
+  cel=[None,"K'de işaret ve orta parmak bileğin iç yüzüne, başparmak tarafına hafifçe bastırılmıştır; doğru yöntemdir.",
+       "L'de iki parmak boynun yan tarafına hafifçe konmuştur; boyundaki atardamarda da nabız ölçülebilir.",
+       "K ve L'de nabız doğru yerden ve doğru parmaklarla ölçülmektedir."],
+  coz="Nabız, kalbin her kasılmasında atardamarlarda oluşan atımın hissedilmesidir ve bilek ya da boyun gibi atardamarın deriye yakın olduğu yerlerden işaret ve orta parmakla ölçülür. M'deki öğrenci başparmağını kullanmaktadır; başparmakta da hissedilebilen bir atım olduğundan kendi atımını sayıp yanlış sonuç bulabilir. Ayrıca sert bastırmak atımın hissedilmesini zorlaştırır.")
+
+t(tip="sıralama-süreç",kalip="görselli",z="orta",g="P10",
+  k="Kaan, küçük kan dolaşımını anlatmak için olayları kartlara yazdı ama kartları karışık sırayla panoya astı.\n\n**Kartlar küçük kan dolaşımındaki olay sırasına göre dizilirse doğru dizilim hangisi olur?**",
+  s=["N - L - K - M","L - N - K - M","N - K - L - M","N - L - M - K"],
+  cel=[None,"Kalp, akciğerlere pompaladığı kanı önce vücuttan almalıdır; N, L'den önce gelir.",
+       "Kan akciğerlere ulaşmadan (L) oksijen alamaz (K).",
+       "Kan, akciğerlerde oksijen almadan (K) kalbe 'oksijence zengin' olarak dönemez (M)."],
+  coz="Vücuttan dönen oksijence fakir kan önce kalbe ulaşır (N). Kalp bu kanı akciğerlere pompalar (L); kan akciğerlerde karbondioksit bırakıp oksijen alır (K) ve oksijence zengin olarak kalbe döner (M). Küçük kan dolaşımında kanın oksijen oranı artar; 'N - L - M - K' dizilimi oksijenlenmeyi kalbe dönüşten sonraya koyduğu için hatalıdır.")
+
+t(tip="bilim tarihi yorumu",kalip="görselli",z="zor",g="P11",
+  k="Tarih ve fen öğretmenlerinin ortak hazırladığı bir zaman şeridinde, kan dolaşımıyla ilgili üç önemli bilimsel çalışma gösterilmiştir.\n\n**Zaman şeridindeki bilgilere göre aşağıdakilerden hangisi söylenebilir?**",
+  s=["Küçük kan dolaşımı, kılcal damarların mikroskopla gözlenmesinden yüzyıllar önce tanımlanmıştır.",
+     "Küçük kan dolaşımını ilk tanımlayan bilim insanı William Harvey'dir.",
+     "Kılcal damarlar İbnü'n Nefis tarafından mikroskopla gözlenmiştir.",
+     "Kanın vücutta dolaştığı fikri ilk kez kılcal damarların gözlenmesiyle ortaya atılmıştır."],
+  cel=[None,"Harvey'in çalışması 1628 yılına aittir; küçük dolaşım İbnü'n Nefis tarafından 13. yüzyılda tanımlanmıştır.",
+       "Şeride göre kılcal damarları mikroskopla Malpighi (1661) gözlemlemiştir.",
+       "Harvey 1628'de kanın dolaştığını göstermiştir; kılcal damarlar ise 1661'de gözlenmiştir."],
+  coz="Zaman şeridinde İbnü'n Nefis'in küçük kan dolaşımını 13. yüzyılda tanımlayıp çizdiği, kılcal damarların ise 1661'de Malpighi tarafından mikroskopla gözlendiği görülmektedir; arada yaklaşık dört yüzyıl vardır. Harvey'in çalışması (1628) küçük dolaşımın tanımlanmasından sonradır. 'Harvey ilk tanımlayan kişidir' çeldiricisi, Batı kaynaklarında öne çıkan adı ilk keşif sanan öğrenciyi yakalar.")
+
+t(tip="sıralama-süreç",kalip="görselli",z="kolay",g="P12",
+  k="Büyütülmüş bir kas dokusu çiziminde, kanın kas hücreleri arasından geçtiği damarlar işaretlenmiştir. Damarlardaki küçük oklar akış yönünü gösteriyor.\n\n**Kan, işaretli damarlardan hangi sırayla geçer?**",
+  s=["Yıldız - Üçgen - Daire","Daire - Üçgen - Yıldız","Üçgen - Yıldız - Daire","Yıldız - Daire - Üçgen"],
+  cel=[None,"Oklar soldan sağa doğrudur; daire akışın sonundaki damardır.",
+       "Kan kılcal ağa (üçgen) ancak onu besleyen damardan (yıldız) gelerek ulaşır.",
+       "Kan, kılcal damarlardan geçmeden toplardamara (daire) ulaşamaz."],
+  coz="Çizimde oklar soldan sağa doğrudur: kan soldaki kırmızı damardan (yıldız, atardamar) gelir, hücreler arasındaki ince kılcal ağdan (üçgen) geçer ve sağdaki mavi damarla (daire, toplardamar) dokudan ayrılır. Kılcal damarlarda renk kırmızıdan mora döner; bu, kanın hücrelere oksijen bıraktığını gösterir. Kare ise kan değil, madde alışverişi yapılan kas hücresidir.")
+
+t(tip="olumsuz kök",kalip="bağlam",z="kolay",
+  k="Sağlık sınıfında öğretmen, kanın vücuttaki görevlerini maddeler hâlinde tahtaya yazdırıyor.\n\n**Öğrencilerin yazdığı maddelerden hangisi kanın görevleri arasında <u>yer almaz</u>?**",
+  s=["Sindirim enzimleri üreterek besinleri parçalamak","Oksijeni akciğerlerden vücut hücrelerine taşımak",
+     "Besinleri ince bağırsaktan vücut hücrelerine taşımak","Vücuda giren mikroplara karşı savunma yapmak"],
+  cel=[None,"Bu bir görevdir; oksijeni alyuvarlar taşır.","Bu bir görevdir; besinler plazma ile taşınır.","Bu bir görevdir; akyuvarlar mikroplarla savaşır."],
+  coz="Kan; oksijen, karbondioksit, besin ve atık maddeleri taşır, akyuvarlarla vücudu mikroplara karşı korur ve pulcuklarla pıhtılaşmayı sağlar. Sindirim enzimleri ise ağız, mide, pankreas ve ince bağırsak gibi sindirim sistemi yapılarında üretilir. Kan sindirilmiş besinleri taşır ama besinleri parçalamaz.")
+
+t(tip="öncüllü çıkarım",kalip="görselli",z="zor",g="P13",sira=True,dogru="I, II ve III",
+  k="Bir laboratuvar, üç kişinin kan tahlilinde kan hücresi sayılarını normal değerlerle karşılaştırarak tabloya yazdı.\nI. K kişisinin vücudu bir mikropla mücadele ediyor olabilir.\nII. L kişisinde dokulara oksijen taşınması azalabilir.\nIII. M kişisinde küçük bir kesikte kanama daha geç durabilir.\n\n**Tahlil tablosuna göre bu yorumlardan hangileri yapılabilir?**",
+  s=ONC2,
+  cel=["I ve III de yapılabilir; akyuvar artışı savunmayla, pulcuk azlığı pıhtılaşmayla ilgilidir.",
+       "II de yapılabilir; L'de oksijen taşıyan alyuvarlar normalden azdır.",
+       "I de yapılabilir; K'de akyuvar sayısı normalden yüksektir.",None],
+  coz="K'de akyuvar sayısı normalden yüksektir; akyuvarlar mikroplarla savaştığı için bu, vücudun bir mikropla mücadele ettiğini düşündürür (I). L'de oksijen taşıyan alyuvarlar normalden azdır (II). M'de pıhtılaşmayı sağlayan kan pulcukları azdır; kanamanın durması gecikebilir (III). Üç yorum da tablodaki verilere ve kan hücrelerinin görevlerine dayanır.")
+
+t(tip="gözlem yorumlama",kalip="görselli",z="kolay",g="P14",
+  k="Bisikletten düşüp dizini sıyıran Ali'nin annesi, yaranın iyileşmesini bir hafta boyunca fotoğrafladı; fotoğraflardan çizimler yapıldı.\n\n**1. günden 2. güne yaranın üzerinde kabuk oluşmasında en çok hangi kan bileşeni görev almıştır?**",
+  s=["Kan pulcukları","Alyuvarlar","Akyuvarlar","Plazmadaki su"],
+  cel=[None,"Alyuvarlar oksijen taşır; kabuğun rengi onlardan gelse de pıhtılaşmayı başlatan onlar değildir.",
+       "Akyuvarlar yaraya giren mikroplarla savaşır; kanamayı durdurmazlar.",
+       "Plazmadaki su taşımada görev alır; pıhtılaşmayı sağlamaz."],
+  coz="Çizimde 1. günde yaradan kan sızmakta, 2. günde yaranın üstü koyu kırmızı bir kabukla kapanmaktadır. Damar zarar gördüğünde kan pulcukları pıhtılaşmayı başlatır; pıhtı kurudukça kabuk oluşur ve kan kaybı durur. 7. günde kabuk düşmüş, deri neredeyse iyileşmiştir.")
+
+t(tip="neden-sonuç",kalip="görselli",z="orta",g="P15",
+  k="Ders kitabındaki dolaşım şemasında kanın izlediği yollar 1, 2, 3 ve 4 numaralarıyla gösterilmiştir.\n\n**Kan 3 numaralı yoldan çıkıp 4 numaralı yola ulaşıncaya kadar hangi değişim olur ve bu değişim hangi dolaşımda gerçekleşir?**",
+  s=["Kan hücrelere oksijen bırakıp karbondioksit alır; büyük kan dolaşımı",
+     "Kan karbondioksit bırakıp oksijen alır; küçük kan dolaşımı",
+     "Kan hücrelere oksijen bırakıp karbondioksit alır; küçük kan dolaşımı",
+     "Kan karbondioksit bırakıp oksijen alır; büyük kan dolaşımı"],
+  cel=[None,"Bu değişim akciğerlerde, yani 1 ile 2 numaralı yollar arasında olur.",
+       "Değişim doğru, dolaşım yanlıştır; kalp-vücut-kalp yolu büyük kan dolaşımıdır.",
+       "Vücut hücrelerinde kan oksijen almaz, oksijen bırakır."],
+  coz="Şemada 3 numaralı yol kalpten vücut hücrelerine, 4 numaralı yol vücut hücrelerinden kalbe gider; bu kalp-vücut-kalp yolu büyük kan dolaşımıdır. Kan vücut hücrelerinin yanından geçerken oksijen ve besin bırakır, karbondioksit ve atık alır; bu nedenle büyük dolaşımda kanın oksijen oranı azalır. Üçüncü seçenek değişimi doğru verse de dolaşımın adını karıştırmıştır.")
+
+t(tip="model-benzetme",kalip="grafikli",z="orta",g="P16",
+  k="Puar ve hortumla kurulan dolaşım modelinde Ece, puarı dakikada farklı sayılarda sıkarak hortumdan bir dakikada akan suyu ölçtü.\n\n**Bu modelin sonuçları, gerçek dolaşım sistemi için hangi çıkarımı destekler?**",
+  s=["Kalp dakikada daha çok kasıldıkça organlara giden kan miktarı artar.",
+     "Kalbin atım sayısı, organlara giden kan miktarını etkilemez.",
+     "Kalp daha yavaş attıkça organlara daha çok kan ulaşır.",
+     "Organlara giden kan miktarı yalnız damarların uzunluğuna bağlıdır."],
+  cel=[None,"Grafikte sıkma sayısı arttıkça akan su miktarı 200 mL'den 600 mL'ye çıkmıştır.",
+       "Model ters yönde bir ilişki göstermektedir; sıkma azalınca akan su azalmıştır.",
+       "Modelde hortum uzunluğu değiştirilmemiştir; bu konuda çıkarım yapılamaz."],
+  coz="Modelde puar kalbi, puarın sıkılması kalbin kasılmasını temsil eder. Grafikte dakikadaki sıkma sayısı 20'den 60'a çıkınca hortumdan akan su 200 mL'den 600 mL'ye çıkmıştır. Buna benzer biçimde kalbin dakikadaki atım sayısı arttığında organlara birim zamanda daha çok kan pompalanır; egzersizde nabzın yükselmesi bu nedenle önemlidir.")
+
+t(tip="karar-tercih",kalip="görselli",z="orta",g="P17",
+  k="Müze için dolaşım sistemi maketi hazırlayan Selin, damar türlerini temsil etmek için üç farklı hortum buldu. Hortumların uç kısımları içi görünecek biçimde kesilmiştir.\n\n**Selin'in toplardamarı temsil etmek için seçmesi en uygun hortum ve gerekçesi hangisidir?**",
+  s=["2. hortum; ince duvarlı ve içi kapakçıklıdır.","1. hortum; kalın ve esnek duvarlıdır.",
+     "3. hortum; duvarı neredeyse görünmeyecek kadar incedir.","2. hortum; duvarı tek kat hücre kadar incedir."],
+  cel=[None,"Kalın ve esnek duvar, kalpten yüksek basınçla çıkan kanı taşıyan atardamarın özelliğidir.",
+       "Kıl inceliğinde, duvarı neredeyse görünmeyen hortum kılcal damarı temsil eder.",
+       "Hortum doğru seçilmiş ama gerekçe kılcal damara aittir; toplardamarın duvarı tek kat hücre değildir."],
+  coz="Toplardamarlar kanı organlardan kalbe düşük basınçla taşır; duvarları atardamarlarınkinden incedir ve içlerinde kanın geri akmasını önleyen kapakçıklar bulunur. Çizimde ince duvarlı ve içinde tek yönlü kapakçıklar olan 2. hortum bu özellikleri taşır. 1. hortum atardamarı, 3. hortum kılcal damarı temsil etmeye daha uygundur.")
+
+t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P18",
+  k="Dolaşım sistemi konusunun sonunda bir tanılayıcı dallanmış ağaç etkinliği yapıldı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrencinin ulaşacağı çıkış hangisidir?**",
+  s=["2","1","3","6"],
+  cel=[None,"Küçük dolaşımda oksijen oranının azaldığını sanan öğrenci bu ifadeye D der ve 1. çıkışa ulaşır.",
+       "Kılcal damarlarda madde alışverişi olduğunu bilmeyip akyuvarların oksijen taşıdığını sanan öğrenci 3. çıkışa ulaşır.",
+       "İlk ifadeye Y diyen öğrenci alt dala geçer; bu yol doğru değerlendirmeyle ulaşılamaz."],
+  coz="'Atardamarlar kanı kalpten organlara taşır.' ifadesi doğrudur; D okuyla 'Kılcal damarlarda madde alışverişi olur.' ifadesine geçilir. Bu da doğru olduğundan D okuyla 'Küçük kan dolaşımında kanın oksijen oranı azalır.' ifadesine ulaşılır. Küçük dolaşımda kan akciğerlerde oksijen aldığı için oran artar; ifade yanlıştır ve Y okuyla 2. çıkışa varılır.")
+
+t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P19",
+  k="Sağlık bilgisi dersinde aynı öğrencinin günün farklı anlarındaki etkinlikleri çizilmiştir.\n\n**Hangi etkinlik sırasında öğrencinin kalbinin dakikadaki atım sayısının en yüksek olması beklenir ve neden?**",
+  s=["M; koşan kaslar en çok oksijene ihtiyaç duyar.","K; dinlenirken kalp kanı daha hızlı pompalar.",
+     "L; yürürken kasların oksijen ihtiyacı en yüksektir.","M; koşarken kalp kanı vücuttan uzak tutar."],
+  cel=[None,"Dinlenirken kasların oksijen ihtiyacı en düşüktür; nabız da en düşüktür.",
+       "Yavaş yürüyüş, hızlı koşuya göre daha az oksijen gerektirir.",
+       "Etkinlik doğru seçilmiş ama gerekçe yanlıştır; kalp kanı vücuda daha hızlı pompalar."],
+  coz="Çizimde K'de öğrenci kitap okumakta, L'de yavaş yürümekte, M'de terleyerek hızlı koşmaktadır. Etkinlik ağırlaştıkça kas hücrelerinin oksijen ve besin ihtiyacı artar; kalp bu ihtiyacı karşılamak için daha hızlı atar. Bu nedenle en yüksek nabız M'de beklenir.")
+
+t(tip="hata bulma",kalip="görselli",z="orta",g="P20",
+  k="Tahtaya kan bileşenlerinin görevlerini gösteren bir tablo yazan Burcu, tabloyu kontrol eden öğretmeninden 'İki satır karışmış.' notunu aldı.\n\n**Burcu'nun tablosundaki hata nasıl düzeltilmelidir?**",
+  s=["Akyuvar ile kan pulcuğunun görevleri yer değiştirmelidir.","Plazma ile alyuvarın görevleri yer değiştirmelidir.",
+     "Alyuvar ile akyuvarın görevleri yer değiştirmelidir.","Plazma ile kan pulcuğunun görevleri yer değiştirmelidir."],
+  cel=[None,"Plazma besin ve atık taşır, alyuvar oksijen taşır; bu iki satır doğrudur.",
+       "Alyuvar doğru yazılmıştır; mikroplarla savaşmak akyuvarın görevidir, oksijen taşımak değil.",
+       "Plazma satırı doğrudur; değiştirilirse yeni bir hata oluşur."],
+  coz="Tabloda akyuvara 'pıhtılaşmayı sağlar', kan pulcuğuna 'mikroplarla savaşır' görevi yazılmıştır. Oysa akyuvarlar vücuda giren mikroplarla savaşır, kan pulcukları ise kanın pıhtılaşmasını sağlar. Bu iki satırdaki görevler yer değiştirince tablo doğru olur; plazma ve alyuvar satırları zaten doğrudur.")
+
+t(tip="sistemler arası ilişki",kalip="görselli",z="zor",g="P21",
+  k="Bir sağlık dergisi, kanla taşınan bazı maddelerin kana nerede katılıp kandan nerede ayrıldığını tablo hâlinde vermiştir.\n\n**Tabloya göre kanın vücuttaki rolü için en uygun açıklama hangisidir?**",
+  s=["Sindirim, solunum ve boşaltım sistemlerini vücut hücrelerine bağlar.",
+     "Yalnız solunum sistemiyle vücut hücreleri arasında madde taşır.",
+     "Maddeleri yalnız vücut hücrelerinden dışarıya taşır.",
+     "Atık maddeleri akciğerlere, oksijeni böbreklere taşır."],
+  cel=[None,"Tabloda besin ince bağırsaktan, atık madde böbreklere taşınmaktadır; yalnız solunum değildir.",
+       "Oksijen ve besin dışarıdan hücrelere taşınır; taşıma iki yönlüdür.",
+       "Tabloya göre üre böbreklere, oksijen hücrelere taşınır; yerler karıştırılmıştır."],
+  coz="Tabloda oksijen akciğerlerde (solunum), besin ince bağırsakta (sindirim) kana katılıp vücut hücrelerine taşınmaktadır; karbondioksit akciğerlere, üre ise böbreklere (boşaltım) götürülmektedir. Kan bu sistemlerle vücut hücreleri arasında taşıma yaparak onları birbirine bağlar. 'Yalnız solunum sistemi' çeldiricisi tablonun ilk iki satırına bakıp kalanını gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="hata bulma",kalip="görselli",z="orta",g="P22",
+  k="Ceren, bileğindeki atımları 15 saniye boyunca sayıp dakikadaki nabzını hesapladı ve üç ölçümünü tabloya yazdı. Öğretmeni bir ölçümde hesaplama hatası olduğunu söyledi.\n\n**Hatalı ölçüm ve doğru nabız değeri hangi seçenekte verilmiştir?**",
+  s=["3. ölçüm; 72 atım/dakika","3. ölçüm; 18 atım/dakika","1. ölçüm; 19 atım/dakika","2. ölçüm; 60 atım/dakika"],
+  cel=[None,"18, yalnız 15 saniyede sayılan atımdır; dakikadaki nabız için 4 ile çarpılmalıdır.",
+       "1. ölçümde 19 × 4 = 76 doğru hesaplanmıştır.",
+       "2. ölçümde 20 × 4 = 80 doğru hesaplanmıştır; 60 bulunması için 3 ile çarpmak gerekir."],
+  coz="Bir dakika 60 saniye olduğundan 15 saniyede sayılan atım 4 ile çarpılarak dakikadaki nabız bulunur. 1. ölçümde 19 × 4 = 76, 2. ölçümde 20 × 4 = 80 doğrudur. 3. ölçümde 18 atım sayılmış ama sonuç 54 yazılmıştır; 18 yanlışlıkla 3 ile çarpılmıştır, doğru değer 18 × 4 = 72 atım/dakikadır.")
+
+t(tip="yapı-görev ilişkisi",kalip="görselli",z="orta",g="P23",
+  k="Bir ders kitabında, giyinik bir çocuk silueti üzerinde dolaşım sistemi şeması verilmiş ve bazı yapılar işaretlenmiştir.\n\n**Küçük kan dolaşımında kanın kalpten çıkıp yeniden kalbe dönünceye kadar uğradığı yapılar hangi işaretlerle gösterilmiştir?**",
+  s=["Yıldız ve üçgen","Yıldız ve daire","Üçgen ve kare","Daire ve kare"],
+  cel=[None,"Daire bacaktaki damarları gösterir; bacağa giden kan büyük dolaşıma aittir.",
+       "Küçük dolaşım yalnız kalp ile akciğerler arasındadır; kol damarları (kare) büyük dolaşımdadır.",
+       "Bacak ve kol damarları büyük kan dolaşımına aittir."],
+  coz="Küçük kan dolaşımı kalp ile akciğerler arasında gerçekleşir: kan kalpten (yıldız) akciğerlere (üçgen) gider, oksijen alır ve kalbe döner. Bacaktaki (daire) ve koldaki (kare) damarlar, kalpten vücuda giden ve vücuttan kalbe dönen büyük kan dolaşımının parçalarıdır.")
+
+t(tip="karşılaştırma",kalip="görselli",z="orta",g="P24",
+  k="Arda, küçük ve büyük kan dolaşımını karşılaştırmak için bir Venn şeması çizdi. Ortak bölüme bir bilgi daha eklemek istiyor ve bu yeri K harfiyle gösterdi.\n\n**K ile gösterilen yere aşağıdakilerden hangisi yazılabilir?**",
+  s=["Kan kalpten damarlarla pompalanarak taşınır.","Kan akciğerlerde oksijen alır.",
+     "Kan vücut hücrelerine besin bırakır.","Kanın oksijen oranı azalır."],
+  cel=[None,"Bu yalnız küçük kan dolaşımına özgüdür; ortak bölüme yazılamaz.",
+       "Kanın vücut hücrelerine besin bırakması büyük kan dolaşımında gerçekleşir.",
+       "Bu bilgi zaten büyük kan dolaşımı bölümünde yer almaktadır; küçük dolaşımda oksijen oranı artar."],
+  coz="Venn şemasının ortak bölümüne iki dolaşımda da geçerli olan bilgiler yazılır. Her iki dolaşımda da kan kalpten pompalanır ve damarlarla taşınarak yeniden kalbe döner. Akciğerlerde oksijen alma yalnız küçük dolaşımda, hücrelere besin ve oksijen bırakma ise yalnız büyük dolaşımda olur.")
+
+t(tip="neden-sonuç",kalip="görselli",z="zor",g="P25",
+  k="Kan alma işleminden önce hemşire, hastanın ön koluna lastik bir bant bağlıyor. Bant bağlanmadan önceki ve bağlandıktan sonraki görünüm çizilmiştir.\n\n**2. durumda bandın el tarafındaki damarların şişmesi neyi gösterir?**",
+  s=["Bu damarlarda kan elden kalbe doğru akmaktadır.","Bu damarlarda kan kalpten ele doğru akmaktadır.",
+     "Bant, kalbin kan pompalamasını tamamen durdurmuştur.","Bandın altındaki damarlar kanı depolayan atardamarlardır."],
+  cel=[None,"Kan kalpten ele aksaydı, birikme bandın dirsek tarafında olurdu.",
+       "Bant yalnız koldaki dönüş yolunu sıkıştırır; kalbin çalışmasını durdurmaz.",
+       "Deriye yakın, bandın altında şişen damarlar toplardamarlardır ve kanı depolamaz."],
+  coz="Çizimde bant dirseğin hemen altına bağlanmış ve damarlar yalnız bandın el tarafında şişmiştir. Bu damarlar deriye yakın toplardamarlardır; kan bunlarda elden kalbe doğru akar. Bant yolu sıkıştırınca kalbe dönemeyen kan bandın gerisinde birikir. Harvey de benzer gözlemlerle toplardamarlarda kanın kalbe doğru aktığını göstermiştir.")
+
+t(tip="hata bulma",kalip="görselli",z="zor",g="P26",
+  k="Fen dersinde Defne, bir alyuvarın vücuttaki yolculuğunu anlatan bir günlük yazdı ve durakları tabloya geçirdi.\n\n**Defne'nin günlüğündeki bilimsel hata hangi duraktadır ve doğrusu nedir?**",
+  s=["4. durak; alyuvar burada oksijen bırakıp karbondioksit alır.","2. durak; alyuvar burada oksijen bırakıp karbondioksit alır.",
+     "5. durak; kan kalbe atardamarlarla döner.","1. durak; kalp kanı akciğerlere değil vücuda gönderir."],
+  cel=[None,"Akciğerdeki kılcal damarlarda kan oksijen alır; 2. durak doğrudur.",
+       "Kan kalbe toplardamarlarla döner; 5. durak doğrudur.",
+       "Vücuttan dönen kan önce akciğerlere gönderilir; 1. durak doğrudur."],
+  coz="Alyuvar akciğerdeki kılcal damarlarda oksijen alır, karbondioksit bırakır (2. durak). Bacak kasındaki kılcal damarlarda ise kas hücrelerine oksijen bırakıp karbondioksit almalıdır; Defne 4. durakta akciğerdeki olayı tekrarlamıştır. Büyük kan dolaşımında kanın oksijen oranı azalır; bu nedenle doğrusu 'oksijen bıraktım, karbondioksit aldım' olmalıdır.")
+
+t(tip="eşleştirme",kalip="görselli",z="kolay",g="P27",
+  k="Rol oyunu için öğretmen, kan hücrelerini canlandıracak üç öğrenciye birer görev kartı dağıttı.\n\n**K, L ve M kartlarını alan öğrencilerin canlandırdığı kan hücreleri sırasıyla hangileridir?**",
+  s=["Alyuvar - Akyuvar - Kan pulcuğu","Akyuvar - Alyuvar - Kan pulcuğu",
+     "Alyuvar - Kan pulcuğu - Akyuvar","Kan pulcuğu - Akyuvar - Alyuvar"],
+  cel=[None,"Oksijen taşımak alyuvarın, mikroplarla savaşmak akyuvarın görevidir; ilk ikisi yer değiştirmiştir.",
+       "Mikroplarla savaşan akyuvar, pıhtılaşmaya yardım eden ise kan pulcuğudur; son ikisi yer değiştirmiştir.",
+       "Oksijen taşıyan hücre kan pulcuğu değil, alyuvardır."],
+  coz="K kartındaki 'oksijen taşırım' görevi alyuvara, L kartındaki 'mikroplarla savaşırım' görevi akyuvara, M kartındaki 'pıhtılaşmaya yardım ederim' görevi kan pulcuğuna aittir. Kan hücrelerinin yapısına girilmeden görevlerine göre ayırt edilmesi bu etkinliğin amacıdır.")
+
+t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P28",
+  k="Bir çocuk doktoru, bekleme salonuna farklı yaş gruplarının ortalama dinlenme nabzını gösteren bir grafik astı.\n\n**Grafiğe göre aşağıdakilerden hangisi söylenebilir?**",
+  s=["Yaş ilerledikçe ortalama dinlenme nabzı azalmaktadır.","12 yaşındaki bir çocuğun kalbi yetişkininkinden daha yavaş atar.",
+     "Yeni doğan bir bebeğin nabzı yetişkininkiyle aynıdır.","Ortalama dinlenme nabzı yaşla birlikte artmaktadır."],
+  cel=[None,"12 yaş ortalaması 85, yetişkin ortalaması 72'dir; çocuğun kalbi daha hızlı atar.",
+       "Yeni doğanın ortalaması 130, yetişkininki 72'dir.",
+       "Grafikte değerler 130'dan 72'ye inmektedir; ilişki ters yöndedir."],
+  coz="Grafikte ortalama dinlenme nabzı yeni doğanda 130, 5 yaşta 100, 12 yaşta 85, yetişkinde 72 atım/dakikadır. Değerler yaş ilerledikçe düzenli olarak azalmaktadır. '12 yaşındakinin kalbi daha yavaş atar' çeldiricisi grafikteki sütunları ters okuyan öğrenciyi yakalar.")
+
+t(tip="süreç çıkarımı",kalip="görselli",z="orta",g="P29",
+  k="Fen öğretmeni, yenen bir elmadaki besinin bir kas hücresine ulaşıncaya kadar izlediği yolu akış şeması olarak çizdi; bir yapının adını K harfiyle gizledi.\n\n**Akış şemasında K harfi yerine hangi yapı yazılmalıdır?**",
+  s=["Kılcal damar","Toplardamar","Akciğer","Mide"],
+  cel=[None,"Toplardamar kanı organlardan kalbe taşır; besin hücreye toplardamardan değil kılcal damardan geçer.",
+       "Akciğerler oksijen alışverişinin yeridir; besinin hücreye geçtiği yer değildir.",
+       "Mide besinin kana geçmesinden önceki bir sindirim organıdır; şemada ince bağırsaktan önce gelir."],
+  coz="Sindirilen besin ince bağırsakta kana geçer, kalbe ulaşır ve atardamarlarla vücuda pompalanır. Atardamarlar dokularda kılcal damarlara ayrılır; kılcal damarların ince duvarından besin kas hücresine geçer. Bu nedenle atardamar ile kas hücresi arasındaki K yapısı kılcal damardır.")
+
+t(tip="hipotez sınama",kalip="görselli",z="zor",g="P30",
+  k="Bir araştırmacı, aynı kişinin üç farklı damarından alınan X, Y ve Z kan örneklerindeki oksijen ve karbondioksit miktarlarını karşılaştırdı. Örneklerden biri akciğerlerden kalbe kan getiren damardan alınmıştır.\n\n**Tabloya göre akciğerlerden kalbe kan getiren damardan alınan örnek hangisi <u>olamaz</u>?**",
+  s=["Y","X","Z","X ve Z"],
+  cel=[None,"X'te oksijen yüksek, karbondioksit düşüktür; akciğerden dönen kanın özelliğine uyar.",
+       "Z de oksijence zengin, karbondioksitçe fakirdir; akciğerden dönen kan olabilir.",
+       "X ve Z, akciğerden dönen kanın özelliklerini taşır; olamayan yalnız Y'dir."],
+  coz="Kan akciğerlerde karbondioksit bırakıp oksijen alır; bu nedenle akciğerlerden kalbe dönen kanda oksijen yüksek, karbondioksit düşük olmalıdır. Tabloda X ve Z bu özelliği taşır. Y'de oksijen düşük, karbondioksit yüksektir; bu, vücut hücrelerinden dönen ya da kalpten akciğerlere giden kanın özelliğidir.")
+
+t(tip="model-benzetme",kalip="görselli",z="zor",g="P31",
+  k="Fen kulübü, dolaşım sistemi yapılarını bir şehrin su dağıtım sistemine benzeten bir tablo hazırladı.\n\n**Tablodaki benzetmelerden hangisi gerekçesiyle birlikte bilimsel olarak uygun değildir?**",
+  s=["Toplardamar - Su deposu","Kalp - Pompa istasyonu","Atardamar - Merkezden mahallelere giden ana boru","Kılcal damar - Evlere uzanan ince borular"],
+  cel=[None,"Kalp gerçekten pompa gibi çalışır; kanı basınçla damarlara iter.",
+       "Atardamarlar kanı kalpten organlara taşır; ana boru benzetmesi uygundur.",
+       "Kılcal damarlarda hücrelerle madde alışverişi olur; evlere uzanan ince boru benzetmesi uygundur."],
+  coz="Bir benzetmenin uygun olması için nesnenin görevi yapının göreviyle örtüşmelidir. Toplardamarlar kanı organlardan kalbe geri taşır; kanı içinde uzun süre bekletip saklamaz. Bu nedenle 'su deposu' benzetmesi ve 'kanı bekletip saklar' gerekçesi yanlıştır; daha uygun benzetme 'kullanılmış suyu merkeze geri getiren dönüş borusu' olabilir.")
+
+t(tip="eşleştirme",kalip="görselli",z="kolay",g="P32",
+  k="Çalışma kâğıdındaki eşleştirme etkinliğinde Mert, dolaşım sistemi yapılarını görevleriyle çizgilerle eşleştirdi.\n\n**Mert'in yaptığı doğru eşleştirme sayısı kaçtır?**",
+  s=["2","1","3","4"],
+  cel=[None,"Kalp-pompalama ve kılcal damar-madde alışverişi eşleştirmelerinin ikisi de doğrudur.",
+       "Atardamar ve toplardamar eşleştirmeleri birbirinin tersidir; ikisi de yanlıştır.",
+       "Atardamar kanı kalpten organlara, toplardamar organlardan kalbe taşır; Mert bunları ters bağlamıştır."],
+  coz="Mert kalbi 'kanı pompalar' ile, kılcal damarı 'hücrelerle madde alışverişi' ile doğru eşleştirmiştir. Atardamarı 'kanı organlardan kalbe taşır' ile, toplardamarı 'kanı kalpten organlara taşır' ile eşleştirmiştir; bu iki eşleştirme yer değiştirmiştir. Bu nedenle doğru eşleştirme sayısı 2'dir.")
+
+t(tip="görüş değerlendirme",kalip="bağlam",z="orta",
+  k="Fen kulübünde öğrenciler damarlar hakkında bildiklerini paylaşıyor:\nGökay: Atardamarlar her zaman oksijence zengin kan taşır.\nIrmak: Toplardamarlarda kan organlardan kalbe doğru akar.\nPolat: Kılcal damarlar yalnız akciğerlerde bulunur.\nSevgi: Kalp kanı yalnız vücut hücrelerine pompalar, akciğerlere pompalamaz.\n\n**Hangi öğrencinin görüşü bilimsel olarak doğrudur?**",
+  s=["Irmak","Gökay","Polat","Sevgi"],
+  cel=[None,"Kalpten akciğerlere giden damar da kanı kalpten uzaklaştırır ama oksijence fakir kan taşır.",
+       "Kılcal damarlar akciğerlerin yanında bütün doku ve organlarda bulunur.",
+       "Kalp vücuttan dönen kanı akciğerlere de pompalar; küçük kan dolaşımı bunu gösterir."],
+  coz="Toplardamarlar kanı organlardan kalbe getirir; Irmak'ın görüşü doğrudur. Gökay'ın görüşü yaygın bir yanılgıdır: atardamarın tanımı kanı kalpten uzaklaştırmasıdır, taşıdığı kanın oksijen miktarı değildir; küçük dolaşımda kalpten akciğerlere oksijence fakir kan gider. Kılcal damarlar bütün dokularda bulunur ve kalp kanı hem akciğerlere hem vücuda pompalar.")
+
+t(tip="varsayım",kalip="bağlam",z="zor",
+  k="Toplardamarların içindeki kapakçıklar kanın yalnız bir yönde akmasını sağlar. Özellikle bacaklardaki toplardamarlarda kan, yerçekimine karşı yukarıya, kalbe doğru taşınır.\n\n**Bacak toplardamarlarındaki kapakçıklar görevini yapamasaydı hangisi beklenirdi?**",
+  s=["Kanın bir kısmı geriye akarak bacaklarda birikir, kalbe dönüş zorlaşırdı.",
+     "Kan bacaklara hiç ulaşamaz, bacaklar oksijensiz kalırdı.",
+     "Kalpten çıkan kanın basıncı artarak atardamarlar daralırdı.",
+     "Kan bacaklarda daha hızlı akarak kalbe daha çabuk dönerdi."],
+  cel=[None,"Kan bacaklara atardamarlarla ulaşır; toplardamar kapakçıkları bu yolu etkilemez.",
+       "Kapakçıklar toplardamarlardadır; atardamarların çapını belirlemez.",
+       "Kapakçıklar geri akışı önler; işlevini yitirince akış hızlanmaz, geri akış olur."],
+  coz="Kapakçıklar kanın geriye akmasını önleyen tek yönlü yapılardır. Bacaklarda kan yerçekimine karşı yukarı çıktığı için kapakçıklar çalışmazsa kanın bir kısmı aşağı doğru geri akar ve bacak toplardamarlarında birikir; kalbe dönen kan miktarı azalır. 'Kan bacaklara ulaşamaz' çeldiricisi, kanın bacaklara atardamarlarla gittiğini gözden kaçırır.")
+
+t(tip="varsayım",kalip="bağlam",z="orta",
+  k="Kılcal damarların duvarı tek kat hücreden oluşur ve bu damarlar bütün dokularda hücrelerin arasına kadar uzanır.\n\n**Kılcal damarların duvarı atardamarlarınki kadar kalın olsaydı ne olurdu?**",
+  s=["Kan ile hücreler arasında madde alışverişi zorlaşırdı.","Kan hücrelere daha hızlı oksijen verirdi.",
+     "Kalp kanı pompalamayı bırakırdı.","Kanın akciğerlerde oksijen alması kolaylaşırdı."],
+  cel=[None,"Kalın duvar maddelerin geçişini kolaylaştırmaz, zorlaştırır.",
+       "Kalbin pompalaması damar duvarının kalınlığına bağlı olarak durmaz.",
+       "Akciğerlerdeki gaz alışverişi de kılcal damarlarda olur; kalın duvar bunu da zorlaştırır."],
+  coz="Kılcal damarların duvarının tek kat hücre olması, oksijen, besin ve atık maddelerin kan ile hücreler arasında kolayca geçmesini sağlar. Duvar kalın olsaydı maddelerin geçmesi gereken yol uzar ve alışveriş zorlaşırdı. Bu durum hem vücut dokularında hem de akciğerlerdeki gaz alışverişinde sorun oluştururdu.")
+
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="I ve III",
+  k="Bilim tarihi panosu için İbnü'n Nefis hakkında şu bilgiler hazırlandı:\nI. Küçük kan dolaşımını tanımlamış ve anatomik çizimini yapmıştır.\nII. Kalbin odacıklarını mikroskopla inceleyerek kan hücrelerini keşfetmiştir.\nIII. Kanın kalpten akciğerlere gidip yeniden kalbe döndüğünü açıklamıştır.\n\n**Panoya yazılan bilgilerden hangileri doğrudur?**",
+  s=ONC,
+  cel=["III de doğrudur; küçük dolaşımın yolu kalp-akciğer-kalptir.","II yanlıştır; İbnü'n Nefis'in yaşadığı 13. yüzyılda mikroskop yoktu.",None,
+       "I de doğrudur; II ise yanlıştır."],
+  coz="İbnü'n Nefis 13. yüzyılda küçük kan dolaşımını tanımlamış ve anatomik çizimini yapmıştır (I). Bu dolaşımda kan kalpten akciğerlere gider ve yeniden kalbe döner (III). Mikroskop ancak yüzyıllar sonra geliştirildiği için II yanlıştır; kılcal damarlar ve kan hücreleri çok daha sonra mikroskopla gözlenmiştir.")
+
+t(tip="neden-sonuç",kalip="uzun şıklı",z="zor",
+  k="Bir trafik kazasında çok kan kaybeden hastaya ilk yardım ekibi hemen müdahale ediyor; hekimler kan kaybının hızla durdurulması gerektiğini vurguluyor.\n\n**Çok kan kaybının vücut için tehlikeli olmasının temel nedeni hangisidir?**",
+  s=["Dokulara taşınan oksijen ve besin azalır; hücreler görevlerini yapamaz hâle gelir.",
+     "Kan kaybı yalnız derinin rengini değiştirir; iç organlar bundan etkilenmez.",
+     "Kalp kanı pompalamayı tamamen bırakır ve damarlar kendiliğinden kapanır.",
+     "Kaybedilen kanın yerine vücut hemen eşit miktarda kan üreterek kaybı anında karşılar."],
+  cel=[None,"Kan bütün organlara oksijen ve besin taşır; kayıp iç organları da etkiler.",
+       "Kalp kalan kanı pompalamaya devam eder; ama taşınan madde miktarı azalır.",
+       "Vücut kaybedilen kanı ancak zamanla yerine koyabilir; anında karşılayamaz."],
+  coz="Kan, oksijeni akciğerlerden, besinleri ince bağırsaktan alıp bütün hücrelere taşır. Çok kan kaybedildiğinde dolaşan kan miktarı azalır, hücrelere yeterli oksijen ve besin ulaşamaz ve organlar görevlerini yapamaz hâle gelebilir. Vücut kanı yeniden üretebilir ancak bu zaman alır; bu nedenle büyük kayıplarda kan nakli hayat kurtarır.")
+
+t(tip="karar-tercih",kalip="bağlam",z="kolay",
+  k="Sınıfta dolaşım sistemi modeli yapacak olan grup; kalbin, kanı vücuda iten görevini en iyi gösterecek malzemeyi seçmek istiyor.\n\n**Grubun kalbi temsil etmek için seçmesi en uygun malzeme hangisidir?**",
+  s=["Sıkıldığında içindeki sıvıyı hortuma iten lastik puar","İçi boş, ağzı kapalı plastik şişe",
+     "Uzun ve ince bir pipet","Suyu emip bekleten bir sünger"],
+  cel=[None,"Kapalı bir şişe sıvıyı itip dolaştıramaz; yalnız saklar.",
+       "Pipet sıvının geçtiği bir yolu, yani damarı temsil etmeye daha uygundur.",
+       "Sünger sıvıyı tutar; pompalama görevini temsil etmez."],
+  coz="Kalbin görevi kasılarak kanı damarlara pompalamaktır. Lastik puar sıkıldığında içindeki sıvıyı hortuma iter, bırakıldığında yeniden sıvıyla dolar; bu, kalbin kasılıp gevşemesine benzer. Pipet damara, sünger dokuya daha uygun benzetmelerdir.")
+
+t(tip="deney tasarımı",kalip="bağlam",z="zor",
+  k="Ahu, 'Yapılan hareketin süresi arttıkça nabız artar.' hipotezini sınamak istiyor. Bunun için arkadaşlarından üç gruba farklı sürelerle yerinde koşu yaptıracak ve hemen ardından nabızlarını ölçecek.\n\n**Ahu'nun deneyinde bağımlı değişken ve sabit tutması gereken bir değişken hangi seçenekte doğru verilmiştir?**",
+  s=["Nabız; koşunun hızı","Koşu süresi; nabız","Nabız; koşu süresi","Koşunun hızı; nabız"],
+  cel=[None,"Koşu süresi Ahu'nun değiştirdiği bağımsız değişkendir; ölçülen nabız ise bağımlı değişkendir.",
+       "Bağımlı değişken doğru, ancak koşu süresi sabit tutulmaz; deneyde bilinçli olarak değiştirilir.",
+       "Koşunun hızı sabit tutulması gereken değişkendir; nabız ise ölçülen değişkendir."],
+  coz="Ahu'nun bilinçli olarak değiştirdiği değişken koşu süresidir (bağımsız değişken); koşudan sonra ölçtüğü nabız bağımlı değişkendir. Sonucun yalnız süreden kaynaklandığını söyleyebilmek için koşunun hızı, ölçüm yöntemi ve ölçüm zamanı gibi değişkenler bütün gruplarda aynı tutulmalıdır. 'Nabız; koşu süresi' çeldiricisi bağımlı değişkeni doğru bulup bağımsız değişkeni sabit sanır.")
+
+t(tip="olumsuz kök",kalip="bağlam",z="kolay",
+  k="Sağlık köşesine kalple ilgili kısa bilgi kartları hazırlanıyor.\n\n**Kartlardan hangisine yazılan bilgi kalp için <u>söylenemez</u>?**",
+  s=["Kanı süzerek içindeki atık maddeleri vücuttan atar.","Kasılıp gevşeyerek kanı damarlara pompalar.",
+     "Vücuttan ve akciğerlerden gelen kanı alır.","Göğüs boşluğunda, iki akciğerin arasında bulunur."],
+  cel=[None,"Bu doğrudur; kalp kaslı bir organdır ve pompa gibi çalışır.","Bu doğrudur; iki dolaşımın kanı da kalbe döner.","Bu doğrudur; kalp göğüs boşluğunda akciğerlerin arasındadır."],
+  coz="Kalp, kasılıp gevşeyerek kanı damarlara pompalayan kaslı bir organdır; vücuttan ve akciğerlerden dönen kanı alır ve göğüs boşluğunda akciğerlerin arasında yer alır. Kanı süzüp atık maddeleri vücuttan atmak ise boşaltım sisteminin organı olan böbreklerin görevidir.")
+
+t(tip="görüş değerlendirme",kalip="bağlam",z="zor",
+  k="Kolundaki damarların deri altında mavimsi göründüğünü fark eden Umut, 'Demek ki toplardamarlardaki kan mavidir.' diyor. Arkadaşları Umut'a şu cevapları veriyor:\nAslı: Haklısın; kan akciğere gidince maviden kırmızıya döner.\nDoğa: Toplardamar kanı da kırmızıdır; oksijeni daha az olduğu için daha koyu kırmızıdır, mavi görünmesi deri altından bakılmasındandır.\nEren: Toplardamarlarda kan yoktur, yalnız plazma vardır; bu yüzden mavi görünür.\nNaz: Kan yalnız yaralanınca hava ile temas edip kırmızı olur.\n\n**Hangi arkadaşın açıklaması bilimsel olarak doğrudur?**",
+  s=["Doğa","Aslı","Eren","Naz"],
+  cel=[None,"Kan hiçbir zaman mavi değildir; oksijen oranına göre açık ya da koyu kırmızıdır.",
+       "Toplardamarlarda da kan hücreleri ve plazmadan oluşan kanın tamamı bulunur.",
+       "Kan damar içinde de kırmızıdır; havayla temas rengini maviden kırmızıya çevirmez."],
+  coz="Kandaki kırmızı renk alyuvarlardan kaynaklanır; oksijence zengin kan açık kırmızı, oksijence fakir kan daha koyu kırmızıdır. Damarların deri altında mavimsi görünmesi, ışığın deri ve doku içinden geçerken değişmesinden kaynaklanır; kanın gerçekten mavi olduğunu göstermez. Ders kitaplarında kullanılan mavi renk de yalnız oksijence fakir kanı ayırt etmek içindir.")
+
+t(tip="karşılaştırma",kalip="uzun şıklı",z="zor",
+  k="Bir sağlık meslek lisesi öğrencisi, kalpten çıkan kanın taşındığı damar ile kalbe dönen kanın taşındığı damarı karşılaştıran bir not hazırlıyor.\n\n**Atardamar ile toplardamarın karşılaştırması hangi seçenekte doğru verilmiştir?**",
+  s=["Atardamarın duvarı daha kalın ve esnektir, içindeki kanın basıncı yüksektir; toplardamarın duvarı daha incedir ve kapakçıklar içerir.",
+     "Atardamarın duvarı daha incedir ve kapakçıklar içerir; toplardamarın duvarı daha kalındır ve içindeki kanın basıncı yüksektir.",
+     "Atardamar her zaman oksijence zengin, toplardamar her zaman oksijence fakir kan taşır; duvar yapıları aynıdır.",
+     "İkisinin de duvarı tek kat hücreden oluşur ve ikisinde de kan ile hücreler arasında madde alışverişi yapılır."],
+  cel=[None,"Özellikler iki damar arasında yer değiştirmiştir.",
+       "Kalpten akciğerlere giden atardamar oksijence fakir kan taşır; ayrıca duvar yapıları farklıdır.",
+       "Tek kat hücreli duvar ve madde alışverişi kılcal damarlara özgüdür."],
+  coz="Atardamarlar kalpten pompalanan kanı yüksek basınçla taşıdığı için duvarları kalın ve esnektir. Toplardamarlarda kanın basıncı düşüktür; duvarları daha incedir ve kanın geri akmasını önleyen kapakçıklar bulunur. Damarlar, taşıdığı kanın oksijen miktarına göre değil, kanı kalpten uzaklaştırıp uzaklaştırmadıklarına göre adlandırılır.")
+
+t(tip="deney tasarımı",kalip="bağlam",z="zor",
+  k="Fen dersinde Nil, bir arkadaşının kalp sesini stetoskopla dinlerken başka bir arkadaşı da aynı anda bilekten nabzını sayacak. İkisi de 30 saniye boyunca saydıklarını kaydedecek.\n\n**Bu etkinlikle sınanabilecek en uygun hipotez hangisidir?**",
+  s=["Bilekte hissedilen her atım, kalbin bir kasılmasına karşılık gelir.","Kalp sesi, kanın akciğerlerde oksijen almasıyla oluşur.",
+     "Nabız, yalnız egzersizden sonra ölçülebilir.","Kalp sesinin şiddeti, kişinin boyuna bağlıdır."],
+  cel=[None,"Etkinlikte akciğerlerde gaz alışverişi ölçülmemektedir; bu hipotez sınanamaz.",
+       "Etkinlik dinlenme sırasında yapılmaktadır ve nabzın her zaman ölçülebildiğini zaten gösterir.",
+       "Etkinlikte ses şiddeti ya da boy ölçülmemektedir."],
+  coz="Etkinlikte aynı 30 saniyede kalp atışları stetoskopla, bilekteki atımlar parmakla sayılmaktadır. İki sayı karşılaştırıldığında eşit ya da çok yakın çıkması, bilekte hissedilen her atımın kalbin bir kasılmasından kaynaklandığını destekler. Diğer seçeneklerdeki hipotezler için gereken veriler (gaz alışverişi, ses şiddeti, boy) bu etkinlikte toplanmamaktadır.")
+
+t(tip="neden-sonuç",kalip="bağlam",z="kolay",
+  k="Mikroskop görüntülerini inceleyen Duygu, kılcal damarların duvarının yalnız tek kat hücreden oluştuğunu öğreniyor.\n\n**Kılcal damar duvarının bu kadar ince olmasının yararı hangisidir?**",
+  s=["Maddelerin kan ile hücreler arasında kolayca geçmesini sağlar.","Kanın yüksek basınçla taşınmasını sağlar.",
+     "Kanın geriye akmasını önler.","Kanın pıhtılaşmasını sağlar."],
+  cel=[None,"Yüksek basınca dayanmak kalın ve esnek duvarlı atardamarların özelliğidir.",
+       "Geri akışı toplardamarlardaki kapakçıklar önler.","Pıhtılaşmayı kan pulcukları sağlar; damar duvarının inceliği değil."],
+  coz="Kılcal damarlar, kan ile vücut hücreleri arasında madde alışverişinin yapıldığı damarlardır. Duvarlarının tek kat hücre olması oksijen, besin, karbondioksit ve atık maddelerin bu duvardan kolayca geçmesini sağlar. Diğer seçenekler atardamar, toplardamar ve kan pulcuklarına ait özelliklerdir.")
+
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",sira=True,dogru="II ve III",
+  k="Kanın yapısını araştıran Özge, defterine şu notları aldı:\nI. Kan hücreleri kanın hacminin yarısından fazlasını oluşturur.\nII. Plazma, kan hücrelerini de içinde taşıyan sıvı kısımdır.\nIII. Sindirilmiş besinler ve atık maddeler plazmayla taşınır.\n\n**Özge'nin notlarından hangileri doğrudur?**",
+  s=ONC,
+  cel=["I yanlıştır; kanın hacminin yaklaşık yarıdan fazlası plazmadır.","I yanlıştır; II ise doğrudur.","I yanlıştır; II doğrudur.",None],
+  coz="Kanın yaklaşık %55'i plazma, %45'i kan hücreleridir; bu nedenle I yanlıştır. Plazma, kan hücrelerinin içinde yüzdüğü sıvı kısımdır (II) ve sindirilmiş besinler, atık maddeler, ilaçlar gibi maddeler plazmayla taşınır (III). 'I ve III' çeldiricisi plazma ile kan hücrelerinin oranlarını karıştıran öğrenciyi yakalar.")
+
+t(tip="görüş değerlendirme",kalip="bağlam",z="kolay",
+  k="Rol oyunu hazırlığında öğrenciler, kalbi canlandıran öğrencinin ne yapması gerektiğini konuşuyor:\nHakan: Kalp, gelen öğrencileri tutup bekletmeli.\nYasemin: Kalp, gelen öğrencileri ritimli itişlerle hem akciğer hem vücut grubuna göndermeli.\nOnur: Kalp, öğrencilere oksijen topu vermeli.\nPelin: Kalp yalnız vücut grubuna öğrenci göndermeli.\n\n**Hangi öğrencinin önerisi kalbin görevini doğru canlandırır?**",
+  s=["Yasemin","Hakan","Onur","Pelin"],
+  cel=[None,"Kalp kanı depolamaz; sürekli pompalar.","Oksijen kana akciğerlerde katılır; kalp oksijen vermez.","Kalp kanı akciğerlere de pompalar; küçük kan dolaşımı unutulmuştur."],
+  coz="Kalp, kasılıp gevşeyerek kanı ritimli biçimde damarlara pompalar; vücuttan gelen kanı akciğerlere, akciğerlerden gelen kanı vücuda gönderir. Yasemin'in önerisi hem pompalamayı hem iki dolaşımı canlandırır. Onur'un önerisi, oksijenin akciğerlerde alındığını gözden kaçırır.")
+
+t(tip="hipotez sınama",kalip="bağlam",z="zor",
+  k="Berkay, 'Vücudun neresinden ölçülürse ölçülsün, aynı anda sayılan nabız aynıdır.' hipotezini sınamak için arkadaşının bileğinden ve boynundan aynı 1 dakikada nabız saydırdı. Bilekte 78, boyunda 78 atım sayıldı.\n\n**Bu sonuç için en uygun değerlendirme hangisidir?**",
+  s=["Sonuç hipotezi destekler; iki atım da aynı kalbin kasılmalarından kaynaklanır.",
+     "Sonuç hipotezi çürütür; boyun kalbe yakın olduğu için nabız daha yüksek olmalıydı.",
+     "Sonuç hipotezi destekler; nabız damarların kendi kasılmasıyla oluştuğu için her yerde aynıdır.",
+     "Hipotez sınanamaz; nabız yalnız bilekten ölçülebilir."],
+  cel=[None,"Kalbe yakınlık atım sayısını değiştirmez; her kasılma bütün atardamarlarda bir atım oluşturur.",
+       "Sonuç doğru değerlendirilmiş ama gerekçe yanlıştır; atımlar kalbin kasılmasından kaynaklanır.",
+       "Nabız boyun, şakak, kol içi gibi atardamarın deriye yakın olduğu yerlerden de ölçülebilir."],
+  coz="Nabız, kalbin her kasılmasıyla atardamarlara pompalanan kanın oluşturduğu atımdır. Kalp tek bir pompa olduğundan aynı anda bilekte ve boyunda sayılan atımlar eşit olur; Berkay'ın sonucu (78 ve 78) hipotezi destekler. Üçüncü seçenek sonucu doğru yorumlar ama nabzın kaynağını damarların kendi kasılması sanan bir gerekçeye dayanır.")
+
+t(tip="sıralama-süreç",kalip="uzun şıklı",z="kolay",
+  k="Ders kitabının dolaşım ünitesinde kanın büyük kan dolaşımındaki yolu sözel olarak anlatılıyor.\n\n**Büyük kan dolaşımında kanın izlediği yol hangi seçenekte doğru sıralanmıştır?**",
+  s=["Kalp → atardamarlar → kılcal damarlar → toplardamarlar → kalp","Kalp → toplardamarlar → kılcal damarlar → atardamarlar → kalp",
+     "Kalp → kılcal damarlar → atardamarlar → toplardamarlar → kalp","Kalp → atardamarlar → toplardamarlar → kılcal damarlar → kalp"],
+  cel=[None,"Toplardamarlar kanı kalbe getirir; kalpten çıkan kan atardamarlara pompalanır.",
+       "Kan kalpten doğrudan kılcal damarlara geçmez; önce atardamarlara pompalanır.",
+       "Kılcal damarlar atardamarlar ile toplardamarlar arasındadır."],
+  coz="Kalp kanı atardamarlara pompalar; atardamarlar dokularda dallanarak kılcal damarlara ayrılır. Kılcal damarlarda madde alışverişi yapılır, ardından kılcal damarlar birleşerek toplardamarları oluşturur ve kan toplardamarlarla kalbe döner. Bu sıralama her iki dolaşım için de geçerlidir.")
+
+# ---------------------------------------------------------------- OYSS görselleri
+CIZ.update({
+ "P33":dolasim_sema(renkli=True,et={"akciger":"K","vucut":"L","kalp":"M"},ok_et={1:"1",2:"2",3:"3",4:"4"}),
+ "P34":tablo(["Öğrenci","Dinlenirken nabız","1 dakika ip atladıktan hemen sonra","3 dakika dinlendikten sonra"],
+    [["Aras","76","128","88"],["Beril","82","140","92"],["Cenk","70","118","78"]]),
+ "P36":kan_tup(("X","Y"),(55,45),yuzde=False),
+ "P37":akis(["Vücuttan\ngelen kan","Kalp","K","Kalp","Vücut\nhücreleri"],"#e8eaf6"),
+ "P39":tablo(["Örnek","Alındığı yer","Oksijen","Karbondioksit"],
+    [["1","Kalpten akciğerlere giden damar","Az","Çok"],["2","Akciğerlerden kalbe dönen damar","Çok","Az"],
+     ["3","Bacak kasından kalbe dönen damar","Az","Çok"]]),
+ "P40":kartlar([("Alyuvar","Akciğerlerden oksijen alıp vücut hücrelerine taşırım."),("Akyuvar","Yaralanan damarı tıkayarak kanamayı durdururum."),
+                ("Kan pulcuğu","Pıhtı oluşumunda görev alırım."),("Plazma","Kan hücrelerini, besinleri ve atıkları taşırım.")],gen=(6.4,2.8)),
+ "P41":tablo(["Öğrenci","15 s'de sayılan atım","Dakikadaki nabız"],
+    [["Ali","18","72"],["Bade","21","84"],["Ceyda","9","36"],["Deniz","20","80"],["Ece","19","76"]]),
+ "P42":venn(["a","e"],["b"],["c","d"],"Küçük kan dolaşımı","Büyük kan dolaşımı",gen=(5.6,3.4)),
+})
+GEM.update({
+ "P35":("Single scene on a classroom desk: a student-built circulation model, front view, no people. In the centre a red rubber hand-pump bulb. A thick transparent tube leaves the bulb going UP to a pair of pink sponge pieces shaped like lungs, passes through them as thin tubes, and comes back down into the bulb. A second thick transparent tube leaves the bulb going DOWN to a large yellow sponge block representing the body, passes through it as many thin tubes, and comes back up into the bulb. Liquid in all tubes is the SAME pale red colour everywhere (no colour change). Small dark arrows printed on the tubes show the flow direction. "+_ISARET+" Place a star at the bulb, a triangle at the pink lung sponges, a circle at the yellow body sponge, and a square at the thin tubes inside the yellow sponge. No text, letters or numbers.",[]),
+ "P38":("Single image: "+_DOL+". Show the vessel network clearly in the right arm, the head and the left leg. "+_ISARET+" Place a star at a red vessel in the right upper arm, a triangle at a blue vessel in the left lower leg, a circle at the network of very fine vessels in the right hand, and a square at the vessels between the heart and the lungs. No text, letters or numbers.",[]),
+ "P43":("Two equal panels side by side in a classroom. Panel 1: a homemade stethoscope made of two small plastic kitchen funnels joined by a long transparent plastic tube lies on a desk next to scissors and tape. Panel 2: one student holds the wide end of one funnel against the left side of a seated classmate's chest (over clothing) while pressing the other funnel to her own ear; a third student stands beside them looking at a wall clock with only a second hand and tick marks (no numerals) and holding a notebook. No text, letters or numbers; leave an empty band under the panels.",["1","2"]),
+})
+
 O=[]
 def o(**k): O.append(k)
-o(tip="dolaşım türleri",z="orta",g="O1",k="Görselde kan dolaşımı yolları 1–4 numaralı oklarla gösterilmiştir.",p=[("Küçük kan dolaşımına ait okları yazınız.","1 ve 2.",1,"Kısmi puan yoktur."),("Büyük kan dolaşımına ait okları yazınız.","3 ve 4.",1,"Kısmi puan yoktur."),("Oksijence zengin kanın taşındığı okları yazınız.","2 ve 3.",2,"Her doğru ok 1 puan.")])
-o(tip="damarlar",z="orta",g="O2",k="Görselde K (kapakçıklı), L (çok ince duvarlı) ve M (kalın, esnek duvarlı) damarları verilmiştir.",p=[("Damarların adlarını yazınız.","K toplardamar, L kılcal damar, M atardamar.",3,"Her doğru ad 1 puan."),("Nabzın hissedildiği damarı yazınız.","M (atardamar).",1,"Kısmi puan yoktur.")])
-o(tip="kan",z="kolay",g="O3",k="Görselde bekletilmiş kanın iki bölümü gösterilmiştir.",p=[("Üstteki ve alttaki bölümlerin adlarını yazınız.","Üst: plazma; alt: kan hücreleri.",2,"Her biri 1 puan."),("Kan hücrelerinin adlarını yazınız.","Alyuvar, akyuvar, kan pulcuğu.",3,"Her biri 1 puan.")])
-o(tip="kalp",z="orta",g="O4",k="Grafikte bir öğrencinin dinlenme ve merdiven çıkma sırasındaki nabzı verilmiştir.",p=[("Nabız değişimini açıklayınız.","Hareket edince hücrelerin oksijen ihtiyacı artar, kalp daha hızlı çalışır.",2,"Eksik 1 puan.")])
-o(tip="kalp",z="kolay",g=None,k="Kalp dolaşım sisteminin merkezidir.",p=[("Kalbin görevini yazınız.","Kanı damarlara pompalamak.",1,"Kısmi puan yoktur."),("Kalbin yapısıyla ilgili iki özellik yazınız.","Kaslı, yumruk büyüklüğünde, göğüs boşluğunda.",2,"Her özellik 1 puan.")])
-o(tip="dolaşım türleri",z="orta",g=None,k="Küçük ve büyük kan dolaşımı karşılaştırılacaktır.",p=[("Küçük kan dolaşımının yolunu ve amacını yazınız.","Kalp→akciğer→kalp; kanın oksijen alması.",2,"Her öğe 1 puan."),("Büyük kan dolaşımının yolunu ve amacını yazınız.","Kalp→vücut→kalp; hücrelere oksijen ve besin götürmek.",2,"Her öğe 1 puan.")])
-o(tip="oksijen",z="zor",g=None,k="Kanın oksijen miktarı dolaşım boyunca değişir.",p=[("Küçük dolaşımda kanın oksijen miktarının nasıl değiştiğini ve nedenini yazınız.","Artar; akciğerlerde oksijen alınır.",2,"Gerekçesiz 1 puan."),("Büyük dolaşımda nasıl değiştiğini ve nedenini yazınız.","Azalır; hücreler oksijeni kullanır.",2,"Gerekçesiz 1 puan.")])
-o(tip="kan",z="orta",g=None,k="Kan hücrelerinin görevleri farklıdır.",p=[("Alyuvar, akyuvar ve kan pulcuğunun görevlerini yazınız.","Oksijen taşıma; mikroplarla savaşma; pıhtılaşma.",3,"Her doğru görev 1 puan.")])
-o(tip="damarlar",z="kolay",g=None,k="Vücudumuzda üç çeşit damar vardır.",p=[("Damar çeşitlerini yazınız.","Atardamar, toplardamar, kılcal damar.",3,"Her biri 1 puan.")])
-o(tip="tarih",z="kolay",g=None,k="İbnü'n Nefîs dolaşım sistemi alanında önemli bir keşif yapmıştır.",p=[("İbnü'n Nefîs'in keşfini yazınız.","Küçük kan dolaşımını ilk kez keşfetmiş, anatomik çizimini yapmıştır.",2,"Eksik 1 puan.")])
-o(tip="rol oynama",z="orta",g=None,k="Rol oynama etkinliğinde toplardamar rolünü alacaksınız.",p=[("Kendinizi tanıtan iki cümle yazınız.","Kanı organlardan kalbe getiririm; içimde kapakçıklar vardır.",2,"Her doğru bilgi 1 puan.")])
-o(tip="kan",z="zor",g=None,k="Bir kişinin kan tahlilinde akyuvar sayısı normalden çok yüksek çıkmıştır.",p=[("Bu durumun olası nedenini yazınız.","Vücutta enfeksiyon/mikrop olması.",1,"Kısmi puan yoktur."),("Akyuvarların bu durumdaki görevini açıklayınız.","Mikroplarla savaşarak vücudu korur.",2,"Eksik 1 puan.")])
-o(tip="model gözlem",z="orta",g=None,k="Dolaşım sistemi modelini inceleyeceksiniz.",p=[("Modelde gözlemleyeceğiniz üç yapı ve her birinin bir özelliğini yazınız.","Kalp: kaslı; atardamar: kalın duvarlı; toplardamar: kapakçıklı; kılcal: ince.",3,"Her doğru yapı-özellik 1 puan.")])
-o(tip="damarlar",z="zor",g=None,k="Atardamar ve toplardamar karşılaştırılacaktır.",p=[("İki damar arasındaki üç farkı yazınız.","Kan yönü (kalpten/kalbe), duvar kalınlığı, kapakçık varlığı, nabız.",3,"Her fark 1 puan.")])
-o(tip="kalp",z="zor",g=None,k="Sporcuların dinlenme nabzı genellikle daha düşüktür.",p=[("Bunun nedenini açıklayınız.","Düzenli spor kalp kasını güçlendirir; her atımda daha çok kan pompalanır.",3,"Eksik 1-2 puan.")])
+
+o(tip="yapı-görev ilişkisi",z="kolay",g="P33",
+  k="Dolaşım sistemi şemasında organlar K, L ve M harfleriyle, kanın yolları 1, 2, 3 ve 4 numaralarıyla gösterilmiştir. Kırmızı oklar oksijence zengin, mavi oklar oksijence fakir kanı gösterir.",
+  p=[("K, L ve M ile gösterilen yapıların adlarını yazınız.",
+      "K: akciğerler, L: vücut hücreleri (vücut dokuları), M: kalp.",3,"Her doğru ad 1 puandır."),
+     ("Küçük kan dolaşımına ait yolların numaralarını yazınız ve bu dolaşımda kanın oksijen oranının nasıl değiştiğini belirtiniz.",
+      "1 ve 2 numaralı yollar. Kan akciğerlerde oksijen aldığı için küçük dolaşımda kanın oksijen oranı artar.",4,
+      "Yolları doğru yazıp oksijen değişimini yazmayan öğrenciye 2 puan; yalnız oksijen değişimini doğru yazana 2 puan verilir."),
+     ("3 numaralı yoldaki kan ile 4 numaralı yoldaki kan arasındaki farkı nedeniyle açıklayınız.",
+      "3 numaralı yoldaki kan oksijence zengin, 4 numaralı yoldaki kan oksijence fakirdir; çünkü kan vücut hücrelerinin yanından geçerken onlara oksijen bırakıp karbondioksit almıştır.",3,
+      "Farkı doğru yazıp nedenini açıklamayan öğrenciye 1 puan verilir.")])
+
+o(tip="veri yorumlama",z="orta",g="P34",
+  k="Beden eğitimi dersinde üç öğrencinin nabzı önce dinlenirken, sonra 1 dakika ip atladıktan hemen sonra ve en son 3 dakika dinlendikten sonra ölçüldü.",
+  p=[("Her öğrencinin ip atladıktan sonraki nabız artışını hesaplayınız. En fazla artış hangi öğrencidedir?",
+      "Aras: 128 - 76 = 52; Beril: 140 - 82 = 58; Cenk: 118 - 70 = 48. En fazla artış Beril'dedir.",3,
+      "Üç farkı doğru hesaplayıp sonucu yazmayan öğrenciye 2 puan; yalnız en yüksek değeri (140) okuyup artışı hesaplamadan Beril diyen öğrenciye 1 puan verilir."),
+     ("İp atladıktan sonra nabzın artmasının nedenini, dolaşım sisteminin göreviyle ilişkilendirerek açıklayınız.",
+      "Çalışan kasların oksijen ve besin ihtiyacı artar, daha çok karbondioksit üretilir. Kalp daha hızlı atarak kaslara birim zamanda daha çok kan pompalar.",4,
+      "Yalnız 'kaslar çalıştığı için' yazıp oksijen ihtiyacı ve kalbin pompalama hızı ilişkisini kurmayan öğrenciye 2 puan verilir."),
+     ("3 dakika dinlendikten sonraki değerler hakkında ne söylenebilir?",
+      "Üç öğrencinin de nabzı düşmüştür ama henüz dinlenme değerine dönmemiştir (Aras 88/76, Beril 92/82, Cenk 78/70); nabzın eski hâline dönmesi zaman alır.",3,
+      "Nabzın düştüğünü yazıp dinlenme değerine dönmediğini belirtmeyen öğrenciye 2 puan verilir.")])
+
+o(tip="model tasarımı",z="zor",
+  k="Fen kulübü; lastik puar, farklı kalınlıklarda şeffaf hortumlar, iki sünger, kırmızı ve mavi gıda boyası, su ve bant kullanarak küçük ve büyük kan dolaşımını gösteren bir model yapacak.",
+  p=[("Kulübün modelinde kalbi, akciğerleri ve vücut dokularını hangi malzemelerle temsil edeceğini gerekçesiyle yazınız.",
+      "Kalp: puar; sıkılınca sıvıyı hortumlara iterek pompalar. Akciğerler: bir sünger; içinden geçen ince hortumlar gaz alışverişini temsil eder. Vücut dokuları: diğer sünger; içindeki ince hortumlar kılcal damarları temsil eder.",4,
+      "Üç eşleştirmeyi yapıp gerekçe yazmayan öğrenciye 2 puan; iki eşleştirmeyi gerekçesiyle yazana 3 puan verilir."),
+     ("Atardamar, toplardamar ve kılcal damarları hortumlarla nasıl ayırt edeceğinizi yazınız.",
+      "Atardamar: puardan çıkan kalın duvarlı hortum. Toplardamar: puara geri dönen daha ince duvarlı, geniş hortum. Kılcal damarlar: süngerlerin içinden geçen en ince hortumlar.",3,
+      "İki damar türünü doğru ayırt eden öğrenciye 2 puan verilir."),
+     ("Modelde kanın oksijen oranının değişimini nasıl gösterebilirsiniz? Bu değişimin hangi dolaşımda nerede olduğunu belirtiniz.",
+      "Akciğer süngerinden çıkan hortumlarda kırmızı, vücut süngerinden çıkan hortumlarda mavi (koyu) boyalı su kullanılabilir. Küçük dolaşımda kan akciğerlerde oksijen alır; büyük dolaşımda vücut dokularında oksijen bırakır.",3,
+      "Renk kullanımını önerip değişimin yerini belirtmeyen öğrenciye 1 puan verilir.")])
+
+o(tip="model değerlendirme",z="orta",g="P35",
+  k="Bir öğrenci grubunun hazırladığı dolaşım modeli sınıfta sergileniyor. Modelde puar sıkıldığında sıvı oklar yönünde dolaşıyor.",
+  p=[("Modeldeki işaretli parçaların dolaşım sisteminde neyi temsil ettiğini yazınız.",
+      "Yıldız: kalp. Üçgen: akciğerler. Daire: vücut dokuları (vücut hücreleri). Kare: kılcal damarlar.",4,"Her doğru eşleştirme 1 puandır."),
+     ("Modelde bütün hortumlardaki sıvının rengi aynıdır. Bu durum gerçek dolaşım sistemindeki hangi değişimi göstermekte yetersiz kalır?",
+      "Kanın oksijen oranındaki değişimi gösteremez: akciğerlerden dönen kan oksijence zengin, vücuttan dönen kan oksijence fakirdir.",3,
+      "Yalnız 'renkler farklı olmalı' deyip neden farklı olması gerektiğini açıklamayan öğrenciye 1 puan verilir."),
+     ("Modeli gerçeğe daha yakın hâle getirmek için bir öneri yazınız.",
+      "Akciğer süngerinden çıkan hortumlara açık kırmızı, vücut süngerinden çıkan hortumlara koyu kırmızı ya da mavi boya eklemek; toplardamar hortumlarına tek yönlü vana (kapakçık) koymak.",3,
+      "Uygun öneriyi gerekçesiz yazan öğrenciye 2 puan verilir.")])
+
+o(tip="yapı-görev ilişkisi",z="kolay",g="P36",
+  k="Laboratuvarda döndürülen bir kan örneği tüpte iki katmana ayrılmıştır.",
+  p=[("X ve Y katmanlarının adlarını yazınız.",
+      "X: plazma (kanın sıvı kısmı). Y: kan hücreleri.",2,"Her doğru ad 1 puandır."),
+     ("Y katmanında bulunan üç kan hücresi türünü ve görevlerini yazınız.",
+      "Alyuvar: oksijen taşır. Akyuvar: vücuda giren mikroplarla savaşır. Kan pulcuğu: kanın pıhtılaşmasını sağlar.",6,
+      "Her doğru hücre-görev eşleştirmesi 2 puandır; yalnız hücre adı yazana 1 puan verilir."),
+     ("X katmanının taşıdığı iki maddeye örnek veriniz.",
+      "Sindirilmiş besinler, su, atık maddeler (üre gibi), karbondioksitin bir kısmı, ilaçlar.",2,"Her doğru örnek 1 puandır.")])
+
+o(tip="bilim tarihi",z="orta",g="P37",
+  k="İbnü'n Nefis'in 13. yüzyılda tanımladığı kan yolu, bir müze panosunda akış şemasıyla gösterilmiştir; şemada bir organın adı K harfiyle gizlenmiştir.",
+  p=[("K ile gösterilen organın adını yazınız. Şemanın 'Vücuttan gelen kan'dan ikinci 'Kalp' kutusuna kadar olan kısmı hangi dolaşımı gösterir?",
+      "K: akciğerler. Bu kısım küçük kan dolaşımını (kalp → akciğerler → kalp) gösterir.",3,
+      "Organı doğru yazıp dolaşımın adını yazmayan öğrenciye 2 puan verilir."),
+     ("K organında kanda hangi değişim olur? Bu değişimin vücut için önemini açıklayınız.",
+      "Kan karbondioksit bırakır, oksijen alır; kanın oksijen oranı artar. Böylece kalbe dönen oksijence zengin kan büyük dolaşımla vücut hücrelerine oksijen taşıyabilir.",4,
+      "Değişimi doğru yazıp önemini açıklamayan öğrenciye 2 puan verilir."),
+     ("İbnü'n Nefis'in bu çalışmasının bilim tarihi açısından önemini bir cümleyle yazınız.",
+      "Küçük kan dolaşımını ilk kez tanımlayıp anatomik çizimini yapmıştır; bu bilgi Avrupa'daki benzer çalışmalardan yüzyıllar öncedir.",3,
+      "Yalnız 'küçük dolaşımı buldu' yazıp ilk olduğunu ya da çizimini belirtmeyen öğrenciye 2 puan verilir.")])
+
+o(tip="yapı-görev ilişkisi",z="orta",g="P38",
+  k="Sağlık bilgisi kitapçığında, giyinik çocuk silueti üzerine çizilmiş dolaşım sistemi şemasında dört yer işaretlenmiştir.",
+  p=[("Yıldız ve üçgen ile gösterilen damarların türünü ve kanın bu damarlardaki akış yönünü yazınız.",
+      "Yıldız: atardamar; kan kalpten kola doğru akar. Üçgen: toplardamar; kan bacaktan kalbe doğru akar.",4,
+      "Damar türlerini doğru yazıp akış yönlerini yazmayan öğrenciye 2 puan; bir damarı akış yönüyle doğru yazana 2 puan verilir."),
+     ("Daire ile gösterilen yerdeki damarların adı nedir? Bu damarlarda ne olur?",
+      "Kılcal damarlar; kan ile el dokusundaki hücreler arasında oksijen, besin, karbondioksit ve atık madde alışverişi olur.",3,
+      "Damar adını doğru yazıp görevini yazmayan öğrenciye 1 puan verilir."),
+     ("Kare ile gösterilen damarlar hangi dolaşıma aittir? Bu damarlardaki kanın oksijen bakımından durumunu açıklayınız.",
+      "Küçük kan dolaşımına aittir. Kalpten akciğerlere giden damarlarda oksijence fakir, akciğerlerden kalbe dönen damarlarda oksijence zengin kan bulunur.",3,
+      "Dolaşımı doğru yazıp oksijen durumunu açıklamayan öğrenciye 1 puan verilir.")])
+
+o(tip="deney tasarımı",z="zor",
+  k="Asya, 'Vücut pozisyonu dinlenme nabzını etkiler mi?' sorusunu araştırmak istiyor. Sınıfında 20 gönüllü arkadaşı ve saniye ibreli bir saat var.",
+  p=[("Asya'nın araştırması için bir hipotez yazınız ve bağımsız, bağımlı değişkenleri belirtiniz.",
+      "Örnek hipotez: 'Ayakta dururken ölçülen dinlenme nabzı, uzanırken ölçülenden yüksektir.' Bağımsız değişken: vücut pozisyonu (uzanma, oturma, ayakta durma). Bağımlı değişken: nabız (atım/dakika).",4,
+      "Hipotezi uygun yazıp değişkenlerden birini yanlış belirten öğrenciye 2 puan; yalnız değişkenleri doğru belirtene 2 puan verilir."),
+     ("Deneyin adımlarını, sabit tutulacak iki değişkeni de belirterek yazınız.",
+      "Her öğrenci önce 3 dakika uzanır, sonra nabzı bilekten 1 dakika sayılır; ardından oturup 3 dakika bekler ve ölçüm tekrarlanır; sonra ayakta 3 dakika bekleyip ölçülür. Sabit tutulacaklar: ölçüm süresi (1 dakika), her pozisyonda bekleme süresi, ölçüm yeri (bilek), ölçümden önce egzersiz yapılmaması.",4,
+      "Adımları yazıp sabit değişken belirtmeyen öğrenciye 2 puan; bir sabit değişken belirtene 3 puan verilir."),
+     ("Sonuçların güvenilir olması için Asya ne yapmalıdır?",
+      "Ölçümleri her pozisyon için birkaç kez tekrarlayıp ortalama almalı ve 20 öğrencinin tamamının verilerini bir tabloya kaydedip karşılaştırmalıdır.",2,
+      "Yalnız 'tekrar etmeli' yazan öğrenciye 1 puan verilir.")])
+
+o(tip="veri yorumlama",z="zor",g="P39",
+  k="Bir laboratuvarda, aynı kişinin üç farklı damarından alınan kan örneklerinde oksijen ve karbondioksit miktarları karşılaştırıldı.",
+  p=[("1. örneğin alındığı damarda oksijen azdır. Bu damar kanı kalpten uzaklaştırdığı hâlde oksijenin neden az olduğunu açıklayınız.",
+      "Bu damardaki kan vücuttan kalbe dönmüş ve vücut hücrelerine oksijenini bırakmış kandır; kalp bu kanı oksijen alması için akciğerlere pompalar.",4,
+      "Kanın vücuttan döndüğünü yazıp akciğerlere oksijen almaya gittiğini belirtmeyen öğrenciye 2 puan verilir."),
+     ("1. ve 2. örnekler arasındaki farkın nerede ve nasıl oluştuğunu yazınız.",
+      "Akciğerlerde (akciğerlerdeki kılcal damarlarda) oluşur; kan karbondioksit bırakıp oksijen alır.",3,
+      "Yeri doğru yazıp değişimi ters yazan öğrenciye 1 puan verilir."),
+     ("3. örnekteki değerleri bacak kasının etkinliğiyle ilişkilendiriniz.",
+      "Kas hücreleri kandan oksijen alıp karbondioksit bıraktığı için kastan dönen kanda oksijen az, karbondioksit çoktur; kas çalıştıkça bu fark artar.",3,
+      "Değerleri açıklayıp kasın oksijen kullanımına değinmeyen öğrenciye 1 puan verilir.")])
+
+o(tip="hata bulma",z="orta",g="P40",
+  k="Rol oyunu için hazırlanan dört görev kartından birinde bilimsel bir hata vardır.",
+  p=[("Hatalı kartı belirleyiniz ve hatayı açıklayınız.",
+      "Akyuvar kartı hatalıdır. Yaralanan damarı tıkayıp kanamayı durdurmak (pıhtılaşma) kan pulcuklarının görevidir; akyuvarlar vücuda giren mikroplarla savaşır.",4,
+      "Hatalı kartı bulup doğru görevi yazmayan öğrenciye 2 puan verilir."),
+     ("Hatalı kartı düzeltilmiş hâliyle yeniden yazınız.",
+      "'Vücuda giren mikroplarla savaşarak vücudu korurum.'",3,
+      "Görevi doğru ama eksik ifade eden ('savaşırım') öğrenciye 2 puan verilir."),
+     ("Rol oyununda kalbi canlandıran öğrenci için bir görev kartı yazınız.",
+      "Örnek: 'Kasılıp gevşeyerek kanı hem akciğerlere hem vücuda pompalarım; vücuttan ve akciğerlerden dönen kanı alırım.'",3,
+      "Yalnız 'kanı pompalarım' yazıp iki dolaşıma değinmeyen öğrenciye 2 puan verilir.")])
+
+o(tip="veri yorumlama",z="kolay",g="P41",
+  k="Beş öğrenci, bilekten 15 saniye boyunca nabızlarını saydı ve dakikadaki nabzı hesaplayıp tabloya yazdı.",
+  p=[("15 saniyede sayılan atımdan dakikadaki nabız nasıl hesaplanır? Bir örnekle gösteriniz.",
+      "15 saniyedeki atım sayısı 4 ile çarpılır; örneğin Ali: 18 × 4 = 72 atım/dakika.",3,"Kuralı yazıp örnek vermeyen öğrenciye 2 puan verilir."),
+     ("Tablodaki değerlerden hangisi diğerlerinden çok farklıdır? Bunun olası iki nedenini yazınız.",
+      "Ceyda'nın değeri (36). Olası nedenler: nabzı başparmakla ölçmüş ya da atımları kaçırmış olabilir; parmağını yanlış yere koymuş ya da çok sert bastırmış olabilir; 15 yerine daha kısa süre saymış olabilir.",4,
+      "Farklı değeri bulup tek neden yazan öğrenciye 2 puan; yalnız değeri bulana 1 puan verilir."),
+     ("Ceyda'nın ölçümünü daha güvenilir hâle getirmek için ne önerirsiniz?",
+      "İşaret ve orta parmakla bileğin başparmak tarafından hafifçe bastırarak ölçüm yapmalı, ölçümü birkaç kez tekrarlayıp ortalamasını almalıdır.",3,
+      "Tek uygun öneri yazan öğrenciye 2 puan verilir.")])
+
+o(tip="sınıflandırma",z="orta",g="P42",
+  k="Çalışma kâğıdında Kerem'den aşağıdaki bilgileri küçük ve büyük kan dolaşımını karşılaştıran Venn şemasına harfleriyle yerleştirmesi istendi; Kerem'in yerleştirmesi şemada görülmektedir.\na) Kan akciğerlerde oksijen alır.\nb) Kan kalpten pompalanır.\nc) Kan vücut hücrelerine besin bırakır.\nd) Kan kalbe geri döner.\ne) Kanın oksijen oranı azalır.",
+  p=[("Kerem'in yanlış yerleştirdiği bilgileri harfleriyle yazınız ve her birinin doğru yerini belirtiniz.",
+      "e yanlış yerdedir; yalnız büyük kan dolaşımına yazılmalıdır (küçük dolaşımda oksijen oranı artar). d yanlış yerdedir; ortak bölüme yazılmalıdır (iki dolaşımda da kan kalbe döner).",4,
+      "İki yanlışı bulup doğru yerlerini yazmayan öğrenciye 2 puan; bir yanlışı doğru yeriyle yazana 2 puan verilir."),
+     ("Küçük kan dolaşımının vücut için temel amacını bir cümleyle yazınız.",
+      "Vücuttan dönen kanın akciğerlerde karbondioksit bırakıp oksijen almasını sağlamaktır.",2,"Yalnız 'kan akciğere gider' yazan öğrenciye 1 puan verilir."),
+     ("İki dolaşım arasındaki ilişkiyi açıklayınız.",
+      "İki dolaşım kalpte birleşir ve birbirini tamamlar: küçük dolaşımda oksijen alan kan kalbe döner ve büyük dolaşımla vücuda pompalanır; vücuttan dönen kan da yeniden küçük dolaşıma gönderilir.",4,
+      "Kalpte birleştiklerini yazıp birbirini nasıl tamamladığını açıklamayan öğrenciye 2 puan verilir.")])
+
+o(tip="model-gözlem",z="orta",g="P43",
+  k="Fen dersinde öğrenciler iki huni ve bir hortumla basit bir stetoskop yaptı ve bir arkadaşlarının kalp sesini dinledi.",
+  p=[("Öğrencilerin yaptığı araç kalp sesini duymayı nasıl kolaylaştırır?",
+      "Göğse konan geniş huni kalbin çalışırken oluşturduğu sesi toplar; ses hortumdan geçerek kulaktaki huniye ulaşır ve daha kolay duyulur.",3,
+      "Yalnız 'sesi büyütür' yazan öğrenciye 1 puan verilir."),
+     ("Arkadaşları 1 dakika ip atladıktan sonra yeniden dinlediklerinde kalp seslerinde hangi değişimi gözlemlemeleri beklenir? Nedenini açıklayınız.",
+      "Kalp sesleri daha sık (hızlı) duyulur. Kaslar daha çok oksijen ve besin istediği için kalp daha hızlı atarak daha çok kan pompalar.",4,
+      "Değişimi doğru yazıp nedenini açıklamayan öğrenciye 2 puan verilir."),
+     ("Saati tutan öğrencinin görevi nedir? Bu ölçüm nabız ölçümüyle nasıl karşılaştırılabilir?",
+      "Belirli bir sürede (ör. 1 dakika) duyulan kalp atışlarını saymak için süreyi tutar. Aynı sürede bilekten sayılan nabızla karşılaştırılırsa iki sayının eşit olduğu görülür; çünkü nabız kalbin her kasılmasıyla oluşur.",3,
+      "Süre tutmayı açıklayıp karşılaştırmayı yazmayan öğrenciye 1 puan verilir.")])
+
+o(tip="örnek olay",z="orta",
+  k="Okul gezisinde dizini taşa sürten Tuna'nın yarasından bir süre kan aktı, birkaç dakika sonra kanama durdu. Ertesi gün yaranın üzerinde kabuk oluştuğu, çevresinin hafif kızarıp ısındığı görüldü.",
+  p=[("Kanamanın durmasını sağlayan kan bileşeni hangisidir? Bu bileşenin görevini açıklayınız.",
+      "Kan pulcukları; damar zarar gördüğünde pıhtılaşmayı başlatarak yaranın kapanmasını ve kan kaybının durmasını sağlar.",3,
+      "Bileşeni doğru yazıp görevini açıklamayan öğrenciye 1 puan verilir."),
+     ("Yaradan vücuda girebilecek mikroplara karşı hangi kan hücresi görev alır?",
+      "Akyuvarlar; vücuda giren mikroplarla savaşır.",2,"Hücreyi doğru yazıp görevini yazmayan öğrenciye 1 puan verilir."),
+     ("Yaranın iyileşmesi için gereken oksijen ve besin yaraya nasıl ulaşır? Dolaşım sisteminin yapılarını kullanarak açıklayınız.",
+      "Kalp, oksijen ve besince zengin kanı atardamarlarla vücuda pompalar; atardamarlar yara bölgesinde kılcal damarlara ayrılır; oksijen ve besin kılcal damarların ince duvarından hücrelere geçer. Oksijeni alyuvarlar, besinleri plazma taşır.",5,
+      "Kalp-atardamar-kılcal damar yolunu yazıp taşıyıcı bileşenleri belirtmeyen öğrenciye 3 puan; yalnız 'kan taşır' diyen öğrenciye 1 puan verilir.")])
+
+o(tip="etkinlik tasarımı",z="zor",
+  k="Fen öğretmeni, dolaşım sistemi konusunu okul bahçesinde rol oyunu ile canlandırmak istiyor ve öğrencilerden oyunun planını hazırlamalarını bekliyor.",
+  p=[("Rol oyununda yer alacak dört rolü ve her rolün oyundaki hareketini yazınız.",
+      "Örnek: Kalp: ortada durup gelen öğrencileri ritimli itişlerle akciğer ve vücut alanlarına gönderir. Alyuvar: akciğer alanından kırmızı top (oksijen) alıp vücut alanına taşır. Akyuvar: alana giren 'mikrop' rolündeki öğrenciyi yakalar. Kan pulcuğu: ipte açılan boşluğu el ele tutuşarak kapatır.",4,
+      "Her doğru rol ve hareket 1 puandır."),
+     ("Oyun alanını kurarken damarları ve iki dolaşımı nasıl göstereceğinizi açıklayınız.",
+      "İple ya da tebeşirle iki halka çizilir; biri kalp ile akciğer alanı arasında (küçük dolaşım), diğeri kalp ile vücut alanı arasında (büyük dolaşım). Kalpten çıkan yollar atardamarı, kalbe dönen yollar toplardamarı, alanların içindeki dar yollar kılcal damarları temsil eder.",3,
+      "İki dolaşımı ayrı gösterip damar türlerini belirtmeyen öğrenciye 2 puan verilir."),
+     ("Oyunda kanın oksijen bakımından değişimini nasıl canlandırırsınız?",
+      "Alyuvarlar akciğer alanında kırmızı topları alıp mavi topları bırakır; vücut alanında kırmızı topları bırakıp mavi topları alır. Böylece küçük dolaşımda oksijenin arttığı, büyük dolaşımda azaldığı gösterilir.",3,
+      "Değişimi canlandırıp hangi dolaşımda olduğunu belirtmeyen öğrenciye 2 puan verilir.")])
