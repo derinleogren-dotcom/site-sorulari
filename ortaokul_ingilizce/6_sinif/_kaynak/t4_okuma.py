@@ -31,7 +31,7 @@ Q("R3", "K10 Çıkarım", "orta",
    ("Because the restaurant is closed.", "Söylenmedi."),
    ("Because Nil asks him every day.", "Söylenmedi.")],
   "so bağlacıyla neden-sonuç.", "He works in the evenings, so…", "Sabah evde.",
-  g=SC(dict(bg="ap_mutfak", kisiler=[("baba", "yan_gosteren", 0.4, 0.62), ("emre", "on_mutlu", 0.72, 0.62)], nesneler=[("yumurta_ikili", 0.55, 0.55, 0.08, "merkez")])), tarif="Mutfakta baba kahvaltı hazırlıyor.", beceri="çıkarım", uzun=True)
+  g=SC(dict(bg="ap_mutfak", masa=[(0.42, 0.66, 0.3)], kisiler=[("baba", "yan_gosteren", 0.34, 0.62), ("emre", "on_mutlu", 0.82, 0.62)], nesneler=[("yumurta_ikili", 0.48, 0.665, 0.06), ("ekmek", 0.57, 0.665, 0.07), ("peynir_dilim", 0.66, 0.665, 0.045)])), tarif="Mutfakta baba kahvaltı hazırlıyor.", beceri="çıkarım", uzun=True)
 # 4
 Q("R1", "K3 Görsel", "orta",
   "Read the job card.\n\n**Which job is it?**",
@@ -68,7 +68,10 @@ Q("R4", "K6 Eşleştirme", "orta",
    ("big cities – detached houses, villages – igloos, cold places – flats", "Karışık."),
    ("big cities – flats, villages – igloos, cold places – detached houses", "Karışık.")],
   "Yer-ev eşleştirmesi.", "Metindeki eşleşmeler.", "Doğru eşleşme.",
-  g=evler(["apartman", "mustakil_ev", "koy_evi"], zr="#E1F0FA"), tarif="Apartman, müstakil ev, köy evi.", beceri="eşleştirme", uzun=True)
+  g=SC(dict(_boyut=(1800, 700), ham=[lambda W, H: "".join(K.rect((0.03 + i * 0.33) * W, 0.06 * H, 0.28 * W, 0.88 * H, c, rx=18, sw=3) + K.rect((0.03 + i * 0.33) * W + 3, 0.72 * H, 0.28 * W - 6, 0.22 * H - 3, z, rx=16, sw=0.01) for i, (c, z) in enumerate([("#EEF3F8", "#C9CED6"), ("#EAF6EA", "#9CCB6B"), ("#EAF4FB", "#FFFFFF")])),
+                                      lambda W, H: K.nesne("apartman", 0.17 * W, 0.76 * H, h=0.6 * H) + K.nesne("mustakil_ev", 0.5 * W, 0.76 * H, h=0.52 * H),
+                                      IGLO(0.83, 0.78, 0.085), lambda W, H: "".join(K.circle(x * W, y * H, 6, "#FFFFFF", sw=1.5) for x, y in ((0.72, 0.15), (0.8, 0.22), (0.9, 0.12), (0.94, 0.3), (0.75, 0.35)))]),
+     [kutu(0.03 + i * 0.33, 0.07, 0.28, 0.1, t, kalin=True, maks=44) for i, t in enumerate(["1", "2", "3"])]), tarif="Apartman, müstakil ev, köy evi.", beceri="eşleştirme", uzun=True)
 # 8
 Q("R1", "K4 Tamamlama", "kolay",
   "Read the sign at the shop door.\n\n**When is the shop closed?**",
@@ -149,7 +152,11 @@ Q("R1", "K12 Bağlam", "orta",
    ("\"Pilot needed for long flights.\"", "Çiftlik değil."),
    ("\"Teacher wanted for a language school.\"", "Çiftlik değil.")],
   "Amaca uygun metin seçimi.", "Çiftlik + yaz.", "Meyve toplama ilanı.",
-  g=SC(dict(bg="ap_ciftlik", nesneler=[("pano_bos", 0.35, 0.45, 0.3, "merkez"), ("sepet", 0.75, 0.75, 0.12, "merkez")])), tarif="Çiftlikte ilan panosu.", beceri="amaca uygun okuma", uzun=True)
+  g=SCY(dict(bg="ap_ciftlik", kisiler=[("ciftci", "yan_duz", 0.72, 0.6, True)], nesneler=[("meyve_sepeti", 0.82, 0.97, 0.1)],
+             ham=[lambda W, H: K.rect(0.17 * W, 0.6 * H, 0.016 * W, 0.37 * H, "#8B5E3C", sw=2) + K.rect(0.5 * W, 0.6 * H, 0.016 * W, 0.37 * H, "#8B5E3C", sw=2),
+                  lambda W, H: K.rect(0.13 * W, 0.12 * H, 0.42 * W, 0.5 * H, "#C8935F", rx=10, sw=3) + K.rect(0.15 * W, 0.15 * H, 0.38 * W, 0.44 * H, "#E3B98A", rx=6, sw=2) +
+                               "".join(K.rect(x * W, y * H, 0.17 * W, 0.18 * H, c, rx=4, sw=2) + K.circle((x + 0.085) * W, (y + 0.015) * H, 8, "#D9534F", sw=2) for x, y, c in ((0.165, 0.18, "#FFFFFF"), (0.35, 0.18, "#FFF4B8"), (0.165, 0.39, "#D6EAF8"), (0.35, 0.39, "#D5F5E3")))]),
+       [("metin", (x + 0.005, y + 0.03, 0.16, 0.14), ["**" + a + "**", t], {"punto": 30, "hiza": "orta", "temiz": False, "aralik": 1.4}) for x, y, a, t in ((0.165, 0.18, "A", "Doctor needed"), (0.35, 0.18, "B", "Pilot needed"), (0.165, 0.39, "C", "Teacher wanted"), (0.35, 0.39, "D", "Help wanted: farm"))]), tarif="Çiftlikte ilan panosu.", beceri="amaca uygun okuma", uzun=True)
 # 17
 Q("R2", "K8 Gönderme", "orta",
   "\"Mr Aksoy is a scientist. **He** works in a laboratory.\"\n\n**Who does \"He\" refer to?**",
@@ -158,7 +165,7 @@ Q("R2", "K8 Gönderme", "orta",
    ("a student", "Yok."),
    ("the writer", "Yok.")],
   "Zamir gönderimi.", "He = Mr Aksoy.", "Mr Aksoy.",
-  g=yer("ap_lab", [("bilimci", "yan_gosteren", 0.35, 0.62)], [("mikroskop", 0.65, 0.6, 0.16, "merkez")]), tarif="Laboratuvarda bilim insanı.", beceri="gönderim")
+  g=yer("ap_lab", [("bilimci", "yan_gosteren", 0.35, 0.62)], [("mikroskop", 0.58, 0.49, 0.17), ("deney_tupu_spor", 0.7, 0.49, 0.1)]), tarif="Laboratuvarda bilim insanı.", beceri="gönderim")
 # 18
 Q("R3", "K6 Kişi seçme", "orta",
   "Read the clues: \"I wear a uniform. I work outside. I help people at the traffic lights. Who am I?\"\n\n**Which job is it?**",

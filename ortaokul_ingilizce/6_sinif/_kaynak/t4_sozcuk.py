@@ -22,7 +22,10 @@ Q("V1", "K6 Eşleştirme", "orta",
 # 4
 Q("V1", "K4 Tamamlama", "kolay", "\"A ___ grows vegetables and looks after animals.\"\n\n**Which word completes the sentence?**", "farmer",
   [("dentist", "Diş."), ("pilot", "Uçak."), ("waiter", "Restoran.")],
-  "Tanımdan sözcük.", "grows vegetables.", "farmer.", g=SC(dict(bg="ap_ciftlik", nesneler=[("havuc", 0.35, 0.75, 0.1, "merkez"), ("tavuk", 0.6, 0.72, 0.12, "merkez")])), tarif="Çiftlikte havuç ve tavuk.", beceri="tanım")
+  "Tanımdan sözcük.", "grows vegetables.", "farmer.", g=SC(dict(bg="ap_ciftlik", kisiler=[("ciftci", "yan_gosteren", 0.55, 0.6)], nesneler=[("tavuk", 0.75, 0.95, 0.12), ("tavuk_civciv", 0.84, 0.96, 0.06)],
+           ham=[lambda W, H: K.ellipse(0.24 * W, 0.86 * H, 0.17 * W, 0.07 * H, "#8B5E3C", sw=2.5) if hasattr(K, "ellipse") else "",
+                lambda W, H: "".join(K.nesne("havuc", x * W, 0.885 * H, h=0.1 * H, capa="alt", aci=-45) for x in (0.12, 0.18, 0.24, 0.30, 0.36)),
+                lambda W, H: K.ellipse(0.24 * W, 0.885 * H, 0.165 * W, 0.04 * H, "#7A5030", sw=0.01)])), tarif="Çiftlikte havuç ve tavuk.", beceri="tanım")
 # 5
 Q("V1", "K3 Görsel-sözcük", "orta", "Look at the picture.\n\n**Which type of home is it?**", "a block of flats",
   [("a detached house", "Tek ev."), ("a wooden house", "Ahşap."), ("a tent", "Çadır.")],
@@ -35,7 +38,7 @@ Q("V1", "K1 Öncüllü", "orta",
 # 7
 Q("V1", "K3 Görsel-sözcük", "orta", "Look at the picture.\n\n**What is she doing at work?**", "She is checking a patient.",
   [("She is cooking dinner.", "Hastane."), ("She is driving a bus.", "Hastane."), ("She is selling fruit.", "Hastane.")],
-  "İş rutini sözcükleri.", "Doktor, hasta çocuk.", "Hasta muayenesi.", g=yer("ap_hastane", [("doktor", "yan_gosteren", 0.35, 0.62), ("can", "yan_duz", 0.65, 0.62)]), tarif="Doktor çocuğu muayene ediyor.", beceri="eylem sözcükleri", uzun=True)
+  "İş rutini sözcükleri.", "Doktor, hasta çocuk.", "Hasta muayenesi.", g=yer("ap_hastane", [("doktor", "yan_gosteren", 0.4, 0.62), ("can", "yan_oturan", 0.6, 0.5, True)]), tarif="Doktor çocuğu muayene ediyor.", beceri="eylem sözcükleri", uzun=True)
 # 8
 Q("V1", "K8 Farklı olan", "orta", "**Which word is different?**", "garden",
   [("teacher", "Meslek."), ("engineer", "Meslek."), ("mechanic", "Meslek.")],
@@ -90,7 +93,7 @@ Q("V1", "K11 Tablo", "orta", "Look at the table.\n\n**Which word goes in the emp
 # 20
 Q("V1", "K2 Eş anlam", "orta", "\"My dad is a **cook** in a hotel.\"\n\n**Which word has the same meaning as \"cook\" here?**", "chef",
   [("cooker", "Ocak."), ("waiter", "Garson."), ("guest", "Misafir.")],
-  "Eş anlam.", "cook = chef.", "chef.", g=SC(dict(bg="ap_mutfak", kisiler=[("baba", "yan_gosteren", 0.4, 0.62)], nesneler=[("corba_kase", 0.62, 0.55, 0.08, "merkez")])), tarif="Mutfakta aşçı baba.", beceri="eş anlam")
+  "Eş anlam.", "cook = chef.", "chef.", g=SC(dict(bg="ap_mutfak", masa=[(0.47, 0.66, 0.3)], kisiler=[("baba", "yan_gosteren", 0.4, 0.62)], nesneler=[("corba_kase", 0.56, 0.665, 0.07), ("makarna_kase", 0.67, 0.665, 0.07)])), tarif="Mutfakta aşçı baba.", beceri="eş anlam")
 
 # ---------------- OYSS
 OY("V1", "OYSS (görselli)", "orta", "Look at the people.",

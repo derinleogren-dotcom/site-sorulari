@@ -498,3 +498,24 @@ def TUP(x, y, h=0.09, renk="#7FC8F8"):
         return (K.rect(x * W - w / 2, t, w, h * H, "#FFFFFF", rx=w / 2, sw=2.5) + K.rect(x * W - w / 2 + 3, t + h * H * 0.45, w - 6, h * H * 0.52, renk, rx=w / 2 - 3, sw=0.01) +
                 "".join(K.circle(x * W + dx * W, t - dy * H, 5, "#BFE6FF", sw=1.5) for dx, dy in ((0.004, 0.015), (-0.005, 0.03), (0.006, 0.045))))
     return f
+
+
+def IGLO(cx, yb, r):
+    """Kodla çizilen iglo (kütüphanede yok): kubbe, buz blok çizgileri, giriş tüneli. cx, yb taban ortası; r yarıçap (W oranı)."""
+    def f(W, H):
+        R = r * W; x, y = cx * W, yb * H
+        o = [f'<path d="M{x-R},{y} A{R},{R} 0 0 1 {x+R},{y} Z" fill="#F4FAFF" stroke="#3A3A3A" stroke-width="4"/>']
+        for k in (0.33, 0.62, 0.85):          # yatay blok sıraları
+            h = R * k; hw = math.sqrt(max(R * R - h * h, 0))
+            o.append(f'<path d="M{x-hw},{y-h} L{x+hw},{y-h}" stroke="#9DB7CC" stroke-width="3"/>')
+        for j, k in enumerate((0, 0.33, 0.62)):
+            h0 = R * k; h1 = R * (0.33 if k == 0 else (0.62 if k == 0.33 else 0.85))
+            hw = math.sqrt(R * R - h1 * h1)
+            for t in range(-3, 4):
+                xx = x + (t + (0.5 if j % 2 else 0)) * hw / 3.2
+                if abs(xx - x) < hw * 0.95: o.append(f'<path d="M{xx},{y-h0} L{xx},{y-h1}" stroke="#9DB7CC" stroke-width="3"/>')
+        e = R * 0.38; ex = x + R * 0.55
+        o.append(f'<path d="M{ex-e},{y} L{ex-e},{y-e*0.6} A{e},{e*0.9} 0 0 1 {ex+e},{y-e*0.6} L{ex+e},{y} Z" fill="#F4FAFF" stroke="#3A3A3A" stroke-width="4"/>')
+        o.append(f'<path d="M{ex-e*0.55},{y} L{ex-e*0.55},{y-e*0.45} A{e*0.55},{e*0.6} 0 0 1 {ex+e*0.55},{y-e*0.45} L{ex+e*0.55},{y} Z" fill="#2E3A46"/>')
+        return "".join(o)
+    return f

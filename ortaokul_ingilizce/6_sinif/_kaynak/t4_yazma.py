@@ -31,7 +31,7 @@ Q("W5", "K7 Düzeltme", "orta", "Defne's draft: \"my uncle work in a factory he 
 # 7
 Q("W4", "K3 Görsel betimleme", "orta", "Look at the picture. Ece is writing about the man.\n\n**Which sentence describes his job correctly?**", "He is a chef. He cooks meals in a restaurant kitchen.",
   [("He is a pilot. He flies planes.", "Mutfak."), ("He is a farmer. He grows wheat.", "Mutfak."), ("He is a doctor. He helps patients.", "Mutfak.")],
-  "Görsele uygun cümle.", "Mutfak, aşçı.", "Aşçı.", g=SC(dict(bg="ap_mutfak", kisiler=[("esnaf", "on_duz", 0.5, 0.62)], nesneler=[("tava", 0.72, 0.55, 0.1, "merkez")] if False else [("corba_kase", 0.72, 0.55, 0.1, "merkez")])), tarif="Mutfakta önlüklü aşçı.", beceri="betimleme", uzun=True)
+  "Görsele uygun cümle.", "Mutfak, aşçı.", "Aşçı.", g=SC(dict(bg="ap_mutfak", kisiler=[("esnaf", "on_duz", 0.5, 0.62)], ham=[MASA_HAM(0.32, 0.68, 0.36), lambda W, H: K.nesne("corba_kase", 0.4 * W, 0.685 * H, h=0.08 * H) + K.nesne("makarna_kase", 0.5 * W, 0.685 * H, h=0.08 * H) + K.nesne("sebze_tabak", 0.6 * W, 0.685 * H, h=0.06 * H)])), tarif="Mutfakta önlüklü aşçı.", beceri="betimleme", uzun=True)
 # 8
 Q("W4", "K4 Tamamlama", "orta", "Look at the job card.\n\n**Which sentence fits the card?**", "Mrs Er is a nurse. She works at night in a hospital.",
   [("Mrs Er is a nurse. She works in a school.", "Hastane."), ("Mrs Er is a teacher. She works at night.", "Hemşire."), ("Mrs Er is a nurse. She works in the morning.", "Gece.")],
