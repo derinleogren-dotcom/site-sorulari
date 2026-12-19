@@ -18,12 +18,9 @@ T("K6 Eşleştirme", "orta", "V1",
    ("1 – III, 2 – I, 3 – II, 4 – IV", "Yemek ile bisikleti karıştırma."),
    ("1 – IV, 2 – I, 3 – III, 4 – II", "Bahçe ile yemeği karıştırma.")],
   "Her hobi sözcüğünü ilgili nesneyle eşle.", "I atkı (örgü), II bisiklet, III saksı ve sulama kabı, IV çorba.", "1–III, 2–I, 3–IV, 4–II.",
-  g=panel([dict(bg="ap_salon", kisiler=[("nine", "yan_oturan", 0.35, 0.62)], nesneler=[("atki", 0.5, 0.55, 0.2, "merkez")]),
-           dict(bg="ap_park", kisiler=[("baba", "yan_duz", 0.3, 0.72)], nesneler=[("bisiklet", 0.65, 0.95, 0.35)]),
-           dict(bg="ap_park", kisiler=[("dede", "yan_duz", 0.3, 0.72)], nesneler=[("sulama_kabi", 0.55, 0.95, 0.2), ("saksi_bitki", 0.75, 0.95, 0.28)]),
-           dict(bg="ap_mutfak", kisiler=[("anne", "yan_duz", 0.3, 0.72)], masa=[(0.45, 0.66, 0.4)], nesneler=[("corba_kase", 0.65, 0.665, 0.18)])],
+  g=panel([p_orgu(), p_bisiklet(), p_sula(), p_yemek()],
           2, 2, ["I", "II", "III", "IV"]),
-  cizim="4 panel: örgü ören büyükanne, bisikletli baba, bahçede büyükbaba, mutfakta anne.", uyaran="resim", beceri="hobi sözcükleri")
+  cizim="4 panel: elinde şişlerle atkı ören büyükanne, bisiklete binen çocuk, sulama kabıyla çiçek sulayan büyükbaba, kepçeyle çorba pişiren anne.", uyaran="resim", beceri="hobi sözcükleri")
 
 # 3
 T("K8 Boşluk doldurma", "kolay", "V1",
@@ -225,10 +222,7 @@ O("orta", "V1", "Look at the pictures of the family's hobbies.",
    ("Write the hobby in picture III.", "gardening", 2, None),
    ("Write a sentence about picture IV. Use a frequency word (always, usually, sometimes, never).", "Mum usually cooks soup for dinner. (Hobi 2 + sıklık zarfı 2.)", 4, "Annenin yemek pişirdiği doğru yazılmış ama always/usually/sometimes/never yoksa 2 puan.")],
   "Resimden hobi sözcüğü ve sıklık zarfıyla cümle.",
-  g=panel([dict(bg="ap_salon", kisiler=[("nine", "yan_oturan", 0.35, 0.62)], nesneler=[("atki", 0.5, 0.55, 0.2, "merkez")]),
-           dict(bg="ap_park", kisiler=[("baba", "yan_duz", 0.3, 0.72)], nesneler=[("bisiklet", 0.65, 0.95, 0.35)]),
-           dict(bg="ap_park", kisiler=[("dede", "yan_duz", 0.3, 0.72)], nesneler=[("sulama_kabi", 0.55, 0.95, 0.2), ("saksi_bitki", 0.75, 0.95, 0.28)]),
-           dict(bg="ap_mutfak", kisiler=[("anne", "yan_duz", 0.3, 0.72)], masa=[(0.45, 0.66, 0.4)], nesneler=[("corba_kase", 0.65, 0.665, 0.18)])],
+  g=panel([p_orgu(kx=0.45, kisi="nine"), p_bisiklet(kx=0.45, kisi="yusuf"), p_sula(kx=0.22, kisi="baba"), p_yemek(kx=0.22, tabak=("corba_kase", "makarna_kase"))],
           2, 2, ["I", "II", "III", "IV"]),
   cizim="4 panel aile hobisi.", uyaran="resim", beceri="hobi sözcükleri")
 O("orta", "V1", "Look at Elif's evening routine.",
