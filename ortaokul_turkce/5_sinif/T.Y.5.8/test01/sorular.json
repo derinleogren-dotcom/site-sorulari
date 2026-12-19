@@ -414,7 +414,7 @@
    ],
    "cevap": "B",
    "ilke": "Aynı olay farklı türlerde farklı bakış açılarıyla yeniden ifade edilir.",
-   "veri": "Gazete haberi nesneldir; günlükte yazar kendi duygularını (kalp çizimi) anlatır.",
+   "veri": "1. metinde saat, yer, süre gibi nesnel bilgiler vardır; 2. metinde yazar korku, rahatlama ve sevinç gibi kendi duygularını anlatır.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
     "A": "Karıştırılan kavram: haber nesneldir.",
@@ -424,13 +424,12 @@
    "beceri": "tür-bakış açısı",
    "surum": 1,
    "mantik": "K5b çok sütunlu",
-   "gorsel": "gorseller/T5_Y8_V06.png",
+   "gorsel": "gorseller/T5_Y8_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki resim, aynı yangın: 1 gazete sayfası (başlık, itfaiye aracı fotoğrafı, sütunlar); 2 günlük defteri (tarih, el yazısı satırlar, kalp ve itfaiye çizimi).",
+    "tur": "grafik",
+    "tarif": "İki metin: 1 mahalle gazetesi haberi (nesnel); 2 günlük (duygusal), aynı yangın",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.Y.5.8/T5_Y8_V06.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 10,
    "kod": "T5_Y8_010",
@@ -448,32 +447,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Haberden bir cümle: \"Dün saat 14.00'te Lale Sokak'taki bir evde çıkan yangın, itfaiyenin müdahalesiyle 20 dakikada söndürüldü.\"\n\n<b>Bu cümle 2. resimdeki türe uygun biçimde nasıl yeniden yazılır?</b>",
+   "kok": "Haberden bir cümle: \"Dün okulumuzda düzenlenen bilim fuarında 5. sınıf öğrencileri 24 deney sergiledi.\"\n\n<b>Bu cümle 2. resimdeki türe uygun biçimde nasıl yeniden yazılır?</b>",
    "secenekler": [
-    "Lale Sokak'ta yangın çıktı, itfaiye geldi.",
-    "Yangın 20 dakikada söndürüldü.",
-    "Sevgili günlüğüm, dün öğleden sonra sokağımızdaki evden dumanlar yükselince çok korktum; itfaiyeciler gelince içim rahatladı.",
-    "Yangınlar genellikle elektrik kaçağından çıkar."
+    "Bilim fuarı yapıldı, deneyler sergilendi.",
+    "Fuarda 24 deney vardı.",
+    "Sevgili günlüğüm, dün bilim fuarında yanardağ deneyimizi anlatırken önce heyecandan sesim titredi ama herkes alkışlayınca çok gururlandım.",
+    "Deneyler bilimin temelidir."
    ],
    "cevap": "C",
    "ilke": "Bir metin, bağlamı korunarak başka bir türe ve bakış açısına dönüştürülebilir.",
-   "veri": "Günlük, birinci kişi ağzından duyguları anlatır; A olayın bağlamını koruyup duyguyla yeniden ifade eder.",
+   "veri": "Günlük, birinci kişi ağzından duyguları anlatır; C olayın bağlamını koruyup duygularla yeniden ifade eder.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: haber dili sürmüştür.",
-    "A": "Eksik adım: duygu yoktur.",
+    "A": "Eksik adım: haber dili sürmüştür.",
+    "B": "Eksik adım: duygu yoktur.",
     "D": "Ters ilişki: bağlamdan kopmuştur."
    },
    "beceri": "türe dönüştürme",
    "surum": 1,
    "mantik": "Tip3d dönüştürme",
-   "gorsel": "gorseller/T5_Y8_V06.png",
+   "gorsel": "gorseller/T5_Y8_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki resim, aynı yangın: 1 gazete sayfası (başlık, itfaiye aracı fotoğrafı, sütunlar); 2 günlük defteri (tarih, el yazısı satırlar, kalp ve itfaiye çizimi).",
+    "tur": "grafik",
+    "tarif": "İki metin: 1 okul gazetesi bilim fuarı haberi; 2 boş bırakılmış günlük sayfası",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.Y.5.8/T5_Y8_V06.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 11,
    "kod": "T5_Y8_011",

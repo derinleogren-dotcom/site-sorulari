@@ -1,0 +1,193 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K9_OYSS_01.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "kolay",
+    "uyaran": "resim",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Ada, akşam pencereden dışarı bakarken ertesi sabahla ilgili bir tahminde bulundu.",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Resimde Ada'nın yararlanabileceği iki ipucunu ve bu ipuçlarına dayanan tahminini yazınız.",
+      "beklenen": "İpuçları: yoğun kar yağışı, karla kaplı arabalar, kar küreme aracı · Tahmin: Sabah yollar karla kaplı ve kaygan olacak.",
+      "puan": 6
+     },
+     {
+      "label": "b",
+      "kok": "Ada'nın bu tahmine dayanarak ailesine söyleyebileceği bir öneri cümlesi yazınız.",
+      "beklenen": "Örnek: Sabah yollar kaygan olabilir; okula biraz erken çıkalım, ben de spor ayakkabı yerine botlarımı giyeyim.",
+      "puan": 6
+     }
+    ],
+    "puan": 12,
+    "beklenen": "a) İpuçları: yoğun kar yağışı, karla kaplı arabalar, kar küreme aracı · Tahmin: Sabah yollar karla kaplı ve kaygan olacak.; b) Örnek: Sabah yollar kaygan olabilir; okula biraz erken çıkalım, ben de spor ayakkabı yerine botlarımı giyeyim.",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da her ipucu 2, tahmin 2; b'de tahmine dayanan öneri 6 puan.",
+     "sifir": "İpucu ve tahmin yazılamamış."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Akşam penceresinden yoğun kar, kalın karla kaplı arabalar, geçen kar küreme aracı; Ada izliyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "kod": "T5_K9_OYSS_01",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
+    "no": 1,
+    "gorsel": "gorseller/T5_K9_OYSS_01.png"
+   }
+  },
+  {
+   "no": 2,
+   "kaynak": "gemini+kart",
+   "gorsel": "gorseller/T5_K9_OYSS_02.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "orta",
+    "uyaran": "resim",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Elif, kütüphaneden aldığı kitabı henüz açmadı; kapağına bakarak konusunu tahmin etmeye çalışıyor.",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Kapaktaki resimden ve kitabın adından yola çıkarak Elif'in yapabileceği bir tahmini gerekçesiyle yazınız.",
+      "beklenen": "Örnek: Kapakta büyüteçle ayak izlerini inceleyen bir kız ve eski bir konak var, adı da Konaktaki Ayak İzleri; bence bir kızın konaktaki gizemli bir olayı çözdüğü bir dedektif öyküsü anlatılıyor.",
+      "puan": 6
+     },
+     {
+      "label": "b",
+      "kok": "Elif'in tahminini nasıl doğrulayabileceğini yazınız.",
+      "beklenen": "Kitabı okuyarak ya da arka kapaktaki tanıtım yazısına bakarak",
+      "puan": 6
+     }
+    ],
+    "puan": 12,
+    "beklenen": "a) Örnek: Kapakta büyüteçle ayak izlerini inceleyen bir kız ve eski bir konak var, adı da Konaktaki Ayak İzleri; bence bir kızın konaktaki gizemli bir olayı çözdüğü bir dedektif öyküsü anlatılıyor.; b) Kitabı okuyarak ya da arka kapaktaki tanıtım yazısına bakarak",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da tahmin 3, kapaktan ipucuna dayanan gerekçe 3; b 6 puan.",
+     "sifir": "Tahmin ve doğrulama yolu yazılamamış."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "resim+kart",
+     "tarif": "Kitap kapağı: gece büyüteçle ayak izlerini inceleyen kız, eski konak, kara kedi + kitap adı kartı",
+     "durum": "bekliyor",
+     "cizen": "gemini + kompoze.py"
+    },
+    "kod": "T5_K9_OYSS_02",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
+    "no": 2,
+    "gorsel": "gorseller/T5_K9_OYSS_02.png"
+   }
+  },
+  {
+   "no": 3,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_K9_OYSS_03.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "orta",
+    "uyaran": "grafik",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "5-D sınıfındaki 20 öğrenci, öğretmenlerinin yarıda bıraktığı bir öykünün sonunu tahmin etti; öykünün sonu okununca tahminlerini değerlendirdiler.",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Grafiğe göre tahmini tam olarak doğru çıkan ve çıkmayan öğrenci sayılarını yazınız.",
+      "beklenen": "Tam doğru: 9 · Tam doğru çıkmayan: 6 + 5 = 11",
+      "puan": 6
+     },
+     {
+      "label": "b",
+      "kok": "Tahmini yanlış çıkan bir arkadaşınıza bir dahaki sefer için iki öneri yazınız.",
+      "beklenen": "Öyküdeki olayların sırasına dikkat etmek; kahramanların davranışlarından ipucu çıkarmak; başlığı göz önünde bulundurmak; birden çok ipucunu birlikte kullanmak (herhangi ikisi)",
+      "puan": 6
+     }
+    ],
+    "puan": 12,
+    "beklenen": "a) Tam doğru: 9 · Tam doğru çıkmayan: 6 + 5 = 11; b) Öyküdeki olayların sırasına dikkat etmek; kahramanların davranışlarından ipucu çıkarmak; başlığı göz önünde bulundurmak; birden çok ipucunu birlikte kullanmak (herhangi ikisi)",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da her sayı 3; b'de her öneri 3 puan.",
+     "sifir": "Grafik okunamamış, öneri yazılamamış."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Sütun grafik: 5-D sınıfında (20 öğrenci) öykü sonu tahmini (doğru 9, kısmen 6, yanlış 5)",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "kod": "T5_K9_OYSS_03",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
+    "no": 3,
+    "gorsel": "gorseller/T5_K9_OYSS_03.png"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 4,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K9_OYSS_04.png",
+   "neden": "tekrar",
+   "soru": {
+    "tur": "açık uçlu",
+    "zorluk": "zor",
+    "uyaran": "resim",
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Emir, okul bahçesinde gördüklerini arkadaşına gösteriyor.",
+    "parts": [
+     {
+      "label": "a",
+      "kok": "Resimdeki bir gözlemi ve bu gözleme dayanan tahmini ayrı ayrı yazınız.",
+      "beklenen": "Gözlem: Leylekler yuvalarına dönüyor / ağaçlar tomurcuklanmış / dağlardaki kar eriyor · Tahmin: Havalar ısınacak, yakında ağaçlar çiçek açacak.",
+      "puan": 5
+     },
+     {
+      "label": "b",
+      "kok": "Emir'in bu tahmini sınıfta anlatırken kurabileceği iki cümle yazınız; cümlelerden birinde tahmin bildiren bir ifade kullanınız.",
+      "beklenen": "Örnek: Bu sabah okul bahçesindeki direğe leyleklerin döndüğünü gördüm. Bence havalar ısınacak, birkaç gün içinde ağaçlar çiçek açabilir.",
+      "puan": 6
+     }
+    ],
+    "puan": 11,
+    "beklenen": "a) Gözlem: Leylekler yuvalarına dönüyor / ağaçlar tomurcuklanmış / dağlardaki kar eriyor · Tahmin: Havalar ısınacak, yakında ağaçlar çiçek açacak.; b) Örnek: Bu sabah okul bahçesindeki direğe leyleklerin döndüğünü gördüm. Bence havalar ısınacak, birkaç gün içinde ağaçlar çiçek açabilir.",
+    "puanlama_anahtari": {
+     "tam": "a ve b doğru: 12 puan.",
+     "kismi": "a'da gözlem 3, tahmin 3; b'de gözlem cümlesi 3, tahmin ifadeli cümle 3 puan.",
+     "sifir": "Gözlem ve tahmin ayırt edilememiş."
+    },
+    "surum": 1,
+    "cizim": {
+     "tur": "resim",
+     "tarif": "İlkbahar: tomurcuklu ağaçlar, direkteki yuvaya dönen leylekler, dağlarda eriyen kar; Emir gösteriyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "kod": "T5_K9_OYSS_04",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
+    "no": 4,
+    "gorsel": "gorseller/T5_K9_OYSS_04.png"
+   }
+  }
+ ]
+}

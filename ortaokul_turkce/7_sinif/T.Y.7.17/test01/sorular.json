@@ -17,7 +17,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Ece, okul gazetesi için yazdığı \"Kitap Okuma Oranımız\" başlıklı yazısına bir grafik yerleştirmiş; ancak grafiğin altındaki kaynak bandını boş bırakmıştır.\n\n<b>Ece, boş kaynak bandını neden doldurmalıdır?</b>",
+   "kok": "Ece, okul gazetesi için yazdığı yazıya bir grafik yerleştirmiş; ancak grafiğin altındaki kaynak satırını boş bırakmıştır.\n\n<b>Ece, boş bıraktığı kaynak satırını neden doldurmalıdır?</b>",
    "secenekler": [
     "Sayısal verinin güvenilirliğini göstermek ve okurun doğrulayabilmesini sağlamak için",
     "Sayfayı süslemek için",
@@ -26,8 +26,8 @@
    ],
    "cevap": "A",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "Kaynak = güvenilirlik.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Grafikte oranlar var; kaynak satırı boş.",
+   "sonuc": "Sayısal veri kullanıldığında kaynak belirtilmesi, verinin güvenilirliğini gösterir ve okurun doğrulamasını sağlar. Doğru cevap A'dır.",
    "celdiriciler": {
     "B": "İlgisiz.",
     "C": "İlgisiz.",
@@ -36,13 +36,12 @@
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K1 kaynak gösterme",
-   "gorsel": "gorseller/T7_Y17_V01.png",
+   "gorsel": "gorseller/T7_Y17_001.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yazı sayfasında sütun grafiği; kaynak bandı boş.",
+    "tur": "grafik",
+    "tarif": "Okul gazetesi sayfası: \"Kitap Okuma Oranımız\" yazısı, 2023-2026 sütun grafiği (%35, %42, %51, %63) ve altında boş bırakılmış \"Kaynak: ......\" satırı.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V01.png"
+    "cizen": "matplotlib"
    },
    "no": 1,
    "kod": "T7_Y17_001",
@@ -59,7 +58,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem, \"Uyku ve Başarı\" konulu yazısının ortasına çerçeveli bir kutu eklemiştir.\n\n<b>Kerem sayfaya bu kutuyu ekleyerek hangi düşünceyi geliştirme yolunu kullanmıştır?</b>",
+   "kok": "Kerem, \"Uyku ve Başarı\" konulu yazısının ortasına bir uzmanın sözünü eklemiştir.\n\n<b>Kerem yazısına bu sözü ekleyerek hangi düşünceyi geliştirme yolunu kullanmıştır?</b>",
    "secenekler": [
     "Tanımlama",
     "Benzetme",
@@ -68,23 +67,22 @@
    ],
    "cevap": "D",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "Uzman alıntısı.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Yazıda bir uzmanın sözü tırnak içinde, adıyla birlikte verilmiştir.",
+   "sonuc": "Düşünceyi desteklemek için bir uzmanın sözüne başvurmak tanık göstermedir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Yol karıştırma.",
-    "C": "Yol karıştırma.",
-    "A": "Yol karıştırma."
+    "A": "Uyku kavramı tanımlanmamıştır.",
+    "B": "Bir şey başka bir şeye benzetilmemiştir.",
+    "C": "Somut bir örnek olay verilmemiştir."
    },
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K2 alıntı kutusu",
-   "gorsel": "gorseller/T7_Y17_V02.png",
+   "gorsel": "gorseller/T7_Y17_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bilim insanından alıntı kutusu.",
+    "tur": "kart",
+    "tarif": "Kart: \"Uyku ve Başarı\" yazısından bir bölüm; çerçeveli kutuda bir uyku araştırmacısının tırnak içindeki sözü ve adı.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V02.png"
+    "cizen": "kompoze.py"
    },
    "no": 2,
    "kod": "T7_Y17_002",
@@ -102,7 +100,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Can da yazısına bir bilim insanının sözünü, Kerem'in sayfasındaki gibi bir kutuyla eklemek istemektedir.\n\n<b>Can'ın alıntıyı doğru kullanması için aşağıdakilerden hangisini yapması gerekir?</b>",
+   "kok": "Can, yazısına bir yazarın sözünü eklemiş ama bunu paragrafta göstermemiştir.\n\n<b>Can'ın alıntıyı doğru kullanması için aşağıdakilerden hangisini yapması gerekir?</b>",
    "secenekler": [
     "Sözü kendi sözüymüş gibi tırnak kullanmadan yazmalı ve kimin söylediğini belirtmemelidir.",
     "Sözü tırnak içinde aynen aktarmalı, sözün sahibini belirtmeli ve alıntıyı kendi düşüncesine bağlamalıdır.",
@@ -111,8 +109,8 @@
    ],
    "cevap": "B",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "Doğru alıntı kuralları.",
-   "sonuc": "Doğru cevap B'dir.",
+   "veri": "İkinci cümle alıntı ama tırnak ve sözün sahibi yok; yalnız kenar notunda belirtilmiş.",
+   "sonuc": "Alıntı tırnak içinde aynen verilmeli, sahibi belirtilmeli ve yazarın düşüncesine bağlanmalıdır. Doğru cevap B'dir.",
    "celdiriciler": {
     "A": "İntihal.",
     "C": "Çarpıtma.",
@@ -121,13 +119,12 @@
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K3 alıntı kuralı",
-   "gorsel": "gorseller/T7_Y17_V02.png",
+   "gorsel": "gorseller/T7_Y17_003.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bilim insanından alıntı kutusu.",
+    "tur": "kart",
+    "tarif": "Kart: Can'ın paragrafı (ikinci cümle tırnaksız ve sahibi belirtilmeden alınmış) ve kaynak notu.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V02.png"
+    "cizen": "kompoze.py"
    },
    "no": 3,
    "kod": "T7_Y17_003",
@@ -144,7 +141,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif'in çevre yazısındaki kalın genel cümle şudur: \"Çevreyi korumak için herkes bir şeyler yapabilir.\" Altındaki satırların başında çöp kutusu, bisiklet ve fidan simgeleri vardır.\n\n<b>Simgelere uygun örnek satırları hangisinde verilmiştir?</b>",
+   "kok": "Elif, çevre yazısında genel bir cümlenin altına üç örnek yazacak; her örneğin konusunu ayraç içinde belirlemiştir.\n\n<b>Elif'in belirlediği konulara uygun örnek satırları hangisinde sırasıyla verilmiştir?</b>",
    "secenekler": [
     "Uzun duş almak – araba kullanmak – ağaç kesmek",
     "Atıkları ayrıştırmak – kısa mesafelerde bisiklet kullanmak – fidan dikmek",
@@ -153,8 +150,8 @@
    ],
    "cevap": "B",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "Çöp kutusu, bisiklet, fidan.",
-   "sonuc": "Doğru cevap B'dir.",
+   "veri": "Konular: evdeki atıklar, okula ulaşım, bahçe ve doğa; örnekler çevreyi korumalı.",
+   "sonuc": "Atıkları ayrıştırmak (evdeki atıklar), kısa mesafede bisiklet (ulaşım), fidan dikmek (doğa) hem konulara hem genel cümleye uyar. Doğru cevap B'dir.",
    "celdiriciler": {
     "A": "Ters örnekler.",
     "C": "Ters örnekler.",
@@ -163,13 +160,12 @@
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K4 örnek yazma",
-   "gorsel": "gorseller/T7_Y17_V03.png",
+   "gorsel": "gorseller/T7_Y17_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Genel cümle ve üç örnek: çöp kutusu, bisiklet, fidan.",
+    "tur": "kart",
+    "tarif": "Kart: Elif'in taslağı: genel cümle ve konuları verilmiş üç boş örnek satırı (evdeki atıklar, okula ulaşım, bahçe ve doğa).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 4,
    "kod": "T7_Y17_004",
@@ -186,7 +182,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, çevre yazısında genel bir cümlenin altına simgeli üç madde sıralamıştır.\n\n<b>Elif'in sayfadaki düzenlemesi hangi düşünceyi geliştirme yoluna dayanır?</b>",
+   "kok": "Okul dergisinde yayımlanan kısa bir yazı aşağıda verilmiştir.\n\n<b>Yazıdaki genel düşünce hangi düşünceyi geliştirme yoluyla desteklenmiştir?</b>",
    "secenekler": [
     "Sayısal veri",
     "Tanık gösterme",
@@ -195,23 +191,22 @@
    ],
    "cevap": "D",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "Genel → örnekler.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Genel düşüncenin ardından Deniz, Irmak, Çınar... adları sıralanmış.",
+   "sonuc": "Genel yargı somut adlar sıralanarak desteklenmiştir; bu örneklemedir. \"Beş arkadaş\" sayısı yargıyı desteklemez, yalnızca ek bilgidir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Yol karıştırma.",
-    "C": "Yol karıştırma.",
-    "A": "Yol karıştırma."
+    "A": "\"Beş arkadaşımız\" ifadesindeki sayı sayısal veri sanılmış; düşünceyi desteklemez.",
+    "B": "Kimsenin sözü aktarılmamıştır.",
+    "C": "Adların doğadan alınması benzetme sanılmış."
    },
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K5 örnekleme düzeni",
-   "gorsel": "gorseller/T7_Y17_V03.png",
+   "gorsel": "gorseller/T7_Y17_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Genel cümle ve üç örnek: çöp kutusu, bisiklet, fidan.",
+    "tur": "kart",
+    "tarif": "Kart: okul dergisinde doğadan alınmış kişi adlarını sıralayan paragraf.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 5,
    "kod": "T7_Y17_005",
@@ -228,7 +223,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, \"Kâğıt mı, Ekran mı?\" başlıklı yazısına iki sütunlu bir kutu eklemiştir.\n\n<b>Bu kutudan yola çıkılarak yazılacak paragrafta hangi yol kullanılır ve hangi ifade en uygundur?</b>",
+   "kok": "Defne, \"Kâğıt mı, Ekran mı?\" başlıklı yazısı için bir tablo hazırlamıştır.\n\n<b>Bu tablodan yola çıkılarak yazılacak paragrafta hangi yol kullanılır ve hangi ifade tabloya en uygundur?</b>",
    "secenekler": [
     "Karşılaştırma – \"Kâğıt kitap göz yormaz; e-kitap ise daha kolay taşınır.\"",
     "Benzetme – \"Kitap bir dosttur.\"",
@@ -237,8 +232,8 @@
    ],
    "cevap": "A",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "İki sütun, artı-eksi.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Tablo iki ögenin aynı ölçütlerdeki farklarını gösteriyor.",
+   "sonuc": "İki ögenin benzer ve farklı yönlerini ortaya koymak karşılaştırmadır; A'daki ifade tablodaki göz ve taşıma satırlarıyla uyumludur. Doğru cevap A'dır.",
    "celdiriciler": {
     "B": "Yol karıştırma.",
     "C": "Yol karıştırma.",
@@ -247,13 +242,12 @@
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K6 kutu-karşılaştırma",
-   "gorsel": "gorseller/T7_Y17_V04.png",
+   "gorsel": "gorseller/T7_Y17_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kâğıt kitap – e-kitap iki sütunlu kutu.",
+    "tur": "grafik",
+    "tarif": "Tablo: kâğıt kitap ve e-kitabın üçer özelliği (göz yorgunluğu, taşıma, enerji).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V04.png"
+    "cizen": "matplotlib"
    },
    "no": 6,
    "kod": "T7_Y17_006",
@@ -312,7 +306,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, sayfadaki dört şeridin her birine bir düşünceyi geliştirme yolunun simgesini koymuştur: yukarıdan aşağıya tanımlama, tanık gösterme, sayısal veri ve benzetme.\n\nBir öğrencinin yazısındaki paragraflar:\nI. \"Vatanseverlik, insanın yurduna duyduğu derin sevgidir.\"\nII. \"Atatürk 'Ne mutlu Türküm diyene!' demiştir.\"\nIII. \"Örneğin Kurtuluş Savaşı'nda Şerife Bacı cepheye kağnıyla cephane taşımıştır.\"\nIV. \"Vatan, bir ağacın kökleri gibidir; bizi toprağa bağlar.\"\n\n<b>Numaralanmış paragraflardan hangisi şeritlerdeki dört simgeden hiçbirine karşılık gelmez?</b>",
+   "kok": "Öğretmen, çalışma kâğıdındaki her şeride bir düşünceyi geliştirme yolu yazmıştır. Bir öğrencinin yazısındaki paragraflar şunlardır:\n\nI. \"Vatan, bir milletin üzerinde yaşadığı ve uğrunda her şeyi göze aldığı topraktır.\"\nII. \"Atatürk 'Ne mutlu Türküm diyene!' demiştir.\"\nIII. \"Örneğin Kurtuluş Savaşı'nda Şerife Bacı cepheye kağnıyla cephane taşımıştır.\"\nIV. \"Vatan, bir ağacın kökleri gibidir; bizi toprağa bağlar.\"\n\n<b>Numaralanmış paragraflardan hangisi çalışma kâğıdındaki şeritlerin hiçbirine karşılık gelmez?</b>",
    "secenekler": [
     "III",
     "I",
@@ -321,8 +315,8 @@
    ],
    "cevap": "A",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "I tanım, II tanık, IV benzetme; III örnekleme (şeritte yok).",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Şeritler: tanımlama, tanık gösterme, sayısal veri, benzetme. III örnekleme.",
+   "sonuc": "I tanımlama, II tanık gösterme, IV benzetmedir; III örneklemedir ve şeritlerde yoktur. Doğru cevap A'dır.",
    "celdiriciler": {
     "B": "Tanım şeridi.",
     "C": "Tanık şeridi.",
@@ -331,13 +325,12 @@
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K8 şerit eşleştirme",
-   "gorsel": "gorseller/T7_Y17_V06.png",
+   "gorsel": "gorseller/T7_Y17_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört paragraf şeridi: tanım, tanık, sayısal veri, benzetme simgeleri.",
+    "tur": "kart",
+    "tarif": "Kart: yazma atölyesi çalışma kâğıdı; dört şerit: tanımlama, tanık gösterme, sayısal veri, benzetme.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V06.png"
+    "cizen": "kompoze.py"
    },
    "no": 8,
    "kod": "T7_Y17_008",
@@ -354,7 +347,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yazma atölyesinde dağıtılan çalışma kâğıdındaki şeritlerde bazı düşünceyi geliştirme yolları simgelerle gösterilmiştir. Eşittir işareti tanımlamayı, ≈ işareti benzetmeyi anlatmaktadır.\n\n<b>Şeritlerde gösterilmeyen düşünceyi geliştirme yolu hangisidir?</b>",
+   "kok": "Selin, yazma atölyesinde farklı düşünceyi geliştirme yollarını kullanarak bir paragraf yazmıştır.\n\n<b>Selin'in paragrafında kullanılmayan düşünceyi geliştirme yolu hangisidir?</b>",
    "secenekler": [
     "Tanımlama",
     "Örnekleme",
@@ -363,23 +356,22 @@
    ],
    "cevap": "B",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "Dört simge: tanım, tanık, sayısal, benzetme.",
-   "sonuc": "Doğru cevap B'dir.",
+   "veri": "Paragrafta tanım (göç), sayısal veri (10 000 km), tanık (Dr. Murat Er) ve benzetme (nehir gibi) var.",
+   "sonuc": "Paragrafta \"örneğin\" ile verilen ya da somut bir olay örneği yoktur. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Var.",
-    "C": "Var.",
-    "D": "Var."
+    "A": "İlk cümle tanımdır.",
+    "C": "Kuş bilimcinin sözü tanık göstermedir.",
+    "D": "Son cümle benzetmedir."
    },
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K9 eksik yol",
-   "gorsel": "gorseller/T7_Y17_V06.png",
+   "gorsel": "gorseller/T7_Y17_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört paragraf şeridi: tanım, tanık, sayısal veri, benzetme simgeleri.",
+    "tur": "kart",
+    "tarif": "Kart: Selin'in göç konulu dört cümlelik paragrafı (tanım, sayısal veri, tanık, benzetme).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V06.png"
+    "cizen": "kompoze.py"
    },
    "no": 9,
    "kod": "T7_Y17_009",
@@ -480,7 +472,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Ece'nin yazısının ana düşüncesi şudur: \"Okulumuzda kitap okuma oranı her yıl artıyor.\"\n\n<b>Sayfadaki grafiğin bu yazıya en uygun katkısı hangisidir?</b>",
+   "kok": "Deniz'in yazısının ana düşüncesi şudur: \"Öğrencilerin hafta sonu ekran süresi hafta içine göre çok artıyor.\"\n\n<b>Sayfadaki grafiğin bu yazıya en uygun katkısı hangisidir?</b>",
    "secenekler": [
     "Yazıyı yalnızca görsel olarak süsler.",
     "Yazının konusunu değiştirir.",
@@ -489,8 +481,8 @@
    ],
    "cevap": "C",
    "ilke": "Yazar; tanımlama, örnekleme, karşılaştırma, benzetme, tanık gösterme ve sayısal verilerden yararlanma yollarını amacına uygun seçerek düşüncesini geliştirir ve destekler.",
-   "veri": "Sayısal veri = kanıt.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "Grafikte hafta içi 2, hafta sonu 4,5 saat; kaynak belirtilmiş.",
+   "sonuc": "Grafik ana düşünceyi kaynağı belli, ölçülebilir verilerle destekler ve yazının inandırıcılığını artırır. Doğru cevap C'dir.",
    "celdiriciler": {
     "B": "Ters.",
     "A": "Dar.",
@@ -499,13 +491,12 @@
    "beceri": "düşünceyi geliştirme (yazma)",
    "surum": 1,
    "mantik": "K12 grafik katkısı",
-   "gorsel": "gorseller/T7_Y17_V01.png",
+   "gorsel": "gorseller/T7_Y17_012.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yazı sayfasında sütun grafiği; kaynak bandı boş.",
+    "tur": "grafik",
+    "tarif": "Okul gazetesi sayfası: \"Hafta Sonu Ekranları\" yazısı, hafta içi-hafta sonu ekran süresi grafiği ve kaynak satırı (Okul Rehberlik Servisi anketi, 2026).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/7/T.Y.7.17/T7_Y17_V01.png"
+    "cizen": "matplotlib"
    },
    "no": 12,
    "kod": "T7_Y17_012",

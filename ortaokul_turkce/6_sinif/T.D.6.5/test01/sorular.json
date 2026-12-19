@@ -147,32 +147,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Spiker, arkasındaki ekran gösterilirken şöyle der: \"Yarın sabahtan itibaren Doğu Anadolu'da yoğun kar yağışı bekleniyor. Hava sıcaklığı sıfırın altında 10 dereceye kadar düşecek. Sürücülerin zincir bulundurması gerekiyor.\"\n\n<b>Ekrandaki termometrenin düşük göstermesi, haberdeki hangi bilgiyi desteklemektedir?</b>",
+   "kok": "Hava durumu haberinde spiker şunları söyler: \"Yarın Rize'de sağanak yağış bekleniyor, sıcaklık 14 derece olacak. Konya'da hava güneşli, sıcaklık 22 derece. Kars'ta ise kar yağışı var; sıcaklık sıfırın altında 3 derece.\" Bu sırada ekranda bir tablo gösterilmektedir.\n\n<b>Spikerin sözlerine göre ekrandaki tabloda hangi bilgi yanlış yazılmıştır?</b>",
    "secenekler": [
-    "Yağışın yarın sabah başlayacağı",
-    "Sürücülerin zincir bulundurması gerektiği",
-    "Yağışın Doğu Anadolu'da olacağı",
-    "Sıcaklığın sıfırın altında 10 dereceye düşeceği"
+    "Rize'nin hava durumu",
+    "Konya'nın sıcaklığı",
+    "Kars'ın hava durumu",
+    "Kars'ın sıcaklığı"
    ],
-   "cevap": "D",
-   "ilke": "Görsel ögeler sözlü bilgiyi destekler.",
-   "veri": "Termometre sıcaklığı gösterir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Dinlenen haberdeki bilgiler, ekrandaki görsellerle karşılaştırılarak doğruluğu denetlenir.",
+   "veri": "Spiker Konya için 22 derece demiştir; tabloda 12 derece yazmaktadır.",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Doğru ama ilgisiz: termometreyle ilgili değildir.",
-    "C": "Karıştırılan kavram: haritayla ilgilidir.",
-    "A": "Karıştırılan kavram: zaman bilgisidir."
+    "A": "Spiker Rize için sağanak yağış demiştir; tabloda da öyledir.",
+    "C": "Kars için kar yağışı söylenmiş, tabloya da öyle yazılmıştır.",
+    "D": "Sıfırın altında 3 derece, tablodaki -3 ile aynıdır."
    },
    "beceri": "görsel-sözel ilişki",
    "surum": 1,
    "mantik": "K4c görsel ipucu",
-   "gorsel": "gorseller/T6_D5_V02.png",
+   "gorsel": "gorseller/T6_D5_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Televizyonda haber bülteni: masada spiker; arkadaki ekranda bölge haritası, üstünde kar bulutu ve kar taneleri, yanında düşük gösteren termometre.",
+    "tur": "grafik",
+    "tarif": "Tablo: yarın için hava durumu: Rize sağanak 14; Konya güneşli 12; Kars kar -3.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.5/T6_D5_V02.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 4,
    "kod": "T6_D5_004",
@@ -233,32 +232,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Muhabirin sorusu üzerine çiftçi şu cevabı verir: \"Bu yıl yağmurlar zamanında yağdı, buğdayımız bereketli oldu. Traktörümüzü hazırladık; hasada gelecek hafta başlayacağız.\"\n\n<b>Röportajda dinlenenlere göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
+   "kok": "Muhabir, Rize'de çay toplayan Ayten Hanım'la röportaj yapar. Ayten Hanım şöyle der: \"Yaprakları sabah erkenden topluyoruz. Öğlen tartıya götürüp tartıyoruz. Akşam kamyonla fabrikaya gönderiyoruz. Fabrikada yapraklar soldurulup kıvrılıyor, sonra kurutuluyor.\" Röportajı izleyen Berk, bir akış şeması hazırlamıştır.\n\n<b>Berk'in şemasındaki adımlardan hangisi röportajda dinlenenlerle <u>örtüşmez</u>?</b>",
    "secenekler": [
-    "Buğday bereketlidir.",
-    "Yağmurlar zamanında yağmıştır.",
-    "Hasat tamamlanmıştır.",
-    "Traktör hasada hazırlanmıştır."
+    "1. adım",
+    "2. adım",
+    "3. adım",
+    "4. adım"
    ],
-   "cevap": "C",
-   "ilke": "Olumsuz soruda dinlenenle çelişen yargı bulunur.",
-   "veri": "Hasada gelecek hafta başlanacaktır.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "Dinlenen metnin yüzey anlamı, metinde açıkça söylenen bilgilerle denetlenir; söylenmeyen bilgi eklenmez.",
+   "veri": "Ayten Hanım öğlen yaprakların tartıldığını söylemiştir; yıkandığından söz etmemiştir.",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: söylenmiştir.",
-    "A": "Ters ilişki: söylenmiştir.",
-    "D": "Ters ilişki: söylenmiştir."
+    "A": "Yaprakların sabah toplandığı röportajda söylenmiştir.",
+    "C": "Akşam fabrikaya gönderme röportajda geçmektedir.",
+    "D": "Soldurma, kıvırma ve kurutma fabrikadaki işler olarak anlatılmıştır."
    },
    "beceri": "dinlenene aykırı yargı",
    "surum": 1,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T6_D5_V03.png",
+   "gorsel": "gorseller/T6_D5_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Televizyonda canlı yayın: buğday tarlasında muhabir çiftçiye mikrofon uzatıyor; arkada traktör; gökte güneş; köşede kırmızı canlı yayın noktası.",
+    "tur": "grafik",
+    "tarif": "Akış şeması: 1 Sabah: yaprak toplama → 2 Öğlen: yaprakları yıkama → 3 Akşam: fabrikaya gönderme → 4 Fabrikada: soldurma, kıvırma, kurutma.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.5/T6_D5_V03.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 6,
    "kod": "T6_D5_006",
@@ -577,32 +575,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğrencinin radyo haberinden çıkardığı grafikte iller ve kar kalınlıkları yer almaktadır.\n\n<b>Erzurum'daki kar kalınlığı, Van'dakinin kaç katıdır?</b>",
+   "kok": "Radyo haberinde dört barajın doluluk oranı söylenmiştir. Haberi dinleyen bir öğrenci bu bilgileri grafiğe dönüştürmüştür.\n\n<b>Grafiğe göre Gökçekaya Barajı'nın doluluk oranı, Kılıçkaya Barajı'nınkinin kaç katıdır?</b>",
    "secenekler": [
     "2",
     "3",
     "4",
-    "20"
+    "48"
    ],
-   "cevap": "A",
-   "ilke": "Değerler oranlanır.",
-   "veri": "40 ÷ 20 = 2",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "B",
+   "ilke": "Kat hesabında büyük değer küçük değere bölünür.",
+   "veri": "Gökçekaya %72, Kılıçkaya %24; 72 ÷ 24 = 3.",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "C": "İşlem hatası: oran yanlıştır.",
-    "D": "Karıştırılan kavram: farktır.",
-    "B": "İşlem hatası: oran yanlıştır."
+    "A": "Gökçekaya, Sarıyar (36) ile karşılaştırılmış olabilir; 72 ÷ 36 = 2.",
+    "C": "Değerler yanlış okunmuştur.",
+    "D": "Kat yerine fark (72 − 24) hesaplanmıştır."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_D5_G01.png",
+   "gorsel": "gorseller/T6_D5_014.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: radyo haberinde verilen kar kalınlığı (cm): Erzurum 40, Kars 35, Ağrı 30, Van 20.",
+    "tarif": "Yatay sütun grafik: baraj doluluk oranı (%): Gökçekaya 72, Altınkaya 54, Sarıyar 36, Kılıçkaya 24.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/6/T.D.6.5/T6_D5_G01.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 14,
    "kod": "T6_D5_014",

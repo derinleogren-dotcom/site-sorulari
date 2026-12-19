@@ -60,7 +60,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Öğretmen, Defne'nin soldan sağa eylül, ekim ve kasım yazılarını içeren dosyasına bakarak şu yorumları yapmıştır:\n\nI. Defne'nin yazıları zamanla uzamıştır.\nII. Yeşil ok, Defne'nin gelişme gösterdiğini simgeler.\nIII. Defne'nin kasım yazısında hiç yazım yanlışı olmadığı kesindir.\n\n<b>Öğretmenin yorumlarından hangileri görselle desteklenir?</b>",
+   "kok": "Öğretmen, Defne'nin dosyasındaki yazıların sözcük sayılarını grafiğe dökmüş ve şu yorumları yapmıştır:\n\nI. Defne'nin yazıları her ay uzamıştır.\nII. En büyük artış ekimden kasıma olmuştur.\nIII. Defne'nin kasım yazısında hiç yazım yanlışı olmadığı kesindir.\n\n<b>Öğretmenin yorumlarından hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız III",
@@ -68,24 +68,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Görselde kesin olarak görülenler değerlendirilir.",
-   "veri": "Satır artışı ve ok görünür; yanlışlar görünmez.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Grafikten yalnızca gösterilen veriye dayanan yargılar çıkarılabilir.",
+   "veri": "Eylül 120, ekim 180, kasım 260 sözcük; artışlar 60 ve 80'dir. Grafikte yazım yanlışlarıyla ilgili bilgi yoktur.",
+   "sonuc": "I ve II desteklenir; III için veri yoktur. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Aşırı genelleme: görselde yoktur.",
-    "C": "Aşırı genelleme: III kesin değildir.",
-    "D": "Aşırı genelleme: III kesin değildir."
+    "B": "Grafikte olmayan bir bilgi kesin sanılmıştır.",
+    "C": "III'ün grafikte yer almadığı fark edilmemiştir.",
+    "D": "Uzunluk artışı, hatasızlıkla karıştırılmıştır."
    },
    "beceri": "öncül değerlendirme",
    "surum": 1,
    "mantik": "K3 öncül",
-   "gorsel": "gorseller/T6_Y22_V01.png",
+   "gorsel": "gorseller/T6_Y22_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Defne masada mavi klasörde üç yazı: soldan sağa giderek uzayan satırlar; üstte sağa yükselen yeşil ok.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: Defne'nin yazılarının sözcük sayısı: Eylül 120, Ekim 180, Kasım 260.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 2,
    "kod": "T6_Y22_002",
@@ -144,32 +143,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Can'ın öğretmeni, dört yazı boyunca gösterdiği gelişimi bir çizgi grafikle özetlemiştir.\n\n<b>Can'ın 1. yazıdan 4. yazıya hata sayısı kaç azalmış, yeni sözcük sayısı kaç artmıştır?</b>",
+   "kok": "Kerem'in öğretmeni, dört yazı boyunca gösterdiği gelişimi bir çizgi grafikle özetlemiştir.\n\n<b>Kerem'in 1. yazıdan 4. yazıya hata sayısı kaç azalmış, yeni sözcük sayısı kaç artmıştır?</b>",
    "secenekler": [
-    "12 azalmış - 2 artmış",
-    "4 azalmış - 8 artmış",
-    "8 azalmış - 6 artmış",
-    "6 azalmış - 8 artmış"
+    "15 azalmış - 3 artmış",
+    "6 azalmış - 10 artmış",
+    "9 azalmış - 7 artmış",
+    "7 azalmış - 9 artmış"
    ],
    "cevap": "C",
-   "ilke": "İlk ve son değerler arasındaki fark bulunur.",
-   "veri": "12 − 4 = 8; 8 − 2 = 6.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Değişim, son değerden ilk değer çıkarılarak bulunur.",
+   "veri": "Hata 15'ten 6'ya, yeni sözcük 3'ten 10'a gitmiştir.",
+   "sonuc": "15-6=9 azalma, 10-3=7 artış. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Görsel yanlış okunmuş: son değerler alınmıştır.",
-    "A": "Görsel yanlış okunmuş: ilk değerler alınmıştır.",
-    "D": "İşlem hatası: farklar karışmıştır."
+    "A": "Yalnızca ilk değerler okunmuştur.",
+    "B": "Yalnızca son değerler okunmuştur.",
+    "D": "İki değişim yer değiştirmiştir."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K16 hesap",
-   "gorsel": "gorseller/T6_Y22_V02.png",
+   "gorsel": "gorseller/T6_Y22_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik, dört yazı: yazım-noktalama hatası 12, 9, 7, 4; yeni sözcük 2, 4, 5, 8.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik, Kerem'in dört yazısı: yazım-noktalama hatası 15, 11, 8, 6; yeni sözcük 3, 5, 6, 10.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 4,
    "kod": "T6_Y22_004",
@@ -186,7 +184,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Can, kendi gelişim grafiğine bakarak şu notları almıştır:\n\nI. 2. yazıdan 3. yazıya hata sayısı 2 azalmıştır.\nII. 4. yazıda yeni sözcük sayısı ilk kez hata sayısını geçmiştir.\nIII. 3. yazıda hata ve yeni sözcük sayıları eşittir.\n\n<b>Can'ın notlarından hangileri doğrudur?</b>",
+   "kok": "Mina, dört yazısındaki hataları ve yeni sözcükleri sütun grafiğe dökmüş, ardından şu notları almıştır:\n\nI. 2. yazıdan 3. yazıya hata sayısı 2 azalmıştır.\nII. 4. yazıda yeni sözcük sayısı ilk kez hata sayısını geçmiştir.\nIII. 3. yazıda hata sayısı yeni sözcük sayısından fazladır.\n\n<b>Mina'nın notlarından hangileri doğrudur?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız III",
@@ -194,24 +192,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Ardışık farklar karşılaştırılır.",
-   "veri": "9 − 7 = 2; 8 > 4 ilk kez; 3. yazıda 7 ve 5.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Gruplu grafikte her yazının iki sütunu karşılaştırılarak notlar sınanır.",
+   "veri": "Hata 10, 8, 6, 5; yeni sözcük 3, 5, 6, 9.",
+   "sonuc": "I (8→6) ve II (9>5, öncekilerde geçmemiş) doğru; 3. yazıda ikisi de 6'dır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Görsel yanlış okunmuş: 7 ≠ 5.",
-    "C": "Görsel yanlış okunmuş: III yanlıştır.",
-    "D": "Görsel yanlış okunmuş: III yanlıştır."
+    "B": "3. yazıdaki eşitlik fark edilmemiştir.",
+    "C": "I doğru olduğu hâlde elenmiş, III doğru sanılmıştır.",
+    "D": "III'teki eşitlik gözden kaçmıştır."
    },
    "beceri": "grafik öncül",
    "surum": 1,
    "mantik": "K14 öncül grafik",
-   "gorsel": "gorseller/T6_Y22_V02.png",
+   "gorsel": "gorseller/T6_Y22_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik, dört yazı: yazım-noktalama hatası 12, 9, 7, 4; yeni sözcük 2, 4, 5, 8.",
+    "tur": "grafik",
+    "tarif": "Gruplu sütun grafik, Mina'nın dört yazısı: hata 10, 8, 6, 5; yeni sözcük 3, 5, 6, 9.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 5,
    "kod": "T6_Y22_005",
@@ -228,7 +225,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, yazısını bir öz değerlendirme rubriğiyle puanlamıştır. Rubrikte satırlar yukarıdan aşağıya başlık, paragraf düzeni, sözcük seçimi ve noktalama ölçütlerini; sütunlar soldan sağa 1'den 4'e düzeyleri gösterir.\n\n<b>Rubriğe göre Elif'in bir sonraki yazısında öncelikle geliştirmesi gereken ölçüt hangisidir?</b>",
+   "kok": "Elif, yazısını bir öz değerlendirme rubriğiyle puanlamış ve her ölçüt için kısa bir açıklama yazmıştır. Rubrikte 1 en düşük, 4 en yüksek düzeydir.\n\n<b>Rubriğe göre Elif'in bir sonraki yazısında öncelikle geliştirmesi gereken ölçüt hangisidir?</b>",
    "secenekler": [
     "Sözcük seçimi",
     "Noktalama",
@@ -236,24 +233,23 @@
     "Paragraf düzeni"
    ],
    "cevap": "B",
-   "ilke": "En düşük düzey önceliklidir.",
-   "veri": "Noktalama 1 (tohum).",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Öz değerlendirmede en düşük düzeydeki ölçüt öncelikli gelişim alanıdır.",
+   "veri": "Düzeyler: başlık 3, paragraf düzeni 2, sözcük seçimi 4, noktalama 1.",
+   "sonuc": "En düşük düzey noktalamadadır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Görsel yanlış okunmuş: en yüksek düzeydir.",
-    "C": "Görsel yanlış okunmuş: 3'tür.",
-    "D": "Görsel yanlış okunmuş: 2'dir, ikinci önceliktir."
+    "A": "En güçlü ölçüttür.",
+    "C": "Düzeyi 3'tür.",
+    "D": "Geliştirilmeli ama düzeyi noktalamadan yüksektir."
    },
    "beceri": "rubrik yorumu",
    "surum": 1,
    "mantik": "K9 rubrik",
-   "gorsel": "gorseller/T6_Y22_V03.png",
+   "gorsel": "gorseller/T6_Y22_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Rubrik: satırlarda başlık bandı, paragraf blokları, kalem, noktalama simgeleri; sütunlarda tohum, fidan, ağaç, meyveli ağaç; işaretli hücreler 3, 2, 4, 1.",
+    "tur": "grafik",
+    "tarif": "Rubrik tablosu: ölçüt, düzey (1-4), açıklama: başlık 3, paragraf düzeni 2, sözcük seçimi 4, noktalama 1 (cümle sonlarında nokta eksik).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V03.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 6,
    "kod": "T6_Y22_006",
@@ -271,7 +267,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Elif'in rubriğinde ölçütler yukarıdan aşağıya başlık, paragraf düzeni, sözcük seçimi ve noktalamadır; tohumdan meyveli ağaca uzanan sütunlar 1-4 arası düzeyleri gösterir.\n\n<b>Elif'in rubriğe dayanarak yazdığı en uygun öz yansıtma notu hangisidir?</b>",
+   "kok": "Elif, öğretmeninin yazısının altına düştüğü değerlendirme notunu okuduktan sonra bir öz yansıtma notu yazacaktır.\n\n<b>Elif'in öğretmeninin notuna dayanarak yazdığı en uygun öz yansıtma notu hangisidir?</b>",
    "secenekler": [
     "Başlığım en zayıf yönüm, bu yüzden bir dahaki sefere başlık yazmayacağım.",
     "Yazım her yönüyle mükemmel, hiçbir şeyi değiştirmeme gerek yok.",
@@ -279,24 +275,23 @@
     "Sözcük seçimimde çok iyiyim; ancak noktalamada zorlanıyorum. Bir sonraki yazımda her cümleyi bitirince noktalamayı kontrol edeceğim."
    ],
    "cevap": "D",
-   "ilke": "Öz yansıtma güçlü-zayıf yön ve uyarlama planı içerir.",
-   "veri": "Sözcük 4, noktalama 1.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Öz yansıtma notu güçlü ve zayıf yönleri dengeli biçimde belirtir ve somut bir gelişim adımı içerir.",
+   "veri": "Öğretmen notunda sözcük seçimi övülmüş, noktalamadaki eksiklik belirtilmiştir.",
+   "sonuc": "D, güçlü yönü, zayıf yönü ve somut adımı birlikte içerir.",
    "celdiriciler": {
-    "B": "Ters ilişki: düşük düzeyler vardır.",
-    "C": "Aşırı genelleme: güçlü yönler vardır.",
-    "A": "Görsel yanlış okunmuş: başlık 3'tür."
+    "A": "Zayıf yön yanlış belirlenmiş, çözüm yerine kaçış önerilmiştir.",
+    "B": "Öğretmenin belirttiği eksiklik görmezden gelinmiştir.",
+    "C": "Aşırı olumsuz ve gerçekçi olmayan bir yargıdır."
    },
    "beceri": "öz yansıtma notu",
    "surum": 1,
    "mantik": "K10 not",
-   "gorsel": "gorseller/T6_Y22_V03.png",
+   "gorsel": "gorseller/T6_Y22_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Rubrik: satırlarda başlık bandı, paragraf blokları, kalem, noktalama simgeleri; sütunlarda tohum, fidan, ağaç, meyveli ağaç; işaretli hücreler 3, 2, 4, 1.",
+    "tur": "kart",
+    "tarif": "Öğretmen notu kartı: Sözcük seçimin çok başarılı; zengin ve yerinde sözcükler kullanmışsın. Ancak cümlelerinin sonuna nokta koymayı sık sık unutuyorsun.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 7,
    "kod": "T6_Y22_007",
@@ -314,32 +309,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif'in işaretlediği rubrikte satırlar başlık, paragraf düzeni, sözcük seçimi ve noktalama ölçütlerine aittir; en sağdaki meyveli ağaç sütunu en üst düzeydir (4).\n\n<b>Rubriğe göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
+   "kok": "Nehir'in dört ölçütte kendine verdiği düzeyler yatay sütun grafikte gösterilmiştir; 4 en üst düzeydir.\n\n<b>Grafiğe göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
    "secenekler": [
-    "Elif sözcük seçiminde en üst düzeydedir.",
-    "Elif paragraf düzeninde en üst düzeye ulaşmıştır.",
-    "Elif'in başlık düzeyi noktalama düzeyinden yüksektir.",
-    "Elif dört ölçütü de kendisi değerlendirmiştir."
+    "Nehir sözcük seçiminde en üst düzeydedir.",
+    "Nehir paragraf düzeninde en üst düzeye ulaşmıştır.",
+    "Nehir'in başlık düzeyi noktalama düzeyinden yüksektir.",
+    "Nehir'in en düşük düzeyi noktalamadadır."
    ],
    "cevap": "B",
-   "ilke": "Paragraf düzeni 2'dir.",
-   "veri": "En üst düzey 4'tür.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Grafikle çelişen yargı söylenemez.",
+   "veri": "Başlık 3, paragraf düzeni 2, sözcük seçimi 4, noktalama 1.",
+   "sonuc": "Paragraf düzeni 2. düzeydedir; B söylenemez.",
    "celdiriciler": {
-    "A": "Görsel yanlış okunmuş: doğrudur.",
-    "C": "Görsel yanlış okunmuş: 3 > 1.",
-    "D": "Görsel yanlış okunmuş: doğrudur."
+    "A": "Sözcük seçimi 4'tür.",
+    "C": "3, 1'den yüksektir.",
+    "D": "Noktalama 1 ile en düşüktür."
    },
    "beceri": "olumsuz yargı",
    "surum": 1,
    "mantik": "K4 olumsuz",
-   "gorsel": "gorseller/T6_Y22_V03.png",
+   "gorsel": "gorseller/T6_Y22_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Rubrik: satırlarda başlık bandı, paragraf blokları, kalem, noktalama simgeleri; sütunlarda tohum, fidan, ağaç, meyveli ağaç; işaretli hücreler 3, 2, 4, 1.",
+    "tur": "grafik",
+    "tarif": "Yatay sütun grafik: Nehir'in öz değerlendirme düzeyleri: başlık 3, paragraf düzeni 2, sözcük seçimi 4, noktalama 1.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V03.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 8,
    "kod": "T6_Y22_008",
@@ -399,7 +393,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, 3. paneldeki duvar panosuna bir kümeleme planı asmıştır.\n\n<b>3. panelde Ali'nin sorununu çözmek için kendini nasıl uyarladığı hangisinde doğru verilmiştir?</b>",
+   "kok": "Ali, ödevini bitirdikten sonra yazma günlüğüne bir not yazmıştır.\n\n<b>Ali'nin sorununu çözmek için kendini nasıl uyarladığı hangisinde doğru verilmiştir?</b>",
    "secenekler": [
     "Arkadaşının yazısını kopyalamıştır.",
     "Yazmayı tamamen bırakmıştır.",
@@ -407,24 +401,23 @@
     "Daha çok kâğıt almıştır."
    ],
    "cevap": "C",
-   "ilke": "Uyarlama, stratejiyi değiştirmektir.",
-   "veri": "Duvardaki kümeleme planı.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Öz yansıtmada yazar, sorunu fark edip çalışma biçimini değiştirir.",
+   "veri": "Notta Ali, konuyu ortaya yazıp fikirlerini çevresine dallandırdıktan sonra yazmanın kolaylaştığını belirtmiştir.",
+   "sonuc": "Ali kümeleme ile planlama yapmıştır. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: yazmaya devam etmektedir.",
-    "A": "Doğru ama ilgisiz: dayanaksızdır.",
-    "D": "Doğru ama ilgisiz: çözüm değildir."
+    "A": "Notta kopyalamadan söz edilmez.",
+    "B": "Ali ödevini bitirmiştir.",
+    "D": "Kâğıt sayısı sorunu çözmemiştir."
    },
    "beceri": "uyarlama",
    "surum": 1,
    "mantik": "K7 uyarlama",
-   "gorsel": "gorseller/T6_Y22_V04.png",
+   "gorsel": "gorseller/T6_Y22_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç numaralı panel: Ali boş kâğıda bakıyor, başında karalama; Ali'nin yanında buruşuk kâğıtlarla dolu çöp kutusu; Ali duvardaki kümeleme planına bakarak yazıyor.",
+    "tur": "kart",
+    "tarif": "Günlük kartı: Ali'nin notu: önce ne yazacağını bilemedi, yazdıklarını beğenmeyip attı; sonra konuyu kâğıdın ortasına yazıp fikirlerini çevresine dallandırdı, ardından yazmak kolaylaştı.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V04.png"
+    "cizen": "kompoze.py"
    },
    "no": 10,
    "kod": "T6_Y22_010",
@@ -442,7 +435,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Ödevini bitiren Ali, yazma sürecini gözden geçirip kendine yeni kararlar almaktadır.\n\n<b>Ali'nin 2. paneldeki sorunu bir daha yaşamaması için en uygun öz yansıtma kararı hangisidir?</b>",
+   "kok": "Ali, son üç yazma ödevinde beğenmeyip çöpe attığı taslak sayısını grafikte göstermiştir.\n\n<b>Ali'nin bu sorunu bir daha yaşamaması için en uygun öz yansıtma kararı hangisidir?</b>",
    "secenekler": [
     "Yazı yazarken hiç düşünmeden, aklıma ne gelirse onu yazıp hemen teslim edeceğim.",
     "Beğenmediğim her kâğıdı hemen atarak daha hızlı ilerleyeceğim.",
@@ -450,24 +443,23 @@
     "Bir dahaki sefere yazı ödevini yapmayacağım."
    ],
    "cevap": "C",
-   "ilke": "Taslak düzeltilerek gelişir.",
-   "veri": "Buruşuk kâğıtlar vazgeçmeyi gösterir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Taslak, geliştirilmek için yazılır; öz yansıtma kararı sorunun nedenine yönelik olmalıdır.",
+   "veri": "Atılan taslak sayısı ödevden ödeve artmıştır: 5, 6, 7.",
+   "sonuc": "Sorun, taslağı kusursuz bekleyip atmaktır; çözüm C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: sorunu sürdürür.",
-    "A": "Eksik adım: gözden geçirme yoktur.",
-    "D": "Ters ilişki: kaçınmadır."
+    "A": "Planlama ve gözden geçirmeyi tümüyle atlar.",
+    "B": "Sorunu daha da büyütür.",
+    "D": "Sorundan kaçmaktır."
    },
    "beceri": "öz yansıtma kararı",
    "surum": 1,
    "mantik": "K11 karar",
-   "gorsel": "gorseller/T6_Y22_V04.png",
+   "gorsel": "gorseller/T6_Y22_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç numaralı panel: Ali boş kâğıda bakıyor, başında karalama; Ali'nin yanında buruşuk kâğıtlarla dolu çöp kutusu; Ali duvardaki kümeleme planına bakarak yazıyor.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: Ali'nin çöpe attığı taslak sayısı: 1. ödev 5, 2. ödev 6, 3. ödev 7.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V04.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 11,
    "kod": "T6_Y22_011",
@@ -527,7 +519,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Zeynep, 3. haftanın sonunda yıldız sayısının artmadığını fark etmiş ve 4. hafta yazmadan önce bir plan hazırlamaya karar vermiştir.\n\n<b>Zeynep'in bu davranışı hangi beceriyi gösterir?</b>",
+   "kok": "Zeynep'in yazma takvimine 3. ve 4. haftalar için düştüğü notlar kartta verilmiştir.\n\n<b>Zeynep'in bu notlarda gösterdiği beceri hangisidir?</b>",
    "secenekler": [
     "Yazılarını ezberleme",
     "Hedefinden vazgeçme",
@@ -535,24 +527,23 @@
     "Öz yansıtma yaparak çalışma biçimini uyarlama"
    ],
    "cevap": "D",
-   "ilke": "Durumu fark edip yöntemi değiştirmek uyarlamadır.",
-   "veri": "4. haftada 3 yıldız ve hedef bayrağı.",
+   "ilke": "Öz yansıtma, kendi sürecini değerlendirip gerekirse çalışma biçimini değiştirmektir.",
+   "veri": "Zeynep yıldızının artmadığını fark etmiş, nedenini plansız başlamaya bağlamış ve plan yapmaya karar vermiştir.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: hedefe ulaşmıştır.",
-    "C": "Doğru ama ilgisiz: dayanaksızdır.",
-    "A": "Doğru ama ilgisiz: dayanaksızdır."
+    "A": "Ezberden söz edilmez.",
+    "B": "Zeynep hedefinden vazgeçmemiş, yolunu değiştirmiştir.",
+    "C": "Kendi gelişimine bakmaktadır, başkalarına değil."
    },
    "beceri": "uyarlama",
    "surum": 1,
    "mantik": "K12 hedef",
-   "gorsel": "gorseller/T6_Y22_V05.png",
+   "gorsel": "gorseller/T6_Y22_013.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört haftalık takvim kartı, her birinde kalem ve 1, 2, 2, 3 yıldız; dördüncü kartta hedef bayrağı; yanında Zeynep.",
+    "tur": "kart",
+    "tarif": "Takvim notu kartı: 3. hafta: Yıldızım artmadı; sanırım yazmaya plansız başlıyorum. 4. hafta: Yazmadan önce kısa bir plan hazırlayacağım.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 13,
    "kod": "T6_Y22_013",
@@ -775,7 +766,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, kasım yazısını eylül yazısıyla karşılaştırınca yazılarının uzadığını ama bazı paragraflarda aynı düşünceyi tekrar ettiğini fark etmiştir.\n\n<b>Defne'nin bu fark edişten sonra yapması en uygun olan hangisidir?</b>",
+   "kok": "Defne, eylül ve kasım yazılarını bir tabloda karşılaştırmıştır.\n\n<b>Tabloya göre Defne'nin bir sonraki yazısı için koyacağı en uygun hedef hangisidir?</b>",
    "secenekler": [
     "Dosyasını kapatıp bir daha bakmamak",
     "Yazılarını yeniden kısaltıp eylüldeki gibi yazmak",
@@ -783,24 +774,23 @@
     "Uzun yazmanın her zaman daha iyi olduğunu düşünmek"
    ],
    "cevap": "C",
-   "ilke": "Fark edilen soruna yönelik hedef belirlenir.",
-   "veri": "Uzunluk arttı ama tekrar var.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Öz yansıtmayla belirlenen hedef, fark edilen soruna yönelik olmalıdır.",
+   "veri": "Kasım yazısı uzamış (120→260 sözcük), ancak 2 paragrafta aynı düşünce tekrar edilmiştir.",
+   "sonuc": "Sorun düşünce tekrarıdır; hedef C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: gelişme geri alınır.",
-    "A": "Ters ilişki: yansıtma bırakılır.",
-    "D": "Aşırı genelleme: tekrar sorunu yok sayılır."
+    "A": "Öz yansıtmadan vazgeçmektir.",
+    "B": "Kazanılan gelişimi geri götürür.",
+    "D": "Tablodaki tekrar sorununu görmezden gelir."
    },
    "beceri": "hedef belirleme",
    "surum": 1,
    "mantik": "K8 hedef",
-   "gorsel": "gorseller/T6_Y22_V01.png",
+   "gorsel": "gorseller/T6_Y22_020.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Defne masada mavi klasörde üç yazı: soldan sağa giderek uzayan satırlar; üstte sağa yükselen yeşil ok.",
+    "tur": "grafik",
+    "tarif": "Tablo: Eylül / Kasım yazısı: sözcük sayısı 120 / 260; paragraf sayısı 2 / 5; aynı düşüncenin tekrarlandığı paragraf 0 / 2.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.22/T6_Y22_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 20,
    "kod": "T6_Y22_020",

@@ -61,32 +61,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne'nin dikkat grafiğinde 12. dakika, telefonuna bildirim geldiği andır.\n\n<b>Defne'nin dikkatindeki en büyük düşüşün nedeni hakkında hangi öz yansıtma doğrudur?</b>",
+   "kok": "Mert, 30 dakikalık bir radyo programını gece 23.00'te, uykusu gelmişken dinlemiş ve beş dakikada bir dikkat düzeyini 1-10 arasında puanlayarak grafiğe dökmüştür.\n\n<b>Grafiğe göre Mert'in yapabileceği en doğru öz yansıtma hangisidir?</b>",
    "secenekler": [
-    "\"Dikkatim belgesel boyunca hiç değişmedi.\"",
-    "\"Belgeselin başında hiç dinlemedim.\"",
-    "\"Belgeselin sonunda dikkatim tamamen kayboldu.\"",
-    "\"Telefon bildirimine baktığımda dikkatim dağıldı.\""
+    "\"Dikkatim program boyunca hiç değişmedi.\"",
+    "\"Programın başında hiç dinlemedim.\"",
+    "\"Uykum geldiği için programın ikinci yarısında dikkatim giderek azaldı.\"",
+    "\"Dikkatim bir anda düşüp hemen yeniden yükseldi.\""
    ],
-   "cevap": "D",
-   "ilke": "Öz yansıtma, dikkati etkileyen nedeni belirler.",
-   "veri": "12. dakikada bildirim ve en düşük puan çakışır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Öz yansıtma, dinleme sürecindeki değişimleri verilere dayanarak ve nedenleriyle değerlendirmektir.",
+   "veri": "Dikkat 15. dakikaya kadar 7-8'de kalmış, sonra 4'e ve 3'e düşmüştür; geç saat ve yorgunluk bunu açıklar.",
+   "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: başta 9'dur.",
-    "C": "Ters ilişki: sonda 8'dir.",
-    "A": "Ters ilişki: dalgalanma vardır."
+    "A": "Grafik 8'den 3'e inmektedir; dikkat değişmiştir.",
+    "B": "İlk dakikalarda dikkat 8'dir; en yüksek düzeydedir.",
+    "D": "Düşüş yavaş yavaştır ve sonra yükselme yoktur."
    },
    "beceri": "dikkat dağıtıcıyı belirleme",
    "surum": 1,
    "mantik": "K2 neden",
-   "gorsel": "gorseller/T6_D25_V01.png",
+   "gorsel": "gorseller/T6_D25_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: Defne'nin 20 dakikalık belgesel boyunca dikkat düzeyi (1-10): 0. dk 9, 5. dk 8, 10. dk 5, 12. dk 3, 15. dk 7, 20. dk 8.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik: Mert'in dikkat düzeyi: 0. dk 8, 5. 8, 10. 7, 15. 7, 20. 4, 25. 3, 30. 3.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V01.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 2,
    "kod": "T6_D25_002",
@@ -104,32 +103,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Defne, belgesel boyunca dikkat düzeyini puanlayıp bu çizgi grafiği hazırlamıştır.\n\nI. Defne'nin dikkati 0. dakikadan 12. dakikaya kadar sürekli azalmıştır.\nII. 12. dakikadan sonra Defne dikkatini yeniden toplamıştır.\nIII. Defne'nin belgesel sonundaki dikkati başlangıçtakinden yüksektir.\n\n<b>Defne'nin grafiğine dayanarak yapılan bu yorumlardan hangileri doğrudur?</b>",
+   "kok": "Ecrin, 40 dakikalık bir sunumu dinlerken dikkat düzeyini puanlayıp grafiğe dökmüştür. 25. dakikada yan sınıftan yüksek bir gürültü gelmiştir.\n\nI. Ecrin'in dikkati ilk 20 dakikada sürekli artmıştır.\nII. Gürültüden sonra Ecrin'in dikkati başlangıçtaki düzeyin üstüne çıkmıştır.\nIII. Sunumun sonundaki dikkat düzeyi, en yüksek düzeye eşittir.\n\n<b>Ecrin'in grafiğine dayanarak yapılan bu yorumlardan hangileri doğrudur?</b>",
    "secenekler": [
+    "Yalnız I",
     "I ve II",
-    "Yalnız II",
     "II ve III",
     "I, II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Yargılar grafikle sınanır.",
-   "veri": "9-8-5-3 azalış (I); 7, 8 artış (II); 8 < 9 (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "cevap": "B",
+   "ilke": "Dinleme sürecine ait grafik yorumlanırken her yargı verilerle sınanır.",
+   "veri": "6 → 8 → 9 sürekli artış (I); 7 > 6 (II); 7 ≠ 9 (III yanlış).",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: I de doğrudur.",
-    "C": "İşlem hatası: 8 < 9'dur.",
-    "D": "İşlem hatası: III yanlıştır."
+    "A": "30. ve 40. dakikadaki 7 puan, başlangıçtaki 6'dan yüksektir; II doğrudur.",
+    "C": "Sondaki puan 7, en yüksek puan 9'dur; III yanlıştır.",
+    "D": "III'ün yanlış olduğu fark edilmemiştir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T6_D25_V01.png",
+   "gorsel": "gorseller/T6_D25_003.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: Defne'nin 20 dakikalık belgesel boyunca dikkat düzeyi (1-10): 0. dk 9, 5. dk 8, 10. dk 5, 12. dk 3, 15. dk 7, 20. dk 8.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik: Ecrin'in dikkat düzeyi: 0. dk 6, 10. 8, 20. 9, 25. 4, 30. 7, 40. 7.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V01.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 3,
    "kod": "T6_D25_003",
@@ -190,7 +188,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Elif, dinleme etkinliğinden sonra öz değerlendirme kartını doldurmuştur. Kartın sütunları soldan sağa Evet, Kısmen, Hayır'dır. Satırlar yukarıdan aşağıya \"Dikkatle dinledim.\", \"Not aldım.\", \"Anlamadığım yeri sordum.\", \"Konuşmacıya baktım.\" ve \"Konuşmacının sözünü kesmedim.\" ifadelerini gösterir.\n\n<b>Kartta Elif'in \"Hayır\" olarak işaretlediği davranışlar hangileridir?</b>",
+   "kok": "Elif, dinleme etkinliğinden sonra öz değerlendirme kartını doldurmuştur.\n\n<b>Kartta Elif'in \"Hayır\" olarak işaretlediği davranışlar hangileridir?</b>",
    "secenekler": [
     "Dikkatle dinlemek ve soru sormak",
     "Dikkatle dinlemek ve konuşmacıya bakmak",
@@ -198,24 +196,23 @@
     "Not almak ve konuşmacının sözünü kesmemek"
    ],
    "cevap": "D",
-   "ilke": "Kart satır ve sütunlarla okunur.",
-   "veri": "2. ve 5. satır Hayır'dır.",
+   "ilke": "Öz değerlendirme kartı, dinleyicinin güçlü ve geliştirmesi gereken yönlerini gösterir.",
+   "veri": "\"Not aldım\" ve \"Konuşmacının sözünü kesmedim\" satırlarında Hayır işaretlidir.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: Evet işaretlenmiştir.",
-    "C": "Karıştırılan kavram: soru sormak Kısmen'dir.",
-    "A": "Ters ilişki: Evet ve Kısmen'dir."
+    "A": "\"Dikkatle dinledim\" Evet, \"Sordum\" Kısmen işaretlidir.",
+    "B": "İkisi de Evet olarak işaretlenmiştir.",
+    "C": "Soru sorma Kısmen işaretlidir."
    },
    "beceri": "kartı okuma",
    "surum": 1,
    "mantik": "K10 kart okuma",
-   "gorsel": "gorseller/T6_D25_V02.png",
+   "gorsel": "gorseller/T6_D25_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Öz değerlendirme kartı: 5 satır (kulak, kalem, soru işareti, göz, ağız üstünde parmak); sütunlar soldan sağa Evet/Kısmen/Hayır; işaretler: Evet, Hayır, Kısmen, Evet, Hayır.",
+    "tur": "grafik",
+    "tarif": "Tablo: Elif'in öz değerlendirme kartı: dikkatle dinledim Evet, not aldım Hayır, anlamadığım yeri sordum Kısmen, konuşmacıya baktım Evet, sözünü kesmedim Hayır.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V02.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 5,
    "kod": "T6_D25_005",
@@ -233,32 +230,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Elif'in öz değerlendirme kartındaki sütunlar Evet, Kısmen, Hayır; satırlar ise dikkatle dinleme, not alma, soru sorma, konuşmacıya bakma ve sözünü kesmemedir.\n\n<b>Elif'in kartına göre kendine koyacağı en uygun gelişim hedefi hangisidir?</b>",
+   "kok": "Barış, bir söyleşiyi dinledikten sonra öz değerlendirme kartını doldurmuştur.\n\n<b>Barış'ın kartına göre kendine koyacağı en uygun gelişim hedefi hangisidir?</b>",
    "secenekler": [
-    "\"Konuşmacıya daha çok bakacağım.\"",
-    "\"Dinlerken not alacağım ve konuşmacı bitirmeden söz almayacağım.\"",
-    "\"Daha dikkatli dinleyeceğim.\"",
+    "\"Dinlerken not almaya başlayacağım.\"",
+    "\"Konuşmacıyla göz teması kuracağım ve anlamadığım yeri uygun zamanda soracağım.\"",
+    "\"Konuşmacının sözünü kesmeyeceğim.\"",
     "\"Hiç soru sormayacağım.\""
    ],
    "cevap": "B",
-   "ilke": "Hedef, eksik görülen davranışlardan çıkarılır.",
-   "veri": "Hayır işaretli davranışlar not almak ve söz kesmemektir.",
+   "ilke": "Gelişim hedefi, öz değerlendirmede eksik görülen davranışlara göre belirlenir.",
+   "veri": "Barış \"konuşmacıya baktım\" ve \"anlamadığım yeri sordum\" satırlarında Hayır işaretlemiştir.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: zaten Evet'tir.",
-    "C": "Ters ilişki: zaten Evet'tir.",
-    "D": "Ters ilişki: soru sormak olumludur."
+    "A": "Barış zaten not almıştır (Evet).",
+    "C": "Barış konuşmacının sözünü kesmemiştir (Evet).",
+    "D": "Soru sormamak geliştirilmesi gereken bir eksiktir; hedef olamaz."
    },
    "beceri": "hedef belirleme",
    "surum": 1,
    "mantik": "K13 hedef",
-   "gorsel": "gorseller/T6_D25_V02.png",
+   "gorsel": "gorseller/T6_D25_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Öz değerlendirme kartı: 5 satır (kulak, kalem, soru işareti, göz, ağız üstünde parmak); sütunlar soldan sağa Evet/Kısmen/Hayır; işaretler: Evet, Hayır, Kısmen, Evet, Hayır.",
+    "tur": "grafik",
+    "tarif": "Tablo: Barış'ın kartı: dikkatle dinledim Kısmen, not aldım Evet, anlamadığım yeri sordum Hayır, konuşmacıya baktım Hayır, sözünü kesmedim Evet.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V02.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 6,
    "kod": "T6_D25_006",
@@ -276,32 +272,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Öğretmen, Elif'in doldurduğu kartı incelemektedir. Sütunlar soldan sağa Evet, Kısmen, Hayır; satırlar yukarıdan aşağıya dikkatle dinleme, not alma, anlamadığı yeri sorma, konuşmacıya bakma ve sözünü kesmemedir.\n\n<b>Kartla ilgili hangisi söylenemez?</b>",
+   "kok": "Öğretmen, Melis'in dinleme etkinliğinden sonra doldurduğu öz değerlendirme kartını incelemektedir.\n\n<b>Melis'in kartıyla ilgili aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
    "secenekler": [
-    "Kart, Elif'in güçlü ve geliştirmesi gereken yönlerini gösterir.",
-    "Elif konuşmacıya bakmıştır.",
-    "Elif anlamadığı yerleri kısmen sormuştur.",
-    "Elif dinleme sürecindeki bütün davranışları eksiksiz yerine getirmiştir."
+    "Kart, Melis'in güçlü ve geliştirmesi gereken yönlerini gösterir.",
+    "Melis anlamadığı yeri sormuştur.",
+    "Melis kısmen not almıştır.",
+    "Melis dinleme sürecindeki bütün davranışları eksiksiz yerine getirmiştir."
    ],
    "cevap": "D",
-   "ilke": "Öz değerlendirme kartı güçlü ve zayıf yönleri gösterir.",
-   "veri": "İki Hayır ve bir Kısmen vardır.",
+   "ilke": "Öz değerlendirme kartı tek tek satırlar okunarak yorumlanır.",
+   "veri": "\"Konuşmacıya baktım\" Hayır, \"Not aldım\" Kısmen olduğu için bütün davranışlar eksiksiz değildir.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: Evet'tir.",
-    "C": "Ters ilişki: Kısmen'dir.",
-    "A": "Ters ilişki: kartın amacıdır."
+    "A": "Kartta hem Evet hem Hayır işaretleri vardır; söylenebilir.",
+    "B": "\"Anlamadığım yeri sordum\" Evet işaretlidir.",
+    "C": "\"Not aldım\" Kısmen işaretlidir."
    },
    "beceri": "kartı yorumlama",
    "surum": 1,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T6_D25_V02.png",
+   "gorsel": "gorseller/T6_D25_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Öz değerlendirme kartı: 5 satır (kulak, kalem, soru işareti, göz, ağız üstünde parmak); sütunlar soldan sağa Evet/Kısmen/Hayır; işaretler: Evet, Hayır, Kısmen, Evet, Hayır.",
+    "tur": "grafik",
+    "tarif": "Tablo: Melis'in kartı: dikkatle dinledim Evet, not aldım Kısmen, anlamadığım yeri sordum Evet, konuşmacıya baktım Hayır, sözünü kesmedim Evet.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V02.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 7,
    "kod": "T6_D25_007",
@@ -362,32 +357,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bilim videosundaki konular birbirinin üzerine kurulmaktadır.\n\n<b>1. paneldeki durum sürseydi Ali için en olası sonuç ne olurdu?</b>",
+   "kok": "Ayşe, matematik konulu bir videoyu izlerken dinleme günlüğüne notlar almıştır.\n\n<b>Ayşe'nin günlüğüne göre aşağıdaki çıkarımlardan hangisi doğrudur?</b>",
    "secenekler": [
-    "Ali videoyu daha iyi anlardı.",
-    "Ali videonun devamını da anlamakta zorlanırdı.",
-    "Video kendiliğinden geri sarılırdı.",
-    "Ali bütün bilgileri not ederdi."
+    "Video çok kısa olduğu için konuyu anlayamamıştır.",
+    "Anlamadığı ilk bölümü geçmesi, sonraki bölümleri anlamasını da zorlaştırmıştır.",
+    "Ayşe videoyu durdurarak dinleme biçimini uyarlamıştır.",
+    "Videodaki örnekler konuyla ilgisizdir."
    ],
    "cevap": "B",
-   "ilke": "Anlaşılmayan yer, sonraki bilgileri de etkiler.",
-   "veri": "Bilgiler birbirine bağlıdır.",
+   "ilke": "Birbirinin üzerine kurulan bilgilerde anlaşılmayan bir bölüm, sonraki bölümlerin anlaşılmasını da engeller.",
+   "veri": "3. dakikada anlaşılmayan kural, 5. ve 8. dakikadaki örneklerin de anlaşılamamasına yol açmıştır.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: anlamamaktadır.",
-    "C": "Doğru ama ilgisiz: mümkün değildir.",
-    "D": "Ters ilişki: not almamaktadır."
+    "A": "Günlükte sürenin kısalığından söz edilmez; sorun anlaşılmayan ilk bölümdür.",
+    "C": "Ayşe \"durdurmadım\" diye yazmıştır.",
+    "D": "Örnekler aynı kuralın uygulamasıdır; Ayşe kuralı anlamadığı için onları da anlamamıştır."
    },
    "beceri": "sonuç çıkarımı",
    "surum": 1,
    "mantik": "K4 çıkarım",
-   "gorsel": "gorseller/T6_D25_V03.png",
+   "gorsel": "gorseller/T6_D25_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki numaralı panel: 1'de Ali anlamadığı yerde soru işaretiyle donmuş, video akmaya devam ediyor; 2'de Ali videoyu durdurmuş, geri sarma simgesi, yanında not alanı.",
+    "tur": "kart",
+    "tarif": "Dinleme günlüğü kartı: 3. dk kural anlaşılmadı ama durdurulmadı; 5. dk 1. örnek anlaşılmadı; 8. dk 2. örnek anlaşılmadı.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V03.png"
+    "cizen": "kompoze.py (kart)"
    },
    "no": 9,
    "kod": "T6_D25_009",
@@ -405,7 +399,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Dinleme etkinliğinden sonra her öğrenci arkadaşlarından yıldızla puan almıştır. Görseldeki öğrenciler soldan sağa Ali, Zeynep, Emre ve Elif'tir. Öğrencilerin kendilerine verdikleri puanlar ise Ali 5, Zeynep 5, Emre 3, Elif 3'tür.\n\n<b>Kendi dinleme performansını arkadaşlarından en farklı değerlendiren öğrenci kimdir?</b>",
+   "kok": "Dinleme etkinliğinden sonra her öğrenci kendi dinleme performansına 1-5 arasında puan vermiş, arkadaşları da ona puan vermiştir. Puanlar grafikte gösterilmiştir.\n\n<b>Grafiğe göre kendi dinleme performansını arkadaşlarından en farklı değerlendiren öğrenci kimdir?</b>",
    "secenekler": [
     "Ali",
     "Elif",
@@ -413,24 +407,23 @@
     "Zeynep"
    ],
    "cevap": "A",
-   "ilke": "Öz ve akran puanı arasındaki fark bulunur.",
-   "veri": "Ali: 5 − 2 = 3.",
+   "ilke": "Öz değerlendirme ile akran değerlendirmesinin karşılaştırılması, dinleyicinin kendini doğru görüp görmediğini gösterir.",
+   "veri": "Ali kendine 5, arkadaşları 2 vermiştir; fark 3 ile en büyüktür.",
    "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "İşlem hatası: fark 1'dir.",
-    "C": "İşlem hatası: fark 0'dır.",
-    "D": "İşlem hatası: fark 0'dır."
+    "B": "Elif'in iki puanı arasında yalnızca 1 fark vardır.",
+    "C": "Emre'nin iki puanı eşittir (3-3).",
+    "D": "Zeynep'in iki puanı eşittir (5-5)."
    },
    "beceri": "öz-akran karşılaştırması",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_D25_V04.png",
+   "gorsel": "gorseller/T6_D25_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört öğrenci yan yana, üstlerinde 5 yıldızlık sıralar: soldan Ali 2, Zeynep 5, Emre 3, Elif 4 dolu yıldız.",
+    "tur": "grafik",
+    "tarif": "Gruplu sütun grafik: öz puan / akran puanı: Ali 5/2, Zeynep 5/5, Emre 3/3, Elif 3/4.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V04.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 10,
    "kod": "T6_D25_010",
@@ -448,32 +441,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Yıldızlar arkadaşların verdiği puanı gösterir. Görselde sağdaki öğrenci Elif'tir ve kendine 3 puan vermiştir.\n\n<b>Elif'in durumu ile ilgili en doğru yorum hangisidir?</b>",
+   "kok": "6-B sınıfında dinleme etkinliğinden sonra öğrenciler hem kendilerine hem de birbirlerine 1-5 arasında puan vermiştir.\n\n<b>Grafiğe göre Ozan'ın durumuyla ilgili en doğru yorum hangisidir?</b>",
    "secenekler": [
     "En düşük akran puanını almıştır.",
-    "Kendini olduğundan çok yüksek görmüştür.",
+    "Kendini olduğundan yüksek görmüştür.",
     "Arkadaşlarıyla aynı puanı vermiştir.",
-    "Kendini arkadaşlarının gördüğünden biraz daha düşük değerlendirmiştir; dinleme becerisine daha çok güvenebilir."
+    "Kendini arkadaşlarının gördüğünden daha düşük değerlendirmiştir; dinleme becerisine daha çok güvenebilir."
    ],
    "cevap": "D",
-   "ilke": "Öz değerlendirme akran görüşüyle sınanabilir.",
-   "veri": "Elif 3, akranlar 4.",
+   "ilke": "Öz puanın akran puanından düşük olması, kişinin kendini olduğundan zayıf gördüğünü gösterebilir.",
+   "veri": "Ozan kendine 2, arkadaşları ona 4 puan vermiştir.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: düşük vermiştir.",
-    "C": "İşlem hatası: 3 ≠ 4.",
-    "A": "Karıştırılan kavram: en düşük Ali'dir."
+    "A": "Ozan'ın akran puanı 4'tür; en düşük akran puanı Kaan ve Duru'nundur (3).",
+    "B": "Ozan kendine 2, arkadaşları 4 vermiştir; tersi söz konusudur.",
+    "C": "İki puan farklıdır (2 ve 4)."
    },
    "beceri": "öz değerlendirme yorumu",
    "surum": 1,
    "mantik": "K13b yorum",
-   "gorsel": "gorseller/T6_D25_V04.png",
+   "gorsel": "gorseller/T6_D25_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört öğrenci yan yana, üstlerinde 5 yıldızlık sıralar: soldan Ali 2, Zeynep 5, Emre 3, Elif 4 dolu yıldız.",
+    "tur": "grafik",
+    "tarif": "Gruplu sütun grafik: öz / akran: Ozan 2/4, Nehir 4/4, Kaan 5/3, Duru 3/3.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V04.png"
+    "cizen": "matplotlib (kod)"
    },
    "no": 11,
    "kod": "T6_D25_011",
@@ -491,7 +483,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep'in hazırladığı dinleme hedefi kartında 3. adım, 20 dakika kesintisiz dinlemektir.\n\n<b>Zeynep'in hedef kartındaki üstü çizili hoparlör simgesinin dinleme sürecine katkısı nedir?</b>",
+   "kok": "Zeynep, bir belgeseli dinlemeden önce dinleme hedef kartı hazırlamıştır.\n\n<b>Zeynep'in hedef kartındaki 1. adımın dinleme sürecine katkısı nedir?</b>",
    "secenekler": [
     "Not almayı gereksiz kılar.",
     "Dinleme süresini kısaltır.",
@@ -499,24 +491,23 @@
     "Konuşmacının sesini kapatır."
    ],
    "cevap": "C",
-   "ilke": "Dinlemeye uygun ortam hazırlanır.",
-   "veri": "Sessiz ortam odaklanmayı sağlar.",
+   "ilke": "Dinleme öncesinde ortamı düzenlemek dikkati korumaya yardım eder.",
+   "veri": "Bildirimleri kapatmak ve kulaklık takmak dış sesleri ve kesintileri önler.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: süre kum saatindedir.",
-    "A": "Ters ilişki: not alma ayrı adımdır.",
-    "D": "Aşırı genelleme: yalnız ortam sesi kapatılır."
+    "A": "Not alma 2. adımda ayrıca planlanmıştır.",
+    "B": "Süre 3. adımda belirlenmiştir; 1. adım süreyi etkilemez.",
+    "D": "Kulaklık konuşmacının sesini kapatmaz, dış sesleri azaltır."
    },
    "beceri": "hazırlık adımı",
    "surum": 1,
    "mantik": "K6 işlev",
-   "gorsel": "gorseller/T6_D25_V05.png",
+   "gorsel": "gorseller/T6_D25_012.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dinleme hedefi kartı: üstte hedef tahtası; üç adım kutusu (kulaklık ve üstü çizili hoparlör, defter-kalem, kum saati); altta gülen, düz ve üzgün yüz, gülen yüz işaretli.",
+    "tur": "kart",
+    "tarif": "Hedef kartı: 1 bildirimleri kapat, kulaklık tak; 2 defter ve kalem hazırla; 3 20 dakika kesintisiz dinle; Sonuç: hedefime ulaştım.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V05.png"
+    "cizen": "kompoze.py (kart)"
    },
    "no": 12,
    "kod": "T6_D25_012",
@@ -534,32 +525,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, dinlemeyi bitirdikten sonra hedef kartının altındaki yüzlerden birini işaretlemiştir.\n\n<b>Kartın altındaki gülen yüzün işaretlenmiş olması neyi gösterir?</b>",
+   "kok": "Kerem, bir radyo programını dinledikten sonra hedef kartındaki her hedefin yanına ulaşıp ulaşmadığını işaretlemiştir.\n\n<b>Kerem'in kartına göre bir sonraki dinleme için önceliği hangisi olmalıdır?</b>",
    "secenekler": [
-    "Belgeselin komik olduğunu",
-    "Zeynep'in dinlemeye hiç başlamadığını",
-    "Zeynep'in dinleme sonrasında hedeflerine ulaştığını düşündüğünü",
-    "Zeynep'in hedeflerini değiştirmek istediğini"
+    "Dinlerken not almak",
+    "Anlamadığı yerleri uygun zamanda sormak",
+    "30 dakika boyunca odaklanmak",
+    "Hedef belirlemeyi bırakmak"
    ],
-   "cevap": "C",
-   "ilke": "Öz değerlendirme simgeleri sonucu gösterir.",
-   "veri": "Gülen yüz başarıyı ifade eder.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "Öz yansıtmada ulaşılamayan hedef, bir sonraki dinlemenin önceliği olur.",
+   "veri": "Kerem yalnızca \"soru sormak\" hedefine ulaşamamıştır.",
+   "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: değerlendirme yapılmıştır.",
-    "A": "Doğru ama ilgisiz: içerik hakkında değildir.",
-    "D": "Ters ilişki: memnuniyet vardır."
+    "A": "Not alma hedefine ulaşılmıştır.",
+    "C": "Odaklanma hedefine ulaşılmıştır.",
+    "D": "Hedef belirlemek öz yansıtmanın parçasıdır; bırakılmamalıdır."
    },
    "beceri": "öz değerlendirme simgesi",
    "surum": 1,
    "mantik": "K8 simge",
-   "gorsel": "gorseller/T6_D25_V05.png",
+   "gorsel": "gorseller/T6_D25_013.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dinleme hedefi kartı: üstte hedef tahtası; üç adım kutusu (kulaklık ve üstü çizili hoparlör, defter-kalem, kum saati); altta gülen, düz ve üzgün yüz, gülen yüz işaretli.",
+    "tur": "kart",
+    "tarif": "Hedef kartı: not almak ✓ ulaştım; anlamadığım yeri sormak ✗ ulaşamadım; 30 dakika odaklanmak ✓ ulaştım.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.25/T6_D25_V05.png"
+    "cizen": "kompoze.py (kart)"
    },
    "no": 13,
    "kod": "T6_D25_013",

@@ -13,81 +13,83 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, sınıfta yaptığı konuşmanın kaydını evde açmıştır.",
+   "kok": "Ali, sınıfta yaptığı konuşmanın videosunu izleyip aşağıdaki formu doldurmaya başlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin yaptığı çalışmanın öz yansıtmaya katkısını yazınız.",
-     "beklenen": "Kendini dışarıdan görür",
+     "kok": "Formdaki gözlemlerden hangisinin güçlü yön, hangilerinin geliştirilmesi gereken yön olduğunu yazınız ve her birini bir konuşma ölçütüyle (ses, jest, dinleyiciyle etkileşim vb.) eşleştiriniz.",
+     "beklenen": "Güçlü yön: 3.40 soru sorup dinleyiciyi katması (etkileşim). Geliştirilecek: 0.30 ses titremesi ve hız (ses/hız), 1.50 eller cepte (jest/beden dili).",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Ali'nin videoyu izlerken dikkat etmesi gereken iki ölçüt yazınız.",
-     "beklenen": "Göz teması, ses, süre vb.",
+     "kok": "\"Ne yapacağım?\" sütunu için iki geliştirme gözlemine birer somut hedef yazınız.",
+     "beklenen": "0.30: Girişi ayna karşısında üç kez yavaşça prova edeceğim, başlamadan derin nefes alacağım. 1.50: Önemli noktaları söylerken ellerimle sayarak göstereceğim; not kartlarını elimde tutacağım.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kendini dışarıdan görür; b) Göz teması, ses, süre vb.",
+   "beklenen": "a) Güçlü: soru sorma (etkileşim); geliştirilecek: ses/hız ve jest. b) Prova/nefes ve el hareketiyle ilgili somut hedefler.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "a'da doğru ayrım ve eşleştirme, b'de iki somut hedef: 12 puan.",
+    "kismi": "a: her doğru gözlem 2; b: her somut hedef 3 (genel ifadeler 1).",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "Kendi konuşma kaydını izleme.",
+    "tarif": "Tablo: Ali'nin video izleme formu; 0.30 girişte sesi titredi, 1.50 elleri cebinde; \"Ne yapacağım?\" sütunu boş.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K26_OYSS_01.png"
    },
    "kod": "T7_K26_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
    "no": 1,
-   "gorsel": "gorseller/T7_K26_V01.png"
+   "gorsel": "gorseller/T7_K26_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can'ın ilk sunumu 1. karede, üçüncü sunumu 2. karede gösterilmiştir.",
+   "kok": "Can, ilk ve üçüncü sunumundan sonra kendine verdiği puanları aynı grafikte karşılaştırmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'daki iki değişikliği yazınız.",
-     "beklenen": "Not kartları; ses; duruş",
+     "kok": "En çok gelişen iki ölçütü artış miktarlarıyla yazınız; hiç değişmeyen ölçütleri belirtiniz.",
+     "beklenen": "Hazırlık (+3) ve göz teması (+3); ses +2. Değişmeyen: süre (3) ve jest (2).",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bu değişikliklerin öz yansıtmayla ilişkisini açıklayınız.",
-     "beklenen": "Önceki sunumu değerlendirip uyarladı",
+     "kok": "Can'ın dördüncü sunum için seçmesi gereken hedefi yazınız ve grafikteki verilerle gerekçelendiriniz.",
+     "beklenen": "Jest: hiç gelişmemiş ve en düşük puan (2) bu ölçüttedir.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Not kartları; ses; duruş; b) Önceki sunumu değerlendirip uyarladı",
+   "beklenen": "a) Hazırlık ve göz teması +3; süre ve jest değişmemiş. b) Jest; en düşük ve değişmeyen puan.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "a'da iki ölçüt, artış ve değişmeyenler; b'de veriye dayalı hedef: 12 puan.",
+    "kismi": "a: gelişenler 3 + değişmeyenler 3; b: hedef 3 + gerekçe 3.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Önce–sonra sunum.",
+    "tur": "grafik",
+    "tarif": "Gruplu sütun grafik: Can'ın 1. ve 3. sunumda öz değerlendirme puanları (hazırlık 2/5, ses 2/4, göz teması 1/4, süre 3/3, jest 2/2).",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K26_OYSS_02.png"
    },
    "kod": "T7_K26_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
    "no": 2,
-   "gorsel": "gorseller/T7_K26_V03.png"
+   "gorsel": "gorseller/T7_K26_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +97,41 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sunumundan sonra Yusuf'un arkadaşları \"İki yıldız bir dilek\" yöntemiyle panoya kartlar asmıştır. Yıldızlı kartlar güçlü yönleri, ampullü kart geliştirilecek yönü göstermektedir.",
+   "kok": "Melike'nin sunumundan sonra arkadaşları \"İki yıldız bir dilek\" yöntemiyle aşağıdaki kartları yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yusuf'un güçlü yönlerini ve geliştirilecek yönünü yazınız.",
-     "beklenen": "Göz teması, ses; süre",
+     "kok": "Kartlara göre Melike'nin iki güçlü yönünü ve geliştirmesi gereken yönünü yazınız.",
+     "beklenen": "Güçlü: ilgi çekici giriş (anı), düzenli görsel destek (afiş). Geliştirilecek: sonuç bölümünde ana düşünceyi vurgulama.",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Süre için bir hedef cümlesi yazınız.",
-     "beklenen": "Somut hedef",
+     "kok": "Dilek kartına dayanarak Melike için ölçülebilir, somut bir hedef cümlesi yazınız.",
+     "beklenen": "Örn. Bir sonraki sunumumda sonuç bölümüne ana düşüncemi bir cümleyle tekrar eden bir not kartı ekleyip son 30 saniyede bunu söyleyeceğim.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Göz teması, ses; süre; b) Somut hedef",
+   "beklenen": "a) Anıyla giriş, düzenli afiş; sonuçta ana düşünceyi tekrar etme. b) Somut, ölçülebilir hedef cümlesi.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "a'da üç yön, b'de somut hedef: 12 puan.",
+    "kismi": "a: her yön 2; b: hedef somutsa 6, genelse 2.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
     "tur": "resim",
-    "tarif": "İki yıldız bir dilek.",
+    "tarif": "\"İki yıldız bir dilek\" kartları: Melike'nin sunumu; yıldızlar anıyla giriş ve düzenli afiş, dilek sonuçta ana düşüncenin tekrar edilmemesi.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "kompoze.py (kart)",
+    "kaynak": "gorseller/T7_K26_OYSS_03.png"
    },
    "kod": "T7_K26_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
    "no": 3,
-   "gorsel": "gorseller/T7_K26_V05.png"
+   "gorsel": "gorseller/T7_K26_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +139,41 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, dört sunumunda kendine verdiği puanları (5 üzerinden) grafiğe işlemiştir. Mavi çizgi göz teması, turuncu çizgi ses puanlarını; yatay eksen sunum sırasını göstermektedir.",
+   "kok": "Berk, dört sunumunda kendine verdiği puanları grafiğe işlemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Göz teması ve ses puanlarındaki değişimi sunum sunum yazınız.",
-     "beklenen": "Göz: 2-3-4-5; ses: 3-4-2-4",
-     "puan": 5
+     "kok": "İki becerideki puan değişimini sunum sunum yazınız ve aradaki farkı karşılaştırınız.",
+     "beklenen": "Göz teması: 4-4-5-5 (zaten yüksek, az arttı). Süre: 2-2-2-4 (üç sunum değişmedi, 4. sunumda 2 puan arttı).",
+     "puan": 6
     },
     {
      "label": "b",
-     "kok": "3. sunumdan sonra öğrencinin ne yaptığını tahmin edip açıklayınız.",
-     "beklenen": "Ses sorununu fark edip çalıştı",
+     "kok": "Berk'in 3. sunumdan sonra ne yapmış olabileceğini tahmin ediniz ve bunu öz yansıtmayla ilişkilendirerek açıklayınız.",
+     "beklenen": "Süre sorununun sürdüğünü fark edip nedenini aramış; konuşmasını kronometreyle prova etmiş ya da gereksiz bölümleri çıkarmıştır. Kendi sorununu görüp ona göre davranış değiştirmesi öz yansıtmadır.",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Göz: 2-3-4-5; ses: 3-4-2-4; b) Ses sorununu fark edip çalıştı",
+   "beklenen": "a) Göz teması 4-4-5-5; süre 2-2-2-4. b) Süre sorununu fark edip prova/kısaltma yapması; öz yansıtma.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Grafik okunamamış."
+    "tam": "a'da iki dizi ve karşılaştırma, b'de mantıklı tahmin ve öz yansıtma bağlantısı: 12 puan.",
+    "kismi": "a: her dizi 3; b: tahmin 3 + bağlantı 3.",
+    "sifir": "Yanıt yok ya da ilgisiz."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: dört sunumda öz değerlendirme puanları.",
+    "tur": "grafik",
+    "tarif": "Çizgi grafik: Berk'in dört sunumda göz teması (4-4-5-5) ve süre kullanımı (2-2-2-4) puanları.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T7_K26_OYSS_04.png"
    },
    "kod": "T7_K26_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
    "no": 4,
-   "gorsel": "gorseller/T7_K26_V04.png"
+   "gorsel": "gorseller/T7_K26_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

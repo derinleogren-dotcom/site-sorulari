@@ -147,7 +147,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Şema, \"Bal Arıları\" başlıklı bilgilendirici bir metnin paragraflarını renklerle gruplamaktadır.\n\n<b>Şemaya göre aşağıdakilerden hangisi söylenebilir?</b>",
+   "kok": "Şema, \"Bal Arıları\" başlıklı bilgilendirici bir metnin paragraflarını renklerle ve ayraçlarla gruplamaktadır.\n\n<b>Şemadaki gruplamaya göre aşağıdakilerden hangisi söylenebilir?</b>",
    "secenekler": [
     "Metin serim, düğüm ve çözüm bölümlerinden oluşur.",
     "Metin giriş, gelişme ve sonuç bölümlerinden oluşur; gelişme bölümü üç paragraftır.",
@@ -156,23 +156,22 @@
    ],
    "cevap": "B",
    "ilke": "Bilgilendirici metinler giriş, gelişme ve sonuç bölümleriyle düzenlenir.",
-   "veri": "Mavi blok giriş, üç turuncu blok gelişme, yeşil blok sonuçtur.",
+   "veri": "Mavi paragraf konuyu tanıtıyor (giriş), üç turuncu paragraf ayrıntıları veriyor (gelişme), yeşil paragraf \"Kısacası\" ile toparlıyor (sonuç).",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Karıştırılan kavram: serim-düğüm-çözüm öyküleyici metinler içindir.",
-    "C": "Aşırı genelleme: ayraçlar paragrafları gruplar.",
-    "D": "Grafik okuma hatası: sonuç tek paragraftır."
+    "A": "Tür karıştırma: serim-düğüm-çözüm öyküleyici metinlerde kullanılır.",
+    "C": "Şemayla çelişir: bütün paragraflar bal arılarını anlatır.",
+    "D": "Yanlış okuma: sonuç bölümü tek paragraftır."
    },
    "beceri": "bilgilendirici metin bölümleri",
    "surum": 1,
    "mantik": "K12 şema okuma",
-   "gorsel": "gorseller/T5_O16_V03.png",
+   "gorsel": "gorseller/T5_O16_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bilgilendirici metin şeması: beş paragraf bloğu; 1. mavi, 2-4. turuncu, 5. yeşil; sağda bunları gruplayan ayraçlar.",
+    "tur": "grafik",
+    "tarif": "Bilgilendirici metin şeması: \"Bal Arıları\", beş paragraf, 1 mavi, 2-4 turuncu, 5 yeşil, ayraçlarla gruplanmış",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.16/T5_O16_V03.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 4,
    "kod": "T5_O16_004",
@@ -362,32 +361,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesinin bu sayısında \"İtfaiyeden Okullara Ziyaret\" haberi yer alıyor; haberin sayfa düzeni şemada gösterilmiştir.\n\n<b>Haberin sarıyla vurgulanmış ilk paragrafında hangi bilgilerin yer alması beklenir?</b>",
+   "kok": "Okul gazetesinin bu sayısında bir haber yer alıyor.\n\n<b>Haberin sarıyla vurgulanmış ilk paragrafında hangi bilgiler yer almaktadır?</b>",
    "secenekler": [
     "Haberle ilgisi olmayan bir anı",
-    "Yazarın kendi duyguları ve hayalleri",
+    "Haberi yazanın duyguları ve hayalleri",
     "Olayın ne olduğu, kimin, nerede ve ne zaman yaptığı",
-    "Haberin özeti olmadan ayrıntılı teknik bilgiler"
+    "Yangın tüpünün kullanım adımları"
    ],
    "cevap": "C",
    "ilke": "Haber metninin girişinde olayın temel bilgileri (5N1K) verilir.",
-   "veri": "Vurgulanan ilk paragraf haberin girişidir; okura olayın özünü verir.",
+   "veri": "İlk paragrafta kim (Kadıköy İtfaiyesi ekibi), ne zaman (14 Mart Cuma), nerede (okul bahçesi) ve ne (yangın tatbikatı) bilgileri var.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: haber nesnel bilgi verir.",
-    "A": "Doğru ama ilgisiz: bağlantısızdır.",
-    "D": "Eksik adım: ayrıntılar gelişmede verilir."
+    "A": "Metinle çelişir: paragraf haberin kendisini anlatır.",
+    "B": "Tür karıştırma: haber, duygu ve hayal anlatmaz.",
+    "D": "Yanlış paragraf: yangın tüpü gelişmedeki 3. paragrafta anlatılır."
    },
    "beceri": "haber girişi",
    "surum": 1,
    "mantik": "K4 çıkarım",
-   "gorsel": "gorseller/T5_O16_V07.png",
+   "gorsel": "gorseller/T5_O16_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gazete sayfası şeması: üstte kalın başlık çubuğu; altında itfaiye binası fotoğrafı ve sarıyla vurgulanmış ilk paragraf; devamında gri paragraflar.",
+    "tur": "grafik",
+    "tarif": "Okul gazetesi haber sayfası: başlık, sarıyla vurgulanmış ilk paragraf ve devam paragrafları (gerçek metinli)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.16/T5_O16_V07.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 9,
    "kod": "T5_O16_009",
@@ -448,7 +446,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Şema, Kaan'ın dedesine yazdığı mektubun bölümlerini göstermektedir. Kaan'ın mektubundan bir cümle: \"Sevgili Dedeciğim,\"\n\n<b>Bu cümle şemadaki hangi bölüme yazılmalıdır?</b>",
+   "kok": "Şemada Kaan'ın dedesine yazdığı mektubun bölümleri renklerle gösterilmiştir. Kaan, mektubuna şu cümleyi de ekleyecek: \"Sevgili Dedeciğim,\"\n\n<b>Şemaya göre bu cümle hangi bölüme yazılmalıdır?</b>",
    "secenekler": [
     "Mavi renkli hitap satırına",
     "Sağ üstteki tarih bölümüne",
@@ -457,23 +455,22 @@
    ],
    "cevap": "A",
    "ilke": "Mektup; tarih, hitap, gövde ve kapanış-imza bölümlerinden oluşur.",
-   "veri": "\"Sevgili Dedeciğim,\" bir hitaptır; gövdeden önce, mavi satıra yazılır.",
+   "veri": "Mektupta hitap, tarihten sonra ve gövdeden önce gelen sol üstteki mavi satırdır.",
    "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: tarih bölümüdür.",
-    "C": "Karıştırılan kavram: gövde konuyu anlatır.",
-    "D": "Karıştırılan kavram: kapanış veda sözüdür."
+    "B": "Yanlış bölüm: sağ üstte tarih yazılıdır.",
+    "C": "Yanlış bölüm: gövde paragrafları mektubun konusunu anlatır.",
+    "D": "Yanlış bölüm: yeşil satır kapanış ve veda sözüdür."
    },
    "beceri": "mektup bölümleri",
    "surum": 1,
    "mantik": "K12 şema okuma",
-   "gorsel": "gorseller/T5_O16_V09.png",
+   "gorsel": "gorseller/T5_O16_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Mektup şeması: sağ üstte tarih, solda mavi hitap satırı, üç turuncu gövde paragrafı, sağ altta yeşil kapanış satırı ve imza.",
+    "tur": "grafik",
+    "tarif": "Mektup şeması: sağ üstte tarih, boş mavi hitap kutusu, üç turuncu gövde paragrafı, boş yeşil kapanış kutusu ve imza",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.O.5.16/T5_O16_V09.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 11,
    "kod": "T5_O16_011",

@@ -17,7 +17,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Zeynep, doğum gününde hediye edilen kilitli defterine her akşam o gün yaşadıklarını yazmaya karar verdi.\n\n<b>Zeynep'in sayfanın en üstündeki boş banda yazması gereken hangisidir?</b>",
+   "kok": "Zeynep, doğum gününde hediye edilen kilitli defterine o gün yaşadıklarını yazdı; ama sayfanın en üstündeki satırı boş bıraktı.\n\n<b>Zeynep'in defterindeki boş satıra yazması gereken hangisidir?</b>",
    "secenekler": [
     "Haberin manşeti",
     "Gazetenin adı",
@@ -26,23 +26,22 @@
    ],
    "cevap": "D",
    "ilke": "Günlük: o gün yaşananlar, tarih atılarak birinci kişi ağzından, içten bir dille ve yayımlanma amacı gütmeden yazılır. Anı: geçmişte yaşanmış, unutulmayan olaylar aradan zaman geçtikten sonra birinci kişi ağzından yazılır; gerçek kişi ve olaylara dayanır. Haber: güncel bir olay 5N1K (kim, ne, nerede, ne zaman, nasıl, niçin) sorularını yanıtlayarak nesnel bir dille, en önemli bilgiden ayrıntıya (ters piramit) doğru yazılır; dikkat çekici bir başlığı olur.",
-   "veri": "Tarih.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Günlük, tarih atılarak yazılır.",
+   "sonuc": "Metin \"Sevgili günlüğüm, bugün...\" diye başlayan bir günlüktür; günlüğe yazıldığı günün tarihi atılır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Haber.",
-    "C": "Haber.",
-    "A": "Haber."
+    "A": "Manşet haber metninin öğesidir.",
+    "B": "Günlük bir gazete yazısı değildir.",
+    "C": "Günlüğü yazan kişi muhabir değildir; yazar kendisidir."
    },
    "beceri": "haber, günlük, anı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1 günlük tarihi",
-   "gorsel": "gorseller/T8_4_12_V01.png",
+   "gorsel": "gorseller/T8_4_12_001.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Günlük defteri: mor kapaklı, kilitli defter açık; sayfanın üstünde boş tarih bandı, altında el yazısı satırları ve köşede küçük güneş çizimi; yanında kalem ve masa lambası.",
+    "tur": "kart",
+    "tarif": "Günlük sayfası kartı: en üstte boş bırakılmış satır, altında Zeynep'in o gün yaşadıklarını anlatan günlük metni.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.12/T8_4_12_V01.png"
+    "cizen": "kompoze.py"
    },
    "no": 1,
    "kod": "T8_4_12_001",
@@ -59,32 +58,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can'ın babası yerel gazetede muhabirdir. Bugün mahalledeki bir açılış törenini izleyip haber hazırlayacaktır.\n\n<b>Muhabirin hazırlayacağı metne en uygun giriş cümlesi hangisidir?</b>",
+   "kok": "Yerel gazetede muhabir olan Tarık Bey, mahalledeki açılış törenini izleyip not aldı.\n\n<b>Muhabirin notlarına dayanan en uygun haber girişi hangisidir?</b>",
    "secenekler": [
-    "Sevgili günlüğüm, bugün çok güzel bir gündü.",
-    "Küçükken kütüphaneye ilk gittiğim günü hiç unutmam.",
-    "Mahallemizde yapımı tamamlanan halk kütüphanesi, dün düzenlenen törenle hizmete açıldı.",
-    "Kütüphaneler bence şehrin en güzel yerleridir; herkes gitmeli."
+    "Bence mahallemize yapılan kütüphane, şehrin en güzel binası olmuş.",
+    "Halk kütüphanesi açıldı; tören çok eğlenceliydi, herkes çok mutluydu.",
+    "Yıldırım Mahallesi'nde belediyenin yaptırdığı halk kütüphanesi, 3 Kasım Pazartesi günü düzenlenen törenle hizmete açıldı.",
+    "Yıllar önce mahallemizde bir kütüphane yoktu, biz de ders çalışacak yer bulamazdık."
    ],
    "cevap": "C",
    "ilke": "Günlük: o gün yaşananlar, tarih atılarak birinci kişi ağzından, içten bir dille ve yayımlanma amacı gütmeden yazılır. Anı: geçmişte yaşanmış, unutulmayan olaylar aradan zaman geçtikten sonra birinci kişi ağzından yazılır; gerçek kişi ve olaylara dayanır. Haber: güncel bir olay 5N1K (kim, ne, nerede, ne zaman, nasıl, niçin) sorularını yanıtlayarak nesnel bir dille, en önemli bilgiden ayrıntıya (ters piramit) doğru yazılır; dikkat çekici bir başlığı olur.",
-   "veri": "Haber dili.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "Haber girişi kim, ne, nerede, ne zaman sorularını nesnel dille yanıtlar.",
+   "sonuc": "Notlardaki temel bilgileri nesnel biçimde veren giriş, kütüphanenin yer ve tarihiyle açıldığını bildiren cümledir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Anı.",
-    "A": "Günlük.",
-    "D": "Görüş."
+    "A": "\"Bence\" ile öznel yargı bildirir; haber nesnel olmalıdır.",
+    "B": "Yer ve zaman yoktur; duygu bildiren öznel ifadeler içerir.",
+    "D": "Geçmişi anlatan bir anı girişidir."
    },
    "beceri": "haber, günlük, anı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K2 haber girişi",
-   "gorsel": "gorseller/T8_4_12_V02.png",
+   "gorsel": "gorseller/T8_4_12_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Haber çekimi: sokakta yeni açılan kütüphanenin önünde mikrofonla konuşan muhabir (baba); kamerayla çeken Can; arkada kurdele ve balonlar.",
+    "tur": "kart",
+    "tarif": "Muhabirin 5N1K notları kartı: halk kütüphanesinin açılışı (ne, nerede, ne zaman, kim, niçin).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.12/T8_4_12_V02.png"
+    "cizen": "kompoze.py"
    },
    "no": 2,
    "kod": "T8_4_12_002",
@@ -101,32 +99,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Elif'in dedesi, çocukluğuna ait fotoğrafları torununa gösterirken bu fotoğraflardan yola çıkarak bir yazı yazmaya karar verdi.\n\n<b>Dedenin yazacağı metin hangi türe örnektir?</b>",
+   "kok": "Elif'in dedesi, eski fotoğraflara bakarken farklı türlerde üç kısa metin yazdı.\n\n<b>Numaralanmış metinlerin türleri sırasıyla hangi seçenekte doğru verilmiştir?</b>",
    "secenekler": [
-    "Günlük",
-    "Haber",
-    "Anı",
-    "Kullanım kılavuzu"
+    "Anı – Günlük – Haber",
+    "Günlük – Haber – Anı",
+    "Günlük – Anı – Haber",
+    "Anı – Anı – Haber"
    ],
    "cevap": "C",
    "ilke": "Günlük: o gün yaşananlar, tarih atılarak birinci kişi ağzından, içten bir dille ve yayımlanma amacı gütmeden yazılır. Anı: geçmişte yaşanmış, unutulmayan olaylar aradan zaman geçtikten sonra birinci kişi ağzından yazılır; gerçek kişi ve olaylara dayanır. Haber: güncel bir olay 5N1K (kim, ne, nerede, ne zaman, nasıl, niçin) sorularını yanıtlayarak nesnel bir dille, en önemli bilgiden ayrıntıya (ters piramit) doğru yazılır; dikkat çekici bir başlığı olur.",
-   "veri": "Geçmiş, ben.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "1: tarih atılmış, o günün olayı → günlük; 2: yıllar önceki olay → anı; 3: güncel olay, nesnel dil → haber.",
+   "sonuc": "1. metin o günün tarihiyle yazılmış günlüktür, 2. metin yıllar önce yaşanan bir olayı anlatan anıdır, 3. metin güncel bir olayı nesnel dille bildiren haberdir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Güncel değil.",
-    "A": "O gün değil.",
-    "D": "Değil."
+    "A": "1. metin geçmişi değil o günü anlatır; tarih atılmıştır.",
+    "B": "2. ve 3. metinlerin türleri yer değiştirmiştir.",
+    "D": "1. metindeki tarih ve \"bugün\" ifadesi günlük olduğunu gösterir."
    },
    "beceri": "haber, günlük, anı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3 anı türü",
-   "gorsel": "gorseller/T8_4_12_V03.png",
+   "gorsel": "gorseller/T8_4_12_003.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Fotoğraf albümü: açık albümde dört eski fotoğraf — bebek oyuncağı, bisiklet, okul binası, kupa; albüme bakan dede ve Elif.",
+    "tur": "kart",
+    "tarif": "Numaralı üç kısa metin kartı: 1) tarihli günlük sayfası, 2) 1968'deki bisiklet anısı, 3) müze sergisi haberi.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.12/T8_4_12_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 3,
    "kod": "T8_4_12_003",
@@ -227,7 +224,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir ortaokulda öğrencilerin günlüklerinde en çok hangi konulara yer verdiği araştırılmıştır. Grafikteki dilimlerin oranları şöyledir: okul olayları %35, aile %25, arkadaşlık %20, hobiler %12, diğer %8.\n\n<b>Bu araştırmanın sonucuna göre hangisi doğrudur?</b>",
+   "kok": "Bir ortaokulda öğrencilerin günlüklerinde en çok hangi konulara yer verdiği araştırılmış, sonuç pasta grafikle gösterilmiştir.\n\n<b>Pasta grafikteki oranlara göre aşağıdakilerden hangisi doğrudur?</b>",
    "secenekler": [
     "En az yazılan konu hobilerdir.",
     "Okul olayları ve aile konuları birlikte günlüklerin yarısından fazlasını oluşturur.",
@@ -236,23 +233,22 @@
    ],
    "cevap": "B",
    "ilke": "Günlük: o gün yaşananlar, tarih atılarak birinci kişi ağzından, içten bir dille ve yayımlanma amacı gütmeden yazılır. Anı: geçmişte yaşanmış, unutulmayan olaylar aradan zaman geçtikten sonra birinci kişi ağzından yazılır; gerçek kişi ve olaylara dayanır. Haber: güncel bir olay 5N1K (kim, ne, nerede, ne zaman, nasıl, niçin) sorularını yanıtlayarak nesnel bir dille, en önemli bilgiden ayrıntıya (ters piramit) doğru yazılır; dikkat çekici bir başlığı olur.",
-   "veri": "%60.",
-   "sonuc": "Doğru cevap B'dir.",
+   "veri": "35 + 25 = 60 > 50.",
+   "sonuc": "Okul olayları (%35) ve aile (%25) birlikte %60'tır; bu, yarıdan fazladır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Diğer 8.",
-    "C": "20<25.",
-    "D": "%35."
+    "A": "En az pay %8 ile \"diğer\"dedir.",
+    "C": "Arkadaşlık %20, aile %25'tir.",
+    "D": "%35, yarı (%50) değildir."
    },
    "beceri": "haber, günlük, anı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K6 pasta",
-   "gorsel": "gorseller/T8_4_12_V06.png",
+   "gorsel": "gorseller/T8_4_12_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Pasta grafik: öğrencilerin günlüklerinde en çok yazdıkları konu — okul olayları %35, aile %25, arkadaşlık %20, hobiler %12, diğer %8.",
+    "tur": "grafik",
+    "tarif": "Pasta grafik (yüzde etiketli): okul olayları %35, aile %25, arkadaşlık %20, hobiler %12, diğer %8.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.12/T8_4_12_V06.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 6,
    "kod": "T8_4_12_006",
@@ -311,32 +307,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesinin bu sayısında, öğrencilerin okul bahçesine 50 fidan diktiği etkinlik haberleştirilmiştir. Sayfanın manşet bandı henüz boştur.\n\n<b>Bu habere en uygun manşet hangisidir?</b>",
+   "kok": "Okul gazetesinin yeni sayısındaki bir haberin başlığı henüz yazılmamıştır.\n\n<b>Gazete sayfasındaki habere en uygun başlık hangisidir?</b>",
    "secenekler": [
     "Çocukluğumun Bahçesi",
-    "Sevgili Günlüğüm",
-    "Öğrencilerden Okul Bahçesine 50 Fidan",
-    "Ağaçlar Hakkında Düşüncelerim"
+    "Ağaçları Neden Bu Kadar Seviyorum?",
+    "Okul Bahçesine 50 Fidan: Bakımı Sınıflardan",
+    "Orman Bölge Müdürlüğü Okulumuzda Kuruldu"
    ],
    "cevap": "C",
    "ilke": "Günlük: o gün yaşananlar, tarih atılarak birinci kişi ağzından, içten bir dille ve yayımlanma amacı gütmeden yazılır. Anı: geçmişte yaşanmış, unutulmayan olaylar aradan zaman geçtikten sonra birinci kişi ağzından yazılır; gerçek kişi ve olaylara dayanır. Haber: güncel bir olay 5N1K (kim, ne, nerede, ne zaman, nasıl, niçin) sorularını yanıtlayarak nesnel bir dille, en önemli bilgiden ayrıntıya (ters piramit) doğru yazılır; dikkat çekici bir başlığı olur.",
-   "veri": "Haber başlığı.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "Haberin özü: 50 fidan dikildi, bakımını sınıflar üstlenecek.",
+   "sonuc": "Başlık haberin en önemli bilgisini kısa ve dikkat çekici biçimde vermelidir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Günlük.",
-    "A": "Anı.",
-    "D": "Deneme."
+    "A": "Anı başlığına uygundur; habere değil.",
+    "B": "Kişisel düşünce yazısı başlığıdır.",
+    "D": "Haberde böyle bir bilgi yoktur; müdürlük yalnız destek vermiştir."
    },
    "beceri": "haber, günlük, anı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 haber başlığı",
-   "gorsel": "gorseller/T8_4_12_V08.png",
+   "gorsel": "gorseller/T8_4_12_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul gazetesi sayfası: boş manşet bandı; fotoğrafta okul bahçesinde fidan diken öğrenciler (Ali, Defne) ve kürek; altında haber sütunları; sağ altta boş tarih ve muhabir bandı.",
+    "tur": "kart",
+    "tarif": "Okul gazetesi sayfası kartı: başlığı boş bırakılmış fidan dikme haberi metni.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.12/T8_4_12_V08.png"
+    "cizen": "kompoze.py"
    },
    "no": 8,
    "kod": "T8_4_12_008",
@@ -437,32 +432,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Can'ın ninesi, yıllardır sakladığı kutuyu açtı ve içindeki madalyayı görünce torununa bir hikâye anlatmaya başladı. Daha sonra bu olayı yazıya dökmeye karar verdi.\n\n<b>Ninenin yazısına en uygun ilk cümle hangisidir?</b>",
+   "kok": "Can'ın ninesi, yıllardır sakladığı kutudaki nesnelerin üzerine küçük etiketler yapıştırmıştır. Bu kez madalyayla ilgili anısını yazmaya karar verdi.\n\n<b>Etiketlere göre ninenin yazısına en uygun ilk cümle hangisidir?</b>",
    "secenekler": [
-    "Bu madalyayı yıllar önce, köyümüzdeki koşu yarışında kazanmıştım.",
-    "Madalyalar genellikle metalden yapılır.",
-    "Bugün okulda madalya töreni yapılacak.",
-    "Yarın yarışa katılacağım için heyecanlıyım."
+    "Madalyalar genellikle metalden yapılır ve yarışı kazananlara verilir.",
+    "1979'da İzmir'e giden trende denizi ilk kez gördüğümde gözlerime inanamamıştım.",
+    "Yarın köydeki koşu yarışına katılacağım için bu gece uyuyamıyorum.",
+    "O yaz, 1974'te köyümüzdeki koşu yarışında bu madalyayı kazandığımda on iki yaşındaydım."
    ],
-   "cevap": "A",
+   "cevap": "D",
    "ilke": "Günlük: o gün yaşananlar, tarih atılarak birinci kişi ağzından, içten bir dille ve yayımlanma amacı gütmeden yazılır. Anı: geçmişte yaşanmış, unutulmayan olaylar aradan zaman geçtikten sonra birinci kişi ağzından yazılır; gerçek kişi ve olaylara dayanır. Haber: güncel bir olay 5N1K (kim, ne, nerede, ne zaman, nasıl, niçin) sorularını yanıtlayarak nesnel bir dille, en önemli bilgiden ayrıntıya (ters piramit) doğru yazılır; dikkat çekici bir başlığı olur.",
-   "veri": "Anı.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Madalya etiketi: 1974, köy koşusu birinciliği; anı geçmiş zamanla birinci kişi ağzından yazılır.",
+   "sonuc": "Anı geçmişte yaşanmış bir olayı birinci kişi ağzından anlatır; madalyanın etiketiyle de uyumlu olan D'dir.",
    "celdiriciler": {
-    "B": "Bilgi.",
-    "C": "Haber.",
-    "D": "Günlük."
+    "A": "Bilgi veren bir cümledir, anı değildir.",
+    "B": "Anı girişidir ama madalyayla değil tren biletiyle ilgilidir.",
+    "C": "Geleceğe dönük, günlük diline uygundur; anı değildir."
    },
    "beceri": "haber, günlük, anı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K11 anı girişi",
-   "gorsel": "gorseller/T8_4_12_V11.png",
+   "gorsel": "gorseller/T8_4_12_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Anı kutusu: açık ahşap kutuda bilet, madalya, eski fotoğraf, kurutulmuş yaprak, deniz kabuğu; kutuya eğilmiş bakan nine ve Can.",
+    "tur": "kart",
+    "tarif": "Anı kutusundaki üç nesnenin etiket kartları: madalya (1974 köy koşusu), tren bileti (İzmir 1979), fotoğraf (ilkokulun ilk günü).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.12/T8_4_12_V11.png"
+    "cizen": "kompoze.py"
    },
    "no": 11,
    "kod": "T8_4_12_011",

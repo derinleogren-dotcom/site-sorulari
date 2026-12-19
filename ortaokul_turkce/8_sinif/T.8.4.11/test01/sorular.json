@@ -17,32 +17,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Satranç kulübüne katılmak isteyen Ayşe, başvuru formunun başındaki şu yönergeyi okudu:\n\n\"Ad ve soyadınızı her kutucuğa bir harf gelecek biçimde BÜYÜK HARFLE yazınız.\"\n\n<b>Ayşe'nin bu yönergeye uygun yazımı hangisidir?</b>",
+   "kok": "Satranç kulübü başvuru formunda şu yönerge var: \"Ad ve soyadınızı her kutucuğa bir harf gelecek biçimde BÜYÜK HARFLE yazınız.\" Kartlarda dört öğrencinin bu satırı nasıl doldurduğu gösterilmiştir.\n\n<b>Kartlara göre yönergeye uygun yazan öğrenci hangisidir?</b>",
    "secenekler": [
-    "Kutucukları atlayıp çizginin altına yazmak",
-    "Bütün adı ilk kutucuğa sığdırmak",
-    "Küçük harflerle bitişik yazmak",
-    "Her kutucukta tek bir büyük harf: A-Y-Ş-E"
+    "Berk",
+    "Gizem",
+    "Ayşe",
+    "Ozan"
    ],
-   "cevap": "D",
+   "cevap": "C",
    "ilke": "Form doldururken önce yönerge okunur; zorunlu alanlar (yıldızlı) boş bırakılmaz; harf kutucuklarına her kutuya bir büyük harf yazılır; tarih istenen biçimde (gün-ay-yıl) yazılır; tek seçimli yuvarlak düğmelerde yalnız biri, onay kutularında istenen sayıda kutu işaretlenir; yazı okunaklı olur, bilgiler doğru ve belgeyle uyumlu girilir; imza atılır, kontrol edilip süresi içinde teslim edilir.",
-   "veri": "Yönerge.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Ayşe: her kutuda bir büyük harf.",
+   "sonuc": "Yalnız Ayşe her kutucuğa bir büyük harf yazmıştır. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Değil.",
-    "C": "Küçük.",
-    "A": "Dışarı."
+    "A": "Adı tek kutucuğa sığdırmış, küçük harf de kullanmıştır.",
+    "B": "Kutucuk kuralına uymuş ama küçük harf kullanmıştır.",
+    "D": "Büyük harf kullanmış ama kutucuklara yazmamıştır."
    },
    "beceri": "form doldurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1 kutucuk yönergesi",
-   "gorsel": "gorseller/T8_4_11_V01.png",
+   "gorsel": "gorseller/T8_4_11_001.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Boş başvuru formu: üstte başlık bandı, sağ üstte fotoğraf kutusu, üç satır harf kutucuğu, gün–ay–yıl kutuları, üç onay kutusu, altta imza çizgisi.",
+    "tur": "kart",
+    "tarif": "Dört öğrencinin harf kutucuklu ad-soyad satırını nasıl doldurduğunu gösteren kartlar.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.11/T8_4_11_V01.png"
+    "cizen": "kompoze.py"
    },
    "no": 1,
    "kod": "T8_4_11_001",
@@ -59,32 +58,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, okulun gezi kulübüne başvurmak için formu sınıfta dolduruyor.\n\n<b>Ali'nin masasında kimlik kartının bulunması form doldurmada hangi ilkeye hizmet eder?</b>",
+   "kok": "Ali, okulun gezi kulübüne başvurmak için formu kimlik kartına bakarak doldurdu.\n\n<b>Kimlik kartı ile form karşılaştırıldığında Ali'nin hangi alanları hatalı doldurduğu görülür?</b>",
    "secenekler": [
-    "Fotoğrafın gereksiz olmasına",
-    "Formun daha hızlı atılmasına",
-    "Bilgilerin resmî belgeyle uyumlu ve doğru yazılmasına",
-    "İmzanın atlanmasına"
+    "Ad ve doğum tarihi",
+    "Soyad ve doğum tarihi",
+    "Yalnız doğum tarihi",
+    "Ad ve soyad"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "Form doldururken önce yönerge okunur; zorunlu alanlar (yıldızlı) boş bırakılmaz; harf kutucuklarına her kutuya bir büyük harf yazılır; tarih istenen biçimde (gün-ay-yıl) yazılır; tek seçimli yuvarlak düğmelerde yalnız biri, onay kutularında istenen sayıda kutu işaretlenir; yazı okunaklı olur, bilgiler doğru ve belgeyle uyumlu girilir; imza atılır, kontrol edilip süresi içinde teslim edilir.",
-   "veri": "Doğruluk.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "Ad: Ali Rıza yerine Ali; doğum tarihi gün ile ay yer değiştirmiş (07.03 → 03.07).",
+   "sonuc": "İkinci ad yazılmamış ve tarihte gün ile ay karıştırılmıştır. Soyad doğrudur. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Değil.",
-    "A": "Değil.",
-    "D": "Ters."
+    "B": "Soyad kimlikteki gibi yazılmıştır.",
+    "C": "Adın eksik yazıldığı gözden kaçırılmıştır.",
+    "D": "Soyad doğrudur; tarih hatası atlanmıştır."
    },
    "beceri": "form doldurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K2 belge uyumu",
-   "gorsel": "gorseller/T8_4_11_V02.png",
+   "gorsel": "gorseller/T8_4_11_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Form doldurma: masada formu kalemle dolduran Ali; masada kimlik kartı ve fotoğraf.",
+    "tur": "kart",
+    "tarif": "Ali'nin kimlik kartı bilgileri (Ali Rıza Demirtaş, 07.03.2012) ve doldurduğu form (Ali, Demirtaş, 03.07.2012).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.11/T8_4_11_V02.png"
+    "cizen": "kompoze.py"
    },
    "no": 2,
    "kod": "T8_4_11_002",
@@ -143,32 +141,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, okul kütüphanesine üye olmak için danışma masasına gitti ve kütüphaneciden üyelik formunu aldı.\n\n<b>Defne'nin forma başlamadan önce ilk yapması gereken hangisidir?</b>",
+   "kok": "Defne, okul kütüphanesine üye olmak için danışma masasından üyelik formunu aldı.\n\n<b>Yönergeye göre Defne aşağıdakilerden hangisini <u>yapmamalıdır</u>?</b>",
    "secenekler": [
-    "Formu katlayıp çantasına koymak",
-    "Formu hemen imzalamak",
-    "Kutucukları rastgele doldurmak",
-    "Formun yönergesini dikkatle okumak"
+    "Formu velisine imzalatmak",
+    "Formu iki gün sonra teslim etmek",
+    "Doldurmaya başlamadan yönergeyi okumak",
+    "Formu kurşun kalemle doldurmak"
    ],
    "cevap": "D",
    "ilke": "Form doldururken önce yönerge okunur; zorunlu alanlar (yıldızlı) boş bırakılmaz; harf kutucuklarına her kutuya bir büyük harf yazılır; tarih istenen biçimde (gün-ay-yıl) yazılır; tek seçimli yuvarlak düğmelerde yalnız biri, onay kutularında istenen sayıda kutu işaretlenir; yazı okunaklı olur, bilgiler doğru ve belgeyle uyumlu girilir; imza atılır, kontrol edilip süresi içinde teslim edilir.",
-   "veri": "Önce yönerge.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Madde 2: tükenmez kalem kullanılır.",
+   "sonuc": "Yönerge mavi ya da siyah tükenmez kalem istemektedir; kurşun kalem kullanılmaz. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Sonra.",
-    "C": "Yanlış.",
-    "A": "İlgisiz."
+    "A": "Veli imzası zorunludur, yapılmalıdır.",
+    "B": "İki gün, üç iş günlük süre içindedir.",
+    "C": "Yönerge bunu ilk madde olarak istemektedir."
    },
    "beceri": "form doldurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4 ilk adım",
-   "gorsel": "gorseller/T8_4_11_V04.png",
+   "gorsel": "gorseller/T8_4_11_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kütüphane: danışma masasında kütüphaneci (kadın) Defne'ye bir form uzatıyor; masada kalemlik.",
+    "tur": "kart",
+    "tarif": "Kütüphane üyelik formunun dört maddelik yönergesi kartı.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.11/T8_4_11_V04.png"
+    "cizen": "kompoze.py"
    },
    "no": 4,
    "kod": "T8_4_11_004",
@@ -185,32 +182,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulun bilişim kulübü, kayıtları ekrandaki çevrim içi formla alıyor.\n\n<b>Bu formdaki yuvarlak seçim düğmelerinin işlevi hangisidir?</b>",
+   "kok": "Okulun bilişim kulübü, kayıtları çevrim içi formla alıyor. Eda formu doldururken iki satırda farklı seçim öğeleri olduğunu fark etti.\n\n<b>Formda \"Sınıfınız\" satırında yuvarlak düğme, \"İlgi alanlarınız\" satırında kare kutu kullanılmasının nedeni hangisidir?</b>",
    "secenekler": [
-    "Seçeneklerden yalnızca birinin seçilmesini sağlamak",
-    "Birden çok seçeneği aynı anda işaretletmek",
-    "Formu göndermek",
-    "Uzun metin yazdırmak"
+    "Sınıf için birden çok seçim, ilgi alanı için yalnız bir seçim yapılabilmesi",
+    "Sınıf için yalnız bir seçim, ilgi alanı için birden çok seçim yapılabilmesi",
+    "Sınıf satırının zorunlu, ilgi alanı satırının isteğe bağlı olması",
+    "Formun daha renkli ve dikkat çekici görünmesi"
    ],
-   "cevap": "A",
+   "cevap": "B",
    "ilke": "Form doldururken önce yönerge okunur; zorunlu alanlar (yıldızlı) boş bırakılmaz; harf kutucuklarına her kutuya bir büyük harf yazılır; tarih istenen biçimde (gün-ay-yıl) yazılır; tek seçimli yuvarlak düğmelerde yalnız biri, onay kutularında istenen sayıda kutu işaretlenir; yazı okunaklı olur, bilgiler doğru ve belgeyle uyumlu girilir; imza atılır, kontrol edilip süresi içinde teslim edilir.",
-   "veri": "Tek seçim.",
-   "sonuc": "Doğru cevap A'dır.",
+   "veri": "Yuvarlak düğme tek seçim, onay kutusu çoklu seçim içindir; formda iki ilgi alanı işaretlenmiştir.",
+   "sonuc": "Bir öğrencinin tek sınıfı olur, ama birden çok ilgi alanı olabilir; formda da iki kutu işaretlidir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Kare.",
-    "C": "Düğme.",
-    "D": "Kutu."
+    "A": "Öğelerin işlevi ters çevrilmiştir.",
+    "C": "Zorunluluk yıldızla gösterilir; öğe biçimiyle ilgisi yoktur.",
+    "D": "Seçim öğeleri süs değil, işlev içindir."
    },
    "beceri": "form doldurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5 yuvarlak düğme",
-   "gorsel": "gorseller/T8_4_11_V05.png",
+   "gorsel": "gorseller/T8_4_11_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çevrim içi form: tarayıcıda boş giriş kutuları, yuvarlak tek seçim düğmeleri, kare onay kutuları, açılır liste oku ve en altta renkli gönder düğmesi (boş).",
+    "tur": "kart",
+    "tarif": "Çevrim içi kayıt formu kartı: sınıf için yuvarlak düğmeler, ilgi alanları için onay kutuları, açılır liste, gönder düğmesi.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.11/T8_4_11_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 5,
    "kod": "T8_4_11_005",
@@ -269,32 +265,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece, köydeki dedesine mektup gönderecek ve zarfın üzerindeki adres alanlarını dolduracaktır.\n\n<b>Zarfın sağ altındaki büyük bloğa hangi bilgiler yazılmalıdır?</b>",
+   "kok": "Ankara'da yaşayan Ece, Trabzon'daki dedesi Hasan Bey'e mektup gönderecek. Zarfı doldurduktan sonra annesi bir hata olduğunu söyledi.\n\n<b>Zarfın adres alanlarına bakıldığında Ece'nin yaptığı hata hangisidir?</b>",
    "secenekler": [
-    "Mektubu gönderenin adı ve adresi",
-    "Mektubun gönderileceği kişinin adı ve adresi",
-    "Mektubun konusu",
-    "Pulun fiyatı"
+    "Posta kodlarını yazmaması",
+    "Gönderen ve alıcı bilgilerini birbirinin yerine yazması",
+    "Alıcının soyadını eksik yazması",
+    "Şehir adlarını küçük harfle yazması"
    ],
    "cevap": "B",
    "ilke": "Form doldururken önce yönerge okunur; zorunlu alanlar (yıldızlı) boş bırakılmaz; harf kutucuklarına her kutuya bir büyük harf yazılır; tarih istenen biçimde (gün-ay-yıl) yazılır; tek seçimli yuvarlak düğmelerde yalnız biri, onay kutularında istenen sayıda kutu işaretlenir; yazı okunaklı olur, bilgiler doğru ve belgeyle uyumlu girilir; imza atılır, kontrol edilip süresi içinde teslim edilir.",
-   "veri": "Alıcı.",
-   "sonuc": "Doğru cevap B'dir.",
+   "veri": "Sol üst küçük alan gönderene, sağ alt büyük alan alıcıya aittir; Ece tersini yapmıştır.",
+   "sonuc": "Büyük alana alıcı (dede), küçük alana gönderen (Ece) yazılır. Ece bunları yer değiştirmiştir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Sol üst.",
-    "C": "Değil.",
-    "D": "Değil."
+    "A": "İki adreste de posta kodu vardır.",
+    "C": "Soyad (Yıldız) yazılmıştır.",
+    "D": "Şehir adları büyük harfle yazılmıştır."
    },
    "beceri": "form doldurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7 alıcı bloğu",
-   "gorsel": "gorseller/T8_4_11_V07.png",
+   "gorsel": "gorseller/T8_4_11_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Zarf üzerinde adres alanları: sol üstte küçük gönderen bloğu (boş satırlar), sağ altta büyük alıcı bloğu (boş satırlar ve posta kodu kutucukları), sağ üstte pul.",
+    "tur": "kart",
+    "tarif": "Ece'nin doldurduğu zarfın iki adres alanı: sol üstte dedesinin, sağ altta kendi adresi.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.11/T8_4_11_V07.png"
+    "cizen": "kompoze.py"
    },
    "no": 7,
    "kod": "T8_4_11_007",
@@ -311,32 +306,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can'ın annesi, hastanede oğlu için muayene kayıt formunu dolduruyor. Formdaki alanlar şöyledir:\n\n\"Hasta adı: ...... Doğum tarihi: ...... Başvuru nedeni: ......\"\n\n<b>Annenin \"Hasta adı\" alanına yazması gereken bilgi hangisidir?</b>",
+   "kok": "Selma Hanım, oğlu Can'ı hastaneye götürdü ve muayene kayıt formunu doldurdu.\n\n<b>Formdaki bilgilere göre hangi alan yanlış doldurulmuştur?</b>",
    "secenekler": [
-    "Hastanenin adı",
-    "Annenin adı ve soyadı",
-    "Doktorun adı",
-    "Can'ın adı ve soyadı"
+    "Hasta adı soyadı",
+    "Hastanın doğum tarihi",
+    "Başvuru nedeni",
+    "Yakınlığı"
    ],
-   "cevap": "D",
+   "cevap": "A",
    "ilke": "Form doldururken önce yönerge okunur; zorunlu alanlar (yıldızlı) boş bırakılmaz; harf kutucuklarına her kutuya bir büyük harf yazılır; tarih istenen biçimde (gün-ay-yıl) yazılır; tek seçimli yuvarlak düğmelerde yalnız biri, onay kutularında istenen sayıda kutu işaretlenir; yazı okunaklı olur, bilgiler doğru ve belgeyle uyumlu girilir; imza atılır, kontrol edilip süresi içinde teslim edilir.",
-   "veri": "Hasta Can.",
-   "sonuc": "Doğru cevap D'dir.",
+   "veri": "Hasta Can'dır; anne kendi adını \"Hasta adı soyadı\" alanına yazmıştır.",
+   "sonuc": "Hasta olan Can'dır; \"Hasta adı soyadı\" alanına \"Can Arı\" yazılmalıydı. Doğum tarihi ve yakınlık bilgisi de bunu doğrular. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Dolduran.",
-    "C": "Değil.",
-    "A": "Değil."
+    "B": "2012 tarihi bir çocuğa, yani Can'a uygundur.",
+    "C": "Başvuru nedeni açık ve uygundur.",
+    "D": "Başvuran annedir; yakınlık doğrudur."
    },
    "beceri": "form doldurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 alan anlamı",
-   "gorsel": "gorseller/T8_4_11_V08.png",
+   "gorsel": "gorseller/T8_4_11_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Hastane kayıt: danışma tezgâhında anne panoya kıstırılmış formu dolduruyor; yanında Can bekliyor.",
+    "tur": "kart",
+    "tarif": "Muayene kayıt formu kartı: hasta adı Selma Arı, doğum 2012, başvuran yakını Selma Arı (annesi).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.11/T8_4_11_V08.png"
+    "cizen": "kompoze.py"
    },
    "no": 8,
    "kod": "T8_4_11_008",
@@ -395,32 +389,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Satranç kulübüne gelen başvuru formlarının sonuçları grafikte gösterilmiştir. Başvuruların %60'ı kabul edilmiştir.\n\n<b>Buna göre başvuruların yüzde kaçı kabul edilmemiştir?</b>",
+   "kok": "Satranç kulübüne gelen başvuru formlarının sonuçları pasta grafikte gösterilmiştir.\n\n<b>Pasta grafiğe göre başvuruların yüzde kaçı kabul edilmemiştir?</b>",
    "secenekler": [
-    "%10",
-    "%30",
-    "%40",
-    "%60"
+    "%8",
+    "%25",
+    "%45",
+    "%55"
    ],
    "cevap": "C",
    "ilke": "Form doldururken önce yönerge okunur; zorunlu alanlar (yıldızlı) boş bırakılmaz; harf kutucuklarına her kutuya bir büyük harf yazılır; tarih istenen biçimde (gün-ay-yıl) yazılır; tek seçimli yuvarlak düğmelerde yalnız biri, onay kutularında istenen sayıda kutu işaretlenir; yazı okunaklı olur, bilgiler doğru ve belgeyle uyumlu girilir; imza atılır, kontrol edilip süresi içinde teslim edilir.",
-   "veri": "30+10.",
-   "sonuc": "Doğru cevap C'dir.",
+   "veri": "25 + 12 + 8 = 45.",
+   "sonuc": "Kabul edilmeyenler: eksik bilgi %25, imzasız %12, süresi geçti %8; toplam %45. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Eksik.",
-    "A": "Eksik.",
-    "D": "Kabul."
+    "A": "Yalnız süresi geçenler alınmıştır.",
+    "B": "Yalnız en büyük ret dilimi alınmıştır.",
+    "D": "Kabul edilenlerin oranıdır."
    },
    "beceri": "form doldurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K10 pasta toplam",
-   "gorsel": "gorseller/T8_4_11_V10.png",
+   "gorsel": "gorseller/T8_4_11_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Pasta grafik: satranç kulübüne gelen başvuru formlarının sonucu — eksiksiz olduğu için kabul %60, eksik olduğu için geri gönderilen %30, süresi geçtiği için alınmayan %10.",
+    "tur": "grafik",
+    "tarif": "Pasta grafik (yüzde etiketli): kabul %55, eksik bilgi %25, imzasız %12, süresi geçti %8.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.4.11/T8_4_11_V10.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 10,
    "kod": "T8_4_11_010",

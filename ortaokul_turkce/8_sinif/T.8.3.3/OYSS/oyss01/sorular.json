@@ -10,125 +10,128 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, yazı türlerini sınıflandırmak için öğrencilere satırlarında simgeler bulunan boş bir tablo vermiştir.",
+   "kok": "Türkçe öğretmeni, farklı yazı karakterleriyle yazılmış dört yazı örneğini kartlara yerleştirip sınıfa getirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablonun sütunlarını 'Yazı türü' ve 'Nerede karşılaşırız?' olarak düşünüp dört satırı doldurunuz.",
-     "beklenen": "El yazısı/defter, basılı/ekran, hat/levha, tabela yazısı/çarşı",
+     "kok": "1, 2, 3 ve 4 numaralı kartlardaki yazı karakterlerini adlandırarak her biriyle günlük yaşamda nerede karşılaşabileceğinizi yazınız.",
+     "beklenen": "1: eğik/el yazısı – aile notu, mektup; 2: daktilo (eşit aralıklı) yazı – resmî duyuru, eski belge; 3: büyük harfli kalın yazı – tabela, levha; 4: matbaa (tırnaklı düz) yazısı – kitap, gazete",
      "puan": 8
     },
     {
      "label": "b",
-     "kok": "En zor okuduğunuz yazı türünü gerekçesiyle yazınız.",
-     "beklenen": "Gerekçe",
+     "kok": "Bu dört karttan okumakta en çok zorlandığınızı gerekçesiyle yazınız.",
+     "beklenen": "Örnek: 1. kart; harfleri eğik ve birbirine yakın olduğu için tek tek seçmek zor.",
      "puan": 4
     }
    ],
    "puan": 12,
-   "beklenen": "a) El yazısı/defter, basılı/ekran, hat/levha, tabela yazısı/çarşı; b) Gerekçe",
+   "beklenen": "a) 1: eğik/el yazısı – aile notu, mektup; 2: daktilo (eşit aralıklı) yazı – resmî duyuru, eski belge; 3: büyük harfli kalın yazı – tabela, levha; 4: matbaa (tırnaklı düz) yazısı – kitap, gazete; b) Örnek: 1. kart; harfleri eğik ve birbirine yakın olduğu için tek tek seçmek zor.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
+    "tam": "a) Dört kartın karakteri ve kullanım yeri doğru (her biri 2 puan); b) yazının görünüşüne dayalı gerekçe 4 puan: 12 puan.",
+    "kismi": "a) Yalnız karakter ya da yalnız yer 1 puan; b) gerekçesiz seçim 1 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yazı türleri tablosu: satırlarda dört simge (kalem ve defter, bilgisayar, hat kalemi, tabela); iki boş sütun başlığı; hücreler boş.",
+    "tur": "grafik",
+    "tarif": "Dört yazı örneği kartı (gerçek metin): 1) eğik el yazısına benzer not, 2) daktilo yazısıyla veli toplantısı duyurusu, 3) büyük kalın kırmızı \"ECZANE\" tabelası, 4) tırnaklı matbaa harfiyle kitap cümlesi.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_3_OYSS_01.png"
    },
    "kod": "T8_3_3_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_3_V14.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
    "kok": "Can ve annesi, çarşıda tabelaları farklı yazı karakterleriyle hazırlanmış üç dükkânın önünden geçmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dükkân tabelalarında farklı yazı karakterleri kullanılmasının amacını yazınız.",
-     "beklenen": "Dikkat çekme, tanıtım",
+     "kok": "Tabelalardan ikisini seçerek yazı karakterinin dükkânın niteliğiyle nasıl uyum sağladığını açıklayınız.",
+     "beklenen": "Örnek: Pastanenin süslü eğik yazısı tatlı, zarif ve geleneksel bir hava verir; saatçinin daktilo yazısı düzenli, eski usul ustalığı çağrıştırır; kırtasiyenin kalın düz yazısı uzaktan kolay okunur ve sade bir alışveriş yerini yansıtır.",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bir kitapçı tabelası için uygun yazı karakterini gerekçesiyle öneriniz.",
-     "beklenen": "Uygun öneri",
+     "kok": "Çocuk kitapları satan bir kitapçı için tabela yazı karakteri öneriniz ve önerinizi gerekçelendiriniz.",
+     "beklenen": "Örnek: Büyük, yuvarlak hatlı, renkli ve düz bir yazı; çocuklar kolay okur ve eğlenceli bir hava verir.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Dikkat çekme, tanıtım; b) Uygun öneri",
+   "beklenen": "a) Örnek: Pastanenin süslü eğik yazısı tatlı, zarif ve geleneksel bir hava verir; saatçinin daktilo yazısı düzenli, eski usul ustalığı çağrıştırır; kırtasiyenin kalın düz yazısı uzaktan kolay okunur ve sade bir alışveriş yerini yansıtır.; b) Örnek: Büyük, yuvarlak hatlı, renkli ve düz bir yazı; çocuklar kolay okur ve eğlenceli bir hava verir.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
+    "tam": "a) İki tabela için karakter-nitelik ilişkisi (her biri 3 puan); b) öneri + okunaklılık/hedef kitle gerekçesi 6 puan: 12 puan.",
+    "kismi": "a) Yalnız karakter adı 1 puan; b) gerekçesiz öneri 2 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çarşıda üç dükkân vitrini; her birinin tabelası farklı renkte ve biçimde (boş bantlar; yazılar soruda farklı karakterlerle verilecek); yürüyen Can ve anne.",
+    "tur": "grafik",
+    "tarif": "Üç dükkân tabelası (gerçek metin): 1) \"KALEM KUTUSU\" büyük kalın düz yazı, 2) \"Tatlı Rüya\" süslü eğik yazı, 3) \"SAATÇİ ZAMAN\" daktilo (eşit aralıklı) yazı.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_3_OYSS_02.png"
    },
    "kod": "T8_3_3_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 2,
-   "gorsel": "gorseller/T8_3_3_V05.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dede, gençliğinde aldığı eski bir mektubu yıllar sonra yeniden okumaya çalışmaktadır.",
+   "kok": "Dede, gençliğinde arkadaşından aldığı bir mektubu sandıktan çıkarıp torunu Zehra'ya okuması için vermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Eski el yazısıyla yazılmış metinleri okumayı kolaylaştıracak iki yöntem yazınız.",
-     "beklenen": "Büyüteç, bağlamdan tahmin",
+     "kok": "Mektubun nerede ve ne zaman yazıldığını, kimin kime yazdığını yazınız.",
+     "beklenen": "İzmir'de, 14 Mart 1968'de; Mehmet, Hasan'a (dedeye) yazmıştır.",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bu metinleri okuyabilmenin kültürel önemini açıklayınız.",
-     "beklenen": "Geçmişle bağ",
+     "kok": "Mektuptaki eski yazı karakterini ve \"latif, valide\" gibi sözcükleri okumayı kolaylaştıracak iki yöntem yazınız.",
+     "beklenen": "Harfleri tanıdık sözcüklerle karşılaştırmak; cümleyi bağlamdan tahmin etmek; bilinmeyen sözcükleri sözlükten bakmak ya da dededen sormak; yavaş ve sesli okumak — bunlardan ikisi",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Büyüteç, bağlamdan tahmin; b) Geçmişle bağ",
+   "beklenen": "a) İzmir'de, 14 Mart 1968'de; Mehmet, Hasan'a (dedeye) yazmıştır.; b) Harfleri tanıdık sözcüklerle karşılaştırmak; cümleyi bağlamdan tahmin etmek; bilinmeyen sözcükleri sözlükten bakmak ya da dededen sormak; yavaş ve sesli okumak — bunlardan ikisi",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
+    "tam": "a) Yer, tarih, yazan ve alıcı doğru (her biri 1,5 puan); b) iki uygun yöntem (her biri 3 puan): 12 puan.",
+    "kismi": "a) Her doğru bilgi 1,5 puan; b) her yöntem 3 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dede koltukta oturmuş, elinde büyüteçle eski bir mektubu okuyor; yanındaki sehpada eski mektup sayfası ve zarf.",
+    "tur": "grafik",
+    "tarif": "Eski mektup (gerçek metin, eğik el yazısına benzer karakter, sararmış kâğıt): İzmir, 14 Mart 1968; Mehmet'ten Hasan'a; \"latif\", \"validenize\", \"hürmetle\" gibi eski sözcükler.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_3_OYSS_03.png"
    },
    "kod": "T8_3_3_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 3,
-   "gorsel": "gorseller/T8_3_3_V02.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +139,41 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, beş hafta boyunca bitişik el yazısıyla yazılmış metinleri okuma alıştırması yapmış ve okuma hızını kaydetmiştir.",
+   "kok": "Türkçe kulübü, aynı 100 kelimelik metni beş farklı yazı karakteriyle yazdırmış ve öğrencilerin ortalama okuma sürelerini grafikte göstermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin 1. ve 5. haftadaki okuma hızlarını ve artış miktarını yazınız.",
-     "beklenen": "40, 70; +30",
+     "kok": "Grafiğe göre en hızlı ve en yavaş okunan yazı karakterlerini ve aralarındaki süre farkını yazınız.",
+     "beklenen": "En hızlı: düz yazı (45 sn); en yavaş: süslü yazı (95 sn); fark 50 saniye.",
      "puan": 5
     },
     {
      "label": "b",
-     "kok": "Ali'nin düz yazı hızına ulaşması için bir öneri yazınız.",
-     "beklenen": "Düzenli alıştırma",
+     "kok": "Grafikteki sonuçlardan yararlanarak bir trafik uyarı levhası için hangi yazı karakterinin seçilmesi gerektiğini gerekçesiyle yazınız.",
+     "beklenen": "Düz yazı; en kısa sürede okunduğu için sürücü uyarıyı hızla okuyup tepki verebilir. Süslü ya da tamamı büyük harfli yazı okumayı yavaşlatır.",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) 40, 70; +30; b) Düzenli alıştırma",
+   "beklenen": "a) En hızlı: düz yazı (45 sn); en yavaş: süslü yazı (95 sn); fark 50 saniye.; b) Düz yazı; en kısa sürede okunduğu için sürücü uyarıyı hızla okuyup tepki verebilir. Süslü ya da tamamı büyük harfli yazı okumayı yavaşlatır.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
+    "tam": "a) İki karakter ve 50 saniye farkı 6 puan; b) veriye dayalı seçim ve gerekçe 6 puan: 12 puan.",
+    "kismi": "a) Fark yanlış 3 puan; b) veriye dayanmayan gerekçe 3 puan.",
     "sifir": "Yanıt yok."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: Ali'nin bitişik el yazısıyla yazılmış metni okuma hızı (kelime/dakika), 5 hafta — 40, 48, 55, 63, 70; karşılaştırma için düz yazıda sabit 90.",
+    "tur": "grafik",
+    "tarif": "Sütun grafiği: aynı 100 kelimelik metnin okunma süresi (saniye) — düz yazı 45, daktilo 52, eğik 58, tamamı büyük harf 70, süslü yazı 95.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_3_OYSS_04.png"
    },
    "kod": "T8_3_3_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_3_V11.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

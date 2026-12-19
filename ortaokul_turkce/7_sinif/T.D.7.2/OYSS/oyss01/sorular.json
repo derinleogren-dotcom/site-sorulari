@@ -54,40 +54,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, radyoda bir program dinlerken önündeki kâğıda bir şema çizmiş ve dinlediklerini bu şemaya işlemektedir.",
+   "kok": "Elçin, radyoda sürüngenleri tanıtan bir programı dinlerken aşağıdaki şemayı doldurmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in kullandığı şemanın adı ve işlevi nedir?",
-     "beklenen": "Venn şeması; benzerlik ve farklılıkları gösterir",
+     "kok": "Elçin'in kullandığı şemanın adını yazınız ve ortadaki alanın işlevini şemadaki bilgilerle açıklayınız.",
+     "beklenen": "Venn şeması; ortak alan iki canlının ortak özelliklerini gösterir (sürüngen, yumurtayla çoğalma)",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bu şemayla dinlenebilecek bir program konusu önerip ortak alana yazılabilecek bir bilgi örneği veriniz.",
-     "beklenen": "Örn. kedi-köpek; ikisi de memeli",
+     "kok": "Programda \"İki hayvan da soğuk havalarda kış uykusuna yatar.\" cümlesi duyulunca Elçin bu bilgiyi şemanın neresine yazmalıdır? Gerekçesini yazınız.",
+     "beklenen": "Ortak alana; bilgi iki hayvan için de geçerli",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Venn şeması; benzerlik ve farklılıkları gösterir; b) Örn. kedi-köpek; ikisi de memeli",
+   "beklenen": "a) Venn şeması; ortak alan iki canlının ortak özelliklerini gösterir (sürüngen, yumurtayla çoğalma); b) Ortak alana; bilgi iki hayvan için de geçerli",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
+    "kismi": "a: ad 2, işlev 4; b: yer 3, gerekçe 3.",
     "sifir": "Yanıt yok."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Elif radyo dinlerken Venn şeması dolduruyor.",
+    "tur": "grafik",
+    "tarif": "Venn şeması: kaplumbağa ve kertenkelenin farklı ve ortak özellikleri.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib"
    },
    "kod": "T7_D2_OYSS_02",
    "ogrenme_ciktisi": "T.D.7.2. Dinlemede/izlemede strateji ve yöntem seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-2. hafta · dinleme stratejileri",
    "no": 2,
-   "gorsel": "gorseller/T7_D2_V04.png"
+   "gorsel": "gorseller/T7_D2_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,32 +136,32 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, aynı sunumu dinleyen öğrencileri dört gruba ayırmış ve her gruptan farklı bir strateji kullanmasını istemiştir. Grafikte grupların hatırladığı ortalama bilgi sayısı gösterilmiştir.",
+   "kok": "Öğretmen, aynı konferansı dinleyen dört öğrencinin dinleme davranışlarını ve konferanstan sonra hatırladıkları bilgi sayısını tabloya dökmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "En etkili iki stratejiyi ve aralarındaki farkı yazınız.",
-     "beklenen": "Not alma 9, grafik düzenleyici 8; fark 1",
+     "kok": "Tabloya göre en çok bilgi hatırlayan öğrencinin kullandığı stratejileri dinleme öncesi, sırası ve sonrası olarak sınıflandırınız.",
+     "beklenen": "Aslı: öncesi soru yazma, sırası not alma, sonrası özetleme",
      "puan": 5
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak sınıfa bir dinleme önerisi yazınız.",
-     "beklenen": "Dinlerken not almak ya da şema kullanmak",
+     "kok": "Dila için tablodaki verilere dayanan bir dinleme planı yazınız.",
+     "beklenen": "Dinlemeden önce sorular hazırla, dinlerken ana noktaları not al, sonunda özetle; tablo bu adımları kullananların daha çok hatırladığını gösteriyor",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Not alma 9, grafik düzenleyici 8; fark 1; b) Dinlerken not almak ya da şema kullanmak",
+   "beklenen": "a) Aslı: öncesi soru yazma, sırası not alma, sonrası özetleme; b) Dinlemeden önce sorular hazırla, dinlerken ana noktaları not al, sonunda özetle; tablo bu adımları kullananların daha çok hatırladığını gösteriyor",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Grafik okunamamış."
+    "kismi": "a: her evre doğru 1,5 (toplam 5'e yuvarlanır); b: üç adım 4, veriye dayalı gerekçe 2.",
+    "sifir": "Yanıt yok."
    },
    "surum": 1,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: dinleme stratejisine göre ortalama hatırlanan bilgi sayısı.",
+    "tarif": "Tablo: dört öğrencinin dinleme öncesi/sırası/sonrası davranışları ve hatırladığı bilgi sayısı.",
     "durum": "cizildi",
     "cizen": "matplotlib"
    },
@@ -169,7 +169,7 @@
    "ogrenme_ciktisi": "T.D.7.2. Dinlemede/izlemede strateji ve yöntem seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-2. hafta · dinleme stratejileri",
    "no": 4,
-   "gorsel": "gorseller/T7_D2_G01.png"
+   "gorsel": "gorseller/T7_D2_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

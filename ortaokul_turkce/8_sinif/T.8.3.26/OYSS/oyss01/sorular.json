@@ -10,43 +10,44 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, metin türlerini karşılaştırmak için sınıfa satırlarında tür simgeleri bulunan boş bir tablo dağıtmıştır.",
+   "kok": "Türkçe öğretmeni, metin türlerini karşılaştırmak için hazırladığı tablonun bazı hücrelerini boş bırakmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablonun sütunlarını 'Amaç', 'Dil', 'Yayımlandığı yer' olarak düşünüp beş türden üçünü doldurunuz.",
-     "beklenen": "Uygun",
+     "kok": "Tablodaki \"?\" ile gösterilen dört hücreyi uygun bilgilerle doldurunuz.",
+     "beklenen": "Köşe yazısı-dil: öznel, akıcı, okurla konuşur gibi; Makale-amaç: bir görüşü kanıtlarla açıklamak/savunmak; Deneme-yer: dergi, gazete, kitap; Destan-amaç: milletin ortak geçmişini, kahramanlıklarını anlatmak",
      "puan": 8
     },
     {
      "label": "b",
-     "kok": "İki türün temel farkını bir cümleyle yazınız.",
-     "beklenen": "Uygun",
+     "kok": "Tablodaki bilgilere dayanarak köşe yazısı ile makalenin temel farkını bir cümleyle yazınız.",
+     "beklenen": "Örnek: Köşe yazısı yazarın kişisel görüşüne dayanırken makale görüşü veri ve kaynaklarla kanıtlar.",
      "puan": 4
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Uygun",
+   "beklenen": "a) Köşe yazısı-dil: öznel, akıcı, okurla konuşur gibi; Makale-amaç: bir görüşü kanıtlarla açıklamak/savunmak; Deneme-yer: dergi, gazete, kitap; Destan-amaç: milletin ortak geçmişini, kahramanlıklarını anlatmak; b) Örnek: Köşe yazısı yazarın kişisel görüşüne dayanırken makale görüşü veri ve kaynaklarla kanıtlar.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
-    "sifir": "Yanıt yok."
+    "tam": "a) Dört hücre doğru (her biri 2 puan); b) kişisel görüş – kanıt farkını karşıtlık yapısıyla veren cümle 4 puan: 12 puan.",
+    "kismi": "a) Her doğru hücre 2 puan; b) Fark doğru ama tek türün özelliği yazılmışsa 2 puan.",
+    "sifir": "Yanıt yok ya da tabloyla ilgisiz."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Karşılaştırma tablosu: solda beş satırda tür simgeleri (gazete sütunu, grafikli sayfa, ağaç ve soru işareti, kalın kitap, kurt); üstte üç boş sütun başlığı; hücreler boş.",
+    "tur": "grafik",
+    "tarif": "Tablo: dört türün (köşe yazısı, makale, deneme, destan) amaç, dil ve yayımlandığı yer bilgisi; dört hücre \"?\" ile boş bırakılmış.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_26_OYSS_01.png"
    },
    "kod": "T8_3_26_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.26. Metin türlerini ayırt eder.",
    "hafta": "2. Tema · metin türleri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_26_V09.png"
+   "gorsel": "gorseller/T8_3_26_OYSS_01.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +137,41 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte, okul kütüphanesinden bir dönemde ödünç alınan kitapların türlere göre sayısı gösterilmiştir.",
+   "kok": "Kütüphane görevlisi Ömer Bey, iki dönemde ödünç verilen kitapları türlere göre grafikte karşılaştırmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az ödünç alınan türleri sayılarıyla yazınız.",
-     "beklenen": "Roman 120, köşe yazısı 15",
+     "kok": "Grafiğe göre bir dönemden ötekine en çok artan türü ve artış miktarını yazınız.",
+     "beklenen": "Destan; 25'ten 60'a çıkmış, 35 kitap artmıştır.",
      "puan": 5
     },
     {
      "label": "b",
-     "kok": "Romanın en çok tercih edilmesinin olası nedenini açıklayınız.",
-     "beklenen": "Olay örgüsü, sürükleyicilik",
+     "kok": "Bu artışın olası nedenini grafiğin altındaki nota dayanarak açıklayınız ve romanın sayısındaki değişimi yorumlayınız.",
+     "beklenen": "Destan Haftası etkinliği öğrencilerin destana ilgisini artırmıştır. Roman 10 azalsa da hâlâ en çok okunan türdür.",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Roman 120, köşe yazısı 15; b) Olay örgüsü, sürükleyicilik",
+   "beklenen": "a) Destan; 25'ten 60'a çıkmış, 35 kitap artmıştır.; b) Destan Haftası etkinliği öğrencilerin destana ilgisini artırmıştır. Roman 10 azalsa da hâlâ en çok okunan türdür.",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Yanıt yok."
+    "tam": "a) Tür ve artış miktarı doğru 6 puan; b) Notla ilişkili neden ve roman yorumu 6 puan: 12 puan.",
+    "kismi": "a) Tür doğru, miktar yanlış 3 puan; b) Yalnız neden ya da yalnız roman yorumu 3 puan.",
+    "sifir": "Yanıt yok ya da grafikle ilgisiz."
    },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafiği: okul kütüphanesinden bir dönemde ödünç alınan kitapların türü — roman 120, destan 25, deneme 30, makale derlemesi 20, köşe yazıları derlemesi 15.",
+    "tur": "grafik",
+    "tarif": "Gruplanmış sütun grafiği: iki dönemde türlere göre ödünç alınan kitap — roman 120/110, deneme 30/45, destan 25/60, makale 20/22, köşe yazısı 15/18; not: 2. dönemde Destan Haftası.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib/PIL",
+    "kaynak": "gorseller/T8_3_26_OYSS_04.png"
    },
    "kod": "T8_3_26_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.26. Metin türlerini ayırt eder.",
    "hafta": "2. Tema · metin türleri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_26_V07.png"
+   "gorsel": "gorseller/T8_3_26_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

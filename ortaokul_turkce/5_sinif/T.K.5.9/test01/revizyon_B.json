@@ -1,0 +1,343 @@
+{
+ "sorular": [
+  {
+   "no": 2,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K9_002.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "orta",
+    "kalip": [
+     "görselli",
+     "metin",
+     "konuşmada tahmin"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Ayla, kahvaltı hazırlanırken ocaktaki süt tenceresine baktı ve hemen yan odadaki annesine seslendi.\n\n<b>Resimdeki duruma göre Ayla'nın bir tahmine dayanarak kurduğu en uygun cümle hangisidir?</b>",
+    "secenekler": [
+     "\"Anne, bugün süt çok soğuk.\"",
+     "\"Anne, sütün köpüğü tencerenin ağzına kadar çıktı; birazdan taşacak gibi, ocağı kısayım mı?\"",
+     "\"Anne, dün akşam süt aldık mı?\"",
+     "\"Anne, sütün litresi kaç lira?\""
+    ],
+    "cevap": "B",
+    "ilke": "Tahmin, gözlenen bir ipucuna dayanır ve \"gibi, bence, -ebilir\" gibi ifadelerle belirtilir.",
+    "veri": "Tencerede köpük ağzına kadar yükselmiş; B bu ipucunu kullanıp sütün taşacağını tahmin ediyor ve öneride bulunuyor.",
+    "sonuc": "Doğru cevap B'dir.",
+    "celdiriciler": {
+     "A": "Resimle çelişir: süt ocakta kaynıyor.",
+     "C": "Geçmişe yönelik soru: tahmin içermez.",
+     "D": "Konu dışı: durumla ilgisizdir."
+    },
+    "beceri": "tahmini konuşmada kullanma",
+    "surum": 1,
+    "mantik": "K13 içerik üretme",
+    "gorsel": "gorseller/T5_K9_002.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Mutfakta taşmak üzere olan süt tenceresi; Ayla fark ediyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 2,
+    "kod": "T5_K9_002",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma"
+   }
+  },
+  {
+   "no": 4,
+   "kaynak": "gemini+kart",
+   "gorsel": "gorseller/T5_K9_004.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "tahmin cümlesi"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Yiğit, kütüphaneden aldığı kitabı okumadan önce arkadaşlarıyla konusu hakkındaki tahminini paylaşıyor.\n\n<b>Kapaktaki resme ve kitabın adına göre Yiğit'in söyleyebileceği en uygun tahmin cümlesi hangisidir?</b>",
+    "secenekler": [
+     "\"Kitabı okudum, pusulayla ilgili olduğunu biliyorum.\"",
+     "\"Bu kitap kesinlikle bir futbol takımının hikâyesidir.\"",
+     "\"Kapakta fırtınada bir yelkenli ve parlayan bir pusula var, adı da Kayıp Pusula; bence bir çocuğun kaybolmuş bir pusulayla denizde yolunu bulmaya çalıştığı bir macera anlatılıyor.\"",
+     "\"Kitabın kaç sayfa olduğunu tahmin ediyorum.\""
+    ],
+    "cevap": "C",
+    "ilke": "Gerekçeli tahmin, ipuçlarını (resim, başlık) gösterir ve \"bence\" gibi tahmin ifadesiyle kurulur.",
+    "veri": "C, kapaktaki yelkenliyi, pusulayı ve kitabın adını ipucu olarak kullanıp tahminini gerekçelendiriyor.",
+    "sonuc": "Doğru cevap C'dir.",
+    "celdiriciler": {
+     "A": "Tahmin değil: okunmuş bir kitap hakkında kesin bilgi verir.",
+     "B": "İpucusuz tahmin: kapakla ilgisi yoktur, kesinlik bildirir.",
+     "D": "Konu dışı: konu yerine sayfa sayısı tahmin ediliyor."
+    },
+    "beceri": "gerekçeli tahmin",
+    "surum": 1,
+    "mantik": "K5 gerekçeli cümle",
+    "gorsel": "gorseller/T5_K9_004.png",
+    "cizim": {
+     "tur": "resim+kart",
+     "tarif": "Kitap kapağı: fırtınalı denizde yelkenli, parlayan pusula tutan çocuk, uzakta deniz feneri + kitap adı kartı",
+     "durum": "bekliyor",
+     "cizen": "gemini + kompoze.py"
+    },
+    "no": 4,
+    "kod": "T5_K9_004",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma"
+   }
+  },
+  {
+   "no": 6,
+   "kaynak": "kart",
+   "gorsel": "gorseller/T5_K9_006.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "kolay",
+    "kalip": [
+     "görselli",
+     "metin",
+     "doğrulama"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Can, fen bilimleri dersinde arkadaşlarına bir tahminde bulundu ve bir deney planı hazırladı.\n\n<b>Deney planına göre Can, tahmininin doğru olup olmadığını en iyi nasıl anlayabilir?</b>",
+    "secenekler": [
+     "Arkadaşlarının tahminlerini sayarak",
+     "Tahminini her gün yüksek sesle tekrarlayarak",
+     "Buz küplerini hemen dondurucuya geri koyarak",
+     "İki tabağı aynı anda yerleştirip buzların erime süresini saatle ölçerek"
+    ],
+    "cevap": "D",
+    "ilke": "Bir tahmin, gözlem ve ölçümle doğrulanır.",
+    "veri": "Planda iki tabak, iki eş buz küpü ve saat vardır; D bunları kullanarak sonucu gözlemleyip ölçüyor.",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Çoğunluk yanılgısı: başkalarının tahmini kanıt değildir.",
+     "B": "Tekrar yanılgısı: tekrarlamak tahmini doğrulamaz.",
+     "C": "Gözlemi engeller: deney yapılmadan sonuç görülemez."
+    },
+    "beceri": "tahmini doğrulama",
+    "surum": 1,
+    "mantik": "K7 uygulama",
+    "gorsel": "gorseller/T5_K9_006.png",
+    "cizim": {
+     "tur": "kart",
+     "tarif": "Deney planı kartı: buz küpü tahmini",
+     "durum": "cizildi",
+     "cizen": "kompoze.py"
+    },
+    "no": 6,
+    "kod": "T5_K9_006",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 8,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K9_008.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "olumsuz"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumsuz",
+    "kok": "Berk, ailesiyle parkta piknik yaparken gökyüzüne bakıp bir tahminde bulundu.\n\n<b>Berk'in düşünce balonundaki tahmine göre söyleyeceği sözlerden hangisi <u>uygun değildir</u>?</b>",
+    "secenekler": [
+     "\"Bence birazdan sağanak başlayacak.\"",
+     "\"Rüzgâr da sertleşti, eşyalarımızı toplasak iyi olur.\"",
+     "\"Kara bulutlar bize doğru geliyor; arabaya geçelim.\"",
+     "\"Gökyüzüne bakılırsa akşama kadar güneşli ve sakin bir hava olacak.\""
+    ],
+    "cevap": "D",
+    "ilke": "Tahmin, gözlenen ipuçlarıyla tutarlı olmalıdır.",
+    "veri": "Resimde kara bulutlar yaklaşıyor, rüzgâr esiyor, ilk damlalar düşüyor; düşünce balonunda sağanak var. D bu ipuçlarıyla çelişiyor.",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Uygun: düşünce balonundaki tahmini dile getiriyor.",
+     "B": "Uygun: rüzgâr ipucuna dayanan bir öneri.",
+     "C": "Uygun: bulut ipucuna dayanan bir öneri."
+    },
+    "beceri": "tutarsız tahmin",
+    "surum": 1,
+    "mantik": "K3 olumsuz",
+    "gorsel": "gorseller/T5_K9_008.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Parkta piknik: yaklaşan kara bulutlar, sert rüzgâr, ilk damlalar; Berk gökyüzüne bakıyor, düşünce balonunda sırılsıklam piknik örtüsü",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 8,
+    "kod": "T5_K9_008",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma"
+   }
+  },
+  {
+   "no": 10,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K9_010.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "kolay",
+    "kalip": [
+     "görselli",
+     "metin",
+     "ayrım"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Öğretmen, okul bahçesindeki elma ağacının yanında Ceren'den gördüğünü ve düşündüğünü ayrı ayrı söylemesini istedi.\n\n<b>Resme göre gözlem ve tahmin doğru biçimde hangisinde ayrılmıştır?</b>",
+    "secenekler": [
+     "Gözlem: Ağaçta küçük, yeşil elmalar var. · Tahmin: Birkaç hafta sonra elmalar büyüyüp olgunlaşacak.",
+     "Gözlem: Birkaç hafta sonra elmalar olgunlaşacak. · Tahmin: Ağaçta küçük, yeşil elmalar var.",
+     "Gözlem: Elmalar kıpkırmızı olmuş. · Tahmin: Ağaçta yeşil yapraklar var.",
+     "Gözlem: Ağaç yeni çiçek açmış. · Tahmin: Elmalar yere dökülmüş."
+    ],
+    "cevap": "A",
+    "ilke": "Gözlem şu an görüleni, tahmin ise gözleme dayanarak gelecekte olabilecekleri bildirir.",
+    "veri": "Resimde ağaçta küçük yeşil elmalar görülüyor (gözlem); bunların zamanla olgunlaşacağı ise tahmindir.",
+    "sonuc": "Doğru cevap A'dır.",
+    "celdiriciler": {
+     "B": "Yer değiştirme: gözlem ile tahmin karıştırılmış.",
+     "C": "Resimle çelişir: elmalar yeşildir.",
+     "D": "Resimle çelişir: ağaçta çiçek değil meyve vardır, elmalar dökülmemiştir."
+    },
+    "beceri": "gözlem-tahmin ayrımı",
+    "surum": 1,
+    "mantik": "K10 ayırt etme",
+    "gorsel": "gorseller/T5_K9_010.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Bahçede küçük yeşil elmalarla dolu ağaç; Ceren elmaları gösteriyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 10,
+    "kod": "T5_K9_010",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma"
+   }
+  },
+  {
+   "no": 12,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_K9_012.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "orta",
+    "kalip": [
+     "grafikli",
+     "metin",
+     "hesap"
+    ],
+    "uyaran": "grafik",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "5-A sınıfındaki öğrenciler, izleyecekleri filmin konusunu afişine bakarak tahmin etti; filmden sonra tahminlerini değerlendirdiler. Öğretmen, tahmini tam olarak doğru çıkmayanlarla ek bir çalışma yapacak.\n\n<b>Grafiğe göre bu çalışmaya katılacak öğrenci sayısı kaçtır?</b>",
+    "secenekler": [
+     "4",
+     "9",
+     "11",
+     "13"
+    ],
+    "cevap": "D",
+    "ilke": "\"Tam doğru çıkmayan\" ifadesi, kısmen doğru ve yanlış tahminlerin toplamını kapsar.",
+    "veri": "Kısmen doğru 9, yanlış 4; 9 + 4 = 13.",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Eksik okuma: yalnızca yanlış tahminler alınmış.",
+     "B": "Eksik okuma: yalnızca kısmen doğru tahminler alınmış.",
+     "C": "Yanlış sütun: doğru tahmin edenler sayılmış."
+    },
+    "beceri": "grafik hesap",
+    "surum": 1,
+    "mantik": "K15 hesap",
+    "gorsel": "gorseller/T5_K9_012.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Sütun grafik: 5-A sınıfında film afişinden konu tahmini sonuçları (doğru 11, kısmen 9, yanlış 4)",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 12,
+    "kod": "T5_K9_012",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 13,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_K9_013.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "grafikli",
+     "metin",
+     "öncüllü"
+    ],
+    "uyaran": "grafik",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "5-B sınıfındaki 30 öğrenci, okul turnuvasının final maçı için birer tahmin yaptı. Grafiği inceleyen Deniz şu notları aldı:\n\nI. Öğrencilerin yarısı kırmızı takımın kazanacağını tahmin etmiştir.\nII. Mavi takımın kazanacağını tahmin edenler, beraberlik tahmin edenlerin iki katıdır.\nIII. Beraberlik tahmin edenler, sınıfın dörtte birinden fazladır.\n\n<b>Grafikteki verilere göre Deniz'in notlarından hangileri doğrudur?</b>",
+    "secenekler": [
+     "I ve II",
+     "Yalnız I",
+     "II ve III",
+     "I, II ve III"
+    ],
+    "cevap": "A",
+    "ilke": "Notlar, grafikteki değerlerle ve toplam öğrenci sayısıyla karşılaştırılarak doğrulanır.",
+    "veri": "I: 15, 30'un yarısıdır (doğru). II: 10 = 2 × 5 (doğru). III: 30'un dörtte biri 7,5; 5 bundan azdır (yanlış).",
+    "sonuc": "Doğru cevap A'dır.",
+    "celdiriciler": {
+     "B": "Eksik doğrulama: II de grafikle desteklenir.",
+     "C": "Yanlış hesap: dörtte bir yanlış bulunmuş.",
+     "D": "Aşırı genelleme: III grafikle çelişir."
+    },
+    "beceri": "grafik yorumu",
+    "surum": 1,
+    "mantik": "K1 öncüllü",
+    "gorsel": "gorseller/T5_K9_013.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Yatay sütun grafik: 5-B sınıfının (30 öğrenci) final maçı tahminleri (kırmızı 15, mavi 10, beraberlik 5)",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 13,
+    "kod": "T5_K9_013",
+    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
+    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma"
+   },
+   "uygulandi": true
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K8_001.png",
+   "neden": "bilgisiz: tarifle çelişen görsel (fısıldaşma görünmüyor)",
+   "soru": {
+    "zorluk": "kolay",
+    "kalip": [
+     "görselli",
+     "metin",
+     "ortam"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Okul dergisinin \"Sesimizi nasıl kullanıyoruz?\" köşesinde iki kareden oluşan bir resim yayımlandı.\n\n<b>Karelerdeki durumlar birlikte düşünüldüğünde hangi sonuca ulaşılır?</b>",
+    "secenekler": [
+     "Uzaktaki birine seslenirken fısıldamak gerekir.",
+     "Her ortamda aynı ses şiddetiyle konuşulmalıdır.",
+     "Kütüphanede de bahçede de bağırarak konuşulmalıdır.",
+     "Sesin şiddeti, bulunulan ortama ve dinleyicinin uzaklığına göre ayarlanmalıdır."
+    ],
+    "cevap": "D",
+    "ilke": "Ses, ortama ve dinleyiciye göre ayarlanır.",
+    "veri": "1. karede sessiz kütüphanede yakındaki arkadaşa fısıldanıyor; 2. karede bahçede uzaktaki arkadaşa yüksek sesle sesleniliyor.",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Ters ilişki: uzaktaki birine fısıltıyla seslenilmez.",
+     "B": "Aşırı genelleme: iki kare farklı ses şiddeti gösteriyor.",
+     "C": "Resimle çelişir: kütüphanede fısıldanıyor."
+    },
+    "beceri": "ortama uygun ses",
+    "surum": 1,
+    "mantik": "K4 çıkarım",
+    "gorsel": "gorseller/T5_K8_001.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "İki kare: kütüphanede kulağa fısıldama; okul bahçesinde uzaktaki arkadaşa ellerini ağzına koyarak seslenme",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 1,
+    "kod": "T5_K8_001",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   }
+  },
+  {
+   "no": 2,
+   "kaynak": "kart",
+   "gorsel": "gorseller/T5_K8_002.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "orta",
+    "kalip": [
+     "görselli",
+     "metin",
+     "gerekçe"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Selin, hastanede yatan dedesini ziyarete gitti. Koridorda annesiyle fısıldayarak konuşuyor.\n\n<b>Koridordaki levhaya göre Selin'in fısıldamasının en önemli nedeni hangisidir?</b>",
+    "secenekler": [
+     "Annesine kızgın olması",
+     "Sesinin kısılmış olması",
+     "Ziyaret saatinin bitmek üzere olması",
+     "Dinlenen hastaları rahatsız etmemek"
+    ],
+    "cevap": "D",
+    "ilke": "Ses şiddeti, bulunulan ortamın kurallarına ve oradaki insanların ihtiyacına göre ayarlanır.",
+    "veri": "Levhada bu katta ameliyat olmuş hastaların dinlendiği yazıyor.",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Kanıtsız yorum: kızgınlıkla ilgili bilgi yok.",
+     "B": "Kanıtsız yorum: sesin kısıldığına dair bilgi yok.",
+     "C": "Yanlış ilişki: ziyaret saati, ses şiddetinin nedeni değildir."
+    },
+    "beceri": "ortamın kuralı",
+    "surum": 1,
+    "mantik": "K6 neden",
+    "gorsel": "gorseller/T5_K8_002.png",
+    "cizim": {
+     "tur": "kart",
+     "tarif": "Hastane koridoru uyarı levhası",
+     "durum": "cizildi",
+     "cizen": "kompoze.py"
+    },
+    "no": 2,
+    "kod": "T5_K8_002",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 4,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_K8_004.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "eşleştirme"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Ali'nin ses düzeyi göstergelerinde dolu çubuk sayısı arttıkça ses yükselmektedir. Ali şu durumlarla karşılaşıyor:\n\nI. Kardeşi yan odada uyurken telefonla konuşmak\nII. Grup arkadaşlarıyla masa başında proje tartışmak\nIII. Okul bahçesinde tatbikat sırasında sınıfını bir araya toplamak\n\n<b>Durumlar ile göstergelerdeki ses düzeylerinin doğru eşleştirilmesi hangisidir?</b>",
+    "secenekler": [
+     "I: 3 · II: 1 · III: 2",
+     "I: 1 · II: 2 · III: 3",
+     "I: 3 · II: 2 · III: 1",
+     "I: 2 · II: 1 · III: 3"
+    ],
+    "cevap": "A",
+    "ilke": "Ses şiddeti ortama, dinleyici sayısına ve dinleyicinin uzaklığına göre ayarlanır.",
+    "veri": "Göstergelerde 1 numara orta (3 çubuk), 2 numara en yüksek (5 çubuk), 3 numara en düşük (1 çubuk) sesi gösteriyor. I en alçak, II orta, III en yüksek sesi gerektirir.",
+    "sonuc": "Doğru cevap A'dır.",
+    "celdiriciler": {
+     "B": "Sıra ezberi: göstergelerin numarası ses düzeyi sanılmış.",
+     "C": "Kısmi okuma: II ile III karıştırılmış.",
+     "D": "Yanlış okuma: çubuk sayıları ters okunmuş."
+    },
+    "beceri": "durum-ses eşleştirme",
+    "surum": 1,
+    "mantik": "Tip3k eşleştirme",
+    "gorsel": "gorseller/T5_K8_004.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Numaralı üç ses düzeyi göstergesi: 1 → 3 çubuk, 2 → 5 çubuk, 3 → 1 çubuk",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 4,
+    "kod": "T5_K8_004",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 5,
+   "kaynak": "kart",
+   "gorsel": "gorseller/T5_K8_005.png",
+   "neden": "bilgisiz: sahte metinli konuşma balonları",
+   "soru": {
+    "zorluk": "orta",
+    "kalip": [
+     "görselli",
+     "metin",
+     "hız"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Emre, aynı konuşmayı iki kez prova etti. Arkadaşları her provanın ardından bir kart doldurdu.\n\n<b>Prova kartlarına göre Emre'nin konuşmasıyla ilgili hangisi söylenebilir?</b>",
+    "secenekler": [
+     "2. provada daha yavaş konuştuğu için konuşması başarısızdır.",
+     "1. provadaki hızlı konuşma her zaman daha etkilidir.",
+     "1. provada çok hızlı konuştuğu için anlaşılması zorlaşmış; 2. provadaki hız daha uygundur.",
+     "Konuşma hızının dinleyicinin anlamasına hiçbir etkisi yoktur."
+    ],
+    "cevap": "C",
+    "ilke": "Konuşma hızı dinleyicinin anlayabileceği düzeyde olmalıdır.",
+    "veri": "1. provada dakikada 210 sözcük söylenmiş ve dinleyiciler anlayamamış; 2. provada 110 sözcükle rahatça anlamışlar.",
+    "sonuc": "Doğru cevap C'dir.",
+    "celdiriciler": {
+     "A": "Ters yorum: dinleyiciler 2. provayı rahatça anlamış.",
+     "B": "Aşırı genelleme: hızlı konuşma anlaşılmayı zorlaştırmış.",
+     "D": "Kartlarla çelişir: hız, anlamayı açıkça etkilemiş."
+    },
+    "beceri": "konuşma hızı",
+    "surum": 1,
+    "mantik": "K4b ipucu",
+    "gorsel": "gorseller/T5_K8_005.png",
+    "cizim": {
+     "tur": "kart",
+     "tarif": "İki prova kartı: sözcük sayısı ve dinleyici notu",
+     "durum": "cizildi",
+     "cizen": "kompoze.py"
+    },
+    "no": 5,
+    "kod": "T5_K8_005",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 6,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K8_006.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "kolay",
+    "kalip": [
+     "görselli",
+     "metin",
+     "sembol"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Nehir sınıfta sunum yaparken arka sırada oturan öğretmeni bir kart kaldırdı.\n\n<b>Öğretmenin kaldırdığı kart Nehir'e hangi mesajı vermektedir?</b>",
+    "secenekler": [
+     "Sesinin çok kısık olduğunu",
+     "Konusunun tavşanlarla ilgili olması gerektiğini",
+     "Çok yavaş konuştuğunu, hızlanması gerektiğini",
+     "Çok hızlı konuştuğunu, yavaşlaması gerektiğini"
+    ],
+    "cevap": "D",
+    "ilke": "Konuşma hızı, dinleyicinin söyleneni izleyebileceği biçimde ayarlanmalıdır.",
+    "veri": "Kartta koşan tavşanın üstü çizilmiştir; tavşan hızı simgeler, üstünün çizilmesi \"hızlı konuşma\" anlamına gelir.",
+    "sonuc": "Doğru cevap D'dir.",
+    "celdiriciler": {
+     "A": "Yanlış simge: ses şiddetiyle ilgili bir işaret yok.",
+     "B": "Simgeyi gerçek anlamda okuma: tavşan konu değil, hız simgesidir.",
+     "C": "Ters yorum: üstü çizili tavşan hızlanmayı değil yavaşlamayı ister."
+    },
+    "beceri": "görsel sembol",
+    "surum": 1,
+    "mantik": "K11 kavram",
+    "gorsel": "gorseller/T5_K8_006.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Sunum yapan Nehir; arka sıradaki öğretmen üstü çizili koşan tavşan kartı kaldırıyor",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 6,
+    "kod": "T5_K8_006",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   }
+  },
+  {
+   "no": 8,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K8_008.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "olumsuz"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumsuz",
+    "kok": "Okul tiyatro salonunda mikrofonla yapılan bir prova sırasında dört öğrenci fotoğraflandı.\n\n<b>Karelere göre mikrofonu <u>uygun olmayan</u> biçimde kullanan öğrenci hangisidir?</b>",
+    "secenekler": [
+     "1. karedeki öğrenci",
+     "2. karedeki öğrenci",
+     "3. karedeki öğrenci",
+     "4. karedeki öğrenci"
+    ],
+    "cevap": "C",
+    "ilke": "Mikrofonla konuşurken ağız ile mikrofon arasında mesafe bırakılır, bağırılmaz.",
+    "veri": "3. karede öğrenci ağzını mikrofona dayayıp bağırıyor; dinleyiciler kulaklarını kapatıyor.",
+    "sonuc": "Doğru cevap C'dir.",
+    "celdiriciler": {
+     "A": "Uygun davranış: mikrofonla ağız arasında mesafe var.",
+     "B": "Uygun davranış: konuşmadan önce nefes alıyor.",
+     "D": "Uygun davranış: dinleyicilerle göz teması kuruyor."
+    },
+    "beceri": "mikrofon kullanımı",
+    "surum": 1,
+    "mantik": "K3 olumsuz",
+    "gorsel": "gorseller/T5_K8_008.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Dört karede mikrofon kullanan dört öğrenci; 3. karede mikrofona dayanıp bağıran ve kulaklarını kapatan dinleyiciler",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 8,
+    "kod": "T5_K8_008",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   }
+  },
+  {
+   "no": 10,
+   "kaynak": "gemini",
+   "gorsel": "gorseller/T5_K8_010.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "kolay",
+    "kalip": [
+     "görselli",
+     "metin",
+     "dinleyici tepkisi"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "olumlu",
+    "kok": "Zehra, okul bahçesindeki törende mikrofon olmadan konuşuyor. Konuşurken dinleyicilerine göz gezdirdi.\n\n<b>Arka sıralardaki öğrencilerin davranışı Zehra'ya hangi bilgiyi vermektedir?</b>",
+    "secenekler": [
+     "Konuşmasının çok ilgi çekici olduğunu",
+     "Konuşmasının çok uzun sürdüğünü",
+     "Sesinin arka sıralara yeterince ulaşmadığını",
+     "Arka sıradakilerin söz almak istediğini"
+    ],
+    "cevap": "C",
+    "ilke": "Dinleyicinin beden dili konuşmacıya geri bildirim verir.",
+    "veri": "Ön sıradakiler rahatça dinlerken arka sıradakiler elini kulağına götürmüş ve öne eğilmiş.",
+    "sonuc": "Doğru cevap C'dir.",
+    "celdiriciler": {
+     "A": "Yanlış yorum: dinleyiciler zorlanıyor.",
+     "B": "Kanıtsız: süreyle ilgili bir işaret yok.",
+     "D": "Yanlış yorum: el kaldırma yok, el kulağa götürülmüş."
+    },
+    "beceri": "geri bildirimi anlama",
+    "surum": 1,
+    "mantik": "K8 geri bildirim",
+    "gorsel": "gorseller/T5_K8_010.png",
+    "cizim": {
+     "tur": "resim",
+     "tarif": "Okul bahçesinde mikrofonsuz konuşan Zehra; arka sıradakiler elini kulağına götürmüş, öne eğilmiş",
+     "durum": "bekliyor",
+     "cizen": "gemini"
+    },
+    "no": 10,
+    "kod": "T5_K8_010",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   }
+  },
+  {
+   "no": 12,
+   "kaynak": "kart",
+   "gorsel": "gorseller/T5_K8_012.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "görselli",
+     "metin",
+     "uygulama"
+    ],
+    "uyaran": "resim",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Defne, kütüphanedeki masal saatinde küçük çocuklara bir masal okuyacak. Okuyacağı bölüm kartta verilmiştir.\n\n<b>Masal metnindeki parantez içi açıklamalara göre Defne'nin bu bölümü okurken sesini kullanma biçimi en uygun hangisidir?</b>",
+    "secenekler": [
+     "Devin sözlerini kalın ve sert, farenin sözlerini ince ve titrek bir sesle söylemek",
+     "İki karakterin sözlerini aynı tonla ve hızlıca okumak",
+     "Bölümün tamamını sesini hiç değiştirmeden fısıldayarak okumak",
+     "Korkutucu bölümü atlayıp masalın sonuna geçmek"
+    ],
+    "cevap": "A",
+    "ilke": "Masal anlatırken karakterlerin duygularına göre ses tonu değiştirilir.",
+    "veri": "Metinde dev için \"öfkeyle, gür bir sesle\", fare için \"korkuyla, titrek bir sesle\" yazıyor.",
+    "sonuc": "Doğru cevap A'dır.",
+    "celdiriciler": {
+     "B": "Tek düze anlatım: açıklamalar dikkate alınmamış.",
+     "C": "Yanlış ses kullanımı: devin gür sesi yansıtılmamış.",
+     "D": "Görevden kaçma: metnin bir bölümü atlanmış."
+    },
+    "beceri": "karaktere göre ses",
+    "surum": 1,
+    "mantik": "K13 içerik üretme",
+    "gorsel": "gorseller/T5_K8_012.png",
+    "cizim": {
+     "tur": "kart",
+     "tarif": "Masal metni kartı: parantez içi ses açıklamalarıyla dev ve fare",
+     "durum": "cizildi",
+     "cizen": "kompoze.py"
+    },
+    "no": 12,
+    "kod": "T5_K8_012",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 14,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_K8_014.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "orta",
+    "kalip": [
+     "grafikli",
+     "metin",
+     "hesap"
+    ],
+    "uyaran": "grafik",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Fen bilimleri kulübü, okulun dört ortamında ses düzeyini ölçtü ve sonuçları grafiğe işledi.\n\n<b>Grafiğe göre spor salonunda ölçülen ses, rahatsızlık sınırını kaç desibel aşmaktadır?</b>",
+    "secenekler": [
+     "5",
+     "20",
+     "25",
+     "55"
+    ],
+    "cevap": "B",
+    "ilke": "Sınırın aşıldığı miktar, ölçülen değerden sınır değeri çıkarılarak bulunur.",
+    "veri": "Spor salonu 90 dB, sınır 70 dB; 90 − 70 = 20.",
+    "sonuc": "Doğru cevap B'dir.",
+    "celdiriciler": {
+     "A": "Yanlış sütun: yemekhanenin farkı (75 − 70) alınmış.",
+     "C": "Yanlış karşılaştırma: spor salonu koridorla karşılaştırılmış (90 − 65).",
+     "D": "Yanlış karşılaştırma: spor salonu kütüphaneyle karşılaştırılmış (90 − 35)."
+    },
+    "beceri": "grafik hesap",
+    "surum": 1,
+    "mantik": "K15 hesap",
+    "gorsel": "gorseller/T5_K8_014.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Sütun grafik: okul ortamlarında ses düzeyi (kütüphane 35, yemekhane 75, spor salonu 90, koridor 65) ve 70 dB sınır çizgisi",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 14,
+    "kod": "T5_K8_014",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   },
+   "uygulandi": true
+  },
+  {
+   "no": 15,
+   "kaynak": "kod",
+   "gorsel": "gorseller/T5_K8_015.png",
+   "neden": "tekrar",
+   "soru": {
+    "zorluk": "zor",
+    "kalip": [
+     "grafikli",
+     "metin",
+     "öncüllü"
+    ],
+    "uyaran": "grafik",
+    "uyaranlar": [],
+    "baglam": true,
+    "kok_tipi": "öncüllü",
+    "kok": "Kulüp üyeleri, evdeki bazı aletlerin ses düzeyini ölçtü. Ölçümlerden sonra şunları söylediler:\n\nI. Elektrikli süpürgenin sesi, buzdolabının sesinin iki katı desibeldir.\nII. Rahatsızlık sınırını aşan iki alet vardır.\nIII. Televizyonun sesi, rahatsızlık sınırıyla aynı düzeydedir.\n\n<b>Grafikteki ölçümlere göre kulüp üyelerinin söylediklerinden hangileri doğrudur?</b>",
+    "secenekler": [
+     "I ve II",
+     "Yalnız I",
+     "II ve III",
+     "I, II ve III"
+    ],
+    "cevap": "A",
+    "ilke": "Yargılar, grafikteki değerler ve sınır çizgisiyle tek tek karşılaştırılarak doğrulanır.",
+    "veri": "I: 80 = 2 × 40 (doğru). II: Süpürge (80) ve mikser (90) 70'i aşıyor (doğru). III: Televizyon 60 dB, sınır 70 dB (yanlış).",
+    "sonuc": "Doğru cevap A'dır.",
+    "celdiriciler": {
+     "B": "Eksik doğrulama: II de grafikle desteklenir.",
+     "C": "Yanlış okuma: televizyon sütunu sınır çizgisine ulaşmış sanılmış.",
+     "D": "Aşırı genelleme: III grafikle çelişir."
+    },
+    "beceri": "grafik yorumu",
+    "surum": 1,
+    "mantik": "K1 öncüllü",
+    "gorsel": "gorseller/T5_K8_015.png",
+    "cizim": {
+     "tur": "grafik",
+     "tarif": "Sütun grafik: ev aletlerinin ses düzeyi (buzdolabı 40, televizyon 60, elektrikli süpürge 80, mikser 90) ve 70 dB sınır",
+     "durum": "cizildi",
+     "cizen": "matplotlib/PIL"
+    },
+    "no": 15,
+    "kod": "T5_K8_015",
+    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
+    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma"
+   },
+   "uygulandi": true
+  }
+ ]
+}

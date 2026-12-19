@@ -18,32 +18,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, okul gazetesi için buğday tarlasında bir röportaj yapıyor. Çiftçi söze \"Bu tarlada yirmi yıldır buğday yetiştiriyorum.\" diye başladı.\n\n<b>Emre'nin konuşmayı sürdürmek için sorabileceği en uygun soru hangisidir?</b>",
+   "kok": "Emre, okul gazetesi için buğday tarlasında Hasan Amca'yla röportaj yapıyor.\n\n<b>Hasan Amca'nın sözlerinden yola çıkan ve konuşmayı sürdüren soru hangisidir?</b>",
    "secenekler": [
-    "\"Traktörünüz kırmızı mı?\"",
+    "\"Traktörünüz yeni mi?\"",
     "\"Yirmi yıl mı?\"",
-    "\"Buğdayı ekmekten hasada kadar hangi işleri yapıyorsunuz?\"",
+    "\"Ürünün yıldan yıla değişmesinde hava koşullarının nasıl bir etkisi oluyor?\"",
     "\"Siz de çiftçi misiniz?\""
    ],
    "cevap": "C",
-   "ilke": "Açık uçlu sorular karşıdakinin ayrıntılı cevap vermesini sağlar ve konuşmayı sürdürür.",
-   "veri": "A, çiftçinin yaptığı işleri anlatmasına fırsat verir.",
+   "ilke": "Konuşmayı sürdüren soru, karşıdakinin söylediği bir bilgiden yola çıkar ve ayrıntılı cevap ister.",
+   "veri": "Kartta Hasan Amca her yıl aynı miktarda ürün alamadıklarını söylüyor; C bu bilginin nedenini soruyor.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: kısa bir onay sorusudur.",
-    "A": "Doğru ama ilgisiz: konuyu sürdürmez.",
-    "D": "Ters ilişki: cevabı zaten bilinmektedir."
+    "A": "Konu dışı: söylenenle bağlantısı yoktur.",
+    "B": "Kısa onay sorusu: söyleneni tekrar eder, konuşmayı ilerletmez.",
+    "D": "Cevabı belli soru: Hasan Amca çiftçi olduğunu zaten söylemiştir."
    },
    "beceri": "açık uçlu soru",
    "surum": 1,
    "mantik": "K2 belirleme",
-   "gorsel": "gorseller/T5_K4_V01.png",
+   "gorsel": "gorseller/T5_K4_001.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Buğday tarlasında Emre bir çiftçiyle konuşuyor; başının üstünde soru işareti; arkada kırmızı traktör.",
+    "tur": "kart",
+    "tarif": "Tarla sahnesi + çiftçinin sözleri kartı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V01.png"
+    "cizen": "kompoze.py"
    },
    "no": 1,
    "kod": "T5_K4_001",
@@ -61,32 +60,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Emre'nin röportajının konusu buğday yetiştirmektir.\n\n<b>Aşağıdaki sorulardan hangisi bu röportaja <u>uygun değildir</u>?</b>",
+   "kok": "Nehir, okul gazetesi için bir arıcıyla röportaj yapacak ve hazırlık amacıyla bir plan yazdı.\n\n<b>Röportaj planındaki konuya göre aşağıdaki sorulardan hangisi bu röportaja <u>uygun değildir</u>?</b>",
    "secenekler": [
-    "\"Hasat zamanının geldiğini nasıl anlıyorsunuz?\"",
-    "\"Kuraklık olduğunda buğdayları nasıl koruyorsunuz?\"",
-    "\"Bugün kaçta kalktınız?\"",
-    "\"Çiftçiliği size kim öğretti?\""
+    "\"Balı kovandan hangi mevsimde alıyorsunuz?\"",
+    "\"Arılar balı hangi çiçeklerden topluyor?\"",
+    "\"En sevdiğiniz futbol takımı hangisi?\"",
+    "\"Bir kovandan yılda ne kadar bal çıkıyor?\""
    ],
    "cevap": "C",
-   "ilke": "Sorular konuşmanın konusuyla ilgili olmalıdır.",
-   "veri": "Kalkma saati buğday yetiştirme konusuyla ilgili değildir.",
+   "ilke": "Röportaj soruları, belirlenen konuya bağlı olmalıdır; konu dışı sorular iletişimi dağıtır.",
+   "veri": "Planda konu \"Balın kovandan sofraya yolculuğu\" olarak yazılmıştır. A, B ve D bal üretimiyle ilgilidir; C ilgisizdir.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: konuyla ilgilidir.",
-    "A": "Ters ilişki: konuyla ilgilidir.",
-    "D": "Ters ilişki: konuyla ilgilidir."
+    "A": "Konuya uygun: balın toplanma zamanını sorar.",
+    "B": "Konuya uygun: balın kaynağını sorar.",
+    "D": "Konuya uygun: üretim miktarını sorar."
    },
    "beceri": "konuya uygun soru",
    "surum": 1,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T5_K4_V01.png",
+   "gorsel": "gorseller/T5_K4_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Buğday tarlasında Emre bir çiftçiyle konuşuyor; başının üstünde soru işareti; arkada kırmızı traktör.",
+    "tur": "kart",
+    "tarif": "Röportaj planı kartı (arıcı)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V01.png"
+    "cizen": "kompoze.py"
    },
    "no": 2,
    "kod": "T5_K4_002",
@@ -104,7 +102,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Müze gezisinde rehber, \"Bu piramitler binlerce yıl önce yapılmıştır.\" diyor. Defne aklına takılan bir şeyi öğrenmek istiyor.\n\n<b>Defne'nin sorabileceği en uygun soru hangisidir?</b>",
+   "kok": "Müze gezisinde Defne, rehberin anlattıklarıyla ilgili aklına takılan bir şeyi öğrenmek istiyor.\n\n<b>Rehberin sözlerine göre Defne'nin sorabileceği en uygun soru hangisidir?</b>",
    "secenekler": [
     "\"Saat kaç oldu?\"",
     "\"Müzenin kafeteryası nerede?\"",
@@ -113,23 +111,22 @@
    ],
    "cevap": "D",
    "ilke": "Soru, dinlenen konuyla bağlantılı olmalıdır.",
-   "veri": "A, rehberin anlattığı piramit konusunu sürdürür.",
+   "veri": "Rehber taşların çok ağır olduğunu söylüyor; D bu bilgiden doğan merakı soruyor.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Doğru ama ilgisiz: konu dışıdır.",
-    "C": "Doğru ama ilgisiz: konu dışıdır.",
-    "A": "Doğru ama ilgisiz: konu dışıdır."
+    "A": "Konu dışı: rehberin anlattığıyla ilgisizdir.",
+    "B": "Konu dışı: müzenin hizmetleriyle ilgilidir.",
+    "C": "Konu dışı: günlük bir sorudur."
    },
    "beceri": "konuya bağlı soru",
    "surum": 1,
    "mantik": "K8 durum",
-   "gorsel": "gorseller/T5_K4_V02.png",
+   "gorsel": "gorseller/T5_K4_003.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Müzede rehber piramit maketini gösteriyor; Defne elini kaldırmış, başının üstünde soru işareti; yanında Ali.",
+    "tur": "kart",
+    "tarif": "Müze sahnesi + rehberin sözleri kartı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V02.png"
+    "cizen": "kompoze.py"
    },
    "no": 3,
    "kod": "T5_K4_003",
@@ -190,32 +187,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Doktor, Ali'ye \"Bu şurubu günde iki kez içeceksin.\" diyor. Ali, ilacını doğru kullanmak istiyor.\n\n<b>Ali'nin doktora yöneltmesi gereken soru hangisidir?</b>",
+   "kok": "Doktor, Ali'ye bir reçete notu verdi. Ali, ilacını doğru kullanmak için nottaki bilgileri okuyor.\n\n<b>Ali, reçete notunda <u>yer almayan</u> bir bilgiyi öğrenmek için doktora hangi soruyu sormalıdır?</b>",
    "secenekler": [
-    "\"Şurup ne renk?\"",
+    "\"Şurubu günde kaç kez içmeliyim?\"",
     "\"Şurubu yemekten önce mi, sonra mı içmeliyim?\"",
-    "\"Sizin en sevdiğiniz renk hangisi?\"",
-    "\"Hastane kaçta kapanıyor?\""
+    "\"Şurubu kaç gün kullanacağım?\"",
+    "\"Her seferinde kaç mililitre içmeliyim?\""
    ],
    "cevap": "B",
-   "ilke": "Soru, bilgiyi tamamlamak ve iletişimi sürdürmek için sorulur.",
-   "veri": "Ali'nin ilacı doğru kullanması için ne zaman içeceğini bilmesi gerekir.",
+   "ilke": "Soru, eksik kalan bilgiyi tamamlamak amacıyla sorulur; cevabı bilinen soru konuşmayı ilerletmez.",
+   "veri": "Notta günde kaç kez, kaç ml ve kaç gün yazıyor; yemekle ilişkisi yazmıyor.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: kullanımla ilgili değildir.",
-    "C": "Doğru ama ilgisiz: konu dışıdır.",
-    "D": "Doğru ama ilgisiz: konu dışıdır."
+    "A": "Cevabı notta var: \"Günde 2 kez\".",
+    "C": "Cevabı notta var: \"7 gün\".",
+    "D": "Cevabı notta var: \"5 ml\"."
    },
    "beceri": "bilgiyi tamamlayan soru",
    "surum": 1,
    "mantik": "K7b uygulama",
-   "gorsel": "gorseller/T5_K4_V03.png",
+   "gorsel": "gorseller/T5_K4_005.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Hastanede Ali ve annesi doktorun karşısında; Ali'nin konuşma balonunda soru işareti.",
+    "tur": "kart",
+    "tarif": "Hastane sahnesi + reçete notu kartı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 5,
    "kod": "T5_K4_005",
@@ -233,7 +229,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulumuza konuk olan bilim insanı, \"Bu teleskopla Ay'ın yüzeyindeki çukurları, yani kraterleri görebiliriz.\" diyor.\n\n<b>Öğrencilerin konuşmayı derinleştirecek en uygun takip sorusu hangisidir?</b>",
+   "kok": "Okulumuza konuk olan bilim insanı, teleskobunu tanıtıyor.\n\n<b>Bilim insanının sözlerine göre öğrencilerin konuşmayı derinleştirecek en uygun takip sorusu hangisidir?</b>",
    "secenekler": [
     "\"Teleskop ağır mı?\"",
     "\"Bu kraterler nasıl oluşmuş?\"",
@@ -242,23 +238,22 @@
    ],
    "cevap": "B",
    "ilke": "Takip sorusu, karşıdakinin söylediğinden yola çıkar.",
-   "veri": "A, bilim insanının söylediği kraterler hakkında daha fazla bilgi ister.",
+   "veri": "Bilim insanı kraterlerden ve büyüklüklerinden söz ediyor; B bu bilgiyi derinleştiriyor.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Eksik adım: söylenene bağlı değildir.",
-    "C": "Doğru ama ilgisiz: konu dışıdır.",
-    "D": "Doğru ama ilgisiz: konu dışıdır."
+    "A": "Yüzeysel soru: konuyu derinleştirmez.",
+    "C": "Konu dışı: kişisel bir sorudur.",
+    "D": "Konu dışı: söyleşiyle ilgisizdir."
    },
    "beceri": "takip sorusu",
    "surum": 1,
    "mantik": "K9 takip",
-   "gorsel": "gorseller/T5_K4_V04.png",
+   "gorsel": "gorseller/T5_K4_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sınıfta teleskobun yanında beyaz önlüklü bilim insanı; öğrenciler parmak kaldırmış.",
+    "tur": "kart",
+    "tarif": "Sınıf sahnesi + bilim insanının sözleri kartı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V04.png"
+    "cizen": "kompoze.py"
    },
    "no": 6,
    "kod": "T5_K4_006",
@@ -276,7 +271,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, köyde yaşayan ninesini aradı. Nine öksürerek \"Biraz rahatsızım kızım, ateşim var.\" dedi.\n\n<b>Zeynep'in ninesine ilgi gösterdiğini belli eden soru hangisidir?</b>",
+   "kok": "Zeynep, köyde yaşayan ninesini telefonla aradı.\n\n<b>Ninesinin sözlerine göre Zeynep'in ona ilgi gösterdiğini belli eden soru hangisidir?</b>",
    "secenekler": [
     "\"Köyde hava nasıl?\"",
     "\"Benim bugünkü sınavımı sormayacak mısın?\"",
@@ -285,23 +280,22 @@
    ],
    "cevap": "C",
    "ilke": "İletişimi sürdürmek için karşıdakinin durumuna yönelik ilgili sorular sorulur.",
-   "veri": "A, ninenin söylediği rahatsızlıkla ilgilenir.",
+   "veri": "Nine hasta olduğunu söylüyor; C hastalığın süresini, doktora gidip gitmediğini ve ihtiyacını soruyor.",
    "sonuc": "Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: kendine yöneliktir.",
-    "A": "Eksik adım: ninenin durumu sorulmaz.",
-    "D": "Ters ilişki: konuşmayı bitirir."
+    "A": "Konu dışı: ninenin söylediğini dikkate almaz.",
+    "B": "Ben merkezli: konuyu kendine çeker.",
+    "D": "İlgisizlik: konuşmayı keser."
    },
    "beceri": "ilgi gösteren soru",
    "surum": 1,
    "mantik": "K6 empati",
-   "gorsel": "gorseller/T5_K4_V05.png",
+   "gorsel": "gorseller/T5_K4_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: 1 Zeynep evde telefonla konuşuyor, başının üstünde soru işareti; 2 köy evinde nine telefonla konuşuyor.",
+    "tur": "kart",
+    "tarif": "İki panel telefon sahnesi + ninenin sözleri kartı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 7,
    "kod": "T5_K4_007",
@@ -319,32 +313,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep ile ninesi aynı anda konuşuyor ama birbirlerini görmüyor.\n\n<b>Zeynep'in bu konuşması, yüz yüze konuşmadan hangi açıdan farklıdır?</b>",
+   "kok": "Elif ile Mert telefonda yazışıyor. Elif, Mert'in yüzünü göremediği ve sesini duyamadığı için onun neden gelemeyeceğini anlayamadı.\n\n<b>Mesajlaşmaya göre Elif'in iletişimi sürdürmek için yazması gereken en uygun mesaj hangisidir?</b>",
    "secenekler": [
-    "Telefonda soru sorulamaz.",
-    "Ninesinin yüz ifadesini göremediği için onun sözlerini ve ses tonunu dikkatle dinleyip ona göre soru sorması gerekir.",
-    "Telefonda yalnızca evet-hayır soruları sorulur.",
-    "Telefonda konuşurken dinlemeye gerek yoktur."
+    "\"Sen bilirsin.\"",
+    "\"Gelememene üzüldüm. Bir sorun mu var, yardımcı olabileceğim bir şey var mı?\"",
+    "\"Ben yine de gidiyorum.\"",
+    "\"Neyse, sonra konuşuruz.\""
    ],
    "cevap": "B",
-   "ilke": "İletişim ortamı, soru sorma biçimini etkiler.",
-   "veri": "1 ve 2'de farklı yerlerdeler; birbirlerini göremezler.",
+   "ilke": "Yazışmada yüz ifadesi ve ses tonu görülmediği için duygu ve neden açık uçlu sorularla öğrenilmelidir.",
+   "veri": "Elif'in \"Tamam.\" cevabı konuşmayı kesmiş, Mert de bir şey yazamamıştır. B nedeni soruyor ve ilgi gösteriyor.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: soru sorulabilir.",
-    "C": "Aşırı genelleme: her tür soru sorulabilir.",
-    "D": "Ters ilişki: dinleme daha da önemlidir."
+    "A": "İlgisizlik: konuşmayı sürdürmez.",
+    "C": "Ben merkezli: Mert'in durumunu sormaz.",
+    "D": "Konuşmayı erteler: nedeni öğrenmez."
    },
    "beceri": "ortama göre soru",
    "surum": 1,
    "mantik": "K7c karşılaştırma",
-   "gorsel": "gorseller/T5_K4_V05.png",
+   "gorsel": "gorseller/T5_K4_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: 1 Zeynep evde telefonla konuşuyor, başının üstünde soru işareti; 2 köy evinde nine telefonla konuşuyor.",
+    "tur": "kart",
+    "tarif": "Mesajlaşma ekranı (Mert ile Elif)",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 8,
    "kod": "T5_K4_008",
@@ -362,32 +355,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmeni Can'a \"Okuyacağın kitapları yaz.\" diyerek boş bir liste vermişti. Can, listeyi doldurmak için kütüphaneye geldi.\n\n<b>Can'ın görevliye sorması gereken en uygun soru hangisidir?</b>",
+   "kok": "Can, öğretmeninin verdiği okuma listesini doldurmak için kütüphaneye geldi.\n\n<b>Listedeki nota göre Can'ın görevliye sorması gereken en uygun soru hangisidir?</b>",
    "secenekler": [
     "\"Burada kaç yıldır çalışıyorsunuz?\"",
-    "\"Beşinci sınıf öğrencileri için hangi kitapları önerirsiniz?\"",
+    "\"Beşinci sınıf öğrencileri için hangi macera ve bilim kitaplarını önerirsiniz?\"",
     "\"Bu kâğıdı atabilir misiniz?\"",
     "\"Kütüphane ne zaman yapıldı?\""
    ],
    "cevap": "B",
    "ilke": "Soru, konuşmanın amacına hizmet etmelidir.",
-   "veri": "Can'ın amacı listesini dolduracak kitapları bulmaktır.",
+   "veri": "Notta macera ve bilim türünden birer kitap istenmiş; B tam bu ihtiyaca yönelik.",
    "sonuc": "Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: amaçla ilgisi yoktur.",
-    "C": "Ters ilişki: listeyi doldurmalıdır.",
-    "D": "Doğru ama ilgisiz: amaçla ilgisi yoktur."
+    "A": "Konu dışı: Can'ın amacına hizmet etmez.",
+    "C": "Amaçla çelişir: listeyi doldurması gerekir.",
+    "D": "Konu dışı: kitap seçimiyle ilgisizdir."
    },
    "beceri": "amaca uygun soru",
    "surum": 1,
    "mantik": "K5 amaç",
-   "gorsel": "gorseller/T5_K4_V06.png",
+   "gorsel": "gorseller/T5_K4_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kütüphanede Can elindeki kâğıdı göstererek görevliye soru soruyor; masada kitaplar.",
+    "tur": "kart",
+    "tarif": "Kütüphane sahnesi + okuma listesi kartı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V06.png"
+    "cizen": "kompoze.py"
    },
    "no": 9,
    "kod": "T5_K4_009",
@@ -405,32 +397,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Can, kütüphane görevlisinden yardım isteyecek.\n\n<b>Can'ın kullanabileceği en nazik ifade hangisidir?</b>",
+   "kok": "Duru, otobüs durağında beklerken şoföre otobüsün Kızılay'a gidip gitmediğini soracak. Sınıflarındaki panoda yazanları hatırlıyor.\n\n<b>Panodaki adımların <u>hepsine</u> uyan konuşma hangisidir?</b>",
    "secenekler": [
-    "\"Siz burada ne iş yapıyorsunuz ki?\"",
-    "\"Hemen bana kitap bulun!\"",
-    "\"Kitap lazım.\"",
-    "\"Affedersiniz, bana kitap seçmemde yardımcı olabilir misiniz?\""
+    "\"Merhaba, bu otobüs Kızılay'a gider mi?\"",
+    "\"Otobüs Kızılay'a gidiyor mu, hemen söyleyin!\"",
+    "\"Kızılay'a gidiyor musunuz? Teşekkürler.\"",
+    "\"İyi günler, bu otobüsün Kızılay'a gidip gitmediğini söyleyebilir misiniz? Teşekkür ederim.\""
    ],
    "cevap": "D",
-   "ilke": "Soru sorarken nezaket ifadeleri iletişimi kolaylaştırır.",
-   "veri": "\"Affedersiniz\" ve \"yardımcı olabilir misiniz\" nazik ifadelerdir.",
+   "ilke": "Nazik bir soru selamla başlar, rica biçiminde sorulur ve teşekkürle biter.",
+   "veri": "D'de selam, rica (\"söyleyebilir misiniz\") ve teşekkür vardır.",
    "sonuc": "Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: emir kipidir, kabadır.",
-    "C": "Eksik adım: nezaket ifadesi yoktur.",
-    "A": "Ters ilişki: saygısızdır."
+    "A": "Eksik adım: rica biçimi ve teşekkür yok.",
+    "B": "Kaba dil: emir kipi kullanılmış, selam ve teşekkür yok.",
+    "C": "Eksik adım: selam ve rica yok."
    },
    "beceri": "nazik soru",
    "surum": 1,
    "mantik": "K11 nezaket",
-   "gorsel": "gorseller/T5_K4_V06.png",
+   "gorsel": "gorseller/T5_K4_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kütüphanede Can elindeki kâğıdı göstererek görevliye soru soruyor; masada kitaplar.",
+    "tur": "kart",
+    "tarif": "Sınıf panosu: nazik soru sormanın üç adımı",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V06.png"
+    "cizen": "kompoze.py"
    },
    "no": 10,
    "kod": "T5_K4_010",
@@ -491,32 +482,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Söyleşi sonrasında öğretmen, konu dışı soruların konuşmayı sürdürmeye en az katkı sağladığını söyledi.\n\n<b>Konu dışı sorular, bütün soruların kaçta kaçıdır?</b>",
+   "kok": "5-A sınıfı, okula gelen itfaiyeci Murat Bey'le söyleşi yaptı. Söyleşiden sonra sorulan soruları türlerine göre saydılar.\n\n<b>Grafikteki verilere göre konu dışı sorular, sorulan bütün soruların kaçta kaçıdır?</b>",
    "secenekler": [
-    "Altıda biri",
+    "Beşte biri",
     "Dörtte biri",
     "Üçte biri",
     "Yarısı"
    ],
    "cevap": "A",
-   "ilke": "Bir bölümün bütüne oranı bölme işlemiyle bulunur.",
-   "veri": "4 ÷ 24 = 1/6",
+   "ilke": "Bir bölümün bütüne oranı, o bölümün sayısı toplam sayıya bölünerek bulunur.",
+   "veri": "Toplam soru: 15 + 9 + 6 = 30. Konu dışı: 6. 6/30 = 1/5.",
    "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: 6 olsaydı dörtte biri olurdu.",
-    "C": "Karıştırılan kavram: evet-hayır sorularının oranıdır.",
-    "D": "Karıştırılan kavram: açık uçlu soruların oranıdır."
+    "B": "Toplamı eksik alma: 6, yalnızca diğer iki türün toplamına (24) bölünmüş.",
+    "C": "Yanlış sütun: evet-hayır sorularının oranına yakın değer seçilmiş.",
+    "D": "Yanlış sütun: açık uçlu soruların oranı (15/30) seçilmiş."
    },
    "beceri": "oran hesabı",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_K4_G01.png",
+   "gorsel": "gorseller/T5_K4_012.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-C sınıfının konuk yazarla söyleşide sorduğu soru türleri: açık uçlu 12, evet-hayır 8, konu dışı 4.",
+    "tarif": "Yatay sütun grafik: 5-A sınıfının itfaiyeciye sorduğu soru türleri (15, 9, 6)",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 12,
    "kod": "T5_K4_012",
@@ -534,7 +524,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Söyleşinin ardından 5-C öğrencileri şu çıkarımları yaptı:\n\nI. Soruların yarısı açık uçludur.\nII. Evet-hayır soruları, konu dışı soruların iki katıdır.\nIII. Konu dışı sorular, açık uçlu sorulardan fazladır.\n\n<b>Öğrencilerin çıkarımlarından hangileri grafikle desteklenir?</b>",
+   "kok": "Bir konuk yazarla iki ayrı söyleşi yapan 5-B ve 5-D sınıfları, sordukları soruları türlerine göre bir tabloya yazdı ve şu çıkarımlarda bulundu:\n\nI. 5-B'nin sorularının yarısı açık uçludur.\nII. 5-D'de evet-hayır soruları, konu dışı soruların üç katıdır.\nIII. Açık uçlu soru sayısı az olan sınıf, toplamda daha çok soru sormuştur.\n\n<b>Tablodaki verilere göre bu çıkarımlardan hangileri doğrudur?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -542,24 +532,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "12 = 24 ÷ 2 (I doğru). 8 = 2 × 4 (II doğru). 4 < 12 (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Çıkarımlar tablodaki sayılarla tek tek karşılaştırılarak doğrulanır.",
+   "veri": "I: 10, 20'nin yarısıdır (doğru). II: 9 = 3 × 3 (doğru). III: Açık uçlu sorusu az olan 5-D'nin toplamı 18, 5-B'ninki 20; yanlış.",
+   "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "Eksik doğrulama: II de tabloyla desteklenir.",
+    "C": "Ters okuma: III'te toplamlar karıştırılmış.",
+    "D": "Aşırı genelleme: III tabloyla çelişir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_K4_G01.png",
+   "gorsel": "gorseller/T5_K4_013.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-C sınıfının konuk yazarla söyleşide sorduğu soru türleri: açık uçlu 12, evet-hayır 8, konu dışı 4.",
+    "tarif": "Tablo: 5-B ve 5-D sınıflarının söyleşide sorduğu soru türleri",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 13,
    "kod": "T5_K4_013",

@@ -104,32 +104,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta okunan aşağıdaki metin için bir özet haritası hazırlanmaktadır.\n\n\"(1) Kurtuluş Savaşı yıllarıydı. Anadolu'nun küçük bir köyünde yaşayan Hasan, cepheye gitmek için yola çıktı. (2) Hasan'ın beslediği Kır At, sahibinin gidişinden sonra ahırda huzursuzlandı, yemini yemedi. (3) Bir gece ipini koparıp karlı dağ yollarına düştü. (4) Günlerce kar ve soğukta yol aldı; yol kenarındaki çam ağaçları beyaza bürünmüştü. (5) Sonunda cepheye ulaştı ve cephane taşıyan kafileye katıldı. (6) Askerler, kimse getirmeden gelen bu sadık atı görünce çok sevindi.\"\n\n<b>Haritada takvim simgeli balona hangi bilgi yazılmalıdır?</b>",
+   "kok": "Duru, aşağıdaki metni okuduktan sonra bir özet haritası hazırlamıştır.\n\n\"(1) Geçen bahar, Gökçeada'daki bir balıkçı köyünde yaşayan Mert, kıyıda ağlara takılmış yaralı bir deniz kaplumbağası buldu. (2) Kaplumbağayı hemen köydeki veteriner Selma Hanım'a götürdü. (3) Selma Hanım, kaplumbağanın yüzgecini sardı ve onu iki hafta boyunca bir havuzda dinlendirdi. (4) İyileşen kaplumbağa, köylülerin alkışları arasında denize bırakıldı.\"\n\n<b>Duru'nun haritasındaki balonlardan hangisine yazılan bilgi, balonun sorusuna metne göre doğru cevap <u>vermemektedir</u>?</b>",
    "secenekler": [
-    "Anadolu'nun küçük bir köyü",
-    "Kurtuluş Savaşı yılları",
-    "Hasan ve Kır At",
-    "Sahibine ulaşmak istemesi"
+    "Nerede?",
+    "Ne zaman?",
+    "Nasıl?",
+    "Neden?"
    ],
    "cevap": "B",
-   "ilke": "Takvim \"Ne zaman?\" sorusunu simgeler.",
-   "veri": "Metin \"Kurtuluş Savaşı yıllarıydı\" diye başlar.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Özet haritasında her balon, kendi sorusunun (5N1K) metindeki cevabını taşımalıdır.",
+   "veri": "Haritada \"Ne zaman?\" balonuna \"İki hafta boyunca\" yazılmıştır; bu, tedavinin süresidir. Olayın zamanı \"geçen bahar\"dır.",
+   "sonuc": "Yanlış bilgi \"Ne zaman?\" balonundadır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Karıştırılan kavram: \"Nerede?\" balonudur.",
-    "C": "Karıştırılan kavram: \"Kim?\" balonudur.",
-    "D": "Karıştırılan kavram: \"Neden?\" balonudur."
+    "A": "Gökçeada'daki balıkçı köyü metindeki yerle uyumludur.",
+    "C": "Yüzgecin sarılması ve havuzda dinlendirme, tedavinin nasıl yapıldığını doğru anlatır.",
+    "D": "Ağlara takılıp yaralanma, olayın nedenini doğru verir."
    },
    "beceri": "5N1K",
    "surum": 1,
    "mantik": "Tip2 5N1K",
-   "gorsel": "gorseller/T6_O23_V02.png",
+   "gorsel": "gorseller/T6_O23_003.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Özet haritası: ortada açık kitap; çevresinde altı boş balon: üstte kişi simgesi, sağ üstte yıldız, sağ altta konum işareti, altta takvim, sol altta dişli, sol üstte soru işareti.",
+    "tur": "grafik",
+    "tarif": "Özet haritası: ortada \"Yaralı kaplumbağa\"; balonlar Kim, Ne oldu, Nerede, Ne zaman (yanlış: İki hafta boyunca), Nasıl, Neden doldurulmuş.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 3,
    "kod": "T6_O23_003",
@@ -147,32 +146,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ayşe, aşağıdaki metnin özet haritasını doldururken bir balonda takılmıştır.\n\n\"(1) Kurtuluş Savaşı yıllarıydı. Anadolu'nun küçük bir köyünde yaşayan Hasan, cepheye gitmek için yola çıktı. (2) Hasan'ın beslediği Kır At, sahibinin gidişinden sonra ahırda huzursuzlandı, yemini yemedi. (3) Bir gece ipini koparıp karlı dağ yollarına düştü. (4) Günlerce kar ve soğukta yol aldı; yol kenarındaki çam ağaçları beyaza bürünmüştü. (5) Sonunda cepheye ulaştı ve cephane taşıyan kafileye katıldı. (6) Askerler, kimse getirmeden gelen bu sadık atı görünce çok sevindi.\"\n\n<b>Soru işareti simgeli balona yazılacak bilgi en doğru biçimde hangisidir?</b>",
+   "kok": "Ayşe, aşağıdaki metnin özet haritasını doldururken bir balonda takılmıştır.\n\n\"(1) Okulumuzun bahçesindeki yaşlı çınar ağacı, geçen kış bir fırtınada büyük bir dalını kaybetti. (2) Kopan dal, bahçedeki kümesin çatısını kırdı ama tavuklara bir şey olmadı. (3) Bunun üzerine 6-B sınıfı belediyeye bir mektup yazdı; çünkü öğrenciler ağacın başka dallarının da kurumaya başladığını fark etmişti. (4) Belediye ekipleri bir hafta sonra gelip ağacın kuru dallarını budadı.\"\n\n<b>Haritada boş kalan balona yazılacak bilgi en doğru biçimde hangisidir?</b>",
    "secenekler": [
-    "Askerler atı görünce sevinmiştir.",
-    "Kır At, karlı dağ yollarında günlerce yürümüştür.",
-    "Kır At, cephane taşıyan kafileye katılmıştır.",
-    "Kır At, sahibinden ayrı kalmaya dayanamadığı için yola düşmüştür."
+    "Fırtınada kopan dal kümesin çatısını kırdığı için",
+    "Belediye ekipleri bir hafta sonra geldiği için",
+    "Tavuklara bir şey olmadığı için",
+    "Ağacın başka dallarının da kurumaya başladığını fark ettikleri için"
    ],
    "cevap": "D",
-   "ilke": "Soru işareti \"Neden?\" sorusunu simgeler.",
-   "veri": "At, sahibi gittikten sonra huzursuzlanıp ipini koparmıştır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "\"Neden?\" balonuna, haritanın ortasındaki ana olayın metinde belirtilen gerekçesi yazılır.",
+   "veri": "Haritanın ortasında \"Belediyeye mektup\" yazar; boş balon \"Neden?\" balonudur. Metnin 3. cümlesi \"çünkü\" ile gerekçeyi verir.",
+   "sonuc": "Öğrenciler, ağacın başka dallarının da kuruduğunu fark ettikleri için mektup yazmıştır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: \"Nasıl?\" sorusunun cevabıdır.",
-    "C": "Karıştırılan kavram: \"Ne?\" sorusunun cevabıdır.",
-    "A": "Karıştırılan kavram: sonuçtur."
+    "A": "Mektuptan önceki bir olay, mektubun nedeni sanılmıştır.",
+    "B": "Mektubun sonucu, nedeni sanılmıştır.",
+    "C": "Metindeki önemsiz bir ayrıntı seçilmiştir."
    },
    "beceri": "neden bilgisini bulma",
    "surum": 1,
    "mantik": "K7 uygulama",
-   "gorsel": "gorseller/T6_O23_V02.png",
+   "gorsel": "gorseller/T6_O23_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Özet haritası: ortada açık kitap; çevresinde altı boş balon: üstte kişi simgesi, sağ üstte yıldız, sağ altta konum işareti, altta takvim, sol altta dişli, sol üstte soru işareti.",
+    "tur": "grafik",
+    "tarif": "Özet haritası: ortada \"Belediyeye mektup\"; Kim, Ne yaptılar, Nerede, Ne zaman, Sonuç balonları dolu, Neden balonu boş (soru işareti).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V02.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 4,
    "kod": "T6_O23_004",
@@ -233,32 +231,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma metnindeki tarihî olayları sıraya koymak isteyen Selin, defterine bu zaman şeridini çizmiştir.\n\n<b>Selin'in özet çalışmasında böyle bir şerit kullanmasının en önemli yararı nedir?</b>",
+   "kok": "Selin, okuduğu \"Kerem'in Okuma Yılı\" adlı hikâyeyi özetlemeden önce olayları bir zaman şeridine yerleştirmiştir.\n\n<b>Zaman şeridine göre Kerem'in kütüphaneye üye olmasının nedeni hangisidir?</b>",
    "secenekler": [
-    "Metni daha uzun hâle getirir.",
-    "Metindeki bütün ayrıntıları korur.",
-    "Olayları oluş sırasına göre düzenlemeyi kolaylaştırır.",
-    "Kişilerin duygularını ayrıntılı anlatır."
+    "Okuma yarışmasında ikinci olması",
+    "Kasım ayında altı kitap okuması",
+    "Yarışmaya katılmak istediği hâlde evde okuyacak kitabının olmaması",
+    "Öğretmeninin onu kütüphaneye götürmesi"
    ],
    "cevap": "C",
-   "ilke": "Özette olaylar zaman sırasıyla verilir.",
-   "veri": "Şerit, olayları tarihleriyle soldan sağa dizmektedir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Zaman şeridi, olayları sırayla gösterdiği için bir olayın nedeni ondan önceki olaylarda aranır.",
+   "veri": "Şeritte Ekim ayında önce \"evde okuyacak kitabı yoktu\", hemen ardından \"kütüphaneye üye oldu\" yazmaktadır.",
+   "sonuc": "Kerem, yarışma için okuyacak kitabı olmadığından üye olmuştur. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: özet ayrıntıyı ayıklar.",
-    "A": "Ters ilişki: özet kısaltır.",
-    "D": "Doğru ama ilgisiz: şerit duygu göstermez."
+    "A": "Sonraki bir olay (sonuç) neden sanılmıştır.",
+    "B": "Üyelikten sonra gelen olay neden sanılmıştır.",
+    "D": "Şeritte yer almayan bir bilgi eklenmiştir."
    },
    "beceri": "zaman şeridinin işlevi",
    "surum": 1,
    "mantik": "K6 neden",
-   "gorsel": "gorseller/T6_O23_V03.png",
+   "gorsel": "gorseller/T6_O23_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Zaman şeridi: soldan sağa at ve ok-yay, kale, yelkenli gemi, kağnı, bayraklı top; altlarında boş tarih kutuları; şeridin ucunda ok.",
+    "tur": "grafik",
+    "tarif": "Zaman şeridi: Eylül yarışma duyurusu; Ekim evde kitap yok; Ekim kütüphaneye üyelik; Kasım 6 kitap; Aralık yarışmada ikincilik.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V03.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 6,
    "kod": "T6_O23_006",
@@ -276,32 +273,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, Türkçe ödevi için okuduğu uzun bir metnin özetini yazacaktır.\n\n<b>Zeynep'in özet yazmadan önce yaptığı çalışma en doğru biçimde hangisidir?</b>",
+   "kok": "Zeynep, Türkçe ödevi için \"Arıların Dansı\" metnini okumuş ve özet yazmadan önce bir not kartı hazırlamıştır.\n\n<b>Metin ile not kartı karşılaştırıldığında Zeynep'in yaptığı çalışma en doğru biçimde hangisidir?</b>",
    "secenekler": [
-    "Metne yeni olaylar eklemektedir.",
-    "Metni baştan sona aynen kartına kopyalamaktadır.",
-    "Metindeki bütün satırları silmektedir.",
-    "Uzun metinde önemli yerleri işaretleyip bunları kısa notlara dönüştürmektedir."
+    "Metne kendi bulduğu yeni bilgiler eklemiştir.",
+    "Metindeki bütün cümleleri karta aynen kopyalamıştır.",
+    "Yalnızca metindeki betimlemeleri karta almıştır.",
+    "Ana bilgileri seçip ayrıntıyı ayıklamış, bunları kendi sözleriyle kısa notlara dönüştürmüştür."
    ],
    "cevap": "D",
-   "ilke": "Özetlemede önce ana olaylar seçilir.",
-   "veri": "Sayfada yalnızca bazı satırlar sarıyla işaretlenmiş, ok küçük karta gitmektedir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Özet öncesi not alırken ana bilgiler seçilir, ayrıntılar ayıklanır ve bilgiler kısa notlara dönüştürülür.",
+   "veri": "Notlarda 1, 2-4 ve 5. cümlelerin bilgisi kısaltılarak yer alır; 3. cümledeki betimleme (tüylerin parıldaması) alınmamıştır.",
+   "sonuc": "Zeynep ana bilgileri seçip kısa notlara dönüştürmüştür. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: kart çok kısadır.",
-    "C": "Doğru ama ilgisiz: silme yoktur.",
-    "A": "Karıştırılan kavram: özete ekleme yapılmaz."
+    "A": "Notlarda metinde olmayan bir bilgi yoktur.",
+    "B": "Notlar cümlelerin aynısı değil, kısaltılmış hâlidir.",
+    "C": "Tek betimleme cümlesi (3) tam tersine dışarıda bırakılmıştır."
    },
    "beceri": "özet hazırlığı",
    "surum": 1,
    "mantik": "K4c görsel ipucu",
-   "gorsel": "gorseller/T6_O23_V04.png",
+   "gorsel": "gorseller/T6_O23_007.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Zeynep masada; önünde bazı satırları sarı fosforla işaretlenmiş uzun bir metin sayfası; sayfadan bir okla küçük, üç satırlık bir karta aktarım.",
+    "tur": "kart",
+    "tarif": "İki kart: solda \"Arıların Dansı\" metninin beş numaralı cümlesi; sağda Zeynep'in üç maddelik not kartı.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V04.png"
+    "cizen": "kompoze.py"
    },
    "no": 7,
    "kod": "T6_O23_007",
@@ -319,32 +315,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Zeynep, metinde işaretlediği yerlerden yararlanarak küçük bir kart hazırlamıştır.\n\n<b>Kartta yer alacak metin türü olan \"özet\" en doğru biçimde nasıl tanımlanır?</b>",
+   "kok": "Öğretmen, \"Özet nedir?\" sorusunu sınıf panosuna yazmış; dört öğrenci cevaplarını yapışkan notlara yazıp panoya asmıştır.\n\n<b>Panodaki notlara göre \"özet\" kavramını doğru tanımlayan öğrenci hangisidir?</b>",
    "secenekler": [
-    "Bir metne yeni bölümler eklenmesidir.",
-    "Bir metnin kelimesi kelimesine yeniden yazılmasıdır.",
-    "Bir metin hakkında yalnızca kişisel beğeninin belirtilmesidir.",
-    "Bir metindeki ana olay ve düşüncelerin kısa ve öz biçimde, kendi cümlelerimizle anlatılmasıdır."
+    "Nehir",
+    "Sena",
+    "Berk",
+    "Arda"
    ],
    "cevap": "D",
-   "ilke": "Özet, metni kısaltarak özünü verir.",
-   "veri": "Uzun metinden kısa karta aktarım, özün alınmasıdır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Özet, bir metindeki ana olay ve düşüncelerin kısa ve öz biçimde, kendi cümlelerimizle anlatılmasıdır.",
+   "veri": "Arda'nın notu: \"Metindeki ana olayları ve düşünceleri kısaca, kendi cümlelerimizle anlatmaktır.\"",
+   "sonuc": "Doğru tanım Arda'nındır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: kopyalamadır.",
-    "C": "Karıştırılan kavram: değerlendirmedir.",
-    "A": "Ters ilişki: özet ekleme yapmaz."
+    "A": "Nehir, özeti metnin aynen kopyalanması sanmıştır.",
+    "B": "Sena, özeti kişisel yorum ve beğeniyle karıştırmıştır.",
+    "C": "Berk, özeti metni genişletmek sanmıştır."
    },
    "beceri": "özet kavramı",
    "surum": 1,
    "mantik": "K11 kavram",
-   "gorsel": "gorseller/T6_O23_V04.png",
+   "gorsel": "gorseller/T6_O23_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Zeynep masada; önünde bazı satırları sarı fosforla işaretlenmiş uzun bir metin sayfası; sayfadan bir okla küçük, üç satırlık bir karta aktarım.",
+    "tur": "kart",
+    "tarif": "Pano: \"Özet nedir?\" sorusuna dört öğrencinin yapışkan notları (Nehir, Sena, Berk, Arda).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V04.png"
+    "cizen": "kompoze.py"
    },
    "no": 8,
    "kod": "T6_O23_008",
@@ -362,32 +357,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Sınıf panosuna asılan afişte özet yazma süreci bir huniyle anlatılmıştır.\n\n<b>Afişe göre özet yazarken aşağıdakilerden hangisi <u>yapılmaz</u>?</b>",
+   "kok": "Sınıf panosuna özet yazmanın adımlarını gösteren bir afiş asılmıştır.\n\n<b>Afişteki adımlara göre özet yazarken aşağıdakilerden hangisi <u>yapılmaz</u>?</b>",
    "secenekler": [
-    "Ana olayları seçmek",
-    "Metindeki bütün ayrıntıları özete aynen aktarmak",
-    "Metni kısaltmak",
-    "Önemsiz ayrıntıları ayıklamak"
+    "Metindeki ana olayları ve düşünceleri seçmek",
+    "Metindeki örnekleri ve betimlemeleri özete aynen aktarmak",
+    "Olayları oluş sırasıyla anlatmak",
+    "Metni kendi cümleleriyle yeniden yazmak"
    ],
    "cevap": "B",
-   "ilke": "Özette yalnızca ana olaylar yer alır.",
-   "veri": "Huni, ayrıntıları dışarıda bırakmaktadır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Özet yazarken ayrıntılar (örnek, betimleme, tekrar) ayıklanır.",
+   "veri": "Afişin 3. adımı: \"Betimlemeleri, örnekleri ve tekrarları ayıkla.\"",
+   "sonuc": "Örnek ve betimlemeleri aynen aktarmak afişe aykırıdır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: huniye giren simgelerdir.",
-    "C": "Ters ilişki: uzun metin kısa karta dönüşür.",
-    "D": "Ters ilişki: ayrıntılar dışarıda kalır."
+    "A": "Afişin 2. adımıdır.",
+    "C": "Afişin 4. adımıdır.",
+    "D": "Afişin 4. adımıdır."
    },
    "beceri": "özetleme ilkeleri",
    "surum": 1,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T6_O23_V05.png",
+   "gorsel": "gorseller/T6_O23_009.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Solda uzun metin sayfası; ortada huni; huniye at, kar tanesi ve bayrak giriyor; huninin dışında kalan küçük ayrıntı simgeleri çarpı işaretiyle yere düşüyor; huniden çıkan okla sağda kısa metin kartı.",
+    "tur": "kart",
+    "tarif": "Afiş: ÖZET HUNİSİ, beş adım.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 9,
    "kod": "T6_O23_009",
@@ -405,32 +399,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Huni modeliyle çalışan Onur, aşağıdaki metni kısaltmak istemektedir.\n\n\"(1) Kurtuluş Savaşı yıllarıydı. Anadolu'nun küçük bir köyünde yaşayan Hasan, cepheye gitmek için yola çıktı. (2) Hasan'ın beslediği Kır At, sahibinin gidişinden sonra ahırda huzursuzlandı, yemini yemedi. (3) Bir gece ipini koparıp karlı dağ yollarına düştü. (4) Günlerce kar ve soğukta yol aldı; yol kenarındaki çam ağaçları beyaza bürünmüştü. (5) Sonunda cepheye ulaştı ve cephane taşıyan kafileye katıldı. (6) Askerler, kimse getirmeden gelen bu sadık atı görünce çok sevindi.\"\n\n<b>Bu metin huniden geçirildiğinde aşağıdaki bilgilerden hangisi dışarıda kalır?</b>",
+   "kok": "Onur, okul gezisini anlatan bir yazıyı kısaltmak için yazıdaki cümleleri numaralandırarak not kartına geçirmiştir.\n\n<b>Not kartındaki cümlelerden hangisi özete <u>alınmamalıdır</u>?</b>",
    "secenekler": [
-    "Hasan'ın cepheye gitmesi",
-    "Kır At'ın karlı dağ yollarına düşmesi",
-    "Kır At'ın cepheye ulaşması",
-    "Yol kenarındaki çam ağaçlarının beyaza bürünmesi"
+    "1",
+    "2",
+    "3",
+    "5"
    ],
-   "cevap": "D",
-   "ilke": "Olay akışını etkilemeyen ayrıntı özete alınmaz.",
-   "veri": "Çam ağaçları betimlemesi olayı ilerletmez.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Özette olayın akışını etkilemeyen ayrıntılar ayıklanır.",
+   "veri": "2. cümle, molada alınan simidin sıcaklığını anlatır; olayın akışına bir katkısı yoktur.",
+   "sonuc": "Ayrıntı olan 2. cümle özete alınmaz. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: kar simgesiyle ana olaydır.",
-    "C": "Karıştırılan kavram: bayrak simgesiyle sonuçtur.",
-    "A": "Karıştırılan kavram: olayı başlatır."
+    "A": "Gezinin başlangıcı, girişin ana bilgisidir.",
+    "C": "İlk kayak dersi, gezinin ana olayıdır.",
+    "D": "Gezinin nasıl bittiğini anlatan sonuç cümlesidir."
    },
    "beceri": "ayrıntı ayıklama",
    "surum": 1,
    "mantik": "K3b ayrıntı ayıklama",
-   "gorsel": "gorseller/T6_O23_V05.png",
+   "gorsel": "gorseller/T6_O23_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Solda uzun metin sayfası; ortada huni; huniye at, kar tanesi ve bayrak giriyor; huninin dışında kalan küçük ayrıntı simgeleri çarpı işaretiyle yere düşüyor; huniden çıkan okla sağda kısa metin kartı.",
+    "tur": "kart",
+    "tarif": "Not kartı: kayak gezisini anlatan beş numaralı cümle.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V05.png"
+    "cizen": "kompoze.py"
    },
    "no": 10,
    "kod": "T6_O23_010",
@@ -491,32 +484,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Sunumunu bitirmek üzere olan Elif, akıştaki her kutu için birer özet cümlesi yazacaktır.\n\n\"(1) Kurtuluş Savaşı yıllarıydı. Anadolu'nun küçük bir köyünde yaşayan Hasan, cepheye gitmek için yola çıktı. (2) Hasan'ın beslediği Kır At, sahibinin gidişinden sonra ahırda huzursuzlandı, yemini yemedi. (3) Bir gece ipini koparıp karlı dağ yollarına düştü. (4) Günlerce kar ve soğukta yol aldı; yol kenarındaki çam ağaçları beyaza bürünmüştü. (5) Sonunda cepheye ulaştı ve cephane taşıyan kafileye katıldı. (6) Askerler, kimse getirmeden gelen bu sadık atı görünce çok sevindi.\"\n\n<b>Elif'in son kutu için kuracağı özet cümlesi en uygun hangisidir?</b>",
+   "kok": "Elif, \"Doruk'un Yaz Kampı\" hikâyesini üç kutuluk bir akışla özetlemektedir; son kutuyu henüz doldurmamıştır.\n\n<b>Elif'in sonuç kutusuna yazacağı özet cümlesi en uygun hangisidir?</b>",
    "secenekler": [
-    "Hasan cepheye gitmek için köyden ayrılır.",
-    "Kır At ahırda huzursuzlanıp yemini yemez.",
-    "Kır At cepheye ulaşıp cephane kafilesine katılır ve askerleri sevindirir.",
-    "Kır At günlerce karlı yollarda ilerler."
+    "Doruk, kampa gitmeden önce annesiyle yeni bir mayo almaya gider.",
+    "Doruk, kampın son günü havuzun bir ucundan öbür ucuna tek başına yüzer.",
+    "Leyla Hanım, kamptaki öğrencilerle akşamları voleybol oynar.",
+    "Doruk, suya girmekten korktuğu için havuzun kenarında oturur."
    ],
-   "cevap": "C",
-   "ilke": "Sonuç kutusu olayın nasıl bittiğini verir.",
-   "veri": "Bayrak, cepheye ulaşma ve sevinci simgeler.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "Sonuç cümlesi, girişte ortaya konan sorunun gelişmede nasıl çözüldüğünü kısa bir cümleyle bağlamalıdır.",
+   "veri": "Giriş: Doruk sudan korkar. Gelişme: Her sabah çalışarak kulaç atmayı öğrenir. Sonuç bu çabanın sonucunu vermelidir.",
+   "sonuc": "Korkusunu yenip tek başına yüzmesi, hikâyenin sonucudur. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: giriş-gelişmedir.",
-    "A": "Karıştırılan kavram: giriştir.",
-    "D": "Karıştırılan kavram: gelişmedir."
+    "A": "Girişten önceki bir ayrıntıdır.",
+    "C": "Ana olayla ilgisiz bir ayrıntıdır.",
+    "D": "Girişteki durumu tekrar eder, sonuç değildir."
    },
    "beceri": "sonuç cümlesi kurma",
    "surum": 1,
    "mantik": "K13 içerik üretme",
-   "gorsel": "gorseller/T6_O23_V06.png",
+   "gorsel": "gorseller/T6_O23_012.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sınıfta Elif tahtanın önünde; tahtada oklarla bağlı üç kutu: at simgesi, kar tanesi ve yol, bayrak; arkadaşları dinliyor.",
+    "tur": "grafik",
+    "tarif": "Üç kutulu akış: Giriş (Doruk havuzdan korkar), Gelişme (Leyla Hanım'la her sabah çalışır), Sonuç (?).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_V06.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 12,
    "kod": "T6_O23_012",
@@ -577,32 +569,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Grafikte, 30 kişilik 6-A sınıfında aynı hikâyenin özetlerinde her bilgiye yer veren öğrenci sayısı gösterilmiştir.\n\n<b>Özetinde \"Neden?\" sorusunun cevabına yer vermeyen öğrenci sayısı kaçtır?</b>",
+   "kok": "Türkçe öğretmeni, 30 kişilik 6-B sınıfının yazdığı özetleri okumuş ve özetlerde en sık görülen hataları grafiğe dökmüştür. Bir öğrenci birden çok hata yapmış olabilir.\n\n<b>Grafiğe göre özetinde ayrıntıya yer <u>vermeyen</u> öğrenci sayısı kaçtır?</b>",
    "secenekler": [
-    "12",
     "14",
     "16",
-    "18"
+    "9",
+    "44"
    ],
    "cevap": "B",
-   "ilke": "Toplamdan yer verenler çıkarılır.",
-   "veri": "30 - 16 = 14",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Bir hatayı yapmayan öğrenci sayısı, sınıf mevcudundan o hatayı yapanların çıkarılmasıyla bulunur.",
+   "veri": "Sınıf 30 öğrencidir; ayrıntıya yer veren 14 öğrencidir.",
+   "sonuc": "30−14=16. Doğru cevap B'dir.",
    "celdiriciler": {
-    "C": "Karıştırılan kavram: yer verenlerdir.",
-    "A": "Grafik okuma hatası: \"Ne zaman?\" değeridir.",
-    "D": "İşlem hatası: \"Ne zaman?\" için yer vermeyenlerdir."
+    "A": "Ayrıntıya yer verenlerin sayısı yazılmıştır.",
+    "C": "Başka bir hatanın (yorum ekleme) değeri okunmuştur.",
+    "D": "Çıkarma yerine toplama yapılmıştır."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_O23_G01.png",
+   "gorsel": "gorseller/T6_O23_014.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 6-A sınıfındaki 30 öğrencinin özetlerinde yer verdiği bilgiler (öğrenci sayısı): Kim 28, Ne 26, Nerede 20, Ne zaman 12, Neden 16.",
+    "tarif": "Sütun grafik: özet hataları (öğrenci sayısı): Kendi yorumunu ekleme 9, Ayrıntıya yer verme 14, Olay sırasını bozma 6, Cümleleri aynen alma 11.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 14,
    "kod": "T6_O23_014",
@@ -620,7 +611,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğretmen, 30 öğrencinin özetlerinden hazırladığı grafiğe bakarak şu notları almıştır:\n\nI. Öğrencilerin çoğu, olayın kahramanlarını özetlerine yazmıştır.\nII. Özetlerin yarısından fazlasında olayın zamanı eksiktir.\nIII. Bütün öğrenciler olayın nerede geçtiğini yazmıştır.\n\n<b>Öğretmenin notlarından hangileri grafikle desteklenir?</b>",
+   "kok": "İki sınıfın özetleri dört ölçüte göre değerlendirilmiş, her ölçütü karşılayan öğrenci sayısı grafiğe dökülmüştür. Her iki sınıfta da 24 öğrenci vardır. Öğretmen grafiğe bakarak şu notları almıştır:\n\nI. Her iki sınıfta da öğrencilerin yarısından fazlası ana olayları özetine yazmıştır.\nII. Özetine kendi yorumunu ekleyen öğrenci sayısı 6-B'de 6-A'dakinden fazladır.\nIII. Her iki sınıf da en düşük sonucu \"kendi cümleleriyle yazma\" ölçütünde almıştır.\n\n<b>Öğretmenin notlarından hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -628,24 +619,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "Kim 28 (I doğru); Ne zaman 12, eksik 18 (II doğru); Nerede 20, 30 değil (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Grafikteki değerler, öncüllerdeki karşılaştırmalarla tek tek sınanır; \"karşılamayan\" sayısı mevcuttan çıkarılarak bulunur.",
+   "veri": "Ana olaylar: 6-A 20, 6-B 16 (ikisi de 12'den fazla). Yorum eklemeyen: 6-A 15, 6-B 9; yorum ekleyen: 6-A 9, 6-B 15. En düşük değer 6-A'da kendi cümleleri (10), 6-B'de yorum eklememe (9).",
+   "sonuc": "I ve II doğru, III yanlıştır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "II'deki dolaylı bilgi (24'ten çıkarma) fark edilmemiştir.",
+    "C": "I gözden kaçmış, III yalnız 6-A'ya bakılarak doğru sanılmıştır.",
+    "D": "III'te 6-B'nin en düşük değeri kontrol edilmemiştir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T6_O23_G01.png",
+   "gorsel": "gorseller/T6_O23_015.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 6-A sınıfındaki 30 öğrencinin özetlerinde yer verdiği bilgiler (öğrenci sayısı): Kim 28, Ne 26, Nerede 20, Ne zaman 12, Neden 16.",
+    "tarif": "Gruplu sütun grafik, ölçütü karşılayan öğrenci sayısı: Ana olayları vermiş 6-A 20, 6-B 16; Olay sırasını korumuş 18, 21; Kendi cümleleriyle yazmış 10, 14; Yorum eklememiş 15, 9.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/6/T.O.6.23/T6_O23_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 15,
    "kod": "T6_O23_015",

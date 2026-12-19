@@ -95,40 +95,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir süt markasının reklamında yeşil sütun markanın kendi ürününü, gri sütun ise rakip ürünü temsil etmektedir.",
+   "kok": "Bir süt markası, reklamında ürününü rakibiyle karşılaştıran yukarıdaki grafiği kullanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğin neden yanıltıcı olabileceğini iki gerekçeyle açıklayınız.",
-     "beklenen": "Eksen sayısı yok, kaynak yok",
+     "kok": "İki ürün arasındaki gerçek farkı yazınız ve grafiğin bu farkı neden olduğundan büyük gösterdiğini açıklayınız.",
+     "beklenen": "Fark yalnız 2 mg; dikey eksen 0'dan değil 93'ten başladığı için sütunlar arasında çok büyük fark varmış gibi görünüyor",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Grafiğin güvenilir olması için nelerin eklenmesi gerektiğini yazınız.",
-     "beklenen": "Sayılar, birim, araştırma kaynağı",
+     "kok": "Grafiğin güvenilir olması için yapılması gereken iki düzenlemeyi yazınız.",
+     "beklenen": "Eksen 0'dan başlamalı; ölçümün/araştırmanın kaynağı yazılmalı",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Eksen sayısı yok, kaynak yok; b) Sayılar, birim, araştırma kaynağı",
+   "beklenen": "a) Fark yalnız 2 mg; dikey eksen 0'dan değil 93'ten başladığı için sütunlar arasında çok büyük fark varmış gibi görünüyor; b) Eksen 0'dan başlamalı; ölçümün/araştırmanın kaynağı yazılmalı",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
+    "kismi": "a: fark 3, eksen açıklaması 3; b: her düzenleme 3.",
     "sifir": "Yanıt yok."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Eksen sayısı olmayan iki sütunlu grafik.",
+    "tur": "grafik",
+    "tarif": "Yanıltıcı sütun grafik: dikey eksen 93'ten başlıyor; iki sütun 96 ve 94 mg kalsiyum.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib"
    },
    "kod": "T7_D19_OYSS_03",
    "ogrenme_ciktisi": "T.D.7.19. Dinlediğinde/izlediğinde kullanılan ikna etme tekniklerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 3-4. hafta · ikna teknikleri",
    "no": 3,
-   "gorsel": "gorseller/T7_D19_V06.png"
+   "gorsel": "gorseller/T7_D19_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,32 +136,32 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "7/A sınıfındaki 32 öğrenciye, kendilerini en çok etkileyen reklam tekniği sorulmuştur.",
+   "kok": "Okul meclisi, öğrencilere reklamdan etkilenerek aldıkları son ürünün ne olduğunu sormuş ve sonuçları grafiğe dökmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az etkileyen teknikleri ve farkını yazınız.",
-     "beklenen": "Herkes kullanıyor 11, sınırlı süre 5; fark 6",
+     "kok": "Aldığı ürünü kullanmayı bırakan ya da hiç kullanmayan öğrenci sayısını bulunuz ve bu sayıyı ürünü hâlâ kullananlarla karşılaştırınız.",
+     "beklenen": "50+28=78 öğrenci; hâlâ kullanan 42'nin yaklaşık iki katı",
      "puan": 5
     },
     {
      "label": "b",
-     "kok": "En çok etkileyen tekniğe karşı sınıfa bir öneri yazınız.",
-     "beklenen": "Başkaları aldı diye değil, ihtiyaç olduğu için almak",
+     "kok": "Grafiğe dayanarak öğrencilere bilinçli tüketim için iki öneri yazınız.",
+     "beklenen": "Almadan önce gerçekten ihtiyaç olup olmadığını düşün; reklam yerine kullanıcı yorumlarını ve içeriği incele; bir gün bekleyip öyle karar ver",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) Herkes kullanıyor 11, sınırlı süre 5; fark 6; b) Başkaları aldı diye değil, ihtiyaç olduğu için almak",
+   "beklenen": "a) 50+28=78 öğrenci; hâlâ kullanan 42'nin yaklaşık iki katı; b) Almadan önce gerçekten ihtiyaç olup olmadığını düşün; reklam yerine kullanıcı yorumlarını ve içeriği incele; bir gün bekleyip öyle karar ver",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Grafik okunamamış."
+    "kismi": "a: toplam 3, karşılaştırma 2; b: her grafiğe dayalı öneri 3.",
+    "sifir": "Yanıt yok."
    },
    "surum": 1,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: öğrencileri en çok etkileyen reklam teknikleri.",
+    "tarif": "Sütun grafik: reklamdan etkilenerek alınan ürünün kullanılma durumu (120 öğrenci).",
     "durum": "cizildi",
     "cizen": "matplotlib"
    },
@@ -169,7 +169,7 @@
    "ogrenme_ciktisi": "T.D.7.19. Dinlediğinde/izlediğinde kullanılan ikna etme tekniklerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 3-4. hafta · ikna teknikleri",
    "no": 4,
-   "gorsel": "gorseller/T7_D19_G01.png"
+   "gorsel": "gorseller/T7_D19_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

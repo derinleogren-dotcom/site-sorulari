@@ -60,7 +60,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Hamburger modeline göre \"Türkçe zengin bir dildir.\" cümlesiyle başlayan bir paragraf yazılacaktır.\n\n<b>4 numaralı katmana (köfte) yazılabilecek en uygun cümle hangisidir?</b>",
+   "kok": "\"Türkçe zengin bir dildir.\" cümlesiyle başlayan bir paragrafın planı tabloda verilmiştir; bir destekleyici cümle henüz yazılmamıştır.\n\n<b>Plandaki boş satıra yazılabilecek en uygun cümle hangisidir?</b>",
    "secenekler": [
     "Benim en sevdiğim ders matematiktir.",
     "Bu nedenle dilimizi korumak hepimizin görevidir.",
@@ -68,24 +68,23 @@
     "Dilimizin zenginliği konusunu bu yazıda ele alacağım."
    ],
    "cevap": "C",
-   "ilke": "İç katmanlar ana fikri destekleyen örnek ve açıklamalardır.",
-   "veri": "A destekleyici bir örnektir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Destekleyici cümle, giriş cümlesindeki düşünceyi bilgi ya da örnekle açıklar.",
+   "veri": "Boş satır \"Destekleyici cümle 2\"dir; giriş ve sonuç cümleleri yazılmıştır.",
+   "sonuc": "C, Türkçenin zenginliğini bir bilgiyle destekler. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: sonuç cümlesidir.",
-    "A": "Doğru ama ilgisiz: konu dışıdır.",
-    "D": "Karıştırılan kavram: giriş cümlesidir."
+    "A": "Konu dışı bir cümledir.",
+    "B": "Sonuç cümlesi niteliğindedir; sonuç satırı zaten doludur.",
+    "D": "Giriş cümlesi niteliğindedir; destek vermez."
    },
    "beceri": "destek cümlesi",
    "surum": 1,
    "mantik": "K9 destek",
-   "gorsel": "gorseller/T6_Y3_V01.png",
+   "gorsel": "gorseller/T6_Y3_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Hamburger paragraf modeli: üst ekmek, marul, domates, köfte, alt ekmek; her katmanın yanında boş etiket bandı.",
+    "tur": "grafik",
+    "tarif": "Paragraf planı tablosu: giriş cümlesi (Türkçe zengin bir dildir.), destekleyici cümle 1 (Türkçede binlerce deyim ve atasözü vardır.), destekleyici cümle 2 (?), sonuç cümlesi (Bu zenginliği korumak hepimizin görevidir.).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.3/T6_Y3_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 2,
    "kod": "T6_Y3_002",
@@ -145,7 +144,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Zeynep, hikâyesi için başlık seçerken şu ölçütleri düşünmüştür:\n\nGörselde Zeynep'in yazdığı hikâyenin üç resimli karesi vardır: yolda cephane taşıyan bir kağnı, kar fırtınası ve cephe başında dalgalanan bayrakla cephane sandığı. Altta başlık yazılacak üç boş kart vardır; Zeynep'in yanında bir ampul yanmaktadır.\n\n<b>Bu ölçütlerden hangileri başlık seçerken dikkate alınmalıdır?</b>",
+   "kok": "Zeynep, hikâyesinin özetini ve üç başlık önerisini kartlara yazmış; başlık seçerken de şu ölçütleri düşünmüştür:\n\nI. Başlık hikâyenin konusunu yansıtmalıdır.\nII. Başlık kısa ve ilgi çekici olmalıdır.\nIII. Başlık, özetteki bütün bilgileri içermelidir.\n\n<b>Bu ölçütlerden hangileri başlık seçerken dikkate alınmalıdır?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız III",
@@ -153,24 +152,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Başlık kısa, kapsayıcı ve ilgi çekici olur.",
-   "veri": "III başlığı özete dönüştürür.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Başlık metnin konusunu yansıtan, kısa ve dikkat çekici bir ifadedir; metni özetlemek zorunda değildir.",
+   "veri": "1. öneri kısa ve konuya uygundur; 2. öneri bütün bilgileri içerdiği için uzundur; 3. öneri konuyla ilgisizdir.",
+   "sonuc": "I ve II doğru ölçütlerdir; III başlığı gereksiz uzatır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: başlık özet değildir.",
-    "C": "Karıştırılan kavram: III yanlıştır.",
-    "D": "Karıştırılan kavram: III yanlıştır."
+    "B": "Başlık, özetle karıştırılmıştır.",
+    "C": "Konuyu yansıtma ölçütü göz ardı edilmiştir.",
+    "D": "III'ün başlığı uzattığı fark edilmemiştir."
    },
    "beceri": "ölçüt değerlendirme",
    "surum": 1,
    "mantik": "K1 öncül",
-   "gorsel": "gorseller/T6_Y3_V02.png",
+   "gorsel": "gorseller/T6_Y3_004.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üstte üç kare: yolda cephane taşıyan kağnı, kar fırtınası, bayrak ve cephane sandığı; altta üç boş başlık kartı; Zeynep ve ampul.",
+    "tur": "kart",
+    "tarif": "İki kart: 1 hikâye özeti (Kurtuluş Savaşı'nda karlı bir gecede Elif Ana kağnısıyla cepheye cephane taşır); 2 başlık önerileri: Karda Cepheye Giden Kağnı / uzun özet başlık / Kış Mevsiminin Güzellikleri.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.3/T6_Y3_V02.png"
+    "cizen": "kompoze.py"
    },
    "no": 4,
    "kod": "T6_Y3_004",
@@ -230,32 +228,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Öğretmen, Ayşe'nin soldaki kâğıdını düzen bakımından değerlendirmektedir.\n\n<b>Soldaki kâğıt için aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
+   "kok": "Öğretmen, Ayşe'nin ilk taslağını düzen bakımından değerlendirmektedir.\n\n<b>Kartta verilen taslak için aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
    "secenekler": [
     "Metin tek blok hâlindedir.",
     "Paragraf başlarında girinti kullanılmıştır.",
-    "Paragraflar arasında boşluk yoktur.",
+    "Farklı düşünceler ayrı paragraflara ayrılmamıştır.",
     "Okurun düşünce geçişlerini izlemesi zordur."
    ],
    "cevap": "B",
-   "ilke": "Soldaki kâğıtta girinti yoktur.",
-   "veri": "Tek blok, girintisiz, boşluksuz.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Her yeni düşünce yeni bir paragrafta, girintiyle başlatılmalıdır.",
+   "veri": "Taslakta kütüphanenin tanıtımı, yeni gelen kitaplar ve öneri tek blok hâlinde, girintisiz yazılmıştır.",
+   "sonuc": "Taslakta girinti yoktur; B söylenemez.",
    "celdiriciler": {
-    "A": "Görsel yanlış okunmuş: doğrudur.",
-    "C": "Görsel yanlış okunmuş: doğrudur.",
-    "D": "Görsel yanlış okunmuş: doğrudur."
+    "A": "Metin tek bloktur.",
+    "C": "Üç farklı düşünce tek paragraftadır.",
+    "D": "Geçişler ayrılmadığı için izlemek zordur."
    },
    "beceri": "olumsuz yargı",
    "surum": 1,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T6_Y3_V03.png",
+   "gorsel": "gorseller/T6_Y3_006.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kâğıt: solda girintisiz tek blok metin; sağda mavi oklu girintilerle başlayan, aralarında boşluk olan üç paragraf.",
+    "tur": "kart",
+    "tarif": "Taslak kartı: kütüphanenin tanıtımı, 300 yeni kitap bilgisi ve okuma önerisinden oluşan, girintisiz tek blok metin.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.3/T6_Y3_V03.png"
+    "cizen": "kompoze.py"
    },
    "no": 6,
    "kod": "T6_Y3_006",
@@ -316,7 +313,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Panellerdeki üç yazı, farklı okurlar için farklı biçimlerde hazırlanmıştır.\n\n<b>1. paneldeki sayfanın içerik ve yapı seçimlerinin nedeni hangisidir?</b>",
+   "kok": "Farklı okurlar için hazırlanmış üç yazının özellikleri bir tabloda karşılaştırılmıştır.\n\n<b>1. yazının içerik ve yapı seçimlerinin nedeni hangisidir?</b>",
    "secenekler": [
     "Okuru yetişkinler olduğu için uzun ve ayrıntılı paragraflar tercih edilmiştir.",
     "Okuru resmî bir kurum olduğu için tarih ve imza bölümleri eklenmiştir.",
@@ -324,24 +321,23 @@
     "Okurları henüz okumayı yeni öğrenen küçük çocuklar olduğu için büyük resim, büyük harf ve kısa cümleler seçilmiştir."
    ],
    "cevap": "D",
-   "ilke": "İçerik ve yapı okura göre belirlenir.",
-   "veri": "Kocaman resim ve iki kalın satır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Yazının içeriği ve yapısı, okurun yaşına ve yazının amacına göre seçilir.",
+   "veri": "1. yazıda büyük resim, iri harfler ve üç dört kelimelik cümleler vardır.",
+   "sonuc": "Bu seçimler okumayı yeni öğrenen çocuklara yöneliktir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: 2. paneldir.",
-    "C": "Karıştırılan kavram: 3. paneldir.",
-    "A": "Görsel yanlış okunmuş: kısa satırlar vardır."
+    "A": "1. yazıda uzun paragraf yoktur.",
+    "B": "2. yazının özelliğidir.",
+    "C": "3. yazının özelliğidir."
    },
    "beceri": "seçim gerekçesi",
    "surum": 1,
    "mantik": "K12 gerekçe",
-   "gorsel": "gorseller/T6_Y3_V04.png",
+   "gorsel": "gorseller/T6_Y3_008.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç numaralı panel: büyük kedi resimli, iki kalın satırlı masal sayfası; sağ üstte tarih, altta imza çizgisi olan dilekçe; telefonda emojili mesaj balonları.",
+    "tur": "grafik",
+    "tarif": "Tablo: 1. yazı: büyük kedi resmi, iri harfler, üç dört kelimelik cümleler; 2. yazı: tarih, hitap, resmî dil, imza; 3. yazı: kısa mesaj balonları, emoji.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.3/T6_Y3_V04.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 8,
    "kod": "T6_Y3_008",
@@ -401,7 +397,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Defne, bu karelerle yazdığı hikâyesini \"Can o gün yeni okulunda gerçek dostlar bulduğunu anladı.\" cümlesiyle bitirmek istemektedir.\n\n<b>Bu cümle hikâyenin hangi bölümünde ve hangi kareye dayanarak yer almalıdır?</b>",
+   "kok": "Defne, hikâyesini yazmadan önce bölümleri, kareleri ve olayları bir tabloda planlamıştır. Hikâyesini \"Can o gün yeni okulunda gerçek dostlar bulduğunu anladı.\" cümlesiyle bitirmek istemektedir.\n\n<b>Bu cümle hikâyenin hangi bölümünde ve hangi kareye dayanarak yer almalıdır?</b>",
    "secenekler": [
     "Sonuç bölümünde, 3. kareye dayanarak",
     "Giriş bölümünde, 1. kareye dayanarak",
@@ -409,24 +405,23 @@
     "Gelişme bölümünde, 1. kareye dayanarak"
    ],
    "cevap": "A",
-   "ilke": "Sonuç, olayın çözümünü verir.",
-   "veri": "3. karede Can arkadaşlarıyla birliktedir.",
+   "ilke": "Hikâyenin vardığı yeri anlatan cümle sonuç bölümünde yer alır.",
+   "veri": "Planda Can'ın arkadaşlarıyla birlikte gülümsediği olay sonuç bölümüne ve 3. kareye yazılmıştır.",
    "sonuc": "Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Sıra hatası: başlangıçtır.",
-    "C": "Sıra hatası: dönüm noktasıdır.",
-    "D": "Sıra hatası: hem bölüm hem kare yanlış."
+    "B": "Giriş bölümünde Can henüz yalnızdır.",
+    "C": "2. karede dostluk yeni başlamaktadır.",
+    "D": "1. kare giriş bölümüdür."
    },
    "beceri": "sonuç cümlesi",
    "surum": 1,
    "mantik": "K13 sonuç",
-   "gorsel": "gorseller/T6_Y3_V05.png",
+   "gorsel": "gorseller/T6_Y3_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç numaralı kare, okul önü: Can tek başına; Can'a bir çocuk top uzatıyor; Can dört arkadaşla birlikte.",
+    "tur": "grafik",
+    "tarif": "Plan tablosu: Giriş - 1. kare - Can okula yeni gelir, bahçede tek başına durur; Gelişme - 2. kare - Ali Can'a top uzatıp onu oyuna çağırır; Sonuç - 3. kare - Can dört arkadaşıyla birlikte gülümser.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.3/T6_Y3_V05.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 10,
    "kod": "T6_Y3_010",
@@ -486,32 +481,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Paragraf ağacının gövdesindeki kutuya \"Kitap okumak kelime hazinemizi zenginleştirir.\" yazılmıştır.\n\n<b>Soru işaretli pembe kutuya yerleştirilmiş olabilecek cümle hangisidir?</b>",
+   "kok": "Sena, \"Kitap okumak kelime hazinemizi zenginleştirir.\" ana fikrini merkeze, destekleyici cümleleri dallara yazarak bir paragraf haritası hazırlamıştır.\n\n<b>Haritadaki dallardan hangisi paragraftan çıkarılmalıdır?</b>",
    "secenekler": [
-    "Bilmediğimiz kelimeleri sözlükten bulup öğreniriz.",
-    "Okudukça yeni kelimelerle tanışırız.",
-    "Kitaplardaki deyimleri konuşmalarımızda kullanmaya başlarız.",
-    "Kütüphanemizin duvarları geçen yıl maviye boyandı."
+    "1. dal",
+    "2. dal",
+    "3. dal",
+    "4. dal"
    ],
    "cevap": "D",
-   "ilke": "Konu dışı cümle ana fikre katkı sağlamaz.",
-   "veri": "A kelime hazinesiyle ilgisizdir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Paragraftaki bütün cümleler ana fikri desteklemelidir; konu dışı cümle çıkarılır.",
+   "veri": "1, 2 ve 3. dallar kelime öğrenmeyle ilgilidir; 4. dalda kütüphane duvarlarının boyanması anlatılmıştır.",
+   "sonuc": "4. dal ana fikirle ilgisizdir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: destekleyicidir.",
-    "C": "Ters ilişki: destekleyicidir.",
-    "A": "Ters ilişki: destekleyicidir."
+    "A": "Okudukça yeni kelimelerle tanışmak ana fikri destekler.",
+    "B": "Sözlükten kelime öğrenmek ana fikri destekler.",
+    "C": "Deyimleri kullanmak kelime hazinesini gösterir."
    },
    "beceri": "konu dışı bulma",
    "surum": 1,
    "mantik": "K10b ilgisiz cümle",
-   "gorsel": "gorseller/T6_Y3_V06.png",
+   "gorsel": "gorseller/T6_Y3_012.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Ağaç: gövdede boş ana fikir kutusu, tepede dallarda üç beyaz kutu ve kırmızı soru işaretli pembe bir kutu.",
+    "tur": "grafik",
+    "tarif": "Paragraf haritası: merkez \"Kitap okumak kelime hazinemizi zenginleştirir.\"; dallar: 1 okudukça yeni kelimeler, 2 sözlükten kelime öğrenme, 3 deyimleri konuşmada kullanma, 4 kütüphane duvarlarının maviye boyanması.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.Y.6.3/T6_Y3_V06.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 12,
    "kod": "T6_Y3_012",
@@ -570,7 +564,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Grafikte, 6-C sınıfının yazılarında görülen yapı sorunları ve bu sorunların kaç yazıda görüldüğü verilmiştir.\n\nI. Konu dışı cümle sorunu, başlık sorunundan 2 yazı fazladır.\nII. Sonucu olmayan yazı sayısı, girintisi olmayan yazı sayısının yarısından azdır.\nIII. Grafikteki sorunların hepsi içerikle değil biçimle ilgilidir.\n\n<b>Bu yargılardan hangileri doğrudur?</b>",
+   "kok": "Grafikte, 6-D sınıfının yazılarında görülen yapı sorunları ve bu sorunların kaç yazıda görüldüğü verilmiştir.\n\nI. Konu dışı cümle sorunu, başlık sorunundan 2 yazı fazladır.\nII. Sonucu olmayan yazı sayısı, girintisi olmayan yazı sayısının yarısından azdır.\nIII. Grafikteki sorunların hepsi içerikle değil biçimle ilgilidir.\n\n<b>Bu yargılardan hangileri doğrudur?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -578,24 +572,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Değerler karşılaştırılır; konu dışı cümle içerik sorunudur.",
-   "veri": "9 − 7 = 2; 5 < 5,5; III yanlış.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Grafik değerleri karşılaştırılarak yargılar sınanır; konu dışı cümle içerikle ilgili bir sorundur.",
+   "veri": "Girinti yok 10, başlık uymuyor 6, konu dışı cümle 8, sonuç yok 4.",
+   "sonuc": "I (8-6=2) ve II (4<5) doğru; konu dışı cümle içerik sorunudur. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Karıştırılan kavram: III yanlıştır.",
-    "D": "Karıştırılan kavram: III yanlıştır."
+    "B": "II'deki karşılaştırma yapılmamıştır.",
+    "C": "Konu dışı cümlenin içerik sorunu olduğu bilinmemektedir.",
+    "D": "III'ün yanlışlığı fark edilmemiştir."
    },
    "beceri": "grafik öncül",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_Y3_G01.png",
+   "gorsel": "gorseller/T6_Y3_014.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 6-C sınıfının yazılarında en sık görülen yapı sorunları: paragraf girintisi yok 11, başlık konuya uymuyor 7, konu dışı cümle 9, sonuç yok 5.",
+    "tarif": "Sütun grafik: 6-D sınıfının yazılarında yapı sorunları: girinti yok 10, başlık konuya uymuyor 6, konu dışı cümle 8, sonuç yok 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/6/T.Y.6.3/T6_Y3_G01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 14,
    "kod": "T6_Y3_014",

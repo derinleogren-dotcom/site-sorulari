@@ -54,40 +54,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Belgeselde anlatılan taşıma yolları tabloda karşılaştırılmıştır. Ok sayısı hızı, sandık sayısı taşınabilen yükü, tik ya da çarpı aracın karlı yolda kullanılıp kullanılamayacağını gösterir.",
+   "kok": "Bozcaada'yı anlatan bir belgeselde adaya ulaşım yolları tabloyla karşılaştırılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "At, kağnı ve treni hız ve yük açısından karşılaştırınız.",
-     "beklenen": "Hız: at ve tren hızlı, kağnı yavaş · Yük: kağnı ve tren çok, at az",
+     "kok": "Feribot ile deniz otobüsünü yolculuk süresi ve araç taşıma açısından karşılaştırınız.",
+     "beklenen": "Deniz otobüsü daha hızlıdır (25 dk - 50 dk) · Feribot araç taşır, deniz otobüsü taşımaz",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Karlı dağ yollarında cephane taşımak için en uygun aracı gerekçesiyle yazınız.",
-     "beklenen": "Kağnı; hem karlı yolda kullanılabilir hem çok yük taşır.",
+     "kok": "Arabasıyla adaya gidecek bir aile için en uygun aracı gerekçesiyle yazınız.",
+     "beklenen": "Feribot; araç taşıyabilen tek araçtır.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Hız: at ve tren hızlı, kağnı yavaş · Yük: kağnı ve tren çok, at az; b) Kağnı; hem karlı yolda kullanılabilir hem çok yük taşır.",
+   "beklenen": "a) Deniz otobüsü daha hızlıdır (25 dk - 50 dk) · Feribot araç taşır, deniz otobüsü taşımaz; b) Feribot; araç taşıyabilen tek araçtır.",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de araç 2, gerekçe 4 puan.",
-    "sifir": "Tablo karşılaştırılamamış."
+    "kismi": "a 6 (her ölçüt 3); b 6 (gerekçesiz 3).",
+    "sifir": "Tablo okunamamış."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Karşılaştırma tablosu; sütunlar hız (ok), yük (sandık), karlı yol (kar tanesi): at 3 ok, 1 sandık, tik; kağnı 1 ok, 3 sandık, tik; tren 3 ok, 3 sandık, çarpı.",
+    "tur": "grafik",
+    "tarif": "Tablo: feribot 50 dk, araç taşır, fırtınada iptal olabilir; deniz otobüsü 25 dk, araç taşımaz, fırtınada iptal olur; balıkçı teknesi 80 dk, araç taşımaz, fırtınada çıkmaz.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib (kod)"
    },
    "kod": "T6_D9_OYSS_02",
    "ogrenme_ciktisi": "T.D.6.9. Dinlediğini/izlediğini kendi içinde karşılaştırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğini kendi içinde karşılaştırma",
    "no": 2,
-   "gorsel": "gorseller/T6_D9_V02.png"
+   "gorsel": "gorseller/T6_D9_OYSS_02.png"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +95,40 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İzlenen belgeselde anlatılan bir köyden cepheye iki hafta boyunca kağnıyla ve atla sandık taşınmıştır.",
+   "kok": "Kuraklığı anlatan bir belgeselde aynı köydeki iki tarladan iki yılda alınan buğday miktarları gösterilmiştir. Anlatıcı, 2023 yılının çok kurak geçtiğini söylemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki araçla taşınan sandık sayısındaki değişimi yazınız.",
-     "beklenen": "Kağnı 30'dan 45'e arttı; at 15'ten 10'a azaldı.",
+     "kok": "İki tarladan alınan buğday miktarındaki değişimi yazınız.",
+     "beklenen": "Damla sulamalı tarla 20 tondan 18 tona, salma sulamalı tarla 19 tondan 9 tona düşmüştür.",
      "puan": 6
     },
     {
      "label": "b",
-     "kok": "Bu değişimin olası bir nedenini yazınız.",
-     "beklenen": "Örnek: Kar yağışı arttıkça daha çok yük taşıyan kağnılara yönelinmiştir.",
+     "kok": "Kurak yılda iki tarla arasındaki farkın olası nedenini yazınız.",
+     "beklenen": "Damla sulama suyu az ve doğrudan köke verdiği için kuraklıktan daha az etkilenmiştir.",
      "puan": 6
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kağnı 30'dan 45'e arttı; at 15'ten 10'a azaldı.; b) Örnek: Kar yağışı arttıkça daha çok yük taşıyan kağnılara yönelinmiştir.",
+   "beklenen": "a) Damla sulamalı tarla 20 tondan 18 tona, salma sulamalı tarla 19 tondan 9 tona düşmüştür.; b) Damla sulama suyu az ve doğrudan köke verdiği için kuraklıktan daha az etkilenmiştir.",
    "puanlama_anahtari": {
     "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her değişim 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
+    "kismi": "a 6 (her tarla 3); b 6 puan.",
+    "sifir": "Grafik yorumlanamamış."
    },
    "surum": 1,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: belgeselde 1. ve 2. haftada kağnıyla ve atla taşınan sandık sayısı: kağnı 1. hafta 30, kağnı 2. hafta 45, at 1. hafta 15, at 2. hafta 10.",
+    "tarif": "Gruplu sütun grafik: buğday (ton): 2022 damla 20, salma 19; 2023 damla 18, salma 9.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "matplotlib (kod)"
    },
    "kod": "T6_D9_OYSS_03",
    "ogrenme_ciktisi": "T.D.6.9. Dinlediğini/izlediğini kendi içinde karşılaştırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğini kendi içinde karşılaştırma",
    "no": 3,
-   "gorsel": "gorseller/T6_D9_G01.png"
+   "gorsel": "gorseller/T6_D9_OYSS_03.png"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +136,40 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dinlenen bir şiirin numaralı iki kıtasındaki duygular yüz ifadeleriyle çizelgeye dökülmüştür. 1. kıtadaki yüzler soldan sağa üzgün, kaygılı ve kararlı; 2. kıtadakiler kararlı, umutlu ve coşkuludur.",
+   "kok": "Bir şiiri dinleyen Tuna, her kıtadaki duygu bildiren sözcükleri ve olayları tabloya not etmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki kıtadaki duyguları karşılaştırarak değişimi yazınız.",
-     "beklenen": "1. kıta: üzüntü, kaygı, kararlılık → 2. kıta: kararlılık, umut, coşku; duygu olumsuzdan olumluya değişmiştir.",
-     "puan": 5
+     "kok": "Üç kıtadaki duyguları karşılaştırarak değişimi yazınız.",
+     "beklenen": "1. kıta: korku, ürperme → 2. kıta: güven aramak → 3. kıta: cesaret ve sevinç; duygu korkudan sevince değişmiştir.",
+     "puan": 6
     },
     {
      "label": "b",
-     "kok": "İki kıtada değişmeyen duyguyu ve bunun şiirin iletisine katkısını yazınız.",
-     "beklenen": "Kararlılık; zorlukta da umutta da mücadele sürmektedir.",
+     "kok": "Duygudaki değişime yol açan olayı tablodan bularak yazınız.",
+     "beklenen": "2. kıtada babanın elini tutup birlikte yürümeleri",
      "puan": 6
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1. kıta: üzüntü, kaygı, kararlılık → 2. kıta: kararlılık, umut, coşku; duygu olumsuzdan olumluya değişmiştir.; b) Kararlılık; zorlukta da umutta da mücadele sürmektedir.",
+   "beklenen": "a) 1. kıta: korku, ürperme → 2. kıta: güven aramak → 3. kıta: cesaret ve sevinç; duygu korkudan sevince değişmiştir.; b) 2. kıtada babanın elini tutup birlikte yürümeleri",
    "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b'de duygu 2, katkı 4 puan.",
-    "sifir": "Karşılaştırma yapılamamış."
+    "tam": "a ve b doğru: 12 puan.",
+    "kismi": "a 6; b 6 puan.",
+    "sifir": "Değişim belirlenememiş."
    },
    "surum": 1,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Duygu çizelgesi: üst satırda üzgün, kaygılı, kararlı yüz; alt satırda kararlı, gülümseyen, coşkulu yüz; aralarında aşağı doğru ok.",
+    "tur": "grafik",
+    "tarif": "Tablo: 1. kıta: karanlık orman yolu; korkuyordum, titredim; 2. kıta: babam elimi tuttu; sustum, yürüdük; 3. kıta: köyün ışıkları göründü; korkum geçti, güldüm.",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "matplotlib (kod)"
    },
    "kod": "T6_D9_OYSS_04",
    "ogrenme_ciktisi": "T.D.6.9. Dinlediğini/izlediğini kendi içinde karşılaştırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğini kendi içinde karşılaştırma",
    "no": 4,
-   "gorsel": "gorseller/T6_D9_V05.png"
+   "gorsel": "gorseller/T6_D9_OYSS_04.png"
   },
   {
    "tur": "açık uçlu",

@@ -61,32 +61,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sosyal bilgiler dersinde üç ülkenin doğasını ve kültürünü simgelerle gösteren bir bilgi grafiği incelenmiştir.\n\n<b>Bu bilgi grafiğinden aşağıdaki yargılardan hangisine ulaşılabilir?</b>",
+   "kok": "Sosyal bilgiler dersinde Türkiye'nin üç farklı yöresindeki geleneksel evleri tanıtan bir bilgi grafiği incelenmiştir.\n\n<b>Bu bilgi grafiğinden aşağıdaki yargılardan hangisine ulaşılabilir?</b>",
    "secenekler": [
-    "Ülkelerin hepsinde kar yağmaz.",
-    "Üç ülkenin de iklimi aynıdır.",
-    "Bütün ülkelerde ulaşım yalnızca gemiyle yapılır.",
-    "Ülkelerin iklimi ve doğası, insanların yaşayışını ve simgelerini etkiler."
+    "Üç yörede de evler aynı malzemeyle yapılmıştır.",
+    "Kerpiç evler en çok yağışlı ve ormanlık yerlerde yapılır.",
+    "Kubbeli çatılar yağmur suyunun kolay akması için yapılmıştır.",
+    "İnsanlar evlerini yaşadıkları yerin iklimine ve oradaki doğal malzemeye göre yapmıştır."
    ],
    "cevap": "D",
-   "ilke": "Görseldeki ayrıntılardan genel bir yargıya ulaşılır.",
-   "veri": "Sıcak ülkede palmiye ve güneş, soğuk ülkede kar ve kuzey ışıkları vardır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Bilgi grafiğindeki satırlar karşılaştırılarak genel bir yargıya ulaşılır.",
+   "veri": "Yağışlı ve ormanlık Karadeniz'de ahşap ve dik çatı; sıcak, kurak ve ağaçsız Harran'da kerpiç ve kubbe; yumuşak kayalık Kapadokya'da kayaya oyulmuş evler vardır.",
+   "sonuc": "Her yörede ev, iklime ve yerel malzemeye göre biçimlenmiştir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: iklimler farklıdır.",
-    "C": "Aşırı genelleme: gemi yalnız 3. sütundadır.",
-    "A": "Grafik okuma hatası: 3. sütunda kar vardır."
+    "A": "Malzeme sütunu okunmamıştır; ahşap, kerpiç ve kaya farklıdır.",
+    "B": "Kerpiç, tablodaki kurak yöreyle değil yağışlı yöreyle eşleştirilmiştir.",
+    "C": "Dik çatının işlevi kubbeye aktarılmıştır."
    },
    "beceri": "genel yargı",
    "surum": 1,
    "mantik": "K4 çıkarım",
-   "gorsel": "gorseller/T6_O7_V01.png",
+   "gorsel": "gorseller/T6_O7_002.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç sütunlu bilgi grafiği, sütunların üstünde boş ad kutuları; soldan sağa 1. sütun piramit, palmiye, güneş, nehir; 2. sütun yel değirmeni, portakal ağacı, gitar; 3. sütun kuzey ışıkları ve kar tanesi, fiyort, yük gemisi.",
+    "tur": "grafik",
+    "tarif": "Bilgi grafiği tablosu: Karadeniz kırsalı (çok yağışlı, ormanlık; ahşap; dik çatı), Harran (sıcak, kurak, ağaç az; kerpiç; kubbeli çatı, kalın duvar), Kapadokya (yumuşak volkanik kaya; kayaya oyulmuş; yazın serin, kışın ılık).",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.7/T6_O7_V01.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 2,
    "kod": "T6_O7_002",
@@ -405,32 +404,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Coğrafya kulübü, 21 Aralık günü dört şehirdeki gün ışığı sürelerini grafikle göstermiştir.\n\n<b>Kahire'de gün ışığı, Madrid'dekinden kaç saat daha uzundur?</b>",
+   "kok": "Coğrafya kulübü, yaz gün dönümü olan 21 Haziran günü dört şehirde gün ışığının ne kadar sürdüğünü grafikle göstermiştir.\n\n<b>Grafiğe göre 21 Haziran'da Oslo'da gün ışığı, Ankara'dakinden kaç saat daha uzundur?</b>",
    "secenekler": [
-    "1",
-    "0,9",
-    "1,1",
-    "0,1"
+    "3,8",
+    "4,8",
+    "5,2",
+    "33,8"
    ],
    "cevap": "A",
-   "ilke": "İki değerin farkı alınır.",
-   "veri": "10,3 - 9,3 = 1",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Grafikten iki şehrin değerleri okunup farkı alınır.",
+   "veri": "Oslo 18,8 saat; Ankara 15,0 saat.",
+   "sonuc": "18,8−15,0=3,8 saat. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: Kahire ile Ankara farkıdır.",
-    "C": "Karıştırılan kavram: işlem hatasıdır.",
-    "D": "Karıştırılan kavram: Ankara ile Madrid farkıdır."
+    "B": "Oslo ile Kahire karşılaştırılmıştır.",
+    "C": "Tromsø ile Oslo karşılaştırılmıştır.",
+    "D": "Fark yerine toplam alınmıştır."
    },
    "beceri": "grafik hesap",
    "surum": 1,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T6_O7_V05.png",
+   "gorsel": "gorseller/T6_O7_010.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: 21 Aralık'ta gün ışığı süresi (saat): Kahire 10,3; Madrid 9,3; Ankara 9,4; Tromsø 0.",
+    "tur": "grafik",
+    "tarif": "Sütun grafik: 21 Haziran'da gün ışığı süresi (saat): Tromsø 24; Oslo 18,8; Ankara 15,0; Kahire 14,0.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.7/T6_O7_V05.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 10,
    "kod": "T6_O7_010",
@@ -448,7 +446,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Norveç'in kuzeyindeki Tromsø ile üç şehrin 21 Aralık'taki gün ışığı süreleri grafikte karşılaştırılmıştır.\n\nI. Ankara'da gün ışığı, Madrid'dekinden biraz daha uzundur.\nII. Tromsø'da 21 Aralık'ta Güneş hiç doğmaz.\nIII. Dört şehirde de gün ışığı 9 saatten uzundur.\n\n<b>Bu yargılardan hangileri grafikle desteklenir?</b>",
+   "kok": "Mevsimleri karşılaştırmak isteyen Nisa, üç şehrin 21 Haziran ve 21 Aralık günlerindeki gün ışığı sürelerini aynı grafikte göstermiştir.\n\nI. Üç şehirde de 21 Haziran'da gün ışığı, 21 Aralık'takinden uzundur.\nII. İki tarih arasındaki fark en çok Oslo'dadır.\nIII. 21 Aralık'ta gün ışığının en kısa sürdüğü şehir Kahire'dir.\n\n<b>Bu yargılardan hangileri grafikle desteklenir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -456,24 +454,23 @@
     "I, II ve III"
    ],
    "cevap": "A",
-   "ilke": "Yargılar grafik değerleriyle sınanır.",
-   "veri": "9,4 > 9,3 (I doğru). Tromsø 0 saat (II doğru). Tromsø 9'dan kısadır (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "ilke": "Gruplu grafikte her şehrin iki değeri karşılaştırılır, sonra şehirler arasında karşılaştırma yapılır.",
+   "veri": "Ankara 15,0/9,4 (fark 5,6); Oslo 18,8/6,0 (fark 12,8); Kahire 14,0/10,3 (fark 3,7).",
+   "sonuc": "I ve II doğrudur; III yanlıştır çünkü aralıkta en kısa gün ışığı Oslo'dadır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Aşırı genelleme: III yanlıştır.",
-    "D": "Aşırı genelleme: III yanlıştır."
+    "B": "II'deki farklar hesaplanmamıştır.",
+    "C": "III'te en kısa ile en uzun karıştırılmıştır.",
+    "D": "III kontrol edilmemiştir."
    },
    "beceri": "grafik yorumu",
    "surum": 1,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T6_O7_V05.png",
+   "gorsel": "gorseller/T6_O7_011.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: 21 Aralık'ta gün ışığı süresi (saat): Kahire 10,3; Madrid 9,3; Ankara 9,4; Tromsø 0.",
+    "tur": "grafik",
+    "tarif": "Gruplu sütun grafik: gün ışığı (saat), 21 Haziran / 21 Aralık: Ankara 15,0 / 9,4; Oslo 18,8 / 6,0; Kahire 14,0 / 10,3.",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.O.6.7/T6_O7_V05.png"
+    "cizen": "matplotlib/PIL"
    },
    "no": 11,
    "kod": "T6_O7_011",
