@@ -137,6 +137,28 @@ class Tuval:
         self.line([(cx, cy), (cx + r * 0.76 * math.cos(am), cy + r * 0.76 * math.sin(am))], INK, sw=max(2, r * 0.055))
         self.ellipse(cx, cy, r * 0.07, r * 0.07, fill=INK)
 
+    def yuz(self, cx, cy, r, duygu="mutlu"):
+        """Basit yüz ifadesi: mutlu, uzgun, saskin, kizgin, yorgun, heyecanli."""
+        self.ellipse(cx, cy, r, r, fill="#FFD54F", line="#B8860B", sw=max(2, r * 0.06))
+        ey = cy - r * 0.2; ex = r * 0.35; er = r * 0.1
+        if duygu == "yorgun":
+            for sx in (-1, 1): self.line([(cx + sx * ex - er * 1.4, ey), (cx + sx * ex + er * 1.4, ey)], INK, max(2, r * 0.07))
+        else:
+            for sx in (-1, 1): self.ellipse(cx + sx * ex, ey, er, er * (1.5 if duygu in ("saskin", "heyecanli") else 1.2), fill=INK)
+        my = cy + r * 0.38; mw = r * 0.45
+        if duygu in ("mutlu", "heyecanli"):
+            self.d.arc([(cx - mw) * Z, (my - mw * 0.9) * Z, (cx + mw) * Z, (my + mw * 0.5) * Z], 20, 160, fill=INK, width=int(max(3, r * 0.08) * Z))
+            if duygu == "heyecanli": self.poly([(cx - mw * 0.8, my - mw * 0.1), (cx + mw * 0.8, my - mw * 0.1), (cx, my + mw * 0.45)], fill="#C0392B")
+        elif duygu in ("uzgun", "kizgin"):
+            self.d.arc([(cx - mw) * Z, (my - mw * 0.1) * Z, (cx + mw) * Z, (my + mw * 1.1) * Z], 200, 340, fill=INK, width=int(max(3, r * 0.08) * Z))
+            if duygu == "uzgun": self.ellipse(cx + ex + er, ey + r * 0.3, er * 0.7, er * 1.1, fill="#4FA3E0")
+            else:
+                for sx in (-1, 1): self.line([(cx + sx * (ex + er * 1.6), ey - er * 2.4), (cx + sx * (ex - er * 1.2), ey - er * 1.3)], INK, max(3, r * 0.08))
+        elif duygu == "saskin":
+            self.ellipse(cx, my, r * 0.16, r * 0.2, fill=INK)
+        else:
+            self.line([(cx - mw * 0.7, my), (cx + mw * 0.7, my)], INK, max(3, r * 0.08))
+
     def kaydet(self, yol):
         p = yol if yol.endswith(".png") else yol + ".png"
         self.im.resize((self.W, self.H), Image.LANCZOS).save(p, optimize=True)
@@ -258,6 +280,8 @@ def tablo(basliklar, satirlar, W=1600, H=1000, baslik=None, renk=MAVI, sol_gen=N
                 if h in ("✓", "✗"): t.tik(cx, cy, min(30, rh * 0.32), h == "✓")
                 elif isinstance(h, str) and h.startswith("ikon:"):
                     t.ikon(h[5:], cx, cy, min(rh * 0.82, gen[c] * 0.8))
+                elif isinstance(h, str) and h.startswith("yuz:"):
+                    t.yuz(cx, cy, min(rh * 0.4, 70), h[4:])
                 elif isinstance(h, str) and h.startswith("saat:"):
                     sa, dk = map(int, h[5:].split(":")); t.saat(cx, cy, min(rh * 0.42, 60), sa, dk)
                 else:
@@ -395,7 +419,7 @@ def kat_plani(odalar, sutun=4, W=1600, H=1000, baslik=None, koridor="CORRIDOR", 
             dx = x + cw / 2; dy = y + rh if r_ == 0 else y
             t.rect(dx - 40, dy - 5, 80, 10, fill="#FAF7F0")
             if isaret and i in isaret:
-                t.ellipse(x + 40, y + 40, 26, 26, fill=KIRMIZI); t.text(x + 14, y + 14, 52, 52, isaret[i], 30, True, "#FFFFFF", hiza="c")
+                t.rect(x + 12, y + 12, cw - 24, 52, fill=KIRMIZI, r=26); t.text(x + 20, y + 14, cw - 40, 48, isaret[i], 30, True, "#FFFFFF", hiza="c")
         return t.kaydet(yol)
     return fn
 
