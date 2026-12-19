@@ -62,3 +62,16 @@ def sec(harf, dogru, celd):
     for j, (t, g) in zip([k for k in range(4) if k != i], celd):
         s[j] = t; cd["ABCD"[j]] = g
     return dict(secenekler=s, cevap=harf, celdiriciler=cd)
+
+
+def govde(birim, alt, no):
+    """Taban (faz2 öncesi) kökün gövdesi: 'Listen/Look/Read…' ile başlayan ilk satır ve sondaki **soru** atılır."""
+    import re
+    yol = os.path.join(U, birim, alt, "sorular.json")
+    q = {x["no"]: x for x in taban_json(yol)["sorular"]}[no]
+    k = re.sub(r"\n*\*\*[^*]+\*\*\s*$", "", q["kok"]).strip()
+    sat = k.split("\n")
+    if sat and re.match(r"^(Listen|Look|Read)\b", sat[0]):
+        ilk = sat[0]; m = ilk.find('"')
+        sat = ([ilk[m:]] if m > 0 else []) + sat[1:]
+    return "\n".join(sat).strip()
