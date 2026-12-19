@@ -10,7 +10,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde eş küplerle oluşturulmuş bir yapı verilmiştir; havada duran küp yoktur. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Robotik kulübünde Kerem, eş küpleri yapıştırarak bir kule modeli hazırlamış; modelde havada duran küp yok. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Kerem'in modelinde kaç küp vardır?</b>",
    "secenekler": [
     "6",
     "7",
@@ -40,26 +40,26 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki L biçimli yapıya A okunun gösterdiği yönden bakılmaktadır.<br><b>Önden görünümde kaç birim kare bulunur?</b>",
+   "kok": "Ayşe, oyuncak küplerle dört sütunlu bir yapı kurmuş ve yapıyı A okunun gösterdiği yönden fotoğraflayacak.<br><b>Fotoğrafta, yani yapının önden görünümünde kaç birim kare görülür?</b>",
    "secenekler": [
-    "4",
-    "5",
-    "6",
-    "7"
+    "7",
+    "8",
+    "11",
+    "12"
    ],
-   "cevap": "C",
-   "ilke": "Önden görünümde her sütunun en yüksek katı kadar kare görülür.",
-   "veri": "Sütunlar 3, 2, 1 kat: 6 kare.",
-   "sonuc": "6.",
+   "cevap": "B",
+   "ilke": "Önden görünümde her sütunun en yüksek katı kadar kare görülür; arkadaki küpler ayrıca görünmez.",
+   "veri": "Sütunların en yüksek katları soldan sağa 2, 3, 2, 1: 2 + 3 + 2 + 1 = 8 kare.",
+   "sonuc": "8.",
    "celdiriciler": {
-    "D": "Kavram yanılgısı: küp sayısını yazmak.",
-    "B": "Sayma hatası: bir kare eksik saymak.",
-    "A": "Sayma hatası: en üst sırayı atlamak."
+    "A": "Kavram yanılgısı: üstten görünümdeki kare sayısını (7) yazmak.",
+    "C": "Kavram yanılgısı: küp sayısını (11) yazmak; arka sıradaki küpler önden ayrıca görünmez.",
+    "D": "İşlem hatası: sütun sayısını en yüksek katla çarpmak (4 · 3)."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G01.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G41.png",
    "bilesen": "b",
    "no": 2,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -70,27 +70,27 @@
   {
    "mantik": "K3",
    "zorluk": "zor",
-   "kok": "Görseldeki 7 küplük L biçimli yapının önden, sağdan ve üstten görünümleri çizilecektir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Mimarlık atölyesinde Defne, yeşil küplerden basamaklı bir maket yapmış; makette havada duran küp yok. Maketin önden, sağdan ve üstten görünümleri çizilecek; A, B, C okları bu bakış yönlerini gösteriyor.<br><b>Defne'nin maketiyle ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
-    "Üstten görünümde 5 birim kare vardır.",
+    "Üstten görünümde 6 birim kare vardır.",
     "Önden görünüm 3 kat yüksekliğindedir.",
     "Sağdan görünümde 4 birim kare vardır.",
-    "Yapının en yüksek sütununda 3 küp vardır."
+    "Makette 8 küp vardır."
    ],
    "cevap": "A",
-   "ilke": "Üstten görünüm her sütunu bir kare olarak gösterir.",
-   "veri": "Üstten 4 sütun görülür: 4 kare.",
-   "sonuc": "Yanlış olan: 5 kare.",
+   "ilke": "Üstten görünümde zemindeki her dolu yer tek kare olarak görülür.",
+   "veri": "Arka sıra 3, 2, 1; ön sıra 1, –, 1. Üstten 5 kare; önden en yüksek sütun 3 kat; sağdan 1 + 3 = 4 kare; 3 + 2 + 1 + 1 + 1 = 8 küp.",
+   "sonuc": "Üstten görünümde 5 kare vardır; A yanlıştır.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: yüksekliği yanlış okumak.",
-    "C": "Sayma hatası: sağdan görünümü yanlış saymak.",
-    "D": "Görsel okuma hatası: kuleyi yanlış saymak."
+    "B": "Doğru ifade: arka sıranın sol sütunu 3 kattır.",
+    "C": "Doğru ifade: sağdan ön sıra 1, arka sıra 3 kat görünür.",
+    "D": "Doğru ifade: 3 + 2 + 1 + 1 + 1 = 8."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G01.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G42.png",
    "bilesen": "c",
    "no": 3,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -101,7 +101,7 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde 8 eş küpten oluşan bir yapı ve I–IV ile numaralandırılmış dört görünüm verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Yapının önden görünümü hangisidir?</b>",
+   "kok": "Teknoloji ve tasarım dersinde Emir, 8 eş küpten bir yapı kurmuş ve yanına dört görünüm (I–IV) çizmiş. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Çizimlerden hangisi yapının önden görünümüdür?</b>",
    "secenekler": [
     "I",
     "II",
@@ -131,26 +131,26 @@
   {
    "mantik": "K9",
    "zorluk": "orta",
-   "kok": "Görselde 8 eş küpten oluşan yapı verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br>I. Yapıda 8 küp vardır.<br>II. Önden görünümün üst sırasının ortası boştur.<br>III. Sağdan görünüm 2 × 2'lik bir karedir.<br><b>Doğruysa D, yanlışsa Y yazıldığında sıralama hangisi olur?</b>",
+   "kok": "Zeynep'in turuncu küplerden kurduğu yapı için üç not yazılmış (A önden, B sağdan, C üstten bakış):<br>I. Yapıda 7 küp vardır.<br>II. Önden görünümün üst sırasında sağdaki yer boştur.<br>III. Sağdan görünüm 2 × 2'lik bir karedir.<br><b>Notlar doğruysa D, yanlışsa Y ile işaretlenirse sıralama hangisi olur?</b>",
    "secenekler": [
     "D, D, Y",
     "D, Y, D",
     "Y, D, D",
     "D, D, D"
    ],
-   "cevap": "D",
-   "ilke": "Her yönden görünüm sütun yükseklikleriyle belirlenir.",
-   "veri": "Sağdan: önde ve arkada 2'şer kat.",
-   "sonuc": "D, D, D.",
+   "cevap": "A",
+   "ilke": "Sağdan görünümde ön sıra solda, arka sıra sağda; her sıranın en yüksek sütunu kadar kare görülür.",
+   "veri": "Arka sıra 2, 2, 1; ön sıra 1, 1, –: 7 küp (I doğru). Önden sütunlar 2, 2, 1: üst sırada sağ yer boş (II doğru). Sağdan sütunlar 1 ve 2: 3 kare, 2 × 2 değil (III yanlış).",
+   "sonuc": "D, D, Y.",
    "celdiriciler": {
-    "A": "Eksik adım: III'ü denetlememek.",
-    "B": "Görsel okuma hatası: ortadaki boşluğu görmemek.",
-    "C": "Sayma hatası: küp sayısını yanlış bulmak."
+    "B": "Önden görünümde sağ üstü dolu sanıp sağdan görünümü kare kabul etmek.",
+    "C": "Küp sayısını yanlış sayıp sağdan görünümü 2 × 2 sanmak.",
+    "D": "Sağdan bakışta ön sıranın 1 kat olduğunu gözden kaçırmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G02.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G43.png",
    "bilesen": "b",
    "no": 5,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -161,7 +161,7 @@
   {
    "mantik": "K1",
    "zorluk": "orta",
-   "kok": "Görselde 1 ve 2 numaralı iki yapı verilmiştir. Yapılara, sol alttaki yüzlerinin bulunduğu yönden (önden) bakılmaktadır.<br>I. İki yapının önden görünümleri aynıdır.<br>II. İki yapıdaki küp sayıları eşittir.<br>III. İki yapının üstten görünümleri farklıdır.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Ela, iki ayrı küp yapısını (1 ve 2) yan yana koymuş ve ikisine de sol alttaki yüzlerin bulunduğu yönden, yani önden bakıyor.<br>I. İki yapının önden görünümleri aynıdır.<br>II. İki yapıdaki küp sayıları eşittir.<br>III. İki yapının üstten görünümleri farklıdır.<br><b>Ela'nın karşılaştırmalarından hangileri doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -191,26 +191,26 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki 2 numaralı yeşil yapıya C okunun yönünden, yani üstten bakılmaktadır.<br><b>Bu yapının üstten görünümünde kaç birim kare vardır?</b>",
+   "kok": "Batu'nun mor küplerden kurduğu yapıda havada duran küp yok. Yapıya C okunun yönünden, tam yukarıdan bakılıyor.<br><b>Üstten görünümde kaç birim kare vardır?</b>",
    "secenekler": [
-    "3",
-    "4",
     "5",
-    "6"
+    "6",
+    "7",
+    "8"
    ],
-   "cevap": "C",
-   "ilke": "Üst üste duran küpler üstten tek kare görülür.",
-   "veri": "Bir sırada 3, diğer sırada 2 yer: 5.",
-   "sonuc": "5.",
+   "cevap": "B",
+   "ilke": "Üstten görünümde her sütun, yüksekliği ne olursa olsun tek kare olarak görülür.",
+   "veri": "Arka sırada 2, orta sırada 3, ön sırada 1 dolu yer: 6 kare.",
+   "sonuc": "6.",
    "celdiriciler": {
-    "D": "Kavram yanılgısı: küp sayısını yazmak.",
-    "B": "Sayma hatası: bir sırayı eksik saymak.",
-    "A": "Kavram yanılgısı: tek sırayı saymak."
+    "A": "Sayma hatası: bir yeri atlamak.",
+    "C": "Sayma hatası: iki katlı bir sütunu iki kare saymak.",
+    "D": "Kavram yanılgısı: küp sayısını (8) yazmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G03.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G44.png",
    "bilesen": "b",
    "no": 7,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -221,7 +221,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde bir yapının üstten görünümü verilmiş ve her kareye o sütundaki küp sayısı yazılmıştır. A oku önden bakış yönünü gösterir.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Bir lego tasarım yarışmasında her takım, yapısının kat planını teslim ediyor. Plandaki her sayı o yerde üst üste duran küp sayısını, A oku önden bakışı gösteriyor.<br><b>Bu planla kurulan yapıda kaç küp vardır?</b>",
    "secenekler": [
     "7",
     "9",
@@ -251,26 +251,26 @@
   {
    "mantik": "K2",
    "zorluk": "kolay",
-   "kok": "Görselde bir yapının sayılı üstten görünümü (kat planı) verilmiştir. Yapıya A okunun yönünden bakılmaktadır.<br><b>Önden görünümde soldan sağa sütunların kat sayıları hangisidir?</b>",
+   "kok": "Yağmur, ahşap küplerle kurduğu yapının kat planını defterine çizmiş; plandaki sayılar her yerdeki küp sayısıdır. Yapıya A okunun yönünden bakılacak.<br><b>Önden görünümde soldan sağa sütunlar kaçar katlı görünür?</b>",
    "secenekler": [
-    "3, 1, 1",
-    "3, 2, 1",
-    "1, 2, 3",
-    "6, 3, 2"
+    "2, 3, 2",
+    "5, 6, 3",
+    "2, 2, 1",
+    "1, 3, 2"
    ],
-   "cevap": "B",
-   "ilke": "Önden görünümde her sütunda o sütundaki en büyük sayı kadar kat görülür.",
-   "veri": "Sol sütun en çok 3, orta 2, sağ 1.",
-   "sonuc": "3, 2, 1.",
+   "cevap": "A",
+   "ilke": "Önden görünümde her sütundaki en büyük sayı kadar kat görülür.",
+   "veri": "Sol sütun 1, 2, 2 → 2; orta sütun 3, 1, 2 → 3; sağ sütun 2, –, 1 → 2.",
+   "sonuc": "2, 3, 2.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: yalnız ön satırı okumak.",
-    "C": "Kavram yanılgısı: sağdan bakmış gibi okumak.",
-    "D": "Kavram yanılgısı: sayıları toplamak."
+    "B": "İşlem hatası: sütundaki sayıları toplamak.",
+    "C": "Kavram yanılgısı: yalnız ön sıradaki sayıları almak.",
+    "D": "Kavram yanılgısı: yalnız arka sıradaki sayıları almak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G04.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G45.png",
    "bilesen": "b",
    "no": 9,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -281,26 +281,26 @@
   {
    "mantik": "K5",
    "zorluk": "zor",
-   "kok": "Görselde bir yapının sayılı üstten görünümü verilmiştir; A oku önden bakışı gösterir.<br><b>Önden görünümdeki birim kare sayısı ile sağdan görünümdeki birim kare sayısı aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "kok": "Bir oyuncakçı, vitrine koyacağı küp yapının kat planını hazırlamış. A oku önden, B oku sağdan bakışı gösteriyor.<br><b>Önden ve sağdan görünümlerdeki birim kare sayıları hangi seçenekte birlikte doğru verilmiştir?</b>",
    "secenekler": [
-    "Önden: 6 · Sağdan: 6",
-    "Önden: 11 · Sağdan: 11",
-    "Önden: 6 · Sağdan: 5",
-    "Önden: 5 · Sağdan: 6"
+    "Önden: 7 · Sağdan: 5",
+    "Önden: 9 · Sağdan: 9",
+    "Önden: 5 · Sağdan: 7",
+    "Önden: 7 · Sağdan: 6"
    ],
    "cevap": "A",
-   "ilke": "Her görünümde sütun ya da satırdaki en büyük sayı alınır.",
-   "veri": "Önden 3 + 2 + 1; sağdan satırların en büyükleri 3 + 2 + 1.",
-   "sonuc": "6 ve 6.",
+   "ilke": "Önden görünümde her sütunun, sağdan görünümde her sıranın en büyük sayısı kadar kare görülür.",
+   "veri": "Önden sütunlar 2, 2, 3 → 7 kare. Sağdan: ön sıranın en büyüğü 2, arka sıranın en büyüğü 3 → 5 kare.",
+   "sonuc": "Önden 7, sağdan 5.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: küp sayısını yazmak.",
-    "C": "İşlem hatası: bir satırı eksik almak.",
-    "D": "İşlem hatası: bir sütunu eksik almak."
+    "B": "Kavram yanılgısı: iki görünüme de küp sayısını (9) yazmak.",
+    "C": "Karıştırma: önden ve sağdan sayılarını yer değiştirmek.",
+    "D": "Sayma hatası: sağdan görünümde bir kare fazla saymak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G04.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G46.png",
    "bilesen": "c",
    "no": 10,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -311,7 +311,7 @@
   {
    "mantik": "K4",
    "zorluk": "zor",
-   "kok": "Görselde bir yapının önden (A), sağdan (B) ve üstten (C) görünümleri verilmiştir.<br><b>Bu üç görünüme sahip yapı kaç küpten oluşur?</b>",
+   "kok": "Bir bilmece kartında yalnız bir yapının önden (A), sağdan (B) ve üstten (C) görünümleri çizilmiş; yapının kendisi gösterilmemiş.<br><b>Bu üç görünüme uyan yapı kaç küpten oluşur?</b>",
    "secenekler": [
     "5",
     "6",
@@ -341,27 +341,27 @@
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Görselde bir yapının önden (A), sağdan (B) ve üstten (C) görünümleri verilmiştir. Ufuk, görünümlere bakarak yapının 6 küpten oluştuğunu söylemiştir.<br><b>Ufuk'un hatası aşağıdakilerden hangisidir?</b>",
+   "kok": "Ufuk, önden (A), sağdan (B) ve üstten (C) görünümleri verilen bir yapının kaç küpten oluştuğunu bulmaya çalışıyor; üstten görünümde alttaki satır ön sıradır. Ufuk, yapının 5 küpten oluştuğunu söylüyor.<br><b>Ufuk'un yanılgısı ve doğru sonuç hangi seçenekte verilmiştir?</b>",
    "secenekler": [
     "Önden görünümde 4 kare olduğundan yapı 4 küptür.",
-    "Üstten görünümde 5 kare olduğundan yapı 5 küptür.",
-    "Üç görünümdeki kareler toplanmalıdır; yapı 13 küptür.",
-    "Sağdan görünüm hem ön hem arka sırada 2 kat olduğunu gösterir; sol sütundaki iki yerin ikisi de 2 katlı olmalıdır ve yapı 7 küptür."
+    "Üstten görünümde 4 kare olduğundan yapı 4 küptür.",
+    "Üç görünümdeki kareler toplanmalıdır; yapı 12 küptür.",
+    "Sağdan görünüm hem ön hem arka sıranın 2 katlı olduğunu gösterir; sol sütundaki iki yerin ikisi de 2 katlı olmalıdır ve yapı 6 küptür."
    ],
    "cevap": "D",
-   "ilke": "Görünümler birlikte yorumlanmalıdır.",
-   "veri": "Sol iki yer 2'şer kat: 4 + 3 = 7.",
-   "sonuc": "7 küp.",
+   "ilke": "Üstten görünüm yerleri, önden ve sağdan görünümler bu yerlerin yüksekliklerini belirler.",
+   "veri": "Ön sırada yalnız sol yer dolu ve sağdan bakışta ön sıra 2 kat → bu yer 2. Arka sıranın orta ve sağ yerleri önden 1 kat → 1'er. Arka sıra sağdan 2 kat, orta ve sağ yer 1 olduğundan arka sol yer 2. 2 + 2 + 1 + 1 = 6.",
+   "sonuc": "6 küp; D.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: önden görünümü küp sayısı sanmak.",
-    "B": "Kavram yanılgısı: üstten görünümü küp sayısı sanmak.",
-    "C": "Kavram yanılgısı: görünümleri toplamak."
+    "A": "Kavram yanılgısı: önden görünümdeki kareleri küp sayısı sanmak.",
+    "B": "Kavram yanılgısı: üstten görünümdeki kareleri küp sayısı sanmak.",
+    "C": "İşlem hatası: üç görünümdeki kareleri toplamak (4 + 4 + 4)."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G05.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G47.png",
    "bilesen": "c",
    "no": 12,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -372,7 +372,7 @@
   {
    "mantik": "K2",
    "zorluk": "zor",
-   "kok": "Görseldeki yapıda bir küp kırmızıdır. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Kırmızı küp yapıdan çıkarılırsa hangi görünüm değişir?</b>",
+   "kok": "Bir yapıdaki kırmızı küp, tasarımı değiştirmek için yerinden alınacak. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Kırmızı küp alındığında hangi görünüm değişir?</b>",
    "secenekler": [
     "Yalnız önden",
     "Yalnız sağdan",
@@ -402,26 +402,26 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki 8 küplük yapıdan kırmızı küp çıkarılmıştır.<br><b>Yapıda kaç küp kalır?</b>",
+   "kok": "Selin'in kurduğu yapıda havada duran küp yok. Selin, yapıdaki kırmızı küplerin hepsini çıkarıyor ve yerlerine başka küp koymuyor.<br><b>Kırmızı küpler çıkarıldığında yapıda kaç küp kalır?</b>",
    "secenekler": [
-    "6",
     "7",
     "8",
-    "9"
+    "9",
+    "10"
    ],
    "cevap": "B",
-   "ilke": "Bir küp çıkarılırsa küp sayısı 1 azalır.",
-   "veri": "8 − 1 = 7.",
-   "sonuc": "7.",
+   "ilke": "Küp sayısı, çıkarılan küp sayısı kadar azalır.",
+   "veri": "Arka sıra 2, 2, 2; ön sıra 1, 2, 1 → 10 küp. 2 kırmızı küp çıkınca 10 − 2 = 8.",
+   "sonuc": "8.",
    "celdiriciler": {
-    "C": "Kavram yanılgısı: çıkarmayı yok saymak.",
-    "A": "İşlem hatası: 2 çıkarmak.",
-    "D": "İşlem hatası: eklemek."
+    "A": "Sayma hatası: yapıdaki küpleri 9 sayıp 2 çıkarmak.",
+    "C": "Sayma hatası: kırmızı küplerden yalnız birini görmek.",
+    "D": "Okuma hatası: hiçbir küpü çıkarmamak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G06.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G48.png",
    "bilesen": "a",
    "no": 14,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -432,7 +432,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde izometrik kâğıda çizilmiş, eş küplerden oluşan bir yapı verilmiştir.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Matematik defterindeki izometrik kâğıda Burak, eş küplerden oluşan bir yapı çizmiş.<br><b>Burak'ın çizdiği yapıda kaç küp vardır?</b>",
    "secenekler": [
     "4",
     "5",
@@ -462,26 +462,26 @@
   {
    "mantik": "K5",
    "zorluk": "orta",
-   "kok": "Görselde izometrik kâğıda çizilmiş 6 küplük bir yapı verilmiştir. Önden bakış, yapının sol alttaki yüzlerinin bulunduğu yöndendir.<br><b>Önden görünümdeki ve üstten görünümdeki birim kare sayıları aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "kok": "Ceren, sarı küplerden oluşan yapısını izometrik kâğıda çizmiş; havada duran küp yok ve önden bakış sol alttaki yüzlerin bulunduğu yönden.<br><b>Önden ve üstten görünümlerdeki birim kare sayıları hangi seçenekte birlikte doğru verilmiştir?</b>",
    "secenekler": [
-    "Önden: 4 · Üstten: 5",
-    "Önden: 5 · Üstten: 4",
-    "Önden: 4 · Üstten: 6",
-    "Önden: 6 · Üstten: 5"
+    "Önden: 5 · Üstten: 5",
+    "Önden: 7 · Üstten: 5",
+    "Önden: 5 · Üstten: 7",
+    "Önden: 4 · Üstten: 5"
    ],
    "cevap": "A",
-   "ilke": "Önden görünüm sütun yüksekliklerini, üstten görünüm dolu yerleri gösterir.",
-   "veri": "Önden: alt sırada 3, üstte 1; üstten: 5 yer.",
-   "sonuc": "4 ve 5.",
+   "ilke": "Önden görünüm her sütunun en yüksek katını, üstten görünüm zemindeki dolu yerleri gösterir.",
+   "veri": "Sütunlar soldan sağa en çok 2, 1, 2 kat → önden 5 kare. Zeminde arka sırada 3, ortada 1, önde 1 yer → üstten 5 kare.",
+   "sonuc": "Önden 5, üstten 5.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: iki sayıyı ters yazmak.",
-    "C": "Kavram yanılgısı: üstten küp sayısını yazmak.",
-    "D": "Kavram yanılgısı: önden küp sayısını yazmak."
+    "B": "Kavram yanılgısı: önden görünüme küp sayısını (7) yazmak.",
+    "C": "Kavram yanılgısı: üstten görünüme küp sayısını yazmak.",
+    "D": "Sayma hatası: önden görünümde bir kareyi eksik saymak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G07.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G49.png",
    "bilesen": "b",
    "no": 16,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -492,7 +492,7 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görselde basamak biçiminde, eş küplerden oluşan bir yapı verilmiştir. Yapıda boşluk yoktur.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Bir okul sahnesi için küp biçimli tahta bloklardan basamak yapılmış; basamaklarda boşluk yok.<br><b>Basamakları oluşturan blok sayısı kaçtır?</b>",
    "secenekler": [
     "6",
     "9",
@@ -522,26 +522,26 @@
   {
    "mantik": "K1",
    "zorluk": "zor",
-   "kok": "Görseldeki basamak biçimli yapıda boşluk yoktur. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br>I. Önden görünüm basamak biçimindedir.<br>II. Sağdan görünüm 2 sütun genişliğinde ve 3 kat yüksekliğindedir.<br>III. Üstten görünümde 6 birim kare vardır.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Bir parktaki oturma alanı, eş küp biçimli beton bloklardan üç sıra hâlinde basamak şeklinde yapılmış; bloklarda boşluk yok. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br>I. Önden görünüm basamak biçimindedir.<br>II. Sağdan görünüm 3 sütun genişliğinde ve 3 kat yüksekliğindedir.<br>III. Üstten görünümde 6 birim kare vardır.<br><b>Oturma alanıyla ilgili bu yargılardan hangileri doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız II",
     "I ve II",
     "I, II ve III"
    ],
-   "cevap": "D",
-   "ilke": "Sağdan bakıldığında en yüksek basamak her iki sırayı da kapatır.",
-   "veri": "Üçü de doğru.",
-   "sonuc": "I, II ve III.",
+   "cevap": "C",
+   "ilke": "Bir görünüm, o yönden bakıldığında her sütunun en yüksek katını gösterir.",
+   "veri": "Önden sütunlar 1, 2, 3: basamak (I doğru). Sağdan üç sıranın her biri 3 kat: 3 × 3 kare (II doğru). Üstten 3 × 3 = 9 kare (III yanlış).",
+   "sonuc": "I ve II.",
    "celdiriciler": {
-    "A": "Eksik adım: II ve III'ü denetlememek.",
-    "B": "Eksik adım: III'ü denetlememek.",
-    "C": "Eksik adım: II'yi denetlememek."
+    "A": "Sağdan görünümün de basamak biçiminde olduğunu sanmak.",
+    "B": "Önden görünümü kare sanmak.",
+    "D": "Üstten görünümde yalnız iki sırayı saymak."
    },
    "kok_tipi": "öncüllü",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G08.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G50.png",
    "bilesen": "c",
    "no": 18,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -552,7 +552,7 @@
   {
    "mantik": "K2",
    "zorluk": "kolay",
-   "kok": "Görselde soldaki yapı ve bu yapı 90° döndürüldükten sonraki hâli verilmiştir.<br><b>İki çizimle ilgili aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Masadaki bir yapı 90° döndürülüyor; soldaki çizim dönmeden önceki, sağdaki çizim döndükten sonraki hâli gösteriyor.<br><b>İki çizimle ilgili aşağıdakilerden hangisi doğrudur?</b>",
    "secenekler": [
     "İkinci çizim farklı bir yapıdır; küp sayısı daha fazladır.",
     "İkinci çizimde bir küp eksiktir.",
@@ -583,26 +583,26 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görselde bir yapı ve bu yapının 90° döndürülmüş hâli verilmiştir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Eda, yeşil küplerden kurduğu yapıyı bir döner tablanın üzerine koymuş. A oku önden, B oku sağdan bakışı gösteriyor. Eda tablayı, üstten bakıldığında saat yönünde 90° çeviriyor ve yapıya yine A yönünden bakıyor. Altta dört görünüm (I–IV) çizilmiş.<br><b>Tabla döndükten sonra Eda'nın A yönünden gördüğü görünüm hangisidir?</b>",
    "secenekler": [
-    "Döndürme sonrası yapıdaki küp sayısı değişmiştir.",
-    "Döndürme sonrası yapının aynı yönden görünümü değişebilir.",
-    "İki çizimdeki yapılar eştir.",
-    "Yapının en yüksek sütunu döndürmeden sonra da 2 katlıdır."
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
    "cevap": "A",
-   "ilke": "Döndürme küp sayısını korur.",
-   "veri": "6 küp korunur.",
-   "sonuc": "Yanlış olan: küp sayısı değişti.",
+   "ilke": "Üstten bakıldığında saat yönünde 90° dönen yapının sağ yüzü öne gelir; yeni önden görünüm, eski sağdan görünümdür.",
+   "veri": "Eski sağdan görünüm: ön sıra 3 kat solda, arka sıra 1 kat sağda (I). II bunun ayna görüntüsü (soldan görünüm), III eski önden görünüm, IV üstten görünümdür.",
+   "sonuc": "I.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: görünümün hiç değişmeyeceğini sanmak.",
-    "C": "Kavram yanılgısı: eşliği reddetmek.",
-    "D": "Görsel okuma hatası."
+    "B": "Dönme yönünü ters alıp soldan görünümü seçmek.",
+    "C": "Dönmenin görünümü değiştirmediğini sanmak.",
+    "D": "Bakış yönünü karıştırıp üstten görünümü seçmek."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G09.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G51.png",
    "bilesen": "a",
    "no": 20,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -613,7 +613,7 @@
   {
    "mantik": "K4",
    "zorluk": "zor",
-   "kok": "Görselde bir yapının önden (A) ve üstten (C) görünümleri verilmiştir. Üstten görünümde alttaki satır ön sıradır.<br><b>Bu yapı en az kaç küpten oluşur?</b>",
+   "kok": "Bir mimar, kuracağı küp yapının yalnız önden (A) ve üstten (C) görünümlerini çizmiş; üstten görünümde alttaki satır ön sıradır.<br><b>Bu çizimlere uyan bir yapı en az kaç küpten oluşur?</b>",
    "secenekler": [
     "5",
     "6",
@@ -643,26 +643,26 @@
   {
    "mantik": "K5",
    "zorluk": "zor",
-   "kok": "Bir öğrenci, görseldeki önden (A) ve üstten (C) görünümlere uyan yapıları kuracaktır. Üstten görünümde alttaki satır ön sıradır.<br><b>Bu görünümlere sahip bir yapıdaki en az ve en çok küp sayıları aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "kok": "Barış'ın kuracağı yapı için önden (A) ve üstten (C) görünümler veriliyor; üstten görünümde alttaki satır ön sıradır. Barış, bu görünümlere uyan farklı yapılar kurmayı deniyor.<br><b>Barış'ın kurabileceği yapılardaki en az ve en çok küp sayıları hangi seçenekte birlikte doğru verilmiştir?</b>",
    "secenekler": [
-    "En az 7 · En çok 9",
-    "En az 5 · En çok 9",
-    "En az 7 · En çok 11",
-    "En az 6 · En çok 8"
+    "En az 8 · En çok 11",
+    "En az 5 · En çok 11",
+    "En az 8 · En çok 13",
+    "En az 6 · En çok 9"
    ],
    "cevap": "A",
-   "ilke": "En çok: soldaki iki yer 3'er kat, diğerleri 1'er; en az: soldan yalnız biri 3 kat.",
-   "veri": "En az 7, en çok 9.",
-   "sonuc": "7 ve 9.",
+   "ilke": "En az sayıda her sütunun yalnız bir yeri en yüksek kata çıkar, diğer yerler 1 küptür; en çok sayıda her yer sütunun en yüksek katı kadardır.",
+   "veri": "Sol sütunda yalnız arka yer: 1. Orta sütunda iki yer, en yüksek 3: en az 3 + 1, en çok 3 + 3. Sağ sütunda iki yer, en yüksek 2: en az 2 + 1, en çok 2 + 2. En az 1 + 4 + 3 = 8; en çok 1 + 6 + 4 = 11.",
+   "sonuc": "En az 8, en çok 11.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: en azı üstten kare sayısı sanmak.",
-    "C": "İşlem hatası: her yeri 3 kat almak.",
-    "D": "İşlem hatası."
+    "B": "Kavram yanılgısı: en az sayı için üstten görünümdeki kareleri (5) saymak.",
+    "C": "Sayma hatası: en çok sayıda sol sütuna da iki yer koymak.",
+    "D": "Kavram yanılgısı: önden görünümdeki kareleri (6) en az sayı sanmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G10.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G52.png",
    "bilesen": "c",
    "no": 22,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -673,7 +673,7 @@
   {
    "mantik": "K2",
    "zorluk": "zor",
-   "kok": "Görselde renkli eş küplerden oluşan bir yapı verilmiştir; renk belirtilmeyen küpler mavidir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Yapının önden görünümünün alt sırasında soldan sağa renkler hangisidir?</b>",
+   "kok": "Bir sanat atölyesinde renkli eş küplerle bir yapı kurulmuş; rengi belirtilmeyen küpler mavi. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Yapının önden görünümünün alt sırasında soldan sağa renkler nasıldır?</b>",
    "secenekler": [
     "Kırmızı, mavi, yeşil",
     "Turuncu, yeşil, yeşil",
@@ -703,26 +703,26 @@
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görseldeki renkli yapının önden görünümü çiziliyor.<br>\"Önden görünümün üst sırasında soldan sağa ___ ve ___ renkli iki kare bulunur; sağdaki yer boştur.\"<br><b>Boşluklara sırasıyla aşağıdakilerden hangisi gelmelidir?</b>",
+   "kok": "Duru, renkli küplerden kurduğu yapının A okunun yönünden görünümünü boyayacak; rengi belirtilmeyen küpler mavi.<br>\"Önden görünümün üst sırasında soldan sağa ___, ___ ve ___ renkli üç kare bulunur.\"<br><b>Boşluklara sırasıyla hangi renkler gelmelidir?</b>",
    "secenekler": [
-    "kırmızı · turuncu",
-    "turuncu · kırmızı",
-    "kırmızı · yeşil",
-    "mavi · turuncu"
+    "yeşil · kırmızı · turuncu",
+    "kırmızı · yeşil · turuncu",
+    "yeşil · mavi · turuncu",
+    "turuncu · kırmızı · yeşil"
    ],
    "cevap": "A",
-   "ilke": "Önden görünümde en öndeki küpün rengi görülür.",
-   "veri": "Üst sırada önde kırmızı, onun sağında turuncu küp.",
-   "sonuc": "kırmızı, turuncu.",
+   "ilke": "Önden görünümde her karede, o hizadaki en öndeki küpün rengi görülür.",
+   "veri": "Sol sütunda üstte öndeki yeşil küp; orta ve sağ sütunda ön sıra tek katlı olduğundan arka sıranın üstündeki kırmızı ve turuncu küpler görülür.",
+   "sonuc": "yeşil, kırmızı, turuncu.",
    "celdiriciler": {
-    "B": "Görsel okuma hatası: sırayı ters okumak.",
-    "C": "Görsel okuma hatası: alt sıradan renk almak.",
-    "D": "Kavram yanılgısı: arkadaki küpün rengini almak."
+    "B": "Sol ve orta sütunun renklerini karıştırmak.",
+    "C": "Orta sütunda alt sıradaki mavi küpü üst sıraya yazmak.",
+    "D": "Görünümü arkadan bakılmış gibi ters sırada yazmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G11.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G53.png",
    "bilesen": "b",
    "no": 24,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -733,7 +733,7 @@
   {
    "mantik": "K2",
    "zorluk": "kolay",
-   "kok": "Görselde bir yapının sayılı üstten görünümü ve I, II ile gösterilen iki görünüm verilmiştir. A oku önden bakışı gösterir.<br><b>Yapının önden görünümü hangisidir?</b>",
+   "kok": "Gökay, bir yapının kat planına bakarak iki önden görünüm (I ve II) önermiş; A oku önden bakışı gösteriyor.<br><b>Önerilen görünümlerden hangisi doğrudur?</b>",
    "secenekler": [
     "II",
     "I",
@@ -763,26 +763,26 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde bir yapının sayılı üstten görünümü verilmiştir.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Bir maket atölyesinde çocuklar, kat planı verilen bir yapıyı küplerle kuracak. Plandaki her sayı o yerde üst üste konacak küp sayısını gösteriyor.<br><b>Yapıyı kurmak için kaç küp gerekir?</b>",
    "secenekler": [
-    "3",
-    "5",
+    "6",
     "9",
-    "10"
+    "11",
+    "12"
    ],
    "cevap": "C",
-   "ilke": "Sayıların toplamı küp sayısıdır.",
-   "veri": "2 + 3 + 1 + 1 + 2 = 9.",
-   "sonuc": "9.",
+   "ilke": "Kat planındaki sayıların toplamı yapıdaki küp sayısını verir.",
+   "veri": "3 + 2 + 1 + 2 + 1 + 2 = 11.",
+   "sonuc": "11.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: dolu kare sayısı.",
-    "A": "Kavram yanılgısı: en büyük sayıyı almak.",
-    "D": "İşlem hatası."
+    "A": "Kavram yanılgısı: dolu kareleri (6) saymak.",
+    "B": "Kavram yanılgısı: planın kare sayısını (3 × 3) almak.",
+    "D": "İşlem hatası: toplamı 1 fazla bulmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G12.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G54.png",
    "bilesen": "a",
    "no": 26,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -793,7 +793,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde izometrik kâğıda çizilmiş 4 küplük mor yapıya, kesikli çizgilerle gösterilen bir küp eklenecektir.<br><b>Eklemeden sonra yapıda kaç küp olur?</b>",
+   "kok": "İzometrik kâğıda çizilmiş 4 küplük mor yapıya, kesikli çizgilerle gösterilen yere bir küp daha eklenecek.<br><b>Ekleme yapıldığında yapıda kaç küp olur?</b>",
    "secenekler": [
     "3",
     "4",
@@ -823,7 +823,7 @@
   {
    "mantik": "K9",
    "zorluk": "orta",
-   "kok": "Görseldeki mor yapı, kesikli çizgili küp eklenerek tamamlanacaktır. Önden bakış, sol alttaki yüzlerin bulunduğu yöndendir.<br>I. Tamamlanan yapının önden görünümünün alt sırasında 3 kare olur.<br>II. Tamamlanan yapının üstten görünümünde 4 kare olur.<br>III. Küp eklenince sağdan görünüm değişir.<br><b>Doğruysa D, yanlışsa Y yazıldığında sıralama hangisi olur?</b>",
+   "kok": "Tuna, izometrik kâğıda 5 küplük sarı bir yapı çizmiş ve kesikli çizgilerle gösterdiği yere bir küp eklemeyi planlıyor. Önden bakış, sol alttaki yüzlerin bulunduğu yöndendir.<br>I. Tamamlanan yapının önden görünümünün alt sırasında 3 kare olur.<br>II. Tamamlanan yapının üstten görünümünde 5 kare olur.<br>III. Küp eklenince üstten görünüm değişir.<br><b>Tuna'nın notlarına doğruysa D, yanlışsa Y yazılırsa sıralama nasıl olur?</b>",
    "secenekler": [
     "D, Y, Y",
     "D, D, D",
@@ -831,18 +831,18 @@
     "D, D, Y"
    ],
    "cevap": "D",
-   "ilke": "Eklenen küp sağdan bakışta öndeki küpün arkasında kalır.",
-   "veri": "Sağdan görünüm değişmez.",
+   "ilke": "Var olan bir sütunun üstüne konan küp üstten görünümü değiştirmez.",
+   "veri": "Alt sırada soldan sağa 3 küp var (I doğru). Zeminde arka sırada 3, ön sırada 2 yer: 5 kare (II doğru). Yeni küp arka sağdaki küpün üstüne konuyor; üstten görünüm değişmez (III yanlış).",
    "sonuc": "D, D, Y.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: üstten kare sayısını yanlış bulmak.",
-    "B": "Kavram yanılgısı: sağdan görünümün değişeceğini sanmak.",
-    "C": "Sayma hatası."
+    "A": "Üstten görünümde ön sıradaki yerleri saymamak.",
+    "B": "Üste konan küpün üstten görünüme yeni kare eklediğini sanmak.",
+    "C": "Önden görünümün alt sırasını eksik saymak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G13.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G55.png",
    "bilesen": "b",
    "no": 28,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -853,7 +853,7 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki 5 küplük yapının ön sırasındaki sağ boşluğa (kesikli çizgili yer) yeşil küp yerleştirilecektir. Önden bakış, sol alttaki yüzlerin bulunduğu yöndendir.<br><b>Yeşil küp yerleştirilince hangi görünüm değişir?</b>",
+   "kok": "Kesikli çizgiyle gösterilen boş yere, yanda duran yeşil küp yerleştirilecek. Önden bakış, sol alttaki yüzlerin bulunduğu yöndendir.<br><b>Yeşil küp yerine konunca yapının hangi görünümü değişir?</b>",
    "secenekler": [
     "Yalnız önden",
     "Yalnız sağdan",
@@ -883,26 +883,26 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki yapıya yeşil küp eklenmiştir.<br><b>Yeni yapıda kaç küp vardır?</b>",
+   "kok": "İrem'in mavi küplerden kurduğu yapıya yandaki iki yeşil küp eklenecek, kırmızı küp ise çıkarılacak; yapıda havada duran küp yok.<br><b>Bu değişikliklerden sonra yapıda kaç küp olur?</b>",
    "secenekler": [
-    "4",
-    "5",
-    "6",
-    "7"
+    "8",
+    "9",
+    "10",
+    "11"
    ],
-   "cevap": "C",
-   "ilke": "Eklenen küp sayıyı 1 artırır.",
-   "veri": "5 + 1 = 6.",
-   "sonuc": "6.",
+   "cevap": "B",
+   "ilke": "Eklenen küpler küp sayısını artırır, çıkarılan küpler azaltır.",
+   "veri": "Arka ve ön sıra 2, 1, 1 → 8 küp. 8 + 2 − 1 = 9.",
+   "sonuc": "9.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: eklemeyi saymamak.",
-    "D": "İşlem hatası.",
-    "A": "İşlem hatası."
+    "A": "Okuma hatası: yeşil küplerden yalnız birini eklemek.",
+    "C": "Okuma hatası: kırmızı küpü çıkarmamak.",
+    "D": "İşlem hatası: kırmızı küpü çıkarmak yerine eklemek."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G14.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G56.png",
    "bilesen": "a",
    "no": 30,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -913,7 +913,7 @@
   {
    "mantik": "K13",
    "zorluk": "orta",
-   "kok": "Görseldeki sınıfta Can ve Elif, eş küplerle kurdukları yapılar hakkında konuşmaktadır.<br>Can: \"Bir yapının önden ve sağdan görünümleri aynı olabilir.\"<br>Elif: \"Önden görünümleri aynı olan iki yapının küp sayıları her zaman eşittir.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Teknoloji dersinde Can, kurduğu yapının önden ve sağdan görünümlerini çizip yanına koymuş. Elif ise kendi yapılarına bakarak bir genelleme yapmış.<br>Can: \"Bir yapının önden ve sağdan görünümleri aynı olabilir.\"<br>Elif: \"Önden görünümleri aynı olan iki yapının küp sayıları her zaman eşittir.\"<br><b>Can'ın yapısı ve çizimi de dikkate alındığında hangi öğrencinin söylediği doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Can",
@@ -921,8 +921,8 @@
     "Hiçbiri"
    ],
    "cevap": "B",
-   "ilke": "Önden görünüm arka sıraları göstermez; farklı küp sayılı yapılar aynı önden görünüme sahip olabilir.",
-   "veri": "Ör. 2 × 2 × 2 küp yapının önden ve sağdan görünümleri aynıdır.",
+   "ilke": "Önden görünüm arka sıradaki küpleri ayrıca göstermez; farklı yapıların görünümleri aynı olabilir.",
+   "veri": "Can'ın yapısında (arka 2, 1; ön 1, 2) önden ve sağdan görünümlerin ikisi de 2 × 2 kare: Can doğru. Önden görünümü aynı olan yapıların arka sıraları farklı olabilir: Elif yanlış.",
    "sonuc": "Yalnız Can.",
    "celdiriciler": {
     "A": "Kavram yanılgısı: Elif'i de doğru saymak.",
@@ -932,7 +932,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "resim",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G15.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G57.png",
    "bilesen": "c",
    "no": 31,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -943,7 +943,7 @@
   {
    "mantik": "K10",
    "zorluk": "zor",
-   "kok": "Görseldeki Elif, 2 sıra ve 3 sütundan oluşan, her yerinde 2 küp üst üste duran bir yapının önden görünümünde 6 kare gördüğü için yapıda 6 küp olduğunu söylemiştir.<br><b>Elif'in hatası aşağıdakilerden hangisidir?</b>",
+   "kok": "Elif, 2 sıra ve 3 sütundan oluşan, her yerinde 2 küp üst üste duran bir yapı kurmuş. Defterine yapının önden görünümünü çizip altına bir sonuç yazmış.<br><b>Elif'in defterindeki sonuçla ilgili aşağıdakilerden hangisi doğrudur?</b>",
    "secenekler": [
     "Önden görünümde 12 kare görülür; Elif kareleri eksik saymıştır.",
     "Önden görünümde 3 kare görülür; yapı 3 küptür.",
@@ -963,7 +963,7 @@
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "resim",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G15.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G58.png",
    "bilesen": "c",
    "no": 32,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -974,7 +974,7 @@
   {
    "mantik": "K6",
    "zorluk": "orta",
-   "kok": "Görselde 6 küplük bir yapı verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br>1. Önden görünüm &nbsp; 2. Sağdan görünüm &nbsp; 3. Üstten görünüm<br>a) 2 × 2'lik kare<br>b) Alt sırada 3 kare, üst sırada iki uçta birer kare<br>c) Arka sırada 3 kare, ön sırada solda 1 kare<br><b>Görünümler açıklamalarla nasıl eşleşir?</b>",
+   "kok": "Altı küplük bir yapının üç görünümü tarif ediliyor ve tarifler görünümlerle eşleştirilecek; A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br>1. Önden görünüm &nbsp; 2. Sağdan görünüm &nbsp; 3. Üstten görünüm<br>a) 2 × 2'lik kare<br>b) Alt sırada 3 kare, üst sırada iki uçta birer kare<br>c) Arka sırada 3 kare, ön sırada solda 1 kare<br><b>Görünümler tariflerle nasıl eşleşir?</b>",
    "secenekler": [
     "1-b, 2-a, 3-c",
     "1-a, 2-b, 3-c",
@@ -1004,26 +1004,26 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki 6 küplük yapıya C okunun gösterdiği yönden (üstten) bakılmaktadır.<br><b>Üstten görünümde kaç birim kare bulunur?</b>",
+   "kok": "Asya, mor küplerden dört sütunlu bir yapı kurmuş; havada duran küp yok. Yapıya C okunun yönünden, tam yukarıdan bakılıyor.<br><b>Bu bakışta kaç birim kare görülür?</b>",
    "secenekler": [
-    "3",
-    "4",
     "5",
-    "6"
+    "6",
+    "8",
+    "9"
    ],
    "cevap": "B",
-   "ilke": "Üst üste duran küpler üstten tek kare görünür.",
-   "veri": "Arka sırada 3, ön sırada 1 yer: 4.",
-   "sonuc": "4.",
+   "ilke": "Üstten görünümde zemindeki her dolu yer bir kare olarak görülür.",
+   "veri": "Arka sırada 4, ön sırada 2 dolu yer: 6 kare.",
+   "sonuc": "6.",
    "celdiriciler": {
-    "D": "Kavram yanılgısı: küp sayısını yazmak.",
-    "C": "Sayma hatası.",
-    "A": "Sayma hatası."
+    "A": "Sayma hatası: ön sıradaki bir yeri atlamak.",
+    "C": "Kavram yanılgısı: 2 sıra × 4 sütun = 8 yerin hepsini dolu sanmak.",
+    "D": "Kavram yanılgısı: küp sayısını (9) yazmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G16.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G59.png",
    "bilesen": "b",
    "no": 34,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1034,7 +1034,7 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde eş küplerden oluşan bir yapı ve I–IV ile numaralandırılmış dört görünüm verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Yapının sağdan görünümü hangisidir?</b>",
+   "kok": "Sekiz küplük bir yapının yanında, sağdan görünüm için dört aday çizim (I–IV) var. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Adaylardan hangisi yapının sağdan görünümüdür?</b>",
    "secenekler": [
     "I",
     "II",
@@ -1064,26 +1064,26 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki yapıda görünen küplere ek olarak, öndeki 3 katlı kulenin arkasında görünmeyen 1 küp daha vardır.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Bir kütüphanede ahşap küp kutulardan basamaklı bir kitap rafı yapılmış; havada duran kutu yok.<br><b>Rafta kaç kutu vardır?</b>",
    "secenekler": [
     "6",
     "7",
     "8",
     "9"
    ],
-   "cevap": "C",
-   "ilke": "Üstteki küplerin altında da küp vardır.",
-   "veri": "Arka sırada 4, ön sırada 4 küp: 8.",
-   "sonuc": "8.",
+   "cevap": "D",
+   "ilke": "Havada duran küp yoksa her sütundaki küp sayısı, sütunun yüksekliğine eşittir.",
+   "veri": "Arka sıra 3 + 2, orta sıra 2 + 1, ön sıra 1: 9 kutu.",
+   "sonuc": "9.",
    "celdiriciler": {
-    "B": "Sayma hatası: gizli küpü saymamak.",
-    "A": "Sayma hatası: iki gizli küpü saymamak.",
-    "D": "Sayma hatası."
+    "A": "Sayma hatası: yalnız görünen ön yüzleri saymak.",
+    "B": "Sayma hatası: arka sıradaki sütunların alt kutularını saymamak.",
+    "C": "Sayma hatası: bir kutuyu eksik saymak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G17.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G60.png",
    "bilesen": "b",
    "no": 36,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1094,7 +1094,7 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde 7 küplük bir yapı ve üstten görünüm için dört aday (I–IV) verilmiştir. Adaylarda alttaki satır ön sıradır. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Yapının üstten görünümü hangisidir?</b>",
+   "kok": "Yedi küplük bir yapının üstten görünümü için dört aday (I–IV) çizilmiş; adaylarda alttaki satır ön sıradır. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Adaylardan hangisi doğru üstten görünümdür?</b>",
    "secenekler": [
     "I",
     "II",
@@ -1124,26 +1124,26 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki yapı eş küplerden oluşmaktadır; havada duran küp yoktur.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Kaan'ın yeşil küplerle kurduğu yapıda havada duran küp yok ve her sütunun en üstteki küpü görülebiliyor.<br><b>Kaan'ın yapısında kaç küp vardır?</b>",
    "secenekler": [
-    "5",
-    "6",
     "7",
-    "8"
+    "8",
+    "9",
+    "10"
    ],
    "cevap": "C",
-   "ilke": "Görünmeyen küpler de sayılır.",
-   "veri": "Zeminde 6, üstte 1: 7.",
-   "sonuc": "7.",
+   "ilke": "Havada duran küp yoksa her sütun, en üst küpünün bulunduğu kat kadar küp içerir.",
+   "veri": "Arka sıra 2, –, 1; orta sıra 2, 1, 1; ön sıra 1, 1, –: 2 + 1 + 2 + 1 + 1 + 1 + 1 = 9.",
+   "sonuc": "9.",
    "celdiriciler": {
-    "B": "Sayma hatası.",
-    "D": "Sayma hatası.",
-    "A": "Sayma hatası."
+    "A": "Kavram yanılgısı: sütun sayısını (7) küp sayısı sanmak.",
+    "B": "Sayma hatası: iki katlı bir sütunun alt küpünü saymamak.",
+    "D": "Sayma hatası: bir küpü iki kez saymak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G18.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G61.png",
    "bilesen": "a",
    "no": 38,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1154,7 +1154,7 @@
   {
    "mantik": "K1",
    "zorluk": "orta",
-   "kok": "Görselde solda bir önden görünüm, sağda I, II ve III numaralı yapılar verilmiştir. Yapılara sol alttaki yüzlerinin bulunduğu yönden bakılmaktadır.<br><b>Hangi yapıların önden görünümü soldaki görünümdür?</b>",
+   "kok": "Bir önden görünüm ile I, II ve III numaralı üç yapı veriliyor; yapılara sol alttaki yüzlerinin bulunduğu yönden bakılıyor.<br><b>Hangi yapıların önden görünümü verilen görünümle aynıdır?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -1184,7 +1184,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde bir yapının sayılı üstten görünümü verilmiştir; A oku önden bakışı gösterir.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Bir şehir maketinde binalar küplerle yapılmış ve maketin sayılı kat planı çizilmiş; A oku önden bakışı gösteriyor.<br><b>Makette kaç küp kullanılmıştır?</b>",
    "secenekler": [
     "7",
     "8",
@@ -1214,26 +1214,26 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Dört sütunlu bir yapının görseldeki sayılı üstten görünümüne A okunun yönünden bakılmaktadır.<br><b>Önden görünümde soldan sağa sütunların kat sayıları hangisidir?</b>",
+   "kok": "Oğuz, dört sütunlu bir yapının kat planını çizmiş ve yapıyı A okunun yönünden fotoğraflayacak.<br><b>Fotoğrafta soldan sağa sütunlar kaçar katlı görünür?</b>",
    "secenekler": [
-    "1, 1, 2, 1",
-    "2, 0, 1, 3",
-    "3, 1, 3, 4",
-    "2, 1, 2, 3"
+    "2, 1, 2, 2",
+    "1, 3, 0, 2",
+    "3, 4, 2, 4",
+    "2, 3, 2, 2"
    ],
    "cevap": "D",
-   "ilke": "Her sütunun en büyük sayısı alınır.",
-   "veri": "Sütunlar: en çok 2, 1, 2, 3.",
-   "sonuc": "2, 1, 2, 3.",
+   "ilke": "Önden görünümde her sütundaki büyük sayı kadar kat görülür.",
+   "veri": "Sütunlarda büyük olan sayılar: 1 ve 2 → 2; 3 ve 1 → 3; – ve 2 → 2; 2 ve 2 → 2.",
+   "sonuc": "2, 3, 2, 2.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: yalnız ön satırı okumak.",
-    "B": "Kavram yanılgısı: yalnız arka satırı okumak.",
-    "C": "Kavram yanılgısı: sayıları toplamak."
+    "A": "Kavram yanılgısı: yalnız ön sırayı almak.",
+    "B": "Kavram yanılgısı: yalnız arka sırayı almak.",
+    "C": "İşlem hatası: sütundaki sayıları toplamak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G20.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G62.png",
    "bilesen": "b",
    "no": 41,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1244,7 +1244,7 @@
   {
    "mantik": "K1",
    "zorluk": "zor",
-   "kok": "Görselde bir yapının önden (A) ve sağdan (B) görünümleri ile I, II, III numaralı üç yapı verilmiştir; yapılarda havada duran küp yoktur. Yapılara sol alttaki yüzlerinin bulunduğu yönden önden, sağ alttaki yüzlerinin bulunduğu yönden sağdan bakılmaktadır.<br><b>Hangi yapıların önden ve sağdan görünümleri A ve B'dir?</b>",
+   "kok": "Önden (A) ve sağdan (B) görünümleri bilinen bir yapı için I, II, III numaralı üç aday yapı kurulmuş; adaylarda havada duran küp yok. Önden bakış sol alttaki, sağdan bakış sağ alttaki yüzlerin bulunduğu yöndendir.<br><b>Hangi aday yapıların önden ve sağdan görünümleri A ve B ile aynıdır?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -1274,26 +1274,26 @@
   {
    "mantik": "K13",
    "zorluk": "orta",
-   "kok": "Görselde önden (A) ve sağdan (B) görünümler ile üç yapı verilmiştir.<br>Deniz: \"Önden ve sağdan görünümleri aynı olan iki yapı birbirinden farklı olabilir.\"<br>Kaan: \"II numaralı yapının önden görünümü A'dır.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Önden (A) ve sağdan (B) görünümleri verilen bir yapı için Deniz ve Kaan iki farklı yapı (I ve II) kurmuş; yapılarda havada duran küp yok.<br>Deniz: \"I ve II farklı yapılar olsa da ikisinin önden ve sağdan görünümleri A ve B'dir.\"<br>Kaan: \"II numaralı yapının üstten görünümünde 3 kare vardır.\"<br><b>Hangi öğrencinin söylediği doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Deniz",
     "Yalnız Kaan",
     "Hiçbiri"
    ],
-   "cevap": "A",
-   "ilke": "İki görünüm yapıyı her zaman tek biçimde belirlemez.",
-   "veri": "I ve III farklı yapılardır ama görünümleri aynıdır; II'nin önden görünümü A'dır.",
-   "sonuc": "Her ikisi de.",
+   "cevap": "B",
+   "ilke": "Farklı yapıların önden ve sağdan görünümleri aynı olabilir; farkı üstten görünüm ortaya çıkarır.",
+   "veri": "I: arka 2, 1 / ön 1, –; II: arka 2, 1 / ön 1, 1. İkisinin de önden görünümü 2, 1, sağdan görünümü 1, 2 kat: Deniz doğru. II'nin üstten görünümü 4 kare: Kaan yanlış.",
+   "sonuc": "Yalnız Deniz.",
    "celdiriciler": {
-    "B": "Eksik adım: Kaan'ı denetlememek.",
-    "C": "Eksik adım: Deniz'i denetlememek.",
-    "D": "Kavram yanılgısı: ikisini de reddetmek."
+    "A": "II'nin ön sağdaki küpünü gözden kaçırıp üstten görünümü 3 kare sanmak.",
+    "C": "I ile II'nin görünümlerinin farklı olduğunu sanmak.",
+    "D": "Farklı yapıların aynı görünümlere sahip olamayacağını sanmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G21.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G63.png",
    "bilesen": "c",
    "no": 43,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1304,7 +1304,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki yapı, 3 × 2 × 2'lik bir bloktan arka sıranın sol üst küpü çıkarılarak elde edilmiştir.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Sarı yapı, 3 × 2 × 2'lik bir bloktan arka sıranın sol üst küpü alınarak elde edilmiş.<br><b>Kalan yapıda kaç küp vardır?</b>",
    "secenekler": [
     "9",
     "10",
@@ -1334,26 +1334,26 @@
   {
    "mantik": "K2",
    "zorluk": "zor",
-   "kok": "Görseldeki sarı yapı, 3 × 2 × 2'lik bir bloktan arka sıranın sol üst küpü çıkarılarak elde edilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Çıkarılan küp nedeniyle önden, sağdan ve üstten görünümlerden hangileri değişmiştir?</b>",
+   "kok": "Hakan, 3 × 2 × 2'lik sarı bir bloktan kırmızı renkli iki küpü çıkaracak. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Kırmızı küpler çıkarıldığında hangi görünümler değişir?</b>",
    "secenekler": [
     "Yalnız önden",
     "Yalnız üstten",
     "Önden ve sağdan",
     "Hiçbiri"
    ],
-   "cevap": "D",
-   "ilke": "Bir küpün yeri başka bir küp tarafından kapatılıyorsa görünüm değişmez.",
-   "veri": "Önden öndeki küp, sağdan sağdaki küp, üstten alttaki küp kapatır.",
-   "sonuc": "Hiçbiri.",
+   "cevap": "A",
+   "ilke": "Bir görünüm, yalnız o bakış doğrultusundaki bütün küpler kalktığında değişir.",
+   "veri": "Kırmızı küpler sağ sütunun üst katını oluşturuyor. Önden: sağ sütun 1 kata iner, değişir. Sağdan: iki sıranın üst katında başka küpler kalır, değişmez. Üstten: alttaki küpler yerleri doldurur, değişmez.",
+   "sonuc": "Yalnız önden.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: arka küpün önden görüldüğünü sanmak.",
-    "B": "Kavram yanılgısı: üstten derinliğin görüldüğünü sanmak.",
-    "C": "Kavram yanılgısı: iki görünümün değiştiğini sanmak."
+    "B": "Üstten bakışta alttaki küpleri hesaba katmamak.",
+    "C": "Sağdan bakışta diğer sütunların üst küplerini gözden kaçırmak.",
+    "D": "Arka sıradaki kırmızı küpün öndekinin arkasında kaldığını sanmak; ikisi birlikte çıkınca boşluk kapanmaz."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G22.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G64.png",
    "bilesen": "c",
    "no": 45,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1364,7 +1364,7 @@
   {
    "mantik": "K2",
    "zorluk": "kolay",
-   "kok": "Görselde renkli küplerden oluşan bir yapı ve önden görünüm için dört aday (I–IV) verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Yapının renkli önden görünümü hangisidir?</b>",
+   "kok": "Renkli küplerden kurulmuş bir yapının yanında, renkli önden görünüm için dört aday (I–IV) çizilmiş. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Doğru renkli önden görünüm hangisidir?</b>",
    "secenekler": [
     "I",
     "II",
@@ -1394,27 +1394,27 @@
   {
    "mantik": "K3",
    "zorluk": "zor",
-   "kok": "Görselde renkli eş küplerden oluşan bir yapı verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Okul fuarı için Melis, renkli küplerden bir yapı kurmuş; rengi belirtilmeyen küpler mavi. Yapının A okunun yönünden fotoğrafı çekilecek.<br><b>Fotoğrafta görülecek önden görünümle ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
-    "Önden görünümün üst sırasında yalnız bir yeşil kare vardır.",
-    "Önden görünümde 4 birim kare vardır.",
-    "Önden görünümün alt sırasında sağdaki kare kırmızıdır.",
-    "Önden görünümün alt sırasında soldaki kare kırmızıdır."
+    "Önden görünümün üst sırasında iki kare vardır.",
+    "Önden görünümde 5 birim kare vardır.",
+    "Önden görünümün alt sırasında ortadaki kare sarıdır.",
+    "Önden görünümün üst sırasında soldaki kare kırmızıdır."
    ],
    "cevap": "D",
-   "ilke": "Önden görünümde en öndeki küpün rengi görülür.",
-   "veri": "Sol alt kare öndeki sarı küptür.",
-   "sonuc": "Yanlış olan: soldaki kare kırmızı.",
+   "ilke": "Önden görünümde her karede o hizadaki en öndeki küpün rengi görülür.",
+   "veri": "Alt sıra soldan sağa kırmızı, sarı, mavi; üst sırada solda yeşil, sağda kırmızı, orta boş. Toplam 5 kare.",
+   "sonuc": "Üst sıranın solundaki kare yeşildir; D yanlıştır.",
    "celdiriciler": {
-    "A": "Görsel okuma hatası: üst katı yanlış okumak.",
-    "B": "Sayma hatası.",
-    "C": "Görsel okuma hatası: sağdaki rengi karıştırmak."
+    "A": "Doğru ifade: üst sırada solda yeşil, sağda kırmızı kare var.",
+    "B": "Doğru ifade: alt sırada 3, üst sırada 2 kare.",
+    "C": "Doğru ifade: ön sıranın ortasındaki küp sarıdır."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G23.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G65.png",
    "bilesen": "c",
    "no": 47,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1425,7 +1425,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde ortada bir kule ve dört yanında birer küp bulunan mor bir yapı verilmiştir.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Mor küplerden yapılmış bir heykelde ortada bir kule ve kulenin dört yanında birer küp bulunuyor.<br><b>Heykelde kaç küp vardır?</b>",
    "secenekler": [
     "5",
     "6",
@@ -1455,26 +1455,26 @@
   {
    "mantik": "K1",
    "zorluk": "kolay",
-   "kok": "Görseldeki mor yapıda ortadaki kule 3 küp, dört yandaki sütunlar 1'er küptür. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br>I. Önden ve sağdan görünümleri aynıdır.<br>II. Üstten görünümde 5 birim kare vardır.<br>III. Önden görünümde 7 birim kare vardır.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Yağmur'un mor küplerden yaptığı yapıda ortada 3 katlı bir kule var; kulenin solunda, önünde ve arkasında 1'er küp, sağında 2 katlı bir sütun bulunuyor. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br>I. Önden ve sağdan görünümleri aynıdır.<br>II. Üstten görünümde 5 birim kare vardır.<br>III. Önden görünümde 6 birim kare vardır.<br><b>Yapıyla ilgili hangi ifadeler doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
     "I ve III",
     "II ve III"
    ],
-   "cevap": "B",
-   "ilke": "Önde ve arkada duran küpler önden aynı kareye düşer.",
-   "veri": "Önden görünüm 5 karedir.",
-   "sonuc": "I ve II.",
+   "cevap": "D",
+   "ilke": "Önden görünümde sütunların, sağdan görünümde sıraların en yüksek katları görülür.",
+   "veri": "Önden sütunlar 1, 3, 2 → 6 kare. Sağdan sıralar (ön, orta, arka) 1, 3, 1 → 5 kare; iki görünüm farklı. Üstten artı biçiminde 5 kare.",
+   "sonuc": "II ve III.",
    "celdiriciler": {
-    "A": "Eksik adım: II'yi denetlememek.",
-    "C": "Kavram yanılgısı: küp sayısını kare sayısı sanmak.",
-    "D": "Kavram yanılgısı: III'ü doğru saymak."
+    "A": "Sağdaki 2 katlı sütunun önden görünümü değiştirdiğini gözden kaçırmak.",
+    "B": "Önden ve sağdan görünümleri aynı sanmak.",
+    "C": "Üstten görünümdeki kare sayısını yanlış saymak ve görünümleri aynı sanmak."
    },
    "kok_tipi": "öncüllü",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G24.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G66.png",
    "bilesen": "b",
    "no": 49,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1485,7 +1485,7 @@
   {
    "mantik": "K4",
    "zorluk": "zor",
-   "kok": "Görselde bir yapının sayılı üstten görünümü ve önden görünümü (A) verilmiştir. Soru işaretli yerde en az 1 küp vardır.<br><b>Soru işaretli yerdeki küp sayısı en çok kaçtır?</b>",
+   "kok": "Nazlı'nın çizdiği kat planında bir yerdeki sayı silinmiş ve yerine soru işareti konmuş; yanında yapının önden görünümü (A) var. Soru işaretli yerde en az 1 küp bulunuyor.<br><b>Soru işaretli yerde en çok kaç küp olabilir?</b>",
    "secenekler": [
     "1",
     "2",
@@ -1515,26 +1515,26 @@
   {
    "mantik": "K5",
    "zorluk": "zor",
-   "kok": "Görseldeki kat planında soru işaretli yerde en az 1 küp vardır; önden görünüm A'da verilmiştir.<br><b>Yapıdaki toplam küp sayısının en az ve en çok değerleri aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "kok": "Bir tasarım yarışmasında Efe'nin kat planındaki bir sayı okunmuyor; bu yer soru işaretiyle gösterilmiş ve orada en az 1 küp var. Planın yanında yapının önden görünümü (A) çizilmiş.<br><b>Efe'nin yapısındaki toplam küp sayısının alabileceği en küçük ve en büyük değerler hangi seçenekte birlikte doğru verilmiştir?</b>",
    "secenekler": [
-    "En az 13 · En çok 14",
-    "En az 12 · En çok 14",
-    "En az 13 · En çok 15",
-    "En az 12 · En çok 13"
+    "En az 15 · En çok 17",
+    "En az 14 · En çok 17",
+    "En az 15 · En çok 16",
+    "En az 16 · En çok 18"
    ],
    "cevap": "A",
-   "ilke": "Bilinen sayıların toplamı 12; ? yerine 1 ya da 2 gelir.",
-   "veri": "12 + 1 = 13; 12 + 2 = 14.",
-   "sonuc": "13 ve 14.",
+   "ilke": "Önden görünüm, bir sütundaki her sayının o sütunun en yüksek katını aşamayacağını gösterir.",
+   "veri": "Bilinen sayıların toplamı 1 + 2 + 3 + 1 + 2 + 3 + 1 + 1 = 14. Sol sütun önden 3 kat ve bu sütunda zaten 3 var; soru işareti 1, 2 ya da 3 olabilir. Toplam 15 ile 17 arasında.",
+   "sonuc": "En az 15, en çok 17.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: ?'i 0 almak.",
-    "C": "Kavram yanılgısı: ?'i 3 almak.",
-    "D": "Kavram yanılgısı: ikisini birden kaydırmak."
+    "B": "Kavram yanılgısı: soru işaretli yerin boş olabileceğini sanmak.",
+    "C": "Kavram yanılgısı: soru işaretinin en çok 2 olabileceğini sanmak.",
+    "D": "Okuma hatası: soru işaretini en az 2 almak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G25.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G67.png",
    "bilesen": "c",
    "no": 51,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1545,7 +1545,7 @@
   {
    "mantik": "K9",
    "zorluk": "kolay",
-   "kok": "Görselde yeşil bir yapı ve onu çizmek için boş bir izometrik kâğıt verilmiştir. Önden bakış, sol alttaki yüzlerin bulunduğu yöndendir.<br>I. Yapıda 5 küp vardır.<br>II. Yapının önden görünümünde 3 birim kare vardır.<br>III. Yapının üstten görünümünde 4 birim kare vardır.<br><b>Doğruysa D, yanlışsa Y yazıldığında sıralama hangisi olur?</b>",
+   "kok": "Yeşil bir yapı ve onu çizmek için boş bir izometrik kâğıt hazırlanmış; önden bakış sol alttaki yüzlerin bulunduğu yöndendir.<br>I. Yapıda 5 küp vardır.<br>II. Yapının önden görünümünde 3 birim kare vardır.<br>III. Yapının üstten görünümünde 4 birim kare vardır.<br><b>İfadeler doğruysa D, yanlışsa Y yazıldığında hangi sıralama elde edilir?</b>",
    "secenekler": [
     "D, Y, Y",
     "D, D, D",
@@ -1575,7 +1575,7 @@
   {
    "mantik": "K13",
    "zorluk": "zor",
-   "kok": "Görseldeki yapı, yanındaki izometrik kâğıda çizilecektir.<br>Ece: \"Küplerin dikey kenarları, kâğıttaki alt alta duran noktalar birleştirilerek çizilir.\"<br>Tuna: \"Küplerin yatay kenarları kâğıdın alt kenarına paralel olarak çizilir.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Ece, izometrik kâğıda yeşil küplerden oluşan bir yapı çizmiş; havada duran küp yok. Tuna ile birlikte çizime bakıp yorum yapıyorlar.<br>Ece: \"Çizdiğim yapıda 6 küp var.\"<br>Tuna: \"Bu yapının üstten görünümünde 6 kare olur.\"<br><b>Hangi öğrencinin yorumu doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Ece",
@@ -1583,18 +1583,18 @@
     "Hiçbiri"
    ],
    "cevap": "B",
-   "ilke": "İzometrik kâğıtta yatay kenarlar eğik doğrultularda çizilir.",
-   "veri": "Yatay kenarlar kâğıdın kenarına paralel değildir.",
+   "ilke": "Üstten görünümdeki kare sayısı zemindeki dolu yer sayısıdır; küp sayısından az olabilir.",
+   "veri": "Kat planı: arka 2, 1; orta 1, 1; ön 1, –. 2 + 1 + 1 + 1 + 1 = 6 küp: Ece doğru. Zeminde 5 dolu yer: üstten 5 kare, Tuna yanlış.",
    "sonuc": "Yalnız Ece.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: Tuna'yı da doğru saymak.",
-    "C": "Kavram yanılgısı: dikey kenarları yanlış bilmek.",
-    "D": "Kavram yanılgısı: Ece'yi reddetmek."
+    "A": "Küp sayısını üstten görünümdeki kare sayısı sanmak.",
+    "C": "Arka sıradaki iki katlı sütunun alt küpünü saymamak.",
+    "D": "Hem küpleri hem kareleri yanlış saymak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G26.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G68.png",
    "bilesen": "c",
    "no": 53,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1605,7 +1605,7 @@
   {
    "mantik": "K5",
    "zorluk": "kolay",
-   "kok": "Görselde 3'er küplük mavi ve turuncu iki parça birleştirilerek yeni bir yapı oluşturulmuştur.<br><b>Oluşan yapıdaki küp sayısı ile üstten görünümdeki birim kare sayısı aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "kok": "Mavi ve turuncu, 3'er küplük iki parça birleştirilerek yeni bir yapı elde edilmiş.<br><b>Oluşan yapının küp sayısı ve üstten görünümündeki kare sayısı hangi seçenekte birlikte doğru verilmiştir?</b>",
    "secenekler": [
     "Küp: 6 · Üstten: 5",
     "Küp: 6 · Üstten: 6",
@@ -1635,26 +1635,26 @@
   {
    "mantik": "K3",
    "zorluk": "kolay",
-   "kok": "Görselde mavi ve turuncu iki parça birleştirilerek yeni bir yapı oluşturulmuştur.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Bir yapboz setinde 4 küplük mavi parça ile 3 küplük turuncu parça birleştiriliyor; birleşmiş yapı eşittir işaretinin sağında gösteriliyor.<br><b>Birleşmiş yapıyla ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
-    "Mavi parça 3 küptür.",
+    "Mavi parça 4 küptür.",
     "Turuncu parça 3 küptür.",
-    "Oluşan yapıda iki katlı yalnız bir sütun vardır.",
-    "Oluşan yapıda 9 küp vardır."
+    "Oluşan yapının üstten görünümünde 5 kare vardır.",
+    "Oluşan yapıda 12 küp vardır."
    ],
    "cevap": "D",
-   "ilke": "Birleştirme küp sayılarını toplar.",
-   "veri": "3 + 3 = 6.",
-   "sonuc": "Yanlış olan: 9 küp.",
+   "ilke": "Parçalar birleştirildiğinde küp sayısı, parçalardaki küp sayılarının toplamıdır.",
+   "veri": "4 + 3 = 7 küp. Üstten: arka sırada 3, ön sırada 2 yer → 5 kare.",
+   "sonuc": "Yapıda 7 küp vardır; D yanlıştır.",
    "celdiriciler": {
-    "A": "Sayma hatası.",
-    "B": "Sayma hatası.",
-    "C": "Görsel okuma hatası."
+    "A": "Doğru ifade: mavi parça 4 küptür.",
+    "B": "Doğru ifade: turuncu parça 3 küptür.",
+    "C": "Doğru ifade: zeminde 5 dolu yer vardır."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G27.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G69.png",
    "bilesen": "a",
    "no": 55,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1665,7 +1665,7 @@
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Görselde bir yapı ve bir öğrencinin bu yapı için çizdiği A, B, C görünümleri verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Öğrencinin çizimindeki hata aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir öğrenci, yapının önden (A), sağdan (B) ve üstten (C) görünümlerini çizmiş; okların yönü bakış yönlerini gösteriyor.<br><b>Öğrencinin çizimlerindeki hata hangi seçenekte doğru açıklanmıştır?</b>",
    "secenekler": [
     "A hatalıdır; önden görünümde üst sırada iki kare olmalıdır.",
     "C hatalıdır; üstten görünümde 6 kare olmalıdır.",
@@ -1696,26 +1696,26 @@
   {
    "mantik": "K1",
    "zorluk": "zor",
-   "kok": "Görselde bir yapı ve bir öğrencinin çizdiği A (önden), B (sağdan), C (üstten) görünümleri verilmiştir.<br>I. A görünümü doğru çizilmiştir.<br>II. C görünümü doğru çizilmiştir.<br>III. B görünümü doğru çizilmiştir.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Barış, mavi küplerden kurulmuş bir yapının üç görünümünü çizmiş: A önden, B sağdan, C üstten. Üstten görünümde alttaki satır ön sıradır.<br>I. A görünümü doğru çizilmiştir.<br>II. C görünümü doğru çizilmiştir.<br>III. B görünümü doğru çizilmiştir.<br><b>Barış'ın çizimleriyle ilgili hangi ifadeler doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
     "I ve III",
     "II ve III"
    ],
-   "cevap": "B",
-   "ilke": "Her görünüm yapıyla tek tek karşılaştırılır.",
-   "veri": "B'de ön sıradaki ikinci kat eksiktir.",
-   "sonuc": "I ve II.",
+   "cevap": "C",
+   "ilke": "Üstten görünüm zemindeki dolu ve boş yerleri gösterir.",
+   "veri": "Arka sıra 2, 3, 1; ön sıra 1, –, 1. Önden 2, 3, 1: A doğru. Sağdan ön sıra 1 kat (solda), arka sıra 3 kat (sağda): B doğru. Ön sıranın ortası boş olduğu hâlde C'de dolu çizilmiş: C hatalı.",
+   "sonuc": "I ve III.",
    "celdiriciler": {
-    "A": "Eksik adım: II'yi denetlememek.",
-    "C": "Kavram yanılgısı: B'yi doğru saymak.",
-    "D": "Kavram yanılgısı: A'yı hatalı saymak."
+    "A": "B'yi ayna görüntüsü sanıp hatalı bulmak.",
+    "B": "Üstten görünümdeki boş yeri fark etmemek.",
+    "D": "A görünümünü hatalı sanmak."
    },
    "kok_tipi": "öncüllü",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G28.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G70.png",
    "bilesen": "c",
    "no": 57,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1726,7 +1726,7 @@
   {
    "mantik": "K2",
    "zorluk": "zor",
-   "kok": "Görselde bir yapı ve A (önden) ile D (arkadan) bakış okları verilmiştir.<br><b>Arkadan görünüm ile önden görünüm arasındaki ilişki hangisidir?</b>",
+   "kok": "Sarı bir yapıya A okunun yönünden (önden) ve D okunun yönünden (arkadan) bakılıyor.<br><b>Arkadan görünüm ile önden görünüm arasındaki ilişki hangisidir?</b>",
    "secenekler": [
     "Arkadan görünüm önden görünümle tamamen aynıdır.",
     "Arkadan görünüm önden görünümün baş aşağı çevrilmiş hâlidir.",
@@ -1757,26 +1757,26 @@
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görseldeki yapıya A okunun yönünden (önden) ve D okunun yönünden (arkadan) bakılmaktadır.<br>\"Önden görünümde 3 katlı sütun ___ tarafta görülür; arkadan görünümde ise ___ tarafta görülür.\"<br><b>Boşluklara sırasıyla aşağıdakilerden hangisi gelmelidir?</b>",
+   "kok": "Bir müzede sergilenen sarı küp heykel, ziyaretçiler tarafından hem A yönünden (önden) hem de D yönünden (arkadan) fotoğraflanıyor.<br>\"Önden çekilen fotoğrafta sütunlar soldan sağa ___ katlı, arkadan çekilen fotoğrafta soldan sağa ___ katlı görünür.\"<br><b>Boşluklara sırasıyla hangisi gelmelidir?</b>",
    "secenekler": [
-    "sol · sağ",
-    "sağ · sol",
-    "sol · sol",
-    "sağ · sağ"
+    "2, 1, 3 · 3, 1, 2",
+    "2, 1, 3 · 2, 1, 3",
+    "3, 1, 2 · 2, 1, 3",
+    "1, 1, 3 · 3, 1, 1"
    ],
    "cevap": "A",
-   "ilke": "Arkadan görünüm önden görünümün ayna görüntüsüdür.",
-   "veri": "Kule önden solda.",
-   "sonuc": "sol, sağ.",
+   "ilke": "Arkadan görünüm, önden görünümün sağ-sol yönünde ayna görüntüsüdür.",
+   "veri": "Önden sütunlar 2, 1, 3. Arkadan bakışta sağ ve sol yer değiştirir: 3, 1, 2.",
+   "sonuc": "2, 1, 3 ve 3, 1, 2.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: tarafları ters okumak.",
-    "C": "Kavram yanılgısı: tarafın değişmediğini sanmak.",
-    "D": "Kavram yanılgısı."
+    "B": "Kavram yanılgısı: arkadan görünümü önden görünümle aynı sanmak.",
+    "C": "Karıştırma: önden ve arkadan görünümleri yer değiştirmek.",
+    "D": "Kavram yanılgısı: önden görünümde yalnız arka sırayı almak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G29.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G71.png",
    "bilesen": "b",
    "no": 59,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1787,7 +1787,7 @@
   {
    "mantik": "K10",
    "zorluk": "zor",
-   "kok": "Selin, önden (A) ve üstten (C) görünümleri görselde verilen yapıyı incelemektedir; üstten görünümde alttaki satır ön sıradır. Selin, bu görünümlere sahip yapının en az 9 küpten oluştuğunu söylemiştir.<br><b>Selin'in hatası aşağıdakilerden hangisidir?</b>",
+   "kok": "Selin, önden (A) ve üstten (C) görünümleri verilen yapıyı inceliyor; üstten görünümde alttaki satır ön sıradır. Selin, bu görünümlere sahip yapının en az 9 küpten oluştuğunu söylüyor.<br><b>Selin'in hatası aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Üstten görünümde 5 kare olduğundan yapı en az 5 küptür.",
     "9 en çok sayıdır; orta sütundaki iki yerden yalnız birinin 3 katlı olması yeterli olduğundan en az 7 küp gerekir.",
@@ -1818,26 +1818,26 @@
   {
    "mantik": "K13",
    "zorluk": "zor",
-   "kok": "Önden (A) ve üstten (C) görünümleri görselde verilen bir yapı için iki öğrenci yorum yapmıştır; üstten görünümde alttaki satır ön sıradır.<br>Arda: \"Bu yapıda en çok 9 küp olabilir.\"<br>Nil: \"Üstten görünümün sağ sütunundaki iki yerde 1'er küp vardır.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Önden (A) ve üstten (C) görünümleri verilen bir yapı için Arda ve Nil yorum yapıyor; üstten görünümde alttaki satır ön sıradır.<br>Arda: \"Bu yapıda en çok 11 küp olabilir.\"<br>Nil: \"Üstten görünümün sağ sütunundaki iki yerde 3'er küp vardır.\"<br><b>Arda ve Nil'in yorumlarından hangisi kesinlikle doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Arda",
     "Yalnız Nil",
     "Hiçbiri"
    ],
-   "cevap": "A",
-   "ilke": "Önden görünümdeki sütun yükseklikleri her yerin en çok katını belirler.",
-   "veri": "Sağ sütun önden 1 kat: iki yer 1'er; en çok 1 + 3 + 3 + 1 + 1 = 9.",
-   "sonuc": "Her ikisi de.",
+   "cevap": "B",
+   "ilke": "Önden ve üstten görünüm, küp sayısını tek biçimde belirlemeyebilir; en çok sayıda her yer sütunun en yüksek katı kadardır.",
+   "veri": "Önden sütunlar 2, 1, 3. Sol sütunda 2, orta sütunda 1, sağ sütunda 2 yer. En çok 2 + 2 + 1 + 3 + 3 = 11: Arda doğru. Sağ sütunda yalnız bir yerin 3 olması yeterli (ör. 3 ve 1): Nil'in yorumu kesin değil.",
+   "sonuc": "Yalnız Arda.",
    "celdiriciler": {
-    "B": "Eksik adım: Nil'i denetlememek.",
-    "C": "Eksik adım: Arda'yı denetlememek.",
-    "D": "Kavram yanılgısı."
+    "A": "Nil'in söylediği durumu tek olasılık sanmak.",
+    "C": "En çok sayıyı yanlış hesaplayıp Nil'in durumunu kesin sanmak.",
+    "D": "Görünümlerden en çok sayının bulunamayacağını sanmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G30.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G72.png",
    "bilesen": "c",
    "no": 61,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1848,7 +1848,7 @@
   {
    "mantik": "K6",
    "zorluk": "orta",
-   "kok": "Görselde 14 küplük kale biçimli bir yapı verilmiştir. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br>1. Önden görünüm &nbsp; 2. Sağdan görünüm &nbsp; 3. Üstten görünüm<br>a) 4 × 2'lik dikdörtgen<br>b) İki ucu 3 kat, ortası 1 kat<br>c) Önde 2, arkada 3 kat olan iki sütun<br><b>Görünümler açıklamalarla nasıl eşleşir?</b>",
+   "kok": "On dört küplük kale biçimli bir yapının görünümleri tarif edilmiş; A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br>1. Önden görünüm &nbsp; 2. Sağdan görünüm &nbsp; 3. Üstten görünüm<br>a) 4 × 2'lik dikdörtgen<br>b) İki ucu 3 kat, ortası 1 kat<br>c) Önde 2, arkada 3 kat olan iki sütun<br><b>Görünümler tariflerle doğru olarak nasıl eşleşir?</b>",
    "secenekler": [
     "1-b, 2-c, 3-a",
     "1-c, 2-b, 3-a",
@@ -1878,27 +1878,27 @@
   {
    "mantik": "K3",
    "zorluk": "zor",
-   "kok": "Görseldeki kale biçimli yapıda havada duran küp yoktur.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Bir kale yapma yarışması için Ali, kahverengi küplerle bir maket yapmış: 3 × 3'lük zeminin tamamı dolu, dört köşede ikinci kat var ve havada duran küp yok.<br><b>Ali'nin maketiyle ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
-    "Zemin katta 8 küp vardır.",
-    "Arka sıradaki iki köşede 3'er küp üst üste durur.",
-    "Ön sıradaki iki köşede 2'şer küp üst üste durur.",
-    "Yapıda 12 küp vardır."
+    "Zemin katta 9 küp vardır.",
+    "Dört köşede 2'şer küp üst üste durur.",
+    "Üstten görünümde 9 birim kare vardır.",
+    "Makette 17 küp vardır."
    ],
    "cevap": "D",
-   "ilke": "Zemin 4 · 2 = 8; köşelerde 2 + 2 + 1 + 1 küp daha.",
-   "veri": "8 + 6 = 14.",
-   "sonuc": "Yanlış olan: 12 küp.",
+   "ilke": "Küp sayısı, katlardaki küp sayılarının toplamıdır.",
+   "veri": "Zemin 3 × 3 = 9, ikinci kat 4: 9 + 4 = 13 küp.",
+   "sonuc": "Makette 13 küp vardır; D yanlıştır.",
    "celdiriciler": {
-    "A": "Sayma hatası: zemini yanlış saymak.",
-    "B": "Görsel okuma hatası: arka kuleleri yanlış saymak.",
-    "C": "Görsel okuma hatası: ön kuleleri yanlış saymak."
+    "A": "Doğru ifade: 3 × 3 = 9.",
+    "B": "Doğru ifade: köşelerde ikinci kat var.",
+    "C": "Doğru ifade: zeminin tamamı dolu."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G31.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G73.png",
    "bilesen": "c",
    "no": 63,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1909,7 +1909,7 @@
   {
    "mantik": "K2",
    "zorluk": "kolay",
-   "kok": "Görselde küplerle yapılmış bir şehir maketi verilmiştir. Maket A okunun yönünden (önden) fotoğraflanacaktır.<br><b>Fotoğrafta soldan sağa sütunların kat sayıları hangisi olur?</b>",
+   "kok": "Küplerle yapılmış bir şehir maketi, A okunun yönünden (önden) fotoğraflanacak.<br><b>Fotoğrafta soldan sağa sütunların kat sayıları nasıl görünür?</b>",
    "secenekler": [
     "2, 1, 1, 1",
     "4, 2, 5, 2",
@@ -1939,26 +1939,26 @@
   {
    "mantik": "K13",
    "zorluk": "orta",
-   "kok": "Görseldeki şehir maketinde havada duran küp yoktur. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br>Ayla: \"Maketteki en yüksek blok 5 küptür.\"<br>Bora: \"Sağdan bakıldığında 5 kat yüksekliğinde bir sütun görülür.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Gri küplerden yapılmış bir site maketinde havada duran küp yok. Ayla ve Bora maketi incelerken şunları söylüyor (A önden, B sağdan, C üstten bakış):<br>Ayla: \"Maketteki en yüksek blok 4 küptür.\"<br>Bora: \"Önden çekilen fotoğrafta soldan ikinci blok 1 katlı görünür.\"<br><b>Ayla ve Bora'nın söylediklerinden hangisi doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Ayla",
     "Yalnız Bora",
     "Hiçbiri"
    ],
-   "cevap": "A",
-   "ilke": "En yüksek blok her yönden en yüksek sütun olarak görülür.",
-   "veri": "5 katlı blok sağdan da görülür.",
-   "sonuc": "Her ikisi de.",
+   "cevap": "B",
+   "ilke": "Önden fotoğrafta her sütunun en yüksek bloğu görülür.",
+   "veri": "Arka sıra 3, 1, 4, 2; ön sıra 1, 2, 1, 1. En yüksek blok 4 kat: Ayla doğru. Soldan ikinci sütunda öndeki blok 2 katlı olduğundan fotoğrafta 2 kat görünür: Bora yanlış.",
+   "sonuc": "Yalnız Ayla.",
    "celdiriciler": {
-    "B": "Eksik adım: Bora'yı denetlememek.",
-    "C": "Eksik adım: Ayla'yı denetlememek.",
-    "D": "Kavram yanılgısı."
+    "A": "Soldan ikinci sütunda yalnız arka sıradaki 1 katlı bloğa bakmak.",
+    "C": "En yüksek bloğu yanlış saymak.",
+    "D": "Hem en yüksek bloğu hem önden görünümü yanlış okumak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G32.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G74.png",
    "bilesen": "b",
    "no": 65,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -1969,7 +1969,7 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde bir yapı, D oku (soldan bakış) ve dört aday görünüm (I–IV) verilmiştir.<br><b>Yapının soldan görünümü hangisidir?</b>",
+   "kok": "D oku bir yapıya soldan bakışı gösteriyor; yanında dört aday görünüm (I–IV) var.<br><b>Yapının soldan görünümü hangisidir?</b>",
    "secenekler": [
     "I",
     "II",
@@ -1999,27 +1999,27 @@
   {
    "mantik": "K10",
    "zorluk": "zor",
-   "kok": "Görselde bir yapı, D oku (soldan bakış) ve dört aday görünüm verilmiştir. Bir öğrenci soldan görünüm olarak IV'ü seçmiştir.<br><b>Öğrencinin hatası aşağıdakilerden hangisidir?</b>",
+   "kok": "Soldan bakışı gösteren D oku ile bir yapı ve dört aday görünüm (I–IV) veriliyor. Kerem, yapının soldan görünümü olarak IV'ü seçiyor.<br><b>Kerem'in seçimiyle ilgili aşağıdakilerden hangisi doğrudur?</b>",
    "secenekler": [
     "IV, yapının üstten görünümüdür; doğru cevap II'dir.",
-    "IV, yapının sağdan görünümüdür; soldan görünüm onun ayna görüntüsü olan III'tür.",
-    "Öğrenci haklıdır; IV soldan görünümdür.",
-    "IV, yapının önden görünümüdür; soldan bakışta yapı iki sıra ve iki kat görüldüğünden doğru cevap 2 × 2'lik kare olan I'dir."
+    "IV, yapının önden görünümüdür; doğru cevap III'tür.",
+    "Kerem haklıdır; IV soldan görünümdür.",
+    "IV, yapının sağdan görünümüdür; soldan bakışta ön sıra sağda kalır, bu yüzden doğru görünüm onun ayna görüntüsü olan I'dir."
    ],
    "cevap": "D",
-   "ilke": "Soldan bakışta sütunlar ön ve arka sıralara göre görülür.",
-   "veri": "Her iki sıra 2 kat: 2 × 2.",
-   "sonuc": "IV önden görünüm.",
+   "ilke": "Soldan görünüm, sağdan görünümün sağ-sol yönünde ayna görüntüsüdür.",
+   "veri": "Arka sıranın en yüksek sütunu 2, ön sıranınki 3 kat. Soldan bakışta arka sıra solda, ön sıra sağda: 2, 3 (I). IV ise 3, 2 olan sağdan görünümdür.",
+   "sonuc": "D.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: üstten görünümle karıştırmak.",
-    "B": "Kavram yanılgısı: sağdan görünümle karıştırmak.",
-    "C": "Kavram yanılgısı: öğrenciyi doğru saymak."
+    "A": "Kavram yanılgısı: görünümleri bakış yönüyle eşleştirmemek.",
+    "B": "Kavram yanılgısı: III'ün önden görünüm olduğunu soldan görünüm sanmak.",
+    "C": "Kavram yanılgısı: sağdan ve soldan görünümü aynı sanmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G33.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G75.png",
    "bilesen": "c",
    "no": 67,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2030,7 +2030,7 @@
   {
    "mantik": "K1",
    "zorluk": "orta",
-   "kok": "Görselde A ve B yapılarının sayılı üstten görünümleri verilmiştir; her ikisinde de alttaki satır ön sıradır.<br>I. A yapısında 8 küp vardır.<br>II. B yapısında 8 küp vardır.<br>III. A ve B yapılarının önden görünümleri aynıdır.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "İki yapının (A ve B) sayılı kat planları veriliyor; her ikisinde de alttaki satır ön sıradır.<br>I. A yapısında 8 küp vardır.<br>II. B yapısında 8 küp vardır.<br>III. A ve B yapılarının önden görünümleri aynıdır.<br><b>Kat planlarına göre hangi ifadeler doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -2060,26 +2060,26 @@
   {
    "mantik": "K12",
    "zorluk": "zor",
-   "kok": "Görseldeki A ve B kat planları şu karar ağacıyla karşılaştırılacaktır:<br>1. soru: \"Küp sayıları eşit mi?\" Hayır → \"Farklı\". Evet → 2. soru.<br>2. soru: \"Önden görünümleri aynı mı?\" Evet → \"Benzer\". Hayır → \"Eş sayılı\".<br><b>A ve B yapıları hangi sonuca ulaşır?</b>",
+   "kok": "Bir sınıfta yapılar şu karar ağacıyla sınıflandırılıyor (kat planlarında alttaki satır ön sıradır):<br>1. soru: \"Küp sayıları eşit mi?\" Hayır → \"Farklı\". Evet → 2. soru.<br>2. soru: \"Önden görünümleri aynı mı?\" Evet → \"Benzer\". Hayır → \"Eş sayılı\".<br><b>Kat planları verilen A ve B yapıları hangi sonuca ulaşır?</b>",
    "secenekler": [
     "Benzer",
     "Farklı",
     "Karar verilemez",
     "Eş sayılı"
    ],
-   "cevap": "D",
-   "ilke": "Sorular sırayla uygulanır.",
-   "veri": "8 = 8; önden görünümler farklı.",
-   "sonuc": "Eş sayılı.",
+   "cevap": "A",
+   "ilke": "Kat planında sayıların toplamı küp sayısını, sütunlardaki en büyük sayılar önden görünümü verir.",
+   "veri": "A: 2 + 1 + 1 + 3 = 7; B: 1 + 3 + 2 + 1 = 7 → eşit. Önden A: 2, 3; B: 2, 3 → aynı. Sonuç: Benzer.",
+   "sonuc": "Benzer.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: önden görünümleri aynı sanmak.",
-    "B": "Sayma hatası: küp sayılarını farklı bulmak.",
-    "C": "Karar hatası."
+    "B": "Küp sayılarını yanlış toplayıp farklı sanmak.",
+    "C": "Kat planından önden görünümün bulunamayacağını sanmak.",
+    "D": "Önden görünümde yalnız ön sırayı alıp görünümleri farklı sanmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G34.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G76.png",
    "bilesen": "c",
    "no": 69,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2090,7 +2090,7 @@
   {
    "mantik": "K2",
    "zorluk": "zor",
-   "kok": "Görseldeki 9 küplük yapıda iki kırmızı küp vardır: biri görselde görülen ön sıranın sol üst küpü, diğeri arka sıranın ortasında en altta bulunan ve görselde görünmeyen küptür. Bu iki küp çıkarılacaktır. (A oku önden, B oku sağdan, C oku üstten bakış yönünü gösterir.)<br><b>Bu işlemden sonra hangi görünümler değişir?</b>",
+   "kok": "Dokuz küplük bir yapıda iki kırmızı küp var: biri ön sıranın sol üst küpü, diğeri arka sıranın ortasında en altta bulunan ve dışarıdan görünmeyen küp. Bu iki küp çıkarılacak. A, B ve C okları önden, sağdan ve üstten bakışı gösteriyor.<br><b>Bu işlemden sonra hangi görünümler değişir?</b>",
    "secenekler": [
     "Yalnız önden",
     "Önden ve üstten",
@@ -2120,7 +2120,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görseldeki 9 küplük yapıdan, biri görünmeyen iki kırmızı küp çıkarılmıştır.<br><b>Yapıda kaç küp kalır?</b>",
+   "kok": "Sena'nın yapısında havada duran küp yok. Sena, yapıdaki kırmızı küplerin hepsini çıkarıyor.<br><b>Yapıda kaç küp kalır?</b>",
    "secenekler": [
     "6",
     "7",
@@ -2128,18 +2128,18 @@
     "9"
    ],
    "cevap": "B",
-   "ilke": "Çıkarılan küpler kadar azalır.",
-   "veri": "9 − 2 = 7.",
+   "ilke": "Küp sayısı, çıkarılan küp sayısı kadar azalır.",
+   "veri": "Arka sıra 3, 2, 1; ön sıra 2, 1, 1 → 10 küp. 3 kırmızı küp çıkınca 10 − 3 = 7.",
    "sonuc": "7.",
    "celdiriciler": {
-    "D": "Kavram yanılgısı: çıkarmayı yok saymak.",
-    "C": "İşlem hatası.",
-    "A": "İşlem hatası."
+    "A": "İşlem hatası: bir küpü fazla çıkarmak.",
+    "C": "Okuma hatası: kırmızı küplerden yalnız ikisini görmek.",
+    "D": "Okuma hatası: yalnız bir kırmızı küp çıkarmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G35.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G77.png",
    "bilesen": "a",
    "no": 71,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2150,7 +2150,7 @@
   {
    "mantik": "K2",
    "zorluk": "zor",
-   "kok": "Görseldeki basamaklı yapıda havada duran küp ve boşluk yoktur.<br><b>Yapının sayılı üstten görünümünde arka, orta ve ön satırlar soldan sağa hangisidir?</b>",
+   "kok": "Turuncu küplerden yapılmış basamaklı bir yapıda havada duran küp ve boşluk yok.<br><b>Yapının sayılı üstten görünümünde arka, orta ve ön satırlar soldan sağa nasıldır?</b>",
    "secenekler": [
     "Arka: 3, 2, 1 · Orta: 2, 1, 1 · Ön: 1, 1, 1",
     "Arka: 3, 3, 3 · Orta: 2, 2, 2 · Ön: 1, 1, 1",
@@ -2181,26 +2181,26 @@
   {
    "mantik": "K4",
    "zorluk": "zor",
-   "kok": "Görseldeki basamaklı yapıda havada duran küp ve boşluk yoktur.<br><b>Yapıda kaç küp vardır?</b>",
+   "kok": "Bir stadyum tribününün maketi turuncu küplerle yapılmış; makette havada duran küp ve boşluk yok.<br><b>Tribün maketinde kaç küp vardır?</b>",
    "secenekler": [
-    "10",
-    "12",
+    "9",
     "14",
-    "17"
+    "16",
+    "18"
    ],
    "cevap": "C",
-   "ilke": "Kat planındaki sayıların toplamı alınır.",
-   "veri": "6 + 5 + 3 = 14.",
-   "sonuc": "14.",
+   "ilke": "Kat planındaki sayıların toplamı küp sayısını verir.",
+   "veri": "Arka sıra 3, 3, 2; orta sıra 2, 2, 1; ön sıra 1, 1, 1: 8 + 5 + 3 = 16.",
+   "sonuc": "16.",
    "celdiriciler": {
-    "B": "Sayma hatası: gizli küpleri eksik saymak.",
-    "A": "Sayma hatası: yalnız görünen küpleri saymak.",
-    "D": "Sayma hatası: fazla saymak."
+    "A": "Kavram yanılgısı: üstten görünümdeki kareleri (9) saymak.",
+    "B": "Sayma hatası: arka sıradaki bir sütunu eksik saymak.",
+    "D": "Kavram yanılgısı: bütün sütunları 2 kat sanmak (9 · 2)."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G36.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G78.png",
    "bilesen": "c",
    "no": 73,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2211,7 +2211,7 @@
   {
    "mantik": "K4",
    "zorluk": "kolay",
-   "kok": "Görselde bir depo rafına küp biçimli koliler istiflenmiştir. Her kolinin altında koli ya da raf vardır.<br><b>İstifte kaç koli vardır?</b>",
+   "kok": "Bir depo rafına küp biçimli koliler istiflenmiş; her kolinin altında koli ya da raf var.<br><b>Rafta kaç koli vardır?</b>",
    "secenekler": [
     "12",
     "13",
@@ -2241,26 +2241,26 @@
   {
    "mantik": "K3",
    "zorluk": "kolay",
-   "kok": "Görseldeki koli istifinde her kolinin altında koli ya da raf vardır.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Bir kargo şubesinde küp biçimli koliler rafa üç kat hâlinde istiflenmiş; her kolinin altında koli ya da raf var.<br><b>Bu istifle ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
-    "İstifte 15 koli vardır.",
-    "Alt iki katın her birinde 6 koli vardır.",
-    "Önden görünüm 3 kat yüksekliğindedir.",
-    "En üst katta 4 koli vardır."
+    "İstifte 17 koli vardır.",
+    "En alt katta 8 koli vardır.",
+    "Önden bakıldığında istif 3 kat yüksekliğinde görünür.",
+    "Orta katta 8 koli vardır."
    ],
    "cevap": "D",
-   "ilke": "Üst katta 3 koli görülür.",
-   "veri": "6 + 6 + 3 = 15.",
-   "sonuc": "Yanlış olan: üst katta 4.",
+   "ilke": "İstifteki koli sayısı, katlardaki koli sayılarının toplamıdır.",
+   "veri": "Alt kat 4 × 2 = 8, orta kat 3 × 2 = 6, üst kat 3: 17 koli.",
+   "sonuc": "Orta katta 6 koli vardır; D yanlıştır.",
    "celdiriciler": {
-    "A": "Sayma hatası.",
-    "B": "Sayma hatası.",
-    "C": "Görsel okuma hatası."
+    "A": "Doğru ifade: 8 + 6 + 3 = 17.",
+    "B": "Doğru ifade: 4 × 2 = 8.",
+    "C": "Doğru ifade: en yüksek sütun 3 katlıdır."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G37.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G79.png",
    "bilesen": "b",
    "no": 75,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2271,7 +2271,7 @@
   {
    "mantik": "K2",
    "zorluk": "kolay",
-   "kok": "Görselde tek sıra hâlinde dizilmiş, kat sayıları soldan sağa 1, 3, 2, 4, 1 olan sütunlardan oluşan bir yapı verilmiştir.<br><b>Yapının sağdan görünümü nasıldır?</b>",
+   "kok": "Tek sıra hâlinde dizilmiş beş sütunun kat sayıları soldan sağa 1, 3, 2, 4 ve 1.<br><b>Bu yapının sağdan görünümü nasıldır?</b>",
    "secenekler": [
     "1 kat yüksekliğinde tek sütun",
     "4 kat yüksekliğinde tek sütun",
@@ -2301,26 +2301,26 @@
   {
    "mantik": "K9",
    "zorluk": "kolay",
-   "kok": "Görselde kat sayıları soldan sağa 1, 3, 2, 4, 1 olan tek sıralı bir yapı verilmiştir.<br>I. Yapıda 11 küp vardır.<br>II. Önden görünümde 11 birim kare vardır.<br>III. Üstten görünümde 5 birim kare vardır.<br><b>Doğruysa D, yanlışsa Y yazıldığında sıralama hangisi olur?</b>",
+   "kok": "Bir bahçe duvarı, tek sıra hâlinde dizilmiş eş küp biçimli taşlardan örülmüş; sütunların yükseklikleri farklı. A oku önden, B oku sağdan bakışı gösteriyor.<br>I. Duvarda 12 taş vardır.<br>II. Önden görünümde 12 birim kare vardır.<br>III. Üstten görünümde 12 birim kare vardır.<br><b>Doğru ifadeye D, yanlış ifadeye Y yazılırsa sıralama ne olur?</b>",
    "secenekler": [
     "D, Y, D",
     "D, D, Y",
     "Y, D, D",
     "D, D, D"
    ],
-   "cevap": "D",
-   "ilke": "Tek sıralı yapıda önden her küp görülür.",
-   "veri": "1 + 3 + 2 + 4 + 1 = 11; üstten 5 sütun.",
-   "sonuc": "D, D, D.",
+   "cevap": "B",
+   "ilke": "Tek sıralı yapıda önden görünümdeki kare sayısı küp sayısına eşittir; üstten görünümde her sütun tek karedir.",
+   "veri": "Sütunlar 3, 1, 4, 2, 2 → 12 taş; tek sıra olduğundan önden 12 kare. Üstten 5 sütun → 5 kare.",
+   "sonuc": "D, D, Y.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: önden görünümde küplerin gizlendiğini sanmak.",
-    "B": "Sayma hatası: üstten kareleri yanlış saymak.",
-    "C": "İşlem hatası."
+    "A": "Önden görünümde bazı taşların gizlendiğini sanmak.",
+    "C": "Taşları yanlış sayıp üstten görünümü küp sayısı sanmak.",
+    "D": "Üstten görünümdeki kareleri küp sayısı sanmak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G38.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G80.png",
    "bilesen": "b",
    "no": 77,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2331,7 +2331,7 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde bir yapının sayılı üstten görünümü, B oku (sağdan bakış) ve dört aday görünüm (I–IV) verilmiştir.<br><b>Yapının sağdan görünümü hangisidir?</b>",
+   "kok": "Sayılı kat planı verilen bir yapıya B okunun yönünden, yani sağdan bakılıyor; altta dört aday görünüm (I–IV) var.<br><b>Yapının sağdan görünümü hangisidir?</b>",
    "secenekler": [
     "I",
     "II",
@@ -2361,27 +2361,27 @@
   {
    "mantik": "K3",
    "zorluk": "zor",
-   "kok": "Görselde bir yapının sayılı üstten görünümü ve B oku (sağdan bakış) verilmiştir; üst satır arka sıradır.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Bir oyun parkı tasarımcısı, küp biçimli tırmanma bloklarının kat planını hazırlamış; üst satır arka sıradır ve B oku sağdan bakışı gösteriyor.<br><b>Plana göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
-    "Yapıda 14 küp vardır.",
-    "Sağdan görünümde en yüksek sütun en solda görülür.",
+    "Yapıda 16 küp vardır.",
+    "Sağdan görünümde en kısa sütun en solda görülür.",
     "Önden görünümde orta sütun 3 kattır.",
-    "Sağdan görünümde 7 birim kare vardır."
+    "Sağdan görünümde 9 birim kare vardır."
    ],
-   "cevap": "B",
-   "ilke": "Sağdan bakışta arka sıra sağda görülür; en yüksek sütun arka sıradadır.",
-   "veri": "En yüksek sütun sağdadır.",
-   "sonuc": "Yanlış olan: en solda.",
+   "cevap": "D",
+   "ilke": "Sağdan görünümde ön sıra solda görülür; her sıranın en büyük sayısı kadar kare çizilir.",
+   "veri": "Toplam 6 + 5 + 5 = 16. Sağdan bakışta ön sıra solda: sıraların en büyükleri ön 2, orta 3, arka 3 → 2, 3, 3; 8 kare. Önden orta sütun 1, 3, 2 → 3.",
+   "sonuc": "Sağdan görünümde 8 kare vardır; D yanlıştır.",
    "celdiriciler": {
-    "A": "Sayma hatası.",
-    "C": "Kavram yanılgısı: sütunu yanlış okumak.",
-    "D": "Sayma hatası."
+    "A": "Doğru ifade: 2 + 1 + 3 + 1 + 3 + 1 + 2 + 2 + 1 = 16.",
+    "B": "Doğru ifade: ön sıranın en büyüğü 2'dir ve solda görülür.",
+    "C": "Doğru ifade: orta sütunun en büyük sayısı 3'tür."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G39.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G81.png",
    "bilesen": "c",
    "no": 79,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2392,7 +2392,7 @@
   {
    "mantik": "K13",
    "zorluk": "orta",
-   "kok": "Görseldeki salonda Zeynep ve Emre küplerle yapılar kurmaktadır.<br>Zeynep: \"Üstten görünümdeki kare sayısı, yapıdaki küp sayısından fazla olamaz.\"<br>Emre: \"Önden görünümdeki kare sayısı, yapıdaki küp sayısına her zaman eşittir.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Zeynep ve Emre küplerle yapılar kuruyor. Emre bir yapı kurup önden görünümünü yanına çizmiş.<br>Zeynep: \"Üstten görünümdeki kare sayısı, yapıdaki küp sayısından fazla olamaz.\"<br>Emre: \"Önden görünümdeki kare sayısı, yapıdaki küp sayısına her zaman eşittir.\"<br><b>Emre'nin yapısı da düşünüldüğünde kimin söylediği doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Zeynep",
@@ -2400,8 +2400,8 @@
     "Hiçbiri"
    ],
    "cevap": "B",
-   "ilke": "Her kare en az bir küpe karşılık gelir; arkadaki küpler önden görülmez.",
-   "veri": "Emre'nin ifadesi tek sıralı yapılarda doğrudur, her zaman değil.",
+   "ilke": "Üstten görünümde her sütun bir kare olarak görülür; önden görünüm arkadaki küpleri göstermez.",
+   "veri": "Her sütunda en az 1 küp olduğundan üstten kare sayısı küp sayısını aşamaz: Zeynep doğru. Emre'nin yapısında 8 küp var, önden görünümde 5 kare: Emre yanlış.",
    "sonuc": "Yalnız Zeynep.",
    "celdiriciler": {
     "A": "Kavram yanılgısı: Emre'yi de doğru saymak.",
@@ -2411,7 +2411,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "resim",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G40.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G82.png",
    "bilesen": "c",
    "no": 80,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2422,7 +2422,7 @@
   {
    "mantik": "K7",
    "zorluk": "zor",
-   "kok": "Görseldeki Zeynep, sayılı üstten görünümü verilen bir yapıyı kuracaktır. Bunun için şu işleri yapacaktır:<br>a) Her yere, karede yazan sayı kadar küpü üst üste koy.<br>b) Kurduğun yapının önden görünümünü çizip planla karşılaştır.<br>c) Plandaki dolu karelerin yerlerini zeminde belirle.<br><b>İşlerin doğru sıralanışı hangisidir?</b>",
+   "kok": "Zeynep, kartındaki kat planına göre bir yapı kuracak. Bunun için şu işleri yapacak:<br>a) Her yere, karede yazan sayı kadar küpü üst üste koy.<br>b) Kurduğun yapının önden görünümünü çizip planla karşılaştır.<br>c) Plandaki dolu karelerin yerlerini zeminde belirle.<br><b>Zeynep işleri hangi sırayla yapmalıdır?</b>",
    "secenekler": [
     "a, c, b",
     "b, c, a",
@@ -2431,7 +2431,7 @@
    ],
    "cevap": "D",
    "ilke": "Önce yerleşim, sonra katlar, en son denetim.",
-   "veri": "c → a → b.",
+   "veri": "Önce yerler belirlenir (c), sonra küpler konur (a), en son önden görünüm çizilip denetlenir (b).",
    "sonuc": "c, a, b.",
    "celdiriciler": {
     "A": "Kavram yanılgısı: yerleri belirlemeden küp koymak.",
@@ -2441,7 +2441,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "resim",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G40.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G83.png",
    "bilesen": "b",
    "no": 81,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2452,7 +2452,7 @@
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Görseldeki Emre, bir yapının sağdan görünümünü çizerken yanlışlıkla yapıya soldan bakmıştır.<br><b>Emre'nin çizimi için aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Emre, turuncu yapının sağdan görünümünü çizmek isterken yanlışlıkla yapıya D okunun yönünden, yani soldan bakmış ve yandaki çizimi yapmış. B oku doğru bakış yönünü gösteriyor.<br><b>Emre'nin çizimi için aşağıdakilerden hangisi doğrudur?</b>",
    "secenekler": [
     "Çizimi, doğru sağdan görünümün sağ-sol yönünde ayna görüntüsü olur.",
     "Çizimi, doğru sağdan görünümle tamamen aynı olur.",
@@ -2461,7 +2461,7 @@
    ],
    "cevap": "A",
    "ilke": "Karşılıklı yönlerden görünümler birbirinin ayna görüntüsüdür.",
-   "veri": "Soldan görünüm = sağdan görünümün aynası.",
+   "veri": "Doğru sağdan görünüm (ön sıra solda): 1, 2, 3. Emre'nin soldan bakışla çizdiği: 3, 2, 1; bu, doğru görünümün sağ-sol aynasıdır.",
    "sonuc": "Ayna görüntüsü.",
    "celdiriciler": {
     "B": "Kavram yanılgısı: aynı sanmak.",
@@ -2472,7 +2472,7 @@
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "resim",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G40.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G84.png",
    "bilesen": "b",
    "no": 82,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2483,7 +2483,7 @@
   {
    "mantik": "K6",
    "zorluk": "kolay",
-   "kok": "Görseldeki Zeynep ve Emre üç yapı kurmuştur:<br>1. 2 × 2 × 2'lik küp &nbsp; 2. Önden bakıldığında yan yana duran 3 küp &nbsp; 3. Bir küpün üzerine konmuş bir küp<br>a) Önden görünümde 3 kare &nbsp; b) Önden görünümde 4 kare &nbsp; c) Önden görünümde 2 kare<br><b>Yapılar önden görünümlerle nasıl eşleşir?</b>",
+   "kok": "Masaya üç yapı konmuş: 1) 2 × 2 × 2'lik küp, 2) yan yana duran 3 küp, 3) üst üste konmuş 2 küp. Her yapıya A okunun yönünden bakılıyor.<br>a) Önden görünümde 3 kare &nbsp; b) Önden görünümde 4 kare &nbsp; c) Önden görünümde 2 kare<br><b>Yapılar önden görünümleriyle nasıl eşleşir?</b>",
    "secenekler": [
     "1-b, 2-a, 3-c",
     "1-a, 2-b, 3-c",
@@ -2502,7 +2502,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "resim",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G40.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.4.1/M741_G85.png",
    "bilesen": "a",
    "no": 83,
    "ogrenme_ciktisi": "MAT.7.4.1 Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme",
@@ -2513,7 +2513,7 @@
   {
    "mantik": "K1",
    "zorluk": "kolay",
-   "kok": "Tabloda eş küplerden oluşan bir yapının sayılı üstten görünümü verilmiştir. <br>I. Yapıda 7 küp vardır.<br>II. Önden görünümde soldan sağa sütunlar 2 ve 3 katlıdır.<br>III. Sağdan görünümde soldan sağa sütunlar 2 ve 3 katlıdır.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Aras'ın kurduğu yapının sayılı kat planı tabloda veriliyor.<br>I. Yapıda 7 küp vardır.<br>II. Önden görünümde soldan sağa sütunlar 2 ve 3 katlıdır.<br>III. Sağdan görünümde soldan sağa sütunlar 2 ve 3 katlıdır.<br><b>Tabloya göre hangi ifadeler doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -2561,7 +2561,7 @@
   {
    "mantik": "K1",
    "zorluk": "zor",
-   "kok": "Eş küplerle oluşturulan yapılarla ilgili şu ifadeler verilmiştir:<br>I. Üstten görünümdeki kare sayısı, yapının zemindeki sütun sayısına eşittir.<br>II. Bir yapının önden ve arkadan görünümleri birbirinin ayna görüntüsüdür.<br>III. Bir yapının önden, sağdan ve üstten görünümleri verilirse küp sayısı her zaman tek biçimde bulunur.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Küp yapılar konusunun sonunda öğretmen tahtaya üç ifade yazıyor:<br>I. Üstten görünümdeki kare sayısı, yapının zemindeki sütun sayısına eşittir.<br>II. Bir yapının önden ve arkadan görünümleri birbirinin ayna görüntüsüdür.<br>III. Bir yapının önden, sağdan ve üstten görünümleri verilirse küp sayısı her zaman tek biçimde bulunur.<br><b>Tahtadaki ifadelerden hangileri doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -2590,7 +2590,7 @@
   {
    "mantik": "K1",
    "zorluk": "orta",
-   "kok": "3 sütun, 2 sıra ve 2 kattan oluşan, boşluksuz bir blok yapı kurulmuştur.<br>I. Yapıda 12 küp vardır.<br>II. Önden görünümde 6 birim kare vardır.<br>III. Sağdan görünümde 4 birim kare vardır.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Bir ambalaj firması, eş küp biçimli sabunları 3 sütun, 2 sıra ve 2 kat olacak biçimde boşluksuz bir kutuya yerleştiriyor.<br>I. Kutuda 12 sabun vardır.<br>II. Sabun bloğunun önden görünümünde 6 birim kare vardır.<br>III. Sabun bloğunun sağdan görünümünde 4 birim kare vardır.<br><b>Sabun bloğuyla ilgili hangi ifadeler doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız II",
@@ -2619,7 +2619,7 @@
   {
    "mantik": "K1",
    "zorluk": "zor",
-   "kok": "Bir yapının kat planı tabloda gösterilmiştir; her sayı o yerdeki küp sayısıdır. <br>I. Yapıda 10 küp vardır.<br>II. Önden görünümde soldan sağa sütunlar 3, 1 ve 2 katlıdır.<br>III. Sağdan görünümde soldan sağa sütunlar 2, 3 ve 1 katlıdır.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Bir müze görevlisi, sergideki küp heykelin kat planını tabloya yazmış; her sayı o yerdeki küp sayısıdır.<br>I. Yapıda 10 küp vardır.<br>II. Önden görünümde soldan sağa sütunlar 3, 1 ve 2 katlıdır.<br>III. Sağdan görünümde soldan sağa sütunlar 2, 3 ve 1 katlıdır.<br><b>Heykelle ilgili hangi ifadeler doğrudur?</b>",
    "secenekler": [
     "I ve II",
     "I ve III",
@@ -2676,7 +2676,7 @@
   {
    "mantik": "K1",
    "zorluk": "zor",
-   "kok": "Bir yapının önden görünümü yan yana 3 birim kare, üstten görünümü ise 2 satır ve 3 sütundan oluşan dolu bir dikdörtgendir.<br>I. Yapı 6 küptür.<br>II. Yapının sağdan görünümünde 3 birim kare vardır.<br>III. Yapıda 2 katlı bir sütun yoktur.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Bir yapının önden görünümü yan yana 3 birim kare, üstten görünümü ise 2 satır ve 3 sütundan oluşan dolu bir dikdörtgen.<br>I. Yapı 6 küptür.<br>II. Yapının sağdan görünümünde 3 birim kare vardır.<br>III. Yapıda 2 katlı bir sütun yoktur.<br><b>Bu iki görünümden hangi sonuçlar çıkarılabilir?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve III",
@@ -2705,7 +2705,7 @@
   {
    "mantik": "K1",
    "zorluk": "orta",
-   "kok": "Üstten görünümünde 5 birim kare bulunan bir yapıda, var olan sütunlardan birinin üstüne 1 küp eklenmiştir.<br>I. Üstten görünümdeki kare sayısı değişmez.<br>II. Yapıdaki küp sayısı 1 artar.<br>III. Önden görünüm mutlaka değişir.<br><b>Yukarıdakilerden hangileri doğrudur?</b>",
+   "kok": "Üstten görünümünde 5 birim kare bulunan bir yapıda Nehir, var olan sütunlardan birinin üstüne 1 küp ekliyor.<br>I. Üstten görünümdeki kare sayısı değişmez.<br>II. Yapıdaki küp sayısı 1 artar.<br>III. Önden görünüm mutlaka değişir.<br><b>Nehir'in yaptığı değişiklikle ilgili hangileri kesinlikle doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız II",
@@ -2734,7 +2734,7 @@
   {
    "mantik": "K3",
    "zorluk": "kolay",
-   "kok": "<b>Eş küplerle oluşturulan yapılar ve görünümleriyle ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Sınıf panosuna küp yapılarla ilgili dört bilgi kartı asılmış.<br><b>Kartlardaki bilgilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
     "Önden görünümde arka sıradaki küpler ayrıca görülmez.",
     "İzometrik kâğıtta küplerin dikey kenarları dikey çizilir.",
@@ -2764,7 +2764,7 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Tablodaki sayılar, bir yapının üstten görünümündeki her yerde üst üste duran küp sayısını göstermektedir. <br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Tablodaki sayılar, Alp'in kurduğu yapının üstten görünümündeki her yerde üst üste duran küp sayısını gösteriyor.<br><b>Alp'in yapısıyla ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
     "Yapıda 8 küp vardır.",
     "Önden görünümde 5 birim kare vardır.",
@@ -2812,7 +2812,7 @@
   {
    "mantik": "K3",
    "zorluk": "zor",
-   "kok": "Bir yapının önden görünümü 3 sütun ve 2 kattan oluşan dolu bir dikdörtgen, üstten görünümü 2 satır ve 3 sütundan oluşan dolu bir dikdörtgendir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Önden görünümü 3 sütun ve 2 kattan oluşan dolu bir dikdörtgen, üstten görünümü 2 satır ve 3 sütundan oluşan dolu bir dikdörtgen olan yapılar kurulacak.<br><b>Bu yapılarla ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
     "Yapı en çok 12 küptür.",
     "Yapı en az 9 küptür.",
@@ -2841,7 +2841,7 @@
   {
    "mantik": "K3",
    "zorluk": "kolay",
-   "kok": "<b>Sayı yazılmamış bir üstten görünümden aşağıdakilerden hangisi <u>bulunamaz</u>?</b>",
+   "kok": "Pelin'e sayı yazılmamış bir üstten görünüm veriliyor; yani yalnız hangi yerlerin dolu olduğunu biliyor.<br><b>Pelin bu çizimden aşağıdakilerden hangisini <u>bulamaz</u>?</b>",
    "secenekler": [
     "Yapının zeminde kaç sütun oluşturduğu",
     "Sütunların zemindeki yerleri",
@@ -2870,7 +2870,7 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Tek sıra hâlinde dizilmiş sütunların kat sayıları soldan sağa 2, 4, 1 ve 3'tür.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Tek sıra hâlinde dizilmiş dört sütunun kat sayıları soldan sağa 2, 4, 1 ve 3.<br><b>Bu yapıyla ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
     "Sağdan görünüm 10 kat yüksekliğindedir.",
     "Yapıda 10 küp vardır.",
@@ -2899,7 +2899,7 @@
   {
    "mantik": "K7",
    "zorluk": "kolay",
-   "kok": "Sayılı üstten görünümü verilen bir yapının önden görünümü çizilecektir:<br>a) Her sütundaki en büyük sayıyı bul.<br>b) Kareli kâğıtta her sütuna bu sayı kadar kare boya.<br>c) Plan üzerinde önden bakış yönünü belirle.<br><b>İşlerin doğru sıralanışı hangisidir?</b>",
+   "kok": "Kat planı verilen bir yapının önden görünümünü çizmek için Mina şu işleri yapacak:<br>a) Her sütundaki en büyük sayıyı bul.<br>b) Kareli kâğıtta her sütuna bu sayı kadar kare boya.<br>c) Plan üzerinde önden bakış yönünü belirle.<br><b>Mina işleri hangi sırayla yapmalıdır?</b>",
    "secenekler": [
     "a, c, b",
     "b, a, c",
@@ -2928,7 +2928,7 @@
   {
    "mantik": "K7",
    "zorluk": "kolay",
-   "kok": "P yapısının sayılı üstten görünümünde arka sıra 2, 2; ön sıra 1, 1'dir. R yapısı tek sıra, 3 sütun ve 3 kattan oluşan bir bloktur. S yapısı 2 × 2 × 2'lik bir küptür.<br><b>Yapılar küp sayılarına göre küçükten büyüğe nasıl sıralanır?</b>",
+   "kok": "Bir oyuncak kutusunda üç yapı var. P'nin kat planında arka sıra 2, 2; ön sıra 1, 1. R tek sıra, 3 sütun ve 3 kattan oluşan bir blok. S ise 2 × 2 × 2'lik bir küp.<br><b>Yapılar küp sayılarına göre küçükten büyüğe nasıl sıralanır?</b>",
    "secenekler": [
     "P, R, S",
     "S, P, R",
@@ -2957,7 +2957,7 @@
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "P yapısının sayılı üstten görünümünde arka sıra 3, 0; ön sıra 1, 2'dir. R yapısı tek sıra hâlinde 5 sütundan oluşur. S yapısı 2 × 2 × 2'lik bir küptür.<br><b>Yapılar üstten görünümlerindeki kare sayısına göre büyükten küçüğe nasıl sıralanır?</b>",
+   "kok": "Üç yapının üstten görünümleri karşılaştırılacak. P'nin kat planında arka sıra 3, 0; ön sıra 1, 2. R tek sıra hâlinde 5 sütundan oluşuyor. S ise 2 × 2 × 2'lik bir küp.<br><b>Yapılar üstten görünümlerindeki kare sayısına göre büyükten küçüğe nasıl sıralanır?</b>",
    "secenekler": [
     "R, S, P",
     "S, R, P",
@@ -2986,7 +2986,7 @@
   {
    "mantik": "K7",
    "zorluk": "zor",
-   "kok": "Üç yapının sayılı üstten görünümleri şöyledir:<br>P: arka sıra 1, 3, 2; ön sıra 2, 1, 1<br>R: arka sıra 2, 2; ön sıra 1, 1<br>S: arka sıra 1, 1, 1, 1; ön sıra 2, 1, 1, 1<br><b>Yapılar önden görünümlerindeki kare sayısına göre küçükten büyüğe nasıl sıralanır?</b>",
+   "kok": "Bir yarışmada üç takımın kurduğu yapıların kat planları şöyle:<br>P: arka sıra 1, 3, 2; ön sıra 2, 1, 1<br>R: arka sıra 2, 2; ön sıra 1, 1<br>S: arka sıra 1, 1, 1, 1; ön sıra 2, 1, 1, 1<br><b>Yapılar önden görünümlerindeki kare sayısına göre küçükten büyüğe nasıl sıralanır?</b>",
    "secenekler": [
     "S, R, P",
     "R, S, P",
@@ -3015,7 +3015,7 @@
   {
    "mantik": "K7",
    "zorluk": "zor",
-   "kok": "Önden ve üstten görünümü verilen bir yapı için gereken en az küp sayısı bulunacaktır:<br>a) Önden görünümden her sütunun en yüksek katını belirle.<br>b) Her sütunda yalnız bir yere bu yüksekliği, o sütunun diğer yerlerine 1'er küp koy.<br>c) Üstten görünümden küplerin bulunacağı yerleri belirle.<br>d) Küpleri topla.<br><b>İşlerin doğru sıralanışı hangisidir?</b>",
+   "kok": "Önden ve üstten görünümü verilen bir yapı için gereken en az küp sayısını bulmak isteyen Tolga şu adımları izleyecek:<br>a) Önden görünümden her sütunun en yüksek katını belirle.<br>b) Her sütunda yalnız bir yere bu yüksekliği, o sütunun diğer yerlerine 1'er küp koy.<br>c) Üstten görünümden küplerin bulunacağı yerleri belirle.<br>d) Küpleri topla.<br><b>Tolga adımları hangi sırayla uygulamalıdır?</b>",
    "secenekler": [
     "b, c, a, d",
     "d, c, a, b",
@@ -3044,7 +3044,7 @@
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "Sayılı üstten görünümü verilen bir yapı izometrik kâğıda çizilecektir:<br>a) En öndeki ve en alttaki küpleri çiz.<br>b) Arkadaki ve üstteki küpleri, öndeki küplerin gizlediği kenarları çizmeden ekle.<br>c) Sayılı üstten görünümü inceleyip her yerdeki küp sayısını belirle.<br><b>İşlerin doğru sıralanışı hangisidir?</b>",
+   "kok": "Sayılı üstten görünümü verilen bir yapıyı Lale izometrik kâğıda çizecek:<br>a) En öndeki ve en alttaki küpleri çiz.<br>b) Arkadaki ve üstteki küpleri, öndeki küplerin gizlediği kenarları çizmeden ekle.<br>c) Sayılı üstten görünümü inceleyip her yerdeki küp sayısını belirle.<br><b>Lale'nin izlemesi gereken sıra hangisidir?</b>",
    "secenekler": [
     "a, b, c",
     "b, a, c",
@@ -3073,7 +3073,7 @@
   {
    "mantik": "K7",
    "zorluk": "kolay",
-   "kok": "Tek sıralı bir yapıda soldan sağa 1., 2., 3. ve 4. sütunların kat sayıları 3, 1, 4 ve 2'dir.<br><b>Sütunlar kısadan uzuna nasıl sıralanır?</b>",
+   "kok": "Tek sıralı bir yapıda soldan sağa 1., 2., 3. ve 4. sütunların kat sayıları 3, 1, 4 ve 2.<br><b>Sütunlar kısadan uzuna nasıl sıralanır?</b>",
    "secenekler": [
     "2., 4., 1., 3.",
     "1., 2., 3., 4.",
@@ -3102,7 +3102,7 @@
   {
    "mantik": "K13",
    "zorluk": "orta",
-   "kok": "Ali: \"Üstten görünümü 2 × 2'lik kare olan bir yapı en az 4 küptür.\"<br>Sena: \"Önden görünümü 2 × 2'lik kare olan bir yapı en çok 4 küptür.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Ali ve Sena, küp yapıların görünümleri hakkında tartışıyor.<br>Ali: \"Üstten görünümü 2 × 2'lik kare olan bir yapı en az 4 küptür.\"<br>Sena: \"Önden görünümü 2 × 2'lik kare olan bir yapı en çok 4 küptür.\"<br><b>Hangi öğrencinin söylediği doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Ali",
@@ -3131,7 +3131,7 @@
   {
    "mantik": "K13",
    "zorluk": "zor",
-   "kok": "Önden, sağdan ve üstten görünümlerinin üçü de 2 × 2'lik kare olan bir yapı için iki öğrenci şunları söylemiştir:<br>Ozan: \"Bu yapı 4 küple kurulabilir.\"<br>Eda: \"Bu yapı en çok 8 küptür.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Önden, sağdan ve üstten görünümlerinin üçü de 2 × 2'lik kare olan bir yapı için Ozan ve Eda şunları söylüyor:<br>Ozan: \"Bu yapı 4 küple kurulabilir.\"<br>Eda: \"Bu yapı en çok 8 küptür.\"<br><b>Ozan ve Eda'dan hangisi haklıdır?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Ozan",
@@ -3160,7 +3160,7 @@
   {
    "mantik": "K13",
    "zorluk": "orta",
-   "kok": "Can: \"Bir yapıya bir küp eklenirse önden, sağdan ve üstten görünümlerinden en az biri mutlaka değişir.\"<br>Elif: \"Bir yapıdan bir küp çıkarılırsa yapıdaki küp sayısı 1 azalır.\"<br><b>Hangi öğrencilerin söylediği doğrudur?</b>",
+   "kok": "Can ve Elif, yapılara küp ekleme ve çıkarma üzerine konuşuyor.<br>Can: \"Bir yapıya bir küp eklenirse önden, sağdan ve üstten görünümlerinden en az biri mutlaka değişir.\"<br>Elif: \"Bir yapıdan bir küp çıkarılırsa yapıdaki küp sayısı 1 azalır.\"<br><b>Kimin söylediği her durumda doğrudur?</b>",
    "secenekler": [
     "Her ikisi de",
     "Yalnız Can",
@@ -3189,21 +3189,21 @@
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Melis, kurduğu yapının sayılı üstten görünümünü tabloya yazmıştır. Bora, önden görünümü çizerken yalnız ön sıradaki sayılara bakmış ve sütunları 1 ve 2 kat çizmiştir.<br><b>Bora'nın hatası aşağıdakilerden hangisidir?</b>",
+   "kok": "Melis, kurduğu yapının sayılı kat planını tabloya yazmış. Bora, önden görünümü çizerken yalnız ön sıradaki sayılara bakıp iki sütunu da 2 kat çizmiş.<br><b>Bora'nın hatası ve doğru çizim hangi seçenekte verilmiştir?</b>",
    "secenekler": [
-    "Önden görünümde sayılar toplanmalıdır; doğru çizimde sütunlar 3 ve 5 kattır.",
-    "Önden görünümde arka sıradaki sayılar alınmalıdır; ön sıra hiç dikkate alınmaz.",
+    "Önden görünümde sayılar toplanmalıdır; doğru çizimde sütunlar 5 ve 3 kattır.",
+    "Önden görünümde arka sıradaki sayılar alınmalıdır; doğru çizimde sütunlar 3 ve 1 kattır.",
     "Bora haklıdır; önden görünüm yalnız ön sırayla çizilir.",
-    "Önden görünümde her sütunun en büyük sayısı alınmalıdır; doğru çizimde sütunlar 2 ve 3 kattır."
+    "Önden görünümde her sütunun en büyük sayısı alınmalıdır; doğru çizimde sütunlar 3 ve 2 kattır."
    ],
    "cevap": "D",
    "ilke": "Arka sıradaki yüksek sütunlar öndekilerin üstünden görülür.",
-   "veri": "Sol: en çok 2; sağ: en çok 3.",
-   "sonuc": "2 ve 3 kat.",
+   "veri": "Sol sütun: 3 ve 2 → 3; sağ sütun: 1 ve 2 → 2.",
+   "sonuc": "3 ve 2; D.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: sayıları toplamak.",
+    "A": "İşlem hatası: sütundaki sayıları toplamak.",
     "B": "Kavram yanılgısı: yalnız arka sırayı almak.",
-    "C": "Kavram yanılgısı: Bora'yı doğru saymak."
+    "C": "Kavram yanılgısı: arka sıranın daha yüksek sütununu yok saymak."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3218,12 +3218,12 @@
     "satirlar": [
      [
       "Arka",
-      "2",
-      "3"
+      "3",
+      "1"
      ],
      [
       "Ön",
-      "1",
+      "2",
       "2"
      ]
     ]
@@ -3238,7 +3238,7 @@
   {
    "mantik": "K10",
    "zorluk": "zor",
-   "kok": "Bir yapının önden görünümü yan yana 3 birim kare, üstten görünümü tek sıra hâlinde 3 birim karedir. Ece, bu yapıda en çok 9 küp olabileceğini söylemiştir.<br><b>Ece'nin hatası aşağıdakilerden hangisidir?</b>",
+   "kok": "Ece'nin incelediği yapının önden görünümü yan yana 3 birim kare, üstten görünümü tek sıra hâlinde 3 birim kare. Ece, bu yapıda en çok 9 küp olabileceğini söylüyor.<br><b>Ece'nin yanılgısını hangi açıklama doğru biçimde gösterir?</b>",
    "secenekler": [
     "Önden görünüm her sütunun 1 kat olduğunu, üstten görünüm tek sıra olduğunu gösterir; yapı tam 3 küptür.",
     "Yapı en çok 6 küp olabilir; çünkü iki görünümdeki kareler toplanır.",
@@ -3268,7 +3268,7 @@
   {
    "mantik": "K10",
    "zorluk": "zor",
-   "kok": "Deniz, iki sıralı bir yapının sağdan görünümünü çizerken ön sıranın sütununu sağa, arka sıranınkini sola çizmiştir.<br><b>Deniz'in hatası aşağıdakilerden hangisidir?</b>",
+   "kok": "Deniz, iki sıralı bir yapının sağdan görünümünü çizerken ön sıranın sütununu sağa, arka sıranınkini sola çizmiş.<br><b>Deniz'in çizimi hakkında aşağıdakilerden hangisi doğrudur?</b>",
    "secenekler": [
     "Sağdan bakışta yalnız ön sıra görülür; arka sıra çizilmemelidir.",
     "Sağdan bakışta ön sıra solda, arka sıra sağda görülür; Deniz'in çizimi doğru görünümün ayna görüntüsü olmuştur.",
@@ -3298,7 +3298,7 @@
   {
    "mantik": "K6",
    "zorluk": "orta",
-   "kok": "Üç yapının sayılı üstten görünümleri verilmiştir:<br>1. Arka: 2, 1 · Ön: 1, 1<br>2. Arka: 3, 3 · Ön: 0, 1<br>3. Arka: 1, 1, 1 · Ön: 2, 2, 2<br>a) 7 küp &nbsp; b) 9 küp &nbsp; c) 5 küp<br><b>Yapılar küp sayılarıyla nasıl eşleşir?</b>",
+   "kok": "Bir sınıfta üç grup, kurdukları yapıların kat planlarını şöyle yazmış:<br>1. Arka: 2, 1 · Ön: 1, 1<br>2. Arka: 3, 3 · Ön: 0, 1<br>3. Arka: 1, 1, 1 · Ön: 2, 2, 2<br>a) 7 küp &nbsp; b) 9 küp &nbsp; c) 5 küp<br><b>Grupların yapıları küp sayılarıyla nasıl eşleşir?</b>",
    "secenekler": [
     "1-a, 2-c, 3-b",
     "1-c, 2-b, 3-a",
@@ -3327,7 +3327,7 @@
   {
    "mantik": "K6",
    "zorluk": "zor",
-   "kok": "1. 3 sütun, 2 sıra ve 2 kattan oluşan blok<br>2. Önden bakıldığında yan yana duran, tek sıralı 4 küp<br>3. Üst üste konmuş 3 küpten oluşan kule<br>a) Önden görünümde 6 kare &nbsp; b) Önden görünümde 4 kare &nbsp; c) Önden görünümde 3 kare<br><b>Yapılar önden görünümleriyle nasıl eşleşir?</b>",
+   "kok": "Bir oyuncakçının rafında üç küp yapı var:<br>1. 3 sütun, 2 sıra ve 2 kattan oluşan blok<br>2. Önden bakıldığında yan yana duran, tek sıralı 4 küp<br>3. Üst üste konmuş 3 küpten oluşan kule<br>a) Önden görünümde 6 kare &nbsp; b) Önden görünümde 4 kare &nbsp; c) Önden görünümde 3 kare<br><b>Raftaki yapılar önden görünümleriyle nasıl eşleşir?</b>",
    "secenekler": [
     "1-a, 2-b, 3-c",
     "1-b, 2-a, 3-c",
@@ -3356,7 +3356,7 @@
   {
    "mantik": "K9",
    "zorluk": "orta",
-   "kok": "I. Üstten görünümde her sütun bir kare olarak görülür.<br>II. Önden görünümde yapıdaki her küp ayrı bir kare olarak görülür.<br>III. Sağdan görünümde yapının ön sırası solda görülür.<br><b>Doğruysa D, yanlışsa Y yazıldığında sıralama hangisi olur?</b>",
+   "kok": "Küp yapıların görünümleriyle ilgili üç bilgi veriliyor:<br>I. Üstten görünümde her sütun bir kare olarak görülür.<br>II. Önden görünümde yapıdaki her küp ayrı bir kare olarak görülür.<br>III. Sağdan görünümde yapının ön sırası solda görülür.<br><b>Bilgiler doğruysa D, yanlışsa Y ile işaretlendiğinde hangi sıralama oluşur?</b>",
    "secenekler": [
     "D, D, D",
     "D, Y, D",
@@ -3385,7 +3385,7 @@
   {
    "mantik": "K9",
    "zorluk": "zor",
-   "kok": "Aşağıdaki tablo, bir yapının zeminindeki her yerde kaç küp bulunduğunu göstermektedir. <br>I. Yapıda 7 küp vardır.<br>II. Önden görünümde soldan sağa sütunlar 3 ve 2 katlıdır.<br>III. Sağdan görünümde soldan sağa sütunlar 3 ve 2 katlıdır.<br><b>Doğruysa D, yanlışsa Y yazıldığında sıralama hangisi olur?</b>",
+   "kok": "Tablo, Cem'in kurduğu yapının zeminindeki her yerde kaç küp bulunduğunu gösteriyor. Cem, aşağıdaki ifadelerin yanına doğruysa D, yanlışsa Y yazacak.<br>I. Yapıda 7 küp vardır.<br>II. Önden görünümde soldan sağa sütunlar 3 ve 2 katlıdır.<br>III. Sağdan görünümde soldan sağa sütunlar 3 ve 2 katlıdır.<br><b>Cem'in elde etmesi gereken sıralama hangisidir?</b>",
    "secenekler": [
     "D, D, Y",
     "D, Y, D",
@@ -3433,7 +3433,7 @@
   {
    "mantik": "K8",
    "zorluk": "kolay",
-   "kok": "\"Eş küplerle oluşturulan bir yapının üstten görünümünde her karenin içine o yerdeki ___ yazılırsa, bu sayıların toplamı yapıdaki ___ verir.\"<br><b>Boşluklara sırasıyla aşağıdakilerden hangisi gelmelidir?</b>",
+   "kok": "Bir ders kitabındaki şu cümlede iki boşluk var:<br>\"Eş küplerle oluşturulan bir yapının üstten görünümünde her karenin içine o yerdeki ___ yazılırsa, bu sayıların toplamı yapıdaki ___ verir.\"<br><b>Cümlenin doğru olması için boşluklara sırasıyla ne yazılmalıdır?</b>",
    "secenekler": [
     "sütun sayısı · kat sayısını",
     "kare sayısı · sütun sayısını",
@@ -3462,7 +3462,7 @@
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "\"Kat sayıları soldan sağa 2, 5 ve 3 olan tek sıralı bir yapının önden görünümünde ___ birim kare, sağdan görünümünde ___ birim kare vardır.\"<br><b>Boşluklara sırasıyla aşağıdakilerden hangisi gelmelidir?</b>",
+   "kok": "Kat sayıları soldan sağa 2, 5 ve 3 olan tek sıralı bir yapı için şu cümle tamamlanacak:<br>\"Yapının önden görünümünde ___ birim kare, sağdan görünümünde ___ birim kare vardır.\"<br><b>Boşluklara gelecek sayılar sırasıyla hangileridir?</b>",
    "secenekler": [
     "10 · 5",
     "10 · 10",
@@ -3491,7 +3491,7 @@
   {
    "mantik": "K12",
    "zorluk": "zor",
-   "kok": "İki sıralı bir yapıdaki küpler şu karar ağacıyla sınıflandırılmaktadır:<br>1. soru: \"Küpün önünde (önden bakışta onu kapatan) bir küp var mı?\" Hayır → \"Önden görünür\". Evet → 2. soru.<br>2. soru: \"Küpün üstünde bir küp var mı?\" Hayır → \"Üstten görünür\". Evet → \"Gizli\".<br>P: Ön sıranın en altındaki bir küp.<br>R: Arka sıradaki bir sütunun en üst küpü; önündeki sütun ondan daha yüksektir.<br>S: Arka sıradaki bir sütunun en alt küpü; önünde ve üstünde küp vardır.<br><b>P, R ve S sırasıyla hangi sınıfa girer?</b>",
+   "kok": "Ozan'ın kurduğu iki sıralı yapıdaki küpler bir karar ağacıyla sınıflandırılıyor:<br>1. soru: \"Küpün önünde (önden bakışta onu kapatan) bir küp var mı?\" Hayır → \"Önden görünür\". Evet → 2. soru.<br>2. soru: \"Küpün üstünde bir küp var mı?\" Hayır → \"Üstten görünür\". Evet → \"Gizli\".<br>P: Ön sıranın en altındaki bir küp.<br>R: Arka sıradaki bir sütunun en üst küpü; önündeki sütun ondan daha yüksektir.<br>S: Arka sıradaki bir sütunun en alt küpü; önünde ve üstünde küp vardır.<br><b>P, R ve S sırasıyla hangi sınıfa girer?</b>",
    "secenekler": [
     "Önden görünür · Gizli · Üstten görünür",
     "Önden görünür · Üstten görünür · Gizli",
@@ -3521,7 +3521,7 @@
   {
    "mantik": "K2",
    "zorluk": "kolay",
-   "kok": "Bir yapının sayılı üstten görünümü tek satırdan oluşmakta ve satırdaki sayılar soldan sağa 2, 3, 1'dir.<br><b>Yapının önden görünümünde kaç birim kare vardır?</b>",
+   "kok": "Sayılı kat planı tek satırdan oluşan bir yapıda sayılar soldan sağa 2, 3, 1.<br><b>Yapının önden görünümünde kaç birim kare vardır?</b>",
    "secenekler": [
     "3",
     "4",
