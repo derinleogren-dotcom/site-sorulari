@@ -479,11 +479,17 @@ def tarif(GD, n, baslik, malzemeler, adimlar, ust=None, ikonlar=(), W=1600, H=10
     c.kaydet(_ad(GD, n)); return _don(n)
 
 
-def akis(GD, n, kutular, baslik=None, W=1600, H=1000, sutun=None, ikonlar=None, renk="mavi"):
-    """Numaralı akış/adım şeridi: kutular metin listesi; '?' içeren kutu sarı vurgulanır."""
-    c = Tuval(W, H); nn = len(kutular); sut = sutun or (nn if nn <= 4 else math.ceil(nn / 2)); sat = math.ceil(nn / sut)
+def akis(GD, n, kutular, baslik=None, W=1600, H=None, sutun=None, ikonlar=None, renk="mavi", boy=38):
+    """Numaralı akış/adım şeridi: kutular metin listesi; '?' içeren kutu sarı vurgulanır. Yükseklik içeriğe göre."""
+    nn = len(kutular); sut = sutun or (nn if nn <= 4 else math.ceil(nn / 2)); sat = math.ceil(nn / sut)
     y0 = 110 if baslik else 30; g = 60
-    kw = (W - g * (sut + 1)) / sut; kh = (H - y0 - 30 - 40 * (sat - 1)) / sat
+    kw = (W - g * (sut + 1)) / sut
+    if H is None:
+        mx = max(satir_say(t, boy, kw - 36) for t in kutular)
+        kh = (kw * 0.62 if ikonlar else 90) + mx * boy * 1.3 + 40
+        H = int(y0 + 30 + sat * kh + 40 * (sat - 1))
+    c = Tuval(W, H)
+    kh = (H - y0 - 30 - 40 * (sat - 1)) / sat
     c.ekle(rect(0, 0, W, H, BEYAZ, sw=0.01))
     pos = []
     for i, t in enumerate(kutular):
@@ -491,7 +497,7 @@ def akis(GD, n, kutular, baslik=None, W=1600, H=1000, sutun=None, ikonlar=None, 
         x = g + s * (kw + g); y = y0 + r * (kh + 40)
         rk = "#FFF6D6" if "?" in t else AC.get(renk, "#E3EFF9")
         c.ekle(rect(x, y, kw, kh, rk, rx=18, sw=3), circle(x + 40, y + 40, 28, P.get(renk, renk), sw=2))
-        if ikonlar and i < len(ikonlar) and ikonlar[i]: c.ekle(ikon(ikonlar[i], x + kw / 2, y + kh * 0.36, kh * 0.38))
+        if ikonlar and i < len(ikonlar) and ikonlar[i]: c.ekle(ikon(ikonlar[i], x + kw / 2, y + 40 + kw * 0.27, kw * 0.5))
         if s < sut - 1 and i < nn - 1:
             ax = x + kw + 6; ay = y + kh / 2
             c.ekle(f'<path d="M{f(ax)},{f(ay-16)} L{f(ax+g-12)},{f(ay)} L{f(ax)},{f(ay+16)} Z" fill="#3A3A3A"/>')
@@ -500,8 +506,8 @@ def akis(GD, n, kutular, baslik=None, W=1600, H=1000, sutun=None, ikonlar=None, 
     if baslik: c.yaz(30, 15, W - 60, 80, baslik, boy=42, kalin=True, hiza="orta", dikey="orta")
     for i, ((x, y), t) in enumerate(zip(pos, kutular)):
         c.yaz(x + 14, y + 16, 52, 48, str(i + 1), boy=30, kalin=True, hiza="orta", dikey="orta", renk=(255, 255, 255))
-        ty = y + (kh * 0.58 if ikonlar else 70)
-        c.yaz(x + 18, ty, kw - 36, y + kh - ty - 12, t, boy=30, hiza="orta", dikey="orta", kalin=("?" in t))
+        ty = y + (kw * 0.62 if ikonlar else 70)
+        c.yaz(x + 18, ty, kw - 36, y + kh - ty - 12, t, boy=boy, hiza="orta", dikey="orta", kalin=("?" in t))
     c.kaydet(_ad(GD, n)); return _don(n)
 
 
