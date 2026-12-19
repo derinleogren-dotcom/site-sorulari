@@ -1,0 +1,50 @@
+# E8.4.SP1 · 2. aşama
+from kart8 import *
+from faz2 import sec, govde
+
+T = {
+ 1: dict(kok="In the evening, Defne phones Ali from her bedroom. She forgot her maths book at school, and they have homework. Ali's answer is missing in the pictures.\n\n**Which sentence completes the phone call in the pictures?**"),
+ 2: dict(kok="It is a cold winter evening. Kerem and his mother are sitting in the living room, and the window is open:\n<i>Mum:</i> It's really cold in here.\n<i>Kerem:</i> ______\n\n**Which response shows a decision made at the moment?**"),
+ 3: dict(kok="At breakfast time, Elif opens the fridge and talks to her mother:\n<i>Mum:</i> We don't have any milk for breakfast.\n<i>Elif:</i> Really? I'll go out and buy some now.\n\n**Which of the places in pictures A–D will Elif go to?**"),
+ 4: dict(kok="In an English lesson, Mr. Er writes four sentences on the board and asks the class to find the instant decision.\n\n**Which sentence is a decision made at the moment of speaking?**"),
+ 5: dict(kok="Elif wants to go out with her friends on Saturday, but she has only 100 liras. She checks the ticket prices on the graph and says:\n<i>Elif:</i> Hmm, I can't pay for most of these. OK, ______\n\n**Which sentence completes Elif's words, according to the graph?**",
+        g=lambda GD, n: cubuk(GD, n, "Ticket prices this Saturday", ["cinema", "museum", "zoo", "concert"], [150, 120, 80, 200], 220, 20, y_adi="Liras", ikonlar=["i:bilet_bos", "i:kamera", "i:aslan", "i:gitar"], renk="mavi"),
+        cizim="Başlıklı bilet grafiği (TL): sinema 150, müze 120, hayvanat bahçesi 80, konser 200.", uyaran="grafik"),
+ 6: dict(kok="For a grammar project, Zeynep collects four sentences from films and books:\nI. \"Those bags look heavy. I'll help you.\"\nII. \"We're going to visit Rome next summer. We bought the tickets last month.\"\nIII. Waiter: \"What would you like?\" — \"Hmm… I'll have the chicken, please.\"\nIV. \"My sister is going to study medicine at university.\"\n\n**Which of them are decisions made at the moment of speaking?**"),
+ 7: dict(kok="Zeynep is waiting for Can in front of the cinema in the city centre. She phones him, but Can is still in his room. His answer is missing in the pictures.\n\n**What is Can's best answer in the phone call?**"),
+ 8: dict(kok="After school, Defne goes to a café with 70 liras in her pocket. She doesn't like soup. She reads the menu board, and the waiter asks: \"What would you like?\"\n\n**What does Defne say to the waiter, according to the menu?**",
+        g=lambda GD, n: ekran(GD, n, "MENU · Corner Café", [("Soup", "50 liras"), ("Pizza", "120 liras"), ("Salad", "60 liras"), ("Today", "Fresh and hot!")],
+                              tur="tahta", ikon_ad="salata", renk="#2F6B4F", W=1100, H=760),
+        cizim="Kafe menü tahtası: çorba 50, pizza 120, salata 60 TL.", uyaran="belge"),
+ 9: dict(kok="Mr. Er is carrying a big box into the school library. His student Yusuf sees him in the corridor:\n<i>Mr. Er:</i> This box is very heavy.\n<i>Yusuf:</i> ______\n\n**Which response fits best?**"),
+ 10: dict(kok="On a Sunday morning, Grandpa phones Emre from the village because he has a problem. Emre answers from his bedroom.\n\n**What does Emre decide to do in the phone call?**"),
+ 11: dict(kok="On a hot summer day, Elif and her friends walk to the swimming pool near the beach, but they see this notice on the door.\n\n**Which is the best decision for Elif after reading the notice?**",
+          g=lambda GD, n: afis(GD, n, "SWIMMING POOL", [(None, "CLOSED TODAY"), (None, "Cleaning day"), (None, "Open again tomorrow, 9 a.m.")], renk="kirmizi", ikonlar=["havlu"], alt="The beach is open.", kenar="pano", W=1100, H=720),
+          cizim="Havuz kapısındaki duyuru: bugün kapalı, yarın 9'da açık, plaj açık.", uyaran="belge"),
+ 12: dict(kok="It's 9 p.m., and Ece has a big problem:\n<i>Ece:</i> I have to finish my project tonight, but my computer isn't working.\n\n**Which is the best response from her brother?**"),
+ 13: dict(kok="After a long football match on a hot day, Kerem comes into the kitchen:\n<i>Kerem:</i> I'm so thirsty after the match.\n<i>Ece:</i> Sit down. I'll get you something cold to drink.\n\n**Which of pictures A–D shows what Ece will get for Kerem?**"),
+ 14: dict(kok="Two students wrote a short dialogue for homework, but their teacher underlined one mistake:\n<i>A:</i> Someone's at the door.\n<i>B:</i> I'm going to open it.\n\n**How should B's answer be corrected?**"),
+ 15: dict(kok="Class 8/C voted for the food at their end-of-year party, and the teacher shows the results on the board:\n<i>Teacher:</i> OK, everyone. ______\n\n**Which sentence completes the teacher's words, according to the graph?**",
+          g=lambda GD, n: cubuk(GD, n, "8/C party food vote", ["pizza", "cake", "sandwiches"], [14, 8, 5], 16, 2, y_adi="Students", ikonlar=["i:pizza", "i:kek", "i:sandvic"], renk="turuncu"),
+          cizim="Başlıklı oylama grafiği: pizza 14, kek 8, sandviç 5.", uyaran="grafik"),
+ 16: dict(kok="Their project is due tomorrow, so Ali calls Defne, who is in the library. Defne's answer is missing in the pictures.\n\n**Which sentence completes the phone call?**"),
+ 17: dict(kok="Zeynep is ill in bed, and she phones her friend Elif, who is in the school garden. Elif's answer is missing.\n\n**Which is the best response from Elif in the pictures?**"),
+ 18: dict(kok="Kerem and Yusuf are leaving a birthday party late at night:\n<i>Kerem:</i> It's 11 p.m. The last bus left an hour ago.\n<i>Yusuf:</i> Then I'll take a taxi.\n\n**Which of pictures A–D shows Yusuf's decision?**"),
+ 19: dict(kok="Three friends are chatting in an online group about Sunday:\n<i>Can:</i> We're going to have a picnic on Sunday. We planned it last week.\n<i>Elif:</i> Sounds fun! Who's bringing the drinks?\n<i>Emre:</i> Nobody yet? OK, I'll bring them.\n\n**Which statement about the chat is correct?**"),
+ 20: dict(kok="Emre's mobile phone battery is dying while he is talking to Can, who is in the park. Can's answer is missing.\n\n**What should Can say in the phone call in the pictures?**"),
+}
+
+O = {
+ 1: dict(kok="It starts to rain heavily after school. Ali is in the school garden without an umbrella, so he phones Defne, who is still in the classroom. Defne decides to help him at that moment."),
+ 2: dict(kok="Different people around you say these sentences. Write a decision with 'I'll' for each situation.\n1. Your friend: \"I'm hungry.\"\n2. Your mum: \"The phone is ringing, but my hands are wet.\"\n3. Your teacher: \"It's dark in the classroom.\""),
+ 3: dict(kok="You and your friend are planning a picnic for the long weekend. On the phone, you check the weather forecast graph together and decide on the day.",
+         g=lambda GD, n: cubuk(GD, n, "Weekend weather forecast", ["Sat (sunny)", "Sun (rainy)", "Mon (cloudy)"], [25, 12, 15], 30, 5, y_adi="°C", renk="mavi"),
+         cizim="Başlıklı hava tahmini grafiği: Cmt 25°C güneşli, Paz 12°C yağmurlu, Pzt 15°C bulutlu.", uyaran="grafik"),
+ 4: dict(kok="You are hungry and thirsty after a long walk, and you go into a café with 100 liras. You want to eat something AND drink something. The menu is on the wall.",
+         g=lambda GD, n: afis(GD, n, "CAFÉ MENU", [(None, "Pizza ........ 90 liras"), (None, "Sandwich ..... 50 liras"), (None, "Soup ......... 40 liras"), (None, "Orange juice . 30 liras"), (None, "Tea .......... 20 liras")],
+                              renk="koyu_turuncu", ikonlar=["sandvic", "portakal"], kenar="kagit", W=1100, H=820),
+         cizim="Kafe menüsü: pizza 90, sandviç 50, çorba 40, portakal suyu 30, çay 20 TL.", uyaran="belge"),
+ 5: dict(kok="Elif and Can planned to meet at the park at three o'clock, but when Elif arrives, she sees this notice on the gate. She phones Can.",
+         g=lambda GD, n: afis(GD, n, "CITY PARK", [(None, "CLOSED TODAY"), (None, "We are planting new trees."), (None, "Sorry!")], renk="yesil", ikonlar=["tohum_cimlenme"], kenar="pano", W=1100, H=700),
+         cizim="Park kapısındaki duyuru: bugün kapalı, ağaç dikimi.", uyaran="belge"),
+}
