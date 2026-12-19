@@ -1,0 +1,60 @@
+# E8.3.SP1 · 2. aşama
+from kart8 import *
+from faz2 import sec, govde
+
+G = lambda no: govde("E8.3.SP1", "Test", no)
+
+T = {
+ 1: dict(kok="For a cooking video, Mert drew his cheese sandwich steps on a card. Now he is describing them to the camera.\n\n**Which description matches Mert's step card?**",
+         g=lambda GD, n: akis(GD, n, ["bread", "butter", "cheese", "tomato & close"], baslik="Mert's cheese sandwich", ikonlar=["ekmek", "tereyagi_paket", "peynir_dilim", "sandvic"], renk="turuncu", W=1100),
+         cizim="Mert'in sandviç kartı: ekmek, tereyağı, peynir, domates ve kapat.", uyaran="şema"),
+ 2: dict(kok="On a card for her cousin, Ece writes instructions for making tea:\n\"______ you boil the water, put the tea leaves in the teapot.\"\n\n**Which word completes Ece's instruction?**"),
+ 3: dict(kok="In her science club, Defne is explaining how to make popcorn, but step 3 is missing on her poster:\n\"Step 1: Heat some oil in a pot. Step 2: Add the corn. Step 3: ______. Step 4: Put the popcorn in a bowl and add salt.\"\n\n**What should Defne say for step 3 on her poster?**"),
+ 4: dict(kok="At a school food fair, Ayşe is describing a dish from her region:\n" + G(4) + "\n\n**Which of the pictures A–D shows what Ayşe is describing?**"),
+ 5: dict(kok="While presenting his fruit salad recipe to the class, Kerem reads out one strange step:\n(I) First, wash the fruit carefully. (II) Next, peel and chop it into small pieces. (III) After that, fry the fruit in hot oil. (IV) Finally, put it in a bowl and add some yoghurt.\n\n**Which step in Kerem's recipe is NOT logical?**"),
+ 6: dict(kok="Grandma wants to teach her cookie recipe to her grandchildren, so she drew a graph of the amounts.\n\n**Which description is correct according to Grandma's graph?**",
+         g=lambda GD, n: cubuk(GD, n, "Grandma's cookies · ingredients", ["flour (g)", "butter (g)", "sugar (g)"], [300, 150, 100], 320, 40, y_adi="Grams", ikonlar=["i:ekmek", "i:tereyagi_paket", "i:kup_seker"], renk="turuncu"),
+         cizim="Başlıklı grafik: flour 300, butter 150, sugar 100 g.", uyaran="grafik"),
+ 7: dict(kok="In a science lesson, the teacher is describing how chocolate is made:\n\"First, cocoa beans ______ from the trees. Then they ______ in the sun.\"\n\n**Which pair completes the teacher's description?**"),
+ 8: dict(kok="Can's mum is starting to make vegetable soup with her recipe card, but the first step on the card is covered with a stain. She tells Can the first step.\n\n**What does Mum say?**",
+         g=lambda GD, n: ekran(GD, n, "Mum's vegetable soup", [("Step 1", "  ?  (a stain on the card)"), ("Step 2", "Put the vegetables in a pot with water."), ("Step 3", "Boil them for thirty minutes."), ("Step 4", "Serve the soup hot.")],
+                               tur="tahta", ikon_ad="sebze_tabak", renk="#4E7A3A", W=1100, H=760),
+         cizim="Annenin çorba tarif kartı: 1. adım lekeli (?), sonra tencere-su, 30 dk kaynat, sıcak servis.", uyaran="belge"),
+ 9: dict(kok="In a short video, Zeynep describes how she makes ayran, but her sentences got mixed up in the subtitles.\na) Then, add some cold water and a little salt.\nb) Finally, pour it into glasses and serve it cold.\nc) First, put two cups of yoghurt in a jug.\nd) Next, whisk it until it is foamy.\n\n**Which is the correct order of Zeynep's sentences?**"),
+ 10: dict(kok="Ali wants to cook something easy for his family, and Elif sends him her recipe in a chat.\n\n**Which of the following is correct about Elif's recipe in the chat?**",
+          g=lambda GD, n: telefon(GD, n, "Elif", [("sol", "My oven potatoes are easy! Cut the potatoes into pieces.", "17:00"), ("sol", "Add some olive oil, salt and pepper.", "17:01"), ("sol", "Bake them for forty minutes. That's it!", "17:01"), ("sag", "Thanks, Elif!", "17:05")], avatar_ad="elif", gen=0.94, W=850),
+          cizim="Elif'in tarif mesajları: patatesi kes, yağ-tuz-biber, 40 dk fırında.", uyaran="ekran"),
+ 11: dict(kok="For his science project, Yusuf describes how he grows a plant, and the pictures I–III show his steps.\n\n**Which description matches the pictures I–III?**",
+          g=lambda GD, n: ikon_panel(GD, n, [(None, "saksi_bos", None, None), (None, "tohum_cimlenme", None, None), (None, "sulama_kabi", None, None)], etiketler=["I", "II", "III"]),
+          cizim="Bitki dikme: I boş saksı, II tohum, III sulama kabı.", uyaran="şema"),
+ 12: dict(kok="There is a gap on Ece's instruction card for making tea: she hasn't written step 3 yet.\n\n**Which sentence is grammatically correct for step 3 on Ece's card?**",
+          g=lambda GD, n: ekran(GD, n, "How to make Turkish tea", [("Step 1", "Boil the water in the kettle."), ("Step 2", "Put two spoons of tea in the teapot."), ("Step 3", "______"), ("Step 4", "Wait for fifteen minutes and serve.")],
+                                tur="tahta", ikon_ad="cay_takimi", renk="#8A4B2A", W=1100, H=760),
+          cizim="Ece'nin çay kartı: 3. adım boş (emir kipi).", uyaran="belge"),
+ 13: dict(kok="Mum is describing how she makes pizza for a family cooking video, and her step card is next to her.\n\n**Which sentence does NOT belong in Mum's description?**",
+          g=lambda GD, n: akis(GD, n, ["prepare the dough", "add tomato sauce and cheese", "bake for 15 minutes"], baslik="Mum's pizza", ikonlar=["ekmek", "pizza", "firin_kurek"], renk="kirmizi", boy=34, W=1100),
+          cizim="Annenin pizza kartı: hamur, sos-peynir, 15 dk pişir.", uyaran="şema"),
+ 14: dict(kok="Before making pancakes, Kerem puts the ingredients on the table.\n\n**Which sentence describes Kerem's ingredients correctly?**",
+          g=lambda GD, n: ikon_panel(GD, n, [(None, "yumurta_ikili", None, None), (None, "sut_bardak", None, None), (None, "ekmek", None, None)], etiketler=["2 eggs", "1 glass of milk", "some flour"]),
+          cizim="Krep malzemeleri: 2 yumurta, 1 bardak süt, biraz un.", uyaran="resim"),
+ 15: dict(kok="The teacher asks the students to describe how to make lemonade, and four students write their answers.\n\n**Which is the clearest description of how to make lemonade?**"),
+ 16: dict(kok="For a documentary about his village, Grandpa describes what his family does with the olives in November.\n\n**Which sentence fits the picture?**"),
+ 17: dict(kok="Burak is explaining how to make scrambled eggs to his little sister:\n\"______, crack the eggs. ______, add salt and pepper. ______, cook them in a pan.\"\n\n**Which words complete Burak's explanation?**"),
+ 18: dict(kok="Selin is explaining her cake recipe to her friends, and she shows them her recipe card.\n\"Put the cake in the oven and bake it for ______.\"\n\n**Which phrase completes Selin's sentence, according to the card?**",
+          g=lambda GD, n: sayfa(GD, n, "Lemon cake", "Mix 3 eggs, 1 cup of sugar and 2 cups of flour. Add some lemon juice. Pour the mixture into a tin. Bake at 180 °C for 40 minutes.", tarih="Selin's recipe card", tur="not", W=1100, kenar_ikon="kek"),
+          cizim="Selin'in kek tarif kartı: 180 °C'de 40 dakika.", uyaran="belge"),
+ 19: dict(kok="On a cooking forum, Arda describes how he makes a smoothie: \"I put a banana, some strawberries and a glass of milk in the blender. I don't add sugar because the fruit is sweet. I blend it for one minute.\"\nI. Arda uses two kinds of fruit.\nII. He adds sugar to make it sweet.\nIII. He blends it for one minute.\n\n**Which of the statements are true according to Arda's post?**"),
+ 20: dict(kok="At the school science fair, Ahmet gives a short talk: \"You need flour, water, salt and yeast. Mix them and leave the dough for two hours. Then shape it and bake it at 220 degrees.\"\n\n**What is the best title for Ahmet's talk?**"),
+}
+
+O = {
+ 1: dict(kok="The school canteen has a step card for making a fruit salad.",
+         g=lambda GD, n: akis(GD, n, ["wash the fruit", "peel the bananas and oranges", "chop them into pieces", "put them in a bowl and add honey"], baslik="Fruit salad", ikonlar=["musluk_lavabo_acik", "muz", "portakal", "bal_kavanoz"], renk="yesil", boy=34, W=1100),
+         cizim="Meyve salatası kartı: yıka, soy, doğra, kâseye koy ve bal ekle.", uyaran="şema"),
+ 2: dict(kok="A cookbook shows the ingredients for a pancake recipe (for 4 people) in a graph. The recipe also says: \"You also need 2 eggs.\"",
+         g=lambda GD, n: cubuk(GD, n, "Pancakes for 4 people", ["flour (g)", "milk (ml)"], [250, 500], 550, 50, y_adi="Amount", ikonlar=["i:ekmek", "i:sut_bardak"], renk="mavi", sayilar=True),
+         cizim="Başlıklı grafik: un 250 g, süt 500 ml (4 kişilik).", uyaran="grafik"),
+ 3: dict(kok="Your foreign friend wants to make Turkish tea, and you have these notes:\n• kettle: boil water\n• teapot: 2 spoons of tea + hot water\n• wait 15 minutes\n• serve in glasses"),
+ 4: dict(kok="A poster at a village museum shows how bread is made, in pictures I–III."),
+ 5: dict(kok="Your school's cooking club is collecting simple recipes from students for its new booklet."),
+}
