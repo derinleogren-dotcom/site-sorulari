@@ -1,0 +1,4 @@
+const P='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/s4a/';const f=require(P+'nes.js');const g=require(P+'f.js');const L=require(P+'lib.js');
+const all={};for(const [n,o] of Object.entries({M:f.M||f,N:g.N,A:g.A,N2:g.N2,B:g.B}))for(const k in o||{})all[n+'.'+k]=o[k];
+let s='',i=0;for(const k in all){let q='';try{q=typeof all[k]=='function'?all[k]():all[k]}catch(e){}if(typeof q!='string'||!q.startsWith('<'))continue;const x=i%15*100+50,y=Math.floor(i/15)*115+50;s+=`<g transform="translate(${x},${y}) scale(.6)">${q}</g><text x="${x}" y="${y+58}" font-size="13" text-anchor="middle">${k}</text>`;i++}
+L.basla(async()=>{await L.uret('s02/t',{});await global.pg.setViewportSize({width:1500,height:1500});await global.pg.setContent(`<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="${Math.ceil(i/15)*115}">${s}</svg>`);await (await global.pg.$('svg')).screenshot({path:'t/kat.png'});console.log(i)})
