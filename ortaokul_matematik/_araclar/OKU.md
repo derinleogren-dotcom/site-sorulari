@@ -41,3 +41,6 @@ Bu setlerde görseller zaten tekil ve dil onaylı; baştan yazma, kusuru onar:
 - Aynı düşünme işi + aynı uyaran türü tekrar ediyorsa, soru ezber ya da bağlam süs ise → `yeni` / `oyeni` (görseli işe yarıyorsa yeni soruyu o görselin verisine kur: `eski = Q["test"][no]["gorsel"]` al, `yeni(...)` sonrası `Q["test"][no]["gorsel"] = eski` yaz ve `uyaran` alanını düzelt).
 - Sorunsuz olanlar `birak(…)`.
 - SY1 bağlamı görselden gelen kısa kökte yanlış alarm olabilir.
+
+## Maarif etkinlikleri
+`python3 etkinlik_bas.py [KOD …]`: `etkinlik/<KOD>.py` içindeki `E` sözlüğünden öğrenci kâğıdını ve öğretmen sürümünü (cevaplı kâğıt + öğretmen sayfası) `<sınıf>/<KOD>/etkinlik/` altına basar. Etkinliğe çoktan seçmeli soru konmaz.
