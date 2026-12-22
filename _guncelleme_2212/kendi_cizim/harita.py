@@ -1,11 +1,11 @@
 """Doğal Yeryüzü (Natural Earth) kıyı ve sınır verisinden atlas tarzı harita çizimi."""
-import pickle, math, random
+import pickle, lzma, os, math, random
 from shapely.geometry import box, Point, Polygon, LineString
 from shapely.ops import unary_union
 import motor
 _D = {}
 def _v(n):
-    if n not in _D: _D[n] = pickle.load(open(f"/tmp/harita/{n}.pkl", "rb"))
+    if not _D: _D.update(pickle.loads(lzma.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "harita_veri.xz")).read()))
     return _D[n]
 YER = dict(İstanbul=(28.98,41.02),Ankara=(32.86,39.93),İzmir=(27.14,38.42),Erzurum=(41.27,39.9),Sivas=(37.02,39.75),Samsun=(36.33,41.29),Amasya=(35.83,40.65),Havza=(35.66,40.97),Trabzon=(39.72,41.0),Konya=(32.48,37.87),Antalya=(30.7,36.89),Adana=(35.32,37.0),Mersin=(34.64,36.8),Maraş=(36.93,37.58),Antep=(37.38,37.07),Urfa=(38.79,37.16),Bursa=(29.06,40.19),Edirne=(26.56,41.68),Çanakkale=(26.41,40.15),Balıkesir=(27.89,39.65),Eskişehir=(30.52,39.78),Kütahya=(29.98,39.42),Afyon=(30.54,38.76),Uşak=(29.41,38.68),Aydın=(27.85,37.84),Denizli=(29.09,37.78),Manisa=(27.43,38.61),Alaşehir=(28.52,38.35),Nazilli=(28.32,37.91),Kars=(43.1,40.6),Ardahan=(42.7,41.11),Batum=(41.64,41.65),Diyarbakır=(40.23,37.91),Musul=(43.13,36.34),Kerkük=(44.39,35.47),Halep=(37.16,36.2),Şam=(36.3,33.51),Bağdat=(44.36,33.31),Kastamonu=(33.78,41.38),Bolu=(31.6,40.74),Düzce=(31.16,40.84),İzmit=(29.94,40.77),Yozgat=(34.81,39.82),Kayseri=(35.49,38.73),Zonguldak=(31.79,41.45),İnebolu=(33.76,41.97),Selanik=(22.94,40.64),Manastır=(21.33,41.03),Sofya=(23.32,42.7),Gümrü=(43.85,40.79),Van=(43.38,38.5),Malatya=(38.31,38.35),Elazığ=(39.22,38.67),Erzincan=(39.49,39.75),Tokat=(36.55,40.31),Giresun=(38.39,40.91),Rize=(40.52,41.02),Sinop=(35.15,42.03),Muğla=(28.36,37.21),Isparta=(30.55,37.76),Biga=(27.24,40.23),Bandırma=(27.97,40.35),Tekirdağ=(27.51,40.98),Kırklareli=(27.22,41.73),Gelibolu=(26.67,40.41),Adapazarı=(30.4,40.77),Zile=(35.89,40.3),Viranşehir=(39.76,37.23),Ayvalık=(26.69,39.31),Merzifon=(35.46,40.87),Sakarya=(31.9,39.45),İnönü=(30.14,39.81),Dumlupınar=(29.99,38.85),Çorum=(34.95,40.55),Bilecik=(29.98,40.14),Lüleburgaz=(27.36,41.4),Iğdır=(44.04,39.92),Sarıkamış=(42.6,40.33),Osmaniye=(36.25,37.07),Hatay=(36.16,36.2),Batı=(28,39))
 def harita(kutu, W=920, dolgu=None, bolge=(), nokta=(), ok=(), yol=(), yazi=(), simge=(), tema="acik", sinir=False, pusula="sag", goster=(), bugun=False):
