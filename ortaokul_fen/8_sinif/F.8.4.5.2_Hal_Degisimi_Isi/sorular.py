@@ -303,28 +303,39 @@ q("veri_yorumlama","grafikli","zor",
  None],
 "Grafikte 200 g X katısı 4 dakikada tamamen erimektedir. Y çizgisinde 4 dakikaya karşılık gelen kütle 400 g'dır. Özdeş ısıtıcılar eşit sürede eşit ısı verdiği için 200 g X'i eritmek için gereken ısıyla 400 g Y eritilebilir; bu da eşit kütleli Y'yi eritmek için daha az ısı gerektiğini gösterir.","P09",sira=True,dogru="400")
 # 15
-CIZ["P10"]=tabw(["","İfade","Ahsen'in cevabı"],[["1","Buz erirken sıcaklığı 0 °C'de sabit kalır.","D"],["2","Hâl değişimi için gereken ısı maddenin kütlesine bağlı değildir.","D"],
-  ["3","Eşit kütleli buz ve naftalini eritmek için gereken ısılar farklıdır.","D"],["4","Kaynayan suyun sıcaklığı, alev büyütülünce yükselir.","Y"],["5","Su donarken çevresinden ısı alır.","D"]],gen=(6,2.7),gw=[.35,4,1.1],wr=[3,50,9])
-q("dy_dizisi","görselli","kolay",
-"Fen dersinde yapılan doğru-yanlış etkinliğinde her doğru cevap 5 puandır; yanlış cevap puan götürmez. Ahsen'in cevapları tabloda gösterilmiştir.\n\n**Ahsen bu etkinlikten kaç puan alır?**",
-["10","15","20","25"],
-["1, 3 ve 4. cevapların üçü de doğrudur; yalnız ikisi sayılmıştır.",
- None,
- "2 ya da 5. cevaplardan biri doğru sayılmıştır; iki cevap da yanlıştır.",
- "Tüm cevaplar doğru kabul edilmiştir; 2 ve 5. cevaplar yanlıştır."],
-"İfadelerin doğru cevapları sırasıyla D, Y, D, Y, Y'dir: hâl değişimi için gereken ısı kütleye bağlıdır (2), su donarken ısı verir (5). Ahsen 1, 3 ve 4. ifadeleri doğru, 2 ve 5. ifadeleri yanlış cevaplamıştır. Üç doğru cevap 3 × 5 = 15 puan eder.","P10",sira=True,dogru="15")
+CIZ["P10"]=sm_kart([("K","Piste dökülen suyun kütlesi:\n40 000 kg"),("L","1 kg suyun donarken\nçevreye verdiği ısı"),("M","1 kg suyun sıcaklığı 1 °C\ndüşerken verdiği ısı"),("N","Suyun donma sıcaklığı:\n0 °C")],gen=(6,2.5))
+T.append(dict(tip="karar_tercih",kalip="görselli",z="orta",g="P10",kurgu="KG9",
+ k="Buz pateni pistini hazırlayan mühendis Dilara, piste 0 °C'de su döküyor. Suyun tamamı donuyor ve buzun sıcaklığı 0 °C'de kalıyor. Dilara, soğutma sisteminin bu sudan ne kadar ısı çektiğini bulmak için bilgi kartlarına bakıyor.\n\n**Dilara'nın bu ısıyı hesaplaması için hangi kartlar yeterli ve gereklidir?**",
+ s=["K ve L",
+ "K ve M",
+ "L ve N",
+ "K, L ve M"],
+ cel=[None,
+ "M kartı sıcaklığın düştüğü durumlarda işe yarar; donarken suyun sıcaklığı 0 °C'de sabit kalmıştır.",
+ "Suyun kütlesi hesaba katılmamıştır; aynı sıcaklıkta donan çok su, az sudan daha çok ısı verir.",
+ "M kartı fazladan alınmıştır; su başta da sonda da 0 °C'de olduğu için sıcaklık değişimi yoktur."],
+ coz="Su 0 °C'de donmuş ve sıcaklığı değişmemiştir; çekilen ısının tamamı hâl değişiminde verilmiştir. Bu ısı maddenin cinsine ve kütlesine bağlıdır. Cinsle ilgili bilgi 1 kg suyun donarken verdiği ısıdır (L), kütle ise K kartındadır; ikisi çarpılınca sonuç bulunur. Sıcaklık değişmediği için M, durum zaten metinde verildiği için N gerekmez.",
+ islev="Öğrenci kartlarda hangi bilgilerin bulunduğunu yalnız görselden alır."))
 # 16
-CIZ["P11"]=agac(["Saf madde erirken sıcaklığı sabit kalır.","Buzu eritmek için gereken ısı kütlesine bağlı değildir.","Su donarken ısı alır.",
- "Kaynayan su ısı almaz.","Eşit kütleli farklı katıları eritmek için gereken ısılar farklıdır.",
- "Kaynama sırasında sıcaklık sürekli artar.","Buharlaşma sırasında madde ısı verir."])
-q("tanilayici_agac","görselli","zor",
-"Sekizinci sınıf öğrencisi Polat, hâl değişimi konusunu tekrar etmek için tanılayıcı dallanmış ağaçta 1. ifadeden başlıyor. İfadeyi doğru bulursa D, yanlış bulursa Y okunu izleyecek.\n\n**Bütün ifadeleri doğru değerlendiren Polat hangi çıkışa ulaşır?**",
-["2","3","4","8"],
-["2. ifadeye D diyen öğrenci 4. ifadeye geçer; o ifadeye doğru biçimde Y derse 2. çıkışa ulaşır.",
- None,
- "5. ifade doğrudur; buna Y diyen öğrenci 4. çıkışa ulaşır.",
- "1. ifadeye Y diyen öğrenci alt kola geçer; 3. ve 7. ifadeleri doğru değerlendirse bile 8. çıkışa ulaşır."],
-"1. ifade doğrudur; D okuyla 2. ifadeye geçilir. Buzu eritmek için gereken ısı kütlesine bağlıdır; 2. ifade yanlış olduğundan Y okuyla 5. ifadeye gidilir. Eşit kütleli farklı katıları eritmek için gereken ısılar farklı olduğundan 5. ifade doğrudur ve D okuyla 3. çıkışa ulaşılır.","P11",sira=True,dogru="3")
+CIZ["P11"]=agac(["Saf madde erirken sıcaklığı sabit kalır.",
+ "     ?     ",
+ "Su donarken ısı alır.",
+ "Kaynayan su ısı almaz.",
+ "Eşit kütleli farklı katıları eritmek için gereken ısılar farklıdır.",
+ "Kaynama sırasında sıcaklık sürekli artar.",
+ "Buharlaşma sırasında madde ısı verir."])
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",kurgu="KG9",
+ k="Buz müzesinin girişindeki ağaçta 2. ifadenin levhası kırılmış. Yeni levhayı yazacak görevli, hatasız ilerleyenlerin eskisi gibi 2. çıkıştan salona girmesini sağlayacak.\n\n**Görevli kırılan levhaya hangi ifadeyi yazmalıdır?**",
+ s=["200 g buzu eritmek, 100 g buzu eritmekten çok ısı gerektirir.",
+ "Eriyen buza verilen ısı, buzun sıcaklığını yükseltir.",
+ "Eşit kütledeki bütün katılar eşit ısıyla erir.",
+ "Su buharı yoğuşurken çevresinden ısı alır."],
+ cel=[None,
+ "Erime sırasında sıcaklık sabit kalır; yanlış ifadede Y denir ve yol 5. ifadeye sapar.",
+ "Erimek için gereken ısı maddenin cinsine de bağlıdır; ifade yanlış olduğundan 2. çıkışın yolu kapanır.",
+ "Yoğuşan buhar çevresine ısı verir; yanlış olan bu ifade ziyaretçiyi Y okuna yöneltir."],
+ coz="2. çıkışa D, D, Y yoluyla ulaşılır. Saf madde erirken sıcaklığı sabit kalır (D) ve kaynayan su ısı aldığı için 4. ifade yanlıştır (Y). Kırılan levhadaki ifadeye D denmesi gerekir, yani ifade doğru olmalıdır. Kütle arttıkça erimek için gereken ısı da artar; 200 g buz daha çok ısı gerektirir.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 17
 GEM["P12"]=("""One panel, a family picnic in a sunny park on a hot summer day. An open blue picnic cooler bag stands on the grass. Inside it, clearly visible, lies one large plastic water bottle completely frozen into a solid block of ice (frosty, white), surrounded by canned drinks. Next to the cooler, on a plastic plate in the sun, a small pile of ordinary ice cubes has almost entirely melted into a puddle of water. A father and a daughter sit on a picnic blanket nearby. No text, no numbers, no brand logos.""",[])
 q("neden_sonuc","görselli","orta",

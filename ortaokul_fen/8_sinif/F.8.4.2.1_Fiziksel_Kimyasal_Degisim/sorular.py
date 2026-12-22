@@ -225,15 +225,19 @@ ONC,["II de doğrudur; alevde mum havadaki oksijenle tepkimeye girerek yeni madd
  "III yanlıştır; erimiş mumun donması hâl değişimidir, yine mum elde edilir.","I doğrudur; erime hâl değişimidir. III ise yanlıştır."],
 "Fotoğrafta fitilin çevresinde eriyen mum, kenardan akıp tutucuda yeniden katılaşmıştır; erime (I) ve donma (III) hâl değişimidir, yani fizikseldir. Alevde ise mum buharı havadaki oksijenle tepkimeye girer; ısı, ışık ve duman gibi yeni maddeler açığa çıkar (II, kimyasal). Yanan bir mumda fiziksel ve kimyasal değişimler birlikte gerçekleşir.","P06",sira=True,dogru="I ve II")
 # 9
-CIZ["P07"]=agac(["Kimyasal değişimde yeni madde oluşur.","Suyun donması kimyasal değişimdir.","Fiziksel değişimde maddenin kimliği değişir.",
-  "Kâğıdın yanması kimyasal değişimdir.","Şekerin suda çözünmesi fiziksel değişimdir.","Odunun kesilmesi fiziksel değişimdir.","Paslanma fiziksel değişimdir."])
-q("agac","görselli","orta",
-"Ufuk, değişimler konusunu tekrar ederken tanılayıcı dallanmış ağaç etkinliğini çözüyor. İlk kutudan başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendiriyor ve okları izliyor.\n\n**Ufuk bütün ifadeleri doğru değerlendirirse hangi çıkışa ulaşır?**",
-["1","3","4","5"],
-["Suyun donması doğru sayılmıştır; donma bir hâl değişimi, yani fiziksel değişimdir.",None,
- "Şekerin çözünmesi yanlış sayılmıştır; çözünmede şeker yeni bir maddeye dönüşmez.",
- "İlk ifade yanlış sayılmıştır; kimyasal değişimin temel özelliği yeni madde oluşmasıdır."],
-"İlk ifade doğrudur (D) ve \"Suyun donması kimyasal değişimdir.\" kutusuna gidilir. Donma bir hâl değişimi olduğu için bu ifade yanlıştır (Y); \"Şekerin suda çözünmesi fiziksel değişimdir.\" kutusuna geçilir. Bu ifade doğru olduğundan D okuyla 3 numaralı çıkışa ulaşılır. 1 numaralı çıkış, donmayı kimyasal değişim sanan öğrencinin varacağı yerdir.","P07",sira=True,dogru="3")
+CIZ["P07"]=sm_anahtar([("Rengi değişti mi?","Evet","Kimyasal\ndeğişim"),("Gaz çıktı mı?","Evet","Kimyasal\ndeğişim")],"Fiziksel değişim",gen=(5.8,3.4),basla="Gözlenen olay")
+T.append(dict(tip="hipotez_sinama",kalip="görselli",z="orta",g="P07",kurgu="KG10",
+ k="Robot yarışmasına hazırlanan Alp, kamerayla izlediği olayları türüne göre ayıran bir program yazıyor. Programın kullandığı karar şeması yalnız iki belirtiye bakıyor. Takım arkadaşı, şemanın yanlış kutuya göndereceği bir olay arıyor.\n\n**Aşağıdaki olaylardan hangisi şemada yanlış kutuya gider?**",
+ s=["Açıkta kalan sütün ekşimesi",
+ "Pencere camının kırılması",
+ "Karbonatın sirkede köpürmesi",
+ "Odunun yanıp kül olması"],
+ cel=[None,
+ "Renk değişmez ve gaz çıkmaz; olay fiziksel değişim kutusuna gider, türü de gerçekten fizikseldir.",
+ "Köpürme gaz çıktığını gösterir; olay kimyasal değişim kutusuna doğru olarak gider.",
+ "Renk değişimi ilk soruda \"Evet\" yanıtını verir; yanma kimyasal olduğu için kutu doğrudur."],
+ coz="Ekşiyen sütün rengi belirgin biçimde değişmez ve gaz çıktığı görülmez; şema bu olayı fiziksel değişim kutusuna gönderir. Oysa ekşimede yeni maddeler oluşur, sütün tadı ve kokusu değişir; olay kimyasaldır. Camın kırılması, karbonat ile sirkenin tepkimesi ve yanma şemada doğru kutulara gider.",
+ islev="Öğrenci şemanın hangi belirtilere baktığını ve okların nereye gittiğini yalnız görselden alır."))
 # 10
 q("gorus_degerlendirme","bağlam","kolay",
 "Bir bardak suya bir kaşık şeker atılıp karıştırılıyor; bir süre sonra şeker kristalleri görünmez oluyor.\nAras: \"Şeker gözden kaybolduğuna göre yeni bir maddeye dönüşmüştür; bu kimyasal değişimdir.\"\nDuru: \"Şeker suyun tanecikleri arasına dağılmıştır; su buharlaştırılırsa şeker geri elde edilir.\"\nBerk: \"Suyun tadı tatlı olduğuna göre şeker hâlâ ortamdadır; bu fiziksel değişimdir.\"\n\n**Hangi öğrencilerin görüşü bilimsel olarak doğrudur?**",

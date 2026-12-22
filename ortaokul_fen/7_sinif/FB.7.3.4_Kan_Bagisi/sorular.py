@@ -226,8 +226,13 @@ CIZ={
                     ("Yeşil","Okulumuzda velilerle bir bağış günü düzenleyebiliriz."),("Mavi","Söylenenleri özetleyip bir karara varalım.")]),
  
  "P09":cubuk(["İğneden\nkorkuyorum","Hastalık\nbulaşır\nsanıyorum","Nereye\nbaşvuracağımı\nbilmiyorum","Zamanım\nyok","Sağlığım\nuygun değil"],[60,45,50,30,15],"Kişi sayısı",renk="#ef5350",ylim=(0,72)),
- "P11":agac(["Kan yapay olarak üretilemez.","Bağış yapan kişiye her seferinde yeni steril iğne kullanılır.","Kan bağışı zorunlu bir görevdir.",
-             "Bir ünite kan yalnız tek bir hastaya verilebilir.","Kan bağışı yalnız afetlerde gereklidir.","Organ bağışı toplumsal dayanışmanın bir örneğidir.","Bağıştan önce sağlık kontrolü yapılmaz."]),
+ "P11":agac(["     ?     ",
+ "Bağış yapan kişiye her seferinde yeni steril iğne kullanılır.",
+ "Kan bağışı zorunlu bir görevdir.",
+ "Bir ünite kan yalnız tek bir hastaya verilebilir.",
+ "Kan bağışı yalnız afetlerde gereklidir.",
+ "Organ bağışı toplumsal dayanışmanın bir örneğidir.",
+ "Bağıştan önce sağlık kontrolü yapılmaz."]),
  "P12":cift_cubuk(["18-24","25-34","35-44","45-54","55-65"],[40,30,20,12,6],[10,25,30,22,13],"İlk kez bağış yapan","Düzenli bağış yapan","Bağışçı sayısı (yüz kişi, temsilî)",renk=("#ffb74d","#e53935")),
  
  
@@ -451,13 +456,18 @@ t(tip='mantıksal temellendirme',kalip='görselli',z='zor',g='P10',
        'Kan bileşenlerinin saklama süresi sınırlıdır; bir günde toplanan kan yıl boyunca bekletilemez.'],
   coz='Çizimde 1. durumda araçta yalnız iki kişi beklerken, depremden sonraki 2. durumda uzun bir kuyruk oluşmuştur. Afet sonrası bu ilgi dayanışmanın güzel bir örneğidir; ancak kan bileşenleri sınırlı süre saklanabildiğinden kısa sürede toplanan fazla kan aylarca beklemeye uygun değildir. Ameliyat, kaza ve tedavilerdeki ihtiyaç yıl boyunca sürdüğü için bağışların düzenli olması gerekir.')
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P11",
-  k="Kan bağışı tartışmasının sonunda öğretmen bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin tamamını doğru değerlendiren öğrencinin ulaştığı çıkış hangisidir?**",
-  s=["2","1","3","5"],
-  cel=[None,"Bir ünite kanın yalnız tek hastaya verilebildiğini sanan öğrenci bu ifadeye D der ve 1. çıkışa ulaşır.",
-       "Steril iğne ifadesine Y diyen öğrenci alt dala geçer; 3. çıkış bu yanlış değerlendirmenin sonucudur.",
-       "İlk ifadeye Y diyen öğrenci, yani kanın üretilebildiğini sanan öğrenci alt dala geçer."],
-  coz="'Kan yapay olarak üretilemez.' ifadesi doğrudur; D okuyla 'Bağış yapan kişiye her seferinde yeni steril iğne kullanılır.' ifadesine geçilir. Bu da doğru olduğundan D okuyla 'Bir ünite kan yalnız tek bir hastaya verilebilir.' ifadesine ulaşılır. Kan bileşenlerine ayrılıp birden fazla hastaya verilebildiği için bu ifade yanlıştır; Y okuyla 2. çıkışa varılır.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P11",kurgu="KG9",
+ k="Kızılay gönüllüsü Hülya, bağış otobüsünün camına asacağı ağacın ilk kutusunu boş bırakmış. Ağacı hatasız tamamlayan ziyaretçiler 8. çıkışa ulaşsın istiyor.\n\n**Hülya'nın ilk kutuya yazması gereken ifade hangisidir?**",
+ s=["15 yaşındaki sağlıklı bir genç kan bağışlayabilir.",
+ "Alınan kan, laboratuvarda incelendikten sonra kullanılır.",
+ "Ameliyat olan hastalar bağış kanına ihtiyaç duyabilir.",
+ "Bağışlanan kan, bileşenlerine ayrılabilir."],
+ cel=[None,
+ "Bağışlanan kan önce test edilir; ifade doğru olduğu için ziyaretçi D okuyla üst kola gider.",
+ "Ameliyatlarda kan gerekebilir; bu doğru ifade ziyaretçiyi 1-4 numaralı çıkışlara yöneltir.",
+ "Kan alyuvar, plazma gibi bileşenlere ayrılabilir; ifade doğru olduğu için 8. çıkışın yolu açılmaz."],
+ coz="8. çıkışa giden yol Y, Y, Y'dir. Kan bağışı zorunlu değildir ve bağıştan önce sağlık kontrolü yapılır; bu iki kutuda Y demek doğrudur. İlk kutuda da Y denmesi için yanlış bir ifade gerekir. Kan bağışı için en az 18 yaşında olmak gerektiğinden 15 yaşındaki gençle ilgili ifade yanlıştır.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 
 t(tip='veri yorumlama',kalip='grafikli',z='orta',kurgu='KG8',g='P12',sira=True,dogru='18-24',
   islev='Öğrenci yaş gruplarındaki ilk kez ve düzenli bağışçı sayılarını yalnız görselden alır.',

@@ -320,13 +320,18 @@ t(tip="olumsuz kök",kalip="görselli",z="kolay",g="P11",
        "Uydu izleri ve yörünge kalabalığı, artan uydu sayısının yol açtığı problemlerdir."],
   coz="Ay'ın evreleri (3) ve Güneş tutulması (6), Güneş-Dünya-Ay sisteminde kendiliğinden gerçekleşen doğa olaylarıdır; insanların uzay çalışmalarıyla ilgisi yoktur. Diğer kutucuklardaki durumların hepsi uydu, roket ya da uzay yürüyüşü gibi çalışmaların sonucudur. '4 ve 7' çeldiricisi, uydu izlerini ve yörünge kalabalığını doğal olay sanan öğrenciyi yakalar.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P12",
-  k="Ünite sonu tekrarında fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**Tüm ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["6","5","8","2"],
-  cel=[None,"Alçak yörünge ifadesine D deyip uyduyu füzeyle parçalamanın çöpü azalttığına da D diyen öğrenci 5. çıkışa ulaşır.",
-       "Alçak yörüngedeki çöplerin atmosfere girmediğini düşünen öğrenci Y okuyla alt dala geçer ve son ifadeye de Y diyerek 8. çıkışa varır.",
-       "İlk ifadeye D diyen öğrenci, çöpün yalnız ölü uydulardan oluştuğunu düşünmektedir; boya parçası ifadesine D, ardından çöp sayısı ile çarpışma olasılığı ilişkisine Y diyerek 2. çıkışa varır."],
-  coz="'Uzay çöpleri yalnız görevi biten uydulardan oluşur.' yanlıştır (roket gövdeleri, parçalar da çöptür); Y okuyla 'Alçak yörüngedeki çöpler zamanla atmosfere girer.' ifadesine geçilir. Bu doğrudur; D okuyla 'Uyduyu füzeyle parçalamak çöpü azaltır.' ifadesine ulaşılır. Bu yanlıştır, çünkü parçalama binlerce yeni parça oluşturur; Y okuyla 6. çıkışa varılır. 5. çıkış en güçlü çeldiricidir; uyduyu yok etmenin sorunu çözdüğünü sanan öğrenciyi yakalar.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P12",kurgu="KG4",
+ k="Uydu yer istasyonunu gezen Selin ile Tarık, girişteki dallanmış ağaçta aynı kutudan başlıyor; Selin 5. çıkışta, Tarık 7. çıkışta kendini buluyor. Rehber, \"Önce yollarınızın ayrıldığı kutuyu bulun.\" diyor.\n\n**Selin ile Tarık'ın yolları hangi ifadede ayrılmıştır ve o ifadeyi doğru değerlendiren kimdir?**",
+ s=["Alçak yörüngedeki çöpler ifadesi – Selin",
+ "Alçak yörüngedeki çöpler ifadesi – Tarık",
+ "Uyduyu füzeyle parçalama ifadesi – Tarık",
+ "Uzay çöplerinin oluşumu ifadesi – Selin"],
+ cel=[None,
+ "Ayrılma yeri doğru bulunmuş, ama alçak yörüngedeki çöplerin atmosfere girmediği sanılmıştır.",
+ "Selin'in son kutudaki hatası ayrılma yeri sanılmıştır; Tarık bu kutuya hiç uğramamıştır.",
+ "İlk ifadede ikisi de Y demiştir; yolları burada ayrılmaz, 5 ve 7 numaralı çıkışlar aynı alt koldadır."],
+ coz="5. çıkışın yolu Y, D, D; 7. çıkışın yolu Y, Y, D'dir. İkisi ilk ifadeye Y deyip \"Alçak yörüngedeki çöpler zamanla atmosfere girer.\" kutusuna gelmiş ve burada ayrılmıştır. Alçak yörüngede çöpler zamanla alçalıp atmosfere girer; ifadeyi doğru değerlendiren Selin'dir. Selin sonraki kutuda yanılmıştır, ama bu durum ayrıldıkları ifadeyi değiştirmez.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
 t(tip="karar",kalip="grafikli",z="orta",g="P13",
   k="Bir üniversite ekibi, bir yıl çalışacak küçük bir araştırma uydusu için yörünge yüksekliği seçecek. Ekip hem görev sırasında çarpışma riskinin az olmasını hem de uydunun görev sonunda kısa sürede atmosfere girmesini istiyor.\n\n**Sütun grafiğindeki verilere göre ekibin seçmesi gereken yükseklik hangisidir?**",

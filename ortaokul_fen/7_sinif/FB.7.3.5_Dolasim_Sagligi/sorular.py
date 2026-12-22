@@ -223,9 +223,7 @@ CIZ={
                 ("M","Tuzu azaltmak gerekir."),("N","Enerji içeceği zararsızdır. (Arkadaşım söyledi.)")],gen=(6.4,2.8)),
  "P14":karar_akis("Yazarı ya da yayımlayan kurumu belli mi?","Başka güvenilir bir kaynakla uyuşuyor mu?",["Kullanma","Uzmana danış","Kaydet"]),
  
- "P18":agac(["Düzenli hareket kalbi güçlendirir.","Gençler için günde 8-10 saat uyku önerilir.","Tuzlu besinleri çok tüketmek damarlar için yararlıdır.",
-             "Bir bilgiyi doğrulamak için tek kaynak yeterlidir.","Enerji içecekleri gençler için önerilmez.","Uzun süre hareketsiz oturmak kan dolaşımını yavaşlatır.",
-             "Sigara dumanından uzak durmak damarları korur."]),
+ "P18":sm_zincir([("Araştırma raporu","12 hafta boyunca her gün 30 dakika yürüyen 200 yetişkinin dinlenme nabzı ortalama 5 atım düştü."),("Üniversite duyurusu","200 yetişkin 12 hafta, her gün 30 dakika yürüdü; dinlenme nabızları ortalama 5 atım azaldı."),("Dergi yazısı","Üç ay her gün yarım saat yürüyen yetişkinlerin dinlenme nabzı ortalama 5 atım düştü."),("Haber sitesi","Üç ay her gün yarım saat yürüyenlerin nabzı ortalama 5 atım düştü ve damar tıkanıklıkları açıldı."),("Sosyal medya","Yürüyün, bütün damar tıkanıklıklarınız açılsın!")],gen=(6.2,4.8)),
  
  "P20":cift_cubuk(["Ekran süresi","Hareket süresi","Uyku süresi"],[2.5,1.5,8.5],[6,0.5,10],"Hafta içi","Hafta sonu","Günlük ortalama (saat)",renk=("#64b5f6","#ff8a65")),
  
@@ -483,13 +481,19 @@ t(tip="neden-sonuç",kalip="görselli",z="orta",g="P17",
        "Yiyecek tüketmek, solunan dumanın zararını ortadan kaldırmaz."],
   coz="Tütün dumanındaki zararlı maddeler solunduğunda akciğerlerden kana geçer ve kanla birlikte kalbe ve tüm damarlara ulaşır. Bu nedenle dumanı yalnız soluyan çocuk da etkilenir. Yeşilay gibi kuruluşlar, dolaşım sisteminin sağlığı için tütün ve tütün dumanından uzak durulmasını önerir.")
 
-t(tip="tanılayıcı ağaç",kalip="görselli",z="zor",g="P18",
-  k="Ünite sonunda öğretmen, öğrencilerin bilgilerini yoklamak için tanılayıcı dallanmış ağaç etkinliği hazırladı. Her ifadede doğru ise D, yanlış ise Y yolu izlenecektir.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["2","1","3","6"],
-  cel=[None,"Öğrenci son ifadeyi doğru kabul etmiştir; oysa bir bilgiyi doğrulamak için tek kaynak yeterli değildir.",
-       "Öğrenci uyku önerisini yanlış kabul etmiştir; gençler için 8-10 saat uyku önerilir.",
-       "Öğrenci ilk ifadeyi yanlış kabul etmiştir; düzenli hareket kalbi güçlendirir."],
-  coz="'Düzenli hareket kalbi güçlendirir.' ifadesi doğrudur (D). 'Gençler için günde 8-10 saat uyku önerilir.' ifadesi de doğrudur (D). 'Bir bilgiyi doğrulamak için tek kaynak yeterlidir.' ifadesi yanlıştır (Y); bilgi birden fazla güvenilir kaynakla karşılaştırılmalıdır. D, D, Y yolunu izleyen öğrenci 2. çıkışa ulaşır.")
+T.append(dict(tip="bilgi zinciri",kalip="görselli",z="zor",g="P18",kurgu="KG4",
+ k="Büyükannesinin telefonuna gelen paylaşımdan kuşkulanan Metehan, bilginin izini geriye doğru sürüyor ve ilk kaynağına ulaşıyor. Bilginin elden ele nasıl geçtiğini bir şemada gösteriyor.\n\n**Raporda bulunmayan bir bilgi, zincire ilk kez hangi kaynakta eklenmiştir?**",
+ s=["Üniversite duyurusunda",
+ "Dergi yazısında",
+ "Haber sitesinde",
+ "Sosyal medyada"],
+ cel=["Duyuruda cümlenin sırası değişmiştir, ama kişi sayısı, süre ve nabız bilgisi raporla aynıdır.",
+ "\"12 hafta\" yerine \"üç ay\", \"30 dakika\" yerine \"yarım saat\" yazılması yeni bilgi sanılmıştır; ölçüler eşittir.",
+ None,
+ "En abartılı cümle burada olduğu için seçilmiştir; oysa damar tıkanıklığı daha önce haber sitesinde eklenmiştir."],
+ coz="Rapor yalnız dinlenme nabzının ortalama 5 atım düştüğünü söyler. Duyuru aynı bilgiyi başka sırayla, dergi ise 12 haftayı üç ay ve 30 dakikayı yarım saat diye yazarak aktarır; anlam değişmez. Haber sitesi raporda olmayan \"damar tıkanıklıkları açıldı\" bilgisini ekler. Sosyal medya da bu eklenen bilgiyi büyütür.",
+ islev="Öğrenci her kaynağın ne yazdığını yalnız şemadan alır.",
+ sira=True,dogru="Haber sitesinde"))
 
 t(tip='hata bulma',kalip='görselli',z='orta',kurgu='KG4',g='P72',sira=True,dogru='3',
   islev='Öğrenci kaynaktaki bilgileri ve alınan notları yalnız görselden alır.',

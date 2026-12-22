@@ -430,13 +430,18 @@ q("siniflandirma","uzun şıklı","kolay",
 "Limonata sitrik asit, ayran laktik asit, elma malik asit, gazlı içecek karbonik asit içerir; dördünün de tadı ekşi ya da ekşimsidir. Diğer seçeneklerde kek, simit, çikolata, tost, su ve süt gibi ekşi tadı olmayan ürünler bulunur. C seçeneği ayran ve elmayı içerdiği için çekicidir, ama süt ve su listeye uymaz.")
 # 22
 CIZ["P22"]=agac(["Çamaşır suyu bazik bir temizlik maddesidir.","Ekşi tadı olan meyvelerde asit bulunur.","Mide ilaçlarının çoğu asidik maddelerdir."])
-q("tanilayici_agac","görselli","zor",
-"Rüzgâr, sınıftaki tanılayıcı dallanmış ağaç etkinliğinde üç ifadeyi I'den başlayarak doğru (D) ya da yanlış (Y) diye değerlendiriyor ve oklar boyunca ilerliyor.\n\n**Rüzgâr ifadelerin hepsini doğru değerlendirdiyse ağacın hangi çıkışına ulaşır?**",
-["2","1","3","4"],
-[None,"III de doğru sayılmıştır; oysa mide ilaçları baziktir.",
- "II yanlış sayılmıştır; ekşi meyvelerde sitrik, malik gibi asitler bulunur.",
- "II yanlış, III doğru sayılmıştır; iki ifade de ters değerlendirilmiştir."],
-"I doğrudur: çamaşır suyu baziktir; ağaçta üst dala (D) gidilir. II doğrudur: ekşi meyvelerde sitrik ve malik asit gibi asitler vardır; yine D dalına gidilir. III yanlıştır: mide ilaçları asidi azaltmak için kullanılan bazlardır; Y dalı seçilir ve 2. çıkışa ulaşılır. 1. çıkışı seçen öğrenci mide ilacının asidik olduğunu sanmıştır.","P22")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P22",kurgu="KG1",
+ k="Mahalle eczanesinin vitrinindeki ağaç oyununda Rüzgâr 1. çıkışa, Asude 6. çıkışa ulaşıyor. Eczacı, ikisinin yalnız iki ifadede farklı karar verdiğini fark ediyor.\n\n**Rüzgâr ile Asude'nin farklı karar verdiği ifadeler için hangisi doğrudur?**",
+ s=["I'de Rüzgâr, III'te Asude doğru karar vermiştir.",
+ "I'de Asude, III'te Rüzgâr doğru karar vermiştir.",
+ "I ve III'te yalnız Rüzgâr doğru karar vermiştir.",
+ "I'de Rüzgâr, II'de Asude doğru karar vermiştir."],
+ cel=[None,
+ "Çamaşır suyunun asidik, mide ilaçlarının da asidik olduğu sanılmıştır; iki karar ters değerlendirilmiştir.",
+ "Mide ilaçlarının asidik olduğunu söyleyen III. ifade doğru sanılmıştır; bu ilaçlar baziktir.",
+ "II. ifadeye ikisi de D demiştir; ekşi meyvelerle ilgili kararları aynıdır."],
+ coz="1. çıkışın yolu D, D, D; 6. çıkışın yolu Y, D, Y'dir. İkisi I ve III. ifadelerde farklı karar vermiştir. Çamaşır suyu bazik olduğundan I doğrudur; D diyen Rüzgâr doğru karar vermiştir. Mide ilaçlarının çoğu bazik olduğundan III yanlıştır; Y diyen Asude doğru karar vermiştir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 23
 q("karar_tasarim","bağlam","orta",
 "Bir lokantanın mutfağında çalışan Selin, fırın tepsilerindeki yanmış yağ lekelerini çıkarmak, ayrıca bulaşık makinesinin içindeki kireç birikintisini temizlemek istiyor. Elinde iki ürün var: X (bazik yağ çözücü) ve Y (asidik kireç çözücü).\n\n**Selin'in iki işte kullanacağı ürünler hangi seçenekte doğru verilmiştir?**",

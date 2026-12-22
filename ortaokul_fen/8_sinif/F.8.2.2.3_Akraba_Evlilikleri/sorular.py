@@ -380,13 +380,18 @@ CIZ["P11"]=agac(["Akraba evliliği, kan bağı olan kişilerin evlenmesidir.",
   "Taşıyıcı bir birey çekinik hastalığın belirtilerini gösterir.","Akraba evliliği, hastalık genlerini yeni baştan oluşturur.",
   "Akraba evliliği çekinik hastalık görülme olasılığını artırır.","Kuzenler ortak atalardan aynı genleri almış olabilir.",
   "Evlilik öncesi tarama testleri taşıyıcıları belirleyebilir.","Kalıtsal hastalıklar mikroplarla bulaşır."])
-t(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",
-k="Barış Öğretmen, akraba evlilikleri konusunu değerlendirmek için tahtaya bir tanılayıcı dallanmış ağaç çiziyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacak.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrencinin ulaşacağı çıkış hangisidir?**",
-s=["3","4","1","2"],
-cel=[None,"Yol doğru ilerlemiş ama son ifade (kuzenlerin ortak atalardan aynı genleri alabilmesi) yanlış sayılmıştır; bu ifade doğrudur.",
-     "Bu çıkışa taşıyıcının hastalık belirtisi gösterdiğini düşünen ve ardından gelen ifadeyi doğru sayan öğrenci ulaşır.",
-     "Taşıyıcının belirti gösterdiğini düşünüp akraba evliliğinin olasılığı artırmadığını sanan öğrenci bu çıkışa ulaşır."],
-coz="İlk ifade doğrudur: akraba evliliği kan bağı olan kişilerin evlenmesidir; D oku izlenir. \"Taşıyıcı bir birey çekinik hastalığın belirtilerini gösterir.\" ifadesi yanlıştır; taşıyıcıda sağlıklı gen de bulunduğu için hastalık görülmez. Y oku izlenince gelinen \"Kuzenler ortak atalardan aynı genleri almış olabilir.\" ifadesi doğrudur ve D oku 3. çıkışa ulaştırır. 1. çıkış, taşıyıcı ile hasta bireyi karıştıran öğrencinin yoludur.")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",kurgu="KG6",
+ k="Aile sağlığı merkezinin bekleme salonundaki dokunmatik ekranda bir tanılayıcı ağaç var. Songül Hanım ilk kutudan başlayıp 4. çıkışa ulaşınca ekranda \"Yolunuzda 1 hatalı karar var.\" yazısı beliriyor.\n\n**Songül Hanım'ı 4. çıkışa götüren hatalı karar hangi ifadeyle ilgilidir?**",
+ s=["Kuzenler ortak atalardan aynı genleri almış olabilir.",
+ "Taşıyıcı bir birey çekinik hastalığın belirtilerini gösterir.",
+ "Akraba evliliği, kan bağı olan kişilerin evlenmesidir.",
+ "Akraba evliliği çekinik hastalık görülme olasılığını artırır."],
+ cel=[None,
+ "Songül Hanım bu ifadeye Y demiştir; taşıyıcı bireyde hastalık görülmediği için kararı doğrudur.",
+ "İlk ifadeye D demiştir; tanım doğru olduğu için bu kararda hata yoktur.",
+ "Bu kutuya ikinci ifadede D diyenler gelir; 4. çıkışa giden yol buradan geçmez."],
+ coz="4. çıkışın yolu D, Y, Y'dir. İlk iki karar doğrudur: akraba evliliği kan bağı olan kişilerin evlenmesidir ve taşıyıcı birey hastalığın belirtilerini göstermez. Kuzenler ortak büyükanne ve büyükbabadan aynı genleri almış olabilir; bu ifade doğru olduğu hâlde Y seçilmiştir. D seçilseydi 3. çıkışa ulaşılırdı.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 18
 CIZ["P12"]=cizgi_g([2000,2005,2010,2015,2020],[[24,22,20,18,15],[30,27,25,22,19]],["Akraba evliliği oranı (%)","Çekinik hastalıklı doğum (10 000'de)"],"Yıl","",stil=("-o","-s"),iki_eksen=True,gen=(5.6,3.1))
 t(tip="veri_yorumlama",kalip="grafikli",z="zor",g="P12",

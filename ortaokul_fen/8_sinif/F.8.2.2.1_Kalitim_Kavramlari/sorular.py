@@ -324,13 +324,18 @@ CIZ["P11"]=agac(["Fenotip, bireyin dış görünüşüdür.",
  "Saf döl bireyler yalnız baskın genler taşır.",
  "Genler karakterlerin oluşumunu sağlar.",
  "Baskın gen küçük harfle gösterilir."],fs=9,w=20,gen=(6.0,4.8))
-q("tanilayici_agac","görselli","zor",
-"Bir ortaokulun fen şenliğinde öğrenciler, kalıtımla ilgili ifadeleri doğru (D) ya da yanlış (Y) olarak değerlendirip okları izleyerek bir çıkışa ulaşıyor.\n\n**Tanılayıcı ağaçtaki bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["2","1","4","3"],
-[None,"Çekinik özellik melez döllerde görülmez; bu ifadeyi D sayan öğrenci 1'e ulaşır.",
- "Bu çıkış, melez döl ifadesini Y ve saf döl ifadesini de Y sayan öğrenciye aittir.",
- "Bu çıkışa, melez döl ifadesini yanlış sayan ve saf döllerin yalnız baskın gen taşıdığını doğru sanan öğrenci ulaşır."],
-"İlk ifade doğrudur (D); öğrenci \"Melez döl bireyin gen çiftindeki genler farklıdır.\" ifadesine geçer. Bu da doğrudur (D) ve öğrenci \"Çekinik özellik melez döllerde de görülür.\" ifadesine ulaşır. Melez döllerde baskın gen çekinik genin etkisini örttüğü için bu ifade yanlıştır (Y) ve öğrenci 2. çıkışa ulaşır.","P11")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",kurgu="KG18",
+ k="Bezelye serasında staj yapan Hira ile Toprak aynı dallanmış ağacı çözüyor; Hira 1. çıkışa, Toprak 2. çıkışa ulaşıyor. Serada uzun gövde geni (U), kısa gövde genine (u) baskındır. İkili, ayrıldıkları ifadede kimin doğru karar verdiğini serada gözleyerek bulmak istiyor.\n\n**Ayrıldıkları ifadede doğru karar veren kişi ve bunu gösteren gözlem hangisidir?**",
+ s=["Toprak; Uu genotipli bezelyelerin gövdesi uzundur.",
+ "Toprak; UU genotipli bezelyelerin gövdesi uzundur.",
+ "Hira; uu genotipli bezelyelerin gövdesi kısadır.",
+ "Hira; iki Uu bezelyenin kısa gövdeli yavrusu olabilir."],
+ cel=[None,
+ "UU saf döldür; ayrıldıkları ifade melez döllerle ilgili olduğu için bu gözlem tartışmayı çözmez.",
+ "uu saf döldür; çekinik özelliğin saf dölde görülmesi, melez dölde de görüldüğünü göstermez.",
+ "Kısa gövdeli yavrunun genotipi uu'dur; bu gözlem melez bitkinin kendisinde çekinik özelliğin görüldüğünü göstermez."],
+ coz="İki öğrenci ilk iki ifadeye D deyip \"Çekinik özellik melez döllerde de görülür.\" kutusunda ayrılmıştır; Hira D, Toprak Y demiştir. Bu ifadeyi sınamak için melez (Uu) bitkinin görünüşüne bakılır. Uu genotipli bezelyeler uzun gövdelidir, çekinik özellik görülmez; doğru karar veren Toprak'tır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 12
 def _p12(ax):
     G=[("Sema","Tohumları aynı renkte olan iki bezelyenin genotipleri de kesinlikle aynıdır.","#e3f2fd","#1565c0"),

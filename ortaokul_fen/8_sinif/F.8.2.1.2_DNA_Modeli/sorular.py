@@ -385,13 +385,18 @@ q("varsayim","bağlam","zor",
 # 15
 CIZ["P15"]=agac(["DNA iki zincirlidir.","Adenin, guaninle eşleşir.","DNA sarmal yapıdadır.","Nükleotidlerin hepsinde aynı baz bulunur.",
  "Zincirin kenarlarını şeker ve fosfat oluşturur.","Bazlar zincirin dış kısmında yer alır.","DNA'da dört çeşit nükleotid vardır."])
-q("tanilayici_agac","görselli","zor",
-"Ceyda, dallanmış ağaçta ilk kutudan başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendiriyor ve okları izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren Ceyda hangi çıkışa ulaşır?**",
-["3","4","1","2"],
-[None,"\"Zincirin kenarlarını şeker ve fosfat oluşturur.\" ifadesi yanlış sanılmıştır; bu ifade doğrudur.",
- "\"Adenin, guaninle eşleşir.\" ifadesi doğru sanılmış, \"Nükleotidlerin hepsinde aynı baz bulunur.\" ifadesi de doğru kabul edilmiştir.",
- "\"Adenin, guaninle eşleşir.\" ifadesi doğru sanılmıştır; adenin timinle eşleşir."],
-"İlk ifade doğrudur (D); DNA iki zincirlidir. D okuyla \"Adenin, guaninle eşleşir.\" ifadesine gelinir; adenin timinle eşleştiği için bu yanlıştır (Y). Y okuyla \"Zincirin kenarlarını şeker ve fosfat oluşturur.\" ifadesine ulaşılır; bu doğrudur (D) ve 3. çıkışa gidilir. 2. çıkış, adeninin guaninle eşleştiğini sanan öğrencinin vardığı yerdir.","P15")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P15",kurgu="KG4",
+ k="Boncuklarla DNA modeli yapan Poyraz ile Asya, molaya çıkınca bir dallanmış ağaç çözüyor. Poyraz 2. çıkışa, Asya 4. çıkışa ulaşıyor ve ikisi de kendi yolunun hatasız olduğunu savunuyor.\n\n**Poyraz ile Asya'nın yolları için hangisi doğrudur?**",
+ s=["İkisi de birer hata yapmış, yolları adenin–guanin ifadesinde ayrılmıştır.",
+ "Yalnız Poyraz hata yapmış, yolları adenin–guanin ifadesinde ayrılmıştır.",
+ "Yalnız Asya hata yapmış, yolları şeker ve fosfat ifadesinde ayrılmıştır.",
+ "İkisi de birer hata yapmış, yolları sarmal yapı ifadesinde ayrılmıştır."],
+ cel=[None,
+ "Asya'nın son kutuda şeker ve fosfat ifadesine Y dediği, yani bu doğru ifadede yanıldığı gözden kaçmıştır.",
+ "Şeker ve fosfat ifadesine yalnız Asya gelmiştir; yollar ondan önce ayrılmıştır ve Poyraz'ın da hatası vardır.",
+ "Sarmal yapı kutusuna ilk ifadede Y diyenler gelir; iki öğrenci de ilk ifadeye D demiştir."],
+ coz="Poyraz'ın yolu D, D, Y; Asya'nın yolu D, Y, Y'dir; \"Adenin, guaninle eşleşir.\" ifadesinde ayrılmışlardır. Adenin timinle eşleştiği için burada D diyen Poyraz yanılmıştır; sonraki kararı doğrudur. Asya burada doğru karar vermiş, ama zincirin kenarlarını şeker ve fosfatın oluşturduğu ifadesine Y diyerek yanılmıştır. Her birinin bir hatası vardır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 16
 q("dy_dizisi","bağlam","orta",
 "Bir çalışma kâğıdında DNA'nın yapısıyla ilgili dört ifade yer alıyor:\n• DNA'da oluşan hatalar hücredeki onarım sistemleriyle düzeltilebilir.\n• DNA'da oluşan hataların hepsi mutlaka onarılır.\n• Onarılamayan hatalar DNA'da kalıcı değişikliklere yol açabilir.\n• DNA'nın iki zinciri aynı baz dizilişine sahiptir.\n\n**İfadeler sırasıyla doğru (D) ya da yanlış (Y) olarak işaretlendiğinde hangi sıralama elde edilir?**",

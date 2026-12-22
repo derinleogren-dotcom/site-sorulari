@@ -364,13 +364,18 @@ q("karsilastirma","görselli","kolay",
 # 15
 CIZ["P15"]=agac(["Nükleotid, DNA'nın yapı birimidir.","Gen, kromozomun içinde bulunur.","DNA, hücre çekirdeğinde bulunur.",
  "Kromozom sayısı arttıkça canlı gelişmiş olur.","Bütün nükleotidlerde aynı baz bulunur.","DNA yalnız bölünen hücrede bulunur.","Her nükleotidde bir fosfat bulunur."])
-q("tanilayici_agac","görselli","zor",
-"Melis, öğretmeninin hazırladığı tanılayıcı dallanmış ağaçta ilk kutudan başlıyor. Her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip okları izliyor ve bir çıkışa ulaşıyor.\n\n**Bütün ifadeleri doğru değerlendiren Melis hangi çıkışa ulaşır?**",
-["2","1","3","4"],
-[None,"İlk iki ifade doğru değerlendirilmiş ama \"Kromozom sayısı arttıkça canlı gelişmiş olur.\" ifadesi doğru sanılmıştır.",
- "\"Gen, kromozomun içinde bulunur.\" ifadesi yanlış sanılmış, ardından \"Bütün nükleotidlerde aynı baz bulunur.\" ifadesi de doğru kabul edilmiştir.",
- "\"Gen, kromozomun içinde bulunur.\" ifadesi yanlış sanılmıştır; gen DNA'nın bölümüdür, DNA da kromozomun içindedir."],
-"İlk ifade doğrudur (D): nükleotid DNA'nın yapı birimidir. D okuyla \"Gen, kromozomun içinde bulunur.\" ifadesine gelinir; gen DNA'nın bir bölümü, DNA da kromozomun bir parçası olduğundan bu da doğrudur. D okuyla son kutudaki \"Kromozom sayısı arttıkça canlı gelişmiş olur.\" ifadesine ulaşılır; bu yanlıştır (Y) ve 2. çıkışa gidilir. 1. çıkış bu son ifadeyi doğru sanan öğrencinin vardığı yerdir.","P15")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P15",kurgu="KG6",
+ k="Kerem, dershane koridorundaki dallanmış ağaç panosunda parmağıyla okları izleyerek 4. çıkışa varıyor. Panonun arkasındaki yanıt kâğıdına bakan arkadaşı, \"Üç kararından yalnız biri hatalı.\" diyor.\n\n**Kerem hangi ifadede yanlış oka sapmıştır?**",
+ s=["Gen, kromozomun içinde bulunur.",
+ "Nükleotid, DNA'nın yapı birimidir.",
+ "Bütün nükleotidlerde aynı baz bulunur.",
+ "Kromozom sayısı arttıkça canlı gelişmiş olur."],
+ cel=[None,
+ "Kerem bu ifadede D okunu izlemiştir; DNA nükleotidlerden oluştuğu için kararı doğrudur.",
+ "Kerem bu ifadede Y okunu izlemiştir; nükleotidlerde dört farklı baz bulunabildiği için kararı doğrudur.",
+ "4. çıkışa giden yol bu kutudan geçmez; buraya ikinci ifadede D diyenler gelir."],
+ coz="4. çıkışa D, Y, Y yoluyla varılır. Nükleotid DNA'nın yapı birimidir (D doğru), nükleotidlerin bazları farklı olabilir (Y doğru). Gen DNA'nın bir bölümü, DNA da kromozomun yapısında olduğundan gen kromozomda bulunur; Kerem bu ifadeye Y diyerek yanılmıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
 # 16
 def _ic_ice(ax):

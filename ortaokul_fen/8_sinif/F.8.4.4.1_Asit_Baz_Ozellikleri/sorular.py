@@ -272,15 +272,19 @@ q("gorus_degerlendirme","bağlam","kolay",
  "Lale'nin önerisi çıplak elle temas gerektirir; tahriş edici bir baz cilde zarar verebilir."],
 "Turnusol kâğıdı, maddeye dokunmadan asit ve bazları ayırt etmeyi sağlar: asitler mavi turnusolü kırmızıya, bazlar kırmızı turnusolü maviye çevirir. Ekşi tat ve kayganlık asit ile bazların özellikleri olsa da bilinmeyen bir sıvıyı tatmak ya da ona dokunmak güvenli değildir. Bu yüzden yalnız Kaan'ın önerisi uygundur.")
 # 11
-CIZ["P08"]=agac(["Asitler suda çözündüğünde H⁺ iyonu oluşturur.","Bazlar mavi turnusolü kırmızıya çevirir.","Bazlar ele kayganlık hissi verir.",
-  "Bazların tadı ekşidir.","Asit ve bazların sulu çözeltileri elektriği iletir.","Asitler mermerle tepkimeye girer.","Saf su elektriği iletir."])
-q("agac","görselli","orta",
-"Bir fen kulübü, asit ve bazlarla ilgili bir tanılayıcı dallanmış ağaç hazırlıyor. Ağaçta her ifade doğru (D) ya da yanlış (Y) olarak değerlendirilip okların yönünde ilerleniyor.\n\n**Ağaçtaki bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1","3","4","7"],
-["İlk iki ifadeyi D sayan öğrenci 1 ya da 2. çıkışa gider; oysa bazlar mavi turnusolü kırmızıya çevirmez.",None,
- "4. çıkışa, asit ve bazların sulu çözeltilerinin elektriği iletmediğini düşünen öğrenci ulaşır.",
- "7. çıkışa ilk ifadeyi yanlış sayan öğrenci gider; oysa asitler suda H⁺ iyonu oluşturur."],
-"İlk ifade doğrudur; D okuyla \"Bazlar mavi turnusolü kırmızıya çevirir.\" ifadesine gelinir. Bu ifade yanlıştır (bazlar kırmızı turnusolü maviye çevirir); Y okuyla \"Asit ve bazların sulu çözeltileri elektriği iletir.\" ifadesine ulaşılır. Bu ifade doğru olduğundan D oku 3. çıkışa götürür.","P08",sira=True,dogru="3")
+CIZ["P08"]=sm_tanecik_sise([("K",[("H⁺","#ffcdd2",3),("Cl⁻","#c8e6c9",3)]),("L",[("Na⁺","#fff9c4",3),("OH⁻","#bbdefb",3)]),("M",[("Na⁺","#fff9c4",3),("Cl⁻","#c8e6c9",3)]),("N",[("şeker","#e1bee7",4)])])
+T.append(dict(tip="deney_tasarimi",kalip="görselli",z="orta",g="P08",kurgu="KG9",
+ k="Nakliye sırasında dört çözelti şişesinin etiketleri düşmüş. Depo görevlisi Berrin, içlerindeki tanecikleri bildiği bu çözeltilerin hangisinin hangi şişede olduğunu bulmak için iki deneme aracından oluşan bir takım seçecek.\n\n**Hangi takım dört çözeltinin de birbirinden ayırt edilmesini sağlar?**",
+ s=["Kırmızı lahana suyu ve ampullü devre",
+ "Kırmızı lahana suyu ve mermer parçası",
+ "Mavi turnusol kâğıdı ve ampullü devre",
+ "Kırmızı turnusol kâğıdı ve mermer parçası"],
+ cel=[None,
+ "M ve N ne lahana suyunun rengini değiştirir ne de mermerle tepkimeye girer; bu ikisi ayırt edilemez.",
+ "L ve M mavi turnusolün rengini değiştirmez, ikisi de akımı iletir; bu ikisi ayırt edilemez.",
+ "M ve N kırmızı turnusolün rengini değiştirmez, mermerle de tepkimeye girmez; bu ikisi karışır."],
+ coz="K'de H⁺ bulunduğu için asit, L'de OH⁻ bulunduğu için bazdır. M'de H⁺ ve OH⁻ yoktur ama iyon vardır; N'de iyon yoktur. Kırmızı lahana suyu asitte ve bazda farklı renk alır, böylece K ve L ayrılır. Renk değiştirmeyen M ve N ise devreyle ayrılır: iyon içeren M akımı iletir, N iletmez.",
+ islev="Öğrenci şişelerdeki tanecik türlerini yalnız görselden alır."))
 # 12
 CIZ["P09"]=cizgi([0,2,4,6,8],[[20,18.5,17.2,16.1,15.3],[20,20,20,20,20]],["Sirkedeki mermer","Sudaki mermer"],"Zaman (gün)","Mermer parçasının kütlesi (g)")
 _f09,_g09=CIZ["P09"]

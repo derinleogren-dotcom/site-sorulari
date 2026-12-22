@@ -335,13 +335,19 @@ t(tip='konum belirleme',kalip='görselli',z='kolay',kurgu='KG9',g='P70',
        'Boru iki kola 55. saniyede ayrılmaktadır; kamera bronşlara henüz ulaşmamıştır.'],
   coz='Kamera 25. saniyede ses tellerinin bulunduğu gırtlaktan geçmiştir. 35-50. saniyeler arasında duvarında kıkırdak halkalar olan tek bir boruda ilerlemiştir; bu yapı soluk borusudur. Yol, bronşlara 55. saniyede ayrılır. Boncuk 42. saniyede göründüğüne göre soluk borusundadır.')
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",
-  k="Fen öğretmeni Deniz Bey, ünite sonunda bir tanılayıcı dallanmış ağaç etkinliği hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["6","5","7","1"],
-  cel=[None,"Soluk alırken diyaframın gevşediğini sanan öğrenci son ifadeye D der ve 5. çıkışa ulaşır.",
-       "Ses tellerinin gırtlakta olduğunu bilmeyen öğrenci ikinci basamakta Y der; burun ifadesine D diyerek 7. çıkışa ulaşır.",
-       "Gaz değişiminin bronşlarda olduğunu sanan öğrenci ilk ifadeye D der ve sonraki iki doğru ifadeyle 1. çıkışa ulaşır."],
-  coz="Gaz değişimi bronşlarda değil alveollerde olur; ilk ifade yanlıştır ve Y okuyla 'Ses telleri gırtlakta bulunur.' ifadesine geçilir. Bu ifade doğrudur; D okuyla 'Soluk alırken diyafram gevşeyip kubbeleşir.' ifadesine ulaşılır. Soluk alırken diyafram kasılıp düzleşir, bu ifade yanlış olduğu için Y okuyla 6. çıkışa varılır. 5. çıkış en güçlü çeldiricidir; diyaframın soluk alma ve verme sırasındaki hareketini karıştıran öğrenciyi yakalar.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",kurgu="KG5",
+ k="Müzik öğretmeni nefes çalışması yaptırırken Bade şöyle düşünüyor: \"Soluk alınca göğsüm kabarıyor; demek ki diyaframım gevşeyip yukarı doğru kubbeleşiyor.\" Bade solunum sistemiyle ilgili öteki bilgileri doğru biliyor.\n\n**Bade, düşündüğü gibi yanıt verirse dallanmış ağaçta hangi çıkışa ulaşır?**",
+ s=["1",
+ "5",
+ "6",
+ "8"],
+ cel=["İlk ifadenin de diyaframla ilgili olduğu sanılıp D denmiştir; Bade gaz değişiminin alveollerde olduğunu bilir.",
+ None,
+ "Bade'nin düşüncesi hesaba katılmamış, diyafram ifadesi bilimsel doğruya göre Y sayılmıştır.",
+ "Bade'nin gırtlak ve burun ifadelerinde de yanıldığı varsayılmıştır; oysa yalnız diyafram hakkında yanılmaktadır."],
+ coz="Gaz değişimi alveollerde olduğundan Bade ilk ifadeye Y, ses tellerinin yerini bildiği için ikinci basamakta D der. Son kutudaki \"Soluk alırken diyafram gevşeyip kubbeleşir.\" ifadesi onun düşüncesinin aynısıdır; D der ve 5. çıkışa ulaşır. Gerçekte soluk alırken diyafram kasılıp düzleşir; doğru yol 6. çıkıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="5"))
 
 t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P06",
   k="Akciğerin büyütülmüş bir bölümünü gösteren çizimde bir alveol ve onu saran kılcal damar yer alıyor. Kanın akış yönü oklarla belirtilmiş, kılcal damarın iki ucu yıldız ve üçgenle işaretlenmiştir.\n\n**Üçgenle gösterilen uçtaki kan, yıldızla gösterilen uçtaki kanla karşılaştırıldığında hangisi doğrudur?**",

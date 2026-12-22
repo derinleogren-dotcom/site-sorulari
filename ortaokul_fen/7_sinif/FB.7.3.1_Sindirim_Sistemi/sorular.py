@@ -572,15 +572,25 @@ q(tip='sınıflandırma',
   islev='Öğrenci anahtarın sorularını ve yollarını yalnız görselden alır.')
 
 # 33
-CIZ["P28"]=agac(["Nişastanın kimyasal sindirimi ağızda başlar.","Yemek borusunda kimyasal sindirim gerçekleşir.","Safra, yağları kimyasal olarak sindirir.",
-                 "Besinler karaciğerin içinden geçer.","Pankreas öz suyu ince bağırsağa dökülür.","Kalın bağırsakta su emilir.","Proteinlerin kimyasal sindirimi midede başlar."])
-q("dallanmış ağaç","görselli","zor",
-"Tanılayıcı dallanmış ağaç testinde öğrenci, ilk ifadeden başlayarak her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip oku izliyor.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["3","4","1","7"],
-[None,"Pankreas öz suyunun ince bağırsağa döküldüğü ifadesini yanlış sayan öğrenci 4. çıkışa ulaşır.",
- "Yemek borusunda kimyasal sindirim olduğunu düşünen ve karaciğerden besin geçtiğini sanan öğrenci 1. çıkışa ulaşır.",
- "Nişastanın sindiriminin ağızda başladığını bilmeyen öğrenci alt kola geçer."],
-"İlk ifade doğrudur (D): nişastanın kimyasal sindirimi ağızda başlar. İkinci ifade yanlıştır (Y): yemek borusunda sindirim olmaz. Bu koldan gelinen 'Pankreas öz suyu ince bağırsağa dökülür.' ifadesi doğrudur (D) ve öğrenci 3. çıkışa ulaşır. '4' çeldiricisi, pankreasın salgısını nereye gönderdiğini bilmeyen öğrenciyi yakalar.")
+CIZ["P28"]=agac(["Nişastanın kimyasal sindirimi ağızda başlar.",
+ "     ?     ",
+ "Safra, yağları kimyasal olarak sindirir.",
+ "Besinler karaciğerin içinden geçer.",
+ "Pankreas öz suyu ince bağırsağa dökülür.",
+ "Kalın bağırsakta su emilir.",
+ "Proteinlerin kimyasal sindirimi midede başlar."])
+q(tip="dallanmış ağaç",kalip="görselli",z="zor",kurgu="KG9",
+ k="Sindirim konulu kaçış oyununu tasarlayan Beren, ağaçtaki bir kutuyu henüz doldurmamış. Bütün kararları doğru olan oyuncunun 3. çıkıştaki kapıyı açmasını istiyor.\n\n**Beren boş kutuya hangi ifadeyi yazmalıdır?**",
+ s=["Besinler kana en çok mideden geçer.",
+ "Proteinlerin sindirimi ince bağırsakta tamamlanır.",
+ "Lokma, yemek borusunda kas hareketiyle ilerler.",
+ "Safra, karaciğerde üretilir."],
+ cel=[None,
+ "Bu ifade doğrudur; oyuncu D okuna sapar ve \"Besinler karaciğerin içinden geçer.\" kutusuna gider.",
+ "Yemek borusundaki kaslar lokmayı mideye iter; ifade doğru olduğu için yol 3. çıkışa gitmez.",
+ "Safrayı karaciğer üretir; ifade doğru olduğu için oyuncu üst kola geçer."],
+ coz="3. çıkışa varmak için ilk ifadede D, boş kutuda Y, pankreas ifadesinde D okunu izlemek gerekir. İlk ve son ifade gerçekten doğrudur; o hâlde boş kutudaki ifade yanlış olmalıdır. Besinlerin kana geçişi en çok ince bağırsakta olur; mideyi söyleyen ifade yanlıştır. Öteki üç ifade doğru olduğundan oyuncuyu üst kola götürür.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır.")
 
 # 34
 CIZ["P29"]=cizgi_kirik([0,1,2,3,4],[100,80,50,20,5],"Yemekten sonra geçen süre (saat)","Midedeki besin miktarı (%)",gen=(5.2,3.0))

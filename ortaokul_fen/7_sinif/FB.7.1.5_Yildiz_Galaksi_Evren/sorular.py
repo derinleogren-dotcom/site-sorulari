@@ -405,13 +405,19 @@ T.append({'tip': 'eşleştirme',
         "çekimiyle bir arada tutulan milyarlarca yıldız, gaz ve tozdur (d); evren ise bütün galaksileri kapsar (b). '1-c, 2-d, 3-a, 4-b' en güçlü çeldiricidir; "
         'takımyıldızı gerçek bir yıldız topluluğu sanıp galaksiyle karıştıran öğrenciyi yakalar.'})
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P09",
-  k="Ünite sonunda fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["2","1","3","4"],
-  cel=[None,"Andromeda'yı Samanyolu'ndaki bir yıldız sanıp dördüncü ifadeye D diyen öğrenci 1. çıkışa ulaşır.",
-       "Güneş Sistemi'nin Samanyolu'nun içinde olmadığını düşünüp Y diyen, ardından Samanyolu'nu Güneş Sistemi'nin parçası sayan öğrenci 3. çıkışa ulaşır.",
-       "Güneş Sistemi'nin Samanyolu'nun içinde olmadığını düşünen ve Samanyolu'nun Güneş Sistemi'nin parçası olmadığını bilen öğrenci 4. çıkışa ulaşır."],
-  coz="'Güneş bir yıldızdır.' doğrudur; D okuyla 'Güneş Sistemi, Samanyolu Galaksisi'nin içindedir.' ifadesine geçilir. Bu da doğrudur; D okuyla 'Andromeda, Samanyolu'nda bulunan bir yıldızdır.' ifadesine ulaşılır. Andromeda Samanyolu'nun dışında ayrı bir galaksidir; bu ifade yanlıştır ve Y okuyla 2. çıkışa varılır. '1' en güçlü çeldiricidir; Andromeda'yı gökyüzündeki bir yıldız sanan öğrenciyi yakalar.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P09",kurgu="KG5",
+ k="Planetaryum çıkışında Öykü arkadaşına şöyle diyor: \"Samanyolu, gezegenlerin arasında uzanan bir bulut kuşağı; yani Güneş Sistemi'nin bir köşesinde duruyor.\" Öykü, gökyüzüyle ilgili öteki bilgileri doğru biliyor ve ağaçtaki her ifadeyi bu düşüncelerine göre değerlendiriyor.\n\n**Bu düşüncelerle ilerleyen Öykü hangi çıkışa ulaşır?**",
+ s=["1",
+ "2",
+ "3",
+ "4"],
+ cel=["Öykü'nün sözü Andromeda ile ilgili sanılmıştır; oysa ikinci ifadede Y dediği için Andromeda kutusuna hiç gelmez.",
+ "Öykü'nün sözü hesaba katılmadan bütün ifadeler bilimsel doğrulara göre değerlendirilmiştir.",
+ None,
+ "Öykü'nün sözü yalnız ikinci ifadeye uygulanmış, Samanyolu'nu Güneş Sistemi'nin parçası saydığı unutulmuştur."],
+ coz="Öykü Güneş'in yıldız olduğunu bilir ve D okunu izler. Samanyolu'nu Güneş Sistemi'nin içinde sandığı için \"Güneş Sistemi, Samanyolu Galaksisi'nin içindedir.\" ifadesine Y der. Gelinen \"Samanyolu, Güneş Sistemi'nin bir parçasıdır.\" ifadesi tam onun düşündüğü şeydir; D der ve 3. çıkışa ulaşır. Gerçekte Güneş Sistemi, Samanyolu Galaksisi'nin içindedir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="3"))
 
 T.append({'tip': 'karşılaştırma',
  'kalip': 'görselli',

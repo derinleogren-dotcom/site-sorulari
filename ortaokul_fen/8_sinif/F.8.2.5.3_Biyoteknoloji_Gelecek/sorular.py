@@ -324,16 +324,21 @@ q("dy_dizisi","grafikli","orta",
  "Grafik yalnız üç kaynağı karşılaştırır; \"bütün çevre sorunları\" bu verilerle değerlendirilemez."],
 "Grafikte laboratuvarda et için arazi kullanımı 5'tir; hayvancılığa göre çok azdır, I doğrudur. Su kullanımı 25'tir; azalmıştır ama sıfır değildir, II yanlıştır. Grafik yalnız arazi, su ve sera gazını karşılaştırır; bütün çevre sorunlarının çözüleceğini söylemek verinin ötesine geçer, III yanlıştır. D, Y, D seçeneği III'teki aşırı genellemeyi fark etmeyen öğrencinin seçimidir.","P16",sira=True,dogru="D, Y, Y")
 # 17
-CIZ["P17"]=agac("Gen tedavisinde hastanın hücrelerindeki hatalı genin işlevi düzeltilmeye çalışılır.",
+CIZ["P17"]=agac("     ?     ",
  "Yalnız akciğer hücrelerine yapılan gen tedavisi, hastanın çocuklarına da aktarılır.",
  "Gen tedavisi bugün yalnızca bitkilerde uygulanmaktadır.")
-q("dallanmis_agac","görselli","zor",
-"Bir öğretmen, gen tedavisinin geleceğiyle ilgili dersin sonunda tanılayıcı dallanmış ağaç etkinliği hazırlıyor. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İkinci ifadeyi doğru sayan öğrenci buraya ulaşır; oysa vücut hücrelerindeki değişiklik çocuklara geçmez.",None,
- "İki değerlendirme de hatalıdır; gen tedavisi hatalı genin işlevini düzeltmeyi amaçlar ve bitkilerde değil insanlarda denenmektedir.",
- "İlk ifadeyi yanlış sayan öğrenci alttaki ifadeyi doğru değerlendirse bile buraya ulaşır; hata ilk adımdadır."],
-"İlk ifade doğrudur; gen tedavisinde hastalığa yol açan hatalı genin işlevi düzeltilmeye çalışılır, D okuyla üstteki ifadeye geçilir. Bu ifade yanlıştır: yalnız akciğer gibi vücut hücrelerine yapılan değişiklik üreme hücrelerine ulaşmadığı için çocuklara aktarılmaz. Y okunu izleyen öğrenci 2. çıkışa ulaşır. 1. çıkışı seçen öğrenci, vücut hücresindeki değişikliğin kalıtsal olduğunu sanmıştır.","P17",sira=True,dogru="2. çıkış")
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P17",kurgu="KG9",
+ k="Tıp fakültesinin tanıtım gününde görevli Ayça, gen tedavisiyle ilgili ağacın ilk kutusunu yazmayı unutmuş. Hatasız ilerleyen konukların 4. çıkıştaki masadan ödül alması gerekiyor.\n\n**Ayça ilk kutuya hangi ifadeyi yazarsa konuklar doğru masaya yönelir?**",
+ s=["Gen tedavisinde hastanın bütün hücreleri yenileriyle değiştirilir.",
+ "Gen tedavisi, bazı kalıtsal hastalıklar için umut vermektedir.",
+ "Gen tedavisinin uzun süreli etkileri izlenmelidir.",
+ "Gen tedavisinde hatalı genin etkisi giderilmeye çalışılır."],
+ cel=[None,
+ "Bu ifade doğrudur; konuklar D okuyla üst kola geçer ve 4. çıkışa ulaşamaz.",
+ "Yeni bir tedavinin uzun süreli etkilerinin izlenmesi gerekir; ifade doğru olduğu için konuklar üst kola gider.",
+ "Gen tedavisinin amacı doğru anlatılmıştır; doğru ifade konukları 1 ya da 2. çıkışa yöneltir."],
+ coz="4. çıkışa Y, Y yoluyla gidilir. Gen tedavisi insanlarda da denendiği için alttaki \"yalnızca bitkilerde\" ifadesi yanlıştır ve orada Y denir. İlk kutuda da Y denmesi için yanlış bir ifade gerekir. Gen tedavisinde bütün hücreler değiştirilmez, hatalı genin etkisi giderilmeye çalışılır; yanlış olan ifade ilk kutuya yazılmalıdır.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 18
 GEM["P18"]=("""One scene on a long white laboratory bench by a sunny window, side view. Four identical clear glass bottles of the same size stand in a row, each filled to the same level with bright green algae culture water. Bottle caps: bottles 1 and 3 have RED caps, bottles 2 and 4 have GREEN caps. Bottles 1, 2 and 3 stand directly in front of the window in bright sunlight, close together. Bottle 4 stands far away at the dark end of the bench, in shadow, clearly away from the window. Each bottle has a thin transparent air tube going into the water from a small white aquarium air pump, EXCEPT bottle 3, which has no air tube and no pump at all. The algae water colour is the same light green in all four bottles (start of experiment). No people, no text, no numbers.""",["1","2","3","4"])
 q("deney_tasarimi","görselli","orta",
@@ -498,16 +503,19 @@ q("dy_dizisi","grafikli","kolay",
  "III, grafikteki beta-karoten farkına dayanan ölçülü bir tahmindir; yanlış sayılamaz."],
 "Grafikte normal pirinçte beta-karoten yokken altın pirinçte 35 birimdir; I doğrudur. Su ihtiyacı iki çeşitte de 50 birimdir, altın pirinç daha az su istemez; II yanlıştır. Beta-karoten vücutta A vitaminine dönüştüğü için bu çeşidin A vitamini eksikliğini azaltmaya katkı sağlayabileceğini söylemek veriye dayanan bir tahmindir; III doğrudur.","P33",sira=True,dogru="D, Y, D")
 # 34
-CIZ["P34"]=agac("Gelecekle ilgili her düşünce bilimsel bir tahmindir.",
- "Bilimsel tahminler kesin bilgi bildirir; yeni verilerle değişmez.",
- "Bilimsel tahminler genellikle \"olabilir, beklenebilir\" gibi olasılık bildiren ifadelerle yazılır.")
-q("dallanmis_agac","görselli","zor",
-"Bir fen öğretmeni, \"Bilimsel tahmin nedir?\" konusunu pekiştirmek için tanılayıcı dallanmış ağaç etkinliği hazırlıyor. Öğrenci ilk ifadeden başlayıp doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İlk ifadeyi doğru, ikinci ifadeyi de doğru sayan öğrenci buraya ulaşır; iki değerlendirme de hatalıdır.",
- "İlk ifadeyi doğru sayan öğrenci üst dala geçer; oysa hayaller ve kehanetler bilimsel tahmin değildir.",None,
- "Üçüncü ifadeyi yanlış sayan öğrenci buraya ulaşır; oysa bilimsel tahminler olasılık diliyle yazılır."],
-"İlk ifade yanlıştır: verilere dayanmayan hayaller ve kehanetler de geleceğe yöneliktir ama bilimsel tahmin değildir. Y okuyla alttaki ifadeye geçilir. Bu ifade doğrudur; bilimsel tahminler kesinlik bildirmez, \"olabilir, beklenebilir\" gibi ifadelerle yazılır. D okunu izleyen öğrenci 3. çıkışa ulaşır; 4. çıkışa ulaşan öğrenci tahmini kesin bilgi sanmıştır.","P34",sira=True,dogru="3. çıkış")
+CIZ["P34"]=sm_anahtar([("Bugünkü bir gözleme ya da veriye dayanıyor mu?","Hayır","1. kutu"),("Kesin olacakmış gibi mi söyleniyor?","Evet","2. kutu"),("Yeni verilerle sınanabilir mi?","Hayır","3. kutu")],"4. kutu",gen=(6,4.2),basla="Gelecekle ilgili cümle")
+T.append(dict(tip="karar_semasi",kalip="görselli",z="zor",g="P34",kurgu="KG14",
+ k="Bilim dergisinin editörü İnci Hanım, okurlardan gelen gelecek öngörülerini bir karar şemasıyla ayırıyor. 2. kutuya düşen cümleleri \"verisi var ama dili düzeltilmeli\" notuyla yazarına geri gönderiyor.\n\n**İnci Hanım aşağıdaki cümlelerden hangisini yazarına geri gönderir?**",
+ s=["Denemelerde 10 hastanın 8'i iyileşti; bu tedavi 2040'ta her hastalığı bitirecek.",
+ "Denemelerde 10 hastanın 8'i iyileşti; bu tedavi ileride yaygınlaşabilir.",
+ "Rüyamda gördüm; gen tedavisi 2040'ta her hastalığı bitirecek.",
+ "Belki bir gün insanlar istedikleri an genlerini değiştirir."],
+ cel=[None,
+ "Cümle veriye dayanır, ama \"yaygınlaşabilir\" diyerek olasılık bildirir; 2. kutuya değil 4. kutuya gider.",
+ "Kesin bir dil kullanılmıştır, ama rüya bir gözlem verisi değildir; cümle ilk soruda 1. kutuya ayrılır.",
+ "Cümle herhangi bir veriye dayanmaz; kesinlik sorusuna gelmeden 1. kutuya düşer."],
+ coz="2. kutuya düşmek için cümle bir veriye dayanmalı (Evet) ve kesin olacakmış gibi yazılmalıdır (Evet). On hastadan sekizinin iyileşmesi bir veridir; \"her hastalığı bitirecek\" sözü ise kesin bir dildir. Bilimsel tahminler \"olabilir, beklenebilir\" gibi olasılık bildiren ifadelerle yazılır.",
+ islev="Öğrenci sorguların sırasını ve hangi yanıtın hangi kutuya gittiğini yalnız şemadan alır."))
 # 35
 GEM["P35"]=("""Two panels side by side, two banana plantations on the same tropical hillside, side view, same weather. Panel 1: a plantation where every banana plant is exactly identical in height, leaf shape and colour (all copies of one variety), planted in neat rows; most of these plants are clearly sick: their large leaves are yellow, with brown-black dried edges, wilted and hanging down, and several plants have collapsed. Panel 2: a plantation with banana plants of clearly different heights, leaf widths and slightly different leaf colours (several different varieties mixed); only one or two plants have a few yellow leaves, the rest are healthy and green with hanging bunches of bananas. No people, no text, no numbers.""",["1. bahçe","2. bahçe"])
 q("neden_sonuc","görselli","zor",

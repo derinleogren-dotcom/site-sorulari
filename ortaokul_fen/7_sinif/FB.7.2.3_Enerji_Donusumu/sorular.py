@@ -467,11 +467,18 @@ q("model-benzetme","görselli","orta",
 CIZ["P28"]=agac(["Düşen cismin potansiyel enerjisi azalır.","Sürtünme enerjinin bir kısmını ısıya dönüştürür.","Yukarı atılan top yükselirken hızlanır.",
                  "Enerji dönüşürken bir kısmı yok olur.","Sarkaç en üst noktada bir an durur.",
                  "Yay sıkıştırılınca enerji depolar.","Zıplayan top her seferinde daha yükseğe çıkar."])
-q("dallanmış ağaç","görselli","zor",
-"Fen öğretmeni enerji dönüşümü konusunda bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["2","1","3","5"],
-[None,"'Enerji dönüşürken bir kısmı yok olur.' ifadesine D diyen öğrenci 1'e ulaşır; enerji yok olmaz.","'Sürtünme enerjinin bir kısmını ısıya dönüştürür.' ifadesine Y diyen öğrenci alt kola geçer.","İlk ifadeye Y diyen öğrenci ağacın alt yarısına sapar."],
-"İlk ifade doğrudur; düşen cismin yüksekliği azaldıkça potansiyel enerjisi azalır (D). 'Sürtünme enerjinin bir kısmını ısıya dönüştürür.' ifadesi de doğrudur (D). Bu yol 'Enerji dönüşürken bir kısmı yok olur.' ifadesine çıkar; enerji yok olmadığı için ifade yanlıştır ve Y okuyla 2. çıkışa varılır. 1. çıkış en güçlü çeldiricidir; enerjinin korunumunu bilmeyen öğrenciyi yakalar.")
+q(tip="dallanmış ağaç",kalip="görselli",z="zor",kurgu="KG4",
+ k="Kaykay parkında ağaç oyununu oynayan Umay 2. çıkışa, Bartu 3. çıkışa ulaşıyor. İkisinden birinin bütün kararları doğru, ötekinin kararlarından biri hatalıdır.\n\n**Bütün kararları doğru olan kimdir ve öteki hangi ifadede yanılmıştır?**",
+ s=["Umay; Bartu sürtünme ifadesinde yanılmıştır.",
+ "Umay; Bartu sarkaç ifadesinde yanılmıştır.",
+ "Bartu; Umay sürtünme ifadesinde yanılmıştır.",
+ "Bartu; Umay enerjinin yok olması ifadesinde yanılmıştır."],
+ cel=[None,
+ "Bartu sarkaç ifadesine D demiştir; sarkaç en üst noktada bir an durduğu için bu kararı doğrudur.",
+ "Umay sürtünme ifadesine D demiştir; sürtünme enerjinin bir kısmını ısıya dönüştürdüğü için yanılmamıştır.",
+ "Umay, enerjinin bir kısmının yok olduğu ifadesine Y demiştir; enerji yok olmadığı için bu kararı doğrudur."],
+ coz="Umay'ın yolu D, D, Y'dir: düşen cismin potansiyel enerjisi azalır, sürtünme enerjinin bir kısmını ısıya dönüştürür, enerji yok olmaz. Üç karar da doğrudur. Bartu'nun yolu D, Y, D'dir: sürtünme ifadesine Y demiş, sarkaç ifadesine doğru olarak D demiştir. Bartu'nun tek hatası sürtünme ifadesindedir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.")
 
 # 34
 CIZ["P60"]=ec(["Tepe","Dip"],[[300,0],[0,300]],["Potansiyel enerji","Kinetik enerji"],gen=(4.8,3.0))

@@ -521,12 +521,21 @@ q("neden_sonuc","bağlam","orta",
  "Kızarıklık sıcaklıktan değil, bazın cilde etkisinden kaynaklanır."],
 "Lavabo açıcılar sodyum hidroksit gibi kuvvetli bazlar içerir. Bazlar yağları ve protein yapılı maddeleri çözdüğü için cildin yüzeyini de çözmeye başlar; bu sırada kayganlık hissedilir ve cilt tahriş olarak kızarır. Bu nedenle bazik temizlik ürünleri eldivenle kullanılmalıdır.")
 # 32
-CIZ["P32"]=agac(["Asitler bakırla tepkimeye girerek hidrojen gazı çıkarır.","Bazlar yağları çözer.","Asitler mermerle tepkimeye girer."])
-q("tanilayici_agac","görselli","orta",
-"Fen kulübü panosundaki tanılayıcı dallanmış ağaçta Melike, ifadeleri I'den başlayarak doğru (D) ya da yanlış (Y) diye değerlendiriyor ve doğru çıkışa ulaşıyor.\n\n**Melike hangi çıkışa ulaşmıştır?**",
-["1","3","5","6"],
-["1. çıkış D-D-D yoludur; I yanlış bir ifadedir.","3. çıkış D-Y-D yoludur; I ve II ters değerlendirilmiştir.",None,"6. çıkış Y-D-Y yoludur; III doğru bir ifadedir."],
-"I yanlıştır: bakır seyreltik asitlerle tepkimeye girmez. II doğrudur: bazlar yağları çözer. III doğrudur: mermer asitlerle tepkimeye girerek aşınır. Y-D-D yolu 5. çıkışa götürür.","P32",sira=True,dogru="5")
+CIZ["P32"]=agac(["Seyreltik asitler bakırla tepkimeye girip hidrojen gazı çıkarır.",
+ "Bazlar yağları çözer.",
+ "....................  ?  ...................."])
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="orta",g="P32",kurgu="KG9",
+ k="Metal işleri atölyesindeki güvenlik köşesine asılan ağaçta III. ifadenin yazılı olduğu etiket düşmüş. Ustabaşı, hiç yanılmayan çırağın 6. çıkışa ulaştığını hatırlıyor.\n\n**Düşen etikette hangi ifade yazıyor olabilir?**",
+ s=["Seyreltik asitler altınla tepkimeye girer.",
+ "Kuvvetli bazlar cilde zarar verir.",
+ "Asitler mermeri aşındırır.",
+ "Çinko, asitlerle tepkimeye girince gaz çıkar."],
+ cel=[None,
+ "Kuvvetli bazlar cildi tahriş eder; ifade doğru olduğundan hatasız yol 5. çıkışa giderdi.",
+ "Mermer asitle tepkimeye girip aşınır; doğru olan bu ifadede D dalı izlenir ve 6. çıkışa varılmaz.",
+ "Çinko ile asidin tepkimesinde hidrojen gazı çıkar; ifade doğru olduğu için yol 5. çıkışta biterdi."],
+ coz="6. çıkışın yolu Y, D, Y'dir. Bakır seyreltik asitlerle tepkimeye girmez (I: Y), bazlar yağları çözer (II: D). III. ifadede Y denmesi için ifadenin yanlış olması gerekir. Altın da seyreltik asitlerle tepkimeye girmeyen bir metaldir; yanlış olan ifade budur.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 33
 GEM["P33"]=("""Single panel: a seaside scene. A girl holds a large white seashell in her palm; next to her on a rock there is a small glass of clear vinegar into which a broken piece of the same kind of shell has been dropped; small gas bubbles rise from the shell piece. A boy with a notebook kneels beside her. No text, no numbers, no arrows.""",[])
 q("hipotez_sinama","görselli","kolay",

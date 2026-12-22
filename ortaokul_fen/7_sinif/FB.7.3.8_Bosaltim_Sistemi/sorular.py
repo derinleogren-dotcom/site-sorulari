@@ -281,13 +281,19 @@ t(tip="hata bulma",kalip="görselli",z="kolay",g="P04",
        "İdrar kesesi idrarı oluşturmaz; böbrekte oluşan idrarı depolar, bu yüzden böbrekten sonra gelir."],
   coz="Doğru yol böbrek → üreter → idrar kesesi → üretra → vücut dışıdır. Zeynep idrar kesesini üreterden önce yazmıştır; üreter böbrekte oluşan idrarı keseye taşıdığı için kesenin önünde yer almalıdır. Bu iki yapının yerleri değiştirildiğinde şema düzelir.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",
-  k="Boşaltım sistemi konusunu tekrar eden Can, tanılayıcı dallanmış ağaçtaki ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirdi ve bütün değerlendirmelerini doğru yaptı.\n\n**Can, tanılayıcı ağaçta hangi çıkışa ulaşmıştır?**",
-  s=["5","6","2","7"],
-  cel=[None,"6. çıkışa karaciğerle ilgili ifade yanlış kabul edildiğinde ulaşılır; oysa karaciğer zararlı azotlu atığı üreye dönüştürür.",
-       "2. çıkışa ilk ifade doğru kabul edildiğinde ulaşılır; oysa idrarı idrar kesesi değil böbrekler oluşturur.",
-       "7. çıkışa üreterle ilgili ifade yanlış kabul edildiğinde ulaşılır; oysa üreter idrarı böbrekten keseye taşır."],
-  coz="İlk ifade yanlıştır, çünkü idrarı böbrekler oluşturur; idrar kesesi yalnız depolar. Y yolundan gelinen 'Üreter, idrarı böbrekten idrar kesesine taşır.' ifadesi doğrudur. Ardından gelen karaciğer ifadesi de doğru olduğu için Can 5. çıkışa ulaşır. Bu ağaç, idrarın oluştuğu ve depolandığı yerleri karıştıran öğrenciyi ilk basamakta ayırır.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",kurgu="KG5",
+ k="Yaylada içtiği üç bardak ayranın ardından tuvalete giden Kuzey, \"İçtiğim sıvı bir borudan doğruca keseme indi, idrarı kesem yaptı.\" diye düşünüyor. Böbreklerin yerini ve derinin görevini ise doğru biliyor.\n\n**Kuzey ağacın ilk ifadesinden başlarsa hangi çıkışa ulaşır?**",
+ s=["1",
+ "5",
+ "6",
+ "8"],
+ cel=[None,
+ "Kuzey'in düşüncesi dikkate alınmamış, ilk ifade doğru bilgiyle Y sayılmıştır.",
+ "Kuzey'in ilk ifadeye Y diyeceği sanılmış, karaciğer ifadesinde de yanıldığı düşünülmüştür.",
+ "Kuzey'in düşüncesi üreter kutusuna uygulanmıştır; oysa ilk ifadeye D dediği için o kutuya hiç gelmez."],
+ coz="Kuzey idrarı kesenin yaptığını düşündüğü için \"İdrar kesesi idrarı üretir.\" ifadesine D der. Üst dalda böbreklerin yerini soran ifadeyi ve derinin terle su ve tuz attığını bildiren ifadeyi de doğru bulur; D, D, D yolu 1. çıkışa gider. Gerçekte idrar böbreklerde oluşur, kesede yalnız depolanır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1"))
 
 t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P06",
   k="Bir sağlık meslek lisesini ziyaret eden 7. sınıf öğrencilerine, böbreğe bağlı kan damarlarını gösteren bir şema verildi; şemada kanın akış yönü oklarla belirtilmişti.\n\n**Şemadaki damarlarda bulunan kanla ilgili aşağıdaki karşılaştırmalardan hangisi doğrudur?**",

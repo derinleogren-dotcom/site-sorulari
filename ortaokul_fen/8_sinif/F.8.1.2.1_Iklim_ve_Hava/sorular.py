@@ -299,13 +299,19 @@ CIZ["P15"]=agac(["İklim, uzun yıllar boyunca geniş bir alanda görülen hava 
                  "Hava olayları dar bir alanda kısa sürede değişebilir.","Hava olayları ile iklim aynı anlama gelir.",
                  "Bir haftalık hava tahmini, bir şehrin iklimini gösterir.","Sis, bir iklim türüdür.",
                  "Rüzgâr alçak basınçtan yüksek basınca doğru eser.","Isınan hava yükselir."])
-q("dallanmis_agac","görselli","zor",
-"Bir öğretmen, iklim ve hava olaylarıyla ilgili bir dallanmış ağaç etkinliği hazırlıyor. Öğrenciler ilk ifadeden başlayıp ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["2","1","3","4"],
-[None,"Bir haftalık hava tahminini iklim bilgisi sanan öğrenci üçüncü kutuda D'yi seçer ve 1. çıkışa ulaşır.",
- "Hava olaylarının kısa sürede değişebildiğini bilmeyen öğrenci ikinci kutuda Y'yi seçer; sisi de bir iklim türü sanırsa 3. çıkışa ulaşır.",
- "İkinci kutuda Y'yi seçen ve sisin iklim türü olmadığını doğru bilen öğrenci 4. çıkışa ulaşır."],
-"İlk ifade iklimin doğru tanımıdır (D). D oku \"Hava olayları dar bir alanda kısa sürede değişebilir.\" ifadesine gider; bu da doğrudur (D). Sonraki \"Bir haftalık hava tahmini, bir şehrin iklimini gösterir.\" ifadesi yanlıştır, çünkü bir haftalık veri iklimi göstermez; Y oku 2. çıkışa ulaşır. 1. çıkış en güçlü çeldiricidir ve hava tahmini ile iklimi karıştıran öğrencinin ulaştığı çıkıştır.","P15")
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P15",kurgu="KG5",
+ k="Sinop'ta oturan Barış, \"Bu haftaki yağmur tahminine bakarak şehrimizin ikliminin yağışlı olduğunu söyleyebilirim.\" diyor. Barış iklimin tanımını ezberlemiş; havanın dar bir alanda kısa sürede değişebildiğini de biliyor.\n\n**Barış, ağaçta bu düşünceleriyle ilerlerse hangi çıkışa ulaşır?**",
+ s=["1",
+ "2",
+ "3",
+ "4"],
+ cel=[None,
+ "Barış'ın bir haftaya bakıp iklim hakkında karar verdiği gözden kaçmış, son ifadeye Y dediği sanılmıştır.",
+ "Barış'ın hava olaylarının kısa sürede değiştiğini bilmediği ve sisi iklim türü saydığı sanılmıştır; sözleri bunu göstermez.",
+ "İkinci ifadeye Y dendiği varsayılmış, ardından sis ifadesi doğru değerlendirilmiştir; Barış'ın yolu sis kutusundan geçmez."],
+ coz="Barış iklimin tanımını bildiği için ilk ifadeye, havanın çabuk değiştiğini bildiği için ikinci ifadeye D der. \"Bir haftalık hava tahmini, bir şehrin iklimini gösterir.\" ifadesi kendi düşüncesidir; ona da D diyerek 1. çıkışa ulaşır. İklim, uzun yılların verisiyle belirlenir; doğru yol 2. çıkışa gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1"))
 # 19
 CIZ["P16"]=klimagramlar([("K",[6,7,8,11,15,20,22,22,19,15,11,8],[220,190,150,110,90,80,70,90,150,220,230,240]),
                           ("L",[10,11,13,16,20,25,28,28,25,20,15,11],[210,140,90,45,25,8,3,4,15,70,140,220]),

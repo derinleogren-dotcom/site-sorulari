@@ -434,13 +434,19 @@ CIZ["P21"]=agac(["Terin buharlaşması vücuttan ısı alır.",
                  "Su donarken çevresine ısı verir.",
                  "Islak çamaşır rüzgârlı havada daha yavaş kurur.",
                  "Testideki su, testinin yüzeyindeki su buharlaştıkça serinler."])
-q("tanilayici_agac","görselli","zor",
-"Bir öğretmen, hâl değişimleri ve ısı alışverişi konusunu bitirirken tanılayıcı dallanmış ağaç etkinliği hazırlıyor. İlk ifadeden başlayan öğrenci, ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["3","2","4","7"],
-[None,"Damlacıkların bardaktaki sudan sızdığını düşünen öğrenci ikinci ifadeye D der; kar ifadesine Y diyerek 2. çıkışa ulaşır.",
- "Suyun donarken ısı aldığını düşünen öğrenci son ifadeye Y der ve 4. çıkışa ulaşır.",
- "Terin buharlaşırken ısı almadığını düşünen öğrenci alt dala geçer; buhar ifadesine Y, testi ifadesine D diyerek 7. çıkışa ulaşır."],
-"İlk ifade doğrudur; D okuyla 'Buzlu bardağın dışındaki damlacıklar bardaktaki sudan sızar.' ifadesine geçilir. Damlacıklar havadaki su buharının yoğuşmasıyla oluştuğu için bu ifade yanlıştır; Y okuyla 'Su donarken çevresine ısı verir.' ifadesine varılır. Bu ifade doğru olduğundan D okuyla 3. çıkışa ulaşılır. 2. çıkış en güçlü çeldiricidir, çünkü bardağın 'terlediği' yanılgısı çok yaygındır.","P21")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P21",kurgu="KG5",
+ k="Balıkçı teknesinde çalışan Rıza Kaptan, \"Isıyı yalnız sıcak şeyler verir; buz tutan su çevresine ısı veremez.\" diyor. Terlemeyle serinlediğini ve buzlu bardağın dışındaki suyun havadan geldiğini ise doğru biliyor.\n\n**Rıza Kaptan bu düşünceleriyle ağaçta hangi çıkışa ulaşır?**",
+ s=["2",
+ "3",
+ "4",
+ "7"],
+ cel=["Bardaktaki damlacıkları içteki suyun sızması sandığı düşünülmüştür; oysa bu bilgisi doğrudur.",
+ "Donan suyla ilgili sözü hesaba katılmamış, son ifade bilimsel doğruya göre D sayılmıştır.",
+ None,
+ "Terin buharlaşmasıyla ilgili ilk ifadede yanıldığı sanılmıştır; oysa terlemenin serinlettiğini bilmektedir."],
+ coz="Rıza Kaptan terin buharlaşırken vücuttan ısı aldığını bildiği için D, damlacıkların bardaktan sızmadığını bildiği için Y der. Gelinen \"Su donarken çevresine ısı verir.\" ifadesi düşüncesine aykırıdır; Y der ve 4. çıkışa ulaşır. Gerçekte su donarken çevresine ısı verir; doğru yol 3. çıkışa gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="4"))
 # 22
 GEM["P22"]=("""One panel, winter evening. A teenage boy wearing glasses has just stepped from a snowy street (snow visible through the open glass door behind him, people outside in coats) into a warm, cosy café with steaming cups on the tables. His eyeglass lenses are completely fogged up, white and misty, so his eyes cannot be seen; he holds the glasses frame with one hand, surprised. Warm yellow light inside, cold blue light outside. No text, no numbers, no signs.""",[])
 q("neden_sonuc","görselli","orta",

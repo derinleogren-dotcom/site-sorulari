@@ -295,17 +295,19 @@ ONC,["III de doğrudur; Z 14. grupta çizginin hemen sağında, yarı metallerin
  "I doğrudur; X 2. grupta yer alan bir metaldir. II ise yanlıştır."],
 "X tablonun solunda, 2. gruptadır; bu bölgedeki elementler metaldir ve metaller elektriği, ısıyı iyi iletir (I doğru). Y 2. periyotta 15. gruptadır ve ametaldir; T ise 18. grubun ilk elementi olan bir soygazdır, bu yüzden aynı sınıfta değillerdir (II yanlış). Z, 4. periyotta 14. grupta, basamak çizgisinin hemen sağındadır ve yarı metaldir (III doğru).","P07",sira=True,dogru="I ve III")
 # 9
-CIZ["P08"]=agac(["Soygazlar periyodik tablonun 18. grubunda yer alır.",
-  "Hidrojen 1. grupta olduğu için metaldir.","Soygazların hepsi oda koşulunda katıdır.",
-  "Metaller genellikle tel ve levha hâline getirilebilir.","Yarı metaller basamaklı çizgi boyunca dizilir.",
-  "Ametallerin katı olanları kırılgandır.","Neon bir metaldir."])
-q("agac","görselli","zor",
-"Kuzey, Element sınıfları konusunun tekrarında tanılayıcı dallanmış ağaç etkinliğini yapıyor. İlk kutudaki ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendiriyor ve oklarla ilerliyor.\n\n**Kuzey bütün ifadeleri doğru değerlendirirse etkinlikte hangi çıkışa ulaşır?**",
-["1","3","4","6"],
-["Birinci düzeydeki ikinci ifade (hidrojenin metal olduğu) doğru sayılmıştır; hidrojen 1. grupta olsa da ametaldir.",None,
- "Son ifade yanlış sayılmıştır; yarı metaller gerçekten basamaklı çizgi boyunca dizilir.",
- "İlk ifade yanlış sayılmıştır; soygazlar 18. gruptadır."],
-"İlk ifade doğrudur: soygazlar 18. gruptadır, D okuyla \"Hidrojen 1. grupta olduğu için metaldir.\" kutusuna gidilir. Hidrojen 1. grupta yer alsa da ametal olduğu için bu ifade yanlıştır; Y okuyla \"Yarı metaller basamaklı çizgi boyunca dizilir.\" kutusuna ulaşılır. Bu ifade doğru olduğundan D okuyla 3 numaralı çıkışa varılır. 1 numaralı çıkışı seçen öğrenci, hidrojenin grubuna bakarak onu metal sanmıştır.","P08",sira=True,dogru="3")
+CIZ["P08"]=sm_yatay(["Oksijen","Silisyum","Alüminyum","Demir","Kalsiyum","Sodyum","Potasyum","Magnezyum"],[46,28,8,5,4,3,3,2],"Yer kabuğunun kütlesindeki pay (%, yaklaşık)")
+T.append(dict(tip="hipotez_sinama",kalip="grafikli",z="zor",g="P08",kurgu="KG10",
+ k="Jeoloji müzesinde gezen Kuzey, \"Elementlerin çoğu metaldir; öyleyse yer kabuğunun kütlesinin yarısından fazlası da metal elementlerden oluşur.\" diyor. Müze görevlisi ona yer kabuğunda en çok bulunan sekiz elementin grafiğini gösteriyor.\n\n**Grafik, Kuzey'in çıkarımı hakkında ne gösterir?**",
+ s=["Çıkarımı çürütür; altı metalin payı toplam % 25'tir.",
+ "Çıkarımı destekler; sekiz elementten altısı metaldir.",
+ "Çıkarımı destekler; yedi metalin payı toplam % 53'tür.",
+ "Çıkarımı çürütür; yalnız demir metaldir ve payı % 5'tir."],
+ cel=[None,
+ "Element sayısına bakılmıştır; çıkarım ise metallerin sayısıyla değil kütledeki payıyla ilgilidir.",
+ "Silisyum da metal sayılıp 28 eklenmiştir; silisyum yarı metaldir.",
+ "Alüminyum, kalsiyum, sodyum, potasyum ve magnezyumun metal olduğu gözden kaçmıştır."],
+ coz="Grafikteki metaller alüminyum, demir, kalsiyum, sodyum, potasyum ve magnezyumdur: 8 + 5 + 4 + 3 + 3 + 2 = % 25. Oksijen ametal, silisyum yarı metaldir; ikisinin payı % 74'tür. Metal elementler sayıca çok olsa da yer kabuğunun kütlesinde yarıyı geçmez; grafik Kuzey'in çıkarımını çürütür.",
+ islev="Öğrenci elementlerin yer kabuğundaki paylarını yalnız grafikten alır."))
 # 10
 q("gorus_degerlendirme","bağlam","orta",
 "Bir müze rehberi, eski bir barometrede kullanılan gümüş renkli, parlak ve oda sıcaklığında sıvı hâlde bulunan cıvayı gösteriyor. Cıvanın elektriği ve ısıyı iyi ilettiğini de ekliyor.\nEce: \"Cıva sıvı olduğu için metal olamaz; metallerin hepsi katıdır.\"\nBora: \"Cıva parlak ve iletken olduğu için oda sıcaklığında sıvı olan bir metaldir.\"\nLina: \"Cıva sıvı olduğuna göre bir ametaldir; ametallerin bazıları sıvıdır.\"\n\n**Rehberin verdiği bilgilere göre hangi öğrencinin görüşü bilimsel olarak doğrudur?**",

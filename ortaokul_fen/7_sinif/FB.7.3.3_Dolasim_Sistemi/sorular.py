@@ -491,13 +491,18 @@ t(tip="karar-tercih",kalip="görselli",z="orta",g="P17",
        "Hortum doğru seçilmiş ama gerekçe kılcal damara aittir; toplardamarın duvarı tek kat hücre değildir."],
   coz="Toplardamarlar kanı organlardan kalbe düşük basınçla taşır; duvarları atardamarlarınkinden incedir ve içlerinde kanın geri akmasını önleyen kapakçıklar bulunur. Çizimde ince duvarlı ve içinde tek yönlü kapakçıklar olan 2. hortum bu özellikleri taşır. 1. hortum atardamarı, 3. hortum kılcal damarı temsil etmeye daha uygundur.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P18",
-  k="Dolaşım sistemi konusunun sonunda bir tanılayıcı dallanmış ağaç etkinliği yapıldı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrencinin ulaşacağı çıkış hangisidir?**",
-  s=["2","1","3","6"],
-  cel=[None,"Küçük dolaşımda oksijen oranının azaldığını sanan öğrenci bu ifadeye D der ve 1. çıkışa ulaşır.",
-       "Kılcal damarlarda madde alışverişi olduğunu bilmeyip akyuvarların oksijen taşıdığını sanan öğrenci 3. çıkışa ulaşır.",
-       "İlk ifadeye Y diyen öğrenci alt dala geçer; bu yol doğru değerlendirmeyle ulaşılamaz."],
-  coz="'Atardamarlar kanı kalpten organlara taşır.' ifadesi doğrudur; D okuyla 'Kılcal damarlarda madde alışverişi olur.' ifadesine geçilir. Bu da doğru olduğundan D okuyla 'Küçük kan dolaşımında kanın oksijen oranı azalır.' ifadesine ulaşılır. Küçük dolaşımda kan akciğerlerde oksijen aldığı için oran artar; ifade yanlıştır ve Y okuyla 2. çıkışa varılır.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P18",kurgu="KG6",
+ k="İlk yardım kursunun kapanış oyununda Alperen, dallanmış ağaçtaki ifadeleri doğru (D) ya da yanlış (Y) diye değerlendirerek 1. çıkıştan çıkıyor. Kurs eğitmeni, 1. çıkışa varmak için tek bir hatanın yettiğini belirtiyor.\n\n**Alperen'i 1. çıkışa götüren hatalı değerlendirme hangi ifadededir?**",
+ s=["Küçük kan dolaşımında kanın oksijen oranı azalır.",
+ "Kılcal damarlarda madde alışverişi olur.",
+ "Atardamarlar kanı kalpten organlara taşır.",
+ "Akyuvarlar oksijen taşır."],
+ cel=[None,
+ "Alperen bu ifadeye D demiştir; besin ve oksijen dokulara kılcal damarlardan geçtiği için bu değerlendirme doğrudur.",
+ "İlk kutuda D okunu izlemiştir; atardamarlar kanı kalpten uzaklaştırdığı için bu değerlendirme doğrudur.",
+ "Akyuvar kutusuna ikinci ifadede Y diyenler gelir; Alperen'in yolu bu kutudan geçmez."],
+ coz="1. çıkışa giden yol D, D, D'dir. İlk iki ifade gerçekten doğrudur. Küçük kan dolaşımında kan akciğerlere gider ve oksijen alır; kandaki oksijen oranı azalmaz, artar. Alperen son kutudaki bu ifadeye D dediği için 2. çıkış yerine 1. çıkışa varmıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
 t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P19",
   k="Sağlık bilgisi dersinde aynı öğrencinin günün farklı anlarındaki etkinlikleri çizilmiştir.\n\n**Hangi etkinlik sırasında öğrencinin kalbinin dakikadaki atım sayısının en yüksek olması beklenir ve neden?**",

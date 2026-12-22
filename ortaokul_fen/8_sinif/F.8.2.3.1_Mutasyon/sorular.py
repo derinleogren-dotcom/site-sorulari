@@ -354,13 +354,18 @@ CIZ["P12"]=agac(["Mutasyon, DNA'da meydana gelen kalıcı bir değişikliktir.",
   "Vücut hücresindeki mutasyonlar yavrulara aktarılır.","Mutasyonlar yalnız insanlarda görülür.",
   "Mutasyonların hepsi canlıya zarar verir.","X ışınları mutasyona yol açabilir.",
   "Mutasyonlar kendiliğinden oluşamaz.","Albinizm bir mutasyon örneğidir."])
-t(tip="tanilayici_agac",kalip="görselli",z="zor",g="P12",
-k="Mutasyon konusunu bitiren Hakan Öğretmen, öğrencilerine bir tanılayıcı dallanmış ağaç veriyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacak.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrencinin ulaşacağı çıkış hangisidir?**",
-s=["3","4","1","2"],
-cel=[None,"Yol doğru ilerlemiş ama son ifade (X ışınlarının mutasyona yol açabilmesi) yanlış sayılmıştır; bu ifade doğrudur.",
-     "Bu çıkışa vücut hücresindeki mutasyonların aktarıldığını ve mutasyonların hepsinin zararlı olduğunu düşünen öğrenci ulaşır.",
-     "Vücut hücresindeki mutasyonların aktarıldığını düşünen ama mutasyonların hepsinin zararlı olmadığını bilen öğrenci bu çıkışa ulaşır."],
-coz="İlk ifade doğrudur; mutasyon DNA'daki kalıcı değişikliktir ve D oku izlenir. \"Vücut hücresindeki mutasyonlar yavrulara aktarılır.\" ifadesi yanlıştır; yalnız üreme hücresindeki mutasyonlar aktarılır ve Y oku izlenir. Gelinen \"X ışınları mutasyona yol açabilir.\" ifadesi doğrudur; D oku 3. çıkışa ulaştırır. 1. ve 2. çıkışlar, vücut hücresi ile üreme hücresi mutasyonlarını karıştıran öğrencilerin yollarıdır.")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P12",kurgu="KG4",
+ k="Röntgen bölümünde çalışan iki teknisyen, dinlenme odasındaki dergide bulunan dallanmış ağacı ayrı ayrı çözüyor. Ceylin 4. çıkışa, Mert Ali 1. çıkışa ulaşıyor.\n\n**İki teknisyenin yolları hangi ifadede ayrılmıştır ve o ifadeyi doğru değerlendiren kimdir?**",
+ s=["Vücut hücresindeki mutasyonlar ifadesi – Ceylin",
+ "Vücut hücresindeki mutasyonlar ifadesi – Mert Ali",
+ "X ışınları ifadesi – Ceylin",
+ "Mutasyonların hepsinin zararlı olması ifadesi – Mert Ali"],
+ cel=[None,
+ "Ayrılma yeri doğrudur, ama vücut hücresindeki mutasyonların yavruya geçtiği sanılmıştır.",
+ "X ışınları ifadesine yalnız Ceylin gelmiştir; yollar daha önce ayrılmıştır, üstelik Ceylin orada yanılmıştır.",
+ "Bu kutuya yalnız Mert Ali gelmiştir; zararsız mutasyonlar da olduğu için D kararı hatalıdır."],
+ coz="4. çıkışın yolu D, Y, Y; 1. çıkışın yolu D, D, D'dir. İkisi mutasyonun tanımında birleşmiş, \"Vücut hücresindeki mutasyonlar yavrulara aktarılır.\" ifadesinde ayrılmıştır. Yavruya yalnız üreme hücrelerindeki mutasyonlar geçebilir; Y diyen Ceylin burada doğru karar vermiştir. Ceylin'in X ışınlarıyla ilgili sonraki hatası bu sonucu değiştirmez.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 18
 GEM["P13"]=("""One panel, a hospital X-ray room, side view. A teenage patient stands in front of an upright chest X-ray panel. The patient wears a heavy dark-grey lead apron that covers the lower abdomen and pelvis (the area of the reproductive organs). The radiographer stands in a separate small control area behind a protective wall with a lead-glass window, pressing a button on the control panel. A yellow-black radiation warning trefoil symbol (the standard three-blade symbol, without any text) hangs on the door. No other text, no numbers.""",[])
 t(tip="neden_sonuc",kalip="görselli",z="orta",g="P13",

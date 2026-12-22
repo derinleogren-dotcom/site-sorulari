@@ -354,15 +354,20 @@ q("dy_dizisi","bağlam","zor",
 
 # 16
 CIZ["P16"]=agac("Kar ayakkabısı, ağırlığı geniş yüzeye yayarak kara uygulanan basıncı azaltır.",
- "Raptiyenin sivri ucu, panoya değen yüzeyi küçülterek basıncı azaltır.",
+ "     ?     ",
  "Bıçak bilendiğinde ağzı incelir ve aynı kuvvetle daha büyük basınç uygular.")
-q("dallanmis_agac","görselli","zor",
-"Ders kitabının ünite sonunda katı basıncının uygulamalarıyla ilgili bir tanılayıcı dallanmış ağaç yer alıyor. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İkinci ifadeyi doğru sayan öğrenci buraya ulaşır; oysa raptiyenin sivri ucu basıncı artırır.",None,
- "İlk ifadeyi yanlış sayıp üçüncü ifadeyi doğru bulan öğrenci buraya ulaşır; ilk değerlendirme hatalıdır.",
- "İlk ve üçüncü ifadeyi yanlış sayan öğrenci buraya ulaşır; iki değerlendirme de hatalıdır."],
-"İlk ifade doğrudur; kar ayakkabısı ağırlığı geniş yüzeye yayar ve basıncı azaltır, D okuyla üstteki ifadeye geçilir. Bu ifade yanlıştır: raptiyenin sivri ucu panoya değen yüzeyi küçülttüğü için basıncı azaltmaz, artırır. Y okunu izleyen öğrenci 2. çıkışa ulaşır. 1. çıkışa ulaşan öğrenci, küçük yüzeyin basıncı azalttığını sanmıştır.","P16",sira=True,dogru="2. çıkış")
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P16",kurgu="KG9",
+ k="Dağcılık malzemeleri satan bir mağaza, vitrinindeki ağaç oyununda bir ifadeyi değiştirecek. Kuponlar bastırıldığı için hatasız oynayan müşterinin yine 1. çıkışa ulaşması gerekiyor.\n\n**Mağazanın boş kutuya yazması gereken ifade hangisidir?**",
+ s=["Traktörün geniş lastikleri, toprağa yaptığı basıncı azaltır.",
+ "Buz pateninin ince ağzı, buza yaptığı basıncı azaltır.",
+ "İnce topuklu ayakkabı, zemine yaptığı basıncı azaltır.",
+ "Kramponun sivri dişleri, buza yaptığı basıncı azaltır."],
+ cel=[None,
+ "İnce ağız, ağırlığı küçük yüzeyde toplar ve basıncı artırır; yanlış ifade müşteriyi 2. çıkışa götürür.",
+ "İnce topuk değen yüzeyi küçülttüğü için basınç artar; ifade yanlış olduğundan Y oku izlenir.",
+ "Sivri dişler basıncı artırarak buza saplanır; ifade yanlıştır ve yol 1. çıkışa gitmez."],
+ coz="1. çıkışa D, D yoluyla ulaşılır. Kar ayakkabısıyla ilgili ilk ifade doğrudur; boş kutudaki ifade de doğru olmalıdır. Geniş lastik, traktörün ağırlığını geniş yüzeye yayar ve basıncı azaltır. Paten ağzı, ince topuk ve krampon dişi ise değen yüzeyi küçülterek basıncı artırır.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 17
 q("deney_tasarimi","uzun şıklı","zor",
 "Teknoloji kulübü, hidrolik kaldıraçta geniş pistonun yüzey alanı büyüdükçe kaldırılabilen yükün nasıl değiştiğini araştıracak. Kulübün elinde genişlikleri farklı şırıngalar, bağlantı hortumları, su ve özdeş kitaplar var. Kitaplar geniş şırınganın pistonuna konacak.\n\n**Kulübün araştırması için en uygun plan hangisidir?**",
@@ -540,16 +545,19 @@ q("dy_dizisi","bağlam","kolay",
  "II doğrudur; pompa havayı sıkıştırarak lastiğe daha çok hava girmesini sağlar."],
 "Elektrikli süpürgenin fanı içerideki hava basıncını düşürür; dışarıdaki hava, tozları da sürükleyerek içeri dolar, I doğrudur. Bisiklet pompası havayı sıkıştırarak lastiğe iter; bu, gazların sıkıştırılabilme özelliğinin bir uygulamasıdır, II doğrudur. Vantuz yüzeyi emmez; içindeki hava basıncı azalınca dışarıdaki açık hava basıncı vantuzu yüzeye bastırır, III yanlıştır.",None,sira=True,dogru="D, D, Y")
 # 34
-CIZ["P34"]=agac("Pipetle içerken sıvıyı pipete çeken, ağzımızın emme kuvvetidir.",
- "Hidrolik fren sistemine hava girmesi frenlerin daha güçlü tutmasını sağlar.",
- "Enjektörle ilaç çekilirken ilacı enjektöre iten, dışarıdaki açık hava basıncıdır.")
-q("dallanmis_agac","görselli","orta",
-"Gaz ve sıvı basıncının uygulamalarıyla ilgili bir tanılayıcı dallanmış ağaç etkinliği sınıfa dağıtılıyor. Öğrenci ilk ifadeden başlayıp ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İlk ve ikinci ifadeyi doğru sayan öğrenci buraya ulaşır; iki değerlendirme de hatalıdır.",
- "İlk ifadeyi doğru sayan öğrenci üst dala geçer; oysa pipetteki sıvıyı iten açık hava basıncıdır.",None,
- "Alttaki ifadeyi yanlış sayan öğrenci buraya ulaşır; oysa enjektöre ilacı iten açık hava basıncıdır."],
-"İlk ifade yanlıştır; pipetle içerken ağızdaki basınç azalır ve sıvıyı pipete iten dışarıdaki açık hava basıncıdır. Y okuyla alttaki ifadeye geçilir. Bu ifade doğrudur: piston geri çekilince enjektörün içindeki basınç azalır, şişedeki ilaç dışarıdaki basıncın etkisiyle enjektöre dolar. D okunu izleyen öğrenci 3. çıkışa ulaşır.","P34",sira=True,dogru="3. çıkış")
+CIZ["P34"]=sm_ray()
+T.append(dict(tip="varsayim",kalip="görselli",z="orta",g="P34",kurgu="KG5",
+ k="Demir yolu bakım ekibinden Haydar Usta, çırağına ağır trenlerin taş dolguyu neden çökertmediğini hattın kesitini göstererek anlatıyor. Çırak, \"Traversleri kaldırıp rayları doğrudan taşların üzerine koysak ne olurdu?\" diye soruyor.\n\n**Haydar Usta'nın çırağına vermesi gereken yanıt hangisidir?**",
+ s=["Taşlara etki eden basınç artardı; aynı ağırlık daha küçük yüzeye yayılırdı.",
+ "Taşlara etki eden basınç azalırdı; aradaki traversin ağırlığı kalkardı.",
+ "Taşlara etki eden basınç değişmezdi; trenin ağırlığı aynı kalırdı.",
+ "Taşlara etki eden basınç azalırdı; taşlara değen yüzey küçülürdü."],
+ cel=[None,
+ "Traversin ağırlığı trenin yanında çok küçüktür; asıl değişen, taşlara değen yüzeyin küçülmesidir.",
+ "Yalnız ağırlığa bakılmıştır; basınç, ağırlığın yayıldığı yüzeyin büyüklüğüne de bağlıdır.",
+ "Yüzeyin küçüldüğü doğru görülmüş, ama küçülen yüzeyin basıncı azalttığı sanılmıştır."],
+ coz="Kesitte raylar taşlara değil, taşlara geniş yüzeyle oturan traverse değer. Travers, trenin ağırlığını geniş bir yüzeye yayarak taşlara etki eden basıncı azaltır. Travers kaldırılırsa ağırlık neredeyse aynı kalır, ama rayların dar tabanı taşlara değer. Aynı kuvvet daha küçük yüzeye etki ettiği için basınç artar ve raylar dolguya gömülür.",
+ islev="Öğrenci traversin ve rayın alt yüzeylerinin genişliğini ve neyin neye değdiğini yalnız çizimden alır."))
 # 35
 GEM["P35"]=("""Simplified cut-away drawing of a canister vacuum cleaner in use on a carpet, side view, textbook style. Inside the body: an electric motor with a spinning fan near the back that blows air out through a rear vent; in front of it a dust bag. A flexible hose runs from the front of the body to a floor nozzle on the carpet. Around the nozzle, small dust particles and crumbs are moving from the carpet into the nozzle opening, carried by streams of room air entering the nozzle; air leaves at the rear vent. Use simple curved lines (not arrows with text) to show air entering at the nozzle and leaving at the back. No text, no numbers.""",[])
 q("neden_sonuc","görselli","zor",

@@ -313,14 +313,18 @@ q("dy_dizisi","görselli","kolay",
 CIZ["P11"]=agac(["Asit yağmurlarına kükürt ve azot oksit gazları yol açar.","Asit yağmurları yalnız gazın çıktığı yerde etkilidir.",
  "Asit yağmurlarına oksijen gazı yol açar.","Asit yağmurları ormanlara zarar vermez.","Baca filtreleri asit yağmurlarını azaltır.",
  "Mermer yapılar asit yağmurundan etkilenir.","Toplu taşıma asit yağmurlarını artırır."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni İlker Bey, asit yağmurları konusunu tekrar ettirmek için bir tanılayıcı dallanmış ağaç hazırlıyor. Öğrenciler 1. ifadeden başlayıp ifadeyi doğru buldukları zaman D, yanlış buldukları zaman Y okunu izleyecek.\n\n**Bütün ifadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["1","3","4","8"],
-["2. ifadeye D diyen 4. ifadeye geçer; ardından 4. ifadeyi de doğru sanan öğrenci 1. çıkışa ulaşır.",
- None,
- "5. ifade doğrudur; baca filtreleri gazların havaya karışmasını azaltır. Buna Y diyen 4. çıkışa ulaşır.",
- "1. ifadeye Y diyen öğrenci alt kola geçer; 3. ve 7. ifadeleri doğru değerlendirse bile 8. çıkışa ulaşır."],
-"1. ifade doğrudur; D okuyla 2. ifadeye geçilir. Gazlar rüzgârla uzaklara taşındığı için 2. ifade yanlıştır; Y okuyla 5. ifadeye ulaşılır. Baca filtreleri gaz salımını azalttığı için 5. ifade doğrudur ve D okuyla 3. çıkışa varılır. 4. çıkış, son ifadede hata yapan öğrencinin ulaştığı en güçlü çeldiricidir.","P11",sira=True,dogru="3")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",kurgu="KG6",
+ k="Orman kampında \"Yağmurun İzinde\" oyununu oynayan Çınar, ağaç şemasında 1. ifadeden başlayıp 2. çıkışa ulaşıyor. Oyunun kuralına göre yolunda tek hata olan oyuncu, hatasını bulup düzeltirse yeni bir çıkışa geçebiliyor. Çınar'ın yolunda tek hata vardır.\n\n**Çınar hangi ifadedeki kararını düzeltmelidir ve bundan sonra hiç hata yapmazsa hangi çıkışa ulaşır?**",
+ s=["2. ifadedeki kararını düzeltir; 3. çıkışa ulaşır.",
+ "2. ifadedeki kararını düzeltir; 4. çıkışa ulaşır.",
+ "4. ifadedeki kararını düzeltir; 1. çıkışa ulaşır.",
+ "1. ifadedeki kararını düzeltir; 8. çıkışa ulaşır."],
+ cel=[None,
+ "Hatalı ifade doğru bulunmuş, ama yeni yoldaki baca filtresi ifadesi yanlış sanılmıştır; filtreler gazları azaltır.",
+ "4. ifadeye Y denmesi hata değildir; asit yağmurları ormanlara zarar verir. Bunu D'ye çevirmek yeni bir hata olur.",
+ "1. ifadeye D denmesi doğrudur; kükürt ve azot oksitleri asit yağmuruna yol açar, bu karar değiştirilmez."],
+ coz="2. çıkışın yolu 1. ifadede D, 2. ifadede D, 4. ifadede Y'dir. 1. ifade doğru, 4. ifade yanlıştır; bu kararlarda sorun yoktur. Gazlar rüzgârla uzaklara taşındığı için 2. ifade yanlıştır ve Çınar'ın D kararı hatalıdır. Y'ye çevirince 5. ifadeye gelir; baca filtreleri asit yağmurlarını azalttığı için D der ve 3. çıkışa ulaşır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 17
 GEM["P12"]=("""Two panels side by side showing the same small mountain lake surrounded by spruce forest, same viewpoint. Panel 1 (thirty years ago): the water is greenish with water plants and lily pads near the shore; several fish swim visibly under the surface, a frog sits on a lily pad, a heron stands in the shallows. Panel 2 (today): the water has become unnaturally crystal clear and bluish, the bottom stones are clearly visible, there are no water plants, no frog and no heron; three dead fish float belly-up near the shore; far away on the horizon, thin grey smoke rises from distant factory chimneys. No text, no numbers, no people.""",["30 yıl önce","Bugün"])
 q("neden_sonuc","görselli","orta",

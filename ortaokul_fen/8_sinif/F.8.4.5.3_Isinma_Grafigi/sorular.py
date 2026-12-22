@@ -246,13 +246,18 @@ CIZ["P11"]=agac(["Isınma grafiğinin yatay bölümünde madde ısı almaz.",
                  "Kütle artarsa erime noktası yükselir.",
                  "Aynı ısıtıcıyla ısıtılan buzun kütlesi artarsa erime süresi uzar.",
                  "Kaynama sırasında sıvının sıcaklığı artmaya devam eder."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Sevgi Hanım, ısınma grafikleri konusunu bitirdikten sonra tanılayıcı dallanmış ağaç etkinliği hazırlıyor. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["5","1","6","8"],
-[None,"İlk ifadeyi doğru sanan öğrenci (yatay bölümde ısı alınmadığını düşünen) üstteki dala geçer ve 1. çıkışa ulaşır.",
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",kurgu="KG8",
+ k="Çikolata atölyesinin duvarında ısınma ve soğuma grafikleriyle ilgili bir ağaç asılı. Ustalık belgesi isteyen çırak, her ifadeyi doğru (D) ya da yanlış (Y) diye değerlendirerek ilerliyor; belge yalnız hatasız yolun ucundaki kutuda.\n\n**Çırağın belgeyi alabilmesi için hangi çıkışa ulaşması gerekir?**",
+ s=["5",
+ "1",
+ "6",
+ "8"],
+ cel=[None,
+ "İlk ifadeyi doğru sanan öğrenci (yatay bölümde ısı alınmadığını düşünen) üstteki dala geçer ve 1. çıkışa ulaşır.",
  "Kütle artınca erime süresinin uzadığını bilmeyen öğrenci son ifadeye Y der ve 6. çıkışa ulaşır.",
  "Erime ve donma noktalarının eşit olduğunu bilmeyen öğrenci alt dala geçer; kaynama ifadesine Y diyerek 8. çıkışa varır."],
-"İlk ifade yanlıştır: yatay bölümde madde ısı alır, ama bu ısı hâl değişiminde kullanılır. Y okuyla 'Saf bir maddenin donma noktası erime noktasına eşittir.' ifadesine geçilir; bu doğrudur. D okuyla 'Aynı ısıtıcıyla ısıtılan buzun kütlesi artarsa erime süresi uzar.' ifadesine varılır; bu da doğru olduğundan 5. çıkışa ulaşılır. 1. çıkış en güçlü çeldiricidir, çünkü 'sıcaklık değişmiyorsa ısı alınmıyordur' yanılgısı çok yaygındır.","P11")
+ coz="İlk ifade yanlıştır: yatay bölümde madde ısı alır, ama bu ısı hâl değişiminde kullanılır. Y okuyla 'Saf bir maddenin donma noktası erime noktasına eşittir.' ifadesine geçilir; bu doğrudur. D okuyla 'Aynı ısıtıcıyla ısıtılan buzun kütlesi artarsa erime süresi uzar.' ifadesine varılır; bu da doğru olduğundan 5. çıkışa ulaşılır. 1. çıkış en güçlü çeldiricidir, çünkü 'sıcaklık değişmiyorsa ısı alınmıyordur' yanılgısı çok yaygındır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 12
 CIZ["P12"]=gr([([0,8],[20,100],"K"),([0,2,8],[20,40,40],"L")],list(range(0,9,1)),list(range(0,121,20)),gen=(5.2,3.1))
 q("olumsuz_kok","grafikli","zor",

@@ -227,13 +227,18 @@ CIZ["P08"]=agac(["Işık sudan havaya eğik geçerken normalden uzaklaşır.",
                  "Yüzeye dik gelen ışık doğrultusunu değiştirmez.","Işık havadan cama eğik geçerken normale yaklaşır.",
                  "Gelme açısı, gelen ışın ile yüzey arasındaki açıdır.","Kırılma, ışığın tek bir ortamda ilerlerken doğrultu değiştirmesidir.",
                  "Elmas, havadan gelen ışığı camdan daha az kırar.","Su dolu bardaktaki kalem suyun içinde gerçekten bükülür."])
-q("dallanmis_agac","görselli","zor",
-"Bir ölçme etkinliğinde öğrenciler ilk kutudaki ifadeden başlıyor. İfadeyi doğru bulan D okunu, yanlış bulan Y okunu izleyerek bir sonraki kutuya, en sonunda da bir çıkışa ulaşıyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrenci dallanmış ağaçta hangi çıkışa ulaşır?**",
-["2","1","4","6"],
-[None,"Gelme açısını gelen ışın ile yüzey arasındaki açı sanan öğrenci son kutuda D okunu izler ve 1. çıkışa ulaşır.",
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P08",kurgu="KG8",
+ k="Bir optik müzesinin zemininde ışıklı kutular var. Ziyaretçi bastığı kutudaki ifadeyi doğru bulursa D, yanlış bulursa Y yönüne ilerliyor; yalnız bir çıkışın kapısı açılıyor.\n\n**Kararlarının tümü doğru olan ziyaretçi hangi çıkışın kapısını açar?**",
+ s=["2",
+ "1",
+ "4",
+ "6"],
+ cel=[None,
+ "Gelme açısını gelen ışın ile yüzey arasındaki açı sanan öğrenci son kutuda D okunu izler ve 1. çıkışa ulaşır.",
  "Dik gelen ışığın da kırıldığını düşünen öğrenci ikinci kutuda Y'yi seçer; ardından doğru olarak Y'yi izleyip 4. çıkışa ulaşır.",
  "Sudan havaya geçen ışığın normale yaklaştığını sanan öğrenci ilk kutuda Y'yi seçer; elmasla ilgili ifadeyi doğru değerlendirip 6. çıkışa ulaşır."],
-"İlk ifade doğrudur (D): sudan havaya geçen ışık normalden uzaklaşır. D oku \"Yüzeye dik gelen ışık doğrultusunu değiştirmez.\" kutusuna gider; bu da doğrudur. Ardından gelen \"Gelme açısı, gelen ışın ile yüzey arasındaki açıdır.\" ifadesi yanlıştır, çünkü açı normalden ölçülür; Y oku 2. çıkışa ulaşır. 1. çıkış en güçlü çeldiricidir ve açıyı yüzeyden ölçme yanılgısından kaynaklanır.","P08")
+ coz="İlk ifade doğrudur (D): sudan havaya geçen ışık normalden uzaklaşır. D oku \"Yüzeye dik gelen ışık doğrultusunu değiştirmez.\" kutusuna gider; bu da doğrudur. Ardından gelen \"Gelme açısı, gelen ışın ile yüzey arasındaki açıdır.\" ifadesi yanlıştır, çünkü açı normalden ölçülür; Y oku 2. çıkışa ulaşır. 1. çıkış en güçlü çeldiricidir ve açıyı yüzeyden ölçme yanılgısından kaynaklanır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 11
 GEM["P09"]=("""Two panels side by side, dark classroom laboratory, side view, on a black table. Each panel: on the left a small rectangular light box (ray box) sends a single narrow straight beam to the right into an identical equilateral triangular glass prism standing on the table; on the right side stands an identical white vertical paper screen. Panel 1: the beam from the ray box is WHITE; after passing through the prism it bends downward and spreads into a fan of colours that lands on the screen as a vertical band of rainbow colours in the correct order (red at the top, then orange, yellow, green, blue, violet at the bottom). Panel 2: a red transparent colour filter sheet is attached in front of the ray box so the beam is RED; after the prism the red beam bends downward by about the same amount as the red part in panel 1 and lands on the screen as a single small red spot; no other colours appear anywhere. The prism, ray box and screen are in identical positions in both panels. No people, no text, no numbers.""",["1. düzenek","2. düzenek"])
 q("hipotez_sinama","görselli","orta",

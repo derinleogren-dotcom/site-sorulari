@@ -251,13 +251,18 @@ CIZ["P09"]=agac(["Gen aktarılmış bir bitkinin poleni, akraba yabani bitkileri
                  "Gen tedavisinin riskleri tamamen ortadan kalkmıştır.","Klonlanmış hayvanlardan oluşan bir sürüde genetik çeşitlilik azdır.",
                  "Biyoteknoloji ürünlerinin uzun süreli etkileri araştırılmaya devam etmektedir.","Klonlanan bir kişi, kopyalandığı kişinin anılarını taşır.",
                  "Yerel tohumların saklanması biyolojik çeşitliliği korur."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Okan Bey, biyoteknolojinin yararlı ve zararlı yönleriyle ilgili öğrenmeleri yoklamak için bir tanılayıcı dallanmış ağaç hazırlamıştır. Öğrenciler ilk ifadeden başlayarak her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip bir çıkışa ulaşacaktır.\n\n**İfadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["3","4","1","7"],
-[None,"Uzun süreli etkilerin araştırıldığını belirten ifade yanlış sayılmıştır; bu ifade doğrudur.",
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P09",kurgu="KG8",
+ k="Televizyondaki \"Bilim Masası\" programında izleyiciler, biyoteknolojiyle ilgili bir şemayı telefonlarından dolduruyor. Her ifadede doğruya D, yanlışa Y ile yanıt veriliyor; çekiliş hakkı yalnız hatasız yolun sonunda kazanılıyor.\n\n**Çekiliş hakkı kazanan izleyiciler hangi çıkıştadır?**",
+ s=["3",
+ "4",
+ "1",
+ "7"],
+ cel=[None,
+ "Uzun süreli etkilerin araştırıldığını belirten ifade yanlış sayılmıştır; bu ifade doğrudur.",
  "Besinlerle alınan genlerin insanın genlerine eklendiği sanılmıştır; besinlerdeki DNA sindirilir, bu ifade yanlıştır.",
  "İlk ifade yanlış sayılmıştır; polen akraba yabani bitkileri dölleyebilir, bu yüzden ilk ifade doğrudur."],
-"İlk ifade doğrudur (D): Polen akraba yabani bitkileri dölleyebilir. Öğrenci \"Besinlerle alınan genler, insanın vücut hücrelerinin genlerine eklenir.\" ifadesine gider; bu yanlıştır (Y), çünkü besinlerdeki DNA sindirilir. Ardından \"Biyoteknoloji ürünlerinin uzun süreli etkileri araştırılmaya devam etmektedir.\" ifadesine ulaşır; bu doğrudur (D) ve öğrenci 3. çıkışa varır. 1. çıkışa ulaşan öğrenci, besinlerle alınan genlerin insanın genlerine eklendiği yanılgısını taşıyor olabilir.","P09")
+ coz="İlk ifade doğrudur (D): Polen akraba yabani bitkileri dölleyebilir. Öğrenci \"Besinlerle alınan genler, insanın vücut hücrelerinin genlerine eklenir.\" ifadesine gider; bu yanlıştır (Y), çünkü besinlerdeki DNA sindirilir. Ardından \"Biyoteknoloji ürünlerinin uzun süreli etkileri araştırılmaya devam etmektedir.\" ifadesine ulaşır; bu doğrudur (D) ve öğrenci 3. çıkışa varır. 1. çıkışa ulaşan öğrenci, besinlerle alınan genlerin insanın genlerine eklendiği yanılgısını taşıyor olabilir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 10
 CIZ["P10"]=dy_tablo(["Biyoteknoloji uygulamalarının yararları ve olası zararları birlikte değerlendirilmelidir.","Bir ürünün doğal olmaması, onun zararlı olduğunu tek başına kanıtlar.",
                      "Gen aktarılmış ürünlerin etiketlenmesi tüketicinin seçim hakkıyla ilgilidir.","Kişilerin genetik test sonuçlarının gizli tutulması tartışılan konulardandır.",

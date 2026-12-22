@@ -302,13 +302,18 @@ t(tip="hata bulma",kalip="görselli",z="orta",g="P04",
        "Bilgilerin yeniden toplanması gerekmez; sorun doğrulama ile kaydetmenin sırasındadır."],
   coz="Bir araştırmada önce merak edilen soru belirlenir, buna uygun bilgi toplama araçları seçilir ve bilgi toplanır. Toplanan bilgiler uzman görüşü ya da başka güvenilir kaynaklarla doğrulandıktan sonra kaydedilir; doğrulanmamış bilgi kaydedilirse yanlış bilgiler farkındalık çalışmasına taşınabilir. Melis'in şemasında kaydetme doğrulamadan önce gelmektedir. 'Araçlar sorudan önce belirlenmeli' çeldiricisi, aracın soruya göre seçildiğini gözden kaçıran öğrenciyi yakalar.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",
-  k="Sağlık bilgisi dersinde öğretmen bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; doğru bulduğu ifadede D, yanlış bulduğunda Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["5","6","7","2"],
-  cel=[None,"Yeşilay'ın bağımlılıkla mücadele eden bir kuruluş olduğunu bilmeyen öğrenci son ifadede Y der ve 6. çıkışa ulaşır.",
-       "Havalandırmanın önemini bilmeyen öğrenci ikinci basamakta Y der, sonra beslenme ifadesine D diyerek 7. çıkışa ulaşır.",
-       "Sigara dumanının yalnız içene zarar verdiğini düşünen öğrenci ilk ifadede D der; spor ifadesine D, egzoz ifadesine Y diyerek 2. çıkışa ulaşır."],
-  coz="'Sigara dumanı yalnız içen kişiye zarar verir.' ifadesi yanlıştır; duman ortamdaki herkese ulaşır. Y okuyla 'Sınıfı teneffüslerde havalandırmak solunum sağlığını destekler.' ifadesine geçilir; bu doğrudur. D okuyla 'Yeşilay, bağımlılıkla mücadele eden bir kuruluştur.' ifadesine ulaşılır; bu da doğru olduğu için D okuyla 5. çıkışa varılır. 2. çıkış en güçlü çeldiricidir; dumanın çevredekilere etkisini bilmeyen öğrenciyi yakalar.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",kurgu="KG8",
+ k="Yeşilay standındaki döner panoda öğrenciler ilk kutuyu okuyup kararlarına göre D ya da Y okunu izliyor. Görevli, yalnız doğru çıkışa gelenlere rozet veriyor.\n\n**Rozeti kazanmak isteyen bir öğrenci hangi çıkışa gelmelidir?**",
+ s=["5",
+ "6",
+ "7",
+ "2"],
+ cel=[None,
+ "Yeşilay'ın bağımlılıkla mücadele eden bir kuruluş olduğunu bilmeyen öğrenci son ifadede Y der ve 6. çıkışa ulaşır.",
+ "Havalandırmanın önemini bilmeyen öğrenci ikinci basamakta Y der, sonra beslenme ifadesine D diyerek 7. çıkışa ulaşır.",
+ "Sigara dumanının yalnız içene zarar verdiğini düşünen öğrenci ilk ifadede D der; spor ifadesine D, egzoz ifadesine Y diyerek 2. çıkışa ulaşır."],
+ coz="'Sigara dumanı yalnız içen kişiye zarar verir.' ifadesi yanlıştır; duman ortamdaki herkese ulaşır. Y okuyla 'Sınıfı teneffüslerde havalandırmak solunum sağlığını destekler.' ifadesine geçilir; bu doğrudur. D okuyla 'Yeşilay, bağımlılıkla mücadele eden bir kuruluştur.' ifadesine ulaşılır; bu da doğru olduğu için D okuyla 5. çıkışa varılır. 2. çıkış en güçlü çeldiricidir; dumanın çevredekilere etkisini bilmeyen öğrenciyi yakalar.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
 t(tip="neden-sonuç",kalip="görselli",z="zor",g="P06",
   k="Bir sağlık belgeselinde, soluk borusunun iç yüzeyi iki farklı kişide büyütülerek gösterildi: biri temiz havada yaşayan bir kişiye, diğeri yıllarca sigara dumanı soluyan bir kişiye aittir.\n\n**Kesitlere göre sigara dumanı soluyan kişide sabahları öksürüğün sık görülmesinin nedeni hangisidir?**",

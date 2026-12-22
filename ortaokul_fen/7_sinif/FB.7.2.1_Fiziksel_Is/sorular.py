@@ -609,11 +609,19 @@ q("sınıflandırma","görselli","orta",
 CIZ["P28"]=agac(["İşin birimi joule'dür.","Duvarı iten çocuk duvara iş yapar.","Hızlı kaldırılan kutuya daha çok iş yapılır.",
                  "Yorulan kişi her zaman iş yapmıştır.","Kuvvet ve yer değiştirme aynıyken iş de aynıdır.",
                  "Garson tepsiyi yatay taşırken tepsiye iş yapar.","Kitabı yerden rafa koyan öğrenci kitaba iş yapar."])
-q("dallanmış ağaç","görselli","zor",
-"Fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci ağaçta hangi çıkışa ulaşır?**",
-["3","4","2","7"],
-[None,"'Kuvvet ve yer değiştirme aynıyken iş de aynıdır.' ifadesine Y diyen öğrenci 4'e ulaşır; ifade doğrudur.","Duvarı iten çocuğun iş yaptığını düşünen öğrenci ikinci ifadeye D der ve 1 ya da 2'ye gider.","İşin biriminin joule olmadığını düşünen öğrenci ilk ifadede Y yoluna sapar."],
-"İlk ifade doğrudur (işin birimi joule); D okuyla 'Duvarı iten çocuk duvara iş yapar.' ifadesine gidilir. Duvar yer değiştirmediği için bu ifade yanlıştır; Y okuyla 'Kuvvet ve yer değiştirme aynıyken iş de aynıdır.' ifadesine ulaşılır. Bu ifade doğru olduğundan D okuyla 3. çıkışa varılır. 2. çıkış en güçlü çeldiricidir; çabayı fiziksel işle karıştıran öğrenci duvar ifadesine D der.")
+q(tip="dallanmış ağaç",kalip="görselli",z="zor",kurgu="KG5",
+ k="Taşınma gününde kanepeyi yerinden oynatamayan Sarp, \"Ter içinde kaldım, demek ki çok iş yaptım. Bir cisim kıpırdamasa bile yorulduysan iş yapmışsındır.\" diyor. Sarp, joule ile ilgili bilgisinde hata yapmıyor.\n\n**Sarp dallanmış ağaçta bu düşünceyle ilerlerse hangi çıkışa varır?**",
+ s=["1",
+ "2",
+ "3",
+ "4"],
+ cel=[None,
+ "Sarp'ın düşüncesi yalnız duvar ifadesine uygulanmış, yorulma ifadesine de D diyeceği gözden kaçmıştır.",
+ "Sarp'ın sözleri dikkate alınmamış, duvar ifadesi fizikteki iş tanımına göre değerlendirilmiştir.",
+ "Sarp'ın duvar ifadesine Y deyip yalnız 'aynı iş' ifadesinde yanıldığı sanılmıştır; oysa kıpırdamayan cisme de iş yapıldığını düşünür."],
+ coz="Sarp ilk ifadeye D der. Kıpırdamayan cisimde de iş yapıldığını düşündüğünden \"Duvarı iten çocuk duvara iş yapar.\" ifadesine D der. Üst dalda gelen \"Yorulan kişi her zaman iş yapmıştır.\" ifadesi kendi sözünün aynısıdır, yine D der ve 1. çıkışa varır. Fizikte iş yapılması için cismin kuvvet doğrultusunda yer değiştirmesi gerekir; doğru yol 3. çıkışa gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1")
 
 # 34
 CIZ["P29"]=cizgi_kirik([0,15,30,45],[0,45,90,135],"El arabasına uygulanan kuvvet (N)","Yapılan iş (J)",gen=(5.2,3.0))

@@ -209,9 +209,7 @@ CIZ={
  "P19":cizgi([0,1,2,3,4],[[42,30,17,8,3]],["Görülen yıldız"],"Odadaki lambanın parlaklık kademesi","Görülen fosforlu yıldız sayısı",stil=("-s",)),
  "P21":grid9(["Çanak anten","Objektif büyüteç","Güneş paneli","Göz merceği","Tırtıklı tekerlek","Kamera",
               "Robot kol","Çukur ayna","İtici motor"]),
- "P22":agac(["Aynalı teleskopta ışığı toplayan parça çukur aynadır.","Model, gerçek aracın her özelliğini aynen göstermelidir.",
-             "Yeni bir kanıt modelin yenilenmesini gerektirebilir.","Uydu modelinde tekerlek olmalıdır.",
-             "Modeller deneme yapmaya yaramaz.","Gezici araç modeli Ay yüzeyindeki görevlere göre tasarlanır.","Dürbün tek gözle bakılan bir araçtır."]),
+ "P22":sm_anahtar([("Uzayda mı görev yapar?","Hayır","Dağdaki dev\nteleskop"),("?","Evet","Tekerlekli\ngezici araç"),("Gök cisimlerinden gelen ışığı mı toplar?","Evet","Uzay teleskobu")],"Haberleşme uydusu",gen=(6,4.2)),
  "P23":tablo(["Borunun boyu","Uzaktaki tabelanın görüntüsü"],
              [["20 cm","Bulanık, harfler seçilemiyor"],["30 cm","Biraz bulanık"],["40 cm","Net, harfler okunuyor"],["50 cm","Bulanık"]],gen=(5.0,2.2)),
  "P28":cizgi([0,3,6,9,12,15,18,21,24,27],[[-150,40,105,120,100,30,-130,-170,-175,-160]],["Yüzey sıcaklığı"],"Gün","Ay yüzeyi sıcaklığı (°C)",stil=("-o",)),
@@ -540,13 +538,18 @@ T.append({'tip': 'sınıflandırma',
  'coz': 'Gezici araç yüzeyde ilerlemek için tırtıklı tekerleğe (5), örnek almak için robot kola (7) gereksinim duyar; uydu yüzeye değmediği için bunlar onda bulunmaz. '
         'Çanak anten (1), Güneş paneli (3) ve kamera (6) iki araçta da vardır. 2, 4 ve 8 teleskop parçaları, 9 ise roket parçasıdır.'})
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P22",
-  k="Ünite sonunda fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**Tüm ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["4","2","3","6"],
-  cel=[None,"Modelin gerçek aracın aynısı olması gerektiğini düşünen öğrenci ikinci ifadeye D der; uyduda tekerlek olmadığını bilip Y okunu izlerse 2. çıkışa ulaşır.",
-       "İkinci ifadeyi doğru biçimde Y ile geçen, ancak 'Modeller deneme yapmaya yaramaz.' ifadesine D diyen öğrenci 3. çıkışa ulaşır.",
-       "İlk ifadeyi yanlış sayan öğrenci alt dala geçer; çukur aynanın görevini bilmeyen öğrenci 6. çıkışa ulaşabilir."],
-  coz="'Aynalı teleskopta ışığı toplayan parça çukur aynadır.' doğrudur; D okuyla 'Model, gerçek aracın her özelliğini aynen göstermelidir.' ifadesine geçilir. Bu yanlıştır; Y okuyla 'Modeller deneme yapmaya yaramaz.' ifadesine ulaşılır. O da yanlıştır (modeller denenerek geliştirilir); Y okuyla 4. çıkışa varılır. 3. çıkış en güçlü çeldiricidir; modellerin yalnız gösterim için yapıldığını, denenerek geliştirilmediğini düşünen öğrenci son adımda o yola sapar.")
+T.append(dict(tip="sınıflandırma",kalip="görselli",z="zor",g="P22",kurgu="KG9",
+ k="Bilim merkezinin sergi sorumlusu Ezgi, dört maketi gezenlere tanıtmak için bir ayırt etme anahtarı hazırlıyor. Anahtarı izleyen kişi, her maket için yalnız bir kutuya ulaşmalı; ama Ezgi bir soruyu henüz yazmamış.\n\n**Anahtarın dört aracı da doğru ayırması için soru işaretli kutuya hangisi yazılmalıdır?**",
+ s=["Bir gök cisminin yüzeyinde mi ilerler?",
+ "Topladığı bilgiyi Dünya'ya mı gönderir?",
+ "Elektriğini Güneş ışığından mı sağlar?",
+ "Dünya'nın çevresinde mi dolanır?"],
+ cel=[None,
+ "Uzaydaki üç araç da bilgi gönderir; hepsine \"Evet\" denir ve üçü birden gezici araç kutusunda toplanır.",
+ "Güneş paneli uyduda da uzay teleskobunda da bulunabilir; bu soru gezici aracı ötekilerden ayırmaz.",
+ "Bu soruya haberleşme uydusu \"Evet\" der ve gezici araç kutusuna gider; araçlar yanlış kutulara düşer."],
+ coz="İlk soruda yerdeki teleskop ayrılır; geriye gezici araç, uzay teleskobu ve haberleşme uydusu kalır. Boş kutudaki soruya yalnız gezici aracın \"Evet\", öteki ikisinin \"Hayır\" demesi gerekir. Yüzeyde ilerleme özelliği yalnız gezici araçta vardır. Ardından gelen ışık toplama sorusu uzay teleskobu ile haberleşme uydusunu ayırır.",
+ islev="Öğrenci anahtarın sorularını, ok yanıtlarını ve ulaşılan araçları yalnız görselden alır."))
 
 t(tip="deney yorumlama",kalip="görselli",z="orta",g="P23",
   k="İki büyüteçle teleskop modeli yapan Efe, iç içe geçen karton borular sayesinde modelin boyunu değiştirebiliyor. Her boyda okulun bahçesindeki uzak bir tabelaya bakıp gördüklerini not etti.\n\n**Efe'nin tablosuna göre modelini nasıl yenilemesi en uygundur?**",

@@ -247,18 +247,20 @@ ONC,["II'deki önlem de doğrudur; etiket ürünün başka ürünlerle karışma
  "I de doğrudur; III ise bazların zararsız olduğu yanılgısına dayanır."],
 "Sodyum hidroksit kuvvetli bir bazdır; cilde ve göze değdiğinde yanık oluşturur, bu yüzden etikette eldiven ve gözlük istenir (I). Etiket ürünün başka ürünlerle karıştırılmamasını söyler; giderde kalmış bir ürün de karışmaya yol açacağı için önce bol suyla akıtılmalıdır (II). III, \"yalnız asitler yakar\" yanılgısına dayanır; kuvvetli bazlar da aşındırıcıdır.",None,sira=True,dogru="I ve II")
 # 12
-CIZ["P08"]=agac(["Çamaşır suyu ile tuz ruhu karıştırılırsa zehirli bir gaz oluşur.",
- "Biten temizlik ürününün kabı yıkanıp su şişesi olarak kullanılabilir.","Temizlik ürünleri yiyeceklerle aynı rafta saklanabilir.",
- "Lavabo açıcı kullanılırken eldiven takmaya gerek yoktur.","Göze sıçrayan temizlik ürünü bol suyla yıkanır.",
- "Temizlikten sonra ortam havalandırılmalıdır.","Kireç çözücü mermer tezgâhta güvenle kullanılabilir."])
-q("tanilayici_agac","görselli","zor",
-"Kübra, kardeşi için temizlik güvenliğiyle ilgili bir tanılayıcı dallanmış ağaç hazırlıyor. Kardeşi 1. ifadeden başlayacak; ifadeyi doğru bulursa D okunu, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşacak.\n\n**Bütün ifadeleri doğru değerlendiren kardeş hangi çıkışa ulaşır?**",
-["2","3","4","8"],
-["2. ifadeye D diyen 4. ifadeye geçer; temizlik ürünü kabının su şişesi olarak kullanılabileceğini düşünen bu yolla 2. çıkışa ulaşır.",
- None,
- "5. ifade doğrudur; göze sıçrayan ürün bol suyla yıkanır. Bu ifadeye Y diyen 4. çıkışa ulaşır.",
- "1. ifadeye Y diyen öğrenci ağacın alt koluna geçer; çamaşır suyu ile tuz ruhunun zehirli gaz oluşturduğunu bilmeyen bu yolla 8. çıkışa ulaşır."],
-"1. ifade doğrudur (zehirli klor gazı oluşur), D okuyla 2. ifadeye geçilir. 2. ifade yanlıştır; temizlik ürünü kabı içme suyu için kullanılmaz, Y okuyla 5. ifadeye ulaşılır. 5. ifade doğrudur; D okuyla 3. çıkışa varılır. 4. çıkış, son ifadeyi yanlış bulan öğrencinin ulaştığı en güçlü çeldiricidir.","P08",sira=True,dogru="3")
+CIZ["P08"]=sm_is_cizelgesi([("K",[(0,20,"c"),(15,35,"a")]),("L",[(0,15,"c"),(15,35,"d"),(35,50,"a")]),("M",[(5,25,"c"),(15,40,"t")]),("N",[(10,30,"a"),(20,45,"k")])],[(0,"9.00"),(10,"9.10"),(20,"9.20"),(30,"9.30"),(40,"9.40"),(50,"9.50")],{"c":("Çamaşır suyu yüzeyde bekliyor","#90caf9",""),"a":("Tuz ruhu yüzeyde bekliyor","#ef9a9a","//"),"d":("Durulama ve havalandırma","white",".."),"k":("Kireç çözücü (asitli) bekliyor","#ffcc80","xx"),"t":("Kuru bezle toz alma","#e0e0e0","")})
+T.append(dict(tip="karar_tercih",kalip="görselli",z="zor",g="P08",kurgu="KG15",
+ k="Otelin temizlik amiri Nermin Hanım, dört banyonun sabah planını hazırlıyor. Her satır bir banyoyu, çubuklar o banyoda ürünlerin yüzeyde beklediği ya da işin sürdüğü zamanı gösteriyor. Plandaki banyolardan birinde zehirli gaz oluşma tehlikesi vardır.\n\n**Nermin Hanım hangi banyonun planını değiştirmelidir?**",
+ s=["K",
+ "L",
+ "M",
+ "N"],
+ cel=[None,
+ "İki ürün aynı banyoda kullanılmıştır, ama arada durulama ve havalandırma vardır; ürünler birbirine karışmaz.",
+ "Çamaşır suyu beklerken yapılan iş kuru bezle toz almadır; asitli bir ürün kullanılmadığından bu gaz oluşmaz.",
+ "Aynı anda bekleyen iki ürün de asitlidir; zehirli klor gazı, çamaşır suyu asitle karışınca oluşur."],
+ coz="Çamaşır suyu, tuz ruhu gibi asitli bir ürünle karışırsa zehirli klor gazı çıkar. K banyosunda çamaşır suyu 9.20'ye kadar beklerken 9.15'te tuz ruhu dökülmüştür; iki ürün 5 dakika birlikte kalır. L'de arada durulama ve havalandırma yapılmış, M'de asitli ürün kullanılmamış, N'de ise çamaşır suyu kullanılmamıştır.",
+ islev="Öğrenci ürünlerin hangi banyoda hangi dakikalarda çakıştığını yalnız çizelgeden alır.",
+ sira=True,dogru="K"))
 # 13
 CIZ["P09"]=tabw(["Ev","Kazanın nasıl olduğu"],[["1","Üç yaşındaki çocuk, lavabo altındaki kapaksız dolaptan aldığı çamaşır suyunu ağzına götürdü."],
   ["2","Su şişesine aktarılan kireç çözücü, su sanılarak bir yudum içildi."],["3","Kapalı banyoda iki ürün karıştırılınca öksürük ve nefes darlığı başladı."],

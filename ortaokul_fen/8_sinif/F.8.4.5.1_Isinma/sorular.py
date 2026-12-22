@@ -300,14 +300,19 @@ q("dy_dizisi","görselli","kolay",
 CIZ["P11"]=agac(["Özdeş ısıtıcılar eşit sürede eşit ısı verir.","Öz ısı maddenin kütlesine bağlıdır.","Isıtıcının gücü ısıtılan maddeye bağlıdır.",
  "Bir bardak suyun öz ısısı bir kova suyunkinden küçüktür.","Kütle artınca aynı sıcaklık artışı için daha çok ısı gerekir.",
  "Isı ve sıcaklık aynı kavramdır.","Suyun öz ısısı kumunkinden küçüktür."])
-q("tanilayici_agac","görselli","zor",
-"Sekizinci sınıf öğrencisi Polat, ısınma konusunu tekrar etmek için arkadaşının hazırladığı tanılayıcı dallanmış ağaçta 1. ifadeden başlıyor. İfadeyi doğru bulursa D, yanlış bulursa Y okunu izleyecek.\n\n**Bütün ifadeleri doğru değerlendiren Polat hangi çıkışa ulaşır?**",
-["2","3","4","8"],
-["2. ifadeye D diyen öğrenci 4. ifadeye geçer; bu ifadeye de doğru biçimde Y derse 2. çıkışa ulaşır.",
- None,
- "5. ifade doğrudur; buna Y diyen öğrenci 4. çıkışa ulaşır.",
- "1. ifadeye Y diyen öğrenci alt kola geçer; 3. ve 7. ifadeleri doğru değerlendirse bile 8. çıkışa ulaşır."],
-"1. ifade doğrudur; D okuyla 2. ifadeye geçilir. Öz ısı maddenin cinsine bağlıdır, kütlesine bağlı değildir; 2. ifade yanlış olduğundan Y okuyla 5. ifadeye gidilir. Kütle artınca aynı sıcaklık artışı için daha çok ısı gerektiğinden 5. ifade doğrudur ve D okuyla 3. çıkışa ulaşılır. 2. çıkış, öz ısıyı kütleye bağlı sanan öğrencinin ulaştığı en güçlü çeldiricidir.","P11",sira=True,dogru="3")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",kurgu="KG5",
+ k="Aşevinde çalışan Gülten Hanım, \"Büyük kazandaki su, çaydanlıktaki sudan geç ısınıyor; çünkü su çoğaldıkça öz ısısı da büyüyor.\" diyor. Gülten Hanım özdeş ocakların eşit sürede eşit ısı verdiğini biliyor.\n\n**Gülten Hanım, tanılayıcı ağaçta bu düşünceyle hangi çıkışa ulaşır?**",
+ s=["1",
+ "2",
+ "3",
+ "4"],
+ cel=[None,
+ "Düşünce yalnız 2. ifadeye uygulanmış, bardak ile kovayı karşılaştıran 4. ifadeye de D diyeceği unutulmuştur.",
+ "Gülten Hanım'ın sözü dikkate alınmamış, 2. ifade bilimsel doğruya göre Y sayılmıştır.",
+ "2. ifadeye Y dediği ve kütle arttıkça daha az ısı gerektiğini düşündüğü sanılmıştır; sözleri bunu göstermez."],
+ coz="Gülten Hanım 1. ifadeye D der. Suyun miktarı artınca öz ısısının da arttığını düşündüğü için 2. ifadeye D der ve 4. ifadeye gelir. Bir bardak suyun öz ısısını bir kovanınkinden küçük sandığından ona da D der ve 1. çıkışa ulaşır. Öz ısı maddenin cinsine bağlıdır; kazanın geç ısınmasının nedeni kütlesinin büyük olmasıdır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1"))
 # 17
 CIZ["P12"]=duzenek([dict(et="1",m=100,madde="su",sv=.4,t=35),dict(et="2",m=100,madde="zeytinyağı",sv=.46,t=55)],gen=(4.6,3.2),ust="İkisinin de ilk sıcaklığı 20 °C, ısıtma süresi 3 dakika")
 q("neden_sonuc","görselli","orta",

@@ -296,15 +296,25 @@ q("karar_tasarim","tablolu","orta",
  "N'nin özelliklerinden hiçbiri bu tarlanın koşullarına uygun değildir."],
 "Tarlanın üç koşulu vardır: toprak tuzlu, yağış az, yeraltı suyu derinde. Bu nedenle tuza dayanıklılığı yüksek, su ihtiyacı az ve kökleri derine inen bir çeşit gerekir. Tabloda bu üç özelliği birlikte taşıyan tek çeşit L'dir. K ve M, üç koşuldan ikisine uyduğu için en güçlü çeldiricilerdir; birer özellikleri tarlanın koşullarına uymaz.","P13")
 # 14
-CIZ["P14"]=agac(["Adaptasyonlar kalıtsaldır.","Varyasyon, aynı türün bireyleri arasındaki farklılıklardır.","Bronzlaşma bir adaptasyondur.",
-                 "Doğal seçilimde ortama uyan bireyler daha çok ürer.","Canlılar ihtiyaç duyunca adaptasyon geliştirir.","Kaktüsün dikenleri su kaybını artırır.","Penguenin yağ tabakası ısı kaybını azaltır."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Orhan Bey, adaptasyon konusunu bitirdikten sonra sınıfa bir tanılayıcı dallanmış ağaç veriyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacaktır.\n\n**İfadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1","2","3","7"],
-[None,"Doğal seçilimle ilgili ifade yanlış sayılmıştır; ortama uyan bireyler hayatta kalıp daha çok ürer.",
- "Varyasyon ifadesi yanlış sayılmıştır; varyasyon aynı türün bireyleri arasındaki farklılıklardır.",
- "İlk ifade yanlış sayılmıştır; adaptasyonlar kalıtsal özelliklerdir."],
-"\"Adaptasyonlar kalıtsaldır.\" ifadesi doğrudur (D) ve öğrenci varyasyon ifadesine gider; bu da doğrudur (D). Ardından \"Doğal seçilimde ortama uyan bireyler daha çok ürer.\" ifadesine ulaşır; bu da doğrudur (D) ve öğrenci 1. çıkışa varır. 3. çıkışı seçen öğrenci varyasyonu yanlış değerlendirip ardından \"Canlılar ihtiyaç duyunca adaptasyon geliştirir.\" yanılgısını doğru saymıştır.","P14")
+CIZ["P14"]=agac(["Adaptasyonlar kalıtsaldır.",
+ "Varyasyon, aynı türün bireyleri arasındaki farklılıklardır.",
+ "Bronzlaşma bir adaptasyondur.",
+ "     ?     ",
+ "Canlılar ihtiyaç duyunca adaptasyon geliştirir.",
+ "Kaktüsün dikenleri su kaybını artırır.",
+ "Penguenin yağ tabakası ısı kaybını azaltır."])
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P14",kurgu="KG9",
+ k="Hayvanat bahçesinin eğitim birimi, ziyaretçiler için hazırladığı ağacın son basamağındaki bir kutuyu yenilemek üzere boşaltmış. Yanıt levhasında hatasız yolun 2. çıkışta bittiği yazılı ve levha değiştirilmeyecek.\n\n**Levhanın doğru kalması için boş kutuya hangisi yazılmalıdır?**",
+ s=["Develer hörgüçlerinde su depolar.",
+ "Çöl tilkisinin büyük kulakları ısı kaybını artırır.",
+ "Benzer ortamlardaki farklı türler benzer adaptasyonlar gösterebilir.",
+ "Varyasyon, türün değişen çevrede yaşama şansını artırır."],
+ cel=[None,
+ "Büyük kulaklar vücut ısısının dışarı verilmesini kolaylaştırır; ifade doğru olduğu için yol 1. çıkışta biter.",
+ "Kutup tilkisi ile kutup ayısının beyaz kürkü buna örnektir; doğru ifade ziyaretçiyi 1. çıkışa götürür.",
+ "Farklı özellikteki bireylerden bazıları yeni koşullara uyabilir; ifade doğrudur ve 2. çıkışa götürmez."],
+ coz="2. çıkışın yolu D, D, Y'dir. Adaptasyonlar kalıtsaldır ve varyasyon aynı türün bireyleri arasındaki farklılıktır; ilk iki karar doğrudur. Boş kutuda Y denmesi için yanlış bir ifade gerekir. Develerin hörgücünde su değil yağ depolanır; yanlış olan ifade budur. Öteki üç ifade doğru olduğundan yolu 1. çıkışa götürür.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 15
 CIZ["P15"]=dy_tablo(["Adaptasyon, canlının yaşadığı ortamda hayatta kalma ve üreme şansını artıran kalıtsal özelliktir.","Kutup ayısının beyaz kürkü, karda avına fark edilmeden yaklaşmasını kolaylaştırır.",
                      "Bir türün bütün bireyleri birbirinin tıpatıp aynısıdır.","Spor yaparak gelişen kaslar bir adaptasyondur.","Çöl tilkisinin büyük kulakları vücut ısısının atılmasına yardım eder."])

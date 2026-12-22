@@ -501,11 +501,18 @@ q("model-benzetme","görselli","orta",
 CIZ["P28"]=agac(["Hareketsiz cismin kinetik enerjisi yoktur.","Gerilmiş lastik enerji depolar.","Kinetik enerji yalnız kütleye bağlıdır.",
                  "Çekim potansiyel enerjisi yükseklikle azalır.","Aynı hızda ağır cismin kinetik enerjisi büyüktür.",
                  "Yerdeki taşın potansiyel enerjisi en büyüktür.","Uçan kuşun kinetik enerjisi vardır."])
-q("dallanmış ağaç","görselli","zor",
-"Fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlayıp ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren öğrenci ağaçta hangi çıkışa ulaşır?**",
-["2","1","3","7"],
-[None,"'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine D diyen öğrenci 1'e ulaşır; oysa yükseklik arttıkça bu enerji artar.","'Gerilmiş lastik enerji depolar.' ifadesine Y diyen öğrenci alt kola geçer ve 3 ya da 4'e ulaşır.","İlk ifadeyi yanlış bulan öğrenci ağacın alt yarısına sapar."],
-"İlk ifade doğrudur: hareketsiz cismin kinetik enerjisi yoktur; D okuyla 'Gerilmiş lastik enerji depolar.' ifadesine gidilir. Bu ifade de doğrudur (esneklik potansiyel enerjisi); D okuyla 'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine ulaşılır. Yükseklik arttıkça çekim potansiyel enerjisi arttığı için bu ifade yanlıştır; Y okuyla 2. çıkışa varılır. 1. çıkış en güçlü çeldiricidir; yükseklik ile potansiyel enerji ilişkisini ters kuran öğrenciyi yakalar.")
+q(tip="dallanmış ağaç",kalip="görselli",z="zor",kurgu="KG8",
+ k="Lunaparktaki \"Enerji Avı\" parkurunda her durakta bir ifade asılı. İfadeyi doğru bulan oyuncu D yolundan, yanlış bulan Y yolundan yürüyor.\n\n**Parkuru hiç hata yapmadan tamamlayan oyuncu hangi çıkışta ödülünü alır?**",
+ s=["2",
+ "1",
+ "3",
+ "7"],
+ cel=[None,
+ "'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine D diyen öğrenci 1'e ulaşır; oysa yükseklik arttıkça bu enerji artar.",
+ "'Gerilmiş lastik enerji depolar.' ifadesine Y diyen öğrenci alt kola geçer ve 3 ya da 4'e ulaşır.",
+ "İlk ifadeyi yanlış bulan öğrenci ağacın alt yarısına sapar."],
+ coz="İlk ifade doğrudur: hareketsiz cismin kinetik enerjisi yoktur; D okuyla 'Gerilmiş lastik enerji depolar.' ifadesine gidilir. Bu ifade de doğrudur (esneklik potansiyel enerjisi); D okuyla 'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine ulaşılır. Yükseklik arttıkça çekim potansiyel enerjisi arttığı için bu ifade yanlıştır; Y okuyla 2. çıkışa varılır. 1. çıkış en güçlü çeldiricidir; yükseklik ile potansiyel enerji ilişkisini ters kuran öğrenciyi yakalar.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.")
 
 # 34
 CIZ["P59"]=cubuk(["K","L","M"],[4,8,12],"Kinetik enerji (J)")

@@ -363,16 +363,18 @@ q("dy_dizisi","bağlam","kolay",
 CIZ["P16"]=agac("Periyodik tabloda dikey sütunlara grup denir.",
  "Aynı periyottaki elementlerin kimyasal özellikleri benzerdir.",
  "Periyodik tabloda 7 periyot bulunur.",fs=9)
-q("dallanmis_agac","görselli","zor",
-"Sınav öncesi tekrar yapan Ozan, öğretmeninin hazırladığı tanılayıcı dallanmış ağaçta ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor. Ozan ilk ifadeyi doğru, ulaştığı ikinci ifadeyi de doğru olarak değerlendiriyor.\n\n**Ozan'ın ulaştığı çıkış ve değerlendirmesi için hangisi doğrudur?**",
-["1. çıkışa ulaşır; ikinci değerlendirmesi hatalıdır.",
- "1. çıkışa ulaşır; iki değerlendirmesi de doğrudur.",
- "2. çıkışa ulaşır; iki değerlendirmesi de doğrudur.",
- "3. çıkışa ulaşır; ilk değerlendirmesi hatalıdır."],
-[None,"Aynı periyottaki elementlerin özellikleri benzer değildir; ikinci değerlendirme hatalıdır.",
- "Doğru değerlendiren öğrenci ikinci ifadede Y okunu izleyip 2. çıkışa ulaşır; Ozan ise D okunu izlemiştir.",
- "Ozan ilk ifadeyi doğru bulduğu için üst dala geçmiştir; ilk ifade gerçekten doğrudur."],
-"İlk ifade doğrudur; dikey sütunlar gruptur ve Ozan D okuyla üst daldaki ikinci ifadeye geçer. İkinci ifadeyi de doğru bulup D okunu izlediği için 1. çıkışa ulaşır. Oysa aynı periyottaki elementlerin kimyasal özellikleri birbirinden farklıdır; benzerlik aynı grupta görülür. Bu yüzden Ozan'ın ikinci değerlendirmesi hatalıdır; doğru yol 2. çıkışa çıkar.","P16",sira=True,dogru="1. çıkışa ulaşır; ikinci değerlendirmesi hatalıdır.")
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P16",kurgu="KG4",
+ k="Bilgi yarışmasının eleme turunda Ozan ile Meryem'e aynı dallanmış ağaç veriliyor. Ozan 1. çıkışa, Meryem 3. çıkışa ulaşıyor. Yarışma sunucusu, ikisinin de yolunda hata olup olmadığını sorguluyor.\n\n**Ozan ile Meryem'in hataları için hangisi doğrudur?**",
+ s=["Ozan aynı periyot, Meryem dikey sütun ifadesinde yanılmıştır.",
+ "Ozan dikey sütun, Meryem aynı periyot ifadesinde yanılmıştır.",
+ "Ozan aynı periyot, Meryem 7 periyot ifadesinde yanılmıştır.",
+ "Ozan'ın hatası yoktur, Meryem dikey sütun ifadesinde yanılmıştır."],
+ cel=[None,
+ "İki öğrencinin yolu karıştırılmıştır; dikey sütun ifadesinde D diyen Ozan, Y diyen Meryem'dir.",
+ "Meryem'in 7 periyot ifadesine D demesi hata sanılmıştır; tabloda gerçekten 7 periyot vardır.",
+ "Ozan'ın aynı periyottaki elementlerin özelliklerini benzer saydığı gözden kaçmıştır; benzerlik gruplarda görülür."],
+ coz="Ozan'ın yolu D, D'dir. Dikey sütunlara grup denmesi doğrudur; ama aynı periyottaki elementlerin kimyasal özellikleri benzer değildir, Ozan burada yanılmıştır. Meryem'in yolu Y, D'dir. Dikey sütunların grup olduğunu yanlış saymış, tabloda 7 periyot bulunduğunu doğru bilmiştir; hatası dikey sütun ifadesindedir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 17
 q("deney_tasarimi","uzun şıklı","orta",
 "Bir müzenin deposunda, 1900'lerden kalma etiketi silinmiş kapalı bir şişede saf bir element bulunuyor. Müzede çalışan kimyacı Neslihan, elementin periyodik tablonun hangi grubunda yer aldığını anlamak istiyor. Laboratuvarda grupları bilinen elementlerin örnekleri de var.\n\n**Neslihan'ın amacına en uygun inceleme hangisidir?**",
@@ -561,16 +563,20 @@ q("dy_dizisi","bağlam","orta",
 "Elementler artan atom numarasına göre soldan sağa ve yukarıdan aşağıya dizilir. Y, X'in altındaki periyotta olduğundan atom numarası daha büyüktür; I doğrudur. Z, X'in hemen solunda olduğundan atom numarası bir eksiktir; II doğrudur. X ile Z aynı periyotta ama farklı gruplardadır; X'in benzeri Z değil Y'dir, III yanlıştır.",None,sira=True,dogru="D, D, Y",kurgu="KG16")
 
 # 34
-CIZ["P34"]=agac("Günümüz periyodik tablosunda elementler artan atom kütlesine göre dizilir.",
- "Periyodik tabloda 18 grup bulunur.",
- "8B grubu üç sütundan oluşur.",fs=9)
-q("dallanmis_agac","görselli","orta",
-"Bir çalışma kitabında periyodik tabloyla ilgili tanılayıcı dallanmış ağaç etkinliği var. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci ağaçta hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["Bu çıkışa ilk ifadeyi doğru sayan öğrenci ulaşır; oysa günümüz tablosunda ölçüt atom numarasıdır.",
- "Bu çıkışa da ilk ifadeyi doğru sayan öğrenci ulaşır; ilk değerlendirme hatalıdır.",None,
- "Alttaki ifadeyi yanlış sayan öğrenci buraya ulaşır; 8, 9 ve 10. sütunların üçü de 8B grubudur."],
-"İlk ifade yanlıştır; günümüz periyodik tablosunda elementler artan atom numarasına göre dizilir. Y okuyla alttaki ifadeye geçilir. 8, 9 ve 10 numaralı sütunlar birlikte 8B grubunu oluşturduğu için bu ifade doğrudur. D okunu izleyen öğrenci 3. çıkışa ulaşır.","P34",sira=True,dogru="3. çıkış")
+CIZ["P34"]=sm_arti_parca([("K",(8,15,16,17,34)),("L",(8,15,16,17,24)),("M",(15,8,16,34,17)),("N",(6,15,16,17,26))])
+T.append(dict(tip="karsilastirma",kalip="görselli",z="orta",g="P34",kurgu="KG7",
+ k="Oyuncak tasarımcısı Levin, periyodik tablodan yapboz üretiyor. Her parça beş kutudan oluşuyor ve kutularda atom numaraları yazıyor. Denetimde dört parçadan yalnız birinin gerçek tablodaki yerine tam oturduğu görülüyor.\n\n**Periyodik tabloya oturan parça hangisidir?**",
+ s=["K",
+ "L",
+ "M",
+ "N"],
+ cel=[None,
+ "Her periyotta 8 element olduğu sanılmıştır; 4. periyotta 18 element bulunduğu için 16'nın altına 24 gelmez.",
+ "Grup ile periyot karıştırılmıştır; ardışık atom numaraları alt alta değil, yan yana gelir.",
+ "2. ile 3. periyot arasında da 10 fark olduğu sanılmıştır; 16'nın üstünde 6 değil 8 numaralı element bulunur."],
+ coz="Elementler artan atom numarasına göre soldan sağa dizilir; 16'nın solunda 15, sağında 17 vardır. 2. ve 3. periyotlarda 8'er element bulunduğu için 16'nın üstünde 16 − 8 = 8 yer alır. 4. periyotta 18 element olduğundan altında 16 + 18 = 34 bulunur. Bu dört komşuluğu birden sağlayan parça K'dir.",
+ islev="Öğrenci parçalardaki atom numaralarını ve kutuların birbirine göre yerini yalnız görselden alır.",
+ sira=True,dogru="K"))
 # 35
 CIZ["P35"]=iskelet(ln=True,gen=(6,3.6))
 q("neden_sonuc","görselli","zor",

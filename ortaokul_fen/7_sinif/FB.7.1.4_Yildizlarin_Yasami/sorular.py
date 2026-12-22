@@ -318,13 +318,18 @@ t(tip="veri yorumlama",kalip="görselli",z="orta",g="P03",
        "Kütle 1'den 2'ye çıkınca süre 10 milyar yıldan 1,5 milyar yıla düşmüştür; artmamıştır."],
   coz="Tabloda kütle 1, 2, 5, 10 ve 20 olurken ana evrede kalma süresi sırasıyla 10 milyar, 1,5 milyar, 100 milyon, 30 milyon ve 10 milyon yıldır; kütle arttıkça süre kısalmaktadır. 'Kütle arttıkça süre uzar' çeldiricisi, büyük yıldızın daha çok yakıtı olduğu için daha uzun yaşayacağını sanan öğrenciyi yakalar.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P06",
-  k="Ünite sonunda fen öğretmeni yıldızların yaşamıyla ilgili bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Tüm ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["3","1","4","2"],
-  cel=[None,"Güneş'in süpernova olacağını düşünüp ikinci ifadeye D diyen ve nötron yıldızının küçük kütleli yıldızlardan oluştuğunu da kabul eden öğrenci 1. çıkışa ulaşır.",
-       "İkinci ifadeyi doğru biçimde Y ile geçen, ancak Güneş'in beyaz cüceye dönüşmeyeceğini düşünüp üçüncü ifadeye Y diyen öğrenci 4. çıkışa ulaşır.",
-       "Güneş'in süpernova olacağını düşünen, ancak nötron yıldızının küçük kütleli yıldızlardan oluşmadığını bilen öğrenci 2. çıkışa ulaşır."],
-  coz="'Bütün yıldızlar bulutsuda doğar.' doğrudur; D okuyla 'Güneş yaşamını süpernova patlamasıyla bitirir.' ifadesine geçilir. Bu yanlıştır; Güneş küçük kütleli bir yıldızdır. Y okuyla 'Güneş bir gün beyaz cüceye dönüşecektir.' ifadesine ulaşılır; bu doğrudur ve D okuyla 3. çıkışa varılır. '2' en güçlü çeldiricidir; Güneş'i büyük kütleli yıldız gibi düşünüp süpernova ifadesine D diyen öğrenciyi yakalar.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P06",kurgu="KG6",
+ k="Gökyüzü kampında elden ele dolaşan tanılayıcı ağaçta Nisa, ilk kutudan başlayıp ifadeyi doğru buldukça D, yanlış buldukça Y okunu izliyor ve 2. çıkışa ulaşıyor. Kamp rehberi, Nisa'nın yolundaki üç ifadeden yalnız birini yanlış değerlendirdiğini söylüyor.\n\n**Nisa hangi ifadeyi yanlış değerlendirmiştir?**",
+ s=["Güneş yaşamını süpernova patlamasıyla bitirir.",
+ "Bütün yıldızlar bulutsuda doğar.",
+ "Nötron yıldızı küçük kütleli yıldızlardan oluşur.",
+ "Güneş bir gün beyaz cüceye dönüşecektir."],
+ cel=[None,
+ "Nisa bu ifadeye D demiştir; yıldızlar bulutsularda doğduğu için değerlendirmesi doğrudur.",
+ "Nisa bu ifadeye Y demiştir; nötron yıldızı büyük kütleli yıldızlardan oluştuğu için değerlendirmesi doğrudur.",
+ "Bu ifade 2. çıkışa giden yolda yoktur; Nisa ikinci kutuda D okunu izlediği için bu kutuya uğramamıştır."],
+ coz="2. çıkıştan geriye gidilince yol bulunur: bulutsu ifadesi D, süpernova ifadesi D, nötron yıldızı ifadesi Y. Yıldızlar bulutsuda doğar, nötron yıldızı da küçük kütleli yıldızlardan oluşmaz; bu iki değerlendirme doğrudur. Güneş ise küçük kütleli bir yıldızdır, süpernova patlaması geçirmez. Nisa bu ifadeye D diyerek yoldan sapmıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
 T.append({'tip': 'hata bulma',
  'kalip': 'görselli',

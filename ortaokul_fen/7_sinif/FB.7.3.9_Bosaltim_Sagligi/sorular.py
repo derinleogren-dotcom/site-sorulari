@@ -410,13 +410,18 @@ t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P11",
        "Gazlı içecekler suyun yerini tutmaz."],
   coz="1. tepside tuzlanmış patates kızartması, sosis, turşu, gazlı içecek ve çikolata vardır; bu tepsi çok tuzlu ve şekerlidir. 2. tepside fırında tavuk, bulgur pilavı, salata, meyve ve su bulunur. Dengeli beslenme ve tuzu az tüketmek böbreklerin zorlanmasını önlediği için 2. tepsi daha uygundur.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P12",
-  k="Konuyu tekrar eden Melis, tanılayıcı dallanmış ağaçtaki ifadeleri ilk ifadeden başlayarak doğru (D) ya da yanlış (Y) olarak değerlendirdi ve bütün değerlendirmelerini doğru yaptı.\n\n**Melis tanılayıcı ağaçta hangi çıkışa ulaşmıştır?**",
-  s=["2","1","3","5"],
-  cel=[None,"1. çıkışa, tadına bakmadan tuz eklemenin doğru olduğu kabul edildiğinde ulaşılır.",
-       "3. çıkışa, idrarı uzun süre tutmanın sistemi zorlamadığı kabul edildiğinde ulaşılır.",
-       "5. çıkışa, ilk ifade yanlış kabul edildiğinde ulaşılır; oysa susamadan da düzenli su içilmelidir."],
-  coz="İlk ifade doğrudur: susama hissi geç bir işarettir, gün içinde düzenli su içilmelidir. D yolundan gelinen 'İdrarı uzun süre tutmak boşaltım sistemini zorlar.' ifadesi de doğrudur. Ardından gelen 'Yemeklere tadına bakmadan tuz eklemek doğru bir alışkanlıktır.' ifadesi yanlış olduğu için Melis 2. çıkışa ulaşır.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P12",kurgu="KG4",
+ k="Sağlık kulübünün koridora astığı ağaçta Lara 1. çıkışa, Kağan 4. çıkışa ulaşıyor. Nöbetçi öğretmen, \"İkinizin de hatası var ama yollarınızın ayrıldığı yerde biriniz doğru karar vermiş.\" diyor.\n\n**Yolların ayrıldığı ifade ve orada doğru karar veren öğrenci hangisidir?**",
+ s=["İdrarı uzun süre tutma ifadesi – Lara",
+ "İdrarı uzun süre tutma ifadesi – Kağan",
+ "Yemeğe tuz ekleme ifadesi – Kağan",
+ "Susamadan su içme ifadesi – Lara"],
+ cel=[None,
+ "Ayrılma yeri doğrudur, ama Kağan burada Y demiştir; idrarı uzun süre tutmak sistemi zorladığı için kararı hatalıdır.",
+ "Tuz ifadesi Lara'nın hata yaptığı yerdir; Kağan bu kutuya hiç gelmemiştir.",
+ "İlk ifadeye ikisi de D demiştir; yolları burada ayrılmamıştır."],
+ coz="1. çıkışın yolu D, D, D; 4. çıkışın yolu D, Y, Y'dir. İkisi ilk ifadeden birlikte geçip idrar tutma ifadesinde ayrılmıştır. İdrarı uzun süre tutmak boşaltım sistemini zorlar; D diyen Lara doğru karar vermiştir. Lara daha sonra tadına bakmadan tuz ekleme ifadesinde yanılmıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
 t(tip="hipotez sınama",kalip="bağlam",z="orta",kurgu="KG10",
   k="Sinema kulübünde Batu, \"Tuzlu yiyecek yiyenler daha çok su içmek ister.\" hipotezini sınıyor. Birbirine benzer iki gruptan birine tuzlu, diğerine aynı miktarda tuzsuz patlamış mısır veriyor. Film boyunca iki grubun içtiği suyu ölçüyor.\n\n**Batu'nun elde edeceği sonuçlardan hangisi hipoteziyle çelişir?**",

@@ -402,13 +402,19 @@ q("dy_dizisi","görselli","orta",
 CIZ["P16"]=agac("Sıvı basıncı, sıvının derinliği arttıkça artar.",
  "Aynı derinlikte sıvı basıncı, kabın tabanı genişledikçe artar.",
  "Sıvı basıncı yalnızca kabın tabanına etki eder.")
-q("dallanmis_agac","görselli","zor",
-"Ezgi'nin öğretmeni sıvı basıncı konusunun sonunda bir tanılayıcı dallanmış ağaç hazırlıyor. Öğrenci ilk ifadeden başlayıp ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**Bütün ifadeleri doğru değerlendiren Ezgi hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İkinci ifadeyi doğru sayan öğrenci buraya ulaşır; oysa taban genişliği sıvı basıncını değiştirmez.",None,
- "İlk ifadeyi yanlış sayıp alttaki ifadeyi doğru bulan öğrenci buraya ulaşır; iki değerlendirme de hatalıdır.",
- "İlk ifadeyi yanlış sayan öğrenci alt dala geçer; oysa sıvı basıncı derinlikle artar."],
-"İlk ifade doğrudur; sıvı basıncı derinlikle artar, D okuyla üstteki ifadeye geçilir. Bu ifade yanlıştır; aynı derinlikte sıvı basıncı kabın taban genişliğine bağlı değildir. Y okunu izleyen Ezgi 2. çıkışa ulaşır. 1. çıkışı seçen öğrenci, geniş tabanlı kaplarda daha çok sıvı bulunduğu için basıncın da büyük olacağını sanmıştır.","P16",sira=True,dogru="2. çıkış")
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P16",kurgu="KG5",
+ k="Köy gezisinde bir kuyu ile bir gölü karşılaştıran Nazlı şöyle diyor: \"5 metre derinlikte gölün suyu kuyununkinden daha çok basınç yapar; çünkü gölün tabanı çok geniş.\" Nazlı, derine inildikçe basıncın arttığını da biliyor.\n\n**Nazlı ağaçta kendi düşüncesine göre ilerlerse hangi çıkışa ulaşır?**",
+ s=["1. çıkış",
+ "2. çıkış",
+ "3. çıkış",
+ "4. çıkış"],
+ cel=[None,
+ "Nazlı'nın taban genişliğiyle ilgili sözü göz ardı edilmiş, ikinci ifade bilimsel doğruya göre değerlendirilmiştir.",
+ "Nazlı'nın derinlik bilgisinin yanlış olduğu sanılıp ilk ifadede Y oku izlenmiştir.",
+ "Nazlı'nın ilk ifadeye Y dediği varsayılmıştır; oysa derine inildikçe basıncın arttığını bilmektedir."],
+ coz="Nazlı derinlik arttıkça basıncın arttığını bildiği için ilk ifadeye D der. Aynı derinlikte tabanı geniş olan gölün daha çok basınç yaptığını düşündüğünden ikinci ifadeye de D der ve 1. çıkışa ulaşır. Oysa aynı sıvıda aynı derinlikteki basınç, kabın genişliğine bağlı değildir; doğru yol 2. çıkışa gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1. çıkış"))
 # 17
 q("deney_tasarimi","uzun şıklı","orta",
 "Burcu, \"Kaptaki su miktarı arttıkça kabın tabanındaki sıvı basıncı artar.\" tahminini test etmek istiyor. Elinde farklı genişlikte kaplar, su ve tabana yerleştirilebilen bir basınç sensörü var.\n\n**Burcu'nun tahminini test etmek için en uygun düzenek hangisidir?**",
@@ -587,16 +593,19 @@ q("dy_dizisi","bağlam","orta",
 "Su boşaltılınca sensörün derinliği azalır ve basınç küçülür; I doğrudur. Sıvı basıncı havuzun büyüklüğüne bağlı değildir; 2 m derinlikte küçük havuzda da aynı basınç ölçülür, II yanlıştır. Tuzlu suyun yoğunluğu daha büyük olduğundan aynı derinlikte basınç artar; III doğrudur. D, D, D seçeneği basıncı sıvı miktarına bağlayan yanılgıya dayanır.",kurgu="KG2")
 
 # 34
-CIZ["P34"]=agac("Açık hava basıncı yalnızca yukarıdan aşağıya doğru etki eder.",
- "Havanın ağırlığı olmadığı için açık hava basıncı oluşmaz.",
- "Pipetle su içerken suyu pipete iten, dışarıdaki açık hava basıncıdır.")
-q("dallanmis_agac","görselli","orta",
-"Açık hava basıncı konusunu işleyen Nihan Hanım, öğrencilerine bir tanılayıcı dallanmış ağaç veriyor. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İlk ifadeyi doğru, ikinci ifadeyi de doğru sayan öğrenci buraya ulaşır; iki değerlendirme de hatalıdır.",
- "İlk ifadeyi doğru sayan öğrenci üst dala geçer; oysa açık hava basıncı her yöne etki eder.",None,
- "Alttaki ifadeyi yanlış sayan öğrenci buraya ulaşır; oysa pipetteki suyu dışarıdaki hava basıncı iter."],
-"İlk ifade yanlıştır; açık hava basıncı her yöne etki eder, ters çevrilen bardaktaki kartonun düşmemesi bunu gösterir. Y okuyla alttaki ifadeye geçilir. Bu ifade doğrudur: pipetle içerken ağızdaki basınç azalır, bardaktaki suyun yüzeyine etki eden açık hava basıncı suyu pipete iter. D okunu izleyen öğrenci 3. çıkışa ulaşır.","P34",sira=True,dogru="3. çıkış")
+CIZ["P34"]=sm_tablo(["Vantuzun yapıştırıldığı yer","Koparmak için gereken kuvvet"],[["Laboratuvarın zemini","52 N"],["Laboratuvarın duvarı","51 N"],["Laboratuvarın tavanı","52 N"],["Havası boşaltılmış fanusun içi","2 N"]],[3,2.4],gen=(5.6,2.5),fs=10.5)
+T.append(dict(tip="veri_yorumlama",kalip="tablolu",z="orta",g="P34",kurgu="KG18",
+ k="Oyuncak fabrikasında çalışan Sevda, aynı vantuzu düzgün ve temiz yüzeylere yapıştırıp dinamometreyle koparıyor. Arkadaşı ise \"Hava yalnız aşağı doğru bastırır; tavandaki vantuz neredeyse kendiliğinden düşer.\" diyor.\n\n**Sevda'nın ölçümlerinden hangi sonuç çıkarılır?**",
+ s=["Vantuzu yüzeye hava bastırır ve bu etki her yönde görülür.",
+ "Vantuzu yüzeye hava bastırır ve bu etki en çok aşağı doğrudur.",
+ "Vantuzu yüzeyde içindeki hava tutar ve etki yöne göre değişir.",
+ "Vantuzu yüzeyde kendi lastiği tutar ve havanın etkisi yoktur."],
+ cel=[None,
+ "Zemindeki 52 N, etkinin en büyüğü sanılmıştır; oysa tavanda da aynı kuvvet ölçülmüştür.",
+ "Vantuz bastırılınca içindeki havanın çoğu dışarı çıkar; ölçümler de yöne göre belirgin değişmemiştir.",
+ "Lastik fanusta da aynıdır, ama hava boşaltılınca kuvvet 52 N'dan 2 N'a düşmüştür."],
+ coz="Zemin, duvar ve tavanda gereken kuvvetler birbirine çok yakındır; demek ki etki yalnız aşağı doğru değildir. Havası boşaltılmış fanusta ise vantuz 2 N ile kopmuştur; vantuzu tutan, dışarıdaki havanın basıncıdır. İki bulgu birlikte açık hava basıncının her yönde etki ettiğini gösterir ve arkadaşının sözünü çürütür.",
+ islev="Öğrenci dört yerde ölçülen kuvvetleri yalnız tablodan alır."))
 # 35
 GEM["P35"]=("""Two panels side by side in a hospital room, side view, two adult patients lying in identical beds with an IV drip line in the left forearm. Panel 1: the IV bag of clear saline hangs very high on a tall pole, far above the patient's arm (about one metre above the arm); in the transparent drip chamber below the bag, many drops are falling quickly (several drops visible in the air at once). Panel 2: the same type of IV bag with the same amount of liquid hangs only slightly above the patient's arm (just a little higher than the bed); in its drip chamber only a single slow drop is visible. Same tubing in both. A nurse stands in panel 2 looking at the drip. No text, no numbers.""",["1. hasta","2. hasta"])
 q("neden_sonuc","görselli","zor",

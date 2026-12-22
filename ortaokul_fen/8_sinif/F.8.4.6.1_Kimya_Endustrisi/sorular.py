@@ -302,13 +302,18 @@ CIZ["P06"]=agac(["Kimya endüstrisi ham maddeleri kimyasal işlemlerle yeni ür�
  "Bor cevherini boraks gibi ürünlere dönüştürüp satmak ihracat gelirini artırır.",
  "Deterjan ve boya kimya endüstrisinin ürünleridir.",
  "TÜBİTAK, kâr amacıyla fabrika işleten özel bir şirkettir."])
-q("tanilayici_agac","görselli","zor",
-"Bir öğretmen, kimya endüstrisi konusunu bitirirken tanılayıcı dallanmış ağaç etkinliği hazırlıyor. İlk ifadeden başlayan öğrenci, ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadeleri doğru değerlendiren öğrenci ağaçta hangi çıkışa ulaşır?**",
-["3","4","1","2"],
-[None,"Bor cevherini işlemenin ihracat gelirini artırmadığını düşünen öğrenci son ifadeye Y der ve 4. çıkışa ulaşır.",
- "Ham petrolün tamamının yurt içinden karşılandığını düşünen öğrenci üst dala geçer; Petkim ifadesine D diyerek 1. çıkışa ulaşır.",
- "Ham petrolün tamamının yurt içinden karşılandığını düşünüp Petkim ifadesine de Y diyen öğrenci 2. çıkışa ulaşır."],
-"İlk ifade doğrudur; D okuyla \"Ülkemiz ham petrol ihtiyacının tamamını kendi kuyularından karşılar.\" ifadesine geçilir. Ham petrolün büyük bölümü ithal edildiği için bu ifade yanlıştır; Y okuyla bor ifadesine varılır. Bor cevheri işlenerek daha değerli ürünlere dönüştürüldüğünde ihracat geliri artar; ifade doğrudur ve D okuyla 3. çıkışa ulaşılır.","P06")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P06",kurgu="KG18",
+ k="Liman gezisinden dönen Yağız ile Sude, serviste aynı dallanmış ağacı çözüyor; Yağız 3. çıkışa, Sude 1. çıkışa ulaşıyor. Yollarının ayrıldığı ifadede kimin doğru karar verdiğini bir belgeyle göstermek istiyorlar.\n\n**Doğru karar veren kişi ve bunu gösterecek belge hangisidir?**",
+ s=["Yağız; ülkemizin yıllık ham petrol ithalat miktarı",
+ "Yağız; ülkemizin yıllık boraks satış geliri",
+ "Sude; ülkemizdeki petrol kuyularının haritası",
+ "Sude; Petkim'in kuruluş yılını gösteren belge"],
+ cel=[None,
+ "Boraks satışı, Yağız'ın yolundaki son ifadeyle ilgilidir; yolların ayrıldığı ham petrol ifadesini sınamaz.",
+ "Kuyuların bulunması ihtiyacın tamamının karşılandığını göstermez; ham petrolün büyük bölümü dışarıdan alınır.",
+ "Petkim ifadesi Sude'nin sonraki kutusudur; kuruluş yılı ham petrolün nereden geldiğini göstermez."],
+ coz="Yağız'ın yolu D, Y, D; Sude'nin yolu D, D, D'dir. \"Ülkemiz ham petrol ihtiyacının tamamını kendi kuyularından karşılar.\" ifadesinde ayrılmışlardır. Tamamı karşılansaydı ham petrol ithalatına gerek kalmazdı; ithalat miktarını gösteren belge bu ifadeyi çürütür. Y diyen Yağız doğru karar vermiştir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 9
 q("oncullu","öncüllü","orta",
 "Bir okulun bilim kulübü, kimya endüstrisine katkı sağlayan resmî kurumları araştırırken TÜBİTAK hakkında üç bilgi topluyor:\n\nI. Üniversitelerin ve şirketlerin bilimsel araştırma projelerine destek verir.\nII. Temel amacı fabrikalarda ürün üretip satarak kâr elde etmektir.\nIII. Öğrenciler için bilim olimpiyatları ve proje yarışmaları düzenler.\n\n**Kulübün topladığı bilgilerden hangileri doğrudur?**",

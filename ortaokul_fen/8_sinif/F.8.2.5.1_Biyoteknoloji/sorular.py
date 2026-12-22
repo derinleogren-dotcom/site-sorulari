@@ -236,15 +236,25 @@ q("model_benzetme","görselli","orta",
  "Kitabın tıpatıp aynısını çoğaltmak klonlamaya karşılık gelir."],
 "Modelde yemek kitabı canlının genetik yapısını, sayfalar genleri temsil eder. Gen tedavisinde hastalığa yol açan hatalı genin işlevi sağlam bir genle karşılanır; bu, hatalı tarif sayfasının çıkarılıp yerine doğrusunun konmasına benzer (4). 1. benzetme gen aktarımını, 2. benzetme ıslahı, 3. benzetme klonlamayı temsil eder.","P08")
 # 9
-CIZ["P09"]=agac(["Genetik mühendisliği, genlere doğrudan müdahale eder.","Islahta farklı türler arasında gen aktarılır.","Yoğurt yapımı bir genetik mühendisliği uygulamasıdır.",
-                 "Aşılama ıslahın bir türüdür.","Dolly, çekirdeği veren koyunun klonudur.","Peynir yapımı biyoteknolojidir.","Klonlanan canlı yumurtayı veren canlıya benzer."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Erdem Bey, biyoteknoloji konusunu değerlendirmek için sınıfa bir tanılayıcı dallanmış ağaç veriyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacaktır.\n\n**İfadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["3","4","1","7"],
-[None,"Dolly ile ilgili ifade yanlış sayılmıştır; Dolly, kalıtsal bilgiyi taşıyan çekirdeği veren koyunun klonudur.",
- "Islahta farklı türler arasında gen aktarıldığı sanılmıştır; bu gen aktarımının özelliğidir.",
- "İlk ifade yanlış sayılmıştır; genetik mühendisliği genlere doğrudan müdahale eder."],
-"İlk ifade doğrudur (D); öğrenci \"Islahta farklı türler arasında gen aktarılır.\" ifadesine gider ve bu yanlıştır (Y), çünkü ıslahta istenen bireyler seçilip çaprazlanır. Ardından \"Dolly, çekirdeği veren koyunun klonudur.\" ifadesine ulaşır; bu doğrudur (D) ve öğrenci 3. çıkışa varır. 4. çıkışı seçen öğrenci, klonun yumurtayı veren canlıya benzediği yanılgısını taşıyor olabilir.","P09")
+CIZ["P09"]=agac(["Genetik mühendisliği, genlere doğrudan müdahale eder.",
+ "Islahta farklı türler arasında gen aktarılır.",
+ "Yoğurt yapımı bir genetik mühendisliği uygulamasıdır.",
+ "DNA parmak izi, kişilerin belirlenmesinde kullanılır.",
+ "     ?     ",
+ "Peynir yapımı biyoteknolojidir.",
+ "Klonlanan canlı yumurtayı veren canlıya benzer."])
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P09",kurgu="KG9",
+ k="Gen bankasının ziyaretçi defterinde yarım kalmış bir ağaç etkinliği var; bir kutusu silinmiş. Defterin son sayfasındaki notta, hiç yanılmayan ziyaretçinin 4. çıkışa vardığı yazıyor.\n\n**Silinen kutuda aşağıdaki ifadelerden hangisi yazıyor olabilir?**",
+ s=["İnsülin üreten bakteri geliştirmek bir ıslah çalışmasıdır.",
+ "Gen aktarımıyla böceklere dayanıklı mısır elde edilebilir.",
+ "Gen tedavisi, hatalı genin etkisini gidermeyi amaçlar.",
+ "Klon canlı, çekirdeği veren canlıyla aynı genleri taşır."],
+ cel=[None,
+ "Gen aktarımıyla böceklere dayanıklı bitkiler geliştirilmiştir; ifade doğru olduğundan yol 3. çıkışa gider.",
+ "Gen tedavisinin amacı doğru anlatılmıştır; hiç yanılmayan ziyaretçi D okunu izlerdi.",
+ "Kalıtsal bilgiyi çekirdek taşır; doğru olan bu ifade ziyaretçiyi 4. çıkışa götürmez."],
+ coz="4. çıkışa D, Y, Y yoluyla varılır. Genetik mühendisliği genlere doğrudan müdahale eder (D); ıslahta farklı türler arasında gen aktarılmaz (Y). Silinen kutuda da Y denmiştir, yani ifade yanlıştır. Bakteriye insülin geni aktarmak ıslah değil gen aktarımıdır; yanlış olan ifade budur.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 10
 CIZ["P10"]=dy_tablo(["Biyoteknoloji, canlılardan yararlanarak insanlar için ürün ve hizmet üretilmesidir.","Islahta istenen sonuç genellikle tek bir kuşakta elde edilir.",
                      "Aşılamada kalemden gelişen dallar, kalemin alındığı bitkinin meyvesini verir.","Gen aktarımıyla bakterilere insan proteinleri ürettirilebilir.","Klonlamada iki canlının genleri karıştırılır."])

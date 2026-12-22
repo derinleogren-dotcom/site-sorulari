@@ -668,13 +668,19 @@ q("deney_tasarimi","uzun şıklı","orta",
 "Hipotez iki sıvının asitlik derecelerini karşılaştırır; bunun için sayısal bir ölçüm gerekir. Aynı pH metreyle eşit hacimdeki iki meyve suyunun pH değeri ölçülür; pH değeri küçük olan daha asidiktir. Turnusol kâğıdı yalnız asidik-bazik ayrımı yaptığı için B seçeneği bu karşılaştırmaya yetmez.",kurgu='KG11')
 # 48
 CIZ["P48"]=agac(["pH değeri 7'den büyük olan çözeltiler baziktir.","pH değeri küçüldükçe asitlik azalır.","Asidik bir çözeltiye su eklenirse pH değeri 7'yi aşabilir."])
-q("tanilayici_agac","görselli","orta",
-"Sınıf etkinliğinde Tülin, pH ile ilgili tanılayıcı dallanmış ağaçta ifadeleri I'den başlayarak doğru (D) ya da yanlış (Y) diye değerlendiriyor ve doğru çıkışa ulaşıyor.\n\n**Tülin hangi çıkışa ulaşmıştır?**",
-["2","3","4","8"],
-["2. çıkış D-D-Y yoludur; II'nin yanlış olduğu gözden kaçırılmıştır.",
- "3. çıkış D-Y-D yoludur; III'ün yanlış olduğu gözden kaçırılmıştır.",None,
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="orta",g="P48",kurgu="KG8",
+ k="Yüzme havuzunun bakım görevlisi Tülin, pH eğitiminin sonunda verilen ağaçta I. ifadeden başlıyor; doğru bulduğu ifadede D, yanlış bulduğunda Y dalından ilerliyor. Eğitmen, Tülin'in üç kararını da onaylıyor.\n\n**Tülin ağaçta hangi çıkışa ulaşmıştır?**",
+ s=["2",
+ "3",
+ "4",
+ "8"],
+ cel=["2. çıkış D-D-Y yoludur; II'nin yanlış olduğu gözden kaçırılmıştır.",
+ "3. çıkış D-Y-D yoludur; III'ün yanlış olduğu gözden kaçırılmıştır.",
+ None,
  "8. çıkış Y-Y-Y yoludur; I doğru bir ifadedir."],
-"I doğrudur: pH değeri 7'den büyük çözeltiler baziktir. II yanlıştır: pH değeri küçüldükçe asitlik artar. III yanlıştır: asidik bir çözelti seyreltildikçe pH 7'ye yaklaşır ama onu aşamaz. D-Y-Y yolu 4. çıkışa götürür.","P48",sira=True,dogru="4")
+ coz="I doğrudur: pH değeri 7'den büyük çözeltiler baziktir. II yanlıştır: pH değeri küçüldükçe asitlik artar. III yanlıştır: asidik bir çözelti seyreltildikçe pH 7'ye yaklaşır ama onu aşamaz. D-Y-Y yolu 4. çıkışa götürür.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="4"))
 # 49
 GEM["P49"]=("""Single panel: a hospital laboratory. A lab technician in a white coat holds a small test tube with a red blood sample next to a compact blood gas analyser machine whose screen is blank (no digits). In the background shelves with plain sample racks. No text, no numbers, no letters.""",["Sağlıklı insanda kan pH'si: 7,35 - 7,45","Hastanın kan pH'si: 7,25"])
 q("hata_bulma","görselli","orta",

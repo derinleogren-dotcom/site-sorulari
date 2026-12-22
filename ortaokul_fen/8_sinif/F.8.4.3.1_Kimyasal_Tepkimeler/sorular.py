@@ -268,15 +268,19 @@ q("dy","bağlam","kolay",
  "Tepkimede yeni maddeler oluşur ve bunların özellikleri girenlerinkinden farklıdır."],
 "Kimyasal tepkimede atomlar yeniden düzenlenir; türleri (D) ve sayıları korunur, atom sayısı artmaz (Y). Hiçbir madde girip çıkmadığı için ağzı kapalı kapta toplam kütle değişmez (D). Tepkimede yeni maddeler oluştuğu için ürünlerin özellikleri girenlerinkinden farklıdır (Y).",sira=True,dogru="D, Y, D, Y")
 # 11
-CIZ["P08"]=agac(["Bileşikler tepkimeyle oluşur.","Su bir elementtir.","Tepkimede atomlar yok olur.",
-  "Kapalı kapta tepkimede kütle korunur.","Karbondioksit bir bileşiktir.","Bileşiğin özellikleri elementlerinkiyle aynıdır.","Su hidrojen ve oksijenden oluşur."])
-q("agac","görselli","orta",
-"Yusuf, tanılayıcı dallanmış ağaç etkinliğinde ilk kutudan başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendiriyor ve okları izliyor.\n\n**Yusuf bütün ifadeleri doğru değerlendirirse hangi çıkışa ulaşır?**",
-["1","3","4","6"],
-["\"Su bir elementtir.\" ifadesi doğru sayılmış ve D okuyla ilerlenmiştir; su bir bileşiktir.",None,
- "\"Karbondioksit bir bileşiktir.\" ifadesi yanlış sayılmıştır; karbondioksit karbon ve oksijenden oluşan bir bileşiktir.",
- "İlk ifade yanlış sayılmıştır; bileşikler kimyasal tepkimeyle oluşur."],
-"İlk ifade doğrudur (D) ve \"Su bir elementtir.\" kutusuna gidilir. Su, hidrojen ve oksijenden oluşan bir bileşik olduğu için bu ifade yanlıştır (Y); \"Karbondioksit bir bileşiktir.\" kutusuna geçilir. Bu ifade doğru olduğundan D okuyla 3 numaralı çıkışa ulaşılır. 1 numaralı çıkışa, suyu element sanan öğrenci varır.","P08",sira=True,dogru="3")
+CIZ["P08"]=sm_yanma()
+T.append(dict(tip="neden_sonuc",kalip="görselli",z="orta",g="P08",kurgu="KG6",
+ k="Bir kriminal laboratuvarda uzman Leman, ne olduğu bilinmeyen bir yakıtı tamamen yakıyor. Tepkimeye yalnız bu yakıt ile havadaki oksijen giriyor. Leman, tepkimeye giren oksijenin ve çıkan ürünlerin bütün taneciklerini modelle çiziyor.\n\n**Modeldeki atomlara göre bilinmeyen maddenin yapısında hangi elementler vardır?**",
+ s=["Karbon ve hidrojen",
+ "Karbon, hidrojen ve oksijen",
+ "Hidrojen ve oksijen",
+ "Yalnız karbon"],
+ cel=[None,
+ "Ürünlerde görülen oksijen atomları maddeye de yazılmıştır; oysa 8 oksijen atomunun tamamı havadaki 4 oksijen molekülünden gelir.",
+ "Yalnız 2. ürüne bakılmıştır; karbondioksitteki karbon atomları da bilinmeyen maddeden gelmiştir.",
+ "Yalnız 1. ürüne bakılmıştır; sudaki hidrojen atomları havadaki oksijenden gelemez."],
+ coz="Kimyasal tepkimede atomların türü ve sayısı korunur. Ürünlerde 2 karbon, 8 hidrojen ve 4 + 4 = 8 oksijen atomu vardır. Havadan gelen 4 oksijen molekülünde de 8 oksijen atomu bulunur; ürünlerdeki oksijenin tamamı buradan gelir. Karbon ve hidrojen atomlarının kaynağı ise yalnız bilinmeyen madde olabilir. Madde karbon ve hidrojenden oluşur.",
+ islev="Öğrenci girenleri ve ürünlerdeki atom türlerini yalnız modelden alır."))
 # 12
 q("gorus_degerlendirme","bağlam","orta",
 "Hidrojen gazı yanıcı, oksijen gazı ise yanmayı destekleyen bir maddedir. Bu iki element tepkimeye girerek suyu oluşturur.\nAda: \"Su, hidrojen ve oksijenden oluştuğu için hem yanıcıdır hem yanmayı destekler.\"\nCan: \"Su, hidrojen ve oksijenden farklı özelliklere sahip yeni bir maddedir; bu yüzden yangın söndürmede kullanılabilir.\"\nEcem: \"Su, hidrojen ve oksijen gazlarının bir kapta karıştırılmasıyla kendiliğinden oluşur.\"\n\n**Hangi öğrencinin görüşü bilimsel olarak doğrudur?**",

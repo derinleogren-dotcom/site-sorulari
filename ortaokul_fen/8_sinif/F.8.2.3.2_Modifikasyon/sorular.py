@@ -315,13 +315,19 @@ CIZ["P12"]=agac(["Modifikasyon, genlerde değişiklik olmadan çevre etkisiyle o
                  "Modifikasyonlar yavrulara aktarılır.","Modifikasyonlar yalnız bitkilerde görülür.",
                  "Ortanca çiçeğinin rengi toprağın pH değerinden etkilenir.","Kraliçe arı ile işçi arının farkı beslenmeden kaynaklanır.",
                  "Bronzlaşma bir modifikasyondur.","Tek yumurta ikizlerinin genleri farklıdır."])
-t(tip="tanilayici_agac",kalip="görselli",z="zor",g="P12",
-k="Didem, modifikasyon konusundaki bilgilerini sınamak için hazırlanmış bir tanılayıcı ağaçta ilk ifadeden başlıyor. Her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip okları izleyerek ilerliyor ve bütün değerlendirmelerini doğru yapıyor.\n\n**Didem tanılayıcı ağaçta hangi çıkışa ulaşır?**",
-s=["3","1","4","5"],
-cel=[None,"1. çıkışa ulaşmak için \"Modifikasyonlar yavrulara aktarılır.\" ifadesini doğru saymak gerekir; bu ifade yanlıştır.",
-     "4. çıkış, kraliçe arı ve işçi arı farkının beslenmeden kaynaklandığını yanlış sayan öğrencinin ulaştığı çıkıştır.",
-     "5. çıkışa ulaşmak için ilk ifadeyi yanlış saymak gerekir; modifikasyon genler değişmeden çevre etkisiyle oluşur."],
-coz="İlk ifade doğrudur (D), bu yüzden \"Modifikasyonlar yavrulara aktarılır.\" ifadesine gelinir. Modifikasyonlar genleri değiştirmediği için aktarılmaz; bu ifade yanlıştır (Y). Ardından \"Kraliçe arı ile işçi arının farkı beslenmeden kaynaklanır.\" ifadesine gelinir; bu ifade doğrudur (D). Didem 3. çıkışa ulaşır.")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P12",kurgu="KG5",
+ k="Plajda çalışan bir cankurtaran, \"Yıllardır güneşte esmerleştim; bebeğim de benim gibi bronz doğar.\" diyor. Cankurtaran, modifikasyonun tanımını ve çiçeklerin toprağa göre renk değiştirmesini doğru biliyor.\n\n**Cankurtaran, tanılayıcı ağaçta bu düşünceyle ilerlerse hangi çıkışa ulaşır?**",
+ s=["1",
+ "2",
+ "3",
+ "8"],
+ cel=[None,
+ "Çevrenin ortancaya etkisini bilmediği sanılmıştır; oysa bu bilgisinin doğru olduğu verilmiştir.",
+ "Cankurtaranın sözü değerlendirmeye katılmamış, aktarılma ifadesi bilimsel doğruya göre Y sayılmıştır.",
+ "Yanlış düşüncenin tanımla ilgili olduğu sanılıp ilk ifadede Y oku izlenmiştir."],
+ coz="Cankurtaran tanımı bildiği için ilk ifadeye D der. Bronzlaşmasının bebeğine geçeceğini düşündüğünden \"Modifikasyonlar yavrulara aktarılır.\" ifadesine de D der. Ortancanın renginin topraktan etkilendiğini bilir, yine D der ve 1. çıkışa ulaşır. Modifikasyonda genler değişmediği için bronzlaşma yavruya geçmez; doğru yol 3. çıkıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1"))
 # 17
 GEM["P13"]=("""Two panels side by side in a zoo. Panel 1: a group of three flamingos standing in a shallow pond, with bright PINK-ORANGE feathers. Panel 2: the same kind of flamingos a year later in another enclosure, with very PALE, almost WHITE feathers; next to them is a feeding trough with plain grain pellets. Same species, same body shape and size in both panels. No people, no text, no numbers.""",["1. fotoğraf","2. fotoğraf"])
 t(tip="neden_sonuc",kalip="görselli",z="orta",g="P13",

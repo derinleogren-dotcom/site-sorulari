@@ -348,13 +348,18 @@ CIZ["P15"]=agac(["Melez döl bir bitkinin gametlerinin hepsi aynı geni taşır.
   "Ss × ss çaprazlamasında yavruların yarısı yeşil tohumlu olabilir.","Saf döl yeşil tohumlu bir bezelyenin genotipi ss'dir.",
   "Sarı tohumlu iki bezelyeden yeşil tohumlu yavru oluşamaz.","Ss genotipli bir bezelye sarı tohumludur.",
   "Fenotip, bir canlının gözlenebilen özelliğidir.","Genotip, bitkinin tohum renginin görünüşüdür."])
-t(tip="tanilayici_agac",kalip="görselli",z="zor",g="P15",
-k="Yavuz Öğretmen, çaprazlama konusunu bitirdikten sonra tahtaya bir tanılayıcı dallanmış ağaç çiziyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacak. Sarı tohum geni (S), yeşil tohum genine (s) baskındır.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci ağacın hangi çıkışına ulaşır?**",
-s=["5","4","6","3"],
-cel=[None,"Bu çıkışa ilk ifadeyi doğru sayıp ardından iki doğru ifadeyi (Ss × ss ve Ss genotipli bezelyeyle ilgili) yanlış değerlendiren öğrenci ulaşır.",
-     "Yol doğru başlamıştır ama \"Fenotip gözlenebilen özelliktir.\" ifadesi yanlış sayılmıştır; bu ifade doğrudur.",
-     "İlk ifade doğru sanılmış ve \"Ss × ss\" ifadesi yanlış sayılmıştır; melez bitkinin gametlerinin yarısı S, yarısı s taşır."],
-coz="İlk ifade yanlıştır: melez (Ss) bitkinin gametlerinin yarısı S, yarısı s taşır; Y oku izlenir. Sonraki ifade \"Saf döl yeşil tohumlu bezelyenin genotipi ss'dir.\" doğrudur; D oku izlenir. Ardından gelen \"Fenotip, bir canlının gözlenebilen özelliğidir.\" ifadesi de doğrudur ve öğrenci 5. çıkışa ulaşır. 6. çıkış en güçlü çeldiricidir; fenotip tanımını genotiple karıştıran öğrenci oraya gider.")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P15",kurgu="KG8",
+ k="Tohum firmasının işe alım sınavında adaylar ekrandaki ağaçta ilerliyor; ifadeye \"doğru\" diyen D, \"yanlış\" diyen Y okuna geçiyor. Firmanın bezelyelerinde sarı tohum geni (S), yeşil tohum genine (s) baskındır.\n\n**Sınavdan tam puan alan aday ağacın hangi çıkışına ulaşmıştır?**",
+ s=["5",
+ "4",
+ "6",
+ "3"],
+ cel=[None,
+ "Bu çıkışa ilk ifadeyi doğru sayıp ardından iki doğru ifadeyi (Ss × ss ve Ss genotipli bezelyeyle ilgili) yanlış değerlendiren öğrenci ulaşır.",
+ "Yol doğru başlamıştır ama \"Fenotip gözlenebilen özelliktir.\" ifadesi yanlış sayılmıştır; bu ifade doğrudur.",
+ "İlk ifade doğru sanılmış ve \"Ss × ss\" ifadesi yanlış sayılmıştır; melez bitkinin gametlerinin yarısı S, yarısı s taşır."],
+ coz="İlk ifade yanlıştır: melez (Ss) bitkinin gametlerinin yarısı S, yarısı s taşır; Y oku izlenir. Sonraki ifade \"Saf döl yeşil tohumlu bezelyenin genotipi ss'dir.\" doğrudur; D oku izlenir. Ardından gelen \"Fenotip, bir canlının gözlenebilen özelliğidir.\" ifadesi de doğrudur ve öğrenci 5. çıkışa ulaşır. 6. çıkış en güçlü çeldiricidir; fenotip tanımını genotiple karıştıran öğrenci oraya gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 18
 GEM["P16"]=("""One panel, top view of a light wooden tray on a laboratory bench. On the tray lie four opened green pea pods side by side, each pod split open along its seam so that all seeds inside are clearly visible. Every seed in every pod is round, smooth and the same bright YELLOW colour; pod 1 has 6 seeds, pod 2 has 7 seeds, pod 3 has 6 seeds, pod 4 has 5 seeds. There are absolutely no green seeds. Beside the tray: a small glass petri dish and a pair of tweezers. No people, no text, no numbers.""",[])
 t(tip="varsayim",kalip="görselli",z="zor",g="P16",

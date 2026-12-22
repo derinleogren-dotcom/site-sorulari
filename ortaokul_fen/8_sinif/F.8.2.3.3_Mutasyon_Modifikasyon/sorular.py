@@ -366,15 +366,25 @@ q("gorus_degerlendirme","görselli","kolay",
  "Zehra albinizmi bronzlaşma gibi bir modifikasyon sanmıştır."],
 "Albinizm, renk maddesi üretimini sağlayan bir gendeki değişiklikten, yani mutasyondan kaynaklanır; kalıtsaldır (Emir doğru) ve ortam koşullarıyla değişmez (Tolga doğru). Zehra'nın yorumu, mutasyonla oluşan bir özelliğin çevre etkisiyle geri döneceği yanılgısına dayanır; albino bir kişi güneşte bronzlaşamaz, aksine güneş yanığı riski yüksektir.","P18")
 # 19
-CIZ["P19"]=agac(["Mutasyonlar DNA'da oluşan değişikliklerdir.","Modifikasyonlar yavrulara aktarılır.","Bronzlaşma DNA'yı değiştirir.",
-                 "Ortancanın rengi topraktan etkilenmez.","Deri hücresindeki mutasyon yavruya geçmez.","Albinizm bir modifikasyondur.","Mutasyonlar yalnız radyasyonla oluşur."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Gülay Hanım, mutasyon ve modifikasyon konusunun sonunda öğrencilerine bir tanılayıcı dallanmış ağaç veriyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacaktır.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["3","2","4","6"],
-[None,"\"Modifikasyonlar yavrulara aktarılır.\" ifadesi doğru sayılıp ortanca ifadesinde Y seçilmiştir; oysa modifikasyonlar kalıtsal değildir.",
- "Son ifade yanlış değerlendirilmiştir: vücut hücresinde oluşan mutasyon üreme hücrelerine geçmediği için yavruya aktarılmaz; ifade doğrudur.",
- "İlk ifade yanlış, bronzlaşma ifadesi doğru sayılmıştır; mutasyonlar DNA'da oluşan değişikliklerdir, bronzlaşma ise DNA'yı değiştirmez."],
-"İlk ifade doğrudur (D), öğrenci \"Modifikasyonlar yavrulara aktarılır.\" ifadesine gider; bu yanlıştır (Y). Sonra \"Deri hücresindeki mutasyon yavruya geçmez.\" ifadesine ulaşır; vücut hücresindeki mutasyon üreme hücresine aktarılmadığı için bu doğrudur (D) ve öğrenci 3. çıkışa varır. 4. çıkışı seçen öğrenci her mutasyonun kalıtsal olduğu yanılgısına düşmüştür.","P19")
+CIZ["P19"]=agac(["Mutasyonlar DNA'da oluşan değişikliklerdir.",
+ "     ?     ",
+ "Bronzlaşma DNA'yı değiştirir.",
+ "Ortancanın rengi topraktan etkilenmez.",
+ "Deri hücresindeki mutasyon yavruya geçmez.",
+ "Albinizm bir modifikasyondur.",
+ "Mutasyonlar yalnız radyasyonla oluşur."])
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P19",kurgu="KG9",
+ k="Dijital oyun hazırlayan Alya, tanılayıcı ağacının ikinci basamağındaki bir kutuyu boş bırakmış. Bilgileri tam olan oyuncunun 2. çıkışta altın yıldız kazanmasını planlıyor.\n\n**Alya'nın planına uyan ifade hangisidir?**",
+ s=["Bazı mutasyonlar canlıya yarar sağlayabilir.",
+ "Modifikasyonda genlerin yapısı değişir.",
+ "Vücut hücresindeki her mutasyon yavruya geçer.",
+ "Çuha çiçeğinin sıcaklıkla renk değiştirmesi mutasyondur."],
+ cel=[None,
+ "Modifikasyonda yalnız genlerin işleyişi değişir; bu yanlış ifade oyuncuyu Y okuyla 3 ve 4. çıkışların koluna götürür.",
+ "Yalnız üreme hücrelerindeki mutasyonlar yavruya geçebilir; ifade yanlış olduğundan oyuncu üst kola geçemez.",
+ "Çuha çiçeğindeki değişim modifikasyondur; ifade yanlış olduğundan 2. çıkışın yolu kapanır."],
+ coz="2. çıkışa ulaşmak için ilk kutuda D, boş kutuda D, ortanca kutusunda Y denmelidir. Mutasyonlar DNA'da oluşur; ortancanın rengi topraktan etkilendiği için üçüncü karar da doğrudur. Boş kutuya doğru bir ifade gelmelidir. Mutasyonların bir bölümü zararlı, bir bölümü yararlı olabilir; doğru olan tek ifade budur.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 20
 CIZ["P20"]=cubuk2(["Verimsiz toprak","Orta verimli toprak","Verimli toprak"],[[60,80,95],[120,160,190]],["X çeşidi","Y çeşidi"],"Ortalama bitki boyu (cm)",ylim=(0,215),leg="upper left")
 q("veri_yorumlama","grafikli","zor",

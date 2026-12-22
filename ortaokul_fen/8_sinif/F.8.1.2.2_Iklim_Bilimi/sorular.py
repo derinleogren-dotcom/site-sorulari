@@ -192,16 +192,20 @@ q("dy_dizisi","D-Y","orta",
  "Buz karotlarındaki kabarcıklar buzun oluştuğu dönemin havasını saklar; 3. ifade doğrudur."],
 "İklim bilimi bir bilim dalıdır (D). İklim küresel bir konu olduğu için iklim bilimciler farklı ülkelerin verilerini birlikte kullanır (Y). Buz karotlarındaki kabarcıklar geçmiş atmosferin örnekleridir (D). Ertesi günün hava tahmini meteoroloğun işidir (Y). İklim modelleri süper bilgisayarlarla çalıştırılır (D).")
 # 13
-CIZ["P09"]=agac(["İklim bilimine klimatoloji de denir.","İklim bilimci, uzun yıllara ait verileri inceler.","Meteorolog ile klimatolog aynı işi yapar.",
-                 "İklim bilimciler yalnız bugünkü ölçümleri kullanır.","Ağaç halkaları geçmiş iklim hakkında bilgi verir.",
-                 "Klimatolog, hafta sonu için yağmur uyarısı yayımlar.","Buz karotları yalnız bugünkü havayı gösterir."])
-q("dallanmis_agac","görselli","zor",
-"Bir fen öğretmeni, iklim bilimiyle ilgili bir dallanmış ağaç etkinliği hazırlıyor. Öğrenciler ilk ifadeden başlıyor; ifadeyi doğru bulurlarsa D, yanlış bulurlarsa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["2","1","3","4"],
-[None,"İklim bilimcilerin yalnız bugünkü ölçümleri kullandığını sanan öğrenci üçüncü kutuda D'yi seçer ve 1. çıkışa ulaşır.",
- "İklim bilimcinin uzun yıllık verileri incelediğini bilmeyen öğrenci ikinci kutuda Y'yi seçer; ağaç halkalarını doğru değerlendirirse 3. çıkışa ulaşır.",
- "İkinci kutuda Y'yi seçen ve ağaç halkalarının geçmiş iklim hakkında bilgi vermediğini sanan öğrenci 4. çıkışa ulaşır."],
-"İlk ifade doğrudur (D): iklim biliminin diğer adı klimatolojidir. D oku \"İklim bilimci, uzun yıllara ait verileri inceler.\" ifadesine gider; bu da doğrudur (D). Sonraki \"İklim bilimciler yalnız bugünkü ölçümleri kullanır.\" ifadesi yanlıştır; çünkü iklim bilimciler geçmiş yıllara ait kayıtları ve doğal kanıtları da kullanır. Y oku 2. çıkışa ulaşır.","P09",sira=True,dogru="2")
+CIZ["P09"]=sm_tablo(["Aday","Geçen yıl yaptığı iş","Kullandığı kayıt"],[["K","Kıyı kentleri için fırtına uyarısı yayımladı.","Son 6 saatin radar görüntüleri"],["L","Göl çevresinde yağışın yüzyıllar içindeki değişimini inceledi.","60 yıllık yağış ölçümleri ve göl tabanı çamuru"],["M","Bölgedeki depremlerin sıklığını araştırdı.","60 yıllık sarsıntı kayıtları"],["N","Havaalanı için iniş saatlerindeki sisi tahmin etti.","Bugünkü nem ve sıcaklık ölçümleri"]],[1,3.6,3.2],gen=(6.4,3.2))
+T.append(dict(tip="karar_tercih",kalip="tablolu",z="zor",g="P09",kurgu="KG8",
+ k="Bir araştırma enstitüsü iş ilanı veriyor: \"Bölgemizin yağış düzeninin uzun dönemde nasıl değiştiğini ortaya çıkaracak, ölçüm yapılmayan eski dönemleri de doğadaki izlerden inceleyecek bir uzman aranıyor.\" İlana dört kişi başvuruyor.\n\n**İlandaki işe en uygun aday hangisidir?**",
+ s=["K",
+ "L",
+ "M",
+ "N"],
+ cel=["Fırtına uyarısı kısa süreli hava olaylarıyla ilgilidir; bu iş meteorologların görevidir.",
+ None,
+ "Kayıtların 60 yıllık olması yeterli görülmüştür; oysa sarsıntılar iklimin değil deprem biliminin konusudur.",
+ "Sis tahmini bugünkü ölçümlerle yapılır; uzun dönemdeki yağış düzeni hakkında bilgi vermez."],
+ coz="İlandaki iş uzun dönemli yağış düzenini ve ölçüm öncesi dönemleri incelemeyi gerektirir; bu, iklim bilimcinin (klimatoloğun) işidir. L adayı hem 60 yıllık yağış ölçümlerini hem de göl tabanındaki çamurda kalan izleri kullanmıştır. K ve N kısa süreli hava olaylarıyla, M ise depremlerle çalışmıştır.",
+ islev="Öğrenci adayların işlerini ve kullandıkları kayıtları yalnız tablodan alır.",
+ sira=True,dogru="L"))
 # 14
 q("onculu","öncüllü","kolay",
 "Selin'in evindeki duvar takviminde \"21 Mart'ta kar yağacak.\" gibi, neye dayandığı yazılmayan sözler var. Selin, klimatolojinin bu sözlerden farklı olarak bir bilim dalı sayılmasını sağlayan özellikleri araştırıp not alıyor.\n\nI. Sonuçlarını ölçümlere ve doğal kanıtlara dayandırması\nII. Yeni kanıtlar bulunduğunda açıklamalarını gözden geçirmesi\nIII. Gelecekteki her günün havasını önceden kesin olarak bildirmesi\n\n**Selin'in notlarından hangileri klimatolojinin bir bilim dalı olduğunu gösterir?**",

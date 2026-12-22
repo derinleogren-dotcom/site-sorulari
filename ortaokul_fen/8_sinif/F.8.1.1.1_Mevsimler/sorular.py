@@ -325,13 +325,18 @@ CIZ["P15"]=agac(["21 Aralık'ta Türkiye'de yılın en uzun gecesi yaşanır.",
                  "21 Aralık'ta güneş ışınları Yengeç Dönencesi'ne dik gelir.","21 Aralık'ta Kuzey Kutup Dairesi'nde 24 saat gündüz yaşanır.",
                  "Eksen eğikliği olmasaydı mevsimler belirginleşirdi.","23 Eylül'de Ekvator'da öğle vakti gölge oluşmaz.",
                  "Mevsimler, Dünya'nın Güneş'e uzaklığıyla oluşur.","Ekvator'da gece ile gündüz yıl boyunca eşittir."])
-q("dallanmis_agac","görselli","zor",
-"Bir yarışmada öğrenciler ilk kutudaki ifadeden başlıyor. İfadeyi doğru bulan D okunu, yanlış bulan Y okunu izleyerek ilerliyor ve bir çıkışa ulaşıyor.\n\n**Bütün ifadeleri doğru değerlendiren yarışmacı dallanmış ağaçta hangi çıkışa ulaşır?**",
-["3","2","4","8"],
-[None,"21 Aralık'ta ışınların Yengeç Dönencesi'ne dik geldiğini sanan öğrenci ikinci kutuda D okunu izler; eksen eğikliğiyle ilgili ifadeye doğru olarak Y deyip 2. çıkışa ulaşır.",
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P15",kurgu="KG8",
+ k="Kutup araştırma gemisinin eğlence gecesinde ekip üyeleri, duvara yansıtılan şemada ilk kutudan başlayıp doğru buldukları ifadede D, yanlış buldukları ifadede Y okunu izliyor.\n\n**Hiçbir ifadede yanılmayan ekip üyesi şemada hangi çıkışa varır?**",
+ s=["3",
+ "2",
+ "4",
+ "8"],
+ cel=[None,
+ "21 Aralık'ta ışınların Yengeç Dönencesi'ne dik geldiğini sanan öğrenci ikinci kutuda D okunu izler; eksen eğikliğiyle ilgili ifadeye doğru olarak Y deyip 2. çıkışa ulaşır.",
  "23 Eylül'de Ekvator'da gölge oluşacağını sanan öğrenci son kutuda Y'yi seçer ve 4. çıkışa ulaşır.",
  "İlk ifadeye Y diyen ve Ekvator'da gece ile gündüzün eşit olduğunu da yanlış sanan öğrenci 8. çıkışa ulaşır."],
-"İlk ifade doğrudur (D): 21 Aralık'ta Kuzey Yarım Küre'de, dolayısıyla Türkiye'de yılın en uzun gecesi yaşanır. D oku \"21 Aralık'ta güneş ışınları Yengeç Dönencesi'ne dik gelir.\" kutusuna gider; bu tarihte ışınlar Oğlak Dönencesi'ne dik geldiği için ifade yanlıştır (Y). Y oku \"23 Eylül'de Ekvator'da öğle vakti gölge oluşmaz.\" kutusuna ulaşır; ışınlar o gün Ekvator'a dik geldiği için bu ifade doğrudur ve D oku 3. çıkışa çıkar. 2. çıkış, ışınların dik geldiği dönenceyi karıştıran öğrencinin ulaştığı en güçlü çeldiricidir.","P15")
+ coz="İlk ifade doğrudur (D): 21 Aralık'ta Kuzey Yarım Küre'de, dolayısıyla Türkiye'de yılın en uzun gecesi yaşanır. D oku \"21 Aralık'ta güneş ışınları Yengeç Dönencesi'ne dik gelir.\" kutusuna gider; bu tarihte ışınlar Oğlak Dönencesi'ne dik geldiği için ifade yanlıştır (Y). Y oku \"23 Eylül'de Ekvator'da öğle vakti gölge oluşmaz.\" kutusuna ulaşır; ışınlar o gün Ekvator'a dik geldiği için bu ifade doğrudur ve D oku 3. çıkışa çıkar. 2. çıkış, ışınların dik geldiği dönenceyi karıştıran öğrencinin ulaştığı en güçlü çeldiricidir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 19
 q("neden_sonuc","bağlam","kolay",
 "Norveç'in kuzeyinde, Kuzey Kutup Dairesi'nin içindeki bir kasabayı Haziran sonunda ziyaret eden bir gezgin, gece yarısı bile Güneş'in ufkun üzerinde olduğunu görüyor.\n\n**Gezginin gözlemlediği durumun nedeni aşağıdakilerden hangisidir?**",
