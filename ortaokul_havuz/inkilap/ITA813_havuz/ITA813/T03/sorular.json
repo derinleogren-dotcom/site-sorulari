@@ -16,13 +16,38 @@
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "olay kartları",
-    "tarif": "I–V beş olay kartı.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "basliklar": [
+      "Kart",
+      "Gelişme"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "II. Meşrutiyet ilan edildi."
+      ],
+      [
+       "II",
+       "Vatan ve Hürriyet Cemiyeti kuruldu."
+      ],
+      [
+       "III",
+       "Balkan Savaşları'nda Selanik kaybedildi."
+      ],
+      [
+       "IV",
+       "Mustafa Kemal Harp Akademisinden mezun oldu."
+      ],
+      [
+       "V",
+       "31 Mart Olayı yaşandı."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "kok": "Okul koridorundaki \"Atatürk'ün Gençlik Yılları\" panosuna asılacak beş olay kartı, panoyu hazırlayan öğrencilerin elinde karışmıştır. Kartlarda Mustafa Kemal'in fikir hayatını etkileyen gelişmeler yazılıdır.\n\n<b>Kartların panoya en eskiden en yeniye doğru asılması için doğru dizilim hangisidir?</b>",
    "secenekler": [
@@ -33,64 +58,101 @@
    ],
    "cevap": "B",
    "ilke": "1905 mezuniyet → 1906 cemiyet → 1908 Meşrutiyet → 1909 31 Mart → 1912 Selanik'in kaybı.",
-   "veri": "IV-II-I-V-III.",
-   "sonuc": "Cevap B.",
+   "veri": "Mezuniyet (IV, 1905) → cemiyet (II, 1906) → Meşrutiyet (I, 1908) → 31 Mart (V, 1909) → Selanik'in kaybı (III, 1912).",
+   "sonuc": "IV - II - I - V - III. Cevap B.",
    "celdiriciler": {
-    "A": "Mezuniyet cemiyetten öncedir.",
-    "C": "31 Mart, Meşrutiyet'ten sonradır.",
-    "D": "Cemiyet, Meşrutiyet'ten öncedir."
+    "A": "Cemiyetin öğrencilik yıllarında kurulduğunu sanır; Şam'a mezun olduktan sonra atanmıştır.",
+    "C": "Meşrutiyet'i 31 Mart Olayı'nın sonucu sanır; ayaklanma, ilan edilmiş meşrutiyete karşıdır.",
+    "D": "Cemiyetin Meşrutiyet'ten sonra kurulduğunu düşünür; amacı Meşrutiyet'i yeniden ilan ettirmekti."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 1,
-   "gorsel": "gorseller/1.svg",
+   "gorsel": "gorseller/T03_01_g2.svg",
    "mantik": "K7",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA813_T03_01"
+   "kurgu": "KG17",
+   "gorsel_islev": "Öğrenci sıralayacağı gelişmeleri yalnız tablodan alır.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "benzer kart sahnesi tabloya çevrildi",
+   "yama": "17f5b165"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "bilgi değerlendirme",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "D/Y ağacı",
-    "tarif": "Üç yargı, sekiz çıkış.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "basliklar": [
+      "Kişi",
+      "Yazdığı dil",
+      "Yaşadığı yıllar"
+     ],
+     "satirlar": [
+      [
+       "Montesquieu",
+       "Fransızca",
+       "1689-1755"
+      ],
+      [
+       "Rousseau",
+       "Fransızca",
+       "1712-1778"
+      ],
+      [
+       "Namık Kemal",
+       "Türkçe",
+       "1840-1888"
+      ],
+      [
+       "Ziya Gökalp",
+       "Türkçe",
+       "1876-1924"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Tarih öğretmeni, dersin sonunda görseldeki doğru-yanlış ağacını tahtaya yansıtmış ve öğrencilerden Y1'deki ifadeden başlayarak her kararlarına göre ilerlemelerini istemiştir.\n\n<b>Üç ifadeyi de doğru değerlendiren Ayşe hangi numaralı çıkışa varır?</b>",
+   "kok": "Bir öğrenci, Mustafa Kemal'in gençlik yıllarında etkilendiği kişilerden 1907'de <b>hayatta olan</b> ve eserlerini <b>Türkçe yazan</b> birini tanıtacaktır. Tabloda dört kişi yer almaktadır.\n\n<b>Tablodaki bilgilere göre bu iki koşulu hangi kişi sağlar?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "Montesquieu",
+    "Rousseau",
+    "Namık Kemal",
+    "Ziya Gökalp"
    ],
    "cevap": "D",
-   "ilke": "Han-ı Yağma eleştiri şiiridir; cemiyet meşrutiyeti istemiştir; Selanik Balkan Savaşları'nda kaybedilmiştir.",
-   "veri": "D → Y → Y.",
-   "sonuc": "Cevap D (4. çıkış).",
+   "ilke": "İki koşul birlikte aranırken yalnız birini sağlayanlar elenir.",
+   "veri": "Yaşam yılları 1907'yi içine alan tek kişi Ziya Gökalp'tir (1876-1924); eserleri de Türkçedir.",
+   "sonuc": "Ziya Gökalp. Cevap D.",
    "celdiriciler": {
-    "A": "Y2 ve Y3 doğru sanılmış.",
-    "B": "Y2 doğru sanılmış.",
-    "C": "Y3 doğru sanılmış."
+    "A": "İlk satırdaki kişiyi seçer; hem dil hem yaşam yılları koşula uymaz.",
+    "B": "1700'lerde yaşadığına ve Fransızca yazdığına dikkat etmez.",
+    "C": "Türkçe yazması yeterli gelir; 1888'de öldüğünü fark etmez."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 2,
-   "gorsel": "gorseller/2.svg",
+   "gorsel": "gorseller/T03_02_g2.svg",
    "mantik": "K12",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "kişi kartları",
+   "gorsel_islev": "Öğrenci yaşam yıllarını yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "doğru-yanlış ağacı kalıbı fazlaydı",
+   "yama": "17f5b165",
+   "duzeltme_kor": "kör çözüm notu üzerine düzeltildi"
   },
   {
    "kalip": "görselli",
@@ -117,21 +179,25 @@
    "cevap": "C",
    "ilke": "Vatan yahut Silistre → Namık Kemal; Haluk'un Defteri → Tevfik Fikret; Türkleşmek, İslamlaşmak, Muasırlaşmak → Ziya Gökalp; Türkçe Şiirler → Mehmet Emin Yurdakul.",
    "veri": "I-c, II-d, III-a, IV-b.",
-   "sonuc": "Cevap C.",
+   "sonuc": "I-c, II-d, III-a, IV-b. Cevap C.",
    "celdiriciler": {
-    "A": "Tevfik Fikret ile Ziya Gökalp ters.",
-    "B": "Namık Kemal ile Tevfik Fikret ters.",
-    "D": "Ziya Gökalp ile Mehmet Emin ters."
+    "A": "Haluk'un Defteri'ndeki öğütleri Gökalp'in millî fikirleri sanıp iki eseri değiştirir.",
+    "B": "Vatan yahut Silistre'yi Fikret'e, Haluk'un Defteri'ni Namık Kemal'e verir; dönemlerini karıştırır.",
+    "D": "“Türkçe” ve “Türkleşmek” sözcüklerinin benzerliğine takılıp son iki eseri değiştirir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 3,
    "gorsel": "gorseller/3.svg",
    "mantik": "K6",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler kısaydı",
+   "yama": "17f5b165"
   },
   {
    "kalip": "grafikli",
@@ -150,29 +216,33 @@
    },
    "kok": "Temsilî bir grafikte Osmanlı Devleti'nin Avrupa'daki topraklarının 1911 ve 1913 yıllarındaki durumu karşılaştırılmıştır. İki yıl arasındaki fark, Mustafa Kemal'in kişisel hayatını da doğrudan etkileyen bir kaybı göstermektedir.\n\n<b>Grafikteki toprak kaybına yol açan savaşlar ile bu kaybın Mustafa Kemal'e etkisi hangi seçenekte birlikte doğru verilmiştir?</b>",
    "secenekler": [
-    "Trablusgarp Savaşı — Selanik'in kaybedilmesi onu derinden etkiledi.",
-    "Balkan Savaşları — Doğduğu şehir Selanik'in kaybedilmesi onu derinden etkiledi.",
+    "Trablusgarp Savaşı — Doğduğu şehir Selanik'in kaybedilmesi onu derinden etkiledi.",
+    "Balkan Savaşları — Doğduğu şehir Selanik'in kaybı onu derinden etkiledi.",
     "Balkan Savaşları — Ailesi Şam'a göç etmek zorunda kaldı.",
     "Kırım Savaşı — Manastır'da okurken savaşa gönüllü katıldı."
    ],
    "cevap": "B",
    "ilke": "1912-1913 Balkan Savaşları'nda Rumeli'nin büyük kısmı ve Selanik kaybedilmiştir.",
    "veri": "1911 → 1913 büyük kayıp → Balkan Savaşları; Selanik.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Balkan Savaşları — Doğduğu şehir Selanik'in kaybedilmesi onu derinden etkiledi. Cevap B.",
    "celdiriciler": {
-    "A": "Trablusgarp Kuzey Afrika'dadır.",
-    "C": "Ailesi Şam'a göç etmemiştir.",
-    "D": "Kırım Savaşı 1853-1856'dır."
+    "A": "1911 yılını görünce Trablusgarp'ı seçer; grafik Avrupa'daki toprakları gösterir, Trablusgarp Afrika'dadır.",
+    "C": "Savaşı doğru bulur ama ailesinin yerini Mustafa Kemal'in Şam göreviyle karıştırır.",
+    "D": "Rumeli'deki her kaybı aynı savaşa bağlar; Kırım Savaşı 1853-1856'da yapılmıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 4,
    "gorsel": "gorseller/4.png",
    "mantik": "S1",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "61dd88ea"
   },
   {
    "kalip": "görselli",
@@ -198,22 +268,26 @@
    ],
    "cevap": "C",
    "ilke": "Mustafa Kemal 1905'te İstanbul'dan Şam'a atanmış, 1907'de Selanik'e tayin edilmiştir.",
-   "veri": "İstanbul → Şam → Selanik.",
-   "sonuc": "Cevap C.",
+   "veri": "Doğudaki şehir İstanbul, güneydoğudaki Şam, körfez kıyısındaki Selanik'tir. Çizgiler İstanbul → Şam (1905) ve Şam → Selanik (1907) yolculuklarını gösterir.",
+   "sonuc": "Harp Akademisinden sonra Şam'a atanması ve ardından Selanik'e tayin edilmesi. Cevap C.",
    "celdiriciler": {
-    "A": "Şam'a uzanan çizgiyi açıklamaz.",
-    "B": "Manastır'a giden çizgi yok; Şam'a uzanan çizgi var.",
-    "D": "Haritadaki çizgilerle ilgisiz."
+    "A": "Batıdaki iki halkayı Manastır ve İstanbul sayar; güneydoğuya uzanan çizgiyi açıklayamaz.",
+    "B": "Öğrencilik yolculuğunu hatırlar; haritadaki çizgi Balkanlardan Suriye'ye uzanmaktadır.",
+    "D": "Çocukluğundaki çiftlik yolculuğunu düşünür; bu kısa yol iki uzun çizgiyle uyuşmaz."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 5,
    "gorsel": "gorseller/5.png",
    "mantik": "K3",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler kısaydı",
+   "yama": "17f5b165"
   },
   {
    "kalip": "görselli",
@@ -230,32 +304,38 @@
     "durum": "cizildi",
     "cizen": "Claude (vektorkit karma)"
    },
-   "kok": "Balkan Savaşları'nın Mustafa Kemal'in fikir hayatına etkisini konuşan Zeynep, Can ve Defne (soldan sağa) görseldeki görüşleri dile getirmiştir.\n\n<b>Bu öğrencilerden hangilerinin görüşü tarihî gerçeklerle örtüşmektedir?</b>",
+   "kok": "Bir müzede sergilenen bu resmin etiketinde yalnızca “Rumeli yolları, 1912” yazmaktadır. O yıllarda Osmanlı aydınları, farklı milletleri ortak vatandaşlık bağıyla bir arada tutmayı amaçlayan Osmanlıcılığı yeniden tartışmaya başlamıştır.\n\n<b>Resimde görülen durum, bu tartışmayı hangi yönde etkilemiştir?</b>",
    "secenekler": [
-    "Yalnız Zeynep",
-    "Zeynep ve Can",
-    "Can ve Defne",
-    "Zeynep, Can ve Defne"
+    "Balkan milletlerinin ayrılması ve göçler, millî kimliğe dayalı düşünceleri güçlendirmiştir.",
+    "Ortak acı yaşayan milletler birbirine yaklaşmış, Osmanlıcılık en güçlü dönemine ulaşmıştır.",
+    "Göçler ekonomik nedenlerle yapıldığı için fikir tartışmaları bundan etkilenmemiştir.",
+    "Rumeli'ye yeni nüfus yerleştiği için bölgede Osmanlı yönetimi sağlamlaşmıştır."
    ],
-   "cevap": "B",
-   "ilke": "Balkan Savaşları'nda Selanik dahil Rumeli kaybedilmiş, Türkler göç etmek zorunda kalmıştır.",
-   "veri": "Defne yanlış: toprak kaybedilmiştir.",
-   "sonuc": "Cevap B.",
+   "cevap": "A",
+   "ilke": "Balkan Savaşları'nda Balkan milletleri Osmanlı'ya karşı birleşmiş, Rumeli'deki Türkler Anadolu'ya göç etmek zorunda kalmıştır.",
+   "veri": "Resimde eşyalarıyla yola çıkmış aileler vardır; yıl 1912'dir. Ortak vatandaşlık düşüncesi geçerliğini yitirirken Türkçülük güç kazanmıştır.",
+   "sonuc": "Balkan milletlerinin ayrılması ve göçler, millî kimliğe dayalı düşünceleri güçlendirmiştir. Cevap A.",
    "celdiriciler": {
-    "A": "Can'ın yorumu da doğrudur.",
-    "C": "Defne'nin yorumu yanlıştır.",
-    "D": "Defne'nin yorumu yanlıştır."
+    "B": "Acının birleştirdiğini varsayar; göçün nedeni bu milletlerin Osmanlı'ya karşı savaşmasıdır.",
+    "C": "Göçü iş arama yolculuğu sanır; etiketteki yıl savaş yılıdır.",
+    "D": "Kafilenin yönünü ters yorumlar; insanlar Rumeli'den ayrılmaktadır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 6,
-   "gorsel": "gorseller/6.png",
+   "gorsel": "gorseller/ITA813_T03_06_v2.jpg",
    "mantik": "K13",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA813_T03_06"
+   "kurgu": "KG17",
+   "baglam_alani": "göç yolu",
+   "gorsel_islev": "Öğrenci insanların zorunlu göç yolunda olduğunu yalnız resimden anlar.",
+   "gorsel_etiketleri": [],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "benzer sınıf sahnesi ve “hangi öğrenci” kalıbı fazlaydı",
+   "yama": "17f5b165"
   },
   {
    "kalip": "bağlam",
@@ -265,28 +345,32 @@
    "kok_tipi": "olumlu",
    "kok": "Mustafa Kemal, 1909'da İttihat ve Terakki Cemiyeti'nin Selanik'te yapılan kongresinde subayların siyasetle uğraşmayı bırakmaları gerektiğini savundu. Ona göre siyasete karışan subaylar ordunun disiplinini bozuyor ve orduyu zayıflatıyordu.\n\n<b>Kongrede dile getirdiği bu görüşle Mustafa Kemal'in ulaşmak istediği sonuç neydi?</b>",
    "secenekler": [
-    "Selanik'in başkent yapılması",
-    "Subayların siyasette daha fazla söz sahibi olması",
-    "İttihat ve Terakki Cemiyeti'nin kapatılması",
-    "Ordunun güçlü ve disiplinli kalarak asıl görevi olan vatan savunmasına odaklanması"
+    "Ülkenin siyasi kararlarını ordunun vermesi",
+    "Subayların cemiyet yönetiminde daha çok söz sahibi olması",
+    "Cemiyetin askerî okulların eğitimini üstlenmesi",
+    "Ordunun disiplinli kalıp vatan savunmasına yönelmesi"
    ],
    "cevap": "D",
-   "ilke": "Mustafa Kemal ordunun siyasetten uzak durarak görevine odaklanmasını istemiştir.",
-   "veri": "Siyaset → disiplin bozulur → ordu zayıflar.",
-   "sonuc": "Cevap D.",
+   "ilke": "Mustafa Kemal'e göre siyaset orduyu gruplara böler ve asıl görevinden uzaklaştırır.",
+   "veri": "Siyasete karışan subay → disiplin bozulur → ordu zayıflar. Siyaset ayrılırsa ordu asıl görevine odaklanır.",
+   "sonuc": "Ordunun disiplinli kalarak vatan savunmasına odaklanması. Cevap D.",
    "celdiriciler": {
-    "A": "İlgisiz.",
-    "B": "Tersi.",
-    "C": "Metinde yok."
+    "A": "“Ordu” ve “siyaset” sözcüklerini birleştirir; Mustafa Kemal ikisinin ayrılmasını savunmuştur.",
+    "B": "Kongrede konuşan bir subay olmasına bakar; görüşü bunun tersidir.",
+    "C": "Disiplin sorununa cemiyetin çözüm bulacağını düşünür; cemiyetin orduya karışması sorunun kendisidir."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 7,
    "mantik": "Tip3c",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "61dd88ea"
   },
   {
    "kalip": "öncüllü",
@@ -294,7 +378,7 @@
    "zorluk": "kolay",
    "uyaran": "metin",
    "kok_tipi": "öncüllü",
-   "kok": "Edebiyat ve tarih öğretmenlerinin ortak dersinde, Mehmet Emin Yurdakul'un şu dizeleri incelenmiştir:\n“Ben bir Türk'üm; dinim, cinsim uludur.\nSinem, özüm ateş ile doludur.”\n\nÖğretmenler, Mehmet Emin'in bu şiirleri halkın kolayca anlayabileceği sade bir Türkçeyle yazdığını, Mustafa Kemal'in de gençlik yıllarında bu şiirlerden etkilendiğini anlatmıştır.\n\n**Dizelerden ve öğretmenlerin anlattıklarından hareketle Mehmet Emin Yurdakul ile ilgili**\nI. Türk kimliğini öne çıkardığı,\nII. Sade bir dil kullandığı,\nIII. Ağır Arapça ve Farsça sözcüklerle yazmayı savunduğu\n\n<b>çıkarımlarından hangileri yapılabilir?</b>",
+   "kok": "Edebiyat ve tarih öğretmenlerinin ortak dersinde, Mehmet Emin Yurdakul'un şu dizeleri incelenmiştir:\n“Ben bir Türk'üm; dinim, cinsim uludur.\nSinem, özüm ateş ile doludur.”\n\nÖğretmenler, şairin bu şiirleri halkın kolayca anlayabileceği bir dille yazdığını, Mustafa Kemal'in de gençlik yıllarında bu şiirlerden etkilendiğini anlatmıştır.\n\n<b>Buna göre Mehmet Emin Yurdakul'un şiirleriyle ilgili</b>\nI. Türk kimliğini öne çıkarma\nII. Geniş halk kesimlerine seslenme\nIII. Osmanlıcılık düşüncesini savunma\n<b>özelliklerinden hangilerine ulaşılabilir?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız III",
@@ -302,63 +386,61 @@
     "II ve III"
    ],
    "cevap": "C",
-   "ilke": "Mehmet Emin Yurdakul millî ve sade Türkçe şiirin öncülerindendir.",
-   "veri": "I ✓ (Ben bir Türk'üm), II ✓ (sade Türkçe), III ✗.",
-   "sonuc": "Cevap C.",
+   "ilke": "Osmanlıcılık bütün toplulukları tek kimlikte toplamak ister; Türk kimliğini öne çıkarmak Türkçülüğe yakındır.",
+   "veri": "“Ben bir Türk'üm” I'i, halkın kolayca anlaması II'yi doğrular; dizelerde Osmanlı kimliği vurgusu yoktur.",
+   "sonuc": "I ve II. Cevap C.",
    "celdiriciler": {
-    "A": "II de ulaşılabilir.",
-    "B": "III metinle çelişir.",
-    "D": "III metinle çelişir."
+    "A": "Dizelerden kimlik vurgusunu bulur, öğretmenlerin dil hakkındaki açıklamasını kullanmaz.",
+    "B": "Osmanlı döneminde yazıldığı için şiiri Osmanlıcı sayar; dizeler Türk kimliğini öne çıkarır.",
+    "D": "Dil özelliğini bulur ama “Türk'üm” vurgusunun Osmanlıcılıkla uyuşmadığını kaçırır."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 8,
    "mantik": "K1",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "III. öncül kendini ele veriyordu",
+   "yama": "17f5b165"
   },
   {
    "kalip": "görselli",
    "beceri": "neden-sonuç",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "cizim": {
-    "tur": "harita",
-    "tarif": "Avrupa kara haritası; batıdaki halkadan güneydoğudaki iki halkaya oklar.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (vektorkit harita)"
-   },
-   "kok": "Ders kitabındaki haritada, Fransız İhtilali'yle yayılan fikirlerin Paris'ten Osmanlı Devleti'ne ulaşması oklarla gösterilmiştir. Öğretmen, \"Bu oklar gerçekte neyi temsil ediyor olabilir?\" diye sormuştur.\n\n<b>Oklarla gösterilen fikir akışının Osmanlı aydınlarına ulaşmasını sağlayan yollardan biri aşağıdakilerden hangisidir?</b>",
+   "kok": "Fransız İhtilali'yle yayılan fikirler, 19. yüzyılda Osmanlı aydınları arasında da konuşulmaya başlanmıştır. Öğretmen, “Paris'te doğan bu fikirler İstanbul'daki bir gence nasıl ulaşmış olabilir?” diye sormuştur.\n\n<b>Öğretmenin sorusuna verilebilecek doğru cevap aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Avrupa'da eğitim gören öğrencilerin ve çeviri kitapların bu fikirleri taşıması",
-    "Osmanlı Devleti'nin Fransa'yı fethetmesi",
-    "Fransa'nın Osmanlı Devleti'ne kapitülasyon vermesi",
-    "Fikirlerin yalnızca halk masallarıyla yayılması"
+    "Avrupa'da öğrenim gören gençlerin ve çevrilen eserlerin bu fikirleri taşıması",
+    "Osmanlı yönetiminin ihtilal fikirlerini okullarda zorunlu ders yapması",
+    "İhtilali yapanların Osmanlı ülkesinde yönetimi ele geçirmesi",
+    "Osmanlı aydınlarının ihtilal sırasında Paris'te mecliste görev yapması"
    ],
    "cevap": "A",
-   "ilke": "Yeni fikirler öğrenciler, çeviri kitaplar, gazeteler ve yabancı okullar aracılığıyla Osmanlı'ya ulaşmıştır.",
-   "veri": "Fikirlerin taşıyıcısı: insanlar ve yayınlar.",
-   "sonuc": "Cevap A.",
+   "ilke": "Fikirler insanlar ve yayınlar yoluyla taşınır: öğrenciler, elçiler, gazeteler, çeviriler.",
+   "veri": "Avrupa'da öğrenim gören gençler ve çevrilen eserler, Paris'te doğan fikirleri Osmanlı şehirlerine taşımıştır.",
+   "sonuc": "Avrupa'da öğrenim gören gençlerin ve çevrilen eserlerin bu fikirleri taşıması. Cevap A.",
    "celdiriciler": {
-    "B": "Böyle bir fetih yoktur.",
-    "C": "Kapitülasyonları Osmanlı vermiştir.",
-    "D": "Gerçekçi değil."
+    "B": "Fikirlerin devlet eliyle yayıldığını sanır; yönetim bu yayınları çoğu kez yasaklamıştır.",
+    "C": "Fikirlerin yayılmasını siyasi bir ele geçirme sanır; ihtilalciler Osmanlı ülkesinde yönetimi almamıştır.",
+    "D": "Paris'teki Osmanlı aydınlarını 1789'a taşır; onlar çok daha sonra gitmiştir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 9,
-   "gorsel": "gorseller/9.png",
    "mantik": "K2",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler saçmaydı",
+   "yama": "17f5b165"
   },
   {
    "kalip": "görselli",
@@ -385,22 +467,26 @@
    "cevap": "C",
    "ilke": "Cemiyet baskıcı yönetime karşı meşrutiyeti kurmak için gizli çalışmıştır.",
    "veri": "Gece, gizli toplantı → gizli örgüt; hürriyet → meşrutiyet.",
-   "sonuc": "Cevap C.",
+   "sonuc": "Amaç: Meşrutiyeti yeniden kurmak — Yöntem: Gizli örgütlenme. Cevap C.",
    "celdiriciler": {
-    "A": "Yöntem yanlış: gizli çalışmıştır.",
-    "B": "Amaç yanlış.",
-    "D": "İkisi de yanlış."
+    "A": "Amacı doğru bulur, resimdeki perdeli gece ortamının açık mitingle uyuşmadığını fark etmez.",
+    "B": "Gizliliği doğru bulur ama cemiyetin adındaki “hürriyet” sözcüğünün amacı gösterdiğini kaçırır.",
+    "D": "Cemiyeti saltanat yanlısı sanır, ortamı da herkese açık bir toplantı olarak yorumlar."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 10,
    "gorsel": "gorseller/10.png",
    "mantik": "K5",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA813_T03_10"
+   "gorsel_bekleyen": "ITA813_T03_10",
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler kısaydı",
+   "yama": "17f5b165"
   },
   {
    "kalip": "bağlam",
@@ -408,30 +494,34 @@
    "zorluk": "orta",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Bir tarihçi, 20. yüzyılın başında Osmanlı aydınlarının yönetime bakışını araştırmaktadır. Bunun için Tevfik Fikret'in 1901'de yazdığı ve dönemin haksız kazanç sağlayanlarını eleştirdiği Han-ı Yağma şiirini incelemiştir.\n\n<b>Tarihçinin araştırmasında bu şiiri hangi tür kaynak olarak değerlendirmesi gerekir?</b>",
+   "kok": "Bir tarihçi, 20. yüzyılın başında Osmanlı aydınlarının yönetime bakışını araştırmaktadır. Bunun için Tevfik Fikret'in 1902'de yazdığı ve İstanbul'un baskı altındaki hâlini anlattığı Sis şiirini incelemiştir.\n\n<b>Tarihçinin araştırmasında bu şiiri nasıl değerlendirmesi gerekir?</b>",
    "secenekler": [
-    "Araştırdığı dönemde üretilmiş birinci elden bir kaynak",
-    "Günümüzde yazılmış bir ders kitabı",
-    "Dönemden çok sonra yazılmış bir ansiklopedi maddesi",
-    "Dönemle ilgisi olmayan bir kaynak"
+    "Araştırdığı dönemde üretilmiş birinci elden bir kaynak olarak",
+    "Duygu içerdiği için tarih araştırmasında yeri olmayan bir metin olarak",
+    "Olaylardan sonra başka kaynaklara dayanılarak yazılmış bir eser olarak",
+    "Devletin görüşünü yansıtan resmî bir belge olarak"
    ],
    "cevap": "A",
-   "ilke": "İncelenen dönemde, o dönemi yaşayan biri tarafından üretilen eser birincil kaynaktır.",
-   "veri": "1901 şiir → dönemin kendi ürünü.",
-   "sonuc": "Cevap A.",
+   "ilke": "İncelenen dönemde, o dönemi yaşayan biri tarafından üretilen eser birinci elden kaynaktır.",
+   "veri": "Araştırılan dönem 20. yüzyılın başı, şiirin yazıldığı yıl 1902'dir; şair aynı dönemin aydınıdır.",
+   "sonuc": "Araştırdığı dönemde üretilmiş birinci elden bir kaynak olarak. Cevap A.",
    "celdiriciler": {
-    "B": "Şiir ders kitabı değildir.",
-    "C": "Dönemde yazılmıştır.",
-    "D": "Dönemle doğrudan ilgilidir."
+    "B": "Yalnız resmî belgenin kaynak olabileceğini sanır; şiir dönemin düşüncesini yansıtır.",
+    "C": "Birinci el ile ikinci el kaynağı karıştırır; Fikret o dönemi yaşamıştır.",
+    "D": "Dönemden kalan her metni resmî sayar; şiir yönetimi eleştirmektedir."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 11,
    "mantik": "H1",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Han-ı Yağma 1901 değil 1912 tarihlidir; Sis (1902) ile düzeltildi",
+   "yama": "17f5b165"
   },
   {
    "kalip": "uzun şıklı",
@@ -441,28 +531,32 @@
    "kok_tipi": "olumsuz",
    "kok": "Ziya Gökalp, Türk milletinin hem kendi kültürünü korumasını hem de çağdaş medeniyete ulaşmasını savunmuştur. Onun fikirleri Mustafa Kemal'i ve Cumhuriyet'in kuruluş yıllarını etkilemiştir.\n\n<b>Bir öğrenci Ziya Gökalp'in görüşlerini özetlerken aşağıdakilerden hangisini yazarsa <u>hata yapmış olur</u>?</b>",
    "secenekler": [
-    "Devletteki bütün milletlerin kendi kimliklerini bırakıp yalnızca tek bir Osmanlı kimliğinde birleşmesi gerektiği",
+    "Bütün milletlerin kendi kimliklerini bırakıp Osmanlı kimliğinde birleşmesi gerektiği",
     "Batı'nın bilim ve tekniğinin alınarak çağdaş medeniyet seviyesine ulaşılması gerektiği",
     "Dilde yabancı kuralların bırakılarak halkın anlayacağı sade bir Türkçenin kullanılması gerektiği",
     "Türk milletinin dilini, tarihini ve kültürünü araştırıp korumanın gerekli olduğu"
    ],
    "cevap": "A",
    "ilke": "Ziya Gökalp Türkçülük akımının öncüsüdür; D Osmanlıcılık düşüncesidir.",
-   "veri": "Türkleşmek, İslamlaşmak, Muasırlaşmak; D bu düşünceye uymaz.",
-   "sonuc": "Cevap A.",
+   "veri": "Batı'nın bilimi muasırlaşmak, sade Türkçe ve kültür araştırması Türkleşmek ilkesidir. Tek bir Osmanlı kimliğinde birleşme ise Osmanlıcılıktır.",
+   "sonuc": "Devletteki bütün milletlerin kendi kimliklerini bırakıp yalnızca tek bir Osmanlı kimliğinde birleşmesi gerektiği. Cevap A.",
    "celdiriciler": {
-    "B": "Muasırlaşmak.",
-    "C": "Dilde sadeleşme.",
-    "D": "Türkleşmek."
+    "B": "Batı'dan yararlanmayı Türkçülüğe aykırı sanır; bu, “muasırlaşmak” ilkesidir.",
+    "C": "Dilde sadeleşmenin yalnız Mehmet Emin'e ait olduğunu düşünür; Gökalp de bunu savunmuştur.",
+    "D": "Dil ve tarih araştırmasını Cumhuriyet'le başlatır; “Türkleşmek” ilkesi bunu daha önce savunmuştur."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 12,
    "mantik": "K4",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "61dd88ea"
   },
   {
    "kalip": "uzun şıklı",
@@ -470,30 +564,34 @@
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Mustafa Kemal, 1910 yılında Fransa'da yapılan büyük askerî tatbikatları izlemek üzere gönderildi. Avrupa ordularının eğitimini ve teknolojisini yakından inceledi, gözlemlerini not ederek dönüşünde raporlarla paylaştı.\n\n<b>Aşağıdaki öğrencilerden hangisi, Mustafa Kemal'in Fransa'daki tatbikatlarda izlediği yolu kendi hayatında uygulamıştır?</b>",
+   "kok": "Mustafa Kemal, 1910'da Fransa'daki büyük askerî tatbikatları izlemek üzere gönderilen heyette yer aldı. Avrupa ordularının eğitimini ve donanımını yakından inceledi, gördüklerini Osmanlı ordusunun durumuyla karşılaştırdı.\n\n<b>Aşağıdaki öğrencilerden hangisi Fransa'daki Mustafa Kemal'in izlediği yolu kullanmıştır?</b>",
    "secenekler": [
-    "Emre'nin, okulunun futbol takımına seçilmek için her gün yalnız başına antrenman yapması",
-    "Can'ın, hafta sonu arkadaşlarıyla sinemaya gidip izlediği filmi kimseyle konuşmadan unutması",
-    "Elif'in, okul gezisinde gördüğü müzede hiçbir şey not almadan yalnızca fotoğraf çekip eve dönmesi",
-    "Defne'nin, şehrindeki bilim fuarında başka okulların projelerini inceleyip notlar alması ve okulundaki bilim kulübüne bu gözlemleri sunması"
+    "Fuarda en çok beğenilen projeyi alıp kendi okulunda hiç değiştirmeden sergileyen Emre",
+    "Fuara gitmeden, arkadaşlarının anlattıklarına göre kulübün eksiklerini yazan Can",
+    "Fuardaki projeleri inceleyip hangisinin birinci olacağını tahmin eden Elif",
+    "Fuardaki projeleri inceleyip okulundaki bilim kulübünün eksikleriyle karşılaştıran Defne"
    ],
    "cevap": "D",
-   "ilke": "Başkalarının deneyimlerini yerinde gözlemleyip öğrendiklerini kendi kurumuna aktarmak.",
-   "veri": "Gözlem + not + paylaşım = Defne.",
-   "sonuc": "Cevap D.",
+   "ilke": "Yöntem iki adımdır: yerinde inceleme ve kendi kurumuyla karşılaştırma.",
+   "veri": "Emre yalnız kopyalar, Can yerinde görmez, Elif karşılaştırma yapmaz. Defne iki adımı da uygular.",
+   "sonuc": "Fuardaki projeleri inceleyip okulundaki bilim kulübünün eksikleriyle karşılaştıran Defne. Cevap D.",
    "celdiriciler": {
-    "A": "Gözlem ve aktarım yok.",
-    "B": "Gözlem ve paylaşım yok.",
-    "C": "Not ve paylaşım yok."
+    "A": "Dışarıdan yararlanmayı kopyalamak sayar; karşılaştırma ve değerlendirme yoktur.",
+    "B": "Eksik belirlemeyi yeterli bulur; yerinde gözlem yapılmamıştır.",
+    "C": "İncelemeyi görür; kendi kulübüyle karşılaştırma yapmadığını kaçırır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 13,
    "mantik": "Tip3k",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler saçmaydı, doğrulanamayan rapor bilgisi çıkarıldı",
+   "yama": "17f5b165"
   },
   {
    "kalip": "görselli",
@@ -519,23 +617,26 @@
    ],
    "cevap": "D",
    "ilke": "Cemiyet baskıcı yönetime karşı gizli kurulmuştur.",
-   "veri": "4 yanlış: gizli çalıştı.",
-   "sonuc": "Cevap D.",
+   "veri": "1, 2 ve 3 numaralı notlar kuruluş yeri, kurucu ve amaç bakımından doğrudur. 4 numaralı not yanlıştır; cemiyet padişahtan destek almamış, gizli çalışmıştır.",
+   "sonuc": "4. Cevap D.",
    "celdiriciler": {
-    "A": "Doğru bilgi.",
-    "B": "Doğru bilgi.",
-    "C": "Doğru bilgi."
+    "A": "Cemiyetin 1907'de Selanik'te kurulduğunu sanır; orada şube açılmıştır, kuruluş 1906 Şam'dır.",
+    "B": "Mustafa Kemal'in cemiyete sonradan katıldığını düşünür; bu bilgi İttihat ve Terakki için geçerlidir.",
+    "C": "Gizli cemiyetin amacını padişahı devirmek sanır; istenen meşrutiyetin yeniden ilanıdır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 14,
-   "gorsel": "gorseller/14.svg",
+   "gorsel": "gorseller/ITA813_T03_14.jpg",
    "mantik": "K10",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA813_T03_14"
+   "kurgu": "KG4",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler kısaydı",
+   "yama": "17f5b165"
   }
  ]
 }

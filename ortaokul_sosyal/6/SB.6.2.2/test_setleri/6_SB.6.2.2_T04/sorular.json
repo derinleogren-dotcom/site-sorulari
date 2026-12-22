@@ -15,7 +15,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + yorum",
-   "kok": "Bir coğrafya sunumunda dört numaralı panel art arda gösteriliyor; her panelde farklı bir yer var.\n\nSunumdaki panellerden hangisinde gösterilen yerde nüfusun en yoğun olması beklenir?",
+   "kok": "Bir coğrafya sunumunda dört numaralı panel art arda gösteriliyor; her panelde farklı bir yer var.\n\n<b>Sunumdaki panellerden hangisinde gösterilen yerde nüfusun en yoğun olması beklenir?</b>",
    "secenekler": [
     "2",
     "1",
@@ -51,7 +51,9 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -59,44 +61,86 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + harita",
-   "kok": "Nüfusun dağılışını renklerle gösteren bir haritada dört yer numaralanmış; 4 numaralı yer Gaziantep.\n\nHaritaya göre Gaziantep'in nüfus durumu ve bunun bir nedeni hangi seçenekte birlikte verilmiştir?",
+   "kalip": "tablolu + adil karşılaştırma",
+   "kok": "Bir araştırmacı, karayolunun bir ilçenin nüfusunu nasıl etkilediğini öğrenmek istemektedir. Bunun için karayolu dışındaki özellikleri aynı olan iki ilçeyi karşılaştıracaktır.\n\n<b>Araştırmacı hangi iki ilçeyi seçmelidir?</b>",
    "secenekler": [
-    "Seyrek · Kışların çok uzun sürmesi",
-    "Seyrek · Yükseltinin çok fazla olması",
-    "Yoğun · Sanayi ve ticaretin gelişmiş olması",
-    "Yoğun · Geniş ormanlarla kaplı olması"
+    "K ve L",
+    "K ve M",
+    "L ve M",
+    "L ve N"
    ],
-   "cevap": "C",
-   "ilke": "Sanayi ve ticaret nüfusun yoğunlaşmasını sağlar.",
+   "cevap": "A",
+   "ilke": "Bir etkeni incelemek için yalnız o etkenin farklı olduğu iki durum karşılaştırılır.",
    "veri": "",
-   "sonuc": "4 numaralı yer koyu kırmızı (yoğun) renktedir. Gaziantep'te sanayi ve ticaret gelişmiştir. Cevap C.",
+   "sonuc": "K ve L ilçelerinin arazisi düzdür ve ikisinde de fabrika vardır; yalnız karayolu farklıdır. Nüfus farkı böylece karayoluyla ilişkilendirilebilir. Cevap A.",
    "celdiriciler": {
-    "B": "4 numaralı yer yoğun nüfuslu alandadır.",
-    "D": "Gaziantep'te geniş ormanlar yoktur; ormanlar nüfusu çekmez.",
-    "A": "4 numaralı yer yoğun nüfuslu alandadır."
+    "B": "İkisinde de karayolu vardır; farklı olan arazi ve fabrikadır.",
+    "C": "Karayolu farklıdır ama arazi ve fabrika da değiştiği için etki ayrılamaz.",
+    "D": "İkisinde de karayolu yoktur; yalnız arazinin etkisi görülür."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip2b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T04_02.svg",
+   "gorsel": "gorseller/T04_02_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "harita",
-    "tarif": "Nüfus dağılışı (V03)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Dört ilçenin özellikleri",
+     "basliklar": [
+      "İlçe",
+      "Arazi",
+      "Fabrika",
+      "Karayolu"
+     ],
+     "satirlar": [
+      [
+       "K",
+       "Düz",
+       "Var",
+       "Var"
+      ],
+      [
+       "L",
+       "Düz",
+       "Var",
+       "Yok"
+      ],
+      [
+       "M",
+       "Dağlık",
+       "Yok",
+       "Var"
+      ],
+      [
+       "N",
+       "Dağlık",
+       "Var",
+       "Yok"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 2,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG11",
+   "baglam_alani": "ilçe araştırması",
+   "gorsel_islev": "Öğrenci ilçelerin özelliklerini yalnız tablodan karşılaştırır.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "orta",
@@ -105,7 +149,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + değerlendirme",
-   "kok": "Yağışlı bir günde bir köyün yanındaki yamaçta toprak kayıyor. Köyde yaşayanlar, zarar gören evlerin yerine yenilerini yapmak istiyor.\n\nKöylülerin yeni evlerini nereye yapması daha güvenli olur?",
+   "kok": "Yağışlı bir günde bir köyün yanındaki yamaçta toprak kayıyor. Köyde yaşayanlar, zarar gören evlerin yerine yenilerini yapmak istiyor.\n\n<b>Köylülerin yeni evlerini nereye yapması daha güvenli olur?</b>",
    "secenekler": [
     "Yağmur suyunun aktığı dere yatağının hemen içine",
     "Kayan yamacın hemen altındaki geniş ve düz alana",
@@ -141,7 +185,9 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -149,24 +195,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + çıkarım",
-   "kok": "Yaz tatilinde Ardahan'a giden Ece, dağların eteğindeki bir otlakta kurulmuş çadırı, çobanı ve hayvanları fotoğraflıyor.\n\nEce'nin fotoğrafladığı etkinlikle ilgili aşağıdakilerden hangisi söylenebilir?",
+   "kalip": "görselli + nedene gitme",
+   "kok": "Bir gezgin, yüksek bir dağ köyünde fotoğraftaki evi görmüştür. Evin çatısı, duvarları ve pencereleri dikkatini çekmiştir.\n\n<b>Evin böyle yapılması, köyün hangi doğal özelliğiyle açıklanır?</b>",
    "secenekler": [
-    "Yazın gür otlaklardan yararlanılarak hayvancılık yapılmaktadır.",
-    "Çadırda bütün yıl boyunca kalınmaktadır.",
-    "Hayvanlar kışın da bu otlakta beslenmektedir.",
-    "Bu otlakta makineli tarım yapılmaktadır."
+    "Kışların uzun, soğuk ve karlı geçmesi",
+    "Yazların uzun, sıcak ve kurak geçmesi",
+    "Arazinin düz ve tarıma uygun olması",
+    "Çevrede geniş ormanların bulunması"
    ],
    "cevap": "A",
-   "ilke": "Yaylacılık, yüksek yerlerin yaz otlaklarından yararlanarak yapılan hayvancılıktır.",
+   "ilke": "İnsanlar evlerini iklime uygun biçimde yapar.",
    "veri": "",
-   "sonuc": "Görselde otlakta çadır, çoban, koyun ve inek vardır. Yazın gür otlaklarda hayvan otlatılır; bu yaylacılığın temelidir. Cevap A.",
+   "sonuc": "Dik çatı karın birikmesini önler, kalın duvar ve küçük pencere sıcaklığın kaçmasını azaltır. Bunlar uzun ve karlı kışa uyum örneğidir. Cevap A.",
    "celdiriciler": {
-    "B": "Çadır geçici bir barınaktır; yaz bitince köye dönülür.",
-    "C": "Kışın otlaklar karla kaplanır; hayvanlar ahırda beslenir.",
-    "D": "Görselde traktör ya da tarla yoktur."
+    "B": "Kalın duvarın sıcaktan da koruduğunu bilir; dik çatı ise kar içindir.",
+    "C": "Arazinin tarlayı etkilediğini bilir; çatı ve pencere biçimini açıklamaz.",
+    "D": "Malzemeyi düşünür; bu ev taştan yapılmıştır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -186,7 +232,15 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG6",
+   "baglam_alani": "dağ köyü mimarisi",
+   "gorsel_islev": "Öğrenci çatı, duvar ve pencere özelliklerini yalnız görselden alır.",
+   "gorsel_bekleyen": "SB.6.2.2_T04_04_v2",
+   "gorsel_etiketleri": [],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "orta",
@@ -195,7 +249,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "tablolu + eşleştirme",
-   "kok": "Bir tabloda üç yerin iklim özellikleri numaralarla veriliyor. Öğretmen bu yerleri aşağıdaki etkinliklerle eşleştirmeyi istiyor:\n\na) Çay ve fındık tarımı\nb) Kış sporları ve büyükbaş hayvancılık\nc) Seracılık ve deniz turizmi\n\nTablodaki yerler ile etkinlikler hangi seçenekte doğru eşleştirilmiştir?",
+   "kok": "Bir tabloda üç yerin iklim özellikleri numaralarla veriliyor. Öğretmen bu yerleri aşağıdaki etkinliklerle eşleştirmeyi istiyor:\n\na) Çay ve fındık tarımı\nb) Kış sporları ve büyükbaş hayvancılık\nc) Seracılık ve deniz turizmi\n\n<b>Tablodaki yerler ile etkinlikler hangi seçenekte doğru eşleştirilmiştir?</b>",
    "secenekler": [
     "1-c, 2-b, 3-a",
     "1-b, 2-a, 3-c",
@@ -209,9 +263,9 @@
    "celdiriciler": {
     "B": "Çay ve fındık Doğu Karadeniz'de yetişir.",
     "D": "Seracılık ve deniz turizmi Akdeniz'e, kış sporları Doğu Anadolu'ya uygundur.",
-    "A": "Seracılık Akdeniz kıyısında yaygındır."
+    "A": "Doğu Karadeniz ile Akdeniz'i, ikisi de kıyı olduğu için birbirinin yerine koyar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -231,7 +285,11 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "orta",
@@ -240,7 +298,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + hata bulma",
-   "kok": "Murat, çevre ögelerini \"Doğal çevre\" ve \"Beşerî çevre\" sütunlarına ayırıyor ama bir ögeyi yanlış sütuna yazıyor.\n\nMurat'ın yanlış sütuna yazdığı öge hangisidir?",
+   "kok": "Murat, çevre ögelerini \"Doğal çevre\" ve \"Beşerî çevre\" sütunlarına ayırıyor ama bir ögeyi yanlış sütuna yazıyor.\n\n<b>Murat'ın yanlış sütuna yazdığı öge hangisidir?</b>",
    "secenekler": [
     "Köprüler",
     "Göller",
@@ -252,11 +310,11 @@
    "veri": "",
    "sonuc": "Baraj gölü, insanların akarsuyun önüne baraj yapmasıyla oluşur; beşerî çevre ögesidir. Doğal göller ise doğal çevre ögesidir. Cevap C.",
    "celdiriciler": {
-    "B": "Doğal göller kendiliğinden oluşur.",
-    "D": "Dağlar doğal çevre ögesidir.",
+    "B": "Baraj gölüyle doğal gölü karıştırır; doğal göller kendiliğinden oluşur.",
+    "D": "Dağlara yapılan yolları düşünür; dağın kendisi doğal bir ögedir.",
     "A": "Köprüler insan yapımıdır; doğru sütundadır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3h",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -276,7 +334,11 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "orta",
@@ -284,24 +346,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "öncüllü + kavram",
-   "kok": "Bir belgeselde insanların yaptığı şu çalışmalar anlatılıyor:\n\nI. Dağların içinden tünel açılması\nII. Bataklıkların kurutularak tarım alanına dönüştürülmesi\nIII. Soğuk yerlerde kalın giysiler giyilmesi\n\nBelgeseldeki çalışmalardan hangileri insanların doğal çevreyi değiştirmesine örnektir?",
+   "kalip": "öncüllü + çevre koruma",
+   "kok": "Göl kıyısındaki bir ilçenin nüfusu hızla artmıştır. İlçe meclisi, artışın göle zarar vermemesi için önerileri tartışmaktadır.\nI. Evlerin atık suyunu arıttıktan sonra göle bırakmak\nII. Göl çevresindeki sazlıkları koruma altına almak\nIII. Göl kıyısını doldurup yeni bir otopark yapmak\n\n<b>Bu önerilerden hangileri amaca uygundur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
-    "I ve III",
-    "II ve III"
+    "II ve III",
+    "I, II ve III"
    ],
    "cevap": "B",
-   "ilke": "İnsanlar doğal çevreye uyum sağlar ya da onu değiştirir.",
+   "ilke": "Yerleşme faaliyetleri doğal çevreyi etkiler; alınan önlemler bu etkiyi azaltır.",
    "veri": "",
-   "sonuc": "Tünel açmak (I) ve bataklık kurutmak (II) doğal çevreyi değiştirir. Kalın giysi giymek (III) iklime uyumdur. Cevap B.",
+   "sonuc": "Arıtma gölün kirlenmesini (I), sazlıkların korunması canlıların yok olmasını (II) önler. Kıyıyı doldurmak göl alanını küçültür (III). Cevap B.",
    "celdiriciler": {
-    "A": "II de doğal çevreyi değiştirir.",
-    "C": "III iklime uyum örneğidir.",
-    "D": "III iklime uyum örneğidir."
+    "A": "Arıtmayı yeterli görür; sazlıkların göldeki canlılara yaşam alanı olduğunu atlar.",
+    "C": "Atık suyun göle ulaşmasını zararsız sanır, doldurmanın gölü küçülttüğünü atlar.",
+    "D": "Nüfus artınca otoparkın da gerektiğini düşünür; amaç gölü korumaktır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip1",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -311,7 +373,12 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "göl kıyısı",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "uyum-değiştirme ayırma sorusu dört sette vardı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "kolay",
@@ -320,7 +387,7 @@
    "baglam": true,
    "kok_tipi": "olumsuz",
    "kalip": "olumsuz + ilişki",
-   "kok": "Türkiye'nin bazı yerlerinde nüfus seyrektir. Bir öğrenci bunun nedenlerini sıralarken listesine nüfusu artıran bir etken de yazıyor.\n\nAşağıdakilerden hangisi nüfusun seyrek olmasının nedenlerinden biri DEĞİLDİR?",
+   "kok": "Türkiye'nin bazı yerlerinde nüfus seyrektir. Bir öğrenci bunun nedenlerini sıralarken listesine nüfusu artıran bir etken de yazıyor.\n\n<b>Aşağıdakilerden hangisi nüfusun seyrek olmasının nedenlerinden biri DEĞİLDİR?</b>",
    "secenekler": [
     "Sanayinin gelişmiş olması",
     "Yükseltinin fazla olması",
@@ -334,9 +401,9 @@
    "celdiriciler": {
     "B": "Yükselti arttıkça yaşam koşulları zorlaşır.",
     "C": "Engebeli arazide tarım ve ulaşım zordur.",
-    "D": "Sert iklim yaşamı zorlaştırır."
+    "D": "Kışı nüfusla ilgisiz sanır; uzun ve soğuk kış yaşamı zorlaştırır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -346,7 +413,11 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "orta",
@@ -355,7 +426,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + çıkarım",
-   "kok": "Burak, yaşadığı şehri ve babasının işini anlatıyor.\n\nBurak'ın anlattıklarına göre fabrikanın bu şehirde kurulmasında hangi durum etkili olmuştur?",
+   "kok": "Burak, yaşadığı şehri ve babasının işini anlatıyor.\n\n<b>Burak'ın anlattıklarına göre fabrikanın bu şehirde kurulmasında hangi durum etkili olmuştur?</b>",
    "secenekler": [
     "Şehrin çevresinin ormanlarla kaplı olması",
     "Şehrin yüksek ve engebeli bir yerde olması",
@@ -391,7 +462,9 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -399,24 +472,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "bağlam + varsayım",
-   "kok": "Doğu Karadeniz'de her mevsim bol yağış görülür; yamaçlar ormanlarla ve çay bahçeleriyle kaplıdır.\n\nBu bölgede yağış çok az olsaydı yamaçların görünümü nasıl değişirdi?",
+   "kalip": "bağlam + değişen-değişmeyen",
+   "kok": "Bir vadide yirmi yıl içinde akarsuyun önüne baraj yapılmış, baraj gölünün altında kalan tarlaların sahipleri başka köylere taşınmış, yamaçlardaki ağaçların bir bölümü yol için kesilmiştir.\n\n<b>Vadinin hangi özelliği bu sürede insan etkisiyle <u>değişmemiştir</u>?</b>",
    "secenekler": [
-    "Dağların zamanla alçalması",
-    "Kışların daha uzun ve karlı olması",
-    "Kıyıda yeni limanlar kurulması",
-    "Ormanların ve çay bahçelerinin azalması"
+    "Akarsuyun akışı",
+    "Bitki örtüsü",
+    "Dağların yüksekliği",
+    "Köydeki aile sayısı"
    ],
-   "cevap": "D",
-   "ilke": "Bitki örtüsü ve tarım ürünleri yağışa bağlıdır.",
+   "cevap": "C",
+   "ilke": "İnsan etkinlikleri doğal çevrenin bazı özelliklerini değiştirir, bazılarını değiştirmez.",
    "veri": "",
-   "sonuc": "Ormanlar ve çay bol yağış ister. Yağış azalırsa ormanlar ve çay bahçeleri azalır. Cevap D.",
+   "sonuc": "Baraj akarsuyu, yol yapımı bitki örtüsünü, tarlaların su altında kalması nüfusu değiştirmiştir. Dağların yükseltisi aynı kalmıştır. Cevap C.",
    "celdiriciler": {
-    "B": "Kışların uzunluğu yağış miktarından çok sıcaklığa bağlıdır.",
-    "C": "Limanların kurulması yağışa bağlı değildir.",
-    "A": "Yağışın azalması dağları alçaltmaz."
+    "A": "Barajın yalnız elektrik ürettiğini düşünür; baraj akarsuyun önünü kesmiştir.",
+    "B": "Göle bakar, yol için kesilen ağaçları atlar.",
+    "D": "Taşınan aileleri doğal bir olay sayar; bu göç barajın sonucudur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -426,7 +499,12 @@
    "no": 10,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG2",
+   "baglam_alani": "vadinin yirmi yılı",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "“olmasaydı” kalıbı altı sette vardı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "zor",
@@ -435,23 +513,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı + bağlam",
-   "kok": "Erzurum ve Kars çevresinde büyükbaş hayvancılık çok yaygındır. Bir veteriner hekim, bunun nedenini öğrencilere anlatıyor.\n\nBu yörede büyükbaş hayvancılığın yaygın olmasını en iyi açıklayan ifade hangisidir?",
+   "kok": "Erzurum ve Kars çevresinde büyükbaş hayvancılık çok yaygındır. Bir veteriner hekim, bunun nedenini öğrencilere anlatıyor.\n\n<b>Bu yörede büyükbaş hayvancılığın yaygın olmasını en iyi açıklayan ifade hangisidir?</b>",
    "secenekler": [
-    "Yükseltinin fazla olması tarım süresini kısaltmıştır; hayvanlar ise yıl boyunca açık havada, karla kaplı otlaklarda beslenmektedir.",
-    "Yükseltinin fazla ve kışların uzun olması tarım süresini kısaltmış; yazın gür çayırlar ise hayvancılığı geliştirmiştir.",
-    "Kıyıda bulunması ve geniş limanları sayesinde hayvanlar yurt dışından gemilerle getirilmiş ve burada yetiştirilmiştir.",
-    "Her mevsim bol yağış alması ve ormanların çok geniş olması nedeniyle hayvanlar ormanlarda serbestçe dolaşarak beslenmiştir."
+    "Yükselti fazla olduğu için tarım süresi uzamış, yetişen yem bitkileri hayvancılığı geliştirmiştir.",
+    "Yükselti ve uzun kışlar tarım süresini kısaltmış, yaz yağışlarıyla gürleşen çayırlar hayvancılığı geliştirmiştir.",
+    "Kışların uzun geçmesi hayvanların yıl boyunca açık otlaklarda beslenmesini kolaylaştırmıştır.",
+    "Yazların sıcak ve kurak geçmesi çayırları kuruttuğu için çiftçiler hayvancılığa yönelmiştir."
    ],
    "cevap": "B",
    "ilke": "Yüksek ve soğuk yerlerde tarım süresi kısa, yaz otlakları geniştir.",
    "veri": "",
-   "sonuc": "Erzurum-Kars yüksek ve soğuktur; tarım süresi kısadır. Yazın yeşeren gür çayırlar büyükbaş hayvancılığı geliştirmiştir. Cevap B.",
+   "sonuc": "Erzurum ve Kars çevresi yüksektir, kışlar uzundur; tarım süresi kısadır. Yaz yağışlarıyla gürleşen çayırlar büyükbaş hayvanlar için bol ot sağlar. Cevap B.",
    "celdiriciler": {
-    "C": "Erzurum ve Kars kıyıda değildir.",
-    "D": "Hayvancılık çayırlara dayanır; her mevsim yağış Karadeniz'e özgüdür.",
-    "A": "İlk bölüm doğrudur ama kışın otlaklar karla kaplıdır; hayvanlar ahırlarda beslenir."
+    "A": "Yem bitkilerini doğru ilişkilendirir; yükselti tarım süresini uzatmaz, kısaltır.",
+    "C": "Hayvanların kışın ahırda beslendiğini, otlakların karla kaplandığını atlar.",
+    "D": "İç Anadolu'nun yazını bu yöreye taşır; burada yazlar yağışlı ve serindir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3f",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -461,7 +539,11 @@
    "no": 11,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "4434927e"
   },
   {
    "zorluk": "kolay",
@@ -470,23 +552,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + kavram",
-   "kok": "Bir yerde insan eli değmeden kendiliğinden yetişen orman, maki, bozkır gibi bitkilerin tümünü anlatan kavram hangisidir?",
+   "kok": "<b>Bir yerde insan eli değmeden kendiliğinden yetişen orman, maki, bozkır gibi bitkilerin tümünü anlatan kavram hangisidir?</b>",
    "secenekler": [
-    "Tarım alanı",
+    "Ekili tarım alanı",
     "Doğal bitki örtüsü",
-    "Fidanlık",
-    "Sera"
+    "Orman fidanlığı",
+    "Sera bitkileri"
    ],
    "cevap": "B",
    "ilke": "Doğal bitki örtüsü kendiliğinden yetişen bitkilerdir.",
    "veri": "",
    "sonuc": "Orman, maki ve bozkır insan eli değmeden yetişir; bunlara doğal bitki örtüsü denir. Cevap B.",
    "celdiriciler": {
-    "C": "Fidanlıkta fidanlar insanlar tarafından yetiştirilir.",
-    "D": "Sera insan yapımıdır.",
-    "A": "Tarım alanında bitkiler insanlar tarafından yetiştirilir."
+    "A": "Bitkiyle kaplı her yeri doğal sanır; tarlayı insanlar eker.",
+    "C": "Orman sözcüğüne takılır; fidanlıkta fidanları insanlar yetiştirir.",
+    "D": "Bitkinin türüne bakar; serada yetişmesi insan emeğine bağlıdır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -496,7 +578,11 @@
    "no": 12,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin uzundu, bir gerekçe kısaydı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "orta",
@@ -505,23 +591,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + çıkarım",
-   "kok": "İl tarım müdürlüğü, ildeki tarım alanlarının hangi ürünler için kullanıldığını yüzde olarak bir grafikte gösteriyor.\n\nTarım müdürlüğünün grafiğine göre bu ilin iklimiyle ilgili ne söylenebilir?",
+   "kok": "İl tarım müdürlüğü, ildeki tarım alanlarının hangi ürünler için kullanıldığını yüzde olarak bir grafikte gösteriyor.\n\n<b>Tarım müdürlüğünün grafiğine göre bu ilin iklimiyle ilgili ne söylenebilir?</b>",
    "secenekler": [
-    "Yıllık yağış miktarı çok azdır.",
-    "Yazları çok kurak geçmektedir.",
-    "Kışları çok uzun ve karlı geçmektedir.",
-    "Her mevsim bol yağış almaktadır."
+    "Yıllık yağış azdır.",
+    "Yazları kurak geçer.",
+    "Kışları uzun ve çok soğuktur.",
+    "Her mevsim yağış alır."
    ],
    "cevap": "D",
    "ilke": "Çay ve fındık her mevsim yağışlı ve ılıman iklimde yetişir.",
    "veri": "",
    "sonuc": "Tarım alanlarının %90'ında çay ve fındık yetişmektedir. Bu ürünler her mevsim bol yağış ister. Cevap D.",
    "celdiriciler": {
-    "B": "Çay yaz kuraklığına dayanamaz.",
-    "C": "Çay ve fındık uzun ve sert kışlı yerlerde yetişmez.",
-    "A": "Çay bol yağış ister."
+    "A": "Çayın susuzluğa dayandığını sanır; çay bol yağış ister.",
+    "B": "Fındığı Akdeniz ürünü sanır; çay yaz kuraklığına dayanamaz.",
+    "C": "Yamaçları yüksek dağ sanır; çay sert kışlarda donar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5d",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -541,7 +627,11 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG6",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "4434927e"
   },
   {
    "zorluk": "kolay",
@@ -550,7 +640,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + tamamlama",
-   "kok": "Bir öğrenci, bir şehirde sanayinin gelişmesinin sonuçlarını dört kutulu bir akış şemasına sıralıyor. Üçüncü kutuyu boş bırakıyor.\n\nAkış şemasındaki soru işaretli kutuya ne yazılmalıdır?",
+   "kok": "Bir öğrenci, bir şehirde sanayinin gelişmesinin sonuçlarını dört kutulu bir akış şemasına sıralıyor. Üçüncü kutuyu boş bırakıyor.\n\n<b>Akış şemasındaki soru işaretli kutuya ne yazılmalıdır?</b>",
    "secenekler": [
     "Köylerden şehre göç",
     "Ormanların genişlemesi",
@@ -562,11 +652,11 @@
    "veri": "",
    "sonuc": "Sanayi iş olanakları yaratır; insanlar iş bulmak için köylerden şehre göç eder ve şehrin nüfusu artar. Cevap A.",
    "celdiriciler": {
-    "B": "Sanayi ormanları genişletmez.",
-    "C": "Sanayi yağışı artırmaz.",
+    "B": "Şehirlerdeki parkları düşünür; sanayi ormanları genişletmez, çoğu zaman azaltır.",
+    "C": "Fabrika dumanını buluta benzetir; iş olanağı yağışı artırmaz.",
     "D": "Şehirden köye göç şehir nüfusunu azaltır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3i",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -586,7 +676,11 @@
    "no": 14,
    "ogrenme_ciktisi": "SB.6.2.2 Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
    "kaynak": "Program SB.6.2.2 · Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "4434927e"
   }
  ],
  "set_no": "T04"

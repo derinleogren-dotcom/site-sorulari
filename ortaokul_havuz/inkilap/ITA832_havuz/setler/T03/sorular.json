@@ -11,46 +11,76 @@
  "sorular": [
   {
    "mantik": "H1",
-   "kalip": "görselli",
+   "kalip": "tablolu + bağlam",
    "beceri": "harita okuma",
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumsuz",
-   "kok": "Bir harita atlasında şu not yer almaktadır: \"Yunan ordusu 1920 yazında İngiltere'nin onayıyla genel bir saldırı başlattı. Amaç, Sevr Antlaşması'nı Türklere zorla kabul ettirmekti. Bu saldırıda Trakya'da ve Batı Anadolu'da önemli şehirler işgal edildi; ancak bazı merkezler 1921'e kadar Türk ordusunun elinde kaldı.\"\n\n<b>Atlastaki haritada numaralandırılan yerlerden hangisi 1920 yazındaki saldırıda işgalden <u>kurtulmuştur</u>?</b>",
+   "kok": "Bir öğrenci, “TBMM düzenli orduyu kurduktan sonra Batı Anadolu'da hiçbir şehir Yunan işgaline uğramadı.” diye yazmıştır. Öğretmeni ona Batı Anadolu'daki işgal tarihlerini gösteren bir tablo vermiş ve düzenli ordunun Kasım 1920'den itibaren kurulduğunu hatırlatmıştır.\n\n<b>Öğrenci, yazdığı cümlenin yanlış olduğunu tablodaki hangi şehirlerden anlar?</b>",
    "secenekler": [
-    "I",
-    "II",
-    "III",
-    "IV"
+    "Bursa ve Uşak'tan",
+    "Kütahya ve Eskişehir'den",
+    "Bursa ve Kütahya'dan",
+    "Uşak ve Eskişehir'den"
    ],
-   "cevap": "D",
-   "ilke": "1920 yazında Doğu Trakya (Edirne), Bursa, Balıkesir ve Uşak işgal edildi. Afyon, Temmuz 1921'deki Kütahya-Eskişehir Savaşları'ndan sonra işgal edilmiştir.",
-   "veri": "I Edirne (Temmuz 1920), II Bursa (Temmuz 1920), III Uşak (Ağustos 1920 sonu) işgal edildi; IV Afyon 1921'e kadar Türk ordusunun elindeydi.",
-   "sonuc": "IV. Cevap D.",
+   "cevap": "B",
+   "ilke": "Düzenli ordu İnönü'de Yunan ilerleyişini iki kez durdurmuş, ancak Temmuz 1921'deki Kütahya-Eskişehir Savaşları'nda yenilmiştir.",
+   "veri": "Kasım 1920'den sonraki tarihler: Kütahya ve Eskişehir, Temmuz 1921. Bursa ile Uşak'ın işgali 1920 yazındadır.",
+   "sonuc": "Cümleyi Kütahya ve Eskişehir'in işgali çürütür. Cevap B.",
    "celdiriciler": {
-    "A": "Eksik bilgi: Yunan ordusunun 1920 yazında Doğu Trakya'yı da işgal ettiği bilinmiyor.",
-    "B": "Hatalı bilgi: Bursa Temmuz 1920'de işgal edilmiştir.",
-    "C": "Hatalı bilgi: Uşak 1920 yazındaki saldırıda işgal edilmiştir."
+    "A": "İşgalleri kendi içinde doğru okur, ama ikisi de düzenli ordu kurulmadan önce, 1920 yazında işgal edilmiştir.",
+    "C": "İki dönemden birer şehir seçer; Bursa'nın işgali düzenli ordudan öncedir.",
+    "D": "Uşak'ın işgal tarihini düzenli ordunun kuruluşundan sonra sanır; tarih Ağustos 1920'dir."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "harita:bati",
    "cizim": {
-    "tur": "harita:bati",
-    "tarif": "",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (vektorkit/ink_ortak)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Yunan işgalinin tarihi",
+     "basliklar": [
+      "Şehir",
+      "İşgal"
+     ],
+     "satirlar": [
+      [
+       "Bursa",
+       "Temmuz 1920"
+      ],
+      [
+       "Uşak",
+       "Ağustos 1920"
+      ],
+      [
+       "Kütahya",
+       "Temmuz 1921"
+      ],
+      [
+       "Eskişehir",
+       "Temmuz 1921"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "sira_sabit": true,
    "no": 1,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_01",
-   "gorsel": "gorseller/1.png",
+   "gorsel": "gorseller/T03_01_g2.svg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "baglam_alani": "şehir kronolojisi",
+   "gorsel_islev": "Öğrenci işgal tarihlerini yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı harita tabanı 9 soruda kullanılıyordu",
+   "yama": "a1f217cc"
   },
   {
    "mantik": "K1",
@@ -83,7 +113,9 @@
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_02",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K2",
@@ -102,7 +134,7 @@
    "cevap": "C",
    "ilke": "Geri çekilme TBMM'de tepkiyle karşılanmış, Mustafa Kemal eleştirilmiş; ardından ordunun başına geçmesi istenmiştir.",
    "veri": "Görsel: doğu yönünde (ok) çekilen askerler ve kağnılar, Temmuz 1921.",
-   "sonuc": "Cevap C.",
+   "sonuc": "Bazı milletvekillerinin Mustafa Kemal'i eleştirmesi. Cevap C.",
    "celdiriciler": {
     "A": "Kronoloji: Teşkilat-ı Esasiye Ocak 1921'dedir.",
     "B": "Kronoloji: Saltanat 1 Kasım 1922'de kaldırılmıştır.",
@@ -126,7 +158,9 @@
    "gorsel": "gorseller/3.png",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA832_T03_03"
+   "gorsel_bekleyen": "ITA832_T03_03",
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K3",
@@ -144,8 +178,8 @@
    ],
    "cevap": "B",
    "ilke": "Kuvayımilliye birlikleri bölgesel ve dağınıktı; tek merkezden yönetilememesi en önemli zayıflığıydı.",
-   "veri": "A, B, C olumlu yönlerdir. D, Kuvayımilliye'nin tam tersine sahip olmadığı bir özelliktir.",
-   "sonuc": "D. Cevap B.",
+   "veri": "Örgütlenme, ilerleyişi yavaşlatma ve zaman kazandırma olumlu yönlerdir. Tek merkezden yönetilen disiplinli güç olmak ise Kuvayımilliye'nin sahip olmadığı bir özelliktir.",
+   "sonuc": "Tek merkezden yönetilen disiplinli bir güç olması, birliklerin güçlü yönü sayılamaz. Cevap B.",
    "celdiriciler": {
     "A": "Olumlu yön: Halk kendi imkânlarıyla direniş örgütlemiştir.",
     "C": "Olumlu yön: Bazı bölgelerde Yunan ilerleyişini yavaşlatmıştır.",
@@ -154,12 +188,16 @@
    "baglam": false,
    "uzun_sikli": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 4,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_04",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çözümde şık harfleri yanlıştı",
+   "yama": "a1f217cc"
   },
   {
    "mantik": "K4",
@@ -172,13 +210,13 @@
    "secenekler": [
     "Londra Konferansı yaklaşık iki ay sürmüştür.",
     "II. İnönü Savaşı, Londra Konferansı'ndan önce başlamıştır.",
-    "İstiklal Marşı, II. İnönü Savaşı'ndan sonra kabul edilmiştir.",
-    "Afganistan ile dostluk antlaşması, Londra Konferansı sürerken imzalanmıştır."
+    "İstiklal Marşı, II. İnönü Savaşı'nın kazanılmasından sonra kabul edilmiştir.",
+    "Afganistan Antlaşması, Londra Konferansı sürerken imzalanmıştır."
    ],
    "cevap": "D",
    "ilke": "Afganistan Antlaşması 1 Mart 1921'de, Londra Konferansı sürerken (21 Şubat-12 Mart) imzalanmıştır.",
    "veri": "Afganistan çubuğu (1 Mart), Londra çubuğunun (21 Şubat-12 Mart) içinde kalıyor.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Afganistan Antlaşması, Londra Konferansı sürerken imzalanmıştır. Cevap D.",
    "celdiriciler": {
     "A": "Süre hesabı: Konferans yaklaşık üç hafta sürmüştür.",
     "B": "Grafik okuma: II. İnönü çubuğu Londra çubuğundan sonra başlıyor.",
@@ -187,7 +225,7 @@
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "grafik",
    "cizim": {
     "tur": "grafik",
@@ -201,7 +239,11 @@
    "kod": "ITA832_T03_05",
    "gorsel": "gorseller/5.png",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "572451f9"
   },
   {
    "mantik": "K6",
@@ -220,7 +262,7 @@
    "cevap": "A",
    "ilke": "I. İnönü Ocak 1921, II. İnönü Mart-Nisan 1921, Kütahya-Eskişehir Temmuz 1921'dedir.",
    "veri": "1 → b (Ocak 1921) · 2 → d (Mart-Nisan 1921) · 3 → a (Temmuz 1921) · c (Ağustos 1922) açıkta.",
-   "sonuc": "Cevap A.",
+   "sonuc": "1-b, 2-d, 3-a. Cevap A.",
    "celdiriciler": {
     "B": "Kronoloji: I. İnönü Temmuz 1921'e, Kütahya-Eskişehir Mart-Nisan 1921'e konmuş.",
     "C": "Kayma: II. ve son savaşın tarihleri yer değiştirmiş.",
@@ -245,7 +287,9 @@
    "gorsel": "gorseller/6.png",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA832_T03_06"
+   "gorsel_bekleyen": "ITA832_T03_06",
+   "kurgu": "KG7",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K7",
@@ -264,7 +308,7 @@
    "cevap": "A",
    "ilke": "Yunan saldırısı → şehirlerin kaybı → Sakarya'nın doğusuna çekilme → TBMM'de eleştiriler.",
    "veri": "Zincirin başı saldırıdır (III); sonucu şehirlerin kaybı (II); bu yenilgi çekilmeyi (I), çekilme de eleştirileri (IV) doğurmuştur.",
-   "sonuc": "Cevap A.",
+   "sonuc": "III - II - I - IV. Cevap A.",
    "celdiriciler": {
     "B": "Neden-sonuç: Şehirlerin kaybı saldırıdan önce olamaz.",
     "C": "Neden-sonuç: Çekilme, şehirlerin kaybından sonra gelmiştir.",
@@ -279,7 +323,9 @@
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_07",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K8",
@@ -288,40 +334,70 @@
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "Batı Cephesi'ne ait bir zaman şeridinde Ocak 1921 ile Mart 1921 arasındaki durak boş bırakılmıştır. Bu dönemde savaş alanında değil, masa başında önemli bir gelişme yaşanmıştır.\n\n<b>Şeritteki boş durağa yerleştirilmesi gereken gelişme hangisidir?</b>",
+   "kok": "Bir sınıf, 1921 yılının ilk aylarını bir zaman şeridine yerleştirmiş ve şeridin üstüne kısa bir başlık yazmak istemiştir. Başlık, duraklardaki gelişmelerin yalnız birini değil, tümünü anlatmalıdır.\n\n<b>Şeride en uygun başlık hangisidir?</b>",
    "secenekler": [
-    "Mudanya Ateşkes Antlaşması",
-    "Londra Konferansı",
-    "Büyük Taarruz",
-    "Sakarya Meydan Muharebesi"
+    "Cephede Kazanılan Zaferler",
+    "Savaş Sona Ererken Ankara",
+    "Dostluk Antlaşmaları Dönemi",
+    "Savaşırken Devlet Kuran Meclis"
    ],
-   "cevap": "B",
-   "ilke": "I. İnönü (Ocak 1921) ile II. İnönü (Mart-Nisan 1921) arasında Londra Konferansı (Şubat-Mart 1921) toplanmıştır.",
-   "veri": "Boşluk Ocak 1921 ile Mart 1921 arasında: Şubat 1921.",
-   "sonuc": "Cevap B.",
+   "cevap": "D",
+   "ilke": "TBMM 1921'in ilk aylarında iki İnönü zaferi kazanmış, Teşkilat-ı Esasiye'yi ve İstiklal Marşı'nı kabul etmiş, Afganistan ile dostluk antlaşması imzalamıştır.",
+   "veri": "İki durak savaşla, üç durak anayasa, dış ilişki ve millî marşla ilgilidir.",
+   "sonuc": "Başlık hem savaşı hem devlet düzenine ilişkin adımları kapsamalıdır. Cevap D.",
    "celdiriciler": {
-    "A": "Kronoloji: Mudanya Ekim 1922'dedir.",
-    "C": "Kronoloji: Büyük Taarruz Ağustos 1922'dedir.",
-    "D": "Kronoloji: Sakarya Ağustos-Eylül 1921'dedir."
+    "A": "Yalnız iki İnönü durağını kapsar; anayasa, antlaşma ve marş dışarıda kalır.",
+    "B": "Zaferleri savaşın sonu sanır; Batı Cephesi'nde savaş 1922'ye kadar sürmüştür.",
+    "C": "Tek durağı bütün şeride yayar; şeritte yalnız bir antlaşma vardır."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "ITA832_V18",
    "cizim": {
-    "tur": "ITA832_V18",
-    "tarif": "",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (vektorkit/ink_ortak)"
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "1921'in ilk ayları",
+     "duraklar": [
+      [
+       "10 Ocak",
+       "I. İnönü zaferi"
+      ],
+      [
+       "20 Ocak",
+       "Teşkilat-ı Esasiye"
+      ],
+      [
+       "1 Mart",
+       "Afganistan Antlaşması"
+      ],
+      [
+       "12 Mart",
+       "İstiklal Marşı"
+      ],
+      [
+       "1 Nisan",
+       "II. İnönü zaferi"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "no": 8,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_08",
-   "gorsel": "gorseller/8.png",
+   "gorsel": "gorseller/T03_08_g2.svg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "baglam_alani": "sınıf panosu",
+   "gorsel_islev": "Öğrenci kapsanacak beş gelişmeyi yalnız şeritten okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "boş durak tamamlama kalıbı ve aynı şerit tabanı yineleniyordu",
+   "yama": "a1f217cc"
   },
   {
    "mantik": "K9",
@@ -330,26 +406,26 @@
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, Londra Konferansı'nı canlandıran bir tabloyu gösterdikten sonra dört ifade yazıyor. Öğrenciler her ifadeyi tablo ve bildikleriyle karşılaştırıp doğru (D) ya da yanlış (Y) olarak işaretleyecektir:\nI. Konferans Şubat-Mart 1921'de toplandı.\nII. İstanbul Hükûmeti de konferansa davet edildi.\nIII. TBMM heyetine İsmet Paşa başkanlık etti.\nIV. Konferans sonunda Türk-Yunan barışı sağlandı.\n\n<b>İfadeleri hatasız işaretleyen öğrenci hangi diziyi elde eder?</b>",
+   "kok": "Londra Konferansı'nı canlandıran bir tabloda Türk tarafının masadaki yeri dikkat çekmektedir. Konferansı düzenleyen İtilaf devletleri, Sevr Antlaşması'nı küçük değişikliklerle kabul ettirmek istemektedir.\n\n<b>Türk tarafının tabloda görülen biçimde çağrılması İtilaf devletlerinin hangi amacına hizmet edebilirdi?</b>",
    "secenekler": [
-    "D - D - Y - Y",
-    "D - Y - D - Y",
-    "D - D - D - Y",
-    "Y - D - Y - Y"
+    "Türk tarafının görüş ayrılığından yararlanıp Sevr'i kabul ettirmek",
+    "Yunanistan'ı konferansta Türk tarafına karşı yalnız bırakmak",
+    "TBMM'nin Misakımillî'yi dünyaya duyurmasını kolaylaştırmak",
+    "İki hükûmetin birleşerek ortak bir anayasa yapmasını sağlamak"
    ],
    "cevap": "A",
-   "ilke": "Konferans Şubat-Mart 1921'de toplandı; İstanbul Hükûmeti de davet edildi. TBMM heyetinin başkanı Bekir Sami Bey'di; konferans sonuçsuz kaldı.",
-   "veri": "I D · II D · III Y (başkan Bekir Sami Bey) · IV Y (barış sağlanmadı, II. İnönü izledi).",
-   "sonuc": "D - D - Y - Y. Cevap A.",
+   "ilke": "İtilaf devletleri Londra'ya İstanbul Hükûmeti'ni ve TBMM'yi ayrı ayrı çağırmıştır. Tevfik Paşa sözü TBMM heyetine bırakınca aradaki ayrılıktan yararlanılamamıştır.",
+   "veri": "Tabloda iki ayrı masa levhası ve iki ayrı Türk heyeti görülür.",
+   "sonuc": "İki ayrı heyetin çağrılması, ayrılıktan yararlanıp Sevr'i kabul ettirme amacına hizmet edebilirdi. Cevap A.",
    "celdiriciler": {
-    "B": "Hatalı değerlendirme: İstanbul Hükûmeti'nin davet edildiği yanlış, heyet başkanı bilgisi doğru sanılmış.",
-    "C": "Hatalı değerlendirme: Heyet başkanının İsmet Paşa olduğu doğru sanılmış.",
-    "D": "Hatalı değerlendirme: Konferansın tarihi yanlış sanılmış."
+    "B": "Dengeyi ters kurar; İtilaf devletleri Yunanistan'ı destekliyordu.",
+    "C": "Konferansın TBMM'ye sağladığı sonucu, düzenleyenlerin amacı sanır.",
+    "D": "Aynı masada bulunmayı birleşme diye okur; iki heyet ayrı ayrı çağrılmıştır."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "notlar",
    "cizim": {
     "tur": "notlar",
@@ -365,50 +441,86 @@
    "gorsel": "gorseller/9.png",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA832_T03_09"
+   "gorsel_bekleyen": "ITA832_T03_09",
+   "kurgu": "KG17",
+   "baglam_alani": "konferans tablosu",
+   "gorsel_islev": "Öğrenci Türk tarafının iki ayrı heyetle temsil edildiğini yalnız tablodan görür.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y dizisi yineleniyordu",
+   "yama": "a1f217cc"
   },
   {
    "mantik": "K12",
-   "kalip": "görselli",
+   "kalip": "tablolu + bağlam",
    "beceri": "doğru-yanlış",
    "zorluk": "zor",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "I. İnönü Savaşı'nı çalışan Elif, tanılayıcı ağaç etkinliğinde en üstteki yargıdan başlıyor. Her yargıyı doğru (D) ya da yanlış (Y) olarak değerlendirip ilgili oku izleyerek numaralı çıkışlardan birine ulaşıyor.\n\n<b>Elif'in değerlendirmelerinin hepsi doğruysa ağaçtaki yolculuğu hangi çıkışta sona erer?</b>",
+   "kok": "Mart 1921'de TBMM ile Sovyet Rusya arasında imzalanan Moskova Antlaşması'nın bazı hükümleri özetlenerek numaralandırılmıştır. Bir öğrenci, bu hükümlerden Sovyet Rusya'nın <u>Sevr Antlaşması'nı da tanımamasını</u> gerektireni aramaktadır.\n\n<b>Öğrencinin aradığı hüküm hangisidir?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "5"
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
    "cevap": "B",
-   "ilke": "Düzenli ordu Kasım 1920'den itibaren kurulmuş; I. İnönü'de düzenli ordu savaşmıştır; Yunan ordusu I. İnönü'de Ankara'ya ulaşamamıştır.",
-   "veri": "Kök D → sol kutu 'I. İnönü'de düzenli ordu savaştı.' D → a kutusu 'I. İnönü'de Yunan ordusu Ankara'ya ulaştı.' Y → 2.",
-   "sonuc": "2 numaralı çıkış. Cevap B.",
+   "ilke": "TBMM Sevr'i tanımıyordu. Moskova Antlaşması'na göre taraflardan birinin tanımadığı uluslararası bir antlaşmayı öteki de tanımayacaktı.",
+   "veri": "II. hüküm genel bir kuraldır. TBMM'nin tanımadığı antlaşmalar arasında Sevr de vardır.",
+   "sonuc": "Sevr'in tanınmamasını II. hüküm gerektirir. Cevap B.",
    "celdiriciler": {
-    "A": "Hatalı değerlendirme: Yunan ordusunun Ankara'ya ulaştığı doğru sanılmış.",
-    "C": "Hatalı değerlendirme: I. İnönü'de düzenli ordunun savaştığı yanlış sanılmış.",
-    "D": "Hatalı başlangıç: Düzenli ordunun kuruluş bilgisi yanlış sanılmış."
+    "A": "Batum'la ilgili hükmü Sevr'le ilgili sanır; bu hüküm iki tarafın sınırını düzenler.",
+    "C": "Padişah dönemindeki antlaşmaları Sevr'le karıştırır; hüküm Çarlık Rusyası ile yapılanlardan söz eder.",
+    "D": "Yardımlaşmaya ilişkin hükmü siyasi tanıma sanır; bu hüküm iki ülkeyi birbirine karşı çalışmaktan alıkoyar."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "ITA832_V16",
    "cizim": {
-    "tur": "ITA832_V16",
-    "tarif": "",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (vektorkit/ink_ortak)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Moskova Antlaşması'ndan hükümler (özet)",
+     "basliklar": [
+      "No",
+      "Hüküm"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "Batum Gürcistan'a bırakılacaktır."
+      ],
+      [
+       "II",
+       "Taraflardan birinin tanımadığı antlaşmayı öteki de tanımayacaktır."
+      ],
+      [
+       "III",
+       "Osmanlı ile Çarlık Rusyası arasındaki eski antlaşmalar geçersizdir."
+      ],
+      [
+       "IV",
+       "Taraflar, topraklarında birbirine karşı çalışan örgütlere izin vermeyecektir."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "sira_sabit": true,
    "no": 10,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_10",
-   "gorsel": "gorseller/10.png",
+   "gorsel": "gorseller/T03_10_g2.svg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "baglam_alani": "antlaşma incelemesi",
+   "gorsel_islev": "Öğrenci hükümlerin içeriğini yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "tanılayıcı ağaç kalıbı 6 sette vardı; az işlenen Moskova Antlaşması'na yer verildi",
+   "yama": "a1f217cc"
   },
   {
    "mantik": "K13",
@@ -417,26 +529,26 @@
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "Londra Konferansı'nı tartışan sınıfta öğretmen, konferanstan sonra TBMM'de yaşanan bir oturumu canlandıran tabloyu gösteriyor. Öğrencilerin görüşleri şöyle:\nZeynep: “TBMM konferansta Misakımillî'yi dünyaya duyurdu.”\nDefne: “Bekir Sami Bey'in konferansta imzaladığı antlaşmaları TBMM onayladı.”\nEmre: “Konferansa katılmak TBMM'nin barıştan yana olduğunu gösterdi.”\n\n<b>Hangi öğrencilerin söyledikleri konferansın gidişatı, sonucu ve tablodaki oturumla tutarlıdır?</b>",
+   "kok": "TBMM heyetinin başkanı Bekir Sami Bey, Londra Konferansı sırasında İngiltere, Fransa ve İtalya ile ayrı ayrı anlaşmalar imzalamıştır. Bu anlaşmaların görüşüldüğü oturum bir tabloda canlandırılmıştır.\n\n<b>Tabloya göre Meclis, anlaşmalar hakkındaki kararını hangi ölçüte göre vermiştir?</b>",
    "secenekler": [
-    "Zeynep ve Emre",
-    "Yalnız Zeynep",
-    "Defne ve Emre",
-    "Zeynep, Defne ve Emre"
+    "Anlaşmaların savaşı hemen bitirip bitirmediğine göre",
+    "Anlaşmaların kaç devletle imzalandığına göre",
+    "Anlaşmaların Misakımillî'ye uygun olup olmadığına göre",
+    "Anlaşmaları imzalayan kişinin görevine göre"
    ],
-   "cevap": "A",
-   "ilke": "TBMM konferansta Misakımillî'yi duyurmuş, barıştan yana olduğunu göstermiştir. Bekir Sami Bey'in imzaladığı antlaşmaları TBMM Misakımillî'ye aykırı bularak onaylamamıştır.",
-   "veri": "Zeynep (D) · Defne (Y: TBMM onaylamadı) · Emre (D).",
-   "sonuc": "Zeynep ve Emre. Cevap A.",
+   "cevap": "C",
+   "ilke": "TBMM, Bekir Sami Bey'in imzaladığı anlaşmaları Misakımillî'ye aykırı bularak onaylamamıştır.",
+   "veri": "Tabloda anlaşma dosyasının kabul edilmediği görülür; bir milletvekili duvardaki Misakımillî metnini göstermektedir.",
+   "sonuc": "Ölçüt, anlaşmaların Misakımillî'ye uygunluğudur. Cevap C.",
    "celdiriciler": {
-    "B": "Eksik değerlendirme: Emre'nin görüşü de doğrudur.",
-    "C": "Hatalı değerlendirme: Defne'nin görüşü yanlıştır.",
-    "D": "Hatalı değerlendirme: TBMM, Bekir Sami Bey'in antlaşmalarını onaylamamıştır."
+    "A": "Barış isteğini ölçüt sanır; tabloda bunu gösteren bir belge yoktur.",
+    "B": "Anlaşma sayısına takılır; milletvekili sayıyı değil, duvardaki belgeyi göstermektedir.",
+    "D": "Kararı kişiye bağlar; tabloda gösterilen, belgelerin içeriğinin karşılaştırıldığı metindir."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "ITA832_V13",
    "cizim": {
     "tur": "ITA832_V13",
@@ -452,7 +564,13 @@
    "gorsel": "gorseller/11.png",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA832_T03_11"
+   "gorsel_bekleyen": "ITA832_T03_11",
+   "kurgu": "KG8",
+   "baglam_alani": "Meclis tablosu",
+   "gorsel_islev": "Öğrenci Meclis'in neye dayandığını yalnız tablodan görür.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "“hangi öğrenciler” kalıbı yineleniyordu",
+   "yama": "a1f217cc"
   },
   {
    "mantik": "Tip3c",
@@ -471,7 +589,7 @@
    "cevap": "C",
    "ilke": "Ankara, TBMM'nin bulunduğu yer olarak Millî Mücadele'nin yönetim merkeziydi.",
    "veri": "Yorum 'yönetim merkezi' kavramına dayanıyor; bunun için Ankara'nın TBMM'nin merkezi olduğu bilinmeli.",
-   "sonuc": "Cevap C.",
+   "sonuc": "TBMM'nin Ankara'da toplandığını ve mücadeleyi buradan yönettiğini. Cevap C.",
    "celdiriciler": {
     "A": "Doğru ama ilgisiz: Eskişehir'in önemi Ankara'nın yönetim merkezi olmasıyla ilgili değildir.",
     "B": "Doğru ama ilgisiz: Kralın cepheye gelmesi Ankara'nın önemini açıklamaz.",
@@ -485,7 +603,9 @@
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_12",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "duzeltme": "birak"
   },
   {
    "mantik": "Tip3k",
@@ -498,13 +618,13 @@
    "secenekler": [
     "Teşkilat-ı Esasiye Kanunu'nun kabul edilmesi",
     "Kuvayımilliye birliklerinin halkın desteğini alması",
-    "Londra Konferansı'nın bir sonuç alınamadan dağılması",
+    "Londra Konferansı'nda TBMM heyetinin Sevr'in hükümlerini reddetmesi",
     "Düzenli ordunun Yunan saldırısını İnönü'de iki kez durdurması"
    ],
    "cevap": "D",
    "ilke": "1920 yazında Kuvayımilliye Yunan ilerleyişini durduramamış; düzenli ordu I. ve II. İnönü'de Yunan saldırılarını durdurmuştur.",
    "veri": "Sonuç bir karşılaştırma içeriyor: Kanıt düzenli ordunun askerî başarısını göstermelidir.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Düzenli ordunun Yunan saldırısını İnönü'de iki kez durdurması. Cevap D.",
    "celdiriciler": {
     "A": "İlgisiz: Hukuki bir düzenlemedir.",
     "B": "Ters yön: Halk desteği Kuvayımilliye'nin güçlü yanıdır; düzenli ordunun üstünlüğünü göstermez.",
@@ -513,12 +633,16 @@
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 13,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_13",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "572451f9"
   },
   {
    "mantik": "S1",
@@ -537,7 +661,7 @@
    "cevap": "D",
    "ilke": "Kütahya-Eskişehir yenilgisinden sonra TBMM'de çekilme kararı sorgulanmıştır; bu, meclisin denetim işlevini gösterir.",
    "veri": "Belgede milletvekilleri 'Ordu neden geri çekildi?' diye soruyor.",
-   "sonuc": "Cevap D.",
+   "sonuc": "TBMM'de ordu ile ilgili kararların açıkça tartışılabildiği. Cevap D.",
    "celdiriciler": {
     "A": "Kronoloji: Londra Konferansı bu tarihten aylar önce sona ermişti.",
     "B": "Belgede yok: Savaşı bitirme kararı söz konusu değildir.",
@@ -558,43 +682,49 @@
    "no": 14,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_14",
-   "gorsel": "gorseller/14.png",
+   "gorsel": "gorseller/ITA832_T03_14.jpg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA832_T03_14"
+   "kurgu": "KG18",
+   "duzeltme": "birak"
   },
   {
    "mantik": "S2",
-   "kalip": "",
+   "kalip": "metin",
    "beceri": "analoji",
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Bir şehirde yangınlara, mahallelerde kendiliğinden kurulan gönüllü ekipler müdahale ediyordu. Ekipler cesurdu ama birbirinden habersiz hareket ediyor, büyük yangınlarda yetersiz kalıyordu. Belediye, bu ekipleri tek merkezden yönetilen, eğitimli bir itfaiye teşkilatında birleştirdi.\n\n<b>Belediyenin yaptığı düzenleme, TBMM'nin Batı Cephesi'nde attığı hangi adımla benzerlik taşır?</b>",
+   "kok": "Edebiyat ve tarih öğretmenleri ortak bir derste iki kaynağı birlikte okutmuştur:\n\n1. kaynak: “Korkma, sönmez bu şafaklarda yüzen al sancak;” (İstiklal Marşı'nın ilk dizesi, 1921)\n\n2. kaynak: 1921 yılının başında Bursa ve Uşak Yunan işgalindeydi. Sevr'i kabul ettirmek isteyen devletler baskıyı sürdürüyordu. Yeni kurulan ordu ilk zaferini kazanmıştı.\n\n<b>İki kaynak birlikte okunduğunda dizenin döneminde üstlendiği görev hangisidir?</b>",
    "secenekler": [
-    "Ordunun Sakarya Nehri'nin doğusuna çekilmesi",
-    "Londra Konferansı'na TBMM heyetinin gönderilmesi",
-    "Kuvayımilliye birliklerinin düzenli ordu içinde toplanması",
-    "Teşkilat-ı Esasiye Kanunu'nun kabul edilmesi"
+    "Kaybedilen şehirler için duyulan üzüntüyü dile getirmek",
+    "Tehlike sürerken millete bağımsızlığını koruyacağı inancını vermek",
+    "Ordunun ilk zaferiyle bütün tehlikenin geçtiğini duyurmak",
+    "Sevr'i kabul ettirmek isteyen devletlere savaşı bitirmeleri için çağrı yapmak"
    ],
-   "cevap": "C",
-   "ilke": "Dağınık, bölgesel Kuvayımilliye birlikleri, Kasım 1920'den itibaren tek komuta altındaki düzenli orduda birleştirilmiştir.",
-   "veri": "Ortak öğeler: Gönüllü, dağınık ekipler → yetersizlik → tek merkezli, disiplinli teşkilat.",
-   "sonuc": "Cevap C.",
+   "cevap": "B",
+   "ilke": "İstiklal Marşı 12 Mart 1921'de, işgal sürerken kabul edilmiştir. “Al sancak” bağımsızlığın simgesidir.",
+   "veri": "Birinci kaynak “korkma” diyerek sancağın sönmeyeceğini söyler. İkinci kaynak o günlerde korkuya yol açan durumu anlatır.",
+   "sonuc": "Dize, tehlike içindeki millete bağımsızlığını koruyacağı inancını verir. Cevap B.",
    "celdiriciler": {
-    "A": "Benzerlik yok: Askerî bir geri çekilmedir.",
-    "B": "Yüzeysel benzerlik: Diplomatik bir adımdır.",
-    "D": "Yanıltıcı benzerlik: Teşkilat-ı Esasiye devlet düzenini kurar ama dağınık birliklerin birleştirilmesi değildir."
+    "A": "İkinci kaynaktaki işgalleri okur, dizenin sesini atlar; dize yas değil güven bildirir.",
+    "C": "Zaferi savaşın sonu sayar; işgal ve baskı sürmektedir.",
+    "D": "Dizenin seslendiği kişiyi yanlış belirler; söz düşmana değil millete yöneliktir."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 15,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_T03_15",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "baglam_alani": "edebiyat dersi",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "572451f9"
   }
  ]
 }

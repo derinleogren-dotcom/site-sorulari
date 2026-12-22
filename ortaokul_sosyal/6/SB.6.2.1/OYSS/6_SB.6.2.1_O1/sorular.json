@@ -28,7 +28,7 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "1: 26° doğu meridyeni (en batı), 2: 45° doğu meridyeni (en doğu; 44°–45° kabul), 3: 42° kuzey paraleli (en kuzey), 4: 36° kuzey paraleli (en güney). Her doğru değer 2 puan; yön (kuzey/doğu) yazılmazsa o değer için 1 puan.",
-      "kismi": "1.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («1 – 26° doğu meridyeni (en batı), 2 – 45° doğu meridyeni…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "1.1. KISMİ PUAN: Doğru yazılan her uç nokta değeri 2 puan; derecesi doğru olup kuzey ya da doğu yazılmayan değer 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -42,7 +42,7 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Türkiye 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri arasında yer alır. Paralel aralığı 3, meridyen aralığı 3 puan.",
-      "kismi": "1.2. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («Türkiye 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri…») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "kismi": "1.2. KISMİ PUAN: Yalnız paralel aralığını ya da yalnız meridyen aralığını doğru yazan cevap 3 puan; iki aralığı yazıp yönleri belirtmeyen cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -52,8 +52,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Mutlak konum, bir yerin paralel ve meridyenlere göre yeridir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1: 26° doğu meridyeni (en batı), 2: 45° doğu meridyeni (en doğu; 44°–45° kabul), 3: 42° kuzey paraleli (en kuzey), 4: 36° kuzey paraleli (en güney). Her doğru değer 2 puan; yön (kuzey/doğu) yazılmazsa o değer için 1 puan. b) Türkiye 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri arasında yer alır. Paralel aralığı 3, meridyen aralığı 3 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_01.svg",
@@ -69,7 +69,10 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   },
   {
    "tur": "açık uçlu",
@@ -91,7 +94,7 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "1 Asya, 2 Afrika, 3 Kuzey Amerika, 4 Güney Amerika, 5 Avrupa, 6 Okyanusya. Her doğru ad 1 puan.",
-      "kismi": "2.1. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («1 Asya, 2 Afrika, 3 Kuzey Amerika, 4 Güney Amerika, 5 Avrupa, 6…») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "kismi": "2.1. KISMİ PUAN: Doğru yazılan her kıta adı 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -105,7 +108,7 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "1 (Asya) ve 5 (Avrupa) daire içine alınır (2). Anadolu Asya'da (2), Trakya Avrupa'dadır (2).",
-      "kismi": "2.2. KISMİ PUAN (3 PUAN): İşlemi doğru kurup («1 (Asya) ve 5 (Avrupa) daire içine alınır (2). Anadolu…») hesaplama hatası yapan cevaba 3 puan verilir.",
+      "kismi": "2.2. KISMİ PUAN: Kartları doğru seçip toprakları eşleştirmeyen cevap 2 puan; kartlarla birlikte yalnız Anadolu'nun ya da yalnız Trakya'nın kıtasını yazan cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -115,8 +118,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Türkiye'nin toprakları iki kıtada yer alır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1 Asya, 2 Afrika, 3 Kuzey Amerika, 4 Güney Amerika, 5 Avrupa, 6 Okyanusya. Her doğru ad 1 puan. b) 1 (Asya) ve 5 (Avrupa) daire içine alınır (2). Anadolu Asya'da (2), Trakya Avrupa'dadır (2).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_02.svg",
@@ -132,7 +135,10 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   },
   {
    "tur": "açık uçlu",
@@ -154,7 +160,7 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (10 PUAN)",
       "tam_cevap": "Hint: Asya'nın güneyinde, Afrika ile Okyanusya arasındadır. Arktik: Kuzey Kutbu çevresindedir ya da Asya, Avrupa ve Kuzey Amerika'nın kuzeyindedir (biri yeterli). Her satır için hatayı bulma 2, düzeltme 3 puan.",
-      "kismi": "3.1. KISMİ PUAN (5 PUAN): Beklenen cevabın ana fikrini («Hint») içerip öğelerin bir kısmını eksik bırakan cevaba 5 puan verilir.",
+      "kismi": "3.1. KISMİ PUAN: Bir satırı bulup düzelten cevap 5 puan; iki hatalı satırı bulup düzeltmeyen cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -168,7 +174,7 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Güney Okyanusu Antarktika kıtasının çevresindedir (4).",
-      "kismi": "3.2. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «Güney Okyanusu Antarktika kıtasının çevresindedir (4)»).",
+      "kismi": "3.2. KISMİ PUAN: “Güney yarım kürede” ya da “en güneyde” deyip Antarktika'dan söz etmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -178,8 +184,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Okyanusların konumu çevresindeki kıtalara göre anlatılır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Hint: Asya'nın güneyinde, Afrika ile Okyanusya arasındadır. Arktik: Kuzey Kutbu çevresindedir ya da Asya, Avrupa ve Kuzey Amerika'nın kuzeyindedir (biri yeterli). Her satır için hatayı bulma 2, düzeltme 3 puan. b) Güney Okyanusu Antarktika kıtasının çevresindedir (4).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_03.svg",
@@ -195,7 +201,10 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   },
   {
    "tur": "açık uçlu",
@@ -217,7 +226,7 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Nil'in görüşünü destekler (2). Türkiye 1. haritada Ekvator'un kuzeyindeki gölgeli alanda, 2. haritada Başlangıç meridyeninin doğusundaki gölgeli alandadır (2 + 2). Bir yer aynı anda hem kuzey-güney hem doğu-batı yarım kürelerinden birinde bulunur (2).",
-      "kismi": "4.1. KISMİ PUAN (4 PUAN): Yargıyı/sonucu doğru verip («Nil'in görüşünü destekler (2)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 4 puan verilir.",
+      "kismi": "4.1. KISMİ PUAN: Yalnız “Nil” yazan cevap 2 puan; tek haritayı kullanarak açıklayan cevap 4 puan; iki haritayı kullanıp iki yarım kürenin birlikte bulunabileceğini belirtmeyen cevap 6 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -231,7 +240,7 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Ekvator: kuzey ve güney yarım küreler (2). Başlangıç meridyeni: doğu ve batı yarım küreler (2).",
-      "kismi": "4.2. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Ekvator») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "4.2. KISMİ PUAN: Yalnız Ekvator'un ya da yalnız Başlangıç meridyeninin ayırdığı yarım küreleri yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -241,8 +250,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Her yer hem kuzey-güney hem doğu-batı yarım kürelerinden birinde bulunur.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Nil'in görüşünü destekler (2). Türkiye 1. haritada Ekvator'un kuzeyindeki gölgeli alanda, 2. haritada Başlangıç meridyeninin doğusundaki gölgeli alandadır (2 + 2). Bir yer aynı anda hem kuzey-güney hem doğu-batı yarım kürelerinden birinde bulunur (2). b) Ekvator: kuzey ve güney yarım küreler (2). Başlangıç meridyeni: doğu ve batı yarım küreler (2).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_04.svg",
@@ -258,7 +267,10 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   },
   {
    "tur": "açık uçlu",
@@ -280,7 +292,7 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (12 PUAN)",
       "tam_cevap": "Örnek: Türkiye Asya ile Avrupa kıtaları arasındadır. Kuzeyinde Karadeniz bulunur. Türkiye'deki İstanbul ve Çanakkale boğazları Karadeniz'i Ege Denizi'ne bağlar. Doğusunda İran vardır. Her öğe (kıta, deniz, boğaz, komşu) için doğru cümle 3 puan; aynı öğe türü tekrar ederse yalnız biri puanlanır. Paralel-meridyen değeri içeren cümle (mutlak konum) puan almaz.",
-      "kismi": "5.1. KISMİ PUAN (3 PUAN): İstenen 4 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «Türkiye Asya ile Avrupa kıtaları arasındadır. Kuzeyinde Karadeniz bulunur. Türkiye'deki İstanbul ve Çanakkale…»).",
+      "kismi": "5.1. KISMİ PUAN: Kıta, deniz, boğaz ve komşu cümlelerinden doğru olan her biri 3 puan. Aynı tür iki kez yazılırsa bir kez puanlanır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -290,14 +302,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Göreceli konum bir yerin çevresindeki yerlere göre konumudur.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Örnek: Türkiye Asya ile Avrupa kıtaları arasındadır. Kuzeyinde Karadeniz bulunur. Türkiye'deki İstanbul ve Çanakkale boğazları Karadeniz'i Ege Denizi'ne bağlar. Doğusunda İran vardır. Her öğe (kıta, deniz, boğaz, komşu) için doğru cümle 3 puan; aynı öğe türü tekrar ederse yalnız biri puanlanır. Paralel-meridyen değeri içeren cümle (mutlak konum) puan almaz.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 5,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   },
   {
    "tur": "açık uçlu",
@@ -319,7 +334,7 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "1 Dünya, 2 Türkiye ve çevresi (Avrupa, Asya ve Afrika'nın birleştiği yer / Akdeniz çevresi da kabul), 3 Türkiye, 4 Ankara ili. Her doğru ad 1 puan.",
-      "kismi": "6.1. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («1 Dünya, 2 Türkiye ve çevresi (Avrupa, Asya ve Afrika'nın…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "6.1. KISMİ PUAN: Doğru adlandırılan her harita 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -333,7 +348,7 @@
      "puanlama": {
       "tam": "6.2. TAM PUAN (8 PUAN)",
       "tam_cevap": "Örnek: Türkiye → Ege Bölgesi → İzmir → Bornova (Dünya ya da kıta ile başlayan diziler de kabul). Birbirini kapsayan gerçek alanlarla dört kutu (4), doğru sıra (2), okların doğru yönde çizilmesi (2).",
-      "kismi": "6.2. KISMİ PUAN (4 PUAN): Yargıyı/sonucu doğru verip («Türkiye → Ege Bölgesi → İzmir → Bornova (Dünya ya da kıta…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 4 puan verilir.",
+      "kismi": "6.2. KISMİ PUAN: Dört gerçek yer yazıp sırasını karıştıran cevap 4 puan; sırası doğru olup okları çizilmeyen şema 6 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -347,7 +362,7 @@
      "puanlama": {
       "tam": "6.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Bir yerin önce büyük alandaki yeri, sonra çevresiyle ilişkisi adım adım görülür; konum daha kolay anlaşılır (2).",
-      "kismi": "6.3. KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Bir yerin önce büyük alandaki yeri, sonra çevresiyle…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "kismi": "6.3. KISMİ PUAN: Yalnız “anlamayı kolaylaştırır” yazıp nasıl kolaylaştırdığını belirtmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -357,8 +372,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bir yerin konumu büyük alandan küçük alana doğru görselleştirilebilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1 Dünya, 2 Türkiye ve çevresi (Avrupa, Asya ve Afrika'nın birleştiği yer / Akdeniz çevresi da kabul), 3 Türkiye, 4 Ankara ili. Her doğru ad 1 puan. b) Örnek: Türkiye → Ege Bölgesi → İzmir → Bornova (Dünya ya da kıta ile başlayan diziler de kabul). Birbirini kapsayan gerçek alanlarla dört kutu (4), doğru sıra (2), okların doğru yönde çizilmesi (2). c) Bir yerin önce büyük alandaki yeri, sonra çevresiyle ilişkisi adım adım görülür; konum daha kolay anlaşılır (2).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_06.svg",
@@ -374,7 +389,10 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   },
   {
    "tur": "açık uçlu",
@@ -396,7 +414,7 @@
      "puanlama": {
       "tam": "7.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Ankara KD, Rio de Janeiro GB, New York KB, Sidney GD. Her doğru kod 2 puan.",
-      "kismi": "7.1. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («Ankara KD, Rio de Janeiro GB, New York KB, Sidney GD») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "7.1. KISMİ PUAN: Doğru kodlanan her şehir 2 puan; harfleri doğru, sırası ters yazılan kod (DK gibi) 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -410,7 +428,7 @@
      "puanlama": {
       "tam": "7.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Ankara (KD) – Rio de Janeiro (GB); New York (KB) – Sidney (GD). Her çift 2 puan.",
-      "kismi": "7.2. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Ankara (KD) – Rio de Janeiro (GB); New York (KB) – Sidney (GD). Her çift 2 puan»).",
+      "kismi": "7.2. KISMİ PUAN: Doğru yazılan tek çift 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -420,8 +438,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Kuzey-güney bilgisi paralelden, doğu-batı bilgisi meridyenden anlaşılır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Ankara KD, Rio de Janeiro GB, New York KB, Sidney GD. Her doğru kod 2 puan. b) Ankara (KD) – Rio de Janeiro (GB); New York (KB) – Sidney (GD). Her çift 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_07.svg",
@@ -437,7 +455,10 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   },
   {
    "tur": "açık uçlu",
@@ -459,7 +480,7 @@
      "puanlama": {
       "tam": "8.1. TAM PUAN (10 PUAN)",
       "tam_cevap": "Seçim puanlanmaz. Konum türünü doğru yazma 4 puan (1. öneri mutlak, 2. öneri göreceli). Gerekçe 6 puan: örnek 2. öneri için \"turist Türkiye'yi bildiği kıta ve denizlerle ilişkilendirir\", 1. öneri için \"Türkiye'nin yerini kesin olarak gösterir\". Gerekçesiz ya da konumla ilgisiz gerekçe 0.",
-      "kismi": "8.1. KISMİ PUAN (5 PUAN): Yargıyı/sonucu doğru verip («Seçim puanlanmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 5 puan verilir.",
+      "kismi": "8.1. KISMİ PUAN: Yalnız konum türünü doğru yazan cevap 4 puan; türü doğru yazıp “daha açıklayıcı” gibi turistle ilişkilendirilmemiş gerekçe veren cevap 7 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -469,14 +490,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Mutlak konum kesin yeri, göreceli konum çevreyle ilişkiyi anlatır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Seçim puanlanmaz. Konum türünü doğru yazma 4 puan (1. öneri mutlak, 2. öneri göreceli). Gerekçe 6 puan: örnek 2. öneri için \"turist Türkiye'yi bildiği kıta ve denizlerle ilişkilendirir\", 1. öneri için \"Türkiye'nin yerini kesin olarak gösterir\". Gerekçesiz ya da konumla ilgisiz gerekçe 0.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 8,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f70f85b1"
   }
  ],
  "set_no": "O1"

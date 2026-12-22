@@ -29,7 +29,7 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (9 PUAN)",
       "tam_cevap": "Aile, sınıf/okul, basketbol takımı, dernek (gönüllü grubu); herhangi üçü.",
-      "kismi": "1.1. KISMİ PUAN (3 PUAN): İstenen 3 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «Aile, sınıf/okul, basketbol takımı, dernek (gönüllü grubu); herhangi üçü»).",
+      "kismi": "1.1. KISMİ PUAN: Doğru her grup 3 puandır; “okul” ile “sınıf”ı iki ayrı grup sayan cevaptan yalnız biri puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -42,7 +42,7 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (8 PUAN)",
       "tam_cevap": "Ailede torun; sınıfta kütüphane sorumlusu; takımda oyun kurucu; dernekte gönüllü (grubu ile doğru eşleşen herhangi ikisi).",
-      "kismi": "1.2. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («Ailede torun») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "1.2. KISMİ PUAN: Doğru eşleşen her grup-rol 4 puandır; grubunu yazmadan yalnız rolü yazan için 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -55,7 +55,7 @@
      "puanlama": {
       "tam": "1.3. TAM PUAN (8 PUAN)",
       "tam_cevap": "Örnek: kütüphane sorumlusu olarak kitapların kaydını tutmak; torun olarak dedesine yardım etmek; oyun kurucu olarak antrenmanlara katılmak. Rolüyle uyumlu her cevap kabul edilir.",
-      "kismi": "1.3. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («kütüphane sorumlusu olarak kitapların kaydını tutmak») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "1.3. KISMİ PUAN: Rolü yazıp sorumluluğu “görevini yapmak” gibi genel bırakan cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -63,11 +63,14 @@
    "puan": 25,
    "ilke": "Grup, rol ve sorumluluk metinden ayrıştırılır.",
    "veri": "",
-   "sonuc": "Gruplar metinde açıkça geçer; rol her grubun içinde verilmiştir.",
-   "surum": 1,
+   "sonuc": "a) Aile, sınıf/okul, basketbol takımı, dernek (gönüllü grubu); herhangi üçü. b) Ailede torun; sınıfta kütüphane sorumlusu; takımda oyun kurucu; dernekte gönüllü (grubu ile doğru eşleşen herhangi ikisi). c) Örnek: kütüphane sorumlusu olarak kitapların kaydını tutmak; torun olarak dedesine yardım etmek; oyun kurucu olarak antrenmanlara katılmak. Rolüyle uyumlu her cevap kabul edilir.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
-   "kaynak": "Program SB.5.1.1 · Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme — dayanak"
+   "kaynak": "Program SB.5.1.1 · Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme — dayanak",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan her soruya yapışan kalıptı; bu soruya özgü yazıldı",
+   "yama": "0aeab435"
   },
   {
    "no": 2,
@@ -91,7 +94,7 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Sınıfın istek ve önerilerini öğretmene iletmek, sınıfı temsil etmek, sınıf düzenine yardım etmek vb.",
-      "kismi": "2.1. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («Sınıfın istek ve önerilerini öğretmene iletmek, sınıfı temsil etmek,…») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "2.1. KISMİ PUAN: “Sınıfa bakmak” gibi başkanın neyi yaptığını belirtmeyen sorumluluk 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -104,7 +107,7 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (8 PUAN)",
       "tam_cevap": "Futbol/hentbol takımı gibi kalecinin bulunduğu bir spor takımı.",
-      "kismi": "2.2. KISMİ PUAN (4 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 4 puan verilir (tam puan için «Futbol/hentbol takımı gibi kalecinin bulunduğu bir spor takımı»).",
+      "kismi": "2.2. KISMİ PUAN: “Takım” ya da “spor” yazıp kalecinin bulunduğu dalı belirtmeyen cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -117,7 +120,7 @@
      "puanlama": {
       "tam": "2.3. TAM PUAN (9 PUAN)",
       "tam_cevap": "Barınaktaki hayvanlara mama ve su vermek, temizliğe yardım etmek vb.",
-      "kismi": "2.3. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («Barınaktaki hayvanlara mama ve su vermek, temizliğe yardım etmek vb») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "2.3. KISMİ PUAN: “Hayvanları sevmek” gibi yapılan işi göstermeyen cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -125,8 +128,8 @@
    "puan": 25,
    "ilke": "Grup, rol ve sorumluluk arasındaki ilişki tablo üzerinden kurulur.",
    "veri": "",
-   "sonuc": "Her satırda rol grubuna, sorumluluk rolüne uygun olmalıdır.",
-   "surum": 1,
+   "sonuc": "a) Sınıfın istek ve önerilerini öğretmene iletmek, sınıfı temsil etmek, sınıf düzenine yardım etmek vb. b) Futbol/hentbol takımı gibi kalecinin bulunduğu bir spor takımı. c) Barınaktaki hayvanlara mama ve su vermek, temizliğe yardım etmek vb.",
+   "surum": 2,
    "tablo": {
     "baslik": [
      "Satır",
@@ -158,7 +161,10 @@
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "kaynak": "Program SB.5.1.1 · Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan her soruya yapışan kalıptı; bu soruya özgü yazıldı",
+   "yama": "0aeab435"
   },
   {
    "no": 3,
@@ -182,7 +188,7 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Yeni sınıfı (ortaokul sınıfı) ve satranç kulübü.",
-      "kismi": "3.1. KISMİ PUAN (4 PUAN): İstenen 2 öğeden her doğru öğe için 4 puan verilir (beklenen öğeler «Yeni sınıfı (ortaokul sınıfı) ve satranç kulübü»).",
+      "kismi": "3.1. KISMİ PUAN: Yeni sınıf 4, satranç kulübü 4 puandır; yalnız birini yazan cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -195,7 +201,7 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (7 PUAN)",
       "tam_cevap": "Sınıf temsilcisi ve kulüp (satranç kulübü) üyesi.",
-      "kismi": "3.2. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («Sınıf temsilcisi ve kulüp (satranç kulübü) üyesi») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "kismi": "3.2. KISMİ PUAN: Sınıf temsilciliği 4, kulüp üyeliği 3 puandır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -208,7 +214,7 @@
      "puanlama": {
       "tam": "3.3. TAM PUAN (10 PUAN)",
       "tam_cevap": "Kişi yeni bir gruba katıldığında yeni roller üstlenir; gruplar değiştikçe roller de değişebilir.",
-      "kismi": "3.3. KISMİ PUAN (5 PUAN): Beklenen cevabın ana fikrini («Kişi yeni bir gruba katıldığında yeni roller üstlenir») içerip öğelerin bir kısmını eksik bırakan cevaba 5 puan verilir.",
+      "kismi": "3.3. KISMİ PUAN: “Grupları değişti.” gibi yalnız Ayşe'nin durumunu yazan cevap 5 puan; gruplarla rolleri birlikte genelleyen cevap tam puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -216,8 +222,8 @@
    "puan": 25,
    "ilke": "Yeni gruba katılan kişi yeni rol ve sorumluluklar üstlenir.",
    "veri": "",
-   "sonuc": "Ortaokul yeni sınıf ve kulüp grubunu, sınıf temsilciliği yeni rolü getirir.",
-   "surum": 3,
+   "sonuc": "a) Yeni sınıfı (ortaokul sınıfı) ve satranç kulübü. b) Sınıf temsilcisi ve kulüp (satranç kulübü) üyesi. c) Kişi yeni bir gruba katıldığında yeni roller üstlenir; gruplar değiştikçe roller de değişebilir.",
+   "surum": 4,
    "cizim": {
     "tur": "önce–sonra şeması",
     "tarif": "Solda İlkokulda (4. sınıf): Grup 4/A sınıfı, Rol nöbetçi öğrenci; ok; sağda Ortaokulda (5. sınıf): Gruplar 5/C sınıfı, satranç kulübü; Roller sınıf temsilcisi, kulüp üyesi",
@@ -229,7 +235,10 @@
    "aktarim": "🟡",
    "gorsel": "gorseller/SB.5.1.1_Y03.svg",
    "kaynak": "Program SB.5.1.1 · Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan her soruya yapışan kalıptı; bu soruya özgü yazıldı",
+   "yama": "0aeab435"
   },
   {
    "no": 4,
@@ -253,7 +262,7 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Okul korosu – solist; aile – ailenin en büyük çocuğu (abla / evlat da kabul edilir).",
-      "kismi": "4.1. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («Okul korosu – solist») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "4.1. KISMİ PUAN: Her grup-rol çifti 4 puandır; yalnız iki grubu yazan cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -266,7 +275,7 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (9 PUAN)",
       "tam_cevap": "Örnek: Konser saatini ailesine bildirip hazırlığa konserden önce ya da sonra yardım etmek; görevleri planlamak.",
-      "kismi": "4.2. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («Konser saatini ailesine bildirip hazırlığa konserden önce ya da sonra…») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "4.2. KISMİ PUAN: “İkisini de yapsın.” deyip nasıl yapacağını yazmayan cevap 4 puan; yalnız haber vermeyi yazan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -279,7 +288,7 @@
      "puanlama": {
       "tam": "4.3. TAM PUAN (8 PUAN)",
       "tam_cevap": "Solist olmadığı için konser aksayabilir, grup arkadaşları zor durumda kalabilir; rolün sorumluluğu yerine getirilmezse grup olumsuz etkilenir.",
-      "kismi": "4.3. KISMİ PUAN (4 PUAN): Yargıyı/sonucu doğru verip («Solist olmadığı için konser aksayabilir, grup arkadaşları…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 4 puan verilir.",
+      "kismi": "4.3. KISMİ PUAN: “Kötü etkilenir.” yazıp solistin yokluğunun konserde neyi aksatacağını açıklamayan cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -287,11 +296,14 @@
    "puan": 25,
    "ilke": "Farklı gruplardaki roller aynı anda sorumluluk getirebilir; planlama gerekir.",
    "veri": "",
-   "sonuc": "Rolün sorumluluğu yerine getirilmezse grup etkilenir.",
-   "surum": 2,
+   "sonuc": "a) Okul korosu – solist; aile – ailenin en büyük çocuğu (abla / evlat da kabul edilir). b) Örnek: Konser saatini ailesine bildirip hazırlığa konserden önce ya da sonra yardım etmek; görevleri planlamak. c) Solist olmadığı için konser aksayabilir, grup arkadaşları zor durumda kalabilir; rolün sorumluluğu yerine getirilmezse grup olumsuz etkilenir.",
+   "surum": 3,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
-   "kaynak": "Program SB.5.1.1 · Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme — dayanak"
+   "kaynak": "Program SB.5.1.1 · Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme — dayanak",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan her soruya yapışan kalıptı; bu soruya özgü yazıldı",
+   "yama": "0aeab435"
   }
  ]
 }

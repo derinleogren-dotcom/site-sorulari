@@ -14,6 +14,13 @@ from PIL import Image
 
 A = "/mnt/project-files/sayfa_duzeni/kod/a_duzeni.py"
 
+def hale(m):
+    """cairosvg paint-order bilmez, beyaz hale yazıyı örter: haleyi ve yazıyı ayrı çizer."""
+    if "paint-order" not in m.group(1): return m.group(0)
+    a = re.sub(r'\s(?:paint-order|stroke[\w-]*)="[^"]*"', "", m.group(1))
+    a = re.sub(r"(?:paint-order|stroke[\w-]*)\s*:[^;\"]*;?", "", a)
+    return m.group(0) + f"<text{a}>{m.group(2)}</text>"
+
 def bas(pdf):
     pdf = os.path.abspath(pdf); kl = os.path.dirname(pdf)
     if not os.path.exists(os.path.join(kl, "sorular.json")):   # Din 5-8: PDF kazanım klasöründe, JSON test/ ya da oyss/ altında
@@ -25,25 +32,30 @@ def bas(pdf):
         if au and os.path.basename(pdf) == "OYSS-cozumlu.pdf":   # İnkılap 2. ünite: OYSS dosyası setin açık uçlu maddeleri
             for j, x in enumerate(au, 1): x["no"] = j
             d["sorular"] = au; d["sinav_profili"] = "OYSS ortak"; d["baslik"] = d.get("baslik", "").replace("Site Testi", "OYSS")
+        uzun = False   # dik şema varsa görsel yüksekliği sınırı açılır; yoksa yazıları sütunda okunmayacak kadar küçülür
         for i, q in enumerate(d["sorular"]):
             g = q.get("gorsel")
             if not g: continue
             src = os.path.join(kl, g)
             if g.endswith(".svg"):
                 out = os.path.join(t, f"g{i}.png")
-                cairosvg.svg2png(url=src, write_to=out, output_width=1400, unsafe=True, background_color="white")
+                ham = open(src, encoding="utf-8").read()
+                sv = re.sub(r"<text([^>]*)>(.*?)</text>", hale, ham, flags=re.S)
+                cairosvg.svg2png(bytestring=sv.encode(), url=src, write_to=out, output_width=1400, unsafe=True, background_color="white")
                 im = Image.open(out).convert("RGB")
-                if "<image" in open(src, encoding="utf-8").read():   # fotoğraflı SVG: PNG kalırsa PDF 4 kat büyüyor
+                if "<image" in ham:   # fotoğraflı SVG: PNG kalırsa PDF 4 kat büyüyor
                     out = out[:-3] + "jpg"; im.save(out, quality=88)
                 else: im.convert("P", palette=Image.ADAPTIVE, colors=128).save(out)
                 q["gorsel"] = out
             else:
                 q["gorsel"] = src
+                with Image.open(src) as im: uzun |= im.height > .82 * im.width
         sj = os.path.join(t, "sorular.json"); json.dump(d, open(sj, "w"), ensure_ascii=False)
         hp = os.path.join(t, "a.html"); ad = os.path.basename(pdf).lower(); coz = "cozumlu" in ad or "cevapli" in ad
         r = subprocess.run(["python3", A, sj, "--html", "-o", hp] + (["--cozumlu"] if coz else []), capture_output=True, text=True)
         if r.returncode: return (pdf, "HTML " + r.stderr[-300:])
         h = open(hp).read().replace("await Promise.all([...document.images].map(i=>i.decode().catch(()=>0)));", "")
+        if uzun: h = h.replace("max-height:62mm", "max-height:92mm")
         open(hp, "w").write(h)
         tmp = os.path.join(t, "o.pdf")
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--allow-file-access-from-files",

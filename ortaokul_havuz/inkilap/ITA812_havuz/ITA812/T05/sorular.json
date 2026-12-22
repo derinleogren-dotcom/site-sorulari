@@ -10,46 +10,65 @@
  "set_no": 5,
  "sorular": [
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "kaynak türü ayırt etme",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "resim",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "sahne",
-    "tarif": "Üç katlı ahşap evlerden oluşan sokak, arkada cami silueti; bir evin üstünde işaret halkası.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (vektorkit karma)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Can'ın incelediği kaynaklar",
+     "basliklar": [
+      "Kaynak",
+      "İlk okulla ilgili bilgi"
+     ],
+     "satirlar": [
+      [
+       "Mustafa Kemal'in 1922'de Vakit gazetesinde yayımlanan hatıraları",
+       "Önce mahalle mektebine, birkaç gün sonra Şemsi Efendi Mektebine gitti"
+      ],
+      [
+       "2015'te basılan bir çizgi roman (temsilî)",
+       "Öğrenimine doğrudan Şemsi Efendi Mektebinde başladı"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Can, ailesiyle birlikte Selanik'te Mustafa Kemal'in doğduğu evi gezdi. Gezide çektiği fotoğraflara benzeyen resimde, üç katlı ahşap evlerden oluşan sokak ve işaretli ev görülmektedir. Can, dönüşünde Mustafa Kemal'in çocukluk yıllarıyla ilgili bir sunum hazırlamaya karar verdi ve sunumunda birinci elden (birincil) bir kaynak kullanmak istedi.\n\n<b>Can'ın sunumunda birinci elden kaynak olarak yer verebileceği eser hangisidir?</b>",
+   "kok": "Mustafa Kemal'in ilk okuluyla ilgili araştırma yapan Can, iki kaynakta farklı bilgilerle karşılaşmış ve bunları tabloya yazmıştır.\n\n<b>Can'ın bu farklılık karşısında yapacağı en uygun değerlendirme aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Günümüzde çekilmiş bir Atatürk belgeseli",
-    "Mustafa Kemal'in çocukluk yıllarını kendi ağzından anlattığı hatıraları",
-    "Bir ansiklopedideki Atatürk maddesi",
-    "Atatürk'ün hayatını anlatan bir çizgi roman"
+    "İki kaynak birbirinden farklı olduğu için ikisini de kullanmamalıdır.",
+    "Çizgi romanı esas almalıdır; daha yeni olduğu için daha doğrudur.",
+    "Hatırayı esas almalıdır; anlatan, olayı kendisi yaşamıştır.",
+    "İki bilgiyi birleştirip okula başlama yılını hesaplamalıdır."
    ],
-   "cevap": "B",
-   "ilke": "Birincil kaynak, olayı yaşayan kişinin ya da döneminin doğrudan ürettiği kaynaktır.",
-   "veri": "Kendi ağzından hatıra → birinci elden.",
-   "sonuc": "Cevap B.",
+   "cevap": "C",
+   "ilke": "Kaynaklar çeliştiğinde kimin, ne zaman ve hangi amaçla anlattığına bakılır; olayı yaşayanın anlatımı birinci elden kaynaktır.",
+   "veri": "Hatıra olayı yaşayan kişinin sözlerine dayanır; çizgi roman ise yıllar sonra yazılmış, olayları kısaltabilen bir kurgudur.",
+   "sonuc": "Can hatırayı esas almalı, mümkünse başka belgelerle de karşılaştırmalıdır. Cevap C.",
    "celdiriciler": {
-    "A": "Sonradan hazırlanmış ikincil kaynak.",
-    "C": "İkincil kaynak.",
-    "D": "İkincil kaynak."
+    "A": "Kaynaklar arasındaki her farkı bilginin geçersizliği sayan öğrenci seçer; kaynakların türü karşılaştırılmalıdır.",
+    "B": "Yeni tarihli kaynağı daha güvenilir sanan öğrenci seçer; çizgi roman bir kurgu eserdir.",
+    "D": "Birleştirmeyi her durumda doğru yol sanan öğrenci seçer; tabloda yıl bilgisi yoktur."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 1,
-   "gorsel": "gorseller/1.png",
+   "gorsel": "gorseller/T05_01_g2.svg",
    "mantik": "H1",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA812_T05_01"
+   "kurgu": "KG15",
+   "baglam_alani": "çelişen iki kaynak",
+   "gorsel_islev": "Kaynakların türü ve verdikleri bilgi yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "birinci el kaynak sorusu T02'de de vardı",
+   "yama": "13952c10"
   },
   {
    "kalip": "görselli",
@@ -69,113 +88,171 @@
    "kok": "Bir çocuk kitabında, Mustafa Kemal'in Selanik Askerî Rüştiyesindeki derslerine benzeyen bir matematik dersi resmedilmiş ve altına şu bilgiler yazılmıştır: Mustafa Kemal bu okulda en çok matematik dersini sevdi; kendisine verilen problemleri sınıf arkadaşlarından önce çözer, zaman zaman öğretmenine yardımcı olurdu. Öğretmeni Mustafa Bey, onun bu başarısı nedeniyle adına “Kemal” adını ekledi.\n\n<b>Kitaptaki anlatım, Mustafa Kemal'in öğrenciliğiyle ilgili hangi değerlendirmeyi en güçlü biçimde destekler?</b>",
    "secenekler": [
     "Derslerinde başarılı ve çalışkan bir öğrenci olduğunu",
-    "Ticarete ilgi duyduğunu",
-    "Sanatla hiç ilgilenmediğini",
-    "Arkadaşlarıyla anlaşamadığını"
+    "Matematik dışındaki derslere önem vermediğini",
+    "Matematik öğretmeni olmayı amaçladığını",
+    "Problemleri arkadaşlarıyla birlikte çözmeyi sevdiğini"
    ],
    "cevap": "A",
-   "ilke": "Mustafa Kemal derslerinde başarılı, çalışkan bir öğrenciydi.",
-   "veri": "Problemleri önce çözer, öğretmenine yardım eder → başarı.",
-   "sonuc": "Cevap A.",
+   "ilke": "Bir metinden, içindeki davranışların doğrudan gösterdiği özellik çıkarılır; metinde olmayan amaç ve duygular eklenmez.",
+   "veri": "Problemleri arkadaşlarından önce çözmesi ve öğretmenine yardımcı olması derslerindeki başarısını gösterir.",
+   "sonuc": "Anlatım, başarılı ve çalışkan bir öğrenci olduğunu destekler. Cevap A.",
    "celdiriciler": {
-    "B": "Metinde yok.",
-    "C": "Metinden bu sonuç çıkmaz; edebiyatla da ilgilenmiştir.",
-    "D": "Metinde yok."
+    "B": "En sevilen dersi tek önemsenen ders sanan öğrenci seçer; metinde öteki derslerden söz edilmez.",
+    "C": "Öğretmenine yardım etmesini meslek isteği sayan öğrenci seçer; metinde böyle bir amaç yoktur.",
+    "D": "“Arkadaşlarından önce” ifadesini “arkadaşlarıyla” diye okuyan öğrenci seçer; metin bunun tersini anlatır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 2,
-   "gorsel": "gorseller/2.png",
+   "gorsel": "gorseller/ITA812_T05_02.jpg",
    "mantik": "K2",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA812_T05_02"
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler metinle ilgisizdi",
+   "yama": "13952c10"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "karşılaştırma",
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "venn şeması",
-    "tarif": "İki küme, ortak alan '?'.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "İki okulun karşılaştırılması",
+     "basliklar": [
+      "Özellik",
+      "Birinci okul",
+      "İkinci okul"
+     ],
+     "satirlar": [
+      [
+       "Şehir",
+       "Selanik",
+       "Manastır"
+      ],
+      [
+       "Yaşadığı yer",
+       "Ailesine yakın",
+       "Okulda, yatılı"
+      ],
+      [
+       "Öne çıkan ilgisi",
+       "Matematik",
+       "Edebiyat ve tarih"
+      ],
+      [
+       "Mezunların geçtiği okul",
+       "Askerî İdadi",
+       "Harbiye"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Rehberli bir okul gezisinde öğrencilere, Mustafa Kemal'in okuduğu iki okulun kendine özgü yönlerini gösteren iki kesişen küme verilmiştir. Kümelerin ortak bölümü, öğrencilerin doldurması için “?” ile boş bırakılmıştır.\n\n<b>Ortak bölüme, iki okul için de geçerli olan hangi bilgi yazılmalıdır?</b>",
+   "kok": "Mustafa Kemal'in okuduğu iki okulu karşılaştıran bir öğrenci, bulduğu bilgileri tabloya yazmıştır.\n\n<b>Tabloya göre Mustafa Kemal'in ikinci okula geçtiğinde değişmeyen yönü aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Mustafa Kemal'in teğmen rütbesi aldığı okuldur.",
-    "Mustafa Kemal'in ilk öğrenimine başladığı okuldur.",
-    "Mustafa Kemal'in askerî öğrenim gördüğü okullardandır.",
-    "İstanbul'da bulunan bir okuldur."
+    "Ailesinin yakınında yaşaması",
+    "Aynı şehirde öğrenim görmesi",
+    "İlgisinin sayısal derslerde yoğunlaşması",
+    "Subaylığa götüren yolda ilerlemesi"
    ],
-   "cevap": "C",
-   "ilke": "Askerî Rüştiye ve Askerî İdadi, Mustafa Kemal'in askerî öğreniminin ilk iki basamağıdır.",
-   "veri": "İkisi de askerî okul.",
-   "sonuc": "Cevap C.",
+   "cevap": "D",
+   "ilke": "Askerî Rüştiye ve Askerî İdadi, subay yetiştiren öğrenimin art arda gelen iki basamağıdır.",
+   "veri": "Şehir, yaşanılan yer ve öne çıkan ilgi değişmiştir; her iki okulun mezunu ise bir üst askerî okula geçmektedir.",
+   "sonuc": "Değişmeyen, subaylığa götüren askerî öğrenimi sürdürmesidir. Cevap D.",
    "celdiriciler": {
-    "A": "Teğmenlik Harbiye mezuniyetiyle alınmıştır.",
-    "B": "İlk öğrenim mahalle mektebi ve Şemsi Efendi Mektebidir.",
-    "D": "Biri Selanik'te, diğeri Manastır'dadır."
+    "A": "Tatillerde Selanik'e dönmesini aile yanında yaşamak sanan öğrenci seçer; ikinci okulda yatılıdır.",
+    "B": "Şehir satırını okumayan öğrenci seçer; okul değişince şehir de değişmiştir.",
+    "C": "İlk okuldaki ilgiyi ikinciye taşıyan öğrenci seçer; ikinci okulda edebiyat ve tarih öne çıkmıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 3,
-   "gorsel": "gorseller/3.svg",
+   "gorsel": "gorseller/T05_03_g2.svg",
    "mantik": "K8",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA812_T05_03"
+   "kurgu": "KG2",
+   "baglam_alani": "iki okul",
+   "gorsel_islev": "Okulların özellikleri yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kesişen kümede boş kutu kalıbı başka sorularla aynı sahneydi",
+   "yama": "13952c10"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "hata bulma",
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "öğrenci kartları",
-    "tarif": "Dört öğrencinin bilgi kartı.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Askerî okullara giriş",
+     "basliklar": [
+      "Okul",
+      "Öğrenci alma koşulu"
+     ],
+     "satirlar": [
+      [
+       "Askerî İdadi",
+       "Rüştiyeyi bitirmek"
+      ],
+      [
+       "Harbiye",
+       "İdadiyi bitirmek"
+      ],
+      [
+       "Harp Akademisi",
+       "Harbiye'yi üstün başarıyla bitirmek"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Öğretmen, öğrencilerinden Mustafa Kemal'in İstanbul'daki öğrenim yıllarıyla ilgili birer bilgi kartı hazırlamalarını istemiştir. Elif, Can, Defne ve Ali'nin kartları panoya asılmıştır.\n\n<b>Panodaki kartlardan hangisinde, Mustafa Kemal'in daha önce okuduğu okulun yeri yanlış verilmiştir?</b>",
+   "kok": "Osmanlı Devleti'nde subay yetiştiren okulların öğrenci alma koşulları tabloda verilmiştir. Mustafa Kemal 1902 yılında Harp Akademisinde öğrenime başlamıştır.\n\n<b>Yalnızca bu bilgilere göre 1902 yılı için kesin olarak ne söylenebilir?</b>",
    "secenekler": [
-    "Elif",
-    "Can",
-    "Defne",
-    "Ali"
+    "Kurmay yüzbaşı rütbesini almış olduğu",
+    "Harbiye'yi başarıyla bitirmiş olduğu",
+    "İlk görevine başlamış olduğu",
+    "İdadiyi İstanbul'da okumuş olduğu"
    ],
-   "cevap": "C",
-   "ilke": "Mustafa Kemal Askerî İdadiyi Manastır'da okumuştur.",
-   "veri": "Defne idadinin yerini Selanik yazmıştır.",
-   "sonuc": "Cevap C.",
+   "cevap": "B",
+   "ilke": "Koşula bağlı bir okula girmiş olmak, önceki basamağın tamamlandığını gösterir.",
+   "veri": "Tabloda Harp Akademisinin koşulu Harbiye'yi üstün başarıyla bitirmektir.",
+   "sonuc": "1902'de akademiye başladığına göre Harbiye'yi başarıyla bitirmiştir. Cevap B.",
    "celdiriciler": {
-    "A": "Doğru: 1902 teğmen.",
-    "B": "Doğru: 1905 kurmay yüzbaşı.",
-    "D": "Doğru."
+    "A": "Akademiye girişi mezuniyetle karıştıran öğrenci seçer; bu rütbe 1905'te alınmıştır.",
+    "C": "Subay olmayı hemen göreve gitmek sanan öğrenci seçer; öğrenimi Harp Akademisinde sürmüştür.",
+    "D": "Harp Akademisinin şehrini önceki okula taşıyan öğrenci seçer; tabloda şehir bilgisi yoktur."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 4,
-   "gorsel": "gorseller/4.svg",
+   "gorsel": "gorseller/T05_04_g2.svg",
    "mantik": "Tip3d",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA812_T05_04"
+   "kurgu": "KG6",
+   "baglam_alani": "okullara giriş koşulu",
+   "gorsel_islev": "Okulların öğrenci alma koşulları yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "öğrenci kartlarından yanlışı bulma kalıbı fazlaydı",
+   "yama": "13952c10"
   },
   {
    "kalip": "grafikli",
@@ -194,29 +271,33 @@
    },
    "kok": "Mustafa Kemal'in doğumundan Harp Akademisini bitirdiği yıla kadar Selanik, Manastır ve İstanbul'da geçirdiği yaklaşık süreleri araştıran Hilal, bulgularını bir sütun grafiğinde göstermiştir.\n\n<b>Hilal'in grafiğinden Mustafa Kemal'in yaşamıyla ilgili hangi sonuca ulaşılabilir?</b>",
    "secenekler": [
-    "Manastır'da İstanbul'dan daha uzun süre kalmıştır.",
-    "Çocukluk ve ilk gençlik yıllarının büyük bölümünü doğduğu şehir ve çevresinde geçirmiştir.",
-    "En kısa süre bulunduğu şehir İstanbul'dur.",
-    "Üç şehirde de eşit süre kalmıştır."
+    "Manastır'da geçirdiği süre İstanbul'dakinden daha uzundur.",
+    "Yaşamının bu bölümünde en uzun süreyi doğduğu şehirde geçirmiştir.",
+    "Manastır ve İstanbul'daki yılların toplamı Selanik'teki yıllardan fazladır.",
+    "En çok İstanbul'da bulunduğu için kişiliği orada oluşmuştur."
    ],
    "cevap": "B",
    "ilke": "Mustafa Kemal 1881-1896 arasında Selanik ve çevresinde yaşamıştır.",
    "veri": "Selanik 15 > İstanbul 6 > Manastır 3.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Çocukluk ve ilk gençlik yıllarının büyük bölümünü doğduğu şehir ve çevresinde geçirmiştir. Cevap B.",
    "celdiriciler": {
-    "A": "Manastır 3, İstanbul 6.",
-    "C": "En kısa Manastır'dır.",
-    "D": "Süreler farklıdır."
+    "A": "İki kısa sütunu karıştıran öğrenci seçer; Manastır'da 3, İstanbul'da 6 yıl geçirmiştir.",
+    "C": "İki süreyi toplamadan tahmin eden öğrenci seçer; toplam 9 yıl, Selanik 15 yıldır.",
+    "D": "Öğrenimin tamamlandığı şehri en uzun kalınan yer sanan öğrenci seçer; grafik kişilik hakkında bilgi vermez."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 5,
    "gorsel": "gorseller/5.png",
    "mantik": "S1",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "57fa80a2"
   },
   {
    "kalip": "öncüllü",
@@ -247,91 +328,148 @@
    "mantik": "K1",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "birak"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "görüş değerlendirme",
    "zorluk": "orta",
    "uyaran": "resim",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "öğrenciler ve balonlar",
-    "tarif": "Üç öğrenci, üstlerinde konuşma balonları.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (vektorkit karma)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Rapla günleri",
+     "basliklar": [
+      "Konu",
+      "Bilgi"
+     ],
+     "satirlar": [
+      [
+       "İş",
+       "Çiftlik işlerine yardım etti"
+      ],
+      [
+       "Görev",
+       "Kardeşi Makbule ile tarlayı kargalardan korudu"
+      ],
+      [
+       "Okul",
+       "Düzenli bir okula gidemedi"
+      ],
+      [
+       "Sonuç",
+       "Annesi onu öğrenimi için Selanik'e gönderdi"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Babasının ölümünden sonra Mustafa Kemal, annesi ve kız kardeşiyle birlikte bir süre dayısının Rapla'daki çiftliğinde yaşamıştır. Ali, Zeynep ve Emre (soldan sağa), bu dönemle ilgili yorumlarını konuşma balonlarında dile getirmiştir.\n\n<b>Rapla günleriyle ilgili bilinenler dikkate alındığında hangi öğrencilerin yorumu kabul edilebilir?</b>",
+   "kok": "Babasının ölümünden sonra Mustafa Kemal, annesi ve kız kardeşiyle bir süre dayısının Rapla'daki çiftliğinde yaşamıştır. O günlere ait bilgiler tabloda verilmiştir.\n\n<b>Rapla günlerini hem kişilik gelişimi hem de öğrenim hayatı bakımından doğru değerlendiren cümle hangisidir?</b>",
    "secenekler": [
-    "Yalnız Ali",
-    "Ali ve Zeynep",
-    "Ali ve Emre",
-    "Zeynep ve Emre"
+    "Doğayı tanımış, öğrenimini çiftlikte tamamlamıştır.",
+    "Sorumluluk almayı öğrenmiş, düzenli öğrenimi ise aksamıştır.",
+    "Askerî disiplin kazanmış, öğrenimi ise aksamıştır.",
+    "Sorumluluk almayı öğrenmiş, düzenli öğrenimi de hızlanmıştır."
    ],
-   "cevap": "C",
-   "ilke": "Rapla'da Mustafa Kemal çiftlik işleriyle uğraşıp sorumluluk almış, okuldan uzak kalmış; annesi onu öğrenimine devam etmesi için Selanik'e göndermiştir.",
-   "veri": "Zeynep yanlış: öğrenimine ara vermiştir.",
-   "sonuc": "Cevap C.",
+   "cevap": "B",
+   "ilke": "Bir dönem birden çok ölçütle değerlendirilirken her ölçüt için ayrı kanıt aranır.",
+   "veri": "İş yapması ve tarlayı beklemesi sorumluluk kazandırmıştır; düzenli bir okulun olmaması ve Selanik'e gönderilmesi öğrenimin aksadığını gösterir.",
+   "sonuc": "Rapla günleri sorumluluk kazandırmış ama öğrenimi aksatmıştır. Cevap B.",
    "celdiriciler": {
-    "A": "Emre'nin yorumu da doğrudur.",
-    "B": "Zeynep'in yorumu yanlıştır.",
-    "D": "Zeynep'in yorumu yanlıştır."
+    "A": "Kısa süreli denemeleri tamamlanmış öğrenim sanan öğrenci seçer; annesi onu okul için Selanik'e göndermiştir.",
+    "C": "Öğrenimle ilgili kısmı doğru bulup disiplini çiftliğe bağlayan öğrenci seçer; askerî disiplin askerî okulda kazanılmıştır.",
+    "D": "Kişilikle ilgili kısmı doğru bulup öğrenim satırlarını okumayan öğrenci seçer; düzenli bir okula gidememiştir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 7,
-   "gorsel": "gorseller/7.png",
+   "gorsel": "gorseller/T05_07_g2.svg",
    "mantik": "K13",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA812_T05_07"
+   "kurgu": "KG8",
+   "baglam_alani": "Rapla günleri",
+   "gorsel_islev": "Rapla günlerine ait bilgiler yalnız tablodadır.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "57fa80a2"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "kronoloji",
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "olay kartları",
-    "tarif": "I–IV dört olay kartı.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Film sahneleri (temsilî)",
+     "basliklar": [
+      "Sahne",
+      "İçerik"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "Matematik öğretmeni Mustafa Bey tahtaya bir problem yazar."
+      ],
+      [
+       "II",
+       "Mustafa Kemal tek başına Fransızca kitap okur."
+      ],
+      [
+       "III",
+       "Ömer Naci şiir okur; Mustafa Kemal ilk kez şiir kitabı ister."
+      ],
+      [
+       "IV",
+       "Mustafa Kemal ile Ömer Naci okul bahçesinde yürür."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in öğrenim hayatını konu alan bir kısa film için dört sahne I-IV numaralı kartlara yazılmıştır. Kurgucu, kartları çekim sırasına göre değil, rastgele dizmiştir.\n\n<b>Film, olayları yaşandıkları sırayla anlatacaksa sahneler nasıl sıralanmalıdır?</b>",
+   "kok": "Mustafa Kemal'in gençliğini anlatan bir kısa filmin yönetmeni, bir kişinin Mustafa Kemal'i etkilemesini ve bu etkinin onda yol açtığı değişikliği aynı sahnede göstermek istemektedir.\n\n<b>Yönetmenin isteğini karşılayan sahne hangisidir?</b>",
    "secenekler": [
-    "III - IV - I - II",
-    "III - I - IV - II",
-    "IV - III - I - II",
-    "III - IV - II - I"
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
-   "cevap": "A",
-   "ilke": "Askerî Rüştiye (1893) → Askerî İdadi (1896) → Osmanlı-Yunan Savaşı (1897) → Harbiye mezuniyeti (1902).",
-   "veri": "Savaş idadi yıllarındadır.",
-   "sonuc": "Cevap A.",
+   "cevap": "C",
+   "ilke": "Neden-sonuç ilişkisi, hem etkileyen kişinin hem de onda oluşan değişikliğin gösterilmesiyle kurulur.",
+   "veri": "I yalnız nedeni, II yalnız davranışı, IV yalnız birlikte olmayı gösterir; III'te Ömer Naci'nin şiiri ile yeni başlayan ilgi birliktedir.",
+   "sonuc": "Etki ile değişikliği birlikte gösteren III. sahnedir. Cevap C.",
    "celdiriciler": {
-    "B": "Savaş idadiye girişten sonradır.",
-    "C": "Rüştiye idadiden öncedir.",
-    "D": "Savaş Harbiye mezuniyetinden öncedir."
+    "A": "Etkileyen kişiyi görmeyi yeterli sayan öğrenci seçer; sahnede Mustafa Kemal'deki değişiklik yoktur.",
+    "B": "Mustafa Kemal'in davranışını görmeyi yeterli sayan öğrenci seçer; sahnede onu etkileyen kişi yoktur.",
+    "D": "İki kişinin birlikte olmasını etki sayan öğrenci seçer; sahnede yeni bir ilgi ya da davranış yoktur."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 8,
-   "gorsel": "gorseller/8.svg",
+   "gorsel": "gorseller/T05_08_g2.svg",
    "mantik": "K7",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA812_T05_08"
+   "kurgu": "KG17",
+   "baglam_alani": "film sahneleri",
+   "gorsel_islev": "Sahnelerin içeriği yalnız tablodadır.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kart sıralama kalıbı kazanımda 5 kez vardı",
+   "yama": "13952c10"
   },
   {
    "kalip": "uzun şıklı",
@@ -348,103 +486,163 @@
    ],
    "cevap": "A",
    "ilke": "Mustafa Kemal öğrenimini Osmanlı askerî okullarında tamamlamıştır; Avrupa'da üniversite eğitimi almamıştır.",
-   "veri": "A, B, C gerçek deneyimlerdir.",
-   "sonuc": "Cevap A.",
+   "veri": "Ömer Naci ile arkadaşlık, Selanik'te büyüme ve Şemsi Efendi Mektebi gerçek deneyimlerdir; Avrupa'da hukuk öğrenimi görmemiştir.",
+   "sonuc": "Yaşanmamış deneyim, Avrupa'da hukuk eğitimi almasıdır. Cevap A.",
    "celdiriciler": {
-    "B": "Gerçek deneyim: Ömer Naci.",
-    "C": "Gerçek deneyim: Selanik.",
-    "D": "Gerçek deneyim: Şemsi Efendi Mektebi."
+    "B": "Askerî okulda edebiyatla uğraşılmadığını sanan öğrenci seçer; bu deneyim gerçekten yaşanmıştır.",
+    "C": "Selanik'in farklı topluluklardan oluştuğunu bilmeyen öğrenci seçer; bu deneyim gerçekten yaşanmıştır.",
+    "D": "Yalnız mahalle mektebini hatırlayan öğrenci seçer; babasının isteğiyle okul değiştirmiştir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 9,
    "mantik": "K4",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çözüm şık harflerine bağlıydı, gerekçeler üç sözcüktü",
+   "yama": "13952c10"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "bilgi değerlendirme",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "D/Y ağacı",
-    "tarif": "Üç yargı, sekiz çıkış.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Tanıştığı kişiler",
+     "basliklar": [
+      "Kişi",
+      "Tanıştıkları okul"
+     ],
+     "satirlar": [
+      [
+       "Şemsi Efendi",
+       "Selanik'teki ilkokul"
+      ],
+      [
+       "Mustafa Bey",
+       "Selanik Askerî Rüştiyesi"
+      ],
+      [
+       "Ömer Naci",
+       "Manastır Askerî İdadisi"
+      ],
+      [
+       "Mehmet Tevfik Bey",
+       "Manastır Askerî İdadisi"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in ailesi ve okuduğu şehirlerle ilgili üç yargıdan oluşan doğru-yanlış ağacı, sınıfın tarih köşesine asılmıştır. Teneffüste ağacı çözen Kuzey, Y1'den başlayıp her yargıyı doğru (D) ya da yanlış (Y) diye değerlendirerek okları izlemiştir.\n\n<b>Kuzey'in bütün değerlendirmeleri doğruysa vardığı çıkışın numarası kaçtır?</b>",
+   "kok": "Mustafa Kemal 1893-1896 yıllarında Selanik Askerî Rüştiyesinde, 1896-1899 yıllarında Manastır Askerî İdadisinde okumuştur. Bir öğrenci, onun hayatında yer alan dört kişiyi ve nerede tanıştıklarını tabloya yazmıştır.\n\n<b>1898 yılında geçen bir hikâyede, Mustafa Kemal'in okulda her gün görüştüğü kişiler olarak kimler yer alabilir?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "Mustafa Bey ve Ömer Naci",
+    "Şemsi Efendi ve Mustafa Bey",
+    "Şemsi Efendi ve Mehmet Tevfik Bey",
+    "Ömer Naci ve Mehmet Tevfik Bey"
    ],
    "cevap": "D",
-   "ilke": "Annesi Zübeyde Hanım'dır; Askerî Rüştiye Selanik'te, Harp Akademisi İstanbul'dadır.",
-   "veri": "D → Y → Y.",
-   "sonuc": "Cevap D (4. çıkış).",
+   "ilke": "Bir kişinin hikâyede yer alabilmesi için o yıl aynı okulda bulunması gerekir.",
+   "veri": "1898, 1896-1899 aralığındadır; Mustafa Kemal bu yıllarda Manastır Askerî İdadisindedir.",
+   "sonuc": "Bu okulda tanıştığı kişiler Ömer Naci ile Mehmet Tevfik Bey'dir. Cevap D.",
    "celdiriciler": {
-    "A": "Y2 ve Y3 doğru sanılmış.",
-    "B": "Y2 doğru sanılmış.",
-    "C": "Y3 doğru sanılmış."
+    "A": "Yalnız “Kemal” adını ve edebiyatı hatırlayan öğrenci seçer; Mustafa Bey Selanik'teki okulun öğretmenidir.",
+    "B": "Tablonun ilk iki satırını seçen öğrenci işaretler; ikisi de Selanik'teki okullardandır.",
+    "C": "Tarih öğretmenini doğru bulup ilkokulu yıllarla karşılaştırmayan öğrenci seçer."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 10,
-   "gorsel": "gorseller/10.svg",
+   "gorsel": "gorseller/T05_10_g2.svg",
    "mantik": "K12",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG13",
+   "baglam_alani": "kişiler ve yıllar",
+   "gorsel_islev": "Kişilerle tanışılan okullar yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y ağacı kalıbı kazanımda 8 kez vardı",
+   "yama": "13952c10"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "tablo tamamlama",
    "zorluk": "zor",
    "uyaran": "tablo",
    "kok_tipi": "olumlu",
    "cizim": {
     "tur": "tablo",
-    "tarif": "Üç satırlık öğrenim tablosu, iki boş hücre (I, II).",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Mustafa Kemal'in öğrenim yolculuğu",
+     "basliklar": [
+      "Şehir",
+      "Okul",
+      "Kişiliğine etkisi"
+     ],
+     "satirlar": [
+      [
+       "Selanik",
+       "Şemsi Efendi Mektebi, Askerî Rüştiye",
+       "Çağdaş eğitim ve matematik başarısı"
+      ],
+      [
+       "Manastır",
+       "Askerî İdadi",
+       "Edebiyat ve tarih ilgisi"
+      ],
+      [
+       "İstanbul",
+       "Harbiye, Harp Akademisi",
+       "Ülkenin siyasi sorunlarına ilgi"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "“Mustafa Kemal'in öğrenim yolculuğu” başlıklı bir tabloda dönem, şehir, okul ve okulun kişiliğine etkisi sütunları yer almaktadır. Tabloyu hazırlayan Doruk, iki hücreyi (I ve II) henüz doldurmamıştır.\n\n<b>Doruk'un I ve II numaralı hücrelere yazması gereken bilgiler hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "“Mustafa Kemal'in öğrenim yolculuğu” başlıklı tabloyu hazırlayan Doruk, tablonun altına bütün satırları özetleyen tek bir cümle yazacaktır.\n\n<b>Doruk'un yazması gereken cümle aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "I: Harbiye — II: Ömer Naci'nin etkisiyle edebiyata ilgi duydu.",
-    "I: Şemsi Efendi Mektebi — II: Ömer Naci'nin etkisiyle edebiyata ilgi duydu.",
-    "I: Şemsi Efendi Mektebi — II: Kurmay yüzbaşı rütbesini aldı.",
-    "I: Mülkiye Rüştiyesi — II: Teğmen rütbesini aldı."
+    "Kişiliği Selanik'te oluşmuş, sonraki şehirlerde değişmemiştir.",
+    "Kişiliğini en çok etkileyen şehir İstanbul olmuştur.",
+    "Öğrenim gördüğü her şehir kişiliğine farklı bir yön katmıştır.",
+    "Şehir değiştirmesi, ilgi duyduğu alanları bırakmasına yol açmıştır."
    ],
-   "cevap": "B",
-   "ilke": "Selanik'te çağdaş eğitimi Şemsi Efendi Mektebinde aldı; Manastır'da Ömer Naci'nin etkisiyle edebiyata yöneldi.",
-   "veri": "I: yeni usul okul. II: Manastır dönemi etkisi.",
-   "sonuc": "Cevap B.",
+   "cevap": "C",
+   "ilke": "Özet cümlesi, tablonun yalnız bir satırını değil bütün satırlarını kapsamalı ve tabloda olmayan bir yargı içermemelidir.",
+   "veri": "Selanik çağdaş eğitimi, Manastır edebiyat ve tarih ilgisini, İstanbul siyasi sorunlara ilgiyi öne çıkarmıştır.",
+   "sonuc": "Üç satırın ortak anlamı, her şehrin ayrı bir katkısı olduğudur. Cevap C.",
    "celdiriciler": {
-    "A": "Harbiye İstanbul'dadır.",
-    "C": "Kurmay yüzbaşılık İstanbul'da (1905).",
-    "D": "Mülkiye Rüştiyesi yeni usul ilk öğrenim okulu değildir; teğmenlik İstanbul'da."
+    "A": "Yalnız ilk satıra bakan öğrenci seçer; Manastır ve İstanbul satırları yeni etkiler göstermektedir.",
+    "B": "Son satırı en önemli satır sanan öğrenci seçer; tabloda etkilerin büyüklüğü karşılaştırılmamıştır.",
+    "D": "Yeni ilgiyi eskisinin bırakılması sayan öğrenci seçer; tabloda bırakılan bir ilgi yazmaz."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 11,
-   "gorsel": "gorseller/11.svg",
+   "gorsel": "gorseller/T05_11_g2.svg",
    "mantik": "K5",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "baglam_alani": "öğrenim yolculuğu",
+   "gorsel_islev": "Şehirlerin etkileri yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "tabloda boş hücre kalıbı fazlaydı",
+   "yama": "13952c10"
   },
   {
    "kalip": "uzun şıklı",
@@ -455,27 +653,31 @@
    "kok": "Zeynep, “Mustafa Kemal'in okuduğu okullar onun kişiliğini nasıl etkiledi?” konulu bir araştırma ödevi hazırlayacak ve önce araştırmasını yönlendirecek alt sorular belirleyecektir.\n\n<b>Zeynep'in listesindeki alt sorulardan hangisi, okul ile kişilik arasındaki ilişkiyi araştırmasına <u>katkı sağlamaz</u>?</b>",
    "secenekler": [
     "Şemsi Efendi Mektebinde uygulanan yeni öğretim yöntemleri Mustafa Kemal'in düşünce yapısını nasıl etkilemiş olabilir?",
-    "Mustafa Kemal'in doğduğu evin bugün kaç ziyaretçi tarafından gezildiği ve evin hangi renkte boyandığı nedir?",
+    "Selanik Askerî Rüştiyesinin binası hangi yıl yapılmış ve okulda o yıllarda kaç öğretmen görev almıştır?",
     "Manastır'daki okul arkadaşları Mustafa Kemal'in edebiyata ve hitabete ilgisini nasıl artırmış olabilir?",
     "Askerî okullardaki düzen ve kurallar Mustafa Kemal'in çalışma alışkanlıklarına nasıl yansımış olabilir?"
    ],
    "cevap": "B",
-   "ilke": "Araştırma konusu okulların kişiliğe etkisidir; evin bugünkü ziyaretçi sayısı ve rengi bu konuyla ilgisizdir.",
-   "veri": "A, B, C okul-kişilik ilişkisini sorar.",
-   "sonuc": "Cevap B.",
+   "ilke": "Araştırma sorusunun iki öğesi okul ve kişiliktir; alt sorular bu ikisini birbirine bağlamalıdır.",
+   "veri": "Bina ve öğretmen sayısı okulla ilgilidir ama Mustafa Kemal'in kişiliğine değinmez; öteki sorular iki öğeyi de içerir.",
+   "sonuc": "Katkı sağlamayan soru, binanın yapım yılını ve öğretmen sayısını sorandır. Cevap B.",
    "celdiriciler": {
-    "A": "Okul-kişilik ilişkisi.",
-    "C": "Okul çevresi-kişilik ilişkisi.",
-    "D": "Okul-kişilik ilişkisi."
+    "A": "Öğretim yönteminin kişilikle ilgisini kuramayan öğrenci seçer; soru okul ile düşünce yapısını ilişkilendirir.",
+    "C": "Arkadaşları okul çevresinden saymayan öğrenci seçer; soru okul çevresi ile ilgiyi ilişkilendirir.",
+    "D": "Çalışma alışkanlığını kişilikten ayrı düşünen öğrenci seçer; soru okul düzeni ile alışkanlığı ilişkilendirir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 12,
    "mantik": "Tip3k",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık konuyla ilgisizliğinden hemen anlaşılıyordu, çözümde şık harfi vardı",
+   "yama": "13952c10"
   },
   {
    "kalip": "bağlam",
@@ -483,7 +685,7 @@
    "zorluk": "orta",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Elif, Mustafa Kemal'in Manastır yıllarını anlatan bir kompozisyon için şu cümleleri yazmıştır:\n(1) Mustafa Kemal 1896 yılında Manastır Askerî İdadisine girdi.\n(2) Burada şiire ve edebiyata ilgi duyan Ömer Naci ile arkadaş oldu.\n(3) Bu yıllarda Fransızca öğrenmek için çaba gösterdi.\n(4) 1898 yılında Manastır'dan ayrılarak Harp Akademisine girdi.\n\n<b>Elif'in kompozisyonunda okul sırasını yanlış veren cümle kaç numaralıdır?</b>",
+   "kok": "Elif, Mustafa Kemal'in Manastır yıllarını anlatan bir kompozisyon için şu cümleleri yazmıştır:\n\n(1) Mustafa Kemal 1896 yılında Manastır Askerî İdadisine girdi. (2) Burada şiire ve edebiyata ilgi duyan Ömer Naci ile arkadaş oldu. (3) Bu yıllarda Fransızca öğrenmek için çaba gösterdi. (4) 1899 yılında Manastır'dan ayrılarak Harp Akademisine girdi.\n\n<b>Elif'in kompozisyonunda okul sırasını yanlış veren cümle kaç numaralıdır?</b>",
    "secenekler": [
     "1",
     "2",
@@ -491,64 +693,95 @@
     "4"
    ],
    "cevap": "D",
-   "ilke": "Mustafa Kemal 1899'da İstanbul'daki Harbiye'ye girmiş, Harp Akademisine 1902'de geçmiştir.",
-   "veri": "İdadiden sonra Harbiye gelir.",
-   "sonuc": "Cevap D.",
+   "ilke": "Askerî öğrenimin sırası rüştiye, idadi, Harbiye ve Harp Akademisidir.",
+   "veri": "1899'da idadiden sonra Harbiye'ye girmiş, Harp Akademisine 1902'de geçmiştir.",
+   "sonuc": "Okul sırasını 4. cümle yanlış vermiştir. Cevap D.",
    "celdiriciler": {
-    "A": "Doğru bilgi.",
-    "B": "Doğru bilgi.",
-    "C": "Doğru bilgi."
+    "A": "İdadiye giriş yılını rüştiyeninkiyle karıştıran öğrenci seçer; 1896 doğrudur.",
+    "B": "Ömer Naci ile Harbiye'de tanışıldığını sanan öğrenci seçer; cümle doğrudur.",
+    "C": "Fransızca çalışmasını İstanbul yıllarına yerleştiren öğrenci seçer; çaba Manastır'da başlamıştır."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 13,
    "mantik": "K10",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "4. cümlede hem yıl hem okul yanlıştı",
+   "yama": "13952c10"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "bilgi değerlendirme",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "numaralı ifade kartı",
-    "tarif": "1–4 dört ifade.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Okulu kim seçti?",
+     "basliklar": [
+      "Sıra",
+      "Okul",
+      "Seçimde etkili olan"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Mahalle mektebi",
+       "Annesi"
+      ],
+      [
+       "2",
+       "Şemsi Efendi Mektebi",
+       "Babası"
+      ],
+      [
+       "3",
+       "Askerî Rüştiye",
+       "Kendisi (annesi karşıydı)"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Tarih sınavına hazırlanan Defne, çalışma kâğıdındaki dört ifadeyi doğru (D) ya da yanlış (Y) olarak işaretleyecektir. İfadeler Mustafa Kemal'in ailesi ve öğrenimiyle ilgilidir.\n\n<b>Defne'nin bütün ifadeleri doğru değerlendirmesi için 1'den 4'e kadar hangi işaretleri koyması gerekir?</b>",
+   "kok": "Defne, Mustafa Kemal'in Selanik'te gittiği okulları gidiş sırasına göre yazmış ve her okulun kimin isteğiyle seçildiğini araştırmıştır.\n\n<b>Defne'nin tablosundan hangi değişim anlaşılır?</b>",
    "secenekler": [
-    "D, Y, D, Y",
-    "D, D, Y, Y",
-    "Y, Y, D, D",
-    "D, Y, Y, D"
+    "Öğrenimiyle ilgili kararlarda zamanla kendisi söz sahibi olmuştur.",
+    "Yıllar geçtikçe kararlarda annesinin etkisi artmıştır.",
+    "Okul seçimleri baştan sona babasının isteğine göre yapılmıştır.",
+    "Kararlar önce kendisine, sonra ailesine bırakılmıştır."
    ],
    "cevap": "A",
-   "ilke": "Kereste ticareti ve Kemal adı doğrudur; ilk okulu mahalle mektebidir, idadi Manastır'dadır.",
-   "veri": "D, Y, D, Y.",
-   "sonuc": "Cevap A.",
+   "ilke": "Değişimi bulmak için tablonun ilk ve son satırları zaman sırasına göre karşılaştırılır.",
+   "veri": "İlk okulları annesi ve babası seçmiş, Askerî Rüştiyeyi ise annesine haber vermeden kendisi seçmiştir.",
+   "sonuc": "Zamanla kendi öğrenimiyle ilgili kararı kendisi verir olmuştur. Cevap A.",
    "celdiriciler": {
-    "B": "İkinci ve üçüncü ifade ters.",
-    "C": "Birinci ve dördüncü ifade ters.",
-    "D": "Üçüncü ve dördüncü ifade ters."
+    "B": "Tablonun ilk satırındaki anneyi son satıra taşıyan öğrenci seçer; annesi son seçime karşıdır.",
+    "C": "Şemsi Efendi satırını tüm okullara genelleyen öğrenci seçer; öteki satırlarda başka kişiler vardır.",
+    "D": "Tabloyu aşağıdan yukarıya okuyan öğrenci seçer; değişim bunun tersi yöndedir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 14,
-   "gorsel": "gorseller/14.svg",
+   "gorsel": "gorseller/T05_14_g2.svg",
    "mantik": "K9",
    "ogrenme_ciktisi": "İTA.8.1.2 Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur.",
    "kaynak": "Program İTA.8.1.2 · Mustafa Kemal'in çocukluk ve öğrenim hayatından hareketle onun kişilik özelliklerinin oluşumu hakkında çıkarımlarda bulunur. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA812_T05_14"
+   "kurgu": "KG2",
+   "baglam_alani": "okul seçiminde söz hakkı",
+   "gorsel_islev": "Okulu seçen kişiler yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y dizisi kalıbı fazlaydı",
+   "yama": "13952c10"
   }
  ]
 }

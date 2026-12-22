@@ -15,7 +15,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + rol çıkarma",
-   "kok": "Can, gelecekte dâhil olabileceği dört grubu bir şemada kendi adına kesik çizgilerle bağlıyor.\n\nCan'ın şemasına göre gelecekte üstlenebileceği roller hangi seçenekte birlikte verilmiştir?",
+   "kok": "Can, gelecekte dâhil olabileceği dört grubu bir şemada kendi adına kesik çizgilerle bağlıyor.\n\n<b>Can'ın şemasına göre gelecekte üstlenebileceği roller hangi seçenekte birlikte verilmiştir?</b>",
    "secenekler": [
     "Üniversite öğrencisi, sağlık çalışanı, gönüllü, ebeveyn",
     "İlkokul öğrencisi, sağlık çalışanı, gönüllü, torun",
@@ -51,7 +51,9 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -59,44 +61,80 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + varsayım",
-   "kok": "Müzedeki \"İnsan ve Hayat\" bölümünde bir pano, insanın hayat evrelerini ve her evreyi simgeleyen birer nesneyi gösteriyor.\n\nPanodaki kişinin okul çağından yetişkinliğe geçerken grupları ve rollerinde hangi değişikliğin olması beklenir?",
+   "kalip": "tablolu + hata bulma",
+   "kok": "Asya, dört rolünün getirdiği hakları ve sorumlulukları tabloya yazıyor. Bir satırda hak ile sorumluluğun yerini karıştırıyor.\n\n<b>Asya'nın hatası hangi rolün satırındadır?</b>",
    "secenekler": [
-    "Aile grubundan ayrılıp hiçbir gruba dâhil olmaması",
-    "Okuldaki öğrenci rolünü bırakıp bir meslek grubunda çalışması",
-    "Oyun grubuna yeniden katılarak çocuk rolüne dönmesi",
-    "Emekli olarak iş yerindeki görevinden ayrılması"
+    "Öğrenci",
+    "Kütüphane üyesi",
+    "Takım oyuncusu",
+    "Seçmen"
    ],
-   "cevap": "B",
-   "ilke": "Eğitim tamamlandığında meslek grubuna geçilir.",
+   "cevap": "C",
+   "ilke": "Hak, rolün kişiye tanıdığı olanak; sorumluluk, rolün kişiden beklediği davranıştır.",
    "veri": "",
-   "sonuc": "Okul çantası öğrenciliği, kitaplar ise yetişkinlikteki meslek ve çalışma hayatını simgeler. Bu geçişte öğrencilik biter, çalışan rolü başlar. Cevap B.",
+   "sonuc": "Antrenmana düzenli gelmek oyuncudan beklenen bir sorumluluktur; malzemelerden yararlanmak ise hakkıdır. Bu satırda ikisi yer değiştirmiştir. Cevap C.",
    "celdiriciler": {
-    "A": "Aile grubu yetişkinlikte de sürer.",
-    "C": "Çocukluk evresine dönülmez.",
-    "D": "Emeklilik yaşlılık evresiyle ilgilidir."
+    "A": "Derse katılmayı yalnız görev sanır; eğitim almak öğrencinin hakkıdır.",
+    "B": "Kitap almayı görev sanır; ödünç almak üyelikten doğan haktır.",
+    "D": "Sonuca saygıyı hak sanır; oy kullanan herkesten beklenen sorumluluktur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_02.svg",
+   "gorsel": "gorseller/T03_02_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "zaman şeridi",
-    "tarif": "Hayat evreleri (V01)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Asya'nın tablosu",
+     "basliklar": [
+      "Rol",
+      "Hak",
+      "Sorumluluk"
+     ],
+     "satirlar": [
+      [
+       "Öğrenci",
+       "Eğitim almak",
+       "Ödevlerini yapmak"
+      ],
+      [
+       "Kütüphane üyesi",
+       "Ödünç kitap almak",
+       "Kitabı zamanında geri vermek"
+      ],
+      [
+       "Takım oyuncusu",
+       "Antrenmana düzenli gelmek",
+       "Takım malzemelerinden yararlanmak"
+      ],
+      [
+       "Seçmen",
+       "Oy kullanmak",
+       "Seçimin sonucuna saygı göstermek"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 2,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "baglam_alani": "haklar ve sorumluluklar",
+   "gorsel_islev": "Öğrenci hangi satırda yer değiştirme olduğunu yalnız tablodan görür.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "hayat evreleri görseli 3 soruda kullanılıyordu",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "kolay",
@@ -105,7 +143,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + eşleştirme",
-   "kok": "Elif, meslekler konulu ödevinde altı meslekten birer kişinin resmini numaralandırıyor. Elif'in annesi yirmi yıldır tarlasında buğday ve sebze yetiştiriyor; bu yıl köyün tarım kooperatifine başkan seçildi.\n\nElif'in annesinin dâhil olduğu meslek grubu ödevdeki kaç numaralı resimde gösterilmiştir?",
+   "kok": "Elif, meslekler konulu ödevinde altı meslekten birer kişinin resmini numaralandırıyor. Elif'in annesi yirmi yıldır tarlasında buğday ve sebze yetiştiriyor; bu yıl köyün tarım kooperatifine başkan seçildi.\n\n<b>Elif'in annesinin dâhil olduğu meslek grubu ödevdeki kaç numaralı resimde gösterilmiştir?</b>",
    "secenekler": [
     "1",
     "2",
@@ -141,52 +179,85 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "birak"
   },
   {
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "resim",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + yeni rol",
-   "kok": "Bir aile, evlerinin duvarına yıllar içinde çekilmiş dört fotoğrafı sırayla numaralandırarak asıyor.\n\n1 numaralı fotoğraftan 2 numaralı fotoğrafa geçerken anne ve babanın aile grubunda kazandığı yeni rol nedir?",
+   "kalip": "tablolu + öngörü",
+   "kok": "Elif, ailesindeki kişilerin kendisine yakınlığını bir tabloya yazıyor. Selma Hanım yakında ikinci çocuğunu dünyaya getirecektir.\n\n<b>Bebek doğduğunda tablodaki kişilerden hangisi daha önce hiç üstlenmediği bir aile rolü kazanır?</b>",
    "secenekler": [
-    "Dede ve nine olmak",
-    "Eş olmak",
-    "Kardeş olmak",
-    "Anne ve baba olmak"
+    "Selma Hanım",
+    "Murat Bey",
+    "Hasan Bey",
+    "Elif"
    ],
    "cevap": "D",
-   "ilke": "Aileye yeni bir üyenin katılması, diğer üyelere yeni roller kazandırır.",
+   "ilke": "Aileye yeni bir üyenin katılması bazı kişilere yeni rol kazandırır, bazılarının rolünü değiştirmez.",
    "veri": "",
-   "sonuc": "2 numaralı fotoğrafta aileye bir çocuk katılmıştır. Eş olan iki kişi, çocuğun doğmasıyla anne ve baba rolünü de kazanmıştır. Cevap D.",
+   "sonuc": "Elif ailenin tek çocuğudur; bebek doğunca ilk kez abla olur. Diğerleri anne, dayı ve dede rollerini Elif'in doğumuyla zaten kazanmıştır. Cevap D.",
    "celdiriciler": {
-    "A": "Dede ve nine olmak için torun gerekir.",
-    "B": "Eş olmak 1 numaralı fotoğrafta zaten vardır.",
-    "C": "Kardeşlik çocuklar arasındaki roldür."
+    "A": "İkinci kez anne olmayı yeni rol sanır; Elif doğduğunda anne olmuştur.",
+    "B": "Bebeğin dayısı olmasına bakar; Elif'in de dayısıdır.",
+    "C": "Bebeğin dedesi olmasına bakar; Elif doğduğunda dede olmuştur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_04.svg",
+   "gorsel": "gorseller/T03_04_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "4 fotoğraf",
-    "tarif": "Ailenin değişimi (V08)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Elif'in ailesi",
+     "basliklar": [
+      "Kişi",
+      "Elif'e yakınlığı"
+     ],
+     "satirlar": [
+      [
+       "Selma Hanım",
+       "Annesi"
+      ],
+      [
+       "Murat Bey",
+       "Dayısı"
+      ],
+      [
+       "Hasan Bey",
+       "Dedesi"
+      ],
+      [
+       "Elif",
+       "Ailenin tek çocuğu"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 4,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG5",
+   "baglam_alani": "aile ilişkileri",
+   "gorsel_islev": "Öğrenci kimin hangi role zaten sahip olduğunu yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aile albümü görseli 3 soruda kullanılıyordu",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "kolay",
@@ -194,24 +265,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + listeleme",
-   "kok": "Emre'nin sınıf panosundaki tanıtım kartında dâhil olduğu dört grup numaralı resimlerle gösteriliyor.\n\nEmre'nin bu gruplardaki rolleri 1'den 4'e doğru hangi seçenekte sırasıyla verilmiştir?",
+   "kalip": "görselli + eşleştirme",
+   "kok": "Okulun tiyatro ekibi provada. Oyun sırasında repliğini unutan oyuncuya elindeki metinden sözünü fısıldayacak bir öğrenci görevlendirilmiş.\n\n<b>Bu sorumluluğu üstlenen öğrenci resimde kaç numarayla gösterilmiştir?</b>",
    "secenekler": [
-    "Öğrenci – evlat – izci – oyuncu",
-    "Evlat – öğrenci – oyuncu – izci",
-    "Evlat – oyuncu – öğrenci – izci",
-    "Oyuncu – öğrenci – evlat – izci"
+    "1",
+    "2",
+    "3",
+    "4"
    ],
-   "cevap": "B",
-   "ilke": "Kişi her grupta o gruba uygun bir rol üstlenir.",
+   "cevap": "C",
+   "ilke": "Bir grubun üyeleri ortak amaç için farklı roller ve sorumluluklar üstlenir.",
    "veri": "",
-   "sonuc": "Ailede evlat (1), okulda öğrenci (2), futbol takımında oyuncu (3), izci grubunda izcidir (4). Cevap B.",
+   "sonuc": "3 numaralı öğrenci perdenin arkasında elindeki metni izlemektedir; fısıldama görevi onundur. 1 oyuncu, 2 perdeci, 4 ışık sorumlusudur. Cevap C.",
    "celdiriciler": {
-    "A": "1 ile 2 ve 3 ile 4 yer değiştirmiştir.",
-    "C": "Okul ile futbol takımındaki roller yer değiştirmiştir.",
-    "D": "Aile ile futbol takımındaki roller yer değiştirmiştir."
+    "A": "Sahnede konuşan oyuncuyu seçer; o, yardım edilecek kişidir.",
+    "B": "Perdenin yanında durduğu için seçer; elinde metin değil perde ipi vardır.",
+    "D": "Sahneye bakıp görev yapan herkesi seçer; bu öğrenci ışığı yönetir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip2c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -231,7 +302,20 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "baglam_alani": "okul tiyatrosu",
+   "gorsel_islev": "Öğrenci kimin elinde metin olduğunu yalnız görselden alır.",
+   "gorsel_bekleyen": "SB.6.1.1_T03_05_v2",
+   "gorsel_etiketleri": [
+    "1 = sahnedeki oyuncu kız",
+    "2 = perde ipini çeken erkek",
+    "3 = perde arkasında metin tutan kız",
+    "4 = ışığı çeviren erkek"
+   ],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Emre'nin grupları görseli 3 soruda kullanılıyordu",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "orta",
@@ -240,20 +324,20 @@
    "baglam": true,
    "kok_tipi": "olumsuz",
    "kalip": "tablolu + karşılaştırma",
-   "kok": "Murat Bey, 1995 ve 2025 yıllarındaki gruplarını ve rollerini oğlunun ödevi için bir tabloya yazıyor.\n\nMurat Bey'in tablosuna göre aşağıdakilerden hangisi <u>söylenemez</u>?",
+   "kok": "Murat Bey, 1995 ve 2025 yıllarındaki gruplarını ve rollerini oğlunun ödevi için bir tabloya yazıyor.\n\n<b>Murat Bey'in tablosuna göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
    "secenekler": [
     "Murat Bey 2025'te okul grubunda yer almamaktadır.",
-    "Murat Bey'in aile grubundaki rollerine yenisi eklenmiştir.",
     "Murat Bey 1995'te fabrikada usta olarak çalışmaktadır.",
+    "Murat Bey'in aile grubundaki rollerine yenisi eklenmiştir.",
     "Murat Bey'in mahalledeki rolleri zamanla değişmiştir."
    ],
-   "cevap": "C",
+   "cevap": "B",
    "ilke": "Zaman içinde bazı gruplardan ayrılınır, bazı gruplarda yeni roller kazanılır.",
    "veri": "",
-   "sonuc": "Fabrika satırında 1995 sütunu boştur; Murat Bey fabrikaya sonradan girmiştir. Diğer yargılar tabloyla uyumludur. Cevap C.",
+   "sonuc": "Fabrika satırında 1995 sütunu boştur; Murat Bey fabrikaya sonradan girmiştir. Diğer yargılar tabloyla uyumludur. Cevap B.",
    "celdiriciler": {
     "A": "2025'te okul satırı boştur.",
-    "B": "Aileye baba rolü eklenmiştir.",
+    "C": "Aileye baba rolü eklenmiştir.",
     "D": "Mahalle takımındaki oyunculuğu bitmiş, dernek üyeliği eklenmiştir."
    },
    "surum": 1,
@@ -276,7 +360,9 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -285,7 +371,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + bağlam",
-   "kok": "Sevgi şöyle diyor: \"Geçen yıl okul korosundaydım. Bu yıl koroyu bırakıp tiyatro kulübüne katıldım. Ayrıca sınıfımı temsil etmek için okul meclisine seçildim.\"\n\n**Sevgi'nin söylediklerine göre**\n\nI. Bir gruptan ayrılmıştır.\nII. Yeni gruplara katılmıştır.\nIII. Okulundan ayrılmıştır.\n\nyargılarından hangileri doğrudur?",
+   "kok": "Sevgi şöyle diyor: \"Geçen yıl okul korosundaydım. Bu yıl koroyu bırakıp tiyatro kulübüne katıldım. Ayrıca sınıfımı temsil etmek için okul meclisine seçildim.\"\n\n**Sevgi'nin söylediklerine göre**\n\nI. Bir gruptan ayrılmıştır.\nII. Yeni gruplara katılmıştır.\nIII. Okulundan ayrılmıştır.\n\n<b>yargılarından hangileri doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız II",
@@ -297,11 +383,11 @@
    "veri": "",
    "sonuc": "Sevgi koroyu bırakmıştır (I) ve tiyatro kulübü ile okul meclisine katılmıştır (II). Okulundan ayrılmamıştır (III yanlış). Cevap C.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "B": "I de doğrudur.",
-    "D": "Sevgi aynı okuldadır."
+    "A": "Koroyu bırakmasını görür; tiyatro kulübüne ve okul meclisine katıldığını atlar.",
+    "B": "Yeni grupları görür; korodan ayrılmanın da bir değişiklik olduğunu atlar.",
+    "D": "Kulüpten ayrılmayı okuldan ayrılmak sanır; bütün gruplar aynı okuldadır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip1",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -311,7 +397,11 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG2",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler tek sözcükle geçiştirilmişti",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "kolay",
@@ -320,23 +410,23 @@
    "baglam": true,
    "kok_tipi": "olumsuz",
    "kalip": "olumsuz + önerme",
-   "kok": "Öğretmen, öğrencilerden gelecekte dâhil olabilecekleri gruplarla ilgili birer cümle yazmalarını istiyor. Yazılanlar sınıf panosuna asılıyor.\n\nPanodaki cümlelerden hangisi öğretmenin isteğine uygun DEĞİLDİR?",
+   "kok": "Öğretmen, öğrencilerden bugünkü bir rollerinin ileride nasıl değişebileceğine ilişkin varsayım yazmalarını istiyor.\n\n<b>Aşağıdaki cümlelerden hangisi öğretmenin isteğine uygun <u>değildir</u>?</b>",
    "secenekler": [
-    "Kerem: \"Lisede bir bilim kulübüne katılabilirim.\"",
-    "Zeynep: \"Geçen yıl okulun voleybol takımındaydım.\"",
-    "Can: \"Büyüyünce bir gönüllü kuruluşta görev alabilirim.\"",
-    "Elif: \"Üniversitede bir öğrenci topluluğuna üye olabilirim.\""
+    "Bu yıl koroda geçen yıldan daha çok şarkı söylüyorum.",
+    "Ağabeyim üniversiteye giderse evde kardeşime ödevde ben yardım ederim.",
+    "Turnuvaları sürdürürsem kulüpte yeni üyelere satranç öğretebilirim.",
+    "Yazın taşınırsak yeni apartmanımızın komşularından biri olurum."
    ],
-   "cevap": "B",
-   "ilke": "Gelecekle ilgili önerme, olabilecek bir durumu anlatır.",
+   "cevap": "A",
+   "ilke": "Varsayım, bir koşul gerçekleşirse ne olabileceğini anlatır.",
    "veri": "",
-   "sonuc": "Zeynep geçmişte dâhil olduğu bir grubu anlatmaktadır; bu gelecekle ilgili bir önerme değildir. Cevap B.",
+   "sonuc": "Bu cümle bugün sürdürülen aynı rolü anlatır; gelecekteki bir değişime ilişkin koşul ya da olasılık bildirmez. Diğerlerinde bir koşul ve ona bağlı rol değişimi vardır. Cevap A.",
    "celdiriciler": {
-    "A": "Gelecekteki bir gruptan söz eder.",
-    "C": "Gelecekteki bir gruptan söz eder.",
-    "D": "Gelecekteki bir gruptan söz eder."
+    "B": "Aile rollerinin değişmeyeceğini düşünür; üstleneceği sorumluluk değişmektedir.",
+    "C": "Kulüpte kalmayı değişmemek sanır; üyelikten eğiticiliğe geçiş anlatılır.",
+    "D": "Komşuluğu aynı rol sanır; yeni bir komşuluk grubuna katılacaktır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -346,7 +436,11 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "zaman sözcüğünden okumadan bulunuyordu",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "zor",
@@ -355,23 +449,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + genelleme",
-   "kok": "Elif, ninesiyle çocukluklarını konuştukları bir sohbeti okul gazetesi için konuşma balonlarıyla yazıyor.\n\nNine ile Elif'in konuşmalarından ulaşılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?",
+   "kok": "Elif, ninesiyle çocukluklarını konuştukları bir sohbeti okul gazetesi için konuşma balonlarıyla yazıyor.\n\n<b>Nine ile Elif'in konuşmalarından ulaşılabilecek en kapsamlı yargı aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Ninesi ile Elif aynı okulda okumuştur.",
-    "Robotik kulübü her dönemde vardı.",
-    "Ninesi hiçbir gruba dâhil olmamıştır.",
-    "Dönemin koşulları kişilerin dâhil olabileceği grupları etkiler."
+    "Çocukların ailedeki sorumlulukları bugün sona ermiştir.",
+    "Robotik kulübüne giren öğrenciler üniversiteye geçer.",
+    "Köyde büyüyen çocuklar okul grubuna katılamamıştır.",
+    "Dönemin koşulları kişilerin katılabileceği grupları etkiler."
    ],
    "cevap": "D",
    "ilke": "Toplumdaki değişmeler (eğitim olanakları, teknoloji) insanların grup ve rollerini etkiler.",
    "veri": "",
    "sonuc": "Ninesinin döneminde köyde yalnızca ilkokul vardı ve o ailesine yardım etmiştir. Elif ise ortaokulda, robotik kulübünde ve üniversiteyi planlamaktadır. Eğitim ve teknoloji olanakları grupları değiştirmiştir. Cevap D.",
    "celdiriciler": {
-    "A": "Biri köyde, öteki ortaokuldadır.",
-    "B": "Ninesi böyle bir kulüpten söz etmez.",
-    "C": "Ninesi aile ve okul gruplarına dâhildir."
+    "A": "Elif'in aileden söz etmemesini sorumluluğu yok diye yorumlar.",
+    "B": "Elif'in planını kesinleşmiş bir sonuç sanar.",
+    "C": "Ninenin tarlada çalışmasına bakar; ilkokulu bitirdiğini gözden kaçırır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3l",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -391,7 +485,11 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG1",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "orta",
@@ -400,7 +498,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + rol sıralama",
-   "kok": "Kerem, bir gününde yaptığı işleri saatleriyle birlikte bir akış şemasına yazıyor.\n\nKerem'in akış şemasına göre gün içinde üstlendiği roller sırasıyla hangi seçenekte verilmiştir?",
+   "kok": "Kerem, bir gününde yaptığı işleri saatleriyle birlikte bir akış şemasına yazıyor.\n\n<b>Kerem'in akış şemasına göre gün içinde üstlendiği roller sırasıyla hangi seçenekte verilmiştir?</b>",
    "secenekler": [
     "Ağabey – öğrenci – oyuncu – torun",
     "Öğrenci – ağabey – torun – oyuncu",
@@ -436,52 +534,81 @@
    "no": 10,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "birak"
   },
   {
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "kart",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + eşleştirme",
-   "kok": "Öğretmen dört hayat evresini numaralı kartlara yazıp tahtaya asıyor. Bu evrelerde dâhil olunabilecek gruplardan birer örneği de harflerle sıralıyor.\n\na) Emekliler derneği\nb) Mahalledeki oyun arkadaşları\nc) İş yerindeki çalışma arkadaşları\nd) Ortaokul öğrencileri\n\nKartlardaki evreler ile gruplar hangi seçenekte en uygun biçimde eşleştirilmiştir?",
+   "kalip": "tablolu + model",
+   "kok": "Bir öğrenci, gruplar ve rollerdeki değişimi trenle anlatan bir model kuruyor. Modeldeki ögelerin anlamını tabloya yazıyor.\n\n<b>Modelde bir yolcunun aynı vagonda başka bir koltuğa geçmesi hangi olayı anlatır?</b>",
    "secenekler": [
-    "1-d, 2-b, 3-c, 4-a",
-    "1-b, 2-c, 3-d, 4-a",
-    "1-b, 2-d, 3-c, 4-a",
-    "1-b, 2-d, 3-a, 4-c"
+    "Bir kulüp üyesinin kulübün başkanı seçilmesi",
+    "Mezun olan bir öğrencinin bir bankada işe başlaması",
+    "Taşınan bir öğrencinin yeni okuluna kaydolması",
+    "Bir oyuncunun takımı bırakıp başka gruba katılmaması"
    ],
-   "cevap": "C",
-   "ilke": "Her hayat evresine özgü gruplar vardır.",
+   "cevap": "A",
+   "ilke": "Kişi aynı grupta kalarak rolünü değiştirebilir.",
    "veri": "",
-   "sonuc": "Çocuklukta oyun arkadaşları (b), okul çağında ortaokul (d), yetişkinlikte iş yeri (c), yaşlılıkta emekliler derneği (a) en uygun eşleştirmedir. Cevap C.",
+   "sonuc": "Vagon grubu, koltuk gruptaki rolü gösterir. Aynı vagonda koltuk değiştirmek, aynı grupta yeni bir rol almaktır; kulüpte başkan seçilen üye buna örnektir. Cevap A.",
    "celdiriciler": {
-    "A": "Çocukluk ile okul çağı yer değiştirmiştir.",
-    "B": "Okul çağı ile yetişkinlik grupları kaymıştır.",
-    "D": "Yetişkinlik ile yaşlılık yer değiştirmiştir."
+    "B": "Rolün değiştiğini görür; ama grup da değiştiği için yolcu vagon değiştirir.",
+    "C": "Yine öğrenci olduğu için aynı grup sanır; okul grubu değişmiştir.",
+    "D": "Ayrılmayı yer değiştirmek sanır; modelde bu, vagondan inmektir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip2b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_11.svg",
+   "gorsel": "gorseller/T03_11_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "kartlar",
-    "tarif": "Dört evre",
-    "kaynak": "kod (svg)",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Tren modeli",
+     "basliklar": [
+      "Modeldeki öge",
+      "Anlattığı"
+     ],
+     "satirlar": [
+      [
+       "Yolcu",
+       "Kişi"
+      ],
+      [
+       "Vagon",
+       "Kişinin dâhil olduğu grup"
+      ],
+      [
+       "Koltuk",
+       "Kişinin o gruptaki rolü"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 11,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "baglam_alani": "model kurma",
+   "gorsel_islev": "Öğrenci vagon ve koltuğun neyi anlattığını yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "evre-grup eşleştirmesi ezberle çözülüyordu",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "orta",
@@ -490,23 +617,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı + bağlam",
-   "kok": "Mehmet Bey Rize'de çay üreticisiydi ve köyündeki çay kooperatifinin üyesiydi. Çocuklarının eğitimi için ailesiyle İstanbul'a göç etti. İstanbul'da bir fabrikada çalışmaya başladı, aynı zamanda Rizelilerin kurduğu bir hemşehri derneğine üye oldu.\n\nGöç, Mehmet Bey'in gruplarını nasıl etkilemiştir?",
+   "kok": "Mehmet Bey Rize'de çay üreticisiydi ve köyündeki çay kooperatifinin üyesiydi. Çocuklarının eğitimi için ailesiyle İstanbul'a göç etti. İstanbul'da bir fabrikada çalışmaya başladı, aynı zamanda Rizelilerin kurduğu bir hemşehri derneğine üye oldu.\n\n<b>Göçün Mehmet Bey'in gruplarına etkisi hangi seçenekte doğru açıklanmıştır?</b>",
    "secenekler": [
-    "Bütün gruplarından ayrılıp hiçbir yeni gruba katılmamıştır.",
-    "Gruplarında hiçbir değişiklik olmadan hayatını sürdürmüştür.",
-    "Yalnızca aile grubundan ayrılarak yeni bir aile kurmuştur.",
-    "Bazı gruplarından ayrılmış, yeni gruplara katılmıştır."
+    "Hemşehri derneğine üye olduğu için köyündeki rollerinin tümü İstanbul'da da sürmüştür.",
+    "Yeni gruplara katıldığı için göçten önceki gruplarının tamamından ayrılmıştır.",
+    "Fabrikada çalışmaya başladığı için ailesindeki sorumlulukları sona ermiştir.",
+    "Aile grubu sürerken kooperatif üyeliği bittiği için gruplarının bir bölümü değişmiştir."
    ],
    "cevap": "D",
    "ilke": "Göç, kişinin grup ve rollerini değiştiren önemli bir etkendir.",
    "veri": "",
    "sonuc": "Göçle Mehmet Bey kooperatiften ve çay üreticiliğinden ayrılmış; fabrika çalışanlarına ve hemşehri derneğine katılmıştır. Ailesiyle birlikte göç ettiği için aile grubu sürmektedir. Cevap D.",
    "celdiriciler": {
-    "A": "Fabrikaya ve derneğe katılmıştır.",
-    "B": "Kooperatiften ayrılmıştır.",
-    "C": "Ailesiyle birlikte göç etmiştir."
+    "A": "Derneği köydeki grubun devamı sanır; üreticilik ve kooperatif üyeliği bitmiştir.",
+    "B": "Aile grubunun da göçten önceki gruplardan olduğunu gözden kaçırır.",
+    "C": "Yeni rolün eskisinin yerini aldığını sanır; ailesiyle birlikte göç etmiştir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3f",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -516,7 +643,11 @@
    "no": 12,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler metinle açıkça çelişiyordu",
+   "yama": "7f71fa6d"
   },
   {
    "zorluk": "orta",
@@ -525,23 +656,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + yorum",
-   "kok": "Bir ilçedeki emekliler derneğinin başkanı, derneğin yıllara göre üye sayısını gösteren bir grafiği ilan panosuna asıyor. Bu derneğe yalnızca emekli olan kişiler üye olabiliyor.\n\nİlan panosundaki grafikten çıkarılabilecek en doğru yargı aşağıdakilerden hangisidir?",
+   "kok": "Bir ilçedeki emekliler derneğinin başkanı, derneğin yıllara göre üye sayısını gösteren bir grafiği ilan panosuna asıyor. Bu derneğe yalnızca emekli olan kişiler üye olabiliyor.\n\n<b>İlan panosundaki grafikten çıkarılabilecek en doğru yargı aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Emekliler hiçbir gruba dâhil olmak istememektedir.",
-    "Emekli olduktan sonra yeni bir gruba katılan kişi sayısı artmıştır.",
-    "Derneğin üye sayısı her beş yılda iki katına çıkmıştır.",
-    "Dernek üyelerinin çoğu hâlâ iş yerlerinde çalışmaktadır."
+    "Bölgedeki emekli sayısı 2010'dan 2025'e üç katına çıkmıştır.",
+    "Emekli olduktan sonra bu gruba dâhil olanların sayısı artmıştır.",
+    "On beş yıl boyunca dernekten ayrılan üye olmamıştır.",
+    "Üye sayısındaki en büyük artış 2010 ile 2015 arasındadır."
    ],
    "cevap": "B",
    "ilke": "Emeklilik bir rolün sona ermesidir; kişi yeni gruplara katılarak yeni roller üstlenebilir.",
    "veri": "",
    "sonuc": "Üye sayısı 40'tan 120'ye çıkmıştır. Derneğe yalnızca emekliler üye olabildiğine göre emeklilikten sonra yeni bir gruba katılanlar artmıştır. Cevap B.",
    "celdiriciler": {
-    "A": "Üye sayısının artması bunun tersini gösterir.",
-    "C": "40'tan 65'e çıkış iki kat değildir.",
-    "D": "Üyeler emeklidir, iş yerlerinde çalışmamaktadır."
+    "A": "Dernek üyesi sayısını emeklilerin sayısı sanır; her emekli üye değildir.",
+    "C": "Toplamın artmasından kimsenin ayrılmadığını çıkarır; grafik bunu göstermez.",
+    "D": "İlk artışa bakar; 2020 ile 2025 arasında 30 kişi artmıştır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -561,32 +692,36 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "7f71fa6d"
   },
   {
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "bağlam + karar",
-   "kok": "Defne ileride bir hayvan koruma derneğinde gönüllü olarak çalışmak istiyor.\n\nDefne bu amacına ulaşmak için şimdiden ne yapabilir?",
+   "kalip": "bağlam + gerekli bilgi",
+   "kok": "İzci olan Defne, “Lisede izci grubunda ekip başı olabilirim.” diyor. Arkadaşı bu önermenin gerçekleşip gerçekleşemeyeceğini araştırıyor.\n\n<b>Arkadaşının en çok hangi bilgiye ihtiyacı vardır?</b>",
    "secenekler": [
-    "Okulundaki doğa ve hayvan sevgisi kulübüne katılmak",
-    "Okuldaki bütün kulüplerden ayrılmak",
-    "Gönüllülükle ilgili hiçbir bilgi edinmemek",
-    "Bu kararı yalnızca yetişkin olunca düşünmek"
+    "İzci grubunun kıyafetinin ve renklerinin hangi yıl değiştirildiği",
+    "İzci grubunun bu yıl hangi ilde kamp kurduğu ve kampın kaç gün sürdüğü",
+    "Defne'nin sınıf arkadaşlarından kaçının aynı liseye gitmek istediği",
+    "Lisede izci grubu bulunup bulunmadığı ve ekip başının nasıl seçildiği"
    ],
-   "cevap": "A",
-   "ilke": "Bugünkü grup ve rollerimiz, gelecekte dâhil olacağımız grupları hazırlayabilir.",
+   "cevap": "D",
+   "ilke": "Geleceğe ilişkin bir önermeyi değerlendirmek için grubun varlığına ve rolün koşullarına bakılır.",
    "veri": "",
-   "sonuc": "Okuldaki doğa ve hayvan sevgisi kulübü, Defne'nin ilgi alanında deneyim kazanmasını sağlar ve onu gelecekteki gönüllülüğe hazırlar. Cevap A.",
+   "sonuc": "Defne'nin ekip başı olabilmesi için lisede bir izci grubu bulunmalı ve bu role seçilmenin koşullarını sağlaması gerekir. Diğer bilgiler rolün kazanılmasını etkilemez. Cevap D.",
    "celdiriciler": {
-    "B": "Kulüplerden ayrılmak deneyim kazanmasını engeller.",
-    "C": "Bilgi edinmek hazırlığın parçasıdır.",
-    "D": "Hazırlığa şimdiden başlanabilir."
+    "A": "Grubun geçmişine ait bilgiyi gelecekteki rolün koşulu sanır.",
+    "B": "Konusu izcilik olduğu için seçer; geçmişteki kamp yeni rolü belirlemez.",
+    "C": "Arkadaş grubuyla ilgili bilgiyi izci grubuyla karıştırır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3k",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -596,7 +731,12 @@
    "no": 14,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "baglam_alani": "izcilik",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "“amacına ulaşmak için ne yapmalı” sorusu T04'te de vardı",
+   "yama": "7f71fa6d"
   }
  ],
  "set_no": "T03"
