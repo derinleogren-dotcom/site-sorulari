@@ -2,7 +2,7 @@
 Yama içinde:  g=lambda y: S(y, "ING8_E81L1_T10", balon(x, y, w, h, "metin", uc=(x, y)), etiket(x, y, "I"), saat(x, y, r, 9, 20))
 Yazı, 64 mm sütunda okunacak boydadır (46-58 px); sığmazsa hata verir, balonu büyüt ya da sahnenin üstüne tavan ekle (tavan=0.3).
 Koordinatlar görselin 0-1 oranlarıdır; S(..., kirp=(sol, üst, sağ, alt)) kenar boşluğunu atar (koordinatlar kırpılmış görsele göre)."""
-import math, os
+import base64, io, math, os
 from PIL import Image, ImageDraw, ImageFont
 B = os.path.dirname(os.path.abspath(__file__)); GEN = 1400
 _F = "/usr/share/fonts/truetype/liberation/LiberationSans-%s.ttf"
@@ -69,4 +69,8 @@ def S(yol, kod, *ogeler, kirp=None, tavan=0):
             for ac, uz, kal in ((sa % 12 * 30 + dk * .5, .42, 7), (dk * 6, .64, 4)):
                 a = math.radians(ac); d.line((cx, cy, cx + r * uz * math.sin(a), cy - r * uz * math.cos(a)), fill=MUR, width=kal)
             d.ellipse((cx - 5, cy - 5, cx + 5, cy + 5), fill=MUR)
+    if yol.endswith(".svg"):                                         # Din havuzu SVG adı bekler: görsel SVG'nin içine gömülür
+        b = io.BytesIO(); im.save(b, "JPEG", quality=88, optimize=True)
+        with open(yol, "w", encoding="utf-8") as f: f.write(f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}"><image width="{W}" height="{H}" xlink:href="data:image/jpeg;base64,{base64.b64encode(b.getvalue()).decode()}"/></svg>')
+        return
     im.convert("P", palette=Image.ADAPTIVE, colors=200).save(yol)
