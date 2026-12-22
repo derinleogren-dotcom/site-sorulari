@@ -20,22 +20,22 @@
    "kok_tipi": "olumlu",
    "kok": "Can wants to go cycling with Elif tomorrow, so he sends her messages. The chat on Can's phone has one empty line.\n\n**Which line should Elif write in the empty bubble?**",
    "secenekler": [
-    "No, I'm not. Great idea!",
-    "I went cycling yesterday.",
+    "No, I'm not. Sorry.",
+    "Yes, I did. And you?",
     "Yes, I am. Why?",
-    "See you at 10."
+    "At ten. Is that OK?"
    ],
    "cevap": "C",
-   "ilke": "Akışa uygun satır.",
-   "veri": "Soru → evet → öneri.",
-   "sonuc": "Doğru satır.",
+   "ilke": "Boş satır, önceki soruya yanıt vermeli ve sonraki mesaja yol açmalıdır.",
+   "veri": "'Are you free tomorrow?' sorusu ile 'Let's go cycling in the park.' önerisi arasında.",
+   "sonuc": "Elif 'Yes, I am. Why?' yazmalıdır.",
    "celdiriciler": {
-    "A": "Çelişkili.",
-    "B": "Soruya yanıt değil.",
-    "D": "Plan henüz yapılmadı."
+    "A": "Soruya uyar; sonraki öneri ve 'Great idea!' ile çelişir.",
+    "B": "'Are you…?' sorusuna 'did' ile yanıt verir.",
+    "D": "Son mesajdaki saati görür; henüz bir plan yapılmadı."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "ekran",
@@ -43,7 +43,8 @@
     "tarif": "Can'ın telefonunda Elif sohbeti; Elif'in ilk cevabı boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -64,16 +65,17 @@
     "II – I – III – IV"
    ],
    "cevap": "B",
-   "ilke": "Konuşma akışı.",
-   "veri": "Açılış → istek → kabul → kapanış.",
-   "sonuc": "II – I – IV – III.",
+   "ilke": "Telefon konuşması açılış → istek → kabul → teşekkür ve veda sırasıyla yazılır.",
+   "veri": "II telefonu açar, I kendini tanıtıp yardım ister, IV kabul eder, III teşekkür eder.",
+   "sonuc": "Doğru sıra II – I – IV – III'tür.",
    "celdiriciler": {
-    "A": "Önce telefonu açan.",
-    "C": "Davet istekten sonra.",
-    "D": "Teşekkür kabulden sonra."
+    "A": "Arayanın önce konuştuğunu sanır; önce açan 'Hello?' der.",
+    "C": "'Of course' yanıtını, istek söylenmeden önce yazar.",
+    "D": "Teşekkürü, yardım kabul edilmeden önce yazar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -89,21 +91,21 @@
    "kok": "Ali's birthday party is on Friday, and he wants to invite Zeynep. He has a present on the table, and he calls her from the living room.\n\n**Which conversation is the best for the situation in the pictures?**",
    "secenekler": [
     "Ali: Hi Zeynep! Would you like to come to my birthday party on Friday? / Zeynep: I'd love to! What time?",
-    "Ali: Hi Zeynep! Where were you on Friday? / Zeynep: I was at home.",
-    "Ali: Hello, can I take a message? / Zeynep: Yes, please call me back.",
-    "Ali: Happy birthday, Zeynep! / Zeynep: Thank you for the present!"
+    "Ali: Hi Zeynep! Would you like to come to your birthday party on Friday? / Zeynep: I'd love to! What time?",
+    "Ali: Hi Zeynep! Did you come to my birthday party on Friday? / Zeynep: Yes, I did! It was great.",
+    "Ali: Hi Zeynep! Would you like to come to my birthday party on Friday? / Zeynep: You're welcome! Goodbye."
    ],
    "cevap": "A",
-   "ilke": "Duruma uygun konuşma.",
-   "veri": "Davet + kabul.",
-   "sonuc": "Doğru konuşma.",
+   "ilke": "Konuşma, durumdaki kişiye, güne ve amaca birlikte uymalıdır.",
+   "veri": "Doğum günü olan Ali; gün cuma; amaç Zeynep'i davet etmek.",
+   "sonuc": "Daveti doğru günle yapıp kabul eden konuşma A'dır.",
    "celdiriciler": {
-    "B": "Davet yok.",
-    "C": "Roller ve durum uyumsuz.",
-    "D": "Doğum günü Ali'nin."
+    "B": "'My' ile 'your' farkını görmez; doğum günü Ali'nindir.",
+    "C": "Partinin henüz yapılmadığını atlar, geçmiş zamanı seçer.",
+    "D": "Daveti denetler, Zeynep'in yanıtının davete uymadığına bakmaz."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/03.png",
    "cizim": {
     "tur": "resim",
@@ -111,7 +113,8 @@
     "tarif": "Ali (yanında hediye) ve Zeynep telefonda.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -132,16 +135,17 @@
     "IV"
    ],
    "cevap": "B",
-   "ilke": "'she isn't'.",
-   "veri": "Fiil eksik.",
-   "sonuc": "II.",
+   "ilke": "'Not' ile kurulan geniş zaman cümlesinde 'be' fiili bulunmalıdır.",
+   "veri": "II: 'she not at home' → 'she's not / she isn't at home'.",
+   "sonuc": "Dilbilgisi hatası II. satırdadır.",
    "celdiriciler": {
-    "A": "Doğru.",
-    "C": "Doğru.",
-    "D": "Doğru."
+    "A": "'Can I speak to…?' kalıbını hatalı sanır; kullanım doğrudur.",
+    "C": "'Leave a message' yerine 'take' gerektiğini düşünür; arayan mesaj bırakır.",
+    "D": "'Go ahead' ifadesini eksik cümle sanır; 'buyurun' demektir."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -156,22 +160,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ece made a survey in class 8/A and is now writing a dialogue about it with the results on the graph:\n<i>Friend:</i> Which is the most popular way to contact friends in your class?\n<i>Ece:</i> ______\n\n**Which line should Ece write, according to the graph?**",
    "secenekler": [
-    "Phone calls. Twelve students use them most.",
+    "Phone calls. Seven students use them most.",
     "Video calls. Twelve students use them most.",
-    "Text messages. Nobody uses them.",
+    "Text messages. Nine students use them most.",
     "E-mails. Twelve students use them most."
    ],
    "cevap": "B",
-   "ilke": "Grafiğe dayalı satır.",
-   "veri": "Görüntülü 12, mesaj 9, arama 7, e-posta 2.",
-   "sonuc": "Görüntülü arama.",
+   "ilke": "Soru en çok kullanılan yolu sorar; en yüksek sütunun adı ve sayısı birlikte yazılır.",
+   "veri": "Görüntülü arama 12, mesaj 9, telefon araması 7, e-posta 2.",
+   "sonuc": "Ece 'Video calls. Twelve students…' yazmalıdır.",
    "celdiriciler": {
-    "A": "Arama 7.",
-    "C": "Mesaj 9.",
-    "D": "E-posta 2."
+    "A": "Sayıyı doğru okur, en yüksek sütunu seçmez.",
+    "C": "İkinci yüksek sütunu birinci sanır.",
+    "D": "En yüksek değeri bulur, yanlış sütunun adını yazar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "grafik",
@@ -179,7 +183,8 @@
     "tarif": "Başlıklı sınıf anketi: arama 7, mesaj 9, görüntülü 12, e-posta 2.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 6,
@@ -188,28 +193,39 @@
    "ogrenme_ciktisi": "E8.4.W1 Students will be able to write short and simple conversations.",
    "beceri": "planlama",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "For a speaking exam, Tuna plans a phone conversation and lists some parts:\nI. a greeting\nII. asking for the person he wants to talk to\nIII. saying goodbye\nIV. his bank password\n\n**Which parts should a polite phone conversation include?**",
+   "kok": "Ms. Aydın wants these three things in a phone conversation about an appointment:\nI. The caller says who he is.\nII. The receptionist offers another day.\nIII. The caller gives his phone number.\nTuna writes the conversation on his card.\n\n**Which of the things on Ms. Aydın's list are in Tuna's conversation?**",
    "secenekler": [
-    "I and IV",
-    "II and IV",
-    "III and IV",
+    "I and II",
+    "I and III",
+    "II and III",
     "I, II and III"
    ],
    "cevap": "D",
-   "ilke": "Konuşma bölümleri.",
-   "veri": "Selam, istek, veda.",
-   "sonuc": "I, II, III.",
+   "ilke": "Listedeki her madde, konuşmadaki bir satırla eşlenir.",
+   "veri": "'This is Tuna Ak' → I; 'How about Monday at four?' → II; '0555…' → III.",
+   "sonuc": "Üç madde de konuşmada vardır.",
    "celdiriciler": {
-    "A": "Şifre paylaşılmaz.",
-    "B": "Şifre paylaşılmaz.",
-    "C": "Şifre paylaşılmaz."
+    "A": "Son satırdaki rakamların telefon numarası olduğunu görmez.",
+    "B": "'How about Monday?' sorusunun yeni gün önerisi olduğunu atlar.",
+    "C": "'This is Tuna Ak' cümlesiyle kendini tanıttığını kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "diş kliniğini arama ödevi",
+   "gorsel_islev": "Tuna'nın yazdığı konuşma yalnız karttadır.",
+   "gorsel": "gorseller/v3_T06.png",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Tuna'nın yazdığı konuşma yalnız karttadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 7,
@@ -224,22 +240,22 @@
    "kok_tipi": "olumlu",
    "kok": "Defne and Emre are planning a trip to the museum by text message. Emre must write the last line on his phone.\n\n**Which line is the best ending for the chat?**",
    "secenekler": [
-    "Hello! Who's calling?",
-    "Can I speak to Defne?",
+    "OK! See you at the museum gate then. Bye!",
+    "OK! What time shall we meet there? Bye!",
     "OK! See you at the bus stop then. Bye!",
-    "Hold on, please."
+    "OK! I'll see you on Sunday then. Bye!"
    ],
    "cevap": "C",
-   "ilke": "Uygun kapanış.",
-   "veri": "Buluşma kararlaştı.",
-   "sonuc": "Doğru kapanış.",
+   "ilke": "Kapanış satırı, kararlaştırılan yeri ya da saati onaylayıp vedalaşır.",
+   "veri": "Defne'nin son mesajı: 'At the bus stop at nine.'",
+   "sonuc": "Emre 'OK! See you at the bus stop then. Bye!' yazar.",
    "celdiriciler": {
-    "A": "Açılış.",
-    "B": "Zaten konuşuyor.",
-    "D": "Bekletme."
+    "A": "Gezilecek yeri buluşma yeri sanır.",
+    "B": "Saatin aynı mesajda verildiğini atlar.",
+    "D": "Gezinin cumartesi olduğunu gözden kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/07.png",
    "cizim": {
     "tur": "ekran",
@@ -247,7 +263,8 @@
     "tarif": "Emre'nin telefonunda Defne sohbeti; son satır boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -262,22 +279,22 @@
    "kok_tipi": "olumlu",
    "kok": "In a speaking lesson, Kerem gets a role card. He must call the sports centre and ask two questions.\n\n**Which conversation follows Kerem's role card?**",
    "secenekler": [
-    "Kerem: Hello. What time do you open on Saturdays? / Centre: At 8 a.m. / Kerem: And how much is a ticket? / Centre: It's 50 liras.",
-    "Kerem: Hello. Can I speak to my coach? / Centre: Sorry, he's out. / Kerem: OK, bye.",
-    "Kerem: Hello. Where is the sports centre? / Centre: It's next to the bank. / Kerem: Thanks!",
-    "Kerem: Hi! I'm going to play football on Saturday. / Centre: Have fun!"
+    "Kerem: What time do you open on Saturdays? / Centre: At 8 a.m. / Kerem: And how much is a ticket? / Centre: It's 50 liras.",
+    "Kerem: What time do you close on Saturdays? / Centre: At 8 p.m. / Kerem: And how much is a ticket? / Centre: It's 50 liras.",
+    "Kerem: What time do you open on Saturdays? / Centre: At 8 a.m. / Kerem: And how many tickets do you have? / Centre: Fifty.",
+    "Kerem: How much is a ticket on Sundays? / Centre: It's 50 liras. / Kerem: And what time do you open? / Centre: At 8 a.m."
    ],
    "cevap": "A",
-   "ilke": "Role uygun konuşma.",
-   "veri": "Açılış saati + fiyat.",
-   "sonuc": "Doğru konuşma.",
+   "ilke": "Rol kartındaki bütün görevler konuşmada yer almalıdır.",
+   "veri": "Kart: cumartesi açılış saatini ve bilet fiyatını sor.",
+   "sonuc": "İki soruyu da doğru soran konuşma A'dır.",
    "celdiriciler": {
-    "B": "Kartta saat ve fiyat var.",
-    "C": "Adres sorulmuyor.",
-    "D": "Soru yok."
+    "B": "Fiyat sorusunu denetler, 'opening' yerine kapanışın sorulduğunu görmez.",
+    "C": "'Ticket' sözcüğünü bulur, 'how much' ile 'how many'yi karıştırır.",
+    "D": "İki soruyu da görür, günün cumartesi olması gerektiğini atlar."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "belge",
@@ -285,7 +302,8 @@
     "tarif": "Rol kartı: spor merkezini ara; cumartesi açılış saati ve bilet fiyatı sor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -300,22 +318,23 @@
    "kok_tipi": "olumlu",
    "kok": "Before she calls Kerem's house, Defne writes her first line on a sticky note.\n\n**Which line is written correctly?**",
    "secenekler": [
-    "hello this is defne is kerem there",
-    "Hello. this is Defne, is Kerem there.",
-    "Hello, This Is Defne. Is Kerem There?",
+    "hello this is Defne, is Kerem there?",
+    "Hello, this is Defne. Is Kerem there.",
+    "Hello This is Defne. is Kerem there?",
     "Hello, this is Defne. Is Kerem there?"
    ],
    "cevap": "D",
-   "ilke": "Büyük harf ve noktalama.",
-   "veri": "Doğru yazım.",
-   "sonuc": "Doğru satır.",
+   "ilke": "Cümle büyük harfle başlar, özel ad büyük yazılır, soru cümlesi soru işaretiyle biter.",
+   "veri": "Cümle başları 'Hello' ve 'Is'; özel adlar 'Defne' ve 'Kerem'; ikinci cümle soru.",
+   "sonuc": "Bütün kurallara uyan satır D'dir.",
    "celdiriciler": {
-    "A": "Büyük harf ve noktalama yok.",
-    "B": "Büyük harf ve soru işareti hatalı.",
-    "C": "Gereksiz büyük harf."
+    "A": "İlk harfi küçük yazar, iki cümleyi virgülle birbirine bağlar.",
+    "B": "İkinci cümlenin soru olduğunu, noktayla bitmediğini görmez.",
+    "C": "Selamdan sonra virgül koymaz, noktadan sonra küçük harf kullanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -330,22 +349,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ali invites Zeynep to the cinema by text message, but she is ill at home. Her reply is missing on her phone screen.\n\n**Which line completes Zeynep's chat?**",
    "secenekler": [
-    "Yes, I'd love to!",
-    "I'm going to the cinema too.",
+    "Sorry, I can't. I'm busy.",
+    "Yes, I'd love to. Thanks!",
     "Sorry, I can't. I'm ill.",
-    "The film was great."
+    "Yes, I can. I feel great!"
    ],
    "cevap": "C",
-   "ilke": "Önceki ve sonraki satırdan çıkarım.",
-   "veri": "'Feel better soon'.",
-   "sonuc": "Hasta olduğu için gelemez.",
+   "ilke": "Boş satır hem önceki davete yanıt vermeli hem sonraki 'feel better' dileğini açıklamalıdır.",
+   "veri": "Davet: 'Can you come to the cinema?' Sonra: 'I hope you feel better soon!'",
+   "sonuc": "Zeynep hasta olduğu için gelemeyeceğini yazmıştır.",
    "celdiriciler": {
-    "A": "Sonraki satır 'geçmiş olsun'.",
-    "B": "Uyumsuz.",
-    "D": "Henüz gitmedi."
+    "A": "Reddi bulur, 'feel better' dileğinin hastalık gerektirdiğini atlar.",
+    "B": "Davete uyar; ardından gelen geçmiş olsun dileğiyle bağdaşmaz.",
+    "D": "'Feel' sözcüğüne bakar, dileğin anlamını tersine çevirir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/10.png",
    "cizim": {
     "tur": "ekran",
@@ -353,7 +372,8 @@
     "tarif": "Zeynep'in telefonunda Ali sohbeti; 2. satır boş, Ali 'geçmiş olsun' diyor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -366,32 +386,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif is planning a picnic and asks her friends what they can bring. She writes their answers in a table (✓ = can bring, ✗ = can't bring). Then she writes a dialogue:\n<i>Elif:</i> Can Emre bring the ball and the sandwiches?\n\n**Which reply is correct, according to the table?**",
+   "kok": "Elif is writing a phone conversation at a sports shop. She uses this stock table for the assistant's answers:\nCustomer: Hello. Do you have the white trainers in size 38?\nAssistant: ______\n\n**Which line should Elif write for the assistant?**",
    "secenekler": [
-    "He can bring the ball, but he can't bring the sandwiches.",
-    "He can bring the sandwiches, but he can't bring the ball.",
-    "He can bring both of them.",
-    "He can't bring anything."
+    "Yes, we do. We have the white and black ones in that size.",
+    "I'm sorry, we don't. We have the black ones in that size.",
+    "I'm sorry, we don't. We have the blue ones in that size.",
+    "I'm sorry, we don't. We have the white ones in size 40."
    ],
    "cevap": "B",
-   "ilke": "Tablodan satır.",
-   "veri": "Emre: top ✗, sandviç ✓, meyve suyu ✓.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Görevlinin yanıtı, 38 numara satırı ile renk sütunlarının kesiştiği hücrelere göre yazılır.",
+   "veri": "38: siyah ✓, beyaz ✗, mavi ✗. Beyaz yalnız 39'da var.",
+   "sonuc": "Beyaz yoktur, aynı numarada siyah vardır.",
    "celdiriciler": {
-    "A": "Ters.",
-    "C": "Top ✗.",
-    "D": "Sandviç ✓."
+    "A": "Siyahın tikine bakar, beyaz sütunundaki çarpıyı görmez.",
+    "C": "Beyazı doğru okur, mavi sütununda alt satıra kayar.",
+    "D": "Beyaz sütununu izler, 40 numarada da çarpı olduğunu atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/11.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T11.png",
    "cizim": {
     "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Adlı piknik tablosu: Can top+meyve suyu; Emre sandviç+meyve suyu; Defne top+sandviç.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi numara ve rengin bulunduğu yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "spor mağazası stok tablosu",
+   "gorsel_islev": "Hangi numara ve rengin bulunduğu yalnız tablodadır."
   },
   {
    "no": 12,
@@ -404,32 +427,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne needs a book about space for her science project, so she calls the library from her bedroom. She writes down the librarian's answer.\n\n**Which line does Defne write for the librarian?**",
+   "kok": "Defne is writing a conversation about a call to a radio programme:\nPresenter: You're live on Radio Genç! Who are you, and where are you calling from?\nDefne: ______\nPresenter: Oh, the weather must be hot there now! Which song would you like?\n\n**Which line completes Defne's conversation?**",
    "secenekler": [
-    "Yes, we do. They're on the second floor.",
-    "Yes, I do. I like space.",
-    "No, she isn't here.",
-    "It's 0212 555 66 77."
+    "Hi! I'm Defne, and I'm calling from Antalya.",
+    "Hi! I'm Defne, and I'm calling from my mobile.",
+    "Hi! I'm Defne, and I'm calling for a song.",
+    "Hi! I'm in Antalya, and it's very hot today."
    ],
    "cevap": "A",
-   "ilke": "Soruya uygun yanıt.",
-   "veri": "Uzay kitapları.",
-   "sonuc": "Doğru satır.",
+   "ilke": "Satır, iki soruyu birden yanıtlamalı ve sunucunun sonraki sözüne yol açmalıdır.",
+   "veri": "Sorular: kim, nereden. Sonraki söz: 'The weather must be hot there' → bir yer adı söylenmiş.",
+   "sonuc": "Adını ve aradığı şehri söyleyen A uygundur.",
    "celdiriciler": {
-    "B": "Kütüphane adına 'we'.",
-    "C": "Kişi sorulmadı.",
-    "D": "Numara sorulmadı."
+    "B": "'Where' sorusunu telefon türü diye anlar; hava sorusu yere bağlıdır.",
+    "C": "'Where' yerine arama nedenini yanıtlar; şarkı sonra soruluyor.",
+    "D": "Yeri söyler, 'Who are you?' sorusunu yanıtsız bırakır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Defne kütüphaneyi arıyor.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "radyo canlı yayını"
   },
   {
    "no": 13,
@@ -444,22 +463,23 @@
    "kok_tipi": "olumlu",
    "kok": "Kaan wrote this line for a phone role-play, but his teacher says it is rude:\n\"Give me Mr. Uz!\"\n\n**Which is the best way to rewrite this line politely?**",
    "secenekler": [
-    "Mr. Uz, now!",
-    "Where is Mr. Uz? Tell me!",
+    "Give me Mr. Uz now, please.",
+    "I want to speak to Mr. Uz.",
     "Could I speak to Mr. Uz, please?",
-    "I want Mr. Uz."
+    "Where is Mr. Uz? Tell me."
    ],
    "cevap": "C",
-   "ilke": "Kibar istek kalıbı.",
-   "veri": "Could I…, please?",
-   "sonuc": "Doğru satır.",
+   "ilke": "Kibar istek 'Could I…, please?' kalıbıyla yazılır; emir kipine 'please' eklemek yetmez.",
+   "veri": "'Give me Mr. Uz!' bir emirdir.",
+   "sonuc": "En kibar biçim 'Could I speak to Mr. Uz, please?' olur.",
    "celdiriciler": {
-    "A": "Kaba.",
-    "B": "Kaba.",
-    "D": "Kibar değil."
+    "A": "'Please' sözcüğünü görüp emir cümlesini kibar sanır.",
+    "B": "Tam cümle olduğu için uygun görür; 'want' istekte kaba kalır.",
+    "D": "Soruyla başladığı için kibar sanır, 'Tell me' emrini atlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -474,22 +494,22 @@
    "kok_tipi": "olumlu",
    "kok": "To invite Ali to a film, Yusuf makes a four-step plan for his phone call, but step 3 is empty.\n\n**Which line is best for step 3 of the plan?**",
    "secenekler": [
-    "Hello, Ali! It's Yusuf.",
-    "Bye! See you tomorrow.",
-    "Would you like to see a film?",
+    "Hello, Ali! It's Yusuf. How are you today?",
+    "OK, bye! See you in front of the cinema.",
+    "Would you like to see a film with me?",
     "The film starts at 4 p.m. Let's meet at 3.30."
    ],
    "cevap": "D",
-   "ilke": "Plana göre satır.",
-   "veri": "Saat/buluşma bilgisi.",
-   "sonuc": "Adım 3.",
+   "ilke": "Planın eksik adımı, davet ile veda arasındaki ayrıntıları vermelidir.",
+   "veri": "1 selam, 2 filme davet, 3 ?, 4 veda.",
+   "sonuc": "3. adımda filmin saati ve buluşma saati söylenir.",
    "celdiriciler": {
-    "A": "Adım 1.",
-    "B": "Adım 4.",
-    "C": "Adım 2."
+    "A": "Selamlaşma satırını yazar; bu birinci adımdır.",
+    "B": "Veda satırını bir adım öne alır; bu dördüncü adımdır.",
+    "C": "Davet cümlesini yineler; bu ikinci adımda yapıldı."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/14.png",
    "cizim": {
     "tur": "şema",
@@ -497,7 +517,8 @@
     "tarif": "Konuşma planı akışı: selam, filme davet, ? (saat/buluşma), veda.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -506,36 +527,39 @@
    "ogrenme_ciktisi": "E8.4.W1 Students will be able to write short and simple conversations.",
    "beceri": "grafikten satır",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can's phone shows how long he talked to his grandmother each day last week. Now he is writing a dialogue with his mother:\n<i>Mum:</i> When did you talk to Grandma the longest?\n<i>Can:</i> ______\n\n**Which line should Can write, according to the graph?**",
+   "kok": "Can ordered a pair of football boots. He is writing a phone conversation between himself and the delivery company, and he uses the information on this page:\nCan: Hello. When will my parcel come?\nOfficer: ______\n\n**Which line should Can write for the officer?**",
    "secenekler": [
-    "On Sunday. We talked for fifty minutes.",
-    "On Monday. We talked for fifty minutes.",
-    "On Friday. We didn't talk.",
-    "On Wednesday. We talked for an hour."
+    "It's in İzmir now. It'll be at your house on Thursday.",
+    "It's in Ankara now. It'll be at your house on Thursday.",
+    "It's in İzmir now. It'll be at your house on Wednesday.",
+    "It's in Ankara now. It'll be at your house on Monday."
    ],
    "cevap": "A",
-   "ilke": "Grafikten yanıt yazma.",
-   "veri": "Pzt 10, Çar 30, Cum 20, Paz 50.",
-   "sonuc": "Pazar.",
+   "ilke": "Görevlinin satırı, 'bugün' ile işaretli yeri ve teslim gününü birlikte vermelidir.",
+   "veri": "Bugün çarşamba, paket İzmir'de; teslim perşembe.",
+   "sonuc": "Doğru satır A'dır.",
    "celdiriciler": {
-    "B": "Pazartesi 10.",
-    "C": "Cuma 20.",
-    "D": "Çarşamba 30."
+    "B": "Teslim gününü bulur, paketin salı günkü eski yerini yazar.",
+    "C": "Bugünü teslim günü sanır; çarşamba paketin İzmir'de olduğu gündür.",
+    "D": "Sürecin başındaki günü ve yeri son durum diye okur."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı grafik (dk): Pzt 10, Çrş 30, Cum 20, Paz 50.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Paketin yeri ve teslim günü yalnız takip sayfasındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "kargo takibi",
+   "gorsel_islev": "Paketin yeri ve teslim günü yalnız takip sayfasındadır."
   },
   {
    "no": 16,
@@ -543,37 +567,33 @@
    "tip": "Görsel seçenek",
    "ogrenme_ciktisi": "E8.4.W1 Students will be able to write short and simple conversations.",
    "beceri": "anlam kontrolü",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "resim",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece calls Kerem on a sunny summer day and writes their short dialogue:\n<i>Ece:</i> Where are you, Kerem?\n<i>Kerem:</i> I'm at the beach. The sea is lovely today!\n\n**Which of pictures A–D shows where Kerem is?**",
+   "kok": "For a guessing game, Ece writes a phone conversation. She must not write the name of the place, but the reader must understand that Kerem is on a ferry:\nEce: Hi Kerem! Where are you?\nKerem: Guess! ______\n\n**Which line should Ece write for Kerem?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "We're leaving the station, and I can see the river below us.",
+    "We're leaving the port, and birds are flying over the water.",
+    "We're leaving the ground, and the sea looks very small now.",
+    "We're lying on the sand, and children are playing in the water."
    ],
    "cevap": "B",
-   "ilke": "Konuşmadaki yer bilgisi.",
-   "veri": "Beach → sahil.",
-   "sonuc": "Sahil (B).",
+   "ilke": "Yerin adını yazmadan sezdirmek için yalnız o yere özgü ipuçları seçilir.",
+   "veri": "Liman (port) ve suyun üstünde uçan kuşlar vapuru gösterir.",
+   "sonuc": "Vapuru sezdiren satır B'dir.",
    "celdiriciler": {
-    "A": "Park.",
-    "C": "Kütüphane.",
-    "D": "Market."
+    "A": "Su ipucuna bakar; 'station' treni gösterir.",
+    "C": "'Sea' sözcüğünü bulur; yerden ayrılan araç uçaktır.",
+    "D": "Denizle ilgili bir yeri seçer; kumda yatılan yer plajdır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/16.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 mekân: park, sahil, kütüphane, market.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "yeri sezdiren replik yazma"
   },
   {
    "no": 17,
@@ -588,22 +608,23 @@
    "kok_tipi": "olumlu",
    "kok": "Ece borrowed her friend's pencil case and broke it by mistake. She sends a message:\n<i>Ece:</i> I'm sorry, I broke your pencil case. I'll buy you a new one.\n\n**Which is the best reply from her friend?**",
    "secenekler": [
-    "Yes, I'll break it again tomorrow.",
-    "Hello, who's calling, please?",
-    "Let's meet at the cinema at seven.",
+    "Don't worry, I'll buy you a new pencil case tomorrow.",
+    "I'm sorry, I broke it yesterday. Please don't be angry.",
+    "Thank you, it's a lovely present. I'll use it every day.",
     "Don't worry, it was old. You don't need to buy a new one."
    ],
    "cevap": "D",
-   "ilke": "Özre uygun yanıt.",
-   "veri": "Kabul + rahatlatma.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Özür ve telafi önerisine, özrü kabul eden bir yanıt yazılır.",
+   "veri": "Ece kalem kutusunu kırdığı için özür diliyor, yenisini almayı öneriyor.",
+   "sonuc": "'Don't worry…' özrü kabul eder, öneriye de yanıt verir.",
    "celdiriciler": {
-    "A": "Anlamsız.",
-    "B": "Açılış satırı.",
-    "C": "İlgisiz."
+    "A": "Özrü kabul eder, kutuyu kıranın Ece olduğunu karıştırır.",
+    "B": "Özür dilemesi gereken kişiyi yanlış belirler.",
+    "C": "'New one' ifadesini verilmiş bir hediye sanır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -618,22 +639,22 @@
    "kok_tipi": "olumlu",
    "kok": "This weekend Elif hopes to visit the science museum with Kerem. The first message on her phone is missing.\n\n**Which line should be the first message in Elif's chat?**",
    "secenekler": [
-    "Thanks! See you then.",
+    "Hi Kerem! Do you like science museums?",
     "Hi Kerem! What are you doing this weekend?",
-    "Yes, I am.",
-    "Speaking!"
+    "Hi Kerem! Where did you go last weekend?",
+    "Hi Kerem! Can you come to the museum?"
    ],
    "cevap": "B",
-   "ilke": "Akışa uygun ilk satır.",
-   "veri": "Yanıt: 'Nothing special. Why?'",
-   "sonuc": "Doğru ilk satır.",
+   "ilke": "İlk mesaj, ardından gelen yanıtın sorusu olmalıdır.",
+   "veri": "Kerem'in yanıtı: 'Nothing special. Why?' Bu yanıt bir plan sorusuna verilir.",
+   "sonuc": "İlk mesaj 'What are you doing this weekend?' olmalıdır.",
    "celdiriciler": {
-    "A": "Kapanış.",
-    "C": "Soru yok.",
-    "D": "Telefonu açan söyler."
+    "A": "Müze konusunu bulur; yanıt 'Yes, I do' gibi olurdu.",
+    "C": "'Nothing special' yanıtına yakın görür; öneri geleceğe yönelik.",
+    "D": "Öneriyi ilk satıra taşır; üçüncü mesajda zaten yapılıyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/18.png",
    "cizim": {
     "tur": "ekran",
@@ -641,7 +662,8 @@
     "tarif": "Elif'in telefonunda Kerem sohbeti; ilk satır boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -656,22 +678,23 @@
    "kok_tipi": "olumlu",
    "kok": "Because of a bad cold, Can writes a message to his friend, but his two short sentences sound unconnected:\n\"I can't come to the party. I have a cold.\"\n\n**Which is the best way to join the two sentences?**",
    "secenekler": [
-    "I can't come to the party but I have a cold.",
-    "I can't come to the party or I have a cold.",
+    "I can't come to the party so I have a cold.",
+    "I have a cold because I can't come to the party.",
     "I can't come to the party because I have a cold.",
-    "I have a cold so I can come to the party."
+    "I can't come to the party but I have a cold."
    ],
    "cevap": "C",
-   "ilke": "Neden bağlacı.",
-   "veri": "because.",
-   "sonuc": "Doğru birleştirme.",
+   "ilke": "İkinci cümle birincinin nedeniyse iki cümle 'because' ile birleştirilir.",
+   "veri": "Neden: soğuk algınlığı. Sonuç: partiye gidememek.",
+   "sonuc": "Doğru birleşim C'dir.",
    "celdiriciler": {
-    "A": "Zıtlık yok.",
-    "B": "Anlamsız.",
-    "D": "Mantık ters."
+    "A": "'So' ile neden ve sonucu ters bağlar.",
+    "B": "Doğru bağlacı seçer, nedeni sonuç yapar.",
+    "D": "İki cümle arasında zıtlık olduğunu sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -687,21 +710,21 @@
    "kok": "Trying to call his friend Can, Emre presses the wrong number. A woman answers the phone in the pictures.\n\n**Which line should Emre say next?**",
    "secenekler": [
     "Oh, I'm sorry. I have the wrong number.",
-    "Can I take a message?",
-    "Hold on, please.",
-    "Yes, Can is speaking."
+    "Oh, I'm sorry. You have the wrong number.",
+    "OK, thank you. I'll wait for him.",
+    "OK, thank you. Can I leave a message?"
    ],
    "cevap": "A",
-   "ilke": "Yanlış numara özrü.",
-   "veri": "'There's no Can here.'",
-   "sonuc": "Özür satırı.",
+   "ilke": "Yanlış numara çevirdiğini anlayan kişi özür diler ve durumu söyler.",
+   "veri": "Yanıt: 'Sorry, there's no Can here. This is 555 12 34.'",
+   "sonuc": "Emre 'I have the wrong number' demelidir.",
    "celdiriciler": {
-    "B": "Mesajı açan alır.",
-    "C": "Uyumsuz.",
-    "D": "Emre konuşuyor."
+    "B": "Yanlış numarayı kimin çevirdiğini karıştırır.",
+    "C": "Can'ın birazdan geleceğini sanır; o evde Can yok.",
+    "D": "Kişi yoksa mesaj bırakıldığını bilir; evin yanlış olduğunu atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/20.png",
    "cizim": {
     "tur": "resim",
@@ -709,6 +732,11 @@
     "tarif": "Emre yanlış numarayı aradı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E84W1_T20",
+    "istem": "Two panels side by side with a thin vertical line between them, a phone call. Left panel: a boy aged 13 with short black hair and a green striped T-shirt stands in a kitchen, phone at his ear, looks embarrassed and touches the back of his head; a small paper with a phone number area left blank is in his other hand. Right panel: a middle-aged woman with short curly grey hair works in a flower shop, holds the phone between her ear and shoulder and a bunch of roses in her hands. Leave the top third of each panel plain and empty for a speech bubble. No writing and no numbers anywhere."
    }
   }
  ]

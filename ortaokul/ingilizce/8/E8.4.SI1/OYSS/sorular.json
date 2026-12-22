@@ -25,40 +25,46 @@
      "label": "a",
      "kok": "Write what Ali's father says in the empty box.",
      "beklenen": "Sorry, he's at the swimming pool. Can I take a message?",
-     "puan": 2,
+     "puan": 3,
+     "oy_no": "1.1.",
      "puanlama": {
-      "tam": "Durum + uygun teklif: 2 puan.",
-      "kismi": "Yalnızca durum: 1 puan.",
-      "sifir": "Uygunsuz: 0 puan."
+      "tam": "1.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Sorry, he's at the swimming pool. Can I take a message?",
+      "kismi": "1.1. KISMİ PUAN (1 PUAN)\nYalnız Ali'nin nerede olduğunu yazıp yardım önermeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
      "kok": "Write Defne's answer. She wants Ali to call her back.",
      "beklenen": "Yes, please. Can you tell him to call me back?",
-     "puan": 2,
+     "puan": 3,
+     "oy_no": "1.2.",
      "puanlama": {
-      "tam": "Uygun istek: 2 puan.",
-      "kismi": "Anlaşılır ama hatalı: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "1.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yes, please. Can you tell him to call me back?",
+      "kismi": "1.2. KISMİ PUAN (1 PUAN)\n\"Call me\" gibi isteği anlaşılan ama rica cümlesi kurmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Write how Defne ends the call.",
-     "beklenen": "Thank you. Bye!",
-     "puan": 1,
+     "kok": "Ali comes home and calls Defne. Write his first TWO sentences on the phone.",
+     "beklenen": "Hi Defne, it's Ali. My dad told me that you called.",
+     "puan": 3,
+     "oy_no": "1.3.",
      "puanlama": {
-      "tam": "Uygun kapanış: 1 puan.",
-      "kismi": "—",
-      "sifir": "Yok: 0 puan."
+      "tam": "1.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Hi Defne, it's Ali. My dad told me that you called.",
+      "kismi": "1.3. KISMİ PUAN (1 PUAN)\nKendini tanıtıp neden aradığını söylemeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 9,
    "ilke": "Telefonda soru-yanıt.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "resim",
@@ -66,7 +72,9 @@
     "tarif": "Defne arıyor; Ali'nin babası (boş balon).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 2,
@@ -84,31 +92,35 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write THREE questions to ask on the phone about the course.",
-     "beklenen": "When does the course start? / How much is it? / What should I bring?",
-     "puan": 3,
+     "kok": "Write TWO questions about information that is NOT in the notice.",
+     "beklenen": "How long is each lesson? / Who is the teacher? / How many weeks does the course last? / Is there an age limit?",
+     "puan": 4,
+     "oy_no": "2.1.",
      "puanlama": {
-      "tam": "Üç uygun soru: 3 puan.",
-      "kismi": "Her uygun soru 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "2.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "How long is each lesson? / Who is the teacher? / How many weeks does the course last? / Is there an age limit?",
+      "kismi": "2.1. KISMİ PUAN (2 PUAN)\nDuyuruda bulunmayan bilgiyi soran yalnız bir soru yazan cevap 2 puan alır; duyuruda yazan bilgi (fiyat, gün) sorulursa puan verilmez.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Write the receptionist's answer to ONE of your questions, using the information.",
-     "beklenen": "It starts on 5 July. / It costs 500 liras. / Bring a swimsuit and a towel.",
-     "puan": 2,
+     "kok": "Your friend asks, \"Can I come on Friday?\" Answer your friend. Use the information in the notice.",
+     "beklenen": "No, you can't. The lessons are on Mondays and Wednesdays at 10 a.m.",
+     "puan": 3,
+     "oy_no": "2.2.",
      "puanlama": {
-      "tam": "Bilgiye uygun yanıt: 2 puan.",
-      "kismi": "Kısmen doğru: 1 puan.",
-      "sifir": "Yanlış: 0 puan."
+      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "No, you can't. The lessons are on Mondays and Wednesdays at 10 a.m.",
+      "kismi": "2.2. KISMİ PUAN (1 PUAN)\n\"No\" yazıp ders günlerini belirtmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 7,
    "ilke": "Bilgi almak için soru sorma.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/02.png",
    "cizim": {
     "tur": "belge",
@@ -116,7 +128,9 @@
     "tarif": "Yüzme kursu duyurusu: 5 Temmuz, pzt-çrş 10.00, 500 TL, mayo-havlu, telefon.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG9"
   },
   {
    "no": 3,
@@ -134,24 +148,28 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Answer your friend's question: \"Which kind of film is the most popular?\"",
-     "beklenen": "Comedy is the most popular. 12 students like it.",
+     "kok": "Answer your friend's question with a number: \"Which kind of film is the most popular?\"",
+     "beklenen": "Comedy is the most popular. Twelve students like it.",
      "puan": 2,
+     "oy_no": "3.1.",
      "puanlama": {
-      "tam": "Tür + sayı: 2 puan.",
-      "kismi": "Yalnız tür: 1 puan.",
-      "sifir": "Yanlış: 0 puan."
+      "tam": "3.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Comedy is the most popular. Twelve students like it.",
+      "kismi": "3.1. KISMİ PUAN (1 PUAN)\nFilm türünü yazıp öğrenci sayısını yazmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Answer: \"How many students like science fiction films?\"",
-     "beklenen": "Four students like them.",
-     "puan": 1,
+     "kok": "Your friend asks, \"Shall we watch a drama or an animal film with your class?\" Answer and give a reason from the graph.",
+     "beklenen": "Let's watch an animal film because eight students like animal films, but only six students like dramas.",
+     "puan": 4,
+     "oy_no": "3.2.",
      "puanlama": {
-      "tam": "Doğru: 1 puan.",
-      "kismi": "—",
-      "sifir": "Yanlış: 0 puan."
+      "tam": "3.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Let's watch an animal film because eight students like animal films, but only six students like dramas.",
+      "kismi": "3.2. KISMİ PUAN (2 PUAN)\nDoğru türü seçip grafikten sayı ya da karşılaştırma vermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -159,17 +177,19 @@
      "kok": "Ask your friend ONE question about his class survey.",
      "beklenen": "Which kind of film is the most popular in your class?",
      "puan": 2,
+     "oy_no": "3.3.",
      "puanlama": {
-      "tam": "Uygun soru: 2 puan.",
-      "kismi": "Dilbilgisi hatalı ama anlaşılır: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "3.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Which kind of film is the most popular in your class?",
+      "kismi": "3.3. KISMİ PUAN (1 PUAN)\nNe sorduğu anlaşılan ama soru düzeni hatalı olan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 8,
    "ilke": "Grafiğe dayalı soru-yanıt.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/03.png",
    "cizim": {
     "tur": "grafik",
@@ -177,7 +197,9 @@
     "tarif": "Başlıklı grafik: comedy 12, animal 8, drama 6, sci-fi 4.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG3"
   },
   {
    "no": 4,
@@ -195,20 +217,37 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write the conversation in at least SIX lines.",
+     "kok": "Write the phone conversation in at least SIX lines. Use all the information.",
      "beklenen": "R: Good evening, Lezzet Restaurant. / You: Hello, I'd like to book a table for five on Saturday at 8 p.m. / R: I'm afraid we're full at 8. Is 9 OK? / You: Yes, that's fine. / R: What's your name, please? / You: It's Kaya. Thank you!",
-     "puan": 5,
+     "puan": 7,
+     "oy_no": "4.1.",
      "puanlama": {
-      "tam": "Altı uygun satır, tüm bilgiler: 5 puan.",
-      "kismi": "Her uygun satır ~1 puan (en çok 4).",
-      "sifir": "İlgisiz: 0 puan."
+      "tam": "4.1. TAM PUAN (7 PUAN)",
+      "tam_cevap": "R: Good evening, Lezzet Restaurant. / You: Hello, I'd like to book a table for five on Saturday at 8 p.m. / R: I'm afraid we're full at 8. Is 9 OK? / You: Yes, that's fine. / R: What's your name, please? / You: It's Kaya. Thank you!",
+      "kismi": "4.1. KISMİ PUAN (4 PUAN)\nGün, kişi sayısı, dolu saat ve yeni saat bilgilerinden birini ya da ikisini eksik bırakan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "Your little brother must go to bed at nine. Write another answer to the restaurant's offer. Give the reason.",
+     "beklenen": "I'm afraid nine is too late for us because my little brother goes to bed at nine. Do you have a table at seven?",
+     "puan": 3,
+     "oy_no": "4.2.",
+     "puanlama": {
+      "tam": "4.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "I'm afraid nine is too late for us because my little brother goes to bed at nine. Do you have a table at seven?",
+      "kismi": "4.2. KISMİ PUAN (1 PUAN)\nÖneriyi reddedip gerekçe yazmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 10,
    "ilke": "Telefonda rezervasyon görüşmesi.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 5,
@@ -226,13 +265,15 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write what Kerem says to Elif.",
-     "beklenen": "Sorry Elif, I'm in the library. I can't talk now. Can I call you back later?",
-     "puan": 3,
+     "kok": "Write what Kerem says to Elif. Give a reason and offer another time.",
+     "beklenen": "Sorry Elif, I'm in the library, so I can't talk now. Can I call you back at five?",
+     "puan": 4,
+     "oy_no": "5.1.",
      "puanlama": {
-      "tam": "Durum + gerekçe + öneri: 3 puan.",
-      "kismi": "İkisi: 2 puan; biri: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "5.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Sorry Elif, I'm in the library, so I can't talk now. Can I call you back at five?",
+      "kismi": "5.1. KISMİ PUAN (2 PUAN)\nGerekçe ile yeni zaman önerisinden yalnız birini yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -240,17 +281,19 @@
      "kok": "Write Elif's answer.",
      "beklenen": "Sure, no problem. Talk to you later.",
      "puan": 2,
+     "oy_no": "5.2.",
      "puanlama": {
-      "tam": "Uygun yanıt: 2 puan.",
-      "kismi": "Anlaşılır ama eksik: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "5.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Sure, no problem. Talk to you later.",
+      "kismi": "5.2. KISMİ PUAN (1 PUAN)\n\"OK\" gibi tek sözcükle yetinen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 6,
    "ilke": "Kibar erteleme.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "resim",
@@ -258,7 +301,9 @@
     "tarif": "Elif parkta; Kerem (Emre figürü) kütüphanede.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   }
  ]
 }

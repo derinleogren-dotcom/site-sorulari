@@ -43,7 +43,8 @@
     "tarif": "I yağmurlu park, II evde satranç.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 2,
@@ -68,12 +69,12 @@
    "veri": "I: kalkan otobüs; II: trafik ışığı; III: saat ve şaşkın yüz; IV: büyükanneye alışveriş yardımı.",
    "sonuc": "Doğru eşleştirme I–c, II–a, III–b, IV–d.",
    "celdiriciler": {
-    "B": "Otobüs ile trafik ışığı panellerini karıştırma.",
-    "C": "Saat ve uykulu yüzü büyükanne paneliyle karıştırma.",
-    "D": "Trafik ışığını alarmla karıştırma."
+    "B": "Kalkan otobüs ile kırmızı ışık resimlerini birbirinin yerine koyar.",
+    "C": "Uyuyakalma ile büyükanneye yardım açıklamalarını yer değiştirir.",
+    "D": "Kırmızı ışıktaki öğrenciyi uyuyakalan öğrenciyle karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/02.png",
    "cizim": {
     "tur": "resim",
@@ -81,6 +82,11 @@
     "tarif": "4 panel geç kalma nedeni.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E81SP1_T02",
+    "istem": "Four equal panels in a 2 by 2 grid with thin borders, a different 13-year-old student with a school bag in each. Top left: a boy runs along a pavement behind a city bus that is driving away. Top right: a boy waits at a pedestrian crossing in front of a red traffic light with many cars passing. Bottom left: a girl in pyjamas sits up in bed, shocked, bright sun in the window, a silent alarm clock without numerals on the bedside table. Bottom right: a girl carries two heavy shopping bags next to her elderly grandmother. Leave an empty white strip under each panel."
    }
   },
   {
@@ -89,37 +95,40 @@
    "tip": "K2 En uygun açıklama",
    "ogrenme_ciktisi": "E8.1.SP1 Students will be able to structure a talk to make simple inquiries, give explanations and reasons.",
    "beceri": "özür + gerekçe",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "şema",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the classroom, the teacher asks Emre: \"Why didn't you do your homework, Emre?\" Emre's thought bubble shows what happened yesterday.\n\n**What is Emre's best answer?**",
+   "kok": "Kerem is preparing a short talk: \"Why I ride my bike to school\". He follows the plan on the card. He has already said, \"Hello, everyone. Today I'll tell you why I ride my bike to school. First, it keeps me healthy.\"\n\n**Which sentence should come next in Kerem's talk?**",
    "secenekler": [
-    "I did it, but I forgot it at home.",
-    "Because I watched a film all evening.",
-    "Yes, I did. Here it is.",
-    "I'm sorry. I couldn't do it because I went to the doctor yesterday."
+    "First of all, I feel healthy because I move a lot.",
+    "That's why I think you should ride your bikes, too.",
+    "Good morning! My talk is about riding a bike.",
+    "Also, I save money because I don't take the bus."
    ],
    "cevap": "D",
-   "ilke": "Özür + resme uygun gerekçe.",
-   "veri": "Emre'nin balonunda doktor portresi.",
-   "sonuc": "Doktora gittiği için ödev yapamadı.",
+   "ilke": "Konuşmada her cümle plandaki bir adımı karşılar; yapılan adımlar işaretlenince sıradaki adım bulunur.",
+   "veri": "Kerem 1. ve 2. adımı söyledi. Sıradaki 3. adım: ikinci gerekçe. 'Also … because' yeni bir gerekçe ekler.",
+   "sonuc": "Para biriktirme gerekçesi 3. adıma uyar.",
    "celdiriciler": {
-    "A": "Düşünce balonunda doktor var; unutma gerekçesi resimle uyuşmaz.",
-    "B": "Resimde film yok; ayrıca kabul edilebilir bir özür değil.",
-    "C": "Ödevi yapmadığı soruyla çelişir."
+    "A": "Birinci gerekçeyi yineler; planda sıra ikinci gerekçededir.",
+    "B": "Bitiş cümlesini ikinci gerekçeden önceye alır.",
+    "C": "Konuşmanın girişine döner; giriş zaten yapıldı."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/03.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Sınıfta Emre ve öğretmen; balonda doktor.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "şema",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Konuşmanın adım sırası yalnız karttadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "bisikletle okula gitme konuşması",
+   "gorsel_islev": "Konuşmanın adım sırası yalnız karttadır."
   },
   {
    "no": 4,
@@ -144,12 +153,12 @@
    "veri": "6 + 4 + 3 + 2 = 15; ders çalışma 6, aile 4, maç 3, hastalık 2.",
    "sonuc": "I ve II doğru, III yanlış.",
    "celdiriciler": {
-    "A": "II'yi gözden kaçırma: en uzun çubuk kitaplar (6).",
-    "C": "Maç 3, aile ziyareti 4; III yanlış. I'deki toplamı (6+4+3+2=15) hesaplamama.",
-    "D": "Maç ve aile çubuklarını karıştırma."
+    "A": "Toplamı doğru bulur, en uzun sütunun sınav olduğunu yazmaz.",
+    "C": "Maç (3) ve aile (4) sütunlarını karıştırır, toplamı da hesaplamaz.",
+    "D": "Maç sütununu aile sütunundan uzun sanıp üç öncülü de doğru sayar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "grafik",
@@ -157,7 +166,8 @@
     "tarif": "Başlıklı sütun grafiği, yazılı kategoriler: exam 6, family 4, match 3, ill 2.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -182,12 +192,12 @@
    "veri": "I pano; II Can Defne ile konuşuyor; III sahne; IV alkış.",
    "sonuc": "Doğru sıra c – b – d – a.",
    "celdiriciler": {
-    "B": "Davet afişi görmeden önce yapılmış olur.",
-    "C": "Teşekkür ile sahneye çıkış yer değiştirmiş.",
-    "D": "Sahne tanıtımını davetten önceye koyma."
+    "B": "Can'ın afişi görmeden Defne'yi davet ettiğini düşünür.",
+    "C": "Teşekkürü şarkıdan önceye, sahne tanıtımını sona koyar.",
+    "D": "Sahneye çıkışı davetten önceki olay sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "resim",
@@ -195,6 +205,11 @@
     "tarif": "4 panel: afiş, davet, sahne, alkış.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E81SP1_T05",
+    "istem": "Four equal panels in a 2 by 2 grid with thin borders, the same 13-year-old boy (curly hair, glasses, purple hoodie) and girl (red braided hair, red jacket) in each. Panel 1, top left: the boy alone looks at a blank poster with a microphone drawing on a school board. Panel 2, top right: the boy talks to the girl in the school yard and points back to the building, she looks curious. Panel 3, bottom left: both stand on a stage with one microphone, about to sing, curtains open. Panel 4, bottom right: both bow on the stage and hands of an audience clap in front. Leave an empty white strip under each panel."
    }
   },
   {
@@ -233,7 +248,8 @@
     "tarif": "Elif–Emre sohbeti (boş mesaj) ve Emre'nin 'Tonight' notu: hastanede dede ziyareti.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 7,
@@ -271,7 +287,8 @@
     "tarif": "Defne'nin haftalık planı (gün + etkinlik); çarşamba boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 8,
@@ -296,12 +313,12 @@
    "veri": "Anne: 'I'm sorry, he isn't. He went to the library an hour ago.'",
    "sonuc": "Elif, Can'ın evde olup olmadığını sorar.",
    "celdiriciler": {
-    "A": "Anne 'he isn't' diyor; soru bir kişiyi sormalı.",
-    "C": "Davet; anneye yöneltilmesi ve yanıt uyuşmaz.",
-    "D": "Kütüphane bilgisini Elif henüz bilmiyor; yanıt 'he isn't' ile başlamaz."
+    "A": "Yanıttaki 'library' sözcüğünü görüp yer sorusu seçer; yanıt bir kişiyi anlatır.",
+    "C": "Kapıdaki konuşmayı davet sanır; 'he isn't' bir davete yanıt olamaz.",
+    "D": "Can'ın kütüphanede olduğunu Elif zaten biliyor sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "resim",
@@ -309,6 +326,11 @@
     "tarif": "Kapıda Elif ve Can'ın annesi.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E81SP1_T08",
+    "istem": "The open front door of a flat seen from the side. A friendly woman in her forties with a coral jumper stands inside and points down the street with one hand. A 13-year-old girl with light brown hair and a yellow jumper stands outside with two school books and looks up at her. Nobody else is in the picture. Leave the upper left and upper right corners empty for speech bubbles."
    }
   },
   {
@@ -318,36 +340,39 @@
    "ogrenme_ciktisi": "E8.1.SP1 Students will be able to structure a talk to make simple inquiries, give explanations and reasons.",
    "beceri": "gerekçeleri doğrulama",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre (left) and Can (right) can't come to Defne's picnic on Saturday. Their thought bubbles show why. Four classmates comment on the picture.\n<i>Elif:</i> Emre has a football match.\n<i>Ali:</i> Can is going to the football match with Emre.\n<i>Kerem:</i> Can has to study for an exam.\n<i>Ece:</i> Both boys are visiting their families.\n\n**Whose comments about the picture are correct?**",
+   "kok": "Ece wants to join a swimming course. Her mother leaves her this note in the kitchen. In the evening, Ece talks to her mother and gives her a reason to say yes.\n\n**Which explanation answers her mother's worry?**",
    "secenekler": [
-    "Elif and Ali",
-    "Kerem and Ece",
-    "Ali and Ece",
-    "Elif and Kerem"
+    "The course is free for students, so we won't pay any money.",
+    "It's only on Saturdays, so I'll have enough time for lessons.",
+    "The teacher is very good, so I'll learn swimming in a month.",
+    "Naz's father will drive both of us there and back every week."
    ],
    "cevap": "D",
-   "ilke": "Her yorum, ilgili kişinin düşünce balonuyla doğrulanır.",
-   "veri": "Emre: futbol topu; Can: kitaplar.",
-   "sonuc": "Elif ve Kerem doğru.",
+   "ilke": "İkna eden açıklama, karşıdaki kişinin gerçek kaygısına yanıt verir.",
+   "veri": "Not: para ve dersler sorun değil; havuz uzak ve Ece yalnız gidemez.",
+   "sonuc": "Ulaşımı çözen açıklama Naz'ın babasının arabayla götürmesidir.",
    "celdiriciler": {
-    "A": "Can'ın balonunda top değil kitaplar var.",
-    "B": "Resimde aile ziyareti yok.",
-    "C": "İki balonu da yanlış okuma."
+    "A": "Annenin para için endişelenmediğini ('not the money') atlar.",
+    "B": "Ders zamanı endişesini annenin sorunu sanır; notta bu sorun değil.",
+    "C": "Kursu övmenin yol sorununa çözüm getirdiğini düşünür."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/09.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Emre (top) ve Can (kitaplar) düşünce balonlu.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Annenin asıl kaygısı yalnız nottadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "anneyi yüzme kursuna ikna",
+   "gorsel_islev": "Annenin asıl kaygısı yalnız nottadır."
   },
   {
    "no": 10,
@@ -385,7 +410,8 @@
     "tarif": "Önce/sonra: yalnız üzgün Can → arkadaşlarıyla mutlu.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 11,
@@ -410,12 +436,12 @@
    "veri": "Mutfakta Defne ve annesi; masada salata ve ekmek.",
    "sonuc": "Annesine salata yapmada yardım ediyor.",
    "celdiriciler": {
-    "A": "Tezgâhta pasta yok; salata ve ekmek var.",
-    "B": "Defne mutfakta, odasında değil.",
-    "D": "Resimde baba değil anne var; pizza yok."
+    "A": "Mutfağı görüp pasta yapıldığını varsayar; tezgâhta salata var.",
+    "B": "Yeri okumaz; Defne odasında değil mutfaktadır.",
+    "D": "Yanındaki kişiyi baba, yemeği pizza sanır; resimde anne ve salata var."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/11.png",
    "cizim": {
     "tur": "resim",
@@ -423,6 +449,11 @@
     "tarif": "Mutfakta Defne ve annesi; salata, ekmek.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E81SP1_T11",
+    "istem": "A home kitchen in the evening. A 13-year-old girl with red braided hair in an apron cuts tomatoes on a wooden board, a big glass bowl of salad stands in front of her. Her mother stands next to her and washes lettuce at the sink. Bread and four plates are on the table. No cake, no pizza, no father."
    }
   },
   {
@@ -432,36 +463,39 @@
    "ogrenme_ciktisi": "E8.1.SP1 Students will be able to structure a talk to make simple inquiries, give explanations and reasons.",
    "beceri": "gerekçeden sonuca",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre asks Can about yesterday.\n<i>Emre:</i> Why weren't you at school yesterday, Can?\n<i>Can:</i> I felt very ill and had a high fever, so my mum took me to see someone. Now I feel better.\n\n**Which of the people A–D did Can see?**",
+   "kok": "Mr. Çelik has a ticket for the 10.15 train. It is 10.25 now, and he is still at the station. He asks the officer, \"Excuse me, why is my train late?\" The officer looks at the screen.\n\n**What does the officer say?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "There is snow on the line, so it will leave at 11 o'clock.",
+    "There is an engine problem, so it will leave at 11 o'clock.",
+    "There is an engine problem, so it won't leave today.",
+    "There is snow on the line, so it will leave at 10.45."
    ],
    "cevap": "B",
-   "ilke": "Hastalık + ateş → doktor.",
-   "veri": "Can: 'very ill… high fever… took me to see someone'.",
-   "sonuc": "Can doktora gitti (B).",
+   "ilke": "Yolcunun bilet saati doğru satırı buldurur; neden ve sonuç aynı satırdan okunur.",
+   "veri": "10.15 → Konya: engine problem, new time 11.00.",
+   "sonuc": "Motor sorunu nedeniyle tren 11.00'de kalkacak.",
    "celdiriciler": {
-    "A": "Hava durumu kişi değil; Can hastalıktan söz ediyor.",
-    "C": "Otobüs ulaşım aracı; kimi gördüğünü göstermez.",
-    "D": "Büyükanne ziyareti hastalık tedavisiyle ilgili değil."
+    "A": "Yeni saati doğru okur, nedeni Eskişehir satırından alır.",
+    "C": "Nedeni doğru bulur, seferin iptal edilmediğini görmez.",
+    "D": "Hem nedeni hem saati başka satırlardan alır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: yağmur, doktor, otobüs, büyükanne.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Gecikme nedeni ve yeni saat yalnız gar ekranındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "tren garı gecikme açıklaması",
+   "gorsel_islev": "Gecikme nedeni ve yeni saat yalnız gar ekranındadır."
   },
   {
    "no": 13,
@@ -486,12 +520,12 @@
    "veri": "III, kütüphaneyle ilgisiz.",
    "sonuc": "III konuşmanın akışını bozar.",
    "celdiriciler": {
-    "A": "Konuyu tanıtan giriş cümlesi.",
-    "B": "Birinci gerekçe (sessizlik).",
-    "D": "İkinci gerekçe (kitaplar)."
+    "A": "Konuyu tanıtan giriş cümlesini gereksiz bilgi sanır.",
+    "B": "'First' ile başlayan ilk gerekçenin konuya bağını görmez.",
+    "D": "'Also' ile eklenen ikinci gerekçeyi konu dışı sayar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/13.png",
    "cizim": {
     "tur": "belge",
@@ -499,7 +533,8 @@
     "tarif": "Akıllı tahtada Elif'in sunum slaytı: (I)–(IV) cümleleri.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -508,11 +543,11 @@
    "ogrenme_ciktisi": "E8.1.SP1 Students will be able to structure a talk to make simple inquiries, give explanations and reasons.",
    "beceri": "tablodan kabul/ret ve gerekçe",
    "zorluk": "zor",
-   "uyaran": "tablo",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece invited her friends to the science fair on Saturday. She wrote their answers and notes in a table.\nI. Two friends accepted Ece's invitation.\nII. Emre refused because he is visiting his grandma.\nIII. Can is going to bring a present to the fair.\n\n**Which of the statements are correct according to the table?**",
+   "kok": "Selin wants a quiet room in her school. She gives a talk to the school council and shows this slide.\nI. She uses numbers to support a reason.\nII. She explains why the room won't cost much.\nIII. She says that the library is closed at break.\n\n**Which of the statements are correct according to Selin's slide?**",
    "secenekler": [
     "I and II",
     "I only",
@@ -520,24 +555,27 @@
     "I, II and III"
    ],
    "cevap": "A",
-   "ilke": "Her satır: kişi + plan + yanıt (tik = kabul, çarpı = ret).",
-   "veri": "Can: kitap ✗; Elif: pasta ✓; Emre: büyükanne ✗; Defne: hediye ✓.",
-   "sonuc": "I ve II doğru.",
+   "ilke": "Bir gerekçe sayıyla ya da açıklamayla desteklenir; öncüller slayttaki cümlelerle tek tek sınanır.",
+   "veri": "60 öğrenciden 34'ü gürültüden çalışamıyor (I). Eski sandalyeler kullanılacağı için yeni eşya alınmayacak (II). Kütüphanenin kapalı olduğu yazmıyor (III).",
+   "sonuc": "I ve II doğrudur.",
    "celdiriciler": {
-    "B": "Emre satırında büyükanne + çarpı; II doğru.",
-    "C": "Hediye ikonu Defne'nin satırında; III yanlış.",
-    "D": "Satırları karıştırma."
+    "B": "Eski kütüphane sandalyelerinin neden masrafı azalttığını fark etmez.",
+    "C": "34/60 verisini gerekçe saymaz, 'library' sözcüğünden kapanma bilgisi çıkarır.",
+    "D": "'Old library chairs' ifadesini kütüphanenin kapalı olduğu diye yorumlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/14.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T14.png",
    "cizim": {
-    "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Tablo: ad (portre), yazılı not, kabul/ret rozeti.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Selin'in gerekçeleri yalnız slaytta yer alır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "okul meclisi konuşması, sessiz oda",
+   "gorsel_islev": "Selin'in gerekçeleri yalnız slaytta yer alır."
   },
   {
    "no": 15,
@@ -558,16 +596,17 @@
     "Why do you love animals so much?"
    ],
    "cevap": "D",
-   "ilke": "'Because' ile başlayan yanıt 'Why' sorusuna verilir.",
-   "veri": "Yanıt: 'Because I want to be a vet.'",
-   "sonuc": "'Why…?' sorusu doğrudur.",
+   "ilke": "'Because' ile başlayan yanıt bir neden bildirir; nedeni soran sözcük 'Why'dır.",
+   "veri": "Yanıt: 'Because I want to be a vet in the future.'",
+   "sonuc": "Defne, Emre'nin hayvanları neden çok sevdiğini sormuştur.",
    "celdiriciler": {
-    "A": "Bu soruya 'A vet.' denir; 'Because…' ile başlanmaz.",
-    "B": "Zaman sorusu; yanıt neden bildiriyor.",
-    "C": "Yer sorusu; yanıtla ilgisiz."
+    "A": "'A vet' sözcüğüne bakıp meslek sorusunu seçer; yanıt 'Because' ile başlıyor.",
+    "B": "'In the future' ifadesini zaman sorusunun yanıtı sanır.",
+    "C": "Yanıtta yer bilgisi olmadığını görmeden 'Where' sorusunu seçer."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -592,12 +631,13 @@
    "veri": "İstenen: günler + ücret.",
    "sonuc": "Which days…? / How much…? doğru sorular.",
    "celdiriciler": {
-    "A": "Görüş soruyor; gün ve fiyat yok.",
-    "C": "Yer ve kapanış saati; istenen bilgi değil.",
-    "D": "İzin ve havuz sorusu; gün ve fiyat yok."
+    "A": "Kursu sormakla yetinir; gün ve ücret yerine görüş ister.",
+    "C": "'What time' sorusunu gün sorusu sanır, ücreti hiç sormaz.",
+    "D": "Havuzla ilgili her soruyu uygun sayar, iki koşula bakmaz."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -622,12 +662,13 @@
    "veri": "Ateş = neden; okula gitmemek ve yatakta kalmak = sonuç.",
    "sonuc": "(1) because, (2) so.",
    "celdiriciler": {
-    "A": "Neden ve sonuç bağlaçlarını ters kullanma.",
-    "B": "Zıtlık ve seçenek bağlaçları anlamı bozar.",
-    "C": "Yatakta kalmak ateşin sonucudur; 'but' zıtlık bildirir."
+    "A": "Neden ile sonucun bağlaçlarını yer değiştirir.",
+    "B": "Ateş ile okula gitmemeyi birbirine zıt iki bilgi sanır.",
+    "C": "İlk nedeni doğru bulur, yatakta kalmayı sonuç değil zıtlık sayar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -652,12 +693,12 @@
    "veri": "Gerekçeler: kuzenler, proje, soğuk hava.",
    "sonuc": "Kampı sevmediğini söylemiyor.",
    "celdiriciler": {
-    "B": "E-postada geçen gerekçe.",
-    "C": "E-postada geçen gerekçe.",
-    "D": "Ailesinin düşüncesi olarak geçen gerekçe."
+    "B": "'My cousins are visiting us' cümlesinin ilk gerekçe olduğunu kaçırır.",
+    "C": "Pazartesiye yetişecek projeyi okul bilgisi sanıp gerekçe saymaz.",
+    "D": "Soğuk hava ailesinin düşüncesi olduğu için gerekçe değildir diye düşünür."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/18.png",
    "cizim": {
     "tur": "belge",
@@ -665,7 +706,8 @@
     "tarif": "Can'ın Ece'ye e-postası: üç gerekçe (kuzenler, proje, soğuk hava).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -673,29 +715,40 @@
    "tip": "İşlev bulma",
    "ogrenme_ciktisi": "E8.1.SP1 Students will be able to structure a talk to make simple inquiries, give explanations and reasons.",
    "beceri": "açıklama işlevini tanıma",
-   "zorluk": "kolay",
-   "uyaran": "metin",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In an English lesson, Ms. Aydın writes four sentences on the board and asks the students to find the explanation.\n\n**Which of the sentences on the board gives an explanation?**",
+   "kok": "Defne finds this note on the door of her flat. The writer asks for something and explains the reason, but he doesn't use the word \"because\".\n\n**Which sentence gives the reason?**",
    "secenekler": [
-    "Would you like to come with us?",
-    "Could you tell me the time, please?",
-    "I'm late because the bus broke down.",
-    "Thank you very much for the gift."
+    "sentence 1",
+    "sentence 2",
+    "sentence 3",
+    "sentence 4"
    ],
    "cevap": "C",
-   "ilke": "Açıklama/gerekçe 'because' ile bir durumun nedenini verir.",
-   "veri": "Yalnız bir cümlede neden var.",
-   "sonuc": "Gerekçe veren cümle otobüs cümlesidir.",
+   "ilke": "Gerekçe 'because' olmadan da verilebilir; 'Neden istiyor?' sorusuna yanıt veren cümle aranır.",
+   "veri": "İstek: saat 9'dan sonra müziği kısmak. Neden: bebek o saatte uyuyor.",
+   "sonuc": "Gerekçe 3. cümledir.",
    "celdiriciler": {
-    "A": "Davet.",
-    "B": "Bilgi isteme.",
-    "D": "Teşekkür."
+    "A": "Yazanın kendini tanıtmasını gerekçe sanır.",
+    "B": "Ricanın kendisini, ricanın nedeniyle karıştırır.",
+    "D": "Teşekkür ve bitiş cümlesini açıklama sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "komşudan gürültü notu",
+   "gorsel_islev": "Notun cümleleri yalnız görseldedir.",
+   "gorsel": "gorseller/v3_T19.png",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Notun cümleleri yalnız görseldedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
@@ -725,7 +778,8 @@
     "D": "Partinin bitiş saati verilmemiş."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 2,
+   "duzeltme": "birak"
   }
  ]
 }

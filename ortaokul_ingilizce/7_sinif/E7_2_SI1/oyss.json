@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SI1_O01",
    "tur": "açık uçlu",
    "tip": "soru yazma",
@@ -23,27 +23,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "______? – Every day.",
+     "kok": "Write the question for this answer: \"Every day.\"",
      "beklenen": "How often does Yusuf ride his bike?",
-     "puan": 5,
+     "puan": 3,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (5 PUAN)",
+      "tam": "1.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "How often does Yusuf ride his bike?",
-      "kismi": "1.1. KISMİ PUAN (2 PUAN): Doğru kişiyi ve etkinliği soran ama yapı hatası olan sorular.",
+      "kismi": "1.1. KISMİ PUAN (1 PUAN)\nDoğru kişi ve etkinliği yazıp 'does' kullanmayan soru 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "______? – Twice a week.",
+     "kok": "Write the question for this answer: \"Twice a week.\"",
      "beklenen": "How often does Selin play tennis?",
-     "puan": 5,
+     "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (5 PUAN)",
+      "tam": "1.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "How often does Selin play tennis?",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN): Doğru kişiyi ve etkinliği soran ama yapı hatası olan sorular.",
+      "kismi": "1.2. KISMİ PUAN (1 PUAN)\nDoğru kişi ve etkinliği yazıp 'does' kullanmayan soru 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Mert wants to be a chess champion. Ask him a question about his chess days, and write a friendly suggestion. Use the chart.",
+     "beklenen": "How often do you play chess? You play only once a week, so you should practise more often.",
+     "puan": 4,
+     "oy_no": "1.3.",
+     "puanlama": {
+      "tam": "1.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "How often do you play chess? You play only once a week, so you should practise more often.",
+      "kismi": "1.3. KISMİ PUAN (2 PUAN)\nYalnız soruyu ya da yalnız öneriyi yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -53,11 +66,13 @@
    "gorsel": "gorseller/O01.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SI1_O02",
    "tur": "açık uçlu",
    "tip": "diyalog tamamlama",
@@ -70,12 +85,12 @@
      "label": "a",
      "kok": "Write question (1).",
      "beklenen": "What time do you usually get up?",
-     "puan": 3,
+     "puan": 2,
      "oy_no": "2.1.",
      "puanlama": {
-      "tam": "2.1. TAM PUAN (3 PUAN)",
+      "tam": "2.1. TAM PUAN (2 PUAN)",
       "tam_cevap": "What time do you usually get up?",
-      "kismi": "2.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "kismi": "2.1. KISMİ PUAN (1 PUAN)\n\"What time\" yerine \"When\" ile başlayıp yardımcı fiili unutan soru 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -83,12 +98,12 @@
      "label": "b",
      "kok": "Write question (2).",
      "beklenen": "How do you go to school?",
-     "puan": 3,
+     "puan": 2,
      "oy_no": "2.2.",
      "puanlama": {
-      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam": "2.2. TAM PUAN (2 PUAN)",
       "tam_cevap": "How do you go to school?",
-      "kismi": "2.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "kismi": "2.2. KISMİ PUAN (1 PUAN)\n\"How\" ile başlayıp 'do' kullanmayan soru 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -96,12 +111,25 @@
      "label": "c",
      "kok": "Write answer (3). Use the pictures.",
      "beklenen": "Twice a week, on Tuesdays and Thursdays.",
-     "puan": 4,
+     "puan": 2,
      "oy_no": "2.3.",
      "puanlama": {
-      "tam": "2.3. TAM PUAN (4 PUAN)",
+      "tam": "2.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Twice a week, on Tuesdays and Thursdays.",
-      "kismi": "2.3. KISMİ PUAN (2 PUAN): Sıklığı ya da günleri eksik veren cevaplar.",
+      "kismi": "2.3. KISMİ PUAN (1 PUAN)\nYalnız günleri ya da yalnız sıklığı yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "d",
+     "kok": "The classmate wants to play with Elif at 4 p.m. on Thursday. Write Elif's answer with a reason.",
+     "beklenen": "Sorry, I can't. I have a piano lesson at four on Thursdays.",
+     "puan": 4,
+     "oy_no": "2.4.",
+     "puanlama": {
+      "tam": "2.4. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Sorry, I can't. I have a piano lesson at four on Thursdays.",
+      "kismi": "2.4. KISMİ PUAN (2 PUAN)\nDaveti reddedip piyano dersini gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -111,11 +139,13 @@
    "gorsel": "gorseller/O02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SI1_O03",
    "tur": "açık uçlu",
    "tip": "grafik",
@@ -126,40 +156,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write the question for the graph.",
+     "kok": "Write Mr Aydın's question for the graph.",
      "beklenen": "How often do you play computer games?",
-     "puan": 4,
+     "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (4 PUAN)",
+      "tam": "3.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "How often do you play computer games?",
-      "kismi": "3.1. KISMİ PUAN (2 PUAN): Konusu doğru ama yapısı hatalı sorular.",
+      "kismi": "3.1. KISMİ PUAN (1 PUAN)\nKonuyu doğru yazıp \"How often\" kullanmayan soru 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "How many students never play computer games?",
-     "beklenen": "Three.",
-     "puan": 2,
+     "kok": "Write one sentence about the graph. Use \"sometimes\".",
+     "beklenen": "Ten students sometimes play computer games.",
+     "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
-      "tam": "3.2. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Three.",
-      "kismi": "3.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "3.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Ten students sometimes play computer games.",
+      "kismi": "3.2. KISMİ PUAN (1 PUAN)\n'sometimes' zarfını doğru yazıp sayıyı yanlış okuyan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Write one sentence. Use \"sometimes\".",
-     "beklenen": "Ten students sometimes play computer games.",
+     "kok": "Mr Aydın wants to understand why three students never play. Write one question that he can ask these students. Explain why this question is useful.",
+     "beklenen": "Why don't you play computer games? It is useful because the graph doesn't show the reasons.",
      "puan": 4,
      "oy_no": "3.3.",
      "puanlama": {
       "tam": "3.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Ten students sometimes play computer games.",
-      "kismi": "3.3. KISMİ PUAN (2 PUAN): 'sometimes' kullanan ama sayı ya da yapı hatası olan cevaplar.",
+      "tam_cevap": "Why don't you play computer games? It is useful because the graph doesn't show the reasons.",
+      "kismi": "3.3. KISMİ PUAN (2 PUAN)\nUygun soruyu yazıp grafikte nedenin bulunmadığını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -169,11 +199,13 @@
    "gorsel": "gorseller/O03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SI1.py)",
    "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SI1_O04",
    "tur": "açık uçlu",
    "tip": "hata düzeltme",
@@ -184,40 +216,53 @@
    "parts": [
     {
      "label": "a",
-     "kok": "How often you play basketball?",
+     "kok": "Correct the question: \"How often you play basketball?\"",
      "beklenen": "How often do you play basketball?",
-     "puan": 3,
+     "puan": 2,
      "oy_no": "4.1.",
      "puanlama": {
-      "tam": "4.1. TAM PUAN (3 PUAN)",
+      "tam": "4.1. TAM PUAN (2 PUAN)",
       "tam_cevap": "How often do you play basketball?",
-      "kismi": "4.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "kismi": "4.1. KISMİ PUAN\nBu maddede kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "How often does she goes swimming?",
+     "kok": "Correct the question: \"How often does she goes swimming?\"",
      "beklenen": "How often does she go swimming?",
-     "puan": 3,
+     "puan": 2,
      "oy_no": "4.2.",
      "puanlama": {
-      "tam": "4.2. TAM PUAN (3 PUAN)",
+      "tam": "4.2. TAM PUAN (2 PUAN)",
       "tam_cevap": "How often does she go swimming?",
-      "kismi": "4.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "kismi": "4.2. KISMİ PUAN\nBu maddede kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Do your brother ever play tennis?",
+     "kok": "Correct the question: \"Do your brother ever play tennis?\"",
      "beklenen": "Does your brother ever play tennis?",
-     "puan": 4,
+     "puan": 2,
      "oy_no": "4.3.",
      "puanlama": {
-      "tam": "4.3. TAM PUAN (4 PUAN)",
+      "tam": "4.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Does your brother ever play tennis?",
-      "kismi": "4.3. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "kismi": "4.3. KISMİ PUAN\nBu maddede kısmi puan yoktur.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "d",
+     "kok": "Write a short note to Kerem's little brother. Explain when he should use \"does\", and give a new example.",
+     "beklenen": "Use \"does\" with he, she and it. For example: How often does your dad cook?",
+     "puan": 4,
+     "oy_no": "4.4.",
+     "puanlama": {
+      "tam": "4.4. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Use \"does\" with he, she and it. For example: How often does your dad cook?",
+      "kismi": "4.4. KISMİ PUAN (2 PUAN)\nKuralı yazıp yeni örnek soru vermeyen ya da yalnız örnek veren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -226,11 +271,13 @@
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": null,
    "gorsel_kaynak": null,
-   "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
+   "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SI1_O05",
    "tur": "açık uçlu",
    "tip": "röportaj",
@@ -241,14 +288,27 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write your questions.",
-     "beklenen": "e.g. How often do you train? Do you ever eat fast food? How many times a week do you go to the gym?",
-     "puan": 10,
+     "kok": "Write three frequency questions for the athlete. Ask about training, food and sleep.",
+     "beklenen": "How often do you train? Do you ever eat fast food? How often do you go to bed late?",
+     "puan": 6,
      "oy_no": "5.1.",
      "puanlama": {
-      "tam": "5.1. TAM PUAN (10 PUAN)",
-      "tam_cevap": "e.g. How often do you train? Do you ever eat fast food? How many times a week do you go to the gym?",
-      "kismi": "5.1. KISMİ PUAN (5 PUAN): İki doğru soru ya da yapı hataları olan sorular.",
+      "tam": "5.1. TAM PUAN (6 PUAN)",
+      "tam_cevap": "How often do you train? Do you ever eat fast food? How often do you go to bed late?",
+      "kismi": "5.1. KISMİ PUAN (4 PUAN)\nÜç konudan ikisi için doğru sıklık sorusu yazan cevap 4, yalnız biri için yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "The newspaper has space for only one question. Choose your best question and explain your choice.",
+     "beklenen": "\"How often do you train?\" is the best question because many students want to be athletes and they can learn from the answer.",
+     "puan": 4,
+     "oy_no": "5.2.",
+     "puanlama": {
+      "tam": "5.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "\"How often do you train?\" is the best question because many students want to be athletes and they can learn from the answer.",
+      "kismi": "5.2. KISMİ PUAN (2 PUAN)\nSoruyu seçip okurlara yararını ya da ilgi çekici yanını açıklamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -257,7 +317,9 @@
    "ogrenme_ciktisi": "E7.2.SI1 Students will be able to ask questions related to the frequency of events.",
    "gorsel": null,
    "gorsel_kaynak": null,
-   "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak"
+   "kaynak": "Program E7.2.SI1 · Students will be able to ask questions related to the frequency of events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   }
  ]
 }

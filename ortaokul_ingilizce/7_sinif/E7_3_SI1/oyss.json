@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_O01",
    "tur": "açık uçlu",
    "tip": "röportaj",
@@ -23,27 +23,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "______? – In 1953.",
+     "kok": "Write Ali's question for this answer: \"In 1953.\"",
      "beklenen": "When were you born?",
-     "puan": 5,
+     "puan": 3,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (5 PUAN)",
+      "tam": "1.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "When were you born?",
-      "kismi": "1.1. KISMİ PUAN (2 PUAN): Doğru soru ama yapı hatası olan cevaplar (ör. When you were born?).",
+      "kismi": "1.1. KISMİ PUAN (1 PUAN)\nDoğru soru sözcüğünü yazıp \"When you were born?\" gibi sırası yanlış bir cümle kuran cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "______? – In 1979. It was in Kayseri.",
+     "kok": "Write Ali's question for this answer: \"In 1979. It was in Kayseri.\"",
      "beklenen": "When did you open your shoe shop?",
-     "puan": 5,
+     "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (5 PUAN)",
+      "tam": "1.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "When did you open your shoe shop?",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN): Doğru soru ama yapı hatası olan cevaplar (ör. When did you opened…?).",
+      "kismi": "1.2. KISMİ PUAN (1 PUAN)\n\"When did you opened…?\" gibi fiili yanlış bırakan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Ali wants to ask, \"How long did you work as a shoemaker?\" Write Grandpa Hasan's answer. Explain it with two years from the timeline.",
+     "beklenen": "I worked for forty-four years because I started in 1971 and retired in 2015.",
+     "puan": 4,
+     "oy_no": "1.3.",
+     "puanlama": {
+      "tam": "1.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "I worked for forty-four years because I started in 1971 and retired in 2015.",
+      "kismi": "1.3. KISMİ PUAN (2 PUAN)\nİki yılı doğru yazıp süreyi yanlış hesaplayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -53,11 +66,13 @@
    "gorsel": "gorseller/O01.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_O02",
    "tur": "açık uçlu",
    "tip": "diyalog tamamlama",
@@ -69,39 +84,39 @@
     {
      "label": "a",
      "kok": "Write question (1).",
-     "beklenen": "Where did you go",
+     "beklenen": "Where did you go (last summer)?",
      "puan": 3,
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Where did you go",
-      "kismi": "2.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam_cevap": "Where did you go (last summer)?",
+      "kismi": "2.1. KISMİ PUAN (1 PUAN)\nDoğru soru sözcüğünü seçip \"Where you went\" yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
      "kok": "Write question (2).",
-     "beklenen": "Who did you go with",
+     "beklenen": "Who did you go with?",
      "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Who did you go with",
-      "kismi": "2.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam_cevap": "Who did you go with?",
+      "kismi": "2.2. KISMİ PUAN (1 PUAN)\n\"Who\" sözcüğünü seçip yardımcı fiili yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Write answer (3).",
-     "beklenen": "Yes, I did. It was beautiful.",
+     "kok": "Write answer (3). Give a reason for it.",
+     "beklenen": "Yes, I did, because the lake was beautiful.",
      "puan": 4,
      "oy_no": "2.3.",
      "puanlama": {
       "tam": "2.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yes, I did. It was beautiful.",
-      "kismi": "2.3. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam_cevap": "Yes, I did, because the lake was beautiful.",
+      "kismi": "2.3. KISMİ PUAN (2 PUAN)\nDoğru kısa yanıtı yazıp neden belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -111,11 +126,13 @@
    "gorsel": "gorseller/O02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_O03",
    "tur": "açık uçlu",
    "tip": "kart",
@@ -126,27 +143,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write a question about her birthplace and answer it.",
-     "beklenen": "Where was she born? – In Kastamonu.",
-     "puan": 5,
+     "kok": "Write a question about Mrs Doğan's birthplace and answer it.",
+     "beklenen": "Where was she born? – She was born in Kastamonu.",
+     "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Where was she born? – In Kastamonu.",
-      "kismi": "3.1. KISMİ PUAN (2 PUAN): Soru ya da cevaptan yalnız biri doğru olan cevaplar.",
+      "tam": "3.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Where was she born? – She was born in Kastamonu.",
+      "kismi": "3.1. KISMİ PUAN (1 PUAN)\nSoru ile yanıttan yalnız birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
      "kok": "Write a question about the school library and answer it.",
-     "beklenen": "When did she open the school library? – In 1978.",
-     "puan": 5,
+     "beklenen": "When did she open the school library? – She opened it in 1978.",
+     "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
-      "tam": "3.2. TAM PUAN (5 PUAN)",
-      "tam_cevap": "When did she open the school library? – In 1978.",
-      "kismi": "3.2. KISMİ PUAN (2 PUAN): Soru ya da cevaptan yalnız biri doğru olan cevaplar.",
+      "tam": "3.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "When did she open the school library? – She opened it in 1978.",
+      "kismi": "3.2. KISMİ PUAN (1 PUAN)\nSoru ile yanıttan yalnız birini doğru yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "A student wants to ask Mrs Doğan, \"Did you work at our school in 1975?\" Write her answer and explain it with the card.",
+     "beklenen": "No, I didn't, because I came to this school in 1976.",
+     "puan": 4,
+     "oy_no": "3.3.",
+     "puanlama": {
+      "tam": "3.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "No, I didn't, because I came to this school in 1976.",
+      "kismi": "3.3. KISMİ PUAN (2 PUAN)\n\"No, I didn't\" yazıp 1976 bilgisini kullanmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -156,11 +186,13 @@
    "gorsel": "gorseller/O03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_O04",
    "tur": "açık uçlu",
    "tip": "geçmiş sohbet",
@@ -171,40 +203,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "When did you start primary school?",
-     "beklenen": "e.g. I started primary school in 2019.",
+     "kok": "Write the year when you started primary school. Use a full sentence.",
+     "beklenen": "I started primary school in 2019.",
      "puan": 3,
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "e.g. I started primary school in 2019.",
-      "kismi": "4.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam_cevap": "I started primary school in 2019.",
+      "kismi": "4.1. KISMİ PUAN (1 PUAN)\nYılı yazıp cümleyi geçmiş zamanla kurmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Where were you last Sunday?",
-     "beklenen": "e.g. I was at home.",
+     "kok": "Write where you were last Sunday and what you did there.",
+     "beklenen": "I was at my uncle's house, and we played chess.",
      "puan": 3,
      "oy_no": "4.2.",
      "puanlama": {
       "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "e.g. I was at home.",
-      "kismi": "4.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam_cevap": "I was at my uncle's house, and we played chess.",
+      "kismi": "4.2. KISMİ PUAN (1 PUAN)\nYer ile etkinlikten yalnız birini geçmiş zamanla yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "What did you do yesterday evening?",
-     "beklenen": "e.g. I watched TV and did my homework.",
+     "kok": "Now ask your teacher a question about her past, too. Use a definite time and explain why you want to know.",
+     "beklenen": "What did you do last summer? I want to know because I like travel stories.",
      "puan": 4,
      "oy_no": "4.3.",
      "puanlama": {
       "tam": "4.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "e.g. I watched TV and did my homework.",
-      "kismi": "4.3. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam_cevap": "What did you do last summer? I want to know because I like travel stories.",
+      "kismi": "4.3. KISMİ PUAN (2 PUAN)\nBelirli zamanlı doğru bir soru yazıp nedenini açıklamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -213,11 +245,13 @@
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/O04.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_O05",
    "tur": "açık uçlu",
    "tip": "soru üretme",
@@ -228,14 +262,27 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write your questions.",
-     "beklenen": "e.g. When were you born? Where did you go to school? What did you do in 1970?",
-     "puan": 10,
+     "kok": "Write three questions for your grandparent. Use a definite past time in each question.",
+     "beklenen": "When did you start school? Where did you live in 1975? What did you do on your tenth birthday?",
+     "puan": 6,
      "oy_no": "5.1.",
      "puanlama": {
-      "tam": "5.1. TAM PUAN (10 PUAN)",
-      "tam_cevap": "e.g. When were you born? Where did you go to school? What did you do in 1970?",
-      "kismi": "5.1. KISMİ PUAN (5 PUAN): İki doğru soru ya da yapı hataları olan sorular.",
+      "tam": "5.1. TAM PUAN (6 PUAN)",
+      "tam_cevap": "When did you start school? Where did you live in 1975? What did you do on your tenth birthday?",
+      "kismi": "5.1. KISMİ PUAN (4 PUAN)\nBelirli zamanlı yalnız iki doğru soru yazan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "Choose the best question for the class project. Explain your choice.",
+     "beklenen": "\"Where did you live in 1975?\" is the best because we can learn about old houses and streets.",
+     "puan": 4,
+     "oy_no": "5.2.",
+     "puanlama": {
+      "tam": "5.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "\"Where did you live in 1975?\" is the best because we can learn about old houses and streets.",
+      "kismi": "5.2. KISMİ PUAN (2 PUAN)\nBir soru seçip projeyle ilgili bir neden yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -244,7 +291,9 @@
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
    "gorsel_kaynak": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   }
  ]
 }

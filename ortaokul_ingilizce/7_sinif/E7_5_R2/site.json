@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T01",
    "tip": "Bağlam · ayrıntı",
    "kalip": "Bağlam · ayrıntı",
@@ -33,20 +33,22 @@
    "veri": "Last Friday, our class visited a TV studio in İstanbul.",
    "sonuc": "TV stüdyosuna gittiler. Cevap A.",
    "celdiriciler": {
-    "B": "Müze metinde yok.",
-    "C": "Sinema metinde yok.",
-    "D": "Hayvanat bahçesi metinde yok."
+    "B": "Okul gezisi deyince akla ilk gelen yeri seçer; yazıda müze yoktur.",
+    "C": "Kamera ve ışık sözcüklerini sinemayla ilişkilendirir.",
+    "D": "Sık yapılan bir geziyi seçer; yazıda hayvanlardan söz edilmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T02",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -63,58 +65,63 @@
     "five hours"
    ],
    "cevap": "A",
-   "ilke": "Saat farkı.",
-   "veri": "09.00 → 11.00.",
-   "sonuc": "İki saat. Cevap A.",
+   "ilke": "Yolun süresi, varış saatinden kalkış saati çıkarılarak bulunur.",
+   "veri": "'We left school at nine and arrived at the studio at eleven.' Çizelge de 09.00 ve 11.00'i gösterir.",
+   "sonuc": "11 − 9 = 2; yol iki saat sürmüştür.",
    "celdiriciler": {
-    "B": "9→11.",
-    "C": "9→11.",
-    "D": "Dönüş saati."
+    "B": "Yalnız dokuzla ona bakar; stüdyoya varış on birdedir.",
+    "C": "Çizelgede başlangıç noktasını da sayar ve bir saat fazla bulur.",
+    "D": "Okula dönüş saatini yolun süresi sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "kodla çizilen zaman çizelgesi",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T03",
    "tip": "Bağlam · sıra",
    "kalip": "Bağlam · sıra",
    "beceri": "sıra",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The teacher asks the class about the order of events in the studio report.\n\n<i>Last Friday, our class visited a TV studio in İstanbul. We left school at nine and arrived at the studio at eleven. First, a guide showed us the cameras and the lights. Then we watched the live recording of a quiz show. In the afternoon, we met the presenter, and she answered our questions. We came back to school at five. It was a fantastic day!</i>\n\n**What did the students do before they watched the quiz show?**",
+   "kok": "Mira writes in her diary.\n\n<i>\"Last night, the lights went out in our street at eight. Dad found some candles, but before that, I opened the curtains because the moon was very bright. Then Grandma told us a story about her village. The lights came back at ten, but nobody turned on the TV!\"</i>\n\n**What happened first after the lights went out?**",
    "secenekler": [
-    "They met the presenter.",
-    "They came back to school.",
-    "They saw the cameras and the lights.",
-    "They had dinner."
+    "Dad found some candles.",
+    "Grandma told a story.",
+    "Mira opened the curtains.",
+    "Mira turned on the TV."
    ],
    "cevap": "C",
-   "ilke": "First → Then.",
-   "veri": "First cameras, then show.",
-   "sonuc": "Kamera ve ışıklar. Cevap C.",
+   "ilke": "'Before that', kendinden önce yazılan olaydan daha eski bir olayı anlatır.",
+   "veri": "Mumlar bulundu; 'before that' Mira perdeleri açtı; 'then' öykü geldi.",
+   "sonuc": "İlk olay perdelerin açılmasıdır.",
    "celdiriciler": {
-    "A": "Sonra.",
-    "B": "En son.",
-    "D": "Metinde yok."
+    "A": "Metinde ilk yazılan olayı ilk olay sanır; 'before that' ifadesini atlar.",
+    "B": "'Then' ile gelen sonraki olayı seçer.",
+    "D": "'Nobody turned on the TV' cümlesindeki olumsuzluğu kaçırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "elektrik kesintisi"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T04",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -135,54 +142,59 @@
    "veri": "Anket: fantastic 20; good 6; boring 2.",
    "sonuc": "I doğru, II yanlış (soruları cevapladı), III doğru (çoğunluk 'fantastic'). Cevap B.",
    "celdiriciler": {
-    "A": "III de doğrudur.",
-    "C": "II yanlıştır.",
-    "D": "II yanlış olduğu için hepsi doğru olamaz."
+    "A": "I'i doğru bulur ama anketteki 'fantastic 20' sonucunu okumaz.",
+    "C": "'Met the presenter' ifadesini konuşmadılar diye anlar; sunucu soruları cevapladı.",
+    "D": "II'yi metinle karşılaştırmadan üç öncülü de doğru sayar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T05",
    "tip": "Bağlam · duygu",
    "kalip": "Bağlam · duygu",
    "beceri": "duygu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can read the studio report on the school website.\n\n<i>Last Friday, our class visited a TV studio in İstanbul. We left school at nine and arrived at the studio at eleven. First, a guide showed us the cameras and the lights. Then we watched the live recording of a quiz show. In the afternoon, we met the presenter, and she answered our questions. We came back to school at five. It was a fantastic day!</i>\n\n**How did the writer feel about the day?**",
+   "kok": "<i>\"Last May, I read the weather on a local TV channel. My hands were cold, and I forgot the name of a city. But then the presenter smiled at me, and I finished it without another mistake. At home, Mum played the video five times. I laughed every time!\"</i> (Batu, 13)\n\n**How did Batu's feelings change that day?**",
    "secenekler": [
-    "bored",
-    "excited and happy",
-    "angry",
-    "scared"
+    "happy first, sad later",
+    "nervous first, happy later",
+    "bored first, angry later",
+    "tired first, scared later"
    ],
    "cevap": "B",
-   "ilke": "Duygu sıfatı.",
-   "veri": "It was a fantastic day!",
-   "sonuc": "Mutlu. Cevap B.",
+   "ilke": "Duygu adı yazılmasa da davranışlardan anlaşılır: önce ve sonra ayrı ayrı okunur.",
+   "veri": "Önce: soğuk eller, unutulan şehir. Sonra: her izleyişte gülme.",
+   "sonuc": "Batu önce heyecanlı ve gergin, sonra mutludur.",
    "celdiriciler": {
-    "A": "fantastic.",
-    "C": "Metinde yok.",
-    "D": "Metinde yok."
+    "A": "Sırayı ters kurar; gülme olayı günün sonundadır.",
+    "C": "Videonun beş kez oynatılmasını kızgınlık nedeni sanır.",
+    "D": "'My hands were cold' ifadesini yorgunluk belirtisi sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "çocuk hava durumu sunucusu"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T06",
    "tip": "Bağlam · ayrıntı",
    "kalip": "Bağlam · ayrıntı",
@@ -203,20 +215,22 @@
    "veri": "In 1975, his father bought the first TV in the village.",
    "sonuc": "1975'te. Cevap A.",
    "celdiriciler": {
-    "B": "1957 rakamları karıştırılmış.",
-    "C": "Geçen yıl değil.",
-    "D": "1995 metinde yok."
+    "B": "Son iki rakamın yerini karıştırır; metinde 1975 yazılıdır.",
+    "C": "'Was a child' ifadesini görmez, olayı yakın geçmiş sanır.",
+    "D": "Yılın yalnız son rakamına bakar ve 1995'i seçer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T07",
    "tip": "Bağlam · ayrıntı",
    "kalip": "Bağlam · ayrıntı",
@@ -233,92 +247,106 @@
     "It was in the school."
    ],
    "cevap": "B",
-   "ilke": "Tanım bilgisi.",
-   "veri": "black and white, one channel.",
-   "sonuc": "İlk seçenek. Cevap B.",
+   "ilke": "Bir nesnenin tanımı, onu anlatan sıfatlardan ve sayılardan okunur.",
+   "veri": "'It was black and white and there was only one channel.'",
+   "sonuc": "Televizyon siyah beyazdı ve tek kanalı vardı.",
    "celdiriciler": {
-    "A": "Siyah-beyaz, tek kanal.",
-    "C": "Metinde yok.",
-    "D": "Evlerindeydi."
+    "A": "Bugünkü televizyonları düşünür; ilk televizyon renksiz ve tek kanallıydı.",
+    "C": "Eski olduğu için bozuk olduğunu varsayar; her akşam izlendi.",
+    "D": "Herkesin toplandığı yeri okul sanır; televizyon evdeydi."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T07.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T08",
    "tip": "Bağlam · çıkarım",
    "kalip": "Bağlam · çıkarım",
    "beceri": "çıkarım",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the English lesson, the class is talking about Elif's story.\n\n<i>When my grandpa was a child, there were no TVs in his village. In 1975, his father bought the first TV in the village. It was black and white and there was only one channel. Every evening, all the neighbours came to their house and watched it together. Grandpa says those evenings were the happiest days of his childhood.</i>\n\n**Why did the neighbours come to Grandpa's house?**",
+   "kok": "A TV repairman tells his funniest memory.\n\n<i>\"Mrs Kaya phoned me one winter day. 'My TV doesn't work!' she said. I drove forty kilometres to her village in the snow. I looked behind the TV, smiled, and put the plug into the wall. The film started at once! She made some tea, and we laughed for ten minutes.\"</i>\n\n**What was the problem?**",
    "secenekler": [
-    "because they wanted to eat dinner",
-    "because Grandpa was ill",
-    "because they didn't have a TV",
-    "because there was a party every day"
+    "The TV was too old.",
+    "The village had no electricity.",
+    "The TV wasn't plugged in.",
+    "There was no film on TV."
    ],
    "cevap": "C",
-   "ilke": "Çıkarım: köydeki ilk TV.",
-   "veri": "first TV in the village.",
-   "sonuc": "TV'leri yoktu. Cevap C.",
+   "ilke": "Sorun, onu çözen hareketten geriye gidilerek bulunur.",
+   "veri": "Tamirci fişi duvara taktı ve film hemen başladı.",
+   "sonuc": "Televizyonun fişi takılı değildi.",
    "celdiriciler": {
-    "A": "Metinde yok.",
-    "B": "Metinde yok.",
-    "D": "Metinde yok."
+    "A": "Çalışmayan cihazı eski sanır; metin yaşından söz etmez.",
+    "B": "Karlı havadan elektrik kesintisi çıkarır; film hemen başladı.",
+    "D": "'The film started' cümlesini yayın sorunu diye anlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "televizyon tamircisi"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T09",
    "tip": "Bağlam · görüş",
    "kalip": "Bağlam · görüş",
    "beceri": "görüş",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif's classmate asks her about Grandpa's feelings.\n\n<i>When my grandpa was a child, there were no TVs in his village. In 1975, his father bought the first TV in the village. It was black and white and there was only one channel. Every evening, all the neighbours came to their house and watched it together. Grandpa says those evenings were the happiest days of his childhood.</i>\n\n**What does Grandpa think about those evenings?**",
+   "kok": "People watched an old film at an open-air cinema last night. They wrote in the visitors' book.\n\n**Who liked the film but had a problem with the place?**",
    "secenekler": [
-    "They were boring.",
-    "He didn't like the neighbours.",
-    "He wanted a new TV.",
-    "They were the happiest days of his childhood."
+    "Nur",
+    "Koray",
+    "Seda",
+    "Tuna"
    ],
    "cevap": "D",
-   "ilke": "Görüş cümlesi.",
-   "veri": "happiest days.",
-   "sonuc": "En mutlu günler. Cevap D.",
+   "ilke": "Her yorumda film ve yer ayrı ayrı değerlendirilir; biri olumlu, öteki olumsuz olmalıdır.",
+   "veri": "Tuna: 'I loved the film, but it was too cold there.'",
+   "sonuc": "Filmi sevip yerden şikâyet eden Tuna'dır.",
    "celdiriciler": {
-    "A": "Ters.",
-    "B": "Metinde yok.",
-    "C": "Metinde yok."
+    "A": "Sandalye övgüsünü sorun sanır; Nur filmi beğenmemiştir.",
+    "B": "İki olumsuz yorumu yeterli bulur; Koray filmi de sevmemiştir.",
+    "C": "Filmi sevdiğini görür; yerden de memnun olduğunu atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T09.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "açık hava sineması anı defteri",
+   "gorsel_islev": "Dört ziyaretçinin film ve yer yorumları yalnız defterdedir.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Dört ziyaretçinin film ve yer yorumları yalnız defterdedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T10",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -327,32 +355,42 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif's grandpa made a bar graph about the TV channels in his village for Elif's project.\n\n**How many TV channels were there in Grandpa's village in 1975, according to the graph?**",
+   "kok": "The owner of an electronics shop shows last week's graph to his son. He says: <i>\"People love football! We sold the most TVs the day before the big match. After the match, nobody needed a new TV.\"</i>\n\n**Which day was the match?**",
    "secenekler": [
-    "two",
-    "sixteen",
-    "twenty-five",
-    "one"
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
    ],
    "cevap": "D",
-   "ilke": "Grafik okunur.",
-   "veri": "1975 = 1.",
-   "sonuc": "Bir. Cevap D.",
+   "ilke": "'The day before the match' maçtan bir önceki gündür; maç en yüksek sütundan sonraki gündedir.",
+   "veri": "Grafik: Mon 3, Tue 4, Wed 6, Thu 14, Fri 5, Sat 1.",
+   "sonuc": "En çok satış perşembe; maç cuma günüdür.",
    "celdiriciler": {
-    "A": "1990.",
-    "B": "2000.",
-    "C": "2020."
+    "A": "Satışın ilk arttığı günü maç günü sanır.",
+    "B": "En yüksek sütunun bir gün öncesine gider; yönü ters anlar.",
+    "C": "En yüksek sütunu seçer; 'the day before' ifadesini kullanmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
-   "gorsel": "gorseller/T10.png",
+   "gorsel": "gorseller/v3_T10.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "televizyon satan dükkân",
+   "gorsel_islev": "Günlük satış sayıları yalnız grafiktedir.",
+   "cizim": {
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Günlük satış sayıları yalnız grafiktedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T11",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -373,20 +411,22 @@
    "veri": "Çizelge: 1975 first TV – 1 channel; 1990 Mum's childhood – 2 channels; 2000 16 channels; 2020 a smart TV – 25 channels.",
    "sonuc": "2000'de 16 kanal. Cevap C.",
    "celdiriciler": {
-    "A": "1990'daki sayıdır.",
-    "B": "2020'deki sayıdır.",
-    "D": "1975'teki sayıdır."
+    "A": "Annenin sözündeki 1990 yılını okur, on yıl eklemez.",
+    "B": "Çizelgenin son noktasını okur; 2020, otuz yıl sonrasıdır.",
+    "D": "Çizelgenin ilk noktasını okur; 1975 geri yöndedir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T12",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -407,20 +447,22 @@
    "veri": "Grafik: 1975 1; 1980 12; 1990 45; 2000 80.",
    "sonuc": "Sürekli arttı. Cevap A.",
    "celdiriciler": {
-    "B": "1990'dan sonra 45'ten 80'e çıktı.",
-    "C": "1980'de 12, 1990'da 45.",
-    "D": "Sayı değişti."
+    "B": "Grafiğin yönünü ters okur; 1990'dan sonra 45'ten 80'e çıkmıştır.",
+    "C": "Yılların yerini karıştırır; 1980'de 12, 1990'da 45 ev vardır.",
+    "D": "İlk iki noktayı birbirine yakın görür, sonraki artışı atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T12.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T13",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -431,30 +473,32 @@
    "kok_tipi": "olumlu",
    "kok": "Defne made a timeline of her Saturday for her English homework.\n\n**Which text matches Defne's timeline?**",
    "secenekler": [
-    "Defne watched a documentary in the morning. She had lunch at one and watched a cartoon in the afternoon.",
-    "Defne had lunch at ten and watched a cartoon at one.",
-    "Defne watched a cartoon in the morning. She had lunch with her family at one. In the afternoon, she watched a documentary and she went to bed at nine.",
-    "Defne went to bed at five and watched a documentary at nine."
+    "She watched a documentary in the morning, had lunch at one and watched a cartoon at five.",
+    "She had lunch at ten in the morning, watched a cartoon at one and went to bed at five.",
+    "She watched a cartoon in the morning, had lunch at one and watched a documentary at five.",
+    "She watched a cartoon in the morning, went to bed at one and had lunch with her family at nine."
    ],
    "cevap": "C",
-   "ilke": "Metin-zaman çizelgesi.",
-   "veri": "10 cartoon, 13 lunch, 17 doc, 21 bed.",
-   "sonuc": "İlk seçenek. Cevap C.",
+   "ilke": "Her cümledeki olay ve saat çizelgedeki noktayla tek tek eşleştirilir.",
+   "veri": "Çizelge: 10.00 çizgi film, 13.00 öğle yemeği, 17.00 belgesel, 21.00 uyku.",
+   "sonuc": "Bütün saatleri doğru veren metin C seçeneğidir.",
    "celdiriciler": {
-    "A": "Ters.",
-    "B": "Saatler yanlış.",
-    "D": "Saatler yanlış."
+    "A": "Öğle yemeğini doğru bulur, iki programın yerini değiştirir.",
+    "B": "Olayları doğru sayar ama her birine bir önceki saati verir.",
+    "D": "İlk olayı denetler, öğle yemeğiyle uyku saatini karıştırır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T13.png",
    "gorsel_kaynak": "kodla çizilen zaman çizelgesi",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T14",
    "tip": "Bağlam · e-posta",
    "kalip": "Bağlam · e-posta",
@@ -475,20 +519,21 @@
    "veri": "My parents gave me a camera.",
    "sonuc": "Hediyesi fotoğraf makinesi. Cevap D.",
    "celdiriciler": {
-    "A": "Pizzayı restoranda yedi.",
-    "B": "Filmi evde izlediler.",
-    "C": "Televizyon hediye değil."
+    "A": "Doğum gününde yediği yemeği hediye sanır.",
+    "B": "Akşam evde izlenen filmi hediye diye düşünür.",
+    "C": "Film izleme cümlesinden televizyon hediyesi çıkarır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T14.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T15",
    "tip": "Bağlam · e-posta",
    "kalip": "Bağlam · e-posta",
@@ -497,32 +542,35 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can reads Elif's e-mail again and tells his mum about Elif's day.\n\n<i>\"Hi Can! Yesterday was my birthday. My parents gave me a camera. In the evening we went to a restaurant and I ate my favourite pizza. Then we watched a funny film at home.\"</i>\n\n**What did Elif do last?**",
+   "kok": "A woman writes to the lost property office.\n\n<i>\"Yesterday I travelled from Konya to Ankara by train. I put my bag under my seat and my umbrella on the shelf above me. It was sunny in Ankara, so I just took my bag and got off. I had a coffee in a café, and then I walked to my aunt's house. There, it started to rain. Oh no!\"</i>\n\n**Where did she leave her umbrella?**",
    "secenekler": [
-    "She ate pizza.",
-    "She went to a restaurant.",
-    "She watched a funny film.",
-    "She opened her present."
+    "in the café",
+    "at her aunt's house",
+    "on the train",
+    "at Konya station"
    ],
    "cevap": "C",
-   "ilke": "Then → son olay.",
-   "veri": "Then we watched.",
-   "sonuc": "Film. Cevap C.",
+   "ilke": "Eşyanın en son bulunduğu yer ile yanına aldıkları karşılaştırılır.",
+   "veri": "Şemsiye rafta; 'I just took my bag and got off.'",
+   "sonuc": "Şemsiyeyi trende bırakmıştır.",
    "celdiriciler": {
-    "A": "Önce.",
-    "B": "Önce.",
-    "D": "Sıra son değil."
+    "A": "Son oturduğu yeri düşünür; oraya yalnız çantasıyla gitmiştir.",
+    "B": "Eksikliği fark ettiği yeri unuttuğu yer sanır.",
+    "D": "Yolculuğun başladığı yeri seçer; şemsiye rafa konmuştur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "kayıp eşya bürosu"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T16",
    "tip": "Bağlam · kelime",
    "kalip": "Bağlam · kelime",
@@ -533,30 +581,32 @@
    "kok_tipi": "olumlu",
    "kok": "Zeynep wrote in her diary: <i>\"Yesterday I watched the final of my favourite quiz show live. It wasn't recorded; it was on TV at the same time.\"</i>\n\n**What does \"live\" mean in Zeynep's diary?**",
    "secenekler": [
-    "shown at the same time as it happens",
-    "recorded last year",
-    "very long",
-    "only for children"
+    "It is on TV while it is happening.",
+    "It is an old programme from last year.",
+    "It is the last programme of the day.",
+    "It is a programme about people's lives."
    ],
    "cevap": "A",
-   "ilke": "Bağlamdan anlam.",
-   "veri": "at the same time.",
-   "sonuc": "Canlı. Cevap A.",
+   "ilke": "Bilinmeyen sözcüğün anlamı, ardından gelen açıklama cümlesinden çıkarılır.",
+   "veri": "'It wasn't recorded; it was on TV at the same time.'",
+   "sonuc": "'Live', olay sürerken yayımlanan program demektir.",
    "celdiriciler": {
-    "B": "Ters.",
-    "C": "Anlam değil.",
-    "D": "Anlam değil."
+    "B": "'Wasn't recorded' ifadesindeki olumsuzluğu kaçırır.",
+    "C": "'Final' sözcüğünü günün son programı diye anlar.",
+    "D": "'Live' sözcüğünü 'life' ile karıştırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T17",
    "tip": "Bağlam · başlık",
    "kalip": "Bağlam · başlık",
@@ -577,20 +627,22 @@
    "veri": "Fotoğraf notu: 1975 · our village · the first TV · all the neighbours watching together.",
    "sonuc": "The First TV in the Village. Cevap B.",
    "celdiriciler": {
-    "A": "Çizgi film konu değil.",
-    "C": "İstanbul gezisi anlatılmıyor.",
-    "D": "Talimat metni değil."
+    "A": "Televizyonu çizgi filmle eşler; öyküde program adı geçmez.",
+    "C": "Öteki okul yazısındaki İstanbul gezisini bu öyküye taşır.",
+    "D": "'Watch' sözcüğünü görür; metin bir yönerge değildir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T17.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T18",
    "tip": "Bağlam · zaman",
    "kalip": "Bağlam · zaman",
@@ -611,84 +663,99 @@
    "veri": "Çizelge: 2013 Emre was born; 2020 moved to Ankara; ? brother was born; 2024 Emre started secondary school.",
    "sonuc": "2020 + 2 = 2022. Cevap D.",
    "celdiriciler": {
-    "A": "Ankara'ya taşındıkları yıl.",
-    "B": "2018 çizelgede yok.",
-    "C": "Emre'nin ortaokula başladığı yıl."
+    "A": "Taşınma yılını okur, 'two years later' ifadesini eklemez.",
+    "B": "'Later' yerine 'before' anlar ve iki yıl çıkarır.",
+    "C": "Çizelgede boş kutudan sonraki yılı seçer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": "gorseller/T18.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_R2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T19",
    "tip": "Bağlam · olumsuz",
    "kalip": "Bağlam · olumsuz",
    "beceri": "bilgi",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "kart",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Kerem wants to write questions about the studio report for a class quiz.\n\n<i>Last Friday, our class visited a TV studio in İstanbul. We left school at nine and arrived at the studio at eleven. First, a guide showed us the cameras and the lights. Then we watched the live recording of a quiz show. In the afternoon, we met the presenter, and she answered our questions. We came back to school at five. It was a fantastic day!</i>\n\n**Which question is NOT answered in the report?**",
+   "kok": "Twin sisters Lara and Duru spent Saturday together. In the evening, they wrote in their diaries.\n\n**About which topic do the sisters write different things?**",
    "secenekler": [
-    "What time did they leave school?",
-    "What did the guide show them?",
-    "When did they come back?",
-    "What was the name of the presenter?"
+    "the place",
+    "the time",
+    "the food",
+    "their feelings"
    ],
    "cevap": "D",
-   "ilke": "Metinde olmayan bilgi.",
-   "veri": "Sunucunun adı yok.",
-   "sonuc": "İlk seçenek. Cevap D.",
+   "ilke": "İki metin konu konu karşılaştırılır: yer, saat, yiyecek, duygu.",
+   "veri": "Lara: 'I cried at the end.' Duru: 'I laughed at the end.'",
+   "sonuc": "Yalnız film sonundaki duyguları farklıdır.",
    "celdiriciler": {
-    "A": "09.00.",
-    "B": "Kamera ve ışıklar.",
-    "C": "17.00."
+    "A": "'Grandma's house' ile 'Grandma's' ifadelerini iki ayrı yer sanır.",
+    "B": "'At three' ile 'at 15.00' ifadelerini farklı saat sanır.",
+    "C": "'Made popcorn' ile 'ate popcorn' ifadelerini farklı yemek sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T19.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "ikizlerin iki günlüğü",
+   "gorsel_islev": "İki günlük yan yana kartlardadır; fark ancak karşılaştırılarak bulunur.",
+   "cizim": {
+    "tur": "kart",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki günlük yan yana kartlardadır; fark ancak karşılaştırılarak bulunur.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5R2_T20",
    "tip": "Uzun şıklı",
    "kalip": "Uzun şıklı",
    "beceri": "doğrulama",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The teacher writes four sentences about Elif's grandpa story on the board.\n\n<i>When my grandpa was a child, there were no TVs in his village. In 1975, his father bought the first TV in the village. It was black and white and there was only one channel. Every evening, all the neighbours came to their house and watched it together. Grandpa says those evenings were the happiest days of his childhood.</i>\n\n**Which sentence is TRUE, according to the story?**",
+   "kok": "<i>\"Sixty years ago, my uncle Fikret had a cinema truck. In summer, he drove from village to village. In the evening, he put a white sheet on a wall in the village square and showed a film. People brought their own chairs, and a ticket cost one egg! After rainy evenings, he went home without any eggs.\"</i>\n\n**Why did Uncle Fikret go home without any eggs?**",
    "secenekler": [
-    "Grandpa bought the first TV in the village when he was an adult.",
-    "Before 1975, nobody in Grandpa's village had a TV.",
-    "The neighbours watched TV at their own homes every evening.",
-    "The first TV in the village had many colourful channels."
+    "People ate the eggs during the film.",
+    "He couldn't show the film in the rain.",
+    "He gave the eggs to the children.",
+    "The villagers didn't bring their chairs."
    ],
    "cevap": "B",
-   "ilke": "Çıkarım + doğrulama.",
-   "veri": "first TV in 1975.",
-   "sonuc": "İlk seçenek. Cevap B.",
+   "ilke": "İki bilgi birleştirilir: gösterim açık havadadır ve bilet bir yumurtadır.",
+   "veri": "Meydandaki duvara çarşaf gerilir; yağmurda gösterim olmaz, bilet de satılmaz.",
+   "sonuc": "Yağmurda film gösteremediği için yumurta alamamıştır.",
    "celdiriciler": {
-    "A": "Babası aldı; çocuktu.",
-    "C": "Dedenin evinde.",
-    "D": "Siyah-beyaz, tek kanal."
+    "A": "Yumurtayı yiyecek sanır; yumurta bilet ücretidir.",
+    "C": "Amcanın iyi biri olduğunu varsayar; metinde böyle bir bilgi yoktur.",
+    "D": "Sandalye ayrıntısını biletle karıştırır; ücret yumurtayla ödenir."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.5.R2 Students will be able to understand simple texts about past events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak"
+   "kaynak": "Program E7.5.R2 · Students will be able to understand simple texts about past events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "sinema kamyonu"
   }
  ]
 }

@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T01",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -33,20 +33,22 @@
    "veri": "Ali: cartoons / the news.",
    "sonuc": "Cartoons sever, haberleri sevmez. Cevap A.",
    "celdiriciler": {
-    "B": "Ters.",
-    "C": "Zeynep.",
-    "D": "Defne."
+    "B": "Likes ile Doesn't like sütunlarının yerini değiştirir.",
+    "C": "Bir alt satırı okur; bu tercihler Zeynep'e aittir.",
+    "D": "Son satırı okur; bu tercihler Defne'ye aittir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen veri tablosu",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T02",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -55,28 +57,38 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Class 7-C made a likes-and-dislikes table. During the break, one student says: <i>\"I can't stand soap operas. I'd rather watch a football match.\"</i>\n\n**Which student says this, according to the table?**",
+   "kok": "Ada's family is choosing a holiday place. Ada says: <i>\"I prefer quiet places to crowded places. I'd like to swim every day, but I can't stand cold water.\"</i>\n\n**Which place does Ada choose?**",
    "secenekler": [
-    "Selin",
-    "Emre",
-    "Kerem",
-    "Ece"
+    "City Beach",
+    "Pine Lake",
+    "Blue Valley",
+    "Aqua World"
    ],
    "cevap": "B",
-   "ilke": "'can't stand soap operas' Doesn't like sütununda, 'football match' Likes sütunundaki sports programmes ile eşleştirilir.",
-   "veri": "Tablo: Selin cartoons / the news; Emre sports programmes / soap operas; Kerem documentaries / horror films; Ece cooking shows / quiz shows.",
-   "sonuc": "Emre. Cevap B.",
+   "ilke": "'Prefer A to B' A'yı seçtirir; 'can't stand' bir seçeneği eler. İki koşul birlikte aranır.",
+   "veri": "Pine Lake: quiet, warm. Öteki yerlerde kalabalık ya da soğuk su var.",
+   "sonuc": "Hem sessiz hem sıcak sulu tek yer Pine Lake'tir.",
    "celdiriciler": {
-    "A": "Selin haberleri sevmiyor.",
-    "C": "Kerem korku filmlerini sevmiyor.",
-    "D": "Ece yarışmaları sevmiyor."
+    "A": "Sıcak suyu görür; kalabalık yerleri tercih etmediğini atlar.",
+    "C": "Sessiz olduğu için seçer; suyun soğuk olduğunu atlar.",
+    "D": "Yüzmek için en uygun adı seçer; çok kalabalık bir yerdir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
-   "gorsel": "gorseller/T02.png",
+   "gorsel": "gorseller/v3_T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "dört tatil yeri",
+   "gorsel_islev": "Yerlerin kalabalığı ve su sıcaklığı yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yerlerin kalabalığı ve su sıcaklığı yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 3,
@@ -110,11 +122,12 @@
    "gorsel": "gorseller/T03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T04",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -135,16 +148,18 @@
    "veri": "Grafik: cartoons 4; documentaries 6; quiz shows 11; sitcoms 5; the news 2.",
    "sonuc": "Quiz shows 11 ile en çok. Cevap D.",
    "celdiriciler": {
-    "A": "En az tercih edilen (2).",
-    "B": "5 öğrenci.",
-    "C": "6 öğrenci; ikinci sırada."
+    "A": "'Most' sözcüğünü en kısa sütunla eşler; haberleri iki öğrenci seçmiştir.",
+    "B": "Sütunları soldan sayarken karışır; durum komedisi beş öğrencidir.",
+    "C": "İkinci en uzun sütunu seçer; belgeseli altı öğrenci seçmiştir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 5,
@@ -178,11 +193,12 @@
    "gorsel": "gorseller/T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T06",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
@@ -203,88 +219,99 @@
    "veri": "Would you rather …?",
    "sonuc": "I'd rather watch a cooking show. Cevap C.",
    "celdiriciler": {
-    "A": "Geçmiş; tercih değil.",
-    "B": "Uyumsuz.",
-    "D": "Saat."
+    "A": "Programı doğru bulur ama geçmişi anlatır; soru bu akşamı soruyor.",
+    "B": "'Or' ile kurulan soruya evet/hayır cevabı verir.",
+    "D": "Program saatini söyler; annesi tercihini sormuştur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T07",
    "tip": "Bağlam · dil bilgisi",
    "kalip": "Bağlam · dil bilgisi",
    "beceri": "prefer … to",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can is writing about his favourite programmes in his English notebook.\n\n**Can:** <i>I prefer ______ to ______.</i>\n\n**Which words complete Can's sentence?**",
+   "kok": "Ozan changed his school this year. He tells his grandfather: <i>\"In my old school, I played football every lunchtime. In this school, there is a chess club too. I still like football, but at lunchtime I'd rather play chess.\"</i>\n\n**What is true about Ozan now?**",
    "secenekler": [
-    "sitcoms / than soap operas",
-    "sitcoms / soap operas",
-    "to sitcoms / soap operas",
-    "sitcoms / from soap operas"
+    "He can't stand football any more.",
+    "He prefers chess to football at lunchtime.",
+    "He prefers football to chess at lunchtime.",
+    "He plays football in the new school club."
    ],
    "cevap": "B",
-   "ilke": "prefer A to B.",
-   "veri": "prefer … to …",
-   "sonuc": "sitcoms / soap operas. Cevap B.",
+   "ilke": "'I'd rather play chess' şimdiki tercihi, 'still' değişmeyen beğeniyi gösterir.",
+   "veri": "Eskiden her öğle futbol; şimdi 'at lunchtime I'd rather play chess'.",
+   "sonuc": "Öğle arasında satrancı futbola tercih eder.",
    "celdiriciler": {
-    "A": "prefer … to …",
-    "C": "Yapı bozuk.",
-    "D": "prefer … to … olmalı."
+    "A": "'But' sözcüğünden sonra sevmediği sonucunu çıkarır; 'still like' der.",
+    "C": "Eski okuldaki alışkanlığın sürdüğünü sanır.",
+    "D": "Kulübün futbol için olduğunu sanır; kulüp satranç içindir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "öğle arası satranç kulübü"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T08",
    "tip": "Bağlam · dil bilgisi",
    "kalip": "Bağlam · dil bilgisi",
    "beceri": "would rather",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem is checking four sentences in his friend's homework.\n\n**Which sentence in the homework is correct?**",
+   "kok": "Sinem says: <i>\"I'd rather walk to school than take the bus. But I'd rather take the bus than walk in the rain!\"</i> It is seven o'clock in the morning, and it is raining a lot.\n\n**What does Sinem want to do this morning?**",
    "secenekler": [
-    "I'd rather to watch a film than play a computer game.",
-    "I'd rather watching a film than playing a computer game.",
-    "I'd rather watch a film than play a computer game.",
-    "I'd rather watch a film to play a computer game."
+    "walk to school",
+    "stay at home",
+    "take the bus",
+    "ride a bike"
    ],
    "cevap": "C",
-   "ilke": "would rather V1 than V1.",
-   "veri": "rather watch … than play.",
-   "sonuc": "İlk seçenek. Cevap C.",
+   "ilke": "Tercih koşula göre değişir: önce hava, sonra o havaya ait cümle okunur.",
+   "veri": "Bugün yağmur var: 'I'd rather take the bus than walk in the rain.'",
+   "sonuc": "Sinem bu sabah otobüse binmek ister.",
    "celdiriciler": {
-    "A": "rather + V1.",
-    "B": "-ing değil.",
-    "D": "than gerekir."
+    "A": "Yalnız ilk cümleyi okur; yağmur koşulunu kullanmaz.",
+    "B": "Yağmurda okula gitmek istemediğini sanır; böyle bir söz yoktur.",
+    "D": "Üçüncü bir seçenek uydurur; Sinem iki yoldan söz eder."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "yağmurda okula gitmek",
+   "gorsel_bekleyen": {
+    "kod": "ING7_E7_5_SP1_T08",
+    "istem": "A rainy city street in the morning. A girl aged 13 with a yellow raincoat and a blue school bag stands under a small roof on the pavement and looks at the heavy rain. On the left, a wet footpath goes up a hill. On the right, a red bus with its front door open waits at the kerb. Large puddles are on the road. No writing or numbers on the bus or the signs."
+   }
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T09",
    "tip": "Bağlam · neden",
    "kalip": "Bağlam · neden",
@@ -301,58 +328,63 @@
     "or"
    ],
    "cevap": "C",
-   "ilke": "Tercih + neden.",
-   "veri": "educational.",
-   "sonuc": "because. Cevap C.",
+   "ilke": "Tercihin nedeni 'because' ile bağlanır.",
+   "veri": "'They are educational' cümlesi, belgeselleri neden tercih ettiğini açıklar.",
+   "sonuc": "Boşluğa 'because' gelir.",
    "celdiriciler": {
-    "A": "Zıtlık yok.",
-    "B": "Neden bildirilir.",
-    "D": "Seçenek değil."
+    "A": "'But' ile karşıtlık kurar; eğitici olmak sevilme nedenidir.",
+    "B": "Neden ile sonucun yönünü karıştırır; 'so' sonuç getirir.",
+    "D": "'Prefer' sözcüğünden sonra seçenek bekler; burada neden verilir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": "gorseller/T09.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T10",
    "tip": "Bağlam · sıfat",
    "kalip": "Bağlam · sıfat",
    "beceri": "görüş sıfatı",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "At dinner, Emre's dad turns on the news. Emre whispers to his sister:\n\n**Emre:** <i>I don't like the news. I think it's ______.</i>\n\n**Which word completes Emre's sentence best?**",
+   "kok": "Emre's favourite book is now a film. His friends are going to the cinema, but Emre says: <i>\"I'd rather read the book again than watch the film.\"</i>\n\n**Which sentence is the best reason for Emre's preference?**",
    "secenekler": [
-    "exciting",
-    "funny",
-    "interesting",
-    "boring"
+    "I can finish the story in two hours.",
+    "I can sit next to my best friends.",
+    "I can hear the music and the voices.",
+    "I can see the places in my own way."
    ],
    "cevap": "D",
-   "ilke": "Olumsuz görüş + olumsuz sıfat.",
-   "veri": "don't like.",
-   "sonuc": "boring. Cevap D.",
+   "ilke": "Neden, tercih edilen seçeneğin üstünlüğünü anlatmalıdır.",
+   "veri": "Tercih edilen: kitap. İki saat, arkadaşlar ve müzik sinemaya aittir.",
+   "sonuc": "Yerleri kafasında canlandırmak yalnız kitap okurken olur.",
    "celdiriciler": {
-    "A": "Sevmediği için olumlu sıfat uymaz.",
-    "B": "Olumlu.",
-    "C": "Olumlu."
+    "A": "Süreyi neden sanır; bu, filmin üstünlüğüdür.",
+    "B": "Arkadaşlarla olmayı neden sayar; bu, sinemaya gitme nedenidir.",
+    "C": "Güzel bir özellik seçer; kitapta müzik ve ses yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "kitap mı film mi"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T11",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -373,20 +405,22 @@
    "veri": "Çizelge: quiz shows – I'm crazy about; cartoons – I quite like; sitcoms – I'm not keen on; horror films – I hate.",
    "sonuc": "I ve II doğru, III yanlış. Cevap B.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "C": "III yanlıştır.",
-    "D": "III yanlıştır."
+    "A": "II'yi yanlış sayar; 'not keen on' pek sevmemek demektir.",
+    "C": "'Hate' ile verilen korku filmini sevilen program sanır.",
+    "D": "I ve II'yi denetler, III'teki 'likes' sözcüğünü denetlemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": "gorseller/T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T12",
    "tip": "Görselli · yüz ifadeleri",
    "kalip": "Görselli · yüz ifadeleri",
@@ -403,58 +437,63 @@
     "Can doesn't like cartoons or the news."
    ],
    "cevap": "A",
-   "ilke": "Yüz ifadesi → tercih.",
-   "veri": "mutlu/üzgün.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Yüz ifadesi, yanındaki program için duyulan duyguyu gösterir.",
+   "veri": "Çizgi filmin yanında gülen, haberlerin yanında üzgün yüz var.",
+   "sonuc": "Can çizgi filmleri sever, haberlerden hoşlanmaz.",
    "celdiriciler": {
-    "B": "Ters.",
-    "C": "Haber üzgün yüz.",
-    "D": "Çizgi film mutlu yüz."
+    "B": "Gülen ve üzgün yüzlerin yerini değiştirir.",
+    "C": "Yalnız gülen yüze bakar; haberlerin yanında üzgün yüz vardır.",
+    "D": "Yalnız üzgün yüze bakar; çizgi filmin yanında gülen yüz vardır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": "gorseller/T12.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T13",
    "tip": "Bağlam · durum",
    "kalip": "Bağlam · durum",
    "beceri": "durum",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "It's Friday night. Your friend asks, <i>\"Shall we watch a horror film?\"</i> You don't like horror films.\n\n**What do you say to your friend?**",
+   "kok": "You are at your aunt's house. She made okra for you and says, \"Would you like some more?\" You don't like okra, but you don't want to make her sad.\n\n**What is the best answer?**",
    "secenekler": [
-    "Sorry, I'm not keen on horror films. Let's watch a comedy.",
-    "Great! I love horror films.",
-    "I watched a horror film yesterday.",
-    "Yes, it's on Channel 1."
+    "Thank you, but I'm not very keen on okra.",
+    "No way! I can't stand okra, take it away.",
+    "Yes, please! I'm really fond of okra.",
+    "Thank you, but I'd rather eat okra again."
    ],
    "cevap": "A",
-   "ilke": "Kibarca reddedip öneri.",
-   "veri": "not keen on.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Cevap iki ölçüte uymalıdır: gerçek tercihi söylemek ve kibar olmak.",
+   "veri": "'Not very keen on' yumuşak bir olumsuzluktur; 'can't stand' çok serttir.",
+   "sonuc": "İki ölçütü birlikte sağlayan cevap A'dır.",
    "celdiriciler": {
-    "B": "Sevmiyorsun.",
-    "C": "Tercih bildirmiyor.",
-    "D": "Uyumsuz."
+    "B": "Tercihini doğru söyler ama halasını üzecek kadar serttir.",
+    "C": "Kibardır ama gerçek tercihini söylemez, daha çok bamya gelir.",
+    "D": "Teşekkürle başladığı için seçer; 'I'd rather eat' istediğini söyler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "halanın bamya yemeği"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T14",
    "tip": "Bağlam · kelime",
    "kalip": "Bağlam · kelime",
@@ -471,54 +510,66 @@
     "I'm crazy about it."
    ],
    "cevap": "D",
-   "ilke": "Tercih ölçeği.",
-   "veri": "crazy about.",
-   "sonuc": "En güçlü. Cevap D.",
+   "ilke": "Beğeni sözleri bir ölçekte sıralanır: not keen on, don't mind, quite like, crazy about.",
+   "veri": "'Crazy about' çok sevmek demektir; öteki üçü daha zayıf ya da olumsuzdur.",
+   "sonuc": "En güçlü olumlu duygu 'I'm crazy about it' cümlesindedir.",
    "celdiriciler": {
-    "A": "Nötr.",
-    "B": "Orta.",
-    "C": "Olumsuz."
+    "A": "'Don't mind' ifadesini sevmek sanır; ne iyi ne kötü demektir.",
+    "B": "'Quite like' ifadesini en güçlü duygu sanır; orta derecededir.",
+    "C": "'Keen' sözcüğüne bakar, başındaki 'not' sözcüğünü atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T15",
    "tip": "Bağlam · kelime",
    "kalip": "Bağlam · kelime",
    "beceri": "ölçek",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Burak is sorting expressions into two groups: positive and negative.\n\n**Which expression should Burak put in the negative group?**",
+   "kok": "A game company uses a computer program to sort players' comments. It puts them into a HAPPY box or a SAD box. Today, the program made one mistake.\n\n**Which comment is in the wrong box?**",
    "secenekler": [
-    "I'm fond of it.",
-    "I enjoy it.",
-    "I can't stand it.",
-    "I'm interested in it."
+    "comment 1",
+    "comment 2",
+    "comment 3",
+    "comment 4"
    ],
    "cevap": "C",
-   "ilke": "Olumsuz tercih ifadesi.",
-   "veri": "can't stand.",
-   "sonuc": "can't stand. Cevap C.",
+   "ilke": "Her yorumun olumlu mu olumsuz mu olduğu bulunur ve kutusuyla karşılaştırılır.",
+   "veri": "3: 'I'm not keen on the colours.' olumsuzdur ama HAPPY kutusundadır.",
+   "sonuc": "Yanlış kutudaki yorum üçüncüsüdür.",
    "celdiriciler": {
-    "A": "Olumlu.",
-    "B": "Olumlu.",
-    "D": "Olumlu."
+    "A": "'Fond of' ifadesini bilmediği için olumsuz sanır.",
+    "B": "'Can't stand' içindeki 'stand' sözcüğünü olumlu yorumlar.",
+    "D": "'Every level' ifadesini bıkkınlık sanır; 'enjoy' olumludur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T15.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "oyun yorumlarını ayıran program",
+   "gorsel_islev": "Yorumlar ve kondukları kutular yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yorumlar ve kondukları kutular yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 16,
@@ -552,7 +603,8 @@
    "gorsel": "gorseller/T16.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 17,
@@ -586,11 +638,12 @@
    "gorsel": "gorseller/T17.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T18",
    "tip": "Bağlam · tutarlılık",
    "kalip": "Bağlam · tutarlılık",
@@ -599,66 +652,79 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Selin is checking her classmates' sentences about TV. One sentence doesn't make sense.\n\n**Which sentence is NOT logical?**",
+   "kok": "Uncle Rıza lives on the fifth floor. He always says: <i>\"I prefer the stairs to the lift. I never use the lift!\"</i>\n\n**Which sentence shows that this isn't true?**",
    "secenekler": [
-    "I hate documentaries, so I watch them every day.",
-    "I love sitcoms, so I watch them every week.",
-    "I'm not keen on the news, so I rarely watch it.",
-    "I enjoy quiz shows because I like answering questions."
+    "He waited for the lift yesterday.",
+    "He walked up to his flat on Monday.",
+    "He was tired on the stairs last night.",
+    "He told his son to use the stairs."
    ],
    "cevap": "A",
-   "ilke": "Tercih-davranış tutarlılığı.",
-   "veri": "hate → every day çelişki.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "'Never' içeren bir sözü tek bir ters örnek çürütür.",
+   "veri": "Dün asansör beklemesi, onu kullandığını gösterir.",
+   "sonuc": "Sözle çelişen tek olay A'dır.",
    "celdiriciler": {
-    "B": "Mantıklı.",
-    "C": "Mantıklı.",
-    "D": "Mantıklı."
+    "B": "Amcanın sözünü destekleyen olayı ona karşı kanıt sanır.",
+    "C": "Yorulmayı asansöre binmek sanır; yine merdiveni kullanmıştır.",
+    "D": "Oğluyla ilgili sözü amcanın davranışı sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "merdiven seven amca"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T19",
    "tip": "Uzun şıklı",
    "kalip": "Uzun şıklı",
    "beceri": "tam cevap",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "sohbet",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the speaking exam, Mr Kaya asks: <i>\"What kind of TV programmes do you like? Why?\"</i>\n\n**Which student's answer is the most complete?**",
+   "kok": "The DJ of a small radio station can play only one song before the news. Three listeners send messages.\n\n**Which song makes all three listeners happy?**",
    "secenekler": [
-    "I really like documentaries because I learn a lot about nature, but I don't like soap operas because they are too long.",
-    "I like documentaries.",
-    "Yesterday I watched a documentary about whales.",
-    "Documentaries are on Nature TV at half past five every Saturday."
+    "an old, slow song with words",
+    "an old, slow song with only a piano",
+    "a new, slow song with words",
+    "an old, fast song with words"
    ],
    "cevap": "A",
-   "ilke": "Tercih + neden.",
-   "veri": "like … because …",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Üç mesajdaki koşullar birleştirilir; bir koşulu bile bozan şarkı elenir.",
+   "veri": "Selma: slow. Bora: with words. Cem: old.",
+   "sonuc": "Üç koşula birden uyan eski, yavaş ve sözlü şarkıdır.",
    "celdiriciler": {
-    "B": "Neden yok.",
-    "C": "Geçmiş; tercih değil.",
-    "D": "Bilgi; tercih/neden yok."
+    "B": "Selma ve Cem'in tercihine uyar; Bora sözsüz müzikten hoşlanmaz.",
+    "C": "Selma ve Bora'nın tercihine uyar; Cem eski şarkı ister.",
+    "D": "Bora ve Cem'in tercihine uyar; Selma yavaş şarkı ister."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T19.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "radyo istek saati",
+   "gorsel_islev": "Üç dinleyicinin tercihi yalnız mesajlardadır.",
+   "cizim": {
+    "tur": "sohbet",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Üç dinleyicinin tercihi yalnız mesajlardadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP1_T20",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
@@ -679,16 +745,18 @@
    "veri": "rather watch the match than the film.",
    "sonuc": "Maç. Cevap D.",
    "celdiriciler": {
-    "A": "Ters.",
-    "B": "Maçı tercih ediyor.",
-    "C": "Birini seçiyor."
+    "A": "'Rather … than' yapısını ters okur; önce söylenen tercih edilir.",
+    "B": "Filmi istediğini sanır; balonda maç önce söylenir.",
+    "C": "İki programın da adı geçtiği için ikisini de istediğini sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP1 Students will be able to state their preferences.",
    "gorsel": "gorseller/T20.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak"
+   "kaynak": "Program E7.5.SP1 · Students will be able to state their preferences. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   }
  ]
 }

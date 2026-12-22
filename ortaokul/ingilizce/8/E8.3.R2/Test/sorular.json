@@ -26,16 +26,16 @@
     "put in a bowl"
    ],
    "cevap": "B",
-   "ilke": "Muz kabuğu çıkarılır, sonra yenir.",
-   "veri": "Kabuk soyma.",
-   "sonuc": "Soymak.",
+   "ilke": "Bilinmeyen fiilin anlamı, hemen ardından gelen işten çıkarılır.",
+   "veri": "'Peel the banana and throw the skin in the bin' deniyor; kabuk ayrılıp atılıyor.",
+   "sonuc": "'Peel' kabuğunu soymak demektir.",
    "celdiriciler": {
-    "A": "boil.",
-    "C": "halve.",
-    "D": "Anlam farklı."
+    "A": "Mutfakta yapılan ilk işin pişirmek olduğunu varsayar.",
+    "C": "Sonraki cümledeki 'slice' fiilinin anlamını 'peel' için kullanır.",
+    "D": "Notun sonundaki yoğurda koyma adımıyla karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "belge",
@@ -43,7 +43,8 @@
     "tarif": "Mutfak notu: muzu soy, kabuğu çöpe at, dilimle, yoğurda koy.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -56,32 +57,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "When Can comes home from school, he sees a note from his mum on the fridge.\n\n**What does 'leftovers' in Mum's note mean?**",
+   "kok": "Can is reading a recipe: \"Season the chicken before you put it in the oven.\" He knows the word 'season', but he can't understand this sentence, so he opens a dictionary.\n\n**Which meaning of 'season' does Can need?**",
    "secenekler": [
-    "food that you buy at the market",
-    "drinks you have in the morning",
-    "vegetables that grow in the garden",
-    "food that is not eaten and remains after a meal"
+    "Meaning 1",
+    "Meaning 2",
+    "Meaning 3",
+    "Meaning 4"
    ],
    "cevap": "D",
-   "ilke": "'from last night's dinner' + 'heat them up'.",
-   "veri": "Dünden kalan yemek.",
-   "sonuc": "Artık yemek.",
+   "ilke": "Çok anlamlı bir sözcüğün anlamı, cümledeki göreviyle ve yanındaki sözcükle seçilir.",
+   "veri": "'Season the chicken' bir eylem; tavuk fırından önce tuz ve baharatla hazırlanır.",
+   "sonuc": "Uygun anlam 4 numaradır.",
    "celdiriciler": {
-    "A": "Anlam farklı.",
-    "B": "İçecek değil.",
-    "C": "Anlam farklı."
+    "A": "Sözcüğün bildiği anlamını (mevsim) tarife uygular.",
+    "B": "Tarifteki sözcüğün eylem olduğunu fark etmez, isim anlamı seçer.",
+    "C": "Eylem olduğunu bulur; bu anlam tavuk değil odun için kullanılıyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
     "tur": "belge",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Buzdolabı notu: dünkü akşam yemeğinden artanlar buzdolabında, mikrodalgada ısıt.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sözcüğün dört anlamı yalnız sözlüktedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "sözlük maddesi",
+   "gorsel_islev": "Sözcüğün dört anlamı yalnız sözlüktedir."
   },
   {
    "no": 3,
@@ -102,16 +106,17 @@
     "I, II and III"
    ],
    "cevap": "C",
-   "ilke": "Bağlamdan çıkarım.",
-   "veri": "Az miktar serpme; tat; sunmak.",
-   "sonuc": "I ve II.",
+   "ilke": "Her tanım, sözcüğün cümledeki yerine konarak denenir.",
+   "veri": "'Just a little' az miktar serpmeyi, 'too much can make it bitter' istenmeyen tadı gösteriyor; 'serve' sofraya sunmaktır.",
+   "sonuc": "I ve II doğru, III yanlıştır.",
    "celdiriciler": {
-    "A": "II de doğru.",
-    "B": "III yanlış.",
-    "D": "III yanlış."
+    "A": "Serpme anlamını bulur, tarçının tadıyla ilgili ipucunu kullanmaz.",
+    "B": "Tarçınla ilgili cümleyi okur, sütlacın atılmayıp sunulduğunu fark etmez.",
+    "D": "Üç tanımı da metne uygulamadan doğru sayar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -132,16 +137,16 @@
     "D"
    ],
    "cevap": "A",
-   "ilke": "Su kaynatılan, üzerinde demlik olan kap.",
-   "veri": "Çaydanlık.",
-   "sonuc": "A.",
+   "ilke": "Nesnenin ne işe yaradığı, onun ne olduğunu gösterir.",
+   "veri": "'Kettle' suyla dolduruluyor, ocağa konuyor, içinde su kaynıyor; üstünde demlik var.",
+   "sonuc": "Bu nesne A resmindeki çaydanlıktır.",
    "celdiriciler": {
-    "B": "Kaşık.",
-    "C": "Çatal.",
-    "D": "Fırın küreği."
+    "B": "Çay yapraklarını eklemek için kullanılan kaşığı seçer.",
+    "C": "Sözcüğü bilmediği için herhangi bir mutfak aracını işaretler.",
+    "D": "'Stove' sözcüğünü fırınla karıştırıp fırın küreğini seçer."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "resim",
@@ -149,6 +154,11 @@
     "tarif": "4 panel: çaydanlık, kaşık, çatal, fırın küreği.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E83R2_T04",
+    "istem": "Four equal separate cards in one row on a white background, one kitchen object on each. First card: a metal kettle with a small teapot on top of it, on a stove. Second card: a wooden spoon. Third card: a metal fork. Fourth card: a long wooden bread peel for a stone oven. No people. Leave an empty white strip under each card."
    }
   },
   {
@@ -157,29 +167,32 @@
    "tip": "Eş anlam",
    "ogrenme_ciktisi": "E8.3.R2 Students will be able to guess the meaning of unknown words from the text.",
    "beceri": "eş anlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A soup recipe on a cooking website has this tip:\n\"Stir the soup with a wooden spoon so it doesn't burn at the bottom of the pot.\"\n\n**Which word is closest in meaning to 'stir' in the tip?**",
+   "kok": "Eda doesn't know the word 'knead'. She reads this part of a recipe and tries to guess its meaning:\n\"Put the dough on a clean table. Knead it for ten minutes: push it with your hands, fold it and push it again. Then cover it and wait for an hour.\"\n\n**Which part of the text helps Eda most?**",
    "secenekler": [
-    "cut",
-    "mix",
-    "taste",
-    "freeze"
+    "put the dough on a clean table",
+    "push it with your hands, fold it",
+    "cover it and wait for an hour",
+    "it … for ten minutes"
    ],
    "cevap": "B",
-   "ilke": "Kaşıkla döndürme = karıştırma.",
-   "veri": "Dibi tutmasın diye.",
-   "sonuc": "mix.",
+   "ilke": "En güçlü ipucu, işin nasıl yapıldığını anlatan bölümdür.",
+   "veri": "İki noktadan sonra 'push it with your hands, fold it and push it again' geliyor.",
+   "sonuc": "Yoğurmak fiilini bu bölüm açıklıyor.",
    "celdiriciler": {
-    "A": "Kesme.",
-    "C": "Tatma.",
-    "D": "Dondurma."
+    "A": "İşin nerede yapıldığını söyleyen bölümü ipucu sanır.",
+    "C": "'Knead' adımından sonra gelen işi onun açıklaması sanır.",
+    "D": "Sürenin, işin nasıl yapıldığını anlatmadığını fark etmez."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "yoğurma ipucu"
   },
   {
    "no": 6,
@@ -194,22 +207,22 @@
    "kok_tipi": "olumlu",
    "kok": "The cooking club made a step card for homemade pizza, and the first step has a new word.\n\n**What does 'grate' on the step card mean?**",
    "secenekler": [
-    "cut into very small thin pieces",
-    "put into the oven",
-    "make something cold",
-    "pour some liquid"
+    "cut it into very small pieces",
+    "put it in the oven for a while",
+    "keep it in a very cold place",
+    "wash it with some cold water"
    ],
    "cevap": "A",
-   "ilke": "Rendelenmiş peynir hamura yayılır.",
-   "veri": "Peynir → küçük parçalar → hamur.",
-   "sonuc": "Rendelemek.",
+   "ilke": "Bir adımın anlamı, sonraki adımın mümkün olmasına bakılarak bulunur.",
+   "veri": "Peynir 2. adımda hamurun üzerine yayılıyor; bunun için küçük parçalar hâlinde olmalı.",
+   "sonuc": "'Grate' rendelemek demektir.",
    "celdiriciler": {
-    "B": "bake.",
-    "C": "chill.",
-    "D": "pour."
+    "B": "Son adımdaki 'bake' fiilinin anlamını ilk adıma taşır.",
+    "C": "Peynirin buzdolabında saklandığını düşünüp anlamı buradan kurar.",
+    "D": "Tariflerin yıkamayla başladığını varsayar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/06.png",
    "cizim": {
     "tur": "şema",
@@ -217,7 +230,8 @@
     "tarif": "Pizza adım kartı: peyniri rendele, hamura yay, pişir.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -238,16 +252,17 @@
     "too old to eat"
    ],
    "cevap": "C",
-   "ilke": "'unripe' yeşil ve yenmemeli → ripe = olgun.",
-   "veri": "Tatlı vs yeşil.",
-   "sonuc": "Olgun.",
+   "ilke": "Zıt anlamlı sözcük, anlam için güçlü bir ipucudur.",
+   "veri": "'Ripe and sweet' ile 'green ones are unripe, don't eat them yet' karşılaştırılıyor.",
+   "sonuc": "'Ripe' olgun, yenmeye hazır demektir.",
    "celdiriciler": {
-    "A": "Boyut değil.",
-    "B": "Fiyat değil.",
-    "D": "Zıt değil; 'unripe' yeşil."
+    "A": "Yeşil çileklerin küçük olduğunu düşünüp boyut anlamı çıkarır.",
+    "B": "Satıcı konuştuğu için sözcüğü fiyatla ilişkilendirir.",
+    "D": "'Unripe' sözcüğünün bozulmuş anlamına geldiğini sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -268,16 +283,16 @@
     "milk and chicken"
    ],
    "cevap": "D",
-   "ilke": "Tanım metinde verilmiş: çabuk bozulan.",
-   "veri": "Süt ✓, tavuk ✓, pirinç ✗, şeker ✗.",
-   "sonuc": "Süt ve tavuk.",
+   "ilke": "Tanım metinden, örnekler tablodan alınır.",
+   "veri": "'Perishable' çabuk bozulan demektir; tabloda süt ✓, tavuk ✓, pirinç ✗, şeker ✗.",
+   "sonuc": "Çabuk bozulan ikili süt ve tavuktur.",
    "celdiriciler": {
-    "A": "✗.",
-    "B": "Şeker ✗.",
-    "C": "Pirinç ✗."
+    "A": "Buzdolabı dışında saklanan yiyecekleri seçer.",
+    "B": "Tavuğu doğru bulur, şekerin sütunundaki çarpıyı görmez.",
+    "C": "Sütü doğru bulur, pirincin sütunundaki çarpıyı görmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "tablo",
@@ -285,7 +300,8 @@
     "tarif": "Bozulabilir gıda tablosu: süt ve tavuk evet, pirinç ve şeker hayır.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -294,36 +310,39 @@
    "ogrenme_ciktisi": "E8.3.R2 Students will be able to guess the meaning of unknown words from the text.",
    "beceri": "bağlamdan anlam",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep writes about her grandma in her English notebook and adds a picture of her:\n\"Grandma always wears an apron when she cooks. It keeps her clothes clean.\"\n\n**What is an 'apron', according to the text and the picture?**",
+   "kok": "Kemal is going to cook köfte outside for his family. He says, \"I need something to turn the hot köfte. I don't want to burn my fingers.\" He looks at the website of a kitchen shop, but he doesn't know the names of the tools.\n\n**Which tool should Kemal buy?**",
    "secenekler": [
-    "a big pot for soup",
-    "a kind of oven",
-    "a recipe book",
-    "a piece of clothing you wear over your clothes in the kitchen"
+    "whisk",
+    "ladle",
+    "sieve",
+    "tongs"
    ],
    "cevap": "D",
-   "ilke": "'wears' + 'keeps clothes clean'.",
-   "veri": "Mutfakta nine.",
-   "sonuc": "Önlük.",
+   "ilke": "Aracın adı bilinmese de açıklaması, ihtiyaca uyup uymadığını gösterir.",
+   "veri": "Kemal sıcak köfteyi parmağını yakmadan çevirmek istiyor; 'holds hot food like two long fingers' bunu anlatıyor.",
+   "sonuc": "İhtiyacı olan araç 'tongs'tur.",
    "celdiriciler": {
-    "A": "Giyilmez.",
-    "B": "Giyilmez.",
-    "C": "Giyilmez."
+    "A": "'Quickly' sözcüğüne bakar; bu araç karıştırmak içindir.",
+    "B": "Sıcak yemekle ilgili ilk aracı seçer; o çorba taşır.",
+    "C": "Suyu süzen aracı yiyecek tutan araç sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/09.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Mutfakta yemek yapan nine.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Araçların ne işe yaradığı yalnız sitededir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "mutfak eşyası mağazası",
+   "gorsel_islev": "Araçların ne işe yaradığı yalnız sitededir."
   },
   {
    "no": 10,
@@ -331,29 +350,32 @@
    "tip": "Sözcük türü",
    "ogrenme_ciktisi": "E8.3.R2 Students will be able to guess the meaning of unknown words from the text.",
    "beceri": "bağlamdan anlam",
-   "zorluk": "orta",
+   "zorluk": "zor",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A pasta sauce recipe on a jar label says:\n\"Simmer the sauce on low heat for twenty minutes. Don't let it boil hard.\"\n\n**What does 'simmer' mean on the label?**",
+   "kok": "There is a word rule on the wall of the English classroom:\noversleep = sleep too long\novereat = eat too much\noverpay = pay too much\nBurak reads the rule. Then his sister sends him a message: \"Sorry, I overcooked the pasta.\"\n\n**What happened to the pasta?**",
    "secenekler": [
-    "cook very fast on high heat",
-    "cook slowly just below boiling",
-    "serve cold",
-    "cut into pieces"
+    "It didn't stay on the heat enough.",
+    "It stayed on the heat for too long.",
+    "It was enough for a lot of people.",
+    "It was cooked again the next day."
    ],
    "cevap": "B",
-   "ilke": "'low heat' + 'don't boil strongly'.",
-   "veri": "Kısık ateş.",
-   "sonuc": "Hafif ateşte pişirmek.",
+   "ilke": "Örneklerden çıkan kural yeni sözcüğe uygulanır.",
+   "veri": "Üç örnekte de 'over-' eylemin gereğinden fazla yapıldığını bildiriyor.",
+   "sonuc": "'Overcook' gereğinden uzun pişirmek demektir.",
    "celdiriciler": {
-    "A": "Zıt.",
-    "C": "Isı var.",
-    "D": "Pişirme fiili."
+    "A": "Kuraldaki 'too long / too much' anlamını tersine çevirir.",
+    "C": "'Too much' ifadesini yemeğin miktarı için kullanır.",
+    "D": "'Over' ekini 'yeniden' anlamına gelen bir ekle karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "İngilizce köşesinde sözcük kuralı"
   },
   {
    "no": 11,
@@ -368,22 +390,22 @@
    "kok_tipi": "olumlu",
    "kok": "At the supermarket, Mum asks Kerem to check the label on a milk carton.\n\n**What does 'expiry date' on the label mean?**",
    "secenekler": [
-    "the day the cow was born",
-    "the price of the milk",
-    "the last day the food is safe to use",
-    "the day the shop opens"
+    "the day the milk comes to the shop",
+    "the first day you can drink the milk",
+    "the last day you can use the milk",
+    "the day you should buy more milk"
    ],
    "cevap": "C",
-   "ilke": "'Do not drink after…'",
-   "veri": "Son kullanma tarihi.",
-   "sonuc": "Son kullanma.",
+   "ilke": "Etiketteki uyarı, sözcüğün anlamını açıklar.",
+   "veri": "'Expiry date: 20 March' altında 'Do not drink after this date!' yazıyor.",
+   "sonuc": "'Expiry date' son kullanma tarihidir.",
    "celdiriciler": {
-    "A": "Mantıksız.",
-    "B": "Fiyat değil.",
-    "D": "Mağaza değil."
+    "A": "Tarihi ürünün markete geldiği gün sanır.",
+    "B": "'After this date' ifadesini 'bu tarihten başlayarak' diye anlar.",
+    "D": "Tarihi alışveriş günüyle karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/11.png",
    "cizim": {
     "tur": "belge",
@@ -391,7 +413,8 @@
     "tarif": "Süt kutusu etiketi: buzdolabında sakla, son kullanma 20 Mart, bu tarihten sonra içme.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -412,16 +435,16 @@
     "very happy"
    ],
    "cevap": "A",
-   "ilke": "'I haven't eaten since breakfast' + 'What's for dinner?'",
-   "veri": "Çok aç.",
-   "sonuc": "Aç.",
+   "ilke": "Sözcüğün anlamı, ardından gelen cümleyle açıklanır.",
+   "veri": "Ali kahvaltıdan beri bir şey yememiş; annesi yemeğin hazır olduğunu söylüyor.",
+   "sonuc": "'Starving' çok aç demektir.",
    "celdiriciler": {
-    "B": "Yemek bağlamı.",
-    "C": "Zıt.",
-    "D": "Bağlamla uyumsuz."
+    "B": "Antrenmandan dönmesine bakar; 'I haven't eaten' ipucunu kullanmaz.",
+    "C": "Kahvaltı sözcüğünden Ali'nin tok olduğunu çıkarır.",
+    "D": "Ünlem işaretini sevinç belirtisi sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/12.png",
    "cizim": {
     "tur": "ekran",
@@ -429,7 +452,8 @@
     "tarif": "Ali–anne telefon sohbeti: 'kahvaltıdan beri bir şey yemedim'.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 13,
@@ -438,28 +462,32 @@
    "ogrenme_ciktisi": "E8.3.R2 Students will be able to guess the meaning of unknown words from the text.",
    "beceri": "tahmin değerlendirme",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "A rice recipe in a cookbook has this tip:\n\"Rinse the rice in cold water two or three times. This removes the starch and makes the rice less sticky.\"\n\n**Which of the following is NOT a correct guess about the words in the tip?**",
+   "kok": "Eylül writes new words in her notebook. She reads a sentence, guesses the meaning and writes it next to the word. One of her guesses is wrong.\nchill – \"Chill the juice in the fridge.\" – make cold\nmash – \"Mash the potatoes with a fork until they are soft.\" – press\nspicy – \"The sauce is so spicy! I need some water.\" – hot in taste\nraw – \"Don't eat raw chicken. Cook it well first.\" – very old\n\n**Which guess should Eylül change?**",
    "secenekler": [
-    "'Rinse' means to wash with water.",
-    "'Sticky' describes something that sticks together.",
-    "'Removes' means takes away.",
-    "'Rinse' means to cook something in oil."
+    "the guess for 'chill'",
+    "the guess for 'mash'",
+    "the guess for 'spicy'",
+    "the guess for 'raw'"
    ],
    "cevap": "D",
-   "ilke": "Bağlam: soğuk su ile yıkama.",
-   "veri": "Yağ yok.",
-   "sonuc": "Yanlış tahmin.",
+   "ilke": "Tahmin, sözcüğün yerine konup cümlenin anlamlı kalıp kalmadığına bakılır.",
+   "veri": "'Cook it well first' tavuğun pişmemiş olduğunu gösteriyor; eski bir tavuk pişirilerek düzelmez.",
+   "sonuc": "'Raw' için yazılan 'very old' yanlıştır; anlamı 'çiğ'dir.",
    "celdiriciler": {
-    "A": "Doğru.",
-    "B": "Doğru.",
-    "C": "Doğru."
+    "A": "'Fridge' ipucunun soğutmayı gösterdiğini fark etmez.",
+    "B": "Çatalla yumuşatmanın ezmek olduğunu göremez.",
+    "C": "'Hot' sözcüğünü yalnız sıcaklık anlamında bilir."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "sözcük tahmin defteri",
+   "gorsel": null
   },
   {
    "no": 14,
@@ -480,16 +508,16 @@
     "Fruit salad"
    ],
    "cevap": "C",
-   "ilke": "Tanım: 'it had no taste at all'.",
-   "veri": "Ispanak çorbası en az oy.",
-   "sonuc": "Ispanak çorbası.",
+   "ilke": "Metindeki tanım ile grafikteki veri birlikte okunur.",
+   "veri": "'It had no taste at all' ıspanak çorbası için söyleniyor; çorba yalnız 2 oy almış.",
+   "sonuc": "Tatsız bulunan yemek ıspanak çorbasıdır.",
    "celdiriciler": {
-    "A": "Lezzetli.",
-    "B": "Metinde 'bland' denmiyor.",
-    "D": "Metinde 'bland' denmiyor."
+    "A": "En çok oy alan yemeği sorulan yemek sanır.",
+    "B": "Oy sayısı ortada olan yemeği tatsız diye yorumlar.",
+    "D": "Grafikte az oy alan ikinci yemekte durur; metin çorbayı söylüyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/14.png",
    "cizim": {
     "tur": "grafik",
@@ -497,7 +525,8 @@
     "tarif": "Başlıklı oylama grafiği: lemon cake 16, chicken pasta 10, fruit salad 8, spinach soup 2.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -510,24 +539,25 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A travel guide explains how baklava is made:\n\"Baklava is made with very thin <u>layers</u> of dough. Cooks brush each layer with melted butter, add <u>crushed</u> walnuts, and then pour sweet <u>syrup</u> over it after baking.\"\n\n**What do the underlined words probably mean?**",
+   "kok": "A travel guide explains how baklava is made:\n\"Baklava is made with very thin layers of dough. Cooks brush each layer with melted butter, add crushed walnuts, and then pour sweet syrup over it after baking.\"\n\n**What do 'layers', 'crushed' and 'syrup' probably mean in this text?**",
    "secenekler": [
-    "layers = small balls; crushed = cooked in water; syrup = hot oil",
-    "layers = flat sheets on top of each other; crushed = broken into small pieces; syrup = thick sweet liquid",
-    "layers = kinds of fruit; crushed = fresh; syrup = cold milk",
-    "layers = plates; crushed = frozen; syrup = salty water"
+    "small balls – cooked in water – thick sweet liquid",
+    "flat sheets – broken into pieces – thick sweet liquid",
+    "flat sheets – washed in water – cold salty water",
+    "large plates – broken into pieces – melted butter"
    ],
    "cevap": "B",
-   "ilke": "Her sözcük cümlesindeki ipucuyla.",
-   "veri": "İnce katmanlar, kırılmış ceviz, tatlı şerbet.",
-   "sonuc": "Doğru set.",
+   "ilke": "Her sözcüğün anlamı kendi cümlesindeki ipucuyla denenir.",
+   "veri": "'Very thin … of dough' ince yaprak; cevizler parçalanmış; 'sweet' ve 'pour' tatlı sıvı.",
+   "sonuc": "Üç anlamı da doğru veren seçenek B'dir.",
    "celdiriciler": {
-    "A": "Bağlamla uyumsuz.",
-    "C": "Uyumsuz.",
-    "D": "'sweet syrup'."
+    "A": "Son sözcüğü bulur; 'very thin' ve ceviz ipuçlarını kullanmaz.",
+    "C": "İlk sözcüğü bulur, 'sweet' ipucuna rağmen tuzlu su der.",
+    "D": "İkinci sözcüğü bulur, şerbeti önceki cümledeki tereyağı sanır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -548,16 +578,16 @@
     "made at home"
    ],
    "cevap": "A",
-   "ilke": "'hard and dry … a week old'.",
-   "veri": "Bayat.",
-   "sonuc": "Bayat.",
+   "ilke": "Tire işaretinden sonra gelen açıklama, sözcüğü tanımlar.",
+   "veri": "'It is hard and dry because it is a week old' deniyor; birinci resimde ekmek taze.",
+   "sonuc": "'Stale' bayat demektir.",
    "celdiriciler": {
-    "B": "Taze ekmek.",
-    "C": "Fiyat değil.",
-    "D": "Yer değil."
+    "B": "Birinci resimdeki taze ekmeği anlatan anlamı seçer.",
+    "C": "Bir hafta beklemeyi değerlenmek diye yorumlar.",
+    "D": "Ekmeğin nerede yapıldığının anlatıldığını sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/16.png",
    "cizim": {
     "tur": "resim",
@@ -565,6 +595,11 @@
     "tarif": "I taze ekmek, II bir hafta sonra.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E83R2_T16",
+    "istem": "Two equal panels side by side with a thin border. Left panel: a golden fresh loaf of bread on a wooden board with a little steam. Right panel: the same loaf on the same board a week later, dull, dry and cracked, with hard crumbs around it. No mould, no people. Leave an empty white strip under each panel."
    }
   },
   {
@@ -573,37 +608,40 @@
    "tip": "Sözcük ailesi",
    "ogrenme_ciktisi": "E8.3.R2 Students will be able to guess the meaning of unknown words from the text.",
    "beceri": "bağlamdan anlam",
-   "zorluk": "orta",
-   "uyaran": "metin",
+   "zorluk": "kolay",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can wants to help in the kitchen, and Dad gives him a warning:\n\"This knife is very sharp. Be careful when you slice the bread – you can easily cut your finger.\"\n\n**What does 'slice' mean in Dad's warning?**",
+   "kok": "Asya tried a new snack and wrote about it on a food page.\n\n**How does Asya describe the chips with the word 'crunchy'?**",
    "secenekler": [
-    "bake in the oven",
-    "wash with water",
-    "cut into thin flat pieces",
-    "buy from a bakery"
+    "They are soft and quiet when you eat them.",
+    "They are sweet and cold when you eat them.",
+    "They are hard and noisy when you eat them.",
+    "They are oily and hot when you eat them."
    ],
    "cevap": "C",
-   "ilke": "'knife' + 'cut'.",
-   "veri": "Dilimlemek.",
-   "sonuc": "Dilimlemek.",
+   "ilke": "Bir sıfatın anlamı, verilen örnek ve zıtlıktan çıkarılır.",
+   "veri": "Kardeşi öteki odadan sesi duyuyor; cipsler pişmiş havuç gibi yumuşak değil.",
+   "sonuc": "'Crunchy' çıtır çıtır, sert ve ses çıkaran demektir.",
    "celdiriciler": {
-    "A": "Bıçak bağlamı.",
-    "B": "Uyumsuz.",
-    "D": "Uyumsuz."
+    "A": "'Not soft like cooked carrots' sözünü tersine anlar.",
+    "B": "Havucun tadını sözcüğün anlamı sanır.",
+    "D": "Cips sözcüğünden kızartma düşünür; fırında yapılmışlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/17.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T17.png",
    "cizim": {
-    "tur": "metin",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Mutfakta baba ve ekmek.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Asya'nın yorumu yalnız gönderidedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "havuç cipsi yorumu",
+   "gorsel_islev": "Asya'nın yorumu yalnız gönderidedir."
   },
   {
    "no": 18,
@@ -618,22 +656,22 @@
    "kok_tipi": "olumlu",
    "kok": "Defne writes a post on her family blog every autumn.\n\n**What are 'pickles', according to Defne's blog post?**",
    "secenekler": [
-    "fresh fruit juice",
-    "vegetables kept in salty water and vinegar",
-    "a kind of bread",
-    "a sweet dessert"
+    "vegetables in hot oil and tomato sauce",
+    "vegetables in salty water and vinegar",
+    "fruit in a jar with sugar and lemon",
+    "fresh salad with olive oil and salt"
    ],
    "cevap": "B",
-   "ilke": "Tanım cümlede.",
-   "veri": "Kavanozda sebze.",
-   "sonuc": "Turşu.",
+   "ilke": "Bir yiyeceğin yapılışı, adının anlamını gösterir.",
+   "veri": "Salatalık ve biber tuzlu su ve sirkeyle kavanoza konuyor, iki hafta bekletiliyor.",
+   "sonuc": "'Pickles' turşu demektir.",
    "celdiriciler": {
-    "A": "Sirke + tuzlu su.",
-    "C": "Kavanozda sebze.",
-    "D": "Tuzlu."
+    "A": "Sebzeleri doğru bulur, kavanoza konan sıvıyı karıştırır.",
+    "C": "Kavanoz sözcüğünden reçel anlamı çıkarır.",
+    "D": "Salatalık ve biberi görünce salata sanır; iki hafta beklendiğini atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/18.png",
    "cizim": {
     "tur": "belge",
@@ -641,7 +679,8 @@
     "tarif": "Defne'nin aile blogu: sonbaharda salatalık ve biber kavanozda tuzlu su ve sirkeyle turşu.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -659,19 +698,20 @@
     "throw things away",
     "cook things quickly",
     "buy things online",
-    "bring things together in one place"
+    "bring things together"
    ],
    "cevap": "D",
-   "ilke": "'all … on the counter' + 'won't need to search'.",
-   "veri": "Toplamak.",
-   "sonuc": "Bir araya getirmek.",
+   "ilke": "Bir işin sonucu, o işi anlatan fiilin anlamını gösterir.",
+   "veri": "Bütün malzemeler tezgâhta olunca pişirirken bir şey aramak gerekmiyor.",
+   "sonuc": "'Gather' bir araya getirmek demektir.",
    "celdiriciler": {
-    "A": "Zıt.",
-    "B": "Pişirme değil.",
-    "C": "Uyumsuz."
+    "A": "Tezgâhı boşaltmak gerektiğini düşünür, tersini anlar.",
+    "B": "Tava sıcakken yapılacak işi 'gather' sanır.",
+    "C": "Malzeme sözcüğünden alışveriş anlamı çıkarır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -686,22 +726,23 @@
    "kok_tipi": "olumlu",
    "kok": "Selin tells her friend about last night's dinner:\n\"The soup was too salty, so Mum diluted it with some water.\"\n\n**What does 'diluted' probably mean in Selin's sentence?**",
    "secenekler": [
-    "made it weaker by adding liquid",
-    "made it hotter",
-    "made it saltier",
-    "threw it away"
+    "made it lighter with a liquid",
+    "made it hotter on the cooker",
+    "made it saltier than before",
+    "poured it away into the sink"
    ],
    "cevap": "A",
-   "ilke": "Çok tuzlu → su eklemek → hafifletmek.",
-   "veri": "Seyreltmek.",
-   "sonuc": "Seyreltti.",
+   "ilke": "Sorun ile çözüm arasındaki ilişki, fiilin anlamını verir.",
+   "veri": "Çorba çok tuzlu; annesi içine su katıyor.",
+   "sonuc": "'Diluted' su katıp hafifletti demektir.",
    "celdiriciler": {
-    "B": "Isı değil.",
-    "C": "Zıt.",
-    "D": "Su eklendi."
+    "B": "Çorba sözcüğünden ısıtma anlamı çıkarır.",
+    "C": "'Too salty' ifadesini yapılan işin sonucu sanır.",
+    "D": "Su ve çorbayı görünce dökmek anlamını seçer."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   }
  ]
 }

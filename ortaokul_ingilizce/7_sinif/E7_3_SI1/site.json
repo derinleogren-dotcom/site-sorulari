@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T01",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
@@ -30,23 +30,24 @@
    ],
    "cevap": "C",
    "ilke": "Tarih bildiren cevap 'When' sorusunu gerektirir.",
-   "veri": "Cevap: 'On 5 April 2013.'",
+   "veri": "Kızın yanıtı 'On 5 April 2013. And you?' biçimindedir; tarih doğumla ilgili bir 'when' sorusu ister.",
    "sonuc": "When were you born? Cevap C.",
    "celdiriciler": {
-    "A": "Cevap tarih bildiriyor.",
-    "B": "Cevap yaş değil, tarih.",
-    "D": "Cevap meslek değil."
+    "A": "Yanıtta bir tarih varken yer soran bir soru seçer.",
+    "B": "Yaş ile doğum tarihini karıştırır; yanıtta sayı değil tarih vardır.",
+    "D": "Tarih bildiren yanıtı meslek sorusuyla eşler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T02",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -67,54 +68,63 @@
    "veri": "1958 Trabzon'da doğdu; 1976 liseyi bitirdi; 1981 evlendi; 1987 çiçekçi dükkânı açtı; 2018 emekli oldu.",
    "sonuc": "Evlilik 1981 ve fiil geçmiş zaman 'got married' olmalı. Cevap A.",
    "celdiriciler": {
-    "B": "Yıl doğru ama 'get' geniş zamandır; geçmiş zaman gerekir.",
-    "C": "1987 dükkânı açtığı yıldır.",
-    "D": "1976 liseyi bitirdiği yıldır."
+    "B": "Yılı doğru bulur ama geçmiş olay için geniş zaman kullanır.",
+    "C": "Dükkânı açtığı 1987 yılını evlilik yılı sanır.",
+    "D": "Liseyi bitirdiği 1976 yılını evlilik yılı sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T03",
-   "tip": "Görselli · zaman çizelgesi",
+   "tip": "Görselli · veterinerin soruları",
    "kalip": "Görselli · zaman çizelgesi",
    "beceri": "cevaptan soru",
    "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "liste",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Uncle Murat is a baker. His nephew Yusuf is writing his life story for the school magazine and has made this timeline.\n\n**Which of Yusuf's questions has the answer \"In 1995. It was a small shop in Konya.\"?**",
+   "kok": "Lara takes her cat, Boncuk, to the vet and says: \"Boncuk is ill. She is three years old. She didn't eat anything this morning. Her last meal was some fish yesterday evening, and she started to cough last night.\" The vet has a list of things to learn before he helps the cat.\n\n**Which question should the vet ask Lara?**",
    "secenekler": [
-    "When were you born?",
-    "When did you open your bakery?",
-    "When did you finish university?",
-    "When did you get married?"
+    "When did she start to cough?",
+    "When was her last visit to a vet?",
+    "When was her last meal?",
+    "How old is your cat?"
    ],
    "cevap": "B",
-   "ilke": "Cevaptaki yıl ve ayrıntı (küçük dükkân, Konya) çizelgedeki olayla eşleştirilerek soru bulunur.",
-   "veri": "1970 Konya'da doğdu; 1988 üniversiteye başladı; 1992 üniversiteyi bitirdi; 1995 Konya'da fırın açtı; 2001 evlendi.",
-   "sonuc": "1995 fırının açıldığı yıldır. Cevap B.",
+   "ilke": "Listedeki her satır için Lara'nın sözlerinde bilgi aranır; bilgisi olmayan satır sorulur.",
+   "veri": "Age: three; last meal: yesterday evening; start of the cough: last night. Last visit to a vet söylenmedi.",
+   "sonuc": "Veteriner son muayene zamanını sormalıdır.",
    "celdiriciler": {
-    "A": "Doğum yılı 1970'tir.",
-    "C": "Üniversiteyi 1992'de bitirdi.",
-    "D": "2001'de evlendi."
+    "A": "Lara 'last night' diyerek bunu söylemiştir.",
+    "C": "Kedinin dün akşam balık yediği bilgisini kaçırır.",
+    "D": "Kedinin üç yaşında olduğu ilk cümlelerde söylenmiştir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
-   "gorsel": "gorseller/T03.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "gorsel": "gorseller/v3_T03.png",
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "veterinerin soruları",
+   "gorsel_islev": "Veterinerin hangi bilgilere gerek duyduğu yalnız listededir.",
+   "cizim": {
+    "tur": "liste",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Veterinerin hangi bilgilere gerek duyduğu yalnız listededir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T04",
    "tip": "Bağlam · kısa cevap",
    "kalip": "Bağlam · kısa cevap",
@@ -135,20 +145,21 @@
    "veri": "Can: Did you and your cousins go to the museum on Saturday? Elif: ______ / It was closed for repairs, so we went to the zoo.",
    "sonuc": "Müze kapalıydı, gitmediler: 'No, we didn't.' Cevap A.",
    "celdiriciler": {
-    "B": "Müze kapalı olduğu için gitmediler.",
-    "C": "'Did' sorusuna 'were' ile cevap verilmez.",
-    "D": "Hem yapı hem anlam yanlıştır."
+    "B": "Kısa yanıtı olumlu verir; müze kapalı olduğu için gitmemişlerdir.",
+    "C": "Anlamı doğru kurar ama 'did' sorusunu 'were' ile yanıtlar.",
+    "D": "Hem yardımcı fiili hem de anlamı yanlış seçer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T05",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -169,20 +180,21 @@
    "veri": "III 'do you usually'.",
    "sonuc": "I, II, IV. Cevap D.",
    "celdiriciler": {
-    "A": "III geniş zaman.",
-    "B": "III geniş zaman.",
-    "C": "III geniş zaman."
+    "A": "III. sorudaki 'usually' sözcüğüne bakmaz; soru bugünkü alışkanlığı sorar.",
+    "B": "II'yi doğru bulur, 'do you usually' ile sorulan III'ü geçmiş sanır.",
+    "C": "IV'ü doğru bulur, III'teki geniş zamanı görmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T06",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -203,20 +215,21 @@
    "veri": "Kart: Born 1938, Kırşehir · Job: folk singer and bağlama player · Died: 2012, İzmir.",
    "sonuc": "2012 ölüm yılıdır. Cevap A.",
    "celdiriciler": {
-    "B": "Doğum yılı 1938'dir.",
-    "C": "'Where' yer sorar; cevap Kırşehir olurdu.",
-    "D": "Meslek sorusudur."
+    "B": "Doğum sorusunu seçer; onun yanıtı 1938'dir.",
+    "C": "Yer soran bir soruya yıl ile yanıt verilebileceğini sanır.",
+    "D": "Meslek sorusuna yıl ile yanıt verilebileceğini sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T07",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -237,20 +250,21 @@
    "veri": "Albüm: Antalya – August 2022 – 7 days; Rize – July 2023 – 3 days; Kapadokya – April 2024 – 2 days.",
    "sonuc": "2022 ve bir hafta Antalya'ya aittir; 'When did you go to Antalya?' Cevap B.",
    "celdiriciler": {
-    "A": "Sıklık sorusu geniş zamandadır; cevap bir yıl bildiriyor.",
-    "C": "Rize 2023'te, üç gündü.",
-    "D": "Evet/hayır sorusudur; cevap bir tarih veriyor."
+    "A": "Sıklık soran bir soruyu seçer; yanıtta belirli bir yıl vardır.",
+    "C": "Rize fotoğrafının yılına bakmaz; orası 2023 ve üç gündür.",
+    "D": "Evet/hayır sorusu seçer; yanıtta 'yes' ya da 'no' yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/T07.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T08",
    "tip": "Bağlam · dil yapısı",
    "kalip": "Bağlam · dil yapısı",
@@ -268,91 +282,101 @@
    ],
    "cevap": "B",
    "ilke": "When + did + özne + yalın fiil.",
-   "veri": "did + start.",
-   "sonuc": "İlk seçenek. Cevap B.",
+   "veri": "Geçmişteki bir başlangıç soruluyor: When + did + you + start.",
+   "sonuc": "Doğru soru 'When did you start learning English?' cümlesidir.",
    "celdiriciler": {
-    "A": "Yardımcı fiil eksik.",
-    "C": "'did' sonrası yalın fiil.",
-    "D": "Zaman uyumsuz."
+    "A": "Soruda 'did' yardımcı fiilini kullanmayı unutur.",
+    "C": "'Did' geldiği hâlde fiili geçmiş biçimde bırakır.",
+    "D": "'Do' ile geçmiş zaman fiilini aynı soruda birleştirir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T09",
-   "tip": "Görselli · tablo",
+   "tip": "Görselli · evde bulunamayan kargo",
    "kalip": "Görselli · tablo",
    "beceri": "cevap",
    "zorluk": "orta",
-   "uyaran": "tablo",
+   "uyaran": "not",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the history club, students are learning about a famous Turkish woman from a fact table. Ali asks Mr Kaya a question.\n\n**Ali:** Where was she born?\n**Mr Kaya:** ______\n\n**According to the table, what does Mr Kaya say?**",
+   "kok": "Mr Işık finds this note on his door, and he calls the post office about it.\n\n<i>Officer: When did our driver come to your house?\nMr Işık: ______</i>\n\n**Which answer should Mr Işık give?**",
    "secenekler": [
-    "She was born in 1913.",
-    "She is born in Bursa.",
-    "She was a pilot.",
-    "She was born in Bursa."
+    "He comes on Tuesday afternoon.",
+    "He came on Tuesday morning.",
+    "He came to 12 Park Street.",
+    "He came on Tuesday afternoon."
    ],
    "cevap": "D",
-   "ilke": "'Where' yer sorar.",
-   "veri": "Born: Bursa.",
-   "sonuc": "In Bursa. Cevap D.",
+   "ilke": "Soru geçmişteki bir zamanı sorar; yanıt hem nottaki güne ve saate hem de geçmiş zamana uymalıdır.",
+   "veri": "Not: Tuesday, 4 June, 2.30 p.m. → Tuesday afternoon; fiil: came.",
+   "sonuc": "He came on Tuesday afternoon.",
    "celdiriciler": {
-    "A": "Yer soruluyor.",
-    "B": "Geçmiş zaman gerekli.",
-    "C": "Yer sorusuna cevap değil."
+    "A": "Günü doğru okur ama geçmiş bir olayı geniş zamanla anlatır.",
+    "B": "Nottaki 2.30 p.m. saatini öğleden önce sanır.",
+    "C": "'When' sorusunu 'where' sorusu gibi yanıtlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
-   "gorsel": "gorseller/T09.png",
-   "gorsel_kaynak": "kodla çizilen veri tablosu",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "gorsel": "gorseller/v3_T09.png",
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "evde bulunamayan kargo",
+   "gorsel_islev": "Sürücünün geldiği gün ve saat yalnız kapıdaki nottadır.",
+   "cizim": {
+    "tur": "not",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sürücünün geldiği gün ve saat yalnız kapıdaki nottadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T10",
-   "tip": "Görselli · olumsuz kök",
+   "tip": "Bağlam · asansörde kalan komşu",
    "kalip": "Görselli · olumsuz kök",
    "beceri": "tutarlılık",
    "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "metin",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "A radio reporter interviews the ceramic artist Selin Ay. Before the programme, the reporter checks Selin's answers with her timeline.\n\n**Which of Selin's answers does NOT match the timeline?**",
+   "kok_tipi": "olumlu",
+   "kok": "Pelin interviews her neighbour for the building's newsletter, but one answer in her text is wrong.\n\n<i>(I) When did the lights go out? – At nine o'clock last night.\n(II) Where were you at that time? – I was in the lift!\n(III) How long did you stay there? – Last Monday evening.\n(IV) Who opened the door? – Two firefighters.</i>\n\n**Which answer does NOT match its question?**",
    "secenekler": [
-    "\"I was born in 1962.\"",
-    "\"I started art school in 1980.\"",
-    "\"I moved to Rome in 1986.\"",
-    "\"I had my first exhibition in Ankara.\""
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
    "cevap": "C",
-   "ilke": "Olumsuz kökte her cevaptaki yıl ve yer çizelgeyle tek tek karşılaştırılır.",
-   "veri": "1962 Kütahya'da doğdu; 1980 sanat okuluna başladı; 1986 Ankara'da ilk sergi; 1994 Roma'ya taşındı; 2010 kendi atölyesini açtı.",
-   "sonuc": "Roma'ya 1994'te taşındı; 1986 ilk sergi yılıdır. Cevap C.",
+   "ilke": "Her soru sözcüğü belirli bir bilgi türü ister: when zaman, where yer, how long süre, who kişi.",
+   "veri": "III. soru süre sorar; 'Last Monday evening' ise süre değil zamandır. Uygun yanıt 'For forty minutes' gibi olurdu.",
+   "sonuc": "Sorusuyla uyuşmayan yanıt III'tür.",
    "celdiriciler": {
-    "A": "1962 doğum yılıdır.",
-    "B": "1980'de sanat okuluna başladı.",
-    "D": "İlk sergisi Ankara'daydı."
+    "A": "'When' sorusuna saatle yanıt verilebileceğini düşünmez.",
+    "B": "'Where' sorusunun yanıtının bir yer olduğunu görmez.",
+    "D": "'Who' sorusunun yanıtının kişiler olduğunu görmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
-   "gorsel": "gorseller/T10.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "gorsel": null,
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "asansörde kalan komşu"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T11",
    "tip": "Bağlam · uygun tepki",
    "kalip": "Bağlam · uygun tepki",
@@ -373,54 +397,63 @@
    "veri": "Zaman verildi; kiminle gittiği sorulabilir.",
    "sonuc": "Who did you go with? Cevap D.",
    "celdiriciler": {
-    "A": "Zamanı zaten söyledi.",
-    "B": "Rutin sorusu uygunsuz.",
-    "C": "Şimdiki zaman uygunsuz."
+    "A": "Defne 'last week' diyerek zamanı söylediği hâlde yeniden sorar.",
+    "B": "İlk ziyaret olduğunu duymaz, alışkanlık sorusu sorar.",
+    "C": "Geçen haftaki geziyi şu anda oluyor sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T12",
-   "tip": "Görselli · resim",
+   "tip": "Görselli · tren biletini okuma",
    "kalip": "Görselli · resim",
    "beceri": "geçmiş anlatma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "bilet",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali and Zeynep went on a school trip to a museum yesterday. In the evening, their mother asks them about the trip.\n\n**Which answer is suitable for the mother's question?**",
+   "kok": "Doruk finds an old train ticket in his coat, and his sister asks, \"When did you go to Ankara?\"\n\n**What should Doruk say?**",
    "secenekler": [
-    "We saw a very old statue and learnt a lot.",
-    "We are seeing an old statue.",
-    "We see statues every day.",
-    "We will see a statue."
+    "On the third of March, at quarter past nine.",
+    "On the third of March, at quarter to nine.",
+    "On the third of May, at quarter past nine.",
+    "On the thirteenth of March, at quarter past nine."
    ],
    "cevap": "A",
-   "ilke": "Dünkü olay geçmiş zamanla anlatılır.",
-   "veri": "Soru: 'What did you see at the museum?'",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Biletteki sayılar sözle anlatıma çevrilir: gün sıra sayısıyla, 15 dakika 'quarter' ile söylenir.",
+   "veri": "Bilet: 03.03.2025, 09.15 → the third of March, quarter past nine.",
+   "sonuc": "Hem tarihi hem saati doğru söyleyen A'dır.",
    "celdiriciler": {
-    "B": "Dün olan bir olay; geçmiş zaman.",
-    "C": "Rutin; dünkü olay sorulmuş.",
-    "D": "Gelecek."
+    "B": "9.15'i 'quarter to nine' diye okur; o saat 8.45'tir.",
+    "C": "Ay numarası olan 03'ü mayıs sanır.",
+    "D": "'Third' ile 'thirteenth' sözcüklerini karıştırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
-   "gorsel": "gorseller/T12.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "gorsel": "gorseller/v3_T12.png",
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "tren biletini okuma",
+   "gorsel_islev": "Yolculuğun tarihi ve saati yalnız bilettedir.",
+   "cizim": {
+    "tur": "bilet",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yolculuğun tarihi ve saati yalnız bilettedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T13",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -438,57 +471,66 @@
    ],
    "cevap": "C",
    "ilke": "Soru-cevap çiftleri bölünmez.",
-   "veri": "2→1, 3→4.",
+   "veri": "2. sorunun yanıtı yıl bildiren 1; 3. sorunun yanıtı kişi bildiren 4. cümledir.",
    "sonuc": "2-1-3-4. Cevap C.",
    "celdiriciler": {
-    "A": "Cevap sorudan önce gelemez.",
-    "B": "'Who taught you?' neyin öğretildiğini bilmeden sorulamaz.",
-    "D": "Soru-cevap çiftleri bölünmüş."
+    "A": "Yanıtı sorusundan önce söyletir.",
+    "B": "Neyin öğrenildiği belli olmadan 'Who taught you?' diye başlar.",
+    "D": "İki soruyu art arda koyup yanıtları kaydırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T14",
-   "tip": "Görselli · zaman çizelgesi",
+   "tip": "Görselli · sıcak koltuk oyunu",
    "kalip": "Görselli · zaman çizelgesi",
    "beceri": "hesap",
    "zorluk": "zor",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "kural",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the PE lesson, the teacher shows a timeline about a famous weightlifter. Can wants to know: <i>\"How many years were there between his first and last Olympic gold medals?\"</i>\n\n**What is the answer, according to the timeline?**",
+   "kok": "In the \"Hot Seat\" game, students write question cards for a classmate. The teacher shows the rules and chooses only one of these cards.\n\n**Which card follows all the rules?**",
    "secenekler": [
-    "Four years.",
-    "Twelve years.",
-    "Twenty-one years.",
-    "Eight years."
+    "What do you do in the evenings?",
+    "Did you go abroad last summer?",
+    "What was your favourite toy?",
+    "What did you do on your last birthday?"
    ],
    "cevap": "D",
-   "ilke": "1996 − 1988.",
-   "veri": "İlk 1988, son 1996.",
-   "sonuc": "Sekiz yıl. Cevap D.",
+   "ilke": "Üç kural her karta uygulanır: geçmiş zaman, belirli zaman, evet/hayır sorusu olmaması.",
+   "veri": "D: did → geçmiş; on your last birthday → belirli zaman; What → evet/hayır sorusu değil.",
+   "sonuc": "Bütün kurallara uyan kart D'dir.",
    "celdiriciler": {
-    "A": "1988–1992 arası.",
-    "B": "Hesap hatası.",
-    "C": "1967–1988 arası."
+    "A": "Geniş zamanda bir alışkanlık sorar; kural geçmişi ister.",
+    "B": "Geçmişi ve zamanı uygundur ama evet/hayır ile yanıtlanır.",
+    "C": "Geçmişi sorar ama belirli bir zaman söylemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
-   "gorsel": "gorseller/T14.png",
-   "gorsel_kaynak": "kodla çizilen zaman çizelgesi",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "gorsel": "gorseller/v3_T14.png",
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "sıcak koltuk oyunu",
+   "gorsel_islev": "Kartların uyması gereken kurallar yalnız afiştedir.",
+   "cizim": {
+    "tur": "kural",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kartların uyması gereken kurallar yalnız afiştedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T15",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -509,20 +551,21 @@
    "veri": "Grafik (Pazartesi, geçen hafta sonu): cinema 6, park 9, museum 4, grandparents' house 5 · toplam 24 öğrenci.",
    "sonuc": "Pazartesi sorulan ve geçen hafta sonundaki yerleri gösteren soru 'Where were you last weekend?' Cevap B.",
    "celdiriciler": {
-    "A": "Şu anki yeri sorar; hepsi sınıftadır.",
-    "C": "Alışkanlık sorar; grafik geçen hafta sonuna aittir.",
-    "D": "Gelecek planı sorar; grafik geçmişi gösterir."
+    "A": "Pazartesi herkes sınıftayken şu anki yeri soran soruyu seçer.",
+    "C": "Grafik tek bir hafta sonunu gösterirken alışkanlık sorusu seçer.",
+    "D": "Geçen hafta sonuna ait grafiği gelecek planı sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/T15.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T16",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -543,20 +586,21 @@
    "veri": "Kart: Türkan Saylan · Born 1935, İstanbul · Job: doctor · Famous for: helping leprosy patients and girls' education · Died: 2009.",
    "sonuc": "Meslek sorusu geçmiş zamanda: 'What was her job?' Cevap C.",
    "celdiriciler": {
-    "A": "Cevap 2009 olurdu.",
-    "B": "Cevap İstanbul olurdu.",
-    "D": "Kişi 2009'da öldü; şimdiki zaman uygun değildir."
+    "A": "Yanıtı 2009 olan soruyu meslek sorusu sanır.",
+    "B": "Yanıtı İstanbul olan yer sorusunu seçer.",
+    "D": "2009'da ölen birinin mesleğini şimdiki durumla sorar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": "gorseller/T16.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T17",
    "tip": "Uzun şıklı · diyalog",
    "kalip": "Uzun şıklı · diyalog",
@@ -567,30 +611,31 @@
    "kok_tipi": "olumlu",
    "kok": "A sports magazine reporter is talking to a young athlete after a race.\n\n**Reporter:** When did you win your first medal?\n**Athlete:** ______\n\n**Which answer gives a definite time in the past?**",
    "secenekler": [
-    "I won it a long time ago, I think.",
-    "I usually win medals in summer.",
-    "I'm going to win another medal soon.",
+    "I won it a long time ago, but I don't remember the day.",
+    "I usually win my medals in summer, because I run better then.",
+    "I'm going to win another medal at the next championship.",
     "I won it on 12 July 2019, at the European Championship."
    ],
    "cevap": "D",
    "ilke": "Belirli zaman: tam tarih.",
-   "veri": "12 July 2019.",
-   "sonuc": "İlk seçenek. Cevap D.",
+   "veri": "'On 12 July 2019' gün, ay ve yılı söyler; öteki yanıtlarda kesin bir geçmiş zaman yoktur.",
+   "sonuc": "Kesin bir tarih veren tek yanıt D'dir.",
    "celdiriciler": {
-    "A": "Belirli zaman yok.",
-    "B": "Rutin; belirli zaman yok.",
-    "C": "Gelecek."
+    "A": "'A long time ago' ifadesinin kesin bir tarih olmadığını görmez.",
+    "B": "'Usually' ile bir alışkanlık anlatır; belirli zaman vermez.",
+    "C": "Gelecekte kazanmayı istediği madalyayı anlatır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T18",
    "tip": "Bağlam · olumsuz kök",
    "kalip": "Bağlam · olumsuz kök",
@@ -608,87 +653,97 @@
    ],
    "cevap": "A",
    "ilke": "'How often' sıklık ister.",
-   "veri": "Last summer belirli geçmiş zaman.",
+   "veri": "'How often' sıklık sorar: once a year, every summer gibi bir yanıt ister; 'Last summer' tek bir zamandır.",
    "sonuc": "How often…? Cevap A.",
    "celdiriciler": {
-    "B": "Cevaplanır.",
-    "C": "Cevaplanır.",
-    "D": "Cevaplanır."
+    "B": "'When' ile sorulan kamp zamanına 'Last summer' yanıtı uyar.",
+    "C": "Kuzenlerini ziyaret zamanı 'Last summer' ile yanıtlanabilir.",
+    "D": "Son tatilin zamanı 'Last summer' ile yanıtlanabilir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T19",
-   "tip": "Görselli · zaman çizelgesi",
+   "tip": "Görselli · geciken uçak",
    "kalip": "Görselli · zaman çizelgesi",
    "beceri": "hesap",
    "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "ekran",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The science club has a timeline about the astronomer Dr Kemal Er on its notice board. Elif asks: <i>\"How old was he when he won the Science Prize?\"</i>\n\n**What is the answer, according to the timeline?**",
+   "kok": "Ece and her father flew from Van to İzmir last Friday. The flight usually takes two hours. In the evening, her grandma asks on the phone, \"What time did you arrive?\"\n\n**What does Ece say, according to the airport screen?**",
    "secenekler": [
-    "He was thirty-eight.",
-    "He was forty-seven.",
-    "He was sixty-nine.",
-    "He was twenty-two."
+    "We arrived at five o'clock.",
+    "We arrived at six o'clock.",
+    "We arrived at seven o'clock.",
+    "We arrived at eight o'clock."
    ],
    "cevap": "C",
-   "ilke": "Ödül yılından doğum yılı çıkarılarak yaş bulunur; diğer olayların yılları çeldirici olarak kullanılır.",
-   "veri": "1948 Sivas'ta doğdu; 1970 üniversiteyi bitirdi; 1986 kuyruklu yıldız keşfetti; 2017 Bilim Ödülü.",
-   "sonuc": "2017 − 1948 = 69. Cevap C.",
+   "ilke": "Kalkış saati değişince varış saati de aynı süre kadar değişir.",
+   "veri": "Ekran: old time 16.00, new time 17.00. Uçuş süresi iki saat: 17.00 + 2 = 19.00.",
+   "sonuc": "19.00, yani seven o'clock.",
    "celdiriciler": {
-    "A": "38, kuyruklu yıldızı keşfettiği yaştır.",
-    "B": "47, üniversiteden ödüle kadar geçen yıldır.",
-    "D": "22, üniversiteyi bitirdiği yaştır."
+    "A": "Uçağın kalktığı yeni saati varış saati sanır.",
+    "B": "İki saati eski kalkış saatine ekler; bir saatlik gecikmeyi unutur.",
+    "D": "Uçuş süresini iki yerine üç saat sayar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
-   "gorsel": "gorseller/T19.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_SI1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "gorsel": "gorseller/v3_T19.png",
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "geciken uçak",
+   "gorsel_islev": "Uçağın yeni kalkış saati yalnız havaalanı ekranındadır.",
+   "cizim": {
+    "tur": "ekran",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Uçağın yeni kalkış saati yalnız havaalanı ekranındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3SI1_T20",
-   "tip": "Bağlam · diyalog",
+   "tip": "Bağlam · ıslak ayakkabılar",
    "kalip": "Bağlam · diyalog",
    "beceri": "cevap",
    "zorluk": "orta",
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On Monday morning, Kerem and Ece meet at the school gate.\n\n**Kerem:** What did you do last weekend?\n**Ece:** ______\n\n**Which answer is the most suitable?**",
+   "kok": "Oya sees Can in front of the school early in the morning.\n\n<i>Oya: Can, your shoes are very wet! What happened?\nCan: ______\nOya: Oh no! Did you catch her?\nCan: Yes. She was under a car, and she was wet, too.</i>\n\n**Which sentence completes the conversation?**",
    "secenekler": [
-    "I visit my grandparents every weekend.",
-    "I visited my grandparents in Bursa.",
-    "I'm visiting my grandparents.",
-    "Yes, I did."
+    "I always feed my cat before school.",
+    "I ran after my cat in the rain this morning.",
+    "I'm going to look for my cat after school.",
+    "I took my cat to the vet last week."
    ],
    "cevap": "B",
-   "ilke": "Geçmiş soruya geçmiş zamanla cevap.",
-   "veri": "last weekend.",
-   "sonuc": "I visited… Cevap B.",
+   "ilke": "Boşluk hem önceki soruyu yanıtlamalı hem de sonraki 'Did you catch her?' sorusuna neden olmalıdır.",
+   "veri": "Wet shoes → rain; catch her → ran after my cat; 'this morning' olayın zamanıdır.",
+   "sonuc": "Zinciri tamamlayan cümle B'dir.",
    "celdiriciler": {
-    "A": "Geçen hafta sonu soruluyor.",
-    "C": "Şimdiki zaman.",
-    "D": "'What' sorusu evet/hayır ile cevaplanmaz."
+    "A": "Bir alışkanlık anlatır; ayakkabıların neden ıslandığını açıklamaz.",
+    "C": "Gelecek planı söyler; kedi zaten yakalanmıştır.",
+    "D": "Geçmiş zamandır ama geçen haftaki olay bu sabahki ıslaklığı açıklamaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.SI1 Students will be able to talk about past events with definite time.",
    "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak"
+   "kaynak": "Program E7.3.SI1 · Students will be able to talk about past events with definite time. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "ıslak ayakkabılar"
   }
  ]
 }

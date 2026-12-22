@@ -26,16 +26,16 @@
     "It's on Saturday evening."
    ],
    "cevap": "B",
-   "ilke": "'Do you like…?' → beğeni yanıtı.",
-   "veri": "Sahnede konser; Ayşe soruyor.",
-   "sonuc": "Seviyor.",
+   "ilke": "'Do you like…?' sorusuna beğeni bildiren bir yanıt verilir.",
+   "veri": "Yusuf sahne önünde gitarıyla gülümsüyor; soru rock konserleriyle ilgili.",
+   "sonuc": "Beğenisini söyleyip nedenini ekleyen yanıt uygundur.",
    "celdiriciler": {
-    "A": "Konserde olduğu görülüyor; soru beğeni.",
-    "C": "Geçmiş olay; beğeni sorusuna yanıt değil.",
-    "D": "Zaman bildiriyor; soru beğeni."
+    "A": "'Do you…?' sorusunu bulunduğu yeri soran soru sanır.",
+    "C": "Beğeni sorusuna geçmişteki tek bir olayla yanıt verir.",
+    "D": "Konserin ne zaman olduğunun sorulduğunu düşünür."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "resim",
@@ -43,6 +43,11 @@
     "tarif": "Sahne önünde Ayşe ve Yusuf.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E82SP1_T01",
+    "istem": "In front of the stage of a school hall before a concert, red curtains, two loudspeakers, a drum kit in the background. A 13-year-old boy with short brown hair and a red jumper has an electric guitar on his shoulder and smiles. A 13-year-old girl with short dark hair and a green cardigan stands in front of him and asks him something. No banner, no poster. Leave the upper left and upper right corners empty for speech bubbles."
    }
   },
   {
@@ -56,32 +61,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Three classmates marked their likes (✓) and dislikes (✗) on a table for the class notice board. Then one of them says:\n\"I enjoy reading, but I can't stand video games. I don't like painting, either.\"\n\n**According to the table, who is the speaker?**",
+   "kok": "Naz and Ali want to watch a film together. First they give each film from 1 (I can't stand it) to 5 (I love it). Naz says, \"Let's not choose a film with 1 or 2 points from one of us. Then let's take the film with the highest total.\"\n\n**What will Ali say?**",
    "secenekler": [
-    "Kerem",
-    "Ali",
-    "Kerem and Ali",
-    "Zeynep"
+    "OK, let's watch The Last Train.",
+    "OK, let's watch Moon House.",
+    "OK, let's watch Funny Farm.",
+    "OK, let's watch Blue Planet."
    ],
    "cevap": "D",
-   "ilke": "Her cümle tablodaki bir hücreyle doğrulanır.",
-   "veri": "Zeynep: kitap ✓, bilgisayar ✗, boya ✗.",
-   "sonuc": "Zeynep.",
+   "ilke": "Önce 1 ve 2 puanlı filmler elenir, sonra kalanların toplamı karşılaştırılır.",
+   "veri": "The Last Train ve Moon House elenir. Funny Farm 3 + 4 = 7, Blue Planet 4 + 4 = 8.",
+   "sonuc": "En yüksek toplam Blue Planet'indir.",
    "celdiriciler": {
-    "A": "Kerem resim yapmayı seviyor.",
-    "B": "Ali bilgisayar oyunlarını seviyor.",
-    "C": "Üç koşulu yalnız bir kişi sağlıyor."
+    "A": "Naz'ın 5 puanına bakar, Ali'nin yalnız 2 verdiğini atlar.",
+    "B": "Ali'nin 5 puanına bakar, Naz'ın 1 verdiğini atlar.",
+    "C": "Düşük puan olmamasını yeterli sayar, toplamları karşılaştırmaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
     "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Adlı beğeni tablosu: Kerem (okuma, resim, futbol), Zeynep (okuma, futbol), Ali (video oyunu, futbol).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki arkadaşın puanları yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "iki arkadaşın film puanları",
+   "gorsel_islev": "İki arkadaşın puanları yalnız tablodadır."
   },
   {
    "no": 3,
@@ -119,7 +127,8 @@
     "tarif": "Başlıklı sütun grafiği: cycling 14, computer games 12, TV 8, reading 6 (40 genç).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 4,
@@ -134,7 +143,7 @@
    "kok_tipi": "olumlu",
    "kok": "In a podcast for teenagers, Kerem talks about his likes and dislikes: \"I'm crazy about basketball, so I play it every day. I don't mind doing homework, but I really hate getting up early.\"\nI. Kerem loves basketball.\nII. Kerem dislikes homework very much.\nIII. Kerem doesn't like getting up early.\n\n**Which of the statements are true according to the podcast?**",
    "secenekler": [
-    "Only I",
+    "I only",
     "I and II",
     "I and III",
     "II and III"
@@ -144,12 +153,13 @@
    "veri": "Üç ifade derecelendirilir.",
    "sonuc": "I ve III.",
    "celdiriciler": {
-    "A": "III de doğru.",
-    "B": "'don't mind' çok sevmemek değil; nötr.",
-    "D": "II yanlış, I doğru."
+    "A": "'Really hate' ifadesinin 'doesn't like' anlamını da kapsadığını görmez.",
+    "B": "'I don't mind' sözünü sevmemek sanır; bu söz 'fark etmez' demektir.",
+    "D": "'Crazy about' kalıbının çok sevmek olduğunu bilmez, 'don't mind'ı da ters anlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -164,22 +174,22 @@
    "kok_tipi": "olumlu",
    "kok": "At dinner, Emre's mum puts a big bowl of salad in front of him. Emre's face shows how he feels about it.\n<i>Mum:</i> Do you want some more salad, Emre?\n\n**Considering Emre's face in the picture, what does he probably say?**",
    "secenekler": [
-    "No, thanks. I don't like vegetables much.",
-    "Yes, please! Salad is my favourite.",
-    "I'm eating pizza now.",
-    "Salad is at the market."
+    "No, thanks. I'm not keen on vegetables.",
+    "Yes, please. I'm crazy about vegetables.",
+    "No, thanks. I've already eaten all of it.",
+    "Yes, please. I'd rather have more of it."
    ],
    "cevap": "A",
-   "ilke": "Yüz ifadesi + kibar ret.",
-   "veri": "Emre'nin önünde salata, yüzü asık.",
-   "sonuc": "Beğenmediğini söyler.",
+   "ilke": "Yanıt, resimdeki yüz ifadesine ve ikram sorusuna birlikte uymalıdır.",
+   "veri": "Kâse dolu, çatal temiz, Emre'nin yüzü asık.",
+   "sonuc": "Sebze sevmediğini söyleyen kibar ret uygundur.",
    "celdiriciler": {
-    "B": "Yüz ifadesi hoşnutsuz.",
-    "C": "Tabakta salata var.",
-    "D": "İlgisiz."
+    "B": "Annesinin ikramına kibarca 'evet' der, yüzündeki isteksizliği okumaz.",
+    "C": "Kibar reddi bulur, salata kâsesinin hâlâ dolu olduğunu görmez.",
+    "D": "'I'd rather' kalıbını görünce tercih bildirdiğini düşünür; tercih ettiği şey salata değildir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "resim",
@@ -187,6 +197,11 @@
     "tarif": "Mutfakta salata önünde hoşnutsuz Emre ve annesi.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
+   },
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING8_E82SP1_T05",
+    "istem": "A family kitchen at dinner time. A 13-year-old boy with short dark hair and a green striped T-shirt sits at the table and looks at a big bowl of green salad with a displeased face, his fork still clean. His mother stands next to him and offers him a salad spoon. No pizza and no other food on the table. Leave the upper left and upper right corners empty."
    }
   },
   {
@@ -217,7 +232,8 @@
     "C": "Neden var; tercih açıkça yok."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 2,
+   "duzeltme": "birak"
   },
   {
    "no": 7,
@@ -226,36 +242,32 @@
    "ogrenme_ciktisi": "E8.2.SP1 Students will be able to express what they prefer, like and dislike.",
    "beceri": "beğeniyi görselle eşleme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On a snowy day, Ali and Defne are talking about the winter holiday.\n<i>Ali:</i> What do you like doing in winter, Defne?\n<i>Defne:</i> I enjoy outdoor activities. I love making snowmen with my little brother.\n\n**Which of the pictures A–D shows Defne's favourite activity?**",
+   "kok": "Ayşe can't stand horror films, but she makes a mistake when she talks about them in English.\nEmre: There's a horror film on Friday. How do you feel about horror films?\nAyşe: I don't mind horror films.\n\n**What will Emre probably think after Ayşe's answer?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Ayşe doesn't want to see a horror film.",
+    "It is OK for Ayşe to watch a horror film.",
+    "Ayşe loves horror films more than others.",
+    "Ayşe has never watched any horror films."
    ],
    "cevap": "B",
-   "ilke": "'making snowmen' → kardan adam.",
-   "veri": "Yanıt kardan adamı anlatıyor.",
-   "sonuc": "B.",
+   "ilke": "'I don't mind' sevmemek değil, 'benim için sorun değil' demektir.",
+   "veri": "Emre yalnız söylenen cümleyi duyuyor: 'I don't mind horror films.'",
+   "sonuc": "Emre, Ayşe'nin korku filmi izleyebileceğini düşünür.",
    "celdiriciler": {
-    "A": "Kitap okumak; dış mekân değil.",
-    "C": "Yaz aktivitesi.",
-    "D": "Kapalı mekân, bilgisayar."
+    "A": "Ayşe'nin söylemek istediğine bakar; söylediği cümlenin anlamına bakmaz.",
+    "C": "'Don't mind' sözünü güçlü bir beğeni diye anlar.",
+    "D": "Olumsuz fiili film izlememiş olmakla karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/07.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: okuma, kardan adam, yüzme, bilgisayar.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "'don't mind' yanlış anlaması"
   },
   {
    "no": 8,
@@ -272,20 +284,20 @@
    "secenekler": [
     "Both girls love going to the shopping mall.",
     "Zeynep prefers watching films at home.",
-    "Elif would rather stay at home than go to the shopping mall.",
-    "Elif enjoys crowded places."
+    "Elif would rather stay at home on Saturday.",
+    "Elif enjoys being in crowded places."
    ],
    "cevap": "C",
-   "ilke": "'I'd rather…' ve 'can't stand' ifadeleri tercih/beğenmeme bildirir.",
-   "veri": "Elif: kalabalığa dayanamıyor, evde film tercih ediyor.",
-   "sonuc": "Elif evde kalmayı tercih ediyor.",
+   "ilke": "'I'd rather' tercih, 'can't stand' güçlü beğenmeme bildirir.",
+   "veri": "Elif: kalabalık yerlere dayanamıyor, evde kalıp film izlemeyi tercih ediyor.",
+   "sonuc": "Elif evde kalmayı alışveriş merkezine tercih ediyor.",
    "celdiriciler": {
-    "A": "Elif AVM'den hoşlanmıyor.",
-    "B": "Ev tercihi Elif'in.",
-    "D": "'I can't stand crowded places' diyor."
+    "A": "Zeynep'in 'I love shopping' sözünü iki kıza birden yükler.",
+    "B": "Evde film izleme tercihini yazan kişiyi karıştırır.",
+    "D": "'Can't stand' kalıbını sevmek diye anlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "ekran",
@@ -293,7 +305,8 @@
     "tarif": "Zeynep–Elif telefon sohbeti: AVM önerisi; Elif kalabalığı sevmiyor, evde film izlemeyi tercih ediyor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -314,16 +327,16 @@
     "Twice a week, after school."
    ],
    "cevap": "D",
-   "ilke": "'Which do you prefer…?' tercih yanıtı ister; sıklık değil.",
-   "veri": "Soru: 'Which do you prefer, football or basketball?'",
-   "sonuc": "Sıklık yanıtı uygun değil.",
+   "ilke": "'Which do you prefer…?' sorusu bir seçim ister.",
+   "veri": "Seçenekler futbol ve basketbol; D yanıtı ne kadar sık yapıldığını söylüyor.",
+   "sonuc": "Sıklık bildiren D yanıtı bu mesaja uygun değildir.",
    "celdiriciler": {
-    "A": "Tercih; uygun.",
-    "B": "Tercih + neden; uygun.",
-    "C": "Tercih; uygun."
+    "A": "Tercihi ve nedenini söyleyen yanıtı eksik sanır.",
+    "B": "Tam cümle kurmayan tercihi yanlış sayar.",
+    "C": "'I like both' ifadesini soruya yanıt vermemek sanır; ardından tercih geliyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/09.png",
    "cizim": {
     "tur": "ekran",
@@ -331,7 +344,8 @@
     "tarif": "Can'ın Kerem'e mesajı: futbol mu basketbol mu tercih sorusu; yanıt boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -369,7 +383,8 @@
     "tarif": "Sınıfta Kerem ve Yusuf, masada gazoz ve meyve suyu; Kerem'in iki balonu boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 11,
@@ -384,22 +399,22 @@
    "kok_tipi": "olumlu",
    "kok": "For a class survey, Elif numbered four activities from 1 to 4 to show how she feels about them.\n\n**According to Elif's survey card, which sentence does she say?**",
    "secenekler": [
-    "I love ironing clothes, and I like painting.",
-    "I don't mind sweeping the floor, but I hate ironing clothes.",
-    "I hate sweeping the floor.",
-    "I like playing the guitar more than painting."
+    "I love ironing clothes, but I don't mind painting.",
+    "I don't mind sweeping the floor, but I hate ironing.",
+    "I hate sweeping the floor, but I like ironing clothes.",
+    "I like the guitar more than painting pictures."
    ],
    "cevap": "B",
    "ilke": "Her sayı bir beğeni derecesidir.",
    "veri": "boya 1, gitar 2, süpürge 3, ütü 4.",
    "sonuc": "Süpürme don't mind, ütü hate.",
    "celdiriciler": {
-    "A": "Ütü 'hate'.",
-    "C": "Yer süpürme 'don't mind'.",
-    "D": "Gitar 'like', resim 'love'; ters."
+    "A": "1 ile 4 numaralı kartların sırasını ters okur.",
+    "C": "'Don't mind' ile 'hate' derecelerini karıştırır.",
+    "D": "'Like' derecesini 'love' derecesinden güçlü sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/11.png",
    "cizim": {
     "tur": "şema",
@@ -407,7 +422,8 @@
     "tarif": "Elif'in anket kartı: 1 love resim, 2 like gitar, 3 don't mind süpürme, 4 hate ütü.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -422,22 +438,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ece's family is going to the beach, and Ece invites her grandma in the family chat. The weather card is on the same screen.\n\n**Why doesn't Grandma want to go, according to the chat?**",
    "secenekler": [
-    "Because she can't swim.",
-    "Because she is very busy.",
-    "Because she doesn't like hot weather.",
-    "Because she prefers the mountains."
+    "She doesn't like the sea.",
+    "She is ill in bed at home.",
+    "She doesn't like hot weather.",
+    "She has to do housework."
    ],
    "cevap": "C",
-   "ilke": "'can't stand' = hiç sevmemek.",
-   "veri": "Sahilde şemsiye altında nine.",
-   "sonuc": "Sıcağı sevmiyor.",
+   "ilke": "'I can't stand' kalıbından sonra gelen şey hiç sevilmeyen şeydir.",
+   "veri": "'I can't stand hot weather' ve hava kartındaki 37 °C birbirini tamamlar.",
+   "sonuc": "Büyükanne sıcak havayı sevmediği için gitmek istemiyor.",
    "celdiriciler": {
-    "A": "Yüzme söylenmiyor.",
-    "B": "Meşguliyet geçmiyor.",
-    "D": "Dağdan söz edilmiyor."
+    "A": "Plaja gitmek istememesini denizi sevmemesiyle açıklar.",
+    "B": "Evde kalmasını hastalığa bağlar; sohbette hastalık geçmiyor.",
+    "D": "Büyükannenin işi olduğunu varsayar; tek neden sıcak havadır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/12.png",
    "cizim": {
     "tur": "ekran",
@@ -445,7 +461,8 @@
     "tarif": "Aile grubu sohbeti: Ece nineyi plaja çağırıyor, nine sıcağa dayanamadığını söylüyor; yanında 37 °C hava kartı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 13,
@@ -454,36 +471,39 @@
    "ogrenme_ciktisi": "E8.2.SP1 Students will be able to express what they prefer, like and dislike.",
    "beceri": "tercih karşılaştırma",
    "zorluk": "zor",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Yusuf asked his classmates about their favourite free-time activity and drew a graph of the results for his presentation.\n\n**Which of the following is NOT correct according to Yusuf's graph?**",
+   "kok": "Selin talks about her favourite activities on a video blog. This morning she looks out of the window and at the weather card on her phone.\n\n**What does Selin say this morning?**",
    "secenekler": [
-    "Football is more popular than chess.",
-    "Reading is more popular than music.",
-    "Fewer students prefer reading than music.",
-    "Twice as many students chose football as chess."
+    "I'd rather stay at home than go out.",
+    "I'd rather go skiing than stay at home.",
+    "I'd rather go swimming than ride my bike.",
+    "I'd rather ride my bike than go skiing."
    ],
    "cevap": "B",
-   "ilke": "İki karşılaştırma ayrı ayrı yapılır.",
-   "veri": "football 16, chess 8; music 14, reading 10.",
-   "sonuc": "Kitap 10 < müzik 14.",
+   "ilke": "Tercih koşula bağlıdır; önce mevsim ve hava belirlenir, sonra o koşula uyan cümle bulunur.",
+   "veri": "Hava kartı: ocak, kar yağışlı. Selin: kışın evde kalır, ama kar yağarsa kayağa gider.",
+   "sonuc": "Bugün kar yağdığı için kayağı tercih eder.",
    "celdiriciler": {
-    "A": "Futbol 16, satranç 8.",
-    "C": "Kitap 10, müzik 14.",
-    "D": "16 = 2 × 8."
+    "A": "'In winter' cümlesini okur, 'but if it snows' koşulunu atlar.",
+    "C": "Yaz tercihini kış gününe uygular.",
+    "D": "Bisikletin yalnız yaz karşılaştırmasında geçtiğini görmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/13.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T13.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı sütun grafiği: football 16, chess 8, music 14, reading 10.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Selin'in koşulları ve günün havası yalnız kartlardadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "hava durumuna göre değişen tercih",
+   "gorsel_islev": "Selin'in koşulları ve günün havası yalnız kartlardadır."
   },
   {
    "no": 14,
@@ -491,37 +511,40 @@
    "tip": "Konuşma balonu",
    "ogrenme_ciktisi": "E8.2.SP1 Students will be able to express what they prefer, like and dislike.",
    "beceri": "tercih bildirme",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the park, Ali is telling a new friend how he gets to school, and he is standing next to his bike.\n\n**Which sentence completes Ali's speech bubble?**",
+   "kok": "Ali is at a small restaurant with his aunt. He tells her, \"I'd rather have something hot today. I'm not keen on meat, and I can't stand onions.\" Then they look at the menu together.\n\n**What does Ali order?**",
    "secenekler": [
-    "I hate bikes. They are boring.",
-    "I'd rather take the bus to school.",
-    "I always walk to school.",
-    "I prefer cycling to walking. It's much faster."
+    "I'd like the cheese sandwich, please.",
+    "I'd like the village soup, please.",
+    "I'd like the chicken and rice, please.",
+    "I'd like the spinach pie, please."
    ],
    "cevap": "D",
-   "ilke": "Görsel tercih edilen etkinliği gösterir.",
-   "veri": "Ali bisikletinin yanında el sallıyor.",
-   "sonuc": "Bisikleti tercih ediyor.",
+   "ilke": "Ali'nin üç koşulu (sıcak, etsiz, soğansız) menüdeki her yemeğe uygulanır.",
+   "veri": "Spinach pie: hot; spinach, cheese, eggs. Et ve soğan yok.",
+   "sonuc": "Üç koşula da uyan yemek ıspanaklı börektir.",
    "celdiriciler": {
-    "A": "Bisikletle mutlu görünüyor.",
-    "B": "Bisikletiyle gelmiş, mutlu.",
-    "C": "Bisikletiyle geliyor."
+    "A": "Et ve soğan koşuluna bakar, sandviçin soğuk olduğunu atlar.",
+    "B": "Sıcak ve etsiz olmasına bakar, içindeki soğanı görmez.",
+    "C": "Sıcak ve soğansız olmasına bakar, tavuğun et olduğunu düşünmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/14.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T14.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Parkta bisikletli Ali.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yemeklerin içindekiler yalnız menüdedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "lokantada sipariş",
+   "gorsel_islev": "Yemeklerin içindekiler yalnız menüdedir."
   },
   {
    "no": 15,
@@ -539,19 +562,20 @@
     "Zeynep likes animals a lot.",
     "Zeynep is afraid of animals.",
     "Zeynep doesn't mind animals.",
-    "Zeynep can't stand animals."
+    "Zeynep works with animals."
    ],
    "cevap": "A",
-   "ilke": "'be fond of' = çok sevmek.",
-   "veri": "Kediyle saatler geçiriyor.",
-   "sonuc": "Çok seviyor.",
+   "ilke": "Kalıbın anlamı, ardından gelen örnek cümleyle doğrulanır.",
+   "veri": "'She spends hours with her cat' güçlü bir sevgi gösterir.",
+   "sonuc": "'Be fond of' ile 'like a lot' yakın anlamlıdır.",
    "celdiriciler": {
-    "B": "Korku; anlam farklı.",
-    "C": "Nötr; 'fond of' güçlü beğeni.",
-    "D": "Zıt anlam."
+    "B": "'Fond of' ile 'afraid of' kalıplarını edata bakarak karıştırır.",
+    "C": "Güçlü beğeniyi 'fark etmez' düzeyine indirir.",
+    "D": "Kedisiyle saatler geçirmesini bir iş gibi yorumlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -572,16 +596,17 @@
     "How do you feel about horror films? – I hate them. They scare me."
    ],
    "cevap": "C",
-   "ilke": "'…or…?' tercih sorusuna 'Yes/No' verilmez.",
-   "veri": "Dört çift.",
-   "sonuc": "'or' sorusu seçim ister.",
+   "ilke": "İki seçenekli ('… or …') tercih sorusuna 'Yes / No' ile yanıt verilmez.",
+   "veri": "C'de soru paten ile kayak arasında seçim istiyor; yanıt seçim yapmıyor.",
+   "sonuc": "Uygun yanıt 'I'd rather go skiing.' gibi bir seçim olmalıydı.",
    "celdiriciler": {
-    "A": "Uygun.",
-    "B": "Uygun.",
-    "D": "Uygun."
+    "A": "'I'm into' kalıbının beğeni bildirdiğini bilmez.",
+    "B": "'Not really' yanıtını dil bilgisi hatası sanır.",
+    "D": "Duygu sorusuna 'I hate them' denemeyeceğini düşünür."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -589,29 +614,32 @@
    "tip": "Boşluk",
    "ogrenme_ciktisi": "E8.2.SP1 Students will be able to express what they prefer, like and dislike.",
    "beceri": "beğeni kalıbı",
-   "zorluk": "kolay",
-   "uyaran": "metin",
+   "zorluk": "orta",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can wrote a sentence about himself for his English portfolio, but two words are missing:\n\"I'm not keen ______ team sports. I prefer playing tennis ______ my brother.\"\n\n**Which pair completes Can's sentence?**",
+   "kok": "Kerem and his father are talking at breakfast. One line of the dialogue is missing.\nDad: I can get two tickets for Saturday's football match. Do you want to come?\nKerem: ______\nDad: Really? I thought you liked it! OK, I won't ask you again. I'll take your brother with me.\n\n**Which sentence completes the dialogue?**",
    "secenekler": [
-    "in – to",
-    "on – with",
-    "about – at",
-    "of – for"
+    "I'd rather go to the match on Sunday.",
+    "I'm not really keen on football matches.",
+    "I'd love to, but I have to study then.",
+    "I'm crazy about football matches, Dad."
    ],
    "cevap": "B",
-   "ilke": "'be keen on' + 'play with someone'.",
-   "veri": "İki edat.",
-   "sonuc": "on – with.",
+   "ilke": "Eksik cümle, ondan sonraki tepkiyi açıklamalıdır.",
+   "veri": "Baba: 'I thought you liked it' → Kerem beğenmediğini söylemiş; 'I won't ask you again' → bu kalıcı bir tutum.",
+   "sonuc": "Futbol maçlarını sevmediğini söyleyen cümle uygundur.",
    "celdiriciler": {
-    "A": "'keen on' kalıbı.",
-    "C": "Kalıplar yanlış.",
-    "D": "'keen on'."
+    "A": "Reddi görür, babanın 'I won't ask you again' sözüyle uyumunu denetlemez.",
+    "C": "Kibar bir ret seçer; babanın şaşırması beğeniyle ilgilidir, zamanla değil.",
+    "D": "Babanın 'I thought you liked it' sözünü Kerem'in beğenisi sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "baba ve oğul, maç bileti"
   },
   {
    "no": 18,
@@ -620,11 +648,11 @@
    "ogrenme_ciktisi": "E8.2.SP1 Students will be able to express what they prefer, like and dislike.",
    "beceri": "çıkarım",
    "zorluk": "zor",
-   "uyaran": "metin",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Selin shares a post about herself and her brother on a reading forum:\n\"I'm a real bookworm. I'd rather read a novel than watch a film, because books let me imagine everything. My brother is just the opposite: he can't sit still for more than ten minutes and loves extreme sports.\"\n\n**Which of the following can we understand from Selin's post?**",
+   "kok": "Selin shares a post about herself and her brother on a reading forum.\n\n**Which of the following can we understand from Selin's post?**",
    "secenekler": [
     "Selin and her brother have different interests.",
     "Selin hates watching films.",
@@ -632,16 +660,25 @@
     "Selin does extreme sports with her brother."
    ],
    "cevap": "A",
-   "ilke": "'just the opposite' farkı gösterir.",
-   "veri": "Selin okuma; kardeşi ekstrem spor.",
-   "sonuc": "Farklı ilgi alanları.",
+   "ilke": "'Just the opposite' sözü iki kişinin ilgilerinin farklı olduğunu bildirir.",
+   "veri": "Selin roman okumayı seviyor; kardeşi on dakika oturamıyor ve ekstrem sporları seviyor.",
+   "sonuc": "İki kardeşin ilgi alanları farklıdır.",
    "celdiriciler": {
-    "B": "Tercih bildiriyor; nefret demiyor.",
-    "C": "Tersini söylüyor.",
-    "D": "Metinde yok."
+    "B": "Kitabı filme tercih etmesini filmden nefret etmesi sanır.",
+    "C": "'Just the opposite' sözünü atlayıp kardeşini de kitapsever sayar.",
+    "D": "Kardeşinin sporunu ikisinin ortak etkinliği sanır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar",
+   "gorsel_islev": "Selin ile kardeşinin ilgileri yalnız gönderidedir.",
+   "gorsel": "gorseller/v3_T18.png",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Selin ile kardeşinin ilgileri yalnız gönderidedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 19,
@@ -656,22 +693,23 @@
    "kok_tipi": "olumlu",
    "kok": "On Friday, Defne makes a suggestion to Kerem, but Kerem doesn't like horror films.\n<i>Defne:</i> Let's go to the horror film tonight!\n\n**Which is Kerem's most polite reply?**",
    "secenekler": [
-    "No! That's a terrible idea.",
-    "Yes, sure! I love them.",
-    "I watched a film last night.",
-    "Sorry, horror films aren't my cup of tea. How about a comedy?"
+    "That's a terrible idea. Nobody likes horror films.",
+    "Sounds great! I can't wait to watch it with you.",
+    "I'm not going. Horror films aren't good for you.",
+    "Horror isn't my cup of tea. How about a comedy?"
    ],
    "cevap": "D",
-   "ilke": "Kibar ret + alternatif öneri.",
-   "veri": "Kerem korku filmi sevmiyor.",
-   "sonuc": "'not my cup of tea' + öneri.",
+   "ilke": "Kibar ret, beğenmediğini yumuşak bir kalıpla söyler ve başka öneri getirir.",
+   "veri": "'Isn't my cup of tea' = bana göre değil; 'How about…?' = yeni öneri.",
+   "sonuc": "İki öğeyi birden taşıyan yanıt D'dir.",
    "celdiriciler": {
-    "A": "Kaba.",
-    "B": "Beğenmediğine çelişir.",
-    "C": "Ret ve tercih yok."
+    "A": "Beğenmediğini söyler ama öneriyi kırıcı biçimde geri çevirir.",
+    "B": "Kibar olmak için sevmediği filmi kabul eder; durumla çelişir.",
+    "C": "Gerekçe verir, ama kibar bir kalıp ya da yeni öneri kullanmaz."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -686,22 +724,23 @@
    "kok_tipi": "olumlu",
    "kok": "The class is planning a trip, and Ayşe wants to know Emre's opinion.\n<i>Ayşe:</i> What do you think about camping, Emre?\n<i>Emre:</i> (1) ______\n<i>Ayşe:</i> Oh, why not?\n<i>Emre:</i> (2) ______\n\n**Which of the following completes the dialogue?**",
    "secenekler": [
-    "(1) I absolutely love it! (2) I hate insects, and I prefer sleeping in a comfortable bed.",
-    "(1) Honestly, I'm not a big fan of it. (2) We went camping last summer.",
-    "(1) Honestly, I'm not a big fan of it. (2) I hate insects, and I prefer sleeping in a comfortable bed.",
-    "(1) Honestly, I'm not a big fan of it. (2) Because I love nature and fresh air."
+    "(1) I'm really crazy about it. (2) I hate insects, and I prefer a comfortable bed.",
+    "(1) I'm not a big fan of it. (2) We went camping by the lake last summer.",
+    "(1) I'm not a big fan of it. (2) I hate insects, and I prefer a comfortable bed.",
+    "(1) I'm not a big fan of it. (2) I love nature, and I enjoy the fresh air."
    ],
    "cevap": "C",
    "ilke": "Her boşluk önceki ve sonraki repliğe uymalı.",
    "veri": "'why not?' olumsuz görüşü izler.",
    "sonuc": "(1) olumsuz görüş (2) neden.",
    "celdiriciler": {
-    "A": "(1) 'why not?' olumsuz yanıt bekler.",
-    "B": "(2) Neden bildirmiyor.",
-    "D": "(2) Olumlu neden; çelişir."
+    "A": "'Oh, why not?' sorusunun olumsuz bir görüşten sonra geldiğini kaçırır.",
+    "B": "İlk boşluğu doğru doldurur, ikinci boşlukta neden yerine anı seçer.",
+    "D": "Neden seçer ama bu neden olumlu olduğu için görüşle çelişir."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   }
  ]
 }
