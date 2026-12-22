@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, Zeynep ve Emre teneffüste okul bahçesinde sohbet etmektedir. Sohbetin bir bölümü aşağıdadır.",
+   "kok": "Fotoğraf, bir köy fırınının önünde çekilmiştir. Elinde tepsi olan genç, sıradaki herkese hemen bir açıklama yapmak zorundadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sohbette çiğnenen konuşma kuralını belirtiniz ve teneffüs sohbetinde uyulması gereken iki kural yazınız.",
-     "beklenen": "Emre, Zeynep'in sözünü kesip alay ediyor; kurallar: sözü kesmemek, saygılı dil, karşıdakini dinlemek, konuyu paylaşmak",
-     "puan": 6
+     "kok": "<b>Gencin sıradakilere yapacağı en çok üç cümlelik açıklamayı yazınız.</b>",
+     "beklenen": "Örnek: \"Günaydın, ilk ekmekler yandı, sizden özür dileriz. Ustam yeni hamuru yoğuruyor. Beklemek istemeyenlerin adını yazalım, ekmeklerini ayıralım.\" Açıklamada olay, özür ve bundan sonra ne olacağı bulunur. Kısmi puan: Olay 2 puan, özür 2 puan, bundan sonra ne olacağı 2 puandır; üç cümleyi aşan cevaptan 1 puan düşülür.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Günaydın, ilk ekmekler yandı, sizden özür dileriz. Ustam yeni hamuru yoğuruyor. Beklemek istemeyenlerin adını yazalım, ekmeklerini ayıralım.\" Açıklamada olay, özür ve bundan sonra ne olacağı bulunur.",
+      "kismi": "Olay 2 puan, özür 2 puan, bundan sonra ne olacağı 2 puandır; üç cümleyi aşan cevaptan 1 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sohbete sonradan katılmak isteyen birinin kullanabileceği uygun bir cümle yazınız.",
-     "beklenen": "Ör. \"Merhaba, ben de katılabilir miyim? Ben de o filmi izledim.\"",
-     "puan": 6
+     "kok": "<b>Fotoğraftaki iki kişiyi seçerek bu kişilerin durumunun gencin konuşmasını nasıl etkilemesi gerektiğini yazınız.</b>",
+     "beklenen": "Örnek: Saatine bakan yaşlı kadın ve iş giysili adam acele ettiği için konuşma kısa olmalı, bekleme süresi söylenmelidir. Uykulu çocuk için oturacak yer ya da öncelik önerilebilir. Kısmi puan: Her kişi için gözlenen durum 1 puan, konuşmaya etkisi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Saatine bakan yaşlı kadın ve iş giysili adam acele ettiği için konuşma kısa olmalı, bekleme süresi söylenmelidir. Uykulu çocuk için oturacak yer ya da öncelik önerilebilir.",
+      "kismi": "Her kişi için gözlenen durum 1 puan, konuşmaya etkisi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Söz kesme/alay; iki kural; b) Uygun katılma cümlesi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a ihlal 2, kurallar 4; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Teneffüs sohbeti dökümü kartı (Ali, Zeynep, Emre; bir kural ihlali).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_2_2_OYSS_02",
    "ogrenme_ciktisi": "T.8.2.2. Hazırlıksız konuşma yapar.",
    "hafta": "1. Tema · hazırlıksız konuşma",
    "no": 2,
-   "gorsel": "gorseller/T8_2_2_OYSS_02.png"
+   "gorsel": "gorseller/T8_2_2_OYSS_02_v2.png",
+   "gorsel_islev": "Durum ve kişilerin duyguları yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

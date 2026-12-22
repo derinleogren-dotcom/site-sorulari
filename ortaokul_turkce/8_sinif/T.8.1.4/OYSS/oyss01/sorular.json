@@ -107,40 +107,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, odasında telefonundan bir sesli kitap dinlemektedir. Dinlediği bölüm şöyledir:",
+   "kok": "Konuşma içermeyen bir animasyondan üç kare alınmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Bölüme göre \"Nine pidenin en güzel yerini neden Ali'ye verdi?\" sorusunu cevaplayınız.",
-     "beklenen": "Ali evin tekne kazıntısı (en küçük çocuğu) olduğu için",
-     "puan": 6
+     "kok": "<b>“Yaşlı kadın neden ağlamaktan vazgeçti?” sorusunu karelerdeki iki ayrıntıya dayanarak cevaplayınız.</b>",
+     "beklenen": "Kopan kolyesinin boncuklarını yanındaki genç adam ve biletçi tek tek toplamış, genç adam kolyeyi kendi ayakkabı bağına dizip ona vermiştir. (Boncukların toplanması ve ayakkabı bağının kullanılması yeterlidir.) Kısmi puan: Yalnız “Kolyesi onarıldığı için.” yazan cevap 3 puan, bir ayrıntı ekleyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kopan kolyesinin boncuklarını yanındaki genç adam ve biletçi tek tek toplamış, genç adam kolyeyi kendi ayakkabı bağına dizip ona vermiştir. (Boncukların toplanması ve ayakkabı bağının kullanılması yeterlidir.)",
+      "kismi": "Yalnız “Kolyesi onarıldığı için.” yazan cevap 3 puan, bir ayrıntı ekleyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Defne \"tekne kazıntısı\" sözünü anlamadıysa sesli kitabı dinlerken bu sorunu nasıl giderebilir? İki yol yazınız.",
-     "beklenen": "Bölümü geri sarıp yeniden dinlemek, bağlamdan tahmin etmek, sözlüğe bakmak, not alıp sonra sormak",
-     "puan": 6
+     "kok": "<b>Genç adamın hangi özelliğinin öne çıktığını, bunu gösteren davranışıyla birlikte yazınız.</b>",
+     "beklenen": "Özveri, yardımseverlik ya da çözüm üretme becerisi. Davranışı: kendi ayakkabı bağını çıkarıp boncukları ona dizmesi; ayakkabısının bağsız kalmasına aldırmaması. Kısmi puan: Özelliği doğru yazıp davranış göstermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Özveri, yardımseverlik ya da çözüm üretme becerisi. Davranışı: kendi ayakkabı bağını çıkarıp boncukları ona dizmesi; ayakkabısının bağsız kalmasına aldırmaması.",
+      "kismi": "Özelliği doğru yazıp davranış göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En küçük çocuk olduğu için; b) İki yol",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b her yol 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sesli kitap bölümünden alıntı kartı (bilinmeyen sözcük 'tekne kazıntısı' dâhil).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_1_4_OYSS_03",
    "ogrenme_ciktisi": "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
    "hafta": "1. Tema · dinlediğine yönelik sorular",
    "no": 3,
-   "gorsel": "gorseller/T8_1_4_OYSS_03.png"
+   "gorsel": "gorseller/T8_1_4_OYSS_03_v2.png",
+   "baglam_alani": "sessiz animasyon",
+   "gorsel_islev": "Olayın nedeni ve sonucu yalnız karelerden çıkarılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
