@@ -15,40 +15,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı hücreyi belirleyiniz.",
-     "beklenen": "Robotik satırının toplamı (28)",
+     "kok": "**Hatalı hücreyi, satır ve sütun toplamlarını hesaplayarak belirleyiniz.**",
+     "beklenen": "Robotik satırının toplamı hatalıdır: 9 + 18 = 27 olmalıdır, tabloda 28 yazmaktadır.",
      "puan": 4,
      "oy_no": "1.1.",
      "puanlama": {
       "tam": "1.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Robotik satırının toplamı (28)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Robotik satırının toplamı hatalıdır: 9 + 18 = 27 olmalıdır, tabloda 28 yazmaktadır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız satırları ya da yalnız sütunları denetleyip hatalı hücreyi yazamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı hücreyi düzelterek tablonun tutarlı olduğunu gösteriniz.",
-     "beklenen": "9 + 18 = 27; 27 + 34 + 27 = 88 = 41 + 47",
+     "kok": "**Düzelttiğiniz tablonun genel toplamını iki ayrı yoldan doğrulayınız.**",
+     "beklenen": "Satırlardan 27 + 34 + 27 = 88, sütunlardan 41 + 47 = 88",
      "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
       "tam": "1.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "9 + 18 = 27; 27 + 34 + 27 = 88 = 41 + 47",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («9 + 18 = 27; 27 + 34 + 27 = 88 = 41 + 47») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Satırlardan 27 + 34 + 27 = 88, sütunlardan 41 + 47 = 88",
+      "kismi": "KISMİ PUAN (1 PUAN): İki yoldan yalnız birini (27 + 34 + 27 ya da 41 + 47) yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Böyle bir tabloyu denetlemenin yolunu açıklayınız.",
-     "beklenen": "Her satır ve sütun toplamı ayrı ayrı hesaplanmalı; satır toplamlarının toplamı sütun toplamlarının toplamına eşit olmalıdır",
+     "kok": "**Koordinatörün hatasının neden genel toplama bakılarak fark edilemeyeceğini açıklayınız.**",
+     "beklenen": "Genel toplam (88) doğru yazılmıştır ve 41 + 47 ile tutarlıdır; hata yalnız Robotik satırı toplanınca görülür.",
      "puan": 3,
      "oy_no": "1.3.",
      "puanlama": {
       "tam": "1.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Her satır ve sütun toplamı ayrı ayrı hesaplanmalı; satır toplamlarının toplamı sütun toplamlarının toplamına eşit olmalıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Her satır ve sütun toplamı ayrı ayrı hesaplanmalı; satır toplamlarının toplamı sütun toplamlarının toplamına eşit olmalıdır»).",
+      "tam_cevap": "Genel toplam (88) doğru yazılmıştır ve 41 + 47 ile tutarlıdır; hata yalnız Robotik satırı toplanınca görülür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Genel toplam doğru.\" deyip satır toplamının ayrıca denetlenmesi gerektiğini yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -58,15 +58,16 @@
    "sonuc": "Robotik toplamı 27 olmalıdır.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Robotik satırının toplamı (28); b) 9 + 18 = 27; 27 + 34 + 27 = 88 = 41 + 47; c) Her satır ve sütun toplamı ayrı ayrı hesaplanmalı; satır toplamlarının toplamı sütun toplamlarının toplamına eşit olmalıdır",
+   "beklenen": "a) Robotik satırının toplamı hatalıdır: 9 + 18 = 27 olmalıdır, tabloda 28 yazmaktadır.; b) Satırlardan 27 + 34 + 27 = 88, sütunlardan 41 + 47 = 88; c) Genel toplam (88) doğru yazılmıştır ve 41 + 47 ile tutarlıdır; hata yalnız Robotik satırı toplanınca görülür.",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G66.png",
    "bilesen": "a",
    "no": 1,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K1 hatalı tabloyu düzelt · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -76,40 +77,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı hücreleri belirleyiniz.",
-     "beklenen": "Basketbol %24 ve toplam %94",
+     "kok": "**Tablodaki hatalı hücreleri belirleyiniz.**",
+     "beklenen": "Basketbolun yüzdesi (24) ve yüzdelerin toplamı (94) hatalıdır.",
      "puan": 4,
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Basketbol %24 ve toplam %94",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Basketbol %24 ve toplam %94») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Basketbolun yüzdesi (24) ve yüzdelerin toplamı (94) hatalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalı hücrelerden yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı hücreleri düzeltiniz.",
-     "beklenen": "12 ÷ 40 = %30; toplam %100",
+     "kok": "**Hatalı hücrelerin doğru değerlerini hesaplayınız.**",
+     "beklenen": "12 ÷ 40 = %30; 45 + 30 + 25 = %100",
      "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12 ÷ 40 = %30; toplam %100",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 ÷ 40 = %30; toplam %100») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "12 ÷ 40 = %30; 45 + 30 + 25 = %100",
+      "kismi": "KISMİ PUAN (1 PUAN): 12 ÷ 40 işlemini kurup %30'a ulaşamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Toplamın neden %100 olması gerektiğini açıklayınız.",
-     "beklenen": "Her öğrenci yalnız bir spor seçtiği için parçalar bütünü oluşturur",
+     "kok": "**Yüzdelerin toplamının neden 100 olması gerektiğini anketin yapılışına dayanarak açıklayınız.**",
+     "beklenen": "Her öğrenci yalnız bir spor seçtiği için üç grup birlikte 40 öğrencinin tamamını oluşturur.",
      "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Her öğrenci yalnız bir spor seçtiği için parçalar bütünü oluşturur",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Her öğrenci yalnız bir spor seçtiği için parçalar bütünü oluşturur»).",
+      "tam_cevap": "Her öğrenci yalnız bir spor seçtiği için üç grup birlikte 40 öğrencinin tamamını oluşturur.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Bütün %100'dür.\" yazıp tek seçim yapıldığını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -119,7 +120,7 @@
    "sonuc": "%30; %100.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Basketbol %24 ve toplam %94; b) 12 ÷ 40 = %30; toplam %100; c) Her öğrenci yalnız bir spor seçtiği için parçalar bütünü oluşturur",
+   "beklenen": "a) Basketbolun yüzdesi (24) ve yüzdelerin toplamı (94) hatalıdır.; b) 12 ÷ 40 = %30; 45 + 30 + 25 = %100; c) Her öğrenci yalnız bir spor seçtiği için üç grup birlikte 40 öğrencinin tamamını oluşturur.",
    "uyaran": "tablo",
    "tablo": {
     "baslik": [
@@ -153,9 +154,10 @@
    "bilesen": "c",
    "no": 2,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K1 hatalı tabloyu düzelt · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -165,40 +167,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Ozan'ın hatasını açıklayınız.",
-     "beklenen": "Dikey eksen 70'ten başlamaktadır; sütun boyları puanlarla orantılı değildir",
+     "kok": "**Ozan'ın yorumundaki hatayı grafiğin dikey eksenini kullanarak açıklayınız.**",
+     "beklenen": "Eksen 70'ten başlamaktadır. 2,5 katlık fark, puanların değil 70'in üstünde kalan sütun boylarının (5 ve 2) oranıdır.",
      "puan": 4,
      "oy_no": "3.1.",
      "puanlama": {
       "tam": "3.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Dikey eksen 70'ten başlamaktadır; sütun boyları puanlarla orantılı değildir",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Dikey eksen 70'ten başlamaktadır; sütun boyları puanlarla orantılı değildir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Eksen 70'ten başlamaktadır. 2,5 katlık fark, puanların değil 70'in üstünde kalan sütun boylarının (5 ve 2) oranıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Eksenin 70'ten başladığını yazıp bunun sütun oranını nasıl değiştirdiğini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "7-A ve 7-B'nin puanlarını ve farkını yazınız.",
-     "beklenen": "72 ve 75; fark 3",
+     "kok": "**7-A ile 7-B'nin puanlarını okuyarak farkını bulunuz.**",
+     "beklenen": "7-A 72, 7-B 75; fark 3 puandır.",
      "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "72 ve 75; fark 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («72 ve 75; fark 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "7-A 72, 7-B 75; fark 3 puandır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Puanları doğru okuyup farkı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "7-B'nin puanı 7-A'nınkinin yaklaşık kaç katıdır?",
-     "beklenen": "75 ÷ 72 ≈ 1,04",
+     "kok": "**7-B'nin puanının 7-A'nınkinin yaklaşık kaç katı olduğunu hesaplayınız.**",
+     "beklenen": "75 ÷ 72 ≈ 1,04 katıdır.",
      "puan": 3,
      "oy_no": "3.3.",
      "puanlama": {
       "tam": "3.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "75 ÷ 72 ≈ 1,04",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («75 ÷ 72 ≈ 1,04») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "75 ÷ 72 ≈ 1,04 katıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): 75 ÷ 72 bölmesini kurup sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -208,15 +210,16 @@
    "sonuc": "≈ 1,04 kat.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Dikey eksen 70'ten başlamaktadır; sütun boyları puanlarla orantılı değildir; b) 72 ve 75; fark 3; c) 75 ÷ 72 ≈ 1,04",
+   "beklenen": "a) Eksen 70'ten başlamaktadır. 2,5 katlık fark, puanların değil 70'in üstünde kalan sütun boylarının (5 ve 2) oranıdır.; b) 7-A 72, 7-B 75; fark 3 puandır.; c) 75 ÷ 72 ≈ 1,04 katıdır.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G44.png",
    "bilesen": "b",
    "no": 3,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K2 öğrenci hatası + gerekçe · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -226,40 +229,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Kerem'in hatasını açıklayınız.",
-     "beklenen": "Büyüme hızı için artış ilk değere oranlanmalıdır",
+     "kok": "**Kerem'in \"daha hızlı büyüyor\" sonucuna varırken yaptığı hatayı açıklayınız.**",
+     "beklenen": "Yalnız artış miktarlarını (50 bin ve 25 bin) karşılaştırmıştır; büyüme hızı için artış ilk değere oranlanmalıdır.",
      "puan": 4,
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Büyüme hızı için artış ilk değere oranlanmalıdır",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «Büyüme hızı için artış ilk değere oranlanmalıdır»).",
+      "tam_cevap": "Yalnız artış miktarlarını (50 bin ve 25 bin) karşılaştırmıştır; büyüme hızı için artış ilk değere oranlanmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Miktara baktığını yazıp ilk değere oranlama gereğini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki kitabevinin yüzde artışlarını bulunuz.",
+     "kok": "**İki kitabevinin yüzde artışlarını hesaplayınız.**",
      "beklenen": "Kalem: 50 ÷ 250 = %20; Defter: 25 ÷ 25 = %100",
      "puan": 3,
      "oy_no": "4.2.",
      "puanlama": {
       "tam": "4.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "Kalem: 50 ÷ 250 = %20; Defter: 25 ÷ 25 = %100",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kalem: 50 ÷ 250 = %20; Defter: 25 ÷ 25 = %100») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kitabevlerinden yalnız birinin yüzde artışını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kalem kitabevi hangi bakımdan öndedir?",
-     "beklenen": "Satış miktarında ve artış miktarında",
+     "kok": "**Kalem kitabevinin hangi iki bakımdan önde olduğunu grafikteki sayılarla gösteriniz.**",
+     "beklenen": "2026 satışında (300 bin > 50 bin) ve artış miktarında (50 bin > 25 bin) öndedir.",
      "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
       "tam": "4.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Satış miktarında ve artış miktarında",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Satış miktarında ve artış miktarında») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "2026 satışında (300 bin > 50 bin) ve artış miktarında (50 bin > 25 bin) öndedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Bu iki bakımdan yalnız birini sayılarla gösteren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -269,15 +272,16 @@
    "sonuc": "%20; %100.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Büyüme hızı için artış ilk değere oranlanmalıdır; b) Kalem: 50 ÷ 250 = %20; Defter: 25 ÷ 25 = %100; c) Satış miktarında ve artış miktarında",
+   "beklenen": "a) Yalnız artış miktarlarını (50 bin ve 25 bin) karşılaştırmıştır; büyüme hızı için artış ilk değere oranlanmalıdır.; b) Kalem: 50 ÷ 250 = %20; Defter: 25 ÷ 25 = %100; c) 2026 satışında (300 bin > 50 bin) ve artış miktarında (50 bin > 25 bin) öndedir.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G144.png",
    "bilesen": "c",
    "no": 4,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K2 öğrenci hatası + gerekçe · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -287,40 +291,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Burak'ın hatasını açıklayınız.",
-     "beklenen": "Fiyat 150 TL'den 160 TL'ye artmıştır; dikey eksen 0'dan başladığı için küçük artış düz görünür",
+     "kok": "**Burak'ın yorumundaki hatayı açıklayınız.**",
+     "beklenen": "Fiyat 150 TL'den 160 TL'ye çıkmıştır. Eksen 0'dan 200'e gittiği için 10 TL'lik artış küçük görünür.",
      "puan": 4,
      "oy_no": "5.1.",
      "puanlama": {
       "tam": "5.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Fiyat 150 TL'den 160 TL'ye artmıştır; dikey eksen 0'dan başladığı için küçük artış düz görünür",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Fiyat 150 TL'den 160 TL'ye artmıştır; dikey eksen 0'dan başladığı için küçük artış düz görünür») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Fiyat 150 TL'den 160 TL'ye çıkmıştır. Eksen 0'dan 200'e gittiği için 10 TL'lik artış küçük görünür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Fiyatın arttığını yazıp düz görünmenin eksenle ilgisini kurmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Fiyat kaç TL artmıştır?",
-     "beklenen": "160 − 150 = 10 TL",
+     "kok": "**Fiyatın yaklaşık yüzde kaç arttığını hesaplayınız.**",
+     "beklenen": "160 − 150 = 10 TL; 10 ÷ 150 ≈ %7",
      "puan": 3,
      "oy_no": "5.2.",
      "puanlama": {
       "tam": "5.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "160 − 150 = 10 TL",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («160 − 150 = 10 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "160 − 150 = 10 TL; 10 ÷ 150 ≈ %7",
+      "kismi": "KISMİ PUAN (1 PUAN): Artışı 10 TL bulup 150'ye bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Artış yaklaşık yüzde kaçtır?",
-     "beklenen": "10 ÷ 150 ≈ %7",
+     "kok": "**Sinemanın bu grafiği seçmesinin izleyicide nasıl bir izlenim bırakacağını yazınız.**",
+     "beklenen": "Fiyatın neredeyse değişmediği izlenimini bırakır; ocaktan mayısa artış fark edilmeyebilir.",
      "puan": 3,
      "oy_no": "5.3.",
      "puanlama": {
       "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10 ÷ 150 ≈ %7",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10 ÷ 150 ≈ %7») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Fiyatın neredeyse değişmediği izlenimini bırakır; ocaktan mayısa artış fark edilmeyebilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanıltır.\" yazıp hangi izlenimi bıraktığını söylemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -330,58 +334,59 @@
    "sonuc": "10 TL; ≈ %7.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Fiyat 150 TL'den 160 TL'ye artmıştır; dikey eksen 0'dan başladığı için küçük artış düz görünür; b) 160 − 150 = 10 TL; c) 10 ÷ 150 ≈ %7",
+   "beklenen": "a) Fiyat 150 TL'den 160 TL'ye çıkmıştır. Eksen 0'dan 200'e gittiği için 10 TL'lik artış küçük görünür.; b) 160 − 150 = 10 TL; 10 ÷ 150 ≈ %7; c) Fiyatın neredeyse değişmediği izlenimini bırakır; ocaktan mayısa artış fark edilmeyebilir.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G88.png",
    "bilesen": "a",
    "no": 5,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · kolay · K2 öğrenci hatası + gerekçe · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
    "oyss_kalip": "K3 metinden tabloya aktarma",
    "zorluk": "kolay",
-   "kok": "Bir haberde şu yazmaktadır: \"200 kişiye soruldu; 90 kişi evet, 70 kişi hayır, 40 kişi kararsız dedi. Çoğunluk evet dedi!\"",
+   "kok": "Bir haberde \"200 kişiye soruldu; 90 kişi evet, 70 kişi hayır, 40 kişi kararsız dedi. Çoğunluk evet dedi!\" yazmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Verileri sayı ve yüzde sütunlu bir tabloya yazınız.",
+     "kok": "**Haberdeki verileri sayı ve yüzde sütunlu bir tabloya yazınız.**",
      "beklenen": "Evet 90 (%45), hayır 70 (%35), kararsız 40 (%20)",
      "puan": 4,
      "oy_no": "6.1.",
      "puanlama": {
       "tam": "6.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Evet 90 (%45), hayır 70 (%35), kararsız 40 (%20)",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Evet 90 (%45), hayır 70 (%35), kararsız 40 (%20)») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Sayıları tabloya doğru yazıp yüzdelerden en çok birini bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yüzdelerin toplamını kontrol ediniz.",
-     "beklenen": "45 + 35 + 20 = 100",
+     "kok": "**\"Çoğunluk evet dedi!\" ifadesinin doğru olup olmadığını gerekçesiyle değerlendiriniz.**",
+     "beklenen": "Doğru değildir. Çoğunluk için 100'den çok kişi gerekir; evet diyenler 90 kişi, yani %45'tir.",
      "puan": 3,
      "oy_no": "6.2.",
      "puanlama": {
       "tam": "6.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "45 + 35 + 20 = 100",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («45 + 35 + 20 = 100») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Doğru değildir. Çoğunluk için 100'den çok kişi gerekir; evet diyenler 90 kişi, yani %45'tir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış\" deyip 90 kişiyi 200'ün yarısıyla karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Çoğunluk evet dedi\" ifadesi doğru mudur? Açıklayınız.",
-     "beklenen": "Hayır; %45 yarıdan azdır, yalnız en çok seçilen yanıttır",
+     "kok": "**Haber için veriye uygun yeni bir başlık yazınız.**",
+     "beklenen": "Örneğin \"En çok 'evet' cevabı verildi, ama oran yarının altında: %45\"",
      "puan": 3,
      "oy_no": "6.3.",
      "puanlama": {
       "tam": "6.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır; %45 yarıdan azdır, yalnız en çok seçilen yanıttır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Örneğin \"En çok 'evet' cevabı verildi, ama oran yarının altında: %45\"",
+      "kismi": "KISMİ PUAN (1 PUAN): En çok \"evet\" dendiğini yazıp oranı ya da yarının altında kaldığını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -391,14 +396,15 @@
    "sonuc": "Hayır.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Evet 90 (%45), hayır 70 (%35), kararsız 40 (%20); b) 45 + 35 + 20 = 100; c) Hayır; %45 yarıdan azdır, yalnız en çok seçilen yanıttır",
+   "beklenen": "a) Evet 90 (%45), hayır 70 (%35), kararsız 40 (%20); b) Doğru değildir. Çoğunluk için 100'den çok kişi gerekir; evet diyenler 90 kişi, yani %45'tir.; c) Örneğin \"En çok 'evet' cevabı verildi, ama oran yarının altında: %45\"",
    "uyaran": "metin",
    "bilesen": "a",
    "no": 6,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · kolay · K3 metinden tabloya aktarma · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -408,40 +414,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Gölbaşı'nın verilerini sıcaklık–gün sayısı tablosuna yazınız.",
-     "beklenen": "24: 1; 25: 2; 26: 4; 27: 2; 28: 1",
+     "kok": "**Gölbaşı'nın verilerini sıcaklık–gün sayısı tablosuna yazınız.**",
+     "beklenen": "24 °C: 1, 25 °C: 2, 26 °C: 4, 27 °C: 2, 28 °C: 1 gün",
      "puan": 4,
      "oy_no": "7.1.",
      "puanlama": {
       "tam": "7.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "24: 1; 25: 2; 26: 4; 27: 2; 28: 1",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («24: 1; 25: 2; 26: 4; 27: 2; 28: 1») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "24 °C: 1, 25 °C: 2, 26 °C: 4, 27 °C: 2, 28 °C: 1 gün",
+      "kismi": "KISMİ PUAN (2 PUAN): Beş sıcaklıktan en az üçünün gün sayısını doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Gölbaşı'nın ortalama sıcaklığını bulunuz.",
-     "beklenen": "260 ÷ 10 = 26 °C",
+     "kok": "**İki ilçenin ortalama sıcaklıklarını hesaplayınız.**",
+     "beklenen": "Gölbaşı 260 ÷ 10 = 26 °C, Ovacık 280 ÷ 10 = 28 °C",
      "puan": 3,
      "oy_no": "7.2.",
      "puanlama": {
       "tam": "7.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "260 ÷ 10 = 26 °C",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («260 ÷ 10 = 26 °C») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Gölbaşı 260 ÷ 10 = 26 °C, Ovacık 280 ÷ 10 = 28 °C",
+      "kismi": "KISMİ PUAN (1 PUAN): İlçelerden yalnız birinin ortalamasını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ovacık'ın ortalamasını bulup Gölbaşı ile karşılaştırınız.",
-     "beklenen": "280 ÷ 10 = 28 °C; Ovacık'ın ortalaması 2 °C yüksek",
+     "kok": "**\"Ovacık her gün Gölbaşı'ndan sıcaktı.\" yorumunu iki ilçenin en düşük sıcaklıklarını kullanarak değerlendiriniz.**",
+     "beklenen": "Doğrulanamaz: Ovacık'ta 18 °C ölçülen gün vardır, Gölbaşı'nda ise en düşük değer 24 °C'dir; ortalaması yüksek olan yer her gün daha sıcak değildir.",
      "puan": 3,
      "oy_no": "7.3.",
      "puanlama": {
       "tam": "7.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "280 ÷ 10 = 28 °C; Ovacık'ın ortalaması 2 °C yüksek",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («280 ÷ 10 = 28 °C; Ovacık'ın ortalaması 2 °C yüksek») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Doğrulanamaz: Ovacık'ta 18 °C ölçülen gün vardır, Gölbaşı'nda ise en düşük değer 24 °C'dir; ortalaması yüksek olan yer her gün daha sıcak değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış\" deyip 18 °C ile 24 °C'yi karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -451,76 +457,81 @@
    "sonuc": "26 °C; 28 °C.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 24: 1; 25: 2; 26: 4; 27: 2; 28: 1; b) 260 ÷ 10 = 26 °C; c) 280 ÷ 10 = 28 °C; Ovacık'ın ortalaması 2 °C yüksek",
+   "beklenen": "a) 24 °C: 1, 25 °C: 2, 26 °C: 4, 27 °C: 2, 28 °C: 1 gün; b) Gölbaşı 260 ÷ 10 = 26 °C, Ovacık 280 ÷ 10 = 28 °C; c) Doğrulanamaz: Ovacık'ta 18 °C ölçülen gün vardır, Gölbaşı'nda ise en düşük değer 24 °C'dir; ortalaması yüksek olan yer her gün daha sıcak değildir.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G147.png",
    "bilesen": "b",
    "no": 7,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · kolay · K3 metinden tabloya aktarma · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
+   "bilesen": "b",
+   "no": 8,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "kok": "Okul gazetesi için \"En sevdiğiniz mevsim hangisi?\" sorusu bir sınıfta 6 öğrenciye, okul genelinde 240 öğrenciye sorulmuştur. Gazeteye bu anketlerden yalnız biri konacaktır.",
+   "uyaran": "grafik",
+   "baglam": true,
+   "baglam_alani": "okul gazetesi",
+   "kok_tipi": "olumlu",
+   "kok": "Okul gazetesinin yazarı, 6 kişilik sınıf anketine bakıp \"Öğrencilerin üçte ikisi en çok yazı seviyor.\" yazmıştır. Okulda 480 öğrenci vardır; okul geneli anketinde 240 öğrenciye sorulmuştur.",
+   "ilke": "Bir genelleme, evreni daha iyi temsil eden örneklemin oranıyla yapılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi anketi seçersiniz?",
-     "beklenen": "240 kişilik okul geneli anketi",
+     "kok": "**Yazarın \"üçte iki\" sonucuna nasıl ulaştığını bir işlemle gösteriniz.**",
+     "beklenen": "4 ÷ 6 = 2/3; 6 öğrenciden 4'ü yaz demiştir.",
      "puan": 4,
      "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "240 kişilik okul geneli anketi",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "4 ÷ 6 = 2/3; 6 öğrenciden 4'ü yaz demiştir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız yaz diyenlerin 4 kişi olduğunu yazıp 6'ya oranlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Seçiminizi gerekçelendiriniz.",
-     "beklenen": "Örneklem büyük ve okulun geneline yayıldığı için okulu daha iyi temsil eder",
+     "kok": "**Okul geneli anketine göre 480 öğrenciden yaklaşık kaçının yazı seçeceğini tahmin ediniz.**",
+     "beklenen": "84 ÷ 240 = %35; 480 · 35 ÷ 100 = 168 öğrenci",
      "puan": 3,
      "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örneklem büyük ve okulun geneline yayıldığı için okulu daha iyi temsil eder",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Örneklem büyük ve okulun geneline yayıldığı için okulu daha iyi temsil eder»).",
+      "tam_cevap": "84 ÷ 240 = %35; 480 · 35 ÷ 100 = 168 öğrenci",
+      "kismi": "KISMİ PUAN (1 PUAN): %35 oranını bulup 480'e uygulamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Seçtiğiniz ankette en çok seçilen mevsimin yüzdesini bulunuz.",
-     "beklenen": "Yaz: 84 ÷ 240 = %35",
+     "kok": "**Yazarın cümlesini doğru örnekleme dayandırarak yeniden yazınız.**",
+     "beklenen": "Örneğin \"Ankete katılan 240 öğrencinin %35'i en çok yazı seviyor.\"",
      "puan": 3,
      "oy_no": "8.3.",
      "puanlama": {
       "tam": "8.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yaz: 84 ÷ 240 = %35",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Yaz: 84 ÷ 240 = %35») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örneğin \"Ankete katılan 240 öğrencinin %35'i en çok yazı seviyor.\"",
+      "kismi": "KISMİ PUAN (1 PUAN): Oranı %35 olarak düzeltip kimlere sorulduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Büyük ve yaygın örneklem daha güvenilirdir.",
-   "veri": "",
-   "sonuc": "%35.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) 240 kişilik okul geneli anketi; b) Örneklem büyük ve okulun geneline yayıldığı için okulu daha iyi temsil eder; c) Yaz: 84 ÷ 240 = %35",
-   "uyaran": "grafik",
+   "beklenen": "a) 4 ÷ 6 = 2/3; 6 öğrenciden 4'ü yaz demiştir.; b) 84 ÷ 240 = %35; 480 · 35 ÷ 100 = 168 öğrenci; c) Örneğin \"Ankete katılan 240 öğrencinin %35'i en çok yazı seviyor.\"",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G58.png",
-   "bilesen": "b",
-   "no": 8,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · orta · K4 seç + gerekçelendir · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "tur": "açık uçlu",
@@ -530,40 +541,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "L ile K arasındaki gerçek farkı bulunuz.",
-     "beklenen": "70 − 64 = 6 puan",
+     "kok": "**L ile K mağazalarının sütunlarının kaç katı uzunlukta göründüğünü hesaplayınız.**",
+     "beklenen": "Boylar 70 − 60 = 10 ve 64 − 60 = 4'tür; 10 ÷ 4 = 2,5 kat görünür.",
      "puan": 4,
      "oy_no": "9.1.",
      "puanlama": {
       "tam": "9.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "70 − 64 = 6 puan",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («70 − 64 = 6 puan») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Boylar 70 − 60 = 10 ve 64 − 60 = 4'tür; 10 ÷ 4 = 2,5 kat görünür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Sütun boylarını 10 ve 4 bulup oranlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi grafiği seçersiniz? Gerekçelendiriniz.",
-     "beklenen": "II; eksen kırığı işareti okuyucuyu eksenin 0'dan başlamadığı konusunda uyarır",
+     "kok": "**L ile K'nin memnuniyet oranları arasındaki gerçek farkı bulunuz.**",
+     "beklenen": "%70 − %64 = 6 yüzde puanı",
      "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
       "tam": "9.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "II; eksen kırığı işareti okuyucuyu eksenin 0'dan başlamadığı konusunda uyarır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («II; eksen kırığı işareti okuyucuyu eksenin 0'dan başlamadığı konusunda uyarır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "%70 − %64 = 6 yüzde puanı",
+      "kismi": "KISMİ PUAN (1 PUAN): 70 ve 64'ü doğru okuyup farkı yanlış yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Grafiklerde L sütunu K sütununun kaç katı uzunlukta görünür?",
-     "beklenen": "10 ÷ 4 = 2,5 kat",
+     "kok": "**Rapora konacak grafiği seçerek seçiminizin nedenini yazınız.**",
+     "beklenen": "II; kırık işareti eksenin 0'dan başlamadığını haber verir, okuyucu 2,5 kat görüntüsüne aldanmaz.",
      "puan": 3,
      "oy_no": "9.3.",
      "puanlama": {
       "tam": "9.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10 ÷ 4 = 2,5 kat",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10 ÷ 4 = 2,5 kat») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "II; kırık işareti eksenin 0'dan başlamadığını haber verir, okuyucu 2,5 kat görüntüsüne aldanmaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): II'yi seçip kırık işaretinin ne anlattığını yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -573,15 +584,16 @@
    "sonuc": "6; 2,5 kat.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 70 − 64 = 6 puan; b) II; eksen kırığı işareti okuyucuyu eksenin 0'dan başlamadığı konusunda uyarır; c) 10 ÷ 4 = 2,5 kat",
+   "beklenen": "a) Boylar 70 − 60 = 10 ve 64 − 60 = 4'tür; 10 ÷ 4 = 2,5 kat görünür.; b) %70 − %64 = 6 yüzde puanı; c) II; kırık işareti eksenin 0'dan başlamadığını haber verir, okuyucu 2,5 kat görüntüsüne aldanmaz.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G139.png",
    "bilesen": "c",
    "no": 9,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K4 seç + gerekçelendir · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -591,40 +603,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "II'deki yüzdeleri I'deki sayılarla doğrulayınız.",
-     "beklenen": "80 ÷ 400 = %20; 45 ÷ 150 = %30",
+     "kok": "**II'deki yüzdeleri I'deki sayılarla doğrulayınız.**",
+     "beklenen": "A: 80 ÷ 400 = %20; B: 45 ÷ 150 = %30",
      "puan": 4,
      "oy_no": "10.1.",
      "puanlama": {
       "tam": "10.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "80 ÷ 400 = %20; 45 ÷ 150 = %30",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («80 ÷ 400 = %20; 45 ÷ 150 = %30») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "A: 80 ÷ 400 = %20; B: 45 ÷ 150 = %30",
+      "kismi": "KISMİ PUAN (2 PUAN): Okullardan yalnız birinin yüzdesini doğrulayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sayı ve oran bakımından okulları karşılaştırınız.",
-     "beklenen": "Sayıca A, oranca B öndedir",
+     "kok": "**Okulları üye sayısı ve üye oranı bakımından karşılaştırınız.**",
+     "beklenen": "Sayıca A (80 > 45), oranca B (%30 > %20) öndedir.",
      "puan": 3,
      "oy_no": "10.2.",
      "puanlama": {
       "tam": "10.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Sayıca A, oranca B öndedir",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Sayıca A, oranca B öndedir») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Sayıca A (80 > 45), oranca B (%30 > %20) öndedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Karşılaştırmalardan yalnız birini doğru yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki grafiğin farklı izlenim vermesini açıklayınız.",
-     "beklenen": "Okulların öğrenci sayıları farklı olduğu için sayı ile oran farklı sonuç verir",
+     "kok": "**B okulu müdürünün \"Bizde kitap kulübü daha yaygın.\" sözünü kabul edip etmediğinizi gerekçesiyle yazınız.**",
+     "beklenen": "Kabul edilir; yaygınlık oranla ölçülür ve B'de her 10 öğrenciden 3'ü, A'da 2'si üyedir.",
      "puan": 3,
      "oy_no": "10.3.",
      "puanlama": {
       "tam": "10.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Okulların öğrenci sayıları farklı olduğu için sayı ile oran farklı sonuç verir",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Okulların öğrenci sayıları farklı olduğu için sayı ile oran farklı sonuç verir»).",
+      "tam_cevap": "Kabul edilir; yaygınlık oranla ölçülür ve B'de her 10 öğrenciden 3'ü, A'da 2'si üyedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Kabul ederim.\" deyip yalnız 45 üyeyi yazan, oranı kullanmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -634,15 +646,16 @@
    "sonuc": "%20; %30.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 80 ÷ 400 = %20; 45 ÷ 150 = %30; b) Sayıca A, oranca B öndedir; c) Okulların öğrenci sayıları farklı olduğu için sayı ile oran farklı sonuç verir",
+   "beklenen": "a) A: 80 ÷ 400 = %20; B: 45 ÷ 150 = %30; b) Sayıca A (80 > 45), oranca B (%30 > %20) öndedir.; c) Kabul edilir; yaygınlık oranla ölçülür ve B'de her 10 öğrenciden 3'ü, A'da 2'si üyedir.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G114.png",
    "bilesen": "b",
    "no": 10,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K5 karşılaştır + açıkla · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -652,40 +665,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Her fırında en yüksek ile en düşük satış arasındaki farkı bulunuz.",
-     "beklenen": "Merkez: 21 − 18 = 3; Semt: 28 − 8 = 20",
+     "kok": "**Her fırında en yüksek ile en düşük satış arasındaki farkı bulunuz.**",
+     "beklenen": "Merkez: 21 − 18 = 3; Semt: 28 − 8 = 20 (yüz ekmek)",
      "puan": 4,
      "oy_no": "11.1.",
      "puanlama": {
       "tam": "11.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Merkez: 21 − 18 = 3; Semt: 28 − 8 = 20",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Merkez: 21 − 18 = 3; Semt: 28 − 8 = 20») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Merkez: 21 − 18 = 3; Semt: 28 − 8 = 20 (yüz ekmek)",
+      "kismi": "KISMİ PUAN (2 PUAN): Fırınlardan yalnız birinin açıklığını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki fırının ortalama satışlarını bulunuz.",
-     "beklenen": "Merkez: 160 ÷ 8 = 20; Semt: 160 ÷ 8 = 20",
+     "kok": "**İki fırının ortalama satışlarını hesaplayınız.**",
+     "beklenen": "Merkez: 160 ÷ 8 = 20; Semt: 160 ÷ 8 = 20 (yüz ekmek)",
      "puan": 3,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Merkez: 160 ÷ 8 = 20; Semt: 160 ÷ 8 = 20",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «Merkez: 160 ÷ 8 = 20; Semt: 160 ÷ 8 = 20»).",
+      "tam_cevap": "Merkez: 160 ÷ 8 = 20; Semt: 160 ÷ 8 = 20 (yüz ekmek)",
+      "kismi": "KISMİ PUAN (1 PUAN): Fırınlardan yalnız birinin ortalamasını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ortalamalar eşit olduğu hâlde fırınlar arasındaki farkı açıklayınız.",
-     "beklenen": "Semt fırınında satışlar çok yayılmıştır ve günden güne çok değişir; Merkez'de 18–21 arasında kararlıdır",
+     "kok": "**\"Ortalamalar eşit, iki fırına da her gün aynı miktar un yeter.\" yorumunu bulduğunuz açıklıklarla değerlendiriniz.**",
+     "beklenen": "Yanlıştır. Merkez'de satış 18–21 arasında kalır; Semt'te 8'den 28'e değiştiği için bazı günler un artar, bazı günler yetmez.",
      "puan": 3,
      "oy_no": "11.3.",
      "puanlama": {
       "tam": "11.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Semt fırınında satışlar çok yayılmıştır ve günden güne çok değişir; Merkez'de 18–21 arasında kararlıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Semt fırınında satışlar çok yayılmıştır ve günden güne çok değişir; Merkez'de 18–21 arasında kararlıdır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Yanlıştır. Merkez'de satış 18–21 arasında kalır; Semt'te 8'den 28'e değiştiği için bazı günler un artar, bazı günler yetmez.",
+      "kismi": "KISMİ PUAN (1 PUAN): Semt'in satışlarının çok değiştiğini yazıp un miktarıyla ilişkilendirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -695,76 +708,87 @@
    "sonuc": "Ortalamalar 20; açıklıklar 3 ve 20.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Merkez: 21 − 18 = 3; Semt: 28 − 8 = 20; b) Merkez: 160 ÷ 8 = 20; Semt: 160 ÷ 8 = 20; c) Semt fırınında satışlar çok yayılmıştır ve günden güne çok değişir; Merkez'de 18–21 arasında kararlıdır",
+   "beklenen": "a) Merkez: 21 − 18 = 3; Semt: 28 − 8 = 20 (yüz ekmek); b) Merkez: 160 ÷ 8 = 20; Semt: 160 ÷ 8 = 20 (yüz ekmek); c) Yanlıştır. Merkez'de satış 18–21 arasında kalır; Semt'te 8'den 28'e değiştiği için bazı günler un artar, bazı günler yetmez.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G148.png",
    "bilesen": "c",
    "no": 11,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K5 karşılaştır + açıkla · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
-   "oyss_kalip": "K6 model ile ölçme",
+   "bilesen": "a",
+   "no": 12,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K5 karşılaştır + açıkla",
+   "kurgu": "KG1",
    "zorluk": "kolay",
-   "kok": "Spor kulübünün tanıtım broşüründe üye sayıları top resimleriyle gösterilmiş ve resimlerin çapları cetvelle ölçülmüştür.",
+   "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "su dolumu",
+   "kok_tipi": "olumlu",
+   "kok": "Bir su fabrikasında 500 mL'lik şişeleri dolduran iki makinenin denetim sonucu tablodadır (OMS: ortalama mutlak sapma). Müdür \"İki makine de aynı; ikisinin de ortalaması 500 mL.\" demiştir.",
+   "ilke": "Ortalamaları eşit olan veriler, ortalama mutlak sapmayla ayırt edilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/012_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/012_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Çapların oranını bulunuz.",
-     "beklenen": "6 ÷ 2 = 3",
+     "kok": "**Müdürün sonucuna varırken tablodaki hangi bilgiyi kullanmadığını yazınız.**",
+     "beklenen": "Ortalama mutlak sapmaları (2 mL ve 15 mL) kullanmamıştır.",
      "puan": 4,
      "oy_no": "12.1.",
      "puanlama": {
       "tam": "12.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "6 ÷ 2 = 3",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («6 ÷ 2 = 3») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Ortalama mutlak sapmaları (2 mL ve 15 mL) kullanmamıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Tablonun tamamına bakmamış.\" yazıp ortalama mutlak sapmayı adlandırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Top resimleri kaç kat büyük alanda görünür?",
-     "beklenen": "3 · 3 = 9 kat",
+     "kok": "**Makinelerin doldurduğu şişelerdeki su miktarlarını sapmalarına göre karşılaştırınız.**",
+     "beklenen": "1. makinede miktarlar 500 mL'ye çok yakındır; 2. makinede 500'den ortalama 15 mL uzaktır, şişeler birbirinden farklı dolar.",
      "puan": 3,
      "oy_no": "12.2.",
      "puanlama": {
       "tam": "12.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 · 3 = 9 kat",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 · 3 = 9 kat») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "1. makinede miktarlar 500 mL'ye çok yakındır; 2. makinede 500'den ortalama 15 mL uzaktır, şişeler birbirinden farklı dolar.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir makineyi doğru yorumlayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Üye sayılarının oranıyla karşılaştırıp yorumlayınız.",
-     "beklenen": "Üye sayısı 3 kat (50 → 150), görüntü 9 kat; grafik yanıltıcıdır",
+     "kok": "**Bakıma alınacak makineyi seçerek nedenini açıklayınız.**",
+     "beklenen": "2. makine; bazı şişeler eksik, bazıları fazla dolmaktadır, ortalama bunu gizlemektedir.",
      "puan": 3,
      "oy_no": "12.3.",
      "puanlama": {
       "tam": "12.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Üye sayısı 3 kat (50 → 150), görüntü 9 kat; grafik yanıltıcıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Üye sayısı 3 kat (50 → 150), görüntü 9 kat; grafik yanıltıcıdır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "2. makine; bazı şişeler eksik, bazıları fazla dolmaktadır, ortalama bunu gizlemektedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 2. makineyi seçip eksik ya da fazla dolumdan söz etmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Çap k kat büyüyünce alan k · k kat görünür.",
-   "veri": "",
-   "sonuc": "Değer 3 kat, görüntü 9 kat.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) 6 ÷ 2 = 3; b) 3 · 3 = 9 kat; c) Üye sayısı 3 kat (50 → 150), görüntü 9 kat; grafik yanıltıcıdır",
-   "uyaran": "resim",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G49.png",
-   "bilesen": "a",
-   "no": 12,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · kolay · K6 model ile ölçme · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "beklenen": "a) Ortalama mutlak sapmaları (2 mL ve 15 mL) kullanmamıştır.; b) 1. makinede miktarlar 500 mL'ye çok yakındır; 2. makinede 500'den ortalama 15 mL uzaktır, şişeler birbirinden farklı dolar.; c) 2. makine; bazı şişeler eksik, bazıları fazla dolmaktadır, ortalama bunu gizlemektedir."
   },
   {
    "tur": "açık uçlu",
@@ -774,40 +798,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Sütun yüksekliklerinin oranını bulunuz.",
+     "kok": "**Sütun yüksekliklerinin oranını bulunuz.**",
      "beklenen": "6 ÷ 4 = 1,5",
      "puan": 4,
      "oy_no": "13.1.",
      "puanlama": {
       "tam": "13.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "6 ÷ 4 = 1,5",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («6 ÷ 4 = 1,5») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yükseklikleri 6 cm ve 4 cm okuyup oranlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sütun alanlarının oranını bulunuz.",
-     "beklenen": "(3 · 6) ÷ (1 · 4) = 4,5",
+     "kok": "**Sütunların kapladığı alanların oranını hesaplayınız.**",
+     "beklenen": "(3 · 6) ÷ (1 · 4) = 18 ÷ 4 = 4,5",
      "puan": 3,
      "oy_no": "13.2.",
      "puanlama": {
       "tam": "13.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(3 · 6) ÷ (1 · 4) = 4,5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(3 · 6) ÷ (1 · 4) = 4,5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "(3 · 6) ÷ (1 · 4) = 18 ÷ 4 = 4,5",
+      "kismi": "KISMİ PUAN (1 PUAN): Alanları 18 ve 4 bulup oranı yanlış yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Hangisi değerleri doğru karşılaştırır? Açıklayınız.",
-     "beklenen": "Yükseklik; 30 ÷ 20 = 1,5 ile aynıdır",
+     "kok": "**Bu iki orandan hangisinin satışı doğru karşılaştırdığını grafikteki satış sayılarıyla gösteriniz.**",
+     "beklenen": "Yüksekliklerin oranı; 30 ÷ 20 = 1,5 ile aynıdır. Alan oranı genişlikler farklı olduğu için yanıltır.",
      "puan": 3,
      "oy_no": "13.3.",
      "puanlama": {
       "tam": "13.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yükseklik; 30 ÷ 20 = 1,5 ile aynıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Yükseklik; 30 ÷ 20 = 1,5 ile aynıdır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Yüksekliklerin oranı; 30 ÷ 20 = 1,5 ile aynıdır. Alan oranı genişlikler farklı olduğu için yanıltır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yükseklik oranını seçip 30 ÷ 20 ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -817,15 +841,16 @@
    "sonuc": "1,5; 4,5.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 6 ÷ 4 = 1,5; b) (3 · 6) ÷ (1 · 4) = 4,5; c) Yükseklik; 30 ÷ 20 = 1,5 ile aynıdır",
+   "beklenen": "a) 6 ÷ 4 = 1,5; b) (3 · 6) ÷ (1 · 4) = 18 ÷ 4 = 4,5; c) Yüksekliklerin oranı; 30 ÷ 20 = 1,5 ile aynıdır. Alan oranı genişlikler farklı olduğu için yanıltır.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G63.png",
    "bilesen": "b",
    "no": 13,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K6 model ile ölçme · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -835,40 +860,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Ölçülerin oranını bulunuz.",
-     "beklenen": "Çap 3 ÷ 1,5 = 2, yükseklik 4 ÷ 2 = 2; ikisi de 2 kat",
+     "kok": "**Resimlerin çap ve yüksekliklerinin kaç kat büyütüldüğünü bulunuz.**",
+     "beklenen": "Çap 3 ÷ 1,5 = 2 kat, yükseklik 4 ÷ 2 = 2 kat",
      "puan": 4,
      "oy_no": "14.1.",
      "puanlama": {
       "tam": "14.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Çap 3 ÷ 1,5 = 2, yükseklik 4 ÷ 2 = 2; ikisi de 2 kat",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Çap 3 ÷ 1,5 = 2, yükseklik 4 ÷ 2 = 2; ikisi de 2 kat») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Çap 3 ÷ 1,5 = 2 kat, yükseklik 4 ÷ 2 = 2 kat",
+      "kismi": "KISMİ PUAN (2 PUAN): Çap ya da yükseklikten yalnız birinin oranını bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Büyük depo resmi kaç kat hacimde görünür?",
+     "kok": "**Büyük depo resminin kaç kat hacimde göründüğünü hesaplayınız.**",
      "beklenen": "2 · 2 · 2 = 8 kat",
      "puan": 3,
      "oy_no": "14.2.",
      "puanlama": {
       "tam": "14.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "2 · 2 · 2 = 8 kat",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 · 2 · 2 = 8 kat») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız iki boyutu çarpıp 2 · 2 = 4 kat bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Gerçek değerlerle karşılaştırıp doğru gösterimi öneriniz.",
-     "beklenen": "1000 ÷ 500 = 2 kat; aynı büyüklükte depo resmi 1'e 2 tekrarlanmalıdır",
+     "kok": "**Su tüketimini yanıltmadan gösterecek bir resimli gösterim öneriniz.**",
+     "beklenen": "Tüketim 1000 ÷ 500 = 2 katına çıkmıştır; aynı büyüklükte depo resmi 2025 için 1, 2026 için 2 kez çizilmelidir.",
      "puan": 3,
      "oy_no": "14.3.",
      "puanlama": {
       "tam": "14.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1000 ÷ 500 = 2 kat; aynı büyüklükte depo resmi 1'e 2 tekrarlanmalıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («1000 ÷ 500 = 2 kat; aynı büyüklükte depo resmi 1'e 2 tekrarlanmalıdır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Tüketim 1000 ÷ 500 = 2 katına çıkmıştır; aynı büyüklükte depo resmi 2025 için 1, 2026 için 2 kez çizilmelidir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Eş büyüklükte resim önerip kaçar tane çizileceğini yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -878,135 +903,150 @@
    "sonuc": "8 kat görünür; gerçek 2 kat.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Çap 3 ÷ 1,5 = 2, yükseklik 4 ÷ 2 = 2; ikisi de 2 kat; b) 2 · 2 · 2 = 8 kat; c) 1000 ÷ 500 = 2 kat; aynı büyüklükte depo resmi 1'e 2 tekrarlanmalıdır",
+   "beklenen": "a) Çap 3 ÷ 1,5 = 2 kat, yükseklik 4 ÷ 2 = 2 kat; b) 2 · 2 · 2 = 8 kat; c) Tüketim 1000 ÷ 500 = 2 katına çıkmıştır; aynı büyüklükte depo resmi 2025 için 1, 2026 için 2 kez çizilmelidir.",
    "uyaran": "resim",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G75.png",
    "bilesen": "c",
    "no": 14,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K6 model ile ölçme · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "bilesen": "a",
+   "no": 15,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG4",
    "zorluk": "kolay",
-   "kok": "Grafiklerin okuyucuyu yanıltabileceği durumlar incelenmektedir.",
+   "uyaran": "belge",
+   "baglam": true,
+   "baglam_alani": "site yönetimi",
+   "kok_tipi": "olumlu",
+   "kok": "Bir site yönetimi, park yerinin otoparka çevrilmesi için hazırladığı anketi karttaki gibi duyurmuştur. Komşulardan biri, sonuçların siteyi temsil etmeyeceğini söylemektedir.",
+   "ilke": "Soru cümlesi de katılımcı seçimi de sonucu bir yöne kaydırabilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/015_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/015_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Yanıltıcı grafiğe yol açan üç farklı hata yazınız.",
-     "beklenen": "Örneğin eksenin 0'dan başlamaması, eşit olmayan aralıklar, büyütülmüş resimler",
+     "kok": "**Anket sorusunda cevabı yönlendiren sözleri belirleyiniz.**",
+     "beklenen": "\"Kullanılmayan, bakımsız\" ve \"siz de istemez misiniz?\" sözleri \"evet\" demeye yönlendirir.",
      "puan": 4,
      "oy_no": "15.1.",
      "puanlama": {
       "tam": "15.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örneğin eksenin 0'dan başlamaması, eşit olmayan aralıklar, büyütülmüş resimler",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 3 öğeden bir kısmını doğru yazan cevaba 2 puan verilir (beklenen öğeler «eksenin 0'dan başlamaması, eşit olmayan aralıklar, büyütülmüş resimler»).",
+      "tam_cevap": "\"Kullanılmayan, bakımsız\" ve \"siz de istemez misiniz?\" sözleri \"evet\" demeye yönlendirir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yönlendirici sözlerden yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yazdığınız her hata için bir düzeltme öneriniz.",
-     "beklenen": "Eksen kırığını işaretle; eşit aralık kullan; eş simgeleri tekrarla",
+     "kok": "**Soruyu tarafsız biçimde yeniden yazınız.**",
+     "beklenen": "Örneğin \"Park yerinin otoparka çevrilmesini istiyor musunuz? Evet / Hayır / Kararsızım\"",
      "puan": 3,
      "oy_no": "15.2.",
      "puanlama": {
       "tam": "15.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Eksen kırığını işaretle; eşit aralık kullan; eş simgeleri tekrarla",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Eksen kırığını işaretle») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Örneğin \"Park yerinin otoparka çevrilmesini istiyor musunuz? Evet / Hayır / Kararsızım\"",
+      "kismi": "KISMİ PUAN (1 PUAN): Yönlendirici sözleri çıkarıp soruda yapılacak değişikliği belirsiz bırakan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu hatalardan birinin okuyucuda yarattığı yanlış izlenimi yazınız.",
-     "beklenen": "Örneğin küçük bir artış çok büyük görünür",
+     "kok": "**Anketin uygulandığı kişiler için bir düzeltme öneriniz.**",
+     "beklenen": "Yalnız araç sahipleri yerine sitedeki bütün hanelerden rastgele seçilenlere sorulmalıdır.",
      "puan": 3,
      "oy_no": "15.3.",
      "puanlama": {
       "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örneğin küçük bir artış çok büyük görünür",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «küçük bir artış çok büyük görünür»).",
+      "tam_cevap": "Yalnız araç sahipleri yerine sitedeki bütün hanelerden rastgele seçilenlere sorulmalıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Daha çok kişiye sorulmalı.\" deyip araç sahibi olmayanları katmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Yanıltıcı grafik türleri.",
-   "veri": "",
-   "sonuc": "Örnekler.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) Örneğin eksenin 0'dan başlamaması, eşit olmayan aralıklar, büyütülmüş resimler; b) Eksen kırığını işaretle; eşit aralık kullan; eş simgeleri tekrarla; c) Örneğin küçük bir artış çok büyük görünür",
-   "uyaran": "metin",
-   "bilesen": "a",
-   "no": 15,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · kolay · K7 sayısı belirtilmiş üretim · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "beklenen": "a) \"Kullanılmayan, bakımsız\" ve \"siz de istemez misiniz?\" sözleri \"evet\" demeye yönlendirir.; b) Örneğin \"Park yerinin otoparka çevrilmesini istiyor musunuz? Evet / Hayır / Kararsızım\"; c) Yalnız araç sahipleri yerine sitedeki bütün hanelerden rastgele seçilenlere sorulmalıdır."
   },
   {
    "tur": "açık uçlu",
+   "bilesen": "b",
+   "no": 16,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG14",
    "zorluk": "orta",
-   "kok": "Ortalaması verileri iyi temsil etmeyen bir veri grubu oluşturulacaktır.",
+   "uyaran": "metin",
+   "baglam": true,
+   "baglam_alani": "kurye firması",
+   "kok_tipi": "olumlu",
+   "kok": "Bir kurye firması \"Kuryelerimiz günde ortalama 10 paket dağıtıyor.\" diye duyuru yapmıştır. Selin, bu duyuru doğru olduğu hâlde kuryelerin çoğunun 10'dan çok daha az paket dağıtmış olabileceğini düşünmektedir.",
+   "ilke": "Aynı ortalama, çok farklı dağılan verilerden elde edilebilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Ortalaması 10 olan, biri diğerlerinden çok büyük 5 veri yazınız.",
-     "beklenen": "Örneğin 4, 5, 5, 6, 30",
+     "kok": "**Selin'in düşüncesine uyan, 5 kuryeye ait bir veri grubu yazınız.**",
+     "beklenen": "Örneğin 4, 5, 5, 6, 30 (toplamı 50 olan ve dördü 10'dan küçük kalan her grup kabul edilir)",
      "puan": 4,
      "oy_no": "16.1.",
      "puanlama": {
       "tam": "16.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örneğin 4, 5, 5, 6, 30",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («4, 5, 5, 6, 30») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Örneğin 4, 5, 5, 6, 30 (toplamı 50 olan ve dördü 10'dan küçük kalan her grup kabul edilir)",
+      "kismi": "KISMİ PUAN (2 PUAN): Ortalaması 10 olan ama en az iki değeri 10 ya da üstünde kalan grup 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ortalamayı doğrulayınız.",
-     "beklenen": "50 ÷ 5 = 10",
+     "kok": "**Yazdığınız grubun ortalamasını ve ortancasını bulunuz.**",
+     "beklenen": "50 ÷ 5 = 10; sıralı verilerde ortanca 5'tir (yazılan gruba göre değişir).",
      "puan": 3,
      "oy_no": "16.2.",
      "puanlama": {
       "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "50 ÷ 5 = 10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («50 ÷ 5 = 10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "50 ÷ 5 = 10; sıralı verilerde ortanca 5'tir (yazılan gruba göre değişir).",
+      "kismi": "KISMİ PUAN (1 PUAN): Ortalama ile ortancadan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ortalamanın neden temsil edici olmadığını açıklayınız.",
-     "beklenen": "Verilerin dördü 4–6 arasındadır; 30 ortalamayı büyütmüştür",
+     "kok": "**Kuryelerin çoğunu hangi özet değerin daha iyi anlattığını gerekçesiyle yazınız.**",
+     "beklenen": "Ortanca; dört kurye 4–6 paket dağıtmıştır, ortalamayı tek bir büyük değer yükseltmiştir.",
      "puan": 3,
      "oy_no": "16.3.",
      "puanlama": {
       "tam": "16.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Verilerin dördü 4–6 arasındadır; 30 ortalamayı büyütmüştür",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Verilerin dördü 4–6 arasındadır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Ortanca; dört kurye 4–6 paket dağıtmıştır, ortalamayı tek bir büyük değer yükseltmiştir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Ortancayı seçip kendi verisine dayandırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Aykırı değer ortalamayı etkiler.",
-   "veri": "",
-   "sonuc": "Örnek veri.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) Örneğin 4, 5, 5, 6, 30; b) 50 ÷ 5 = 10; c) Verilerin dördü 4–6 arasındadır; 30 ortalamayı büyütmüştür",
-   "uyaran": "metin",
-   "bilesen": "b",
-   "no": 16,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · orta · K7 sayısı belirtilmiş üretim · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "beklenen": "a) Örneğin 4, 5, 5, 6, 30 (toplamı 50 olan ve dördü 10'dan küçük kalan her grup kabul edilir); b) 50 ÷ 5 = 10; sıralı verilerde ortanca 5'tir (yazılan gruba göre değişir).; c) Ortanca; dört kurye 4–6 paket dağıtmıştır, ortalamayı tek bir büyük değer yükseltmiştir."
   },
   {
    "tur": "açık uçlu",
@@ -1016,40 +1056,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Ocaktan mayısa gerçek fiyat artışını bulunuz.",
-     "beklenen": "28 − 25 = 3 TL",
+     "kok": "**Ocaktan mayısa bilet fiyatındaki artışı TL ve yüzde olarak hesaplayınız.**",
+     "beklenen": "28 − 25 = 3 TL; 3 ÷ 25 = %12",
      "puan": 4,
      "oy_no": "17.1.",
      "puanlama": {
       "tam": "17.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "28 − 25 = 3 TL",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («28 − 25 = 3 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "28 − 25 = 3 TL; 3 ÷ 25 = %12",
+      "kismi": "KISMİ PUAN (2 PUAN): Artışı yalnız TL olarak bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Artış yüzde kaçtır?",
-     "beklenen": "3 ÷ 25 = %12",
+     "kok": "**Grafiğin \"büyük zam\" izlenimi vermesinin nedenini açıklayınız.**",
+     "beklenen": "Dikey eksen 24'ten başladığı için 3 TL'lik artış grafiğin neredeyse bütün yüksekliğini kaplar.",
      "puan": 3,
      "oy_no": "17.2.",
      "puanlama": {
       "tam": "17.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 ÷ 25 = %12",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 ÷ 25 = %12») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Dikey eksen 24'ten başladığı için 3 TL'lik artış grafiğin neredeyse bütün yüksekliğini kaplar.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Eksen kırık.\" yazıp bunun artışı nasıl büyük gösterdiğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Veriye uygun bir başlık yazınız.",
-     "beklenen": "Örneğin \"Otobüs bileti 5 ayda 3 TL (%12) arttı\"",
+     "kok": "**Habere veriye uygun, sayı içeren yeni bir başlık yazınız.**",
+     "beklenen": "Örneğin \"Otobüs bileti dört ayda 3 TL (%12) arttı\"",
      "puan": 3,
      "oy_no": "17.3.",
      "puanlama": {
       "tam": "17.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örneğin \"Otobüs bileti 5 ayda 3 TL (%12) arttı\"",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Örneğin \"Otobüs bileti 5 ayda 3 TL (%12) arttı\"»).",
+      "tam_cevap": "Örneğin \"Otobüs bileti dört ayda 3 TL (%12) arttı\"",
+      "kismi": "KISMİ PUAN (1 PUAN): Artışı sayı vermeden (\"Bilet biraz arttı\") yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1059,15 +1099,16 @@
    "sonuc": "3 TL; %12.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 28 − 25 = 3 TL; b) 3 ÷ 25 = %12; c) Örneğin \"Otobüs bileti 5 ayda 3 TL (%12) arttı\"",
+   "beklenen": "a) 28 − 25 = 3 TL; 3 ÷ 25 = %12; b) Dikey eksen 24'ten başladığı için 3 TL'lik artış grafiğin neredeyse bütün yüksekliğini kaplar.; c) Örneğin \"Otobüs bileti dört ayda 3 TL (%12) arttı\"",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G78.png",
    "bilesen": "b",
    "no": 17,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K8 gerçek hayat belgesi · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1077,40 +1118,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Kullanıcı sayısındaki yıllık değişimin kuralını yazınız.",
-     "beklenen": "Her yıl 2 katına çıkmıştır (6, 12, 24)",
+     "kok": "**2023–2025 arasındaki yıllık değişimin kuralını yazınız.**",
+     "beklenen": "Kullanıcı sayısı her yıl 2 katına çıkmıştır: 6, 12, 24.",
      "puan": 4,
      "oy_no": "18.1.",
      "puanlama": {
       "tam": "18.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Her yıl 2 katına çıkmıştır (6, 12, 24)",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Her yıl 2 katına çıkmıştır (6, 12, 24)») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Kullanıcı sayısı her yıl 2 katına çıkmıştır: 6, 12, 24.",
+      "kismi": "KISMİ PUAN (2 PUAN): Sayının arttığını yazıp 2 kat ilişkisini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu kural sürerse 2028'de kaç bin kullanıcı olur?",
-     "beklenen": "48, 96, 192; 2028'de 192 bin",
+     "kok": "**Bu kural sürerse 2028'de kaç bin kullanıcı olacağını hesaplayınız.**",
+     "beklenen": "2026'da 48, 2027'de 96, 2028'de 192 bin",
      "puan": 3,
      "oy_no": "18.2.",
      "puanlama": {
       "tam": "18.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "48, 96, 192; 2028'de 192 bin",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («48, 96, 192; 2028'de 192 bin») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2026'da 48, 2027'de 96, 2028'de 192 bin",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç yıl yerine bir ya da iki yıl ilerleyip 48 ya da 96 bin bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki tahminin bu kadar farklı olmasından ne sonuç çıkarırsınız?",
-     "beklenen": "3 yıllık veriyle uzak tahmin güvenilir değildir",
+     "kok": "**Şirketin 60 bin tahmini ile sizin sonucunuzun farkından yararlanarak uzak tahminlerin güvenilirliğini değerlendiriniz.**",
+     "beklenen": "Aynı üç veriden 60 bin de 192 bin de çıkabilmektedir; seçilen varsayım sonucu çok değiştirdiği için tahmin güvenilir değildir.",
      "puan": 3,
      "oy_no": "18.3.",
      "puanlama": {
       "tam": "18.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 yıllık veriyle uzak tahmin güvenilir değildir",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 yıllık veriyle uzak tahmin güvenilir değildir») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Aynı üç veriden 60 bin de 192 bin de çıkabilmektedir; seçilen varsayım sonucu çok değiştirdiği için tahmin güvenilir değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Güvenilir değil.\" deyip iki tahmini karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1120,15 +1161,16 @@
    "sonuc": "192 bin.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Her yıl 2 katına çıkmıştır (6, 12, 24); b) 48, 96, 192; 2028'de 192 bin; c) 3 yıllık veriyle uzak tahmin güvenilir değildir",
+   "beklenen": "a) Kullanıcı sayısı her yıl 2 katına çıkmıştır: 6, 12, 24.; b) 2026'da 48, 2027'de 96, 2028'de 192 bin; c) Aynı üç veriden 60 bin de 192 bin de çıkabilmektedir; seçilen varsayım sonucu çok değiştirdiği için tahmin güvenilir değildir.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G120.png",
    "bilesen": "c",
    "no": 18,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K8 gerçek hayat belgesi · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1138,40 +1180,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Her gruptaki öğrenci sayısını bulunuz.",
-     "beklenen": "Düşük 3; orta 11; yüksek 2",
+     "kok": "**Her gruptaki öğrenci sayısını bulunuz.**",
+     "beklenen": "Düşük 3, orta 11, yüksek 2 öğrenci",
      "puan": 4,
      "oy_no": "19.1.",
      "puanlama": {
       "tam": "19.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Düşük 3; orta 11; yüksek 2",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Düşük 3; orta 11; yüksek 2») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Düşük 3, orta 11, yüksek 2 öğrenci",
+      "kismi": "KISMİ PUAN (2 PUAN): Üç gruptan yalnız ikisini doğru sayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Orta grubun tüm öğrencilere oranını bulunuz.",
+     "kok": "**Orta gruptakilerin bütün öğrencilere oranını yazınız.**",
      "beklenen": "11/16",
      "puan": 3,
      "oy_no": "19.2.",
      "puanlama": {
       "tam": "19.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "11/16",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («11/16») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Paya 11 yazıp paydayı 16 almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Diğerlerinden çok farklı olan değer hangi gruptadır?",
-     "beklenen": "220; yüksek grupta",
+     "kok": "**\"Öğrenciler haftada 220 sayfa okuyor.\" diyen bir velinin yorumunu grafiğe göre değerlendiriniz.**",
+     "beklenen": "Yanlıştır; 220 sayfayı tek öğrenci okumuştur, 16 öğrencinin 15'i 30–110 sayfa arasındadır.",
      "puan": 3,
      "oy_no": "19.3.",
      "puanlama": {
       "tam": "19.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "220; yüksek grupta",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («220; yüksek grupta») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Yanlıştır; 220 sayfayı tek öğrenci okumuştur, 16 öğrencinin 15'i 30–110 sayfa arasındadır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış\" deyip 220'nin tek bir öğrenciye ait olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1181,15 +1223,16 @@
    "sonuc": "3, 11, 2.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Düşük 3; orta 11; yüksek 2; b) 11/16; c) 220; yüksek grupta",
+   "beklenen": "a) Düşük 3, orta 11, yüksek 2 öğrenci; b) 11/16; c) Yanlıştır; 220 sayfayı tek öğrenci okumuştur, 16 öğrencinin 15'i 30–110 sayfa arasındadır.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G123.png",
    "bilesen": "b",
    "no": 19,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K9 kural verilen kodlama · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1199,40 +1242,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Her günün kodunu yazınız.",
+     "kok": "**Her günün kodunu yazınız.**",
      "beklenen": "Pzt G, Sal K, Çar G, Per K, Cum G",
      "puan": 4,
      "oy_no": "20.1.",
      "puanlama": {
       "tam": "20.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Pzt G, Sal K, Çar G, Per K, Cum G",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Pzt G, Sal K, Çar G, Per K, Cum G») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Beş günden en az üçünün kodunu doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kaç gün G yazılmıştır?",
-     "beklenen": "3",
+     "kok": "**İki dondurmacının haftalık toplam satışlarını hesaplayınız.**",
+     "beklenen": "Kuzey: 22 + 30 + 25 + 28 + 20 = 125; Güney: 26 + 27 + 29 + 24 + 23 = 129 kutu",
      "puan": 3,
      "oy_no": "20.2.",
      "puanlama": {
       "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Kuzey: 22 + 30 + 25 + 28 + 20 = 125; Güney: 26 + 27 + 29 + 24 + 23 = 129 kutu",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamlardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Güney çok daha başarılıdır.\" yorumunu haftalık toplamlarla değerlendiriniz.",
-     "beklenen": "Güney 129, Kuzey 125 kutu satmıştır; fark 4 kutudur, \"çok daha\" ifadesi abartılıdır",
+     "kok": "**\"Güney çok daha başarılıdır.\" yorumunu bulduğunuz iki sonuçla değerlendiriniz.**",
+     "beklenen": "Güney 3 gün öndedir ama haftalık fark yalnız 129 − 125 = 4 kutudur; \"çok daha\" sözü abartılıdır.",
      "puan": 3,
      "oy_no": "20.3.",
      "puanlama": {
       "tam": "20.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Güney 129, Kuzey 125 kutu satmıştır; fark 4 kutudur, \"çok daha\" ifadesi abartılıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Güney 129, Kuzey 125 kutu satmıştır; fark 4 kutudur, \"çok daha\" ifadesi abartılıdır») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Güney 3 gün öndedir ama haftalık fark yalnız 129 − 125 = 4 kutudur; \"çok daha\" sözü abartılıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız gün sayısını ya da yalnız 4 kutuluk farkı kullanan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1242,15 +1285,16 @@
    "sonuc": "3 gün; fark 4 kutu.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Pzt G, Sal K, Çar G, Per K, Cum G; b) 3; c) Güney 129, Kuzey 125 kutu satmıştır; fark 4 kutudur, \"çok daha\" ifadesi abartılıdır",
+   "beklenen": "a) Pzt G, Sal K, Çar G, Per K, Cum G; b) Kuzey: 22 + 30 + 25 + 28 + 20 = 125; Güney: 26 + 27 + 29 + 24 + 23 = 129 kutu; c) Güney 3 gün öndedir ama haftalık fark yalnız 129 − 125 = 4 kutudur; \"çok daha\" sözü abartılıdır.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G73.png",
    "bilesen": "c",
    "no": 20,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K9 kural verilen kodlama · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1260,40 +1304,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "I numaralı grafiğe göre en çok ve en az ziyaretçinin geldiği ayları yazınız.",
-     "beklenen": "2. ay (26 bin) ve 6. ay (1 bin)",
+     "kok": "**I numaralı grafiğe göre en çok ve en az ziyaretçinin geldiği ayları yazınız.**",
+     "beklenen": "En çok 2. ay (26 bin), en az 6. ay (1 bin)",
      "puan": 4,
      "oy_no": "21.1.",
      "puanlama": {
       "tam": "21.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2. ay (26 bin) ve 6. ay (1 bin)",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («2. ay (26 bin) ve 6. ay (1 bin)») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "En çok 2. ay (26 bin), en az 6. ay (1 bin)",
+      "kismi": "KISMİ PUAN (2 PUAN): Aylardan yalnız birini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aradaki farkı bulunuz.",
-     "beklenen": "25 bin",
+     "kok": "**Bu iki ayın ziyaretçi sayıları arasındaki farkı bulunuz.**",
+     "beklenen": "26 − 1 = 25 bin kişi",
      "puan": 3,
      "oy_no": "21.2.",
      "puanlama": {
       "tam": "21.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "25 bin",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («25 bin») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "26 − 1 = 25 bin kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): Farkı 25 bulup \"bin kişi\" birimini yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "II numaralı grafik en az ziyaretçili ayı gösterir mi? Açıklayınız.",
-     "beklenen": "Hayır; yalnız 12, 1 ve 2. ayları gösterir",
+     "kok": "**Yalnız II'ye bakan bir yatırımcının varabileceği yanlış sonucu nedeniyle yazınız.**",
+     "beklenen": "Ziyaretçinin hep çok olduğunu ve arttığını sanabilir; çünkü II yalnız 12, 1 ve 2. ayları gösterir, yazın sayının 1–3 bine indiği görülmez.",
      "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
       "tam": "21.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır; yalnız 12, 1 ve 2. ayları gösterir",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hayır; yalnız 12, 1 ve 2. ayları gösterir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Ziyaretçinin hep çok olduğunu ve arttığını sanabilir; çünkü II yalnız 12, 1 ve 2. ayları gösterir, yazın sayının 1–3 bine indiği görülmez.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yanlış sonucu yazıp II'de hangi ayların bulunmadığını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1303,76 +1347,81 @@
    "sonuc": "25 bin.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 2. ay (26 bin) ve 6. ay (1 bin); b) 25 bin; c) Hayır; yalnız 12, 1 ve 2. ayları gösterir",
+   "beklenen": "a) En çok 2. ay (26 bin), en az 6. ay (1 bin); b) 26 − 1 = 25 bin kişi; c) Ziyaretçinin hep çok olduğunu ve arttığını sanabilir; çünkü II yalnız 12, 1 ve 2. ayları gösterir, yazın sayının 1–3 bine indiği görülmez.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G100.png",
    "bilesen": "a",
    "no": 21,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · kolay · K10 en çok / en az koşulu · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
+   "bilesen": "b",
+   "no": 22,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "kolay",
-   "kok": "Bir sınıfın en sevdiği meyveler I numaralı grafikte rastgele sırayla, II numaralı grafikte büyükten küçüğe sıralanarak gösterilmiştir.",
+   "uyaran": "grafik",
+   "baglam": true,
+   "baglam_alani": "kantin meyvesi",
+   "kok_tipi": "olumlu",
+   "kok": "Kantinci, bir sınıfın en sevdiği meyveleri gösteren grafiklere bakıp \"Sınıfın çoğu çilek seviyor, yalnız çilek satmam yeter.\" demiştir. Her öğrenci tek meyve seçmiştir.",
+   "ilke": "En çok seçilen seçenek, çoğunluğun seçtiği anlamına gelmez.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az seçilen meyveleri yazınız.",
-     "beklenen": "Çilek (16) ve portakal (6)",
+     "kok": "**Ankete katılan öğrenci sayısını bulunuz.**",
+     "beklenen": "9 + 13 + 16 + 6 + 11 = 55 öğrenci",
      "puan": 4,
      "oy_no": "22.1.",
      "puanlama": {
       "tam": "22.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Çilek (16) ve portakal (6)",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Çilek (16) ve portakal (6)») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "9 + 13 + 16 + 6 + 11 = 55 öğrenci",
+      "kismi": "KISMİ PUAN (2 PUAN): Beş sütunu doğru okuyup toplamı yanlış bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aradaki farkı bulunuz.",
-     "beklenen": "10",
+     "kok": "**Kantincinin \"çoğu\" sözünün doğru olup olmadığını gerekçesiyle belirleyiniz.**",
+     "beklenen": "Doğru değildir; 55'in yarısından çoğu en az 28'dir, çileği seçen 16 kişidir.",
      "puan": 3,
      "oy_no": "22.2.",
      "puanlama": {
       "tam": "22.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Doğru değildir; 55'in yarısından çoğu en az 28'dir, çileği seçen 16 kişidir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış\" deyip 16'yı 28 ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bunu hangi grafikte daha kolay gördünüz? Neden?",
-     "beklenen": "II; sütunlar büyükten küçüğe sıralıdır",
+     "kok": "**Sınıfın yarısından çoğunun en sevdiği meyveyi bulabilmesi için en az kaç çeşit satılması gerektiğini gösteriniz.**",
+     "beklenen": "2 çeşit; çilek ve muz 16 + 13 = 29 öğrenci, 29 > 27,5",
      "puan": 3,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "II; sütunlar büyükten küçüğe sıralıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («II; sütunlar büyükten küçüğe sıralıdır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "2 çeşit; çilek ve muz 16 + 13 = 29 öğrenci, 29 > 27,5",
+      "kismi": "KISMİ PUAN (1 PUAN): 2 çeşit yazıp hangi meyveler olduğunu ya da toplamı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Kategorik veriler sıralanarak daha kolay karşılaştırılır.",
-   "veri": "",
-   "sonuc": "10.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) Çilek (16) ve portakal (6); b) 10; c) II; sütunlar büyükten küçüğe sıralıdır",
-   "uyaran": "grafik",
+   "beklenen": "a) 9 + 13 + 16 + 6 + 11 = 55 öğrenci; b) Doğru değildir; 55'in yarısından çoğu en az 28'dir, çileği seçen 16 kişidir.; c) 2 çeşit; çilek ve muz 16 + 13 = 29 öğrenci, 29 > 27,5",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G82.png",
-   "bilesen": "b",
-   "no": 22,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · kolay · K10 en çok / en az koşulu · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "tur": "açık uçlu",
@@ -1382,40 +1431,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Tüm verilerin ortalamasını bulunuz.",
-     "beklenen": "112 ÷ 10 = 11,2",
+     "kok": "**Bütün verilerin ortalamasını bulunuz.**",
+     "beklenen": "112 ÷ 10 = 11,2 sayı",
      "puan": 4,
      "oy_no": "23.1.",
      "puanlama": {
       "tam": "23.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "112 ÷ 10 = 11,2",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («112 ÷ 10 = 11,2») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "112 ÷ 10 = 11,2 sayı",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamı 112 bulup 10'a bölmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "40 çıkarıldığında ortalamayı bulunuz.",
-     "beklenen": "72 ÷ 9 = 8",
+     "kok": "**40 sayı atan oyuncu çıkarıldığında kalanların ortalamasını hesaplayınız.**",
+     "beklenen": "72 ÷ 9 = 8 sayı",
      "puan": 3,
      "oy_no": "23.2.",
      "puanlama": {
       "tam": "23.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "72 ÷ 9 = 8",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («72 ÷ 9 = 8») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "72 ÷ 9 = 8 sayı",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı 72 bulup yine 10'a bölen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tuana'nın tahminini doğrulayınız.",
-     "beklenen": "Ortalama 11,2'den 8'e düşmüştür; tahmin doğrudur",
+     "kok": "**Antrenörün \"Oyuncularım maçta genellikle 11 sayı atıyor.\" yorumunu sonuçlarınıza göre değerlendiriniz.**",
+     "beklenen": "Yanlıştır; 9 oyuncunun 8'i 10 ya da daha az atmıştır, 11,2'yi tek bir 40 sayı yükseltmiştir. 8 sayı daha uygun bir özettir.",
      "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
       "tam": "23.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ortalama 11,2'den 8'e düşmüştür; tahmin doğrudur",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Ortalama 11,2'den 8'e düşmüştür; tahmin doğrudur») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Yanlıştır; 9 oyuncunun 8'i 10 ya da daha az atmıştır, 11,2'yi tek bir 40 sayı yükseltmiştir. 8 sayı daha uygun bir özettir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yorumun yanlış olduğunu yazıp 40'ın ortalamaya etkisini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1425,58 +1474,59 @@
    "sonuc": "11,2 → 8.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 112 ÷ 10 = 11,2; b) 72 ÷ 9 = 8; c) Ortalama 11,2'den 8'e düşmüştür; tahmin doğrudur",
+   "beklenen": "a) 112 ÷ 10 = 11,2 sayı; b) 72 ÷ 9 = 8 sayı; c) Yanlıştır; 9 oyuncunun 8'i 10 ya da daha az atmıştır, 11,2'yi tek bir 40 sayı yükseltmiştir. 8 sayı daha uygun bir özettir.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G69.png",
    "bilesen": "b",
    "no": 23,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K11 tahmin + doğrula · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
    "oyss_kalip": "K11 tahmin + doğrula",
    "zorluk": "zor",
-   "kok": "Bir doğa derneği, sahildeki deniz kaplumbağası yuvalarının sayısını yıllara göre çizgi grafiğiyle yayımlamıştır.",
+   "kok": "Bir doğa derneği, sahildeki deniz kaplumbağası yuvalarının sayısını çizgi grafiğiyle yayımlamıştır. Yatay eksende bazı yıllar yazılmamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "2024 yılındaki yuva sayısını tahmin ediniz.",
-     "beklenen": "Yaklaşık 60–61",
+     "kok": "**2024 yılındaki yuva sayısını son yıllardaki artışa göre tahmin ediniz.**",
+     "beklenen": "60 ya da 61 yuva",
      "puan": 4,
      "oy_no": "24.1.",
      "puanlama": {
       "tam": "24.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yaklaşık 60–61",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "60 ya da 61 yuva",
+      "kismi": "KISMİ PUAN (2 PUAN): 58–59 ya da 62–65 arasında bir tahmin yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tahmininizi son yıllardaki artışlarla gerekçelendiriniz.",
-     "beklenen": "Son yıllarda yılda 3–4 yuva artış var (50, 53, 57); 57 + 3 veya 4 ≈ 60–61",
+     "kok": "**Tahmininizi son üç yılın artışlarıyla gerekçelendiriniz.**",
+     "beklenen": "2020–2021: 4, 2021–2022: 3, 2022–2023: 4 artış; 57 + 3 = 60 ya da 57 + 4 = 61",
      "puan": 3,
      "oy_no": "24.2.",
      "puanlama": {
       "tam": "24.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Son yıllarda yılda 3–4 yuva artış var (50, 53, 57); 57 + 3 veya 4 ≈ 60–61",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Son yıllarda yılda 3–4 yuva artış var (50, 53, 57); 57 + 3 veya 4 ≈ 60–61») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "2020–2021: 4, 2021–2022: 3, 2022–2023: 4 artış; 57 + 3 = 60 ya da 57 + 4 = 61",
+      "kismi": "KISMİ PUAN (1 PUAN): Artışlardan yalnız birini hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu tahminin neden kesin olmadığını açıklayınız.",
-     "beklenen": "Gelecekteki değişim farklı olabilir; tahmin yalnız eğilime dayanır",
+     "kok": "**Derneğin 2016–2020 arasını \"bir yılda 16 yuva artış\" diye anlatmasındaki hatayı açıklayınız.**",
+     "beklenen": "2016 ile 2020 arasında 4 yıl vardır; 46 − 30 = 16 artış yılda ortalama 4 yuvadır.",
      "puan": 3,
      "oy_no": "24.3.",
      "puanlama": {
       "tam": "24.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Gelecekteki değişim farklı olabilir; tahmin yalnız eğilime dayanır",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Gelecekteki değişim farklı olabilir; tahmin yalnız eğilime dayanır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "2016 ile 2020 arasında 4 yıl vardır; 46 − 30 = 16 artış yılda ortalama 4 yuvadır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Arada 4 yıl olduğunu yazıp yıllık artışı bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1486,15 +1536,16 @@
    "sonuc": "≈ 60–61.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Yaklaşık 60–61; b) Son yıllarda yılda 3–4 yuva artış var (50, 53, 57); 57 + 3 veya 4 ≈ 60–61; c) Gelecekteki değişim farklı olabilir; tahmin yalnız eğilime dayanır",
+   "beklenen": "a) 60 ya da 61 yuva; b) 2020–2021: 4, 2021–2022: 3, 2022–2023: 4 artış; 57 + 3 = 60 ya da 57 + 4 = 61; c) 2016 ile 2020 arasında 4 yıl vardır; 46 − 30 = 16 artış yılda ortalama 4 yuvadır.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G136.png",
    "bilesen": "c",
    "no": 24,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K11 tahmin + doğrula · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1504,40 +1555,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Günlük gelirlerden birikimli gelir tablosunu oluşturunuz.",
-     "beklenen": "4, 11, 14, 20, 25",
+     "kok": "**I numaralı grafikteki günlük gelirlerden birikimli gelir tablosunu oluşturunuz.**",
+     "beklenen": "4, 11, 14, 20, 25 (yüz TL)",
      "puan": 4,
      "oy_no": "25.1.",
      "puanlama": {
       "tam": "25.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4, 11, 14, 20, 25",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («4, 11, 14, 20, 25») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "4, 11, 14, 20, 25 (yüz TL)",
+      "kismi": "KISMİ PUAN (2 PUAN): Beş toplamdan en az üçünü doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Birikimli değerleri II numaralı grafikteki noktalarla karşılaştırınız.",
-     "beklenen": "Aynıdır",
+     "kok": "**Yalnız II numaralı grafiği kullanarak en az gelirin elde edildiği günü bulunuz.**",
+     "beklenen": "3. gün; 14 − 11 = 3 yüz TL ile en küçük artış o gündür.",
      "puan": 3,
      "oy_no": "25.2.",
      "puanlama": {
       "tam": "25.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Aynıdır",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "3. gün; 14 − 11 = 3 yüz TL ile en küçük artış o gündür.",
+      "kismi": "KISMİ PUAN (1 PUAN): 3. günü yazıp artışı II'den çıkarma yaparak göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Birikimli grafiğin neden hiç azalmadığını açıklayınız.",
-     "beklenen": "Her gün gelir eklenir; toplam küçülemez",
+     "kok": "**\"Çizgi hep yükseldiğine göre gelir her gün arttı.\" yorumunu değerlendiriniz.**",
+     "beklenen": "Yanlıştır; birikimli çizgi her gelirle yükselir. Günlük gelir 3. gün 7'den 3'e, 5. gün 6'dan 5'e düşmüştür.",
      "puan": 3,
      "oy_no": "25.3.",
      "puanlama": {
       "tam": "25.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Her gün gelir eklenir; toplam küçülemez",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Her gün gelir eklenir; toplam küçülemez») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Yanlıştır; birikimli çizgi her gelirle yükselir. Günlük gelir 3. gün 7'den 3'e, 5. gün 6'dan 5'e düşmüştür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yorumun yanlış olduğunu yazıp gelirin düştüğü bir günü göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1547,15 +1598,16 @@
    "sonuc": "4, 11, 14, 20, 25.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 4, 11, 14, 20, 25; b) Aynıdır; c) Her gün gelir eklenir; toplam küçülemez",
+   "beklenen": "a) 4, 11, 14, 20, 25 (yüz TL); b) 3. gün; 14 − 11 = 3 yüz TL ile en küçük artış o gündür.; c) Yanlıştır; birikimli çizgi her gelirle yükselir. Günlük gelir 3. gün 7'den 3'e, 5. gün 6'dan 5'e düşmüştür.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G107.png",
    "bilesen": "b",
    "no": 25,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K12 çoklu temsil · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1565,40 +1617,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Her sporun dilim açısını bulunuz.",
-     "beklenen": "Futbol 150°, basketbol 120°, voleybol 90°",
+     "kok": "**Futbol, basketbol ve voleybolu seçenlerin bütün içindeki kesirlerini en sade biçimde yazınız.**",
+     "beklenen": "15/36 = 5/12, 12/36 = 1/3, 9/36 = 1/4",
      "puan": 4,
      "oy_no": "26.1.",
      "puanlama": {
       "tam": "26.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Futbol 150°, basketbol 120°, voleybol 90°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Futbol 150°, basketbol 120°, voleybol 90°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "15/36 = 5/12, 12/36 = 1/3, 9/36 = 1/4",
+      "kismi": "KISMİ PUAN (2 PUAN): Kesirleri 36 paydasıyla yazıp sadeleştirmeyen ya da birini yanlış yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Açıların toplamını ve yüzdelerin toplamını kontrol ediniz.",
-     "beklenen": "150 + 120 + 90 = 360°; yaklaşık %42 + %33 + %25 = %100",
+     "kok": "**Bu kesirleri kullanarak dilim açılarını hesaplayınız.**",
+     "beklenen": "360 · 5/12 = 150°, 360 · 1/3 = 120°, 360 · 1/4 = 90°",
      "puan": 3,
      "oy_no": "26.2.",
      "puanlama": {
       "tam": "26.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "150 + 120 + 90 = 360°; yaklaşık %42 + %33 + %25 = %100",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («150 + 120 + 90 = 360°; yaklaşık %42 + %33 + %25 = %100») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "360 · 5/12 = 150°, 360 · 1/3 = 120°, 360 · 1/4 = 90°",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılardan en az birini doğru hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Grafiği bir cümleyle özetleyiniz.",
-     "beklenen": "Öğrencilerin yaklaşık %42'si futbolu seçmiştir; en az voleybol seçilmiştir",
+     "kok": "**\"Öğrencilerin yarısı futbolu seviyor.\" diyen birine daire grafiğindeki açıyı kullanarak cevap veriniz.**",
+     "beklenen": "Yarısı olsaydı dilim 180° olurdu; futbolun açısı 150° olduğundan futbolu sevenler yarıdan azdır.",
      "puan": 3,
      "oy_no": "26.3.",
      "puanlama": {
       "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Öğrencilerin yaklaşık %42'si futbolu seçmiştir; en az voleybol seçilmiştir",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Öğrencilerin yaklaşık %42'si futbolu seçmiştir; en az voleybol seçilmiştir») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Yarısı olsaydı dilim 180° olurdu; futbolun açısı 150° olduğundan futbolu sevenler yarıdan azdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yarısı değil.\" yazıp 150° ile 180°'yi karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1608,15 +1660,16 @@
    "sonuc": "150°, 120°, 90°.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Futbol 150°, basketbol 120°, voleybol 90°; b) 150 + 120 + 90 = 360°; yaklaşık %42 + %33 + %25 = %100; c) Öğrencilerin yaklaşık %42'si futbolu seçmiştir; en az voleybol seçilmiştir",
+   "beklenen": "a) 15/36 = 5/12, 12/36 = 1/3, 9/36 = 1/4; b) 360 · 5/12 = 150°, 360 · 1/3 = 120°, 360 · 1/4 = 90°; c) Yarısı olsaydı dilim 180° olurdu; futbolun açısı 150° olduğundan futbolu sevenler yarıdan azdır.",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G150.png",
    "bilesen": "c",
    "no": 26,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K12 çoklu temsil · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1626,40 +1679,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "I numaralı anketin eksiklerini yazınız.",
-     "beklenen": "Az kişiyle ve yalnız bir kulüpten seçilen öğrencilerle yapılmıştır",
+     "kok": "**I numaralı anketin okulu temsil etmesini engelleyen iki eksiği yazınız.**",
+     "beklenen": "Yalnız 15 öğrenciye sorulmuştur ve hepsi satranç kulübündendir.",
      "puan": 4,
      "oy_no": "27.1.",
      "puanlama": {
       "tam": "27.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Az kişiyle ve yalnız bir kulüpten seçilen öğrencilerle yapılmıştır",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Az kişiyle ve yalnız bir kulüpten seçilen öğrencilerle yapılmıştır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Yalnız 15 öğrenciye sorulmuştur ve hepsi satranç kulübündendir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Eksiklerden yalnız birini (az kişi ya da tek kulüp) yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "II numaralı anketteki öğrenciler okulun kaçta kaçıdır?",
-     "beklenen": "120/480 = 1/4",
+     "kok": "**II numaralı ankete katılanların okulun kaçta kaçı olduğunu bulunuz.**",
+     "beklenen": "120 ÷ 480 = 1/4",
      "puan": 3,
      "oy_no": "27.2.",
      "puanlama": {
       "tam": "27.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "120/480 = 1/4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («120/480 = 1/4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "120 ÷ 480 = 1/4",
+      "kismi": "KISMİ PUAN (1 PUAN): 120/480 kesrini yazıp sadeleştirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ece'nin yorumunu destekleyiniz.",
-     "beklenen": "II hem daha büyüktür hem de farklı sınıflardan oluşur; okulu daha iyi temsil eder",
+     "kok": "**Ece'nin yorumunu şemadaki iki bilgiye dayanarak değerlendiriniz.**",
+     "beklenen": "Doğrudur; II hem 120 kişiyle daha büyüktür hem de 6 farklı sınıftan öğrenci içerir.",
      "puan": 3,
      "oy_no": "27.3.",
      "puanlama": {
       "tam": "27.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "II hem daha büyüktür hem de farklı sınıflardan oluşur; okulu daha iyi temsil eder",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («II hem daha büyüktür hem de farklı sınıflardan oluşur; okulu daha iyi temsil eder») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Doğrudur; II hem 120 kişiyle daha büyüktür hem de 6 farklı sınıftan öğrenci içerir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız kişi sayısını ya da yalnız sınıf çeşitliliğini kullanan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1669,76 +1722,81 @@
    "sonuc": "1/4.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) Az kişiyle ve yalnız bir kulüpten seçilen öğrencilerle yapılmıştır; b) 120/480 = 1/4; c) II hem daha büyüktür hem de farklı sınıflardan oluşur; okulu daha iyi temsil eder",
+   "beklenen": "a) Yalnız 15 öğrenciye sorulmuştur ve hepsi satranç kulübündendir.; b) 120 ÷ 480 = 1/4; c) Doğrudur; II hem 120 kişiyle daha büyüktür hem de 6 farklı sınıftan öğrenci içerir.",
    "uyaran": "resim",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G103.png",
    "bilesen": "b",
    "no": 27,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K13 yorumu destekle + gerekçe · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "bilesen": "c",
+   "no": 28,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG7",
    "zorluk": "zor",
-   "kok": "Bir haber bülteninde A ve B şehirlerinin günlük yağış miktarları iki ayrı grafikte aynı boyda sütunlarla verilmiştir. Defne, \"Sütunlar eşit görünse de B'deki yağış A'dakinin 10 katıdır.\" demiştir.",
+   "uyaran": "grafik",
+   "baglam": true,
+   "baglam_alani": "yağış bülteni",
+   "kok_tipi": "olumlu",
+   "kok": "Bir haber bülteninde A ve B şehirlerinin günlük yağış miktarları iki ayrı grafikte gösterilmiştir. Bülteni izleyen Defne \"İki şehre aynı miktarda yağmur yağmış.\" demiştir.",
+   "ilke": "İki veri, ancak aynı ölçekle çizildiğinde sütun boylarından karşılaştırılabilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "A şehrindeki yağışı okuyunuz.",
-     "beklenen": "4 mm",
+     "kok": "**Defne'yi yanıltan özelliği iki grafikteki değerleri okuyarak açıklayınız.**",
+     "beklenen": "Sütunlar aynı boydadır ama eksenler farklıdır (0–5 ve 0–50); A'ya 4 mm, B'ye 40 mm yağmıştır.",
      "puan": 4,
      "oy_no": "28.1.",
      "puanlama": {
       "tam": "28.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4 mm",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Sütunlar aynı boydadır ama eksenler farklıdır (0–5 ve 0–50); A'ya 4 mm, B'ye 40 mm yağmıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yağışları 4 ve 40 mm okuyup eksenlerin farklı olduğunu yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "B şehrindeki yağışı okuyunuz.",
-     "beklenen": "40 mm",
+     "kok": "**İki yağışı, dikey ekseni 0'dan 50'ye giden tek bir sütun grafiğinde çiziniz.**",
+     "beklenen": "A sütunu 4'e, B sütunu 40'a kadar çizilir; iki sütun aynı ölçeği kullanır.",
      "puan": 3,
      "oy_no": "28.2.",
      "puanlama": {
       "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "40 mm",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "A sütunu 4'e, B sütunu 40'a kadar çizilir; iki sütun aynı ölçeği kullanır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Ortak ekseni doğru çizip sütunlardan birini yanlış yüksekliğe getiren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Defne'nin yorumunu destekleyiniz.",
-     "beklenen": "40 = 10 · 4; eksenler 0–5 ve 0–50 olarak farklı ölçeklidir",
+     "kok": "**Yeni grafikte A sütununun B sütununun kaçta kaçı uzunlukta görüneceğini bulunuz.**",
+     "beklenen": "4 ÷ 40 = 1/10",
      "puan": 3,
      "oy_no": "28.3.",
      "puanlama": {
       "tam": "28.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "40 = 10 · 4; eksenler 0–5 ve 0–50 olarak farklı ölçeklidir",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («40 = 10 · 4; eksenler 0–5 ve 0–50 olarak farklı ölçeklidir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "4 ÷ 40 = 1/10",
+      "kismi": "KISMİ PUAN (1 PUAN): B'nin 36 mm fazla olduğunu yazıp oranı bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Farklı ölçekli grafikler değerlerle karşılaştırılır.",
-   "veri": "",
-   "sonuc": "4 mm ve 40 mm.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) 4 mm; b) 40 mm; c) 40 = 10 · 4; eksenler 0–5 ve 0–50 olarak farklı ölçeklidir",
-   "uyaran": "grafik",
+   "beklenen": "a) Sütunlar aynı boydadır ama eksenler farklıdır (0–5 ve 0–50); A'ya 4 mm, B'ye 40 mm yağmıştır.; b) A sütunu 4'e, B sütunu 40'a kadar çizilir; iki sütun aynı ölçeği kullanır.; c) 4 ÷ 40 = 1/10",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G129.png",
-   "bilesen": "c",
-   "no": 28,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · zor · K13 yorumu destekle + gerekçe · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "tur": "açık uçlu",
@@ -1748,40 +1806,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Aynı veriyi dikey ekseni 0'dan başlayan bir sütun grafiğiyle çiziniz.",
-     "beklenen": "1. hafta 84, 2. hafta 88, 3. hafta 86, 4. hafta 90 sütunları; eksen 0–100",
+     "kok": "**Aynı veriyi dikey ekseni 0'dan 100'e giden bir sütun grafiğiyle çiziniz.**",
+     "beklenen": "1. hafta 84, 2. hafta 88, 3. hafta 86, 4. hafta 90 yüksekliğinde sütunlar",
      "puan": 4,
      "oy_no": "29.1.",
      "puanlama": {
       "tam": "29.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1. hafta 84, 2. hafta 88, 3. hafta 86, 4. hafta 90 sütunları; eksen 0–100",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam_cevap": "1. hafta 84, 2. hafta 88, 3. hafta 86, 4. hafta 90 yüksekliğinde sütunlar",
+      "kismi": "KISMİ PUAN (2 PUAN): Ekseni 0–100 çizip dört sütundan en az ikisini doğru yüksekliğe getiren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yeni grafikte farklar nasıl görünür?",
-     "beklenen": "Sütun boyları birbirine çok yakın, farklar küçük görünür",
+     "kok": "**İki grafikte 1. hafta ile 4. hafta arasındaki farkın nasıl göründüğünü karşılaştırınız.**",
+     "beklenen": "İlkinde 4. hafta sütunu 1. haftanınkinin 2,5 katıdır (10 ve 4 birim); yenisinde boylar neredeyse eşittir.",
      "puan": 3,
      "oy_no": "29.2.",
      "puanlama": {
       "tam": "29.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Sütun boyları birbirine çok yakın, farklar küçük görünür",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Sütun boyları birbirine çok yakın, farklar küçük görünür») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "İlkinde 4. hafta sütunu 1. haftanınkinin 2,5 katıdır (10 ve 4 birim); yenisinde boylar neredeyse eşittir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız yeni grafikte farkın küçüldüğünü yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Eksen 80'den başlatılacaksa ne yapılmalıdır?",
-     "beklenen": "Eksen kırığı işareti konmalı ve okuyucu uyarılmalıdır",
+     "kok": "**İlk grafiği yanıltmadan kullanmak isteyen okula bir öneri yazınız.**",
+     "beklenen": "Eksene kırık işareti konmalı ya da sütunların üstüne değerleri yazılmalıdır.",
      "puan": 3,
      "oy_no": "29.3.",
      "puanlama": {
       "tam": "29.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Eksen kırığı işareti konmalı ve okuyucu uyarılmalıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Eksen kırığı işareti konmalı ve okuyucu uyarılmalıdır») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Eksene kırık işareti konmalı ya da sütunların üstüne değerleri yazılmalıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Okuyucu uyarılmalı.\" deyip bunun nasıl yapılacağını yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1791,15 +1849,16 @@
    "sonuc": "84, 88, 86, 90.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 1. hafta 84, 2. hafta 88, 3. hafta 86, 4. hafta 90 sütunları; eksen 0–100; b) Sütun boyları birbirine çok yakın, farklar küçük görünür; c) Eksen kırığı işareti konmalı ve okuyucu uyarılmalıdır",
+   "beklenen": "a) 1. hafta 84, 2. hafta 88, 3. hafta 86, 4. hafta 90 yüksekliğinde sütunlar; b) İlkinde 4. hafta sütunu 1. haftanınkinin 2,5 katıdır (10 ve 4 birim); yenisinde boylar neredeyse eşittir.; c) Eksene kırık işareti konmalı ya da sütunların üstüne değerleri yazılmalıdır.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G45.png",
    "bilesen": "a",
    "no": 29,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · kolay · K14 model çizdir · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1809,40 +1868,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Bir simge 200 kitap olacak biçimde resimli grafiği yeniden çiziniz.",
-     "beklenen": "5-A: 2 simge; 5-B: 6 simge (eş büyüklükte)",
+     "kok": "**Bir simge 200 kitabı gösterecek biçimde grafiği yeniden çiziniz.**",
+     "beklenen": "5-A için 400 ÷ 200 = 2, 5-B için 1200 ÷ 200 = 6 eş simge çizilir.",
      "puan": 4,
      "oy_no": "30.1.",
      "puanlama": {
       "tam": "30.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "5-A: 2 simge; 5-B: 6 simge (eş büyüklükte)",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam_cevap": "5-A için 400 ÷ 200 = 2, 5-B için 1200 ÷ 200 = 6 eş simge çizilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Simge sayılarını 2 ve 6 bulup simgeleri farklı büyüklükte çizen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her sınıf için simge sayısını yazınız.",
-     "beklenen": "2 ve 6",
+     "kok": "**Panodaki resimlerde 5-B'nin kitabının kaç kat büyük alanda göründüğünü bulunuz; en ve boy 3'er kat büyütülmüştür.**",
+     "beklenen": "3 · 3 = 9 kat",
      "puan": 3,
      "oy_no": "30.2.",
      "puanlama": {
       "tam": "30.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2 ve 6",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («2 ve 6») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "3 · 3 = 9 kat",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız kenar oranı olan 3 katı yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yeni grafiğin neden daha doğru olduğunu açıklayınız.",
-     "beklenen": "Simge sayısı değerle orantılıdır; alan yanılgısı olmaz",
+     "kok": "**Sizin grafiğinizin neden daha doğru olduğunu açıklayınız.**",
+     "beklenen": "Simge sayısı 2'den 6'ya, bağış gibi 3 katına çıkar; panoda ise görüntü 9 kat büyümüştür.",
      "puan": 3,
      "oy_no": "30.3.",
      "puanlama": {
       "tam": "30.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Simge sayısı değerle orantılıdır; alan yanılgısı olmaz",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Simge sayısı değerle orantılıdır; alan yanılgısı olmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Simge sayısı 2'den 6'ya, bağış gibi 3 katına çıkar; panoda ise görüntü 9 kat büyümüştür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Simgeler eşit.\" deyip 3 kat ile 9 katı karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1852,15 +1911,16 @@
    "sonuc": "2 ve 6 simge.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 5-A: 2 simge; 5-B: 6 simge (eş büyüklükte); b) 2 ve 6; c) Simge sayısı değerle orantılıdır; alan yanılgısı olmaz",
+   "beklenen": "a) 5-A için 400 ÷ 200 = 2, 5-B için 1200 ÷ 200 = 6 eş simge çizilir.; b) 3 · 3 = 9 kat; c) Simge sayısı 2'den 6'ya, bağış gibi 3 katına çıkar; panoda ise görüntü 9 kat büyümüştür.",
    "uyaran": "resim",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G93.png",
    "bilesen": "b",
    "no": 30,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · orta · K14 model çizdir · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
@@ -1870,40 +1930,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Eksik yılları grafik üzerinde işaretleyiniz.",
-     "beklenen": "2017 ve 2018 (2016 ile 2019 arası)",
+     "kok": "**Yatay eksende yazılmayan yılları grafik üzerinde işaretleyiniz.**",
+     "beklenen": "2016 ile 2019 arasına 2017 ve 2018 yazılır.",
      "puan": 4,
      "oy_no": "31.1.",
      "puanlama": {
       "tam": "31.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2017 ve 2018 (2016 ile 2019 arası)",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam_cevap": "2016 ile 2019 arasına 2017 ve 2018 yazılır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Eksik yıllardan yalnız birini doğru yere yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "2016 ile 2019 arası kaç yıldır?",
-     "beklenen": "3",
+     "kok": "**2016–2019 döneminde yıllık ortalama artışı bulunuz.**",
+     "beklenen": "(59 − 44) ÷ 3 = 5 bin ziyaretçi",
      "puan": 3,
      "oy_no": "31.2.",
      "puanlama": {
       "tam": "31.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "(59 − 44) ÷ 3 = 5 bin ziyaretçi",
+      "kismi": "KISMİ PUAN (1 PUAN): Farkı 15 bin bulup 3 yıla bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu dönemde yıllık ortalama artışı bulunuz.",
-     "beklenen": "(59 − 44) ÷ 3 = 5 bin",
+     "kok": "**Müzenin \"2016'dan sonra ziyaretçi birden patladı.\" yorumunu 2015–2016 artışıyla karşılaştırarak değerlendiriniz.**",
+     "beklenen": "2015–2016 artışı 4 bin, sonraki yıllık ortalama artış 5 bindir; \"patladı\" sözü abartılıdır, dik görünüm eksik yıllardan kaynaklanır.",
      "puan": 3,
      "oy_no": "31.3.",
      "puanlama": {
       "tam": "31.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(59 − 44) ÷ 3 = 5 bin",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(59 − 44) ÷ 3 = 5 bin») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2015–2016 artışı 4 bin, sonraki yıllık ortalama artış 5 bindir; \"patladı\" sözü abartılıdır, dik görünüm eksik yıllardan kaynaklanır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yorumun abartılı olduğunu yazıp 4 bin ile 5 bini karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -1913,76 +1973,87 @@
    "sonuc": "5 bin.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 2017 ve 2018 (2016 ile 2019 arası); b) 3; c) (59 − 44) ÷ 3 = 5 bin",
+   "beklenen": "a) 2016 ile 2019 arasına 2017 ve 2018 yazılır.; b) (59 − 44) ÷ 3 = 5 bin ziyaretçi; c) 2015–2016 artışı 4 bin, sonraki yıllık ortalama artış 5 bindir; \"patladı\" sözü abartılıdır, dik görünüm eksik yıllardan kaynaklanır.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G54.png",
    "bilesen": "a",
    "no": 31,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · kolay · K15 görsel üzerinde işaretle · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "bilesen": "b",
+   "no": 32,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG3",
    "zorluk": "kolay",
-   "kok": "Üç ilçenin hava kalitesi puanları, dikey ekseni 40'tan başlayan I ve II numaralı iki sütun grafiğiyle gösterilmiştir.",
+   "uyaran": "grafik",
+   "baglam": true,
+   "baglam_alani": "baraj doluluğu",
+   "kok_tipi": "olumlu",
+   "kok": "Bir haber sitesi, nisan–haziran verilerine dayanarak \"Barajımız hızla boşalıyor!\" haberini yapmıştır. Barajın altı aylık doluluk oranları (%) grafiktedir.",
+   "ilke": "Yalnız bir dönemi seçmek, bütün verinin anlattığından farklı bir izlenim verebilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/032_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/032_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "II'deki eksen kırığı işaretini grafik üzerinde gösteriniz.",
-     "beklenen": "Dikey eksenin alt ucundaki kırık işareti",
+     "kok": "**Nisandan hazirana doluluk oranındaki değişimi bulunuz.**",
+     "beklenen": "58 − 47 = 11 yüzde puanı azalmıştır.",
      "puan": 4,
      "oy_no": "32.1.",
      "puanlama": {
       "tam": "32.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Dikey eksenin alt ucundaki kırık işareti",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «Dikey eksenin alt ucundaki kırık işareti»).",
+      "tam_cevap": "58 − 47 = 11 yüzde puanı azalmıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 58 ve 47 değerlerini doğru okuyup farkı bulmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "I numaralı grafiğin eksikliğini yazınız.",
-     "beklenen": "Eksen 40'tan başladığı hâlde uyarı işareti yoktur",
+     "kok": "**Ocaktan hazirana değişimi hesaplayarak haberdeki izlenimle karşılaştırınız.**",
+     "beklenen": "47 − 40 = 7 puan artmıştır; altı ay birlikte düşünülünce doluluk ocaktakinden yüksektir.",
      "puan": 3,
      "oy_no": "32.2.",
      "puanlama": {
       "tam": "32.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Eksen 40'tan başladığı hâlde uyarı işareti yoktur",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Eksen 40'tan başladığı hâlde uyarı işareti yoktur»).",
+      "tam_cevap": "47 − 40 = 7 puan artmıştır; altı ay birlikte düşünülünce doluluk ocaktakinden yüksektir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 7 puanlık artışı bulup haberle karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "G ile E arasındaki gerçek farkı bulunuz.",
-     "beklenen": "45 − 42 = 3",
+     "kok": "**Haberin doğruluğunu denetlemek için gereken bir ek veriyi nedeniyle yazınız.**",
+     "beklenen": "Önceki yılların aynı aylardaki doluluk oranları; yazın azalmanın her yıl olup olmadığı anlaşılır.",
      "puan": 3,
      "oy_no": "32.3.",
      "puanlama": {
       "tam": "32.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "45 − 42 = 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («45 − 42 = 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Önceki yılların aynı aylardaki doluluk oranları; yazın azalmanın her yıl olup olmadığı anlaşılır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Ek veriyi yazıp ne işe yarayacağını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Kırık eksen işareti okuyucuyu uyarır.",
-   "veri": "",
-   "sonuc": "3.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) Dikey eksenin alt ucundaki kırık işareti; b) Eksen 40'tan başladığı hâlde uyarı işareti yoktur; c) 45 − 42 = 3",
-   "uyaran": "grafik",
-   "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G140.png",
-   "bilesen": "b",
-   "no": 32,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · kolay · K15 görsel üzerinde işaretle · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "beklenen": "a) 58 − 47 = 11 yüzde puanı azalmıştır.; b) 47 − 40 = 7 puan artmıştır; altı ay birlikte düşünülünce doluluk ocaktakinden yüksektir.; c) Önceki yılların aynı aylardaki doluluk oranları; yazın azalmanın her yıl olup olmadığı anlaşılır."
   },
   {
    "tur": "açık uçlu",
@@ -1992,40 +2063,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Taraflı olmayan bir anketin adımlarını yazınız.",
-     "beklenen": "1) Soruyu belirle. 2) Farklı sınıflardan rastgele öğrenci seç. 3) Soruyu sor. 4) Sonuçları tabloya ve grafiğe aktar. 5) Yorumla",
+     "kok": "**Ali'nin sonucunun neden yanıltıcı olduğunu karttaki iki bilgiyle açıklayınız.**",
+     "beklenen": "Anket futbol sahasında yapılmıştır ve top oynayan 16 öğrenciye sorulmuştur; futbolu sevenlerin seçilme olasılığı yüksektir.",
      "puan": 4,
      "oy_no": "33.1.",
      "puanlama": {
       "tam": "33.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) Soruyu belirle. 2) Farklı sınıflardan rastgele öğrenci seç. 3) Soruyu sor. 4) Sonuçları tabloya ve grafiğe aktar. 5) Yorumla",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («1) Soruyu belirle. 2) Farklı sınıflardan rastgele öğrenci seç. 3) Soruyu sor. 4) Sonuçları tabloya ve grafiğe aktar. 5) Yorumla») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Anket futbol sahasında yapılmıştır ve top oynayan 16 öğrenciye sorulmuştur; futbolu sevenlerin seçilme olasılığı yüksektir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız yeri ya da yalnız katılımcıları gösteren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Örneklem için bir büyüklük öneriniz ve gerekçelendiriniz.",
-     "beklenen": "Örneğin her sınıftan 10 öğrenci; okulun her kesimi temsil edilir",
+     "kok": "**Okulda her sınıf düzeyinden 120 öğrenci vardır. Her düzeyi eşit temsil eden 40 kişilik bir örneklem planlayınız.**",
+     "beklenen": "Dört düzeyin her birinden rastgele 10 öğrenci seçilir: 4 · 10 = 40.",
      "puan": 3,
      "oy_no": "33.2.",
      "puanlama": {
       "tam": "33.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örneğin her sınıftan 10 öğrenci; okulun her kesimi temsil edilir",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Örneğin her sınıftan 10 öğrenci; okulun her kesimi temsil edilir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Dört düzeyin her birinden rastgele 10 öğrenci seçilir: 4 · 10 = 40.",
+      "kismi": "KISMİ PUAN (1 PUAN): Her düzeyden 10 öğrenci yazıp seçimin rastgele yapılacağını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ali'nin ilk sonucunun neden yanıltıcı olduğunu yazınız.",
-     "beklenen": "Yalnız futbol sahasında top oynayan 16 öğrenciye sorulmuştur; örneklem taraflıdır",
+     "kok": "**Yeni ankette futbolun oranı Ali'nin bulduğundan düşük çıkarsa bunun ne anlama geleceğini yazınız.**",
+     "beklenen": "Ali'nin %75'lik oranı (12 ÷ 16) okulun değil, sahadakilerin tercihini göstermiştir.",
      "puan": 3,
      "oy_no": "33.3.",
      "puanlama": {
       "tam": "33.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yalnız futbol sahasında top oynayan 16 öğrenciye sorulmuştur; örneklem taraflıdır",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Ali'nin %75'lik oranı (12 ÷ 16) okulun değil, sahadakilerin tercihini göstermiştir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Ali yanılmış.\" deyip oranın kime ait olduğunu yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -2035,119 +2106,124 @@
    "sonuc": "Taraflı örneklem.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 1) Soruyu belirle. 2) Farklı sınıflardan rastgele öğrenci seç. 3) Soruyu sor. 4) Sonuçları tabloya ve grafiğe aktar. 5) Yorumla; b) Örneğin her sınıftan 10 öğrenci; okulun her kesimi temsil edilir; c) Yalnız futbol sahasında top oynayan 16 öğrenciye sorulmuştur; örneklem taraflıdır",
+   "beklenen": "a) Anket futbol sahasında yapılmıştır ve top oynayan 16 öğrenciye sorulmuştur; futbolu sevenlerin seçilme olasılığı yüksektir.; b) Dört düzeyin her birinden rastgele 10 öğrenci seçilir: 4 · 10 = 40.; c) Ali'nin %75'lik oranı (12 ÷ 16) okulun değil, sahadakilerin tercihini göstermiştir.",
    "uyaran": "resim",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G133.png",
    "bilesen": "a",
    "no": 33,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · kolay · K16 adım listesi · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "tur": "açık uçlu",
-   "oyss_kalip": "K16 adım listesi",
+   "bilesen": "b",
+   "no": 34,
+   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "kolay",
-   "kok": "Bir spor salonunun aylık üyelik ücretleri çizgi grafiğiyle gösterilmiştir. Üyelerden biri \"Ücret çok arttı.\" demiştir; bu iddia denetlenecektir.",
+   "uyaran": "grafik",
+   "baglam": true,
+   "baglam_alani": "spor salonu ücreti",
+   "kok_tipi": "olumlu",
+   "kok": "Bir spor salonunun aylık üyelik ücretleri grafiktedir. Salon mayısta öğrencilere %10 indirim başlatmış ve \"Zam yaptık ama öğrenciler ocaktakinden az ödüyor.\" duyurusu asmıştır. İndirim ocakta yoktu.",
+   "ilke": "Bir duyuru, sözünü ettiği iki değer hesaplanıp karşılaştırılarak sınanır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "İddiayı denetleme adımlarını yazınız.",
-     "beklenen": "1) Ocak ve mayıs ücretlerini oku. 2) Farkı bul. 3) Farkı ilk ücrete oranla. 4) İddiayla karşılaştır",
+     "kok": "**Ocaktan mayısa ücretteki artışı bulunuz.**",
+     "beklenen": "430 − 410 = 20 TL",
      "puan": 4,
      "oy_no": "34.1.",
      "puanlama": {
       "tam": "34.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) Ocak ve mayıs ücretlerini oku. 2) Farkı bul. 3) Farkı ilk ücrete oranla. 4) İddiayla karşılaştır",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («1) Ocak ve mayıs ücretlerini oku. 2) Farkı bul. 3) Farkı ilk ücrete oranla. 4) İddiayla karşılaştır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "430 − 410 = 20 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Ücretleri 410 ve 430 okuyup farkı yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ücret kaç TL artmıştır?",
-     "beklenen": "430 − 410 = 20 TL",
+     "kok": "**Bir öğrencinin mayısta ödeyeceği ücreti hesaplayınız.**",
+     "beklenen": "430 · 10 ÷ 100 = 43; 430 − 43 = 387 TL",
      "puan": 3,
      "oy_no": "34.2.",
      "puanlama": {
       "tam": "34.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "430 − 410 = 20 TL",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («430 − 410 = 20 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "430 · 10 ÷ 100 = 43; 430 − 43 = 387 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): İndirimi 43 TL bulup ücretten çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Artış yaklaşık yüzde kaçtır? İddia doğru mudur?",
-     "beklenen": "20 ÷ 410 ≈ %5; \"çok arttı\" ifadesi abartılıdır",
+     "kok": "**Duyurunun doğru olup olmadığını iki ayın ücretini karşılaştırarak belirleyiniz.**",
+     "beklenen": "Doğrudur; öğrenci ocakta 410 TL, mayısta 387 TL öder, 23 TL daha az öder.",
      "puan": 3,
      "oy_no": "34.3.",
      "puanlama": {
       "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "20 ÷ 410 ≈ %5; \"çok arttı\" ifadesi abartılıdır",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («20 ÷ 410 ≈ %5; \"çok arttı\" ifadesi abartılıdır») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Doğrudur; öğrenci ocakta 410 TL, mayısta 387 TL öder, 23 TL daha az öder.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Doğru\" deyip 410 ile 387'yi karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "ilke": "Artış iddiası oranla denetlenir.",
-   "veri": "",
-   "sonuc": "20 TL; ≈ %5.",
-   "baglam": true,
    "puan": 10,
-   "beklenen": "a) 1) Ocak ve mayıs ücretlerini oku. 2) Farkı bul. 3) Farkı ilk ücrete oranla. 4) İddiayla karşılaştır; b) 430 − 410 = 20 TL; c) 20 ÷ 410 ≈ %5; \"çok arttı\" ifadesi abartılıdır",
-   "uyaran": "grafik",
+   "beklenen": "a) 430 − 410 = 20 TL; b) 430 · 10 ÷ 100 = 43; 430 − 43 = 387 TL; c) Doğrudur; öğrenci ocakta 410 TL, mayısta 387 TL öder, 23 TL daha az öder.",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G86.png",
-   "bilesen": "b",
-   "no": 34,
-   "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
-   "etiket": "7 · Matematik · OYSS · kolay · K16 adım listesi · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "tur": "açık uçlu",
    "oyss_kalip": "K16 adım listesi",
    "zorluk": "zor",
-   "kok": "\"Hangi meyveleri seversiniz?\" anketinin daire grafiğinde yüzdelerin toplamı 130'dur.",
+   "kok": "\"Hangi meyveleri seversiniz?\" anketinin sonuçları daire grafiğiyle duyurulmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiği düzeltme adımlarını yazınız.",
-     "beklenen": "1) Toplamı denetle (130). 2) Çoklu seçim yapıldığını belirle. 3) Daire grafiği yerine sütun grafiği seç. 4) Her meyvenin yüzdesini ayrı sütunla çiz",
+     "kok": "**Yüzdelerin toplamını bularak anketin nasıl uygulandığı hakkında bir çıkarım yazınız.**",
+     "beklenen": "50 + 35 + 45 = 130; öğrenciler birden çok meyve seçebilmiştir.",
      "puan": 4,
      "oy_no": "35.1.",
      "puanlama": {
       "tam": "35.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) Toplamı denetle (130). 2) Çoklu seçim yapıldığını belirle. 3) Daire grafiği yerine sütun grafiği seç. 4) Her meyvenin yüzdesini ayrı sütunla çiz",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «1) Toplamı denetle (130). 2) Çoklu seçim yapıldığını belirle. 3) Daire grafiği yerine sütun grafiği seç. 4) Her meyvenin yüzdesini ayrı sütunla çiz»).",
+      "tam_cevap": "50 + 35 + 45 = 130; öğrenciler birden çok meyve seçebilmiştir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamı 130 bulup nedenini yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sütun grafiğindeki değerleri yazınız.",
-     "beklenen": "Elma %50, muz %35, çilek %45",
+     "kok": "**Aynı veriyi gösterecek uygun grafik türünü seçerek değerlerini yazınız.**",
+     "beklenen": "Sütun grafiği: elma %50, muz %35, çilek %45",
      "puan": 3,
      "oy_no": "35.2.",
      "puanlama": {
       "tam": "35.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Elma %50, muz %35, çilek %45",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Elma %50, muz %35, çilek %45») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Sütun grafiği: elma %50, muz %35, çilek %45",
+      "kismi": "KISMİ PUAN (1 PUAN): Sütun grafiğini seçip değerleri yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yeni grafikteki %50 değerini yorumlayınız.",
-     "beklenen": "Katılımcıların yarısı elmayı sevdiği meyveler arasında işaretlemiştir",
+     "kok": "**\"Elma dilimi yarım daire olmalıydı.\" diyen bir öğrencinin haklı olup olmadığını açıklayınız.**",
+     "beklenen": "Yüzde olarak haklıdır; %50 yarım daire demektir. Ancak öteki iki dilim 80 olduğundan kalan yarıya sığmaz; bu veri daire grafiğine uygun değildir.",
      "puan": 3,
      "oy_no": "35.3.",
      "puanlama": {
       "tam": "35.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Katılımcıların yarısı elmayı sevdiği meyveler arasında işaretlemiştir",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Katılımcıların yarısı elmayı sevdiği meyveler arasında işaretlemiştir»).",
+      "tam_cevap": "Yüzde olarak haklıdır; %50 yarım daire demektir. Ancak öteki iki dilim 80 olduğundan kalan yarıya sığmaz; bu veri daire grafiğine uygun değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): %50'nin yarım daire olduğunu yazıp öteki dilimlerin sığmayacağını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -2157,15 +2233,16 @@
    "sonuc": "%50, %35, %45.",
    "baglam": true,
    "puan": 10,
-   "beklenen": "a) 1) Toplamı denetle (130). 2) Çoklu seçim yapıldığını belirle. 3) Daire grafiği yerine sütun grafiği seç. 4) Her meyvenin yüzdesini ayrı sütunla çiz; b) Elma %50, muz %35, çilek %45; c) Katılımcıların yarısı elmayı sevdiği meyveler arasında işaretlemiştir",
+   "beklenen": "a) 50 + 35 + 45 = 130; öğrenciler birden çok meyve seçebilmiştir.; b) Sütun grafiği: elma %50, muz %35, çilek %45; c) Yüzde olarak haklıdır; %50 yarım daire demektir. Ancak öteki iki dilim 80 olduğundan kalan yarıya sığmaz; bu veri daire grafiğine uygun değildir.",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/7/MAT.7.6.2/M762_G117.png",
    "bilesen": "c",
    "no": 35,
    "ogrenme_ciktisi": "MAT.7.6.2 Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
-   "surum": 1,
+   "surum": 3,
    "etiket": "7 · Matematik · OYSS · zor · K16 adım listesi · MAT.7.6.2",
-   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak"
+   "kaynak": "Program MAT.7.6.2 · Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }

@@ -25,3 +25,11 @@ Kural kaynağı: `/mnt/project-files/fewrite_motorlar/soru-yazim-motoru/SKILL.md
 - Başka kazanımlarda kullanılan bağlam ve sayıların kopyası (aynı olayı yalnız sayı değiştirerek yazma).
 - 8. sınıf 2018 programı, 5-7 Maarif programıdır.
 - Git komutu çalıştırma, başka klasöre yazma; commit'i ana iş yapar.
+
+## 19 Aralık'ta yazılan setler (7. sınıf ve M.8.1.1.x, M.8.1.2.x)
+Bu setlerde görseller zaten tekil ve dil onaylı; baştan yazma, kusuru onar:
+- `python3 -I /mnt/project-files/fewrite_motorlar/soru-yazim-motoru/scripts/soru_denetle.py ../7_sinif/<KOD> --liste` ile listeyi al, ama bütün soruları kendin oku.
+- Kısa çözüm (SY3), genel ya da aynı gerekçe (SY2), genel kısmi puan (SY6), emir kipi olmayan görev (SY7), zayıf şık (SY8) → `onar(no, ilke=…, sonuc=…, celdiriciler={…})` / `oonar(no, parts=[…])`.
+- Aynı düşünme işi + aynı uyaran türü tekrar ediyorsa, soru ezber ya da bağlam süs ise → `yeni` / `oyeni` (görseli işe yarıyorsa yeni soruyu o görselin verisine kur: `eski = Q["test"][no]["gorsel"]` al, `yeni(...)` sonrası `Q["test"][no]["gorsel"] = eski` yaz ve `uyaran` alanını düzelt).
+- Sorunsuz olanlar `birak(…)`.
+- SY1 bağlamı görselden gelen kısa kökte yanlış alarm olabilir.

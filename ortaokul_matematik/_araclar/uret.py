@@ -27,7 +27,8 @@ def _gorsel(t, no, q, g, islev):
     if not g: return
     tur, *a = g; q["gorsel_islev"] = islev or "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
     if tur == "ai":
-        ad = f"{kod.replace('.', '')}_{'O' if t == 'OYSS' else 'T'}{no:03d}"; q["gorsel"] = f"gorseller/{ad}.png"; q["gorsel_bekleyen"] = True
+        ad = f"{kod.replace('.', '')}_{'O' if t == 'OYSS' else 'T'}{no:03d}"; q["gorsel"] = f"gorseller/{ad}.png"; q["gorsel_bekleyen"] = not os.path.exists(f"{KL}/{t}/gorseller/{ad}.png")
+        if not q["gorsel_bekleyen"]: del q["gorsel_bekleyen"]
         q["uyaran"] = "görsel"; istem.append(dict(ad=ad + ".png", hedef=f"ortaokul_matematik/{S}_sinif/{kod}/{t}/gorseller/{ad}.png", istem=a[0], etiket=a[1] if len(a) > 1 else []))
         q["gorsel_istem"] = a[0]; return
     kw = a.pop() if a and isinstance(a[-1], dict) and a[-1].get("_kw") else {}; kw = {k: v for k, v in kw.items() if k != "_kw"}

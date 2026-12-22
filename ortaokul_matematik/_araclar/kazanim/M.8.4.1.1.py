@@ -17,6 +17,7 @@ onar(25, kok="İki satış ekibinin dört aylık satışları grafiktedir. Kesik
 onar(31, kok="Üç manavın bir günde sattığı meyveler (kg) sütun grafiğindedir.\n\nÜçünün toplamında en çok satılan meyve ile 3. manavın en çok sattığı meyve sırasıyla hangisidir?")
 onar(32, kok="Ali ile Elif, kumbaralarına her ay grafikteki gibi sabit miktarda para atmayı sürdürecektir.\n\nAli'nin parası Elif'inkinden ilk kez 50 TL fazla olduğunda Ali'nin kumbarasında kaç TL bulunur?")
 onar(34, kok="Bir öğrencinin üç denemedeki netleri hem tabloya hem sütun grafiğine yazılmıştır. Tablonun iki hücresi soru işaretidir.\n\nMatematik ve Türkçe satırlarındaki soru işaretlerinin yerine sırasıyla hangi sayılar gelir?")
+Q["test"][34].pop("tablo", None)
 onar(35, kok="Üç aracın yola çıktıktan sonra aldıkları toplam yol (km) çizgi grafiğindedir.\n\nİlk saatte en çok yol alan araç ile üçüncü saatte en çok yol alan araç sırasıyla hangileridir?")
 onar(40, kok="Dört okul kulübünün 2023, 2024 ve 2025'teki üye sayıları grafikte gösterilmiştir.\n\n2023'ten 2025'e en çok büyüyen kulübün üye sayısı kaç artmıştır?")
 onar(42, kok="Üç barajın hazirandan ekime doluluk oranları (%) çizgi grafiğindedir. Yükselme de alçalma da değişim sayılacaktır.\n\nHaziran ile ekim arasında en çok değişen baraj ve değişim miktarı hangisidir?", s=["X ve Z, 40'ar puan","Yalnız X, 40 puan","Yalnız Z, 70 puan","Yalnız Y, 10 puan"], c=["Yalnız azalmayı değişim sayar, Z'nin artışını görmez.","Z'nin değişimi yerine ekim ayındaki değerini okur.","En çok değişen yerine en az değişen barajı bulur."])

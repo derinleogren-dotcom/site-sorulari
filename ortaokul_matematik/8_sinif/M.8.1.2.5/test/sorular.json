@@ -27,12 +27,12 @@
    "veri": "",
    "sonuc": "1,5 · 10<sup>8</sup>: virgül 8 basamak sağa kayar → 150 000 000 km.",
    "celdiriciler": {
-    "A": "Üssü 6 alan öğrenci bunu bulur.",
-    "B": "Üssü 7 alan öğrenci bunu bulur.",
-    "D": "Üssü 9 alan öğrenci bunu bulur."
+    "A": "Virgülü 8 yerine 6 basamak kaydırır; 1,5 · 10<sup>6</sup> bulur.",
+    "B": "5'i de sayarak 8 yerine 7 basamak kaydırır; 1,5 · 10<sup>7</sup> bulur.",
+    "D": "1,5'in sağına 8 sıfır ekler; 5'in basamağını saymaz."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G81.png",
    "cizim": {
     "tur": "şema",
@@ -40,7 +40,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -97,12 +98,12 @@
    "veri": "",
    "sonuc": "6 · 10<sup>3</sup> ÷ 3 · 10<sup>−6</sup> = 2 · 10<sup>3−(−6)</sup> = 2 · 10<sup>9</sup>.",
    "celdiriciler": {
-    "A": "Negatif üssü pozitif gibi çıkaran öğrenci bunu seçer.",
+    "A": "−6'yı 6 sayıp yalnız filin üssünü yazar, bölmeyi 10<sup>3</sup> ile bitirir.",
     "B": "Üsleri toplayan öğrenci bunu seçer.",
     "C": "Bölmek yerine çarpan öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G03.png",
    "cizim": {
     "tur": "şema",
@@ -110,7 +111,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -324,30 +326,34 @@
   },
   {
    "no": 10,
-   "mantik": "K2",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG13",
    "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Biyoloji kitabındaki çizimde bir bakteri ile bir virüsün yaklaşık uzunlukları metre cinsinden yazılmıştır.\n\nÇizime göre bakterinin uzunluğu virüsün uzunluğunun kaç katıdır?",
+   "uyaran": "şema",
+   "kok": "Bir bakteri ile bir virüsün yaklaşık uzunlukları çizimde verilmiştir. Uzunluğu 1 · 10<sup>−5</sup> m olan bir çizgi üzerine önce uç uca 6 bakteri diziliyor, kalan bölüm uç uca virüslerle dolduruluyor.\n\nÇizgi üzerine kaç virüs dizilir?",
+   "ilke": "Farklı üslü uzunluklar aynı üsle yazılıp çıkarılır, sonra bölünür.",
+   "veri": "",
+   "sonuc": "Çizgi 1 · 10<sup>−5</sup> = 10 · 10<sup>−6</sup> m'dir; 6 bakteri 6 · 10<sup>−6</sup> m yer kaplar. Kalan 4 · 10<sup>−6</sup> = 40 · 10<sup>−7</sup> m'dir. Bir virüs 1 · 10<sup>−7</sup> m olduğundan 40 virüs dizilir.",
    "secenekler": [
-    "1",
-    "10",
-    "13",
+    "4",
+    "40",
+    "94",
     "100"
    ],
    "cevap": "B",
-   "ilke": "10<sup>−6</sup> ÷ 10<sup>−7</sup> = 10<sup>1</sup>'dir.",
-   "veri": "",
-   "sonuc": "10<sup>−6−(−7)</sup> = 10<sup>1</sup> = 10 kat.",
    "celdiriciler": {
-    "A": "Katsayılara bakıp eşit sanan öğrenci bunu bulur.",
-    "C": "Üslerin mutlak değerini toplayan öğrenci bunu bulur.",
-    "D": "Üs farkını 2 sanan öğrenci bunu bulur."
+    "A": "Kalan bölüme virüs yerine bakteri dizer: 10 − 6 = 4.",
+    "C": "Çizgiye sığan 100 virüsten doğrudan 6 bakteriyi çıkarır.",
+    "D": "6 bakterinin kapladığı yeri çıkarmaz: 10<sup>−5</sup> ÷ 10<sup>−7</sup> = 100."
    },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G10.png",
    "cizim": {
     "tur": "şema",
@@ -355,7 +361,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 11,
@@ -472,22 +478,22 @@
    "kok_tipi": "olumlu",
    "kok": "Öğretmen, tahtaya yazdığı 0,00034 sayısını 10'un kuvvetlerini kullanarak yazmalarını istemiştir. İki öğrencinin defterleri I ve II olarak gösterilmiştir.\n\nDefterlerdeki yazımlarla ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "I doğrudur; II'de katsayı yanlış yazılmıştır.",
-    "İkisi de doğrudur.",
     "II doğrudur; I'deki ifade 0,000034'e eşittir.",
+    "İkisi de doğrudur.",
+    "I doğrudur; II'de katsayı yanlış yazılmıştır.",
     "İkisi de yanlıştır."
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "Katsayı 10 kat büyürse üs 1 azalmalıdır.",
    "veri": "",
    "sonuc": "3,4 · 10<sup>−4</sup> = 0,00034 (II doğru). 34 · 10<sup>−6</sup> = 0,000034 (I yanlış; 34 · 10<sup>−5</sup> olmalıydı).",
    "celdiriciler": {
-    "A": "Bilimsel gösterimi yanlış sanan öğrenci bunu seçer.",
-    "B": "I'i hesaplamayan öğrenci bunu seçer.",
-    "D": "Negatif üslerde yönü karıştıran öğrenci bunu seçer."
+    "B": "İki yazımda da 34 rakamlarını görür, 34 · 10<sup>−6</sup>'yı ondalık yazıma çevirmez.",
+    "C": "34'ün tam sayı olmasını yeterli görür; 34 · 10<sup>−6</sup> = 0,000034 eder.",
+    "D": "3,4 · 10<sup>−4</sup>'te virgülü 3 basamak kaydırıp 0,0034 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G14.png",
    "cizim": {
     "tur": "şema",
@@ -495,7 +501,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -507,10 +514,10 @@
    "kok_tipi": "olumlu",
    "kok": "Laboratuvarda kum tanelerini tartan Can (solda) ve Defne (sağda), bir kum tanesinin kütlesini 0,0006 g olarak ölçmüştür. Ardından şunları söylüyorlar:\nCan: \"Bir kum tanesinin kütlesi 6 · 10<sup>−4</sup> g'dır.\"\nDefne: \"O hâlde 10<sup>4</sup> kum tanesinin kütlesi 6 g'dır.\"\n\nCan ve Defne'nin söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Can haklıdır.",
-    "Yalnız Defne haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Can doğru söylemiştir.",
+    "Yalnız Defne doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "C",
    "ilke": "10<sup>m</sup> · 10<sup>n</sup> = 10<sup>m+n</sup>'dir.",
@@ -519,10 +526,10 @@
    "celdiriciler": {
     "A": "10<sup>−4</sup> · 10<sup>4</sup>'ü 10<sup>−8</sup> sanan öğrenci bunu seçer.",
     "B": "0,0006'yı 6 · 10<sup>−3</sup> sanan öğrenci bunu seçer.",
-    "D": "İki hesabı da yanlış yapan öğrenci bunu seçer."
+    "D": "0,0006'nın üssünü −3 alır, 10<sup>4</sup> ile çarpınca 60 g bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G15.png",
    "cizim": {
     "tur": "resim",
@@ -530,7 +537,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -674,30 +682,29 @@
   },
   {
    "no": 20,
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K2",
-   "kalip": "grafikli",
-   "zorluk": "orta",
-   "uyaran": "grafik",
-   "baglam": true,
+   "kurgu": "KG9",
+   "kalip": "görselli",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir gökbilim dergisindeki sütun grafiği, dört gezegenin Güneş'e ortalama uzaklığını milyon km cinsinden göstermektedir.\n\nGrafikteki değerlere göre Mars'ın Güneş'e uzaklığının km cinsinden bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "uyaran": "grafik",
+   "kok": "Dört gezegenin Güneş'e ortalama uzaklıkları grafikte verilmiştir. Bir anda Dünya ile Mars, Güneş'in zıt taraflarında ve üçü aynı doğru üzerindedir.\n\nBu anda Dünya ile Mars arasındaki uzaklık kaç kilometredir?",
+   "ilke": "Zıt taraflardaki iki gezegen arasındaki uzaklık, Güneş'e uzaklıkların toplamıdır; 1 milyon = 10<sup>6</sup>'dır.",
+   "veri": "",
+   "sonuc": "Dünya 150, Mars 228 milyon km uzaktadır. Toplam 150 + 228 = 378 milyon km = 378 · 10<sup>6</sup> = 3,78 · 10<sup>8</sup> km olur.",
    "secenekler": [
-    "2,28 · 10<sup>8</sup>",
-    "2,28 · 10<sup>2</sup>",
-    "228 · 10<sup>6</sup>",
-    "2,28 · 10<sup>6</sup>"
+    "3,78 · 10<sup>8</sup>",
+    "3,78 · 10<sup>2</sup>",
+    "7,8 · 10<sup>7</sup>",
+    "378 · 10<sup>8</sup>"
    ],
    "cevap": "A",
-   "ilke": "1 milyon = 10<sup>6</sup>'dır.",
-   "veri": "",
-   "sonuc": "228 milyon = 228 · 10<sup>6</sup> = 2,28 · 10<sup>8</sup> km.",
-   "celdiriciler": {
-    "B": "Milyonu hesaba katmayan öğrenci bunu seçer.",
-    "C": "Katsayıyı 1 ile 10 arasına getirmeyen öğrenci bunu seçer.",
-    "D": "Katsayıyı küçültüp üssü artırmayan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G20.png",
    "cizim": {
     "tur": "grafik",
@@ -705,34 +712,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "B": "Toplamı bulur ama grafikteki \"milyon\" birimini kullanmaz.",
+    "C": "İki gezegeni Güneş'in aynı tarafında düşünüp çıkarır: 228 − 150 = 78 milyon.",
+    "D": "Katsayıyı 1 ile 10 arasına getirmeden 10<sup>8</sup> yazar."
+   }
   },
   {
    "no": 21,
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K8",
-   "kalip": "bağlam+görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "kurgu": "KG2",
+   "kalip": "görselli",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir sağlık dergisinin \"Biliyor musunuz?\" köşesinde insan vücuduyla ilgili üç uzunluk ondalık gösterimle verilmiştir.\n\nKöşedeki bilgilere göre bir alyuvarın çapının metre cinsinden bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "uyaran": "şema",
+   "kok": "Bir sağlık dergisinin köşesine dördüncü bir madde eklenecektir. Bu maddedeki uzunluk, alyuvarın çapından büyük, saç telinin kalınlığından küçük olacaktır.\n\nHangi uzunluk eklenebilir?",
+   "ilke": "Bilimsel gösterimde önce üsler, üsler eşitse katsayılar karşılaştırılır.",
+   "veri": "",
+   "sonuc": "Alyuvar 0,000008 = 8 · 10<sup>−6</sup> m, saç teli 0,00008 = 8 · 10<sup>−5</sup> m'dir. 8 · 10<sup>−6</sup> < 2 · 10<sup>−5</sup> < 8 · 10<sup>−5</sup> olduğundan 2 · 10<sup>−5</sup> m eklenebilir.",
    "secenekler": [
-    "8 · 10<sup>−6</sup>",
-    "8 · 10<sup>−5</sup>",
-    "8 · 10<sup>6</sup>",
-    "0,8 · 10<sup>−5</sup>"
+    "2 · 10<sup>−5</sup> m",
+    "9 · 10<sup>−5</sup> m",
+    "5 · 10<sup>−4</sup> m",
+    "7 · 10<sup>−6</sup> m"
    ],
    "cevap": "A",
-   "ilke": "Virgül 6 basamak sağa kayınca 8 elde edilir; üs −6 olur.",
-   "veri": "",
-   "sonuc": "0,000008 = 8 · 10<sup>−6</sup> m.",
-   "celdiriciler": {
-    "B": "Yalnız virgülden sonraki sıfırları sayan öğrenci bunu seçer.",
-    "C": "Üssün işaretini unutan öğrenci bunu seçer.",
-    "D": "Katsayının 1'den küçük olamayacağını unutan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G86.png",
    "cizim": {
     "tur": "şema",
@@ -740,7 +751,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "B": "Saç telini 0,0008 okur; 9 · 10<sup>−5</sup>, 8 · 10<sup>−5</sup>'ten büyüktür.",
+    "C": "−4'ü −5'ten küçük sanır; 0,0005 saç telinden kalındır.",
+    "D": "Alyuvarın çapını 10<sup>−6</sup> alıp 8 katsayısına bakmaz; 7 < 8'dir."
+   }
   },
   {
    "no": 22,
@@ -762,12 +778,12 @@
    "veri": "",
    "sonuc": "En büyük: 9 · 10<sup>6</sup>; en küçük: 1,7 · 10<sup>−3</sup>.",
    "celdiriciler": {
-    "C": "Sıralı ilk kartları seçen öğrenci bunu seçer.",
+    "C": "En büyük katsayının 9 olduğunu görmez, dizideki ilk kartı alır.",
     "D": "İlk üs kartını en büyük sanan öğrenci bunu seçer.",
     "A": "En küçük sayıda en büyük katsayıyı seçen öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G22.png",
    "cizim": {
     "tur": "şema",
@@ -775,7 +791,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 23,
@@ -814,30 +831,29 @@
   },
   {
    "no": 24,
-   "mantik": "K7",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG6",
    "kalip": "görselli",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Uzay kampında K, L, M ve N kartlarına dört gezegenin yaklaşık kütleleri bilimsel gösterimle yazılmıştır.\n\nKartlar kütleye göre küçükten büyüğe sıralanırsa sıralama aşağıdakilerden hangisi olur?",
-   "secenekler": [
-    "K, N, L, M",
-    "L, K, N, M",
-    "M, K, N, L",
-    "L, N, K, M"
-   ],
-   "cevap": "D",
-   "ilke": "Önce üsler, üsler eşitse katsayılar karşılaştırılır.",
+   "uyaran": "şema",
+   "kok": "Uzay kampındaki kartlarda dört gezegenin yaklaşık kütleleri yazılıdır. K, L ve N gezegenlerinin kütleleri toplanacaktır.\n\nToplam kütle kaç kilogramdır?",
+   "ilke": "Toplama yapmadan önce sayılar aynı üsle yazılır.",
    "veri": "",
-   "sonuc": "L (10<sup>23</sup>) < N (4,9 · 10<sup>24</sup>) < K (6 · 10<sup>24</sup>) < M (10<sup>27</sup>).",
-   "celdiriciler": {
-    "A": "Yalnız katsayılara bakan öğrenci bunu seçer.",
-    "B": "Üsleri eşit olanlarda katsayıyı ters karşılaştıran öğrenci bunu seçer.",
-    "C": "Büyükten küçüğe sıralayan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "sonuc": "L = 6,4 · 10<sup>23</sup> = 0,64 · 10<sup>24</sup>'tür. (6 + 0,64 + 4,9) · 10<sup>24</sup> = 11,54 · 10<sup>24</sup> = 1,154 · 10<sup>25</sup> kg.",
+   "secenekler": [
+    "1,154 · 10<sup>25</sup>",
+    "1,73 · 10<sup>25</sup>",
+    "1,154 · 10<sup>24</sup>",
+    "1,73 · 10<sup>24</sup>"
+   ],
+   "cevap": "A",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G24.png",
    "cizim": {
     "tur": "şema",
@@ -845,7 +861,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "B": "L'nin üssünün 23 olduğunu görmez: 6 + 6,4 + 4,9 = 17,3.",
+    "C": "11,54'ü 1,154 yaparken üssü artırmaz.",
+    "D": "L'nin üssünü 24 alır, katsayıyı küçültürken üssü de artırmaz."
+   }
   },
   {
    "no": 25,
@@ -865,14 +886,14 @@
    "cevap": "B",
    "ilke": "5 kırmızı lamba üssün −5 olduğunu gösterir.",
    "veri": "",
-   "sonuc": "3,2 · 10<sup>−5</sup> = 0,000032.",
+   "sonuc": "Yanan 5 lamba kırmızıdır; kurala göre üs −5'tir. Panodaki sayı 3,2 · 10<sup>−5</sup>'tir. Virgül 5 basamak sola kaydırılır: 0,000032 bulunur.",
    "celdiriciler": {
     "A": "Virgülü 6 basamak kaydıran öğrenci bunu bulur.",
     "C": "Virgülü 4 basamak kaydıran öğrenci bunu bulur.",
     "D": "Kırmızıyı pozitif sanan öğrenci bunu bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G25.png",
    "cizim": {
     "tur": "şema",
@@ -880,7 +901,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 26,
@@ -919,30 +941,34 @@
   },
   {
    "no": 27,
-   "mantik": "K5",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG14",
    "kalip": "görselli",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Ödev tablosunda sayılar ve bilimsel gösterimleri yazılmış, bazı hücreler soru işaretiyle boş bırakılmıştır.\n\nTablonun 2. ve 4. satırlarındaki soru işaretlerine gelecek sayılar sırasıyla aşağıdakilerin hangisinde verilmiştir?",
-   "secenekler": [
-    "0,00304 ve 110 000",
-    "0,0304 ve 11 000",
-    "0,000304 ve 110 000",
-    "0,00304 ve 1 100 000"
-   ],
-   "cevap": "A",
-   "ilke": "a · 10<sup>n</sup>'de virgül n basamak kaydırılır.",
+   "uyaran": "şema",
+   "kok": "Ödev tablosundaki soru işaretli hücreler doldurulacaktır. Tablo tamamlandıktan sonra \"Bilimsel gösterim\" sütunundaki dört üs toplanıyor.\n\nToplam kaçtır?",
+   "ilke": "Virgülün kaydığı basamak sayısı üssü, kayma yönü üssün işaretini verir.",
    "veri": "",
-   "sonuc": "3,04 · 10<sup>−3</sup> = 0,00304; 1,1 · 10<sup>5</sup> = 110 000.",
+   "sonuc": "72 000 000 = 7,2 · 10<sup>7</sup>, 0,0009 = 9 · 10<sup>−4</sup>'tür. Üsler 7, −3, −4 ve 5'tir. Toplam 7 − 3 − 4 + 5 = 5.",
+   "secenekler": [
+    "4",
+    "5",
+    "6",
+    "19"
+   ],
+   "cevap": "B",
    "celdiriciler": {
-    "B": "Her iki satırda virgülü bir basamak eksik kaydıran öğrenci bunu seçer.",
-    "C": "Negatif üste virgülü bir fazla kaydıran öğrenci bunu seçer.",
-    "D": "Pozitif üste bir sıfır fazla yazan öğrenci bunu seçer."
+    "A": "72 000 000'daki sıfırları sayıp üssü 7 yerine 6 yazar.",
+    "C": "0,0009'da virgülden sonraki sıfırları sayıp −4 yerine −3 yazar.",
+    "D": "Negatif üslerin işaretini almaz: 7 + 3 + 4 + 5 = 19."
    },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G27.png",
    "cizim": {
     "tur": "şema",
@@ -950,34 +976,33 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 28,
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K4",
+   "kurgu": "KG16",
    "kalip": "bağlam+görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "zorluk": "zor",
    "baglam": true,
+   "baglam_alani": "mikroskop",
    "kok_tipi": "olumlu",
-   "kok": "Mikroskopla hücre inceleyen bir öğrenci, gözlem notuna büyütme oranını ve görüntüdeki boyu yazmıştır. Gerçek boy, görüntüdeki boyun büyütme oranına bölümüdür.\n\nGözlem notuna göre hücrenin gerçek boyu kaç metredir?",
+   "uyaran": "şema",
+   "kok": "Bir öğrenci hücreyi mikroskopla incelemiş, büyütme oranını ve görüntüdeki boyu gözlem notuna yazmıştır. Aynı hücreye, büyütme oranı 1 · 10<sup>3</sup> olan başka bir mikroskopla da bakacaktır.\n\nHücrenin yeni görüntüdeki boyu kaç metre olur?",
+   "ilke": "Görüntüdeki boy, gerçek boy ile büyütme oranının çarpımıdır.",
+   "veri": "",
+   "sonuc": "Gerçek boy 2 · 10<sup>−2</sup> ÷ 4 · 10<sup>2</sup> = 0,5 · 10<sup>−4</sup> = 5 · 10<sup>−5</sup> m'dir. Yeni görüntü 5 · 10<sup>−5</sup> · 10<sup>3</sup> = 5 · 10<sup>−2</sup> m olur.",
    "secenekler": [
-    "5 · 10<sup>−4</sup>",
-    "8 · 10<sup>0</sup>",
-    "2 · 10<sup>−2</sup>",
-    "5 · 10<sup>−5</sup>"
+    "2 · 10<sup>1</sup>",
+    "5 · 10<sup>−5</sup>",
+    "8 · 10<sup>−3</sup>",
+    "5 · 10<sup>−2</sup>"
    ],
    "cevap": "D",
-   "ilke": "a · 10<sup>m</sup> ÷ b · 10<sup>n</sup> = (a ÷ b) · 10<sup>m−n</sup>'dir.",
-   "veri": "",
-   "sonuc": "2 · 10<sup>−2</sup> ÷ 4 · 10<sup>2</sup> = 0,5 · 10<sup>−4</sup> = 5 · 10<sup>−5</sup> m.",
-   "celdiriciler": {
-    "A": "0,5'i 5'e çevirirken üssü değiştirmeyen öğrenci bunu seçer.",
-    "B": "Bölmek yerine çarpan öğrenci bunu seçer.",
-    "C": "Görüntüdeki boyu gerçek boy sanan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G28.png",
    "cizim": {
     "tur": "şema",
@@ -985,7 +1010,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "Görüntüdeki boyu gerçek boy sanır: 2 · 10<sup>−2</sup> · 10<sup>3</sup>.",
+    "B": "Hücrenin gerçek boyunu bulup durur, 10<sup>3</sup> ile çarpmaz.",
+    "C": "Büyütme artınca görüntünün küçüldüğünü düşünüp 8 · 10<sup>0</sup> ÷ 10<sup>3</sup> yapar."
+   }
   },
   {
    "no": 29,
@@ -1129,30 +1159,29 @@
   },
   {
    "no": 33,
-   "mantik": "K8",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG9",
    "kalip": "bağlam+görselli",
    "zorluk": "kolay",
-   "uyaran": "şema",
    "baglam": true,
+   "baglam_alani": "nüfus haberi",
    "kok_tipi": "olumlu",
-   "kok": "Bir gazetede ülkenin nüfusunun yıllara göre nasıl değiştiğini anlatan bir haber ve tablo yayımlanmıştır.\n\nHaberdeki tabloya göre 2024 yılındaki nüfusun bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "uyaran": "şema",
+   "kok": "Bir gazete haberindeki tabloda ülkenin üç farklı yıldaki nüfusu verilmiştir.\n\n2000 yılından 2024 yılına kadar nüfus kaç kişi artmıştır?",
+   "ilke": "Fark milyon cinsinden bulunup 10<sup>6</sup> ile yazılır, sonra katsayı 1 ile 10 arasına getirilir.",
+   "veri": "",
+   "sonuc": "85 − 64 = 21 milyondur. 21 · 10<sup>6</sup> = 2,1 · 10<sup>7</sup> kişi artmıştır.",
    "secenekler": [
-    "8,5 · 10<sup>6</sup>",
-    "8,5 · 10<sup>7</sup>",
-    "85 · 10<sup>6</sup>",
-    "8,5 · 10<sup>8</sup>"
+    "1,49 · 10<sup>8</sup>",
+    "2,1 · 10<sup>7</sup>",
+    "1,1 · 10<sup>7</sup>",
+    "2,1 · 10<sup>6</sup>"
    ],
    "cevap": "B",
-   "ilke": "1 milyon = 10<sup>6</sup>'dır.",
-   "veri": "",
-   "sonuc": "85 milyon = 85 000 000 = 8,5 · 10<sup>7</sup>.",
-   "celdiriciler": {
-    "A": "Katsayıyı küçültüp üssü artırmayan öğrenci bunu seçer.",
-    "C": "Bilimsel gösterim koşulunu unutan öğrenci bunu seçer.",
-    "D": "Üssü 2 artıran öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G88.png",
    "cizim": {
     "tur": "şema",
@@ -1160,7 +1189,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "İki nüfusu çıkarmak yerine toplar: 85 + 64 = 149 milyon.",
+    "C": "2000 yerine 2010 yılını kullanır: 85 − 74 = 11 milyon.",
+    "D": "21'i 2,1 yaparken üssü 1 artırmaz."
+   }
   },
   {
    "no": 34,
@@ -1215,14 +1249,14 @@
    "cevap": "D",
    "ilke": "E23, 10<sup>23</sup> demektir.",
    "veri": "",
-   "sonuc": "6.02E23 = 6,02 · 10<sup>23</sup>.",
+   "sonuc": "Ekranda E harfinden önceki 6.02 katsayıyı, sonraki 23 ise 10'un üssünü gösterir. Nokta virgül yerine kullanılmıştır. Sayı 6,02 · 10<sup>23</sup> olarak yazılır.",
    "celdiriciler": {
     "A": "Üssü negatif sanan öğrenci bunu seçer.",
     "B": "Noktayı yok sayan öğrenci bunu seçer.",
-    "C": "E'yi çarpma sanan öğrenci bunu seçer."
+    "C": "E harfini çarpma işareti sanır; 6,02 · 23 = 138,46'dır."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G89.png",
    "cizim": {
     "tur": "şema",
@@ -1230,34 +1264,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 36,
-   "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Popüler bilim dergisinde atomdan kum tanesine kadar bazı yapıların yaklaşık boyutları basamaklar üzerinde gösterilmiştir.\n\nBasamaklardaki bilgilere göre bir kum tanesi bir bakteriden kaç kat büyüktür?",
-   "secenekler": [
-    "10<sup>−3</sup>",
-    "10<sup>−9</sup>",
-    "10<sup>4</sup>",
-    "10<sup>3</sup>"
-   ],
-   "cevap": "D",
-   "ilke": "10<sup>m</sup> ÷ 10<sup>n</sup> = 10<sup>m−n</sup>'dir.",
-   "veri": "",
-   "sonuc": "10<sup>−3</sup> ÷ 10<sup>−6</sup> = 10<sup>3</sup>.",
-   "celdiriciler": {
-    "A": "Bölmeyi ters yapan öğrenci bunu seçer.",
-    "B": "Üsleri toplayan öğrenci bunu seçer.",
-    "C": "Kum ile virüsü karşılaştıran öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG16",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "müze modeli",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Bir atomdan kum tanesine kadar bazı yapıların boyutları basamaklarda gösterilmiştir. Bir müzede bu yapıların büyütülmüş modelleri yapılacak, atom modeli 1 · 10<sup>−3</sup> m boyunda olacaktır.\n\nAynı oranda büyütülen bakteri modelinin boyu kaç metredir?",
+   "ilke": "Aynı oranda büyütmede her uzunluk aynı sayıyla çarpılır.",
+   "veri": "",
+   "sonuc": "Büyütme oranı 10<sup>−3</sup> ÷ 10<sup>−10</sup> = 10<sup>7</sup>'dir. Bakteri 10<sup>−6</sup> m olduğundan modeli 10<sup>−6</sup> · 10<sup>7</sup> = 10<sup>1</sup> = 10 m olur.",
+   "secenekler": [
+    "0,001",
+    "1",
+    "10",
+    "10 000"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Bütün modellerin aynı boyda olacağını sanır, 10<sup>−3</sup>'ü yazar.",
+    "B": "Bakteri yerine virüsü büyütür: 10<sup>−7</sup> · 10<sup>7</sup> = 1.",
+    "D": "Bakteri yerine kum tanesini büyütür: 10<sup>−3</sup> · 10<sup>7</sup> = 10<sup>4</sup>."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G36.png",
    "cizim": {
     "tur": "şema",
@@ -1265,7 +1304,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 37,
@@ -1277,22 +1316,22 @@
    "kok_tipi": "olumlu",
    "kok": "Soldaki Defne ve sağdaki Emre, bilimsel gösterimin kuralları hakkındaki görüşlerini paylaşıyor.\n\nDefne ve Emre'nin görüşleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Defne haklıdır.",
-    "Yalnız Emre haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Defne doğru söylemiştir.",
+    "Yalnız Emre doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "B",
    "ilke": "Bilimsel gösterimde 1 ≤ a < 10'dur.",
    "veri": "",
    "sonuc": "Katsayı 10 olamaz (Defne haksız). a ≥ 1 ve n < 0 ise a · 10<sup>n</sup> < 10 · 10<sup>−1</sup> = 1 (Emre haklı).",
    "celdiriciler": {
-    "A": "Katsayının 10 olabileceğini sanan öğrenci bunu seçer.",
-    "C": "Defne'nin görüşünü kontrol etmeyen öğrenci bunu seçer.",
-    "D": "Negatif üslü sayının da 1'den büyük olabileceğini sanan öğrenci bunu seçer."
+    "A": "Katsayı koşulu a < 10 olduğu hâlde 10'u da alır; 10 · 10<sup>2</sup> = 1 · 10<sup>3</sup>'tür.",
+    "C": "Defne'nin \"10 da olabilir\" sözünü a < 10 koşuluyla karşılaştırmaz.",
+    "D": "9 · 10<sup>−1</sup> sayısını 1'den büyük sanır; 0,9'dur."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G37.png",
    "cizim": {
     "tur": "resim",
@@ -1300,7 +1339,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 38,
@@ -1392,12 +1432,12 @@
    "veri": "",
    "sonuc": "3 · 10<sup>5</sup> = 300 000 (I doğru). 3,84 · 10<sup>5</sup> = 384 000 (II doğru). 3,84 · 10<sup>5</sup> ÷ 3 · 10<sup>5</sup> = 1,28 s (III yanlış).",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "B": "I'i kontrol etmeyen öğrenci bunu seçer.",
+    "A": "3,84 · 10<sup>5</sup>'te virgülü 4 basamak kaydırır, 38 400 km bulur.",
+    "B": "3 · 10<sup>5</sup>'i 30 000 okur, I'i yanlış sayar.",
     "D": "Süreyi 12,8 s bulan öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G40.png",
    "cizim": {
     "tur": "şema",
@@ -1405,34 +1445,34 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 41,
-   "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Planetaryumdaki gezegen panosunda üç gezegenin Güneş'e ortalama uzaklığı ve ışığın hızı yazılıdır.\n\nPanodaki bilgilere göre Güneş'ten çıkan ışık Jüpiter'e yaklaşık kaç saniyede ulaşır?",
-   "secenekler": [
-    "2,6 · 10<sup>−3</sup>",
-    "2,6 · 10<sup>3</sup>",
-    "2,6 · 10<sup>13</sup>",
-    "7,6 · 10<sup>2</sup>"
-   ],
-   "cevap": "B",
-   "ilke": "Süre = yol ÷ hız; katsayılar bölünür, üsler çıkarılır.",
-   "veri": "",
-   "sonuc": "7,8 · 10<sup>8</sup> ÷ 3 · 10<sup>5</sup> = 2,6 · 10<sup>8−5</sup> = 2,6 · 10<sup>3</sup> saniye.",
-   "celdiriciler": {
-    "A": "Üsleri ters sırada çıkaran (5 − 8) öğrenci bunu seçer.",
-    "C": "Bölmede üsleri toplayan öğrenci bunu seçer.",
-    "D": "Jüpiter yerine Mars'ın uzaklığını kullanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG5",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "gezegenler",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Planetaryum panosundaki gezegenlerden Venüs ile Mars, bir anda Güneş'in aynı tarafında ve Güneş'le aynı doğru üzerindedir. Güneş'ten çıkan ışık önce Venüs'ün, sonra Mars'ın yanından geçiyor.\n\nIşık Venüs'ten Mars'a kaç saniyede gider?",
+   "ilke": "Üsler eşit olduğunda uzaklıkların farkı katsayılar çıkarılarak bulunur; süre = yol ÷ hız.",
+   "veri": "",
+   "sonuc": "Aradaki yol (2,28 − 1,08) · 10<sup>8</sup> = 1,2 · 10<sup>8</sup> km'dir. 1,2 · 10<sup>8</sup> ÷ 3 · 10<sup>5</sup> = 0,4 · 10<sup>3</sup> = 4 · 10<sup>2</sup> saniye.",
+   "secenekler": [
+    "4 · 10<sup>2</sup>",
+    "3,6 · 10<sup>2</sup>",
+    "7,6 · 10<sup>2</sup>",
+    "4 · 10<sup>3</sup>"
+   ],
+   "cevap": "A",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G41.png",
    "cizim": {
     "tur": "şema",
@@ -1440,7 +1480,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "B": "Güneş'ten Venüs'e kadar geçen süreyi bulur: 1,08 · 10<sup>8</sup> ÷ 3 · 10<sup>5</sup>.",
+    "C": "Güneş'ten Mars'a kadar geçen süreyi bulur: 2,28 · 10<sup>8</sup> ÷ 3 · 10<sup>5</sup>.",
+    "D": "0,4 · 10<sup>3</sup>'ü 4 yaparken üssü azaltmaz."
+   }
   },
   {
    "no": 42,
@@ -1497,12 +1542,12 @@
    "veri": "",
    "sonuc": "1,5 · 10<sup>5</sup> = 150 000 kg (I doğru). 3 · 10<sup>−3</sup> ÷ 1 · 10<sup>−4</sup> = 3 · 10<sup>1</sup> = 30 (II doğru). 1 · 10<sup>−4</sup> kg · 10<sup>3</sup> = 1 · 10<sup>−1</sup> g = 0,1 g (III doğru).",
    "celdiriciler": {
-    "A": "Kat hesabında üsleri toplayan ve kg–g dönüşümünü yapamayan öğrenci bunu seçer.",
+    "A": "3 · 10<sup>−3</sup> ÷ 1 · 10<sup>−4</sup> bölümünde üsleri toplar; 0,1 g'ı da 10<sup>3</sup>'e bölerek arar.",
     "B": "kg'dan g'a geçerken 10<sup>3</sup>'e bölen öğrenci bunu seçer.",
     "C": "1,5 · 10<sup>5</sup>'i 15 000 sanan öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G43.png",
    "cizim": {
     "tur": "şema",
@@ -1510,7 +1555,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 44,
@@ -1549,30 +1595,34 @@
   },
   {
    "no": 45,
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K2",
+   "kurgu": "KG4",
    "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Nazlı, bir sayı doğrusunda her çentiği solundakinin 10 katı olacak biçimde işaretlemiş ve K, L, M noktalarına birer sayı yerleştirmiştir.\n\nSayı doğrusuna göre L noktasının gösterdiği sayı aşağıdakilerden hangisi olabilir?",
+   "uyaran": "şema",
+   "kok": "Nazlı'nın sayı doğrusunda her çentik, solundakinin 10 katını gösteriyor. Nazlı, K ve M noktalarındaki sayıları çarpacaktır.\n\nBu çarpım hangisi olabilir?",
+   "ilke": "İki sayının çarpımı, alt sınırların çarpımı ile üst sınırların çarpımı arasında kalır.",
+   "veri": "",
+   "sonuc": "K 10<sup>−1</sup> ile 10<sup>0</sup>, M 10<sup>1</sup> ile 10<sup>2</sup> arasındadır. Çarpım 10<sup>−1</sup> · 10<sup>1</sup> = 1 ile 10<sup>0</sup> · 10<sup>2</sup> = 100 arasında olur. Verilenlerden yalnız 40 bu aralıktadır.",
    "secenekler": [
     "0,004",
-    "0,04",
-    "0,0004",
-    "40"
+    "0,4",
+    "40",
+    "400"
    ],
-   "cevap": "A",
-   "ilke": "L noktası 10<sup>−3</sup> ile 10<sup>−2</sup> arasındadır.",
-   "veri": "",
-   "sonuc": "10<sup>−3</sup> = 0,001 ve 10<sup>−2</sup> = 0,01 olduğundan L, 0,001 ile 0,01 arasında bir sayıdır. 0,004 bu aralıktadır.",
+   "cevap": "C",
    "celdiriciler": {
-    "B": "L'yi 10<sup>−2</sup> ile 10<sup>−1</sup> arasında sanan öğrenci bunu seçer.",
-    "C": "L'yi 10<sup>−4</sup> ile 10<sup>−3</sup> arasında sanan öğrenci bunu seçer.",
-    "D": "M noktasının sayısını seçen öğrenci bunu seçer."
+    "A": "M yerine L'yi kullanır; K ile L'nin çarpımı 0,0001 ile 0,01 arasındadır.",
+    "B": "K yerine L'yi kullanır; L ile M'nin çarpımı 0,01 ile 1 arasındadır.",
+    "D": "Çarpmak yerine M'deki sayıyı K'dekine böler; bölüm 10 ile 1000 arasındadır."
    },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G45.png",
    "cizim": {
     "tur": "şema",
@@ -1580,7 +1630,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 46,
@@ -1802,10 +1852,10 @@
    "kok_tipi": "olumlu",
    "kok": "Arıcılık fuarındaki bilgi kartını okuyan Selin ve Tolga şunları söylüyor.\nSelin: \"Bir kovanda yaklaşık 50 bin arı vardır.\"\nTolga: \"Kovandaki bütün arılar birer sefer yaparsa toplam 1 · 10<sup>2</sup> g polen taşınır.\"\n\nBilgi kartına göre Selin ve Tolga'nın söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Selin haklıdır.",
-    "Yalnız Tolga haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Selin doğru söylemiştir.",
+    "Yalnız Tolga doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "Çarpımda katsayılar çarpılır, üsler toplanır; katsayı 1 ile 10 arasına getirilir.",
@@ -1814,10 +1864,10 @@
    "celdiriciler": {
     "B": "50 binin 5 · 10<sup>4</sup> olduğunu göremeyen öğrenci bunu seçer.",
     "C": "10 · 10<sup>2</sup>'yi bilimsel gösterime çevirirken üssü artırmayan öğrenci bunu seçer.",
-    "D": "İki hesabı da yapamayan öğrenci bunu seçer."
+    "D": "5 · 10<sup>4</sup>'ü 5000 okur, çarpımı da 10 · 10<sup>2</sup> yazıp 100 ile karşılaştırır."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G52.png",
    "cizim": {
     "tur": "şema",
@@ -1825,7 +1875,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 53,
@@ -1907,10 +1958,10 @@
    "kok_tipi": "olumlu",
    "kok": "Kumsaldan topladıkları bir kum tanesinin çapını 0,00062 m olarak ölçen Elif ve Emre, sonucu konuşma balonlarındaki gibi farklı biçimlerde ifade ediyor (1 m = 10<sup>3</sup> mm).\n\nElif ve Emre'nin söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Elif haklıdır.",
-    "Yalnız Emre haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Elif doğru söylemiştir.",
+    "Yalnız Emre doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "C",
    "ilke": "m'den mm'ye geçerken 10<sup>3</sup> ile çarpılır.",
@@ -1919,10 +1970,10 @@
    "celdiriciler": {
     "A": "mm'ye geçerken 10<sup>3</sup>'e bölen öğrenci bunu seçer.",
     "B": "0,00062'deki sıfırları sayıp 6,2 · 10<sup>−3</sup> yazan öğrenci bunu seçer.",
-    "D": "İki dönüşümü de yapamayan öğrenci bunu seçer."
+    "D": "Virgülü 4 yerine 5 basamak kaydırır, 6,2 · 10<sup>−5</sup> m bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G55.png",
    "cizim": {
     "tur": "resim",
@@ -1930,7 +1981,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 56,
@@ -2004,30 +2056,34 @@
   },
   {
    "no": 58,
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K12",
+   "kurgu": "KG15",
    "kalip": "görselli",
    "zorluk": "zor",
-   "uyaran": "şema",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir oyunda en üstteki ifadeden başlanıyor; ifade doğruysa D, yanlışsa Y dalı izlenerek bir çıkışa varılıyor. Barış, karşılaştığı ifadelerden yalnız ikincisini yanlış değerlendirmiş, diğerlerini doğru değerlendirmiştir.\n\nBarış oyunu hangi çıkışta bitirir?",
+   "uyaran": "şema",
+   "kok": "Bir oyunda en üstteki ifadeden başlanıyor; doğru bulunan ifadede D, yanlış bulunan ifadede Y dalı izlenerek bir çıkışa varılıyor. Derya yolda karşılaştığı üç ifadeden yalnız birini hatalı değerlendirmiştir.\n\nDerya'nın ulaşmış olabileceği kaç farklı çıkış vardır?",
+   "ilke": "Hatanın yapıldığı yere göre yol değişir; her durum ayrı izlenir.",
+   "veri": "",
+   "sonuc": "Hatasız yol D, Y, Y'dir ve 4. çıkışa varır. Hata 1. ifadedeyse Y, Y, D ile 7. çıkışa; 2. ifadedeyse D, D, D ile 1. çıkışa; 3. ifadedeyse D, Y, D ile 3. çıkışa varılır. 3 farklı çıkış vardır.",
    "secenekler": [
     "1",
-    "4",
+    "2",
     "3",
-    "2"
+    "7"
    ],
-   "cevap": "A",
-   "ilke": "Her ifade ayrı ayrı değerlendirilir; hatalı değerlendirme yolu değiştirir.",
-   "veri": "",
-   "sonuc": "4,2 · 10<sup>−3</sup> = 0,0042 doğrudur → D. İkinci ifade 7 · 10<sup>5</sup> > 1 · 10<sup>6</sup> yanlıştır; Barış bunu doğru sanıp D dalına gider. 2,5 · 10<sup>4</sup> = 25 000 doğrudur → D → 1. çıkış.",
+   "cevap": "C",
    "celdiriciler": {
-    "B": "Bütün ifadeleri doğru değerlendiren öğrencinin çıkışını seçen öğrenci bunu seçer.",
-    "C": "Üçüncü ifadeyi de yanlış değerlendiren öğrenci bunu seçer.",
-    "D": "Son ifadeyi yanlış değerlendiren öğrenci bunu seçer."
+    "A": "Hatanın yalnız ilk ifadede yapılabileceğini düşünür.",
+    "B": "Son ifadedeki hatayı saymaz; bu hata 3. çıkışa götürür.",
+    "D": "Hatasız yolun ulaştığı 4. çıkış dışındaki bütün çıkışları sayar."
    },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G58.png",
    "cizim": {
     "tur": "şema",
@@ -2035,7 +2091,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 59,
@@ -2144,30 +2200,29 @@
   },
   {
    "no": 62,
-   "mantik": "K6",
-   "kalip": "uzun şıklı+görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG10",
+   "kalip": "görselli",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir kart oyununda oyuncu bir katsayı kartı ile bir üs kartını yan yana koyarak bilimsel gösterimle bir sayı oluşturuyor. Nehir, I. 0,00075 II. 300 III. 480 000 sayılarını sırayla oluşturacak ve her kartı yalnız bir kez kullanacaktır.\n\nNehir'in her sayı için seçmesi gereken kartlar aşağıdakilerin hangisinde doğru verilmiştir?",
+   "uyaran": "şema",
+   "kok": "Nehir, her katsayı kartını farklı bir üs kartıyla eşleştirip üç sayı oluşturuyor ve bu üç sayıyı çarpıyor.\n\nBu çarpım aşağıdakilerden hangisidir?",
+   "ilke": "Çarpmada sıra değişse de sonuç değişmez; eşleştirme nasıl yapılırsa yapılsın bütün katsayılar ve bütün kuvvetler çarpılır.",
+   "veri": "",
+   "sonuc": "Katsayıların çarpımı 3 · 4,8 · 7,5 = 108'dir. Kuvvetlerin çarpımı 10<sup>−4</sup> · 10<sup>2</sup> · 10<sup>5</sup> = 10<sup>3</sup> olur. 108 · 10<sup>3</sup> = 1,08 · 10<sup>5</sup>.",
    "secenekler": [
-    "I: 7,5 ve 10<sup>5</sup> · II: 3 ve 10<sup>2</sup> · III: 4,8 ve 10<sup>−4</sup>",
-    "I: 7,5 ve 10<sup>−4</sup> · II: 3 ve 10<sup>2</sup> · III: 4,8 ve 10<sup>5</sup>",
-    "I: 3 ve 10<sup>−4</sup> · II: 4,8 ve 10<sup>2</sup> · III: 7,5 ve 10<sup>5</sup>",
-    "I: 7,5 ve 10<sup>−4</sup> · II: 3 ve 10<sup>5</sup> · III: 4,8 ve 10<sup>2</sup>"
+    "1,08 · 10<sup>3</sup>",
+    "1,08 · 10<sup>5</sup>",
+    "1,08 · 10<sup>11</sup>",
+    "1,53 · 10<sup>4</sup>"
    ],
    "cevap": "B",
-   "ilke": "Her sayı önce bilimsel gösterimle yazılır.",
-   "veri": "",
-   "sonuc": "0,00075 = 7,5 · 10<sup>−4</sup>; 300 = 3 · 10<sup>2</sup>; 480 000 = 4,8 · 10<sup>5</sup>.",
-   "celdiriciler": {
-    "A": "1'den küçük sayıların üssünün negatif olduğunu karıştıran öğrenci bunu seçer.",
-    "C": "Katsayıları sayıların büyüklük sırasına göre dağıtan öğrenci bunu seçer.",
-    "D": "300 ile 480 000'in üslerini karıştıran öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G62.png",
    "cizim": {
     "tur": "şema",
@@ -2175,7 +2230,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "108'i 1,08 yaparken üssü 2 artırmaz.",
+    "C": "10<sup>−4</sup> kartının üssünü 4 alır: 4 + 2 + 5 = 11.",
+    "D": "Katsayıları çarpmak yerine toplar: 15,3 · 10<sup>3</sup>."
+   }
   },
   {
    "no": 63,
@@ -2389,39 +2449,34 @@
   },
   {
    "no": 70,
-   "mantik": "K10",
-   "kalip": "uzun şıklı",
-   "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Selin, 0,0602 sayısını bilimsel gösterimle yazarken izlediği adımları belgedeki gibi not etmiştir.\n\nSelin'in hata yaptığı adım ve doğru sonuç aşağıdakilerin hangisinde verilmiştir?",
-   "secenekler": [
-    "1. adım; 60,2 · 10<sup>−3</sup>",
-    "2. adım; 6,02 · 10<sup>−2</sup>",
-    "2. adım; 6,02 · 10<sup>−3</sup>",
-    "Hata yoktur; 6,02 · 10<sup>2</sup>"
-   ],
-   "cevap": "B",
-   "ilke": "Virgül sağa kaydırılırsa üs negatif olur.",
-   "veri": "",
-   "sonuc": "Virgül 2 basamak sağa kaydırılarak 6,02 elde edilir (1. adım doğru). Sayı 1'den küçük olduğundan üs −2 olmalıdır; 2. adım yanlıştır: 6,02 · 10<sup>−2</sup>.",
-   "celdiriciler": {
-    "A": "Katsayıyı 1 ile 10 arasında tutmayan öğrenci bunu seçer.",
-    "C": "Kaydırma sayısını yanlış sayan öğrenci bunu seçer.",
-    "D": "Üssün işaretini kontrol etmeyen öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "belge": {
-    "baslik": "Selin'in çözümü",
-    "satirlar": [
-     "Sayı: 0,0602",
-     "1. adım: Virgül 2 basamak sağa kaydırıldı: 6,02",
-     "2. adım: 6,02 · 10<sup>2</sup> yazıldı."
-    ]
-   },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG1",
+   "kalip": "",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "3,5 · 10<sup>−4</sup> sayısı ondalık gösterimle yazılıyor.\n\nVirgülden sonra kaç basamak bulunur?",
+   "ilke": "Virgül 4 basamak sola kaydırılırken katsayının ondalık basamağı da korunur.",
+   "veri": "",
+   "sonuc": "3,5 · 10<sup>−4</sup> = 0,00035'tir. Virgülden sonra 0, 0, 0, 3 ve 5 olmak üzere 5 basamak vardır.",
+   "secenekler": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Yalnız 3'ün solundaki sıfırları sayar: 0,00035'te üç sıfır.",
+    "B": "Üsteki 4'ü basamak sayısı sanır; 5 rakamını unutur.",
+    "D": "Virgülden önceki sıfırı da basamak olarak sayar."
+   }
   },
   {
    "no": 71,
@@ -2505,31 +2560,34 @@
   },
   {
    "no": 73,
-   "mantik": "K7",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K12",
+   "kurgu": "KG8",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Üç kasabanın yıllık su tüketimleri (m³) x = 3,1 · 10<sup>4</sup>, y = 31 · 10<sup>2</sup> ve z = 0,31 · 10<sup>6</sup> biçiminde yazılmıştır.\n\nBu tüketimlerin küçükten büyüğe sıralanışı aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "y < x < z",
-    "x < y < z",
-    "z < x < y",
-    "x < z < y"
-   ],
-   "cevap": "A",
-   "ilke": "Sayılar önce aynı biçimde yazılır.",
+   "uyaran": "metin",
+   "kok": "3 · 10<sup>n</sup> sayısı 40 ile çarpılıyor ve sonuç bilimsel gösterimle yazılıyor.\n\nSonuçtaki üs, n'den kaç fazladır?",
+   "ilke": "Katsayı 100 kat küçültülürse üs 2 artar.",
    "veri": "",
-   "sonuc": "y = 3100, x = 31 000, z = 310 000; y < x < z.",
+   "sonuc": "3 · 40 = 120'dir. 120 · 10<sup>n</sup> = 1,2 · 10<sup>2</sup> · 10<sup>n</sup> = 1,2 · 10<sup>n+2</sup> olur. Üs 2 fazladır.",
+   "secenekler": [
+    "1",
+    "2",
+    "3",
+    "40"
+   ],
+   "cevap": "B",
    "celdiriciler": {
-    "B": "Katsayıları karşılaştıran öğrenci bunu seçer.",
-    "C": "z'yi en küçük sanan öğrenci bunu seçer.",
-    "D": "y'yi en büyük sanan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+    "A": "Yalnız 40 = 4 · 10<sup>1</sup>'deki üssü ekler; 12'yi 1,2 yapmayı unutur.",
+    "C": "120'nin üç basamaklı oluşuna bakıp üssü 3 artırır.",
+    "D": "Çarpılan sayıyı doğrudan üsse ekler."
+   }
   },
   {
    "no": 74,
@@ -2619,13 +2677,14 @@
    "veri": "",
    "sonuc": "Katsayılar 1 ile 10 arasında olduğundan üssü büyük olan büyüktür (Mert doğru). 3 · 10<sup>−2</sup> = 0,03 pozitiftir (Ece yanlış).",
    "celdiriciler": {
-    "B": "Mert'in ifadesine 9 · 10<sup>2</sup> ile 1 · 10<sup>3</sup> gibi örnekleri yanlış hesaplayarak karşı çıkan ve negatif üssü negatif sayı sanan öğrenci bunu seçer.",
+    "B": "Üssün eksi işaretini sayının işareti sanır, 9 · 10<sup>2</sup> ile 1 · 10<sup>3</sup>'te katsayıya bakar.",
     "C": "Negatif üssü negatif sayı sanan öğrenci bunu seçer.",
-    "D": "Katsayının da sonucu değiştirebileceğini sanan öğrenci bunu seçer."
+    "D": "9 · 10<sup>2</sup> = 900'ü 1 · 10<sup>3</sup> = 1000'den büyük sanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 77,
@@ -2665,83 +2724,65 @@
   },
   {
    "no": 78,
-   "mantik": "K9",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG7",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir çalışma yaprağındaki tabloda yer alan her ifade doğruysa D, yanlışsa Y ile işaretlenecektir.\n\nİşaretlemeler yukarıdan aşağıya doğru sırayla hangi seçenekteki gibi olur?",
+   "uyaran": "metin",
+   "kok": "A = 2,5 · 10<sup>a</sup> ve B = 4 · 10<sup>b</sup> sayılarının çarpımı 1 · 10<sup>7</sup>'dir.\n\na + b toplamı kaçtır?",
+   "ilke": "Çarpımda katsayılar çarpılır, üsler toplanır.",
+   "veri": "",
+   "sonuc": "2,5 · 4 = 10 olduğundan A · B = 10 · 10<sup>a+b</sup> = 10<sup>a+b+1</sup>'dir. a + b + 1 = 7 olur; a + b = 6.",
    "secenekler": [
-    "D, Y, Y, Y",
-    "D, D, Y, Y",
-    "D, D, D, Y",
-    "Y, D, Y, Y"
+    "5",
+    "6",
+    "7",
+    "8"
    ],
    "cevap": "B",
-   "ilke": "Her ifade ayrı ayrı kontrol edilir.",
-   "veri": "",
-   "sonuc": "4,8 · 10<sup>−3</sup> = 0,0048 (D); 5 < 6 olduğundan 7 · 10<sup>5</sup> < 6 · 10<sup>6</sup> (D); 0,02 = 2 · 10<sup>−2</sup> (Y); 1,5 · 10<sup>0</sup> = 1,5 (Y).",
    "celdiriciler": {
-    "A": "Katsayısı büyük olanı büyük sanan öğrenci bunu seçer.",
-    "C": "0,02'yi 2 · 10<sup>−1</sup> sanan öğrenci bunu seçer.",
-    "D": "Virgül kaydırmayı ters yapan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "İfade",
-     "D / Y"
-    ],
-    "satirlar": [
-     [
-      "4,8 · 10<sup>−3</sup> = 0,0048",
-      "?"
-     ],
-     [
-      "7 · 10<sup>5</sup> < 6 · 10<sup>6</sup>",
-      "?"
-     ],
-     [
-      "0,02 = 2 · 10<sup>−1</sup>",
-      "?"
-     ],
-     [
-      "1,5 · 10<sup>0</sup> = 15",
-      "?"
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+    "A": "2,5 · 4 çarpımını 100 sanır: 7 − 2 = 5.",
+    "C": "2,5 · 4 = 10 olduğunu hesaba katmaz, üslerin toplamını 7 alır.",
+    "D": "10 = 10<sup>1</sup>'deki üssü çıkarmak yerine ekler: 7 + 1 = 8."
+   }
   },
   {
    "no": 79,
-   "mantik": "K6",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG3",
    "kalip": "",
    "zorluk": "kolay",
-   "uyaran": "yok",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir eşleştirme etkinliğinde I. 0,0009 II. 900 000 III. 9 000 000 000 sayıları ile a. 9 · 10<sup>9</sup> b. 9 · 10<sup>−4</sup> c. 9 · 10<sup>5</sup> bilimsel gösterimleri karışık verilmiştir.\n\nSayılar bilimsel gösterimleriyle eşleştirilirse aşağıdakilerden hangisi elde edilir?",
+   "uyaran": "metin",
+   "kok": "Bir hesaplamada 900 000 ile 0,0009 sayıları çarpılıyor.\n\nÇarpımın bilimsel gösterimi hangisidir?",
+   "ilke": "Sayılar bilimsel gösterimle yazılır; katsayılar çarpılır, üsler toplanır.",
+   "veri": "",
+   "sonuc": "900 000 = 9 · 10<sup>5</sup>, 0,0009 = 9 · 10<sup>−4</sup>'tür. 9 · 9 = 81 ve 5 − 4 = 1. 81 · 10<sup>1</sup> = 8,1 · 10<sup>2</sup>.",
    "secenekler": [
-    "I-a, II-c, III-b",
-    "I-b, II-a, III-c",
-    "I-b, II-c, III-a",
-    "I-c, II-b, III-a"
+    "1,8 · 10<sup>2</sup>",
+    "8,1 · 10<sup>1</sup>",
+    "8,1 · 10<sup>2</sup>",
+    "81 · 10<sup>1</sup>"
    ],
    "cevap": "C",
-   "ilke": "Basamak sayısı üssü belirler.",
-   "veri": "",
-   "sonuc": "0,0009 = 9 · 10<sup>−4</sup>; 900 000 = 9 · 10<sup>5</sup>; 9 000 000 000 = 9 · 10<sup>9</sup>.",
    "celdiriciler": {
-    "A": "Negatif üssü büyük sayıya veren öğrenci bunu seçer.",
-    "B": "Sıfırları yanlış sayan öğrenci bunu seçer.",
-    "D": "Küçük sayıya pozitif üs veren öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+    "A": "Katsayıları çarpmak yerine toplar: 9 + 9 = 18.",
+    "B": "81'i 8,1 yaparken üssü artırmaz.",
+    "D": "Sonucu bulur ama katsayıyı 1 ile 10 arasına getirmez."
+   }
   },
   {
    "no": 80,
@@ -2852,30 +2893,29 @@
   },
   {
    "no": 83,
-   "mantik": "K2",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG16",
    "kalip": "görselli",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir kaçış odası oyununda kapının yanındaki panelde bir sayı gizlenmiştir. Panelin nasıl okunacağı yanındaki kural kartında yazılıdır.\n\nPaneldeki sayının ondalık gösterimi aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "0,00047",
-    "0,0047",
-    "0,047",
-    "4700"
-   ],
-   "cevap": "B",
-   "ilke": "a · 10^-n'de virgül n basamak sola kaydırılır.",
+   "uyaran": "şema",
+   "kok": "Kaçış odasındaki panelde bir sayı gösteriliyor. Oyuncu yanan bütün lambaları söndürüp yerine 2 mavi lamba yakıyor; katsayıyı değiştirmiyor.\n\nYeni sayı ilk sayının kaç katıdır?",
+   "ilke": "Katsayılar eşitse iki sayının oranını üslerin farkı verir.",
    "veri": "",
-   "sonuc": "Katsayı 4,7; 3 turuncu lamba yandığı için üs −3'tür. 4,7 · 10<sup>−3</sup> = 0,0047.",
-   "celdiriciler": {
-    "A": "Virgülü 4 basamak kaydıran öğrenci bunu seçer.",
-    "C": "Virgülü 2 basamak kaydıran öğrenci bunu seçer.",
-    "D": "Turuncu lambayı pozitif üs sanan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "sonuc": "İlk sayı 4,7 · 10<sup>−3</sup>, yeni sayı 4,7 · 10<sup>2</sup>'dir. Oran 10<sup>2−(−3)</sup> = 10<sup>5</sup> olur.",
+   "secenekler": [
+    "10<sup>−1</sup>",
+    "10<sup>1</sup>",
+    "10<sup>−6</sup>",
+    "10<sup>5</sup>"
+   ],
+   "cevap": "D",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G65.png",
    "cizim": {
     "tur": "şema",
@@ -2883,7 +2923,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "Yeni üssü eksiye çevirip 2 − 3 = −1 bulur.",
+    "B": "Lamba sayılarını çıkarır, üslerin işaretini kullanmaz: 3 − 2 = 1.",
+    "C": "Üsleri çıkarmak yerine çarpar: −3 · 2 = −6."
+   }
   },
   {
    "no": 84,
@@ -2992,30 +3037,29 @@
   },
   {
    "no": 87,
-   "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir navigasyon uydusu Dünya yüzeyinden belli bir yükseklikte dolanıyor ve gönderdiği sinyal tam altındaki bir telefona ulaşıyor. Şemada uydunun yüksekliği ve sinyalin hızı verilmiştir.\n\nŞemaya göre sinyal telefona kaç saniyede ulaşır?",
-   "secenekler": [
-    "7 · 10<sup>2</sup>",
-    "7 · 10<sup>−1</sup>",
-    "6,3 · 10<sup>9</sup>",
-    "7 · 10<sup>−2</sup>"
-   ],
-   "cevap": "D",
-   "ilke": "Süre = yol ÷ hız.",
-   "veri": "",
-   "sonuc": "2,1 · 10<sup>4</sup> ÷ 3 · 10<sup>5</sup> = 0,7 · 10<sup>−1</sup> = 7 · 10<sup>−2</sup> saniye.",
-   "celdiriciler": {
-    "A": "Hızı yola bölen öğrenci bunu seçer.",
-    "B": "0,7 · 10<sup>−1</sup>'i bilimsel gösterime çevirirken üssü değiştirmeyen öğrenci bunu seçer.",
-    "C": "Bölme yerine çarpma yapan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG5",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "uydular",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Bir navigasyon uydusunun yüksekliği ve sinyalinin hızı şemada verilmiştir. Telefonun tam üstünde bulunan ikinci bir uydunun sinyali telefona 8,4 · 10<sup>−2</sup> saniyede ulaşıyor.\n\nİkinci uydu, şemadaki uydudan kaç kilometre daha yüksektedir?",
+   "ilke": "Yol = hız × süre; aynı üsle yazılan sayıların farkı katsayılardan bulunur.",
+   "veri": "",
+   "sonuc": "İkinci uydunun yüksekliği 3 · 10<sup>5</sup> · 8,4 · 10<sup>−2</sup> = 25,2 · 10<sup>3</sup> = 2,52 · 10<sup>4</sup> km'dir. Fark (2,52 − 2,1) · 10<sup>4</sup> = 0,42 · 10<sup>4</sup> = 4,2 · 10<sup>3</sup> km.",
+   "secenekler": [
+    "4,2 · 10<sup>3</sup>",
+    "6,3 · 10<sup>3</sup>",
+    "2,52 · 10<sup>4</sup>",
+    "4,2 · 10<sup>4</sup>"
+   ],
+   "cevap": "A",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G69.png",
    "cizim": {
     "tur": "şema",
@@ -3023,7 +3067,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "B": "Süre farkını 0,014 yerine 0,021 alır; 2,1 katsayısını süre sanır.",
+    "C": "İkinci uydunun yüksekliğini bulup durur, farkı almaz.",
+    "D": "0,42 · 10<sup>4</sup>'ü 4,2 yaparken üssü azaltmaz."
+   }
   },
   {
    "no": 88,
@@ -3062,30 +3111,34 @@
   },
   {
    "no": 89,
-   "mantik": "K8",
-   "kalip": "görselli",
-   "zorluk": "zor",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir kan bağışı broşüründe kanla ilgili üç bilgi verilmiştir.\n\nBroşürdeki bilgilere göre bir ünite bağışlanan kandaki yaklaşık alyuvar sayısının bilimsel gösterimi aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "2,25 · 10<sup>12</sup>",
-    "22,5 · 10<sup>11</sup>",
-    "2,25 · 10<sup>11</sup>",
-    "9,5 · 10<sup>11</sup>"
-   ],
-   "cevap": "A",
-   "ilke": "Önce mL mm³'e çevrilir; çarpımda katsayılar çarpılır, üsler toplanır.",
-   "veri": "",
-   "sonuc": "4,5 · 10<sup>2</sup> mL = 4,5 · 10<sup>5</sup> mm³. 4,5 · 10<sup>5</sup> · 5 · 10<sup>6</sup> = 22,5 · 10<sup>11</sup> = 2,25 · 10<sup>12</sup> alyuvar.",
-   "celdiriciler": {
-    "B": "Sonucu bilimsel gösterime çevirmeyen öğrenci bunu seçer.",
-    "C": "Katsayıyı küçültüp üssü artırmayan öğrenci bunu seçer.",
-    "D": "Katsayıları çarpmak yerine toplayan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG17",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "kan tüpü",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Bir kan bağışı broşüründe kanla ilgili üç bilgi verilmiştir. Laboratuvarda bir tüpteki kanda 2,5 · 10<sup>10</sup> alyuvar bulunduğu hesaplanıyor.\n\nTüpte kaç mililitre kan vardır?",
+   "ilke": "Hacim, toplam sayının birim hacimdeki sayıya bölümüdür.",
+   "veri": "",
+   "sonuc": "2,5 · 10<sup>10</sup> ÷ 5 · 10<sup>6</sup> = 0,5 · 10<sup>4</sup> = 5 · 10<sup>3</sup> mm³ kan vardır. 1 mL = 10<sup>3</sup> mm³ olduğundan 5 · 10<sup>3</sup> ÷ 10<sup>3</sup> = 5 mL.",
+   "secenekler": [
+    "0,5",
+    "5",
+    "450",
+    "5000"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "2,5 ÷ 5 = 0,5 bölümünü bulup üsleri hesaplamaz.",
+    "C": "Broşürdeki bir ünite kanı tüpteki kan sanır.",
+    "D": "Kanın hacmini mm³ cinsinden bırakır: 2,5 · 10<sup>10</sup> ÷ 5 · 10<sup>6</sup> = 5 · 10<sup>3</sup>."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G71.png",
    "cizim": {
     "tur": "şema",
@@ -3093,7 +3146,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 90,
@@ -3167,30 +3220,29 @@
   },
   {
    "no": 92,
-   "mantik": "K1",
-   "kalip": "öncüllü+görselli",
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG14",
+   "kalip": "görselli",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "öncüllü",
-   "kok": "Mert, kartlardaki iki sayıyı karşılaştırıp ortadaki kutulara <, > ya da = işaretlerinden birini koyacaktır. Arkadaşı Gizem şunları söylüyor:\nI. 1. karttaki kutuya > konur.\nII. 2. karttaki kutuya < konur.\nIII. 3. karttaki kutuya = konur.\n\nGizem'in söylediklerinden hangileri doğrudur?",
+   "kok": "Mert, üç karttaki sayı çiftlerini inceliyor. Önce 1. karttaki iki sayının farkını, sonra 2. karttaki iki sayının farkını buluyor; her seferinde büyük sayıdan küçüğü çıkarıyor.\n\n2. karttaki fark, 1. karttaki farkın kaç katıdır?",
+   "ilke": "Fark almadan önce sayılar aynı biçimde yazılır; bölmede üsler çıkarılır.",
+   "veri": "",
+   "sonuc": "1. kart: 0,0061 − 0,006 = 0,0001 = 10<sup>−4</sup>. 2. kart: 200 000 − 190 000 = 10 000 = 10<sup>4</sup>. 10<sup>4</sup> ÷ 10<sup>−4</sup> = 10<sup>8</sup>.",
    "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "I ve III",
-    "II ve III"
+    "10<sup>−8</sup>",
+    "10<sup>0</sup>",
+    "10<sup>8</sup>",
+    "10<sup>7</sup>"
    ],
    "cevap": "C",
-   "ilke": "Sayılar aynı gösterime çevrilerek karşılaştırılır.",
-   "veri": "",
-   "sonuc": "6,1 · 10<sup>−3</sup> = 0,0061 > 0,006 (I doğru). 2 · 10<sup>5</sup> = 200 000 > 190 000 = 19 · 10<sup>4</sup> (II yanlış). 0,45 · 10<sup>2</sup> = 45 = 4,5 · 10<sup>1</sup> (III doğru).",
-   "celdiriciler": {
-    "A": "Bilimsel gösterim olmayan yazımları eşit sayamayan öğrenci bunu seçer.",
-    "B": "19 · 10<sup>4</sup>'ü 2 · 10<sup>5</sup>'ten büyük sanan öğrenci bunu seçer.",
-    "D": "0,0061 ile 0,006'yı karşılaştıramayan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G74.png",
    "cizim": {
     "tur": "şema",
@@ -3198,7 +3250,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "Bölmeyi ters yapar: 10<sup>−4</sup> ÷ 10<sup>4</sup>.",
+    "B": "−4'ün işaretini almaz: 10<sup>4</sup> ÷ 10<sup>4</sup>.",
+    "D": "0,0061 − 0,006 farkını 0,001 bulur: 10<sup>4</sup> ÷ 10<sup>−3</sup>."
+   }
   },
   {
    "no": 93,
@@ -3255,12 +3312,12 @@
    "veri": "",
    "sonuc": "5 · 10<sup>−3</sup> ÷ 2,5 · 10<sup>−4</sup> = 2 · 10<sup>1</sup> = 20 (I doğru). 5 · 10<sup>−6</sup> ÷ 5 · 10<sup>−8</sup> = 10<sup>2</sup> = 100 (II yanlış). 5 · 10<sup>−3</sup> ÷ 5 · 10<sup>−6</sup> = 10<sup>3</sup> = 1000 (III doğru).",
    "celdiriciler": {
-    "A": "Üs farkını hesaplayamayan öğrenci bunu seçer.",
-    "C": "Katsayıları bölen ama ilk notta katsayıları karıştıran öğrenci bunu seçer.",
+    "A": "5 · 10<sup>−3</sup> ÷ 5 · 10<sup>−6</sup> bölümünde üsleri toplar, III'ü yanlış sayar.",
+    "C": "5 ÷ 2,5 = 2 bölümünü yapıp 10<sup>1</sup>'i atlar, I'i yanlış sayar.",
     "D": "−6 ile −8'in farkını 3 sanan öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G76.png",
    "cizim": {
     "tur": "şema",
@@ -3268,7 +3325,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 95,
@@ -3350,22 +3408,22 @@
    "kok_tipi": "olumlu",
    "kok": "Sağlık ocağında Elif, kan tahlili sonucunu açıklayan doktorla konuşuyor (1 m = 10<sup>2</sup> cm).\n\nDoktor ve Elif'in söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız doktor haklıdır.",
-    "Yalnız Elif haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "İkisinin söylediği de doğrudur.",
+    "Yalnız Elif doğru söylemiştir.",
+    "Yalnız doktor doğru söylemiştir.",
+    "İkisinin söylediği de yanlıştır."
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "Çarpımda üsler toplanır; m'den cm'ye geçerken 10<sup>2</sup> ile çarpılır.",
    "veri": "",
    "sonuc": "0,000008 = 8 · 10<sup>−6</sup> m (doktor haklı). 8 · 10<sup>−6</sup> · 10<sup>4</sup> = 8 · 10<sup>−2</sup> m = 8 · 10<sup>−2</sup> · 10<sup>2</sup> cm = 8 cm (Elif haklı).",
    "celdiriciler": {
-    "A": "Üsleri toplamak yerine çarpan öğrenci bunu seçer.",
     "B": "0,000008'deki sıfırları sayıp 8 · 10<sup>−5</sup> yazan öğrenci bunu seçer.",
-    "D": "İki hesabı da yapamayan öğrenci bunu seçer."
+    "C": "Üsleri toplamak yerine çarpan öğrenci bunu seçer.",
+    "D": "Üssü −5 alır, 10<sup>4</sup> alyuvar için 80 cm bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.5/M8125_G79.png",
    "cizim": {
     "tur": "resim",
@@ -3373,7 +3431,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 98,
@@ -3412,31 +3471,34 @@
   },
   {
    "no": 99,
-   "mantik": "K2",
-   "kalip": "",
-   "zorluk": "kolay",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir karton yaprağının kalınlığı 3,7 · 10<sup>−4</sup> m olarak ölçülmüştür.\n\nBu kalınlığın metre cinsinden ondalık gösterimi aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "0,000037",
-    "0,00037",
-    "0,0037",
-    "37 000"
-   ],
-   "cevap": "B",
-   "ilke": "Virgül 4 basamak sola kaydırılır.",
-   "veri": "",
-   "sonuc": "3,7 · 10<sup>−4</sup> = 0,00037.",
-   "celdiriciler": {
-    "A": "Virgülü 5 basamak kaydıran öğrenci bunu seçer.",
-    "C": "Virgülü 3 basamak kaydıran öğrenci bunu seçer.",
-    "D": "Negatif üssü pozitif sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG13",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "karton yığını",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Kalınlığı 3,7 · 10<sup>−4</sup> m olan karton yapraklarından 1000 tanesi üst üste konuyor.\n\nOluşan yığının yüksekliği kaç santimetredir?",
+   "ilke": "1000 = 10<sup>3</sup> ve 1 m = 10<sup>2</sup> cm'dir; çarpımda üsler toplanır.",
+   "veri": "",
+   "sonuc": "3,7 · 10<sup>−4</sup> · 10<sup>3</sup> = 3,7 · 10<sup>−1</sup> m'dir. Santimetreye çevrilince 3,7 · 10<sup>−1</sup> · 10<sup>2</sup> = 3,7 · 10<sup>1</sup> = 37 cm olur.",
+   "secenekler": [
+    "0,37",
+    "3,7",
+    "37",
+    "370"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Yüksekliği metre cinsinden bırakır: 3,7 · 10<sup>−1</sup> = 0,37.",
+    "B": "1 metreyi 10 santimetre alır.",
+    "D": "1 metreyi 1000 santimetre alır."
+   }
   },
   {
    "no": 100,
@@ -3458,13 +3520,14 @@
    "veri": "",
    "sonuc": "2,4 · 10<sup>−3</sup> = 0,0024 (I). 2,4 · 10<sup>−3+5</sup> = 2,4 · 10<sup>2</sup> (II). Üs negatif olduğundan x < 1 (III). Üçü de doğrudur.",
    "celdiriciler": {
-    "A": "II ve III'ü kontrol etmeyen öğrenci bunu seçer.",
+    "A": "−3 + 5 toplamını −2 bulur; x < 1 ifadesini üssün değil katsayının belirlediğini sanır.",
     "B": "Negatif üslü sayıyı 1'den büyük sanan öğrenci bunu seçer.",
     "C": "Üsleri toplamayı bilmeyen öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 101,
@@ -3486,12 +3549,12 @@
    "veri": "",
    "sonuc": "6,65 > 6,4 olduğundan Nil en uzundur (I). 2,8 · 10<sup>6</sup> m = 2,8 · 10<sup>3</sup> km = 2800 km (II). Fark 0,25 · 10<sup>6</sup> = 2,5 · 10<sup>5</sup> m'dir (III yanlış).",
    "celdiriciler": {
-    "A": "km çevirmesini yapamayan öğrenci bunu seçer.",
+    "A": "2,8 · 10<sup>6</sup> m'yi 10<sup>3</sup> ile çarpar, II'yi yanlış sayar.",
     "C": "Farkı alırken üssü 1 azaltan öğrenci bunu seçer.",
-    "D": "Bütün ifadeleri kontrol etmeyen öğrenci bunu seçer."
+    "D": "0,25 · 10<sup>6</sup>'yı 2,5 yaparken üssü 2 azaltır, 2,5 · 10<sup>4</sup> bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "tablo": {
     "baslik": [
      "Nehir",
@@ -3512,7 +3575,8 @@
      ]
     ]
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 102,
@@ -3580,145 +3644,143 @@
   },
   {
    "no": 104,
-   "mantik": "K10",
-   "kalip": "uzun şıklı",
-   "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Kerem, iki sayıyı karşılaştırırken belgedeki gerekçeyi yazmıştır.\n\nKerem'in karşılaştırmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
-   "secenekler": [
-    "Önce üsler karşılaştırılmalıdır; 6,3 · 10<sup>5</sup> > 7 · 10<sup>4</sup>'tür.",
-    "Katsayılar toplanmalıdır; iki sayı eşittir.",
-    "Hata yoktur; katsayısı küçük olan sayı küçüktür.",
-    "Önce üsler karşılaştırılmalıdır; 6,3 · 10<sup>5</sup> < 7 · 10<sup>4</sup>'tür."
-   ],
-   "cevap": "A",
-   "ilke": "Bilimsel gösterimde önce üsler karşılaştırılır.",
-   "veri": "",
-   "sonuc": "5 > 4 olduğundan 6,3 · 10<sup>5</sup> = 630 000 > 7 · 10<sup>4</sup> = 70 000.",
-   "celdiriciler": {
-    "B": "İşlem kurallarını karıştıran öğrenci bunu seçer.",
-    "C": "Kerem gibi katsayıya bakan öğrenci bunu seçer.",
-    "D": "Kuralı bilip sonucu ters yazan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "belge": {
-    "baslik": "Kerem'in karşılaştırması",
-    "satirlar": [
-     "6,3 < 7 olduğundan 6,3 · 10<sup>5</sup> < 7 · 10<sup>4</sup>'tür."
-    ]
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG15",
+   "kalip": "görselli",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "belge",
+   "kok": "Bir sayının ipuçları kartta verilmiştir.\n\nBu sayı hangisidir?",
+   "ilke": "Üsler eşit olduğunda sayıların sırasını katsayılar belirler.",
+   "veri": "",
+   "sonuc": "Üs 5 olduğundan sayı a · 10<sup>5</sup> biçimindedir. a tam sayı, a < 6,3 ve a > 5,4 olduğundan a = 6'dır. 6 · 10<sup>5</sup> = 600 000.",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/104_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/104_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "secenekler": [
+    "60 000",
+    "500 000",
+    "600 000",
+    "700 000"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Üssü 5 yerine sıfır sayısına göre seçer; 60 000 = 6 · 10<sup>4</sup>'tür.",
+    "B": "Son ipucunu ters okur; 5 · 10<sup>5</sup>, 5,4 · 10<sup>5</sup>'ten küçüktür.",
+    "D": "İkinci ipucunu atlar; 7, 6,3'ten küçük değildir."
+   }
   },
   {
    "no": 105,
-   "mantik": "K10",
-   "kalip": "uzun şıklı",
-   "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Melis, 0,5 · 10<sup>−3</sup> sayısını bilimsel gösterime çevirirken sonucu 5 · 10<sup>−2</sup> olarak bulmuştur.\n\nMelis'in hatası ve doğru yazım aşağıdakilerin hangisinde verilmiştir?",
-   "secenekler": [
-    "Katsayıyı 10 kat büyütünce üssü 1 azaltması gerekirken 1 artırmıştır; doğrusu 5 · 10<sup>−4</sup>'tür.",
-    "Katsayıyı 10 kat büyütünce üssü 1 artırması gerekirken azaltmıştır; doğrusu 5 · 10<sup>−2</sup>'dir.",
-    "Katsayıyı 10 kat büyütünce üssü 1 azaltması gerekirken 1 artırmıştır; doğrusu 5 · 10<sup>−3</sup>'tür.",
-    "Hata yoktur; 0,5 · 10<sup>−3</sup> = 5 · 10<sup>−2</sup>'dir."
-   ],
-   "cevap": "A",
-   "ilke": "Katsayı 10 kat büyürse üs 1 azalır.",
-   "veri": "",
-   "sonuc": "0,5 · 10<sup>−3</sup> = 0,0005 = 5 · 10<sup>−4</sup>. Melis üssü −3'ten −2'ye çıkarmıştır.",
-   "celdiriciler": {
-    "B": "Kuralı ters bilen öğrenci bunu seçer.",
-    "C": "Üssü hiç değiştirmeyen öğrenci bunu seçer.",
-    "D": "Melis'in yazımını kontrol etmeyen öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG1",
+   "kalip": "",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Melis 6 · 10<sup>−4</sup> sayısının virgülünü 3 basamak sağa kaydırıyor ve bulduğu sayıyı 2'ye bölüyor.\n\nMelis'in bulduğu son sayı hangisidir?",
+   "ilke": "Virgülü sağa 3 basamak kaydırmak sayıyı 10<sup>3</sup> ile çarpmaktır.",
+   "veri": "",
+   "sonuc": "6 · 10<sup>−4</sup> · 10<sup>3</sup> = 6 · 10<sup>−1</sup> olur. 2'ye bölününce 3 · 10<sup>−1</sup> = 0,3 bulunur. Ondalık yazımla: 0,0006 → 0,6 → 0,3.",
+   "secenekler": [
+    "3 · 10<sup>−7</sup>",
+    "3 · 10<sup>−1</sup>",
+    "3 · 10<sup>1</sup>",
+    "1,2 · 10<sup>0</sup>"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "Virgül sağa kayınca üssü 3 azaltır: −4 − 3 = −7.",
+    "C": "−4 + 3 toplamını −1 yerine 1 bulur.",
+    "D": "2'ye bölmek yerine 2 ile çarpar: 12 · 10<sup>−1</sup>."
+   }
   },
   {
    "no": 106,
-   "mantik": "K7",
-   "kalip": "",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG12",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "uyaran": "yok",
    "baglam": true,
+   "baglam_alani": "ilaç tableti",
    "kok_tipi": "olumlu",
-   "kok": "Üç farklı ilacın bir tabletindeki etken madde miktarları gram cinsinden bilimsel gösterimle yazılmıştır. Eczacı bu miktarları küçükten büyüğe sıralayacaktır.\n\nEczacının yapması gereken doğru sıralama aşağıdakilerin hangisinde verilmiştir?",
+   "uyaran": "metin",
+   "kok": "Bir tabletteki etken madde miktarı a · 10<sup>−3</sup> g'dır; a bir rakamdır ve sıfırdan farklıdır. Bu miktar 0,0045 g'dan çoktur.\n\na kaç farklı değer alabilir?",
+   "ilke": "Üsler eşitse katsayıları karşılaştırmak yeterlidir.",
+   "veri": "",
+   "sonuc": "0,0045 = 4,5 · 10<sup>−3</sup>'tür. a · 10<sup>−3</sup> > 4,5 · 10<sup>−3</sup> olması için a > 4,5 olmalıdır: a = 5, 6, 7, 8, 9. 5 değer.",
    "secenekler": [
-    "9 · 10<sup>−2</sup> < 1,5 · 10<sup>−2</sup> < 2 · 10<sup>−3</sup>",
-    "2 · 10<sup>−3</sup> < 1,5 · 10<sup>−2</sup> < 9 · 10<sup>−2</sup>",
-    "1,5 · 10<sup>−2</sup> < 2 · 10<sup>−3</sup> < 9 · 10<sup>−2</sup>",
-    "2 · 10<sup>−3</sup> < 9 · 10<sup>−2</sup> < 1,5 · 10<sup>−2</sup>"
+    "4",
+    "5",
+    "6",
+    "9"
    ],
    "cevap": "B",
-   "ilke": "Önce üsler, üsler eşitse katsayılar karşılaştırılır.",
-   "veri": "",
-   "sonuc": "0,002 < 0,015 < 0,09.",
    "celdiriciler": {
-    "A": "Büyükten küçüğe sıralayan öğrenci bunu seçer.",
-    "C": "Yalnız katsayılara bakan öğrenci bunu seçer.",
-    "D": "Üsleri eşit olanlarda katsayıları ters karşılaştıran öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+    "A": "9'u saymaz; 5, 6, 7 ve 8'i yazar.",
+    "C": "4 · 10<sup>−3</sup>'ü de sayar; 0,004 < 0,0045'tir.",
+    "D": "Miktar koşulunu kullanmaz, bütün rakamları sayar."
+   }
   },
   {
    "no": 107,
-   "mantik": "K7",
-   "kalip": "bağlam",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda P, R, S ve T şehirlerinin yaklaşık nüfusları verilmiştir. Bir yarışmada şehirler kalabalıktan az kalabalığa doğru sıralanacaktır.\n\nTablodaki nüfuslara göre sıralama aşağıdakilerden hangisi olur?",
-   "secenekler": [
-    "P, T, S, R",
-    "S, T, P, R",
-    "R, P, T, S",
-    "R, T, P, S"
-   ],
-   "cevap": "C",
-   "ilke": "Önce üsler, üsler eşitse katsayılar karşılaştırılır.",
-   "veri": "",
-   "sonuc": "R (10<sup>7</sup>) en büyük; P, T, S'nin üsleri 6'dır: 5,8 > 4,4 > 2,7. R, P, T, S.",
-   "celdiriciler": {
-    "A": "Katsayısı büyük olanı büyük sanan öğrenci bunu seçer.",
-    "B": "Küçükten büyüğe sıralayan öğrenci bunu seçer.",
-    "D": "Üsleri eşit olanlarda katsayıları ters karşılaştıran öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Şehir",
-     "Nüfus"
-    ],
-    "satirlar": [
-     [
-      "P",
-      "5,8 · 10<sup>6</sup>"
-     ],
-     [
-      "R",
-      "1,56 · 10<sup>7</sup>"
-     ],
-     [
-      "S",
-      "2,7 · 10<sup>6</sup>"
-     ],
-     [
-      "T",
-      "4,4 · 10<sup>6</sup>"
-     ]
-    ]
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG9",
+   "kalip": "görselli+bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "şehir nüfusları",
+   "kok_tipi": "olumlu",
+   "uyaran": "tablo",
+   "kok": "Dört şehrin yaklaşık nüfusları tabloda verilmiştir.\n\nR şehrinin nüfusu, öteki üç şehrin toplam nüfusundan kaç kişi fazladır?",
+   "ilke": "Toplama ve çıkarmadan önce sayılar aynı üsle yazılır.",
+   "veri": "",
+   "sonuc": "5,8 + 2,7 + 4,4 = 12,9 olduğundan toplam 12,9 · 10<sup>6</sup>'dır. R = 1,56 · 10<sup>7</sup> = 15,6 · 10<sup>6</sup>'dır. Fark (15,6 − 12,9) · 10<sup>6</sup> = 2,7 · 10<sup>6</sup>.",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/107_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/107_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "secenekler": [
+    "2,7 · 10<sup>6</sup>",
+    "2,7 · 10<sup>7</sup>",
+    "9,8 · 10<sup>6</sup>",
+    "1,29 · 10<sup>7</sup>"
+   ],
+   "cevap": "A",
+   "celdiriciler": {
+    "B": "15,6 − 12,9 = 2,7 bulur ama 10<sup>7</sup> ile yazar.",
+    "C": "Yalnız en kalabalık ikinci şehri çıkarır: 15,6 − 5,8 = 9,8.",
+    "D": "Öteki üç şehrin toplamını bulup durur."
+   }
   },
   {
    "no": 108,
@@ -3756,119 +3818,96 @@
   },
   {
    "no": 109,
-   "mantik": "K9",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG7",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir dolap kilidinin kodu, belgedeki kurala göre sayılardan üretilmektedir.\n\n0,0081 ve 640 000 sayılarından üretilen kodlar sırasıyla aşağıdakilerin hangisinde verilmiştir?",
-   "secenekler": [
-    "8−3 ve 65",
-    "8−4 ve 65",
-    "8−3 ve 64",
-    "81−4 ve 64"
-   ],
-   "cevap": "A",
-   "ilke": "Önce sayılar bilimsel gösterimle yazılır.",
+   "uyaran": "metin",
+   "kok": "36 000 000 sayısı hem k · 10<sup>5</sup> hem de 3,6 · 10<sup>r</sup> biçiminde yazılıyor.\n\nk + r toplamı kaçtır?",
+   "ilke": "Aynı sayının iki yazımında üs azaldıkça katsayı büyür.",
    "veri": "",
-   "sonuc": "0,0081 = 8,1 · 10<sup>−3</sup> → 8−3. 640 000 = 6,4 · 10<sup>5</sup> → 65.",
+   "sonuc": "36 000 000 ÷ 10<sup>5</sup> = 360 olduğundan k = 360'tır. 36 000 000 = 3,6 · 10<sup>7</sup> olduğundan r = 7'dir. k + r = 367.",
+   "secenekler": [
+    "43",
+    "365",
+    "366",
+    "367"
+   ],
+   "cevap": "D",
    "celdiriciler": {
-    "B": "0,0081'in üssünü −4 sanan öğrenci bunu seçer.",
-    "C": "640 000'in üssünü 4 sanan öğrenci bunu seçer.",
-    "D": "Katsayıları yanlış alan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "belge": {
-    "baslik": "Kodlama kuralı",
-    "satirlar": [
-     "Sayı bilimsel gösterimle (a · 10<sup>n</sup>) yazılır.",
-     "Kod: a'nın tam kısmı ile n yan yana yazılır.",
-     "Örnek: 3,7 · 10<sup>5</sup> → 35; 2 · 10<sup>−4</sup> → 2−4"
-    ]
-   },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+    "A": "k'yi 36 alır; 36 · 10<sup>5</sup> = 3 600 000 eder.",
+    "B": "r'yi öteki yazımdaki üs olan 5 alır.",
+    "C": "r'yi sayıdaki sıfır sayısı olan 6 alır."
+   }
   },
   {
    "no": 110,
-   "mantik": "K9",
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG4",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Kübra, öğretmeninin verdiği tablodaki ifadeleri doğruysa D, yanlışsa Y ile işaretleyecektir.\n\nKübra'nın doğru işaretlemesi yukarıdan aşağıya hangi seçenekteki gibidir?",
+   "uyaran": "metin",
+   "kok": "Sayı doğrusunda 2 · 10<sup>−3</sup> ile 1,2 · 10<sup>−2</sup> sayılarına eşit uzaklıkta olan nokta işaretleniyor.\n\nBu noktaya hangi sayı karşılık gelir?",
+   "ilke": "İki sayının ortasındaki sayı, toplamlarının yarısıdır; toplamadan önce üsler eşitlenir.",
+   "veri": "",
+   "sonuc": "1,2 · 10<sup>−2</sup> = 12 · 10<sup>−3</sup>'tür. Toplam (2 + 12) · 10<sup>−3</sup> = 14 · 10<sup>−3</sup>, yarısı 7 · 10<sup>−3</sup> olur.",
    "secenekler": [
-    "D, D, D, Y",
-    "D, Y, D, Y",
-    "Y, Y, D, Y",
-    "D, Y, D, D"
+    "1,4 · 10<sup>−2</sup>",
+    "7 · 10<sup>−3</sup>",
+    "1,6 · 10<sup>−2</sup>",
+    "7 · 10<sup>−2</sup>"
    ],
    "cevap": "B",
-   "ilke": "Her ifade ayrı ayrı kontrol edilir.",
-   "veri": "",
-   "sonuc": "−2 > −3 (D); 1 · 10<sup>0</sup> = 1 (Y); 3,3 · 10<sup>4</sup> = 33 000 (D); 8 > 7 olduğundan 8 · 10<sup>−1</sup> > 7 · 10<sup>−1</sup> (Y).",
    "celdiriciler": {
-    "A": "10<sup>0</sup>'ı 10 sanan öğrenci bunu seçer.",
-    "C": "Negatif üslerde büyüklüğü ters karşılaştıran öğrenci bunu seçer.",
-    "D": "Negatif üslü sayılarda katsayıyı ters karşılaştıran öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "İfade",
-     "D / Y"
-    ],
-    "satirlar": [
-     [
-      "2,5 · 10<sup>−2</sup> > 2,5 · 10<sup>−3</sup>",
-      "?"
-     ],
-     [
-      "1 · 10<sup>0</sup> = 10",
-      "?"
-     ],
-     [
-      "3,3 · 10<sup>4</sup> = 33 000",
-      "?"
-     ],
-     [
-      "8 · 10<sup>−1</sup> < 7 · 10<sup>−1</sup>",
-      "?"
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+    "A": "İki sayıyı toplar ama 2'ye bölmez: 0,014.",
+    "C": "Yalnız katsayıların ortasını bulur: (2 + 1,2) ÷ 2 = 1,6.",
+    "D": "Toplamın yarısı olan 0,007'yi yazarken üssü −2 alır."
+   }
   },
   {
    "no": 111,
-   "mantik": "K6",
-   "kalip": "",
-   "zorluk": "kolay",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Haber metinlerinde geçen I. 3 milyon II. 3 milyar III. binde 3 (0,003) ifadeleri ile a. 3 · 10<sup>−3</sup> b. 3 · 10<sup>6</sup> c. 3 · 10<sup>9</sup> bilimsel gösterimleri verilmiştir.\n\nİfadeler bilimsel gösterimleriyle eşleştirilirse aşağıdakilerden hangisi elde edilir?",
-   "secenekler": [
-    "I-c, II-b, III-a",
-    "I-b, II-a, III-c",
-    "I-b, II-c, III-a",
-    "I-a, II-c, III-b"
-   ],
-   "cevap": "C",
-   "ilke": "1 milyon = 10<sup>6</sup>, 1 milyar = 10<sup>9</sup>'dur.",
-   "veri": "",
-   "sonuc": "3 milyon = 3 · 10<sup>6</sup>; 3 milyar = 3 · 10<sup>9</sup>; 0,003 = 3 · 10<sup>−3</sup>.",
-   "celdiriciler": {
-    "A": "Milyon ile milyarı karıştıran öğrenci bunu seçer.",
-    "B": "Negatif üssü büyük sayıya veren öğrenci bunu seçer.",
-    "D": "Küçük sayıya pozitif üs veren öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG17",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "yardım kampanyası",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Bir yardım kampanyasında 3 milyar lira, 3 milyon aileye eşit olarak dağıtılacaktır.\n\nBir aileye kaç lira düşer?",
+   "ilke": "1 milyon = 10<sup>6</sup>, 1 milyar = 10<sup>9</sup>'dur; bölmede üsler çıkarılır.",
+   "veri": "",
+   "sonuc": "3 · 10<sup>9</sup> ÷ 3 · 10<sup>6</sup> = 1 · 10<sup>9−6</sup> = 1 · 10<sup>3</sup> = 1000 lira düşer.",
+   "secenekler": [
+    "1 · 10<sup>2</sup>",
+    "1 · 10<sup>15</sup>",
+    "1 · 10<sup>−3</sup>",
+    "1 · 10<sup>3</sup>"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "1 milyarı 10<sup>8</sup> alır: 8 − 6 = 2.",
+    "B": "Bölmek yerine çarpar, üsleri toplar: 9 + 6 = 15.",
+    "C": "Aile sayısını paraya böler: 6 − 9 = −3."
+   }
   },
   {
    "no": 112,
@@ -3892,10 +3931,10 @@
    "celdiriciler": {
     "A": "450 nm'yi 7 µm'den büyük sanan öğrenci bunu seçer.",
     "B": "km'yi küçük birim sanan öğrenci bunu seçer.",
-    "C": "Sıralamayı ters kuran öğrenci bunu seçer."
+    "C": "450 ile 12'nin büyüklüğüne bakar; nm ve km'yi metreye çevirmez."
    },
    "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "BİRİMLER",
     "satirlar": [
@@ -3904,7 +3943,8 @@
      "1 km = 10<sup>3</sup> m"
     ]
    },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 113,
@@ -3936,40 +3976,34 @@
   },
   {
    "no": 114,
+   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K12",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "belge",
+   "kurgu": "KG12",
+   "kalip": "bağlam",
+   "zorluk": "zor",
    "baglam": true,
+   "baglam_alani": "hassas terazi",
    "kok_tipi": "olumlu",
-   "kok": "Bir laboratuvarda ölçüm sonuçları, belgedeki kurala göre K, L, M ve N kutularına ayrılıyor.\n\nAşağıdaki ölçüm sonuçlarından hangisi L kutusuna konur?",
+   "uyaran": "metin",
+   "kok": "Bir hassas terazinin ekranı kütlenin virgülden sonraki ilk üç basamağını gösteriyor, kalan basamakları göstermiyor. Dört maddenin kütleleri gram cinsinden ölçülüyor.\n\nHangi kütlede ekranda 0,000 yazar?",
+   "ilke": "Üssü −3'ten küçük olan bilimsel gösterimler 0,001'den küçüktür.",
+   "veri": "",
+   "sonuc": "9,9 · 10<sup>−4</sup> = 0,00099'dur; ilk üç basamağı 0, 0, 0'dır. 10<sup>−3</sup> = 0,001, 1,2 · 10<sup>−3</sup> = 0,0012, 2 · 10<sup>−2</sup> = 0,02 olduğundan öteki kütlelerde ekranda sıfırdan farklı bir rakam görünür.",
    "secenekler": [
-    "0,0023",
-    "0,0083",
-    "23 000",
-    "230 000"
+    "1 · 10<sup>−3</sup>",
+    "1,2 · 10<sup>−3</sup>",
+    "9,9 · 10<sup>−4</sup>",
+    "2 · 10<sup>−2</sup>"
    ],
    "cevap": "C",
-   "ilke": "Sorular sırayla yanıtlanır.",
-   "veri": "",
-   "sonuc": "23 000 = 2,3 · 10<sup>4</sup>: 1'den büyük, n = 4 büyük değil → L. 230 000 → n = 5 → K. 0,0023 → a = 2,3 < 5 → M. 0,0083 → a = 8,3 → N.",
    "celdiriciler": {
-    "A": "1'den küçük sayıları 2. soruya gönderen öğrenci bunu seçer.",
-    "B": "1'den küçük sayıları 2. soruya gönderen ve katsayıya bakan öğrenci bunu seçer.",
-    "D": "230 000'in üssünü 4 sanan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.5 Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır.",
-   "surum": 1,
-   "belge": {
-    "baslik": "Kutulara yerleştirme kuralı",
-    "satirlar": [
-     "Sayı önce bilimsel gösterimle (a · 10<sup>n</sup>) yazılır.",
-     "1. soru: Sayı 1'den büyük mü? Evet ise 2. soruya, Hayır ise 3. soruya geçilir.",
-     "2. soru: n, 4'ten büyük mü? Evet → K kutusu, Hayır → L kutusu",
-     "3. soru: a, 5'ten küçük mü? Evet → M kutusu, Hayır → N kutusu"
-    ]
-   },
-   "kaynak": "Program M.8.1.2.5 · Çok büyük ve çok küçük sayıları bilimsel gösterimle ifade eder ve karşılaştırır. — dayanak"
+    "A": "Katsayısı 1 olan sayıyı en küçük sanır; ekranda 0,001 yazar.",
+    "B": "0,0012'nin son basamağı görünmeyince hepsinin silindiğini sanır; 0,001 yazar.",
+    "D": "2 · 10<sup>−2</sup>'yi en küçük sayı sanır; ekranda 0,020 yazar."
+   }
   },
   {
    "no": 115,

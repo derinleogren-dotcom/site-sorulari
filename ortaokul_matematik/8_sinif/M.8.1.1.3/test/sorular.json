@@ -17,22 +17,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ayşe, 8'in ve 15'in bütün bölenlerini defterine çizdiği iki kesişen halkaya yerleştirmiştir.\n\nAyşe'nin şemasına göre aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "8 ve 15 aralarında asaldır; çünkü ortak bölenleri yalnız 1'dir.",
+    "8 ile 15'in EBOB'u 120'dir.",
     "8 ve 15 aralarında asal değildir; çünkü ikisi de asal sayı değildir.",
     "8 ile 15'in ortak bölenleri 1 ve 2'dir.",
-    "8 ile 15'in EBOB'u 120'dir."
+    "8 ve 15 aralarında asaldır; çünkü ortak bölenleri yalnız 1'dir."
    ],
-   "cevap": "A",
+   "cevap": "D",
    "ilke": "1'den başka ortak böleni olmayan iki doğal sayı aralarında asaldır.",
    "veri": "",
    "sonuc": "Şemanın kesişiminde yalnız 1 vardır; EBOB(8, 15) = 1. Sayıların kendilerinin asal olması gerekmez.",
    "celdiriciler": {
-    "B": "Aralarında asal olmak için sayıların asal olması gerekmez.",
-    "C": "2, 15'i bölmez.",
-    "D": "120 = EKOK(8, 15)'tir."
+    "A": "EBOB yerine sayıların çarpımını, EKOK'u yazar.",
+    "B": "Aralarında asal olmayı, iki sayının da asal olmasıyla karıştırır.",
+    "C": "2'nin 8'i böldüğüne bakar; 15'i bölüp bölmediğini denemez."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G01.png",
    "cizim": {
     "tur": "şema",
@@ -40,7 +40,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -79,30 +80,29 @@
   },
   {
    "no": 3,
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K5",
+   "kurgu": "KG2",
    "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Mehmet, 9 ve 20 sayılarını aynı bölme merdiveninde birlikte bölmüş; her satırda bölenin hangi sayıyı böldüğüne dikkat etmiştir.\n\nMehmet'in merdivenine göre EBOB(9, 20) ve iki sayının aralarında asal olup olmadığı aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+   "uyaran": "şema",
+   "kok": "Mehmet 9 ve 20 sayıları için ortak bölme merdivenini doldurmuştur. Sonra 9'un yerine 15 yazıp merdiveni yeniden kurmuştur.\n\nYeni sayı çiftinin EBOB'u ve aralarında asal olup olmadığı hangi seçenekte doğru verilmiştir?",
+   "ilke": "Merdivende iki sayıyı aynı satırda bölen bir bölen varsa sayılar aralarında asal değildir.",
+   "veri": "",
+   "sonuc": "15 ve 20'nin merdiveni 2, 2, 3, 5 bölenleriyle kurulur. 5, iki sayıyı aynı satırda böler: EBOB(15, 20) = 5. EBOB 1 olmadığı için 15 ve 20 aralarında asal değildir.",
    "secenekler": [
     "EBOB 1; aralarında asaldır",
-    "EBOB 180; aralarında asal değildir",
-    "EBOB 3; aralarında asal değildir",
-    "EBOB 1; aralarında asal değildir"
+    "EBOB 5; aralarında asaldır",
+    "EBOB 60; aralarında asal değildir",
+    "EBOB 5; aralarında asal değildir"
    ],
-   "cevap": "A",
-   "ilke": "Ortak bölme merdiveninde iki sayıyı birlikte bölen bölen yoksa EBOB 1'dir.",
-   "veri": "",
-   "sonuc": "Merdivende hiçbir satırda iki sayı birlikte bölünmemiştir; EBOB = 1, sayılar aralarında asaldır.",
-   "celdiriciler": {
-    "B": "180, EKOK(9, 20)'dir.",
-    "C": "3 yalnız 9'u böler.",
-    "D": "EBOB 1 ise sayılar aralarında asaldır."
-   },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "cevap": "D",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G03.png",
    "cizim": {
     "tur": "şema",
@@ -110,7 +110,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "İlk merdivenin sonucunu yeni çift için de kullanır; 5'in 15'i de böldüğünü görmez.",
+    "B": "EBOB'u doğru bulur ama 1'den büyük ortak böleni aralarında asallığa engel saymaz.",
+    "C": "Merdivendeki bütün bölenleri çarpar; 60 iki sayının EKOK'udur."
+   }
   },
   {
    "no": 4,
@@ -132,12 +137,12 @@
    "veri": "",
    "sonuc": "EBOB(6, 4) = 2 → köşegen (3, 2) noktasından geçer (I ✓). EBOB(5, 3) = 1 → geçmez (II ✓). EBOB(7, 14) = 7 → köşegen (1, 2), (2, 4), ... noktalarından geçer (III ✗).",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "C": "7 ile 14'ü aralarında asal sanan öğrenci bunu seçer.",
-    "D": "Üçünü de doğru sanan öğrenci 7 × 14'ü incelememiştir."
+    "A": "5 ile 3'ün ortak böleni olmadığını denemez, II'yi doğru saymaz.",
+    "C": "7'nin 14'ü böldüğünü görmez, bu sayıları aralarında asal sanır; II'yi de denemez.",
+    "D": "7 × 14'lük dikdörtgende EBOB'un 7 olduğunu hesaplamaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G122.png",
    "cizim": {
     "tur": "şema",
@@ -145,7 +150,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -332,22 +338,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ece, sayı doğrusunda yan yana duran 20 ve 21'i asal çarpanlarıyla birlikte işaretlemiştir. Ece ve Taylan bu sayılarla ilgili şunları söylüyor.\nEce: \"20 ve 21 aralarında asaldır.\"\nTaylan: \"Sayı doğrusunda yan yana olan iki doğal sayı her zaman aralarında asaldır.\"\n\nEce ve Taylan'ın söylediklerini değerlendiren bir öğrenci hangi sonuca ulaşır?",
    "secenekler": [
-    "İkisi de haklıdır.",
-    "Yalnız Ece haklıdır.",
-    "Yalnız Taylan haklıdır.",
-    "İkisi de haksızdır."
+    "İkisinin söylediği de doğrudur.",
+    "Yalnız Ece doğru söylemiştir.",
+    "Yalnız Taylan doğru söylemiştir.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "Ardışık iki sayının farkı 1'dir; ortak bölenleri 1'i de bölmek zorunda olduğundan yalnız 1'dir.",
    "veri": "",
    "sonuc": "20 = 2² · 5, 21 = 3 · 7 → ortak asal çarpan yok, EBOB 1 (Ece haklı). Ardışık sayıların ortak böleni farkları olan 1'i de böler; bu yüzden yalnız 1 olabilir (Taylan haklı).",
    "celdiriciler": {
-    "B": "Genellemeyi birkaç örnekle doğrulayamayan öğrenci Taylan'ı haksız bulur.",
-    "C": "20 ve 21'i aralarında asal saymayan öğrenci bunu seçer.",
-    "D": "Her iki ifadeyi de yanlış sanan öğrenci bunu seçer."
+    "B": "Taylan'ın sözünü sınamaz; ardışık sayıların farkının 1 olduğunu kullanmaz.",
+    "C": "20 = 2² · 5 ile 21 = 3 · 7'de ortak çarpan olduğunu sanır.",
+    "D": "20 çift, 21 tek olduğu için ortak bölen aramadan iki sözü de yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G41.png",
    "cizim": {
     "tur": "şema",
@@ -355,7 +361,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -429,30 +436,34 @@
   },
   {
    "no": 13,
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K4",
+   "kurgu": "KG15",
    "kalip": "bağlam+görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "zorluk": "orta",
    "baglam": true,
+   "baglam_alani": "koşu pisti",
    "kok_tipi": "olumlu",
-   "kok": "Okulun koşu pistinde antrenman yapan Kerem bir turu 5 dakikada, Nehir ise 7 dakikada tamamlıyor. İkisi başlangıç çizgisinden aynı anda ve aynı yönde koşmaya başlıyor.\n\nKerem ile Nehir başlangıç çizgisinde ilk kez kaç dakika sonra yan yana gelir?",
+   "uyaran": "şema",
+   "kok": "Kerem ile Nehir pistin başlangıç çizgisinden aynı anda ve aynı yönde koşmaya başlamıştır; tur süreleri çizimde yazılıdır. İkisi başlangıç çizgisinde ilk kez yeniden buluşunca koşuyu bitirmiştir.\n\nKoşu bittiğinde hızlı koşucu, ötekinden kaç tur fazla atmıştır?",
+   "ilke": "Aralarında asal iki sürenin EKOK'u çarpımlarıdır.",
+   "veri": "",
+   "sonuc": "5 ve 7 aralarında asaldır; EKOK(5, 7) = 35 dakika. 5 dakikada tur atan 35 ÷ 5 = 7, 7 dakikada tur atan 35 ÷ 7 = 5 tur atar. Fark 7 − 5 = 2 turdur.",
    "secenekler": [
     "2",
+    "7",
     "12",
-    "35",
-    "70"
+    "35"
    ],
-   "cevap": "C",
-   "ilke": "Aralarında asal sayıların EKOK'u çarpımlarıdır.",
-   "veri": "",
-   "sonuc": "EKOK(5, 7) = 35 dakika.",
+   "cevap": "A",
    "celdiriciler": {
-    "A": "Süreleri çıkaran öğrenci 2 bulur.",
-    "B": "Süreleri toplayan öğrenci 12 bulur.",
-    "D": "İkinci buluşmayı bulan öğrenci 70 der."
+    "B": "Hızlı koşucunun attığı tur sayısını yazar, ötekinin turlarını çıkarmaz.",
+    "C": "İki koşucunun tur sayılarını toplar: 7 + 5 = 12.",
+    "D": "Tur farkı yerine buluşma süresini, 35 dakikayı yazar."
    },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G13.png",
    "cizim": {
     "tur": "şema",
@@ -460,7 +471,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 14,
@@ -519,10 +530,10 @@
    "celdiriciler": {
     "A": "Günleri çıkaran öğrenci 7 bulur.",
     "B": "Günleri toplayan öğrenci 23 bulur.",
-    "C": "EKOK'u yarıya bölen öğrenci 60 bulur."
+    "C": "8 · 15 çarpımını ortak böleni 2 varmış gibi 2'ye böler: 60."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G42.png",
    "cizim": {
     "tur": "belge",
@@ -530,7 +541,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -542,22 +554,22 @@
    "kok_tipi": "olumlu",
    "kok": "Matematik kulübünde soldan sağa Ali, Zeynep ve Can, aralarında asal sayılar hakkındaki düşüncelerini paylaşıyor.\n\nKonuşma balonlarına göre hangi öğrencilerin söylediği doğrudur?",
    "secenekler": [
-    "Yalnız Ali",
-    "Ali ve Zeynep",
     "Ali ve Can",
+    "Ali ve Zeynep",
+    "Yalnız Ali",
     "Zeynep ve Can"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "Aralarında asal iki sayının asal olması gerekmez; iki çift sayının ortak böleni en az 2'dir.",
    "veri": "",
    "sonuc": "8 ve 9 → EBOB 1 (Ali doğru). 8 ve 9 asal değildir ama aralarında asaldır (Zeynep yanlış). İki çift sayı 2'ye birlikte bölünür (Can doğru).",
    "celdiriciler": {
-    "A": "Can'ın ifadesini kontrol etmeyen öğrenci bunu seçer.",
-    "B": "Zeynep'i doğru sanan öğrenci aralarında asal ile asal kavramlarını karıştırmıştır.",
-    "D": "Ali'nin örneğini yanlış sanan öğrenci bunu seçer."
+    "B": "Aralarında asal ile asal sayıyı karıştırır; 8 ve 9 asal olmadığı hâlde aralarında asaldır.",
+    "C": "Can'ın sözünü denemez; iki çift sayının 2'ye birlikte bölündüğünü görmez.",
+    "D": "8 ve 9 asal sayı olmadığı için Ali'yi yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G16.png",
    "cizim": {
     "tur": "şema",
@@ -565,7 +577,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -578,21 +591,21 @@
    "kok": "Bir değerlendirme etkinliğinde Ecrin, tablodaki dört ifadeyi okuyup her birinin yanına doğruysa D, yanlışsa Y yazacaktır.\n\nEcrin tabloyu doğru doldurursa yukarıdan aşağıya hangi harf dizisi oluşur?",
    "secenekler": [
     "D, Y, Y, D",
-    "D, D, Y, D",
+    "Y, D, Y, D",
     "D, D, D, D",
-    "Y, D, Y, D"
+    "D, D, Y, D"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "1'in tek böleni 1 olduğundan 1 her sayıyla aralarında asaldır.",
    "veri": "",
    "sonuc": "14 ve 15 ardışık → D. 1 ile her doğal sayı → D. 21 ve 35'in ortak böleni 7 → Y. Aralarında asal sayıların EKOK'u çarpımdır → D.",
    "celdiriciler": {
-    "A": "1'in her sayıyla aralarında asal olduğunu bilmeyen öğrenci bunu seçer.",
-    "C": "21 ve 35'in ortak böleni 7'yi gözden kaçıran öğrenci bunu seçer.",
-    "D": "14 ve 15'i aralarında asal saymayan öğrenci bunu seçer."
+    "A": "1'in asal olmadığını düşünüp 1 ile öteki sayıları aralarında asal saymaz.",
+    "B": "14 ve 15 asal sayı olmadığı için ilk ifadeye Y yazar.",
+    "C": "21 = 3 · 7 ile 35 = 5 · 7'deki ortak 7'yi görmez."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G17.png",
    "cizim": {
     "tur": "şema",
@@ -600,7 +613,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -657,12 +671,12 @@
    "veri": "",
    "sonuc": "33 = 3 · 11 ve 56 = 2³ · 7 doğrudur; ortak asal çarpan yoktur, EBOB = 1. Elif doğru hesaplayıp yanlış sonuç çıkarmıştır.",
    "celdiriciler": {
-    "B": "3 · 11 = 33 olduğundan 1. satır doğrudur.",
-    "C": "14 asal değildir; 56 = 2³ · 7 doğrudur.",
-    "D": "7, 33'ü bölmez."
+    "B": "3 · 13 çarpımını 33 sanır; bu çarpım 39'dur.",
+    "C": "14'ü asal çarpan gibi bırakır; 2<sup>2</sup> · 14 = 56 olsa da ayrılış bitmemiştir.",
+    "D": "7'nin 56'yı böldüğüne bakar; 33'ü bölmediğini denemez."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G19.png",
    "cizim": {
     "tur": "şema",
@@ -670,7 +684,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -693,11 +708,11 @@
    "sonuc": "En uzun sütun 7 (9), en kısa sütun 6 (3) → 9 − 3 = 6. (7 asal olduğundan 1–10'da yalnız 7 ile aralarında asal değildir.)",
    "celdiriciler": {
     "A": "En kısa sütunun değerini yazan öğrenci 3 der.",
-    "B": "9 ile 4'ü (10'un sütunu) karşılaştıran öğrenci 5 bulur.",
+    "B": "En uzun sütunu 10'un sütunuyla karşılaştırır: 9 − 4 = 5.",
     "D": "En uzun sütunun değerini yazan öğrenci 9 der."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G20.png",
    "cizim": {
     "tur": "grafik",
@@ -705,7 +720,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 21,
@@ -727,12 +743,12 @@
    "veri": "",
    "sonuc": "1'den 11'e kadar 2 ve 3'e bölünmeyen paylar 1, 5, 7, 11 → 4 kesir, 4 puan.",
    "celdiriciler": {
-    "B": "9'u da sayan öğrenci 5 bulur.",
+    "B": "9'un 12 ile ortak böleni 3'ü görmez, 9'u da sayar.",
     "C": "Tek payları sayan öğrenci 1, 3, 5, 7, 9, 11 ile 6 bulur.",
     "D": "Bütün kesirleri sayan öğrenci 11 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G21.png",
    "cizim": {
     "tur": "belge",
@@ -740,7 +756,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 22,
@@ -762,12 +779,12 @@
    "veri": "",
    "sonuc": "4: 15, 21, 25, 7 ile hepsi ✓ (4). 6: 25, 7 ✓ (2). 9: 25, 7 ✓ (2). 10: 21, 7 ✓ (2). Toplam 10.",
    "celdiriciler": {
-    "A": "Yalnız 7 ve 25 ile oluşan çiftleri sayan öğrenci 6 bulur.",
-    "B": "4 ile 15'i ya da 4 ile 21'i aralarında asal saymayan öğrenci 8 bulur.",
+    "A": "Aralarında asal olmayan çiftleri sayar: 16 − 10 = 6.",
+    "B": "Yalnız asal ya da karesi asal olan 7 ve 25'in çiftlerini sayar: 4 · 2 = 8.",
     "D": "Bütün çiftleri sayan öğrenci 16 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G22.png",
    "cizim": {
     "tur": "şema",
@@ -775,7 +792,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 23,
@@ -797,12 +815,12 @@
    "veri": "",
    "sonuc": "EKOK(8, 15) = 120. ? · 9 = 36 → ? = 4 (4 ve 9 aralarında asal ✓). 120 + 4 = 124.",
    "celdiriciler": {
-    "B": "Bilinmeyeni 9 alan öğrenci bunu seçer.",
-    "C": "Bilinmeyeni 12 alan öğrenci aralarında asal koşulunu unutmuştur (EBOB(12, 9) = 3).",
-    "D": "Bilinmeyeni 36 alan öğrenci bunu seçer."
+    "B": "EKOK 36'yı veren 9 ile 9'u alır, aralarında asal koşulunu denemez: 120 + 9.",
+    "C": "36 ÷ 9 yerine 12 ile 9'un EKOK'unu kullanır; 12 ile 9'un ortak böleni 3'tür.",
+    "D": "Bilinmeyenin 36 olduğunu düşünür; 36 ile 9'un ortak böleni 9'dur."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G23.png",
    "cizim": {
     "tur": "şema",
@@ -810,42 +828,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 24,
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "kurgu": "KG6",
+   "kalip": "",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir zekâ oyunları dergisindeki labirentte yeşil kutudan başlanıyor. Yalnız 10 ile aralarında asal olan sayıların bulunduğu kutulara, yan yana ya da alt alta komşu kutulardan geçilerek ilerleniyor.\n\nLabirentten hangi çıkıştan çıkılır?",
+   "uyaran": "metin",
+   "kok": "Bir sayı 6 ile de 35 ile de aralarında asaldır. Bu sayı 1'den büyüktür ve asal değildir.\n\nBu koşullara uyan en küçük sayı kaçtır?",
+   "ilke": "Aralarında asal sayıların ortak asal çarpanı yoktur.",
+   "veri": "",
+   "sonuc": "6 = 2 · 3 ve 35 = 5 · 7'dir; aranan sayının çarpanlarında 2, 3, 5 ve 7 bulunamaz. En küçük uygun asal çarpan 11'dir. Sayı asal olmayacağından en küçüğü 11 · 11 = 121'dir.",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "49",
+    "77",
+    "121",
+    "143"
    ],
    "cevap": "C",
-   "ilke": "10 = 2 · 5 olduğundan 10 ile aralarında asal sayılar çift olmayan ve 5'e bölünmeyen sayılardır.",
-   "veri": "",
-   "sonuc": "3 → 7 → 9 → 11 → 13 → 21 → 27. 27 alt sırada, altındaki çıkış C'dir.",
    "celdiriciler": {
-    "A": "A'nın üstündeki 24 çifttir.",
-    "B": "B'nin üstündeki 50, 10'un katıdır.",
-    "D": "D'nin üstündeki 45, 5'e bölünür."
-   },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G24.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8113_G24",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+    "A": "35 ile ortak böleni aramayı atlar; 49 ile 35'in ortak böleni 7'dir.",
+    "B": "Yalnız 6'ya bakar; 77 = 7 · 11 ile 35'in ortak böleni 7'dir.",
+    "D": "İki farklı asal çarpan gerektiğini sanır: 11 · 13 = 143."
+   }
   },
   {
    "no": 25,
@@ -937,12 +952,12 @@
    "veri": "",
    "sonuc": "K: 9 ve 10 → 90. L: 12 ve 20 → 60. M: 14 ve 21 → 42. N: 16 ve 27 → 432. Sıra 42, 60, 90, 432 → M, L, K, N.",
    "celdiriciler": {
-    "B": "Kart sırasını değiştirmeyen öğrenci bunu seçer.",
-    "C": "EKOK(14, 21)'i 294 sanıp L'den büyük bulan öğrenci bunu seçer.",
-    "D": "L ile K'yi karıştıran öğrenci bunu seçer."
+    "B": "Kartları yazılış sırasıyla bırakır, EKOK'ları karşılaştırmaz.",
+    "C": "EKOK(14, 21)'i 42 yerine 84 sanır, M'yi L'den sonraya koyar.",
+    "D": "EKOK(12, 20)'yi 120 bulur, L'yi K'den büyük sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G27.png",
    "cizim": {
     "tur": "şema",
@@ -950,34 +965,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 28,
-   "mantik": "K9",
-   "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bilim fuarındaki bir panoda dört sayı çifti ve her çiftin altında bir lamba var. Lambalar panodaki kurala göre yanıyor.\n\nLambalar soldan sağa hangi renklerde yanar?",
-   "secenekler": [
-    "Yeşil, yeşil, yeşil, kırmızı",
-    "Kırmızı, kırmızı, yeşil, kırmızı",
-    "Yeşil, kırmızı, kırmızı, kırmızı",
-    "Yeşil, kırmızı, yeşil, kırmızı"
-   ],
-   "cevap": "D",
-   "ilke": "Ortak asal çarpanı olmayan çiftler aralarında asaldır.",
-   "veri": "",
-   "sonuc": "8 ve 27 → ✓ yeşil. 14 ve 49 → 7 ortak, kırmızı. 16 ve 25 → ✓ yeşil. 33 ve 121 → 11 ortak, kırmızı.",
-   "celdiriciler": {
-    "A": "14 ve 49'un ortak böleni 7'dir.",
-    "B": "8 ve 27'yi asal olmadıkları için aralarında asal saymayan öğrenci bunu seçer.",
-    "C": "16 ve 25'i kareler olduğu için aralarında asal saymayan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG2",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "bilim fuarı lambaları",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Bilim fuarındaki panoda lambalar, altlarındaki sayı çiftine göre çizimdeki kuralla yanıyor. Kırmızı yanan lambaların çiftlerinde ikinci sayı 1 artırılıp lambalar yeniden çalıştırılıyor.\n\nSon durumda panodaki lambaların kaçı yeşil yanar?",
+   "ilke": "Ortak asal çarpanı olmayan iki sayı aralarında asaldır.",
+   "veri": "",
+   "sonuc": "İlk durumda 8 ve 27 ile 16 ve 25 yeşildir. Kırmızı çiftler 14 ve 49 ile 33 ve 121'dir. Yeni çiftler 14 ve 50 (ortak bölen 2, kırmızı) ile 33 ve 122 (ortak bölen 1, yeşil) olur. Toplam 3 lamba yeşildir.",
+   "secenekler": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Yalnız sonradan yeşile dönen lambayı sayar, baştan yeşil olanları katmaz.",
+    "B": "Değişiklikten önceki yeşil lambaları sayar: 8 ve 27 ile 16 ve 25.",
+    "D": "1 artırılan her çiftin aralarında asal olacağını düşünür; 14 ile 50'nin ortak böleni 2'dir."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G28.png",
    "cizim": {
     "tur": "şema",
@@ -985,7 +1005,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 29,
@@ -1033,21 +1053,21 @@
    "kok": "Defne, beş sayı çiftinin aralarında asal olup olmadığını tablosuna yazmış; öğretmeni tabloda yalnız bir hata olduğunu söylemiştir.\n\nDefne'nin hatası ve doğrusu aşağıdakilerin hangisinde açıklanmıştır?",
    "secenekler": [
     "9 ve 28 aralarında asal değildir; ikisi de 3'e bölünür.",
-    "26 ve 39 aralarında asal değildir; ikisi de 13'e bölünür.",
+    "35 ve 48 aralarında asal değildir; ikisi de 7'ye bölünür.",
     "15 ve 22 aralarında asal değildir; ikisi de 5'e bölünür.",
-    "35 ve 48 aralarında asal değildir; ikisi de 7'ye bölünür."
+    "26 ve 39 aralarında asal değildir; ikisi de 13'e bölünür."
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "Ortak asal çarpan aranarak karar verilir.",
    "veri": "",
    "sonuc": "26 = 2 · 13, 39 = 3 · 13 → EBOB 13. Diğer çiftlerin ortak böleni yalnız 1'dir.",
    "celdiriciler": {
-    "A": "28, 3'e bölünmez.",
-    "C": "22, 5'e bölünmez.",
-    "D": "48, 7'ye bölünmez."
+    "A": "28'i 3'ün katı sanır; 28 = 2² · 7'dir.",
+    "B": "48'i 7'nin katı sanır; 49 ile karıştırır.",
+    "C": "22'yi 5'in katı sanır; 22 = 2 · 11'dir."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G30.png",
    "cizim": {
     "tur": "şema",
@@ -1055,34 +1075,34 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 31,
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K8",
+   "kurgu": "KG2",
    "kalip": "görselli",
    "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Ödev kâğıdındaki tabloda üç sayı çiftinin EBOB'u ve aralarında asal olup olmadığı sorulmaktadır.\n\nTablo yukarıdan aşağıya doğru doldurulduğunda EBOB ve karar sütunlarına sırasıyla ne yazılır?",
+   "uyaran": "tablo",
+   "kok": "Ödev kâğıdındaki tabloda üç sayı çifti vardır. Öğretmen her satırdaki b sayısına 5 eklenmesini istemiştir.\n\nHangi satırlarda sayıların aralarında asal olup olmadığı değişir?",
+   "ilke": "EBOB 1 ise sayılar aralarında asaldır; 1'den büyükse değildir.",
+   "veri": "",
+   "sonuc": "16 ve 45'in EBOB'u 1, 16 ve 50'ninki 2: değişir. 22 ve 33'ün EBOB'u 11, 22 ve 38'inki 2: ikisinde de aralarında asal değildir. 27 ve 40'ın EBOB'u 1, 27 ve 45'inki 9: değişir.",
    "secenekler": [
-    "1, Evet; 11, Evet; 1, Evet",
-    "1, Evet; 3, Hayır; 1, Evet",
-    "4, Hayır; 11, Hayır; 1, Evet",
-    "1, Evet; 11, Hayır; 1, Evet"
+    "Yalnız ikinci",
+    "Üç satırda da",
+    "Birinci ve ikinci",
+    "Birinci ve üçüncü"
    ],
    "cevap": "D",
-   "ilke": "EBOB 1 ise Evet, 1'den büyükse Hayır yazılır.",
-   "veri": "",
-   "sonuc": "16 ve 45 → EBOB 1, Evet. 22 ve 33 → EBOB 11, Hayır. 27 ve 40 → EBOB 1, Evet.",
-   "celdiriciler": {
-    "A": "EBOB 11 iken Evet yazan öğrenci kuralı ters uygulamıştır.",
-    "B": "22 ve 33'ün ortak bölenini 3 sanan öğrenci bunu seçer.",
-    "C": "16 ve 45'in ortak bölenini 4 sanan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G31.png",
    "cizim": {
     "tur": "tablo",
@@ -1090,34 +1110,43 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "Baştan aralarında asal olmayan çifti değişti sanır; 22 ile 38'in ortak böleni 2'dir.",
+    "B": "EBOB'un değişmesini yeterli görür; ikinci satırda EBOB 11'den 2'ye iner ama 1 olmaz.",
+    "C": "27 ile 45'in ortak böleni 9'u görmez, ikinci satırı ise 1'e indi sanır."
+   }
   },
   {
    "no": 32,
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
+   "baglam_alani": "sıçrama oyunu",
    "kok_tipi": "olumlu",
-   "kok": "Bir bilgisayar oyununda tavşan sayı doğrusunda 0'dan başlayarak 5'er, kurbağa da 0'dan başlayarak 7'şer birim sıçramaktadır.\n\nTavşan ile kurbağanın 0'dan sonra ilk kez aynı noktaya basacağı sayı kaçtır?",
+   "uyaran": "şema",
+   "kok": "Bir bilgisayar oyununda tavşan ile kurbağa sayı doğrusunda 0'dan başlayıp çizimdeki boylarda sıçrıyor. Oyun 100 noktasında bitiyor.\n\n0 dışında, tavşanın bastığı ama kurbağanın basmadığı kaç nokta vardır?",
+   "ilke": "Aralarında asal iki sayının ortak katları, çarpımlarının katlarıdır.",
+   "veri": "",
+   "sonuc": "Tavşan 5'in katlarına basar: 100'e kadar 20 nokta. 5 ve 7 aralarında asal olduğundan ortak noktalar 35'in katlarıdır: 35 ve 70. 20 − 2 = 18.",
    "secenekler": [
-    "5",
-    "12",
-    "35",
-    "70"
+    "2",
+    "6",
+    "18",
+    "20"
    ],
    "cevap": "C",
-   "ilke": "5 ve 7 aralarında asal olduğundan EKOK = 35'tir.",
-   "veri": "",
-   "sonuc": "Tavşan 5, 10, ..., 35; kurbağa 7, 14, ..., 35. İlk ortak nokta 35.",
    "celdiriciler": {
-    "A": "Tavşanın sıçrama boyunu yazan öğrenci 5 der.",
-    "B": "Sıçrama boylarını toplayan öğrenci 12 bulur.",
-    "D": "İkinci ortak noktayı yazan öğrenci 70 der."
+    "A": "İkisinin birlikte bastığı noktaları sayar: 35 ve 70.",
+    "B": "İki hayvanın bastığı nokta sayılarını çıkarır: 20 − 14 = 6.",
+    "D": "Tavşanın bastığı bütün noktaları sayar: 100 ÷ 5 = 20."
    },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G32.png",
    "cizim": {
     "tur": "şema",
@@ -1125,7 +1154,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 33,
@@ -1138,21 +1167,21 @@
    "kok": "Melis'in sinema biletinde koltuk numarası yazmıyor; yalnız numarayla ilgili bir ipucu verilmiş.\n\nBiletteki ipucuna uyan koltuk numaralarının hepsi aşağıdakilerden hangisinde verilmiştir?",
    "secenekler": [
     "23, 29",
-    "23, 25, 29",
+    "25",
     "21, 23, 25, 27, 29",
-    "25"
+    "23, 25, 29"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "12 = 2² · 3 olduğundan numara çift olmamalı ve 3'e bölünmemelidir.",
    "veri": "",
    "sonuc": "21–29 arasındaki tek sayılar 21, 23, 25, 27, 29. 21 ve 27, 3'e bölünür. Kalan 23, 25, 29.",
    "celdiriciler": {
     "A": "25'i asal olmadığı için eleyen öğrenci bunu seçer.",
-    "C": "Yalnız tek sayıları alan öğrenci 3'e bölünenleri elememiştir.",
-    "D": "Yalnız 25'i alan öğrenci asal sayıları elemiştir."
+    "B": "Yalnız 25'i alan öğrenci asal sayıları elemiştir.",
+    "C": "Yalnız tek sayıları alan öğrenci 3'e bölünenleri elememiştir."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G33.png",
    "cizim": {
     "tur": "belge",
@@ -1160,7 +1189,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 34,
@@ -1253,11 +1283,11 @@
    "sonuc": "6 kartla 15 çift oluşur. Aralarında asal olmayanlar: (4, 8), (9, 15), (15, 25) → 3 çift. 15 − 3 = 12.",
    "celdiriciler": {
     "A": "Aralarında asal olmayan çiftleri sayan öğrenci 3 der.",
-    "B": "Altı ortak bölenli çift bulan öğrenci 9 bulur.",
+    "B": "4 ve 8 gibi çiftlerin yanında 9 ile 49'u ve 25 ile 49'u da ortak bölenli sayar: 15 − 6 = 9.",
     "D": "Toplam çift sayısını yazan öğrenci 15 der."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G36.png",
    "cizim": {
     "tur": "şema",
@@ -1265,7 +1295,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 37,
@@ -1277,22 +1308,22 @@
    "kok_tipi": "olumlu",
    "kok": "Teneffüste soldan sağa Elif ve Can, aralarında asal sayılar üzerine tartışıyor.\n\nElif ve Can'ın söyledikleri için aşağıdakilerden hangisi söylenebilir?",
    "secenekler": [
-    "Yalnız Can haklıdır.",
-    "Yalnız Elif haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Can doğru söylemiştir.",
+    "Yalnız Elif doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "Ardışık iki tek sayının farkı 2'dir; ortak bölenleri 2'yi böler ama tek sayılar 2'ye bölünmez.",
    "veri": "",
    "sonuc": "34 = 2 · 17 → EBOB(17, 34) = 17 (Elif haksız). Ardışık iki tek sayının ortak böleni ancak 1 olabilir (Can haklı).",
    "celdiriciler": {
-    "B": "17'nin asal olmasından dolayı Elif'i haklı sanan öğrenci bunu seçer.",
-    "C": "Her iki ifadeyi de doğru sanan öğrenci 34 = 2 · 17'yi gözden kaçırmıştır.",
-    "D": "Can'ın genellemesini örneklerle denemeyen öğrenci bunu seçer."
+    "B": "17 asal olduğu için her sayıyla aralarında asal sayar; 34'ün 17'nin katı olduğunu görmez.",
+    "C": "34 = 2 · 17 ayrılışını yapmaz, Elif'in sözünü denemeden kabul eder.",
+    "D": "9 ile 15 gibi ardışık olmayan tek sayıları örnek alıp Can'ın sözünü yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G37.png",
    "cizim": {
     "tur": "şema",
@@ -1300,7 +1331,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 38,
@@ -1392,12 +1424,12 @@
    "veri": "",
    "sonuc": "20'den küçük, 7'ye bölünen tek sayı yalnız 7'dir.",
    "celdiriciler": {
-    "B": "9 ile 14 aralarında asaldır.",
-    "C": "14 çift sayıdır.",
-    "D": "15 ile 14 aralarında asaldır."
+    "B": "9'un tek ve 20'den küçük olmasını yeterli sayar; 14 ile ortak böleni 1'dir.",
+    "C": "14 ile ortak bölene bakar, sayının tek olması gerektiğini atlar.",
+    "D": "15'i tek olduğu için seçer; 15 ile 14 ardışıktır, aralarında asaldır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G40.png",
    "cizim": {
     "tur": "şema",
@@ -1405,34 +1437,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 41,
-   "mantik": "K1",
-   "kalip": "öncüllü+görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "öncüllü",
-   "kok": "Duru, 10'un ve 21'in bölenlerini kesişen iki halkaya yerleştirdikten sonra şemasına bakarak şunları yazmıştır.\nI. 10 ile 21'in ortak böleni yalnız 1'dir.\nII. EKOK(10, 21) = 210'dur.\nIII. Şemadaki 2 ile 21 aralarında asal değildir.\n\nDuru'nun yazdıklarından hangileri doğrudur?",
-   "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "II ve III",
-    "I, II ve III"
-   ],
-   "cevap": "B",
-   "ilke": "Aralarında asal iki sayının ortak böleni yalnız 1, EKOK'u çarpımlarıdır.",
-   "veri": "",
-   "sonuc": "Kesişimde yalnız 1 vardır (I ✓). 10 ve 21 aralarında asal → EKOK = 210 (II ✓). 2 ile 21'in ortak böleni yalnız 1'dir; aralarında asaldır (III ✗).",
-   "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "C": "I'i atlayıp 2 ile 21'in ortak böleni olduğunu sanan öğrenci bunu seçer.",
-    "D": "2 ile 21'i farklı halkalarda olduğu için aralarında asal değil sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG14",
+   "kalip": "görselli",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Duru 10'un ve 21'in bölenlerini iki halkaya yerleştirmiştir. Şimdi 10'un bölenlerinden birini 21'in bölenlerinden biriyle çarpacaktır; ortadaki 1 iki sayının da bölenidir.\n\nDuru bu yolla kaç farklı sonuç elde edebilir?",
+   "ilke": "Aralarında asal iki sayının bölenleri çarpılınca her çarpım birbirinden farklı çıkar.",
+   "veri": "",
+   "sonuc": "10'un bölenleri 1, 2, 5, 10; 21'in bölenleri 1, 3, 7, 21'dir. 4 · 4 = 16 çarpım vardır. 10 ile 21'in ortak asal çarpanı olmadığından çarpımların hiçbiri aynı çıkmaz: 16 farklı sonuç.",
+   "secenekler": [
+    "7",
+    "8",
+    "9",
+    "16"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Şemada yazan sayıları sayar; 1'i bir kez alır: 3 + 1 + 3 = 7.",
+    "B": "Bölen sayılarını çarpmak yerine toplar: 4 + 4 = 8.",
+    "C": "1'i iki sayının da bölenleri arasından çıkarır: 3 · 3 = 9."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G45.png",
    "cizim": {
     "tur": "şema",
@@ -1440,7 +1477,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 42,
@@ -1462,13 +1499,14 @@
    "veri": "",
    "sonuc": "I tanımdır ✓. a · b = EBOB · EKOK = EKOK ✓. 8 ve 9 aralarında asaldır ama ikisi de asal değildir (III ✗).",
    "celdiriciler": {
-    "A": "II'yi bilmeyen öğrenci bunu seçer.",
-    "C": "Aralarında asal ile asal kavramını karıştıran öğrenci III'ü doğru sanar.",
-    "D": "Üç ifadeyi de doğru sanan öğrenci karşıt örnek aramamıştır."
+    "A": "a · b = EBOB · EKOK bağıntısında EBOB yerine 1 yazmayı düşünmez.",
+    "C": "Aralarında asal ile asal sayıyı karıştırır; II'yi de denemez.",
+    "D": "III için 8 ve 9 gibi bir karşıt örnek aramaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 43,
@@ -1490,12 +1528,12 @@
    "veri": "",
    "sonuc": "18 = 2 · 3², 35 = 5 · 7 → EBOB 1, kesir sadeleşmez (I ✓). 24 = 2³ · 3, 25 = 5² → EKOK = 24 · 25 = 600 (II ✓). 21 = 3 · 7, 49 = 7² → EBOB 7 (III ✗).",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "C": "21 ve 49'un ortak bölenini 3 sanan öğrenci bunu seçer.",
-    "D": "18/35'i sadeleşir sanan öğrenci bunu seçer."
+    "A": "24 ve 25'in ardışık olduğunu görmez; EKOK'un çarpım olacağını düşünmez.",
+    "C": "21 ve 49'da yalnız 3'e bölünmeye bakar; 49, 3'e bölünmez.",
+    "D": "18'in ve 35'in asal olmadığına bakıp 18/35'i sadeleşir sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G46.png",
    "cizim": {
     "tur": "şema",
@@ -1503,34 +1541,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 44,
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K1",
+   "kurgu": "KG14",
    "kalip": "öncüllü+görselli",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "öncüllü",
-   "kok": "Mavi kartında 18 yazan bir oyunda turuncu kartlar sırayla mavi kartın yanına konuyor. Oyunu izleyen Arda şunları söylüyor.\nI. 18 ile 25 aralarında asaldır.\nII. EKOK(18, 35) = 630'dur.\nIII. EKOK(18, 27) = 486'dır.\n\nArda'nın söylediklerinden hangileri doğrudur?",
+   "uyaran": "şema",
+   "kok": "Bir oyunda mavi kart sabit durur, turuncu kartlardan ikisi seçilip sayıları çarpılır. Sonuç mavi karttaki 18 ile aralarında asal olmalıdır.\n\nI. 7 ile 25\nII. 35 ile 27\nIII. 40 ile 49\n\nBu seçimlerden hangileri koşula uyar?",
+   "ilke": "Bir çarpım 18 ile aralarında asalsa çarpanlarının hiçbiri 2'ye ya da 3'e bölünmez.",
+   "veri": "",
+   "sonuc": "18 = 2 · 3²'dir. 7 ve 25, 2'ye de 3'e de bölünmez: I uygundur. 27, 3'e bölünür: II uymaz. 40, 2'ye bölünür: III uymaz.",
    "secenekler": [
     "Yalnız I",
-    "Yalnız II",
     "I ve II",
+    "I ve III",
     "I, II ve III"
    ],
-   "cevap": "C",
-   "ilke": "EKOK, yalnız aralarında asal sayılarda çarpıma eşittir.",
-   "veri": "",
-   "sonuc": "18 = 2 · 3², 25 = 5² → aralarında asal (I ✓). 18 ve 35 aralarında asal → 18 · 35 = 630 (II ✓). 18 ve 27'nin ortak böleni 9 → EKOK = 54 (III ✗).",
+   "cevap": "A",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "B": "I'i kontrol etmeyen öğrenci bunu seçer.",
-    "D": "EKOK'u her zaman çarpım sanan öğrenci III'ü de doğru bulur."
+    "B": "27'nin 3'e bölündüğünü görmez; 35 · 27 ile 18'in ortak böleni 9'dur.",
+    "C": "40'ın çift olduğunu gözden kaçırır; 40 · 49 ile 18'in ortak böleni 2'dir.",
+    "D": "Çarpılan sayılarda ortak bölen aramaz, üç seçimi de uygun sayar."
    },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G47.png",
    "cizim": {
     "tur": "şema",
@@ -1538,7 +1581,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 45,
@@ -1560,13 +1603,14 @@
    "veri": "",
    "sonuc": "22 = 2 · 11, 55 = 5 · 11 → ortak çarpan 11. Diğer çiftlerin EBOB'u 1'dir.",
    "celdiriciler": {
-    "A": "8 ve 9 ardışıktır, aralarında asaldır.",
-    "B": "10 = 2 · 5, 21 = 3 · 7 → EBOB 1.",
-    "C": "15 = 3 · 5, 32 = 2⁵ → EBOB 1."
+    "A": "8 ve 9 asal sayı olmadığı için aralarında asal olmadıklarını sanır.",
+    "B": "10 ve 21 asal sayı olmadığı için ortak bölen aramadan eler.",
+    "C": "15'in ve 32'nin birden çok böleni olduğuna bakar, ortak olup olmadığını aramaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 46,
@@ -1613,22 +1657,22 @@
    "kok_tipi": "olumsuz",
    "kok": "Eren, 14'ün ve 27'nin bütün bölenlerini kesişen iki halkadan oluşan şemaya yerleştirmiştir.\n\nEren'in şemasına göre aşağıdakilerden hangisi <u>yanlıştır</u>?",
    "secenekler": [
-    "14 ile 27'nin tek ortak böleni 1'dir.",
-    "14/27 kesri sadeleşmez.",
-    "EKOK(14, 27) = 378'dir.",
-    "14 ve 27 asal sayı olmadıkları için aralarında asal olamaz."
+    "14 ile 27'nin en küçük ortak katı çarpımları olan 378'dir.",
+    "14 ve 27 asal sayı olmadığından aralarında asal olamaz.",
+    "Payı 14, paydası 27 olan kesir daha fazla sadeleşmez.",
+    "Şemanın iki halkasında birden bulunan tek sayı 1'dir."
    ],
-   "cevap": "D",
+   "cevap": "B",
    "ilke": "Aralarında asallık ortak bölenin yalnız 1 olmasıdır; sayıların asal olması gerekmez.",
    "veri": "",
    "sonuc": "Kesişimde yalnız 1 vardır; 14 ve 27 aralarında asaldır. Bu yüzden kesir sadeleşmez ve EKOK = 14 · 27 = 378'dir. Son ifade yanlıştır.",
    "celdiriciler": {
-    "A": "Şemanın kesişiminde yalnız 1 vardır.",
-    "B": "EBOB 1 olduğundan kesir sadeleşmez.",
-    "C": "Aralarında asal sayıların EKOK'u çarpımdır: 378."
+    "A": "14 · 27 çarpımını yanlış yapar; sonuç 378'dir.",
+    "C": "14 çift olduğu için 14/27'nin 2 ile sadeleştiğini sanır.",
+    "D": "Şemanın ortasında 1 olduğunu gözden kaçırır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G49.png",
    "cizim": {
     "tur": "şema",
@@ -1636,7 +1680,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 48,
@@ -1658,13 +1703,14 @@
    "veri": "",
    "sonuc": "33 = 3 · 11, 3'e bölünür. 14, 22, 28 ne 3'e ne 5'e bölünür.",
    "celdiriciler": {
-    "A": "14 = 2 · 7, 15 ile aralarında asaldır.",
-    "B": "22 = 2 · 11, 15 ile aralarında asaldır.",
-    "C": "28 = 2² · 7, 15 ile aralarında asaldır."
+    "A": "14'ün 7'ye bölünmesine takılır; 15'in 7 çarpanı yoktur.",
+    "B": "22 çift olduğu için eler; 15'in 2 çarpanı yoktur.",
+    "C": "28'in çok böleni olduğuna bakıp eler; 15 ile ortak olanı yalnız 1'dir."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 49,
@@ -1677,21 +1723,21 @@
    "kok": "Selin, dört sayı çiftini ve çarpımlarını tabloya yazmış; EKOK sütununu doldurmadan önce tahminlerini söylemiştir.\n\nSelin'in tahminlerinden hangisi <u>yanlıştır</u>?",
    "secenekler": [
     "5 ve 12'nin EKOK'u 60 olur.",
-    "15 ve 21'in EKOK'u 315 olur.",
+    "9 ve 10'un EKOK'u 90 olur.",
     "8 ve 14'ün EKOK'u çarpımlarından küçük olur.",
-    "9 ve 10'un EKOK'u 90 olur."
+    "15 ve 21'in EKOK'u 315 olur."
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "EKOK(a, b) = a · b eşitliği yalnız a ve b aralarında asalken sağlanır.",
    "veri": "",
    "sonuc": "15 = 3 · 5 ve 21 = 3 · 7'nin ortak böleni 3 → EKOK = 105; 315 değildir. 5 ve 12, 9 ve 10 aralarında asaldır; 8 ve 14'ün EKOK'u 56 < 112'dir.",
    "celdiriciler": {
-    "A": "5 ve 12 aralarında asaldır; EKOK 60'tır.",
-    "C": "8 ve 14'ün EKOK'u 56, çarpımları 112'dir.",
-    "D": "9 ve 10 aralarında asaldır; EKOK 90'dır."
+    "A": "5 ile 12'nin ortak böleni olduğunu sanır, EKOK'u 60'tan küçük bekler.",
+    "B": "9 ile 10'un EKOK'unu 45 ya da 30 bekler; ardışık sayılarda EKOK çarpımdır.",
+    "C": "EKOK'un her zaman çarpıma eşit olduğunu sanır; 8 ile 14'ün EKOK'u 56'dır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G50.png",
    "cizim": {
     "tur": "tablo",
@@ -1699,34 +1745,34 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 50,
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K5",
+   "kurgu": "KG10",
    "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir yarışmanın ilk turunda takımlara dört sayı çiftinden oluşan bir tablo veriliyor; takımlar EBOB sütununu dolduracak.\n\nTablodaki aralarında asal çift sayısı ve en büyük EBOB aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+   "uyaran": "tablo",
+   "kok": "Yarışmada dağıtılan tabloda aralarında asal olmayan her çiftin iki sayısı da EBOB'una bölünüyor, bulunan bölümler eski sayıların yerine yazılıyor. Öteki çiftler olduğu gibi kalıyor.\n\nYeni tablodaki aralarında asal çift sayısı ve en küçük EKOK hangi seçenekte doğru verilmiştir?",
+   "ilke": "İki sayı EBOB'larına bölünürse bölümler aralarında asal olur.",
+   "veri": "",
+   "sonuc": "28 ve 42'nin EBOB'u 14: yeni çift 2 ve 3. 45 ve 75'in EBOB'u 15: yeni çift 3 ve 5. 25 ve 36 ile 33 ve 64 zaten aralarında asaldır. Dört çift de aralarında asaldır; EKOK'lar 900, 6, 2112 ve 15'tir, en küçüğü 6.",
    "secenekler": [
-    "3 çift; en büyük EBOB 15",
-    "2 çift; en büyük EBOB 14",
-    "2 çift; en büyük EBOB 15",
-    "1 çift; en büyük EBOB 15"
+    "4 çift; en küçük EKOK 84",
+    "2 çift; en küçük EKOK 84",
+    "4 çift; en küçük EKOK 6",
+    "2 çift; en küçük EKOK 6"
    ],
    "cevap": "C",
-   "ilke": "EBOB'u 1 olan çiftler aralarında asaldır.",
-   "veri": "",
-   "sonuc": "25 ve 36 → 1; 28 ve 42 → 14; 33 ve 64 → 1; 45 ve 75 → 15. Aralarında asal 2 çift; en büyük EBOB 15.",
-   "celdiriciler": {
-    "A": "28 ve 42'yi aralarında asal sanan öğrenci 3 çift bulur.",
-    "B": "45 ve 75'in EBOB'unu 5 bulan öğrenci en büyük EBOB'u 14 sanır.",
-    "D": "Biri tek biri çift olduğu için 33 ve 64'ü aralarında asal saymayan öğrenci 1 çift bulur."
-   },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G51.png",
    "cizim": {
     "tur": "tablo",
@@ -1734,7 +1780,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "Aralarında asallığı yeni tabloda, EKOK'u ise eski 28 ve 42 çiftinde hesaplar.",
+    "B": "Hiçbir sayıyı değiştirmeden ilk tabloyu kullanır.",
+    "D": "Yeni çiftleri aralarında asal saymaz; yalnız baştan aralarında asal olan iki çifti alır."
+   }
   },
   {
    "no": 51,
@@ -1819,12 +1870,12 @@
    "veri": "",
    "sonuc": "Ortak noktalar 36, 72, 108, ...; 100'e kadar 36 ve 72 → 2 nokta, en büyüğü 72.",
    "celdiriciler": {
-    "A": "100'ü geçen 108'i de sayan öğrenci bunu seçer.",
-    "B": "Kirpinin bastığı bütün noktaları sayan öğrenci bunu seçer.",
-    "C": "Yalnız ilk ortak noktayı alan öğrenci bunu seçer."
+    "A": "Bitiş noktası olan 100'ü aşan 108'i de sayar.",
+    "B": "Yalnız kirpinin bastığı noktaları sayar: 100 ÷ 9'un tam kısmı 11.",
+    "C": "İlk ortak nokta 36'yı bulup sonraki ortak katları aramaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G53.png",
    "cizim": {
     "tur": "şema",
@@ -1832,59 +1883,47 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 54,
-   "mantik": "K6",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Matematik kulübü panosundaki eşleştirme etkinliğinde sol sütunda dört sayı çifti, sağ sütunda karışık sırada bu çiftlerin EBOB'ları yazılıdır.\n\nSayı çiftleri EBOB'larıyla nasıl eşleştirilir?",
-   "secenekler": [
-    "I-b, II-a, III-c, IV-d",
-    "I-a, II-c, III-b, IV-d",
-    "I-a, II-b, III-d, IV-c",
-    "I-a, II-b, III-c, IV-d"
-   ],
-   "cevap": "D",
-   "ilke": "EBOB'u 1 olan çift aralarında asaldır.",
-   "veri": "",
-   "sonuc": "20 ve 27 → 1 (a). 24 ve 36 → 12 (b). 18 ve 45 → 9 (c). 28 ve 49 → 7 (d).",
-   "celdiriciler": {
-    "A": "20 ve 27 ile 24 ve 36'yı karıştıran öğrenci bunu seçer.",
-    "B": "18 ve 45'in EBOB'unu 12 sanan öğrenci bunu seçer.",
-    "C": "28 ve 49'un EBOB'unu 9 sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Sayı çifti",
-     "EBOB"
-    ],
-    "satirlar": [
-     [
-      "I. 20 ve 27",
-      "a. 1"
-     ],
-     [
-      "II. 24 ve 36",
-      "b. 12"
-     ],
-     [
-      "III. 18 ve 45",
-      "c. 9"
-     ],
-     [
-      "IV. 28 ve 49",
-      "d. 7"
-     ]
-    ]
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG14",
+   "kalip": "görselli",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "tablo",
+   "kok": "Tabloda, satırdaki sayı ile sütundaki sayı aralarında asalsa kutuya 1, değilse 0 yazılmıştır. Son satırdaki n sayısı silinmiştir.\n\nn yerine hangi sayı gelebilir?",
+   "ilke": "0, sayıların 1'den büyük ortak böleni olduğunu; 1, olmadığını gösterir.",
+   "veri": "",
+   "sonuc": "n ile 15 ve n ile 14 aralarında asal değildir; n ile 25 aralarında asaldır. n, 5'e bölünmez; 15 ile ortak böleni 3 olmalıdır. 14 ile ortak böleni 2 ya da 7'dir. 21 = 3 · 7 uyar: 0, 0, 1.",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/054_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/054_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "secenekler": [
+    "9",
+    "14",
+    "21",
+    "30"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "15 ile ortak böleni 3'e bakar; 9 ile 14'ün aralarında asal olduğunu gözden kaçırır.",
+    "B": "14 ile ortak bölene bakar; 14 ile 15'in aralarında asal olduğunu denemez.",
+    "D": "15 ve 14 sütunlarına uyar ama 25 ile ortak böleni 5'tir."
+   }
   },
   {
    "no": 55,
@@ -1906,12 +1945,12 @@
    "veri": "",
    "sonuc": "3/18 = 1/6 (a). 5 ile 18 aralarında asal → sadeleşmez (d). 12/18 = 2/3 (b). 15/18 = 5/6 (c).",
    "celdiriciler": {
-    "A": "3/18 ile 15/18'in sonuçlarını karıştıran öğrenci bunu seçer.",
-    "B": "5/18'i sadeleşir sanan öğrenci bunu seçer.",
-    "C": "3/18'i sadeleşmez sanan öğrenci bunu seçer."
+    "A": "Payları 18'e bölmez; 3/18 ile 15/18'in en sade biçimlerini yer değiştirir.",
+    "B": "5'in 18'i böldüğünü sanıp 5/18'i 2/3'e sadeleştirir, 12/18'i sadeleşmez sayar.",
+    "C": "3 asal olduğu için 3/18'i sadeleşmez sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G54.png",
    "cizim": {
     "tur": "belge",
@@ -1919,7 +1958,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 56,
@@ -1941,12 +1981,12 @@
    "veri": "",
    "sonuc": "4: tek sayılar 1, 3, 5, 7, 9 → 5 (b). 5: 5 ve 10 dışındakiler → 8 (d). 12: 1, 5, 7 → 3 (a). 21: 1, 2, 4, 5, 8, 10 → 6 (c).",
    "celdiriciler": {
-    "A": "4 ile 12'yi karıştıran öğrenci bunu seçer.",
-    "C": "5 ile 21'i karıştıran öğrenci bunu seçer.",
-    "D": "4'ün sayısını 6 sanan öğrenci bunu seçer."
+    "A": "4 ile 12'nin sayılarını yer değiştirir; 4 için yalnız 1, 5 ve 7'yi alır.",
+    "C": "21 için yalnız 3 ile 7'yi eler, 6 ve 9'u bırakır: 10 − 2 = 8.",
+    "D": "4 için 2'nin katlarından birini de sayar, 5 yerine 6 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 3,
    "tablo": {
     "baslik": [
      "Sayı",
@@ -1971,7 +2011,8 @@
      ]
     ]
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 57,
@@ -1993,13 +2034,14 @@
    "veri": "",
    "sonuc": "A: EKOK(4, 9) = 36. B: EKOK(6, 9) = 18. C: EKOK(5, 8) = 40. D: EKOK(10, 12) = 60 → B, A, C, D.",
    "celdiriciler": {
-    "A": "EKOK(6, 9)'u 54 sanan öğrenci bunu seçer.",
-    "C": "A ile C'yi karıştıran öğrenci bunu seçer.",
-    "D": "B'yi A'dan büyük sanan öğrenci bunu seçer."
+    "A": "Peronları harf sırasıyla yazar; EKOK(6, 9) = 18'in en küçük olduğunu hesaplamaz.",
+    "C": "5 ile 8'in EKOK'unu 40 yerine 20 alır; 20, 8'in katı değildir.",
+    "D": "EKOK(6, 9)'u çarpım olarak 54 alır, B'yi C'den sonraya koyar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 4,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 58,
@@ -2021,41 +2063,45 @@
    "veri": "",
    "sonuc": "Pelin (8): tek sayılar → 6. Rüzgâr (9): 3'e bölünmeyenler → 8. Sarp (12): 1, 5, 7, 11 → 4. Tolga (7): 7 dışındakiler → 11. Sıra: Sarp, Pelin, Rüzgâr, Tolga.",
    "celdiriciler": {
-    "A": "Sarp ile Pelin'in kart sayılarını karıştıran öğrenci bunu seçer.",
-    "B": "Rüzgâr ile Pelin'in kart sayılarını karıştıran öğrenci bunu seçer.",
-    "C": "Çoktan aza sıralayan öğrenci bunu seçer."
+    "A": "12 ile aralarında asal sayılara 9'u ve 3'ü de katar, Sarp'ı Pelin'den sonraya koyar.",
+    "B": "9 için 3'ün katları yanında çift sayıları da eler; Rüzgâr'ı 4 kartta bırakır.",
+    "C": "Kart sayılarını doğru bulur ama çoktan aza dizer: 11, 8, 6, 4."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 59,
-   "mantik": "K9",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir kasanın beş haneli şifresi şöyle bulunuyor: Kasanın kapağındaki her sayı çifti aralarında asalsa 1, değilse 0 yazılıyor. Çiftler sırasıyla (4, 9), (6, 15), (7, 20), (12, 35), (21, 28)'dir.\n\nKasanın şifresi aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "10010",
-    "10100",
-    "10110",
-    "11110"
-   ],
-   "cevap": "C",
-   "ilke": "Her çiftin EBOB'u 1 mi diye bakılır.",
-   "veri": "",
-   "sonuc": "(4, 9) → 1. (6, 15) → 3 ortak → 0. (7, 20) → 1. (12, 35) → 1. (21, 28) → 7 ortak → 0. Şifre 10110.",
-   "celdiriciler": {
-    "A": "(7, 20)'yi aralarında asal saymayan öğrenci bunu seçer.",
-    "B": "(12, 35)'i aralarında asal saymayan öğrenci bunu seçer.",
-    "D": "(6, 15)'i aralarında asal sayan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG10",
+   "kalip": "",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Ardışık üç doğal sayıdan hangi ikisi seçilirse seçilsin, seçilen sayılar aralarında asal olsun isteniyor.\n\nBu durum için hangisi kesinlikle doğrudur?",
+   "ilke": "Farkı 1 olan sayılar aralarında asaldır; farkı 2 olan sayıların ortak böleni 1 ya da 2'dir.",
+   "veri": "",
+   "sonuc": "Yan yana olanlar hep aralarında asaldır. Uçtaki iki sayının farkı 2'dir; ikisi de çiftse ortak bölenleri 2 olur. Bu yüzden uçlar tek, ortadaki sayı çift olmalıdır. Örnek: 7, 8, 9.",
+   "secenekler": [
+    "Sayıların toplamı tektir.",
+    "Sayılardan en az ikisi asaldır.",
+    "Ortadaki sayı tektir.",
+    "Ortadaki sayı çifttir."
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Üç ardışık sayının toplamını ortadakinin 3 katı olarak bulur, ama çift olduğunda da tek sanır.",
+    "B": "Aralarında asallığı asal sayı olmakla karıştırır; 7, 8, 9'da yalnız 7 asaldır.",
+    "C": "Uçtaki sayıları denetlemez; 4, 5, 6'da 4 ile 6'nın ortak böleni 2'dir."
+   }
   },
   {
    "no": 60,
@@ -2077,12 +2123,12 @@
    "veri": "",
    "sonuc": "(8, 25) +3, (15, 35) −1 (5 ortak), (14, 9) +3, (6, 9) −1 (3 ortak), (15, 11) +3 → 3 − 1 + 3 − 1 + 3 = 7.",
    "celdiriciler": {
-    "A": "(14, 9) ya da (15, 11) çiftlerinden birini aralarında asal saymayan öğrenci 3 bulur.",
+    "A": "14 ile 9'u aralarında asal saymaz: +3 yerine −1 yazar ve 3 bulur.",
     "C": "Kaybedilen puanları düşmeyen öğrenci 9 bulur.",
     "D": "(15, 35)'i aralarında asal sayan öğrenci 11 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G55.png",
    "cizim": {
     "tur": "şema",
@@ -2090,7 +2136,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 61,
@@ -2181,39 +2228,42 @@
   },
   {
    "no": 63,
-   "mantik": "K12",
-   "kalip": "",
-   "zorluk": "zor",
-   "uyaran": "belge",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Matematik laboratuvarındaki bir ayırma oyununda sayı çiftleri belgedeki kurala göre dört kutuya yerleştiriliyor.\n\nKurala göre (12, 18) çifti hangi kutuya konur?",
-   "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "cevap": "D",
-   "ilke": "Her soru sırayla yanıtlanarak dal izlenir.",
-   "veri": "",
-   "sonuc": "12 ve 18 aralarında asal değildir (Hayır). EBOB = 6 asal değildir (Hayır) → 4. kutu.",
-   "celdiriciler": {
-    "A": "Çifti aralarında asal sanıp EKOK'u çarpım (216) alan öğrenci 1. kutuyu seçer.",
-    "B": "Çifti aralarında asal sanıp EKOK'u 216 (çarpım) değil 36 alan öğrenci 2. kutuyu seçer.",
-    "C": "EBOB'u asal sanan öğrenci 3. kutuyu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "belge": {
-    "baslik": "Kutulara ayırma kuralı",
-    "satirlar": [
-     "1. soru: Çiftteki sayılar aralarında asal mı?",
-     "• Evet ise: EKOK 50'den büyük mü? Evet → 1. kutu, Hayır → 2. kutu",
-     "• Hayır ise: EBOB asal sayı mı? Evet → 3. kutu, Hayır → 4. kutu"
-    ]
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG8",
+   "kalip": "görselli+bağlam",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "çark tasarımı",
+   "kok_tipi": "olumlu",
+   "uyaran": "tablo",
+   "kok": "Bir makine tasarımcısı, dişler eşit aşınsın diye birbirine geçen iki çarkın diş sayılarını aralarında asal seçiyor. Ayrıca büyük çarkın diş sayısı, küçük çarkınkinin 2 katından az olmalıdır.\n\nTasarımcı tablodaki takımlardan hangisini seçmelidir?",
+   "ilke": "Aralarında asal iki sayının 1'den başka ortak böleni yoktur.",
+   "veri": "",
+   "sonuc": "18 ve 32'nin ortak böleni 2, 20 ve 35'in ortak böleni 5'tir; bunlar elenir. 15 ve 32 aralarında asaldır ama 32 > 2 · 15 = 30'dur. 21 ve 40 aralarında asaldır ve 40 < 42'dir: Rüzgâr takımı.",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/063_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/063_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "secenekler": [
+    "Tekne",
+    "Rüzgâr",
+    "Pusula",
+    "Sarkaç"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "20 ile 35'in ortak böleni 5'i görmez, yalnız oranın 2'den küçük olduğuna bakar.",
+    "C": "Yalnız 2 kat koşuluna bakar; 18 ile 32'nin ortak böleni 2'dir.",
+    "D": "Yalnız aralarında asallığa bakar; 32, 15'in 2 katı olan 30'dan büyüktür."
+   }
   },
   {
    "no": 64,
@@ -2225,23 +2275,24 @@
    "kok_tipi": "olumlu",
    "kok": "Asal sayılar konusunu tekrar eden Bora ve Cem şu genellemeleri yazmıştır.\nBora: \"Bir asal sayı, katı olmadığı her doğal sayıyla aralarında asaldır.\"\nCem: \"Aralarında asal iki sayıdan en az biri tek sayıdır.\"\n\nBora ve Cem'in genellemeleri için aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "İkisi de haklıdır.",
-    "Yalnız Bora haklıdır.",
-    "Yalnız Cem haklıdır.",
-    "İkisi de haksızdır."
+    "İkisinin söylediği de doğrudur.",
+    "Yalnız Bora doğru söylemiştir.",
+    "Yalnız Cem doğru söylemiştir.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "Asal sayının bölenleri yalnız 1 ve kendisidir; iki çift sayının ortak böleni en az 2'dir.",
    "veri": "",
    "sonuc": "p asal ve n, p'nin katı değilse ortak bölen yalnız 1'dir (Bora haklı). İki sayı da çift olsaydı 2 ortak bölen olurdu (Cem haklı).",
    "celdiriciler": {
-    "B": "Cem'in ifadesini 1 ve 2 gibi örneklerle yanlış sanan öğrenci bunu seçer; oysa 1 tektir.",
-    "C": "Bora'nın ifadesini 2 ve 4 örneğiyle yanlış sanan öğrenci, 4'ün 2'nin katı olduğunu gözden kaçırmıştır.",
-    "D": "İki ifadeyi de yanlış sanan öğrenci bunu seçer."
+    "B": "2 ile 4'ü örnek alıp Cem'in sözünü çürüttüğünü sanır; 2 ile 4 aralarında asal değildir.",
+    "C": "2 ve 4 örneğiyle Bora'yı yanlış sayar; oysa 4, 2'nin katıdır.",
+    "D": "Asal sayının katı ile katı olmayanı ayırmaz, Cem'in sözünü de örnekle denemez."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 65,
@@ -2253,22 +2304,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kareli zemine 8 × 6 (I) ve 9 × 4 (II) birimlik dikdörtgenler ile köşegenleri çizilmiştir. Kenarları aralarında asal olan a × b birimlik bir dikdörtgenin köşegeni a + b − 1 birim kareyi keser. Çizimi inceleyen Eda ve Efe şunları söylüyor.\nEda: \"I. dikdörtgenin köşegeni, köşeler dışında bir ızgara noktasından geçer.\"\nEfe: \"II. dikdörtgenin köşegeni 13 birim kareyi keser.\"\n\nEda ve Efe'den hangisinin ya da hangilerinin haklı olduğu aşağıdakilerin hangisinde doğru verilmiştir?",
    "secenekler": [
-    "Yalnız Eda haklıdır.",
-    "Yalnız Efe haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Eda doğru söylemiştir.",
+    "Yalnız Efe doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "Kenarlar aralarında asal değilse köşegen ara ızgara noktalarından geçer.",
    "veri": "",
    "sonuc": "EBOB(8, 6) = 2 → köşegen (4, 3) noktasından geçer (Eda haklı). 9 ve 4 aralarında asal → 9 + 4 − 1 = 12; 13 değil (Efe haksız).",
    "celdiriciler": {
-    "B": "1 çıkarmayı unutan öğrenci Efe'yi haklı bulur.",
-    "C": "Efe'yi haklı, Eda'yı haksız sanan öğrenci bunu seçer.",
-    "D": "8 ve 6'yı aralarında asal sanan öğrenci Eda'yı haksız bulur."
+    "B": "Kuralda 1 çıkarmaz: 9 + 4 = 13; 8 ile 6'nın ortak böleni 2'yi de görmez.",
+    "C": "9 + 4 = 13'ü yeterli görür, 1 çıkarmayı unutur.",
+    "D": "8 ile 6'yı aralarında asal sanar; köşegenin (4, 3) noktasından geçtiğini görmez."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G57.png",
    "cizim": {
     "tur": "şema",
@@ -2276,42 +2327,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 66,
-   "mantik": "K13",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Matematik kulübünde Can'ın söylediği genellemeye Alp ve Nur kendi genellemeleriyle karşılık veriyor.\n\nAlp ve Nur'un genellemeleri ile ilgili aşağıdakilerden hangisi doğrudur?",
-   "secenekler": [
-    "Yalnız Alp haklıdır.",
-    "Yalnız Nur haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
-   ],
-   "cevap": "B",
-   "ilke": "Aralarında asal sayıların EKOK'u çarpımlarıdır; iki çift sayı 2'ye birlikte bölünür.",
-   "veri": "",
-   "sonuc": "4 ve 6 ardışık çift sayılardır, ortak bölenleri 2'dir (Alp haksız). Ardışık tek sayılar aralarında asal olduğundan EKOK'ları çarpımlarıdır (Nur haklı).",
-   "celdiriciler": {
-    "A": "Can'ın genellemesini çift sayılara da uygulayan öğrenci Alp'i haklı bulur.",
-    "C": "İki genellemeyi de doğru sanan öğrenci 4 ve 6'yı denememiştir.",
-    "D": "Nur'un genellemesinin Can'ınkinden çıktığını görmeyen öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G58.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8113_G58",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K13",
+   "kurgu": "KG10",
+   "kalip": "",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Aralarında asal iki sayı a ve b için iki öğrenci şunları söylüyor.\n\nAlp: \"a ile a + b sayıları da aralarında asaldır.\"\nNur: \"a + 1 ile b + 1 sayıları da aralarında asaldır.\"\n\nÖğrencilerin söyledikleri için hangisi doğrudur?",
+   "ilke": "İki sayıyı bölen bir sayı, bu sayıların farkını da böler.",
+   "veri": "",
+   "sonuc": "Bir sayı a'yı ve a + b'yi bölüyorsa farkları olan b'yi de böler. a ile b'nin ortak böleni yalnız 1 olduğundan Alp doğru söylemiştir. 4 ve 9 aralarında asaldır ama 5 ve 10'un ortak böleni 5'tir; Nur yanılmıştır.",
+   "secenekler": [
+    "İkisinin söylediği de yanlıştır.",
+    "İkisinin söylediği de doğrudur.",
+    "Yalnız Nur doğru söylemiştir.",
+    "Yalnız Alp doğru söylemiştir."
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Alp'in sözüne karşıt örnek olduğunu sanır; oysa a'yı ve a + b'yi bölen sayı b'yi de böler.",
+    "B": "Birer örnekle yetinir; 4 ve 9 için 5 ile 10'un ortak böleni 5'tir.",
+    "C": "Nur'un sözünü yalnız 2 ve 3 ile dener; 3 ile 4 aralarında asaldır diye genelleme yapar."
+   }
   },
   {
    "no": 67,
@@ -2333,12 +2381,12 @@
    "veri": "",
    "sonuc": "9 = 3², 25 = 5² → ortak asal çarpan yok; EBOB 1. Sayılar aralarında asaldır.",
    "celdiriciler": {
-    "A": "8 ve 9 gibi asal olmayan sayılar da aralarında asaldır.",
-    "B": "3, 25'i bölmez; ayrıca ortak bölen 1'den büyük olsaydı aralarında asal olmazlardı.",
-    "D": "5, 9'u bölmez."
+    "A": "Aralarında asal olmayı, sayıların asal olmasıyla karıştırır.",
+    "B": "3'ün 9'u böldüğüne bakar; 25'i bölmediğini denemez.",
+    "D": "5'in 25'i böldüğüne bakar; 9'u bölmediğini denemez."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "Soru ve Kaan'ın cevabı",
     "satirlar": [
@@ -2346,7 +2394,8 @@
      "Kaan: \"Hayır, çünkü 9 da 25 de asal sayı değildir.\""
     ]
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 68,
@@ -2368,12 +2417,12 @@
    "veri": "",
    "sonuc": "14 ve 45 ✓, 21 ve 50 ✓, 33 ve 55 (11 ortak) ✗, 16 ve 27 ✓, 39 ve 52 (13 ortak) ✗, 25 ve 36 ✓ → 4 Evet, 2 Hayır.",
    "celdiriciler": {
-    "A": "Tabloyu düzeltmeden sayan öğrenci bunu seçer.",
-    "B": "25 ve 36'yı aralarında asal saymayan öğrenci bunu seçer.",
-    "D": "Kare ya da küp olan 16 ve 27 ile 25 ve 36'yı aralarında asal saymayan öğrenci bunu seçer."
+    "A": "Tabloyu düzeltmeden \"Evet\" ve \"Hayır\" yazan satırları sayar.",
+    "B": "25 ve 36'nın ikisi de asal olmadığı için o satırı \"Hayır\" bırakır.",
+    "D": "16 ve 27 ile 25 ve 36'yı asal sayı olmadıkları için aralarında asal saymaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G59.png",
    "cizim": {
     "tur": "tablo",
@@ -2381,7 +2430,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 69,
@@ -2393,22 +2443,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kuzey, 35 ve 77 sayılarının aralarında asal olup olmadığını defterinde dört adımda incelemiştir.\n\nKuzey'in çözümü ile ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Çözüm doğrudur; 35 ve 77 aralarında asaldır.",
-    "Ortak asal çarpan vardır; 7 iki sayıyı da böler, sayılar aralarında asal değildir.",
-    "77 = 7 · 11 yazımı yanlıştır; 77 asaldır.",
-    "35 = 5 · 7 yazımı yanlıştır; 35 = 3 · 12 olmalıdır."
+    "Çözüm yanlıştır; 7 iki sayıyı da böldüğünden aralarında asal değildir.",
+    "Çözüm doğrudur; ayrılışlarda ortak çarpan bulunmadığından aralarında asaldır.",
+    "Çözüm yanlıştır; 77 asal bir sayı olduğundan 7 · 11 biçiminde yazılamaz.",
+    "Çözüm yanlıştır; 35 = 5 · 7 yerine 35 = 3 · 12 yazılması gerekir."
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "Ortak asal çarpan, iki ayrışımda da bulunan asal sayıdır.",
    "veri": "",
    "sonuc": "İki ayrışımda da 7 vardır → EBOB 7 → 35 ve 77 aralarında asal değildir. Kuzey 3. satırda ortak çarpanı gözden kaçırmıştır.",
    "celdiriciler": {
-    "A": "7 ortak çarpan olduğundan çözüm doğru değildir.",
-    "C": "77 = 7 · 11 asal değildir.",
-    "D": "3 · 12 = 36'dır; 35 = 5 · 7 doğrudur."
+    "B": "Kuzey'in 3. satırını denetlemez; iki ayrılışta da 7 vardır.",
+    "C": "77'nin 7'ye bölündüğünü denemez; 7 · 11 = 77'dir.",
+    "D": "3 · 12 çarpımını 35 sanır; bu çarpım 36'dır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G60.png",
    "cizim": {
     "tur": "şema",
@@ -2416,7 +2466,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 70,
@@ -2438,12 +2489,12 @@
    "veri": "",
    "sonuc": "51 ÷ 17 = 3, 85 ÷ 17 = 5 → 3/5. 3 ve 5 aralarında asaldır.",
    "celdiriciler": {
-    "A": "Yalnız paya EBOB'u yazan öğrenci bunu seçer.",
-    "C": "Payı 17'ye bölüp 3 yerine 1 yazan öğrenci bunu seçer.",
-    "D": "Kesrin sadeleşmeyeceğini sanan öğrenci bunu seçer."
+    "A": "Yalnız payı değiştirir: paya EBOB'u, 17'yi yazar.",
+    "C": "51 ÷ 17'yi 1 bulur; doğrusu 3'tür.",
+    "D": "51'i ve 85'i asal sanıp kesri sadeleştirmez."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G61.png",
    "cizim": {
     "tur": "şema",
@@ -2451,42 +2502,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 71,
-   "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "belge",
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "zor",
    "baglam": true,
+   "baglam_alani": "yaş",
    "kok_tipi": "olumlu",
-   "kok": "Bir konser biletinde koltuk numarası yerine bir ipucu yazılıdır.\n\nİpucuna uyan koltuk numaralarının hepsi aşağıdakilerden hangisidir?",
+   "uyaran": "metin",
+   "kok": "Ece 13, annesi 38 yaşındadır. Bu iki sayı aralarında asaldır.\n\nEce ile annesinin yaşları en erken kaç yıl sonra aralarında asal olmaz?",
+   "ilke": "İki sayının ortak böleni, farklarını da böler.",
+   "veri": "",
+   "sonuc": "Yaş farkı hep 38 − 13 = 25'tir; ortak bölen 25'i de böleceğinden 1, 5 ya da 25 olabilir. Yaşların ikisi de ilk kez 15 ve 40 olunca 5'e bölünür. 15 − 13 = 2 yıl sonra.",
    "secenekler": [
-    "41, 43, 47, 49",
-    "41, 43, 47",
-    "41, 43, 45, 47, 49",
-    "41, 42, 43, 44, 46, 47, 48, 49"
+    "2",
+    "7",
+    "12",
+    "25"
    ],
    "cevap": "A",
-   "ilke": "10 = 2 · 5 olduğundan 10 ile aralarında asal sayılar 2'ye de 5'e de bölünmez.",
-   "veri": "",
-   "sonuc": "41–49 arasındaki tek sayılar 41, 43, 45, 47, 49; 45, 5'e bölünür. Kalanlar 41, 43, 47, 49.",
    "celdiriciler": {
-    "B": "Yalnız asal sayıları alan öğrenci 49'u eler.",
-    "C": "45'i elemeyen öğrenci bunu seçer.",
-    "D": "Yalnız 5'e bölünenleri eleyen öğrenci 2'nin katlarını unutmuştur."
-   },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G62.png",
-   "cizim": {
-    "tur": "belge",
-    "tarif": "M8113_G62",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+    "B": "5'in katını 13 yerine sonraki 20'den aramaya başlar: 20 ile 45.",
+    "C": "Ece'nin yaşının 25'e eşit olmasını bekler; 25 ile 50 uyar ama daha erken bir ortak bölen vardır.",
+    "D": "İki yaş arasındaki farkı yazar: 38 − 13 = 25."
+   }
   },
   {
    "no": 72,
@@ -2525,31 +2573,34 @@
   },
   {
    "no": 73,
-   "mantik": "K2",
-   "kalip": "",
-   "zorluk": "kolay",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir pasta tarifindeki dört ölçü kesir olarak yazılmış; tarifi yazan kişi bunlardan yalnız birini en sade biçimde yazmıştır.\n\nEn sade biçimde yazılmış ölçü aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "9/24",
-    "14/35",
-    "22/33",
-    "16/27"
-   ],
-   "cevap": "D",
-   "ilke": "Pay ve paydası aralarında asal olan kesir en sade biçimdedir.",
-   "veri": "",
-   "sonuc": "16 = 2⁴, 27 = 3³ → EBOB 1. 9/24 (3), 14/35 (7), 22/33 (11) sadeleşir.",
-   "celdiriciler": {
-    "A": "9 ve 24, 3 ile sadeleşir.",
-    "B": "14 ve 35, 7 ile sadeleşir.",
-    "C": "22 ve 33, 11 ile sadeleşir."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG14",
+   "kalip": "",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "24/n kesri sadeleşmiyor. Kesrin değeri 1/2'den büyük, 1'den küçüktür ve n bir doğal sayıdır.\n\nn yerine kaç farklı sayı yazılabilir?",
+   "ilke": "Pay ile payda aralarında asalsa kesir sadeleşmez.",
+   "veri": "",
+   "sonuc": "Kesir 1/2 ile 1 arasında olduğundan n, 24 ile 48 arasındadır. 24 = 2³ · 3 olduğundan n, 2'ye ve 3'e bölünmez: 25, 29, 31, 35, 37, 41, 43, 47. 8 sayı vardır.",
+   "secenekler": [
+    "6",
+    "7",
+    "8",
+    "12"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "n'nin asal olması gerektiğini sanır; 25 ile 35'i listeye almaz.",
+    "B": "n'nin 24'e en yakın değeri olan 25'i saymayı unutur; kalan 7 sayıyı yazar.",
+    "D": "Yalnız çift sayıları eler, 3'e bölünen 27, 33, 39 ve 45'i bırakır."
+   }
   },
   {
    "no": 74,
@@ -2624,22 +2675,22 @@
    "kok_tipi": "olumlu",
    "kok": "Matematik köşesindeki panoya yazılan bilmecede bir b sayısı anlatılıyor.\n\nBilmecedeki koşulları sağlayan b değeri kaçtır?",
    "secenekler": [
-    "45",
     "47",
     "48",
-    "49"
+    "49",
+    "50"
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "21 = 3 · 7 olduğundan 21 ile aralarında asal sayı 3'e de 7'ye de bölünmez.",
    "veri": "",
    "sonuc": "50'den küçük sayılar büyükten küçüğe denenir: 49 = 7² (7 ortak), 48 = 2⁴ · 3 (3 ortak), 47 asal ve 3'e, 7'ye bölünmez → 47.",
    "celdiriciler": {
-    "A": "45 = 3² · 5, 3'e bölünür.",
-    "C": "48, 3'e bölünür.",
-    "D": "49 = 7², 7'ye bölünür."
+    "B": "48'in 3'e bölündüğünü görmez; yalnız 7'nin katı 49'u eler.",
+    "C": "50'den küçük en büyük sayıyı yazar; 49 ile 21'in ortak böleni 7'dir.",
+    "D": "50 ile 21 aralarında asaldır ama \"50'den küçük\" koşulunu atlar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G65.png",
    "cizim": {
     "tur": "resim",
@@ -2647,7 +2698,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 77,
@@ -2669,12 +2721,12 @@
    "veri": "",
    "sonuc": "EKOK(4, 9) = 36 dakika (I ✓). Ahmet 36 ÷ 4 = 9 tur atar (II ✓). 60 dakikalık antrenmanda yalnız 36. dakikada buluşurlar; 72. dakika antrenmandan sonradır (III ✗).",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "C": "72. dakikayı da antrenmana sayan öğrenci III'ü doğru bulur.",
-    "D": "Ahmet'in tur sayısını 4 sanan ve I'i kontrol etmeyen öğrenci bunu seçer."
+    "A": "İlk buluşmada 36 ÷ 4 bölmesini yapmaz, II'yi denemez.",
+    "C": "72. dakikayı da 60 dakikalık antrenmana katar.",
+    "D": "Buluşma süresini 4 + 9 = 13 sanıp I'i yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G66.png",
    "cizim": {
     "tur": "şema",
@@ -2682,7 +2734,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 78,
@@ -2694,22 +2747,22 @@
    "kok_tipi": "olumlu",
    "kok": "Hira ve Furkan aynı yüzme havuzuna gidiyor; havuza geliş sıklıkları üyelik kartlarında yazılıdır ve bugün ikisi havuzda karşılaşmıştır.\nHira: \"9 ve 10 aralarında asal olduğu için 90 günde bir karşılaşırız.\"\nFurkan: \"Ben 10 değil 12 günde bir gelseydim, 108 günde bir karşılaşırdık.\"\n\nHira ile Furkan'ın söyledikleri için hangi değerlendirme doğrudur?",
    "secenekler": [
-    "Yalnız Hira haklıdır.",
-    "Yalnız Furkan haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Hira doğru söylemiştir.",
+    "Yalnız Furkan doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "EKOK, yalnız aralarında asal sayılarda çarpıma eşittir.",
    "veri": "",
    "sonuc": "EKOK(9, 10) = 90 (Hira haklı). 9 ve 12'nin ortak böleni 3 → EKOK = 36; 108 değil (Furkan haksız).",
    "celdiriciler": {
-    "B": "EKOK'u her zaman çarpım sanan öğrenci Furkan'ı haklı bulur.",
-    "C": "İkisini de doğru sanan öğrenci 9 ve 12'nin ortak bölenini görmemiştir.",
-    "D": "Hira'nın hesabını yanlış sanan öğrenci bunu seçer."
+    "B": "9 ile 12'nin EKOK'unu çarpım, 108 sanır; 90 günü ise yanlış bulur.",
+    "C": "Her iki durumda da günleri çarpar; 9 ile 12'nin ortak böleni 3'tür.",
+    "D": "9 ile 10'un EKOK'unu 45 sanır, iki sözü de yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G67.png",
    "cizim": {
     "tur": "resim",
@@ -2717,7 +2770,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 79,
@@ -2809,12 +2863,12 @@
    "veri": "",
    "sonuc": "21 → 2 (21 tektir). 210 = 2 · 3 · 5 · 7 → 11. 12 = 2² · 3 → 5. 20 = 2² · 5 → 3. Sıra: 2 (I) < 3 (IV) < 5 (III) < 11 (II).",
    "celdiriciler": {
-    "A": "Kartların yazılış sırasını cevap sanan öğrenci bunu seçer.",
+    "A": "Kartların yazılış sırasını yanıt olarak alır, sayıları hesaplamaz.",
     "B": "20 için 3'ü uygun bulmayıp 7'yi alan öğrenci IV'ü üçüncü sıraya koyar.",
     "C": "21 için 2'yi uygun bulmayıp 4'ü alan öğrenci I'i ikinci sıraya koyar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G70.png",
    "cizim": {
     "tur": "şema",
@@ -2822,17 +2876,18 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 82,
    "mantik": "K6",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dört kartın her birine bir sayı çifti yazılmıştır. Tabloda ise bu çiftlerin EKOK'ları karışık sırada verilmiştir.\n\nKartlar EKOK'larıyla hangi seçenekte doğru eşleştirilmiştir?",
+   "kok": "K, L, M ve N kartlarının her birine bir sayı çifti yazılmıştır. Tablonun sağ sütununda bu çiftlerin EKOK'ları karışık sırada durmaktadır.\n\nKartlar EKOK'larıyla hangi seçenekte doğru eşleştirilmiştir?",
    "secenekler": [
     "K-d, L-c, M-a, N-b",
     "K-d, L-a, M-b, N-c",
@@ -2844,44 +2899,22 @@
    "veri": "",
    "sonuc": "K (8, 15) aralarında asal → 120 (d). L (10, 25) → EBOB 5 → 50 (a). M (18, 24) → EBOB 6 → 72 (c). N (7, 9) aralarında asal → 63 (b).",
    "celdiriciler": {
-    "A": "L ile M'nin EKOK'larını karıştıran öğrenci bunu seçer.",
-    "B": "M ile N'nin EKOK'larını karıştıran öğrenci bunu seçer.",
-    "D": "K ile M'nin EKOK'larını karıştıran öğrenci bunu seçer."
+    "A": "M'nin EKOK'unu 50, L'ninkini 72 alır; 50, 18'in katı değildir.",
+    "B": "M'nin EKOK'unu 63, N'ninkini 72 alır; 63, 24'ün katı değildir.",
+    "D": "Aralarında asal 8 ve 15'in EKOK'unu 72 alır; 72, 15'in katı değildir."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G71.png",
+   "surum": 3,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/082_tablo.svg",
    "cizim": {
-    "tur": "şema",
-    "tarif": "M8113_G71",
+    "tur": "tablo",
+    "tarif": "gorseller/082_tablo.svg",
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "EKOK",
-     ""
-    ],
-    "satirlar": [
-     [
-      "a. 50",
-      ""
-     ],
-     [
-      "b. 63",
-      ""
-     ],
-     [
-      "c. 72",
-      ""
-     ],
-     [
-      "d. 120",
-      ""
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   }
   },
   {
    "no": 83,
@@ -2963,22 +2996,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem, 14 ve 45 için yapılmış ortak bölme merdivenine bakarak \"Bölen sütununda 1'den farklı sayılar olduğu için 14 ve 45 aralarında asal değildir.\" demiştir.\n\nKerem'in düşüncesi için yapılabilecek doğru değerlendirme aşağıdakilerden hangisidir?",
    "secenekler": [
-    "Kerem haklıdır; 14 ile 45'in ortak böleni 7'dir.",
-    "Kerem haklıdır; EKOK 1'den büyük çıktığı için sayıların ortak böleni vardır.",
+    "Kerem doğru söylemiştir; 14 ile 45'in ortak böleni 7'dir.",
+    "Kerem doğru söylemiştir; EKOK 1'den büyük çıktığı için sayıların ortak böleni vardır.",
     "Kerem yanılmıştır; merdiven yanlış kurulmuştur, 45 sayısı 3'e bölünmez.",
     "Kerem yanılmıştır; hiçbir satırda iki sayıyı birden bölen bir bölen yoktur, bu yüzden 14 ve 45 aralarında asaldır."
    ],
    "cevap": "D",
    "ilke": "İki sayının ortak böleni, merdivende iki sayıyı aynı satırda birlikte bölen sayıdır.",
    "veri": "",
-   "sonuc": "Bölenler: 2 ve 7 yalnız 14'ü; 3, 3 ve 5 yalnız 45'i bölmüştür. Ortak bölen yoktur; EBOB 1'dir.",
+   "sonuc": "Bölenler: 2 ve 7 yalnız 14'ü; 3, 3 ve 5 yalnız 45'i bölmüştür. Hiçbir satırda ortak bölen yoktur; EBOB 1'dir. Kerem yanılmıştır.",
    "celdiriciler": {
-    "A": "7 yalnız 14'ü böler, 45'i bölmez.",
-    "B": "Her iki sayı çiftinin EKOK'u 1'den büyüktür; bu ortak bölen göstermez.",
-    "C": "45 = 3² · 5; merdiven doğrudur."
+    "A": "7'nin 14'ü böldüğünü görür, 45'i bölmediğini denemez.",
+    "B": "Merdivendeki bölenlerin çarpımını, EKOK'u ortak bölen sanır.",
+    "C": "45 = 3² · 5 ayrılışını yapmaz, merdivenin yanlış olduğunu düşünür."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G74.png",
    "cizim": {
     "tur": "şema",
@@ -2986,34 +3019,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 86,
-   "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
+   "baglam_alani": "oyuncak robot",
    "kok_tipi": "olumlu",
-   "kok": "Bir oyuncak robotun içindeki 8 dişli ve 15 dişli iki çark birbirine geçmiştir; birbirine değen iki dişin üzerinde birer kırmızı nokta vardır.\n\nKırmızı noktalı dişlerin ilk kez yeniden yan yana gelmesi için 8 dişli çark kaç tur dönmelidir?",
+   "uyaran": "şema",
+   "kok": "Oyuncak robotun içindeki 8 dişli ve 15 dişli çarkların kırmızı noktalı dişleri başlangıçta yan yanadır. Robot çalışınca küçük çark 100 tur dönüyor.\n\nKırmızı noktalı dişler başlangıçtan sonra kaç kez yeniden yan yana gelir?",
+   "ilke": "Aralarında asal diş sayılarının EKOK'u çarpımlarıdır.",
+   "veri": "",
+   "sonuc": "8 ve 15 aralarında asaldır; işaretli dişler 8 · 15 = 120 diş sonra yan yana gelir. Bu, küçük çarkın 120 ÷ 8 = 15 turudur. 100 turda 15, 30, 45, 60, 75, 90. turlarda 6 kez buluşurlar.",
    "secenekler": [
-    "8",
-    "15",
-    "23",
-    "120"
+    "4",
+    "6",
+    "7",
+    "12"
    ],
    "cevap": "B",
-   "ilke": "Aralarında asal iki sayının EKOK'u çarpımlarına eşittir.",
-   "veri": "",
-   "sonuc": "EBOB(8, 15) = 1 → EKOK = 120 diş. 8 dişli çark 120 ÷ 8 = 15 tur, 15 dişli çark 8 tur döner.",
    "celdiriciler": {
-    "A": "Büyük çarkın tur sayısını veren öğrenci 8 bulur.",
-    "C": "Diş sayılarını toplayan öğrenci 23 bulur.",
-    "D": "Diş sayısını tur sayısı sanan öğrenci 120 bulur."
+    "A": "Diş sayılarını toplar: 100 ÷ 23'ün tam kısmı 4.",
+    "C": "Başlangıçtaki yan yana duruşu da sayar: 6 + 1 = 7.",
+    "D": "Küçük çarkın diş sayısına böler: 100 ÷ 8'in tam kısmı 12."
    },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G75.png",
    "cizim": {
     "tur": "şema",
@@ -3021,34 +3059,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 87,
-   "mantik": "K13",
-   "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Sayı doğrusunda 34, 35 ve 36 işaretlenmiştir. İşaretli sayılara bakan Efe ile Selin şunları söylüyor.\nEfe: \"34 ile 35 aralarında asaldır.\"\nSelin: \"34 ile 36 da aralarında asaldır.\"\n\nEfe ve Selin'den hangisinin ya da hangilerinin haklı olduğu aşağıdakilerin hangisinde verilmiştir?",
-   "secenekler": [
-    "Yalnız Selin haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır.",
-    "Yalnız Efe haklıdır."
-   ],
-   "cevap": "D",
-   "ilke": "Ardışık iki doğal sayı aralarında asaldır; ardışık iki çift sayının ortak böleni 2'dir.",
-   "veri": "",
-   "sonuc": "34 ve 35 ardışıktır, ortak bölenleri yalnız 1'dir (Efe ✓). 34 ve 36 çifttir, ortak bölenleri 2'dir (Selin ✗).",
-   "celdiriciler": {
-    "A": "34 ve 36'nın ortak böleni 2'dir; Selin haksızdır.",
-    "B": "Selin'in söylediği çiftte ortak bölen 2'dir.",
-    "C": "34 ve 35 ardışık olduğu için Efe haklıdır."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG3",
+   "kalip": "görselli",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Sayı doğrusunda 34, 35 ve 36 işaretlidir. Çizimde görünen, işaretsiz öteki sayılardan hem 34 hem 36 ile aralarında asal olanlar yuvarlak içine alınacaktır.\n\nKaç sayı yuvarlak içine alınır?",
+   "ilke": "Bir sayı iki sayıyla da aralarında asalsa ikisinin asal çarpanlarına da bölünmez.",
+   "veri": "",
+   "sonuc": "34 = 2 · 17, 36 = 2² · 3²'dir. Çizimde 30'dan 40'a kadar sayılar vardır; 2'ye, 3'e ve 17'ye bölünmeyenler 31, 35 ve 37'dir. 35 işaretli olduğundan 31 ve 37 alınır: 2 sayı.",
+   "secenekler": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "cevap": "A",
+   "celdiriciler": {
+    "B": "İşaretli 35'i de sayar; 35 iki sayıyla da aralarında asaldır ama işaretlidir.",
+    "C": "Bütün tek sayıları alır; 33 ve 39'un 36 ile ortak böleni 3'tür.",
+    "D": "İşaretsiz sayıların hepsini sayar, ortak bölenlere bakmaz."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G76.png",
    "cizim": {
     "tur": "şema",
@@ -3056,7 +3098,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 88,
@@ -3113,12 +3155,12 @@
    "veri": "",
    "sonuc": "25 = 5², 16 = 2⁴ (I ✓). 35 = 5 · 7, 49 = 7²; ortak bölen 7 (II ✗). 11 asaldır; 6, 25, 35, 49, 16 sayılarının hiçbiri 11'e bölünmez (III ✓).",
    "celdiriciler": {
-    "A": "III'ü kontrol etmeyen öğrenci bunu seçer.",
-    "B": "35 ve 49'u aralarında asal sanan öğrenci bunu seçer.",
-    "D": "II'nin yanlış olduğunu fark etmeyen öğrenci bunu seçer."
+    "A": "11'in asal olduğunu ve öteki kartların 11'in katı olmadığını denemez.",
+    "B": "35 ile 49'daki ortak 7'yi görmez; III'ü de denemez.",
+    "D": "35 = 5 · 7 ile 49 = 7²'deki ortak 7'yi gözden kaçırır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G78.png",
    "cizim": {
     "tur": "şema",
@@ -3126,7 +3168,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 90,
@@ -3270,30 +3313,34 @@
   },
   {
    "no": 94,
-   "mantik": "K13",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Deniz, 18 sarı ve 35 yeşil çıkartmayı gruplara ayıracaktır. Her grupta eşit sayıda sarı ve eşit sayıda yeşil çıkartma olacak, hiç çıkartma artmayacaktır.\nDeniz: \"18 ve 35 aralarında asal olduğu için çıkartmalar ancak 1 grup oluşturabilir.\"\nEla: \"Yeşil çıkartma 45 olsaydı en çok 3 grup oluşturulabilirdi.\"\n\nDeniz ve Ela'nın söyledikleri için hangisi söylenebilir?",
-   "secenekler": [
-    "Yalnız Deniz haklıdır.",
-    "İkisi de haklıdır.",
-    "Yalnız Ela haklıdır.",
-    "İkisi de haksızdır."
-   ],
-   "cevap": "A",
-   "ilke": "Grup sayısı iki sayının ortak bölenidir; en çok grup sayısı EBOB'dur.",
-   "veri": "",
-   "sonuc": "18 = 2 · 3², 35 = 5 · 7 → EBOB 1, yalnız 1 grup (Deniz ✓). EBOB(18, 45) = 9 → en çok 9 grup; 3 değil (Ela ✗).",
-   "celdiriciler": {
-    "B": "18 ve 45'in ortak bölenlerinden 3'ü en büyük sanan öğrenci Ela'yı da haklı bulur.",
-    "C": "Aralarında asal sayıların hiç grup oluşturamayacağını sanan öğrenci Deniz'i haksız bulur.",
-    "D": "İki ifadeyi de yanlış sanan öğrenci EBOB(18, 35) = 1 olduğunu görmemiştir."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG7",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "çıkartma grupları",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Deniz 18 sarı ve 35 yeşil çıkartmasını, hepsinde eşit sayıda sarı ve eşit sayıda yeşil olan birden çok gruba ayırmak istemiş ama ayıramamıştır. Bunun üzerine sarı çıkartma almaya karar vermiştir.\n\nDeniz'in en az kaç sarı çıkartma alması gerekir?",
+   "ilke": "Birden çok gruba artıksız ayırmak için sayıların 1'den büyük ortak böleni olmalıdır.",
+   "veri": "",
+   "sonuc": "35 = 5 · 7'dir. Sarı sayısı 5'in ya da 7'nin katı olmalıdır. 18'den büyük en küçük uygun sayı 20'dir; EBOB(20, 35) = 5 grup oluşur. 20 − 18 = 2 çıkartma alır.",
+   "secenekler": [
+    "1",
+    "2",
+    "3",
+    "17"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "18'den sonraki ilk sayının yeteceğini sanır; 19 ile 35 de aralarında asaldır.",
+    "C": "Yalnız 35'in 7 çarpanına bakar: 21 − 18 = 3.",
+    "D": "İki sayıyı eşitlemeye çalışır: 35 − 18 = 17."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G83.png",
    "cizim": {
     "tur": "şema",
@@ -3301,7 +3348,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 95,
@@ -3324,11 +3371,11 @@
    "sonuc": "20/27 ve 9/35'te pay ile payda aralarında asaldır; sadeleşmez. 18/24 = 3/4 (EBOB 6), 26/39 = 2/3 (EBOB 13).",
    "celdiriciler": {
     "A": "18/24'ü yalnız 2'ye bölüp bırakan öğrenci 9/12 bulur.",
-    "B": "9/35'i sadeleşir sanıp 26/39'u atlayan öğrenci bunu seçer.",
-    "D": "20/27'yi sadeleşebilir sanan öğrenci bunu seçer."
+    "B": "9 ile 35'i sadeleşebilir sanıp 26/39'daki ortak 13'ü görmez.",
+    "D": "20/27'yi sadeleşebilir sanır, 18/24'ü atlar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G84.png",
    "cizim": {
     "tur": "şema",
@@ -3336,42 +3383,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 96,
-   "mantik": "K7",
-   "kalip": "görselli+uzun şıklı",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Rüya, dört sayı çiftini tabloya yazmış; EKOK sütununu doldurup çiftleri sıralayacaktır.\n\nÇiftler EKOK'larına göre küçükten büyüğe sıralanırsa aşağıdakilerden hangisi elde edilir?",
-   "secenekler": [
-    "(6, 7), (5, 9), (8, 10), (9, 12)",
-    "(9, 12), (6, 7), (5, 9), (8, 10)",
-    "(8, 10), (6, 7), (5, 9), (9, 12)",
-    "(9, 12), (8, 10), (6, 7), (5, 9)"
-   ],
-   "cevap": "D",
-   "ilke": "Aralarında asal olmayan sayıların EKOK'u çarpımlarından küçüktür.",
-   "veri": "",
-   "sonuc": "(5, 9) → 45, (8, 10) → 40, (6, 7) → 42, (9, 12) → 36. Sıra: 36 < 40 < 42 < 45.",
-   "celdiriciler": {
-    "A": "Çarpımlara göre (45, 80, 42, 108) sıralayan öğrenci bunu seçer.",
-    "B": "EKOK(8, 10)'u çarpım (80) sanan öğrenci bunu seçer.",
-    "C": "EKOK(9, 12)'yi çarpım (108) sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G85.png",
-   "cizim": {
-    "tur": "tablo",
-    "tarif": "M8113_G85",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG5",
+   "kalip": "bağlam",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "bahçe planı",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Rüya, alanı 180 m² olan dikdörtgen biçiminde bir bahçe planlıyor. Bahçenin kenarları metre cinsinden aralarında asal iki doğal sayı olacaktır.\n\nBahçenin çevresi en az kaç metre olur?",
+   "ilke": "Çarpımı verilen aralarında asal sayılarda her asal çarpanın bütün kuvveti tek bir sayıda kalır.",
+   "veri": "",
+   "sonuc": "180 = 2² · 3² · 5'tir. Aralarında asal kenarlar (1, 180), (4, 45), (5, 36), (9, 20) olur. Toplamı en küçük olan 9 ile 20'dir: 2 · (9 + 20) = 58 m.",
+   "secenekler": [
+    "54",
+    "58",
+    "82",
+    "98"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "Birbirine en yakın 12 ile 15'i alır; bu sayıların ortak böleni 3'tür: 2 · 27 = 54.",
+    "C": "5 ile 36'yı dener, 9 ile 20'yi gözden kaçırır: 2 · 41 = 82.",
+    "D": "4 ile 45'i alır ve daha yakın kenarları aramaz: 2 · 49 = 98."
+   }
   },
   {
    "no": 97,
@@ -3393,12 +3437,12 @@
    "veri": "",
    "sonuc": "(20, 21) → 420, (24, 30) → 720 ÷ 6 = 120, (14, 35) → 490 ÷ 7 = 70, (15, 32) → 480. Sıra: 70 < 120 < 420 < 480.",
    "celdiriciler": {
-    "B": "EKOK(24, 30)'u çarpım (720) sanan öğrenci bunu seçer.",
-    "C": "Sayıların büyüklüğüne göre sıralayan öğrenci bunu seçer.",
-    "D": "EKOK(14, 35)'i çarpım (490) sanan öğrenci bunu seçer."
+    "B": "EKOK(24, 30)'u çarpım, 720 sanır.",
+    "C": "Çarpımları karşılaştırır ama 420 ile 480'in yerini de değiştirir.",
+    "D": "EKOK(14, 35)'i çarpım, 490 sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G86.png",
    "cizim": {
     "tur": "tablo",
@@ -3406,7 +3450,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 98,
@@ -3428,12 +3473,12 @@
    "veri": "",
    "sonuc": "4 ve 16'nın ortak böleni 4'tür; aralarında asal değildir. 16'nın bölenleri 2'nin kuvvetleri, 27'ninkiler 3'ün kuvvetleridir; EKOK = 16 · 27 = 432.",
    "celdiriciler": {
-    "A": "16'nın bölenleri yalnız 2'ye, 27'nin bölenleri yalnız 3'e bölünür; ortak bölen yalnız 1'dir.",
-    "C": "16 ve 27 aralarında asaldır; EKOK 432'dir.",
-    "D": "9 ile 16'nın ortak böleni yalnız 1'dir."
+    "A": "1 ortak bölenini aralarında asallığa engel sanır.",
+    "C": "16 · 27'yi yanlış çarpar; sonuç 432'dir.",
+    "D": "9 ile 16'yı asal sayı olmadıkları için aralarında asal saymaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G87.png",
    "cizim": {
     "tur": "şema",
@@ -3441,34 +3486,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 99,
-   "mantik": "K1",
-   "kalip": "öncüllü+görselli",
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG2",
+   "kalip": "görselli",
    "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "öncüllü",
-   "kok": "Tolga, 18'in ve 35'in bölenlerini kesişen iki halkadan oluşan şemaya yerleştirdikten sonra şunları söylüyor.\nI. Kesişimde yalnız 1 bulunur.\nII. 35/18 kesri sadeleşmez.\nIII. EKOK(18, 35) = 315'tir.\n\nTolga'nın yorumlarından hangileri doğrudur?",
+   "kok": "Tolga 18'in ve 35'in bölenlerini iki halkaya yerleştirmiştir. Şimdi 35'in yerine başka bir sayı yazıp şemayı yeniden çizecek ve ortak bölgede tam iki sayı olmasını sağlayacaktır.\n\nTolga 35'in yerine hangi sayıyı yazmalıdır?",
+   "ilke": "Ortak bölgedeki sayılar EBOB'un bölenleridir; EBOB asalsa yalnız iki sayı olur.",
+   "veri": "",
+   "sonuc": "33 = 3 · 11'dir ve EBOB(18, 33) = 3 olur; ortak bölgede 1 ile 3 bulunur. 55'te EBOB 1, 45'te 9, 24'te 6'dır; bu sayılarda ortak bölgede 1, 3 ve 4 sayı olur.",
    "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "II ve III",
-    "I, II ve III"
+    "24",
+    "33",
+    "45",
+    "55"
    ],
    "cevap": "B",
-   "ilke": "Aralarında asal sayıların ortak böleni yalnız 1, EKOK'u çarpımlarıdır.",
-   "veri": "",
-   "sonuc": "18 = 2 · 3² ve 35 = 5 · 7 aralarında asaldır: kesişimde yalnız 1 (I ✓), kesir sadeleşmez (II ✓), EKOK = 18 · 35 = 630; 315 değil (III ✗).",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "C": "I'i kontrol etmeyip EKOK'u yarıya bölen öğrenci bunu seçer.",
-    "D": "EKOK'u hesaplarken çarpımı 2'ye bölen öğrenci III'ü de doğru bulur."
+    "A": "İki farklı ortak asal çarpan olmasını iki sayı sanır; ortak bölgeye 1, 2, 3 ve 6 gelir.",
+    "C": "Ortak bölen olmasını yeterli görür; ortak bölgeye 1, 3 ve 9 gelir.",
+    "D": "18 ile aralarında asal bir sayı seçer; ortak bölgede yalnız 1 kalır."
    },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G88.png",
    "cizim": {
     "tur": "şema",
@@ -3476,7 +3526,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 100,
@@ -3523,22 +3573,22 @@
    "kok_tipi": "olumlu",
    "kok": "Dört kartla ilgili Ayşe ve Burak şunları söylüyor.\nAyşe: \"Aralarında asal sayıların yazılı olduğu kartlardaki çiftlerin EKOK'ları 270 ve 770'tir.\"\nBurak: \"Aralarında asal olmayan sayıların yazılı olduğu kartlardaki çiftlerin EBOB'ları 13 ve 6'dır.\"\n\nAyşe ve Burak'ın söyledikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Ayşe haklıdır.",
-    "Yalnız Burak haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Ayşe doğru söylemiştir.",
+    "Yalnız Burak doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "EBOB'u 1 olan çiftler aralarında asaldır; EKOK'ları çarpımlarıdır.",
    "veri": "",
    "sonuc": "(10, 27) → 270, (22, 35) → 770 (Ayşe ✓). (26, 65) → EBOB 13, (18, 33) → EBOB 3; 6 değil (Burak ✗).",
    "celdiriciler": {
-    "B": "Burak'ın söylediği EBOB'lardan biri 6 değil 3'tür.",
-    "C": "Burak, (18, 33) için EBOB'u yanlış vermiştir.",
-    "D": "Ayşe'nin EKOK'ları doğrudur: 10 · 27 ve 22 · 35."
+    "B": "10 · 27 ve 22 · 35 çarpımlarını yapmaz; EBOB(18, 33)'ü 6 sanır.",
+    "C": "18 ve 33'ün ortak böleni 3'ü 6 sanır; 33 çift değildir.",
+    "D": "22 ile 35'te ortak çarpan olduğunu sanıp 770'i yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G90.png",
    "cizim": {
     "tur": "şema",
@@ -3546,34 +3596,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 102,
-   "mantik": "K6",
-   "kalip": "",
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG14",
+   "kalip": "görselli",
    "zorluk": "zor",
-   "uyaran": "şema",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Kareli zemine dört dikdörtgen ve köşegenleri çizilmiştir; köşegenlerin kestiği birim kare sayısı çizimdeki kurala göre bulunur. Tabloda dikdörtgenler ve karışık sırada kesilen kare sayıları verilmiştir.\n\nDikdörtgenler, köşegenlerinin kestiği kare sayılarıyla hangi seçenekte doğru eşleştirilmiştir?",
+   "uyaran": "şema",
+   "kok": "Kareli zemindeki dört dikdörtgenin köşegenlerinin kestiği birim kare sayısı, çizimdeki kuralla bulunuyor. Köşegenlerden ikisi, köşeler dışında hiçbir kare köşesinden geçmiyor.\n\nBu iki köşegen toplam kaç birim kareyi keser?",
+   "ilke": "Kenarları aralarında asal olan dikdörtgenin köşegeni ara kare köşelerinden geçmez.",
+   "veri": "",
+   "sonuc": "EBOB'lar: (8, 5) → 1, (12, 8) → 4, (9, 7) → 1, (10, 6) → 2. Ara köşeden geçmeyenler I ve III'tür. I: 8 + 5 − 1 = 12, III: 9 + 7 − 1 = 15. Toplam 27.",
    "secenekler": [
-    "I-c, II-d, III-b, IV-a",
-    "I-c, II-a, III-b, IV-d",
-    "I-b, II-d, III-c, IV-a",
-    "I-c, II-b, III-d, IV-a"
+    "27",
+    "29",
+    "30",
+    "57"
    ],
    "cevap": "A",
-   "ilke": "Köşegenin kestiği kare sayısı a + b − EBOB(a, b)'dir.",
-   "veri": "",
-   "sonuc": "8 × 5 → 8 + 5 − 1 = 12 (c). 12 × 8 → 12 + 8 − 4 = 16 (d). 9 × 7 → 9 + 7 − 1 = 15 (b). 10 × 6 → 10 + 6 − 2 = 14 (a).",
    "celdiriciler": {
-    "B": "II ile IV'ün sonuçlarını karıştıran öğrenci bunu seçer.",
-    "C": "I ile III'ün sonuçlarını karıştıran öğrenci bunu seçer.",
-    "D": "II ile III'ün sonuçlarını karıştıran öğrenci bunu seçer."
+    "B": "Doğru iki dikdörtgeni alır ama kuraldaki EBOB'u çıkarmaz: 13 + 16 = 29.",
+    "C": "Kare köşesinden geçen II ile IV'ü alır: 16 + 14 = 30.",
+    "D": "Dört köşegenin kestiği kareleri toplar: 12 + 16 + 15 + 14 = 57."
    },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.3/M8113_G91.png",
    "cizim": {
     "tur": "şema",
@@ -3581,135 +3636,69 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "tablo": {
-    "baslik": [
-     "Dikdörtgen",
-     "Kesilen kare"
-    ],
-    "satirlar": [
-     [
-      "I. 8 × 5",
-      "a. 14"
-     ],
-     [
-      "II. 12 × 8",
-      "b. 15"
-     ],
-     [
-      "III. 9 × 7",
-      "c. 12"
-     ],
-     [
-      "IV. 10 × 6",
-      "d. 16"
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 103,
-   "mantik": "K6",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir bilmece kitabındaki tabloda dört sayı çifti ile karışık sırada bu çiftlerin EKOK'ları yazılıdır.\n\nTablodaki çiftlerin EKOK'larıyla doğru eşleştirmesi aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "I-a, II-b, III-d, IV-c",
-    "I-b, II-a, III-c, IV-d",
-    "I-b, II-a, III-d, IV-c",
-    "I-c, II-a, III-d, IV-b"
-   ],
-   "cevap": "C",
-   "ilke": "Aralarında asal çiftlerin EKOK'u çarpımdır; diğerlerinde çarpımdan küçüktür.",
-   "veri": "",
-   "sonuc": "8 ve 9 → 72 (b). 8 ve 12 → 24 (a). 9 ve 15 → 45 (d). 12 ve 18 → 36 (c).",
-   "celdiriciler": {
-    "A": "8 ve 9 ile 8 ve 12'nin EKOK'larını karıştıran öğrenci bunu seçer.",
-    "B": "9 ve 15 ile 12 ve 18'i karıştıran öğrenci bunu seçer.",
-    "D": "8 ve 9'un EKOK'unu 36 sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Sayı çifti",
-     "EKOK"
-    ],
-    "satirlar": [
-     [
-      "I. 8 ve 9",
-      "a. 24"
-     ],
-     [
-      "II. 8 ve 12",
-      "b. 72"
-     ],
-     [
-      "III. 9 ve 15",
-      "c. 36"
-     ],
-     [
-      "IV. 12 ve 18",
-      "d. 45"
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K12",
+   "kurgu": "KG12",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "kart dizme",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Üzerlerinde 4, 6, 9 ve 35 yazan dört kart yan yana dizilecektir. Yan yana duran her iki karttaki sayılar aralarında asal olmalıdır.\n\nHangi kart, dizinin iki ucundan birinde bulunmak zorundadır?",
+   "ilke": "Aralarında asal olduğu tek bir sayı bulunan kart ancak uçta durabilir.",
+   "veri": "",
+   "sonuc": "6 ile 4'ün ortak böleni 2, 6 ile 9'unki 3'tür; 6'nın yanına yalnız 35 gelebilir. Tek komşusu olan kart uçta durur. Uygun diziler 6, 35, 4, 9 ve 6, 35, 9, 4 ile bunların tersleridir.",
+   "secenekler": [
+    "4",
+    "6",
+    "9",
+    "35"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "4'ün yalnız 6 ile yan yana gelemediğini görür; 9 ile 35'in arasına konabileceğini denemez.",
+    "C": "9'un 6 ile yan yana gelemediğini görür; 4 ile 35'in arasına konabileceğini denemez.",
+    "D": "35'in en büyük sayı olduğuna bakar; 35 öteki üç sayıyla da aralarında asaldır."
+   }
   },
   {
    "no": 104,
-   "mantik": "K6",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir sınıf etkinliğinde dört kesir kartı, en sade biçimlerini gösteren kartlarla eşleştirilecektir; kartlar tabloda yazılıdır.\n\nKesirler en sade biçimleriyle hangi seçenekte doğru eşleştirilmiştir?",
-   "secenekler": [
-    "I-a, II-d, III-b, IV-c",
-    "I-b, II-c, III-a, IV-d",
-    "I-b, II-d, III-c, IV-a",
-    "I-b, II-d, III-a, IV-c"
-   ],
-   "cevap": "D",
-   "ilke": "En sade biçimde pay ve payda aralarında asaldır.",
-   "veri": "",
-   "sonuc": "21/28 = 3/4 (b). 18/45 = 2/5 (d). 16/24 = 2/3 (a). 25/40 = 5/8 (c).",
-   "celdiriciler": {
-    "A": "21/28 ile 16/24'ü karıştıran öğrenci bunu seçer.",
-    "B": "18/45 ile 25/40'ı karıştıran öğrenci bunu seçer.",
-    "C": "16/24 ile 25/40'ı karıştıran öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Kesir",
-     "En sade biçim"
-    ],
-    "satirlar": [
-     [
-      "I. 21/28",
-      "a. 2/3"
-     ],
-     [
-      "II. 18/45",
-      "b. 3/4"
-     ],
-     [
-      "III. 16/24",
-      "c. 5/8"
-     ],
-     [
-      "IV. 25/40",
-      "d. 2/5"
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG7",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "boya karışımı",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Bir boya ustası 45 L kırmızı ve 60 L beyaz boyayı karıştırarak pembe tonu elde etmiştir. Aynı tondan, her renkten tam sayıda litre kullanarak küçük bir deneme karışımı yapacaktır.\n\nDeneme karışımı en az kaç litre olur?",
+   "ilke": "Aynı oranı veren en küçük doğal sayılar aralarında asaldır.",
+   "veri": "",
+   "sonuc": "EBOB(45, 60) = 15'tir. 45 ÷ 15 = 3 ve 60 ÷ 15 = 4; 3 ile 4 aralarında asal olduğundan daha küçültülemez. Karışım en az 3 + 4 = 7 L olur.",
+   "secenekler": [
+    "7",
+    "12",
+    "15",
+    "35"
+   ],
+   "cevap": "A",
+   "celdiriciler": {
+    "B": "Aralarında asal 3 ile 4'ü bulur, toplamak yerine çarpar: 3 · 4 = 12.",
+    "C": "Deneme karışımı yerine EBOB(45, 60) = 15'i yazar.",
+    "D": "Boyaları yalnız 3'e böler: 15 + 20 = 35; 15 ile 20'nin ortak böleni 5 kalır."
+   }
   },
   {
    "no": 105,
@@ -3732,11 +3721,11 @@
    "sonuc": "41–49: 42, 45, 48 3'e; 45 5'e bölünür. Kalanlar 41, 43, 44, 46, 47, 49 → 6 masa.",
    "celdiriciler": {
     "A": "Yalnız asal numaraları (41, 43, 47) sayan öğrenci 3 bulur.",
-    "B": "49'u 15 ile aralarında asal saymayan öğrenci 5 bulur.",
+    "B": "49'u 7'nin karesi olduğu için uygun saymaz.",
     "D": "Yalnız 5'in katlarını eleyen öğrenci 8 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "Kafe duyurusu",
     "satirlar": [
@@ -3744,42 +3733,39 @@
      "Masalar 1'den 60'a kadar numaralıdır."
     ]
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 106,
-   "mantik": "K8",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir market, kasada kesilen fişlerin numarasına göre hediye kampanyası düzenliyor.\n\nKampanya koşullarına göre kaç fiş hediye kazanır?",
-   "secenekler": [
-    "8",
-    "9",
-    "10",
-    "14"
-   ],
-   "cevap": "B",
-   "ilke": "21 = 3 · 7 olduğundan fiş numarası 3'e ve 7'ye bölünmemelidir.",
-   "veri": "",
-   "sonuc": "30–45 arası 3'e ya da 7'ye bölünenler: 30, 33, 35, 36, 39, 42, 45. Kalan 16 − 7 = 9 fiş.",
-   "celdiriciler": {
-    "A": "5'in katlarını da eleyen öğrenci 40'ı da çıkarıp 8 bulur.",
-    "C": "35'i elemeyi unutan, yalnız 3'ün katlarını eleyen öğrenci 10 bulur.",
-    "D": "Yalnız 7'nin katlarını (35, 42) eleyen öğrenci 14 bulur."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "belge": {
-    "baslik": "Kampanya",
-    "satirlar": [
-     "Fiş numaranız 30 ile 45 arasında (30 ve 45 dâhil) ve 21 ile aralarında asal ise hediye kazandınız!",
-     "Bugün 30'dan 45'e kadar numaralı fişler kesildi."
-    ]
-   },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K12",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "sera sulama",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Bir bahçıvan 30 günlük nisan ayında serayı, gün numarası 30 ile aralarında asal olan günlerde suluyor. 1 Nisan ilk sulama günüdür.\n\nArka arkaya iki sulama arasında en çok kaç gün geçer?",
+   "ilke": "30 = 2 · 3 · 5 ile aralarında asal sayılar 2'ye, 3'e ve 5'e bölünmez.",
+   "veri": "",
+   "sonuc": "Sulama günleri 1, 7, 11, 13, 17, 19, 23 ve 29'dur. Aralıklar 6, 4, 2, 4, 2, 4 ve 6 gündür. En uzun aralık 6 gündür.",
+   "secenekler": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Yalnız ayın ortasına bakar: 7 ile 11, 13 ile 17 arasındaki 4 günü alır.",
+    "B": "1 ile 7 Nisan arasındaki susuz günleri sayar: 2, 3, 4, 5 ve 6.",
+    "D": "Aralık yerine nisandaki sulama sayısını yazar: 8 gün."
+   }
   },
   {
    "no": 107,
@@ -3793,20 +3779,20 @@
    "secenekler": [
     "Aynı gün saat 20.00'de",
     "Ertesi gün saat 08.00'de",
-    "Ertesi gün saat 20.00'de",
-    "İki gün sonra saat 08.00'de"
+    "İki gün sonra saat 08.00'de",
+    "Ertesi gün saat 20.00'de"
    ],
-   "cevap": "C",
+   "cevap": "D",
    "ilke": "4 ve 9 aralarında asal olduğundan EKOK = 36 saattir.",
    "veri": "",
    "sonuc": "4 ve 9 aralarında asaldır; EKOK(4, 9) = 36 saat. 08.00 + 36 saat = ertesi gün 20.00.",
    "celdiriciler": {
-    "A": "12 saat ekleyen öğrenci bunu seçer.",
-    "B": "24 saat ekleyen öğrenci bunu seçer.",
-    "D": "48 saat ekleyen öğrenci bunu seçer."
+    "A": "4 ile 9'un toplamı 13'ü 12 saate yuvarlar, yalnız yarım gün ekler.",
+    "B": "36 saat yerine 24 saat ekler; 24, 9'un katı değildir.",
+    "C": "4 ile 9'un ortak katı 36'yı 48 sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "İlaç kartı",
     "satirlar": [
@@ -3815,35 +3801,39 @@
      "İki ilaç bugün saat 08.00'de birlikte alındı."
     ]
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 108,
-   "mantik": "K5",
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K3",
+   "kurgu": "KG10",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir otoparkta 1'den 30'a kadar numaralı park yerleri var. Numarası 10 ile aralarında asal olan park yerleri elektrikli araçlara ayrılmıştır.\n\nElektrikli araçlara ayrılan park yeri sayısı ve en büyük numara aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
-   "secenekler": [
-    "12 yer; en büyüğü 29",
-    "15 yer; en büyüğü 29",
-    "11 yer; en büyüğü 29",
-    "12 yer; en büyüğü 30"
-   ],
-   "cevap": "A",
-   "ilke": "10 = 2 · 5 olduğundan liste 2'ye ve 5'e bölünmeyen sayılardır.",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumsuz",
+   "uyaran": "metin",
+   "kok": "Bir doğal sayı ile bu sayının 6 fazlası aralarında asaldır.\n\nBu doğal sayı aşağıdakilerden hangisi <u>olamaz</u>?",
+   "ilke": "Farkı 6 olan iki sayının ortak böleni 6'nın bölenidir.",
    "veri": "",
-   "sonuc": "1, 3, 7, 9, 11, 13, 17, 19, 21, 23, 27, 29 → 12 sayı; en büyüğü 29.",
+   "sonuc": "Ortak bölen farkı, yani 6'yı da böler. Sayı 2'ye ve 3'e bölünmüyorsa ortak bölen 1'dir. 27, 3'e bölünür: 27 ile 33'ün ortak böleni 3'tür. 25, 35 ve 49 ne 2'ye ne 3'e bölünür.",
+   "secenekler": [
+    "25",
+    "27",
+    "35",
+    "49"
+   ],
+   "cevap": "B",
    "celdiriciler": {
-    "B": "Bütün tek sayıları alan öğrenci 15 bulur.",
-    "C": "1'i listeye almayan öğrenci 11 bulur.",
-    "D": "30'u da listeye yazan öğrenci 10 ile ortak böleni olduğunu fark etmemiştir."
-   },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+    "A": "25'in asal olmadığına bakar; 25 ile 31'in ortak böleni yalnız 1'dir.",
+    "C": "35'i 5'e ve 7'ye bölündüğü için eler; 41'in bu bölenleri yoktur.",
+    "D": "49 ile 55'in ikisi de asal değildir diye eler; 49 = 7², 55 = 5 · 11'dir."
+   }
   },
   {
    "no": 109,
@@ -3866,11 +3856,11 @@
    "sonuc": "49 = 7²; 6 ile aralarında asaldır (Evet). 35 = 5 · 7 ile ortak böleni 7 (Hayır) → B kutusu.",
    "celdiriciler": {
     "A": "49 ile 35'in ortak bölenini görmeyen öğrenci A kutusunu seçer.",
-    "C": "49'u 6 ile aralarında asal saymayan ve çift sanan öğrenci C'yi seçer.",
-    "D": "49'u 6 ile aralarında asal saymayan öğrenci D'yi seçer."
+    "C": "49'u 6 ile aralarında asal saymaz, sonra 3. soruda da çift sayar.",
+    "D": "49 ile 6'nın ortak böleni olduğunu sanır, Hayır dalına geçer."
    },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "Kutulara yerleştirme kuralı",
     "satirlar": [
@@ -3879,7 +3869,8 @@
      "• Hayır ise 3. soru: Sayı çift mi? Evet → C kutusu, Hayır → D kutusu"
     ]
    },
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 110,
@@ -3982,87 +3973,96 @@
   },
   {
    "no": 113,
-   "mantik": "K13",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir matematik forumunda Defne ve Umut şu genellemeleri paylaşmıştır.\nDefne: \"Birbirinden farklı iki asal sayı her zaman aralarında asaldır.\"\nUmut: \"Bir doğal sayı ile kendisinin 2 fazlası her zaman aralarında asaldır.\"\n\nForumdaki genellemeler için hangi değerlendirme doğrudur?",
-   "secenekler": [
-    "Yalnız Defne haklıdır.",
-    "Yalnız Umut haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
-   ],
-   "cevap": "A",
-   "ilke": "Farklı asal sayıların ortak böleni yalnız 1'dir; aralarında 2 fark olan çift sayıların ortak böleni 2'dir.",
-   "veri": "",
-   "sonuc": "Defne ✓. 4 ve 6'nın ortak böleni 2 (Umut ✗).",
-   "celdiriciler": {
-    "B": "Umut haksızdır; 4 ve 6 karşıt örnektir.",
-    "C": "Umut'a karşıt örnek bulunabilir: 10 ve 12.",
-    "D": "Defne haklıdır; farklı asalların ortak böleni yoktur."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG7",
+   "kalip": "",
+   "zorluk": "kolay",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Asal bir sayı, 84 ile aralarında asal değildir.\n\nBu asal sayı yerine kaç farklı değer yazılabilir?",
+   "ilke": "Asal bir sayı, yalnız kendi katlarıyla aralarında asal değildir.",
+   "veri": "",
+   "sonuc": "Asal sayının bölenleri 1 ve kendisidir; 84 ile ortak böleni varsa bu sayı 84'ü böler. 84 = 2² · 3 · 7 olduğundan sayı 2, 3 ya da 7'dir: 3 değer.",
+   "secenekler": [
+    "2",
+    "3",
+    "4",
+    "12"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "Yalnız tek asal çarpanları, 3 ile 7'yi alır.",
+    "C": "84 = 2 · 2 · 3 · 7 ayrılışındaki 2'yi iki kez sayar.",
+    "D": "84'ün bütün bölenlerini sayar; asal olma koşulunu atlar."
+   }
   },
   {
    "no": 114,
-   "mantik": "K9",
+   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K12",
+   "kurgu": "KG13",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir hazine avı oyununda her ipucu kartındaki sayı çifti için bir harf yazılıyor: Çift aralarında asalsa A, EBOB'u 2 ise B, diğer durumlarda C. Kartlar sırasıyla (9, 10), (12, 15), (14, 20), (25, 36)'dır.\n\nKartlardan elde edilen harf dizisi aşağıdakilerden hangisidir?",
+   "uyaran": "metin",
+   "kok": "İki basamaklı bir sayının rakamlarının toplamı 9'dur. Rakamları sıfırdan farklıdır ve aralarında asaldır.\n\nBu koşullara uyan kaç sayı vardır?",
+   "ilke": "Aralarında asal rakamların 1'den başka ortak böleni yoktur.",
+   "veri": "",
+   "sonuc": "Toplamı 9 olan rakam çiftleri 1 ile 8, 2 ile 7, 3 ile 6, 4 ile 5'tir. 3 ile 6'nın ortak böleni 3 olduğundan elenir. Kalan üç çiftten 18, 81, 27, 72, 45, 54 yazılır: 6 sayı.",
    "secenekler": [
-    "ABBA",
-    "ACBA",
-    "ACCA",
-    "BCBA"
+    "3",
+    "6",
+    "8",
+    "9"
    ],
    "cevap": "B",
-   "ilke": "EBOB'u 1 olan çift aralarında asaldır.",
-   "veri": "",
-   "sonuc": "(9, 10) → EBOB 1 → A. (12, 15) → EBOB 3 → C. (14, 20) → EBOB 2 → B. (25, 36) → EBOB 1 → A.",
    "celdiriciler": {
-    "A": "(12, 15)'in EBOB'unu 2 sanan öğrenci bunu seçer.",
-    "C": "(14, 20)'nin EBOB'unu 2'den farklı sanan öğrenci bunu seçer.",
-    "D": "(9, 10)'u aralarında asal saymayan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+    "A": "Rakam çiftlerini sayar; 18 ile 81 gibi ters yazılan sayıları ayrı saymaz.",
+    "C": "Toplamı 9 olan bütün sayıları alır; 36 ile 63'ün rakamlarının ortak böleni 3'ü görmez.",
+    "D": "Sıfır koşulunu da atlayıp 90 ile birlikte bütün sayıları alır."
+   }
   },
   {
    "no": 115,
-   "mantik": "K7",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir ışık gösterisinde dört lamba çifti var. P çiftindeki lambalar 5 ve 6 saniyede bir, R çiftindekiler 5 ve 7 saniyede bir, S çiftindekiler 6 ve 8 saniyede bir, T çiftindekiler 3 ve 11 saniyede bir yanıyor. Her çiftin lambaları gösterinin başında birlikte yanmıştır.\n\nLamba çiftleri, ilk kez yeniden birlikte yanma sürelerine göre kısadan uzuna sıralanırsa aşağıdakilerden hangisi elde edilir?",
-   "secenekler": [
-    "P < T < R < S",
-    "S < P < R < T",
-    "P < S < T < R",
-    "S < P < T < R"
-   ],
-   "cevap": "D",
-   "ilke": "Aralarında asal sayıların EKOK'u çarpımdır.",
-   "veri": "",
-   "sonuc": "P = EKOK(5, 6) = 30, R = EKOK(5, 7) = 35, S = EKOK(6, 8) = 24 (6 ve 8'in ortak böleni 2), T = EKOK(3, 11) = 33. Sıra: 24 < 30 < 33 < 35 → S, P, T, R.",
-   "celdiriciler": {
-    "A": "S'yi çarpım (48) alan öğrenci S'yi en sona koyar.",
-    "B": "R ile T'nin sırasını karıştıran öğrenci bunu seçer.",
-    "C": "P ile S'nin sırasını karıştıran öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.1.3 Verilen iki doğal sayının aralarında asal olup olmadığını belirler.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.3 · Verilen iki doğal sayının aralarında asal olup olmadığını belirler. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG8",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "liman feneri",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Bir limandaki kırmızı fener 12 saniyede bir yanıyor. Yeşil fener 8, 9, 10 ya da 11 saniyede bir yanacak biçimde ayarlanabiliyor. İkisi aynı anda çalıştırılıyor.\n\nYeşil fener 10 saniyeden 11 saniyeye alınırsa birlikte yanmaları arasındaki süre kaç saniye uzar?",
+   "ilke": "EKOK, yalnız aralarında asal sayılarda çarpıma eşittir.",
+   "veri": "",
+   "sonuc": "12 ve 10'un ortak böleni 2'dir; EKOK(12, 10) = 60. 12 ve 11 aralarında asaldır; EKOK(12, 11) = 132. Süre 132 − 60 = 72 saniye uzar.",
+   "secenekler": [
+    "1",
+    "12",
+    "72",
+    "132"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Yeşil fenerin ayarındaki farkı yazar: 11 − 10 = 1.",
+    "B": "İki durumda da çarpımı kullanır: 12 · 11 − 12 · 10 = 12.",
+    "D": "Uzama yerine yeni süreyi yazar: 12 · 11 = 132."
+   }
   }
  ]
 }

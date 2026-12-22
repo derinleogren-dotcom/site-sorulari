@@ -132,12 +132,12 @@
    "veri": "",
    "sonuc": "4<sup>3</sup> = (2<sup>2</sup>)<sup>3</sup> = 2<sup>6</sup>, 8<sup>2</sup> = (2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup> (I ✓). 9<sup>2</sup> = (3<sup>2</sup>)<sup>2</sup> = 3<sup>4</sup> (II ✓). 27 = 3<sup>3</sup> (III ✗).",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "C": "9<sup>2</sup> ile 27<sup>1</sup>'i karıştıran öğrenci bunu seçer.",
-    "D": "27'yi 3<sup>4</sup> sanan öğrenci bunu seçer."
+    "A": "9<sup>2</sup> = (3<sup>2</sup>)<sup>2</sup> dönüşümünü yapmaz, II'yi yanlış sayar.",
+    "C": "27'yi 3<sup>4</sup> sanır; 9<sup>2</sup>'yi de 3<sup>3</sup> bulup kartların yerini değiştirir.",
+    "D": "27 = 3<sup>3</sup> olduğunu hesaplamaz, 3<sup>4</sup> = 81 ile karıştırır."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G04.png",
    "cizim": {
     "tur": "şema",
@@ -145,34 +145,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 5,
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K2",
+   "kurgu": "KG4",
    "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Sena, 3'ün kuvvetlerini 3<sup>3</sup>'ten başlayarak sırayla yazmış ve her adımda değeri 3'e bölmüştür.\n\nSena'nın örüntüsünde soru işaretiyle gösterilen kutuya hangi sayı yazılmalıdır?",
+   "uyaran": "şema",
+   "kok": "Sena, 3'ün kuvvetlerini 3<sup>3</sup>'ten başlayıp her adımda 3'e bölerek yazmaya başlamıştır. Çizimdeki dört kutudan sonra aynı kuralla iki kutu daha eklemiştir.\n\nAltı kutudaki değerlerin çarpımı kaçtır?",
+   "ilke": "Aynı tabanlı üslü ifadeler çarpılırken üsler toplanır; a<sup>0</sup> = 1'dir.",
+   "veri": "",
+   "sonuc": "Kutular 3<sup>3</sup>, 3<sup>2</sup>, 3<sup>1</sup>, 3<sup>0</sup>, 3<sup>−1</sup> ve 3<sup>−2</sup>'dir. Üslerin toplamı 3 + 2 + 1 + 0 − 1 − 2 = 3 olduğundan çarpım 3<sup>3</sup> = 27'dir.",
    "secenekler": [
     "0",
-    "1/3",
-    "3",
-    "1"
+    "27",
+    "243",
+    "729"
    ],
-   "cevap": "D",
-   "ilke": "Sıfırdan farklı her sayının 0. kuvveti 1'dir.",
-   "veri": "",
-   "sonuc": "3 ÷ 3 = 1 → 3<sup>0</sup> = 1.",
+   "cevap": "B",
    "celdiriciler": {
-    "A": "Üs 0 olunca sonucu 0 sanan öğrenci bunu seçer.",
-    "B": "Bir adım fazla bölen öğrenci 1/3 bulur.",
-    "C": "Bölmeyi yapmayan öğrenci 3 seçer."
+    "A": "Dördüncü kutuya 3<sup>0</sup> = 0 yazar; çarpım da 0 çıkar.",
+    "C": "Beşinci kutuda durur: 3 + 2 + 1 + 0 − 1 = 5, 3<sup>5</sup> = 243.",
+    "D": "Yalnız çizimdeki dört kutuyu çarpar: 3 + 2 + 1 + 0 = 6, 3<sup>6</sup> = 729."
    },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G05.png",
    "cizim": {
     "tur": "şema",
@@ -180,7 +185,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 6,
@@ -194,20 +199,20 @@
    "secenekler": [
     "−2 ve −4",
     "0 ve −1",
-    "1/2 ve 1/4",
-    "1/2 ve 1/3"
+    "1/2 ve 1/3",
+    "1/2 ve 1/4"
    ],
-   "cevap": "C",
+   "cevap": "D",
    "ilke": "a^-n = 1/a<sup>n</sup>'dir.",
    "veri": "",
    "sonuc": "1 ÷ 2 = 1/2 = 2<sup>−1</sup>; 1/2 ÷ 2 = 1/4 = 2<sup>−2</sup>.",
    "celdiriciler": {
     "A": "Negatif üssü negatif sonuç sanan öğrenci bunu seçer.",
     "B": "Her adımda 1 çıkaran öğrenci bunu seçer.",
-    "D": "Paydayı 1 artıran öğrenci bunu seçer."
+    "C": "Paydayı 1 artıran öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G06.png",
    "cizim": {
     "tur": "şema",
@@ -215,34 +220,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 7,
-   "mantik": "K10",
-   "kalip": "görselli+uzun şıklı",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG1",
+   "kalip": "görselli",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Matematik dersinde iki öğrenci 2<sup>3</sup> · 2<sup>4</sup> işlemini defterlerine farklı biçimde yazmıştır.\n\nİki defterdeki sonuçlarla ilgili aşağıdakilerden hangisi doğrudur?",
+   "uyaran": "şema",
+   "kok": "İki öğrenci 2<sup>3</sup> · 2<sup>4</sup> işlemini defterlerine yazmıştır; defterlerden birindeki sonuç yanlıştır.\n\nYanlış sonuç, doğru sonucun kaç katıdır?",
+   "ilke": "Tabanları aynı ifadeler çarpılırken taban değişmez, üsler toplanır.",
+   "veri": "",
+   "sonuc": "Doğru sonuç 2<sup>3+4</sup> = 2<sup>7</sup>'dir; 4<sup>7</sup> yanlıştır. 4<sup>7</sup> = (2<sup>2</sup>)<sup>7</sup> = 2<sup>14</sup> olduğundan 2<sup>14</sup> ÷ 2<sup>7</sup> = 2<sup>7</sup> = 128 katıdır.",
    "secenekler": [
-    "I. defterdeki sonuç doğrudur; tabanlar ve üsler toplanır.",
-    "İki defterdeki sonuç da doğrudur.",
-    "İki defterdeki sonuç da yanlıştır; doğrusu 2<sup>12</sup>'dir.",
-    "II. defterdeki sonuç doğrudur; I. defterde tabanlar yanlışlıkla toplanmıştır."
+    "2",
+    "14",
+    "49",
+    "128"
    ],
    "cevap": "D",
-   "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; taban değişmez.",
-   "veri": "",
-   "sonuc": "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>7</sup> (II ✓). I'de taban 4 yazılmıştır.",
    "celdiriciler": {
-    "A": "Taban değişmez; 4<sup>7</sup> yanlıştır.",
-    "B": "4<sup>7</sup> ≠ 2<sup>7</sup>'dir.",
-    "C": "Üsler çarpılmaz; toplanır."
+    "A": "Yalnız tabanları böler: 4 ÷ 2 = 2; üssü hesaba katmaz.",
+    "B": "Yanlış sonucu 2<sup>14</sup> yazar ve kat yerine üssü, 14'ü alır.",
+    "C": "2<sup>7</sup> yerine iki üssü çarpar: 7 · 7 = 49."
    },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G07.png",
    "cizim": {
     "tur": "şema",
@@ -250,7 +260,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 8,
@@ -377,12 +387,12 @@
    "veri": "",
    "sonuc": "5<sup>−2</sup> · 25 = 5<sup>−2</sup> · 5<sup>2</sup> = 5<sup>0</sup> = 1'dir.",
    "celdiriciler": {
-    "B": "a^-n = 1/a<sup>n</sup>'dir.",
-    "C": "Sıfırdan farklı sayının 0. kuvveti 1'dir.",
-    "D": "Negatif tabanın çift kuvveti pozitiftir."
+    "B": "5<sup>−2</sup>'yi −25 sanır, eşitliği yanlış sayar.",
+    "C": "10<sup>0</sup>'ı 0 sanır, eşitliği yanlış sayar.",
+    "D": "Negatif sayının her kuvvetini negatif sanır, −16 bekler."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G11.png",
    "cizim": {
     "tur": "şema",
@@ -390,7 +400,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -429,30 +440,34 @@
   },
   {
    "no": 13,
-   "mantik": "K3",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG4",
    "kalip": "görselli",
    "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Kareli kâğıda çizilen 6 × 6 birimlik bir kare, renkli kalemle 3 × 3 birimlik dört eş bloğa ayrılmıştır.\n\nKaredeki birim kare sayısı aşağıdakilerden hangisine eşit <u>değildir</u>?",
+   "kok": "Kareli kâğıttaki büyük kare, eş bloklara ayrılmıştır. Bu kareden dokuz tanesi yan yana ve alt alta konarak daha büyük bir kare oluşturuluyor.\n\nYeni karedeki birim kare sayısı 2<sup>a</sup> · 3<sup>b</sup> biçiminde yazılırsa a + b kaç olur?",
+   "ilke": "Üsleri eşit çarpımda (a · b)<sup>n</sup> = a<sup>n</sup> · b<sup>n</sup>'dir; aynı tabanlarda üsler toplanır.",
+   "veri": "",
+   "sonuc": "Bir karede 6 · 6 = 6<sup>2</sup> = 2<sup>2</sup> · 3<sup>2</sup> birim kare vardır. 9 kare 3<sup>2</sup> katıdır: 2<sup>2</sup> · 3<sup>2</sup> · 3<sup>2</sup> = 2<sup>2</sup> · 3<sup>4</sup>. a + b = 2 + 4 = 6.",
    "secenekler": [
-    "2<sup>2</sup> · 3<sup>2</sup>",
-    "6<sup>2</sup>",
-    "2 · 3<sup>2</sup>",
-    "4 · 3<sup>2</sup>"
+    "4",
+    "5",
+    "6",
+    "8"
    ],
    "cevap": "C",
-   "ilke": "(a · b)<sup>n</sup> = a<sup>n</sup> · b<sup>n</sup>'dir.",
-   "veri": "",
-   "sonuc": "6<sup>2</sup> = (2 · 3)<sup>2</sup> = 2<sup>2</sup> · 3<sup>2</sup> = 4 · 9 = 36. 2 · 3<sup>2</sup> = 18'dir.",
    "celdiriciler": {
-    "B": "Kenar 6 birim; alan 6<sup>2</sup>'dir.",
-    "D": "4 blok · 9 birim kare = 36'dır.",
-    "A": "(2 · 3)<sup>2</sup> = 2<sup>2</sup> · 3<sup>2</sup>'dir."
+    "A": "Çizimdeki karenin birim kare sayısını yazar: 2<sup>2</sup> · 3<sup>2</sup>, 2 + 2 = 4.",
+    "B": "Dokuz kare yerine kenarın 3 katını alır: 2<sup>2</sup> · 3<sup>3</sup>, 2 + 3 = 5.",
+    "D": "9 = 3<sup>2</sup> çarpanını iki tabana da ekler: 2<sup>4</sup> · 3<sup>4</sup>, 4 + 4 = 8."
    },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G13.png",
    "cizim": {
     "tur": "şema",
@@ -460,7 +475,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 14,
@@ -507,22 +522,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ali ve Defne, öğretmenin tahtaya yazdığı 2<sup>5</sup> · 2<sup>5</sup> çarpımını farklı biçimlerde sonuçlandırmıştır.\n\nKonuşma balonlarındaki sonuçlara göre aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Ali haklıdır.",
-    "Yalnız Defne haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Ali doğru söylemiştir.",
+    "Yalnız Defne doğru söylemiştir.",
+    "İkisinin söylediği de yanlıştır.",
+    "İkisinin söylediği de doğrudur."
    ],
-   "cevap": "C",
+   "cevap": "D",
    "ilke": "a<sup>n</sup> · b<sup>n</sup> = (a · b)<sup>n</sup>; a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>.",
    "veri": "",
    "sonuc": "2<sup>5</sup> · 2<sup>5</sup> = (2 · 2)<sup>5</sup> = 4<sup>5</sup> (Ali ✓). 2<sup>5</sup> · 2<sup>5</sup> = 2<sup>10</sup> (Defne ✓). 4<sup>5</sup> = 2<sup>10</sup>.",
    "celdiriciler": {
-    "A": "Defne de haklıdır; üsler toplanır.",
-    "B": "Ali de haklıdır; üsler eşit olduğundan tabanlar çarpılabilir.",
-    "D": "4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>; iki sonuç denktir."
+    "A": "Üsleri toplamanın tek yol olduğunu görmez; 2<sup>10</sup>'u hesaplayıp 4<sup>5</sup> ile karşılaştırmaz.",
+    "B": "Tabanların çarpılmasını her durumda yanlış sayar; üsler eşitken bu yapılabilir.",
+    "C": "Sonucu 4<sup>10</sup> bekler; hem tabanları çarpar hem üsleri toplar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G43.png",
    "cizim": {
     "tur": "şema",
@@ -530,7 +545,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -552,12 +568,12 @@
    "veri": "",
    "sonuc": "2<sup>3</sup> · 2<sup>4</sup> = 2<sup>7</sup> (Ali ✗). (3<sup>2</sup>)<sup>3</sup> = 3<sup>6</sup> (Zeynep ✓). 5<sup>3</sup> · 2<sup>3</sup> = 10<sup>3</sup> (Can ✓).",
    "celdiriciler": {
-    "A": "Can'ın eşitliği de doğrudur.",
-    "B": "Ali üsleri çarpmıştır.",
-    "C": "Zeynep'in eşitliği de doğrudur."
+    "A": "5<sup>3</sup> · 2<sup>3</sup>'te üsleri toplayıp 10<sup>6</sup> bekler, Can'ı yanlış sayar.",
+    "B": "2<sup>3</sup> · 2<sup>4</sup> çarpımında da üsleri çarpar: 3 · 4 = 12.",
+    "C": "(3<sup>2</sup>)<sup>3</sup>'te üsleri toplayıp 3<sup>5</sup> bekler, Zeynep'i yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G16.png",
    "cizim": {
     "tur": "şema",
@@ -565,7 +581,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -657,12 +674,12 @@
    "veri": "",
    "sonuc": "2<sup>6</sup> · 2<sup>6</sup> = 2<sup>12</sup>; Defne üsleri çarpmıştır.",
    "celdiriciler": {
-    "A": "8 = 2<sup>3</sup> olduğundan 1. satır doğrudur.",
-    "B": "(2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup> olduğundan 2. satır doğrudur.",
-    "C": "Çarpmada üsler toplanır; çözüm yanlıştır."
+    "A": "8'i 2<sup>2</sup> sanır; 8 = 2<sup>3</sup> olduğundan 1. satır doğrudur.",
+    "B": "(2<sup>3</sup>)<sup>2</sup>'de üsleri toplar; doğrusu 2<sup>6</sup>'dır.",
+    "C": "Defne gibi aynı tabanlı çarpmada üsleri çarpar: 6 · 6 = 36."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G19.png",
    "cizim": {
     "tur": "şema",
@@ -670,34 +687,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
-   "mantik": "K10",
-   "kalip": "grafikli",
-   "zorluk": "orta",
-   "uyaran": "grafik",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci dört ifadeyi 2 tabanında yazıp üslerini sütun grafiğinde göstermiş, ancak sütunlardan birini hatalı çizmiştir.\n\nHatalı sütun ve doğru değeri hangi seçenekte verilmiştir?",
-   "secenekler": [
-    "4<sup>3</sup>; 5 olmalı",
-    "16<sup>3</sup>; 12 olmalı",
-    "8<sup>2</sup>; 5 olmalı",
-    "2<sup>5</sup> · 2<sup>2</sup>; 10 olmalı"
-   ],
-   "cevap": "B",
-   "ilke": "16 = 2<sup>4</sup> olduğundan 16<sup>3</sup> = 2<sup>12</sup>'dir.",
-   "veri": "",
-   "sonuc": "4<sup>3</sup> = 2<sup>6</sup> ✓, 8<sup>2</sup> = 2<sup>6</sup> ✓, 16<sup>3</sup> = 2<sup>12</sup> (grafikte 7 ✗), 2<sup>5</sup> · 2<sup>2</sup> = 2<sup>7</sup> ✓.",
-   "celdiriciler": {
-    "A": "4<sup>3</sup> = 2<sup>6</sup>'dır; sütun doğrudur.",
-    "C": "8<sup>2</sup> = 2<sup>6</sup>'dır; sütun doğrudur.",
-    "D": "2<sup>5</sup> · 2<sup>2</sup> = 2<sup>7</sup>'dir; üsler çarpılmaz."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG9",
+   "kalip": "görselli",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "grafik",
+   "kok": "Bir öğrenci dört ifadeyi 2'nin kuvveti olarak yazıp üslerini sütun grafiğinde göstermiş, bir sütunu yanlış çizmiştir. Yanlış sütun düzeltiliyor.\n\nDüzeltilmiş grafikte en uzun sütunun gösterdiği ifadenin değeri, en kısanınkinin kaç katıdır?",
+   "ilke": "(a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup> ve a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>'dir.",
+   "veri": "",
+   "sonuc": "16<sup>3</sup> = (2<sup>4</sup>)<sup>3</sup> = 2<sup>12</sup> olmalıdır; grafikte 7 çizilmiştir. 4<sup>3</sup> = 2<sup>6</sup>, 8<sup>2</sup> = 2<sup>6</sup>, 2<sup>5</sup> · 2<sup>2</sup> = 2<sup>7</sup>'dir. En büyük 2<sup>12</sup>, en küçük 2<sup>6</sup>: 2<sup>12</sup> ÷ 2<sup>6</sup> = 2<sup>6</sup> = 64 kat.",
+   "secenekler": [
+    "2",
+    "6",
+    "32",
+    "64"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Üsleri böler: 12 ÷ 6 = 2; değerleri karşılaştırmaz.",
+    "B": "Üslerin farkını kat sanır: 12 − 6 = 6.",
+    "C": "16<sup>3</sup>'ü 2<sup>12</sup> bulur ama 2<sup>7</sup> olan sütuna böler: 2<sup>5</sup> = 32."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G20.png",
    "cizim": {
     "tur": "grafik",
@@ -705,34 +727,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 21,
-   "mantik": "K8",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Kemal, aksiyon kamerasının hafıza kartına tatil videoları kaydedecektir. Kartın kapasitesi ve videoların boyutu bilgi kartında yazılıdır.\n\nHafıza kartına en çok kaç video kaydedilebilir?",
-   "secenekler": [
-    "3",
-    "4",
-    "8",
-    "16"
-   ],
-   "cevap": "D",
-   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>'dir.",
-   "veri": "",
-   "sonuc": "2<sup>6</sup> ÷ 2<sup>2</sup> = 2<sup>4</sup> = 16 video.",
-   "celdiriciler": {
-    "A": "Üsleri bölen öğrenci 3 bulur.",
-    "B": "Üslerin farkını sonuç sanan öğrenci 4 bulur.",
-    "C": "2<sup>3</sup> hesaplayan öğrenci 8 bulur."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "hafıza kartı",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Kemal'in hafıza kartının yarısı doludur. Kemal yeni videoları, her birinin boyutu bilgi kartında yazanın dörtte birine inecek biçimde sıkıştırıp karta kaydedecektir.\n\nKarta en çok kaç video daha kaydedilebilir?",
+   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>'dir; 4'e bölmek üssü 2 azaltır.",
+   "veri": "",
+   "sonuc": "Boş alan 2<sup>6</sup> ÷ 2 = 2<sup>5</sup> GB'tır. Sıkıştırılmış video 2<sup>2</sup> ÷ 2<sup>2</sup> = 2<sup>0</sup> = 1 GB'tır. 2<sup>5</sup> ÷ 2<sup>0</sup> = 2<sup>5</sup> = 32 video.",
+   "secenekler": [
+    "2",
+    "8",
+    "32",
+    "64"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Dörtte biri yerine 4 katını alır: 2<sup>5</sup> ÷ 2<sup>4</sup> = 2.",
+    "B": "Sıkıştırmayı hesaba katmaz: 2<sup>5</sup> ÷ 2<sup>2</sup> = 2<sup>3</sup> = 8.",
+    "D": "Kartın yarısının dolu olduğunu atlar: 2<sup>6</sup> ÷ 2<sup>0</sup> = 64."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G21.png",
    "cizim": {
     "tur": "şema",
@@ -740,7 +766,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 22,
@@ -753,21 +779,21 @@
    "kok": "Bir kart oyununda oyuncu, elindeki kartlardan ikisini seçip değerlerini çarpar; çarpım hedef karttaki sayıya eşitse oyunu kazanır.\n\nOyunu kazanmak için hangi iki kart seçilmelidir?",
    "secenekler": [
     "2<sup>5</sup> ve 8",
-    "4<sup>2</sup> ve 8",
+    "2<sup>−3</sup> ve 2<sup>5</sup>",
     "2<sup>5</sup> ve 4<sup>2</sup>",
-    "2<sup>−3</sup> ve 2<sup>5</sup>"
+    "4<sup>2</sup> ve 8"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "Kartlar 2 tabanında yazılıp üsler toplanır.",
    "veri": "",
    "sonuc": "4<sup>2</sup> = 2<sup>4</sup>, 8 = 2<sup>3</sup> → 2<sup>4</sup> · 2<sup>3</sup> = 2<sup>7</sup>.",
    "celdiriciler": {
-    "A": "2<sup>5</sup> · 2<sup>3</sup> = 2<sup>8</sup>'dir.",
-    "C": "2<sup>5</sup> · 2<sup>4</sup> = 2<sup>9</sup>'dur.",
-    "D": "2<sup>−3</sup> · 2<sup>5</sup> = 2<sup>2</sup>'dir."
+    "A": "8'i 2<sup>2</sup> sanır: 5 + 2 = 7; doğrusu 2<sup>8</sup>'dir.",
+    "B": "−3'ün işaretini atlayıp üsleri 3 + 5 yazar; hedefe yakın olduğu için seçer.",
+    "C": "4<sup>2</sup>'yi 2<sup>2</sup> sanır: 5 + 2 = 7; doğrusu 2<sup>9</sup>'dur."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G22.png",
    "cizim": {
     "tur": "şema",
@@ -775,34 +801,34 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 23,
-   "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "İşlem zincirinde 3<sup>5</sup> sayısına okların üzerindeki işlemler sırayla uygulanmaktadır.\n\nZincirin son kutusuna yazılacak ifade aşağıdakilerden hangisidir?",
-   "secenekler": [
-    "3<sup>7</sup>",
-    "3<sup>10</sup>",
-    "3<sup>12</sup>",
-    "3<sup>25</sup>"
-   ],
-   "cevap": "B",
-   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>; a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>.",
-   "veri": "",
-   "sonuc": "3<sup>5</sup> ÷ 3<sup>2</sup> = 3<sup>3</sup>; 3<sup>3</sup> · 9 = 3<sup>3</sup> · 3<sup>2</sup> = 3<sup>5</sup>; (3<sup>5</sup>)<sup>2</sup> = 3<sup>10</sup>.",
-   "celdiriciler": {
-    "A": "Kare almada üsse 2 ekleyen öğrenci 3<sup>7</sup> yazar.",
-    "C": "9'u 3<sup>4</sup> sanan öğrenci 3<sup>12</sup> bulur.",
-    "D": "Kare almada üssün karesini alan öğrenci 3<sup>25</sup> yazar."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG6",
+   "kalip": "görselli",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Çizimdeki işlem zincirine 3<sup>5</sup> yerine başka bir sayı girilmiş, okların üzerindeki işlemler aynı sırayla uygulanınca son kutuda 3<sup>−4</sup> çıkmıştır.\n\nZincire hangi pozitif sayı girilmiştir?",
+   "ilke": "(a<sup>m</sup>)<sup>2</sup> = a<sup>2·m</sup> olduğundan karesi 3<sup>−4</sup> olan pozitif sayı 3<sup>−2</sup>'dir.",
+   "veri": "",
+   "sonuc": "Sondan başlanır: karesi 3<sup>−4</sup> olan sayı 3<sup>−2</sup>'dir. Önceki işlem × 9 = × 3<sup>2</sup>'dir; ondan önce 3<sup>−2</sup> ÷ 3<sup>2</sup> = 3<sup>−4</sup> vardır. İlk işlem ÷ 3<sup>2</sup>'dir; giren sayı 3<sup>−4</sup> · 3<sup>2</sup> = 3<sup>−2</sup>'dir.",
+   "secenekler": [
+    "3<sup>−2</sup>",
+    "3<sup>2</sup>",
+    "3<sup>−4</sup>",
+    "3<sup>−6</sup>"
+   ],
+   "cevap": "A",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G23.png",
    "cizim": {
     "tur": "şema",
@@ -810,7 +836,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "B": "−4 ÷ 2 işleminde eksi işaretini kaybeder, üssü 2 yazar.",
+    "C": "Kare alma adımını geri almaz, son kutudaki sayıyı aynen yazar.",
+    "D": "Kareyi, üsten 2 çıkararak geri almaya çalışır: −4 − 2 = −6."
+   }
   },
   {
    "no": 24,
@@ -832,12 +863,12 @@
    "veri": "",
    "sonuc": "K = 2<sup>10</sup>, L = 4<sup>6</sup> = 2<sup>12</sup>, M = 8<sup>3</sup> = 2<sup>9</sup>, N = 16<sup>2</sup> = 2<sup>8</sup>. Sıra: N, M, K, L.",
    "celdiriciler": {
-    "B": "Kartların yazılış sırasını alan öğrenci bunu seçer.",
-    "C": "8<sup>3</sup> ile 16<sup>2</sup>'yi karıştıran öğrenci bunu seçer.",
-    "D": "2<sup>10</sup> ile 2<sup>9</sup>'u karıştıran öğrenci bunu seçer."
+    "B": "Yalnız tabanlara bakar: 2 < 4 < 8 < 16.",
+    "C": "16<sup>2</sup>'yi 2<sup>9</sup>'dan büyük sanır; 16<sup>2</sup> = 2<sup>8</sup>'dir.",
+    "D": "8<sup>3</sup>'te üs 3 · 3 = 9'u 11 gibi alır; M'yi K'den büyük sayar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G24.png",
    "cizim": {
     "tur": "şema",
@@ -845,7 +876,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 25,
@@ -894,20 +926,20 @@
    "secenekler": [
     "I-c, II-d, III-a, IV-b",
     "I-d, II-c, III-b, IV-a",
-    "I-d, II-c, III-a, IV-b",
-    "I-a, II-c, III-d, IV-b"
+    "I-a, II-c, III-d, IV-b",
+    "I-d, II-c, III-a, IV-b"
    ],
-   "cevap": "C",
+   "cevap": "D",
    "ilke": "Çarpmada üsler toplanır, kuvvetin kuvvetinde çarpılır, bölmede çıkarılır.",
    "veri": "",
    "sonuc": "2<sup>3</sup> · 2<sup>5</sup> = 2<sup>8</sup> (d). (2<sup>3</sup>)<sup>5</sup> = 2<sup>15</sup> (c). 2<sup>5</sup> ÷ 2<sup>3</sup> = 2<sup>2</sup> (a). 2<sup>3</sup> · 5<sup>3</sup> = 10<sup>3</sup> (b).",
    "celdiriciler": {
-    "A": "Çarpma ile kuvvetin kuvvetini karıştıran öğrenci bunu seçer.",
-    "B": "Bölme ile tabanları farklı çarpımı karıştıran öğrenci bunu seçer.",
-    "D": "Bölmede üsleri toplayan öğrenci bunu seçer."
+    "A": "2<sup>3</sup> · 2<sup>5</sup>'te üsleri çarpar, (2<sup>3</sup>)<sup>5</sup>'te toplar.",
+    "B": "2<sup>3</sup> · 5<sup>3</sup>'te üsleri çıkarıp 2<sup>2</sup>, bölmede tabanları çarpıp 10<sup>3</sup> bekler.",
+    "C": "2<sup>5</sup> ÷ 2<sup>3</sup>'te üsleri toplar: 2<sup>8</sup>."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G26.png",
    "cizim": {
     "tur": "şema",
@@ -915,34 +947,34 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 27,
-   "mantik": "K5",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG14",
    "kalip": "görselli",
    "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Murat, tablodaki ifadelerin her birini tek bir kuvvet olarak yazmaya çalışıyor.\n\nTablonun son iki satırına yazılması gereken ifadeler hangi seçenekte birlikte verilmiştir?",
-   "secenekler": [
-    "7<sup>0</sup> ve 10<sup>3</sup>",
-    "49<sup>3</sup> ve 10<sup>−3</sup>",
-    "7<sup>3</sup> ve 10<sup>−3</sup>",
-    "7<sup>3</sup> ve 10<sup>13</sup>"
-   ],
-   "cevap": "C",
-   "ilke": "a<sup>0</sup> · a<sup>n</sup> = a<sup>n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
+   "uyaran": "tablo",
+   "kok": "Murat, tablodaki dört ifadeyi tek kuvvet olarak yazıp değerlerini karşılaştırıyor.\n\nDeğeri en küçük olan ifade hangi satırdadır?",
+   "ilke": "Üs kuralları uygulanıp ifadeler tek kuvvete indirilince değerler karşılaştırılabilir.",
    "veri": "",
-   "sonuc": "7<sup>0</sup> · 7<sup>3</sup> = 7<sup>0+3</sup> = 7<sup>3</sup>. 10<sup>5</sup> ÷ 10<sup>8</sup> = 10<sup>−3</sup>.",
-   "celdiriciler": {
-    "A": "Üsleri çarpan ve bölmede sırayı ters alan öğrenci bunu seçer.",
-    "B": "Tabanları da çarpan öğrenci 49<sup>3</sup> yazar.",
-    "D": "Bölmede üsleri toplayan öğrenci 10<sup>13</sup> yazar."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "sonuc": "1. satır 3<sup>4−6</sup> = 3<sup>−2</sup> = 1/9; 2. satır 5<sup>−2·3</sup> = 5<sup>−6</sup> = 1/15625; 3. satır 7<sup>3</sup> = 343; 4. satır 10<sup>5−8</sup> = 10<sup>−3</sup> = 1/1000. En küçüğü 1/15625'tir.",
+   "secenekler": [
+    "Birinci satırda",
+    "Üçüncü satırda",
+    "Dördüncü satırda",
+    "İkinci satırda"
+   ],
+   "cevap": "D",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G27.png",
    "cizim": {
     "tur": "tablo",
@@ -950,7 +982,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "Tabanı en küçük olan ifadeyi seçer: 3<sup>−2</sup> = 1/9.",
+    "B": "İçinde 0 üssü olan satırın sonucunu 0 sanır; 7<sup>0</sup> · 7<sup>3</sup> = 343'tür.",
+    "C": "(5<sup>−2</sup>)<sup>3</sup>'te üsleri toplayıp 5<sup>1</sup> bulur; geriye en küçük 10<sup>−3</sup> = 1/1000 kalır."
+   }
   },
   {
    "no": 28,
@@ -1042,12 +1079,12 @@
    "veri": "",
    "sonuc": "(3<sup>2</sup>)<sup>4</sup> = 3<sup>8</sup>'dir; tablodaki 3<sup>6</sup> ve a<sup>m+n</sup> yanlıştır.",
    "celdiriciler": {
-    "A": "Çarpmada üsler toplanır; 1. satır doğrudur.",
-    "B": "5<sup>6</sup> ÷ 5<sup>2</sup> = 5<sup>4</sup>'tür; 2. satır doğrudur.",
-    "C": "Üsler eşitse tabanlar çarpılır: 6<sup>5</sup>; son satır doğrudur."
+    "A": "2<sup>3</sup> · 2<sup>4</sup>'te üsleri çarpması gerektiğini düşünür; 8 · 16 = 128 = 2<sup>7</sup>'dir.",
+    "B": "5<sup>6</sup> ÷ 5<sup>2</sup>'de üsleri böler: 6 ÷ 2 = 3; doğrusu 5<sup>4</sup>'tür.",
+    "C": "2<sup>5</sup> · 3<sup>5</sup>'te tabanları çarparken üsleri de toplar; doğrusu 6<sup>5</sup>'tir."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G30.png",
    "cizim": {
     "tur": "tablo",
@@ -1055,7 +1092,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 31,
@@ -1094,30 +1132,29 @@
   },
   {
    "no": 32,
-   "mantik": "K5",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG6",
    "kalip": "görselli",
-   "zorluk": "zor",
-   "uyaran": "şema",
-   "baglam": true,
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir bulmacada dört satırda üslü eşitlikler yazılmış, her satırdaki bir sayı siyah kareyle kapatılmıştır.\n\nKapatılan sayılar yukarıdan aşağıya hangi seçenekte birlikte doğru verilmiştir?",
+   "uyaran": "şema",
+   "kok": "Bir bulmacada A, B, C ve D satırlarındaki eşitliklerin her birinde bir sayı siyah kareyle kapatılmıştır. Kapatılan sayılardan ikisi birbirine eşittir.\n\nBu iki sayı hangi satırlardadır?",
+   "ilke": "Çarpmada üsler toplanır, kuvvetin kuvvetinde çarpılır, bölmede çıkarılır.",
+   "veri": "",
+   "sonuc": "A: ■ + 3 = 7 → 4. B: 2 · ■ = 8 → 4. C: 6 − ■ = −1 → 7. D: ■ · 4 = 12 → 3. Eşit olanlar A ve B'dir.",
    "secenekler": [
-    "4, 4, 7, 3",
-    "4, 6, 7, 3",
-    "4, 4, 5, 3",
-    "5, 4, 7, 3"
+    "A ve B",
+    "C ve D",
+    "A ve D",
+    "B ve C"
    ],
    "cevap": "A",
-   "ilke": "Çarpmada üsler toplanır, bölmede çıkarılır, kuvvetin kuvvetinde çarpılır; üsler eşitse tabanlar çarpılır.",
-   "veri": "",
-   "sonuc": "2<sup>4</sup> · 2<sup>3</sup> = 2<sup>7</sup>. (3<sup>2</sup>)<sup>4</sup> = 3<sup>8</sup>. 5<sup>6</sup> ÷ 5<sup>7</sup> = 5<sup>−1</sup>. 3<sup>3</sup> · 4<sup>3</sup> = 12<sup>3</sup>.",
-   "celdiriciler": {
-    "B": "Kuvvetin kuvvetinde üsleri toplayan öğrenci 2. satıra 6 yazar.",
-    "C": "Bölmede negatif sonucu düşünmeyen öğrenci 3. satıra 5 yazar.",
-    "D": "İlk satırda 7 − 3'ü 5 sanan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G32.png",
    "cizim": {
     "tur": "şema",
@@ -1125,7 +1162,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "B": "C'de 6 ÷ 5^■ için üsleri böler, sonucu 3 bulup D'deki 3 ile eşler.",
+    "C": "B'de üsleri toplar, 8 − 2 = 6 bulur; A'da da 7 − 3 işlemini 3 sanıp D ile eşler.",
+    "D": "B'de üsleri toplayıp 6, C'de eksi işaretini atlayıp 6 − 1 = 5'i de 6 sanır."
+   }
   },
   {
    "no": 33,
@@ -1164,30 +1206,34 @@
   },
   {
    "no": 34,
-   "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir oyun pistinin basamaklarına 2'nin kuvvetleri belli bir kurala göre yazılmış, bir basamaktaki ifade silinmiştir.\n\nSilinen basamağa hangi ifade yazılmalıdır?",
-   "secenekler": [
-    "2<sup>6</sup>",
-    "2<sup>7</sup>",
-    "2<sup>8</sup>",
-    "2<sup>15</sup>"
-   ],
-   "cevap": "B",
-   "ilke": "Her basamakta üs 2 artar; değer 2<sup>2</sup> = 4 ile çarpılır.",
-   "veri": "",
-   "sonuc": "2<sup>5</sup> · 2<sup>2</sup> = 2<sup>7</sup>; sonra 2<sup>7</sup> · 2<sup>2</sup> = 2<sup>9</sup> ✓.",
-   "celdiriciler": {
-    "A": "Üsse 1 ekleyen öğrenci 2<sup>6</sup> yazar.",
-    "C": "Üsse 3 ekleyen öğrenci 2<sup>8</sup> yazar.",
-    "D": "Üsleri çarpan öğrenci 2<sup>15</sup> yazar."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG4",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "oyun pisti",
+   "kok_tipi": "olumlu",
+   "uyaran": "şema",
+   "kok": "Bir oyun pistinin basamaklarına 2'nin kuvvetleri belli bir kurala göre yazılmış, bir basamaktaki ifade silinmiştir. Beş basamaktaki sayıların çarpımı 32<sup>n</sup> biçiminde yazılacaktır.\n\nn kaçtır?",
+   "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup> ve (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>'dir.",
+   "veri": "",
+   "sonuc": "Üsler 2'şer artar; silinen ifade 2<sup>7</sup>'dir. Çarpım 2<sup>1+3+5+7+9</sup> = 2<sup>25</sup>'tir. 32 = 2<sup>5</sup> olduğundan 2<sup>25</sup> = (2<sup>5</sup>)<sup>5</sup> = 32<sup>5</sup>; n = 5.",
+   "secenekler": [
+    "5",
+    "20",
+    "25",
+    "125"
+   ],
+   "cevap": "A",
+   "celdiriciler": {
+    "B": "Çarpımın üssü 25'ten 5 çıkarır; 32<sup>n</sup> = 2<sup>5·n</sup> olduğunu düşünmez.",
+    "C": "Çarpımı 2<sup>25</sup> bulur, tabanı 32'ye çevirmeden üssü yazar.",
+    "D": "2<sup>25</sup>'i 32 tabanına çevirirken 5'e bölmek yerine 5 ile çarpar."
+   },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G34.png",
    "cizim": {
     "tur": "şema",
@@ -1195,7 +1241,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 35,
@@ -1277,22 +1323,22 @@
    "kok_tipi": "olumlu",
    "kok": "Elif ve Emre, toplama ile çarpma işlemlerinde üslü ifadelerin nasıl davrandığını tartışırken konuşma balonlarındaki eşitlikleri söylemiştir.\n\nElif ile Emre'nin söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Elif haklıdır.",
-    "Yalnız Emre haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Elif doğru söylemiştir.",
+    "Yalnız Emre doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "A",
    "ilke": "a<sup>n</sup> + a<sup>n</sup> = 2 · a<sup>n</sup>; aynı tabanlı çarpmada üsler toplanır.",
    "veri": "",
    "sonuc": "2<sup>10</sup> + 2<sup>10</sup> = 2 · 2<sup>10</sup> = 2<sup>11</sup> (Elif ✓). 3<sup>5</sup> · 3<sup>5</sup> · 3<sup>5</sup> = 3<sup>15</sup> (Emre ✗).",
    "celdiriciler": {
-    "B": "Emre üsleri çarpmıştır; doğrusu 3<sup>15</sup>'tir.",
-    "C": "Elif'in eşitliği doğrudur.",
-    "D": "Elif haklıdır; 2 · 2<sup>10</sup> = 2<sup>11</sup>'dir."
+    "B": "2<sup>10</sup> + 2<sup>10</sup>'da üsleri toplayıp 2<sup>20</sup> bekler; 3<sup>5</sup>'lerin çarpımında üsleri çarpar.",
+    "C": "Üç tane 3<sup>5</sup>'in çarpımında üsleri çarpar: 5 · 5 · 5 = 125.",
+    "D": "2<sup>10</sup> + 2<sup>10</sup>'da üsleri toplayıp 2<sup>20</sup> bekler; doğrusu 2 · 2<sup>10</sup> = 2<sup>11</sup>'dir."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G37.png",
    "cizim": {
     "tur": "şema",
@@ -1300,7 +1346,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 38,
@@ -1322,12 +1369,12 @@
    "veri": "",
    "sonuc": "Q = 1/4 = 2<sup>−2</sup>, P = 1/2 = 2<sup>−1</sup>, R = 1 = 2<sup>0</sup>.",
    "celdiriciler": {
-    "A": "P ile Q'yu karıştıran öğrenci bunu seçer.",
-    "B": "R'yi 2<sup>1</sup> sanan öğrenci bunu seçer.",
-    "C": "Negatif üs yerine pozitif üs yazan öğrenci bunu seçer."
+    "A": "−2'yi −1'den büyük sanır, P ile Q'nun yerini değiştirir.",
+    "B": "1'i 2<sup>1</sup> sanır; 2<sup>1</sup> = 2, çizimin sağ ucundadır.",
+    "C": "Eksi işaretlerini yazmaz; 2<sup>1</sup> ve 2<sup>2</sup>, 1'den büyüktür."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G38.png",
    "cizim": {
     "tur": "şema",
@@ -1335,7 +1382,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 39,
@@ -1357,12 +1405,12 @@
    "veri": "",
    "sonuc": "I ✓. II: (2 · 3)<sup>3</sup> ✓. III: (6 ÷ 3)<sup>6</sup> = 2<sup>6</sup> ✓.",
    "celdiriciler": {
-    "A": "II ve III'ü kontrol etmeyen öğrenci bunu seçer.",
-    "B": "III'ü kontrol etmeyen öğrenci bunu seçer.",
-    "C": "I'i kontrol etmeyen öğrenci bunu seçer."
+    "A": "Tabanları farklı ama üsleri eşit ifadelerin birleştirilebileceğini bilmez.",
+    "B": "Bölmede tabanların bölünebileceğini düşünmez: 6 ÷ 3 = 2.",
+    "C": "(2<sup>3</sup>)<sup>2</sup>'de üsleri toplayıp 2<sup>5</sup> bekler, I'i yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G47.png",
    "cizim": {
     "tur": "şema",
@@ -1370,42 +1418,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 40,
-   "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Defne, bir dosyayı indirirken arkadaşına telefondan mesaj atmıştır.\n\nMesajdaki bilgilere göre dosya kaç saniyede iner?",
-   "secenekler": [
-    "2<sup>3</sup>",
-    "2<sup>20</sup>",
-    "2<sup>40</sup>",
-    "2<sup>300</sup>"
-   ],
-   "cevap": "B",
-   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>'dir.",
-   "veri": "",
-   "sonuc": "2<sup>30</sup> ÷ 2<sup>10</sup> = 2<sup>20</sup> saniye.",
-   "celdiriciler": {
-    "A": "Üsleri bölen öğrenci 2<sup>3</sup> yazar.",
-    "C": "Üsleri toplayan öğrenci 2<sup>40</sup> yazar.",
-    "D": "Üsleri çarpan öğrenci 2<sup>300</sup> yazar."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G40.png",
-   "cizim": {
-    "tur": "belge",
-    "tarif": "M8122_G40",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "kolay",
+   "baglam": true,
+   "baglam_alani": "kâğıt katlama",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Kalınlığı 2<sup>−3</sup> mm olan bir kâğıt, ortadan ikiye katlanıyor. Her katlamada kâğıdın kalınlığı 2 katına çıkıyor.\n\nKâğıt 8 kez katlanınca kalınlığı kaç milimetre olur?",
+   "ilke": "Her katlama 2 ile çarpmadır; aynı tabanlı çarpmada üsler toplanır.",
+   "veri": "",
+   "sonuc": "8 katlamada kalınlık 2<sup>8</sup> katına çıkar: 2<sup>−3</sup> · 2<sup>8</sup> = 2<sup>5</sup> = 32 mm.",
+   "secenekler": [
+    "1",
+    "2",
+    "32",
+    "256"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Kat sayısını kalınlıkla çarpar: 8 · 2<sup>−3</sup> = 1.",
+    "B": "8 katlamayı 2 · 8 = 16 kat sayar: 16 · 2<sup>−3</sup> = 2.",
+    "D": "Başlangıç kalınlığını atlar, yalnız kat sayısını yazar: 2<sup>8</sup> = 256."
+   }
   },
   {
    "no": 41,
@@ -1427,12 +1472,12 @@
    "veri": "",
    "sonuc": "1. satır 3<sup>5+(−2)</sup> = 3<sup>3</sup> ✓. 2. satır (2<sup>−1</sup>)<sup>4</sup> = 2<sup>−4</sup>; Hande −1 + 4 = 3 yazmış (II ✓). 3. satır 10<sup>7−9</sup> = 10<sup>−2</sup> ✓ (I ✓). 4. satır 4<sup>3</sup> · 5<sup>3</sup> = 20<sup>3</sup>; III ✗.",
    "celdiriciler": {
-    "A": "2. satırdaki hatanın üslerin toplanmasından kaynaklandığını fark etmeyen öğrenci bunu seçer.",
-    "C": "a<sup>n</sup> · b<sup>n</sup> işleminde üsleri de toplayıp 20<sup>6</sup> bulan öğrenci III'ü doğru sanır.",
-    "D": "10<sup>7</sup> ÷ 10<sup>9</sup> işlemini 10<sup>2</sup> sanan öğrenci I'i yanlış bulur."
+    "A": "(2<sup>−1</sup>)<sup>4</sup>'te üslerin çarpılacağını düşünmez, −1 + 4 = 3'ü doğru bulur.",
+    "C": "4<sup>3</sup> · 5<sup>3</sup>'te tabanları çarparken üsleri de toplar: 20<sup>6</sup>.",
+    "D": "10<sup>7</sup> ÷ 10<sup>9</sup>'u 10<sup>2</sup> sanıp 3. satırı yanlış sayar, 4. satırda üsleri de toplar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G48.png",
    "cizim": {
     "tur": "tablo",
@@ -1440,7 +1485,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 42,
@@ -1462,12 +1508,12 @@
    "veri": "",
    "sonuc": "I: 3<sup>3</sup>; II: 3<sup>4</sup>; III: 3<sup>−2</sup>; IV: 3<sup>4</sup> · 3<sup>−3</sup> = 3<sup>1</sup>. I ve III: 3<sup>3</sup> · 3<sup>−2</sup> = 3 (I ✓). 3<sup>4</sup> ÷ 3<sup>1</sup> = 3<sup>3</sup> = 27 (II ✓). 1'den küçük yalnız III numaralı kart (III ✗).",
    "celdiriciler": {
-    "A": "II numaralı kartın sonucunu 3<sup>−4</sup> bulan öğrenci II'yi yanlış sanır.",
-    "C": "(3<sup>−2</sup>)<sup>−2</sup> işleminde sonucu negatif üslü yazan öğrenci 1'den küçük iki kart sayar ve II'yi yanlış bulur.",
-    "D": "III'ü kontrol etmeyen öğrenci bunu seçer."
+    "A": "(3<sup>−2</sup>)<sup>−2</sup>'de çarpımı −4 alır, II numaralı kartı 3<sup>−4</sup> bulur.",
+    "C": "II numaralı kartı 3<sup>−4</sup> bulur; 1'den küçük iki kart sayar.",
+    "D": "9<sup>2</sup> · 3<sup>−3</sup>'te üsleri yanlış toplayıp IV numaralı kartı 1'den küçük sanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G49.png",
    "cizim": {
     "tur": "şema",
@@ -1475,7 +1521,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 43,
@@ -1497,13 +1544,14 @@
    "veri": "",
    "sonuc": "2<sup>3+(−2)</sup> = 2<sup>1</sup> (I ✓). 2<sup>3−(−2)</sup> = 2<sup>5</sup> (II ✓). (2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup> (III ✓).",
    "celdiriciler": {
-    "B": "II ve III'ü kontrol etmeyen öğrenci bunu seçer.",
-    "C": "III'ü kontrol etmeyen öğrenci bunu seçer.",
-    "D": "a · b'yi 2<sup>−6</sup> sanan öğrenci I'i yanlış bulur."
+    "B": "2<sup>3</sup> ÷ 2<sup>−2</sup>'de 3 − 2 = 1 yazar; karede de üsse 2 ekler.",
+    "C": "a<sup>2</sup>'de üsse 2 ekler, 2<sup>5</sup> bekler.",
+    "D": "a · b'de üsleri çarpar: 3 · (−2) = −6."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 44,
@@ -1550,22 +1598,22 @@
    "kok_tipi": "olumlu",
    "kok": "Bir laboratuvarda petri kabındaki bakteri sayısı her saatin sonunda 2 katına çıkmaktadır. Araştırmacı Selin ilk saatlerdeki sayıları tabloya yazmıştır.\n\nTablodaki örüntüye göre 5. saatin sonunda bakteri sayısı hangi üslü ifadeyle gösterilir?",
    "secenekler": [
-    "2<sup>5</sup>",
     "2<sup>8</sup>",
-    "2<sup>15</sup>",
-    "4<sup>8</sup>"
+    "2<sup>9</sup>",
+    "4<sup>8</sup>",
+    "2<sup>15</sup>"
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "Her saat 2 ile çarpılır: a<sup>m</sup> · a = a<sup>m+1</sup>.",
    "veri": "",
    "sonuc": "Başlangıç 2<sup>3</sup>; her saat üs 1 artar. 5 saat sonra 2<sup>3+5</sup> = 2<sup>8</sup>.",
    "celdiriciler": {
-    "A": "Yalnız saat sayısını üs yapan öğrenci 2<sup>5</sup> yazar.",
-    "C": "Üsleri çarpan öğrenci 2<sup>3·5</sup> = 2<sup>15</sup> yazar.",
-    "D": "Tabanı da 2 katına çıkaran öğrenci 4<sup>8</sup> yazar."
+    "B": "Başlangıcı da bir saat sayar, üsse 6 ekler: 3 + 6 = 9.",
+    "C": "Sayı 2 katına çıktığı için tabanı da 2 katına çıkarır.",
+    "D": "Üsleri çarpar: 3 · 5 = 15."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G51.png",
    "cizim": {
     "tur": "tablo",
@@ -1573,7 +1621,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 46,
@@ -1718,22 +1767,22 @@
    "kok_tipi": "olumlu",
    "kok": "Tuna, D/Y tablosundaki dört ifadeyi değerlendirip işaretlerini koymuştur.\n\nTuna'nın işaretlemeleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız 3. satırı hatalı işaretlemiştir; 4<sup>−1</sup> · 4<sup>3</sup> = 4<sup>2</sup>'dir.",
-    "3. ve 4. satırları hatalı işaretlemiştir; 4. satırda negatif üs çıkarılırken işaret değişir ve sonuç 2<sup>5</sup> olur.",
-    "Bütün satırları doğru işaretlemiştir.",
-    "1. ve 3. satırları hatalı işaretlemiştir; 5<sup>0</sup> = 0'dır."
+    "1. ve 3. satırları yanlış işaretlemiştir; 5<sup>0</sup> = 0'dır.",
+    "Yalnız 3. satırı yanlış işaretlemiştir; 4<sup>−1</sup> · 4<sup>3</sup> = 4<sup>2</sup>'dir.",
+    "Bütün satırları doğru işaretlemiştir; hiçbir ifade düzeltilmez.",
+    "3. ve 4. satırları yanlış işaretlemiştir; 2<sup>4</sup> ÷ 2<sup>−1</sup> = 2<sup>5</sup>'tir."
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "a<sup>0</sup> = 1; a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
    "veri": "",
    "sonuc": "5<sup>0</sup> = 1, ifade yanlış: Y ✓. (−3)<sup>2</sup> · (−3) = (−3)<sup>3</sup> = −27: D ✓. 4<sup>−1</sup> · 4<sup>3</sup> = 4<sup>2</sup>, ifade yanlış ama D işaretlenmiş ✗. 2<sup>4</sup> ÷ 2<sup>−1</sup> = 2<sup>5</sup>, ifade doğru ama Y işaretlenmiş ✗.",
    "celdiriciler": {
-    "A": "2<sup>4</sup> ÷ 2<sup>−1</sup> işleminde üsleri 4 − 1 = 3 diye çıkaran öğrenci 4. satırı doğru işaretlenmiş sanır.",
-    "C": "Tuna gibi düşünen öğrenci bütün işaretleri doğru bulur.",
-    "D": "Sıfırıncı kuvveti 0 sanan öğrenci 1. satırı da hatalı sanır."
+    "A": "5<sup>0</sup>'ı 0 sanıp ilk satırın D olması gerektiğini düşünür.",
+    "B": "2<sup>4</sup> ÷ 2<sup>−1</sup>'de üsleri 4 − 1 = 3 diye çıkarır, 4. satırı doğru işaretlenmiş sanır.",
+    "C": "4<sup>−1</sup> · 4<sup>3</sup>'te üsleri çarpıp −3 bulur; 2<sup>4</sup> ÷ 2<sup>−1</sup>'i de 2<sup>3</sup> sanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G55.png",
    "cizim": {
     "tur": "tablo",
@@ -1741,7 +1790,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 51,
@@ -1753,23 +1803,24 @@
    "kok_tipi": "olumsuz",
    "kok": "Öğretmen Nilay Hanım, değeri 2<sup>12</sup> olan ifadeleri bir panoya asmak için kartlar hazırlıyor.\n\nAşağıdaki kartlardan hangisi panoya <u>asılmamalıdır</u>?",
    "secenekler": [
-    "4<sup>6</sup>",
-    "8<sup>4</sup>",
     "2<sup>6</sup> + 2<sup>6</sup>",
+    "8<sup>4</sup>",
+    "4<sup>6</sup>",
     "16<sup>3</sup>"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "a<sup>n</sup> + a<sup>n</sup> = 2 · a<sup>n</sup>'dir.",
    "veri": "",
    "sonuc": "2<sup>6</sup> + 2<sup>6</sup> = 2 · 2<sup>6</sup> = 2<sup>7</sup>.",
    "celdiriciler": {
-    "A": "4<sup>6</sup> = (2<sup>2</sup>)<sup>6</sup> = 2<sup>12</sup>'dir.",
-    "B": "8<sup>4</sup> = (2<sup>3</sup>)<sup>4</sup> = 2<sup>12</sup>'dir.",
-    "D": "16<sup>3</sup> = (2<sup>4</sup>)<sup>3</sup> = 2<sup>12</sup>'dir."
+    "B": "8<sup>4</sup>'te üsleri toplayıp 2<sup>7</sup> bulur; doğrusu 2<sup>12</sup>'dir.",
+    "C": "4<sup>6</sup>'da üsleri toplayıp 2<sup>8</sup> bulur; doğrusu 2<sup>12</sup>'dir.",
+    "D": "16<sup>3</sup>'te üsleri toplayıp 2<sup>7</sup> bulur; doğrusu 2<sup>12</sup>'dir."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 52,
@@ -1791,12 +1842,12 @@
    "veri": "",
    "sonuc": "Alan 4<sup>2</sup> · 2<sup>5</sup> = 2<sup>4</sup> · 2<sup>5</sup> = 2<sup>9</sup>. 8<sup>3</sup> = 2<sup>9</sup> ✓; 4<sup>4</sup> · 2 = 2<sup>8</sup> · 2 = 2<sup>9</sup> ✓; 8<sup>2</sup> · 4<sup>2</sup> = 2<sup>6</sup> · 2<sup>4</sup> = 2<sup>10</sup> ✗.",
    "celdiriciler": {
-    "A": "Alanın 2'nin kuvveti olarak yazılışını kontrol etmeyen öğrenci bunu seçer.",
-    "B": "8<sup>3</sup>'ü 2<sup>6</sup> sanan öğrenci bunu seçer.",
-    "C": "4<sup>4</sup> · 2 işleminde 4<sup>4</sup>'ü 2<sup>6</sup> sanan öğrenci bunu seçer."
+    "A": "4<sup>2</sup>'yi 2<sup>2</sup> sanıp alanı 2<sup>7</sup> bulur, 2<sup>9</sup>'u eşit saymaz.",
+    "B": "8<sup>3</sup>'te üsleri toplayıp 2<sup>6</sup> bulur.",
+    "C": "4<sup>4</sup>'te üsleri toplayıp 2<sup>6</sup> bulur, 2 ile çarpınca 2<sup>7</sup> yazar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G56.png",
    "cizim": {
     "tur": "şema",
@@ -1804,7 +1855,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 53,
@@ -1852,21 +1904,21 @@
    "kok": "Küp biçimli bir hediye kutusunun bütün yüzleri, boşluk kalmayacak ve üst üste gelmeyecek biçimde kare çıkartmalarla kaplanacaktır. Kutunun ve bir çıkartmanın ölçüleri çizimde verilmiştir.\n\nKutuyu kaplamak için kaç çıkartma gerekir?",
    "secenekler": [
     "16",
+    "24",
     "64",
-    "96",
-    "384"
+    "96"
    ],
-   "cevap": "C",
+   "cevap": "D",
    "ilke": "Bir yüzün alanı (2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>; küpün 6 yüzü vardır.",
    "veri": "",
    "sonuc": "Bir yüz 2<sup>6</sup> cm², bir çıkartma 2<sup>2</sup> cm². Bir yüze 2<sup>6</sup> ÷ 2<sup>2</sup> = 2<sup>4</sup> = 16 çıkartma; 6 yüze 6 · 16 = 96 çıkartma.",
    "celdiriciler": {
-    "A": "Yalnız bir yüzü kaplayan öğrenci 16 bulur.",
-    "B": "Kutunun hacmini 2<sup>9</sup> bulup 2<sup>3</sup>'e bölen öğrenci 2<sup>6</sup> = 64 bulur.",
-    "D": "Yüzey alanını bulup çıkartmanın alanına bölmeyi unutan öğrenci 6 · 64 = 384 der."
+    "A": "Yalnız bir yüzü kaplar: 2<sup>6</sup> ÷ 2<sup>2</sup> = 2<sup>4</sup> = 16.",
+    "B": "Bir yüze 2<sup>2</sup> = 4 çıkartma sığdığını sanır, 6 yüzle çarpar: 24.",
+    "C": "Kutunun hacmini bir çıkartma ayrıtının küpüne böler: 2<sup>9</sup> ÷ 2<sup>3</sup> = 64."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G58.png",
    "cizim": {
     "tur": "şema",
@@ -1874,7 +1926,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 55,
@@ -1985,21 +2038,21 @@
    "kok": "Okan, bir bilgisayar oyunundaki işlem zincirine 2<sup>4</sup> sayısını giriyor. Her oktaki işlem, bir önceki kutudaki sayıya uygulanıyor.\n\nKutulara sırasıyla yazılacak ifadeler hangi seçenekte doğru verilmiştir?",
    "secenekler": [
     "2<sup>−2</sup>, 2<sup>−5</sup>, 2<sup>−15</sup>",
-    "2<sup>−2</sup>, 2<sup>1</sup>, 2<sup>3</sup>",
+    "2<sup>10</sup>, 2<sup>13</sup>, 2<sup>39</sup>",
     "2<sup>−2</sup>, 2<sup>1</sup>, 2<sup>4</sup>",
-    "2<sup>10</sup>, 2<sup>13</sup>, 2<sup>39</sup>"
+    "2<sup>−2</sup>, 2<sup>1</sup>, 2<sup>3</sup>"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>; (a<sup>m</sup>)<sup>3</sup> = a<sup>3m</sup>.",
    "veri": "",
    "sonuc": "2<sup>4</sup> · 2<sup>−6</sup> = 2<sup>−2</sup>; 2<sup>−2</sup> ÷ 2<sup>−3</sup> = 2<sup>−2+3</sup> = 2<sup>1</sup>; (2<sup>1</sup>)<sup>3</sup> = 2<sup>3</sup>.",
    "celdiriciler": {
     "A": "Negatif üslü sayıya bölerken üsleri −2 − 3 diye çıkaran öğrenci 2<sup>−5</sup> ve 2<sup>−15</sup> bulur.",
-    "C": "Küp almayı üsse 3 eklemek sanan öğrenci 2<sup>1+3</sup> = 2<sup>4</sup> yazar.",
-    "D": "× 2<sup>−6</sup> işleminde işareti göz ardı eden öğrenci 2<sup>10</sup> ile başlar."
+    "B": "× 2<sup>−6</sup> işleminde işareti göz ardı eden öğrenci 2<sup>10</sup> ile başlar.",
+    "C": "Küp almayı üsse 3 eklemek sanan öğrenci 2<sup>1+3</sup> = 2<sup>4</sup> yazar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G61.png",
    "cizim": {
     "tur": "şema",
@@ -2007,7 +2060,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 59,
@@ -2049,10 +2103,10 @@
    "mantik": "K6",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir eşleştirme etkinliğinde K, L, M ve N kartlarındaki ifadeler, tabloda karışık sırayla verilen 2'nin kuvvetleriyle eşleştirilecektir.\n\nDoğru eşleştirme hangi seçenekte verilmiştir?",
+   "kok": "Bir eşleştirme etkinliğinde tablonun sol sütunundaki K, L, M ve N kartları, sağ sütunda karışık sırayla verilen 2'nin kuvvetleriyle eşleştirilecektir.\n\nDoğru eşleştirme hangi seçenekte verilmiştir?",
    "secenekler": [
     "K-c, L-a, M-d, N-b",
     "K-a, L-c, M-d, N-b",
@@ -2064,148 +2118,92 @@
    "veri": "",
    "sonuc": "K: 32<sup>2</sup> = (2<sup>5</sup>)<sup>2</sup> = 2<sup>10</sup> (c). L: 4<sup>4</sup> = 2<sup>8</sup> (a). M: 16<sup>3</sup> = 2<sup>12</sup> (d). N: 8<sup>3</sup> = 2<sup>9</sup> (b).",
    "celdiriciler": {
-    "B": "32<sup>2</sup>'de üsleri toplayıp 2<sup>7</sup> bulan ve 4<sup>4</sup>'ü 2<sup>10</sup> sanan öğrenci K ile L'yi karıştırır.",
-    "C": "4<sup>4</sup> ile 8<sup>3</sup>'ün değerlerini karıştıran öğrenci bunu seçer.",
-    "D": "16<sup>3</sup>'te üsleri toplayıp 2<sup>7</sup> bulan öğrenci M ile N'yi karıştırır."
+    "B": "32<sup>2</sup>'yi 2<sup>7</sup>'ye yakın sanıp 2<sup>8</sup> ile, 4<sup>4</sup>'ü 2<sup>10</sup> ile eşler.",
+    "C": "4<sup>4</sup> = 2<sup>8</sup>'i 2<sup>9</sup>, 8<sup>3</sup> = 2<sup>9</sup>'u 2<sup>8</sup> bulur.",
+    "D": "16<sup>3</sup>'te 4 · 3 yerine 3 · 3 yazıp 2<sup>9</sup> bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G63.png",
+   "surum": 4,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/060_tablo.svg",
    "cizim": {
-    "tur": "şema",
-    "tarif": "M8122_G63",
+    "tur": "tablo",
+    "tarif": "gorseller/060_tablo.svg",
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "2'nin kuvveti",
-     ""
-    ],
-    "satirlar": [
-     [
-      "a. 2<sup>8</sup>",
-      ""
-     ],
-     [
-      "b. 2<sup>9</sup>",
-      ""
-     ],
-     [
-      "c. 2<sup>10</sup>",
-      ""
-     ],
-     [
-      "d. 2<sup>12</sup>",
-      ""
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   }
   },
   {
    "no": 61,
-   "mantik": "K6",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG6",
    "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Aslı, sol sütundaki ifadeleri 3'ün kuvveti olarak yazıp sağ sütundaki karşılıklarıyla eşleştirecektir.\n\nAslı'nın yapması gereken doğru eşleştirme hangisidir?",
+   "uyaran": "metin",
+   "kok": "a ve b sıfırdan farklı doğal sayılardır ve 4<sup>a</sup> = 8<sup>b</sup> eşitliği sağlanmaktadır.\n\na + b toplamı en az kaçtır?",
+   "ilke": "Tabanlar aynı yapılınca eşit sayıların üsleri de eşittir.",
+   "veri": "",
+   "sonuc": "4<sup>a</sup> = 2<sup>2·a</sup>, 8<sup>b</sup> = 2<sup>3·b</sup>'dir. 2 · a = 3 · b olmalıdır. En küçük doğal sayılar a = 3, b = 2'dir; 4<sup>3</sup> = 64 = 8<sup>2</sup>. a + b = 5.",
    "secenekler": [
-    "I-c, II-d, III-b, IV-a",
-    "I-d, II-c, III-b, IV-a",
-    "I-c, II-d, III-a, IV-b",
-    "I-b, II-d, III-c, IV-a"
+    "5",
+    "6",
+    "10",
+    "12"
    ],
    "cevap": "A",
-   "ilke": "Tabanı 3'ün kuvveti olarak yazıp (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup> uygulanır.",
-   "veri": "",
-   "sonuc": "9<sup>4</sup> = 3<sup>8</sup> (c). 27<sup>2</sup> = 3<sup>6</sup> (d). 81<sup>3</sup> = 3<sup>12</sup> (b). 3<sup>2</sup> · 9 = 3<sup>4</sup> (a).",
    "celdiriciler": {
-    "B": "9<sup>4</sup> ile 27<sup>2</sup>'yi karıştıran öğrenci bunu seçer.",
-    "C": "81<sup>3</sup> ile 3<sup>2</sup> · 9'u karıştıran öğrenci bunu seçer.",
-    "D": "9<sup>4</sup> ile 81<sup>3</sup>'ü karıştıran öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "tablo": {
-    "baslik": [
-     "İfade",
-     "3'ün kuvveti"
-    ],
-    "satirlar": [
-     [
-      "I. 9<sup>4</sup>",
-      "a. 3<sup>4</sup>"
-     ],
-     [
-      "II. 27<sup>2</sup>",
-      "b. 3<sup>12</sup>"
-     ],
-     [
-      "III. 81<sup>3</sup>",
-      "c. 3<sup>8</sup>"
-     ],
-     [
-      "IV. 3<sup>2</sup> · 9",
-      "d. 3<sup>6</sup>"
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "B": "Eşitliği 4 · a = 8 · b gibi okuyup a = 4, b = 2 alır.",
+    "C": "a = 6, b = 4 çiftini bulur, daha küçük bir çift aramaz.",
+    "D": "Tabanları toplar: 4 + 8 = 12."
+   }
   },
   {
    "no": 62,
-   "mantik": "K6",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Fen dersinde mikroskop ölçümleriyle çalışan öğrenciler, 10'un kuvvetleriyle yapılan işlemleri tablodaki sonuçlarla eşleştiriyor.\n\nTablodaki işlemlerin doğru eşleştirmesi hangisidir?",
-   "secenekler": [
-    "I-a, II-b, III-c, IV-d",
-    "I-c, II-a, III-b, IV-d",
-    "I-c, II-b, III-a, IV-d",
-    "I-c, II-b, III-d, IV-a"
-   ],
-   "cevap": "C",
-   "ilke": "Çarpmada üsler toplanır, bölmede çıkarılır, kuvvetin kuvvetinde çarpılır.",
-   "veri": "",
-   "sonuc": "10<sup>3−5</sup> = 10<sup>−2</sup> (c). 10<sup>−2−(−4)</sup> = 10<sup>2</sup> (b). 10<sup>−3</sup> (a). 10<sup>0+1</sup> = 10<sup>1</sup> (d).",
-   "celdiriciler": {
-    "A": "I ile III'ü karıştıran öğrenci bunu seçer.",
-    "B": "Bölmede işaret hatası yapan öğrenci II'yi 10<sup>−6</sup> sanır ve bunu seçer.",
-    "D": "(10<sup>−1</sup>)<sup>3</sup>'ü 10<sup>1</sup> sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "tablo": {
-    "baslik": [
-     "İşlem",
-     "Sonuç"
-    ],
-    "satirlar": [
-     [
-      "I. 10<sup>3</sup> · 10<sup>−5</sup>",
-      "a. 10<sup>−3</sup>"
-     ],
-     [
-      "II. 10<sup>−2</sup> ÷ 10<sup>−4</sup>",
-      "b. 10<sup>2</sup>"
-     ],
-     [
-      "III. (10<sup>−1</sup>)<sup>3</sup>",
-      "c. 10<sup>−2</sup>"
-     ],
-     [
-      "IV. 10<sup>0</sup> · 10<sup>1</sup>",
-      "d. 10<sup>1</sup>"
-     ]
-    ]
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K12",
+   "kurgu": "KG14",
+   "kalip": "görselli",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "tablo",
+   "kok": "Tablodaki dokuz kutuya 2'nin kuvvetleri yazılmıştır. Her satırdaki ve her sütundaki üç sayının çarpımı birbirine eşittir.\n\n★ yerine hangi sayı gelir?",
+   "ilke": "Aynı tabanlı çarpmada üsler toplanır; çarpımın 1 olması üslerin toplamının 0 olmasıdır.",
+   "veri": "",
+   "sonuc": "İlk satır: 3 − 4 + 1 = 0, çarpım 2<sup>0</sup> = 1'dir. İkinci satırda boş kutunun üssü 0 − (0 + 2) = −2'dir. Birinci sütunda 3 − 2 + ★'ın üssü = 0 olduğundan ★ = 2<sup>−1</sup>'dir.",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/062_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/062_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "secenekler": [
+    "2<sup>−2</sup>",
+    "2<sup>−1</sup>",
+    "2<sup>1</sup>",
+    "2<sup>0</sup>"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "★ yerine ikinci satırdaki boş kutunun sayısını yazar.",
+    "C": "Birinci sütunda 3 − 2 = 1 bulur, bu üssün tersini almayı unutur.",
+    "D": "Bir satırın çarpımını, 2<sup>0</sup>'ı, kutudaki sayı sanır."
+   }
   },
   {
    "no": 63,
@@ -2227,13 +2225,14 @@
    "veri": "",
    "sonuc": "A = (2<sup>3</sup>)<sup>10</sup> = 8<sup>10</sup>, B = (3<sup>2</sup>)<sup>10</sup> = 9<sup>10</sup>, C = 5<sup>10</sup>. 5 < 8 < 9.",
    "celdiriciler": {
-    "A": "Yalnız tabanlara bakan öğrenci bunu seçer.",
-    "B": "Yalnız üslere bakan öğrenci bunu seçer.",
-    "C": "5 ile 8'in sırasını karıştıran öğrenci bunu seçer."
+    "A": "Yalnız tabanlara bakar: 2 < 3 < 5.",
+    "B": "Yalnız üslere bakar: 10 < 20 < 30.",
+    "C": "2<sup>30</sup>'u (2<sup>3</sup>)<sup>10</sup> yerine (2<sup>2</sup>)<sup>10</sup> yazar, tabanı 4 bulur: 4 < 5 < 9."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 64,
@@ -2255,13 +2254,14 @@
    "veri": "",
    "sonuc": "P = 1/4, R = 1/8, S = 1/2, T = 1. Sıra: 1/8 < 1/4 < 1/2 < 1.",
    "celdiriciler": {
-    "A": "8<sup>0</sup>'ı 0 sanan öğrenci bunu seçer.",
-    "B": "Paydası büyük kesri büyük sanan öğrenci bunu seçer.",
-    "C": "4<sup>−1</sup> ile 2<sup>−1</sup>'i karıştıran öğrenci bunu seçer."
+    "A": "8<sup>0</sup>'ı 0 sanıp en başa koyar.",
+    "B": "Paydası büyük kesri büyük sanır: 1/2 < 1/4 < 1/8.",
+    "C": "4<sup>−1</sup>'i 2<sup>−1</sup>'den büyük sanır; büyük tabanın negatif kuvveti daha küçüktür."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 65,
@@ -2273,22 +2273,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ayten'in bilgisayarındaki dosya listesinde üç dosyanın boyutu farklı birimlerle yazılmıştır. Ekranın altında birimler arasındaki ilişki verilmiştir.\n\nDosyalar boyutlarına göre küçükten büyüğe hangi seçenekte doğru sıralanmıştır?",
    "secenekler": [
-    "Film < Albüm < Proje",
     "Proje < Albüm < Film",
+    "Film < Albüm < Proje",
     "Albüm < Proje < Film",
     "Film < Proje < Albüm"
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "Birimler aynı yapılır: 1 GB = 2<sup>10</sup> · 2<sup>10</sup> KB; a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>.",
    "veri": "",
    "sonuc": "Film: 2<sup>3</sup> GB = 2<sup>3+10+10</sup> = 2<sup>23</sup> KB. Albüm: 2<sup>12</sup> MB = 2<sup>22</sup> KB. Proje: 2<sup>21</sup> KB. Sıra: Proje < Albüm < Film.",
    "celdiriciler": {
-    "A": "Birimleri dönüştürmeden yalnız üsleri karşılaştıran öğrenci 3 < 12 < 21 diye sıralar.",
+    "B": "Birimleri dönüştürmeden yalnız üsleri karşılaştıran öğrenci 3 < 12 < 21 diye sıralar.",
     "C": "Albümün boyutunu KB'a çevirmeyi unutup 2<sup>12</sup> KB sayan öğrenci bunu seçer.",
     "D": "GB'ı KB'a çevirirken yalnız bir kez 2<sup>10</sup> ile çarpan öğrenci filmi 2<sup>13</sup> KB bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G64.png",
    "cizim": {
     "tur": "belge",
@@ -2296,35 +2296,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 66,
-   "mantik": "K7",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG10",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Aynı tabanlı üslü ifadelerle çalışan Hakan, a = 2<sup>−2</sup> · 2<sup>5</sup>, b = (2<sup>2</sup>)<sup>−1</sup> · 2<sup>4</sup> ve c = 2<sup>6</sup> ÷ 2<sup>2</sup> sayılarını hesaplıyor.\n\nBu sayıların küçükten büyüğe sıralanışı hangisidir?",
-   "secenekler": [
-    "a < c < b",
-    "a < b < c",
-    "b < a < c",
-    "b < c < a"
-   ],
-   "cevap": "C",
-   "ilke": "Bütün ifadeler 2'nin tek kuvveti olarak yazılır.",
+   "uyaran": "metin",
+   "kok": "x = 2<sup>−2</sup> ve y = 2<sup>−3</sup> sayıları veriliyor.\n\nAşağıdakilerden hangisi en büyüktür?",
+   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>'dir; 1'den küçük sayıya bölmek değeri büyütür.",
    "veri": "",
-   "sonuc": "a = 2<sup>3</sup>, b = 2<sup>−2+4</sup> = 2<sup>2</sup>, c = 2<sup>4</sup>. b < a < c.",
+   "sonuc": "x ÷ y = 2<sup>−2+3</sup> = 2, x · y = 2<sup>−5</sup> = 1/32, y ÷ x = 2<sup>−3+2</sup> = 1/2, x + y = 1/4 + 1/8 = 3/8'dir. En büyüğü x ÷ y = 2'dir.",
+   "secenekler": [
+    "x ÷ y",
+    "y ÷ x",
+    "x + y",
+    "x · y"
+   ],
+   "cevap": "A",
    "celdiriciler": {
-    "A": "(2<sup>2</sup>)<sup>−1</sup>'i 2<sup>1</sup> sanıp b'yi 2<sup>5</sup> bulan öğrenci bunu seçer.",
-    "B": "Çarpmada üsleri çarpıp a'yı 2<sup>−10</sup> bulan öğrenci bunu seçer.",
-    "D": "Negatif işareti yok sayıp a'yı 2<sup>7</sup> bulan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "B": "−3'ü −2'den büyük sanıp y'yi x'ten büyük sayar; 2<sup>−1</sup> = 1/2'dir.",
+    "C": "Toplamın en büyük olacağını düşünür; 1/4 + 1/8 = 3/8'dir.",
+    "D": "Çarpmanın her zaman büyüttüğünü düşünür; 2<sup>−5</sup> = 1/32'dir."
+   }
   },
   {
    "no": 67,
@@ -2398,65 +2402,60 @@
   },
   {
    "no": 69,
-   "mantik": "K8",
-   "kalip": "",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG11",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "çözelti deneyi",
    "kok_tipi": "olumlu",
-   "kok": "Merve, ailesinin fotoğraflarını yedeklemek için bir bulut depolama paketi almayı düşünüyor. Paketin bilgileri aşağıda verilmiştir.\n\nBu pakete en çok kaç fotoğraf yüklenebilir?",
+   "uyaran": "metin",
+   "kok": "Bir çözeltideki madde miktarı her saatin sonunda yarıya iniyor. Başlangıçta çözeltide 2<sup>4</sup> mg madde vardır.\n\nMadde miktarı ilk kez kaçıncı saatin sonunda 2<sup>−2</sup> mg'dan az olur?",
+   "ilke": "Yarıya inmek 2<sup>−1</sup> ile çarpmaktır; her saat üs 1 azalır.",
+   "veri": "",
+   "sonuc": "n saat sonra miktar 2<sup>4−n</sup> mg'dır. 6. saatte 2<sup>−2</sup> mg kalır; bu, 2<sup>−2</sup>'den az değildir. 7. saatte 2<sup>−3</sup> mg olur.",
    "secenekler": [
-    "1",
-    "32",
-    "1024",
-    "2048"
+    "2",
+    "6",
+    "7",
+    "8"
    ],
    "cevap": "C",
-   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>; negatif üs çıkarılırken işaret değişir.",
-   "veri": "",
-   "sonuc": "2<sup>5</sup> ÷ 2<sup>−5</sup> = 2<sup>10</sup> = 1024 fotoğraf.",
    "celdiriciler": {
-    "A": "Üsleri çıkarırken 2<sup>0</sup> bulan öğrenci 1 seçer.",
-    "B": "Yalnız kapasiteyi veren öğrenci 32 seçer.",
-    "D": "2<sup>11</sup> hesaplayan öğrenci 2048 bulur."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "belge": {
-    "baslik": "Paket bilgisi",
-    "satirlar": [
-     "Kapasite: 2<sup>5</sup> GB",
-     "Bir fotoğrafın boyutu: 2<sup>−5</sup> GB"
-    ]
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "A": "−2'nin işaretini atlar; 2<sup>4</sup>'ten 2<sup>2</sup>'ye iki adımda inildiğini yazar.",
+    "B": "Miktarın 2<sup>−2</sup> mg'a eşit olduğu 6. saatte durur; eşitlik az olmak değildir.",
+    "D": "4 · 2 = 8 çarpımını saat sayısı sanır."
+   }
   },
   {
    "no": 70,
-   "mantik": "K9",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG8",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
    "baglam": true,
+   "baglam_alani": "kuvvet makinesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir bilim müzesindeki kuvvet makinesinde her düğme ekrandaki sayıya farklı bir işlem uygular. Ziyaretçi Irmak makineye 7<sup>4</sup> girip düğmelere şemadaki sırayla basıyor.\n\nMakinenin ekranında en son hangi ifade görünür?",
+   "uyaran": "şema",
+   "kok": "Bilim müzesindeki makineye 7<sup>4</sup> giriliyor ve üç düğmeye birer kez basılıyor. Düğmelerin basılma sırası değiştirilebiliyor.\n\nEkranda en son görülebilecek en küçük değer hangisidir?",
+   "ilke": "Küp alma üssü 3 ile çarpar; üs negatifse küp almak değeri küçültür.",
+   "veri": "",
+   "sonuc": "Sarı ve turuncu önce basılırsa üs 4 − 2 − 3 = −1 olur. Sonra küp alınınca (7<sup>−1</sup>)<sup>3</sup> = 7<sup>−3</sup> çıkar. Öteki sıralarda üs 1, 3 ya da 7 olur.",
    "secenekler": [
-    "7<sup>2</sup>",
-    "7<sup>3</sup>",
     "7<sup>7</sup>",
-    "7<sup>11</sup>"
+    "7<sup>1</sup>",
+    "7<sup>−3</sup>",
+    "7<sup>3</sup>"
    ],
    "cevap": "C",
-   "ilke": "(a<sup>m</sup>)<sup>3</sup> = a<sup>3m</sup>; a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
-   "veri": "",
-   "sonuc": "Mor: (7<sup>4</sup>)<sup>3</sup> = 7<sup>12</sup>. Sarı: 7<sup>12</sup> · 7<sup>−2</sup> = 7<sup>10</sup>. Turuncu: 7<sup>10</sup> ÷ 7<sup>3</sup> = 7<sup>7</sup>.",
-   "celdiriciler": {
-    "A": "Küp almayı üsse 3 eklemek sanan öğrenci 7<sup>7</sup> → 7<sup>5</sup> → 7<sup>2</sup> bulur.",
-    "B": "Düğmeleri listedeki sırayla değil sarı, mor, turuncu sırasıyla uygulayan öğrenci 7<sup>2</sup> → 7<sup>6</sup> → 7<sup>3</sup> bulur.",
-    "D": "× 7<sup>−2</sup> işlemini üsse 2 eklemek sanan öğrenci 7<sup>14</sup> → 7<sup>11</sup> bulur."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G67.png",
    "cizim": {
     "tur": "şema",
@@ -2464,7 +2463,12 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "celdiriciler": {
+    "A": "Düğmelere çizimdeki sırayla basar: 4 · 3 − 2 − 3 = 7.",
+    "B": "Küp almayı turuncudan sonra, sarıdan önce yapar: (4 − 3) · 3 − 2 = 1.",
+    "D": "Küp almayı sarıdan sonra, turuncudan önce yapar: (4 − 2) · 3 − 3 = 3."
+   }
   },
   {
    "no": 71,
@@ -2486,13 +2490,14 @@
    "veri": "",
    "sonuc": "2<sup>6</sup> ÷ 2<sup>6</sup> = 2<sup>0</sup> (S). 2<sup>−3</sup> (N). 2<sup>5</sup> · 2<sup>−4</sup> = 2<sup>1</sup> (P). 2<sup>2</sup> (P).",
    "celdiriciler": {
-    "B": "(2<sup>−2</sup>)<sup>−1</sup>'i negatif sanan öğrenci bunu seçer.",
-    "C": "4<sup>3</sup>'ü 2<sup>7</sup> sanan öğrenci bunu seçer.",
-    "D": "4<sup>−2</sup>'yi 2<sup>−8</sup> sanan öğrenci bunu seçer."
+    "B": "(2<sup>−2</sup>)<sup>−1</sup>'de iki eksiyi görüp sonucu negatif kuvvet sanır; üs 2'dir.",
+    "C": "4<sup>3</sup>'te üsleri toplayıp 2<sup>5</sup> yerine 2<sup>7</sup> alır, 2<sup>6</sup>'ya böler.",
+    "D": "4<sup>−2</sup>'yi 2<sup>−8</sup> sanır: 5 − 8 = −3."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 72,
@@ -2505,21 +2510,21 @@
    "kok": "Bir kaçış odası oyununda kasanın şifresi, dört karttaki sayıların her biri 3'ün kuvveti olarak yazılıp üsler soldan sağa sıralanarak bulunuyor.\n\nKasanın şifresi aşağıdakilerden hangisidir?",
    "secenekler": [
     "2, 3, −2, 8",
-    "2, −3, −2, 8",
+    "2, −3, 10, 8",
     "2, −1, −2, 2",
-    "2, −3, 10, 8"
+    "2, −3, −2, 8"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "Tabanlar 3'e çevrilir: (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
    "veri": "",
    "sonuc": "9 = 3<sup>2</sup>; 27<sup>−1</sup> = (3<sup>3</sup>)<sup>−1</sup> = 3<sup>−3</sup>; 3<sup>4</sup> ÷ 3<sup>6</sup> = 3<sup>−2</sup>; 81<sup>2</sup> = (3<sup>4</sup>)<sup>2</sup> = 3<sup>8</sup>. Şifre 2, −3, −2, 8.",
    "celdiriciler": {
     "A": "27<sup>−1</sup>'deki negatif işareti kaybeden öğrenci 3 yazar.",
-    "C": "Tabanları 3'e çevirmeden kartlardaki üsleri olduğu gibi yazan öğrenci bunu seçer.",
-    "D": "Bölmede üsleri toplayan öğrenci 3. kart için 10 yazar."
+    "B": "Bölmede üsleri toplayan öğrenci 3. kart için 10 yazar.",
+    "C": "Tabanları 3'e çevirmeden kartlardaki üsleri olduğu gibi yazan öğrenci bunu seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G68.png",
    "cizim": {
     "tur": "şema",
@@ -2527,7 +2532,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 73,
@@ -2574,23 +2580,24 @@
    "kok_tipi": "olumlu",
    "kok": "Murat, defterine 3<sup>4</sup> + 3<sup>4</sup> + 3<sup>4</sup> = 3<sup>12</sup> yazmış ve arkadaşına göstermiştir.\n\nMurat'ın yazdığı eşitlikle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Doğrudur; aynı tabanlı ifadelerde üsler toplanır.",
-    "Yanlıştır; sonuç 9<sup>4</sup>'tür.",
     "Yanlıştır; 3 tane 3<sup>4</sup>'ün toplamı 3 · 3<sup>4</sup> = 3<sup>5</sup>'tir.",
+    "Yanlıştır; sonuç 9<sup>4</sup>'tür.",
+    "Doğrudur; aynı tabanlı ifadelerde üsler toplanır.",
     "Yanlıştır; sonuç 3<sup>64</sup>'tür."
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "a<sup>n</sup> + a<sup>n</sup> + a<sup>n</sup> = 3 · a<sup>n</sup>'dir.",
    "veri": "",
    "sonuc": "3 · 3<sup>4</sup> = 3<sup>1</sup> · 3<sup>4</sup> = 3<sup>5</sup>.",
    "celdiriciler": {
-    "A": "Toplamada üsler toplanmaz.",
-    "B": "9<sup>4</sup> = 3<sup>8</sup>'dir; toplam bu değildir.",
-    "D": "Üslerin kuvvetini almak bir kural değildir."
+    "B": "Üç tabanı toplar: 3 + 3 + 3 = 9, üssü aynı bırakır.",
+    "C": "Toplama işleminde de üsleri toplar: 4 + 4 + 4 = 12.",
+    "D": "Üsleri çarpar: 4 · 4 · 4 = 64."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 75,
@@ -2603,21 +2610,21 @@
    "kok": "Dallanmış ağaç etkinliğinde en üstteki ifadeden başlanır; ifade doğruysa D, yanlışsa Y dalı izlenir. Nisa 3 numaralı çıkışa ulaşmış, ancak yolu boyunca ifadelerden yalnız birini yanlış değerlendirmiştir.\n\nNisa'nın yanlış değerlendirdiği ifade hangisidir?",
    "secenekler": [
     "7<sup>0</sup> = 1",
-    "(5<sup>2</sup>)<sup>2</sup> = 5<sup>4</sup>",
+    "10<sup>2</sup> ÷ 10<sup>5</sup> = 10<sup>−3</sup>",
     "3<sup>3</sup> · 3<sup>−3</sup> = 0",
-    "10<sup>2</sup> ÷ 10<sup>5</sup> = 10<sup>−3</sup>"
+    "(5<sup>2</sup>)<sup>2</sup> = 5<sup>4</sup>"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "a<sup>0</sup> = 1; (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
    "veri": "",
    "sonuc": "3 numaralı çıkışın yolu: 7<sup>0</sup> = 1 (D), (5<sup>2</sup>)<sup>2</sup> = 5<sup>4</sup> (Y), 10<sup>2</sup> ÷ 10<sup>5</sup> = 10<sup>−3</sup> (D). 7<sup>0</sup> = 1 doğru (D ✓). (5<sup>2</sup>)<sup>2</sup> = 5<sup>4</sup> doğrudur ama Nisa Y demiştir ✗. 10<sup>2−5</sup> = 10<sup>−3</sup> doğru (D ✓).",
    "celdiriciler": {
     "A": "7<sup>0</sup>'ı 0 sanan öğrenci ilk ifadenin yanlış değerlendirildiğini düşünür.",
-    "C": "3 numaralı çıkışın yolunu sol uçtaki dal sanan öğrenci bu ifadeyi seçer.",
-    "D": "Üsleri ters sırayla çıkarıp 10<sup>3</sup> bulan öğrenci bu ifadeyi seçer."
+    "B": "Üsleri ters sırayla çıkarıp 10<sup>3</sup> bulan öğrenci bu ifadeyi seçer.",
+    "C": "3 numaralı çıkışın yolunu sol uçtaki dal sanan öğrenci bu ifadeyi seçer."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G70.png",
    "cizim": {
     "tur": "şema",
@@ -2625,43 +2632,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 76,
-   "mantik": "K12",
-   "kalip": "",
-   "zorluk": "zor",
-   "uyaran": "belge",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir sınıflandırma oyununda kartlar, aşağıdaki kurala göre K, L, M ve N kutularına yerleştirilmektedir. Sıradaki kartta 8<sup>2</sup> ÷ 4<sup>4</sup> yazmaktadır.\n\nBu kart hangi kutuya konur?",
-   "secenekler": [
-    "K kutusu",
-    "L kutusu",
-    "M kutusu",
-    "N kutusu"
-   ],
-   "cevap": "D",
-   "ilke": "İfade 2'nin tek kuvveti olarak yazılır.",
-   "veri": "",
-   "sonuc": "8<sup>2</sup> = 2<sup>6</sup>, 4<sup>4</sup> = 2<sup>8</sup> → 2<sup>−2</sup>. Pozitif kuvvet değil, 1 değil → N kutusu.",
-   "celdiriciler": {
-    "A": "2<sup>−2</sup>'yi 2<sup>2</sup> sanan ve üssü 5'ten büyük sanan öğrenci K kutusunu seçer.",
-    "B": "Bölmeyi ters yapıp 2<sup>2</sup> bulan öğrenci L kutusunu seçer.",
-    "C": "Üsleri eşit sanıp sonucu 1 bulan öğrenci M kutusunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "belge": {
-    "baslik": "Kutulara yerleştirme kuralı",
-    "satirlar": [
-     "1. soru: İfade 2'nin pozitif bir kuvveti mi?",
-     "• Evet ise 2. soru: Üs 5'ten büyük mü? Evet → K kutusu, Hayır → L kutusu",
-     "• Hayır ise 3. soru: Değeri 1 mi? Evet → M kutusu, Hayır → N kutusu"
-    ]
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG7",
+   "kalip": "",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "8<sup>5</sup> sayısının dörtte biri, 2<sup>10</sup> sayısının kaç katıdır?",
+   "ilke": "Bir kuvveti 4'e bölmek, 2 tabanında üssü 2 azaltır.",
+   "veri": "",
+   "sonuc": "8<sup>5</sup> = 2<sup>15</sup>'tir. Dörtte biri 2<sup>15</sup> ÷ 2<sup>2</sup> = 2<sup>13</sup> olur. 2<sup>13</sup> ÷ 2<sup>10</sup> = 2<sup>3</sup> = 8 kat.",
+   "secenekler": [
+    "2",
+    "3",
+    "8",
+    "32"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Bölmek yerine üssü 4'e böler: 15'in dörtte birini yaklaşık 4 alıp kalanı 2 yazar.",
+    "B": "2<sup>13</sup> ile 2<sup>10</sup>'un üslerini çıkarır ve farkı kat sanır.",
+    "D": "Dörtte birini almayı atlar: 2<sup>15</sup> ÷ 2<sup>10</sup> = 2<sup>5</sup> = 32."
+   }
   },
   {
    "no": 77,
@@ -2673,22 +2676,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem ve Ayşe, aynı üslü ifadelerin toplamını kısa yoldan yazmaya çalışırken konuşma balonlarındaki eşitlikleri söylemiştir.\n\nKerem ve Ayşe'nin söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Kerem haklıdır; 5 · 5<sup>3</sup> = 5<sup>4</sup>'tür. Ayşe haksızdır; doğrusu 2<sup>7</sup>'dir.",
-    "Kerem haksızdır; doğrusu 5<sup>15</sup>'tir. Ayşe haklıdır.",
-    "İkisi de haklıdır.",
-    "Kerem haksızdır; doğrusu 25<sup>3</sup>'tür. Ayşe haksızdır; doğrusu 2<sup>12</sup>'dir."
+    "Kerem doğru söylemiştir; 5 · 5<sup>3</sup> = 5<sup>4</sup>'tür. Ayşe yanılmıştır; doğrusu 2<sup>7</sup>'dir.",
+    "Kerem yanılmıştır; doğrusu 5<sup>15</sup>'tir. Ayşe doğru söylemiştir.",
+    "İkisi de eşitliği doğru yazmıştır.",
+    "Kerem yanılmıştır; doğrusu 25<sup>3</sup>'tür. Ayşe yanılmıştır; doğrusu 2<sup>12</sup>'dir."
    ],
    "cevap": "A",
    "ilke": "n tane a<sup>m</sup>'nin toplamı n · a<sup>m</sup>'dir; a · a<sup>m</sup> = a<sup>m+1</sup>.",
    "veri": "",
    "sonuc": "5<sup>3</sup> + 5<sup>3</sup> + 5<sup>3</sup> + 5<sup>3</sup> + 5<sup>3</sup> = 5 · 5<sup>3</sup> = 5<sup>4</sup> (Kerem ✓). 2<sup>6</sup> + 2<sup>6</sup> = 2 · 2<sup>6</sup> = 2<sup>7</sup>; 4<sup>6</sup> = 2<sup>12</sup> (Ayşe ✗).",
    "celdiriciler": {
-    "B": "Toplamada üsleri toplayan öğrenci 5<sup>15</sup> bulur ve Ayşe'nin tabanları toplamasını doğru sanır.",
-    "C": "Ayşe'nin yazdığını 2<sup>6</sup> · 2<sup>6</sup> ile karıştıran öğrenci bunu seçer.",
-    "D": "Toplamda tabanları çarpan ve üsleri toplayan öğrenci bunu seçer."
+    "B": "Toplamada üsleri de toplar: 3 · 5 = 15; 2<sup>6</sup> + 2<sup>6</sup>'da tabanları toplar.",
+    "C": "Kerem'inkini hesaplar, 4<sup>6</sup> = 2<sup>12</sup>'nin 2<sup>7</sup>'den büyük olduğunu görmez.",
+    "D": "5 tane 5'i toplayıp tabanı 25 yapar; 2<sup>6</sup> + 2<sup>6</sup>'yı da çarpma sanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G71.png",
    "cizim": {
     "tur": "şema",
@@ -2696,7 +2699,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 78,
@@ -2718,12 +2722,12 @@
    "veri": "",
    "sonuc": "4<sup>3</sup> · 5<sup>3</sup> = 20<sup>3</sup> (Yusuf ✓). 6<sup>4</sup> ÷ 2<sup>4</sup> = 3<sup>4</sup> (Ece ✓). 2<sup>5</sup> · 3<sup>2</sup> = 32 · 9 = 288, 6<sup>7</sup> değildir (Tolga ✗).",
    "celdiriciler": {
-    "A": "a<sup>n</sup> ÷ b<sup>n</sup> kuralını bilmeyen öğrenci Ece'nin eşitliğini yanlış sanır.",
-    "C": "Ortak üslü çarpma kuralını bilmeyen ve farklı üsleri toplayan öğrenci bunu seçer.",
-    "D": "Tolga'nın eşitliğinde üslerin farklı olduğunu fark etmeyen öğrenci bunu seçer."
+    "A": "6<sup>4</sup> ÷ 2<sup>4</sup>'te üsleri çıkarıp 3<sup>0</sup> bekler, Ece'yi yanlış sayar.",
+    "C": "4<sup>3</sup> · 5<sup>3</sup>'te üsleri toplayıp 20<sup>6</sup> bekler; Tolga'da da üsleri toplar.",
+    "D": "2<sup>5</sup> · 3<sup>2</sup>'de tabanları çarpar, üsleri toplar; değeri 288'dir."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G72.png",
    "cizim": {
     "tur": "şema",
@@ -2731,35 +2735,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 79,
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K13",
+   "kurgu": "KG10",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Seda ve Kaan, negatif tabanlı ve negatif üslü ifadelerle ilgili şunları söylüyor.\nSeda: \"(−2)<sup>3</sup> · (−2)<sup>2</sup> = (−2)<sup>5</sup> = −32'dir.\"\nKaan: \"2<sup>−3</sup> · 2<sup>3</sup> = 0'dır.\"\n\nSeda ve Kaan'ın söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
-   "secenekler": [
-    "Yalnız Kaan haklıdır.",
-    "İkisi de haklıdır.",
-    "Yalnız Seda haklıdır.",
-    "İkisi de haksızdır."
-   ],
-   "cevap": "C",
-   "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; a<sup>0</sup> = 1'dir.",
+   "uyaran": "metin",
+   "kok": "n bir tam sayıdır. İki öğrenci şunları söylüyor.\n\nSeda: \"2<sup>n</sup> + 2<sup>n+1</sup> toplamı 3 · 2<sup>n</sup>'ye eşittir.\"\nKaan: \"2<sup>n</sup> · 2<sup>n</sup> çarpımı 4<sup>n</sup>'ye eşittir.\"\n\nHangi öğrencinin söylediği doğrudur?",
+   "ilke": "2<sup>n+1</sup> = 2 · 2<sup>n</sup>'dir; üsler eşitse tabanlar çarpılabilir.",
    "veri": "",
-   "sonuc": "Seda ✓. 2<sup>−3+3</sup> = 2<sup>0</sup> = 1 (Kaan ✗).",
+   "sonuc": "2<sup>n</sup> + 2 · 2<sup>n</sup> = 3 · 2<sup>n</sup>'dir; Seda doğru söyler. 2<sup>n</sup> · 2<sup>n</sup> = (2 · 2)<sup>n</sup> = 4<sup>n</sup>'dir; Kaan da doğru söyler. n = 3 için: 8 + 16 = 24 = 3 · 8 ve 8 · 8 = 64 = 4<sup>3</sup>.",
+   "secenekler": [
+    "İkisinin söylediği de yanlıştır.",
+    "Yalnız Seda'nın söylediği doğrudur.",
+    "Yalnız Kaan'ın söylediği doğrudur.",
+    "İkisinin söylediği de doğrudur."
+   ],
+   "cevap": "D",
    "celdiriciler": {
-    "A": "Kaan haksızdır; sonuç 1'dir.",
-    "B": "Kaan'ın sonucu 1 olmalıdır.",
-    "D": "Seda haklıdır; üsler toplanır."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "A": "Toplamda üsleri, çarpımda tabanları değiştirmenin hiç mümkün olmadığını düşünür.",
+    "B": "Çarpımı yalnız 2<sup>2n</sup> biçiminde bekler; 4<sup>n</sup> = 2<sup>2n</sup> olduğunu görmez.",
+    "C": "Toplamda da üsleri toplar, 2<sup>2n+1</sup> bekler."
+   }
   },
   {
    "no": 80,
@@ -2771,22 +2779,22 @@
    "kok_tipi": "olumlu",
    "kok": "Onur ve Lale, üslü ifadelerin değerlerini tahmin edip karşılaştırıyor. İkisi de söylediklerini daha sonra hesap yaparak kontrol edecektir.\n\nKonuşma balonlarındaki ifadelerle ilgili hangi seçenek doğrudur?",
    "secenekler": [
-    "İkisi de haklıdır.",
-    "Yalnız Onur haklıdır.",
-    "Yalnız Lale haklıdır.",
-    "İkisi de haksızdır."
+    "İkisinin söylediği de doğrudur.",
+    "Yalnız Onur doğru söylemiştir.",
+    "Yalnız Lale doğru söylemiştir.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "B",
    "ilke": "Üslü ifadeler karşılaştırılırken değerleri hesaplanır.",
    "veri": "",
    "sonuc": "2<sup>10</sup> = 1024 > 1000 = 10<sup>3</sup> (Onur ✓). 3<sup>4</sup> = 81, 4<sup>3</sup> = 64; eşit değildir (Lale ✗).",
    "celdiriciler": {
-    "A": "Taban ve üsleri yer değiştirmenin değeri değiştirmediğini sanan öğrenci Lale'yi de haklı bulur.",
-    "C": "2<sup>10</sup>'u 20 gibi hesaplayıp 1000'den küçük sanan öğrenci bunu seçer.",
-    "D": "İki karşılaştırmayı da hesaplamadan değerlendiren öğrenci bunu seçer."
+    "A": "Taban ile üssün yer değiştirmesinin değeri değiştirmediğini sanır; 81 ile 64 eşit değildir.",
+    "C": "2<sup>10</sup>'u 2 · 10 = 20 hesaplar, 3<sup>4</sup> ile 4<sup>3</sup>'ü de 12 bulur.",
+    "D": "2<sup>10</sup>'u 2 · 10 = 20 hesaplar; 3<sup>4</sup> ile 4<sup>3</sup>'ün farklı olduğunu görür."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G73.png",
    "cizim": {
     "tur": "şema",
@@ -2794,7 +2802,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 81,
@@ -2851,12 +2860,12 @@
    "veri": "",
    "sonuc": "(10 ÷ 5)<sup>2</sup> = 2<sup>2</sup> = 4 blok (I ✓). 4 · 25 = 100 = 2<sup>2</sup> · 5<sup>2</sup> (II ✓). 2 · 5<sup>2</sup> = 50 (III ✗).",
    "celdiriciler": {
-    "A": "II'yi kontrol etmeyen öğrenci bunu seçer.",
-    "C": "2<sup>2</sup> ile 2'yi karıştıran öğrenci III'ü de doğru sanır.",
-    "D": "Blok sayısını 2 sanan öğrenci I'i yanlış, III'ü doğru bulur."
+    "A": "(2 · 5)<sup>2</sup> = 2<sup>2</sup> · 5<sup>2</sup> yazımını 4 · 25 olarak hesaplamaz.",
+    "C": "2 · 5<sup>2</sup>'yi 2<sup>2</sup> · 5<sup>2</sup> ile aynı sayar; 2 · 25 = 50'dir.",
+    "D": "Yalnız bir kenardaki 2 bloğu sayar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G75.png",
    "cizim": {
     "tur": "şema",
@@ -2864,62 +2873,70 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 83,
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K1",
+   "kurgu": "KG14",
    "kalip": "öncüllü",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "öncüllü",
-   "kok": "Üslü ifadelerin kurallarını özetleyen bir posterde a sıfırdan farklı bir sayı, m ve n tam sayılar olmak üzere üç kural yazılmıştır.\nI. a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>\nII. (a<sup>m</sup>)<sup>n</sup> = a<sup>m+n</sup>\nIII. a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>\n\nPosterdeki kurallardan hangileri her zaman doğrudur?",
+   "uyaran": "metin",
+   "kok": "k bir tam sayı olmak üzere a = 3<sup>k</sup> veriliyor.\n\nI. 9 · a = 3<sup>k+2</sup>\nII. a<sup>2</sup> = 3<sup>k+2</sup>\nIII. a ÷ 3 = 3<sup>k−1</sup>\n\nBu eşitliklerden hangileri her k değeri için doğrudur?",
+   "ilke": "Aynı tabanla çarpma ve bölme üsse ekler ya da çıkarır; kuvvet alma üssü çarpar.",
+   "veri": "",
+   "sonuc": "I: 3<sup>2</sup> · 3<sup>k</sup> = 3<sup>k+2</sup> doğrudur. II: (3<sup>k</sup>)<sup>2</sup> = 3<sup>2k</sup>'dir; yalnız k = 2 için 3<sup>k+2</sup>'ye eşit olur. III: 3<sup>k</sup> ÷ 3<sup>1</sup> = 3<sup>k−1</sup> doğrudur.",
    "secenekler": [
     "Yalnız I",
     "I ve II",
-    "II ve III",
-    "I ve III"
+    "I ve III",
+    "I, II ve III"
    ],
-   "cevap": "D",
-   "ilke": "Kuvvetin kuvvetinde üsler çarpılır.",
-   "veri": "",
-   "sonuc": "I ✓. (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup> (II ✗). III ✓.",
+   "cevap": "C",
    "celdiriciler": {
-    "A": "III'ü kontrol etmeyen öğrenci bunu seçer.",
-    "B": "Kuvvetin kuvvetinde üslerin toplandığını sanan öğrenci bunu seçer.",
-    "C": "Kuvvetin kuvvetinde üslerin toplandığını sanıp I'i kontrol etmeyen öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "A": "3 ile bölmenin üssü 1 azalttığını görmez, III'ü yanlış sayar.",
+    "B": "Kare almayı üsse 2 eklemek sanır; k = 3 için a<sup>2</sup> = 3<sup>6</sup>'dır.",
+    "D": "II'yi yalnız k = 2 için dener; k = 3'te 3<sup>6</sup> ile 3<sup>5</sup> eşit değildir."
+   }
   },
   {
    "no": 84,
-   "mantik": "K2",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG4",
    "kalip": "görselli",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Ondalık gösterimi işleyen Ozan, 10'un kuvvetlerini 10<sup>2</sup>'den başlayarak yazmış ve her adımda değeri 10'a bölmüştür.\n\nOzan'ın örüntüsünde 10<sup>−2</sup> kutusuna yazılacak değer hangisidir?",
-   "secenekler": [
-    "−100",
-    "0,01",
-    "−0,01",
-    "0,1"
-   ],
-   "cevap": "B",
-   "ilke": "10<sup>−n</sup> = 1/10<sup>n</sup>; her adımda 10'a bölünür.",
+   "uyaran": "şema",
+   "kok": "Ozan, 10'un kuvvetlerini 10<sup>2</sup>'den başlayıp her adımda 10'a bölerek kutulara yazıyor.\n\nBeş kutudaki değerlerin toplamı kaçtır?",
+   "ilke": "10<sup>−n</sup> = 1/10<sup>n</sup> ve 10<sup>0</sup> = 1'dir; toplamda her kuvvetin değeri ayrı yazılır.",
    "veri": "",
-   "sonuc": "100 → 10 → 1 → 0,1 → 0,01. 10<sup>−2</sup> = 1/100 = 0,01.",
+   "sonuc": "Değerler 100, 10, 1, 0,1 ve 0,01'dir. Toplam 111,11 olur.",
+   "secenekler": [
+    "1",
+    "110,11",
+    "111,101",
+    "111,11"
+   ],
+   "cevap": "D",
    "celdiriciler": {
-    "A": "Negatif üssü işaret olarak okuyan öğrenci −100 yazar.",
-    "C": "Negatif üslü ifadenin değerini negatif sanan öğrenci −0,01 yazar.",
-    "D": "10<sup>−1</sup> ile 10<sup>−2</sup>'yi karıştıran öğrenci 0,1 yazar."
+    "A": "Beş değeri toplamak yerine çarpar: 10<sup>2+1+0−1−2</sup> = 1.",
+    "B": "10<sup>0</sup> kutusuna 0 yazar: 100 + 10 + 0 + 0,1 + 0,01.",
+    "C": "10<sup>−2</sup>'yi 0,001 yazar: 100 + 10 + 1 + 0,1 + 0,001."
    },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G76.png",
    "cizim": {
     "tur": "şema",
@@ -2927,7 +2944,7 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
   },
   {
    "no": 85,
@@ -2974,22 +2991,22 @@
    "kok_tipi": "olumlu",
    "kok": "Eşit kollu bir terazinin sol kefesinde üç, sağ kefesinde bir ağırlık vardır. Her ağırlığın kütlesi üzerindeki ifade kadar gramdır ve terazi dengededir.\n\nSağ kefedeki ağırlıkta soru işaretinin yerine hangi sayı gelmelidir?",
    "secenekler": [
-    "3",
     "4",
+    "6",
     "9",
     "27"
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "Kefedeki ağırlıklar toplanır; 3 tane 3<sup>3</sup>'ün toplamı 3 · 3<sup>3</sup> = 3<sup>4</sup>'tür.",
    "veri": "",
    "sonuc": "27 = 3<sup>3</sup> ve (3<sup>−1</sup>)<sup>−3</sup> = 3<sup>3</sup>. Sol kefe 3<sup>3</sup> + 3<sup>3</sup> + 3<sup>3</sup> = 3 · 3<sup>3</sup> = 3<sup>4</sup> = 81 g. Soru işareti 4'tür.",
    "celdiriciler": {
-    "A": "Sol kefeyi tek bir ağırlık gibi düşünen öğrenci 3<sup>3</sup>'teki 3'ü yazar.",
-    "C": "Toplamada üsleri toplayan öğrenci 3 + 3 + 3 = 9 bulur.",
-    "D": "Toplamada üsleri çarpan öğrenci 3 · 3 · 3 = 27 bulur."
+    "B": "Yalnız iki ağırlığın üslerini toplar: 3 + 3 = 6.",
+    "C": "Toplamada üsleri toplar: 3 + 3 + 3 = 9.",
+    "D": "Toplamada üsleri çarpar: 3 · 3 · 3 = 27."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G78.png",
    "cizim": {
     "tur": "şema",
@@ -2997,35 +3014,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 87,
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K2",
+   "kurgu": "KG7",
    "kalip": "",
-   "zorluk": "kolay",
-   "uyaran": "yok",
-   "baglam": true,
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir sayı bilmecesinde 25<sup>3</sup> sayısının 5<sup>n</sup> biçiminde yazılması isteniyor.\n\nBilmecenin cevabı olan n kaçtır?",
+   "uyaran": "metin",
+   "kok": "4<sup>5</sup> · 5<sup>8</sup> sayısı hesaplanıp yazılıyor.\n\nBu sayı kaç basamaklıdır?",
+   "ilke": "Üsleri eşit 2 ve 5 kuvvetleri çarpılınca 10'un kuvveti olur.",
+   "veri": "",
+   "sonuc": "4<sup>5</sup> = 2<sup>10</sup> = 2<sup>2</sup> · 2<sup>8</sup>'dir. 2<sup>8</sup> · 5<sup>8</sup> = 10<sup>8</sup> olduğundan sayı 4 · 10<sup>8</sup> = 400 000 000'dur; 9 basamaklıdır.",
    "secenekler": [
-    "5",
-    "6",
     "8",
-    "9"
+    "9",
+    "10",
+    "13"
    ],
    "cevap": "B",
-   "ilke": "25 = 5<sup>2</sup> olduğundan 25<sup>3</sup> = (5<sup>2</sup>)<sup>3</sup> = 5<sup>6</sup>'dır.",
-   "veri": "",
-   "sonuc": "(5<sup>2</sup>)<sup>3</sup> = 5<sup>2·3</sup> = 5<sup>6</sup>.",
    "celdiriciler": {
-    "A": "Üsleri toplayan öğrenci 5 bulur.",
-    "C": "2 · 3 yerine 2<sup>3</sup> = 8 hesaplayan öğrenci 8 seçer.",
-    "D": "Üssün karesini alan öğrenci 9 seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "A": "10<sup>8</sup>'i 8 basamaklı sayar; 1'den sonra 8 sıfır vardır, baştaki rakamı unutur.",
+    "C": "4<sup>5</sup> = 2<sup>10</sup>'daki üssü basamak sayısı sanır, 10 yazar.",
+    "D": "Üsleri toplar: 5 + 8 = 13."
+   }
   },
   {
    "no": 88,
@@ -3039,20 +3060,20 @@
    "secenekler": [
     "1. satıra 2<sup>4</sup> yazılır.",
     "2. satıra 4<sup>2</sup> yazılır.",
-    "3. satıra 6<sup>3</sup> yazılır.",
-    "4. satıra 15<sup>−4</sup> yazılır."
+    "4. satıra 15<sup>−4</sup> yazılır.",
+    "3. satıra 6<sup>3</sup> yazılır."
    ],
-   "cevap": "C",
+   "cevap": "D",
    "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>; a<sup>n</sup> · b<sup>n</sup> = (a · b)<sup>n</sup>.",
    "veri": "",
    "sonuc": "2<sup>−3+7</sup> = 2<sup>4</sup> ✓. (4<sup>−1</sup>)<sup>−2</sup> = 4<sup>2</sup> ✓. 6<sup>2−5</sup> = 6<sup>−3</sup>; 6<sup>3</sup> yazılması yanlıştır. 3<sup>−4</sup> · 5<sup>−4</sup> = 15<sup>−4</sup> ✓.",
    "celdiriciler": {
-    "A": "Negatif üslü toplamada işareti karıştıran öğrenci 1. satırı yanlış sanır.",
-    "B": "Negatif üslerin çarpımını negatif sanan öğrenci 4<sup>−2</sup> bulur ve bunu seçer.",
-    "D": "Ortak üslü çarpma kuralını bilmeyen öğrenci bunu seçer."
+    "A": "−3 + 7'yi −10 ya da 10 bulur, 2<sup>4</sup>'ü yanlış sayar.",
+    "B": "(−1) · (−2) çarpımını −2 bulur, 4<sup>−2</sup> bekler.",
+    "C": "3<sup>−4</sup> · 5<sup>−4</sup>'te üsleri de toplayıp 15<sup>−8</sup> bekler."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G79.png",
    "cizim": {
     "tur": "tablo",
@@ -3060,7 +3081,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 89,
@@ -3082,12 +3104,12 @@
    "veri": "",
    "sonuc": "2<sup>3</sup> · 4<sup>2</sup> · 8 = 2<sup>3</sup> · 2<sup>4</sup> · 2<sup>3</sup> = 2<sup>10</sup>. 4<sup>5</sup> = 2<sup>10</sup> ✓, 32<sup>2</sup> = 2<sup>10</sup> ✓, 8<sup>4</sup> = 2<sup>12</sup> ✗.",
    "celdiriciler": {
-    "A": "Hacmi 2'nin kuvveti olarak yazmayı kontrol etmeyen öğrenci bunu seçer.",
-    "B": "4<sup>5</sup>'i 2<sup>7</sup> sanan öğrenci bunu seçer.",
-    "C": "32<sup>2</sup>'de üsleri toplayıp 2<sup>7</sup> bulan öğrenci bunu seçer."
+    "A": "4<sup>2</sup>'yi 2<sup>2</sup> sanıp hacmi 2<sup>8</sup> bulur.",
+    "B": "4<sup>5</sup>'te üsleri toplayıp 2<sup>7</sup> bulur.",
+    "C": "32<sup>2</sup>'de üsleri toplayıp 2<sup>7</sup> bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G80.png",
    "cizim": {
     "tur": "şema",
@@ -3095,7 +3117,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 90,
@@ -3107,23 +3130,24 @@
    "kok_tipi": "olumsuz",
    "kok": "Matematik öğretmeni Selma Hanım, tahtaya üslü ifadelerle ilgili dört eşitlik yazmış ve bunlardan birinin yanlış olduğunu söylemiştir.\n\nTahtadaki eşitliklerden hangisi <u>yanlıştır</u>?",
    "secenekler": [
-    "2<sup>5</sup> · 2<sup>−5</sup> = 1",
-    "(5<sup>−1</sup>)<sup>−2</sup> = 25",
     "3<sup>2</sup> + 3<sup>2</sup> = 3<sup>4</sup>",
+    "(5<sup>−1</sup>)<sup>−2</sup> = 25",
+    "2<sup>5</sup> · 2<sup>−5</sup> = 1",
     "10<sup>4</sup> ÷ 10<sup>6</sup> = 0,01"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "Toplamada üs kuralları uygulanmaz.",
    "veri": "",
    "sonuc": "3<sup>2</sup> + 3<sup>2</sup> = 18; 3<sup>4</sup> = 81'dir.",
    "celdiriciler": {
-    "A": "2<sup>0</sup> = 1'dir.",
-    "B": "(5<sup>−1</sup>)<sup>−2</sup> = 5<sup>2</sup> = 25'tir.",
-    "D": "10<sup>−2</sup> = 0,01'dir."
+    "B": "(−1) · (−2)'yi −2 alıp 1/25 bekler.",
+    "C": "2<sup>0</sup>'ı 0 sanır; 2<sup>5</sup> · 2<sup>−5</sup> = 2<sup>0</sup> = 1'dir.",
+    "D": "10<sup>4</sup> ÷ 10<sup>6</sup>'yı 10<sup>2</sup> = 100 bulur; üs 4 − 6 = −2'dir."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 91,
@@ -3171,21 +3195,21 @@
    "kok": "Kübra dört ifadeyi 3 tabanında yazıp üslerini sütun grafiğinde göstermiştir. Öğretmeni, grafikteki sütunlardan yalnız birinin hatalı olduğunu söylemiştir.\n\nHatalı sütun düzeltildiğinde sütunların gösterdiği değerlerin toplamı kaç olur?",
    "secenekler": [
     "11",
-    "18",
     "19",
-    "21"
+    "21",
+    "22"
    ],
-   "cevap": "C",
+   "cevap": "B",
    "ilke": "9<sup>3</sup> = 3<sup>6</sup>, 27<sup>2</sup> = 3<sup>6</sup>, 81 · 3<sup>−1</sup> = 3<sup>4−1</sup>, (3<sup>−2</sup>)<sup>−2</sup> = 3<sup>4</sup>.",
    "veri": "",
    "sonuc": "Doğru üsler 6, 6, 3, 4. Hatalı sütun 81 · 3<sup>−1</sup> (5 çizilmiş, 3 olmalı). Toplam 6 + 6 + 3 + 4 = 19.",
    "celdiriciler": {
-    "A": "(3<sup>−2</sup>)<sup>−2</sup> sütununu −4 sanan öğrenci 6 + 6 + 3 − 4 = 11 bulur.",
-    "B": "9<sup>3</sup>'ü 3<sup>5</sup> sanıp hatalı sütunu düzelten öğrenci 5 + 6 + 3 + 4 = 18 bulur.",
-    "D": "Hiçbir sütunu düzeltmeyen öğrenci 6 + 6 + 5 + 4 = 21 bulur."
+    "A": "(3<sup>−2</sup>)<sup>−2</sup> sütununu −4 alır: 6 + 6 + 3 − 4 = 11.",
+    "C": "Hiçbir sütunu düzeltmez: 6 + 6 + 5 + 4 = 21.",
+    "D": "9<sup>3</sup>'ü 3<sup>9</sup> sanıp o sütunu da değiştirir: 9 + 6 + 3 + 4 = 22."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G82.png",
    "cizim": {
     "tur": "grafik",
@@ -3193,7 +3217,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 93,
@@ -3323,31 +3348,34 @@
   },
   {
    "no": 97,
-   "mantik": "K5",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K4",
+   "kurgu": "KG6",
    "kalip": "",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir kart oyununda iki kartta a = 3<sup>5</sup> ve b = 3<sup>3</sup> yazılıdır. Oyunda önce kartların çarpımı, sonra a'nın b'ye bölümü hesaplanıyor.\n\nÇarpım ve bölüm sırasıyla hangi seçenekte verilmiştir?",
-   "secenekler": [
-    "3<sup>8</sup> ve 3<sup>2</sup>",
-    "3<sup>15</sup> ve 3<sup>2</sup>",
-    "3<sup>8</sup> ve 1<sup>2</sup>",
-    "9<sup>8</sup> ve 3<sup>2</sup>"
-   ],
-   "cevap": "A",
-   "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
+   "uyaran": "metin",
+   "kok": "Bir kart oyununda iki kartta a ve b sayıları yazılıdır; ikisi de 3'ün kuvvetidir. a · b = 3<sup>8</sup> ve a ÷ b = 3<sup>2</sup>'dir.\n\na kaçtır?",
+   "ilke": "Çarpmada üsler toplanır, bölmede çıkarılır.",
    "veri": "",
-   "sonuc": "3<sup>5+3</sup> = 3<sup>8</sup>; 3<sup>5−3</sup> = 3<sup>2</sup>.",
+   "sonuc": "a = 3<sup>m</sup>, b = 3<sup>n</sup> olsun. m + n = 8 ve m − n = 2 ise m = 5, n = 3'tür. Sağlama: 3<sup>5</sup> · 3<sup>3</sup> = 3<sup>8</sup> ve 3<sup>5</sup> ÷ 3<sup>3</sup> = 3<sup>2</sup>. a = 3<sup>5</sup>.",
+   "secenekler": [
+    "3<sup>3</sup>",
+    "3<sup>4</sup>",
+    "3<sup>5</sup>",
+    "3<sup>6</sup>"
+   ],
+   "cevap": "C",
    "celdiriciler": {
-    "B": "Çarpmada üsleri çarpan öğrenci 3<sup>15</sup> yazar.",
-    "C": "Bölmede tabanları da bölen öğrenci 1<sup>2</sup> yazar.",
-    "D": "Çarpmada tabanları da çarpan öğrenci 9<sup>8</sup> yazar."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "A": "Bulduğu üslerden küçüğünü, b = 3<sup>3</sup>'ü yazar.",
+    "B": "8 ÷ 2 işlemini yapıp üssü 4 bulur.",
+    "D": "8 − 2 işlemini yapıp üssü 6 bulur."
+   }
   },
   {
    "no": 98,
@@ -3386,55 +3414,42 @@
   },
   {
    "no": 99,
-   "mantik": "K6",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Kural kartları etkinliğinde sol sütundaki işlemler, sağ sütundaki kurallarla eşleştirilecektir (a ≠ 0, b ≠ 0).\n\nDoğru eşleştirme hangisidir?",
-   "secenekler": [
-    "I-b, II-c, III-d, IV-a",
-    "I-d, II-b, III-c, IV-a",
-    "I-d, II-c, III-a, IV-b",
-    "I-d, II-c, III-b, IV-a"
-   ],
-   "cevap": "D",
-   "ilke": "Çarpmada üsler toplanır, bölmede çıkarılır, kuvvetin kuvvetinde çarpılır; eşit üslerde tabanlar çarpılır.",
-   "veri": "",
-   "sonuc": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup> (d). a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup> (c). (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup> (b). a<sup>n</sup> · b<sup>n</sup> = (a · b)<sup>n</sup> (a).",
-   "celdiriciler": {
-    "A": "Çarpma ile kuvvetin kuvvetini karıştıran öğrenci bunu seçer.",
-    "B": "Bölme ile kuvvetin kuvvetini karıştıran öğrenci bunu seçer.",
-    "C": "Kuvvetin kuvveti ile eşit üslü çarpımı karıştıran öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "tablo": {
-    "baslik": [
-     "İşlem",
-     "Kural"
-    ],
-    "satirlar": [
-     [
-      "I. a<sup>m</sup> · a<sup>n</sup>",
-      "a. (a · b)<sup>n</sup>"
-     ],
-     [
-      "II. a<sup>m</sup> ÷ a<sup>n</sup>",
-      "b. a<sup>m·n</sup>"
-     ],
-     [
-      "III. (a<sup>m</sup>)<sup>n</sup>",
-      "c. a<sup>m−n</sup>"
-     ],
-     [
-      "IV. a<sup>n</sup> · b<sup>n</sup>",
-      "d. a<sup>m+n</sup>"
-     ]
-    ]
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K6",
+   "kurgu": "KG12",
+   "kalip": "görselli",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "tablo",
+   "kok": "Tablodaki eşitliklerde ■ yerine +, −, · ya da ÷ işaretlerinden biri gelecektir.\n\nI, II ve III. satırlardaki işaretler sırasıyla hangisidir?",
+   "ilke": "Üsler eşitse tabanlar, tabanlar eşitse üsler üzerinden işlem yapılır.",
+   "veri": "",
+   "sonuc": "I: 6<sup>4</sup> ÷ 2<sup>4</sup> = (6 ÷ 2)<sup>4</sup> = 3<sup>4</sup>. II: 3<sup>2</sup> · 3<sup>2</sup> = 3<sup>4</sup>. III: 5<sup>3</sup> ÷ 5<sup>3</sup> = 5<sup>0</sup> = 1. İşaretler ÷, ·, ÷ olur.",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/099_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/099_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "secenekler": [
+    "÷, ·, ÷",
+    "÷, ·, −",
+    "·, ·, ÷",
+    "÷, +, ÷"
+   ],
+   "cevap": "A",
+   "celdiriciler": {
+    "B": "III. satırda eşit sayıların farkını 1 sanır; 5<sup>3</sup> − 5<sup>3</sup> = 0'dır.",
+    "C": "I. satırda çarpma yazar; 6<sup>4</sup> · 2<sup>4</sup> = 12<sup>4</sup>'tür.",
+    "D": "II. satırda toplamada üsleri toplar; 3<sup>2</sup> + 3<sup>2</sup> = 18'dir."
+   }
   },
   {
    "no": 100,
@@ -3456,12 +3471,12 @@
    "veri": "",
    "sonuc": "P = 2<sup>−3</sup> = 1/8. R = 4<sup>0</sup> · 2<sup>4</sup> = 1 · 16 = 16. S = 8<sup>2</sup> ÷ 4<sup>3</sup> = 2<sup>6</sup> ÷ 2<sup>6</sup> = 1. Açılmayan kilit 8.",
    "celdiriciler": {
-    "A": "P'nin değerini 8 sanan öğrenci 1/8 kilidini kapalı bulur.",
+    "A": "2<sup>−3</sup>'ü 8 sanıp P'yle 8 kilidini açar, 1/8 kapalı kalır.",
     "B": "S'yi 2<sup>6</sup> ÷ 2<sup>5</sup> = 2 sanan öğrenci 1 kilidini kapalı bulur.",
-    "D": "4<sup>0</sup>'ı 0 sanan öğrenci R'yi 0 bulur ve 16 kilidini kapalı sanır."
+    "D": "4<sup>0</sup>'ı 0 sanıp R'yi 0 bulur; 16 kilidini açamaz."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G86.png",
    "cizim": {
     "tur": "şema",
@@ -3469,59 +3484,39 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 101,
-   "mantik": "K6",
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG7",
    "kalip": "",
    "zorluk": "zor",
-   "uyaran": "tablo",
-   "baglam": true,
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Negatif üslü işlemlerle çalışan Aras, sol sütundaki işlemleri sağ sütundaki sonuçlarla eşleştiriyor.\n\nAras'ın yapması gereken doğru eşleştirme hangisidir?",
-   "secenekler": [
-    "I-b, II-c, III-a, IV-d",
-    "I-c, II-b, III-a, IV-d",
-    "I-b, II-a, III-c, IV-d",
-    "I-d, II-c, III-a, IV-b"
-   ],
-   "cevap": "A",
-   "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>; (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>; a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
+   "uyaran": "metin",
+   "kok": "x = 2<sup>−2</sup> olmak üzere x<sup>3</sup> ÷ x<sup>5</sup> işlemi yapılıyor.\n\nSonuç kaçtır?",
+   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup> ve (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>'dir.",
    "veri": "",
-   "sonuc": "2<sup>−2</sup> = 1/4 (b). 2<sup>1</sup> = 2 (c). 2<sup>0</sup> = 1 (a). 2<sup>−3</sup> = 1/8 (d).",
+   "sonuc": "x<sup>3</sup> ÷ x<sup>5</sup> = x<sup>3−5</sup> = x<sup>−2</sup>'dir. x = 2<sup>−2</sup> olduğundan (2<sup>−2</sup>)<sup>−2</sup> = 2<sup>4</sup> = 16.",
+   "secenekler": [
+    "1/16",
+    "1/4",
+    "4",
+    "16"
+   ],
+   "cevap": "D",
    "celdiriciler": {
-    "B": "(2<sup>−1</sup>)<sup>−1</sup> ile 2<sup>−1</sup> · 2<sup>−1</sup>'i karıştıran öğrenci bunu seçer.",
-    "C": "Bölme ile kuvvetin kuvvetini karıştıran öğrenci bunu seçer.",
-    "D": "2<sup>−1</sup> · 2<sup>−1</sup> ile 2<sup>1</sup> ÷ 2<sup>4</sup>'ü karıştıran öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "tablo": {
-    "baslik": [
-     "İşlem",
-     "Sonuç"
-    ],
-    "satirlar": [
-     [
-      "I. 2<sup>−1</sup> · 2<sup>−1</sup>",
-      "a. 1"
-     ],
-     [
-      "II. (2<sup>−1</sup>)<sup>−1</sup>",
-      "b. 1/4"
-     ],
-     [
-      "III. 2<sup>−1</sup> ÷ 2<sup>−1</sup>",
-      "c. 2"
-     ],
-     [
-      "IV. 2<sup>1</sup> ÷ 2<sup>4</sup>",
-      "d. 1/8"
-     ]
-    ]
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "A": "Üsleri ters sırada çıkarır: x<sup>2</sup> = 2<sup>−4</sup> = 1/16.",
+    "B": "x<sup>3</sup> ÷ x<sup>5</sup>'i x sanıp 2<sup>−2</sup> = 1/4 yazar.",
+    "C": "x<sup>−2</sup>'nin üssü ile x'in üssünü toplar gibi yapıp 2<sup>2</sup> = 4 bulur."
+   }
   },
   {
    "no": 102,
@@ -3543,12 +3538,12 @@
    "veri": "",
    "sonuc": "P = 5<sup>2</sup> · 5 = 125, R = 25 + 5 = 30, S = (5<sup>2</sup>)<sup>2</sup> = 625, T = 5<sup>2</sup> ÷ 5 = 5. Sıra: 5 < 30 < 125 < 625.",
    "celdiriciler": {
-    "A": "R'yi P'den büyük sanan öğrenci bunu seçer.",
-    "C": "T'yi R'den büyük sanan öğrenci bunu seçer.",
-    "D": "S'yi P'den küçük sanan öğrenci bunu seçer."
+    "A": "25 · 5'i 25 + 5'ten küçük sanır; 125 ile 30'u yer değiştirir.",
+    "C": "5<sup>2</sup> ÷ 5'te bölmeyi 25 · 5 gibi büyük sanıp T'yi R'nin önüne geçirir.",
+    "D": "(5<sup>2</sup>)<sup>2</sup>'yi 5<sup>2</sup> · 2 = 50 hesaplar, 125'ten küçük bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G87.png",
    "cizim": {
     "tur": "şema",
@@ -3556,63 +3551,70 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 103,
+   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
    "mantik": "K7",
+   "kurgu": "KG10",
    "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir kesir yarışmasında x = 2<sup>−3</sup>, y = 4<sup>−1</sup>, z = 8<sup>−1</sup> · 2<sup>2</sup> ve t = (1/2)<sup>−1</sup> sayıları verilmiştir.\n\nBu sayıların küçükten büyüğe doğru sıralanışı hangisidir?",
+   "uyaran": "metin",
+   "kok": "k negatif bir tam sayıdır.\n\n2<sup>k</sup>, 4<sup>k</sup>, 2<sup>0</sup> ve 2<sup>−k</sup> sayılarının küçükten büyüğe sıralanışı hangisidir?",
+   "ilke": "Üs negatifken büyük tabanlı ifadenin değeri daha küçüktür.",
+   "veri": "",
+   "sonuc": "k = −1 denenir: 4<sup>−1</sup> = 1/4, 2<sup>−1</sup> = 1/2, 2<sup>0</sup> = 1, 2<sup>1</sup> = 2. k ne kadar küçülürse küçülsün 4<sup>k</sup> = 2<sup>2k</sup> < 2<sup>k</sup> < 1 < 2<sup>−k</sup> kalır.",
    "secenekler": [
-    "t < z < y < x",
-    "x < z < y < t",
-    "x < y < z < t",
-    "y < x < z < t"
+    "2<sup>0</sup> < 2<sup>−k</sup> < 2<sup>k</sup> < 4<sup>k</sup>",
+    "2<sup>−k</sup> < 2<sup>0</sup> < 2<sup>k</sup> < 4<sup>k</sup>",
+    "4<sup>k</sup> < 2<sup>k</sup> < 2<sup>0</sup> < 2<sup>−k</sup>",
+    "2<sup>k</sup> < 4<sup>k</sup> < 2<sup>0</sup> < 2<sup>−k</sup>"
    ],
    "cevap": "C",
-   "ilke": "Bütün ifadeler 2'nin kuvveti olarak yazılır.",
-   "veri": "",
-   "sonuc": "x = 1/8, y = 1/4, z = 2<sup>−3+2</sup> = 1/2, t = 2.",
    "celdiriciler": {
-    "A": "Negatif üslü sayıları negatif sanan öğrenci sırayı ters kurar.",
-    "B": "z'yi 2<sup>−5</sup> sanan öğrenci bunu seçer.",
-    "D": "4<sup>−1</sup>'i 1/8'den küçük sanan öğrenci bunu seçer."
-   },
-   "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+    "A": "2<sup>0</sup>'ı 0 sanıp en başa koyar, ötekileri de k pozitifmiş gibi sıralar.",
+    "B": "−k'nin negatif olduğunu düşünür; k = −1 için 2<sup>−k</sup> = 2'dir.",
+    "D": "Tabanı büyük olanı her zaman büyük sanır; k = −1 için 1/4 < 1/2'dir."
+   }
   },
   {
    "no": 104,
-   "mantik": "K7",
-   "kalip": "",
-   "zorluk": "zor",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Üç sunucunun bellek kapasiteleri bayt cinsinden A = 2<sup>40</sup>, B = 4<sup>19</sup> ve C = 8<sup>13</sup> olarak verilmiştir.\n\nSunucular kapasitelerine göre küçükten büyüğe nasıl sıralanır?",
-   "secenekler": [
-    "C < B < A",
-    "A < B < C",
-    "A < C < B",
-    "B < C < A"
-   ],
-   "cevap": "D",
-   "ilke": "Bütün ifadeler 2 tabanında yazılıp üsler karşılaştırılır.",
-   "veri": "",
-   "sonuc": "B = 2<sup>38</sup>, C = 2<sup>39</sup>, A = 2<sup>40</sup>.",
-   "celdiriciler": {
-    "A": "Yalnız üslere bakan öğrenci bunu seçer.",
-    "B": "Yalnız tabanlara bakan öğrenci bunu seçer.",
-    "C": "Üs büyüdükçe değerin küçüldüğünü sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG13",
+   "kalip": "",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "n bir doğal sayı olmak üzere 8<sup>n</sup> biçimindeki sayılar yazılıyor.\n\nBu sayılardan kaç tanesi 1000 ile 100 000 arasındadır?",
+   "ilke": "8<sup>n</sup> = 2<sup>3·n</sup> olduğundan her adımda değer 8 katına çıkar.",
+   "veri": "",
+   "sonuc": "8<sup>3</sup> = 512, 8<sup>4</sup> = 4096, 8<sup>5</sup> = 32 768, 8<sup>6</sup> = 262 144'tür. 1000 ile 100 000 arasında 8<sup>4</sup> ve 8<sup>5</sup> vardır: 2 sayı.",
+   "secenekler": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "8<sup>4</sup> = 4096'yı bulur, 8<sup>5</sup> = 32 768'i denemez.",
+    "C": "8<sup>3</sup> = 512'yi de sayar; 512, 1000'den küçüktür.",
+    "D": "512 ile 262 144'ü de sayar; aralığın iki ucunu denetlemez."
+   }
   },
   {
    "no": 105,
@@ -3651,38 +3653,34 @@
   },
   {
    "no": 106,
-   "mantik": "K8",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Uydu fotoğrafları gönderen bir araştırma ekibinin telefon tarifesi bilgileri aşağıdadır.\n\nEkip bu kota ile en çok kaç fotoğraf gönderebilir?",
-   "secenekler": [
-    "7",
-    "64",
-    "128",
-    "256"
-   ],
-   "cevap": "C",
-   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>'dir.",
-   "veri": "",
-   "sonuc": "2<sup>30</sup> ÷ 2<sup>23</sup> = 2<sup>7</sup> = 128.",
-   "celdiriciler": {
-    "A": "Üslerin farkını sonuç sanan öğrenci 7 bulur.",
-    "B": "2<sup>6</sup> hesaplayan öğrenci 64 bulur.",
-    "D": "2<sup>8</sup> hesaplayan öğrenci 256 bulur."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "belge": {
-    "baslik": "Tarife bilgisi",
-    "satirlar": [
-     "Aylık veri kotası: 2<sup>30</sup> bayt",
-     "Bir uydu fotoğrafının boyutu: 2<sup>23</sup> bayt"
-    ]
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K8",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "kolay",
+   "baglam": true,
+   "baglam_alani": "satranç turnuvası",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Eleme usulü bir satranç turnuvasına 2<sup>7</sup> oyuncu katılıyor. Her turda oyuncuların yarısı eleniyor.\n\nKaç tur sonra turnuvada 8 oyuncu kalır?",
+   "ilke": "Yarıya inmek 2'ye bölmektir; her turda üs 1 azalır.",
+   "veri": "",
+   "sonuc": "8 = 2<sup>3</sup>'tür. 2<sup>7</sup>'den 2<sup>3</sup>'e inmek için üs 7 − 3 = 4 azalmalıdır: 4 tur.",
+   "secenekler": [
+    "3",
+    "4",
+    "5",
+    "16"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "8 = 2<sup>3</sup>'teki üssü tur sayısı sanır.",
+    "C": "2<sup>7</sup>'den 2<sup>2</sup>'ye inene kadar sayar; 2<sup>2</sup> = 4 oyuncudur.",
+    "D": "Elenme oranını, 2<sup>7</sup> ÷ 2<sup>3</sup> = 16'yı tur sayısı sanır."
+   }
   },
   {
    "no": 107,
@@ -3756,66 +3754,65 @@
   },
   {
    "no": 109,
-   "mantik": "K9",
-   "kalip": "",
-   "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Bir bilgi yarışmasında doğru ifadeler için D, yanlış ifadeler için Y yazılarak cevap anahtarı oluşturulur (a ≠ 0). Yarışmadaki ifadeler sırasıyla a<sup>0</sup> = 1, (a<sup>2</sup>)<sup>3</sup> = a<sup>5</sup>, a<sup>−1</sup> · a = 1 ve a<sup>3</sup> + a<sup>3</sup> = a<sup>6</sup>'dır.\n\nDoğru cevap anahtarı hangisidir?",
-   "secenekler": [
-    "D Y D Y",
-    "D D D Y",
-    "D Y Y Y",
-    "Y Y D Y"
-   ],
-   "cevap": "A",
-   "ilke": "Kuvvetin kuvvetinde üsler çarpılır; toplamada üsler toplanmaz.",
-   "veri": "",
-   "sonuc": "a<sup>0</sup> = 1 (D). a<sup>6</sup> (Y). a<sup>0</sup> = 1 (D). 2a<sup>3</sup> (Y).",
-   "celdiriciler": {
-    "B": "Kuvvetin kuvvetinde üsleri toplayan öğrenci bunu seçer.",
-    "C": "a<sup>−1</sup> · a'yı 0 sanan öğrenci bunu seçer.",
-    "D": "a<sup>0</sup>'ı 0 sanan öğrenci bunu seçer."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K12",
+   "kurgu": "KG12",
+   "kalip": "",
+   "zorluk": "zor",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "x ve y tam sayıları için x ★ y = 2<sup>x</sup> · 4<sup>y</sup> işlemi tanımlanıyor. Örneğin 1 ★ 2 = 2<sup>1</sup> · 4<sup>2</sup> = 32'dir.\n\n5 ★ k = 2 ise k kaçtır?",
+   "ilke": "4<sup>y</sup> = 2<sup>2·y</sup> olduğundan işlem tek tabanda yazılabilir.",
+   "veri": "",
+   "sonuc": "2<sup>5</sup> · 4<sup>k</sup> = 2<sup>5</sup> · 2<sup>2·k</sup> = 2<sup>5+2·k</sup>'dır. Sonuç 2 = 2<sup>1</sup> olduğundan 5 + 2 · k = 1, k = −2'dir. Sağlama: 32 · 1/16 = 2.",
+   "secenekler": [
+    "−4",
+    "−2",
+    "−1",
+    "2"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "4<sup>k</sup>'yı 2<sup>k</sup> gibi düşünür: 5 + k = 1.",
+    "C": "5 + 4 · k = 1 yazar; 4 tabanını üsle çarpar.",
+    "D": "5 − 1 = 4'ü 2'ye böler, azalma olduğunu gösteren eksiyi yazmaz."
+   }
   },
   {
    "no": 110,
-   "mantik": "K10",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Sinan, üslü ifadelerin kurallarını özetlemek için bir tablo hazırlamış ve satırlardan birinde hem kuralı hem örneği yanlış yazmıştır.\n\nHatalı satır düzeltildiğinde örnek sütununa ne yazılmalıdır?",
-   "secenekler": [
-    "3<sup>8</sup> ÷ 3<sup>2</sup> = 3<sup>4</sup>",
-    "3<sup>8</sup> ÷ 3<sup>2</sup> = 3<sup>6</sup>",
-    "3<sup>8</sup> ÷ 3<sup>2</sup> = 1<sup>6</sup>",
-    "3<sup>8</sup> ÷ 3<sup>2</sup> = 3<sup>10</sup>"
-   ],
-   "cevap": "B",
-   "ilke": "a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup>.",
-   "veri": "",
-   "sonuc": "Hatalı satır bölme kuralıdır (üsler bölünmüş). Doğrusu 3<sup>8</sup> ÷ 3<sup>2</sup> = 3<sup>8−2</sup> = 3<sup>6</sup>.",
-   "celdiriciler": {
-    "A": "Sinan'ın satırını doğru sanan öğrenci bunu seçer.",
-    "C": "Tabanları da bölen öğrenci 1<sup>6</sup> yazar.",
-    "D": "Bölmede üsleri toplayan öğrenci 3<sup>10</sup> yazar."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G91.png",
-   "cizim": {
-    "tur": "tablo",
-    "tarif": "M8122_G91",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K2",
+   "kurgu": "KG7",
+   "kalip": "",
+   "zorluk": "orta",
+   "baglam": false,
+   "baglam_alani": "",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "12<sup>3</sup> sayısı 2<sup>a</sup> · 3<sup>b</sup> biçiminde yazılıyor.\n\na + b kaçtır?",
+   "ilke": "(a · b)<sup>n</sup> = a<sup>n</sup> · b<sup>n</sup> ve (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>'dir.",
+   "veri": "",
+   "sonuc": "12 = 2<sup>2</sup> · 3'tür. 12<sup>3</sup> = (2<sup>2</sup>)<sup>3</sup> · 3<sup>3</sup> = 2<sup>6</sup> · 3<sup>3</sup> olur. a + b = 6 + 3 = 9.",
+   "secenekler": [
+    "6",
+    "8",
+    "9",
+    "12"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "12'yi 4 · 3 yazar ve iki üssü de 3 alır: 3 + 3 = 6.",
+    "B": "(2<sup>2</sup>)<sup>3</sup>'te üsleri toplar: 5 + 3 = 8.",
+    "D": "3'ün üssünü de 2 · 3 = 6 alır: 6 + 6 = 12."
+   }
   },
   {
    "no": 111,
@@ -3854,31 +3851,34 @@
   },
   {
    "no": 112,
-   "mantik": "K10",
-   "kalip": "uzun şıklı",
-   "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Ece, ödevinde 2<sup>−3</sup> · 2<sup>5</sup> = 2<sup>−15</sup> yazmış; öğretmeni bu satırı kırmızıyla işaretlemiştir.\n\nEce'nin hatasıyla ilgili aşağıdakilerden hangisi doğrudur?",
-   "secenekler": [
-    "Üsleri toplamıştır; üsler çarpılmalıdır.",
-    "Sonuç doğrudur.",
-    "Üsleri çıkarmalıydı; sonuç 2<sup>−8</sup> olmalıdır.",
-    "Üsleri çarpmıştır; üsler toplanmalı, sonuç 2<sup>2</sup> olmalıdır."
-   ],
-   "cevap": "D",
-   "ilke": "a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>'dir.",
-   "veri": "",
-   "sonuc": "−3 + 5 = 2 → 2<sup>2</sup>.",
-   "celdiriciler": {
-    "A": "Çarpımda üsler çarpılmaz.",
-    "B": "Ece toplama yapmamış, çarpmıştır.",
-    "C": "Çarpımda üsler çıkarılmaz."
-   },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "yenile",
+   "mantik": "K12",
+   "kurgu": "KG8",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "hesap makinesi",
+   "kok_tipi": "olumlu",
+   "uyaran": "metin",
+   "kok": "Bir hesap makinesinde \"×10\" ve \"÷100\" tuşları vardır. Ece ekranda 10<sup>5</sup> varken bu tuşlara toplam 8 kez basmış, bunların 3'ünde ×10 tuşunu kullanmıştır.\n\nEkranda son olarak hangi sayı görünür?",
+   "ilke": "10 ile çarpmak üssü 1 artırır, 100'e bölmek 2 azaltır.",
+   "veri": "",
+   "sonuc": "×10 tuşuna 3, ÷100 tuşuna 8 − 3 = 5 kez basılır. Üs 5 + 3 − 2 · 5 = −2 olur; ekranda 10<sup>−2</sup> görünür.",
+   "secenekler": [
+    "10<sup>−7</sup>",
+    "10<sup>−2</sup>",
+    "10<sup>−13</sup>",
+    "10<sup>3</sup>"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "×10 ile kazanılan 3'ü de bir kez daha çıkarır, 5 + 3 − 15 yazar.",
+    "C": "×10 tuşlarını da ÷ gibi sayar: 5 − 3 − 15 = −13.",
+    "D": "÷100 tuşunun üssü 1 azalttığını sanır: 5 + 3 − 5 = 3."
+   }
   },
   {
    "no": 113,
@@ -3900,12 +3900,12 @@
    "veri": "",
    "sonuc": "7 numaralı çıkışın yolu: 2<sup>−3</sup> = −8 (Y), 5<sup>2</sup> · 5<sup>−2</sup> = 1 (Y), 4<sup>5</sup> = 2<sup>9</sup> (D). 2<sup>−3</sup> = 1/8 olduğundan Y doğru. 5<sup>0</sup> = 1 olduğundan ifade doğrudur; Y yanlış. 4<sup>5</sup> = 2<sup>10</sup> olduğundan ifade yanlıştır; D yanlış. 2 yanlış değerlendirme.",
    "celdiriciler": {
-    "A": "Yoldaki ifadeleri kontrol etmeden çıkışı doğru sanan öğrenci 0 der.",
-    "B": "4<sup>5</sup> = 2<sup>9</sup> ifadesini doğru sanan öğrenci 1 der.",
-    "D": "2<sup>−3</sup> = −8 ifadesini doğru sanan öğrenci 3 der."
+    "A": "Çağla'nın çıkışını doğru kabul eder, yoldaki ifadeleri hesaplamaz.",
+    "B": "4<sup>5</sup>'i 2<sup>9</sup> sanır; 4<sup>5</sup> = (2<sup>2</sup>)<sup>5</sup> = 2<sup>10</sup>'dur.",
+    "D": "2<sup>−3</sup> = −8 ifadesini doğru sanıp ilk Y'yi de yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.2/M8122_G93.png",
    "cizim": {
     "tur": "şema",
@@ -3913,7 +3913,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 114,
@@ -3961,23 +3962,24 @@
    "kok_tipi": "olumlu",
    "kok": "Nehir ile Oğuz, kuvvetin kuvveti ve negatif taban konusunda tartışıyor.\nNehir: \"(2<sup>3</sup>)<sup>2</sup> ile 2<sup>3<sup>2</sup></sup> aynı sayıdır.\"\nOğuz: \"(−3)<sup>2</sup> · (−3)<sup>2</sup> = 3<sup>4</sup>'tür.\"\n\nNehir ile Oğuz'un söyledikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "Yalnız Nehir haklıdır.",
-    "İkisi de haklıdır.",
-    "Yalnız Oğuz haklıdır.",
-    "İkisi de haksızdır."
+    "Yalnız Nehir doğru söylemiştir.",
+    "İkisinin söylediği de doğrudur.",
+    "Yalnız Oğuz doğru söylemiştir.",
+    "İkisinin söylediği de yanlıştır."
    ],
    "cevap": "C",
    "ilke": "(a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup>; a<sup>m<sup>n</sup></sup>'de önce üssün kuvveti alınır.",
    "veri": "",
    "sonuc": "(2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup>, 2<sup>3<sup>2</sup></sup> = 2<sup>9</sup> (Nehir ✗). (−3)<sup>4</sup> = 81 = 3<sup>4</sup> (Oğuz ✓).",
    "celdiriciler": {
-    "A": "Nehir haksızdır; 2<sup>6</sup> ≠ 2<sup>9</sup>.",
-    "B": "Nehir'in iki ifadesi farklıdır.",
-    "D": "Oğuz haklıdır; çift kuvvet pozitiftir."
+    "A": "Üssün kuvvetini de (2<sup>3</sup>)<sup>2</sup> gibi hesaplar; (−3)<sup>2</sup> · (−3)<sup>2</sup>'yi −81 sanır.",
+    "B": "Kule biçimindeki üste önce 3<sup>2</sup> = 9'un alındığını bilmez.",
+    "D": "Negatif tabanın çift kuvvetini de negatif sayar."
    },
    "ogrenme_ciktisi": "M.8.1.2.2 Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur.",
-   "surum": 2,
-   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak"
+   "surum": 3,
+   "kaynak": "Program M.8.1.2.2 · Üslü ifadelerle ilgili temel kuralları anlar, birbirine denk ifadeler oluşturur. — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }
