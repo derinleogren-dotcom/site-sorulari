@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Ortaokul etkinlik dizgisi: <KOD>_E?.py (sözlük E) -> <KOD>_E?_ogrenci.pdf + _ogretmen.pdf + .json
 Kullanım: python3 _kod/etkinlik.py F.8.3.1.1_E4.py [...]
+E["istem"] = {görsel adı: İngilizce istem}; görsel gorseller/<ad>.jpg|png olarak gelince kendiliğinden yerleşir.
+Kurallar denetle() içinde; "HATA" kalmadan etkinlik bitmiş sayılmaz.
 Sayfalar elle bölünür; taşma bulunursa çıkış kodu 1 olur. Yazı alanları sayfada kalan boşluğu paylaşır."""
 import base64, json, re, runpy, subprocess, sys, tempfile
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
-FONT = Path("/tmp/ad/fonts")
+FONT = Path(__file__).resolve().parent / "fonts"
 C, CD, CL = "#15936b", "#0b5e44", "#e6f5ef"
 CSS = """
 @page{size:A4;margin:0}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -111,6 +113,32 @@ def sayfalar(E, og):
         s.append(f'<div class="s"><div class="bant"><div class="d"><small>{E["sinif"]}. SINIF</small>ÖĞRETMEN SAYFASI</div><div class="b"><span>{E["kod"]} · {E["tur"]}</span><b>{E["baslik"]}</b></div></div><div class="ku"><div><b>{E["kod"]}</b> {E["kazanim"]}</div></div><div class="og">{o}</div>')
     return "".join(x + f'<div class="sn"><b>{i + 1}</b></div></div>' for i, x in enumerate(s))
 
+EMIR = re.compile(r"\b\w+(?:ınız|iniz|unuz|ünüz)\b(?=[ .,;:!?)]|$)")
+def denetle(p, E):
+    h, b = [], [x for s in E["sayfalar"] for y in s for x in (y["b"] if y["t"] == "iki" else [y])]
+    g = [x for x in b if x["t"] == "gorev"]; es = p.stem.split("_E")[1][0]
+    d = [x for x in KOK.parent.glob(f"*_sinif/{E['kod']}_*/site.json")]
+    if not d: h.append("kazanım klasörü yok")
+    elif json.load(open(d[0]))["ad"] != E["kazanim"]: h.append("kazanım metni havuzdakiyle aynı değil")
+    if [x["no"] for x in g] != list(range(1, len(g) + 1)): h.append("görev numaraları sıralı değil")
+    if len(g) < (3 if es in "13" else 4): h.append("görev sayısı az")
+    for x in g:
+        if not x.get("cev") and not any(isinstance(c, tuple) and c[0] == "?" and c[1] for s in x.get("tablo", {}).get("satir", []) for c in s): h.append(f"görev {x['no']}: beklenen yanıt yok")
+        if not (x.get("satir") or x.get("kutu") or x.get("tablo") or x.get("ciz")): h.append(f"görev {x['no']}: yanıt alanı yok")
+        n = len([e for e in EMIR.findall(re.sub("<[^>]+>", " ", re.sub("“[^”]*”", "", x["k"]))) if not re.search("(ğ|s|kend)[ıiuü]n[ıiuü]z$", e)]) 
+        if n > 2: h.append(f"görev {x['no']}: {n} emir var, en çok 2")
+    if any(re.search(r"(^|\s)[A-D]\)", x["k"]) for x in g): h.append("çoktan seçmeli görünümü")
+    t = {x["t"] for x in b}; o = " ".join(a.lower() for a, _ in E["ogretmen"])
+    if es == "4" and not {"guv", "mal", "bas", "rubrik"} <= t: h.append("deney: güvenlik, malzeme, basamak, rubrik gerekli")
+    if es in "56" and "rubrik" not in t: h.append("rubrik gerekli")
+    if es == "1" and "rubrik" in t: h.append("keşif puanlanmaz")
+    for s in ("yanılgı", "destek", "zengin", "dayanak"):
+        if s not in o: h.append(f"öğretmen sayfasında '{s}' yok")
+    for a in [x["gorsel"] for x in b if x.get("gorsel")]:
+        if a not in E.get("istem", {}) and not any((KOK / "gorseller" / (a + u)).exists() for u in (".jpg", ".png")): h.append(f"{a}: istem yok")
+    if not any(x.get("gorsel") for x in b): h.append("sahne görseli yok")
+    return h
+
 def main():
     hata = 0
     font = (FONT / "fonts.css").read_text()
@@ -119,6 +147,7 @@ def main():
         is_ = []
         for a in sys.argv[1:]:
             p = Path(a).resolve(); E = runpy.run_path(str(p))["E"]
+            for x in denetle(p, E): print(f"HATA {p.stem}: {x}"); hata = 1
             json.dump(E, open(p.with_suffix(".json"), "w"), ensure_ascii=False, indent=1)
             for tur in ("ogrenci", "ogretmen"):
                 h = Path(td) / f"{p.stem}_{tur}.html"
@@ -128,6 +157,7 @@ def main():
         if r.returncode: sys.exit(r.stderr)
         for (h, _), t in zip(is_, json.loads(r.stdout)):
             print(Path(h).stem, "sayfa altları (mm):", t)
-            if max(t) > 285: print("  TAŞMA"); hata = 1
+            if max(t) > 285: print("  HATA: taşma"); hata = 1
+            if "_ogrenci" in h and min(t) < 235: print("  UYARI: sayfanın altı boş, yanıt alanını büyüt")
     sys.exit(hata)
 main()
