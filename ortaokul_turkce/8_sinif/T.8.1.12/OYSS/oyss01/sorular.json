@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul radyosunda \"Kitap okuma alışkanlığı\" konulu bir konuşma dinleyen Arda, konuşmadan üç cümleyi not etmiştir.",
+   "kok": "Bir saat tamircisiyle yapılan radyo söyleşisinden üç cümle kartlara yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Numaralı cümlelerde kullanılan düşünceyi geliştirme yollarını yazınız.",
-     "beklenen": "1 örneklendirme, 2 tanık gösterme, 3 sayısal verilerden yararlanma",
-     "puan": 6
+     "kok": "<b>Numaralanmış cümlelerde kullanılan düşünceyi geliştirme yollarını yazınız.</b>",
+     "beklenen": "1: Tanık gösterme (dedenin sözü aktarılmıştır). 2: Benzetme (saat, kalbe benzetilmiştir). 3: Sayısal verilerden yararlanma. Kısmi puan: Her doğru yol 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: Tanık gösterme (dedenin sözü aktarılmıştır). 2: Benzetme (saat, kalbe benzetilmiştir). 3: Sayısal verilerden yararlanma.",
+      "kismi": "Her doğru yol 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Size göre hangi cümle dinleyiciyi daha çok ikna eder? Gerekçesiyle yazınız.",
-     "beklenen": "Seçim + gerekçe (ör. 3: somut veriye dayandığı için)",
-     "puan": 6
+     "kok": "<b>“Eski saatler atılmamalı, onarılmalıdır.” diyen tamircinin bu düşüncesini en çok güçlendiren cümleyi seçerek seçiminizi gerekçelendiriniz.</b>",
+     "beklenen": "3. cümle; getirilen saatlerin çoğunun küçük bir temizlikle çalışması, onarmanın sonuç verdiğini gösterir. (1. ya da 2. cümleyi seçen ve cümleyi onarma düşüncesine bağlayan tutarlı gerekçe de kabul edilir.) Kısmi puan: Seçimi yapıp yalnız \"daha inandırıcı\" gibi genel bir gerekçe yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "3. cümle; getirilen saatlerin çoğunun küçük bir temizlikle çalışması, onarmanın sonuç verdiğini gösterir. (1. ya da 2. cümleyi seçen ve cümleyi onarma düşüncesine bağlayan tutarlı gerekçe de kabul edilir.)",
+      "kismi": "Seçimi yapıp yalnız \"daha inandırıcı\" gibi genel bir gerekçe yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 örnek, 2 tanık, 3 sayısal veri; b) Gerekçeli seçim",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her doğru eşleşme 2; b seçim 2, gerekçe 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul radyosu konuşma metni kartı: üç numaralı cümle (örnek, tanık, sayısal veri).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_12_OYSS_01",
    "ogrenme_ciktisi": "T.8.1.12. Dinlediklerinde/izlediklerinde başvurulan düşünceyi geliştirme yollarını tespit eder.",
    "hafta": "1. Tema · düşünceyi geliştirme yolları (dinleme)",
    "no": 1,
-   "gorsel": "gorseller/T8_1_12_OYSS_01.png"
+   "gorsel": "gorseller/T8_1_12_OYSS_01_v2.png",
+   "gorsel_islev": "Söyleşideki cümleler yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Nil, \"Okullarda bahçe tarımı yapılmalıdır.\" düşüncesini savunacağı bir konuşma hazırlamaktadır. Konuşma için aşağıdaki bilgi kartını kullanacaktır.",
+   "kok": "Kasaba kütüphanesinin geceleri de açık kalmasını savunacak olan Bora'ya, konuşması için bir e-posta gelmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Bilgi kartındaki verileri kullanarak Nil'in düşüncesini sayısal verilerden yararlanma yoluyla destekleyen bir cümle yazınız.",
-     "beklenen": "Kartın verisine dayanan cümle (ör. \"Bahçe tarımı yapan okullarda öğrencilerin sebze tüketimi %35 arttı.\")",
-     "puan": 6
+     "kok": "<b>E-postadaki sayıları kullanarak Bora'nın düşüncesini destekleyen bir konuşma cümlesi yazınız.</b>",
+     "beklenen": "Örnek: \"Deneme haftasında gündüz 190, gece 312 kişi geldi; demek ki kütüphaneye gece daha çok ihtiyaç var.\" Sayılar doğru kullanılmalı ve gece açık kalma düşüncesine bağlanmalıdır. Kısmi puan: Sayıları doğru yazıp düşünceye bağlamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Deneme haftasında gündüz 190, gece 312 kişi geldi; demek ki kütüphaneye gece daha çok ihtiyaç var.\" Sayılar doğru kullanılmalı ve gece açık kalma düşüncesine bağlanmalıdır.",
+      "kismi": "Sayıları doğru yazıp düşünceye bağlamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Karttaki uzman sözünü kullanarak tanık gösterme yoluyla bir cümle yazınız ve bu yolun konuşmaya katkısını belirtiniz.",
-     "beklenen": "\"Ziraat mühendisi Ayla Demir'in dediği gibi…\" + güvenilirlik/inandırıcılık katar",
-     "puan": 6
+     "kok": "<b>Aynı düşünceyi tanık göstererek destekleyen bir cümle yazınız ve bu cümlenin sayılardan farklı olarak dinleyiciye ne kattığını açıklayınız.</b>",
+     "beklenen": "Örnek: \"Görevli Halil Bey ‘Kapıyı kapatırken çocuklar ilk kez itiraz etti.’ diyor.\" Katkı: Olayı yaşayan birinin sözü, dinleyicinin durumu gözünde canlandırmasını ve konuşmacıya güvenmesini sağlar. Kısmi puan: Tanık cümlesi 3 puan, sayılardan farkını belirten açıklama 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Görevli Halil Bey ‘Kapıyı kapatırken çocuklar ilk kez itiraz etti.’ diyor.\" Katkı: Olayı yaşayan birinin sözü, dinleyicinin durumu gözünde canlandırmasını ve konuşmacıya güvenmesini sağlar.",
+      "kismi": "Tanık cümlesi 3 puan, sayılardan farkını belirten açıklama 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Veriye dayalı cümle; b) Tanık gösterme cümlesi + inandırıcılık katkısı",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b cümle 3, katkı 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bilgi kartı: okul bahçesi tarımıyla ilgili veriler ve ziraat mühendisinin sözü.",
+    "tur": "eposta",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_12_OYSS_03",
    "ogrenme_ciktisi": "T.8.1.12. Dinlediklerinde/izlediklerinde başvurulan düşünceyi geliştirme yollarını tespit eder.",
    "hafta": "1. Tema · düşünceyi geliştirme yolları (dinleme)",
    "no": 3,
-   "gorsel": "gorseller/T8_1_12_OYSS_03.png"
+   "gorsel": "gorseller/T8_1_12_OYSS_03_v2.png",
+   "gorsel_islev": "Konuşmada kullanılacak bilgiler yalnız e-postadadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir araştırmada öğrencilere aynı konuda, farklı yollarla desteklenmiş dört konuşma dinletilmiş; bir hafta sonra konuşmalardan neleri hatırladıkları ölçülmüştür.",
+   "kok": "Bir araştırmada beş gruba aynı düşünceyi savunan, farklı yollarla geliştirilmiş birer konuşma dinletilmiş; konuşmadan sonra görüşünü değiştirenlerin oranı grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az hatırlanan konuşma türleri arasındaki farkı hesaplayınız.",
-     "beklenen": "Örnekli %64 − desteksiz %20 = 44 puan",
-     "puan": 6
+     "kok": "<b>Tek başına kullanıldığında en etkili olan yolu ve iki yolun birlikte kullanıldığı konuşmanın bu yoldan kaç puan daha etkili olduğunu yazınız.</b>",
+     "beklenen": "Tek başına en etkili yol örneklendirmedir (%24). Örnek ve sayısal verinin birlikte kullanıldığı konuşma %41'dir; fark 41 − 24 = 17 puandır. Kısmi puan: Yalnız yolu doğru yazan cevap 2 puan, farkı da doğru hesaplayan cevap 5 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Tek başına en etkili yol örneklendirmedir (%24). Örnek ve sayısal verinin birlikte kullanıldığı konuşma %41'dir; fark 41 − 24 = 17 puandır.",
+      "kismi": "Yalnız yolu doğru yazan cevap 2 puan, farkı da doğru hesaplayan cevap 5 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu farkı, düşünceyi geliştirme yollarının dinleyiciye etkisi açısından yorumlayınız.",
-     "beklenen": "Desteklenen düşünceler daha akılda kalıcıdır; örnekler somutlaştırdığı için en kalıcıdır",
-     "puan": 6
+     "kok": "<b>“Bir konuşmada tek yol kullanmak yeterlidir.” görüşünün grafikle desteklenip desteklenmediğini iki veri göstererek değerlendiriniz.</b>",
+     "beklenen": "Desteklenmez. Tek yolla geliştirilen konuşmalarda oran %15 ile %24 arasında kalırken örnek ve sayısal veri birlikte kullanıldığında %41'e çıkmıştır. (%6'lık desteksiz konuşmaya göre tek yolun da bir etkisi olduğunu ekleyen cevap kabul edilir.) Kısmi puan: Görüşü doğru değerlendirip tek veri gösteren cevap 4 puan, veri göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Desteklenmez. Tek yolla geliştirilen konuşmalarda oran %15 ile %24 arasında kalırken örnek ve sayısal veri birlikte kullanıldığında %41'e çıkmıştır. (%6'lık desteksiz konuşmaya göre tek yolun da bir etkisi olduğunu ekleyen cevap kabul edilir.)",
+      "kismi": "Görüşü doğru değerlendirip tek veri gösteren cevap 4 puan, veri göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 44; b) Destekleme yolları akılda kalıcılığı artırır, örnekler somutlaştırır",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: konuşmadan bir hafta sonra hatırlanan bilgi oranı (%) — desteksiz 20, sayısal veri 48, tanık 55, örnekli 64.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_12_OYSS_04",
    "ogrenme_ciktisi": "T.8.1.12. Dinlediklerinde/izlediklerinde başvurulan düşünceyi geliştirme yollarını tespit eder.",
    "hafta": "1. Tema · düşünceyi geliştirme yolları (dinleme)",
    "no": 4,
-   "gorsel": "gorseller/T8_1_12_OYSS_04.png"
+   "gorsel": "gorseller/T8_1_12_OYSS_04_v2.png",
+   "gorsel_islev": "Oranlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,29 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son dinlediğiniz ya da izlediğiniz bir belgesel, söyleşi veya haberden yararlanarak bir değerlendirme yazısı yazınız. Yazınızda konuşmacının düşüncesini geliştirmek için örneklendirme, tanık gösterme ve sayısal verilerden yararlanma yollarından hangilerini kullandığını birer örnekle gösteriniz ve bu yolların konuşmanın inandırıcılığına etkisini açıklayınız.",
+   "kok": "Belediye meclisinde yapılan bir konuşmanın dökümü verilmiştir. <b>Bu konuşmada düşüncenin hangi yollarla geliştirildiğini belirleyen ve bu yolların konuşmanın inandırıcılığına etkisini değerlendiren bir yazı yazınız.</b> Yazınızda en az üç yol belirtiniz, her biri için konuşmadan kanıt gösteriniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dinlenen bir metindeki üç yolu örnekleriyle tespit eden değerlendirme.",
+   "beklenen": "Yollar: benzetme (iskele uzatılan ele benzetilir), sayısal veri (bir günde 640 kişi), tanık gösterme (Remzi Reis'in sözü), örneklendirme (Söğütlü İskelesi). Yazı bunlardan en az üçünü kanıtıyla gösterir ve etkilerini açıklar: sayı ölçülebilir dayanak, tanık yaşanmışlık, örnek yıkımın sonucunu görme, benzetme duygusal bağ sağlar. Puanlama: üç yolun kanıtıyla belirlenmesi 30, etkinin açıklanması 14, yazım ve anlatım 9 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç yolun doğru tespiti ve örnekleri (30); etki açıklaması (14); yazım (9).",
-    "sifir": "Metin yok."
+    "tam": "Üç yolun kanıtıyla belirlenmesi, etkinin açıklanması, yazım ve anlatım: 53 puan.",
+    "kismi": "Her yol için adı 5, konuşmadan kanıtı 5 puan; etkisini yalnız \"inandırıcı olmuş\" diye geçen yazı etki ölçütünden 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_1_12_OYSS_05",
    "ogrenme_ciktisi": "T.8.1.12. Dinlediklerinde/izlediklerinde başvurulan düşünceyi geliştirme yollarını tespit eder.",
    "hafta": "1. Tema · düşünceyi geliştirme yolları (dinleme)",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "İncelenecek konuşma yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_1_12_OYSS_05_v2.png",
+   "cizim": {
+    "tur": "kitap",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   }
  ],
  "set_no": "01"

@@ -13,40 +13,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci, ödevleri için kullandığı iki bilgi kaynağını Venn şemasıyla karşılaştırmıştır.",
+   "kok": "Bir öğrenci, kasabasındaki iki köprüyü karşılaştırmak için kartlara notlar almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Şemadan bir benzerlik ve iki farklılık yazınız.",
-     "beklenen": "Benzerlik: ikisinde de bilgiye ulaşılır / ödev kaynağı bulunur. Farklılık: kütüphane sessiz ortam ve ödünç kitap sunar; internete her saatte erişilir ama bilgiler denetlenmelidir.",
-     "puan": 6
+     "kok": "<b>Notlardan iki köprünün bir ortak yönünü ve iki farklı yönünü yazınız.</b>",
+     "beklenen": "Ortak yön: İkisi de aynı derenin iki yakasını birleştirir. Farklar: Biri taş, öteki çelik; birinden yalnız yaya, ötekinden kamyon da geçer; biri kemerli, öteki düzdür (iki fark yeterlidir). Kısmi puan: Ortak yön 2 puan, her doğru fark 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ortak yön: İkisi de aynı derenin iki yakasını birleştirir. Farklar: Biri taş, öteki çelik; birinden yalnız yaya, ötekinden kamyon da geçer; biri kemerli, öteki düzdür (iki fark yeterlidir).",
+      "kismi": "Ortak yön 2 puan, her doğru fark 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu bilgileri karşılaştırma ifadeleri (-ken, oysa, her ikisi de vb.) kullanarak tek paragrafta yazınız.",
-     "beklenen": "Ör. Kütüphane sessiz bir çalışma ortamı sunarken internete her saatte ulaşabiliriz; ancak internetteki bilgilerin doğruluğunu denetlemeliyiz. Her ikisi de ödevlerimiz için kaynak bulmamızı sağlar.",
-     "puan": 6
+     "kok": "<b>Bu bilgilerle biri benzerlik, biri farklılık bildiren iki karşılaştırma cümlesi yazınız.</b>",
+     "beklenen": "Örnek: “Taş Köprü de Yeni Köprü de derenin iki yakasını birleştirir.” “Taş Köprü'den yalnız yayalar geçerken Yeni Köprü kamyonları bile taşır.” Kısmi puan: Karşılaştırma ifadesi (ikisi de, ise, -ken, oysa, -den daha) taşıyan her doğru cümle 3 puan; iki köprüyü ilişki kurmadan anlatan cümle 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Taş Köprü de Yeni Köprü de derenin iki yakasını birleştirir.” “Taş Köprü'den yalnız yayalar geçerken Yeni Köprü kamyonları bile taşır.”",
+      "kismi": "Karşılaştırma ifadesi (ikisi de, ise, -ken, oysa, -den daha) taşıyan her doğru cümle 3 puan; iki köprüyü ilişki kurmadan anlatan cümle 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Benzerlik: ikisinde de bilgiye ulaşılır / ödev kaynağı bulunur. Farklılık: kütüphane sessiz ortam ve ödünç kitap sunar; internete her saatte erişilir ama bilgiler denetlenmelidir.; b) Ör. Kütüphane sessiz bir çalışma ortamı sunarken internete her saatte ulaşabiliriz; ancak internetteki bilgilerin doğruluğunu denetlemeliyiz. Her ikisi de ödevlerimiz için kaynak bulmamızı sağlar.",
-   "puanlama_anahtari": {
-    "tam": "a'da bir benzerlik ve iki farklılık, b'de karşılaştırma ifadeleri içeren tutarlı paragraf: 12 puan.",
-    "kismi": "a'da eksik madde 3; b'de karşılaştırma ifadesi olmayan paragraf 3.",
-    "sifir": "Karşılaştırma yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Venn şeması: Okul kütüphanesi (sessiz çalışma ortamı, kitap ödünç alınır) - ortak (bilgiye ulaşılır, ödev için kaynak bulunur) - İnternet (her saatte erişilir, bilgilerin doğruluğu denetlenmeli).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y9_OYSS_01",
    "ogrenme_ciktisi": "T.Y.7.9. Yazısında karşılaştırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · karşılaştırma",
    "no": 1,
-   "gorsel": "gorseller/T7_Y9_OYSS_01.png"
+   "gorsel": "gorseller/T7_Y9_OYSS_01_v2.png",
+   "baglam_alani": "iki köprü",
+   "gorsel_islev": "Cevabın dayanağı olan bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +101,46 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte deniz kenarındaki bir köy ile yüksek bir dağ köyünün ocak ve temmuz aylarındaki ortalama sıcaklıkları verilmiştir.",
+   "kok": "Rabia, iki arkadaşının sözcük öğrenme yöntemini karşılaştırmak için bir hafta sonunda hatırladıkları sözcükleri saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yaz ve kış sıcaklıkları bakımından iki köyü karşılaştırınız.",
-     "beklenen": "Ocakta deniz kenarındaki köy 11 derece daha sıcak (7 / -4); temmuzda 5 derece daha sıcak (24 / 19).",
-     "puan": 6
+     "kok": "<b>Grafikteki verileri kullanarak iki yöntemi karşılaştıran iki cümle yazınız.</b>",
+     "beklenen": "Örnek: “1. günde listeyi tekrar edenler 18, kart oyunu oynayanlar 16 sözcük hatırladı; başlangıçta ikisi birbirine yakındı.” “7. günde ise liste yöntemi 6'ya düşerken oyun yöntemi 13'te kaldı.” Kısmi puan: İki yöntemin değerlerini doğru veren her cümle 3 puan; değer kullanılmayan doğru karşılaştırma 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “1. günde listeyi tekrar edenler 18, kart oyunu oynayanlar 16 sözcük hatırladı; başlangıçta ikisi birbirine yakındı.” “7. günde ise liste yöntemi 6'ya düşerken oyun yöntemi 13'te kaldı.”",
+      "kismi": "İki yöntemin değerlerini doğru veren her cümle 3 puan; değer kullanılmayan doğru karşılaştırma 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu farkların nedeni hakkında bir tahmin yazınız.",
-     "beklenen": "Dağ köyü yüksekte olduğu için daha soğuktur; deniz kışın ılıtıcı etki yapar.",
-     "puan": 6
+     "kok": "<b>Rabia'nın “Liste yöntemi daha iyidir, çünkü ilk gün daha çok sözcük hatırlandı.” sonucunu değerlendiriniz.</b>",
+     "beklenen": "Sonuç yeterli değildir. Yalnız ilk güne bakılmıştır; 7. günde oyun yöntemi 7 sözcük fazladır. Kalıcı öğrenme ölçüt alınırsa oyun yöntemi daha iyidir. Kısmi puan: “Yanlıştır.” deyip yalnız 7. günün değerini yazan cevap 4 puan, gerekçesiz cevap 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sonuç yeterli değildir. Yalnız ilk güne bakılmıştır; 7. günde oyun yöntemi 7 sözcük fazladır. Kalıcı öğrenme ölçüt alınırsa oyun yöntemi daha iyidir.",
+      "kismi": "“Yanlıştır.” deyip yalnız 7. günün değerini yazan cevap 4 puan, gerekçesiz cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ocakta deniz kenarındaki köy 11 derece daha sıcak (7 / -4); temmuzda 5 derece daha sıcak (24 / 19).; b) Dağ köyü yüksekte olduğu için daha soğuktur; deniz kışın ılıtıcı etki yapar.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki ay için doğru farklar, b'de yükselti ya da denizin etkisine dayanan tahmin: 12 puan.",
-    "kismi": "a'da tek ay 3; b'de gerekçesiz tahmin 3.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplanmış sütun grafik: deniz kenarındaki köy (ocak 7°C, temmuz 24°C) ve dağ köyü (ocak -4°C, temmuz 19°C).",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y9_OYSS_03",
    "ogrenme_ciktisi": "T.Y.7.9. Yazısında karşılaştırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · karşılaştırma",
    "no": 3,
-   "gorsel": "gorseller/T7_Y9_OYSS_03.png"
+   "gorsel": "gorseller/T7_Y9_OYSS_03_v2.png",
+   "baglam_alani": "iki çalışma yöntemi",
+   "gorsel_islev": "Cevabın dayanağı olan bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,33 +148,46 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Can'ın karşılaştırma yazısı: 'Futbol on bir kişiyle oynanır. Basketbol topu turuncudur. Futbol sahası çimdir. Basketbolda pota vardır.'\"",
+   "kok": "Bir öğrencinin göl ile denizi karşılaştıran paragrafına öğretmeni “Karşılaştırma tamamlanmamış.” notunu yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yazıdaki sorunu yazınız.",
-     "beklenen": "Aynı ölçüte göre karşılaştırma yok",
-     "puan": 5
+     "kok": "<b>Paragraftaki hangi iki cümlede karşılaştırmanın yarım kaldığını, eksik bilginin ne olduğunu belirterek yazınız.</b>",
+     "beklenen": "“Deniz suyu tuzludur.” cümlesinde göl suyunun nasıl olduğu, “Gölde dalga azdır.” cümlesinde denizde dalganın durumu belirtilmemiştir. Kısmi puan: Bir cümleyi eksik bilgisiyle birlikte doğru yazan cevap 3 puan alır; eksik bilgiyi söylemeden iki cümleyi yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "“Deniz suyu tuzludur.” cümlesinde göl suyunun nasıl olduğu, “Gölde dalga azdır.” cümlesinde denizde dalganın durumu belirtilmemiştir.",
+      "kismi": "Bir cümleyi eksik bilgisiyle birlikte doğru yazan cevap 3 puan alır; eksik bilgiyi söylemeden iki cümleyi yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki ölçüt belirleyip her biri için karşılaştırma cümlesi yazınız.",
-     "beklenen": "Oyuncu sayısı, saha/top vb.",
-     "puan": 6
+     "kok": "<b>Bu iki cümleyi, karşılaştırma ifadeleri kullanarak tamamlayınız.</b>",
+     "beklenen": "Örnek: “Deniz suyu tuzluyken göllerin çoğunun suyu tatlıdır.” “Gölde dalga azdır, denizde ise rüzgârlı havalarda metrelerce yükselebilir.” (Bazı göllerin tuzlu olduğunu belirten cümleler de doğrudur.) Kısmi puan: Doğru tamamlanan her cümle 3 puan; bilgi doğru olup karşılaştırma ifadesi kullanılmamışsa 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Deniz suyu tuzluyken göllerin çoğunun suyu tatlıdır.” “Gölde dalga azdır, denizde ise rüzgârlı havalarda metrelerce yükselebilir.” (Bazı göllerin tuzlu olduğunu belirten cümleler de doğrudur.)",
+      "kismi": "Doğru tamamlanan her cümle 3 puan; bilgi doğru olup karşılaştırma ifadesi kullanılmamışsa 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Aynı ölçüte göre karşılaştırma yok; b) Oyuncu sayısı, saha/top vb.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Sorun belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_Y9_OYSS_04",
    "ogrenme_ciktisi": "T.Y.7.9. Yazısında karşılaştırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · karşılaştırma",
-   "no": 4
+   "no": 4,
+   "baglam_alani": "göl ve deniz",
+   "gorsel_islev": "Cevabın dayanağı olan bilgi yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_Y9_OYSS_04_v2.png",
+   "cizim": {
+    "tur": "defter",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +195,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Basılı kitap mı, e-kitap mı?\" konulu bir karşılaştırma yazısı yazınız. Yazınızda en az üç ölçüt (ör. taşınabilirlik, göz sağlığı, maliyet, okuma keyfi) belirleyiniz ve her ölçüte göre iki türü karşılaştırınız. En az bir benzerliğe de yer veriniz, karşılaştırma ifadeleri kullanınız ve kendi tercihinizi gerekçesiyle belirten bir sonuçla bitiriniz. Yazınız en az 8 cümle olsun.",
+   "kok": "“Erken kalkanlar ve gece kuşları” ya da “apartmanda yaşamak ve bahçeli evde yaşamak” konularından birini seçerek bir karşılaştırma yazısı yazınız. <b>Yazınızın girişinde üç ölçüt belirtiniz, gelişme bölümünde iki yanı bu ölçütlerin her birine göre karşılaştırınız, sonuçta hangi durumda hangisinin uygun olduğunu açıklayınız.</b> En az bir benzerliğe de yer veriniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "En az üç ölçüte dayalı, benzerlik içeren, karşılaştırma ifadeleri kullanılmış ve gerekçeli sonuçla biten en az 8 cümlelik yazı.",
+   "beklenen": "Girişte üç ölçütü duyuran (ör. gürültü, komşuluk, gider), gelişmede her ölçütü iki yan için de işleyen, bir benzerlik içeren ve koşullu bir sonuca varan yazı. Örnek sonuç: “Kalabalığı seven biri apartmanda, toprakla uğraşmak isteyen ise bahçeli evde mutlu olur.”",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç ölçüte göre karşılaştırma (her biri 8) 24; benzerlik 5; karşılaştırma ifadeleri 5; gerekçeli sonuç 6; düzen 5; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Üç ölçüte göre karşılaştırma 24 (her biri 8), benzerlik 6, karşılaştırma ifadeleri 6, koşullu sonuç 8, giriş ve düzen 4, yazım ve noktalama 5: toplam 53 puan.",
+    "kismi": "Ölçütü yalnız bir yan için işleyen öğrenci o ölçütten 3 puan alır. Tercihini gerekçesiz bildiren sonuç 3 puandır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_Y9_OYSS_05",
    "ogrenme_ciktisi": "T.Y.7.9. Yazısında karşılaştırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · karşılaştırma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

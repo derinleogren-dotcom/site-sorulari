@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, sınıfta yaptığı konuşmanın videosunu izleyip aşağıdaki formu doldurmaya başlamıştır.",
+   "kok": "Dağcı Sinem, kulüpteki konuşmasından sonra şu notları almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Formdaki gözlemlerden hangisinin güçlü yön, hangilerinin geliştirilmesi gereken yön olduğunu yazınız ve her birini bir konuşma ölçütüyle (ses, jest, dinleyiciyle etkileşim vb.) eşleştiriniz.",
-     "beklenen": "Güçlü yön: 3.40 soru sorup dinleyiciyi katması (etkileşim). Geliştirilecek: 0.30 ses titremesi ve hız (ses/hız), 1.50 eller cepte (jest/beden dili).",
-     "puan": 6
+     "kok": "<b>Sinem'in güçlü bir yönünü ve geliştirmesi gereken bir yönünü, notlardaki dayanaklarıyla yazınız.</b>",
+     "beklenen": "Güçlü yön: İlgi çeken bir girişle başlamak (ipi gösterince herkes susmuş). Geliştirilecek yön: Konuyu dağıtmamak (çadır derken yemeğe, sonra otobüse geçmek). Kısmi puan: Her yön 1, her dayanak 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Güçlü yön: İlgi çeken bir girişle başlamak (ipi gösterince herkes susmuş). Geliştirilecek yön: Konuyu dağıtmamak (çadır derken yemeğe, sonra otobüse geçmek).",
+      "kismi": "Her yön 1, her dayanak 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Ne yapacağım?\" sütunu için iki geliştirme gözlemine birer somut hedef yazınız.",
-     "beklenen": "0.30: Girişi ayna karşısında üç kez yavaşça prova edeceğim, başlamadan derin nefes alacağım. 1.50: Önemli noktaları söylerken ellerimle sayarak göstereceğim; not kartlarını elimde tutacağım.",
-     "puan": 6
+     "kok": "<b>Sinem'in bir sonraki konuşması için uygulayabileceği somut bir hedef cümlesi yazınız.</b>",
+     "beklenen": "Örnek: \"Konuşmamı üç başlıkla sınırlayacağım ve başlıkları kartıma yazacağım.\" Hedef, konunun dağılmasını önlemeli ve denetlenebilmelidir. Kısmi puan: \"Daha düzenli konuşacağım.\" gibi ölçülemeyen hedef 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Konuşmamı üç başlıkla sınırlayacağım ve başlıkları kartıma yazacağım.\" Hedef, konunun dağılmasını önlemeli ve denetlenebilmelidir.",
+      "kismi": "\"Daha düzenli konuşacağım.\" gibi ölçülemeyen hedef 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Güçlü: soru sorma (etkileşim); geliştirilecek: ses/hız ve jest. b) Prova/nefes ve el hareketiyle ilgili somut hedefler.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru ayrım ve eşleştirme, b'de iki somut hedef: 12 puan.",
-    "kismi": "a: her doğru gözlem 2; b: her somut hedef 3 (genel ifadeler 1).",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: Ali'nin video izleme formu; 0.30 girişte sesi titredi, 1.50 elleri cebinde; \"Ne yapacağım?\" sütunu boş.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K26_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K26_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
    "no": 1,
-   "gorsel": "gorseller/T7_K26_OYSS_01.png"
+   "gorsel": "gorseller/T7_K26_OYSS_01_v2.png",
+   "gorsel_islev": "Konuşmayla ilgili gözlemler yalnız notlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,41 +59,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, ilk ve üçüncü sunumundan sonra kendine verdiği puanları aynı grafikte karşılaştırmıştır.",
+   "kok": "Bir gezi topluluğunda konuşan Harun, kendi puanlarını ve dinleyicilerin verdiği puanların ortalamasını grafikte karşılaştırmıştır (en yüksek 10).",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok gelişen iki ölçütü artış miktarlarıyla yazınız; hiç değişmeyen ölçütleri belirtiniz.",
-     "beklenen": "Hazırlık (+3) ve göz teması (+3); ses +2. Değişmeyen: süre (3) ve jest (2).",
-     "puan": 6
+     "kok": "<b>Harun'un kendini en çok yanlış değerlendirdiği beceriyi, puan farkını hesaplayarak yazınız.</b>",
+     "beklenen": "Farklar: ses 9 − 4 = 5, içerik 7 − 8 = 1, beden dili 6 − 5 = 1. En büyük fark sestedir. Kısmi puan: Beceriyi doğru yazıp farkı hesaplamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Farklar: ses 9 − 4 = 5, içerik 7 − 8 = 1, beden dili 6 − 5 = 1. En büyük fark sestedir.",
+      "kismi": "Beceriyi doğru yazıp farkı hesaplamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Can'ın dördüncü sunum için seçmesi gereken hedefi yazınız ve grafikteki verilerle gerekçelendiriniz.",
-     "beklenen": "Jest: hiç gelişmemiş ve en düşük puan (2) bu ölçüttedir.",
-     "puan": 6
+     "kok": "<b>Bu farkın nedenini anlamak için Harun'un yapabileceği iki işi yazınız.</b>",
+     "beklenen": "Örnek: Konuşmasını kaydedip arka sıradan dinlemek; dinleyicilere hangi bölümde sesini duymadıklarını sormak. Kısmi puan: Her uygun iş 3 puandır; \"Daha çok çalışmak\" gibi genel sözler puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Konuşmasını kaydedip arka sıradan dinlemek; dinleyicilere hangi bölümde sesini duymadıklarını sormak.",
+      "kismi": "Her uygun iş 3 puandır; \"Daha çok çalışmak\" gibi genel sözler puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Hazırlık ve göz teması +3; süre ve jest değişmemiş. b) Jest; en düşük ve değişmeyen puan.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki ölçüt, artış ve değişmeyenler; b'de veriye dayalı hedef: 12 puan.",
-    "kismi": "a: gelişenler 3 + değişmeyenler 3; b: hedef 3 + gerekçe 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplu sütun grafik: Can'ın 1. ve 3. sunumda öz değerlendirme puanları (hazırlık 2/5, ses 2/4, göz teması 1/4, süre 3/3, jest 2/2).",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K26_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K26_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
    "no": 2,
-   "gorsel": "gorseller/T7_K26_OYSS_02.png"
+   "gorsel": "gorseller/T7_K26_OYSS_02_v2.png",
+   "gorsel_islev": "Puanlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,41 +147,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Berk, dört sunumunda kendine verdiği puanları grafiğe işlemiştir.",
+   "kok": "Nil, aynı konuşmayı üç kez yapmış; her birinden sonra bir şeyi değiştirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki becerideki puan değişimini sunum sunum yazınız ve aradaki farkı karşılaştırınız.",
-     "beklenen": "Göz teması: 4-4-5-5 (zaten yüksek, az arttı). Süre: 2-2-2-4 (üç sunum değişmedi, 4. sunumda 2 puan arttı).",
-     "puan": 6
+     "kok": "<b>Hangi değişikliğin dinleyici sorularını en çok artırdığını tablodaki sayılarla gösteriniz.</b>",
+     "beklenen": "1.den 2.ye soru sayısı 3'ten 4'e, 2.den 3.ye 4'ten 12'ye çıkmıştır. En çok artışı (8 soru) konuşmaya soruyla başlamak sağlamıştır. Kısmi puan: Değişikliği doğru yazıp sayılarla göstermeyen cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "1.den 2.ye soru sayısı 3'ten 4'e, 2.den 3.ye 4'ten 12'ye çıkmıştır. En çok artışı (8 soru) konuşmaya soruyla başlamak sağlamıştır.",
+      "kismi": "Değişikliği doğru yazıp sayılarla göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Berk'in 3. sunumdan sonra ne yapmış olabileceğini tahmin ediniz ve bunu öz yansıtmayla ilişkilendirerek açıklayınız.",
-     "beklenen": "Süre sorununun sürdüğünü fark edip nedenini aramış; konuşmasını kronometreyle prova etmiş ya da gereksiz bölümleri çıkarmıştır. Kendi sorununu görüp ona göre davranış değiştirmesi öz yansıtmadır.",
-     "puan": 6
+     "kok": "<b>Nil'in değişiklikleri birer birer yapmasının ona sağladığı yararı açıklayınız.</b>",
+     "beklenen": "Her seferinde tek şey değiştiği için sonucun hangi değişiklikten geldiğini anlayabilir. İkisini birden yapsaydı artışın nedenini bilemezdi. Kısmi puan: \"Daha kolay olur.\" gibi nedene değinmeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Her seferinde tek şey değiştiği için sonucun hangi değişiklikten geldiğini anlayabilir. İkisini birden yapsaydı artışın nedenini bilemezdi.",
+      "kismi": "\"Daha kolay olur.\" gibi nedene değinmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Göz teması 4-4-5-5; süre 2-2-2-4. b) Süre sorununu fark edip prova/kısaltma yapması; öz yansıtma.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki dizi ve karşılaştırma, b'de mantıklı tahmin ve öz yansıtma bağlantısı: 12 puan.",
-    "kismi": "a: her dizi 3; b: tahmin 3 + bağlantı 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Çizgi grafik: Berk'in dört sunumda göz teması (4-4-5-5) ve süre kullanımı (2-2-2-4) puanları.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K26_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K26_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
    "no": 4,
-   "gorsel": "gorseller/T7_K26_OYSS_04.png"
+   "gorsel": "gorseller/T7_K26_OYSS_04_v2.png",
+   "gorsel_islev": "Değişiklikler ve soru sayıları yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +193,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta yaptığınız son konuşmayı düşünerek bir öz yansıtma yazısı yazınız. Yazınızda konuşmanızın güçlü iki yönünü, geliştirmeniz gereken iki yönünü belirtiniz; bunları nereden anladığınızı (kayıt, kontrol listesi ya da geri bildirim) açıklayınız ve bir sonraki konuşmanız için somut iki hedef belirleyiniz.",
+   "kok": "Birine bir şeyi anlatmaya çalıştığınız (yol tarif etmek, oyun öğretmek, bir olayı aktarmak gibi) ve karşınızdakinin sizi anlamadığı bir anı düşününüz. <b>Bu konuşmanızı değerlendiren bir yazı yazınız: anlaşılmadığınızı nereden fark ettiğinizi, bunun sizden kaynaklanan nedenini, o anda ya da sonra yaptığınız değişikliği ve yeni konuşmalarınız için belirlediğiniz iki somut hedefi belirtiniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dayanaklı değerlendirme ve somut hedefler içeren öz yansıtma yazısı.",
+   "beklenen": "Kısa bir durum anlatımı; dinleyicinin verdiği işaret (yüz ifadesi, soru, yanlış yapma); kendi konuşmasından kaynaklanan bir neden (hız, bilinmeyen sözcük, sıra karışıklığı); yapılan ya da yapılması gereken değişiklik; ölçülebilir iki hedef. Puanlama: durum ve işaret 11, neden 11, değişiklik 11, iki hedef 12, düzen ile yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki güçlü yön (10); iki geliştirilecek yön (12); dayanak (10); somut iki hedef (14); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Neden yalnız karşıdakine bağlanırsa neden ölçütünden 4 puan; tek hedef ya da ölçülemeyen iki hedef yazılırsa hedef ölçütünden 6 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_K26_OYSS_05",
    "ogrenme_ciktisi": "T.K.7.26. Konuşma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · konuşmada öz yansıtma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfın okuma köşesine aynı sözcüklerden oluşan, yalnızca noktalaması farklı dört kart asılmıştır.",
+   "kok": "Eski bir gar binasında aynı sözcüklerden oluşan, noktalaması farklı iki not bulunmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her kartın sesli okunuşunda sesin tonunu ve duraklamayı birer cümleyle açıklayınız.",
-     "beklenen": "1) Düz, sonda alçalan ses; 2) Sonda yükselen soru tonu; 3) Coşkulu/şaşkın, vurgulu ton; 4) \"yarın\"dan sonra bekleyişli duraklama, sonda alçalan ses",
-     "puan": 8
+     "kok": "<b>Her notun nasıl okunacağını ve bu okuyuşla hangi anlamın ortaya çıktığını açıklayınız.</b>",
+     "beklenen": "1: “Tren geldi mi?” soru tonuyla okunur, durulur; “Bekleyin.” ayrı bir istek olarak söylenir. Trenin gelip gelmediği sorulmaktadır. 2: Ara verilmeden tek cümle gibi okunur; trenin geldiği anda beklenmesi istenmektedir. Kısmi puan: Her not için okunuş 2 puan, anlam 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "1: “Tren geldi mi?” soru tonuyla okunur, durulur; “Bekleyin.” ayrı bir istek olarak söylenir. Trenin gelip gelmediği sorulmaktadır. 2: Ara verilmeden tek cümle gibi okunur; trenin geldiği anda beklenmesi istenmektedir.",
+      "kismi": "Her not için okunuş 2 puan, anlam 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "4. karttaki üç noktanın cümlenin anlamına kattığı etkiyi yazınız.",
-     "beklenen": "Merak, tereddüt ya da heyecan uyandırır; dinleyicide beklenti oluşturur.",
-     "puan": 4
+     "kok": "<b>Notu alan kişinin trenin gelip gelmediğini öğrenmek istediği bilindiğine göre doğru notu seçiniz ve seçiminizi noktalama işaretiyle gerekçelendiriniz.</b>",
+     "beklenen": "1. not. Soru işareti, bunun yanıt bekleyen bir soru olduğunu gösterir; 2. notta “geldi mi” sözü “gelince” anlamındadır. Kısmi puan: Doğru notu seçip noktalama işaretinden söz etmeyen cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "1. not. Soru işareti, bunun yanıt bekleyen bir soru olduğunu gösterir; 2. notta “geldi mi” sözü “gelince” anlamındadır.",
+      "kismi": "Doğru notu seçip noktalama işaretinden söz etmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1) Düz, sonda alçalan ses; 2) Sonda yükselen soru tonu; 3) Coşkulu/şaşkın, vurgulu ton; 4) \"yarın\"dan sonra bekleyişli duraklama, sonda alçalan ses; b) Merak, tereddüt ya da heyecan uyandırır; dinleyicide beklenti oluşturur.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört kart: aynı sözcükler farklı noktalamayla (\"Yarın geliyor.\" / \"?\" / \"!\" / \"Yarın... geliyor.\").",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_1_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.1. Noktalama işaretlerine dikkat ederek sesli ve sessiz okur.",
    "hafta": "1. Tema · noktalamaya dikkat ederek okuma",
    "no": 1,
-   "gorsel": "gorseller/T8_3_1_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_1_OYSS_01_v2.png",
+   "gorsel_islev": "Notların noktalaması yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma köşesine noktalama işaretleri silinmiş bir paragraf asılmış, öğrencilerden bu metni sesli okumaya hazırlamaları istenmiştir.",
+   "kok": "Bir öyküden alınan bölüm, noktalama işaretleri ve büyük harfleri silinerek deftere yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Paragrafı, sesli okunabilmesi için gerekli noktalama işaretlerini koyarak yeniden yazınız.",
-     "beklenen": "Göçmen kuşlar binlerce kilometre yol alırken yönlerini nasıl buluyor, biliyor musunuz? Bilim insanlarına göre kuşlar güneşi, yıldızları, hatta Dünya'nın manyetik alanını kullanıyor. Ne muhteşem bir yetenek!",
-     "puan": 8
+     "kok": "<b>Metni, konuşmaların kime ait olduğu anlaşılacak biçimde noktalayarak yeniden yazınız.</b>",
+     "beklenen": "Usta seslendi: “Çırak, koş, su taşıyor!” Çırak baktı, “Ne suyu usta?” dedi. Usta güldü: “Kahvenin suyu!” (Anlamı bozmayan başka doğru noktalamalar kabul edilir.) Kısmi puan: Konuşmaların tırnakla ayrılması 3, soru ve ünlem işaretleri 2, virgül ile iki noktanın doğru kullanımı 2, büyük harfler 1 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Usta seslendi: “Çırak, koş, su taşıyor!” Çırak baktı, “Ne suyu usta?” dedi. Usta güldü: “Kahvenin suyu!” (Anlamı bozmayan başka doğru noktalamalar kabul edilir.)",
+      "kismi": "Konuşmaların tırnakla ayrılması 3, soru ve ünlem işaretleri 2, virgül ile iki noktanın doğru kullanımı 2, büyük harfler 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Koyduğunuz soru işareti ve ünlem işaretinde sesinizi nasıl kullanacağınızı açıklayınız.",
-     "beklenen": "Soru işaretinde ses sonda yükselir; ünlemde hayranlık duygusuyla vurgulu, coşkulu okunur.",
-     "puan": 4
+     "kok": "<b>“Koş, su taşıyor!” ile “Ne suyu usta?” sözlerinin sesli okunuşu arasındaki farkı açıklayınız.</b>",
+     "beklenen": "İlki telaş ve uyarı bildirdiği için yükselen, hızlı bir sesle; ikincisi şaşkınlıkla karışık bir soru olduğu için soru tonuyla okunur. Kısmi puan: Sözlerden yalnız birinin okunuşunu doğru açıklayan cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "İlki telaş ve uyarı bildirdiği için yükselen, hızlı bir sesle; ikincisi şaşkınlıkla karışık bir soru olduğu için soru tonuyla okunur.",
+      "kismi": "Sözlerden yalnız birinin okunuşunu doğru açıklayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Göçmen kuşlar binlerce kilometre yol alırken yönlerini nasıl buluyor, biliyor musunuz? Bilim insanlarına göre kuşlar güneşi, yıldızları, hatta Dünya'nın manyetik alanını kullanıyor. Ne muhteşem bir yetenek!; b) Soru işaretinde ses sonda yükselir; ünlemde hayranlık duygusuyla vurgulu, coşkulu okunur.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Defter sayfası: noktalama işaretleri kaldırılmış göçmen kuşlar paragrafı.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_1_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.1. Noktalama işaretlerine dikkat ederek sesli ve sessiz okur.",
    "hafta": "1. Tema · noktalamaya dikkat ederek okuma",
    "no": 2,
-   "gorsel": "gorseller/T8_3_1_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_1_OYSS_02_v2.png",
+   "gorsel_islev": "Noktalanacak metin yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, sesli okumasını dört hafta boyunca izlemiş; okuma hızını ve noktalama işaretlerine uymadığı yerlerin sayısını grafiğe işlemiştir.",
+   "kok": "Bir seslendirmen aynı metni dört kez kaydetmiş; her kayıt başka bir gruba dinletilmiş ve gruplara 20 soruluk bir test uygulanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki iki değerin haftalara göre nasıl değiştiğini sayılarla yazınız.",
-     "beklenen": "Okuma hızı 85'ten 130'a çıkmış; noktalama hatası 4'ten 11'e yükselmiştir.",
-     "puan": 5
+     "kok": "<b>1. kayıttan 4. kayda kadar atlanan işaret sayısındaki ve doğru yanıt sayısındaki değişimi sayılarla yazınız.</b>",
+     "beklenen": "Atlanan işaret 18'den 3'e inmiş, 15 azalmıştır. Doğru yanıt 5'ten 17'ye çıkmış, 12 artmıştır. Kısmi puan: Değişimlerden yalnız birini doğru yazan cevap 3 puan, sayıları yazıp farkları bulmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Atlanan işaret 18'den 3'e inmiş, 15 azalmıştır. Doğru yanıt 5'ten 17'ye çıkmış, 12 artmıştır.",
+      "kismi": "Değişimlerden yalnız birini doğru yazan cevap 3 puan, sayıları yazıp farkları bulmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki değer arasındaki ilişkiyi yorumlayarak Defne'ye bir öneri yazınız.",
-     "beklenen": "Hızlandıkça noktalamaya dikkat azalmıştır; hızı biraz düşürüp noktalama yerlerinde duraklamaya odaklanmalıdır.",
-     "puan": 6
+     "kok": "<b>“Noktalamaya uymak dinleyenin anlamasını kolaylaştırır.” görüşünün grafikle desteklenip desteklenmediğini belirleyiniz ve sonuçtan emin olmak için bilinmesi gereken bir şeyi yazınız.</b>",
+     "beklenen": "Desteklenir; atlanan işaret azaldıkça doğru yanıt artmıştır. Emin olmak için grupların düzeyinin benzer olup olmadığı, okuma hızının aynı kalıp kalmadığı ya da aynı soruların sorulup sorulmadığı bilinmelidir. Kısmi puan: Görüşü veriyle doğru değerlendiren 3 puan, gerekli bir bilgiyi yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Desteklenir; atlanan işaret azaldıkça doğru yanıt artmıştır. Emin olmak için grupların düzeyinin benzer olup olmadığı, okuma hızının aynı kalıp kalmadığı ya da aynı soruların sorulup sorulmadığı bilinmelidir.",
+      "kismi": "Görüşü veriyle doğru değerlendiren 3 puan, gerekli bir bilgiyi yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Okuma hızı 85'ten 130'a çıkmış; noktalama hatası 4'ten 11'e yükselmiştir.; b) Hızlandıkça noktalamaya dikkat azalmıştır; hızı biraz düşürüp noktalama yerlerinde duraklamaya odaklanmalıdır.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 11 puan.",
-    "kismi": "a) 5 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: Defne'nin dört haftalık sesli okuma takibi; okuma hızı (85, 95, 110, 130 sözcük/dk) ve noktalama hatası (4, 5, 7, 11).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_1_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.1. Noktalama işaretlerine dikkat ederek sesli ve sessiz okur.",
    "hafta": "1. Tema · noktalamaya dikkat ederek okuma",
    "no": 4,
-   "gorsel": "gorseller/T8_3_1_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_1_OYSS_04_v2.png",
+   "gorsel_islev": "İşaret ve yanıt sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfınızda sesli okunacak kısa bir öykü paragrafı yazınız. Paragrafınızda en az bir virgül, nokta, soru işareti, ünlem, iki nokta ve tırnak işareti kullanınız. Ardından paragrafı sesli okuyacak bir arkadaşınız için her noktalama işaretinde nasıl duraklayıp tonlama yapması gerektiğini açıklayan bir okuma rehberi yazınız.",
+   "kok": "Bir sesli kitap için “Gece Yarısı Çalan Kapı” başlıklı kısa bir öykü bölümü yazınız. <b>Bölümde virgül, nokta, soru işareti, ünlem, iki nokta ve tırnak işaretini en az birer kez kullanınız; ardından kendi cümlelerinizden örnek vererek bölümün nasıl okunacağını anlatan bir okuma rehberi hazırlayınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Noktalama işaretlerini doğru kullanan paragraf ve sesli okuma rehberi.",
+   "beklenen": "Başlığa uygun, olay taşıyan kısa bir bölüm; altı işaretin doğru yerde kullanılması; her işaret için bölümden alınan bir cümle üzerinden duraklama ve ses tonu açıklaması. Puanlama: altı işaretin doğru kullanımı 24, okuma rehberi 20, yazım ve anlatım 9 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Altı işaretin doğru kullanımı (24); okuma rehberi (20); yazım (9).",
-    "sifir": "Metin yok."
+    "tam": "Altı işaretin doğru kullanımı, okuma rehberi, yazım ve anlatım: 53 puan.",
+    "kismi": "Doğru kullanılan her işaret 4 puandır; kendi cümlelerinden örnek vermeden yalnız kuralları sıralayan rehber 8 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_1_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.1. Noktalama işaretlerine dikkat ederek sesli ve sessiz okur.",
    "hafta": "1. Tema · noktalamaya dikkat ederek okuma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

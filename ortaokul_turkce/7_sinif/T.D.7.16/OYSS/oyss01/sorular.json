@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul radyosunda yayımlanan bir konuşma, öğretmen tarafından üç bölüme ayrılıp kartlara yazılmıştır.",
+   "kok": "Bir gök bilimcinin radyo konuşması üç karta yazılmış, kartların sırası karışmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Numaralı bölümlerin adlarını yazınız.",
-     "beklenen": "1 giriş, 2 gelişme, 3 sonuç",
-     "puan": 6
+     "kok": "<b>Hangi kartın giriş, hangisinin gelişme, hangisinin sonuç bölümü olduğunu yazınız.</b>",
+     "beklenen": "2. kart giriş, 3. kart gelişme, 1. kart sonuç bölümüdür. Kısmi puan: Doğru eşleştirilen her kart 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2. kart giriş, 3. kart gelişme, 1. kart sonuç bölümüdür.",
+      "kismi": "Doğru eşleştirilen her kart 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Her bölümün işlevini, kartlardan birer ifadeyle destekleyerek yazınız.",
-     "beklenen": "Giriş: soru ile ilgi çekme, konuyu tanıtma ('Bugün … konuşacağız'); gelişme: bilgi ve örnek (6 litre, 40 litre); sonuç: toparlama ve çağrı ('Kısacası', 'ne dersiniz')",
-     "puan": 6
+     "kok": "<b>Giriş ve sonuç bölümlerinin dinleyiciden ne istediğini, kartlardaki sözlere dayanarak karşılaştırınız.</b>",
+     "beklenen": "Giriş, soru sorarak dinleyiciyi düşünmeye ve meraklanmaya çağırır (“En son ne zaman yıldız saydınız?”). Sonuç, dinleyiciden bir davranış ister (“Işığınızı bir saat söndürün.”). Kısmi puan: Bölümlerden yalnız birinin isteğini karttaki sözle açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Giriş, soru sorarak dinleyiciyi düşünmeye ve meraklanmaya çağırır (“En son ne zaman yıldız saydınız?”). Sonuç, dinleyiciden bir davranış ister (“Işığınızı bir saat söndürün.”).",
+      "kismi": "Bölümlerden yalnız birinin isteğini karttaki sözle açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 giriş, 2 gelişme, 3 sonuç; b) Giriş: soru ile ilgi çekme, konuyu tanıtma ('Bugün … konuşacağız'); gelişme: bilgi ve örnek (6 litre, 40 litre); sonuç: toparlama ve çağrı ('Kısacası', 'ne dersiniz')",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: her bölüm 2; b: her işlev + ifade 2.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Radyo konuşmasının üç numaralı bölümü (su tasarrufu).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T7_D16_OYSS_01",
    "ogrenme_ciktisi": "T.D.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-2. hafta · metnin bölümleri",
    "no": 1,
-   "gorsel": "gorseller/T7_D16_OYSS_01.png"
+   "gorsel": "gorseller/T7_D16_OYSS_01_v2.png",
+   "gorsel_islev": "Konuşmanın sözleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesi için yazılan bir haberin cümleleri karışık olarak kartlara yazılmıştır.",
+   "kok": "“Gülten, bakır ustası babasının dükkânını yeni devralmıştı. Bir sabah en büyük siparişin kazanı çatlak çıktı; teslim günü ertesi sabahtı. Bütün gece körük çekti. Şafakta kazana vurdu; bakır, çan gibi ses verdi.”\n\nBu öyküyü dinleyen iki öğrenci, düğüm bölümünün nerede başladığını tartışmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Cümleleri ters piramit yapısına göre sıralayınız ve sıralamanızı gerekçelendiriniz.",
-     "beklenen": "3 – 1 – 2; 3 kim/ne/nerede/ne zaman (temel bilgi), 1 ayrıntı, 2 ek bilgi",
-     "puan": 6
+     "kok": "<b>İki görüşten hangisinin doğru olduğunu gerekçesiyle belirleyiniz.</b>",
+     "beklenen": "Melis’in görüşü doğrudur. Düğüm, sorunun doğduğu yerde başlar; sorun, kazanın çatlak çıkmasıdır. Körük çekmek bu sorunla uğraşmayı gösterir. Kısmi puan: Yalnız doğru görüşü yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Melis’in görüşü doğrudur. Düğüm, sorunun doğduğu yerde başlar; sorun, kazanın çatlak çıkmasıdır. Körük çekmek bu sorunla uğraşmayı gösterir.",
+      "kismi": "Yalnız doğru görüşü yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Haberin yapısını bir hikâyenin yapısıyla karşılaştırınız.",
-     "beklenen": "Haberde en önemli bilgi başta verilir; hikâyede olaylar serim-düğüm-çözüm sırasıyla ilerler, doruk ortada/sonda",
-     "puan": 6
+     "kok": "<b>Öykünün çözüm cümlesini, Gülten’in başka bir yolla sonuca ulaşacağı biçimde yeniden yazınız.</b>",
+     "beklenen": "Çatlak kazan ve yaklaşan teslim günü sorununu başka yolla sonuca bağlayan cümle. Örnek: “Şafakta kapıyı çalan müşteri çatlağı gördü, ‘Eski kazanı onar, yeter.’ deyip gülümsedi.” Kısmi puan: Yeni bir son yazan ancak teslim sorununu çözmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Çatlak kazan ve yaklaşan teslim günü sorununu başka yolla sonuca bağlayan cümle. Örnek: “Şafakta kapıyı çalan müşteri çatlağı gördü, ‘Eski kazanı onar, yeter.’ deyip gülümsedi.”",
+      "kismi": "Yeni bir son yazan ancak teslim sorununu çözmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 3 – 1 – 2; 3 kim/ne/nerede/ne zaman (temel bilgi), 1 ayrıntı, 2 ek bilgi; b) Haberde en önemli bilgi başta verilir; hikâyede olaylar serim-düğüm-çözüm sırasıyla ilerler, doruk ortada/sonda",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: sıra 3, gerekçe 3; b: iki yapının doğru karşılaştırılması 6, tek yapı 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Karışık verilmiş üç haber cümlesi kartı (robot yarışması).",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T7_D16_OYSS_03",
    "ogrenme_ciktisi": "T.D.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-2. hafta · metnin bölümleri",
    "no": 3,
-   "gorsel": "gorseller/T7_D16_OYSS_03.png"
+   "gorsel": "gorseller/T7_D16_OYSS_03_v2.png",
+   "gorsel_islev": "Tartışılan görüşler yalnız konuşmadadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul radyosunun cuma programının bölüm süreleri grafikte gösterilmiştir. Programın açılışı giriş, kapanışı sonuç bölümüdür.",
+   "kok": "Vedat, kasabanın eski sinemasını anlatan 8 dakikalık bir konuşma hazırlamış; provada bölümlerin süresini ölçmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "Giriş, gelişme ve sonuç bölümlerinin sürelerini yazınız.",
-     "beklenen": "Giriş 1, gelişme 4+11+5=20, sonuç 1 dakika",
-     "puan": 5
+     "kok": "<b>Sürelere göre konuşmanın bölümlerindeki sorunu, iki veri kullanarak yazınız.</b>",
+     "beklenen": "Giriş (4 dk), konunun açıklandığı gelişmeden (3 dk) uzundur; dinleyici sinemayla ilgili asıl bilgilere az zaman bulur. Kısmi puan: Yalnız “Giriş uzundur.” deyip gelişmeyle karşılaştırmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Giriş (4 dk), konunun açıklandığı gelişmeden (3 dk) uzundur; dinleyici sinemayla ilgili asıl bilgilere az zaman bulur.",
+      "kismi": "Yalnız “Giriş uzundur.” deyip gelişmeyle karşılaştırmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Gelecek hafta program 15 dakikaya indirilecektir. Hangi bölümden ne kadar kısaltma yapardınız? Bölümlerin işlevini düşünerek gerekçelendiriniz.",
-     "beklenen": "Gelişmeden 7 dk (ör. söyleşi 11→6, sorular 5→3); giriş ve sonuç zaten kısa ve işlevleri vazgeçilmez",
-     "puan": 6
+     "kok": "<b>Toplam süreyi değiştirmeden bölümlere yeni süreler veriniz ve kararınızı bölümlerin işleviyle açıklayınız.</b>",
+     "beklenen": "Toplamı 8 dakika olan, gelişmesi en uzun bir dağılım; örneğin giriş 1, gelişme 6, sonuç 1 dakika. Gerekçe: Giriş yalnız ilgi çeker ve konuyu duyurur, sonuç toparlar; bilgi ve örnekler gelişmede verilir. Kısmi puan: Uygun süre dağılımı 3 puan, bölümlerin işlevine dayanan gerekçe 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Toplamı 8 dakika olan, gelişmesi en uzun bir dağılım; örneğin giriş 1, gelişme 6, sonuç 1 dakika. Gerekçe: Giriş yalnız ilgi çeker ve konuyu duyurur, sonuç toparlar; bilgi ve örnekler gelişmede verilir.",
+      "kismi": "Uygun süre dağılımı 3 puan, bölümlerin işlevine dayanan gerekçe 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Giriş 1, gelişme 4+11+5=20, sonuç 1 dakika; b) Gelişmeden 7 dk (ör. söyleşi 11→6, sorular 5→3); giriş ve sonuç zaten kısa ve işlevleri vazgeçilmez",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a: gelişme toplamı 3, giriş-sonuç 2; b: toplam 7 dk kısaltma 2, işleve dayalı gerekçe 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: okul radyosu programının bölüm süreleri.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_D16_OYSS_04",
    "ogrenme_ciktisi": "T.D.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-2. hafta · metnin bölümleri",
    "no": 4,
-   "gorsel": "gorseller/T7_D16_OYSS_04.png"
+   "gorsel": "gorseller/T7_D16_OYSS_04_v2.png",
+   "gorsel_islev": "Bölümlerin süreleri yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aşağıdaki hikâyenin dinlendiğini düşününüz:\n\"Emre, babasının hediye ettiği bisikletiyle mahallede tur atmayı çok severdi. Bir sabah bisikletinin yerinde olmadığını gördü. Bütün mahalleyi dolaştı, komşulara sordu, hatta kayıp ilanı astı. Akşamüstü yaşlı komşusu Fatma Teyze kapıyı çaldı: Bisiklet, yağmurda ıslanmasın diye onun garajına konmuştu. Emre teşekkür etti; ertesi gün Fatma Teyze'nin bahçesindeki yaprakları birlikte topladılar.\"\nBu hikâyenin bölümlerini çözümleyen bir yazı yazınız. Yazınızda serim, düğüm ve çözüm bölümlerini hikâyeden örneklerle belirleyiniz, doruk noktasını gösteriniz ve her bölümün hikâyedeki işlevini açıklayınız.",
+   "kok": "Bir radyo programında şu başlangıcı dinlediğinizi düşününüz: “Fener bekçisi Rüstem Kaptan, kırk yıldır her akşam aynı basamakları çıkardı. O akşam lamba ilk kez yanmadı.”\n\n<b>Bu öyküyü tamamlayan bir metin yazınız; metninizde düğümün, doruk noktasının ve çözümün başladığı yerleri kenara işaretleyiniz.</b> Metnin altına, her bölümün öyküde ne işe yaradığını birer cümleyle yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Serim (Emre ve bisiklet), düğüm (kaybolma, arama), doruk (kapı çalınması), çözüm (garaj, yardımlaşma) bölümlerini işlevleriyle açıklayan yazı.",
+   "beklenen": "Verilen başlangıçla tutarlı bir öykü: Lambanın yanmamasıyla başlayan sorun, artan gerilim, bir doruk noktası ve sorunu sonuca bağlayan çözüm. Bölümler doğru yerlerden işaretlenir, işlevleri birer cümleyle açıklanır. Puanlama: düğüm 12, doruk noktası 8, çözüm 12, bölüm sınırlarının işaretlenmesi 6, bölümlerin işlevi 10, yazım ve noktalama 5 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Serim (10); düğüm (10); çözüm (10); doruk (8); bölüm işlevleri (10); yazım (5).",
-    "sifir": "Yazı yok."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Olay başlangıçla ilgisizse düğüm ölçütünden 4 puan; bölümlerin yalnız adı yazılıp işlevi açıklanmamışsa işlev ölçütünden 3 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_D16_OYSS_05",
    "ogrenme_ciktisi": "T.D.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-2. hafta · metnin bölümleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

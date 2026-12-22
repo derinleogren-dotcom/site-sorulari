@@ -10,86 +10,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "metin",
+   "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, kılavuz okurken izlenecek adımları bir kontrol listesine yazmış ancak maddeleri karışık sırada vermiştir.",
+   "kok": "Bir seracı, limon ağacı dikme basamaklarını ayrı kâğıtlara yazmış; kâğıtlar karışmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kontrol listesindeki beş maddeyi uygulanma sırasına göre yeniden yazınız.",
-     "beklenen": "1) Kılavuzun tamamını gözden geçir. 2) Parça listesini kontrol et. 3) Uyarı işaretli bölümleri oku. 4) Basamakları numara sırasıyla uygula. 5) Her basamağı bitirince işaret koy. (2 ve 3 yer değiştirebilir.)",
-     "puan": 8
+     "kok": "<b>Beş basamağı doğru sıraya koyarak harfleriyle yazınız.</b>",
+     "beklenen": "C – E – A – D – B (Çukuru kazmak, dibine çakıl dökmek, ağacı yerleştirmek, çukuru toprakla doldurmak, sulamak). Kısmi puan: Doğru sırada başlayan ilk iki basamak için 3 puan, tek yer değiştirme hatası olan sıralama için 5 puan verilir.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "C – E – A – D – B (Çukuru kazmak, dibine çakıl dökmek, ağacı yerleştirmek, çukuru toprakla doldurmak, sulamak).",
+      "kismi": "Doğru sırada başlayan ilk iki basamak için 3 puan, tek yer değiştirme hatası olan sıralama için 5 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Listedeki maddelerden birini atlamanın kurulumda yol açabileceği bir sorunu örnekle açıklayınız.",
-     "beklenen": "Örnek: Parça listesini kontrol etmeyen biri kurulumun ortasında vida eksik olduğunu fark eder ve işi yarıda kalır.",
-     "puan": 4
+     "kok": "<b>E basamağının D basamağından sonra yapılamamasının nedenini açıklayınız.</b>",
+     "beklenen": "D’de çukur toprakla doldurulur. Çukur dolduktan sonra çakıl dibe, köklerin altına konamaz; suyun süzülmesi sağlanamaz. Kısmi puan: “Çukur dolmuştur.” deyip çakılın görevine ya da yerine değinmeyen cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "D’de çukur toprakla doldurulur. Çukur dolduktan sonra çakıl dibe, köklerin altına konamaz; suyun süzülmesi sağlanamaz.",
+      "kismi": "“Çukur dolmuştur.” deyip çakılın görevine ya da yerine değinmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1) Kılavuzun tamamını gözden geçir. 2) Parça listesini kontrol et. 3) Uyarı işaretli bölümleri oku. 4) Basamakları numara sırasıyla uygula. 5) Her basamağı bitirince işaret koy. (2 ve 3 yer değiştirebilir.); b) Örnek: Parça listesini kontrol etmeyen biri kurulumun ortasında vida eksik olduğunu fark eder ve işi yarıda kalır.",
-   "puanlama_anahtari": {
-    "tam": "a) Doğru sıra 6 puan (2-3 yer değişimi kabul); b) maddeyle ilişkili somut sorun 6 puan: 12 puan.",
-    "kismi": "a) İlk ve son madde doğru, ortası karışık 3 puan; b) örneksiz açıklama 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Kontrol listesi (gerçek metin, karışık sırada beş madde): işaret koy / tamamını gözden geçir / uyarıları oku / parça listesini kontrol et / basamakları sırayla uygula.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_35_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_35_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.35. Metindeki iş ve işlem basamaklarını kavrar.",
    "hafta": "2. Tema · kullanım kılavuzları",
    "no": 1,
-   "gorsel": "gorseller/T8_3_35_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_35_OYSS_01_v2.png",
+   "gorsel_islev": "Karışık basamaklar yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Irmak, bisikletinin aylık bakımını yapmak için bakım kılavuzunu açmıştır.",
+   "kok": "Hilmi Bey’in duman algılayıcısı gece boyunca dakikada bir kısa “bip” sesi çıkarmış, evde duman görülmemiştir. Hilmi Bey, sesten kurtulmak için aygıtı söküp çekmeceye koymuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Irmak fren kolunu sıktığında kolun gidona değdiğini görmüştür. Kılavuza göre ne yapmalıdır ve bunu yapmadan neden bisiklete binmemelidir?",
-     "beklenen": "Fren telini ayar vidasıyla gerdirmelidir. Kılavuzdaki uyarıya göre fren ayarı yapılmadan binilmemelidir; çünkü fren tutmayabilir ve kaza olabilir.",
-     "puan": 9
+     "kok": "<b>Hilmi Bey’in tabloya göre yapması gereken işlemleri sırasıyla yazınız ve yaptığı işi değerlendiriniz.</b>",
+     "beklenen": "Dakikada bir “bip” sesi pilin zayıfladığını gösterir. Kapağı açmalı, 9 voltluk yeni pil takmalı, deneme düğmesine basıp sesi denetlemelidir. Aygıtı sökmesi yanlıştır; yangın çıkarsa evde uyarı verecek bir aygıt kalmaz. Kısmi puan: Sorunun nedeni 2, üç işlemin sırasıyla yazılması 4, davranışın gerekçeyle değerlendirilmesi 3 puandır.",
+     "puan": 9,
+     "puanlama": {
+      "tam_cevap": "Dakikada bir “bip” sesi pilin zayıfladığını gösterir. Kapağı açmalı, 9 voltluk yeni pil takmalı, deneme düğmesine basıp sesi denetlemelidir. Aygıtı sökmesi yanlıştır; yangın çıkarsa evde uyarı verecek bir aygıt kalmaz.",
+      "kismi": "Sorunun nedeni 2, üç işlemin sırasıyla yazılması 4, davranışın gerekçeyle değerlendirilmesi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Zincir bakımında \"önce silme, sonra yağlama\" sırasının neden önemli olduğunu açıklayınız.",
-     "beklenen": "Kirli zincir yağlanırsa toz ve çamur yağa yapışır, zincir daha çabuk aşınır; önce temizlemek yağın işe yaramasını sağlar.",
-     "puan": 3
+     "kok": "<b>Pil değiştirildikten sonra deneme düğmesine basılmasının nedenini açıklayınız.</b>",
+     "beklenen": "Yeni pilin doğru takıldığını ve aygıtın gerçekten çalıştığını, bir yangın çıkmadan önce anlamak için basılır. Kısmi puan: “Denemek için” gibi neyin denendiğini söylemeyen cevap 1 puan alır.",
+     "puan": 3,
+     "puanlama": {
+      "tam_cevap": "Yeni pilin doğru takıldığını ve aygıtın gerçekten çalıştığını, bir yangın çıkmadan önce anlamak için basılır.",
+      "kismi": "“Denemek için” gibi neyin denendiğini söylemeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Fren telini ayar vidasıyla gerdirmelidir. Kılavuzdaki uyarıya göre fren ayarı yapılmadan binilmemelidir; çünkü fren tutmayabilir ve kaza olabilir.; b) Kirli zincir yağlanırsa toz ve çamur yağa yapışır, zincir daha çabuk aşınır; önce temizlemek yağın işe yaramasını sağlar.",
-   "puanlama_anahtari": {
-    "tam": "a) Doğru işlem 3 + uyarıya dayalı gerekçe 3 puan; b) sıranın gerekçesi 6 puan: 12 puan.",
-    "kismi": "a) Yalnız işlem 3 puan; b) \"sıra önemlidir\" deyip gerekçe vermeme 2 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Kılavuz sayfası (gerçek metin): bisiklet aylık bakımı — zincir (önce sil, sonra yağla), fren (kol gidona değiyorsa teli gerdir), lastik (40-65 PSI), kırmızı uyarı.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_35_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_35_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.35. Metindeki iş ve işlem basamaklarını kavrar.",
    "hafta": "2. Tema · kullanım kılavuzları",
    "no": 2,
-   "gorsel": "gorseller/T8_3_35_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_35_OYSS_02_v2.png",
+   "gorsel_islev": "Aygıtın uyarıları ve yapılacak işlemler yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,41 +147,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir teknoloji mağazası, üç cihazın kurulumunu kılavuzu okuyarak ve okumadan yapan müşterilerin ortalama sürelerini grafikte karşılaştırmıştır.",
+   "kok": "Bir firma, lamba kılavuzunu yenilemiştir. Eski ve yeni kılavuzu kullanan ellişer kişinin her basamakta yaptığı hatalar sayılmıştır. Yalnız 2. basamağın cümlesi değiştirilmiştir:\n\nEski: “Kabloyu takın.”\nYeni: “Kırmızı uçlu kabloyu, kırmızı halkalı yuvaya ‘tık’ sesi gelene kadar itin.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre kılavuzu okumanın en çok zaman kazandırdığı cihazı ve kazanılan süreyi yazınız.",
-     "beklenen": "Yazıcı: 25 − 12 = 13 dakika. (Modem 12, robot süpürge 3 dakika.)",
-     "puan": 5
+     "kok": "<b>Yeni kılavuzla hata sayısı en çok azalan basamağı ve azalış miktarını yazınız.</b>",
+     "beklenen": "2. basamak; hata sayısı 19’dan 5’e inerek 14 azalmıştır. Kısmi puan: Yalnız basamağı doğru yazan 3 puan, basamağı doğru yazıp farkı yanlış bulan 4 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "2. basamak; hata sayısı 19’dan 5’e inerek 14 azalmıştır.",
+      "kismi": "Yalnız basamağı doğru yazan 3 puan, basamağı doğru yazıp farkı yanlış bulan 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Robot süpürgede iki süre arasındaki farkın küçük olmasının olası bir nedenini yazınız ve yine de kılavuzun neden okunması gerektiğini açıklayınız.",
-     "beklenen": "Kurulumu az basamaklı ya da cihaz kendi kendini kuruyor olabilir. Kılavuz yine okunmalıdır; çünkü güvenlik uyarıları, bakım ve sorun giderme bilgilerini içerir.",
-     "puan": 6
+     "kok": "<b>Yeni cümlenin hatayı azaltmasını sağlayan iki özelliğini, eski cümleyle karşılaştırarak açıklayınız.</b>",
+     "beklenen": "Eski cümle hangi kablonun nereye takılacağını söylemez; yeni cümle renklerle kabloyu ve yuvayı belirtir. Eski cümlede işin ne zaman bittiği anlaşılmaz; yeni cümle “tık” sesini ölçüt verir. Kısmi puan: Her özellik 2 puan, eski cümleyle her karşılaştırma 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Eski cümle hangi kablonun nereye takılacağını söylemez; yeni cümle renklerle kabloyu ve yuvayı belirtir. Eski cümlede işin ne zaman bittiği anlaşılmaz; yeni cümle “tık” sesini ölçüt verir.",
+      "kismi": "Her özellik 2 puan, eski cümleyle her karşılaştırma 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Yazıcı: 25 − 12 = 13 dakika. (Modem 12, robot süpürge 3 dakika.); b) Kurulumu az basamaklı ya da cihaz kendi kendini kuruyor olabilir. Kılavuz yine okunmalıdır; çünkü güvenlik uyarıları, bakım ve sorun giderme bilgilerini içerir.",
-   "puanlama_anahtari": {
-    "tam": "a) Yazıcı ve 13 dakika 6 puan; b) neden 3 + kılavuzun önemi 3 puan: 12 puan.",
-    "kismi": "a) Cihaz doğru, süre yanlış 3 puan; b) tek bölüm 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplanmış sütun grafiği: kurulum süresi (dakika) kılavuzu okuyarak / okumadan — yazıcı 12/25, modem 8/20, robot süpürge 15/18.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_35_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_35_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.35. Metindeki iş ve işlem basamaklarını kavrar.",
    "hafta": "2. Tema · kullanım kılavuzları",
    "no": 4,
-   "gorsel": "gorseller/T8_3_35_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_35_OYSS_04_v2.png",
+   "gorsel_islev": "Basamaklardaki hata sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +193,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfınızdaki yeni gelen bir öğrenciye \"okul kütüphanesinden kitap ödünç alma\" işlemini anlatan bir kullanım kılavuzu yazınız. Kılavuzunuzda en az beş numaralı basamak, sıra bildiren sözcükler ve en az bir uyarı bulunsun.",
+   "kok": "Bir yakınınız ilk kez tek başına metroya binecektir. İstasyona girişten doğru durakta inişe kadar yapacaklarını bilmemektedir.\n\n<b>Yakınınız için bir kullanım yönergesi yazınız. Yönergenizde en az altı numaralı basamak, sıra bildiren sözcükler, bir koşullu basamak (“… olursa … yapın.”) ve nedeniyle birlikte bir güvenlik uyarısı bulundurunuz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Numaralı basamaklı, uyarılı kılavuz metni.",
+   "beklenen": "Örnek basamaklar: Kart yükleme, turnikeden geçme, tabeladan yön seçme, sarı çizginin gerisinde bekleme, inenlere yol verme, durak adını izleyip inme. Koşullu basamak: “Durağı kaçırırsanız bir sonraki istasyonda inip karşı perona geçin.” Uyarı: “Sarı çizgiyi geçmeyin; tren rüzgârı dengenizi bozabilir.” Puanlama: doğru sırada altı basamak 24 (her biri 4), sıra sözcükleri 6, koşullu basamak 8, nedenli uyarı 8, anlatım ile yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Beş mantıklı basamak (20); sıra sözcükleri (10); uyarı (8); açıklık ve yazım (15).",
-    "sifir": "Metin yok."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Eksik her basamak için 4, sırası yanlış her basamak için 2 puan düşülür; nedeni yazılmayan uyarı 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_35_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.35. Metindeki iş ve işlem basamaklarını kavrar.",
    "hafta": "2. Tema · kullanım kılavuzları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

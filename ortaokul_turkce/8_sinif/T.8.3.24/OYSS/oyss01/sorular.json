@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "kitap",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma kulübü, okudukları bir öyküden beş cümleyi gerçek ve kurgusal olarak işaretlemiştir.",
+   "kok": "Bir okul gazetesi, “Köyümüzün Çeşmesi” adlı öyküden bir sayfa yayımlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kulübün yanlış işaretlediği cümleyi bulup doğru işaretini nedeniyle yazınız.",
-     "beklenen": "4. cümle gerçektir: Bir okulun ilçenin en eski binası olması gerçek hayatta mümkündür, olağanüstü bir durum yoktur.",
-     "puan": 6
+     "kok": "<b>Sayfadaki iki gerçek, bir kurgusal unsuru yazınız.</b>",
+     "beklenen": "Gerçek: Çeşmenin taştan olması, kadınların sırayla testi doldurması, kışın suyun donması. Kurgusal: Çeşmenin susanın adını seslenmesi/ sırayı kendisinin belirlemesi. Kısmi puan: Her gerçek unsur 2 puan, kurgusal unsur 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gerçek: Çeşmenin taştan olması, kadınların sırayla testi doldurması, kışın suyun donması. Kurgusal: Çeşmenin susanın adını seslenmesi/ sırayı kendisinin belirlemesi.",
+      "kismi": "Her gerçek unsur 2 puan, kurgusal unsur 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. cümleyi, öyküyü tamamen gerçekçi hâle getirecek biçimde yeniden yazınız.",
-     "beklenen": "Ör. \"Bir gün servisin açık camından içeri küçük bir serçe girdi.\"",
-     "puan": 6
+     "kok": "<b>Kurgusal unsurun bulunduğu cümleyi, olay korunacak biçimde gerçekçi olarak yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Sıra karışınca en yaşlı kadın öne geçer, adları tek tek okurdu.” Sıranın düzenlenmesi korunup çeşmenin konuşması çıkarılmalıdır. Kısmi puan: Olağanüstü unsuru çıkaran cevap 3 puan, olayı (sıranın belirlenmesini) da koruyan cevap 6 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Sıra karışınca en yaşlı kadın öne geçer, adları tek tek okurdu.” Sıranın düzenlenmesi korunup çeşmenin konuşması çıkarılmalıdır.",
+      "kismi": "Olağanüstü unsuru çıkaran cevap 3 puan, olayı (sıranın belirlenmesini) da koruyan cevap 6 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 4. cümle gerçektir: Bir okulun ilçenin en eski binası olması gerçek hayatta mümkündür, olağanüstü bir durum yoktur.; b) Ör. \"Bir gün servisin açık camından içeri küçük bir serçe girdi.\"",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: bir öyküden alınan beş cümle ve okuma kulübünün \"gerçek / kurgusal\" işareti (biri hatalı).",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_24_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.24. Metindeki gerçek ve kurgusal unsurları ayırt eder.",
    "hafta": "2. Tema · gerçek ve kurgusal unsurlar",
    "no": 1,
-   "gorsel": "gorseller/T8_3_24_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_24_OYSS_01_v2.png",
+   "gorsel_islev": "Çözüm için gereken metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -92,43 +97,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aynı kış olayını konu alan iki metin kartlara yazılmıştır.",
+   "kok": "Tarih öğretmeni, sergilenen bir mektubun tanıtım kartını ve bir öğrencinin bu mektuptan esinlenerek yazdığı öyküyü yan yana koymuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi metnin gerçek bir olaya dayandığını metinden iki kanıtla açıklayınız.",
-     "beklenen": "1. metin: \"Dedemin anlattığına göre\" ifadesiyle tanığa dayanır; 1965 gibi belirli bir tarih verir ve olaylar gerçek hayatta yaşanabilir.",
-     "puan": 6
+     "kok": "<b>Öykünün karttan aldığı iki bilgiyi yazınız.</b>",
+     "beklenen": "Olayın 1938 kışında geçmesi, mektubu demir yolu işçisi Halil’in yazması, karda kalan tren ve üç gün beklenmesi (ikisi yeterlidir). Kısmi puan: Karttan alındığı görülen her bilgi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Olayın 1938 kışında geçmesi, mektubu demir yolu işçisi Halil’in yazması, karda kalan tren ve üç gün beklenmesi (ikisi yeterlidir).",
+      "kismi": "Karttan alındığı görülen her bilgi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. metindeki kurgusal unsuru belirleyiniz ve bu unsurun 1. metindeki gerçek olayla nasıl ilişkilendirildiğini açıklayınız.",
-     "beklenen": "Canlanan kardan adamlar. Gerçek olaydaki dayanışma (ekmeğin herkese dağıtılması), kurguda kardan adamların ekmek taşımasına dönüştürülmüştür.",
-     "puan": 6
+     "kok": "<b>Öğrencinin eklediği kurgusal unsuru belirleyip bunun okurda uyandırdığı duyguyu, karttaki bilgiyle karşılaştırarak açıklayınız.</b>",
+     "beklenen": "Kurgusal unsur: Lokomotifin üşüyüp Halil’den atkı istemesi. Kart yalnız bilgi verir; öykü ise trene insan özelliği katarak bekleyişin soğuğunu ve Halil’in şefkatini hissettirir. Kısmi puan: Kurgusal unsur 2 puan, uyandırdığı duygu 2 puan, kartla karşılaştırma 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kurgusal unsur: Lokomotifin üşüyüp Halil’den atkı istemesi. Kart yalnız bilgi verir; öykü ise trene insan özelliği katarak bekleyişin soğuğunu ve Halil’in şefkatini hissettirir.",
+      "kismi": "Kurgusal unsur 2 puan, uyandırdığı duygu 2 puan, kartla karşılaştırma 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1. metin: \"Dedemin anlattığına göre\" ifadesiyle tanığa dayanır; 1965 gibi belirli bir tarih verir ve olaylar gerçek hayatta yaşanabilir.; b) Canlanan kardan adamlar. Gerçek olaydaki dayanışma (ekmeğin herkese dağıtılması), kurguda kardan adamların ekmek taşımasına dönüştürülmüştür.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kart: aynı kış olayının 1) dedenin anlattığı gerçek anı, 2) canlanan kardan adamların ekmek taşıdığı masalsı anlatım.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_24_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.24. Metindeki gerçek ve kurgusal unsurları ayırt eder.",
    "hafta": "2. Tema · gerçek ve kurgusal unsurlar",
    "no": 3,
-   "gorsel": "gorseller/T8_3_24_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_24_OYSS_03_v2.png",
+   "gorsel_islev": "Çözüm için gereken metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma kulübü, okudukları üç kitaptaki gerçek ve kurgusal unsurları saymıştır.",
+   "kok": "Bir yazar, romanının üç taslağındaki unsurları saymıştır. Yayınevi ona şu ölçütü vermiştir: “Okur olayın yaşanabileceğine inanmalı; kurgusal unsurlar gerçek unsurların yarısını geçmemeli.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Kurgunun en ağır bastığı ve en az yer aldığı kitabı grafikten sayılarla yazınız.",
-     "beklenen": "En ağır: bilimkurgu (10 kurgusal, 4 gerçek). En az: gezi yazısı (1 kurgusal).",
-     "puan": 6
+     "kok": "<b>Hangi taslağın ölçüte uyduğunu, üç taslağın sayılarını karşılaştırarak yazınız.</b>",
+     "beklenen": "Üçüncü taslak uyar: 24 gerçek, 10 kurgusal unsur vardır; 24’ün yarısı 12’dir ve 10 bunu geçmez. Birincide 10’un yarısı 5, kurgu 18; ikincide 16’nın yarısı 8, kurgu 14’tür. Kısmi puan: Uyan taslağı yazan 2 puan, her taslağın karşılaştırması için toplam 4 puan (üçüncü 2, ötekiler 1’er) alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Üçüncü taslak uyar: 24 gerçek, 10 kurgusal unsur vardır; 24’ün yarısı 12’dir ve 10 bunu geçmez. Birincide 10’un yarısı 5, kurgu 18; ikincide 16’nın yarısı 8, kurgu 14’tür.",
+      "kismi": "Uyan taslağı yazan 2 puan, her taslağın karşılaştırması için toplam 4 puan (üçüncü 2, ötekiler 1’er) alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tarihî romanda gerçek ve kurgusal unsurların birlikte kullanılmasının okura ne kazandırdığını grafikten bir veriyle açıklayınız.",
-     "beklenen": "8 gerçek unsur okura tarihî bilgi verir; 6 kurgusal unsur olayları sürükleyici kılar. Okur hem öğrenir hem merakla okur.",
-     "puan": 6
+     "kok": "<b>Yazar kurgusal unsurları bütünüyle çıkarsaydı eserin nasıl değişeceğini, bir kazanç ve bir kayıp belirterek açıklayınız.</b>",
+     "beklenen": "Kazanç: Metin belgesel ya da anı gibi güvenilir, bilgi verici olurdu. Kayıp: Merak, sürpriz ve yazarın özgün dünyası azalır; roman özelliği zayıflardı. Kısmi puan: Kazanç 3 puan, kayıp 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kazanç: Metin belgesel ya da anı gibi güvenilir, bilgi verici olurdu. Kayıp: Merak, sürpriz ve yazarın özgün dünyası azalır; roman özelliği zayıflardı.",
+      "kismi": "Kazanç 3 puan, kayıp 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En ağır: bilimkurgu (10 kurgusal, 4 gerçek). En az: gezi yazısı (1 kurgusal).; b) 8 gerçek unsur okura tarihî bilgi verir; 6 kurgusal unsur olayları sürükleyici kılar. Okur hem öğrenir hem merakla okur.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun grafik: üç kitapta gerçek ve kurgusal unsur sayısı (tarihî roman 8/6, bilimkurgu 4/10, gezi yazısı 12/1).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_24_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.24. Metindeki gerçek ve kurgusal unsurları ayırt eder.",
    "hafta": "2. Tema · gerçek ve kurgusal unsurlar",
    "no": 4,
-   "gorsel": "gorseller/T8_3_24_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_24_OYSS_04_v2.png",
+   "gorsel_islev": "Çözüm için gereken metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda geçen gerçekçi bir olayla başlayan, ardından en az iki kurgusal unsur eklenen kısa bir öykü yazınız. Öykünün altına kullandığınız gerçek ve kurgusal unsurları iki ayrı liste hâlinde yazınız ve kurgusal unsurları neden eklediğinizi açıklayınız.",
+   "kok": "Gerçek bir iş yerinde (fırın, tamirhane, postane, balık pazarı gibi) geçen bir öykü yazınız. <b>Öykünüz gerçekçi başlasın; ortasında tek bir olağanüstü unsur ortaya çıksın ve sonuç bu unsura bağlı olsun.</b> Yazınızın altına, öyküden aldığınız üç gerçek unsuru ve olağanüstü unsuru iki ayrı başlıkta yazınız.",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Gerçek ve kurgusal unsurları ayrılmış öykü.",
+   "puan": 52,
+   "beklenen": "Gerçek iş yerinde geçen, gerçekçi başlayan, tek olağanüstü unsurla yön değiştiren öykü; altında üç gerçek, bir olağanüstü unsur. Puanlama: iş yerinin gerçekçi ayrıntılarla kurulması 12, olağanüstü unsurun olaya bağlanması 14, sonucun bu unsurdan doğması 10, unsurların doğru sınıflandırılması 8, anlatım ile yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Gerçekçi başlangıç (10); iki kurgusal unsur (14); listeler (14); açıklama ve yazım (15).",
-    "sifir": "Metin yok."
+    "tam": "Bütün ölçütler karşılanmıştır: 52 puan.",
+    "kismi": "Doğru sınıflandırılan her unsur 2 puandır. Olağanüstü unsur olayı etkilemiyorsa o ölçütten en çok 6 puan, sonuç ona bağlanmıyorsa sonuç ölçütünden en çok 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_24_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.24. Metindeki gerçek ve kurgusal unsurları ayırt eder.",
    "hafta": "2. Tema · gerçek ve kurgusal unsurlar",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

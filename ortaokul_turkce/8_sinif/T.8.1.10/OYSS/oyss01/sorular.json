@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okul kantininde şekerli içecek satılmamalı.\" konulu bir konuşmayı dinleyen öğrenciler; katılıyorsa yeşil, kısmen katılıyorsa sarı, katılmıyorsa kırmızı kart kaldırmıştır. Sonuçlar grafikte verilmiştir.",
+   "kok": "Kasabadaki eski sinemanın yıkılıp yerine otopark yapılacağını duyuran haberi izleyen iki kişi görüşünü bildirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre sınıfın konuşmadaki öneriye genel tutumunu sayılarla destekleyerek yazınız.",
-     "beklenen": "28 öğrenciden 14'ü (yarısı) tamamen katılıyor, 9'u kısmen; yalnız 5'i katılmıyor. Sınıfın çoğunluğu öneriyi destekliyor.",
-     "puan": 6
+     "kok": "<b>Şükran Hanım ile Volkan’ın görüşünü ve dayandığı gerekçeyi birer cümleyle yazınız.</b>",
+     "beklenen": "Şükran Hanım yıkıma karşıdır; çünkü salon kasabalıların ortak anılarını taşımaktadır. Volkan yıkımdan yanadır; çünkü bina yirmi yıldır boştur ve çarşıda park yeri yoktur. Kısmi puan: Her kişinin görüşü 1,5 puan, gerekçesi 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Şükran Hanım yıkıma karşıdır; çünkü salon kasabalıların ortak anılarını taşımaktadır. Volkan yıkımdan yanadır; çünkü bina yirmi yıldır boştur ve çarşıda park yeri yoktur.",
+      "kismi": "Her kişinin görüşü 1,5 puan, gerekçesi 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sarı kart kaldıran bir öğrenci olduğunuzu düşünerek görüşünüzü bir gerekçeyle yazınız.",
-     "beklenen": "Kısmen katılma ifadesi + gerekçe (ör. \"Kısmen katılıyorum; şekerli içecek azaltılmalı ama tamamen yasak yerine şekersiz seçenek eklenmeli.\")",
-     "puan": 6
+     "kok": "<b>Bu iki görüşten hangisine katıldığınızı, haberde ya da görüşlerde geçen bir bilgiye dayanarak yazınız.</b>",
+     "beklenen": "Açık bir tutum ve metinden bir dayanak. Örnek: “Volkan’a katılmıyorum; bina boşsa onarılıp yeniden kullanılabilir.” ya da “Volkan’a katılıyorum; yirmi yıldır boş duran bina çarşının ihtiyacını karşılamıyor.” Kısmi puan: Tutumunu yazıp metinden dayanak göstermeyen cevap 2 puan, yalnız kendi deneyimine dayanan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Açık bir tutum ve metinden bir dayanak. Örnek: “Volkan’a katılmıyorum; bina boşsa onarılıp yeniden kullanılabilir.” ya da “Volkan’a katılıyorum; yirmi yıldır boş duran bina çarşının ihtiyacını karşılamıyor.”",
+      "kismi": "Tutumunu yazıp metinden dayanak göstermeyen cevap 2 puan, yalnız kendi deneyimine dayanan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Çoğunluk destekliyor (14+9 karşı 5); b) Kısmen katılma + gerekçe",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a sayılarla doğru yorum 6; b kısmen katılma ve gerekçe 6 (gerekçesiz 3).",
-    "sifir": "Yanıt yok ya da konu dışı."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: 'Kantinde şekerli içecek satılmamalı' konuşmasına kaldırılan kartlar: yeşil 14, sarı 9, kırmızı 5.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_10_OYSS_01",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
    "no": 1,
-   "gorsel": "gorseller/T8_1_10_OYSS_01.png"
+   "gorsel": "gorseller/T8_1_10_OYSS_01_v2.png",
+   "gorsel_islev": "İki görüş yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Akşam yemeğinde televizyonda yerel bir haber çıkar. Haberi izledikten sonra anne ve baba düşüncelerini söyler; Tarık da görüşünü bildirmek ister.",
+   "kok": "Gözlemevinden yapılan yayının sonunda bir dinleyici telefona bağlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tarık'ın habere ilişkin görüşünü, görüş bildirme kalıplarından ikisini kullanarak yazınız.",
-     "beklenen": "\"Bence…\", \"Bana göre…\", \"Kanımca…\", \"Katılıyorum/katılmıyorum çünkü…\" kalıplarından ikisiyle habere dayalı görüş",
-     "puan": 6
+     "kok": "<b>Harun Bey’in görüş bildirme biçimini iki yönden değerlendiriniz.</b>",
+     "beklenen": "Kişiyi hedef alması (“Bu çocuk ne bilir?”) ve düşüncesine neden göstermemesi. Konuşmacının sözünü yanlış aktarması da kabul edilir: Nilay uzaya gitmenin gereksiz olduğunu söylememiştir. Kısmi puan: Her doğru ve metne dayanan değerlendirme 3 puandır; yalnız “kaba konuşuyor” diyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kişiyi hedef alması (“Bu çocuk ne bilir?”) ve düşüncesine neden göstermemesi. Konuşmacının sözünü yanlış aktarması da kabul edilir: Nilay uzaya gitmenin gereksiz olduğunu söylememiştir.",
+      "kismi": "Her doğru ve metne dayanan değerlendirme 3 puandır; yalnız “kaba konuşuyor” diyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tarık babasından farklı düşünüyorsa görüşünü nasıl dile getirmelidir? Bir örnek cümle yazınız.",
-     "beklenen": "Saygılı dil, babanın görüşünü dinleyip gerekçeyle karşı çıkma (ör. \"Seni anlıyorum baba ama bence park çocuklar için daha gerekli; çünkü…\")",
-     "puan": 6
+     "kok": "<b>Harun Bey’in karşı görüşünü koruyarak sözlerini saygılı ve gerekçeli biçimde yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Nilay Hanım’a katılmıyorum. Uzay çalışmaları yalnız merak için yapılmıyor; hava tahmini ve haberleşme uydularını da onlara borçluyuz.” Kısmi puan: Karşı görüşün korunması 2, saygılı dil 2, neden gösterilmesi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Nilay Hanım’a katılmıyorum. Uzay çalışmaları yalnız merak için yapılmıyor; hava tahmini ve haberleşme uydularını da onlara borçluyuz.”",
+      "kismi": "Karşı görüşün korunması 2, saygılı dil 2, neden gösterilmesi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) İki kalıp ifadeyle görüş; b) Saygılı, gerekçeli farklı görüş",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her kalıp 3; b saygılı dil 3, gerekçe 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Televizyon haber bandı kartı + anne ve babanın yorum kartları.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_10_OYSS_03",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
    "no": 3,
-   "gorsel": "gorseller/T8_1_10_OYSS_03.png"
+   "gorsel": "gorseller/T8_1_10_OYSS_03_v2.png",
+   "gorsel_islev": "Yayındaki sözler yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul meclisinde \"Her gün ilk ders 20 dakikalık kütüphane saati olmalı.\" önerisi dinletildikten sonra öğrencilere görüşleri sorulmuş, sonuçlar sınıf düzeylerine göre karşılaştırılmıştır.",
+   "kok": "Dağcılık kulübünün hazırladığı belgeseli izleyen üç yaş grubuna, “Zirveye çıkış kışın yasaklanmalı.” düşüncesine katılıp katılmadıkları sorulmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sınıf düzeyi arttıkça öneriye katılanların oranındaki değişimi grafikteki verilerle yazınız.",
-     "beklenen": "Katılanlar 5. sınıfta %40, 6.'da %50, 7.'de %65, 8.'de %75; sınıf düzeyi arttıkça katılım artıyor.",
-     "puan": 6
+     "kok": "<b>Yaş grubu büyüdükçe düşünceye katılanların oranının nasıl değiştiğini üç veriyi kullanarak yazınız.</b>",
+     "beklenen": "Yaş büyüdükçe katılma oranı artmaktadır: 13–17 yaşta %20, 18–40 yaşta %45, 41 yaş ve üstünde %70. Kısmi puan: Yalnız “artmaktadır” yazan cevap 2 puan; değişimi yazıp verileri eksik kullanan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yaş büyüdükçe katılma oranı artmaktadır: 13–17 yaşta %20, 18–40 yaşta %45, 41 yaş ve üstünde %70.",
+      "kismi": "Yalnız “artmaktadır” yazan cevap 2 puan; değişimi yazıp verileri eksik kullanan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu değişimin olası nedenine ilişkin görüşünüzü bir gerekçeyle yazınız.",
-     "beklenen": "Gerekçeli görüş (ör. üst sınıflar sınava hazırlandığı için okumanın önemini daha çok fark ediyor)",
-     "puan": 6
+     "kok": "<b>Bu farkın olası bir nedeniyle ilgili görüşünüzü gerekçesiyle yazınız.</b>",
+     "beklenen": "Olası bir neden ve açıklaması. Örnek: “Yaş ilerledikçe insanlar kaza haberlerine daha çok tanık olduğu için tehlikeyi daha ciddi görüyor olabilir.” Mantıklı başka nedenler kabul edilir. Kısmi puan: Neden gösterip açıklamayan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Olası bir neden ve açıklaması. Örnek: “Yaş ilerledikçe insanlar kaza haberlerine daha çok tanık olduğu için tehlikeyi daha ciddi görüyor olabilir.” Mantıklı başka nedenler kabul edilir.",
+      "kismi": "Neden gösterip açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Katılım %40'tan %75'e artıyor; b) Gerekçeli görüş",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a sayılarla 6 (sayısız 3); b gerekçeli görüş 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun: 'Okulda kütüphane saati olmalı' konuşmasına sınıflara göre katılanlar/katılmayanlar (%).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_10_OYSS_04",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
    "no": 4,
-   "gorsel": "gorseller/T8_1_10_OYSS_04.png"
+   "gorsel": "gorseller/T8_1_10_OYSS_04_v2.png",
+   "gorsel_islev": "Oranlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda \"Ödevler tamamen kaldırılmalı mı?\" konulu bir konuşma dinlediğinizi düşününüz. Bu konuşmayla ilgili görüşünüzü bildiren bir yazı yazınız. Yazınızda görüşünüzü açıkça belirtiniz, en az iki gerekçe ve bir örnek kullanınız, karşı görüşe saygılı bir cevap veriniz ve görüşünüzü bir sonuç cümlesiyle bağlayınız.",
+   "kok": "Bir radyo programında konuşan uzmanın şunları söylediğini düşününüz: “Evlerde kışlık yiyecek hazırlamak artık zaman kaybıdır. Her şey rafta hazır; o saatleri başka işlere ayıralım.” <b>Bu sözlerle ilgili görüşünüzü bildiren üç paragraflık bir yazı yazınız. Yazınızda uzmanın bir sözünü anınız, görüşünüzü iki gerekçe ve bir örnekle destekleyiniz, karşı düşünceye saygılı bir cevap veriniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Gerekçe ve örnekle desteklenmiş, karşı görüşe saygılı görüş yazısı.",
+   "beklenen": "Uzmanın sözüne değinen açık bir görüş (katılma, katılmama ya da kısmen katılma); birbirinden farklı iki gerekçe ve bir örnek; karşı düşünceyi anıp saygılı bir dille cevaplama; giriş, gelişme ve sonuç düzeni. Puanlama: uzmanın sözüne bağlı görüş 13, iki gerekçe ve örnek 18, karşı düşünceye cevap 12, düzen ile yazım ve noktalama 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Açık görüş (8); iki gerekçe (14); örnek (10); karşı görüşe saygılı cevap (10); sonuç ve yazım (11).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Görüş uzmanın sözüne bağlanmamışsa o ölçütten 6 puan; tek gerekçe varsa ikinci ölçütten 9 puan; karşı düşünce anılıp cevaplanmamışsa üçüncü ölçütten 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_1_10_OYSS_05",
    "ogrenme_ciktisi": "T.8.1.10. Dinledikleriyle/izledikleriyle ilgili görüşlerini bildirir.",
    "hafta": "1. Tema · görüş bildirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

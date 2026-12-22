@@ -13,40 +13,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma dosyanıza aşağıdaki metin eklenmiştir.",
+   "kok": "Bir gezi sitesinde, son fener bekçilerinden biri tanıtılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Metinle ilgili cevabı metinde açıkça bulunan iki soru yazıp cevaplayınız.",
-     "beklenen": "Ör. \"Hezarfen nereden havalandı?\" (Galata Kulesi); \"Nereye kadar süzüldü?\" (Üsküdar)",
-     "puan": 8
+     "kok": "<b>Metinle ilgili, cevabı metinde açıkça bulunan iki soru ile cevabı metinden çıkarılabilen iki soru yazınız.</b>",
+     "beklenen": "Örnek açık sorular: Zarife Hanım feneri kimden devralmıştır? Fener ne zaman kendi kendine yanmaya başlamıştır? Örnek çıkarım soruları: Zarife Hanım, gerek kalmadığı hâlde neden hâlâ feneri bekliyor? Deftere yazdığı sayılar onun için ne ifade ediyor olabilir? Kısmi puan: Türüne uygun her soru 2 puandır; çıkarım yerine metinde olmayan bilgiyi soran cevap o sorudan 1 puan alır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek açık sorular: Zarife Hanım feneri kimden devralmıştır? Fener ne zaman kendi kendine yanmaya başlamıştır? Örnek çıkarım soruları: Zarife Hanım, gerek kalmadığı hâlde neden hâlâ feneri bekliyor? Deftere yazdığı sayılar onun için ne ifade ediyor olabilir?",
+      "kismi": "Türüne uygun her soru 2 puandır; çıkarım yerine metinde olmayan bilgiyi soran cevap o sorudan 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Metinle ilgili bir çıkarım sorusu yazınız.",
-     "beklenen": "Ör. \"Hezarfen kanatlarını rüzgâra göre denemesi onun nasıl bir kişi olduğunu gösterir?\"",
-     "puan": 4
+     "kok": "<b>Yazdığınız çıkarım sorularından birini cevaplayınız ve dayandığınız cümleyi belirtiniz.</b>",
+     "beklenen": "Örnek: Görevini alışkanlık değil sorumluluk sayıyor; “Ya bir gece yanmazsa?” cümlesine dayanır. Kısmi puan: Cevabı yazıp dayandığı cümleyi göstermeyen cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: Görevini alışkanlık değil sorumluluk sayıyor; “Ya bir gece yanmazsa?” cümlesine dayanır.",
+      "kismi": "Cevabı yazıp dayandığı cümleyi göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ör. \"Hezarfen nereden havalandı?\" (Galata Kulesi); \"Nereye kadar süzüldü?\" (Üsküdar); b) Ör. \"Hezarfen kanatlarını rüzgâra göre denemesi onun nasıl bir kişi olduğunu gösterir?\"",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kitap sayfası: Hezarfen Ahmet Çelebi'nin uçuşunu anlatan kısa metin.",
+    "tur": "web",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_15_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 1,
-   "gorsel": "gorseller/T8_3_15_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_01_v2.png",
+   "baglam_alani": "fener bekçisi",
+   "gorsel_islev": "Okunacak metin yalnız web sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +60,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıftaki soru kutusuna \"Küçük Prens\" kitabıyla ilgili sorular atılmış, öğretmen bunlardan dördünü panoya asmıştır.",
+   "kok": "“Kovanın Kışı” adlı bilgilendirici metni okuyan bir öğrenci, sunumundan sonra arkadaşlarına soracağı soruları hazırlamıştır. Metinde arıların kışın bir araya toplanıp ısındığı ve yazın biriktirdiği balı tükettiği anlatılmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Panodaki her sorunun türünü (bilgi / çıkarım / değerlendirme) yazınız.",
-     "beklenen": "1) bilgi; 2) çıkarım; 3) değerlendirme; 4) bilgi",
-     "puan": 8
+     "kok": "<b>Tablodaki dört sorudan metinle ilgisi zayıf olan ikisini belirleyiniz ve her birini metne uygun biçimde yeniden yazınız.</b>",
+     "beklenen": "2 ve 4. sorular. Örnek yeni sorular: 2 → “Arılar kışın neden bir araya toplanır?” 4 → “Yazın yeterli bal toplanamazsa kovan kışı nasıl geçirir?” Kısmi puan: Doğru belirlenen her soru 2 puan, metne uygun yazılan her yeni soru 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "2 ve 4. sorular. Örnek yeni sorular: 2 → “Arılar kışın neden bir araya toplanır?” 4 → “Yazın yeterli bal toplanamazsa kovan kışı nasıl geçirir?”",
+      "kismi": "Doğru belirlenen her soru 2 puan, metne uygun yazılan her yeni soru 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu kitapla ya da okuduğunuz başka bir kitapla ilgili bir değerlendirme sorusu yazınız.",
-     "beklenen": "Okurun görüşünü isteyen uygun bir soru",
-     "puan": 4
+     "kok": "<b>Tablodaki 3. soruya, metindeki bilgiye dayanarak kısa bir cevap yazınız.</b>",
+     "beklenen": "Kışın yiyecek olarak yazdan kalan bal kullanılır; balın tümü alınırsa arılar aç kalır. Kısmi puan: “Arılar ölür.” gibi nedenini metindeki bilgiye bağlamayan cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Kışın yiyecek olarak yazdan kalan bal kullanılır; balın tümü alınırsa arılar aç kalır.",
+      "kismi": "“Arılar ölür.” gibi nedenini metindeki bilgiye bağlamayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1) bilgi; 2) çıkarım; 3) değerlendirme; 4) bilgi; b) Okurun görüşünü isteyen uygun bir soru",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Soru kutusundan çıkan dört not: Küçük Prens hakkında öğrenci soruları.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_15_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 2,
-   "gorsel": "gorseller/T8_3_15_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_02_v2.png",
+   "baglam_alani": "arıcılık yazısı",
+   "gorsel_islev": "Sorular yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +148,46 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İki sınıf aynı metni okuyup sorular hazırlamış; soruların türleri grafiğe işlenmiştir.",
+   "kok": "Bir okuma grubu, aynı romanın ilk ve son bölümünü okurken sorduğu soruları saymıştır. Grubun danışmanı “İlk bölümde tanımaya, son bölümde anlamlandırmaya çalıştınız.” demiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre hangi sınıfın üst düzey (çıkarım ve değerlendirme) soruları daha fazladır? Sayılarla gösteriniz.",
-     "beklenen": "8-B: 14+8=22; 8-A: 6+2=8",
-     "puan": 5
+     "kok": "<b>Danışmanın sözünü destekleyen iki değişikliği, grafikteki sayıları kullanarak yazınız.</b>",
+     "beklenen": "“Kim, nerede” soruları 14’ten 5’e düşmüş; “neden” soruları 4’ten 12’ye çıkmıştır. Kısmi puan: Sayılarla gösterilen her değişiklik 2,5 puandır; yalnız “arttı, azaldı” yazan cevap toplam 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "“Kim, nerede” soruları 14’ten 5’e düşmüş; “neden” soruları 4’ten 12’ye çıkmıştır.",
+      "kismi": "Sayılarla gösterilen her değişiklik 2,5 puandır; yalnız “arttı, azaldı” yazan cevap toplam 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "8-A sınıfının üst düzey soru sorma becerisini geliştirmek için bir etkinlik önerip nedenini açıklayınız.",
-     "beklenen": "Ör. \"Neden?\", \"Sence?\" ile başlayan soru kartlarıyla soru yazma; metindeki ipuçlarını tartışma",
-     "puan": 6
+     "kok": "<b>Romanın son bölümünde “neden” sorularının artmasının nedenini açıklayınız ve bu türde örnek bir soru yazınız.</b>",
+     "beklenen": "Kişiler ve yerler artık bilinmektedir; okur olayların nedenlerini ve kahramanların kararlarını birbirine bağlamaya çalışır. Örnek: “Kahraman, yıllar sonra evi neden satmaktan vazgeçti?” Kısmi puan: Açıklama 4 puan, “neden” türünde örnek soru 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kişiler ve yerler artık bilinmektedir; okur olayların nedenlerini ve kahramanların kararlarını birbirine bağlamaya çalışır. Örnek: “Kahraman, yıllar sonra evi neden satmaktan vazgeçti?”",
+      "kismi": "Açıklama 4 puan, “neden” türünde örnek soru 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 8-B: 14+8=22; 8-A: 6+2=8; b) Ör. \"Neden?\", \"Sence?\" ile başlayan soru kartlarıyla soru yazma; metindeki ipuçlarını tartışma",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 11 puan.",
-    "kismi": "a) 5 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun grafik: 8-A ve 8-B sınıflarının sorduğu soru türleri (bilgi 24/12, çıkarım 6/14, değerlendirme 2/8).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_15_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 4,
-   "gorsel": "gorseller/T8_3_15_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_04_v2.png",
+   "baglam_alani": "soru türleri",
+   "gorsel_islev": "Soru sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +195,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Küçük bir kasabada yaşayan Ayşe, okulunun kütüphanesinin kapatılacağını öğrenince arkadaşlarıyla bir imza kampanyası başlattı. Kasaba halkı da kampanyaya destek verdi ve kütüphane açık kaldı.\"\n\nBu metinle ilgili ikisi bilgi, ikisi çıkarım, ikisi değerlendirme olmak üzere altı soru yazınız. Her sorunun türünü belirtiniz ve bilgi sorularının cevaplarını yazınız.",
+   "kok": "“Kasabanın saat kulesi yirmi yıldır üçü on geçeyi gösteriyordu. Belediye onarım için usta getirince yaşlılar kulenin önünde toplandı: ‘Dokunmayın.’ Genç usta merdivende durdu, aşağıya baktı. Elindeki anahtarı cebine koydu, sonra yeniden çıkardı.”\n\n<b>Bu metinle ilgili ikisi bilgi, ikisi çıkarım, ikisi değerlendirme olmak üzere altı soru yazınız; her sorunun yanına türünü belirtiniz.</b> Ardından çıkarım sorularınızdan birini, metindeki ayrıntılara dayanarak en az beş cümleyle cevaplayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Üç düzeyde altı soru ve türleri.",
+   "beklenen": "Bilgi: Saat kulesi kaçı gösteriyor? Ustayı kim getirdi? Çıkarım: Yaşlılar saatin onarılmasını neden istemiyor? Usta anahtarı cebine koyup neden yeniden çıkardı? Değerlendirme: Sence usta saati onarmalı mı? Geçmişi olduğu gibi korumak her zaman doğru mudur? Cevap paragrafı bir görüş bildirir ve en az iki ayrıntıya dayanır. Puanlama: altı soru 24, türlerin doğru belirtilmesi 6, cevap paragrafı 15, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Altı uygun soru (30); türlerin doğru belirtilmesi (10); bilgi cevapları (6); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Türüne uygun her soru 4 puan, türün doğru yazılması 1 puandır. Cevap paragrafı metinden hiçbir ayrıntıya dayanmıyorsa o ölçütten en çok 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 140,
    "kod": "T8_3_15_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

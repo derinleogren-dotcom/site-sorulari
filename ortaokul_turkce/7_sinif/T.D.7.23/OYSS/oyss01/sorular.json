@@ -13,81 +13,91 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Barış, bir arkadaşının \"Kuşların Göçü\" sunumunu dinledikten sonra değerlendirme formunu doldurmuştur.",
+   "kok": "Belediye meclisinde söz alan bir mahallelinin konuşması yazıya geçirilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Forma göre sunumun en güçlü ve en zayıf yönlerini yazınız.",
-     "beklenen": "Güçlü: konuya hâkimiyet (5); zayıf: ses ve vurgu (2)",
-     "puan": 6
+     "kok": "<b>Konuşmadaki doğruluğu denetlenebilir bir bilgiyi ve bu bilginin nereden denetlenebileceğini yazınız.</b>",
+     "beklenen": "Bilgi: Geçen yıl bu sokakta dört bisikletlinin yaralanması (ya da sokağın 6 metre olması). Hastane, trafik ya da belediye kayıtlarından denetlenebilir; sokak ölçülebilir. Kısmi puan: Yalnız bilgiyi doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bilgi: Geçen yıl bu sokakta dört bisikletlinin yaralanması (ya da sokağın 6 metre olması). Hastane, trafik ya da belediye kayıtlarından denetlenebilir; sokak ölçülebilir.",
+      "kismi": "Yalnız bilgiyi doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sunumun toplam puanını yazınız ve en zayıf yön için bir öneri veriniz.",
-     "beklenen": "14/20; daha yüksek sesle, önemli yerleri vurgulayarak konuşmak",
-     "puan": 6
+     "kok": "<b>Konuşmadaki dayanaksız bir yargıyı yazınız ve neden dayanaksız olduğunu açıklayınız.</b>",
+     "beklenen": "“Bisiklet yolu olan sokaklarda herkes mutludur.” Hiçbir araştırma ya da kayıt gösterilmemiştir; “herkes” sözü aşırı genellemedir. Kısmi puan: Yalnız cümleyi doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Bisiklet yolu olan sokaklarda herkes mutludur.” Hiçbir araştırma ya da kayıt gösterilmemiştir; “herkes” sözü aşırı genellemedir.",
+      "kismi": "Yalnız cümleyi doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Güçlü: konuya hâkimiyet (5); zayıf: ses ve vurgu (2); b) 14/20; daha yüksek sesle, önemli yerleri vurgulayarak konuşmak",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: her yön 3; b: toplam 3, öneri 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sunum değerlendirme formu tablosu: konuya hâkimiyet 5, ses ve vurgu 2, görsel destek 4, süre kullanımı 3.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_D23_OYSS_01",
    "ogrenme_ciktisi": "T.D.7.23. Dinlediğini/izlediğini değerlendirebilme",
    "hafta": "1. Tema · 5-6. hafta · dinlediğini değerlendirme",
    "no": 1,
-   "gorsel": "gorseller/T7_D23_OYSS_01.png"
+   "gorsel": "gorseller/T7_D23_OYSS_01_v2.png",
+   "gorsel_islev": "Değerlendirilecek konuşma yalnız tutanaktadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ayşe, akşam haberlerinde su durumuyla ilgili bir haber dinlemiş ve spikerin iki sözünü not etmiştir.",
+   "kok": "Aynı konuyu anlatan iki konuşmacı üç ölçütle 5 üzerinden puanlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haberdeki tutarsızlığı kartlardaki ifadelerle açıklayınız.",
-     "beklenen": "Başta yağış azaldı ve barajlar %20 deniyor, sonda yağış normalin üzerinde ve kesinti yok deniyor; iki bilgi çelişiyor",
-     "puan": 6
+     "kok": "<b>İki konuşmacının güçlü yönlerini puanlarını kullanarak karşılaştırınız.</b>",
+     "beklenen": "Tülin'in güçlü yönü düzendir (5), örnek kullanımı zayıftır (2). Orhan'ın güçlü yönü örnek kullanımıdır (5), düzeni ve sesi 3'tür. Toplamları eşittir (11 – 11). Kısmi puan: Yalnız bir konuşmacının güçlü yönünü puanıyla yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tülin'in güçlü yönü düzendir (5), örnek kullanımı zayıftır (2). Orhan'ın güçlü yönü örnek kullanımıdır (5), düzeni ve sesi 3'tür. Toplamları eşittir (11 – 11).",
+      "kismi": "Yalnız bir konuşmacının güçlü yönünü puanıyla yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ayşe'nin doğru bilgiye ulaşmak için yapabileceği iki şeyi yazınız.",
-     "beklenen": "Meteoroloji/DSİ gibi resmî kurumların sitesine bakmak; başka güvenilir haber kaynaklarıyla karşılaştırmak",
-     "puan": 6
+     "kok": "<b>Bu konuyu 8 yaşındaki çocuklara anlatmak üzere hangi konuşmacıyı seçeceğinizi grafikteki bir veriyle gerekçelendiriniz.</b>",
+     "beklenen": "Orhan seçilir; örnek kullanımı 5'tir ve küçük çocuklar somut örneklerle daha kolay anlar. (Tülin'i, düzeni ya da sesi 5 ve 4 olduğu için seçip gerekçelendiren cevap da kabul edilir.) Kısmi puan: Seçimini veriye dayandırmayan ama uygun neden yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Orhan seçilir; örnek kullanımı 5'tir ve küçük çocuklar somut örneklerle daha kolay anlar. (Tülin'i, düzeni ya da sesi 5 ve 4 olduğu için seçip gerekçelendiren cevap da kabul edilir.)",
+      "kismi": "Seçimini veriye dayandırmayan ama uygun neden yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Başta yağış azaldı ve barajlar %20 deniyor, sonda yağış normalin üzerinde ve kesinti yok deniyor; iki bilgi çelişiyor; b) Meteoroloji/DSİ gibi resmî kurumların sitesine bakmak; başka güvenilir haber kaynaklarıyla karşılaştırmak",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: çelişkiyi iki ifadeyle göstermek 6, yalnız birini anmak 3; b: her uygun yol 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Haber spikerinin birbiriyle çelişen iki sözü kartı (yağış ve barajlar).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T7_D23_OYSS_02",
    "ogrenme_ciktisi": "T.D.7.23. Dinlediğini/izlediğini değerlendirebilme",
    "hafta": "1. Tema · 5-6. hafta · dinlediğini değerlendirme",
    "no": 2,
-   "gorsel": "gorseller/T7_D23_OYSS_02.png"
+   "gorsel": "gorseller/T7_D23_OYSS_02_v2.png",
+   "gorsel_islev": "Puanlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -133,43 +143,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "grafik",
+   "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulun kısa film gösteriminden sonra izleyiciler filmi 1 ile 5 yıldız arasında puanlamıştır.",
+   "kok": "“Rüzgâr Gülü” adlı radyo tiyatrosuna yazılan üç yorum numaralanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Filmi kaç öğrencinin puanladığını ve 3 yıldızın altında puan verenlerin sayısını yazınız.",
-     "beklenen": "26 öğrenci; 7 öğrenci (5+2)",
-     "puan": 5
+     "kok": "<b>Yorumlardan hangisinin gerekçeli bir değerlendirme olduğunu belirleyip nedenini yazınız.</b>",
+     "beklenen": "II. yorumdur; bir ölçüt (kişilerin ayırt edilmesi, seslendirme) belirtmekte ve oyundan kanıt (iki kardeşin aynı sesle konuşması) göstermektedir. Kısmi puan: Yalnız yorumun numarasını doğru yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "II. yorumdur; bir ölçüt (kişilerin ayırt edilmesi, seslendirme) belirtmekte ve oyundan kanıt (iki kardeşin aynı sesle konuşması) göstermektedir.",
+      "kismi": "Yalnız yorumun numarasını doğru yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak film hakkında gerekçeli bir genel yargı yazınız.",
-     "beklenen": "Film orta düzeyde bulunmuş: en çok 3 yıldız verilmiş; 4-5 yıldız 10, 1-2 yıldız 7 kişi",
-     "puan": 6
+     "kok": "<b>Öteki yorumlardan birini seçip gerekçeli bir değerlendirmeye dönüştürünüz.</b>",
+     "beklenen": "Örnek: “Rüzgâr ve kapı sesleri gerçek gibiydi, bu yüzden fırtına sahnesinde kendimi evin içinde sandım.” Ölçüt ve oyundan alınabilecek bir kanıt bulunmalıdır. Kısmi puan: Ölçüt yazıp kanıt göstermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Rüzgâr ve kapı sesleri gerçek gibiydi, bu yüzden fırtına sahnesinde kendimi evin içinde sandım.” Ölçüt ve oyundan alınabilecek bir kanıt bulunmalıdır.",
+      "kismi": "Ölçüt yazıp kanıt göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 26 öğrenci; 7 öğrenci (5+2); b) Film orta düzeyde bulunmuş: en çok 3 yıldız verilmiş; 4-5 yıldız 10, 1-2 yıldız 7 kişi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a: her sayı 2,5; b: yargı 3, grafiğe dayalı gerekçe 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Yatay çubuk grafik: kısa film gösterimine izleyicilerin verdiği yıldız puanları.",
+    "tur": "yorum",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_D23_OYSS_04",
    "ogrenme_ciktisi": "T.D.7.23. Dinlediğini/izlediğini değerlendirebilme",
    "hafta": "1. Tema · 5-6. hafta · dinlediğini değerlendirme",
    "no": 4,
-   "gorsel": "gorseller/T7_D23_OYSS_04.png"
+   "gorsel": "gorseller/T7_D23_OYSS_04_v2.png",
+   "gorsel_islev": "Yorumlar yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son zamanlarda izlediğiniz bir belgeseli, haberi ya da dinlediğiniz bir sunumu değerlendiren bir yazı yazınız. Yazınızda önce kullanacağınız en az dört değerlendirme ölçütünü belirtiniz (doğruluk, düzen, amaca uygunluk, sunum vb.); her ölçüte göre içeriğin güçlü ve zayıf yönlerini örneklerle açıklayınız ve gerekçeli bir genel yargıyla yazınızı bitiriniz.",
+   "kok": "Bir öğrenci kurultayında şu konuşma yapılmıştır:\n\n“Yaz tatili kısaltılmalıdır. Üç ay boyunca okuldan uzak kalan öğrenci öğrendiklerini unutur. Ablamın sınıfında yirmi sekiz kişiden on dokuzu, eylüldeki ilk sınavda hazirandaki sınavdan düşük aldı. Zaten tatil isteyenler çalışmayı sevmeyenlerdir. Tatil kısalırsa bütün sorunlar biter.”\n\n<b>Bu konuşmayı doğruluk, kanıt ve üslup ölçütlerine göre değerlendiren bir yazı yazınız.</b> Yazınızda konuşmanın en az bir güçlü, iki zayıf yönünü konuşmadan alıntılarla gösteriniz ve genel bir yargıya varınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ölçütleri belirleyip örneklerle değerlendiren ve gerekçeli yargıya varan yazı.",
+   "beklenen": "Güçlü yön: Görüş açıktır; 28 kişiden 19'unun notunun düşmesi sayısal bir kanıttır. Zayıf yönler: Tek sınıftan genelleme yapılmıştır; “Tatil isteyenler çalışmayı sevmeyenlerdir.” sözü kişileri suçlayan bir üsluptur; “bütün sorunlar biter” kanıtsız ve abartılıdır; notların düşmesinin başka nedenleri olabilir. Genel yargı bu bulgulara dayanmalıdır. Puanlama: ölçütlerin kullanılması 9, güçlü yön ve alıntı 10, iki zayıf yön ve alıntılar 20, genel yargı 6, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Dört ölçüt (8); ölçüt bazında örnekli değerlendirme (24); gerekçeli genel yargı (12); düzen ve yazım (9).",
-    "sifir": "Yazı yok."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Her zayıf yön 10 puandır: yönü belirleme 5, alıntıyla gösterme 5. Konuşmayı değil, yalnız tatil konusundaki kendi görüşünü anlatan yazı en çok 15 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_D23_OYSS_05",
    "ogrenme_ciktisi": "T.D.7.23. Dinlediğini/izlediğini değerlendirebilme",
    "hafta": "1. Tema · 5-6. hafta · dinlediğini değerlendirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yeni okula kaydolan Zehra, öğrenci kartındaki bilgileri kulüp başvuru formuna aktaracaktır.",
+   "kok": "Tersane gezisine katılacak Bora adına formu ablası dolduracaktır. Formdaki alanlar ve yönergeleri şöyledir:\n\n(1) Adı soyadı (BÜYÜK HARFLE)\n(2) Doğum tarihi (GG.AA.YYYY)\n(3) Ayakkabı numarası (rakamla)\n(4) Sağlık durumu (yalnız görevlinin bilmesi gerekeni kısaca yazınız)",
    "parts": [
     {
      "label": "a",
-     "kok": "Öğrenci kartındaki bilgileri formdaki dört alana, alanların yönergelerine uygun biçimde yazınız.",
-     "beklenen": "Z-E-H-R-A A-K-S-O-Y (her kutuya bir büyük harf); 418; 8-C; 21.09.2012",
-     "puan": 6
+     "kok": "<b>Dört alanı, mesajlardaki bilgilerden yararlanarak yönergelerine uygun biçimde doldurunuz.</b>",
+     "beklenen": "(1) BORA DENİZCİ (2) 04.09.2012 (3) 41 (4) Boyaya alerjisi var. (“Boya kokusuna alerjisi vardır.” gibi kısa ifadeler de kabul edilir.) Kısmi puan: Bilgisi ve biçimi doğru olan her alan 1,5 puandır; bilgisi doğru, biçimi yönergeye uymayan alan 0,5 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "(1) BORA DENİZCİ (2) 04.09.2012 (3) 41 (4) Boyaya alerjisi var. (“Boya kokusuna alerjisi vardır.” gibi kısa ifadeler de kabul edilir.)",
+      "kismi": "Bilgisi ve biçimi doğru olan her alan 1,5 puandır; bilgisi doğru, biçimi yönergeye uymayan alan 0,5 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bilgileri karttan aktarmanın ve tarihi istenen biçimde yazmanın yararını açıklayınız.",
-     "beklenen": "Bilgiler resmî belgeyle uyumlu ve hatasız olur; tarih biçimi okuyanın yanlış anlamasını önler.",
-     "puan": 6
+     "kok": "<b>Dördüncü alana mesajdaki hangi bilgilerin yazılmaması gerektiğini nedeniyle açıklayınız.</b>",
+     "beklenen": "Kek sevdiği ve heyecandan uyuyamadığı yazılmamalıdır; çünkü yönerge yalnız görevlinin sağlık açısından bilmesi gerekeni istemektedir. Bu bilgiler alınacak önlemi etkilemez. Kısmi puan: Yazılmaması gereken bilgiler 3 puan, yönergeye dayanan neden 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kek sevdiği ve heyecandan uyuyamadığı yazılmamalıdır; çünkü yönerge yalnız görevlinin sağlık açısından bilmesi gerekeni istemektedir. Bu bilgiler alınacak önlemi etkilemez.",
+      "kismi": "Yazılmaması gereken bilgiler 3 puan, yönergeye dayanan neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Z-E-H-R-A A-K-S-O-Y (her kutuya bir büyük harf); 418; 8-C; 21.09.2012; b) Bilgiler resmî belgeyle uyumlu ve hatasız olur; tarih biçimi okuyanın yanlış anlamasını önler.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Zehra'nın öğrenci kartı bilgileri ve doldurulacak kulüp başvuru formunun alan yönergeleri.",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_11_OYSS_01",
    "ogrenme_ciktisi": "T.8.4.11. Formları yönergelerine uygun doldurur.",
    "hafta": "Yazma · form doldurma",
    "no": 1,
-   "gorsel": "gorseller/T8_4_11_OYSS_01.png"
+   "gorsel": "gorseller/T8_4_11_OYSS_01_v2.png",
+   "gorsel_islev": "Bora’nın bilgileri yalnız mesajlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Deneme sınavından sonra öğretmen, bir öğrencinin optik cevap kâğıdından bir bölümü tahtaya yansıttı. Her satırda yalnızca bir yuvarlağın tam doldurulması gerekiyordu.",
+   "kok": "Bir sahaflar şenliğinde stant açmak isteyen Mahmut Bey’in formu görseldedir. Görevli, formda dört alanın yönergeye uymadığını belirlemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Optik formdaki beş satırdan hangilerinin geçersiz olduğunu nedenleriyle yazınız.",
-     "beklenen": "2 taşkın, 3 iki işaret, 4 tik, 5 boş",
-     "puan": 8
+     "kok": "<b>Yönergeye uymayan dört alanı ve nasıl doldurulması gerektiğini yazınız.</b>",
+     "beklenen": "Adı soyadı: “MAHMUT ERSÖZ” (büyük harfle). Başlama tarihi: “12.06.2026” (rakamla). Stant türü: Yalnız biri işaretlenmeli. İmza: Ad yazılmamalı, imza atılmalı. Kısmi puan: Doğru bulunan her alan 1 puan, doğru düzeltilen her alan 1 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Adı soyadı: “MAHMUT ERSÖZ” (büyük harfle). Başlama tarihi: “12.06.2026” (rakamla). Stant türü: Yalnız biri işaretlenmeli. İmza: Ad yazılmamalı, imza atılmalı.",
+      "kismi": "Doğru bulunan her alan 1 puan, doğru düzeltilen her alan 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Doğru işaretleme kuralını yazınız.",
-     "beklenen": "Tek yuvarlak tam dolu",
-     "puan": 4
+     "kok": "<b>Stant türünde iki kutunun birden işaretlenmesinin görevli için yaratacağı sorunu açıklayınız.</b>",
+     "beklenen": "Görevli, Mahmut Bey’e açık mı kapalı mı stant ayıracağını bilemez; yanlış yer ayırabilir ya da başvuruyu bekletip yeniden sormak zorunda kalır. Kısmi puan: “Kural bozulur.” gibi görevlinin yaşayacağı sorunu söylemeyen cevap 1 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Görevli, Mahmut Bey’e açık mı kapalı mı stant ayıracağını bilemez; yanlış yer ayırabilir ya da başvuruyu bekletip yeniden sormak zorunda kalır.",
+      "kismi": "“Kural bozulur.” gibi görevlinin yaşayacağı sorunu söylemeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 2 taşkın, 3 iki işaret, 4 tik, 5 boş; b) Tek yuvarlak tam dolu",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Cevap kâğıdı (optik form): beş satır, her satırda dört yuvarlak; 1. satırda bir yuvarlak tam dolu, 2. satırda yarım/taşkın işaret, 3. satırda iki yuvarlak dolu, 4. satırda tik atılmış, 5. satır boş.",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_11_OYSS_02",
    "ogrenme_ciktisi": "T.8.4.11. Formları yönergelerine uygun doldurur.",
    "hafta": "Yazma · form doldurma",
    "no": 2,
-   "gorsel": "gorseller/T8_4_11_V15.png"
+   "gorsel": "gorseller/T8_4_11_OYSS_02_v2.png",
+   "gorsel_islev": "Yönergeler ve yazılan bilgiler yalnız formdadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Rehberlik servisi, 8-A ve 8-B sınıflarının kulüp başvuru formlarında görülen hataları sınıflara göre karşılaştırmıştır.",
+   "kok": "Bir yarışmanın çevrim içi formunda beş soru vardır. Forma 200 kişi başlamış, her soruyu yanıtlayanların sayısı grafikte gösterilmiştir. Formun 4. sorusu şöyledir: “Kendinizi en az 500 sözcükle tanıtınız.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre iki sınıf arasındaki farkın en büyük olduğu hata türünü ve farkı yazınız.",
-     "beklenen": "Boş alan; 14 − 5 = 9 form.",
-     "puan": 5
+     "kok": "<b>En çok kişinin formu hangi iki soru arasında bıraktığını ve bu kişi sayısını yazınız.</b>",
+     "beklenen": "3. ve 4. sorular arasında; 184’ten 88’e düştüğü için 96 kişi formu bırakmıştır. Kısmi puan: Yalnız soruları doğru belirleyen 3 puan, farkı yanlış hesaplayan 4 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "3. ve 4. sorular arasında; 184’ten 88’e düştüğü için 96 kişi formu bırakmıştır.",
+      "kismi": "Yalnız soruları doğru belirleyen 3 puan, farkı yanlış hesaplayan 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "8-B'de en sık görülen hatayı önlemek için forma eklenebilecek bir yönerge cümlesi yazınız.",
-     "beklenen": "İmza eksik (11); ör. \"Formu imzalamadan teslim etmeyiniz; imza alanı zorunludur.\"",
-     "puan": 6
+     "kok": "<b>4. sorunun yönergesini, formu yarıda bırakanları azaltacak biçimde yeniden yazınız ve değişikliğinizi açıklayınız.</b>",
+     "beklenen": "Örnek: “Yarışmayla ilgili bir çalışmanızı en çok 50 sözcükle anlatınız.” Uzunluk kısaltılmış, neyin anlatılacağı belirtilmiştir; böylece soru daha kısa sürede ve kolay yanıtlanır. Kısmi puan: Açık ve kısa yeni yönerge 3 puan, değişikliğin nedeni 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yarışmayla ilgili bir çalışmanızı en çok 50 sözcükle anlatınız.” Uzunluk kısaltılmış, neyin anlatılacağı belirtilmiştir; böylece soru daha kısa sürede ve kolay yanıtlanır.",
+      "kismi": "Açık ve kısa yeni yönerge 3 puan, değişikliğin nedeni 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Boş alan; 14 − 5 = 9 form.; b) İmza eksik (11); ör. \"Formu imzalamadan teslim etmeyiniz; imza alanı zorunludur.\"",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplu sütun grafiği: 8-A/8-B hatalı form sayıları — boş alan 14/5, yanlış tarih biçimi 9/4, imza eksik 3/11, okunaksız yazı 6/7.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_11_OYSS_04",
    "ogrenme_ciktisi": "T.8.4.11. Formları yönergelerine uygun doldurur.",
    "hafta": "Yazma · form doldurma",
    "no": 4,
-   "gorsel": "gorseller/T8_4_11_OYSS_04.png"
+   "gorsel": "gorseller/T8_4_11_OYSS_04_v2.png",
+   "gorsel_islev": "Soruları yanıtlayanların sayısı yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzun bilim kulübüne başvuru formu hazırlayınız ve kendi bilgilerinizle doldurunuz. Formda yönerge, en az bir zorunlu alan (yıldızlı), tarih alanı, tek seçimli ve çok seçimli birer soru ile imza alanı bulunsun.",
+   "kok": "Mahallenizde düzenlenecek uçurtma atölyesi için bir kayıt formu gerekmektedir.\n\n<b>Atölyenin kayıt formunu hazırlayınız ve bir katılımcı için doldurunuz. Formda yönergesi yazılmış en az altı alan bulundurunuz: iki zorunlu alan, bir tarih alanı, yalnız bir seçeneğin işaretlendiği bir soru, birden çok seçeneğin işaretlenebildiği bir soru ve imza yeri.</b> Formun başına, nasıl doldurulacağını ve ne zaman teslim edileceğini anlatan kısa bir açıklama yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Yönergeli, eksiksiz doldurulmuş başvuru formu.",
+   "beklenen": "Başlık ve açıklama (doldurma biçimi, son teslim günü ve yeri); yıldızlı alanlar (ad soyad, veli telefonu gibi); tarih (GG.AA.YYYY); tek seçimli soru (sabah ya da öğleden sonra); çok seçimli soru (getirebileceğiniz malzemeler); imza yeri; bütün alanların kendi yönergesine uygun doldurulması. Puanlama: açıklama 9, altı alan 24 (her biri 4), alanların yönergeye uygun doldurulması 12, düzen, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Yönerge (10); zorunlu ve tarih alanları (12); seçim soruları (12); doğru doldurma ve imza (10); düzen (9).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Yönergesi yazılmayan her alan 2 puan; hazırlanıp doldurulmayan form doldurma ölçütünden puan almaz; tek ve çok seçimli sorular ayrılmamışsa 4 puan düşülür.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_4_11_OYSS_05",
    "ogrenme_ciktisi": "T.8.4.11. Formları yönergelerine uygun doldurur.",
    "hafta": "Yazma · form doldurma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

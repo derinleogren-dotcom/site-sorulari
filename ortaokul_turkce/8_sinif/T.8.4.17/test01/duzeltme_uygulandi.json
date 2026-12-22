@@ -1,0 +1,647 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "çizgi roman kulübü",
+   "kok": "Bir çizgi roman kulübünün dergisi, öğrencilerden ürün istemektedir.\n\n<b>Hangi öğrencinin ürünü çağrıdaki koşulların tümüne uygundur?</b>",
+   "dogru": "Beren: 5 sayfalık, renksiz, yeni çizilmiş bir uzay serüveni",
+   "yanlis": {
+    "Uras: 4 sayfalık, renksiz, geçen yıl sergilenmiş bir orman öyküsü": "Sayfa ve renk koşulunu denetler, “başka yerde yer almamış” koşulunu atlar.",
+    "Lina: 9 sayfalık, renksiz, yeni çizilmiş bir dedektif serüveni": "Yeni ve renksiz olmasını yeterli bulur; ürün en çok altı sayfa olabilir.",
+    "Eymen: 3 sayfalık, renkli, yeni çizilmiş bir deniz masalı": "Kısa ve yeni olmasına bakar; dergi siyah beyaz basılmaktadır."
+   },
+   "ilke": "Bir ürünü paylaşmadan önce yayının bütün koşulları tek tek denetlenir.",
+   "sonuc": "Beş sayfa altı sayfa sınırının içindedir, renksizdir ve yeni çizildiği için başka yerde yayımlanmamıştır. Ötekiler sırasıyla yayımlanmamış olma, sayfa ve renk koşuluna takılır.",
+   "gorsel_islev": "Derginin koşulları yalnız çağrı kartındadır.",
+   "belge": {
+    "tur": "kunye",
+    "baslik": "KAREDEN KAREYE · ÇAĞRI",
+    "alanlar": [
+     [
+      "Uzunluk",
+      "En çok 6 sayfa"
+     ],
+     [
+      "Baskı",
+      "Siyah beyaz"
+     ],
+     [
+      "Koşul",
+      "Başka yerde yer almamış olmalı"
+     ],
+     [
+      "Konu",
+      "Serbest"
+     ]
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "dergiye e-posta",
+   "kok": "Bir dergi, yazı gönderenlerden adını, sınıfını, yazının türünü ve sözcük sayısını bildirmelerini istemektedir.\n\n<b>Yayın kurulu bu e-postayı alınca göndericiye hangi soruyu yöneltmek zorunda kalır?</b>",
+   "dogru": "“Yazınız kaç sözcükten oluşuyor?”",
+   "yanlis": {
+    "“Yazınız hangi türde yazıldı?”": "“Öykü” sözcüğünü başlık sayar; “otogarda geçen bir öykü” sözü türü bildirmektedir.",
+    "“Kaçıncı sınıfta okuyorsunuz?”": "Sınıfın rakamla yazılmasını bekler; “ortaokulun son yılı” 8. sınıfı gösterir.",
+    "“Yazıyı kimin adıyla basalım?”": "Adın konu satırında olmamasını eksiklik sayar; ad e-postanın sonunda yazılıdır."
+   },
+   "ilke": "Yazısını paylaşan kişi, istenen bilgilerin tümünü eksiksiz iletir.",
+   "sonuc": "E-postada tür (öykü), sınıf (ortaokulun son yılı) ve ad (Hazar Tuna) vardır. “İki sayfa kadar” sözü ise sözcük sayısını vermez; bu bilgi eksiktir.",
+   "gorsel_islev": "Göndericinin yazdıkları yalnız e-postadadır.",
+   "belge": {
+    "tur": "eposta",
+    "kimden": "hazar.tuna@posta.example",
+    "kime": "Kıyı Dergisi",
+    "konu": "Yeni bir yazı",
+    "metin": [
+     "Merhaba,",
+     "Ekte, otogarda geçen bir öykümü gönderiyorum. İki sayfa kadar tuttu. Ortaokulun son yılındayım, dergide ilk kez yer almak istiyorum.",
+     "Hazar Tuna"
+    ]
+   }
+  },
+  {
+   "no": 3,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "öyküye gelen yorumlar",
+   "kok": "İpek, “Son Peron” adlı öyküsünü bir edebiyat sitesinde paylaşmış ve dört yorum almıştır.\n\n<b>Hangi yorum, İpek’in öyküsünü geliştirmesine en somut katkıyı sağlar?</b>",
+   "secenekler": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Olumlu olmasını yeterli bulur; neyin beğenildiği söylenmediği için yazar bundan yararlanamaz.",
+    "B": "Sert eleştiriyi dürüst sayar; yorum bir yer göstermediğinden neyin düzeltileceği belli değildir.",
+    "D": "Uzun ve sıcak yorumu seçer; okur öyküyü değil kendi anısını anlatmaktadır."
+   },
+   "ilke": "Yararlı geri bildirim, metnin belli bir yerini gösterir ve okurun orada ne yaşadığını açıklar.",
+   "sonuc": "Üçüncü yorum, sorunun yerini (ikinci bölüm) ve türünü (konuşanın anlaşılmaması) söylemektedir. İpek bu bilgiyle hangi satırları düzelteceğini bilir.",
+   "gorsel_islev": "Okur yorumları yalnız görseldedir.",
+   "belge": {
+    "tur": "yorum",
+    "baslik": "Son Peron · Yorumlar",
+    "yorumlar": [
+     [
+      "Sude",
+      "Bayıldım, kalemine sağlık!"
+     ],
+     [
+      "Taner",
+      "Olmamış, hiç sarmadı."
+     ],
+     [
+      "Funda",
+      "İkinci bölümde üç kişi konuşuyor ama hangi sözü kimin söylediğini karıştırdım."
+     ],
+     [
+      "Halit",
+      "Ben de yıllar önce bir peronda dedemi beklemiştim, o günleri hatırladım."
+     ]
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "sokakta şiir",
+   "kok": "Bir öğrenci, yazdığı şiirleri mahallesinde bu yolla paylaşmıştır.\n\n<b>Sahneden bu paylaşım yoluyla ilgili hangi sonuç çıkarılır?</b>",
+   "dogru": "Yazılar, okumayı planlamamış kişilere de ulaşmaktadır.",
+   "yanlis": {
+    "Yazılar, yalnız çağrılmış konuklara gösterilmektedir.": "Sokakta duranları davetli sanır; ellerinde filelerle, bisikletle geçerken durmuşlardır.",
+    "Yazılar, okuyanların evlerine götürmesi için asılmıştır.": "Mandalla asılan kâğıtların alınabileceğini düşünür; sahnede kimse kâğıt almamaktadır.",
+    "Yazılar, yazarın okurlarını göremediği bir yerdedir.": "İnternet paylaşımının özelliğini buraya taşır; öğrenci kapı eşiğinden okurları izlemektedir."
+   },
+   "ilke": "Paylaşım ortamı, yazının kimlere ve nasıl ulaşacağını belirler.",
+   "sonuc": "Şiirler iki ev arasındaki çamaşır ipine asılmıştır. Pazardan dönen kadın, bisikletli çocuk ve fırıncı yollarının üstünde durup okumaktadır. Bu kişiler oraya şiir okumak için gelmemiştir.",
+   "gorsel_islev": "Paylaşımın nasıl yapıldığı yalnız sahnededir.",
+   "istem": "A narrow sunny neighbourhood street with old stone houses. A clothesline stretched between two houses holds about eight sheets of paper hung with wooden clothespins, each sheet showing only faint grey scribble lines, no readable writing. Three passers-by have stopped to read: a middle-aged woman carrying net shopping bags full of vegetables, a boy about 10 holding his bicycle, and a baker in a floury apron with a tray of bread. In a doorway at the side a teenage girl with short curly hair, holding a pen, watches them shyly and smiles. Nobody takes a sheet. No readable text, no numbers."
+  },
+  {
+   "no": 5,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "bağ bozumu anıları",
+   "kok": "Köyündeki bağ bozumlarını yazan Gülce, yazısını önce anlattığı kişilerle, yani köyün seksen yaşını aşmış bağcılarıyla paylaşmak istemektedir. Bu kişiler internet kullanmamakta ve küçük yazıları okuyamamaktadır.\n\n<b>Gülce tablodaki ortamlardan hangisini seçmelidir?</b>",
+   "dogru": "Köy kahvesinde okuma",
+   "yanlis": {
+    "Köyün internet sayfası": "Köyle ilgili ortamı uygun bulur; bağcılar internet kullanmamaktadır.",
+    "Kasaba gazetesi": "Basılı olmasını yeterli sayar; gazetenin yazıları küçük puntoyla basılmaktadır.",
+    "Muhtarlık panosu": "Bağcıların köyde olmasına bakar; panodaki yazı da okunmayı gerektirir."
+   },
+   "ilke": "Paylaşım ortamı, ulaşılmak istenen okurun olanaklarına göre seçilir.",
+   "sonuc": "Bağcılar internet kullanamaz ve küçük yazıları okuyamaz. Tablodaki ortamlardan yalnız sesli okumada okurun yazıyı görmesi gerekmez; kahve bağcıların bulunduğu yerdir.",
+   "gorsel_islev": "Ortamların gerektirdikleri yalnız tablodadır.",
+   "belge": {
+    "tur": "tablo",
+    "basliklar": [
+     "Ortam",
+     "Okurdan beklenen"
+    ],
+    "satirlar": [
+     [
+      "Köyün internet sayfası",
+      "İnternete bağlanmak"
+     ],
+     [
+      "Kasaba gazetesi",
+      "Küçük puntolu yazıyı okumak"
+     ],
+     [
+      "Muhtarlık panosu",
+      "A4 kâğıdındaki yazıyı okumak"
+     ],
+     [
+      "Köy kahvesinde okuma",
+      "Dinlemek"
+     ]
+    ]
+   }
+  },
+  {
+   "no": 6,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "internet günlüğü",
+   "kok": "Bir öğrenci, internet günlüğünde paylaştığı yazının hangi bölümünü kaç kişinin okuduğunu grafikte görmüştür.\n\n<b>Buna göre</b>\n\nI. İlk iki paragraf, yazıyı açanların çoğunu tutmuştur.\nII. Okurlar en çok, yazının üçüncü paragrafına gelindiğinde ayrılmıştır.\nIII. Yazıyı açanların yarısından çoğu son paragrafı da okumuştur.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "İlk paragraflardaki azalmayı büyük bir kayıp sayar; 1000 kişinin 850’si ikinci paragrafı okumuştur.",
+    "C": "Düşüşün yerini belirlemez ve son sütunu oranlamaz; 250, 1000’in dörtte biridir.",
+    "D": "Baştaki ilgiyi görmez, son sayının 1000’in yarısını aştığını sanır."
+   },
+   "ilke": "Okur verisi, yazarın hangi bölümü yeniden ele alması gerektiğini gösterir.",
+   "sonuc": "I doğrudur: İkinci paragrafta hâlâ 850 okur vardır. II doğrudur: Üçüncü paragrafta 550 kişi birden azalmıştır. III yanlıştır: Son paragrafı 250 kişi okumuştur.",
+   "gorsel_islev": "Bölümleri okuyanların sayısı yalnız grafiktedir.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "sutun",
+    "baslik": "Bölümü okuyan kişi sayısı",
+    "etiketler": [
+     "Başlık",
+     "1. par.",
+     "2. par.",
+     "3. par.",
+     "Son par."
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       1000,
+       920,
+       850,
+       300,
+       250
+      ]
+     ]
+    ]
+   },
+   "uyaran": "grafik"
+  },
+  {
+   "no": 7,
+   "karar": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "terzi atölyesi",
+   "kok": "Terzi atölyesinde gönüllü çalışan Meryem, aynı etkinliği iki ayrı ortamda duyurmuştur.\n\n<b>Meryem’in iki metni farklı uzunlukta yazmasının nedeni hangisidir?</b>",
+   "dogru": "Okurun her ortamda ayıracağı sürenin farklı olması",
+   "yanlis": {
+    "Etkinliğin iki ortamda farklı günlerde duyurulması": "Metinlerdeki ayrıntı farkını tarih farkı sanır; ikisi de cumartesiyi bildirmektedir.",
+    "Afişi okuyanların etkinliğe katılma hakkının olmaması": "Kısa metni eksik bilgi sayar; afişte herkes çağrılmaktadır.",
+    "Dergi okurlarının etkinliği daha önceden biliyor olması": "Uzun anlatımı bilinen konuya bağlar; bilinseydi bu kadar açıklama gerekmezdi."
+   },
+   "ilke": "Yazar, paylaşacağı ortamda okurun nasıl ve ne kadar süreyle okuyacağını düşünerek yazar.",
+   "sonuc": "Afiş durakta geçerken görülür, birkaç saniyede okunmalıdır. Dergi ise oturup okunur; öykü ve ayrıntı taşıyabilir. Bilgi aynı, ayrılan süre farklıdır.",
+   "gorsel_islev": "Karşılaştırılacak iki metin yalnız kartlardadır.",
+   "belge": {
+    "tur": "kartlar",
+    "kartlar": [
+     [
+      "Durak afişi",
+      "Eski ceketin çöp değil! Cumartesi, Terzi Atölyesi. Gel, birlikte onaralım."
+     ],
+     [
+      "Dergi yazısı",
+      "Geçen ay bir ceket geldi atölyeye; kolu sökük, astarı yırtık. Sahibi atmaya kıyamamıştı. Üç kişi iki saatte onardık. Cumartesi günü kapımız, eskisine kıyamayan herkese açık…"
+     ]
+    ],
+    "numara": "",
+    "sutun": 1
+   }
+  },
+  {
+   "no": 8,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "günlük taslağı",
+   "kok": "Arın, herkese açık internet günlüğünde yayımlayacağı yazının taslağını annesine göstermiştir. Annesi, güvenlik açısından bir cümlenin çıkarılmasını istemiştir.\n\n<b>Annesinin çıkarılmasını istediği cümle hangisidir?</b>",
+   "secenekler": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Mahalleden söz edilmesini tehlikeli bulur; kedi beslemek kimsenin güvenliğini etkilemez.",
+    "B": "Kedinin adını kişisel bilgi sayar; bu ad ailenin yerini ya da düzenini ele vermez.",
+    "D": "Duygunun yazılmasını özel bulur; üzüntüyü anlatmak kötü niyetli birine bilgi vermez."
+   },
+   "ilke": "Herkese açık yazılarda adres, düzenli saatler ve evin boş ya da korumasız olduğu zamanlar paylaşılmaz.",
+   "sonuc": "Üçüncü cümle, çocukların her salı gecesi evde yalnız olduğunu bildirir. Adres verilmese de bu bilgi, onları tanıyan kötü niyetli biri için tehlike oluşturabilir.",
+   "gorsel_islev": "Taslaktaki cümleler yalnız web sayfasındadır.",
+   "belge": {
+    "tur": "web",
+    "adres": "www.arinin-gunlugu.example/taslak",
+    "baslik": "Sokağımızın kedisi",
+    "metin": [
+     "(I) Mahallemizde herkesin beslediği bir kedi var. (II) Adını Zeytin koyduk. (III) Annemler nöbette olduğundan salı geceleri evde kardeşimle yalnızız, o da pencereye geliyor. (IV) Bu salı gelmeyince çok üzüldüm."
+    ]
+   }
+  },
+  {
+   "no": 9,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "arkadaşın şiiri",
+   "kok": "Tolga, arkadaşı Yaren’in kendisine gösterdiği şiiri bir sitede paylaşmıştır.\n\n<b>Buna göre</b>\n\nI. Tolga, şiiri kimin yazdığını belirtmiştir.\nII. Şairin adının yazılması, izin alma gereğini ortadan kaldırmıştır.\nIII. Yaren, yazdığını kiminle paylaşacağına kendisi karar vermek istemektedir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Yaren’in üzüntüsünü beğenilmeme korkusu sayar; “önce bana sorsaydın” sözü karar hakkını gösterir.",
+    "B": "Kaynak göstermeyi izinle bir tutar; ad yazmak, özel bir metni yayımlama hakkı vermez.",
+    "D": "Ad yazıldığını atlar ve bunun yeterli olduğunu düşünür; Yaren’in sözü tersini gösterir."
+   },
+   "ilke": "Başkasının yazısını paylaşırken hem yazarın adı belirtilir hem de yayımlanmamışsa izni alınır.",
+   "sonuc": "I doğrudur: Tolga “Adını da yazdım.” der. II yanlıştır: Yaren izin alınmamasına üzülmüştür. III doğrudur: Şiiri henüz kimseyle paylaşmak istemediğini söylemektedir.",
+   "gorsel_islev": "İki arkadaşın sözleri yalnız konuşma balonlarındadır.",
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Tolga",
+      "Şiirini siteye koydum, altına adını da yazdım. Çok beğenildi!"
+     ],
+     [
+      "Yaren",
+      "Adımı yazman iyi ama önce bana sorsaydın."
+     ],
+     [
+      "Tolga",
+      "Güzeldi, herkes okusun istedim."
+     ],
+     [
+      "Yaren",
+      "Ben daha kimse okusun istemiyordum."
+     ]
+    ]
+   }
+  },
+  {
+   "no": 10,
+   "karar": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "uzay istasyonu yazısı",
+   "kok": "Uzay istasyonunda bitki yetiştirilmesini anlatan yazısını okul sitesine gönderecek olan Efe, yapacağı işleri kartlara yazmıştır.\n\n<b>Kartlardaki işlerin en uygun sırası hangisidir?</b>",
+   "secenekler": [
+    "1 – 4 – 2 – 3",
+    "2 – 3 – 1 – 4",
+    "4 – 1 – 2 – 3",
+    "4 – 2 – 3 – 1"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Önce yayımlayıp sonra düzeltmeyi düşünür; okurlar hatalı yazıyla karşılaşır.",
+    "B": "Taslak olmadan görüş alınabileceğini sanır; arkadaşının okuyacağı bir metin henüz yoktur.",
+    "C": "Taslağı hemen siteye gönderir; alınan görüşün yayımlanan yazıya katkısı kalmaz."
+   },
+   "ilke": "Yazı; taslak, görüş alma, düzeltme ve yayımlama sırasıyla okura hazırlanır.",
+   "sonuc": "Görüş alabilmek için önce taslak gerekir (4). Arkadaşı okuyunca (2) anlaşılmayan yerler düzeltilir (3), yazı ancak bundan sonra gönderilir (1).",
+   "gorsel_islev": "Sıralanacak işler yalnız kartlardadır.",
+   "belge": {
+    "tur": "kartlar",
+    "kartlar": [
+     [
+      "",
+      "Yazıyı okul sitesine göndermek"
+     ],
+     [
+      "",
+      "Uzayla ilgilenmeyen bir arkadaşına okutmak"
+     ],
+     [
+      "",
+      "Arkadaşının anlamadığı yerleri yeniden yazmak"
+     ],
+     [
+      "",
+      "İlk taslağı yazmak"
+     ]
+    ],
+    "numara": "1",
+    "sutun": 1
+   }
+  },
+  {
+   "no": 11,
+   "karar": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "okur değişince",
+   "kok": "Çağan, mercanların beslenmesini anlatan yazısını sekizinci sınıfların bilim dergisinde yayımlamıştır. Yazıda “fotosentez” ve “polip” gibi terimler vardır. Aynı yazıyı bu kez anaokulundaki çocuklara okuyacaktır.\n\n<b>Çağan yazısında hangi değişikliği yapmalıdır?</b>",
+   "dogru": "Terimlerin yerine benzetmeler koyup cümleleri kısaltmalıdır.",
+   "yanlis": {
+    "Terimleri koruyup her birinin sözlük tanımını eklemelidir.": "Açıklamayı yeterli bulur; sözlük tanımı okuma bilmeyen çocuk için yeni terimler demektir.",
+    "Yararlandığı kaynakları çoğaltıp ölçümleri tabloyla vermelidir.": "Bilimsel yazıyı güçlendirmeyi düşünür; tablo ve kaynakça bu dinleyiciye seslenmez.",
+    "Bilgileri değiştirip mercanların konuştuğunu gerçek diye anlatmalıdır.": "İlgi çekmek için doğruluktan vazgeçer; sadeleştirme, yanlış bilgi vermek değildir."
+   },
+   "ilke": "Aynı bilgi, okurun yaşına ve bildiklerine göre yeniden yazılarak paylaşılır.",
+   "sonuc": "Anaokulu çocuğu terim bilmez ve uzun cümleyi izleyemez. “Mercanın minik ağızları” gibi bir benzetme ve kısa cümleler bilgiyi bozmadan onun anlayacağı düzeye getirir.",
+   "gorsel": null
+  },
+  {
+   "no": 12,
+   "karar": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "su altı fotoğraf yazıları",
+   "kok": "Su altı fotoğraflarını yazıyla anlatan bir öğrenci, yazısıyla her iki yaş grubunun da yarısından fazlasına ulaşmak istemektedir. Yazıyı yalnız iki ortamda paylaşabilecektir. Ankete katılan herkes tek ortam seçmiştir.\n\n<b>Öğrenci hangi iki ortamı seçmelidir?</b>",
+   "dogru": "Blog ve kahve panosu",
+   "yanlis": {
+    "Blog ve yerel gazete": "Gençlerde %75’e ulaşınca durur; altmış yaş üstünde toplam %40’ta kalır.",
+    "Blog ve okul panosu": "Yalnız gençleri düşünür; altmış yaş üstünde iki ortamın toplamı %10’dur.",
+    "Gazete ve kahve panosu": "Yaşlılardaki %90’ı yeterli bulur; gençlerde bu iki ortamın toplamı %20’dir."
+   },
+   "ilke": "Birden çok okur grubu hedefleniyorsa her seçenek bütün gruplar için ayrı ayrı hesaplanır.",
+   "sonuc": "Blog ve kahve panosu gençlerde 60+5=%65, altmış yaş üstünde 5+55=%60 eder. İki grupta da yarıyı aşan tek seçenek budur.",
+   "gorsel_islev": "Yaş gruplarının tercihleri yalnız grafiktedir.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "sutun",
+    "baslik": "Yerel yazıları nerede okursunuz? (%)",
+    "etiketler": [
+     "Blog",
+     "Okul panosu",
+     "Gazete",
+     "Kahve panosu"
+    ],
+    "seriler": [
+     [
+      "13–18 yaş",
+      [
+       60,
+       20,
+       15,
+       5
+      ]
+     ],
+     [
+      "60 yaş üstü",
+      [
+       5,
+       5,
+       35,
+       55
+      ]
+     ]
+    ]
+   },
+   "uyaran": "grafik"
+  },
+  {
+   "no": 13,
+   "karar": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "mercan resifi yazısı",
+   "kok": "Bir çevre dergisi, Pamir’in yazısını yayımlamadan önce bir cümlesini onun onayıyla değiştirmiştir.\n\n<b>Derginin bu değişikliği yapmasının nedeni nedir?</b>",
+   "dogru": "Cümledeki bilgi yanlışını düzeltmek",
+   "yanlis": {
+    "Cümledeki yazım yanlışını gidermek": "Her düzeltmeyi yazım yanlışı sayar; ilk cümlede yanlış yazılmış sözcük yoktur.",
+    "Cümledeki kişisel bilgileri çıkarmak": "Güvenlik denetimiyle karıştırır; cümlede kişilerle ilgili bir bilgi bulunmaz.",
+    "Cümledeki alıntıya kaynak göstermek": "Yeni cümlede kaynak eklendiğini sanır; kaynak ya da yazar adı verilmemiştir."
+   },
+   "ilke": "Yazı paylaşılmadan önce yalnız yazım değil, bilgilerin doğruluğu da denetlenir.",
+   "sonuc": "Taslakta mercanlar bitki olarak tanıtılmıştır. Yayımlanan cümlede ise hayvan oldukları belirtilmiştir. Değişen, cümlenin verdiği bilgidir.",
+   "gorsel_islev": "Değiştirilen cümle yalnız tablodadır.",
+   "belge": {
+    "tur": "tablo",
+    "basliklar": [
+     "",
+     "Cümle"
+    ],
+    "satirlar": [
+     [
+      "Taslak",
+      "Mercanlar, denizin dibinde yetişen renkli bitkilerdir."
+     ],
+     [
+      "Yayımlanan",
+      "Mercanlar, denizin dibinde topluca yaşayan küçük hayvanlardır."
+     ]
+    ]
+   }
+  },
+  {
+   "no": 14,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "açık havada okuma",
+   "kok": "Bir öğrenci, yazdığı öyküyü parktaki açık hava sahnesinde okumaktadır.\n\n<b>Öğrenci, dinleyicilerden gelen tepkilere göre okuyuşunda neyi değiştirmelidir?</b>",
+   "dogru": "Sesini arka sıralara da ulaştırmalıdır.",
+   "yanlis": {
+    "Öyküsünün konusunu hemen değiştirmelidir.": "Arkadakilerin hareketini sıkılma sayar; ön sıradakiler öyküden etkilenip gözlerini silmektedir.",
+    "Okumayı kesip dinleyicilere soru sormalıdır.": "El kaldırma sanır; arkadakiler ellerini kulaklarının arkasına götürmüştür.",
+    "Kâğıdını bırakıp öyküyü ezberden anlatmalıdır.": "Sorunu kâğıttan okumaya bağlar; önde oturanlar bu okuyuşu ilgiyle izlemektedir."
+   },
+   "ilke": "Yazısını sesli paylaşan kişi, dinleyicinin sözsüz tepkilerini de geri bildirim olarak değerlendirir.",
+   "sonuc": "Ön sıradakiler duygulanmıştır, yani öykü etkilidir. Arka sıradakiler öne eğilip ellerini kulaklarına götürmüştür; bu, duymakta zorlandıklarını gösterir.",
+   "gorsel_islev": "Dinleyicilerin tepkisi yalnız sahnededir.",
+   "istem": "Small open-air stone amphitheatre in a park in the evening. On the stage a teenage boy in a checked shirt reads from a few sheets of paper held close to his chest, speaking softly, no microphone. Front row: three listeners clearly moved, one woman wipes a tear with a tissue, a man leans forward smiling sadly. Back rows, far away: four listeners strain to hear, each cupping a hand behind an ear and leaning forward, one with a puzzled face. No phones, nobody asleep, no text, no numbers."
+  },
+  {
+   "no": 15,
+   "karar": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "beğeni sayısı",
+   "kok": "Bir öğrenci, “Çok beğeni alan her yazı iyi yazılmıştır.” demiştir.\n\n<b>Hangi durum öğrencinin bu yargısını çürütür?</b>",
+   "dogru": "Gezi yazısı, kapaktaki yavru kedi yüzünden 900 beğeni aldı; okuyanlar anlatılanı izleyemediğini yazdı.",
+   "yanlis": {
+    "Öykü 900 beğeni aldı; onu okuyan yarışma kurulu da olayların akışını ve anlatımını başarılı buldu.": "Beğeni sayısının yüksekliğine bakar; burada yazı gerçekten iyi olduğu için yargı desteklenir.",
+    "Şiir yalnız üç beğeni aldı; okuyanlar dizelerdeki ölçünün ve anlamın sık sık bozulduğunu belirtti.": "Yazının kötü olmasını yeterli bulur; şiir çok beğeni almadığından yargının koşuluna uymaz.",
+    "Anı yazısı elli beğeni aldı; okurlar sonunu merak ettiklerini ve devamını beklediklerini söyledi.": "Az beğeniyle iyi yazının bir arada olmasını çürütme sanır; yargı az beğenilenlerden söz etmez."
+   },
+   "ilke": "“Her” diyen yargıyı, koşulu taşıyıp sonuca uymayan bir örnek çürütür.",
+   "sonuc": "Koşul çok beğeni almak, sonuç iyi yazılmış olmaktır. Gezi yazısı 900 beğeni almış ama okurları anlatılanı izleyememiştir; beğeni yazıya değil fotoğrafa gelmiştir.",
+   "gorsel": null
+  },
+  {
+   "no": 16,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "apartman yönetimi",
+   "kok": "Apartman sakinleri için bir etkinlik düzenleyen Aylin, yazdığı afişi asmadan önce kontrol etmektedir.\n\n<b>Okurun etkinliğe katılabilmesi için afişe hangi bilgi eklenmelidir?</b>",
+   "dogru": "Değişimin yapılacağı gün ve saat",
+   "yanlis": {
+    "Değişimin apartmandaki yeri": "Yer bilgisini göremez; afişte çatı katı yazılıdır.",
+    "Yanında getirilecek kitap sayısı": "Sayının verilmediğini sanır; afişte iki kitap istendiği belirtilmiştir.",
+    "Etkinliği düzenleyen kişinin adı": "Her duyuruda ad bulunması gerektiğini düşünür; Aylin’in adı ve dairesi altta yazılıdır."
+   },
+   "ilke": "Duyuru yazısı paylaşılmadan önce “kim, ne, nerede, ne zaman” soruları okurun gözüyle sınanır.",
+   "sonuc": "Afişte etkinlik, yer, getirilecek kitap ve düzenleyen vardır. Günün ve saatin yazılmaması nedeniyle okur ne zaman geleceğini bilemez.",
+   "gorsel_islev": "Duyuru metni yalnız afiştedir.",
+   "belge": {
+    "tur": "afis",
+    "baslik": "KİTAP DEĞİŞİM GÜNÜ",
+    "alt": "Rafında bekleyen kitap, komşunun aradığı kitaptır.",
+    "satirlar": [
+     "İki kitap getir, iki kitap götür.",
+     "Yer: Çatı katındaki ortak oda"
+    ],
+    "dip": "Aylin · Daire 9"
+   }
+  },
+  {
+   "no": 17,
+   "karar": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "iki farklı görüş",
+   "kok": "Köy kahvesinde geçen öyküsünü iki arkadaşına okutan Vural, birbirine karşıt iki görüş almıştır.\n\n<b>Vural’ın bu görüşlerden yararlanmak için ne yapması gerekir?</b>",
+   "dogru": "Sonun açık kalmasını isteyip istemediğine göre karar vermeli",
+   "yanlis": {
+    "İlk gelen görüş olduğu için hemen yeni bir son yazmalı": "Geliş sırasını ölçüt yapar; öteki okur aynı sonu öykünün en güçlü yeri saymaktadır.",
+    "Övgü içerdiği için yalnız ikinci görüşü dikkate almalı": "Beğenilmeyi doğruluk sayar; ilk okurun takıldığı yer incelenmeden bırakılır.",
+    "Görüşler çeliştiği için ikisini de değerlendirme dışı tutmalı": "Çelişkiyi yararsızlık sanır; iki görüş de öykünün sonuna dikkat çekmektedir."
+   },
+   "ilke": "Geri bildirim emir değildir; yazar onu, metinle ne yapmak istediğine göre tartar.",
+   "sonuc": "İki okur da aynı yere, öykünün sonuna takılmıştır. Biri belirsiz, öteki düşündürücü bulmuştur. Vural sonu bilerek açık bıraktıysa koruyabilir, istemeden olduysa bir ipucu ekleyebilir.",
+   "gorsel_islev": "Okurların görüşleri yalnız mesajlardadır.",
+   "belge": {
+    "tur": "mesaj",
+    "kisi": "Öykü grubu",
+    "mesajlar": [
+     [
+      "Dilay",
+      "Sonunda adam kahveye döndü mü, dönmedi mi? Anlamadım, eksik gibi.",
+      "20.02"
+     ],
+     [
+      "Rıfkı",
+      "Bence en güzel yeri sonu. Kapının aralık kalması beni bütün gece düşündürdü.",
+      "20.10"
+     ]
+    ]
+   }
+  },
+  {
+   "no": 18,
+   "karar": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "yarışma takvimi",
+   "kok": "Bir deneme yarışmasına katılacak olan Gökçe’nin yazısı, postayla en geç 30 Nisan’da kurula ulaşmalıdır. Taslağı hazır olan Gökçe, kalan işlerin süresini şemaya yazmıştır. Bir iş bitmeden öteki başlamamaktadır.\n\n<b>Gökçe bu işlere en geç hangi gün başlamalıdır?</b>",
+   "secenekler": [
+    "16 Nisan",
+    "19 Nisan",
+    "20 Nisan",
+    "25 Nisan"
+   ],
+   "cevap": "A",
+   "celdiriciler": {
+    "B": "Yeniden yazma için gereken üç günü hesaba katmaz; 11 günü geri sayar.",
+    "C": "Postanın dört gününü unutur; yazının o gün gönderilmesi yeterli değil, ulaşması gerekir.",
+    "D": "Yalnız öğretmenin okuma süresini çıkarır; sonraki işlere zaman kalmaz."
+   },
+   "ilke": "Paylaşım için verilen son günden geriye doğru bütün aşamaların süresi çıkarılır.",
+   "sonuc": "Okuma 5, yeniden yazma 3, temize çekme 2, posta 4 gün; toplam 14 gündür. 30 Nisan’dan 14 gün geri gidilince 16 Nisan bulunur.",
+   "gorsel_islev": "Aşamaların süreleri yalnız akış şemasındadır.",
+   "belge": {
+    "tur": "akis",
+    "baslik": "Kalan işler",
+    "adimlar": [
+     [
+      "Öğretmenin okuması",
+      "· 5 gün"
+     ],
+     [
+      "Görüşlere göre yeniden yazma",
+      "· 3 gün"
+     ],
+     [
+      "Temize çekme",
+      "· 2 gün"
+     ],
+     [
+      "Postayla ulaşması",
+      "· 4 gün"
+     ]
+    ]
+   }
+  },
+  {
+   "no": 19,
+   "karar": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "dil kursu panosu",
+   "kok": "Bir dil kursunda, panoya asılacak şiir son kez okunurken bir yazım yanlışı fark edilmiştir.\n\n<b>Yazım yanlışı hangi dizededir?</b>",
+   "secenekler": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "“Yalnız” sözcüğünü yanlış sanır; sözcük “yalın”dan gelir ve bu biçimde yazılır.",
+    "C": "“Birkaç” sözcüğünün ayrı yazılması gerektiğini düşünür; belgisiz sözcük bitişik yazılır.",
+    "D": "“Hiçbiri” sözcüğünü ayrı yazmak ister; bu sözcük de bitişik yazılır."
+   },
+   "ilke": "Yazı okurla buluşmadan önce, sık karıştırılan sözcükler yazım kılavuzundan denetlenir.",
+   "sonuc": "İkinci dizedeki “herkez” sözcüğünün doğru yazımı “herkes”tir. “Yalnız”, “birkaç” ve “hiçbiri” sözcükleri doğru yazılmıştır.",
+   "gorsel_islev": "Dizeler yalnız görseldedir.",
+   "belge": {
+    "tur": "siir",
+    "baslik": "Gece Dersi",
+    "dizeler": [
+     "I. Yalnız bir lamba yanıyordu masamda,",
+     "II. Herkez uykudaydı o saatte;",
+     "III. Birkaç sözcük öğrendim karanlıktan,",
+     "IV. Hiçbiri sözlükte yoktu."
+    ]
+   }
+  },
+  {
+   "no": 20,
+   "karar": "yenile",
+   "kurgu": "KG11",
+   "baglam_alani": "iki başlık denemesi",
+   "kok": "Bir öğrenci, internet günlüğündeki yazısının iki başlığından hangisinin daha çok okur çektiğini öğrenmek istemektedir. Okur sayısındaki farkın yalnız başlıktan kaynaklandığından emin olmalıdır.\n\n<b>Öğrenci denemesini nasıl yapmalıdır?</b>",
+   "dogru": "Aynı yazıyı aynı saatte, iki benzer gruba farklı başlıkla göndermeli",
+   "yanlis": {
+    "Aynı yazıyı bir gruba sabah, ötekine gece farklı başlıkla göndermeli": "Başlığı değiştirirken saati de değiştirir; farkın nedeni gönderme saati olabilir.",
+    "İki ayrı yazıyı aynı saatte, iki benzer gruba farklı başlıkla göndermeli": "Saati ve grubu eşitler ama yazıları değiştirir; okurlar konuya göre seçmiş olabilir.",
+    "Aynı yazıyı aynı saatte, gençlere ve yaşlılara farklı başlıkla göndermeli": "Okur gruplarını eşitlemez; fark başlıktan değil yaştan kaynaklanabilir."
+   },
+   "ilke": "Bir etkenin sonucunu ölçerken ötekiler eşit tutulur.",
+   "sonuc": "Merak edilen etken başlıktır. Yazı, saat ve okur grubu aynı ya da benzer kalırsa okunma sayısındaki fark yalnız başlıkla açıklanabilir.",
+   "gorsel": null
+  }
+ ]
+}

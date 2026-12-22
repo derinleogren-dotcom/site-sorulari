@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, Duru ile Kuzey'in aynı metne yazdığı özetleri dört ölçüte göre değerlendirmiştir.",
+   "kok": "Yerel bir gazetede şu haber yayımlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencinin özetinin daha başarılı olduğunu tablodan iki gerekçeyle yazınız.",
-     "beklenen": "Duru; ana fikre yer vermiş, gereksiz ayrıntı yok, uzunluğu uygun",
-     "puan": 6
+     "kok": "<b>Haberin özetinde yer alması gereken üç bilgiyi yazınız.</b>",
+     "beklenen": "Tramvay kazısında taş bir ocak bulundu; ocak Roma döneminden kalma; kazı durdu ve hat birkaç metre kaydırılacak. Kısmi puan: Her temel bilgi 2 puandır; işçinin sözü ya da derinlik gibi ayrıntılar puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tramvay kazısında taş bir ocak bulundu; ocak Roma döneminden kalma; kazı durdu ve hat birkaç metre kaydırılacak.",
+      "kismi": "Her temel bilgi 2 puandır; işçinin sözü ya da derinlik gibi ayrıntılar puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kuzey'e ve Duru'ya özetlerini geliştirmeleri için birer öneri yazınız.",
-     "beklenen": "Kuzey: ayrıntıları çıkarıp ana fikri ekleyerek kısaltmalı; Duru: kendi yorumunu özetten çıkarmalı",
-     "puan": 6
+     "kok": "<b>Haberi en çok yirmi sözcükle özetleyiniz.</b>",
+     "beklenen": "Örnek: \"Tramvay kazısında Roma döneminden kalma bir ocak bulundu; çalışma durduruldu, hattın birkaç metre kaydırılmasına karar verildi.\" (16 sözcük) Kısmi puan: Üç temel bilgiyi içermek 4 puan (iki bilgi 2 puan), yirmi sözcüğü aşmamak 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Tramvay kazısında Roma döneminden kalma bir ocak bulundu; çalışma durduruldu, hattın birkaç metre kaydırılmasına karar verildi.\" (16 sözcük)",
+      "kismi": "Üç temel bilgiyi içermek 4 puan (iki bilgi 2 puan), yirmi sözcüğü aşmamak 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Duru; ana fikre yer vermiş, gereksiz ayrıntı yok, uzunluğu uygun; b) Kuzey: ayrıntıları çıkarıp ana fikri ekleyerek kısaltmalı; Duru: kendi yorumunu özetten çıkarmalı",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Özet değerlendirme tablosu: dört ölçüt, Duru ve Kuzey'in özetleri için Evet/Hayır sonuçları.",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_13_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.13. Okuduklarını özetler.",
    "hafta": "2. Tema · özetleme",
    "no": 1,
-   "gorsel": "gorseller/T8_3_13_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_13_OYSS_01_v2.png",
+   "gorsel_islev": "Metin yalnız gazete sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kütüphanenin tanıtım panosu için Ozan'ın doldurduğu kitap tanıtım kartı aşağıdadır.",
+   "kok": "Özgün metin: “Balıkçılar eskiden ağlarını kışın onarırdı. Onarım, kahvede toplanıp konuşmanın da bahanesiydi. Naylon ağlar gelince onarım azaldı. Kahveler boşaldı, ustaların bildiği düğümler de unutuldu.” İbrahim bu metni özetlemeye çalışmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Karttaki özete alınmaması gereken cümleleri numaralarıyla yazınız ve her birinin neden çıkarılması gerektiğini açıklayınız.",
-     "beklenen": "(2) kitabın içeriğiyle ilgisiz; (4) gereksiz ayrıntı; (6) kişisel yorum",
-     "puan": 6
+     "kok": "<b>Taslaktan çıkarılması gereken iki cümleyi numarasıyla belirleyip nedenlerini yazınız.</b>",
+     "beklenen": "(2): Metinde çayla ilgili bilgi yoktur, özete bilgi eklenmiştir. (4): Özetleyenin kişisel görüşüdür. Kısmi puan: Her doğru numara 1 puan, her doğru neden 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "(2): Metinde çayla ilgili bilgi yoktur, özete bilgi eklenmiştir. (4): Özetleyenin kişisel görüşüdür.",
+      "kismi": "Her doğru numara 1 puan, her doğru neden 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Özeti en çok 40 kelimeyle yeniden yazınız.",
-     "beklenen": "Ör. \"Toroslarda yaşayan yavru bir ceylan, avcılardan kaçarken annesinden ayrılır. Yaşlı bir çobanın yardımıyla annesine yeniden kavuşur.\"",
-     "puan": 6
+     "kok": "<b>Taslakta eksik kalan sonucu ekleyerek metni en çok iki cümleyle özetleyiniz.</b>",
+     "beklenen": "Örnek: \"Balıkçılar kışın kahvede toplanıp ağ onarırdı. Naylon ağlar yaygınlaşınca onarım azaldı, bu buluşmalar ve eski düğümler unutuldu.\" Kısmi puan: Değişimin nedeni (naylon ağ) 2 puan, eksik sonuç (kahvelerin boşalması ya da düğümlerin unutulması) 3 puan, iki cümle sınırı 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Balıkçılar kışın kahvede toplanıp ağ onarırdı. Naylon ağlar yaygınlaşınca onarım azaldı, bu buluşmalar ve eski düğümler unutuldu.\"",
+      "kismi": "Değişimin nedeni (naylon ağ) 2 puan, eksik sonuç (kahvelerin boşalması ya da düğümlerin unutulması) 3 puan, iki cümle sınırı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) (2) kitabın içeriğiyle ilgisiz; (4) gereksiz ayrıntı; (6) kişisel yorum; b) Ör. \"Toroslarda yaşayan yavru bir ceylan, avcılardan kaçarken annesinden ayrılır. Yaşlı bir çobanın yardımıyla annesine yeniden kavuşur.\"",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kitap tanıtım kartı: kitap adı, tür ve gereksiz ayrıntı ile yorum içeren altı cümlelik özet.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_13_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.13. Okuduklarını özetler.",
    "hafta": "2. Tema · özetleme",
    "no": 2,
-   "gorsel": "gorseller/T8_3_13_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_13_OYSS_02_v2.png",
+   "gorsel_islev": "Özet taslağı yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, 400 kelimelik bir metne yazılan özetlerin uzunluğunu ölçüp grafiğe işlemiştir. Hedef uzunluk 80-120 kelimedir.",
+   "kok": "Altı ana düşüncesi olan 500 sözcüklük bir metin için dört özet yazılmıştır. Özetlerin 100–150 sözcük olması istenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre özeti hedef uzunlukta olan öğrencileri yazınız; Cemre'nin özetinde hangi hatanın yapılmış olabileceğini açıklayınız.",
-     "beklenen": "Baran (95) ve Ozan (110); Cemre gereksiz ayrıntılara yer vermiş, metni kopyalamış olabilir.",
-     "puan": 6
+     "kok": "<b>Hem uzunluk hem içerik bakımından yeterli olan özeti tablodaki verilerle belirleyiniz; L özetinin eksiğini yazınız.</b>",
+     "beklenen": "Yeterli özet K'dir: 145 sözcükle sınırın içindedir ve altı ana düşüncenin tümünü içerir. L, 60 sözcükle sınırın altındadır ve ana düşüncelerin yalnız üçünü içerir. Kısmi puan: K'yi belirlemek 2 puan, iki veriyle desteklemek 2 puan, L'nin eksiğini veriyle yazmak 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yeterli özet K'dir: 145 sözcükle sınırın içindedir ve altı ana düşüncenin tümünü içerir. L, 60 sözcükle sınırın altındadır ve ana düşüncelerin yalnız üçünü içerir.",
+      "kismi": "K'yi belirlemek 2 puan, iki veriyle desteklemek 2 puan, L'nin eksiğini veriyle yazmak 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Nisa'nın özetinin çok kısa olmasının özette hangi soruna yol açabileceğini açıklayınız.",
-     "beklenen": "Ana olay ya da ana düşüncelerden bazıları atlanmış, özet metni tam yansıtmıyor olabilir.",
-     "puan": 5
+     "kok": "<b>M ve N özetlerini yazanlara, tablodaki farklı sorunlarına uygun birer öneri yazınız.</b>",
+     "beklenen": "M: Bütün ana düşünceler vardır ama özet uzundur; örnek ve ayrıntıları çıkarmalıdır. N: Uzunluğu uygundur ama iki ana düşünce eksiktir; ayrıntılardan yer açıp bunları eklemelidir. Kısmi puan: Her sorunun doğru belirlenmesi 1 puan, her uygun öneri 1,5 puandır; iki özete aynı öneriyi yazan cevap en çok 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "M: Bütün ana düşünceler vardır ama özet uzundur; örnek ve ayrıntıları çıkarmalıdır. N: Uzunluğu uygundur ama iki ana düşünce eksiktir; ayrıntılardan yer açıp bunları eklemelidir.",
+      "kismi": "Her sorunun doğru belirlenmesi 1 puan, her uygun öneri 1,5 puandır; iki özete aynı öneriyi yazan cevap en çok 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Baran (95) ve Ozan (110); Cemre gereksiz ayrıntılara yer vermiş, metni kopyalamış olabilir.; b) Ana olay ya da ana düşüncelerden bazıları atlanmış, özet metni tam yansıtmıyor olabilir.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 11 puan.",
-    "kismi": "a) 6 puan; b) 5 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yatay sütun grafik: 400 kelimelik metne yazılan özetlerin uzunluğu (Cemre 210, Baran 95, Nisa 40, Ozan 110, Lina 160 kelime); hedef 80-120.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_13_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.13. Okuduklarını özetler.",
    "hafta": "2. Tema · özetleme",
    "no": 4,
-   "gorsel": "gorseller/T8_3_13_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_13_OYSS_04_v2.png",
+   "gorsel_islev": "Sözcük sayıları ve ana düşünce sayıları yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Yapay zekâ günlük hayatımızda giderek daha fazla yer alıyor. Telefonlarımızdaki sesli asistanlar, alışveriş sitelerinin bize önerdiği ürünler ve harita uygulamalarının gösterdiği en kısa yollar yapay zekâ sayesinde çalışıyor. Bu teknoloji, işlerimizi kolaylaştırıp zaman kazandırıyor. Ancak uzmanlar, kişisel bilgilerimizin korunmasına dikkat etmemiz gerektiği konusunda uyarıyor.\"\n\nYukarıdaki metni en çok 40 kelimeyle özetleyiniz. Ardından özetinize hangi bilgileri alıp hangilerini neden dışarıda bıraktığınızı açıklayınız.",
+   "kok": "“Kan, fabrikada üretilemeyen tek ilaçtır, derler. Doğrusu, hâlâ yalnız insandan alınabiliyor. Üstelik uzun süre saklanamıyor; alyuvarlar soğukta en çok altı hafta kadar dayanıyor. Bu yüzden kan merkezleri bir kez çok bağış almayı değil, az ama düzenli bağış almayı ister. Oysa insanlar çoğunlukla deprem gibi büyük olaylarda kuyruğa giriyor, sonra unutuyor. Geçen yıl kuyrukta tanıştığım bir öğretmen, her mevsim başında bağış yaptığını söylemişti. Takvimine de ‘ilkbahar’ yerine ‘kan’ yazıyormuş.”\n\n<b>Bu metni 35–45 sözcükle özetleyiniz; ardından özetinize almadığınız iki bilgiyi ve bunları neden dışarıda bıraktığınızı açıklayan bir paragraf yazınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Yapay zekânın yararları ve kişisel veri uyarısını içeren kısa özet ve gerekçe.",
+   "beklenen": "Özette şu düşünceler bulunur: Kan yalnız insandan alınır; uzun süre saklanamaz; bu yüzden düzenli bağış gerekir; insanlar ise çoğunlukla büyük olaylarda bağış yapar. Dışarıda bırakılanlar: öğretmenin anısı, takvime yazdığı söz, \"fabrikada üretilemeyen tek ilaç\" benzetmesi, haftanın sayısı gibi ayrıntılar. Gerekçe: Bunlar ana düşünceyi örnekler, çıkarılınca düşünce eksilmez.",
    "puanlama_anahtari": {
     "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ana fikir ve temel bilgi (20); kısalık/kendi sözcükleri (13); seçim gerekçesi (13); yazım (7).",
-    "sifir": "Metin yok."
+    "kismi": "Dört temel düşünce 24 puan (her biri 6), kendi sözcükleriyle ve yorum katmadan anlatım 8 puan, 35–45 sözcük sınırı 4 puan (5 sözcüğe kadar sapma 2 puan), iki bilgi ve gerekçesi 11 puan, yazım ve noktalama 6 puan.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_13_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.13. Okuduklarını özetler.",
    "hafta": "2. Tema · özetleme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

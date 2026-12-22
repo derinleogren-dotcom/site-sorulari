@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci grubu, \"Spor ve sağlık\" konulu bir metin için önerilen dört başlığı tabloda üç ölçüte göre değerlendirmiştir.",
+   "kok": "Bir dergiye gönderilen bu yazıya “Fırıncı” başlığı konmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabloya göre üç ölçütü de karşılayan başlığı yazınız. \"Dünden Bugüne Futbol\" başlığının hangi ölçütü karşılamadığını nedeniyle açıklayınız.",
-     "beklenen": "Hareket Et, Sağlıklı Kal. \"Dünden Bugüne Futbol\" konuyu kapsamaz; çünkü metin sporun sağlığa etkisini anlatır, futbolun tarihini değil.",
-     "puan": 6
+     "kok": "<b>“Fırıncı” başlığının yazının bütününü yansıtıp yansıtmadığını gerekçesiyle değerlendiriniz.</b>",
+     "beklenen": "Tam yansıtmaz. Başlık yalnız kişiyi söyler; yazıda asıl anlatılan, ekmek kokusunun sokaktaki insanları birbirine bağlaması ve fırın kapanınca bunun yitmesidir. Çok genel kaldığı için okura içeriği sezdirmez. Kısmi puan: “Yansıtmaz.” deyip gerekçe yazmayan 2 puan, gerekçesinde yazıdan ayrıntı göstermeyen 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tam yansıtmaz. Başlık yalnız kişiyi söyler; yazıda asıl anlatılan, ekmek kokusunun sokaktaki insanları birbirine bağlaması ve fırın kapanınca bunun yitmesidir. Çok genel kaldığı için okura içeriği sezdirmez.",
+      "kismi": "“Yansıtmaz.” deyip gerekçe yazmayan 2 puan, gerekçesinde yazıdan ayrıntı göstermeyen 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Üçüncü sıradaki başlığı, üç ölçütü de karşılayacak biçimde yeniden yazınız.",
-     "beklenen": "Ör. \"Spor Kalbe, Kasa, Ruha İyi Gelir\" (kısa, konuyu kapsayan, ilgi çekici)",
-     "puan": 6
+     "kok": "<b>Yazıya daha uygun bir başlık yazınız ve başlığınızın dayandığı ayrıntıyı belirtiniz.</b>",
+     "beklenen": "Örnek: “Sokağın Çalar Saati” (sokağın ekmek kokusuyla uyanması), “Kokusu Giden Sokak” (fırın kapanınca kimsenin kapıya çıkmaması). Kısmi puan: Uygun başlık 3 puan, yazıdan gösterilen dayanak 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Sokağın Çalar Saati” (sokağın ekmek kokusuyla uyanması), “Kokusu Giden Sokak” (fırın kapanınca kimsenin kapıya çıkmaması).",
+      "kismi": "Uygun başlık 3 puan, yazıdan gösterilen dayanak 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Hareket Et, Sağlıklı Kal. \"Dünden Bugüne Futbol\" konuyu kapsamaz; çünkü metin sporun sağlığa etkisini anlatır, futbolun tarihini değil.; b) Ör. \"Spor Kalbe, Kasa, Ruha İyi Gelir\" (kısa, konuyu kapsayan, ilgi çekici)",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: \"Spor ve sağlık\" metnine önerilen dört başlığın üç ölçüte (konuyu kapsama, kısalık, dikkat çekicilik) göre ✓/✗ değerlendirmesi.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_19_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.19. Metnin içeriğine uygun başlık/başlıklar belirler.",
    "hafta": "2. Tema · başlık belirleme",
    "no": 1,
-   "gorsel": "gorseller/T8_3_19_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_19_OYSS_01_v2.png",
+   "gorsel_islev": "Yazı yalnız sayfadadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul kütüphanesinin okuma şenliği için hazırlanan afişin başlığı henüz yazılmamıştır.",
+   "kok": "Bir müzenin yeni sergisi için hazırlanan afişte başlık yeri boş bırakılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Afişteki bilgileri kullanarak en fazla beş kelimelik dikkat çekici bir başlık yazınız.",
-     "beklenen": "Ör. \"Kitaplarla Dolu Bir Hafta\", \"Oku, Takas Et, Kazan!\"",
-     "puan": 5
+     "kok": "<b>Sergi için en çok beş sözcükten oluşan, ilgi çekici bir başlık yazınız.</b>",
+     "beklenen": "Örnekler: “İpin Ucundaki Bin Yıl”, “Gökyüzünün Kâğıt Tarihi”, “Mektup Taşıyan Uçurtmalar”. Beş sözcüğü aşmayan ve afişteki bilgilerle uyumlu her başlık kabul edilir. Kısmi puan: Afişle uyumlu olup ilgi çekici olmayan (“Uçurtma Sergisi” gibi) ya da beş sözcüğü aşan başlık 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnekler: “İpin Ucundaki Bin Yıl”, “Gökyüzünün Kâğıt Tarihi”, “Mektup Taşıyan Uçurtmalar”. Beş sözcüğü aşmayan ve afişteki bilgilerle uyumlu her başlık kabul edilir.",
+      "kismi": "Afişle uyumlu olup ilgi çekici olmayan (“Uçurtma Sergisi” gibi) ya da beş sözcüğü aşan başlık 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Başlığınızın afişteki hangi bilgilere dayandığını ve neden dikkat çekici olduğunu açıklayınız.",
-     "beklenen": "Etkinliklerin bir hafta sürmesi, takas ve ödül maddelerine dayanır; kısa ve çağrı içerdiği için ilgi çeker.",
-     "puan": 7
+     "kok": "<b>Başlığınızın afişteki hangi iki bilgiye dayandığını yazınız ve ilgi çekmesini sağlayan yönünü açıklayınız.</b>",
+     "beklenen": "Örnek: “İpin Ucundaki Bin Yıl” başlığı, bin yıllık çizimlere ve uçurtma örneklerine dayanır. “İpin ucu” sözü uçurtmayı doğrudan söylemeden sezdirdiği için merak uyandırır. Kısmi puan: Afişten gösterilen her bilgi 2 puan, ilgi çekici yönün açıklanması 3 puandır.",
+     "puan": 7,
+     "puanlama": {
+      "tam_cevap": "Örnek: “İpin Ucundaki Bin Yıl” başlığı, bin yıllık çizimlere ve uçurtma örneklerine dayanır. “İpin ucu” sözü uçurtmayı doğrudan söylemeden sezdirdiği için merak uyandırır.",
+      "kismi": "Afişten gösterilen her bilgi 2 puan, ilgi çekici yönün açıklanması 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ör. \"Kitaplarla Dolu Bir Hafta\", \"Oku, Takas Et, Kazan!\"; b) Etkinliklerin bir hafta sürmesi, takas ve ödül maddelerine dayanır; kısa ve çağrı içerdiği için ilgi çeker.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 5 puan; b) 7 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Afiş taslağı: başlığı \"?\" olan okuma şenliği afişi; dört etkinlik maddesi ve tarih.",
+    "tur": "afis",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_19_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.19. Metnin içeriğine uygun başlık/başlıklar belirler.",
    "hafta": "2. Tema · başlık belirleme",
    "no": 2,
-   "gorsel": "gorseller/T8_3_19_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_19_OYSS_02_v2.png",
+   "gorsel_islev": "Serginin bilgileri yalnız afiştedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, başlık çalışmalarından önce ve sonra yapılan iki yazılıda öğrencilerin başlık hatalarını saymıştır.",
+   "kok": "Bir yerel gazete, itfaiyeye gelen çağrıları gösteren grafiği “İtfaiyenin İşi Azaldı” başlığıyla yayımlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre en çok azalan hata türünü ve hiç değişmeyen hata türünü sayılarla yazınız.",
-     "beklenen": "En çok azalan: yalnız bir paragrafı kapsama (12'den 5'e, 7 azalma). Değişmeyen: ana fikri cümle olarak yazma (4).",
-     "puan": 6
+     "kok": "<b>Başlığın grafikteki verilerle uyuşup uyuşmadığını, toplam çağrı sayılarını hesaplayarak belirleyiniz.</b>",
+     "beklenen": "Uyuşmaz. 2024’te 420 + 90 + 140 = 650, 2025’te 310 + 95 + 260 = 665 çağrı gelmiştir. Yalnız yangın çağrıları azalmış, toplam 15 artmıştır. Kısmi puan: İki toplamı doğru bulup başlıkla karşılaştırmayan 4 puan, yalnız yangın sayılarını karşılaştıran 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Uyuşmaz. 2024’te 420 + 90 + 140 = 650, 2025’te 310 + 95 + 260 = 665 çağrı gelmiştir. Yalnız yangın çağrıları azalmış, toplam 15 artmıştır.",
+      "kismi": "İki toplamı doğru bulup başlıkla karşılaştırmayan 4 puan, yalnız yangın sayılarını karşılaştıran 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. yazılıda en sık görülen hatayı belirleyip bu hatadan kaçınmak için öğrencilere bir öneri yazınız.",
-     "beklenen": "Metinde olmayan konu (6). Öneri: Başlığı yazdıktan sonra metindeki anahtar kelimelerle karşılaştırın; metinde geçmeyen bir konuyu başlığa koymayın.",
-     "puan": 6
+     "kok": "<b>Grafikteki asıl değişimi doğru yansıtan yeni bir haber başlığı yazınız ve dayandığı verileri belirtiniz.</b>",
+     "beklenen": "Örnek: “Yangın Çağrısı Azaldı, Kurtarma Çağrısı Arttı” (yangın 420’den 310’a inmiş, kurtarma 140’tan 260’a çıkmıştır). Kısmi puan: Verilerle uyumlu başlık 3 puan, dayandığı sayılar 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yangın Çağrısı Azaldı, Kurtarma Çağrısı Arttı” (yangın 420’den 310’a inmiş, kurtarma 140’tan 260’a çıkmıştır).",
+      "kismi": "Verilerle uyumlu başlık 3 puan, dayandığı sayılar 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok azalan: yalnız bir paragrafı kapsama (12'den 5'e, 7 azalma). Değişmeyen: ana fikri cümle olarak yazma (4).; b) Metinde olmayan konu (6). Öneri: Başlığı yazdıktan sonra metindeki anahtar kelimelerle karşılaştırın; metinde geçmeyen bir konuyu başlığa koymayın.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun grafik: başlık hatalarının 1. ve 2. yazılıdaki sayısı (yalnız bir paragrafı kapsama 12→5, metinde olmayan konu 8→6, çok uzun başlık 6→2, ana fikri cümle olarak yazma 4→4).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_19_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.19. Metnin içeriğine uygun başlık/başlıklar belirler.",
    "hafta": "2. Tema · başlık belirleme",
    "no": 4,
-   "gorsel": "gorseller/T8_3_19_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_19_OYSS_04_v2.png",
+   "gorsel_islev": "İki yılın çağrı sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okul bahçemizdeki ağaçlar\" konusunda iki paragraflık bir yazı yazınız. Yazınız için üç farklı başlık öneriniz: biri konuyu, biri ana fikri yansıtsın, biri de merak uyandırsın. Bu başlıklardan hangisini seçtiğinizi gerekçesiyle açıklayınız.",
+   "kok": "“Kaybolan bir ses” konusunda iki paragraflık bir yazı yazınız. Yazınızda eskiden duyulan, bugün pek duyulmayan bir sesi (eskicinin seslenişi, daktilo tıkırtısı, çeşme başı konuşmaları gibi) anlatınız. <b>Yazınıza biri konuyu, biri ana fikri yansıtan, biri de merak uyandıran üç başlık belirleyiniz; hangisini seçtiğinizi yazınızdan bir ayrıntıyla gerekçelendiriniz.</b>",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Konu, ana fikir ve merak odaklı üç başlık ve gerekçeli seçim.",
+   "puan": 52,
+   "beklenen": "Tek bir sesi ve onun taşıdığı anlamı işleyen iki paragraf; örnek başlıklar: konu “Daktilonun Tıkırtısı”, ana fikir “Her Ses Bir Dönemi Taşır”, merak “Gece Kim Yazıyordu?”; yazıdaki bir ayrıntıya dayanan seçim gerekçesi. Puanlama: yazının içeriği 18, üç başlık 15 (her biri 5), seçimin gerekçesi 10, anlatım ile yazım ve noktalama 9 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Yazı (15); üç başlık türü (21); gerekçe (10); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 52 puan.",
+    "kismi": "İstenen yönü taşımayan ama yazıya uygun her başlık 2 puan; yazıdan ayrıntı göstermeyen gerekçe 4 puan; tek paragraflık yazı içerik ölçütünden 9 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_19_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.19. Metnin içeriğine uygun başlık/başlıklar belirler.",
    "hafta": "2. Tema · başlık belirleme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

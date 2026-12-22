@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul meclisi başkanı Arda'nın konuşmasından dört ifade aşağıda numaralandırılmıştır.",
+   "kok": "Bir kadın kooperatifinin başkanı, tanıtım toplantısındaki konuşmasında kartlardaki dört cümleyi kurmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "İfadeleri tutarlı ya da tutarsız olarak sınıflandırınız; tutarsız ifadeleri hangi ifadelerle çeliştikleriyle birlikte belirtiniz.",
-     "beklenen": "1 tutarlı; 2 tutarlı; 3 tutarsız (1. ifadede 120 öğrenci dendi, 3'te 80); 4 tutarsız (2. ifadede açık kaldı dendi, 4'te kapalıydı)",
-     "puan": 8
+     "kok": "<b>Birbiriyle tutarlı olan cümleleri ve bunlarla çelişen cümleyi belirleyerek çelişkinin nedenini açıklayınız.</b>",
+     "beklenen": "I, III ve IV tutarlıdır: 60 kurucu üyeye 15 yeni üye eklenince 75 olur. II çelişir; geçen yıl kurulan bir kooperatifte on yıldır çalışılamaz. Kısmi puan: Çelişen cümleyi bulan 4 puan, nedenini I. cümledeki kuruluş zamanıyla açıklayan 2 puan, üye sayılarının uyumunu gösteren 2 puan alır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "I, III ve IV tutarlıdır: 60 kurucu üyeye 15 yeni üye eklenince 75 olur. II çelişir; geçen yıl kurulan bir kooperatifte on yıldır çalışılamaz.",
+      "kismi": "Çelişen cümleyi bulan 4 puan, nedenini I. cümledeki kuruluş zamanıyla açıklayan 2 puan, üye sayılarının uyumunu gösteren 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Dinleyicinin bu tür tutarsızlıkları fark edebilmesi için ne yapması gerektiğini yazınız.",
-     "beklenen": "Sayıları ve önemli bilgileri not almak, söylenenleri karşılaştırmak",
-     "puan": 4
+     "kok": "<b>Çelişen cümleyi, konuşmanın bütünüyle tutarlı olacak biçimde yeniden yazınız.</b>",
+     "beklenen": "Örnek: \"Bir yıldır bu kooperatifte birlikte çalışıyoruz.\" ya da \"On yıldır birlikte üretiyoruz, kooperatifi ise geçen yıl kurduk.\" Kısmi puan: Zamanı düzeltip cümlenin anlamını bozan cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Bir yıldır bu kooperatifte birlikte çalışıyoruz.\" ya da \"On yıldır birlikte üretiyoruz, kooperatifi ise geçen yıl kurduk.\"",
+      "kismi": "Zamanı düzeltip cümlenin anlamını bozan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1-2 tutarlı, 3-4 tutarsız + gerekçe; b) Not alma, karşılaştırma",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her ifade 2; b 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul meclisi konuşmasından dört numaralı ifade kartı.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_9_OYSS_01",
    "ogrenme_ciktisi": "T.8.1.9. Dinlediklerinde/izlediklerinde tutarlılığı sorgular.",
    "hafta": "1. Tema · tutarlılığı sorgulama",
    "no": 1,
-   "gorsel": "gorseller/T8_1_9_OYSS_01.png"
+   "gorsel": "gorseller/T8_1_9_OYSS_01_v2.png",
+   "gorsel_islev": "Başkanın cümleleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kulüp radyosunda dinletilen bir öykünün ilk bölümü aşağıdadır. Öyküde bir tutarsızlık bulunmaktadır.",
+   "kok": "Radyoda okunan “Karanfil Hanı” adlı öykünün bir bölümünde olaylar birbiriyle uyuşmamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Öyküdeki tutarsızlığı bulunuz ve neden tutarsız olduğunu açıklayınız.",
-     "beklenen": "3. cümle: öğle sıcağında, güneş tepedeyken gökyüzünde yıldız görülemez; zaman çelişkisi vardır.",
-     "puan": 6
+     "kok": "<b>Öyküdeki tutarsızlığı, birbiriyle çelişen iki ifadeyi göstererek açıklayınız.</b>",
+     "beklenen": "Yakup'un handa tek yolcu olduğu, hanın bomboş olduğu söylenir; sonra yan odadaki yolcuların şarkı söylediği anlatılır. Tek yolcu varsa yan odada yolcu bulunamaz. Kısmi puan: İfadelerden yalnız birini gösteren cevap 2 puan, iki ifadeyi gösterip nedenini açıklamayan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yakup'un handa tek yolcu olduğu, hanın bomboş olduğu söylenir; sonra yan odadaki yolcuların şarkı söylediği anlatılır. Tek yolcu varsa yan odada yolcu bulunamaz.",
+      "kismi": "İfadelerden yalnız birini gösteren cevap 2 puan, iki ifadeyi gösterip nedenini açıklamayan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tutarsız cümleyi öyküyle uyumlu olacak biçimde yeniden yazınız.",
-     "beklenen": "Ör. \"Öğle güneşi altında gölgede dinlenip bulutları izledi.\"",
-     "puan": 6
+     "kok": "<b>Öykünün son cümlesini, Yakup'un uyuyamadığı bilgisini koruyarak tutarlı biçimde yeniden yazınız.</b>",
+     "beklenen": "Örnek: \"Boş odaların çarpan kapıları yüzünden sabaha kadar gözünü kırpmadı.\" Neden, hanın boş olmasıyla uyumlu olmalıdır. Kısmi puan: Uyuyamama bilgisini korumayan ama öyküyle tutarlı olan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Boş odaların çarpan kapıları yüzünden sabaha kadar gözünü kırpmadı.\" Neden, hanın boş olmasıyla uyumlu olmalıdır.",
+      "kismi": "Uyuyamama bilgisini korumayan ama öyküyle tutarlı olan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Öğle vakti yıldız sayma, zaman çelişkisi; b) Uyumlu cümle",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a bulma 3, açıklama 3; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sesli öykü bölümü kartı: zaman ve mekân tutarsızlığı içeren dört cümle.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_9_OYSS_03",
    "ogrenme_ciktisi": "T.8.1.9. Dinlediklerinde/izlediklerinde tutarlılığı sorgular.",
    "hafta": "1. Tema · tutarlılığı sorgulama",
    "no": 3,
-   "gorsel": "gorseller/T8_1_9_OYSS_03.png"
+   "gorsel": "gorseller/T8_1_9_OYSS_03_v2.png",
+   "gorsel_islev": "Öykü metni yalnız kitap sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mahalle toplantısında bir belediye yetkilisinin verdiği sayılar, belediyenin resmî faaliyet raporundaki değerlerle karşılaştırılmıştır.",
+   "kok": "Bir festivalin sunucusu, etkinliklere katılanların sayısını radyoda açıklamıştır. Grafikte sunucunun söylediği sayılar ile bilet kayıtları karşılaştırılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her konu için söylenen ve gerçek değer arasındaki farkı yazınız.",
-     "beklenen": "Park 8 − 5 = 3; ağaç 0 fark; bisiklet yolu 12 − 7 = 5 km",
-     "puan": 6
+     "kok": "<b>Söylenen sayı ile kayıt arasındaki farkın en büyük olduğu etkinliği ve bu farkı yazınız.</b>",
+     "beklenen": "Konser: 3000 − 1200 = 1800 kişi. Kısmi puan: Etkinliği doğru, farkı yanlış yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Konser: 3000 − 1200 = 1800 kişi.",
+      "kismi": "Etkinliği doğru, farkı yanlış yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yetkilinin hangi ifadelerinin tutarsız olduğunu belirtip dinleyicinin bunu nasıl fark edebileceğini açıklayınız.",
-     "beklenen": "Park ve bisiklet yolu ifadeleri tutarsız; ağaç tutarlı. Dinleyici sayıları not alıp resmî kaynaklarla karşılaştırarak fark edebilir.",
-     "puan": 6
+     "kok": "<b>“Sunucu bütün etkinliklerde yanıltıcı bilgi vermiştir.” görüşünü grafikteki verilerle değerlendiriniz.</b>",
+     "beklenen": "Görüş doğru değildir. Sergide 800–780 ve tiyatroda 1500–1450 gibi küçük farklar yuvarlama sayılabilir. Konser ve atölyede ise söylenen sayı kaydın iki katını aştığı için bilgi yanıltıcıdır. Kısmi puan: Yalnız yanıltıcı olan etkinlikleri veriyle gösteren cevap 3 puan, küçük farkları da açıklayan cevap 6 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Görüş doğru değildir. Sergide 800–780 ve tiyatroda 1500–1450 gibi küçük farklar yuvarlama sayılabilir. Konser ve atölyede ise söylenen sayı kaydın iki katını aştığı için bilgi yanıltıcıdır.",
+      "kismi": "Yalnız yanıltıcı olan etkinlikleri veriyle gösteren cevap 3 puan, küçük farkları da açıklayan cevap 6 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 3, 0, 5 km; b) Park ve bisiklet yolu tutarsız; kaynakla karşılaştırma",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her fark 2; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun: belediye konuşmacısının söylediği ve resmî kayıtlardaki değerler — yeni park 8/5, dikilen ağaç 1000/1000, bisiklet yolu (km) 12/7.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_9_OYSS_04",
    "ogrenme_ciktisi": "T.8.1.9. Dinlediklerinde/izlediklerinde tutarlılığı sorgular.",
    "hafta": "1. Tema · tutarlılığı sorgulama",
    "no": 4,
-   "gorsel": "gorseller/T8_1_9_OYSS_04.png"
+   "gorsel": "gorseller/T8_1_9_OYSS_04_v2.png",
+   "gorsel_islev": "Söylenen sayılar ve kayıtlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,29 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son izlediğiniz bir reklamı ya da dinlediğiniz bir haberi düşününüz. Bu metindeki ifadelerin tutarlılığını sorgulayan bir değerlendirme yazısı yazınız. Yazınızda en az iki ifadeyi verilere, gerçeklere ya da metnin diğer bölümlerine göre denetleyiniz; tutarlı ya da tutarsız olduklarını gerekçeleriyle belirtiniz ve dinleyicilere bilgiyi sorgulamaları için bir öneri sununuz.",
+   "kok": "Bir internet videosunda tanıtılan kamp fenerinin konuşma metni verilmiştir. <b>Bu tanıtımdaki ifadelerin tutarlılığını sorgulayan bir değerlendirme yazısı yazınız.</b> Yazınızda en az iki ifadeyi metnin öteki bölümleriyle karşılaştırınız, vardığınız sonucu gerekçelendiriniz ve izleyicilere bir öneri sununuz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İfadeleri gerekçeli biçimde denetleyen değerlendirme yazısı.",
+   "beklenen": "Tutarsızlıklar: \"şarjı hiç bitmeyen\" ile \"on iki saat kullanın\"; \"göle bile düşse çalışır\" ile \"yağmurda dışarıda bırakmayınız\"; \"herkes memnun\" ile \"elli kişiden kırk üçü\". Yazı bunlardan en az ikisini karşılaştırır, gerekçesini açıklar ve izleyiciye uygulanabilir bir öneri sunar. Puanlama: iki ifadenin denetimi 20, gerekçeler 14, öneri 10, yazım ve anlatım 9 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki ifadenin denetimi (20); gerekçeler (14); öneri (10); yazım (9).",
-    "sifir": "Metin yok."
+    "tam": "İki ifadenin denetimi, gerekçeler, öneri, yazım ve anlatım: 53 puan.",
+    "kismi": "Her doğru ifade çifti 10 puandır; çelişen iki sözden yalnız birini gösteren yazı o çift için 5 puan, gerekçesiz öneri 5 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_1_9_OYSS_05",
    "ogrenme_ciktisi": "T.8.1.9. Dinlediklerinde/izlediklerinde tutarlılığı sorgular.",
    "hafta": "1. Tema · tutarlılığı sorgulama",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "Değerlendirilecek tanıtım metni yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_1_9_OYSS_05_v2.png",
+   "cizim": {
+    "tur": "web",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   }
  ],
  "set_no": "01"

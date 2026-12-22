@@ -10,44 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "grafik",
+   "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, metin türlerini karşılaştırmak için hazırladığı tablonun bazı hücrelerini boş bırakmıştır.",
+   "kok": "Yağmurla ilgili iki metinden alınan bölümler kartlara yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki \"?\" ile gösterilen dört hücreyi uygun bilgilerle doldurunuz.",
-     "beklenen": "Köşe yazısı-dil: öznel, akıcı, okurla konuşur gibi; Makale-amaç: bir görüşü kanıtlarla açıklamak/savunmak; Deneme-yer: dergi, gazete, kitap; Destan-amaç: milletin ortak geçmişini, kahramanlıklarını anlatmak",
-     "puan": 8
+     "kok": "<b>Her iki metnin türünü, metinden birer özellikle destekleyerek yazınız.</b>",
+     "beklenen": "1. metin denemedir; yazar “belki” diyerek kesin yargıdan kaçınır, kendi duygusunu ve sorusunu paylaşır. 2. metin makaledir; düşünce 12 yıllık ölçümle desteklenmiş ve kaynak gösterilmiştir. Kısmi puan: Her doğru tür 2 puan, metinden gösterilen her uygun özellik 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "1. metin denemedir; yazar “belki” diyerek kesin yargıdan kaçınır, kendi duygusunu ve sorusunu paylaşır. 2. metin makaledir; düşünce 12 yıllık ölçümle desteklenmiş ve kaynak gösterilmiştir.",
+      "kismi": "Her doğru tür 2 puan, metinden gösterilen her uygun özellik 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tablodaki bilgilere dayanarak köşe yazısı ile makalenin temel farkını bir cümleyle yazınız.",
-     "beklenen": "Örnek: Köşe yazısı yazarın kişisel görüşüne dayanırken makale görüşü veri ve kaynaklarla kanıtlar.",
-     "puan": 4
+     "kok": "<b>Bir bilim dergisinin bu metinlerden hangisini yayımlayabileceğini nedeniyle açıklayınız.</b>",
+     "beklenen": "2. metni yayımlayabilir; çünkü bilim dergisi, görüşlerin veri ve kaynakla kanıtlanmasını ister. 1. metin kişisel izlenimlere dayanır. Kısmi puan: Yalnız metni doğru seçen cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "2. metni yayımlayabilir; çünkü bilim dergisi, görüşlerin veri ve kaynakla kanıtlanmasını ister. 1. metin kişisel izlenimlere dayanır.",
+      "kismi": "Yalnız metni doğru seçen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Köşe yazısı-dil: öznel, akıcı, okurla konuşur gibi; Makale-amaç: bir görüşü kanıtlarla açıklamak/savunmak; Deneme-yer: dergi, gazete, kitap; Destan-amaç: milletin ortak geçmişini, kahramanlıklarını anlatmak; b) Örnek: Köşe yazısı yazarın kişisel görüşüne dayanırken makale görüşü veri ve kaynaklarla kanıtlar.",
-   "puanlama_anahtari": {
-    "tam": "a) Dört hücre doğru (her biri 2 puan); b) kişisel görüş – kanıt farkını karşıtlık yapısıyla veren cümle 4 puan: 12 puan.",
-    "kismi": "a) Her doğru hücre 2 puan; b) Fark doğru ama tek türün özelliği yazılmışsa 2 puan.",
-    "sifir": "Yanıt yok ya da tabloyla ilgisiz."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: dört türün (köşe yazısı, makale, deneme, destan) amaç, dil ve yayımlandığı yer bilgisi; dört hücre \"?\" ile boş bırakılmış.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_26_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_26_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.26. Metin türlerini ayırt eder.",
    "hafta": "2. Tema · metin türleri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_26_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_26_OYSS_01_v2.png",
+   "gorsel_islev": "Karşılaştırılacak metinler yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -96,40 +100,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki dede, ağaçlar üzerine düşüncelerini defterine yazmak üzeredir.",
+   "kok": "Yerel bir gazetenin dördüncü sayfasından bir yazı kesilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Görseldeki dede gibi bir deneme yazarı olarak \"ağaçlar\" konusunda iki cümle yazınız.",
-     "beklenen": "Samimi, öznel",
-     "puan": 6
+     "kok": "<b>Yazının türünü belirleyiniz ve bunu yazıdan iki ayrıntıyla kanıtlayınız.</b>",
+     "beklenen": "Köşe yazısıdır. Ayrıntılar: Yazarın kendi sütununda ve adıyla yayımlanması, güncel bir olayı ele alması, “bence” ve “yazık” gibi öznel sözler kullanması, okura seslenmesi (ikisi yeterlidir). Kısmi puan: Tür 2 puan, her uygun ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Köşe yazısıdır. Ayrıntılar: Yazarın kendi sütununda ve adıyla yayımlanması, güncel bir olayı ele alması, “bence” ve “yazık” gibi öznel sözler kullanması, okura seslenmesi (ikisi yeterlidir).",
+      "kismi": "Tür 2 puan, her uygun ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yazdığınız cümlelerin deneme özelliklerini gösteren iki ipucunu belirtiniz.",
-     "beklenen": "Ben dili, kesin yargı yok",
-     "puan": 6
+     "kok": "<b>Aynı olayı tarafsız bir haberin giriş cümlesi olacak biçimde yeniden yazınız ve yaptığınız değişikliği açıklayınız.</b>",
+     "beklenen": "Örnek: “Kasabanın elli yıllık sahaf dükkânı, kira artışı nedeniyle cumartesi günü kapandı.” Değişiklik: “Yazık, bence” gibi kişisel sözler çıkarılmış; ne, nerede, ne zaman, neden bilgileri tarafsız biçimde verilmiştir. Kısmi puan: Tarafsız cümle 3 puan, değişikliğin açıklanması 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kasabanın elli yıllık sahaf dükkânı, kira artışı nedeniyle cumartesi günü kapandı.” Değişiklik: “Yazık, bence” gibi kişisel sözler çıkarılmış; ne, nerede, ne zaman, neden bilgileri tarafsız biçimde verilmiştir.",
+      "kismi": "Tarafsız cümle 3 puan, değişikliğin açıklanması 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Samimi, öznel; b) Ben dili, kesin yargı yok",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Deneme: pencere önünde masada defterine yazan dede; düşünce bulutunda ağaç, kalp ve soru işareti (kişisel düşünceler, samimi anlatım).",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_26_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.26. Metin türlerini ayırt eder.",
    "hafta": "2. Tema · metin türleri",
    "no": 3,
-   "gorsel": "gorseller/T8_3_26_V06.png"
+   "gorsel": "gorseller/T8_3_26_OYSS_03_v2.png",
+   "gorsel_islev": "Yazı yalnız gazete sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -137,41 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kütüphane görevlisi Ömer Bey, iki dönemde ödünç verilen kitapları türlere göre grafikte karşılaştırmıştır.",
+   "kok": "Bir öğrenci; A, B ve C yazılarındaki kanıt ve öznel ifadeleri sayıp grafikte göstermiştir. Yazılardan biri makale, biri deneme, biri köşe yazısıdır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre bir dönemden ötekine en çok artan türü ve artış miktarını yazınız.",
-     "beklenen": "Destan; 25'ten 60'a çıkmış, 35 kitap artmıştır.",
-     "puan": 5
+     "kok": "<b>Hangi yazının makale olduğunu, grafikten iki veriyle destekleyerek yazınız.</b>",
+     "beklenen": "A yazısı makaledir; 9 kanıtla en çok kanıt kullanılan ve 1 öznel ifadeyle öznelliğin en az olduğu yazıdır. Kısmi puan: Yalnız yazıyı doğru belirleyen 2 puan, tek veri gösteren 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "A yazısı makaledir; 9 kanıtla en çok kanıt kullanılan ve 1 öznel ifadeyle öznelliğin en az olduğu yazıdır.",
+      "kismi": "Yalnız yazıyı doğru belirleyen 2 puan, tek veri gösteren 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu artışın olası nedenini grafiğin altındaki nota dayanarak açıklayınız ve romanın sayısındaki değişimi yorumlayınız.",
-     "beklenen": "Destan Haftası etkinliği öğrencilerin destana ilgisini artırmıştır. Roman 10 azalsa da hâlâ en çok okunan türdür.",
-     "puan": 6
+     "kok": "<b>B ile C’yi birbirinden ayırmak için grafiğin yeterli olup olmadığını belirtiniz ve gereken bir bilgiyi açıklayınız.</b>",
+     "beklenen": "Yeterli değildir; ikisinde de öznel ifade çoktur, sayılar birbirine yakındır. Yazının güncel bir olayı ele alıp almadığı ya da bir gazetede düzenli yayımlanıp yayımlanmadığı bilinirse köşe yazısı denemeden ayrılabilir. Kısmi puan: Grafiğin yetmediğini nedeniyle yazan 3 puan, ayırt edici bir bilgi ekleyen 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yeterli değildir; ikisinde de öznel ifade çoktur, sayılar birbirine yakındır. Yazının güncel bir olayı ele alıp almadığı ya da bir gazetede düzenli yayımlanıp yayımlanmadığı bilinirse köşe yazısı denemeden ayrılabilir.",
+      "kismi": "Grafiğin yetmediğini nedeniyle yazan 3 puan, ayırt edici bir bilgi ekleyen 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Destan; 25'ten 60'a çıkmış, 35 kitap artmıştır.; b) Destan Haftası etkinliği öğrencilerin destana ilgisini artırmıştır. Roman 10 azalsa da hâlâ en çok okunan türdür.",
-   "puanlama_anahtari": {
-    "tam": "a) Tür ve artış miktarı doğru 6 puan; b) Notla ilişkili neden ve roman yorumu 6 puan: 12 puan.",
-    "kismi": "a) Tür doğru, miktar yanlış 3 puan; b) Yalnız neden ya da yalnız roman yorumu 3 puan.",
-    "sifir": "Yanıt yok ya da grafikle ilgisiz."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplanmış sütun grafiği: iki dönemde türlere göre ödünç alınan kitap — roman 120/110, deneme 30/45, destan 25/60, makale 20/22, köşe yazısı 15/18; not: 2. dönemde Destan Haftası.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_26_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_26_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.26. Metin türlerini ayırt eder.",
    "hafta": "2. Tema · metin türleri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_26_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_26_OYSS_04_v2.png",
+   "gorsel_islev": "Kanıt ve öznel ifade sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -179,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okumak\" konusunu iki farklı türde ele alınız: önce bir deneme paragrafı, ardından bir köşe yazısı paragrafı yazınız. Ardından iki paragrafınızı dil, amaç ve yayımlanacağı yer bakımından karşılaştırınız.",
+   "kok": "Bir okulda yapılan ölçümde ses düzeyi derste 52, teneffüste 84 desibel bulunmuştur.\n\n<b>“Gürültü” konusunu iki ayrı türde ele alınız: Önce ölçüm sonucundan yararlandığınız bir makale paragrafı, ardından bir deneme paragrafı yazınız. Sonra iki paragrafınızı amaç, anlatım ve düşünceyi geliştirme biçimi bakımından karşılaştırınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Aynı konuda deneme ve köşe yazısı ile karşılaştırma.",
+   "beklenen": "Makale paragrafı: Savunulan bir düşünce, 52 ve 84 desibel verilerinin kanıt olarak kullanılması, nesnel anlatım. Deneme paragrafı: Kişisel düşünceler, içten söyleyiş, kesin yargıdan kaçınma. Karşılaştırma: Makale kanıtlamayı, deneme düşünceyi paylaşmayı amaçlar; biri nesnel, öteki özneldir. Puanlama: makale paragrafı 17, deneme paragrafı 17, karşılaştırma 12 (her ölçüt 4), yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Deneme paragrafı (14); köşe yazısı paragrafı (14); karşılaştırma (15); yazım (10).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Ölçüm sonucunu kullanmayan makale paragrafı 8 puan; kanıt sıralayan ya da kişisel söyleyiş içermeyen deneme paragrafı 6 puan; karşılaştırmada her eksik ölçüt için 4 puan düşülür.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_26_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.26. Metin türlerini ayırt eder.",
    "hafta": "2. Tema · metin türleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"
