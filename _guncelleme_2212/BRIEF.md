@@ -23,7 +23,9 @@ Sosyal'de genelde soruların %35-55'i, İnkılap'ta %20-35'i `yenile` ister; kot
 - Kurgu kodu (KG1-KG18) her test sorusuna verilir, bırakılanlara da. Bir kurgu bir sette en çok 3. Kazanım içinde aynı kurgu + aynı uyaran türü + aynı bağlam alanı iki kez olmaz.
 - Zorluk ve öğrenme çıktısı değişmez (yanlış etiketse zorluğu düzelt). Sette öncüllü, bağlam, grafikli ya da tablolu, görselli, uzun şıklı bulunur; ama yerleri setten sete değişsin. Örneğin 13. soru bir sette iki tabloyu birleştirme (KG15), ötekinde iddiaya kanıt seçme (KG18) olsun.
 - Kök: durum kısa anlatılır, soru cümlesi `<b>…</b>` içinde, olumsuz sözcük `<u>`. "Görseldeki", "Yukarıdaki" ile başlama. Paragraf arası `\n\n`, öncüller `\nI. …`.
-- Doğru şık en uzun çeldiriciden belirgin uzun olmaz (betik 1,5 katta durdurur; hedef eşit).
+- **Doğru şık en uzun şık olmasın.** İlk turda sorularının %40'ında doğru şık en uzundu; öğrenci okumadan buluyor. Setin dörtte birinden fazlasında en uzun şık doğru olmaz; betik bir setin %20'sinden çoğunda belirgin uzunsa ve tek soruda 1,25 katı aşarsa durdurur. Çeldiriciyi doğru şık kadar ayrıntılı ve inandırıcı yaz.
+- Test sorusunun soru cümlesi `<b>…</b>` içinde olur (bırakılan sorularda betik sonradan yapar).
+- Betikleri kendi klasörünüzde tutun: `/tmp/uret_<KAZ>/`. `/tmp/uret` gibi ortak klasör kullanma, başka ajanın betiğini çalıştırma.
 - Tarih, yer, sayı ve alıntı doğru olacak. Gerçek alıntıyı ancak kesin biliyorsan yaz; değilse "temsilî" de ya da alıntı yapma. Gerçek istatistik için kaynak gerekir; kaynağın yoksa kurmaca okul/mahalle verisi kullan. Emin olmadığın bilgiyi soruya koyma; şüphede kalırsan rapora yaz. Eski soruda yanlış bilgi görürsen düzelt.
 - Kavga, siyaset, güncel parti ve kişi yok. Atatürk için saygılı dil.
 
