@@ -1,0 +1,2 @@
+const f=require('./f.js');const{A,G,T,N,S,P,N2,F,yuz}=f;const sh=(o,k,col=C)=>{let s='',i=0;for(const n in o){let v;try{v=typeof o[n]=='function'?o[n]():o[n]}catch(e){continue}if(typeof v!='string')continue;s+=G(70+(i%12)*140,75+(i/12|0)*160,k,v)+T(70+(i%12)*140,152+(i/12|0)*160,n,17);i++}return[1690,160*Math.ceil(i/12)+10,s]};let C;
+f.calis('',()=>({'_n':{A:sh(A,.8),N:sh(N,.9),S:sh(S,.9),N2:sh(N2,.7)}}));
