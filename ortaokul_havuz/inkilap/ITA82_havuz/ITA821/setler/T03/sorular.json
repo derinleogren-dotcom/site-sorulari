@@ -39,7 +39,7 @@
    "cevap": "A",
    "ilke": "Alsas-Loren, 1871'de Almanya'ya geçmiş ve Fransa-Almanya düşmanlığının başlıca sebebi olmuştur.",
    "veri": "1 numara Fransa-Almanya sınırındaki Alsas-Loren'dir.",
-   "sonuc": "Cevap A.",
+   "sonuc": "1. Cevap A.",
    "celdiriciler": {
     "B": "Konum: 2 Belçika'dır; Almanya'nın işgal ettiği tarafsız ülkedir.",
     "C": "Konum: 3 Trieste'dir; İtalya'nın Avusturya'dan istediği bölgedir.",
@@ -47,7 +47,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "birak"
   },
   {
    "no": 2,
@@ -79,7 +81,7 @@
    "cevap": "C",
    "ilke": "İngiltere bir deniz gücüydü; kara ordusu küçük, donanması dünyanın en büyüğüydü.",
    "veri": "Rusya 1,3 en yüksek (I). İttifak 1,2 < Rusya+Fransa 2,1 (II yanlış). İngiltere 0,25 → donanma (III).",
-   "sonuc": "Cevap C.",
+   "sonuc": "I ve III. Cevap C.",
    "celdiriciler": {
     "A": "Eksik adım: İngiltere'nin donanma gücü bilgisiyle III de çıkarılabilir.",
     "B": "İşlem hatası: 0,8 + 0,4 = 1,2 < 1,3 + 0,8 = 2,1.",
@@ -87,7 +89,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "no": 3,
@@ -119,7 +123,7 @@
    "cevap": "D",
    "ilke": "Devletler savaşta çıkarlarına göre taraf seçmiştir; İtalya'nın taraf değiştirmesi bunun örneğidir.",
    "veri": "Ali D (toprak vaadi), Zeynep Y (İtilaf değil İttifak kurucusu), Emre D (çıkar).",
-   "sonuc": "Cevap D.",
+   "sonuc": "Ali ve Emre. Cevap D.",
    "celdiriciler": {
     "A": "Eksik adım: Emre'nin genellemesi de metinden çıkarılabilir.",
     "B": "Metinle çelişir: İtalya İttifak'ın kurucusudur.",
@@ -128,7 +132,9 @@
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA821_T03_03"
+   "gorsel_bekleyen": "ITA821_T03_03",
+   "kurgu": "KG18",
+   "duzeltme": "birak"
   },
   {
    "no": 4,
@@ -141,35 +147,61 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Tarih kulübü, Birinci Dünya Savaşı'na giden yıllar için bir zaman şeridi hazırladı. Gelişmeler kronolojik sırayla dizildi; ancak 1871 ile 1907 arasındaki kesik çizgili kutu boş kaldı.\n\n<b>Kronolojik sırayı bozmadan kesik çizgili kutuya yerleştirilebilecek gelişme aşağıdakilerden hangisidir?</b>",
-   "gorsel": "gorseller/4.svg",
+   "kok": "Tarih kulübü, Birinci Dünya Savaşı'na giden yıllar için bir zaman şeridi hazırladı. Gelişmeler tarih sırasına dizildi; kesik çizgili kutu henüz doldurulmadı.\n\n<b>Şeridin sırasını bozmadan bu kutuya yazılabilecek gelişme aşağıdakilerden hangisidir?</b>",
+   "gorsel": "gorseller/T03_04_g2.svg",
    "cizim": {
-    "tur": "ust",
-    "tarif": "",
-    "taban": "ITA821_V17",
-    "cizen": "Claude (vektör, taban PNG bağlantılı)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "Savaşa giden yıllar",
+     "duraklar": [
+      [
+       "1871",
+       "Almanya siyasi birliğini kurdu."
+      ],
+      [
+       "?",
+       "?"
+      ],
+      [
+       "1907",
+       "Üçlü İtilaf tamamlandı."
+      ],
+      [
+       "1908",
+       "Avusturya-Macaristan Bosna-Hersek'i topraklarına kattı."
+      ],
+      [
+       "1914",
+       "Saraybosna suikastı"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "1917 · ABD, İtilaf devletlerinin yanında savaşa girdi.",
-    "1882 · Almanya, Avusturya-Macaristan ve İtalya Üçlü İttifak'ı kurdu.",
-    "1915 · İtalya, İtilaf devletlerinin yanında savaşa katıldı.",
-    "1912 · Balkan Savaşları başladı."
+    "ABD'nin İtilaf devletlerinin yanında savaşa girmesi",
+    "Almanya, Avusturya-Macaristan ve İtalya'nın Üçlü İttifak'ı kurması",
+    "İtalya'nın İtilaf devletlerinin yanında savaşa katılması",
+    "Balkan Savaşları'nın başlaması"
    ],
    "cevap": "B",
    "ilke": "Bloklaşma 1882'de Üçlü İttifak ile başlamış, 1907'de Üçlü İtilaf ile tamamlanmıştır.",
-   "veri": "Kutu 1871 ile 1907 arasında → 1882.",
-   "sonuc": "Cevap B.",
+   "veri": "Kutu 1871 ile 1907 arasındadır; Üçlü İttifak 1882'de kurulmuştur. Balkan Savaşları 1912, İtalya'nın savaşa girmesi 1915, ABD'ninki 1917'dir.",
+   "sonuc": "Almanya, Avusturya-Macaristan ve İtalya'nın Üçlü İttifak'ı kurması. Cevap B.",
    "celdiriciler": {
-    "A": "Kronoloji: 1917, şeridin sonundaki 1914'ten sonradır.",
-    "C": "Kronoloji: 1915 de 1914'ten sonradır.",
-    "D": "Kronoloji: 1912, 1908 ile 1914 arasına yazılmalıdır."
+    "A": "Savaşın sonraki yıllarına ait 1917 gelişmesini savaş öncesine yerleştirir.",
+    "C": "İtalya'nın 1915'teki saf değişikliğini 1882'deki üyeliğiyle karıştırır.",
+    "D": "1912'yi 1907'den önce sanır; bu gelişme 1908 ile 1914 arasına yazılırdı."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_cizilecek": "Zaman şeridi (kodla): soldan sağa 5 durak: \"1871 · Almanya siyasi birliğini kurdu.\" – kesik çizgili boş kutu (1871 ile 1907 arası, içinde \"?\") – \"1907 · Üçlü İtilaf oluştu.\" – \"1908 · Avusturya-Macaristan Bosna-Hersek'i ilhak etti.\" – \"1914 · Saraybosna suikastı\". Duraklar arası uzaklık yıllarla orantılı; her durağa küçük ikon (taç, el sıkışma, harita, tren-sokak)."
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "şıklarda yıl yazdığı için tarih bilmeden çözülüyordu; şerit kodla çizildi",
+   "yama": "7db3ac18"
   },
   {
    "no": 5,
@@ -195,22 +227,26 @@
    "secenekler": [
     "Devletleri yeni sömürgeler edinmeye yöneltmiştir.",
     "Sömürge paylaşımında devletler arasında rekabet doğurmuştur.",
-    "Avrupa'da mutlak krallıkların güçlenmesine yol açmıştır.",
+    "Sanayileşen devletlerin dış ticarete duyduğu ihtiyacı azaltmıştır.",
     "Sanayileşen devletleri ürünleri için yeni pazarlar aramaya itmiştir."
    ],
    "cevap": "C",
    "ilke": "Sanayi İnkılabı üretimi artırmış, ham madde ve pazar arayışı sömürgecilik rekabetini doğurmuştur.",
-   "veri": "Fabrika → üretim; gemi → ham madde ve pazar. Mutlak krallıklarla ilgisi yok.",
-   "sonuc": "Cevap C.",
+   "veri": "Birinci aşamada üretim artmış, ikinci aşamada ham madde gelirken mamul mal gitmektedir. Bu süreç dış ticaret ihtiyacını azaltmaz, artırır.",
+   "sonuc": "Sanayileşen devletlerin dış ticarete duyduğu ihtiyacı azaltmıştır. Cevap C.",
    "celdiriciler": {
-    "A": "Doğru yargı: Sömürgecilik sürecin sonucudur.",
-    "B": "Doğru yargı: Rekabet savaşın sebeplerindendir.",
-    "D": "Doğru yargı: Pazar arayışı görseldedir."
+    "A": "Sömürgeciliği ham madde arayışından ayrı düşünür; oysa sürecin doğrudan sonucudur.",
+    "B": "Rekabeti yalnız siyasi nedenlere bağlar; ham madde ve pazar arayışı rekabeti artırmıştır.",
+    "D": "Üretim artışıyla satış ihtiyacı arasındaki bağı kuramaz; ikinci aşama bunu gösterir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA821_T03_05"
+   "gorsel_bekleyen": "ITA821_T03_05",
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "“mutlak krallıklar” şıkkı görselle ilgisiz olduğu için hemen seçiliyordu",
+   "yama": "7db3ac18"
   },
   {
    "no": 6,
@@ -233,7 +269,7 @@
    "cevap": "D",
    "ilke": "Milliyetçilik, milletlerin bağımsız devlet kurma isteğidir; çok uluslu imparatorlukları sarsmıştır.",
    "veri": "Bağımsızlık bildirisi → milliyetçilik.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Balkan halklarından birinin bağımsızlık isteğini anlatan bir bildiri. Cevap D.",
    "celdiriciler": {
     "A": "Karıştırılan kavram: Sanayi ve sömürgecilikle ilgilidir.",
     "B": "Karıştırılan kavram: Silahlanma vitrinine uygundur.",
@@ -241,7 +277,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "no": 7,
@@ -256,23 +294,27 @@
    "baglam": true,
    "kok": "Bir tarih kitabında İngiltere'nin 1914 öncesindeki dış politikası şöyle özetlenmiştir:\n\n“İngiltere 1889'da, donanmasının dünyadaki en güçlü iki donanmanın toplamından daha güçlü olmasını kural hâline getirdi. Almanya ise 1898'den itibaren çıkardığı yasalarla donanmasını hızla büyüttü. Bu gelişmelerden sonra İngiltere, uzun süre anlaşmazlık yaşadığı Fransa (1904) ve Rusya (1907) ile anlaşmalar imzaladı.”\n\n<b>Kitaptaki gelişmeler arasında neden-sonuç ilişkisi kurulduğunda aşağıdaki yorumlardan hangisine ulaşılır?</b>",
    "secenekler": [
-    "İngiltere, Almanya ile donanma yarışına girmemek için deniz kuvvetlerini küçültmüş ve dış politikada yalnız kalmayı tercih etmiştir.",
-    "Almanya'nın donanmasını büyütmesi, İngiltere'yi Almanya'ya karşı eski rakipleriyle yakınlaşmaya yöneltmiş ve Üçlü İtilaf'ın oluşmasına katkı sağlamıştır.",
-    "Fransa ve Rusya, İngiltere'nin donanma politikasından rahatsız olarak Almanya ile ittifak kurmuştur.",
-    "Almanya, İngiltere'nin üstünlüğünü kabul ederek donanmasını yalnız ticaret gemilerinden oluşturmuştur."
+    "Almanya'nın donanmasını büyütmesi, İngiltere'yi Almanya ile anlaşarak Fransa ve Rusya'yı dengelemeye yöneltmiştir.",
+    "Almanya'nın donanmasını büyütmesi, İngiltere'yi eski rakipleriyle yakınlaşmaya ve Üçlü İtilaf'ın oluşmasına götürmüştür.",
+    "İngiltere'nin Fransa ve Rusya ile anlaşması, Almanya'yı ilk donanma yasalarını çıkarmaya zorlamıştır.",
+    "İngiltere'nin 1889'da koyduğu kural, Almanya'yı donanma yarışından çekilmeye yöneltmiştir."
    ],
    "cevap": "B",
    "ilke": "Alman deniz gücünün artması İngiltere'yi tarafsızlıktan çıkararak Fransa ve Rusya ile Üçlü İtilaf'a götürmüştür.",
    "veri": "1898 Alman donanma yasaları → 1904 ve 1907 anlaşmaları → Üçlü İtilaf.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Almanya'nın donanmasını büyütmesi, İngiltere'yi eski rakipleriyle yakınlaşmaya ve Üçlü İtilaf'ın oluşmasına götürmüştür. Cevap B.",
    "celdiriciler": {
-    "A": "Metinle çelişir: İngiltere üstünlüğünü korumak istemiş ve anlaşmalar yapmıştır.",
-    "C": "Metinle çelişir: Fransa ve Rusya İngiltere ile anlaşmıştır.",
-    "D": "Metinle çelişir: Almanya donanmasını büyütmüştür."
+    "A": "İngiltere'nin eski rakiplerine karşı tavrının sürdüğünü sanır; anlaşmalar Fransa ve Rusya ile yapılmıştır.",
+    "C": "Neden ile sonucun yerini değiştirir; donanma yasaları 1898'de, anlaşmalar 1904 ve 1907'dedir.",
+    "D": "Kuralın amacına ulaştığını varsayar; metinde Almanya donanmasını hızla büyütmüştür."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler metinle açıkça çelişiyordu",
+   "yama": "7db3ac18"
   },
   {
    "no": 8,
@@ -285,7 +327,7 @@
    "uyaranlar": [],
    "kok_tipi": "eşleştirme",
    "baglam": false,
-   "kok": "Kavram kartları hazırlayan Buse, Birinci Dünya Savaşı öncesine ait dört kavramı (I-IV) bir sütuna, açıklamalarını (a-d) karışık sırayla diğer sütuna yazdı. Arkadaşından kartları eşleştirmesini istedi.\n\n<b>Her kavramı kendi açıklamasıyla buluşturan eşleştirme aşağıdakilerden hangisidir?</b>",
+   "kok": "Buse, masadaki kavram kartlarını açıklamalarıyla eşleştirdikten sonra ilgili bir gazete haberinin yanına koyacaktır. Seçtiği haber şöyledir (temsilî):\n\n“Viyana, 1912. Rusya'dan gelen birlik çağrıları, imparatorluğumuzda yaşayan milyonlarca Çek, Sırp ve Hırvat arasında yankı buluyor. Hükûmet kaygılı.”\n\n<b>Buse'nin haberin yanına koyması gereken kavram kartı ile açıklama kartı hangi seçenekte verilmiştir?</b>",
    "gorsel": "gorseller/8.svg",
    "cizim": {
     "tur": "eslestir",
@@ -296,24 +338,30 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "I-d, II-b, III-a, IV-c",
-    "I-b, II-d, III-c, IV-a",
-    "I-b, II-d, III-a, IV-c",
-    "I-a, II-d, III-b, IV-c"
+    "I ve d",
+    "II ve d",
+    "II ve b",
+    "I ve b"
    ],
-   "cevap": "C",
-   "ilke": "Pan-Slavizm: Slavların Rusya önderliğinde birliği. Pan-Germenizm: Almanların birliği. Silahlı barış: savaş olmadan sürekli silahlanma. Sömürgecilik: güçlü devletlerin başka toprakları ekonomik olarak sömürmesi.",
-   "veri": "I-b, II-d, III-a, IV-c.",
-   "sonuc": "Cevap C.",
+   "cevap": "D",
+   "ilke": "Pan-Slavizm, Slav halklarını Rusya'nın önderliğinde birleştirme düşüncesidir.",
+   "veri": "Haberde çağrıyı yapan Rusya, etkilenenler Slav topluluklarıdır (Çek, Sırp, Hırvat). Kartlarda bu kavram I, açıklaması b'dir.",
+   "sonuc": "Haberle ilgili çift I ve b'dir. Cevap D.",
    "celdiriciler": {
-    "A": "Karıştırılan kavram: Pan-Slavizm ile Pan-Germenizm karıştırılmış.",
-    "B": "Karıştırılan kavram: Silahlı barış ile sömürgecilik karıştırılmış.",
-    "D": "Karıştırılan kavram: Pan-Slavizm ile silahlı barış karıştırılmış."
+    "A": "Kavramı doğru seçer; ama Alman topluluklarını anlatan açıklamayı Slavlara ait sanır.",
+    "B": "Viyana'yı görünce Alman birliğini düşünür; haberde çağrı Rusya'dan ve Slavlara gelmektedir.",
+    "C": "Açıklamayı doğru seçer; ama kavram adlarını birbirine karıştırır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA821_T03_08"
+   "gorsel_bekleyen": "ITA821_T03_08",
+   "kurgu": "KG15",
+   "baglam_alani": "kavram kartları",
+   "gorsel_islev": "Öğrenci kavram ve açıklamaların numara ve harflerini yalnız kartlardan okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "eşleştirme kalıbı 6 kez vardı",
+   "yama": "7db3ac18"
   },
   {
    "no": 9,
@@ -345,7 +393,7 @@
    "cevap": "D",
    "ilke": "Avusturya-Macaristan'ın Sırbistan'a verdiği nota (ültimatom) reddedilince 28 Temmuz 1914'te savaş ilan edilmiştir.",
    "veri": "Habere göre Avusturya, kendi memurlarının Sırbistan'da soruşturmaya katılmasını istemiş; bu, Sırbistan'ın egemenliğini zedeleyen ağır bir şarttır.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Avusturya-Macaristan, suikastı Sırbistan'a ağır şartlar dayatmak için kullanmıştır. Cevap D.",
    "celdiriciler": {
     "A": "Belgeyle çelişir: Sırbistan bir maddeyi reddetmiştir.",
     "B": "Belgede yok: Rusya Sırbistan'ı desteklemiş, karşı blokta kalmıştır.",
@@ -354,7 +402,9 @@
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA821_T03_09"
+   "gorsel_bekleyen": "ITA821_T03_09",
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "no": 10,
@@ -377,7 +427,7 @@
    "cevap": "A",
    "ilke": "1908 Bosna-Hersek'in ilhakı (Avusturya-Macaristan), 1911-1912 Trablusgarp Savaşı (İtalya).",
    "veri": "Bosna-Hersek → Avusturya-Macaristan; Trablusgarp ve On İki Ada → İtalya.",
-   "sonuc": "Cevap A.",
+   "sonuc": "Bosna-Hersek: Avusturya-Macaristan · Trablusgarp ve On İki Ada: İtalya. Cevap A.",
    "celdiriciler": {
     "B": "Karıştırılan kavram: Rusya Bosna-Hersek'i almamıştır.",
     "C": "Karıştırılan kavram: Trablusgarp'ı İtalya işgal etmiştir.",
@@ -385,7 +435,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "no": 11,
@@ -417,7 +469,7 @@
    "cevap": "B",
    "ilke": "Savaşın asıl sebepleri uzun süreçte birikmiştir; Saraybosna suikastı savaşı başlatan bahanedir.",
    "veri": "Suikast = bahane.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Saraybosna suikastı. Cevap B.",
    "celdiriciler": {
     "A": "Kavram yanılgısı: Sömürgecilik asıl sebeptir.",
     "C": "Kavram yanılgısı: Milliyetçilik asıl sebeptir.",
@@ -426,7 +478,9 @@
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA821_T03_11"
+   "gorsel_bekleyen": "ITA821_T03_11",
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "no": 12,
@@ -439,25 +493,30 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kok": "Bir öğrenci, 1914 yazında savaşın başlamasına ilişkin şu cümleleri defterine yazmıştır:\n\n1. Avusturya-Macaristan, suikasttan bir ay sonra Sırbistan'a savaş ilan etti.\n2. Almanya, müttefiki Avusturya-Macaristan'ı desteklemek için Rusya'ya savaş açtı.\n3. İngiltere, savaşın ilk gününden itibaren Almanya'nın yanında yer aldı.\n\n<b>Öğretmen bu cümleleri doğru (D) ya da yanlış (Y) olarak kontrol ettiğinde sırasıyla nasıl bir işaretleme yapar?</b>",
+   "kok": "Bir öğrenci defterine şöyle yazmıştır: “İngiltere, Rusya ile aynı blokta olduğu için Almanya Rusya'ya savaş açar açmaz savaşa girdi.”\n\nÖğretmen, İngiltere'nin kararının yalnız blok üyeliğiyle açıklanamayacağını göstermek istiyor.\n\n<b>Öğretmenin bunun için kullanabileceği bilgi aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "D - D - Y",
-    "D - Y - Y",
-    "Y - D - Y",
-    "D - D - D"
+    "İngiltere'nin 1907'de Rusya ile Asya'daki sorunları çözen bir anlaşma yapması",
+    "İngiltere'nin 1 Ağustos'ta beklemesi, Belçika işgal edilince 4 Ağustos'ta savaş ilan etmesi",
+    "Fransa'nın 1894'ten beri Rusya'nın müttefiki olması ve ağustos başında savaşa girmesi",
+    "Almanya'nın 1898'den sonra donanmasını İngiltere'yi kaygılandıracak ölçüde büyütmesi"
    ],
-   "cevap": "A",
-   "ilke": "28 Haziran suikast, 28 Temmuz Avusturya'nın savaş ilanı, 1 Ağustos Almanya'nın Rusya'ya savaş ilanı, 4 Ağustos İngiltere'nin Almanya'ya savaş ilanı.",
-   "veri": "1 D, 2 D, 3 Y.",
-   "sonuc": "Cevap A.",
+   "cevap": "B",
+   "ilke": "İngiltere'nin savaşa girmesinde Belçika'nın tarafsızlığının çiğnenmesi belirleyici olmuştur.",
+   "veri": "Almanya Rusya'ya 1 Ağustos'ta, İngiltere Almanya'ya 4 Ağustos'ta savaş ilan etti; arada Belçika işgal edildi.",
+   "sonuc": "Bu üç günlük bekleyiş, blok üyeliğinin tek başına yetmediğini gösterir. Cevap B.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: Almanya'nın Rusya'ya savaş açtığı bilinmiyor.",
-    "C": "Kronoloji: Savaş ilanı suikasttan bir ay sonradır.",
-    "D": "Karıştırılan kavram: İngiltere Almanya'ya karşı savaşmıştır."
+    "A": "Öğrencinin açıklamasını destekleyen bilgiyi, onu sınayan bilgi sanır.",
+    "C": "Fransa'nın durumunu İngiltere'ninkiyle aynı sayar; soru İngiltere'nin kararıyla ilgilidir.",
+    "D": "Uzun vadeli bir rekabet sebebini seçer; bu bilgi savaş ilanının neden o gün yapıldığını göstermez."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "baglam_alani": "savaşın ilk günleri",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y dizisi kalıbı",
+   "yama": "7db3ac18"
   },
   {
    "no": 13,
@@ -480,7 +539,7 @@
    "cevap": "C",
    "ilke": "Birinci el kaynak, olayın yaşandığı dönemde ortaya çıkmış belgedir.",
    "veri": "1914 tarihli nota metni → birinci el.",
-   "sonuc": "Cevap C.",
+   "sonuc": "Temmuz 1914'te Avusturya-Macaristan'ın Sırbistan'a verdiği notanın metni. Cevap C.",
    "celdiriciler": {
     "A": "Kaynak türü: Sonradan hazırlanmış ikinci el kaynaktır.",
     "B": "Kaynak türü: Sonradan hazırlanmıştır.",
@@ -488,7 +547,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "duzeltme": "birak"
   }
  ],
  "acik_uclu": [
@@ -507,7 +568,7 @@
      "puanlama": {
       "tam": "Y1.1. TAM PUAN (10 PUAN)",
       "tam_cevap": "Devletlerin savaş yokken birbirinden çekindiği için sürekli silahlanması, ordu ve donanmalarını büyütmesi.",
-      "kismi": "Y1.1. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y1.1. KISMİ PUAN: Devletlerin silahlandığını yazıp bunun savaş yokken yapıldığını belirtmeyen cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -520,13 +581,18 @@
      "puanlama": {
       "tam": "Y1.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Hazırlıklı ve güçlü ordular devletleri savaşa daha istekli kıldı, güvensizlik ve korku arttı; küçük bir kriz hızla savaşa dönüştü.",
-      "kismi": "Y1.2. KISMİ PUAN (5 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "kismi": "Y1.2. KISMİ PUAN: “Ordular büyüdü” deyip güvensizlikle ya da küçük bir krizin hızla savaşa dönüşmesiyle bağ kurmayan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) Devletlerin savaş yokken birbirinden çekindiği için sürekli silahlanması, ordu ve donanmalarını büyütmesi. b) Hazırlıklı ve güçlü ordular devletleri savaşa daha istekli kıldı, güvensizlik ve korku arttı; küçük bir kriz hızla savaşa dönüştü.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "surum": 2,
+   "yama": "7db3ac18"
   },
   {
    "no": "Y2",
@@ -543,7 +609,7 @@
      "puanlama": {
       "tam": "Y2.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Rusya.",
-      "kismi": "Y2.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -556,7 +622,7 @@
      "puanlama": {
       "tam": "Y2.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Dünyanın en güçlü donanmasına ve geniş sömürgelerine sahipti; gücü denizlere dayanıyordu.",
-      "kismi": "Y2.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y2.2. KISMİ PUAN: Yalnız “donanması güçlüydü” ya da yalnız “sömürgeleri çoktu” yazıp bunu İngiltere'nin gücüyle ilişkilendirmeyen cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -564,7 +630,12 @@
    "gorsel": "gorseller/Y2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) Rusya. b) Dünyanın en güçlü donanmasına ve geniş sömürgelerine sahipti; gücü denizlere dayanıyordu.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "surum": 2,
+   "yama": "7db3ac18"
   },
   {
    "no": "Y3",
@@ -581,26 +652,31 @@
      "puanlama": {
       "tam": "Y3.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Üçlü İttifak (Almanya ve Avusturya-Macaristan ile).",
-      "kismi": "Y3.1. KISMİ PUAN: Tek ve kesin cevaplı olduğundan bu maddede kısmi puan uygulanmaz.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b)",
-     "kok": "Belgeselde sözü edilen bu saf değişikliğinin nedenini açıklayınız.",
+     "kok": "Programda sözü edilen bu saf değişikliğinin nedenini açıklayınız.",
      "puan": 10,
-     "beklenen": "İtilaf devletleri İtalya'ya Avusturya-Macaristan'dan (Trento, Trieste) ve Osmanlı'dan toprak vaat etti; İtalya çıkarına uygun tarafı seçti.",
+     "beklenen": "İtilaf devletleri İtalya'ya Avusturya-Macaristan'dan (Trento, Trieste) ve Osmanlı topraklarından yer vaat etti; İtalya çıkarına uygun tarafı seçti.",
      "oy_no": "Y3.2.",
      "puanlama": {
       "tam": "Y3.2. TAM PUAN (10 PUAN)",
-      "tam_cevap": "İtilaf devletleri İtalya'ya Avusturya-Macaristan'dan (Trento, Trieste) ve Osmanlı'dan toprak vaat etti; İtalya çıkarına uygun tarafı seçti.",
-      "kismi": "Y3.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "tam_cevap": "İtilaf devletleri İtalya'ya Avusturya-Macaristan'dan (Trento, Trieste) ve Osmanlı topraklarından yer vaat etti; İtalya çıkarına uygun tarafı seçti.",
+      "kismi": "Y3.2. KISMİ PUAN: Yalnız “çıkarı için geçti” yazıp toprak vaadini belirtmeyen cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) Üçlü İttifak (Almanya ve Avusturya-Macaristan ile). b) İtilaf devletleri İtalya'ya Avusturya-Macaristan'dan (Trento, Trieste) ve Osmanlı topraklarından yer vaat etti; İtalya çıkarına uygun tarafı seçti.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "b alt sorusu radyo programına “belgesel” diyordu; puanlama özgünleştirildi",
+   "surum": 2,
+   "yama": "7db3ac18"
   },
   {
    "no": "Y4",
@@ -617,7 +693,7 @@
      "puanlama": {
       "tam": "Y4.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Fransa ve Almanya.",
-      "kismi": "Y4.1. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "kismi": "Y4.1. KISMİ PUAN: İki devletten yalnız Fransa'yı ya da yalnız Almanya'yı yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -630,7 +706,7 @@
      "puanlama": {
       "tam": "Y4.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Boğazlar Rusya'nın Karadeniz'den Akdeniz'e (sıcak denizlere) çıkış yoluydu; ticaret ve donanması için hayatiydi.",
-      "kismi": "Y4.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y4.2. KISMİ PUAN: “Sıcak denizlere inmek için” yazıp Boğazların Karadeniz'i Akdeniz'e bağladığını belirtmeyen cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -639,7 +715,12 @@
    "taban": "ITA821_V18",
    "kaynak": "Program İTA.8.2.1 · Birinci Dünya Savaşı’nın sebeplerini ve savaşın başlamasına yol açan gelişmeleri kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_cizilecek": "Harita (kodla, yalnız bu soruya): 1914 Avrupası siyasi sınırlarıyla, 5 numaralı bölge gölgeli alan olarak (nokta değil): 1 Alsas-Loren (taralı alan), 2 Belçika, 3 Trieste, 4 Bosna-Hersek/Saraybosna, 5 İstanbul ve Boğazlar; Almanya, Fransa, Rusya, Avusturya-Macaristan adları haritada yazılı; Karadeniz–Akdeniz arasında Boğazlardan geçen kesik deniz yolu oku. Mevcut ITA821_V18 tabanından farklı çerçeve ve gösterim."
+   "gorsel_cizilecek": "Harita (kodla, yalnız bu soruya): 1914 Avrupası siyasi sınırlarıyla, 5 numaralı bölge gölgeli alan olarak (nokta değil): 1 Alsas-Loren (taralı alan), 2 Belçika, 3 Trieste, 4 Bosna-Hersek/Saraybosna, 5 İstanbul ve Boğazlar; Almanya, Fransa, Rusya, Avusturya-Macaristan adları haritada yazılı; Karadeniz–Akdeniz arasında Boğazlardan geçen kesik deniz yolu oku. Mevcut ITA821_V18 tabanından farklı çerçeve ve gösterim.",
+   "sonuc": "a) Fransa ve Almanya. b) Boğazlar Rusya'nın Karadeniz'den Akdeniz'e (sıcak denizlere) çıkış yoluydu; ticaret ve donanması için hayatiydi.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "surum": 2,
+   "yama": "7db3ac18"
   }
  ]
 }

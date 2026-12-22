@@ -25,7 +25,7 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Kütahya-Eskişehir yenilgisinden sonra Yunan ordusunun Ankara'ya yaklaşma tehlikesi (4 puan).",
-      "kismi": "1.1. KISMİ PUAN (2 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "1.1. KISMİ PUAN: Yalnız “savaş kaybedildi” yazıp Ankara'nın tehlikeye girdiğini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -38,7 +38,7 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Birinci görüş: Meclisin güvenliği sağlanır, devlet yönetimi kesintisiz sürer. İkinci görüş: Meclisin Ankara'da kalması halka ve orduya güven verir, moral bozulmasını önler (seçilen görüşe uygun mantıklı gerekçe 6 puan).",
-      "kismi": "1.2. KISMİ PUAN (3 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "1.2. KISMİ PUAN: Görüşünü seçen, ancak gerekçesini tekrar niteliğinde yazan (ör. “taşınmalı, çünkü gitmek gerekir”) cevap 3 puan alır. İki görüş de eşit değerlendirilir.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -46,10 +46,10 @@
    "puan": 10,
    "beklenen": "a) Kütahya-Eskişehir yenilgisinden sonra Yunan ordusunun Ankara'ya yaklaşma tehlikesi (4 puan). b) Birinci görüş: Meclisin güvenliği sağlanır, devlet yönetimi kesintisiz sürer. İkinci görüş: Meclisin Ankara'da kalması halka ve orduya güven verir, moral bozulmasını önler (seçilen görüşe uygun mantıklı gerekçe 6 puan).",
    "ilke": "Yenilgi sonrası TBMM'de Ankara'nın güvenliği tartışılmıştır.",
-   "sonuc": "a) Kütahya-Eskişehir yenilgisinden sonra Yunan ordusunun Ankara'ya yaklaşma tehlikesi b) Birinci görüş: Meclisin güvenliği sağlanır, devlet yönetimi kesintisiz sürer. İkinci görüş: Meclisin Ankara'da kalması halka ve orduya güven verir, moral bozulmasını önler",
+   "sonuc": "a) Kütahya-Eskişehir yenilgisinden sonra Yunan ordusunun Ankara'ya yaklaşma tehlikesi (4 puan). b) Birinci görüş: Meclisin güvenliği sağlanır, devlet yönetimi kesintisiz sürer. İkinci görüş: Meclisin Ankara'da kalması halka ve orduya güven verir, moral bozulmasını önler (seçilen görüşe uygun mantıklı gerekçe 6 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "baz_gorsel": "meclis_ic",
    "no": 1,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
@@ -57,25 +57,28 @@
    "gorsel": "gorseller/1.png",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA832_O02_01"
+   "gorsel_bekleyen": "ITA832_O02_01",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan ölçütleri genel kalıptı; maddeye özgü yazıldı",
+   "yama": "b8a973ad"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Sakarya Savaşı'nı anlatan bir romanın önsözünde şu satırlar yer almaktadır: \"Temmuz 1921'de Yunan ordusu, Kral Konstantin'in de cepheye gelmesiyle güçlü bir saldırı başlattı. Kütahya-Eskişehir Savaşları'nda yenilen Türk ordusu, Mustafa Kemal'in emriyle Sakarya Nehri'nin doğusuna çekildi.\"",
+   "kok": "Sakarya Savaşı'nı anlatan bir romanın önsözünde şu satırlar yer almaktadır: “Temmuz 1921'de İngiltere'nin desteğiyle güçlenen Yunan ordusu, Kral Konstantin'in de cepheye gelmesiyle büyük bir saldırı başlattı. Kütahya-Eskişehir Savaşları'nda yenilen Türk ordusu, Mustafa Kemal'in emriyle Sakarya Nehri'nin doğusuna çekildi.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Kitaba göre Yunan saldırısını güçlü kılan iki etkeni yazınız.",
+     "kok": "Önsöze göre Yunan saldırısını güçlü kılan iki etkeni yazınız.",
      "puan": 4,
-     "beklenen": "Kralın cepheye gelmesi; İngiltere'nin desteği; Yunan ordusunun sayıca ve silahça güçlendirilmesi; iki İnönü yenilgisinden sonra uzun hazırlık yapılması (herhangi ikisi, 2'şer puan).",
+     "beklenen": "İngiltere'nin desteği; Kral Konstantin'in cepheye gelmesi (2'şer puan).",
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kralın cepheye gelmesi; İngiltere'nin desteği; Yunan ordusunun sayıca ve silahça güçlendirilmesi; iki İnönü yenilgisinden sonra uzun hazırlık yapılması (herhangi ikisi, 2'şer puan).",
-      "kismi": "2.1. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "tam_cevap": "İngiltere'nin desteği; Kral Konstantin'in cepheye gelmesi (2'şer puan).",
+      "kismi": "2.1. KISMİ PUAN: İki etkenden yalnız birini yazan 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -88,7 +91,7 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Ordunun yok olmasını önlemek; ordunun toparlanması için zaman kazanmak; Yunan ordusunu ikmal merkezlerinden uzaklaştırmak; savunmaya elverişli bir hatta düşmanı beklemek (herhangi ikisi, 3'er puan).",
-      "kismi": "2.2. KISMİ PUAN (3 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "2.2. KISMİ PUAN: Ordunun korunması, zaman kazanma, düşmanı ikmalinden uzaklaştırma ya da savunmaya elverişli hat gerekçelerinden yalnız birini yazan 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -101,103 +104,136 @@
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "Mustafa Kemal'e yönelik eleştiriler arttı / meclisin Kayseri'ye taşınması tartışıldı / Mustafa Kemal'in ordunun başına geçmesi istendi (3 puan).",
-      "kismi": "2.3. KISMİ PUAN: Bu maddede kısmi puan uygulanmaz.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 13,
-   "beklenen": "a) Kralın cepheye gelmesi; İngiltere'nin desteği; Yunan ordusunun sayıca ve silahça güçlendirilmesi; iki İnönü yenilgisinden sonra uzun hazırlık yapılması (herhangi ikisi, 2'şer puan). b) Ordunun yok olmasını önlemek; ordunun toparlanması için zaman kazanmak; Yunan ordusunu ikmal merkezlerinden uzaklaştırmak; savunmaya elverişli bir hatta düşmanı beklemek (herhangi ikisi, 3'er puan). c) Mustafa Kemal'e yönelik eleştiriler arttı / meclisin Kayseri'ye taşınması tartışıldı / Mustafa Kemal'in ordunun başına geçmesi istendi (3 puan).",
+   "beklenen": "a) İngiltere'nin desteği; Kral Konstantin'in cepheye gelmesi (2'şer puan). b) Ordunun yok olmasını önlemek; ordunun toparlanması için zaman kazanmak; Yunan ordusunu ikmal merkezlerinden uzaklaştırmak; savunmaya elverişli bir hatta düşmanı beklemek (herhangi ikisi, 3'er puan). c) Mustafa Kemal'e yönelik eleştiriler arttı / meclisin Kayseri'ye taşınması tartışıldı / Mustafa Kemal'in ordunun başına geçmesi istendi (3 puan).",
    "ilke": "Kütahya-Eskişehir yenilgisi ve planlı çekilme.",
-   "sonuc": "a) Kralın cepheye gelmesi; İngiltere'nin desteği; Yunan ordusunun sayıca ve silahça güçlendirilmesi; iki İnönü yenilgisinden sonra uzun hazırlık yapılması b) Ordunun yok olmasını önlemek; ordunun toparlanması için zaman kazanmak; Yunan ordusunu ikmal merkezlerinden uzaklaştırmak; savunmaya elverişli bir hatta düşmanı beklemek c) Mustafa Kemal'e yönelik eleştiriler arttı / meclisin Kayseri'ye taşınması tartışıldı / Mustafa Kemal'in ordunun başına geçmesi istendi",
+   "sonuc": "a) İngiltere'nin desteği; Kral Konstantin'in cepheye gelmesi (2'şer puan). b) Ordunun yok olmasını önlemek; ordunun toparlanması için zaman kazanmak; Yunan ordusunu ikmal merkezlerinden uzaklaştırmak; savunmaya elverişli bir hatta düşmanı beklemek (herhangi ikisi, 3'er puan). c) Mustafa Kemal'e yönelik eleştiriler arttı / meclisin Kayseri'ye taşınması tartışıldı / Mustafa Kemal'in ordunun başına geçmesi istendi (3 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 2,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_O02_02",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan ölçütleri genel kalıptı; maddeye özgü yazıldı; metin tek etken verdiği hâlde iki etken isteniyordu, metin düzeltildi",
+   "yama": "b8a973ad"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "Bir harekât haritasında Temmuz 1921'de Türk ordusunun hareketi düz okla gösterilmiş, ordunun geride bıraktığı üç şehir numaralandırılmıştır.",
+   "kok": "1921 yazında Batı Cephesi'nde yaşanan gelişmeler bir zaman şeridinde gösterilmiştir. Şeritteki çekilme, Türk ordusuna yeni saldırıdan önce yaklaşık bir ay kazandırmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haritadaki üç şehrin bu dönemdeki ortak durumunu, ilgili savaşın adını da anarak yazınız.",
+     "kok": "Şeritteki üç şehrin kaybedildiği savaşların adını ve sonucunu yazınız.",
      "puan": 4,
-     "beklenen": "Üçü de Kütahya-Eskişehir Savaşları sonucunda Yunanlıların eline geçmiştir (4 puan).",
+     "beklenen": "Kütahya-Eskişehir Savaşları (2 puan); Türk ordusu yenilmiştir (2 puan).",
      "oy_no": "3.1.",
      "puanlama": {
       "tam": "3.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Üçü de Kütahya-Eskişehir Savaşları sonucunda Yunanlıların eline geçmiştir (4 puan).",
-      "kismi": "3.1. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "tam_cevap": "Kütahya-Eskişehir Savaşları (2 puan); Türk ordusu yenilmiştir (2 puan).",
+      "kismi": "3.1. KISMİ PUAN: Yalnız savaşların adını ya da yalnız yenilgiyi yazan 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Okla gösterilen askerî hareketin adını yazınız.",
+     "kok": "Türk ordusunun, çekilme ile yeni saldırı arasındaki sürede ne yaptığını yazınız.",
      "puan": 3,
-     "beklenen": "Sakarya Nehri'nin doğusuna çekilme (3 puan).",
+     "beklenen": "Toparlanmış / asker, silah ve malzeme eksiğini tamamlamaya çalışmıştır (3 puan).",
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Sakarya Nehri'nin doğusuna çekilme (3 puan).",
-      "kismi": "3.2. KISMİ PUAN: Bu maddede kısmi puan uygulanmaz.",
+      "tam_cevap": "Toparlanmış / asker, silah ve malzeme eksiğini tamamlamaya çalışmıştır (3 puan).",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yeni savunma hattının Sakarya Nehri'nin doğusunda kurulmasının askerî bir yararını haritadan yararlanarak açıklayınız.",
+     "kok": "Savunma hattının Sakarya Nehri'nin doğusunda kurulmasının askerî bir yararını açıklayınız.",
      "puan": 5,
      "beklenen": "Nehir doğal bir engel oluşturur; düşman nehri aşarken zorlanır / Yunan ordusu ikmal merkezlerinden uzaklaşır, Türk ordusu Ankara'ya yakın olduğu için ikmali kolaylaşır (5 puan).",
      "oy_no": "3.3.",
      "puanlama": {
       "tam": "3.3. TAM PUAN (5 PUAN)",
       "tam_cevap": "Nehir doğal bir engel oluşturur; düşman nehri aşarken zorlanır / Yunan ordusu ikmal merkezlerinden uzaklaşır, Türk ordusu Ankara'ya yakın olduğu için ikmali kolaylaşır (5 puan).",
-      "kismi": "3.3. KISMİ PUAN (2 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "3.3. KISMİ PUAN: “Nehir korur” gibi, nehrin düşmanı nasıl zorlayacağını açıklamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Üçü de Kütahya-Eskişehir Savaşları sonucunda Yunanlıların eline geçmiştir (4 puan). b) Sakarya Nehri'nin doğusuna çekilme (3 puan). c) Nehir doğal bir engel oluşturur; düşman nehri aşarken zorlanır / Yunan ordusu ikmal merkezlerinden uzaklaşır, Türk ordusu Ankara'ya yakın olduğu için ikmali kolaylaşır (5 puan).",
+   "beklenen": "a) Kütahya-Eskişehir Savaşları (2 puan); Türk ordusu yenilmiştir (2 puan). b) Toparlanmış / asker, silah ve malzeme eksiğini tamamlamaya çalışmıştır (3 puan). c) Nehir doğal bir engel oluşturur; düşman nehri aşarken zorlanır / Yunan ordusu ikmal merkezlerinden uzaklaşır, Türk ordusu Ankara'ya yakın olduğu için ikmali kolaylaşır (5 puan).",
    "ilke": "Kütahya-Eskişehir'den sonra ordu Sakarya'nın doğusuna çekilmiştir.",
-   "sonuc": "a) Üçü de Kütahya-Eskişehir Savaşları sonucunda Yunanlıların eline geçmiştir b) Sakarya Nehri'nin doğusuna çekilme c) Nehir doğal bir engel oluşturur; düşman nehri aşarken zorlanır / Yunan ordusu ikmal merkezlerinden uzaklaşır, Türk ordusu Ankara'ya yakın olduğu için ikmali kolaylaşır",
+   "sonuc": "a) Kütahya-Eskişehir Savaşları (2 puan); Türk ordusu yenilmiştir (2 puan). b) Toparlanmış / asker, silah ve malzeme eksiğini tamamlamaya çalışmıştır (3 puan). c) Nehir doğal bir engel oluşturur; düşman nehri aşarken zorlanır / Yunan ordusu ikmal merkezlerinden uzaklaşır, Türk ordusu Ankara'ya yakın olduğu için ikmali kolaylaşır (5 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "baz_gorsel": "harita:bati",
    "no": 3,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_O02_03",
-   "gorsel": "gorseller/3.png",
+   "gorsel": "gorseller/O02_03_g2.svg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan ölçütleri genel kalıptı; maddeye özgü yazıldı; aynı harita tabanı yerine soruya ait şerit çizildi",
+   "yama": "b8a973ad",
+   "cizim": {
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "1921 yazında Batı Cephesi",
+     "duraklar": [
+      [
+       "10 Temmuz",
+       "Yunan saldırısı başladı"
+      ],
+      [
+       "Temmuz ortası",
+       "Afyon, Kütahya, Eskişehir kaybedildi"
+      ],
+      [
+       "Temmuz sonu",
+       "Ordu Sakarya'nın doğusuna çekildi"
+      ],
+      [
+       "23 Ağustos",
+       "Yunan ordusu yeniden saldırdı"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   }
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "Esra, Batı Cephesi'ndeki savaşların tarihini, komutanını ve sonucunu gösteren bir tablo hazırlamış, ancak bazı hücreleri 1, 2 ve 3 diye numaralandırıp boş bırakmıştır. Tabloda İsmet'in adı I. İnönü satırında “Bey”, II. İnönü satırında “Paşa” unvanıyla yazılmıştır.",
+   "kok": "Esra, Batı Cephesi'ndeki üç savaşın tarihini, komutanını ve sonucunu bir tabloda toplamıştır. Tabloda İsmet'in adı I. İnönü satırında “Bey”, sonraki satırlarda “Paşa” unvanıyla yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Esra'nın tablosundaki 1, 2 ve 3 numaralı boşlukları doldurunuz.",
+     "kok": "Şubat-Mart 1921'de toplanan Londra Konferansı'nın tablodaki hangi iki savaşın arasında kaldığını, tarihleri kullanarak gösteriniz.",
      "puan": 6,
-     "beklenen": "1: Ocak 1921 · 2: İsmet Paşa · 3: Yenilgi (her biri 2 puan).",
+     "beklenen": "I. İnönü ile II. İnönü arasında kalır (2'şer puan). I. İnönü Ocak 1921'de, konferanstan önce; II. İnönü Mart-Nisan 1921'de, konferanstan sonradır (2 puan).",
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "1: Ocak 1921 · 2: İsmet Paşa · 3: Yenilgi (her biri 2 puan).",
-      "kismi": "4.1. KISMİ PUAN (3 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "tam_cevap": "I. İnönü ile II. İnönü arasında kalır (2'şer puan). I. İnönü Ocak 1921'de, konferanstan önce; II. İnönü Mart-Nisan 1921'de, konferanstan sonradır (2 puan).",
+      "kismi": "4.1. KISMİ PUAN: İki savaşı doğru yazıp tarihlerle göstermeyen cevap 4, yalnız bir savaşı doğru yazan 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -210,25 +246,63 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "I. İnönü zaferinden sonra TBMM tarafından generallik (paşalık) rütbesi verilmiştir (4 puan).",
-      "kismi": "4.2. KISMİ PUAN (2 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "4.2. KISMİ PUAN: Yalnız “rütbesi yükseldi” yazıp bunu I. İnönü zaferine bağlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1: Ocak 1921 · 2: İsmet Paşa · 3: Yenilgi (her biri 2 puan). b) I. İnönü zaferinden sonra TBMM tarafından generallik (paşalık) rütbesi verilmiştir (4 puan).",
+   "beklenen": "a) I. İnönü ile II. İnönü arasında kalır (2'şer puan). I. İnönü Ocak 1921'de, konferanstan önce; II. İnönü Mart-Nisan 1921'de, konferanstan sonradır (2 puan). b) I. İnönü zaferinden sonra TBMM tarafından generallik (paşalık) rütbesi verilmiştir (4 puan).",
    "ilke": "Batı Cephesi savaşları: tarih, komutan, sonuç.",
-   "sonuc": "a) 1: Ocak 1921 · 2: İsmet Paşa · 3: Yenilgi b) I. İnönü zaferinden sonra TBMM tarafından generallik",
+   "sonuc": "a) I. İnönü ile II. İnönü arasında kalır (2'şer puan). I. İnönü Ocak 1921'de, konferanstan önce; II. İnönü Mart-Nisan 1921'de, konferanstan sonradır (2 puan). b) I. İnönü zaferinden sonra TBMM tarafından generallik (paşalık) rütbesi verilmiştir (4 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "baz_gorsel": "ITA832_V12",
    "no": 4,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_O02_04",
-   "gorsel": "gorseller/4.png",
+   "gorsel": "gorseller/O02_04_g2.svg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Batı Cephesi'nde üç savaş",
+     "basliklar": [
+      "Savaş",
+      "Tarih",
+      "Komutan",
+      "Sonuç"
+     ],
+     "satirlar": [
+      [
+       "I. İnönü",
+       "Ocak 1921",
+       "İsmet Bey",
+       "Zafer"
+      ],
+      [
+       "II. İnönü",
+       "Mart-Nisan 1921",
+       "İsmet Paşa",
+       "Zafer"
+      ],
+      [
+       "Kütahya-Eskişehir",
+       "Temmuz 1921",
+       "İsmet Paşa",
+       "Yenilgi"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan ölçütleri genel kalıptı; maddeye özgü yazıldı; aynı tablo tabanı ve boş hücre kalıbı yineleniyordu",
+   "yama": "b8a973ad"
   },
   {
    "tur": "açık uçlu",
@@ -246,7 +320,7 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "I. İnönü Savaşı (3 puan).",
-      "kismi": "5.1. KISMİ PUAN: Bu maddede kısmi puan uygulanmaz.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -259,7 +333,7 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "Millî egemenlik (3 puan).",
-      "kismi": "5.2. KISMİ PUAN: Bu maddede kısmi puan uygulanmaz.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -272,7 +346,7 @@
      "puanlama": {
       "tam": "5.3. TAM PUAN (6 PUAN)",
       "tam_cevap": "TBMM yalnız askerî değil hukuki alanda da devletleşmiş; yeni devletin temel kuralları belirlenmiş; millî egemenlik yasal temele kavuşmuştur (6 puan).",
-      "kismi": "5.3. KISMİ PUAN (3 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "5.3. KISMİ PUAN: Yalnız “anayasa gerekliydi” yazan 3 puan alır; millî egemenliğin yasalaştığını ya da devletleşmeyi açıklayan tam puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -280,15 +354,18 @@
    "puan": 12,
    "beklenen": "a) I. İnönü Savaşı (3 puan). b) Millî egemenlik (3 puan). c) TBMM yalnız askerî değil hukuki alanda da devletleşmiş; yeni devletin temel kuralları belirlenmiş; millî egemenlik yasal temele kavuşmuştur (6 puan).",
    "ilke": "Teşkilat-ı Esasiye ilk anayasadır, millî egemenliği esas alır.",
-   "sonuc": "a) I. İnönü Savaşı b) Millî egemenlik c) TBMM yalnız askerî değil hukuki alanda da devletleşmiş; yeni devletin temel kuralları belirlenmiş; millî egemenlik yasal temele kavuşmuştur",
+   "sonuc": "a) I. İnönü Savaşı (3 puan). b) Millî egemenlik (3 puan). c) TBMM yalnız askerî değil hukuki alanda da devletleşmiş; yeni devletin temel kuralları belirlenmiş; millî egemenlik yasal temele kavuşmuştur (6 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 5,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_O02_05",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan ölçütleri genel kalıptı; maddeye özgü yazıldı",
+   "yama": "b8a973ad"
   },
   {
    "tur": "açık uçlu",
@@ -306,7 +383,7 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Defne (3 puan).",
-      "kismi": "6.1. KISMİ PUAN: Bu maddede kısmi puan uygulanmaz.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -319,7 +396,7 @@
      "puanlama": {
       "tam": "6.2. TAM PUAN (5 PUAN)",
       "tam_cevap": "Londra Konferansı I. İnönü'den sonra toplanmıştır / II. İnönü'den sonra İtilaf devletleri tarafsızlıklarını açıklamıştır (5 puan).",
-      "kismi": "6.2. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "6.2. KISMİ PUAN: Yalnız “Londra Konferansı daha önceydi” yazıp hangi savaştan sonra toplandığını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -332,7 +409,7 @@
      "puanlama": {
       "tam": "6.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "İtilaf devletleri tarafsız kalacaklarını açıkladı / Fransa görüşme için Ankara'ya temsilci gönderdi (4 puan).",
-      "kismi": "6.3. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "6.3. KISMİ PUAN: “İtilaf devletleri zayıfladı” gibi somut bir tutum değişikliği yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -340,18 +417,47 @@
    "puan": 12,
    "beklenen": "a) Defne (3 puan). b) Londra Konferansı I. İnönü'den sonra toplanmıştır / II. İnönü'den sonra İtilaf devletleri tarafsızlıklarını açıklamıştır (5 puan). c) İtilaf devletleri tarafsız kalacaklarını açıkladı / Fransa görüşme için Ankara'ya temsilci gönderdi (4 puan).",
    "ilke": "II. İnönü'nün sonuçları; Londra I. İnönü'den sonradır.",
-   "sonuc": "a) Defne b) Londra Konferansı I. İnönü'den sonra toplanmıştır / II. İnönü'den sonra İtilaf devletleri tarafsızlıklarını açıklamıştır c) İtilaf devletleri tarafsız kalacaklarını açıkladı / Fransa görüşme için Ankara'ya temsilci gönderdi",
+   "sonuc": "a) Defne (3 puan). b) Londra Konferansı I. İnönü'den sonra toplanmıştır / II. İnönü'den sonra İtilaf devletleri tarafsızlıklarını açıklamıştır (5 puan). c) İtilaf devletleri tarafsız kalacaklarını açıkladı / Fransa görüşme için Ankara'ya temsilci gönderdi (4 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "baz_gorsel": "ogrenciler",
    "no": 6,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_O02_06",
-   "gorsel": "gorseller/6.png",
+   "gorsel": "gorseller/O02_06_g2.svg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_cizilecek": "Zaman şeridi (1921): 'Ocak 1921 · I. İnönü', 'Şubat-Mart 1921 · Londra Konferansı', 'Mart-Nisan 1921 · II. İnönü', 'Nisan 1921 · İtalyanlar çekilmeye başladı'."
+   "cizim": {
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "1921",
+     "duraklar": [
+      [
+       "Ocak",
+       "I. İnönü Savaşı"
+      ],
+      [
+       "Şubat-Mart",
+       "Londra Konferansı"
+      ],
+      [
+       "Mart-Nisan",
+       "II. İnönü Savaşı"
+      ],
+      [
+       "Nisan sonrası",
+       "İtalyanlar çekilmeye başladı"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan ölçütleri genel kalıptı; maddeye özgü yazıldı; bekleyen zaman şeridi çizildi",
+   "yama": "b8a973ad"
   },
   {
    "tur": "açık uçlu",
@@ -369,7 +475,7 @@
      "puanlama": {
       "tam": "7.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "İtilaf devletleri arasında çıkar çatışması vardır; birlik bozulmaya başlamıştır (6 puan).",
-      "kismi": "7.1. KISMİ PUAN (3 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "7.1. KISMİ PUAN: Yalnız İtalya'nın hoşnutsuz olduğunu yazıp bunu İtilaf birliğinin bozulmasına bağlamayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -382,7 +488,7 @@
      "puanlama": {
       "tam": "7.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Güneybatı Anadolu'da bir işgal kuvveti azaldı; TBMM gücünü Yunanlılara karşı yoğunlaştırabildi / TBMM'nin dış politikadaki gücü arttı (4 puan).",
-      "kismi": "7.2. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "kismi": "7.2. KISMİ PUAN: “TBMM rahatladı” yazıp hangi bakımdan rahatladığını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -390,64 +496,99 @@
    "puan": 10,
    "beklenen": "a) İtilaf devletleri arasında çıkar çatışması vardır; birlik bozulmaya başlamıştır (6 puan). b) Güneybatı Anadolu'da bir işgal kuvveti azaldı; TBMM gücünü Yunanlılara karşı yoğunlaştırabildi / TBMM'nin dış politikadaki gücü arttı (4 puan).",
    "ilke": "İtalya'nın çekilmesi İtilaf birliğinin bozulduğunu gösterir.",
-   "sonuc": "a) İtilaf devletleri arasında çıkar çatışması vardır; birlik bozulmaya başlamıştır b) Güneybatı Anadolu'da bir işgal kuvveti azaldı; TBMM gücünü Yunanlılara karşı yoğunlaştırabildi / TBMM'nin dış politikadaki gücü arttı",
+   "sonuc": "a) İtilaf devletleri arasında çıkar çatışması vardır; birlik bozulmaya başlamıştır (6 puan). b) Güneybatı Anadolu'da bir işgal kuvveti azaldı; TBMM gücünü Yunanlılara karşı yoğunlaştırabildi / TBMM'nin dış politikadaki gücü arttı (4 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 7,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_O02_07",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan ölçütleri genel kalıptı; maddeye özgü yazıldı",
+   "yama": "b8a973ad"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
    "uyaran": "grafik",
    "kok_tipi": "olumlu",
-   "kok": "Bir sütun grafiğinde Batı Cephesi'ndeki üç savaşın yaklaşık süreleri gün olarak karşılaştırılmıştır. Savaşlardan ikisi zaferle, biri yenilgiyle sonuçlanmıştır.",
+   "kok": "“Ben ezelden beridir hür yaşadım, hür yaşarım.\nHangi çılgın bana zincir vuracakmış? Şaşarım!”\n\nMehmet Âkif'in yazdığı İstiklal Marşı, 12 Mart 1921'de TBMM'de millî marş olarak kabul edilmiştir. O günlerde yaşananlar bir tabloda özetlenmiştir.",
    "parts": [
     {
-     "label": "a",
-     "kok": "Grafikteki değerlere göre zaferle biten savaşların toplam süresini hesaplayınız.",
-     "puan": 4,
-     "beklenen": "I. İnönü ve II. İnönü: 5 + 10 = 15 gün (4 puan).",
-     "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "I. İnönü ve II. İnönü: 5 + 10 = 15 gün (4 puan).",
-      "kismi": "8.1. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "tam_cevap": "Türk milletinin bağımsızlığından hiçbir zaman vazgeçmeyeceği / esareti kabul etmeyeceği (4 puan).",
+      "kismi": "8.1. KISMİ PUAN: “Vatan sevgisi” gibi genel bir duygu yazıp bağımsızlığı anmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
+     },
+     "kok": "Bu dizelerde dile getirilen temel düşünceyi yazınız.",
+     "puan": 4,
+     "beklenen": "Türk milletinin bağımsızlığından hiçbir zaman vazgeçmeyeceği / esareti kabul etmeyeceği (4 puan).",
+     "label": "a",
+     "oy_no": "8.1."
     },
     {
-     "label": "b",
-     "kok": "Grafikte en uzun süren savaşın sonucunu ve bu sonucun orduyu hangi duruma soktuğunu yazınız.",
-     "puan": 6,
-     "beklenen": "Kütahya-Eskişehir; yenilgi (2 puan); ordu Sakarya'nın doğusuna çekilmek zorunda kaldı (4 puan).",
-     "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Kütahya-Eskişehir; yenilgi (2 puan); ordu Sakarya'nın doğusuna çekilmek zorunda kaldı (4 puan).",
-      "kismi": "8.2. KISMİ PUAN (3 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "tam_cevap": "Savaş sürerken ve konferanstan sonuç alınamamışken marş, orduya ve halka moral vermiş; milletin bağımsızlık kararını dile getirmiştir (koşul 3, önem 3 puan).",
+      "kismi": "8.2. KISMİ PUAN: Tablodaki bir koşulu kullanmadan yalnız marşın moral verdiğini yazan 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
+     },
+     "kok": "Tablodaki koşullardan yararlanarak İstiklal Marşı'nın bu günlerde kabul edilmesinin önemini açıklayınız.",
+     "puan": 6,
+     "beklenen": "Savaş sürerken ve konferanstan sonuç alınamamışken marş, orduya ve halka moral vermiş; milletin bağımsızlık kararını dile getirmiştir (koşul 3, önem 3 puan).",
+     "label": "b",
+     "oy_no": "8.2."
     }
    ],
    "puan": 10,
-   "beklenen": "a) I. İnönü ve II. İnönü: 5 + 10 = 15 gün (4 puan). b) Kütahya-Eskişehir; yenilgi (2 puan); ordu Sakarya'nın doğusuna çekilmek zorunda kaldı (4 puan).",
+   "beklenen": "a) Türk milletinin bağımsızlığından hiçbir zaman vazgeçmeyeceği / esareti kabul etmeyeceği (4 puan). b) Savaş sürerken ve konferanstan sonuç alınamamışken marş, orduya ve halka moral vermiş; milletin bağımsızlık kararını dile getirmiştir (koşul 3, önem 3 puan).",
    "ilke": "Savaş süreleri ve sonuçları.",
-   "sonuc": "a) I. İnönü ve II. İnönü: 5 + 10 = 15 gün b) Kütahya-Eskişehir; yenilgi",
+   "sonuc": "a) Türk milletinin bağımsızlığından hiçbir zaman vazgeçmeyeceği / esareti kabul etmeyeceği (4 puan). b) Savaş sürerken ve konferanstan sonuç alınamamışken marş, orduya ve halka moral vermiş; milletin bağımsızlık kararını dile getirmiştir (koşul 3, önem 3 puan).",
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "baz_gorsel": "grafik",
    "no": 8,
    "ogrenme_ciktisi": "İTA.8.3.2 Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar.",
    "kod": "ITA832_O02_08",
-   "gorsel": "gorseller/8.png",
+   "gorsel": "gorseller/O02_08_g2.svg",
    "kaynak": "Program İTA.8.3.2 · Millî Mücadele Dönemi'nde Batı Cephesi'nde meydana gelen gelişmeleri kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "baglam_alani": "marşın kabul günleri",
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Mart 1921",
+     "basliklar": [
+      "Alan",
+      "Durum"
+     ],
+     "satirlar": [
+      [
+       "Cephe",
+       "I. İnönü kazanıldı, yeni bir Yunan saldırısı bekleniyor."
+      ],
+      [
+       "Diplomasi",
+       "Londra Konferansı sonuç alınamadan dağıldı."
+      ],
+      [
+       "Meclis",
+       "İstiklal Marşı kabul edildi."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "toplam hesaplatma kalıbı ve T08'deki grafikle aynı veriler yineleniyordu; az işlenen İstiklal Marşı işlendi",
+   "yama": "b8a973ad"
   }
  ]
 }

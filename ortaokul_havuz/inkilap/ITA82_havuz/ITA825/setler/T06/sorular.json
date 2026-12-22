@@ -39,7 +39,7 @@
    "cevap": "A",
    "ilke": "Amasya Genelgesi'nde İstanbul hükûmetinin görevini yapamadığı belirtilmiş ve kurtuluşun milletin azim ve kararıyla olacağı ilan edilmiştir; bu nedenle ihtilal beyannamesi sayılır.",
    "veri": "İstanbul tanınmadı → ihtilal.",
-   "sonuc": "Cevap A.",
+   "sonuc": "İstanbul hükûmetini tanımayarak millet adına yeni bir yol çizmesi. Cevap A.",
    "celdiriciler": {
     "B": "Ters yorum: Genelge padişaha bağlılık ilanı değildir.",
     "C": "Ters yorum: Genelge işgalcilere karşıdır.",
@@ -48,7 +48,9 @@
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_01"
+   "gorsel_bekleyen": "ITA825_T06_01",
+   "kurgu": "KG18",
+   "duzeltme": "birak"
   },
   {
    "no": 2,
@@ -71,7 +73,7 @@
    "cevap": "D",
    "ilke": "Temsil Heyeti Erzurum'da seçilmiş, Sivas'ta genişletilerek bütün yurdu temsil etmiş, 27 Aralık 1919'da Ankara'ya gelmiştir.",
    "veri": "I, II ve III.",
-   "sonuc": "Cevap D.",
+   "sonuc": "I, II ve III. Cevap D.",
    "celdiriciler": {
     "A": "Eksik değerlendirme: II ve III de doğrudur.",
     "B": "Eksik değerlendirme: III de doğrudur.",
@@ -79,7 +81,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG1",
+   "duzeltme": "birak"
   },
   {
    "no": 3,
@@ -111,7 +115,7 @@
    "cevap": "C",
    "ilke": "Sivas'ta millî kongre toplanması Amasya Genelgesi'nde duyurulmuştur.",
    "veri": "Sivas kongresi → Amasya.",
-   "sonuc": "Cevap C.",
+   "sonuc": "Sivas'ta millî bir kongre toplanması. Cevap C.",
    "celdiriciler": {
     "A": "Havza'da istenmiştir: Mitingler.",
     "B": "Havza'da istenmiştir: Telgraflar.",
@@ -120,7 +124,9 @@
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_03"
+   "gorsel_bekleyen": "ITA825_T06_03",
+   "kurgu": "KG1",
+   "duzeltme": "birak"
   },
   {
    "no": 4,
@@ -133,7 +139,7 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Bir öğrenci, Havza Genelgesi'nden sonraki dört haftada yurt genelinde yapılan miting sayılarını haftalara göre bir grafikte göstermiştir (temsilî).\n\n<b>Öğrencinin grafiğindeki verilere göre bu dört haftada yapılan mitinglerin toplamı kaçtır?</b>",
+   "kok": "Bir öğrenci, Havza Genelgesi'nden sonraki dört haftada yapılan miting sayılarını grafikte göstermiş (temsilî) ve “Mitingler genelgenin etkisiyle arttı.” sonucuna varmıştır.\n\n<b>Öğrencinin bu sonucu sınayabilmesi için ek olarak hangi bilgiye ihtiyacı vardır?</b>",
    "gorsel": "gorseller/4.svg",
    "cizim": {
     "tur": "cizgi",
@@ -144,23 +150,29 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "95",
-    "100",
-    "105",
-    "110"
+    "Genelgeden önceki haftalarda yapılan miting sayısına",
+    "Mitinglerin haftanın hangi günlerinde yapıldığına",
+    "Mitinglerde konuşma yapan kişilerin adlarına",
+    "Üçüncü haftadaki mitinglerin hangi saatte başladığına"
    ],
-   "cevap": "C",
-   "ilke": "Havza Genelgesi'nden sonra mitingler hızla yayılmış, halkın millî bilinci güçlenmiştir.",
-   "veri": "10 + 25 + 40 + 30 = 105.",
-   "sonuc": "Cevap C.",
+   "cevap": "A",
+   "ilke": "Bir gelişmenin etkisini görmek için öncesi ile sonrası karşılaştırılır. Grafikte yalnız genelgeden sonraki haftalar bulunduğundan önceki haftaların verisi gerekir.",
+   "veri": "Eldeki veri: genelgeden sonraki 4 hafta. Eksik veri: genelgeden önceki haftalar.",
+   "sonuc": "Genelgeden önceki haftalarda yapılan miting sayısına. Cevap A.",
    "celdiriciler": {
-    "A": "Hesap hatası: Bir hafta 10 eksik alınmış.",
-    "B": "Hesap hatası: 3. hafta 35 alınmış.",
-    "D": "Hesap hatası: 4. hafta 35 alınmış."
+    "B": "Ayrıntılı bilgiyi yeterli sayar; günler, genelge öncesiyle karşılaştırma yaptırmaz.",
+    "C": "Konuşmacıları tanımayı kanıt sanır; adlar sayının neden arttığını göstermez.",
+    "D": "En yüksek değere odaklanır; başlama saati genelgenin etkisini göstermez."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG11",
+   "baglam_alani": "miting sayıları",
+   "gorsel_islev": "Öğrenci grafiğin hangi dönemi kapsadığını görerek eksik veriyi belirler.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Grafikten iki değerin farkı/toplamı kalıbı her sette vardı ve konuyu ölçmüyordu.",
+   "yama": "8359d424"
   },
   {
    "no": 5,
@@ -192,7 +204,7 @@
    "cevap": "B",
    "ilke": "Tabloda kongrelerin izinle toplandığına dair bilgi yoktur; üstelik İstanbul hükûmeti kongreleri engellemeye çalışmıştır.",
    "veri": "İzin bilgisi yok.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Kongrelerin İstanbul hükûmetinin izniyle toplandığına. Cevap B.",
    "celdiriciler": {
     "A": "Ulaşılabilir: Yeri sütununda farklı şehirler vardır.",
     "C": "Ulaşılabilir: Niteliği sütununda yazılıdır.",
@@ -200,7 +212,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "duzeltme": "birak"
   },
   {
    "no": 6,
@@ -232,7 +246,7 @@
    "cevap": "A",
    "ilke": "Ali Galip Sivas Kongresi'ni engellemeye çalışmış, Damat Ferit haberleşmenin kesilmesiyle istifa etmiş, Salih Paşa Amasya Görüşmeleri'ne katılmıştır.",
    "veri": "I-c, II-a, III-b.",
-   "sonuc": "Cevap A.",
+   "sonuc": "I-c, II-a, III-b. Cevap A.",
    "celdiriciler": {
     "B": "Karıştırılan kişi: Ali Galip ile Damat Ferit yer değiştirmiş.",
     "C": "Karıştırılan kişi: Ali Galip ile Salih Paşa yer değiştirmiş.",
@@ -240,7 +254,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "birak"
   },
   {
    "no": 7,
@@ -253,7 +269,7 @@
    "uyaranlar": [],
    "kok_tipi": "sıralama",
    "baglam": false,
-   "kok": "Bir kutu oyununda hazırlık dönemine ait gelişmeler numaralı kartlara yazılmış ve kartlar karıştırılmıştır. Oyuncular kartları yaşandıkları sıraya koymaya çalışmaktadır.\n\n<b>Kartları doğru sıralayan oyuncunun dördüncü sıraya koyduğu kart hangisidir?</b>",
+   "kok": "Bir kutu oyununda hazırlık dönemine ait gelişmeler numaralı kartlara yazılmıştır. Kurala göre bir kartta, başka bir karttaki toplantının yapılacağı önceden duyurulmuşsa bu iki kart “zincir” oluşturur.\n\n<b>Aşağıdaki kart çiftlerinden hangisi zincir oluşturur?</b>",
    "gorsel": "gorseller/7.svg",
    "cizim": {
     "tur": "ust",
@@ -264,24 +280,30 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "1",
-    "3",
-    "5",
-    "6"
+    "4 ile 3",
+    "2 ile 4",
+    "6 ile 1",
+    "5 ile 3"
    ],
    "cevap": "C",
-   "ilke": "Doğru sıra: Samsun'a çıkış (2), Havza Genelgesi (4), Amasya Genelgesi (6), Erzurum Kongresi (5), Sivas Kongresi (1), Amasya Görüşmeleri (3).",
-   "veri": "Dördüncü → 5.",
-   "sonuc": "Cevap C.",
+   "ilke": "Amasya Genelgesi'nde Sivas'ta millî bir kongre toplanacağı duyurulmuş, bu kongre Eylül 1919'da toplanmıştır. Art arda gelmek zincir için yeterli değildir; duyuru gerekir.",
+   "veri": "6 Amasya Genelgesi (duyuru) → 1 Sivas Kongresi (toplantı).",
+   "sonuc": "6 ile 1. Cevap C.",
    "celdiriciler": {
-    "A": "Kronoloji: Sivas Kongresi beşinci sıradadır.",
-    "B": "Kronoloji: Amasya Görüşmeleri en sondadır.",
-    "D": "Kronoloji: Amasya Genelgesi üçüncü sıradadır."
+    "A": "Havza'dan Amasya'ya geçilmesini duyuru sanır; Havza Genelgesi'nde görüşme çağrısı yoktur.",
+    "B": "Art arda gelen iki gelişmeyi zincir sayar; Samsun'a çıkışta bir toplantı duyurulmamıştır.",
+    "D": "Kongrenin görüşmeleri duyurduğunu sanır; görüşmeler hükûmet değişince gündeme gelmiştir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA825_T06_07"
+   "gorsel_bekleyen": "ITA825_T06_07",
+   "kurgu": "KG17",
+   "baglam_alani": "kutu oyunu",
+   "gorsel_islev": "Öğrenci kartların numaralarını ve üzerlerindeki gelişmeleri görselden okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Boş kutu/eksik adım kalıbı setler boyunca yineleniyordu; düşünme işi değiştirildi.",
+   "yama": "8359d424"
   },
   {
    "no": 8,
@@ -294,7 +316,7 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Bir öğrenci, Ekim 1919'daki Amasya Görüşmeleri'ni canlandıran resmi inceleyerek görüşmelerin sonuçlarını sıralıyor: “İstanbul hükûmeti Temsil Heyeti'ni tanıdı.”, “Sivas kararları kabul edilmiş oldu.”, “Mebusan Meclisi seçimlerine gidildi.” Öğrenci bu listeye bir sonuç daha eklemek istiyor.\n\n<b>Görüşmelerin sonuçlarıyla uyumlu olarak öğrencinin ekleyebileceği ifade hangisidir?</b>",
+   "kok": "Bir ressam, Ekim 1919'da Amasya'da İstanbul hükûmetinin temsilcisi Salih Paşa ile Mustafa Kemal ve arkadaşlarının aynı masada görüşüp bir protokol imzalamasını resmetmiştir.\n\n<b>Bu sahne, İstanbul hükûmetinin tutumuyla ilgili hangi çıkarımı destekler?</b>",
    "gorsel": "gorseller/8.svg",
    "cizim": {
     "tur": "ust",
@@ -305,24 +327,30 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "Saltanat kaldırıldı.",
-    "Millî hareketin meşruluğu güçlendi.",
-    "TBMM açıldı.",
-    "Manda yönetimi kabul edildi."
+    "Temsil Heyeti'ni hükûmetin bir kuruluna dönüştürmüştür.",
+    "Temsil Heyeti'ni görüşülecek bir taraf olarak kabul etmiştir.",
+    "Yönetim yetkilerinin tamamını Temsil Heyeti'ne bırakmıştır.",
+    "Temsil Heyeti'nin kongre kararlarından vazgeçmesini sağlamıştır."
    ],
    "cevap": "B",
-   "ilke": "İstanbul hükûmetinin Temsil Heyeti'ni tanıması millî hareketin meşruluğunu güçlendirmiştir.",
-   "veri": "Tanınma → meşruluk.",
-   "sonuc": "Cevap B.",
+   "ilke": "Bir hükûmetin temsilci gönderip protokol imzalaması, karşısındakini muhatap aldığını gösterir. Amasya Görüşmeleri'yle hükûmet Temsil Heyeti'ni tanımış, millî hareketin gücü artmıştır.",
+   "veri": "Temsilci gönderme + karşılıklı görüşme + imzalı protokol → tanıma.",
+   "sonuc": "Temsil Heyeti'ni görüşülecek bir taraf olarak kabul etmiştir. Cevap B.",
    "celdiriciler": {
-    "A": "Kronoloji: Saltanat 1922'de kaldırılmıştır.",
-    "C": "Kronoloji: TBMM Nisan 1920'de açılmıştır.",
-    "D": "Ters bilgi: Manda reddedilmiştir."
+    "A": "Aynı masaya oturmayı hükûmete bağlanmak sanır; heyet kendi adına görüşmüştür.",
+    "C": "Tanınmayı yetki devri sayar; hükûmet İstanbul'da görevini sürdürmüştür.",
+    "D": "Uzlaşmayı geri adım sanır; heyet Sivas kararlarının kabul edilmesini istemiştir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_08"
+   "gorsel_bekleyen": "ITA825_T06_08",
+   "kurgu": "KG3",
+   "baglam_alani": "Amasya'daki görüşme",
+   "gorsel_islev": "Öğrenci iki tarafın karşılıklı oturduğu masayı ve imzalı belgeyi görselde görür.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Boş kutu/eksik adım kalıbı setler boyunca yineleniyordu; düşünme işi değiştirildi.",
+   "yama": "8359d424"
   },
   {
    "no": 9,
@@ -335,7 +363,7 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Haritadaki oklar Sivas (1), Kayseri (2), Kırşehir (3) ve Ankara (4) arasında uzanan bir güzergâhı göstermektedir. Haritayı inceleyen Bora şu çıkarımları yapmıştır:\n\nI. Oklar Temsil Heyeti'nin Ankara'ya gidişini gösterir.\nII. 4 numaralı şehir, demiryolu bağlantısı gibi özellikleri nedeniyle tercih edilmiştir.\nIII. 1 numaralı şehirde Erzurum Kongresi toplanmıştır.\nIV. Bu yolculuk 1919 yılının sonunda yapılmıştır.\n\n<b>Bora'nın çıkarımlarının doğru (D) ya da yanlış (Y) olarak değerlendirilmesi aşağıdakilerin hangisinde verilmiştir?</b>",
+   "kok": "Haritada Temsil Heyeti'nin 1919 sonundaki yolculuğu gösterilmiştir. Bora haritaya bakıp “Ankara'nın demiryolu bağlantısı vardı, demek ki heyet Sivas'tan Ankara'ya trenle geldi.” demiştir.\n\n<b>Haritadaki hangi bilgi Bora'nın vardığı sonucun yanlış olduğunu gösterir?</b>",
    "gorsel": "gorseller/9.svg",
    "cizim": {
     "tur": "ust",
@@ -346,24 +374,30 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "D - D - D - D",
-    "D - D - Y - D",
-    "D - Y - Y - D",
-    "D - D - Y - Y"
+    "Yolun Kayseri ile Kırşehir'den geçmesi",
+    "Okların Ankara'da sona ermesi",
+    "Demiryolunun Ankara'dan batıya doğru gitmesi",
+    "Yol boyunca kar işaretlerinin bulunması"
    ],
-   "cevap": "B",
-   "ilke": "Temsil Heyeti Aralık 1919'da Sivas'tan Ankara'ya gelmiştir; Ankara demiryolu, güvenlik ve cepheye yakınlık nedeniyle seçilmiştir. Sivas'ta Sivas Kongresi toplanmıştır.",
-   "veri": "D, D, Y, D.",
-   "sonuc": "Cevap B.",
+   "cevap": "C",
+   "ilke": "Ankara demiryoluyla İstanbul'a bağlıydı, fakat 1919'da Sivas ile Ankara arasında demiryolu yoktu. Haritadaki hat Ankara'dan batıya uzanır; heyet kara yoluyla gelmiştir.",
+   "veri": "Yolculuk doğudan gelir, demiryolu ise batıya gider.",
+   "sonuc": "Demiryolunun Ankara'dan batıya doğru gitmesi. Cevap C.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: Sivas'ta Sivas Kongresi toplanmıştır.",
-    "C": "Bilgi eksikliği: Ankara demiryolu nedeniyle de seçilmiştir.",
-    "D": "Kronoloji: Yolculuk Aralık 1919'dadır."
+    "A": "Uğranan şehirleri çelişki sanır; bir tren de şehirlerden geçebilir.",
+    "B": "Varış yerini kanıt sayar; varış yeri nasıl gelindiğini göstermez.",
+    "D": "Karın treni engellediğini düşünür; kar işaretleri ulaşım aracını göstermez."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA825_T06_09"
+   "gorsel_bekleyen": "ITA825_T06_09",
+   "kurgu": "KG10",
+   "baglam_alani": "kış yolculuğu haritası",
+   "gorsel_islev": "Öğrenci demiryolunun yönünü haritadan okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y dizisi ve tanılayıcı ağaç kalıbı her sette vardı.",
+   "yama": "8359d424"
   },
   {
    "no": 10,
@@ -376,7 +410,7 @@
    "uyaranlar": [],
    "kok_tipi": "hata",
    "baglam": false,
-   "kok": "Tarih kulübü, Sivas Kongresi'ni anlatan tablonun yanına dört numaralı bilgi kartı asmış. Kartları okuyan bir öğretmen, birinde hata olduğunu söylüyor.\n\n<b>Kongreyle ilgili <u>yanlış</u> bilgi içeren kart hangisidir?</b>",
+   "kok": "Tarih kulübünün Sivas Kongresi'ni anlatan dört kartından birinde, Erzurum Kongresi'ne ait bir bilgi yanlışlıkla Sivas'a yazılmıştır.\n\n<b>Hatalı kart aşağıdaki ifadelerden hangisiyle değiştirilirse sergi doğru olur?</b>",
    "gorsel": "gorseller/10.svg",
    "cizim": {
     "tur": "ust",
@@ -387,24 +421,30 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "“Cemiyetler bölgelere ayrıldı.”",
+    "“Kongre Temmuz 1919'da toplandı.”",
+    "“Temsil Heyeti genişletildi.”",
+    "“Manda bazı koşullarla benimsendi.”"
    ],
-   "cevap": "D",
-   "ilke": "Temsil Heyeti ilk kez Erzurum Kongresi'nde seçilmiş, Sivas'ta genişletilmiştir.",
-   "veri": "4. kart yanlış.",
-   "sonuc": "Cevap D.",
+   "cevap": "C",
+   "ilke": "Temsil Heyeti ilk kez Erzurum Kongresi'nde seçilmiştir. Sivas Kongresi'nde heyete yeni üyeler katılmış, heyet bütün yurdu temsil eder duruma gelmiştir.",
+   "veri": "4. kart Erzurum'a aittir; doğrusu “genişletildi” olmalıdır.",
+   "sonuc": "“Temsil Heyeti genişletildi.”. Cevap C.",
    "celdiriciler": {
-    "A": "Doğru kart: Kongre Eylül 1919'da toplanmıştır.",
-    "B": "Doğru kart: Manda kesin olarak reddedilmiştir.",
-    "C": "Doğru kart: Cemiyetler birleştirilmiştir."
+    "A": "Cemiyetlerle ilgili kartı hatalı sanır; cemiyetler Sivas'ta gerçekten birleştirilmiştir.",
+    "B": "Tarihi hatalı bulur ama Erzurum Kongresi'nin tarihini Sivas'a yazar.",
+    "D": "Mandayla ilgili kartı hatalı sanır; manda Sivas'ta kesin olarak reddedilmiştir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_10"
+   "gorsel_bekleyen": "ITA825_T06_10",
+   "kurgu": "KG4",
+   "baglam_alani": "okul sergisi",
+   "gorsel_islev": "Öğrenci hatalı kartı bulmak için görseldeki dört kartı okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Yalnız yanlış kartı bulduran kalıp yineleniyordu; düzeltme de istendi.",
+   "yama": "8359d424"
   },
   {
    "no": 11,
@@ -428,24 +468,28 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "“Girişim önlenmiştir.”",
-    "“öğrenilmiştir”",
-    "“(temsilî)”",
-    "“İstanbul hükûmetinin görevlendirdiği Ali Galip'in kongreyi basmak için hazırlandığı”"
+    "“Girişim önlenmiştir” cümlesi",
+    "“hazırlandığı öğrenilmiştir” ifadesi",
+    "“Telgraf · Sivas” başlığı",
+    "“hükûmetinin görevlendirdiği” ifadesi"
    ],
    "cevap": "D",
    "ilke": "Hükûmetin görevlendirdiği birinin kongreyi basmaya hazırlanması, İstanbul hükûmetinin kongreye karşı olduğunu gösterir.",
    "veri": "Hükûmet görevlendirdi → karşıydı.",
-   "sonuc": "Cevap D.",
+   "sonuc": "“hükûmetinin görevlendirdiği” ifadesi. Cevap D.",
    "celdiriciler": {
-    "A": "Zayıf kanıt: Sonucu gösterir, hükûmetin tutumunu göstermez.",
-    "B": "İlgisiz kanıt: Haberin alındığını gösterir.",
-    "C": "İlgisiz kanıt: Canlandırma olduğunu belirtir."
+    "A": "Sonucu tutumun kanıtı sayar; bu cümle girişimin arkasında kimin olduğunu söylemez.",
+    "B": "Haberin alınmasını kanıt sayar; hazırlığı kimin istediği bu ifadeden anlaşılmaz.",
+    "C": "Mesajın yazıldığı yere bakar; yer bilgisi hükûmetin isteğini göstermez."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_11"
+   "gorsel_bekleyen": "ITA825_T06_11",
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Çeldiriciler okumadan eleniyordu.",
+   "yama": "8359d424"
   },
   {
    "no": 12,
@@ -461,22 +505,26 @@
    "kok": "Haziran 1919'da Amasya Genelgesi'ni okuyan bir şehrin temsilcisi, Sivas'taki kongreye katılmak üzere seçilmiştir. Yolda İstanbul hükûmetinin ve işgalcilerin delegeleri engelleyebileceğini bilmektedir. Kongreye ulaşmayı en önemli görevi saymaktadır.\n\n<b>Genelgedeki çağrıya uyan bu temsilcinin nasıl davranması beklenir?</b>",
    "secenekler": [
     "Kimliğini gizleyerek yola çıkmak ve kongreye ulaşmaya çalışmak",
-    "Yola çıkmadan önce İstanbul hükûmetinden izin istemek",
-    "Kongreye katılmaktan vazgeçip şehrinde beklemek",
-    "İşgal kuvvetlerine bilgi vererek güvenli geçiş istemek"
+    "Yola çıkmadan önce İstanbul hükûmetinden izin belgesi istemek",
+    "Şehrinde kalıp kongrenin kararlarını telgrafla öğrenmek",
+    "Yolculuğunu yerel gazetede duyurup halktan destek istemek"
    ],
    "cevap": "A",
-   "ilke": "Amasya Genelgesi'nde delegelerin kimliklerini gizleyerek yola çıkmaları istenmiştir.",
-   "veri": "Gizli yolculuk → Amasya Genelgesi.",
-   "sonuc": "Cevap A.",
+   "ilke": "Amasya Genelgesi'nde delegelerin yolda engellenebileceği düşünülerek kimliklerini gizlemeleri istenmiştir.",
+   "veri": "Amaç kongreye ulaşmak, tehlike engellenmek; ikisine birden uyan davranış gizlice yola çıkmaktır.",
+   "sonuc": "Kimliğini gizleyerek yola çıkmak ve kongreye ulaşmaya çalışmak. Cevap A.",
    "celdiriciler": {
-    "B": "Ters tutum: Hükûmet kongreyi engellemek istiyordu.",
-    "C": "Ters tutum: Görevden vazgeçmektir.",
-    "D": "Ters tutum: Kongreyi tehlikeye atar."
+    "B": "Resmî iznin güvenlik sağlayacağını sanır; hükûmet kongreyi engellemek istemektedir.",
+    "C": "Tehlikeden kaçınmayı seçer; temsilci katılmazsa şehrinin sesi kongreye ulaşmaz.",
+    "D": "Halk desteğini güvenlik sanır; yolculuğun duyulması yakalanma tehlikesini artırır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Çeldiriciler okumadan eleniyordu.",
+   "yama": "8359d424"
   }
  ],
  "acik_uclu": [
@@ -495,7 +543,7 @@
      "puanlama": {
       "tam": "Y1.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.",
-      "kismi": "Y1.1. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "kismi": "Y1.1. KISMİ PUAN: Cümlenin yalnız “milletin azim ve kararı” bölümünü yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -508,7 +556,7 @@
      "puanlama": {
       "tam": "Y1.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Kurtuluş padişaha veya hükûmete değil milletin iradesine bağlandı; bu, egemenliğin millete ait olduğu düşüncesinin ilk açık ifadesidir.",
-      "kismi": "Y1.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y1.2. KISMİ PUAN: Yalnız kurtuluşun millete dayandırıldığını yazıp millî egemenlikle ilişkisini kurmayan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -517,7 +565,12 @@
    "taban": "ITA825_V07",
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_Y1"
+   "gorsel_bekleyen": "ITA825_T06_Y1",
+   "sonuc": "a) Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır. b) Kurtuluş padişaha veya hükûmete değil milletin iradesine bağlandı; bu, egemenliğin millete ait olduğu düşüncesinin ilk açık ifadesidir.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Kısmi puan genel kalıptı; soruya özgü yazıldı.",
+   "surum": 2,
+   "yama": "8359d424"
   },
   {
    "no": "Y2",
@@ -534,7 +587,7 @@
      "puanlama": {
       "tam": "Y2.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "3. hafta (40 miting).",
-      "kismi": "Y2.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -547,16 +600,51 @@
      "puanlama": {
       "tam": "Y2.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Halk işgallere karşı birleşti, millî bilinç güçlendi; dünya kamuoyuna Türk milletinin işgalleri kabul etmediği gösterildi.",
-      "kismi": "Y2.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y2.2. KISMİ PUAN: Yalnız halkın birleştiğini ya da yalnız dünya kamuoyuna sesini duyurduğunu yazan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/Y2.svg",
+   "gorsel": "gorseller/T06_Y2_g2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_cizilecek": "Tablo, başlık “Havza Genelgesi'nden sonraki haftalarda mitingler (temsilî)”. Sütunlar: Hafta | Miting sayısı. Satırlar: 1. hafta | 10 ; 2. hafta | 25 ; 3. hafta | 40 ; 4. hafta | 30. (4. sorudaki çizgi grafiğin yerine tablo.)"
+   "sonuc": "a) 3. hafta (40 miting). b) Halk işgallere karşı birleşti, millî bilinç güçlendi; dünya kamuoyuna Türk milletinin işgalleri kabul etmediği gösterildi.",
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Havza Genelgesi'nden sonraki haftalarda mitingler (temsilî)",
+     "basliklar": [
+      "Hafta",
+      "Miting sayısı"
+     ],
+     "satirlar": [
+      [
+       "1. hafta",
+       "10"
+      ],
+      [
+       "2. hafta",
+       "25"
+      ],
+      [
+       "3. hafta",
+       "40"
+      ],
+      [
+       "4. hafta",
+       "30"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Kısmi puan genel kalıptı; soruya özgü yazıldı.",
+   "surum": 2,
+   "yama": "8359d424"
   },
   {
    "no": "Y3",
@@ -573,7 +661,7 @@
      "puanlama": {
       "tam": "Y3.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Sivas Kongresi.",
-      "kismi": "Y3.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -586,7 +674,7 @@
      "puanlama": {
       "tam": "Y3.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Önce halka çağrı yapıldı ve tepki örgütlendi; ardından seçilmiş temsilcilerle kararlar alındı ve Temsil Heyeti gibi bir yönetim kuruldu.",
-      "kismi": "Y3.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y3.2. KISMİ PUAN: Yalnız genelgelerin halka çağrı olduğunu ya da yalnız kongrelerde temsilcilerin karar aldığını yazan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -595,7 +683,12 @@
    "taban": null,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_Y3"
+   "gorsel_bekleyen": "ITA825_T06_Y3",
+   "sonuc": "a) Sivas Kongresi. b) Önce halka çağrı yapıldı ve tepki örgütlendi; ardından seçilmiş temsilcilerle kararlar alındı ve Temsil Heyeti gibi bir yönetim kuruldu.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Kısmi puan genel kalıptı; soruya özgü yazıldı.",
+   "surum": 2,
+   "yama": "8359d424"
   },
   {
    "no": "Y4",
@@ -612,7 +705,7 @@
      "puanlama": {
       "tam": "Y4.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Sivas.",
-      "kismi": "Y4.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -625,7 +718,7 @@
      "puanlama": {
       "tam": "Y4.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Ankara millî hareketin merkezi oldu; İstanbul'un işgalinden sonra TBMM Ankara'da açıldı.",
-      "kismi": "Y4.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y4.2. KISMİ PUAN: Yalnız Ankara'nın merkez olduğunu yazıp TBMM'nin burada açılmasıyla bağ kurmayan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -634,7 +727,15 @@
    "taban": "ITA825_V24",
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T06_Y4"
+   "gorsel_bekleyen": "ITA825_T06_Y4_v2",
+   "sonuc": "a) Sivas. b) Ankara millî hareketin merkezi oldu; İstanbul'un işgalinden sonra TBMM Ankara'da açıldı.",
+   "gorsel_etiketleri": [
+    "Haritadaki noktalar doğudan batıya: Sivas, Kayseri, Kırşehir, Ankara"
+   ],
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Heyet yolculuğu otomobillerle yaptığı için görsel istemi düzeltildi; kısmi puan özgü yazıldı.",
+   "surum": 2,
+   "yama": "8359d424"
   }
  ]
 }

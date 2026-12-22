@@ -39,15 +39,19 @@
    "cevap": "A",
    "ilke": "Zorunlu askerliğin kaldırılması ve ordunun 50.000 kişiyle sınırlanması Sevr'in askerî hükümleridir; köylü bu hükümlerin yurdu savunmasız bırakacağını dile getirmektedir.",
    "veri": "Askerlik, ordu → askerî.",
-   "sonuc": "Cevap A.",
+   "sonuc": "Askerî hükümler. Cevap A.",
    "celdiriciler": {
-    "B": "Karıştırılan alan: Kapitülasyonlar ve mali denetim söze konu olmamıştır.",
-    "C": "Karıştırılan alan: Sözde azınlıklardan söz edilmez.",
-    "D": "Karıştırılan alan: Sözde Boğazlardan söz edilmez."
+    "B": "Ordunun giderini düşünür; köylü savunmadan söz etmektedir.",
+    "C": "Zorunlu askerliğin kalkmasını azınlıklara tanınan hak sanır; sözde bu geçmez.",
+    "D": "Yurt savunmasını Boğazların savunmasıyla eş tutar; sözde Boğazlar anılmaz."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler geliştirildi",
+   "yama": "5b35a638"
   },
   {
    "no": 2,
@@ -70,20 +74,24 @@
    "cevap": "C",
    "ilke": "Mebusan Meclisi İstanbul'un işgalinden sonra dağıtıldığı için Sevr onaylanamamış ve hukuken yürürlüğe girmemiştir (I). Antlaşma Damat Ferit Paşa hükûmeti döneminde imzalanmıştır (II). TBMM ise Sevr'i tanımamıştır (III yanlış).",
    "veri": "I ve II.",
-   "sonuc": "Cevap C.",
+   "sonuc": "I ve II. Cevap C.",
    "celdiriciler": {
-    "A": "Eksik değerlendirme: II de doğrudur.",
-    "B": "Ters bilgi: TBMM Sevr'i tanımamıştır.",
-    "D": "Ters bilgi: III yanlıştır."
+    "A": "Onay eksikliğini bilir, antlaşma sırasındaki sadrazamı hatırlamaz.",
+    "B": "Mebusan Meclisinin yerini TBMM'nin aldığını düşünür, TBMM'nin onayladığını sanır.",
+    "D": "Sadrazamı bilir, Ankara'daki meclisi antlaşmayı onaylayan kurum sayar."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler geliştirildi",
+   "yama": "5b35a638"
   },
   {
    "no": 3,
    "ogrenme_ciktisi": "İTA.8.2.8 Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir.",
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "mantik": "K3",
    "beceri": "harita okuma",
    "zorluk": "kolay",
@@ -91,35 +99,68 @@
    "uyaranlar": [],
    "kok_tipi": "olumsuz",
    "baglam": false,
-   "kok": "Bir çalışma yaprağındaki haritada Sevr Antlaşması'na göre paylaşım renklerle gösterilmiş ve beş yer numaralanmıştır (kırmızı nokta Ankara). Öğrencilerden Sevr'e göre bu yerlerin durumunu yazmaları istenmiştir.\n\n<b>Öğrencilerin yazdığı aşağıdaki bilgilerden hangisi Sevr'in hükümlerine göre <u>yanlıştır</u>?</b>",
-   "gorsel": "gorseller/3.svg",
+   "kok": "Bir tarihî romanda dört şehirden insanlar, Sevr'in kendi şehirleriyle ilgili hükmü hakkında konuşmaktadır.\n\n<b>Hangi şehirdeki konuşma, Sevr'in o şehirle ilgili hükmüyle <u>uyuşmaz</u>?</b>",
+   "gorsel": "gorseller/T08_03_g2.svg",
    "cizim": {
-    "tur": "ust",
-    "tarif": "",
-    "taban": "ITA828_V18",
-    "cizen": "Claude (vektör, taban PNG bağlantılı)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Romandan konuşmalar (kurmaca)",
+     "basliklar": [
+      "Şehir",
+      "Söylenen"
+     ],
+     "satirlar": [
+      [
+       "Edirne",
+       "“Yunanistan'a bırakılıyormuşuz.”"
+      ],
+      [
+       "İzmir",
+       "“Beş yıl sonra halka soracaklarmış.”"
+      ],
+      [
+       "Erzurum",
+       "“Kurulacak Ermeni devletine katacaklarmış.”"
+      ],
+      [
+       "Adana",
+       "“İtalyanların nüfuzuna girecekmişiz.”"
+      ]
+     ],
+     "genislik": [
+      1,
+      3
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "1 numaralı yer Yunanistan'a bırakılmıştır.",
-    "2 numaralı yer Yunan yönetimine bırakılmıştır.",
-    "3 numaralı yer İtalya'nın nüfuz bölgesinde kalmıştır.",
-    "4 numaralı yer Ermeni devletine bırakılmıştır."
+    "Edirne",
+    "İzmir",
+    "Erzurum",
+    "Adana"
    ],
    "cevap": "D",
-   "ilke": "Sevr'e göre Adana ve çevresi Ermenilere değil, Fransa'nın nüfuz bölgesine bırakılmıştı. Ermeni devleti Doğu Anadolu'da kurulacaktı.",
-   "veri": "Adana → Fransa.",
-   "sonuc": "Cevap D.",
+   "ilke": "Sevr'e göre Adana ve çevresi Fransa'nın, Antalya ve Konya'nın güneyi İtalya'nın nüfuz bölgesi olacaktı.",
+   "veri": "Adana satırındaki kişi İtalyanlardan söz ediyor.",
+   "sonuc": "Adana için Fransızlardan söz edilmesi gerekirdi; konuşma hükümle uyuşmaz. Cevap D.",
    "celdiriciler": {
-    "A": "Doğru bilgi: Edirne'nin bulunduğu Doğu Trakya Yunanistan'a bırakılmıştı.",
-    "B": "Doğru bilgi: İzmir ve çevresi Yunan yönetimine bırakılmıştı.",
-    "C": "Doğru bilgi: Antalya İtalya'nın nüfuz bölgesindeydi."
+    "A": "Doğu Trakya'nın Osmanlı'da kaldığını sanır; bölge Yunanistan'a bırakılmıştı.",
+    "B": "Halkoylamasının Sevr'de bulunmadığını düşünür; beş yıl sonrası için öngörülmüştü.",
+    "C": "Ermeni devletinin Adana'da öngörüldüğünü sanır; hüküm Doğu Anadolu'yla ilgilidir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA828_T08_03"
+   "kurgu": "KG11",
+   "baglam_alani": "dört şehirden kaygılar",
+   "gorsel_islev": "Öğrenci hangi şehirde ne söylendiğini yalnız tablodan okur.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "benzer harita kaldırıldı",
+   "yama": "5b35a638"
   },
   {
    "no": 4,
@@ -132,34 +173,45 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Sevr Antlaşması'na göre Türk silahlı kuvvetleri en fazla 50.000 kişi olabilecekti. Bir tarihçinin grafiğinde Sevr'den sonraki aylarda TBMM'ye bağlı düzenli ordudaki asker sayısı verilmiştir (temsilî).\n\n<b>Tarihçinin grafiğine göre düzenli ordu, Sevr'in koyduğu sınırı ilk kez hangi ayda aşmıştır?</b>",
-   "gorsel": "gorseller/4.svg",
+   "kok": "Sevr, Osmanlı Devleti'ne en çok 50.000 kişilik silahlı kuvvet bırakıyordu. Grafikte bu kuvvetin nasıl bölüneceği gösterilmiştir. Jandarma iç güvenliği sağlayacak, özel birlikler gerektiğinde jandarmayı destekleyecek ve sınırları koruyacaktı.\n\n<b>Bu dağılım, antlaşmayı hazırlayanların hangi düşüncesini yansıtır?</b>",
+   "gorsel": "gorseller/T08_04_g2.svg",
    "cizim": {
-    "tur": "bar",
-    "tarif": "",
-    "taban": null,
-    "cizen": "Claude (vektör)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "daire",
+    "veri": {
+     "tur": "daire",
+     "baslik": "Sevr'e göre silahlı kuvvet (bin kişi)",
+     "dilimler": {
+      "Jandarma": 35,
+      "Özel birlikler": 15
+     }
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "Ağustos 1920",
-    "Ekim 1920",
-    "Aralık 1920",
-    "Şubat 1921"
+    "Kuvvetin iki bölümünün eşit güçte olması",
+    "Kuvvetin büyük bölümünün sınırları koruması",
+    "Kuvvetin yurt savunmasından çok iç güvenlik için kullanılması",
+    "Kuvvetin zamanla zorunlu askerlikle büyütülmesi"
    ],
-   "cevap": "B",
-   "ilke": "Ağustos 1920'de 40 bin olan asker sayısı Ekim 1920'de 55 bine çıkarak ilk kez 50 bin sınırını aşmıştır. TBMM, Sevr'in askerî hükümlerini tanımayarak orduyu güçlendirmeyi sürdürmüştür.",
-   "veri": "Ekim: 55 > 50.",
-   "sonuc": "Cevap B.",
+   "cevap": "C",
+   "ilke": "Sevr, Osmanlı Devleti'ni dışarıdan gelecek saldırılara karşı savunmasız bırakıyordu. Bırakılan kuvvetin asıl görevi ülke içinde düzeni sağlamaktı.",
+   "veri": "Jandarma 35 bin, özel birlikler 15 bin kişidir.",
+   "sonuc": "Büyük payın jandarmaya ayrılması iç güvenliğin öne alındığını gösterir. Cevap C.",
    "celdiriciler": {
-    "A": "Grafik okuma hatası: Ağustos'ta asker sayısı 40 bindir, sınırın altındadır.",
-    "C": "Grafik okuma hatası: Sınır Aralık'tan önce aşılmıştır.",
-    "D": "Grafik okuma hatası: Sınır Şubat'tan önce aşılmıştır."
+    "A": "Dilimlerdeki sayıları okumaz; 35 bin, 15 binin iki katından fazladır.",
+    "B": "Dilimlerin görevini karıştırır; sınırlarla ilgili birlikler küçük dilimdedir.",
+    "D": "Osmanlı'daki eski sistemi sürdürür; Sevr zorunlu askerliği kaldırıyordu."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "baglam_alani": "silahlı kuvvetlerin yapısı",
+   "gorsel_islev": "Öğrenci kuvvetin iki bölümünün büyüklüğünü yalnız grafikten okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "uydurma ordu sayıları kullanılıyordu",
+   "yama": "5b35a638"
   },
   {
    "no": 5,
@@ -183,23 +235,27 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "Sevr, İstanbul'daki yönetim tarafından kabul edilmiş, milletin temsilcisi olan TBMM tarafından ise reddedilmiştir.",
-    "Sevr, tablodaki bütün kurumlar tarafından onaylanmıştır.",
-    "Mebusan Meclisi Sevr'i görüşerek reddetmiştir.",
-    "TBMM, Sevr'e antlaşma imzalanmadan önce onay vermiştir."
+    "Sevr'i İstanbul'daki yönetim kabul etmiş, milletin temsilcisi TBMM reddetmiştir.",
+    "Sevr'i Mebusan Meclisi görüşmüş, ancak reddetmiştir.",
+    "Sevr'i İstanbul hükûmetinin heyeti, Şura'nın onayını almadan imzalamıştır.",
+    "Sevr'i TBMM tanımamış, imzalayanlar için bir karar almamıştır."
    ],
    "cevap": "A",
    "ilke": "Saltanat Şurası onay vermiş ve İstanbul hükûmetinin heyeti antlaşmayı imzalamıştır; milletin seçtiği temsilcilerden oluşan TBMM ise Sevr'i tanımamıştır.",
    "veri": "İstanbul kabul, TBMM ret.",
-   "sonuc": "Cevap A.",
+   "sonuc": "Sevr'i İstanbul'daki yönetim kabul etmiş, milletin temsilcisi TBMM reddetmiştir. Cevap A.",
    "celdiriciler": {
-    "B": "Tablo okuma hatası: TBMM Sevr'i tanımamış, Mebusan Meclisi de onaylayamamıştır.",
-    "C": "Tablo okuma hatası: Mebusan Meclisi kapalı olduğu için Sevr'i görüşememiştir.",
-    "D": "Tablo okuma hatası: TBMM Sevr'e hiçbir zaman onay vermemiştir."
+    "B": "Onaylanmama ile reddetmeyi aynı sayar; meclis dağıtıldığı için görüşme yapılamamıştır.",
+    "C": "Satırların tarih sırasına bakmaz; Şura Temmuz'da, imza Ağustos'tadır.",
+    "D": "Son satırın ilk bölümünü okur; aynı satırda vatan haini kararı da yazılıdır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler tek sözcükle eleniyordu",
+   "yama": "5b35a638"
   },
   {
    "no": 6,
@@ -231,7 +287,7 @@
    "cevap": "C",
    "ilke": "Saltanat Şurası Temmuz 1920'de toplanmış (I-b), Sevr 10 Ağustos 1920'de (II-d), Gümrü 3 Aralık 1920'de (III-c), Lozan 24 Temmuz 1923'te (IV-a) imzalanmıştır.",
    "veri": "I-b, II-d, III-c, IV-a.",
-   "sonuc": "Cevap C.",
+   "sonuc": "I-b, II-d, III-c, IV-a. Cevap C.",
    "celdiriciler": {
     "A": "Kronoloji: Saltanat Şurası Sevr'in imzalanmasından önce toplanmıştır.",
     "B": "Kronoloji: Gümrü Aralık 1920'de, Sevr Ağustos 1920'de imzalanmıştır.",
@@ -239,7 +295,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "birak"
   },
   {
    "no": 7,
@@ -262,15 +320,19 @@
    "cevap": "B",
    "ilke": "Mebusan Meclisi 11 Nisan 1920'de dağıtılmış, TBMM 23 Nisan 1920'de açılmış, Saltanat Şurası Temmuz 1920'de toplanmış, Sevr 10 Ağustos 1920'de imzalanmıştır.",
    "veri": "II, IV, I, III.",
-   "sonuc": "Cevap B.",
+   "sonuc": "II - IV - I - III. Cevap B.",
    "celdiriciler": {
-    "A": "Kronoloji: Mebusan Meclisi TBMM'den önce dağıtılmıştır.",
-    "C": "Kronoloji: TBMM Saltanat Şurası'ndan önce açılmıştır.",
-    "D": "Kronoloji: Saltanat Şurası Temmuz 1920'de toplanmıştır."
+    "A": "TBMM açılınca Mebusan Meclisinin dağıtıldığını sanır; dağıtılma 11 Nisan'da, açılış 23 Nisan'dadır.",
+    "C": "Şura'yı Ankara'da meclis açılmadan önceye yerleştirir; Şura Temmuz'dadır.",
+    "D": "Şura'nın Mebusan Meclisinin yerine hemen toplandığını düşünür; arada üç aydan uzun süre vardır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler geliştirildi",
+   "yama": "5b35a638"
   },
   {
    "no": 8,
@@ -293,7 +355,7 @@
    "cevap": "D",
    "ilke": "İmzalandığı hâlde hiç yürürlüğe girmeyen ve uygulanamayan Sevr, “ölü doğmuş” bir antlaşma olarak nitelendirilir.",
    "veri": "ölü doğmuş.",
-   "sonuc": "Cevap D.",
+   "sonuc": "ölü doğmuş. Cevap D.",
    "celdiriciler": {
     "A": "Ters anlam: Sevr hiç uygulanamamıştır.",
     "B": "Ters anlam: Sevr ağır ve tek taraflı hükümler içerir.",
@@ -301,7 +363,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "no": 9,
@@ -333,21 +397,25 @@
    "cevap": "B",
    "ilke": "Saltanat Şurası'nda yalnızca Topçu Rıza Paşa imzaya karşı çıkmıştır (I Y). TBMM Sevr'i tanımamıştır (II D). Şura üyeleri halk tarafından seçilmemiştir (III Y). TBMM kararını milletin iradesine dayandırmıştır (IV D).",
    "veri": "Y, D, Y, D.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Y - D - Y - D. Cevap B.",
    "celdiriciler": {
-    "A": "Bilgi hatası: Saltanat Şurası üyeleri seçimle değil, padişahın çağrısıyla gelmiştir.",
-    "C": "Bilgi hatası: Şurada yalnızca Topçu Rıza Paşa karşı çıkmıştır.",
-    "D": "Bilgi hatası: TBMM Sevr'i tanımamıştır."
+    "A": "“Kurul” sözünü seçilmiş meclis olarak anlar; üyeleri padişah çağırmıştır.",
+    "C": "Topçu Rıza Paşa'nın itirazını bütün üyelere geneller.",
+    "D": "TBMM'nin barış için antlaşmayı tanıdığını sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA828_T08_09"
+   "gorsel_bekleyen": "ITA828_T08_09",
+   "kurgu": "KG10",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler geliştirildi",
+   "yama": "5b35a638"
   },
   {
    "no": 10,
    "ogrenme_ciktisi": "İTA.8.2.8 Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir.",
-   "kalip": "görselli",
+   "kalip": "bağlam",
    "mantik": "K12",
    "beceri": "değerlendirme",
    "zorluk": "zor",
@@ -355,34 +423,30 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Sevr'le ilgili doğru-yanlış etkinliğinde Melis, Y1'den başlayarak her yargıyı değerlendirmekte; doğru bulduğunda “D”, yanlış bulduğunda “Y” okunu izlemektedir.\n\n<b>Etkinliği hatasız tamamlayan Melis hangi çıkışa varır?</b>",
-   "gorsel": "gorseller/10.svg",
-   "cizim": {
-    "tur": "agac",
-    "tarif": "",
-    "taban": null,
-    "cizen": "Claude (vektör)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
-   },
+   "kok": "Sevr'den sonra İstanbul'da kurulan yeni hükûmet, Ankara ile anlaşmak için bir heyet göndermiştir. Aralık 1920'de Bilecik'te heyetle görüşen Mustafa Kemal, kendisini TBMM Hükûmeti'nin başkanı olarak tanıtmış ve İstanbul'da bir hükûmet tanımadığını belirtmiştir.\n\n<b>Bu tutum, TBMM'nin hangi kararıyla aynı düşünceye dayanır?</b>",
    "secenekler": [
-    "3",
-    "4",
-    "6",
-    "7"
+    "Onayı olmadan İstanbul'un yaptığı antlaşmaları geçersiz sayması",
+    "Doğu Cephesi'ni kapatmak için Gümrü'de Ermenilerle anlaşması",
+    "Güney'deki savaşı bitirmek için Fransa ile Ankara Antlaşması'nı yapması",
+    "Düzenli orduyu güçlendirmek için halktan destek istemesi"
    ],
    "cevap": "A",
-   "ilke": "Sevr İstanbul hükûmeti adına imzalanmıştır (D). Boğazlar Türk denetiminde kalmamış, uluslararası komisyona bırakılmıştır (Y). TBMM Sevr'i tanımamıştır (D).",
-   "veri": "D → Y → D = 3.",
-   "sonuc": "Cevap A.",
+   "ilke": "Millî egemenlik anlayışına göre millet adına yalnız TBMM konuşabilir. İstanbul hükûmetinin bu yetkisi yoktur.",
+   "veri": "Mustafa Kemal İstanbul'da bir hükûmet tanımadığını söylüyor.",
+   "sonuc": "TBMM'nin İstanbul'un antlaşmalarını geçersiz sayması da aynı düşünceye dayanır. Cevap A.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: TBMM Sevr'i tanımamıştır, Y3 doğrudur.",
-    "C": "Kavram yanılgısı: Sevr İstanbul hükûmeti adına imzalanmıştır, Y1 doğrudur.",
-    "D": "Kavram yanılgısı: Y1 doğrudur; Boğazlar Türk denetiminde kalmamıştır."
+    "B": "Aynı aydaki iki gelişmeyi ilişkili sanır; Gümrü askerî başarının sonucudur.",
+    "C": "Her görüşmeyi aynı türden sayar; bu antlaşma yabancı bir devletle yapılmıştır.",
+    "D": "Mücadeleyle ilgili her kararı eş tutar; bu karar ordunun ihtiyaçlarıyla ilgilidir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG2",
+   "baglam_alani": "Bilecik görüşmesi",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "tanılayıcı ağaç kalıbı tekrarlanıyordu",
+   "yama": "5b35a638"
   },
   {
    "no": 11,
@@ -406,24 +470,28 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "Ordunun küçültülmesi devletin bütçesini rahatlatır.",
-    "Askerî güç, bir devletin ekonomik gücünden tamamen bağımsızdır.",
-    "Sevr'in en ağır hükümleri ekonomik alandadır.",
-    "Bir devletin bağımsızlığını koruyabilmesi, yeterli askerî güce sahip olmasına bağlıdır."
+    "Ordusu küçülen bir devlet, bütçesini kalkınmaya ayırabilir.",
+    "Bağımsızlığını koruyabilmesi için devletin yeterli askerî gücü olmalıdır.",
+    "Bir devletin güvenliğini, imzaladığı antlaşmalar sağlar.",
+    "Yurt savunmasında asker sayısı, silahların türünden önemlidir."
    ],
-   "cevap": "D",
+   "cevap": "B",
    "ilke": "Yorum, askerî gücü sınırlanan bir devletin yurdunu savunamayacağını söyler; bu yargı, bağımsızlığı korumanın yeterli askerî güce bağlı olduğu varsayımına dayanır.",
    "veri": "Savunma = bağımsızlık.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Bağımsızlığını koruyabilmesi için devletin yeterli askerî gücü olmalıdır. Cevap B.",
    "celdiriciler": {
-    "A": "Yorumla ilgisiz: Yorum bütçeden değil, savunmadan söz eder.",
-    "B": "Yorumla ilgisiz: Yorumda ekonomik güçle ilgili bir yargı yoktur.",
-    "C": "Yorumla çelişir: Yorum askerî hükümlerin ağırlığını vurgular."
+    "A": "Küçülen ordunun getireceği tasarrufu düşünür; bülten savunmadan söz ediyor.",
+    "C": "Barış antlaşmasını güvence sayar; bülten antlaşmanın devleti savunmasız bıraktığını söylüyor.",
+    "D": "Yalnız elli bin sayısına bakar; bülten silah yasaklarını da neden olarak gösteriyor."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA828_T08_11"
+   "gorsel_bekleyen": "ITA828_T08_11",
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "5b35a638"
   },
   {
    "no": 12,
@@ -436,7 +504,7 @@
    "uyaranlar": [],
    "kok_tipi": "görüş",
    "baglam": false,
-   "kok": "Sevr'in ekonomik hükümlerini anlatan müze bölümü derste incelenirken öğrenciler şu görüşleri bildiriyor:\nElif: “Sevr'e göre kapitülasyonlar genişletilecekti.”\nAli: “Sevr'e göre devletin bütçesi İtilaf devletlerinin denetimine girecekti.”\nDefne: “Sevr'in ekonomik hükümleri Lozan'da da aynen korundu.”\n\n<b>Ekonomik hükümler hakkında doğru bilgi veren öğrenciler hangileridir?</b>",
+   "kok": "Bir müzede Sevr'in ekonomik hükümleri iki sahneyle anlatılmıştır. Bölümün sonundaki küçük çerçevede ise 1923 tarihli bir belge sergilenmektedir.\n\n<b>Müzenin bölümü bu çerçeveyle bitirmesi ziyaretçiye hangi düşünceyi verir?</b>",
    "gorsel": "gorseller/12.svg",
    "cizim": {
     "tur": "ust",
@@ -447,24 +515,30 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "Yalnız Elif",
-    "Yalnız Defne",
-    "Elif ve Ali",
-    "Ali ve Defne"
+    "Sevr'in tehdit ettiği ekonomik bağımsızlık Lozan'da kazanılmıştır.",
+    "Sevr'in ekonomik hükümleri Lozan'da da sürdürülmüştür.",
+    "Sevr'in ekonomik hükümleri 1923'e kadar uygulanmıştır.",
+    "Lozan'da mali denetim yeni bir komisyona bırakılmıştır."
    ],
-   "cevap": "C",
-   "ilke": "Sevr'e göre kapitülasyonlar genişletilecek (Elif) ve devletin bütçesi İtilaf devletlerinin denetimine girecekti (Ali). Bu hükümler Lozan'da korunmamış, kapitülasyonlar kaldırılmıştır (Defne yanlış).",
-   "veri": "Elif ve Ali.",
-   "sonuc": "Cevap C.",
+   "cevap": "A",
+   "ilke": "Sevr kapitülasyonları genişletiyor ve maliyeyi denetim altına alıyordu. Lozan'da kapitülasyonlar kaldırılmıştır.",
+   "veri": "Son çerçevede “Lozan” belgesi ve “Kapitülasyonlar kaldırıldı” damgası vardır.",
+   "sonuc": "Bölümün sırası, tehdit edilen bağımsızlığın kazanıldığını anlatır. Cevap A.",
    "celdiriciler": {
-    "A": "Eksik değerlendirme: Ali'nin söylediği de doğrudur.",
-    "B": "Ters bilgi: Kapitülasyonlar Lozan'da kaldırılmıştır.",
-    "D": "Ters bilgi: Defne'nin söylediği yanlıştır."
+    "B": "1923 belgesini Sevr'in devamı sanır; damgada kapitülasyonların kaldırıldığı yazılıdır.",
+    "C": "İki tarih arasında hükümlerin işlediğini düşünür; Sevr yürürlüğe girmemiştir.",
+    "D": "Komisyon sahnesini son çerçeveye bağlar; komisyon Sevr'in hükmüdür."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA828_T08_12"
+   "gorsel_bekleyen": "ITA828_T08_12",
+   "kurgu": "KG1",
+   "baglam_alani": "müze bölümü",
+   "gorsel_islev": "Öğrenci iki sahneyi ve son belgenin damgasını yalnız görselden okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "hangi öğrenci doğru söylüyor kalıbı 6 sette vardı",
+   "yama": "5b35a638"
   }
  ],
  "acik_uclu": [
@@ -483,7 +557,7 @@
      "puanlama": {
       "tam": "Y1.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Vatan haini ilan etmiştir.",
-      "kismi": "Y1.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Y1.1. KISMİ PUAN: “Cezalandırdı” yazıp vatan haini kararını belirtmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -496,7 +570,7 @@
      "puanlama": {
       "tam": "Y1.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "TBMM kendisini milletin tek meşru temsilcisi olarak görmektedir; milletin onayı olmadan yapılan antlaşmaları ve İstanbul yönetiminin kararlarını tanımadığını bu kararla ortaya koymuştur.",
-      "kismi": "Y1.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y1.2. KISMİ PUAN: Yalnız TBMM'nin Sevr'e karşı olduğunu yazan cevap 4 puan; millî iradeyi yazıp İstanbul'un kararlarını tanımamakla ilişkilendirmeyen cevap 6 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -505,45 +579,90 @@
    "taban": "ITA828_V22",
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA828_T08_Y1"
+   "gorsel_bekleyen": "ITA828_T08_Y1",
+   "sonuc": "a) Vatan haini ilan etmiştir. b) TBMM kendisini milletin tek meşru temsilcisi olarak görmektedir; milletin onayı olmadan yapılan antlaşmaları ve İstanbul yönetiminin kararlarını tanımadığını bu kararla ortaya koymuştur.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan genel kalıptı",
+   "surum": 2,
+   "yama": "5b35a638"
   },
   {
    "no": "Y2",
    "tur": "açık uçlu",
    "ogrenme_ciktisi": "İTA.8.2.8 Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir.",
-   "kok": "Bir araştırmacının daire grafiği, Sevr'den sonra halkın TBMM'ye yaptığı bağışları türlerine göre göstermektedir (temsilî).",
+   "kok": "Bir romanda, Sevr haberinden sonra köyünde yardım toplayan muhtarın defterinden bir sayfa verilmiştir (kurmaca).",
    "parts": [
     {
      "label": "a)",
-     "kok": "Grafiğe göre en büyük payı alan bağış türünü yazınız.",
+     "kok": "Defterde para dışında yapılan iki yardımı yazınız.",
      "puan": 5,
-     "beklenen": "Para.",
+     "beklenen": "Buğday, çorap, öküz arabası (ikisi).",
      "oy_no": "Y2.1.",
      "puanlama": {
       "tam": "Y2.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Para.",
-      "kismi": "Y2.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "tam_cevap": "Buğday, çorap, öküz arabası (ikisi).",
+      "kismi": "Y2.1. KISMİ PUAN: Yalnız bir ayni yardım yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b)",
-     "kok": "Halkın yaptığı bağışların Millî Mücadele için önemini açıklayınız.",
+     "kok": "Defterdeki yardımların Millî Mücadele için önemini açıklayınız.",
      "puan": 10,
      "beklenen": "TBMM'nin imkânları sınırlıydı; halkın para, hayvan, erzak ve cephane bağışları ordunun ihtiyaçlarını karşılamış, halkın Sevr'i tanımadığını ve mücadeleyi desteklediğini göstermiştir.",
      "oy_no": "Y2.2.",
      "puanlama": {
       "tam": "Y2.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "TBMM'nin imkânları sınırlıydı; halkın para, hayvan, erzak ve cephane bağışları ordunun ihtiyaçlarını karşılamış, halkın Sevr'i tanımadığını ve mücadeleyi desteklediğini göstermiştir.",
-      "kismi": "Y2.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y2.2. KISMİ PUAN: Yalnız ordunun ihtiyacının karşılandığını yazan cevap 5 puan; halkın Sevr karşısındaki tutumunu yazıp yardımla ilişkilendirmeyen cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/Y2.svg",
+   "gorsel": "gorseller/T08_Y2_g2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) Buğday, çorap, öküz arabası (ikisi). b) TBMM'nin imkânları sınırlıydı; halkın para, hayvan, erzak ve cephane bağışları ordunun ihtiyaçlarını karşılamış, halkın Sevr'i tanımadığını ve mücadeleyi desteklediğini göstermiştir.",
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Muhtarın defteri, Eylül 1920 (kurmaca)",
+     "basliklar": [
+      "Yardım eden",
+      "Yardım"
+     ],
+     "satirlar": [
+      [
+       "Değirmenci",
+       "İki çuval buğday"
+      ],
+      [
+       "Köyün kadınları",
+       "Kırk çift yün çorap"
+      ],
+      [
+       "Bakkal",
+       "Bir miktar para"
+      ],
+      [
+       "Çiftçi",
+       "Öküz arabasıyla taşıma"
+      ]
+     ],
+     "genislik": [
+      1,
+      2
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "uydurma bağış oranları kaldırıldı",
+   "surum": 2,
+   "yama": "5b35a638"
   },
   {
    "no": "Y3",
@@ -560,7 +679,7 @@
      "puanlama": {
       "tam": "Y3.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "3 (Kars).",
-      "kismi": "Y3.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Y3.1. KISMİ PUAN: Numara yazmayıp yalnız “Doğu” yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -573,7 +692,7 @@
      "puanlama": {
       "tam": "Y3.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "İnönü ve Sakarya zaferleriyle Yunan ilerleyişi durdurulmuş, TBMM'nin askerî gücü kanıtlanmıştır. Bu zaferlerden sonra İtilaf devletleri Sevr'i olduğu gibi uygulatamayacaklarını anlamış, Fransa Ankara Antlaşması'nı imzalamış ve Sevr fiilen geçersiz kalmaya başlamıştır.",
-      "kismi": "Y3.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y3.2. KISMİ PUAN: Yalnız bir zaferin etkisini açıklayan cevap 5 puan; Yunan ilerleyişinin durduğunu yazıp Sevr'e bağlamayan cevap 6 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -582,24 +701,29 @@
    "taban": "ITA828_V20",
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA828_T08_Y3"
+   "gorsel_bekleyen": "ITA828_T08_Y3",
+   "sonuc": "a) 3 (Kars). b) İnönü ve Sakarya zaferleriyle Yunan ilerleyişi durdurulmuş, TBMM'nin askerî gücü kanıtlanmıştır. Bu zaferlerden sonra İtilaf devletleri Sevr'i olduğu gibi uygulatamayacaklarını anlamış, Fransa Ankara Antlaşması'nı imzalamış ve Sevr fiilen geçersiz kalmaya başlamıştır.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan genel kalıptı",
+   "surum": 2,
+   "yama": "5b35a638"
   },
   {
    "no": "Y4",
    "tur": "açık uçlu",
    "ogrenme_ciktisi": "İTA.8.2.8 Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir.",
-   "kok": "Bir Venn şemasında Saltanat Şurası ile TBMM karşılaştırılmış, ortak alan boş bırakılmıştır.",
+   "kok": "Bir öğrenci, 1920'de Sevr'i görüşen iki kurulu tabloda karşılaştırmıştır.",
    "parts": [
     {
      "label": "a)",
-     "kok": "Saltanat Şurası ile TBMM'nin ortak bir özelliğini yazınız.",
+     "kok": "İki kurulun üyelerinin göreve nasıl geldiğini karşılaştırarak yazınız.",
      "puan": 5,
-     "beklenen": "İkisi de 1920'de Sevr Antlaşması hakkında karar vermiştir / İkisi de 1920'de toplanmıştır.",
+     "beklenen": "Şura üyelerini padişah çağırmıştır; TBMM üyelerini millet seçmiştir.",
      "oy_no": "Y4.1.",
      "puanlama": {
       "tam": "Y4.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "İkisi de 1920'de Sevr Antlaşması hakkında karar vermiştir / İkisi de 1920'de toplanmıştır.",
-      "kismi": "Y4.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "tam_cevap": "Şura üyelerini padişah çağırmıştır; TBMM üyelerini millet seçmiştir.",
+      "kismi": "Y4.1. KISMİ PUAN: “Biri İstanbul'da, biri Ankara'da” yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -612,15 +736,56 @@
      "puanlama": {
       "tam": "Y4.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Saltanat Şurası padişahın başkanlığında, saltanatın ve İstanbul yönetiminin devamını gözeterek İtilaf devletlerine boyun eğmiştir. TBMM ise milletin seçtiği temsilcilerden oluştuğu için millî egemenliği ve tam bağımsızlığı esas almış, Sevr'i tanımamıştır.",
-      "kismi": "Y4.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y4.2. KISMİ PUAN: Yalnız bir kurulun tutumunun nedenini açıklayan cevap 5 puan; tutumları yazıp nedene değinmeyen cevap 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/Y4.svg",
+   "gorsel": "gorseller/T08_Y4_g2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.8 · Mustafa Kemal’in ve Türk milletinin Sevr Antlaşması’na karşı tepkilerini değerlendirir. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) Şura üyelerini padişah çağırmıştır; TBMM üyelerini millet seçmiştir. b) Saltanat Şurası padişahın başkanlığında, saltanatın ve İstanbul yönetiminin devamını gözeterek İtilaf devletlerine boyun eğmiştir. TBMM ise milletin seçtiği temsilcilerden oluştuğu için millî egemenliği ve tam bağımsızlığı esas almış, Sevr'i tanımamıştır.",
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "İki kurul",
+     "basliklar": [
+      "",
+      "Saltanat Şurası",
+      "TBMM"
+     ],
+     "satirlar": [
+      [
+       "Toplandığı yer",
+       "İstanbul",
+       "Ankara"
+      ],
+      [
+       "Üyeleri",
+       "Padişahın çağırdığı kişiler",
+       "Seçilmiş milletvekilleri"
+      ],
+      [
+       "Sevr kararı",
+       "İmzalansın",
+       "Tanınmıyor"
+      ]
+     ],
+     "genislik": [
+      2,
+      3,
+      3
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kesişimi boş Venn kalıbı kaldırıldı",
+   "surum": 2,
+   "yama": "5b35a638"
   }
  ]
 }

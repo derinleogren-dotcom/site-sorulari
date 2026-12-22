@@ -10,46 +10,78 @@
  "set_no": 6,
  "sorular": [
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "eşleştirme",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "eşleştirme şeması",
-    "tarif": "Devlet ve durum kutuları.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "20. yüzyılın başında üç devlet",
+     "basliklar": [
+      "Devlet",
+      "Nüfus yapısı",
+      "Sanayisi",
+      "Sömürgeleri"
+     ],
+     "satirlar": [
+      [
+       "İngiltere",
+       "Büyük bölümü İngiliz",
+       "Çok güçlü",
+       "Çok geniş"
+      ],
+      [
+       "Almanya",
+       "Büyük bölümü Alman",
+       "Çok güçlü",
+       "Az"
+      ],
+      [
+       "Avusturya-Macaristan",
+       "Pek çok millet bir arada",
+       "Orta düzeyde",
+       "Yok"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Sanayi İnkılabı ve milliyetçilik akımı, 20. yüzyıla girerken Avrupa'nın büyük devletlerini birbirinden çok farklı konumlara getirmişti. Bir tarih dergisinin bulmaca köşesinde üç devlet sol sütuna, bu devletlerin durumunu anlatan açıklamalar ise karışık sırayla sağ sütuna yazılmıştır.\n\n<b>Bulmacayı çözen bir okur, her devleti kendi durumuyla nasıl eşleştirmelidir?</b>",
+   "kok": "20. yüzyılın başındaki üç Avrupa devleti, bir tarih dergisinde üç özelliğiyle karşılaştırılmıştır.\n\n<b>Milliyetçilik akımı yüzünden dağılma tehlikesi en yüksek olan devlet ile sömürge yarışında yeni yerler aramaya en istekli olan devlet sırasıyla hangileridir?</b>",
    "secenekler": [
-    "I-a, II-b, III-c",
-    "I-b, II-c, III-a",
-    "I-c, II-b, III-a",
-    "I-b, II-a, III-c"
+    "İngiltere - Almanya",
+    "Avusturya-Macaristan - Almanya",
+    "Avusturya-Macaristan - İngiltere",
+    "Almanya - Avusturya-Macaristan"
    ],
    "cevap": "B",
-   "ilke": "İngiltere en geniş sömürge imparatorluğu, Almanya sömürge arayan genç sanayi devleti, Avusturya-Macaristan çok uluslu imparatorluktur.",
-   "veri": "I-b, II-c, III-a.",
-   "sonuc": "Cevap B.",
+   "ilke": "Milliyetçilik çok uluslu devletleri parçalar; geç sanayileşen ve az sömürgesi olan devletler yeni sömürge arar.",
+   "veri": "Avusturya-Macaristan'da pek çok millet bir aradadır; Almanya'nın sanayisi güçlü, sömürgesi azdır.",
+   "sonuc": "Dağılma tehlikesi Avusturya-Macaristan'da, sömürge arayışı Almanya'da yüksektir. Cevap B.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: Sıra eşleştirilmiş.",
-    "C": "Karıştırılan kavram: İngiltere ile Almanya karıştırılmış.",
-    "D": "Karıştırılan kavram: Almanya ile Avusturya-Macaristan karıştırılmış."
+    "A": "Geniş sömürgeleri dağılma tehlikesinin ölçütü sayan öğrenci seçer; milliyetçilikte belirleyici olan ülke halkının yapısıdır.",
+    "C": "En geniş sömürgeye sahip devleti yeni sömürge arayan devlet sanan öğrenci seçer.",
+    "D": "Birliğini geç kurmayı dağılma tehlikesiyle karıştıran öğrenci seçer; Almanya aynı ulusun birleşmesiyle kurulmuştur."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 1,
-   "gorsel": "gorseller/1.svg",
+   "gorsel": "gorseller/T06_01_g2.svg",
    "mantik": "K6",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "devletlerin konumu",
+   "gorsel_islev": "Devletlerin nüfus yapısı ve sömürge durumu yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "eşleştirme kalıbı 3 kez vardı",
+   "yama": "753cd482"
   },
   {
    "kalip": "grafikli",
@@ -76,7 +108,7 @@
    "cevap": "D",
    "ilke": "Sanayileşen Almanya'nın sömürge arayışı, İngiltere ile rekabeti ve Avrupa'daki gerginliği artırmıştır.",
    "veri": "Almanya 0,7'den 13,5'e çıkıp İngiltere'yi 1900'den sonra geçiyor; İngiltere'nin artışı yavaş.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Almanya'nın ham madde ve pazar arayışı artmış, sömürgeleri elinde tutan İngiltere ile rekabeti sertleşmiştir. Cevap D.",
    "celdiriciler": {
     "A": "Veri okuma: İki üretim de artmaktadır.",
     "B": "Veri okuma: Almanya İngiltere'yi geçmiştir; yarış sona ermemiştir.",
@@ -91,7 +123,9 @@
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "kalip": "öncüllü",
@@ -99,7 +133,7 @@
    "zorluk": "orta",
    "uyaran": "metin",
    "kok_tipi": "öncüllü",
-   "kok": "1853 yılında Rus Çarı I. Nikola, İngiltere'nin elçisine Osmanlı Devleti için “Kollarımızda hasta bir adam var. Bu adam ansızın ölebilir; mirasını şimdiden paylaşalım.” demiştir. İngiltere bu öneriyi kabul etmemiş, ancak sonraki yıllarda Avrupa devletleri Osmanlı topraklarıyla ilgili hesaplarını sürdürmüştür.\n\n**Çarın sözlerinden ve sonraki gelişmelerden hareketle**\nI. Osmanlı Devleti bu dönemde güç kaybetmektedir.\nII. Avrupa devletleri Osmanlı topraklarında kendi çıkarlarını gözetmektedir.\nIII. Rusya, Osmanlı Devleti'nin güçlenmesini istemektedir.\n\n<b>sonuçlarından hangileri çıkarılabilir?</b>",
+   "kok": "1853 yılında Rus Çarı I. Nikola, İngiltere'nin elçisiyle görüşmesinde Osmanlı Devleti'ni “hasta adam”a benzetmiş, devletin yakında dağılacağını ileri sürerek topraklarının geleceği konusunda önceden anlaşmayı önermiştir. İngiltere bu öneriyi kabul etmemiş, ancak sonraki yıllarda Avrupa devletleri Osmanlı topraklarıyla ilgili hesaplarını sürdürmüştür.\n\nBu bilgilerden hareketle\nI. Osmanlı Devleti bu dönemde güç kaybetmektedir.\nII. Avrupa devletleri Osmanlı topraklarında kendi çıkarlarını gözetmektedir.\nIII. Rusya, Osmanlı Devleti'nin güçlenmesini istemektedir.\n\n<b>sonuçlarından hangileri çıkarılabilir?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız III",
@@ -108,22 +142,26 @@
    ],
    "cevap": "C",
    "ilke": "19. yüzyılda Osmanlı 'hasta adam' olarak görülmüş, Avrupa devletleri onun toprakları üzerinde çıkar hesabı yapmıştır.",
-   "veri": "'Hasta adam' → güç kaybı (I). 'Mirası paylaşalım', 'hesaplarını sürdürdü' → çıkar (II). Rusya paylaşmak istiyor (III Y).",
-   "sonuc": "Cevap C.",
+   "veri": "“Hasta adam” benzetmesi güç kaybını (I), paylaşma önerisi ve süren hesaplar çıkar arayışını (II) gösterir. Rusya'nın önerisi güçlenmeyi değil dağılmayı beklediğini gösterir (III).",
+   "sonuc": "I ve II. Cevap C.",
    "celdiriciler": {
     "A": "Eksik adım: Avrupa'nın çıkar hesabı görülmemiş.",
     "B": "Ters ilişki: Rusya Osmanlı'yı paylaşmak istemektedir.",
-    "D": "Ters ilişki: III yanlıştır."
+    "D": "Paylaşma önerisini yardım isteği sanan öğrenci seçer; çar, Osmanlı'nın dağılacağını düşünmektedir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 3,
    "mantik": "K1",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çarın sözü birebir alıntı gibi veriliyordu, gerekçe geneldi",
+   "yama": "753cd482"
   },
   {
    "kalip": "görselli",
@@ -132,15 +170,37 @@
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "olay kartları",
-    "tarif": "Tarihsiz 4 kart.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Sunumdaki aşamalar",
+     "basliklar": [
+      "No",
+      "Aşama"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "İlk dış borcun alınması"
+      ],
+      [
+       "II",
+       "Düyun-ı Umumiye İdaresi'nin kurulması"
+      ],
+      [
+       "III",
+       "Borç taksitlerinin bir bölümünün ödenemeyeceğinin açıklanması"
+      ],
+      [
+       "IV",
+       "Kapitülasyonların sürekli hâle gelmesi"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Ekonomi tarihi üzerine sunum hazırlayan Esra, Osmanlı Devleti'nin ekonomik bağımsızlığını kaybetmesine giden sürecin dört aşamasını I-IV numaralı kartlara yazmış, ancak sunum sırasında kartların sırası karışmıştır.\n\n<b>Esra'nın kartları, sürecin başlangıcından Düyun-ı Umumiye'ye uzanan doğru sırayla dizmesi için hangi düzeni kullanması gerekir?</b>",
+   "kok": "Ekonomi tarihi üzerine sunum hazırlayan Esra, Osmanlı Devleti'nin ekonomik bağımsızlığını kaybetmesine giden sürecin dört aşamasını numaralandırmış, ancak sunumda aşamaların sırası karışmıştır.\n\n<b>Esra, aşamaları sürecin başlangıcından sonuna doğru nasıl sıralamalıdır?</b>",
    "secenekler": [
     "IV - I - III - II",
     "IV - I - II - III",
@@ -150,7 +210,7 @@
    "cevap": "A",
    "ilke": "Kapitülasyonlar 1740'ta sürekli oldu; ilk borç 1854; ödemeler 1875'te durdu; Düyun-ı Umumiye 1881.",
    "veri": "IV (1740) → I (1854) → III (1875) → II (1881).",
-   "sonuc": "Cevap A.",
+   "sonuc": "IV - I - III - II. Cevap A.",
    "celdiriciler": {
     "B": "Neden-sonuç: Düyun-ı Umumiye, borçlar ödenemeyince kurulmuştur.",
     "C": "Kronoloji: Kapitülasyonların sürekli hâle gelmesi ilk borçtan öncedir.",
@@ -158,15 +218,18 @@
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 4,
-   "gorsel": "gorseller/4.svg",
+   "gorsel": "gorseller/T06_04_g2.svg",
    "mantik": "K7",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA811_T06_04"
+   "kurgu": "KG7",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "1875 bilgisi hatalıydı: borçlar bütünüyle değil kısmen ödenemedi",
+   "yama": "753cd482"
   },
   {
    "kalip": "bağlam",
@@ -174,160 +237,248 @@
    "zorluk": "kolay",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Tarih dersinde grup çalışması yapan Ahmet, 1856'da ilan edilen Islahat Fermanı hakkında grubuna şu bilgileri sunmuştur:\n\n• Ferman, gayrimüslimlere devlet memuru olabilme hakkı tanımıştır.\n• Ferman, Kırım Savaşı'ndan sonra toplanacak barış konferansından önce ilan edilmiştir.\n• Ferman ile Osmanlı Devleti'nde ilk kez meclis açılmıştır.\n\n<b>Ahmet'in sunduğu bilgiler sırasıyla doğru (D) ya da yanlış (Y) olarak değerlendirildiğinde grubun ulaşacağı doğru sonuç hangisidir?</b>",
+   "kok": "1856'da ilan edilen Islahat Fermanı ile gayrimüslim tebaaya, daha önce yararlanamadığı bazı haklar tanınmıştır.\n\n<b>1857 yılında yaşandığı düşünülen aşağıdaki olaylardan hangisi bu fermanın uygulanmasına örnek olur?</b>",
    "secenekler": [
-    "D - D - Y",
-    "D - Y - Y",
-    "Y - D - D",
-    "D - D - D"
+    "Selanik halkının milletvekili seçmek için sandığa gitmesi",
+    "Ermeni bir gencin devlet memurluğu başvurusunun kabul edilmesi",
+    "İngiliz bir tüccarın düşük gümrük vergisi ödemesi",
+    "Yabancı alacaklıların tuz vergisini toplamaya başlaması"
    ],
-   "cevap": "A",
-   "ilke": "Islahat Fermanı gayrimüslimlere geniş haklar vermiş, Paris Konferansı öncesinde ilan edilmiştir; meclis 1876'da açılmıştır.",
-   "veri": "1 D, 2 D, 3 Y.",
-   "sonuc": "Cevap A.",
+   "cevap": "B",
+   "ilke": "Islahat Fermanı gayrimüslim tebaaya memurluk, okul açma ve eşit vergi gibi haklar tanımıştır.",
+   "veri": "Seçim 1876, borç idaresi 1881 sonrasına; gümrük ayrıcalığı yabancı tüccarlara aittir.",
+   "sonuc": "Fermanın uygulanmasına örnek, gayrimüslim bir gencin memurluğa kabul edilmesidir. Cevap B.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: Fermanın Paris Konferansı öncesinde ilan edildiği bilinmiyor.",
-    "C": "Karıştırılan kavram: Meclis Kanun-i Esasi ile açılmıştır.",
-    "D": "Karıştırılan kavram: Meclis Islahat Fermanı ile açılmamıştır."
+    "A": "Fermanı 1876'daki Kanun-i Esasi ile karıştıran öğrenci seçer; 1857'de meclis yoktur.",
+    "C": "Fermanı kapitülasyonlarla karıştıran öğrenci seçer; tüccar Osmanlı tebaası değildir.",
+    "D": "Fermanı 1881'de kurulan Düyun-ı Umumiye İdaresi ile karıştıran öğrenci seçer."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 5,
    "mantik": "K9",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "baglam_alani": "devlet dairesi",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y dizisi kalıbı kazanımda 12 kez vardı",
+   "yama": "753cd482"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "hata bulma",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "numaralı not kartı",
-    "tarif": "Başlık + 4 bilgi.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "1900'lerin başında Osmanlı Devleti",
+     "basliklar": [
+      "No",
+      "Bilgi"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "Hicaz Demiryolu'nun yapımına başlandı"
+      ],
+      [
+       "II",
+       "İstanbul'da Darülfünun açıldı"
+      ],
+      [
+       "III",
+       "Bazı vergileri Düyun-ı Umumiye topluyordu"
+      ],
+      [
+       "IV",
+       "Fabrika ürünlerinin çoğu Avrupa'dan geliyordu"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Zeynep, Osmanlı Devleti'nin 20. yüzyılın başındaki durumunu araştırarak dört maddelik bir not kartı hazırlamıştır. Kartı okuyan öğretmeni, “Maddelerden biri dönemin ekonomik gerçekleriyle bağdaşmıyor.” demiştir.\n\n<b>Öğretmenin dönemin ekonomik gerçekleriyle bağdaşmadığını söylediği madde kaç numaralıdır?</b>",
+   "kok": "Bir öğrenci, “20. yüzyılın başında Osmanlı Devleti yenilik yapmayı bırakmıştı.” genellemesini sınamak için 1900'lü yıllarla ilgili dört bilgiyi numaralandırmıştır.\n\n<b>Bu genellemeyi çürütmek için hangi numaralı bilgiler birlikte kullanılmalıdır?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "I ve II",
+    "I ve III",
+    "II ve IV",
+    "III ve IV"
    ],
-   "cevap": "C",
-   "ilke": "Osmanlı sanayileşememiş, ham madde satıp mamul mal alan bir ülke olmuştur.",
-   "veri": "1 (Hicaz Demiryolu 1900-1908), 2 (Darülfünun 1900), 4 doğru; 3 yanlış.",
-   "sonuc": "Cevap C.",
+   "cevap": "A",
+   "ilke": "Bir genelleme, ona uymayan gerçek örneklerle çürütülür; Osmanlı Devleti son döneminde de ulaşım ve eğitimde yeni adımlar atmıştır.",
+   "veri": "Hicaz Demiryolu ve Darülfünun yenilik örneğidir; öteki iki bilgi ekonomik bağımlılığı gösterir.",
+   "sonuc": "Genellemeyi demiryolu ve üniversite örnekleri çürütür. Cevap A.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: Hicaz Demiryolu'nun bu döneme ait olduğu bilinmiyor.",
-    "B": "Kavram yanılgısı: Darülfünun'un 1900'de açıldığı bilinmiyor.",
-    "D": "Kavram yanılgısı: Azınlık ve yabancı okulların varlığı bilinmiyor."
+    "B": "Borçlar için vergi toplanmasını devletin yaptığı bir yenilik sanan öğrenci seçer.",
+    "C": "Dışarıdan mal alınmasını yenilik göstergesi sayan öğrenci seçer; bu bilgi sanayinin zayıflığını gösterir.",
+    "D": "Genellemeyi destekleyen ekonomik sorunları çürüten örnek sanan öğrenci seçer."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 6,
-   "gorsel": "gorseller/6.svg",
+   "gorsel": "gorseller/T06_06_g2.svg",
    "mantik": "K10",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "ana",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA811_T06_06"
+   "kurgu": "KG10",
+   "baglam_alani": "gazete arşivi",
+   "gorsel_islev": "Numaralı bilgiler yalnız tablodadır.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "not kartında hatalı madde kalıbı 8 kez vardı",
+   "yama": "753cd482"
   },
   {
-   "kalip": "bağlam",
+   "kalip": "tablolu + öncüllü",
    "beceri": "değerlendirme",
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "görüş kartları",
-    "tarif": "Üç öğrenci.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Fermanlardan beklenenler ve yaşananlar",
+     "basliklar": [
+      "No",
+      "Beklenti",
+      "Sonraki yıllarda yaşanan"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "Balkan toplulukları devlete bağlı kalacak",
+       "1878 ve 1908'de yeni devletler kuruldu"
+      ],
+      [
+       "II",
+       "Avrupa iç işlere karışmayacak",
+       "Berlin Kongresi'nde yeni ıslahatlar istendi"
+      ],
+      [
+       "III",
+       "Gayrimüslimler memur olabilecek",
+       "Gayrimüslim memur ve elçiler görev yaptı"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Sınıf tartışmasında öğretmen, “Tanzimat ve Islahat fermanlarının sonuçlarını nasıl değerlendirirsiniz?” diye sormuştur. Ali, Ece ve Kaan'ın cevapları konuşma balonlarında görülmektedir.\n\n<b>Sonraki yıllarda yaşanan gelişmeler göz önüne alındığında hangi öğrencinin değerlendirmesi <u>doğrulanmaz</u>?</b>",
+   "kok": "Tanzimat ve Islahat fermanlarını hazırlayan devlet adamlarının beklentileri ile sonraki yıllarda yaşananlar bir tabloda yan yana getirilmiştir.\n\n<b>Tabloya göre numaralı beklentilerden hangileri gerçekleşmemiştir?</b>",
    "secenekler": [
-    "Yalnız Ali",
-    "Yalnız Ece",
-    "Yalnız Kaan",
-    "Ece ve Kaan"
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Fermanlar azınlıkların ayrılıkçı hareketlerini durduramamış; Balkan devletleri bu dönemden sonra da bağımsızlık kazanmıştır.",
-   "veri": "Ali hatalı: 1878, 1908, 1912 bağımsızlıkları sürmüştür. Ece ve Kaan doğru.",
-   "sonuc": "Cevap A.",
+   "cevap": "B",
+   "ilke": "Fermanlar ayrılma isteklerini ve Avrupa'nın müdahalesini önlemek için hazırlanmış, ancak bu amaçlara ulaşılamamıştır.",
+   "veri": "I. beklentinin karşısında yeni devletler, II. beklentinin karşısında Avrupa'nın yeni istekleri vardır; III. beklenti uygulanmıştır.",
+   "sonuc": "Birlik ve müdahaleyi önleme beklentileri gerçekleşmemiştir. Cevap B.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: Fermanların amacı bilinmiyor.",
-    "C": "Kavram yanılgısı: Islahat Fermanı'na Müslüman tepkisi bilinmiyor.",
-    "D": "Kavram yanılgısı: Doğru iki değerlendirme hatalı sanılmış."
+    "A": "Avrupa devletlerinin Berlin Kongresi'ndeki isteğini iç işlere karışma saymayan öğrenci seçer.",
+    "C": "Gayrimüslimlerin memur olmasını gerçekleşmemiş sanan öğrenci seçer; tabloda bunun gerçekleştiği yazmaktadır.",
+    "D": "Balkanlarda kurulan yeni devletleri beklentiyle karşılaştırmayan öğrenci seçer."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 7,
-   "gorsel": "gorseller/7.svg",
+   "gorsel": "gorseller/T06_07_g2.svg",
    "mantik": "K13",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA811_T06_07"
+   "kurgu": "KG8",
+   "baglam_alani": "beklenti ve sonuç",
+   "gorsel_islev": "Beklentiler ve sonraki gelişmeler yalnız tablodadır.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "hangi öğrenci doğru söylüyor kalıbı 7 kez vardı",
+   "yama": "753cd482"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "karşılaştırma",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "küme şeması",
-    "tarif": "İki küme, kesişim boş.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Avrupa'yı değiştiren iki gelişme",
+     "basliklar": [
+      "Ölçüt",
+      "Fransız İhtilali",
+      "Sanayi İnkılabı"
+     ],
+     "satirlar": [
+      [
+       "Başladığı ülke",
+       "Fransa",
+       "İngiltere"
+      ],
+      [
+       "Değişen alan",
+       "Yönetim anlayışı",
+       "Üretim biçimi"
+      ],
+      [
+       "Osmanlı'ya etkisi",
+       "Balkanlarda ayaklanmalar",
+       "Yerli dokumacılığın gerilemesi"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Ödevinde Fransız İhtilali ile Sanayi İnkılabı'nı karşılaştıran Hakan, iki kesişen daire çizmiş ve her dairenin yalnız o gelişmeye ait kısmına birer sonuç yazmıştır. İki gelişmenin ortak özelliğini yazacağı kesişim kısmını ise henüz doldurmamıştır.\n\n<b>Hakan'ın kesişim kısmına, iki gelişme için de geçerli olacak şekilde hangisini yazması uygundur?</b>",
+   "kok": "Hakan, ödevinde Fransız İhtilali ile Sanayi İnkılabı'nı aynı ölçütlerle karşılaştırmıştır.\n\n<b>Hakan'ın tablosu aşağıdakilerin hangisinde doğru özetlenmiştir?</b>",
    "secenekler": [
-    "Buhar gücünü üretimde kullandı.",
-    "Etkileri Osmanlı Devleti'ne kadar ulaştı.",
-    "Mutlak krallıkları güçlendirdi.",
-    "İnsan haklarını ilk kez ilan etti."
+    "İkisi de üretimi değiştirmiş, etkileri çıktıkları ülkeyle sınırlı kalmıştır.",
+    "İlki üretimde, ikincisi yönetimde değişim başlatmıştır.",
+    "İlki yönetimde, ikincisi üretimde değişim başlatmış; ikisi de Osmanlı'yı etkilemiştir.",
+    "İkisi de aynı ülkede başlamış, Osmanlı'yı ekonomik yönden etkilemiştir."
    ],
-   "cevap": "B",
-   "ilke": "İki gelişme de Avrupa'da başlamış, etkileri Osmanlı'ya ulaşmıştır.",
-   "veri": "Ortak özellik iki gelişmede de olmalı.",
-   "sonuc": "Cevap B.",
+   "cevap": "C",
+   "ilke": "Fransız İhtilali siyasi, Sanayi İnkılabı ekonomik bir dönüşümdür; ikisinin de etkisi Avrupa'nın dışına taşmıştır.",
+   "veri": "Değişim alanı satırında yönetim ve üretim; Osmanlı satırında ayaklanmalar ve gerileyen dokumacılık vardır.",
+   "sonuc": "Gelişmeler farklı alanlarda başlamış, ikisi de Osmanlı'yı etkilemiştir. Cevap C.",
    "celdiriciler": {
-    "A": "Kapsam: Yalnız Sanayi İnkılabı'na aittir.",
-    "C": "Ters ilişki: Fransız İhtilali mutlak krallıkları sarsmıştır.",
-    "D": "Kapsam: Yalnız Fransız İhtilali'ne aittir."
+    "A": "Değişim alanını yalnız ekonomi sanan öğrenci seçer; son satır etkilerin Osmanlı'ya ulaştığını gösterir.",
+    "B": "İki sütunu birbirine karıştıran öğrenci seçer; yönetim anlayışını değiştiren Fransız İhtilali'dir.",
+    "D": "Başlangıç yerini ve ayaklanmaları okumayan öğrenci seçer; ülkeler ve etkiler farklıdır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 8,
-   "gorsel": "gorseller/8.svg",
+   "gorsel": "gorseller/T06_08_g2.svg",
    "mantik": "K8",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA811_T06_08"
+   "kurgu": "KG1",
+   "baglam_alani": "iki büyük gelişme",
+   "gorsel_islev": "Karşılaştırılan özellikler yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "boş kutu kalıbı kazanımda 12 kez vardı",
+   "yama": "753cd482"
   },
   {
    "kalip": "görselli",
@@ -346,62 +497,98 @@
    },
    "kok": "Bir okul müzesindeki eski fotoğraf canlandırmasında, 20. yüzyılın başında İstanbul'daki bir idadide (lise) ders işleyen öğrenciler görülmektedir. Müze panosunda, Osmanlı Devleti'nin 19. yüzyıldan itibaren Batı tarzında eğitim veren okullar açmaya başladığı yazmaktadır.\n\n<b>Müzedeki canlandırmaya bakan bir ziyaretçi, sınıfla ilgili aşağıdaki yorumlardan hangisini <u>yapamaz</u>?</b>",
    "secenekler": [
-    "Derslerde harita ve küre gibi araçlar kullanılmaktadır.",
+    "Coğrafya dersinde harita ve küreden yararlanılmaktadır.",
     "Öğrenciler sıralarda oturarak ders dinlemektedir.",
-    "Sınıfta yazı tahtası bulunmaktadır.",
-    "Derslerde yalnızca din bilgisi okutulmaktadır."
+    "Öğretmen anlattıklarını yazı tahtasıyla destekleyebilmektedir.",
+    "Sınıfta mahalle mekteplerindeki öğretim düzeni sürdürülmektedir."
    ],
    "cevap": "D",
-   "ilke": "Batı tarzı okullarda coğrafya, fen, matematik gibi dersler okutulmuştur.",
+   "ilke": "Batı tarzı okullar sıra, tahta, harita ve küre gibi araçlarla mahalle mekteplerinden ayrılmıştır.",
    "veri": "Görselde küre, harita, kara tahta, sıralar.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Sınıf düzeni ve araçlar yeni eğitim anlayışını gösterir; eski düzenin sürdüğü yorumu yapılamaz. Cevap D.",
    "celdiriciler": {
-    "A": "Doğru yargı: görselde.",
-    "B": "Doğru yargı: görselde.",
-    "C": "Doğru yargı: görselde."
+    "A": "Masadaki küreyi ve duvardaki haritayı fark etmeyen öğrenci bu yorumu desteksiz sanır.",
+    "B": "Sınıf düzenine dikkat etmeyen öğrenci bu yorumu desteksiz sanır.",
+    "C": "Kara tahtanın öğretimdeki işlevini düşünmeyen öğrenci bu yorumu desteksiz sanır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 9,
    "gorsel": "gorseller/9.svg",
    "mantik": "K3",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru cevap okumadan bulunuyordu, gerekçeler kısaydı",
+   "yama": "753cd482"
   },
   {
-   "kalip": "bağlam",
+   "kalip": "grafikli",
    "beceri": "çıkarım",
    "zorluk": "orta",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "18. yüzyılda kapitülasyonların sürekli hâle getirilmesiyle yabancı tüccarlar, Osmanlı topraklarında yerli tüccarlardan daha az gümrük vergisi ödemeye başladı. Bazı yabancı tüccarlar ise iç gümrüklerden tamamen muaf tutuldu.\n\n<b>Bu ayrıcalık, bir yanda yabancı tüccarın kazancını, öte yanda Osmanlı Devleti'nin gümrük gelirini nasıl etkilemiştir?</b>",
+   "kok": "Bir liman kentinde yerli kumaş ve Avrupa kumaşı satan dükkânların sayısı 1840 ve 1880 yılları için temsilî bir grafikte gösterilmiştir. Grafiği inceleyen Nehir, değişimin kapitülasyonlarla ilgili olduğunu düşünmektedir.\n\n<b>Nehir'in düşüncesini temellendirmesi için grafiğe hangi bilgiyi eklemesi gerekir?</b>",
    "secenekler": [
-    "Yabancı tüccarın kazancı: Azaldı · Devletin gümrük geliri: Azaldı",
-    "Yabancı tüccarın kazancı: Azaldı · Devletin gümrük geliri: Arttı",
-    "Yabancı tüccarın kazancı: Arttı · Devletin gümrük geliri: Arttı",
-    "Yabancı tüccarın kazancı: Arttı · Devletin gümrük geliri: Azaldı"
+    "Kentin nüfusunun bu kırk yılda arttığı",
+    "Kentteki toplam dükkân sayısının aynı kaldığı",
+    "Kentin limanına buharlı gemilerin yanaştığı",
+    "Yabancı tüccarın yerli tüccardan az vergi ödediği"
    ],
    "cevap": "D",
-   "ilke": "Kapitülasyonlar yabancıya kazanç, devlete gelir kaybı getirmiştir.",
-   "veri": "Az vergi → yabancı kazanır; devlet az vergi alır.",
-   "sonuc": "Cevap D.",
+   "ilke": "Kapitülasyonlar yabancı tüccara vergi ayrıcalığı sağlamış, yerli üretici rekabet gücünü yitirmiştir.",
+   "veri": "Yerli kumaş satan dükkânlar 40'tan 15'e inmiş, Avrupa kumaşı satanlar 10'dan 35'e çıkmıştır; grafik bunun nedenini söylemez.",
+   "sonuc": "Değişimi kapitülasyonlara bağlayan bilgi, vergi farkıdır. Cevap D.",
    "celdiriciler": {
-    "A": "Eksik adım: Muafiyetin yabancı tüccarı kazançlı kıldığı görülmemiş.",
-    "B": "Ters ilişki: İki etki de ters verilmiş.",
-    "C": "Eksik adım: Vergi muafiyetinin devlet gelirini azalttığı görülmemiş."
+    "A": "Nüfus artışını değişimin nedeni sanan öğrenci seçer; nüfus, kumaş türünün neden değiştiğini açıklamaz.",
+    "B": "Grafikten zaten okunan bir bilgiyi kanıt sayan öğrenci seçer; bu bilgi nedeni açıklamaz.",
+    "C": "Ulaşımın gelişmesini vergi ayrıcalığıyla karıştıran öğrenci seçer; gemiler iki malı da taşıyabilir."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 10,
    "mantik": "K5",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "ana",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "baglam_alani": "liman kenti",
+   "gorsel_islev": "Dükkân sayılarındaki değişim yalnız grafiktedir.",
+   "cizim": {
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Kumaş satan dükkânlar (temsilî)",
+     "x": [
+      "1840",
+      "1880"
+     ],
+     "seriler": {
+      "Yerli kumaş": [
+       40,
+       15
+      ],
+      "Avrupa kumaşı": [
+       10,
+       35
+      ]
+     },
+     "birim": "Dükkân sayısı",
+     "deger": true
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "iki etkinin arttı-azaldı eşleştirmesi 4 kez vardı",
+   "yama": "753cd482",
+   "gorsel": "gorseller/T06_10_g2.svg"
   },
   {
    "kalip": "bağlam + uzun şıklı",
@@ -411,29 +598,33 @@
    "kok_tipi": "olumlu",
    "kok": "19. yüzyılda Osmanlı topraklarında yabancı okulların sayısı hızla arttı. 1863'te Amerikalılar İstanbul'da Robert Kolej'i açtı; Fransızlar, İtalyanlar ve Ruslar da özellikle gayrimüslim toplulukların yoğun yaşadığı bölgelerde yüzlerce okul kurdu. Bu okulların ders kitapları ve öğretmenleri genellikle okulu açan devletten geliyordu.\n\n<b>Ders kitabı ve öğretmenin okulu açan devletten gelmesi, Osmanlı Devleti açısından aşağıdaki sonuçlardan hangisini doğurmuştur?</b>",
    "secenekler": [
-    "Yabancı okulların açılması, Osmanlı Devleti'nde eğitimde birliği sağlamış ve bütün toplulukların ortak bir kültürde buluşmasını kolaylaştırmıştır.",
-    "Yabancı okullar, azınlıklar arasında milliyetçi düşüncelerin yayılmasına ve Avrupa devletlerinin bu topluluklar üzerindeki etkisinin artmasına zemin hazırlamıştır.",
-    "Yabancı okullar, Osmanlı Devleti'nin dış borçlarını ödemesine katkı sağlamış ve Düyun-ı Umumiye İdaresi'nin kaldırılmasına yol açmıştır.",
-    "Yabancı okullarda yetişen gençler, Osmanlı Devleti'nin Sanayi İnkılabı'nı Avrupa'dan önce tamamlamasını sağlayan fabrikalar kurmuştur."
+    "Farklı okullarda okuyan gençler ortak bir programda buluşmuş, toplulukları birbirine yaklaştıran bir eğitim düzeni kurulmuştur.",
+    "Azınlıklar arasında milliyetçi düşünceler yayılmış, okulu açan devletlerin bu topluluklar üzerindeki etkisi artmıştır.",
+    "Osmanlı Devleti bu okulları kendi öğretmen ve kitaplarıyla denetleyerek yabancı devletlerin etkisini azaltmıştır.",
+    "Yabancı okulların mezunları sanayiyi geliştirmiş, Osmanlı'nın Avrupa'dan aldığı mamul mallar azalmıştır."
    ],
    "cevap": "B",
    "ilke": "Yabancı okullar azınlık milliyetçiliğini beslemiş ve Avrupa'nın nüfuzunu artırmıştır.",
    "veri": "Kitap ve öğretmen yabancı devletten; gayrimüslim bölgelerde yoğun.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Azınlıklar arasında milliyetçi düşünceler yayılmış, okulu açan devletlerin bu topluluklar üzerindeki etkisi artmıştır. Cevap B.",
    "celdiriciler": {
-    "A": "Ters ilişki: Farklı okullar eğitimde birliği bozmuştur.",
-    "C": "Doğru ama ilgisiz: Okulların borçlarla ilgisi yoktur; idare 1928'de kaldırılmıştır.",
-    "D": "Kavram yanılgısı: Osmanlı sanayileşememiştir."
+    "A": "Okul sayısının artmasını eğitimde birlik sanan öğrenci seçer; her okul kendi ülkesinin programını izlemiştir.",
+    "C": "Okulların Osmanlı topraklarında bulunmasını denetim için yeterli sayan öğrenci seçer; kitap ve öğretmen dışarıdan gelmektedir.",
+    "D": "İyi eğitimin sanayileşmeyi kendiliğinden getirdiğini sanan öğrenci seçer; mamul mal alımı sürmüştür."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 11,
    "mantik": "K2",
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler saçmaydı, birinde kuşkulu tarih vardı",
+   "yama": "753cd482"
   },
   {
    "kalip": "görselli",
@@ -460,7 +651,7 @@
    "cevap": "C",
    "ilke": "Meclis 1878'de 93 Harbi gerekçesiyle kapatılmış, 1908'de II. Meşrutiyet'le açılmıştır.",
    "veri": "1908 − 1878 = 30.",
-   "sonuc": "Cevap C.",
+   "sonuc": "30. Cevap C.",
    "celdiriciler": {
     "A": "Kavram yanılgısı: Meclisin açık kaldığı süre (1876-1878) hesaplanmış.",
     "B": "Kronoloji: Kapanış ya da açılış yılı yanlış alınmış.",
@@ -475,7 +666,9 @@
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "ana",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG13",
+   "duzeltme": "birak"
   },
   {
    "kalip": "öncüllü",
@@ -493,15 +686,15 @@
    "cevap": "C",
    "ilke": "Osmanlı'da Batı tarzı eğitim askerî ve tıp okullarıyla başlamış, memur yetiştirme okullarıyla sürmüştür.",
    "veri": "1827 tıp, 1834 harbiye → I. 1827 ve 1834 Tanzimat'tan (1839) önce → II Y. Mülkiye memur yetiştirir → III.",
-   "sonuc": "Cevap C.",
+   "sonuc": "I ve III. Cevap C.",
    "celdiriciler": {
     "A": "Eksik adım: Mülkiye'nin memur yetiştirdiği görülmemiş.",
     "B": "Veri okuma: 1827 ve 1834 Tanzimat'tan öncedir.",
-    "D": "Veri okuma: II yanlıştır."
+    "D": "1827 ve 1834'te açılan okulların 1839'dan önce olduğunu hesaplamayan öğrenci seçer."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 13,
    "mantik": "K1",
    "tablo": {
@@ -536,7 +729,11 @@
    "ogrenme_ciktisi": "İTA.8.1.1 Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar.",
    "havuz_durum": "yedek",
    "kaynak": "Program İTA.8.1.1 · Avrupa'daki gelişmelerin yansımaları bağlamında Osmanlı Devleti'nin yirminci yüzyılın başlarındaki siyasi ve sosyal durumunu kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçe soruya özgü değildi",
+   "yama": "753cd482"
   }
  ]
 }

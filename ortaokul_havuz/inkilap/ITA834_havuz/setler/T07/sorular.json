@@ -26,7 +26,7 @@
    "cevap": "A",
    "ilke": "Halkın taşıtları ayda bir kez 100 km askerî taşıma yapmıştır. Oklar Karadeniz kıyısındaki İnebolu'dan Kastamonu üzerinden Ankara'ya yönelir.",
    "veri": "I İnebolu (kıyı) → II Kastamonu → III Ankara (iç bölge).",
-   "sonuc": "Cevap A.",
+   "sonuc": "Yükümlülük: Ayda bir kez 100 km askerî taşıma · Yön: Kıyıdan iç bölgeye. Cevap A.",
    "celdiriciler": {
     "B": "Yükümlülük ve yön hatası: Kağnıyla taşıma silah teslimi değildir; oklar kıyıdan içeri yönelir.",
     "C": "Yön hatası: Okların ucu Ankara'ya, yani iç bölgeye yönelir.",
@@ -50,7 +50,9 @@
    "kod": "ITA834_T07_01",
    "gorsel": "gorseller/1.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K1",
@@ -84,7 +86,9 @@
    "ogrenme_ciktisi": "İTA.8.3.4 Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder.",
    "kod": "ITA834_T07_02",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K2",
@@ -93,26 +97,26 @@
    "zorluk": "kolay",
    "uyaran": "resim",
    "kok_tipi": "olumlu",
-   "kok": "Bir ilçe komisyonunun ambarını canlandıran temsilî bir resimde eşyalar numaralandırılmıştır. Rehber öğretmen, III numaralı çuvalların erzakla dolu olduğunu söylemiştir.\n\n<b>Bu çuvallardaki erzakın ne kadarının orduya ayrılacağını belirleyen Tekâlif-i Millîye hükmü hangisidir?</b>",
+   "kok": "Bir ilçe komisyonunun ambarını canlandıran temsilî resimde eşyalar numaralandırılmıştır. Görevli, III numaralı yığının sahibi olan köylüye emirlerdeki hükmü okuyacaktır.\n\n<b>Hükme göre bu malın ne kadarı orduya ayrılır?</b>",
    "secenekler": [
-    "Erzakın tamamı orduya verilir.",
-    "Erzakın yüzde yirmisi orduya verilir.",
-    "Halkın ve tüccarın elindeki erzakın yüzde kırkı orduya verilir.",
-    "Erzak üç gün içinde yurt dışına satılır."
+    "Yüzde yirmisi",
+    "Yüzde kırkı",
+    "Yarısı",
+    "Tamamı"
    ],
-   "cevap": "C",
-   "ilke": "Emirlere göre yiyecek maddelerinin %40'ı orduya verilecekti.",
+   "cevap": "B",
+   "ilke": "Emirlerde erzakın yüzde kırkı, binek ve yük hayvanlarının yüzde yirmisi istenmiştir.",
    "veri": "III numara: erzak çuvalları.",
-   "sonuc": "Cevap C.",
+   "sonuc": "III numaralı yığın erzaktır; yüzde kırkı orduya ayrılır. Cevap B.",
    "celdiriciler": {
-    "A": "Oran hatası: Erzakın tamamı alınmamıştır.",
-    "B": "Oran karışıklığı: %20 hayvanlar ve taşıtlar içindir.",
-    "D": "Yanlış bilgi: Erzak orduya verilmiştir."
+    "A": "Binek ve yük hayvanlarına uygulanan oranı erzaka uygular.",
+    "C": "Halkla ordunun malı eşit paylaştığını varsayar; emirlerde böyle bir oran yoktur.",
+    "D": "El koyma sözünü malın bütününün alınması gibi anlar."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "ITA834_esya",
    "cizim": {
     "tur": "ITA834_esya",
@@ -127,7 +131,12 @@
    "gorsel": "gorseller/3.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA834_T07_03"
+   "gorsel_bekleyen": "ITA834_T07_03",
+   "kurgu": "KG14",
+   "sira_sabit": true,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "saçma şık vardı, doğru şık ötekilerden uzundu",
+   "yama": "45b3c69a"
   },
   {
    "mantik": "K3",
@@ -138,29 +147,33 @@
    "kok_tipi": "olumsuz",
    "kok": "Tekâlif-i Millîye Emirleri ile ordunun farklı alanlardaki eksiklerinin giderilmesi amaçlanmıştır. Bir öğrenci emirlerin amaçlarını sıralarken listesine emirlerle ilgisi olmayan bir amaç da eklemiştir.\n\n<b>Öğrencinin listesindeki amaçlardan hangisi Tekâlif-i Millîye Emirleri'nde <u>yer almaz</u>?</b>",
    "secenekler": [
-    "Ordunun giyim ihtiyacını karşılamak",
     "Halktan toplanan mallarla dış ticaret yaparak gelir elde etmek",
+    "Ordunun giyim ihtiyacını karşılamak",
     "Ordunun silah ve cephane eksiğini gidermek",
     "Ordunun ulaşım ve taşıma sorununu çözmek"
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "Toplanan mallar orduya verilmiştir; dış ticaret amacı yoktur.",
-   "veri": "A çamaşır-çorap-çarık · B taşıtlar · C silah teslimi · D emirlerde yok.",
-   "sonuc": "D. Cevap B.",
+   "veri": "Giyim eşyası toplanması, silahların teslimi ve taşıtların askerî taşıma yapması ordunun eksikleri içindir. Toplanan malların satılması ise emirlerde yoktur.",
+   "sonuc": "Halktan toplanan mallarla dış ticaret yapmak emirlerin amacı değildir. Cevap A.",
    "celdiriciler": {
-    "A": "Amaç: Giyim eşyası her evden istenmiştir.",
-    "C": "Amaç: Silahlar toplanmıştır.",
-    "D": "Amaç: Taşıtlar orduya hizmet etmiştir."
+    "B": "Çamaşır, çorap ve çarık toplanmasının giyim ihtiyacı için olduğunu unutur.",
+    "C": "Silah teslimini cephedeki eksikle değil iç düzenle ilişkilendirir.",
+    "D": "Ayda bir 100 km taşıma yükümlülüğünü ordunun ulaşımına bağlayamaz."
    },
    "baglam": false,
    "uzun_sikli": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 4,
    "ogrenme_ciktisi": "İTA.8.3.4 Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder.",
    "kod": "ITA834_T07_04",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çözüm yanlış şık harfine gönderme yapıyordu",
+   "yama": "45b3c69a"
   },
   {
    "mantik": "K4",
@@ -203,7 +216,9 @@
    "kod": "ITA834_T07_05",
    "gorsel": "gorseller/5.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K5",
@@ -221,8 +236,8 @@
    ],
    "cevap": "D",
    "ilke": "Kütahya-Eskişehir yenilgisinden sonra Mustafa Kemal Başkomutan olmuş ve emirleri yayımlamıştır.",
-   "veri": "B ve C'de neden ile sonuç yer değiştirmiştir; D'de sonuç emirlerle doğrudan ilgili değildir.",
-   "sonuc": "Cevap D.",
+   "veri": "Yenilgi emirlerden önce, Sakarya zaferi emirlerden sonradır; bunların yer değiştirdiği eşleştirmeler yanlıştır. Lozan ise 1923'tedir ve emirlerin doğrudan sonucu değildir.",
+   "sonuc": "Kütahya-Eskişehir yenilgisi, Başkomutanlık Kanunu'na ve emirlere yol açmıştır. Cevap D.",
    "celdiriciler": {
     "A": "Kronoloji: Lozan 1923'te imzalanmıştır; emirlerin doğrudan sonucu değildir.",
     "B": "Ters ilişki: Yenilgi emirlerden önce yaşanmıştır.",
@@ -231,12 +246,16 @@
    "baglam": false,
    "uzun_sikli": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 6,
    "ogrenme_ciktisi": "İTA.8.3.4 Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder.",
    "kod": "ITA834_T07_06",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çözüm yanlış şık harfine gönderme yapıyordu",
+   "yama": "45b3c69a"
   },
   {
    "mantik": "K6",
@@ -245,26 +264,26 @@
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "Bir kavram etkinliğinde üç kavram resimlerle numaralandırılmış, açıklamalar ise harflerle verilmiştir:\na) Millî yükümlülükler\nb) Ordunun en yüksek komutanı\nc) Emirleri ilçede uygulayan kurul\nd) Meclisin başkanı\nAçıklamalardan biri hiçbir kavrama uymadığı için açıkta kalacaktır.\n\n<b>Resimlerdeki kavramları doğru açıklamalarıyla buluşturan eşleştirme hangisidir?</b>",
+   "kok": "Bir öğrenci, Tekâlif-i Millîye'nin karardan uygulamaya geçişini üç resimle anlatacaktır. Her resmin altına sürecin bir aşamasını yazacaktır.\n\n<b>Resimlerin sırası ve aşamaları hangi seçenekte doğru verilmiştir?</b>",
    "secenekler": [
-    "1-a, 2-b, 3-c",
-    "1-b, 2-a, 3-c",
-    "1-a, 2-d, 3-c",
-    "1-c, 2-b, 3-a"
+    "1 duyurma - 2 karar verme - 3 uygulama",
+    "2 karar verme - 1 duyurma - 3 uygulama",
+    "3 karar verme - 2 duyurma - 1 uygulama",
+    "2 karar verme - 3 duyurma - 1 uygulama"
    ],
-   "cevap": "A",
-   "ilke": "Tekâlif-i Millîye 'millî yükümlülükler' anlamına gelir; Başkomutan ordunun en yüksek komutanıdır; komisyonlar emirleri ilçede uygulamıştır.",
-   "veri": "1 → a · 2 → b · 3 → c · d (Meclis Başkanı) açıkta.",
-   "sonuc": "Cevap A.",
+   "cevap": "B",
+   "ilke": "Emirleri Başkomutan yayımlamış, halka duyurulmuş, ilçelerde komisyonlar uygulamıştır.",
+   "veri": "2. resimde Başkomutan harita başında, 1. resimde halk ilanı okuyor, 3. resimde komisyon malları teslim alıyor.",
+   "sonuc": "2 karar verme - 1 duyurma - 3 uygulama. Cevap B.",
    "celdiriciler": {
-    "B": "Kayma: Tekâlif-i Millîye ile Başkomutan yer değiştirmiş.",
-    "C": "Kavram karışıklığı: Başkomutan ile Meclis Başkanı aynı görev değildir.",
-    "D": "Kayma: Tekâlif-i Millîye ile komisyon yer değiştirmiş."
+    "A": "Resim numaralarını izler; duyuru için önce kararın alınması gerektiğini düşünmez.",
+    "C": "Komisyonu karar veren kurul sanır; komisyonlar emirleri uygulamıştır.",
+    "D": "Kararı doğru bulur; masadaki mal teslimini duyuru, ilanı uygulama sanır."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "eslestir",
    "cizim": {
     "tur": "eslestir",
@@ -280,7 +299,13 @@
    "gorsel": "gorseller/7.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA834_T07_07"
+   "gorsel_bekleyen": "ITA834_T07_07",
+   "kurgu": "KG17",
+   "baglam_alani": "süreç şeması",
+   "gorsel_islev": "Öğrenci her resmin sürecin hangi aşamasını gösterdiğini belirler.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "eşleştirmenin cevabı her sette 1-a, 2-b, 3-c idi",
+   "yama": "45b3c69a"
   },
   {
    "mantik": "K7",
@@ -299,7 +324,7 @@
    "cevap": "B",
    "ilke": "Çarık evde hazırlanmış, komisyona teslim edilmiş, kağnıyla cepheye taşınmış ve askere dağıtılmıştır.",
    "veri": "II hazırlama → I teslim → IV taşıma → III dağıtım.",
-   "sonuc": "Cevap B.",
+   "sonuc": "II - I - IV - III. Cevap B.",
    "celdiriciler": {
     "A": "Mantık hatası: Çarık hazırlanmadan teslim edilemez.",
     "C": "Mantık hatası: Çarık komisyona teslim edilmeden taşınmaz.",
@@ -324,7 +349,9 @@
    "gorsel": "gorseller/8.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA834_T07_08"
+   "gorsel_bekleyen": "ITA834_T07_08",
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K8",
@@ -335,17 +362,17 @@
    "kok_tipi": "olumlu",
    "kok": "Selim, Tekâlif-i Millîye Emirleri ile Maarif Kongresi'ni bir Venn şemasında karşılaştırmıştır. Şemanın iki yanına her birine özgü bilgileri yazmış, ortak alanı ise soru işaretiyle boş bırakmıştır.\n\n<b>Selim'in ortak alana yazması gereken, iki gelişme için de geçerli olan bilgi hangisidir?</b>",
    "secenekler": [
-    "Eğitim konularını ele aldı.",
     "Sakarya Meydan Muharebesi'nden önce gerçekleşti.",
+    "Eğitim konularını ele aldı.",
     "Halktan mal toplandı.",
     "Saltanat kaldırıldı."
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "Maarif Kongresi 16 Temmuz 1921'de, Tekâlif-i Millîye 7-8 Ağustos 1921'de; ikisi de Sakarya'dan (23 Ağustos) öncedir.",
    "veri": "B yalnız Maarif Kongresi'ne, C yalnız Tekâlif-i Millîye'ye aittir; D ikisine de ait değildir.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Sakarya Meydan Muharebesi'nden önce gerçekleşti. Cevap A.",
    "celdiriciler": {
-    "A": "Yalnız birine ait: Eğitim konuları Maarif Kongresi'ne aittir.",
+    "B": "Yalnız birine ait: Eğitim konuları Maarif Kongresi'ne aittir.",
     "C": "Yalnız birine ait: Mal toplama Tekâlif-i Millîye'ye aittir.",
     "D": "İkisine de ait değil: Saltanat 1922'de kaldırılmıştır."
    },
@@ -366,7 +393,9 @@
    "kod": "ITA834_T07_09",
    "gorsel": "gorseller/9.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG2",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K10",
@@ -385,7 +414,7 @@
    "cevap": "D",
    "ilke": "Emirler, Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını karşılamak için yayımlanmıştır.",
    "veri": "I D · II D · III Y (Sakarya'yı kutlamak değil, Sakarya'ya hazırlanmak) · IV D.",
-   "sonuc": "Cevap D.",
+   "sonuc": "III · Ordunun Sakarya öncesi ihtiyaçlarını karşılamak için. Cevap D.",
    "celdiriciler": {
     "A": "Doğru bilgiyi bozma: Komisyonlar her ilçede kurulmuştur.",
     "B": "Doğru bilgiyi bozma: Emirleri Başkomutan Mustafa Kemal yayımlamıştır.",
@@ -409,7 +438,9 @@
    "gorsel": "gorseller/10.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA834_T07_10"
+   "gorsel_bekleyen": "ITA834_T07_10",
+   "kurgu": "KG4",
+   "duzeltme": "birak"
   },
   {
    "mantik": "K13",
@@ -418,26 +449,26 @@
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "“Tekâlif-i Millîye Emirleri'nde Mustafa Kemal'in rolü neydi?” sorusuna öğrenciler, arşivdeki iki belgeye bakarak cevap veriyor:\nElif: “Emirleri Başkomutan olarak yayımladı.”\nDefne: “Mustafa Kemal, TBMM'nin verdiği yetkiye dayandı.”\nEmre: “Emirler İstanbul Hükûmeti'nin onayıyla yayımlandı.”\n\n<b>Belgeler dikkate alındığında öğrencilerden hangilerinin cevabı Mustafa Kemal'in bu süreçteki rolüyle uyuşmaktadır?</b>",
+   "kok": "Bir tarih öğretmeni, “Tekâlif-i Millîye Emirleri gücünü milletin Meclisinden almıştır.” yargısını arşiv vitrinindeki iki belgeyle açıklamaktadır.\n\n<b>Yargıyı hangi iki ayrıntı birlikte destekler?</b>",
    "secenekler": [
-    "Elif ve Defne",
-    "Yalnız Elif",
-    "Defne ve Emre",
-    "Elif, Defne ve Emre"
+    "Kanunun tarihi ile iki belgedeki mühürler",
+    "Kanundaki TBMM adı ile emirlerdeki imza unvanı",
+    "Emirlerin başlığı ile kanunun ağustosta çıkması",
+    "Emirlerin sayfa boyu ile kanunun çerçevelenmesi"
    ],
-   "cevap": "A",
-   "ilke": "Mustafa Kemal emirleri, TBMM'nin Başkomutanlık Kanunu ile verdiği yetkiye dayanarak Başkomutan sıfatıyla yayımlamıştır.",
-   "veri": "Elif (D) · Defne (D) · Emre (Y: İstanbul Hükûmeti Millî Mücadele'ye karşıydı).",
-   "sonuc": "Elif ve Defne. Cevap A.",
+   "cevap": "B",
+   "ilke": "Başkomutanlık Kanunu'nu TBMM çıkarmış, Mustafa Kemal emirleri bu yetkiyle yayımlamıştır.",
+   "veri": "Kanun sayfasında TBMM adı, emirlerin imzasında “TBMM Hükûmeti Başkomutanı” unvanı vardır. İkisi yetkinin kaynağını gösterir.",
+   "sonuc": "Kanundaki TBMM adı ile emirlerdeki imza unvanı. Cevap B.",
    "celdiriciler": {
-    "B": "Eksik değerlendirme: Defne'nin görüşü de doğrudur.",
-    "C": "Hatalı değerlendirme: Emre'nin görüşü yanlıştır.",
-    "D": "Hatalı değerlendirme: Emirler İstanbul Hükûmeti'nin onayıyla yayımlanmamıştır."
+    "A": "Belgelerin resmî ve sıralı olmasını yetkinin kaynağı sayar; mühür yetkiyi kimin verdiğini göstermez.",
+    "C": "Konu ve zaman yakınlığını yetki bağı olarak yorumlar.",
+    "D": "Belgelerin görünüşünden önem ve yetki sonucu çıkarır."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "ogrenciler",
    "cizim": {
     "tur": "ogrenciler",
@@ -453,7 +484,13 @@
    "gorsel": "gorseller/11.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA834_T07_11"
+   "gorsel_bekleyen": "ITA834_T07_11",
+   "kurgu": "KG18",
+   "baglam_alani": "arşiv vitrini",
+   "gorsel_islev": "Öğrenci iki belgedeki ayrıntıları birleştirir.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "“hangi öğrenci doğru söylüyor” kalıbı dokuz sette vardı",
+   "yama": "45b3c69a"
   },
   {
    "mantik": "Tip3c",
@@ -462,7 +499,7 @@
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Müze gezisinde bir kağnıyı inceleyen Ilgaz şu yorumu yapmıştır: “Tekâlif-i Millîye'de halkın taşıtlarının askerî taşımada kullanılması çok önemliydi; çünkü malzemeyi cepheye ulaştırmanın başka bir yolu neredeyse yoktu.”\n\n<b>Öğrencinin “başka bir yol neredeyse yoktu” gerekçesini dayandırabileceği bilgi hangisidir?</b>",
+   "kok": "Müze gezisinde bir kağnıyı inceleyen Ilgaz şu yorumu yapmıştır: “Tekâlif-i Millîye'de halkın taşıtlarının askerî taşımada kullanılması çok önemliydi; çünkü malzemeyi cepheye ulaştırmanın başka bir yolu neredeyse yoktu.”\n\n<b>Ilgaz, “başka bir yol neredeyse yoktu” düşüncesini temellendirmek için hangisini bilmelidir?</b>",
    "secenekler": [
     "Komisyonların teslim alınan malları kaydettiğini",
     "Taşıtların yüzde yirmisine el konulduğunu",
@@ -472,7 +509,7 @@
    "cevap": "C",
    "ilke": "Yol ve demir yolu imkânlarının yetersizliği, kağnı ve hayvanla taşımayı vazgeçilmez kılmıştır.",
    "veri": "Yorumun gerekçesi 'başka yolun neredeyse olmaması'dır; ulaşım altyapısı bilinmelidir.",
-   "sonuc": "Cevap C.",
+   "sonuc": "Anadolu'da demir yolu ve kara yolu imkânlarının çok yetersiz olduğunu. Cevap C.",
    "celdiriciler": {
     "A": "Doğru ama ilgisiz: Kayıt işlemi ulaşımla ilgili değildir.",
     "B": "Doğru ama yetersiz: Oran bilgisi ulaşım imkânlarını açıklamaz.",
@@ -481,12 +518,16 @@
    "baglam": true,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 12,
    "ogrenme_ciktisi": "İTA.8.3.4 Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder.",
    "kod": "ITA834_T07_12",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "soru cümlesi şıkların ekine uymuyordu",
+   "yama": "45b3c69a"
   },
   {
    "mantik": "Tip3k",
@@ -497,17 +538,17 @@
    "kok_tipi": "olumlu",
    "kok": "Bir münazarada “Tekâlif-i Millîye Emirleri planlı ve düzenli bir uygulamadır.” görüşünü savunan grup, jüriden bu görüşü kanıtlamasını isteyen bir soru almıştır.\n\n<b>Grubun görüşünü kanıtlamak için sunabileceği en uygun örnek hangisidir?</b>",
    "secenekler": [
-    "Emirlerin savaş sürerken yayımlanması",
     "Her mal için alınacak oranların ve teslim sürelerinin önceden belirlenmesi",
+    "Emirlerin savaş sürerken yayımlanması",
     "Kadınların evlerde çorap örmesi",
     "Halkın emirlere istekle katılması"
    ],
-   "cevap": "B",
+   "cevap": "A",
    "ilke": "Oranlar (%40, %20) ve süreler (üç gün, ayda bir 100 km) önceden belirlenmiş; uygulama komisyonlarla yürütülmüştür.",
    "veri": "Sonuç 'planlı ve düzenli' vurgusu taşır; kanıt kuralların önceden belirlendiğini göstermelidir.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Her mal için alınacak oranların ve teslim sürelerinin önceden belirlenmesi. Cevap A.",
    "celdiriciler": {
-    "A": "İlgisiz: Zaman bilgisi planlılığı göstermez.",
+    "B": "İlgisiz: Zaman bilgisi planlılığı göstermez.",
     "C": "İlgisiz: Halkın katkısını gösterir, planı göstermez.",
     "D": "İlgisiz: Halkın tutumunu gösterir, uygulamanın düzenini göstermez."
    },
@@ -519,7 +560,9 @@
    "ogrenme_ciktisi": "İTA.8.3.4 Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder.",
    "kod": "ITA834_T07_13",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "birak"
   },
   {
    "mantik": "S2",
@@ -538,7 +581,7 @@
    "cevap": "D",
    "ilke": "Erzak ve ticari malların %40'ı, hayvan ve taşıtların %20'si alındığı için çok malı olan çok, az malı olan az katkı vermiştir.",
    "veri": "Daire büyüklüğü ↔ eldeki mal miktarı · oran ↔ %40, %20.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Halkın elindeki malın miktarına göre belirli bir oranda katkı vermesi. Cevap D.",
    "celdiriciler": {
     "A": "Benzerlik yok: Komisyonlar uygulamayı yürüten kuruldur.",
     "B": "Benzerlik yok: Süre bilgisi oranlı katkıyla ilgili değildir.",
@@ -552,35 +595,37 @@
    "ogrenme_ciktisi": "İTA.8.3.4 Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder.",
    "kod": "ITA834_T07_14",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "mantik": "S3",
-   "kalip": "görselli",
+   "kalip": "görselli + bağlam",
    "beceri": "kodlama",
    "zorluk": "orta",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
-   "kok": "Bir tarih oyununda oyunculara emirlerin ilanı ve 1'den 6'ya kadar numaralanmış ifadeler verilmiştir:\n1. Her ev bir çift çorap verecek.\n2. Erzakın tamamı alınacak.\n3. Silahlar üç günde teslim edilecek.\n4. Sahipsiz mallara el konacak.\n5. Hayvanların %40'ı alınacak.\n6. Ustalar ordu için çalışacak.\nOyuncu, ilana göre doğru olan ifadelerin numaralarını küçükten büyüğe yan yana yazarak kasanın şifresini bulacaktır.\n\n<b>Kasayı açacak şifre aşağıdakilerden hangisidir?</b>",
+   "kok": "Temsilî bir ailenin 20 çuval unu, 5 öküzü ve 2 tüfeği vardır. Aile, kasaba meydanındaki ilanı okuyup komisyona götüreceklerini listeler.\n\n<b>Giyim eşyasına ek olarak listede ne bulunmalıdır?</b>",
    "secenekler": [
-    "1346",
-    "1345",
-    "2346",
-    "136"
+    "4 çuval un, 2 öküz, 2 tüfek",
+    "8 çuval un, 1 öküz, 1 tüfek",
+    "8 çuval un, 1 öküz, 2 tüfek",
+    "8 çuval un, 2 öküz, 2 tüfek"
    ],
-   "cevap": "A",
-   "ilke": "Her evden çorap istendi, silahlar üç günde teslim edilecekti, sahipsiz mallara el konuldu, ustalar ordu için çalıştı. Erzakın %40'ı, hayvanların %20'si alındı.",
-   "veri": "1 D · 2 Y · 3 D · 4 D · 5 Y · 6 D.",
-   "sonuc": "1346. Cevap A.",
+   "cevap": "C",
+   "ilke": "Erzakın yüzde kırkı, hayvanların yüzde yirmisi, silahların ise üç gün içinde teslimi istenmiştir.",
+   "veri": "20 çuvalın %40'ı 8 çuval, 5 öküzün %20'si 1 öküzdür. Silahlarda oran yoktur, iki tüfek de verilir.",
+   "sonuc": "8 çuval un, 1 öküz, 2 tüfek. Cevap C.",
    "celdiriciler": {
-    "B": "Oran karışıklığı: Hayvanların %40'ının alındığı doğru sanılmış, ustalar atlanmış.",
-    "C": "Hatalı değerlendirme: Erzakın tamamının alındığı doğru sanılmış.",
-    "D": "Eksik değerlendirme: Sahipsiz mallara el konulduğu atlanmış."
+    "A": "Erzak ile hayvanların oranını yer değiştirerek uygular.",
+    "B": "Silahlara da oran uygulandığını sanır; ilanda silahların teslimi istenir.",
+    "D": "Yüzde kırk oranını hayvanlara da uygular."
    },
    "baglam": false,
    "uzun_sikli": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "baz_gorsel": "kartlar",
    "cizim": {
     "tur": "kartlar",
@@ -596,7 +641,13 @@
    "gorsel": "gorseller/15.png",
    "kaynak": "Program İTA.8.3.4 · Türk milletinin millî birlik, beraberlik ve dayanışmasının bir örneği olarak Tekalif-i Millîye Emirleri doğrultusunda yapılan uygulamaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA834_T07_15"
+   "gorsel_bekleyen": "ITA834_T07_15",
+   "kurgu": "KG15",
+   "baglam_alani": "bir ailenin yükümlülüğü",
+   "gorsel_islev": "Öğrenci her mala ait hükmü ilandan bulur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "şifre sorusu gizli bir doğru-yanlış dizisiydi",
+   "yama": "45b3c69a"
   }
  ]
 }

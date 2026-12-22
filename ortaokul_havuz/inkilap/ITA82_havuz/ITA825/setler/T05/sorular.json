@@ -31,23 +31,25 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "Demiryolu bağlantısının olması",
-    "Bir liman şehri olması",
     "Osmanlı başkenti olması",
+    "Bir liman şehri olması",
+    "Demiryolu bağlantısının olması",
     "İtilaf devletlerinin denetiminde bulunması"
    ],
-   "cevap": "A",
+   "cevap": "C",
    "ilke": "Ankara demiryoluyla İstanbul'a ve Batı Cephesi'ne bağlıydı; bu, haberleşme ve ulaşım için önemliydi.",
    "veri": "İstasyon → demiryolu.",
-   "sonuc": "Cevap A.",
+   "sonuc": "Demiryolu bağlantısının olması. Cevap C.",
    "celdiriciler": {
+    "A": "Ters bilgi: Başkent İstanbul'dur.",
     "B": "Ters bilgi: Ankara liman şehri değildir.",
-    "C": "Ters bilgi: Başkent İstanbul'dur.",
     "D": "Ters bilgi: Ankara işgal altında değildi."
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "birak"
   },
   {
    "no": 2,
@@ -70,7 +72,7 @@
    "cevap": "C",
    "ilke": "Havza Genelgesi'yle mitingler yayılmış, İngilizlerin baskısıyla İstanbul hükûmeti Mustafa Kemal'i geri çağırmıştır.",
    "veri": "I ve III.",
-   "sonuc": "Cevap C.",
+   "sonuc": "I ve III. Cevap C.",
    "celdiriciler": {
     "A": "Eksik değerlendirme: Mustafa Kemal geri çağrılmıştır.",
     "B": "Ters bilgi: İstanbul hükûmeti genelgeyi desteklemedi.",
@@ -78,7 +80,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG1",
+   "duzeltme": "birak"
   },
   {
    "no": 3,
@@ -110,7 +114,7 @@
    "cevap": "D",
    "ilke": "Cemiyetler 2 numaralı yerde, Sivas Kongresi'nde birleştirilmiştir.",
    "veri": "Birleşme → Sivas.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Bütün cemiyetlerin tek çatıda birleştirilmesi. Cevap D.",
    "celdiriciler": {
     "A": "Erzurum kararı: Manda reddedilmiştir.",
     "B": "Erzurum kararı: Temsil Heyeti seçilmiştir.",
@@ -119,7 +123,9 @@
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA825_T05_03"
+   "gorsel_bekleyen": "ITA825_T05_03",
+   "kurgu": "KG1",
+   "duzeltme": "birak"
   },
   {
    "no": 4,
@@ -132,7 +138,7 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Bir araştırma ödevinde Erzurum Kongresi'ne katılan delegeler geldikleri illere göre bir sütun grafiğinde gösterilmiştir (temsilî).\n\n<b>Ödevdeki grafiğe göre Erzurum ve Trabzon'dan gelen delegeler, toplam delegelerin yüzde kaçını oluşturur?</b>",
+   "kok": "Bir araştırma ödevinde, Erzurum Kongresi'ne katılan delegelerin geldikleri iller sütun grafiğiyle gösterilmiştir (temsilî).\n\n<b>Aşağıdaki sorulardan hangisi yalnız bu grafikteki bilgilerle cevaplanabilir?</b>",
    "gorsel": "gorseller/4.svg",
    "cizim": {
     "tur": "bar",
@@ -143,23 +149,29 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "50",
-    "55",
-    "60",
-    "65"
+    "Delegeler yurdun hangi kesiminden gelmiştir?",
+    "Kongrede alınan kararlar bütün yurdu ilgilendirir mi?",
+    "Delegeler manda konusunda ne düşünmüştür?",
+    "Kongreye kim başkan seçilmiştir?"
    ],
-   "cevap": "C",
-   "ilke": "Toplam delege 18 + 12 + 8 + 6 + 6 = 50'dir. Kongre Doğu illerinin temsilcileriyle toplandığı için bölgeseldir.",
-   "veri": "30 ÷ 50 = %60.",
-   "sonuc": "Cevap C.",
+   "cevap": "A",
+   "ilke": "Bir grafik yalnız gösterdiği değişkenlerle ilgili soruları cevaplar. Burada iller ve delege sayıları vardır; iller Doğu'da toplandığı için kongre toplanış bakımından bölgeseldir.",
+   "veri": "Erzurum, Trabzon, Sivas, Van, Bitlis → delegelerin geldiği yerler.",
+   "sonuc": "Delegeler yurdun hangi kesiminden gelmiştir?. Cevap A.",
    "celdiriciler": {
-    "A": "Hesap hatası: Toplam yanlış alınmış.",
-    "B": "Hesap hatası: Erzurum ile Sivas toplanmış.",
-    "D": "Hesap hatası: Fazladan bir il eklenmiş."
+    "B": "Toplanış ile kararların niteliğini karıştırır; grafik kararlar hakkında bilgi vermez.",
+    "C": "Delege sayısını görüş dağılımı sanır; grafik delegelerin düşüncelerini göstermez.",
+    "D": "Bildiği bir bilgiyi grafikten çıkardığını sanır; başkan grafikte yer almaz."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "baglam_alani": "kongre delegeleri",
+   "gorsel_islev": "Öğrenci grafiğin hangi bilgiyi verip hangisini vermediğini ayırt eder.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Grafikten iki değerin farkı/toplamı kalıbı her sette vardı ve konuyu ölçmüyordu.",
+   "yama": "2d7bb306"
   },
   {
    "no": 5,
@@ -191,7 +203,7 @@
    "cevap": "B",
    "ilke": "Kararlarda tam bağımsızlık (mandanın reddi), millî egemenlik (millî irade) ve vatanın bütünlüğü birlikte vurgulanmıştır.",
    "veri": "Bağımsızlık + egemenlik.",
-   "sonuc": "Cevap B.",
+   "sonuc": "Kongre kararlarında bağımsızlık ve millî egemenlik birlikte vurgulanmıştır. Cevap B.",
    "celdiriciler": {
     "A": "Tablo okuma hatası: Tabloda padişahtan söz edilmez.",
     "C": "Tablo okuma hatası: Manda reddedilmiştir.",
@@ -199,12 +211,14 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "no": 6,
    "ogrenme_ciktisi": "İTA.8.2.5 Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder.",
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "mantik": "K6",
    "beceri": "kavram bilgisi",
    "zorluk": "kolay",
@@ -212,34 +226,59 @@
    "uyaranlar": [],
    "kok_tipi": "eşleştirme",
    "baglam": false,
-   "kok": "Bir çalışma kâğıdında sol sütunda üç gelişme, sağ sütunda dört bilgi yer almaktadır; sağ sütundaki bilgilerden biri bu gelişmelerin hiçbirine ait değildir.\n\n<b>Çalışma kâğıdını doğru tamamlayan bir öğrencinin yaptığı eşleştirme aşağıdakilerden hangisidir?</b>",
-   "gorsel": "gorseller/6.svg",
+   "kok": "Bir arşivde, 1919'da yazılmış üç mektuptan (temsilî) birer cümle seçilmiştir.\n\n<b>Mektuplar sırasıyla hangi gelişmelerden söz etmektedir?</b>",
+   "gorsel": "gorseller/T05_06_g2.svg",
    "cizim": {
-    "tur": "ust",
-    "tarif": "",
-    "taban": "ITA825_V34",
-    "cizen": "Claude (vektör, taban PNG bağlantılı)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Üç mektup (temsilî)",
+     "basliklar": [
+      "No",
+      "Mektuptan bir cümle"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Hepimiz Doğu illerinden geldik; başkan seçtiğimiz kişi üniformasını yeni bırakmıştı."
+      ],
+      [
+       "2",
+       "Edirne'den gelen de Van'dan gelen de aynı sıradaydı; cemiyetlerimizin artık ortak bir adı var."
+      ],
+      [
+       "3",
+       "Kasabanın meydanında toplanıp işgalleri kınadık."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "1-c, 2-a, 3-b",
-    "1-a, 2-c, 3-b",
-    "1-c, 2-b, 3-a",
-    "1-d, 2-a, 3-b"
+    "Erzurum Kongresi – Sivas Kongresi – Havza Genelgesi sonrası",
+    "Sivas Kongresi – Erzurum Kongresi – Havza Genelgesi sonrası",
+    "Erzurum Kongresi – Amasya Görüşmeleri – Havza Genelgesi sonrası",
+    "Amasya Görüşmeleri – Sivas Kongresi – Erzurum Kongresi"
    ],
    "cevap": "A",
-   "ilke": "Amasya Genelgesi'nde kurtuluşun millet eliyle olacağı açıklanmış, Erzurum'da Temsil Heyeti seçilmiş, Sivas'ta cemiyetler birleştirilmiştir.",
-   "veri": "1-c, 2-a, 3-b.",
-   "sonuc": "Cevap A.",
+   "ilke": "Erzurum'a Doğu illerinin temsilcileri katılmış, askerlikten yeni ayrılan Mustafa Kemal başkan seçilmiştir. Sivas'ta cemiyetler tek adla birleşmiştir. Mitingler Havza Genelgesi'yle yayılmıştır.",
+   "veri": "1: Doğu illeri + üniformasını yeni bırakan başkan. 2: Edirne'den Van'a + ortak ad. 3: meydan + işgalleri kınama.",
+   "sonuc": "Erzurum Kongresi – Sivas Kongresi – Havza Genelgesi sonrası. Cevap A.",
    "celdiriciler": {
-    "B": "Karıştırılan gelişme: Amasya Genelgesi ile Erzurum Kongresi yer değiştirmiş.",
-    "C": "Karıştırılan gelişme: Erzurum ile Sivas yer değiştirmiş.",
-    "D": "Kronoloji: TBMM 1920'de açılmıştır."
+    "B": "İki kongrede de başkanın Mustafa Kemal olduğunu bilir ama delegelerin geldiği yerlere bakmaz.",
+    "C": "Birlikte oturmayı iki tarafın görüşmesi sanır; ortak cemiyet adı Sivas'ta benimsenmiştir.",
+    "D": "Meydandaki toplanmayı kongreyle karıştırır; meydanda protesto edenler delege değil halktır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "baglam_alani": "mektuplar",
+   "gorsel_islev": "Öğrenci ipuçlarını yalnız mektup cümlelerinden bulur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Eşleştirme kalıbı ve aynı taban görsel yineleniyordu.",
+   "yama": "2d7bb306"
   },
   {
    "no": 7,
@@ -262,7 +301,7 @@
    "cevap": "B",
    "ilke": "Erzurum (Temmuz–Ağustos), Sivas (Eylül), Amasya Görüşmeleri (Ekim), Temsil Heyeti'nin Ankara'ya gelişi (Aralık 1919).",
    "veri": "IV → II → I → III.",
-   "sonuc": "Cevap B.",
+   "sonuc": "IV - II - I - III. Cevap B.",
    "celdiriciler": {
     "A": "Kronoloji: Amasya Görüşmeleri Sivas'tan sonradır.",
     "C": "Kronoloji: Erzurum Sivas'tan öncedir.",
@@ -270,7 +309,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   },
   {
    "no": 8,
@@ -283,7 +324,7 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Ozan, Erzurum'daki Kongre Müzesi'nde kongre kararlarının yazılı olduğu levhaları okuyor. Levhalardan biri yerinden düşmüş.\n\n<b>Düşen levhada yazan, kongre kararlarına uygun ifade aşağıdakilerden hangisidir?</b>",
+   "kok": "Ozan, Erzurum'daki Kongre Müzesi'nde kongre kararlarının yazılı olduğu dört levhayı okuyor. Kararlardan birinin, kongrenin kendi başına gerçekleştirebileceği bir iş olmadığını fark ediyor.\n\n<b>Hangi levhadaki kararın gerçekleşmesi İstanbul'daki yönetimin adım atmasına bağlıdır?</b>",
    "gorsel": "gorseller/8.svg",
    "cizim": {
     "tur": "ust",
@@ -294,24 +335,30 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "Cemiyetler birleştirildi.",
-    "İrade-i Milliye çıkarıldı.",
-    "Saltanat kaldırıldı.",
-    "Azınlıklara ayrıcalık verilmeyecek."
+    "Vatanın bir bütün olduğunu belirten levha",
+    "Mandanın kabul edilemeyeceğini belirten levha",
+    "Temsil Heyeti'nin seçildiğini belirten levha",
+    "Millî Meclis'in toplanmasını isteyen levha"
    ],
    "cevap": "D",
-   "ilke": "Erzurum Kongresi'nde Hristiyan azınlıklara siyasi egemenliği ve toplumsal dengeyi bozacak ayrıcalıklar verilmeyeceği kararlaştırılmıştır.",
-   "veri": "Azınlık kararı → Erzurum.",
-   "sonuc": "Cevap D.",
+   "ilke": "Kongre ilkelerini duyurabilir ve kendi heyetini seçebilir. Mebusan Meclisi'nin toplanması ise o dönemde padişahın ve hükûmetin seçim yaptırıp Meclis'i çağırmasını gerektirir.",
+   "veri": "İlke: bütünlük, manda. Kongrenin işi: heyeti seçmek. İstanbul'dan istenen: Meclis'in toplanması.",
+   "sonuc": "Millî Meclis'in toplanmasını isteyen levha. Cevap D.",
    "celdiriciler": {
-    "A": "Karıştırılan kongre: Cemiyetler Sivas'ta birleştirilmiştir.",
-    "B": "Karıştırılan kongre: İrade-i Milliye Sivas'ta çıkarılmıştır.",
-    "C": "Kronoloji: Saltanat 1922'de kaldırılmıştır."
+    "A": "Bir ilke ile bir isteği karıştırır; bu karar kongrenin kendi görüşünü duyurur.",
+    "B": "Mandayı hükûmetin reddetmesi gerektiğini sanır; kongre burada kendi tutumunu açıklar.",
+    "C": "Seçimin İstanbul'da yapıldığını sanır; heyeti kongredeki delegeler seçmiştir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T05_08"
+   "gorsel_bekleyen": "ITA825_T05_08",
+   "kurgu": "KG8",
+   "baglam_alani": "kongre müzesi",
+   "gorsel_islev": "Öğrenci kararları yalnız müze levhalarından okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Boş kutu/eksik adım kalıbı setler boyunca yineleniyordu; düşünme işi değiştirildi.",
+   "yama": "2d7bb306"
   },
   {
    "no": 9,
@@ -343,7 +390,7 @@
    "cevap": "B",
    "ilke": "Amasya'da Salih Paşa ile görüşülmüş, Temsil Heyeti Aralık 1919'da Ankara'ya gelmiş, Mebusan Meclisi Ocak 1920'de İstanbul'da toplanmıştır; Trabzon'da ulusal kongre yapılmamıştır.",
    "veri": "D, Y, D, D.",
-   "sonuc": "Cevap B.",
+   "sonuc": "D - Y - D - D. Cevap B.",
    "celdiriciler": {
     "A": "Kavram yanılgısı: Trabzon'da ulusal kongre toplanmamıştır.",
     "C": "Kronoloji: Temsil Heyeti Aralık 1919'da Ankara'ya gelmiştir.",
@@ -352,7 +399,9 @@
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T05_09"
+   "gorsel_bekleyen": "ITA825_T05_09",
+   "kurgu": "KG15",
+   "duzeltme": "birak"
   },
   {
    "no": 10,
@@ -365,7 +414,7 @@
    "uyaranlar": [],
    "kok_tipi": "hata",
    "baglam": false,
-   "kok": "Duru, Erzurum Kongresi'ni canlandıran resmi inceledikten sonra şu notları alıyor:\n\n(I) Kongre Doğu illerinin temsilcileriyle toplandı.\n(II) Mustafa Kemal kongreye başkan seçildi.\n(III) Kongrede İrade-i Milliye gazetesi çıkarıldı.\n(IV) Kongrede Temsil Heyeti seçildi.\n\n<b>Duru'nun notlarından hangisi bu kongreye ait olmayan, <u>yanlış</u> bir bilgidir?</b>",
+   "kok": "Duru, Erzurum Kongresi'nin salonunu canlandıran bir resmi inceliyor. Kongrenin toplanış bakımından bölgesel olduğunu bu resimle göstermek istiyor.\n\n<b>Duru resimdeki hangi ayrıntıdan yararlanmalıdır?</b>",
    "gorsel": "gorseller/10.svg",
    "cizim": {
     "tur": "ust",
@@ -376,29 +425,35 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "I",
-    "II",
-    "III",
-    "IV"
+    "Kürsüdeki seçim sandığından",
+    "Duvardaki Doğu illeri haritasından",
+    "Üniformalı delegelerin bulunmasından",
+    "Üzerinde Temsil Heyeti yazan kâğıttan"
    ],
-   "cevap": "C",
-   "ilke": "İrade-i Milliye gazetesi Erzurum'da değil, Sivas Kongresi sırasında Sivas'ta çıkarılmıştır.",
-   "veri": "III yanlış.",
-   "sonuc": "Cevap C.",
+   "cevap": "B",
+   "ilke": "Bir kongrenin toplanış bakımından bölgesel olması, delegelerin belirli bir bölgeden gelmesidir. Resimde bunu yalnız Doğu illerini gösteren harita anlatır.",
+   "veri": "Haritada yalnız Erzurum, Trabzon, Sivas, Van ve Bitlis yazılıdır.",
+   "sonuc": "Duvardaki Doğu illeri haritasından. Cevap B.",
    "celdiriciler": {
-    "A": "Doğru not: Erzurum Kongresi Doğu illerinin temsilcileriyle toplanmıştır.",
-    "B": "Doğru not: Mustafa Kemal başkan seçilmiştir.",
-    "D": "Doğru not: Temsil Heyeti Erzurum'da seçilmiştir."
+    "A": "Seçim yapılmasını bölgesellik sanır; sandık kararların oylandığını düşündürür.",
+    "C": "Askerlerin varlığını bölgeyle ilişkilendirir; üniforma delegenin geldiği yeri göstermez.",
+    "D": "Heyetin ilk kez Erzurum'da seçilmesini bölgesellik kanıtı sayar; kâğıt delegelerin geldiği yeri göstermez."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T05_10"
+   "gorsel_bekleyen": "ITA825_T05_10",
+   "kurgu": "KG18",
+   "baglam_alani": "kongre salonu resmi",
+   "gorsel_islev": "Öğrenci kanıtı resmin ayrıntıları arasından seçer.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Numaralı yanlış bilgi kalıbı setler boyunca yineleniyordu.",
+   "yama": "2d7bb306"
   },
   {
    "no": 11,
    "ogrenme_ciktisi": "İTA.8.2.5 Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder.",
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "mantik": "K12",
    "beceri": "değerlendirme",
    "zorluk": "zor",
@@ -406,34 +461,55 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Tarih kulübündeki Kaan, panoya asılan doğru-yanlış etkinliğine Y1'den başlıyor; her yargıyı doğru bulduğunda “D”, yanlış bulduğunda “Y” okunu izliyor.\n\n<b>Bütün yargıları doğru değerlendiren Kaan'ın vardığı çıkış aşağıdakilerden hangisidir?</b>",
-   "gorsel": "gorseller/11.svg",
+   "kok": "Eylül 1919'da biri İstanbul'da, öteki Sivas'ta çıkan iki gazetenin başlıkları (temsilî) karşılaştırılmaktadır.\n\n<b>Sivas'taki gazete, İstanbul'daki gazetenin iddiasına nasıl karşı çıkmıştır?</b>",
+   "gorsel": "gorseller/T05_11_g2.svg",
    "cizim": {
-    "tur": "agac",
-    "tarif": "",
-    "taban": null,
-    "cizen": "Claude (vektör)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "İki gazete başlığı (temsilî)",
+     "basliklar": [
+      "Çıktığı yer",
+      "Başlık"
+     ],
+     "satirlar": [
+      [
+       "İstanbul",
+       "Anadolu'daki hareket birkaç kişinin işidir."
+      ],
+      [
+       "Sivas",
+       "Yurdun dört yanından gelen temsilciler Sivas'ta toplandı."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "2",
-    "4",
-    "6",
-    "8"
+    "Harekete yurdun her yerinden katılım olduğunu göstererek",
+    "Kongrenin hükûmetin izniyle toplandığını göstererek",
+    "Hareketin yalnız Sivas'ta güçlü olduğunu göstererek",
+    "Millî hareketin bir savaş kazandığını göstererek"
    ],
    "cevap": "A",
-   "ilke": "Ali Galip Sivas Kongresi'ni engellemek istemiştir (D). Damat Ferit hükûmeti Sivas Kongresi'nden sonra istifa etmiştir (D). Amasya Görüşmeleri Sivas Kongresi'nden sonra yapılmıştır (Y).",
-   "veri": "D → D → Y = 2.",
-   "sonuc": "Cevap A.",
+   "ilke": "Hazırlık döneminde bazı İstanbul gazeteleri millî hareketi küçümsemiştir. Millî basın, kongrelerdeki geniş katılımı duyurarak hareketin milletin ortak iradesine dayandığını göstermiştir.",
+   "veri": "İddia: “birkaç kişi”. Karşı bilgi: “yurdun dört yanından temsilciler”.",
+   "sonuc": "Harekete yurdun her yerinden katılım olduğunu göstererek. Cevap A.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: Damat Ferit Sivas'tan sonra istifa etmiştir.",
-    "C": "Kavram yanılgısı: Ali Galip kongreyi engellemek istemiştir.",
-    "D": "Kavram yanılgısı: Ali Galip ve Damat Ferit yargıları doğrudur."
+    "B": "Hükûmetin onayını güç kaynağı sanır; başlıkta hükûmetten söz edilmez.",
+    "C": "Gazetenin çıktığı şehre takılır; başlıkta yurdun dört yanı yazılıdır.",
+    "D": "Mücadeleyi yalnız cepheyle düşünür; başlık temsilcilerin toplandığını bildirir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "baglam_alani": "gazete başlıkları",
+   "gorsel_islev": "Öğrenci iki başlığı yalnız tablodan okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y dizisi ve tanılayıcı ağaç kalıbı her sette vardı.",
+   "yama": "2d7bb306"
   },
   {
    "no": 12,
@@ -465,7 +541,7 @@
    "cevap": "D",
    "ilke": "Belgede vatanın millî sınırlar içinde bütün olduğu ve her türlü işgale karşı milletin birlikte savunacağı belirtilmiştir.",
    "veri": "Bütünlük + topyekûn savunma.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Vatanın bölünmez bir bütün olduğu ve millet tarafından topyekûn savunulacağı. Cevap D.",
    "celdiriciler": {
     "A": "Kronoloji: Saltanat 1922'de kaldırılmıştır.",
     "B": "Ters yorum: Kongrede manda reddedilmiştir.",
@@ -473,7 +549,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   }
  ],
  "acik_uclu": [
@@ -492,7 +570,7 @@
      "puanlama": {
       "tam": "Y1.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "27 Aralık 1919.",
-      "kismi": "Y1.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Y1.1. KISMİ PUAN: Yalnız “Aralık 1919” ya da yalnız “1919 sonu” yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -505,7 +583,7 @@
      "puanlama": {
       "tam": "Y1.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Cephelere ve İstanbul'a kolay ulaşıldı; haberleşme hızlandı; Ankara daha sonra TBMM'nin açıldığı merkez oldu.",
-      "kismi": "Y1.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y1.2. KISMİ PUAN: Haberleşme, ulaşım ve sonraki merkez olma etkilerinden birini sıralayıp yönetimle ilişkisini kurmayan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -514,7 +592,12 @@
    "taban": "ITA825_V06",
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T05_Y1"
+   "gorsel_bekleyen": "ITA825_T05_Y1",
+   "sonuc": "a) 27 Aralık 1919. b) Cephelere ve İstanbul'a kolay ulaşıldı; haberleşme hızlandı; Ankara daha sonra TBMM'nin açıldığı merkez oldu.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Kısmi puan genel kalıptı; soruya özgü yazıldı.",
+   "surum": 2,
+   "yama": "2d7bb306"
   },
   {
    "no": "Y2",
@@ -531,7 +614,7 @@
      "puanlama": {
       "tam": "Y2.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Erzurum.",
-      "kismi": "Y2.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -544,16 +627,61 @@
      "puanlama": {
       "tam": "Y2.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Delegeler yalnızca Doğu illerinden geldi; ancak vatanın bütünlüğü, manda reddi gibi kararlar bütün yurdu ilgilendirdi.",
-      "kismi": "Y2.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y2.2. KISMİ PUAN: Yalnız delegelerin Doğu illerinden geldiğini ya da yalnız kararların bütün yurdu ilgilendirdiğini yazan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/Y2.svg",
+   "gorsel": "gorseller/T05_Y2_g2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_cizilecek": "Tablo, başlık “Erzurum Kongresi delegeleri (temsilî)”. Sütunlar: İl | Delege sayısı | Bölge. Satırlar: Erzurum | 18 | Doğu ; Trabzon | 12 | Doğu Karadeniz ; Sivas | 8 | Doğu ; Van | 6 | Doğu ; Bitlis | 6 | Doğu. (4. sorudaki sütun grafiğinin yerine tablo.)"
+   "sonuc": "a) Erzurum. b) Delegeler yalnızca Doğu illerinden geldi; ancak vatanın bütünlüğü, manda reddi gibi kararlar bütün yurdu ilgilendirdi.",
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Erzurum Kongresi delegeleri (temsilî)",
+     "basliklar": [
+      "İl",
+      "Delege sayısı",
+      "Bölge"
+     ],
+     "satirlar": [
+      [
+       "Erzurum",
+       "18",
+       "Doğu"
+      ],
+      [
+       "Trabzon",
+       "12",
+       "Doğu Karadeniz"
+      ],
+      [
+       "Sivas",
+       "8",
+       "Doğu illeri"
+      ],
+      [
+       "Van",
+       "6",
+       "Doğu"
+      ],
+      [
+       "Bitlis",
+       "6",
+       "Doğu"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Kısmi puan genel kalıptı; soruya özgü yazıldı.",
+   "surum": 2,
+   "yama": "2d7bb306"
   },
   {
    "no": "Y3",
@@ -570,7 +698,7 @@
      "puanlama": {
       "tam": "Y3.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Manda ve himaye kabul edilemez → tam bağımsızlık.",
-      "kismi": "Y3.1. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "kismi": "Y3.1. KISMİ PUAN: Yalnız manda ve himaye kararını yazıp tam bağımsızlık ilkesini yazmayan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -583,16 +711,51 @@
      "puanlama": {
       "tam": "Y3.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Yetki padişaha değil millete dayandırıldı; bu, millî egemenliğe ve sonra TBMM'nin açılmasına giden yolu açtı.",
-      "kismi": "Y3.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y3.2. KISMİ PUAN: Yalnız yetkinin millete verildiğini yazıp bunun padişahlık anlayışından farkını ya da TBMM'ye giden yolu belirtmeyen cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/Y3.svg",
+   "gorsel": "gorseller/T05_Y3_g2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_cizilecek": "Kavram–ilke eşleme tablosu yerine üç sütunlu tablo, başlık “Erzurum Kongresi kararları ve ilkeler”. Sütunlar: No | Karar | İlgili ilke. Satırlar: 1 | Millî sınırlar içinde vatan bir bütündür. | Vatanın bütünlüğü ; 2 | Manda ve himaye kabul edilemez. | ? ; 3 | Kuvâ-yı Millîye'yi etken, millî iradeyi hâkim kılmak esastır. | Millî egemenlik. (5. sorudaki tabloyla aynı olmasın: 2. satırın ilke hücresi “?” olarak boş, renk düzeni farklı.)"
+   "sonuc": "a) Manda ve himaye kabul edilemez → tam bağımsızlık. b) Yetki padişaha değil millete dayandırıldı; bu, millî egemenliğe ve sonra TBMM'nin açılmasına giden yolu açtı.",
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Erzurum Kongresi kararları ve ilkeler",
+     "basliklar": [
+      "No",
+      "Karar",
+      "İlgili ilke"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Millî sınırlar içinde vatan bir bütündür.",
+       "Vatanın bütünlüğü"
+      ],
+      [
+       "2",
+       "Manda ve himaye kabul edilemez.",
+       "?"
+      ],
+      [
+       "3",
+       "Kuvâ-yı Millîye'yi etken, millî iradeyi hâkim kılmak esastır.",
+       "Millî egemenlik"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Kısmi puan genel kalıptı; soruya özgü yazıldı.",
+   "surum": 2,
+   "yama": "2d7bb306"
   },
   {
    "no": "Y4",
@@ -609,7 +772,7 @@
      "puanlama": {
       "tam": "Y4.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "Askerlikten istifa etmiş bir sivil, Erzurum delegesi olarak.",
-      "kismi": "Y4.1. KISMİ PUAN (2 PUAN): Beklenen öğelerin yalnız bir kısmını doğru yazan cevaplar.",
+      "kismi": "Y4.1. KISMİ PUAN: Yalnız “sivil” ya da yalnız “delege” yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -622,7 +785,7 @@
      "puanlama": {
       "tam": "Y4.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Resmî görev ve rütbeden vazgeçerek milletle birlikte mücadeleyi seçtiğini gösterdi; halkın güvenini kazandı.",
-      "kismi": "Y4.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y4.2. KISMİ PUAN: Yalnız rütbesinden vazgeçtiğini yazıp bunun halkta uyandırdığı güvene ya da mücadeleye katkısına değinmeyen cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -631,7 +794,12 @@
    "taban": "ITA825_V27",
    "kaynak": "Program İTA.8.2.5 · Millî Mücadele’nin hazırlık döneminde Mustafa Kemal’in yaptığı çalışmaları analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA825_T05_Y4"
+   "gorsel_bekleyen": "ITA825_T05_Y4",
+   "sonuc": "a) Askerlikten istifa etmiş bir sivil, Erzurum delegesi olarak. b) Resmî görev ve rütbeden vazgeçerek milletle birlikte mücadeleyi seçtiğini gösterdi; halkın güvenini kazandı.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "Kısmi puan genel kalıptı; soruya özgü yazıldı.",
+   "surum": 2,
+   "yama": "2d7bb306"
   }
  ]
 }
