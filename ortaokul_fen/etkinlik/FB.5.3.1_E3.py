@@ -13,7 +13,7 @@ E = dict(
  kazanim="Bitki ve hayvan hücrelerini temel kısımları ve özellikleri açısından karşılaştırabilme",
  amac="Bitki ve hayvan hücrelerinin ortak ve farklı yapılarını kullanarak bir canlının hangi gruba girdiğini kanıtlamak.",
  sayfalar=[[
-  dict(t="uyaran", gorsel="FB.5.3.1_E3_G1", en=86, metin="<p>Dalgıç Derya, Akdeniz’in dibinde iki canlı fotoğrafladı. Biri uzun yeşil şeritler hâlinde sallanıyordu. Ötekinin taç yaprağa benzeyen renkli kolları vardı ve bir kayaya tutunmuştu.</p><p>Derya defterine “İki deniz bitkisi buldum.” yazdı. Araştırma gemisindeki biyolog, iki canlıdan birer hücreyi mikroskopla inceledi.</p>"),
+  dict(t="uyaran", gorsel="FB.5.3.1_E3_G1", en=86, metin="<p>Dalgıç Leyla, Akdeniz’in dibinde iki canlı fotoğrafladı. Biri uzun yeşil şeritler hâlinde sallanıyordu. Ötekinin taç yaprağa benzeyen renkli kolları vardı ve bir kayaya tutunmuştu.</p><p>Leyla defterine “İki deniz bitkisi buldum.” yazdı. Araştırma gemisindeki biyolog, iki canlıdan birer hücreyi mikroskopla inceledi.</p>"),
   dict(t="gorev", no=1, tur="Çizimi tamamla", k="Biyoloğun çizimleri yarım kalmış. Her hücrede eksik olan iki yapıyı yerine çizip adlarını yazınız.", ciz=HUC,
        cev="K hücresi: Ortaya büyük bir <b>koful</b>, kenarlara yeşil <b>kloroplastlar</b>. L hücresi: Yuvarlak <b>çekirdek</b> ve çekirdeğin yakınına <b>sentrozom</b>. Çizimin yeri ve büyüklüğü tam tutmayabilir; kofulun K’de belirgin biçimde büyük olması yeterlidir."),
   dict(t="gorev", no=2, tur="Görevinden tanı, yerini işaretle", k="Görevi verilen yapının adını yazınız. Yapı hangi hücrede varsa o sütuna ✓ koyunuz.",
@@ -22,12 +22,12 @@ E = dict(
         ["Hücreyi yönetir.", ("?", "Çekirdek"), V, V], ["Hücreye enerji sağlar.", ("?", "Mitokondri"), V, V], ["Işıkla besin üretir.", ("?", "Kloroplast"), V, B],
         ["Hücreye dayanıklılık ve biçim verir, en dıştadır.", ("?", "Hücre duvarı"), V, B], ["Su ve atık maddeleri depolar.", ("?", "Koful"), ("?", "✓ (büyük)"), ("?", "✓ (küçük)")], ["Hücre bölünürken görev alır.", ("?", "Sentrozom"), B, V]])),
  ],[
-  dict(t="gorev", no=3, tur="Defteri düzelt", k="Derya’nın üç notunda da yanlış var. Notların doğrusunu yazıp hücre çizimlerinden bir kanıt gösteriniz.",
-       tablo=dict(yuk=36, gen=["56mm", "", ""], bas=["Derya’nın notu", "Doğrusu", "Hücredeki kanıt"], satir=[
+  dict(t="gorev", no=3, tur="Defteri düzelt", k="Leyla’nın üç notunda da yanlış var. Notların doğrusunu yazıp hücre çizimlerinden bir kanıt gösteriniz.",
+       tablo=dict(yuk=36, gen=["56mm", "", ""], bas=["Leyla’nın notu", "Doğrusu", "Hücredeki kanıt"], satir=[
         ["“Şakayık yerinden ayrılmıyor ve çiçeğe benziyor. Demek ki bitkidir.”", ("?", "Deniz şakayığı bir hayvandır."), ("?", "Hücresinde hücre duvarı ve kloroplast yok, sentrozom var.")],
         ["“Deniz çayırı bitki olduğu için hücresinde hücre zarı değil, hücre duvarı var.”", ("?", "Bitki hücresinde ikisi de vardır."), ("?", "K çiziminde duvarın hemen içinde zar görülüyor.")],
         ["“Bitki besinini kendi üretir. Mitokondriye ihtiyacı yoktur.”", ("?", "Bitki hücresinde de mitokondri vardır; hücrenin enerjiye ihtiyacı sürer."), ("?", "K ve L çizimlerinin ikisinde de mitokondri var.")]])),
-  dict(t="gorev", no=4, tur="Levhayı hazırla", k="Derya fotoğraflarını sergileyecek. Şakayığın levhası için tamamlanmış hücresini çiziniz ve altına “Bu bir hayvandır, çünkü …” diye başlayan cümleyi yazınız.", kutu=88, kutu_gizle=1,
+  dict(t="gorev", no=4, tur="Levhayı hazırla", k="Leyla fotoğraflarını sergileyecek. Şakayığın levhası için tamamlanmış hücresini çiziniz ve altına “Bu bir hayvandır, çünkü …” diye başlayan cümleyi yazınız.", kutu=88, kutu_gizle=1,
        cev="Çizimde hücre zarı, sitoplazma, çekirdek, mitokondri, küçük kofullar ve sentrozom bulunur; hücre duvarı ve kloroplast bulunmaz. Örnek cümle: Bu bir hayvandır, çünkü hücresinde hücre duvarı ve kloroplast yoktur, sentrozom vardır."),
  ]],
  istem={"FB.5.3.1_E3_G1": "Underwater Mediterranean sea floor in clear blue light. LEFT half: a meadow of seagrass, many long flat ribbon-like bright green leaves growing up from sand and bending gently to the right. RIGHT half: one large sea anemone attached to a grey rock, thick short column and about twenty soft pink-purple tentacles spread in a circle so that it looks very much like a flower; a tiny fish is caught between two of its tentacles. In the middle background one scuba diver with a camera looks at the anemone." + SON},
@@ -39,5 +39,5 @@ E = dict(
   ("Destek", "1. görev için dört eksik yapının adını karışık sırayla tahtaya yazınız."),
   ("Zenginleştirme", "Sinekkapan bitkisi böcek yakalar. “Öyleyse hayvandır.” diyen birine hangi hücre yapılarını göstereceklerini çizsinler."),
   ("Bilgi notu", "Deniz çayırı yosun değil, çiçek açan bir bitkidir. Deniz şakayığı denizanası ve mercanın akrabası bir hayvandır. Bazı şakayıkların içinde çok küçük yosunlar yaşar; yeşil renk şakayığın kendi kloroplastından gelmez. Bazı çiçeksiz bitkilerin hücrelerinde sentrozom görülebilir; bu ayrıntı kapsam dışıdır."),
-  ("Dayanak", "Program FB.5.3.1. Derya’nın dalışı ve hücre çizimleri kurgudur; canlıların bilgisi gerçektir."),
+  ("Dayanak", "Program FB.5.3.1. Leyla’nın dalışı ve hücre çizimleri kurgudur; canlıların bilgisi gerçektir."),
  ])

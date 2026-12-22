@@ -6,7 +6,7 @@ E = dict(
  kazanim="Günlük hayatta ulaşılabilecek malzemeleri asit-baz ayracı olarak kullanır.",
  amac="Üç bitkinin suyunu ayraç olarak deneyip en kullanışlısıyla bilinmeyen sıvıları tanımak ve bir tarifi düzeltmek.",
  sayfalar=[[
-  dict(t="uyaran", gorsel="F.8.4.4.3_E4_G1", en=80, metin="<p>Fırıncı Derya, yaban mersinli kek yapıyor. Bir gün tarife yanlışlıkla iki katı karbonat koyuyor. Kekin dilimini kestiğinde mor meyvelerin çevresinin yeşile döndüğünü görüyor. Meyveler tazedir, küf yoktur.</p><p>Meyvenin rengini ne değiştirdi? Mutfaktaki başka hangi bitkiler böyle davranır? Deneyerek bulacaksınız.</p>"),
+  dict(t="uyaran", gorsel="F.8.4.4.3_E4_G1", en=80, metin="<p>Fırıncı Rukiye, yaban mersinli kek yapıyor. Bir gün tarife yanlışlıkla iki katı karbonat koyuyor. Kekin dilimini kestiğinde mor meyvelerin çevresinin yeşile döndüğünü görüyor. Meyveler tazedir, küf yoktur.</p><p>Meyvenin rengini ne değiştirdi? Mutfaktaki başka hangi bitkiler böyle davranır? Deneyerek bulacaksınız.</p>"),
   dict(t="iki", b=[
    dict(t="guv", m=["Koruyucu gözlük takınız. Sıvıları tatmayınız, X, Y, Z sıvılarını koklamayınız.", "Sıcak su, bıçak ve rende kullanılmaz; bitki suları hazır verilir.", "Zerdeçal ve meyve suyu giysiyi boyar, önlük giyiniz. Göze sıçrarsa bol suyla yıkayınız."]),
    dict(t="mal", m=["Onar mL kırmızı lahana suyu, yaban mersini suyu, zerdeçallı su", "Beşer mL sirke, arı su, karbonatlı su", "Beşer mL X, Y ve Z sıvısı", "1 büyük, düz beyaz tabak, 9 damlalık, kürdan, boya kalemleri"])]),
@@ -37,7 +37,7 @@ E = dict(
        cev="Zerdeçal hem asitte hem nötr sıvıda sarı kalır. Sarı renk yalnız sıvının baz olmadığını gösterir. Z’nin asit olup olmadığını anlamak için lahana suyu gibi asitte renk değiştiren bir ayraç gerekir."),
   dict(t="gorev", no=7, tur="Hata kaynağını bul", k="Bir grubun arı suyu, lahana suyuyla mor yerine pembe olmuş. Bunun iki olası nedenini yazınız.", satir=2,
        cev="Sirkenin damlalığı ya da kürdanı arı suda da kullanılmıştır. Yan sütundaki sirke tabakta yayılıp arı suya karışmış olabilir. Tabak ya da kap iyi yıkanmamış da olabilir."),
-  dict(t="gorev", no=8, tur="Tarifi düzelt", k="Derya Hanım’a kısa bir not yazınız. Notta meyvelerin neden yeşerdiğini ve sonraki kekte ne yapması gerektiğini belirtiniz.", satir=4,
+  dict(t="gorev", no=8, tur="Tarifi düzelt", k="Rukiye Hanım’a kısa bir not yazınız. Notta meyvelerin neden yeşerdiğini ve sonraki kekte ne yapması gerektiğini belirtiniz.", satir=4,
        cev="Örnek: Yaban mersininin suyu doğal bir ayraçtır. Karbonat bazdır; hamurda fazla kalınca meyvenin mor boyası yeşile, maviye döndü. Kek küflü değil. Karbonatı tarifteki kadar koyup iyice karıştırınız. Hamura yoğurt ya da limon suyu eklerseniz bazın fazlası azalır, meyveler mor kalır."),
   dict(t="rubrik", m=[["Plan", "Hipotez ya da değişken yok", "Değişkenlerin bir kısmı doğru", "Hipotez ve bütün değişkenler doğru"], ["Uygulama ve kayıt", "Sıvılar karışmış, kayıt eksik", "Kayıt var, bazı renkler eksik", "Bütün renkler boyanmış ve adlandırılmış"], ["Ayraç kullanma", "Bir sıvı doğru tanınmış", "İki sıvı doğru, kanıt eksik", "Üç sıvı da kanıtıyla doğru"], ["Günlük yaşama aktarma", "Öneri var, gerekçe yok", "Nedeni ya da çözümü eksik", "Neden ve çözüm asit-bazla açıklanmış"]]),
  ]],

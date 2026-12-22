@@ -8,7 +8,7 @@ E = dict(
  kazanim="İklim ve hava olayları arasındaki farkı açıklar.",
  amac="Bir film ekibinin notlarından hava olayları ile iklim arasındaki farkı kendimiz bulmak.",
  sayfalar=[[
-  dict(t="uyaran", gorsel="F.8.1.2.1_E2_G1", en=74, metin="<p>Yapımcı Derya, gelecek yıl çekilecek bir filmin finali için diz boyu kar arıyor. Çekim yerini bir yıl önceden seçmek, çekim gününü ise son anda belirlemek zorunda. Yardımcısı ona altı not getirdi, ama notlar aynı türden bilgi vermiyor.</p>"),
+  dict(t="uyaran", gorsel="F.8.1.2.1_E2_G1", en=74, metin="<p>Yapımcı Berna, gelecek yıl çekilecek bir filmin finali için diz boyu kar arıyor. Çekim yerini bir yıl önceden seçmek, çekim gününü ise son anda belirlemek zorunda. Yardımcısı ona altı not getirdi, ama notlar aynı türden bilgi vermiyor.</p>"),
   dict(t="kart", k=3, m=[
    ("1. not", [("Kars, 12 Şubat gecesi", "Sıcaklık −21 °C’ye düştü, sabaha karşı kar yağdı.")]),
    ("2. not", [("Kars ve çevresi, 1991–2020", "Şubatta sıcaklık ortalama −8 °C dolayındadır, kar yerde uzun süre kalır.")]),
