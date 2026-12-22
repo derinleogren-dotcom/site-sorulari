@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Videonun anlatıcısı, parkta top oynayan Can'ın ağaçta korkudan aşağı inemeyen bir kedi görünce itfaiyeyi aradığını anlatıyor. Can'ın köpeği Karabaş da bu sırada durmadan havlıyor.",
+   "kok": "Köy meydanında masal dinleyen çocuklara, anlatıcının ilk cümleleri yazılı olarak verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Öykünün kişi ve varlık kadrosunu ve mekânını yazınız.",
-     "beklenen": "Can, kedi, itfaiyeci, köpek Karabaş · Mekân: park",
-     "puan": 6
+     "kok": "<b>Bu bölümdeki kişi ya da varlıkları, mekânı ve zamanı yazınız.</b>",
+     "beklenen": "Kişi/varlıklar: Kör Dede ve keçisi Boncuk. Mekân: taş köprünün üstü (köyün girişi). Zaman: hasat bitince, bir güz akşamı. Kısmi puan: Her doğru unsur 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kişi/varlıklar: Kör Dede ve keçisi Boncuk. Mekân: taş köprünün üstü (köyün girişi). Zaman: hasat bitince, bir güz akşamı.",
+      "kismi": "Her doğru unsur 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Öyküdeki sorunu ve çözümünü yazınız.",
-     "beklenen": "Sorun: kedi ağaçta mahsur kaldı · Çözüm: Can itfaiyeyi aradı, itfaiyeci merdivenle kediyi kurtardı.",
-     "puan": 6
+     "kok": "<b>Köprünün dar olmasının olayı nasıl etkilediğini açıklayınız.</b>",
+     "beklenen": "Köprü dar olduğu için iki taraf aynı anda geçemez; araba ile dede karşı karşıya kalır ve birinin yol vermesi gerekir. Olayı bu durum başlatır. Kısmi puan: “Köprü dar olduğu için geçememişler.” deyip olaya bağlamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Köprü dar olduğu için iki taraf aynı anda geçemez; araba ile dede karşı karşıya kalır ve birinin yol vermesi gerekir. Olayı bu durum başlatır.",
+      "kismi": "“Köprü dar olduğu için geçememişler.” deyip olaya bağlamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Can, kedi, itfaiyeci, köpek Karabaş · Mekân: park; b) Sorun: kedi ağaçta mahsur kaldı · Çözüm: Can itfaiyeyi aradı, itfaiyeci merdivenle kediyi kurtardı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da kadro 3, mekân 3; b'de sorun 3, çözüm 3 puan.",
-    "sifir": "Unsurlar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Televizyonda park: ağaçta mahsur kedi; Can ağacı gösteriyor; itfaiyeci merdivenle gelmiş; köpek yanında.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_D11_OYSS_01",
    "ogrenme_ciktisi": "T.D.5.11. Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlenen/izlenen öyküde hikâye unsurları",
    "no": 1,
-   "gorsel": "gorseller/T5_D11_V02.png"
+   "gorsel": "gorseller/T5_D11_OYSS_01_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "5-F sınıfındaki öğrenciler dinledikleri bir öykünün özetini yazmıştır. Öğretmen, her özette eksik bırakılan unsuru grafikte göstermiştir.",
+   "kok": "Bir masal anlatıcısı, anlattığı masalda üç mekân kullanmıştır. Her mekânda geçen süreyi grafikte göstermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre en çok ve en az eksik bırakılan unsuru sayılarıyla yazınız.",
-     "beklenen": "En çok: zaman (9) · En az: kişiler (2).",
-     "puan": 6
+     "kok": "<b>Masalın en uzun süren bölümünün geçtiği mekânı ve süresini yazınız.</b>",
+     "beklenen": "Yeraltı şehri, 12 dakika. Kısmi puan: Yalnız mekânı ya da yalnız süreyi yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yeraltı şehri, 12 dakika.",
+      "kismi": "Yalnız mekânı ya da yalnız süreyi yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Özetinde zamanı eksik bırakan bir arkadaşınıza, öyküyü dinlerken zamanı nasıl bulabileceğine dair bir öneri yazınız.",
-     "beklenen": "Örnek: \"Ne zaman?\" sorusunu sorarak mevsim, gün, saat bildiren sözcüklere (sabah, kış, geçen yıl) dikkat etmesi.",
-     "puan": 6
+     "kok": "<b>Kahramanın kaybolan yüzüğü araması bu mekânlardan hangisinde geçiyor olabilir? Süreyi ve mekânın özelliğini kullanarak açıklayınız.</b>",
+     "beklenen": "Yeraltı şehri. En çok zaman burada geçmektedir; dar ve karanlık geçitler aramayı uzatır ve zorlaştırır. (Başka bir mekânı süre ve özellikle tutarlı biçimde açıklayan cevap da kabul edilir.) Kısmi puan: Mekânı seçip yalnız süreyi ya da yalnız özelliği kullanan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yeraltı şehri. En çok zaman burada geçmektedir; dar ve karanlık geçitler aramayı uzatır ve zorlaştırır. (Başka bir mekânı süre ve özellikle tutarlı biçimde açıklayan cevap da kabul edilir.)",
+      "kismi": "Mekânı seçip yalnız süreyi ya da yalnız özelliği kullanan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: zaman (9) · En az: kişiler (2).; b) Örnek: \"Ne zaman?\" sorusunu sorarak mevsim, gün, saat bildiren sözcüklere (sabah, kış, geçen yıl) dikkat etmesi.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her unsur ve sayısı 3 puan; b'de uygulanabilir öneri 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Yatay sütun grafik: 5-F özetlerde eksik bırakılan unsur; zaman 9, mekân 6, olay 3, kişiler 2.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D11_OYSS_03",
    "ogrenme_ciktisi": "T.D.5.11. Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlenen/izlenen öyküde hikâye unsurları",
    "no": 3,
-   "gorsel": "gorseller/T5_D11_OYSS_03.png"
-  },
-  {
-   "tur": "açık uçlu",
-   "zorluk": "zor",
-   "uyaran": "resim",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Zeynep'in bir gününü anlatan öyküden iki sahne aşağıdadır; iki sahne de aynı sokakta geçmektedir.",
-   "parts": [
-    {
-     "label": "a",
-     "kok": "İki sahnede değişen ve değişmeyen hikâye unsurlarını yazınız.",
-     "beklenen": "Değişen: zaman (sabah → akşam) · Değişmeyen: mekân (park/sokak), kişi (Zeynep)",
-     "puan": 5
-    },
-    {
-     "label": "b",
-     "kok": "İki sahne arasında Zeynep'in yaşamış olabileceği bir olayı tahmin ederek yazınız.",
-     "beklenen": "Örnek: Okula gitti, derslere katıldı, akşam eve döndü.",
-     "puan": 6
-    }
-   ],
-   "puan": 11,
-   "beklenen": "a) Değişen: zaman (sabah → akşam) · Değişmeyen: mekân (park/sokak), kişi (Zeynep); b) Örnek: Okula gitti, derslere katıldı, akşam eve döndü.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6 puan.",
-    "sifir": "Unsurlar belirlenememiş."
-   },
-   "surum": 1,
-   "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel aynı yer: 1 sabah güneş, Zeynep sırt çantasıyla yürüyor; 2 akşam gün batımı, sokak lambası yanık.",
-    "durum": "cizildi",
-    "cizen": "vektorkit"
-   },
-   "kod": "T5_D11_OYSS_04",
-   "ogrenme_ciktisi": "T.D.5.11. Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme",
-   "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlenen/izlenen öyküde hikâye unsurları",
-   "no": 4,
-   "gorsel": "gorseller/T5_D11_V06.png"
+   "gorsel": "gorseller/T5_D11_OYSS_03_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +146,68 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dinlediğiniz ya da izlediğiniz bir öyküyü, masalı veya çizgi filmi düşününüz. Bu öykünün hikâye unsurlarını tanıtan, en az 8 cümlelik bir yazı yazınız. Yazınızda kişi ve varlık kadrosunu, mekânı, zamanı ve olayı ayrı ayrı belirtiniz. Olayı giriş, gelişme ve sonuç bölümleriyle anlatınız; öyküdeki sorunu ve nasıl çözüldüğünü yazınız. Yazınıza bir başlık koyunuz.",
+   "kok": "Radyoda dinlediği bir öykünün olaylarını sıralayan Cemre, sıralamada bir yanlış yapmıştır.",
+   "parts": [
+    {
+     "label": "a",
+     "kok": "<b>Yeri yanlış olan olayı bulup nedenini açıklayınız.</b>",
+     "beklenen": "“Balıkçı teknesini tamir etti.” olayı. Tekne fırtınada delinmiştir; delinmeden önce tamir edilemez. Bu olay, balıkçının adaya sığınmasından sonra gelmelidir. Kısmi puan: Yanlış yerdeki olayı bulup nedenini yazmayan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "“Balıkçı teknesini tamir etti.” olayı. Tekne fırtınada delinmiştir; delinmeden önce tamir edilemez. Bu olay, balıkçının adaya sığınmasından sonra gelmelidir.",
+      "kismi": "Yanlış yerdeki olayı bulup nedenini yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "<b>Öykünün zamanı dingin bir yaz gününe alınsaydı olay örgüsünün nasıl değişeceğini iki cümleyle yazınız.</b>",
+     "beklenen": "Örnek: “Fırtına çıkmadığı için tekne delinmez, balıkçı adaya sığınmazdı. Balığını tutup akşam evine dönerdi.” Zamandaki değişikliğin olaya etkisi gösterilmelidir. Kısmi puan: Yalnız “Fırtına olmazdı.” yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Fırtına çıkmadığı için tekne delinmez, balıkçı adaya sığınmazdı. Balığını tutup akşam evine dönerdi.” Zamandaki değişikliğin olaya etkisi gösterilmelidir.",
+      "kismi": "Yalnız “Fırtına olmazdı.” yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    }
+   ],
+   "puan": 11,
+   "surum": 2,
+   "cizim": {
+    "tur": "akis",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   },
+   "kod": "T5_D11_OYSS_04",
+   "ogrenme_ciktisi": "T.D.5.11. Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme",
+   "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlenen/izlenen öyküde hikâye unsurları",
+   "no": 4,
+   "gorsel": "gorseller/T5_D11_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
+  },
+  {
+   "tur": "açık uçlu",
+   "zorluk": "zor",
+   "uyaran": "metin",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Bir büyüğünüzden dinlediğiniz ya da kendinizin kurguladığı bir olayı düşününüz. Olayın kahramanlarından biri bir hayvan olsun.\n\n<b>Bu olayı en az 10 cümlelik bir öyküye dönüştürünüz. Öykünüzde kişileri, mekânı ve zamanı belirtiniz; mekânın ya da zamanın olayı değiştirdiği bir bölüm yazınız.</b> Öykünüzün altına bu etkiyi bir cümleyle açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dinlediği/izlediği bir öykünün kişilerini, mekânını, zamanını ayrı ayrı belirten; olayı giriş, gelişme ve sonuç bölümleriyle, sorun ve çözümüyle anlatan, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Biri hayvan olan kahramanlar; ayrıntılarla sezdirilen ya da söylenen mekân ve zaman; başlangıcı, gelişmesi ve sonucu birbirine bağlı en az 10 cümle; mekân ya da zamanın olayı değiştirdiği bir bölüm (ör. sis yüzünden yolun kaybedilmesi) ve bunu açıklayan cümle. Puanlama: kişiler, mekân ve zaman 15; olay örgüsü 14; unsurlar arası etki ve açıklaması 14; yazım ve noktalama 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; kişi kadrosu 6; mekân 6; zaman 6; giriş-gelişme-sonuç 12; sorun ve çözüm 12; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Kişi, mekân ve zamandan her biri 5 puandır. Etki öyküde var ama açıklama cümlesi yazılmamışsa o ölçütten 9 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_D11_OYSS_05",
    "ogrenme_ciktisi": "T.D.5.11. Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlenen/izlenen öyküde hikâye unsurları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

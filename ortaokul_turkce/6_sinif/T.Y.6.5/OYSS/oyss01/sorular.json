@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, sınıfın mesaj grubunda kitap fuarı gezisini duyurmuş; duyurunun altına üç yanıt gelmiştir.",
+   "kok": "Bir halk oyunları topluluğu, gösteri gününü değiştirmiş ve üyelerine mesaj göndermiştir. Mesaja iki yanıt gelmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Üç yanıtı uygun ve uygun değil olarak sınıflandırıp nedenlerini yazınız.",
-     "beklenen": "1 uygun: teşekkür eder, duyuruyu aldığını açıkça bildirir · 2 uygun değil: yalnız emoji, ne anlaşıldığı belli değil · 3 uygun değil: belirsiz soru işaretleri",
-     "puan": 6
+     "kok": "<b>Hangi yanıtın Selma Hoca'ya yeterli bilgi vermediğini nedeniyle yazınız.</b>",
+     "beklenen": "Barlas'ın yanıtı yeterli değildir. “Bakarız.” sözünden cumartesi gelip gelemeyeceği anlaşılmaz; kıyafet bedeni de yazılmamıştır. Kısmi puan: Yalnız Barlas'ın adını yazan 2 puan, nedenlerden birini ekleyen 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Barlas'ın yanıtı yeterli değildir. “Bakarız.” sözünden cumartesi gelip gelemeyeceği anlaşılmaz; kıyafet bedeni de yazılmamıştır.",
+      "kismi": "Yalnız Barlas'ın adını yazan 2 puan, nedenlerden birini ekleyen 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Duyuruya kendi adınıza uygun bir yanıt yazınız.",
-     "beklenen": "Örnek: Teşekkürler öğretmenim, izin belgemi perşembe günü getireceğim.",
-     "puan": 6
+     "kok": "<b>Bu mesaja kendi adınıza, istenen iki bilgiyi veren bir yanıt yazınız.</b>",
+     "beklenen": "Örnek: “Selma Hocam, cumartesi geleceğim. Kıyafet bedenim 38. Teşekkür ederim.” Gelemeyeceğini nazikçe bildiren ve bedenini yazan yanıtlar da kabul edilir. Kısmi puan: Katılma durumu 2, beden bilgisi 2, uygun hitap ya da nazik anlatım 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Selma Hocam, cumartesi geleceğim. Kıyafet bedenim 38. Teşekkür ederim.” Gelemeyeceğini nazikçe bildiren ve bedenini yazan yanıtlar da kabul edilir.",
+      "kismi": "Katılma durumu 2, beden bilgisi 2, uygun hitap ya da nazik anlatım 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 uygun: teşekkür eder, duyuruyu aldığını açıkça bildirir · 2 uygun değil: yalnız emoji, ne anlaşıldığı belli değil · 3 uygun değil: belirsiz soru işaretleri; b) Örnek: Teşekkürler öğretmenim, izin belgemi perşembe günü getireceğim.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her yanıt 2; b 6 puan.",
-    "sifir": "Yanıtlar değerlendirilememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Mesaj grubu ekranı: öğretmen duyurusu (pazartesi kitap fuarı, izin belgeleri cumaya kadar); yanıtlar: 1 Ece: Teşekkürler öğretmenim, belgemi perşembe getireceğim. 2 Batu: gülen yüzler. 3 Sude: ??",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y5_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.5. Yazılı etkileşiminde uygun tepki verebilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazılı etkileşimde uygun tepki",
    "no": 1,
-   "gorsel": "gorseller/T6_Y5_OYSS_01.png"
+   "gorsel": "gorseller/T6_Y5_OYSS_01_v2.png",
+   "gorsel_islev": "Soruların dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul blogunda yayımlanan \"Kapadokya Gezimiz\" yazısına dört yorum gelmiştir.",
+   "kok": "Bir müze, ziyaretçilerin yorumlarını sayfasında yayımlamış ve yanıtlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dört yorumdan uygun olmayanları ve nedenlerini yazınız.",
-     "beklenen": "1: tamamen büyük harfle yazılmış, kırıcı (bağırma etkisi) · 3: yazının konusuyla ilgisiz",
-     "puan": 6
+     "kok": "<b>Müzenin yanıtının, ziyaretçinin yakındığı iki konudan hangisini karşılamadığını belirleyiniz.</b>",
+     "beklenen": "Bilgi kartlarının küçük yazılması karşılanmamıştır. Müze yalnız sıcaklık konusunda bilgi vermiştir. Kısmi puan: Karşılanan konuyu (sıcaklık) doğru bulup karşılanmayanı yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bilgi kartlarının küçük yazılması karşılanmamıştır. Müze yalnız sıcaklık konusunda bilgi vermiştir.",
+      "kismi": "Karşılanan konuyu (sıcaklık) doğru bulup karşılanmayanı yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yazıya katkı sağlayan, kibar bir yorum yazınız.",
-     "beklenen": "Konuyla ilgili, kibar, katkı sunan bir yorum",
-     "puan": 6
+     "kok": "<b>Müzenin yanıtına bu eksiği giderecek bir cümle ekleyiniz.</b>",
+     "beklenen": "Örnek: “Bilgi kartlarını da gelecek ay daha büyük yazıyla yeniden hazırlayacağız.” Büyüteç, sesli anlatım gibi çözüm sunan nazik cümleler de kabul edilir. Kısmi puan: Kartlardan söz edip çözüm yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Bilgi kartlarını da gelecek ay daha büyük yazıyla yeniden hazırlayacağız.” Büyüteç, sesli anlatım gibi çözüm sunan nazik cümleler de kabul edilir.",
+      "kismi": "Kartlardan söz edip çözüm yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: tamamen büyük harfle yazılmış, kırıcı (bağırma etkisi) · 3: yazının konusuyla ilgisiz; b) Konuyla ilgili, kibar, katkı sunan bir yorum",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her yorum ve nedeni 3; b 6 puan.",
-    "sifir": "Uygunsuz yorumlar bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Blog yorumları: 1 ÇOK SIKICI BİR YAZI!!! (büyük harf); 2 peribacalarının oluşumunu anlatmanız güzel, balon fotoğrafı ekler misiniz; 3 yarınki matematik sınavı kaçta; 4 yeraltı şehri beni çok şaşırtmıştı.",
+    "tur": "yorum",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y5_OYSS_02",
    "ogrenme_ciktisi": "T.Y.6.5. Yazılı etkileşiminde uygun tepki verebilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazılı etkileşimde uygun tepki",
    "no": 2,
-   "gorsel": "gorseller/T6_Y5_OYSS_02.png"
+   "gorsel": "gorseller/T6_Y5_OYSS_02_v2.png",
+   "gorsel_islev": "Soruların dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir sınıf, mesaj grubunda bir hafta boyunca yazılan 50 mesajı türlerine göre saymıştır.",
+   "kok": "Bir fırın, siparişle ilgili 40 mesaja verdiği yanıtları süresine göre gruplamış, her gruptaki memnun müşteri sayısını grafikte göstermiştir. Her grupta 10 mesaj vardır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kırıcı ifade ve yalnız emoji içeren mesajların toplam içindeki yüzdesini yazınız.",
-     "beklenen": "Kırıcı %8 (4/50) · yalnız emoji %12 (6/50)",
-     "puan": 6
+     "kok": "<b>Yanıt süresi uzadıkça memnun müşteri sayısının nasıl değiştiğini grafikteki iki veriyle açıklayınız.</b>",
+     "beklenen": "Süre uzadıkça memnun müşteri azalmıştır. Örneğin 10 dakika içinde yanıt alanlarda 9 kişi memnunken ertesi gün yanıt alanlarda 2 kişi memnundur. Kısmi puan: Yalnız “azalmıştır” yazan 3 puan, tek veri ekleyen 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Süre uzadıkça memnun müşteri azalmıştır. Örneğin 10 dakika içinde yanıt alanlarda 9 kişi memnunken ertesi gün yanıt alanlarda 2 kişi memnundur.",
+      "kismi": "Yalnız “azalmıştır” yazan 3 puan, tek veri ekleyen 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grup için iki yazılı etkileşim kuralı yazınız.",
-     "beklenen": "Örnek: Kırıcı ifade kullanmamak · yalnız emoji yerine açık ve anlaşılır cümlelerle yanıt vermek",
-     "puan": 6
+     "kok": "<b>Bir siparişi hemen yanıtlayamayacak olan fırıncının müşteriye yazabileceği kısa bir mesaj yazınız.</b>",
+     "beklenen": "Örnek: “Mesajınızı aldık, teşekkür ederiz. Şu an fırındayız; bir saat içinde size bilgi vereceğiz.” Mesajın alındığını ve ne zaman yanıtlanacağını bildiren nazik mesajlar kabul edilir. Kısmi puan: Mesajın alındığını bildirmek 3, yanıt zamanını yazmak 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Mesajınızı aldık, teşekkür ederiz. Şu an fırındayız; bir saat içinde size bilgi vereceğiz.” Mesajın alındığını ve ne zaman yanıtlanacağını bildiren nazik mesajlar kabul edilir.",
+      "kismi": "Mesajın alındığını bildirmek 3, yanıt zamanını yazmak 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kırıcı %8 (4/50) · yalnız emoji %12 (6/50); b) Örnek: Kırıcı ifade kullanmamak · yalnız emoji yerine açık ve anlaşılır cümlelerle yanıt vermek",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her yüzde 3; b'de her kural 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik, 50 mesaj: bilgi paylaşımı 18, teşekkür/tebrik 12, soru 10, yalnız emoji 6, kırıcı ifade 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y5_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.5. Yazılı etkileşiminde uygun tepki verebilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazılı etkileşimde uygun tepki",
    "no": 3,
-   "gorsel": "gorseller/T6_Y5_OYSS_03.png"
+   "gorsel": "gorseller/T6_Y5_OYSS_03_v2.png",
+   "gorsel_islev": "Soruların dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Askerde görev yapan ya da başka bir şehirde yaşayan bir yakınınızdan size bir mektup geldiğini düşününüz. Mektupta size okulunuzu, son okuduğunuz kitabı ve 29 Ekim'i nasıl kutladığınızı sormuştur. Bu mektuba yanıt yazınız. Yanıtınızda uygun bir hitap ve kapanış kullanınız, üç soruyu ayrı paragraflarda yanıtlayınız ve yakınınıza duygularınızı ileten bir cümleyle bitiriniz. Yanıtınız en az 8 cümle olsun.",
+   "kok": "Yaşlı bir okur, okul derginizde çıkan bir yazıyı beğenmiş ve size mektup yazmıştır. Mektubunda şunları sormaktadır: “Yazmaya nasıl başladın? Yazarken en çok neyde zorlanıyorsun? Bana hangi kitabı önerirsin, neden?” <b>Bu mektuba en az sekiz cümlelik bir yanıt yazınız. Uygun bir hitapla başlayınız, üç soruyu da yanıtlayınız ve mektubunuzu iyi bir dilekle bitiriniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Hitap ve kapanışı olan, üç soruyu ayrı paragraflarda yanıtlayan, nazik dilli, en az 8 cümlelik yanıt mektubu.",
+   "beklenen": "Yaşlı bir okura uygun, saygılı bir hitap; yazmaya başlama, zorlanılan yön ve kitap önerisi (nedeniyle) sorularının her birine açık yanıt; ilgisi için teşekkür ve iyi dilek; tutarlı, saygılı anlatım. Puanlama: hitap ve kapanış 8, üç sorunun yanıtı 30 (her biri 10), alıcıya uygun anlatım 8, yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Hitap ve kapanış 6; üç sorunun her biri ayrı paragrafta yanıtlanması (her biri 9) 27; duygu ileten kapanış 5; nazik ve uygun dil 4; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Mektup yazılmamış."
+    "tam": "Ölçütlerin tamamı karşılanmıştır: 53 puan.",
+    "kismi": "Yanıtlanmayan her soru için 10 puan düşülür; kitap önerilip nedeni yazılmamışsa o sorudan 6 puan verilir. Yalnız hitap ya da yalnız kapanış varsa 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_Y5_OYSS_05",
    "ogrenme_ciktisi": "T.Y.6.5. Yazılı etkileşiminde uygun tepki verebilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazılı etkileşimde uygun tepki",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

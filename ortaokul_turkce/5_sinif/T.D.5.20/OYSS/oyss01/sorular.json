@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "tablo",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Selim, bir söyleşiyi dinledikten sonra öz değerlendirme formunu doldurmuştur.",
+   "kok": "Müze gezisinde rehberi dinleyen Cihan, akşam öz değerlendirme kartını doldurmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Forma göre Selim'in güçlü yönlerini ve en çok geliştirmesi gereken yönü yazınız.",
-     "beklenen": "Güçlü: konuşmacıya dönüp göz teması kurma, sonuna kadar dinleme · Geliştirmeli: anlamadığını sorma",
-     "puan": 6
+     "kok": "<b>Karta göre Cihan’ın bir güçlü, bir gelişmeye açık yönünü yazınız.</b>",
+     "beklenen": "Güçlü yön: rehbere yakın durması ya da merak ettiğini sorması. Gelişmeye açık yön: Rehber konuşurken fotoğraf çekmesi, bu yüzden testinin öyküsünü kaçırması. Kısmi puan: Yönlerden yalnız birini doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Güçlü yön: rehbere yakın durması ya da merak ettiğini sorması. Gelişmeye açık yön: Rehber konuşurken fotoğraf çekmesi, bu yüzden testinin öyküsünü kaçırması.",
+      "kismi": "Yönlerden yalnız birini doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Selim'in \"Orta\" düzeyde kalan yönü için bir tedbir yazınız.",
-     "beklenen": "Not alma: dinlerken anahtar kelimeleri kısa maddeler hâlinde yazmak, her dinlemede en az üç madde not almak.",
-     "puan": 6
+     "kok": "<b>Cihan’ın gelişmeye açık yönü için, bir sonraki gezide uygulayabileceği bir tedbir yazınız ve nedenini açıklayınız.</b>",
+     "beklenen": "Örnek: Fotoğrafları rehberin anlatımı bitince çekmek; böylece dikkati bölünmez. (Fotoğrafı bir arkadaşa bırakmak gibi nedene yönelik tedbirler de kabul edilir.) Kısmi puan: Tedbiri yazıp nedenini açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Fotoğrafları rehberin anlatımı bitince çekmek; böylece dikkati bölünmez. (Fotoğrafı bir arkadaşa bırakmak gibi nedene yönelik tedbirler de kabul edilir.)",
+      "kismi": "Tedbiri yazıp nedenini açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Güçlü: konuşmacıya dönüp göz teması kurma, sonuna kadar dinleme · Geliştirmeli: anlamadığını sorma; b) Not alma: dinlerken anahtar kelimeleri kısa maddeler hâlinde yazmak, her dinlemede en az üç madde not almak.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da güçlü yönler 3, gelişmeye açık yön 3 puan; b'de uygun tedbir 6 puan.",
-    "sifir": "Form okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "tablo",
-    "tarif": "Öz değerlendirme formu (Selim): göz teması kurdum İyi; not aldım Orta; anlamadığımı sordum Geliştirmeliyim; sonuna kadar dinledim İyi.",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D20_OYSS_01",
    "ogrenme_ciktisi": "T.D.5.20. Dinleme/izleme sürecini değerlendirebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · dinleme/izleme sürecini değerlendirme",
    "no": 1,
-   "gorsel": "gorseller/T5_D20_OYSS_01.png"
+   "gorsel": "gorseller/T5_D20_OYSS_01_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, altı hafta boyunca dinleme etkinliklerinden sonra 10 soruluk testler çözmüş, sonuçlarını grafikte göstermiştir.",
+   "kok": "Bir gençlik merkezinde Nihal, dört hafta boyunca öykü dinlemiş; her hafta aklında kalan olay sayısını yazmıştır. Üçüncü haftadan başlayarak dinlerken olayları resimle not etmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Defne'nin 1. ve 6. haftadaki doğru sayılarını ve aradaki farkı yazınız.",
-     "beklenen": "1. hafta 3, 6. hafta 9; fark 6",
-     "puan": 6
+     "kok": "<b>Resimle not almanın Nihal’e yarayıp yaramadığını, grafikteki sayılarla açıklayınız.</b>",
+     "beklenen": "Yaramıştır. İlk iki hafta 4 ve 5 olay hatırlarken üçüncü hafta 9, dördüncü hafta 10 olay hatırlamıştır. Kısmi puan: “Yaramıştır.” yazıp sayı göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yaramıştır. İlk iki hafta 4 ve 5 olay hatırlarken üçüncü hafta 9, dördüncü hafta 10 olay hatırlamıştır.",
+      "kismi": "“Yaramıştır.” yazıp sayı göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Doğru sayısındaki en büyük artışın hangi haftalar arasında olduğunu yazıp bunun olası bir nedenini açıklayınız.",
-     "beklenen": "3. ve 4. hafta arası (+3); örnek neden: o hafta not alarak dinlemeye başlamış olabilir.",
-     "puan": 6
+     "kok": "<b>Nihal’in bu güçlü yönünü öyküden başka bir dinlemede nasıl kullanabileceğini bir örnekle yazınız.</b>",
+     "beklenen": "Örnek: Yol tarifi dinlerken yolu küçük bir krokiyle çizebilir. Yemek tarifi, deney anlatımı, belgesel gibi başka dinlemeler ve onlara uygun çizimler kabul edilir. Kısmi puan: Başka bir dinleme adı verip yöntemin nasıl kullanılacağını yazmayan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Yol tarifi dinlerken yolu küçük bir krokiyle çizebilir. Yemek tarifi, deney anlatımı, belgesel gibi başka dinlemeler ve onlara uygun çizimler kabul edilir.",
+      "kismi": "Başka bir dinleme adı verip yöntemin nasıl kullanılacağını yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1. hafta 3, 6. hafta 9; fark 6; b) 3. ve 4. hafta arası (+3); örnek neden: o hafta not alarak dinlemeye başlamış olabilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her değer 2, fark 2 puan; b'de haftalar 3, uygun neden 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çizgi grafik: Defne'nin haftalara göre doğru sayısı (10 soru): 3, 4, 4, 7, 8, 9.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D20_OYSS_03",
    "ogrenme_ciktisi": "T.D.5.20. Dinleme/izleme sürecini değerlendirebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · dinleme/izleme sürecini değerlendirme",
    "no": 3,
-   "gorsel": "gorseller/T5_D20_OYSS_03.png"
-  },
-  {
-   "tur": "açık uçlu",
-   "zorluk": "zor",
-   "uyaran": "resim",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Kerem, dinleme hedeflerini ve ulaşma durumlarını sınıf panosundaki kartlara yazmıştır.",
-   "parts": [
-    {
-     "label": "a",
-     "kok": "Kerem'in ulaştığı ve henüz ulaşamadığı hedefleri yazınız.",
-     "beklenen": "Ulaştığı: dikkatle dinlemek, sonuna kadar dinlemek · Ulaşamadığı: dinlerken not almak",
-     "puan": 5
-    },
-    {
-     "label": "b",
-     "kok": "Kerem'in ulaşamadığı hedef için bir hafta içinde yapabileceği iki çalışmayı yazınız.",
-     "beklenen": "Her dinlemede en az üç anahtar kelime yazmak; dinledikten sonra notlarıyla kısa özet çıkarmak; not defterini hep yanında bulundurmak (uygun herhangi ikisi)",
-     "puan": 6
-    }
-   ],
-   "puan": 11,
-   "beklenen": "a) Ulaştığı: dikkatle dinlemek, sonuna kadar dinlemek · Ulaşamadığı: dinlerken not almak; b) Her dinlemede en az üç anahtar kelime yazmak; dinledikten sonra notlarıyla kısa özet çıkarmak; not defterini hep yanında bulundurmak (uygun herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da hedefler 5 puan; b'de her çalışma 3 puan.",
-    "sifir": "Hedefler ayırt edilememiş."
-   },
-   "surum": 1,
-   "cizim": {
-    "tur": "resim",
-    "tarif": "Üç hedef kartı: 1 Dikkatle dinlemek · ulaştım; 2 Sonuna kadar dinlemek · ulaştım; 3 Dinlerken not almak · henüz ulaşamadım (bu hafta 5 dinlemenin yalnız 1'inde not aldım).",
-    "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
-   },
-   "kod": "T5_D20_OYSS_04",
-   "ogrenme_ciktisi": "T.D.5.20. Dinleme/izleme sürecini değerlendirebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · dinleme/izleme sürecini değerlendirme",
-   "no": 4,
-   "gorsel": "gorseller/T5_D20_OYSS_04.png"
+   "gorsel": "gorseller/T5_D20_OYSS_03_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +146,68 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bu dönem dinlediğiniz ya da izlediğiniz içerikleri (belgesel, radyo programı, öykü, sunum vb.) düşününüz. Dinleme/izleme sürecinizi değerlendiren en az 8 cümlelik bir yazı yazınız. Yazınızda en az iki güçlü yönünüzü ve iki gelişmeye açık yönünüzü örneklerle açıklayınız. Gelişmeye açık her yön için bir tedbir ve izlenebilir bir hedef belirleyiniz; güçlü yönlerinizi sonraki dinlemelerde nasıl sürdüreceğinizi yazınız. Yazınıza bir başlık koyunuz.",
+   "kok": "Taner, köy odasında dinlediği bir destandan sonra kendini değerlendirmiş ve bir karar almıştır.",
+   "parts": [
+    {
+     "label": "a",
+     "kok": "<b>Taner’in kararının yazdığı soruna çözüm getirip getirmediğini gerekçesiyle değerlendiriniz.</b>",
+     "beklenen": "Getirmez. Sorun, kahramanların adını karıştırmasıdır; ön sırada oturmak adları ayırt etmesini sağlamaz, Taner zaten sesi iyi duymaktadır. Kısmi puan: “Getirmez.” deyip gerekçe yazmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Getirmez. Sorun, kahramanların adını karıştırmasıdır; ön sırada oturmak adları ayırt etmesini sağlamaz, Taner zaten sesi iyi duymaktadır.",
+      "kismi": "“Getirmez.” deyip gerekçe yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "<b>Taner’in sorununa uygun yeni bir karar yazınız ve işe yaradığını nasıl anlayacağını belirtiniz.</b>",
+     "beklenen": "Örnek: “Kahramanların adını ve kim olduğunu küçük bir şemayla yazacağım.” Kontrol: Destan bitince adları bakmadan sayabilmesi ya da olayları doğru kişiyle anlatabilmesi. Kısmi puan: Uygun karar 3 puan, kontrol yolu 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kahramanların adını ve kim olduğunu küçük bir şemayla yazacağım.” Kontrol: Destan bitince adları bakmadan sayabilmesi ya da olayları doğru kişiyle anlatabilmesi.",
+      "kismi": "Uygun karar 3 puan, kontrol yolu 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    }
+   ],
+   "puan": 11,
+   "surum": 2,
+   "cizim": {
+    "tur": "defter",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   },
+   "kod": "T5_D20_OYSS_04",
+   "ogrenme_ciktisi": "T.D.5.20. Dinleme/izleme sürecini değerlendirebilme",
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · dinleme/izleme sürecini değerlendirme",
+   "no": 4,
+   "gorsel": "gorseller/T5_D20_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
+  },
+  {
+   "tur": "açık uçlu",
+   "zorluk": "zor",
+   "uyaran": "metin",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Son günlerde dinlediğiniz ya da izlediğiniz bir şeyi seçiniz (masal, maç yayını, belgesel, söyleşi, bir büyüğünüzün anısı).\n\n<b>Dinleme ya da izleme sürecinizi değerlendiren en az 8 cümlelik bir yazı yazınız. Yazınızda iki güçlü yönünüzü, bir gelişmeye açık yönünüzü, bunun nedenini ve alacağınız tedbiri belirtiniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Kendi dinleme/izleme deneyimlerine dayanarak dikkat, not alma, soru sorma gibi ölçütlerde iki güçlü ve iki gelişmeye açık yönünü örneklerle açıklayan; tedbir ve izlenebilir hedef belirleyen, güçlü yönlerini sürdürme planını yazan, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Seçilen dinlemenin tanıtılması; davranışla gösterilen iki güçlü yön (ör. araya girmemek, not almak, canlandırmak); bir gelişmeye açık yön ve onun nedeni; nedene uygun, uygulanabilir bir tedbir. Konuşmacıyı ya da içeriği eleştirmek öz değerlendirme sayılmaz. Puanlama: güçlü yönler 16, gelişmeye açık yön ve nedeni 14, tedbir 13, yazım, noktalama ve bütünlük 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; iki güçlü yön ve örnek 10; iki gelişmeye açık yön ve örnek 10; tedbirler 8; izlenebilir hedefler 8; güçlü yönleri sürdürme 6; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Her güçlü yön 8 puandır. Nedeni belirtilmeyen gelişmeye açık yön 7 puan; nedenle ilgisi olmayan tedbir 5 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_D20_OYSS_05",
    "ogrenme_ciktisi": "T.D.5.20. Dinleme/izleme sürecini değerlendirebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · dinleme/izleme sürecini değerlendirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tabloda, sınıf gezisini anlatan bir hikâyedeki kişiler tanıtılmıştır.",
+   "kok": "Bir öğrenci, “Sahaf” öyküsünden bu bölümü seçmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kişileri \"okulda çalışanlar\" ve \"okulda çalışmayanlar\" olarak iki gruba ayırınız.",
-     "beklenen": "Okulda çalışanlar: Selma Öğretmen · Okulda çalışmayanlar: Nazan Hanım, Remzi Bey, Kuzey, Melek (öğrenciler okulda okur, çalışmaz)",
-     "puan": 6
+     "kok": "<b>Bölümdeki kişi, yer ve eşya unsurlarından ikişer tane yazınız.</b>",
+     "beklenen": "Kişi: Cemil, emekli kaptan, öğrenci (ikisi). Yer: dükkân, pasaj, merdiven altı (ikisi). Eşya: merdiven, atlas, pusula, sözlük (ikisi). Kısmi puan: Doğru gruba yazılan her unsur 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kişi: Cemil, emekli kaptan, öğrenci (ikisi). Yer: dükkân, pasaj, merdiven altı (ikisi). Eşya: merdiven, atlas, pusula, sözlük (ikisi).",
+      "kismi": "Doğru gruba yazılan her unsur 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Aynı kişileri farklı bir ölçüte göre gruplayınız ve ölçütünüzü yazınız.",
-     "beklenen": "Örnek: Yetişkin/çocuk · Yetişkin: Selma Öğretmen, Nazan Hanım, Remzi Bey · Çocuk: Kuzey, Melek",
-     "puan": 6
+     "kok": "<b>Bölümdeki eşyaları kendi belirlediğiniz bir ölçüte göre iki gruba ayırınız ve ölçütünüzü yazınız.</b>",
+     "beklenen": "Örnek ölçüt: Okunan – okunmayan. Okunan: atlas, sözlük. Okunmayan: pusula, tabure. (Tutarlı başka ölçütler kabul edilir.) Kısmi puan: Ölçütü yazma 2, her tutarlı grup 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: Okunan – okunmayan. Okunan: atlas, sözlük. Okunmayan: pusula, tabure. (Tutarlı başka ölçütler kabul edilir.)",
+      "kismi": "Ölçütü yazma 2, her tutarlı grup 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Okulda çalışanlar: Selma Öğretmen · Okulda çalışmayanlar: Nazan Hanım, Remzi Bey, Kuzey, Melek (öğrenciler okulda okur, çalışmaz); b) Örnek: Yetişkin/çocuk · Yetişkin: Selma Öğretmen, Nazan Hanım, Remzi Bey · Çocuk: Kuzey, Melek",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de ölçüt 3, gruplar 3 puan.",
-    "sifir": "Sınıflandırma yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: Selma Öğretmen, Nazan Hanım, Remzi Bey, Kuzey, Melek; yaş ve görev.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_O12_OYSS_01",
    "ogrenme_ciktisi": "T.O.6.12. Metindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · sınıflandırma",
    "no": 1,
-   "gorsel": "gorseller/T6_O12_OYSS_01.png"
+   "gorsel": "gorseller/T6_O12_OYSS_01_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir çocuk dergisinin son sayısındaki 24 yazı türlerine göre sayılmış ve grafiğe aktarılmıştır.",
+   "kok": "Bir gezi dergisi, kapağı için gelen 30 fotoğrafı konularına göre saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yazıları \"gerçek olaylara dayanan (haber, röportaj)\" ve \"kurmaca (hikâye, şiir)\" olarak gruplayıp her grubun sayısını yazınız.",
-     "beklenen": "Gerçek olaylara dayanan: 8 + 6 = 14 · Kurmaca: 6 + 4 = 10",
-     "puan": 6
+     "kok": "<b>Fotoğrafları “doğal yerler” ve “insan yapımı yerler” diye gruplayıp her grubun toplamını yazınız.</b>",
+     "beklenen": "Doğal yerler: dağ ve göl, 9 + 8 = 17. İnsan yapımı yerler: köprü ve kule, 6 + 7 = 13. Kısmi puan: Doğru kurulan her grup 2, her doğru toplam 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Doğal yerler: dağ ve göl, 9 + 8 = 17. İnsan yapımı yerler: köprü ve kule, 6 + 7 = 13.",
+      "kismi": "Doğru kurulan her grup 2, her doğru toplam 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Aynı yazıları başka bir ölçüte göre iki gruba ayırınız ve ölçütü yazınız.",
-     "beklenen": "Örnek: Düz yazı (haber, röportaj, hikâye: 20) / dizeyle yazılan (şiir: 4)",
-     "puan": 6
+     "kok": "<b>Sonradan gelen “mağara” ve “liman” fotoğraflarının hangi gruba gireceğini gerekçesiyle yazınız.</b>",
+     "beklenen": "Mağara doğal yerlere girer, çünkü kendiliğinden oluşur. Liman insan yapımı yerlere girer, çünkü gemiler için insanlar kurar. Kısmi puan: Her doğru grup 1, her uygun gerekçe 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Mağara doğal yerlere girer, çünkü kendiliğinden oluşur. Liman insan yapımı yerlere girer, çünkü gemiler için insanlar kurar.",
+      "kismi": "Her doğru grup 1, her uygun gerekçe 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Gerçek olaylara dayanan: 8 + 6 = 14 · Kurmaca: 6 + 4 = 10; b) Örnek: Düz yazı (haber, röportaj, hikâye: 20) / dizeyle yazılan (şiir: 4)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her grup 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: dergideki yazılar; haber 8, röportaj 6, hikâye 6, şiir 4.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_O12_OYSS_03",
    "ogrenme_ciktisi": "T.O.6.12. Metindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · sınıflandırma",
    "no": 3,
-   "gorsel": "gorseller/T6_O12_OYSS_03.png"
+   "gorsel": "gorseller/T6_O12_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kartta, \"Dünden Bugüne\" etkinliğinde üç kutuya (Geçmiş, Bugün, Her zaman) dağıtılacak unsurlar yer almaktadır.",
+   "kok": "Bir öğrenci, yayla günlüğünde gördüklerini yaşadıkları yere göre sınıflandırmıştır. Günlükte şunlar yazmaktadır: “Koyunlar ağılda geceledi. Kovandaki arılar bizi uyandırdı. Tilki, ormandaki inine kaçtı. Yolda bir kirpiyle karşılaştık.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartlardaki unsurları üç kutuya yerleştiriniz.",
-     "beklenen": "Geçmiş: gaz lambası, daktilo, at arabası · Bugün: akıllı saat, görüntülü görüşme, elektrikli scooter · Her zaman: komşuya yardım, bayram ziyareti",
-     "puan": 6
+     "kok": "<b>Yanlış gruba yazılan hayvanı bulup doğru yerini gerekçesiyle açıklayınız.</b>",
+     "beklenen": "Arı yanlış yerdedir. Günlükte kovandaki arılardan söz edilir; kovanı insanlar hazırlar ve bakar. Arı, insanın hazırladığı yerde yaşayanlar grubuna yazılmalıdır. Kısmi puan: Hayvanı bulma 2, doğru grubu yazma 2, kovanla ilgili gerekçe 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Arı yanlış yerdedir. Günlükte kovandaki arılardan söz edilir; kovanı insanlar hazırlar ve bakar. Arı, insanın hazırladığı yerde yaşayanlar grubuna yazılmalıdır.",
+      "kismi": "Hayvanı bulma 2, doğru grubu yazma 2, kovanla ilgili gerekçe 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Her zaman\" kutusundaki unsurların ortak özelliğini açıklayınız.",
-     "beklenen": "Zamana bağlı olmayan, her dönemde değerini koruyan toplumsal değerlerdir.",
-     "puan": 5
+     "kok": "<b>Her gruba günlükte geçmeyen birer hayvan ekleyip neden o gruba girdiğini yazınız.</b>",
+     "beklenen": "Örnek: Tavuk kümeste yaşar, insanın hazırladığı yer grubuna girer. Kurt ormandaki ininde yaşar, doğadaki yuva grubuna girer. Kısmi puan: İki hayvanın doğru yerleştirilmesi 3, gerekçeler 2 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: Tavuk kümeste yaşar, insanın hazırladığı yer grubuna girer. Kurt ormandaki ininde yaşar, doğadaki yuva grubuna girer.",
+      "kismi": "İki hayvanın doğru yerleştirilmesi 3, gerekçeler 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Geçmiş: gaz lambası, daktilo, at arabası · Bugün: akıllı saat, görüntülü görüşme, elektrikli scooter · Her zaman: komşuya yardım, bayram ziyareti; b) Zamana bağlı olmayan, her dönemde değerini koruyan toplumsal değerlerdir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her kutu 2; b 6 puan.",
-    "sifir": "Unsurlar yerleştirilememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kart: sekiz unsur ve üç kutu adı.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_O12_OYSS_04",
    "ogrenme_ciktisi": "T.O.6.12. Metindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · sınıflandırma",
    "no": 4,
-   "gorsel": "gorseller/T6_O12_OYSS_04.png"
+   "gorsel": "gorseller/T6_O12_OYSS_04_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kurtuluş Savaşı yıllarında geçen kısa bir hikâye yazınız (en az 6 cümle). Hikâyenizde en az üç kişi, iki mekân, bir zaman ifadesi ve iki duygu bulunsun. Ardından hikâyenizdeki unsurları bir tablo hâlinde \"kişiler, mekânlar, zaman, duygular\" olarak sınıflandırınız. Son olarak hikâyenizdeki kişileri sizin belirleyeceğiniz farklı bir ölçüte göre yeniden gruplayınız ve ölçütünüzü açıklayınız.",
+   "kok": "Bir pazar yerinde geçen kısa bir öykü yazınız. <b>Öykünüzde en az üç kişi, iki satılan ürün, iki ses ve iki duygu bulunsun; öyküden sonra bu unsurları bir tabloda sınıflandırınız.</b> Son olarak kişileri kendi belirlediğiniz bir ölçüte göre iki gruba ayırıp ölçütünüzü yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "En az 6 cümlelik, üç kişi, iki mekân, bir zaman ve iki duygu içeren hikâye; unsurları doğru sınıflayan tablo; kişileri yeni bir ölçütle gruplayan açıklama.",
+   "beklenen": "Pazar yerinde geçen, istenen unsurları içeren bir öykü; kişi, ürün, ses ve duygu başlıklı bir tablo; kişiler için tutarlı bir ölçüt (ör. satanlar – alanlar) ve iki grup. Puanlama: öykü 18, tablodaki unsurların öyküyle uyumu 18, ölçüt ve gruplar 10, yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
     "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Hikâye (en az 6 cümle, konuya uygun) 12; gerekli unsurların bulunması 10; tablo ile doğru sınıflama 16; farklı ölçütle yeniden gruplama 10; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "kismi": "Tabloda her doğru unsur 2 puandır; öyküde geçmeyen unsura puan verilmez. Ölçüt yazılmadan yalnız grup kurulmuşsa o ölçütten 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T6_O12_OYSS_05",
    "ogrenme_ciktisi": "T.O.6.12. Metindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · sınıflandırma",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "Görsel yoktur; yazma görevidir.",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

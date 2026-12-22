@@ -51,43 +51,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf tiyatrosunda Ece, söyleyeceği cümleleri jestlerle destekleyecek.",
+   "kok": "Tiyatro kulübünde oyuncuların sözleri ve hareketleri not edilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "2. ve 3. paneldeki jestlerle birlikte söylenebilecek birer cümle yazınız.",
-     "beklenen": "2. panel: Denizi o kadar büyüktü ki! · 3. panel: Yardımınız için çok teşekkür ederim.",
-     "puan": 6
+     "kok": "<b>Sözü ile hareketi uyuşmayan oyuncuyu bulunuz ve nedenini açıklayınız.</b>",
+     "beklenen": "Okan. “Çok heyecanlıyım, hemen başlayalım!” derken arkasına yaslanıp esnemektedir; esnemek heyecanı değil sıkıntıyı ya da uykuyu gösterir. Kısmi puan: Oyuncuyu doğru yazan 2 puan, nedenini açıklayan 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Okan. “Çok heyecanlıyım, hemen başlayalım!” derken arkasına yaslanıp esnemektedir; esnemek heyecanı değil sıkıntıyı ya da uykuyu gösterir.",
+      "kismi": "Oyuncuyu doğru yazan 2 puan, nedenini açıklayan 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Jestlerin sözle uyumlu olmasının neden önemli olduğunu açıklayınız.",
-     "beklenen": "Uyumlu jestler sözün anlamını güçlendirir; uyumsuz jestler dinleyicinin kafasını karıştırır.",
-     "puan": 6
+     "kok": "<b>Bu oyuncunun sözüne uygun bir jest ve bir mimik yazınız.</b>",
+     "beklenen": "Jest: ayağa kalkmak, ellerini çırpmak, öne doğru eğilmek. Mimik: gözlerini açmak, gülümsemek. Kısmi puan: Uygun jest 3 puan, uygun mimik 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Jest: ayağa kalkmak, ellerini çırpmak, öne doğru eğilmek. Mimik: gözlerini açmak, gülümsemek.",
+      "kismi": "Uygun jest 3 puan, uygun mimik 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 2. panel: Denizi o kadar büyüktü ki! · 3. panel: Yardımınız için çok teşekkür ederim.; b) Uyumlu jestler sözün anlamını güçlendirir; uyumsuz jestler dinleyicinin kafasını karıştırır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her cümle 3; b 6 puan.",
-    "sifir": "Jest-söz ilişkisi kurulamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç panel: 1. panelde kız eliyle bir yeri işaret ediyor; 2. panelde kollarını iki yana açmış (büyüklük); 3. panelde elini göğsüne koymuş, yanında kalp.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K20_OYSS_02",
    "ogrenme_ciktisi": "T.K.5.20. Konuşmasında beden dilini kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · beden dili",
    "no": 2,
-   "gorsel": "gorseller/T5_K20_V03.png"
+   "gorsel": "gorseller/T5_K20_OYSS_02_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte, sunumları izlenen 22 kişilik 5-E sınıfındaki her öğrencide gözlenen en belirgin beden dili hatası gösterilmiştir.",
+   "kok": "Bir dinleyici grubuna “Konuşmacıda sizi en çok ne rahatsız etti?” diye sorulmuş, herkes bir cevap vermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En sık ve en az gözlenen beden dili hatalarını sayılarıyla yazınız.",
-     "beklenen": "En sık: göz teması kurmama (7) · En az: kambur durma (4)",
-     "puan": 6
+     "kok": "<b>Dinleyicileri en çok ve en az rahatsız eden davranışı, kişi sayılarıyla yazınız.</b>",
+     "beklenen": "En çok: sürekli kâğıda bakması (14 kişi). En az: ellerini cebine koyması (3 kişi). Kısmi puan: Her davranış 2 puan, her sayı 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En çok: sürekli kâğıda bakması (14 kişi). En az: ellerini cebine koyması (3 kişi).",
+      "kismi": "Her davranış 2 puan, her sayı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ellerini cebine sokarak konuşan bir arkadaşınıza iki öneri yazınız.",
-     "beklenen": "Ellerini serbest bırakıp önemli sözleri jestlerle desteklemek; heyecanı azaltmak için ayna karşısında prova yapmak (uygun herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Konuşmacıya, en çok rahatsız eden davranışı düzeltmesi için iki öneri yazınız.</b>",
+     "beklenen": "Kâğıda yalnız kısa notlar yazması, cümle sonlarında başını kaldırması, salonun farklı yerlerine sırayla bakması, konuşmasını önceden prova etmesi (ikisi yeterlidir). Kısmi puan: Her uygun öneri 3 puandır. Başka davranışla ilgili öneri puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kâğıda yalnız kısa notlar yazması, cümle sonlarında başını kaldırması, salonun farklı yerlerine sırayla bakması, konuşmasını önceden prova etmesi (ikisi yeterlidir).",
+      "kismi": "Her uygun öneri 3 puandır. Başka davranışla ilgili öneri puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En sık: göz teması kurmama (7) · En az: kambur durma (4); b) Ellerini serbest bırakıp önemli sözleri jestlerle desteklemek; heyecanı azaltmak için ayna karşısında prova yapmak (uygun herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her hata ve sayı 3 puan; b'de her öneri 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Daire grafik: 5-E sınıfında gözlenen beden dili hataları: göz teması kurmama 7, ellerini cebe sokma 6, sallanma 5, kambur durma 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_K20_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.20. Konuşmasında beden dilini kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · beden dili",
    "no": 3,
-   "gorsel": "gorseller/T5_K20_OYSS_03.png"
+   "gorsel": "gorseller/T5_K20_OYSS_03_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, okul bahçesindeki Cumhuriyet Bayramı töreninde konuşma yapıyor.",
+   "kok": "Leyla, çocukluğundaki dut ağacını anlatacağı konuşmasının metnini hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in tören konuşmasında duruş ve göz teması açısından nasıl davranması gerektiğini yazınız.",
-     "beklenen": "Dik ve ciddi durmalı; sıra hâlindeki öğrencilerin farklı yerlerine bakarak göz teması kurmalıdır.",
-     "puan": 5
+     "kok": "<b>1. cümle için bir jest, 3. cümle için bir mimik yazınız.</b>",
+     "beklenen": "1. cümle: kollarını iki yana açmak ya da kolunu yukarı kaldırmak. 3. cümle: üzgün bakmak, dudaklarını büzmek, kaşlarını düşürmek. Kısmi puan: Uygun jest 3 puan, uygun mimik 2 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "1. cümle: kollarını iki yana açmak ya da kolunu yukarı kaldırmak. 3. cümle: üzgün bakmak, dudaklarını büzmek, kaşlarını düşürmek.",
+      "kismi": "Uygun jest 3 puan, uygun mimik 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Elif'in törende yapmaması gereken iki davranış yazınız.",
-     "beklenen": "Kürsüye yaslanmak; saçıyla oynamak; sürekli kâğıda bakmak; gülüp şakalaşmak (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>4. cümlede yüz ifadesinin nasıl değişmesi gerektiğini nedeniyle açıklayınız.</b>",
+     "beklenen": "Yüz ifadesi üzüntüden umuda ya da sevince dönmeli, Leyla gülümsemelidir; çünkü bu cümlede yeniden yeşeren filiz anlatılmaktadır. Kısmi puan: Değişikliği yazan 3 puan, nedenini cümleye dayandıran 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yüz ifadesi üzüntüden umuda ya da sevince dönmeli, Leyla gülümsemelidir; çünkü bu cümlede yeniden yeşeren filiz anlatılmaktadır.",
+      "kismi": "Değişikliği yazan 3 puan, nedenini cümleye dayandıran 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Dik ve ciddi durmalı; sıra hâlindeki öğrencilerin farklı yerlerine bakarak göz teması kurmalıdır.; b) Kürsüye yaslanmak; saçıyla oynamak; sürekli kâğıda bakmak; gülüp şakalaşmak (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da duruş 2, göz teması 3; b'de her davranış 3 puan.",
-    "sifir": "Beden dili açıklanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul bahçesinde törende Elif kürsüde mikrofonla konuşuyor; yanında Türk bayrağı, önünde sıra hâlinde öğrenciler.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K20_OYSS_04",
    "ogrenme_ciktisi": "T.K.5.20. Konuşmasında beden dilini kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · beden dili",
    "no": 4,
-   "gorsel": "gorseller/T5_K20_V08.png"
+   "gorsel": "gorseller/T5_K20_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfınızda \"En sevdiğim oyun\" konulu 2 dakikalık bir sunum yapacağınızı düşününüz. Önce sunumunuzun metnini en az 6 cümleyle yazınız. Ardından en az 4 cümleyle beden dilinizi nasıl kullanacağınızı açıklayınız: duruşunuzu, göz temasınızı, en az iki jestinizi (hangi cümlede hangi jesti kullanacağınızı belirterek) ve yüz ifadenizi anlatınız. Son olarak sunumda kaçınacağınız iki beden dili hatasını yazınız.",
+   "kok": "Arkadaşlarınıza bir sokak oyununun nasıl oynandığını anlatacaksınız. <b>En az 6 cümlelik konuşma metninizi yazınız; ardından en az 4 cümleyle beden dilinizi nasıl kullanacağınızı anlatınız.</b> Açıklamanızda duruşunuza, bakışınıza, yüz ifadenize ve hangi cümlede yapacağınızı belirterek iki jestinize yer veriniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Oyunu tanıtan en az 6 cümlelik sunum metni; duruş, göz teması, cümlelerle eşleştirilmiş en az iki jest ve yüz ifadesini anlatan açıklama; kaçınılacak iki beden dili hatası.",
+   "beklenen": "Oyunun adını, oyuncularını ve kurallarını sırayla anlatan en az 6 cümlelik metin. Beden dili bölümünde dik ve rahat duruş, dinleyicilere sırayla bakma, oyunun neşesine uygun yüz ifadesi ve belirli cümlelere bağlanmış iki jest (ör. “Çizgiden zıplarız” derken elini sıçratmak) bulunur. Puanlama: oyunun anlatımı 15, duruş 6, bakış 6, yüz ifadesi 6, iki jest 12, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Sunum metni (en az 6 cümle, konuya uygun) 12; duruş 6; göz teması 6; cümleyle eşleştirilmiş iki jest 12; yüz ifadesi 5; kaçınılacak iki hata 6; yazım-noktalama 3; düzen 3.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Jestleri yazıp hangi cümlede yapılacağını belirtmeyen cevap jest ölçütünden 6 puan alır. Oyunun kuralları eksikse anlatım ölçütünden 8 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K20_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.20. Konuşmasında beden dilini kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · beden dili",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

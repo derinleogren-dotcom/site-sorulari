@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Simit\" belgeselinde aşağıdaki kartlar karışık sırada gösterilmiştir. Anlatıcı şöyle der: \"Fırıncı önce hamuru yoğurur. Sonra hamuru ince uzun parçalara ayırıp burarak halka yapar. Halkaları pekmezli suya batırıp susama bular. En son taş fırında pişirir.\"",
+   "kok": "Veteriner Sevil Hanım'ın bıraktığı sesli mesaj, telefonda yazıya çevrilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Anlatıcının sözlerine göre kartları oluş sırasına göre harfleriyle yazınız.",
-     "beklenen": "C - A - D - B",
-     "puan": 6
+     "kok": "<b>Mesajda yapılması istenen işleri, yapılacağı sıraya göre yazınız.</b>",
+     "beklenen": "Önce pansuman değiştirilecek, ardından damla verilecek, en son boyunluk yeniden takılacaktır. Kısmi puan: Doğru yazılan her iş 1, işlerin tümünün doğru sıralanması 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Önce pansuman değiştirilecek, ardından damla verilecek, en son boyunluk yeniden takılacaktır.",
+      "kismi": "Doğru yazılan her iş 1, işlerin tümünün doğru sıralanması 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Anlatıcının sözlerinde geçen iki malzemeyi ve simidin pişirildiği yeri yazınız.",
-     "beklenen": "Pekmez (pekmezli su) ve susam · Taş fırın",
-     "puan": 6
+     "kok": "<b>Kedinin bir sonraki muayenesinin gününü ve saatini mesajdaki bilgilere göre yazınız.</b>",
+     "beklenen": "Perşembe günü saat 16.00. Randevu çarşambadan bir gün sonraya alınmış, saat aynı kalmıştır. Kısmi puan: Günü doğru bulma 3, saati doğru yazma 3 puandır. \"Çarşamba 16.00\" yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Perşembe günü saat 16.00. Randevu çarşambadan bir gün sonraya alınmış, saat aynı kalmıştır.",
+      "kismi": "Günü doğru bulma 3, saati doğru yazma 3 puandır. \"Çarşamba 16.00\" yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) C - A - D - B; b) Pekmez (pekmezli su) ve susam · Taş fırın",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (iki kart yerinde değilse 3); b 6 (her bilgi 2).",
-    "sifir": "Sıralama ve bilgiler yanlış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Dört kart (karışık): A Halka yapma, B Taş fırında pişirme, C Hamuru yoğurma, D Pekmezli suya batırıp susama bulama.",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D5_OYSS_01",
    "ogrenme_ciktisi": "T.D.6.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · dinlediğinin yüzey anlamı",
    "no": 1,
-   "gorsel": "gorseller/T6_D5_OYSS_01.png"
+   "gorsel": "gorseller/T6_D5_OYSS_01_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Radyodaki hava durumu haberinde bir ilin bir haftalık en yüksek sıcaklıkları söylenmiştir. Haberi dinleyen bir öğrenci bu bilgileri grafiğe dönüştürmüştür.",
+   "kok": "Radyoda bir sunucu şöyle demiştir: “Kitap otobüsümüz bu ay dört köye gitti. En kalabalık durağımız Çamlık oldu. Pınarbaşı'na yağmur yüzünden yalnız on iki çocuk gelebildi.” Köylerden gelen çocuk sayıları grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sıcaklığın en yüksek ve en düşük olduğu günleri değerleriyle yazınız.",
-     "beklenen": "En yüksek: Çarşamba (24 °C) · En düşük: Cuma (15 °C)",
-     "puan": 6
+     "kok": "<b>Grafikteki 1. ve 4. köyün adlarını, sunucunun sözlerinden kanıt göstererek yazınız.</b>",
+     "beklenen": "1. köy Pınarbaşı'dır; on iki çocuk gelmiştir. 4. köy Çamlık'tır; en kalabalık duraktır ve 45 çocukla en uzun sütundur. Kısmi puan: Her doğru köy adı 1, her doğru kanıt 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. köy Pınarbaşı'dır; on iki çocuk gelmiştir. 4. köy Çamlık'tır; en kalabalık duraktır ve 45 çocukla en uzun sütundur.",
+      "kismi": "Her doğru köy adı 1, her doğru kanıt 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Cuma ile pazar arasındaki sıcaklık artışını işlemle gösteriniz.",
-     "beklenen": "22 - 15 = 7 °C",
-     "puan": 6
+     "kok": "<b>Otobüse bu ay gelen toplam çocuk sayısını, işlemi göstererek bulunuz.</b>",
+     "beklenen": "12 + 28 + 35 + 45 = 120 çocuk. Kısmi puan: Dört sayıyı grafikten doğru alma 4, toplamı doğru bulma 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "12 + 28 + 35 + 45 = 120 çocuk.",
+      "kismi": "Dört sayıyı grafikten doğru alma 4, toplamı doğru bulma 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En yüksek: Çarşamba (24 °C) · En düşük: Cuma (15 °C); b) 22 - 15 = 7 °C",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her gün 3); b 6 (işlemsiz 3).",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çizgi grafik: haftalık en yüksek sıcaklık (°C): Pzt 18, Sal 21, Çar 24, Per 19, Cum 15, Cmt 17, Paz 22.",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D5_OYSS_03",
    "ogrenme_ciktisi": "T.D.6.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · dinlediğinin yüzey anlamı",
    "no": 3,
-   "gorsel": "gorseller/T6_D5_OYSS_03.png"
+   "gorsel": "gorseller/T6_D5_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir radyo tiyatrosunun üç sahnesinin metni aşağıda verilmiştir.",
+   "kok": "Bir belgeselde anlatıcı şöyle demiştir: “Deniz kaplumbağası, yumurtalarını geceleyin kumsala bırakır. Çukuru arka ayaklarıyla kazar ve yumurtaların üstünü kumla örter. Yavrular yaklaşık iki ay sonra çıkar.” Gökhan, belgeseli izlerken bu notu almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her sahnede kimin ne söylediğini yazınız.",
-     "beklenen": "1: Kemal \"Dede, fener söndü!\" · Dede \"Kibriti getir, yakalım.\" · 2: Dede \"Gemi kayalara yaklaşıyor!\" · Kemal \"Işığı sallayalım!\" · 3: Kaptan \"Işığınız bizi kurtardı.\" · Kemal \"Fener hiç sönmesin.\"",
-     "puan": 6
+     "kok": "<b>Gökhan'ın notundaki iki yanlışı bulup anlatıcının sözlerine göre düzeltiniz.</b>",
+     "beklenen": "\"Gündüz\" yerine \"geceleyin\"; \"ön ayaklarıyla\" yerine \"arka ayaklarıyla\" yazılmalıdır. Kısmi puan: Bulunan her yanlış 1, her doğru düzeltme 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "\"Gündüz\" yerine \"geceleyin\"; \"ön ayaklarıyla\" yerine \"arka ayaklarıyla\" yazılmalıdır.",
+      "kismi": "Bulunan her yanlış 1, her doğru düzeltme 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Olayı \"kim, nerede, ne yaptı, neden\" bilgilerini içeren bir cümleyle anlatınız.",
-     "beklenen": "Örnek: Kemal ile dedesi, fırtınalı bir gecede deniz fenerinde sönen ışığı yeniden yakıp sallayarak gemiyi kayalara çarpmaktan kurtardılar.",
-     "puan": 6
+     "kok": "<b>Notta bulunmayan, anlatıcının verdiği iki bilgiyi yazınız.</b>",
+     "beklenen": "Yumurtaların üstünü kumla örter. Yavrular yaklaşık iki ay sonra çıkar. Kısmi puan: Yalnız bir bilgiyi doğru yazan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Yumurtaların üstünü kumla örter. Yavrular yaklaşık iki ay sonra çıkar.",
+      "kismi": "Yalnız bir bilgiyi doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1: Kemal \"Dede, fener söndü!\" · Dede \"Kibriti getir, yakalım.\" · 2: Dede \"Gemi kayalara yaklaşıyor!\" · Kemal \"Işığı sallayalım!\" · 3: Kaptan \"Işığınız bizi kurtardı.\" · Kemal \"Fener hiç sönmesin.\"; b) Örnek: Kemal ile dedesi, fırtınalı bir gecede deniz fenerinde sönen ışığı yeniden yakıp sallayarak gemiyi kayalara çarpmaktan kurtardılar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her sahne 2); b 6 (eksik öge başına 1 puan düşülür).",
-    "sifir": "Konuşmalar ve olay aktarılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Üç kart: 1 Fener odası, fırtına: Kemal \"Dede, fener söndü!\" Dede \"Kibriti getir, yakalım.\" 2 Fener balkonu: Dede \"Gemi kayalara yaklaşıyor!\" Kemal \"Işığı sallayalım!\" 3 Liman, sabah: Kaptan \"Işığınız bizi kurtardı.\" Kemal \"Fener hiç sönmesin.\"",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D5_OYSS_04",
    "ogrenme_ciktisi": "T.D.6.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · dinlediğinin yüzey anlamı",
    "no": 4,
-   "gorsel": "gorseller/T6_D5_OYSS_04.png"
+   "gorsel": "gorseller/T6_D5_OYSS_04_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son izlediğiniz bir haber, belgesel ya da çizgi filmi düşününüz. Bu içeriğin yüzey anlamını aktaran bir yazı yazınız. Yazınızda kim, ne, nerede, ne zaman, nasıl ve neden sorularının cevaplarını açıkça veriniz; olayları oluş sırasına göre anlatınız; kendi yorumlarınızı eklemeyiniz. Yazınız en az 8 cümle olsun.",
+   "kok": "Bir büyüğünüzden, çocukluğunda yaşadığı kısa bir olayı dinleyiniz ya da daha önce dinlediğiniz bir olayı hatırlayınız. <b>Dinlediğiniz olayı, okulunuzun haber sayfasında yayımlanacakmış gibi yazınız.</b> Kim, ne, nerede, ne zaman, nasıl ve neden sorularını cevaplayınız; olayları oluş sırasına göre veriniz, kendi yorumunuzu eklemeyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dinlenen/izlenen içeriğin 5N1K bilgilerini doğru sırayla ve yorumsuz aktaran en az 8 cümlelik yazı.",
+   "beklenen": "Dinlenen bir olayı aktaran haber yazısı: altı sorunun cevabı, oluş sırası, yorum içermeyen anlatım ve kısa bir başlık. Puanlama: altı sorunun cevabı 24, oluş sırası 12, yorumsuz anlatım 7, başlık 3, yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
     "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "5N1K cevapları (her biri 4) 24; olayların doğru sırası 10; yorum eklenmemesi 6; düzenli anlatım 4; en az 8 cümle 3; yazım-noktalama 6.",
-    "sifir": "Yazı yazılmamış."
+    "kismi": "Cevaplanan her soru 4 puandır; sırası karışan tek olay için 4 puan kırılır. \"Bence, çok güzel\" gibi yorum cümlesi bulunan yazı yorumsuz anlatımdan en çok 3 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_D5_OYSS_05",
    "ogrenme_ciktisi": "T.D.6.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · dinlediğinin yüzey anlamı",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "Görsel yoktur; yazma görevidir.",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta \"Okula Giden Yollar\" adlı bir belgesel izlenmiştir. Film şeridinin kareleri soldan sağa belgeselin bölümlerini göstermektedir.",
+   "kok": "Bir şehir rehberinin otobüste anlattıkları yazıya geçirilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Belgeselin dört bölümünü birer cümleyle yazınız.",
-     "beklenen": "Çocuklar sandalla nehir geçer · Dağ patikasından yürür · Karlı yolda kızakla gider · Okulda bayrak törenine katılır.",
-     "puan": 6
+     "kok": "<b>Anlatılanlardan özette yer alması gereken üç bilgiyi yazınız.</b>",
+     "beklenen": "Taş hanın kervanlar için yapılması; bir yangında çatısının yanması; bugün el sanatları çarşısı olması. Kısmi puan: Her doğru bilgi 2 puandır; dondurma ya da hava gibi ayrıntılara puan verilmez.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Taş hanın kervanlar için yapılması; bir yangında çatısının yanması; bugün el sanatları çarşısı olması.",
+      "kismi": "Her doğru bilgi 2 puandır; dondurma ya da hava gibi ayrıntılara puan verilmez.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Belgeselin ana düşüncesini yazınız.",
-     "beklenen": "Çocuklar her türlü zorluğa rağmen okula gitmektedir; eğitim çok değerlidir.",
-     "puan": 6
+     "kok": "<b>Bu üç bilgiyi kendi cümlelerinizle iki cümlede özetleyiniz.</b>",
+     "beklenen": "Örnek: \"Kervanlar için yapılan han, bir yangında çatısını yitirmiş. Onarıldıktan sonra el sanatları çarşısına dönüşmüş.\" Kısmi puan: Üç bilgiyi sırasıyla verme 4, rehberin sözünü aynen yinelemeyip kendi cümlesini kurma 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Kervanlar için yapılan han, bir yangında çatısını yitirmiş. Onarıldıktan sonra el sanatları çarşısına dönüşmüş.\"",
+      "kismi": "Üç bilgiyi sırasıyla verme 4, rehberin sözünü aynen yinelemeyip kendi cümlesini kurma 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Çocuklar sandalla nehir geçer · Dağ patikasından yürür · Karlı yolda kızakla gider · Okulda bayrak törenine katılır.; b) Çocuklar her türlü zorluğa rağmen okula gitmektedir; eğitim çok değerlidir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bölüm 1,5; b 6 puan.",
-    "sifir": "Bölümler ve ana düşünce belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Film şeridi, 4 kare: sandalla nehir geçen çocuklar; dağ patikasında yürüyen çocuklar; karlı yolda köpekli kızakla giden çocuk; okul bahçesinde bayrak töreninde öğrenciler.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_D21_OYSS_01",
    "ogrenme_ciktisi": "T.D.6.21. Dinlediğini/izlediğini özetleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediğini/izlediğini özetleme",
    "no": 1,
-   "gorsel": "gorseller/T6_D21_V01.png"
+   "gorsel": "gorseller/T6_D21_OYSS_01_v2.png",
+   "gorsel_islev": "Rehberin anlattıkları yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Belgeselde 5 ana olay vardır. Grafikte, belgeseli özetleyen dört öğrencinin özetlerindeki ana olay ve gereksiz ayrıntı sayıları verilmiştir.",
+   "kok": "Rukiye, dinlediği söyleşiyi özetleyip dil kulübüne e-postayla göndermiştir. Söyleşide bir arıcı; arıların ilaçlanan tarlalarda azaldığını, çiftçilerle anlaşıp ilaçlamayı geceye aldırdıklarını ve arıların yeniden çoğaldığını anlatmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ana olayların tamamını içeren ve gereksiz ayrıntısı en az olan öğrenciyi sayılarla yazınız.",
-     "beklenen": "Deniz (5 ana olay, 1 gereksiz ayrıntı)",
-     "puan": 6
+     "kok": "<b>Rukiye'nin özetindeki bir eksiği ve bir fazlalığı belirleyiniz.</b>",
+     "beklenen": "Eksik: İlaçlamanın geceye alınması, yani çözüm. Fazlalık: Balı çok sevdiğini ya da kahvaltıda yediğini yazması (kişisel bilgi). Kısmi puan: Doğru eksik 3, doğru fazlalık 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Eksik: İlaçlamanın geceye alınması, yani çözüm. Fazlalık: Balı çok sevdiğini ya da kahvaltıda yediğini yazması (kişisel bilgi).",
+      "kismi": "Doğru eksik 3, doğru fazlalık 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yağmur'un özetinin nasıl düzeltilmesi gerektiğini açıklayınız.",
-     "beklenen": "4 gereksiz ayrıntıyı çıkarmalı, eksik 2 ana olayı eklemelidir.",
-     "puan": 6
+     "kok": "<b>Özeti bu iki yanlışı gidererek yeniden yazınız.</b>",
+     "beklenen": "Örnek: \"Tarlalar ilaçlanınca arılar azalmıştır. Arıcı ve çiftçiler anlaşıp ilaçlamayı geceye almış, arılar yeniden çoğalmıştır.\" Kısmi puan: Çözümü ekleyip kişisel bilgiyi bırakan ya da bunun tersini yapan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Tarlalar ilaçlanınca arılar azalmıştır. Arıcı ve çiftçiler anlaşıp ilaçlamayı geceye almış, arılar yeniden çoğalmıştır.\"",
+      "kismi": "Çözümü ekleyip kişisel bilgiyi bırakan ya da bunun tersini yapan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Deniz (5 ana olay, 1 gereksiz ayrıntı); b) 4 gereksiz ayrıntıyı çıkarmalı, eksik 2 ana olayı eklemelidir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6 (tek düzeltme 3).",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Gruplu sütun grafik: ana olay / gereksiz ayrıntı: Deniz 5/1, Yağmur 3/4, Tuna 4/0, Asya 5/3.",
+    "tur": "eposta",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D21_OYSS_03",
    "ogrenme_ciktisi": "T.D.6.21. Dinlediğini/izlediğini özetleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediğini/izlediğini özetleme",
    "no": 3,
-   "gorsel": "gorseller/T6_D21_OYSS_03.png"
+   "gorsel": "gorseller/T6_D21_OYSS_03_v2.png",
+   "gorsel_islev": "Rukiye'nin özeti yalnız e-postadadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Bir Damla Suyun Yolculuğu\" belgeselinin bölümleri akış şemasında gösterilmiştir.",
+   "kok": "Bir deneyde iki gruba aynı masal dinletilmiştir. Yarısı dinlerken anahtar sözcükler yazmış, öteki yarısı not almamıştır. Öğrencilerin özetlerindeki ana olayların ortalama sayısı grafiktedir; masalda 8 ana olay vardır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Belgeseli üç cümleyle özetleyiniz.",
-     "beklenen": "Deniz suyu güneşle ısınıp buharlaşır ve bulut olur. Bulutlar dağlara yağmur ve kar olarak düşer. Bu sular dereler ve nehirler hâlinde yeniden denize ulaşır.",
-     "puan": 6
+     "kok": "<b>İki grubun bir hafta sonraki özetlerini sayıları kullanarak karşılaştırınız.</b>",
+     "beklenen": "Not alanların özetinde 6, almayanlarınkinde 2 ana olay vardır; not alanlar 4 ana olay fazla yazmıştır. Kısmi puan: İki sayıyı doğru yazan 3 puan alır, karşılaştırma 2 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Not alanların özetinde 6, almayanlarınkinde 2 ana olay vardır; not alanlar 4 ana olay fazla yazmıştır.",
+      "kismi": "İki sayıyı doğru yazan 3 puan alır, karşılaştırma 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Belgesele bir başlık daha bulunuz ve bu başlığı neden seçtiğinizi yazınız.",
-     "beklenen": "Örnek: \"Bitmeyen Döngü\"; çünkü su, aynı yolu tekrar tekrar izler.",
-     "puan": 6
+     "kok": "<b>Not almanın bir hafta sonra neden daha çok fark yarattığını açıklayınız.</b>",
+     "beklenen": "Hemen özetlerken olaylar henüz akıldadır, fark azdır (7 ve 5). Bir hafta sonra olaylar unutulur; anahtar sözcükler onları hatırlatır. Kısmi puan: Unutmadan söz eden 3, notların hatırlatmasından söz eden 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Hemen özetlerken olaylar henüz akıldadır, fark azdır (7 ve 5). Bir hafta sonra olaylar unutulur; anahtar sözcükler onları hatırlatır.",
+      "kismi": "Unutmadan söz eden 3, notların hatırlatmasından söz eden 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Deniz suyu güneşle ısınıp buharlaşır ve bulut olur. Bulutlar dağlara yağmur ve kar olarak düşer. Bu sular dereler ve nehirler hâlinde yeniden denize ulaşır.; b) Örnek: \"Bitmeyen Döngü\"; çünkü su, aynı yolu tekrar tekrar izler.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (eksik aşama −2); b 6 (gerekçesiz 3).",
-    "sifir": "Özet yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Akış şeması: deniz suyu ısınır → buharlaşıp bulut olur → dağlara yağmur ve kar → dereler ve nehirler → yeniden denize.",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D21_OYSS_04",
    "ogrenme_ciktisi": "T.D.6.21. Dinlediğini/izlediğini özetleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediğini/izlediğini özetleme",
    "no": 4,
-   "gorsel": "gorseller/T6_D21_OYSS_04.png"
+   "gorsel": "gorseller/T6_D21_OYSS_04_v2.png",
+   "gorsel_islev": "Ana olay sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Farklı Dünyalar\" temasında izlediğiniz ya da dinlediğiniz bir belgeseli, programı veya hikâyeyi düşününüz. Bunun özetini yazınız. Özetinizde giriş, gelişme ve sonuç bölümlerine; ana olayları akış sırasına göre vermeye ve ana düşünceyi belirtmeye dikkat ediniz. Gereksiz ayrıntılara ve kişisel yorumlara yer vermeyiniz. Yazınız en az 6 cümle olsun.",
+   "kok": "Bir büyüğünüzden dinlediğiniz bir anıyı ya da masalı düşününüz. <b>Bu anlatının en az 6 cümlelik özetini yazınız.</b> Özetinizde başlangıcı, ana olayları ve sonucu oluş sırasıyla veriniz, kişisel görüş eklemeyiniz. Özetin altına çıkardığınız iki ayrıntıyı ve bunları neden çıkardığınızı yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İzlenen/dinlenen bir metnin giriş-gelişme-sonuç yapısında, ana olayları sırayla veren, ana düşünceyi belirten, en az 6 cümlelik özeti.",
+   "beklenen": "Başlangıç, sıralı ana olaylar ve sonuç; anlatanın sözünü yinelemeyen, görüş içermeyen kendi cümleleri; çıkarılan iki ayrıntı ve gerekçesi. Puanlama: olay sırası ve tamlık 20, kendi cümleleri 10, görüş eklememe 5, iki ayrıntı ve nedeni 12, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Giriş-gelişme-sonuç yapısı 12; ana olayların sırayla verilmesi 12; ana düşünce 10; gereksiz ayrıntı ve yorum olmaması 8; kendi cümleleriyle yazma 6; yazım-noktalama 5.",
-    "sifir": "Özet yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Sonucu yazmayan ya da olay sırası karışan özet ilk ölçütten 10 puan; ayrıntıyı yazıp nedenini belirtmeyen 6 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_D21_OYSS_05",
    "ogrenme_ciktisi": "T.D.6.21. Dinlediğini/izlediğini özetleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediğini/izlediğini özetleme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

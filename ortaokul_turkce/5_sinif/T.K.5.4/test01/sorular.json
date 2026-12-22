@@ -18,36 +18,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, okul gazetesi için buğday tarlasında Hasan Amca'yla röportaj yapıyor.\n\n<b>Hasan Amca'nın sözlerinden yola çıkan ve konuşmayı sürdüren soru hangisidir?</b>",
+   "kok": "Sümeyye, pazarcı Hikmet Bey'le konuşmaktadır.\n\n<b>Sümeyye'nin hangi sorusu, Hikmet Bey'in anlattıklarını <u>sürdürmesini</u> sağlar?</b>",
    "secenekler": [
-    "\"Traktörünüz yeni mi?\"",
-    "\"Yirmi yıl mı?\"",
-    "\"Ürünün yıldan yıla değişmesinde hava koşullarının nasıl bir etkisi oluyor?\"",
-    "\"Siz de çiftçi misiniz?\""
+    "“Dedeniz neden bisiklet tekerleri takmış?”",
+    "“Bu arabayı siz mi yaptınız?”",
+    "“Domatesin kilosu bugün ne kadar?”",
+    "“Arabanın tekerleri var mı?”"
    ],
-   "cevap": "C",
-   "ilke": "Konuşmayı sürdüren soru, karşıdakinin söylediği bir bilgiden yola çıkar ve ayrıntılı cevap ister.",
-   "veri": "Kartta Hasan Amca her yıl aynı miktarda ürün alamadıklarını söylüyor; C bu bilginin nedenini soruyor.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "A",
+   "ilke": "Konuşmayı sürdüren soru, karşıdakinin söylediğinden yola çıkar ve yeni bir şey anlatmasına kapı açar.",
+   "sonuc": "Hikmet Bey arabayı dedesinin yaptığını ve tekerlerin bisikletten söküldüğünü anlatmıştır. Bunun nedeni henüz bilinmemektedir. “Neden?” sorusu öykünün devamını getirir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Konu dışı: söylenenle bağlantısı yoktur.",
-    "B": "Kısa onay sorusu: söyleneni tekrar eder, konuşmayı ilerletmez.",
-    "D": "Cevabı belli soru: Hasan Amca çiftçi olduğunu zaten söylemiştir."
+    "B": "Soru sormayı yeterli sayar; Hikmet Bey arabayı dedesinin yaptığını zaten söylemiştir.",
+    "C": "Pazarcıya sorulacak sıradan soruyu seçer; konu arabanın öyküsünden uzaklaşır.",
+    "D": "Arabayla ilgili olmasına bakar; tekerlerden söz edilmiştir ve soru tek sözcükle biter."
    },
    "beceri": "açık uçlu soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K2 belirleme",
-   "gorsel": "gorseller/T5_K4_001.png",
+   "gorsel": "gorseller/T5_K4_001_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Tarla sahnesi + çiftçinin sözleri kartı",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 1,
    "kod": "T5_K4_001",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG8",
+   "baglam_alani": "pazar arabası",
+   "gorsel_islev": "Hikmet Bey'in anlattıkları yalnız konuşmadadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -60,36 +62,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Nehir, okul gazetesi için bir arıcıyla röportaj yapacak ve hazırlık amacıyla bir plan yazdı.\n\n<b>Röportaj planındaki konuya göre aşağıdaki sorulardan hangisi bu röportaja <u>uygun değildir</u>?</b>",
+   "kok": "Bir muhabir, orman mühendisiyle yaşlı bir çınarın altında konuşmuştur.\n\n<b>Muhabirin hangi sorusu, verilen yanıtları <u>dinlemediğini</u> göstermektedir?</b>",
    "secenekler": [
-    "\"Balı kovandan hangi mevsimde alıyorsunuz?\"",
-    "\"Arılar balı hangi çiçeklerden topluyor?\"",
-    "\"En sevdiğiniz futbol takımı hangisi?\"",
-    "\"Bir kovandan yılda ne kadar bal çıkıyor?\""
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
-   "cevap": "C",
-   "ilke": "Röportaj soruları, belirlenen konuya bağlı olmalıdır; konu dışı sorular iletişimi dağıtır.",
-   "veri": "Planda konu \"Balın kovandan sofraya yolculuğu\" olarak yazılmıştır. A, B ve D bal üretimiyle ilgilidir; C ilgisizdir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Karşıdakini dinleyen kişi, yanıtı verilmiş bir soruyu yeniden sormaz.",
+   "sonuc": "Mühendis ilk yanıtında çınarın yaklaşık altı yüz yaşında olduğunu söylemiştir. Muhabir son sorusunda ağacın yaşını yeniden sormuştur. Bu, ilk yanıtı dinlemediğini gösterir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Konuya uygun: balın toplanma zamanını sorar.",
-    "B": "Konuya uygun: balın kaynağını sorar.",
-    "D": "Konuya uygun: üretim miktarını sorar."
+    "A": "İlk sorunun kısa yanıtlı olmasını kusur sayar; konuşmaya başlamak için uygun bir sorudur.",
+    "B": "Yaşla ilgili ikinci soruyu tekrar sanır; bu soru yaşı değil, yaşın nasıl bulunduğunu sorar.",
+    "C": "Sorunun kuşku bildirmesini kabalık sayar; bu soru, mühendisin örnek alma sözünden doğmuştur."
    },
    "beceri": "konuya uygun soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T5_K4_002.png",
+   "gorsel": "gorseller/T5_K4_002_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Röportaj planı kartı (arıcı)",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 2,
    "kod": "T5_K4_002",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG4",
+   "baglam_alani": "yaşlı çınar",
+   "gorsel_islev": "Soruların sırası ve yanıtlar yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -144,37 +148,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, rehberin anlattıklarıyla ilgili sorusunu sormaya hazırlanıyor.\n\n<b>Defne'nin söz alırken uyması gereken kural hangisidir?</b>",
+   "kok": "Çağan, orman bekçisiyle yaptığı söyleşiyi yazıya geçirirken bir sorusunu unutmuştur.\n\n<b>Boş bırakılan yerde Çağan ne sormuş olabilir?</b>",
    "secenekler": [
-    "Sorusunu müzeden çıkınca sormak",
-    "Rehber konuşurken araya girip yüksek sesle sormak",
-    "Sorusunu Ali'ye fısıldayıp rehberi dinlememek",
-    "Rehberin sözünü bitirmesini bekleyip elini kaldırarak söz istemek"
+    "“Sincap, palamutların hepsini bulabilir mi?”",
+    "“Sincap, palamutları nerede saklıyor?”",
+    "“Meşe ağacı kaç yaşında palamut vermeye başlar?”",
+    "“Sincap, kışın meşe yaprağı mı yer?”"
    ],
-   "cevap": "D",
-   "ilke": "Soru sorarken söz sırasına ve nezakete uyulur.",
-   "veri": "Defne elini kaldırmış; rehberin konuşmasını bitirmesini beklemelidir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "A",
+   "ilke": "Bir yanıtın hangi sorudan doğduğu, yanıtta açıklanan bilgiye bakılarak bulunur.",
+   "sonuc": "Bekçi “Bulamaz” diye başlamış, unutulan palamutların filizlendiğini söylemiştir. Bu yanıt, sincabın bütün palamutları bulup bulamadığını soran bir soruya verilir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: sözü kesmektir.",
-    "C": "Ters ilişki: dinlemeyi bırakmaktır.",
-    "A": "Eksik adım: rehber orada olmayacaktır."
+    "B": "İlk yanıta uyan soruyu seçer; palamutların yere gömüldüğü daha önce söylenmiştir.",
+    "C": "Yanıttaki meşe sözüne takılır; bekçi bir süre söylememiş, unutulan palamutları anlatmıştır.",
+    "D": "Kış ve meşe sözcüklerini birleştirir; yanıtta sincabın ne yediğinden söz edilmez."
    },
    "beceri": "soru sorma kuralı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4b kural",
-   "gorsel": "gorseller/T5_K4_V02.png",
+   "gorsel": "gorseller/T5_K4_004_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Müzede rehber piramit maketini gösteriyor; Defne elini kaldırmış, başının üstünde soru işareti; yanında Ali.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_V02.png"
+    "cizen": "belge.py"
    },
    "no": 4,
    "kod": "T5_K4_004",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG6",
+   "baglam_alani": "sincap",
+   "gorsel_islev": "Eksik sorudan önceki ve sonraki sözler yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -187,36 +192,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Doktor, Ali'ye bir reçete notu verdi. Ali, ilacını doğru kullanmak için nottaki bilgileri okuyor.\n\n<b>Ali, reçete notunda <u>yer almayan</u> bir bilgiyi öğrenmek için doktora hangi soruyu sormalıdır?</b>",
+   "kok": "Asansörde kalan İsmail, görevliyle mesajlaşmaktadır.\n\n<b>İsmail, mesajlarda <u>yer almayan</u> hangi bilgiyi sormalıdır?</b>",
    "secenekler": [
-    "\"Şurubu günde kaç kez içmeliyim?\"",
-    "\"Şurubu yemekten önce mi, sonra mı içmeliyim?\"",
-    "\"Şurubu kaç gün kullanacağım?\"",
-    "\"Her seferinde kaç mililitre içmeliyim?\""
+    "“Bizi asansörden kurtarmaya birileri gelecek mi?”",
+    "“Beklerken yapmamamız gereken bir şey var mı?”",
+    "“Ekip buraya kaç dakikada ulaşır?”",
+    "“Asansör hangi katlar arasında durdu?”"
    ],
    "cevap": "B",
-   "ilke": "Soru, eksik kalan bilgiyi tamamlamak amacıyla sorulur; cevabı bilinen soru konuşmayı ilerletmez.",
-   "veri": "Notta günde kaç kez, kaç ml ve kaç gün yazıyor; yemekle ilişkisi yazmıyor.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Konuşmayı ilerleten soru, verilmiş bilgiyi yinelemez; eksik olanı tamamlar.",
+   "sonuc": "Görevli asansörün yerini, ekibin geldiğini ve süreyi yazmıştır. Beklerken nasıl davranılacağı ise söylenmemiştir. İsmail'in bunu sorması hem gerekli hem yenidir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Cevabı notta var: \"Günde 2 kez\".",
-    "C": "Cevabı notta var: \"7 gün\".",
-    "D": "Cevabı notta var: \"5 ml\"."
+    "A": "En çok merak edilen soruyu seçer; görevli ekibin yola çıktığını yazmıştır.",
+    "C": "Süreyi sormayı gerekli görür; mesajda yirmi dakika bilgisi verilmiştir.",
+    "D": "Yerin bilinmediğini sanır; görevli asansörün ikinci ile üçüncü kat arasında durduğunu bildirmiştir."
    },
    "beceri": "bilgiyi tamamlayan soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7b uygulama",
-   "gorsel": "gorseller/T5_K4_005.png",
+   "gorsel": "gorseller/T5_K4_005_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Hastane sahnesi + reçete notu kartı",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 5,
    "kod": "T5_K4_005",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG9",
+   "baglam_alani": "asansörde kalma",
+   "gorsel_islev": "Verilmiş bilgiler yalnız mesajlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -229,36 +236,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulumuza konuk olan bilim insanı, teleskobunu tanıtıyor.\n\n<b>Bilim insanının sözlerine göre öğrencilerin konuşmayı derinleştirecek en uygun takip sorusu hangisidir?</b>",
+   "kok": "Bir öğrenci, fırıncıya soracağı kısa yanıtlı soruları daha çok şey öğrenmesini sağlayacak biçimde değiştirmiştir.\n\n<b>Üçüncü soruyu <u>aynı yolla</u> değiştirirse hangi soruyu elde eder?</b>",
    "secenekler": [
-    "\"Teleskop ağır mı?\"",
-    "\"Bu kraterler nasıl oluşmuş?\"",
-    "\"Siz de bizim okulda mı okudunuz?\"",
-    "\"Teneffüs ne zaman?\""
+    "“Ekmek bugün çok güzel kabardı, değil mi?”",
+    "“Ekmek mi daha çok kabarır, yoksa çörek mi?”",
+    "“Ekmeğin iyi kabarması için nelere dikkat edersiniz?”",
+    "“Ekmek kaç dakikada kabarır, söyler misiniz?”"
    ],
-   "cevap": "B",
-   "ilke": "Takip sorusu, karşıdakinin söylediğinden yola çıkar.",
-   "veri": "Bilim insanı kraterlerden ve büyüklüklerinden söz ediyor; B bu bilgiyi derinleştiriyor.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "C",
+   "ilke": "“Evet” ya da tek sözcükle bitmeyen açık uçlu sorular, karşıdakini açıklama yapmaya yöneltir.",
+   "sonuc": "İlk iki örnekte “mı” sorusu “neden” ve “nerede zorlanıyorsunuz” gibi açıklama isteyen soruya dönüşmüştür. Üçüncü soruda da açıklama istenmelidir. “Nelere dikkat edersiniz?” bunu sağlar. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Yüzeysel soru: konuyu derinleştirmez.",
-    "C": "Konu dışı: kişisel bir sorudur.",
-    "D": "Konu dışı: söyleşiyle ilgisizdir."
+    "A": "Sözcükleri değiştirmeyi yeterli sayar; “değil mi” yalnız onay ister ve yanıt yine kısadır.",
+    "B": "İki seçenek sunmayı ayrıntı sanır; fırıncı tek sözcükle yanıt verebilir.",
+    "D": "Soru sözcüğü bulunmasına bakar; yanıt bir sayıdan oluşur, açıklama gerekmez."
    },
    "beceri": "takip sorusu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K9 takip",
-   "gorsel": "gorseller/T5_K4_006.png",
+   "gorsel": "gorseller/T5_K4_006_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Sınıf sahnesi + bilim insanının sözleri kartı",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 6,
    "kod": "T5_K4_006",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG14",
+   "baglam_alani": "hamur yoğurma",
+   "gorsel_islev": "Değişikliğin nasıl yapıldığı yalnız tablodaki örneklerden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -271,36 +280,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, köyde yaşayan ninesini telefonla aradı.\n\n<b>Ninesinin sözlerine göre Zeynep'in ona ilgi gösterdiğini belli eden soru hangisidir?</b>",
+   "kok": "Kaya, afişi okuduktan sonra belediyeyi arayacaktır.\n\n<b>Kaya'nın hangi sorusunun yanıtı afişte <u>yoktur</u>?</b>",
    "secenekler": [
-    "\"Köyde hava nasıl?\"",
-    "\"Benim bugünkü sınavımı sormayacak mısın?\"",
-    "\"Ne zamandır rahatsızsın nineciğim, doktora gidebildin mi? Bir ihtiyacın var mı?\"",
-    "\"Neyse, ben kapatıyorum, olur mu?\""
+    "“Fenerimi evden mi getirmeliyim?”",
+    "“Yürüyüşe başlamak için nerede toplanacağız?”",
+    "“Yürüyüş akşam saat kaçta başlayacak?”",
+    "“Yağmur yağarsa yürüyüş yapılacak mı?”"
    ],
-   "cevap": "C",
-   "ilke": "İletişimi sürdürmek için karşıdakinin durumuna yönelik ilgili sorular sorulur.",
-   "veri": "Nine hasta olduğunu söylüyor; C hastalığın süresini, doktora gidip gitmediğini ve ihtiyacını soruyor.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Soru sormadan önce eldeki kaynak okunur; yalnız orada bulunmayan bilgi sorulur.",
+   "sonuc": "Afişte tarih, toplanma yeri, saatler ve fenerlerin nereden alınacağı yazılıdır. Hava kötü olursa ne yapılacağı ise belirtilmemiştir. Bu yüzden yağmur sorusu sorulmalıdır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Konu dışı: ninenin söylediğini dikkate almaz.",
-    "B": "Ben merkezli: konuyu kendine çeker.",
-    "D": "İlgisizlik: konuşmayı keser."
+    "A": "Fenerle ilgili notu okumaz; afişte fenerlerin meydanda dağıtılacağı yazar.",
+    "B": "Yer bilgisinin eksik olduğunu sanır; toplanma yeri Çarşı Meydanı olarak verilmiştir.",
+    "C": "Yalnız tarihe bakar; afişte toplanma 18.30, yürüyüş 19.00 olarak yazılıdır."
    },
    "beceri": "ilgi gösteren soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K6 empati",
-   "gorsel": "gorseller/T5_K4_007.png",
+   "gorsel": "gorseller/T5_K4_007_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "İki panel telefon sahnesi + ninenin sözleri kartı",
+    "tur": "afis",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 7,
    "kod": "T5_K4_007",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG9",
+   "baglam_alani": "fener alayı",
+   "gorsel_islev": "Verilen bilgiler yalnız afiştedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -309,30 +320,29 @@
     "metin",
     "karşılaştırma"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif ile Mert telefonda yazışıyor. Elif, Mert'in yüzünü göremediği ve sesini duyamadığı için onun neden gelemeyeceğini anlayamadı.\n\n<b>Mesajlaşmaya göre Elif'in iletişimi sürdürmek için yazması gereken en uygun mesaj hangisidir?</b>",
+   "kok": "Satıcı, Gülşen'e bir yağmurluk gösterip şöyle demiştir: “Bu yağmurluk su geçirmez, üstelik nefes alır.” Gülşen son sözü anlamamıştır.\n\n<b>Gülşen hangi soruyla konuşmayı <u>kesmeden</u> anlamadığı yeri öğrenebilir?</b>",
    "secenekler": [
-    "\"Sen bilirsin.\"",
-    "\"Gelememene üzüldüm. Bir sorun mu var, yardımcı olabileceğim bir şey var mı?\"",
-    "\"Ben yine de gidiyorum.\"",
-    "\"Neyse, sonra konuşuruz.\""
+    "“Nefes alması ne anlama geliyor, açıklar mısınız?”",
+    "“Su geçirip geçirmediğini söyler misiniz acaba?”",
+    "“Yağmurluk canlı mı ki nefes alsın, olur mu öyle?”",
+    "“Peki, bunun mavi renkli olanı da var mı acaba?”"
    ],
-   "cevap": "B",
-   "ilke": "Yazışmada yüz ifadesi ve ses tonu görülmediği için duygu ve neden açık uçlu sorularla öğrenilmelidir.",
-   "veri": "Elif'in \"Tamam.\" cevabı konuşmayı kesmiş, Mert de bir şey yazamamıştır. B nedeni soruyor ve ilgi gösteriyor.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "A",
+   "ilke": "Anlaşılmayan söz, o söz belirtilerek ve nazikçe sorulduğunda konuşma kopmadan sürer.",
+   "sonuc": "Gülşen'in anlamadığı söz “nefes alır” sözüdür. Bu sözü söyleyip açıklama istemesi, satıcının tam o noktayı anlatmasını sağlar. Öteki sorular ya yanlış yere ya da alaya yönelir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "İlgisizlik: konuşmayı sürdürmez.",
-    "C": "Ben merkezli: Mert'in durumunu sormaz.",
-    "D": "Konuşmayı erteler: nedeni öğrenmez."
+    "B": "Nazik söyleyişe bakar; satıcı yağmurluğun su geçirmediğini söylemiştir, anlaşılmayan yer bu değildir.",
+    "C": "Anlamadığı sözü sormasını yeterli bulur; alaycı söyleyiş konuşmayı bozar.",
+    "D": "Alışverişi sürdüren soruyu seçer; anlaşılmayan söz açıklanmadan konu değişir."
    },
    "beceri": "ortama göre soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7c karşılaştırma",
-   "gorsel": "gorseller/T5_K4_008.png",
+   "gorsel": null,
    "cizim": {
     "tur": "kart",
     "tarif": "Mesajlaşma ekranı (Mert ile Elif)",
@@ -342,7 +352,10 @@
    "no": 8,
    "kod": "T5_K4_008",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG8",
+   "baglam_alani": "yağmurluk",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -355,36 +368,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, öğretmeninin verdiği okuma listesini doldurmak için kütüphaneye geldi.\n\n<b>Listedeki nota göre Can'ın görevliye sorması gereken en uygun soru hangisidir?</b>",
+   "kok": "Muhabir Yeliz, köprünün altında keman çalan bir müzisyenle konuşmadan önce defterine merak ettiklerini yazmıştır.\n\n<b>Hangi soru, Yeliz'in notundaki merakı <u>gidermeye</u> yöneliktir?</b>",
    "secenekler": [
-    "\"Burada kaç yıldır çalışıyorsunuz?\"",
-    "\"Beşinci sınıf öğrencileri için hangi macera ve bilim kitaplarını önerirsiniz?\"",
-    "\"Bu kâğıdı atabilir misiniz?\"",
-    "\"Kütüphane ne zaman yapıldı?\""
+    "“Bu köprünün ne zaman yapıldığını biliyor musunuz?”",
+    "“Çalmak için neden köprünün altını seçtiniz?”",
+    "“Kemanınızı hangi mağazadan satın aldınız?”",
+    "“Haftanın her günü buraya geliyor musunuz?”"
    ],
    "cevap": "B",
-   "ilke": "Soru, konuşmanın amacına hizmet etmelidir.",
-   "veri": "Notta macera ve bilim türünden birer kitap istenmiş; B tam bu ihtiyaca yönelik.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Hazırlanan soru, öğrenilmek istenen bilgiyi doğrudan istemelidir.",
+   "sonuc": "Yeliz'in notunda çarşı ve park dururken müzisyenin sessiz bir köprü altında çalmasına şaşırdığı anlaşılır. Öğrenmek istediği şey bu seçimin nedenidir. Nedeni soran soru notla örtüşür. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Konu dışı: Can'ın amacına hizmet etmez.",
-    "C": "Amaçla çelişir: listeyi doldurması gerekir.",
-    "D": "Konu dışı: kitap seçimiyle ilgisizdir."
+    "A": "Köprü sözcüğüne takılır; Yeliz köprünün yaşını değil, müzisyenin seçimini merak etmektedir.",
+    "C": "Kemanla ilgili olmasına bakar; notta çalgının nereden alındığı geçmez.",
+    "D": "Yerle ilgili soruyu yeterli sayar; geliş sıklığı, neden orayı seçtiğini açıklamaz."
    },
    "beceri": "amaca uygun soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5 amaç",
-   "gorsel": "gorseller/T5_K4_009.png",
+   "gorsel": "gorseller/T5_K4_009_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Kütüphane sahnesi + okuma listesi kartı",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 9,
    "kod": "T5_K4_009",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG7",
+   "baglam_alani": "köprü altı",
+   "gorsel_islev": "Yeliz'in merak ettiği nokta yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -393,40 +408,42 @@
     "metin",
     "nezaket"
    ],
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Duru, otobüs durağında beklerken şoföre otobüsün Kızılay'a gidip gitmediğini soracak. Sınıflarındaki panoda yazanları hatırlıyor.\n\n<b>Panodaki adımların <u>hepsine</u> uyan konuşma hangisidir?</b>",
+   "kok": "Öğrencilerin çiftçi Cemal Bey'e sorduğu sorular konularına göre sayılmıştır. Cemal Bey gülerek, “En az sorduğunuz konu, işimin yarısı!” demiştir.\n\n<b>Cemal Bey'in bu sözünden sonra konuşmayı sürdürmek için hangi soru sorulmalıdır?</b>",
    "secenekler": [
-    "\"Merhaba, bu otobüs Kızılay'a gider mi?\"",
-    "\"Otobüs Kızılay'a gidiyor mu, hemen söyleyin!\"",
-    "\"Kızılay'a gidiyor musunuz? Teşekkürler.\"",
-    "\"İyi günler, bu otobüsün Kızılay'a gidip gitmediğini söyleyebilir misiniz? Teşekkür ederim.\""
+    "“İneklere günde kaç kez yem veriyorsunuz?”",
+    "“Süt sağma işini kim öğretti size?”",
+    "“Tarlayı ekime nasıl hazırlıyorsunuz?”",
+    "“Traktörünüz saatte kaç kilometre gidiyor?”"
    ],
-   "cevap": "D",
-   "ilke": "Nazik bir soru selamla başlar, rica biçiminde sorulur ve teşekkürle biter.",
-   "veri": "D'de selam, rica (\"söyleyebilir misiniz\") ve teşekkür vardır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Konuşmacının verdiği ipucu ile eldeki veri birleştirilerek yeni sorunun konusu bulunur.",
+   "sonuc": "Grafikte en az sorulan konu bir soruyla tarla ve ekimdir. Cemal Bey bu konunun işinin yarısı olduğunu söylemiştir. Tarlanın hazırlanmasını sormak onun anlatmak istediği konuyu açar. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Eksik adım: rica biçimi ve teşekkür yok.",
-    "B": "Kaba dil: emir kipi kullanılmış, selam ve teşekkür yok.",
-    "C": "Eksik adım: selam ve rica yok."
+    "A": "En uzun sütundaki konuyu seçer; hayvanların beslenmesi zaten en çok sorulan konudur.",
+    "B": "Çiftçinin işiyle ilgili olmasına bakar; süt sağma en az sorulan konu değildir.",
+    "D": "Tarlada kullanılan makineyi düşünür; makineler dört soruyla sondan ikinci sıradadır."
    },
    "beceri": "nazik soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K11 nezaket",
-   "gorsel": "gorseller/T5_K4_010.png",
+   "gorsel": "gorseller/T5_K4_010_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Sınıf panosu: nazik soru sormanın üç adımı",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 10,
    "kod": "T5_K4_010",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG15",
+   "baglam_alani": "çiftlik ziyareti",
+   "gorsel_islev": "En az sorulan konu yalnız grafikten bulunur.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -439,37 +456,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "5-C sınıfı, okula gelen bir yazarla söyleşi yaptı. Öğrenciler toplam 24 soru sordu.\n\n<b>Grafiğe göre en çok sorulan soru türü hangisidir?</b>",
+   "kok": "Hilal ile Berat'ın konuşmasındaki sözler karışık verilmiştir.\n\n<b>Konuşmanın doğru sırası hangisidir?</b>",
    "secenekler": [
-    "Evet-hayır",
-    "Açık uçlu",
-    "Konu dışı",
-    "Üçü eşittir."
+    "1 – 2 – 4 – 3",
+    "2 – 1 – 3 – 4",
+    "2 – 4 – 3 – 1",
+    "3 – 4 – 2 – 1"
    ],
    "cevap": "B",
-   "ilke": "En yüksek sütun en çok tercihi gösterir.",
-   "veri": "Açık uçlu 12 ile en yüksektir.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Konuşmada her soru, kendisinden önce söylenen sözden doğar.",
+   "sonuc": "Önce Hilal haberi verir (2). Berat yerini sorar (1). Hilal yaprakların içinde bulduğunu söyler (3). Berat bu yanıttan yola çıkıp onu yaprakların altında nasıl fark ettiğini sorar (4). Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Grafik okuma hatası: 8'dir.",
-    "C": "Grafik okuma hatası: en azdır.",
-    "D": "Grafik okuma hatası: değerler farklıdır."
+    "A": "Soruyla başlaması gerektiğini düşünür; kirpiden henüz söz edilmeden nerede bulunduğu sorulamaz.",
+    "C": "Yaprakların altını yerin söylenmesinden önce sorar; bu bilgi 3 numaralı yanıtta verilmiştir.",
+    "D": "Yanıtı başa alır; “Odunluğun arkasında” sözü ancak bir soruya karşılık söylenebilir."
    },
    "beceri": "grafik okuma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K12 grafik",
-   "gorsel": "gorseller/T5_K4_G01.png",
+   "gorsel": "gorseller/T5_K4_011_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafik: 5-C sınıfının konuk yazarla söyleşide sorduğu soru türleri: açık uçlu 12, evet-hayır 8, konu dışı 4.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.4/T5_K4_G01.png"
+    "cizen": "belge.py"
    },
    "no": 11,
    "kod": "T5_K4_011",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG17",
+   "baglam_alani": "yaralı kirpi",
+   "gorsel_islev": "Karışık verilen sözler yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -482,36 +500,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "5-A sınıfı, okula gelen itfaiyeci Murat Bey'le söyleşi yaptı. Söyleşiden sonra sorulan soruları türlerine göre saydılar.\n\n<b>Grafikteki verilere göre konu dışı sorular, sorulan bütün soruların kaçta kaçıdır?</b>",
+   "kok": "Bir dalgıca dört soru sorulmuş, her yanıtın kaç saniye sürdüğü grafikle gösterilmiştir.\n\n<b><u>İkinci soru</u> hangisi olabilir?</b>",
    "secenekler": [
-    "Beşte biri",
-    "Dörtte biri",
-    "Üçte biri",
-    "Yarısı"
+    "“Kaç yıldır denizin altına dalıyorsunuz?”",
+    "“Sırtınızdaki tüp yirmi kilodan ağır mı?”",
+    "“Bugün hava güzel, yine dalacak mısınız?”",
+    "“Balinayla karşılaşmanızı anlatır mısınız?”"
    ],
-   "cevap": "A",
-   "ilke": "Bir bölümün bütüne oranı, o bölümün sayısı toplam sayıya bölünerek bulunur.",
-   "veri": "Toplam soru: 15 + 9 + 6 = 30. Konu dışı: 6. 6/30 = 1/5.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "D",
+   "ilke": "Açıklama ya da anlatma isteyen soru uzun, bilgisi tek sözcük olan soru kısa yanıt alır.",
+   "sonuc": "Grafikte ikinci yanıt 35 saniyeyle en uzundur. Uzun yanıt için sorunun bir olayı anlattırması gerekir. Balinayla ilk karşılaşmayı anlatmasını istemek bunu sağlar. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Toplamı eksik alma: 6, yalnızca diğer iki türün toplamına (24) bölünmüş.",
-    "C": "Yanlış sütun: evet-hayır sorularının oranına yakın değer seçilmiş.",
-    "D": "Yanlış sütun: açık uçlu soruların oranı (15/30) seçilmiş."
+    "A": "Merak uyandıran bir soru seçer; yanıtı bir sayıdır, 35 saniye sürmez.",
+    "B": "Sorunun uzunluğuna bakar; yanıtı “evet” ya da “hayır”dır.",
+    "C": "Günlük bir soruyu seçer; bu da tek sözcükle yanıtlanabilir."
    },
    "beceri": "oran hesabı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_K4_012.png",
+   "gorsel": "gorseller/T5_K4_012_v2.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Yatay sütun grafik: 5-A sınıfının itfaiyeciye sorduğu soru türleri (15, 9, 6)",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "no": 12,
    "kod": "T5_K4_012",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG7",
+   "baglam_alani": "dalgıç söyleşisi",
+   "gorsel_islev": "Yanıtların süresi yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -524,36 +544,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir konuk yazarla iki ayrı söyleşi yapan 5-B ve 5-D sınıfları, sordukları soruları türlerine göre bir tabloya yazdı ve şu çıkarımlarda bulundu:\n\nI. 5-B'nin sorularının yarısı açık uçludur.\nII. 5-D'de evet-hayır soruları, konu dışı soruların üç katıdır.\nIII. Açık uçlu soru sayısı az olan sınıf, toplamda daha çok soru sormuştur.\n\n<b>Tablodaki verilere göre bu çıkarımlardan hangileri doğrudur?</b>",
+   "kok": "İlke ile Rüzgâr mesajlaşmıştır.\n\n<b>Buna göre</b>\n\nI. Rüzgâr'ın “Nasıl geçti?” sorusu İlke'nin anlatmasına fırsat vermiştir.\nII. İlke'nin “Eh işte” sözü, sorulabilecek yeni bir sorunun ipucudur.\nIII. Rüzgâr'ın son sorusu, seçme konusunu sürdürmüştür.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
    "secenekler": [
-    "I ve II",
     "Yalnız I",
-    "II ve III",
-    "I, II ve III"
+    "I ve II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Çıkarımlar tablodaki sayılarla tek tek karşılaştırılarak doğrulanır.",
-   "veri": "I: 10, 20'nin yarısıdır (doğru). II: 9 = 3 × 3 (doğru). III: Açık uçlu sorusu az olan 5-D'nin toplamı 18, 5-B'ninki 20; yanlış.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "B",
+   "ilke": "Konuşmayı sürdüren kişi, karşısındakinin sözündeki ipuçlarını fark edip onlarla ilgili soru sorar.",
+   "sonuc": "I doğrudur: “Nasıl geçti?” açık uçlu bir sorudur. II doğrudur: “Eh işte” sözü “Ne oldu, zorlandın mı?” gibi bir soruyu bekler. III yanlıştır: Rüzgâr ödeve geçerek konuyu değiştirmiştir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Eksik doğrulama: II de tabloyla desteklenir.",
-    "C": "Ters okuma: III'te toplamlar karıştırılmış.",
-    "D": "Aşırı genelleme: III tabloyla çelişir."
+    "A": "“Eh işte” sözünü sıradan bir yanıt sayar; bu söz, seçmenin tam istediği gibi geçmediğini sezdirir.",
+    "C": "Son iletinin de soru olmasını yeterli bulur; ödev sorusu konuyu değiştirmiştir.",
+    "D": "İpucunu görür ama ilk sorunun konuyu açtığını atlar, ödevi de seçmeyle ilgili sanır."
    },
    "beceri": "grafik yorumu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_K4_013.png",
+   "gorsel": "gorseller/T5_K4_013_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: 5-B ve 5-D sınıflarının söyleşide sorduğu soru türleri",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "no": 13,
    "kod": "T5_K4_013",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG3",
+   "baglam_alani": "bale seçmesi",
+   "gorsel_islev": "Mesajlaşma yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -566,29 +588,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesinde çalışan Ece, okulun aşçısı Fatma Hanım'la röportaj yapacak. Fatma Hanım röportajın başında \"Her gün dört yüz öğrenciye yemek hazırlıyoruz.\" dedi.\n\n<b>Ece'nin röportajı sürdürmek için hazırladığı soru dizilerinden hangisi en uygundur?</b>",
+   "kok": "Dilan ile Koray aynı kaptanla ayrı ayrı konuşmuş, kaptan ikisine de aynı sözü söylemiştir.\n\n<b>Kaptan, fırtınanın devamını kime ve <u>neden</u> anlatmış olabilir?</b>",
    "secenekler": [
-    "\"Benim yemeğimi neden az koydunuz? Tatlı neden yok? Ben makarna istiyorum!\"",
-    "\"Kaç yaşındasınız? Evli misiniz? Arabanız var mı?\"",
-    "\"Yemekler güzel mi? Mutfak büyük mü? Çatal var mı?\"",
-    "\"Dört yüz kişilik yemeği hazırlamaya saat kaçta başlıyorsunuz? Menüyü nasıl belirliyorsunuz? Öğrencilerin en çok sevdiği yemek hangisi?\""
+    "Dilan'a; çünkü sorusu kaptanın son sözünden doğmuştur.",
+    "Dilan'a; çünkü sorusunu önceden kâğıdına hazırlamıştır.",
+    "Koray'a; çünkü her soruda yeni bir konu açmıştır.",
+    "Koray'a; çünkü kısa yanıtlı bir soru seçmiştir."
    ],
-   "cevap": "D",
-   "ilke": "Röportaj soruları; konuya bağlı, açık uçlu ve karşıdakinin anlattığından yola çıkan sorulardır.",
-   "veri": "D'deki sorular söylenene bağlıdır ve ayrıntılı cevap gerektirir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "A",
+   "ilke": "Karşıdakinin son sözünden doğan soru, anlatının kaldığı yerden sürmesini sağlar.",
+   "sonuc": "Kaptan dümenin kırıldığını söylemiştir. Dilan dümensiz nasıl kurtulduklarını sormuş, Koray yemeğe geçmiştir. Olayın devamını isteyen Dilan olduğu için kaptan öyküyü ona sürdürür. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Doğru ama ilgisiz: kişisel ve konu dışıdır.",
-    "C": "Eksik adım: evet-hayır sorularıdır.",
-    "A": "Ters ilişki: şikâyettir, röportaj sorusu değildir."
+    "B": "Kişiyi doğru seçer ama nedeni yanlış bulur; dümen kırılmadan önce bu soru hazırlanamazdı.",
+    "C": "Konu çeşitliliğini üstün sayar; yemek sorusu fırtınanın öyküsünü yarıda bırakır.",
+    "D": "Kısa yanıtın konuşmayı kolaylaştırdığını düşünür; bu yanıt öykünün devamını getirmez."
    },
    "beceri": "röportaj soruları",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5b gerekçe",
    "no": 14,
    "kod": "T5_K4_014",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG1",
+   "baglam_alani": "kaptanla söyleşi",
+   "gorsel_islev": "Kaptanın sözü ve iki soru yalnız kartlardadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K4_014_v2.png",
+   "cizim": {
+    "tur": "kartlar",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "orta",
@@ -601,29 +632,31 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumsuz",
-   "kok": "Konuk yazar, \"İlk kitabımı on yaşındayken bir deftere yazmıştım.\" dedi. Dört öğrenci şu soruları sordu:\n\nEge: \"O defterdeki öyküyü neden yazmak istemiştiniz?\"\nNil: \"O ilk öykü sonradan bir kitapta yayımlandı mı?\"\nBerk: \"Okulumuzun bahçesini beğendiniz mi?\"\nAda: \"On yaşındaki bir çocuk yazar olmak için neler yapmalı?\"\n\n<b>Hangi öğrencinin sorusu yazarın söylediğiyle bağlantılı <u>değildir</u>?</b>",
+   "kok": "Bir öğrenci, “‘Neden’ diye başlayan her soru konuşmayı sürdürür.” demiştir.\n\n<b>Hangi soru bu düşüncenin <u>her zaman</u> doğru olmadığını gösterir?</b>",
    "secenekler": [
-    "Ada",
-    "Ege",
-    "Nil",
-    "Berk"
+    "“Neden o gün eve yürüyerek dönmüştünüz?”",
+    "“Neden en çok kış aylarını seviyorsun?”",
+    "“Neden hep böyle sıkıcı şeyler anlatıyorsun?”",
+    "“Neden çorbaya limonu en son ekliyoruz?”"
    ],
-   "cevap": "D",
-   "ilke": "İletişimi sürdüren soru, karşıdakinin söylediğine dayanır.",
-   "veri": "Bahçe sorusu yazarın anlattığıyla ilgili değildir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Bir sorunun konuşmayı sürdürmesi yalnız ilk sözcüğüne değil, karşıdakini kırıp kırmadığına da bağlıdır.",
+   "sonuc": "“Hep böyle sıkıcı şeyler” sözü karşıdakini yargılar. Kırılan kişi anlatmayı bırakabilir. Soru “neden” ile başladığı hâlde konuşmayı bitirdiği için düşünceyi çürütür. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: söylenene bağlıdır.",
-    "C": "Ters ilişki: söylenene bağlıdır.",
-    "A": "Ters ilişki: söylenene bağlıdır."
+    "A": "Geçmişle ilgili sorunun gereksiz olduğunu düşünür; bu soru bir olayın anlatılmasını sağlar.",
+    "B": "Kişisel bir soruyu konuşmayı kesen soru sayar; karşıdaki nedenlerini rahatça anlatabilir.",
+    "D": "Basit bir merakı önemsiz bulur; bu soru bir açıklama ister ve konuşma sürer."
    },
    "beceri": "bağlantısız soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3b yanlış seçim",
    "no": 15,
    "kod": "T5_K4_015",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG10",
+   "baglam_alani": "akşam sofrası",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -671,29 +704,31 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "Ozan şöyle diyor: \"Soru sormak konuyu bilmediğimi gösterir; bu yüzden hiç soru sormam.\"\n\n<b>Ozan'ın düşüncesi hangi biçimde düzeltilirse doğru olur?</b>",
+   "kok": "Dedesi telefonda Songül'e şöyle demiştir: “Çarşamba günü bize gelirken … (hışırtı) … getirmeyi unutma, kızım.”\n\n<b>Songül, konuşmayı sürdürmek için hangi soruyu sormalıdır?</b>",
    "secenekler": [
-    "\"Soru sormak, konuyu daha iyi anlamamı ve konuşmanın sürmesini sağlar.\"",
-    "\"Soru sormak yalnızca öğretmenlerin işidir.\"",
-    "\"Yalnızca evet-hayır soruları sorarım.\"",
-    "\"Soru sormak konuşmacıyı rahatsız eder.\""
+    "“Dedeciğim, ne getireceğimi duyamadım, yineler misin?”",
+    "“Dedeciğim, size hangi gün geleceğimi söyler misin?”",
+    "“Dedeciğim, telefonun neden hep hışırdıyor senin?”",
+    "“Dedeciğim, tamam, unutmam, görüşürüz, olur mu?”"
    ],
    "cevap": "A",
-   "ilke": "Soru sormak öğrenmenin ve iletişimin parçasıdır.",
-   "veri": "A, soru sormanın anlamaya ve iletişime katkısını belirtir.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Duyulmayan bölüm, neyin eksik kaldığı belirtilerek yeniden sorulur.",
+   "sonuc": "Songül günü ve gideceği yeri duymuştur. Hışırtı yüzünden yalnız getirilecek şeyi kaçırmıştır. Eksik kalan bilgiyi söyleyip yinelemesini istemesi gerekir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: herkes soru sorabilir.",
-    "C": "Eksik adım: iletişimi sınırlar.",
-    "D": "Aşırı genelleme: uygun soru rahatsız etmez."
+    "B": "Duyulmayan yerin gün olduğunu sanır; dede çarşamba gününü söylemiştir.",
+    "C": "Hışırtının nedenine takılır; getirilecek eşya yine öğrenilemez.",
+    "D": "Konuşmayı nazikçe bitirmeyi seçer; neyi unutmaması gerektiğini bilmemektedir."
    },
    "beceri": "soru sorma tutumu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "Tip3d düzeltme",
    "no": 17,
    "kod": "T5_K4_017",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG9",
+   "baglam_alani": "telefonda hışırtı",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -706,29 +741,38 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci, sınıfa gelen itfaiyeciye şu bilgileri öğrenmek istiyor:\nI. Yangının hangi sebeple çıktığını\nII. Yangın tüpünün kullanılma yolunu\nIII. İtfaiyenin olay yerine hangi saatte vardığını\n\n<b>Her bilgi için kullanılması gereken soru sözcüklerinin doğru eşleştirilmesi hangisidir?</b>",
+   "kok": "Bir öğrenci, yargı içeren soruları <u>tarafsız</u> hâle getirmeye çalışmıştır.\n\n<b>Hangi satırda soru hâlâ bir yargı içermektedir?</b>",
    "secenekler": [
-    "I: Neden · II: Nasıl · III: Ne zaman",
-    "I: Nasıl · II: Neden · III: Ne zaman",
-    "I: Neden · II: Ne zaman · III: Nasıl",
-    "I: Ne zaman · II: Nasıl · III: Neden"
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
-   "cevap": "A",
-   "ilke": "Soru sözcüğü, istenen bilginin türüne göre seçilir.",
-   "veri": "Sebep: neden; yöntem: nasıl; zaman: ne zaman.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "C",
+   "ilke": "Tarafsız soru, yanıtı ya da kendi düşüncesini sorunun içine koymaz.",
+   "sonuc": "Üçüncü satırda soru değişmiş ama “sıkıcı” sözü kalmıştır. Bu söz, filmi izleyen kişiye soru soranın yargısını dayatır. Öteki satırlarda “çirkin, kötü, uyudun” gibi yargılar kaldırılmıştır. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: I ile II karışmıştır.",
-    "C": "Karıştırılan kavram: II ile III karışmıştır.",
-    "D": "Karıştırılan kavram: I ile III karışmıştır."
+    "A": "Değiştirmek sözünü beğenmemek sayar; yeni soru resmin çirkin olduğunu söylemez, düşünce ister.",
+    "B": "Zorlanmayı yenilgi sayar; yeni soru oyunculara kötü oynadıklarını söylemeden ne yaşandığını sorar.",
+    "D": "Gecikme sözünü suçlama sanır; geç kalındığı bilinmektedir, yeni soru yalnız nedenini öğrenmek ister."
    },
    "beceri": "soru sözcüğü seçimi",
-   "surum": 1,
+   "surum": 2,
    "mantik": "Tip3k eşleştirme",
    "no": 18,
    "kod": "T5_K4_018",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG4",
+   "baglam_alani": "soruyu düzeltme",
+   "gorsel_islev": "Soruların iki hâli yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K4_018_v2.png",
+   "cizim": {
+    "tur": "tablo",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "kolay",
@@ -741,29 +785,38 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "öncüllü",
-   "kok": "<b>Aşağıdaki sorulardan hangisi karşıdakinin ayrıntılı cevap vermesini sağlayan açık uçlu bir sorudur?</b>",
+   "kok": "Gazeteci, bu haberden sonra Bahar Hanım'ı arayıp şu soruyu sormuştur: “Kuşunuz evin yolunu nasıl bulmuş olabilir?”\n\n<b>Gazetecinin sorusu, haberdeki hangi cümleden doğmuştur?</b>",
    "secenekler": [
-    "\"Kitabın kapağı mavi mi?\"",
-    "\"Kitabınızı beğendiniz mi?\"",
-    "\"Bu kitabı yazarken en çok neler zorladı sizi?\"",
-    "\"Kitabınız iki yüz sayfa mı?\""
+    "“Bahar Hanım ona sekiz yıldır bakıyor.”",
+    "“Üç gün sonra aynı pencereye kondu.”",
+    "“Kanadında küçük bir çizik vardı.”",
+    "“Komşular kuş için kek yaptı.”"
    ],
-   "cevap": "C",
-   "ilke": "Açık uçlu sorular evet-hayır ile cevaplanamaz.",
-   "veri": "B, C ve D evet ya da hayır ile cevaplanır.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "Takip sorusu, metindeki belirli bir bilginin merak uyandıran yanından doğar.",
+   "sonuc": "Soru, kuşun evin yolunu bulmasını merak etmektedir. Haberde papağanın üç gün sonra aynı pencereye konduğu yazılıdır. Yolunu bulduğunu gösteren cümle budur. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: evet-hayır sorusudur.",
-    "A": "Karıştırılan kavram: evet-hayır sorusudur.",
-    "D": "Karıştırılan kavram: evet-hayır sorusudur."
+    "A": "Kuşun eve alışkın olmasını düşünür; bu cümle dönüşü değil, bakım süresini bildirir.",
+    "C": "Yolculukla ilgili ayrıntıya takılır; çizik kuşun başına geleni gösterir, yolu bulduğunu değil.",
+    "D": "Sevindirici sonu seçer; kekin kuşun yolunu bulmasıyla ilgisi yoktur."
    },
    "beceri": "açık-kapalı ayrımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K10 ayırt etme",
    "no": 19,
    "kod": "T5_K4_019",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG18",
+   "baglam_alani": "kayıp papağan",
+   "gorsel_islev": "Haberdeki cümleler yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K4_019_v2.png",
+   "cizim": {
+    "tur": "gazete",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "orta",
@@ -776,29 +829,38 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "öncüllü",
-   "kok": "I. İletişimi sürdürmek için karşıdakinin söylediklerinden yola çıkan sorular sorulur.\nII. Soru sorarken nezaket ifadeleri kullanmak iletişimi kolaylaştırır.\nIII. Konuşmacı konuşurken sözünü kesip hemen soru sormak en doğru davranıştır.\n\n<b>Soru sormayla ilgili bu yargılardan hangileri doğrudur?</b>",
+   "kok": "Bir radyo sunucusu, mağara araştırmacısıyla yapacağı söyleşinin akışını hazırlamıştır.\n\n<b>Buna göre</b>\n\nI. İlk soru, mağarayla ilgili ayrıntılı bilgi almak içindir.\nII. Üçüncü adım, sunucunun konuğu dikkatle dinlemesini gerektirir.\nIII. Son soru, konuğun düşüncesini açıklamasına fırsat verir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
    "secenekler": [
+    "Yalnız II",
     "I ve II",
-    "Yalnız I",
     "I ve III",
     "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Soru sormanın kuralları iletişimi sağlıklı kılar.",
-   "veri": "I ve II doğrudur; söz kesilmez, sıra beklenir (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "cevap": "D",
+   "ilke": "Söyleşide her sorunun ayrı bir işi vardır: rahatlatmak, bilgi almak, yanıtı derinleştirmek ve bitirmek.",
+   "sonuc": "I yanlıştır: “Yolculuğunuz nasıl geçti?” konuğu rahatlatır. II doğrudur: Takip sorusu yanıta göre kurulacağı için dinlemek gerekir. III doğrudur: Öneri istemek konuğa düşüncesini açıklatır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Karıştırılan kavram: III yanlıştır.",
-    "D": "Karıştırılan kavram: III yanlıştır."
+    "A": "Son soruyu yalnız veda sözü sayar; “ne önerirsiniz” sorusu konuğa açıklama yaptırır.",
+    "B": "İlk soruyu mağara yolculuğu sanır; bu soru konuğu rahatlatan bir hâl hatır sorusudur.",
+    "C": "Üçüncü adımın boş bırakıldığını düşünür; oysa soru, konuğun yanıtından doğacaktır."
    },
    "beceri": "soru sorma bilgisi",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1b öncüllü",
    "no": 20,
    "kod": "T5_K4_020",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG3",
+   "baglam_alani": "mağara söyleşisi",
+   "gorsel_islev": "Soruların sırası ve içeriği yalnız akıştadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K4_020_v2.png",
+   "cizim": {
+    "tur": "akis",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   }
  ],
  "set_no": "01"

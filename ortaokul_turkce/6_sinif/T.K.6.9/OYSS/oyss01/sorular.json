@@ -10,84 +10,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tolga, okul gösterisinde kartlarda görülen üç cümleyi sesli okuyacaktır.",
+   "kok": "Sıraç, bir öykünün bu sayfasını radyoda seslendirecektir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her cümlenin taşıdığı duyguyu ve okunurken kullanılması gereken ses tonunun özelliğini yazınız.",
-     "beklenen": "1 sevinç/coşku: canlı, yükselen ses · 2 üzüntü: alçak, yavaş ve yumuşak ses · 3 uyarı: ciddi, kesin ve vurgulu ses",
-     "puan": 6
+     "kok": "<b>Sıraç’ın “Işık söndü!” ve “Geldim, korkma.” sözlerini hangi ses tonuyla okuması gerektiğini yazınız.</b>",
+     "beklenen": "“Işık söndü!” telaşlı, korkulu ve daha yüksek bir sesle; “Geldim, korkma.” yumuşak, sakin ve daha alçak bir sesle okunmalıdır. Kısmi puan: Her sözün tonunu doğru yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Işık söndü!” telaşlı, korkulu ve daha yüksek bir sesle; “Geldim, korkma.” yumuşak, sakin ve daha alçak bir sesle okunmalıdır.",
+      "kismi": "Her sözün tonunu doğru yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bir cümleyi duygusuna uymayan bir tonla okumanın dinleyiciye etkisini kartlardan birini örnek vererek açıklayınız.",
-     "beklenen": "Örnek: 2. cümle neşeli bir tonla okunursa dinleyici üzüntüyü hissetmez, konuşmacının duyarsız olduğunu düşünür; ileti yanlış anlaşılır.",
-     "puan": 6
+     "kok": "<b>Seçtiğiniz tonların nedenini öyküden birer ayrıntıyla açıklayınız.</b>",
+     "beklenen": "İlk sözde kardeş yatağından fırlamıştır, korkmaktadır. İkinci sözde abla elini tutup onu yatıştırmak istemektedir. Kısmi puan: Her söz için ayrıntıya dayanan neden 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlk sözde kardeş yatağından fırlamıştır, korkmaktadır. İkinci sözde abla elini tutup onu yatıştırmak istemektedir.",
+      "kismi": "Her söz için ayrıntıya dayanan neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 sevinç/coşku: canlı, yükselen ses · 2 üzüntü: alçak, yavaş ve yumuşak ses · 3 uyarı: ciddi, kesin ve vurgulu ses; b) Örnek: 2. cümle neşeli bir tonla okunursa dinleyici üzüntüyü hissetmez, konuşmacının duyarsız olduğunu düşünür; ileti yanlış anlaşılır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her cümle 2; b 6 puan.",
-    "sifir": "Duygular belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tolga'nın okuyacağı üç cümle kartı.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_K9_OYSS_01",
    "ogrenme_ciktisi": "T.K.6.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · sesi uygun kullanma",
    "no": 1,
-   "gorsel": "gorseller/T6_K9_OYSS_01.png"
+   "gorsel": "gorseller/T6_K9_OYSS_01_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sena'ya kartta görülen cümleyle ilgili üç farklı soru sorulmuştur. Sena her soruyu aynı cümleyle cevaplayacaktır.",
+   "kok": "Gökay, iki farklı soruya aynı cümleyle yanıt verecektir: “Kilimi geçen kış ninem dokudu.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Sena'nın her soruya cevap verirken vurgulaması gereken sözcüğü ya da söz öbeğini yazınız.",
-     "beklenen": "1. soru: annem · 2. soru: bu sabah · 3. soru: taze çilek",
-     "puan": 6
+     "kok": "<b>Gökay’ın her soruda vurgulaması gereken sözü yazınız.</b>",
+     "beklenen": "1. soruda “ninem”, 2. soruda “geçen kış” vurgulanmalıdır. Kısmi puan: Her doğru söz 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. soruda “ninem”, 2. soruda “geçen kış” vurgulanmalıdır.",
+      "kismi": "Her doğru söz 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Vurgunun yanlış sözcüğe yapılmasının konuşmada yaratacağı sorunu açıklayınız.",
-     "beklenen": "Dinleyici asıl önemli bilginin hangisi olduğunu anlamaz, cevap soruyla örtüşmez ve yanlış anlaşılır.",
-     "puan": 6
+     "kok": "<b>Gökay 1. soruda “kilimi” sözünü vurgularsa soran kişinin ne anlayacağını açıklayınız.</b>",
+     "beklenen": "Soran kişi, başka bir şeyin değil kilimin dokunduğunun belirtildiğini anlar; merak ettiği “kim” bilgisi öne çıkmaz. Kısmi puan: “Yanlış anlar.” deyip ne anlayacağını yazmayan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Soran kişi, başka bir şeyin değil kilimin dokunduğunun belirtildiğini anlar; merak ettiği “kim” bilgisi öne çıkmaz.",
+      "kismi": "“Yanlış anlar.” deyip ne anlayacağını yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1. soru: annem · 2. soru: bu sabah · 3. soru: taze çilek; b) Dinleyici asıl önemli bilginin hangisi olduğunu anlamaz, cevap soruyla örtüşmez ve yanlış anlaşılır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her vurgu 2; b 6 puan.",
-    "sifir": "Vurgu yerleri belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kart: Sena'nın cümlesi ve üç soru.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_K9_OYSS_02",
    "ogrenme_ciktisi": "T.K.6.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · sesi uygun kullanma",
    "no": 2,
-   "gorsel": "gorseller/T6_K9_OYSS_02.png"
+   "gorsel": "gorseller/T6_K9_OYSS_02_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dört öğrencinin sunumu sırasında sınıfın en arka sırasından ses düzeyleri ölçülmüştür. Gri bant, rahatça duyulmak için uygun ses aralığını göstermektedir.",
+   "kok": "Aynı bilgi metni dört gruba farklı hızlarda okunmuş; her grubun metinden hatırladığı bilgi sayısı grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ses düzeyi uygun aralığın dışında kalan öğrencileri ve aralığın altında mı üstünde mi kaldıklarını yazınız.",
-     "beklenen": "Berk 42 dB: altında · Taylan 78 dB: üstünde",
-     "puan": 6
+     "kok": "<b>En çok bilgi hatırlanan hızı ve hız 190’a çıkınca görülen değişimi sayılarla yazınız.</b>",
+     "beklenen": "En çok bilgi dakikada 120 sözcükle okununca hatırlanmıştır: 9 bilgi. Hız 190’a çıkınca sayı 3’e düşmüştür. Kısmi puan: Doğru hız 2 puan, 9 sayısı 2 puan, 3’e düşüş 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En çok bilgi dakikada 120 sözcükle okununca hatırlanmıştır: 9 bilgi. Hız 190’a çıkınca sayı 3’e düşmüştür.",
+      "kismi": "Doğru hız 2 puan, 9 sayısı 2 puan, 3’e düşüş 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu iki öğrenciye ses kullanımıyla ilgili birer öneri yazınız.",
-     "beklenen": "Berk: sesini arka sıraların duyacağı kadar yükseltmeli, nefesini doğru kullanmalı · Taylan: bağırmadan, sesini biraz alçaltarak konuşmalı",
-     "puan": 6
+     "kok": "<b>Dakikada 190 sözcükle konuşan birine, grafikten yararlanarak bir öneri yazınız ve nedenini açıklayınız.</b>",
+     "beklenen": "Öneri: Hızını 120 sözcüğe yaklaştırması, cümle aralarında durması. Neden: Dinleyenler çok hızlı konuşmada bilgileri izleyemez; 190’da yalnız 3 bilgi hatırlanmıştır. Kısmi puan: Öneriyi yazıp nedenini grafikle desteklemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Öneri: Hızını 120 sözcüğe yaklaştırması, cümle aralarında durması. Neden: Dinleyenler çok hızlı konuşmada bilgileri izleyemez; 190’da yalnız 3 bilgi hatırlanmıştır.",
+      "kismi": "Öneriyi yazıp nedenini grafikle desteklemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Berk 42 dB: altında · Taylan 78 dB: üstünde; b) Berk: sesini arka sıraların duyacağı kadar yükseltmeli, nefesini doğru kullanmalı · Taylan: bağırmadan, sesini biraz alçaltarak konuşmalı",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öğrenci 3; b'de her öneri 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: arka sıradan ölçülen ses düzeyleri; Berk 42, Nehir 58, Oya 66, Taylan 78 dB; 55-70 gri bant.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_K9_OYSS_03",
    "ogrenme_ciktisi": "T.K.6.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · sesi uygun kullanma",
    "no": 3,
-   "gorsel": "gorseller/T6_K9_OYSS_03.png"
+   "gorsel": "gorseller/T6_K9_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Türkçemizin zenginliği\" konulu kısa bir konuşma metni yazınız. Metninizde en az bir sevinç, bir uyarı ya da bir hüzün bildiren cümle bulunsun. Ardından metninizin altına; vurgulayacağınız iki sözcüğü, duraklama yapacağınız iki yeri, hangi cümlede sesinizin tonunu nasıl değiştireceğinizi ve sınıfın büyüklüğüne göre ses düzeyinizi nasıl ayarlayacağınızı açıklayan bir \"ses planı\" yazınız. Toplam en az 8 cümle yazınız.",
+   "kok": "Bir köy çeşmesinin yeniden akmasını kutlayan törende konuşacağınızı düşününüz. <b>En az 6 cümlelik bir konuşma metni yazınız; vurgulayacağınız iki sözcüğün altını çiziniz, iki duraklama yerine çizgi (/) koyunuz. Metnin altına, sesinizin tonunu nerede ve neden değiştireceğinizi iki cümleyle açıklayınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Duygu cümlesi içeren kısa konuşma metni ile vurgu, duraklama, ton ve ses düzeyini açıklayan ses planı (en az 8 cümle).",
+   "beklenen": "Çeşmeyle ilgili, başlangıcı ve sonu olan bir konuşma metni; anlamı öne çıkaran iki vurgu; düşüncenin bittiği yerlerde iki duraklama; duygunun değiştiği yeri gösteren ve nedenini söyleyen ton açıklaması. Puanlama: konuşma metni 20, vurgular 10, duraklamalar 10, ton açıklaması 13 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Konuşma metni ve duygu cümlesi 12; iki vurgu (her biri 4) 8; iki duraklama (her biri 4) 8; ton değişimi açıklaması 10; ses düzeyi açıklaması 7; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Metin ve plan yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Vurgu ya da duraklamalardan biri eksikse o ölçütten 5 puan; tonun değişeceği yer yazılıp nedeni yazılmamışsa 7 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_K9_OYSS_05",
    "ogrenme_ciktisi": "T.K.6.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · sesi uygun kullanma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

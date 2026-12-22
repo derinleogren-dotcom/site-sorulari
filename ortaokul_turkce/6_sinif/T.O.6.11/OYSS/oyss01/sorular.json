@@ -10,43 +10,49 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kartlarda Kapadokya'yı anlatan iki farklı metinden bölümler yer almaktadır.",
+   "kok": "Aynı köpekle ilgili bir ilan ile bir günlük sayfasından bölümler yan yana verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki metnin türünü birer gerekçeyle yazınız.",
-     "beklenen": "1. metin: anı (yazar yaşadığını, duygularıyla birinci kişi ağzından anlatır) · 2. metin: bilgilendirici metin/ansiklopedi maddesi (oluşum, yer ve nesnel bilgi verir)",
-     "puan": 6
+     "kok": "<b>İki metinde de bulunan iki ortak bilgiyi yazınız.</b>",
+     "beklenen": "Örnek: Köpeğin adının Boncuk olması ve pazar yerinde kaybolması. Kulağının siyah olması da kabul edilir. Kısmi puan: Her ortak bilgi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Köpeğin adının Boncuk olması ve pazar yerinde kaybolması. Kulağının siyah olması da kabul edilir.",
+      "kismi": "Her ortak bilgi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki metnin amaçlarını karşılaştırınız.",
-     "beklenen": "Anı, yazarın yaşadıklarını ve duygularını paylaşmayı; bilgilendirici metin, okura bölge hakkında nesnel bilgi vermeyi amaçlar.",
-     "puan": 6
+     "kok": "<b>İki metnin yazılış amaçlarını karşılaştırınız.</b>",
+     "beklenen": "İlan, köpeği gören birinin haber vermesini sağlamak için; günlük, yazanın üzüntüsünü ve yaşadığını anlatmak için yazılmıştır. Kısmi puan: Her metnin amacı 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlan, köpeği gören birinin haber vermesini sağlamak için; günlük, yazanın üzüntüsünü ve yaşadığını anlatmak için yazılmıştır.",
+      "kismi": "Her metnin amacı 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1. metin: anı (yazar yaşadığını, duygularıyla birinci kişi ağzından anlatır) · 2. metin: bilgilendirici metin/ansiklopedi maddesi (oluşum, yer ve nesnel bilgi verir); b) Anı, yazarın yaşadıklarını ve duygularını paylaşmayı; bilgilendirici metin, okura bölge hakkında nesnel bilgi vermeyi amaçlar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her tür ve gerekçe 3; b 6 puan.",
-    "sifir": "Türler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kart: Kapadokya anısı ve Kapadokya hakkında bilgilendirici metin.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_O11_OYSS_01",
    "ogrenme_ciktisi": "T.O.6.11. Metinler arası karşılaştırma yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · metinler arası karşılaştırma",
    "no": 1,
-   "gorsel": "gorseller/T6_O11_OYSS_01.png"
+   "gorsel": "gorseller/T6_O11_OYSS_01_v2.png",
+   "baglam_alani": "kayıp köpek",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -92,84 +98,96 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aynı depremi anlatan bir anı ile bir haber metnindeki unsurlar sayılmış ve grafiğe aktarılmıştır.",
+   "kok": "Bir öğrenci “Kar” şiirini, meteoroloji sayfasındaki şu bilgiyle karşılaştıracaktır:\n\n“Kar, havadaki su buharının buz kristallerine dönüşmesiyle oluşur. Kar örtüsü sesi emer, çevre daha sessiz duyulur.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Her metindeki toplam unsur sayısını yazınız.",
-     "beklenen": "Anı: 9 + 4 + 1 + 0 = 14 · Haber: 1 + 0 + 3 + 6 = 10",
-     "puan": 6
+     "kok": "<b>Şiirde ve bilgi metninde ortak olan düşünceyi, şiirden bir dize göstererek yazınız.</b>",
+     "beklenen": "Kar yağınca çevrenin sessizleşmesi ortaktır. Dize: “Sokak parmağını dudağına koydu” ya da “Ayak sesleri bile uykuda”. Kısmi puan: Ortak düşünce 3 puan, ona uygun dize 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kar yağınca çevrenin sessizleşmesi ortaktır. Dize: “Sokak parmağını dudağına koydu” ya da “Ayak sesleri bile uykuda”.",
+      "kismi": "Ortak düşünce 3 puan, ona uygun dize 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak iki metnin anlatımını ve amacını karşılaştırınız.",
-     "beklenen": "Anı duygu ifadeleri ve diyaloglarla yaşananları kişisel olarak anlatır; haber tarih-saat ve sayısal verilerle olayı nesnel biçimde bildirir.",
-     "puan": 6
+     "kok": "<b>Bu ortak düşüncenin iki metinde nasıl farklı anlatıldığını açıklayınız.</b>",
+     "beklenen": "Şiirde sokak ve sesler insan gibi gösterilerek duyguyla anlatılmıştır. Bilgi metninde kar örtüsünün sesi emmesi, yani nedeni açıklanmıştır. Kısmi puan: Yalnız bir metnin anlatımını açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Şiirde sokak ve sesler insan gibi gösterilerek duyguyla anlatılmıştır. Bilgi metninde kar örtüsünün sesi emmesi, yani nedeni açıklanmıştır.",
+      "kismi": "Yalnız bir metnin anlatımını açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Anı: 9 + 4 + 1 + 0 = 14 · Haber: 1 + 0 + 3 + 6 = 10; b) Anı duygu ifadeleri ve diyaloglarla yaşananları kişisel olarak anlatır; haber tarih-saat ve sayısal verilerle olayı nesnel biçimde bildirir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her toplam 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun grafik: anı 9-4-1-0, haber 1-0-3-6 (duygu ifadesi, diyalog, tarih-saat, sayısal veri).",
+    "tur": "siir",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_O11_OYSS_03",
    "ogrenme_ciktisi": "T.O.6.11. Metinler arası karşılaştırma yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · metinler arası karşılaştırma",
    "no": 3,
-   "gorsel": "gorseller/T6_O11_OYSS_03.png"
+   "gorsel": "gorseller/T6_O11_OYSS_03_v2.png",
+   "baglam_alani": "kar üzerine şiir ve bilgi",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Paneller, iki metni görselleştirmektedir: 1. panel 1921'de cepheden yazılan bir mektubu, 2. panel ise bugün askerdeki ağabeyine sesli mesaj gönderen Ali'yi anlatan metne aittir.",
+   "kok": "Köprünün açılışını yazan gazete haberi ile bir balıkçının sözleri karşılaştırılacaktır. Balıkçı şöyle demiştir:\n\n“Köprü güzel oldu, karşıya beş dakikada geçiyoruz. Ama ayakları balıkların yolunu kesti, ağım boş çıkıyor.”",
    "parts": [
     {
      "label": "a",
-     "kok": "İki dönemin iletişim biçimlerini araç ve hız bakımından karşılaştırınız.",
-     "beklenen": "1921: kâğıt mektup, günler/haftalar süren ulaşım · Bugün: telefon, anında ulaşan sesli mesaj",
-     "puan": 5
+     "kok": "<b>Haberde bulunmayan ve yalnız balıkçının söylediği bilgiyi yazınız.</b>",
+     "beklenen": "Köprünün ayakları balıkların yolunu kesmiştir, balıkçının ağı boş çıkmaktadır. Kısmi puan: Yalnız “balık yok” yazıp köprüyle bağ kurmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Köprünün ayakları balıkların yolunu kesmiştir, balıkçının ağı boş çıkmaktadır.",
+      "kismi": "Yalnız “balık yok” yazıp köprüyle bağ kurmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki metnin ortak temasını bir cümleyle yazınız.",
-     "beklenen": "Uzaktaki sevdiklerine ulaşma, özlem ve sevgi",
-     "puan": 6
+     "kok": "<b>Köprü hakkında karar verecek birinin neden iki metni de okuması gerektiğini metinlerden birer bilgiyle açıklayınız.</b>",
+     "beklenen": "Haber köprünün yararını (yolun beş dakikaya inmesi), balıkçı zararını (balığın azalması) gösterir. Yalnız birini okuyan kişi durumun bir yönünü görür. Kısmi puan: Her metinden doğru bilgi 2 puan, ikisini birleştiren açıklama 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Haber köprünün yararını (yolun beş dakikaya inmesi), balıkçı zararını (balığın azalması) gösterir. Yalnız birini okuyan kişi durumun bir yönünü görür.",
+      "kismi": "Her metinden doğru bilgi 2 puan, ikisini birleştiren açıklama 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1921: kâğıt mektup, günler/haftalar süren ulaşım · Bugün: telefon, anında ulaşan sesli mesaj; b) Uzaktaki sevdiklerine ulaşma, özlem ve sevgi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da araç 3, hız 2; b 6 puan.",
-    "sifir": "Karşılaştırma yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki numaralı panel: 1. panelde gece, çadırın önünde asker; çadırın içinde masada kâğıt ve yanan fener; 2. panelde bugün, masada oturan Ali telefona sesli mesaj söylüyor.",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_O11_OYSS_04",
    "ogrenme_ciktisi": "T.O.6.11. Metinler arası karşılaştırma yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · metinler arası karşılaştırma",
    "no": 4,
-   "gorsel": "gorseller/T6_O11_V05.png"
+   "gorsel": "gorseller/T6_O11_OYSS_04_v2.png",
+   "baglam_alani": "köprü haberi",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +195,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kurtuluş Savaşı'nda cepheye cephane taşıyan kağnılarla ilgili iki kısa metin yazınız. Birinci metin bir anı ya da hikâye olsun (en az 4 cümle): olayı bir kişinin gözünden, duygularıyla anlatsın. İkinci metin bilgilendirici bir metin olsun (en az 4 cümle): yer, zaman ve sayısal bilgilere yer versin. Ardından iki metninizi konu, amaç ve anlatım biçimi bakımından karşılaştıran en az 3 cümle yazınız.",
+   "kok": "Bir kış günü köyünüze giden yolun kardan kapandığını düşününüz. <b>Bu olayı önce bir gazete haberi, sonra yolda kalan bir yolcunun günlüğü olarak yazınız; ardından iki metninizi amaç ve anlatım bakımından karşılaştırınız.</b> Her metin en az dört cümle, karşılaştırmanız en az üç cümle olsun.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Kağnılarla taşımacılığı duygu ve bakış açısıyla anlatan en az 4 cümlelik anı/hikâye; yer, zaman ve sayı içeren en az 4 cümlelik bilgilendirici metin; konu, amaç ve anlatım bakımından en az 3 cümlelik karşılaştırma.",
+   "beklenen": "Haber: ne, nerede, ne zaman sorularına yanıt veren, duygudan uzak en az dört cümle. Günlük: aynı olayı “ben” diliyle ve duygularıyla anlatan en az dört cümle. Karşılaştırma: haberin bilgi verme, günlüğün iç dökme amacını ve dillerindeki farkı gösteren en az üç cümle. Puanlama: haber 14, günlük 14, karşılaştırma 15, yazım, noktalama ve düzen 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Anı/hikâye (duygu ve bakış açısı) 14; bilgilendirici metin (yer, zaman, sayı) 14; konu karşılaştırması 6; amaç karşılaştırması 6; anlatım karşılaştırması 6; yazım-noktalama 4; cümle sayıları 3.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Haberde ne, nerede, ne zaman bilgilerinden biri eksikse 4 puan düşülür; günlükte duygu yoksa o ölçütten 7 puan; karşılaştırmada yalnız amaç ya da yalnız anlatım ele alınmışsa 8 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T6_O11_OYSS_05",
    "ogrenme_ciktisi": "T.O.6.11. Metinler arası karşılaştırma yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · metinler arası karşılaştırma",
-   "no": 5
+   "no": 5,
+   "baglam_alani": "aynı olayın iki metni",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

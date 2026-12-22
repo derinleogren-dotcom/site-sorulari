@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Hayvanların yaşam alanları\" yazısı için altı kart hazırlanmıştır. Kartlar kara, deniz ve hava başlıklı üç kutuya yerleştirilecektir.",
+   "kok": "Nurhan Hanım, kasaba çarşısını tanıtan bir yazı için dükkânları not etmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartları üç kutuya göre gruplayınız.",
-     "beklenen": "Kara: at, deve · Deniz: yunus, ahtapot · Hava: kartal, serçe",
-     "puan": 6
+     "kok": "<b>Dükkânları yiyecek satanlar ve onarım yapanlar diye iki gruba ayırarak yazınız.</b>",
+     "beklenen": "Yiyecek satanlar: fırın, manav, kuruyemişçi. Onarım yapanlar: ayakkabı tamircisi, saatçi, bisiklet tamircisi. Kısmi puan: Doğru gruba yazılan her dükkân 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yiyecek satanlar: fırın, manav, kuruyemişçi. Onarım yapanlar: ayakkabı tamircisi, saatçi, bisiklet tamircisi.",
+      "kismi": "Doğru gruba yazılan her dükkân 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Havada uçan hayvanlar\" paragrafının ilk iki cümlesini yazınız.",
-     "beklenen": "Kartal ve serçeyi içeren, gruba uygun iki cümle. Örnek: Gökyüzü birçok hayvanın yaşam alanıdır. Güçlü kanatlarıyla yükseklerde süzülen kartal da şehirlerde sık gördüğümüz serçe de bu gruptandır.",
-     "puan": 6
+     "kok": "<b>Onarım yapanlar grubunu tanıtan iki cümlelik bir paragraf yazınız.</b>",
+     "beklenen": "Gruptaki en az iki dükkânı, ortak özellikleriyle anlatan iki cümle. Örnek: “Çarşının üç dükkânında bozulanlar yeniden işe yarar. Saatçi duran saatleri, tamirciler ayakkabı ve bisikletleri onarır.” Kısmi puan: Tek dükkândan söz eden ya da ortak özelliği söylemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gruptaki en az iki dükkânı, ortak özellikleriyle anlatan iki cümle. Örnek: “Çarşının üç dükkânında bozulanlar yeniden işe yarar. Saatçi duran saatleri, tamirciler ayakkabı ve bisikletleri onarır.”",
+      "kismi": "Tek dükkândan söz eden ya da ortak özelliği söylemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kara: at, deve · Deniz: yunus, ahtapot · Hava: kartal, serçe; b) Kartal ve serçeyi içeren, gruba uygun iki cümle. Örnek: Gökyüzü birçok hayvanın yaşam alanıdır. Güçlü kanatlarıyla yükseklerde süzülen kartal da şehirlerde sık gördüğümüz serçe de bu gruptandır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her doğru grup 2; b'de gruba uygun her cümle 3 puan.",
-    "sifir": "Gruplama yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Altı kart (kartal, yunus, at, ahtapot, serçe, deve) ve Kara, Deniz, Hava başlıklı üç boş kutu.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y10_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.10. Yazısında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda sınıflandırma",
    "no": 1,
-   "gorsel": "gorseller/T6_Y10_OYSS_01.png"
+   "gorsel": "gorseller/T6_Y10_OYSS_01_v2.png",
+   "gorsel_islev": "Notlar yalnız defter sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -92,43 +97,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Altı kart iki satırdaki kutulara yerleştirilecektir: 1. satır \"canlı / cansız\", 2. satır \"doğal / insan yapımı\" ölçütüne göredir.",
+   "kok": "Yekta, köyündeki sesleri sınıflandıran bir paragraf yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "1. ve 2. satırın kutularına girecek kartları yazınız.",
-     "beklenen": "1. satır · Canlı: kuş · Cansız: güneş, ay, bulut, uçak, uçurtma — 2. satır · Doğal: güneş, ay, bulut, kuş · İnsan yapımı: uçak, uçurtma",
-     "puan": 6
+     "kok": "<b>Yekta’nın yazısında ölçüte uymayan cümleyi nedeniyle birlikte yazınız.</b>",
+     "beklenen": "“Üçüncü grupta çok yüksek olanlar vardır.” cümlesi uymaz. Yazı sesleri duyuldukları zamana göre ayırmaktadır, bu cümle ise sesin yüksekliğini ölçüt almıştır. Kısmi puan: Uymayan cümleyi bulup nedenini yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Üçüncü grupta çok yüksek olanlar vardır.” cümlesi uymaz. Yazı sesleri duyuldukları zamana göre ayırmaktadır, bu cümle ise sesin yüksekliğini ölçüt almıştır.",
+      "kismi": "Uymayan cümleyi bulup nedenini yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki satırdaki gruplamayı karşılaştırarak sınıflandırmayla ilgili bir yargı yazınız.",
-     "beklenen": "Aynı ögeler farklı ölçütlere göre farklı gruplara ayrılır; bu yüzden yazmadan önce ölçüt açıkça seçilmelidir.",
-     "puan": 6
+     "kok": "<b>Bu cümleyi, yazının ölçütüne uygun yeni bir grup ve bir örnekle yeniden yazınız.</b>",
+     "beklenen": "Zaman bildiren bir grup ve o zamana uygun örnek. Örnek: “Üçüncü grupta gece duyulanlar vardır: baykuşun ötüşü, bekçi köpeğinin havlaması.” Kısmi puan: Zamana uygun grubu yazıp örnek vermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Zaman bildiren bir grup ve o zamana uygun örnek. Örnek: “Üçüncü grupta gece duyulanlar vardır: baykuşun ötüşü, bekçi köpeğinin havlaması.”",
+      "kismi": "Zamana uygun grubu yazıp örnek vermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1. satır · Canlı: kuş · Cansız: güneş, ay, bulut, uçak, uçurtma — 2. satır · Doğal: güneş, ay, bulut, kuş · İnsan yapımı: uçak, uçurtma; b) Aynı ögeler farklı ölçütlere göre farklı gruplara ayrılır; bu yüzden yazmadan önce ölçüt açıkça seçilmelidir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her satır 3; b 6 puan.",
-    "sifir": "Gruplama yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Altı kart (güneş, ay, bulut, uçak, uçurtma, kuş); 1. satır canlı/cansız, 2. satır doğal/insan yapımı boş kutuları.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y10_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.10. Yazısında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda sınıflandırma",
    "no": 3,
-   "gorsel": "gorseller/T6_Y10_OYSS_03.png"
+   "gorsel": "gorseller/T6_Y10_OYSS_03_v2.png",
+   "gorsel_islev": "Okunacak bölüm yalnız kitap sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "6-D sınıfında \"Meslekler\" temasında yazılan 30 yazıda bilgilerin hangi ölçüte göre gruplandığı grafikte gösterilmiştir.",
+   "kok": "Bir halk kütüphanesi, bir günde gelen okurları geliş amacına göre sınıflandırmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok kullanılan ölçütü ve ölçütü belirtilmemiş yazı sayısını yazınız.",
-     "beklenen": "En çok: çalışma yeri (11) · Ölçüt belirtilmemiş: 4 yazı",
-     "puan": 6
+     "kok": "<b>Grafiğe göre en kalabalık ve en küçük grubu, aralarındaki sayı farkıyla birlikte yazınız.</b>",
+     "beklenen": "En kalabalık grup ders çalışanlar (45), en küçük grup etkinliğe katılanlardır (10). Fark 45 - 10 = 35’tir. Kısmi puan: İki grubu doğru yazan 3 puan, farkı doğru bulan 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "En kalabalık grup ders çalışanlar (45), en küçük grup etkinliğe katılanlardır (10). Fark 45 - 10 = 35’tir.",
+      "kismi": "İki grubu doğru yazan 3 puan, farkı doğru bulan 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Meslekler\" yazısı için grafikte olmayan bir ölçüt önerip bu ölçüte göre üç grup ve her gruba bir örnek yazınız.",
-     "beklenen": "Örnek: Çalışma saati · gündüz çalışanlar (öğretmen), gece çalışanlar (fırıncı), nöbetle çalışanlar (hemşire)",
-     "puan": 6
+     "kok": "<b>Okurlar için başka bir ölçüt belirleyerek bu ölçüte göre üç grup yazınız.</b>",
+     "beklenen": "Tek ölçüte dayanan ve çakışmayan üç grup. Örnek ölçüt, geldikleri saat: sabah gelenler, öğleden sonra gelenler, akşam gelenler. Yaş ya da kalış süresi gibi ölçütler de kabul edilir. Kısmi puan: Ölçüt 3 puan, üç uygun grup 3 puandır; gruplar çakışıyorsa grup puanı verilmez.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tek ölçüte dayanan ve çakışmayan üç grup. Örnek ölçüt, geldikleri saat: sabah gelenler, öğleden sonra gelenler, akşam gelenler. Yaş ya da kalış süresi gibi ölçütler de kabul edilir.",
+      "kismi": "Ölçüt 3 puan, üç uygun grup 3 puandır; gruplar çakışıyorsa grup puanı verilmez.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) En çok: çalışma yeri (11) · Ölçüt belirtilmemiş: 4 yazı; b) Örnek: Çalışma saati · gündüz çalışanlar (öğretmen), gece çalışanlar (fırıncı), nöbetle çalışanlar (hemşire)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bilgi 3; b'de ölçüt 2, gruplar ve örnekler 4 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik, 30 yazı: çalışma yeri 11, ilgili alan 9, kullanılan araçlar 6, ölçüt belirtilmemiş 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y10_OYSS_04",
    "ogrenme_ciktisi": "T.Y.6.10. Yazısında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda sınıflandırma",
    "no": 4,
-   "gorsel": "gorseller/T6_Y10_OYSS_04.png"
+   "gorsel": "gorseller/T6_Y10_OYSS_04_v2.png",
+   "gorsel_islev": "Veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Farklı ülkelerde çocuk oyunları\" konulu bir yazı yazınız. Yazmadan önce oyunları sınıflandırmak için bir ölçüt seçiniz (oynandığı yer, oyuncu sayısı, kullanılan araç vb.) ve bu ölçüte göre en az üç grup belirleyiniz. Yazınızda her grubu ayrı bir paragrafta, en az birer örnekle anlatınız; giriş paragrafında hangi ölçütü kullandığınızı belirtiniz. Yazınız en az 8 cümle olsun.",
+   "kok": "“Çevremdeki Meslekler” ya da “Evimizdeki Eşyalar” konularından birini seçiniz. <b>Seçtiğiniz konuda sınıflandırmaya dayalı bir yazı yazınız: Giriş paragrafında ölçütünüzü ve gruplarınızı söyleyiniz, gelişmede her grubu ayrı paragrafta örneklerle anlatınız, sonuçta vardığınız yargıyı yazınız.</b> En az üç grup oluşturunuz ve yazınıza gruplarınızı gösteren küçük bir tablo ekleyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ölçütü girişte belirtilmiş, en az üç grubu ayrı paragraflarda örnekleriyle anlatan en az 8 cümlelik sınıflandırma yazısı.",
+   "beklenen": "Ölçütü ve grupları bildiren giriş; tek ölçüte göre ayrılmış, çakışmayan en az üç grubu örneklerle anlatan paragraflar; yazıyla uyumlu tablo ve bir yargı cümlesi. Puanlama: ölçüt ve giriş 12, gruplar ve örnekler 21, tablo 9, sonuç ile yazım ve noktalama 11 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ölçütün girişte belirtilmesi 8; ölçüt birliği 10; üç grup 9; her gruba örnek 9; her grubun ayrı paragrafta olması 6; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Her uygun grup ve örneği 7 puandır; gruplardan biri başka ölçüte dayanıyorsa o gruba puan verilmez. Tablo yazıyla uyuşmuyorsa 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_Y10_OYSS_05",
    "ogrenme_ciktisi": "T.Y.6.10. Yazısında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda sınıflandırma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

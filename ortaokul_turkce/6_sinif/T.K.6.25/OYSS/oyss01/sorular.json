@@ -51,43 +51,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta yapılacak sunum için iki farklı yerleşim planı hazırlanmıştır.",
+   "kok": "Yavuz, bir masalı anlatırken söyleyeceği cümleleri ve düşündüğü hareketleri kartlara yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki planın farklarını yazınız.",
-     "beklenen": "1: konuşmacı dinleyicilerin arkasında, perdeden uzakta; dinleyiciler perdeye dönük, konuşmacıyı görmüyor · 2: konuşmacı perdenin yanında, dinleyiciler U biçiminde ona dönük",
-     "puan": 6
+     "kok": "<b>Sözle uyuşmayan hareketi bulup nedenini yazınız.</b>",
+     "beklenen": "2. karttaki hareket uyuşmaz; korkan tavşan küçülüp saklanır, kolları iki yana açmak ise genişlik ya da sevinç anlatır. Kısmi puan: Kartı doğru bulan 3 puan, nedenini yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2. karttaki hareket uyuşmaz; korkan tavşan küçülüp saklanır, kolları iki yana açmak ise genişlik ya da sevinç anlatır.",
+      "kismi": "Kartı doğru bulan 3 puan, nedenini yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. planın konuşmaya katkısını açıklayınız.",
-     "beklenen": "Herkes konuşmacıyı ve perdeyi birlikte görür; konuşmacı herkesle göz teması kurabilir, beden dilini kullanabilir.",
-     "puan": 6
+     "kok": "<b>Uyuşmayan hareketin yerine uygun bir hareket ve bir yüz ifadesi öneriniz.</b>",
+     "beklenen": "Örnek: Omuzlarını içeri çekip çömelmek; gözlerini açıp dudaklarını sıkmak. (Korku ve küçülme anlatan başka hareketler kabul edilir.) Kısmi puan: Uygun hareket 3 puan, uygun yüz ifadesi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Omuzlarını içeri çekip çömelmek; gözlerini açıp dudaklarını sıkmak. (Korku ve küçülme anlatan başka hareketler kabul edilir.)",
+      "kismi": "Uygun hareket 3 puan, uygun yüz ifadesi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: konuşmacı dinleyicilerin arkasında, perdeden uzakta; dinleyiciler perdeye dönük, konuşmacıyı görmüyor · 2: konuşmacı perdenin yanında, dinleyiciler U biçiminde ona dönük; b) Herkes konuşmacıyı ve perdeyi birlikte görür; konuşmacı herkesle göz teması kurabilir, beden dilini kullanabilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her plan 3; b 6 puan.",
-    "sifir": "Planlar karşılaştırılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kuşbakışı plan: 1 konuşmacı sıraların arkasında; 2 konuşmacı perde yanında, dinleyiciler U düzeninde.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_K25_OYSS_02",
    "ogrenme_ciktisi": "T.K.6.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · beden dili ve mekân",
    "no": 2,
-   "gorsel": "gorseller/T6_K25_OYSS_02.png"
+   "gorsel": "gorseller/T6_K25_OYSS_02_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dört öğrencinin sunumları kaydedilmiş; dinleyicilerle göz teması kurdukları sürenin yüzdesi ve dinleyicilerin sunuma verdiği ortalama puan tabloya işlenmiştir.",
+   "kok": "Bir konuşma dört ayrı düzende yapılmış; dinleyenlerin yüzde kaçının konuşmacıyı rahatça gördüğü grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Göz teması oranı en yüksek ve en düşük öğrencileri yüzdeleriyle yazınız.",
-     "beklenen": "En yüksek: Nil (%85) · En düşük: Arda (%25)",
-     "puan": 6
+     "kok": "<b>En iyi ve en kötü görüş sağlayan düzeni yüzdeleriyle yazınız.</b>",
+     "beklenen": "En iyi: yarım daire, %95. En kötü: tam halka, %50. Kısmi puan: Her doğru düzen 2 puan, yüzdesi 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En iyi: yarım daire, %95. En kötü: tam halka, %50.",
+      "kismi": "Her doğru düzen 2 puan, yüzdesi 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tablodan göz teması ile dinleyici puanı arasındaki ilişkiyi yazıp göz temasının konuşmaya bir katkısını açıklayınız.",
-     "beklenen": "Göz teması arttıkça dinleyici puanı artmıştır · Göz teması dinleyicinin ilgisini canlı tutar, konuşmacıya güven ve içtenlik katar.",
-     "puan": 6
+     "kok": "<b>Tam halka düzeninde görüşün neden düşük olduğunu ve bu düzende konuşmacının ne yapabileceğini açıklayınız.</b>",
+     "beklenen": "Halkanın ortasındaki konuşmacı her an dinleyenlerin bir bölümüne sırtını döner. Konuşurken yavaşça dönerek herkese sırayla yönelebilir ya da halkaya katılabilir. Kısmi puan: Yalnız nedeni ya da yalnız öneriyi yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Halkanın ortasındaki konuşmacı her an dinleyenlerin bir bölümüne sırtını döner. Konuşurken yavaşça dönerek herkese sırayla yönelebilir ya da halkaya katılabilir.",
+      "kismi": "Yalnız nedeni ya da yalnız öneriyi yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En yüksek: Nil (%85) · En düşük: Arda (%25); b) Göz teması arttıkça dinleyici puanı artmıştır · Göz teması dinleyicinin ilgisini canlı tutar, konuşmacıya güven ve içtenlik katar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öğrenci 3; b'de ilişki 3, katkı 3 puan.",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: Arda %25/4, Nil %85/9, Ece %60/7, Kaan %40/5 (göz teması/dinleyici puanı).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_K25_OYSS_03",
    "ogrenme_ciktisi": "T.K.6.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · beden dili ve mekân",
    "no": 3,
-   "gorsel": "gorseller/T6_K25_OYSS_03.png"
+   "gorsel": "gorseller/T6_K25_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Pınar, okul gezisi hakkında yapacağı konuşmadan dört cümleyi kartlara yazmış ve her cümlede hangi beden hareketini kullanacağını düşünmektedir.",
+   "kok": "Bir romanda iki kardeşin aynı haberi ailelerine verişi anlatılmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartlardaki her cümle için uygun bir el ya da beden hareketi yazınız.",
-     "beklenen": "Örnek: 1 işaret parmağını kaldırmak · 2 kollarını iki yana açmak · 3 elini göğsüne koymak · 4 avuçlarını yukarı açıp omuzları hafifçe kaldırmak",
-     "puan": 5
+     "kok": "<b>İki kardeşin beden dilini, metinden birer ayrıntıyla karşılaştırınız.</b>",
+     "beklenen": "Cihan sevincini belli eder: kapıyı açar açmaz kollarını açar, herkese bakar. Suat çekingendir: eşikte durur, ayakkabısına bakar. Kısmi puan: Her kardeş için doğru yorum ve ayrıntı 2,5 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Cihan sevincini belli eder: kapıyı açar açmaz kollarını açar, herkese bakar. Suat çekingendir: eşikte durur, ayakkabısına bakar.",
+      "kismi": "Her kardeş için doğru yorum ve ayrıntı 2,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Seçtiğiniz hareketlerden birinin cümlenin anlamını nasıl güçlendirdiğini açıklayınız.",
-     "beklenen": "Örnek: Kolları iki yana açmak, ağacın gövdesinin genişliğini dinleyicinin gözünde canlandırır.",
-     "puan": 6
+     "kok": "<b>Aile, Suat’ın sözüne neden inanmakta zorlanmış olabilir? Beden diliyle söz arasındaki ilişkiyi kullanarak açıklayınız.</b>",
+     "beklenen": "Suat “Çok sevindim.” der ama bakışlarını kaçırır, omuzları düşüktür. Beden dili sözüyle çeliştiği için ailesi gerçek duygusunun başka olduğunu düşünür. Kısmi puan: “Üzgün görünüyordu.” deyip çelişkiyi açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Suat “Çok sevindim.” der ama bakışlarını kaçırır, omuzları düşüktür. Beden dili sözüyle çeliştiği için ailesi gerçek duygusunun başka olduğunu düşünür.",
+      "kismi": "“Üzgün görünüyordu.” deyip çelişkiyi açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Örnek: 1 işaret parmağını kaldırmak · 2 kollarını iki yana açmak · 3 elini göğsüne koymak · 4 avuçlarını yukarı açıp omuzları hafifçe kaldırmak; b) Örnek: Kolları iki yana açmak, ağacın gövdesinin genişliğini dinleyicinin gözünde canlandırır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her hareket 1,5; b 6 puan.",
-    "sifir": "Hareketler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört konuşma cümlesi kartı.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_K25_OYSS_04",
    "ogrenme_ciktisi": "T.K.6.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · beden dili ve mekân",
    "no": 4,
-   "gorsel": "gorseller/T6_K25_OYSS_04.png"
+   "gorsel": "gorseller/T6_K25_OYSS_04_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzun konferans salonunda \"Geleneksel el sanatlarımız\" konulu bir konuşma yapacağınızı düşününüz. Bu konuşmada beden dilinizi ve mekânı nasıl kullanacağınızı anlatan bir plan yazınız. Planınızda nerede duracağınızı ve neden; duruşunuzu ve göz temasınızı; en az iki jestinizi hangi sözlerle birlikte kullanacağınızı; konuşmayı nasıl başlatıp bitireceğinizi açıklayınız. Yazınız en az 8 cümle olsun.",
+   "kok": "Bir müzede, akülü sandalye kullananların da bulunduğu 20 kişilik bir gruba eski bir gemi maketini tanıtacağınızı düşününüz. <b>Nerede duracağınızı, grubu nasıl yerleştireceğinizi, hangi sözlerle hangi iki hareketi yapacağınızı ve konuşmayı nasıl bitireceğinizi nedenleriyle anlatan bir plan yazınız.</b> Yazınız en az 8 cümle olsun.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Mekân, duruş, göz teması, en az iki jest ve başlangıç-kapanışı içeren en az 8 cümlelik beden dili ve mekân planı.",
+   "beklenen": "Maketi kapatmayan bir duruş yeri ve nedeni; akülü sandalye kullananların önde, açık bir alanda bulunduğu, herkesin gördüğü yerleşim; sözle eşleşen iki hareket (ör. “Yelkeni bu kadar genişti.” derken kolları açmak); göz temasıyla teşekkür edilen bir bitiş. Puanlama: duruş yeri 13, yerleşim 14, hareketler 14, bitiş ile yazım 12 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Mekân kullanımı ve gerekçe 10; duruş ve göz teması 10; iki jest ve uygun söz (her biri 6) 12; başlangıç ve kapanış 8; konuya uygunluk 5; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Plan yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Yer ya da yerleşim yazılıp nedeni belirtilmemişse o ölçütten 6 puan; hareketlerden yalnız biri sözle eşleşiyorsa 7 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_K25_OYSS_05",
    "ogrenme_ciktisi": "T.K.6.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · beden dili ve mekân",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

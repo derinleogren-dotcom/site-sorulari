@@ -43,7 +43,7 @@ def kur(e,r):
             b=p['beklenen']+(f" Kısmi puan: {p['kismi']}" if p.get('kismi') else ' Kısmi puan yoktur.')
             q['parts'].append({'label':'abcd'[i],'kok':p['kok'],'beklenen':b,'puan':p['puan'],'puanlama':{'tam_cevap':p['beklenen'],'kismi':p.get('kismi') or 'Kısmi puan yoktur.','sifir':'Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır.'}})
         q.pop('beklenen',None); q.pop('puanlama_anahtari',None)
-    if r['karar']!='birak': q['surum']=int(e.get('surum') or 1)+1
+    if r['karar']!='birak': q['surum']=2 if e.get('duzeltme') else int(e.get('surum') or 1)+1
     q['duzeltme']=r['karar']; return q
 def main(k,kontrol):
     k=os.path.abspath(k); S=json.load(open(f'{k}/sorular.json')); R=json.load(open(f'{k}/duzeltme.json'))['sorular']; by={r['no']:r for r in R}; hata=[]
@@ -82,7 +82,8 @@ def main(k,kontrol):
                 a='dosya' if b['tur']=='sahne' else 'sahne'; p=sahne(kod); b[a]=p or '@'
                 if not p: bekle[kod]={'no':n['no'],'soru':n,'belge':b}; 
             if kod not in bekle: bel[kod+'_v2']=b
-        elif 'gorsel' in r: n['gorsel']=r['gorsel']; 
+        elif 'gorsel' in r: n['gorsel']=r['gorsel']
+        elif r['karar']=='yenile' and n.get('gorsel'): n['gorsel']=None; n['uyaran']='metin'
         if n.get('gorsel') is None and re.search(r'görsel|grafikte|grafiğe göre|tabloya göre|afişte',duz(n['kok']).lower()) and r['karar']!='birak': hata.append(f"S{n['no']}: görselden söz ediyor, görsel yok")
         hata+= [f"S{n['no']}: {x}" for x in denetle(n,r)]
     g=sum(1 for n,_ in yeni if n.get('gorsel')); T='OYSS' not in k

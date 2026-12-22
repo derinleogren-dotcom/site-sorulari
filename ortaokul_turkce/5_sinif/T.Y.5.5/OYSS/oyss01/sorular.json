@@ -10,84 +10,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir öykü yarışmasında katılımcılardan bu resimden yola çıkmaları istendi.",
+   "kok": "Bir yazarlık kulübünde Hüma, üç torbadan birer kart çekmiştir. Öyküsünü bu üç kartla kuracaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Resimdeki alışılmışın dışındaki durumu yazınız.",
-     "beklenen": "Kedinin kask takıp uzayda roketin yanında süzülmesi",
-     "puan": 4
+     "kok": "<b>Karttaki kahramanın hangi yönüyle alışılmışın dışında olduğunu açıklayınız.</b>",
+     "beklenen": "Pusula yön gösteren bir araçtır ve unutmaz; buradaki pusula ise kuzeyi unutmaktadır. (Bir eşyanın insan gibi unutkan olmasını söyleyen cevap da kabul edilir.) Kısmi puan: “Unutkan olması” deyip bunun neden alışılmadık olduğunu açıklamayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Pusula yön gösteren bir araçtır ve unutmaz; buradaki pusula ise kuzeyi unutmaktadır. (Bir eşyanın insan gibi unutkan olmasını söyleyen cevap da kabul edilir.)",
+      "kismi": "“Unutkan olması” deyip bunun neden alışılmadık olduğunu açıklamayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kedinin uzaya nasıl gittiğini açıklayan iki cümlelik bir öykü başlangıcı yazınız.",
-     "beklenen": "Örnek: Yıldızlara bakmayı çok seven kedi Pamuk, bir gece roket maketine girdi. Sabah gözlerini açtığında kendini Satürn'ün yanında buldu.",
-     "puan": 7
+     "kok": "<b>Üç kartı da kullanarak öykünün ilk iki cümlesini yazınız.</b>",
+     "beklenen": "Örnek: “Karlar altındaki istasyonda bütün trenler aynı yöne gidiyordu. Çünkü şefin cebindeki pusula, o sabah kuzeyin neresi olduğunu unutmuştu.” Kahramanı, yeri ve sorunu birbirine bağlayan her iki cümle kabul edilir. Kısmi puan: Her kartın kullanılması 1 puan, kartların neden-sonuçla birbirine bağlanması 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Karlar altındaki istasyonda bütün trenler aynı yöne gidiyordu. Çünkü şefin cebindeki pusula, o sabah kuzeyin neresi olduğunu unutmuştu.” Kahramanı, yeri ve sorunu birbirine bağlayan her iki cümle kabul edilir.",
+      "kismi": "Her kartın kullanılması 1 puan, kartların neden-sonuçla birbirine bağlanması 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Kedinin kask takıp uzayda roketin yanında süzülmesi; b) Örnek: Yıldızlara bakmayı çok seven kedi Pamuk, bir gece roket maketine girdi. Sabah gözlerini açtığında kendini Satürn'ün yanında buldu.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 4; b'de her cümle 3, ilişkilendirme 1 puan.",
-    "sifir": "Kurgu yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Uzay boşluğunda kask takmış kedi roketin yanında süzülüyor; arkada Satürn.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y5_OYSS_01",
    "ogrenme_ciktisi": "T.Y.5.5. Yaratıcı yazı yazabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yaratıcı yazı",
    "no": 1,
-   "gorsel": "gorseller/T5_Y5_V03.png"
+   "gorsel": "gorseller/T5_Y5_OYSS_01_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, kütüphanede yaşadığı bu hayalî olayı öyküye dönüştürecek.",
+   "kok": "Rüzgâr, bir pazar sabahı mahalle maçını izlerken not almıştır. Bu notlardan olağanüstü bir öykü çıkaracaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kitaptan çıkan asker ile Can arasında geçen iki cümlelik bir konuşma yazınız.",
-     "beklenen": "Örnek: Asker: \"Ben bu kitapta yüz yıldır bekliyorum, beni buldun!\" Can: \"Peki kalene nasıl döneceksin?\"",
-     "puan": 6
+     "kok": "<b>Notlardaki gerçek bir ayrıntıyı seçip onu hayalî bir olaya dönüştüren bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Sekip duran top, meğer kaçacak bir delik arıyormuş.” Nottan alınan ayrıntı (yamalı top, hırka kale, balkondaki kadın) belli olmalı, olay gerçekte olmayan bir özellik taşımalıdır. Kısmi puan: Ayrıntıyı alıp yalnız gerçek bir olay yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Sekip duran top, meğer kaçacak bir delik arıyormuş.” Nottan alınan ayrıntı (yamalı top, hırka kale, balkondaki kadın) belli olmalı, olay gerçekte olmayan bir özellik taşımalıdır.",
+      "kismi": "Ayrıntıyı alıp yalnız gerçek bir olay yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Öykünüzü zenginleştirmek için bildiğiniz ya da okuduğunuz bir bilgiden nasıl yararlanacağınızı yazınız.",
-     "beklenen": "Örnek: Tarih dersinde öğrendiğim kale ve gemi bilgilerini askerin anlattıklarına eklerim.",
-     "puan": 6
+     "kok": "<b>Notlarda görme duyusu dışındaki bir duyuya seslenen ayrıntıyı bulup bu ayrıntının öyküye katkısını açıklayınız.</b>",
+     "beklenen": "Ayrıntı: teneke sesi (işitme) ya da taze ekmek kokusu (koklama). Katkısı: Okurun kendini o sokakta hissetmesi, olayın canlı ve inandırıcı olması. Kısmi puan: Ayrıntıyı doğru bulan 3 puan, katkısını doğru açıklayan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ayrıntı: teneke sesi (işitme) ya da taze ekmek kokusu (koklama). Katkısı: Okurun kendini o sokakta hissetmesi, olayın canlı ve inandırıcı olması.",
+      "kismi": "Ayrıntıyı doğru bulan 3 puan, katkısını doğru açıklayan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: Asker: \"Ben bu kitapta yüz yıldır bekliyorum, beni buldun!\" Can: \"Peki kalene nasıl döneceksin?\"; b) Örnek: Tarih dersinde öğrendiğim kale ve gemi bilgilerini askerin anlattıklarına eklerim.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her cümle 3; b 6 puan.",
-    "sifir": "Konuşma yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Masadaki açık kitabın sayfalarından kale yükseliyor, küçük bir asker ve gemi çıkıyor; Can hayretle bakıyor.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y5_OYSS_02",
    "ogrenme_ciktisi": "T.Y.5.5. Yaratıcı yazı yazabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yaratıcı yazı",
    "no": 2,
-   "gorsel": "gorseller/T5_Y5_V04.png"
+   "gorsel": "gorseller/T5_Y5_OYSS_02_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -133,43 +143,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali bu evin kapısını çaldığında içeride onu biri karşılayacak.",
+   "kok": "Yaman, “Ters Kasaba” öyküsünün taslağını yazmış; kasabanın kuralını da başa koymuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Elma evin içinde yaşayan bir kahraman belirleyiniz ve onun alışılmadık bir özelliğini yazınız.",
-     "beklenen": "Örnek: Gözlüklü kurtçuk Kıtır; kitap okumayı çok sever, her sayfayı okuyunca yer.",
-     "puan": 5
+     "kok": "<b>Taslakta kasabanın kuralına uymayan cümlenin numarasını, gerekçesiyle yazınız.</b>",
+     "beklenen": "III. cümle. Kurala göre istenen şeyin tersi söylenir; müşteri ekmek istediği hâlde “Ekmek istiyorum.” demiştir. Kısmi puan: Yalnız “III” yazıp gerekçe göstermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "III. cümle. Kurala göre istenen şeyin tersi söylenir; müşteri ekmek istediği hâlde “Ekmek istiyorum.” demiştir.",
+      "kismi": "Yalnız “III” yazıp gerekçe göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ali ile bu kahraman arasında geçen bir olayı, duyulara seslenen en az iki ayrıntı kullanarak üç cümleyle yazınız.",
-     "beklenen": "Örnek: Kapı gıcırdayarak açıldı. İçeriden mis gibi elmalı turta kokusu geldi. Kıtır, Ali'yi kırmızı koltuğuna davet etti.",
-     "puan": 8
+     "kok": "<b>Bu cümleyi kurala uygun biçimde yeniden yazınız ve öyküyü bir cümleyle sürdürünüz.</b>",
+     "beklenen": "Örnek: “Müşteri, ‘Sakın bana ekmek verme.’ dedi. Fırıncı gülümseyip en sıcak ekmeği uzattı.” Düzeltilen cümlede tersini söyleme kuralı korunmalı, devam cümlesi olaya bağlanmalıdır. Kısmi puan: Düzeltme 4 puan, olaya bağlı devam cümlesi 3 puandır.",
+     "puan": 7,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Müşteri, ‘Sakın bana ekmek verme.’ dedi. Fırıncı gülümseyip en sıcak ekmeği uzattı.” Düzeltilen cümlede tersini söyleme kuralı korunmalı, devam cümlesi olaya bağlanmalıdır.",
+      "kismi": "Düzeltme 4 puan, olaya bağlı devam cümlesi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 13,
-   "beklenen": "a) Örnek: Gözlüklü kurtçuk Kıtır; kitap okumayı çok sever, her sayfayı okuyunca yer.; b) Örnek: Kapı gıcırdayarak açıldı. İçeriden mis gibi elmalı turta kokusu geldi. Kıtır, Ali'yi kırmızı koltuğuna davet etti.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 13 puan.",
-    "kismi": "a 5; b'de olay 4, duyu ayrıntıları 4 puan.",
-    "sifir": "Kurgu yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bahçede kapısı, penceresi ve bacası olan kocaman bir elma ev; küçük Ali kapıyı çalıyor.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y5_OYSS_04",
    "ogrenme_ciktisi": "T.Y.5.5. Yaratıcı yazı yazabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yaratıcı yazı",
    "no": 4,
-   "gorsel": "gorseller/T5_Y5_V08.png"
+   "gorsel": "gorseller/T5_Y5_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Bir sabah uyandığınızda okul çantanızın konuşabildiğini fark ettiniz.\" Bu durumdan yola çıkarak en az 10 cümlelik yaratıcı bir öykü yazınız. Öykünüzde çantanın alışılmadık bir özelliğini belirleyiniz; çantayla yaşadığınız olayları birbirine bağlayınız; kendi okul deneyimlerinizden ve gözlemlerinizden en az iki ayrıntı kullanınız. Öykünüze merak uyandıran bir başlık koyunuz ve anlamlı bir sonla bitiriniz.",
+   "kok": "“Bir günlüğüne evdeki bütün eşyalar konuşabiliyor; ama yalnız gördükleri doğruları söylüyorlar.”\n\n<b>Bu durumdan yola çıkarak en az 10 cümlelik bir öykü yazınız. Öykünüzde konuşan bir eşyayı kahraman yapınız, onun söylediği bir doğrunun yol açtığı olayı anlatınız ve kendi evinizden en az iki gözleme yer veriniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Konuşan çantaya özgün bir özellik veren (ör. ödevleri unutunca hapşıran çanta), olayları neden-sonuçla bağlayan, sınıftan gerçek ayrıntılar içeren, merak uyandıran başlıklı ve anlamlı biçimde biten, en az 10 cümlelik öykü.",
+   "beklenen": "Konuşan bir eşya, bu eşyanın söylediği bir doğru ve bu doğrunun doğurduğu olay; öğrencinin evinden iki gerçek gözlem (ses, koku, görünüş, alışkanlık); “yalnız doğruyu söyleme” kuralıyla çelişmeyen, giriş ve sonucu olan en az 10 cümle. Puanlama: alışılmadık kahraman 10, olayların bağlanması 15, iki gözlem 14, özgün anlatım ile yazım ve noktalama 14 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Merak uyandıran başlık 4; çantanın alışılmadık özelliği 8; olayların birbirine bağlanması 12; deneyim ve gözlemden iki ayrıntı 10; anlamlı son 8; en az 10 cümle 4; yazım-noktalama 7.",
-    "sifir": "Öykü yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Olaylar bağsız sıralanmışsa bağlama ölçütünden 5 puan; tek gözlem varsa 7 puan verilir. Eşya kurala aykırı biçimde yalan söylüyorsa bağlama ölçütünden 5 puan düşülür.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T5_Y5_OYSS_05",
    "ogrenme_ciktisi": "T.Y.5.5. Yaratıcı yazı yazabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yaratıcı yazı",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"
