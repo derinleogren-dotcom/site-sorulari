@@ -169,8 +169,8 @@ dict(tip="öncüllü çıkarım", kalip="öncüllü", kurgu="KG1", z="kolay",
 # 8
 dict(tip="neden-sonuç", kalip="görselli", kurgu="KG17", z="orta", g="P08", islev="Sinyalin nerede engellendiği yalnız görselden anlaşılır.",
  k="Bir televizyon kanalı, yayınını köye ulaştırmak için iki yol denedi. Kırmızı ok birinci yolu, yeşil oklar ikinci yolu gösteriyor. Kanal ikinci yolda karar kıldı.\n\n**İkinci yolun köye yayın ulaştırabilmesinin nedeni nedir?**",
- s=["Uydu, sinyali yüksekten alıp dağın arkasındaki alıcıya indirir.", "Uydu, sinyali güçlendirip dağın içinden geçecek duruma getirir.", "Uydu, televizyon programını kendisi hazırlayıp köye gönderir.", "Uydu, dağın üstünde durup sinyali tepeden köye yansıtır."],
- cel=[None, "Yeşil ok dağın içinden geçmez; dağın çok üstünden dolaşır.", "Program soldaki stüdyodan çıkar; uydu yalnız gelen yayını aktarır.", "Uydu dağın üstünde durmaz; görselde atmosferin dışında, uzaydadır."],
+ s=["Uydu, sinyali yüksekten alıp dağın arkasındaki alıcıya indirir.", "Uydu, sinyali güçlendirip dağın içinden geçecek duruma getirir.", "Uydu, televizyon programını kendisi hazırlayıp köye gönderir.", "Uydu, çanakları döndürüp sinyali dağın çevresinden dolaştırır."],
+ cel=[None, "Yeşil ok dağın içinden geçmez; dağın çok üstünden dolaşır.", "Program soldaki stüdyodan çıkar; uydu yalnız gelen yayını aktarır.", "Yeşil oklar dağın çevresini dolaşmaz; uzaydaki uyduya çıkıp oradan köye iner."],
  coz="Görselde kırmızı sinyal yüksek dağa çarpıp durur. Yeşil yolda yayın önce uzaydaki uyduya çıkar, oradan dağın öbür yanındaki çanağa iner. Uydu yüksekte olduğu için arada engel kalmaz; yayını kendisi üretmez, yalnız aktarır."),
 # 9
 dict(tip="genelleme", kalip="tablolu", kurgu="KG14", z="orta", g="P09", islev="Yükseklik ile tur süresi arasındaki ilişki yalnız tablodan bulunur.",
@@ -217,7 +217,7 @@ dict(tip="veri yorumlama", kalip="grafikli", kurgu="KG3", z="kolay", g="P15", is
 # 16
 dict(tip="karşılaştırma", kalip="uzun şıklı", kurgu="KG1", z="orta", g="P16", islev="Araçların kanadı ve indiği yer yalnız görseldedir.",
  k="Uzaydan dönen iki araçtan birinin mürettebatını almak için bölgeye bir kurtarma gemisi gönderilecek. Görev merkezi, araçların dönüş biçimlerini karşılaştırıyor.\n\n**Gemi hangi araç için gönderilmelidir ve bunun gerekçesi nedir?**",
- s=["L için; kanadı olmadığı için paraşütle yavaşlayıp suya iner.", "L için; kanatları küçük olduğu için piste kadar süzülemez.", "K için; kanatları olduğu için suyun üstünde süzülerek durur.", "K için; paraşütü olmadığı için karaya inmesi tehlikelidir."],
+ s=["L için; kanadı olmadığı için paraşütle yavaşlayıp suya iner.", "L için; kanatları küçük olduğu için piste kadar süzülemez.", "K için; kanatları olduğu için suyun üstünde süzülerek durur.", "K için; paraşütü küçük olduğu için karaya inmesi tehlikelidir."],
  cel=[None, "Doğru aracı seçer ama gerekçesi yanlıştır; L'nin küçük de olsa kanadı yoktur.", "K'nin kanatlı olduğunu görür ama altında su değil, uzun bir pist olduğunu kaçırır.", "K iniş tekerleklerini açmıştır ve piste iner; paraşütle inmesi gerekmez."],
  coz="K kanatlıdır, tekerleklerini açmış ve piste yaklaşmıştır; gemiye gerek yoktur. L koni biçimli bir kapsüldür, kanadı bulunmaz ve üç paraşütle denize inmektedir. Bu yüzden gemi L için gönderilir."),
 # 17
@@ -377,7 +377,7 @@ dict(tip="akıl yürütme", kalip="görselli", kurgu="KG6", z="zor", g="P42", is
  k="Uzay arşivinde çalışan Lara, dört fotoğrafın etiketini kaybetti. Fotoğrafların her biri farklı bir teknolojiyle çekilmiştir. Lara, fotoğraftaki ipuçlarına bakarak etiketleri yeniden yazacak.\n\n**1'den 4'e kadar fotoğrafları çeken teknolojiler sırasıyla hangileridir?**",
  s=["Gözlem uydusu, gezgin araç, sonda, uzay istasyonu", "Uzay istasyonu, sonda, gezgin araç, gözlem uydusu", "Gözlem uydusu, sonda, gezgin araç, uzay istasyonu", "Sonda, gezgin araç, gözlem uydusu, uzay istasyonu"],
  cel=[None, "4. fotoğrafta insan eli ve pencere vardır; bu fotoğraf insansız uydudan çekilemez.", "Tekerlek izi olan 2. fotoğrafı sondaya, halkaların yakınından çekileni yüzey aracına verir.", "Dünya'daki fırtınayı sondaya, Satürn'ün halkalarını Dünya'yı izleyen uyduya verir."],
- coz="1'de Dünya'daki fırtına yukarıdan görülür: gözlem uydusu. 2'de tekerlek izi ve kamera gölgesi vardır: gezgin araç. 3'te Satürn çok yakındadır: sonda. 4'te pencere, süzülen kalem ve insan eli vardır: uzay istasyonu."),
+ coz="1'de Dünya'daki fırtına yukarıdan görülür: gözlem uydusu. 2'de tekerlek izi ve kamera gölgesi vardır: gezgin araç. 3'te Satürn çok yakındadır: sonda. 4'te pencere, kalem tutan bir insan eli vardır: uzay istasyonu."),
 # 43
 dict(tip="deney tasarımı", kalip="tablolu", kurgu="KG11", z="zor", g="P43", islev="Uçuşların yüksekliği ve kamerası yalnız tablodadır.",
  k="Gözlem uydularının neden farklı ayrıntılar gördüğünü merak eden bir grup, bir drona kamera takıp yerdeki çizgili kâğıdın fotoğrafını çekti. Grup, yalnız kamera türünün etkisini göstermek istiyor.\n\n**Grup hangi iki uçuşu karşılaştırmalıdır?**",
