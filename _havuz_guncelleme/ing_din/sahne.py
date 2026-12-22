@@ -1,5 +1,6 @@
 """Gemini/ChatGPT sahnesini (sahne/<kod>.jpg) soruya yerleştirir; balon, ad, panel etiketi ve saati kod yazar.
 Yama içinde:  g=lambda y: S(y, "ING8_E81L1_T10", balon(x, y, w, h, "metin", uc=(x, y)), etiket(x, y, "I"), saat(x, y, r, 9, 20))
+Yazı, 64 mm sütunda okunacak boydadır (46-58 px); sığmazsa hata verir, balonu büyüt ya da sahnenin üstüne tavan ekle (tavan=0.3).
 Koordinatlar görselin 0-1 oranlarıdır; S(..., kirp=(sol, üst, sağ, alt)) kenar boşluğunu atar (koordinatlar kırpılmış görsele göre)."""
 import math, os
 from PIL import Image, ImageDraw, ImageFont
@@ -23,15 +24,18 @@ def _sar(d, metin, f, gen):
     return out
 
 
-def balon(x, y, w, h, metin, uc=None, boy=34): return ("balon", x, y, w, h, metin, uc, boy)
-def etiket(x, y, metin, boy=34, zemin=(255, 255, 255)): return ("etiket", x, y, metin, boy, zemin)
+def balon(x, y, w, h, metin, uc=None, boy=58): return ("balon", x, y, w, h, metin, uc, boy)
+def etiket(x, y, metin, boy=54, zemin=(255, 255, 255)): return ("etiket", x, y, metin, boy, zemin)
 def saat(x, y, r, sa, dk): return ("saat", x, y, r, sa, dk)
 
 
-def S(yol, kod, *ogeler, kirp=None):
+def S(yol, kod, *ogeler, kirp=None, tavan=0):
     im = Image.open(os.path.join(B, "sahne", kod + ".jpg")).convert("RGB")
     if kirp: im = im.crop(tuple(round(k * b) for k, b in zip(kirp, im.size * 2)))
-    im = im.resize((GEN, round(im.height * GEN / im.width)), Image.LANCZOS); W, H = im.size; d = ImageDraw.Draw(im)
+    im = im.resize((GEN, round(im.height * GEN / im.width)), Image.LANCZOS)
+    if tavan:                                                        # balonlar için görselin üstüne kendi üst renginde boşluk
+        y = Image.new("RGB", (GEN, round(im.height * (1 + tavan))), im.getpixel((GEN // 2, 4))); y.paste(im, (0, y.height - im.height)); im = y
+    W, H = im.size; d = ImageDraw.Draw(im)
     for o in ogeler:
         if o[0] == "balon":
             _, x, y, w, h, m, uc, boy = o; x0, y0, x1, y1 = x * W, y * H, (x + w) * W, (y + h) * H
@@ -46,12 +50,12 @@ def S(yol, kod, *ogeler, kirp=None):
                     a, c, ic = (m0 - 20, ky), (m0 + 20, ky), [(m0 - 20, ky + 3 * s), (m0 + 20, ky + 3 * s)]
                 d.polygon(ic + [(ux, uy)], fill="white"); d.line([a, (ux, uy), c], fill=MUR, width=3)
             while True:
-                f = _font(boy); sat = _sar(d, m, f, x1 - x0 - 44)
-                if len(sat) * boy * 1.25 <= y1 - y0 - 24 and all(d.textlength(s, font=f) <= x1 - x0 - 44 for s in sat): break
+                f = _font(boy); sat = _sar(d, m, f, x1 - x0 - 36)
+                if len(sat) * boy * 1.15 <= y1 - y0 - 24 and all(d.textlength(s, font=f) <= x1 - x0 - 36 for s in sat): break
                 boy -= 1
-                if boy < 24: raise ValueError(f"{kod}: balona sığmıyor: {m}")
-            ty = (y0 + y1) / 2 - len(sat) * boy * 1.25 / 2
-            for i, s in enumerate(sat): d.text(((x0 + x1) / 2 - d.textlength(s, font=f) / 2, ty + i * boy * 1.25), s, font=f, fill=MUR)
+                if boy < 46: raise ValueError(f"{kod}: balona sığmıyor: {m}")
+            ty = (y0 + y1) / 2 - len(sat) * boy * 1.15 / 2
+            for i, s in enumerate(sat): d.text(((x0 + x1) / 2 - d.textlength(s, font=f) / 2, ty + i * boy * 1.15), s, font=f, fill=MUR)
         elif o[0] == "etiket":
             _, x, y, m, boy, zem = o; f = _font(boy, True); g = d.textlength(m, font=f)
             if zem: d.rounded_rectangle((x * W - g / 2 - 14, y * H - boy * .75, x * W + g / 2 + 14, y * H + boy * .75), 10, fill=zem)
