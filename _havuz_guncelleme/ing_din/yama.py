@@ -116,11 +116,11 @@ def yama_yukle(hat, birim):
         exec(compile(open(f2, encoding="utf-8").read(), f2, "exec"), dict(ns))   # kopya: yamanın yardımcılarını ezmesin
     f3 = os.path.join(B, "sahne_yerlesim.py")       # gelen Gemini sahneleri: YER[kod] = çizim, varsa duzelt(...)
     if os.path.exists(f3):
-        n3 = dict(ns, YER={}); exec(compile(open(f3, encoding="utf-8").read(), f3, "exec"), n3)
+        import sahne; n3 = dict(ns, YER={}, S=sahne.S, balon=sahne.balon, etiket=sahne.etiket, saat=sahne.saat); exec(compile(open(f3, encoding="utf-8").read(), f3, "exec"), n3)
         for t in "TO":
             for no, d in ns.get(t, {}).items():
                 g = n3["YER"].get(kod(hat, birim, t, no))
-                if g: d["g"] = g; d.pop("istem", None); d.pop("gorsel", None)
+                if g: d["g"] = g; d["g_kaynak"] = "Gemini/ChatGPT sahnesi + kodla yazı" if kod(hat, birim, t, no) in n3["GELEN"] else None; d.pop("istem", None); d.pop("gorsel", None)
     return ns
 
 
@@ -182,7 +182,7 @@ def isle(hat, birim, yaz):
         for no, ch in D.items():
             q = S[no]; ch = dict(ch); ham = dict(ch); g = ch.pop("g", None); eski = q.get("gorsel")
             for a in ("neden",): ch.pop(a, None)
-            q["duzeltme"] = ch.pop("karar", None); ist = ch.pop("istem", None)
+            q["duzeltme"] = ch.pop("karar", None); ist = ch.pop("istem", None); kay = ch.pop("g_kaynak", None)
             if "parts" in ch:
                 out = []
                 for i, (kok, bek, puan, ks) in enumerate(ch.pop("parts")):
@@ -205,7 +205,7 @@ def isle(hat, birim, yaz):
                 except Exception as e: print(f"  ! {t}{no} çizim: {e!r}"); hata += 1
                 if not os.path.exists(hedef): print(f"  ! {t}{no} görsel yazılmadı"); hata += 1
                 q["gorsel"] = "gorseller/" + ad
-                q["cizim"] = {"tur": q.get("uyaran", "resim"), "uretici": "kod (_havuz_guncelleme/ing_din)", "tarif": ham.get("gorsel_islev", ""), "durum": "cizildi"}
+                q["cizim"] = {"tur": q.get("uyaran", "resim"), "uretici": kay or "kod (_havuz_guncelleme/ing_din)", "tarif": ham.get("gorsel_islev", ""), "durum": "cizildi"}
             if ist: q["gorsel_bekleyen"] = {"kod": kod(hat, birim, t, no), "istem": ist}
             q["surum"] = q.get("surum", 1) + 1
             if yaz and eski and q.get("gorsel") != eski and not any(z.get("gorsel") == eski for z in d["sorular"]):
