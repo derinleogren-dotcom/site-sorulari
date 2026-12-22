@@ -28,6 +28,23 @@ M5 = "“Onlar namazlarını ciddiye almazlar.”"
 M6 = "“Onlar (namazlarıyla) gösteriş yaparlar.”"
 M7 = "“Ufacık bir yardıma bile engel olurlar.”"
 def cz(f): return lambda yol: svgyaz(yol, f())
+def seccade3():
+    """T47: 1 ikindi vaktinin son dakikaları, 2 gelişigüzel serilmiş seccade, 3 tozlu katlı seccade"""
+    import math
+    o = ""
+    for i in range(3):
+        x = 8 + i * 139
+        o += f'<rect x="{x}" y="8" width="126" height="118" fill="#f3ece0"/><rect x="{x}" y="92" width="126" height="34" fill="#c99f73"/>'
+        if i == 0:
+            cx, cy = x + 36, 48
+            o += f'<circle cx="{cx}" cy="{cy}" r="27" fill="#fff" stroke="{C.KIR}" stroke-width="4"/>' + "".join(f'<path d="M{cx + 20 * math.sin(a):.1f} {cy - 20 * math.cos(a):.1f}L{cx + 23 * math.sin(a):.1f} {cy - 23 * math.cos(a):.1f}" stroke="{C.MET}" stroke-width="1.6"/>' for a in [j * math.pi / 6 for j in range(12)])
+            for a, r, w in ((math.radians(50 * 6), 18, 2.2), (math.radians((7 + 50 / 60) * 30), 12, 3.4)): o += f'<path d="M{cx} {cy}L{cx + r * math.sin(a):.1f} {cy - r * math.cos(a):.1f}" stroke="{C.MET}" stroke-width="{w}"/>'
+            o += f'<rect x="{x + 72}" y="22" width="46" height="54" fill="#f6b26b" stroke="#6b4420" stroke-width="3"/><circle cx="{x + 95}" cy="66" r="10" fill="#e8603c"/><rect x="{x + 73.5}" y="66" width="43" height="8.5" fill="#5f7f4a"/><path d="M{x + 95} 22V76" stroke="#6b4420" stroke-width="2"/>' + C.kutu(x + 7, 98, 112, 22, "Akşam ezanı: 20.00", 10, "#fff", C.KOYU, True, C.KOYU, 4, 30)
+        if i == 1: o += f'<g transform="rotate(-14 {x + 62} 102)"><rect x="{x + 22}" y="90" width="80" height="26" fill="#a83a2c" stroke="#5e1d14" stroke-width="1.5"/><rect x="{x + 27}" y="94" width="70" height="18" fill="none" stroke="#f0c36a" stroke-width="1.6"/></g><path d="M{x + 88} 86l16 -7 2 12z" fill="#7f2a1f" stroke="#5e1d14"/>'
+        if i == 2: o += "".join(f'<rect x="{x + 28}" y="{yy}" width="70" height="10" rx="3" fill="#a83a2c" stroke="#5e1d14" stroke-width="1.3"/>' for yy in (100, 90, 80)) + "".join(f'<circle cx="{x + 32 + (j * 17) % 62}" cy="{83 + (j * 7) % 26}" r="1.7" fill="#d9d4c8"/>' for j in range(22)) + f'<path d="M{x + 30} 80q8 -6 16 -1t16 -1t16 0t16 2" fill="none" stroke="#a39c8c" stroke-width="3"/><path d="M{x + 126} 8L{x + 96} 8M{x + 126} 8L{x + 126} 38M{x + 126} 8L{x + 104} 30M{x + 108} 8Q{x + 112} 22 {x + 126} 26M{x + 98} 8Q{x + 104} 30 {x + 126} 36" fill="none" stroke="#8d8d8d" stroke-width="1.1"/>'
+        o += f'<rect x="{x}" y="8" width="126" height="118" fill="none" stroke="#8fa5ad"/>' + C.t(x + 63, 144, str(i + 1), 13, b=True, c=C.KOYU)
+        if i < 2: o += C.ok(x + 127, 66, x + 138, 66)
+    return C.svg(420, 152, o)
 BT = [12, 28, 34]
 BO = [12]
 T = {
@@ -263,7 +280,8 @@ T = {
     ("Verdiklerini yazdığı için yaptığı iyiliklerin değeri azalır.", "Defter tutmayı gösteriş sayar; defter eşyaların kimde olduğunu gösterir."),
     ("Eşyaları geri geldiğinde yardım etmiş sayılmaktan çıkar.", "Yardımı eşyayı bütünüyle vermek sanır; ödünç vermek de yardımdır."),
     ("Yardım ettiği komşuları ona aynı eşyaları vermek zorundadır.", "Karşılığı komşulardan bekler; hadiste karşılık Allah'ın yardımıdır.")])),
-47: ok_(None, "Namazı ciddiye almamak; vaktini geçirmek, özensiz kılmak ve giderek bırakmaktır.", "Resimlerde vakit ilerliyor, seccade gelişigüzel bırakılıyor, son karede katlı seccade toz tutuyor.", "Kınanan, namazı önemsemeyip zamanla terk etmektir.",
+47: ok_(None, "Namazı ciddiye almamak; vaktini geçirmek, özensiz kılmak ve giderek bırakmaktır.", "Birinci karede saat 19.50, akşam ezanı 20.00: ikindi vakti çıkmak üzere. İkincide seccade gelişigüzel bırakılmış, üçüncüde katlı seccade toz tutmuş.", "Kınanan, namazı önemsemeyip zamanla terk etmektir.",
+  g=lambda y: svgyaz(y, seccade3()),
   **sec("A", "Namazı önemsemeden kılıp zamanla terk etmek", [
     ("Namazı başkalarına göstermek için uzatmak", "6. ayetteki gösterişle karıştırır; resimlerde izleyen kimse yok."),
     ("Namazdan sonra seccadeyi katlayıp kaldırmak", "Katlı seccadeyi düzen olarak okur; üzerindeki toz kullanılmadığını gösterir."),

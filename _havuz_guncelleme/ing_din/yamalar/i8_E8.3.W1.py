@@ -157,3 +157,27 @@ O = {
   ("Write a short paragraph (at least 5 sentences). Use at least FOUR different linkers (first, then, next, after that, finally, before, when).", "To plant a flower, first fill a pot with soil. Then, make a small hole. After that, put the seed in it. Next, water it. Finally, put the pot in a sunny place.", 6, (3, "Beş cümlesi doğru sırada olup ikiden az bağlaç kullanan ya da üç adımı bağlaçlarıyla yazan cevap 3 puan alır.")),
   ("Choose ONE step in your paragraph. Explain what happens if the reader forgets it.", "If you forget to water it, the seed doesn't grow. (Seçilen adımla tutarlı her sonuç kabul edilir.)", 2, (1, "Adımı seçip sonucunu yazmayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre
+def _firin(x, y, w, h):   # fırın ve içinde kek kalıbı
+    a, b = x + w / 2, y + h / 2
+    return (F.rect(a - 170, b - 165, 340, 330, "#C9D3DC", rx=14, sw=4) + F.rect(a - 170, b - 165, 340, 70, "#8E9BA8", rx=14, sw=4) + "".join(F.circle(a + d, b - 130, 17, "#FFFFFF", sw=3) for d in (-110, -50, 50, 110))
+            + F.rect(a - 120, b - 80, 240, 14, "#6B7580", rx=7, sw=2) + F.rect(a - 135, b - 45, 270, 180, "#F9C66B", rx=10, sw=4) + F.line(a - 135, b + 95, a + 135, b + 95, sw=4)
+            + f'<path d="M{a-75},{b+40} Q{a},{b-25} {a+75},{b+40} Z" fill="#8A5A3B" stroke="#3A3A3A" stroke-width="3"/><path d="M{a-85},{b+40} L{a+85},{b+40} L{a+68},{b+93} L{a-68},{b+93} Z" fill="#9AA5AF" stroke="#3A3A3A" stroke-width="3"/>')
+def _smoothie(x, y, w, h):   # muzlu sütlü içecek: açık sarı bardak, pipet, muz dilimi
+    a, b = x + w / 2, y + h / 2
+    return (F.line(a + 20, b + 60, a + 55, b - 135, sw=10, color="#4A7FC1") + f'<path d="M{a-62},{b-60} L{a+62},{b-60} L{a+48},{b+105} L{a-48},{b+105} Z" fill="#F8E7A6" stroke="#3A3A3A" stroke-width="3"/><path d="M{a-68},{b-100} L{a+68},{b-100} L{a+48},{b+108} L{a-48},{b+108} Z" fill="none" stroke="#3A3A3A" stroke-width="4"/>'
+            + F.ellipse(a, b - 60, 62, 12, "#FFF6D6", sw=2.5) + F.circle(a - 62, b - 95, 28, "#FFF1B8", sw=3) + "".join(F.circle(a - 62 + i, b - 95 + j, 3, "#8A5A3B", sw=0.5) for i, j in ((-8, 4), (8, 4), (0, -8))))
+T[8].update(gorsel_islev="Adımların sırası yalnız kart üzerindedir.", uyaran="resim",
+  g=lambda y: F.paneller(y, [_firin, lambda x, y, w, h: F.K.ikon("kronometre")(x + w / 2, y + h / 2, 300)], sutun=2, alt_yazilar=["Step 5: Put the cake in the oven.", "Step 6: Wait for forty minutes."], H=460, boy=40))
+T[13].update(gorsel_islev="Adımların sırası yalnız resimli karttadır.", uyaran="resim",
+  g=lambda y: F.paneller(y, [lambda x, y, w, h: F.K.ikon("muz")(x + w / 2, y + h / 2, 230), lambda x, y, w, h: F.K.ikon("sut_bardak")(x + w / 2, y + h / 2, 230), lambda x, y, w, h: F.K.ikon("bal_kavanozu")(x + w / 2, y + h / 2, 230), _smoothie], sutun=4, alt_yazilar=["1", "2", "3", "4"], H=400, boy=42, arka="#F7F9FB"))
+T[19].update(gorsel_islev="Defne'nin yaptığı ve yapmadığı işler yalnız tablodadır.", uyaran="tablo",
+  g=lambda y: K8.tablo(y, "Defne's jobs in the kitchen", ["", "wash the vegetables", "set the table", "use the oven", "wash the dishes"], [["Defne", "OK", "OK", "X", "X"]], ilk_gen=0.18, renk="yesil", H=560))

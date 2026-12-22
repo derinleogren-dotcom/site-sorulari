@@ -105,7 +105,7 @@ T = {
 12: on(dict(B="Önce tedbir alıp sonra güvenmeyi, hiçbir şey yapmamakla karıştırır.", C="Fırsat çıkmayacağı inancını seçer; kahvedekiler bütün yaşamın değişmezliğinden söz ediyor.", D="Sürekli kötü şans inancını seçer; konuşmada iyi ya da kötü şans geçmiyor."),
   veri="Kahvedekiler, yaşanacakların doğmadan önce değişmez biçimde yazıldığını ve insanın yaptıklarının bir şey değiştirmeyeceğini düşünüyor. Bu, iradeyi yok sayar."),
 13: on(dict(A="Aslı'nın soru sorarak bu inancı sorguladığını fark etmez.", C="Kerem'in yazışmanın sonunda erken yatıp tekrar etmeye karar verdiğini okumaz.", D="Yazışmanın sonunda varılan kararın tersini söyler."),
-  kok="Okul çıkışında merdiven altından geçtiği için sınavının kötü geçeceğini düşünen Kerem, akşam bu konuyu arkadaşı Aslı ile mesajlaştı.\n\n**Mesaj ekranındaki yazışmayla ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?**"),
+  kok="Sabah okula giderken bir merdivenin altından geçen Kerem, o gün girdiği sınavın kötü geçmesini buna bağladı. Akşam bu konuyu arkadaşı Aslı ile mesajlaştı.\n\n**Mesaj ekranındaki yazışmayla ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?**"),
 14: on(**sec("C", "Sonuçların önceden belirlenmiş bir talihe bağlı olduğu ve çabayla değişmeyeceği", [
     ("Başvurduğu işlerin kendisine uygun olmadığı ve daha iyi bir işin çıkacağı", "Yasin'in işlerin niteliğinden değil bahtından yakındığını okumaz."),
     ("Yeni bir iş için başvurmadan önce eksiklerini tamamlaması gerektiği", "Yasin'in yapması gerekeni, yaptığı davranışın nedeni sanır."),
@@ -247,12 +247,12 @@ T = {
 40: dict(karar="yenile", kurgu="KG8", baglam_alani="aile bütçesiyle tedbir seçme", neden="ezbere sıralama; 18 ile aynı iş",
   kok="Deprem riski yüksek bir ilçede yaşayan Aydın ailesi, bu ay bir tedbir almak istiyor. Tedbirin deprem zararını azaltması, 3.000 TL'yi aşmaması ve bir hafta içinde bitmesi gerekiyor.\n\n**Tabloya göre ailenin seçmesi gereken iş aşağıdakilerden hangisidir?**",
   **sec("A", "Dolapları duvara sabitlemek", [
-    ("Yangın söndürücü almak", "Ucuz ve kısa süreli bir tedbir seçer, deprem ölçütünü karşılamadığını atlar."),
+    ("Kapıya hırsız alarmı taktırmak", "Ucuz ve kısa süreli bir tedbir seçer, deprem ölçütünü karşılamadığını atlar."),
     ("Binanın kolonlarını güçlendirmek", "Depreme karşı en etkili işi seçer, bütçeyi ve süreyi aşar."),
     ("Kapıya at nalı asmak", "Bütçeye ve süreye bakar, uğur beklentisini gerçek bir tedbir sanır.")]),
-  ilke="Tedbir, zararı gerçekten azaltan davranıştır; uğur getirdiğine inanılan nesneler tedbir değildir.", veri="Söndürücü yangına karşıdır. Güçlendirme 180.000 TL ve 3 aydır. At nalı bir inanıştır. Dolapları sabitlemek 2.500 TL ve 1 gündür.", sonuc="Üç ölçütü birlikte karşılayan iş dolapları sabitlemektir.",
+  ilke="Tedbir, zararı gerçekten azaltan davranıştır; uğur getirdiğine inanılan nesneler tedbir değildir.", veri="Alarm hırsızlığa karşı bir tedbirdir. Güçlendirme 180.000 TL ve 3 aydır. At nalı bir inanıştır. Dolapları sabitlemek 2.500 TL ve 1 gündür.", sonuc="Üç ölçütü birlikte karşılayan iş dolapları sabitlemektir.",
   uyaran="tablo", gorsel_islev="Maliyet, süre ve etki bilgileri yalnız tablodadır.",
-  g=lambda y: tb(y, "Aydın ailesinin seçenekleri", ["İş", "Maliyet", "Süre", "Ne işe yarar?"], [["Dolapları duvara sabitlemek", "2.500 TL", "1 gün", "Sarsıntıda devrilmeyi önler."], ["Yangın söndürücü almak", "1.900 TL", "2 gün", "Küçük yangınları söndürür."], ["Kolonları güçlendirmek", "180.000 TL", "3 ay", "Binanın yıkılma riskini azaltır."], ["Kapıya at nalı asmak", "400 TL", "1 gün", "Uğur getirdiği söylenir."]], [1.4, 1, .7, 1.4], C.ANA, 11.5)),
+  g=lambda y: tb(y, "Aydın ailesinin seçenekleri", ["İş", "Maliyet", "Süre", "Ne işe yarar?"], [["Dolapları duvara sabitlemek", "2.500 TL", "1 gün", "Sarsıntıda devrilmeyi önler."], ["Kapıya hırsız alarmı taktırmak", "1.900 TL", "2 gün", "Kapı zorlanınca ses çıkarır."], ["Kolonları güçlendirmek", "180.000 TL", "3 ay", "Binanın yıkılma riskini azaltır."], ["Kapıya at nalı asmak", "400 TL", "1 gün", "Uğur getirdiği söylenir."]], [1.4, 1, .7, 1.4], C.ANA, 11.5)),
 43: dict(karar="yenile", kurgu="KG11", baglam_alani="uğurlu bileklik deneyi", neden="9 ile aynı fal-plan karşılaştırması", gorsel=None, uyaran="metin",
   kok="Basketbolcu Eren, uğurlu saydığı bileklik kolundayken daha çok basket attığını söylüyor. Arkadaşları bu inancın bir dayanağı olup olmadığını atış denemesiyle sınayacak.\n\n**Sonucun yalnız bilekliğe bağlanabilmesi için hangi deneme yapılmalıdır?**",
   **sec("A", "Eren aynı çizgiden bileklikli ve bilekliksiz 50'şer atış yapar.", [

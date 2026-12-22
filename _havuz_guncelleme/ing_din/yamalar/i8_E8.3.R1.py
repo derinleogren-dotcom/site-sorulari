@@ -124,3 +124,14 @@ O = {
   ("Compare the two processes. Write ONE similar step and ONE different step.", "In both texts, we wash the food first. We put the sauce into jars, but we don't put the rice into jars.", 4, (2, "Yalnız benzer ya da yalnız farklı adımı yazan cevap 2 puan alır.")),
   ("Decide which food you can keep for the winter. Write ONE reason from the texts.", "We can keep the tomato sauce because it is in jars.", 2, (1, "Yalnız \"tomato sauce\" yazan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[19] = dict(karar="yenile", kurgu="KG8", baglam_alani="kışlık patlıcan", neden="duyuruda yazmayan bilgiyi sorma işi E8.3.SI1 T1 ile aynıydı", zorluk="orta", belge=None,
+  kok="Melis's grandma keeps aubergines for winter in two different ways, and she wrote them on two cards. Next week, Melis is going to stay in a mountain hut for ten days. There is no electricity there. She wants to take some aubergines with her.\n\n**Which aubergines should Melis take, and why?**",
+  **sec("C", "The dried ones, because they can wait in a cupboard.", [
+    ("The frozen ones, because they are ready in minutes.", "Çabuk piştiğine bakar; elektrik olmayan yerde dondurucu çalışmadığını atlar."),
+    ("The frozen ones, because they can wait in small bags.", "Poşete konmasını saklama için yeterli sanır; poşetler dondurucuda duruyor."),
+    ("The dried ones, because you can cook them without water.", "Doğru yöntemi bulur; pişirmeden önce sıcak suda bekletildiğini gözden kaçırır.")]),
+  ilke="İki sürecin sonunda ürünün nasıl saklandığı karşılaştırılır ve verilen koşulla eşlenir.", veri="Dondurulanlar dondurucuda, yani elektrikle saklanıyor; kurutulanlar dolapta bekliyor ama pişmeden önce sıcak suya konuyor.", sonuc="Elektriksiz dağ evine kurutulmuş patlıcan götürülmelidir.",
+  uyaran="belge", gorsel_islev="İki saklama yönteminin adımları yalnız kartlardadır.",
+  g=lambda y: K8.kartlar(y, [("Card 1 · Dry them", None, "Clean the aubergines and cut off the tops. Hang them on a string in the sun for ten days. Then keep them in a kitchen cupboard. Put them in hot water for half an hour before you cook them."), ("Card 2 · Freeze them", None, "Wash the aubergines and cut them into cubes. Boil them for three minutes. Put them into small bags and keep them in the freezer. You can cook them in ten minutes.")], sutun=2, etiket=False, boy=38))

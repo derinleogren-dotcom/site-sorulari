@@ -121,3 +121,12 @@ O = {
   ("Write TWO differences between Gizem's life and Sarp's life.", "Gizem lives on a farm, but Sarp lives in a big city. Gizem helps with the animals, but Sarp goes to a coding course.", 4, (2, "Yalnız bir farkı iki kişiyi de anarak yazan cevap 2 puan alır.")),
   ("Sarp is going to stay with Gizem for a weekend. Write ONE thing that will be difficult for him and explain why.", "Getting up at six may be difficult, because he isn't used to farm life.", 3, (1, "Zorluğu yazıp nedenini açıklamayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre

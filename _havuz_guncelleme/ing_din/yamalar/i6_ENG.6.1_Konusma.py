@@ -1,0 +1,128 @@
+# İngilizce 6 · ENG.6.1_Konusma
+def R(h, cd, ilke, veri, sonuc, **k): return dict(karar="onar", celdiriciler=dict(zip([x for x in "ABCD" if x != h], cd)), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def RS(s, ilke, veri, sonuc, **k): return dict(karar="onar", **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    k.setdefault("uyaran", "metin")
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, *parts, **k): return dict(karar="onar", kurgu=kg, parts=list(parts), **k)
+def ON(kg, alan, neden, kok, *parts, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=list(parts), **k)
+BT = []; BO = []
+T = {
+1: RS(sec("C", "I can do it, Ms Kaya! I love plants.", [("Can Emre do it, Ms Kaya? I'm busy.", "Parmak kaldıranın Elif olduğunu atlar; bu cümle işi başkasına bırakır."), ("Thank you, Ms Kaya. They're beautiful.", "Çiçek hediye edildiğini sanır; öğretmen gönüllü aramaktadır."), ("Yes, Ms Kaya. The plants are here.", "Soruyu 'Where are the plants?' diye anlar, yer bildirir.")]),
+  "'Who wants to…?' sorusuna gönüllü olan kişi işi üstlendiğini söyler.", "Elif parmak kaldırıyor; istenen iş bitkileri sulamak.", "'I can do it' gönüllü olduğunu bildiren kalıptır."),
+2: N("KG8", "temsilci seçimi konuşması", "Şıkları bariz saçma ('Please give me your sandwiches'); O3 ile aynı konu, ölçütsüz kök",
+  "Four students want to be the leader of 6B. Before their speeches, Ms Aydın gives them a card with three rules.\n\n**Whose speech follows all the rules on the card?**",
+  sec("C", "Defne: \"I'd like a game corner in our class. I can bring two board games from home. Please support me.\"", [
+    ("Ali: \"I'd like shorter school days. We can finish lessons at twelve every day. Please support me.\"", "Fikir ve kibar istek var; öğrencinin gerçekten yapabileceği bir iş olup olmadığını sorgulamaz."),
+    ("Ece: \"I'd like a game corner in our class. I can bring two board games. You have to vote for me!\"", "İlk iki kuralı denetler, 'You have to' ifadesinin kibar bir istek olmadığını görmez."),
+    ("Emre: \"I'm a helpful and cheerful student, and I love our class. Please support me, my friends.\"", "Kendini öven konuşmayı yeterli bulur; sınıf için bir fikir ve yapılacak iş yoktur.")]),
+  "Her konuşma karttaki üç ölçütün hepsiyle sınanır; biri eksikse elenir.", "Ali: yapılamaz söz. Ece: kaba istek. Emre: fikir yok. Defne: fikir var, yapılabilir, 'Please support me'.", "Üç kurala birden uyan konuşma Defne'ninkidir.",
+  uyaran="belge", gorsel_islev="İyi konuşmanın üç ölçütü yalnız karttadır.",
+  g=lambda y: F.belge(y, "A GOOD SPEECH", "1.  Give an idea for the class.\n2.  Say only the things you can really do.\n3.  Ask for support politely.", ust="6B · Leader of the class", renk="#5B8C5A", boy=44)),
+3: N("KG15", "açık kapı günü rehberliği", "Saati okuyup yazma; Sözcük 4 ve Dilbilgisi 14 ile aynı iş",
+  "It is Open Day at school. Selin is a guide, and she stands next to this poster in the schoolyard. A visitor asks her: \"Good morning! Where do we enter the hall for the ceremony?\"\n\n**Which answer is polite and correct?**",
+  sec("A", "Good morning! Please use Door C. It's next to the garden.", [
+    ("Good morning! Please use Door A. It's next to the library.", "Hall satırındaki 'closed' yazısını okumadan ilk kapıyı söyler."),
+    ("Go to Door C! It's next to the garden, and I'm busy now.", "Bilgi doğrudur; selamı karşılıksız bırakıp kaba bir emir verdiğini görmez."),
+    ("Good morning! Please use Door B. It's next to the garden.", "Kantinin kapısını salonun kapısıyla karıştırır; yeri doğru, kapıyı yanlış verir.")]),
+  "Rehberin yanıtı hem nazik olmalı hem posterdeki güncel bilgiyi vermelidir.", "Poster: Door A kapalı; salon için Door C (bahçenin yanı); Door B kantin.", "Selam veren, 'please' diyen ve doğru kapıyı söyleyen yanıt A'dır.",
+  uyaran="belge", gorsel_islev="Hangi kapının açık olduğu yalnız posterdedir.",
+  g=lambda y: K8.tablo(y, "OPEN DAY · WELCOME!", ["Door", "Where is it?", "Today"], [["Door A", "next to the library", "closed"], ["Door B", "next to the bus stop", "canteen"], ["Door C", "next to the garden", "hall (ceremony, 10 a.m.)"]], ilk_gen=0.2, renk="yesil", H=700)),
+4: R("C", ["Kitap yığını ve zil simgesini çöp kutusuyla karıştırır; bu Zeynep'in kartıdır.", "Bitki görevlisinin cümlesini seçer; sulama kabı Can'ın kartındadır.", "Bayrak ve balonları temizlik malzemesi sanır; bu Defne'nin kartıdır."],
+  "Karttaki iki simge, konuşmadaki iki işle eşleşmelidir.", "Çöp kutusu → empty the bin; süpürge → sweep the floor.", "Emre'nin kartını anlatan cümle C'dir."),
+5: RS(sec("C", "I usually do it after dinner.", [("I usually do it in my bedroom.", "'When' sorusunu 'Where' gibi anlar, yer söyler."), ("I usually go to bed at nine.", "Zaman bildirir ama ödevi değil yatma saatini anlatır."), ("I usually do it with my sister.", "Soruyu 'Who with?' diye yorumlar, kişi söyler.")]),
+  "Soru sözcüğü yanıtın türünü, sorunun fiili yanıtın konusunu belirler.", "Ekran: 'When do you do your homework?' – ____ – 'Me too! Then I read a book.'", "Ödev zamanını bildiren yanıt: after dinner."),
+6: N("KG17", "seçmeleri geçemeyen arkadaş", "Öğretmenler Günü'nde hediye sahnesi havuzda dördüncü kez; şıkları bariz",
+  "Naz tries for the school choir every term. Today the teacher reads the list of the new singers, and Naz's name isn't on it. She sits alone in the schoolyard. Her friend Can wants to support her.\n\n**What does Can say to Naz?**",
+  sec("A", "Don't worry. You can try again next term, and I can practise with you.", [
+    ("Congratulations! You are in the choir now, and I can come to your show.", "Listeyi duyunca seçildiğini sanır; Naz'ın adı listede yoktur."),
+    ("You need to work harder. Other singers are better than you this term.", "Öğüt vermeyi destek sayar; karşılaştırma Naz'ı daha çok üzer."),
+    ("That's a great idea! When do you go to your first choir practice?", "Naz'ın yeni bir plan anlattığını düşünür, üzüntüsünü fark etmez.")]),
+  "Destek bildiren söz, kişinin durumuna uyar ve yapılabilecek bir yardım sunar.", "Durum: seçmeleri geçemedi, yalnız oturuyor. Amaç: 'support her'.", "Teselli edip birlikte çalışmayı öneren söz A'dır.", gorsel=None),
+7: RS(sec("B", "Today we are celebrating the anniversary of our Republic.", [("Today we are celebrating the end of the school year.", "Sahneyi yıl sonu gösterisi sanır; tarih 29 Ekim'dir."), ("Today we are thanking our teachers for their hard work.", "Öğretmenler Günü ile karıştırır; o gün 24 Kasım'dır."), ("Today we are celebrating Children's Day in our country.", "Bayrağı 23 Nisan'la ilişkilendirir; köke göre gün 29 Ekim'dir.")]),
+  "Tören konuşmasının açılış cümlesi, günün adını ve anlamını verir.", "29 October → Republic Day; sahnede bayrak ve okulun bütün öğrencileri var.", "Uygun başlangıç Cumhuriyet'in yıl dönümünü anan cümledir."),
+8: RS(sec("D", "What does Defne do in the classroom?", [("What does Elif do in the classroom?", "Kart A'da boş olan başka bir satırı sorar; Ece Defne'yi öğrenmek istiyor."), ("Where does Defne sit in the classroom?", "Defne'yi sorar ama istenen bilgi yeri değil görevidir."), ("Who does Defne help in the classroom?", "Görevi değil, yardım edilen kişiyi sorar; kartta böyle bilgi yoktur.")]),
+  "Bilgi boşluğu etkinliğinde eksik kişi ve eksik bilgi türü aynı soruda bulunur.", "Kart A'da Defne'nin görevi boş; bu bilgi Kart B'de var.", "Görevi soran soru: What does Defne do…?"),
+9: N("KG4", "konuşma provası", "Düşünce balonundaki nesneyi söyleten soru; şıkları bariz",
+  "Yusuf practises his talk in front of his sister. She follows the steps on the card. He says: <i>\"Good morning, friends. Today I'm talking about our 23 April celebrations. First, we decorate the classrooms with flags. Then we dance in the schoolyard and play games.\"</i>\n\n**Which step does Yusuf need to add?**",
+  sec("D", "step 4", [
+    ("step 1", "'Good morning, friends' sözünü selamlama saymaz; bu adım yapılmıştır."),
+    ("step 2", "'Today I'm talking about…' cümlesinin konuyu verdiğini fark etmez."),
+    ("step 3", "'First' ve 'Then' ile verilen iki örneği tek bilgi sanır.")]),
+  "Konuşmanın her cümlesi karttaki bir adımla eşlenir; karşılığı olmayan adım eksiktir.", "Good morning → 1; Today I'm talking about → 2; First…, Then… → 3.", "Dinleyicilere teşekkür yok; 4. adım eklenmelidir.",
+  uyaran="şema", gorsel_islev="Konuşmanın dört adımı yalnız karttadır.",
+  g=lambda y: K8.akis(y, ["Greet your listeners.", "Say your topic.", "Give two examples.", "Thank your listeners."], baslik="HOW TO GIVE A TALK", sutun=2, renk="mor")),
+10: RS(sec("A", "I: \"I'm happy.\"  II: \"I'm sad.\"  III: \"I'm surprised.\"", [("I: \"I'm sad.\"  II: \"I'm happy.\"  III: \"I'm surprised.\"", "İlk iki yüzü ters okur; gülen yüz I. resimdedir."), ("I: \"I'm happy.\"  II: \"I'm surprised.\"  III: \"I'm sad.\"", "Ağzı açık yüz ile dudakları aşağı bakan yüzü karıştırır."), ("I: \"I'm surprised.\"  II: \"I'm sad.\"  III: \"I'm happy.\"", "I ve III'ün yerini değiştirir; zil karşısındaki yüz şaşkındır.")]),
+  "Duygu cümlesi, düşünce balonundaki yüzün ağız ve göz biçiminden seçilir.", "I gülen yüz (süpürge), II üzgün yüz (bitki), III şaşkın yüz (zil).", "Sıra mutlu – üzgün – şaşkındır."),
+11: N("KG9", "servis şoförüyle söyleşi", "Şıkları bariz ('Is the sky blue?'); baretli işçi resmi temizlik görevlisiyle uyuşmuyor",
+  "Zeynep is preparing an interview with Mr Tan for the school newspaper. She has this information card. Her teacher says, \"Great! Now our readers want to learn his feelings about his work.\"\n\n**Which question should Zeynep add?**",
+  sec("D", "What do you love about your job?", [
+    ("What time do you start work?", "İşle ilgili bir soru bulur; saat zaten kartta yazıyor ve duygu bildirmez."),
+    ("How many students do you drive?", "Merak uyandıran sayıyı sorar; 28 öğrenci bilgisi karttadır."),
+    ("How do the students greet you?", "Kartta olmayan bir bilgi bulur, bunun Mr Tan'ın duygusu olmadığını görmez.")]),
+  "Uygun soru iki koşulu sağlar: kartta yanıtı yoktur ve öğretmenin istediği bilgiyi (duygu) sorar.", "Kart: iş, başlama saati, öğrenci sayısı, ilk iş. İstenen: feelings about his work.", "'What do you love…?' Mr Tan'ın duygusunu öğrenir.",
+  uyaran="belge", gorsel_islev="Zeynep'in zaten bildiği bilgiler yalnız karttadır.",
+  g=lambda y: K8.tablo(y, "INTERVIEW CARD", ["", ""], [["Name", "Mr Tan"], ["Job", "school bus driver"], ["Starts work", "at 6.30 a.m."], ["Students", "28 students every day"], ["First job", "He checks the bus carefully."]], ilk_gen=0.3, renk="sari", H=800)),
+12: R("B", ["Selamdan hemen sonra teşekkür ettirir; teşekkür yardımdan sonra gelir.", "Ricayı selamın önüne alır; konuşma 'Good morning' ile başlar.", "'Here you are' yanıtını ricadan önce söyletir; ortada istenen bir şey yoktur."],
+  "Konuşma selam, rica, kabul ve teşekkür sırasını izler.", "(1) selam, (2) kitap dağıtma ricası, (4) kabul, (3) teşekkür ve övgü.", "Doğru sıra 1 – 2 – 4 – 3'tür."),
+13: RS(sec("D", "First, I get up at seven. Then I go to school by bus.", [("First, he gets up at seven. Then he goes to school by bus.", "Can'ın kendi gününü anlattığını atlar, başkasından söz eder gibi kurar."), ("First, get up at seven. Then go to school by bus.", "Rutin anlatmak yerine dinleyicilere talimat verir."), ("First, I go to school by bus. Then I get up at seven.", "Afişteki saatlerin sırasını izlemez; kalkış önce gelir.")]),
+  "Kendi rutinini sunan kişi 'I' öznesini, geniş zamanı ve olay sırasını kullanır.", "Afiş: 7.00 diş fırçası, 8.00 servis, 12.30 yemek, 4.00 futbol.", "Kişisi ve sırası doğru olan sunum cümlesi D'dir."),
+14: N("KG15", "kulüp kayıt masası", "Şıkları bariz ('Painting is a fruit'); resimde cevabı veren masa",
+  "Elif is keen on painting and wants to join a club this term. She has a guitar lesson every Tuesday after school. At the club table, she reads the list and talks to the teacher.\n\n**What does Elif say to the teacher?**",
+  sec("B", "I'd like to join the art club on Thursdays, please.", [
+    ("I'd like to join the art club on Tuesdays, please.", "Kulübü doğru seçer, o gün gitar dersi olduğunu unutur."),
+    ("I'd like to join the chess club on Thursdays, please.", "Yalnız boş günü arar, Elif'in resim merakını atlar."),
+    ("I'd like to join the art club on Fridays, please.", "Ders olmayan gün seçer; 'full' yazısını görmez.")]),
+  "Seçim üç koşulu sağlamalıdır: resimle ilgili, salı değil ve yeri var.", "Art: Tuesday 6 yer, Thursday 3 yer, Friday dolu. Chess: Thursday.", "Koşullara uyan grup perşembe günkü resim kulübüdür.",
+  uyaran="tablo", gorsel_islev="Kulüp günleri ve boş yerler yalnız listededir.",
+  g=lambda y: K8.tablo(y, "CLUBS · THIS TERM", ["Club", "Day", "Places"], [["Art", "Tuesday", "6"], ["Art", "Thursday", "3"], ["Art", "Friday", "full"], ["Chess", "Thursday", "10"]], renk="turuncu", H=760)),
+15: RS(sec("C", "Grandpa, I'm the recycling monitor. I collect the rubbish this week.", [("Grandpa, I'm the plant monitor. I water the flowers on Mondays.", "Panodaki bitki notunu okur; o notta Elif'in adı vardır."), ("Grandpa, I'm in the music club. I play the guitar on Wednesdays.", "Gitar notunu Emre'nin sanır; müzik kulübü Can'a aittir."), ("Grandpa, I'm the library helper. I put the books on the shelves.", "Kitap notundaki Zeynep adını görmez, görevi Emre'ye yazar.")]),
+  "Emre'nin söyleyeceği cümle, panoda adının yazılı olduğu notla aynı bilgiyi verir.", "Pano: Recycling monitor – Emre, 'Collect the rubbish and sweep the floor.'", "Emre geri dönüşüm görevini anlatmaktadır."),
+16: N("KG2", "müdürden izin isteme", "Konuya uygun sözcük listesi seçtiren tek adımlı soru",
+  "Emre's father is waiting for him at the school gate. Emre asks his friend: \"Hey! Can I use your phone? I'm leaving early.\" Then he goes to the head teacher, Ms Aydın, because he needs permission to leave.\n\n**What does Emre say to Ms Aydın?**",
+  sec("D", "Excuse me, Ms Aydın. Can I leave early today, please? My father is here.", [
+    ("Hey, Ms Aydın! I'm leaving early today. My father is at the school gate.", "Arkadaşına kullandığı dili sürdürür; izin istemez, haber verir."),
+    ("Ms Aydın, you must let me leave early today. My father is waiting for me.", "İhtiyacını anlatır ama 'must' ile istekte bulunmanın kaba olduğunu bilmez."),
+    ("Excuse me, Ms Aydın. Do you leave early today? My father is at the gate.", "Kibar başlar; izin istemek yerine müdürün planını sorar.")]),
+  "Aynı istek kişiye göre değişir; büyükten izin istenirken 'Excuse me', 'Can I…, please?' kullanılır.", "Muhatap: müdür. Amaç: erken çıkma izni. Gerekçe: babası kapıda.", "Kibar, amacı açık ve gerekçeli cümle D'dir.", gorsel=None),
+17: R("A", ["'Nervous' sütununu hiç okumaz; bu yanıtı 8 öğrenci vermiştir.", "En kısa sütunu 'most' ile anlatır; 'bored' diyen 2 öğrencidir.", "İki yüksek sütunu eşit görür; 14 ile 8 arasında 6 fark vardır."],
+  "'Most' en yüksek sütunu, 'some' daha az sayıdaki yanıtı anlatır.", "happy 14, nervous 8, bored 2; toplam 24 öğrenci.", "Yarıdan fazlası mutlu, bir bölümü gergindir; doğru yorum A'dır."),
+18: RS(sec("A", "Can I borrow this book, please?", [("Can I buy this book, please?", "'Bring it back' yanıtına bakmaz; satın alınan kitap geri getirilmez."), ("Can you read this book, please?", "İzin istemek yerine öğretmenden kitap okumasını ister."), ("Can I bring back this book, please?", "'Bring back' ifadesini yanıttan alır; kitabı henüz almamıştır.")]),
+  "Boş replik, kendisinden sonraki yanıtla anlamlı bir çift oluşturmalıdır.", "Ms Kaya: 'Of course! Bring it back next week.'", "Geri getirilecek kitap ödünç istenir: Can I borrow…?"),
+19: RS(sec("B", "I'm afraid not. You can use it at break time.", [("Yes, of course. You can use it in all the lessons.", "'In lessons' sütunundaki çarpıyı okumaz, yanlış bilgi verir."), ("No! Don't ask me that question again.", "Kuralı doğru bilir, yanıtın kibar olması gerektiğini atlar."), ("I'm afraid not. You can use it in the library.", "Kibar başlar; kütüphane sütununda da çarpı olduğunu görmez.")]),
+  "Uygun yanıt iki ölçütü sağlar: çizelgeye uygun bilgi ve kibar anlatım.", "Telefon: derste çarpı, teneffüste tik, kütüphanede çarpı.", "Kibarca 'hayır' deyip teneffüsü öneren yanıt B'dir."),
+20: N("KG7", "konuşma notundan cümleye", "Konu dışı üç şık yüzünden okumadan bulunuyordu",
+  "Before his talk, Kerem writes short notes on a card. In class, he looks at the card and makes full sentences.\n\n**Which sentence gives the information on Kerem's card correctly?**",
+  sec("B", "I clean the board after every lesson, and Ece helps me on Fridays.", [
+    ("I clean the board on Fridays, and Ece helps me after every lesson.", "İki zaman bilgisinin yerini değiştirir."),
+    ("I clean the board before every lesson, and Ece helps me on Fridays.", "'After' ile 'before' sözcüklerini karıştırır."),
+    ("Ece cleans the board after every lesson, and I help her on Fridays.", "Notun Kerem'in görevini anlattığını atlar, kişileri değiştirir.")]),
+  "Nottaki kısa ifadeler cümleye çevrilirken kişi, iş ve zaman aynı kalmalıdır.", "Kart: clean the board – after every lesson; Friday – Ece / help.", "Üç bilgiyi de koruyan cümle B'dir.",
+  uyaran="belge", gorsel_islev="Cümleye çevrilecek notlar yalnız Kerem'in kartındadır.",
+  g=lambda y: F.belge(y, "My talk", "–  my duty: board monitor\n–  clean / after every lesson\n–  Fridays: Ece / help", ust="Kerem's card", boy=46)),
+}
+O = {
+1: P("KG7",
+  ("Write three sentences about your duty. Use the information on the role card.", "I'm the library monitor. I help in the library every lunch break. I put the books on the shelves and help my friends.", 6, (3, "Karttaki bilgilerden yalnız birini ya da ikisini tam cümleyle anlatan cevap 3 puan alır.")),
+  ("Explain why you feel happy about this duty.", "I feel happy because I love books and I help my friends.", 3, (1, "Yalnız \"I feel happy\" yazıp neden belirtmeyen cevap 1 puan alır."))),
+2: P("KG6",
+  ("Write Yusuf's answer to Kerem's first question.", "I get up at seven o'clock.", 2, (1, "Yalnız saati yazan cevap (\"seven\") 1 puan alır.")),
+  ("Write Kerem's second question. Use Yusuf's answer.", "How do you go to school?", 3, (1, "\"How\" sözcüğünü seçip soruyu yardımcı fiilsiz kuran cevap 1 puan alır.")),
+  ("Continue the conversation. Write one more question for Yusuf and his answer.", "Kerem: Do you have a duty at school? Yusuf: Yes, I do. I'm the plant monitor.", 4, (2, "Doğru bir soru yazıp yanıtını yazmayan cevap 2 puan alır."))),
+3: P("KG8",
+  ("Write your speech in 4–5 sentences. Follow the rules on the notice board.", "Hello, I'm Ece. I want to be your class president. I will listen to your ideas. I will help our new classmates. Please vote for me!", 8, (4, "Tanıtım 2, iki vaat 4, oy çağrısı 2 puandır; bölümlerden yalnız ikisini yazan cevap 4 puan alır.")),
+  ("Explain how you can do one of your promises.", "I can put an idea box in the classroom and read the ideas every Friday.", 3, (1, "Vaadini yineleyip nasıl yapacağını yazmayan cevap 1 puan alır."))),
+4: ON("KG15", "misafir karşılama", "OYSS'de eşleştirme sorusu olmaz; 'yeni öğrenci Yusuf' O2 ile aynı",
+  "Today some teachers from another city are visiting your school. You are a guide, and you stand at the entrance with this card. A visitor comes to you.",
+  ("Write how you greet the visitor. Say your name and your role.", "Good morning! Welcome to our school. I'm Ali, and I'm your guide today.", 3, (1, "Yalnız selam veren, adını ya da görevini söylemeyen cevap 1 puan alır.")),
+  ("The visitor asks, \"Where and when is the choir show?\" Write your answer.", "It's in the music room on the second floor. It starts at eleven o'clock.", 3, (1, "Yer ve saatten yalnız birini doğru söyleyen cevap 1 puan alır.")),
+  ("The visitor wants to take photos in a classroom. Write what you say and give a reason.", "I'm sorry, but you need permission first. The students are in a lesson. / Please ask the head teacher first.", 4, (2, "İzin gerektiğini söyleyip kibar bir ifade ya da neden kullanmayan cevap 2 puan alır.")),
+  uyaran="belge", gorsel_islev="Program ve fotoğraf kuralı yalnız rehber kartındadır.",
+  g=lambda y: K8.tablo(y, "GUIDE CARD", ["What?", "Where?", "When?"], [["Tea", "canteen, ground floor", "10.00"], ["Choir show", "music room, second floor", "11.00"], ["Lunch", "canteen, ground floor", "12.30"]], ilk_gen=0.24, renk="mavi", H=760, not_="Photos in classrooms: only with permission")),
+5: P("KG17",
+  ("Write how you felt and explain why.", "I felt nervous because I didn't know some words.", 3, (1, "Duyguyu yazıp nedenini yazmayan cevap 1 puan alır.")),
+  ("Write one thing you can do before your next talk. Explain how it helps you.", "I can practise with a friend. Then I don't forget my sentences.", 3, (1, "Yapılacak işi yazıp nasıl yardım ettiğini söylemeyen cevap 1 puan alır."))),
+}

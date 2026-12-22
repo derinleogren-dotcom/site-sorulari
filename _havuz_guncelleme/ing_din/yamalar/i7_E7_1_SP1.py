@@ -10,6 +10,18 @@ def yen(kurgu, alan, neden, kok, s, ilke, veri, sonuc, g=None, uyaran="metin", i
 def onar(a, b, c, harf, **k): return dict(karar="onar", celdiriciler=dict(zip([h for h in "ABCD" if h != harf], (a, b, c))), **k)
 BT = [16, 20]
 BO = []
+def _aile(yol):
+    svg, Y = [], F.Yazi(); W = F.W
+    L = [("Mum", 41, "anne", ("kamera", "salata")), ("Dad", 44, "baba", ("futbol_topu", "gitar")), ("Grandma", 68, "nine", ("boya_paleti", "kek")), ("Grandpa", 72, "dede", ("satranc", "kitap_acik"))]
+    for i, (ad, yas, av, ik) in enumerate(L):
+        x, y = 20 + i % 2 * 790, 20 + i // 2 * 350; rk = F.SERIT[i]
+        svg += [F.rect(x, y, 770, 330, "#FFFFFF", rx=20, sw=3), F.rect(x, y, 250, 330, F._acik(rk), rx=20, sw=3), F.avatar(av, x + 125, y + 165, 200)]
+        Y(x + 280, y + 22, 300, 60, ad, boy=44, kalin=True, dikey="orta"); Y(x + 560, y + 22, 180, 60, f"Age: {yas}", boy=32, dikey="orta", hiza="sag")
+        svg.append(F.line(x + 280, y + 92, x + 740, y + 92, sw=2))
+        for k, a in enumerate(ik): svg.append(F.K.ikon(a)(x + 390 + k * 230, y + 210, 170))
+    F.ciz(yol, 720, svg, Y)
+
+
 T = {
 1: yen("KG8", "konuk yazarı tanıtma", "2 ve 3 ile aynı hobi ikonlu profil kartı",
   "The writer Ms Aral is going to visit the school. Before Kerem introduces her on the stage, his teacher gives him a checklist.\n\n**Which introduction has all the points on the checklist?**",
@@ -28,7 +40,8 @@ T = {
   "Rapordaki her cümle notlarla eşlenir; davranış notları sıfata çevrilir.", "Not: 94 yaşında, 'very short'. Rapor: 'quite tall'. Ötekiler: braid → long hair, always laughs → cheerful, gives walnuts → generous.", "Yanlış aktarılan bilgi boydur; birinci cümle notlara uymaz.",
   lambda y: F.belge(y, "Hatice Nine", "- 94 years old\n- very short, walks with a stick\n- white hair in a long braid\n- always laughs\n- gives walnuts to all the children", ust="My notes · Ali", boy=42), "not", "Ali'nin notları yalnız defter sayfasındadır."),
 3: onar("Dedenin satranç ikonunu annenin kartında sanır; annede kamera ve salata vardır.", "Ninenin boya paletini dedeye ait sayar; dedede satranç ve kitap vardır.", "Annenin kamerasını nineye ait sayar; ninede palet ve kek vardır.", "C",
-  secenekler=["My mum loves playing chess and cooking.", "My grandpa loves painting and reading.", "My dad loves football and playing the guitar.", "My grandma loves taking photos and baking."]),
+  secenekler=["My mum loves playing chess and cooking.", "My grandpa loves painting and reading.", "My dad loves football and playing the guitar.", "My grandma loves taking photos and baking."],
+  uyaran="kart", g=_aile, gorsel_islev="Aile üyelerinin sevdiği etkinlikler yalnız kartlardaki resimlerdedir.", gorsel_kaynak=None),
 4: onar("Zeynep'i Can'dan uzun sanır; sıradaki en uzun öğrenci Can'dır.", "Yan yana durmayan Defne ile Zeynep'i ters karşılaştırır; Zeynep biraz daha uzundur.", "Defne ile Ali'nin sırasını ters okur; Ali daha kısadır.", "D",
   secenekler=["Zeynep is the tallest and Ali is the shortest.", "Defne is taller than Zeynep and Emre.", "Ali is taller than Defne and Emre.", "Can is the tallest and Emre is the shortest."],
   istem="A school health room with a height chart on the wall (no numbers). Five 13-year-old students stand in a line facing the viewer, feet on the same floor line, flat shoes. From left to right: a boy with curly black hair and glasses in a purple hoodie (the tallest), a girl with long red hair in a red jacket (third tallest), a boy with short brown hair in an orange T-shirt (fourth), a girl with a dark ponytail in a blue jumper (second tallest, clearly taller than the red-haired girl), a boy with straight black hair in a green striped T-shirt (clearly the shortest). Leave an empty white strip under their feet for name labels."),
@@ -86,9 +99,14 @@ T = {
   sonuc="'My brother' aktarılırken 'her brother' olur, öteki bilgiler aynı kalır. Cevap A."),
 17: onar("'Always shares' ile 'likes sharing' ifadelerinin aynı anlama geldiğini görmez.", "'Not selfish' ifadesindeki olumsuzluğu kaçırır; cümle 'generous' ile uyumludur.", "Kalem vermeyi paylaşmanın bir örneği olarak düşünmez.", "D"),
 18: onar("Fotoğraftaki okul bahçesinden bisikleti çıkarır; yazıda bisiklet geçmez.", "Ali'yi sporcu sanır; yazı şakalarını ve derslerini anlatır.", "Fotoğrafın altındaki 'school garden' sözünü sayfanın konusu sanır.", "B",
-  secenekler=["Ali's New Bicycle: A Birthday Present", "Meet Ali: A Funny and Hard-working Boy", "A Great Match: Ali Scores Three Goals", "Our School Garden: Ali Plants Flowers"]),
-19: onar("Soruyu evet/hayır sorusu sanır; komşuyla ilgili hiçbir bilgi vermez.", "'Tell us about your neighbour' isteğini duymaz, kendini anlatır.", "Yalnız oturduğu yeri söyler; görünüş ve kişilik raporu eksik kalır.", "B",
+  secenekler=["Ali's New Bicycle: A Birthday Present", "Meet Ali: A Funny and Hard-working Boy", "A Great Match: Ali Scores Three Goals", "Our School Garden: Ali Plants Flowers"],
+  kok="The school newspaper has a page about Ali this month, but the headline is missing.\n\n**Which headline is the most suitable for the newspaper page?**",
+  veri="Yazı Ali'nin şakalarını (tells jokes) ve çalışkanlığını (works very hard) anlatır.", uyaran="belge", gorsel_islev="Haberin metni yalnız gazete sayfasındadır.",
+  g=lambda y: F.belge(y, "?  ?  ?", "Ali is in class 7/B. Everybody in his class knows him because he always tells jokes and makes his friends laugh. He has got short dark hair and a big smile.\n\nAli is also a great student. He does his homework every day and studies for hours before exams. \"He never gives up,\" says his teacher. \"He works very hard, and he helps his classmates too.\"", ust="THE SCHOOL TIMES · 7th Grade News", avatar_ad="ali", boy=38, renk="#6B4FA0", alt="Photo: Ali in the school garden"), gorsel_kaynak=None),
+19: onar("Soruyu evet/hayır sorusu sanır; komşuyla ilgili hiçbir bilgi vermez.", "Sorunun komşuyla ilgili olduğunu atlar, kendini anlatır.", "'What is he like?' sorusunu nasıl yaşadığı sanır; görünüş ve kişilik söylemez.", "B",
   secenekler=["Yes, I have. We've got a new neighbour in our building.", "He's got short black hair and he is a very polite man.", "I'm tall and polite. I always say hello to my neighbours.", "He lives on the third floor with his wife and two cats."],
+  kok="In the English lesson, the teacher asks each student to report on a neighbour's appearance and personality.\n\n**Teacher:** What does your new neighbour look like, Can? And what is he like?\n**Can:** ______\n\n**Which report answers both of the teacher's questions?**",
+  veri="'What does he look like?' görünüşü, 'What is he like?' kişiliği sorar.",
   sonuc="Hem görünüşü (short black hair) hem kişiliği (polite) bildiren yanıt B'dir."),
 }
 O = {

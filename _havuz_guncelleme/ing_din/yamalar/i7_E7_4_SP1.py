@@ -3,9 +3,20 @@ def R(cd=None, s=None, **k): return dict(karar="onar", **(s or ({"celdiriciler":
 def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k): return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
 BT = []
 BO = []
+def _hayvanat(yol):
+    pr = F.K.parca
+    svg = [F.K.arka("ap_park", 1600, 1000), pr("aslan", 1230, 930, yukseklik=370)]
+    svg += [F.rect(960 + k * 48, 520, 14, 440, "#6B7280", sw=2) for k in range(14)] + [F.rect(940, y, 660, 20, "#6B7280", sw=2) for y in (560, 900)]
+    svg += [F.rect(822, 380, 18, 580, "#7A4E2B", sw=2.5), F.circle(831, 300, 118, "#FFFFFF", sw=3), F.K.ikon("sandvic")(831, 300, 125),
+            '<circle cx="831" cy="300" r="106" fill="none" stroke="#D64541" stroke-width="22"/><path d="M757,226 L905,374" stroke="#D64541" stroke-width="20"/>']
+    svg += [pr("baba_yan_gosteren", 190, 965, yukseklik=690), pr("ali_yan_gosteren", 560, 965, yukseklik=500), F.K.ikon("sandvic")(691, 548, 92)]
+    F.ciz(yol, 1000, svg, F.Yazi())
+
+
 T = {
 1: R(s=sec("C", "You shouldn't feed the animals.", [("You should feed the lion now.", "Çocuğun yapmak istediği işi öneri sanır; tabeladaki yasak işaretini okumaz."), ("You shouldn't take photos here.", "Yasak işaretini doğru görür ama fotoğrafla ilgili sanır; işarette yiyecek vardır."), ("You should eat your lunch later.", "Sandviçi görüp öğle yemeğini düşünür; sorun yemeğin saati değil aslana verilmesidir.")]), kurgu="KG15",
-  ilke="Yapılmaması gereken bir davranış için 'You shouldn't…' ile öneri verilir.", veri="Tabelada yiyecek vermek yasak işareti var; Ali sandviçle aslana yürüyor.", sonuc="Babası hayvanları beslememesini söyler."),
+  ilke="Yapılmaması gereken bir davranış için 'You shouldn't…' ile öneri verilir.", veri="Tabelada yiyecek vermek yasak işareti var; Ali sandviçle aslana yürüyor.", sonuc="Babası hayvanları beslememesini söyler.",
+  gorsel_islev="Yasak işareti yalnız tabeladadır.", g=_hayvanat, gorsel_kaynak=None),
 2: R({"B": "'Zoo' sözcüğünü görüp seçer; cümle geçmiş bir geziyi anlatır, öneri değildir.", "C": "'Giraffes' sözcüğünü eşler; bu bir beğeni sorusudur, öneri değildir.", "D": "Zürafa hakkında bilgi verir; hafta sonu için bir öneri sunmaz."}, kurgu="KG15"),
 3: N("KG8", "grup sohbetinde hafta sonu planı", "9 ile aynı 'hangi cümle öneridir' işi",
   "Three friends want to see some animals together at the weekend. Defne reads all the messages and makes a suggestion.\n\n**Which suggestion is good for everybody?**",

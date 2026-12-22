@@ -107,3 +107,12 @@ O = {
   ("Write how often Selin goes to her dance class.", "Twice a week. / On Tuesdays and Thursdays.", 1, None),
   ("Selin's friend invites her to a film at 9 p.m. on Saturday. Predict Selin's answer. Use her words to explain.", "She will probably say yes, because she never goes to bed early on weekends.", 4, (2, "\"Yes\" yazıp Selin'in sözlerinden kanıt göstermeyen cevap 2 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre

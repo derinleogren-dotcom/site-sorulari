@@ -32,19 +32,19 @@
     "In a restaurant",
     "At the city hospital",
     "At a university",
-    "At home"
+    "At a clinic near their home"
    ],
    "cevap": "B",
-   "ilke": "Metinden ayrıntı.",
-   "veri": "My mother is a doctor... city hospital.",
-   "sonuc": "Hastane.",
+   "ilke": "Ayrıntı sorusunda sorulan kişiyle ilgili cümle bulunur.",
+   "veri": "'My mother is a doctor. She works at the city hospital.'",
+   "sonuc": "Emre'nin annesi şehir hastanesinde çalışır.",
    "celdiriciler": {
-    "A": "Baba.",
-    "C": "Abla.",
-    "D": "Yok."
+    "A": "Babasının iş yerini annesininki sanır; restoranda çalışan aşçı babasıdır.",
+    "C": "Nil'in öğrenci olduğu yeri annesinin iş yeri diye okur.",
+    "D": "'Doctor' sözcüğünden tahmin eder, metindeki yeri okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S01.png",
    "cizim": {
     "tur": "belge",
@@ -54,7 +54,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak"
+   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 2,
@@ -64,11 +66,11 @@
    "cikti_kodu": "ENG.6.4.R2",
    "beceri": "doğru-yanlış",
    "zorluk": "orta",
-   "uyaran": "belge",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ms Kaya asks three questions about Emre's blog text.\n\n**I.** Emre's father works in the evenings.\n**II.** Emre's mother finishes work at eight.\n**III.** Nil wants to be an engineer.\n\n**Which statements are correct according to Emre's text?**",
+   "kok": "Defne has only one minute before the bell. She reads this short text quickly and says three things about it.\n\nI. Mr Acar works while many people are sleeping.\nII. Mr Acar has breakfast at the bakery.\nIII. Suna wants a different job from her father's.\n\n**Which of Defne's sentences are correct?**",
    "secenekler": [
     "Only I",
     "I and II",
@@ -76,26 +78,28 @@
     "II and III"
    ],
    "cevap": "C",
-   "ilke": "Önermeler metinle karşılaştırılır.",
-   "veri": "Akşam çalışır; 5'te biter; mühendis.",
-   "sonuc": "I ve III.",
+   "ilke": "Hızlı okumada saatler, yerler ve kişiler taranıp önermelerle karşılaştırılır.",
+   "veri": "İş 2'den 7'ye kadar (I doğru); kahvaltı evde (II yanlış); Suna ev tasarlamak istiyor (III doğru).",
+   "sonuc": "I ve III doğrudur.",
    "celdiriciler": {
-    "A": "III de doğru.",
-    "B": "Beşte biter.",
-    "D": "II yanlış."
+    "A": "Suna'nın ev tasarlamak istediğini anlatan son cümleyi okumadan bırakır.",
+    "B": "Ekmeğin fırında yapıldığını görüp kahvaltıyı da orada sanır.",
+    "D": "Gece ikide başlayan işi gündüz işi diye düşünür."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
-    "tur": "belge",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "kod",
-    "tarif": "Emre'nin metni (sarı).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "metin",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Okunacak metin yalnız belgededir.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak"
+   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "gece çalışan fırıncı",
+   "gorsel_islev": "Okunacak metin yalnız belgededir."
   },
   {
    "no": 3,
@@ -105,38 +109,40 @@
    "cikti_kodu": "ENG.6.4.R3",
    "beceri": "çıkarım",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "It is early morning in Emre's kitchen. Emre's text says, \"He works in the evenings, so he cooks breakfast for us in the mornings.\"\n\n**Why does Emre's father cook breakfast?**",
+   "kok": "Bora wrote this page in his diary on Thursday night.\n\n**Why are Bora and his grandfather changing rooms?**",
    "secenekler": [
-    "Because Emre's mother can't cook.",
-    "Because the restaurant is closed.",
-    "Because he works in the evenings and is at home in the mornings.",
-    "Because Nil asks him every day."
+    "Because his grandfather wants to sleep in a bigger room.",
+    "Because Bora doesn't like the room next to the garden.",
+    "Because the stairs are hard for his grandfather now.",
+    "Because the kitchen is too noisy for Bora at night."
    ],
    "cevap": "C",
-   "ilke": "so bağlacıyla neden-sonuç.",
-   "veri": "He works in the evenings, so…",
-   "sonuc": "Sabah evde.",
+   "ilke": "Metinde açıkça yazmayan neden, ipuçları birleştirilerek bulunur.",
+   "veri": "Dedenin odası yukarıda; dizleri ağrıyor; yeni odası aşağıda.",
+   "sonuc": "Dede artık merdiven çıkmakta zorlandığı için oda değiştiriyorlar.",
    "celdiriciler": {
-    "A": "Söylenmedi.",
-    "B": "Söylenmedi.",
-    "D": "Söylenmedi."
+    "A": "Odaların büyüklüğünden söz edilmediği hâlde kendi tahminini ekler.",
+    "B": "Bora'nın o kapıyı özleyeceğini söylediği cümleyi ters anlar.",
+    "D": "'Next to the kitchen' bilgisinden metinde olmayan bir neden çıkarır."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/S03.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "kod",
-    "tarif": "Mutfakta baba kahvaltı hazırlıyor.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "metin",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Günlük metni ve ipuçları yalnız belgededir.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak"
+   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "evde oda değişimi",
+   "gorsel_islev": "Günlük metni ve ipuçları yalnız belgededir."
   },
   {
    "no": 4,
@@ -153,21 +159,21 @@
    "kok": "At the job fair, every stand has a job card without the name of the job.\n\n**Which job is on this job card?**",
    "secenekler": [
     "a factory worker",
-    "a doctor",
-    "a farmer",
-    "a firefighter"
+    "a construction worker",
+    "a firefighter",
+    "a traffic police officer"
    ],
    "cevap": "A",
-   "ilke": "Kart bilgisinden meslek çıkarımı.",
-   "veri": "Kask, yelek, fabrika.",
-   "sonuc": "Fabrika işçisi.",
+   "ilke": "Kartın bütün satırlarına uyan tek meslek aranır.",
+   "veri": "Workplace: factory; clothes: helmet, orange vest; 7 a.m. – 3 p.m.",
+   "sonuc": "Üç bilgiye de uyan meslek fabrika işçisidir.",
    "celdiriciler": {
-    "B": "Hastane.",
-    "C": "Tarla.",
-    "D": "İtfaiye."
+    "B": "Kaska ve yeleğe bakar; iş yeri satırındaki 'factory' bilgisini atlar.",
+    "C": "Kaskı görünce itfaiyeciyi düşünür, iş yerini kontrol etmez.",
+    "D": "Yeleğe bakıp karar verir; öteki iki satırı okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S04.png",
    "cizim": {
     "tur": "tablo",
@@ -177,7 +183,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak"
+   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 5,
@@ -193,22 +201,22 @@
    "kok_tipi": "olumlu",
    "kok": "6B students voted for their dream jobs, and the results are on the classroom wall.\n\n**Which statement is true according to the chart?**",
    "secenekler": [
-    "Most students want to be pilots.",
-    "Teachers and pilots have the same number.",
+    "Teachers and pilots have the same number of votes.",
+    "More students want to be farmers than pilots.",
     "More students want to be doctors than teachers.",
-    "Nobody wants to be a farmer."
+    "Fewer students want to be teachers than pilots."
    ],
    "cevap": "C",
-   "ilke": "Grafik okuma.",
+   "ilke": "Karşılaştırma cümlesi, iki sütunun sayısına bakılarak sınanır.",
    "veri": "doctor 9, teacher 5, pilot 3, farmer 2.",
-   "sonuc": "Doktor > öğretmen.",
+   "sonuc": "9 > 5 olduğu için C cümlesi doğrudur.",
    "celdiriciler": {
-    "A": "Doktor en çok.",
-    "B": "5 ≠ 3.",
-    "D": "2 kişi."
+    "A": "Yan yana iki sütunu eşit sanır; 5 ve 3 oy var.",
+    "B": "En kısa sütunu yanlış okur; farmer 2, pilot 3 oydur.",
+    "D": "'Fewer' sözcüğünü 'more' gibi anlar; 5, 3'ten fazladır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S05.png",
    "cizim": {
     "tur": "grafik",
@@ -218,7 +226,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak"
+   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 6,
@@ -235,21 +245,21 @@
    "kok": "Defne is reading a text called \"Homes Around the World\" in her English book.\n\n**What is the main idea of the text?**",
    "secenekler": [
     "People live in different kinds of homes in different places.",
-    "Flats are better than houses.",
-    "Igloos are made of wood.",
-    "Everybody lives in a village."
+    "In big cities, many families live in flats in tall buildings.",
+    "Houses in villages are better because they have got gardens.",
+    "People in cold places build their homes from snow."
    ],
    "cevap": "A",
-   "ilke": "Ana fikir.",
-   "veri": "different homes.",
-   "sonuc": "Farklı evler.",
+   "ilke": "Ana fikir, metindeki bütün örnekleri kapsayan cümledir.",
+   "veri": "Metin: 'People live in different homes.' Ardından şehir, köy, Karadeniz ve soğuk yer örnekleri.",
+   "sonuc": "Dört örneği de kapsayan cümle A'dır.",
    "celdiriciler": {
-    "B": "Kıyas yok.",
-    "C": "Kar.",
-    "D": "Yanlış."
+    "B": "Metindeki tek bir ayrıntıyı bütün metnin konusu sanır.",
+    "C": "Metinde olmayan bir karşılaştırma ve görüş ekler.",
+    "D": "Yalnız son cümleyi okuyup ana fikir diye seçer."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S06.png",
    "cizim": {
     "tur": "belge",
@@ -259,7 +269,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak"
+   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG18"
   },
   {
    "no": 7,
@@ -269,38 +281,40 @@
    "cikti_kodu": "ENG.6.4.R4",
    "beceri": "eşleştirme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "After reading \"Homes Around the World\", Zeynep matches places with homes on three cards.\n\n**Which matching is correct according to the text?**",
+   "kok": "6A reads a text about Eda's home. Then Ms Kaya says, \"Find the clever idea in Eda's home and connect it to <b>your own</b> home.\"\n\n**Which student does this?**",
    "secenekler": [
-    "big cities – igloos, villages – flats, cold places – detached houses",
-    "big cities – detached houses, villages – igloos, cold places – flats",
-    "big cities – flats, villages – igloos, cold places – detached houses",
-    "big cities – flats, villages – detached houses, cold places – igloos"
+    "I love the sea too. Last summer we went on a boat trip with my cousin.",
+    "Eda's table is a bed at night, and she keeps her clothes under the stairs.",
+    "Our flat is big. There's a table in the kitchen and a bed in every room.",
+    "Our flat is small too. The sofa opens at night, and my cousin sleeps on it."
    ],
    "cevap": "D",
-   "ilke": "Yer-ev eşleştirmesi.",
-   "veri": "Metindeki eşleşmeler.",
-   "sonuc": "Doğru eşleşme.",
+   "ilke": "Metinle bağ kurmak, metnin fikrine kendi yaşamından benzer örnek vermektir.",
+   "veri": "Eda'nın evinde bir eşya iki iş görüyor: masa yatak, merdiven dolap oluyor.",
+   "sonuc": "Gece yatak olan kanepe aynı fikrin kendi evindeki örneğidir: D.",
    "celdiriciler": {
-    "A": "Karışık.",
-    "B": "Karışık.",
-    "C": "Karışık."
+    "A": "Metindeki fikre değil, 'boat' sözcüğüne bağlantı kurar.",
+    "B": "Metni yineler; kendi eviyle ilgili bir şey söylemez.",
+    "C": "Kendi evini anlatır ama az yerde çok iş fikrini yakalamaz."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/S07.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T07.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "kod",
-    "tarif": "Apartman, müstakil ev, köy evi.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "metin",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Eda'nın evindeki fikir yalnız metindedir.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak"
+   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "teknede yaşayan aile",
+   "gorsel_islev": "Eda'nın evindeki fikir yalnız metindedir."
   },
   {
    "no": 8,
@@ -316,22 +330,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem's mum wants to buy bread at the weekend, and she checks the sign at the bakery door.\n\n**When is the bakery closed, according to the sign?**",
    "secenekler": [
-    "On Monday",
     "On Saturday",
+    "On Monday",
     "On Sunday",
-    "Every evening at 6"
+    "On Friday"
    ],
    "cevap": "C",
-   "ilke": "Tabela okuma.",
-   "veri": "Mon–Sat 9–21, Sun closed.",
-   "sonuc": "Pazar.",
+   "ilke": "Tabelada 'closed' yazan satırın günü aranır.",
+   "veri": "'Monday – Saturday: 9 a.m. – 9 p.m.' ve 'Sunday: CLOSED'.",
+   "sonuc": "Fırın pazar günü kapalıdır; ekmek cumartesi alınmalıdır.",
    "celdiriciler": {
-    "A": "Açık.",
-    "B": "Açık.",
-    "D": "21:00'e kadar."
+    "A": "Hafta sonunun iki gününü de kapalı sanır; cumartesi açıktır.",
+    "B": "'Monday' sözcüğünü görür, satırın açılış saati olduğunu okumaz.",
+    "D": "'Monday – Saturday' aralığının cumayı da kapsadığını düşünmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S08.png",
    "cizim": {
     "tur": "belge",
@@ -341,7 +355,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak"
+   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 9,
@@ -357,22 +373,22 @@
    "kok_tipi": "olumlu",
    "kok": "Defne gets a message from Zeynep about her family.\n\n**What does Zeynep's aunt do, according to the message?**",
    "secenekler": [
-    "She is a teacher at a school.",
+    "She is a teacher. She teaches children about animals.",
     "She is a vet. She looks after sick animals.",
-    "She is a farmer with cows.",
-    "She is a cook in a café."
+    "She is a farmer. She looks after cows and chickens.",
+    "She is a nurse. She works at a children's clinic."
    ],
    "cevap": "B",
-   "ilke": "E-postadan meslek bilgisi.",
-   "veri": "vet, sick animals.",
-   "sonuc": "Veteriner.",
+   "ilke": "Mesajda kişinin mesleği ve yaptığı iş birlikte okunur.",
+   "veri": "'My aunt is a vet. … She looks after sick cats and dogs.'",
+   "sonuc": "Zeynep'in teyzesi veterinerdir.",
    "celdiriciler": {
-    "A": "Veteriner.",
-    "C": "Veteriner.",
-    "D": "Veteriner."
+    "A": "Hayvan sözcüğünü görüp öğretmenlikle birleştirir; metinde klinik var.",
+    "C": "Hayvanlara bakan herkesi çiftçi sanır; metinde kedi ve köpek geçer.",
+    "D": "'Clinic' sözcüğünü okur, 'animal' sözcüğünü atlar."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S09.png",
    "cizim": {
     "tur": "belge",
@@ -382,7 +398,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak"
+   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 10,
@@ -404,16 +422,16 @@
     "2 – 1 – 4 – 3"
    ],
    "cevap": "C",
-   "ilke": "Rutin sıralama.",
-   "veri": "Afiş: 7'de varış → itfaiye aracını kontrol → öğle yemeği → ertesi sabah eve = 2-1-3-4.",
-   "sonuc": "2-1-3-4.",
+   "ilke": "Olaylar, metindeki saat ve sıra sözcüklerine göre dizilir.",
+   "veri": "at seven → first → at noon → the next morning.",
+   "sonuc": "Doğru sıra 2 – 1 – 3 – 4'tür.",
    "celdiriciler": {
-    "A": "Önce varış.",
-    "B": "Önce kontrol.",
-    "D": "Öğle önce."
+    "A": "Cümleleri yazıldıkları sırayla alır, afişteki varış saatine bakmaz.",
+    "B": "Öğle yemeğini araç kontrolünden önceye koyar; afişte 'First' kontroldür.",
+    "D": "'The next morning' ifadesini öğle yemeğinden önce sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S10.png",
    "cizim": {
     "tur": "belge",
@@ -423,7 +441,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak"
+   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 11,
@@ -445,16 +465,16 @@
     "I, II and III"
    ],
    "cevap": "C",
-   "ilke": "İlan okuma.",
-   "veri": "3 bedrooms, garden, village.",
-   "sonuc": "I ve III.",
+   "ilke": "Her önerme ilandaki ilgili satırla karşılaştırılır.",
+   "veri": "'3 bedrooms' (I doğru), 'in Çamlı Village' (II yanlış), 'Big garden with fruit trees' (III doğru).",
+   "sonuc": "Doğru olanlar I ve III'tür.",
    "celdiriciler": {
-    "A": "Köyde.",
-    "B": "Köy.",
-    "D": "II yanlış."
+    "A": "İlandaki 'Village' sözcüğünü görmez, evi şehir merkezinde sanır.",
+    "B": "Bahçe satırını okumadan III'ü yanlış sayar.",
+    "D": "Üç cümleyi de ilanla karşılaştırmadan doğru kabul eder."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S11.png",
    "cizim": {
     "tur": "belge",
@@ -464,7 +484,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak"
+   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG18"
   },
   {
    "no": 12,
@@ -480,22 +502,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem wrote about his uncle on his blog, and he used a new word.\n\n**What does \"pilot\" mean in Kerem's blog post?**",
    "secenekler": [
-    "a person who cooks food",
-    "a person who sells bread",
-    "a person who builds houses",
+    "a person who works in a hotel in Japan",
+    "a person who sells tickets at an airport",
+    "a person who makes uniforms and hats",
     "a person who flies a plane"
    ],
    "cevap": "D",
-   "ilke": "Bağlamdan anlam.",
-   "veri": "Blog: uçak uçuruyor, havaalanında, üniforma → uçak kullanan kişi.",
-   "sonuc": "Uçak kullanan.",
+   "ilke": "Bilinmeyen sözcüğün anlamı, yanındaki cümlelerdeki ipuçlarından bulunur.",
+   "veri": "'He flies planes to many countries. … He is often at the airport.'",
+   "sonuc": "Pilot, uçak kullanan kişidir.",
    "celdiriciler": {
-    "A": "Aşçı.",
-    "B": "Fırıncı.",
-    "C": "İnşaat."
+    "A": "'Japan' sözcüğüne takılır; dayı orada yalnız üç gün kalıyor.",
+    "B": "'Airport' ipucunu alır, 'flies planes' cümlesini atlar.",
+    "C": "Dayının giydiği üniformayı onun ürettiği şey sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S12.png",
    "cizim": {
     "tur": "belge",
@@ -505,7 +527,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak"
+   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG3"
   },
   {
    "no": 13,
@@ -527,16 +551,16 @@
     "Grandpa"
    ],
    "cevap": "A",
-   "ilke": "Tablodan bilgi.",
-   "veri": "Mert: security guard, night.",
-   "sonuc": "Mert.",
+   "ilke": "Tabloda önce 'night' yazan hücre, sonra o satırın kişisi bulunur.",
+   "veri": "Uncle Mert – security guard – night.",
+   "sonuc": "Gece çalışan kişi Uncle Mert'tir.",
    "celdiriciler": {
-    "B": "Gündüz.",
-    "C": "Gündüz.",
-    "D": "Emekli."
+    "B": "Tablonun ilk satırını okur; Mrs Kaya'nın çalışma zamanı 'day'dir.",
+    "C": "Çiftçinin erken kalktığını düşünür; tabloda 'day' yazıyor.",
+    "D": "'—' işaretini gece çalışması sanır; Grandpa emeklidir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S13.png",
    "cizim": {
     "tur": "tablo",
@@ -546,7 +570,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak"
+   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 14,
@@ -563,21 +589,21 @@
    "kok": "Can is writing in his diary late in the evening.\n\n**What is Can's mother's job, according to the diary?**",
    "secenekler": [
     "She is a surgeon.",
-    "She is a cook.",
-    "She is a pilot.",
-    "She is a shop assistant."
+    "She is a pharmacist.",
+    "She is a patient.",
+    "She is a hospital cleaner."
    ],
    "cevap": "A",
-   "ilke": "İpucundan meslek çıkarımı.",
-   "veri": "operations, patients.",
-   "sonuc": "Cerrah.",
+   "ilke": "Metinde yazmayan meslek, yapılan işe ait ipuçlarından çıkarılır.",
+   "veri": "'She had three operations today … all the patients are fine.'",
+   "sonuc": "Ameliyat yapan kişi cerrahtır: surgeon.",
    "celdiriciler": {
-    "B": "Ameliyat.",
-    "C": "Ameliyat.",
-    "D": "Ameliyat."
+    "B": "Resimdeki ilaca bakar; eczacı ameliyat yapmaz.",
+    "C": "'Patients' sözcüğünü annenin kendisi için kullanıldı sanır.",
+    "D": "İşin hastanede olduğunu anlar, 'operations' ipucunu kullanmaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S14.png",
    "cizim": {
     "tur": "belge",
@@ -587,7 +613,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak"
+   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG3"
   },
   {
    "no": 15,
@@ -597,38 +625,40 @@
    "cikti_kodu": "ENG.6.4.R4",
    "beceri": "ayrıntı okuma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In \"Homes Around the World\", there is a photo of a mountain house in the Black Sea region.\n\n**What are some houses in the Black Sea region made of?**",
+   "kok": "Can reads this text and likes the rule in it. He wants to use the <b>same rule</b> at home with his sister.\n\n**Which plan uses the rule in the text?**",
    "secenekler": [
-    "snow",
-    "wood",
-    "glass",
-    "stone"
+    "Every week I set the table, and my sister waters the plants.",
+    "This week I set the table and she waters the plants. Next week we change.",
+    "This week we both water the plants. Next week we both set the table.",
+    "This week I do two tasks. Next week my mum does the tasks for us."
    ],
    "cevap": "B",
-   "ilke": "Ayrıntı bulma.",
-   "veri": "made of wood.",
-   "sonuc": "Ahşap.",
+   "ilke": "Metindeki kural bulunur, sonra yeni duruma aynen uygulanır.",
+   "veri": "Kural: herkesin bir görevi var ve pazar günleri görevler değişiyor.",
+   "sonuc": "İki kardeşin ayrı görev alıp sonraki hafta değiştiği plan B'dir.",
    "celdiriciler": {
-    "A": "Soğuk yerler.",
-    "C": "Yok.",
-    "D": "Yok."
+    "A": "Görevleri paylaştırır ama değiştirme kuralını uygulamaz.",
+    "C": "Görev değişir ama herkesin ayrı görevi olmaz.",
+    "D": "Değişimi yanlış kişiye verir; kardeşinin hiç görevi kalmaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "kod",
-    "tarif": "Dağda ahşap ev.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "metin",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Uygulanacak kural yalnız metindedir.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak"
+   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "evde sırayla değişen görevler",
+   "gorsel_islev": "Uygulanacak kural yalnız metindedir."
   },
   {
    "no": 16,
@@ -638,38 +668,40 @@
    "cikti_kodu": "ENG.6.4.R1",
    "beceri": "amaca uygun okuma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf wants to work on a farm in the summer holiday, and he looks at the job adverts in the newspaper.\n\n**Which advert should Yusuf read?**",
+   "kok": "Before reading, Kerem looks only at the title and the headings of this magazine article. Then he guesses.\n\n**Which sentence will Kerem probably read in the article?**",
    "secenekler": [
-    "\"Doctor needed at the city hospital.\"",
-    "\"Pilot needed for long flights.\"",
-    "\"Teacher wanted for a language school.\"",
-    "\"Help wanted: pick fruit and feed animals. July–August.\""
+    "A lift takes the family to their flat on the tenth floor.",
+    "They carry their tent to a new place every summer.",
+    "The house stands on wooden legs above the lake.",
+    "There are holes in the roof, and the sun comes into the rooms."
    ],
    "cevap": "D",
-   "ilke": "Amaca uygun metin seçimi.",
-   "veri": "Çiftlik + yaz.",
-   "sonuc": "Meyve toplama ilanı.",
+   "ilke": "Okumadan önce başlık ve ara başlıklar, metinde ne geçeceğini tahmin ettirir.",
+   "veri": "Başlık: 'A House Under the Ground'; ara başlık: 'How Do They Get Light?'",
+   "sonuc": "Işığın eve nasıl girdiğini anlatan cümle D'dir.",
    "celdiriciler": {
-    "A": "Çiftlik değil.",
-    "B": "Çiftlik değil.",
-    "C": "Çiftlik değil."
+    "A": "'House' sözcüğünden herhangi bir evi düşünür; bu ev yerin altındadır.",
+    "B": "'Unusual home' fikrini çadıra bağlar, başlığı kullanmaz.",
+    "C": "'Under' ile 'above' sözcüklerini karıştırır."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/S16.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T16.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "kod",
-    "tarif": "Çiftlikte ilan panosu.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "metin",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Tahminin dayandığı başlıklar yalnız sayfadadır.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak"
+   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "yer altındaki ev",
+   "gorsel_islev": "Tahminin dayandığı başlıklar yalnız sayfadadır."
   },
   {
    "no": 17,
@@ -679,38 +711,40 @@
    "cikti_kodu": "ENG.6.4.R2",
    "beceri": "gönderim",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep is reading a science magazine at the library: \"Mr Aksoy is a scientist. **He** works in a laboratory.\"\n\n**Who does \"He\" refer to in Zeynep's magazine?**",
+   "kok": "Yusuf wants to be a vet. He has got one question: \"Do vets work at weekends?\" The leaflet is long, so he reads only the first sentence of each paragraph.\n\n**Which paragraph should Yusuf read to find his answer?**",
    "secenekler": [
-    "the laboratory",
-    "a student",
-    "the writer",
-    "Mr Aksoy"
+    "Paragraph 1",
+    "Paragraph 2",
+    "Paragraph 3",
+    "Paragraph 4"
    ],
    "cevap": "D",
-   "ilke": "Zamir gönderimi.",
-   "veri": "He = Mr Aksoy.",
-   "sonuc": "Mr Aksoy.",
+   "ilke": "Hızlı okumada paragrafın ilk cümlesi, o paragrafın konusunu gösterir.",
+   "veri": "4. paragraf: 'Animals can get ill on any day of the week.'",
+   "sonuc": "Hafta sonu bilgisi günlerden söz eden 4. paragraftadır.",
    "celdiriciler": {
-    "A": "Yer.",
-    "B": "Yok.",
-    "C": "Yok."
+    "A": "İlk paragrafı seçer; orada okul dersleri anlatılıyor.",
+    "B": "Çantadaki araçları anlatan bölümü çalışma günleri sanır.",
+    "C": "Çalışma yeri ile çalışma zamanını karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S17.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T17.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "kod",
-    "tarif": "Laboratuvarda bilim insanı.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "metin",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Paragrafların ilk cümleleri yalnız broşürdedir.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak"
+   "kaynak": "Program ENG.6.4.R2 · Students can bring information about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "veteriner broşürü",
+   "gorsel_islev": "Paragrafların ilk cümleleri yalnız broşürdedir."
   },
   {
    "no": 18,
@@ -726,22 +760,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ms Kaya puts a job riddle on the board for the class.\n\n**Which job is the answer to the riddle?**",
    "secenekler": [
-    "a cook",
+    "an ambulance driver",
     "a traffic police officer",
-    "a scientist",
-    "a cleaner"
+    "an airline pilot",
+    "a school security guard"
    ],
    "cevap": "B",
-   "ilke": "İpuçlarından çıkarım.",
-   "veri": "İpuçları: üniforma, dışarıda, trafik ışıklarında yardım → trafik polisi.",
-   "sonuc": "Trafik polisi.",
+   "ilke": "Bilmecenin cevabı bütün ipuçlarına birden uymalıdır.",
+   "veri": "Üniforma ve beyaz şapka; dışarıda; trafik ışıklarında insanlara ve arabalara yardım.",
+   "sonuc": "Dört ipucuna da uyan meslek trafik polisidir.",
    "celdiriciler": {
-    "A": "İçeride.",
-    "C": "Laboratuvar.",
-    "D": "Trafik yok."
+    "A": "'Traffic lights' ipucunu alır; sürücü işini aracın içinde yapar.",
+    "C": "Üniforma ve şapkaya bakar, trafik ışıklarını atlar.",
+    "D": "İnsanlara yardımı görür, arabalara da yardım ettiğini okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S18.png",
    "cizim": {
     "tur": "belge",
@@ -751,7 +785,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak"
+   "kaynak": "Program ENG.6.4.R3 · Students can make meaning of / derive meaning from the current content about “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” by reading it carefully. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 19,
@@ -768,21 +804,21 @@
    "kok": "Defne writes about her grandparents' house under a drawing of it: \"My grandparents live in a village house. It is made of ___. It is cool in summer and warm in winter.\"\n\n**Which word completes Defne's text, according to the drawing?**",
    "secenekler": [
     "wood",
-    "snow",
+    "tiles",
     "glass",
     "stone"
    ],
    "cevap": "D",
-   "ilke": "Görsel + metin.",
-   "veri": "Çizim: duvarlar gri taşlardan → stone.",
-   "sonuc": "stone.",
+   "ilke": "'Made of' evin duvarlarının yapıldığı malzemeyi söyler.",
+   "veri": "Çizimde çatı 'red tiles'; '?' işaretli duvarlar gri taşlardan.",
+   "sonuc": "Boşluğa 'stone' gelir.",
    "celdiriciler": {
-    "A": "Taş.",
-    "B": "Taş.",
-    "C": "Taş."
+    "A": "Balkonun ahşabına bakar; soru duvarların malzemesini istiyor.",
+    "B": "Çatı için yazılan 'red tiles' etiketini duvara taşır.",
+    "C": "Pencereleri görür, evin yapıldığı malzemeyi düşünmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S19.png",
    "cizim": {
     "tur": "gorsel",
@@ -792,7 +828,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak"
+   "kaynak": "Program ENG.6.4.R4 · Students can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs, working places, and job routines; different types of family homes and houses” in relation to themselves or others, both individually and/or with others. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 20,
@@ -808,22 +846,22 @@
    "kok_tipi": "olumlu",
    "kok": "Parents get a notice from the school about a special day.\n\n**What will parents do on Career Day, according to the notice?**",
    "secenekler": [
-    "They will cook lunch.",
-    "They will clean the classrooms.",
+    "They will visit the classrooms.",
+    "They will take the students to work.",
     "They will talk about their jobs.",
-    "They will take an exam."
+    "They will watch a film about jobs."
    ],
    "cevap": "C",
-   "ilke": "Duyuru okuma.",
-   "veri": "talk about their jobs.",
-   "sonuc": "İşlerini anlatırlar.",
+   "ilke": "Duyuruda kimin ne yapacağını söyleyen cümle bulunur.",
+   "veri": "'Five parents will visit our school. They will talk about their jobs.'",
+   "sonuc": "Veliler meslekleri hakkında konuşacaktır.",
    "celdiriciler": {
-    "A": "Yok.",
-    "B": "Yok.",
-    "D": "Yok."
+    "A": "'Visit our school' ifadesini sınıf gezisi diye yorumlar.",
+    "B": "'Jobs' sözcüğünü görüp velilerin iş yerine gidileceğini sanır.",
+    "D": "'Conference Hall' yerinden film izleneceği sonucunu çıkarır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S20.png",
    "cizim": {
     "tur": "belge",
@@ -833,7 +871,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak"
+   "kaynak": "Program ENG.6.4.R1 · Students can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs, working places, and job routines; different types of family homes and houses”. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   }
  ]
 }

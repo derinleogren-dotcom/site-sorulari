@@ -90,6 +90,20 @@ def _ek(y, not_):
     s = s.replace(f'viewBox="0 0 420 {H:.0f}"', f'viewBox="0 0 420 {H + h + 8:.0f}"', 1).replace(f'<rect width="420" height="{H:.0f}"', f'<rect width="420" height="{H + h + 8:.0f}"', 1)
     s = s.replace("</svg>", f'<rect x="6" y="{H + 2:.0f}" width="408" height="{h}" rx="6" fill="#fffdf6" stroke="#b9a77c"/>' + "".join(C.t(16, H + 19 + i * 16, l, 12, "start") for i, l in enumerate(C.sar(not_, 58))) + "</svg>"); svgyaz(y, s)
 # ---- soru verisi ----
+def fidan(y):
+    """üç aşamalı fidan: kırık, desteğe bağlı, yapraklı ve dik"""
+    o = ""; yer = 112
+    yap = lambda cx, cy, a, r="#6aa84f": f'<ellipse cx="{cx}" cy="{cy}" rx="11" ry="5.5" transform="rotate({a} {cx} {cy})" fill="{r}" stroke="#3b6b2a"/>'
+    cub = lambda x: f'<rect x="{x}" y="42" width="6" height="{yer - 38}" fill="#c9a26b" stroke="#6b4420"/>'
+    for i in range(3):
+        x = 8 + i * 139; m = x + 63
+        o += f'<rect x="{x}" y="8" width="126" height="124" fill="#d9ecf7"/><rect x="{x}" y="{yer}" width="126" height="20" fill="#9bcb77"/>'
+        if i == 0: o += f'<path d="M{x + 12} 36q12 -8 24 0t24 0M{x + 8} 50q10 -7 20 0t20 0" fill="none" stroke="#7da7c4" stroke-width="2"/><path d="M{m} {yer}V76L{m + 28} 92" fill="none" stroke="#8a5a33" stroke-width="5" stroke-linejoin="round"/>' + yap(m + 34, 97, 35, "#b5b85a") + yap(m + 22, 99, 100, "#b5b85a")
+        if i == 1: o += cub(m + 10) + f'<path d="M{m} {yer}V50" stroke="#8a5a33" stroke-width="5"/><path d="M{m - 3} 66H{m + 17}M{m - 3} 90H{m + 17}" stroke="#b4442f" stroke-width="3"/>' + yap(m - 11, 56, 25) + yap(m - 4, 43, -60)
+        if i == 2: o += cub(m + 14) + f'<path d="M{m - 5} {yer}L{m - 3} 60H{m + 3}L{m + 5} {yer}z" fill="#8a5a33" stroke="#5b3a1e"/><path d="M{m - 4} 90H{m + 21}" stroke="#b4442f" stroke-width="3"/>' + "".join(f'<circle cx="{m + a}" cy="{b}" r="{r}" fill="#6aa84f" stroke="#3b6b2a"/>' for a, b, r in ((-19, 50, 16), (19, 50, 16), (0, 34, 19), (0, 53, 15)))
+        o += f'<rect x="{x}" y="8" width="126" height="124" fill="none" stroke="#8fa5ad"/>' + C.t(m, 150, f"{i + 1}. aşama", 12.5, b=True, c=C.KOYU)
+        if i < 2: o += C.ok(x + 127, 70, x + 138, 70)
+    svgyaz(y, C.svg(420, 160, o))
 BT = [2, 27, 30, 36, 49]
 BO = []
 T = {
@@ -99,7 +113,7 @@ T = {
 5: on(dict(A="Kupaya bakar, ondan önceki basamakları görmezden gelir.", C="Basamakları eşyaların fiyat sıralaması diye yorumlar.", D="Çizimde bulunmayan bir başarısız kişi yargısı ekler.")),
 6: on(dict(A="Kaderi çabasızlığa gerekçe yapar; fotoğraflarda destek sonucu değiştirmiştir.", B="Yalnız ilk fotoğrafa bakar, fidanın yeniden doğrulduğunu görmez.", D="Destek çubuğunun yardım almayı simgelediğini fark etmez."),
   kok="Rehber öğretmen, ilk sınavında beklediği sonucu alamayan Murat'a bir fidanın üç aşamadaki fotoğraflarını gösterdi.\n\n**Öğretmenin fotoğraflarla Murat'a vermek istediği mesaj aşağıdakilerden hangisidir?**",
-  veri="İlk fotoğrafta fidan eğiliyor, ikincisinde bir çubuğa bağlanıyor, üçüncüsünde yapraklı ve dik duruyor. Çubuk, alınan desteği karşılar."),
+  veri="İlk fotoğrafta fidan eğiliyor, ikincisinde bir çubuğa bağlanıyor, üçüncüsünde yapraklı ve dik duruyor. Çubuk, alınan desteği karşılar.", g=fidan),
 7: on(dict(A="Ece'nin 'hiçbir şekilde zarar veremez' sözündeki kesinliği fark etmez.", B="Önlem almayı kadere karşı gelmek sayar; oysa tevekkül önlemle başlar.", D="Biri önlemi reddeden, öteki kesin güvence sayan iki yanlış görüşü birleştirir.")),
 8: on(dict(B="Kupayı güvenmenin simgesi sanır; kupa başarıyı gösterir.", C="Metinde ecelin simgesi olduğu yazılan mumu tevekkül sayar.", D="Kırık kalem yerine termometreyi seçer; termometre hastalıkla ilgilidir.")),
 10: on(dict(A="I'i bulur, hava tahminine göre şemsiye almanın tevekküldeki tedbir adımı olduğunu görmez.", B="Şemsiyenin yağmuru etkilediğini düşünür; şemsiye yalnız ıslanmayı önler.", D="Tedbir almakla sonucu belirlemeyi aynı şey sayar."),
@@ -248,15 +262,15 @@ T = {
     ("Aynı ekmekten iki dilimin ikisine de kirli elle dokunup birini dolapta, ötekini sobanın yanında bekletmelidir.", "El temizliğini değil sıcaklığı değiştirir; el yıkamayla ilgili sonuç alamaz."),
     ("Aynı ekmekten iki dilime de yıkanmış elle dokunup ikisini aynı dolapta bekletmelidir.", "Karşılaştıracağı kirli el örneği kalmaz; tedbirin etkisini göremez.")]),
   ilke="Bir tedbirin etkisi, yalnız o tedbirin farklı olduğu iki durum karşılaştırılarak anlaşılır. Sağlığı korumak insanın sorumluluğudur.", veri="A'da ekmek de, C'de yer değişiyor ve el aynı kalıyor; D'de hiçbir fark yok. B'de tek fark elin temizliğidir.", sonuc="Doğru deney B'dir."),
-46: dict(karar="yenile", kurgu="KG6", baglam_alani="robot yarışması", neden="23 ile aynı üç durum-üç kavram eşleştirmesi",
-  kok="Bir robot takımının iki yarışma arasındaki gelişimi zaman çizelgesinde gösterilmiştir. Şubat ayında yapılanlar yazılmamıştır.\n\n**Kasım ve mayıs notlarına göre takımın şubat ayında yaptığı iş aşağıdakilerden hangisidir?**",
-  **sec("D", "Pil yuvasını sağlamlaştırıp robotu uzun süre denemek", [
-    ("Robotu hiç değiştirmeden yeni yarışmaya kaydettirmek", "Pil sorunu sürseydi robotun 10 dakika çalışamayacağını düşünmez."),
-    ("Robotun dış boyasını yenileyip ona yeni bir ad vermek", "Jürinin notunun görünüşle değil pil yuvasıyla ilgili olduğunu atlar."),
-    ("Robotun hızını artırmak için daha büyük tekerlek takmak", "Bir geliştirme seçer ama notlardaki durma sorununu çözmez.")]),
-  ilke="Başarısızlık, nedeni bulunup düzeltilince başarıya giden bir adım olur.", veri="Kasım: pil yuvası gevşek, robot 3. dakikada duruyor. Mayıs: robot 10 dakika durmadan çalışıyor. Aradaki iş bu sorunu gidermiştir.", sonuc="Takım pil yuvasını sağlamlaştırıp robotu denemiştir.",
-  uyaran="zaman çizelgesi", gorsel_islev="Jüri notları yalnız çizelgededir.",
-  g=lambda y: zaman(y, "ROBOT TAKIMININ YILI", [("Kasım", "Robot 3. dakikada durdu. Jüri notu: “Pil yuvası gevşek.”"), ("Şubat", "?"), ("Mayıs", "Robot 10 dakika durmadan çalıştı. Takım üçüncü oldu.")])),
+46: dict(karar="yenile", kurgu="KG3", baglam_alani="robot yarışması", neden="23 ile aynı üç durum-üç kavram eşleştirmesi",
+  kok="Bir robot takımının iki yarışma arasında yaşadıkları zaman çizelgesinde gösterilmiştir. Çizelgeyi inceleyen öğrenciler, takımın kasımdaki sonuçtan sonraki tutumunu kader inancı açısından değerlendirdi.\n\n**Takımın şubat ayındaki tutumuna en uygun düşünce aşağıdakilerden hangisidir?**",
+  **sec("D", "Allah sebepler yaratmıştır; insan nedeni araştırıp üzerine düşeni yapmalıdır.", [
+    ("Sonuç kaderde yazılıdır; bu yüzden robotu değiştirmek bir şeyi etkilemez.", "Kaderi çabasızlığa gerekçe yapar; takım şubatta sorunu gidermek için çalışmıştır."),
+    ("Başarı insanın emeğine bağlıdır; Allah'ın takdiriyle bir ilgisi bulunmaz.", "Çabanın önemini görür ama insanın çabasını Allah'ın takdirinin dışında sayar."),
+    ("Yarışmalarda sonucu şans belirler; takım yeni bir yarışmayı beklemelidir.", "Kasımdaki sonucu şanssızlığa bağlar; jüri notu nedenin pil yuvası olduğunu gösterir.")]),
+  ilke="Kader inancı çalışmaya engel değildir. Allah her sonucu bir sebebe bağlamıştır; insan sebepleri araştırır, elinden geleni yapar, sonucu Allah'tan bekler.", veri="Kasımda durmanın nedeni gevşek pil yuvasıydı. Takım şubatta bu nedeni giderip robotu denedi, mayısta robot durmadan çalıştı.", sonuc="Takımın tutumu, sebebi araştırıp üzerine düşeni yapmaktır.",
+  uyaran="zaman çizelgesi", gorsel_islev="Takımın kasımdan sonra ne yaptığı yalnız çizelgededir.",
+  g=lambda y: zaman(y, "ROBOT TAKIMININ YILI", [("Kasım", "Robot 3. dakikada durdu. Jüri notu: “Pil yuvası gevşek.”"), ("Şubat", "Takım pil yuvasını sağlamlaştırdı, robotu günlerce denedi."), ("Mayıs", "Robot 10 dakika durmadan çalıştı. Takım üçüncü oldu.")])),
 47: dict(karar="yenile", kurgu="KG15", baglam_alani="iki nimet hadisi", neden="31 ile aynı zaman kullanımı grafiği; en uzun sütunu okuma", gorsel=None, uyaran="metin",
   kok="“İki nimet vardır ki insanların çoğu bu konuda aldanmıştır: Sağlık ve boş vakit.” (Buhârî, Rikâk, 1)\n\n**Hadiste sözü edilen iki nimeti birlikte değerlendiren kişi aşağıdakilerden hangisidir?**",
   **sec("A", "Sağlığı yerindeyken boş günlerinde okuma yazma kursu veren emekli Nermin Hanım", [

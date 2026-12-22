@@ -124,3 +124,11 @@ O = {
   ("Write your answer: a paragraph of 5–6 sentences. Include a topic sentence, at least THREE activities with times, and a concluding sentence.", "Saturdays are my favourite days. I get up at nine and have a big breakfast. At eleven, I go to my English course. In the afternoon, I play basketball with my friends. In the evening, I watch a film with my family. I love Saturdays!", 8, (4, "Konu cümlesi 2, üç etkinlik ve saatleri 3, kapanış cümlesi 1, dil doğruluğu 2 puandır. Yalnız etkinlikleri sıralayan cevap en çok 4 puan alır.")),
   ("A reader comments, \"Your Saturdays are boring!\" Write a polite answer with ONE reason.", "I don't think so. I enjoy my Saturdays because I spend time with my friends.", 2, (1, "Yalnız \"I don't agree\" yazıp neden göstermeyen cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[3].update(gorsel_islev="Hangi gün ne yapıldığı yalnız planlayıcıdadır.", uyaran="tablo",
+  g=lambda y: K8.tablo(y, "Doruk's planner · this week", ["", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], [["afternoon", "ikon:masa_tenisi_raket", "", "", "ikon:masa_tenisi_raket", "", "ikon:bilet_bos", ""]], ilk_gen=0.19, H=480))
+T[11].update(**sec("A", "He puts his clothes away before he goes to bed.", [
+    ("He puts on a warm jacket before he goes to school.", "'Put' fiilini görünce giysiyi toplamak sanır; cümle giyinmeyi anlatıyor."),
+    ("He plays computer games before he goes to bed.", "Düzenli bir etkinlik bulur, bunun tertiple ilgisi olmadığını atlar."),
+    ("He often leaves his books on the kitchen table.", "Eşyayla ilgili cümleyi seçer; bu, tertipli olmanın tersini gösterir.")]))

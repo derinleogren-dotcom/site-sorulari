@@ -23,38 +23,40 @@
    "cikti_kodu": "ENG.6.1.L1",
    "beceri": "dinleme öncesi bağlam tahmini",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali and Zeynep are walking to the school door, and their teacher is waiting at the gate. There is a big clock above the bell.\n\n**What does the teacher most probably say to them?**",
+   "kok": "Zeynep can't find her red bag. In her last lesson, she listens to an announcement: <i>\"Good afternoon, students. We have two red bags at the lost property desk. One of them has a green pencil case in it, and the other has an English dictionary. If one of these bags is yours, come to Room 4 after the last lesson. Please bring your student card.\"</i> The list shows the things in Zeynep's bag.\n\n**What should Zeynep do?**",
    "secenekler": [
-    "Good night! See you tomorrow.",
-    "Hurry up! The bell rings at half past eight.",
-    "It's lunch time. Let's go to the canteen.",
-    "School finishes at four o'clock."
+    "Go to Room 4 at lunch break with her pencil case.",
+    "Go to Room 4 after the last lesson with her student card.",
+    "Look for her bag at home because it isn't in Room 4.",
+    "Take the bag with the English dictionary in Room 4."
    ],
    "cevap": "B",
-   "ilke": "Resimdeki saat ve zil, konuşmanın konusunu (okula giriş) belirler.",
-   "veri": "Saat 8.30, zil, öğretmen kapıda.",
-   "sonuc": "Uygun söz: zilin 8.30'da çaldığını hatırlatan uyarı.",
+   "ilke": "Anonstaki ayrıntı listedeki eşyayla eşlenir, sonra yer ve zaman bilgisi birleştirilir.",
+   "veri": "Liste: green pencil case. Anons: yeşil kalemlikli kırmızı çanta; Room 4, son dersten sonra, öğrenci kartıyla.",
+   "sonuc": "Çanta Zeynep'indir; son dersten sonra kartıyla 4 numaralı odaya gitmelidir.",
    "celdiriciler": {
-    "A": "Sabah sahnesi; vedalaşma kalıbı bağlama uymaz.",
-    "C": "Saat 8.30, öğle 12.30 değil.",
-    "D": "Okula girişte çıkış saati söylenmez; saatle çelişir."
+    "A": "Yeri doğru duyar, 'after the last lesson' ifadesini ve kart isteğini kaçırır.",
+    "C": "Yalnız sözlüklü çantayı duyar; listedeki yeşil kalemliği anonsla eşlemez.",
+    "D": "Rengi aynı olan öteki çantayı seçer; listede sözlük yoktur."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "havuz:ING6_T1L_G01",
-    "tarif": "Okul bahçesi, zil, saat 8.30; öğretmen kapıda.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Zeynep'in çantasındaki eşyalar yalnız listededir.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "kayıp eşya masası anonsu",
+   "gorsel_islev": "Zeynep'in çantasındaki eşyalar yalnız listededir."
   },
   {
    "no": 2,
@@ -64,39 +66,33 @@
    "cikti_kodu": "ENG.6.1.L2",
    "beceri": "görev verme ifadesini ayırt etme",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the classroom, the teacher is giving tasks to Ali and Elif. She speaks to Ali first, and then she turns to Elif.\n\n**Which question completes the teacher's words to Elif?**",
+   "kok": "Defne is a new dancer in the folk dance group. Her teacher leaves a voice message: <i>\"Hi Defne! Welcome to our group. We practise in the sports hall every Tuesday after school. Wear comfortable shoes and bring some water. Our next show is on 19 May. See you!\"</i> Defne wants to call her mum, but she needs one more piece of information.\n\n**Which question does Defne still need to ask her teacher?**",
    "secenekler": [
-    "Can you water the plants, please?",
-    "Can you sweep the floor, please?",
-    "Where is the canteen?",
-    "What time is it?"
+    "What time does the practice finish?",
+    "Which day is the practice?",
+    "What do I bring to the practice?",
+    "Where is the practice?"
    ],
    "cevap": "A",
-   "ilke": "Kişinin yanındaki nesne verilen görevi gösterir.",
-   "veri": "Ali: süpürge; Elif: saksı, sulama kabı. Elif: 'Sure, I love flowers.'",
-   "sonuc": "Elif'e bitki sulama görevi verilir.",
+   "ilke": "Sorulması gereken soru, mesajda karşılığı bulunmayan bilgiyi ister.",
+   "veri": "Mesajda gün, yer, ayakkabı, su ve gösteri tarihi var; çalışmanın kaçta bittiği yok.",
+   "sonuc": "Defne bitiş saatini sormalıdır.",
    "celdiriciler": {
-    "B": "Bu görev Ali'ye verildi; Elif'in yanında saksı ve sulama kabı var.",
-    "C": "Görev verme işlevi yok.",
-    "D": "Saat sorma; Elif'in cevabıyla bağlantısız."
+    "B": "'Every Tuesday' bilgisini kaçırır; gün mesajda söylenmiştir.",
+    "C": "'Bring some water' cümlesini duymaz; getirilecek şey bellidir.",
+    "D": "'In the sports hall' ifadesini atlar; yer mesajda vardır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "metin": "Elif: Sure, I love flowers!",
-   "gorsel": "gorseller/S02.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "havuz:ING6_T1L_G02",
-    "tarif": "Öğretmen görev dağıtıyor; balonlarda yönerge, ikincisinde boşluk.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   },
-   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak"
+   "surum": 3,
+   "gorsel": null,
+   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "halk oyunları çalışması"
   },
   {
    "no": 3,
@@ -118,16 +114,16 @@
     "I, II and III"
    ],
    "cevap": "B",
-   "ilke": "Tablo satır satır okunur; tik = görev var.",
-   "veri": "Ali: süpürge ✓, kitap ✓; Zeynep: sulama ✓; Emre: çöp ✓, kitap ✓; Defne: süpürge ✓, sulama ✓.",
-   "sonuc": "I ve II doğru.",
+   "ilke": "Her cümle, öğrencinin satırı ile görevin sütunu kesiştirilerek denetlenir.",
+   "veri": "Ali: süpürme ve kitap; Zeynep: yalnız sulama; Emre: çöp ve kitap; Defne: süpürme ve sulama.",
+   "sonuc": "I ve II doğru; Emre çiçek sulamadığı için III yanlıştır.",
    "celdiriciler": {
-    "A": "II de doğru; Zeynep'in satırında yalnız sulama tikli.",
-    "C": "Emre'nin satırında sulama çarpılı.",
-    "D": "III yanlış; Emre bitki sulamıyor."
+    "A": "I. cümleyi doğru bulur, Zeynep'in tek tikini denetlemez; II de doğrudur.",
+    "C": "Emre'nin satırında sulama sütununun çarpılı olduğunu görmez.",
+    "D": "'Both' sözcüğünü yalnız Defne'nin tikine bakarak doğru sayar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S03.png",
    "cizim": {
     "tur": "tablo",
@@ -137,7 +133,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak"
+   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -159,16 +156,16 @@
     "half past seven"
    ],
    "cevap": "D",
-   "ilke": "Şeritteki ilk saat ve ikon (servis) eşleşir.",
-   "veri": "Şerit: 7.30 servis, 8.30 zil, 12.30 sandviç, 3.00 kitap, 4.00 top.",
-   "sonuc": "Servis saati 7.30 = half past seven.",
+   "ilke": "Konuşmada eksik olan bilgi, şeritte aynı etkinliğin üstündeki saatten okunur.",
+   "veri": "Şerit: 7.30 servis, 8.30 zil, 12.30 yemek, 3.00 kitap, 4.00 futbol.",
+   "sonuc": "Emre servise yedi buçukta (half past seven) biner.",
    "celdiriciler": {
-    "A": "Bu saat zilin saati.",
-    "B": "Servis saatinde yelkovan 6'da; 7.30.",
-    "C": "Öğle yemeği saati."
+    "A": "Konuşmada duyduğu ilk saati yazar; 8.30 zilin çaldığı saattir.",
+    "B": "Akrebin 7'ye yakın olduğunu görür, 6'yı gösteren yelkovanı okumaz.",
+    "C": "Konuşmadaki 'half past twelve' ifadesini alır; o saat öğle yemeğinindir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S04.png",
    "cizim": {
     "tur": "resim",
@@ -178,7 +175,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -200,16 +198,16 @@
     "Republic Day – 29th October"
    ],
    "cevap": "D",
-   "ilke": "'special day for our country' + bayraklar millî bayramı gösterir.",
-   "veri": "Bahçede bayraklar, bayrak dizileri, öğrenciler.",
-   "sonuc": "Cumhuriyet Bayramı.",
+   "ilke": "Özel gün, konuşmadaki ayırt edici ipuçlarıyla bulunur.",
+   "veri": "'a very special day for our country', 'red and white', 'flags everywhere', okulda şarkılar.",
+   "sonuc": "Bu ipuçları 29 Ekim Cumhuriyet Bayramı'nı gösterir.",
    "celdiriciler": {
-    "A": "Öğretmenler Günü'nde bayrak ve kırmızı-beyaz kıyafet öne çıkmaz.",
-    "B": "Okulda bayraklı tören; millî gün.",
-    "C": "Ülke için özel gün değil."
+    "A": "'At school with teachers' ifadesini görünce öğretmenlerin gününü düşünür; o gün ülkenin bayramı değildir.",
+    "B": "Süslemeyi yılbaşına bağlar; okul bahçesinde bayraklı tören yılbaşında yapılmaz.",
+    "C": "Aileye gönderilen mesajı annelere özel sanır; konuşma ülkeyle ilgilidir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S05.png",
    "cizim": {
     "tur": "resim",
@@ -219,7 +217,12 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak",
+   "duzeltme": "onar",
+   "gorsel_bekleyen": {
+    "kod": "ING6_ENG61_Dinleme_T05",
+    "istem": "A schoolyard on a sunny autumn morning. A 12-year-old girl with red braided hair in a white shirt holds a phone at arm's length and records a short video of herself, smiling. Behind her, about ten students in red and white clothes stand in two lines and sing; one male teacher stands next to them. Small Turkish flags hang on strings between two trees, and one large Turkish flag is on the school building. Correct Turkish flag: red with a white crescent and a five-pointed star. No balloons, no cake, no presents, no writing."
+   }
   },
   {
    "no": 6,
@@ -241,16 +244,16 @@
     "At four o'clock, Mum."
    ],
    "cevap": "C",
-   "ilke": "Mesajlaşmada yanıt bir önceki soruyla uyumlu olur.",
-   "veri": "1: Where are you, Elif? 3: OK. Come home at five.",
-   "sonuc": "Yer bildiren cevap: kütüphanedeyim.",
+   "ilke": "Boş mesaj, hem kendinden önceki soruya hem sonraki tepkiye uymalıdır.",
+   "veri": "1. mesaj: 'Where are you, Elif?' 3. mesaj: 'OK! Come home at five, please.'",
+   "sonuc": "Elif bulunduğu yeri söyler: kütüphanededir.",
    "celdiriciler": {
-    "A": "Annenin sorusu 'Where are you?'; yer cevabı gerekir.",
-    "B": "Hal hatır sorusu yok.",
-    "D": "Saat değil yer soruluyor."
+    "A": "Annenin saat beşteki sorusunu akşam planı sorusu sanır; soru 'Where' ile başlar.",
+    "B": "Mesajı hal hatır sorma sanıp ezber kalıpla cevap verir.",
+    "D": "'It's late' ifadesine bakıp saat söyler; annesi yer sormaktadır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S06.png",
    "cizim": {
     "tur": "resim",
@@ -260,7 +263,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak"
+   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -276,22 +280,22 @@
    "kok_tipi": "olumlu",
    "kok": "Can is talking to his friend on the phone.\n\nCan: \"My classmates play football at break time but I don't. I'm the plant monitor this week. I take the watering can and give water to the flowers in our classroom.\"\n\n**Which picture shows Can at break time?**",
    "secenekler": [
-    "B",
-    "C",
-    "A and C",
-    "A"
+    "Picture B",
+    "Picture C",
+    "Pictures A and C",
+    "Picture A"
    ],
    "cevap": "D",
-   "ilke": "Olumsuz cümle (I don't) çeldiriciyi eler; görev ayrıntısı doğru resmi seçtirir.",
-   "veri": "Paneller: A sulama, B kütüphane, C futbol.",
-   "sonuc": "Can bitki suluyor → A.",
+   "ilke": "'But I don't' ifadesi arkadaşların yaptığı iş ile konuşmacının işini ayırır.",
+   "veri": "Can: sulama kabı, çiçekler. Futbol oynayanlar sınıf arkadaşlarıdır.",
+   "sonuc": "Can'ı çiçek sularken gösteren resim A'dır.",
    "celdiriciler": {
-    "A": "Kütüphanede kitap okumak Can'ın anlattığı iş değil.",
-    "B": "Can teneffüste futbol oynamadığını söylüyor.",
-    "C": "C konuşmada açıkça reddediliyor."
+    "A": "Teneffüste kitap okuduğunu varsayar; Can kütüphaneden söz etmez.",
+    "B": "'Play football at break time' ifadesini Can'ın işi sanır, 'but I don't' bölümünü kaçırır.",
+    "C": "Sulama görevini duyar, futbolu da Can'ın yaptığını sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S07.png",
    "cizim": {
     "tur": "resim",
@@ -301,7 +305,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -323,16 +328,16 @@
     "The lunch break is thirty minutes."
    ],
    "cevap": "A",
-   "ilke": "Olumsuz kökte metin + resimle çelişen yargı aranır.",
-   "veri": "Saat 12.30; kantin sırası.",
-   "sonuc": "Okul başlamadan önce değil, öğle arası.",
+   "ilke": "Doğru olmayan cümle, konuşma ya da resimdeki saatle çelişen cümledir.",
+   "veri": "Saat 12.30; 'We have thirty minutes for lunch.' Yer: kantin.",
+   "sonuc": "Öğle arasında oldukları için 'before school starts' yanlıştır.",
    "celdiriciler": {
-    "B": "Doğru; saat 12.30, yemek arası.",
-    "C": "Doğru; 'I'm so hungry'.",
-    "D": "Doğru; Defne söylüyor."
+    "B": "Saati okumaz; 12.30 öğle arasıdır ve cümle konuşmaya uygundur.",
+    "C": "'I'm so hungry' ile yemek isteği arasında bağ kurmaz; cümle doğrudur.",
+    "D": "'Thirty minutes for lunch' bilgisini kaçırır; cümle konuşmayla aynıdır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S08.png",
    "cizim": {
     "tur": "resim",
@@ -342,7 +347,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -352,38 +358,40 @@
    "cikti_kodu": "ENG.6.1.L1",
    "beceri": "bağlamdan ifade tahmini",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep is walking to the school bus. The clock in the corner shows the time.\n\n**What does Zeynep say about her morning?**",
+   "kok": "The head teacher speaks to the students on Friday: <i>\"From Monday, we have a new school day. The first lesson starts at the same time as now. Lunch starts half an hour later, and school finishes half an hour later, too.\"</i> The first line of the table shows the times now.\n\n**Which plan shows the new school day?**",
    "secenekler": [
-    "I go to bed at half past seven.",
-    "I have lunch at seven o'clock.",
-    "I get on the school bus at half past seven every morning.",
-    "I walk to school at half past eight."
+    "Plan I",
+    "Plan II",
+    "Plan III",
+    "Plan IV"
    ],
    "cevap": "C",
-   "ilke": "Saat + nesne (servis) birlikte okunur.",
-   "veri": "Köşe saat 7.30, servis aracı.",
-   "sonuc": "Servise 7.30'da biner.",
+   "ilke": "Şimdiki saatler tablodan, değişiklikler konuşmadan alınır; değişen ve aynı kalan ayrılır.",
+   "veri": "İlk ders 8.30 aynı; öğle 12.00 → 12.30; çıkış 3.30 → 4.00.",
+   "sonuc": "Üç bilgiyi birlikte taşıyan plan III'tür.",
    "celdiriciler": {
-    "A": "Sabah ve servis bağlamıyla çelişir.",
-    "B": "Servis sahnesi; öğle yemeği değil.",
-    "D": "Saat 7.30 ve servis gösteriliyor."
+    "A": "Öğle ve çıkış saatlerini kaydırır, ilk dersin de geciktiğini sanır.",
+    "B": "Öğle yemeğini yarım saat ileri alır, çıkış saatindeki değişikliği kaçırır.",
+    "D": "'Later' sözcüğünü 'earlier' gibi anlar; öğle yemeğini yarım saat öne çeker."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S09.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "havuz:ING6_T1L_G09",
-    "tarif": "Sabah servisi, köşede saat 7.30.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Şimdiki saatler ve dört plan yalnız tablodadır.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "yeni ders saatleri",
+   "gorsel_islev": "Şimdiki saatler ve dört plan yalnız tablodadır."
   },
   {
    "no": 10,
@@ -393,38 +401,40 @@
    "cikti_kodu": "ENG.6.1.L3",
    "beceri": "kutlama ifadesi",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne is giving a present to her teacher on a special day. The teacher says, \"Oh, thank you so much, Defne!\"\n\n**Which of the following completes Defne's words in the speech bubble?**",
+   "kok": "On 18 May, the P.E. teacher makes an announcement: <i>\"Tomorrow is Youth and Sports Day! Our games start at ten o'clock in the schoolyard. If it rains, we play in the sports hall, and the games start one hour later.\"</i> In the evening, Emre checks the weather for the next day.\n\n**Where and when do the games start on 19 May?**",
    "secenekler": [
-    "Happy New Year! See you next year.",
-    "Happy Teachers' Day! This is for you.",
-    "Congratulations on your new house!",
-    "Excuse me, can I go out?"
+    "in the schoolyard at ten o'clock",
+    "in the sports hall at eleven o'clock",
+    "in the sports hall at ten o'clock",
+    "in the schoolyard at eleven o'clock"
    ],
    "cevap": "B",
-   "ilke": "Hediye + öğretmene teşekkür = Öğretmenler Günü kutlaması.",
-   "veri": "Öğretmen: 'Oh, thank you so much, Defne!'",
-   "sonuc": "Kutlama ve hediye sunma ifadesi.",
+   "ilke": "'If it rains' koşulu hava durumuyla sınanır; koşul gerçekleşirse ikinci plan uygulanır.",
+   "veri": "Hava durumu: 19 Mayıs sabahı yağmur. Duyuru: yağmurda spor salonu, bir saat sonra (10 + 1).",
+   "sonuc": "Oyunlar spor salonunda saat on birde başlar.",
    "celdiriciler": {
-    "A": "Konfeti olsa da gün Öğretmenler Günü; yılbaşı değil.",
-    "C": "Bağlamla ilgisiz.",
-    "D": "İzin isteme; hediye vermeyle ilgisiz."
+    "A": "Yalnız ilk planı duyar, hava durumundaki yağmuru hesaba katmaz.",
+    "C": "Yerin değiştiğini anlar, 'one hour later' bilgisini kaçırır.",
+    "D": "Saatin değiştiğini anlar, yağmurda dışarıda oynanmayacağını atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S10.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T10.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "havuz:ING6_T1L_G10",
-    "tarif": "Defne öğretmene hediye veriyor, konfeti.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "19 Mayıs sabahının hava durumu yalnız tablodadır.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "19 Mayıs oyunları",
+   "gorsel_islev": "19 Mayıs sabahının hava durumu yalnız tablodadır."
   },
   {
    "no": 11,
@@ -446,16 +456,16 @@
     "Elif and Ali got the same number of votes."
    ],
    "cevap": "C",
-   "ilke": "Grafikteki çubuk değerleri duyurudaki sayılarla eşlenir.",
-   "veri": "Ali 7, Elif 12, Can 5 oy.",
-   "sonuc": "10'dan fazla = Elif; 7 = Ali.",
+   "ilke": "Duyurudaki sayılar grafikteki sütun değerleriyle eşleştirilir.",
+   "veri": "Grafik: Ali 7, Elif 12, Can 5. Duyuru: kazanan 10'dan fazla, ikinci 7 oy.",
+   "sonuc": "Başkan Elif, ikinci Ali'dir.",
    "celdiriciler": {
-    "A": "Ali 7 oyla ikinci.",
-    "B": "Can en az oyu (5) aldı.",
-    "D": "12 ≠ 7."
+    "A": "İki adayın yerini değiştirir; 7 oy alan Ali ikincidir.",
+    "B": "En kısa sütunu kazanan sanır; Can yalnız 5 oy almıştır.",
+    "D": "Sütunların boy farkını görmez; Elif 12, Ali 7 oy almıştır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S11.png",
    "cizim": {
     "tur": "grafik",
@@ -465,7 +475,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak"
+   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -475,38 +486,33 @@
    "cikti_kodu": "ENG.6.1.L2",
    "beceri": "kişi ↔ görev eşleme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mr Demir gives out the tasks for the week: \"Elif waters the plants. Can sweeps the floor. Emre puts the rubbish in the bin. Zeynep gives out the books.\"\n\n**Which pictures show Can's and Emre's tasks?**",
+   "kok": "Emre interviews Mr Kaya, the school guard, for the school podcast. Mr Kaya talks about his day. After the interview, Emre writes: \"Mr Kaya cares about our safety.\"\n\n**Which of Mr Kaya's sentences supports Emre's idea best?**",
    "secenekler": [
-    "I and II",
-    "I and IV",
-    "II and III",
-    "III and IV"
+    "\"I greet the students cheerfully every morning.\"",
+    "\"I help the students with the flags on national days.\"",
+    "\"I check the names of all the visitors at the gate.\"",
+    "\"I drink tea with the teachers in the lunch break.\""
    ],
    "cevap": "C",
-   "ilke": "Her kişi kendi görev nesnesiyle eşleşir.",
-   "veri": "I sulama, II süpürme, III çöp, IV kitap.",
-   "sonuc": "Can → II, Emre → III.",
+   "ilke": "Bir düşünceyi destekleyen cümle, düşüncedeki anahtar kavramla (safety) doğrudan ilgili olmalıdır.",
+   "veri": "Ziyaretçilerin adını denetlemek okula kimin girdiğini bilmeyi sağlar.",
+   "sonuc": "Güvenliğe verilen önemi gösteren kanıt C'dir.",
    "celdiriciler": {
-    "A": "I Elif'in görevi (sulama).",
-    "B": "IV Zeynep'in kitap görevi.",
-    "D": "IV Can'ın değil Zeynep'in görevi."
+    "A": "Güler yüzlü davranışı güvenlik önlemi sanır; cümle nezaketi anlatır.",
+    "B": "'Help' sözcüğünü görünce destek cümlesi sayar; konu bayrak hazırlığıdır.",
+    "D": "Konuşmada geçen her bilgiyi kanıt sayar; mola güvenlikle ilgili değildir."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S12.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "kod",
-    "tarif": "4 panel: sulama, süpürme, çöp, kitap.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   },
-   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak"
+   "surum": 3,
+   "gorsel": null,
+   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "okul güvenlik görevlisi söyleşisi"
   },
   {
    "no": 13,
@@ -528,16 +534,16 @@
     "It's half past ten."
    ],
    "cevap": "B",
-   "ilke": "Kütüphane görevlisi ödünç verme isteğine cevap verir.",
-   "veri": "Ali: 'Can I borrow this book, please?'",
-   "sonuc": "Kabul + iade günü.",
+   "ilke": "Ricaya verilen yanıt, isteği kabul ya da reddeder ve gerekli bilgiyi ekler.",
+   "veri": "Ali: 'Can I borrow this book, please?' Zeynep kütüphane görevlisidir.",
+   "sonuc": "'Sure' ile kabul edip iade gününü söyleyen cümle uygundur.",
    "celdiriciler": {
-    "A": "Kütüphane bağlamı; kantin sorulmadı.",
-    "C": "Soruya cevap değil.",
-    "D": "Saat sorulmadı."
+    "A": "'No' cevabını izin reddi sanır; konu kitap değil kantin olmuştur.",
+    "C": "Zeynep'in başka bir görevini anlatır; Ali'nin ricasına karşılık vermez.",
+    "D": "Rica cümlesini saat sorusu gibi yanıtlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S13.png",
    "cizim": {
     "tur": "resim",
@@ -547,7 +553,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak"
+   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -569,16 +576,16 @@
     "II and III"
    ],
    "cevap": "C",
-   "ilke": "Takvimdeki ikon ve dinlenen tarih birlikte doğrulanır.",
-   "veri": "Ekim: satranç 10, bayrak 29; Kasım: gitar, hediye 24.",
-   "sonuc": "I ve III doğru.",
+   "ilke": "Her cümlenin ay ve gün bilgisi hem konuşmayla hem takvimle denetlenir.",
+   "veri": "Ekim: 10 satranç, 29 bayrak. Kasım: 15 gitar, 24 hediye.",
+   "sonuc": "I ve III doğru; konser kasımda olduğu için II yanlıştır.",
    "celdiriciler": {
-    "A": "III de doğru.",
-    "B": "Gitar konseri Kasım'da.",
-    "D": "II yanlış."
+    "A": "Bayrak tarihini doğrular, takvimdeki hediyeye bakmaz; III de doğrudur.",
+    "B": "Gitarın bulunduğu satırı ekim sanır; konser kasım satırındadır.",
+    "D": "II'deki ay bilgisini konuşmayla karşılaştırmadan doğru kabul eder."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S14.png",
    "cizim": {
     "tur": "tablo",
@@ -588,7 +595,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak"
+   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -598,38 +606,33 @@
    "cikti_kodu": "ENG.6.1.L1",
    "beceri": "resimden çıkarım",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "It is nine o'clock in the evening and Ali is sitting in the living room. His thought bubble shows a clock and the school bus.\n\n**What is Ali probably thinking?**",
+   "kok": "Ali comes home from school and listens to a voice message from his grandmother: <i>\"Hello, my dear! We miss you all. Eid al-Fitr starts on Friday, and we are making your favourite dessert. Your bed is ready, too. Grandpa asks me every day, 'When is Ali coming?'\"</i>\n\n**What does Ali's grandmother want?**",
    "secenekler": [
-    "I must get up at seven tomorrow. The school bus comes early.",
-    "I want to watch a film until midnight.",
-    "I play football at the weekend.",
-    "Today is Republic Day."
+    "She wants Ali to visit them for the holiday.",
+    "She wants Ali to make a dessert for the family.",
+    "She wants Ali to call his grandfather every day.",
+    "She wants Ali to send them a holiday card."
    ],
    "cevap": "A",
-   "ilke": "Düşünce balonundaki ikonlar (saat 7, servis) çıkarımın dayanağıdır.",
-   "veri": "Düşünce: saat 7, okul servisi.",
-   "sonuc": "Yarın erken kalkacak.",
+   "ilke": "Söylenmeyen istek, konuşmadaki birkaç ipucu birleştirilerek çıkarılır.",
+   "veri": "'We miss you', 'Your bed is ready', 'When is Ali coming?'",
+   "sonuc": "Büyükannesi Ali'nin bayramda yanlarına gelmesini istiyor.",
    "celdiriciler": {
-    "B": "Düşüncede saat 7 ve servis var; geç yatma değil.",
-    "C": "Düşünce balonunda top yok.",
-    "D": "Bayrak ya da kutlama yok."
+    "B": "'Making your favourite dessert' ifadesini duyar; tatlıyı yapan büyükannesidir.",
+    "C": "'Grandpa asks me every day' cümlesini Ali'nin yapacağı iş sanır.",
+    "D": "Bayram sözcüğünden kart gönderme alışkanlığını çıkarır; mesajda kart geçmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/S15.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (kütüphane parçası + kod)",
-    "kaynak": "havuz:ING6_T1L_G15",
-    "tarif": "Ali masada; düşüncede saat 7 ve servis.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   },
-   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak"
+   "surum": 3,
+   "gorsel": null,
+   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "bayram için aile araması"
   },
   {
    "no": 16,
@@ -651,17 +654,18 @@
     "Students in 6A collect the rubbish in the garden on Friday."
    ],
    "cevap": "D",
-   "ilke": "Duyuruda sınıf-gün-görev üçlüsü birlikte izlenir.",
-   "veri": "6A: Pzt/Çar ağaç sulama, Cuma çöp; 6B: Salı/Perş kütüphane.",
-   "sonuc": "6A Cuma çöp toplar.",
+   "ilke": "Duyuruda sınıf, gün ve görev üçü birlikte izlenir; biri yanlışsa cümle yanlıştır.",
+   "veri": "6A: pazartesi ve çarşamba sulama, cuma çöp toplama. 6B: salı ve perşembe kütüphane.",
+   "sonuc": "Üç bilgisi de duyuruya uyan cümle D'dir.",
    "celdiriciler": {
-    "A": "Bu görev 6A'nın; 6B kütüphanede.",
-    "B": "Kütüphane görevi 6B'nin.",
-    "C": "6B çöp toplamıyor; 'her gün' de yok."
+    "A": "6A ile 6B'nin görevlerini değiştirir; ağaçları sulayan 6A'dır.",
+    "B": "Kütüphane görevini ilk duyduğu sınıfa yazar; o iş 6B'nindir.",
+    "C": "Çöp toplama işinin cuma yapıldığını atlayıp başka sınıfa ve her güne yayar."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak"
+   "surum": 3,
+   "kaynak": "Program ENG.6.1.L3 · Students can make meaning of/derive meaning from the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” through significant details by listening/watching it carefully. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -677,22 +681,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem listened to a podcast about school roles. After the podcast, he talks to his friends in the school garden.\n\n**Which of the following shows Kerem's opinion in the speech bubble best?**",
    "secenekler": [
-    "Chess is the best club at our school.",
-    "Keeping the school clean is everybody's responsibility.",
-    "Our school starts too early in the morning.",
-    "I don't like working with my friends."
+    "Students in the eco-team learn more than others.",
+    "Keeping the school clean is everybody's job.",
+    "Teachers should clean the school after lessons.",
+    "Joining the eco-team is difficult for students."
    ],
    "cevap": "B",
-   "ilke": "Dinleme sonrası görüş, konuşmacının gerekçesiyle tutarlı olmalı.",
-   "veri": "Balon: 'a clean school is important. We can all help!'",
-   "sonuc": "Temiz okul herkesin sorumluluğu.",
+   "ilke": "Görüşü en iyi veren cümle, konuşmacının hem isteğini hem gerekçesini kapsar.",
+   "veri": "Balon: 'I think a clean school is important. We can all help!'",
+   "sonuc": "Kerem'e göre okulu temiz tutmak herkesin işidir.",
    "celdiriciler": {
-    "A": "Kulüp tercihi; görüşle ilgisiz.",
-    "C": "Rutinle ilgili; çevre ekibi değil.",
-    "D": "Ekibe katılmak isteğiyle çelişir."
+    "A": "Kerem'in ekibe katılma isteğini başarı karşılaştırması sanır.",
+    "C": "'We can all help' ifadesini kaçırıp işi yalnız öğretmenlere verir.",
+    "D": "'I want to be a member' cümlesini zorluk anlatımı olarak yorumlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S17.png",
    "cizim": {
     "tur": "resim",
@@ -702,7 +706,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak"
+   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -724,16 +729,16 @@
     "Can – plant monitor"
    ],
    "cevap": "A",
-   "ilke": "Dinlenen rol bilgisi tablo satırlarıyla karşılaştırılır.",
-   "veri": "Tablo: Zeynep başkan, Emre tahta, Defne tahta, Can bitki.",
-   "sonuc": "Emre geri dönüşüm sorumlusu; satır yanlış.",
+   "ilke": "Konuşmadaki ad ve rol çiftleri tablonun satırlarıyla tek tek karşılaştırılır.",
+   "veri": "Can: 'Emre is the recycling monitor.' Tabloda Emre'nin karşısında 'board monitor' yazıyor.",
+   "sonuc": "Yanlış satır Emre'nin satırıdır.",
    "celdiriciler": {
-    "B": "Doğru; Can böyle söylüyor.",
-    "C": "Doğru.",
-    "D": "Doğru."
+    "B": "Can'ın ilk cümlesini kaçırır; Zeynep'in başkan olduğu konuşmada söylenir.",
+    "C": "İki 'board monitor' satırından yanlış olanı ayıramaz; Defne'nin rolü doğrudur.",
+    "D": "Can'ın kendisinden 'I' diye söz ettiğini fark etmez; bitki görevlisi odur."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S18.png",
    "cizim": {
     "tur": "tablo",
@@ -743,7 +748,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak"
+   "kaynak": "Program ENG.6.1.L2 · Students can bring information about the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” together through significant details and main components while listening/watching it. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -753,29 +759,40 @@
    "cikti_kodu": "ENG.6.1.L1",
    "beceri": "dinleme öncesi sözcük tahmini",
    "zorluk": "kolay",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Your teacher says: \"Now, we are going to watch a video about national days in Türkiye.\"\n\n**Which word do you <u>NOT</u> expect to hear in this video?**",
+   "kok": "Before she listens to the school radio, Zeynep reads the programme. She has a History project about an important day for our country, and she wants to take notes for it.\n\n**Which programme should Zeynep listen to?**",
    "secenekler": [
-    "ceremony",
-    "flag",
-    "homework",
-    "celebrate"
+    "Meet Our Leaders",
+    "Team Spirit",
+    "Did You Know?",
+    "Open Mic"
    ],
    "cevap": "C",
-   "ilke": "Dinleme öncesi konu, beklenen sözcükleri belirler.",
-   "veri": "Konu: national days.",
-   "sonuc": "'homework' konuyla ilgisiz.",
+   "ilke": "Dinlemeye hazırlanırken amaç ile programın içeriği eşleştirilir.",
+   "veri": "Amaç: ülkemiz için önemli bir gün. 'Did You Know?' → facts about 30 August Victory Day.",
+   "sonuc": "Projeye bilgi verecek program Did You Know?'dur.",
    "celdiriciler": {
-    "A": "Millî günlerde tören vardır.",
-    "B": "Bayrak millî günlerin temel ögesi.",
-    "D": "Kutlama fiili beklenir."
+    "A": "'Leaders' sözcüğünü tarihteki önderler sanır; konuklar sınıf başkanlarıdır.",
+    "B": "Takım ruhunu millî birlikle ilişkilendirir; program voleybol takımıyla ilgilidir.",
+    "D": "Bayram şarkıları çalınacağını varsayar; program öğrencilerin kendi şarkılarıdır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak"
+   "surum": 3,
+   "kaynak": "Program ENG.6.1.L1 · Students can get ready for the listening/watching-comprehension process for the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations” carefully. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "okul radyosu yayın akışı",
+   "gorsel_islev": "Programların konusu yalnız yayın akışındadır.",
+   "gorsel": "gorseller/v3_T19.png",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Programların konusu yalnız yayın akışındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
@@ -791,22 +808,22 @@
    "kok_tipi": "olumlu",
    "kok": "Zeynep sends a voice message to her cousin Ayşe. The phone shows the words of the message.\n\n**How does Zeynep feel about her new role?**",
    "secenekler": [
-    "She is angry because the job is boring.",
+    "She is angry because the job is very boring.",
     "She is sad because she isn't the president.",
     "She is relaxed because she has no duties.",
-    "She is happy and excited, but she is also a little worried."
+    "She is happy, but she is also a little nervous."
    ],
    "cevap": "D",
-   "ilke": "Duygu ifadeleri (happy, nervous) birlikte yorumlanır.",
-   "veri": "Mesaj: 'really happy but a bit nervous ... big responsibility'.",
-   "sonuc": "Mutlu ama biraz endişeli.",
+   "ilke": "Konuşmacının duygusu, birbirini tamamlayan iki sıfatla birlikte yorumlanır.",
+   "veri": "'I'm really happy but I'm a bit nervous, too … It's a big responsibility.'",
+   "sonuc": "Zeynep mutlu ve heyecanlıdır, sorumluluk yüzünden biraz da endişelidir.",
    "celdiriciler": {
-    "A": "Mutlu olduğunu söylüyor.",
-    "B": "Başkan seçildi.",
-    "C": "Görevlerini sayıyor ve gergin."
+    "A": "'Big responsibility' ifadesini sıkıcı bir iş diye yorumlar.",
+    "B": "'I'm the class president now' cümlesini kaçırır; Zeynep seçilmiştir.",
+    "C": "Saydığı görevleri okumaz; öğretmene yardım ve arkadaşlarını dinleme işi vardır."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/S20.png",
    "cizim": {
     "tur": "belge",
@@ -816,7 +833,8 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak"
+   "kaynak": "Program ENG.6.1.L4 · Students can convey their knowledge, experience, thoughts, and feelings examined carefully about the whole listening/watching-comprehension process in relation to the current content on “school life with roles, and responsibilities at school; school routines; national days and celebrations”. — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }

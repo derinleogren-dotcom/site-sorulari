@@ -108,3 +108,11 @@ O = {
   uyaran="belge", gorsel_islev="Yusuf'un her aramada duyduğu söz yalnız kayıttadır.",
   g=lambda y: K8.tablo(y, "Call notes", ["Call", "Time", "What Yusuf hears"], [["1", "17.50", "The number that you called is engaged."], ["2", "17.55", "Cake shop? No, dear. This is a house."], ["3", "18.05", "Sweet Cakes is closed now. We open at 9 a.m."]], ilk_gen=0.12, renk="turuncu", H=700)),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+def _konusan(ad, poz="on_duz", ikon=None):   # telefon görüşmesi paneli: göğüsten yukarı kişi, köşede telefon simgesi
+    kd = poz == "yan_telefon"
+    return lambda x, y, w, h: (F.K.kisi(ad, poz, x + w / 2, y + h * (1.85 if kd else 2.25), h * (1.75 if kd else 2.15), ayna=False)
+        + ("" if kd else F.nesne_ikon("akilli_telefon", x + 75, y + 75, 80, "#FFFFFF")) + (F.K.ikon(ikon)(x + w - 110, y + h - 90, 140) if ikon else ""))
+T[4].update(gorsel_islev="Annenin yanıtı yalnız görüşmenin ikinci resmindedir.", uyaran="resim",
+  g=lambda y: F.paneller(y, [_konusan("ali", "yan_telefon"), _konusan("anne")], sutun=2, alt_yazilar=["Ali: Hello, this is Ali. Is Elif at home?", "Elif's mother: Sorry, she's out. Can I take a message?"], H=470, boy=38))

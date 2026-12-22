@@ -120,3 +120,7 @@ O = {
   ("Write your own idea with a reason. The reason must be different from their reasons.", "I agree with Ozan, because fresh vegetables taste better.", 2, (1, "Görüşünü yazıp Selin'in ya da Ozan'ın nedenini yineleyen cevap 1 puan alır.")),
   ("Ask Ozan ONE question about how he cooks fresh food.", "How do you cook fresh vegetables?", 2, (1, "Taze yiyecekle ilgili ama pişirmeyi sormayan soru 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[9].update(gorsel_islev="Kekin neden yandığı yalnız günlüktedir.", uyaran="belge",
+  g=lambda y: K8.sayfa(y, "My first cake :(", "The recipe said 'Bake for 40 minutes', but I forgot to set the timer. I took the cake out after 70 minutes. It was black on top and very hard inside. I'm so sad!", tarih="Saturday", tur="gunluk", H=640))

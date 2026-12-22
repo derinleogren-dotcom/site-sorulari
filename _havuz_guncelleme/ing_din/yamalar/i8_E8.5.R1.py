@@ -92,3 +92,14 @@ O = {
   ("Write the main idea of the post.", "The Internet helps Defne to stay close to her cousin in Germany.", 3, (1, "\"Her cousin lives in Germany\" gibi yalnız ayrıntı yazan cevap 1 puan alır.")),
   ("Write a short reply to Defne (TWO sentences). Tell her how YOU use the Internet to keep in touch with someone.", "That's nice, Defne! I send voice messages to my grandparents in Trabzon every day.", 4, (2, "Yalnız gönderiye tepki veren ya da yalnız kendi alışkanlığını yazan cevap 2 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre
+T[3].update(uyaran="belge", gorsel_islev="Ali'nin sorunu yalnız forum gönderisindedir.",
+  g=lambda y: K8.sosyal(y, "Ali_14", "ali", "I play online games for five hours every day. My marks are getting worse. How can I play less?", yorumlar=[("Mert_15", "Try a timer! Play only one hour after your homework.")], zaman="Teen Help Forum · Tuesday, 9 p.m."))

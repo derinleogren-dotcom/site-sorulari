@@ -284,13 +284,13 @@ T = {
   ilke="Grafikten yalnız gösterilen sayılarla ilgili sonuç çıkarılır; Müslümanlar peygamberlerin hepsine inanır.", veri="Grafikte Hz. Musa 136, Hz. İbrahim 69, Hz. Nuh 43, Hz. İsa 25'tir. En uzun sütun Hz. Musa'ya aittir.", sonuc="Ulaşılabilecek sonuç, adı en çok geçenin Hz. Musa olduğudur.",
   uyaran="grafik", gorsel_islev="Peygamber adlarının geçme sayıları yalnız grafiktedir.",
   g=lambda y: yatay(y, "Adının Kur'an'da geçme sayısı", [("Hz. Musa", 136), ("Hz. İbrahim", 69), ("Hz. Nuh", 43), ("Hz. İsa", 25)])),
-35: dict(karar="yenile", kurgu="KG17", baglam_alani="Firavun'un halka söyledikleri", neden="6, 7 ve 43 ile aynı kitap-peygamber eşleştirmesi", gorsel=None, uyaran="metin",
-  kok="Hz. Musa, Firavun'u bir olan Allah'a inanmaya çağırdı ve İsrailoğullarını serbest bırakmasını istedi. Firavun ise bu çağrıya cevap vermek yerine halkına, Hz. Musa'nın onları yurtlarından çıkarmak isteyen bir sihirbaz olduğunu söyledi.\n\n**Firavun'un halkına bunları söylemesinin amacı aşağıdakilerden hangisidir?**",
-  **sec("D", "Halkı korkutup Hz. Musa'nın çağrısını dinlemelerini engellemek", [
-    ("Halkı yaklaşan bir tehlikeye karşı uyarıp güvenliklerini sağlamak", "Firavun'un sözünü gerçek bir uyarı sanır; Hz. Musa böyle bir istekte bulunmamıştır."),
-    ("Hz. Musa'nın isteklerini halkına olduğu gibi aktarıp onlara danışmak", "Metindeki iki istek ile Firavun'un anlattıklarını karşılaştırmaz."),
-    ("Hz. Musa'nın sihir bilgisinden yararlanarak ülkesini güçlendirmek", "'Sihirbaz' sözünü övgü sanır, sözün suçlama için söylendiğini görmez.")]),
-  ilke="Haksız olduğunu kabul etmek istemeyen kişi, söylenene cevap vermek yerine söyleyeni kötüleyebilir. Bir haber araştırılmadan kabul edilmemelidir.", veri="Hz. Musa'nın istekleri tevhit ve özgürlüktür. Firavun bunların yerine yurttan çıkarma ve sihirbazlık suçlaması yapıyor.", sonuc="Amacı, halkı korkutup çağrıyı etkisiz kılmaktır."),
+35: dict(karar="yenile", kurgu="KG17", baglam_alani="Firavun'un çevresine söyledikleri", neden="6, 7 ve 43 ile aynı kitap-peygamber eşleştirmesi", gorsel=None, uyaran="metin",
+  kok="Hz. Musa, Firavun'u bir olan Allah'a inanmaya çağırdı ve İsrailoğullarını serbest bırakmasını istedi. Firavun ise bu çağrıya cevap vermek yerine çevresindeki ileri gelenlere, Hz. Musa'nın onları yurtlarından çıkarmak isteyen bir sihirbaz olduğunu söyledi.\n\n**Firavun'un bu sözleri söylemesinin amacı aşağıdakilerden hangisidir?**",
+  **sec("D", "Çevresindekileri korkutup çağrıya kulak vermelerini engellemek", [
+    ("Çevresindekileri gerçek bir tehlikeye karşı uyarıp korumak", "Firavun'un sözünü gerçek bir uyarı sanır; Hz. Musa böyle bir istekte bulunmamıştır."),
+    ("Hz. Musa'nın isteklerini çevresindekilere olduğu gibi duyurmak", "Metindeki iki istek ile Firavun'un anlattıklarını karşılaştırmaz."),
+    ("Hz. Musa'nın bilgisinden yararlanarak ülkesini güçlendirmek", "'Sihirbaz' sözünü övgü sanır, sözün suçlama için söylendiğini görmez.")]),
+  ilke="Haksız olduğunu kabul etmek istemeyen kişi, söylenene cevap vermek yerine söyleyeni kötüleyebilir. Bir haber araştırılmadan kabul edilmemelidir.", veri="Hz. Musa'nın istekleri tevhit ve özgürlüktür. Firavun bunların yerine yurttan çıkarma ve sihirbazlık suçlaması yapıyor.", sonuc="Amacı, çevresindekileri korkutup çağrıyı etkisiz kılmaktır."),
 37: dict(karar="yenile", kurgu="KG9", baglam_alani="kitabın içindekiler bölümü", neden="20 ve 40 ile aynı bilgi kartı denetimi",
   kok="Selin, “Hz. Musa haksızlığa karşı nasıl mücadele etti ve bu görevde kim ona yardım etti?” sorusuna cevap arıyor. Kütüphanede bulduğu kitabın içindekiler sayfasına baktı, yalnız bir bölümü okuyacak zamanı var.\n\n**Selin'in okuması gereken bölüm aşağıdakilerden hangisidir?**",
   **sec("D", "4. bölüm", [

@@ -116,3 +116,12 @@ O = {
   ("Explain why families make tarhana in summer, not in winter.", "Because they need the sun to dry it.", 2, (1, "\"Because summer is hot\" gibi kurutma adımıyla ilgisini kurmayan cevap 1 puan alır.")),
   ("Compare tarhana with fresh yoghurt. Decide which one you can keep longer and write ONE reason.", "You can keep tarhana longer because it is dry.", 2, (1, "Yalnız \"tarhana\" yazıp neden göstermeyen cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre

@@ -92,3 +92,6 @@ O = {
   ("Write the phone conversation in at least FOUR lines.", "Father: Hello? / Emre: Hello, this is Emre. Can I speak to Can, please? / Father: Sorry, he's at the swimming pool. Can I take a message? / Emre: Yes, please tell him to call me back. Thank you. Bye!", 6, (3, "Kendini tanıtma, kişiyi isteme, yokluğunu bildirme ve kapanıştan ikisini doğru yazan cevap 3 puan alır.")),
   ("Write what Can will probably do when he gets home. Use your conversation in your reason.", "He will call Emre back because Emre left a message for him.", 2, (1, "Can'ın ne yapacağını yazıp konuşmaya dayandırmayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[1].update(kok="On Thursday afternoon, Elif calls Can from home. The two pictures show the beginning of their phone call.\n\n**Why is Elif calling Can?**")

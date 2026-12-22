@@ -389,7 +389,7 @@
    "kok_tipi": "olumlu",
    "kalip": "hadis · olay · çıkarım",
    "mantik": "Tip3h",
-   "kok": "Bir sınıf, “Konu hakkında önceden bilgi almak, bir metnin anlaşılmasını etkiler mi?” sorusunu denemek istemiştir. Dört grubun okuma şartları tabloda verilmiştir.\n\n**Bu soruya güvenilir bir cevap bulmak için hangi iki grubun yorumları karşılaştırılmalıdır?**",
+   "kok": "Bir sınıf, yorum farklılıklarının sebeplerinden bilgi birikimini küçük bir deneyle göstermek ister. Dört gruba kısa birer hadis okutulacak, sonra grupların yorumları karşılaştırılacaktır. Grupların okuma şartları tabloda verilmiştir.\n\n**Bilgi birikiminin yoruma etkisini görmek için hangi iki grubun yorumları karşılaştırılmalıdır?**",
    "secenekler": [
     "1 ve 3",
     "2 ve 4",
@@ -397,13 +397,13 @@
     "3 ve 4"
    ],
    "cevap": "C",
-   "ilke": "Bir etkenin sonucu, yalnız o etkenin farklı olduğu gruplar karşılaştırılarak görülür.",
-   "veri": "1 ve 2: metin A, süre 10 dakika; yalnız önceden bilgi farklı.",
+   "ilke": "Bilgi birikimi, kişinin konu hakkında bildikleridir; hadisin hangi olay üzerine söylendiğini bilmek de buna girer. Etkisi, yalnız bu bilginin farklı olduğu gruplarda görülür.",
+   "veri": "1 ve 2: aynı hadis (A), aynı süre (10 dakika); yalnız hadisin söylendiği olayı bilme durumu farklı.",
    "sonuc": "Karşılaştırılacak gruplar 1 ve 2'dir.",
    "celdiriciler": {
-    "A": "Önceden bilgiyi değiştirir ama okunan metnin de değiştiğini görmez.",
-    "B": "Metni aynı tutar, bilgi durumunun iki grupta da aynı olduğunu atlar.",
-    "D": "İki grubun da bilgi almadığını, metinle sürenin değiştiğini fark etmez."
+    "A": "Bilgi farkını bulur ama okunan hadisin de değiştiğini görmez.",
+    "B": "Hadisi aynı tutar; süre farkını bilgi birikimi farkı sanır.",
+    "D": "Olayın iki gruba da anlatılmadığını, hadisle sürenin değiştiğini fark etmez."
    },
    "kaynak": "Buhârî, Salâtü'l-havf, 5",
    "surum": 3,
@@ -845,16 +845,17 @@
    },
    "kaynak": "Program 7.3.1 · Din anlayışındaki yorum farklılıklarının sebeplerini anlayabilme — dayanak",
    "surum": 3,
-   "gorsel": "gorseller/21.svg",
+   "gorsel": "gorseller/v3_T21.svg",
    "cizim": {
-    "tur": "kod",
-    "tarif": "Şematik harita: 1. âlim yalnız Kûfe'de; 2. âlim Kûfe-Basra-Şam-Medine'yi dolaşmış",
-    "kodlar": [],
+    "tur": "resim",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Âlimlerin gittiği şehirler yalnız haritadadır.",
     "durum": "cizildi"
    },
    "havuz_no": 21,
    "havuz": "ana",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_islev": "Âlimlerin gittiği şehirler yalnız haritadadır."
   },
   {
    "no": 22,
@@ -1710,21 +1711,21 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · eşleştirme · tek kutu",
    "mantik": "K6",
-   "kok": "Bir âlim, incelediği konudaki beş hadisin tamamını doğrudan rivayet edenlerden dinlemek istemektedir. Hadisler harflerle, hangi şehirde rivayet edildikleri tabloda gösterilmiştir.\n\n**Beş hadisi en az yolculukla toplamak için hangi şehirlere gitmelidir?**",
+   "kok": "Bir âlim, incelediği konudaki beş hadisin tamamını doğrudan rivayet edenlerden dinlemek ve en az sayıda şehre gitmek istemektedir. Hadisler harflerle, hangi şehirde rivayet edildikleri tabloda gösterilmiştir.\n\n**Âlimin gideceği şehirler ve bu yolculukla azalacak yorum farklılığı sebebi hangi seçenekte doğru verilmiştir?**",
    "secenekler": [
-    "Medine ve Basra",
-    "Medine ve Kûfe",
-    "Kûfe ve Şam",
-    "Medine, Basra ve Şam"
+    "Medine ve Basra; bilgi birikimindeki fark",
+    "Medine ve Kûfe; bilgi birikimindeki fark",
+    "Medine ve Basra; sözcüklere verilen anlam farkı",
+    "Medine, Basra ve Şam; yaşanan çevredeki fark"
    ],
    "cevap": "A",
-   "ilke": "Farklı şehirlerdeki bilgi birleştirilir; en az şehirle bütün hadisleri kapsayan seçim aranır.",
-   "veri": "Medine: A, B, C; Basra: D, E. İkisi birlikte beş hadisi tamamlıyor.",
-   "sonuc": "Medine ve Basra yeterlidir; bilgi birikimi böyle yolculuklarla büyürdü.",
+   "ilke": "Âlimlerin ulaştığı hadislerin farklı olması, yorum farklılığının bilgi birikimiyle ilgili sebebidir; hadis yolculukları bu farkı azaltır.",
+   "veri": "Medine: A, B, C; Basra: D, E. İki şehir beş hadisi tamamlıyor; başka hiçbir ikili bunu sağlamıyor.",
+   "sonuc": "Âlim Medine ve Basra'ya gider; bilgi birikimindeki fark azalır.",
    "celdiriciler": {
-    "B": "Dört hadise ulaşır; E hadisinin bu şehirlerde bulunmadığını atlar.",
-    "C": "Toplam satır sayısına bakar; B hadisi bu iki şehirde rivayet edilmiyor.",
-    "D": "Bütün hadislere ulaşır ama Şam'ın yeni bir hadis eklemediğini görmez."
+    "B": "Sebebi doğru bulur; E hadisinin bu iki şehirde bulunmadığını atlar.",
+    "C": "Şehirleri doğru bulur; hadise ulaşmayı sözcüğü farklı anlamakla karıştırır.",
+    "D": "Şam'ın yeni hadis eklemediğini görmez, yolculuğu çevre sebebine bağlar."
    },
    "kaynak": "Program 7.3.1 · Din anlayışındaki yorum farklılıklarının sebeplerini anlayabilme — dayanak",
    "surum": 3,
@@ -1907,11 +1908,11 @@
    "kok_tipi": "olumsuz",
    "kalip": "görselli · olumsuz · benzetme",
    "mantik": "K11",
-   "kok": "Bir fotoğraf yarışmasında aynı caminin üç farklı açıdan çekilmiş fotoğrafları kartlarda tanıtılmıştır. Öğretmen bu kartları yorum farklılıklarını anlatmak için kullanmıştır.\n\n**Kartlardan aşağıdaki yargılardan hangisine <u>ulaşılamaz</u>?**",
+   "kok": "Bir fotoğraf yarışmasında aynı caminin üç farklı açıdan çekilmiş fotoğrafları kartlarda tanıtılmıştır. Öğretmen bu kartları yorum farklılıklarını anlatmak için kullanmıştır.\n\n**Kartlardaki bilgilerle aşağıdaki yargılardan hangisine <u>ulaşılamaz</u>?**",
    "secenekler": [
     "Aynı yapı farklı açılardan farklı görünebilir.",
     "Fotoğraflardan yalnız biri bu camiye aittir.",
-    "Her fotoğraf öteki fotoğrafta olmayan bir ayrıntı verir.",
+    "Avlu, yalnız havadan çekilen fotoğrafta görünmektedir.",
     "Fotoğraflar birlikte camiyi daha iyi tanıtır."
    ],
    "cevap": "B",
@@ -1920,7 +1921,7 @@
    "sonuc": "'Yalnız biri camiye aittir' yargısına ulaşılamaz.",
    "celdiriciler": {
     "A": "Minare sayısındaki farkın bakış açısından doğduğunu fark etmez.",
-    "C": "Avlu ve yarım kubbelerin birer kartta geçtiğini görmez.",
+    "C": "Avlunun ilk iki kartta geçmediğini denetlemez.",
     "D": "Görünüşlerin birbirini tamamladığını düşünmez."
    },
    "kaynak": "Program 7.3.1 · Din anlayışındaki yorum farklılıklarının sebeplerini anlayabilme — dayanak",

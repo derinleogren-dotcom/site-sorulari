@@ -22,6 +22,16 @@ def oyy(kg, ba, neden, kok, *p, g=None, gi=None, uy="metin", **k):
     elif g != "kal": d["g"] = lambda yol: svgyaz(yol, g())
     return d
 K = " Bu anlamdaki farklı ifadeler de doğru kabul edilir."
+def tb3(y, baslik, kol, sat, ws, fs=12):
+    """üç sütunlu tablo; ws = sütun genişlikleri"""
+    o = C.kutu(6, 6, 408, 24, baslik, 13, C.KOYU, C.KOYU, True, "#fff", 5, 60); yy = 34
+    for r, s in enumerate([kol] + sat):
+        P = [C.sar(x, int((w - 12) / (fs * .54))) for x, w in zip(s, ws)]; h = max(map(len, P)) * 15 + 11; x = 6
+        for k, (p, w) in enumerate(zip(P, ws)):
+            o += f'<rect x="{x}" y="{yy}" width="{w}" height="{h}" fill="{C.ANA if r == 0 else "#fff" if r % 2 else C.ACIK}" stroke="#8fb3b5"/>'
+            o += "".join(C.t(x + w / 2, yy + h / 2 - (len(p) - 1) * 7.5 + 4.3 + j * 15, l, fs, b=r == 0 or k == 0, c="#fff" if r == 0 else C.MET) for j, l in enumerate(p)); x += w
+        yy += h
+    svgyaz(y, C.svg(420, yy + 6, o))
 BT = [35]
 BO = [8, 12, 13]
 T = {
@@ -47,7 +57,8 @@ T = {
     ("Çevresindekilerin inancını ve ibadetini denetler.", "Toplumu etkilemeyi denetlemek sanır; bu huzuru değil gerginliği artırır."),
     ("Toplumun kendisine iyi davranmasını bekler.", "Yönü ters çevirir; şemada etki bireyden topluma doğru gidiyor.")])),
 7: ok_({"A": "Bayramı kişisel sevinç sayar; gelenek yaşatmak topluma ait bir etkidir.", "B": "Kurumu tek kişinin kurduğunu düşünür; kurumlar toplumsal hayatı düzenler.", "D": "Komşuluğu kişinin duygusu sayar; komşuluk insanlar arasındaki ilişkidir."},
-  "Bireye etki, kişinin iç dünyasında ve kendi hayatında görülür.", "Umut ve sabır, kişinin zorluk karşısında hissettikleridir. Öteki üç ifade insanlar arasındaki ilişkilerle ilgili.", "Bireye etkiler sütununa umut ve sabır yazılır."),
+  "Bireye etki, kişinin iç dünyasında ve kendi hayatında görülür.", "Umut ve sabır, kişinin zorluk karşısında hissettikleridir. Öteki üç ifade insanlar arasındaki ilişkilerle ilgili.", "Bireye etkiler sütununa umut ve sabır yazılır.",
+  g=lambda y: svgyaz(y, Z.tablo(["Bireye etkisi", "Topluma etkisi"], [["Hayatına anlam ve amaç katar", "İnsanlar arasında yardımlaşmayı artırır"], ["İç huzur verir", "Haksızlıkların önlenmesine katkı sağlar"], ["?", "İnsanlara ortak değerler kazandırır"]], baslik="Esra'nın sınıflandırma tablosu", sol_w=200))),
 8: ok_(None, "Bir işin parçalarını paylaşan kurumlar birbirini tamamlar.", "Muhtarlık listeyi, cami bağışı, okul kolileri, aileler dağıtımı üstlenmiş; biri olmazsa kampanya eksik kalır.", "Kurumlar birbirini tamamlayarak toplumu bir arada tutar.",
   **sec("D", "Toplumu oluşturan kurumlar birbirini tamamlar ve bir arada tutar.", [
     ("Bir kampanyada en önemli görevi bağışı toplayan kurum üstlenir.", "Görevleri önem sırasına koyar; liste ya da dağıtım olmadan da yardım ulaşmaz."),
@@ -115,6 +126,7 @@ T = {
   lambda: Z.tablo(["Olay", "Gelenek"], [["Cenaze", "Komşular, cenaze evine günlerce yemek götürür."], ["Düğün", "Yemeğin bir bölümü huzurevine gönderilir."], ["Hasat", "Çiftçiler, üründen ihtiyaç sahiplerine pay ayırır."]], baslik="Kasabanın gelenekleri", sol_w=120),
   "Gelenekler yalnız tablodadır.", "tablo"),
 20: ok_(None, "Vakıf eserleri, Allah rızası için halkın yararına sunulur.", "Cami, kervansaray, çeşme ve imaretin hepsinde yararlananlar halktan kişiler, hizmet ücretsiz.", "Ortak özellik, hayır için yapılıp herkese açılmalarıdır.",
+  g=lambda y: tb3(y, "Vakfiyelerden notlar", ["Yapı", "Kimin yararına?", "Ücret"], [["Cami", "Herkes", "Alınmaz"], ["Kervansaray", "Dini, dili ne olursa olsun bütün yolcular", "3 gün alınmaz"], ["Çeşme", "Yoldan geçen herkes, kuşlar ve öteki hayvanlar", "Alınmaz"], ["İmaret", "Yoksullar, öğrenciler, yolcular", "Alınmaz"]], [92, 232, 84]),
   **sec("A", "Hayır amacıyla yaptırılıp herkesin yararına sunulmaları", [
     ("Yolcuların konaklama ve yemek ihtiyacını karşılamaları", "Kervansaray ve imarete bakar; cami ve çeşmenin işlevi bu değildir."),
     ("Yapımından sonra gelirleriyle kurucusuna kazanç sağlamaları", "Vakfı ticari işletme sanır; tabloda hizmet için ücret alınmadığı yazıyor."),
@@ -149,7 +161,8 @@ T = {
     ("Bayramdan önce büyük marketlerde etin indirimli satılması", "Ucuz etin yoksula yardım olduğunu düşünür; satışta paylaşma yok."),
     ("Kurban etinin derin dondurucuda aylarca saklanması", "Etin değerlendirilmesine bakar; saklamak başkalarıyla paylaşmak değildir."),
     ("Kurbanlık hayvanların internetten seçilip satın alınması", "Kurbanla ilgili yeni bir uygulamayı seçer; bu, alışveriş kolaylığıdır.")])),
-28: ok_(None, "Hayrat, Allah rızası için herkesin ücretsiz yararlanmasına sunulan hizmettir.", "Kitabede çeşmeden herkesin, kuşların ve hayvanların içebileceği, para alınmayacağı yazıyor.", "En çok benzeyen, herkese açık su sebilidir.",
+28: ok_(None, "Hayrat, Allah rızası için herkesin ücretsiz yararlanmasına sunulan hizmettir.", "Kitabede çeşmeden herkesin, kuşların ve öteki hayvanların içebileceği, para alınmayacağı yazıyor.", "En çok benzeyen, herkese açık su sebilidir.",
+  g=lambda y: svgyaz(y, C.afis("Çeşme kitabesi (günümüz Türkçesiyle)", ["Bu çeşmeyi Allah rızası için yaptırdım.", "Yoldan geçen herkes, kuşlar ve öteki hayvanlar ondan içsin.", "Suyu için kimseden para alınmasın; bakım masrafı vakfımdan ödensin."], alt="Hicrî 1190 · Bir hayırsever")),
   **sec("D", "Bir kişinin bahçesinin önüne yoldan geçenler için su sebili koyması", [
     ("Bir kafenin alışveriş yapan müşterilerine ücretsiz su ikram etmesi", "Ücretsiz suya bakar; ikram yalnız müşteriye yapılıyor, herkese açık değil."),
     ("Bir sitenin yöneticisinin site sakinleri için kuyu açtırması", "Ortak kullanımı yeterli görür; sudan site dışındakiler yararlanamıyor."),
@@ -199,7 +212,7 @@ T = {
   "3. cümlede çocuk dua ettiğinde korkusunun azaldığını söylüyor. Ötekilerde insanların birbirine desteği var.",
   "Bireyin iç dünyasını 3. cümle anlatır."),
 39: ye("KG14", "yurt dışında bayram sabahı", "15 ve 40 ile aynı iki öğrencinin konuşması",
-  "1960'larda Almanya'ya çalışmaya giden işçiler, bayram namazı için bir fabrikanın yemekhanesini kiraladı. Farklı şehirlerden gelen ve birbirini tanımayan işçiler o sabah tanıştı. Sonra hastaları ziyaret eden, cenazelerde yardımlaşan bir dernek kurdular.\n\n**Metinde dinin toplum hayatındaki hangi etkisi öne çıkmaktadır?**",
+  "Selma'nın dedesi, gençliğinde çalışmak için Almanya'ya gitmişti. Bir bayramı torununa şöyle anlattı: “Namaz için bir yemekhaneyi kiraladık. Farklı şehirlerden gelmiştik, birbirimizi o sabah tanıdık. Sonra hastaları ziyaret eden, cenazelerde yardımlaşan bir dernek kurduk.”\n\n**Metinde dinin toplum hayatındaki hangi etkisi öne çıkmaktadır?**",
   sec("A", "Ortak dinî günlerin insanları kaynaştırıp dayanışmaya yöneltmesi", [
     ("Dinî yapıların, bulundukları şehrin mimarisini değiştirmesi", "Yemekhaneyi yeni bir yapı sanır; metinde bir bina yapılmıyor, kiralanıyor."),
     ("Dinî bilginin okullarda düzenli olarak öğretilmesi", "Derneği eğitim kurumu sayar; dernek ziyaret ve yardımlaşma için kurulmuş."),

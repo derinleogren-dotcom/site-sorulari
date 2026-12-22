@@ -102,3 +102,6 @@ O = {
   ("Write the conversation in at least FOUR lines. Include a problem and a solution.", "Emre: Hi Zeynep! Are you coming to the library? / Zeynep: Sorry? I can't hear you! It's very windy here. / Emre: OK, I'll send you a message. / Zeynep: Great, thanks! Bye!", 6, (3, "Rüzgâr sorununu yazıp çözüm üretmeyen ya da sorunu belirtmeden plan yapan cevap 3 puan alır.")),
   ("Explain why your solution works better than shouting on the phone.", "Because Zeynep can read a message in the wind, but she can't hear him.", 2, (1, "\"It is better\" yazıp rüzgârla bağ kurmayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[3].update(kok="Ali's birthday party is on Friday, and he wants to invite Zeynep. He calls her from the living room.\n\n**Which conversation is the best for the situation in the pictures?**")

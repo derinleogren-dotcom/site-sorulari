@@ -5,7 +5,12 @@ BT = [5, 6, 7]
 BO = []
 T = {
 1: R({"B": "Saati doğru okur, 'on foot' notunu otobüsle gitmek sanır.", "C": "Yürüyerek gittiğini doğru okur, kalkış saatini yanlış alır.", "D": "Bilgiler doğrudur ama her günkü rutini geçmiş zamanla anlatır."}, kurgu="KG7"),
-2: R({"A": "'Favourite' ile 'doesn't like' satırlarının yerini değiştirir.", "C": "Karttaki doğru bir bilgiyi seçer; bu bir tercih değil, rutindir.", "D": "Ulaşım satırını okur; sevdiği ya da sevmediği bir şey söylemez."}, kurgu="KG7"),
+2: N("KG10", "ödev saatini anlatan cümle", "1 ile aynı 'nottan cümle yaz' işi",
+  "Rüzgar starts his paragraph with this sentence: <i>\"On school days, I always do my homework before dinner.\"</i> His sister looks at the family notebook and says, \"'Always' isn't true. You should write 'usually'.\"\n\n**Which day in the notebook shows that his sister is right?**",
+  sec("B", "Tuesday", [("Monday", "Ödev ile yemek arasındaki süreyi kısa bulur; ödev yine de yemekten öncedir."), ("Wednesday", "Yemeğin geç olduğuna bakar; o gün de önce ödev yapılmıştır."), ("Thursday", "En erken yemek saatini seçer; ödev ondan da erkendir.")]),
+  "'Always' tek bir ters örnekle bozulur; o zaman 'usually' yazılır.", "Salı: yemek 19.00, ödev 20.00. Öteki günlerde ödev yemekten öncedir.", "Sırayı bozan gün salıdır.",
+  uyaran="tablo", gorsel_islev="Ödev ve yemek saatleri yalnız aile defterindedir.", gorsel_kaynak=None,
+  g=lambda y: F.tablo(y, "FAMILY NOTEBOOK · Rüzgar", ["", "Homework", "Dinner"], [["Monday", "18.15", "19.00"], ["Tuesday", "20.00", "19.00"], ["Wednesday", "19.00", "20.15"], ["Thursday", "17.00", "18.00"]], renk="#A0522D", boy=40, ilk_gen=460), tip="Tablo · aile defteri", beceri="sıklık zarfı seçme"),
 3: R({"A": "'Plays' sözcüğündeki takıyı fazla sanır; 'she' ile doğrudur.", "B": "'Half past seven' ifadesini 7.30 ile eşleyemez; ikisi aynıdır.", "C": "'Goes' yazımını yanlış sanır; fiil -es takısı alır."}, kurgu="KG4"),
 4: N("KG3", "akıllı evin günlüğü", "5, 8 ve O2 ile aynı haftalık televizyon çizelgesi",
   "Mr Yılmaz lives alone in a smart house. The house writes down the times of some things. A student uses this list to write about his routine.\n\n**Which sentence can the student write?**",

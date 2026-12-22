@@ -83,3 +83,14 @@ O = {
   ("Write a short conversation (FOUR lines). Ali makes an excuse first, and then he accepts.", "Mum: Ali, can you help me in the kitchen? / Ali: Just a minute, Mum. I'm finishing my homework. / Mum: OK, but dinner is almost ready. / Ali: All right, I'm coming!", 4, (2, "Bahaneyi yazıp konuşmayı kabulle bitirmeyen cevap 2 puan alır.")),
   ("Ali says, \"I can't. I'm playing a game.\" Explain why his mother doesn't like this excuse, and write a better one.", "A game isn't important. Better: I'm on a video call with my teacher.", 3, (1, "Yalnız yeni bir bahane yazıp ilkinin sorununu açıklamayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre
+T[14].update(uyaran="belge", gorsel_islev="Davetin günü ve saati yalnız ekrandaki iletidedir.",
+  g=lambda y: K8.ekran(y, "New message", ["Hi Can!", "Would you like to join our online chess club?", "We play every Friday at 6 p.m."], tur="tv", H=680, ikon_ad="satranc"))

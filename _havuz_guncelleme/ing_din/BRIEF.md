@@ -35,6 +35,16 @@ Amaç: birimindeki **her soruyu oku**, tekrar eden soru, tarz ve görselleri de�
 - Veri taşıyan belge, tablo ve grafik kodla çizilir: `K8.*`, `F.*` (İngilizce), `svgyaz(y, C.*(...))` (Din). İmzalar: `ortaokul/ingilizce/8/_onarim/kart8.py`, `ortaokul_ingilizce/7_sinif/_onarim/f2kit.py`, `/mnt/project-files/ortaokul_din/havuz/_betikler/cizer.py`. Aynı şablonu bir birimde 4'ten çok kullanma.
 - Sahne, nesne ve mekân için `istem="..."` (İngilizce, yazısız): Gemini ve ChatGPT üretecek. Birim başına en çok 5. İstemde sahne, sayılar, konumlar, görünmeyecek ögeler ve etiket için boş yerler yazılır. Stil ekini yazma, listeye sonradan eklenir. Görsel gelene kadar soru eldeki görselle ya da metinle çözülebilir kalmalı.
 
+## Kör çözümde çıkan kusurlar (7-8. sınıf; yazarken baştan önle)
+- Soru, dersin bilgisi olmadan yalnız sayı toplayarak, saat eşleştirerek ya da harf bularak çözülmesin (Din'de en sık kusur). Veri okunduktan sonra kazanımın bilgisiyle bir yargı gereksin.
+- Kökte seçme ölçütü açık olsun: "en iyi rapor hangisi" yetmez, neyi anlatması gerektiği yazılsın. Varsayıma dayanan öncül yazma.
+- Görseldeki kişiler adlarıyla ayırt edilsin. Metindeki sayı sözleri ("most") veriyle tutsun.
+- Eldeki sahne görsellerinde sık görülen kusur: telefon ya da yiyecek havada, akşam metninde gündüz penceresi, saat yanlış, yüz kesik, metindeki nesne resimde yok. Böyle görseli bırakma: belge/veri ise kodla yeniden çiz, sahne ise `istem` yaz.
+- `yenile` yazarken eski görsel uymuyorsa `g=` ya da `gorsel=None` ver; vermezsen eski görsel sessizce kalır.
+- Grafikte ilk noktanın etiketi eksene, tepe etiketleri çizgiye binmesin; kutu yazısı kenara değmesin.
+- `✓/✗` harfleri `F.belge` ve Din çiziminde boş kutu çıkar; "var/yok" yaz ya da şekil çiz.
+- Olgu (tarih, sayı, kişi) yazarsan WebSearch ile doğrula; doğrulayamadığını yazma.
+
 ## Sınırlar
 - Yalnız kendi birimlerinin yama dosyalarını yaz ve kendi birimlerine `yaz` çalıştır. `yama.py`, çizim kitleri ve başka birimler değiştirilmez; araçta hata görürsen raporla.
 - git komutu çalıştırma (commit, checkout, stash yok). PDF basma. `/mnt/project-files` altına dosya yazma. Alt ajan başlatma.

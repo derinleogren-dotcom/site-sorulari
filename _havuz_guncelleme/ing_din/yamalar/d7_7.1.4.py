@@ -179,7 +179,7 @@ T = {
   "Bilişim dersini çok seven Arda, Nâs suresini okumayı bilgisayardaki virüs koruma programına benzetir. Öğretmeni benzetmeyi beğenir ama şunu ekler: “Sığınmak, insanın kötülükle karşılaştıkça bilerek yaptığı bir yöneliştir.”\n\n**Öğretmenin sözüne göre benzetmenin sığınmaya uymayan yönü hangisidir?**",
   ("D", "Bir kez kurulunca kendiliğinden çalışması", [
    ("Gizlice sokulan zararlıya karşı koruması", "Ortak bir yönü seçer; vesveseci de surede 'sinsi' diye anılır."),
-   ("Tehlike ortaya çıkmadan da kullanılması", "Ortak bir yönü seçer; Nâs suresi yatmadan önce de okunur."),
+   ("Kişinin tek başına sağlayamadığı korumayı vermesi", "Ortak bir yönü seçer; sığınan insan da Allah'ın korumasına ihtiyaç duyar."),
    ("Zararlı olanı fark etmeye yardım etmesi", "Ortak bir yönü seçer; sure vesveseyi tanımayı da öğretir.")]),
   "Benzetme her yönden aynılık göstermez; uymayan yön, öğretmenin açıklamasıyla çelişen özelliktir.",
   "Öğretmen sığınmanın 'bilerek yapılan' ve yinelenen bir yöneliş olduğunu söyler. Program ise kurulduktan sonra kullanıcı bir şey yapmasa da çalışır.", "Uymayan yön, kendiliğinden çalışmasıdır."),

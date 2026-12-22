@@ -72,12 +72,12 @@ BT = []
 BO = []
 T = {
 1: yen("KG8", "kurbanlık taşımacılığı", "9, 21 ve 35 ile aynı gölge-su-yem bilgisi",
-  "Tekirdağ'daki bir besici, kurbanlık koyunlarını 9 saat uzaktaki pazara gönderecektir. Hayvanlara eziyet olmaması için hem yolda su verilmesini hem de kasanın kalabalık olmamasını istemektedir. Dört nakliyecinin teklifi kartlardadır.\n\n**Besici hangi nakliyeciyle anlaşmalıdır?**",
+  "Tekirdağ'daki bir besici, kurbanlık koyunlarını 9 saat uzaktaki pazara gönderecektir. Kasalarının büyüklüğü aynı olan dört nakliyecinin teklifi kartlardadır. Besici karar verirken kurban ibadetinin hayvana karşı yüklediği sorumluluğu gözetmek ister.\n\n**Besicinin bu sorumluluğa en uygun seçimi hangisidir?**",
   sec("D", "Denge Nakliyat", [
     ("Hızır Nakliyat", "Yolun kısa sürmesine bakar, molasız yolculukta hayvanların susuz kalacağını görmez."),
     ("Yayla Nakliyat", "Su molasını yeterli sayar, 60 koyunun sıkışık taşındığına dikkat etmez."),
     ("Bereket Nakliyat", "Hayvan başına düşen yere bakar, su molası bulunmadığını atlar.")]),
-  "Kurbanlık hayvana kesilene kadar iyi davranmak kurban ibadetinin gereğidir; iki ölçüt birlikte aranır.",
+  "Kurbanlık hayvana kesilene kadar iyi davranmak kurban ibadetinin gereğidir; hayvan susuz bırakılmaz ve sıkıştırılmaz.",
   "Su molası Yayla ve Denge'de var; seyrek yerleşim Bereket ve Denge'de var.", "İki ölçütü birden sağlayan tek teklif Denge Nakliyat'ınkidir.",
   uyaran="belge", gorsel_islev="Yolculuk koşulları yalnız teklif kartlarındadır.",
   g=lambda y: svgyaz(y, C.kartlar([("Hızır Nakliyat", "Molasız, 8 saat. Kasada 30 koyun."), ("Yayla Nakliyat", "3 saatte bir su molası. Aynı kasada 60 koyun."), ("Bereket Nakliyat", "Molasız, 9 saat. Kasada 25 koyun."), ("Denge Nakliyat", "3 saatte bir su molası. Kasada 25 koyun.")]))),
@@ -174,7 +174,7 @@ T = {
 21: on("Kurban, bayram günlerinde kesilir; bayramdan önce kesilen hayvan kurban yerine geçmez.", "I, II ve III hayvana merhametle ilgili doğru kurallardır; IV bayramdan bir gün önce kesime izin veriyor.", "Doğru olmayan madde IV'tür.",
   dict(B="Bıçağın hayvanın önünde bilenmemesini gereksiz bir ayrıntı sanır.", C="Hayvanların birbirinin kesimini görmesinde sakınca bulmaz.", D="Kesim öncesi hayvanın aç bırakılması gerektiğini düşünür.")),
 22: yen("KG8", "dört yetişkin ve çocuk", "'yol ayrımı' kalıbı 47'de de var, gerekçeleri bariz",
-  "Hanefî mezhebine göre kurbanın kimlere vacip olduğunu öğrenen Mina, çevresindeki dört Müslümanın Kurban Bayramı günlerindeki durumunu kartlara yazmıştır. Kartlardaki kişilerin hepsi akıl sağlığı yerinde olan kişilerdir.\n\n**Kartlara göre kurban kesmek hangisi için vaciptir?**",
+  "Diyanet İşleri Başkanlığının Hanefî mezhebini esas alan açıklamasından kurbanın kimlere vacip olduğunu öğrenen Mina, çevresindeki dört Müslümanın Kurban Bayramı günlerindeki durumunu kartlara yazmıştır. Kartlardaki kişilerin hepsi akıl sağlığı yerinde olan kişilerdir.\n\n**Kartlara göre kurban kesmek hangisi için vaciptir?**",
   sec("B", "Sevda Hanım", [
     ("Halil Bey", "Yaşına ve evde olmasına bakar, nisap miktarı malı bulunmadığını atlar."),
     ("Umut", "Miras kalan parayı görür, henüz ergenlik çağına girmediğini hesaba katmaz."),
@@ -254,15 +254,15 @@ T = {
     ("En çok et alan aile, bağışçı sayısının en çok olduğu ildedir.", "Et alan aile sayısını bağışçı sayısı gibi okur; tabloda bağışçı sayısı yoktur."),
     ("Kurbanlar, bağışçıların kendi şehirlerinde kesilip köylere gönderilmiştir.", "Birinci ve ikinci sütunu karıştırır; kesim yeri köylerdir.")])),
 34: yen("KG9", "vekâlet formu", "4, 8 ve 29 ile aynı üçte bir hesabı",
-  "Nurten Hanım, kurbanını kendi adına kestirmek için bir derneğin internet sayfasındaki formu doldurmuştur. Formu alan görevli, kesimi yaptırmadan önce onu arayıp bir bilgi daha istemek zorunda kalmıştır.\n\n**Görevlinin Nurten Hanım'a sorması gereken bilgi aşağıdakilerden hangisidir?**",
+  "Nurten Hanım, kurbanını kendi adına kestirmek için bir derneğin internet sayfasındaki formu doldurmuştur. Kesimi Nurten Hanım adına yaptıracak görevli, formda ibadet için gerekli bir bilginin sorulmadığını fark edip onu aramıştır.\n\n**Görevlinin Nurten Hanım'a sorması gereken bilgi aşağıdakilerden hangisidir?**",
   sec("B", "Kurbanın hangi niyetle kesileceği", [
     ("Bağışın hangi yolla ödendiği", "Ödeme bilgisinin formda bulunduğunu görmez, dernek için eksik sanır."),
     ("Kesimin hangi ilde yapılacağı", "Kesim yeri formda Şanlıurfa diye yazılıdır; satırı atlar."),
     ("Kurbana kaç hisseyle katıldığı", "Bir hisse aldığı formda yazılıdır; bağış tutarıyla karıştırır.")]),
   "Vekil, kurbanı sahibi adına ve onun niyetiyle keser; bu yüzden bayram, adak ya da akika kurbanı olduğunu bilmelidir.",
-  "Formda ad, hisse, kesim yeri ve ödeme dolu; 'Kurbanın türü' satırı boş.", "Eksik bilgi kurbanın hangi niyetle kesileceğidir.",
+  "Formda ad, hisse, kesim yeri ve ödeme dolu; kurbanın bayram, adak ya da akika kurbanı olduğu hiç sorulmamış.", "Eksik bilgi kurbanın hangi niyetle kesileceğidir.",
   uyaran="belge", gorsel_islev="Hangi bilginin eksik olduğu yalnız formdan görülür.",
-  g=lambda y: svgyaz(y, form("VEKÂLET FORMU", [("Adı soyadı:", "Nurten Ak"), ("Hisse sayısı:", "1"), ("Kesim yeri:", "Şanlıurfa"), ("Ödeme:", "Banka kartıyla alındı."), ("Kurbanın türü:", ""), ("Vekâlet onayı:", "Kurbanımın adıma kesilmesi için vekâlet veriyorum.")], sol=110))),
+  g=lambda y: svgyaz(y, form("VEKÂLET FORMU", [("Adı soyadı:", "Nurten Ak"), ("Hisse sayısı:", "1"), ("Kesim yeri:", "Şanlıurfa"), ("Ödeme:", "Banka kartıyla alındı."), ("Vekâlet onayı:", "Kurbanımın adıma kesilmesi için vekâlet veriyorum.")], sol=110))),
 35: yen("KG3", "ilçe belediyesi raporu", "1 ve 9 ile aynı sıcakta susuz bekleyen hayvan",
   "Bir ilçe belediyesi, geçen yıl olmayan bir uygulamayı bu yıl başlatmış ve bayramda suyu, tuvaleti, atık toplama yeri bulunan bir kesim alanı kurmuştur. Belediyenin iki yıla ait kayıtları grafikte verilmiştir.\n\n**Grafikten aşağıdakilerin hangisine ulaşılabilir?**",
   sec("A", "Kesim alanı kurulduktan sonra sokakta kesim de çevre şikâyeti de azalmıştır.", [
@@ -303,7 +303,7 @@ T = {
 40: on("Udhiye bayram kurbanı, adak bir dileğe bağlı sözle kesilen kurban, akika ise doğum şükrü kurbanıdır.", "Udhiye → b (bayram günleri), adak → c (verilen söz), akika → a (çocuk doğumu).", "Doğru eşleştirme 1-b, 2-c, 3-a'dır.",
   dict(A="Udhiye ile adağın yerini değiştirir, bayram kurbanını söze bağlar.", B="Udhiyeyi doğum kurbanı sanır, akikayı bayram kurbanı yapar.", C="Udhiyeyi bilir, adak ile akikanın nedenlerini karıştırır.")),
 41: yen("KG2", "iki ibadetin karşılaştırılması", "2 ve 26 ile aynı 'tavuk kurban edilmez' bilgisi",
-  "Efe, zekât ile kurbanı karşılaştırmak için iki daireli bir şema çizmiştir. Dairelerin kesiştiği bölgeye iki ibadetin ortak özelliğini yazacaktır.\n\n**Kesişim bölgesine aşağıdakilerden hangisi yazılabilir?**",
+  "Efe, zekât ile kurbanı Hanefî mezhebine göre karşılaştırmak için iki daireli bir şema çizmiştir. Dairelerin kesiştiği bölgeye iki ibadetin ortak özelliğini yazacaktır.\n\n**Kesişim bölgesine aşağıdakilerden hangisi yazılabilir?**",
   sec("C", "Nisap miktarı mala sahip olanı yükümlü kılar.", [
     ("Belirli bayram günleri içinde yerine getirilir.", "Kurbana özgü zamanı zekât için de geçerli sayar; zekât yıl içinde verilir."),
     ("Belirli türdeki hayvanların kesilmesiyle yapılır.", "Hayvan zekâtını kesim sanır; zekâtta hayvanın kesilmesi gerekmez."),

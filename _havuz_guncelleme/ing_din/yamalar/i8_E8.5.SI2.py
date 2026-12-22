@@ -89,3 +89,12 @@ O = {
   ("Write THREE safety tips that Elif can give her little brother.", "Never share your password. / Don't talk to strangers. / Tell Mum or Dad if something is strange.", 3, (1, "Yalnız bir öneri yazan cevap 1 puan alır; iki öneri 2 puandır.")),
   ("Her brother asks \"Why?\" about ONE of the tips. Write the tip and Elif's explanation.", "Don't talk to strangers, because you don't know who they really are.", 3, (1, "Öneriyi yineleyip nedenini açıklamayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[8].update(kok=T[8]["kok"].replace("the endings of web addresses", "the endings of web addresses in Türkiye"),   # .gov ve .edu ABD kurumlarına ayrılmıştır; Türkiye'de .gov.tr, .edu.tr
+  **sec("A", "Open www.cityroads.gov.tr because it belongs to a government office.", [
+    ("Open www.e-scooter.com.tr because it belongs to a government office.", "Konu adını gören ilk adresi seçer; '.com.tr' şirketler içindir."),
+    ("Open www.scooterclub.org.tr because clubs write the rules in a country.", "Kulüp kurallarını devletin kurallarıyla karıştırır."),
+    ("Open www.roadschool.edu.tr because universities make the road rules.", "Bilgi veren kurum ile kural koyan kurumu karıştırır.")]),
+  veri="Aranan: 'the government's rules'; tablo: .gov.tr → government offices.", sonuc="Önce .gov.tr uzantılı sayfa açılmalıdır.",
+  g=lambda y: K8.tablo(y, "What does the ending tell you?", ["Ending", "Who uses it?"], [[".com.tr", "shops and companies"], [".edu.tr", "universities"], [".gov.tr", "government offices"], [".org.tr", "clubs and organisations"]], ilk_gen=0.32, renk="yesil", H=780))

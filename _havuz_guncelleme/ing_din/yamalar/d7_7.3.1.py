@@ -68,6 +68,19 @@ def kupe(L):
         for j, l in enumerate(s[1:]): o += C.t(x + w / 2, 80 + j * 17, l, 11.5)
     return C.svg(420, 134, o)
 # ---- Din 7 · 7.3.1 Yorum farklılıklarının sebepleri ----
+def bilgi_haritasi():
+    """Şehirler enlem ve boylama göre yerleşir (Şam batıda, Kûfe ve Basra doğuda, Medine güneyde)."""
+    K = {"Şam": (36.3, 33.5), "Kûfe": (44.4, 32.0), "Basra": (47.8, 30.5), "Medine": (39.6, 24.5)}
+    P = {a: (70 + (b - 36.3) * 24, 62 + (33.5 - e) * 17) for a, (b, e) in K.items()}
+    o = '<rect x="4" y="4" width="412" height="262" rx="8" fill="#f6eedd" stroke="#b79f74" stroke-width="1.4"/>' + C.t(210, 25, "İki âlimin bilgi yolculuğu", 13.5, b=True, c="#6b4e1d")
+    for a, b in (("Kûfe", "Basra"), ("Basra", "Medine"), ("Medine", "Şam")):
+        (x1, y1), (x2, y2) = P[a], P[b]; o += f'<path d="M{x1:.1f} {y1:.1f}L{x2:.1f} {y2:.1f}" stroke="#8a6a35" stroke-width="2" stroke-dasharray="6 4"/>'
+    for a, kim, dx, dy, an in (("Şam", "2. âlim", 0, -26, "middle"), ("Kûfe", "1. ve 2. âlim", 0, -26, "middle"), ("Basra", "2. âlim", 12, -3, "start"), ("Medine", "2. âlim", 0, 20, "middle")):
+        x, y = P[a]; o += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="{C.ANA}" stroke="#fff" stroke-width="2"/>'
+        o += C.t(x + dx, y + dy, a, 13, an, True, C.KOYU) + C.t(x + dx, y + dy + 14, kim, 11.5, an)
+    o += '<path d="M262 250h22" stroke="#8a6a35" stroke-width="2" stroke-dasharray="6 4"/>' + C.t(290, 254, "2. âlimin yolculuğu", 11.5, "start")
+    o += f'<path d="M392 62V38" stroke="{C.MET}" stroke-width="1.4" marker-end="url(#a)"/>' + C.t(392, 76, "K", 12, b=True)
+    return C.svg(420, 270, o)
 BT = []
 BO = []
 T = {
@@ -89,17 +102,17 @@ T = {
   sec("D", "Tromsø", [("Mekke", "En uzun sütunu seçer; orada güneş battığı için vakit gözlemle belirlenir."), ("Ankara", "Kendi yaşadığı ülkeyi düşünür; 9 saatlik gecede akşam vakti açıktır."), ("Oslo", "Kısa geceyi sorun sayar; gece 5 saat olsa da güneş batıyor.")]),
   "Dinî hükümler uygulanırken yaşanan yerin doğal şartları yeni sorular doğurabilir.", "Tromsø'da gece süresi 0 saattir; güneş batmadığı için vakit gözlemle belirlenemez.", "Özel açıklamaya en çok Tromsø'da ihtiyaç duyulur.",
   uyaran="grafik", gorsel_islev="Şehirlerin gece süreleri yalnız grafiktedir.",
-  g=lambda y: svgyaz(y, C.sutun(["Mekke", "Ankara", "Oslo", "Tromsø"], {"a": [10, 9, 5, 0]}, "Gece süresi (saat)", ymax=12, adim=2, H=240))),
+  g=lambda y: svgyaz(y, C.sutun(["Mekke", "Ankara", "Oslo", "Tromsø"], {"a": [10.5, 9, 5, 0]}, "Gece süresi (saat)", ymax=12, adim=2, H=240))),
 8: on("Her örnek, onu doğuran sebeple eşleştirilir: sözcük → dil, iklim → çevre, yeni durum → zaman, duyulmayan hadis → bilgi.", "a hadis duymamak, b 'yed' sözcüğü, c soğuk bölge, d uçakta namaz.", "Eşleştirme 1-b, 2-c, 3-d, 4-a'dır.",
   dict(A="Çevre ile zamanı karıştırır; uçak örneğini coğrafyayla eşler.", B="Hadis duymamayı dil sorunu, 'yed' sözcüğünü bilgi birikimi sanır.", D="Dili soğuk bölgeyle, çevreyi 'yed' sözcüğüyle eşler; ilk iki satırı ters okur.")),
 9: on("Yorum, bir metni anlama ve açıklama çabasıdır; metnin kendisini değiştirmez.", "Soru, sözcüğün din anlayışındaki anlamını istiyor: Kur'an ve sünneti anlamak.", "Yorum, dinin kaynaklarını anlama ve açıklama çabasıdır.",
   **sec("A", "Dinin kaynaklarını anlama ve açıklama çabası", [("Dinin kaynaklarını yeni şartlara göre değiştirme", "Yeni duruma çözüm bulmayı metni değiştirmek sanır."), ("Dinin kaynaklarına yeni bilgiler ekleme çabası", "Açıklama ile ekleme arasındaki farkı gözetmez; kaynaklar tamamlanmıştır."), ("Dinin kaynaklarını ezberleyip aktarma çabası", "Aktarmayı yorum sayar; yorum anlam çıkarmayı gerektirir.")])),
 10: yen("KG11", "okuma deneyi", "33 ile aynı Benî Kurayza metni",
-  "Bir sınıf, “Konu hakkında önceden bilgi almak, bir metnin anlaşılmasını etkiler mi?” sorusunu denemek istemiştir. Dört grubun okuma şartları tabloda verilmiştir.\n\n**Bu soruya güvenilir bir cevap bulmak için hangi iki grubun yorumları karşılaştırılmalıdır?**",
-  sec("C", "1 ve 2", [("1 ve 3", "Önceden bilgiyi değiştirir ama okunan metnin de değiştiğini görmez."), ("2 ve 4", "Metni aynı tutar, bilgi durumunun iki grupta da aynı olduğunu atlar."), ("3 ve 4", "İki grubun da bilgi almadığını, metinle sürenin değiştiğini fark etmez.")]),
-  "Bir etkenin sonucu, yalnız o etkenin farklı olduğu gruplar karşılaştırılarak görülür.", "1 ve 2: metin A, süre 10 dakika; yalnız önceden bilgi farklı.", "Karşılaştırılacak gruplar 1 ve 2'dir.",
+  "Bir sınıf, yorum farklılıklarının sebeplerinden bilgi birikimini küçük bir deneyle göstermek ister. Dört gruba kısa birer hadis okutulacak, sonra grupların yorumları karşılaştırılacaktır. Grupların okuma şartları tabloda verilmiştir.\n\n**Bilgi birikiminin yoruma etkisini görmek için hangi iki grubun yorumları karşılaştırılmalıdır?**",
+  sec("C", "1 ve 2", [("1 ve 3", "Bilgi farkını bulur ama okunan hadisin de değiştiğini görmez."), ("2 ve 4", "Hadisi aynı tutar; süre farkını bilgi birikimi farkı sanır."), ("3 ve 4", "Olayın iki gruba da anlatılmadığını, hadisle sürenin değiştiğini fark etmez.")]),
+  "Bilgi birikimi, kişinin konu hakkında bildikleridir; hadisin hangi olay üzerine söylendiğini bilmek de buna girer. Etkisi, yalnız bu bilginin farklı olduğu gruplarda görülür.", "1 ve 2: aynı hadis (A), aynı süre (10 dakika); yalnız hadisin söylendiği olayı bilme durumu farklı.", "Karşılaştırılacak gruplar 1 ve 2'dir.",
   uyaran="tablo", gorsel_islev="Grupların şartları yalnız tablodadır.",
-  g=lambda y: svgyaz(y, tablo("Okuma deneyi", ["Grup", "Okunan metin", "Önceden bilgi", "Süre"], [["1", "A", "Verildi", "10 dk"], ["2", "A", "Verilmedi", "10 dk"], ["3", "B", "Verilmedi", "10 dk"], ["4", "A", "Verilmedi", "20 dk"]]))),
+  g=lambda y: svgyaz(y, tablo("Okuma deneyi", ["Grup", "Okunan hadis", "Hadisin söylendiği olay", "Süre"], [["1", "A", "Anlatıldı", "10 dk"], ["2", "A", "Anlatılmadı", "10 dk"], ["3", "B", "Anlatılmadı", "10 dk"], ["4", "A", "Anlatılmadı", "20 dk"]], [.16, .26, .4, .18]))),
 11: on("Ayet, Müslümanları ortak kaynakta birleşmeye ve bölünmemeye çağırır.", "'Allah'ın ipine sımsıkı sarılın' birleşme, 'parçalanıp bölünmeyin' ayrılmama buyruğudur.", "Yorum farklı olsa da birlik korunmalıdır.",
   **sec("D", "Yorumlar farklı olsa da birlik ve kardeşlik korunmalıdır.", [("Birlik için bütün Müslümanlar tek yorumda buluşmalıdır.", "Birliği aynı düşünmek sanır; ayet ortak kaynağa sarılmayı ister."), ("Farklı yorumu olanlarla dinî konular konuşulmamalıdır.", "Bölünmeyi susarak önlemeyi düşünür; ayet uzaklaşmayı önermez."), ("Çoğunluğun yorumu dışındaki yorumlar terk edilmelidir.", "Ayetten sayı üstünlüğü çıkarır; ayette çoğunluk ölçüsü yoktur.")])),
 12: yen("KG9", "iki âlimin yaşam öyküsü", "37 ve 38 ile aynı 'yanlış bilgi hangisi' kalıbı",
@@ -133,7 +146,8 @@ T = {
 20: on("Aynı sözcüğün birden çok anlamı varsa metin farklı açıklanabilir.", "'Yed' sözcüğü el, güç ve nimet anlamlarına geliyor; bazı âlimler 'kudret' anlamını seçmiş.", "Sebep dilin özellikleridir.",
   **sec("A", "Dilin özellikleri", [("Coğrafi çevre", "Arapçayı bir bölgeyle özdeşleştirir; örnekte iklim ya da yer şartı yok."), ("Zamanın değişmesi", "Açıklamanın sonradan yapıldığını düşünür; yeni bir durum anlatılmıyor."), ("Bilgi birikimi", "Âlimlerin bilgisini sebep sanır; fark sözcüğün anlamlarından doğuyor.")])),
 21: on("Farklı şehirlerde farklı rivayetler bilinirdi; yolculuk yapan âlim daha çok delile ulaşırdı.", "1. âlim yalnız Kûfe'de; 2. âlim Kûfe, Basra, Şam ve Medine'de bulunmuş, görüşünü oradaki hadise dayandırmış.", "Temel sebep, ulaştıkları bilgi ve kaynakların farklı olmasıdır.",
-  **sec("A", "Ulaştıkları bilgi ve kaynakların farklı olması", [("Yaşadıkları iklimin ve doğanın farklı olması", "Haritayı görünce çevre sebebini seçer; ikisi de Kûfe'de bulunmuştur."), ("Metindeki sözcüklere farklı anlam vermeleri", "Dil sebebini seçer; soruda sözcük değil hadis derlemek anlatılıyor."), ("Birbirinden çok farklı çağlarda yaşamaları", "Yolculuğu zaman farkı sanır; haritada dönem bilgisi yoktur.")])),
+  **sec("A", "Ulaştıkları bilgi ve kaynakların farklı olması", [("Yaşadıkları iklimin ve doğanın farklı olması", "Haritayı görünce çevre sebebini seçer; ikisi de Kûfe'de bulunmuştur."), ("Metindeki sözcüklere farklı anlam vermeleri", "Dil sebebini seçer; soruda sözcük değil hadis derlemek anlatılıyor."), ("Birbirinden çok farklı çağlarda yaşamaları", "Yolculuğu zaman farkı sanır; haritada dönem bilgisi yoktur.")]),
+  gorsel_islev="Âlimlerin gittiği şehirler yalnız haritadadır.", g=lambda y: svgyaz(y, bilgi_haritasi())),
 22: on("Yorumlar temel esaslarda değil ayrıntılarda farklılaşır; farklı düşünenler dışlanmaz.", "I temel esas–ayrıntı ayrımını, II zenginliği doğru anlatıyor; III dışlamayı istiyor.", "Doğru yargılar I ve II'dir.",
   dict(A="I'i bulur, farklı yorumların düşünceyi zenginleştirdiğini kabul etmez.", C="Kendi yorumuna bağlılığı başkasını dışlamak sanır, I'i de gözden kaçırır.", D="III'teki 'dışlamalıdır' sözünün birliğe aykırı olduğunu fark etmez.")),
 23: on("Bir sözcük birbirinden ayrı anlamlar taşıyabilir; dinî metinlerdeki kimi yorum farkları da buradan doğar.", "Oklar çay takımına ve küçük akarsuya gidiyor; 'çay' ikisinin de adıdır.", "Kutuya 'çay' yazılır.",
@@ -214,9 +228,9 @@ T = {
   uyaran="belge", gorsel_islev="Eserin konuları yalnız içindekiler sayfasındadır.",
   g=lambda y: svgyaz(y, defter("İÇİNDEKİLER", ["Kum fırtınasında namaz vaktini belirlemek", "Suyu yetmeyen yolcunun teyemmümü", "Kervanda toplu namaz", "Ortak kuyudan su almada hak"], True))),
 43: yen("KG13", "hadis yolculuğu planı", "8 ve 35 ile aynı sebep–örnek eşleştirmesi",
-  "Bir âlim, incelediği konudaki beş hadisin tamamını doğrudan rivayet edenlerden dinlemek istemektedir. Hadisler harflerle, hangi şehirde rivayet edildikleri tabloda gösterilmiştir.\n\n**Beş hadisi en az yolculukla toplamak için hangi şehirlere gitmelidir?**",
-  sec("A", "Medine ve Basra", [("Medine ve Kûfe", "Dört hadise ulaşır; E hadisinin bu şehirlerde bulunmadığını atlar."), ("Kûfe ve Şam", "Toplam satır sayısına bakar; B hadisi bu iki şehirde rivayet edilmiyor."), ("Medine, Basra ve Şam", "Bütün hadislere ulaşır ama Şam'ın yeni bir hadis eklemediğini görmez.")]),
-  "Farklı şehirlerdeki bilgi birleştirilir; en az şehirle bütün hadisleri kapsayan seçim aranır.", "Medine: A, B, C; Basra: D, E. İkisi birlikte beş hadisi tamamlıyor.", "Medine ve Basra yeterlidir; bilgi birikimi böyle yolculuklarla büyürdü.",
+  "Bir âlim, incelediği konudaki beş hadisin tamamını doğrudan rivayet edenlerden dinlemek ve en az sayıda şehre gitmek istemektedir. Hadisler harflerle, hangi şehirde rivayet edildikleri tabloda gösterilmiştir.\n\n**Âlimin gideceği şehirler ve bu yolculukla azalacak yorum farklılığı sebebi hangi seçenekte doğru verilmiştir?**",
+  sec("A", "Medine ve Basra; bilgi birikimindeki fark", [("Medine ve Kûfe; bilgi birikimindeki fark", "Sebebi doğru bulur; E hadisinin bu iki şehirde bulunmadığını atlar."), ("Medine ve Basra; sözcüklere verilen anlam farkı", "Şehirleri doğru bulur; hadise ulaşmayı sözcüğü farklı anlamakla karıştırır."), ("Medine, Basra ve Şam; yaşanan çevredeki fark", "Şam'ın yeni hadis eklemediğini görmez, yolculuğu çevre sebebine bağlar.")]),
+  "Âlimlerin ulaştığı hadislerin farklı olması, yorum farklılığının bilgi birikimiyle ilgili sebebidir; hadis yolculukları bu farkı azaltır.", "Medine: A, B, C; Basra: D, E. İki şehir beş hadisi tamamlıyor; başka hiçbir ikili bunu sağlamıyor.", "Âlim Medine ve Basra'ya gider; bilgi birikimindeki fark azalır.",
   uyaran="tablo", gorsel_islev="Hadislerin şehirlere dağılımı yalnız tablodadır.",
   g=lambda y: svgyaz(y, tablo("Hadislerin rivayet edildiği şehirler", ["Şehir", "Hadisler"], [["Medine", "A, B, C"], ["Kûfe", "C, D"], ["Basra", "D, E"], ["Şam", "A, E"]]))),
 44: yen("KG10", "gazete köşesi", "18 ile aynı 'yol ayrımı' kalıbı",
@@ -230,8 +244,9 @@ T = {
 47: on("Benzetmede pınar ortak kaynağı, kaplar çevreyi, suyun aldığı biçim yorumu anlatır.", "I tek pınarı kaynağa, II kapları çevreye bağlıyor; III aynı suyu farklı kaynak sayıyor.", "Doğru yargılar I ve II'dir.",
   dict(A="Kapların suya biçim vermesini çevrenin etkisiyle ilişkilendiremez.", C="Biçim değişikliğini kaynak değişikliği sanır, I'deki tek pınarı atlar.", D="III'teki 'farklı kaynaklar' ifadesinin tek pınarla çeliştiğini görmez.")),
 48: on("Aynı şeye farklı açıdan bakınca farklı ayrıntılar görülür; bakılan şey değişmez.", "Önden iki minare, yandan dört minare, havadan avlu görünüyor; üç kart da aynı camiye ait.", "'Yalnız biri camiye aittir' yargısına ulaşılamaz.",
+  kok="Bir fotoğraf yarışmasında aynı caminin üç farklı açıdan çekilmiş fotoğrafları kartlarda tanıtılmıştır. Öğretmen bu kartları yorum farklılıklarını anlatmak için kullanmıştır.\n\n**Kartlardaki bilgilerle aşağıdaki yargılardan hangisine <u>ulaşılamaz</u>?**",
   istem="Three equal photo frames side by side showing the same domed stone mosque from three angles. Left frame: front view, one large dome and two minarets visible. Middle frame: side view, four minarets and a row of half domes visible. Right frame: view from the air, the large dome and a square courtyard with a fountain visible, four minarets at the corners. Same pale stone and same grey-blue domes in every frame, clear sky. Leave an empty strip under each frame for a label. No people, no writing.",
-  **sec("B", "Fotoğraflardan yalnız biri bu camiye aittir.", [("Aynı yapı farklı açılardan farklı görünebilir.", "Minare sayısındaki farkın bakış açısından doğduğunu fark etmez."), ("Her fotoğraf öteki fotoğrafta olmayan bir ayrıntı verir.", "Avlu ve yarım kubbelerin birer kartta geçtiğini görmez."), ("Fotoğraflar birlikte camiyi daha iyi tanıtır.", "Görünüşlerin birbirini tamamladığını düşünmez.")])),
+  **sec("B", "Fotoğraflardan yalnız biri bu camiye aittir.", [("Aynı yapı farklı açılardan farklı görünebilir.", "Minare sayısındaki farkın bakış açısından doğduğunu fark etmez."), ("Avlu, yalnız havadan çekilen fotoğrafta görünmektedir.", "Avlunun ilk iki kartta geçmediğini denetlemez."), ("Fotoğraflar birlikte camiyi daha iyi tanıtır.", "Görünüşlerin birbirini tamamladığını düşünmez.")])),
 49: on("Yorum farkı ayrıntılardadır; temel esaslar ve kaynak ortaktır.", "Kerem farklılıktan 'doğru yok' sonucunu çıkarıyor; Deniz temelde birlik, ayrıntıda fark diyor.", "Doğru değerlendirme Deniz'in görüşünü destekler.",
   **sec("D", "Deniz'in sözü doğrudur; yorumlar ortak kaynağa ve temel esaslara bağlıdır.", [("İkisinin sözü de doğrudur; temel esaslar da kişiye göre yorumlanabilir.", "Ayrıntıdaki farkı temel esaslara taşır."), ("Kerem'in sözü doğrudur; farklı yorumların birlikte doğru yanı olamaz.", "Farklı görüşlerin aynı kaynağa dayanabileceğini hesaba katmaz."), ("İkisinin sözü de yanlıştır; dinde ayrıntılarda da farklı yorum bulunmaz.", "Yorum farkının varlığını kabul etmez; sahabe döneminde bile örneği vardır.")])),
 50: on("Eskiden olmayan durumlar, âlimlerin kaynaklara bakarak yeni açıklama yapmasını gerektirir.", "Haberde uzay istasyonunda 16 gün doğumu ve 'geçmişte hiç karşılaşılmamış' ifadesi var.", "Sebep zamanın ve şartların değişmesidir.",

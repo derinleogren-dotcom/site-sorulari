@@ -49,7 +49,8 @@ T = {
   **sec("D", "Para harcamadan yapılan iyilikler de sadaka sayılır.", [
     ("İnsana yapılan iyilik sadaka, hayvana yapılan iyilik nezakettir.", "Çarşamba günkü notu ayırır; hadis 'her iyilik' diyerek ikisini de kapsar."),
     ("Sadaka sevabı, yapılan iyiliğin uzun sürmesine bağlıdır.", "Fidan örneğini genelleştirir; taş kaldırmak kısa sürer ama o da sadakadır."),
-    ("Harçlığı olmayan öğrenci, sadaka vermeyi ileriye bırakmalıdır.", "Sadakayı para sanır; Elif'in haftası bunun tersini gösteriyor.")])),
+    ("Harçlığı olmayan öğrenci, sadaka vermeyi ileriye bırakmalıdır.", "Sadakayı para sanır; Elif'in haftası bunun tersini gösteriyor.")]),
+  g=lambda y: svgyaz(y, Z.not_kagidi("Elif'in iyilik defteri", ["Pazartesi: Kaldırımdaki taşı kenara çektim.", "Salı: Okul bahçesine bir fidan diktim.", "Çarşamba: Sokaktaki kedinin su kabını doldurdum.", "Perşembe: Zorlanan arkadaşıma matematik anlattım.", "Not: Bu hafta hiç para harcamadım."]))),
 12: ye("KG7", "aile yardım defteri", "dört öğrencinin görüş kartı kalıbı",
   "Niyazi Bey, yıl içinde yaptığı yardımları bir deftere yazıyor. Kızı, kayıtların hangi ibadete örnek olduğunu yanlarına not edecek.\n\n**Defterdeki 1, 2 ve 3 numaralı kayıtlar sırasıyla aşağıdakilerden hangisidir?**",
   sec("C", "Zekât – Sadaka – Fitre", [
@@ -64,13 +65,13 @@ T = {
 13: ok_({"B": "Evliliği sorumluluk şartı sanır; bekâr kişi de zekât verir.", "C": "Mal şartını görür, akıl ve ergenlik ile bir yıl şartını atlar.", "D": "Listedeki her maddeyi şart sayar; evli olmak zekât şartı değildir."},
   "Zekât için akıllı ve ergen olmak, nisaba ulaşmak ve malın üzerinden bir yıl geçmesi aranır.", "I, II ve IV bu şartlardandır. III. madde kişinin medeni durumudur, mal ve sorumlulukla ilgisi yoktur.", "Şartlar I, II ve IV'tür."),
 14: ye("KG5", "ameliyat masrafı", "49 ve 8.2.3 ile aynı '?' akış şeması",
-  "Nihal Hanım'ın birikimi 10 Mart'ta nisab miktarını aştı. Aralık ayında annesinin ameliyatı için bu paranın tamamını hastaneye ödedi. Ertesi yılın 10 Mart'ında elinde birikmiş parası kalmamıştı.\n\n**Nihal Hanım'ın zekât yükümlülüğüyle ilgili aşağıdakilerden hangisi söylenebilir?**",
+  "Nihal Hanım'ın birikimi mart ayında nisab miktarını aştı. Aralık ayında annesinin ameliyatı için bu paranın tamamını hastaneye ödedi. Birikiminin üzerinden bir kamerî yıl geçtiğinde elinde zekâta tabi malı kalmamıştı.\n\n**Nihal Hanım'ın zekât yükümlülüğüyle ilgili aşağıdakilerden hangisi söylenebilir?**",
   sec("D", "Yıl dolduğunda elinde nisab miktarı mal kalmadığı için zekât vermesi gerekmez.", [
     ("Birikimi bir kez nisabı aştığı için borç bularak zekâtını vermesi gerekir.", "Nisaba ulaşmayı tek şart sayar; yılın dolduğu gün elinde mal yoktur."),
     ("Annesine yaptığı ödeme zekât yerine geçtiği için zekâtını vermiş sayılır.", "Harcamayı zekât sanır; kişi annesine zekât veremez, bu para zekât olarak ayrılmamıştır."),
     ("Bu yıl veremediği zekâtı ertelediği için gelecek yıl iki katını vermesi gerekir.", "Yükümlülüğün doğup ertelendiğini düşünür; şartlar oluşmadığı için borç doğmamıştır.")]),
   "Zekât, nisaba ulaşan malın üzerinden bir yıl geçince ve mal hâlâ elde bulunuyorsa verilir.",
-  "Birikim aralıkta hastaneye ödenmiş; yılın dolduğu 10 Mart'ta nisab miktarı mal yok.",
+  "Birikim aralıkta hastaneye ödenmiş; kamerî yıl dolduğunda nisab miktarı mal yok.",
   "Şartlar birlikte sağlanmadığından zekât gerekmez."),
 16: ok_({"A": "Babanın eşine zekât veremeyeceğini söyleyen açıklamayı atlar.", "B": "Babaannenin, babanın annesi olduğunu fark etmez; Elif 'anne-babasına' diyor.", "C": "Ali'nin ihtiyacı olabileceğini düşünür; kişi kendi çocuğuna zekât veremez."},
   "Kişi zekâtını anne babasına, dede ve ninesine, çocuğuna, torununa ve eşine veremez; ihtiyaç sahibi öteki akrabalarına verebilir.",
@@ -153,6 +154,7 @@ T = {
   lambda: Z.tablo(["Kurum", "Toplanan parayla ne yapıyor?"], [["Çınar Çevre Grubu", "Yol kenarlarına ağaç dikiyor."], ["Dayanışma Fonu", "Yoksul ailelere ve borcunu ödeyemeyenlere veriyor."], ["Yelken Kulübü", "Üyelerine yeni tekne alıyor."], ["İş İnsanları Birliği", "Üyeleri için tanışma gezileri düzenliyor."]], sol_w=130),
   "Kurumların parayı nereye harcadığı yalnız tablodadır.", "tablo"),
 30: ok_(None, "Fitre, ihtiyaç sahiplerinin bayram hazırlığı yapabilmesi için bayram namazından önce verilir.", "Resimlerde zarf, iftar sofrasından sonra ve bayram şekerinden önce geliyor. Para bayramdan önce ulaşırsa bayram ihtiyacı karşılanır.", "Hikmeti, ihtiyaç sahiplerinin de bayram sevincine katılmasıdır.",
+  kok="Bir çocuk dergisindeki üç resimde Ramazan sofrası, verilen fitre ve bayram için hazırlanan şekerler gösterilmiştir. Peygamberimiz, fıtır sadakasının (fitrenin) bayram namazına çıkılmadan önce verilmesini emretmiştir (Buhârî, Zekât, 76).\n\n**Resimlerde anlatılan fitrenin bayramdan önce verilmesinin en önemli hikmeti aşağıdakilerden hangisidir?**",
   **sec("C", "İhtiyaç sahiplerinin de bayram sevincine katılabilmesini sağlamak", [
     ("Oruç tutamayan kişilerin tutamadığı günlerin yerini doldurmak", "Fitreyi fidyeyle karıştırır; fitreyi oruç tutanlar da verir."),
     ("Bayramda misafir ağırlayacak ailelerin masrafını azaltmak", "Bayram hazırlığını kendi evi için düşünür; fitre ihtiyaç sahibine verilir."),
@@ -186,7 +188,7 @@ T = {
   lambda: Z.tablo(["Koyun sayısı", "Verilecek zekât"], [["1 – 39", "yok"], ["40 – 120", "1 koyun"], ["121 – 200", "2 koyun"], ["201 – 399", "3 koyun"]], baslik="Koyunlarda zekât"),
   "Aralıkların sınırları yalnız tablodadır.", "tablo", zorluk="zor"),
 34: ye("KG15", "fitre duyurusu", "11 ile aynı bir yıl şartı zaman şeridi", zorluk="orta",
-  kok="Demir ailesinde anne, baba ve üç küçük çocuk yaşamaktadır. Baba, mahalle panosundaki duyuruyu okuyup ailenin fitresini ihtiyaç sahibi bir aileye verecektir.\n\n**Ailenin vermesi gereken en az miktar ve bunun için en geç zaman aşağıdakilerin hangisinde birlikte verilmiştir?**",
+  kok="Dinen zengin sayılan Demir ailesinde anne, baba ve üç küçük çocuk yaşamaktadır. Baba, mahalle panosundaki duyuruyu okuyup evdeki herkesin fitresini ihtiyaç sahibi bir aileye verecektir.\n\n**Duyuruya göre ailenin vermesi gereken en az miktar ve bunun için en geç zaman aşağıdakilerin hangisinde birlikte verilmiştir?**",
   s=sec("C", "1200 TL – Bayram namazından önce", [
     ("240 TL – Bayram namazından önce", "Kişi başı miktarı ailenin tamamı için sanır; zamanı doğru bulur."),
     ("240 TL – Bayramın ikinci günü", "Hem kişi sayısıyla çarpmaz hem de duyurudaki zamanı atlar."),

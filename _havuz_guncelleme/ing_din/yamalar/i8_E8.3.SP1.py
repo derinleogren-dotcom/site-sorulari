@@ -134,3 +134,14 @@ O = {
   ("Describe how to make it in at least FIVE steps. Use sequence words.", "First, chop the peppers and tomatoes. Then, fry the peppers. After that, add the tomatoes and cook them for ten minutes. Next, break the eggs into the pan. Finally, serve it with bread.", 6, (3, "Üç ya da dört adımı doğru sırada anlatan ya da beş adımı sıralama sözcüğü olmadan yazan cevap 3 puan alır.")),
   ("Write ONE safety tip for students who will cook this recipe. Give a reason.", "Be careful with the knife because it is sharp. / Ask an adult for help because the oil is hot.", 2, (1, "Uyarı yazıp neden belirtmeyen cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+def _un(x, y, w, h):   # un paketi ve önünde un yığını
+    a, b = x + w / 2, y + h / 2
+    return (f'<path d="M{a-75},{b-95} L{a+75},{b-95} L{a+88},{b+105} L{a-88},{b+105} Z" fill="#E8D3AE" stroke="#3A3A3A" stroke-width="3"/>' + F.rect(a - 80, b - 125, 160, 34, "#D9BE8F", rx=6, sw=3)
+            + F.rect(a - 55, b - 55, 110, 80, "#FFFFFF", rx=8, sw=2) + "".join(f'<ellipse cx="{a+s*13}" cy="{b-32+i*17}" rx="11" ry="6" transform="rotate({-s*35} {a+s*13} {b-32+i*17})" fill="#E5A93B" stroke="#3A3A3A" stroke-width="1.5"/>' for i in range(3) for s in (-1, 1))
+            + f'<path d="M{a-10},{b+118} Q{a+30},{b+50} {a+75},{b+72} Q{a+120},{b+85} {a+150},{b+118} Z" fill="#FFFFFF" stroke="#3A3A3A" stroke-width="3"/>')
+T[6].update(gorsel_islev="Malzemelerin gramı yalnız grafiktedir.", uyaran="grafik",
+  g=lambda y: K8.cubuk(y, "Grandma's cookies · ingredients", ["flour", "butter", "sugar"], [300, 150, 100], 300, 50, y_adi="Grams", renk="turuncu", H=900))
+T[14].update(gorsel_islev="Malzemelerin miktarı yalnız resimlerdedir.", uyaran="resim",
+  g=lambda y: F.paneller(y, [lambda x, y, w, h: F.K.ikon("yumurta_ikili")(x + w / 2, y + h / 2, 230), lambda x, y, w, h: F.K.ikon("sut_bardak")(x + w / 2, y + h / 2, 250), _un], sutun=3, alt_yazilar=["2 eggs", "1 glass of milk", "some flour"], H=440, boy=40, arka="#F7F9FB"))

@@ -10,12 +10,19 @@ def yen(kurgu, alan, neden, kok, s, ilke, veri, sonuc, g=None, uyaran="metin", i
 def onar(a, b, c, harf, **k): return dict(karar="onar", celdiriciler=dict(zip([h for h in "ABCD" if h != harf], (a, b, c))), **k)
 BT = [14]
 BO = []
+def _basket(x, y, w, h):
+    a, b, r = x + w / 2, y + h / 2 + 15, 112; s = 'fill="none" stroke="#3A2A20" stroke-width="6"'
+    return F.circle(a, b, r, "#E8792B", sw=6) + f'<path d="M{a - r},{b} H{a + r} M{a},{b - r} V{b + r} M{a - 78},{b - 80} Q{a - 10},{b} {a - 78},{b + 80} M{a + 78},{b - 80} Q{a + 10},{b} {a + 78},{b + 80}" {s}/>'
+
+
 T = {
 1: onar("Yanıttaki 'sea' sözcüğünü görüp yer sorusu arar; yanıt sıklık bildirir.", "'I love the sea' cümlesini soruya verilen yanıt sanır; ilk cümleyi atlar.", "'Three times' ifadesindeki 'time' sözcüğünü saat sanır.", "C",
   kok="Two friends meet on the beach on a Saturday morning, and one of them asks a question.\n\n**Which question completes the conversation in the picture?**"),
 2: onar("Çizelgede olmayan bir etkinliği sorar; 'every day' yanıtla da uyuşmaz.", "Yüzme üç gündür; pazartesi, çarşamba ve cuma işaretlerine bakmaz.", "Bisikleti yalnız pazar günü olduğu hâlde haftada iki kez sanır.", "A"),
 3: onar("İlk günün otobüs resmine bakar, salı ve cuma günlerini görmez.", "'Do you' ile başlayan soruya 'am' ile yanıt verir.", "Araba günlerini görür, pazartesi, çarşamba ve perşembe günlerini atlar.", "B",
-  secenekler=["Yes, always. I never go by car.", "No, not always. I sometimes go by car.", "Yes, I am. I'm always on the bus.", "No, never. I always go by car."]),
+  secenekler=["Yes, always. I never go by car.", "No, not always. I sometimes go by car.", "Yes, I am. I'm always on the bus.", "No, never. I always go by car."],
+  uyaran="tablo", gorsel_islev="Elif'in haftalık ulaşımı yalnız plandadır.",
+  g=lambda y: F.plan(y, "How I go to school · Elif", ["Mon", "Tue", "Wed", "Thu", "Fri"], ["this week"], [["bus", "car", "bus", "bus", "car"]], renk="#2B5C8A", boy=32, ikonlar=[["otobus", "araba_mavi", "otobus", "otobus", "araba_mavi"]], ikon_boy=88), gorsel_kaynak=None),
 4: yen("KG6", "sokak röportajı", "19 ve O2 ile aynı saatli rutin şeridi",
   "A reporter asks three drivers the same question in the street. The magazine prints only their answers.\n\n**What was the reporter's question?**",
   sec("C", "How often do you wash your car?", [
@@ -26,7 +33,10 @@ T = {
   lambda y: F.tablo(y, "STREET INTERVIEW · Three drivers answer", ["Driver", "Answer"], [["Murat", "\"Once a month, when it looks dirty.\""], ["Handan", "\"Always before a long trip. I like it clean.\""], ["Selim", "\"Never! The rain does it for me.\""]], ilk_gen=300, renk="#C0392B", boy=36), "tablo", "Üç yanıt yalnız dergi sayfasındadır.", "zor"),
 5: onar("Uyku ya da yatma saati hiçbir resimde yokken bu etkinliği sorar.", "Kahvaltı I. resimdedir; resim numarasını karıştırır.", "Cumartesi günü okula gidildiğini varsayar; resimlerde ulaşım yoktur.", "D", neden="doğru şık resimdeki basketbol yerine futbolu soruyordu",
   secenekler=["How often do you go to bed late?", "What do you eat for breakfast?", "How do you go to school?", "How often do you play basketball?"],
-  sonuc="IV. resimde saat 15.00'te basketbol vardır; ona uygun soru basketbolun sıklığını sorar. Cevap D."),
+  sonuc="IV. resimde saat 15.00'te basketbol vardır; ona uygun soru basketbolun sıklığını sorar. Cevap D.",
+  gorsel_islev="Dört etkinlik ve saatleri yalnız resimlerdedir.",
+  g=lambda y: F.paneller(y, [lambda x, y, w, h: F.K.ikon("yemek_sofrasi")(x + w / 2, y + h / 2 + 10, 250), lambda x, y, w, h: F.K.ikon("zeynep_yan_yuzen")(x + w / 2, y + h / 2 + 10, 250), lambda x, y, w, h: F.avatar("nine", x + w / 2, y + h / 2 + 15, 250), _basket],
+    sutun=4, etiketler=["I", "II", "III", "IV"], alt_yazilar=["08.00 · breakfast", "10.00 · swimming course", "13.00 · lunch with Grandma", "15.00 · basketball"], H=400, boy=28), gorsel_kaynak=None),
 6: onar("III. soru 'where' ile yer sorar; 'usually' sözcüğü onu sıklık sorusu yapmaz.", "Yalnız 'How often' kalıbını tanır ama I'i de kaçırır; IV'teki 'ever' de sıklık sorar.", "'Usually' geçtiği için III'ü alır, 'How often' ile başlayan I'i atlar.", "C"),
 7: yen("KG8", "kantinde salata sayısı", "2 ve 13 ile aynı haftalık çizelge",
   "The school canteen throws away a lot of salad every Friday. The cook wants to know how many salads to make in a week, so she is preparing one question for the students.\n\n**Which question will help the cook most?**",

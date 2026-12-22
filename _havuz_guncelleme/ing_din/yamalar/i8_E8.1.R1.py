@@ -95,3 +95,12 @@ O = {
   ("Your friend wants to copy your homework. Write what the friend in Text B says to him or her.", "\"I don't think that's a good idea. You won't learn anything. Let's do it together.\"", 3, (1, "Yalnız \"No\" yazıp dürüst bir açıklama yapmayan cevap 1 puan alır.")),
   ("Decide which text describes a better friend. Give ONE reason.", "Text B, because an honest friend helps me see my mistakes. (Text A da gerekçesi tutarlıysa kabul edilir.)", 3, (1, "Metni seçip gerekçe yazmayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre

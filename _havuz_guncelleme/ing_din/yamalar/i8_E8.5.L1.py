@@ -92,3 +92,30 @@ O = {
   ("A school says, \"Our tablets open only school programs.\" Decide which caller's problem this solves. Explain your answer.", "Caller 2's problem, because his son can't play games on this tablet.", 3, (1, "\"Caller 2\" yazıp nedenini açıklamayan cevap 1 puan alır.")),
   ("Write your own opinion about the question with ONE reason.", "I think schools should use both because we can read on paper and watch videos on a tablet.", 2, (1, "Yalnız \"tablets\" ya da \"books\" yazıp nedenini söylemeyen cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+def _cizgiler(yol):   # dört uygulama: değer etiketi yok, okuma ızgaradan (etiketler eksene biniyordu)
+    s, Y = [], F.Yazi(); W, H = 1600, 900; x0, x1, y0, y1 = 170, 1210, 160, 780
+    F.baslik_bandi(s, Y, 50, 20, W - 100, 76, "Users of four apps (thousands)", F.P["yesil"], boy=36); s.append(F.rect(30, 110, W - 60, H - 130, "#FFFFFF", rx=16, sw=2))
+    for v in range(0, 61, 10):
+        b = y1 - (y1 - y0) * v / 60; s.append(F.line(x0, b, x1, b, sw=1.5, color=F.P["acik_gri"])); Y(70, b - 20, 80, 40, str(v), boy=30, hiza="sag", dikey="orta")
+    s += [F.line(x0, y0, x0, y1, sw=3), F.line(x0, y1, x1, y1, sw=3)]
+    X = [x0 + 60 + i * 230 for i in range(5)]
+    for a, t in zip(X, ["Jan", "Mar", "May", "Jul", "Sep"]): Y(a - 80, y1 + 14, 160, 50, t, boy=32, kalin=True, hiza="orta")
+    for ad, ds, rk, kes in [("StudyGo", [3, 21, 55, 27, 6], "#2F6DB5", ""), ("ChatBox", [16, 14, 20, 39, 58], "#E07B1F", "26 12"), ("PhotoFun", [60, 52, 30, 17, 10], "#3E8E41", "6 12"), ("RunMate", [45, 44, 45, 45, 44], "#7A4FB0", "30 10 6 10")]:
+        p = [(a, y1 - (y1 - y0) * d / 60) for a, d in zip(X, ds)]
+        s.append('<polyline points="%s" fill="none" stroke="%s" stroke-width="7" stroke-dasharray="%s"/>' % (" ".join(f"{a},{b:.1f}" for a, b in p), rk, kes or "none")); s += [F.circle(a, b, 11, rk, sw=2.5) for a, b in p]
+        Y(p[-1][0] + 60, p[-1][1] - 25, 250, 50, ad, boy=34, kalin=True, dikey="orta", renk=F._rgb(rk))
+    return F.ciz(yol, H, s, Y)
+T[4].update(kok="On Thursday after school, Defne phones Ali because he didn't do his homework again, and they talk about it in the pictures.\n\n**What is the phone conversation mainly about?**")
+T[5].update(kok="A radio reporter shares the results of a survey with the graph on the station's website:\n\"We asked teenagers what they do online. Videos are the most popular answer. Games and chatting come next, and only a few teenagers use the Internet for reading news.\"\n\n**What is the report mainly about?**",
+  celdiriciler={"B": "En yüksek sütunu ana konu yapar; yüzdeyi süre sanır.", "C": "Son ayrıntıyı konu sanır; nedenden söz edilmiyor.", "D": "'Videos' ve 'most popular' sözlerini birleştirir; video türü geçmiyor."}, uyaran="grafik", gorsel_islev="Etkinliklerin oranı yalnız grafiktedir.",
+  g=lambda y: K8.cubuk(y, "What do teenagers do online? (%)", ["watch videos", "play games", "chat", "read news"], [45, 25, 20, 10], 50, 10, y_adi="Teenagers (%)", H=850))
+T[12].update(**sec("C", "What did you learn to do on the Internet?", [
+    ("What kind of videos do you watch online?", "Yalnız Can'ın yanıtındaki 'video' sözcüğüne dayanır."),
+    ("What did you teach other people online?", "Becerileri bulur, gençlerin öğreten değil öğrenen olduğunu atlar."),
+    ("Who helped you when you were online?", "'Grandma' sözcüğünü yardım eden kişi sanır.")]))
+T[16].update(kok="While Zeynep is walking in the park, she calls Can, who is in his room at home. They talk about his evenings.\n\n**What are Zeynep and Can mainly talking about?**")
+T[18].update(g=_cizgiler)
+T[20].update(kok="On project day, Ece works in the school computer lab for six hours. Then she comes back to the classroom and talks to her friend Yusuf.\n\n**Which topic does Ece mainly talk about to Yusuf?**", uyaran="resim", gorsel_islev="Ece'nin sözleri yalnız konuşma balonundadır.",
+  g=lambda y: K8.sahne(y, "ap_sinif", kisiler=[("ece", "on_uzgun", 0.25, 0.97, 0.55), ("yusuf", "on_duz", 0.75, 0.97, 0.55)], balonlar=[(0.04, 0.04, 0.92, 0.22, 0.27, 0.42, "Ece: After six hours in front of the screen, I get headaches, my eyes hurt and I can't sleep well. I need to take more breaks!")]))

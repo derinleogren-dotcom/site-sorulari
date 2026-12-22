@@ -22,6 +22,23 @@ def oyy(kg, ba, neden, kok, *p, g=None, gi=None, uy="metin", **k):
     elif g != "kal": d["g"] = lambda yol: svgyaz(yol, g())
     return d
 K = " Bu anlamdaki farklı ifadeler de doğru kabul edilir."
+def simge13():
+    """O13: solda dört simge (terazi, kuyu, ağaçlar, çatlak bina), sağda kavramlar"""
+    k = C.KOYU; o = ""
+    for i, s in enumerate(["Kavmin helak edilmesi", "Eyke halkının yurdu", "Ölçü ve tartıda hile", "?"]):
+        y = 8 + i * 74
+        o += f'<rect x="22" y="{y}" width="150" height="66" rx="6" fill="#fff8e6" stroke="#c9b06a" stroke-width="1.4"/>'
+        o += C.kutu(248, y, 164, 66, s, 22 if s == "?" else 12.5, C.KIRA if s == "?" else C.ACIK, C.KIR if s == "?" else C.ANA, True, C.KIR if s == "?" else k)
+        o += f'<circle cx="182" cy="{y + 33}" r="3.5" fill="{k}"/><circle cx="238" cy="{y + 33}" r="3.5" fill="{k}"/><rect x="8" y="{y + 4}" width="26" height="22" rx="4" fill="#fff" stroke="{k}"/>' + C.t(21, y + 20, str(i + 1), 12.5, b=True, c=k)
+    # 1 terazi
+    o += f'<path d="M97 18V64M82 66H112M66 26H128" stroke="{k}" stroke-width="3.5" fill="none"/>' + "".join(f'<path d="M{x} 26L{x - 13} 48M{x} 26L{x + 13} 48" stroke="#6b7a82" stroke-width="1.3"/><path d="M{x - 16} 48h32a16 9 0 0 1 -32 0z" fill="#9fc6d4" stroke="{k}"/>' for x in (66, 128))
+    # 2 kuyu
+    o += '<path d="M76 94V126M118 94V126" stroke="#6b4420" stroke-width="4"/><path d="M68 97L97 86L126 97z" fill="#b4442f" stroke="#6b2a1d"/><path d="M74 104H120" stroke="#6b4420" stroke-width="3"/><path d="M97 104V114" stroke="#55534a" stroke-width="1.5"/><path d="M91 113h12l-2 10h-8z" fill="#8fa5ad" stroke="#44525a"/><rect x="68" y="125" width="58" height="19" fill="#b9b3a4" stroke="#55534a"/><path d="M68 134H126M82 125V134M97 134V144M112 125V134" stroke="#55534a"/>'
+    # 3 ağaçlar
+    o += "".join(f'<rect x="{x - 3}" y="{y}" width="6" height="{214 - y}" fill="#8a5a33" stroke="#5b3a1e" stroke-width=".8"/><circle cx="{x}" cy="{y - 9}" r="{r}" fill="{f}" stroke="#234d20"/>' for x, y, r, f in ((58, 194, 15, "#5c9a4a"), (138, 194, 15, "#5c9a4a"), (78, 190, 17, "#3f7f3a"), (118, 190, 17, "#3f7f3a"), (98, 187, 18, "#5c9a4a"))) + '<path d="M44 214H152" stroke="#6b8f3f" stroke-width="3"/>'
+    # 4 çatlak bina: tek, kalın ve koyu çatlak
+    o += '<g><path d="M72 238H122V290H72z" fill="#e9dcc0" stroke="#4d3118" stroke-width="2"/>' + "".join(f'<rect x="{x}" y="{y}" width="9" height="9" fill="#7d94a0" stroke="#4d3118"/>' for x in (77, 108) for y in (244, 259, 274)) + '<path d="M95 237L101 237L98 250L106 259L95 270L103 280L96 291L91 291L96 280L88 270L98 259L90 250z" fill="#1d1208"/><path d="M98 259L112 256M95 270L82 272" stroke="#1d1208" stroke-width="2.2"/><path d="M58 291l7 -8 9 8zM118 291l9 -10 9 10zM134 291l5 -5 6 5z" fill="#b7a688" stroke="#4d3118"/><path d="M50 291H148" stroke="#4d3118" stroke-width="2"/></g>'
+    return C.svg(420, 304, o)
 BT = [8, 27, 42, 44]
 BO = [10, 12]
 T = {
@@ -151,12 +168,14 @@ T = {
     ("Kayalara oyulmuş ev", "Semûd kavminin evleriyle karıştırır; görüntüde kaya ya da ev yok."),
     ("Rüzgârlı kum tepesi", "Ad kavminin yurduyla karıştırır; görüntüde kumluk bir alan yok."),
     ("Kervanların pazar yeri", "Medyen'in ticaretini düşünür; görüntüde pazar değil ağaçlar var.")]),
-  istem="A dense green oasis forest in a desert region, seen from slightly above: tall trees growing close together, their crowns touching, a narrow sandy path entering between the trunks, a small spring with clear water at the edge of the forest. Bare brown rocky hills far in the background. Bright daylight. Do not show people, animals, houses, ruins or any writing."),
-29: ok_(None, "Ticaret güvene dayanır; hile ortaya çıktıkça alıcılar o yerden uzaklaşır.", "Resimde Medyen'e uğrayan yüklü kervan var. Şehir bu kervanlarla geçiniyor, halk ise tartıda hile yapıyor.", "Uzun vadede güven sarsılır, ticaret zarar görür.",
+  istem="A dense green oasis forest in a desert region, seen from slightly above: tall trees growing close together, their crowns touching, every trunk clearly rooted in the ground with no gap under it, a narrow sandy path entering between the trunks, a small spring with clear water at the edge of the forest. Bare brown rocky hills far in the background. Bright daylight. Do not show people, animals, houses, ruins or any writing."),
+29: ok_(None, "Ticaret güvene dayanır; hile ortaya çıktıkça alıcılar o yerden uzaklaşır.", "Medyen, kervanların uğradığı bir ticaret şehridir. Şehir bu alışverişle geçiniyor, halk ise tartıda hile yapıyor.", "Uzun vadede güven sarsılır, ticaret zarar görür.",
+  kok="Medyen, kervan yollarının kavşağında bulunan bir ticaret şehriydi. Medyen halkı, buradan geçen kervanlarla alışveriş yaparken ölçü ve tartıda hile yapıyordu.\n\n**Bu davranışın uzun vadede Medyen'in ticaretine en olası etkisi aşağıdakilerden hangisidir?**", gorsel=None, uyaran="metin", gorsel_islev=None,
   **sec("B", "Tüccarların güveni sarsılır, şehrin ticareti zarar görür.", [
     ("Az mala çok para alındığı için şehir kalıcı olarak zenginleşir.", "Kısa süreli kazancı kalıcı sayar; aldatılan tüccarın yeniden gelmeyeceğini düşünmez."),
     ("Kervanlar Medyen'e mecbur olduğundan ticaret aynı biçimde sürer.", "Yolun değişmeyeceğini varsayar; tüccarlar başka yerlerden alışveriş yapabilir."),
-    ("Öteki şehirler de hile yapmaya başlar, Medyen öne geçer.", "Hilenin yayılmasını Medyen'in yararı sanır; resim ve metin bunu desteklemez.")])),
+    ("Öteki şehirler de hile yapmaya başlar, Medyen öne geçer.", "Hilenin yayılmasını Medyen'in yararı sanır; metin bunu desteklemez.")]),
+  istem="A trade caravan of six loaded camels walking in a line along a sandy desert road towards a small ancient town of low flat-roofed mud-brick houses with a simple wall and an open gate. Next to the gate a market corner with sacks of grain, clay jars and a simple hand-held balance scale resting on a wooden table. Bare brown hills behind, bright daylight. Do not show people, ox carts, wagons, domes, minarets, decorated stone portals, flags or any writing."),
 30: ok_({"A": "Kitap verilen bir peygamber olmasına bakar; Hz. Davud'a Zebur verilmiştir.", "B": "Mısır'da yaşamasına bakar; Hz. Yusuf Firavun'a karşı gönderilip Medyen'e sığınmamıştır.", "D": "İsrailoğullarına gönderilmesine bakar; Hz. İsa'ya verilen kitap İncil'dir."},
   "Hz. Musa Firavun'a ve İsrailoğullarına gönderilmiş, kendisine Tevrat verilmiştir.", "Kartta Firavun, Medyen'e sığınma, kuyu başındaki yardım ve Tevrat bilgileri var.", "Tanıtılan peygamber Hz. Musa'dır."),
 31: ye("KG1", "üç kavmin sonu", "13 ve 42 ile aynı helak nedeni; şıkları bariz",
@@ -171,6 +190,7 @@ T = {
   lambda: Z.tablo(["Topluluk", "Uyarıya tepkisi", "Sonu"], [["Nuh kavmi", "Alay edip reddetti.", "Tufan"], ["Firavun ve ordusu", "Büyüklenip reddetti.", "Denizde boğulma"], ["Medyen halkı", "İnkâr ve hilede direndi.", "?"]], baslik="Uyarılan topluluklar", sol_w=170),
   "Toplulukların tepkileri ve sonları yalnız tablodadır.", "tablo"),
 32: ok_(None, "Hile ortaya çıkınca güven kaybolur; bu, hile yapanın kazancını da azaltır.", "Müşteri sayısı martta 130 iken hile duyulunca nisanda 60'a, mayısta 45'e düşmüş.", "Hile, yapan kişiye de zarar vermiştir.",
+  g=lambda y: svgyaz(y, C.cizgi(["Ocak", "Şubat", "Mart", "Nisan", "Mayıs"], {"m": [120, 125, 130, 60, 45]}, "Günlük ortalama müşteri sayısı", ymax=150, adim=30, H=250)),
   **sec("D", "Ölçü ve tartıda hile, güveni yok ederek hile yapana da zarar verir.", [
     ("Ölçü ve tartıda hile müşteriyi etkiler, satıcının kazancı değişmez.", "Yalnız müşterinin zararını düşünür; satıcı günde 85 müşteri kaybetmiştir."),
     ("Hile bir süre sonra unutulur, müşteriler eski satıcısına geri döner.", "Düşüşün geçici olduğunu varsayar; mayısta sayı daha da azalmıştır."),
@@ -324,7 +344,7 @@ O = {
   ("Elçin'in, Hz. Şuayb'ın güzel konuşma özelliğini örnek alarak arkadaşına söyleyebileceği iki üç cümle yazınız.", "Barınak için uğraşman çok güzel. Ama insanlar taze sıkılmış sanıp alıyor; “hazır limonata” yazarsak hem dürüst oluruz hem yine satarız. Kırıcı olmayan ve gerekçe içeren her konuşma kabul edilir.", 5, (3, "Nazik ama gerekçesiz bir uyarı 3 puan; suçlayan ya da korkutan bir konuşma 1 puan alır.")),
   ("Arkadaşı onu dinlemezse Elçin'in ayete göre nasıl davranması gerektiğini açıklayınız.", "Kendi üzerine düşeni yapmayı sürdürür: yanlış satışa katılmaz, gerekirse öğretmenine danışır; sonucu Allah'a bırakır, ümidini yitirmez." + K, 3, (1, "\"Vazgeçmemeli\" yazıp ne yapacağını belirtmeyen cevap 1 puan alır.")), uy="metin"),
 13: oy(("Simgeleri sağdaki kavramlarla eşleştiriniz; kavramı verilmeyen simge için boş kutuya uygun bir kavram yazınız.", "1 – Ölçü ve tartıda hile. 3 – Eyke halkının yurdu. 4 – Kavmin helak edilmesi. 2 (kuyu) – Hz. Musa'nın Medyen'de kuyu başında yardım etmesi (her biri 2 puan).", 8, (6, "Doğru yazılan her eşleştirme 2 puandır; üç simgeyi doğru eşleştirip kuyuyu boş bırakan cevap 6 puan alır.")),
-  ("Çatlak bina simgesinin anlattığı olaydan çıkarılabilecek bir dersi gerekçesiyle yazınız.", "Haksızlıkta ve inkârda ısrar eden toplumlar ayakta kalamaz; Medyen halkı uyarıları dinlemediği için helak olmuştur." + K, 4, (2, "\"Hile yapmamalıyız\" gibi bir ders yazıp olayla ilişkilendirmeyen cevap 2 puan alır."))),
+  ("Çatlak bina simgesinin anlattığı olaydan çıkarılabilecek bir dersi gerekçesiyle yazınız.", "Haksızlıkta ve inkârda ısrar eden toplumlar ayakta kalamaz; Medyen halkı uyarıları dinlemediği için helak olmuştur." + K, 4, (2, "\"Hile yapmamalıyız\" gibi bir ders yazıp olayla ilişkilendirmeyen cevap 2 puan alır.")), g=lambda yol: svgyaz(yol, simge13())),
 14: oyy("KG11", "internette bal satışı", "test 41 ile aynı dürüst ve hileli çarşı karşılaştırması",
   "Bir müşteri, internet mağazasından 600 TL'ye bal aldı. Kavanozu boşaltıp tarttığında kavanozun 300 gram geldiğini gördü. Şikâyet edince satıcı, “İlanın altında yazıyordu.” dedi.",
   ("Müşterinin kaç gram bal aldığını ve ilana göre kaç gram bal bekleyeceğini yazınız.", "Aldığı bal: 1000 − 300 = 700 g. Beklediği bal: 1 kg, yani 1000 g (her biri 2 puan).", 4, (2, "Yalnız beklenen miktarı ya da yalnız alınan miktarı doğru yazan cevap 2 puan alır.")),

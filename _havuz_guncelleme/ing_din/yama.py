@@ -55,7 +55,8 @@ def sec(harf, dogru, celd):
 
 def kitler(hat):
     """Yama dosyasının ad alanına çizim kitini koyar."""
-    ns = {"sec": sec}
+    sys.path.insert(0, B); import sahne
+    ns = {"sec": sec, "S": sahne.S, "balon": sahne.balon, "etiket": sahne.etiket, "saat": sahne.saat}
     if hat[0] == "d":
         sys.path[:0] = ["/mnt/project-files/ortaokul_din/havuz/_betikler", "/mnt/project-files/ortaokul_din/havuz/_betikler/q"]
         import cizer, ayet
@@ -70,6 +71,13 @@ def kitler(hat):
                 fn = getattr(kart8, ad)
                 return lambda yol, *a, **k: fn(os.path.dirname(yol), os.path.basename(yol), *a, **k)
         ns["K8"] = Kart()
+        asil = getattr(kart8.avatar, "asil", kart8.avatar)
+        def portre(ad, cx, cy, d, zemin=None):              # kart8.avatar çocukların başını gözden kesiyor
+            if ad is None or ad.startswith("ikon:"): return asil(ad, cx, cy, d, zemin)
+            c = f"por_{ad}_{int(cx)}_{int(cy)}"
+            return (f2kit.circle(cx, cy, d / 2, zemin or f2kit.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+                    + f2kit.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + f2kit.circle(cx, cy, d / 2, "none", sw=2.5))
+        portre.asil = asil; kart8.avatar = portre
     return ns
 
 

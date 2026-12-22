@@ -125,3 +125,12 @@ O = {
   ("Kerem is an outdoor person. Write the sentence that he says about the two plans. Use \"prefer\".", "I prefer camping to playing computer games.", 3, (2, "Doğru planı seçip \"prefer … to …\" yapısını kuramayan cevap 2 puan alır.")),
   ("Kerem's friend Can hates insects and gets cold easily. Decide which plan is better for Can and give TWO reasons.", "Picture II is better, because there are no insects at home and it's warm.", 4, (2, "Doğru planı yazıp yalnız bir neden veren cevap 2 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre

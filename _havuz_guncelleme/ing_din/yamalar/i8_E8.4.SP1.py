@@ -101,3 +101,7 @@ O = {
   ("Write a short phone conversation between Elif and Can (FOUR lines). They make a new decision.", "Elif: Can, the park is closed today! / Can: Oh no! What shall we do? / Elif: I know! We'll go to the library. / Can: Good idea. I'll meet you there at three.", 5, (3, "Sorunu bildiren ama yeni karar içermeyen ya da yalnız iki uygun satır yazan cevap 3 puan alır.")),
   ("Copy ONE decision from your conversation. Explain how the notice changed the first plan.", "\"We'll go to the library.\" They wanted to meet at the park, but the notice says it is closed today.", 3, (1, "Kararı yazıp duyurunun etkisini açıklamayan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[1].update(kok="After school, Defne phones Ali from her bedroom. She forgot her maths book at school, and they have homework. Ali's answer is missing in the pictures.\n\n**Which sentence completes the phone call in the pictures?**")
+T[13].update(kok=T[13]["kok"].replace("Our team needs", "Our basketball team needs"))

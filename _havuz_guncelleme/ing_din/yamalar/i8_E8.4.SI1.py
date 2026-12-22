@@ -94,3 +94,22 @@ O = {
   ("Write what Kerem says to Elif. Give a reason and offer another time.", "Sorry Elif, I'm in the library, so I can't talk now. Can I call you back at five?", 4, (2, "Gerekçe ile yeni zaman önerisinden yalnız birini yazan cevap 2 puan alır.")),
   ("Write Elif's answer.", "Sure, no problem. Talk to you later.", 2, (1, "\"OK\" gibi tek sözcükle yetinen cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+def _konusan(ad, poz="on_duz", ikon=None):   # telefon görüşmesi paneli: göğüsten yukarı kişi, köşede telefon simgesi
+    kd = poz == "yan_telefon"
+    return lambda x, y, w, h: (F.K.kisi(ad, poz, x + w / 2, y + h * (1.85 if kd else 2.25), h * (1.75 if kd else 2.15), ayna=False)
+        + ("" if kd else F.nesne_ikon("akilli_telefon", x + 75, y + 75, 80, "#FFFFFF")) + (F.K.ikon(ikon)(x + w - 110, y + h - 90, 140) if ikon else ""))
+T[2].update(gorsel_islev="Sekreterin yanıtı yalnız görüşmenin ikinci resmindedir.", uyaran="resim",
+  g=lambda y: F.paneller(y, [_konusan("defne", "yan_telefon"), _konusan("ogrt_k")], sutun=2, alt_yazilar=["Defne: ______________________", "Secretary: Sure, go ahead. I'm writing it down."], H=470, boy=38))
+T[14].update(veri="Yanıt: 'I'm studying for the maths exam.' (şu an yapılan iş).", gorsel_islev="Defne'nin yanıtı yalnız görüşmenin ikinci resmindedir.", uyaran="resim",
+  g=lambda y: F.paneller(y, [_konusan("ali", "yan_telefon"), _konusan("defne", "yan_telefon", "kitap_yigini")], sutun=2, alt_yazilar=["Ali: ______________________", "Defne: I'm studying for the maths exam."], H=470, boy=38))
+T[15].update(kok="Emre's class made a pie chart of why they make phone calls. His teacher calls him and asks: \"Why do most students in your class make phone calls?\"\n\n**Which answer is correct according to the chart?**",
+  veri="Arkadaş %55, ödev %30, aile %15; yarıdan çoğu arkadaşıyla konuşuyor.", celdiriciler={"A": "İkinci büyük dilimi (%30) en büyük sanır.", "C": "En küçük dilimin (%15) rengini yanlış okur.", "D": "Yarıya yakın dilimi bulur, onu ödev rengiyle eşler."},
+  gorsel_islev="Arama nedenlerinin oranı yalnız daire grafiğindedir.", uyaran="grafik",
+  g=lambda y: K8.pasta(y, "Why do we make phone calls? · Emre's class", ["to chat with friends", "to ask about homework", "to talk to family"], [55, 30, 15]))
+T[16].update(gorsel_islev="Zeynep'in sorusu yalnız görüşmenin ilk resmindedir.", uyaran="resim",
+  g=lambda y: F.paneller(y, [_konusan("zeynep", "yan_telefon"), _konusan("ogrt_k", ikon="kitap_yigini")], sutun=2, alt_yazilar=["Zeynep: Hello. Do you have the book 'The Little Prince'?", "Librarian: ______________________"], H=470, boy=38))
+T[19].update(kok="Kerem has a piano lesson at ten tomorrow morning, but Yusuf calls him with an invitation: \"Can you come to my house at ten tomorrow morning? We can play computer games.\"\n\n**Which is the best answer for Kerem?**",
+  veri="Kerem'in yarın saat onda piyano dersi var; Yusuf da yarın saat on için çağırıyor.",
+  **sec("A", "I'd love to, but I have a piano lesson then. How about Sunday afternoon?", [("I'd love to. I have a piano lesson then, but I can come at ten.", "Dersin de saat onda olduğunu ve iki işin çakıştığını hesaba katmaz."), ("I'm sorry, but I don't like computer games. How about Sunday afternoon?", "Reddetme kalıbını bulur, gerçek gerekçe yerine başka bir neden yazar."), ("I'm sorry, but you have a piano lesson then. How about Sunday afternoon?", "Dersi olan kişinin Yusuf olduğunu söyler, kişileri karıştırır.")]))

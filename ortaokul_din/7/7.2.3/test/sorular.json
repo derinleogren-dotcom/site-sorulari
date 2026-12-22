@@ -521,7 +521,7 @@
    "kok_tipi": "olumlu",
    "kalip": "grafikli · hesaplamalı",
    "mantik": "K4",
-   "kok": "Yüzyıllar önce hac yolunda yürüyen bir kervan, bir günde en çok 40 km yol alabiliyordu. Kervanın her gece bir handa kalabilmesi istenmektedir. Yolun bir bölümü ve hanlar arasındaki uzaklıklar çizimde gösterilmiştir.\n\n**Yeni bir han yaptırmak isteyen hayırsever, bunu yolun hangi bölümüne yaptırmalıdır?**",
+   "kok": "Yüzyıllar önce hac yolunda yürüyen bir kervan, bir günde en çok 40 km yol alabiliyordu. Yolun bir bölümü ve hanlar arasındaki uzaklıklar çizimde gösterilmiştir.\n\n**Hacılara hizmet için yeni bir han yaptıracak hayırsever, hanların yapılış amacını düşünürse yolun hangi bölümünü seçmelidir?**",
    "secenekler": [
     "Şehir ile I. han arasına",
     "I. han ile II. han arasına",
@@ -529,7 +529,7 @@
     "III. han ile IV. han arasına"
    ],
    "cevap": "B",
-   "ilke": "Hacı ve tüccarların geceleri güvende olması için hanlar bir günlük yol aralığıyla yapılırdı; 40 km'den uzun bölümde han gerekir.",
+   "ilke": "Hanlar hacı ve tüccarların geceyi güvenle geçirmesi içindir; bu yüzden aralarındaki yol bir günde alınabilmelidir, 40 km'den uzun bölümde han gerekir.",
    "veri": "Aralıklar 35, 50, 38 ve 30 km; yalnız 50 km bir günde aşılamaz.",
    "sonuc": "Yeni han, I. ve II. han arasına yapılmalıdır.",
    "celdiriciler": {
@@ -1443,41 +1443,44 @@
    "id": "DKAB.7.2.3-036",
    "ogrenme_ciktisi": "7.2.3 Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
    "beceri": "kurban derisi bağışı",
-   "zorluk": "zor",
-   "uyaran": "grafik",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli · hesaplamalı · burs",
    "mantik": "K4",
-   "kok": "Bir hayır kurumu, her kurban derisinden elde ettiği 250 TL'yi öğrencilere burs olarak vermektedir. Kurumun faaliyet raporunun bir bölümü tabloda verilmiştir.\n\n**Tabloya göre 2025 yılında verilen burs miktarı, 2024 yılına göre kaç TL fazladır?**",
+   "kok": "Bir hayır kurumu, bağışlanan her kurban derisinden elde ettiği 250 TL'nin tamamını öğrencilere burs olarak vermektedir. Kurumun faaliyet raporunun bir bölümü tabloda verilmiştir.\n\n**Rapor, kurban derisi bağışlama geleneğinin hangi toplumsal sonucunu gösterir?**",
    "secenekler": [
-    "4.500",
-    "11.250",
-    "33.750",
-    "45.000"
+    "Bağışlar arttıkça kurban kesenlerin masrafı azalmıştır.",
+    "Bağışlar arttıkça eğitim desteği alan öğrenci çoğalmıştır.",
+    "Bağışlar arttıkça bir öğrenciye verilen burs yükselmiştir.",
+    "Bağışlar arttıkça kurumun kendine ayırdığı pay büyümüştür."
    ],
    "cevap": "B",
-   "ilke": "Verilen burs, bağışlanan deri sayısı ile bir deriden elde edilen gelirin çarpımıdır.",
-   "veri": "2025: 180 · 250 = 45.000 TL. Fark: 45.000 − 33.750 = 11.250 TL. (Kısa yol: 45 · 250.)",
-   "sonuc": "Burs 11.250 TL artmıştır.",
+   "ilke": "Kurban derisini hayır kurumuna bağışlamak, bayramın yardımlaşma yönünü kesimden sonra da sürdüren bir gelenektir.",
+   "veri": "Deri 135'ten 180'e, burs alan öğrenci 15'ten 20'ye çıkmış; öğrenci başına burs değişmemiştir: 33.750 ÷ 15 = 45.000 ÷ 20 = 2.250 TL.",
+   "sonuc": "Artan bağış, daha çok öğrencinin desteklenmesini sağlamıştır.",
    "celdiriciler": {
-    "A": "Deri farkını 45 yerine 18 alıp 250 ile çarpar.",
-    "C": "Tabloda hazır verilen 2024 bursunu fark sanır.",
-    "D": "2025'in toplam bursunu bulur, 2024'ü çıkarmaz."
+    "A": "Deri gelirinin bağışlayana döndüğünü sanır; gelir öğrencilere verilmektedir.",
+    "C": "Toplam bursun artmasına bakar; öğrenci başına burs iki yılda da 2.250 TL'dir.",
+    "D": "Kurumun gelirden pay aldığını sanır; 135 · 250 = 33.750 TL'nin tamamı bursa gitmiştir."
    },
    "kaynak": "Program 7.2.3 · Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme — dayanak",
    "surum": 3,
-   "gorsel": "gorseller/36.svg",
+   "gorsel": "gorseller/v3_T36.svg",
    "cizim": {
-    "tur": "kod",
-    "tarif": "Faaliyet raporu: 2024 135 deri 33.750 TL; 2025 180 deri, burs soru işaretli",
-    "kodlar": [],
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Deri, burs ve öğrenci sayıları yalnız tablodadır.",
     "durum": "cizildi"
    },
    "havuz_no": 36,
    "havuz": "ana",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "deri bağışı raporu",
+   "gorsel_islev": "Deri, burs ve öğrenci sayıları yalnız tablodadır."
   },
   {
    "no": 37,
@@ -1766,7 +1769,7 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · akış · sıralama",
    "mantik": "K7",
-   "kok": "Aydın ailesi bayram ziyaretlerine en yaşlı akrabadan başlamak istemektedir. Yaşlı olan o saatte evde değilse ziyareti daha sonraya kalmakta, o saatte evde olanların en yaşlısına gidilmektedir. İlk ziyaret 10.00'dadır ve her ziyaret yolla birlikte bir saat sürmektedir.\n\n**Ailenin ziyaret sırası aşağıdakilerden hangisidir?**",
+   "kok": "Aydın ailesi bayramın ilk günü saat 10.00, 11.00 ve 12.00'de birer akrabasını ziyaret edecektir. Aile, her saat için o sırada evde olanlar arasından bayramlaşma geleneğimizin öncelik verdiği kişiyi seçecektir.\n\n**Ailenin ziyaret sırası aşağıdakilerden hangisidir?**",
    "secenekler": [
     "Babaanne – dayı – hala",
     "Dayı – hala – babaanne",
@@ -1774,11 +1777,11 @@
     "Hala – dayı – babaanne"
    ],
    "cevap": "B",
-   "ilke": "Bayramda önce büyükleri ziyaret etmek gelenektir; burada yaş sırası, evde bulunma saatleriyle birlikte uygulanır.",
+   "ilke": "Bayramda ziyarete en büyükten başlamak gelenektir; burada yaş sırası, evde bulunma saatleriyle birlikte uygulanır.",
    "veri": "10.00: babaanne yok, dayı (71) var. 11.00: dayı ziyaret edildi, babaanne yok, hala (64) var. 12.00: babaanne evde.",
    "sonuc": "Sıra dayı, hala, babaannedir.",
    "celdiriciler": {
-    "A": "Yalnız yaş sırasını uygular, babaannenin 12.00'den önce evde olmadığını atlar.",
+    "A": "Yalnız yaş sırasını uygular, babaannenin 10.00'da evde olmadığını atlar.",
     "C": "İlk ziyareti doğru bulur, 11.00'de babaannenin henüz dönmediğini hesaplamaz.",
     "D": "Bütün gün evde olanı öne alır, dayının haladan yaşlı olduğunu görmez."
    },
@@ -1847,21 +1850,21 @@
    "kok_tipi": "olumsuz",
    "kalip": "bilgi · olumsuz",
    "mantik": "Tip3k",
-   "kok": "Hacdan dönen Fatma Hanım, kendisini ziyarete gelecek 14 komşusuna birer hediye poşeti hazırlayacaktır. Her poşete 1 şişe zemzem, 1 tespih ve 5 hurma koymak istemektedir. Elindeki hediyeleri bir kâğıda yazmıştır.\n\n**Fatma Hanım'ın bütün poşetleri tamamlaması için hangi hediyeden kaç tane daha gerekir?**",
+   "kok": "Hacdan dönen Fatma Hanım, kendisini ziyarete gelecek 14 komşusuna birer hediye poşeti hazırlayacaktır. Her poşete 1 şişe zemzem, 1 tespih ve 5 hurma koymak istemektedir. Elindeki hediyeleri bir kâğıda yazmıştır.\n\n**Fatma Hanım'ın tamamlaması gereken hediye ve bu geleneğin amacı hangi seçenekte doğru verilmiştir?**",
    "secenekler": [
-    "2 tespih",
-    "4 hurma",
-    "6 zemzem",
-    "10 hurma"
+    "2 tespih; hac yolculuğunun masrafını karşılamak",
+    "10 hurma; komşuların hac görevini yerine getirmek",
+    "4 hurma; hac sevincini komşularla paylaşmak",
+    "10 hurma; hac sevincini komşularla paylaşmak"
    ],
    "cevap": "D",
-   "ilke": "Hacı hediyelerini komşularla paylaşmak yaygın bir gelenektir; herkese eşit poşet için her hediyenin gereken sayısı bulunur.",
-   "veri": "Gereken: 14 zemzem, 14 tespih, 14 · 5 = 70 hurma. Eldeki: 20, 16, 60.",
-   "sonuc": "Yalnız hurma eksiktir: 70 − 60 = 10.",
+   "ilke": "Hacıların yakınlarına zemzem, hurma ve tespih ikram etmesi, hac sevincini paylaşma geleneğidir; hediye hac ibadetinin yerine geçmez.",
+   "veri": "Gereken: 14 zemzem, 14 tespih, 14 · 5 = 70 hurma. Eldeki: 20, 16, 60. Yalnız hurma eksiktir: 70 − 60 = 10.",
+   "sonuc": "10 hurma eksiktir; amaç hac sevincini komşularla paylaşmaktır.",
    "celdiriciler": {
-    "A": "Tespih sayısını 16 yerine gerekenden eksik sanır; 16 tespih 14 poşete yeter.",
-    "B": "60'ı 14'e böler, bölüm olan 4'ü eksik hurma sayısı sanır.",
-    "C": "20 ile 14 arasındaki fazlalığı eksik gibi yorumlar."
+    "A": "16 tespihin 14 poşete yettiğini görmez, hediyeyi satılan bir eşya sanır.",
+    "B": "Eksiği doğru bulur; hediye almanın hacca gitmenin yerini tuttuğunu sanır.",
+    "C": "Amacı doğru bilir; 60'ı 14'e bölüp çıkan 4'ü eksik hurma sayısı sanır."
    },
    "kaynak": "Program 7.2.3 · Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme — dayanak",
    "surum": 3,
@@ -1925,21 +1928,21 @@
    "kok_tipi": "olumlu",
    "kalip": "grafikli · yüzde",
    "mantik": "K4",
-   "kok": "Okul gazetesi için anket yapan Defne, 40 öğrenciye “En sevdiğin bayram geleneği hangisidir?” diye sormuş ve yanıtları bir grafikte göstermiştir.\n\n**Grafiğe göre öğrencilerin yüzde kaçı büyükleri ziyaret etmeyi seçmiştir?**",
+   "kok": "Okul gazetesi için anket yapan Defne, 40 öğrenciye “En sevdiğin bayram geleneği hangisidir?” diye sormuş ve yanıtları bir grafikte göstermiştir. Haberinde, vefat etmiş yakınların anıldığı geleneğe ayrı bir bölüm ayıracaktır.\n\n**Defne'nin ayrı bölüm ayıracağı geleneği öğrencilerin yüzde kaçı seçmiştir?**",
    "secenekler": [
-    "18",
-    "45",
-    "55",
-    "72"
+    "10",
+    "20",
+    "25",
+    "45"
    ],
    "cevap": "B",
-   "ilke": "Yüzde, bir bölümün bütüne oranının 100 ile çarpılmasıyla bulunur.",
-   "veri": "Büyükleri ziyaret 18 öğrenci, toplam 40 öğrenci: 18 ÷ 40 = 0,45.",
-   "sonuc": "Öğrencilerin %45'i büyükleri ziyareti seçmiştir.",
+   "ilke": "Kabir ziyareti, bayramda vefat etmiş yakınları anma ve onlara dua etme geleneğidir; yüzde, bölümün bütüne oranının 100 katıdır.",
+   "veri": "Kabir ziyaretini 8 öğrenci seçmiştir, toplam 40 öğrenci vardır: 8 ÷ 40 = 0,20.",
+   "sonuc": "Bu geleneği öğrencilerin %20'si seçmiştir.",
    "celdiriciler": {
-    "A": "Grafikteki öğrenci sayısını yüzde olarak yazar, 40'a bölmez.",
-    "C": "Büyükleri ziyareti seçmeyenlerin yüzdesini bulur: 22 ÷ 40.",
-    "D": "18'i 40 yerine 25'e böler, toplam öğrenci sayısını kullanmaz."
+    "A": "Küslerin barışmasını seçer (4 ÷ 40); bu gelenek yaşayanların arasını düzeltir.",
+    "C": "Şeker ikramını seçer (10 ÷ 40); bu gelenek gelen misafirler içindir.",
+    "D": "Büyükleri ziyareti seçer (18 ÷ 40); bu ziyaret hayattaki büyüklere yapılır."
    },
    "kaynak": "Program 7.2.3 · Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme — dayanak",
    "surum": 3,
@@ -1966,7 +1969,7 @@
    "kok_tipi": "öncüllü",
    "kalip": "görselli · öncüllü · gelenek-hüküm",
    "mantik": "K1",
-   "kok": "Bir ilin kültür müdürlüğü, eski hac yolu üzerindeki üç yapının bilgilerini tabloya yazmıştır.\nI. Yapıların hepsi yolculara hizmet etmek için yapılmıştır.\nII. Yapıların hepsi bugün de ilk yapılış amacıyla kullanılmaktadır.\nIII. Hac yolculuğu, farklı yüzyıllarda yapılan eserlere konu olmuştur.\n\n**Tabloya göre ifadelerin hangileri doğrudur?**",
+   "kok": "Bir ilin kültür müdürlüğü, eski hac yolu üzerindeki üç yapının bilgilerini tabloya yazmıştır.\nI. Yapıların hepsi yolculara hizmet etmek için yapılmıştır.\nII. Yapıların hepsi bugün de ilk yapılış amacıyla kullanılmaktadır.\nIII. Hac yolculuğu, farklı yüzyıllarda yeni yapıların inşa edilmesine vesile olmuştur.\n\n**Tabloya göre ifadelerin hangileri doğrudur?**",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -2004,7 +2007,7 @@
    "ogrenme_ciktisi": "7.2.3 Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
    "beceri": "hac ve edebiyat",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
@@ -2028,16 +2031,17 @@
    },
    "kaynak": "Program 7.2.3 · Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme — dayanak",
    "surum": 3,
-   "gorsel": "gorseller/50.svg",
+   "gorsel": "gorseller/v3_T50.svg",
    "cizim": {
-    "tur": "kod",
-    "tarif": "1890 tarihli hac yolu mektubu: Şam, Tebük, kervansaraylar, dua",
-    "kodlar": [],
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Mektubun içeriği yalnız belgededir.",
     "durum": "cizildi"
    },
    "havuz_no": 50,
    "havuz": "ana",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_islev": "Mektubun içeriği yalnız belgededir."
   }
  ]
 }

@@ -175,12 +175,12 @@ T = {
   uyaran="tablo", gorsel_islev="Neyin değişip neyin aynı kaldığı yalnız tablodan anlaşılır.",
   g=lambda y: tb(y, "Üç güneş saati (aynı boyda çubuk, 21 Haziran, öğle vakti)", ["Yapıldığı yıl", "Malzeme", "Gölgenin yönü", "Gölgenin boyu"], [["1580", "Taş", "Kuzey", "32 cm"], ["1790", "Pirinç", "Kuzey", "32 cm"], ["2015", "Çelik", "Kuzey", "32 cm"]], [1, 1, 1.1, 1.1])),
 26: dict(karar="yenile", kurgu="KG6", baglam_alani="ağaç kesiti", neden="3, 8 ve 31 ile aynı '?' kutulu kavram şeması",
-  kok="Fırtınada devrilen bir çam, 2024 yılının sonunda kesildi. Orman mühendisi, çamların gövdesinde her yıl bir halka oluştuğunu, bu düzenin bütün çamlarda aynı olduğunu söyleyip kesiti öğrencilere gösterdi.\n\n**Kesitteki halkalara göre ağacın büyümeye başladığı yıl ve bu hesabın dayandığı yasa türü aşağıdakilerin hangisinde verilmiştir?**",
-  **sec("D", "2006 · Biyolojik yasa", [
-    ("2006 · Toplumsal yasa", "Yılı doğru hesaplar, ormanı bir topluluk saydığı için yasa türünü karıştırır."),
-    ("2018 · Biyolojik yasa", "Saydığı 18 halkayı doğrudan 2018 yılı olarak yazar, çıkarma yapmaz."),
+  kok="Fırtınada devrilen bir çam, 2024 yılının sonunda kesildi. Orman mühendisi, çamların gövdesinde her yıl bir halka oluştuğunu, bu düzenin bütün çamlarda aynı olduğunu söyleyip kesiti öğrencilere gösterdi. Kesitte en dıştaki halka 2024 yılına aittir.\n\n**En içteki halkanın oluştuğu yıl ve bu hesabın dayandığı yasa türü aşağıdakilerin hangisinde verilmiştir?**",
+  **sec("D", "2007 · Biyolojik yasa", [
+    ("2007 · Toplumsal yasa", "Yılı doğru hesaplar, ormanı bir topluluk saydığı için yasa türünü karıştırır."),
+    ("2018 · Biyolojik yasa", "Saydığı 18 halkayı doğrudan 2018 yılı olarak yazar, geriye doğru saymaz."),
     ("2018 · Fiziksel yasa", "Halka sayısını yıl sanır, canlının büyümesini de madde değişimi sayar.")]),
-  ilke="Canlıların her yıl aynı düzende büyümesi biyolojik yasadır; düzen değişmediği için geçmiş hesaplanabilir.", veri="Kesitte 18 halka vardır; her halka bir yıldır. 2024 yılının halkası da oluşmuştur: ilk halka 2007'de tamamlanır, ağaç 2006 sonunda büyümeye başlar (2024 − 18 = 2006).", sonuc="Ağaç 2006'da büyümeye başlamıştır; hesap biyolojik yasaya dayanır.",
+  ilke="Canlıların her yıl aynı düzende büyümesi biyolojik yasadır; düzen değişmediği için geçmiş hesaplanabilir.", veri="Kesitte 18 halka vardır. 1. halka (en dıştaki) 2024 ise 18. halka (en içteki) 17 yıl öncesine aittir: 2024 − 17 = 2007.", sonuc="En içteki halka 2007'de oluşmuştur; hesap biyolojik yasaya dayanır.",
   uyaran="şekil", gorsel_islev="Ağacın yaşı yalnız kesitteki halkalar sayılarak bulunur.", g=lambda y: halka(y, 18)),
 31: dict(karar="yenile", kurgu="KG18", baglam_alani="bilim tarihi sergisi", neden="3, 8 ve 26 ile aynı '?' kutulu kavram şeması", gorsel=None, uyaran="metin",
   kok="Bir bilim tarihi sergisini gezen Ali, “İnsanlar keşfetmeden önce de evrendeki yasalar işliyordu.” düşüncesini yer çekimi üzerinden kanıtlamak istiyor.\n\n**Ali'nin düşüncesini en iyi destekleyen sergi bilgisi aşağıdakilerden hangisidir?**",
@@ -240,7 +240,7 @@ T = {
     ("Elmaların fiyatı pazarda artar · İnsan ölçüyü dilediği gibi değiştirir.", "Hasattan sonra olacak bir olayı araya koyar, ölçüyü insanın belirlediğini sanır.")]),
   ilke="Allah canlıları birbirine bağlı bir ölçü ve denge içinde yaratmıştır; zincirin bir halkası bozulunca sonrakiler de etkilenir.", veri="İlaç → arılar azalır → ? → elma hasadı düşer. Arıların azalmasını hasadın düşmesine bağlayan olay tozlaşmanın azalmasıdır.", sonuc="Boş halka tozlaşmanın azalması, varılacak sonuç canlılar arasındaki ölçü ve bağdır.",
   uyaran="şema", gorsel_islev="Boş halkadan önceki ve sonraki olaylar yalnız şemadadır.",
-  g=lambda y: svgyaz(y, C.akis(["Bahçeye yanlış zamanda böcek ilacı sıkılır.", "Arıların sayısı azalır.", "?", "Elma hasadı yarıya düşer."]))),
+  g=lambda y: svgyaz(y, C.akis(["Bahçe çiçekliyken ilaçlanır.", "Arıların sayısı azalır.", "?", "Elma hasadı yarıya düşer."]))),
 }
 O = {
 1: on(kurgu="KG1", parts=[

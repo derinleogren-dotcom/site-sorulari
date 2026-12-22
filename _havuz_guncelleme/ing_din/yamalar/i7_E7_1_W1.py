@@ -10,6 +10,24 @@ def yen(kurgu, alan, neden, kok, s, ilke, veri, sonuc, g=None, uyaran="metin", i
 def onar(a, b, c, harf, **k): return dict(karar="onar", celdiriciler=dict(zip([h for h in "ABCD" if h != harf], (a, b, c))), **k)
 BT = [4, 16, 18]
 BO = []
+def _yildiz(yol):
+    import math
+    svg, Y = [], F.Yazi(); W = F.W
+    F.baslik_bandi(svg, Y, 50, 20, W - 100, 80, "OUR HOBBIES", "#8A4B7D", boy=40)
+    svg.append(F.rect(50, 115, W - 100, 480, "#FFFFFF", rx=16, sw=3))
+    for i, (ad, av) in enumerate([("Defne", "defne"), ("Elif", "elif")]):
+        svg.append(F.avatar(av, 480 + i * 560, 180, 100)); Y(550 + i * 560, 140, 300, 80, ad, boy=40, kalin=True, dikey="orta")
+    for r, (h, a, n) in enumerate([("cooking", "corba_kase", (5, 2)), ("reading", "kitap_acik", (2, 5))]):
+        y = 245 + r * 175; svg.append(F.line(50, y, W - 50, y, sw=2)); svg.append(F.K.ikon(a)(130, y + 88, 110)); Y(205, y + 48, 200, 80, h, boy=38, kalin=True, dikey="orta")
+        for c in range(2):
+            for k in range(5):
+                cx, cy = 470 + c * 560 + k * 88, y + 88
+                pt = " ".join(f"{cx + (38 if j % 2 == 0 else 16) * math.sin(j * math.pi / 5):.1f},{cy - (38 if j % 2 == 0 else 16) * math.cos(j * math.pi / 5):.1f}" for j in range(10))
+                svg.append(f'<polygon points="{pt}" fill="{"#F5B82E" if k < n[c] else "#FFFFFF"}" stroke="#3A3A3A" stroke-width="2.5"/>')
+    for x in (420, 980): svg.append(F.line(x, 115, x, 595, sw=2))
+    F.ciz(yol, 620, svg, Y)
+
+
 T = {
 1: dict(karar="onar", istem="A photo studio with a plain light background and a camera on a tripod in the foreground. Two 13-year-old students stand side by side facing the camera, feet on the same floor line, flat shoes: on the left a boy with straight black hair in a green striped T-shirt who holds a football, on the right a girl with long red hair in a red jacket who holds three books. The girl is clearly taller, by about half a head. Leave an empty white strip under their feet for name labels."),
 2: onar("Dede ile ninenin boylarını ve gözlük bilgisini birlikte ters okur.", "'Both' ile gözlüğü ikisine de verir; dedede gözlük yoktur.", "Boy çizgilerine bakmaz, gözlüğün kimde olduğunu da karıştırır.", "C",
@@ -47,9 +65,11 @@ T = {
     ("They are both calm, but my aunt is taller than my uncle.", "Notu uygular, boy karşılaştırmasını ters yazar.")]),
   "'Both' ortak özelliği, 'but' farklılığı bağlar; anlam değişmemelidir.", "Ortak: calm. Fark: aunt short, uncle tall → uncle is taller.", "Notu uygulayan ve bilgileri koruyan cümle D'dir.",
   lambda y: F.belge(y, "My Aunt and My Uncle", "My aunt is calm. My uncle is calm, too. My aunt is short. My uncle is tall.\n\nTeacher's note: Good ideas, but the sentences are too short! Write ONE sentence. Use \"both\" and \"but\".", boy=42, renk="#C0392B"), "taslak", "Arda'nın cümleleri ve öğretmenin isteği yalnız kâğıttadır."),
-8: onar("Kitabı okuyan ile keki yapan kişiyi ters eşler.", "Aynı mutfakta olmalarını ortak hobi sayar; Elif kitap okuyor.", "Defne'nin mutfakta olmasını hiç okumamak diye yorumlar; Elif zaten okuyor.", "C",
-  secenekler=["I love cooking, but Defne prefers reading.", "Defne and I both love cooking at weekends.", "Defne loves cooking, but I prefer reading.", "Defne and I are both bad at cooking."],
-  sonuc="Farklı ilgileri 'but' ile doğru yazan cümle C'dir."),
+8: onar("Defne'nin sütunu ile Elif'in sütununu ters okur.", "Yalnız Defne'nin beş yıldızına bakar; Elif yemek yapmaya iki yıldız vermiştir.", "Yalnız Elif'in tercihini okur, Defne'yi de aynı sayar.", "C",
+  secenekler=["I love cooking, but Defne prefers reading.", "Defne and I both love cooking at weekends.", "Defne loves cooking, but I prefer reading.", "Defne and I both prefer reading to cooking."],
+  kok="On Saturday, Defne and Elif give stars to their hobbies. Five stars mean \"I love it\", and one star means \"I don't like it\". Later, Elif writes a paragraph about Defne and herself.\n\n**Which sentence is suitable for Elif's paragraph, according to their stars?**",
+  ilke="İki kişinin farklı tercihleri 'but' ile karşılaştırılır; 'I' yazıyı yazan Elif'tir.", veri="Defne: cooking 5, reading 2. Elif: cooking 2, reading 5.", uyaran="tablo", g=_yildiz, gorsel_islev="İki kızın tercihleri yalnız yıldız tablosundadır.",
+  sonuc="Farklı ilgileri 'but' ile doğru yazan cümle C'dir.", gorsel_kaynak=None),
 9: onar("Cümlelerin yalnız sıralandığını sanır; ikinci cümle birinciye karşıttır.", "Kız kardeşin sporu sevmemesini erkek kardeşin sporcu olmasının nedeni sayar.", "'So' ile sonuç bağlar; birinin sporcu olması ötekinin sevmemesine yol açmaz.", "D",
   veri="Erkek kardeş 'very sporty', kız kardeş ise 'doesn't like sports at all': iki bilgi birbirine karşıttır."),
 10: onar("'Old' sıfatının '-er' aldığını bilmez, 'older than' yapısını yanlış sanır.", "Uzun sıfatta 'more' kullanıldığını unutur, 'talkative' için '-er' bekler.", "Karşılaştırma içermeyen cümleyi hatalı sayar; 'both friendly' doğrudur.", "C"),

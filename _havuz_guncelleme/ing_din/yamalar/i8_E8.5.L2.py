@@ -92,3 +92,23 @@ O = {
   uyaran="belge", gorsel_islev="Açıklanacak mesajlar yalnız büyükannenin defterindedir.",
   g=lambda y: K8.sayfa(y, "Ask Yusuf!", "1. \"Your connection is weak.\"\n2. \"Download complete.\"\n3. \"Your password isn't strong enough. Please choose a new one.\"", tur="gunluk")),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+def _konusan(ad, poz="on_duz", ikon=None):   # telefon görüşmesi paneli: göğüsten yukarı kişi, köşede telefon simgesi
+    kd = poz == "yan_telefon"
+    return lambda x, y, w, h: (F.K.kisi(ad, poz, x + w / 2, y + h * (1.85 if kd else 2.25), h * (1.75 if kd else 2.15), ayna=False)
+        + ("" if kd else F.nesne_ikon("akilli_telefon", x + 75, y + 75, 80, "#FFFFFF")) + (F.K.ikon(ikon)(x + w - 110, y + h - 90, 140) if ikon else ""))
+def _yukleme(yol):   # dosya yükleme penceresi
+    s, Y = [], F.Yazi(); W, H = 1600, 640
+    s += [F.rect(0, 0, W, H, "#E9EDF1", sw=0.01), F.rect(120, 40, W - 240, H - 80, "#FFFFFF", rx=22, sw=4)]
+    F.baslik_bandi(s, Y, 120, 40, W - 240, 90, "My Projects · Library computer 4", "#34507A", boy=38)
+    s += [F.K.ikon("bilgisayar")(290, 320, 210), F.rect(460, 300, 900, 50, "#E3E8ED", rx=25, sw=3), F.rect(460, 300, 720, 50, "#6BAA5A", rx=25, sw=3)]
+    Y(460, 200, 900, 80, "Uploading 'Science Project.pdf' …", boy=44, kalin=True, dikey="orta"); Y(460, 365, 900, 60, "80% complete", boy=40, dikey="orta")
+    Y(180, 480, W - 360, 80, "Please don't close this page.", boy=42, kalin=True, hiza="orta", dikey="orta", renk=(190, 60, 50))
+    return F.ciz(yol, H, s, Y)
+T[1].update(kok="Can wants to check his e-mails, but there is a problem. One word is missing in his speech bubble.\n\n**Which word completes what Can says in the picture?**", uyaran="resim", gorsel_islev="Can'ın sorunu yalnız konuşma balonundadır.",
+  g=lambda y: K8.sahne(y, "ap_salon", kisiler=[("can", "on_el_goguste", 0.42, 0.97, 0.6)], balonlar=[(0.06, 0.04, 0.88, 0.18, 0.44, 0.35, "Can: Oh no! I can't open my e-mails. I forgot my ______ again!")]))
+T[4].update(kok="On Saturday afternoon, Ali can't watch a video for his homework, so he calls Defne for help. Their phone call is in the pictures.\n\n**What is Ali's problem in the phone call?**")
+T[9].update(uyaran="belge", gorsel_islev="Dosyanın durumu yalnız ekrandaki iletidedir.", g=_yukleme)
+T[14].update(uyaran="resim", gorsel_islev="Öğretmenin yanıtı yalnız görüşmenin ikinci resmindedir.",
+  g=lambda y: F.paneller(y, [_konusan("kerem"), _konusan("ogrt_k")], sutun=2, alt_yazilar=["Kerem: Where should I send my homework?", "Teacher: Send it to my e-mail address as an attachment, please."], H=470, boy=38))

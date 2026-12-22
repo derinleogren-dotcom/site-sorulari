@@ -3,6 +3,27 @@ def R(cd=None, s=None, **k): return dict(karar="onar", **(s or ({"celdiriciler":
 def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k): return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
 BT = []
 BO = []
+def _grafik(yol, baslik, xler, ds, birim, ymax, adim, xadi=None, kay=None):
+    """Çizgi grafik: ilk nokta eksenden içeride, sayı etiketleri çizgiye değmez (kay: {sıra: (dx, dy)})."""
+    W, H, svg, Y = F.W, 820, [], F.Yazi()
+    F.baslik_bandi(svg, Y, 50, 20, W - 100, 76, baslik, "#2F7D4F", boy=36)
+    svg.append(F.rect(30, 110, W - 60, H - 130, "#FFFFFF", rx=16, sw=2))
+    x0, x1, y0, y1 = 170, W - 80, 180, H - (150 if xadi else 110)
+    for v in range(0, ymax + 1, adim):
+        yy = y1 - (y1 - y0) * v / ymax
+        svg.append(F.line(x0, yy, x1, yy, sw=1.2, color="#C9CED6")); Y(60, yy - 20, 95, 40, str(v), boy=30, hiza="sag", dikey="orta")
+    Y(60, 122, 500, 40, birim, boy=28, italik=True)
+    svg += [F.line(x0, y0 - 10, x0, y1, sw=3), F.line(x0, y1, x1, y1, sw=3)]
+    dx = (x1 - x0 - 200) / (len(ds) - 1); N = [(x0 + 100 + i * dx, y1 - (y1 - y0) * d / ymax) for i, d in enumerate(ds)]
+    svg.append('<polyline points="%s" fill="none" stroke="#2F6FB5" stroke-width="7" stroke-linejoin="round"/>' % " ".join(f"{a:.1f},{b:.1f}" for a, b in N))
+    for i, ((a, b), d) in enumerate(zip(N, ds)):
+        kx, ky = (kay or {}).get(i, (0, -42)); svg.append(F.circle(a, b, 12, "#2F6FB5", sw=2.5))
+        Y(a + kx - 50, b + ky - 22, 100, 44, str(d), boy=34, kalin=True, hiza="orta", dikey="orta", renk=(31, 78, 130))
+        Y(a - 140, y1 + 14, 280, 46, xler[i], boy=32, kalin=True, hiza="orta")
+    if xadi: Y(x0, y1 + 62, x1 - x0, 40, xadi, boy=28, italik=True, hiza="orta")
+    F.ciz(yol, H, svg, Y)
+
+
 T = {
 1: R({"A": "Çizelgede bir sonraki günü okur; müze üçüncü gündedir.", "C": "Yolculuğun başladığı ilk günü okur.", "D": "Çizelgenin son noktasını okur; dönüş dördüncü gündedir."}, kurgu="KG7"),
 2: N("KG7", "drone uçuşu", "1, 3, 6 ve O1 ile aynı tatil zaman çizelgesi",
@@ -10,7 +31,7 @@ T = {
   sec("D", "It went up, stayed at the same height and came down.", [("It went up, came down and then went up again.", "Düz çizgiyi inip çıkma sanır; ikinci bir yükseliş yoktur."), ("It stayed on the ground and then went up slowly.", "Çizginin başındaki sıfırı uzun bir bekleyiş sanır."), ("It went up slowly and never came down again.", "Son iki noktayı okumaz; yükseklik yeniden sıfır olur.")]),
   "Grafikte çizginin yönü hareketi anlatır: yukarı, düz, aşağı.", "0, 20, 40, 40, 40, 10, 0 metre.", "Drone yükselmiş, aynı yükseklikte kalmış ve inmiştir.",
   uyaran="grafik", gorsel_islev="Uçuşun yüksekliği yalnız çizgi grafikte görülür.",
-  g=lambda y: F.cizgi(y, "Kerem's drone · height (metres)", ["0 min", "1", "2", "3", "4", "5", "6"], [("height", [0, 20, 40, 40, 40, 10, 0])], birim="m", ymax=50, adim=10)),
+  g=lambda y: _grafik(y, "Kerem's drone", ["0", "1", "2", "3", "4", "5", "6"], [0, 20, 40, 40, 40, 10, 0], "height (metres)", 50, 10, xadi="time (minutes)", kay={0: (-34, -34), 1: (-46, -18), 5: (46, -18), 6: (34, -34)})),
 3: R({"A": "'Travelled' sözcüğünü çizelgede bulamaz; ilk günde tren yazılıdır.", "B": "Müze gününü deniz günüyle karıştırır; üçüncü günde yüzmüştür.", "C": "Cümlede gün yazmadığı için yanlış sayar; müze ikinci gündedir."}, kurgu="KG7"),
 4: R({"A": "Günün son satırını okur; kitap 20.00'dedir.", "B": "Sabah 11.00 satırını okur; soru öğleden sonrayı soruyor.", "D": "Günlüğün ilk satırını okur; kahvaltı 09.00'dadır."},
   ilke="'Three o'clock' öğleden sonra 15.00 demektir ve günlükte bu satır aranır.", veri="Günlük: 15.00 cartoon.", sonuc="Ali saat üçte çizgi film izlemiştir.", kurgu="KG7"),

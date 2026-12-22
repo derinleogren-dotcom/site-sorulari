@@ -22,6 +22,14 @@ def oyy(kg, ba, neden, kok, *p, g=None, gi=None, uy="metin", **k):
     elif g != "kal": d["g"] = lambda yol: svgyaz(yol, g())
     return d
 K = " Bu anlamdaki farklı ifadeler de doğru kabul edilir."
+def besgen(y):
+    """beş temel değer: adları yazılı, hepsi birbirine bağlı beşgen"""
+    import math
+    P = [(210 + 118 * math.sin(i * 2 * math.pi / 5), 150 - 112 * math.cos(i * 2 * math.pi / 5)) for i in range(5)]
+    o = '<path d="M' + "L".join(f"{a:.1f} {b:.1f}" for a, b in P) + f'z" fill="{C.ACIK}" stroke="{C.KOYU}" stroke-width="2.2"/>'
+    o += "".join(f'<path d="M{P[i][0]:.1f} {P[i][1]:.1f}L{P[j][0]:.1f} {P[j][1]:.1f}" stroke="#7fa9ab" stroke-width="1.4"/>' for i, j in ((0, 2), (0, 3), (1, 3), (1, 4), (2, 4)))
+    for (a, b), s, f in zip(P, ("Din", "Can", "Akıl", "Mal", "Nesil"), ("#e4f4f4", "#fbece8", "#fdf3dc", "#eaf3e2", "#eeeaf8")): o += f'<circle cx="{a:.1f}" cy="{b:.1f}" r="30" fill="{f}" stroke="{C.KOYU}" stroke-width="2"/>' + C.t(a, b + 5, s, 15, b=True, c=C.KOYU)
+    svgyaz(y, C.svg(420, 282, o))
 BT = [13, 14, 34]
 BO = [1, 2, 4, 5, 8, 10, 12, 13]
 T = {
@@ -252,6 +260,7 @@ T = {
     ("“Gençken hastalık az görülür, sağlığını ileride düşünürsün.”", "Sağlığı yaşlılığa bırakır; hadiste değeri bilinmeyen nimetlerden biri sağlıktır."),
     ("“Gündüz uyuyup gece ekran başında kalırsan yorulmazsın.”", "Yalnız uykusuzluğu çözmeye çalışır; zaman ve sağlık yine boşa gider.")])),
 48: ok_(None, "Beş temel değer birbirine bağlıdır; bir zarar zincirleme yayılır.", "Kumar parayı tüketir ve kişinin sağlıklı düşünmesini bozar; şemadaki bağlar ailenin ve sağlığın da etkileneceğini gösterir.", "Zarar önce mal ve akılda, sonra öteki değerlerde görülür.",
+  g=besgen,
   **sec("D", "Önce malı ve aklı etkiler; zamanla aile huzurunu ve sağlığı da bozar.", [
     ("Malı etkiler; kişi kazandığında öteki değerler zarardan korunmuş olur.", "Kazanmayı çözüm sanır; bağımlılık sürdükçe akıl ve aile yine zarar görür."),
     ("Aklı etkiler; mal, aile ve sağlık ise bu durumun dışında kalır.", "Bağımlılığı yalnız zihinle açıklar; şemada köşeler birbirine bağlı."),

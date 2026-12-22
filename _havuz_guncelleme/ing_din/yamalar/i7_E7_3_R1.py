@@ -73,12 +73,13 @@ T = {
   lambda y: F.afis(y, "OUR SCHOOL", [("Students", "620"), ("Lessons start", "8.30 a.m."), ("Uniform", "green"), ("Headteacher", "Ms Tunç")], ana_ikon="eski_kitap", renk="#4A6FA5", alt="www.ourschool.edu", boy=42), "web sayfası", "Okulun bugünkü bilgileri yalnız web sayfasındadır."),
 }
 O = {
-1: dict(karar="yenile", kurgu="KG15", baglam_alani="Ay'a ilk yolculuk", neden="T1 ve T2 ile aynı Aziz Sancar bilgileri", uyaran="metin",
-  kok="Read the text from a space magazine for children.\n\n<i>On 16 July 1969, three astronauts left the Earth: Neil Armstrong, Buzz Aldrin and Michael Collins. Four days later, Armstrong and Aldrin landed on the Moon. Collins stayed in the spacecraft and flew around the Moon alone. The three men came back to the Earth on 24 July.</i>",
+1: dict(karar="yenile", kurgu="KG15", baglam_alani="Ay'a ilk yolculuk", gorsel_kaynak=None, gorsel_islev="Hangi aracın Dünya'ya dönebildiği yalnız karttadır; Collins'in görevinin önemi bununla açıklanır.",
+  g=lambda y: F.tablo(y, "APOLLO 11 · the crew", ["Name", "Job"], [["Neil Armstrong", "captain"], ["Buzz Aldrin", "pilot of the Eagle, the small spacecraft for the Moon"], ["Michael Collins", "pilot of the Columbia, the main spacecraft"]], renk="#26364F", boy=38, ilk_gen=420, not_="Only the Columbia could come back to the Earth."), neden="T1 ve T2 ile aynı Aziz Sancar bilgileri", uyaran="metin",
+  kok="A space magazine for children has a short text and a card about the first people on the Moon.\n\n<i>On 16 July 1969, three astronauts left the Earth: Neil Armstrong, Buzz Aldrin and Michael Collins. Four days later, Armstrong and Aldrin landed on the Moon. Collins stayed in the Columbia and flew around the Moon alone. The three men came back to the Earth on 24 July.</i>",
   parts=[
   ("Write the names of the two astronauts who landed on the Moon.", "Neil Armstrong and Buzz Aldrin.", 2, (1, "İki addan yalnız birini yazan cevap 1 puan alır.")),
   ("Write the date when they landed on the Moon.", "On 20 July 1969.", 3, (1, "\"16 July\" ya da \"24 July\" yazıp yılı doğru veren cevap 1 puan alır.")),
-  ("A student says, \"Collins didn't walk on the Moon, so his job wasn't important.\" Do you agree? Explain with the text.", "I don't agree. He flew the spacecraft alone, and the other two came back to the Earth with it.", 5, (3, "Görüşünü yazıp metinden yalnız \"he stayed in the spacecraft\" bilgisini aktaran cevap 3 puan alır."))]),
+  ("A student says, \"Collins didn't walk on the Moon, so his job wasn't important.\" Do you agree? Explain with the text and the card.", "I don't agree. He flew the Columbia alone, and only the Columbia could come back to the Earth. The other two needed it.", 5, (3, "Görüşünü yazıp yalnız \"he stayed in the Columbia\" bilgisini aktarıp dönüşle bağ kurmayan cevap 3 puan alır."))]),
 2: dict(karar="yenile", kurgu="KG17", baglam_alani="kuşaktan kuşağa tarif", neden="T5 ile aynı Cahit Arf metni", uyaran="belge",
   kok="Ege finds an old recipe card in the kitchen. Three people in his family wrote on this card.",
   parts=[

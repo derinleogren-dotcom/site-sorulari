@@ -121,3 +121,14 @@ O = {
   ("Your friend says, \"'Store' means 'shop' here.\" Explain why this is wrong in this text.", "It is a verb here. We can't \"shop\" bread in a cloth bag; we keep it there.", 2, (1, "Yalnız doğru anlamı (\"keep\") yazıp metinle ilgisini kurmayan cevap 1 puan alır.")),
   ("Suggest ONE more tip for a thrifty cook and give a reason.", "Make soup from old vegetables, because they are still good to eat.", 2, (1, "Neden göstermeden bir öneri yazan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+import kart8 as _k8
+def _portre(ad, cx, cy, d, zemin=None):   # kart8.avatar çocukların başını gözden kesiyordu
+    if ad is None or ad.startswith("ikon:"): return _eski(ad, cx, cy, d, zemin)
+    F_ = F; c = f"por_{ad}_{int(cx)}_{int(cy)}"
+    return (F_.circle(cx, cy, d / 2, zemin or F_.P["acik_sari"], sw=2.5) + f'<clipPath id="{c}"><circle cx="{cx:.1f}" cy="{cy:.1f}" r="{d / 2 - 2:.1f}"/></clipPath><g clip-path="url(#{c})">'
+            + F_.K.kisi(ad, "on_duz", cx, cy + d * 1.62, d * 2.02) + "</g>" + F_.circle(cx, cy, d / 2, "none", sw=2.5))
+_eski = getattr(_k8.avatar, "asil", _k8.avatar); _portre.asil = _eski; _k8.avatar = _portre
+T[18].update(gorsel_islev="Turşunun yapılışı yalnız blog yazısındadır.", uyaran="belge",
+  g=lambda y: K8.sayfa(y, "Pickle time again!", "Every autumn, my family makes pickles. We put cucumbers and peppers in jars with salty water and vinegar, then wait for two weeks. In winter, we eat them with our meals.", tarih="October", tur="blog"))

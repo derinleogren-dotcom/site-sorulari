@@ -419,21 +419,21 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem's phone has 20 GB of Internet for a month. Today is the last day of the month, and he looks at this graph on his phone.\n\n**How much Internet does Kerem have left?**",
+   "kok": "Kerem's phone company gives him 20 GB of Internet every month. On the last day of the month, he looks at the graph on his phone and reads this message:\n\"Your new 20 GB will start tomorrow. We will also add the GB that you didn't use this month.\"\n\n**How much Internet will Kerem have tomorrow?**",
    "secenekler": [
-    "4 GB",
-    "16 GB",
-    "5 GB",
-    "12 GB"
+    "24 GB, because he didn't use 4 GB this month.",
+    "20 GB, because he gets the same amount every month.",
+    "36 GB, because he used 16 GB this month.",
+    "32 GB, because he used 8 GB for videos."
    ],
    "cevap": "A",
-   "ilke": "Kalan miktar, toplam haktan kullanılanların toplamı çıkarılarak bulunur.",
-   "veri": "8 + 5 + 2 + 1 = 16 GB kullanılmış; 20 − 16 = 4.",
-   "sonuc": "Kerem'in 4 GB interneti kaldı.",
+   "ilke": "İletideki kural (artan miktar yeni aya eklenir) grafikteki veriyle birleştirilir.",
+   "veri": "Kullanılan: 8 + 5 + 2 + 1 = 16 GB; kullanılmayan: 20 − 16 = 4 GB; yeni hak: 20 GB.",
+   "sonuc": "Yarın 20 + 4 = 24 GB interneti olacak.",
    "celdiriciler": {
-    "B": "Kullandığı miktarı (8 + 5 + 2 + 1) kalan sanır.",
-    "C": "Mesajların 1 GB'ını toplamaya katmaz.",
-    "D": "Yalnız en yüksek sütunu 20'den çıkarır."
+    "B": "Grafiği okur ama iletideki 'We will also add' cümlesini atlar.",
+    "C": "'Didn't use' yerine kullandığı 16 GB'ı yeni hakka ekler.",
+    "D": "Yalnız video sütununa bakar: 20 − 8 = 12 GB'ı artan sanır."
    },
    "uzun_sikli": false,
    "surum": 3,
@@ -445,7 +445,7 @@
     "durum": "cizildi"
    },
    "duzeltme": "yenile",
-   "kurgu": "KG5",
+   "kurgu": "KG15",
    "baglam_alani": "telefonun aylık interneti",
    "gorsel_islev": "Her iş için kullanılan miktar yalnız grafiktedir."
   },

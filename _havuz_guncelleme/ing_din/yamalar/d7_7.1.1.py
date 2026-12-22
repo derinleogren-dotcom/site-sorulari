@@ -185,7 +185,7 @@ T = {
   ("D", "Yapılanlarla birlikte sözleri de kaydetmesi", [
    ("Yapılanlardan iyi olanları seçip kaydetmesi", "Meleklerin yalnız iyilikleri yazdığını düşünür; ayette ayrım yoktur."),
    ("Kaydettiklerini belli bir süre sonunda silmesi", "Kameranın özelliğini meleklerin kaydına da yükler."),
-   ("Yapılanları insanın yanında bulunarak kaydetmesi", "Otobüs kamerasının da yolcunun bulunduğu yerde kayıt yaptığını atlar.")]),
+   ("Akıldan geçen düşünceleri de kaydetmesi", "Ayetteki “söz” ifadesini düşünceye de genişletir; ayet, söylenen sözden söz eder.")]),
   "İki şey karşılaştırılırken yalnız birinde bulunan özellik aranır.",
   "Etikette kameranın ses kaydetmediği yazılıdır. Ayet, insanın söylediği her sözün de kaydedildiğini bildirir.", "Ayıran özellik, sözlerin de kaydedilmesidir.",
   **ciz(lambda: Z.tablo(["Özellik", "Bilgi"], [["Yeri", "Yolcuların önünde, tavanda"], ["Görüntü", "Yolculuk boyunca kaydeder"], ["Ses", "Kaydetmez"], ["Saklama süresi", "30 gün sonra silinir"]], baslik="Otobüs kamerası bilgi etiketi", sol_w=140), "Kameranın neyi kaydedip kaydetmediği yalnız etikettedir.", "belge")),
@@ -252,13 +252,13 @@ O = {
   uyaran="kart", gorsel_islev="Kartlardaki yanlış eşleşme yalnız görseldedir.",
   g=lambda y: svgyaz(y, C.kartlar([("Hafaza melekleri", "Kabirde insana sorular sorar."), ("Kirâmen Kâtibîn", "İnsanın söz ve davranışlarını yazar."), ("Münker ve Nekir", "Allah'ın emriyle insanı korur."), ("Hamele-i Arş", "Arşı taşır.")]))),
 7: dict(karar="yenile", kurgu="KG4", baglam_alani="sınıflandırma ölçütü", neden="O2 ile aynı simge kartları",
-  kok="Sena ile Yiğit, aynı altı meleği iki farklı ölçütle gruplamıştır. Sena büyük melek olup olmamaya, Yiğit ise görevin bugün sürüp sürmediğine bakmıştır. İkisinin listesinde de birer melek yanlış gruptadır.",
+  kok="Sena ile Yiğit, aynı altı meleği iki farklı ölçütle gruplamıştır. Sena büyük melek olup olmamaya, Yiğit ise meleğin temel görevinin bugün sürüp sürmediğine bakmıştır. İkisinin listesinde de birer melek yanlış gruptadır.",
   parts=[
   ("Sena'nın listesinde yanlış gruba yazılan meleği ve doğru grubunu yazınız.", "Hafaza melekleri; diğer melekler grubunda olmalıdır.", 3, (2, "Hafaza meleklerini bulup doğru grubu yazmayan cevap 2 puan alır.")),
-  ("Yiğit'in listesinde yanlış gruba yazılan meleği gerekçesiyle belirleyiniz.", "Cebrail; vahiy son peygamberle tamamlandığı için görevi bugün sürmez.", 4, (2, "Cebrail'i bulup vahyin tamamlandığını yazmayan cevap 2 puan alır.")),
+  ("Yiğit'in listesinde yanlış gruba yazılan meleği gerekçesiyle belirleyiniz.", "Cebrail; temel görevi vahiy getirmektir, vahiy son peygamberle tamamlandığı için bu görev bugün sürmez.", 4, (2, "Cebrail'i bulup vahyin tamamlandığını yazmayan cevap 2 puan alır.")),
   ("İsrafil'in iki listede farklı türden gruplarda yer almasının nedenini açıklayınız.", "Ölçütler farklıdır: İsrafil büyük melektir ama Sur'a üfleme görevi bugün değil, kıyamet için yapılacaktır.", 3, (1, "Yalnız “ölçütler farklı” yazıp İsrafil'in durumunu açıklamayan cevap 1 puan alır."))],
   uyaran="tablo", gorsel_islev="İki öğrencinin grupları yalnız tablodadır.",
-  g=lambda y: svgyaz(y, Z.yigin(Z.tablo(["Büyük melekler", "Diğer melekler"], [["Cebrail, Mikail, İsrafil, Hafaza melekleri", "Kirâmen Kâtibîn, Münker ve Nekir"]], baslik="Sena'nın listesi"), Z.tablo(["Görevi bugün sürüyor", "Görevi bugün sürmüyor"], [["Mikail, Hafaza melekleri, Kirâmen Kâtibîn, Cebrail, Münker ve Nekir", "İsrafil"]], baslik="Yiğit'in listesi")))),
+  g=lambda y: svgyaz(y, Z.yigin(Z.tablo(["Büyük melekler", "Diğer melekler"], [["Cebrail, Mikail, İsrafil, Hafaza melekleri", "Kirâmen Kâtibîn, Münker ve Nekir"]], baslik="Sena'nın listesi"), Z.tablo(["Temel görevi bugün sürüyor", "Temel görevi bugün sürmüyor"], [["Mikail, Hafaza melekleri, Kirâmen Kâtibîn, Cebrail, Münker ve Nekir", "İsrafil"]], baslik="Yiğit'in listesi")))),
 8: dict(karar="onar", kurgu="KG12", istem="Four equal panels in one row with thin borders. Panel 1: a colourful kite flying high on a windy day over a green field, its string going down out of the frame. Panel 2: a lit light bulb hanging from a ceiling in a dim room. Panel 3: an old radio on a wooden shelf, switched on, with a small glowing dial. Panel 4: a tree bending in strong wind with a few leaves flying off. Do not draw wind lines, waves, people, or any holy figure. Leave an empty white strip under each panel.", parts=[
   ("Görsellerin ortak mesajını iki örnek kullanarak yazınız.", "Bir şeyi göremememiz onun olmadığını göstermez; rüzgârı uçurtmadan, elektriği ampulden anlarız.", 4, (2, "Ortak mesajı yazıp görsellerden örnek vermeyen ya da yalnız örnekleri sayan cevap 2 puan alır.")),
   ("Bu mesajı melek ve cinlerin varlığına inanmakla ilişkilendiriniz ve varlıklarını nereden bildiğimizi belirtiniz.", "Melek ve cinler de görülmez, ama görülmemeleri yok olduklarını göstermez. Varlıklarını Kur'an'ın haber vermesiyle biliriz.", 5, (3, "Görünmemenin yokluk olmadığını yazıp bilgi kaynağını (Kur'an, vahiy) belirtmeyen cevap 3; yalnız kaynağı yazan cevap 2 puan alır."))]),

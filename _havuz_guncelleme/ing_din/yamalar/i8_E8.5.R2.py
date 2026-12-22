@@ -100,3 +100,11 @@ O = {
   ("Calculate how old the website is. Show how you found it.", "It is about five years old, because she is 16 now and she was 11 then.", 2, (1, "\"Five\" yazıp hesabı göstermeyen cevap 1 puan alır.")),
   ("Compare the readers of the page at first and now.", "At first, only her family read it, but now 2,000 people read it every month.", 2, (1, "Yalnız başlangıcı ya da yalnız bugünü yazan cevap 1 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[12].update(kurgu="KG15", kok="Kerem's phone company gives him 20 GB of Internet every month. On the last day of the month, he looks at the graph on his phone and reads this message:\n\"Your new 20 GB will start tomorrow. We will also add the GB that you didn't use this month.\"\n\n**How much Internet will Kerem have tomorrow?**",
+  **sec("A", "24 GB, because he didn't use 4 GB this month.", [
+    ("20 GB, because he gets the same amount every month.", "Grafiği okur ama iletideki 'We will also add' cümlesini atlar."),
+    ("36 GB, because he used 16 GB this month.", "'Didn't use' yerine kullandığı 16 GB'ı yeni hakka ekler."),
+    ("32 GB, because he used 8 GB for videos.", "Yalnız video sütununa bakar: 20 − 8 = 12 GB'ı artan sanır.")]),
+  ilke="İletideki kural (artan miktar yeni aya eklenir) grafikteki veriyle birleştirilir.", veri="Kullanılan: 8 + 5 + 2 + 1 = 16 GB; kullanılmayan: 20 − 16 = 4 GB; yeni hak: 20 GB.", sonuc="Yarın 20 + 4 = 24 GB interneti olacak.")

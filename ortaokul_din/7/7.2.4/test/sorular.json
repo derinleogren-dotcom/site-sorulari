@@ -228,21 +228,21 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · eşleştirme · anlam",
    "mantik": "K6",
-   "kok": "Bir ezber uygulaması, okunan ayetleri duydukça ekrana yazmaktadır. Poyraz, Kâfirûn suresini ezberden okuduğunda ekrana yalnız dört ayet yazılmış, uygulama “2 ayet atlandı” uyarısı vermiştir.\n\n**Poyraz hangi ayetleri atlamıştır?**",
+   "kok": "Bir ezber uygulaması, okunan ayetleri duydukça sırayla ekrana yazmaktadır. Poyraz, Kâfirûn suresini ezberden okuduğunda ekrana yalnız dört ayet yazılmış, uygulama “2 ayet atlandı” uyarısı vermiştir.\n\n**Poyraz hangi ayetleri atlamıştır?**",
    "secenekler": [
-    "1 ve 2",
-    "3 ve 4",
-    "4 ve 5",
+    "2 ve 4",
+    "3 ve 5",
+    "4 ve 6",
     "5 ve 6"
    ],
    "cevap": "C",
-   "ilke": "Sure altı ayettir ve ayetler sırayla okunur; ekrandakiler sırasına yerleştirilince boş kalan yerler bulunur.",
-   "veri": "Ekranda 1, 2, 3 ve 6. ayetler var. 'Ve lâ ene âbidün mâ abedtüm' (4) ile ardından gelen 5. ayet yok.",
-   "sonuc": "Atlananlar 4. ve 5. ayetlerdir.",
+   "ilke": "Sure altı ayettir; 3. ve 5. ayetlerin okunuşu aynıdır. Ekrandakiler sırasına yerleştirilince boş kalan yerler bulunur.",
+   "veri": "Ekranda 1, 2, 3 ve 5. ayetler var. 'Ve lâ ene âbidün mâ abedtüm' (4) ile 'Leküm dînüküm veliye dîn' (6) yok.",
+   "sonuc": "Atlananlar 4. ve 6. ayetlerdir.",
    "celdiriciler": {
-    "A": "Ekranın ilk iki satırında yazan ayetleri atlanmış sanır.",
-    "B": "4. ayeti bulur, ekrandaki 'Ve lâ entüm…' satırının 3. ayet olabileceğini düşünmez.",
-    "D": "Sondan iki ayetin eksik olduğunu sanır; son satır 6. ayettir."
+    "A": "Ekrandaki ikinci satırı 4. ayet sanır, son ayetin eksik olduğunu görmez.",
+    "B": "Aynı okunan iki satırı uygulamanın hatası sanır; oysa 3. ve 5. ayetlerin okunuşu aynıdır.",
+    "D": "Dördüncü satırı 4. ayet sayar; 4. ayet 'Ve lâ ene âbidün' diye başlar."
    },
    "kaynak": "Kâfirûn 109/1-6",
    "surum": 4,
@@ -469,7 +469,7 @@
    "kok_tipi": "olumlu",
    "kalip": "ayet · ana fikir",
    "mantik": "Tip3b",
-   "kok": "Kur'an kursunda hoca, Kâfirûn suresinin mealini öğrencilere okumuştur: “De ki: “Ey Kâfirler! Ben sizin kulluk ettiklerinize kulluk etmem. Siz de benim kulluk ettiğime kulluk edecek değilsiniz. Ben sizin kulluk ettiklerinize kulluk edecek değilim. Siz de benim kulluk ettiğime kulluk edecek değilsiniz. Sizin dininiz size, benim dinim de banadır.”” (Kâfirûn suresi, 1-6. ayetler)\n\n**Hocanın okuduğu surenin ana fikri aşağıdakilerden hangisidir?**",
+   "kok": "Kur'an kursunda hoca, Kâfirûn suresinin mealini öğrencilere okumuştur: “De ki: ‘Ey Kâfirler! Ben sizin kulluk ettiklerinize kulluk etmem. Siz de benim kulluk ettiğime kulluk edecek değilsiniz. Ben sizin kulluk ettiklerinize kulluk edecek değilim. Siz de benim kulluk ettiğime kulluk edecek değilsiniz. Sizin dininiz size, benim dinim de banadır.’” (Kâfirûn suresi, 1-6. ayetler)\n\n**Hocanın okuduğu surenin ana fikri aşağıdakilerden hangisidir?**",
    "secenekler": [
     "Yalnız Allah'a kulluk edilir; herkesin inancı kendi sorumluluğundadır.",
     "Farklı dinler arasında ortak bir ibadet yolu aranmalıdır.",
@@ -681,16 +681,17 @@
    },
    "kaynak": "Program 7.2.4 · Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme — dayanak",
    "surum": 3,
-   "gorsel": "gorseller/17.svg",
+   "gorsel": "gorseller/v3_T17.svg",
    "cizim": {
-    "tur": "akış şeması",
-    "tarif": "Teklif → ? → ret → kararlılık",
-    "kodlar": [],
+    "tur": "şema",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Boş basamağın yeri yalnız şemadadır.",
     "durum": "cizildi"
    },
    "havuz_no": 17,
    "havuz": "ana",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_islev": "Boş basamağın yeri yalnız şemadadır."
   },
   {
    "no": 18,
@@ -748,21 +749,21 @@
    "kok_tipi": "olumlu",
    "kalip": "grafikli · hesaplamalı",
    "mantik": "K4",
-   "kok": "Bir öğrenci, dört kısa surenin Mushaftaki sırasını ve ayet sayısını bir tabloya yazmıştır.\n\n**Tabloya göre Kâfirûn ile Nâs surelerinin toplam ayet sayısı, İhlas ile Felak surelerinin toplam ayet sayısından kaç fazladır?**",
+   "kok": "Bir öğrenci, dört kısa surenin Mushaftaki sırasını ve ayet sayısını bir tabloya yazmıştır. Ezber planı yaparken Allah'a sığınmayı öğreten iki sureyi bir güne, müşriklerin ortak ibadet teklifine cevap olarak inen sureyi başka bir güne koyar.\n\n**Öğrencinin iki sureye ayırdığı günde, öteki güne göre kaç ayet fazla vardır?**",
    "secenekler": [
-    "1",
-    "2",
     "3",
-    "12"
+    "4",
+    "5",
+    "11"
    ],
    "cevap": "C",
-   "ilke": "İki grubun ayet toplamları ayrı ayrı bulunur, sonra farkı alınır.",
-   "veri": "Kâfirûn + Nâs = 6 + 6 = 12; İhlas + Felak = 4 + 5 = 9; 12 − 9 = 3.",
-   "sonuc": "Fark 3 ayettir.",
+   "ilke": "Felak ve Nâs sureleri Allah'a sığınmayı öğretir; Kâfirûn suresi müşriklerin ortak ibadet teklifine cevap olarak inmiştir.",
+   "veri": "Felak + Nâs = 5 + 6 = 11 ayet; Kâfirûn = 6 ayet; 11 − 6 = 5.",
+   "sonuc": "Fark 5 ayettir.",
    "celdiriciler": {
-    "A": "Yalnız Nâs ile Felak'ı karşılaştırır: 6 − 5 = 1.",
-    "B": "Yalnız Kâfirûn ile İhlas'ı karşılaştırır: 6 − 4 = 2.",
-    "D": "İlk grubun toplamını bulur, ikinci grubu çıkarmaz."
+    "A": "İhlas ile Felak'ı sığınma suresi sanır: 4 + 5 − 6 = 3.",
+    "B": "İhlas ile Nâs'ı sığınma suresi sanır: 4 + 6 − 6 = 4.",
+    "D": "Felak ile Nâs'ın ayetlerini toplar, Kâfirûn'un 6 ayetini çıkarmaz."
    },
    "kaynak": "Program 7.2.4 · Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme — dayanak",
    "surum": 4,

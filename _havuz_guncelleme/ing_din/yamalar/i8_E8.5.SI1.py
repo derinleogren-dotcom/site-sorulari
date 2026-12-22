@@ -89,3 +89,8 @@ O = {
   ("Write THREE questions to ask Grandpa about his Internet habits. Start each question with a different question word.", "How often do you go online? / What do you do online? / Who do you send e-mails to?", 3, (1, "Yalnız bir uygun soru yazan cevap 1 puan alır; iki soru 2 puandır.")),
   ("Write Grandpa's possible answers to TWO of your questions.", "I go online once a week. / I check my e-mails.", 4, (2, "Yalnız bir soruya uygun yanıt yazan cevap 2 puan alır."))]),
 }
+
+# ---- Düzeltme turu (kör çözüm kusurları) ----
+T[6].update(kok=T[6]["kok"].replace("II. What time do you usually turn off your phone at night?", "II. What time do you go online and what time do you stop in the evening?"),
+  veri="I ve IV süreyi doğrudan sorar; II başlangıç ve bitiş saatini sorar, süre bunlardan bulunur; III hangi sitelere girildiğini sorar.",
+  celdiriciler={"B": "'Most often' ifadesini zaman bilgisi sanır, başlama ve bitiş saatinin süreyi verdiğini atlar.", "C": "'What time' sorusunu bulur, süre soran iki soruyu atlar.", "D": "Dört soru da internetle ilgili olduğu için hepsini uygun sayar."})
