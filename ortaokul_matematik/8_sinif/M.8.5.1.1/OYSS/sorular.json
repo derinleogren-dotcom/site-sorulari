@@ -10,2367 +10,2355 @@
   {
    "no": 1,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 1,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "hayvanat bahçesi",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çark 1'den 5'e kadar numaralandırılmış beş eş dilime ayrılmıştır. Çark bir kez çevrilecektir.",
+   "kok": "Bir hayvanat bahçesi, ziyaretçilere dört durakta damga basıyor. Damga kartında duraklar Aslan (A), Fil (F), Zürafa (Z) ve Kuş (K) harfleriyle gösteriliyor. Ziyaretçi yalnız iki farklı durağa uğrayabiliyor.",
+   "ilke": "Sıra önemsizse her ikili bir kez yazılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durumları küme olarak yazınız.",
-     "beklenen": "{1, 2, 3, 4, 5}",
-     "puan": 3,
+     "kok": "**Uğranabilecek durak ikililerini, sırayı önemsemeden listeleyiniz.**",
+     "beklenen": "AF, AZ, AK, FZ, FK, ZK (6 ikili)",
+     "puan": 4,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{1, 2, 3, 4, 5}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{1, 2, 3, 4, 5}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "1.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "AF, AZ, AK, FZ, FK, ZK (6 ikili)",
+      "kismi": "KISMİ PUAN (2 PUAN): En az üç doğru ikili yazan ya da FA ile AF'yi ayrı sayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Tek sayı gelmesi\" ve \"3'ten büyük sayı gelmesi\" olaylarına uygun durumları yazınız.",
-     "beklenen": "Tek: {1, 3, 5}; 3'ten büyük: {4, 5}",
-     "puan": 4,
+     "kok": "**Aslan durağının bulunduğu ikilileri belirleyiniz.**",
+     "beklenen": "AF, AZ, AK",
+     "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Tek: {1, 3, 5}; 3'ten büyük: {4, 5}",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Tek») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "1.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "AF, AZ, AK",
+      "kismi": "KISMİ PUAN (1 PUAN): İkililerden yalnız birini ya da ikisini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Her iki olaya da uygun olan durumu yazınız.",
-     "beklenen": "5",
+     "kok": "**Uğrama sırası da yazılsaydı olası durum sayısının nasıl değişeceğini açıklayınız.**",
+     "beklenen": "İki katına çıkar: 12 olur; çünkü her ikili iki ayrı sırayla yazılabilir (AF, FA).",
      "puan": 3,
      "oy_no": "1.3.",
      "puanlama": {
       "tam": "1.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "İki katına çıkar: 12 olur; çünkü her ikili iki ayrı sırayla yazılabilir (AF, FA).",
+      "kismi": "KISMİ PUAN (1 PUAN): 12 sonucunu nedensiz yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {1, 2, 3, 4, 5}; b) Tek: {1, 3, 5}; 3'ten büyük: {4, 5}; c) 5",
-   "ilke": "Olaya uygun durumlar olası durumların içinden seçilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G02.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G02",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 1,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) AF, AZ, AK, FZ, FK, ZK (6 ikili); b) AF, AZ, AK; c) İki katına çıkar: 12 olur; çünkü her ikili iki ayrı sırayla yazılabilir (AF, FA)."
   },
   {
    "no": 2,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 2,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "anahtar kutusu",
    "kok_tipi": "olumlu",
-   "kok": "Görselde K, A, Y, A, K harflerinin yazılı olduğu beş kart verilmiştir. Elif: \"Beş kart olduğu için harfe göre beş olası durum vardır.\" diyor.",
+   "kok": "Ceren, bir kutudaki altı anahtarın üzerindeki etiketleri okuyup çekilecek anahtarın etiketi için olası durumları yazıyor.",
+   "ilke": "Aynı sonucu veren nesneler tek durum sayılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/002_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/002_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in yorumu doğru mudur? Açıklayınız.",
-     "beklenen": "Hayır; aynı harfler aynı sonucu verir. Olası durumlar {K, A, Y} → 3.",
-     "puan": 4,
+     "kok": "**Ceren'in listesindeki hatayı belirleyiniz.**",
+     "beklenen": "Mavi iki kez yazılmıştır; aynı etiket tek durumdur.",
+     "puan": 3,
      "oy_no": "2.1.",
      "puanlama": {
-      "tam": "2.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; aynı harfler aynı sonucu verir. Olası durumlar {K, A, Y} → 3.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "2.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Mavi iki kez yazılmıştır; aynı etiket tek durumdur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Listenin yanlış olduğunu söyleyip mavinin tekrarını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Sesli harf çekme\" olayına uygun kart sayısını yazınız.",
-     "beklenen": "2 (iki A kartı)",
+     "kok": "**Doğru listeyi yazınız.**",
+     "beklenen": "Kırmızı, mavi, sarı, yeşil",
      "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2 (iki A kartı)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Kırmızı, mavi, sarı, yeşil",
+      "kismi": "KISMİ PUAN (2 PUAN): Listede bir rengi unutan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kartlara bir harf eklenerek olası durum sayısı 4 yapılmak isteniyor. Bu harf için bir örnek veriniz ve gerekçesini yazınız.",
-     "beklenen": "Örnek: B; K, A, Y dışında yeni bir harf eklenmelidir.",
-     "puan": 3,
+     "kok": "**Kutuya hangi renkte bir anahtar eklenirse olası durum sayısının değişmeyeceğini gerekçesiyle açıklayınız.**",
+     "beklenen": "Kırmızı, mavi, sarı ya da yeşil; bu renkler zaten listede olduğundan yeni bir sonuç oluşmaz.",
+     "puan": 4,
      "oy_no": "2.3.",
      "puanlama": {
-      "tam": "2.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: B; K, A, Y dışında yeni bir harf eklenmelidir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («B») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "2.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Kırmızı, mavi, sarı ya da yeşil; bu renkler zaten listede olduğundan yeni bir sonuç oluşmaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): Uygun rengi yazıp gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; aynı harfler aynı sonucu verir. Olası durumlar {K, A, Y} → 3.; b) 2 (iki A kartı); c) Örnek: B; K, A, Y dışında yeni bir harf eklenmelidir.",
-   "ilke": "Kart sayısı ile farklı sonuç sayısı aynı olmayabilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G05.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G05",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 2,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Mavi iki kez yazılmıştır; aynı etiket tek durumdur.; b) Kırmızı, mavi, sarı, yeşil; c) Kırmızı, mavi, sarı ya da yeşil; bu renkler zaten listede olduğundan yeni bir sonuç oluşmaz."
   },
   {
    "no": 3,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 3,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG17",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "üç atış kaydı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir madeni paranın iki yüzü (yazı ve tura) gösterilmiştir. Yazı Y, tura T ile gösterilecektir. Para üç kez art arda atılacak ve sonuçlar sırayla yazılacaktır (örneğin YTY).",
+   "kok": "Üst yüzünde yazı (Y) ya da tura (T) bulunan bir para üç kez atılacak, sonuçlar atış sırasıyla yazılacaktır. Paranın iki yüzü verilmiştir.",
+   "ilke": "Sıralı sonuçlar ilk atışa göre ikiye ayrılarak eksiksiz listelenir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bütün olası durumları sistemli bir biçimde listeleyiniz.",
-     "beklenen": "YYY, YYT, YTY, YTT, TYY, TYT, TTY, TTT → 8 durum",
-     "puan": 4,
+     "kok": "**1. adımda ilk atışın yazı olduğu bütün sonuçları yazınız.**",
+     "beklenen": "YYY, YYT, YTY, YTT",
+     "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "YYY, YYT, YTY, YTT, TYY, TYT, TTY, TTT → 8 durum",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («YYY, YYT, YTY, YTT, TYY, TYT, TTY, TTT → 8 durum») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "3.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "YYY, YYT, YTY, YTT",
+      "kismi": "KISMİ PUAN (1 PUAN): Sonuçlardan ikisini ya da üçünü yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Tam iki tura gelmesi\" olayına uygun durumları yazınız.",
-     "beklenen": "YTT, TYT, TTY",
+     "kok": "**2. adımda ilk atışın tura olduğu sonuçları, birinci listeden yararlanarak bulunuz.**",
+     "beklenen": "Her sonucun ilk harfi T yapılır: TYY, TYT, TTY, TTT",
      "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "YTT, TYT, TTY",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («YTT, TYT, TTY») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Her sonucun ilk harfi T yapılır: TYY, TYT, TTY, TTT",
+      "kismi": "KISMİ PUAN (1 PUAN): Listeyi doğru yazıp birinci listeyle ilişkisini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"İlk atışta yazı gelmesi\" olayına uygun durum sayısını yazınız.",
-     "beklenen": "4 (YYY, YYT, YTY, YTT)",
-     "puan": 3,
+     "kok": "**3. adımda \"yazı sayısının tura sayısından çok olması\" olayına uygun sonuçları belirleyiniz.**",
+     "beklenen": "YYY, YYT, YTY, TYY",
+     "puan": 4,
      "oy_no": "3.3.",
      "puanlama": {
-      "tam": "3.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4 (YYY, YYT, YTY, YTT)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («4 (YYY, YYT, YTY, YTT)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "3.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "YYY, YYT, YTY, TYY",
+      "kismi": "KISMİ PUAN (2 PUAN): Uygun sonuçlardan en az ikisini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) YYY, YYT, YTY, YTT, TYY, TYT, TTY, TTT → 8 durum; b) YTT, TYT, TTY; c) 4 (YYY, YYT, YTY, YTT)",
-   "ilke": "Ardışık deneylerde olası durumlar dallanarak eksiksiz listelenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
+   "beklenen": "a) YYY, YYT, YTY, YTT; b) Her sonucun ilk harfi T yapılır: TYY, TYT, TTY, TTT; c) YYY, YYT, YTY, TYY",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G06.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G06",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 3,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 4,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 4,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG8",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "bilim şenliği",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çark altı dilime ayrılmıştır; dilimler eşit değildir ve bazı harfler birden fazla dilimde yer almaktadır.",
+   "kok": "Okulun bilim şenliğinde yarışmacı, üç deney masasından birini seçip o masadaki kutudan bir renk kartı çekecektir. Yarışmacı, en çok farklı sonuçla karşılaşabileceği masayı arıyor.",
+   "ilke": "Kart sayısı değil, renk çeşidi olası durum sayısını belirler.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/004_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/004_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Çarkın olası durumlarını yazınız.",
-     "beklenen": "{A, B, C}",
+     "kok": "**Her masa için renge göre olası durum sayısını bulunuz.**",
+     "beklenen": "1. masa 2, 2. masa 4, 3. masa 3",
      "puan": 3,
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{A, B, C}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{A, B, C}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "1. masa 2, 2. masa 4, 3. masa 3",
+      "kismi": "KISMİ PUAN (1 PUAN): En az bir masayı doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her harfin kaç dilimde yer aldığını yazınız.",
-     "beklenen": "A 3, B 2, C 1 dilim",
-     "puan": 3,
+     "kok": "**Yarışmacıya önereceğiniz masayı gerekçesiyle belirleyiniz.**",
+     "beklenen": "2. masa; en az kart orada olsa da dört farklı renk vardır.",
+     "puan": 4,
      "oy_no": "4.2.",
      "puanlama": {
-      "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A 3, B 2, C 1 dilim",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («A 3, B 2, C 1 dilim») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2. masa; en az kart orada olsa da dört farklı renk vardır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 2. masayı seçip renk sayısını göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Defne: \"Olası durumlar 3 tane olduğu için A, B ve C'nin gelme şansı eşittir.\" diyor. Bu görüşe katılıyor musunuz? Gerekçesiyle yazınız.",
-     "beklenen": "Hayır; A dairenin yarısını, B ve C dörtte birer alanı kaplar. Olası durumları bilmek eşit şans anlamına gelmez.",
-     "puan": 4,
+     "kok": "**3. masanın durum sayısını 2. masanınkine eşitlemek için yapılacak en küçük değişikliği yazınız.**",
+     "beklenen": "Mavi, sarı ve yeşilden farklı bir renkte 1 kart eklenir.",
+     "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
-      "tam": "4.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; A dairenin yarısını, B ve C dörtte birer alanı kaplar. Olası durumları bilmek eşit şans anlamına gelmez.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "4.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Mavi, sarı ve yeşilden farklı bir renkte 1 kart eklenir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kart ekleneceğini yazıp rengin yeni olması gerektiğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {A, B, C}; b) A 3, B 2, C 1 dilim; c) Hayır; A dairenin yarısını, B ve C dörtte birer alanı kaplar. Olası durumları bilmek eşit şans anlamına gelmez.",
-   "ilke": "Olası durum sayısı ile durumların şansı farklı kavramlardır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G07.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G07",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 4,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 1. masa 2, 2. masa 4, 3. masa 3; b) 2. masa; en az kart orada olsa da dört farklı renk vardır.; c) Mavi, sarı ve yeşilden farklı bir renkte 1 kart eklenir."
   },
   {
    "no": 5,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 5,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
+   "zorluk": "zor",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "usta ve çırak",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir yılın aralık ayı takvimi verilmiştir. Bu aydan rastgele bir gün seçilecektir.",
+   "kok": "Bir atölyede her gün bir usta ve bir çırak birlikte çalışacaktır. Ustaların ve çırakların uygun olduğu günler tablodadır.",
+   "ilke": "Bir günün ikili sayısı, usta ve çırak sayılarının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/005_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/005_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bu ayın olası durum sayısını yazınız.",
-     "beklenen": "31",
+     "kok": "**Salı günü oluşabilecek usta–çırak ikililerini yazınız.**",
+     "beklenen": "Hasan–Ali, Hasan–Efe, Kemal–Ali, Kemal–Efe",
      "puan": 3,
      "oy_no": "5.1.",
      "puanlama": {
       "tam": "5.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "31",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Hasan–Ali, Hasan–Efe, Kemal–Ali, Kemal–Efe",
+      "kismi": "KISMİ PUAN (1 PUAN): İkililerden en az birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Haftanın hangi günleri bu ayda en çok kez yer alır? Kaçar kez?",
-     "beklenen": "Salı, çarşamba, perşembe; 5'er kez",
+     "kok": "**Olası ikili sayısının en az olduğu günleri, günlerin ikili sayılarını karşılaştırarak bulunuz.**",
+     "beklenen": "Pazartesi: 1 usta · 2 çırak = 2; salı: 2 · 2 = 4; çarşamba: 2 · 1 = 2. En az olan günler pazartesi ve çarşambadır.",
      "puan": 4,
      "oy_no": "5.2.",
      "puanlama": {
       "tam": "5.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Salı, çarşamba, perşembe; 5'er kez",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Salı, çarşamba, perşembe; 5'er kez») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Pazartesi: 1 usta · 2 çırak = 2; salı: 2 · 2 = 4; çarşamba: 2 · 1 = 2. En az olan günler pazartesi ve çarşambadır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Üç günden en az ikisinin sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Hafta sonu seçme\" olayına uygun günleri yazınız.",
-     "beklenen": "5, 6, 12, 13, 19, 20, 26, 27",
+     "kok": "**Çarşamba günü ikili sayısının 4 olması için yapılabilecek bir değişiklik öneriniz.**",
+     "beklenen": "Ali çarşamba günü de gelirse 2 usta · 2 çırak = 4 ikili olur.",
      "puan": 3,
      "oy_no": "5.3.",
      "puanlama": {
       "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5, 6, 12, 13, 19, 20, 26, 27",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («5, 6, 12, 13, 19, 20, 26, 27») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Ali çarşamba günü de gelirse 2 usta · 2 çırak = 4 ikili olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir çırağın eklenmesini söyleyip 4 sonucunu göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 31; b) Salı, çarşamba, perşembe; 5'er kez; c) 5, 6, 12, 13, 19, 20, 26, 27",
-   "ilke": "Takvimde gün tekrarları sayılarak olaylar belirlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G08.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G08",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 5,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Hasan–Ali, Hasan–Efe, Kemal–Ali, Kemal–Efe; b) Pazartesi: 1 usta · 2 çırak = 2; salı: 2 · 2 = 4; çarşamba: 2 · 1 = 2. En az olan günler pazartesi ve çarşambadır.; c) Ali çarşamba günü de gelirse 2 usta · 2 çırak = 4 ikili olur."
   },
   {
    "no": 6,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 6,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG7",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "numaralı toplar",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki kavanozda 1'den 12'ye kadar numaralandırılmış toplar vardır. Kavanozdan bir top çekilecektir.",
+   "kok": "Kavanozdaki topların numaraları görülmektedir. Bir top çekilecek ve öğrenciler bu deney için olay cümleleri yazacaktır.",
+   "ilke": "Olay cümlesi, uygun durumları eksiksiz ve fazlasız belirlemelidir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Uygun durum sayısı 6 olan İKİ farklı olay yazınız.",
-     "beklenen": "Örnek: çift numara çekme {2, 4, 6, 8, 10, 12}; 12'nin böleni çekme {1, 2, 3, 4, 6, 12}; 6'dan küçük ya da 12 çekme gibi",
-     "puan": 4,
+     "kok": "**Uygun durumları tam olarak 3, 6, 9 ve 12 olan bir olay cümlesi yazınız.**",
+     "beklenen": "\"Çekilen topun numarası 3'ün katıdır.\"",
+     "puan": 3,
      "oy_no": "6.1.",
      "puanlama": {
-      "tam": "6.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: çift numara çekme {2, 4, 6, 8, 10, 12}; 12'nin böleni çekme {1, 2, 3, 4, 6, 12}; 6'dan küçük ya da 12 çekme gibi",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «çift numara çekme {2, 4, 6, 8, 10, 12}; 12'nin böleni çekme {1, 2, 3, 4, 6, 12}; 6'dan küçük ya da 12 çekme…»).",
+      "tam": "6.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "\"Çekilen topun numarası 3'ün katıdır.\"",
+      "kismi": "KISMİ PUAN (1 PUAN): Bu dört sayıyı da kapsayan ama başka sayıları da içeren bir cümle yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Uygun durum sayısı 0 olan bir olay yazınız.",
-     "beklenen": "Örnek: 13 numaralı top çekme",
-     "puan": 3,
+     "kok": "**Yalnız bir uygun durumu olan iki farklı olay cümlesi yazınız.**",
+     "beklenen": "Örnek: \"Numara 11'den büyüktür.\" (12); \"Numara hem çift hem asaldır.\" (2)",
+     "puan": 4,
      "oy_no": "6.2.",
      "puanlama": {
-      "tam": "6.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 13 numaralı top çekme",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "6.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: \"Numara 11'den büyüktür.\" (12); \"Numara hem çift hem asaldır.\" (2)",
+      "kismi": "KISMİ PUAN (2 PUAN): Bir doğru cümle yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Uygun durum sayısı 1 olan bir olay yazınız.",
-     "beklenen": "Örnek: 2'den küçük sayı çekme {1}; hem asal hem çift sayı çekme {2}",
+     "kok": "**\"Numaranın 2'nin ve 5'in katı olması\" olayının uygun durumlarını bulunuz.**",
+     "beklenen": "Yalnız 10",
      "puan": 3,
      "oy_no": "6.3.",
      "puanlama": {
       "tam": "6.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 2'den küçük sayı çekme {1}; hem asal hem çift sayı çekme {2}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («2'den küçük sayı çekme {1}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Yalnız 10",
+      "kismi": "KISMİ PUAN (1 PUAN): 2'nin katları ile 5'in katlarını ayrı ayrı yazıp ortak olanı seçmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: çift numara çekme {2, 4, 6, 8, 10, 12}; 12'nin böleni çekme {1, 2, 3, 4, 6, 12}; 6'dan küçük ya da 12 çekme gibi; b) Örnek: 13 numaralı top çekme; c) Örnek: 2'den küçük sayı çekme {1}; hem asal hem çift sayı çekme {2}",
-   "ilke": "Olay üretmek için olası durumlar içinde koşul tanımlanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
+   "beklenen": "a) \"Çekilen topun numarası 3'ün katıdır.\"; b) Örnek: \"Numara 11'den büyüktür.\" (12); \"Numara hem çift hem asaldır.\" (2); c) Yalnız 10",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G09.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G09",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 6,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 7,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 7,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "uyaran": "tablo",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde yüzlerinde 1, 1, 2, 3, 3, 3 sayıları bulunan özel bir zarın açınımı verilmiştir. Can aşağıdaki tabloyu hazırlamıştır.",
+   "kok": "Bir öğrenci, \"İki basamaklı 36'dan küçük sayılardan biri tutuluyor.\" deneyindeki olayların uygun durumlarını tabloya yazmıştır.",
+   "ilke": "Uygun durumlar, deneyin olası durumları arasından seçilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/007_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/007_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki hatalı satırları bulunuz.",
-     "beklenen": "Olası durumlar satırı (1–6 yazılmış) ve \"4'ten büyük\" satırı (5, 6 yazılmış) hatalıdır.",
+     "kok": "**Tablodaki hatalı satırı gerekçesiyle belirleyiniz.**",
+     "beklenen": "Tam kare satırı hatalıdır; 16 = 4², 25 = 5² uygundur ama 36, 36'dan küçük değildir.",
      "puan": 4,
      "oy_no": "7.1.",
      "puanlama": {
       "tam": "7.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Olası durumlar satırı (1–6 yazılmış) ve \"4'ten büyük\" satırı (5, 6 yazılmış) hatalıdır.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Olası durumlar satırı (1–6 yazılmış) ve \"4'ten büyük\"…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Tam kare satırı hatalıdır; 16 = 4², 25 = 5² uygundur ama 36, 36'dan küçük değildir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Satırı bulup gerekçesini yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı satırları düzeltiniz.",
-     "beklenen": "Olası durumlar {1, 2, 3}; 4'ten büyük sayı gelmesi olayına uygun durum yoktur.",
-     "puan": 3,
+     "kok": "**Hatalı satırı düzelterek yeniden yazınız.**",
+     "beklenen": "Tam kare: 16, 25",
+     "puan": 2,
      "oy_no": "7.2.",
      "puanlama": {
-      "tam": "7.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Olası durumlar {1, 2, 3}; 4'ten büyük sayı gelmesi olayına uygun durum yoktur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Olası durumlar {1, 2, 3}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "7.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Tam kare: 16, 25",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"3 gelmesi\" olayına uygun yüz sayısını yazınız.",
-     "beklenen": "3",
-     "puan": 3,
+     "kok": "**\"Rakamları aynı olan sayı\" olayının uygun durumlarını tabloya ekleyiniz.**",
+     "beklenen": "11, 22, 33",
+     "puan": 4,
      "oy_no": "7.3.",
      "puanlama": {
-      "tam": "7.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "7.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "11, 22, 33",
+      "kismi": "KISMİ PUAN (2 PUAN): Sayılardan ikisini yazan ya da 44'ü de ekleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Olası durumlar satırı (1–6 yazılmış) ve \"4'ten büyük\" satırı (5, 6 yazılmış) hatalıdır.; b) Olası durumlar {1, 2, 3}; 4'ten büyük sayı gelmesi olayına uygun durum yoktur.; c) 3",
-   "ilke": "Tekrarlı yüzlerde olası durumlar farklı sonuçlardır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G10.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G10",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Satır",
-     "Can'ın yazdığı"
-    ],
-    "satirlar": [
-     [
-      "Olası durumlar",
-      "{1, 2, 3, 4, 5, 6}"
-     ],
-     [
-      "Tek sayı gelmesi",
-      "{1, 3}"
-     ],
-     [
-      "4'ten büyük sayı gelmesi",
-      "{5, 6}"
-     ]
-    ]
-   },
-   "eski_no": 7,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Tam kare satırı hatalıdır; 16 = 4², 25 = 5² uygundur ama 36, 36'dan küçük değildir.; b) Tam kare: 16, 25; c) 11, 22, 33"
   },
   {
    "no": 8,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 8,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K3 metinden tabloya",
+   "kurgu": "KG7",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "yayla yemeği",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir binanın asansör paneli verilmiştir. Asansöre binen bir kişi rastgele bir düğmeye basacaktır.",
+   "kok": "Yaylaya çıkan bir ailenin haftalık yemek planında her akşam bir çorba ve bir ana yemek vardır. Çorbalar yoğurt ve domates, ana yemekler sebze, balık ve nohuttur.",
+   "ilke": "Tablonun her hücresi bir olası durumdur.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durumları küme olarak yazınız.",
-     "beklenen": "{−2, −1, 0, 1, 2, 3, 4, 5, 6, 7}",
-     "puan": 3,
+     "kok": "**Bir akşamın menüsü için olası durumları gösteren bir tablo çiziniz.**",
+     "beklenen": "2 satır (yoğurt, domates) ve 3 sütunlu (sebze, balık, nohut) tablo; her hücre bir menüdür.",
+     "puan": 4,
      "oy_no": "8.1.",
      "puanlama": {
-      "tam": "8.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{−2, −1, 0, 1, 2, 3, 4, 5, 6, 7}",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («{−2, −1, 0, 1, 2, 3, 4, 5, 6, 7}») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "8.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2 satır (yoğurt, domates) ve 3 sütunlu (sebze, balık, nohut) tablo; her hücre bir menüdür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Satır ve sütunları doğru kurup hücreleri eksik dolduran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aşağıdaki olayların uygun durumlarını yazınız: Bodrum kata inmek (negatif katlar), 5. kattan yukarı çıkmak.",
-     "beklenen": "{−2, −1}; {6, 7}",
-     "puan": 4,
+     "kok": "**Tablodaki menü sayısını bulunuz.**",
+     "beklenen": "6 menü",
+     "puan": 2,
      "oy_no": "8.2.",
      "puanlama": {
-      "tam": "8.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "{−2, −1}; {6, 7}",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («{−2, −1}; {6, 7}») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "8.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "6 menü",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Toplam kaç olası durum vardır?",
-     "beklenen": "10",
-     "puan": 3,
+     "kok": "**Balıkla yoğurt çorbasının birlikte istenmediği bir akşam için kalan menüleri yazınız.**",
+     "beklenen": "Yoğurt–sebze, yoğurt–nohut, domates–sebze, domates–balık, domates–nohut (5 menü)",
+     "puan": 4,
      "oy_no": "8.3.",
      "puanlama": {
-      "tam": "8.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "8.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yoğurt–sebze, yoğurt–nohut, domates–sebze, domates–balık, domates–nohut (5 menü)",
+      "kismi": "KISMİ PUAN (2 PUAN): Menü sayısını 5 bulup menüleri yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {−2, −1, 0, 1, 2, 3, 4, 5, 6, 7}; b) {−2, −1}; {6, 7}; c) 10",
-   "ilke": "Görseldeki bütün düğmeler olası durumlardır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G11.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G11",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 8,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 2 satır (yoğurt, domates) ve 3 sütunlu (sebze, balık, nohut) tablo; her hücre bir menüdür.; b) 6 menü; c) Yoğurt–sebze, yoğurt–nohut, domates–sebze, domates–balık, domates–nohut (5 menü)"
   },
   {
    "no": 9,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 9,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG16",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "takım panosu",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki rafta renkleri farklı kitaplar dizilidir. Raftan rastgele bir kitap alınacaktır.",
+   "kok": "Bir marangozun duvardaki takım panosunda aletler asılıdır. Marangoz panodan rastgele bir alet alıp türünü çırağına soracaktır.",
+   "ilke": "Bir türün son nesnesi kalkmadıkça tür, olası durum olarak kalır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci alet türlerini ve sayılarını yalnız görselden alır.",
+   "gorsel": "gorseller/M8511_O009.png",
+   "gorsel_istem": "A wooden tool pegboard seen straight from the front holding exactly 6 tools, well separated: 2 identical hammers, 3 identical screwdrivers, 1 pair of pliers. Nothing else on the board.",
    "parts": [
     {
      "label": "a",
-     "kok": "Renge göre olası durumları yazınız.",
-     "beklenen": "{kırmızı, mavi, yeşil, sarı}",
+     "kok": "**Aletin türü için olası durumları yazınız.**",
+     "beklenen": "Çekiç, tornavida, pense",
      "puan": 3,
      "oy_no": "9.1.",
      "puanlama": {
       "tam": "9.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{kırmızı, mavi, yeşil, sarı}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{kırmızı, mavi, yeşil, sarı}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Çekiç, tornavida, pense",
+      "kismi": "KISMİ PUAN (1 PUAN): Türlerden yalnız ikisini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Mavi kitap alma\" olayına uygun kitapları görselde işaretleyiniz ve sayısını yazınız.",
-     "beklenen": "Soldan 2., 4. ve 8. kitaplar → 3",
-     "puan": 4,
+     "kok": "**Tornavidaları görselde işaretleyerek kaç tane olduğunu yazınız.**",
+     "beklenen": "3 tornavida",
+     "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
-      "tam": "9.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Soldan 2., 4. ve 8. kitaplar → 3",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "9.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3 tornavida",
+      "kismi": "KISMİ PUAN (1 PUAN): Tornavidalardan yalnız bazılarını işaretleyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Kırmızı ya da sarı kitap alma\" olayına uygun kitap sayısını yazınız.",
-     "beklenen": "3 + 1 = 4",
-     "puan": 3,
+     "kok": "**Bir çekiç kaybolursa türe göre olası durum sayısının değişip değişmeyeceğini açıklayınız.**",
+     "beklenen": "Değişmez; panoda bir çekiç daha vardır, çekiç yine olası bir sonuçtur.",
+     "puan": 4,
      "oy_no": "9.3.",
      "puanlama": {
-      "tam": "9.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 + 1 = 4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 + 1 = 4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "9.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Değişmez; panoda bir çekiç daha vardır, çekiç yine olası bir sonuçtur.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Değişmez\" yazıp öteki çekici göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {kırmızı, mavi, yeşil, sarı}; b) Soldan 2., 4. ve 8. kitaplar → 3; c) 3 + 1 = 4",
-   "ilke": "Görselde olaya uyan nesneler tek tek işaretlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G12.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G12",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 9,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Çekiç, tornavida, pense; b) 3 tornavida; c) Değişmez; panoda bir çekiç daha vardır, çekiç yine olası bir sonuçtur."
   },
   {
    "no": 10,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 10,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG10",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "fotoğraf makinesi",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki puan çarkında sekiz eş dilim vardır. Zeynep: \"Bu çarkta 8 dilim var ama 5 farklı olası durum var.\" diyor.",
+   "kok": "Bir fotoğraf makinesinin üç çekim ayarı ve iki flaş ayarı vardır. Kullanma kılavuzunda \"Gece ayarında flaş kendiliğinden açılır, kapatılamaz.\" yazmaktadır. Tarık, \"Bu makinede 6 farklı ayar yapılabilir.\" diyor.",
+   "ilke": "Kısıtlanan ikili olası durum değildir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/010_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/010_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Zeynep'in yorumunu çarkta gördüklerinizle destekleyiniz.",
-     "beklenen": "Puanlar 0, 10, 20, 50, 100'dür; 10 üç dilimde, 20 iki dilimde yazılıdır.",
+     "kok": "**Yapılabilecek ayar ikililerini listeleyiniz.**",
+     "beklenen": "Portre–açık, portre–kapalı, manzara–açık, manzara–kapalı, gece–açık",
      "puan": 4,
      "oy_no": "10.1.",
      "puanlama": {
       "tam": "10.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Puanlar 0, 10, 20, 50, 100'dür; 10 üç dilimde, 20 iki dilimde yazılıdır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Puanlar 0, 10, 20, 50, 100'dür») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Portre–açık, portre–kapalı, manzara–açık, manzara–kapalı, gece–açık",
+      "kismi": "KISMİ PUAN (2 PUAN): En az üç ikiliyi doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"En az 20 puan kazanma\" olayına uygun durumları yazınız.",
-     "beklenen": "{20, 50, 100}",
+     "kok": "**Tarık'ın sözünün doğru olup olmadığını listenizi kullanarak değerlendiriniz.**",
+     "beklenen": "Doğru değildir; gece–kapalı ikilisi yapılamadığından 5 ayar vardır.",
      "puan": 3,
      "oy_no": "10.2.",
      "puanlama": {
       "tam": "10.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{20, 50, 100}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{20, 50, 100}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Doğru değildir; gece–kapalı ikilisi yapılamadığından 5 ayar vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Doğru değildir\" deyip gece ayarındaki kısıtı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"En az 20 puan kazanma\" olayına uygun dilim sayısını yazınız.",
-     "beklenen": "20 (2) + 50 (1) + 100 (1) = 4",
+     "kok": "**Tarık'ın sözünün doğru olması için kılavuzda ne değişmesi gerektiğini yazınız.**",
+     "beklenen": "Gece ayarında flaşın kapatılabilmesi gerekir; o zaman 3 · 2 = 6 olur.",
      "puan": 3,
      "oy_no": "10.3.",
      "puanlama": {
       "tam": "10.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "20 (2) + 50 (1) + 100 (1) = 4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («20 (2) + 50 (1) + 100 (1) = 4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Gece ayarında flaşın kapatılabilmesi gerekir; o zaman 3 · 2 = 6 olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Değişikliği yazıp 6 sonucunu göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Puanlar 0, 10, 20, 50, 100'dür; 10 üç dilimde, 20 iki dilimde yazılıdır.; b) {20, 50, 100}; c) 20 (2) + 50 (1) + 100 (1) = 4",
-   "ilke": "Durum sayısı ve dilim sayısı ayrı sayılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G13.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G13",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 10,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Portre–açık, portre–kapalı, manzara–açık, manzara–kapalı, gece–açık; b) Doğru değildir; gece–kapalı ikilisi yapılamadığından 5 ayar vardır.; c) Gece ayarında flaşın kapatılabilmesi gerekir; o zaman 3 · 2 = 6 olur."
   },
   {
    "no": 11,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 11,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "hastane fişi",
    "kok_tipi": "olumlu",
-   "kok": "Görselde O, L, A, S, I, L, I, K harflerinin yazılı olduğu kartlar verilmiştir. Kural: Her harf, kaç kartta yazılı olduğu kadar \"*\" ile kodlanacaktır (örneğin bir kartta yazılı harf *).",
+   "kok": "Bir hastanede sıra fişleri, bölüm harfi ve sıra numarasıyla basılıyor. Göz bölümü için G, kulak burun boğaz için K harfi kullanılıyor. Sıra numaraları 1'den başlayıp o günkü randevu sayısına kadar gidiyor.",
+   "ilke": "Fiş = bölüm harfi + sıra numarası.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/011_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/011_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Harfe göre olası durumları yazınız.",
-     "beklenen": "{O, L, A, S, I, K}",
+     "kok": "**Bugün basılabilecek fişlerin sayısını bulunuz.**",
+     "beklenen": "5 + 3 = 8 fiş",
      "puan": 3,
      "oy_no": "11.1.",
      "puanlama": {
       "tam": "11.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{O, L, A, S, I, K}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{O, L, A, S, I, K}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "5 + 3 = 8 fiş",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir bölümün fişlerini sayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her harfin kodunu yazınız.",
-     "beklenen": "O *, L **, A *, S *, I **, K *",
+     "kok": "**\"Fişte tek numara yazması\" olayına uygun fişleri listeleyiniz.**",
+     "beklenen": "G1, G3, G5, K1, K3",
      "puan": 4,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "O *, L **, A *, S *, I **, K *",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («O *, L **, A *, S *, I **, K *») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "G1, G3, G5, K1, K3",
+      "kismi": "KISMİ PUAN (2 PUAN): Bölümlerden yalnız birinin tek numaralı fişlerini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"** ile kodlanmış harf çekme\" olayına uygun durumları ve kart sayısını yazınız.",
-     "beklenen": "{L, I}; 4 kart",
+     "kok": "**Yarın yalnız K bölümünde 6 randevu olacağına göre bugünkü fişlerden hangilerinin yarın basılamayacağını belirleyiniz.**",
+     "beklenen": "G1, G2, G3, G4, G5",
      "puan": 3,
      "oy_no": "11.3.",
      "puanlama": {
       "tam": "11.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{L, I}; 4 kart",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{L, I}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "G1, G2, G3, G4, G5",
+      "kismi": "KISMİ PUAN (1 PUAN): G bölümünün fişlerini eksik yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {O, L, A, S, I, K}; b) O *, L **, A *, S *, I **, K *; c) {L, I}; 4 kart",
-   "ilke": "Olası durum ile o durumu veren kart sayısı birlikte incelenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G16.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G16",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 11,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 5 + 3 = 8 fiş; b) G1, G3, G5, K1, K3; c) G1, G2, G3, G4, G5"
   },
   {
    "no": 12,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 12,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG2",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "çark boyama",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çark sekiz eş dilime ayrılmış; dilimler kırmızı, mavi, yeşil ve sarı renklerle boyanmıştır.",
+   "kok": "Çark üretimi yapan bir öğrenci, sekiz eş dilimli çarkı dört renge boyamıştır. Çark çevrilip okun gösterdiği renge bakılmaktadır.",
+   "ilke": "Olası durum sayısı, bakılan özelliğe bağlıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Renge göre olası durumları ve her rengin dilim sayısını yazınız.",
+     "kok": "**Çarktaki renkleri ve her rengin dilim sayısını yazınız.**",
      "beklenen": "Kırmızı 3, mavi 2, yeşil 2, sarı 1",
      "puan": 3,
      "oy_no": "12.1.",
      "puanlama": {
       "tam": "12.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Kırmızı 3, mavi 2, yeşil 2, sarı 1",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kırmızı 3, mavi 2, yeşil 2, sarı 1») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Renkleri yazıp dilim sayılarını eksik bırakan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olası durumları aynı kalacak biçimde yeniden boyanmış bir 8 dilimli çark çiziniz; her rengin en az bir dilimi olsun ama dilim sayıları görseldekinden farklı olsun.",
-     "beklenen": "Örnek: kırmızı 2, mavi 2, yeşil 2, sarı 2",
-     "puan": 4,
+     "kok": "**Renge göre 2 olası durumu olan sekiz dilimli yeni bir çark çiziniz.**",
+     "beklenen": "Yalnız iki renk kullanılan her boyama kabul edilir (örnek: 5 kırmızı, 3 mavi).",
+     "puan": 3,
      "oy_no": "12.2.",
      "puanlama": {
-      "tam": "12.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: kırmızı 2, mavi 2, yeşil 2, sarı 2",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "12.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yalnız iki renk kullanılan her boyama kabul edilir (örnek: 5 kırmızı, 3 mavi).",
+      "kismi": "KISMİ PUAN (1 PUAN): Sekiz dilimli çark çizip ikiden çok renk kullanan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Olası durum sayısı 2 olan bir 8 dilimli çark modeli tarif ediniz.",
-     "beklenen": "Örnek: 4 kırmızı, 4 mavi dilim",
-     "puan": 3,
+     "kok": "**Dilimleri numaralandırmanın olası durum sayısını neden artırabileceğini açıklayınız.**",
+     "beklenen": "Aynı renkli dilimler farklı numara alır; gözlenen özellik numara olursa 8 farklı sonuç oluşur.",
+     "puan": 4,
      "oy_no": "12.3.",
      "puanlama": {
-      "tam": "12.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 4 kırmızı, 4 mavi dilim",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («4 kırmızı, 4 mavi dilim») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "12.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Aynı renkli dilimler farklı numara alır; gözlenen özellik numara olursa 8 farklı sonuç oluşur.",
+      "kismi": "KISMİ PUAN (2 PUAN): 8 sayısını yazıp özelliğin değiştiğini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Kırmızı 3, mavi 2, yeşil 2, sarı 1; b) Örnek: kırmızı 2, mavi 2, yeşil 2, sarı 2; c) Örnek: 4 kırmızı, 4 mavi dilim",
-   "ilke": "Olası durumlar renk çeşidine bağlıdır; dilim dağılımı değişebilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
+   "beklenen": "a) Kırmızı 3, mavi 2, yeşil 2, sarı 1; b) Yalnız iki renk kullanılan her boyama kabul edilir (örnek: 5 kırmızı, 3 mavi).; c) Aynı renkli dilimler farklı numara alır; gözlenen özellik numara olursa 8 farklı sonuç oluşur.",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G17.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G17",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 12,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 13,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 13,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K3 metinden tabloya",
+   "kurgu": "KG7",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "kura isimleri",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir kura kutusu ve altı isim kartı (Ali, Elif, Can, Zeynep, Emre, Defne) verilmiştir.",
+   "kok": "Altı öğrencinin adları kura kutusuna atılmıştır. Kutudan bir isim çekilecek ve adın son harfine bakılacaktır.",
+   "ilke": "Bakılan özellik isim değil, son harftir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durumları yazınız.",
-     "beklenen": "{Ali, Elif, Can, Zeynep, Emre, Defne}",
-     "puan": 3,
+     "kok": "**Son harfe göre olası durumları yazınız.**",
+     "beklenen": "i, f, n, p, e",
+     "puan": 4,
      "oy_no": "13.1.",
      "puanlama": {
-      "tam": "13.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{Ali, Elif, Can, Zeynep, Emre, Defne}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{Ali, Elif, Can, Zeynep, Emre, Defne}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "13.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "i, f, n, p, e",
+      "kismi": "KISMİ PUAN (2 PUAN): En az üç harfi doğru yazan ya da e harfini iki kez yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Adı 3 harfli olan öğrenci çekme\" olayına uygun durumları yazınız.",
-     "beklenen": "{Ali, Can}",
-     "puan": 3,
+     "kok": "**İsim sayısı ile olası durum sayısının neden farklı olduğunu açıklayınız.**",
+     "beklenen": "Emre ile Defne aynı harfle (e) bittiği için iki isim tek sonuç verir: 6 isim, 5 durum.",
+     "puan": 4,
      "oy_no": "13.2.",
      "puanlama": {
-      "tam": "13.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{Ali, Can}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{Ali, Can}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "13.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Emre ile Defne aynı harfle (e) bittiği için iki isim tek sonuç verir: 6 isim, 5 durum.",
+      "kismi": "KISMİ PUAN (2 PUAN): Sayıları 6 ve 5 bulup nedeni belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Adında \"e\" ya da \"E\" harfi bulunan öğrenci çekme\" olayına uygun durumları yazınız.",
-     "beklenen": "{Elif, Zeynep, Emre, Defne}",
-     "puan": 4,
+     "kok": "**Olası durum sayısını değiştirmeyecek yeni bir isim öneriniz.**",
+     "beklenen": "Örnek: Eren (n), Arif (f), Ece (e) — listedeki harflerden biriyle biten her isim",
+     "puan": 2,
      "oy_no": "13.3.",
      "puanlama": {
-      "tam": "13.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "{Elif, Zeynep, Emre, Defne}",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («{Elif, Zeynep, Emre, Defne}») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "13.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Örnek: Eren (n), Arif (f), Ece (e) — listedeki harflerden biriyle biten her isim",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {Ali, Elif, Can, Zeynep, Emre, Defne}; b) {Ali, Can}; c) {Elif, Zeynep, Emre, Defne}",
-   "ilke": "Olaya uygun durumlar koşula göre seçilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
+   "beklenen": "a) i, f, n, p, e; b) Emre ile Defne aynı harfle (e) bittiği için iki isim tek sonuç verir: 6 isim, 5 durum.; c) Örnek: Eren (n), Arif (f), Ece (e) — listedeki harflerden biriyle biten her isim",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G18.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G18",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 13,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 14,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 14,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG17",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kart ve para oyunu",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir taşıt ışığı ve bir yaya ışığı verilmiştir. İki ışığa aynı anda bakılıp (taşıt, yaya) biçiminde yazılacaktır.",
+   "kok": "Bir oyunda önce 1, 2, 3 yazılı kartlardan biri çekiliyor; sonra çekilen sayı kadar para atılıyor. Yalnız gelen tura sayısı yazılıyor.",
+   "ilke": "n para atılınca tura sayısı 0'dan n'ye kadar n + 1 değer alır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bütün olası durumları sistemli biçimde listeleyiniz.",
-     "beklenen": "(K, K), (K, Y), (S, K), (S, Y), (Y, K), (Y, Y) → 6 (K: kırmızı, S: sarı, Y: yeşil)",
-     "puan": 4,
+     "kok": "**1. adımda 1 çekilirse yazılabilecek tura sayılarını belirleyiniz.**",
+     "beklenen": "0, 1",
+     "puan": 2,
      "oy_no": "14.1.",
      "puanlama": {
-      "tam": "14.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "(K, K), (K, Y), (S, K), (S, Y), (Y, K), (Y, Y) → 6 (K: kırmızı, S: sarı, Y: yeşil)",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («(K, K), (K, Y), (S, K), (S, Y), (Y, K), (Y, Y) → 6 (K») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "14.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "0, 1",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Yayaların güvenle geçebilmesi\" (taşıt kırmızı, yaya yeşil) olayına uygun durumu yazınız.",
-     "beklenen": "(kırmızı, yeşil)",
-     "puan": 3,
+     "kok": "**2. adımda 2 ve 3 çekilirse yazılabilecek tura sayılarını bulunuz.**",
+     "beklenen": "2 için 0, 1, 2; 3 için 0, 1, 2, 3",
+     "puan": 4,
      "oy_no": "14.2.",
      "puanlama": {
-      "tam": "14.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(kırmızı, yeşil)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («(kırmızı, yeşil)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "14.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2 için 0, 1, 2; 3 için 0, 1, 2, 3",
+      "kismi": "KISMİ PUAN (2 PUAN): Kartlardan yalnız biri için doğru liste yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Gerçek hayatta tehlikeli olan bir durumu listeden seçip nedenini yazınız.",
-     "beklenen": "(yeşil, yeşil): taşıtlar ve yayalar aynı anda geçer.",
-     "puan": 3,
+     "kok": "**3. adımda (kart, tura sayısı) ikilileri için toplam olası durum sayısını hesaplayınız.**",
+     "beklenen": "2 + 3 + 4 = 9",
+     "puan": 4,
      "oy_no": "14.3.",
      "puanlama": {
-      "tam": "14.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(yeşil, yeşil): taşıtlar ve yayalar aynı anda geçer.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («(yeşil, yeşil)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "14.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2 + 3 + 4 = 9",
+      "kismi": "KISMİ PUAN (2 PUAN): Üç kartın durum sayılarını doğru yazıp toplamı yanlış bulan ya da 3 · 4 = 12 yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) (K, K), (K, Y), (S, K), (S, Y), (Y, K), (Y, Y) → 6 (K: kırmızı, S: sarı, Y: yeşil); b) (kırmızı, yeşil); c) (yeşil, yeşil): taşıtlar ve yayalar aynı anda geçer.",
-   "ilke": "İki aşamalı durumlar eşleştirilerek listelenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G20.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G20",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 14,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 0, 1; b) 2 için 0, 1, 2; 3 için 0, 1, 2, 3; c) 2 + 3 + 4 = 9"
   },
   {
    "no": 15,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 15,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "gün kartları",
    "kok_tipi": "olumlu",
-   "kok": "Görselde tek haneli bir şifreli kilit ve 0–9 rakamları verilmiştir.",
+   "kok": "Haftanın günleri kartlara yazılmıştır. Kartlardan biri çekilecek ve günün adındaki harf sayısına bakılacaktır.",
+   "ilke": "Yedi gün vardır ama harf sayılarından bazıları aynıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durum sayısını yazınız.",
-     "beklenen": "10",
+     "kok": "**Günlerin adlarındaki harf sayılarını yazınız.**",
+     "beklenen": "Pazartesi 9, salı 4, çarşamba 8, perşembe 8, cuma 4, cumartesi 9, pazar 5",
      "puan": 3,
      "oy_no": "15.1.",
      "puanlama": {
       "tam": "15.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Pazartesi 9, salı 4, çarşamba 8, perşembe 8, cuma 4, cumartesi 9, pazar 5",
+      "kismi": "KISMİ PUAN (1 PUAN): En az dört günü doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Asal rakam\", \"çift rakam\" ve \"5'ten büyük rakam\" olaylarının uygun durum sayılarını bulunuz.",
-     "beklenen": "Asal 4 (2, 3, 5, 7); çift 5 (0, 2, 4, 6, 8); 5'ten büyük 4 (6, 7, 8, 9)",
-     "puan": 4,
+     "kok": "**Harf sayısına göre olası durumları belirleyiniz.**",
+     "beklenen": "4, 5, 8, 9",
+     "puan": 3,
      "oy_no": "15.2.",
      "puanlama": {
-      "tam": "15.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Asal 4 (2, 3, 5, 7); çift 5 (0, 2, 4, 6, 8); 5'ten büyük 4 (6, 7, 8, 9)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Asal 4 (2, 3, 5, 7); çift 5 (0, 2, 4, 6, 8); 5'ten büyük 4…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "15.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4, 5, 8, 9",
+      "kismi": "KISMİ PUAN (1 PUAN): Yedi günün sayısını tekrarlarıyla yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu olaylardan hangisinin uygun durum sayısı en fazladır?",
-     "beklenen": "Çift rakam (5)",
-     "puan": 3,
+     "kok": "**\"Harf sayısının 8'den küçük olması\" olayına uygun kartları görselde işaretleyerek gerekçenizi yazınız.**",
+     "beklenen": "Salı (4), cuma (4), pazar (5); sayıları 8'den küçüktür.",
+     "puan": 4,
      "oy_no": "15.3.",
      "puanlama": {
-      "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çift rakam (5)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "15.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Salı (4), cuma (4), pazar (5); sayıları 8'den küçüktür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Kartlardan ikisini işaretleyen ya da çarşambayı da ekleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 10; b) Asal 4 (2, 3, 5, 7); çift 5 (0, 2, 4, 6, 8); 5'ten büyük 4 (6, 7, 8, 9); c) Çift rakam (5)",
-   "ilke": "Olaylar uygun durum sayılarıyla karşılaştırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G22.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G22",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 15,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Pazartesi 9, salı 4, çarşamba 8, perşembe 8, cuma 4, cumartesi 9, pazar 5; b) 4, 5, 8, 9; c) Salı (4), cuma (4), pazar (5); sayıları 8'den küçüktür.",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G26.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 16,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 16,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "su parkı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki torbada 2 kırmızı, 3 mavi, 1 yeşil ve 1 sarı top vardır. Emre aşağıdaki tabloyu hazırlamıştır.",
+   "kok": "Bir su parkında üç kaydırak ve iki havuz vardır. Kurala göre önce bir kaydırak, sonra bir havuz seçilir. Yusuf olası gezileri bulurken aşağıdaki çözümü yazmıştır.",
+   "ilke": "\"Ve\" ile yapılan seçimde her sonuç ötekilerle eşlenir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/016_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/016_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki hatalı hücreleri bulunuz.",
-     "beklenen": "Olası durum sayısı 7 değil 4 olmalı; \"mavi olmayan top\" sayısı 3 değil 4 olmalı.",
+     "kok": "**Yusuf'un hatalı olan ilk satırını gerekçesiyle belirleyiniz.**",
+     "beklenen": "2. satır; kaydırak ve havuz birlikte seçildiği için toplama değil eşleme (3 · 2) yapılmalıdır.",
      "puan": 4,
      "oy_no": "16.1.",
      "puanlama": {
       "tam": "16.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Olası durum sayısı 7 değil 4 olmalı; \"mavi olmayan top\" sayısı 3 değil 4 olmalı.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Olası durum sayısı 7 değil 4 olmalı; \"mavi olmayan top\"…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "2. satır; kaydırak ve havuz birlikte seçildiği için toplama değil eşleme (3 · 2) yapılmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Satırı bulup nedeni yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hataları düzeltiniz.",
-     "beklenen": "Olası durumlar {kırmızı, mavi, yeşil, sarı} → 4; mavi olmayan 2 + 1 + 1 = 4 top",
+     "kok": "**Doğru sonucu, gezileri listeleyerek gösteriniz.**",
+     "beklenen": "M-büyük, M-küçük, S-büyük, S-küçük, Y-büyük, Y-küçük: 6 gezi",
      "puan": 3,
      "oy_no": "16.2.",
      "puanlama": {
       "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Olası durumlar {kırmızı, mavi, yeşil, sarı} → 4; mavi olmayan 2 + 1 + 1 = 4 top",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Olası durumlar {kırmızı, mavi, yeşil, sarı} → 4; mavi…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "M-büyük, M-küçük, S-büyük, S-küçük, Y-büyük, Y-küçük: 6 gezi",
+      "kismi": "KISMİ PUAN (1 PUAN): 6 sonucunu yazıp listelemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Torbaya eklenecek hangi top olası durum sayısını değiştirir? Örnek veriniz.",
-     "beklenen": "Torbada olmayan bir renk, örneğin beyaz top",
+     "kok": "**Yusuf'un topladığı 5 sayısının hangi soruya cevap olacağını yazınız.**",
+     "beklenen": "\"Yalnız bir kaydırak ya da bir havuz seçilecekse kaç seçenek vardır?\"",
      "puan": 3,
      "oy_no": "16.3.",
      "puanlama": {
       "tam": "16.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Torbada olmayan bir renk, örneğin beyaz top",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Torbada olmayan bir renk, örneğin beyaz top») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "\"Yalnız bir kaydırak ya da bir havuz seçilecekse kaç seçenek vardır?\"",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Toplam eğlence sayısı\" deyip soru cümlesi kurmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Olası durum sayısı 7 değil 4 olmalı; \"mavi olmayan top\" sayısı 3 değil 4 olmalı.; b) Olası durumlar {kırmızı, mavi, yeşil, sarı} → 4; mavi olmayan 2 + 1 + 1 = 4 top; c) Torbada olmayan bir renk, örneğin beyaz top",
-   "ilke": "Renk çeşidi ile top sayısı ayrı sayılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G23.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G23",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Bilgi",
-     "Emre'nin yazdığı"
-    ],
-    "satirlar": [
-     [
-      "Olası durum sayısı (renk)",
-      "7"
-     ],
-     [
-      "Kırmızı top sayısı",
-      "2"
-     ],
-     [
-      "Mavi olmayan top sayısı",
-      "3"
-     ]
-    ]
-   },
-   "eski_no": 16,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 2. satır; kaydırak ve havuz birlikte seçildiği için toplama değil eşleme (3 · 2) yapılmalıdır.; b) M-büyük, M-küçük, S-büyük, S-küçük, Y-büyük, Y-küçük: 6 gezi; c) \"Yalnız bir kaydırak ya da bir havuz seçilecekse kaç seçenek vardır?\""
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 17,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "saksı grupları",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Emre'nin \"1–20 arasındaki kartlardan asal sayı yazılı kart çekme\" olayı için yazdığı çözüm verilmiştir.",
+   "kok": "Bir bahçıvan, elindeki 6 fidanı iki saksı grubuna ayıracaktır. Her grupta en az bir fidan olacak ve grupların yeri önemsenmeyecektir. Fidanlar birbirinin aynısıdır.",
+   "ilke": "Yer önemsiz olduğundan küçük gruptan başlanarak liste yazılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin listesindeki hataları yazınız.",
-     "beklenen": "1 asal değildir; 19 eksiktir.",
+     "kok": "**Olası ayırma biçimlerini listeleyiniz.**",
+     "beklenen": "1 ve 5, 2 ve 4, 3 ve 3",
      "puan": 4,
      "oy_no": "17.1.",
      "puanlama": {
       "tam": "17.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 asal değildir; 19 eksiktir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («1 asal değildir») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "1 ve 5, 2 ve 4, 3 ve 3",
+      "kismi": "KISMİ PUAN (2 PUAN): Biçimlerden ikisini yazan ya da 5 ve 1'i ayrıca sayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru listeyi yazınız.",
-     "beklenen": "2, 3, 5, 7, 11, 13, 17, 19",
-     "puan": 3,
+     "kok": "**Gruplar arasındaki farkın en az olduğu durumu belirleyiniz.**",
+     "beklenen": "3 ve 3; fark 0'dır.",
+     "puan": 2,
      "oy_no": "17.2.",
      "puanlama": {
-      "tam": "17.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2, 3, 5, 7, 11, 13, 17, 19",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («2, 3, 5, 7, 11, 13, 17, 19») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "17.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "3 ve 3; fark 0'dır.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Olaya uygun durum sayısını yazınız.",
-     "beklenen": "8",
-     "puan": 3,
+     "kok": "**Fidan sayısı 7 olduğunda olası ayırma sayısının değişip değişmeyeceğini listeleyerek açıklayınız.**",
+     "beklenen": "Değişmez: 1 ve 6, 2 ve 5, 3 ve 4 → yine 3 durum.",
+     "puan": 4,
      "oy_no": "17.3.",
      "puanlama": {
-      "tam": "17.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "17.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Değişmez: 1 ve 6, 2 ve 5, 3 ve 4 → yine 3 durum.",
+      "kismi": "KISMİ PUAN (2 PUAN): Listeyi yazıp önceki sayıyla karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1 asal değildir; 19 eksiktir.; b) 2, 3, 5, 7, 11, 13, 17, 19; c) 8",
-   "ilke": "Asal sayı tanımı dikkatle uygulanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G25.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G25",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 17,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 1 ve 5, 2 ve 4, 3 ve 3; b) 3 ve 3; fark 0'dır.; c) Değişmez: 1 ve 6, 2 ve 5, 3 ve 4 → yine 3 durum."
   },
   {
    "no": 18,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 18,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "gezi ilanı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde 1'den 30'a kadar sayıların yazılı olduğu bir tablo verilmiştir. Bir okulun çekilişinde 30 öğrenciye 1–30 arası numaralar verilmiş ve bir numara çekilecektir. Duyuru: \"Çekilen numara 3'ün katıysa sinema bileti, 5'in katıysa kitap, her ikisinin katıysa ikisi birden verilecektir.\"",
+   "kok": "Bir turizm firması Göreme gezisi için ilan vermiştir. İlanda kalkış şehri, ulaşım aracı ve gezi süresi seçenekleri bulunmaktadır.",
+   "ilke": "Şehirlere göre seçenekler ayrı sayılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/018_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/018_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Sinema bileti kazandıran numaraları yazınız.",
-     "beklenen": "3, 6, 9, 12, 15, 18, 21, 24, 27, 30 → 10 numara",
+     "kok": "**Uçakla yapılabilecek gezileri listeleyiniz.**",
+     "beklenen": "İzmir–uçak–2 gün, İzmir–uçak–3 gün",
      "puan": 3,
      "oy_no": "18.1.",
      "puanlama": {
       "tam": "18.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3, 6, 9, 12, 15, 18, 21, 24, 27, 30 → 10 numara",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («3, 6, 9, 12, 15, 18, 21, 24, 27, 30 → 10 numara») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "İzmir–uçak–2 gün, İzmir–uçak–3 gün",
+      "kismi": "KISMİ PUAN (1 PUAN): Bursa'dan da uçakla gidilebileceğini yazan ya da yalnız bir geziyi yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki ödülü birden kazandıran numaraları yazınız.",
-     "beklenen": "15, 30",
-     "puan": 3,
+     "kok": "**İlandaki bütün olası gezilerin sayısını bulunuz.**",
+     "beklenen": "İzmir: 2 araç · 2 süre = 4; Bursa: 1 araç · 2 süre = 2; toplam 6",
+     "puan": 4,
      "oy_no": "18.2.",
      "puanlama": {
-      "tam": "18.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "15, 30",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («15, 30») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "18.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "İzmir: 2 araç · 2 süre = 4; Bursa: 1 araç · 2 süre = 2; toplam 6",
+      "kismi": "KISMİ PUAN (2 PUAN): Şehirlerden yalnız birinin gezi sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Hiç ödül kazandırmayan numaraların sayısını bulunuz.",
-     "beklenen": "3'ün katı 10 + 5'in katı 6 − ortak 2 = 14 ödüllü; 30 − 14 = 16",
-     "puan": 4,
+     "kok": "**Firmaya, gezi sayısını 8'e çıkaracak bir öneri yazınız.**",
+     "beklenen": "Bursa'dan uçak seferi de konursa Bursa için 4 gezi olur, toplam 8'e çıkar.",
+     "puan": 3,
      "oy_no": "18.3.",
      "puanlama": {
-      "tam": "18.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3'ün katı 10 + 5'in katı 6 − ortak 2 = 14 ödüllü; 30 − 14 = 16",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («3'ün katı 10 + 5'in katı 6 − ortak 2 = 14 ödüllü; 30 − 14 =…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "18.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Bursa'dan uçak seferi de konursa Bursa için 4 gezi olur, toplam 8'e çıkar.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yeni seçenek önerip toplamı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 → 10 numara; b) 15, 30; c) 3'ün katı 10 + 5'in katı 6 − ortak 2 = 14 ödüllü; 30 − 14 = 16",
-   "ilke": "Koşullu olaylarda ortak durumlar iki kez sayılmaz.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G29.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G29",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "belge": {
-    "baslik": "ÇEKİLİŞ DUYURUSU",
-    "satirlar": [
-     "Numaralar: 1–30",
-     "3'ün katı: sinema bileti",
-     "5'in katı: kitap",
-     "Her ikisinin katı: iki ödül birden"
-    ]
-   },
-   "eski_no": 18,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) İzmir–uçak–2 gün, İzmir–uçak–3 gün; b) İzmir: 2 araç · 2 süre = 4; Bursa: 1 araç · 2 süre = 2; toplam 6; c) Bursa'dan uçak seferi de konursa Bursa için 4 gezi olur, toplam 8'e çıkar."
   },
   {
    "no": 19,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 19,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG8",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "oyun tasarımı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde 1'den 7'ye kadar numaralandırılmış yedi karttan üçü açık (2, 5, 7), dördü kapalıdır. Kapalı kartlardan biri çevrilecektir.",
+   "kok": "Bir oyun tasarımcısı, sonucu daima 4 farklı durumdan biri olan bir seçme aracı istiyor. Üç taslak hazırlanmıştır.",
+   "ilke": "Aynı araçta gözlenen özellik değişince durum sayısı değişebilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/019_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/019_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kapalı kartlarda yazabilecek sayıları yazınız.",
-     "beklenen": "{1, 3, 4, 6}",
-     "puan": 3,
+     "kok": "**Her taslak için olası durum sayısını bulunuz.**",
+     "beklenen": "K: 4 (1, 2, 3, 4); L: 3 (0, 1, 2 tura); M: 3 (mavi, sarı, mor)",
+     "puan": 4,
      "oy_no": "19.1.",
      "puanlama": {
-      "tam": "19.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{1, 3, 4, 6}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{1, 3, 4, 6}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "19.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "K: 4 (1, 2, 3, 4); L: 3 (0, 1, 2 tura); M: 3 (mavi, sarı, mor)",
+      "kismi": "KISMİ PUAN (2 PUAN): Taslaklardan yalnız ikisini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Tek sayı çıkması\" olayına uygun durumları yazınız.",
-     "beklenen": "{1, 3}",
+     "kok": "**İsteğe uyan taslağı gerekçesiyle seçiniz.**",
+     "beklenen": "K; dört farklı sayıdan biri gelir.",
      "puan": 3,
      "oy_no": "19.2.",
      "puanlama": {
       "tam": "19.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{1, 3}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{1, 3}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "K; dört farklı sayıdan biri gelir.",
+      "kismi": "KISMİ PUAN (1 PUAN): K'yi seçip gerekçe yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bir kapalı kart daha açılıp 4 çıkarsa kalan kapalı kartlar için olası durumları yazınız.",
-     "beklenen": "{1, 3, 6}",
-     "puan": 4,
+     "kok": "**L taslağında neye bakılırsa 4 olası durum oluşacağını açıklayınız.**",
+     "beklenen": "Paralar ayırt edilip sonuç sırayla yazılırsa YY, YT, TY, TT olur.",
+     "puan": 3,
      "oy_no": "19.3.",
      "puanlama": {
-      "tam": "19.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "{1, 3, 6}",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («{1, 3, 6}») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "19.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Paralar ayırt edilip sonuç sırayla yazılırsa YY, YT, TY, TT olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız \"4 sonuç\" yazıp sonuçları göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {1, 3, 4, 6}; b) {1, 3}; c) {1, 3, 6}",
-   "ilke": "Açılan kartlar olası durumları azaltır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G31.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G31",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 19,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) K: 4 (1, 2, 3, 4); L: 3 (0, 1, 2 tura); M: 3 (mavi, sarı, mor); b) K; dört farklı sayıdan biri gelir.; c) Paralar ayırt edilip sonuç sırayla yazılırsa YY, YT, TY, TT olur."
   },
   {
    "no": 20,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 20,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG11",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "sesli ve sessiz harfler",
    "kok_tipi": "olumlu",
-   "kok": "Görselde 101'den 112'ye kadar numaralı dolap anahtarlarının asılı olduğu pano verilmiştir. Kerem 105'ten büyük, Selin çift numaralı bir anahtar alırsa kazanacaktır.",
+   "kok": "Türk alfabesinden seçilen harflerle bir kutu hazırlanacaktır. Kutudan bir harf kartı çekilip harfin sesli ya da sessiz oluşuna bakılacaktır.",
+   "ilke": "Özelliğin alabileceği değer sayısı, olası durum sayısının üst sınırıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kerem'in kazanmasına uygun durumları yazınız.",
-     "beklenen": "106, 107, 108, 109, 110, 111, 112 → 7",
+     "kok": "**Bu özelliğe göre 2 olası durumu olan üç kartlık bir kutu yazınız.**",
+     "beklenen": "Örnek: A, E, K (en az bir sesli ve en az bir sessiz harf)",
      "puan": 3,
      "oy_no": "20.1.",
      "puanlama": {
       "tam": "20.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "106, 107, 108, 109, 110, 111, 112 → 7",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («106, 107, 108, 109, 110, 111, 112 → 7») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: A, E, K (en az bir sesli ve en az bir sessiz harf)",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç kart yazıp hepsini sesli ya da hepsini sessiz seçen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Selin'in kazanmasına uygun durumları yazınız.",
-     "beklenen": "102, 104, 106, 108, 110, 112 → 6",
+     "kok": "**Bu özelliğe göre 1 olası durumu olan üç kartlık bir kutu yazınız.**",
+     "beklenen": "Örnek: B, K, T ya da A, İ, O",
      "puan": 3,
      "oy_no": "20.2.",
      "puanlama": {
       "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "102, 104, 106, 108, 110, 112 → 6",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («102, 104, 106, 108, 110, 112 → 6») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: B, K, T ya da A, İ, O",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız iki kart yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Siz bu oyunda Kerem'in mi Selin'in mi koşulunu seçerdiniz? Uygun durum sayısına dayanarak gerekçelendiriniz.",
-     "beklenen": "Kerem'in koşulu; 7 > 6 uygun durum vardır.",
+     "kok": "**Kart sayısı artırılarak olası durum sayısının 3 yapılıp yapılamayacağını açıklayınız.**",
+     "beklenen": "Yapılamaz; bir harf ya seslidir ya sessizdir, üçüncü bir sonuç yoktur.",
      "puan": 4,
      "oy_no": "20.3.",
      "puanlama": {
       "tam": "20.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kerem'in koşulu; 7 > 6 uygun durum vardır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Kerem'in koşulu») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Yapılamaz; bir harf ya seslidir ya sessizdir, üçüncü bir sonuç yoktur.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Yapılamaz\" yazıp nedenini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 106, 107, 108, 109, 110, 111, 112 → 7; b) 102, 104, 106, 108, 110, 112 → 6; c) Kerem'in koşulu; 7 > 6 uygun durum vardır.",
-   "ilke": "Olaylar uygun durum sayılarıyla karşılaştırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G33.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G33",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 20,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Örnek: A, E, K (en az bir sesli ve en az bir sessiz harf); b) Örnek: B, K, T ya da A, İ, O; c) Yapılamaz; bir harf ya seslidir ya sessizdir, üçüncü bir sonuç yoktur."
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 21,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG18",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "meyve kasası",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki ödül çarkında on eş dilim vardır. Ali: \"Çarkta 10 dilim var ama yalnız 6 farklı sonuç çıkabilir.\" diyor.",
+   "kok": "Bir çiftçi, bahçesinden topladığı meyveleri tek kasaya koymuştur. Kasadan bir meyve alınıp türüne bakılacaktır. Komşusu, \"Elma çok fazla olduğuna göre alınan meyvenin elmadan başka bir şey olması olası değildir.\" diyor.",
+   "ilke": "Az sayıda olmak, olası olmamak demek değildir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/021_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/021_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin yorumunu çarkta gördüklerinizle destekleyiniz.",
-     "beklenen": "Sonuçlar 50, 100, 200, 500, Pas, Tekrar; 50, 100, 200 ve Pas ikişer dilimde yazılıdır.",
-     "puan": 4,
+     "kok": "**Meyvenin türü için olası durumları grafikten yararlanarak yazınız.**",
+     "beklenen": "Elma, armut, ayva",
+     "puan": 3,
      "oy_no": "21.1.",
      "puanlama": {
-      "tam": "21.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Sonuçlar 50, 100, 200, 500, Pas, Tekrar; 50, 100, 200 ve Pas ikişer dilimde yazılıdır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Sonuçlar 50, 100, 200, 500, Pas, Tekrar») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "21.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Elma, armut, ayva",
+      "kismi": "KISMİ PUAN (1 PUAN): Türlerden yalnız ikisini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"100 puandan fazla kazanma\" olayına uygun durumları yazınız.",
-     "beklenen": "{200, 500}",
-     "puan": 3,
+     "kok": "**Komşunun yorumunun doğru olup olmadığını gerekçesiyle değerlendiriniz.**",
+     "beklenen": "Doğru değildir; kasada 6 armut ve 2 ayva vardır, bunlar da alınabilir.",
+     "puan": 4,
      "oy_no": "21.2.",
      "puanlama": {
-      "tam": "21.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{200, 500}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{200, 500}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "21.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Doğru değildir; kasada 6 armut ve 2 ayva vardır, bunlar da alınabilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Doğru değildir\" yazıp grafikten veri göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu olaya uygun dilim sayısını yazınız.",
-     "beklenen": "200 (2) + 500 (1) = 3",
+     "kok": "**Komşunun sözünün doğru olacağı bir kasa tarif ediniz.**",
+     "beklenen": "Yalnız elma bulunan bir kasa",
      "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
       "tam": "21.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "200 (2) + 500 (1) = 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («200 (2) + 500 (1) = 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Yalnız elma bulunan bir kasa",
+      "kismi": "KISMİ PUAN (1 PUAN): Elmanın çok olduğu ama başka meyvelerin de bulunduğu bir kasa yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Sonuçlar 50, 100, 200, 500, Pas, Tekrar; 50, 100, 200 ve Pas ikişer dilimde yazılıdır.; b) {200, 500}; c) 200 (2) + 500 (1) = 3",
-   "ilke": "Farklı sonuç sayısı dilim sayısından az olabilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G35.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G35",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 21,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Elma, armut, ayva; b) Doğru değildir; kasada 6 armut ve 2 ayva vardır, bunlar da alınabilir.; c) Yalnız elma bulunan bir kasa"
   },
   {
    "no": 22,
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 22,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG9",
+   "zorluk": "zor",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "kayıp kart",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir bilgi yarışmasının Tarih (3), Bilim (4), Spor (2) ve Sanat (1) kartları verilmiştir.",
+   "kok": "Bir lisenin öğrenci kartında iki haneli bir kart kodu vardır. İlk hane kulüp harfi, ikinci hane kullanıcının kat numarasıdır. Kulüp harfleri T, M ve S; katlar 1, 2 ve 3'tür. Güvenlik görevlisi kayıp bir kartın kodunu bulmaya çalışıyor.",
+   "ilke": "Her yeni bilgi olası durumları azaltır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/022_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/022_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kategoriye göre olası durumları yazınız.",
-     "beklenen": "{Tarih, Bilim, Spor, Sanat}",
+     "kok": "**Hiçbir bilgi yokken kart kodu için olası durum sayısını bulunuz.**",
+     "beklenen": "3 · 3 = 9",
      "puan": 3,
      "oy_no": "22.1.",
      "puanlama": {
       "tam": "22.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{Tarih, Bilim, Spor, Sanat}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{Tarih, Bilim, Spor, Sanat}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "3 · 3 = 9",
+      "kismi": "KISMİ PUAN (1 PUAN): 3 + 3 = 6 yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Uygun kart sayısı 6 olan İKİ farklı olay yazınız.",
-     "beklenen": "Bilim ya da Spor (4 + 2); Tarih ya da Spor ya da Sanat (3 + 2 + 1)",
+     "kok": "**Tutanaktaki iki bilgiyle kalan olası kodları yazınız.**",
+     "beklenen": "T1, T3, S1, S3",
      "puan": 4,
      "oy_no": "22.2.",
      "puanlama": {
       "tam": "22.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Bilim ya da Spor (4 + 2); Tarih ya da Spor ya da Sanat (3 + 2 + 1)",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Bilim ya da Spor (4 + 2); Tarih ya da Spor ya da Sanat (3 + 2 + 1)»).",
+      "tam_cevap": "T1, T3, S1, S3",
+      "kismi": "KISMİ PUAN (2 PUAN): Bilgilerden yalnız birini kullanıp 6 kod yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Uygun kart sayısı 5 olan bir olay yazınız.",
-     "beklenen": "Örnek: Tarih ya da Spor (3 + 2); Bilim ya da Sanat (4 + 1)",
+     "kok": "**Kodu kesin olarak belirlemek için hangi iki sorunun sorulabileceğini yazınız.**",
+     "beklenen": "\"Kart sahibinin kulübü T mi, S mi?\" ve \"Kart sahibi 1. katta mı, 3. katta mı?\"",
      "puan": 3,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: Tarih ya da Spor (3 + 2); Bilim ya da Sanat (4 + 1)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Tarih ya da Spor (3 + 2); Bilim ya da Sanat (4 + 1)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "\"Kart sahibinin kulübü T mi, S mi?\" ve \"Kart sahibi 1. katta mı, 3. katta mı?\"",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir uygun soru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {Tarih, Bilim, Spor, Sanat}; b) Bilim ya da Spor (4 + 2); Tarih ya da Spor ya da Sanat (3 + 2 + 1); c) Örnek: Tarih ya da Spor (3 + 2); Bilim ya da Sanat (4 + 1)",
-   "ilke": "Kategoriler birleştirilerek olaylar oluşturulur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G36.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G36",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 22,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 3 · 3 = 9; b) T1, T3, S1, S3; c) \"Kart sahibinin kulübü T mi, S mi?\" ve \"Kart sahibi 1. katta mı, 3. katta mı?\""
   },
   {
    "no": 23,
    "tur": "açık uçlu",
-   "oyss_kalip": "K9 kural verilen kodlama",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 23,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K5 iki görüşü karşılaştır",
+   "kurgu": "KG10",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kupa maçı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki dallanmış ağaçta her kutudaki ifade doğruysa D, yanlışsa Y yolundan ilerlenmektedir.",
+   "kok": "Bir spikerin yarınki maç için söyledikleri hakkında iki öğrenci tartışıyor. Maçta beraberlik olursa penaltı atışlarına geçilecektir.\nAzra: \"Maçın galibi için 3 olası durum vardır: ev sahibi, konuk, berabere.\"\nBerke: \"Maçın galibi için 2 olası durum vardır.\"",
+   "ilke": "Olası durumlar, deneyin kuralına göre belirlenir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "En üstteki ifadeyi değerlendirip gerekçesini yazınız.",
-     "beklenen": "Y; zarda 6 olası durum vardır.",
-     "puan": 3,
+     "kok": "**Hangi öğrencinin haklı olduğunu nedenini yazarak belirleyiniz.**",
+     "beklenen": "Berke; berabere biterse penaltılarla kazanan belirlenir, galip ya ev sahibi ya konuk olur.",
+     "puan": 4,
      "oy_no": "23.1.",
      "puanlama": {
-      "tam": "23.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Y; zarda 6 olası durum vardır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Y») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "23.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Berke; berabere biterse penaltılarla kazanan belirlenir, galip ya ev sahibi ya konuk olur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Berke'yi seçip penaltı kuralını kullanmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İzlediğiniz yolu (D/Y dizisi) ve ulaştığınız çıkışı yazınız.",
-     "beklenen": "Y – D – Y → 6. çıkış",
-     "puan": 4,
+     "kok": "**Azra'nın listesinin doğru olacağı bir karşılaşma kuralı yazınız.**",
+     "beklenen": "Örnek: \"Lig maçında penaltı atılmaz, beraberlik sonuç sayılır.\"",
+     "puan": 3,
      "oy_no": "23.2.",
      "puanlama": {
-      "tam": "23.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Y – D – Y → 6. çıkış",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «Y – D – Y → 6. çıkış»).",
+      "tam": "23.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: \"Lig maçında penaltı atılmaz, beraberlik sonuç sayılır.\"",
+      "kismi": "KISMİ PUAN (1 PUAN): Beraberliğin kabul edildiğini söyleyip kural cümlesi kurmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ağaçtaki \"Zarda 0 gelebilir.\" ifadesini doğru bir ifadeye dönüştürünüz ve gerekçesini yazınız.",
-     "beklenen": "Zarda 0 gelemez; zarın yüzlerinde 1–6 sayıları vardır.",
+     "kok": "**\"Maçın penaltılara kalıp kalmaması\" için olası durumları yazınız.**",
+     "beklenen": "Penaltılara kalır, penaltılara kalmaz",
      "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
       "tam": "23.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Zarda 0 gelemez; zarın yüzlerinde 1–6 sayıları vardır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Zarda 0 gelemez») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Penaltılara kalır, penaltılara kalmaz",
+      "kismi": "KISMİ PUAN (1 PUAN): Durumlardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Y; zarda 6 olası durum vardır.; b) Y – D – Y → 6. çıkış; c) Zarda 0 gelemez; zarın yüzlerinde 1–6 sayıları vardır.",
-   "ilke": "Her ifade olası durum bilgisiyle sınanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G38.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8511_G38",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 23,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Berke; berabere biterse penaltılarla kazanan belirlenir, galip ya ev sahibi ya konuk olur.; b) Örnek: \"Lig maçında penaltı atılmaz, beraberlik sonuç sayılır.\"; c) Penaltılara kalır, penaltılara kalmaz"
   },
   {
    "no": 24,
    "tur": "açık uçlu",
-   "oyss_kalip": "K16 adım listesi",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 24,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6 yeni duruma uygula",
+   "kurgu": "KG5",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "şarj göstergesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir dondurmacıda külah ya da kâse seçilebilir; dondurma çeşitleri çikolata, vanilya ve çilektir. Bir müşteri bir kap ve bir çeşit seçecektir.",
+   "kok": "Taşınabilir bir şarj aletinin göstergesinde dört küçük ışık vardır. Işıklar soldan sağa sırayla yanar; bir ışık yanmadan sağındaki yanmaz.",
+   "ilke": "Sıra kuralı, görülebilecek görünümleri 5'e indirir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci yanan ışık sayısını yalnız görselden alır.",
+   "gorsel": "gorseller/M8511_O024.png",
+   "gorsel_istem": "Close-up of a small white portable phone charger seen from above, with a row of exactly 4 small round indicator lights: the first 2 from the left are glowing green, the last 2 are off and grey. No text or logo.",
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durumları sistemli biçimde listeleyiniz.",
-     "beklenen": "Külah–çikolata, külah–vanilya, külah–çilek, kâse–çikolata, kâse–vanilya, kâse–çilek → 6",
+     "kok": "**Göstergede görülebilecek durumları, yanan ışığı ● ve sönüğü ○ ile göstererek yazınız.**",
+     "beklenen": "○○○○, ●○○○, ●●○○, ●●●○, ●●●●",
      "puan": 4,
      "oy_no": "24.1.",
      "puanlama": {
       "tam": "24.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Külah–çikolata, külah–vanilya, külah–çilek, kâse–çikolata, kâse–vanilya, kâse–çilek → 6",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Külah–çikolata, külah–vanilya, külah–çilek, kâse–çikolata,…») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "○○○○, ●○○○, ●●○○, ●●●○, ●●●●",
+      "kismi": "KISMİ PUAN (2 PUAN): Durumlardan en az üçünü doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Kâse seçme\" olayına uygun durumları yazınız.",
-     "beklenen": "Kâse–çikolata, kâse–vanilya, kâse–çilek",
+     "kok": "**Fotoğraftaki göstergeden sonra şarj arttıkça görülebilecek durumları belirleyiniz.**",
+     "beklenen": "●●●○ ve ●●●●",
      "puan": 3,
      "oy_no": "24.2.",
      "puanlama": {
       "tam": "24.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kâse–çikolata, kâse–vanilya, kâse–çilek",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kâse–çikolata, kâse–vanilya, kâse–çilek») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "●●●○ ve ●●●●",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir sonraki durumu yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dükkâna karamelli çeşit eklenirse olası durum sayısı kaç olur?",
-     "beklenen": "2 · 4 = 8",
+     "kok": "**Işıklar sırayla yanma kuralına uymasaydı durum sayısının nasıl değişeceğini açıklayınız.**",
+     "beklenen": "Artardı; örneğin ○●○○ ya da ●○●○ gibi yeni görünümler de oluşurdu.",
      "puan": 3,
      "oy_no": "24.3.",
      "puanlama": {
       "tam": "24.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2 · 4 = 8",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 · 4 = 8») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Artardı; örneğin ○●○○ ya da ●○●○ gibi yeni görünümler de oluşurdu.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Artardı\" yazıp örnek vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Külah–çikolata, külah–vanilya, külah–çilek, kâse–çikolata, kâse–vanilya, kâse–çilek → 6; b) Kâse–çikolata, kâse–vanilya, kâse–çilek; c) 2 · 4 = 8",
-   "ilke": "İki seçimli durumlarda her seçenek her seçenekle eşleştirilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 24,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) ○○○○, ●○○○, ●●○○, ●●●○, ●●●●; b) ●●●○ ve ●●●●; c) Artardı; örneğin ○●○○ ya da ●○●○ gibi yeni görünümler de oluşurdu."
   },
   {
    "no": 25,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
-   "zorluk": "kolay",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 25,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K11 iki temsili karşılaştır",
+   "kurgu": "KG12",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "doğum günü paketi",
    "kok_tipi": "olumlu",
-   "kok": "Bir sınıfta 1'den 25'e kadar numaralı öğrencilerden biri kura ile tahtaya kaldırılacaktır.",
+   "kok": "Bir kitapçı, doğum günü paketi hazırlarken bir kitap ve bir ayraç seçtiriyor. Seçenekleri iki çalışan farklı biçimde göstermiştir: birincisi liste, ikincisi tablo yapmıştır. Listede bir ikili unutulmuştur.",
+   "ilke": "Tablo, ikililerin eksiksiz yazılmasını sağlar.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/025_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/025_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durum sayısını yazınız.",
-     "beklenen": "25",
+     "kok": "**Birinci çalışanın listesinde unutulan ikiliyi bulunuz.**",
+     "beklenen": "Öykü–kâğıt",
      "puan": 3,
      "oy_no": "25.1.",
      "puanlama": {
       "tam": "25.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "25",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Öykü–kâğıt",
+      "kismi": "KISMİ PUAN (1 PUAN): Tablodaki dört ikiliyi yazıp eksik olanı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Numarası 20'den büyük olan öğrenci seçilmesi\" olayına uygun durumları yazınız.",
-     "beklenen": "{21, 22, 23, 24, 25}",
-     "puan": 3,
+     "kok": "**Eksik ikiliyi bulmanın tabloda neden daha kolay olduğunu açıklayınız.**",
+     "beklenen": "Tabloda her kitap satırı ile her ayraç sütunu için bir hücre vardır; boş kalan hücre hemen görülür.",
+     "puan": 4,
      "oy_no": "25.2.",
      "puanlama": {
-      "tam": "25.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{21, 22, 23, 24, 25}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{21, 22, 23, 24, 25}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "25.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Tabloda her kitap satırı ile her ayraç sütunu için bir hücre vardır; boş kalan hücre hemen görülür.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Daha düzenli\" deyip satır ve sütun ilişkisinden söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Numarası tek basamaklı olan öğrenci seçilmesi\" olayına uygun durum sayısını yazınız.",
-     "beklenen": "9",
-     "puan": 4,
+     "kok": "**Metal ayraç da satışa çıkarsa toplam paket sayısını hesaplayınız.**",
+     "beklenen": "2 kitap · 3 ayraç = 6 paket",
+     "puan": 3,
      "oy_no": "25.3.",
      "puanlama": {
-      "tam": "25.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "9",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "25.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2 kitap · 3 ayraç = 6 paket",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız eklenen 2 paketi yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 25; b) {21, 22, 23, 24, 25}; c) 9",
-   "ilke": "Sınırlar dikkate alınarak sayılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 25,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Öykü–kâğıt; b) Tabloda her kitap satırı ile her ayraç sütunu için bir hücre vardır; boş kalan hücre hemen görülür.; c) 2 kitap · 3 ayraç = 6 paket"
   },
   {
    "no": 26,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 26,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K12 deney tasarla",
+   "kurgu": "KG11",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "düğme düşürme",
    "kok_tipi": "olumlu",
-   "kok": "Can, \"Bir torbada 5 kırmızı ve 1 mavi top var. Çekilen topun rengine göre olası durumlar {kırmızı, kırmızı, kırmızı, kırmızı, kırmızı, mavi}'dir.\" diye yazmıştır.",
+   "kok": "Bir öğrenci grubu, bir düğme düşürüldüğünde hangi yüzünün üste geleceğini gözlemek istiyor. Düğmenin bir yüzü parlak, öteki yüzü mattır.",
+   "ilke": "Ayırt edilen iki nesnenin sonuçları sıralı yazılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın hatası nedir?",
-     "beklenen": "Aynı renkli topları ayrı durum olarak yazmıştır.",
-     "puan": 4,
+     "kok": "**Bu deneyin olası durumlarını yazınız.**",
+     "beklenen": "Parlak yüz üstte, mat yüz üstte",
+     "puan": 2,
      "oy_no": "26.1.",
      "puanlama": {
-      "tam": "26.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Aynı renkli topları ayrı durum olarak yazmıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «Aynı renkli topları ayrı durum olarak yazmıştır»).",
+      "tam": "26.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Parlak yüz üstte, mat yüz üstte",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru olası durumları yazınız.",
-     "beklenen": "{kırmızı, mavi}",
-     "puan": 3,
+     "kok": "**İki düğme birlikte düşürülürse sonuçları düğmeleri ayırt ederek listeleyiniz.**",
+     "beklenen": "PP, PM, MP, MM",
+     "puan": 4,
      "oy_no": "26.2.",
      "puanlama": {
-      "tam": "26.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{kırmızı, mavi}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{kırmızı, mavi}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "26.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "PP, PM, MP, MM",
+      "kismi": "KISMİ PUAN (2 PUAN): PM ile MP'yi aynı sayıp 3 sonuç yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Kırmızı top çekme\" olayına uygun top sayısını yazınız.",
-     "beklenen": "5",
-     "puan": 3,
+     "kok": "**Düğmelerin hangisinin birinci olduğunu gözlemde karıştırmamak için bir önlem öneriniz.**",
+     "beklenen": "Örnek: Farklı renkte iki düğme kullanılır; kırmızı birinci, beyaz ikinci yazılır.",
+     "puan": 4,
      "oy_no": "26.3.",
      "puanlama": {
-      "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "26.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: Farklı renkte iki düğme kullanılır; kırmızı birinci, beyaz ikinci yazılır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Düğmelerin işaretleneceğini söyleyip sırayı nasıl yazacağını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Aynı renkli topları ayrı durum olarak yazmıştır.; b) {kırmızı, mavi}; c) 5",
-   "ilke": "Renk durumları ile top sayısı ayrıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 26,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Parlak yüz üstte, mat yüz üstte; b) PP, PM, MP, MM; c) Örnek: Farklı renkte iki düğme kullanılır; kırmızı birinci, beyaz ikinci yazılır."
   },
   {
    "no": 27,
    "tur": "açık uçlu",
-   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 27,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "kurgu": "KG6",
    "zorluk": "zor",
-   "uyaran": "belge",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "toplam tablosu",
    "kok_tipi": "olumlu",
-   "kok": "Bir sinema salonunun bilet satış ekranında boş koltuklar listelenmiştir. Bir müşteri boş koltuklardan birini rastgele seçecektir.",
+   "kok": "Bir öğrenci iki zar atıldığında elde edilen toplamları tabloya yazarken birkaç yeri yanlış doldurmuştur. Tablo yalnız 1, 2 ve 3 sayıları için hazırlanmıştır.",
+   "ilke": "Hücreler satır ve sütun sayılarının toplamıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/027_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/027_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durum sayısını yazınız.",
-     "beklenen": "8",
-     "puan": 3,
+     "kok": "**Tablodaki hatalı hücreleri doğru değerleriyle yazınız.**",
+     "beklenen": "2 + 3 hücresi 6 değil 5; 3 + 3 hücresi 9 değil 6 olmalıdır.",
+     "puan": 4,
      "oy_no": "27.1.",
      "puanlama": {
-      "tam": "27.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "27.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2 + 3 hücresi 6 değil 5; 3 + 3 hücresi 9 değil 6 olmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hücrelerden yalnız birini düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Ön sıralardan (A ya da B) koltuk seçme\" olayına uygun durumları yazınız.",
-     "beklenen": "A3, A7, B2, B5 → 4",
+     "kok": "**Hatalı hücrelerde yapılan işlemi açıklayınız.**",
+     "beklenen": "Sayılar toplanacağı yerde çarpılmıştır: 2 · 3 = 6, 3 · 3 = 9.",
      "puan": 3,
      "oy_no": "27.2.",
      "puanlama": {
       "tam": "27.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A3, A7, B2, B5 → 4",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A3, A7, B2, B5 → 4») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Sayılar toplanacağı yerde çarpılmıştır: 2 · 3 = 6, 3 · 3 = 9.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış toplamış\" yazıp çarpmayı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Çift numaralı koltuk seçme\" olayına uygun durumları yazınız.",
-     "beklenen": "B2, C4, D8 → 3",
-     "puan": 4,
+     "kok": "**Doğru tabloda toplam için olası durumları yazınız.**",
+     "beklenen": "2, 3, 4, 5, 6",
+     "puan": 3,
      "oy_no": "27.3.",
      "puanlama": {
-      "tam": "27.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "B2, C4, D8 → 3",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («B2, C4, D8 → 3») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "27.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2, 3, 4, 5, 6",
+      "kismi": "KISMİ PUAN (1 PUAN): Dokuz hücreyi tekrarlarıyla yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 8; b) A3, A7, B2, B5 → 4; c) B2, C4, D8 → 3",
-   "ilke": "Belgedeki bilgiler olası durum listesine dönüştürülür.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "belge": {
-    "baslik": "SALON 3 · 20.30 SEANSI",
-    "satirlar": [
-     "Boş koltuklar:",
-     "A3, A7, B2, B5, C1, C4, D8, D9"
-    ]
-   },
-   "eski_no": 27,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 2 + 3 hücresi 6 değil 5; 3 + 3 hücresi 9 değil 6 olmalıdır.; b) Sayılar toplanacağı yerde çarpılmıştır: 2 · 3 = 6, 3 · 3 = 9.; c) 2, 3, 4, 5, 6"
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 28,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6 yeni duruma uygula",
+   "kurgu": "KG3",
    "zorluk": "kolay",
-   "uyaran": "yok",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "belediye seçimi",
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci okula yürüyerek, bisikletle, otobüsle ya da servisle gelebilmektedir.",
+   "kok": "Belediye başkanlığı seçimi için üç aday vardır ve seçimi yalnız bir aday kazanacaktır. Adayların afişleri asılmıştır.",
+   "ilke": "İki sıra yazılırken aynı aday iki kez kullanılamaz.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durumları yazınız.",
-     "beklenen": "{yürüyerek, bisikletle, otobüsle, servisle}",
+     "kok": "**Seçimi kazanan aday için olası durumları yazınız.**",
+     "beklenen": "Defne, Can, Zeynep",
      "puan": 3,
      "oy_no": "28.1.",
      "puanlama": {
       "tam": "28.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{yürüyerek, bisikletle, otobüsle, servisle}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{yürüyerek, bisikletle, otobüsle, servisle}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Defne, Can, Zeynep",
+      "kismi": "KISMİ PUAN (1 PUAN): Adaylardan ikisini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Motorlu bir taşıtla gelme\" olayına uygun durumları yazınız.",
-     "beklenen": "{otobüsle, servisle}",
-     "puan": 3,
+     "kok": "**Seçimde birinci ve ikinci olan adayların sırayla yazıldığı kaç olası durum olduğunu listeleyerek bulunuz.**",
+     "beklenen": "DC, DZ, CD, CZ, ZD, ZC → 6 durum",
+     "puan": 4,
      "oy_no": "28.2.",
      "puanlama": {
-      "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{otobüsle, servisle}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{otobüsle, servisle}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "28.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "DC, DZ, CD, CZ, ZD, ZC → 6 durum",
+      "kismi": "KISMİ PUAN (2 PUAN): En az üç sıralı ikili yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Okul servisi kaldırılırsa olası durum sayısı kaç olur?",
-     "beklenen": "3",
-     "puan": 4,
+     "kok": "**Can'ın ilk iki sırada yer alamadığı durumları belirleyiniz.**",
+     "beklenen": "DZ ve ZD",
+     "puan": 3,
      "oy_no": "28.3.",
      "puanlama": {
-      "tam": "28.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («3») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "28.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "DZ ve ZD",
+      "kismi": "KISMİ PUAN (1 PUAN): Durumlardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {yürüyerek, bisikletle, otobüsle, servisle}; b) {otobüsle, servisle}; c) 3",
-   "ilke": "Seçenek azalınca olası durumlar azalır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 28,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Defne, Can, Zeynep; b) DC, DZ, CD, CZ, ZD, ZC → 6 durum; c) DZ ve ZD",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G19.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 29,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 29,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG7",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "koyun ağılı",
    "kok_tipi": "olumlu",
-   "kok": "Bir öğretmen, olası durumları {1, 2, 3} olan ama 6 yüzü bulunan bir zar tasarlanmasını istiyor.",
+   "kok": "Bir çobanın dört koyunu, iki kapılı bir ağıldan tek tek çıkacaktır. Çoban yalnız sol ve sağ kapıdan kaçar koyun çıktığını yazacaktır.",
+   "ilke": "İki sayının toplamı hep 4'tür.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bu koşula uyan bir zarın yüzlerine yazılacak sayıları yazınız.",
-     "beklenen": "Örnek: 1, 1, 2, 2, 3, 3",
-     "puan": 3,
+     "kok": "**Yazılabilecek (sol, sağ) sonuçlarını listeleyiniz.**",
+     "beklenen": "(0, 4), (1, 3), (2, 2), (3, 1), (4, 0)",
+     "puan": 4,
      "oy_no": "29.1.",
      "puanlama": {
-      "tam": "29.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 1, 1, 2, 2, 3, 3",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1, 1, 2, 2, 3, 3») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "29.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "(0, 4), (1, 3), (2, 2), (3, 1), (4, 0)",
+      "kismi": "KISMİ PUAN (2 PUAN): Sonuçlardan en az üçünü yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu zarın açınımını çiziniz ve yüzlere sayıları yerleştiriniz.",
-     "beklenen": "Altı kareden oluşan bir zar açınımı; yüzlerde 1, 2, 3 sayıları, her biri en az bir kez.",
-     "puan": 4,
+     "kok": "**Bu sonuçları koordinat sisteminde ya da bir tabloda gösteriniz.**",
+     "beklenen": "Yatayda sol, dikeyde sağ sayısı olmak üzere beş nokta ya da beş satırlık tablo",
+     "puan": 3,
      "oy_no": "29.2.",
      "puanlama": {
-      "tam": "29.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Altı kareden oluşan bir zar açınımı; yüzlerde 1, 2, 3 sayıları, her biri en az bir kez.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "29.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yatayda sol, dikeyde sağ sayısı olmak üzere beş nokta ya da beş satırlık tablo",
+      "kismi": "KISMİ PUAN (1 PUAN): Sonuçların en az üçünü doğru gösteren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"3 gelmesi\" olayına uygun yüz sayısı 3 olan bir tasarım yazınız.",
-     "beklenen": "1, 2, 2, 3, 3, 3 ya da 1, 1, 2, 3, 3, 3",
+     "kok": "**\"Sol kapıdan daha çok koyun çıkması\" olayına uygun sonuçları belirleyiniz.**",
+     "beklenen": "(3, 1) ve (4, 0)",
      "puan": 3,
      "oy_no": "29.3.",
      "puanlama": {
       "tam": "29.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1, 2, 2, 3, 3, 3 ya da 1, 1, 2, 3, 3, 3",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1, 2, 2, 3, 3, 3 ya da 1, 1, 2, 3, 3, 3») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "(3, 1) ve (4, 0)",
+      "kismi": "KISMİ PUAN (1 PUAN): Sonuçlardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: 1, 1, 2, 2, 3, 3; b) Altı kareden oluşan bir zar açınımı; yüzlerde 1, 2, 3 sayıları, her biri en az bir kez.; c) 1, 2, 2, 3, 3, 3 ya da 1, 1, 2, 3, 3, 3",
-   "ilke": "Olası durumlar yüzlerdeki farklı sayılardır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 29,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) (0, 4), (1, 3), (2, 2), (3, 1), (4, 0); b) Yatayda sol, dikeyde sağ sayısı olmak üzere beş nokta ya da beş satırlık tablo; c) (3, 1) ve (4, 0)"
   },
   {
    "no": 30,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
-   "zorluk": "orta",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 30,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K5 iki görüşü karşılaştır",
+   "kurgu": "KG2",
+   "zorluk": "zor",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "haber sitesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir oyunda Ali bir zar, Elif bir madeni para atacaktır. Oyun yöneticisi \"Olası durumu daha çok olan deneyi yapan kişi ilk başlayacak.\" diyor.",
+   "kok": "Bir haber sitesinde yayımlanan hava durumu sembolleri için iki editör anlaşamıyor. Gökhan \"Yarın için 4 sembolden biri görünür, 4 olası durum vardır.\" diyor. Sevda ise \"Yağış olup olmadığına bakarsak 2 olası durum vardır.\" diyor.",
+   "ilke": "Olası durumlar bakılan özelliğe göre yazılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin ve Elif'in deneylerinin olası durumlarını yazınız.",
-     "beklenen": "Ali: {1, 2, 3, 4, 5, 6}; Elif: {yazı, tura}",
-     "puan": 4,
+     "kok": "**Gökhan'ın 4 durumunu sembollere bakarak yazınız.**",
+     "beklenen": "Güneşli, bulutlu, yağmurlu, karlı",
+     "puan": 2,
      "oy_no": "30.1.",
      "puanlama": {
-      "tam": "30.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Ali: {1, 2, 3, 4, 5, 6}; Elif: {yazı, tura}",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Ali») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "30.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Güneşli, bulutlu, yağmurlu, karlı",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi öğrenci ilk başlar? Gerekçesiyle yazınız.",
-     "beklenen": "Ali; 6 > 2",
-     "puan": 3,
+     "kok": "**Sevda'nın iki durumunun her birine hangi sembollerin girdiğini belirleyiniz.**",
+     "beklenen": "Yağışlı: yağmurlu, karlı; yağışsız: güneşli, bulutlu",
+     "puan": 4,
      "oy_no": "30.2.",
      "puanlama": {
-      "tam": "30.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ali; 6 > 2",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Ali») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "30.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yağışlı: yağmurlu, karlı; yağışsız: güneşli, bulutlu",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız yağışlı ya da yalnız yağışsız grubu doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Elif'in ilk başlayabilmesi için madeni para yerine kullanabileceği bir araç öneriniz.",
-     "beklenen": "Örnek: 8 farklı sayılı bir çark ya da 1–10 kartları",
-     "puan": 3,
+     "kok": "**İki editörün de haklı olup olamayacağını gerekçesiyle değerlendiriniz.**",
+     "beklenen": "İkisi de haklıdır; aynı güne farklı özelliklerle (sembol, yağış) bakmaktadırlar.",
+     "puan": 4,
      "oy_no": "30.3.",
      "puanlama": {
-      "tam": "30.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 8 farklı sayılı bir çark ya da 1–10 kartları",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «8 farklı sayılı bir çark ya da 1–10 kartları»).",
+      "tam": "30.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "İkisi de haklıdır; aynı güne farklı özelliklerle (sembol, yağış) bakmaktadırlar.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"İkisi de haklı\" yazıp özelliklerin farklı olduğunu belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ali: {1, 2, 3, 4, 5, 6}; Elif: {yazı, tura}; b) Ali; 6 > 2; c) Örnek: 8 farklı sayılı bir çark ya da 1–10 kartları",
-   "ilke": "Deneyler olası durum sayılarıyla karşılaştırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 30,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Güneşli, bulutlu, yağmurlu, karlı; b) Yağışlı: yağmurlu, karlı; yağışsız: güneşli, bulutlu; c) İkisi de haklıdır; aynı güne farklı özelliklerle (sembol, yağış) bakmaktadırlar.",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.1/M8511_G37.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 31,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 31,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "vapur tarifesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir torbada 1'den 9'a kadar numaralı toplar vardır. Defne: \"Tek numaralı top çekme olayının uygun durumları, çift numaralı top çekme olayının uygun durumlarından fazladır.\" diyor.",
+   "kok": "Bir yolcu, iskele tarifesine bakarak Kadıköy'den Adalar'a gidip aynı gün dönecektir. Dönüş vapuru, gidiş vapurunun varışından sonra kalkmalıdır.",
+   "ilke": "Her gidiş vapuru için uygun dönüşler ayrı sayılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/031_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/031_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tek ve çift numaralı top çekme olaylarının uygun durumlarını yazınız.",
-     "beklenen": "Tek {1, 3, 5, 7, 9}; çift {2, 4, 6, 8}",
-     "puan": 4,
+     "kok": "**10.00 vapuruyla gidenin dönebileceği vapurları yazınız.**",
+     "beklenen": "12.00, 15.00 ve 18.00",
+     "puan": 3,
      "oy_no": "31.1.",
      "puanlama": {
-      "tam": "31.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Tek {1, 3, 5, 7, 9}; çift {2, 4, 6, 8}",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Tek {1, 3, 5, 7, 9}») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "31.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "12.00, 15.00 ve 18.00",
+      "kismi": "KISMİ PUAN (1 PUAN): Vapurlardan yalnız ikisini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Defne'nin yorumunu destekleyiniz.",
-     "beklenen": "5 > 4",
-     "puan": 3,
+     "kok": "**Bütün gidiş–dönüş ikililerinin sayısını bulunuz.**",
+     "beklenen": "08.30 → 4; 10.00 → 3; 14.00 → 2 (15.00, 18.00). Toplam 9.",
+     "puan": 5,
      "oy_no": "31.2.",
      "puanlama": {
-      "tam": "31.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5 > 4",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "31.2. TAM PUAN (5 PUAN)",
+      "tam_cevap": "08.30 → 4; 10.00 → 3; 14.00 → 2 (15.00, 18.00). Toplam 9.",
+      "kismi": "KISMİ PUAN (2 PUAN): Gidiş vapurlarından en az biri için dönüş sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Torbaya hangi numaralı top eklenirse iki olayın uygun durum sayıları eşit olur?",
-     "beklenen": "Çift numaralı bir top, örneğin 10",
-     "puan": 3,
+     "kok": "**En geç dönen yolcunun kullanabileceği gidiş vapurlarını belirleyiniz.**",
+     "beklenen": "Üçü de: 08.30, 10.00 ve 14.00; hepsinin varışı 18.00'den öncedir.",
+     "puan": 2,
      "oy_no": "31.3.",
      "puanlama": {
-      "tam": "31.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çift numaralı bir top, örneğin 10",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Çift numaralı bir top, örneğin 10») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "31.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Üçü de: 08.30, 10.00 ve 14.00; hepsinin varışı 18.00'den öncedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Vapurlardan ikisini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Tek {1, 3, 5, 7, 9}; çift {2, 4, 6, 8}; b) 5 > 4; c) Çift numaralı bir top, örneğin 10",
-   "ilke": "Olaylar uygun durum sayılarıyla karşılaştırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 31,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 12.00, 15.00 ve 18.00; b) 08.30 → 4; 10.00 → 3; 14.00 → 2 (15.00, 18.00). Toplam 9.; c) Üçü de: 08.30, 10.00 ve 14.00; hepsinin varışı 18.00'den öncedir."
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
-   "zorluk": "zor",
-   "uyaran": "tablo",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 32,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG5",
+   "zorluk": "kolay",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "parti balonları",
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, 1–15 numaralı kartlardan biri çekildiğinde bazı olayların uygun durumlarını aşağıdaki tabloya yazmıştır.",
+   "kok": "Parti çuvalındaki sönük balonların renklerine göre sayısını gösteren grafiğe bakan Melis, çuvaldan bir balon alınınca renge göre olası durum sayısının 3 olmasını istiyor. Yalnız bir renkteki balonları çuvaldan çıkarabilecektir.",
+   "ilke": "Bir renk ancak bütün balonları çıkınca olası durum olmaktan çıkar.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/032_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/032_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı satırları bulunuz.",
-     "beklenen": "\"Asal\" satırı (1 yazılmış, 13 eksik) ve \"3'ün katı\" satırı (15 eksik)",
-     "puan": 4,
+     "kok": "**Şu anda renge göre olası durum sayısını yazınız.**",
+     "beklenen": "4 (kırmızı, mavi, beyaz, yeşil)",
+     "puan": 2,
      "oy_no": "32.1.",
      "puanlama": {
-      "tam": "32.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "\"Asal\" satırı (1 yazılmış, 13 eksik) ve \"3'ün katı\" satırı (15 eksik)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («\"Asal\" satırı (1 yazılmış, 13 eksik) ve \"3'ün katı\" satırı…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "32.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "4 (kırmızı, mavi, beyaz, yeşil)",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı satırları düzeltiniz.",
-     "beklenen": "Asal: {2, 3, 5, 7, 11, 13}; 3'ün katı: {3, 6, 9, 12, 15}",
-     "puan": 3,
+     "kok": "**Melis'in en az balon çıkararak isteğine ulaşması için hangi rengi seçmesi gerektiğini gerekçesiyle belirleyiniz.**",
+     "beklenen": "Yeşil; çuvalda 2 yeşil balon vardır, 2 balon çıkarılınca renk sayısı 3 olur.",
+     "puan": 4,
      "oy_no": "32.2.",
      "puanlama": {
-      "tam": "32.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Asal: {2, 3, 5, 7, 11, 13}; 3'ün katı: {3, 6, 9, 12, 15}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Asal») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "32.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yeşil; çuvalda 2 yeşil balon vardır, 2 balon çıkarılınca renk sayısı 3 olur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yeşili seçip çıkarılan balon sayısını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Doğru satırlardaki uygun durum sayılarını yazınız.",
-     "beklenen": "Tam kare {1, 4, 9} → 3",
-     "puan": 3,
+     "kok": "**Melis bir kırmızı balon çıkarırsa isteğinin gerçekleşip gerçekleşmeyeceğini açıklayınız.**",
+     "beklenen": "Gerçekleşmez; çuvalda 6 kırmızı balon daha kalır, renk sayısı 4 olarak kalır.",
+     "puan": 4,
      "oy_no": "32.3.",
      "puanlama": {
-      "tam": "32.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Tam kare {1, 4, 9} → 3",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Tam kare {1, 4, 9} → 3») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "32.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Gerçekleşmez; çuvalda 6 kırmızı balon daha kalır, renk sayısı 4 olarak kalır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Gerçekleşmez\" yazıp kalan kırmızı balonları göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) \"Asal\" satırı (1 yazılmış, 13 eksik) ve \"3'ün katı\" satırı (15 eksik); b) Asal: {2, 3, 5, 7, 11, 13}; 3'ün katı: {3, 6, 9, 12, 15}; c) Tam kare {1, 4, 9} → 3",
-   "ilke": "Her satır kavramın tanımıyla denetlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Olay",
-     "Zeynep'in yazdığı"
-    ],
-    "satirlar": [
-     [
-      "Asal sayı",
-      "{1, 2, 3, 5, 7, 11}"
-     ],
-     [
-      "3'ün katı",
-      "{3, 6, 9, 12}"
-     ],
-     [
-      "Tam kare",
-      "{1, 4, 9}"
-     ]
-    ]
-   },
-   "eski_no": 32,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) 4 (kırmızı, mavi, beyaz, yeşil); b) Yeşil; çuvalda 2 yeşil balon vardır, 2 balon çıkarılınca renk sayısı 3 olur.; c) Gerçekleşmez; çuvalda 6 kırmızı balon daha kalır, renk sayısı 4 olarak kalır."
   },
   {
    "no": 33,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
-   "zorluk": "kolay",
-   "uyaran": "tablo",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 33,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K12 deney tasarla",
+   "kurgu": "KG12",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "okul kapısı",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıdaki tabloda bir kafenin menüsü verilmiştir. Bir müşteri menüden yalnız bir içecek seçecektir.",
+   "kok": "Bir sınıf, okul kapısından giren ilk kişinin kim olacağını merak ediyor. Öğretmen, \"Olası durumları yazabilmek için önce neye bakacağınıza karar verin.\" diyor.",
+   "ilke": "Durumlar aynı özelliğe ait, birbirinden ayrı ve eksiksiz olmalıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durumları yazınız.",
-     "beklenen": "{çay, kahve, limonata, ayran, meyve suyu}",
-     "puan": 3,
+     "kok": "**Kişinin gözlük takıp takmamasına bakılırsa olası durumları yazınız.**",
+     "beklenen": "Gözlüklü, gözlüksüz",
+     "puan": 2,
      "oy_no": "33.1.",
      "puanlama": {
-      "tam": "33.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{çay, kahve, limonata, ayran, meyve suyu}",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («{çay, kahve, limonata, ayran, meyve suyu}») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "33.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Gözlüklü, gözlüksüz",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tabloda \"sıcak içecek\" olayına uygun durumları işaretleyiniz.",
-     "beklenen": "Çay, kahve",
-     "puan": 3,
+     "kok": "**Durum sayısı 3 olan başka bir özellik belirleyerek durumlarını yazınız.**",
+     "beklenen": "Örnek: Görevine bakılır; öğrenci, öğretmen ya da başka bir kişi (veli, görevli).",
+     "puan": 4,
      "oy_no": "33.2.",
      "puanlama": {
-      "tam": "33.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çay, kahve",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "33.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: Görevine bakılır; öğrenci, öğretmen ya da başka bir kişi (veli, görevli).",
+      "kismi": "KISMİ PUAN (2 PUAN): Bir özellik yazıp durumlarını eksik bırakan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"Fiyatı 40 TL'den az içecek seçme\" olayına uygun durumları yazınız.",
-     "beklenen": "Çay (20), ayran (30)",
+     "kok": "**\"Uzun boylu, sarışın, gözlüklü\" listesinin neden uygun bir olası durum listesi olmadığını açıklayınız.**",
+     "beklenen": "Farklı özellikler karışmıştır; bir kişi hem uzun hem gözlüklü olabilir, bazı kişiler de hiçbirine uymaz.",
      "puan": 4,
      "oy_no": "33.3.",
      "puanlama": {
       "tam": "33.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Çay (20), ayran (30)",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Çay (20), ayran (30)») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Farklı özellikler karışmıştır; bir kişi hem uzun hem gözlüklü olabilir, bazı kişiler de hiçbirine uymaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir kişinin iki gruba girebileceğini ya da yalnız eksik kalanları söyleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) {çay, kahve, limonata, ayran, meyve suyu}; b) Çay, kahve; c) Çay (20), ayran (30)",
-   "ilke": "Tablodaki bilgiler olay koşullarıyla eşleştirilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "İçecek",
-     "Çay",
-     "Kahve",
-     "Limonata",
-     "Ayran",
-     "Meyve suyu"
-    ],
-    "satirlar": [
-     [
-      "Tür",
-      "Sıcak",
-      "Sıcak",
-      "Soğuk",
-      "Soğuk",
-      "Soğuk"
-     ],
-     [
-      "Fiyat (TL)",
-      "20",
-      "60",
-      "45",
-      "30",
-      "40"
-     ]
-    ]
-   },
-   "eski_no": 33,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Gözlüklü, gözlüksüz; b) Örnek: Görevine bakılır; öğrenci, öğretmen ya da başka bir kişi (veli, görevli).; c) Farklı özellikler karışmıştır; bir kişi hem uzun hem gözlüklü olabilir, bazı kişiler de hiçbirine uymaz."
   },
   {
    "no": 34,
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "kolay",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 34,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K11 iki temsili karşılaştır",
+   "kurgu": "KG16",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "torba tablosu",
    "kok_tipi": "olumlu",
-   "kok": "Günlük hayattan deneyler düşünülecektir.",
+   "kok": "Bir öğrenci, iki torbadan birer top çekilmesini şemayla göstermiştir. Birinci torbada kırmızı ve mavi, ikinci torbada 1, 2 ve 3 numaralı toplar vardır. Aynı öğrenci sonuçları tabloya da yazacaktır.",
+   "ilke": "Satır birinci torbayı, sütun ikinci torbayı gösterir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/034_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/034_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Olası durum sayısı 2 olan bir deney yazınız.",
-     "beklenen": "Örnek: madeni para atmak (yazı, tura)",
+     "kok": "**Tablodaki soru işaretli hücrelere gelecek sonuçları yazınız.**",
+     "beklenen": "K2 ve M3",
      "puan": 3,
      "oy_no": "34.1.",
      "puanlama": {
       "tam": "34.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: madeni para atmak (yazı, tura)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («madeni para atmak (yazı, tura)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "K2 ve M3",
+      "kismi": "KISMİ PUAN (1 PUAN): Hücrelerden yalnız birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olası durum sayısı 3 olan İKİ farklı deney yazınız.",
-     "beklenen": "Örnek: taşıt ışığına bakmak; maç sonucunu değerlendirmek (galibiyet, beraberlik, mağlubiyet)",
-     "puan": 4,
+     "kok": "**Tablonun hücre sayısını kullanarak olası durum sayısını açıklayınız.**",
+     "beklenen": "2 satır ve 3 sütun olduğundan 2 · 3 = 6 olası durum vardır.",
+     "puan": 3,
      "oy_no": "34.2.",
      "puanlama": {
-      "tam": "34.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: taşıt ışığına bakmak; maç sonucunu değerlendirmek (galibiyet, beraberlik, mağlubiyet)",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «taşıt ışığına bakmak; maç sonucunu değerlendirmek (galibiyet, beraberlik, mağlubiyet)»).",
+      "tam": "34.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2 satır ve 3 sütun olduğundan 2 · 3 = 6 olası durum vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): 6 sonucunu satır ve sütunla ilişkilendirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Olası durum sayısı 12 olan bir deney yazınız.",
-     "beklenen": "Örnek: yılın aylarından birini seçmek",
-     "puan": 3,
+     "kok": "**\"Mavi top ve tek numara\" olayının hücrelerini belirleyerek uygun durumları yazınız.**",
+     "beklenen": "M1 ve M3",
+     "puan": 4,
      "oy_no": "34.3.",
      "puanlama": {
-      "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: yılın aylarından birini seçmek",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "34.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "M1 ve M3",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız mavi satırın hepsini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: madeni para atmak (yazı, tura); b) Örnek: taşıt ışığına bakmak; maç sonucunu değerlendirmek (galibiyet, beraberlik, mağlubiyet); c) Örnek: yılın aylarından birini seçmek",
-   "ilke": "Deneyler olası durum sayılarına göre üretilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 34,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) K2 ve M3; b) 2 satır ve 3 sütun olduğundan 2 · 3 = 6 olası durum vardır.; c) M1 ve M3"
   },
   {
    "no": 35,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
+   "surum": 3,
+   "eski_no": 35,
+   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG9",
    "zorluk": "zor",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "sayı bulmacası",
    "kok_tipi": "olumlu",
-   "kok": "Üzerinde 1, 2 ve 3 yazan üç kart vardır. Bu kartlardan ikisi yan yana konarak iki basamaklı bir sayı oluşturulacaktır.",
+   "kok": "Bir bulmacada 1'den 9'a kadar olan rakamlardan biri tutulmuştur. Oyuncu yalnız \"evet\" ya da \"hayır\" cevabı verilen sorular soruyor. İlk soru \"Sayı 5'ten büyük mü?\" olmuştur.",
+   "ilke": "İyi soru, olası durumları en çok azaltan sorudur.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Oluşturulabilecek bütün sayıları yazınız.",
-     "beklenen": "12, 13, 21, 23, 31, 32 → 6",
-     "puan": 4,
+     "kok": "**Cevap \"evet\" ise ve \"hayır\" ise kalan olası sayıları yazınız.**",
+     "beklenen": "Evet: 6, 7, 8, 9; hayır: 1, 2, 3, 4, 5",
+     "puan": 3,
      "oy_no": "35.1.",
      "puanlama": {
-      "tam": "35.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "12, 13, 21, 23, 31, 32 → 6",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («12, 13, 21, 23, 31, 32 → 6») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "35.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Evet: 6, 7, 8, 9; hayır: 1, 2, 3, 4, 5",
+      "kismi": "KISMİ PUAN (1 PUAN): Cevaplardan yalnız biri için doğru liste yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Oluşturulabilecek en büyük ve en küçük sayıyı yazınız.",
-     "beklenen": "En büyük 32, en küçük 12",
+     "kok": "**\"Evet\" cevabından sonra kalan sayıları ikiye bölecek bir soru yazınız.**",
+     "beklenen": "Örnek: \"Sayı çift mi?\" (6, 8 / 7, 9) ya da \"Sayı 7'den büyük mü?\"",
      "puan": 3,
      "oy_no": "35.2.",
      "puanlama": {
       "tam": "35.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "En büyük 32, en küçük 12",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («En büyük 32, en küçük 12») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: \"Sayı çift mi?\" (6, 8 / 7, 9) ya da \"Sayı 7'den büyük mü?\"",
+      "kismi": "KISMİ PUAN (1 PUAN): Kalan sayıları eşit bölmeyen bir soru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "\"20'den büyük çift sayı oluşturma\" olayına uygun durumları yazınız.",
-     "beklenen": "{32}",
-     "puan": 3,
+     "kok": "**Oyuncunun ilk soru olarak \"Sayı 9 mu?\" sormasının neden daha az işe yarayacağını açıklayınız.**",
+     "beklenen": "\"Hayır\" cevabında 8 olası sayı kalır; 5'ten büyük mü sorusunda en çok 5 sayı kalır.",
+     "puan": 4,
      "oy_no": "35.3.",
      "puanlama": {
-      "tam": "35.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "{32}",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "35.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "\"Hayır\" cevabında 8 olası sayı kalır; 5'ten büyük mü sorusunda en çok 5 sayı kalır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız 8 sayının kalacağını yazıp ilk soruyla karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 12, 13, 21, 23, 31, 32 → 6; b) En büyük 32, en küçük 12; c) {32}",
-   "ilke": "Olası durumlar sistemli listelenir, sonra koşul uygulanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 1,
-   "eski_no": 35,
-   "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak"
+   "beklenen": "a) Evet: 6, 7, 8, 9; hayır: 1, 2, 3, 4, 5; b) Örnek: \"Sayı çift mi?\" (6, 8 / 7, 9) ya da \"Sayı 7'den büyük mü?\"; c) \"Hayır\" cevabında 8 olası sayı kalır; 5'ten büyük mü sorusunda en çok 5 sayı kalır."
   }
  ]
 }
