@@ -75,7 +75,7 @@ def belge(e, o):
 
 
 def kod(e): return cikti(e)[0]
-def klasor(e): return os.path.join(R, os.path.dirname(os.path.dirname(yollar(e["hat"], e["birim"])["T"])) if e["hat"] != "i7" else os.path.dirname(yollar("i7", e["birim"])["T"]), "Etkinlik" if e["hat"] == "i8" else "etkinlik")
+def klasor(e): return os.path.join(R, os.path.dirname(os.path.dirname(yollar(e["hat"], e["birim"])["T"])) if e["hat"] not in ("i5", "i6", "i7") else os.path.dirname(yollar(e["hat"], e["birim"])["T"]), "Etkinlik" if e["hat"] == "i8" else "etkinlik")
 
 
 def bas(is_):
@@ -103,7 +103,7 @@ def denetle(e):
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("-")]; ist = sys.argv[sys.argv.index("--istem") + 1] if "--istem" in sys.argv else None
     if ist: a.remove(ist)
-    for m in ("d7", "d8", "i7", "i8"):
+    for m in ("d5", "d6", "d7", "d8", "i5", "i6", "i7", "i8"):
         if os.path.exists(f"{BURA}/{m}.py"): importlib.import_module(m)
     L = [e for e in kit.LISTE if not a or e["hat"] in a or e["birim"] in a]; H = 0
     for e in L:
