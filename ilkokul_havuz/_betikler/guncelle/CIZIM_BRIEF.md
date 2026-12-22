@@ -10,3 +10,6 @@
 
 Yasak: git, soru metnini değiştirme, `/mnt/project-files` altına yazma, başka ajan başlatma. Kodla iyi çizilemeyecek (sahne, insan) bir tarif varsa çizme; raporda kodunu yaz.
 Son mesaj: çizilen sayısı, çizilmeyenler, tarif–soru çelişkileri.
+
+## Hazır parçalar
+`_betikler/cizim/` altında önceki sınıfların betikleri duruyor (yalnız oku, `/tmp/w/ciz/<kendi klasörün>/` altına kopyalayıp kullan): `_b1/lib.js`, `m1a/lib.js`, `m2a/lib.js` (sayı blokları, abaküs, para, zar, tablo), `_m2a/lib.js` (3B cisimler, geometri), `_betik_t2/lib.js`+`ortak.js` (kişiler, defter satırı, balon, not, grafik), `_h2/lib.js`+`og.js` (levha, eşya, yapı, saat, grafik). Nesne ve kişileri buralardan al, yeniden yazma. İlk yardım levhasında kırmızı artı değil kırmızı ay kullan.
