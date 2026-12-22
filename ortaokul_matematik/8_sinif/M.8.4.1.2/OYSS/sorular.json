@@ -10,69 +10,73 @@
   {
    "no": 1,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 1,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG7",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "ebru atölyesi",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki daire grafiğinde dilimlerden birinin açısı x ile gösterilmiştir. Grafik 72 öğrencinin seçimini göstermektedir.",
+   "kok": "Bir ebru atölyesinde bir ayda yapılan ebruların türleri tablodadır.",
+   "ilke": "Açı = değer ÷ toplam · 360°.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/001_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/001_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "x kaç derecedir? İşleminizi gösteriniz.",
-     "beklenen": "360 − (100 + 80 + 70) = 110°",
-     "puan": 3,
+     "kok": "**Her türün daire grafiğindeki açısını hesaplayınız.**",
+     "beklenen": "Toplam 48; 1 ebru 7,5°. Battal 180°, gelgit 90°, taraklı 60°, çiçekli 30°",
+     "puan": 4,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "360 − (100 + 80 + 70) = 110°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («360 − (100 + 80 + 70) = 110°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "1.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Toplam 48; 1 ebru 7,5°. Battal 180°, gelgit 90°, taraklı 60°, çiçekli 30°",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamı ve 7,5°'yi bulup açıları tamamlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her dilimin kaç öğrenciyi gösterdiğini bulunuz.",
-     "beklenen": "1 öğrenci 5°: 100° → 20, 80° → 16, x = 110° → 22, 70° → 14",
+     "kok": "**Daire grafiğini çizip dilimleri adlandırınız.**",
+     "beklenen": "Yarım, çeyrek, 60° ve 30°'lik dört dilim; her dilimde türün adı",
      "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
       "tam": "1.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1 öğrenci 5°: 100° → 20, 80° → 16, x = 110° → 22, 70° → 14",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («1 öğrenci 5°») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Yarım, çeyrek, 60° ve 30°'lik dört dilim; her dilimde türün adı",
+      "kismi": "KISMİ PUAN (1 PUAN): Dilimleri çizip adlandırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu verilerin sütun grafiğini çiziniz (eksenleri adlandırınız).",
-     "beklenen": "Dilimler soldan sağa 20, 16, 22, 14 yüksekliğinde dört sütun; dikey eksen öğrenci sayısı, eşit aralıklı ölçek.",
-     "puan": 4,
+     "kok": "**Birleşince dik açı oluşturan iki türü bulunuz.**",
+     "beklenen": "Taraklı ve çiçekli; 60 + 30 = 90°",
+     "puan": 3,
      "oy_no": "1.3.",
      "puanlama": {
-      "tam": "1.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Dilimler soldan sağa 20, 16, 22, 14 yüksekliğinde dört sütun; dikey eksen öğrenci sayısı, eşit aralıklı ölçek.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "1.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Taraklı ve çiçekli; 60 + 30 = 90°",
+      "kismi": "KISMİ PUAN (1 PUAN): Türleri yazıp toplamı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 360 − (100 + 80 + 70) = 110°; b) 1 öğrenci 5°: 100° → 20, 80° → 16, x = 110° → 22, 70° → 14; c) Dilimler soldan sağa 20, 16, 22, 14 yüksekliğinde dört sütun; dikey eksen öğrenci sayısı, eşit aralıklı ölçek.",
-   "ilke": "Daireden sütuna dönüşümde önce eksik açı, sonra 1 kişinin açısı bulunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G06.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G06",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 1,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Toplam 48; 1 ebru 7,5°. Battal 180°, gelgit 90°, taraklı 60°, çiçekli 30°; b) Yarım, çeyrek, 60° ve 30°'lik dört dilim; her dilimde türün adı; c) Taraklı ve çiçekli; 60 + 30 = 90°"
   },
   {
    "no": 2,
@@ -82,55 +86,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde aynı verilerin tablo, sütun grafiği ve daire grafiğiyle gösterimi verilmiştir.",
+   "kok": "Aynı veriler tablo, sütun grafiği ve daire grafiğiyle gösterilmiştir. Tablo ile sütun grafiği birbirine uymakta, daire grafiği uymamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Daire grafiğinde 1 birimin kaç derece olması gerektiğini bulunuz.",
+     "kok": "**Bir birimin daire grafiğinde kaç derece olması gerektiğini bulunuz.**",
      "beklenen": "Toplam 40; 360 ÷ 40 = 9°",
      "puan": 3,
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Toplam 40; 360 ÷ 40 = 9°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Toplam 40; 360 ÷ 40 = 9°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı bulup 360'ı bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı dilimleri ve doğru açılarını yazınız.",
-     "beklenen": "G: 60° yerine 45°; H: 75° yerine 90°",
+     "kok": "**Hatalı dilimleri ve doğru açılarını yazınız.**",
+     "beklenen": "G: 60° değil 45°; H: 75° değil 90°",
      "puan": 4,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "G: 60° yerine 45°; H: 75° yerine 90°",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («G») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "G: 60° değil 45°; H: 75° değil 90°",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalı dilimlerden yalnız birini doğru açısıyla yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Açılar toplamı 360° olduğu hâlde grafiğin neden hatalı olduğunu açıklayınız.",
-     "beklenen": "Hatalar birbirini dengelemiştir (+15° ve −15°); toplamın 360° olması her dilimin doğru olduğunu göstermez.",
+     "kok": "**Açıların toplamı 360° olduğu hâlde grafiğin neden hatalı olduğunu açıklayınız.**",
+     "beklenen": "İki hata birbirini götürmüştür: G 15° fazla, H 15° eksik çizilmiştir.",
      "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hatalar birbirini dengelemiştir (+15° ve −15°); toplamın 360° olması her dilimin doğru olduğunu göstermez.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hatalar birbirini dengelemiştir (+15° ve −15°)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "İki hata birbirini götürmüştür: G 15° fazla, H 15° eksik çizilmiştir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"G ve H yanlış\" yazıp hataların eşitlendiğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Toplam 40; 360 ÷ 40 = 9°; b) G: 60° yerine 45°; H: 75° yerine 90°; c) Hatalar birbirini dengelemiştir (+15° ve −15°); toplamın 360° olması her dilimin doğru olduğunu göstermez.",
+   "beklenen": "a) Toplam 40; 360 ÷ 40 = 9°; b) G: 60° değil 45°; H: 75° değil 90°; c) İki hata birbirini götürmüştür: G 15° fazla, H 15° eksik çizilmiştir.",
    "ilke": "Her dilim, değer ÷ toplam oranıyla ayrı ayrı sınanmalıdır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G07.png",
    "cizim": {
     "tur": "şema",
@@ -139,7 +143,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 2,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -149,55 +154,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir öğrencinin dört haftada okuduğu kitap sayılarını gösteren çizgi grafiği ile I, II, III ve IV numaralı sütun grafikleri verilmiştir.",
+   "kok": "Bir öğrencinin dört haftada okuduğu kitap sayıları çizgi grafiğindedir. Aynı veriyi gösterdiği söylenen dört sütun grafiği I, II, III ve IV ile numaralanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Çizgi grafiğindeki değerleri bir tabloya yazınız.",
+     "kok": "**Çizgi grafiğindeki değerleri bir tabloya yazınız.**",
      "beklenen": "1. hafta 4, 2. hafta 8, 3. hafta 6, 4. hafta 10",
      "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
       "tam": "3.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "1. hafta 4, 2. hafta 8, 3. hafta 6, 4. hafta 10",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden en az ikisini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru sütun grafiğini belirleyiniz.",
+     "kok": "**Doğru sütun grafiğini belirleyiniz.**",
      "beklenen": "I",
      "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "I",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Diğer üç grafikteki hatayı birer cümleyle açıklayınız.",
-     "beklenen": "II: 2. ve 3. hafta yer değiştirmiş (küçükten büyüğe sıralanmış). III: 1. ve 2. hafta yer değiştirmiş. IV: 3. ve 4. hafta yer değiştirmiş.",
+     "kok": "**Öteki üç grafikteki hatayı birer cümleyle açıklayınız.**",
+     "beklenen": "II: 2. ve 3. haftanın, III: 1. ve 2. haftanın, IV: 3. ve 4. haftanın sütunları yer değiştirmiştir.",
      "puan": 4,
      "oy_no": "3.3.",
      "puanlama": {
       "tam": "3.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "II: 2. ve 3. hafta yer değiştirmiş (küçükten büyüğe sıralanmış). III: 1. ve 2. hafta yer değiştirmiş. IV: 3. ve 4. hafta yer değiştirmiş.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («II») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "II: 2. ve 3. haftanın, III: 1. ve 2. haftanın, IV: 3. ve 4. haftanın sütunları yer değiştirmiştir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalardan en az birini haftalarıyla açıklayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1. hafta 4, 2. hafta 8, 3. hafta 6, 4. hafta 10; b) I; c) II: 2. ve 3. hafta yer değiştirmiş (küçükten büyüğe sıralanmış). III: 1. ve 2. hafta yer değiştirmiş. IV: 3. ve 4. hafta yer değiştirmiş.",
+   "beklenen": "a) 1. hafta 4, 2. hafta 8, 3. hafta 6, 4. hafta 10; b) I; c) II: 2. ve 3. haftanın, III: 1. ve 2. haftanın, IV: 3. ve 4. haftanın sütunları yer değiştirmiştir.",
    "ilke": "Çizgiden sütuna dönüşümde sıra ve değer birlikte korunur.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G09.png",
    "cizim": {
     "tur": "şema",
@@ -206,342 +211,363 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 3,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 4,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 4,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "kurgu": "KG6",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "çini",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki daire grafiğinde A, B, C ve D dilimlerinin açıları 4x, 6x, 5x ve 3x ile gösterilmiştir.",
+   "kok": "Bir çini ustasının karoları üç renge ayrılmıştır. Mavi dilimin açısı, turkuaz dilimin 2 katıdır. Yalnız beyaz dilimin açısı yazılıdır.",
+   "ilke": "Aynı oranı koruyan sayılar aynı grafiği verir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/004_daire.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/004_daire.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "x'i bulunuz.",
-     "beklenen": "18x = 360 → x = 20°",
-     "puan": 3,
+     "kok": "**Mavi ve turkuaz dilimlerin açılarını bulunuz.**",
+     "beklenen": "360 − 60 = 300; turkuaz 100°, mavi 200°",
+     "puan": 4,
      "oy_no": "4.1.",
      "puanlama": {
-      "tam": "4.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "18x = 360 → x = 20°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («18x = 360 → x = 20°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "4.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "360 − 60 = 300; turkuaz 100°, mavi 200°",
+      "kismi": "KISMİ PUAN (2 PUAN): 300°'yi bulup iki dilime yanlış bölen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Grafik 54 kişiyi gösteriyorsa her dilimdeki kişi sayısını bulunuz.",
-     "beklenen": "18 pay = 54 → 1 pay 3 kişi: A 12, B 18, C 15, D 9",
+     "kok": "**Toplam 18 karo varsa her renkten kaç karo olduğunu bulunuz.**",
+     "beklenen": "1 karo 20°: mavi 10, turkuaz 5, beyaz 3",
      "puan": 3,
      "oy_no": "4.2.",
      "puanlama": {
       "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "18 pay = 54 → 1 pay 3 kişi: A 12, B 18, C 15, D 9",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («18 pay = 54 → 1 pay 3 kişi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "1 karo 20°: mavi 10, turkuaz 5, beyaz 3",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 karoya düşen açıyı bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı oranları koruyan, toplamı 54'ten farklı İKİ farklı kişi sayısı tablosu yazınız.",
-     "beklenen": "Toplam 18'in katı olmalı. Örnek: 36 kişi → 8, 12, 10, 6; 90 kişi → 20, 30, 25, 15",
-     "puan": 4,
+     "kok": "**Bu grafiğe uyan, toplamı 18'den farklı 2 karo dağılımı yazınız.**",
+     "beklenen": "Örnek: 20, 10, 6 ve 30, 15, 9",
+     "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
-      "tam": "4.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Toplam 18'in katı olmalı. Örnek: 36 kişi → 8, 12, 10, 6; 90 kişi → 20, 30, 25, 15",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Toplam 18'in katı olmalı. Örnek – 36 kişi → 8, 12, 10, 6;…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "4.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: 20, 10, 6 ve 30, 15, 9",
+      "kismi": "KISMİ PUAN (1 PUAN): Dağılımlardan yalnız birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 18x = 360 → x = 20°; b) 18 pay = 54 → 1 pay 3 kişi: A 12, B 18, C 15, D 9; c) Toplam 18'in katı olmalı. Örnek: 36 kişi → 8, 12, 10, 6; 90 kişi → 20, 30, 25, 15",
-   "ilke": "Oranlar korunursa açılar değişmez; kişi sayıları toplamla orantılı değişir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G10.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G10",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 4,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 360 − 60 = 300; turkuaz 100°, mavi 200°; b) 1 karo 20°: mavi 10, turkuaz 5, beyaz 3; c) Örnek: 20, 10, 6 ve 30, 15, 9"
   },
   {
    "no": 5,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 5,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG15",
+   "zorluk": "zor",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "kumbara",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda 36 öğrencinin en sevdiği meyveler ve daire grafiğinde kullanılacak açılar verilmiştir.",
+   "kok": "Bir kumbaradan çıkan paraların değeri ve adedi tablodadır. Daire grafiği, paraların adedini değil <b>tutarını</b> gösterecektir.",
+   "ilke": "Tutar = değer · adet.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/005_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/005_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki açıları hesaplayınız.",
-     "beklenen": "1 öğrenci 10°: Elma 180°, Armut 60°, Çilek 120°",
+     "kok": "**Tabloyu bu daire grafiğine dönüştürmek için gereken adımları sırayla yazınız.**",
+     "beklenen": "1) Her türün tutarı bulunur. 2) Tutarlar toplanır. 3) 360, toplama bölünür. 4) Tutarlar bu açıyla çarpılır. 5) Dilimler çizilir.",
      "puan": 4,
      "oy_no": "5.1.",
      "puanlama": {
       "tam": "5.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 öğrenci 10°: Elma 180°, Armut 60°, Çilek 120°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 öğrenci 10° – Elma 180°, Armut 60°, Çilek 120°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "1) Her türün tutarı bulunur. 2) Tutarlar toplanır. 3) 360, toplama bölünür. 4) Tutarlar bu açıyla çarpılır. 5) Dilimler çizilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Tutar hesabını atlayıp öteki adımları doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Daire grafiğinde yarım daireyi oluşturan meyve hangisidir?",
-     "beklenen": "Elma (18/36)",
+     "kok": "**Üç dilimin açılarını bulunuz.**",
+     "beklenen": "40, 80, 120 TL; toplam 240 TL; açılar 60°, 120°, 180°",
      "puan": 3,
      "oy_no": "5.2.",
      "puanlama": {
       "tam": "5.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Elma (18/36)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Elma (18/36)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "40, 80, 120 TL; toplam 240 TL; açılar 60°, 120°, 180°",
+      "kismi": "KISMİ PUAN (1 PUAN): Tutarları doğru bulup açıya çeviremeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Armut ve çilek dilimlerinin toplam açısını yazınız. Bu sonuç neyi gösterir?",
-     "beklenen": "180°; armut ve çileği seçenler toplam öğrencinin yarısıdır (elmayı seçenlere eşittir).",
+     "kok": "**Grafik adetlere göre çizilseydi en büyük dilimin değişip değişmeyeceğini açıklayınız.**",
+     "beklenen": "Değişirdi; en çok adet 40 ile 1 TL'dedir, tutarda ise en büyük 10 TL'dir.",
      "puan": 3,
      "oy_no": "5.3.",
      "puanlama": {
       "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "180°; armut ve çileği seçenler toplam öğrencinin yarısıdır (elmayı seçenlere eşittir).",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («180°») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Değişirdi; en çok adet 40 ile 1 TL'dedir, tutarda ise en büyük 10 TL'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişirdi\" yazıp hangi dilim olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1 öğrenci 10°: Elma 180°, Armut 60°, Çilek 120°; b) Elma (18/36); c) 180°; armut ve çileği seçenler toplam öğrencinin yarısıdır (elmayı seçenlere eşittir).",
-   "ilke": "Kişi sayıları açıya, 360° ÷ toplam ile çevrilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G13.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G13",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 5,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 1) Her türün tutarı bulunur. 2) Tutarlar toplanır. 3) 360, toplama bölünür. 4) Tutarlar bu açıyla çarpılır. 5) Dilimler çizilir.; b) 40, 80, 120 TL; toplam 240 TL; açılar 60°, 120°, 180°; c) Değişirdi; en çok adet 40 ile 1 TL'dedir, tutarda ise en büyük 10 TL'dir."
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 6,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "sınıf bitkisi",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Zeynep sınıfta Emre'ye bir anket sonucunu anlatıyor. 30 öğrencinin 12'si kitap, 9'u film, 6'sı müzik, 3'ü oyun seçmiştir.",
+   "kok": "25 kişilik bir sınıfın bakmak istediği bitkiler sütun grafiğindedir. Kerem, daire grafiği için açıları 100°, 80° ve 70° olarak yazmıştır; dairenin bir bölümü boş kalmıştır.",
+   "ilke": "1 kişiye düşen açı toplama bağlıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/006_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/006_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bu veriler için daire mi çizgi grafiği mi uygundur? Gerekçenizi yazınız.",
-     "beklenen": "Daire grafiği; veriler bir bütünün (sınıfın) parçalarıdır, zamana bağlı değişim yoktur.",
-     "puan": 3,
+     "kok": "**Kerem'in hatasını açıklayınız.**",
+     "beklenen": "Her öğrenciyi 10° saymıştır. 25 kişide 1 öğrenciye 360 ÷ 25 = 14,4° düşer.",
+     "puan": 4,
      "oy_no": "6.1.",
      "puanlama": {
-      "tam": "6.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Daire grafiği; veriler bir bütünün (sınıfın) parçalarıdır, zamana bağlı değişim yoktur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Daire grafiği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "6.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Her öğrenciyi 10° saymıştır. 25 kişide 1 öğrenciye 360 ÷ 25 = 14,4° düşer.",
+      "kismi": "KISMİ PUAN (2 PUAN): 10° ile çarptığını fark edip doğrusunu yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Daire grafiğinin açılarını hesaplayınız.",
-     "beklenen": "1 öğrenci 12°: kitap 144°, film 108°, müzik 72°, oyun 36°",
-     "puan": 4,
+     "kok": "**Kaktüs diliminin doğru açısını bulunuz.**",
+     "beklenen": "10 · 14,4 = 144°",
+     "puan": 3,
      "oy_no": "6.2.",
      "puanlama": {
-      "tam": "6.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 öğrenci 12°: kitap 144°, film 108°, müzik 72°, oyun 36°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 öğrenci 12° – kitap 144°, film 108°, müzik 72°, oyun 36°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "6.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "10 · 14,4 = 144°",
+      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup hesap hatası yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dilimleri birlikte yarım daire oluşturan İKİ seçenek çiftini gerekçesiyle yazınız.",
-     "beklenen": "Kitap ve oyun (144 + 36 = 180°) ya da film ve müzik (108 + 72 = 180°); her ikisi de 15 öğrenci",
+     "kok": "**Kerem'in yönteminin doğru sonuç vereceği sınıf mevcudunu bulunuz.**",
+     "beklenen": "360 ÷ 10 = 36 kişi",
      "puan": 3,
      "oy_no": "6.3.",
      "puanlama": {
       "tam": "6.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kitap ve oyun (144 + 36 = 180°) ya da film ve müzik (108 + 72 = 180°); her ikisi de 15 öğrenci",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Kitap ve oyun (144 + 36 = 180°) ya da film ve müzik (108 +…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "360 ÷ 10 = 36 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): 360'ı kullanıp sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Daire grafiği; veriler bir bütünün (sınıfın) parçalarıdır, zamana bağlı değişim yoktur.; b) 1 öğrenci 12°: kitap 144°, film 108°, müzik 72°, oyun 36°; c) Kitap ve oyun (144 + 36 = 180°) ya da film ve müzik (108 + 72 = 180°); her ikisi de 15 öğrenci",
-   "ilke": "Kategorik, bütünün parçası olan veriler daire grafiğiyle gösterilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G15.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G15",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 6,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Her öğrenciyi 10° saymıştır. 25 kişide 1 öğrenciye 360 ÷ 25 = 14,4° düşer.; b) 10 · 14,4 = 144°; c) 360 ÷ 10 = 36 kişi"
   },
   {
    "no": 7,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 7,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
+   "zorluk": "zor",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "kano kulübü",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki daire grafiği 72 kişilik bir spor kulübünde üyelerin branşlara dağılımını açılarla göstermektedir.",
+   "kok": "Bir kano kulübünün üyeleri üç yaş grubuna ayrılmış, dilimlerin açıları yazılmıştır.",
+   "ilke": "1 kişiye düşen açı, bütün açıları tam bölmelidir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/007_daire.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/007_daire.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az üyesi olan branşları yazınız.",
-     "beklenen": "En çok basketbol (150°), en az tenis (45°)",
-     "puan": 3,
+     "kok": "**Kulüpte en az kaç üye olabileceğini bulunuz.**",
+     "beklenen": "84, 156 ve 120'nin en büyük ortak böleni 12; 360 ÷ 12 = 30 üye",
+     "puan": 4,
      "oy_no": "7.1.",
      "puanlama": {
-      "tam": "7.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "En çok basketbol (150°), en az tenis (45°)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («En çok basketbol (150°), en az tenis (45°)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "7.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "84, 156 ve 120'nin en büyük ortak böleni 12; 360 ÷ 12 = 30 üye",
+      "kismi": "KISMİ PUAN (2 PUAN): Ortak bölen kullanıp en büyüğünü seçmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu iki branştaki üye sayıları farkını bulunuz.",
-     "beklenen": "1 kişi 5°: 30 − 9 = 21",
+     "kok": "**Bu durumda her gruptaki üye sayısını bulunuz.**",
+     "beklenen": "Çocuk 7, genç 13, yetişkin 10",
      "puan": 3,
      "oy_no": "7.2.",
      "puanlama": {
       "tam": "7.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1 kişi 5°: 30 − 9 = 21",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 kişi 5° – 30 − 9 = 21») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Çocuk 7, genç 13, yetişkin 10",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayılardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Verileri bir tabloya aktarınız.",
-     "beklenen": "Basketbol 30, Voleybol 18, Futbol 15, Tenis 9",
-     "puan": 4,
+     "kok": "**Üye sayısı 100'den azsa en çok kaç olabileceğini bulunuz.**",
+     "beklenen": "Toplam 30'un katıdır; en çok 90 üye",
+     "puan": 3,
      "oy_no": "7.3.",
      "puanlama": {
-      "tam": "7.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Basketbol 30, Voleybol 18, Futbol 15, Tenis 9",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Basketbol 30, Voleybol 18, Futbol 15, Tenis 9») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "7.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Toplam 30'un katıdır; en çok 90 üye",
+      "kismi": "KISMİ PUAN (1 PUAN): 30'un katı olduğunu yazıp 90'ı bulamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) En çok basketbol (150°), en az tenis (45°); b) 1 kişi 5°: 30 − 9 = 21; c) Basketbol 30, Voleybol 18, Futbol 15, Tenis 9",
-   "ilke": "Daire grafiğinde en büyük açı en çok kişiyi gösterir; değerler 1 kişinin açısıyla bulunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G18.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G18",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 7,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 84, 156 ve 120'nin en büyük ortak böleni 12; 360 ÷ 12 = 30 üye; b) Çocuk 7, genç 13, yetişkin 10; c) Toplam 30'un katıdır; en çok 90 üye"
   },
   {
    "no": 8,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 8,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG12",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "kuş cenneti",
    "kok_tipi": "olumlu",
-   "kok": "Görselde üç farklı veri kartı (I, II, III) verilmiştir.",
+   "kok": "Bir kuş cenneti için hazırlanan rapora iki veri yazılmıştır. Her veri için bir grafik çizilecektir.",
+   "ilke": "Değişim çizgi, bütünün parçaları daire ile gösterilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/008_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/008_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "I. kart için en uygun grafik türünü yazıp gerekçelendiriniz.",
-     "beklenen": "Çizgi grafiği; saatlere göre sıcaklık değişimi zamana bağlıdır.",
-     "puan": 3,
+     "kok": "**Flamingo verisi için en uygun grafik türünü gerekçesiyle yazınız.**",
+     "beklenen": "Çizgi grafiği; sayının yıllara göre değişimini gösterir.",
+     "puan": 4,
      "oy_no": "8.1.",
      "puanlama": {
-      "tam": "8.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çizgi grafiği; saatlere göre sıcaklık değişimi zamana bağlıdır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Çizgi grafiği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "8.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Çizgi grafiği; sayının yıllara göre değişimini gösterir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Türü doğru yazıp gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "II. kart için en uygun grafik türünü yazıp gerekçelendiriniz.",
-     "beklenen": "Daire grafiği; renklerin tüm sınıfa göre oranı bütün–parça ilişkisidir.",
+     "kok": "**Bu yılki kuşların dağılımı için en uygun grafik türünü gerekçesiyle yazınız.**",
+     "beklenen": "Daire grafiği; türler 900 kuşluk bütünün parçalarıdır.",
      "puan": 3,
      "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Daire grafiği; renklerin tüm sınıfa göre oranı bütün–parça ilişkisidir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Daire grafiği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Daire grafiği; türler 900 kuşluk bütünün parçalarıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Türü doğru yazıp gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "III. kart için en uygun grafik türünü yazıp gerekçelendiriniz.",
-     "beklenen": "Sütun grafiği; üç şubenin kitap sayıları birbirleriyle karşılaştırılır.",
-     "puan": 4,
+     "kok": "**Dağılım verisinin çizgi grafiğiyle gösterilmesinin neden uygun olmadığını açıklayınız.**",
+     "beklenen": "Kuş türleri zaman gibi sıralı değildir; aralarında okunacak bir değer yoktur.",
+     "puan": 3,
      "oy_no": "8.3.",
      "puanlama": {
-      "tam": "8.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Sütun grafiği; üç şubenin kitap sayıları birbirleriyle karşılaştırılır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Sütun grafiği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "8.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Kuş türleri zaman gibi sıralı değildir; aralarında okunacak bir değer yoktur.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Zamana bağlı değildir\" yazıp açıklamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Çizgi grafiği; saatlere göre sıcaklık değişimi zamana bağlıdır.; b) Daire grafiği; renklerin tüm sınıfa göre oranı bütün–parça ilişkisidir.; c) Sütun grafiği; üç şubenin kitap sayıları birbirleriyle karşılaştırılır.",
-   "ilke": "Grafik türü, verinin niteliğine (zaman, bütün–parça, karşılaştırma) göre seçilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G19.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G19",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 8,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Çizgi grafiği; sayının yıllara göre değişimini gösterir.; b) Daire grafiği; türler 900 kuşluk bütünün parçalarıdır.; c) Kuş türleri zaman gibi sıralı değildir; aralarında okunacak bir değer yoktur."
   },
   {
    "no": 9,
@@ -551,44 +577,44 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde K, L, M, N kategorilerinin sütun grafiği ile dilimleri 1, 2, 3, 4 ile numaralandırılmış daire grafiği verilmiştir. Kural: Her kategori, kendi dilim numarası ile açısının onlar basamağındaki rakamla kodlanacaktır (örneğin 3 numaralı ve 108° olan dilim → \"3-0\").",
+   "kok": "K, L, M ve N kategorilerinin sütun grafiği ile dilimleri 1, 2, 3, 4 diye numaralanmış daire grafiği verilmiştir. Her kategori, dilim numarası ve açısının onlar basamağındaki rakamla kodlanır. Örneğin 3 numaralı ve 108° olan dilimin kodu 3-0'dır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her kategorinin dilim numarasını yazınız.",
+     "kok": "**Her kategorinin dilim numarasını yazınız.**",
      "beklenen": "K → 2, L → 1, M → 3, N → 4",
      "puan": 3,
      "oy_no": "9.1.",
      "puanlama": {
       "tam": "9.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "K → 2, L → 1, M → 3, N → 4",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («K → 2, L → 1, M → 3, N → 4») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kategorilerden ikisini doğru eşleyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her dilimin açısını bulunuz.",
+     "kok": "**Her dilimin açısını bulunuz.**",
      "beklenen": "Toplam 100: L 36°, K 72°, M 108°, N 144°",
      "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
       "tam": "9.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "Toplam 100: L 36°, K 72°, M 108°, N 144°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Toplam 100 – L 36°, K 72°, M 108°, N 144°») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı ya da en az iki açıyı doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Her kategorinin kodunu yazınız.",
+     "kok": "**Her kategorinin kodunu yazınız.**",
      "beklenen": "K: 2-7, L: 1-3, M: 3-0, N: 4-4",
      "puan": 4,
      "oy_no": "9.3.",
      "puanlama": {
       "tam": "9.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "K: 2-7, L: 1-3, M: 3-0, N: 4-4",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («K – 2-7, L – 1-3, M – 3-0, N – 4-4») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Kodlardan en az ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -599,7 +625,7 @@
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G20.png",
    "cizim": {
     "tur": "şema",
@@ -608,74 +634,79 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 9,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 10,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 10,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG18",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "okul gazetesi",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Ali, Elif ve Can'ın grafik türleriyle ilgili görüşleri verilmiştir.",
+   "kok": "400 öğrencili bir okulun ulaşım grafiğinin altına okul gazetesi \"Tam olarak her üç öğrenciden biri servis kullanıyor.\" yazmıştır.",
+   "ilke": "Kesir ile açı, 360° üzerinden karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/010_daire.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/010_daire.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencinin görüşü yanlıştır?",
-     "beklenen": "Elif",
-     "puan": 3,
+     "kok": "**Gazetenin cümlesini servis diliminin açısıyla sınayınız.**",
+     "beklenen": "Üçte bir 120° olurdu; servis dilimi 126°'dir. Cümle tam doğru değildir.",
+     "puan": 4,
      "oy_no": "10.1.",
      "puanlama": {
-      "tam": "10.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Elif",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "10.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Üçte bir 120° olurdu; servis dilimi 126°'dir. Cümle tam doğru değildir.",
+      "kismi": "KISMİ PUAN (2 PUAN): 120°'yi bulup 126° ile karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu öğrencinin görüşünü düzeltiniz.",
-     "beklenen": "Aylara göre boy değişimi için çizgi grafiği uygundur.",
+     "kok": "**Servis kullanan öğrenci sayısını bulunuz.**",
+     "beklenen": "126 ÷ 360 · 400 = 140",
      "puan": 3,
      "oy_no": "10.2.",
      "puanlama": {
       "tam": "10.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Aylara göre boy değişimi için çizgi grafiği uygundur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Aylara göre boy değişimi için çizgi grafiği uygundur»).",
+      "tam_cevap": "126 ÷ 360 · 400 = 140",
+      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup hesap hatası yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Can'ın görüşünün doğru olması için hangi bilgi gerekir? Bir örnekle açıklayınız.",
-     "beklenen": "Toplam değer gerekir. Örnek: 90°'lik dilim, toplam 40 ise 10 kişiyi gösterir.",
-     "puan": 4,
+     "kok": "**Grafikten okunabilen, kesir içeren doğru bir cümle yazınız.**",
+     "beklenen": "Örnek: Öğrencilerin dörtte biri otobüs kullanmaktadır.",
+     "puan": 3,
      "oy_no": "10.3.",
      "puanlama": {
-      "tam": "10.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Toplam değer gerekir. Örnek: 90°'lik dilim, toplam 40 ise 10 kişiyi gösterir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Toplam değer gerekir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "10.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: Öğrencilerin dörtte biri otobüs kullanmaktadır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Doğru ama kesir içermeyen bir cümle 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Elif; b) Aylara göre boy değişimi için çizgi grafiği uygundur.; c) Toplam değer gerekir. Örnek: 90°'lik dilim, toplam 40 ise 10 kişiyi gösterir.",
-   "ilke": "Daire grafiği oranı gösterir; sütuna dönüşüm için toplam gerekir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G24.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G24",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 10,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Üçte bir 120° olurdu; servis dilimi 126°'dir. Cümle tam doğru değildir.; b) 126 ÷ 360 · 400 = 140; c) Örnek: Öğrencilerin dörtte biri otobüs kullanmaktadır."
   },
   {
    "no": 11,
@@ -685,55 +716,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde Emre'nin 40 kişilik bir meyve anketi için hazırladığı kişi–açı tablosu verilmiştir.",
+   "kok": "Emre, 40 kişilik bir meyve anketinin daire grafiği için kişi sayılarını ve açıları tabloya yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin tablosundaki açıların toplamını bulunuz.",
+     "kok": "**Emre'nin tablosundaki açıların toplamını bulunuz.**",
      "beklenen": "90 + 120 + 72 + 90 = 372°",
      "puan": 3,
      "oy_no": "11.1.",
      "puanlama": {
       "tam": "11.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "90 + 120 + 72 + 90 = 372°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («90 + 120 + 72 + 90 = 372°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Dört açıyı toplayıp işlem hatası yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı satırı belirleyip düzeltiniz.",
-     "beklenen": "Muz: 12 · 9° = 108° (Emre 120° yazmış)",
+     "kok": "**Hatalı satırı belirleyip düzeltiniz.**",
+     "beklenen": "Muz; 12 · 9° = 108° (Emre 120° yazmıştır.)",
      "puan": 3,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Muz: 12 · 9° = 108° (Emre 120° yazmış)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Muz – 12 · 9° = 108° (Emre 120° yazmış)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Muz; 12 · 9° = 108° (Emre 120° yazmıştır.)",
+      "kismi": "KISMİ PUAN (1 PUAN): Satırı bulup doğru açıyı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Emre: \"Toplam 360° çıksaydı tablom kesinlikle doğru olurdu.\" diyor. Bu yorumu değerlendiriniz.",
-     "beklenen": "Doğru değildir; iki hata birbirini dengeleyebilir (biri fazla, biri eksik). Her satır ayrı ayrı denetlenmelidir.",
+     "kok": "**Emre'nin \"Toplam 360° çıksaydı tablom kesinlikle doğru olurdu.\" sözünü değerlendiriniz.**",
+     "beklenen": "Doğru değildir; biri fazla, biri eksik iki hata birbirini dengeleyebilir. Her satır ayrı denetlenmelidir.",
      "puan": 4,
      "oy_no": "11.3.",
      "puanlama": {
       "tam": "11.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Doğru değildir; iki hata birbirini dengeleyebilir (biri fazla, biri eksik). Her satır ayrı ayrı denetlenmelidir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Doğru değildir») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Doğru değildir; biri fazla, biri eksik iki hata birbirini dengeleyebilir. Her satır ayrı denetlenmelidir.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Doğru değildir\" yazıp nedenini açıklamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 90 + 120 + 72 + 90 = 372°; b) Muz: 12 · 9° = 108° (Emre 120° yazmış); c) Doğru değildir; iki hata birbirini dengeleyebilir (biri fazla, biri eksik). Her satır ayrı ayrı denetlenmelidir.",
+   "beklenen": "a) 90 + 120 + 72 + 90 = 372°; b) Muz; 12 · 9° = 108° (Emre 120° yazmıştır.); c) Doğru değildir; biri fazla, biri eksik iki hata birbirini dengeleyebilir. Her satır ayrı denetlenmelidir.",
    "ilke": "Açılar toplamı gerekli ama yeterli bir denetim değildir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G26.png",
    "cizim": {
     "tur": "şema",
@@ -742,7 +773,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 11,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -752,55 +784,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde evcil hayvan tercihlerini gösteren sütun grafiği (kuş sütunu gizli) ile açılı daire grafiği verilmiştir.",
+   "kok": "Evcil hayvan tercihlerinin sütun grafiğinde kuş sütunu gizlenmiştir. Aynı verilerin daire grafiğinde açılar yazılıdır.",
    "parts": [
     {
      "label": "a",
-     "kok": "1 kişinin kaç derece ile gösterildiğini bulunuz.",
-     "beklenen": "Kedi 20 kişi = 150° → 7,5°",
+     "kok": "**Bir kişinin kaç derece ile gösterildiğini bulunuz.**",
+     "beklenen": "Kedi 20 kişi, 150°; 150 ÷ 20 = 7,5°",
      "puan": 3,
      "oy_no": "12.1.",
      "puanlama": {
       "tam": "12.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kedi 20 kişi = 150° → 7,5°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kedi 20 kişi = 150° → 7,5°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Kedi 20 kişi, 150°; 150 ÷ 20 = 7,5°",
+      "kismi": "KISMİ PUAN (1 PUAN): Kişi sayısı ile açıyı eşleyip bölmeyi yanlış yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Gizli sütunun değerini bulunuz.",
-     "beklenen": "Kuş 60° ÷ 7,5 = 8",
+     "kok": "**Gizli sütunun değerini bulunuz.**",
+     "beklenen": "Kuş 60 ÷ 7,5 = 8 kişi",
      "puan": 3,
      "oy_no": "12.2.",
      "puanlama": {
       "tam": "12.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kuş 60° ÷ 7,5 = 8",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kuş 60° ÷ 7,5 = 8») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Kuş 60 ÷ 7,5 = 8 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): 60°'yi doğru okuyup kişiye çeviremeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ankete katılan kişi sayısını iki farklı yolla bulunuz.",
-     "beklenen": "Sütunlar: 20 + 12 + 8 + 8 = 48; açı: 360 ÷ 7,5 = 48",
+     "kok": "**Ankete katılan kişi sayısını iki farklı yolla bulunuz.**",
+     "beklenen": "Sütunlardan 20 + 12 + 8 + 8 = 48; açıdan 360 ÷ 7,5 = 48",
      "puan": 4,
      "oy_no": "12.3.",
      "puanlama": {
       "tam": "12.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Sütunlar: 20 + 12 + 8 + 8 = 48; açı: 360 ÷ 7,5 = 48",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Sütunlar – 20 + 12 + 8 + 8 = 48; açı – 360 ÷ 7,5 = 48»).",
+      "tam_cevap": "Sütunlardan 20 + 12 + 8 + 8 = 48; açıdan 360 ÷ 7,5 = 48",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir yolla 48'i bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Kedi 20 kişi = 150° → 7,5°; b) Kuş 60° ÷ 7,5 = 8; c) Sütunlar: 20 + 12 + 8 + 8 = 48; açı: 360 ÷ 7,5 = 48",
+   "beklenen": "a) Kedi 20 kişi, 150°; 150 ÷ 20 = 7,5°; b) Kuş 60 ÷ 7,5 = 8 kişi; c) Sütunlardan 20 + 12 + 8 + 8 = 48; açıdan 360 ÷ 7,5 = 48",
    "ilke": "Bilinen bir sütun ile dilimi eşleştirmek ölçeği verir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G27.png",
    "cizim": {
     "tur": "şema",
@@ -809,141 +841,150 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 12,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 13,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "kurgu": "KG5",
+   "zorluk": "zor",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "su kullanımı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki daire grafiği 400 kişilik bir ankette etkinlik tercihlerini yüzde olarak göstermektedir.",
+   "kok": "Belediyenin dağıttığı broşürde bir kişinin günlük su kullanımı yazmaktadır.",
+   "ilke": "Bütün değişince bütün paylar değişir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/013_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/013_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "x değerini bulunuz.",
-     "beklenen": "100 − 75 = 25 → %25",
+     "kok": "**Duş ve tuvalet dilimlerinin açılarını bulunuz.**",
+     "beklenen": "Toplam 150 L; 1 L 2,4°. Duş 144°, tuvalet 108°",
      "puan": 3,
      "oy_no": "13.1.",
      "puanlama": {
       "tam": "13.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "100 − 75 = 25 → %25",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («100 − 75 = 25 → %25») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Toplam 150 L; 1 L 2,4°. Duş 144°, tuvalet 108°",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her etkinliği seçen kişi sayısını bulunuz.",
-     "beklenen": "Tiyatro 140, sinema 100, konser 100, müze 60",
-     "puan": 3,
+     "kok": "**Duşta kullanılan su yarıya inerse duş diliminin yeni açısını hesaplayınız.**",
+     "beklenen": "Duş 30 L, toplam 120 L; 30 ÷ 120 · 360 = 90°",
+     "puan": 4,
      "oy_no": "13.2.",
      "puanlama": {
-      "tam": "13.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Tiyatro 140, sinema 100, konser 100, müze 60",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Tiyatro 140, sinema 100, konser 100, müze 60») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "13.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Duş 30 L, toplam 120 L; 30 ÷ 120 · 360 = 90°",
+      "kismi": "KISMİ PUAN (2 PUAN): Duşu 30 L yapıp toplamı 150 L bırakan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Belediye, en az tercih edilen etkinliğe ayrılan bütçeyi artırmayı düşünüyor. Grafiğe dayanarak hangi etkinliği seçmesi gerekir? Bu etkinliğin dilim açısını yazınız.",
-     "beklenen": "Müze; %15 · 3,6 = 54°",
-     "puan": 4,
+     "kok": "**Tuvalette kullanılan su değişmediği hâlde diliminin neden büyüdüğünü açıklayınız.**",
+     "beklenen": "Toplam 150 L'den 120 L'ye indiği için 45 L'nin payı artar: 108° → 135°.",
+     "puan": 3,
      "oy_no": "13.3.",
      "puanlama": {
-      "tam": "13.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Müze; %15 · 3,6 = 54°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Müze; %15 · 3,6 = 54°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "13.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Toplam 150 L'den 120 L'ye indiği için 45 L'nin payı artar: 108° → 135°.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Toplam azaldı\" yazıp açıları göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 100 − 75 = 25 → %25; b) Tiyatro 140, sinema 100, konser 100, müze 60; c) Müze; %15 · 3,6 = 54°",
-   "ilke": "Yüzdeli daire grafiğinde sayı = yüzde · toplam, açı = yüzde · 3,6.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G28.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G28",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 13,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Toplam 150 L; 1 L 2,4°. Duş 144°, tuvalet 108°; b) Duş 30 L, toplam 120 L; 30 ÷ 120 · 360 = 90°; c) Toplam 150 L'den 120 L'ye indiği için 45 L'nin payı artar: 108° → 135°."
   },
   {
    "no": 14,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 14,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "örgü deseni",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Zeynep ve Can markette. Marketin bir günlük meyve satışları: elma 45 kg, portakal 30 kg, muz 15 kg, mandalina 30 kg.",
+   "kok": "Bir örgü deseni daire grafiğinden kodlanmaktadır: Dilimin her 20°'si bir ilmektir ve ilmek sayısının yanına rengin baş harfi yazılır. Örneğin 60°'lik gri dilim 3G olur.",
+   "ilke": "İlmek sayısı = açı ÷ 20.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/014_daire.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/014_daire.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Verileri bir tabloya yazınız ve toplamı bulunuz.",
-     "beklenen": "Elma 45, Portakal 30, Muz 15, Mandalina 30; toplam 120 kg",
-     "puan": 3,
+     "kok": "**Grafiğin kodunu kırmızı, mor, sarı sırasıyla yazınız.**",
+     "beklenen": "5K 7M 6S",
+     "puan": 4,
      "oy_no": "14.1.",
      "puanlama": {
-      "tam": "14.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Elma 45, Portakal 30, Muz 15, Mandalina 30; toplam 120 kg",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Elma 45, Portakal 30, Muz 15, Mandalina 30; toplam 120 kg») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "14.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "5K 7M 6S",
+      "kismi": "KISMİ PUAN (2 PUAN): Renklerden ikisini doğru kodlayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Daire grafiği için her meyvenin açısını bulunuz.",
-     "beklenen": "1 kg 3°: elma 135°, portakal 90°, muz 45°, mandalina 90°",
-     "puan": 4,
+     "kok": "**4K 4M 10S koduna ait dilim açılarını bulunuz.**",
+     "beklenen": "80°, 80°, 200°",
+     "puan": 3,
      "oy_no": "14.2.",
      "puanlama": {
-      "tam": "14.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 kg 3°: elma 135°, portakal 90°, muz 45°, mandalina 90°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 kg 3° – elma 135°, portakal 90°, muz 45°, mandalina 90°») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam": "14.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "80°, 80°, 200°",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılardan en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Hangi iki meyvenin dilimleri eşittir? Nedenini açıklayınız.",
-     "beklenen": "Portakal ve mandalina; satış miktarları eşittir (30 kg).",
+     "kok": "**Her kodda ilmek sayıları toplamının neden aynı olduğunu açıklayınız.**",
+     "beklenen": "Dairenin tamamı 360°'dir; 360 ÷ 20 = 18 ilmek eder.",
      "puan": 3,
      "oy_no": "14.3.",
      "puanlama": {
       "tam": "14.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Portakal ve mandalina; satış miktarları eşittir (30 kg).",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Portakal ve mandalina») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Dairenin tamamı 360°'dir; 360 ÷ 20 = 18 ilmek eder.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamın 18 olduğunu yazıp nedenini açıklamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Elma 45, Portakal 30, Muz 15, Mandalina 30; toplam 120 kg; b) 1 kg 3°: elma 135°, portakal 90°, muz 45°, mandalina 90°; c) Portakal ve mandalina; satış miktarları eşittir (30 kg).",
-   "ilke": "Metindeki veriler tabloya, tablodan açıya aktarılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G29.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G29",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 14,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 5K 7M 6S; b) 80°, 80°, 200°; c) Dairenin tamamı 360°'dir; 360 ÷ 20 = 18 ilmek eder."
   },
   {
    "no": 15,
@@ -953,55 +994,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde A, B, C, D ürünlerinin satış adetlerini gösteren sütun grafiği ile aynı verilerden çizildiği söylenen daire grafiği verilmiştir.",
+   "kok": "A, B, C ve D ürünlerinin satışları sütun grafiğindedir. Yanındaki daire grafiğinin aynı verilerden çizildiği söylenmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Daire grafiğini doğru çizebilmek için izlenecek adımları sırayla yazınız.",
-     "beklenen": "1) Değerleri oku: 10, 20, 30, 60. 2) Topla: 120. 3) 1 adet = 360 ÷ 120 = 3°. 4) Açıları hesapla. 5) Açıölçerle dilimleri çiz.",
+     "kok": "**Sütun grafiğinden doğru bir daire grafiği elde etmek için izlenecek adımları sırayla yazınız.**",
+     "beklenen": "1) Değerler okunur: 10, 20, 30, 60. 2) Toplanır: 120. 3) 360 ÷ 120 = 3° bulunur. 4) Değerler 3 ile çarpılır. 5) Dilimler açıölçerle çizilir.",
      "puan": 4,
      "oy_no": "15.1.",
      "puanlama": {
       "tam": "15.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) Değerleri oku: 10, 20, 30, 60. 2) Topla: 120. 3) 1 adet = 360 ÷ 120 = 3°. 4) Açıları hesapla. 5) Açıölçerle dilimleri çiz.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam_cevap": "1) Değerler okunur: 10, 20, 30, 60. 2) Toplanır: 120. 3) 360 ÷ 120 = 3° bulunur. 4) Değerler 3 ile çarpılır. 5) Dilimler açıölçerle çizilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Adımlardan en az üçünü doğru sırada yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru açıları yazınız.",
+     "kok": "**Dört ürünün doğru açısını yazınız.**",
      "beklenen": "A 30°, B 60°, C 90°, D 180°",
      "puan": 3,
      "oy_no": "15.2.",
      "puanlama": {
       "tam": "15.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "A 30°, B 60°, C 90°, D 180°",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A 30°, B 60°, C 90°, D 180°») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılardan en az ikisini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Verilen daire grafiğindeki hataları yazınız.",
-     "beklenen": "C 135° çizilmiş (90° olmalı), D 135° çizilmiş (180° olmalı).",
+     "kok": "**Verilen daire grafiğindeki hatalı dilimleri belirtiniz.**",
+     "beklenen": "C ve D; ikisi de 135° çizilmiştir. C 90°, D 180° olmalıdır.",
      "puan": 3,
      "oy_no": "15.3.",
      "puanlama": {
       "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C 135° çizilmiş (90° olmalı), D 135° çizilmiş (180° olmalı).",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («C 135° çizilmiş (90° olmalı), D 135° çizilmiş (180° olmalı)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "C ve D; ikisi de 135° çizilmiştir. C 90°, D 180° olmalıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Hatalı dilimlerden yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1) Değerleri oku: 10, 20, 30, 60. 2) Topla: 120. 3) 1 adet = 360 ÷ 120 = 3°. 4) Açıları hesapla. 5) Açıölçerle dilimleri çiz.; b) A 30°, B 60°, C 90°, D 180°; c) C 135° çizilmiş (90° olmalı), D 135° çizilmiş (180° olmalı).",
+   "beklenen": "a) 1) Değerler okunur: 10, 20, 30, 60. 2) Toplanır: 120. 3) 360 ÷ 120 = 3° bulunur. 4) Değerler 3 ile çarpılır. 5) Dilimler açıölçerle çizilir.; b) A 30°, B 60°, C 90°, D 180°; c) C ve D; ikisi de 135° çizilmiştir. C 90°, D 180° olmalıdır.",
    "ilke": "Dönüşüm adımları: oku → topla → birim açı → açılar → çizim.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G32.png",
    "cizim": {
     "tur": "şema",
@@ -1010,7 +1051,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 15,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -1020,55 +1062,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda 60 öğrencinin seçtiği spor dallarının kişi sayıları, yüzdeleri ve açıları verilmiştir; bazı hücreler gizlenmiştir.",
+   "kok": "60 öğrencinin seçtiği spor dallarının kişi sayıları, yüzdeleri ve açıları tablodadır. Tablonun bazı hücreleri gizlenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki bütün gizli hücreleri doldurunuz.",
-     "beklenen": "Yüzme %25; Futbol 24; Tenis 72°; Judo %15, 54°",
+     "kok": "**Gizli hücreleri doldurunuz.**",
+     "beklenen": "Yüzme %25; futbol 24; tenis 72°; judo %15 ve 54°",
      "puan": 4,
      "oy_no": "16.1.",
      "puanlama": {
       "tam": "16.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yüzme %25; Futbol 24; Tenis 72°; Judo %15, 54°",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Yüzme %25») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Yüzme %25; futbol 24; tenis 72°; judo %15 ve 54°",
+      "kismi": "KISMİ PUAN (2 PUAN): Hücrelerden en az üçünü doğru dolduran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kişi, yüzde ve açı arasındaki ilişkiyi birer işlemle gösteriniz.",
-     "beklenen": "Yüzde = kişi ÷ 60 · 100; açı = kişi · 6° ya da yüzde · 3,6°",
+     "kok": "**Kişi sayısından yüzdeye ve açıya nasıl geçildiğini birer işlemle gösteriniz.**",
+     "beklenen": "Yüzde = kişi ÷ 60 · 100; açı = kişi · 6°",
      "puan": 3,
      "oy_no": "16.2.",
      "puanlama": {
       "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yüzde = kişi ÷ 60 · 100; açı = kişi · 6° ya da yüzde · 3,6°",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Yüzde = kişi ÷ 60 · 100») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Yüzde = kişi ÷ 60 · 100; açı = kişi · 6°",
+      "kismi": "KISMİ PUAN (1 PUAN): Geçişlerden yalnız birini doğru gösteren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Futbol ve tenis dilimleri birlikte dairenin ne kadarını oluşturur?",
-     "beklenen": "%60; 216°",
+     "kok": "**Futbol ve tenis dilimlerinin birlikte kaç derece olduğunu bulunuz.**",
+     "beklenen": "Futbol 144°, tenis 72°; toplam 216°",
      "puan": 3,
      "oy_no": "16.3.",
      "puanlama": {
       "tam": "16.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "%60; 216°",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («%60») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Futbol 144°, tenis 72°; toplam 216°",
+      "kismi": "KISMİ PUAN (1 PUAN): İki açıdan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Yüzme %25; Futbol 24; Tenis 72°; Judo %15, 54°; b) Yüzde = kişi ÷ 60 · 100; açı = kişi · 6° ya da yüzde · 3,6°; c) %60; 216°",
+   "beklenen": "a) Yüzme %25; futbol 24; tenis 72°; judo %15 ve 54°; b) Yüzde = kişi ÷ 60 · 100; açı = kişi · 6°; c) Futbol 144°, tenis 72°; toplam 216°",
    "ilke": "Üç gösterim arasında dönüşüm aynı oranı korur.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G33.png",
    "cizim": {
     "tur": "şema",
@@ -1077,141 +1119,142 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 16,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 17,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG7",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "sera",
    "kok_tipi": "olumlu",
-   "kok": "Görselde beş günlük sıcaklık değerlerini gösteren çizgi grafiği ile aynı verilerden çizilen sütun grafiği verilmiştir.",
+   "kok": "Bir serada iki saatte bir ölçülen sıcaklıklar çizgi grafiğindedir.",
+   "ilke": "Çizgi ve sütun birbirine çevrilebilir; daire bütün ister.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/017_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/017_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Çizgi grafiğindeki değerleri yazınız.",
-     "beklenen": "12, 16, 20, 18, 14",
+     "kok": "**Sıcaklığın değişmediği aralığı grafikte işaretleyip yazınız.**",
+     "beklenen": "12.00 – 14.00; iki ölçüm de 26 °C'dir.",
      "puan": 3,
      "oy_no": "17.1.",
      "puanlama": {
       "tam": "17.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12, 16, 20, 18, 14",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "12.00 – 14.00; iki ölçüm de 26 °C'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Aralığı işaretleyip değeri yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sütun grafiğindeki hatayı bulup düzeltiniz.",
-     "beklenen": "4. gün sütunu 20 çizilmiş; 18 olmalı.",
-     "puan": 3,
+     "kok": "**Aynı verileri sütun grafiğiyle gösteriniz.**",
+     "beklenen": "Saatlere göre 12, 18, 26, 26 ve 20 yüksekliğinde beş sütun",
+     "puan": 4,
      "oy_no": "17.2.",
      "puanlama": {
-      "tam": "17.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4. gün sütunu 20 çizilmiş; 18 olmalı.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4. gün sütunu 20 çizilmiş; 18 olmalı») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "17.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Saatlere göre 12, 18, 26, 26 ve 20 yüksekliğinde beş sütun",
+      "kismi": "KISMİ PUAN (2 PUAN): Sütunlardan en az üçünü doğru yükseklikte çizen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu veriler için hangi grafik daha uygundur? Gerekçesiyle yazınız.",
-     "beklenen": "Çizgi grafiği; sıcaklığın günlere göre değişimini gösterir.",
-     "puan": 4,
+     "kok": "**Bu verilerin neden daire grafiğine çevrilmediğini açıklayınız.**",
+     "beklenen": "Farklı saatlerin sıcaklıkları toplanınca anlamlı bir bütün oluşmaz.",
+     "puan": 3,
      "oy_no": "17.3.",
      "puanlama": {
-      "tam": "17.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Çizgi grafiği; sıcaklığın günlere göre değişimini gösterir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Çizgi grafiği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "17.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Farklı saatlerin sıcaklıkları toplanınca anlamlı bir bütün oluşmaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Zamana bağlı veri\" yazıp bütün–parça ilişkisine değinmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 12, 16, 20, 18, 14; b) 4. gün sütunu 20 çizilmiş; 18 olmalı.; c) Çizgi grafiği; sıcaklığın günlere göre değişimini gösterir.",
-   "ilke": "Dönüşüm her değer için ayrı ayrı denetlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G34.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G34",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 17,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 12.00 – 14.00; iki ölçüm de 26 °C'dir.; b) Saatlere göre 12, 18, 26, 26 ve 20 yüksekliğinde beş sütun; c) Farklı saatlerin sıcaklıkları toplanınca anlamlı bir bütün oluşmaz."
   },
   {
    "no": 18,
    "tur": "açık uçlu",
-   "oyss_kalip": "K8 gerçek hayat belgesi",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 18,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG13",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "sınıf partisi",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir okulun spor şenliği anketinin duyurusu verilmiştir.",
+   "kok": "Bir sınıf, 720 TL'lik parti bütçesini yiyecek, süs ve oyun için ayıracaktır. Daire grafiğinde her dilim en az 60° olacak, hiçbir dilim yarım daireye ulaşmayacak ve üç açı birbirinden farklı olacaktır.",
+   "ilke": "Açılar 360'a, tutarlar 720'ye tamamlanır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Her spor dalını seçen öğrenci sayısını bulunuz.",
-     "beklenen": "Futbol 60, voleybol 45, basketbol 45, masa tenisi 30",
+     "kok": "**Koşullara uyan 2 farklı açı üçlüsü yazınız.**",
+     "beklenen": "Örnek: 150°, 120°, 90° ve 170°, 110°, 80°",
      "puan": 4,
      "oy_no": "18.1.",
      "puanlama": {
       "tam": "18.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Futbol 60, voleybol 45, basketbol 45, masa tenisi 30",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Futbol 60, voleybol 45, basketbol 45, masa tenisi 30») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: 150°, 120°, 90° ve 170°, 110°, 80°",
+      "kismi": "KISMİ PUAN (2 PUAN): Üçlülerden yalnız birini koşullara uygun yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Daire grafiğinin açılarını bulunuz.",
-     "beklenen": "1 öğrenci 2°: 120°, 90°, 90°, 60°",
+     "kok": "**Üçlülerden birini TL'ye çeviriniz.**",
+     "beklenen": "1° 2 TL; örnek: 300, 240 ve 180 TL",
      "puan": 3,
      "oy_no": "18.2.",
      "puanlama": {
       "tam": "18.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1 öğrenci 2°: 120°, 90°, 90°, 60°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 öğrenci 2° – 120°, 90°, 90°, 60°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "1° 2 TL; örnek: 300, 240 ve 180 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): 1°'nin 2 TL olduğunu bulup dönüşümü tamamlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Okul yönetimi: \"Öğrencilerin büyük çoğunluğu takım sporlarını (futbol, voleybol, basketbol) seçti.\" diyor. Bu yorumu sayı, yüzde ve açı ile destekleyiniz.",
-     "beklenen": "Takım sporları 60 + 45 + 45 = 150 öğrenci; 150/180 ≈ %83; daire grafiğinde 300°. Yarıdan (180°) çok fazladır.",
+     "kok": "**Yiyeceğe 360 TL ayrılmasının koşullara neden uymadığını açıklayınız.**",
+     "beklenen": "360 TL, 720 TL'nin yarısıdır; dilimi 180° olur, yarım daireye ulaşır.",
      "puan": 3,
      "oy_no": "18.3.",
      "puanlama": {
       "tam": "18.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Takım sporları 60 + 45 + 45 = 150 öğrenci; 150/180 ≈ %83; daire grafiğinde 300°. Yarıdan (180°) çok fazladır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Takım sporları 60 + 45 + 45 = 150 öğrenci») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "360 TL, 720 TL'nin yarısıdır; dilimi 180° olur, yarım daireye ulaşır.",
+      "kismi": "KISMİ PUAN (1 PUAN): 180°'yi bulup koşulla ilişkilendirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Futbol 60, voleybol 45, basketbol 45, masa tenisi 30; b) 1 öğrenci 2°: 120°, 90°, 90°, 60°; c) Takım sporları 60 + 45 + 45 = 150 öğrenci; 150/180 ≈ %83; daire grafiğinde 300°. Yarıdan (180°) çok fazladır.",
-   "ilke": "Belgedeki kesir ve yüzdeler önce sayıya çevrilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G35.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G35",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 18,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Örnek: 150°, 120°, 90° ve 170°, 110°, 80°; b) 1° 2 TL; örnek: 300, 240 ve 180 TL; c) 360 TL, 720 TL'nin yarısıdır; dilimi 180° olur, yarım daireye ulaşır."
   },
   {
    "no": 19,
@@ -1221,55 +1264,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki daire grafiğinde dilimlerin açıları 2x, 3x, x + 30 ve 90° olarak verilmiştir.",
+   "kok": "Bir daire grafiğinde dilimlerin açıları 2x, 3x, x + 30 ve 90° olarak verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "x'i bulunuz ve her dilimin açısını yazınız.",
-     "beklenen": "6x + 120 = 360 → x = 40: 80°, 120°, 70°, 90°",
+     "kok": "**x'i bulup her dilimin açısını yazınız.**",
+     "beklenen": "6x + 120 = 360 → x = 40; açılar 80°, 120°, 70°, 90°",
      "puan": 4,
      "oy_no": "19.1.",
      "puanlama": {
       "tam": "19.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "6x + 120 = 360 → x = 40: 80°, 120°, 70°, 90°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («6x + 120 = 360 → x = 40 – 80°, 120°, 70°, 90°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "6x + 120 = 360 → x = 40; açılar 80°, 120°, 70°, 90°",
+      "kismi": "KISMİ PUAN (2 PUAN): Denklemi doğru kurup x'i ya da açıları yanlış bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Grafik 72 kişiyi gösteriyorsa her dilimdeki kişi sayısını bulunuz.",
+     "kok": "**Grafik 72 kişiyi gösteriyorsa her dilimdeki kişi sayısını bulunuz.**",
      "beklenen": "1 kişi 5°: 16, 24, 14, 18",
      "puan": 3,
      "oy_no": "19.2.",
      "puanlama": {
       "tam": "19.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "1 kişi 5°: 16, 24, 14, 18",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («1 kişi 5°») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 kişiye düşen açıyı bulup kişi sayılarını yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Grafik başka bir ankette kişi sayıları tam sayı olacak biçimde kullanılacaktır. Toplam kişi sayısı için 72 dışında İKİ uygun değer yazınız.",
-     "beklenen": "Açılar 80, 120, 70, 90'ın her biri 1 kişinin açısının katı olmalı; ortak bölen 10 → 36 kişi (1 kişi 10°) ya da 360 kişi (1 kişi 1°), 144 kişi (1 kişi 2,5°: 32, 48, 28, 36).",
+     "kok": "**Bu grafiğin kullanılabileceği, 72'den farklı iki toplam kişi sayısı yazınız.**",
+     "beklenen": "Örnek: 36 (1 kişi 10°) ve 108; toplam 36'nın katı olmalıdır.",
      "puan": 3,
      "oy_no": "19.3.",
      "puanlama": {
       "tam": "19.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Açılar 80, 120, 70, 90'ın her biri 1 kişinin açısının katı olmalı; ortak bölen 10 → 36 kişi (1 kişi 10°) ya da 360 kişi (1 kişi 1°), 144 kişi (1 kişi 2,5°: 32, 48, 28, 36).",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «Açılar 80, 120, 70, 90'ın her biri 1 kişinin açısının katı olmalı; ortak bölen 10 → 36 kişi (1 kişi 10°) ya…»).",
+      "tam_cevap": "Örnek: 36 (1 kişi 10°) ve 108; toplam 36'nın katı olmalıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Uygun sayılardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 6x + 120 = 360 → x = 40: 80°, 120°, 70°, 90°; b) 1 kişi 5°: 16, 24, 14, 18; c) Açılar 80, 120, 70, 90'ın her biri 1 kişinin açısının katı olmalı; ortak bölen 10 → 36 kişi (1 kişi 10°) ya da 360 kişi (1 kişi 1°), 144 kişi (1 kişi 2,5°: 32, 48, 28, 36).",
+   "beklenen": "a) 6x + 120 = 360 → x = 40; açılar 80°, 120°, 70°, 90°; b) 1 kişi 5°: 16, 24, 14, 18; c) Örnek: 36 (1 kişi 10°) ve 108; toplam 36'nın katı olmalıdır.",
    "ilke": "Kişi sayılarının tam sayı olması için her açı, 1 kişinin açısına tam bölünmelidir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G36.png",
    "cizim": {
     "tur": "şema",
@@ -1278,141 +1321,150 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 19,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 20,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tablo/eşleştirmeyi düzelt",
+   "kurgu": "KG4",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "kumaşçı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Defne'nin kitap türlerine göre çizdiği daire grafiği verilmiştir.",
+   "kok": "Bir kumaşçının sattığı kumaş topları sütun grafiğindedir. Çırak, daire grafiğinin dilimlerine keten 150°, ipek 90°, yün 120° yazmıştır.",
+   "ilke": "Uzun sütun, büyük dilime karşılık gelir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/020_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/020_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Açıların toplamını bulunuz. Grafik neden hatalıdır?",
-     "beklenen": "370°; daire grafiğinde toplam 360° olmalıdır.",
+     "kok": "**Açıları birbiriyle karışan iki kumaşı bulunuz.**",
+     "beklenen": "Keten ve ipek; 1 top 10°'dir.",
      "puan": 3,
      "oy_no": "20.1.",
      "puanlama": {
       "tam": "20.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "370°; daire grafiğinde toplam 360° olmalıdır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («370°») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Keten ve ipek; 1 top 10°'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 topun 10° olduğunu bulup kumaşları belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yalnız şiir dilimi hatalıysa doğru açısını bulunuz.",
-     "beklenen": "360 − 250 = 110°",
+     "kok": "**Üç kumaşın doğru açılarını yazınız.**",
+     "beklenen": "Keten 90°, ipek 150°, yün 120°",
      "puan": 3,
      "oy_no": "20.2.",
      "puanlama": {
       "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "360 − 250 = 110°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («360 − 250 = 110°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Keten 90°, ipek 150°, yün 120°",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılardan en az birini doğru düzelten cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Grafik 72 kitabı gösteriyorsa doğru grafikte her türün kitap sayısını bulunuz.",
-     "beklenen": "1 kitap 5°: roman 20, masal 16, şiir 22, bilim 14",
+     "kok": "**9 top keten daha satılırsa keten diliminin yeni açısını hesaplayınız.**",
+     "beklenen": "Keten 18, toplam 45; 18 ÷ 45 · 360 = 144°",
      "puan": 4,
      "oy_no": "20.3.",
      "puanlama": {
       "tam": "20.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 kitap 5°: roman 20, masal 16, şiir 22, bilim 14",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («1 kitap 5°») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Keten 18, toplam 45; 18 ÷ 45 · 360 = 144°",
+      "kismi": "KISMİ PUAN (2 PUAN): Keteni 18 yapıp toplamı 36 bırakan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 370°; daire grafiğinde toplam 360° olmalıdır.; b) 360 − 250 = 110°; c) 1 kitap 5°: roman 20, masal 16, şiir 22, bilim 14",
-   "ilke": "Açı toplamı denetimi daire grafiğinin ilk kontrolüdür.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G37.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G37",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 20,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Keten ve ipek; 1 top 10°'dir.; b) Keten 90°, ipek 150°, yün 120°; c) Keten 18, toplam 45; 18 ÷ 45 · 360 = 144°"
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 21,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG1",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "park ağaçları",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir şehrin ocak–mayıs yağış miktarları tablosu ile A (sütun), B (daire), C (çizgi) grafik türleri verilmiştir.",
+   "kok": "İki parktaki ağaç sayıları tablodadır. Rehber, \"Çınarı bol olan park Göksu'dur.\" demektedir.",
+   "ilke": "Sayı ile oran farklı sonuç verebilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/021_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/021_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Yağışın aylara göre değişimini göstermek için hangi grafiği seçersiniz? Gerekçesiyle yazınız.",
-     "beklenen": "C (çizgi); zamana bağlı değişim gösterilir.",
-     "puan": 3,
+     "kok": "**Her park için çizilecek daire grafiğinde çınar diliminin açısını bulunuz.**",
+     "beklenen": "Yıldız 20 ÷ 80 · 360 = 90°; Göksu 40 ÷ 200 · 360 = 72°",
+     "puan": 4,
      "oy_no": "21.1.",
      "puanlama": {
-      "tam": "21.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C (çizgi); zamana bağlı değişim gösterilir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («C (çizgi)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "21.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yıldız 20 ÷ 80 · 360 = 90°; Göksu 40 ÷ 200 · 360 = 72°",
+      "kismi": "KISMİ PUAN (2 PUAN): Açılardan yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Daire grafiğinin neden uygun olmadığını açıklayınız.",
-     "beklenen": "Aylık yağışlar bir bütünün parçaları olarak yorumlanmaz; amaç değişimi görmektir.",
+     "kok": "**Rehberin sözünü destekleyen veriyi yazınız.**",
+     "beklenen": "Göksu'da 40, Yıldız'da 20 çınar vardır; sayıca Göksu öndedir.",
      "puan": 3,
      "oy_no": "21.2.",
      "puanlama": {
       "tam": "21.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Aylık yağışlar bir bütünün parçaları olarak yorumlanmaz; amaç değişimi görmektir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Aylık yağışlar bir bütünün parçaları olarak yorumlanmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Göksu'da 40, Yıldız'da 20 çınar vardır; sayıca Göksu öndedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız Göksu'nun çınar sayısını yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Seçtiğiniz grafiğe göre yağıştaki değişimi bir cümleyle yorumlayınız. Aylık değişim miktarını yazınız.",
-     "beklenen": "Yağış her ay 15 mm düzenli olarak azalmıştır.",
-     "puan": 4,
+     "kok": "**Rehberin sözüne orana bakarak itiraz ediniz.**",
+     "beklenen": "Yıldız'daki ağaçların dörtte biri, Göksu'dakilerin beşte biri çınardır; oranla Yıldız öndedir.",
+     "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
-      "tam": "21.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yağış her ay 15 mm düzenli olarak azalmıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «Yağış her ay 15 mm düzenli olarak azalmıştır»).",
+      "tam": "21.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yıldız'daki ağaçların dörtte biri, Göksu'dakilerin beşte biri çınardır; oranla Yıldız öndedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yıldız'ın oranı büyük\" yazıp oranları vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) C (çizgi); zamana bağlı değişim gösterilir.; b) Aylık yağışlar bir bütünün parçaları olarak yorumlanmaz; amaç değişimi görmektir.; c) Yağış her ay 15 mm düzenli olarak azalmıştır.",
-   "ilke": "Grafik türü verinin amacına göre seçilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G38.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G38",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 21,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Yıldız 20 ÷ 80 · 360 = 90°; Göksu 40 ÷ 200 · 360 = 72°; b) Göksu'da 40, Yıldız'da 20 çınar vardır; sayıca Göksu öndedir.; c) Yıldız'daki ağaçların dörtte biri, Göksu'dakilerin beşte biri çınardır; oranla Yıldız öndedir."
   },
   {
    "no": 22,
@@ -1422,55 +1474,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde not ağırlıklarını gösteren yüzdeli daire grafiği ile dikey ekseninde yalnız 30 yazılmış sütun grafiği verilmiştir.",
+   "kok": "Bir dersin not ağırlıkları yüzdeli daire grafiğindedir. Aynı veriler için çizilen sütun grafiğinin dikey ekseninde yalnız 30 yazmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sütun grafiğinin ölçeğini bulunuz.",
-     "beklenen": "Yazılı %30 → 30; 1 birim = %1",
+     "kok": "**Dikey eksende art arda iki çizginin arasının kaç birim olduğunu bulunuz.**",
+     "beklenen": "0 ile 30 arasında 6 eşit aralık vardır; 30 ÷ 6 = 5",
      "puan": 3,
      "oy_no": "22.1.",
      "puanlama": {
       "tam": "22.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yazılı %30 → 30; 1 birim = %1",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Yazılı %30 → 30; 1 birim = %1») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "0 ile 30 arasında 6 eşit aralık vardır; 30 ÷ 6 = 5",
+      "kismi": "KISMİ PUAN (1 PUAN): Aralıkları sayıp bölmeyi yanlış yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Diğer sütunların değerlerini yazınız.",
+     "kok": "**Öteki sütunların değerlerini yazınız.**",
      "beklenen": "Sözlü 20, proje 40, ödev 10",
      "puan": 3,
      "oy_no": "22.2.",
      "puanlama": {
       "tam": "22.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "Sözlü 20, proje 40, ödev 10",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Sözlü 20, proje 40, ödev 10») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden en az birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı verilerle, açıları gösteren bir daire grafiği taslağı çiziniz.",
-     "beklenen": "Yazılı 108°, sözlü 72°, proje 144°, ödev 36° dilimli, lejantlı daire.",
+     "kok": "**Aynı verileri, açıları yazılı bir daire grafiğiyle gösteriniz.**",
+     "beklenen": "Yazılı 108°, sözlü 72°, proje 144°, ödev 36° olan dört dilim",
      "puan": 4,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yazılı 108°, sözlü 72°, proje 144°, ödev 36° dilimli, lejantlı daire.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Yazılı 108°, sözlü 72°, proje 144°, ödev 36° dilimli, lejantlı daire») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Yazılı 108°, sözlü 72°, proje 144°, ödev 36° olan dört dilim",
+      "kismi": "KISMİ PUAN (2 PUAN): Açıları doğru bulup dilimleri çizmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Yazılı %30 → 30; 1 birim = %1; b) Sözlü 20, proje 40, ödev 10; c) Yazılı 108°, sözlü 72°, proje 144°, ödev 36° dilimli, lejantlı daire.",
+   "beklenen": "a) 0 ile 30 arasında 6 eşit aralık vardır; 30 ÷ 6 = 5; b) Sözlü 20, proje 40, ödev 10; c) Yazılı 108°, sözlü 72°, proje 144°, ödev 36° olan dört dilim",
    "ilke": "Bilinen tek değerden ölçek bulunur.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G39.png",
    "cizim": {
     "tur": "şema",
@@ -1479,934 +1531,923 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 22,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 23,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 23,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
+   "zorluk": "zor",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "bilye kavanozu",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Defne ve Ali kütüphanede. Bir haftada ödünç alınan 200 kitabın %35'i roman, %25'i hikâye, %15'i şiir, kalanı bilim kitabıdır.",
+   "kok": "Bir kavanozdaki bilyelerin sayıları dilimlere yazılmıştır. Kavanoza yalnız mavi bilye eklenecektir.",
+   "ilke": "Mavi eklenince kırmızı sabit kalır, toplam artar.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/023_daire.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/023_daire.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her türden ödünç alınan kitap sayısını bulunuz.",
-     "beklenen": "Roman 70, hikâye 50, şiir 30, bilim 50",
+     "kok": "**Mavi dilimin şimdiki açısını bulunuz.**",
+     "beklenen": "10 ÷ 36 · 360 = 100°",
      "puan": 3,
      "oy_no": "23.1.",
      "puanlama": {
       "tam": "23.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Roman 70, hikâye 50, şiir 30, bilim 50",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Roman 70, hikâye 50, şiir 30, bilim 50») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "10 ÷ 36 · 360 = 100°",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı 36 bulup açıyı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "En çok ve en az ödünç alınan türleri ve dilim açılarını yazınız.",
-     "beklenen": "Roman 126°, şiir 54°",
-     "puan": 3,
+     "kok": "**Mavi dilimin en az 120° olması için eklenecek en az bilye sayısını bulunuz.**",
+     "beklenen": "120° üçte birdir; 26 kırmızı üçte iki olur, toplam 39. 13 − 10 = 3 bilye",
+     "puan": 4,
      "oy_no": "23.2.",
      "puanlama": {
-      "tam": "23.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Roman 126°, şiir 54°",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Roman 126°, şiir 54°») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "23.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "120° üçte birdir; 26 kırmızı üçte iki olur, toplam 39. 13 − 10 = 3 bilye",
+      "kismi": "KISMİ PUAN (2 PUAN): Deneyerek ilerleyip toplamı da artıran ama 3'e ulaşamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu verilerin sütun grafiğini çiziniz.",
-     "beklenen": "70, 50, 30, 50 yüksekliğinde dört sütun; eşit aralıklı dikey eksen.",
-     "puan": 4,
+     "kok": "**Mavi dilimin yarım daire olması için eklenecek bilye sayısını bulunuz.**",
+     "beklenen": "Mavi de 26 olmalıdır; 26 − 10 = 16",
+     "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
-      "tam": "23.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "70, 50, 30, 50 yüksekliğinde dört sütun; eşit aralıklı dikey eksen.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "23.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Mavi de 26 olmalıdır; 26 − 10 = 16",
+      "kismi": "KISMİ PUAN (1 PUAN): Mavinin 26 olması gerektiğini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Roman 70, hikâye 50, şiir 30, bilim 50; b) Roman 126°, şiir 54°; c) 70, 50, 30, 50 yüksekliğinde dört sütun; eşit aralıklı dikey eksen.",
-   "ilke": "Yüzdeli veriler hem sayıya hem açıya çevrilebilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.2/M8412_G40.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8412_G40",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 23,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 10 ÷ 36 · 360 = 100°; b) 120° üçte birdir; 26 kırmızı üçte iki olur, toplam 39. 13 − 10 = 3 bilye; c) Mavi de 26 olmalıdır; 26 − 10 = 16"
   },
   {
    "no": 24,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 24,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG2",
    "zorluk": "kolay",
-   "uyaran": "yok",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "baharat",
    "kok_tipi": "olumlu",
-   "kok": "Bir sınıftaki 24 öğrencinin 6'sı mavi, 8'i kırmızı, 4'ü yeşil, kalanı sarı rengi sevdiğini söylemiştir.",
+   "kok": "90 g'lık bir baharat paketinin etiketi verilmiştir.",
+   "ilke": "Yüzde paketin büyüklüğüne bağlı değildir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/024_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/024_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Verileri bir tabloya yazınız.",
-     "beklenen": "Mavi 6, kırmızı 8, yeşil 4, sarı 6",
-     "puan": 3,
+     "kok": "**Her baharatın kütlesini bulunuz.**",
+     "beklenen": "Kimyon 36 g, pul biber 27 g, kekik 18 g, karabiber 9 g",
+     "puan": 4,
      "oy_no": "24.1.",
      "puanlama": {
-      "tam": "24.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Mavi 6, kırmızı 8, yeşil 4, sarı 6",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Mavi 6, kırmızı 8, yeşil 4, sarı 6») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "24.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Kimyon 36 g, pul biber 27 g, kekik 18 g, karabiber 9 g",
+      "kismi": "KISMİ PUAN (2 PUAN): Kütlelerden en az ikisini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Daire grafiğinin açılarını bulunuz.",
-     "beklenen": "1 öğrenci 15°: 90°, 120°, 60°, 90°",
-     "puan": 4,
+     "kok": "**Daire grafiğinde kimyon ve kekik dilimlerinin açılarını hesaplayınız.**",
+     "beklenen": "Kimyon 144°, kekik 72°",
+     "puan": 3,
      "oy_no": "24.2.",
      "puanlama": {
-      "tam": "24.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 öğrenci 15°: 90°, 120°, 60°, 90°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 öğrenci 15° – 90°, 120°, 60°, 90°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "24.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Kimyon 144°, kekik 72°",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı verilerin sütun grafiğini çiziniz.",
-     "beklenen": "6, 8, 4, 6 yüksekliğinde dört sütun.",
+     "kok": "**İki paket karıştırılırsa sütun ve daire grafiklerinde neyin değişeceğini açıklayınız.**",
+     "beklenen": "Sütunlar iki kat uzar; paylar aynı kaldığı için dilimler değişmez.",
      "puan": 3,
      "oy_no": "24.3.",
      "puanlama": {
       "tam": "24.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6, 8, 4, 6 yüksekliğinde dört sütun.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "Sütunlar iki kat uzar; paylar aynı kaldığı için dilimler değişmez.",
+      "kismi": "KISMİ PUAN (1 PUAN): Grafiklerden yalnız birini doğru yorumlayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Mavi 6, kırmızı 8, yeşil 4, sarı 6; b) 1 öğrenci 15°: 90°, 120°, 60°, 90°; c) 6, 8, 4, 6 yüksekliğinde dört sütun.",
-   "ilke": "Metinden tabloya, tablodan grafiğe aktarım.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "eski_no": 24,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Kimyon 36 g, pul biber 27 g, kekik 18 g, karabiber 9 g; b) Kimyon 144°, kekik 72°; c) Sütunlar iki kat uzar; paylar aynı kaldığı için dilimler değişmez."
   },
   {
    "no": 25,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 25,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG17",
    "zorluk": "orta",
-   "uyaran": "tablo",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "araç galerisi",
    "kok_tipi": "olumlu",
-   "kok": "Bir kırtasiye bir haftada 50 kalem, 30 defter, 15 silgi ve 25 cetvel satmıştır.",
+   "kok": "Bir galerideki araçların renkleri açılarla gösterilmiştir. Galeride 16 kırmızı araç vardır. Grafik, sütun grafiğine çevrilecektir.",
+   "ilke": "Bilinen parça, birim açıyı verir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/025_daire.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/025_daire.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bu verileri daire grafiğine dönüştürmek için izleyeceğiniz adımları sırayla yazınız.",
-     "beklenen": "1) Toplam: 120. 2) 1 ürün = 3°. 3) Açılar: 150°, 90°, 45°, 75°. 4) Toplam 360° kontrolü. 5) Çizim ve lejant.",
+     "kok": "**Dönüşüm için izlenecek adımları sırayla yazınız.**",
+     "beklenen": "1) Kırmızıdan 1 araca düşen açı bulunur. 2) Öteki açılar buna bölünür. 3) Eksenler ve ölçek çizilir. 4) Sütunlar çizilir.",
      "puan": 4,
      "oy_no": "25.1.",
      "puanlama": {
       "tam": "25.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) Toplam: 120. 2) 1 ürün = 3°. 3) Açılar: 150°, 90°, 45°, 75°. 4) Toplam 360° kontrolü. 5) Çizim ve lejant.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1) Toplam – 120. 2) 1 ürün = 3°. 3) Açılar – 150°, 90°,…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "1) Kırmızıdan 1 araca düşen açı bulunur. 2) Öteki açılar buna bölünür. 3) Eksenler ve ölçek çizilir. 4) Sütunlar çizilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız çizim adımlarını yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Açıları bulunuz.",
-     "beklenen": "Kalem 150°, defter 90°, silgi 45°, cetvel 75°",
+     "kok": "**Sarı ve gri araçların sayısını bulunuz.**",
+     "beklenen": "80 ÷ 16 = 5°; sarı 24, gri 32",
      "puan": 3,
      "oy_no": "25.2.",
      "puanlama": {
       "tam": "25.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kalem 150°, defter 90°, silgi 45°, cetvel 75°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kalem 150°, defter 90°, silgi 45°, cetvel 75°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "80 ÷ 16 = 5°; sarı 24, gri 32",
+      "kismi": "KISMİ PUAN (1 PUAN): 5°'yi bulup sayılardan birini yanlış yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Satılan ürünlerin yüzdelerini bulunuz.",
-     "beklenen": "Kalem ≈ %41,7; defter %25; silgi %12,5; cetvel ≈ %20,8",
+     "kok": "**Dikey eksen için bütün değerlerin çizgiye denk geleceği bir ölçek belirleyiniz.**",
+     "beklenen": "8'er artan ölçek; 16, 24 ve 32 sayıları 8'in katıdır. (4'er de olur.)",
      "puan": 3,
      "oy_no": "25.3.",
      "puanlama": {
       "tam": "25.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kalem ≈ %41,7; defter %25; silgi %12,5; cetvel ≈ %20,8",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kalem ≈ %41,7; defter %25; silgi %12,5; cetvel ≈ %20,8») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "8'er artan ölçek; 16, 24 ve 32 sayıları 8'in katıdır. (4'er de olur.)",
+      "kismi": "KISMİ PUAN (1 PUAN): En büyük değeri sığdıran ama değerleri çizgiye denk getirmeyen ölçek 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1) Toplam: 120. 2) 1 ürün = 3°. 3) Açılar: 150°, 90°, 45°, 75°. 4) Toplam 360° kontrolü. 5) Çizim ve lejant.; b) Kalem 150°, defter 90°, silgi 45°, cetvel 75°; c) Kalem ≈ %41,7; defter %25; silgi %12,5; cetvel ≈ %20,8",
-   "ilke": "Dönüşüm adımları sistemli izlenmelidir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Ürün",
-     "Kalem",
-     "Defter",
-     "Silgi",
-     "Cetvel"
-    ],
-    "satirlar": [
-     [
-      "Adet",
-      "50",
-      "30",
-      "15",
-      "25"
-     ]
-    ]
-   },
-   "eski_no": 25,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 1) Kırmızıdan 1 araca düşen açı bulunur. 2) Öteki açılar buna bölünür. 3) Eksenler ve ölçek çizilir. 4) Sütunlar çizilir.; b) 80 ÷ 16 = 5°; sarı 24, gri 32; c) 8'er artan ölçek; 16, 24 ve 32 sayıları 8'in katıdır. (4'er de olur.)"
   },
   {
    "no": 26,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 26,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
    "zorluk": "zor",
-   "uyaran": "yok",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "etiket makinesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir ankette A, B, C ve D seçenekleri sırasıyla %10, %25, %30 ve %35 oranında seçilmiştir. Kural: Daire grafiğinde açısı 90°'den küçük dilim \"K\", 90° olan \"E\", 90°'den büyük olan \"B\" ile kodlanacaktır.",
+   "kok": "Bir etiket makinesi, daire grafiğindeki dilim açısına göre renk basar: 60'ın katıysa yeşil, 45'in katıysa sarı, ikisinin de katıysa mor, hiçbirinin katı değilse kırmızı. Bir depodaki 72 ürün sütun grafiğindedir.",
+   "ilke": "Önce açı, sonra kural uygulanır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/026_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/026_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her seçeneğin açısını bulunuz.",
-     "beklenen": "A 36°, B 90°, C 108°, D 126°",
-     "puan": 4,
+     "kok": "**Dört dilimin açılarını bulunuz.**",
+     "beklenen": "1 ürün 5°: masa 180°, sandalye 90°, dolap 60°, raf 30°",
+     "puan": 3,
      "oy_no": "26.1.",
      "puanlama": {
-      "tam": "26.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A 36°, B 90°, C 108°, D 126°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («A 36°, B 90°, C 108°, D 126°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "26.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1 ürün 5°: masa 180°, sandalye 90°, dolap 60°, raf 30°",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılardan en az ikisini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her dilimin kodunu yazınız.",
-     "beklenen": "A K, B E, C B, D B",
+     "kok": "**Her ürünün etiket rengini yazınız.**",
+     "beklenen": "Masa mor, sandalye sarı, dolap yeşil, raf kırmızı",
      "puan": 3,
      "oy_no": "26.2.",
      "puanlama": {
       "tam": "26.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A K, B E, C B, D B",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A K, B E, C B, D B») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Masa mor, sandalye sarı, dolap yeşil, raf kırmızı",
+      "kismi": "KISMİ PUAN (1 PUAN): Renklerden en az ikisini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ankete 240 kişi katıldıysa \"B\" kodlu dilimlerdeki toplam kişi sayısını bulunuz.",
-     "beklenen": "C + D = %65 · 240 = 156",
-     "puan": 3,
+     "kok": "**Toplamı 72 olan ve hiç kırmızı etiket çıkmayan 3 ürünlük bir dağılım oluşturunuz.**",
+     "beklenen": "Örnek: 12, 24, 36 → 60° yeşil, 120° yeşil, 180° mor",
+     "puan": 4,
      "oy_no": "26.3.",
      "puanlama": {
-      "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C + D = %65 · 240 = 156",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («C + D = %65 · 240 = 156») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "26.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: 12, 24, 36 → 60° yeşil, 120° yeşil, 180° mor",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamı 72 olan ama bir etiketi kırmızı çıkan dağılım 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A 36°, B 90°, C 108°, D 126°; b) A K, B E, C B, D B; c) C + D = %65 · 240 = 156",
-   "ilke": "Yüzde · 3,6 = açı; kod kuralı açıya uygulanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "eski_no": 26,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 1 ürün 5°: masa 180°, sandalye 90°, dolap 60°, raf 30°; b) Masa mor, sandalye sarı, dolap yeşil, raf kırmızı; c) Örnek: 12, 24, 36 → 60° yeşil, 120° yeşil, 180° mor"
   },
   {
    "no": 27,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
-   "zorluk": "orta",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 27,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG10",
+   "zorluk": "zor",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "yüzme bilenler",
    "kok_tipi": "olumlu",
-   "kok": "Bir okulda 8/A'da 20 öğrencinin 10'u, 8/B'de 30 öğrencinin 12'si satranç kulübüne üyedir. Kerem: \"Daire grafiklerinde satranç dilimi 8/A'da daha büyük olur ama satranççı öğrenci 8/B'de daha fazladır.\" diyor.",
+   "kok": "İki sınıfta yüzme bilenlerin yüzdesi tablodadır. Eylül, iki sınıfı tek daire grafiğinde göstermek için yüzdelerin ortalamasını almış ve \"Yüzme bilenler %30'dur.\" demiştir.",
+   "ilke": "Yüzdeler, farklı bütünlerde doğrudan birleştirilemez.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/027_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/027_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her sınıfta satranç diliminin açısını bulunuz.",
-     "beklenen": "8/A: 10/20 · 360 = 180°; 8/B: 12/30 · 360 = 144°",
-     "puan": 4,
+     "kok": "**İki sınıfta yüzme bilen toplam öğrenci sayısını bulunuz.**",
+     "beklenen": "40'ın %50'si 20, 10'un %10'u 1; toplam 21",
+     "puan": 3,
      "oy_no": "27.1.",
      "puanlama": {
-      "tam": "27.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "8/A: 10/20 · 360 = 180°; 8/B: 12/30 · 360 = 144°",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («8/A – 10/20 · 360 = 180°; 8/B – 12/30 · 360 = 144°») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "27.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "40'ın %50'si 20, 10'un %10'u 1; toplam 21",
+      "kismi": "KISMİ PUAN (1 PUAN): Sınıflardan yalnız birini doğru hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kerem'in yorumunu verilerle destekleyiniz.",
-     "beklenen": "180° > 144° ama 12 > 10; dilim oranı, sayı ise miktarı gösterir.",
-     "puan": 3,
+     "kok": "**Eylül'ün hatasını açıklayınız.**",
+     "beklenen": "Sınıf mevcutları farklıdır; 40 kişilik sınıfın yüzdesi toplamı daha çok etkiler, ortalama alınamaz.",
+     "puan": 4,
      "oy_no": "27.2.",
      "puanlama": {
-      "tam": "27.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "180° > 144° ama 12 > 10; dilim oranı, sayı ise miktarı gösterir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («180° > 144° ama 12 > 10») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "27.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Sınıf mevcutları farklıdır; 40 kişilik sınıfın yüzdesi toplamı daha çok etkiler, ortalama alınamaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Ortalama alınmaz\" yazıp mevcutlara değinmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki sınıftaki üye sayılarını karşılaştırmak için hangi grafik daha uygundur?",
-     "beklenen": "Sütun grafiği (gruplu)",
+     "kok": "**Doğru yüzdeyi ve dilim açısını hesaplayınız.**",
+     "beklenen": "21 ÷ 50 = %42; 42 · 3,6 = 151,2°",
      "puan": 3,
      "oy_no": "27.3.",
      "puanlama": {
       "tam": "27.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Sütun grafiği (gruplu)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "21 ÷ 50 = %42; 42 · 3,6 = 151,2°",
+      "kismi": "KISMİ PUAN (1 PUAN): Yüzdeyi bulup açıyı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 8/A: 10/20 · 360 = 180°; 8/B: 12/30 · 360 = 144°; b) 180° > 144° ama 12 > 10; dilim oranı, sayı ise miktarı gösterir.; c) Sütun grafiği (gruplu)",
-   "ilke": "Farklı toplamlı gruplarda oran ile sayı ayrı yorumlanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "eski_no": 27,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 40'ın %50'si 20, 10'un %10'u 1; toplam 21; b) Sınıf mevcutları farklıdır; 40 kişilik sınıfın yüzdesi toplamı daha çok etkiler, ortalama alınamaz.; c) 21 ÷ 50 = %42; 42 · 3,6 = 151,2°"
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "kolay",
-   "uyaran": "tablo",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 28,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG15",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "sağlıklı tabak",
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrencinin bir haftadaki uyku süreleri: pazartesi 8, salı 7, çarşamba 9, perşembe 7, cuma 6, cumartesi 10, pazar 9 saat.",
+   "kok": "Bir beslenme uzmanının önerdiği tabak daire grafiğiyle gösterilmiştir. Sebze bölümünün üçte biri yapraklı, kalanı köklü sebze olacaktır.",
+   "ilke": "Bir dilim, kendi içindeki paylara bölünebilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/028_daire.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/028_daire.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az uyunan günleri yazınız.",
-     "beklenen": "En çok cumartesi (10), en az cuma (6)",
-     "puan": 3,
+     "kok": "**Sebze dilimini grafik üzerinde iki parçaya ayırıp açılarını yazınız.**",
+     "beklenen": "Yapraklı 50°, köklü 100°",
+     "puan": 4,
      "oy_no": "28.1.",
      "puanlama": {
-      "tam": "28.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "En çok cumartesi (10), en az cuma (6)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («En çok cumartesi (10), en az cuma (6)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "28.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yapraklı 50°, köklü 100°",
+      "kismi": "KISMİ PUAN (2 PUAN): Dilimi iki parçaya ayırıp açıları yanlış yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu verileri göstermek için en uygun grafik türünü yazınız.",
-     "beklenen": "Çizgi grafiği (günlere göre değişim)",
+     "kok": "**Tabakta 300 g sebze varsa bütün yiyeceklerin kütlesini bulunuz.**",
+     "beklenen": "150° → 300 g, 1° 2 g; 360 · 2 = 720 g",
      "puan": 3,
      "oy_no": "28.2.",
      "puanlama": {
       "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çizgi grafiği (günlere göre değişim)",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Çizgi grafiği (günlere göre değişim)»).",
+      "tam_cevap": "150° → 300 g, 1° 2 g; 360 · 2 = 720 g",
+      "kismi": "KISMİ PUAN (1 PUAN): 1°'nin 2 g olduğunu bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çizgi grafiğinde en büyük artışın olduğu iki gün arasını yazınız.",
-     "beklenen": "Cuma → cumartesi (+4 saat)",
-     "puan": 4,
+     "kok": "**Yapraklı sebze ile tahılın kütlelerini karşılaştırınız.**",
+     "beklenen": "Yapraklı 100 g, tahıl 180 g; tahıl 80 g fazladır.",
+     "puan": 3,
      "oy_no": "28.3.",
      "puanlama": {
-      "tam": "28.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Cuma → cumartesi (+4 saat)",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Cuma → cumartesi (+4 saat)»).",
+      "tam": "28.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yapraklı 100 g, tahıl 180 g; tahıl 80 g fazladır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kütlelerden yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) En çok cumartesi (10), en az cuma (6); b) Çizgi grafiği (günlere göre değişim); c) Cuma → cumartesi (+4 saat)",
-   "ilke": "Zamana bağlı veride değişim çizgiyle izlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Gün",
-     "Pzt",
-     "Salı",
-     "Çar",
-     "Per",
-     "Cuma",
-     "Cmt",
-     "Pzr"
-    ],
-    "satirlar": [
-     [
-      "Uyku (sa)",
-      "8",
-      "7",
-      "9",
-      "7",
-      "6",
-      "10",
-      "9"
-     ]
-    ]
-   },
-   "eski_no": 28,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Yapraklı 50°, köklü 100°; b) 150° → 300 g, 1° 2 g; 360 · 2 = 720 g; c) Yapraklı 100 g, tahıl 180 g; tahıl 80 g fazladır."
   },
   {
    "no": 29,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 29,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "orta",
-   "uyaran": "yok",
+   "kurgu": "KG10",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "tombala",
    "kok_tipi": "olumlu",
-   "kok": "Bir öğretmen 4 seçenekli bir anketin sonuçlarını daire grafiğiyle gösterecektir. Bütün dilimlerin açıları 30°'nin katı ve birbirinden farklı olmalıdır.",
+   "kok": "40 kişinin katıldığı bir tombalanın ödülleri daire grafiğiyle gösterilecektir. Her dilimin açısı 45'in katı olacak, her katılan bir ödül alacaktır.",
+   "ilke": "Daire 45°'lik sekiz parçadan oluşur.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bu koşula uyan bir açı dörtlüsü yazınız.",
-     "beklenen": "Örnek: 30°, 60°, 90°, 180°",
+     "kok": "**45°'lik bir dilimin kaç kişiyi gösterdiğini bulunuz.**",
+     "beklenen": "1 kişi 9°; 45 ÷ 9 = 5 kişi",
      "puan": 3,
      "oy_no": "29.1.",
      "puanlama": {
       "tam": "29.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 30°, 60°, 90°, 180°",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («30°, 60°, 90°, 180°») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "1 kişi 9°; 45 ÷ 9 = 5 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 kişiye düşen açıyı bulup kişi sayısını yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yazdığınız açılara uygun, toplamı 24 olan bir kişi tablosu oluşturunuz.",
-     "beklenen": "1 kişi 15°: 2, 4, 6, 12",
-     "puan": 3,
+     "kok": "**Üç ödül için, açıları birbirinden farklı 2 dağılım yazınız.**",
+     "beklenen": "5, 10, 25 kişi (45°, 90°, 225°) ve 5, 15, 20 kişi (45°, 135°, 180°)",
+     "puan": 4,
      "oy_no": "29.2.",
      "puanlama": {
-      "tam": "29.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1 kişi 15°: 2, 4, 6, 12",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 kişi 15° – 2, 4, 6, 12») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "29.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "5, 10, 25 kişi (45°, 90°, 225°) ve 5, 15, 20 kişi (45°, 135°, 180°)",
+      "kismi": "KISMİ PUAN (2 PUAN): Dağılımlardan yalnız birini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sıra önemsiz olmak üzere bu koşula uyan bütün açı dörtlülerini yazınız. Kaç tane olduğunu belirtiniz.",
-     "beklenen": "2 tane: (30°, 60°, 90°, 180°) ve (30°, 60°, 120°, 150°). Dört farklı 30 katının toplamı 360 olmalı: 1 + 2 + 3 + 6 = 12 ve 1 + 2 + 4 + 5 = 12 (30° birimiyle).",
-     "puan": 4,
+     "kok": "**Dört ödülün dilimlerinin hepsinin farklı olamayacağını gösteriniz.**",
+     "beklenen": "En küçük dört farklı açı 45 + 90 + 135 + 180 = 450° eder, 360°'yi aşar.",
+     "puan": 3,
      "oy_no": "29.3.",
      "puanlama": {
-      "tam": "29.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2 tane: (30°, 60°, 90°, 180°) ve (30°, 60°, 120°, 150°). Dört farklı 30 katının toplamı 360 olmalı: 1 + 2 + 3 + 6 = 12 ve 1 + 2 + 4 + 5 = 12 (30° birimiyle).",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («2 tane – (30°, 60°, 90°, 180°) ve (30°, 60°, 120°, 150°).…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "29.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "En küçük dört farklı açı 45 + 90 + 135 + 180 = 450° eder, 360°'yi aşar.",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir örnek deneyip olmadığını yazan ama genel gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: 30°, 60°, 90°, 180°; b) 1 kişi 15°: 2, 4, 6, 12; c) 2 tane: (30°, 60°, 90°, 180°) ve (30°, 60°, 120°, 150°). Dört farklı 30 katının toplamı 360 olmalı: 1 + 2 + 3 + 6 = 12 ve 1 + 2 + 4 + 5 = 12 (30° birimiyle).",
-   "ilke": "Açılar toplamı 360° koşulu ile ek koşullar birlikte sağlanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "eski_no": 29,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 1 kişi 9°; 45 ÷ 9 = 5 kişi; b) 5, 10, 25 kişi (45°, 90°, 225°) ve 5, 15, 20 kişi (45°, 135°, 180°); c) En küçük dört farklı açı 45 + 90 + 135 + 180 = 450° eder, 360°'yi aşar."
   },
   {
    "no": 30,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 30,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG7",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "hamur",
    "kok_tipi": "olumlu",
-   "kok": "Bir fabrikanın dört yıllık üretimleri tabloda verilmiştir.",
+   "kok": "Bir ekmek hamurunun kabarma yüksekliği 10 dakikada bir ölçülüp tabloya yazılmıştır.",
+   "ilke": "Çizgi grafiği ara değerleri tahmin etmeye yarar.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/030_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/030_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Verilerin çizgi grafiğini çiziniz.",
-     "beklenen": "2022: 40, 2023: 55, 2024: 50, 2025: 70 noktalarından geçen çizgi.",
+     "kok": "**Verileri çizgi grafiğiyle gösteriniz.**",
+     "beklenen": "Yatay eksen dakika, dikey eksen cm; (0, 2), (10, 3), (20, 5), (30, 8) noktaları birleştirilir.",
      "puan": 4,
      "oy_no": "30.1.",
      "puanlama": {
       "tam": "30.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2022: 40, 2023: 55, 2024: 50, 2025: 70 noktalarından geçen çizgi.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam_cevap": "Yatay eksen dakika, dikey eksen cm; (0, 2), (10, 3), (20, 5), (30, 8) noktaları birleştirilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Noktaları doğru işaretleyip eksenleri adlandırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Çizdiğiniz grafikte üretimin azaldığı aralığı işaretleyiniz.",
-     "beklenen": "2023–2024 (55 → 50)",
+     "kok": "**Hamurun en hızlı kabardığı aralığı bulunuz.**",
+     "beklenen": "20.–30. dakikalar; 3 cm artmıştır.",
      "puan": 3,
      "oy_no": "30.2.",
      "puanlama": {
       "tam": "30.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2023–2024 (55 → 50)",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "20.–30. dakikalar; 3 cm artmıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Aralığı yazıp artış miktarını göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu veriler için daire grafiği çizmek neden uygun değildir?",
-     "beklenen": "Yıllara göre üretim bir bütünün parçaları değil, zamana bağlı değişimdir.",
+     "kok": "**25. dakikadaki yüksekliğin çizdiğiniz grafikten nasıl tahmin edileceğini açıklayınız.**",
+     "beklenen": "20. ile 30. dakika arasındaki çizginin ortasından dikey eksene bakılır; yaklaşık 6,5 cm.",
      "puan": 3,
      "oy_no": "30.3.",
      "puanlama": {
       "tam": "30.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yıllara göre üretim bir bütünün parçaları değil, zamana bağlı değişimdir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Yıllara göre üretim bir bütünün parçaları değil, zamana bağlı…») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "20. ile 30. dakika arasındaki çizginin ortasından dikey eksene bakılır; yaklaşık 6,5 cm.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"5 ile 8 arasında\" yazıp yöntemi açıklamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2022: 40, 2023: 55, 2024: 50, 2025: 70 noktalarından geçen çizgi.; b) 2023–2024 (55 → 50); c) Yıllara göre üretim bir bütünün parçaları değil, zamana bağlı değişimdir.",
-   "ilke": "Zamana bağlı veri çizgi grafiğiyle gösterilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Yıl",
-     "2022",
-     "2023",
-     "2024",
-     "2025"
-    ],
-    "satirlar": [
-     [
-      "Üretim (ton)",
-      "40",
-      "55",
-      "50",
-      "70"
-     ]
-    ]
-   },
-   "eski_no": 30,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Yatay eksen dakika, dikey eksen cm; (0, 2), (10, 3), (20, 5), (30, 8) noktaları birleştirilir.; b) 20.–30. dakikalar; 3 cm artmıştır.; c) 20. ile 30. dakika arasındaki çizginin ortasından dikey eksene bakılır; yaklaşık 6,5 cm."
   },
   {
    "no": 31,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 31,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tablo/eşleştirmeyi düzelt",
+   "kurgu": "KG4",
+   "zorluk": "kolay",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "yapboz şenliği",
    "kok_tipi": "olumlu",
-   "kok": "Buse, 90 kişilik bir anketin daire grafiği için aşağıdaki tabloyu hazırlamıştır.",
+   "kok": "Bir yapboz şenliğine katılan 80 kişinin yaş grupları tablodadır. Açılardan biri yanlış hesaplanmıştır.",
+   "ilke": "%1, 3,6° ile gösterilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/031_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/031_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "1 kişinin kaç derece olduğunu bulunuz.",
-     "beklenen": "360 ÷ 90 = 4°",
-     "puan": 3,
+     "kok": "**Yanlış açıyı bulup düzeltiniz.**",
+     "beklenen": "19 ve üstü; 35 · 3,6 = 126° olmalıdır.",
+     "puan": 4,
      "oy_no": "31.1.",
      "puanlama": {
-      "tam": "31.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "360 ÷ 90 = 4°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («360 ÷ 90 = 4°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "31.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "19 ve üstü; 35 · 3,6 = 126° olmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yanlış satırı bulup doğru açıyı yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tablodaki hatalı açıları bulup düzeltiniz.",
-     "beklenen": "B: 30 · 4 = 120° (Buse 110° yazmış); D: 15 · 4 = 60° (Buse 70° yazmış)",
-     "puan": 4,
+     "kok": "**Açıların toplamını kullanarak tabloda yanlışlık olduğunu gösteriniz.**",
+     "beklenen": "72 + 162 + 120 = 354°; toplam 360° olmalıdır.",
+     "puan": 3,
      "oy_no": "31.2.",
      "puanlama": {
-      "tam": "31.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "B: 30 · 4 = 120° (Buse 110° yazmış); D: 15 · 4 = 60° (Buse 70° yazmış)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («B – 30 · 4 = 120° (Buse 110° yazmış); D – 15 · 4 = 60°…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "31.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "72 + 162 + 120 = 354°; toplam 360° olmalıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamın 360° olması gerektiğini yazıp toplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Buse'nin açılarının toplamı neden 360° çıkmıştır? Açıklayınız.",
-     "beklenen": "110 + 70 = 180 = 120 + 60; bir hata −10°, diğeri +10° olduğu için birbirini dengelemiştir.",
+     "kok": "**Her yaş grubundaki kişi sayısını bulunuz.**",
+     "beklenen": "16, 36 ve 28 kişi",
      "puan": 3,
      "oy_no": "31.3.",
      "puanlama": {
       "tam": "31.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "110 + 70 = 180 = 120 + 60; bir hata −10°, diğeri +10° olduğu için birbirini dengelemiştir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («110 + 70 = 180 = 120 + 60») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "16, 36 ve 28 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayılardan en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 360 ÷ 90 = 4°; b) B: 30 · 4 = 120° (Buse 110° yazmış); D: 15 · 4 = 60° (Buse 70° yazmış); c) 110 + 70 = 180 = 120 + 60; bir hata −10°, diğeri +10° olduğu için birbirini dengelemiştir.",
-   "ilke": "Her satır, kişi · birim açı ile ayrı ayrı denetlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Seçenek",
-     "A",
-     "B",
-     "C",
-     "D"
-    ],
-    "satirlar": [
-     [
-      "Kişi",
-      "25",
-      "30",
-      "20",
-      "15"
-     ],
-     [
-      "Açı",
-      "100°",
-      "110°",
-      "80°",
-      "70°"
-     ]
-    ]
-   },
-   "eski_no": 31,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 19 ve üstü; 35 · 3,6 = 126° olmalıdır.; b) 72 + 162 + 120 = 354°; toplam 360° olmalıdır.; c) 16, 36 ve 28 kişi"
   },
   {
    "no": 32,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 32,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG5",
    "zorluk": "zor",
    "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "telefon hafızası",
    "kok_tipi": "olumlu",
-   "kok": "Bir belediyenin yıllık 1 200 000 TL'lik spor bütçesinin dağılımı belgede verilmiştir.",
+   "kok": "Bir telefonun ayarlar ekranında depolama alanının kullanımı görünmektedir. Telefon bu bilgiyi daire grafiğiyle de gösterebilmektedir.",
+   "ilke": "Depolama alanının toplamı değişmez.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/032_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/032_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her kalemin tutarını bulunuz.",
-     "beklenen": "Futbol 480 000, basketbol 300 000, yüzme 240 000, diğer 180 000 TL",
+     "kok": "**Dört bölümün açılarını hesaplayınız.**",
+     "beklenen": "Toplam 128 GB. Fotoğraf 135°, video 90°, uygulama 45°, boş 90°",
      "puan": 4,
      "oy_no": "32.1.",
      "puanlama": {
       "tam": "32.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Futbol 480 000, basketbol 300 000, yüzme 240 000, diğer 180 000 TL",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Futbol 480 000, basketbol 300 000, yüzme 240 000, diğer 180…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Toplam 128 GB. Fotoğraf 135°, video 90°, uygulama 45°, boş 90°",
+      "kismi": "KISMİ PUAN (2 PUAN): Açılardan en az ikisini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Daire grafiğinde her kalemin açısını bulunuz.",
-     "beklenen": "144°, 90°, 72°, 54°",
+     "kok": "**Videoların yarısı silinince \"boş\" diliminin kaç derece olacağını bulunuz.**",
+     "beklenen": "Boş 32 + 16 = 48 GB; 48 ÷ 128 · 360 = 135°",
      "puan": 3,
      "oy_no": "32.2.",
      "puanlama": {
       "tam": "32.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "144°, 90°, 72°, 54°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («144°, 90°, 72°, 54°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Boş 32 + 16 = 48 GB; 48 ÷ 128 · 360 = 135°",
+      "kismi": "KISMİ PUAN (1 PUAN): 48 GB'ı bulup açıya çevirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Belediye ertesi yıl bütçeyi aynı tutup yüzmeye futboldan 120 000 TL aktarırsa yüzme diliminin yeni açısını bulunuz.",
-     "beklenen": "Yüzme 360 000 TL → 360 000 ÷ 1 200 000 · 360 = 108°",
+     "kok": "**Bu silme işleminden sonra \"boş\" diliminin yarım daire olması için kaç GB daha silineceğini hesaplayınız.**",
+     "beklenen": "128 ÷ 2 = 64; 64 − 48 = 16 GB",
      "puan": 3,
      "oy_no": "32.3.",
      "puanlama": {
       "tam": "32.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yüzme 360 000 TL → 360 000 ÷ 1 200 000 · 360 = 108°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Yüzme 360 000 TL → 360 000 ÷ 1 200 000 · 360 = 108°») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "128 ÷ 2 = 64; 64 − 48 = 16 GB",
+      "kismi": "KISMİ PUAN (1 PUAN): Yarım dairenin 64 GB olduğunu yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Futbol 480 000, basketbol 300 000, yüzme 240 000, diğer 180 000 TL; b) 144°, 90°, 72°, 54°; c) Yüzme 360 000 TL → 360 000 ÷ 1 200 000 · 360 = 108°",
-   "ilke": "Bütçe yüzdeleri tutara ve açıya çevrilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "belge": {
-    "baslik": "SPOR BÜTÇESİ 2026",
-    "satirlar": [
-     "Toplam: 1 200 000 TL",
-     "Futbol: %40",
-     "Basketbol: %25",
-     "Yüzme: %20",
-     "Diğer: %15"
-    ]
-   },
-   "eski_no": 32,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) Toplam 128 GB. Fotoğraf 135°, video 90°, uygulama 45°, boş 90°; b) Boş 32 + 16 = 48 GB; 48 ÷ 128 · 360 = 135°; c) 128 ÷ 2 = 64; 64 − 48 = 16 GB"
   },
   {
    "no": 33,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 33,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K16 adım listesi",
-   "zorluk": "zor",
-   "uyaran": "yok",
+   "kurgu": "KG17",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "su sayacı",
    "kok_tipi": "olumlu",
-   "kok": "Bir daire grafiğinde A diliminin açısı 72°'dir ve bu dilim 18 kişiyi göstermektedir. B dilimi 108°, C dilimi 144°'dir; kalan dilim D'dir.",
+   "kok": "Bir evin su sayacının ay sonlarındaki göstergesi (m³) çizgi grafiğindedir. Buradan, aylık su kullanımını gösteren bir sütun grafiği çizilecektir.",
+   "ilke": "Aylık kullanım, iki göstergenin farkıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/033_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/033_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "1 kişinin kaç derece olduğunu ve toplam kişi sayısını bulunuz.",
-     "beklenen": "72 ÷ 18 = 4°; 360 ÷ 4 = 90 kişi",
-     "puan": 3,
+     "kok": "**İzlenecek adımları sırayla yazınız.**",
+     "beklenen": "1) Göstergeler okunur. 2) Art arda gelen değerler çıkarılır. 3) Eksenler ve ölçek çizilir. 4) Her ay için fark kadar sütun çizilir.",
+     "puan": 4,
      "oy_no": "33.1.",
      "puanlama": {
-      "tam": "33.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "72 ÷ 18 = 4°; 360 ÷ 4 = 90 kişi",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («72 ÷ 18 = 4°; 360 ÷ 4 = 90 kişi») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "33.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1) Göstergeler okunur. 2) Art arda gelen değerler çıkarılır. 3) Eksenler ve ölçek çizilir. 4) Her ay için fark kadar sütun çizilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Çıkarma adımını atlayıp öteki adımları doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "D diliminin açısını ve kişi sayısını bulunuz.",
-     "beklenen": "360 − 324 = 36°; 9 kişi",
+     "kok": "**Şubat, mart ve nisan sütunlarının değerlerini bulunuz.**",
+     "beklenen": "15, 25 ve 10 m³",
      "puan": 3,
      "oy_no": "33.2.",
      "puanlama": {
       "tam": "33.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "360 − 324 = 36°; 9 kişi",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («360 − 324 = 36°; 9 kişi») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "15, 25 ve 10 m³",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sütun grafiğini çizmek için gerekli tabloyu oluşturunuz.",
-     "beklenen": "A 18, B 27, C 36, D 9",
-     "puan": 4,
+     "kok": "**Ocak ayı için neden sütun çizilemeyeceğini açıklayınız.**",
+     "beklenen": "Aralık sonundaki gösterge bilinmediği için ocak kullanımı hesaplanamaz.",
+     "puan": 3,
      "oy_no": "33.3.",
      "puanlama": {
-      "tam": "33.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A 18, B 27, C 36, D 9",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "33.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Aralık sonundaki gösterge bilinmediği için ocak kullanımı hesaplanamaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Bilgi eksik\" yazıp hangi bilgi olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 72 ÷ 18 = 4°; 360 ÷ 4 = 90 kişi; b) 360 − 324 = 36°; 9 kişi; c) A 18, B 27, C 36, D 9",
-   "ilke": "Bir dilimin değerinden birim açı ve toplam bulunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "eski_no": 33,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 1) Göstergeler okunur. 2) Art arda gelen değerler çıkarılır. 3) Eksenler ve ölçek çizilir. 4) Her ay için fark kadar sütun çizilir.; b) 15, 25 ve 10 m³; c) Aralık sonundaki gösterge bilinmediği için ocak kullanımı hesaplanamaz."
   },
   {
    "no": 34,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 34,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
-   "zorluk": "zor",
+   "kurgu": "KG8",
+   "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "çadır dağıtımı",
    "kok_tipi": "olumlu",
-   "kok": "İki okulun öğrencilerinin okula geliş biçimleri tabloda verilmiştir.",
+   "kok": "Dört bölgeye gönderilen çadır sayıları sütun grafiğine geçirilecektir. Kâğıtta dikey eksende 0'ın üstünde 6 eşit aralık vardır. Bir aralık için 50, 150 ya da 400 seçilebilir.",
+   "ilke": "Ölçek, en büyük değeri sığdırmalı ve değerleri bölmelidir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/034_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/034_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her okul için yürüyerek gelenlerin yüzdesini bulunuz.",
-     "beklenen": "A okulu 120/400 = %30; B okulu 90/200 = %45",
-     "puan": 3,
+     "kok": "**Uygun aralık değerini gerekçesiyle seçiniz.**",
+     "beklenen": "150; bütün sayılar 150'nin katıdır ve 600 için 4 aralık yeter.",
+     "puan": 4,
      "oy_no": "34.1.",
      "puanlama": {
-      "tam": "34.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A okulu 120/400 = %30; B okulu 90/200 = %45",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («A okulu 120/400 = %30; B okulu 90/200 = %45») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "34.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "150; bütün sayılar 150'nin katıdır ve 600 için 4 aralık yeter.",
+      "kismi": "KISMİ PUAN (2 PUAN): 150'yi seçip gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Yürüyerek gelen öğrenci sayısı A okulunda daha fazladır\" ve \"Yürüyerek gelenlerin oranı B okulunda daha fazladır\" yargılarını hangi grafiklerle göstermek uygundur? Gerekçesiyle yazınız.",
-     "beklenen": "Sayı karşılaştırması → gruplu sütun grafiği; oran karşılaştırması → iki daire grafiği.",
-     "puan": 4,
+     "kok": "**50 seçilirse ortaya çıkacak sorunu açıklayınız.**",
+     "beklenen": "6 aralıkta yalnız 300'e çıkılır; 450 ve 600 sığmaz.",
+     "puan": 3,
      "oy_no": "34.2.",
      "puanlama": {
-      "tam": "34.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Sayı karşılaştırması → gruplu sütun grafiği; oran karşılaştırması → iki daire grafiği.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Sayı karşılaştırması → gruplu sütun grafiği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "34.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "6 aralıkta yalnız 300'e çıkılır; 450 ve 600 sığmaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Sığmaz\" yazıp hangi değerler olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "B okulunun daire grafiğinde servis diliminin açısını bulunuz.",
-     "beklenen": "Servis 200 − 90 − 50 = 60 → 60/200 · 360 = 108°",
+     "kok": "**Aynı veri daire grafiğine çevrilirse Doğu bölgesinin açısını hesaplayınız.**",
+     "beklenen": "Toplam 1500; 600 ÷ 1500 · 360 = 144°",
      "puan": 3,
      "oy_no": "34.3.",
      "puanlama": {
       "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Servis 200 − 90 − 50 = 60 → 60/200 · 360 = 108°",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Servis 200 − 90 − 50 = 60 → 60/200 · 360 = 108°») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Toplam 1500; 600 ÷ 1500 · 360 = 144°",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı doğru bulup açıyı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A okulu 120/400 = %30; B okulu 90/200 = %45; b) Sayı karşılaştırması → gruplu sütun grafiği; oran karşılaştırması → iki daire grafiği.; c) Servis 200 − 90 − 50 = 60 → 60/200 · 360 = 108°",
-   "ilke": "Sayı karşılaştırmasında sütun, oran karşılaştırmasında daire grafiği seçilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Okul",
-     "Yürüyerek",
-     "Otobüs",
-     "Servis",
-     "Toplam"
-    ],
-    "satirlar": [
-     [
-      "A",
-      "120",
-      "200",
-      "80",
-      "400"
-     ],
-     [
-      "B",
-      "90",
-      "50",
-      "?",
-      "200"
-     ]
-    ]
-   },
-   "eski_no": 34,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 150; bütün sayılar 150'nin katıdır ve 600 için 4 aralık yeter.; b) 6 aralıkta yalnız 300'e çıkılır; 450 ve 600 sığmaz.; c) Toplam 1500; 600 ÷ 1500 · 360 = 144°"
   },
   {
    "no": 35,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
+   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
+   "surum": 4,
+   "eski_no": 35,
+   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG18",
    "zorluk": "zor",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "toplu taşıma",
    "kok_tipi": "olumlu",
-   "kok": "Bir ilçede yıllara göre bisiklet kullananların sayısı: 2021'de 150, 2022'de 180, 2023'te 240, 2024'te 300, 2025'te 330. Haber: \"Bisiklet kullanımı her yıl hızlanarak artıyor.\"",
+   "kok": "Bir şehirde toplu taşımanın iki yıllık verileri tablodadır. Yerel gazete, \"Otobüs dilimi küçüldü; halk otobüsten vazgeçiyor.\" yazmıştır.",
+   "ilke": "Pay azalırken sayı artabilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/035_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/035_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Yıllık artışları bulunuz.",
-     "beklenen": "30, 60, 60, 30",
-     "puan": 3,
+     "kok": "**Her yıl otobüsü kullanan yolcu sayısını bulunuz.**",
+     "beklenen": "2024: 200 · 180 ÷ 360 = 100 bin; 2025: 300 · 150 ÷ 360 = 125 bin",
+     "puan": 4,
      "oy_no": "35.1.",
      "puanlama": {
-      "tam": "35.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "30, 60, 60, 30",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («30, 60, 60, 30») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "35.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2024: 200 · 180 ÷ 360 = 100 bin; 2025: 300 · 150 ÷ 360 = 125 bin",
+      "kismi": "KISMİ PUAN (2 PUAN): Yıllardan yalnız birini doğru hesaplayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Haberdeki yorum doğru mudur? Verilerle açıklayınız.",
-     "beklenen": "Hayır; artış 2023 ve 2024'te 60 ile en yüksek, 2025'te 30'a düşmüştür. Kullanım artmaya devam etmiş ama hızlanmamıştır.",
-     "puan": 4,
+     "kok": "**Gazetenin yorumunu değerlendiriniz.**",
+     "beklenen": "Yorum yanlıştır; dilim küçülse de otobüs yolcusu 25 bin artmıştır.",
+     "puan": 3,
      "oy_no": "35.2.",
      "puanlama": {
-      "tam": "35.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; artış 2023 ve 2024'te 60 ile en yüksek, 2025'te 30'a düşmüştür. Kullanım artmaya devam etmiş ama hızlanmamıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "35.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yorum yanlıştır; dilim küçülse de otobüs yolcusu 25 bin artmıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlıştır\" yazıp sayılarla desteklemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu durumu göstermek için en uygun grafik türü hangisidir?",
-     "beklenen": "Çizgi grafiği",
+     "kok": "**Haberi, hem payı hem sayıyı içeren doğru bir cümleyle yeniden yazınız.**",
+     "beklenen": "Örnek: Otobüs yolcusu arttı ama toplam yolcu daha hızlı arttığı için otobüsün payı azaldı.",
      "puan": 3,
      "oy_no": "35.3.",
      "puanlama": {
       "tam": "35.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çizgi grafiği",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Örnek: Otobüs yolcusu arttı ama toplam yolcu daha hızlı arttığı için otobüsün payı azaldı.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız payı ya da yalnız sayıyı içeren doğru cümle 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 30, 60, 60, 30; b) Hayır; artış 2023 ve 2024'te 60 ile en yüksek, 2025'te 30'a düşmüştür. Kullanım artmaya devam etmiş ama hızlanmamıştır.; c) Çizgi grafiği",
-   "ilke": "Artışın hızı, ardışık farklar karşılaştırılarak yorumlanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.2 Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Yıl",
-     "2021",
-     "2022",
-     "2023",
-     "2024",
-     "2025"
-    ],
-    "satirlar": [
-     [
-      "Bisiklet kullanan",
-      "150",
-      "180",
-      "240",
-      "300",
-      "330"
-     ]
-    ]
-   },
-   "eski_no": 35,
-   "kaynak": "Program M.8.4.1.2 · Verileri sütun, daire veya çizgi grafiği ile gösterir ve bu gösterimler arasında uygun olan dönüşümleri yapar. — dayanak"
+   "beklenen": "a) 2024: 200 · 180 ÷ 360 = 100 bin; 2025: 300 · 150 ÷ 360 = 125 bin; b) Yorum yanlıştır; dilim küçülse de otobüs yolcusu 25 bin artmıştır.; c) Örnek: Otobüs yolcusu arttı ama toplam yolcu daha hızlı arttığı için otobüsün payı azaldı."
   }
  ]
 }

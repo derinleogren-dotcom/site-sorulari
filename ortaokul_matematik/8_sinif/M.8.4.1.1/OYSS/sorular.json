@@ -10,69 +10,73 @@
   {
    "no": 1,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 1,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "nakliye",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çizgi grafiği iki su deposundaki su miktarının (ton) günlere göre değişimini göstermektedir. Depo 1'den her gün eşit miktarda su kullanılmakta, Depo 2'ye her gün eşit miktarda su eklenmektedir.",
+   "kok": "Bir nakliye firmasının iki kamyonunun dört günlük yük miktarları (ton) grafiktedir. Bir kamyon bir günde en çok 20 ton taşıyabilir.",
+   "ilke": "Kapasite − yük, boş kapasiteyi verir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/001_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/001_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Depo 1'deki su her gün kaç ton azalmaktadır?",
-     "beklenen": "4 ton (40 → 36 → 32 …)",
+     "kok": "**Boş kapasitenin en fazla olduğu günü ve kamyonu bulunuz.**",
+     "beklenen": "Sarı kamyon, 3. gün; 20 − 6 = 14 ton",
      "puan": 3,
      "oy_no": "1.1.",
      "puanlama": {
       "tam": "1.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4 ton (40 → 36 → 32 …)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 ton (40 → 36 → 32 …)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Sarı kamyon, 3. gün; 20 − 6 = 14 ton",
+      "kismi": "KISMİ PUAN (1 PUAN): En düşük değeri bulup boş kapasiteyi hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki depodaki su miktarının eşit olduğu günü ve o gün depolardaki su miktarını yazınız.",
-     "beklenen": "4. gün, 28'er ton",
-     "puan": 3,
+     "kok": "**İki kamyonun yükünün tek kamyona sığacağı günleri belirleyiniz.**",
+     "beklenen": "1. gün 12 + 16 = 28, 2. gün 9 + 10 = 19, 3. gün 6 + 18 = 24, 4. gün 13 + 7 = 20. 2. ve 4. gün.",
+     "puan": 4,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4. gün, 28'er ton",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («4. gün, 28'er ton») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "1.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1. gün 12 + 16 = 28, 2. gün 9 + 10 = 19, 3. gün 6 + 18 = 24, 4. gün 13 + 7 = 20. 2. ve 4. gün.",
+      "kismi": "KISMİ PUAN (2 PUAN): Günlerden yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Değişim aynı biçimde sürerse Depo 2'deki su miktarı hangi gün Depo 1'dekinin 2 katı olur? İşlemlerinizi gösteriniz.",
-     "beklenen": "n. gün Depo 1 = 44 − 4n, Depo 2 = 4 + 6n. 5. gün: 24 ve 34; 6. gün: 20 ve 40 → 40 = 2 · 20. Cevap: 6. gün",
-     "puan": 4,
+     "kok": "**Dört günün yükü en az kaç tam dolu seferle taşınabilirdi? Hesaplayınız.**",
+     "beklenen": "Toplam 28 + 19 + 24 + 20 = 91 ton; 91 ÷ 20 = 4,55 → 5 sefer",
+     "puan": 3,
      "oy_no": "1.3.",
      "puanlama": {
-      "tam": "1.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "n. gün Depo 1 = 44 − 4n, Depo 2 = 4 + 6n. 5. gün: 24 ve 34; 6. gün: 20 ve 40 → 40 = 2 · 20. Cevap: 6. gün",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («n. gün Depo 1 = 44 − 4n, Depo 2 = 4 + 6n. 5. gün») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "1.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Toplam 28 + 19 + 24 + 20 = 91 ton; 91 ÷ 20 = 4,55 → 5 sefer",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplam yükü bulup sefer sayısını yukarı tamamlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 4 ton (40 → 36 → 32 …); b) 4. gün, 28'er ton; c) n. gün Depo 1 = 44 − 4n, Depo 2 = 4 + 6n. 5. gün: 24 ve 34; 6. gün: 20 ve 40 → 40 = 2 · 20. Cevap: 6. gün",
-   "ilke": "Düzenli değişen iki veri grubunda günlük değişim miktarı bulunur, grafik bu kuralla sürdürülür.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G03.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G03",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 1,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Sarı kamyon, 3. gün; 20 − 6 = 14 ton; b) 1. gün 12 + 16 = 28, 2. gün 9 + 10 = 19, 3. gün 6 + 18 = 24, 4. gün 13 + 7 = 20. 2. ve 4. gün.; c) Toplam 28 + 19 + 24 + 20 = 91 ton; 91 ÷ 20 = 4,55 → 5 sefer"
   },
   {
    "no": 2,
@@ -82,55 +86,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde 1. ve 2. okulda P, R ve S kulüplerine kayıtlı öğrenci sayılarını gösteren iki sütun grafiği verilmiştir. Emre: \"İki okulda kulüplere kayıtlı öğrenci sayıları aynı, çünkü sütunlar aynı boyda.\" diyor.",
+   "kok": "İki okulun üç kulübüne kayıtlı öğrenci sayıları yan yana iki grafikte verilmiştir. Emre, \"Sütunların boyları aynı, demek ki sayılar da aynı.\" diyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin yorumu doğru mudur? Gerekçesiyle açıklayınız.",
-     "beklenen": "Hayır; dikey eksenlerin ölçekleri farklıdır (10'ar ve 50'şer). 1. okulda toplam 90, 2. okulda 450 öğrenci vardır.",
+     "kok": "**Emre'nin yanılgısını grafiklerden birer değer yazarak gösteriniz.**",
+     "beklenen": "Dikey eksen ölçekleri farklıdır; örneğin R kulübü 1. okulda 40, 2. okulda 200 kişidir.",
      "puan": 4,
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; dikey eksenlerin ölçekleri farklıdır (10'ar ve 50'şer). 1. okulda toplam 90, 2. okulda 450 öğrenci vardır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Dikey eksen ölçekleri farklıdır; örneğin R kulübü 1. okulda 40, 2. okulda 200 kişidir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Ölçeklerin farklı olduğunu yazıp değer göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "2. okulun R kulübündeki öğrenci sayısı, 1. okulun R kulübündekinin kaç katıdır?",
-     "beklenen": "200 ÷ 40 = 5 kat",
+     "kok": "**2. okuldaki toplam öğrenci sayısının 1. okuldakinin kaç katı olduğunu hesaplayınız.**",
+     "beklenen": "1. okul 20 + 40 + 30 = 90; 2. okul 100 + 200 + 150 = 450; 5 kat",
      "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "200 ÷ 40 = 5 kat",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («200 ÷ 40 = 5 kat») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "1. okul 20 + 40 + 30 = 90; 2. okul 100 + 200 + 150 = 450; 5 kat",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamlardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki grafiği doğru karşılaştırabilmek için ne yapılmalıdır? Bir öneri yazınız.",
-     "beklenen": "İki grafik aynı ölçekle çizilmeli ya da iki okul tek bir gruplu sütun grafiğinde gösterilmeli.",
+     "kok": "**İki okulun aynı grafikte, aynı eksenle gösterilmesi durumunda neyin değişeceğini açıklayınız.**",
+     "beklenen": "2. okulun sütunları 1. okulunkilerin 5 katı uzunlukta çizilir; fark hemen görülür.",
      "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "İki grafik aynı ölçekle çizilmeli ya da iki okul tek bir gruplu sütun grafiğinde gösterilmeli.",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «İki grafik aynı ölçekle çizilmeli ya da iki okul tek bir gruplu sütun…»).",
+      "tam_cevap": "2. okulun sütunları 1. okulunkilerin 5 katı uzunlukta çizilir; fark hemen görülür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Boyları farklı olur\" yazıp katını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; dikey eksenlerin ölçekleri farklıdır (10'ar ve 50'şer). 1. okulda toplam 90, 2. okulda 450 öğrenci vardır.; b) 200 ÷ 40 = 5 kat; c) İki grafik aynı ölçekle çizilmeli ya da iki okul tek bir gruplu sütun grafiğinde gösterilmeli.",
+   "beklenen": "a) Dikey eksen ölçekleri farklıdır; örneğin R kulübü 1. okulda 40, 2. okulda 200 kişidir.; b) 1. okul 20 + 40 + 30 = 90; 2. okul 100 + 200 + 150 = 450; 5 kat; c) 2. okulun sütunları 1. okulunkilerin 5 katı uzunlukta çizilir; fark hemen görülür.",
    "ilke": "Farklı ölçekli grafiklerde sütun boyları değil, eksenden okunan değerler karşılaştırılır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G09.png",
    "cizim": {
     "tur": "şema",
@@ -139,7 +143,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 2,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -149,55 +154,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde A ve B ürünlerinin ocak–mart satış tablosu ile aynı verilerden çizilen sütun grafiği verilmiştir. Grafik çizilirken bir hata yapılmıştır.",
+   "kok": "A ve B ürünlerinin üç aylık satışları tabloya yazılmış, sonra sütun grafiğine geçirilmiştir. Grafiğin bir sütunu tabloya uymamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki hatalı sütunu belirtiniz.",
-     "beklenen": "B ürününün şubat sütunu",
-     "puan": 3,
+     "kok": "**Tabloya uymayan sütunu ve doğru değerini bulunuz.**",
+     "beklenen": "B'nin şubat sütunu; 14 olmalıdır, 10 çizilmiştir.",
+     "puan": 4,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "B ürününün şubat sütunu",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "3.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "B'nin şubat sütunu; 14 olmalıdır, 10 çizilmiştir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Sütunu bulup doğru değeri yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı sütunun doğru değerini yazınız.",
-     "beklenen": "14 (grafikte 10 çizilmiş)",
+     "kok": "**Bu hata yüzünden B'nin üç aylık toplamının kaç eksik görüneceğini hesaplayınız.**",
+     "beklenen": "Tabloda 8 + 14 + 18 = 40, grafikte 8 + 10 + 18 = 36; 4 eksik",
      "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "14 (grafikte 10 çizilmiş)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Tabloda 8 + 14 + 18 = 40, grafikte 8 + 10 + 18 = 36; 4 eksik",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamlardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tabloya göre üç ayda hangi ürün daha çok satılmıştır? Toplamları yazarak gösteriniz.",
-     "beklenen": "A: 12 + 16 + 10 = 38; B: 8 + 14 + 18 = 40; B daha çok",
-     "puan": 4,
+     "kok": "**Tabloya göre B'nin A'dan fazla satıldığı ayı ve farkı yazınız.**",
+     "beklenen": "Mart; 18 − 10 = 8",
+     "puan": 3,
      "oy_no": "3.3.",
      "puanlama": {
-      "tam": "3.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A: 12 + 16 + 10 = 38; B: 8 + 14 + 18 = 40; B daha çok",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («A») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "3.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Mart; 18 − 10 = 8",
+      "kismi": "KISMİ PUAN (1 PUAN): Ayı doğru yazıp farkı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) B ürününün şubat sütunu; b) 14 (grafikte 10 çizilmiş); c) A: 12 + 16 + 10 = 38; B: 8 + 14 + 18 = 40; B daha çok",
+   "beklenen": "a) B'nin şubat sütunu; 14 olmalıdır, 10 çizilmiştir.; b) Tabloda 8 + 14 + 18 = 40, grafikte 8 + 10 + 18 = 36; 4 eksik; c) Mart; 18 − 10 = 8",
    "ilke": "Tablodan grafiğe aktarımda her değer hücre hücre karşılaştırılır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G08.png",
    "cizim": {
     "tur": "şema",
@@ -206,74 +211,79 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 3,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 4,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 4,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG8",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "zeytinyağı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çizgi grafiği bir fidanın ocak–haziran aylarındaki boyunu (cm) göstermektedir. Mart ayı ölçümü kaybolmuştur.",
+   "kok": "Bir zeytinyağı üreticisi, üç bölgeden birine yeni depo açacaktır. Bölgelerin iki yıllık satışları (bin L) grafiktedir. Üretici, satışı en büyük oranda artan bölgeyi seçecektir.",
+   "ilke": "Oran = artış ÷ ilk değer.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/004_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/004_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Fidan şubat ile nisan arasında her ay eşit uzadıysa mart boyu kaç cm'dir? İşlemlerinizi gösteriniz.",
-     "beklenen": "(22 − 14) ÷ 2 = 4; 14 + 4 = 18 cm",
-     "puan": 4,
+     "kok": "**Her bölgenin artış miktarını yazınız.**",
+     "beklenen": "Ege 20, Marmara 15, Akdeniz 10 bin L",
+     "puan": 3,
      "oy_no": "4.1.",
      "puanlama": {
-      "tam": "4.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "(22 − 14) ÷ 2 = 4; 14 + 4 = 18 cm",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («(22 − 14) ÷ 2 = 4») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "4.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Ege 20, Marmara 15, Akdeniz 10 bin L",
+      "kismi": "KISMİ PUAN (1 PUAN): Artışlardan en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Fidan ocak ile haziran arasında toplam kaç cm uzamıştır? Her ay uzama miktarının eşit olduğunu grafikle gösteriniz.",
-     "beklenen": "30 − 10 = 20 cm; değerler 10, 14, 18, 22, 26, 30 olduğundan her ay 4 cm uzamıştır.",
-     "puan": 3,
+     "kok": "**Artış oranlarını hesaplayarak seçilecek bölgeyi belirleyiniz.**",
+     "beklenen": "Ege 20 ÷ 80 = %25; Marmara 15 ÷ 50 = %30; Akdeniz 10 ÷ 40 = %25. Marmara seçilir.",
+     "puan": 4,
      "oy_no": "4.2.",
      "puanlama": {
-      "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "30 − 10 = 20 cm; değerler 10, 14, 18, 22, 26, 30 olduğundan her ay 4 cm uzamıştır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («30 − 10 = 20 cm») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Ege 20 ÷ 80 = %25; Marmara 15 ÷ 50 = %30; Akdeniz 10 ÷ 40 = %25. Marmara seçilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Oranlardan en az ikisini doğru bulup seçim yapmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı hızla uzamaya devam ederse fidan hangi ay 38 cm olur?",
-     "beklenen": "Ağustos (haziran 30, temmuz 34, ağustos 38)",
+     "kok": "**Artış miktarına göre karar verilseydi sonucun değişip değişmeyeceğini açıklayınız.**",
+     "beklenen": "Değişirdi; en çok artış 20 bin L ile Ege'dedir.",
      "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
       "tam": "4.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ağustos (haziran 30, temmuz 34, ağustos 38)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Ağustos (haziran 30, temmuz 34, ağustos 38)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Değişirdi; en çok artış 20 bin L ile Ege'dedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişirdi\" yazıp bölgeyi belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) (22 − 14) ÷ 2 = 4; 14 + 4 = 18 cm; b) 30 − 10 = 20 cm; değerler 10, 14, 18, 22, 26, 30 olduğundan her ay 4 cm uzamıştır.; c) Ağustos (haziran 30, temmuz 34, ağustos 38)",
-   "ilke": "Düzenli artan bir veri grubunda eksik ya da gelecek değerler sabit artışla bulunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G10.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G10",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 4,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Ege 20, Marmara 15, Akdeniz 10 bin L; b) Ege 20 ÷ 80 = %25; Marmara 15 ÷ 50 = %30; Akdeniz 10 ÷ 40 = %25. Marmara seçilir.; c) Değişirdi; en çok artış 20 bin L ile Ege'dedir."
   },
   {
    "no": 5,
@@ -283,55 +293,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde M ve N veri gruplarının tablosu ve I–IV numaralı dört çizgi grafiği verilmiştir.",
+   "kok": "M ve N'nin üç günlük değerleri tabloda, dört öğrencinin bu tablodan çizdiği grafikler I, II, III ve IV numaralı kutulardadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabloyu doğru gösteren grafiği yazınız.",
-     "beklenen": "I",
+     "kok": "**Tabloyu doğru gösteren grafiği bulup M çizgisinin geçtiği noktaları yazınız.**",
+     "beklenen": "I; M: (1, 4), (2, 8), (3, 6)",
      "puan": 4,
      "oy_no": "5.1.",
      "puanlama": {
       "tam": "5.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "I",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "I; M: (1, 4), (2, 8), (3, 6)",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız grafiğin numarasını doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "II. grafikteki hatayı açıklayınız.",
-     "beklenen": "M'nin 2. ve 3. gün değerleri yer değiştirmiş (4, 6, 8 çizilmiş; 4, 8, 6 olmalı).",
+     "kok": "**II numaralı grafikteki hatayı açıklayınız.**",
+     "beklenen": "M'nin 2. ve 3. gün değerleri yer değiştirmiştir: 8, 6 yerine 6, 8 çizilmiştir.",
      "puan": 3,
      "oy_no": "5.2.",
      "puanlama": {
       "tam": "5.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "M'nin 2. ve 3. gün değerleri yer değiştirmiş (4, 6, 8 çizilmiş; 4, 8, 6 olmalı).",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («M'nin 2. ve 3. gün değerleri yer değiştirmiş (4, 6, 8…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "M'nin 2. ve 3. gün değerleri yer değiştirmiştir: 8, 6 yerine 6, 8 çizilmiştir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Hatanın M çizgisinde olduğunu yazıp değerleri belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "IV. grafiği doğru hâle getirmek için hangi noktanın değeri kaç olmalıdır?",
-     "beklenen": "N'nin 2. gün noktası 8 yerine 6 olmalı.",
+     "kok": "**III numaralı grafikteki hatayı tek cümleyle açıklayınız.**",
+     "beklenen": "M ile N'nin renkleri (çizgileri) yer değiştirmiştir.",
      "puan": 3,
      "oy_no": "5.3.",
      "puanlama": {
       "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "N'nin 2. gün noktası 8 yerine 6 olmalı.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («N'nin 2. gün noktası 8 yerine 6 olmalı») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "M ile N'nin renkleri (çizgileri) yer değiştirmiştir.",
+      "kismi": "KISMİ PUAN (1 PUAN): İki çizginin de yanlış olduğunu yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) I; b) M'nin 2. ve 3. gün değerleri yer değiştirmiş (4, 6, 8 çizilmiş; 4, 8, 6 olmalı).; c) N'nin 2. gün noktası 8 yerine 6 olmalı.",
+   "beklenen": "a) I; M: (1, 4), (2, 8), (3, 6); b) M'nin 2. ve 3. gün değerleri yer değiştirmiştir: 8, 6 yerine 6, 8 çizilmiştir.; c) M ile N'nin renkleri (çizgileri) yer değiştirmiştir.",
    "ilke": "Tablodan grafiğe dönüşümde her nokta, ilgili grup ve günün değeriyle eşleşir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G13.png",
    "cizim": {
     "tur": "şema",
@@ -340,74 +350,79 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 5,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 6,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG10",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "sirk",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki sütun grafiği iki satış ekibinin dört ayda yaptığı satışları (adet) göstermektedir. Kesikli çizgi aylık hedef olan 60 adeti gösterir. Müdür \"Hangi ekip daha başarılı?\" sorusuna iki farklı cevap almıştır.\nZeynep: \"Ekip 2 daha başarılı, çünkü son ayda en çok satışı o yaptı.\"\nEmre: \"İki ekip eşit başarılı, çünkü toplam satışları ve hedefe ulaştıkları ay sayıları aynı.\"",
+   "kok": "Bir sirkte iki akrobatın çember çevirme süreleri (sn) beş deneme için gösterilmiştir. Eğitmen, gösteriye çıkacak akrobat için \"İkisi de aynı, ortalamaları eşit.\" diyor.",
+   "ilke": "Aynı ortalama, aynı dağılım demek değildir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/006_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/006_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "İki ekibin dört aylık toplam satışlarını yazınız.",
-     "beklenen": "Ekip 1: 230, Ekip 2: 230",
-     "puan": 3,
+     "kok": "**Eğitmenin ortalama ile ilgili sözünü sınayınız.**",
+     "beklenen": "Nil: 40 + 42 + 38 + 41 + 39 = 200; Sarp: 20 + 60 + 35 + 55 + 30 = 200. Ortalamalar 40 sn, eşittir.",
+     "puan": 4,
      "oy_no": "6.1.",
      "puanlama": {
-      "tam": "6.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ekip 1: 230, Ekip 2: 230",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Ekip 1 – 230, Ekip 2 – 230») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Nil: 40 + 42 + 38 + 41 + 39 = 200; Sarp: 20 + 60 + 35 + 55 + 30 = 200. Ortalamalar 40 sn, eşittir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamlardan yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her ekibin hedefe ulaştığı ayları yazınız.",
-     "beklenen": "Ekip 1: 2. ve 3. ay; Ekip 2: 3. ve 4. ay",
+     "kok": "**\"İkisi de aynı.\" sözüne neden itiraz edilebileceğini grafikten değer vererek açıklayınız.**",
+     "beklenen": "Nil'in süreleri 38–42 arasında, Sarp'ınkiler 20–60 arasındadır; Nil çok daha düzenlidir.",
      "puan": 3,
      "oy_no": "6.2.",
      "puanlama": {
       "tam": "6.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ekip 1: 2. ve 3. ay; Ekip 2: 3. ve 4. ay",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Ekip 1») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Nil'in süreleri 38–42 arasında, Sarp'ınkiler 20–60 arasındadır; Nil çok daha düzenlidir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Nil daha düzenli\" yazıp değer vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Grafik hangi öğrencinin yorumunu destekler? Nedenini açıklayınız.",
-     "beklenen": "Emre'nin; toplamlar (230) ve hedefe ulaşılan ay sayısı (2) eşittir. Zeynep yalnız tek aya bakmıştır.",
-     "puan": 4,
+     "kok": "**En uzun süreyi kıran ödül alacaksa hangi akrobatın seçileceğini gerekçesiyle yazınız.**",
+     "beklenen": "Sarp; en uzun süresi 60 sn, Nil'inki 42 sn'dir.",
+     "puan": 3,
      "oy_no": "6.3.",
      "puanlama": {
-      "tam": "6.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Emre'nin; toplamlar (230) ve hedefe ulaşılan ay sayısı (2) eşittir. Zeynep yalnız tek aya bakmıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Emre'nin») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "6.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Sarp; en uzun süresi 60 sn, Nil'inki 42 sn'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Sarp'ı yazıp süreleri karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ekip 1: 230, Ekip 2: 230; b) Ekip 1: 2. ve 3. ay; Ekip 2: 3. ve 4. ay; c) Emre'nin; toplamlar (230) ve hedefe ulaşılan ay sayısı (2) eşittir. Zeynep yalnız tek aya bakmıştır.",
-   "ilke": "Bir yorumu değerlendirmek için grafiğin bütün verileri dikkate alınır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G14.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G14",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 6,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Nil: 40 + 42 + 38 + 41 + 39 = 200; Sarp: 20 + 60 + 35 + 55 + 30 = 200. Ortalamalar 40 sn, eşittir.; b) Nil'in süreleri 38–42 arasında, Sarp'ınkiler 20–60 arasındadır; Nil çok daha düzenlidir.; c) Sarp; en uzun süresi 60 sn, Nil'inki 42 sn'dir."
   },
   {
    "no": 7,
@@ -417,55 +432,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde 8/A ve 8/B sınıflarının beş günde okudukları sayfa sayılarını gösteren sütun grafiği ile Can, Elif ve Emre'nin yorumları verilmiştir.",
+   "kok": "8/A ve 8/B'nin beş günlük okuma verileri grafiktedir. Can, Elif ve Emre grafiğin altına birer yorum yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın yorumu doğru mudur? Hangi günleri karşılaştırdığınızı yazarak açıklayınız.",
-     "beklenen": "Hayır; 8/A yalnız salı (45 > 40) ve cuma (35 > 30) günleri fazla okumuştur, yani 2 gün.",
+     "kok": "**Can'ın yorumunu günleri tek tek karşılaştırarak düzeltiniz.**",
+     "beklenen": "8/A yalnız salı (45 > 40) ve cuma (35 > 30) fazladır; 3 gün değil 2 gün olmalıdır.",
      "puan": 4,
      "oy_no": "7.1.",
      "puanlama": {
       "tam": "7.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; 8/A yalnız salı (45 > 40) ve cuma (35 > 30) günleri fazla okumuştur, yani 2 gün.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "8/A yalnız salı (45 > 40) ve cuma (35 > 30) fazladır; 3 gün değil 2 gün olmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yorumun yanlış olduğunu yazıp yalnız bir günü karşılaştıran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki sınıfın beş günlük toplam sayfa sayılarını yazınız.",
-     "beklenen": "8/A: 200, 8/B: 200",
+     "kok": "**Emre'nin yorumunu iki toplamı bularak sınayınız.**",
+     "beklenen": "8/A: 30 + 45 + 40 + 50 + 35 = 200; 8/B: 35 + 40 + 40 + 55 + 30 = 200. Eşittir, yorum yanlıştır.",
      "puan": 3,
      "oy_no": "7.2.",
      "puanlama": {
       "tam": "7.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8/A: 200, 8/B: 200",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8/A – 200, 8/B – 200») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "8/A: 30 + 45 + 40 + 50 + 35 = 200; 8/B: 35 + 40 + 40 + 55 + 30 = 200. Eşittir, yorum yanlıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamlardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Emre'nin yorumunu düzelterek yeniden yazınız.",
-     "beklenen": "Toplamda iki sınıf eşit (200'er) sayfa okumuştur.",
+     "kok": "**Grafikten okunabilen yeni ve doğru bir yorum yazınız.**",
+     "beklenen": "Örnek: İki sınıfın da en çok okuduğu gün perşembedir.",
      "puan": 3,
      "oy_no": "7.3.",
      "puanlama": {
       "tam": "7.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Toplamda iki sınıf eşit (200'er) sayfa okumuştur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Toplamda iki sınıf eşit (200'er) sayfa okumuştur»).",
+      "tam_cevap": "Örnek: İki sınıfın da en çok okuduğu gün perşembedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Doğru ama tek sınıfın tek değerini okuyan bir cümle 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; 8/A yalnız salı (45 > 40) ve cuma (35 > 30) günleri fazla okumuştur, yani 2 gün.; b) 8/A: 200, 8/B: 200; c) Toplamda iki sınıf eşit (200'er) sayfa okumuştur.",
+   "beklenen": "a) 8/A yalnız salı (45 > 40) ve cuma (35 > 30) fazladır; 3 gün değil 2 gün olmalıdır.; b) 8/A: 30 + 45 + 40 + 50 + 35 = 200; 8/B: 35 + 40 + 40 + 55 + 30 = 200. Eşittir, yorum yanlıştır.; c) Örnek: İki sınıfın da en çok okuduğu gün perşembedir.",
    "ilke": "Yorumlar grafikteki değerler tek tek karşılaştırılarak sınanır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G19.png",
    "cizim": {
     "tur": "şema",
@@ -474,141 +489,142 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 7,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 8,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 8,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tablo/eşleştirmeyi düzelt",
+   "kurgu": "KG4",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "kuş gözlemi",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir öğrencinin üç denemedeki netlerini gösteren tablo ile aynı verilerin sütun grafiği verilmiştir.",
+   "kok": "Bir kuş gözlemcisi leylek ve kırlangıç sayılarını grafiğe geçirmiş, ardından grafikten bir tablo hazırlamıştır. Tabloya leylek için 15, 25, 30; kırlangıç için 40, 20, 35 yazmıştır.",
+   "ilke": "Gösterge, sütunun rengini veri grubuyla eşler.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/008_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/008_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki soru işaretli hücreleri grafiğe bakarak doldurunuz.",
-     "beklenen": "Matematik 2. deneme: 15; Türkçe 1. deneme: 16",
+     "kok": "**Tablodaki hatalı değerleri grafikle karşılaştırarak bulunuz.**",
+     "beklenen": "Leylek mayıs 25 değil 20; kırlangıç mayıs 20 değil 25'tir.",
      "puan": 4,
      "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Matematik 2. deneme: 15; Türkçe 1. deneme: 16",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Matematik 2. deneme») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Leylek mayıs 25 değil 20; kırlangıç mayıs 20 değil 25'tir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalı iki değerden yalnız birini bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi derste netler her denemede artmıştır?",
-     "beklenen": "Matematik (12, 15, 18)",
+     "kok": "**Bu iki hatanın nereden kaynaklanmış olabileceğini açıklayınız.**",
+     "beklenen": "Mayıs ayında iki sütunun rengi karıştırılmıştır.",
      "puan": 3,
      "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Matematik (12, 15, 18)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Matematik (12, 15, 18)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Mayıs ayında iki sütunun rengi karıştırılmıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Mayısı yanlış okumuş\" yazıp renklere değinmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "3. denemenin toplam netini bulunuz.",
-     "beklenen": "18 + 16 + 15 = 49",
+     "kok": "**Hatanın mayıs ayının toplam kuş sayısını değiştirip değiştirmediğini gösteriniz.**",
+     "beklenen": "Değiştirmez; 20 + 25 = 25 + 20 = 45.",
      "puan": 3,
      "oy_no": "8.3.",
      "puanlama": {
       "tam": "8.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "18 + 16 + 15 = 49",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («18 + 16 + 15 = 49») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Değiştirmez; 20 + 25 = 25 + 20 = 45.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değiştirmez\" yazıp toplamı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Matematik 2. deneme: 15; Türkçe 1. deneme: 16; b) Matematik (12, 15, 18); c) 18 + 16 + 15 = 49",
-   "ilke": "Tablo ve grafik aynı veriyi gösterdiğinde eksik hücre grafikten okunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G21.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G21",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 8,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Leylek mayıs 25 değil 20; kırlangıç mayıs 20 değil 25'tir.; b) Mayıs ayında iki sütunun rengi karıştırılmıştır.; c) Değiştirmez; 20 + 25 = 25 + 20 = 45."
   },
   {
    "no": 9,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 9,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG7",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "trafik sayımı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir fırının üç günlük simit ve poğaça satış tablosu ve A–D dört aday grafik verilmiştir.",
+   "kok": "Bir trafik polisi, iki kavşaktan 08.00, 12.00 ve 18.00'de geçen araçları saymıştır. Köprü kavşağı: 60, 40, 80. Çarşı kavşağı: 30, 70, 50.",
+   "ilke": "Ölçek, en büyük değere göre seçilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabloyu doğru gösteren grafik hangisidir?",
-     "beklenen": "C",
-     "puan": 3,
+     "kok": "**Bu veriler için ölçeği 20'şer artan bir sütun grafiği çiziniz.**",
+     "beklenen": "Yatay eksende üç saat, her saatte yan yana iki sütun; dikey eksen 0–80; yükseklikler verilen değerler",
+     "puan": 4,
      "oy_no": "9.1.",
      "puanlama": {
-      "tam": "9.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "9.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yatay eksende üç saat, her saatte yan yana iki sütun; dikey eksen 0–80; yükseklikler verilen değerler",
+      "kismi": "KISMİ PUAN (2 PUAN): Eksenleri ve sütunları çizip gösterge koymayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aynı verileri iki çizgili bir çizgi grafiğine aktarırsanız simit çizgisi hangi noktalardan geçer? Noktaları (gün, satış) biçiminde yazınız.",
-     "beklenen": "(Pzt, 40), (Salı, 30), (Çar, 50)",
+     "kok": "**Çarşı'nın 70 olan sütununun ucunun eksende nereye geleceğini açıklayınız.**",
+     "beklenen": "60 ile 80 çizgilerinin tam ortasına",
      "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
       "tam": "9.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(Pzt, 40), (Salı, 30), (Çar, 50)",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «(Pzt, 40), (Salı, 30), (Çar, 50)»).",
+      "tam_cevap": "60 ile 80 çizgilerinin tam ortasına",
+      "kismi": "KISMİ PUAN (1 PUAN): \"60'ın üstüne\" yazıp yerini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çizgi grafiğinde simit ve poğaça çizgileri kaç kez kesişir? Kesiştikleri aralıkları belirtip nedenini açıklayınız.",
-     "beklenen": "Pazartesi–salı arası: pazartesi simit fazla (40 > 20), salı poğaça fazla (40 > 30); Salı–çarşamba arası: çarşamba simit yeniden fazla (50 > 30). Sıralama iki kez değiştiği için çizgiler 2 kez kesişir.",
-     "puan": 4,
+     "kok": "**Çizdiğiniz grafikte göstergenin neden gerekli olduğunu yazınız.**",
+     "beklenen": "Hangi rengin hangi kavşağı gösterdiği başka türlü anlaşılmaz.",
+     "puan": 3,
      "oy_no": "9.3.",
      "puanlama": {
-      "tam": "9.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Pazartesi–salı arası: pazartesi simit fazla (40 > 20), salı poğaça fazla (40 > 30); Salı–çarşamba arası: çarşamba simit yeniden fazla (50 > 30). Sıralama iki kez değiştiği için çizgiler 2 kez kesişir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Pazartesi–salı arası») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "9.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Hangi rengin hangi kavşağı gösterdiği başka türlü anlaşılmaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Renkleri gösterir\" yazıp nedenini açıklamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) C; b) (Pzt, 40), (Salı, 30), (Çar, 50); c) Pazartesi–salı arası: pazartesi simit fazla (40 > 20), salı poğaça fazla (40 > 30); Salı–çarşamba arası: çarşamba simit yeniden fazla (50 > 30). Sıralama iki kez değiştiği için çizgiler 2 kez kesişir.",
-   "ilke": "Sıralamanın değiştiği iki kategori arasında çizgiler kesişir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G24.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G24",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 9,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Yatay eksende üç saat, her saatte yan yana iki sütun; dikey eksen 0–80; yükseklikler verilen değerler; b) 60 ile 80 çizgilerinin tam ortasına; c) Hangi rengin hangi kavşağı gösterdiği başka türlü anlaşılmaz."
   },
   {
    "no": 10,
@@ -618,55 +634,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir yerel gazetede yayımlanan haber verilmiştir. Haberde Ak, Kara ve Yeşil köylerinin 2015, 2020 ve 2025 nüfusları sütun grafiğiyle gösterilmiştir.",
+   "kok": "Yerel gazetedeki haberde üç köyün 2015, 2020 ve 2025 nüfusları sütun grafiğiyle verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Nüfusu her dönemde azalan köy hangisidir? Değerleri yazarak gösteriniz.",
+     "kok": "**Her dönemde nüfusu azalan köyü değerleriyle yazınız.**",
      "beklenen": "Ak: 600 → 500 → 450",
      "puan": 3,
      "oy_no": "10.1.",
      "puanlama": {
       "tam": "10.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Ak: 600 → 500 → 450",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Ak») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Köyün adını yazıp değerleri belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Üç köyün 2015 ve 2025 toplam nüfuslarını bulunuz.",
-     "beklenen": "2015: 1350; 2025: 1400",
-     "puan": 3,
+     "kok": "**Üç köyün toplam nüfusunun on yılda nasıl değiştiğini hesaplayınız.**",
+     "beklenen": "2015: 600 + 300 + 450 = 1350; 2025: 450 + 550 + 400 = 1400; 50 kişi artmıştır.",
+     "puan": 4,
      "oy_no": "10.2.",
      "puanlama": {
-      "tam": "10.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2015: 1350; 2025: 1400",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2015 – 1350; 2025 – 1400») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "10.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2015: 600 + 300 + 450 = 1350; 2025: 450 + 550 + 400 = 1400; 50 kişi artmıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamlardan yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "2015–2025 arasında nüfusu en çok artan köy hangisidir? Artış miktarını yazınız ve bu köyün haberdeki göç iddiasıyla uyuşup uyuşmadığını açıklayınız.",
-     "beklenen": "Kara: 300 → 550, artış 250. Kara köyünde nüfus arttığı için bu köy için göç iddiası grafikle desteklenmez.",
-     "puan": 4,
+     "kok": "**\"Ak'tan ayrılanların hepsi Kara'ya taşınmıştır.\" cümlesinin grafikten çıkarılıp çıkarılamayacağını açıklayınız.**",
+     "beklenen": "Çıkarılamaz; grafik yalnız nüfusu gösterir, kimin nereye gittiğini göstermez.",
+     "puan": 3,
      "oy_no": "10.3.",
      "puanlama": {
-      "tam": "10.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kara: 300 → 550, artış 250. Kara köyünde nüfus arttığı için bu köy için göç iddiası grafikle desteklenmez.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Kara») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "10.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Çıkarılamaz; grafik yalnız nüfusu gösterir, kimin nereye gittiğini göstermez.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Çıkarılamaz\" yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ak: 600 → 500 → 450; b) 2015: 1350; 2025: 1400; c) Kara: 300 → 550, artış 250. Kara köyünde nüfus arttığı için bu köy için göç iddiası grafikle desteklenmez.",
+   "beklenen": "a) Ak: 600 → 500 → 450; b) 2015: 600 + 300 + 450 = 1350; 2025: 450 + 550 + 400 = 1400; 50 kişi artmıştır.; c) Çıkarılamaz; grafik yalnız nüfusu gösterir, kimin nereye gittiğini göstermez.",
    "ilke": "Belge içindeki grafik, metindeki iddiayı sınamak için kullanılır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G33.png",
    "cizim": {
     "tur": "şema",
@@ -675,7 +691,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 10,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -685,55 +702,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki yatay sütun grafiği 8/A, 8/B ve 8/C sınıflarındaki öğrencilerin en sevdiği sporları göstermektedir. Her öğrenci bir spor seçmiştir.",
+   "kok": "Üç sınıfın en sevdiği sporlar yatay sütun grafiğinde gösterilmiştir. Her öğrenci bir spor seçmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her sınıftaki öğrenci sayısını bulunuz.",
-     "beklenen": "8/A: 30, 8/B: 30, 8/C: 30",
-     "puan": 3,
+     "kok": "**Okulun genelinde en çok ve en az seçilen sporu toplamlarıyla bulunuz.**",
+     "beklenen": "Futbol 12 + 10 + 8 = 30; yüzme 4 + 5 + 3 = 12",
+     "puan": 4,
      "oy_no": "11.1.",
      "puanlama": {
-      "tam": "11.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8/A: 30, 8/B: 30, 8/C: 30",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8/A – 30, 8/B – 30, 8/C – 30») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "11.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Futbol 12 + 10 + 8 = 30; yüzme 4 + 5 + 3 = 12",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız birini toplamıyla doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Okulda en çok sevilen spor hangisidir? Toplamı yazınız.",
-     "beklenen": "Futbol: 12 + 10 + 8 = 30",
-     "puan": 3,
+     "kok": "**8/C'nin birinci tercihi olan sporu yazınız.**",
+     "beklenen": "Voleybol (10 öğrenci)",
+     "puan": 2,
      "oy_no": "11.2.",
      "puanlama": {
-      "tam": "11.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Futbol: 12 + 10 + 8 = 30",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Futbol – 12 + 10 + 8 = 30») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "11.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Voleybol (10 öğrenci)",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Her sınıftan en az 8 öğrencinin seçtiği sporlar hangileridir?",
-     "beklenen": "Basketbol (8, 6, 9) olmaz; futbol (12, 10, 8) olur; voleybol (6, 9, 10) olmaz. Yalnız futbol.",
+     "kok": "**Turnuva için yalnız iki spora saha ayrılacaksa öğrencilerin yüzde kaçının sporunun oynanacağını hesaplayınız.**",
+     "beklenen": "Futbol 30, voleybol 25; 55 ÷ 90 ≈ %61",
      "puan": 4,
      "oy_no": "11.3.",
      "puanlama": {
       "tam": "11.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Basketbol (8, 6, 9) olmaz; futbol (12, 10, 8) olur; voleybol (6, 9, 10) olmaz. Yalnız futbol.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Basketbol (8, 6, 9) olmaz») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Futbol 30, voleybol 25; 55 ÷ 90 ≈ %61",
+      "kismi": "KISMİ PUAN (2 PUAN): En çok seçilen iki sporu ve toplamı 55'i bulup yüzdeye geçmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 8/A: 30, 8/B: 30, 8/C: 30; b) Futbol: 12 + 10 + 8 = 30; c) Basketbol (8, 6, 9) olmaz; futbol (12, 10, 8) olur; voleybol (6, 9, 10) olmaz. Yalnız futbol.",
+   "beklenen": "a) Futbol 12 + 10 + 8 = 30; yüzme 4 + 5 + 3 = 12; b) Voleybol (10 öğrenci); c) Futbol 30, voleybol 25; 55 ÷ 90 ≈ %61",
    "ilke": "Yatay sütun grafiğinde değer, sütunun bittiği yerin yatay eksendeki karşılığıdır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G34.png",
    "cizim": {
     "tur": "şema",
@@ -742,74 +759,79 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 11,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 12,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "kurgu": "KG10",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "böğürtlen",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir okul kütüphanesinde beş haftada ödünç verilen kitap sayılarını gösteren çizgi grafiği ve eksik bir tablo verilmiştir.",
+   "kok": "İki kardeşin beş gün boyunca topladığı böğürtlen miktarı (kg) grafiktedir.",
+   "ilke": "Grafik yalnız eksenlerindeki nicelikler için bilgi verir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/012_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/012_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki boş hücreleri doldurunuz.",
-     "beklenen": "2. hafta 40, 4. hafta 50",
+     "kok": "**Grafikten okunabilen, iki kardeşi karşılaştıran 2 doğru cümle yazınız.**",
+     "beklenen": "Örnek: 2. gün Efe daha çok toplamıştır. 4. gün ikisi eşit toplamıştır.",
      "puan": 4,
      "oy_no": "12.1.",
      "puanlama": {
       "tam": "12.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2. hafta 40, 4. hafta 50",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («2. hafta 40, 4. hafta 50») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: 2. gün Efe daha çok toplamıştır. 4. gün ikisi eşit toplamıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir doğru karşılaştırma cümlesi yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Grafikle ilgili İKİ doğru yorum yazınız.",
-     "beklenen": "Örnek: En çok 4. haftada ödünç verilmiştir; 3. ve 5. haftada bir önceki haftaya göre azalma vardır; toplam 195 kitap.",
-     "puan": 4,
+     "kok": "**Cevabı 3 kg olan bir soru yazınız.**",
+     "beklenen": "Örnek: 1. gün Lara, Efe'den kaç kg fazla toplamıştır? (5 − 2 = 3)",
+     "puan": 3,
      "oy_no": "12.2.",
      "puanlama": {
-      "tam": "12.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: En çok 4. haftada ödünç verilmiştir; 3. ve 5. haftada bir önceki haftaya göre azalma vardır; toplam 195 kitap.",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «En çok 4. haftada ödünç verilmiştir; 3. ve 5. haftada bir önceki haftaya göre azalma vardır; toplam 195 kitap»).",
+      "tam": "12.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: 1. gün Lara, Efe'den kaç kg fazla toplamıştır? (5 − 2 = 3)",
+      "kismi": "KISMİ PUAN (1 PUAN): Grafikle ilgili ama cevabı 3 olmayan bir soru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Beş haftada toplam kaç kitap ödünç verilmiştir?",
-     "beklenen": "195",
-     "puan": 2,
+     "kok": "**Bu grafikten cevaplanamayacak bir soru yazınız.**",
+     "beklenen": "Örnek: Böğürtlenleri kaç TL'ye satmışlardır?",
+     "puan": 3,
      "oy_no": "12.3.",
      "puanlama": {
-      "tam": "12.3. TAM PUAN (2 PUAN)",
-      "tam_cevap": "195",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («195») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "12.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: Böğürtlenleri kaç TL'ye satmışlardır?",
+      "kismi": "KISMİ PUAN (1 PUAN): Verilere dayalı fakat hesapla cevaplanabilen bir soru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2. hafta 40, 4. hafta 50; b) Örnek: En çok 4. haftada ödünç verilmiştir; 3. ve 5. haftada bir önceki haftaya göre azalma vardır; toplam 195 kitap.; c) 195",
-   "ilke": "Grafikten tabloya aktarım ve grafik yorumu.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G35.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G35",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 12,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Örnek: 2. gün Efe daha çok toplamıştır. 4. gün ikisi eşit toplamıştır.; b) Örnek: 1. gün Lara, Efe'den kaç kg fazla toplamıştır? (5 − 2 = 3); c) Örnek: Böğürtlenleri kaç TL'ye satmışlardır?"
   },
   {
    "no": 13,
@@ -819,55 +841,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde A ve B ürünlerinin dört haftalık satış grafiği ile Can'ın dört yorumu verilmiştir.",
+   "kok": "İki ürünün dört haftalık satış grafiğinin yanında Can'ın yazdığı dört yorum vardır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın yanlış yorumu hangisidir?",
-     "beklenen": "3. yorum: B'nin satışı her hafta artmamıştır.",
-     "puan": 3,
+     "kok": "**Yanlış yorumu grafikten iki değer yazarak gösteriniz.**",
+     "beklenen": "3. yorum; B 1. haftada 25, 2. haftada 20'dir, azalmıştır.",
+     "puan": 4,
      "oy_no": "13.1.",
      "puanlama": {
-      "tam": "13.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3. yorum: B'nin satışı her hafta artmamıştır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («3. yorum») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "13.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "3. yorum; B 1. haftada 25, 2. haftada 20'dir, azalmıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yorumun numarasını yazıp değer göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yorumun neden yanlış olduğunu grafikten değer yazarak açıklayınız.",
-     "beklenen": "B: 25 → 20 (azalış), 35 → 30 (azalış)",
+     "kok": "**Bu yorumu doğru olacak biçimde yeniden yazınız.**",
+     "beklenen": "Örnek: B'nin satışı yalnız 2. haftadan 3. haftaya artmıştır.",
      "puan": 3,
      "oy_no": "13.2.",
      "puanlama": {
       "tam": "13.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "B: 25 → 20 (azalış), 35 → 30 (azalış)",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («B») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: B'nin satışı yalnız 2. haftadan 3. haftaya artmıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"B'nin satışı bazen azaldı\" gibi haftası belirsiz bir cümle 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yanlış yorumu doğru hâle getirecek biçimde yeniden yazınız.",
-     "beklenen": "Örnek: B'nin satışı 2. ve 4. haftalarda azalmış, 3. haftada artmıştır.",
-     "puan": 4,
+     "kok": "**İki ürünün dört haftalık toplamlarını karşılaştırınız.**",
+     "beklenen": "A: 20 + 30 + 30 + 40 = 120; B: 25 + 20 + 35 + 30 = 110; A 10 fazladır.",
+     "puan": 3,
      "oy_no": "13.3.",
      "puanlama": {
-      "tam": "13.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: B'nin satışı 2. ve 4. haftalarda azalmış, 3. haftada artmıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («B'nin satışı 2. ve 4. haftalarda azalmış, 3. haftada artmıştır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "13.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "A: 20 + 30 + 30 + 40 = 120; B: 25 + 20 + 35 + 30 = 110; A 10 fazladır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamlardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 3. yorum: B'nin satışı her hafta artmamıştır.; b) B: 25 → 20 (azalış), 35 → 30 (azalış); c) Örnek: B'nin satışı 2. ve 4. haftalarda azalmış, 3. haftada artmıştır.",
+   "beklenen": "a) 3. yorum; B 1. haftada 25, 2. haftada 20'dir, azalmıştır.; b) Örnek: B'nin satışı yalnız 2. haftadan 3. haftaya artmıştır.; c) A: 20 + 30 + 30 + 40 = 120; B: 25 + 20 + 35 + 30 = 110; A 10 fazladır.",
    "ilke": "\"Her hafta\" gibi genellemeler bütün ardışık değerlerle sınanır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G37.png",
    "cizim": {
     "tur": "şema",
@@ -876,7 +898,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 13,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -886,55 +909,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki akıllı saat ekranında Defne ve Zeynep'in bir haftalık uyku süreleri (saat) gösterilmiştir. Uzmanlar düzenli uykunun önemli olduğunu, günden güne uyku süresinin az değişmesi gerektiğini söylüyor.",
+   "kok": "Defne ile Zeynep'in bir haftalık uyku süreleri akıllı saat ekranındadır. Uyku süresinin günden güne az değişmesi, düzenli uykunun göstergesidir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her iki kişinin haftalık toplam uyku süresini bulunuz.",
-     "beklenen": "Defne 57, Zeynep 56 saat",
-     "puan": 3,
+     "kok": "**İki kişinin en uzun ve en kısa uyku süreleri arasındaki farkı bulunuz.**",
+     "beklenen": "Defne 10 − 6 = 4 saat; Zeynep 9 − 7 = 2 saat",
+     "puan": 4,
      "oy_no": "14.1.",
      "puanlama": {
-      "tam": "14.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Defne 57, Zeynep 56 saat",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Defne 57, Zeynep 56 saat») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "14.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Defne 10 − 6 = 4 saat; Zeynep 9 − 7 = 2 saat",
+      "kismi": "KISMİ PUAN (2 PUAN): Farklardan yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her kişi için en uzun ve en kısa uyku arasındaki farkı yazınız.",
-     "beklenen": "Defne: 10 − 6 = 4 saat; Zeynep: 9 − 7 = 2 saat",
+     "kok": "**Kimin daha düzenli uyuduğunu gerekçesiyle belirleyiniz.**",
+     "beklenen": "Zeynep; en uzun ve en kısa süresi arasındaki fark daha azdır.",
      "puan": 3,
      "oy_no": "14.2.",
      "puanlama": {
       "tam": "14.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Defne: 10 − 6 = 4 saat; Zeynep: 9 − 7 = 2 saat",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Defne – 10 − 6 = 4 saat; Zeynep – 9 − 7 = 2 saat») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Zeynep; en uzun ve en kısa süresi arasındaki fark daha azdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Zeynep'i yazıp gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Uzmanların ölçütüne göre kim daha düzenli uyumaktadır? Seçiminizi gerekçelendiriniz.",
-     "beklenen": "Zeynep; uyku süreleri daha az değişmiştir (fark 2 saat).",
-     "puan": 4,
+     "kok": "**Defne'nin Zeynep'ten az uyuduğu günleri yazınız.**",
+     "beklenen": "Perşembe ve cuma",
+     "puan": 3,
      "oy_no": "14.3.",
      "puanlama": {
-      "tam": "14.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Zeynep; uyku süreleri daha az değişmiştir (fark 2 saat).",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Zeynep») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "14.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Perşembe ve cuma",
+      "kismi": "KISMİ PUAN (1 PUAN): Günlerden yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Defne 57, Zeynep 56 saat; b) Defne: 10 − 6 = 4 saat; Zeynep: 9 − 7 = 2 saat; c) Zeynep; uyku süreleri daha az değişmiştir (fark 2 saat).",
+   "beklenen": "a) Defne 10 − 6 = 4 saat; Zeynep 9 − 7 = 2 saat; b) Zeynep; en uzun ve en kısa süresi arasındaki fark daha azdır.; c) Perşembe ve cuma",
    "ilke": "Düzenlilik, değerlerin birbirinden ne kadar farklı olduğuna bakılarak değerlendirilir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G39.png",
    "cizim": {
     "tur": "şema",
@@ -943,292 +966,213 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 14,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 15,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG12",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "çay sıcaklığı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde öğretmen sınıfta Emre'ye bir gözlem etkinliğini anlatıyor. Etkinlikte kullanılan aşağıdaki tabloda üç bitkinin dört haftadaki boyları (cm) verilmiştir.",
+   "kok": "Bir termosa ve bir bardağa aynı sıcaklıkta çay konmuş, sıcaklıklar yarım saatte bir ölçülmüştür.",
+   "ilke": "Zamanla değişen veriler çizgi grafiğiyle gösterilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/015_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/015_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Dikey eksen 0'dan başlayıp 2'şer artarak bölünecektir. Eksen en az kaça kadar numaralandırılmalıdır? Gerekçesiyle yazınız.",
-     "beklenen": "18; tablodaki en büyük değer 18 (nane, 4. hafta) olduğu için.",
-     "puan": 3,
+     "kok": "**Verileri tek bir çizgi grafiğinde iki çizgiyle gösteriniz.**",
+     "beklenen": "Yatay eksen süre, dikey eksen sıcaklık; termos 90, 85, 81, 78; bardak 90, 60, 42, 32; gösterge",
+     "puan": 4,
      "oy_no": "15.1.",
      "puanlama": {
-      "tam": "15.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "18; tablodaki en büyük değer 18 (nane, 4. hafta) olduğu için.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («18») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "15.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yatay eksen süre, dikey eksen sıcaklık; termos 90, 85, 81, 78; bardak 90, 60, 42, 32; gösterge",
+      "kismi": "KISMİ PUAN (2 PUAN): Çizgilerden yalnız birini doğru çizen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Üç çizgili çizgi grafiğini aşağıdaki alana çiziniz.",
-     "beklenen": "Fesleğen 5, 9, 14, 16; nane 4, 7, 12, 18; maydanoz 6, 8, 11, 15 noktalarından geçen, lejantlı üç çizgi.",
-     "puan": 4,
+     "kok": "**Bardaktaki çayın en hızlı soğuduğu yarım saati bulunuz.**",
+     "beklenen": "İlk yarım saat; 90 − 60 = 30 °C",
+     "puan": 3,
      "oy_no": "15.2.",
      "puanlama": {
-      "tam": "15.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Fesleğen 5, 9, 14, 16; nane 4, 7, 12, 18; maydanoz 6, 8, 11, 15 noktalarından geçen, lejantlı üç çizgi.",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 3 öğeden bir kısmını doğru yazan cevaba 2 puan verilir (beklenen öğeler «Fesleğen 5, 9, 14, 16; nane 4, 7, 12, 18; maydanoz 6, 8, 11, 15 noktalarından geçen, lejantlı üç çizgi»).",
+      "tam": "15.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "İlk yarım saat; 90 − 60 = 30 °C",
+      "kismi": "KISMİ PUAN (1 PUAN): Aralığı yazıp düşüşü hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Fesleğen ve nane çizgilerinin kesiştiği aralığı belirtiniz.",
-     "beklenen": "Fesleğen–nane: 3. ile 4. hafta arası (14 > 12, 16 < 18).",
+     "kok": "**İki çizginin zamanla neden birbirinden uzaklaştığını sayılarla açıklayınız.**",
+     "beklenen": "Bardak daha hızlı soğur; aradaki fark 0, 25, 39, 46 °C olur.",
      "puan": 3,
      "oy_no": "15.3.",
      "puanlama": {
       "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Fesleğen–nane: 3. ile 4. hafta arası (14 > 12, 16 < 18).",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "Bardak daha hızlı soğur; aradaki fark 0, 25, 39, 46 °C olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Bardak hızlı soğur\" yazıp farkları göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 18; tablodaki en büyük değer 18 (nane, 4. hafta) olduğu için.; b) Fesleğen 5, 9, 14, 16; nane 4, 7, 12, 18; maydanoz 6, 8, 11, 15 noktalarından geçen, lejantlı üç çizgi.; c) Fesleğen–nane: 3. ile 4. hafta arası (14 > 12, 16 < 18).",
-   "ilke": "Tablodan çizgi grafiğine dönüşümde ölçek, en büyük değere göre seçilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G40.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G40",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Hafta",
-     "1",
-     "2",
-     "3",
-     "4"
-    ],
-    "satirlar": [
-     [
-      "Fesleğen",
-      "5",
-      "9",
-      "14",
-      "16"
-     ],
-     [
-      "Nane",
-      "4",
-      "7",
-      "12",
-      "18"
-     ],
-     [
-      "Maydanoz",
-      "6",
-      "8",
-      "11",
-      "15"
-     ]
-    ]
-   },
-   "eski_no": 15,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Yatay eksen süre, dikey eksen sıcaklık; termos 90, 85, 81, 78; bardak 90, 60, 42, 32; gösterge; b) İlk yarım saat; 90 − 60 = 30 °C; c) Bardak daha hızlı soğur; aradaki fark 0, 25, 39, 46 °C olur."
   },
   {
    "no": 16,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 17,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG10",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "belediye parkları",
    "kok_tipi": "olumlu",
-   "kok": "Görselde kütüphanede Defne ve Can bir anket sonucunu inceliyor. Tabloda üç sınıfın ekim ve kasım aylarında okuduğu kitap sayıları verilmiştir.\nDefne: \"Bu veriler için gruplu sütun grafiği uygundur.\"\nCan: \"Hayır, yalnız çizgi grafiği kullanılabilir.\"",
+   "kok": "Bir belediye, üç mahallenin 2025'teki park ve çocuk parkı sayılarını göstermek istiyor. Bir çalışan çizgi, öteki sütun grafiği öneriyor.",
+   "ilke": "Grafik türü, verinin yapısına göre seçilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencinin görüşü daha uygundur? Nedenini açıklayınız.",
-     "beklenen": "Defne'nin; üç sınıf iki ayda karşılaştırılıyor, gruplu sütun uygun. Çizgi grafiği de kullanılabilir; Can'ın \"yalnız\" demesi yanlıştır.",
+     "kok": "**Hangi grafik türünün uygun olduğunu gerekçesiyle belirleyiniz.**",
+     "beklenen": "Sütun grafiği; mahalleler ayrı kategorilerdir, veriler zamana bağlı değişmez.",
      "puan": 4,
      "oy_no": "16.1.",
      "puanlama": {
       "tam": "16.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Defne'nin; üç sınıf iki ayda karşılaştırılıyor, gruplu sütun uygun. Çizgi grafiği de kullanılabilir; Can'ın \"yalnız\" demesi yanlıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Defne'nin») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Sütun grafiği; mahalleler ayrı kategorilerdir, veriler zamana bağlı değişmez.",
+      "kismi": "KISMİ PUAN (2 PUAN): Sütun grafiğini seçip gerekçe yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kasım ayında en çok kitap okuyan sınıf hangisidir?",
-     "beklenen": "8-B (45)",
+     "kok": "**Çizgi grafiğinin uygun olması için verinin nasıl değiştirilebileceğini açıklayınız.**",
+     "beklenen": "Örnek: Bir mahalledeki park sayısı yıllara göre toplanırsa",
      "puan": 3,
      "oy_no": "16.2.",
      "puanlama": {
       "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8-B (45)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Örnek: Bir mahalledeki park sayısı yıllara göre toplanırsa",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Zamanla ilgili olmalı\" yazıp örnek vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Okunan kitap sayısı azalan sınıfı ve azalma miktarını yazınız.",
-     "beklenen": "8-C, 25 → 20, 5 kitap",
+     "kok": "**Uygun grafikte kaç renk ve kaç kategori olacağını yazınız.**",
+     "beklenen": "2 renk (park, çocuk parkı), 3 kategori (mahalleler)",
      "puan": 3,
      "oy_no": "16.3.",
      "puanlama": {
       "tam": "16.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8-C, 25 → 20, 5 kitap",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («8-C, 25 → 20, 5 kitap») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "2 renk (park, çocuk parkı), 3 kategori (mahalleler)",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayılardan yalnız birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Defne'nin; üç sınıf iki ayda karşılaştırılıyor, gruplu sütun uygun. Çizgi grafiği de kullanılabilir; Can'ın \"yalnız\" demesi yanlıştır.; b) 8-B (45); c) 8-C, 25 → 20, 5 kitap",
-   "ilke": "Kategori karşılaştırmasında gruplu sütun grafiği kullanılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G15.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G15",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Sınıf",
-     "Ekim",
-     "Kasım"
-    ],
-    "satirlar": [
-     [
-      "8-A",
-      "30",
-      "40"
-     ],
-     [
-      "8-B",
-      "35",
-      "45"
-     ],
-     [
-      "8-C",
-      "25",
-      "20"
-     ]
-    ]
-   },
-   "eski_no": 17,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Sütun grafiği; mahalleler ayrı kategorilerdir, veriler zamana bağlı değişmez.; b) Örnek: Bir mahalledeki park sayısı yıllara göre toplanırsa; c) 2 renk (park, çocuk parkı), 3 kategori (mahalleler)"
   },
   {
    "no": 17,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 18,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "güneş paneli",
    "kok_tipi": "olumlu",
-   "kok": "Görselde parkta Elif ile Ali bir gönüllü temizlik çalışmasını konuşuyor. Belediyenin hazırladığı bilgi kartı tabloda verilmiştir.",
+   "kok": "Bir evin güneş paneli raporunda panelin ürettiği ve evin tükettiği elektrik (kWh) verilmiştir. Üretimin tüketimi aşan bölümü şebekeye satılır, eksik kalan bölüm şebekeden alınır.",
+   "ilke": "Fark, aynı ayın iki değeri arasında alınır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/017_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/017_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Üç gün boyunca en çok çöp torbası toplayan grup hangisidir?",
-     "beklenen": "Mavi: 6 + 18 + 12 = 36 (Kırmızı 34, Yeşil 27)",
+     "kok": "**Şebekeye elektrik satılan ayları ve miktarlarını bulunuz.**",
+     "beklenen": "Haziran 300 − 220 = 80; temmuz 340 − 260 = 80 kWh",
      "puan": 4,
      "oy_no": "17.1.",
      "puanlama": {
       "tam": "17.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Mavi: 6 + 18 + 12 = 36 (Kırmızı 34, Yeşil 27)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Mavi – 6 + 18 + 12 = 36 (Kırmızı 34, Yeşil 27)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Haziran 300 − 220 = 80; temmuz 340 − 260 = 80 kWh",
+      "kismi": "KISMİ PUAN (2 PUAN): Aylardan yalnız birini miktarıyla bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi gün en çok çöp toplanmıştır?",
-     "beklenen": "Cumartesi: 18 + 10 + 14 = 42",
+     "kok": "**Dört ay boyunca şebekeden alınan toplam elektriği hesaplayınız.**",
+     "beklenen": "Mayıs 210 − 180 = 30; ağustos 310 − 260 = 50; toplam 80 kWh",
      "puan": 3,
      "oy_no": "17.2.",
      "puanlama": {
       "tam": "17.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Cumartesi: 18 + 10 + 14 = 42",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Cumartesi – 18 + 10 + 14 = 42») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Mayıs 210 − 180 = 30; ağustos 310 − 260 = 50; toplam 80 kWh",
+      "kismi": "KISMİ PUAN (1 PUAN): Aylardan yalnız birinin eksiğini bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Belediye her 10 torba için bir fidan dikecektir. Kaç fidan dikilir?",
-     "beklenen": "Toplam 97 torba → 9 fidan",
+     "kok": "**Dört ayın sonunda evin şebekeye borçlu mu alacaklı mı olduğunu belirleyiniz.**",
+     "beklenen": "Satılan 160, alınan 80 kWh; 80 kWh alacaklıdır.",
      "puan": 3,
      "oy_no": "17.3.",
      "puanlama": {
       "tam": "17.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Toplam 97 torba → 9 fidan",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Toplam 97 torba → 9 fidan») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Satılan 160, alınan 80 kWh; 80 kWh alacaklıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Satılan ya da alınan toplamı doğru bulup karar vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Mavi: 6 + 18 + 12 = 36 (Kırmızı 34, Yeşil 27); b) Cumartesi: 18 + 10 + 14 = 42; c) Toplam 97 torba → 9 fidan",
-   "ilke": "Belge verisinden toplam ve karşılaştırma yapılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G29.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G29",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Grup",
-     "Cuma",
-     "Cumartesi",
-     "Pazar"
-    ],
-    "satirlar": [
-     [
-      "Mavi",
-      "6",
-      "18",
-      "12"
-     ],
-     [
-      "Kırmızı",
-      "8",
-      "10",
-      "16"
-     ],
-     [
-      "Yeşil",
-      "4",
-      "14",
-      "9"
-     ]
-    ]
-   },
-   "eski_no": 18,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Haziran 300 − 220 = 80; temmuz 340 − 260 = 80 kWh; b) Mayıs 210 − 180 = 30; ağustos 310 − 260 = 50; toplam 80 kWh; c) Satılan 160, alınan 80 kWh; 80 kWh alacaklıdır."
   },
   {
    "no": 18,
@@ -1238,55 +1182,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çizgi grafiği ekmek, süt ve yumurtanın 2022–2025 yıllarındaki fiyatlarını (TL) göstermektedir.",
+   "kok": "Ekmek, süt ve yumurtanın 2022–2025 fiyatları (TL) çizgi grafiğindedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her ürünün 2022–2025 fiyat artışını TL olarak yazınız.",
+     "kok": "**Her ürünün fiyatının kaç TL arttığını bulunuz.**",
      "beklenen": "Ekmek 10, süt 15, yumurta 15 TL",
      "puan": 3,
      "oy_no": "18.1.",
      "puanlama": {
       "tam": "18.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Ekmek 10, süt 15, yumurta 15 TL",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Ekmek 10, süt 15, yumurta 15 TL») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Artışlardan en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi ürün 2022 fiyatına göre en büyük oranda zamlanmıştır? Hesaplayarak gösteriniz.",
-     "beklenen": "Ekmek: 20 ÷ 10 = 2 kat (süt 1,75; yumurta 1,5)",
+     "kok": "**2022'deki fiyatına göre en çok zamlanan ürünü oranla belirleyiniz.**",
+     "beklenen": "Ekmek 20 ÷ 10 = 2 kat; süt 35 ÷ 20 = 1,75; yumurta 45 ÷ 30 = 1,5. En çok ekmek.",
      "puan": 4,
      "oy_no": "18.2.",
      "puanlama": {
       "tam": "18.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Ekmek: 20 ÷ 10 = 2 kat (süt 1,75; yumurta 1,5)",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Ekmek») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Ekmek 20 ÷ 10 = 2 kat; süt 35 ÷ 20 = 1,75; yumurta 45 ÷ 30 = 1,5. En çok ekmek.",
+      "kismi": "KISMİ PUAN (2 PUAN): Oranlardan ikisini doğru bulup karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bir aile 2025'te 2 ekmek, 1 süt ve 1 yumurta (10'lu) almıştır. Aynı alışveriş 2022'de kaç TL daha ucuz olurdu?",
-     "beklenen": "2025: 40 + 35 + 45 = 120; 2022: 20 + 20 + 30 = 70; fark 50 TL",
+     "kok": "**Üç üründen birer tane alan birinin 2025'te 2022'ye göre kaç TL fazla ödediğini hesaplayınız.**",
+     "beklenen": "2022: 60 TL, 2025: 100 TL; 40 TL fazla",
      "puan": 3,
      "oy_no": "18.3.",
      "puanlama": {
       "tam": "18.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2025: 40 + 35 + 45 = 120; 2022: 20 + 20 + 30 = 70; fark 50 TL",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2025 – 40 + 35 + 45 = 120; 2022 – 20 + 20 + 30 = 70; fark…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "2022: 60 TL, 2025: 100 TL; 40 TL fazla",
+      "kismi": "KISMİ PUAN (1 PUAN): Yıllardan yalnız birinin tutarını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ekmek 10, süt 15, yumurta 15 TL; b) Ekmek: 20 ÷ 10 = 2 kat (süt 1,75; yumurta 1,5); c) 2025: 40 + 35 + 45 = 120; 2022: 20 + 20 + 30 = 70; fark 50 TL",
+   "beklenen": "a) Ekmek 10, süt 15, yumurta 15 TL; b) Ekmek 20 ÷ 10 = 2 kat; süt 35 ÷ 20 = 1,75; yumurta 45 ÷ 30 = 1,5. En çok ekmek.; c) 2022: 60 TL, 2025: 100 TL; 40 TL fazla",
    "ilke": "Artış miktarı ve oranı farklı kavramlardır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G31.png",
    "cizim": {
     "tur": "şema",
@@ -1295,1206 +1239,1183 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 19,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 19,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 16,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "nota oyunu",
    "kok_tipi": "olumlu",
-   "kok": "Görselde öğretmen sınıfta Emre'ye bir etkinlik anlatıyor. Etkinlikte bir çizgi grafiğindeki her haftalık değişim bir harfle kodlanacaktır: artış A, azalış Z, değişmeme D. Tabloda iki dükkânın dört haftalık satışları verilmiştir.",
+   "kok": "Bir oyun, iki çizgili grafiği notaya çeviriyor: her noktada üstteki çizgi Zil ise \"tin\", Davul ise \"dum\", eşitse \"es\" yazılıyor.",
+   "ilke": "Her noktada iki değer karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/019_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/019_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "1. dükkânın kodunu yazınız.",
-     "beklenen": "A – Z – A (40 → 55 → 50 → 70)",
-     "puan": 3,
+     "kok": "**Grafiğin altı noktasına karşılık gelen nota dizisini yazınız.**",
+     "beklenen": "dum – es – tin – tin – es – dum",
+     "puan": 4,
      "oy_no": "19.1.",
      "puanlama": {
-      "tam": "19.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A – Z – A (40 → 55 → 50 → 70)",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «A – Z – A (40 → 55 → 50 → 70)»).",
+      "tam": "19.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "dum – es – tin – tin – es – dum",
+      "kismi": "KISMİ PUAN (2 PUAN): Altı notadan en az dördünü doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "2. dükkânın kodunu yazınız.",
-     "beklenen": "D – A – Z (30 → 30 → 45 → 35)",
+     "kok": "**4. noktada \"dum\" çıkması için Davul'un değerinin en az kaç olması gerektiğini bulunuz. (Değerler tam sayıdır.)**",
+     "beklenen": "Zil 7'dir; Davul en az 8 olmalıdır.",
      "puan": 3,
      "oy_no": "19.2.",
      "puanlama": {
       "tam": "19.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "D – A – Z (30 → 30 → 45 → 35)",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «D – A – Z (30 → 30 → 45 → 35)»).",
+      "tam_cevap": "Zil 7'dir; Davul en az 8 olmalıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Davul'un 7'yi geçmesi gerektiğini yazıp en küçük tam sayıyı bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki dükkânın satışları arasındaki fark en çok hangi haftadadır? Farkları yazarak gösteriniz.",
-     "beklenen": "Farklar 10, 25, 5, 35 → 4. hafta (35)",
-     "puan": 4,
+     "kok": "**Zil'in bütün değerleri 2 artırılırsa dizide hangi notaların değişeceğini açıklayınız.**",
+     "beklenen": "Zil 5, 6, 8, 9, 5, 5 olur: 1. nokta hâlâ dum (5 < 6), 2. ve 5. nokta tin olur, 6. nokta es olur (5 = 5).",
+     "puan": 3,
      "oy_no": "19.3.",
      "puanlama": {
-      "tam": "19.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Farklar 10, 25, 5, 35 → 4. hafta (35)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Farklar 10, 25, 5, 35 → 4. hafta (35)») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam": "19.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Zil 5, 6, 8, 9, 5, 5 olur: 1. nokta hâlâ dum (5 < 6), 2. ve 5. nokta tin olur, 6. nokta es olur (5 = 5).",
+      "kismi": "KISMİ PUAN (1 PUAN): Değişen notalardan yalnız birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A – Z – A (40 → 55 → 50 → 70); b) D – A – Z (30 → 30 → 45 → 35); c) Farklar 10, 25, 5, 35 → 4. hafta (35)",
-   "ilke": "Çizginin yönü ardışık değerlerin karşılaştırılmasıyla belirlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G40.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G40",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Hafta",
-     "1",
-     "2",
-     "3",
-     "4"
-    ],
-    "satirlar": [
-     [
-      "1. dükkân",
-      "40",
-      "55",
-      "50",
-      "70"
-     ],
-     [
-      "2. dükkân",
-      "30",
-      "30",
-      "45",
-      "35"
-     ]
-    ]
-   },
-   "eski_no": 16,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) dum – es – tin – tin – es – dum; b) Zil 7'dir; Davul en az 8 olmalıdır.; c) Zil 5, 6, 8, 9, 5, 5 olur: 1. nokta hâlâ dum (5 < 6), 2. ve 5. nokta tin olur, 6. nokta es olur (5 = 5)."
   },
   {
    "no": 20,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 20,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG17",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "otopark",
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci aşağıdaki tabloyu gruplu sütun grafiğine aktarmak için şu adımları izleyecektir:\nI. Yatay eksene günleri yazar.\nII. Dikey eksen ölçeğini en büyük değere göre seçer.\nIII. Her gün için iki sütunu yan yana, farklı renkte çizer.\nIV. Renklerin hangi ürüne ait olduğunu lejantta belirtir.",
+   "kok": "Tablodaki veriler iki renkli bir sütun grafiğine aktarılacaktır.",
+   "ilke": "Ölçek seçimi en büyük değere bakılarak yapılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/020_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/020_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "II. adım için uygun bir ölçek öneriniz.",
-     "beklenen": "Örnek: 0'dan başlayıp 10'ar artan, 70'e kadar (en büyük değer 70).",
-     "puan": 3,
+     "kok": "**Dikey eksen için uygun bir ölçek seçip nedenini yazınız.**",
+     "beklenen": "Örnek: 0'dan 120'ye 20'şer; en büyük değer 115'i içerir, 6 çizgi yeter.",
+     "puan": 4,
      "oy_no": "20.1.",
      "puanlama": {
-      "tam": "20.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 0'dan başlayıp 10'ar artan, 70'e kadar (en büyük değer 70).",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («0'dan başlayıp 10'ar artan, 70'e kadar (en büyük değer 70)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "20.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: 0'dan 120'ye 20'şer; en büyük değer 115'i içerir, 6 çizgi yeter.",
+      "kismi": "KISMİ PUAN (2 PUAN): Ölçeği yazıp en büyük değerle ilişkilendirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "III. adıma göre çarşamba günü çizilecek iki sütunun boylarını yazınız.",
-     "beklenen": "Çay 60, kahve 45",
+     "kok": "**Grafiği tamamlamak için gereken öteki adımları sırayla yazınız.**",
+     "beklenen": "Eksenleri çizip adlandırma, her semt için iki sütunu yan yana çizme, göstergeyi ekleme, başlık yazma",
      "puan": 3,
      "oy_no": "20.2.",
      "puanlama": {
       "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çay 60, kahve 45",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «Çay 60, kahve 45»).",
+      "tam_cevap": "Eksenleri çizip adlandırma, her semt için iki sütunu yan yana çizme, göstergeyi ekleme, başlık yazma",
+      "kismi": "KISMİ PUAN (1 PUAN): Adımlardan en az ikisini doğru sırada yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Grafiği aşağıdaki alana çiziniz.",
-     "beklenen": "Üç günde iki renkli sütunlar: çay 50, 70, 60; kahve 40, 40, 45; lejantlı.",
-     "puan": 4,
+     "kok": "**Bitmiş grafikte iki sütunun boyları arasındaki farkın en büyük olacağı semti bulunuz.**",
+     "beklenen": "Liman: 115 − 45 = 70 (Kale 20, Bağlar 25)",
+     "puan": 3,
      "oy_no": "20.3.",
      "puanlama": {
-      "tam": "20.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Üç günde iki renkli sütunlar: çay 50, 70, 60; kahve 40, 40, 45; lejantlı.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "20.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Liman: 115 − 45 = 70 (Kale 20, Bağlar 25)",
+      "kismi": "KISMİ PUAN (1 PUAN): Semti doğru yazıp farkı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: 0'dan başlayıp 10'ar artan, 70'e kadar (en büyük değer 70).; b) Çay 60, kahve 45; c) Üç günde iki renkli sütunlar: çay 50, 70, 60; kahve 40, 40, 45; lejantlı.",
-   "ilke": "Gruplu sütun grafiği çizimi adım adım yapılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Gün",
-     "Pazartesi",
-     "Salı",
-     "Çarşamba"
-    ],
-    "satirlar": [
-     [
-      "Çay",
-      "50",
-      "70",
-      "60"
-     ],
-     [
-      "Kahve",
-      "40",
-      "40",
-      "45"
-     ]
-    ]
-   },
-   "eski_no": 20,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Örnek: 0'dan 120'ye 20'şer; en büyük değer 115'i içerir, 6 çizgi yeter.; b) Eksenleri çizip adlandırma, her semt için iki sütunu yan yana çizme, göstergeyi ekleme, başlık yazma; c) Liman: 115 − 45 = 70 (Kale 20, Bağlar 25)"
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
-   "zorluk": "kolay",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 21,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tablo/eşleştirmeyi düzelt",
+   "kurgu": "KG4",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "tatil beldesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir manav şöyle anlatıyor: \"Pazartesi 30 kg elma ve 20 kg armut sattım. Salı elmayı 10 kg artırdım, armudu 5 kg azalttım. Çarşamba ise iki meyveden de 35'er kg sattım.\"",
+   "kok": "Bir muhabir, grafiğin altına üç cümle yazmıştır: \"Otelin doluluğu her ay artmıştır. Pansiyon hiçbir ay oteli geçememiştir. Ağustosta ikisi arasındaki fark 20 puandır.\"",
+   "ilke": "Her cümle ilgili ayların değerleriyle sınanır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/021_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/021_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bu bilgileri aşağıdaki tabloya yazınız (Gün / Elma / Armut).",
-     "beklenen": "Pzt: 30, 20; Salı: 40, 15; Çar: 35, 35",
+     "kok": "**Yanlış cümleyi grafikteki değerlerle göstererek düzeltiniz.**",
+     "beklenen": "İkinci cümle; haziranda pansiyon 50, otel 45'tir. Doğrusu: Pansiyon yalnız haziranda oteli geçmiştir.",
      "puan": 4,
      "oy_no": "21.1.",
      "puanlama": {
       "tam": "21.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Pzt: 30, 20; Salı: 40, 15; Çar: 35, 35",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Pzt») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "İkinci cümle; haziranda pansiyon 50, otel 45'tir. Doğrusu: Pansiyon yalnız haziranda oteli geçmiştir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yanlış cümleyi bulup düzeltmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu veriler gruplu sütun grafiğine aktarılırsa en uzun sütun hangi gün ve hangi meyveye ait olur?",
-     "beklenen": "Salı, elma (40)",
+     "kok": "**Üçüncü cümlenin doğruluğunu işlemle gösteriniz.**",
+     "beklenen": "Ağustos: 90 − 70 = 20 puan",
      "puan": 3,
      "oy_no": "21.2.",
      "puanlama": {
       "tam": "21.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Salı, elma (40)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Salı, elma (40)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Ağustos: 90 − 70 = 20 puan",
+      "kismi": "KISMİ PUAN (1 PUAN): Ağustos değerlerinden yalnız birini doğru okuyan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki çizgili çizgi grafiğinde çizgiler hangi gün buluşur?",
-     "beklenen": "Çarşamba (35 = 35)",
+     "kok": "**Pansiyonun 40 odası varsa temmuzda kaç odasının dolu olduğunu hesaplayınız.**",
+     "beklenen": "40 odanın %60'ı: 24 oda",
      "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
       "tam": "21.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çarşamba (35 = 35)",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «Çarşamba (35 = 35)»).",
+      "tam_cevap": "40 odanın %60'ı: 24 oda",
+      "kismi": "KISMİ PUAN (1 PUAN): Yüzdeyi 60 okuyup oda sayısını bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Pzt: 30, 20; Salı: 40, 15; Çar: 35, 35; b) Salı, elma (40); c) Çarşamba (35 = 35)",
-   "ilke": "Sözel veri önce tabloya, sonra grafiğe aktarılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "eski_no": 21,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) İkinci cümle; haziranda pansiyon 50, otel 45'tir. Doğrusu: Pansiyon yalnız haziranda oteli geçmiştir.; b) Ağustos: 90 − 70 = 20 puan; c) 40 odanın %60'ı: 24 oda"
   },
   {
    "no": 22,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 22,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "orta",
-   "uyaran": "tablo",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "fuar",
    "kok_tipi": "olumlu",
-   "kok": "Bir öğretmen iki sınıfın dört aylık kitap okuma sayılarını gösteren çizgi grafiğinden aşağıdaki tabloyu hazırlamıştır. Grafikte 8/A çizgisi 20, 25, 35, 30; 8/B çizgisi 15, 30, 30, 40 noktalarından geçmektedir. Tabloda iki hücre yanlış yazılmıştır.",
+   "kok": "Bir fuar alanında iki kapıdan saat başı giren ziyaretçiler sayılmıştır. Güvenlik kuralına göre bir saatte iki kapıdan toplam en çok 500 kişi girebilir.",
+   "ilke": "Koşul iki kapının toplamı içindir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/022_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/022_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Yanlış yazılan iki hücreyi belirtip doğrusunu yazınız.",
-     "beklenen": "8/A mart: 35 olmalı (30 yazılmış); 8/B nisan: 40 olmalı (35 yazılmış)",
+     "kok": "**Kuralın aşıldığı saati ve kaç kişi aşıldığını bulunuz.**",
+     "beklenen": "12.00: 260 + 290 = 550; 50 kişi fazla",
      "puan": 4,
      "oy_no": "22.1.",
      "puanlama": {
       "tam": "22.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "8/A mart: 35 olmalı (30 yazılmış); 8/B nisan: 40 olmalı (35 yazılmış)",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «8/A mart – 35 olmalı (30 yazılmış); 8/B nisan – 40 olmalı (35 yazılmış)»).",
+      "tam_cevap": "12.00: 260 + 290 = 550; 50 kişi fazla",
+      "kismi": "KISMİ PUAN (2 PUAN): Saati bulup aşma miktarını yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Düzeltilmiş tabloya göre dört ayın toplamında hangi sınıf daha çok okumuştur?",
-     "beklenen": "8/A 110, 8/B 115 → 8/B",
+     "kok": "**A kapısından en çok ve en az giriş olan saatler arasındaki farkı hesaplayınız.**",
+     "beklenen": "280 − 120 = 160 kişi",
      "puan": 3,
      "oy_no": "22.2.",
      "puanlama": {
       "tam": "22.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8/A 110, 8/B 115 → 8/B",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8/A 110, 8/B 115 → 8/B») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "280 − 120 = 160 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden yalnız birini doğru okuyan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çizgilerin kesiştiği aralıkları yazınız.",
-     "beklenen": "Ocak–şubat arası (20 > 15, 25 < 30) ve mart–nisan arası (35 > 30, 30 < 40)",
+     "kok": "**13.00'te kural aşılmadan B kapısından en çok kaç kişi daha alınabileceğini bulunuz.**",
+     "beklenen": "280 + 170 = 450; 500 − 450 = 50 kişi",
      "puan": 3,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ocak–şubat arası (20 > 15, 25 < 30) ve mart–nisan arası (35 > 30, 30 < 40)",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "280 + 170 = 450; 500 − 450 = 50 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı 450 bulup kalan hakkı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 8/A mart: 35 olmalı (30 yazılmış); 8/B nisan: 40 olmalı (35 yazılmış); b) 8/A 110, 8/B 115 → 8/B; c) Ocak–şubat arası (20 > 15, 25 < 30) ve mart–nisan arası (35 > 30, 30 < 40)",
-   "ilke": "Grafik ile tablo karşılaştırılarak hatalı hücreler bulunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Ay",
-     "Ocak",
-     "Şubat",
-     "Mart",
-     "Nisan"
-    ],
-    "satirlar": [
-     [
-      "8/A",
-      "20",
-      "25",
-      "30",
-      "30"
-     ],
-     [
-      "8/B",
-      "15",
-      "30",
-      "30",
-      "35"
-     ]
-    ]
-   },
-   "eski_no": 22,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) 12.00: 260 + 290 = 550; 50 kişi fazla; b) 280 − 120 = 160 kişi; c) 280 + 170 = 450; 500 − 450 = 50 kişi"
   },
   {
    "no": 23,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 23,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "zor",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "balıkçı teknesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir fabrikanın üç makinesinin dört günlük üretimleri tabloda verilmiştir. Her gün en az üretim yapan makine o akşam bakıma alınmaktadır.",
+   "kok": "Bir balıkçı kooperatifinin üç teknesinin dört günlük avı (kasa) tablodadır. Her gün en az avlanan teknenin ağları o akşam onarılacaktır.",
+   "ilke": "Her gün için üç değer kendi içinde karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/023_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/023_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her gün bakıma alınan makineyi yazınız.",
-     "beklenen": "1. gün C, 2. gün A, 3. gün B, 4. gün C",
+     "kok": "**Dört akşamda hangi teknelerin ağlarının onarılacağını yazınız.**",
+     "beklenen": "1. gün Poyraz, 2. gün Yakamoz, 3. gün Poyraz, 4. gün Dalga",
      "puan": 4,
      "oy_no": "23.1.",
      "puanlama": {
       "tam": "23.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1. gün C, 2. gün A, 3. gün B, 4. gün C",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («1. gün C, 2. gün A, 3. gün B, 4. gün C») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "1. gün Poyraz, 2. gün Yakamoz, 3. gün Poyraz, 4. gün Dalga",
+      "kismi": "KISMİ PUAN (2 PUAN): Dört akşamdan en az ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Dört günde en çok üretim yapan makine hangisidir? Toplamları yazınız.",
-     "beklenen": "A: 210, B: 220, C: 200 → B",
+     "kok": "**En çok avlanan tekneyi toplamlarıyla belirleyiniz.**",
+     "beklenen": "Dalga 95, Poyraz 90, Yakamoz 100; Yakamoz",
      "puan": 3,
      "oy_no": "23.2.",
      "puanlama": {
       "tam": "23.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A: 210, B: 220, C: 200 → B",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («A – 210, B – 220, C – 200 → B») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Dalga 95, Poyraz 90, Yakamoz 100; Yakamoz",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamlardan en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dört gün içinde iki kez bakıma alınan makine hangisidir? Bu makinenin bakım günlerindeki üretimlerini yazınız.",
-     "beklenen": "C makinesi; 1. gün 45, 4. gün 45",
+     "kok": "**Tabloyu üç çizgili bir grafiğe çeviren birinin 3. günde en üstte göreceği tekneyi bulunuz.**",
+     "beklenen": "Yakamoz (35 kasa)",
      "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
       "tam": "23.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C makinesi; 1. gün 45, 4. gün 45",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («C makinesi») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Yakamoz (35 kasa)",
+      "kismi": "KISMİ PUAN (1 PUAN): 35 değerini yazıp tekneyi belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1. gün C, 2. gün A, 3. gün B, 4. gün C; b) A: 210, B: 220, C: 200 → B; c) C makinesi; 1. gün 45, 4. gün 45",
-   "ilke": "Tablodan koşullu en çok/en az seçimi yapılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Makine",
-     "1. gün",
-     "2. gün",
-     "3. gün",
-     "4. gün"
-    ],
-    "satirlar": [
-     [
-      "A",
-      "60",
-      "40",
-      "55",
-      "55"
-     ],
-     [
-      "B",
-      "55",
-      "60",
-      "45",
-      "60"
-     ],
-     [
-      "C",
-      "45",
-      "50",
-      "60",
-      "45"
-     ]
-    ]
-   },
-   "eski_no": 23,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) 1. gün Poyraz, 2. gün Yakamoz, 3. gün Poyraz, 4. gün Dalga; b) Dalga 95, Poyraz 90, Yakamoz 100; Yakamoz; c) Yakamoz (35 kasa)"
   },
   {
    "no": 24,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 24,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG9",
    "zorluk": "kolay",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "araştırma verisi",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıda üç veri durumu verilmiştir:\nI. Bir öğrencinin 1–6. sınıflardaki boy uzunlukları\nII. Bir okulun dört kulübündeki üye sayıları\nIII. Bir günde saat başı ölçülen hava sıcaklıkları",
+   "kok": "Üç araştırma verisi grafiğe dönüştürülecektir: I. Bir gölün altı yıldaki yüz ölçümü. II. Dört spor dalındaki kız ve erkek lisanslı sporcular. III. Bir okulun bir yıllık giderinin kalemlere dağılımı.",
+   "ilke": "Zamanla değişim çizgi, karşılaştırma sütun, bütünün parçaları daire grafiğiyle gösterilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Her durum için çizgi ya da sütun grafiğinden uygun olanı seçiniz.",
-     "beklenen": "I: çizgi, II: sütun, III: çizgi",
-     "puan": 6,
+     "kok": "**Her veri için en uygun grafik türünü seçiniz.**",
+     "beklenen": "I: çizgi, II: sütun, III: daire",
+     "puan": 4,
      "oy_no": "24.1.",
      "puanlama": {
-      "tam": "24.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "I: çizgi, II: sütun, III: çizgi",
-      "kismi": "KISMİ PUAN (3 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 3 puan verilir.",
+      "tam": "24.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "I: çizgi, II: sütun, III: daire",
+      "kismi": "KISMİ PUAN (2 PUAN): Üç veriden ikisi için doğru türü yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "II. durum için çizgi grafiğinin neden uygun olmadığını açıklayınız.",
-     "beklenen": "Kulüpler arasında bir sıra ya da zaman ilişkisi yoktur; noktaları birleştirmek anlamsız bir değişim gösterir.",
-     "puan": 4,
+     "kok": "**II. veri için neden iki ayrı renk gerektiğini açıklayınız.**",
+     "beklenen": "Her spor dalında kız ve erkek olmak üzere iki veri grubu vardır.",
+     "puan": 3,
      "oy_no": "24.2.",
      "puanlama": {
-      "tam": "24.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kulüpler arasında bir sıra ya da zaman ilişkisi yoktur; noktaları birleştirmek anlamsız bir değişim gösterir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Kulüpler arasında bir sıra ya da zaman ilişkisi yoktur») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "24.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Her spor dalında kız ve erkek olmak üzere iki veri grubu vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Karışmasın diye\" yazıp veri gruplarını belirtmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "**I. veriyle sorulabilecek, çizginin yönüne bakılarak cevaplanan bir soru yazınız.**",
+     "beklenen": "Örnek: Göl hangi yıllar arasında küçülmüştür?",
+     "puan": 3,
+     "oy_no": "24.3.",
+     "puanlama": {
+      "tam": "24.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: Göl hangi yıllar arasında küçülmüştür?",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız tek bir değeri okutan soru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) I: çizgi, II: sütun, III: çizgi; b) Kulüpler arasında bir sıra ya da zaman ilişkisi yoktur; noktaları birleştirmek anlamsız bir değişim gösterir.",
-   "ilke": "Zamana bağlı değişimde çizgi, kategori karşılaştırmasında sütun grafiği seçilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "eski_no": 24,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) I: çizgi, II: sütun, III: daire; b) Her spor dalında kız ve erkek olmak üzere iki veri grubu vardır.; c) Örnek: Göl hangi yıllar arasında küçülmüştür?"
   },
   {
    "no": 25,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 25,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "orta",
-   "uyaran": "tablo",
+   "kurgu": "KG8",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "çiçekçiler",
    "kok_tipi": "olumlu",
-   "kok": "Bir kantinin bir haftalık (beş günlük) tost ve simit satışları tabloda verilmiştir.",
+   "kok": "Boş bir sütun grafiğine iki çiçekçinin üç günlük satışları yazılacaktır. Koşullar: Gül Evi'nin toplamı 60, Lale Evi'nin toplamı 60 olacak; hiçbir gün iki satış eşit olmayacak.",
+   "ilke": "Toplamlar eşitse farklar birbirini dengeler.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bu veriler gruplu sütun grafiğiyle gösterildiğinde görülebilecek ÜÇ bilgi yazınız.",
-     "beklenen": "Örnek: Salı en çok tost satılmış; perşembe tost ve simit eşit; simit satışları her gün 30 ve üzeri.",
-     "puan": 6,
+     "kok": "**Koşullara uyan altı değer yazınız.**",
+     "beklenen": "Örnek: Gül Evi 10, 20, 30; Lale Evi 30, 10, 20",
+     "puan": 4,
      "oy_no": "25.1.",
      "puanlama": {
-      "tam": "25.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Örnek: Salı en çok tost satılmış; perşembe tost ve simit eşit; simit satışları her gün 30 ve üzeri.",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 3 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Salı en çok tost satılmış; perşembe tost ve simit eşit; simit satışları her gün 30 ve üzeri»).",
+      "tam": "25.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: Gül Evi 10, 20, 30; Lale Evi 30, 10, 20",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamları sağlayıp eşitlik koşulunu bir gün bozan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki ürünün toplam satış farkını bulunuz.",
-     "beklenen": "Tost 180, simit 175 → fark 5",
-     "puan": 4,
+     "kok": "**Yazdığınız değerlere göre her gün önde olan çiçekçiyi belirtiniz.**",
+     "beklenen": "Örnekte: 1. gün Lale, 2. ve 3. gün Gül",
+     "puan": 3,
      "oy_no": "25.2.",
      "puanlama": {
-      "tam": "25.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Tost 180, simit 175 → fark 5",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Tost 180, simit 175 → fark 5») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "25.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnekte: 1. gün Lale, 2. ve 3. gün Gül",
+      "kismi": "KISMİ PUAN (1 PUAN): Günlerden yalnız ikisini doğru yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "**Bir çiçekçinin üç gün birden önde olmasının neden mümkün olmadığını açıklayınız.**",
+     "beklenen": "Üç gün de fazla satan çiçekçinin toplamı da fazla olur; toplamlar ise eşittir.",
+     "puan": 3,
+     "oy_no": "25.3.",
+     "puanlama": {
+      "tam": "25.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Üç gün de fazla satan çiçekçinin toplamı da fazla olur; toplamlar ise eşittir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Toplamlar eşit\" yazıp gerekçeyi tamamlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: Salı en çok tost satılmış; perşembe tost ve simit eşit; simit satışları her gün 30 ve üzeri.; b) Tost 180, simit 175 → fark 5",
-   "ilke": "Grafikten çıkarılabilecek bilgiler değerlere dayanmalıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Gün",
-     "Pzt",
-     "Salı",
-     "Çar",
-     "Per",
-     "Cuma"
-    ],
-    "satirlar": [
-     [
-      "Tost",
-      "35",
-      "45",
-      "30",
-      "40",
-      "30"
-     ],
-     [
-      "Simit",
-      "30",
-      "35",
-      "40",
-      "40",
-      "30"
-     ]
-    ]
-   },
-   "eski_no": 25,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Örnek: Gül Evi 10, 20, 30; Lale Evi 30, 10, 20; b) Örnekte: 1. gün Lale, 2. ve 3. gün Gül; c) Üç gün de fazla satan çiçekçinin toplamı da fazla olur; toplamlar ise eşittir."
   },
   {
    "no": 26,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
-   "zorluk": "kolay",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 26,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "bisiklet turu",
    "kok_tipi": "olumlu",
-   "kok": "Ayşe, bir çizgi grafiğinden okuduğu değerleri aşağıdaki gibi yorumlamıştır: \"Grafikte A ürününün satışı 1. hafta 20, 2. hafta 30, 3. hafta 25'tir. Çizgi 2. haftadan sonra aşağı indiği için A ürünü 3. haftada hiç satılmamıştır.\"",
+   "kok": "Gökçe, bir bisiklet turundaki uzaklık grafiğine bakıp \"Baba ile kızı 2. saatte en hızlıydı, çünkü çizgiler en yüksek noktadaydı.\" yazıyor. Grafik eve uzaklığı göstermektedir.",
+   "ilke": "Hız, uzaklığın birim zamandaki değişimidir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/026_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/026_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ayşe'nin yorumu doğru mudur? Gerekçesiyle açıklayınız.",
-     "beklenen": "Hayır; çizginin aşağı inmesi satışın azaldığını gösterir, 3. haftada 25 ürün satılmıştır.",
-     "puan": 5,
+     "kok": "**Gökçe'nin karıştırdığı iki kavramı açıklayınız.**",
+     "beklenen": "Eve uzaklık ile hızı karıştırmıştır; yüksek nokta evden en uzak olunan anı gösterir.",
+     "puan": 4,
      "oy_no": "26.1.",
      "puanlama": {
-      "tam": "26.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Hayır; çizginin aşağı inmesi satışın azaldığını gösterir, 3. haftada 25 ürün satılmıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "26.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Eve uzaklık ile hızı karıştırmıştır; yüksek nokta evden en uzak olunan anı gösterir.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Hız değildir\" yazıp noktanın anlamını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "3. haftadaki değişimi doğru biçimde yazınız.",
-     "beklenen": "Satış 30'dan 25'e, 5 azalmıştır.",
-     "puan": 5,
+     "kok": "**Babanın en hızlı olduğu saat aralığını bulunuz.**",
+     "beklenen": "3.–4. saat; 25 km (30 → 5)",
+     "puan": 3,
      "oy_no": "26.2.",
      "puanlama": {
-      "tam": "26.2. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Satış 30'dan 25'e, 5 azalmıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Satış 30'dan 25'e, 5 azalmıştır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "26.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3.–4. saat; 25 km (30 → 5)",
+      "kismi": "KISMİ PUAN (1 PUAN): Aralıkların değişimlerini hesaplayıp en büyüğünü seçmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "**Kızın 2. ile 3. saat arasında ne yaptığını grafikten yorumlayınız.**",
+     "beklenen": "Uzaklığı değişmemiştir; mola vermiştir (30 km'de beklemiştir).",
+     "puan": 3,
+     "oy_no": "26.3.",
+     "puanlama": {
+      "tam": "26.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Uzaklığı değişmemiştir; mola vermiştir (30 km'de beklemiştir).",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişmedi\" yazıp yorum yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; çizginin aşağı inmesi satışın azaldığını gösterir, 3. haftada 25 ürün satılmıştır.; b) Satış 30'dan 25'e, 5 azalmıştır.",
-   "ilke": "Çizginin aşağı yönelmesi değerin azaldığını, sıfır olduğunu değil gösterir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "eski_no": 26,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Eve uzaklık ile hızı karıştırmıştır; yüksek nokta evden en uzak olunan anı gösterir.; b) 3.–4. saat; 25 km (30 → 5); c) Uzaklığı değişmemiştir; mola vermiştir (30 km'de beklemiştir)."
   },
   {
    "no": 27,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 27,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG6",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "panda",
    "kok_tipi": "olumlu",
-   "kok": "İki kitapçının dört aylık satışları bir çizgi grafiğinde gösterilmiştir: 1. kitapçı 120, 150, 140, 180; 2. kitapçı 160, 140, 170, 150.",
+   "kok": "Bir hayvanat bahçesinde iki pandanın yediği bambu miktarı (kg) beş gün için ölçülmüştür: Bao 12, 15, 9, 14, 10; Lin 10, 11, 13, 14, 8.",
+   "ilke": "Aynı günün değerleri çıkarılarak farklar bulunur.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Satışların en çok arttığı ayı ve kitapçıyı yazınız.",
-     "beklenen": "1. kitapçı, 3. aydan 4. aya (+40)",
+     "kok": "**İki panda arasındaki farkın en büyük olduğu günü ya da günleri bulunuz.**",
+     "beklenen": "Farklar 2, 4, 4, 0, 2 kg; 2. ve 3. gün",
      "puan": 4,
      "oy_no": "27.1.",
      "puanlama": {
       "tam": "27.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1. kitapçı, 3. aydan 4. aya (+40)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1. kitapçı, 3. aydan 4. aya (+40)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Farklar 2, 4, 4, 0, 2 kg; 2. ve 3. gün",
+      "kismi": "KISMİ PUAN (2 PUAN): Farkları doğru hesaplayıp günlerden yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki kitapçının satış farkının en büyük olduğu ay hangisidir?",
-     "beklenen": "Farklar: 1. ay 40, 2. ay 10, 3. ay 30, 4. ay 30 → 1. ay (40)",
+     "kok": "**Günlük ortalamaları karşılaştırınız.**",
+     "beklenen": "Bao 60 ÷ 5 = 12 kg; Lin 56 ÷ 5 = 11,2 kg; Bao 0,8 kg fazla yer.",
      "puan": 3,
      "oy_no": "27.2.",
      "puanlama": {
       "tam": "27.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Farklar: 1. ay 40, 2. ay 10, 3. ay 30, 4. ay 30 → 1. ay (40)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Farklar – 1. ay 40, 2. ay 10, 3. ay 30, 4. ay 30 → 1. ay…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Bao 60 ÷ 5 = 12 kg; Lin 56 ÷ 5 = 11,2 kg; Bao 0,8 kg fazla yer.",
+      "kismi": "KISMİ PUAN (1 PUAN): Ortalamalardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dört ayın toplamında hangi kitapçı kaç fazla satmıştır?",
-     "beklenen": "1. kitapçı 590, 2. kitapçı 620 → 2. kitapçı 30 fazla",
+     "kok": "**Bu veriler çizgi grafiğine aktarılırsa çizgilerin hangi günde ortak noktası olacağını yazınız.**",
+     "beklenen": "4. gün; ikisi de 14 kg",
      "puan": 3,
      "oy_no": "27.3.",
      "puanlama": {
       "tam": "27.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1. kitapçı 590, 2. kitapçı 620 → 2. kitapçı 30 fazla",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1. kitapçı 590, 2. kitapçı 620 → 2. kitapçı 30 fazla») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "4. gün; ikisi de 14 kg",
+      "kismi": "KISMİ PUAN (1 PUAN): 14 değerini yazıp günü belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1. kitapçı, 3. aydan 4. aya (+40); b) Farklar: 1. ay 40, 2. ay 10, 3. ay 30, 4. ay 30 → 1. ay (40); c) 1. kitapçı 590, 2. kitapçı 620 → 2. kitapçı 30 fazla",
-   "ilke": "Değişim, fark ve toplam ayrı hesaplanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "eski_no": 27,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Farklar 2, 4, 4, 0, 2 kg; 2. ve 3. gün; b) Bao 60 ÷ 5 = 12 kg; Lin 56 ÷ 5 = 11,2 kg; Bao 0,8 kg fazla yer.; c) 4. gün; ikisi de 14 kg"
   },
   {
    "no": 28,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 28,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
    "zorluk": "zor",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "okla kodlama",
    "kok_tipi": "olumlu",
-   "kok": "Bir sınıfta grafik okuma oyununda her öğrenciye bir kart verilmiştir. Kartta \"artış = ↑, azalış = ↓, değişmeme = →\" kuralı ve bir kod dizisi yazılıdır. Can'ın kartındaki kod: ↑ ↑ → ↓. Can'ın grafiği 5 noktalıdır ve ilk değer 10'dur.",
+   "kok": "Bir çizgi grafiği okla kodlanıyor: artış ↑, azalış ↓, değişmeme →. Mavi çizginin kodu ↑ ↑ → ↓, turuncu çizginin kodu ↓ → ↑ ↑'dir. İki çizgi de beş noktalıdır; ilk değerler mavide 10, turuncuda 30'dur.",
+   "ilke": "Kod yalnız yönü bildirir, değişim miktarını bildirmez.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın grafiğine uygun BİR değer dizisi yazınız.",
-     "beklenen": "Örnek: 10, 15, 20, 20, 12",
+     "kok": "**İki çizgi için kodlarına uyan birer değer dizisi yazınız.**",
+     "beklenen": "Örnek: Mavi 10, 15, 25, 25, 20; turuncu 30, 20, 20, 25, 35",
      "puan": 4,
      "oy_no": "28.1.",
      "puanlama": {
       "tam": "28.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: 10, 15, 20, 20, 12",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («10, 15, 20, 20, 12») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: Mavi 10, 15, 25, 25, 20; turuncu 30, 20, 20, 25, 35",
+      "kismi": "KISMİ PUAN (2 PUAN): Dizilerden yalnız birini koduna uygun yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kodda kaç kez artış vardır? Bu artışların toplamı en az kaç olabilir (değerler doğal sayıysa)?",
-     "beklenen": "2 artış; her biri en az 1 → en az 2",
+     "kok": "**Yazdığınız değerlere göre iki çizginin hangi noktalar arasında kesiştiğini bulunuz.**",
+     "beklenen": "Örnekte: 2. nokta 15 < 20, 3. nokta 25 > 20; 2 ile 3 arasında",
      "puan": 3,
      "oy_no": "28.2.",
      "puanlama": {
       "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2 artış; her biri en az 1 → en az 2",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 artış; her biri en az 1 → en az 2») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnekte: 2. nokta 15 < 20, 3. nokta 25 > 20; 2 ile 3 arasında",
+      "kismi": "KISMİ PUAN (1 PUAN): Noktalardaki değerleri karşılaştırıp aralığı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Can'ın grafiğinde en büyük değer hangi noktalarda olabilir? Açıklayınız.",
-     "beklenen": "3. ve 4. noktalar (ikisi eşit ve en yüksek), çünkü ↑ ↑ → ↓.",
+     "kok": "**Mavi çizginin son değerinin ilk değerinden küçük olup olamayacağını örnekle açıklayınız.**",
+     "beklenen": "Olabilir; son azalış yeterince büyükse: 10, 12, 14, 14, 5.",
      "puan": 3,
      "oy_no": "28.3.",
      "puanlama": {
       "tam": "28.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3. ve 4. noktalar (ikisi eşit ve en yüksek), çünkü ↑ ↑ → ↓.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («3. ve 4. noktalar (ikisi eşit ve en yüksek),») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Olabilir; son azalış yeterince büyükse: 10, 12, 14, 14, 5.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Olabilir\" yazıp örnek vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: 10, 15, 20, 20, 12; b) 2 artış; her biri en az 1 → en az 2; c) 3. ve 4. noktalar (ikisi eşit ve en yüksek), çünkü ↑ ↑ → ↓.",
-   "ilke": "Çizgi grafiğinin yönü ardışık değerlerin farkına göre belirlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "eski_no": 28,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Örnek: Mavi 10, 15, 25, 25, 20; turuncu 30, 20, 20, 25, 35; b) Örnekte: 2. nokta 15 < 20, 3. nokta 25 > 20; 2 ile 3 arasında; c) Olabilir; son azalış yeterince büyükse: 10, 12, 14, 14, 5."
   },
   {
    "no": 29,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 29,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG18",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "köy okulu",
    "kok_tipi": "olumlu",
-   "kok": "Bir okulun iki yıllık kulüp üye sayıları tabloda verilmiştir.\nAyşe: \"Toplam üye sayısı artmış ama her kulüp büyümemiş.\"\nKerem: \"Her kulübün üye sayısı artmış.\"",
+   "kok": "Bir köy okulunun üç yıllık öğrenci ve öğretmen sayıları tablodadır. Muhtar, \"Öğretmen başına düşen öğrenci azaldı.\"; müdür, \"Hayır, öğrenci sayımız arttı.\" diyor.",
+   "ilke": "İki veri grubunun oranı, tek tek değişimlerinden farklı bir bilgi verir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/029_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/029_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencinin yorumu tabloyla desteklenir? Gerekçesiyle açıklayınız.",
-     "beklenen": "Ayşe'nin; toplam 70'ten 78'e artmış ama Müzik 20'den 18'e azalmıştır.",
-     "puan": 5,
+     "kok": "**Her yıl öğretmen başına düşen öğrenci sayısını bulunuz.**",
+     "beklenen": "2023: 80 ÷ 4 = 20; 2024: 90 ÷ 5 = 18; 2025: 96 ÷ 6 = 16",
+     "puan": 4,
      "oy_no": "29.1.",
      "puanlama": {
-      "tam": "29.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Ayşe'nin; toplam 70'ten 78'e artmış ama Müzik 20'den 18'e azalmıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Ayşe'nin») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "29.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2023: 80 ÷ 4 = 20; 2024: 90 ÷ 5 = 18; 2025: 96 ÷ 6 = 16",
+      "kismi": "KISMİ PUAN (2 PUAN): Üç yıldan ikisini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu verileri en iyi gösteren grafik türünü seçip nedenini yazınız.",
-     "beklenen": "Gruplu sütun grafiği; dört kulübün iki yıldaki değerleri karşılaştırılıyor.",
-     "puan": 5,
+     "kok": "**Muhtarın sözünün doğru olup olmadığını belirleyiniz.**",
+     "beklenen": "Doğrudur; 20, 18, 16 biçiminde azalmıştır.",
+     "puan": 3,
      "oy_no": "29.2.",
      "puanlama": {
-      "tam": "29.2. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Gruplu sütun grafiği; dört kulübün iki yıldaki değerleri karşılaştırılıyor.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Gruplu sütun grafiği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "29.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Doğrudur; 20, 18, 16 biçiminde azalmıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Doğrudur\" yazıp sayıları göstermeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "**Müdürün sözünün muhtarınkiyle neden çelişmediğini açıklayınız.**",
+     "beklenen": "Öğrenci de artmıştır ama öğretmen daha büyük oranda arttığından oran düşmüştür.",
+     "puan": 3,
+     "oy_no": "29.3.",
+     "puanlama": {
+      "tam": "29.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Öğrenci de artmıştır ama öğretmen daha büyük oranda arttığından oran düşmüştür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Öğrencinin arttığını yazıp oranla ilişkilendirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ayşe'nin; toplam 70'ten 78'e artmış ama Müzik 20'den 18'e azalmıştır.; b) Gruplu sütun grafiği; dört kulübün iki yıldaki değerleri karşılaştırılıyor.",
-   "ilke": "Toplamdaki artış her kategoride artış anlamına gelmez.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Kulüp",
-     "2024",
-     "2025"
-    ],
-    "satirlar": [
-     [
-      "Satranç",
-      "15",
-      "20"
-     ],
-     [
-      "Müzik",
-      "20",
-      "18"
-     ],
-     [
-      "Spor",
-      "25",
-      "28"
-     ],
-     [
-      "Bilim",
-      "10",
-      "12"
-     ]
-    ]
-   },
-   "eski_no": 29,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) 2023: 80 ÷ 4 = 20; 2024: 90 ÷ 5 = 18; 2025: 96 ÷ 6 = 16; b) Doğrudur; 20, 18, 16 biçiminde azalmıştır.; c) Öğrenci de artmıştır ama öğretmen daha büyük oranda arttığından oran düşmüştür."
   },
   {
    "no": 30,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 30,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "su faturası",
    "kok_tipi": "olumlu",
-   "kok": "Bir elektrik dağıtım şirketinin faturasının arkasında, abonenin son dört aydaki tüketimi (kWh) sütun grafiğiyle gösterilmiştir: ocak 300, şubat 280, mart 220, nisan 180. Aynı grafikte bölge ortalaması kesikli çizgiyle 240 kWh olarak verilmiştir.",
+   "kok": "Bir evin su faturasının arkasındaki grafikte evin tüketimi ile mahalle ortalaması (m³) yer alır. İdare, dört ayın toplamında ortalamanın altında kalan evlere sonraki faturada %10 indirim yapmaktadır.",
+   "ilke": "Koşul tek tek aylar için değil, toplam içindir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/030_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/030_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Abonenin tüketimi hangi aylarda bölge ortalamasının üstündedir?",
-     "beklenen": "Ocak ve şubat",
+     "kok": "**Evin tüketiminin ortalamayı aştığı ayları yazınız.**",
+     "beklenen": "Ocak (15 > 12) ve şubat (14 > 13)",
      "puan": 3,
      "oy_no": "30.1.",
      "puanlama": {
       "tam": "30.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ocak ve şubat",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Ocak ve şubat») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Ocak (15 > 12) ve şubat (14 > 13)",
+      "kismi": "KISMİ PUAN (1 PUAN): Aylardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Dört ayda toplam kaç kWh tüketilmiştir?",
-     "beklenen": "980 kWh",
-     "puan": 3,
+     "kok": "**Evin indirim alıp almayacağını hesaplayınız.**",
+     "beklenen": "Ev 15 + 14 + 9 + 8 = 46; ortalama 12 + 13 + 12 + 11 = 48; indirim alır.",
+     "puan": 4,
      "oy_no": "30.2.",
      "puanlama": {
-      "tam": "30.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "980 kWh",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («980 kWh») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "30.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Ev 15 + 14 + 9 + 8 = 46; ortalama 12 + 13 + 12 + 11 = 48; indirim alır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamlardan yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "1 kWh 3 TL ise ocak ile nisan faturaları arasındaki fark kaç TL'dir?",
-     "beklenen": "(300 − 180) · 3 = 360 TL",
-     "puan": 4,
+     "kok": "**Sonraki fatura 450 TL gelecekse indirimli tutarı bulunuz.**",
+     "beklenen": "450 − 45 = 405 TL",
+     "puan": 3,
      "oy_no": "30.3.",
      "puanlama": {
-      "tam": "30.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "(300 − 180) · 3 = 360 TL",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («(300 − 180) · 3 = 360 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam": "30.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "450 − 45 = 405 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): İndirim tutarını 45 TL bulup çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ocak ve şubat; b) 980 kWh; c) (300 − 180) · 3 = 360 TL",
-   "ilke": "Belgedeki grafik ile referans çizgisi birlikte yorumlanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "eski_no": 30,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Ocak (15 > 12) ve şubat (14 > 13); b) Ev 15 + 14 + 9 + 8 = 46; ortalama 12 + 13 + 12 + 11 = 48; indirim alır.; c) 450 − 45 = 405 TL"
   },
   {
    "no": 31,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 31,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG8",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "kitap kulübü",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki sütun grafiği 5-A, 5-B ve 5-C sınıflarının dört haftada topladığı atık pil sayılarını göstermektedir. Okul, en düzenli toplayan sınıfa ödül verecektir. Düzenli toplama, haftalık sayıların birbirine yakın olması demektir.",
+   "kok": "Bir kitap kulübü, üç yazardan birini söyleşiye çağıracaktır. Yazarların iki kitabına üyelerin verdiği puanlar grafiktedir. Ölçüt 1: puanların toplamı. Ölçüt 2: iki puan arasındaki farkın azlığı.",
+   "ilke": "Ölçüt değişince aynı veriden farklı karar çıkabilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/031_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/031_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her sınıfın en çok ve en az topladığı hafta değerlerini yazınız.",
-     "beklenen": "5-A: 22 ve 10; 5-B: 20 ve 12; 5-C: 20 ve 8",
-     "puan": 4,
+     "kok": "**Ölçüt 1'e göre çağrılacak yazarı bulunuz.**",
+     "beklenen": "Selma 9 + 5 = 14, Kemal 7 + 8 = 15, Pelin 6 + 6 = 12; Kemal",
+     "puan": 3,
      "oy_no": "31.1.",
      "puanlama": {
-      "tam": "31.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "5-A: 22 ve 10; 5-B: 20 ve 12; 5-C: 20 ve 8",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («5-A») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "31.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Selma 9 + 5 = 14, Kemal 7 + 8 = 15, Pelin 6 + 6 = 12; Kemal",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamlardan en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ödül hangi sınıfa verilmelidir? Seçiminizi gerekçelendiriniz.",
-     "beklenen": "5-B; en büyük ile en küçük değer farkı 8 (5-A 12, 5-C 12) en küçüktür.",
-     "puan": 4,
+     "kok": "**Ölçüt 2'ye göre çağrılacak yazarı bulunuz.**",
+     "beklenen": "Farklar 4, 1, 0; Pelin",
+     "puan": 3,
      "oy_no": "31.2.",
      "puanlama": {
-      "tam": "31.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "5-B; en büyük ile en küçük değer farkı 8 (5-A 12, 5-C 12) en küçüktür.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («5-B») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "31.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Farklar 4, 1, 0; Pelin",
+      "kismi": "KISMİ PUAN (1 PUAN): Farklardan en az birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Toplamda en çok pil toplayan sınıf ödül alan sınıfla aynı mıdır?",
-     "beklenen": "Evet; 5-B 66 ile toplamda da en çoktur.",
-     "puan": 2,
+     "kok": "**İki ölçüt birlikte düşünülürse kimi seçeceğinizi değerlerle savununuz.**",
+     "beklenen": "Örnek: Kemal; toplamı en yüksek, farkı yalnız 1 puandır.",
+     "puan": 4,
      "oy_no": "31.3.",
      "puanlama": {
-      "tam": "31.3. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Evet; 5-B 66 ile toplamda da en çoktur.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Evet; 5-B 66 ile toplamda da en çoktur») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "31.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: Kemal; toplamı en yüksek, farkı yalnız 1 puandır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Seçimini yazıp yalnız bir ölçüte dayanan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 5-A: 22 ve 10; 5-B: 20 ve 12; 5-C: 20 ve 8; b) 5-B; en büyük ile en küçük değer farkı 8 (5-A 12, 5-C 12) en küçüktür.; c) Evet; 5-B 66 ile toplamda da en çoktur.",
-   "ilke": "Düzenlilik, değerlerin yayılımıyla değerlendirilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G02.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G02",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 31,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Selma 9 + 5 = 14, Kemal 7 + 8 = 15, Pelin 6 + 6 = 12; Kemal; b) Farklar 4, 1, 0; Pelin; c) Örnek: Kemal; toplamı en yüksek, farkı yalnız 1 puandır."
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 32,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG7",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "liman",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çizgi grafiği A, B ve C fidanlarının altı haftadaki boylarını göstermektedir. Elif grafikten aşağıdaki tabloyu yazmıştır ama bir sütunda hata yapmıştır.",
+   "kok": "Bir limandaki gelgit (su yüksekliği) ile geminin su altında kalan bölümü grafikte gösterilmiştir. Su yüksekliği, geminin su altı bölümünden küçükken gemi limana giremez.",
+   "ilke": "Yatay çizginin altında kalan noktalar koşulu bozar.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci iki çizginin birbirine göre konumunu grafikten okur.",
+   "gorsel": "gorseller/032_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/032_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in hata yaptığı haftayı belirtiniz.",
-     "beklenen": "4. hafta",
+     "kok": "**Geminin giremeyeceği saatleri grafikte işaretleyip yazınız.**",
+     "beklenen": "06.00 ve 12.00 ölçümleri (4 m ve 5 m < 6 m)",
      "puan": 4,
      "oy_no": "32.1.",
      "puanlama": {
       "tam": "32.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4. hafta",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "06.00 ve 12.00 ölçümleri (4 m ve 5 m < 6 m)",
+      "kismi": "KISMİ PUAN (2 PUAN): Saatlerden yalnız birini doğru işaretleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı değerleri doğrusuyla yazınız.",
-     "beklenen": "A 12, B 8 olmalı (Elif A 8, B 12 yazmış; değerleri yer değiştirmiş).",
+     "kok": "**Suyun geminin 3 m üstüne çıktığı ölçümü bulunuz.**",
+     "beklenen": "15.00; 9 − 6 = 3 m",
      "puan": 3,
      "oy_no": "32.2.",
      "puanlama": {
       "tam": "32.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A 12, B 8 olmalı (Elif A 8, B 12 yazmış; değerleri yer değiştirmiş).",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A 12, B 8 olmalı (Elif A 8, B 12 yazmış») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "15.00; 9 − 6 = 3 m",
+      "kismi": "KISMİ PUAN (1 PUAN): 9 m değerini bulup farkı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "6. haftada en uzun fidanı yazınız.",
-     "beklenen": "B (16 cm)",
+     "kok": "**Gemi çizgisinin neden yatay olduğunu açıklayınız.**",
+     "beklenen": "Geminin su altındaki bölümü gün boyunca değişmez, hep 6 m'dir.",
      "puan": 3,
      "oy_no": "32.3.",
      "puanlama": {
       "tam": "32.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "B (16 cm)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Geminin su altındaki bölümü gün boyunca değişmez, hep 6 m'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişmiyor\" yazıp neyin değişmediğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 4. hafta; b) A 12, B 8 olmalı (Elif A 8, B 12 yazmış; değerleri yer değiştirmiş).; c) B (16 cm)",
-   "ilke": "Grafikten tabloya aktarımda renkler (lejant) dikkatle eşleştirilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G16.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G16",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Hafta",
-     "3",
-     "4",
-     "5"
-    ],
-    "satirlar": [
-     [
-      "A",
-      "9",
-      "8",
-      "14"
-     ],
-     [
-      "B",
-      "7",
-      "12",
-      "12"
-     ],
-     [
-      "C",
-      "8",
-      "10",
-      "11"
-     ]
-    ]
-   },
-   "eski_no": 32,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) 06.00 ve 12.00 ölçümleri (4 m ve 5 m < 6 m); b) 15.00; 9 − 6 = 3 m; c) Geminin su altındaki bölümü gün boyunca değişmez, hep 6 m'dir."
   },
   {
    "no": 33,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 33,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "okul onarımı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çizgi grafiği A, B ve C kitapçılarında ocak–haziran aylarında satılan roman sayılarını göstermektedir.",
+   "kok": "Bir okulun üç katındaki kitaplık ve dolap sayıları grafiktedir. Onarım ekibi bir günde en çok 12 eşya onarabilir.",
+   "ilke": "Her katın iki sütunu toplanır ya da karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/033_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/033_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her ay en az satış yapan kitapçı hangisidir?",
-     "beklenen": "C",
-     "puan": 3,
+     "kok": "**Onarımı bir günde bitirilebilecek katları bulunuz.**",
+     "beklenen": "Zemin 4 + 7 = 11 ve 2. kat 3 + 9 = 12",
+     "puan": 4,
      "oy_no": "33.1.",
      "puanlama": {
-      "tam": "33.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "33.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Zemin 4 + 7 = 11 ve 2. kat 3 + 9 = 12",
+      "kismi": "KISMİ PUAN (2 PUAN): Katlardan yalnız birini bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "A kitapçısının satışının azaldığı ayı yazınız.",
-     "beklenen": "Mart (18 → 15)",
+     "kok": "**1. katın onarımının en az kaç gün süreceğini hesaplayınız.**",
+     "beklenen": "8 + 10 = 18; 18 ÷ 12 = 1,5 → 2 gün",
      "puan": 3,
      "oy_no": "33.2.",
      "puanlama": {
       "tam": "33.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Mart (18 → 15)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "8 + 10 = 18; 18 ÷ 12 = 1,5 → 2 gün",
+      "kismi": "KISMİ PUAN (1 PUAN): 18 eşyayı bulup gün sayısını yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Haziranda üç kitapçının toplam satışı kaçtır?",
-     "beklenen": "30 + 22 + 20 = 72",
-     "puan": 4,
+     "kok": "**Dolap sayısının kitaplığa göre en fazla olduğu katı, farkı yazarak belirtiniz.**",
+     "beklenen": "2. kat; 9 − 3 = 6",
+     "puan": 3,
      "oy_no": "33.3.",
      "puanlama": {
-      "tam": "33.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "30 + 22 + 20 = 72",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («30 + 22 + 20 = 72») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "33.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2. kat; 9 − 3 = 6",
+      "kismi": "KISMİ PUAN (1 PUAN): Katı yazıp farkı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) C; b) Mart (18 → 15); c) 30 + 22 + 20 = 72",
-   "ilke": "Çizgi grafiğinde konum karşılaştırması ve toplam.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G01.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G01",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 33,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Zemin 4 + 7 = 11 ve 2. kat 3 + 9 = 12; b) 8 + 10 = 18; 18 ÷ 12 = 1,5 → 2 gün; c) 2. kat; 9 − 3 = 6"
   },
   {
    "no": 34,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 34,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG7",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "mum",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çizgi grafiği bir yağmur ölçerde biriken su miktarının (mm) saatlere göre değişimini göstermektedir.",
+   "kok": "İki mumun boyu (cm) yanarken saat başı ölçülmüştür. Mumlar aynı hızla yanmayı sürdürecektir.",
+   "ilke": "Eşit aralıklarla aynı miktar azalan veri doğru biçimde iner.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci kesişme noktasını ve saatlik düşüşü grafikten okur.",
+   "gorsel": "gorseller/034_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/034_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Grafik üzerinde yağmurun en şiddetli yağdığı aralığı belirtiniz.",
-     "beklenen": "4. ile 5. saat arası (30 mm)",
-     "puan": 4,
+     "kok": "**İki mumun boyunun eşit olduğu anı grafikte işaretleyip değerini yazınız.**",
+     "beklenen": "2. saat; ikisi de 14 cm",
+     "puan": 3,
      "oy_no": "34.1.",
      "puanlama": {
-      "tam": "34.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4. ile 5. saat arası (30 mm)",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «4. ile 5. saat arası (30 mm)»).",
+      "tam": "34.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2. saat; ikisi de 14 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): Noktayı işaretleyip boyu yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her saatte biriken su miktarını bir tabloda gösteriniz.",
-     "beklenen": "15, 15, 5, 5, 30, 10",
+     "kok": "**Her mumun bir saatte kaç cm kısaldığını bulunuz.**",
+     "beklenen": "İnce mum 5 cm, kalın mum 2 cm",
      "puan": 3,
      "oy_no": "34.2.",
      "puanlama": {
       "tam": "34.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "15, 15, 5, 5, 30, 10",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («15, 15, 5, 5, 30, 10») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "İnce mum 5 cm, kalın mum 2 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): Mumlardan yalnız birinin hızını bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İlk 4 saatte saatte ortalama kaç mm su birikmiştir?",
-     "beklenen": "15 + 15 + 5 + 5 = 40; 40 ÷ 4 = 10 mm",
-     "puan": 3,
+     "kok": "**İnce mum 4 cm kaldığında kalın mumun boyunu hesaplayınız.**",
+     "beklenen": "24 − 4 = 20; 20 ÷ 5 = 4 saat; kalın mum 18 − 4 · 2 = 10 cm",
+     "puan": 4,
      "oy_no": "34.3.",
      "puanlama": {
-      "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "15 + 15 + 5 + 5 = 40; 40 ÷ 4 = 10 mm",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («15 + 15 + 5 + 5 = 40; 40 ÷ 4 = 10 mm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "34.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "24 − 4 = 20; 20 ÷ 5 = 4 saat; kalın mum 18 − 4 · 2 = 10 cm",
+      "kismi": "KISMİ PUAN (2 PUAN): Sürenin 4 saat olduğunu bulup kalın mumu hesaplamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 4. ile 5. saat arası (30 mm); b) 15, 15, 5, 5, 30, 10; c) 15 + 15 + 5 + 5 = 40; 40 ÷ 4 = 10 mm",
-   "ilke": "Birikimli grafikte saatlik değer, ardışık iki değerin farkıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G12.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G12",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 34,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) 2. saat; ikisi de 14 cm; b) İnce mum 5 cm, kalın mum 2 cm; c) 24 − 4 = 20; 20 ÷ 5 = 4 saat; kalın mum 18 − 4 · 2 = 10 cm"
   },
   {
    "no": 35,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
+   "surum": 3,
+   "eski_no": 35,
+   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "gece sıcaklığı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çizgi grafiği Erzurum ve Antalya'da bir günün beş saatinde ölçülen sıcaklıkları göstermektedir. Kerem: \"Saat 15.00'te Erzurum 1 °C, Antalya 16 °C; aradaki fark 17 °C'dir.\" demiştir.",
+   "kok": "Selim, iki kentin gece sıcaklıkları tablosuna bakıp \"Salı günü Kars −9 °C, Van −4 °C; aradaki fark 13 °C'dir.\" yazıyor.",
+   "ilke": "Negatif sayılarda fark, büyük değerden küçük değer çıkarılarak bulunur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/035_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/035_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kerem'in hesabı doğru mudur? Gerekçesiyle açıklayınız.",
-     "beklenen": "Hayır; 16 − 1 = 15 °C'dir.",
+     "kok": "**Selim'in hatasını bulup doğru farkı hesaplayınız.**",
+     "beklenen": "Sayıları toplamıştır; −4 − (−9) = 5 °C",
      "puan": 4,
      "oy_no": "35.1.",
      "puanlama": {
       "tam": "35.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; 16 − 1 = 15 °C'dir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Sayıları toplamıştır; −4 − (−9) = 5 °C",
+      "kismi": "KISMİ PUAN (2 PUAN): Farkı 5 bulup hatayı açıklamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Gün içinde iki şehir arasındaki farkın en büyük olduğu saatleri yazınız.",
-     "beklenen": "06.00, 09.00 ve 12.00 (16 °C)",
+     "kok": "**Farkın en büyük olduğu günü bulunuz.**",
+     "beklenen": "Çarşamba: 2 − (−6) = 8 °C (pazartesi 4, salı 5)",
      "puan": 3,
      "oy_no": "35.2.",
      "puanlama": {
       "tam": "35.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "06.00, 09.00 ve 12.00 (16 °C)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («06.00, 09.00 ve 12.00 (16 °C)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Çarşamba: 2 − (−6) = 8 °C (pazartesi 4, salı 5)",
+      "kismi": "KISMİ PUAN (1 PUAN): Farklardan ikisini doğru bulup karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Erzurum'da sıcaklığın 0 °C'nin üstüne çıktığı saati yazınız.",
-     "beklenen": "15.00",
+     "kok": "**Bu veriler çizgi grafiğine aktarılırken dikey eksenin neden 0'dan başlatılamayacağını açıklayınız.**",
+     "beklenen": "Değerlerin çoğu negatiftir; eksen en az −9'u içermelidir.",
      "puan": 3,
      "oy_no": "35.3.",
      "puanlama": {
       "tam": "35.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "15.00",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Değerlerin çoğu negatiftir; eksen en az −9'u içermelidir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Eksi sayılar var\" yazıp eksenin sınırını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; 16 − 1 = 15 °C'dir.; b) 06.00, 09.00 ve 12.00 (16 °C); c) 15.00",
-   "ilke": "Negatif ve pozitif sayılarla fark hesabı sayı doğrusunda yapılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.4.1.1/M8411_G28.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8411_G28",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 35,
-   "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak"
+   "beklenen": "a) Sayıları toplamıştır; −4 − (−9) = 5 °C; b) Çarşamba: 2 − (−6) = 8 °C (pazartesi 4, salı 5); c) Değerlerin çoğu negatiftir; eksen en az −9'u içermelidir."
   }
  ]
 }

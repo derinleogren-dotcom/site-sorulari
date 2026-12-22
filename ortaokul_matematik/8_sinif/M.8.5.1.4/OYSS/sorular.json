@@ -10,2356 +10,2383 @@
   {
    "no": 1,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 1,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "kurgu": "KG7",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "terzi düğmeleri",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki sayı doğrusunda A, B ve C noktaları sırasıyla 0, 1/2 ve 1 değerlerini göstermektedir.",
+   "kok": "Bir terzi, düğme kutusundan bakmadan bir düğme alacaktır. Kutudaki düğmeler tabloda verilmiştir. Olaylar 0'dan 1'e bir doğru üzerinde gösterilecektir.",
+   "ilke": "Uygun düğme yoksa 0, hepsi uygunsa 1'dir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/001_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/001_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hilesiz bir zar atıldığında 7 gelmesi olayının olasılığını gösteren noktayı işaretleyiniz.",
-     "beklenen": "A (0)",
+     "kok": "**0 noktasına konacak bir olay yazınız.**",
+     "beklenen": "Örnek: Yeşil düğme almak",
      "puan": 3,
      "oy_no": "1.1.",
      "puanlama": {
       "tam": "1.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A (0)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Örnek: Yeşil düğme almak",
+      "kismi": "KISMİ PUAN (1 PUAN): Olayın imkânsız olması gerektiğini yazıp örnek vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hilesiz bir para atıldığında yazı ya da tura gelmesi olayının olasılığını gösteren noktayı işaretleyiniz.",
-     "beklenen": "C (1)",
+     "kok": "**1 noktasına konacak bir olay yazınız.**",
+     "beklenen": "Örnek: Metal ya da ahşap düğme almak",
      "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
       "tam": "1.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C (1)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Örnek: Metal ya da ahşap düğme almak",
+      "kismi": "KISMİ PUAN (1 PUAN): Olayın kesin olması gerektiğini yazıp örnek vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Olasılığı A ile B arasında olan bir olay örneği yazınız.",
-     "beklenen": "Örnek: hilesiz zarda 6 gelmesi (1/6)",
+     "kok": "**\"Metal düğme almak\" olayının doğruda nereye konacağını açıklayınız.**",
+     "beklenen": "0 ile 1 arasına; metal düğme vardır ama düğmelerin hepsi metal değildir.",
      "puan": 4,
      "oy_no": "1.3.",
      "puanlama": {
       "tam": "1.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: hilesiz zarda 6 gelmesi (1/6)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («hilesiz zarda 6 gelmesi (1/6)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "0 ile 1 arasına; metal düğme vardır ama düğmelerin hepsi metal değildir.",
+      "kismi": "KISMİ PUAN (2 PUAN): 0 ile 1 arasında olduğunu gerekçesiz yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A (0); b) C (1); c) Örnek: hilesiz zarda 6 gelmesi (1/6)",
-   "ilke": "İmkânsız olay 0'da, kesin olay 1'dedir; diğer olaylar ikisinin arasındadır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G01.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G01",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 1,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Örnek: Yeşil düğme almak; b) Örnek: Metal ya da ahşap düğme almak; c) 0 ile 1 arasına; metal düğme vardır ama düğmelerin hepsi metal değildir."
   },
   {
    "no": 2,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 2,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG11",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "bilgi kartları",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki torbada aynı büyüklükte 7 kırmızı top vardır. Torbadan bakılmadan bir top çekilecektir.",
+   "kok": "Bir bilgi kartı oyununda 1'den 30'a kadar numaralı kartlardan biri çekilecektir. Oyuncular olaylar yazıp olasılığını söyleyecektir.",
+   "ilke": "Sınırdaki kart ayrıca denetlenir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bu torba için olasılığı 1 olan bir olay ve olasılığı 0 olan bir olay yazınız.",
-     "beklenen": "Kırmızı top çekme (1); mavi top çekme (0)",
-     "puan": 3,
+     "kok": "**Olasılığı 1 olan iki farklı olay yazınız.**",
+     "beklenen": "Örnek: 31'den küçük sayı çekmek; en çok iki basamaklı sayı çekmek",
+     "puan": 4,
      "oy_no": "2.1.",
      "puanlama": {
-      "tam": "2.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kırmızı top çekme (1); mavi top çekme (0)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kırmızı top çekme (1)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "2.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: 31'den küçük sayı çekmek; en çok iki basamaklı sayı çekmek",
+      "kismi": "KISMİ PUAN (2 PUAN): Bir uygun olay yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Torbaya yalnız mavi top eklenerek kırmızı top çekme olasılığının 1/2 olması isteniyor. Kaç mavi top eklenmelidir?",
-     "beklenen": "7",
+     "kok": "**Olasılığı 0 olan bir olay yazınız.**",
+     "beklenen": "Örnek: 7'nin katı ve 30'dan büyük sayı çekmek",
      "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "7",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («7») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: 7'nin katı ve 30'dan büyük sayı çekmek",
+      "kismi": "KISMİ PUAN (1 PUAN): Olayın imkânsız olduğunu söyleyip hangi sayı olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Torbaya kaç mavi top eklenirse eklensin kırmızı top çekme olasılığının neden 0 olamayacağını açıklayınız.",
-     "beklenen": "Torbada 7 kırmızı top kaldıkça uygun durum sayısı 0 olmaz; olasılık 0'dan büyük kalır.",
-     "puan": 4,
+     "kok": "**\"30'dan küçük sayı çekmek\" olayının neden kesin olmadığını açıklayınız.**",
+     "beklenen": "30 numaralı kart 30'dan küçük değildir; olay 30 kartın 29'unda gerçekleşir.",
+     "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
-      "tam": "2.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Torbada 7 kırmızı top kaldıkça uygun durum sayısı 0 olmaz; olasılık 0'dan büyük kalır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Torbada 7 kırmızı top kaldıkça uygun durum sayısı 0 olmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "2.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "30 numaralı kart 30'dan küçük değildir; olay 30 kartın 29'unda gerçekleşir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 30 numaralı kartı belirtmeden kesin olmadığını yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Kırmızı top çekme (1); mavi top çekme (0); b) 7; c) Torbada 7 kırmızı top kaldıkça uygun durum sayısı 0 olmaz; olasılık 0'dan büyük kalır.",
-   "ilke": "Uygun durum sayısı 0 değilse olay imkânsız değildir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G02.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G02",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 2,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Örnek: 31'den küçük sayı çekmek; en çok iki basamaklı sayı çekmek; b) Örnek: 7'nin katı ve 30'dan büyük sayı çekmek; c) 30 numaralı kart 30'dan küçük değildir; olay 30 kartın 29'unda gerçekleşir."
   },
   {
    "no": 3,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 3,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "kurgu": "KG4",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "haber sitesi havası",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir oyun zarı ile X ve Y olayları verilmiştir. X: zarın 7 gelmesi; Y: zarın 1, 2, 3, 4, 5 ya da 6 gelmesi. Zar hilesizdir.",
+   "kok": "Bir haber sitesi, hafta sonu için dört hava olayının olasılıklarını yayımlamıştır. Editör tabloda iki değerin olasılık olamayacağını fark etmiştir.",
+   "ilke": "Her olasılık 0 ile 1 (%0 ile %100) arasındadır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/003_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/003_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "X ve Y olaylarının uygun durum sayılarını ve olasılıklarını bir tabloda gösteriniz.",
-     "beklenen": "X: 0 durum, 0; Y: 6 durum, 1",
+     "kok": "**Olasılık olamayacak değerleri bulunuz.**",
+     "beklenen": "Sis −0,1 ve rüzgâr %140",
      "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
       "tam": "3.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "X: 0 durum, 0; Y: 6 durum, 1",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («X») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Sis −0,1 ve rüzgâr %140",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden birini bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tabloya olasılığı 0 ile 1 arasında olan bir Z olayı ekleyiniz.",
-     "beklenen": "Örnek: Z: çift sayı gelmesi, 3 durum, 1/2",
-     "puan": 3,
+     "kok": "**Her biri için neden olamayacağını açıklayınız.**",
+     "beklenen": "−0,1 0'dan küçüktür; %140 = 1,4 1'den büyüktür.",
+     "puan": 4,
      "oy_no": "3.2.",
      "puanlama": {
-      "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: Z: çift sayı gelmesi, 3 durum, 1/2",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Z – çift sayı gelmesi, 3 durum, 1/2») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "3.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "−0,1 0'dan küçüktür; %140 = 1,4 1'den büyüktür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Nedenlerden birini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "X, Y ve Z olaylarını imkânsız, olası ve kesin olarak sınıflandırınız.",
-     "beklenen": "X imkânsız, Z olası, Y kesin",
-     "puan": 4,
+     "kok": "**Rüzgâr değerinde virgül unutulduğu ortaya çıkmıştır: doğru değer %14,0'dır. Bu olayın gerçekleşmeme olasılığını yazınız.**",
+     "beklenen": "1 − 0,14 = 0,86",
+     "puan": 3,
      "oy_no": "3.3.",
      "puanlama": {
-      "tam": "3.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "X imkânsız, Z olası, Y kesin",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («X imkânsız, Z olası, Y kesin») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "3.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1 − 0,14 = 0,86",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 − p işlemini kurup sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) X: 0 durum, 0; Y: 6 durum, 1; b) Örnek: Z: çift sayı gelmesi, 3 durum, 1/2; c) X imkânsız, Z olası, Y kesin",
-   "ilke": "Olasılık 0 imkânsız, 1 kesin olaydır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G04.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G04",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 3,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Sis −0,1 ve rüzgâr %140; b) −0,1 0'dan küçüktür; %140 = 1,4 1'den büyüktür.; c) 1 − 0,14 = 0,86"
   },
   {
    "no": 4,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 4,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG1",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "otobüs seçimi",
    "kok_tipi": "olumlu",
-   "kok": "Görselde I–VI numaralı kartlarda şu sayılar yazılıdır: I. 3/2, II. 0, III. 1, IV. 0,7, V. −1/4, VI. 5/5.",
+   "kok": "Bir yolcu, üç otobüs firmasından birini seçecektir. Firmaların zamanında varma olasılıkları farklı gösterimlerle yazılmıştır.",
+   "ilke": "1'e en yakın olasılık en güvenilir seçimdir ama kesinlik göstermez.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/004_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/004_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bir olayın olasılığı olabilecek kartları seçiniz.",
-     "beklenen": "II, III, IV, VI",
+     "kok": "**Olasılıkları ondalık gösterimle yazınız.**",
+     "beklenen": "Yıldız 0,85; Çınar 0,8; Akın 0,88",
      "puan": 3,
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "II, III, IV, VI",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («II, III, IV, VI») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Yıldız 0,85; Çınar 0,8; Akın 0,88",
+      "kismi": "KISMİ PUAN (2 PUAN): İki değeri doğru çeviren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Seçmediğiniz kartların neden olasılık olamayacağını açıklayınız.",
-     "beklenen": "3/2 1'den büyük, −1/4 0'dan küçüktür; olasılık 0 ile 1 arasındadır.",
+     "kok": "**Geç kalmaktan kaçınan yolcuya önereceğiniz firmayı gerekçesiyle seçiniz.**",
+     "beklenen": "Akın; 0,88 ile 1'e en yakındır, geç kalma olasılığı 0,12 ile en küçüktür.",
      "puan": 4,
      "oy_no": "4.2.",
      "puanlama": {
       "tam": "4.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3/2 1'den büyük, −1/4 0'dan küçüktür; olasılık 0 ile 1 arasındadır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («3/2 1'den büyük, −1/4 0'dan küçüktür») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Akın; 0,88 ile 1'e en yakındır, geç kalma olasılığı 0,12 ile en küçüktür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Akın'ı seçip geç kalma olasılığına ya da karşılaştırmaya yer vermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Seçtiğiniz kartlardan kesin bir olayın olasılığını gösterenleri yazınız.",
-     "beklenen": "III ve VI (5/5 = 1)",
+     "kok": "**Yolcu, Akın ile giderse zamanında varmasının kesin olup olmadığını açıklayınız.**",
+     "beklenen": "Kesin değildir; 0,88 < 1",
      "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
       "tam": "4.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "III ve VI (5/5 = 1)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («III ve VI (5/5 = 1)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Kesin değildir; 0,88 < 1",
+      "kismi": "KISMİ PUAN (1 PUAN): Kesin olmadığını nedensiz yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) II, III, IV, VI; b) 3/2 1'den büyük, −1/4 0'dan küçüktür; olasılık 0 ile 1 arasındadır.; c) III ve VI (5/5 = 1)",
-   "ilke": "Olasılık 0 ve 1 dâhil bu iki sayı arasındadır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G05.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G05",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 4,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Yıldız 0,85; Çınar 0,8; Akın 0,88; b) Akın; 0,88 ile 1'e en yakındır, geç kalma olasılığı 0,12 ile en küçüktür.; c) Kesin değildir; 0,88 < 1"
   },
   {
    "no": 5,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 5,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "turkuaz çark",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki sayı doğrusunda K, L, M ve N noktaları dört olayın olasılığını göstermektedir. K 0'da, N 1'dedir; L 1/2'nin solunda, M 1/2'nin sağındadır.",
+   "kok": "Bir çark sekiz eş dilime ayrılmıştır; dilimler turkuaz ya da turuncu boyanacaktır.",
+   "ilke": "Dilim sayısı arttıkça olasılık 0'dan 1'e yükselir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "K ve N noktalarına uygun birer olay yazınız.",
-     "beklenen": "Örnek: K – zarda 0 gelmesi; N – haftanın 7 gün olması",
-     "puan": 3,
+     "kok": "**Turkuaz gelmesinin olası olduğu ama turuncu gelmesinden daha az olası kaldığı bir çark çiziniz.**",
+     "beklenen": "Örnek: 3 turkuaz, 5 turuncu dilim",
+     "puan": 4,
      "oy_no": "5.1.",
      "puanlama": {
-      "tam": "5.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: K – zarda 0 gelmesi; N – haftanın 7 gün olması",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («K – zarda 0 gelmesi») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "5.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: 3 turkuaz, 5 turuncu dilim",
+      "kismi": "KISMİ PUAN (2 PUAN): Turkuazı 4 dilim boyayıp eşitlik kuran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "L noktasındaki olaya uygun bir torba modeli çiziniz (örneğin 4 toplu).",
-     "beklenen": "Örnek: 1 kırmızı, 3 mavi top; kırmızı çekme 1/4",
-     "puan": 4,
+     "kok": "**Turuncu gelmesinin kesin olduğu çarkta kaç turkuaz dilim bulunacağını yazınız.**",
+     "beklenen": "0",
+     "puan": 2,
      "oy_no": "5.2.",
      "puanlama": {
-      "tam": "5.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: 1 kırmızı, 3 mavi top; kırmızı çekme 1/4",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "5.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "0",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "M noktasındaki olaya uygun bir torba modeli çiziniz.",
-     "beklenen": "Örnek: 3 kırmızı, 1 mavi top; kırmızı çekme 3/4",
-     "puan": 3,
+     "kok": "**Turkuaz dilim sayısı 0'dan 8'e çıkarken \"turkuaz gelmesi\" olayının türlerini sırasıyla açıklayınız.**",
+     "beklenen": "0 dilimde imkânsız, 1-7 dilimde olası, 8 dilimde kesindir.",
+     "puan": 4,
      "oy_no": "5.3.",
      "puanlama": {
-      "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 3 kırmızı, 1 mavi top; kırmızı çekme 3/4",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "5.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "0 dilimde imkânsız, 1-7 dilimde olası, 8 dilimde kesindir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Üç türden ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: K – zarda 0 gelmesi; N – haftanın 7 gün olması; b) Örnek: 1 kırmızı, 3 mavi top; kırmızı çekme 1/4; c) Örnek: 3 kırmızı, 1 mavi top; kırmızı çekme 3/4",
-   "ilke": "Olasılık değeri modelde uygun durum sayısının tüm durumlara oranıyla gösterilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G06.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G06",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 5,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Örnek: 3 turkuaz, 5 turuncu dilim; b) 0; c) 0 dilimde imkânsız, 1-7 dilimde olası, 8 dilimde kesindir."
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 6,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası",
+   "kurgu": "KG10",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "hedef atışı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki torbada aynı büyüklükte 1 kırmızı ve 9 mavi top vardır. Torbadan bakılmadan bir top çekilecektir.",
+   "kok": "Bir öğrenci, \"hedefi vurma olasılığı 0,7\" bilgisini şöyle yorumlamış ve bir sonuca varmıştır.",
+   "ilke": "Olasılık, az sayıda denemenin sonucunu kesin bildirmez.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/006_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/006_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kırmızı ve mavi top çekme olasılıklarını yazınız.",
-     "beklenen": "Kırmızı 1/10; mavi 9/10",
+     "kok": "**Yorumdaki yanlış satırı belirleyiniz.**",
+     "beklenen": "2. satır (3. satır da buna dayanır)",
      "puan": 3,
      "oy_no": "6.1.",
      "puanlama": {
       "tam": "6.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kırmızı 1/10; mavi 9/10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kırmızı 1/10; mavi 9/10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2. satır (3. satır da buna dayanır)",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız 3. satırı yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi olayın olasılığı 1'e, hangisinin 0'a daha yakındır?",
-     "beklenen": "Mavi 1'e, kırmızı 0'a yakındır.",
-     "puan": 3,
+     "kok": "**Yanlışlığın nedenini açıklayınız.**",
+     "beklenen": "Olasılık her on atışta tam yedi isabet olacağını söylemez; isabet daha çok ya da daha az olabilir.",
+     "puan": 4,
      "oy_no": "6.2.",
      "puanlama": {
-      "tam": "6.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Mavi 1'e, kırmızı 0'a yakındır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Mavi 1'e, kırmızı 0'a yakındır») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "6.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Olasılık her on atışta tam yedi isabet olacağını söylemez; isabet daha çok ya da daha az olabilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yanlış olduğunu yazıp nedeni eksik bırakan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Mavi top çekme olayını kesin olay yapmak için torbada hangi değişiklik yapılmalıdır?",
-     "beklenen": "Kırmızı top çıkarılmalıdır.",
-     "puan": 4,
+     "kok": "**0,7 bilgisinden kesin çıkarılabilecek bir sonuç yazınız.**",
+     "beklenen": "Örnek: Vurma, vuramamaktan daha olasıdır; vuramama olasılığı 0,3'tür.",
+     "puan": 3,
      "oy_no": "6.3.",
      "puanlama": {
-      "tam": "6.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kırmızı top çıkarılmalıdır.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "6.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: Vurma, vuramamaktan daha olasıdır; vuramama olasılığı 0,3'tür.",
+      "kismi": "KISMİ PUAN (1 PUAN): 0,7 > 0,5 karşılaştırmasını yazıp yorumlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Kırmızı 1/10; mavi 9/10; b) Mavi 1'e, kırmızı 0'a yakındır.; c) Kırmızı top çıkarılmalıdır.",
-   "ilke": "Uygun durum sayısı tüm durumlara yaklaştıkça olasılık 1'e yaklaşır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G07.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G07",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 6,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 2. satır (3. satır da buna dayanır); b) Olasılık her on atışta tam yedi isabet olacağını söylemez; isabet daha çok ya da daha az olabilir.; c) Örnek: Vurma, vuramamaktan daha olasıdır; vuramama olasılığı 0,3'tür."
   },
   {
    "no": 7,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 7,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K13 yorumu destekle",
+   "kurgu": "KG3",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "gökyüzü gözlemi",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki dikey olasılık ölçeğinde A, B ve C noktaları üç olayın olasılığını göstermektedir. Ölçekte 0, 1/4, 1/2, 3/4 ve 1 değerleri işaretlidir. Ayşe: \"A noktasındaki olay çok olasıdır ama kesin değildir.\" diyor.",
+   "kok": "Bir astronom, dört gece için gökyüzünün açık olma olasılığını bir grafiğe geçirmiş ve \"Gözlem yapamama olasılığımın en büyük olduğu gece perşembe.\" demiştir.",
+   "ilke": "Yapamama olasılığı 1 − p'dir; p küçüldükçe büyür.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/007_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/007_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "A, B ve C noktalarının hangi aralıklarda olduğunu yazınız.",
-     "beklenen": "A: 3/4 ile 1 arası; B: 1/2 ile 3/4 arası; C: 0 ile 1/4 arası",
-     "puan": 3,
+     "kok": "**Her gecenin gözlem yapamama olasılığını bulunuz.**",
+     "beklenen": "Salı 0,3; çarşamba 0,55; perşembe 0,8; cuma 0,1",
+     "puan": 4,
      "oy_no": "7.1.",
      "puanlama": {
-      "tam": "7.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A: 3/4 ile 1 arası; B: 1/2 ile 3/4 arası; C: 0 ile 1/4 arası",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («A – 3/4 ile 1 arası; B – 1/2 ile 3/4 arası; C – 0 ile 1/4…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "7.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Salı 0,3; çarşamba 0,55; perşembe 0,8; cuma 0,1",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki gece için doğru değer bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ayşe'nin yorumunu destekleyiniz.",
-     "beklenen": "A 1'e yakındır ama 1'de değildir; kesin olayın olasılığı tam olarak 1'dir.",
-     "puan": 4,
+     "kok": "**Astronomun yorumunu bu değerlerle destekleyiniz.**",
+     "beklenen": "0,8 en büyük değerdir; perşembe açık olma olasılığı 0,2 ile en küçüktür.",
+     "puan": 3,
      "oy_no": "7.2.",
      "puanlama": {
-      "tam": "7.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A 1'e yakındır ama 1'de değildir; kesin olayın olasılığı tam olarak 1'dir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («A 1'e yakındır ama 1'de değildir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "7.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "0,8 en büyük değerdir; perşembe açık olma olasılığı 0,2 ile en küçüktür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız 0,2'nin en küçük olduğunu yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "C noktasındaki olay için \"imkânsızdır\" denebilir mi? Açıklayınız.",
-     "beklenen": "Hayır; C 0'a yakın ama 0'da değildir.",
+     "kok": "**Gözlemin kesin yapılacağı bir gecenin olup olmadığını belirtiniz.**",
+     "beklenen": "Yoktur; hiçbir değer 1 değildir.",
      "puan": 3,
      "oy_no": "7.3.",
      "puanlama": {
       "tam": "7.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır; C 0'a yakın ama 0'da değildir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Yoktur; hiçbir değer 1 değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yoktur yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A: 3/4 ile 1 arası; B: 1/2 ile 3/4 arası; C: 0 ile 1/4 arası; b) A 1'e yakındır ama 1'de değildir; kesin olayın olasılığı tam olarak 1'dir.; c) Hayır; C 0'a yakın ama 0'da değildir.",
-   "ilke": "Kesin ve imkânsız olaylar yalnız 1 ve 0 değerleridir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G08.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G08",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 7,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Salı 0,3; çarşamba 0,55; perşembe 0,8; cuma 0,1; b) 0,8 en büyük değerdir; perşembe açık olma olasılığı 0,2 ile en küçüktür.; c) Yoktur; hiçbir değer 1 değildir."
   },
   {
    "no": 8,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 8,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG5",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "mor toplar",
    "kok_tipi": "olumlu",
-   "kok": "Görselde üzerinde 2, 3, 5, 7 ve 11 sayıları yazılı beş kart verilmiştir. Kartlar karıştırılıp biri çekilecektir. Defne: \"Kartlardaki sayıların hepsi asal olduğundan tek sayı çekme olasılığı da 1'dir.\" diyor.",
+   "kok": "Bir torbada 6 mor top vardır. Torbaya şu işlemler sırayla uygulanıyor: 1. adım: 4 sarı top eklenir. 2. adım: mor toplardan 3'ü çıkarılır. 3. adım: sarı topların hepsi çıkarılır. Her adımda \"mor çekme\" olayı incelenecektir.",
+   "ilke": "Torbanın bileşimi olayın türünü değiştirir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Defne'nin görüşü doğru mudur?",
-     "beklenen": "Hayır",
+     "kok": "**Başlangıçta ve 3. adımın sonunda olayın olasılığını yazınız.**",
+     "beklenen": "İkisinde de 1; torbada yalnız mor vardır.",
      "puan": 3,
      "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "İkisinde de 1; torbada yalnız mor vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Durumlardan birinin olasılığını doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tek sayı çekme olasılığını bularak yanıtınızı gerekçelendiriniz.",
-     "beklenen": "3, 5, 7, 11 → 4/5; 2 çift asal olduğu için olay kesin değildir.",
+     "kok": "**1. ve 2. adımların sonundaki olasılıkları bulup 1/2 ile karşılaştırınız.**",
+     "beklenen": "6/10 > 1/2; 3/7 < 1/2",
      "puan": 4,
      "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3, 5, 7, 11 → 4/5; 2 çift asal olduğu için olay kesin değildir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («3, 5, 7, 11 → 4/5») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "6/10 > 1/2; 3/7 < 1/2",
+      "kismi": "KISMİ PUAN (2 PUAN): Olasılıkları bulup karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kartlardan birini değiştirerek tek sayı çekme olayını kesin yapınız.",
-     "beklenen": "Örnek: 2 yerine 13 yazılır.",
+     "kok": "**\"Mor çekme\"yi imkânsız yapacak bir 4. adım öneriniz.**",
+     "beklenen": "Örnek: 3 mor top çıkarılıp yerlerine 3 sarı top konur.",
      "puan": 3,
      "oy_no": "8.3.",
      "puanlama": {
       "tam": "8.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 2 yerine 13 yazılır.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Örnek: 3 mor top çıkarılıp yerlerine 3 sarı top konur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Mor topların çıkarılacağını yazıp torbayı boş bırakan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; b) 3, 5, 7, 11 → 4/5; 2 çift asal olduğu için olay kesin değildir.; c) Örnek: 2 yerine 13 yazılır.",
-   "ilke": "Kesin olayda bütün durumlar olaya uygun olmalıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G10.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G10",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 8,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) İkisinde de 1; torbada yalnız mor vardır.; b) 6/10 > 1/2; 3/7 < 1/2; c) Örnek: 3 mor top çıkarılıp yerlerine 3 sarı top konur."
   },
   {
    "no": 9,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 9,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "takvim uygulaması",
    "kok_tipi": "olumlu",
-   "kok": "Görselde A ve B kavanozları verilmiştir. A kavanozunda 5 yeşil, B kavanozunda 1 yeşil ve 4 mavi top vardır. Can aşağıdaki tabloyu hazırlamıştır.",
+   "kok": "Bir takvim uygulaması, olayların olasılığına göre simge koyuyor: olasılık 0 ise ✕, 1 ise ✓, 0 ile 1/2 arasında ise ↓, 1/2 ile 1 arasında ise ↑, 1/2 ise =.",
+   "ilke": "Bir olay ile tersinin olasılıkları toplamı 1'dir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/009_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/009_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki hatalı satırları bulunuz.",
-     "beklenen": "2. satır (A'dan mavi: 1/5) ve 4. satır (B'den mavi: kesin/1)",
-     "puan": 3,
+     "kok": "**Tablodaki olayların simgelerini yazınız.**",
+     "beklenen": "↓, ✓, =, ✕",
+     "puan": 4,
      "oy_no": "9.1.",
      "puanlama": {
-      "tam": "9.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2. satır (A'dan mavi: 1/5) ve 4. satır (B'den mavi: kesin/1)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2. satır (A'dan mavi – 1/5) ve 4. satır (B'den mavi –…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "9.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "↓, ✓, =, ✕",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki simgeyi doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı satırları düzeltiniz.",
-     "beklenen": "A'dan mavi: 0 (imkânsız); B'den mavi: 4/5 (olası)",
-     "puan": 4,
+     "kok": "**↑ simgesi alacak bir olay yazınız.**",
+     "beklenen": "Örnek: Haftanın günlerinden hafta içi bir gün seçilmesi (5/7)",
+     "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
-      "tam": "9.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A'dan mavi: 0 (imkânsız); B'den mavi: 4/5 (olası)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («A'dan mavi – 0 (imkânsız); B'den mavi – 4/5 (olası)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "9.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: Haftanın günlerinden hafta içi bir gün seçilmesi (5/7)",
+      "kismi": "KISMİ PUAN (1 PUAN): 1/2'den büyük bir değer yazıp olay kurmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tablodaki olasılıklardan hangileri olay türüne göre \"kesin\" olarak yazılmalıdır?",
-     "beklenen": "A'dan yeşil çekme (1)",
+     "kok": "**Bir olayın simgesi ↑ ise tersinin simgesini gerekçesiyle belirtiniz.**",
+     "beklenen": "↓; p > 1/2 ise 1 − p < 1/2",
      "puan": 3,
      "oy_no": "9.3.",
      "puanlama": {
       "tam": "9.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A'dan yeşil çekme (1)",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "↓; p > 1/2 ise 1 − p < 1/2",
+      "kismi": "KISMİ PUAN (1 PUAN): ↓ yazıp gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2. satır (A'dan mavi: 1/5) ve 4. satır (B'den mavi: kesin/1); b) A'dan mavi: 0 (imkânsız); B'den mavi: 4/5 (olası); c) A'dan yeşil çekme (1)",
-   "ilke": "Kavanozda olmayan renk imkânsızdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G11.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G11",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Olay",
-     "Can'ın yazdığı olasılık"
-    ],
-    "satirlar": [
-     [
-      "A'dan yeşil çekme",
-      "1"
-     ],
-     [
-      "A'dan mavi çekme",
-      "1/5"
-     ],
-     [
-      "B'den yeşil çekme",
-      "1/5"
-     ],
-     [
-      "B'den mavi çekme",
-      "1"
-     ]
-    ]
-   },
-   "eski_no": 9,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) ↓, ✓, =, ✕; b) Örnek: Haftanın günlerinden hafta içi bir gün seçilmesi (5/7); c) ↓; p > 1/2 ise 1 − p < 1/2"
   },
   {
    "no": 10,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 10,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG8",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "kazı kazan",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda A–E olaylarının olasılıkları olarak yazılan değerler verilmiştir: A 2/5, B 0, C 6/5, D 1, E 0,35.",
+   "kok": "Bir market, kasada kazı kazan kartı dağıtmaktadır. Kartların arkasında ödül dağılımı yazılıdır.",
+   "ilke": "Payların toplamı %100 ise başka sonuç yoktur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/010_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/010_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki hatalı değeri bulunuz ve nedenini yazınız.",
-     "beklenen": "C: 6/5; 1'den büyük olduğundan olasılık olamaz.",
+     "kok": "**Kartla hiçbir şey kazanamama olasılığını bulunuz.**",
+     "beklenen": "Bütün kartlarda bir sonuç vardır; %0. Kahve %25, indirim %75, toplam %100.",
      "puan": 4,
      "oy_no": "10.1.",
      "puanlama": {
       "tam": "10.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "C: 6/5; 1'den büyük olduğundan olasılık olamaz.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («C») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Bütün kartlarda bir sonuç vardır; %0. Kahve %25, indirim %75, toplam %100.",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamın %100 olduğunu bulup sonucu yorumlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı değer yerine yazılabilecek bir olasılık değeri öneriniz.",
-     "beklenen": "Örnek: 5/6",
+     "kok": "**Araba kazanma olasılığını yazıp olayın türünü belirtiniz.**",
+     "beklenen": "0; imkânsız olay",
      "puan": 3,
      "oy_no": "10.2.",
      "puanlama": {
       "tam": "10.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 5/6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5/6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "0; imkânsız olay",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız türü ya da yalnız olasılığı yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tablodaki imkânsız ve kesin olayları yazınız.",
-     "beklenen": "B imkânsız, D kesin",
+     "kok": "**Marketin \"Her kart kazandırır!\" sloganının olasılık değerini açıklayınız.**",
+     "beklenen": "1'dir; her kartta kahve ya da indirim vardır.",
      "puan": 3,
      "oy_no": "10.3.",
      "puanlama": {
       "tam": "10.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "B imkânsız, D kesin",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («B imkânsız, D kesin») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "1'dir; her kartta kahve ya da indirim vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 yazıp açıklama yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) C: 6/5; 1'den büyük olduğundan olasılık olamaz.; b) Örnek: 5/6; c) B imkânsız, D kesin",
-   "ilke": "Olasılık değeri 0 ile 1 arasındadır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G13.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G13",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 10,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Bütün kartlarda bir sonuç vardır; %0. Kahve %25, indirim %75, toplam %100.; b) 0; imkânsız olay; c) 1'dir; her kartta kahve ya da indirim vardır."
   },
   {
    "no": 11,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 11,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok/en az",
+   "kurgu": "KG6",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "m'li olasılık",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki 0–1 sayı doğrusunda bir nokta \"?\" ile işaretlenmiştir. Doğrunun altında 1/10, 1/2, 9/10, 11/10 ve 0 değerlerinin yazılı olduğu kartlar vardır.",
+   "kok": "Bir olayın olasılığı (m − 4)/9 olarak verilmiştir; m bir doğal sayıdır.",
+   "ilke": "0 ≤ (m − 4)/9 ≤ 1 olmalıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "\"?\" noktasının gösterdiği değeri yazınız.",
-     "beklenen": "1/10",
-     "puan": 3,
+     "kok": "**m'nin alabileceği en küçük ve en büyük değerleri bulunuz.**",
+     "beklenen": "4 ve 13",
+     "puan": 4,
      "oy_no": "11.1.",
      "puanlama": {
-      "tam": "11.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1/10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1/10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "11.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "4 ve 13",
+      "kismi": "KISMİ PUAN (2 PUAN): Değerlerden birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olasılık olabilecek diğer kartların değerlerini sayı doğrusu üzerinde işaretleyiniz.",
-     "beklenen": "0 (sol uç), 1/2 (orta), 9/10 (1'e yakın)",
-     "puan": 4,
+     "kok": "**m = 4 ve m = 13 iken olayın türünü yazınız.**",
+     "beklenen": "m = 4: imkânsız; m = 13: kesin",
+     "puan": 3,
      "oy_no": "11.2.",
      "puanlama": {
-      "tam": "11.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "0 (sol uç), 1/2 (orta), 9/10 (1'e yakın)",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "11.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "m = 4: imkânsız; m = 13: kesin",
+      "kismi": "KISMİ PUAN (1 PUAN): Türlerden birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sayı doğrusunda gösterilemeyen kartı yazınız ve nedenini açıklayınız.",
-     "beklenen": "11/10; 1'den büyüktür, olasılık olamaz.",
+     "kok": "**m = 15 alınamamasının nedenini gösteriniz.**",
+     "beklenen": "11/9 > 1; olasılık 1'den büyük olamaz.",
      "puan": 3,
      "oy_no": "11.3.",
      "puanlama": {
       "tam": "11.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "11/10; 1'den büyüktür, olasılık olamaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («11/10») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "11/9 > 1; olasılık 1'den büyük olamaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): 11/9'u bulup 1 ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1/10; b) 0 (sol uç), 1/2 (orta), 9/10 (1'e yakın); c) 11/10; 1'den büyüktür, olasılık olamaz.",
-   "ilke": "0–1 doğrusu bütün olasılık değerlerini kapsar.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G14.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G14",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 11,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 4 ve 13; b) m = 4: imkânsız; m = 13: kesin; c) 11/9 > 1; olasılık 1'den büyük olamaz."
   },
   {
    "no": 12,
    "tur": "açık uçlu",
-   "oyss_kalip": "K16 adım listesi",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 12,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "kurgu": "KG9",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "yarışma finali",
    "kok_tipi": "olumlu",
-   "kok": "Görselde 1–6 numaralı olay kartları ile 0–1 sayı doğrusu verilmiştir. Olaylar: 1. Zar atınca 7 gelmesi, 2. Parayı atınca tura gelmesi, 3. Bir haftanın 7 gün olması, 4. Zar atınca 1 gelmesi, 5. Şubatın 30 gün çekmesi, 6. Zarda 6 ya da daha küçük sayı gelmesi. Zar ve para hilesizdir.",
+   "kok": "Bir yarışma jürisi, üç finalistin kazanma olasılıklarını doğruda göstermiştir. Finalde tam bir kişi kazanacaktır, berabere bitmeyecektir. Üçüncü finalist T'nin noktası henüz konmamıştır.",
+   "ilke": "Bütün finalistlerin olasılıkları toplamı 1'dir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/012_dogru.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/012_dogru.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her olayın olasılığını yazınız.",
-     "beklenen": "1: 0; 2: 1/2; 3: 1; 4: 1/6; 5: 0; 6: 1",
-     "puan": 4,
+     "kok": "**R ve S'nin olasılıklarını doğrudan okuyunuz.**",
+     "beklenen": "R = 0,2; S = 0,5",
+     "puan": 2,
      "oy_no": "12.1.",
      "puanlama": {
-      "tam": "12.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1: 0; 2: 1/2; 3: 1; 4: 1/6; 5: 0; 6: 1",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 – 0; 2 – 1/2; 3 – 1; 4 – 1/6; 5 – 0; 6 – 1») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "12.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "R = 0,2; S = 0,5",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her olayı sayı doğrusunda 0, 1/2 ya da 1 noktasına veya bu noktaların arasına yerleştiriniz ve her olay için nereye koyduğunuzu yazınız.",
-     "beklenen": "1 ve 5 → 0; 2 → 1/2; 3 ve 6 → 1; 4 → 0 ile 1/2 arasında, 0'a yakın",
-     "puan": 3,
+     "kok": "**T'nin olasılığını hesaplayıp doğruda yerini belirtiniz.**",
+     "beklenen": "1 − 0,2 − 0,5 = 0,3; 0,2 ile 0,5 arasında, 0,2'nin hemen sağında",
+     "puan": 5,
      "oy_no": "12.2.",
      "puanlama": {
-      "tam": "12.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1 ve 5 → 0; 2 → 1/2; 3 ve 6 → 1; 4 → 0 ile 1/2 arasında, 0'a yakın",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "12.2. TAM PUAN (5 PUAN)",
+      "tam_cevap": "1 − 0,2 − 0,5 = 0,3; 0,2 ile 0,5 arasında, 0,2'nin hemen sağında",
+      "kismi": "KISMİ PUAN (3 PUAN): 0,3'ü bulup yerini belirtmeyen cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sayı doğrusunda 1/2 ile 1 arasına yerleştirilebilecek yeni bir olay yazınız.",
-     "beklenen": "Örnek: zarda 2'den büyük sayı gelmesi (4/6)",
+     "kok": "**\"Finali R, S ya da T kazanır.\" cümlesinin noktasını gerekçesiyle yazınız.**",
+     "beklenen": "1; başka finalist olmadığından olay kesindir.",
      "puan": 3,
      "oy_no": "12.3.",
      "puanlama": {
       "tam": "12.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: zarda 2'den büyük sayı gelmesi (4/6)",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "1; başka finalist olmadığından olay kesindir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 yazıp gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1: 0; 2: 1/2; 3: 1; 4: 1/6; 5: 0; 6: 1; b) 1 ve 5 → 0; 2 → 1/2; 3 ve 6 → 1; 4 → 0 ile 1/2 arasında, 0'a yakın; c) Örnek: zarda 2'den büyük sayı gelmesi (4/6)",
-   "ilke": "Olaylar olasılık değerlerine göre 0–1 doğrusuna yerleştirilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G17.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G17",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 12,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) R = 0,2; S = 0,5; b) 1 − 0,2 − 0,5 = 0,3; 0,2 ile 0,5 arasında, 0,2'nin hemen sağında; c) 1; başka finalist olmadığından olay kesindir."
   },
   {
    "no": 13,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 13,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K2 öğrenci hatası",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "kurgu": "KG4",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "deprem çantası",
    "kok_tipi": "olumlu",
-   "kok": "Görselde soldan sağa Ali, Elif ve Emre'nin olasılıkla ilgili görüşleri verilmiştir.",
+   "kok": "Bir öğrenci şöyle düşünmüştür: \"Deprem çantasındaki pil ya çalışır ya çalışmaz. Çalışmama olasılığı 0,1 ise çalışma olasılığı 0'dır, çünkü pilin çalışmayabileceği biliniyor.\"",
+   "ilke": "Bir olayın olasılığı 1 ise tersi imkânsızdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencilerin görüşü yanlıştır?",
-     "beklenen": "Ali ve Emre",
-     "puan": 3,
+     "kok": "**Öğrencinin hatasını açıklayınız.**",
+     "beklenen": "Çalışmama olasılığının 0'dan büyük olması, çalışmayı imkânsız yapmaz.",
+     "puan": 4,
      "oy_no": "13.1.",
      "puanlama": {
-      "tam": "13.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ali ve Emre",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Ali ve Emre») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "13.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Çalışmama olasılığının 0'dan büyük olması, çalışmayı imkânsız yapmaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatanın yalnız sonucunu (0 olmamalı) yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ali'nin görüşündeki hatayı açıklayınız.",
-     "beklenen": "Olasılık 1'den büyük olamaz; 1,2 olasılık değeri değildir.",
+     "kok": "**Pilin çalışma olasılığını bulunuz.**",
+     "beklenen": "1 − 0,1 = 0,9",
      "puan": 3,
      "oy_no": "13.2.",
      "puanlama": {
       "tam": "13.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Olasılık 1'den büyük olamaz; 1,2 olasılık değeri değildir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Olasılık 1'den büyük olamaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "1 − 0,1 = 0,9",
+      "kismi": "KISMİ PUAN (1 PUAN): 1'den çıkarma gerektiğini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Emre'nin görüşünü düzeltiniz.",
-     "beklenen": "İmkânsız olayın olasılığı 0'dır.",
-     "puan": 4,
+     "kok": "**Pilin çalışmasının imkânsız olması için çalışmama olasılığının kaç olması gerektiğini yazınız.**",
+     "beklenen": "1; o zaman 1 − 1 = 0 olur.",
+     "puan": 3,
      "oy_no": "13.3.",
      "puanlama": {
-      "tam": "13.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "İmkânsız olayın olasılığı 0'dır.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "13.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1; o zaman 1 − 1 = 0 olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): 1 yazıp işlemi göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ali ve Emre; b) Olasılık 1'den büyük olamaz; 1,2 olasılık değeri değildir.; c) İmkânsız olayın olasılığı 0'dır.",
-   "ilke": "Olasılık negatif ya da 1'den büyük olamaz.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G18.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G18",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 13,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Çalışmama olasılığının 0'dan büyük olması, çalışmayı imkânsız yapmaz.; b) 1 − 0,1 = 0,9; c) 1; o zaman 1 − 1 = 0 olur."
   },
   {
    "no": 14,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 14,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K3 metinden tabloya",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "ödünç kitaplar",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki dikey olasılık ölçeğinde A en alttaki, B ortadaki, C en üstteki noktadır; noktaların yanındaki kutular boştur.",
+   "kok": "Bir kütüphaneci, ödünç alınan kitaplardan birini rastgele inceleyecektir. Bugün ödünç alınan 25 kitabın hepsi Türkçedir; bunların 10'u roman, 15'i öyküdür. Resimli kitap yoktur.",
+   "ilke": "Bütün kitaplar uygunsa 1, hiçbiri uygun değilse 0'dır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kutulara yazılması gereken değerleri ve olay türlerini bir tabloda gösteriniz.",
-     "beklenen": "A: 0, imkânsız; B: 1/2, eşit şanslı; C: 1, kesin",
-     "puan": 4,
+     "kok": "**Roman, Türkçe kitap ve resimli kitap çıkması olaylarını, olasılıklarını ve türlerini bir tabloda gösteriniz.**",
+     "beklenen": "Roman 10/25 = 0,4, olası; Türkçe 1, kesin; resimli 0, imkânsız",
+     "puan": 5,
      "oy_no": "14.1.",
      "puanlama": {
-      "tam": "14.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A: 0, imkânsız; B: 1/2, eşit şanslı; C: 1, kesin",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («A») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "14.1. TAM PUAN (5 PUAN)",
+      "tam_cevap": "Roman 10/25 = 0,4, olası; Türkçe 1, kesin; resimli 0, imkânsız",
+      "kismi": "KISMİ PUAN (3 PUAN): İki satırı doğru dolduran cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her noktaya uygun birer olay örneği yazınız.",
-     "beklenen": "Örnek: A zarda 0; B parada yazı; C haftanın 7 gün olması",
+     "kok": "**Öykü çıkması ile roman çıkmasının olasılıkları toplamını bulup yorumlayınız.**",
+     "beklenen": "0,6 + 0,4 = 1; kitap roman ya da öyküdür.",
      "puan": 3,
      "oy_no": "14.2.",
      "puanlama": {
       "tam": "14.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: A zarda 0; B parada yazı; C haftanın 7 gün olması",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A zarda 0») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "0,6 + 0,4 = 1; kitap roman ya da öyküdür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı bulup yorumlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ölçekte C'nin üstünde bir değer olabilir mi? Açıklayınız.",
-     "beklenen": "Hayır; olasılık 1'den büyük olamaz.",
-     "puan": 3,
+     "kok": "**Yabancı dilde bir kitap ödünç alınırsa hangi olayın türünün değişeceğini yazınız.**",
+     "beklenen": "Türkçe kitap çıkması; kesin iken olası olur.",
+     "puan": 2,
      "oy_no": "14.3.",
      "puanlama": {
-      "tam": "14.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır; olasılık 1'den büyük olamaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "14.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Türkçe kitap çıkması; kesin iken olası olur.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A: 0, imkânsız; B: 1/2, eşit şanslı; C: 1, kesin; b) Örnek: A zarda 0; B parada yazı; C haftanın 7 gün olması; c) Hayır; olasılık 1'den büyük olamaz.",
-   "ilke": "Olasılık ölçeği 0'dan 1'e uzanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G21.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G21",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 14,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Roman 10/25 = 0,4, olası; Türkçe 1, kesin; resimli 0, imkânsız; b) 0,6 + 0,4 = 1; kitap roman ya da öyküdür.; c) Türkçe kitap çıkması; kesin iken olası olur."
   },
   {
    "no": 15,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 15,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG18",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "köprü başlığı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde 4 kırmızı ve 2 mavi top bulunan bir torba ile Can'ın torbadan kırmızı top çekme olasılığını bulmak için yaptığı çözüm verilmiştir.",
+   "kok": "Bir gazeteci dört başlık yazmıştır. Kaynağındaki rapora göre yeni köprünün bu yıl açılma olasılığı 0,9'dur.",
+   "ilke": "0,9 kesinlik değil, yüksek olasılık bildirir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/015_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/015_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın sonucunun yanlış olduğunu olasılık değerinin özelliğiyle açıklayınız.",
-     "beklenen": "3/2 1'den büyüktür; olasılık 1'den büyük olamaz.",
-     "puan": 3,
+     "kok": "**Rapora uygun başlığı seçiniz.**",
+     "beklenen": "C",
+     "puan": 2,
      "oy_no": "15.1.",
      "puanlama": {
-      "tam": "15.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3/2 1'den büyüktür; olasılık 1'den büyük olamaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («3/2 1'den büyüktür») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "15.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "C",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Can'ın işlemdeki hatasını yazınız.",
-     "beklenen": "Kesri ters kurmuştur; (kırmızı toplar)/(tüm toplar) olmalıdır.",
-     "puan": 3,
+     "kok": "**Öteki üç başlığın neden uygun olmadığını açıklayınız.**",
+     "beklenen": "A kesinlik bildirir; B imkânsızlık bildirir; D eşit olasılık bildirir. Olasılık 1, 0 ya da 0,5 değildir.",
+     "puan": 5,
      "oy_no": "15.2.",
      "puanlama": {
-      "tam": "15.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kesri ters kurmuştur; (kırmızı toplar)/(tüm toplar) olmalıdır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kesri ters kurmuştur») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "15.2. TAM PUAN (5 PUAN)",
+      "tam_cevap": "A kesinlik bildirir; B imkânsızlık bildirir; D eşit olasılık bildirir. Olasılık 1, 0 ya da 0,5 değildir.",
+      "kismi": "KISMİ PUAN (3 PUAN): İki başlığı doğru açıklayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kırmızı top çekme olasılığını doğru olarak bulunuz.",
-     "beklenen": "4/6 = 2/3",
-     "puan": 4,
+     "kok": "**Köprünün bu yıl açılmama olasılığını, bir başlık cümlesi kurarak yazınız.**",
+     "beklenen": "Örnek: \"Köprünün bu yıl açılmaması 0,1 olasılıkla mümkün\"",
+     "puan": 3,
      "oy_no": "15.3.",
      "puanlama": {
-      "tam": "15.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4/6 = 2/3",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («4/6 = 2/3») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "15.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: \"Köprünün bu yıl açılmaması 0,1 olasılıkla mümkün\"",
+      "kismi": "KISMİ PUAN (1 PUAN): 0,1'i yazıp cümle kurmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 3/2 1'den büyüktür; olasılık 1'den büyük olamaz.; b) Kesri ters kurmuştur; (kırmızı toplar)/(tüm toplar) olmalıdır.; c) 4/6 = 2/3",
-   "ilke": "Olasılık 1'den büyük çıkıyorsa işlemde hata vardır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G22.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G22",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 15,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) C; b) A kesinlik bildirir; B imkânsızlık bildirir; D eşit olasılık bildirir. Olasılık 1, 0 ya da 0,5 değildir.; c) Örnek: \"Köprünün bu yıl açılmaması 0,1 olasılıkla mümkün\""
   },
   {
    "no": 16,
    "tur": "açık uçlu",
-   "oyss_kalip": "K9 kural verilen kodlama",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 16,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG12",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kavanoz boncukları",
    "kok_tipi": "olumlu",
-   "kok": "Görselde A–F harfli kartlarda şu değerler yazılıdır: A 0,7; B 3/2; C −0,2; D 1; E 0; F 4/5. Kural: Olasılık olamayan değer X, imkânsız olay değeri İ, kesin olay değeri K, 0 ile 1 arasındaki (0 ve 1 hariç) değer O ile kodlanacaktır.",
+   "kok": "Bir kavanoza yalnız kırmızı, mavi ve sarı olmak üzere toplam 12 boncuk konacaktır; her renkten boncuk bulunması zorunlu değildir.",
+   "ilke": "Bir renk kesinse öteki renkler imkânsızdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "A–F kartlarını kurala göre kodlayınız.",
-     "beklenen": "A O, B X, C X, D K, E İ, F O",
-     "puan": 4,
+     "kok": "**\"Sarı çekmek\" olayı imkânsız, \"kırmızı çekmek\" olası olan bir dağılım yazınız.**",
+     "beklenen": "Örnek: 7 kırmızı, 5 mavi, 0 sarı",
+     "puan": 3,
      "oy_no": "16.1.",
      "puanlama": {
-      "tam": "16.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A O, B X, C X, D K, E İ, F O",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («A O, B X, C X, D K, E İ, F O») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "16.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: 7 kırmızı, 5 mavi, 0 sarı",
+      "kismi": "KISMİ PUAN (1 PUAN): Sarıyı 0 yapıp hepsini kırmızı alan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "X ile kodlanan kartların neden olasılık olamayacağını açıklayınız.",
-     "beklenen": "3/2 > 1, −0,2 < 0",
+     "kok": "**\"Mavi ya da sarı çekmek\" kesin olacak biçimde bir dağılım yazınız.**",
+     "beklenen": "Örnek: 0 kırmızı, 8 mavi, 4 sarı",
      "puan": 3,
      "oy_no": "16.2.",
      "puanlama": {
       "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3/2 > 1, −0,2 < 0",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3/2 > 1, −0,2 < 0») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: 0 kırmızı, 8 mavi, 4 sarı",
+      "kismi": "KISMİ PUAN (1 PUAN): Kırmızının 0 olması gerektiğini yazıp dağılımı 12'ye tamamlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "O ile kodlanan kartları küçükten büyüğe sıralayınız.",
-     "beklenen": "A (0,7), F (0,8)",
-     "puan": 3,
+     "kok": "**\"Kırmızı çekmek\" kesin ise öteki iki rengin olasılıklarını gerekçesiyle belirleyiniz.**",
+     "beklenen": "İkisi de 0; 12 boncuğun hepsi kırmızıdır.",
+     "puan": 4,
      "oy_no": "16.3.",
      "puanlama": {
-      "tam": "16.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A (0,7), F (0,8)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A (0,7), F (0,8)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "16.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "İkisi de 0; 12 boncuğun hepsi kırmızıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 0 yazıp gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A O, B X, C X, D K, E İ, F O; b) 3/2 > 1, −0,2 < 0; c) A (0,7), F (0,8)",
-   "ilke": "Değerler 0–1 aralığına göre sınıflandırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G23.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G23",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 16,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Örnek: 7 kırmızı, 5 mavi, 0 sarı; b) Örnek: 0 kırmızı, 8 mavi, 4 sarı; c) İkisi de 0; 12 boncuğun hepsi kırmızıdır."
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 17,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok/en az",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "çığ haritası",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Şubat 2027 takvimi verilmiştir. Bu ayın 28 gününden rastgele biri bir etkinlik günü olarak seçilecektir.",
+   "kok": "Bir dağ kurtarma ekibi, dört bölgede çığ düşme olasılığını haritaya yazmıştır.",
+   "ilke": "Olasılıklar ondalık gösterime çevrilerek karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/017_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/017_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Etkinlik gününün 30 Şubat olma olasılığını yazınız ve olayın türünü belirtiniz.",
-     "beklenen": "0; imkânsız",
-     "puan": 3,
+     "kok": "**Bölgeleri çığ düşmesi en az olası olandan en olası olana sıralayınız.**",
+     "beklenen": "Zirve, Dere, Orman, Geçit",
+     "puan": 4,
      "oy_no": "17.1.",
      "puanlama": {
-      "tam": "17.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "0; imkânsız",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («0») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "17.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Zirve, Dere, Orman, Geçit",
+      "kismi": "KISMİ PUAN (2 PUAN): Değerleri aynı gösterime çevirip sıralamada tek yer değişikliği yapan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Etkinlik gününün şubat ayında bir gün olma olasılığını yazınız ve olayın türünü belirtiniz.",
-     "beklenen": "1; kesin",
+     "kok": "**Çığ düşmesinin imkânsız olduğu bir bölge bulunup bulunmadığını açıklayınız.**",
+     "beklenen": "Yoktur; en küçük olasılık 0,02'dir, 0 değildir.",
      "puan": 3,
      "oy_no": "17.2.",
      "puanlama": {
       "tam": "17.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1; kesin",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Yoktur; en küçük olasılık 0,02'dir, 0 değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yoktur yazıp değeri göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Etkinlik gününün pazar olma olasılığını yazınız ve bu değerin 0 ile 1 arasında olduğunu gösteriniz.",
-     "beklenen": "4/28 = 1/7; 0 < 1/7 < 1",
-     "puan": 4,
+     "kok": "**Ekibin öncelik vermesi gereken bölgeyi gerekçesiyle yazınız.**",
+     "beklenen": "Geçit; 0,7 ile 1'e en yakın olasılık oradadır.",
+     "puan": 3,
      "oy_no": "17.3.",
      "puanlama": {
-      "tam": "17.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4/28 = 1/7; 0 < 1/7 < 1",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («4/28 = 1/7») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "17.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Geçit; 0,7 ile 1'e en yakın olasılık oradadır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Geçit yazıp gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 0; imkânsız; b) 1; kesin; c) 4/28 = 1/7; 0 < 1/7 < 1",
-   "ilke": "Takvimde olmayan tarih imkânsız, ayın bütün günlerini kapsayan olay kesindir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G26.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G26",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 17,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Zirve, Dere, Orman, Geçit; b) Yoktur; en küçük olasılık 0,02'dir, 0 değildir.; c) Geçit; 0,7 ile 1'e en yakın olasılık oradadır."
   },
   {
    "no": 18,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 18,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "zar tablosu",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda üç olay, bu olayların olasılıkları ve türleri (imkânsız, olası, kesin) verilmiştir; bazı hücreler \"?\" ile gösterilmiştir. Zar ve para hilesizdir.",
+   "kok": "Bir öğrenci, zarla ilgili dört olayın olasılıklarını ve türlerini tabloya geçirmiştir. İki satırda hata vardır.",
+   "ilke": "Zarda 0 ve 7 bulunmaz.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/018_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/018_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki soru işaretli hücreleri doldurunuz.",
-     "beklenen": "Zarda 0: 0, imkânsız; para yazı ya da tura: kesin; zarda 5 ya da 6: 1/3",
-     "puan": 4,
+     "kok": "**Hatalı satırları bulunuz.**",
+     "beklenen": "\"1'den küçük\" ve \"7'den küçük\" satırları",
+     "puan": 3,
      "oy_no": "18.1.",
      "puanlama": {
-      "tam": "18.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Zarda 0: 0, imkânsız; para yazı ya da tura: kesin; zarda 5 ya da 6: 1/3",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Zarda 0 – 0, imkânsız; para yazı ya da tura – kesin; zarda…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "18.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "\"1'den küçük\" ve \"7'den küçük\" satırları",
+      "kismi": "KISMİ PUAN (1 PUAN): Hatalı satırlardan birini bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tabloya olasılığı 1/2 olan yeni bir olay ekleyiniz.",
-     "beklenen": "Örnek: zarda tek sayı gelmesi",
-     "puan": 3,
+     "kok": "**Hatalı satırları düzeltiniz.**",
+     "beklenen": "1'den küçük: 0, imkânsız; 7'den küçük: 1, kesin",
+     "puan": 4,
      "oy_no": "18.2.",
      "puanlama": {
-      "tam": "18.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: zarda tek sayı gelmesi",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "18.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1'den küçük: 0, imkânsız; 7'den küçük: 1, kesin",
+      "kismi": "KISMİ PUAN (2 PUAN): Satırlardan birini doğru düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tabloya eklenecek bir olayın olasılığının 4/3 olamayacağını açıklayınız.",
-     "beklenen": "4/3 > 1; uygun durum sayısı tüm durum sayısını aşamaz.",
+     "kok": "**\"6'dan büyük olmayan sayı gelmesi\" olayının türünü açıklayınız.**",
+     "beklenen": "Kesin; zarın bütün yüzleri en çok 6'dır.",
      "puan": 3,
      "oy_no": "18.3.",
      "puanlama": {
       "tam": "18.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4/3 > 1; uygun durum sayısı tüm durum sayısını aşamaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («4/3 > 1») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Kesin; zarın bütün yüzleri en çok 6'dır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kesin yazıp açıklama yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Zarda 0: 0, imkânsız; para yazı ya da tura: kesin; zarda 5 ya da 6: 1/3; b) Örnek: zarda tek sayı gelmesi; c) 4/3 > 1; uygun durum sayısı tüm durum sayısını aşamaz.",
-   "ilke": "Olasılık değeri ile olay türü birlikte yorumlanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G27.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G27",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 18,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) \"1'den küçük\" ve \"7'den küçük\" satırları; b) 1'den küçük: 0, imkânsız; 7'den küçük: 1, kesin; c) Kesin; zarın bütün yüzleri en çok 6'dır."
   },
   {
    "no": 19,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 19,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG17",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "sürücü adayı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki sayı doğrusunda K, L, M, N ve O noktaları sırasıyla −1/2, 0, 1/3, 1 ve 3/2 değerlerini göstermektedir.",
+   "kok": "Bir sürücü adayının sınavı geçme olasılığı, her dersten sonra grafikteki gibi artmaktadır; artış miktarı sabittir.",
+   "ilke": "Olasılık en çok 1 olabilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/019_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/019_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bir olayın olasılığını gösterebilecek noktaları seçiniz ve gerekçelendiriniz.",
-     "beklenen": "L, M, N; 0 ile 1 arasında (0 ve 1 dâhil) olanlar",
-     "puan": 4,
+     "kok": "**Her derste olasılığın ne kadar arttığını bulunuz.**",
+     "beklenen": "0,45 − 0,3 = 0,15",
+     "puan": 3,
      "oy_no": "19.1.",
      "puanlama": {
-      "tam": "19.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "L, M, N; 0 ile 1 arasında (0 ve 1 dâhil) olanlar",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («L, M, N») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "19.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "0,45 − 0,3 = 0,15",
+      "kismi": "KISMİ PUAN (1 PUAN): İki değerin farkının alınacağını yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Seçtiğiniz noktalardan imkânsız ve kesin olayları gösterenleri yazınız.",
-     "beklenen": "L imkânsız, N kesin",
+     "kok": "**4. dersten sonraki olasılığı hesaplayınız.**",
+     "beklenen": "0,6 + 0,15 = 0,75",
      "puan": 3,
      "oy_no": "19.2.",
      "puanlama": {
       "tam": "19.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "L imkânsız, N kesin",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («L imkânsız, N kesin») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "0,6 + 0,15 = 0,75",
+      "kismi": "KISMİ PUAN (1 PUAN): Artışı bir ders eksik ya da fazla uygulayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "M noktasının gösterdiği olasılığa uygun bir olay yazınız.",
-     "beklenen": "Örnek: hilesiz zarda 5 ya da 6 gelmesi (1/3)",
-     "puan": 3,
+     "kok": "**Bu artışın 6. dersten sonra neden sürdürülemeyeceğini gösteriniz.**",
+     "beklenen": "5. ders 0,90; 6. ders 1,05 olur. Olasılık 1'den büyük olamaz.",
+     "puan": 4,
      "oy_no": "19.3.",
      "puanlama": {
-      "tam": "19.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: hilesiz zarda 5 ya da 6 gelmesi (1/3)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («hilesiz zarda 5 ya da 6 gelmesi (1/3)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "19.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "5. ders 0,90; 6. ders 1,05 olur. Olasılık 1'den büyük olamaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): 1,05'i bulup yorum yapmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) L, M, N; 0 ile 1 arasında (0 ve 1 dâhil) olanlar; b) L imkânsız, N kesin; c) Örnek: hilesiz zarda 5 ya da 6 gelmesi (1/3)",
-   "ilke": "Olasılık 0'dan küçük ve 1'den büyük olamaz.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G29.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G29",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 19,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 0,45 − 0,3 = 0,15; b) 0,6 + 0,15 = 0,75; c) 5. ders 0,90; 6. ders 1,05 olur. Olasılık 1'den büyük olamaz."
   },
   {
    "no": 20,
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 20,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle",
+   "kurgu": "KG2",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kırmızı iki torba",
    "kok_tipi": "olumlu",
-   "kok": "Görselde 1'den 9'a kadar numaralandırılmış dokuz kart verilmiştir. Kartlar karıştırılıp biri çekilecektir.",
+   "kok": "Nazlı: \"İki farklı torbada kırmızı çekme olasılıkları 1 ise torbaları birleştirince de olasılık 1 olur.\" diyor. Torbalarda 5 ve 9 top vardır.",
+   "ilke": "Bütün toplar uygunsa birleşimde de hepsi uygundur.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Olasılığı 0 olan iki farklı olay yazınız.",
-     "beklenen": "Örnek: 10 çekme; iki basamaklı sayı çekme",
+     "kok": "**Nazlı'nın iki torbasındaki kırmızı top sayılarını yazınız.**",
+     "beklenen": "5 ve 9; bütün toplar kırmızıdır.",
      "puan": 3,
      "oy_no": "20.1.",
      "puanlama": {
       "tam": "20.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 10 çekme; iki basamaklı sayı çekme",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «10 çekme; iki basamaklı sayı çekme»).",
+      "tam_cevap": "5 ve 9; bütün toplar kırmızıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir torbayı doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olasılığı 1 olan iki farklı olay yazınız.",
-     "beklenen": "Örnek: 10'dan küçük sayı çekme; rakam yazılı kart çekme",
-     "puan": 3,
+     "kok": "**Nazlı'nın yorumunu birleşik torbayı kullanarak destekleyiniz.**",
+     "beklenen": "14 topun 14'ü kırmızıdır; 14/14 = 1",
+     "puan": 4,
      "oy_no": "20.2.",
      "puanlama": {
-      "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 10'dan küçük sayı çekme; rakam yazılı kart çekme",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «10'dan küçük sayı çekme; rakam yazılı kart çekme»).",
+      "tam": "20.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "14 topun 14'ü kırmızıdır; 14/14 = 1",
+      "kismi": "KISMİ PUAN (2 PUAN): 14 topu bulup oranı yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Olasılığı 1/3 olan bir olay yazınız.",
-     "beklenen": "Örnek: 3'ün katı çekme (3, 6, 9)",
-     "puan": 4,
+     "kok": "**Torbalardan birinde olasılık 0, ötekinde 1 olsaydı birleşik torbada olayın türünü belirleyiniz; torbalar boş değildir.**",
+     "beklenen": "Olası; hem kırmızı hem kırmızı olmayan top bulunur.",
+     "puan": 3,
      "oy_no": "20.3.",
      "puanlama": {
-      "tam": "20.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: 3'ün katı çekme (3, 6, 9)",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («3'ün katı çekme (3, 6, 9)») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "20.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Olası; hem kırmızı hem kırmızı olmayan top bulunur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Olası yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: 10 çekme; iki basamaklı sayı çekme; b) Örnek: 10'dan küçük sayı çekme; rakam yazılı kart çekme; c) Örnek: 3'ün katı çekme (3, 6, 9)",
-   "ilke": "Olayın olasılığı uygun kart sayısı ile belirlenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G31.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G31",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 20,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 5 ve 9; bütün toplar kırmızıdır.; b) 14 topun 14'ü kırmızıdır; 14/14 = 1; c) Olası; hem kırmızı hem kırmızı olmayan top bulunur."
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 21,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG8",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "tahlil panosu",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki sütun grafiği bir torbadaki kırmızı (6), mavi (4), yeşil (0) ve sarı (2) topların sayılarını göstermektedir. Torbadan bakılmadan bir top çekilecektir.",
+   "kok": "Bir hastane, tahlil sonuçlarının aynı gün çıkma olasılığını panoda duyurmuştur. Sonuçlar ya aynı gün ya da ertesi gün çıkmaktadır.",
+   "ilke": "0 imkânsızı, 1 (%100) kesini gösterir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/021_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/021_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her rengin çekilme olasılığını yazınız.",
-     "beklenen": "Kırmızı 6/12, mavi 4/12, yeşil 0, sarı 2/12",
+     "kok": "**İdrar tahlili sonucunun ertesi gün çıkma olasılığını bulunuz.**",
+     "beklenen": "1 − 0,92 = 0,08",
      "puan": 3,
      "oy_no": "21.1.",
      "puanlama": {
       "tam": "21.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kırmızı 6/12, mavi 4/12, yeşil 0, sarı 2/12",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kırmızı 6/12, mavi 4/12, yeşil 0, sarı 2/12») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "1 − 0,92 = 0,08",
+      "kismi": "KISMİ PUAN (1 PUAN): 1'den çıkarma gerektiğini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olasılığı en küçük olan rengi ve türünü yazınız.",
-     "beklenen": "Yeşil; imkânsız (0)",
-     "puan": 3,
+     "kok": "**Sonucu ertesi güne kalması kesin olan tahlili gerekçesiyle yazınız.**",
+     "beklenen": "Kültür; aynı gün çıkma olasılığı 0'dır.",
+     "puan": 4,
      "oy_no": "21.2.",
      "puanlama": {
-      "tam": "21.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Yeşil; imkânsız (0)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Yeşil») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "21.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Kültür; aynı gün çıkma olasılığı 0'dır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Kültür yazıp gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kırmızı top çekme olasılığının 1 olması için torbadan hangi toplar çıkarılmalıdır?",
-     "beklenen": "4 mavi ve 2 sarı top",
-     "puan": 4,
+     "kok": "**\"Kan şekeri sonucum bugün kesin çıkar.\" diyen hastanın sözünü değerlendiriniz.**",
+     "beklenen": "Doğrudur; olasılık %100 = 1'dir.",
+     "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
-      "tam": "21.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4 mavi ve 2 sarı top",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («4 mavi ve 2 sarı top») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "21.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Doğrudur; olasılık %100 = 1'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Doğru yazıp değeri belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Kırmızı 6/12, mavi 4/12, yeşil 0, sarı 2/12; b) Yeşil; imkânsız (0); c) 4 mavi ve 2 sarı top",
-   "ilke": "Grafikte sütunu olmayan renk imkânsızdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G33.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G33",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 21,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 1 − 0,92 = 0,08; b) Kültür; aynı gün çıkma olasılığı 0'dır.; c) Doğrudur; olasılık %100 = 1'dir."
   },
   {
    "no": 22,
    "tur": "açık uçlu",
-   "oyss_kalip": "K16 adım listesi",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 22,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K3 metinden tabloya",
+   "kurgu": "KG17",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "hazine kapısı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çark kırmızı, mavi ve yeşil dilimlere ayrılmıştır. Yanındaki tabloda kırmızının gelme olasılığı 1/2, mavinin 1/3 olarak verilmiş; yeşilin olasılığı \"?\" ile gösterilmiştir.",
+   "kok": "Bir çocuk oyununda beş eş kapıdan birinin ardında hazine vardır. Oyuncu bir kapı açar, hazine yoksa o kapı kapatılıp numarası silinir ve oyun sürer.",
+   "ilke": "Kalan kapı sayısı azaldıkça olasılık 1'e yaklaşır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Yeşilin olasılığını adım adım bulunuz.",
-     "beklenen": "1 − 1/2 − 1/3 = 6/6 − 3/6 − 2/6 = 1/6",
+     "kok": "**İlk üç denemede, önceki kapılar boş çıktıysa hazineyi bulma olasılıklarını bir tabloya yazınız.**",
+     "beklenen": "1/5, 1/4, 1/3",
      "puan": 4,
      "oy_no": "22.1.",
      "puanlama": {
       "tam": "22.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 − 1/2 − 1/3 = 6/6 − 3/6 − 2/6 = 1/6",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 − 1/2 − 1/3 = 6/6 − 3/6 − 2/6 = 1/6») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "1/5, 1/4, 1/3",
+      "kismi": "KISMİ PUAN (2 PUAN): Olasılıklardan ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kırmızı, mavi ya da yeşil gelme olasılığını yazınız ve olayın türünü belirtiniz.",
-     "beklenen": "1; kesin",
+     "kok": "**Bulma olayının hangi denemede kesinleşeceğini açıklayınız.**",
+     "beklenen": "5. deneme; tek kapı kalmıştır, olasılık 1'dir.",
      "puan": 3,
      "oy_no": "22.2.",
      "puanlama": {
       "tam": "22.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1; kesin",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "5. deneme; tek kapı kalmıştır, olasılık 1'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 5. deneme yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu çarkta mor gelme olasılığını yazınız.",
-     "beklenen": "0",
+     "kok": "**4. denemede bulamama olasılığını yazınız.**",
+     "beklenen": "1 − 1/2 = 1/2",
      "puan": 3,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "0",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "1 − 1/2 = 1/2",
+      "kismi": "KISMİ PUAN (1 PUAN): 4. denemede bulma olasılığını yazıp 1'den çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1 − 1/2 − 1/3 = 6/6 − 3/6 − 2/6 = 1/6; b) 1; kesin; c) 0",
-   "ilke": "Bir deneyin bütün çıktılarının olasılıkları toplamı 1'dir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G35.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G35",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 22,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 1/5, 1/4, 1/3; b) 5. deneme; tek kapı kalmıştır, olasılık 1'dir.; c) 1 − 1/2 = 1/2"
   },
   {
    "no": 23,
    "tur": "açık uçlu",
-   "oyss_kalip": "K14 model çizdir",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 23,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
+   "zorluk": "kolay",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "sınıf kutuları",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir torbanın üç durumu verilmiştir: 1. durumda 4 kırmızı top; 2. durumda 4 kırmızı ve 2 mavi top; 3. durumda 2 mavi top vardır.",
+   "kok": "Bir oyunda olaylar üç kutuya atılıyor: olasılığı 0 olanlar mavi, 1 olanlar kırmızı, ötekiler sarı kutuya. Olaylar bir sınıftaki öğrencilerle ilgilidir ve sınıftan bir öğrenci kurayla seçilecektir.",
+   "ilke": "Bütün öğrenciler koşulu sağlıyorsa olay kesindir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/023_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/023_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Her durumda kırmızı top çekme olasılığını yazınız.",
-     "beklenen": "1; 2/3; 0",
-     "puan": 3,
+     "kok": "**1, 2 ve 3 numaralı olayların kutularını yazınız.**",
+     "beklenen": "1 sarı, 2 kırmızı, 3 mavi",
+     "puan": 4,
      "oy_no": "23.1.",
      "puanlama": {
-      "tam": "23.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1; 2/3; 0",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1; 2/3; 0») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "23.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1 sarı, 2 kırmızı, 3 mavi",
+      "kismi": "KISMİ PUAN (2 PUAN): İki olayı doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kırmızı top çekme olasılığının 1/2 olduğu bir 4. durum modeli çiziniz.",
-     "beklenen": "Örnek: 2 kırmızı, 2 mavi top",
+     "kok": "**Sınıfa 15 yaşında bir öğrenci gelirse kutusu değişecek olayı belirleyiniz.**",
+     "beklenen": "2. olay; kırmızı kutudan sarı kutuya geçer.",
      "puan": 3,
      "oy_no": "23.2.",
      "puanlama": {
       "tam": "23.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 2 kırmızı, 2 mavi top",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "2. olay; kırmızı kutudan sarı kutuya geçer.",
+      "kismi": "KISMİ PUAN (1 PUAN): Olayı yazıp yeni kutuyu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kırmızı top çekme olasılığının 1'den 0'a doğru azaldığı üç durumlu kendi modelinizi çiziniz ve olasılıkları yazınız.",
-     "beklenen": "Örnek: 3K (1) → 3K 1M (3/4) → 1M (0)",
-     "puan": 4,
+     "kok": "**Mavi kutuya atılacak başka bir olay yazınız.**",
+     "beklenen": "Örnek: Seçilen öğrencinin 40 yaşında olması",
+     "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
-      "tam": "23.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: 3K (1) → 3K 1M (3/4) → 1M (0)",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "23.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: Seçilen öğrencinin 40 yaşında olması",
+      "kismi": "KISMİ PUAN (1 PUAN): İmkânsız olması gerektiğini yazıp olay kurmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1; 2/3; 0; b) Örnek: 2 kırmızı, 2 mavi top; c) Örnek: 3K (1) → 3K 1M (3/4) → 1M (0)",
-   "ilke": "Durum değiştikçe olasılık 0 ile 1 arasında değişir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G36.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G36",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 23,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 1 sarı, 2 kırmızı, 3 mavi; b) 2. olay; kırmızı kutudan sarı kutuya geçer.; c) Örnek: Seçilen öğrencinin 40 yaşında olması"
   },
   {
    "no": 24,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 24,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası",
+   "kurgu": "KG10",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "sözlü sınav",
    "kok_tipi": "olumlu",
-   "kok": "Görselde P, R, S ve T olay kartları verilmiştir: P: Zarda 0 gelmesi, R: 4 eş dilimli çarkta belli bir dilimin gelmesi, S: 4 topun 3'ü kırmızı olan torbadan kırmızı top çekme, T: Zarda 7'den küçük sayı gelmesi. Zar hilesizdir.",
+   "kok": "Bir sözlü sınavda öğrenciye \"Zarda 5'ten küçük ya da 3'ten büyük sayı gelmesi\" sorulmuştur. Öğrenci: \"5'ten küçük 4 sayı, 3'ten büyük 3 sayı var; olasılık 7/6'dır.\"",
+   "ilke": "Ortak durum bir kez sayılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Her olayın olasılığını yazınız.",
-     "beklenen": "P 0, R 1/4, S 3/4, T 1",
+     "kok": "**Sonucun yanlış olduğunu olasılığın değer aralığıyla gösteriniz.**",
+     "beklenen": "7/6 > 1; olasılık 1'den büyük olamaz.",
      "puan": 3,
      "oy_no": "24.1.",
      "puanlama": {
       "tam": "24.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "P 0, R 1/4, S 3/4, T 1",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («P 0, R 1/4, S 3/4, T 1») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "7/6 > 1; olasılık 1'den büyük olamaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yanlış olduğunu aralığa değinmeden yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bir oyunda gerçekleşmesi en olası olayı seçen kazanacaktır. Hangi olayı seçerdiniz? Gerekçelendiriniz.",
-     "beklenen": "T; olasılığı 1, kesin olaydır.",
-     "puan": 4,
+     "kok": "**Öğrencinin iki kez saydığı sayıyı bulunuz.**",
+     "beklenen": "4; hem 5'ten küçük hem 3'ten büyüktür.",
+     "puan": 3,
      "oy_no": "24.2.",
      "puanlama": {
-      "tam": "24.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "T; olasılığı 1, kesin olaydır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («T») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "24.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4; hem 5'ten küçük hem 3'ten büyüktür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayıların kümelerini yazıp ortak sayıyı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "R ve S olaylarının neden ne imkânsız ne de kesin olduğunu açıklayınız.",
-     "beklenen": "Olasılıkları 0 ile 1 arasındadır (1/4 ve 3/4); 0 ya da 1 değildir.",
-     "puan": 3,
+     "kok": "**Doğru olasılığı ve olayın türünü yazınız.**",
+     "beklenen": "{1, 2, 3, 4, 5, 6}: 6/6 = 1, kesin olay",
+     "puan": 4,
      "oy_no": "24.3.",
      "puanlama": {
-      "tam": "24.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Olasılıkları 0 ile 1 arasındadır (1/4 ve 3/4); 0 ya da 1 değildir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Olasılıkları 0 ile 1 arasındadır (1/4 ve 3/4)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "24.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "{1, 2, 3, 4, 5, 6}: 6/6 = 1, kesin olay",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız olasılığı ya da yalnız türü yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) P 0, R 1/4, S 3/4, T 1; b) T; olasılığı 1, kesin olaydır.; c) Olasılıkları 0 ile 1 arasındadır (1/4 ve 3/4); 0 ya da 1 değildir.",
-   "ilke": "Olasılık büyüdükçe olay daha olası olur; 1 kesin olaydır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.4/M8514_G37.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8514_G37",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 24,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 7/6 > 1; olasılık 1'den büyük olamaz.; b) 4; hem 5'ten küçük hem 3'ten büyüktür.; c) {1, 2, 3, 4, 5, 6}: 6/6 = 1, kesin olay"
   },
   {
    "no": 25,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
-   "zorluk": "zor",
-   "uyaran": "tablo",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 25,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG7",
+   "zorluk": "orta",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "ses kaydedici",
    "kok_tipi": "olumlu",
-   "kok": "Elif, bazı olayların olasılıklarını ve türlerini aşağıdaki tabloya yazmıştır.",
+   "kok": "Bir ses kaydedicisinde boş yer kalma olasılığı saatlere göre izlenmiştir. Bir öğrenci bu değerleri 0–1 doğrusuna aktaracaktır.",
+   "ilke": "0'a yakın değer olası, 0 imkânsız olayı gösterir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/025_cizgi.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/025_cizgi.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki hatalı satırları bulunuz.",
-     "beklenen": "2. satır (−0,3) ve 4. satır (0,95 – kesin)",
-     "puan": 3,
+     "kok": "**0–1 doğrusunu çizip dört saatin noktalarını gösteriniz.**",
+     "beklenen": "0,95 (1'e yakın), 0,5 (ortada), 0,1 (0'a yakın), 0 (sol uçta)",
+     "puan": 4,
      "oy_no": "25.1.",
      "puanlama": {
-      "tam": "25.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2. satır (−0,3) ve 4. satır (0,95 – kesin)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2. satır (−0,3) ve 4. satır (0,95 – kesin)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "25.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "0,95 (1'e yakın), 0,5 (ortada), 0,1 (0'a yakın), 0 (sol uçta)",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki noktayı doğru yere koyan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı satırları düzeltiniz.",
-     "beklenen": "Ocak ayında 32. gün: 0, imkânsız; 0,95 → olası",
-     "puan": 4,
+     "kok": "**Boş yer kalmasının imkânsız olduğu saati belirtiniz.**",
+     "beklenen": "13.00",
+     "puan": 2,
      "oy_no": "25.2.",
      "puanlama": {
-      "tam": "25.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Ocak ayında 32. gün: 0, imkânsız; 0,95 → olası",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Ocak ayında 32. gün») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "25.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "13.00",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tablodaki bir olayın olasılığı neden 1,05 olamaz? Açıklayınız.",
-     "beklenen": "Uygun durum sayısı tüm durum sayısını aşamaz; olasılık en çok 1'dir.",
-     "puan": 3,
+     "kok": "**12.00 ile 13.00'teki durumların farkını açıklayınız.**",
+     "beklenen": "12.00'de 0,1 ile az olası ama olabilir; 13.00'te 0 ile hiç olamaz.",
+     "puan": 4,
      "oy_no": "25.3.",
      "puanlama": {
-      "tam": "25.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Uygun durum sayısı tüm durum sayısını aşamaz; olasılık en çok 1'dir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Uygun durum sayısı tüm durum sayısını aşamaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "25.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "12.00'de 0,1 ile az olası ama olabilir; 13.00'te 0 ile hiç olamaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız değerleri karşılaştırıp anlamını yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2. satır (−0,3) ve 4. satır (0,95 – kesin); b) Ocak ayında 32. gün: 0, imkânsız; 0,95 → olası; c) Uygun durum sayısı tüm durum sayısını aşamaz; olasılık en çok 1'dir.",
-   "ilke": "Olasılık 0 ile 1 arasındadır; 1'e yakın olay kesin değildir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Olay",
-     "Olasılık",
-     "Tür"
-    ],
-    "satirlar": [
-     [
-      "Hilesiz parada yazı gelmesi",
-      "0,5",
-      "Olası"
-     ],
-     [
-      "Ocak ayında 32. günün olması",
-      "−0,3",
-      "İmkânsız"
-     ],
-     [
-      "Bir yılın 12 ay olması",
-      "1",
-      "Kesin"
-     ],
-     [
-      "100 biletten 95'i ödüllü çekilişte ödül kazanma",
-      "0,95",
-      "Kesin"
-     ]
-    ]
-   },
-   "eski_no": 25,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 0,95 (1'e yakın), 0,5 (ortada), 0,1 (0'a yakın), 0 (sol uçta); b) 13.00; c) 12.00'de 0,1 ile az olası ama olabilir; 13.00'te 0 ile hiç olamaz."
   },
   {
    "no": 26,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 26,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok/en az",
+   "kurgu": "KG13",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "tombala taşları",
    "kok_tipi": "olumlu",
-   "kok": "Bir hava durumu sitesinde yarın yağmur yağma olasılığı 0,9 olarak verilmiştir. Mete: \"Olasılık 0,9 olduğuna göre yarın yağmur yağması kesin olaydır.\" diyor.",
+   "kok": "Bir tombala torbasında kırmızı, beyaz ve siyah toplam 30 taş vardır. Beyaz taş çekme olasılığı 0,5; siyah taş çekme olasılığı 0'dır.",
+   "ilke": "Tek bir uygun olmayan taş bile kesinliği bozar.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Mete'nin görüşü doğru mudur?",
-     "beklenen": "Hayır",
-     "puan": 3,
+     "kok": "**Siyah taş sayısını yazınız.**",
+     "beklenen": "0",
+     "puan": 2,
      "oy_no": "26.1.",
      "puanlama": {
-      "tam": "26.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "26.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "0",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yanıtınızı olasılık değerleriyle açıklayınız.",
-     "beklenen": "Kesin olayın olasılığı 1'dir; 0,9 < 1 olduğundan yağmur çok olasıdır ama kesin değildir.",
+     "kok": "**Beyaz ve kırmızı taş sayılarını bulunuz.**",
+     "beklenen": "30 · 0,5 = 15 beyaz, 15 kırmızı",
      "puan": 4,
      "oy_no": "26.2.",
      "puanlama": {
       "tam": "26.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kesin olayın olasılığı 1'dir; 0,9 < 1 olduğundan yağmur çok olasıdır ama kesin değildir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Kesin olayın olasılığı 1'dir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "30 · 0,5 = 15 beyaz, 15 kırmızı",
+      "kismi": "KISMİ PUAN (2 PUAN): Renklerden birinin sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yağmur yağmama olasılığını yazınız.",
-     "beklenen": "0,1",
-     "puan": 3,
+     "kok": "**Kırmızı ya da beyaz taş çekmenin kesinliğini bozmak için eklenecek en az taş sayısını ve rengini yazınız.**",
+     "beklenen": "1 siyah taş",
+     "puan": 4,
      "oy_no": "26.3.",
      "puanlama": {
-      "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "0,1",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («0,1») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "26.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1 siyah taş",
+      "kismi": "KISMİ PUAN (2 PUAN): Siyah taş ekleneceğini yazıp en az sayıyı belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; b) Kesin olayın olasılığı 1'dir; 0,9 < 1 olduğundan yağmur çok olasıdır ama kesin değildir.; c) 0,1",
-   "ilke": "1'e yakın olasılık kesinlik anlamına gelmez.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "eski_no": 26,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 0; b) 30 · 0,5 = 15 beyaz, 15 kırmızı; c) 1 siyah taş"
   },
   {
    "no": 27,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 27,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
-   "zorluk": "zor",
-   "uyaran": "belge",
+   "kurgu": "KG15",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "risk formu",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıda bir okul kermesindeki çekilişin duyurusu verilmiştir. Çekilişte tek bilet çekilecektir.",
+   "kok": "Bir okul gezisi için hazırlanan risk formunda sorumlu öğretmen bazı değerleri silik basmıştır. Formdaki her olayın gerçekleşme ve gerçekleşmeme olasılıkları yan yana yazılmaktadır.",
+   "ilke": "Gerçekleşme ve gerçekleşmeme olasılıkları toplamı 1'dir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/027_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/027_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bilet alan birinin bisiklet kazanma olasılığını yazınız.",
-     "beklenen": "1/100",
-     "puan": 3,
+     "kok": "**Silik basılan değerleri bulunuz.**",
+     "beklenen": "Yağmur için 0,6; otobüs arızası için 0,03; müzenin açık olması için 0",
+     "puan": 4,
      "oy_no": "27.1.",
      "puanlama": {
-      "tam": "27.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1/100",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1/100») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "27.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yağmur için 0,6; otobüs arızası için 0,03; müzenin açık olması için 0",
+      "kismi": "KISMİ PUAN (2 PUAN): Değerlerden ikisini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "\"Bilet alan biri ya ödül kazanır ya da kazanmaz.\" olayının olasılığını yazınız ve türünü belirtiniz.",
-     "beklenen": "1; kesin",
+     "kok": "**Formdaki kesin olayı belirleyiniz.**",
+     "beklenen": "Müzenin açık olması; olasılığı 1'dir.",
      "puan": 3,
      "oy_no": "27.2.",
      "puanlama": {
       "tam": "27.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1; kesin",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Müzenin açık olması; olasılığı 1'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Olayı yazıp değeri belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Duyuruda yazan \"kazanma olasılığı 1,5\" ifadesinin neden yanlış olduğunu açıklayınız.",
-     "beklenen": "Olasılık 1'den büyük olamaz; en çok 1 olabilir.",
-     "puan": 4,
+     "kok": "**Öğretmenin şemsiye alınmasını isteyip istememesi gerektiğini gerekçesiyle yazınız.**",
+     "beklenen": "İstemelidir; yağmur kesin değildir ama 0,4 olasılıkla yağabilir.",
+     "puan": 3,
      "oy_no": "27.3.",
      "puanlama": {
-      "tam": "27.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Olasılık 1'den büyük olamaz; en çok 1 olabilir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Olasılık 1'den büyük olamaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "27.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "İstemelidir; yağmur kesin değildir ama 0,4 olasılıkla yağabilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kararı gerekçesiz yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1/100; b) 1; kesin; c) Olasılık 1'den büyük olamaz; en çok 1 olabilir.",
-   "ilke": "Belgedeki olasılık değerleri 0–1 aralığına göre sınanır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "belge": {
-    "baslik": "KERMES ÇEKİLİŞİ",
-    "satirlar": [
-     "Toplam 100 bilet satılacaktır.",
-     "Ödül: 1 bisiklet",
-     "Duyuru notu: \"Erken alan için kazanma olasılığı 1,5!\""
-    ]
-   },
-   "eski_no": 27,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Yağmur için 0,6; otobüs arızası için 0,03; müzenin açık olması için 0; b) Müzenin açık olması; olasılığı 1'dir.; c) İstemelidir; yağmur kesin değildir ama 0,4 olasılıkla yağabilir."
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "oyss_kalip": "K9 kural verilen kodlama",
-   "zorluk": "kolay",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 28,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "kurgu": "KG16",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kare pano",
    "kok_tipi": "olumlu",
-   "kok": "Kural: Olasılığı 0 olan olay ●, olasılığı 1 olan olay ■, olasılığı 0 ile 1 arasında olan olay ▲ ile kodlanacaktır. Olaylar: I. Hilesiz zarda 8 gelmesi, II. Hilesiz parada yazı gelmesi, III. Bir haftanın 7 gün olması, IV. 1–10 numaralı kartlardan 5 çekilmesi.",
+   "kok": "Kenarı 10 birim olan kare bir panonun içine boyalı bir dikdörtgen çizilecektir. Panoya rastgele bir raptiye takılacaktır; raptiyenin her noktaya gelme şansı aynıdır.",
+   "ilke": "Boyalı alan 0 ile bütün alan arasındadır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Her olayın olasılığını yazınız.",
-     "beklenen": "I 0, II 1/2, III 1, IV 1/10",
+     "kok": "**Boyalı bölgenin alanı 25 birimkare olduğunda raptiyenin boyalı bölgeye gelme olasılığını bulunuz.**",
+     "beklenen": "25/100 = 0,25",
      "puan": 3,
      "oy_no": "28.1.",
      "puanlama": {
       "tam": "28.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "I 0, II 1/2, III 1, IV 1/10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («I 0, II 1/2, III 1, IV 1/10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "25/100 = 0,25",
+      "kismi": "KISMİ PUAN (1 PUAN): Panonun alanını 100 bulup oranı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olayları kurala göre kodlayınız.",
-     "beklenen": "I ●, II ▲, III ■, IV ▲",
-     "puan": 3,
+     "kok": "**Bu olasılığın 0 ve 1 olduğu durumlarda boyalı alanın kaç olduğunu yazınız.**",
+     "beklenen": "0 için 0 birimkare, 1 için 100 birimkare",
+     "puan": 4,
      "oy_no": "28.2.",
      "puanlama": {
-      "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "I ●, II ▲, III ■, IV ▲",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («I ●, II ▲, III ■, IV ▲») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "28.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "0 için 0 birimkare, 1 için 100 birimkare",
+      "kismi": "KISMİ PUAN (2 PUAN): İki durumdan birini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "■ ile kodlanacak yeni bir olay yazınız.",
-     "beklenen": "Örnek: hilesiz zarda 7'den küçük sayı gelmesi",
-     "puan": 4,
+     "kok": "**Boyalı bölgenin alanının neden 120 birimkare olamayacağını olasılıkla açıklayınız.**",
+     "beklenen": "120/100 = 1,2 > 1 olurdu; bölge panodan büyük olamaz.",
+     "puan": 3,
      "oy_no": "28.3.",
      "puanlama": {
-      "tam": "28.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: hilesiz zarda 7'den küçük sayı gelmesi",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «hilesiz zarda 7'den küçük sayı gelmesi»).",
+      "tam": "28.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "120/100 = 1,2 > 1 olurdu; bölge panodan büyük olamaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): 1,2'yi bulup 1 ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) I 0, II 1/2, III 1, IV 1/10; b) I ●, II ▲, III ■, IV ▲; c) Örnek: hilesiz zarda 7'den küçük sayı gelmesi",
-   "ilke": "Olaylar olasılık değerine göre sınıflandırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "eski_no": 28,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 25/100 = 0,25; b) 0 için 0 birimkare, 1 için 100 birimkare; c) 120/100 = 1,2 > 1 olurdu; bölge panodan büyük olamaz."
   },
   {
    "no": 29,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
-   "zorluk": "orta",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 29,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG11",
+   "zorluk": "zor",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "oyun kapıları",
    "kok_tipi": "olumlu",
-   "kok": "Defne: \"Bir olayın olasılığı, uygun durum sayısının tüm durum sayısına oranı olduğundan hiçbir zaman 1'den büyük olamaz.\" diyor.",
+   "kok": "Bir oyun yazarı, dört kapı için açılma olasılıkları belirleyecektir. Kapıların olasılıkları birbirinden farklı olacaktır.",
+   "ilke": "Her koşul 0–1 doğrusunda bir bölgeyi gösterir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/029_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/029_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Defne'nin yorumunu destekleyen bir açıklama yazınız.",
-     "beklenen": "Uygun durumlar tüm durumların bir parçasıdır; pay paydadan büyük olamaz.",
+     "kok": "**Koşullara uyan dört olasılık yazınız.**",
+     "beklenen": "Örnek: A 0; B 0,3; C 0,5; D 1",
      "puan": 4,
      "oy_no": "29.1.",
      "puanlama": {
       "tam": "29.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Uygun durumlar tüm durumların bir parçasıdır; pay paydadan büyük olamaz.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Uygun durumlar tüm durumların bir parçasıdır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: A 0; B 0,3; C 0,5; D 1",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki kapının olasılığını doğru seçen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olasılığın hiçbir zaman negatif olamayacağını açıklayınız.",
-     "beklenen": "Uygun durum ve tüm durum sayıları sayma sayıları ya da 0'dır; oranları negatif olmaz.",
+     "kok": "**B kapısının açılmama olasılığının 1/2'den büyük mü küçük mü olduğunu gösteriniz.**",
+     "beklenen": "Büyüktür; B < 1/2 ise 1 − B > 1/2. Örneğin 1 − 0,3 = 0,7.",
      "puan": 3,
      "oy_no": "29.2.",
      "puanlama": {
       "tam": "29.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Uygun durum ve tüm durum sayıları sayma sayıları ya da 0'dır; oranları negatif olmaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Uygun durum ve tüm durum sayıları sayma sayıları ya da 0'dır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Büyüktür; B < 1/2 ise 1 − B > 1/2. Örneğin 1 − 0,3 = 0,7.",
+      "kismi": "KISMİ PUAN (1 PUAN): Büyük yazıp gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Olasılığın tam olarak 1 olduğu bir olay örneği veriniz.",
-     "beklenen": "Örnek: hilesiz zarda 7'den küçük sayı gelmesi",
+     "kok": "**C kapısı için birden çok değer yazılıp yazılamayacağını açıklayınız.**",
+     "beklenen": "Yazılamaz; p = 1 − p eşitliğini yalnız 0,5 sağlar.",
      "puan": 3,
      "oy_no": "29.3.",
      "puanlama": {
       "tam": "29.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: hilesiz zarda 7'den küçük sayı gelmesi",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «hilesiz zarda 7'den küçük sayı gelmesi»).",
+      "tam_cevap": "Yazılamaz; p = 1 − p eşitliğini yalnız 0,5 sağlar.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yazılamaz deyip 0,5'i belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Uygun durumlar tüm durumların bir parçasıdır; pay paydadan büyük olamaz.; b) Uygun durum ve tüm durum sayıları sayma sayıları ya da 0'dır; oranları negatif olmaz.; c) Örnek: hilesiz zarda 7'den küçük sayı gelmesi",
-   "ilke": "0 ≤ uygun durum ≤ tüm durum olduğundan 0 ≤ olasılık ≤ 1'dir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "eski_no": 29,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Örnek: A 0; B 0,3; C 0,5; D 1; b) Büyüktür; B < 1/2 ise 1 − B > 1/2. Örneğin 1 − 0,3 = 0,7.; c) Yazılamaz; p = 1 − p eşitliğini yalnız 0,5 sağlar."
   },
   {
    "no": 30,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 30,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K16 adım listesi",
-   "zorluk": "zor",
-   "uyaran": "yok",
+   "kurgu": "KG17",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "fabrika denetimi",
    "kok_tipi": "olumlu",
-   "kok": "Bir torbada başlangıçta aynı büyüklükte 5 sarı top vardır. Torbaya sırasıyla şu işlemler uygulanıyor: 1. adım: 5 mor top eklenir. 2. adım: 5 sarı top çıkarılır. 3. adım: 10 sarı top eklenir.",
+   "kok": "Bir fabrikada 1000 ürün denetlenmiş, hatalı ürün çıkma olasılığı üç aşamada azaltılmıştır. Başlangıçta 40 ürün hatalıdır; her aşamada hatalı ürün sayısı yarıya inmektedir.",
+   "ilke": "Hatalı ürün kaldıkça hatasız alma olasılığı 1'den küçüktür.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/030_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/030_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Başlangıçta ve her adımdan sonra sarı top çekme olasılığını yazınız.",
-     "beklenen": "Başlangıç 1; 1. adım 1/2; 2. adım 0; 3. adım 10/15 = 2/3",
-     "puan": 4,
+     "kok": "**Üç aşamanın sonundaki hatalı ürün sayılarını bulunuz.**",
+     "beklenen": "20, 10, 5",
+     "puan": 3,
      "oy_no": "30.1.",
      "puanlama": {
-      "tam": "30.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Başlangıç 1; 1. adım 1/2; 2. adım 0; 3. adım 10/15 = 2/3",
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 4 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «Başlangıç 1; 1. adım 1/2; 2. adım 0; 3. adım 10/15 = 2/3»).",
+      "tam": "30.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "20, 10, 5",
+      "kismi": "KISMİ PUAN (2 PUAN): İki aşamayı doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sarı top çekmenin kesin ve imkânsız olduğu durumları yazınız.",
-     "beklenen": "Kesin: başlangıç; imkânsız: 2. adım",
-     "puan": 3,
+     "kok": "**Üçüncü aşamadan sonra hatasız ürün alma olasılığını ondalık gösterimle yazınız.**",
+     "beklenen": "995/1000 = 0,995",
+     "puan": 4,
      "oy_no": "30.2.",
      "puanlama": {
-      "tam": "30.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kesin: başlangıç; imkânsız: 2. adım",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kesin») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "30.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "995/1000 = 0,995",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalı ürün olasılığını 0,005 bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bütün adımlarda sarı top çekme olasılığının 0 ile 1 arasında (0 ve 1 dâhil) kaldığını gösteriniz.",
-     "beklenen": "1, 1/2, 0, 2/3 değerlerinin hepsi 0 ≤ P ≤ 1 aralığındadır.",
+     "kok": "**Bu ürünlerden hatasız almanın kesinleşmesi için hatalı ürün sayısının kaç olması gerektiğini açıklayınız.**",
+     "beklenen": "0; o zaman 1000/1000 = 1 olur.",
      "puan": 3,
      "oy_no": "30.3.",
      "puanlama": {
       "tam": "30.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1, 1/2, 0, 2/3 değerlerinin hepsi 0 ≤ P ≤ 1 aralığındadır.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1, 1/2, 0, 2/3 değerlerinin hepsi 0 ≤ P ≤ 1 aralığındadır») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "0; o zaman 1000/1000 = 1 olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): 0 yazıp olasılığa bağlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Başlangıç 1; 1. adım 1/2; 2. adım 0; 3. adım 10/15 = 2/3; b) Kesin: başlangıç; imkânsız: 2. adım; c) 1, 1/2, 0, 2/3 değerlerinin hepsi 0 ≤ P ≤ 1 aralığındadır.",
-   "ilke": "İşlemler değişse de olasılık değeri 0 ile 1 arasında kalır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "eski_no": 30,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 20, 10, 5; b) 995/1000 = 0,995; c) 0; o zaman 1000/1000 = 1 olur."
   },
   {
    "no": 31,
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 31,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle",
+   "kurgu": "KG2",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "alfabeden harf",
    "kok_tipi": "olumlu",
-   "kok": "Bir torbaya toplam 10 top konacaktır. Toplar yalnız kırmızı, mavi ve yeşil renklerden seçilecek; her renkten top konması zorunlu değildir.",
+   "kok": "Bir öğrenci, \"Alfabemizden rastgele seçilen bir harfle başlayan Türkçe sözcük bulunması kesin değildir.\" diyor. 29 harfin her birinin seçilme şansı aynıdır.",
+   "ilke": "Tek bir uygun olmayan harf kesinliği bozar.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kırmızı top çekme olasılığı 1 olan bir torba oluşturunuz.",
-     "beklenen": "10 kırmızı top",
+     "kok": "**Öğrencinin yorumunu destekleyen harfi yazınız.**",
+     "beklenen": "Ğ; bu harfle başlayan sözcük yoktur.",
      "puan": 3,
      "oy_no": "31.1.",
      "puanlama": {
       "tam": "31.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10 kırmızı top",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Ğ; bu harfle başlayan sözcük yoktur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Böyle bir harf bulunduğunu yazıp harfi belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Mavi top çekme olasılığı 0, kırmızı top çekme olasılığı 3/10 olan bir torba oluşturunuz.",
-     "beklenen": "3 kırmızı, 7 yeşil top",
+     "kok": "**Bu olayın olasılığını ve 1'den farkını yazınız.**",
+     "beklenen": "28/29; fark 1/29",
      "puan": 4,
      "oy_no": "31.2.",
      "puanlama": {
       "tam": "31.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3 kırmızı, 7 yeşil top",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («3 kırmızı, 7 yeşil top») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "28/29; fark 1/29",
+      "kismi": "KISMİ PUAN (2 PUAN): Değerlerden birini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Her üç rengin de çekilme olasılığının 0 ile 1 arasında (0 ve 1 hariç) olduğu bir torba oluşturunuz.",
-     "beklenen": "Örnek: 5 kırmızı, 3 mavi, 2 yeşil",
+     "kok": "**Seçilen harfin ünlü ya da ünsüz olması olayının türünü açıklayınız.**",
+     "beklenen": "Kesin; her harf ünlü ya da ünsüzdür.",
      "puan": 3,
      "oy_no": "31.3.",
      "puanlama": {
       "tam": "31.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 5 kırmızı, 3 mavi, 2 yeşil",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («5 kırmızı, 3 mavi, 2 yeşil») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Kesin; her harf ünlü ya da ünsüzdür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kesin yazıp açıklama yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 10 kırmızı top; b) 3 kırmızı, 7 yeşil top; c) Örnek: 5 kırmızı, 3 mavi, 2 yeşil",
-   "ilke": "Olasılığın 0 ya da 1 olması için o renkten hiç top olmamalı ya da bütün toplar o renkte olmalıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "eski_no": 31,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) Ğ; bu harfle başlayan sözcük yoktur.; b) 28/29; fark 1/29; c) Kesin; her harf ünlü ya da ünsüzdür."
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 32,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG18",
+   "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "sahne lambaları",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıdaki tabloda dört olayın olasılıkları verilmiştir.",
+   "kok": "Bir okulda sahne ışığı için dört lamba denenmiştir. Lambaların her basışta yanma sayıları kaydedilmiştir. Gösteri için \"yanması kesin\" sayılacak lamba aranıyor.",
+   "ilke": "Denemelerdeki oran 1 olsa da gelecek deneme için yalnız güçlü bir tahmindir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/032_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/032_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Olasılığı en büyük ve en küçük olan olayları yazınız.",
-     "beklenen": "En büyük M (1), en küçük L (0)",
-     "puan": 3,
+     "kok": "**Her lambanın denemelerde yanma oranını yazınız.**",
+     "beklenen": "L1 48/50 = 0,96; L2 1; L3 0; L4 0,5",
+     "puan": 4,
      "oy_no": "32.1.",
      "puanlama": {
-      "tam": "32.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "En büyük M (1), en küçük L (0)",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («En büyük M (1), en küçük L (0)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "32.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "L1 48/50 = 0,96; L2 1; L3 0; L4 0,5",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki lambanın oranını doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olayları olasılıklarına göre küçükten büyüğe sıralayınız.",
-     "beklenen": "L, K, N, M",
+     "kok": "**Gösteri için önereceğiniz lambayı gerekçesiyle seçiniz.**",
+     "beklenen": "L2; bütün denemelerde yanmıştır, oranı 1'dir.",
      "puan": 3,
      "oy_no": "32.2.",
      "puanlama": {
       "tam": "32.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "L, K, N, M",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («L, K, N, M») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "L2; bütün denemelerde yanmıştır, oranı 1'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): L2'yi gerekçesiz yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tablodaki imkânsız ve kesin olayları yazınız.",
-     "beklenen": "L imkânsız, M kesin",
-     "puan": 4,
+     "kok": "**L2'nin gösteride yanmasının yine de tam olarak garanti olmayabileceğini açıklayınız.**",
+     "beklenen": "Deneme sayısı sınırlıdır; lamba ileride bozulabilir, denemeler geçmişi gösterir.",
+     "puan": 3,
      "oy_no": "32.3.",
      "puanlama": {
-      "tam": "32.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "L imkânsız, M kesin",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («L imkânsız, M kesin») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "32.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Deneme sayısı sınırlıdır; lamba ileride bozulabilir, denemeler geçmişi gösterir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Garanti olmadığını nedensiz yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) En büyük M (1), en küçük L (0); b) L, K, N, M; c) L imkânsız, M kesin",
-   "ilke": "Olasılık değerleri 0 ile 1 arasında karşılaştırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "Olay",
-     "K",
-     "L",
-     "M",
-     "N"
-    ],
-    "satirlar": [
-     [
-      "Olasılık",
-      "0,25",
-      "0",
-      "1",
-      "4/5"
-     ]
-    ]
-   },
-   "eski_no": 32,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) L1 48/50 = 0,96; L2 1; L3 0; L4 0,5; b) L2; bütün denemelerde yanmıştır, oranı 1'dir.; c) Deneme sayısı sınırlıdır; lamba ileride bozulabilir, denemeler geçmişi gösterir."
   },
   {
    "no": 33,
    "tur": "açık uçlu",
-   "oyss_kalip": "K14 model çizdir",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 33,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "kurgu": "KG12",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "gösterim tablosu",
    "kok_tipi": "olumlu",
-   "kok": "Altı eş dilimli bir çark çizilip dilimler boyanacaktır.",
+   "kok": "Bir öğrenci üç sayıyı aynı olasılığın farklı gösterimleri olarak yazmak istemiş, ama her satırda bir gösterimi yanlış yazmıştır.",
+   "ilke": "Aynı olasılık kesir, ondalık ve yüzdeyle aynı değeri gösterir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/033_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/033_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kırmızı gelme olasılığı 0 olan bir çark çiziniz.",
-     "beklenen": "Örnek: hiç kırmızı dilim olmayan çark",
-     "puan": 3,
+     "kok": "**Her satırdaki yanlış gösterimi, kesri doğru kabul ederek belirleyiniz.**",
+     "beklenen": "1. satırda 0,34; 2. satırda %10; 3. satırda 0,5",
+     "puan": 4,
      "oy_no": "33.1.",
      "puanlama": {
-      "tam": "33.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: hiç kırmızı dilim olmayan çark",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "33.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1. satırda 0,34; 2. satırda %10; 3. satırda 0,5",
+      "kismi": "KISMİ PUAN (2 PUAN): İki satırı doğru belirleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Mavi gelme olasılığı 1 olan bir çark çiziniz.",
-     "beklenen": "Altı dilimin hepsi mavi",
-     "puan": 3,
+     "kok": "**Doğru gösterimleri yazınız.**",
+     "beklenen": "3/4 = 0,75; 8/8 = %100; 1/20 = 0,05",
+     "puan": 4,
      "oy_no": "33.2.",
      "puanlama": {
-      "tam": "33.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Altı dilimin hepsi mavi",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "33.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "3/4 = 0,75; 8/8 = %100; 1/20 = 0,05",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki gösterimi doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yeşil gelme olasılığı 0 ile 1/2 arasında olan bir çark çiziniz ve olasılığı yazınız.",
-     "beklenen": "Örnek: 2 yeşil, 4 mavi dilim; 2/6 = 1/3",
-     "puan": 4,
+     "kok": "**Tablodaki kesin olayı belirtiniz.**",
+     "beklenen": "8/8; değeri 1'dir.",
+     "puan": 2,
      "oy_no": "33.3.",
      "puanlama": {
-      "tam": "33.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: 2 yeşil, 4 mavi dilim; 2/6 = 1/3",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "33.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "8/8; değeri 1'dir.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: hiç kırmızı dilim olmayan çark; b) Altı dilimin hepsi mavi; c) Örnek: 2 yeşil, 4 mavi dilim; 2/6 = 1/3",
-   "ilke": "Olasılık değeri dilim sayılarıyla modellenir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "eski_no": 33,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 1. satırda 0,34; 2. satırda %10; 3. satırda 0,5; b) 3/4 = 0,75; 8/8 = %100; 1/20 = 0,05; c) 8/8; değeri 1'dir."
   },
   {
    "no": 34,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
-   "zorluk": "kolay",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 34,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle",
+   "kurgu": "KG1",
+   "zorluk": "zor",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "P ve R olayları",
    "kok_tipi": "olumlu",
-   "kok": "Can: \"Olasılığı 0 olan bir olay hiçbir zaman gerçekleşmez; olasılığı 0'a çok yakın olan bir olay ise gerçekleşebilir.\" diyor.",
+   "kok": "P ve R iki olaydır. Doğruda P'nin gerçekleşme, R'nin gerçekleşmeme olasılığı işaretlenmiştir.",
+   "ilke": "Gerçekleşme ile gerçekleşmeme olasılıkları ters yönde değişir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/034_dogru.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/034_dogru.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Olasılığı 0 olan bir olay örneği vererek yorumun ilk kısmını destekleyiniz.",
-     "beklenen": "Örnek: hilesiz zarda 7 gelmesi; zarda 7 yoktur.",
-     "puan": 3,
+     "kok": "**P'nin gerçekleşmeme, R'nin gerçekleşme olasılığını bulunuz.**",
+     "beklenen": "P: 1 − 0,7 = 0,3; R: 1 − 0,4 = 0,6",
+     "puan": 4,
      "oy_no": "34.1.",
      "puanlama": {
-      "tam": "34.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: hilesiz zarda 7 gelmesi; zarda 7 yoktur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («hilesiz zarda 7 gelmesi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "34.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "P: 1 − 0,7 = 0,3; R: 1 − 0,4 = 0,6",
+      "kismi": "KISMİ PUAN (2 PUAN): Olasılıklardan birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Olasılığı 0'a çok yakın ama 0 olmayan bir olay örneği veriniz.",
-     "beklenen": "Örnek: 1–100 numaralı kartlardan 1 çekilmesi (1/100)",
-     "puan": 4,
+     "kok": "**Hangi olayın gerçekleşmesinin daha olası olduğunu yazınız.**",
+     "beklenen": "P; 0,7 > 0,6",
+     "puan": 3,
      "oy_no": "34.2.",
      "puanlama": {
-      "tam": "34.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: 1–100 numaralı kartlardan 1 çekilmesi (1/100)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1–100 numaralı kartlardan 1 çekilmesi (1/100)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "34.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "P; 0,7 > 0,6",
+      "kismi": "KISMİ PUAN (1 PUAN): P yazıp değerleri karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu iki olayı imkânsız ve olası olarak sınıflandırınız.",
-     "beklenen": "İlk olay imkânsız, ikinci olay olası",
+     "kok": "**R'nin noktası sola kaydırılırsa R'nin gerçekleşme olasılığının nasıl değişeceğini açıklayınız.**",
+     "beklenen": "Artar; gerçekleşmeme olasılığı azaldıkça 1 − p büyür.",
      "puan": 3,
      "oy_no": "34.3.",
      "puanlama": {
       "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "İlk olay imkânsız, ikinci olay olası",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («İlk olay imkânsız, ikinci olay olası») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Artar; gerçekleşmeme olasılığı azaldıkça 1 − p büyür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Artar yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: hilesiz zarda 7 gelmesi; zarda 7 yoktur.; b) Örnek: 1–100 numaralı kartlardan 1 çekilmesi (1/100); c) İlk olay imkânsız, ikinci olay olası",
-   "ilke": "Olasılığı 0 olan olay imkânsızdır; 0'dan büyük olan olay ne kadar küçük olursa olsun olasıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "eski_no": 34,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) P: 1 − 0,7 = 0,3; R: 1 − 0,4 = 0,6; b) P; 0,7 > 0,6; c) Artar; gerçekleşmeme olasılığı azaldıkça 1 − p büyür."
   },
   {
    "no": 35,
    "tur": "açık uçlu",
-   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
+   "surum": 3,
+   "eski_no": 35,
+   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K3 metinden tabloya",
+   "kurgu": "KG3",
    "zorluk": "orta",
-   "uyaran": "belge",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "kumandalı araba",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıda okul kantininin hazırladığı bir çekiliş duyurusu verilmiştir. Kutudan bakılmadan bir kupon çekilecektir.",
+   "kok": "Bir oyuncakçıda uzaktan kumandalı arabaların pil süreleri ölçülmüştür. Rafta 40 araba vardır; rastgele biri alınacaktır. Bütün arabaların süresi grafikteki üç gruptan birine girmektedir.",
+   "ilke": "Bütün gruplar birlikte kesin olayı oluşturur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/035_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/035_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kupon çeken birinin kalem kazanma olasılığını yazınız ve olayın türünü belirtiniz.",
-     "beklenen": "50/50 = 1; kesin",
-     "puan": 3,
+     "kok": "**Her grubun olasılığını tabloya geçirip toplamı bulunuz.**",
+     "beklenen": "30 dk 0,25; 45 dk 0,6; 60 dk 0,15; toplam 1",
+     "puan": 4,
      "oy_no": "35.1.",
      "puanlama": {
-      "tam": "35.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "50/50 = 1; kesin",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («50/50 = 1; kesin») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "35.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "30 dk 0,25; 45 dk 0,6; 60 dk 0,15; toplam 1",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki olasılığı doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kupon çeken birinin top kazanma olasılığını yazınız ve olayın türünü belirtiniz.",
+     "kok": "**\"Süresi 30 dakikadan az olan araba alınması\" olayının olasılığını ve türünü yazınız.**",
      "beklenen": "0; imkânsız",
      "puan": 3,
      "oy_no": "35.2.",
      "puanlama": {
       "tam": "35.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "0; imkânsız",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («0») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız olasılığı ya da yalnız türü yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kutuya 10 boş kupon eklenirse kalem kazanma olasılığı kaç olur? Bu durumda olay kesin midir?",
-     "beklenen": "50/60 = 5/6; kesin değildir, olasıdır.",
-     "puan": 4,
+     "kok": "**Toplamın 1 çıkmasının nedenini açıklayınız.**",
+     "beklenen": "Her araba üç gruptan tam birindedir; gruplardan birinden araba alınması kesindir.",
+     "puan": 3,
      "oy_no": "35.3.",
      "puanlama": {
-      "tam": "35.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "50/60 = 5/6; kesin değildir, olasıdır.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («50/60 = 5/6; kesin değildir, olasıdır») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "35.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Her araba üç gruptan tam birindedir; gruplardan birinden araba alınması kesindir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız araba sayılarının toplamının 40 olduğunu yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 50/50 = 1; kesin; b) 0; imkânsız; c) 50/60 = 5/6; kesin değildir, olasıdır.",
-   "ilke": "Bütün kuponlar aynı ödülü veriyorsa o ödülü kazanmak kesindir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 1,
-   "belge": {
-    "baslik": "KANTİN ÇEKİLİŞİ",
-    "satirlar": [
-     "Kutuda 50 kupon vardır.",
-     "Kuponların hepsinde \"Tebrikler, kalem kazandınız!\" yazmaktadır."
-    ]
-   },
-   "eski_no": 35,
-   "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak"
+   "beklenen": "a) 30 dk 0,25; 45 dk 0,6; 60 dk 0,15; toplam 1; b) 0; imkânsız; c) Her araba üç gruptan tam birindedir; gruplardan birinden araba alınması kesindir."
   }
  ]
 }
