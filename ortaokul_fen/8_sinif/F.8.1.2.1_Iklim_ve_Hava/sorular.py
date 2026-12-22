@@ -106,10 +106,10 @@ q("grafik_yorumlama","grafikli","kolay",
 "Grafikte yaz aylarında ortalama sıcaklık 25-28 °C, yağış ise 3-8 mm'dir; yazlar sıcak ve kurak geçer. Kış aylarında sıcaklık 10-11 °C civarında kalır ve yağış 230-240 mm'ye çıkar; kışlar ılık ve yağışlıdır. Bu özellikler 30 yıllık ortalamalardan çıkarıldığı için bir hava durumunu değil şehrin iklimini anlatır.","P01")
 # 2
 q("kavram_tanima","bağlam","kolay",
-"Akşam haberlerinde sunucu dört farklı cümle söylüyor.\n\n**Sunucunun cümlelerinden hangisi bir iklim bilgisidir?**",
+"Akşam haberlerini izleyen Derya, coğrafya ödevi için bir yerin iklimini anlatan bir cümle arıyor. Sunucunun söylediği dört cümleyi defterine not ediyor.\n\n**Derya'nın ödevinde kullanabileceği cümle aşağıdakilerden hangisidir?**",
 ["Antalya'da yazlar genellikle sıcak ve kurak geçer.","Yarın İstanbul'da öğleden sonra sağanak yağış bekleniyor.","Bu sabah Erzurum'da sıcaklık −18 °C'ye kadar düştü.","Hafta sonu Ege kıyılarında rüzgâr kuvvetli esecek."],
 [None,"Yarın beklenen yağış kısa süreli bir hava olayıdır; tahmin bilgisidir.","Bir sabaha ait ölçüm, o anki hava durumunu anlatır.","Hafta sonuna ait rüzgâr bilgisi kısa süreli bir hava tahminidir."],
-"İklim, geniş bir alanda uzun yıllar boyunca görülen hava olaylarının ortalamasıdır. \"Antalya'da yazlar genellikle sıcak ve kurak geçer.\" cümlesi uzun süreli ve genel bir durumu anlattığı için iklim bilgisidir. Diğer cümleler belirli bir güne, sabaha ya da hafta sonuna ait kısa süreli hava olaylarını anlatır.")
+"İklim, geniş bir alanda uzun yıllar boyunca görülen hava olaylarının ortalamasıdır. \"Antalya'da yazlar genellikle sıcak ve kurak geçer.\" cümlesi uzun süreli ve genel bir durumu anlattığı için iklim bilgisidir. Diğer cümleler belirli bir güne, sabaha ya da hafta sonuna ait kısa süreli hava olaylarını anlatır.",kurgu="KG18")
 # 3
 def _p02(ax):
     s=["06","08","10","12","14","16","18","20","22"]; v=[9,12,17,21,24,23,19,15,12]
@@ -146,16 +146,14 @@ q("olumsuz_kok","görselli","orta",
 [None,"Beş günün dördünde yağmur ya da sağanak vardır; bu kartlardan söylenebilir.","Kartlardaki en yüksek değerler 12 ile 15 °C arasındadır.","Çarşamba en yüksek sıcaklık 12 °C ile haftanın en düşüğüdür."],
 "Kartlar yalnız bir haftalık hava tahminini gösterir; bu bilgilerden o haftanın hava durumu hakkında çıkarım yapılabilir. Bir yerin \"her mevsim yağışlı\" olduğu ise iklimle ilgili bir yargıdır ve ancak uzun yıllar boyunca toplanan verilerle söylenebilir. Bu bilgi Trabzon için gerçekte doğru olsa da bu kartlardan çıkarılamaz.","P04")
 # 6
-q("hata_bulma","bağlam","orta",
-"Elif, fen defterine şu notu yazıyor: \"Dün Rize'de bütün gün yağmur yağdı. Bu da Rize'nin ikliminin yağışlı olduğunu gösterir.\" Öğretmeni notun sonucu doğru olsa da gerekçesinin hatalı olduğunu söylüyor.\n\n**Öğretmenin hatalı bulduğu nokta aşağıdakilerden hangisidir?**",
-["Bir günlük yağışın bir yerin iklimini belirlemek için yeterli sayılması",
- "Rize'nin ikliminin yağışlı olarak nitelendirilmesi",
- "Yağmurun bir hava olayı olarak kabul edilmesi",
- "İklim hakkında yağışa bakılarak bilgi edinilmeye çalışılması"],
-[None,"Öğretmen sonucun doğru olduğunu söylemiştir; Rize gerçekten her mevsim yağış alan bir iklime sahiptir.",
- "Yağmur gerçekten bir hava olayıdır; bu bilgi doğrudur.",
- "Yağış, iklimi belirleyen öğelerden biridir; yağışa bakmak doğru bir yaklaşımdır."],
-"Yağmur yağması bir günlük, kısa süreli bir hava olayıdır. Bir yerin iklimi ise uzun yıllar boyunca toplanan verilerin ortalamasıyla belirlenir. Elif'in sonucu (Rize'nin yağışlı bir iklime sahip olması) doğrudur, ancak bunu tek bir güne dayandırması hatalıdır; kurak bir iklime sahip bir yerde de bir gün yağmur yağabilir.")
+q(tip="hata_bulma",kalip="bağlam",z="orta",kurgu="KG11",
+k="Elif, okul bahçesinde hava sıcaklığını ölçmek için termometreyi öğle güneşi alan beton duvara asıyor ve 38 °C okuyor. Aynı anda okulun yanındaki meteoroloji istasyonu hava sıcaklığını 29 °C olarak bildiriyor. Elif, termometresinin bozuk olmadığından emin.\n\n**Elif'in hava sıcaklığını doğru ölçmek için yapması gereken değişiklik hangisidir?**",
+s=["Termometreyi gölgede, hava alan beyaz bir kutuya koymak","Termometreyi güneş alan siyah bir levhaya asmak","Ölçümü aynı duvarda daha uzun süre bekleyerek yapmak","Otuz yıl boyunca aynı duvarda ölçüm yapmak"],
+cel=[None,"Koyu yüzeyin sıcaklığı daha iyi gösterdiğini düşünür; siyah levha güneşte havadan daha çok ısınır.",
+"Farkın beklemeyle kapanacağını düşünür; güneş alan duvar ısınmayı sürdürdüğü için değer düşmez.",
+"İklim için gereken süreyi anlık ölçüme uygular; ölçümün yeri yanlışsa yıllarca yinelenmesi hatayı gidermez."],
+coz="Termometre güneş ışınlarını doğrudan aldığında ve ısınmış betona değdiğinde havanın değil, kendisinin ve duvarın sıcaklığını gösterir. Bu yüzden 38 °C, 29 °C'lik hava sıcaklığından yüksektir. Hava sıcaklığını ölçmek için termometre güneşten korunmalı, çevresinde hava dolaşmalıdır. Meteoroloji istasyonlarında bu amaçla içi hava alan beyaz siperler kullanılır.")
+
 # 7
 def _p05(ax):
     fig=ax.figure; ax.remove()
@@ -179,14 +177,14 @@ q("veri_yorumlama","grafikli","zor",
 GEM["P06"]=("""Three panels side by side, each a traditional rural house in a different region of Turkey, side view, natural colours. Panel 1: a two-storey wooden house in the green, rainy eastern Black Sea mountains with a very steep pitched roof, wide eaves, surrounded by tea bushes and dense green forest, light rain falling. Panel 2: a single-storey mud-brick (adobe) house in hot, dry south-eastern Turkey with a flat roof, very thick walls and small windows, dry yellow land and bright sun. Panel 3: a stone house in cold, snowy eastern Anatolia, low and compact, thick stone walls, small windows, deep snow around it and on the roof, a chimney with smoke. No people necessary, no text, no numbers.""",["1","2","3"])
 q("neden_sonuc","görselli","orta",
 "Türkiye'nin farklı bölgelerini gezen bir mimarlık öğrencisi, geleneksel evlerin fotoğraflarını çekiyor ve evlerin yapısındaki farklılıkları not ediyor.\n\n**1 numaralı evin çatısının çok dik yapılmasının en olası nedeni aşağıdakilerden hangisidir?**",
-["Bölgede yıl boyunca bol yağış düşmesi ve suyun çatıda birikmeden akması gereği",
+["Bölgede yıl boyunca bol yağış düşmesi",
  "Bölgede yazların çok sıcak ve kurak geçmesi",
  "Bölgede yıl boyunca hiç yağış görülmemesi",
  "O gün fotoğraf çekilirken yağmur yağıyor olması"],
 [None,"Sıcak ve kurak bölgelerde çatılar genellikle düz yapılır; 2 numaralı ev buna örnektir.",
  "Görselde 1 numaralı evin çevresi yemyeşildir ve çay bahçeleri vardır; bu bitki örtüsü bol yağışlı bir iklime işaret eder.",
  "Evler bir günün hava durumuna göre değil, bölgenin uzun yıllık iklimine göre inşa edilir."],
-"1 numaralı ev, çay bahçeleri ve yoğun ormanlarla çevrili, bol yağış alan bir bölgededir. Dik çatı, yağmur ve kar sularının çatıda birikmeden hızla akmasını sağlar. Evlerin yapısı o günkü hava olayına göre değil, bölgenin uzun yıllar boyunca süren iklimine göre biçimlenir; D seçeneği bu farkı gözden kaçırır. 2 numaralı evin düz damı ve kalın duvarları ise sıcak ve kurak iklime uyumu gösterir.","P06")
+"1 numaralı ev, çay bahçeleri ve yoğun ormanlarla çevrili, bol yağış alan bir bölgededir. Dik çatı, yağmur ve kar sularının çatıda birikmeden hızla akmasını sağlar. Evlerin yapısı o günkü hava olayına göre değil, bölgenin uzun yıllar boyunca süren iklimine göre biçimlenir; D seçeneği bu farkı gözden kaçırır. 2 numaralı evin düz damı ve kalın duvarları ise sıcak ve kurak iklime uyumu gösterir.","P06",kurgu="KG17",islev="Öğrenci evin çatısı ve çevresindeki bitki örtüsü bilgisini yalnız görselden alır.")
 # 9
 CIZ["P07"]=basinc_harita([(-1.9,0,"Y",""),(1.9,0,"A","")],[(-.6,1.05,.6,1.05,"1"),(.6,-1.15,-.6,-1.15,"2"),(-.55,-.6,-.55,.6,"3"),(.45,.6,.45,-.6,"4")])
 q("cizim_yorumlama","görselli","kolay",
@@ -232,11 +230,11 @@ q("neden_sonuc","görselli","orta",
 CIZ["P10"]=meltem(gunduz=False)
 q("varsayim","görselli","zor",
 "Bir kıyı kasabasında balıkçılar, gece denize açılırken rüzgârın karadan denize doğru estiğini biliyor. Bir fen öğretmeni, bu gece rüzgârını gösteren çizimi sınıfa getiriyor.\n\n**Kara ve deniz eşit hızda ısınıp soğusaydı çizimdeki durumla ilgili ne olurdu?**",
-["Kara ile deniz arasında sıcaklık ve basınç farkı oluşmayacağı için bu rüzgâr esmezdi.","Rüzgâr ters yönde, denizden karaya eserdi.","Rüzgâr aynı yönde ama daha kuvvetli eserdi.","Rüzgâr gündüz de karadan denize eserdi."],
+["İki yüzey arasında basınç farkı oluşmaz, rüzgâr esmezdi.","Rüzgâr ters yönde, denizden karaya eserdi.","Rüzgâr aynı yönde ama daha kuvvetli eserdi.","Rüzgâr gündüz de karadan denize eserdi."],
 [None,"Rüzgârın yönünü basınç farkı belirler; fark ortadan kalkarsa rüzgâr da ters dönmez, oluşmaz.",
  "Sıcaklık farkı ortadan kalkınca basınç farkı da kalkar; rüzgâr kuvvetlenmez.",
  "Gündüz de iki yüzey eşit ısınacağı için hiçbir yönde meltem oluşmaz."],
-"Gece kara denizden hızlı soğur; kara üzerindeki soğuk hava yüksek basınç, deniz üzerindeki görece ılık hava alçak basınç oluşturur ve rüzgâr karadan denize eser. Bu rüzgârın nedeni kara ile denizin farklı hızlarda ısınıp soğumasıdır. İki yüzey eşit hızda ısınıp soğusaydı aralarında sıcaklık, dolayısıyla basınç farkı oluşmaz ve meltem esmezdi.","P10")
+"Gece kara denizden hızlı soğur; kara üzerindeki soğuk hava yüksek basınç, deniz üzerindeki görece ılık hava alçak basınç oluşturur ve rüzgâr karadan denize eser. Bu rüzgârın nedeni kara ile denizin farklı hızlarda ısınıp soğumasıdır. İki yüzey eşit hızda ısınıp soğusaydı aralarında sıcaklık, dolayısıyla basınç farkı oluşmaz ve meltem esmezdi.","P10",kurgu="KG5",islev="Öğrenci gece esen rüzgârın yönü bilgisini yalnız görselden alır.")
 # 13
 CIZ["P11"]=tablo(["Şehir","Hava sıcaklığı (°C)","Bağıl nem (%)","Rüzgâr hızı (km/sa)","Gökyüzü"],[["Rize","18","88","8","Yağmurlu"],["Konya","24","32","14","Açık"],["İzmir","27","55","22","Az bulutlu"],["Van","12","41","30","Parçalı bulutlu"]],gen=(6,1.9))
 q("veri_yorumlama","tablolu","orta",
@@ -301,13 +299,19 @@ CIZ["P15"]=agac(["İklim, uzun yıllar boyunca geniş bir alanda görülen hava 
                  "Hava olayları dar bir alanda kısa sürede değişebilir.","Hava olayları ile iklim aynı anlama gelir.",
                  "Bir haftalık hava tahmini, bir şehrin iklimini gösterir.","Sis, bir iklim türüdür.",
                  "Rüzgâr alçak basınçtan yüksek basınca doğru eser.","Isınan hava yükselir."])
-q("dallanmis_agac","görselli","zor",
-"Bir öğretmen, iklim ve hava olaylarıyla ilgili bir dallanmış ağaç etkinliği hazırlıyor. Öğrenciler ilk ifadeden başlayıp ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["2","1","3","4"],
-[None,"Bir haftalık hava tahminini iklim bilgisi sanan öğrenci üçüncü kutuda D'yi seçer ve 1. çıkışa ulaşır.",
- "Hava olaylarının kısa sürede değişebildiğini bilmeyen öğrenci ikinci kutuda Y'yi seçer; sisi de bir iklim türü sanırsa 3. çıkışa ulaşır.",
- "İkinci kutuda Y'yi seçen ve sisin iklim türü olmadığını doğru bilen öğrenci 4. çıkışa ulaşır."],
-"İlk ifade iklimin doğru tanımıdır (D). D oku \"Hava olayları dar bir alanda kısa sürede değişebilir.\" ifadesine gider; bu da doğrudur (D). Sonraki \"Bir haftalık hava tahmini, bir şehrin iklimini gösterir.\" ifadesi yanlıştır, çünkü bir haftalık veri iklimi göstermez; Y oku 2. çıkışa ulaşır. 1. çıkış en güçlü çeldiricidir ve hava tahmini ile iklimi karıştıran öğrencinin ulaştığı çıkıştır.","P15")
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P15",kurgu="KG5",
+ k="Sinop'ta oturan Barış, \"Bu haftaki yağmur tahminine bakarak şehrimizin ikliminin yağışlı olduğunu söyleyebilirim.\" diyor. Barış iklimin tanımını ezberlemiş; havanın dar bir alanda kısa sürede değişebildiğini de biliyor.\n\n**Barış, ağaçta bu düşünceleriyle ilerlerse hangi çıkışa ulaşır?**",
+ s=["1",
+ "2",
+ "3",
+ "4"],
+ cel=[None,
+ "Barış'ın bir haftaya bakıp iklim hakkında karar verdiği gözden kaçmış, son ifadeye Y dediği sanılmıştır.",
+ "Barış'ın hava olaylarının kısa sürede değiştiğini bilmediği ve sisi iklim türü saydığı sanılmıştır; sözleri bunu göstermez.",
+ "İkinci ifadeye Y dendiği varsayılmış, ardından sis ifadesi doğru değerlendirilmiştir; Barış'ın yolu sis kutusundan geçmez."],
+ coz="Barış iklimin tanımını bildiği için ilk ifadeye, havanın çabuk değiştiğini bildiği için ikinci ifadeye D der. \"Bir haftalık hava tahmini, bir şehrin iklimini gösterir.\" ifadesi kendi düşüncesidir; ona da D diyerek 1. çıkışa ulaşır. İklim, uzun yılların verisiyle belirlenir; doğru yol 2. çıkışa gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1"))
 # 19
 CIZ["P16"]=klimagramlar([("K",[6,7,8,11,15,20,22,22,19,15,11,8],[220,190,150,110,90,80,70,90,150,220,230,240]),
                           ("L",[10,11,13,16,20,25,28,28,25,20,15,11],[210,140,90,45,25,8,3,4,15,70,140,220]),
@@ -337,13 +341,14 @@ q("hipotez_sinama","grafikli","zor",
  "30 yıllık ortalama hava olayı değil, iklimi yansıtan bir değerdir."],
 "Mevsim normali, o döneme ait uzun yıllık (30 yıllık) ortalamadır; grafikte kesikli çizgiyle 26 °C olarak gösterilmiştir. Haftanın bütün günlerinde ortalama sıcaklık 31-36 °C arasında, yani normalin üzerindedir; haber doğrudur. Ancak bir haftalık sıcak hava, şehrin ikliminin değiştiğini göstermeye yetmez; B seçeneği hava olayını iklim değişimi sanan öğrencinin seçeneğidir.","P17")
 # 21
-q("gorus_degerlendirme","bağlam","orta",
-"Nisan ortasında Ankara'ya beklenmedik bir kar yağıyor. Pencereden karı izleyen iki öğrenci konuşuyor.\nEmre: \"Nisan'da kar yağdığına göre Ankara'nın iklimi değişti.\"\nZeynep: \"Bu kar bir hava olayı; Ankara'nın iklimini anlamak için uzun yılların Nisan ortalamalarına bakmak gerekir.\"\n\n**Öğrencilerin görüşleriyle ilgili hangisi doğrudur?**",
-["Zeynep haklıdır; tek bir kar yağışı iklimin değiştiğini göstermez.","Emre haklıdır; Nisan'da kar yağması iklim değişikliğinin kanıtıdır.","İkisi de haklıdır; kar hem hava olayı hem iklimdir.","İkisi de haksızdır; kar yağışı ne hava olayıdır ne iklimle ilgilidir."],
-[None,"Tek bir olaydan iklim hakkında genelleme yapılamaz; iklim uzun yıllık verilerle belirlenir.",
- "Kar yağışı bir hava olayıdır; iklim ise bu olayların uzun yıllık ortalamasıdır, ikisi aynı şey değildir.",
- "Kar yağışı bir hava olayıdır; Zeynep bunu doğru belirtmiştir."],
-"Kar yağışı kısa süreli ve dar bir alanda görülen bir hava olayıdır. Bir yerin iklimi ise uzun yıllar boyunca toplanan verilerin ortalamasıyla belirlenir; tek bir Nisan karı bu ortalamayı belirlemez. Zeynep hava olayı ile iklim arasındaki farkı doğru ortaya koymuştur. Emre'nin görüşü, tek bir olaydan genel bir sonuca varan aşırı genellemedir.")
+q(tip="gorus_degerlendirme",kalip="bağlam",z="orta",kurgu="KG18",
+k="Teleferikle dağa çıkan dört arkadaş, aşağıdan bulut olarak gördükleri beyaz kümenin içine girince çevrelerini göremez oluyor ve gözlüklerinin camı ıslanıyor.\nEmre: \"Bulut su buharından oluşur; ıslaklık buradan gelmez.\"\nZeynep: \"Bulut küçük su damlacıklarından oluşur; yere değen buluta sis denir.\"\nBora: \"Bulut dumandır; içine girince camlarımızı kirletti.\"\nSu: \"Bulutun içinde her zaman yağmur yağar; gözlüklerimiz bu yüzden ıslandı.\"\n\n**Gözlemi bilimsel olarak açıklayan öğrenci hangisidir?**",
+s=["Zeynep","Emre","Bora","Su"],
+cel=[None,"Su buharının görünmez bir gaz olduğunu atlar; beyaz görünen, yoğuşmuş su damlacıklarıdır.",
+"Beyaz görüntüyü dumana benzetir; dumanın içinde camda su birikmesi beklenmez.",
+"Islanmayı yalnız yağışla açıklar; bulut damlacıkları düşmeden havada asılı kalabilir."],
+coz="Su buharı görünmez. Hava soğuyunca su buharı yoğuşur ve havada asılı kalan küçük su damlacıkları oluşur; bulutun beyaz görünmesinin nedeni bu damlacıklardır. Damlacıklar gözlük camına değince camı ıslatır. Aynı oluşum yeryüzüne yakın olduğunda sis adını alır. Bu açıklamayı yapan öğrenci Zeynep'tir.")
+
 # 22
 q("karar_tercih","uzun şıklı","orta",
 "Günlük yaşamda bazı kararlar o günün hava durumuna, bazı kararlar ise bir yerin iklimine göre verilir.\n\n**Aşağıdaki kararlardan hangisi iklim bilgisine dayanarak verilmelidir?**",
@@ -385,12 +390,16 @@ def _p20(ax):
     _ok(ax,(.5,1.5),(.5,2.85),c="#e53935"); _ok(ax,(.7,3.0),(5.4,3.0),c="#e53935"); _ok(ax,(5.6,2.8),(5.6,.6),c="#1e88e5"); _ok(ax,(5.4,.35),(.9,.35),c="#1e88e5")
     for t,(x,y) in {"1":(.15,2.2),"2":(3,2.75),"3":(5.15,1.5),"4":(3,.55)}.items(): ax.text(x,y,t,fontsize=10,weight="bold",bbox=dict(boxstyle="circle,pad=.2",fc="#fff9c4",ec="#555"))
     ax.set_xlim(-.2,6.5); ax.set_ylim(-.2,3.4); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P20"]=(_p20,(4.6,2.6))
-q("model_benzetme","görselli","kolay",
-"Kış günü kaloriferin yandığı bir odada, perdeleri hareket ettiren hava akımının yönü oklarla gösteriliyor. Kırmızı oklar ılık, mavi oklar serin havayı temsil ediyor.\n\n**Odadaki hava döngüsü doğadaki hangi olayın en iyi modelidir?**",
-["Isınma farkından doğan basınç farkıyla rüzgârın oluşması","Su buharının yoğuşarak sis oluşturması","Bulut içinde dolunun oluşması","Kışın göllerin yüzeyinden donması"],
-[None,"Modelde su buharı ya da yoğuşma gösterilmemiştir.","Dolu oluşumu için donma ve buz katmanlarının büyümesi gerekir; modelde yoktur.","Modelde donma olayı yoktur; yalnız hava hareketi gösterilmiştir."],
-"Kalorifer üzerindeki hava ısınıp yükselir (1), tavan boyunca ilerler (2), soğuk pencerenin önünde soğuyup alçalır (3) ve zemin boyunca kalorifere geri döner (4). Isınan havanın yükseldiği, soğuyan havanın alçaldığı bu döngü, doğada sıcaklık farkının basınç farkı oluşturmasına ve havanın yüksek basınçtan alçak basınca hareket etmesine, yani rüzgâra karşılık gelir.","P20")
+
+CIZ["P71"]=cubuk(["Göl","Orman","Çayır","Sürülmüş\ntarla"],[19,23,27,34],"Yüzey sıcaklığı (°C)",ylim=(0,40),renk="#ffcc80")
+q(tip="karar_tercih",kalip="grafikli",z="orta",g="P71",kurgu="KG15",islev="Öğrenci yüzeylerin öğle saatindeki sıcaklıklarını yalnız görselden alır.",
+k="Yamaç paraşütü pilotu Mert, daha yükseğe çıkmak için yükselen hava akımı bulmak istiyor. Kalkıştan önce, uçacağı bölgedeki dört yüzeyin öğle saatindeki sıcaklıklarını gösteren grafiği inceliyor. Yüzeylerin üzerindeki hava, altındaki yüzeyle birlikte ısınıyor.\n\n**Mert'in yükselen hava akımını bulma olasılığının en yüksek olduğu yer hangisinin üzeridir?**",
+s=["Sürülmüş tarla","Göl","Orman","Çayır"],
+cel=[None,"Serin havanın yükseldiğini düşünür; soğuk hava ağırlaşarak alçalır.",
+"Ağaçların yüksek olmasını hava akımının yönüyle karıştırır; orman üzerindeki hava tarladakinden daha serindir.",
+"Sıcak yüzeyi arar ama grafiği sonuna kadar karşılaştırmaz; 34 °C'lik tarla çayırdan daha sıcaktır."],
+coz="Isınan hava genleşir, yoğunluğu azalır ve yükselir; bu bölgede alçak basınç oluşur. Dört yüzey içinde sıcaklığı en yüksek olan 34 °C ile sürülmüş tarladır. Üzerindeki hava çevresindekinden daha çok ısındığı için yükselen hava akımının en güçlü olması beklenen yer burasıdır. Göl üzerinde ise hava daha serindir ve alçalma eğilimindedir.")
+
 # 26
 q("onculu","öncüllü","kolay",
 "Bir ders kitabında iklimle ilgili üç ifade yer alıyor.\n\nI. İklim, en az 30 yıllık hava olaylarının ortalamasıyla belirlenir.\nII. İklim, geniş bir alanı kapsar.\nIII. Bir yerin iklimi her gün değişir.\n\n**Ders kitabındaki ifadelerden hangileri doğrudur?**",
@@ -544,16 +553,22 @@ q("olumsuz_kok","görselli","orta",
  "3 numaralı uydu, geniş alanlardaki bulut dağılımını görüntüler."],
 "Fotoğraflardaki meteoroloji balonu, radar ve uydu, atmosferin o anki durumuyla ilgili veriler toplar; bu veriler kısa süreli hava tahminlerinde kullanılır. Bir bölgenin iklim özellikleri ise bu tür ölçümlerin 30 yıl gibi uzun bir süre boyunca kaydedilip ortalamalarının alınmasıyla belirlenir; tek bir ölçümden doğrudan elde edilemez.","P29")
 # 41
-q("karsilastirma","uzun şıklı","kolay",
-"Bir öğrenci, hava olayları ile iklimi karşılaştıran bir kavram tablosu hazırlıyor.\n\n**Öğrencinin tablosuna yazabileceği en doğru karşılaştırma aşağıdakilerden hangisidir?**",
-["Hava olayları dar alanda ve kısa sürede görülür; iklim geniş alanda uzun yılların ortalamasıdır.",
- "Hava olayları geniş alanda uzun yıllar sürer; iklim dar alanda kısa sürede değişir.",
- "Hava olayları yalnız yağışı, iklim ise yalnız sıcaklığı kapsar.",
- "Hava olayları ile iklim aynı şeydir; yalnız farklı sözcüklerle ifade edilir."],
-[None,"İki kavramın özellikleri yer değiştirmiştir.",
- "Hava olayları sıcaklık, nem, rüzgâr, yağış ve basıncı; iklim de bunların uzun yıllık ortalamalarını kapsar.",
- "İki kavram farklıdır; biri anlık durumu, öteki uzun yıllık ortalamayı anlatır."],
-"Hava olayları belirli bir yerde kısa süre içinde gözlenen sıcaklık, nem, rüzgâr, yağış ve basınç durumlarıdır; saatler içinde değişebilir. İklim ise geniş bir alanda uzun yıllar boyunca görülen hava olaylarının ortalamasıdır. B seçeneği iki kavramın özelliklerini yer değiştirerek yazar.")
+def _p72(ax):
+    ay=["O","Ş","M","N","M","H","T","A","E","E","K","A"]; A=[8,9,11,13,17,20,24,23,20,17,13,10]; B=[0,2,8,14,20,26,30,29,23,16,11,6]
+    for v,e,c,m in ((A,"A şehri (yıllık ortalama 15,4 °C)","#1565c0","-o"),(B,"B şehri (yıllık ortalama 15,4 °C)","#c62828","-s")):
+        ax.plot(range(12),v,m,c=c,ms=4.5,label=e)
+    for i in (0,6):
+        ax.text(i+(.25 if i==0 else 0),A[i]+(1 if i==0 else -3.2),str(A[i]),fontsize=9,color="#1565c0",ha="center"); ax.text(i+(.35 if i==0 else 0),B[i]+(-1.6 if i==0 else 1),str(B[i]),fontsize=9,color="#c62828",ha="center")
+    ax.set_xticks(range(12)); ax.set_xticklabels(ay); ax.set_ylim(-3,41); ax.set_xlabel("Aylar",fontsize=9.5); ax.set_ylabel("30 yıllık ortalama\nsıcaklık (°C)",fontsize=9.5); ax.grid(alpha=.3); ax.legend(fontsize=8.5,loc="upper left"); ax.spines[["top","right"]].set_visible(False)
+CIZ["P72"]=(_p72,(5.6,3.1))
+q(tip="karsilastirma",kalip="grafikli",z="zor",g="P72",kurgu="KG10",islev="Öğrenci iki şehrin aylık ortalama sıcaklıklarını yalnız görselden alır.",
+k="Bir gezi sitesinde şu cümle yazıyor: \"Yıllık ortalama sıcaklıkları aynı olan şehirlerin iklimi de aynıdır.\" Coğrafya öğrencisi Aslı, bu cümlenin yanlış olduğunu A ve B şehirlerinin 30 yıllık kayıtlarından hazırladığı grafikle göstermek istiyor.\n\n**Aslı'nın grafikten kanıt olarak göstermesi gereken bilgi hangisidir?**",
+s=["Ocak ile Temmuz arasındaki farkın A'da 16, B'de 30 °C olması","En sıcak ayın her iki şehirde de Temmuz olması","Nisan ortalamalarının birbirine yakın olması","Yıllık ortalamanın iki şehirde de 15,4 °C olması"],
+cel=[None,"İki şehrin benzeyen yönünü seçer; ortak özellik, iklimlerin farklı olduğunu göstermez.",
+"Grafikte çizgilerin yaklaştığı yeri kanıt sanır; benzer değerler sitedeki cümleyi destekler.",
+"Cümlenin çıkış noktasını kanıt olarak yineler; aynı ortalama farkı göstermez, gizler."],
+coz="Sitedeki cümleyi çürütmek için ortalamaları aynı olan iki şehrin iklimlerinin farklı olduğunu gösteren bir veri gerekir. A'da Ocak ortalaması 8 °C, Temmuz ortalaması 24 °C'dir; fark 16 °C'dir. B'de ise 0 °C'den 30 °C'ye çıkılır; fark 30 °C'dir. B'nin kışı daha soğuk, yazı daha sıcaktır. İklim, tek bir ortalamayla değil, yıl içindeki değişimle birlikte tanımlanmalıdır.")
+
 # 42
 def _p30(ax):
     yk=["0 m\n(sahil)","1000 m","2000 m","3000 m"]; v=[24,18,12,6]
@@ -572,14 +587,14 @@ q("veri_yorumlama","grafikli","orta",
 GEM["P31"]=("""Two panels side by side showing the same river valley with a village, a bridge and poplar trees, the same viewpoint. Panel 1 (early morning, cool, calm, no wind): a thick white fog fills the bottom of the valley so the village, bridge and trees are barely visible, only the hill tops stick out into the sunlight; a few droplets on the grass in the foreground. Panel 2 (late morning of the same day): the Sun is higher and warm, the fog has disappeared completely, the village, river and bridge are clearly visible under a clear sky. No text, no numbers.""",["Sabah 07.00","Sabah 11.00"])
 q("neden_sonuc","görselli","zor",
 "Bir köy fotoğrafçısı, sonbaharda aynı vadiyi aynı gün iki farklı saatte fotoğraflıyor. Köyün yaşlıları, rüzgârsız ve serin sabahlarda bu durumun sık yaşandığını söylüyor.\n\n**Fotoğraflardaki değişimin nedeni en doğru hangi seçenekte açıklanmıştır?**",
-["Gece soğuyan yere yakın havadaki su buharı yoğuşup sis oluşturmuş, Güneş havayı ısıtınca damlacıklar buharlaşıp sis dağılmıştır.",
+["Gece soğuyan havadaki su buharı yoğuşup sis oluşturmuş, hava ısınınca sis dağılmıştır.",
  "Sabah yağmur bulutları vadiye inmiş, öğleye doğru yağmur yağıp bulutlar boşalmıştır.",
  "Gece vadide kar yağmış, sabah güneşte eriyip görünmez olmuştur.",
  "Sis, havanın ısınmasıyla oluşan bir duman tabakasıdır; hava soğuyunca kaybolmuştur."],
 [None,"Fotoğraflarda yağmur yağdığına dair bir ipucu yoktur; vadideki beyaz tabaka yere yakın sistir.",
  "Görsellerde kar yoktur; çimenlerdeki damlacıklar ve beyaz tabaka sis olayına işaret eder.",
  "Sis duman değil, yoğuşmuş su damlacıklarıdır; ısınmayla oluşmaz, soğumayla oluşur."],
-"Gece yeryüzü ve yere yakın hava soğur; rüzgârsız havada su buharı yoğuşarak yere yakın küçük su damlacıkları oluşturur. Bu damlacıkların oluşturduğu tabaka sistir ve 07.00 fotoğrafındaki vadide görülmektedir. Güneş yükseldikçe hava ısınır, damlacıklar buharlaşır ve 11.00'de sis dağılmıştır. D seçeneği oluşum koşulunu ters kurmuştur.","P31")
+"Gece yeryüzü ve yere yakın hava soğur; rüzgârsız havada su buharı yoğuşarak yere yakın küçük su damlacıkları oluşturur. Bu damlacıkların oluşturduğu tabaka sistir ve 07.00 fotoğrafındaki vadide görülmektedir. Güneş yükseldikçe hava ısınır, damlacıklar buharlaşır ve 11.00'de sis dağılmıştır. D seçeneği oluşum koşulunu ters kurmuştur.","P31",kurgu="KG17",islev="Öğrenci vadinin iki saatteki görünümü bilgisini yalnız görselden alır.")
 # 44
 q("surec_siralama","öncüllü","zor",
 "Bir meteorolog, yaz aylarında görülen dolu yağışının oluşumunu anlatmak için aşağıdaki aşamaları karışık sırayla yazıyor.\n\n1. Buz tanesi güçlü hava akımıyla tekrar yukarı taşınır, üzerine yeni su damlaları donar.\n2. Bulut içindeki su damlası güçlü yükselici hava akımıyla soğuk katmanlara taşınıp donar.\n3. Yeterince ağırlaşan buz tanesi yere dolu olarak düşer.\n4. Donmuş tane aşağı inerken üzerine su damlaları yapışır.\n\n**Aşamaların doğru sırası aşağıdakilerden hangisidir?**",
@@ -589,28 +604,34 @@ q("surec_siralama","öncüllü","zor",
  "Tane yere düşmeden önce yukarı-aşağı hareketlerle büyür; düşme son aşamadır."],
 "Dolu, güçlü dikey hava akımlarının olduğu bulutlarda oluşur. Önce su damlası yükselici akımla soğuk katmanlara taşınıp donar (2). Aşağı inerken üzerine su damlaları yapışır (4); yeniden yukarı taşındığında bu su donar ve tane katman katman büyür (1). Tane, akımın taşıyamayacağı kadar ağırlaşınca yere dolu olarak düşer (3).")
 # 45
-CIZ["P32"]=basinc_harita([(-2.0,.6,"Y","K bölgesi"),(1.9,.6,"A","L bölgesi")],gen=(4.6,2.4),yl=(-1.0,1.8))
-q("varsayim","görselli","zor",
-"Hafta sonu için hazırlanan basınç haritasında K bölgesinde yüksek, L bölgesinde alçak basınç merkezi gösterilmiştir. Meteorolog, ertesi gün K'deki basıncın daha da artacağını, L'deki basıncın ise daha da azalacağını öngörüyor.\n\n**Meteoroloğun öngörüsü gerçekleşirse K ile L arasında esen rüzgâr için hangisi beklenir?**",
-["K'den L'ye doğru esmeye devam eder ve hızı artar.","L'den K'ye doğru esmeye başlar.","K'den L'ye doğru eser ama hızı azalır.","İki bölge arasında rüzgâr esmez."],
-[None,"Basınç farkının yönü değişmemektedir; rüzgâr yine yüksek basınçtan alçak basınca, K'den L'ye eser.",
- "Basınç farkı büyüdükçe rüzgârın hızı azalmaz, artar.",
- "Basınç farkı ortadan kalkmamakta, tersine büyümektedir; rüzgâr eser."],
-"Rüzgâr yüksek basınçtan alçak basınca doğru eser; bu yüzden şu anda K'den L'ye esmektedir. K'nin basıncı artar, L'ninki azalırsa iki bölge arasındaki basınç farkı büyür. Basınç farkı büyüdükçe rüzgârın hızı da artar; rüzgâr aynı yönde, daha kuvvetli eser.","P32")
+
+CIZ["P70"]=tablo(["Gün","K limanı (birim)","L limanı (birim)"],[["Pazartesi","1012","1008"],["Salı","1020","1006"],["Çarşamba","1004","1018"],["Perşembe","1010","1010"]],gen=(4.8,2.0))
+q(tip="karar_tercih",kalip="tablolu",z="zor",g="P70",kurgu="KG8",islev="Öğrenci iki limanın dört gündeki hava basınçlarını yalnız görselden alır.",
+k="Yelken takımı, K limanından L limanına bir günde ulaşmayı deneyecek. Kaptan, arkadan esen ve olabildiğince kuvvetli bir rüzgâr istiyor. İki limandaki hava basıncı tahminlerini inceleyip yola çıkılacak günü seçiyor.\n\n**Kaptanın seçmesi gereken gün hangisidir?**",
+sira=True,dogru="Salı",s=["Pazartesi","Salı","Çarşamba","Perşembe"],
+cel=["Rüzgârın yönünü doğru bulur ama basınç farkını karşılaştırmaz; bu gün fark yalnız 4 birimdir.",None,
+"En büyük farkı arar ama yönü önemsemez; basınç L'de yüksek olduğundan rüzgâr karşıdan eser.",
+"Basıncın eşit olduğu günü uygun hava sayar; basınç farkı olmayınca iki liman arasında rüzgâr beklenmez."],
+coz="Rüzgâr yüksek basınçtan alçak basınca doğru eser. K'den L'ye giderken rüzgârın arkadan gelmesi için basıncın K'de daha yüksek olması gerekir; bu koşulu pazartesi ve salı sağlar. Basınç farkı büyüdükçe rüzgâr kuvvetlenir. Pazartesi fark 1012 − 1008 = 4, salı 1020 − 1006 = 14 birimdir. Kaptan salı gününü seçmelidir.")
+
 # 46
-q("onculu","öncüllü","kolay",
-"Bir fen öğretmeni hava olaylarının özelliklerini tahtaya yazıyor.\n\nI. Kısa süre içinde değişebilir.\nII. Dar bir alanda görülebilir.\nIII. Uzun yıllık ortalamalar alınarak belirlenir.\n\n**Tahtadaki özelliklerden hangileri hava olaylarına aittir?**",
-ONC,["II de hava olaylarına aittir; örneğin bir mahallede yağmur yağarken yanındakinde yağmayabilir.",
- None,
- "III iklime ait bir özelliktir; hava olayları anlık olarak gözlenir.",
- "I de hava olaylarına aittir; ayrıca III iklime aittir."],
-"Hava olayları saatler içinde değişebilir (I) ve dar bir alanda görülebilir (II); örneğin şehrin bir semtinde sağanak yağarken başka bir semtinde güneş açık olabilir. Uzun yıllık ortalamalar alınarak belirlenen şey ise iklimdir (III).",sira=True,dogru="I ve II")
+q(tip="onculu",kalip="öncüllü",z="orta",kurgu="KG3",
+k="Bursa'da yaşayan Kerem'in telefonuna şu uyarı geliyor: \"Yarın 14.00-18.00 arasında kent merkezinde dolu bekleniyor. Sıcaklık, son 30 yılın mayıs ortalamasının 4 °C altında olacak.\" Kerem uyarıyla ilgili üç yorum yapıyor.\n\nI. Uyarıda kısa süreli ve dar bir alanda görülecek bir hava olayı bildirilmiştir.\nII. Uyarı hazırlanırken iklim verisinden de yararlanılmıştır.\nIII. Uyarı, Bursa'nın ikliminin soğuduğunu göstermektedir.\n\n**Kerem'in yorumlarından hangileri doğrudur?**",
+sira=True,dogru="I ve II",s=["Yalnız I","I ve II","II ve III","I, II ve III"],
+cel=["Uyarıyı yalnız hava durumu olarak görür; 30 yıllık mayıs ortalamasının bir iklim verisi olduğunu atlar.",None,
+"Ortalamanın altında kalmayı iklim değişikliği sayar ve dolunun yerini, saatini bildiren bölümü gözden kaçırır.",
+"Tek günlük sapmadan uzun süreli sonuç çıkarır; bir günün soğuk geçmesi 30 yıllık ortalamayı değiştirmez."],
+coz="Dolu, dört saatlik bir aralıkta ve kent merkezinde beklenmektedir; kısa süreli ve dar alanlı bir hava olayıdır (I doğru). Son 30 yılın mayıs ortalaması uzun süreli ölçümlere dayanan bir iklim verisidir ve karşılaştırma için kullanılmıştır (II doğru). Bir günün ortalamadan soğuk olması hava olayıdır, iklimin soğuduğunu göstermez (III yanlış).")
+
 # 47
-q("karar_tercih","bağlam","kolay",
-"Bir tarım uzmanı, yeni kurulacak bir çay bahçesi için Türkiye'de uygun bir yer araştırıyor.\n\n**Uzmanın bu kararında esas alması gereken bilgi aşağıdakilerden hangisidir?**",
-["Aday yerlerin uzun yıllık sıcaklık ve yağış ortalamaları","Aday yerlerin yarınki hava tahmini","Aday yerlerde geçen hafta ölçülen en yüksek sıcaklık","Aday yerlerde bugün yağmur yağıp yağmadığı"],
-[None,"Yarınki hava tahmini yalnız bir günün hava olaylarını gösterir.","Bir haftalık ölçüm o haftanın hava durumudur.","Bugünkü yağış kısa süreli bir hava olayıdır."],
-"Çay bitkisi uzun yıllar yaşar ve yıl boyunca bol yağış ile ılık kışlar ister. Bu nedenle uzman, aday yerlerin kısa süreli hava durumuna değil, uzun yıllık sıcaklık ve yağış ortalamalarına, yani iklimine bakmalıdır.")
+q(tip="karar_tercih",kalip="bağlam",z="kolay",kurgu="KG8",
+k="Belediyenin festival ekibi iki karar verecek. Birincisi, gelecek yıl yapılacak açık hava festivalinin hangi aya konacağıdır. İkincisi ise festivalden bir gün önce, sahnenin üstüne tente gerilip gerilmeyeceğidir.\n\n**Ekibin bu kararlarda sırasıyla yararlanması gereken bilgiler hangi seçenekte verilmiştir?**",
+s=["Uzun yıllık yağış ortalamaları – ertesi günün hava tahmini","Ertesi günün hava tahmini – uzun yıllık yağış ortalamaları","Bu yılın bir haftalık gözlemi – uzun yıllık yağış ortalamaları","Ertesi günün hava tahmini – geçen yılın aynı günündeki hava"],
+cel=[None,"Bilgi türlerini doğru seçer ama sırasını ters çevirir; bir günlük tahmin gelecek yılın ayını seçmeye yaramaz.",
+"Kısa bir gözlemi bütün yıla geneller ve bir günlük karar için ortalamaya bakar; ortalama yarın yağış olup olmayacağını söylemez.",
+"Geçen yıl aynı gün görülen havanın yineleneceğini düşünür; hava olayları yıldan yıla aynı günde değişebilir."],
+coz="Gelecek yılın ayını seçmek için o yerde hangi ayların genellikle az yağışlı geçtiği bilinmelidir; bu, uzun yılların ortalamasına, yani iklim bilgisine dayanır. Tente kararı ise yalnız ertesi günün yağışına bağlıdır; bunun için kısa süreli hava tahminine bakılır. Bu yüzden sıra, iklim verisi ve ardından hava tahmini olmalıdır.")
+
 # 48
 q("deney_tasarimi","uzun şıklı","zor",
 "Bir öğrenci, kara ve denizin farklı hızlarda ısındığını göstererek deniz melteminin nedenini açıklamak istiyor. Elinde iki özdeş cam kap, kum, su, iki termometre ve bir masa lambası var.\n\n**Öğrencinin kuracağı en uygun düzenek aşağıdakilerden hangisidir?**",
@@ -629,29 +650,40 @@ q("hata_bulma","bağlam","orta",
 [None,"Bir olayın haber yapılması bilimsel bir hata değildir.","Kar yağışı gerçekten bir hava olayıdır; bu doğru bir yaklaşımdır.","İklim değişikliği bilimsel bir kavramdır; hata kavramın kullanımında değil, kanıtın yetersizliğindedir."],
 "İklim, en az 30 yıllık verilerin ortalamasıyla belirlenir. Tek bir kışta kar yağmaması bir hava olayıdır ve iklimin değiştiğini kanıtlamaz; üstelik İzmir'in iklimi zaten kışları ılık geçen ve kar yağışının seyrek görüldüğü bir iklimdir. Başlık, kısa süreli bir gözlemden uzun süreli bir sonuca varan aşırı bir genelleme yapmaktadır.")
 # 50
-q("karsilastirma","bağlam","kolay",
-"İki arkadaştan Sena, \"Bugün Erzurum'da hava −15 °C.\" derken Kerem, \"Erzurum'da kışlar uzun ve çok soğuk geçer.\" diyor.\n\n**İki arkadaşın cümlelerinin karşılaştırılmasıyla ilgili hangisi doğrudur?**",
-["Sena hava durumundan, Kerem iklimden söz etmektedir.","Sena iklimden, Kerem hava durumundan söz etmektedir.","İkisi de iklimden söz etmektedir.","İkisi de hava durumundan söz etmektedir."],
-[None,"Kavramlar ters eşleştirilmiştir; belirli bir güne ait ölçüm hava durumunu anlatır.",
- "Sena'nın cümlesi yalnız bugüne aittir; iklim bilgisi değildir.",
- "Kerem'in cümlesi uzun yıllar boyunca görülen genel bir durumu anlatır; iklim bilgisidir."],
-"Sena belirli bir gündeki sıcaklığı söylemektedir; bu kısa süreli bir hava durumudur. Kerem ise Erzurum'da kışların genellikle nasıl geçtiğini, yani uzun yıllar boyunca tekrarlanan bir durumu anlatmaktadır; bu bir iklim bilgisidir.")
+def _p73(ax):
+    g=["Pzt","Sal","Çar","Per","Cum"]; v=[1019,1016,1008,1001,1012]
+    ax.plot(range(5),v,"-o",c="#283593",lw=1.8,ms=5)
+    for i,b in enumerate(v): ax.text(i+(.0 if i!=3 else 0),b+(1.4 if i!=3 else -2.8),str(b),ha="center",fontsize=9)
+    ax.set_xticks(range(5)); ax.set_xticklabels(["Pazartesi","Salı","Çarşamba","Perşembe","Cuma"],fontsize=9); ax.set_ylim(995,1025); ax.set_xlim(-.4,4.4); ax.set_ylabel("Hava basıncı (birim)",fontsize=9.5); ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
+CIZ["P73"]=(_p73,(5.0,2.9))
+q(tip="grafik_yorumlama",kalip="grafikli",z="orta",g="P73",kurgu="KG17",islev="Öğrenci hava basıncının günlere göre değişimini yalnız görselden alır.",
+k="Balıkçı Sena, teknesindeki barometreden her sabah hava basıncını okuyup beş günlük grafiğini çiziyor. Hafta boyunca yalnız bir gün kuvvetli yağış ve fırtına yaşanıyor.\n\n**Grafiğe göre fırtınanın yaşanmış olma olasılığı en yüksek gün ve nedeni hangi seçenekte verilmiştir?**",
+s=["Perşembe; alçak basınçta yükselen hava soğuyup bulut oluşturur.","Perşembe; alçak basınçta alçalan hava ısınıp bulut oluşturur.","Pazartesi; yüksek basınçta yükselen hava soğuyup bulut oluşturur.","Pazartesi; yüksek basınçta alçalan hava yağışı artırır."],
+cel=[None,"Günü doğru seçer ama hava hareketini ters kurar; alçak basınç alanında hava alçalmaz, yükselir.",
+"Bulutun oluşumunu doğru anlatır ama bunu yüksek basınca bağlar; yüksek basınçta hava alçalır.",
+"Basınç değerinin büyüklüğünü yağışın gücü sanır; alçalan havada bulut oluşumu zorlaşır, gökyüzü genellikle açıktır."],
+coz="Basınç, 1001 birimle en düşük değerine perşembe günü inmiştir. Alçak basınç alanında hava yükselir; yükseldikçe soğur, içindeki su buharı yoğuşur ve bulutlar oluşur. Bu da yağış olasılığını artırır. Pazartesi basınç en yüksektir; yüksek basınçta hava alçaldığı için genellikle açık hava beklenir.")
+
 
 # ===================== OYSS =====================
-def o(tip,z,k,p,g=None):
-    d=dict(tip=tip,z=z,k=k,p=p)
+def o(tip,z,k,p,g=None,**e):
+    d=dict(tip=tip,z=z,k=k,p=p); d.update(e)
     if g: d["g"]=g
     O.append(d)
 # O1 — deney tasarlatan
-GEM["P33"]=("""One panel: materials laid out on a white classroom table, seen from slightly above, all objects clearly separated. A clear plastic box with a transparent lid that has two round holes cut in it, a short white candle, a box of matches, a small bowl of ice cubes, two incense sticks, two small stick thermometers and a roll of tape. No people, no text, no numbers readable.""",["malzemeler"])
-o("deney_tasarimi","orta",
-"Fen kulübü, rüzgârın neden oluştuğunu bir modelle göstermek istiyor. Masada kapağında iki delik bulunan şeffaf bir kutu, mum, kibrit, bir kâse buz, tütsü, iki termometre ve bant var. Kulüp, kutunun içinde sıcak ve soğuk bölgeler oluşturup hava hareketini tütsü dumanıyla izleyecek.",
-[("Mumu ve buz kâsesini kutunun neresine koymalıdır? Bu yerleştirmenin amacını yazınız.","Mum bir deliğin tam altına, buz kâsesi diğer deliğin altına konur. Böylece kutunun bir tarafında sıcak (alçak basınçlı), diğer tarafında soğuk (yüksek basınçlı) bir bölge oluşur.",2,
-  "Yerleştirmeyi doğru yapıp sıcaklık ya da basınç farkı oluşturma amacını yazmayan cevap 1 puan."),
- ("Yanan tütsü hangi deliğin üstünde tutulmalıdır? Dumanın kutunun içinde izleyeceği yolu tarif ediniz.","Tütsü buzun bulunduğu deliğin üstünde tutulur. Duman bu delikten aşağı iner, kutunun tabanı boyunca mumun bulunduğu tarafa ilerler ve mumun üstündeki delikten yükselerek çıkar.",3,
-  "Tütsünün yerini doğru verip dumanın yolunu yalnız kısmen (yalnız iniş ya da yalnız çıkış) tarif eden cevap 2 puan; yalnız tütsünün yerini doğru veren cevap 1 puan."),
- ("Modeldeki duman hareketi doğadaki rüzgârla nasıl ilişkilendirilir?","Rüzgâr, sıcaklık farkının oluşturduğu basınç farkı nedeniyle havanın yüksek basınçlı (soğuk) bölgeden alçak basınçlı (sıcak) bölgeye doğru hareket etmesidir; kutunun tabanındaki duman hareketi bu yatay hava akımını temsil eder.",2,
-  "Havanın soğuk bölgeden sıcak bölgeye aktığını yazıp basınç farkından söz etmeyen cevap 1 puan.")],"P33")
+
+o(tip="deney_tasarimi",z="orta",kurgu="KG11",
+k="Aynı kentin Tepe ve Çay mahallelerinde oturan iki arkadaş, \"Aynı yağmur iki mahalleye eşit miktarda yağmayabilir.\" hipotezini sınamak istiyor. Ellerinde farklı ağız genişliklerinde kavanozlar, cetveller ve bant var. Yağmurun akşam başlayıp sabaha kadar süreceği bildiriliyor.",
+p=[("Arkadaşların iki mahallede kullanacağı kavanozların ve ölçümün hangi yönlerden aynı olması gerektiğini yazınız. En az iki özellik belirtiniz.",
+"Kavanozların ağız genişliği ve biçimi aynı olmalı, ikisi aynı anda dışarı konup aynı anda ölçülmelidir. Su yüksekliği aynı birimle ve aynı biçimde ölçülmelidir.",3,
+"Yalnız bir özellik yazan cevap 1 puan; iki özelliği yazıp birini 'aynı renk' gibi sonucu etkilemeyen bir özellik seçen cevap 2 puan."),
+("Kavanozların nereye yerleştirileceğini nedeniyle açıklayınız.",
+"Ağaç, saçak ve duvar altından uzak, açık ve düz bir yere konmalıdır; aksi hâlde yağmur kavanoza ulaşamaz ya da yapraklardan ek su damlar ve ölçüm yanlış olur.",2,
+"Açık alanı yazıp nedenini belirtmeyen cevap 1 puan."),
+("Sabah Tepe'de 18 mm, Çay'da 7 mm su ölçülüyor. Bu sonuçla hangi konuda yargıya varılamayacağını bir örnekle yazınız.",
+"Örnek: Tepe Mahallesi'nin ikliminin daha yağışlı olduğu söylenemez; tek gecelik ölçüm yalnız o geceki hava olayını gösterir. Hipotez ise desteklenmiştir.",2,
+"İklim yargısına varılamayacağını yazıp ölçümün tek geceye ait olduğunu belirtmeyen cevap 1 puan.")])
+
 # O2
 CIZ["P34"]=klimagramlar([("K şehri",[5,6,9,13,17,21,24,24,20,15,10,7],[190,160,130,90,60,35,20,25,60,120,170,200]),
                          ("L şehri",[-12,-10,-4,5,11,15,19,19,14,7,-1,-8],[25,25,35,50,70,55,30,25,25,35,30,25])],gen=(6,2.6))
@@ -673,12 +705,12 @@ def _p35(ax):
 CIZ["P35"]=vir((_p35,(5.2,2.8)))
 o("grafik_yorumlama","zor",
 "Belediyenin çevre biriminde çalışan bir uzman, ilçenin 1995-2024 yılları arasındaki yıllık ortalama sıcaklıklarını bir grafikte topluyor. Grafikte 2012 ve 2018 yılları ayrıca işaretlenmiştir.",
-[("2012 ve 2018 yıllarının diğer yıllardan farkı nedir?","2012 yılı ortalamanın belirgin biçimde altında (yaklaşık 12,4 °C), 2018 yılı ise belirgin biçimde üstünde (yaklaşık 15,6 °C) kalmıştır; bu iki yıl olağan dışı soğuk ve sıcak geçmiştir.",2,
+[("2012 ve 2018 yıllarının diğer yıllardan farkını grafikteki değerlerle açıklayınız.","2012 yılı ortalamanın belirgin biçimde altında (yaklaşık 12,4 °C), 2018 yılı ise belirgin biçimde üstünde (yaklaşık 15,6 °C) kalmıştır; bu iki yıl olağan dışı soğuk ve sıcak geçmiştir.",2,
   "Yıllardan yalnız birinin farkını doğru açıklayan cevap 1 puan."),
  ("Bir öğrenci 2018 verisine bakarak \"İlçenin iklimi sıcaklaştı.\" diyor. Grafiğin tamamına göre bu yorumu değerlendiriniz.","Yorum doğru değildir. 2018'den sonraki yıllarda sıcaklık yeniden ortalama çevresine dönmüştür; tek bir sıcak yıl iklimin değiştiğini göstermez. İklimin değiştiğini söylemek için uzun yıllar boyunca süren bir eğilim görülmelidir.",3,
   "Yorumun yanlış olduğunu belirtip yalnız \"tek yıl yetmez\" diyen ve grafikteki sonraki yıllara değinmeyen cevap 2 puan; yalnız \"yanlış\" diyen cevap 1 puan."),
  ("Bu ilçenin iklimini tanımlarken hangi değeri kullanmak daha doğru olur? Nedenini yazınız.","Yaklaşık 14,0 °C olan 30 yıllık ortalamayı kullanmak daha doğrudur; çünkü iklim uzun yıllar boyunca görülen hava koşullarının ortalamasıdır ve tek tek yıllardaki sapmalardan etkilenmez.",2,
-  "30 yıllık ortalamayı seçip nedenini açıklamayan cevap 1 puan.")],"P35")
+  "30 yıllık ortalamayı seçip nedenini açıklamayan cevap 1 puan.")],"P35",kurgu="KG3",islev="Öğrenci yıllık ortalama sıcaklıklar bilgisini yalnız görselden alır.")
 # O4
 def _p36(ax):
     ax.add_patch(Rectangle((-4,-1),4,1,fc="#64b5f6",ec="none")); ax.add_patch(Rectangle((0,-1),4,1.15,fc="#a1887f",ec="none"))
@@ -687,15 +719,19 @@ def _p36(ax):
     for x,t in ((-2,"Hava: 19 °C"),(2,"Hava: 11 °C")): ax.text(x,.9,t,ha="center",fontsize=10,bbox=dict(boxstyle="round",fc="white",ec="#555"))
     ax.text(-3.9,2.6,"Saat 03.00",fontsize=9.5,style="italic")
     ax.set_xlim(-4,4); ax.set_ylim(-1,3.0); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P36"]=(_p36,(5,2.6))
-o("neden_sonuc","orta",
-"Antalya kıyısındaki bir otelin bahçesinde gece saat 03.00'te deniz üzerindeki ve kara üzerindeki hava sıcaklıkları ölçülüyor. Gündüz ise kara, denizden daha sıcaktı.",
-[("Bu saatte hangi bölgenin üzerinde alçak basınç oluşur? Gerekçesiyle yazınız.","Deniz üzerinde alçak basınç oluşur. Deniz üzerindeki hava daha sıcaktır; ısınan hava yükselir ve yerdeki basınç azalır.",2,
-  "Bölgeyi doğru verip gerekçeyi yazmayan cevap 1 puan."),
- ("Yer yüzeyine yakın esen rüzgârın yönünü yazınız ve bu rüzgârın adını belirtiniz.","Rüzgâr karadan denize doğru eser; bu rüzgâra kara meltemi denir.",2,
-  "Yönü doğru verip adını yazmayan ya da adını doğru verip yönü ters yazan cevap 1 puan."),
- ("Gündüz ile gece rüzgâr yönünün değişmesinin nedeni nedir?","Kara gündüz denizden çabuk ısınır, gece de çabuk soğur. Bu yüzden gündüz kara, gece deniz daha sıcak olur; alçak basınç bölgesi yer değiştirdiği için rüzgârın yönü de değişir.",3,
-  "Kara ile denizin farklı ısınıp soğuduğunu yazıp basınç merkezinin yer değiştirdiğini belirtmeyen cevap 2 puan; yalnız \"sıcaklık değişir\" diyen cevap 1 puan.")],"P36")
+
+o(tip="neden_sonuc",z="orta",kurgu="KG5",
+k="Kayseri'nin üzerinde geniş bir bulut kümesi var. Aynı anda Erciyes Dağı'nın yüksek kesimindeki kayak merkezinde hava sıcaklığı −6 °C, kent merkezinde 5 °C ölçülüyor. Buluttan ayrılan kar taneleri iki yere doğru düşmeye başlıyor.",
+p=[("Kayak merkezinde ve kent merkezinde görülmesi beklenen yağış türlerini nedeniyle yazınız.",
+"Kayak merkezinde kar yağar, çünkü hava 0 °C'nin altındadır ve taneler erimez. Kent merkezinde yağmur görülür, çünkü taneler sıcaklığı 0 °C'nin üstündeki havadan geçerken erir.",3,
+"İki yağışı doğru yazıp sıcaklıkla ilişkilendirmeyen cevap 1 puan; yalnız bir yeri nedeniyle açıklayan cevap 2 puan."),
+("Gece kentte ve üzerindeki havada sıcaklık −3 °C'ye düşerse yağışta olacak değişikliği yazınız.",
+"Kar taneleri artık erimeden yere ulaşacağı için kent merkezinde de kar yağar.",2,
+"'Kar yağar' yazıp tanelerin erimemesine değinmeyen cevap 1 puan."),
+("Kentte görülen bu değişikliğin bir hava olayı mı, iklim değişikliği mi olduğunu gerekçesiyle belirtiniz.",
+"Hava olayıdır; birkaç saat içinde, sıcaklığın düşmesiyle ortaya çıkmıştır. İklim için uzun yılların verisi gerekir.",2,
+"'Hava olayı' yazıp süre ölçütünü kullanmayan cevap 1 puan.")])
+
 # O5
 def _p37(ax):
     ax.add_patch(FancyBboxPatch((0,0),10,5.4,boxstyle="round,pad=.1",fc="#fffde7",ec="#f9a825",lw=1.6))
@@ -722,18 +758,23 @@ o("karsilastirma","orta",
   "Üç yağışı doğru seçip ölçütü yazmayan cevap 2 puan; yağışlardan ikisini doğru seçen cevap 1 puan."),
  ("Çiy ile kırağının benzer ve farklı yönlerini birer cümleyle yazınız.","Benzerlik: İkisi de su buharının yerdeki soğuk cisimlerin yüzeyinde oluşmasıyla meydana gelir. Fark: Çiy sıvı damlalardan oluşur; kırağı ise sıcaklık 0 °C'nin altındayken su buharının doğrudan buz kristallerine dönüşmesiyle oluşur.",2,
   "Benzerlik ya da farktan yalnız birini doğru yazan cevap 1 puan."),
- ("Kış sabahlarında aynı bahçede bazen çiy, bazen kırağı görülmesinin nedeni nedir?","Belirleyici olan yüzeyin sıcaklığıdır. Yüzey sıcaklığı 0 °C'nin üstündeyse su buharı sıvı damlalara dönüşür (çiy), 0 °C'nin altındaysa buz kristallerine dönüşür (kırağı).",2,
-  "Sıcaklığın etkili olduğunu yazıp 0 °C sınırını belirtmeyen cevap 1 puan.")],"P38")
+ ("Kış sabahlarında aynı bahçede bazen çiy, bazen kırağı görülmesinin nedenini açıklayınız.","Belirleyici olan yüzeyin sıcaklığıdır. Yüzey sıcaklığı 0 °C'nin üstündeyse su buharı sıvı damlalara dönüşür (çiy), 0 °C'nin altındaysa buz kristallerine dönüşür (kırağı).",2,
+  "Sıcaklığın etkili olduğunu yazıp 0 °C sınırını belirtmeyen cevap 1 puan.")],"P38",kurgu="KG1",islev="Öğrenci hava olaylarının oluşum özellikleri bilgisini yalnız görselden alır.")
 # O7
-GEM["P39"]=("""Two panels side by side showing the same parked car windshield and the same garden hedge behind it, early morning, the same viewpoint. Panel 1 (a cold winter morning, clear sky): the windshield and the hedge leaves are covered with white, feathery ice crystals, a scraper lies on the bonnet, breath vapour visible from a person's mouth at the edge of the frame. Panel 2 (a mild autumn morning, clear sky): the windshield and hedge leaves are covered with many small round clear water droplets, some droplets running down the glass. Natural colours, realistic.""",["Kış sabahı","Sonbahar sabahı"])
-o("gozlem_yorumlama","kolay",
-"Bir apartman görevlisi, açık havada park edilmiş aynı arabanın camını iki farklı sabah fotoğraflıyor. İki gece de gökyüzü açık ve rüzgârsızdır.",
-[("Fotoğraflarda arabanın camında görülen olayların adlarını yazınız.","1. fotoğrafta kırağı, 2. fotoğrafta çiy görülmektedir.",2,
-  "Olaylardan yalnız birini doğru adlandıran cevap 1 puan."),
- ("Bu iki olay için havadaki su buharının nereden geldiğini ve neden camda toplandığını açıklayınız.","Su buharı çevredeki havada bulunur. Gece cam ve yapraklar ısı kaybederek havadan daha çok soğur; soğuk yüzeye değen su buharı yoğuşur ya da donar ve yüzeyde toplanır.",2,
-  "Su buharının havadan geldiğini yazıp yüzeyin soğuk olmasıyla ilişkilendirmeyen cevap 1 puan."),
- ("Bu olaylar bir hava olayı mıdır, yoksa iklim özelliği midir? Gerekçesiyle yazınız.","Hava olayıdır; çünkü belirli bir sabah, dar bir alanda ve kısa süreli olarak görülürler. Bir yerin iklimi ise uzun yıllar boyunca görülen hava olaylarının ortalamasıyla belirlenir.",2,
-  "Hava olayı olduğunu yazıp gerekçede süre ya da alan ölçütünü kullanmayan cevap 1 puan.")],"P39")
+
+GEM["P75"]=("Single wide panoramic illustration of one city seen from a high hill viewpoint. The LEFT half of the city is under a blue sunny sky with light buildings and dry streets. Over the RIGHT half of the city hangs one large dark grey rain cloud with visible slanting rain streaks falling on the buildings, wet dark streets. In the foreground on the hill a plain fabric wind-sock on a pole and a row of poplar trees are all clearly blown from the RIGHT toward the LEFT. No people, no landmarks. No arrows, no text, letters or numbers.",[])
+o(tip="gozlem_yorumlama",z="kolay",g="P75",kurgu="KG5",islev="Öğrenci kentin iki yanındaki hava olaylarını ve rüzgârın yönünü yalnız görselden alır.",
+k="Seyir terasından kentine bakan Nehir, evinin bulunduğu sol taraftaki mahallede çamaşırlarını balkona astığını hatırlıyor. Eve dönmesine bir saat var. Karşısındaki manzarayı inceleyip annesini arayıp aramamaya karar verecek.",
+p=[("Kentin sol ve sağ yanında o anda görülen havayı karşılaştırınız.",
+"Sol yanda hava güneşli ve kurudur; sağ yanda koyu bulutlar vardır ve yağmur yağmaktadır.",2,
+"Yalnız bir yanı doğru anlatan cevap 1 puan."),
+("Nehir'in mahallesinde bir saat içinde havanın nasıl değişebileceğini manzaradaki bir ipucuyla tahmin ediniz.",
+"Yağmur başlayabilir; rüzgâr tulumu ve ağaçlar rüzgârın sağdan sola estiğini gösteriyor. Rüzgâr yağmur bulutunu Nehir'in mahallesine doğru taşıyabilir.",3,
+"'Yağmur yağabilir' yazıp rüzgârın yönünden yararlanmayan cevap 1 puan; yönü yazıp bulutun taşınmasına bağlamayan cevap 2 puan."),
+("Büyük kentlerde semtlere göre ayrı hava tahmini yapılmasının nedenini açıklayınız.",
+"Hava olayları dar bir alanda görülebilir ve kısa sürede değişir; aynı anda bir semtte yağmur yağarken ötekinde güneş olabilir.",2,
+"Dar alan ya da kısa süre özelliklerinden birini yazan cevap 1 puan.")])
+
 # O8 — deney tasarlatan
 o("deney_tasarimi","zor",
 "Ayaz adlı öğrenci, çiyin havadaki su buharının soğuk bir yüzeyde yoğuşmasıyla oluştuğunu sınıfta göstermek istiyor. Elinde iki özdeş metal bardak, buz, oda sıcaklığında su, bir termometre ve bir kâğıt havlu bulunuyor.",
@@ -741,27 +782,36 @@ o("deney_tasarimi","zor",
   "İki düzeneği doğru tarif edip bardakların dışının kurulanmasından ya da aynı ortamda bekletilmesinden söz etmeyen cevap 2 puan; yalnız buzlu su bardağını tarif eden cevap 1 puan."),
  ("Bu deneyde bağımsız, bağımlı ve kontrol edilen değişkenleri yazınız.","Bağımsız değişken: Bardağın yüzey sıcaklığı. Bağımlı değişken: Bardağın dış yüzeyinde su damlacıklarının oluşup oluşmaması. Kontrol edilen değişkenler: Bardakların cinsi ve büyüklüğü, su miktarı, ortam ve bekleme süresi.",3,
   "Değişkenlerden ikisini doğru yazan cevap 2 puan, birini doğru yazan cevap 1 puan."),
- ("Bir arkadaşı, buzlu bardağın dışındaki damlaların bardağın içinden sızdığını söylüyor. Bu iddianın yanlış olduğunu deneyden yararlanarak nasıl gösterebilir?","İçine boya katılmış buzlu su kullanılabilir; dıştaki damlalar renksiz olursa içeriden sızmadığı anlaşılır. Ayrıca kontrol bardağında da su olduğu hâlde dışında damla oluşmaması, damlaların bardağın soğukluğundan kaynaklandığını gösterir.",2,
-  "Geçerli tek bir yol (boyalı su ya da kontrol bardağıyla karşılaştırma) öneren ama sonucun nasıl yorumlanacağını yazmayan cevap 1 puan.")])
+ ("Bir arkadaşı, buzlu bardağın dışındaki damlaların bardağın içinden sızdığını söylüyor. Bu iddianın yanlış olduğunu gösterecek bir deneme öneriniz.","İçine boya katılmış buzlu su kullanılabilir; dıştaki damlalar renksiz olursa içeriden sızmadığı anlaşılır. Ayrıca kontrol bardağında da su olduğu hâlde dışında damla oluşmaması, damlaların bardağın soğukluğundan kaynaklandığını gösterir.",2,
+  "Geçerli tek bir yol (boyalı su ya da kontrol bardağıyla karşılaştırma) öneren ama sonucun nasıl yorumlanacağını yazmayan cevap 1 puan.")],kurgu="KG11")
 # O9
-CIZ["P40"]=kartlar([("Cmt","Güneşli",24,13),("Paz","Gök gürültülü sağanak",17,11),("Pzt","Parçalı bulutlu",21,12),("Sal","Güneşli",25,14)],gen=(5,1.9))
-o("gunluk_yasam","kolay",
-"Bir okulun gezi komitesi, Mayıs ayında Kapadokya'ya yapılacak iki günlük gezi için hazırlık yapıyor. Komite bir hava tahmini uygulamasından dört günlük tahmini alıyor; ayrıca bölgenin iklimi hakkında bir ders kitabından bilgi topluyor.",
-[("Gezi hafta sonu yapılacaksa tahmine göre hangi gün için ek önlem alınmalıdır? Hangi önlemi önerirsiniz?","Pazar günü gök gürültülü sağanak beklendiği için ek önlem alınmalıdır. Öğrencilerin yağmurluk ya da şemsiye getirmesi ve açık hava etkinliklerinin o gün kapalı mekâna alınması önerilebilir.",2,
-  "Günü doğru belirleyip önlem önermeyen cevap 1 puan."),
- ("Komitenin ders kitabından topladığı bilgi ile uygulamadan aldığı bilgi arasındaki fark nedir?","Ders kitabındaki bilgi bölgenin iklimini, yani uzun yıllar boyunca görülen hava koşullarının ortalamasını anlatır. Uygulamadaki tahmin ise yalnız birkaç günlük hava durumunu gösterir.",2,
-  "Bir bilginin iklimle, diğerinin hava durumuyla ilgili olduğunu yazıp farkı açıklamayan cevap 1 puan."),
- ("Gezi altı ay sonraya ertelenseydi komite hangi bilgi kaynağına güvenerek hazırlık yapmalıydı? Nedenini yazınız.","İklim bilgisine güvenmeliydi. Hava tahmini yalnız yakın günler için yapılabilir; altı ay sonrası için bölgenin o mevsimdeki iklim özellikleri (sıcaklık ve yağış ortalamaları) yol gösterir.",3,
-  "İklim bilgisini seçip nedenini yalnız \"uzun süreli\" diye açıklayan cevap 2 puan; yalnız kaynağı doğru seçen cevap 1 puan.")],"P40")
+
+CIZ["P74"]=cubuk(["05.00","06.00","07.00","08.00","09.00","10.00"],[6,8,9,14,21,28],"Tahmin edilen rüzgâr hızı (km/sa)",ylim=(0,33),renk="#a5d6a7")
+o(tip="karar_tercih",z="kolay",g="P74",kurgu="KG13",islev="Öğrenci rüzgâr hızının saatlere göre tahminini yalnız görselden alır.",
+k="Kapadokya'da sıcak hava balonu işleten bir firma, güvenlik için rüzgâr hızı 10 km/sa'in altındayken uçuş yapıyor. Uçuş bir saat sürüyor ve balon, inene kadar bu koşulun sağlandığı bir saatte kalkmak zorunda. Firma ertesi gün için hazırlanan rüzgâr tahminini inceliyor.",
+p=[("Balonun bir saatlik uçuş için saat başlarından hangilerinde kalkabileceğini grafikteki değerlerle gerekçelendiriniz.",
+"05.00 ve 06.00'da kalkabilir. 05.00, 06.00 ve 07.00'de hız 6, 8 ve 9 km/sa'tir. 07.00'de kalkan balon 08.00'de inerken hız 14 km/sa'e çıkmış olur.",3,
+"07.00'yi de ekleyen cevap 2 puan; saatleri doğru yazıp değer kullanmayan cevap 2 puan; yalnız bir saati doğru yazan cevap 1 puan."),
+("Güneş yükseldikçe rüzgârın kuvvetlenmesini sıcaklık ve basınç farkından yararlanarak açıklayınız.",
+"Güneş yükseldikçe yeryüzünün farklı bölgeleri farklı miktarda ısınır; ısınan yerlerde hava yükselir, alçak basınç oluşur. Bölgeler arasındaki basınç farkı büyüdüğü için rüzgâr kuvvetlenir.",2,
+"Isınma farkını yazıp basınç farkıyla ilişkilendirmeyen cevap 1 puan."),
+("Firmanın gelecek yıl hangi aylarda uçuş programı açacağına karar verirken kullanması gereken bilgi türünü nedeniyle yazınız.",
+"İklim bilgisi, yani bölgenin uzun yıllık rüzgâr ve yağış ortalamaları; yarınki tahmin gelecek yılın ayları için bilgi vermez.",2,
+"'İklim' yazıp nedenini belirtmeyen cevap 1 puan.")])
+
 # O10
-o("siniflandirma","orta",
-"Meteoroloji Genel Müdürlüğünde çalışan bir meteorolog ile üniversitede çalışan bir iklim bilimci, okula gelerek mesleklerini tanıtıyor. Öğrencilere aşağıdaki görevler veriliyor:\n\nI. Yarın öğleden sonra kuvvetli rüzgâr için uyarı yayımlamak\nII. Son 60 yılda Türkiye'deki ortalama yağışın nasıl değiştiğini incelemek\nIII. Bu akşamki sağanak yağışın saatini tahmin etmek\nIV. Ağaç halkalarından geçmiş yüzyıllardaki kuraklık dönemlerini belirlemek",
-[("Görevleri meteorolog ve iklim bilimciye göre ayırınız.","Meteorolog: I ve III. İklim bilimci: II ve IV.",2,
-  "Görevlerden üçünü doğru eşleştiren cevap 1 puan."),
- ("Ayırma yaparken kullandığınız ölçütü açıklayınız.","Meteorolog kısa süreli hava olaylarını inceler ve birkaç günlük tahmin yapar. İklim bilimci ise uzun yıllara ait verileri inceleyerek bir bölgenin iklimini ve iklimdeki değişimleri araştırır.",2,
-  "Ölçüt olarak yalnız \"süre\" yazıp hangi mesleğin hangi süreyle çalıştığını açıklamayan cevap 1 puan."),
- ("İki meslek grubunun da kullandığı ortak bir veri kaynağı yazınız ve bu verinin her meslekte nasıl farklı kullanıldığını açıklayınız.","Meteoroloji istasyonlarının sıcaklık ve yağış ölçümleri iki meslekte de kullanılır. Meteorolog güncel ölçümleri yakın günlerin tahmininde; iklim bilimci aynı ölçümlerin uzun yıllar boyunca biriken kayıtlarını ortalamaları ve değişimleri bulmak için kullanır.",3,
-  "Ortak kaynağı doğru yazıp kullanım farkını yalnız bir meslek için açıklayan cevap 2 puan; yalnız ortak kaynağı yazan cevap 1 puan.")])
+o(tip="siniflandirma",z="orta",kurgu="KG9",
+k="Bir tarım sigortası şirketine gün içinde dört soru geliyor:\n1. Yarın sabah bağların üzerini örtmeli miyiz?\n2. Dolu sigortasının ücreti bu ilçede ne kadar olmalı?\n3. Dün öğleden sonra köyümüzde dolu yağdığını nasıl kanıtlarız?\n4. Bu ilçeye portakal bahçesi kurarsak don zararı görür mü?",
+p=[("Soruları, hava olaylarıyla ilgili kısa süreli bilgiyle cevaplanacaklar ve iklim verisiyle cevaplanacaklar olarak ayırınız.",
+"Kısa süreli hava bilgisi: 1 (hava tahmini) ve 3 (o günkü gözlem kaydı). İklim verisi: 2 ve 4 (uzun yılların dolu ve don kayıtları).",3,
+"Dört sorudan üçünü doğru yerleştiren cevap 2 puan; ikisini doğru yerleştiren cevap 1 puan."),
+("2. sorunun geçen yaz yaşanan tek bir dolu yağışına bakılarak cevaplanmasının doğuracağı yanlışı açıklayınız.",
+"Tek olay ilçede dolunun ne sıklıkta görüldüğünü göstermez. Ücret, olağan dışı bir yıla göre gereğinden yüksek ya da düşük belirlenebilir; uzun yılların kayıtları gerekir.",2,
+"'Yeterli değil' yazıp nasıl bir yanlış doğacağını belirtmeyen cevap 1 puan."),
+("Çiftçilerin sorabileceği, iklim verisi gerektiren yeni bir soru yazınız.",
+"Örnek: 'Bu ilçede ilkbaharın son donu genellikle hangi haftada görülür?'",2,
+"Belirli bir güne ya da haftaya ait hava tahmini isteyen soruya puan verilmez; konusu uygun ama uzun süre anlamı taşımayan soru 1 puan.")])
+
 # O11
 CIZ["P41"]=basinc_harita([(-2.0,.5,"Y","X bölgesi"),(1.9,.5,"A","Z bölgesi"),(0,-1.0,"Y","W bölgesi")],gen=(4.8,3.0),yl=(-1.9,1.8))
 o("cizim_yorumlama","zor",
@@ -776,12 +826,12 @@ o("cizim_yorumlama","zor",
 GEM["P42"]=("""One panel: a classroom experiment on a table, side view. Two identical shallow metal trays sit side by side touching each other: the left tray is filled with water, the right tray is filled with dark sand. A desk lamp with a bright bulb shines down mainly on both trays from above. A burning incense stick is held at table level exactly at the line where the two trays meet, and its grey smoke drifts horizontally clearly toward the SAND tray and then rises above the sand. No people's faces, no text, no numbers.""",["Su","Kum"])
 o("model_benzetme","orta",
 "Fen öğretmeni, kıyılarda gün içinde esen bir rüzgârı sınıfta modellemek için yan yana duran su ve kum tepsilerini bir lambayla 20 dakika ısıtıyor. Ardından iki tepsinin birleştiği yerde yanan bir tütsü tutuyor.",
-[("Modeldeki su tepsisi, kum tepsisi ve lamba gerçekte neyi temsil eder?","Su tepsisi denizi, kum tepsisi karayı, lamba Güneş'i temsil eder.",2,
+[("Modeldeki su tepsisinin, kum tepsisinin ve lambanın gerçekte neyi temsil ettiğini yazınız.","Su tepsisi denizi, kum tepsisi karayı, lamba Güneş'i temsil eder.",2,
   "Üç öğeden ikisini doğru eşleştiren cevap 1 puan."),
  ("Tütsü dumanının kum tepsisine doğru gidip yükselmesinin nedenini açıklayınız. Model hangi rüzgârı göstermektedir?","Kum sudan daha çabuk ısınır; kum üzerindeki hava ısınıp yükselir ve orada alçak basınç oluşur. Daha serin olan su üzerindeki hava kum tarafına doğru akar. Model gündüz esen deniz meltemini gösterir.",3,
   "Kumun daha çabuk ısındığını yazıp basınç farkını açıklamayan cevap 2 puan; yalnız rüzgârın adını doğru veren cevap 1 puan."),
- ("Lamba kapatılıp tepsiler uzun süre soğumaya bırakılırsa duman hareketinde nasıl bir değişiklik beklenir?","Kum sudan daha çabuk soğur; bir süre sonra su üzerindeki hava daha sıcak kalır. Bu durumda duman kum tarafından su tarafına doğru ilerler; bu, gece esen kara meltemini temsil eder.",2,
-  "Yönün tersine döneceğini yazıp nedenini açıklamayan cevap 1 puan.")],"P42")
+ ("Lamba kapatılıp tepsiler uzun süre soğumaya bırakılırsa duman hareketinde beklenen değişikliği nedeniyle yazınız.","Kum sudan daha çabuk soğur; bir süre sonra su üzerindeki hava daha sıcak kalır. Bu durumda duman kum tarafından su tarafına doğru ilerler; bu, gece esen kara meltemini temsil eder.",2,
+  "Yönün tersine döneceğini yazıp nedenini açıklamayan cevap 1 puan.")],"P42",kurgu="KG12",islev="Öğrenci tütsü dumanının izlediği yol bilgisini yalnız görselden alır.")
 # O13
 CIZ["P43"]=tablo(["Saat","Hava sıcaklığı (°C)","Bağıl nem (%)","Rüzgâr","Gözlem"],
     [["21.00","12","78","Hafif","Açık"],["00.00","9","88","Yok","Açık"],["03.00","7","96","Yok","Göl üstünde hafif pus"],["06.00","6","100","Yok","Yoğun sis"],["09.00","10","85","Hafif","Sis dağılıyor"],["12.00","15","62","Hafif","Açık"]],gen=(6,2.5))
@@ -789,25 +839,29 @@ o("veri_yorumlama","zor",
 "Eğirdir Gölü kıyısındaki bir köyde yaşayan Kaan, sonbaharda bir gece boyunca evinin bahçesindeki küçük hava istasyonunun ölçümlerini ve kendi gözlemlerini bir tabloya kaydediyor.",
 [("Sisin oluşmasına yol açan koşulları tablodaki iki veriyle açıklayınız.","Gece boyunca hava sıcaklığı 12 °C'den 6 °C'ye düşmüş, bağıl nem %100'e ulaşmıştır. Soğuyan havadaki su buharı yere yakın yerde yoğuşarak küçük su damlacıkları oluşturmuş ve sis meydana gelmiştir.",3,
   "Sıcaklık düşüşünü ve nem artışını yazıp yoğuşmadan söz etmeyen cevap 2 puan; verilerden yalnız birini kullanan cevap 1 puan."),
- ("Sabah 09.00'dan sonra sisin dağılmasının nedeni nedir?","Güneş'in ısıtmasıyla hava sıcaklığı artmış ve bağıl nem azalmıştır. Isınan havada damlacıklar yeniden buharlaşmış, ayrıca hafif rüzgâr sisi dağıtmıştır.",2,
+ ("Sabah 09.00'dan sonra sisin dağılmasının nedenini açıklayınız.","Güneş'in ısıtmasıyla hava sıcaklığı artmış ve bağıl nem azalmıştır. Isınan havada damlacıklar yeniden buharlaşmış, ayrıca hafif rüzgâr sisi dağıtmıştır.",2,
   "Isınmayı yazıp nem azalmasını ya da buharlaşmayı belirtmeyen cevap 1 puan."),
- ("Kaan, \"Bizim köyün iklimi sislidir.\" diyor. Bu yargıya varabilmesi için nasıl bir veri toplaması gerekir?","Tek gecelik gözlem iklim hakkında yargı için yeterli değildir. Kaan'ın uzun yıllar boyunca (en az 30 yıl) sisli gün sayısını gösteren verilere, örneğin meteoroloji istasyonunun kayıtlarına bakması gerekir.",2,
-  "Daha uzun süreli veri gerektiğini yazıp süre ya da veri kaynağı belirtmeyen cevap 1 puan.")],"P43")
+ ("Kaan, \"Bizim köyün iklimi sislidir.\" diyor. Bu yargıya varabilmesi için toplaması gereken veriyi belirtiniz.","Tek gecelik gözlem iklim hakkında yargı için yeterli değildir. Kaan'ın uzun yıllar boyunca (en az 30 yıl) sisli gün sayısını gösteren verilere, örneğin meteoroloji istasyonunun kayıtlarına bakması gerekir.",2,
+  "Daha uzun süreli veri gerektiğini yazıp süre ya da veri kaynağı belirtmeyen cevap 1 puan.")],"P43",kurgu="KG17",islev="Öğrenci gece boyunca ölçülen değerler bilgisini yalnız görselden alır.")
 # O14
-o("gorus_degerlendirme","orta",
-"Ocak ayında Ankara'da hava sıcaklığı bir hafta boyunca 15 °C'nin üzerinde seyrediyor. Sınıfta iki öğrenci bu durumu tartışıyor.\n\nBerk: \"Bu hafta bu kadar ılık geçtiğine göre Ankara'nın iklimi değişmiş. Artık Ankara'da kış soğuk geçmiyor.\"\nNil: \"Bir haftalık ılık hava iklimin değiştiğini göstermez. Ama bu tür ılık haftalar uzun yıllar boyunca giderek sıklaşırsa bu durum iklimde bir değişime işaret edebilir.\"",
-[("Hangi öğrencinin görüşü bilimsel olarak daha doğrudur? Gerekçesiyle yazınız.","Nil'in görüşü daha doğrudur. Bir haftalık sıcaklık bir hava olayıdır; iklim uzun yıllar boyunca görülen hava olaylarının ortalamasıyla belirlenir.",2,
-  "Nil'i seçip gerekçe yazmayan cevap 1 puan."),
- ("Berk'in görüşündeki hatayı \"süre\" kavramını kullanarak açıklayınız.","Berk, kısa süreli (bir haftalık) bir hava olayından uzun süreli bir sonuç (iklimin değiştiği) çıkarmıştır. İklim hakkında yargıya varmak için birkaç günlük değil, en az 30 yıllık verilere bakılmalıdır.",2,
-  "Kısa süreyi hatanın kaynağı olarak gösterip iklim için gereken süreyi belirtmeyen cevap 1 puan."),
- ("Nil'in görüşünü sınamak için hangi verileri toplamak ve nasıl karşılaştırmak gerekir?","Ankara'nın uzun yıllara ait Ocak ayı günlük sıcaklık kayıtları toplanır. Örneğin 1961-1990 ile 1991-2020 dönemlerinde 15 °C'yi aşan Ocak günlerinin sayısı karşılaştırılır; sayı belirgin biçimde artmışsa iklimde değişime işaret eder.",3,
-  "Uzun yıllık kayıtları önerip iki dönemin nasıl karşılaştırılacağını yazmayan cevap 2 puan; yalnız \"daha çok veri\" yazan cevap 1 puan.")])
+o(tip="gorus_degerlendirme",z="orta",kurgu="KG18",
+k="Kış turizmi üzerine çalışan iki öğrenci, bir kayak merkezinde üç gün boyunca tutulan kayıtları inceliyor:\n1. gün: sıcaklık −20 °C, nem çok düşük, kar kalınlığı artışı 1 cm\n2. gün: sıcaklık −3 °C, nem yüksek, kar kalınlığı artışı 25 cm\n3. gün: sıcaklık 4 °C, nem yüksek, yağmur yağdı\nBerk: \"Hava ne kadar soğuksa o kadar çok kar yağar.\"\nNil: \"Kar için havanın soğuk olması yetmez, yeterli su buharı da gerekir.\"",
+p=[("Hangi öğrencinin görüşünün kayıtlarla desteklendiğini iki günü karşılaştırarak yazınız.",
+"Nil'in görüşü desteklenir. 1. gün 2. günden çok daha soğuk olduğu hâlde nem düşük olduğu için yalnız 1 cm kar birikmiş, −3 °C'de nem yüksekken 25 cm birikmiştir.",3,
+"Nil'i seçip yalnız bir günün verisini kullanan cevap 2 puan; veri kullanmayan cevap 1 puan."),
+("3. gün nem yüksek olduğu hâlde kar yağmamasının nedenini açıklayınız.",
+"Sıcaklık 0 °C'nin üstünde olduğu için yağış yere sıvı hâlde, yağmur olarak ulaşmıştır.",2,
+"'Hava sıcaktı' yazıp yağışın sıvı hâlde düşmesine bağlamayan cevap 1 puan."),
+("Bu üç günlük kayda dayanarak merkezin iklimiyle ilgili yargıya varılıp varılamayacağını gerekçesiyle belirtiniz.",
+"Varılamaz; kayıtlar yalnız üç günün hava olaylarını gösterir. İklim için uzun yıllar boyunca tutulmuş kayıtların ortalaması gerekir.",2,
+"'Varılamaz' yazıp süreye değinmeyen cevap 1 puan.")])
+
 # O15 — deney/çözüm tasarlatan
 o("deney_tasarimi","zor",
 "Okul bahçesine bir hava istasyonu kuruldu. Fen kulübü, istasyonun ölçümlerini kullanarak \"Okulumuzun bulunduğu yerde hava olayları ile iklim arasındaki fark\" konulu bir proje yürütecek. Kulübün elinde istasyonun termometresi, yağış ölçeri, rüzgâr gülü ve ilçenin meteoroloji istasyonundan alınabilecek 30 yıllık kayıtlar var.",
 [("Kulüp bir ay boyunca hangi ölçümleri, günde kaç kez ve nasıl kaydetmelidir? Bir veri toplama planı yazınız.","Her gün aynı saatlerde (örneğin 08.00, 14.00 ve 20.00'de) hava sıcaklığı, yağış miktarı ve rüzgâr yönü ölçülür. Ölçümler tarih ve saatle birlikte bir tabloya yazılır; gökyüzünün durumu (açık, bulutlu, sisli) da not edilir.",3,
   "Ölçülecek büyüklükleri ve düzenli ölçüm saatlerini yazıp kayıt biçimini belirtmeyen cevap 2 puan; yalnız ölçülecek büyüklükleri yazan cevap 1 puan."),
- ("Bir aylık ölçümler ile 30 yıllık kayıtlar projede hangi amaçla ve nasıl karşılaştırılmalıdır?","Bir aylık ölçümler o ayın hava olaylarını gösterir. Bu ayın ortalama sıcaklığı ve toplam yağışı, 30 yıllık kayıtlardaki aynı ayın ortalamasıyla karşılaştırılır; böylece bu ayın havasının iklime göre daha sıcak, soğuk, yağışlı ya da kurak geçip geçmediği belirlenir.",3,
+ ("Bir aylık ölçümler ile 30 yıllık kayıtların projede hangi amaçla ve nasıl karşılaştırılacağını açıklayınız.","Bir aylık ölçümler o ayın hava olaylarını gösterir. Bu ayın ortalama sıcaklığı ve toplam yağışı, 30 yıllık kayıtlardaki aynı ayın ortalamasıyla karşılaştırılır; böylece bu ayın havasının iklime göre daha sıcak, soğuk, yağışlı ya da kurak geçip geçmediği belirlenir.",3,
   "Karşılaştırmayı doğru kurup amacını (hava ile iklim farkını göstermek) yazmayan cevap 2 puan; yalnız \"karşılaştırılır\" diyen cevap 1 puan."),
  ("Projenin sonunda kulüp, kendi ölçümleriyle okulun bulunduğu yerin iklimini belirleyebilir mi? Açıklayınız.","Belirleyemez. Bir aylık ölçümler kısa süreli hava olaylarını gösterir; iklimi belirlemek için uzun yıllar (genellikle en az 30 yıl) boyunca toplanmış verilerin ortalamasına ihtiyaç vardır.",2,
-  "Belirleyemeyeceğini yazıp gerekçede uzun yıllık veri gereğinden söz etmeyen cevap 1 puan.")])
+  "Belirleyemeyeceğini yazıp gerekçede uzun yıllık veri gereğinden söz etmeyen cevap 1 puan.")],kurgu="KG11")

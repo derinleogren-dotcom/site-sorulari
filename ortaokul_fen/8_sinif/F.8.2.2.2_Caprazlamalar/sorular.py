@@ -317,17 +317,15 @@ cel=[None,"1. çaprazlamada yeşil olasılığı 1/4, 2. çaprazlamada 1/2'dir; 
      "2. çaprazlamada olasılık 1/2'dir; 4. çaprazlamadaki 1 (%100) olasılıktan küçüktür."],
 coz="Yeşil tohum için yavrunun iki atadan da s alması gerekir. 4. kartta (ss × ss) bütün yavrular yeşildir (%100); 2. kartta (Ss × ss) yarısı (%50); 1. kartta (Ss × Ss) dörtte biri (%25) yeşil beklenir. 3. kartta SS'li ata her yavruya S verdiği için yeşil yavru oluşmaz (%0). Sıralama 4, 2, 1, 3'tür.")
 # 14
-CIZ["P13"]=kartlar([("K bitkisi",["Sarı tohumlu","Saf döl"]),("L bitkisi",["Sarı tohumlu","Genotipi bilinmiyor"]),("M bitkisi",["Yeşil tohumlu",""])],w=2.6,h=1.7,gen=(5.4,1.7))
-t(tip="karar",kalip="uzun şıklı",z="zor",g="P13",
-k="Bir çiftçi, tohumlarını yıllardır sakladığı sarı tohumlu bir bezelyenin saf döl mü yoksa melez döl mü olduğunu öğrenmek istiyor. Ziraat odasındaki uzman, ona çaprazlama için kartlardaki üç bitkiden birini seçmesini öneriyor. Sarı tohum yeşile baskındır.\n\n**Çiftçinin hangi bitkiyi seçmesi uygundur ve sonucu nasıl yorumlamalıdır?**",
-s=["M bitkisi; yavrular arasında yeşil tohumlu çıkarsa çiftçinin bitkisi melez döldür.",
-   "K bitkisi; yavruların hepsi sarı tohumlu olursa çiftçinin bitkisi saf döldür.",
-   "L bitkisi; yavruların hepsi sarı tohumlu olursa çiftçinin bitkisi melez döldür.",
-   "M bitkisi; yavruların hepsi sarı tohumlu olursa çiftçinin bitkisi melez döldür."],
-cel=[None,"K saf döl sarı olduğu için her yavruya S geni verir; çiftçinin bitkisi melez de olsa yavruların hepsi sarı çıkar, sonuç ayırt edici değildir.",
-     "L'nin genotipi bilinmediği için sonuç yorumlanamaz; ayrıca yavruların hepsinin sarı olması melezliği göstermez.",
-     "Bitki seçimi doğrudur ama yorum terstir; yavruların hepsi sarıysa bitki saf döldür."],
-coz="Yeşil tohumlu M bitkisi ss genotiplidir ve her yavruya s verir. Çiftçinin bitkisi melezse (Ss) yavruların yaklaşık yarısı ss olur ve yeşil tohum görülür; saf dölse (SS) bütün yavrular sarı olur. K ile çaprazlamada sonuç her iki durumda da aynı çıkacağı için karar verilemez; D seçeneği doğru bitkiyi seçip sonucu ters yorumlamıştır.")
+
+CIZ["P70"]=kartlar([("1. kayıt",["Atalarından biri","kısa boyludur."]),("2. kayıt",["Atalarının ikisi de","uzun boyludur."]),("3. kayıt",["Kardeşlerinin çoğu","uzun boyludur."]),("4. kayıt",["Saf döl uzun bir bitkiyle","çaprazlanınca 80 yavrunun","hepsi uzun olmuştur."])],w=3.1,h=2.1,gen=(5.4,3.6),ncol=2)
+t(tip="karar",kalip="görselli",z="zor",g="P70",kurgu="KG9",islev="Öğrenci bitkiyle ilgili dört kaydın içeriğini yalnız görselden alır.",
+k="Bir gen bankasında çalışan Rüya Hanım, etiketi silinmiş uzun boylu bir bezelyenin melez döl olduğunu kanıtlamak istiyor. Arşivde bu bitkiyle ilgili dört kayıt buluyor. Uzun boy geni (U), kısa boy genine (u) baskındır.\n\n**Rüya Hanım'ın amacına ulaşması için hangi kayıt tek başına yeterlidir?**",
+s=["1. kayıt","2. kayıt","3. kayıt","4. kayıt"],
+cel=[None,"İki uzun boylu atadan UU genotipli yavru da oluşabilir; bu kayıt bitkinin melez olduğunu kesinleştirmez.",
+     "Uzun boylu kardeşler UU da Uu da olabilir; kardeşlerin boyu bu bitkinin hangi genleri aldığını göstermez.",
+     "Saf döl uzun bitki her yavruya U verir; incelenen bitki melez de olsa saf döl de olsa yavrular uzun olurdu."],
+coz="Kısa boylu ata uu genotiplidir ve her yavrusuna u geni verir. İncelenen bitki uzun boylu olduğuna göre diğer atasından U almıştır; genotipi kesin olarak Uu'dur. Bu nedenle 1. kayıt tek başına yeterlidir. 2 ve 3. kayıtlarda bitki UU da Uu da olabilir. 4. kayıttaki çaprazlamada ise iki durumda da yalnız uzun boylu yavru oluşacağından sonuç ayırt edici değildir.")
 # 15
 CIZ["P14"]=kartlar([("K",["Zigot gelişerek","tohumu oluşturur."]),("L",["Polen ile yumurta","birleşir."]),("M",["Melez bitkide genlerden","yalnız biri gamete geçer."]),("N",["Tohum çimlenir; bitkinin","özellikleri ortaya çıkar."])],w=3.4,h=1.6,gen=(5.2,2.7),fs=9,ncol=2)
 t(tip="surec_siralama",kalip="görselli",z="orta",g="P14",
@@ -350,13 +348,18 @@ CIZ["P15"]=agac(["Melez döl bir bitkinin gametlerinin hepsi aynı geni taşır.
   "Ss × ss çaprazlamasında yavruların yarısı yeşil tohumlu olabilir.","Saf döl yeşil tohumlu bir bezelyenin genotipi ss'dir.",
   "Sarı tohumlu iki bezelyeden yeşil tohumlu yavru oluşamaz.","Ss genotipli bir bezelye sarı tohumludur.",
   "Fenotip, bir canlının gözlenebilen özelliğidir.","Genotip, bitkinin tohum renginin görünüşüdür."])
-t(tip="tanilayici_agac",kalip="görselli",z="zor",g="P15",
-k="Yavuz Öğretmen, çaprazlama konusunu bitirdikten sonra tahtaya bir tanılayıcı dallanmış ağaç çiziyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacak. Sarı tohum geni (S), yeşil tohum genine (s) baskındır.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci ağacın hangi çıkışına ulaşır?**",
-s=["5","4","6","3"],
-cel=[None,"Bu çıkışa ilk ifadeyi doğru sayıp ardından iki doğru ifadeyi (Ss × ss ve Ss genotipli bezelyeyle ilgili) yanlış değerlendiren öğrenci ulaşır.",
-     "Yol doğru başlamıştır ama \"Fenotip gözlenebilen özelliktir.\" ifadesi yanlış sayılmıştır; bu ifade doğrudur.",
-     "İlk ifade doğru sanılmış ve \"Ss × ss\" ifadesi yanlış sayılmıştır; melez bitkinin gametlerinin yarısı S, yarısı s taşır."],
-coz="İlk ifade yanlıştır: melez (Ss) bitkinin gametlerinin yarısı S, yarısı s taşır; Y oku izlenir. Sonraki ifade \"Saf döl yeşil tohumlu bezelyenin genotipi ss'dir.\" doğrudur; D oku izlenir. Ardından gelen \"Fenotip, bir canlının gözlenebilen özelliğidir.\" ifadesi de doğrudur ve öğrenci 5. çıkışa ulaşır. 6. çıkış en güçlü çeldiricidir; fenotip tanımını genotiple karıştıran öğrenci oraya gider.")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P15",kurgu="KG8",
+ k="Tohum firmasının işe alım sınavında adaylar ekrandaki ağaçta ilerliyor; ifadeye \"doğru\" diyen D, \"yanlış\" diyen Y okuna geçiyor. Firmanın bezelyelerinde sarı tohum geni (S), yeşil tohum genine (s) baskındır.\n\n**Sınavdan tam puan alan aday ağacın hangi çıkışına ulaşmıştır?**",
+ s=["5",
+ "4",
+ "6",
+ "3"],
+ cel=[None,
+ "Bu çıkışa ilk ifadeyi doğru sayıp ardından iki doğru ifadeyi (Ss × ss ve Ss genotipli bezelyeyle ilgili) yanlış değerlendiren öğrenci ulaşır.",
+ "Yol doğru başlamıştır ama \"Fenotip gözlenebilen özelliktir.\" ifadesi yanlış sayılmıştır; bu ifade doğrudur.",
+ "İlk ifade doğru sanılmış ve \"Ss × ss\" ifadesi yanlış sayılmıştır; melez bitkinin gametlerinin yarısı S, yarısı s taşır."],
+ coz="İlk ifade yanlıştır: melez (Ss) bitkinin gametlerinin yarısı S, yarısı s taşır; Y oku izlenir. Sonraki ifade \"Saf döl yeşil tohumlu bezelyenin genotipi ss'dir.\" doğrudur; D oku izlenir. Ardından gelen \"Fenotip, bir canlının gözlenebilen özelliğidir.\" ifadesi de doğrudur ve öğrenci 5. çıkışa ulaşır. 6. çıkış en güçlü çeldiricidir; fenotip tanımını genotiple karıştıran öğrenci oraya gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 18
 GEM["P16"]=("""One panel, top view of a light wooden tray on a laboratory bench. On the tray lie four opened green pea pods side by side, each pod split open along its seam so that all seeds inside are clearly visible. Every seed in every pod is round, smooth and the same bright YELLOW colour; pod 1 has 6 seeds, pod 2 has 7 seeds, pod 3 has 6 seeds, pod 4 has 5 seeds. There are absolutely no green seeds. Beside the tray: a small glass petri dish and a pair of tweezers. No people, no text, no numbers.""",[])
 t(tip="varsayim",kalip="görselli",z="zor",g="P16",
@@ -368,7 +371,7 @@ s=["Tohumların yaklaşık yarısı sarı, yarısı yeşil olurdu.",
 cel=[None,"Tepsideki sonuç sarı atanın saf döl (SS) olmasıyla açıklanır; ata melez olsaydı yarısı s geni aktarırdı.",
      "Dörtte bir oranı iki melez atanın (Ss × Ss) çaprazlanmasında beklenir; burada atalardan biri yeşildir.",
      "Melez ata gametlerinin yarısına S geni verir; bu gametlerden oluşan tohumlar sarı olur."],
-coz="Tepsideki dört baklada 24 tohumun hepsi sarıdır; bu, sarı atanın her yavruya S verdiğini, yani saf döl (SS) olduğunu gösterir. Sarı ata melez (Ss) olsaydı Ss × ss çaprazlamasında yavruların yarısı Ss (sarı), yarısı ss (yeşil) olurdu. Dörtte bir seçeneği en güçlü çeldiricidir; bu oran iki melez ata için geçerlidir.")
+coz="Tepsideki dört baklada 24 tohumun hepsi sarıdır; bu, sarı atanın her yavruya S verdiğini, yani saf döl (SS) olduğunu güçlü biçimde destekler. Sarı ata melez (Ss) olsaydı Ss × ss çaprazlamasında yavruların yarısı Ss (sarı), yarısı ss (yeşil) olurdu. Dörtte bir seçeneği en güçlü çeldiricidir; bu oran iki melez ata için geçerlidir.")
 # 19
 GEM["P17"]=("""One panel, a cosy rabbit hutch with straw on the floor, side view. Two adult rabbits stand at the back: both have completely BLACK fur. In front of them four young rabbits (kits) sit in a row: the first, second and fourth kits have completely black fur, the third kit has completely WHITE fur with pink eyes. All rabbits are of the same breed and body shape; the kits are clearly smaller than the adults. No people, no text, no numbers.""",["Anne ve baba tavşanlar arkada, yavrular önde"])
 t(tip="deney_yorumlama",kalip="görselli",z="kolay",g="P17",
@@ -431,14 +434,15 @@ cel=[None,"Yavruların hepsi sarı olur ama yarısı Ss genotiplidir; tohumları
      "L'nin gametlerinin yarısı s taşıdığı için yavruların yarısı melez döl olur."],
 coz="Bütün yavruların SS olması için iki atanın da her yavruya S geni vermesi gerekir; bu da ancak iki atanın da SS olmasıyla mümkündür. Tabloda SS genotipli bitkiler K ve N'dir. K × L ve K × M çaprazlamalarında da bütün tohumlar sarı olur; ancak bu tohumların bir kısmı ya da hepsi Ss olacağı için firmanın saf döl şartı karşılanmaz.")
 # 25
-CIZ["P22"]=punnett(["D","d"],["d","d"],[["Dd","dd"],["Dd","dd"]],tohumlar=[[("sarı",False),("sarı",True)],[("sarı",False),("sarı",True)]],ust_et="Düz tohumlu atanın gametleri",sol_et="Buruşuk tohumlu atanın gametleri")
-t(tip="dy_dizi",kalip="görselli",z="zor",g="P22",
-k="Sınıf kitaplığındaki bir genetik kitabında tohum şekli bakımından yapılan bir çaprazlama tablo ile gösterilmiştir. Düz tohum geni (D), buruşuk tohum genine (d) baskındır. Alp, tabloyla ilgili ifadeleri doğru (D) ya da yanlış (Y) olarak işaretliyor.\n\n• Düz tohumlu ata melez döldür.\n• Yavruların hepsi buruşuk tohumludur.\n• Buruşuk tohumlu yavruların genotipi atalardan biriyle aynıdır.\n• Düz tohumlu yavrular saf döldür.\n\n**Alp'in ifadeleri yukarıdan aşağıya doğru işaretlemesi hangisi olmalıdır?**",
-s=["D, Y, D, Y","D, Y, Y, Y","Y, Y, D, D","D, D, D, Y"],
-cel=[None,"Buruşuk yavrular dd'dir ve buruşuk tohumlu ata da dd'dir; üçüncü ifade doğrudur.",
-     "Düz tohumlu atanın gametleri D ve d'dir; ata melezdir. Düz yavrular da Dd olduğundan saf döl değildir.",
-     "Tabloda iki hücre Dd'dir; bu yavrular düz tohumludur, yani yavruların hepsi buruşuk değildir."],
-coz="Tabloda düz tohumlu atanın gametleri D ve d olduğundan bu ata melez döldür (D). Hücrelerin ikisi Dd (düz), ikisi dd (buruşuk) olduğu için yavruların hepsi buruşuk değildir (Y). Buruşuk yavruların genotipi dd'dir ve buruşuk atanın genotipiyle aynıdır (D). Düz yavruların hepsi Dd olduğundan saf döl değildir (Y). Sıra D, Y, D, Y'dir.")
+
+CIZ["P73"]=punnett(["?","?"],["?","?"],[["DD","?"],["?","dd"]],ust_et="1. atanın gametleri",sol_et="2. atanın gametleri")
+t(tip="dy_dizi",kalip="görselli",z="zor",g="P73",kurgu="KG6",islev="Öğrenci tabloda silinmeden kalan iki genotipi ve yerlerini yalnız görselden alır.",
+k="Kütüphanedeki eski bir genetik kitabının sayfası ıslanmış, tohum şekliyle ilgili bir çaprazlama tablosunun bazı bölümleri silinmiştir. Alp, geriye kalan iki kutudan yararlanarak silinen yerleri tamamlamaya çalışıyor. Düz tohum geni (D), buruşuk tohum genine (d) baskındır.\n\n**Alp'in ataların genotipleri ve silinen iki kutu için ulaşması gereken sonuç hangisidir?**",
+s=["Atalar Dd ve Dd; silinen kutular Dd ve Dd","Atalar DD ve dd; silinen kutular Dd ve Dd","Atalar Dd ve dd; silinen kutular Dd ve dd","Atalar DD ve Dd; silinen kutular DD ve Dd"],
+cel=[None,"DD ve dd atalardan yalnız Dd yavrular oluşur; tabloda görülen DD ve dd kutuları bu atalardan çıkamaz.",
+     "dd atası hiçbir yavruya D veremez; bu durumda tablodaki DD kutusu oluşamazdı.",
+     "DD atası her yavruya D verir; bu durumda tablodaki dd kutusu oluşamazdı."],
+coz="DD yavru iki atadan da D, dd yavru iki atadan da d almıştır. Buna göre iki ata da hem D hem d taşıyan gamet oluşturur; ikisi de Dd'dir. DD kutusu D gametlerinin, dd kutusu d gametlerinin kesiştiği yerdedir. Silinen iki kutuda ise birinden D, diğerinden d gelir; ikisi de Dd olur. B seçeneği Dd kutularını doğru bulup görünen kutuları hesaba katmayan öğrencinin sonucudur.")
 # 26
 GEM["P23"]=("""One panel: a monastery vegetable garden in the 19th century, side view, with several rows of garden pea plants climbing on simple wooden stakes. The pea plants clearly show contrasting forms: in the left row very TALL plants and in the next row SHORT plants; some plants have PURPLE flowers and others WHITE flowers; on some plants hang GREEN pods and on others YELLOW pods. In the foreground, a monk in a simple dark robe kneels and opens a pea pod, with a small basket of round peas beside him. Calm, realistic proportions. No text, no numbers.""",[])
 t(tip="olumsuz_kok",kalip="görselli",z="kolay",g="P23",
@@ -452,17 +456,28 @@ cel=[None,"Çizimde uzun-kısa, mor-beyaz ve yeşil-sarı gibi açıkça ayırt 
      "Bezelye çiçeği genellikle kendi kendini tozlaştırır ve yapay tozlaşma kolaydır; bu da bir tercih nedenidir."],
 coz="Çizimde bezelyelerin uzun ya da kısa gövdeli, mor ya da beyaz çiçekli, yeşil ya da sarı baklalı olduğu görülmektedir; yani bitkiler aynı özellikleri göstermez. Mendel tam da bu belirgin farklılıklar sayesinde özelliklerin aktarımını izleyebilmiştir. Kısa sürede çok tohum vermesi ve tozlaşmanın denetlenebilmesi de diğer nedenlerdir. Bütün bitkiler aynı olsaydı kalıtım izlenemezdi.")
 # 27
-CIZ["P24"]=tablo(["Deneme","Atalar","Uzun boylu yavru","Kısa boylu yavru"],[["1","Kısa × Kısa","0","150"],["2","Kısa × Kısa","0","210"],["3","Uzun × Kısa","96","104"],["4","Kısa × Kısa","0","180"]],gen=(5.4,2.0))
-t(tip="hipotez_sinama",kalip="tablolu",z="orta",g="P24",
-k="Bir araştırmacı \"Kısa boylu iki bezelyenin bütün yavruları kısa boylu olur.\" hipotezini sınamak için dört deneme yapıyor ve sonuçları tabloya yazıyor. Uzun boy geni (U), kısa boy genine (u) baskındır.\n\n**Tablodaki sonuçlar araştırmacının hipotezi için ne gösterir?**",
-s=["1, 2 ve 4. denemeler hipotezi destekler; 3. deneme hipotezle ilgili bilgi vermez.",
-   "3. deneme hipotezi çürütür; çünkü bu denemede uzun boylu yavrular oluşmuştur.",
-   "Denemelerin hepsi hipotezi destekler; çünkü kısa boylu yavrular her denemede çıkmıştır.",
-   "Hipotez desteklenmez; çünkü denemelerde yavru sayıları birbirinden farklıdır."],
-cel=[None,"3. denemede atalardan biri uzun boyludur; hipotez yalnız iki kısa ata için bir öngörüde bulunur.",
-     "3. denemede uzun boylu yavrular da vardır ve atalardan biri kısa değildir; bu deneme hipotezi sınamaz.",
-     "Yavru sayılarının farklı olması sonucu değiştirmez; önemli olan kısa × kısa denemelerinde uzun yavru çıkmamasıdır."],
-coz="Hipotez yalnız iki kısa boylu atanın çaprazlanmasıyla ilgilidir. Tabloda 1, 2 ve 4. denemeler Kısa × Kısa'dır ve 540 yavrunun hiçbiri uzun değildir; bu sonuçlar hipotezi destekler. Kısa bezelyeler uu olduğundan yalnız u aktarabilir; bu da sonucu açıklar. 3. denemede atalardan biri uzun olduğu için bu deneme hipotezi ne destekler ne çürütür; B seçeneği bu ayrıntıyı atlayan öğrencinin seçimidir.")
+
+def _karsilikli():
+    def fn(ax):
+        ax.set_xlim(-.3,10.6); ax.set_ylim(-.6,4.4); ax.set_aspect("equal"); ax.axis("off")
+        for x,b in ((1.6,"Polen veren"),(4.1,"Polen alan"),(8.2,"Yavrular")): ax.text(x,4.0,b,ha="center",fontsize=9.5,weight="bold")
+        for y,(e,a,b) in zip((2.7,.7),(("1.","mor","beyaz"),("2.","beyaz","mor"))):
+            ax.text(.1,y,e,ha="center",va="center",fontsize=11,weight="bold")
+            cicek(ax,1.6,y,.6,a); cicek(ax,4.1,y,.6,b)
+            _ok(ax,(2.35,y),(3.35,y)); _ok(ax,(4.95,y),(6.0,y))
+            for i in range(5): cicek(ax,6.5+i*.85,y,.42,"mor")
+    return (fn,(6,2.8))
+CIZ["P71"]=_karsilikli()
+t(tip="hipotez_sinama",kalip="görselli",z="orta",g="P71",kurgu="KG10",islev="Öğrenci hangi bitkinin polen verdiğini ve yavruların rengini yalnız görselden alır.",
+k="Bir botanik öğrencisi \"Yavruların çiçek rengini yalnız polen veren bitki belirler.\" hipotezini sınamak istiyor. Saf döl mor ve saf döl beyaz çiçekli bezelyeleri iki denemede çaprazlıyor; ikinci denemede polen veren bitki ile polen alan bitkinin yerini değiştiriyor.\n\n**Denemelerin çizimle gösterilen sonuçları hipotez hakkında ne söyler?**",
+s=["2. deneme çürütür; polen beyaz çiçekten geldiği hâlde yavrular mordur.",
+   "1. deneme çürütür; polen mor çiçekten geldiği hâlde yavrular mordur.",
+   "İki deneme de destekler; yavruların rengi polen veren bitkiyle aynıdır.",
+   "Denemeler bilgi vermez; iki denemede kullanılan bitki renkleri aynıdır."],
+cel=[None,"1. denemede polen mor çiçekten gelmiş ve yavrular mor olmuştur; bu sonuç hipotezin öngörüsüyle uyumludur.",
+     "2. denemede polen veren bitki beyaz, yavrular ise mordur; iki renk aynı değildir.",
+     "Aynı renkler kullanılsa da polen veren bitki değiştirilmiştir; hipotezi sınayan da bu değişikliktir."],
+coz="Hipotez doğru olsaydı 2. denemede polen beyaz çiçekten geldiği için yavruların beyaz olması gerekirdi. Çizimde iki denemenin yavruları da mordur; 2. deneme hipotezi çürütür. Yavru, polenden de yumurtadan da birer gen alır ve iki denemede de Mm genotipli olur. Baskın mor özellik, genin hangi atadan geldiğine bağlı olmadan görülür. 1. deneme tek başına yapılsaydı hipotez yanlış olduğu hâlde desteklenmiş görünürdü.")
 # 28
 CIZ["P25"]=punnett(["Y","y"],["Y","y"],[["YY","Yy"],["Yy","yy"]],ust_et="Atalardan birinin gametleri",sol_et="Diğer atanın gametleri")
 t(tip="gorus_degerlendirme",kalip="görselli",z="orta",g="P25",
@@ -482,13 +497,13 @@ cel=[None,"İki bitkinin baklası da yeşildir; yavruların sarı mı yeşil mi 
      "3. bitki melez olduğundan yavrular iki renkte çıkar; hangi rengin baskın olduğu bu çaprazlamadan kesin çıkarılamaz."],
 coz="Baskın özelliği bulmanın en açık yolu, iki farklı özelliği gösteren saf döl atayı çaprazlamaktır; yavruların hepsi melez olur ve melezlerde görülen renk baskın renktir. Saksılarda saf döl yeşil baklalı bitki 1, saf döl sarı baklalı bitki 2 ve 4'tür. 1 ile 2 çaprazlanırsa yavruların bakla rengi doğrudan baskın özelliği gösterir. 3 ve 4 çaprazlamasında yavrular hem yeşil hem sarı olabileceğinden sonuç kesin değildir.")
 # 30
-t(tip="onculu",kalip="bağlam",z="kolay",sira=True,dogru="I ve III",
-k="Ozan, kalıtım konusundan önce kavram kartlarını tekrar ediyor ve kartlara şu bilgileri yazıyor:\n\nI. Bir bezelyenin çiçeğinin mor renkli olması, fenotipine örnektir.\nII. Melez döl bir canlının bir karakterle ilgili iki geni birbirinin aynısıdır.\nIII. Çekinik bir özellik, yalnız o özelliğin iki geni birlikte bulunduğunda görülür.\n\n**Ozan'ın kartlarındaki bilgilerden hangileri doğrudur?**",
-s=ONC,
-cel=["III de doğrudur; çekinik özellik ancak iki çekinik gen bir aradayken ortaya çıkar.",
-     "II yanlıştır; melez döl canlının iki geni birbirinden farklıdır (ör. Mm).",None,
-     "I doğrudur; çiçeğin rengi gözle görülen bir özellik olduğu için fenotiptir."],
-coz="Çiçeğin mor olması gözlenebilen bir özelliktir, yani fenotiptir (I doğru). Melez döl canlının bir karakterle ilgili iki geni farklıdır, örneğin Mm; genleri aynı olan canlı saf döldür (II yanlış). Çekinik özellik, baskın gen bulunmadığında, yani iki çekinik gen bir aradayken görülür (III doğru). II, saf döl ile melez döl tanımlarını karıştıran öğrencinin tuzağıdır.")
+t(tip="onculu",kalip="bağlam",z="kolay",kurgu="KG2",
+k="Bir tohum kooperatifi, melez iki sarı tohumlu bezelyeyi (Ss × Ss) çaprazlayarak geçen yıl 200, bu yıl aynı çaprazlamayla 1000 tohum elde ediyor. Kooperatifin defterinde iki yıl için şu başlıklar yer alıyor:\n\nI. Yeşil tohumların yaklaşık sayısı\nII. Tek bir tohumun yeşil olma olasılığı\nIII. Tohumlarda beklenen genotip çeşidi sayısı\n\n**Tohum sayısının artmasıyla defterdeki başlıklardan hangilerinin değişmesi beklenir?**",
+s=ONC,sira=True,dogru="Yalnız I",
+cel=[None,"Bir tohumun yeşil olma olasılığı ataların genotipine bağlıdır; kaç tohum elde edilirse edilsin 1/4'tür.",
+     "Genotip çeşitleri iki yılda da SS, Ss ve ss'dir; tohum sayısının artması yeni bir çeşit oluşturmaz.",
+     "II ve III ataların genotipine bağlı olduğu için aynı kalır; değişmesi beklenen, yeşil tohumların sayısıdır."],
+coz="İki yılda da ataların genotipi Ss × Ss'dir. Bu yüzden her tohumun yeşil olma olasılığı 1/4, beklenen genotip çeşitleri de SS, Ss ve ss olarak kalır. Yeşil tohum sayısı ise toplamın dörtte biri olduğu için yaklaşık 50'den 250'ye çıkar. Sayı ile olasılık karıştırılırsa II de değişecekmiş gibi görünür.")
 # 31
 CIZ["P27"]=tablo(["Karakter","Baskın özellik (sayı)","Çekinik özellik (sayı)"],[["Tohum şekli","Düz (5474)","Buruşuk (1850)"],["Tohum rengi","Sarı (6022)","Yeşil (2001)"],["Çiçek rengi","Mor (705)","Beyaz (224)"],["Gövde uzunluğu","Uzun (787)","Kısa (277)"]],gen=(5.6,2.1))
 t(tip="veri_yorumlama",kalip="tablolu",z="zor",g="P27",
@@ -540,13 +555,13 @@ cel=[None,"Kadınların eşey kromozomları XX, erkeklerinki XY'dir; bu slayt do
      "Yumurta her zaman X taşıdığından cinsiyeti spermin taşıdığı kromozom belirler; bu slayt doğrudur."],
 coz="Annenin eşey kromozomları XX olduğundan oluşturduğu bütün yumurtalar X kromozomu taşır; Y kromozomu taşıyan yumurta oluşmaz. Bu nedenle 2. slayttaki bilgi yanlıştır. Babada X ve Y bulunduğu için spermler X ya da Y taşır ve bebeğin cinsiyetini babadan gelen kromozom belirler. 4. slayt, 2. slayttaki hatayı fark etmeyen öğrenciye yanlış gibi görünebilir ama doğrudur.")
 # 35
-t(tip="surec_siralama",kalip="bağlam",z="kolay",
-k="Sağlık bilgisi dersinde Efe, bir erkek bebeğin oluşumuna kadar geçen olayları karışık sırayla not alıyor.\nK: Zigot XY kromozomlarını taşır.\nL: Babanın vücudunda Y kromozomu taşıyan sperm oluşur.\nM: Bu sperm, X kromozomu taşıyan yumurtayı döller.\nN: Zigot gelişerek erkek bebeğe dönüşür.\n\n**Efe'nin notlarındaki olayların doğru sıralaması hangisidir?**",
-s=["L, M, K, N","M, L, K, N","L, K, M, N","K, L, M, N"],
-cel=[None,"Yumurtayı dölleyecek spermin önce oluşması gerekir; döllenme sperm oluşumundan önce olamaz.",
-     "Zigot döllenmeyle oluşur; XY zigot döllenmeden önce bulunamaz.",
-     "Zigot, sperm ile yumurtanın birleşmesinin sonucudur; sıranın başında olamaz."],
-coz="Önce babanın vücudunda Y kromozomu taşıyan sperm oluşur (L). Bu sperm, annenin X taşıyan yumurtasını döller (M) ve oluşan zigot XY kromozomlarını taşır (K). Zigot gelişerek erkek bebeğe dönüşür (N). C seçeneğinde zigot döllenmeden önce yazılmıştır; bu, olayların neden-sonuç ilişkisini gözden kaçıran öğrencinin seçimidir.")
+t(tip="karar",kalip="bağlam",z="orta",kurgu="KG13",
+k="Bir belediyenin park ekibi, aynı tarhta en az 120 mor ve en az 120 beyaz çiçekli bezelye yetiştirmek istiyor. Ekibin elinde melez döl mor (Mm) ve beyaz (mm) bitkiler var. Tarhta yer az olduğu için ekilecek tohum sayısının olabildiğince küçük tutulması gerekiyor.\n\n**Beklenen oranlar düşünüldüğünde ekibin isteğini en az tohumla karşılayan plan hangisidir?**",
+s=["Mm × mm çaprazlamasından 240 tohum","Mm × Mm çaprazlamasından 240 tohum","Mm × Mm çaprazlamasından 480 tohum","mm × mm çaprazlamasından 240 tohum"],
+cel=[None,"Bu çaprazlamada beyaz çiçekli olasılığı 1/4'tür; 240 tohumdan yaklaşık 60 beyaz çıkar ve istenen sayıya ulaşılamaz.",
+     "480 tohumun yaklaşık 120'si beyaz, 360'ı mor olur; istek karşılanır ama gerekenin iki katı tohum ekilir.",
+     "İki beyaz bitkinin bütün yavruları mm olur; tarhta mor çiçekli bitki yetişmez."],
+coz="Mm × mm çaprazlamasında yavruların yaklaşık yarısı mor, yarısı beyazdır; 240 tohumdan 120 mor ve 120 beyaz beklenir. Mm × Mm çaprazlamasında beyazlar dörtte bir olduğundan 120 beyaz için 480 tohum gerekir. mm × mm çaprazlamasından ise hiç mor çıkmaz. İsteği en az tohumla karşılayan plan Mm × mm'dir. C seçeneği de yeterli sayıyı verir ama \"en az\" koşuluna uymaz.")
 # 36
 CIZ["P30"]=tablo(["Çaprazlama","Sarı yavru","Yeşil yavru"],[["X × yeşil","96","0"],["Y × yeşil","51","49"],["Z × yeşil","88","0"],["W × yeşil","47","53"]],gen=(4.2,2.0))
 t(tip="deney_yorumlama",kalip="tablolu",z="zor",g="P30",
@@ -630,16 +645,27 @@ s=["%50","%0","%25","%100"],
 cel=[None,"Ön sıradaki bitkiler melezdir (Mm); gametlerinin yarısı m taşır ve beyaz yavrular oluşabilir.",
      "%25, iki melez bitki çaprazlandığında beklenen orandır; burada atalardan biri beyazdır.",
      "Ön sıradaki bitki her yavruya m vermez; yarısına M gen geçer ve bu yavrular mor olur."],
-coz="Seradaki ön sıradaki sekiz yavrunun hepsi mor çiçeklidir; beyaz atadan m geni aldıkları hâlde mor oldukları için mor ata saf döldür (MM) ve yavruların hepsi melezdir (Mm). Mm × mm çaprazlamasında yavruların yarısı Mm (mor), yarısı mm (beyaz) olur; beyaz oranı %50'dir. %25 seçeneği, iki melez atanın çaprazlanmasıyla karıştıran öğrencinin seçimidir.")
+coz="Seradaki ön sıradaki sekiz yavrunun hepsi mor çiçeklidir; beyaz atadan m geni aldıkları hâlde mor olmaları, mor atanın saf döl (MM) olduğunu güçlü biçimde destekler. Mor yavruların hepsi melezdir (Mm); çünkü beyaz atadan m geni almışlardır. Mm × mm çaprazlamasında yavruların yarısı Mm (mor), yarısı mm (beyaz) olur; beyaz oranı %50'dir. %25 seçeneği, iki melez atanın çaprazlanmasıyla karıştıran öğrencinin seçimidir.")
 # 43
-CIZ["P35"]=sutun(["Sarı tohum","Yeşil tohum"],[148,152],"Tohum sayısı",renk=["#f4d03f","#7cb342"],ylim=185,gen=(4.2,3))
-t(tip="veri_yorumlama",kalip="grafikli",z="kolay",g="P35",
-k="Okul bahçesinde yapılan bir çaprazlamadan 300 tohum toplanıyor ve tohumlar rengine göre sayılıyor. Sarı tohum geni (S), yeşil tohum genine (s) baskındır.\n\n**Tohum sayılarını gösteren grafiğe en uygun çaprazlama aşağıdakilerden hangisidir?**",
-s=["Ss × ss","Ss × Ss","SS × ss","SS × Ss"],
-cel=[None,"Bu çaprazlamada yaklaşık 3 sarı : 1 yeşil oranı beklenir; grafikteki sayılar birbirine yakındır.",
-     "SS atası her yavruya S verdiği için yeşil tohum hiç oluşmaz.",
-     "Atalardan biri SS olduğu için bütün yavrular sarı olur."],
-coz="Grafikte 148 sarı ve 152 yeşil tohum vardır; sayılar yaklaşık eşittir, yani oran 1:1'dir. Bu oran, melez bir sarı atanın (Ss) yeşil bir atayla (ss) çaprazlanmasında beklenir: yavruların yarısı Ss, yarısı ss olur. Ss × Ss çaprazlamasında yeşil tohumlar yaklaşık 75 olurdu; bu da grafikle uyuşmaz.")
+
+def _kocan():
+    def fn(ax):
+        sari={3,7,8,14,18,23,25,30,33,38,41,46}
+        ax.add_patch(mp.Ellipse((6.2,2.0),14.6,5.0,fc="#f5e6c4",ec="#8d6e63",lw=1.4,zorder=1))
+        for dy,a in ((1.5,14),(-1.5,-14)): ax.add_patch(mp.Ellipse((-1.2,2+dy*.55),4.6,1.5,angle=a,fc="#aed581",ec="#558b2f",lw=1.2,zorder=2))
+        for i in range(48):
+            r,c=divmod(i,12)
+            ax.add_patch(mp.FancyBboxPatch((c*.98+.45,(3-r)*.98+.1),.72,.72,boxstyle="round,pad=.04,rounding_size=.25",fc="#fdd835" if i in sari else "#6a1b9a",ec="#3e2723",lw=.9,zorder=3))
+        ax.set_xlim(-3.7,13.8); ax.set_ylim(-.8,4.8); ax.set_aspect("equal"); ax.axis("off")
+    return (fn,(6,2.0))
+CIZ["P72"]=_kocan()
+t(tip="veri_yorumlama",kalip="görselli",z="zor",g="P72",kurgu="KG3",islev="Öğrenci mor ve sarı tanelerin sayısını yalnız görselden alır.",
+k="Bir tarım fuarında aynı koçan üzerinde iki renk tane bulunan bir mısır sergileniyor. Koçandaki her tane, atalardan gelen genlerle oluşmuş ayrı bir yavrudur. Mor tane geni (M), sarı tane genine (m) baskındır. Koçanın görünen yüzünde 48 tane sayılıyor.\n\n**Mor ve sarı tanelerin oranı beklenen orana uyduğuna göre, bu yüzdeki mor tanelerden yaklaşık kaçının melez döl olması beklenir?**",
+s=["12","18","24","36"],sira=True,dogru="24",
+cel=["12, saf döl mor (MM) tanelerin ya da sarı tanelerin beklenen sayısıdır; melezler bunun iki katıdır.",
+     "Mor tanelerin yarısı melez sayılmıştır; oysa mor taneler içinde bir MM'ye karşılık iki Mm beklenir.",None,
+     "36, bütün mor tanelerin sayısıdır; bunların bir bölümü saf döl mordur (MM)."],
+coz="Koçanın görünen yüzünde 36 mor ve 12 sarı tane vardır; oran 3:1'dir. Bu oran iki atanın da melez (Mm × Mm) olduğunu gösterir. Böyle bir çaprazlamada yavruların 1/4'ü MM, 2/4'ü Mm, 1/4'ü mm olur. 48 tanenin yarısı, yani yaklaşık 24'ü melezdir ve mor görünür. Kalan 12 mor tane saf döldür; 36'yı seçen öğrenci mor görünen her taneyi melez saymıştır.")
 # 44
 t(tip="neden_sonuc",kalip="bağlam",z="kolay",
 k="Mendel, çaprazlama deneylerine başlamadan önce kullanacağı bezelyeleri birkaç kuşak boyunca kendi kendine tozlaştırmış ve her kuşakta yavruların hep atalarıyla aynı özelliği gösterdiğinden emin olmuştur.\n\n**Mendel'in deneylerinden önce bu işlemi yapmasının nedeni aşağıdakilerden hangisidir?**",
@@ -741,7 +767,7 @@ p=[("Torbalar hangi genotipteki ataları temsil etmektedir? Torbalardaki boncukl
     "Genotipi doğru yazıp boncukların eşit sayıda olduğunu gerekçe olarak göstermeyen cevap 1 puan."),
    ("Kulüp 200 deneme yaparsa yaklaşık kaç yavrunun yeşil tohumlu olması beklenir? Açıklayınız.","Yaklaşık 50. Yeşil yavru için iki torbadan da yeşil boncuk çekilmelidir; olasılık 1/2 × 1/2 = 1/4, 200'ün dörtte biri 50'dir.",2,
     "50 sonucunu gerekçesiz veren ya da olasılığı 1/4 olarak belirtip sayıyı yanlış hesaplayan cevap 1 puan."),
-   ("Her denemeden sonra boncukların torbaya geri konmasının modeldeki karşılığı nedir?","Her döllenmenin bir öncekinden bağımsız olduğunu, atanın her seferinde S ya da s taşıyan gameti aynı olasılıkla oluşturduğunu temsil eder.",2,
+   ("Her denemeden sonra boncukların torbaya geri konmasının çaprazlamada neyi temsil ettiğini yazınız.","Her döllenmenin bir öncekinden bağımsız olduğunu, atanın her seferinde S ya da s taşıyan gameti aynı olasılıkla oluşturduğunu temsil eder.",2,
     "\"Olasılıklar değişmesin diye\" deyip bunu gametlerin/döllenmenin bağımsızlığıyla ilişkilendirmeyen cevap 1 puan.")])
 # O4 — hata bulma
 CIZ["P43"]=kartlar([("Umut'un çözümü",["Soru: Uu × uu çaprazlamasında kısa","boylu yavru olasılığı nedir?","1) Gametler: Uu ve uu","2) Yavru: Uuuu","3) Kısa boylu olma olasılığı: 3/4"])],w=5.6,h=2.9,gen=(4.6,2.5),fs=9.5)
@@ -816,23 +842,30 @@ o(tip="karar",z="orta",g="P48",
 k="Bir tohum firmasının deposunda tohum rengi bakımından farklı çaprazlamalardan elde edilmiş dört çuval bezelye bulunuyor. Firma, müşterilerine \"Bu tohumlardan yetişen bitkilerin tohumları da hep aynı renkte olur.\" diye garanti vermek istiyor. Sarı tohum yeşile baskındır.",
 p=[("Hangi çuvaldaki tohumlar için firma bu garantiyi kesinlikle verebilir? Gerekçesiyle yazınız.","2. çuval. Yeşil tohumlar ss genotiplidir; kendi aralarında tozlaşan ss bitkilerin tohumları da hep yeşil olur.",2,
     "2. çuvalı seçip yeşilin çekinik olduğunu (genotipinin kesin ss olduğunu) gerekçe göstermeyen cevap 1 puan."),
-   ("1. ve 3. çuvallardaki sarı tohumlar için aynı garanti neden kesin olarak verilemez?","Sarı tohumlar SS ya da Ss olabilir; Ss genotipli tohumlardan yetişen bitkiler kendi aralarında tozlaşırsa yeşil tohumlar da oluşabilir. Görünüşten genotip anlaşılamaz.",2,
+   ("1. ve 3. çuvallardaki sarı tohumlar için aynı garantinin verilip verilemeyeceğini gerekçesiyle değerlendiriniz.","Kesin olarak verilemez. Sarı tohumlar SS ya da Ss olabilir; Ss genotipli tohumlardan yetişen bitkiler kendi aralarında tozlaşırsa yeşil tohumlar da oluşabilir. Görünüşten genotip anlaşılamaz.",2,
     "Sarı tohumların melez olabileceğini söyleyip bunun sonucunu (yeşil tohum çıkabilmesi) açıklamayan cevap 1 puan."),
    ("Firma 1. çuvaldaki sarı tohumların saf döl olup olmadığını nasıl belirleyebilir? Kısaca yazınız.","Çuvaldan alınan tohumlardan yetişen bitkiler yeşil tohumlu (ss) bitkilerle çaprazlanır. Yavruların hepsi sarı olursa tohumlar saf döldür; yeşil yavru çıkarsa melez tohumlar vardır.",3,
     "Yeşil tohumlu bitkiyle çaprazlamayı önerip sonuçların nasıl yorumlanacağını eksik yazan cevap 2 puan; yalnız \"ekip bakarım\" diyen cevap 1 puan.")])
 # O10 — kuşaklar
-CIZ["P49"]=kusak([("Atalar",[("bitki","mor","saf döl mor"),("×","",""),("bitki","beyaz","saf döl beyaz")]),
-                  ("1. kuşak",[("bitki","mor","")]*4),
-                  ("2. kuşak",[("bitki","mor",""),("bitki","mor",""),("bitki","beyaz",""),("bitki","mor","")])],
-                 ok_et=["çaprazlama","1. kuşak kendi arasında"],gen=(5.4,4.4))
-o(tip="surec_siralama",z="orta",g="P49",
-k="Bir botanik bahçesinin eğitim panosunda, Mendel'in çiçek rengi bakımından üç kuşak boyunca yaptığı çaprazlamaların sonuçları şemayla gösterilmiştir. Mor çiçek geni (M), beyaz çiçek genine (m) baskındır.",
-p=[("Şemadaki atalar, 1. kuşak ve 2. kuşaktaki beyaz çiçekli bitkinin genotiplerini yazınız.","Atalar: MM ve mm. 1. kuşak: Mm. 2. kuşaktaki beyaz bitki: mm.",3,
-    "Dört genotipten üçünü doğru yazan cevap 2 puan; ikisini doğru yazan cevap 1 puan."),
-   ("Beyaz çiçek rengi 1. kuşakta görülmediği hâlde 2. kuşakta neden yeniden ortaya çıkmıştır? Açıklayınız.","1. kuşak bitkileri m genini çekinik olarak taşır (Mm). Kendi aralarında çaprazlandıklarında her birinden m taşıyan gamet gelirse mm yavru oluşur ve beyaz renk görülür.",2,
-    "m geninin saklı kaldığını söyleyip iki m'nin bir araya gelmesini açıklamayan cevap 1 puan."),
-   ("2. kuşaktaki mor çiçekli bitkilerin genotipleri neler olabilir ve bunlar hangi oranda beklenir?","MM ve Mm. Mor çiçekliler arasında yaklaşık 1 MM'ye karşılık 2 Mm beklenir (mor bitkilerin 1/3'ü MM, 2/3'ü Mm).",2,
-    "İki genotipi doğru yazıp oranı vermeyen cevap 1 puan.")])
+
+def _yigin():
+    def fn(ax):
+        k=["1. kuşak","2. kuşak","3. kuşak"]; m=[100,50,25]; d=[0,50,75]
+        ax.bar(k,m,.55,color="#ffb74d",ec="#333",label="Melez döl"); ax.bar(k,d,.55,bottom=m,color="#90a4ae",ec="#333",label="Saf döl")
+        for i,(a,b) in enumerate(zip(m,d)):
+            ax.text(i,a/2,f"%{a}",ha="center",va="center",fontsize=10)
+            if b: ax.text(i,a+b/2,f"%{b}",ha="center",va="center",fontsize=10)
+        ax.set_ylim(0,125); ax.set_yticks([0,25,50,75,100]); ax.set_ylabel("Bitkilerin yüzdesi"); ax.legend(fontsize=9,frameon=False,ncol=2,loc="upper center"); ax.spines[["top","right"]].set_visible(False)
+    return (fn,(5,3.2))
+CIZ["P74"]=_yigin()
+o(tip="veri_yorumlama",z="zor",g="P74",kurgu="KG14",islev="Öğrenci her kuşaktaki melez ve saf döl oranlarını yalnız görselden alır.",
+k="Bir tohum üreticisi, melez döl sarı tohumlu (Ss) bezelyeleri seraya ekiyor ve her kuşakta bütün bitkilerin yalnız kendi kendine tozlaşmasını sağlıyor. Her bitkiden eşit sayıda tohum alıp yeniden ekiyor. Üretici, kuşaklardaki melez ve saf döl bitkilerin beklenen oranlarını grafiğe döküyor.",
+p=[("Grafikteki melez döl oranının kuşaktan kuşağa nasıl değiştiğini belirleyerek 4. kuşaktaki oranı tahmin ediniz.","Melez oranı her kuşakta yarıya iner: %100, %50, %25. 4. kuşakta %12,5 olması beklenir.",2,
+    "Oranın yarıya indiğini yazıp %12,5 değerini bulamayan cevap 1 puan; yalnız \"azalır\" diyen cevap 0 puan."),
+   ("Melez döl oranındaki bu değişimin nedenini, Ss ve SS bitkilerin kendi kendine tozlaşmasından oluşan yavruları kullanarak açıklayınız.","Ss bitkinin yavrularının yarısı Ss, yarısı saf döl (SS ya da ss) olur. SS bitkinin bütün yavruları SS'dir; ss bitkininki de ss'dir. Melez yavru yalnız melezlerden oluştuğu ve onların da yarısı melez olduğu için oran her kuşakta yarıya iner.",3,
+    "Ss × Ss sonucunu doğru yazıp saf döllerin yalnız saf döl yavru verdiğini belirtmeyen cevap 2 puan; yalnız saf döllerin durumunu yazan cevap 1 puan."),
+   ("Üreticinin \"3. kuşaktaki bütün saf döl bitkiler sarı tohumludur.\" yargısını değerlendiriniz.","Yargı yanlıştır. Saf döl bitkilerin yaklaşık yarısı SS (sarı), yarısı ss (yeşil) genotiplidir; grafik saf dölleri renklerine göre ayırmamaktadır.",2,
+    "Yargının yanlış olduğunu yazıp ss genotipli yeşil tohumlu saf dölleri belirtmeyen cevap 1 puan.")])
 # O11 — görüş değerlendirme
 o(tip="gorus_degerlendirme",z="kolay",
 k="Bir sınıf tartışmasında öğrenciler, saf döl uzun boylu ve saf döl kısa boylu bezelyelerin çaprazlanmasından oluşacak yavruları konuşuyor. Uzun boy geni (U), kısa boy genine (u) baskındır.\nEren: \"Yavruların hepsi orta boylu olur; çünkü iki atanın özellikleri karışır.\"\nBeren: \"Yavruların hepsi uzun boylu olur ama kısa boy genini de taşırlar.\"",
@@ -849,7 +882,7 @@ p=[("Bu çaprazlamada yeşil tohum için beklenen oranı yazınız ve İpek'in s
     "Oranı doğru verip farkın nedenini tohum sayısının azlığına bağlamayan cevap 1 puan."),
    ("İpek'in sonucunu sınamak için tasarlayacağı yeni deneyde neleri değiştirmesi ve neleri aynı tutması gerektiğini yazınız.","Değiştirmesi gereken: tohum sayısını artırmak (ör. birkaç yüz tohum, birden çok bitkiden). Aynı tutması gereken: ataların genotipi (Ss × Ss), tozlaşmanın denetlenmesi, tohumların aynı koşullarda olgunlaştırılması.",3,
     "Tohum sayısını artırmayı yazıp sabit tutulacaklardan birini yazan cevap 2 puan; yalnız \"daha çok tohum\" diyen cevap 1 puan."),
-   ("Yeni deneyde 400 tohum elde edilirse yaklaşık kaç yeşil tohum beklenir ve bu sonuç İpek'in yargısı için ne gösterir?","Yaklaşık 100 yeşil tohum beklenir; bu, yeşil oranının yarı değil dörtte bir olduğunu gösterir ve İpek'in yargısını çürütür.",2,
+   ("Yeni deneyde 400 tohum elde edilirse beklenen yeşil tohum sayısını bulunuz ve bu sonucu kullanarak İpek'in yargısını değerlendiriniz.","Yaklaşık 100 yeşil tohum beklenir; bu, yeşil oranının yarı değil dörtte bir olduğunu gösterir ve İpek'in yargısını çürütür.",2,
     "100 sonucunu bulup yargıyla ilişkilendirmeyen cevap 1 puan.")])
 # O13 — karşılaştırma
 CIZ["P50"]=kartlar([("1. çaprazlama",["Uzun × Kısa","UU × uu"]),("2. çaprazlama",["Uzun × Kısa","Uu × uu"]),("3. çaprazlama",["Uzun × Uzun","Uu × Uu"])],w=2.4,h=1.7,gen=(5.4,1.6))
@@ -857,7 +890,7 @@ o(tip="karsilastirma",z="orta",g="P50",
 k="Bir tarım lisesinin sera defterinde gövde uzunluğu bakımından yapılacak üç çaprazlama kartlara yazılmıştır. Uzun boy geni (U), kısa boy genine (u) baskındır.",
 p=[("Her çaprazlamada kısa boylu yavru oluşma olasılığını yazınız.","1. çaprazlama: 0 (%0). 2. çaprazlama: 1/2 (%50). 3. çaprazlama: 1/4 (%25).",3,
     "Üç olasılıktan ikisini doğru yazan cevap 2 puan; birini doğru yazan cevap 1 puan."),
-   ("1. ve 2. çaprazlamalarda ataların fenotipleri aynı olduğu hâlde sonuçlar neden farklıdır?","Fenotip aynı olsa da uzun boylu ataların genotipleri farklıdır: 1. çaprazlamada uzun ata UU'dur ve her yavruya U verir; 2. çaprazlamada Uu'dur ve gametlerinin yarısı u taşır.",2,
+   ("1. ve 2. çaprazlamalarda beklenen sonuçları, uzun boylu ataların oluşturduğu gametleri kullanarak karşılaştırınız.","Sonuçlar farklıdır. Fenotip aynı olsa da uzun boylu ataların genotipleri farklıdır: 1. çaprazlamada uzun ata UU'dur ve her yavruya U verir; 2. çaprazlamada Uu'dur ve gametlerinin yarısı u taşır.",2,
     "Genotiplerin farklı olduğunu söyleyip bunun gametlere etkisini açıklamayan cevap 1 puan."),
    ("Hangi çaprazlamanın yavrularında üç farklı genotip görülür? Genotipleri yazınız.","3. çaprazlama; UU, Uu ve uu.",2,
     "Çaprazlamayı doğru seçip genotiplerden birini eksik yazan cevap 1 puan.")])
@@ -869,7 +902,7 @@ p=[("1. ailedeki gözleme göre siyah ve sarı tüy renginden hangisi çekinikti
     "Sarı rengi çekinik olarak belirleyip gerekçeyi ebeveynlerde görülmemesine bağlamayan cevap 1 puan."),
    ("2. ailedeki yavruların hepsinin sarı olması 1. ailede ulaştığınız sonuçla uyumlu mudur? Açıklayınız.","Uyumludur. Sarı renk çekinik olduğuna göre sarı ebeveynler yalnız sarı genini taşır ve yavrulara yalnız bu geni aktarır; yavruların hepsi sarı olur.",2,
     "\"Uyumludur\" deyip çekinik özellikli ebeveynlerin yalnız çekinik gen aktardığını açıklamayan cevap 1 puan."),
-   ("Bu gözlemler bezelyelerle yapılan çaprazlamalar hakkında hangi genellemeyi destekler?","Karakterlerin atalardan yavrulara aktarımı yalnız bezelyede değil, köpek gibi başka canlılarda da benzer biçimde gerçekleşir; atalarda görülmeyen çekinik özellik yavrularda ortaya çıkabilir.",2,
+   ("Bu gözlemlerden, bezelyelerle yapılan çaprazlamaların sonuçlarının başka canlılara genellenmesi hakkında ulaşılabilecek sonucu yazınız.","Karakterlerin atalardan yavrulara aktarımı yalnız bezelyede değil, köpek gibi başka canlılarda da benzer biçimde gerçekleşir; atalarda görülmeyen çekinik özellik yavrularda ortaya çıkabilir.",2,
     "Aktarımın başka canlılarda da benzer olduğunu söyleyip gözlemle ilişkilendirmeyen cevap 1 puan.")])
 # O15 — baklalar
 CIZ["P52"]=baklalar([("1",[("sarı",False)]*8),("2",[("sarı",False),("yeşil",False),("sarı",False),("yeşil",False),("yeşil",False),("sarı",False),("yeşil",False),("sarı",False)]),
@@ -880,5 +913,5 @@ p=[("Baklaları tohumlarına bakarak çaprazlamalarla eşleştiriniz.","1: SS ×
     "Dört eşleştirmeden üçünü doğru yapan cevap 3 puan, ikisini doğru yapan 2 puan, birini doğru yapan 1 puan."),
    ("1. baklanın SS × SS çaprazlamasından değil SS × ss çaprazlamasından geldiğini yalnız tohumların rengine bakarak kesin söyleyebilir misiniz? Açıklayınız.","Hayır. İki çaprazlamada da bütün tohumlar sarı olur (SS ya da Ss); genotipler farklı olsa da renk aynı göründüğü için yalnız renge bakarak ayırt edilemez.",2,
     "\"Hayır\" deyip iki çaprazlamanın da yalnız sarı tohum verdiğini açıklamayan cevap 1 puan."),
-   ("Tek bir baklaya bakarak çaprazlamanın oranı hakkında kesin yargıya varmak neden güvenilir değildir?","Bir baklada az sayıda tohum vardır; oranlar olasılık bildirdiği için az sayıda tohumda beklenenden sapma olabilir. Güvenilir sonuç için çok sayıda baklanın tohumları sayılmalıdır.",2,
+   ("Tek bir baklaya bakarak çaprazlamanın oranı hakkında kesin yargıya varılıp varılamayacağını gerekçesiyle değerlendiriniz.","Varılamaz. Bir baklada az sayıda tohum vardır; oranlar olasılık bildirdiği için az sayıda tohumda beklenenden sapma olabilir. Güvenilir sonuç için çok sayıda baklanın tohumları sayılmalıdır.",2,
     "Tohum sayısının azlığını belirtip çok sayıda tohum sayılması gerektiğini yazmayan cevap 1 puan.")])

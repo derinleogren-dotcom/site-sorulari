@@ -331,7 +331,7 @@ q("hata_bulma","tablolu","kolay",
 # 10
 q("varsayim","bağlam","zor",
 "Mide özsuyu, hidroklorik asit içerdiği için çok asidiktir. Bu asit, besinlerle mideye gelen mikropların çoğunu öldürür ve proteinlerin sindirimine yardımcı olur.\n\n**Bir kişinin midesi hiç asit üretemeseydi aşağıdakilerden hangisinin olması beklenirdi?**",
-["Besinlerle gelen mikroplar nedeniyle hastalanma olasılığı artardı.","Mide ekşimesi daha sık görülürdü.","Mide ilaçlarına daha çok ihtiyaç duyulurdu.","Proteinler midede daha hızlı sindirilirdi."],
+["Mikroplar yüzünden hastalanma olasılığı artardı.","Mide ekşimesi daha sık görülürdü.","Mide ilaçlarına daha çok ihtiyaç duyulurdu.","Proteinler midede daha hızlı sindirilirdi."],
 [None,"Mide ekşimesi midedeki asidin fazlalığından ya da yemek borusuna kaçmasından kaynaklanır; asit yokken beklenmez.",
  "Mide ilaçları bazdır ve fazla asidi azaltmak için kullanılır; asit hiç yoksa bu ilaçlara gerek kalmaz.",
  "Asit protein sindirimine yardımcı olduğu için yokluğunda sindirim hızlanmaz, yavaşlar."],
@@ -430,13 +430,18 @@ q("siniflandirma","uzun şıklı","kolay",
 "Limonata sitrik asit, ayran laktik asit, elma malik asit, gazlı içecek karbonik asit içerir; dördünün de tadı ekşi ya da ekşimsidir. Diğer seçeneklerde kek, simit, çikolata, tost, su ve süt gibi ekşi tadı olmayan ürünler bulunur. C seçeneği ayran ve elmayı içerdiği için çekicidir, ama süt ve su listeye uymaz.")
 # 22
 CIZ["P22"]=agac(["Çamaşır suyu bazik bir temizlik maddesidir.","Ekşi tadı olan meyvelerde asit bulunur.","Mide ilaçlarının çoğu asidik maddelerdir."])
-q("tanilayici_agac","görselli","zor",
-"Rüzgâr, sınıftaki tanılayıcı dallanmış ağaç etkinliğinde üç ifadeyi I'den başlayarak doğru (D) ya da yanlış (Y) diye değerlendiriyor ve oklar boyunca ilerliyor.\n\n**Rüzgâr ifadelerin hepsini doğru değerlendirdiyse ağacın hangi çıkışına ulaşır?**",
-["2","1","3","4"],
-[None,"III de doğru sayılmıştır; oysa mide ilaçları baziktir.",
- "II yanlış sayılmıştır; ekşi meyvelerde sitrik, malik gibi asitler bulunur.",
- "II yanlış, III doğru sayılmıştır; iki ifade de ters değerlendirilmiştir."],
-"I doğrudur: çamaşır suyu baziktir; ağaçta üst dala (D) gidilir. II doğrudur: ekşi meyvelerde sitrik ve malik asit gibi asitler vardır; yine D dalına gidilir. III yanlıştır: mide ilaçları asidi azaltmak için kullanılan bazlardır; Y dalı seçilir ve 2. çıkışa ulaşılır. 1. çıkışı seçen öğrenci mide ilacının asidik olduğunu sanmıştır.","P22")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P22",kurgu="KG1",
+ k="Mahalle eczanesinin vitrinindeki ağaç oyununda Rüzgâr 1. çıkışa, Asude 6. çıkışa ulaşıyor. Eczacı, ikisinin yalnız iki ifadede farklı karar verdiğini fark ediyor.\n\n**Rüzgâr ile Asude'nin farklı karar verdiği ifadeler için hangisi doğrudur?**",
+ s=["I'de Rüzgâr, III'te Asude doğru karar vermiştir.",
+ "I'de Asude, III'te Rüzgâr doğru karar vermiştir.",
+ "I ve III'te yalnız Rüzgâr doğru karar vermiştir.",
+ "I'de Rüzgâr, II'de Asude doğru karar vermiştir."],
+ cel=[None,
+ "Çamaşır suyunun asidik, mide ilaçlarının da asidik olduğu sanılmıştır; iki karar ters değerlendirilmiştir.",
+ "Mide ilaçlarının asidik olduğunu söyleyen III. ifade doğru sanılmıştır; bu ilaçlar baziktir.",
+ "II. ifadeye ikisi de D demiştir; ekşi meyvelerle ilgili kararları aynıdır."],
+ coz="1. çıkışın yolu D, D, D; 6. çıkışın yolu Y, D, Y'dir. İkisi I ve III. ifadelerde farklı karar vermiştir. Çamaşır suyu bazik olduğundan I doğrudur; D diyen Rüzgâr doğru karar vermiştir. Mide ilaçlarının çoğu bazik olduğundan III yanlıştır; Y diyen Asude doğru karar vermiştir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 23
 q("karar_tasarim","bağlam","orta",
 "Bir lokantanın mutfağında çalışan Selin, fırın tepsilerindeki yanmış yağ lekelerini çıkarmak, ayrıca bulaşık makinesinin içindeki kireç birikintisini temizlemek istiyor. Elinde iki ürün var: X (bazik yağ çözücü) ve Y (asidik kireç çözücü).\n\n**Selin'in iki işte kullanacağı ürünler hangi seçenekte doğru verilmiştir?**",
@@ -449,20 +454,26 @@ q("karar_tasarim","bağlam","orta",
 CIZ["P24"]=cubuklar(["Limon\nsuyu","Sirke","Portakal\nsuyu","Domates\nsuyu","Süt"],[48,50,12,4,0],"Çözünen kireç (mg)",renk="#ffcc80",ylim=(0,60),gen=(5,2.9))
 q("veri_yorumlama","grafikli","zor",
 "Tuna, eşit kütlede beş kireç parçasını eşit hacimde beş farklı sıvıya koyuyor. Bir gün sonra her parçanın ne kadarının çözündüğünü ölçüp grafiğe geçiriyor (temsilî veriler).\n\n**Tuna'nın grafiğine dayanarak aşağıdakilerden hangisi söylenebilir?**",
-["Sirke ve limon suyu, çaydanlık kirecini temizlemek için portakal suyundan daha uygundur.","Domates suyu kireci hiç çözmediği için baziktir.","Süt kireci çözmediği için asidik bir besindir.","Asidik sıvıların hepsi kireci aynı miktarda çözer."],
+["Kireç temizliğinde sirke, portakal suyundan daha uygundur.","Domates suyu kireci hiç çözmediği için baziktir.","Süt kireci çözmediği için asidik bir besindir.","Asidik sıvıların hepsi kireci aynı miktarda çözer."],
 [None,"Domates suyu 4 mg kireç çözmüştür; az da olsa asidik etki gösterir, bazik değildir.",
  "Süt kireci çözmemiştir; bu, sütün belirgin asidik etki göstermediğini düşündürür, asidik olduğunu göstermez.",
  "Grafikte asidik sıvıların çözdüğü kireç miktarları birbirinden çok farklıdır (4-50 mg)."],
 "Grafikte sirke 50 mg, limon suyu 48 mg, portakal suyu 12 mg kireç çözmüştür. Aynı sürede çok daha fazla kireç çözen sirke ve limon suyu, çaydanlık kirecini temizlemek için daha uygundur. B seçeneği güçlü bir çeldiricidir; ancak domates suyu az da olsa kireç çözmüştür ve bu onun bazik olduğunu değil, hafif asidik olduğunu gösterir.","P24")
 # 25
-GEM["P25"]=("""Single panel: a pharmacy counter seen from the customer side. A friendly pharmacist in a white coat is handing over a small box of chewable stomach tablets and pointing to a chewable white tablet in her hand. A middle-aged customer stands in front of the counter, holding one hand on his upper stomach with a slightly uncomfortable facial expression. On the counter there is a glass of water. Behind the pharmacist, shelves with plain medicine boxes without any text. No text, no numbers, no logos.""",[])
+def _etiket(ax):
+    ax.add_patch(FancyBboxPatch((0,0),6,3.9,boxstyle="round,pad=.08",fc="#f1f8e9",ec="#33691e",lw=1.6))
+    ax.text(3,3.5,"PARLAK BANYO TEMİZLEYİCİ",ha="center",va="center",fontsize=11.5,weight="bold",color="#1b5e20")
+    for i,(b,m) in enumerate([("İçindekiler:","su, sitrik asit, koku verici"),("Kullanım:","musluk ve fayanstaki kireç lekeleri"),("Uyarı:","Mermer yüzeylere uygulamayınız.")]):
+        y=2.75-i*.95; ax.add_patch(Rectangle((.2,y-.38),5.6,.78,fc="white",ec="#9e9d24",lw=.9)); ax.text(.35,y,b,ha="left",va="center",fontsize=9.5,weight="bold"); ax.text(1.95,y,m,ha="left",va="center",fontsize=9.2)
+    ax.set_xlim(-.2,6.2); ax.set_ylim(-.2,4.1); ax.axis("off")
+CIZ["P70"]=(_etiket,(4.8,2.9))
 q("gunluk_yasam","görselli","kolay",
-"Ağır ve yağlı bir yemeğin ardından midesinde yanma hisseden Ozan'ın babası eczaneye gidiyor. Eczacı ona çiğneme tableti veriyor ve tabletin mide özsuyunun asitliğini azaltacağını söylüyor.\n\n**Eczacının verdiği tabletin içeriğinde aşağıdakilerden hangisinin bulunması beklenir?**",
-["Magnezyum hidroksit","Hidroklorik asit","Asetik asit","Sitrik asit"],
-[None,"Hidroklorik asit mide özsuyunun kendisinde bulunur; eklenirse yanmayı artırır.",
- "Asetik asit sirkenin asididir; asitliği azaltmaz, artırır.",
- "Sitrik asit de bir asittir; mide yanmasını hafifletmez."],
-"Eczacı tabletin mide özsuyunun asitliğini azaltacağını söylemiştir; bunu yapabilen madde bir bazdır. Magnezyum hidroksit, mide ilaçlarında (antiasitlerde) kullanılan bir bazdır. Diğer seçeneklerin hepsi asittir; B seçeneği özellikle yanıltıcıdır, çünkü hidroklorik asit midede zaten bulunan ve yanmaya yol açan asittir.","P25")
+"Mermer tezgâhlı bir banyoyu temizleyecek olan Ozan, marketten aldığı temizleyicinin etiketini okuyor. Fayanslarda rahatça kullanılan ürün için mermerle ilgili bir uyarı yazıldığını görünce bunun nedenini merak ediyor.\n\n**Üreticinin etikete bu uyarıyı koymasının nedeni hangisidir?**",
+["Ürünün içerdiği asidin mermeri aşındırması","Ürünün içerdiği bazın mermeri lekelemesi","Ürünün yalnız yağ lekelerine etki etmesi","Üründeki suyun mermeri zamanla çözmesi"],
+[None,"Ürünü bazik sanmıştır; içindekiler bölümünde yazan madde bir asittir.",
+ "Kullanım bölümünü okumamıştır; ürün yağ için değil kireç lekeleri için üretilmiştir.",
+ "Etkiyi suya bağlamıştır; mermer tezgâhlar suyla her gün temas ettiği hâlde aşınmaz."],
+"Etikette ürünün sitrik asit içerdiği yazılıdır; bu yüzden ürün asidiktir ve kireç lekelerini çözer. Mermer de kirece benzer bir maddeden oluşur, asit onunla tepkimeye girip yüzeyini aşındırır ve matlaştırır. Fayans yüzeyi bu asitten etkilenmediği için uyarı yalnız mermer için yazılmıştır.","P70",kurgu="KG17",islev="Öğrenci ürünün içeriği ve kullanım yeri bilgisini yalnız görselden alır.")
 # 26
 q("hata_bulma","bağlam","orta",
 "Poyraz, sınıf panosu için hazırladığı afişe şu cümleleri yazıyor:\n(1) \"Yoğurt ve ayranın ekşi tadı laktik asitten gelir.\"\n(2) \"Bazlar acı tatlıdır; bu yüzden hiçbir bazı ağzımıza almayız, diş macunu da asittir.\"\n(3) \"Sirke, kireç lekelerini temizlemek için kullanılabilir.\"\n\n**Poyraz'ın afişindeki bilimsel hata hangi cümlededir ve nasıl düzeltilmelidir?**",
@@ -544,7 +555,7 @@ q("eslestirme","tablolu","orta",
 GEM["P35"]=("""Single panel: a supermarket shelf seen straight from the front, two shelves. Top shelf (food section): a glass jar of pickled cucumbers in liquid, a carton of buttermilk (plain white carton with a drawing of a glass), a bag of green apples, a bottle of grape vinegar (dark glass, grape cluster drawing on the plain label). Bottom shelf (cleaning section): a bottle of bleach (white plastic jug with a simple blue drop drawing), a bar of olive-oil soap, a jar of drain-opener granules with a corrosion hazard diamond icon (no letters), a spray bottle of glass cleaner with blue liquid. Each item clearly separated. No text, no numbers, no letters on any label.""",["Üst raf: 1 turşu · 2 ayran · 3 elma · 4 sirke","Alt raf: 5 çamaşır suyu · 6 sabun · 7 lavabo açıcı · 8 cam temizleyici"])
 q("karsilastirma","görselli","kolay",
 "Bir alışveriş merkezindeki fen etkinliğinde Zeynep, market rafındaki ürünlere bakarak bir genelleme yapıyor: \"Bu rafta üst sıradaki ürünler asidik, alt sıradakiler baziktir.\"\n\n**Zeynep'in genellemesi hakkında aşağıdakilerden hangisi doğrudur?**",
-["Doğrudur; üst raftaki besinler asit içerir, alt raftaki temizlik ürünleri baziktir.","Yanlıştır; çünkü ayran bazik bir içecektir.","Yanlıştır; çünkü sirke bazik bir temizlik ürünüdür.","Yanlıştır; çünkü çamaşır suyu asidik bir üründür."],
+["Doğrudur; üsttekiler asit içerir, alttakiler baziktir.","Yanlıştır; çünkü ayran bazik bir içecektir.","Yanlıştır; çünkü sirke bazik bir temizlik ürünüdür.","Yanlıştır; çünkü çamaşır suyu asidik bir üründür."],
 [None,"Ayran laktik asit içerir; asidiktir.",
  "Sirke asetik asit içerir ve asidiktir; ayrıca rafta besin bölümündedir.",
  "Çamaşır suyu bazik bir temizlik ürünüdür."],
@@ -555,22 +566,22 @@ q("oncullu","öncüllü","zor",
 ONC,["II de doğrudur; yorulan kaslarda laktik asit oluşabilir.",None,"III yanlıştır; çok asidik bir sıvı dişleri korumaz, mineyi aşındırır.","I doğru, III yanlıştır; II'nin yanında I de olmalıdır."],
 "Mide özsuyundaki hidroklorik asit mikropları öldürür (I). Yoğun egzersizde oksijen yetersiz kalınca kaslarda laktik asit oluşabilir (II). Tükürük ise çok asidik değildir; neredeyse nötrdür ve ağızdaki asitlerin etkisini azaltmaya yardımcı olur. Çok asidik bir sıvı dişleri korumaz, mineyi aşındırır; III yanlıştır.",sira=True,dogru="I ve II")
 # 37
-CIZ["P37"]=ciftcubuk(["Hafta 1","Hafta 2","Hafta 3","Hafta 4"],[3,4,3,5],[2,2,3,2],"Asidik ürün","Bazik ürün","Satılan kutu (yüz)",ylim=(0,6),gen=(5,2.8))
+CIZ["P71"]=ciftcubuk(["X ürünü","Y ürünü","Su"],[40,5,5],[5,45,0],"Yağ lekesi","Kireç lekesi","Sökülen leke (mg)",ylim=(0,50))
 q("veri_yorumlama","grafikli","orta",
-"Bir temizlik ürünleri bayisinin sahibi, dört hafta boyunca sattığı asidik kireç çözücü ve bazik yağ çözücü kutularını grafikle gösteriyor.\n\n**Bayinin grafiğine göre aşağıdakilerden hangisi doğrudur?**",
-["Dört haftanın üçünde asidik ürün satışı bazik ürün satışından fazladır.","Bazik ürün satışı her hafta artmıştır.","Asidik ve bazik ürün satışları hiçbir haftada eşit olmamıştır.","Toplamda bazik ürünler asidik ürünlerden fazla satılmıştır."],
-[None,"Bazik ürün satışı 2, 2, 3, 2'dir; her hafta artmamıştır.",
- "3. haftada iki ürün de 300 kutu satılmıştır; satışlar eşittir.",
- "Toplam asidik 1500, bazik 900 kutudur; asidik ürünler daha çok satılmıştır."],
-"Grafikte 1, 2 ve 4. haftalarda asidik ürün sütunu bazik ürün sütunundan yüksektir; 3. haftada iki sütun eşittir. Bu nedenle dört haftanın üçünde asidik ürün satışı daha fazladır. C seçeneği 3. haftadaki eşit sütunları gözden kaçıran öğrencinin seçimidir.","P37")
+"Bir otelin temizlik sorumlusu, çaydanlıklardaki kireç ile fırın tepsilerindeki yanmış yağ için ayrı ürünler alacaktır. İki ürünü ve suyu eşit süre denetmiş, sökülen leke miktarlarını grafiğe geçirmiştir. Ürünlerden birinin asidik, birinin bazik olduğu bilinmektedir.\n\n**Sorumlu ürünlerle ilgili hangi değerlendirmeyi yapmalıdır?**",
+["Y asidiktir ve çaydanlıkta, X baziktir ve tepside kullanılmalıdır.","X asidiktir ve çaydanlıkta, Y baziktir ve tepside kullanılmalıdır.","X asidiktir ve tepside, Y baziktir ve çaydanlıkta kullanılmalıdır.","Y asidiktir ve tepside, X baziktir ve çaydanlıkta kullanılmalıdır."],
+[None,"Hem grupları hem sütunları karıştırmıştır; X kireçten yalnız 5 mg sökebilmiştir.",
+ "Kullanım yerlerini doğru bulmuş ama kireci bazların, yağı asitlerin çözdüğünü sanmıştır.",
+ "Grupları doğru bulmuş ama ürünleri en az leke söktükleri yerlere vermiştir."],
+"X yağdan 40 mg, kireçten 5 mg; Y ise kireçten 45 mg, yağdan 5 mg leke sökmüştür. Kireci asidik, yağı bazik temizleyiciler söker; buna göre Y asidik, X baziktir. Kireçli çaydanlık için Y, yağlı tepsi için X seçilmelidir. Suyun iki lekeye de etkisi çok azdır.","P71",kurgu="KG15",islev="Öğrenci ürünlerin iki tür lekeye etkisi bilgisini yalnız görselden alır.")
 # 38
 q("model_benzetme","bağlam","kolay",
-"Öğretmen, asit ve bazların günlük yaşamdaki yerini anlatmak için bir benzetme yapıyor: \"Evimiz bir satranç tahtası gibi; beyaz taşlar asitler, siyah taşlar bazlar. Her odada iki renkten de taş bulabilirsiniz.\"\n\n**Öğretmenin benzetmesinin anlatmak istediği düşünce aşağıdakilerden hangisidir?**",
-["Asidik ve bazik maddeler evin farklı bölümlerinde birlikte bulunabilir.","Asitler ve bazlar her zaman eşit sayıda bulunur.","Asitler yalnızca mutfakta, bazlar yalnızca banyoda bulunur.","Asitler ve bazlar birbirine hiç benzemediği için birlikte kullanılamaz."],
-[None,"Satranç tahtasında taş sayısının eşit olması benzetmenin amacı değildir; evde böyle bir eşitlik yoktur.",
- "Öğretmen \"her odada iki renkten de taş bulabilirsiniz\" diyerek bu düşünceyi reddetmiştir.",
- "Benzetme maddelerin birlikte kullanımıyla ilgili değil, nerelerde bulunduklarıyla ilgilidir."],
-"Öğretmenin vurguladığı nokta, her odada iki renkten de taş bulunabileceğidir. Gerçekten de mutfakta sirke (asidik) ile kabartma tozu (bazik), banyoda kireç çözücü (asidik) ile sabun (bazik) bir arada bulunur. B seçeneği benzetmeyi fazla zorlar; modeller her ayrıntıda gerçeğe karşılık gelmez.")
+"Sağlık haftasında Öykü, mide asidini bir binanın kapı görevlilerine benzetiyor: \"Görevliler zararlı ziyaretçileri, yani mikropları kapıda durdurur. Sayıları çok artıp koridora taşarlarsa binadakiler rahatsız olur; mide yanması böyledir.\"\n\n**Öykü'nün benzetmesinde bazik mide ilacı neye karşılık gelir?**",
+["Fazla görevlilerin bir bölümünü geri çeken yöneticiye","Kapıya yeni görevliler gönderen yöneticiye","Zararlı ziyaretçileri tek tek durduran bir görevliye","Binadaki görevlilerin hepsini işten çıkaran yöneticiye"],
+[None,"İlacın asidi artırdığını düşünmüştür; bazik ilaç mideye asit eklemez.",
+ "İlaca asidin görevini yüklemiştir; mikropları durduran, benzetmede görevlilerdir.",
+ "İlacın mide asidini tümüyle yok ettiğini sanmıştır; asit sindirim ve mikroplar için gereklidir."],
+"Benzetmede görevliler mide asidini, koridora taşma ise asidin fazlalığını temsil eder. Bazik mide ilacı fazla asidin bir bölümünün etkisini giderir, asidin tamamını ortadan kaldırmaz. Bu yüzden ilaç, sayısı artan görevlilerin bir bölümünü geri çeken yöneticiye benzer; kalan görevliler işini sürdürür.",kurgu="KG12")
 # 39
 GEM["P39"]=("""Two panels side by side. Panel 1 (left): an old village house wall being painted white by a man using a wide brush; next to him a metal bucket containing milky white lime wash, the wall half covered with the bright white coat. The man wears gloves and protective glasses. Panel 2 (right): an orchard tree trunk whose lower part is painted white with the same lime wash, a woman painting the trunk with a brush, a bucket of milky white liquid at the foot of the tree. No text, no numbers.""",["1","2"])
 q("gunluk_yasam","görselli","orta",
@@ -617,12 +628,12 @@ q("hata_bulma","tablolu","zor",
 # 44
 GEM["P44"]=("""Single panel: a breakfast table seen from above at a slight angle. On the table: a glass of freshly squeezed orange juice, a bowl of plain yogurt, a small plate of green olives, a few slices of tomato and cucumber, a glass of milk, a boiled egg cut in half, a small bowl of pickles. Each item is distinct and separated. A child's hand is reaching for the orange juice. No text, no numbers, no letters.""",["Portakal suyu · yoğurt · zeytin · domates · süt · yumurta · turşu"])
 q("siniflandirma","görselli","orta",
-"Kahvaltı sofrasında Eylül, kardeşine sofradaki besinlerden ekşi tadı en belirgin olan iki tanesinin içerdiği asitlerin adlarını soruyor. Kardeşi portakal suyunu ve turşuyu seçip asitleri söylüyor.\n\n**Kardeşin seçtiği besinler ile içerdikleri asitler hangi seçenekte doğru eşleştirilmiştir?**",
+"Kahvaltı sofrasında Eylül, kardeşine sofradaki besinlerden ekşi tadı en belirgin olan iki tanesinin içerdiği asitlerin adlarını soruyor. Sofradaki turşu evde sirkeyle kurulmuştur. Kardeşi portakal suyunu ve turşuyu seçip asitleri söylüyor.\n\n**Kardeşin seçtiği besinler ile içerdikleri asitler hangi seçenekte doğru eşleştirilmiştir?**",
 ["Portakal suyu: sitrik asit — Turşu: asetik asit","Portakal suyu: asetik asit — Turşu: sitrik asit","Portakal suyu: laktik asit — Turşu: formik asit","Portakal suyu: malik asit — Turşu: hidroklorik asit"],
 [None,"Asitler ters eşleştirilmiştir; turunçgillerde sitrik asit bulunur.",
  "Laktik asit süt ürünlerinde, formik asit karıncalarda bulunur.",
  "Hidroklorik asit mide özsuyunda ve tuz ruhunda bulunur; turşuda bulunmaz."],
-"Sofradaki portakal suyu turunçgillerden elde edildiği için sitrik asit içerir. Turşu ise genellikle sirkeli suda kurulur; ekşi tadı sirkedeki asetik asitten gelir. B seçeneği iki asidi yer değiştirerek verir; doğru eşleşmeyi bulmak için her besinin asidini ayrı ayrı bilmek gerekir.","P44")
+"Sofradaki portakal suyu turunçgillerden elde edildiği için sitrik asit içerir. Turşu ise sirkeyle kurulmuştur; ekşi tadı sirkedeki asetik asitten gelir. B seçeneği iki asidi yer değiştirerek verir; doğru eşleşmeyi bulmak için her besinin asidini ayrı ayrı bilmek gerekir.","P44")
 # 45
 q("olumsuz_kok","bağlam","kolay",
 "Bir kimya mühendisi, \"Bazlar sadece fabrikalarda kullanılan tehlikeli maddelerdir.\" diyen bir öğrenciye karşı örnekler veriyor.\n\n**Mühendisin vereceği aşağıdaki örneklerden hangisi bu düşünceyi çürütmeye <u>uygun değildir</u>?**",
@@ -632,14 +643,14 @@ q("olumsuz_kok","bağlam","kolay",
  "Mide ilacı bazdır ve sağlık amacıyla kullanılır; düşünceyi çürütür."],
 "Öğrencinin düşüncesini çürütmek için evde, güvenle kullanılan bazik maddelere örnek verilmelidir. Diş macunu, kabartma tozu ve mide ilacı bu koşulu sağlar. Akü sıvısı ise sülfürik asit içerir; hem baz değildir hem de tehlikeli bir maddedir. Bu örnek öğrencinin düşüncesini çürütmez.")
 # 46
-CIZ["P46"]=sema(["Elmayı\nkes ve\nbekle","Kesik yüz\nkahverengiye\ndöner","Diğer yarıya\nlimon suyu\nsür","Kesik yüz\nuzun süre\nbeyaz kalır"],gen=(6,1.45),w=1.75,h=1.0,renk="#fff3e0",kenar="#ef6c00")
-q("deney_yorumlama","görselli","kolay",
-"Ev ekonomisi atölyesinde Hira, kesilen elmaların neden kararıp bazılarının kararmadığını araştırıyor ve yaptığı denemeyi akış şemasıyla anlatıyor.\n\n**Hira'nın şemasındaki sonuca göre limon suyunun bu etkisi hangi özelliğinden kaynaklanır?**",
-["İçerdiği sitrik asitten","İçerdiği laktik asitten","Bazik olmasından","Nötr olmasından"],
-[None,"Laktik asit yoğurt ve ayranda bulunur; limonda bulunmaz.",
- "Limon bazik değil asidik bir besindir.",
- "Limon suyu nötr değildir; ekşi tadı asidik olduğunu gösterir."],
-"Şemaya göre limon suyu sürülen yarım elma uzun süre beyaz kalmış, sürülmeyen yarım kahverengiye dönmüştür. Limon suyunun bu etkisi içerdiği sitrik asitten (ve C vitamininden) kaynaklanır; kararmayı yavaşlatır. B seçeneği bir asidi verir ama limonun değil, süt ürünlerinin asidini.","P46")
+CIZ["P72"]=renk_tablo(["Bekleme süresi","0. saat","2. saat","4. saat","6. saat"],[["Mavi turnusolün rengi","renk:mavi","renk:mavi","renk:kırmızı","renk:kırmızı"],["Karışımın kıvamı","Akışkan","Akışkan","Koyulaşmış","Kıvamlı"]],ilk_gen=2.7,gen_h=1.4)
+q("deney_yorumlama","tablolu","kolay",
+"Köyde yoğurt mayalayan Hira, ılık süte maya kattıktan sonra iki saatte bir karışımdan küçük bir örnek alıp mavi turnusol kâğıdıyla deniyor. Gözlemlerini bir tabloya kaydediyor.\n\n**Hira'nın kayıtları karışımda ne olduğunu gösterir?**",
+["Laktik asit oluşmuş ve karışım asidik hâle gelmiştir.","Asetik asit oluşmuş ve karışım sirkeye dönüşmüştür.","Süt giderek bazik hâle geldiği için koyulaşmıştır.","Sütteki asit azaldığı için kâğıdın rengi değişmiştir."],
+[None,"Asidin adını karıştırmıştır; asetik asit sirkede, laktik asit yoğurtta bulunur.",
+ "Turnusolü ters yorumlamıştır; mavi kâğıt bazik ortamda mavi kalır.",
+ "Değişimin yönünü ters kurmuştur; kâğıt başta mavi, sonra kırmızıdır, yani asit artmıştır."],
+"Mavi turnusol ilk iki ölçümde rengini korumuş, 4. saatten sonra kırmızıya dönmüştür; bu, karışımın asidik özellik kazandığını gösterir. Yoğurt mayasındaki bakteriler süt şekerinden laktik asit oluşturur. Asit arttıkça karışım ekşir ve koyulaşır; yoğurdun ekşi tadı da bu asitten gelir.","P72",kurgu="KG3",islev="Öğrenci kâğıdın renginin ve kıvamın zamanla değişimi bilgisini yalnız görselden alır.")
 # 47
 q("gorus_degerlendirme","bağlam","zor",
 "Bir televizyon programında üç konuk evde kullanılan maddeler hakkında konuşuyor.\nKonuk 1: \"Limon ekşi olduğu için içinde asit vardır, ama bu asit vücudumuza zarar vermez.\"\nKonuk 2: \"Çamaşır suyu ile tuz ruhu, ikisi de güçlü temizleyici olduğu için aynı gruptandır.\"\nKonuk 3: \"Sabun ve diş macunu gibi her gün kullandığımız bazı maddeler baziktir.\"\n\n**Hangi konukların söyledikleri bilimsel olarak doğrudur?**",
@@ -666,14 +677,14 @@ q("surec_siralama","öncüllü","zor",
  "Tuz ruhu bazik değil asidiktir; pas ve kireci bu özelliğiyle çözer."],
 "1. adımda kullanılan tuz ruhu hidroklorik asit çözeltisidir; asidik olduğu için pas ve kireç lekelerini çözer. 3. adımda kullanılan kireç kaymağı kalsiyum hidroksittir; baziktir ve badanada kullanılır. 2. adımda duvarın yıkanması, asit kalıntısının badanayla karışmaması içindir; diğer seçenekler iki maddeden en az birinin grubunu karıştırır.")
 # 50
-GEM["P50"]=("""Single panel: an orchard picnic scene. A girl sits on a blanket holding a half-eaten green apple; next to her on the blanket are a bottle of lemonade, a small bowl of plain yogurt and a bar of soap with a small water bottle (for washing hands). A boy beside her is washing his hands with the soap and water over the grass, white foam on his hands. No text, no numbers, no letters on any object.""",[])
-q("karsilastirma","görselli","zor",
-"Piknikte İpek, örtünün üzerindeki elma, limonata ve yoğurdun ortak bir özelliği olduğunu, kardeşinin elini yıkadığı sabunun ise bu özelliği taşımadığını söylüyor.\n\n**İpek'in belirttiği farkı en iyi açıklayan ifade hangisidir?**",
-["Elma, limonata ve yoğurt asit içerir; sabun ise baziktir.","Elma, limonata ve yoğurt bazik besinlerdir; sabun ise asidiktir.","Elma, limonata ve yoğurt nötr besinlerdir; sabun ise baziktir.","Elma, limonata ve yoğurt aynı asidi içerir; sabun ise farklı bir asit içerir."],
-[None,"Gruplar ters verilmiştir; ekşi tatlı besinler asidik, sabun baziktir.",
- "Bu besinler nötr değildir; ekşi tatları asit içerdiklerini gösterir.",
- "Elmada malik, limonatada sitrik, yoğurtta laktik asit vardır; aynı asit değildir. Sabun da asit içermez."],
-"Çizimdeki elma malik asit, limonata sitrik asit, yoğurt laktik asit içerir; üçünün ortak özelliği asidik olmalarıdır. Kardeşin elini yıkadığı sabun ise baziktir; kayganlığı ve yağı temizlemesi bu özelliğinden gelir. D seçeneği güçlü bir çeldiricidir: üç besin asidiktir ama içerdikleri asitler farklıdır.","P50")
+CIZ["P73"]=ciftcubuk(["K içeceği","L içeceği","M içeceği"],[6,6,0],[2,12,12],"Asit","Şeker","100 mL içecekteki miktar (g)",ylim=(0,16))
+q("karsilastirma","grafikli","zor",
+"Bir içecek firmasında eğitimli tadım ekibi üç içeceği değerlendiriyor: K \"çok ekşi\", L \"tatlı, hafif ekşi\", M \"yalnızca tatlı\" bulunuyor. İpek, içeceklerin içerik analizini grafikte inceliyor ve tat ile asitlik arasındaki ilişkiyi açıklamak istiyor.\n\n**İpek K ile L arasındaki tat farkını nasıl açıklamalıdır?**",
+["İki içecekte asit miktarı eşittir; L'deki şeker ekşi tadı bastırmıştır.","L daha az ekşidir; öyleyse L'deki asit miktarı K'dekinden daha azdır.","L'deki şeker asidi yok etmiş, içeceği bazik hâle getirmiştir.","K'de şeker bulunmaz; bir içecek ancak şekersizse asidik olabilir."],
+[None,"Tada bakıp grafiği kullanmamıştır; iki içecekte de 100 mL'de 6 g asit vardır.",
+ "Şekeri baz sanmıştır; L'de asit hâlâ vardır ve ekşi tat az da olsa alınır.",
+ "Şekeri asitliğe engel saymıştır; ayrıca K'de 2 g şeker vardır ve L de asidiktir."],
+"K ve L'nin 100 mL'sinde 6'şar gram asit vardır; ikisi de asidiktir. L'de 12 g, K'de 2 g şeker bulunduğundan L'deki ekşi tat daha az algılanır. Asit içermeyen M ise yalnızca tatlıdır. Bu yüzden bir içeceğin tatlı olması asit içermediğini göstermez.","P73",kurgu="KG15",islev="Öğrenci içeceklerdeki asit ve şeker miktarı bilgisini yalnız görselden alır.")
 
 # ===================== OYSS =====================
 # O1
@@ -704,7 +715,7 @@ o("veri_yorumlama","orta",
   "Beş besinin asidini doğru yazan cevap 2 puan; üç ya da dört besinin asidini doğru yazan cevap 1 puan."),
  ("Grafiğe bakarak \"Asitlerin hepsi aynı ekşiliktedir.\" yargısını değerlendiriniz.","Yargı desteklenmez; öğrencilerin oyları besinler arasında farklı dağılmıştır, besinler farklı ekşilikte algılanmıştır. Ekşiliği farklı asitler ve farklı miktarlar belirler.",2,
   "Yargının yanlış olduğunu söyleyip grafikteki oy farkını gerekçe olarak kullanmayan cevap 1 puan."),
- ("Bu oylamanın asitlik derecesini ölçmek için neden güvenilir bir yöntem olmadığını yazınız.","Oylar kişisel algıya dayanır; tat duyusu kişiden kişiye değişir ve bazı maddelerde şeker gibi başka tatlar ekşiliği gizler. Asitlik ayraç ya da pH ölçümüyle belirlenmelidir.",2,
+ ("Bu oylamanın asitlik derecesini ölçmek için neden güvenilir bir yöntem olmadığını yazınız.","Oylar kişisel algıya dayanır; tat duyusu kişiden kişiye değişir ve bazı maddelerde şeker gibi başka tatlar ekşiliği gizler. Asitlik, tat yerine ayraç gibi bilimsel bir yöntemle belirlenmelidir.",2,
   "Kişisel algıya dayandığını belirtip bilimsel bir ölçme yolu önermeyen cevap 1 puan.")],"P53")
 # O4
 GEM["P54"]=("""Two panels side by side. Panel 1 (left): a person in a kitchen holding their upper stomach with a pained face, a plate of fried fatty food on the table. Panel 2 (right): the same person drinking water after chewing a white tablet, a small open box of chewable stomach tablets on the table, now looking relieved. Simple cut-away stomach drawing as a small circular inset in each panel: in panel 1 the stomach contents drawn in reddish tone with small bubbles rising toward the oesophagus; in panel 2 the stomach contents drawn in a calmer pale tone without bubbles. No text, no numbers, no arrows.""",["1","2"])
@@ -736,15 +747,14 @@ o("karar_tasarim","zor",
  ("Personelden biri \"İki ürünü karıştırırsam daha güçlü temizler.\" diyor. Bu davranışın neden tehlikeli olduğunu tablodan bir örnekle açıklayınız.","Asidik bir ürün (ör. kireç sökücü) ile çamaşır suyu karıştırılırsa zehirli gaz (klor) açığa çıkabilir; asit ile baz birbirinin etkisini de azaltır. Ürünler asla karıştırılmamalıdır.",2,
   "Tehlikeyi belirtip tablodan bir örnek çift vermeyen cevap 1 puan.")],"P56")
 # O7
-GEM["P57"]=("""Two panels side by side. Panel 1 (left): a teenage girl sitting at an outdoor picnic table pulling her hand back from an ant hill on the ground; small red ants on her hand, slight redness on the skin. Panel 2 (right): a close-up of a nettle plant with tiny stinging hairs magnified in a circular inset, and a boy's bare ankle with small red bumps next to the plant. Between the panels nothing. No text, no numbers, no arrows.""",["1","2"])
 o("gunluk_yasam","kolay",
-"Bir doğa kampında Hazal'ı karınca ısırıyor, Ferhat'ın ayak bileği ise ısırgan otuna değiyor. İki durum çizimde gösterilmiştir.",
-[("İki durumda da yanma hissine neden olan maddenin adını ve grubunu yazınız.","Formik asit; asidik bir maddedir.",2,
-  "Maddenin adını ya da grubunu tek başına doğru veren cevap 1 puan."),
- ("Kamp çantasında sabunlu su, sirke ve limon suyu bulunuyor. Yanmayı hafifletmek için hangisini seçersiniz? Gerekçesiyle yazınız.","Sabunlu su; formik asit asidiktir ve hafif bazik olan sabunlu su asidin etkisini azaltır. Sirke ve limon suyu asidik olduğu için uygun değildir.",3,
-  "Sabunlu suyu seçip gerekçeyi asit-baz ilişkisine dayandırmayan cevap 2 puan; seçimi yapmadan yalnız \"baz kullanılmalı\" diyen cevap 1 puan."),
- ("Formik asidin adı nereden gelir? Bu asidin canlı için yararını yazınız.","Adı karıncadan (Latince formica) gelir; karınca ve ısırgan otu bu asitle kendini korur, onlara dokunan canlıyı uzaklaştırır.",2,
-  "Adın karıncadan geldiğini ya da savunma amacını tek başına yazan cevap 1 puan.")],"P57")
+"Hazal, büyükannesinin limonlu kek tarifini uyguluyor. Yoğurt ile limon suyunu çırpıp kabartma tozu eklediği anda karışım köpürüyor. Büyükannesi, kekin gözenekli olmasının bu sırada çıkan gazdan kaynaklandığını söylüyor.",
+[("Yoğurt, limon suyu ve kabartma tozunun asit-baz grubunu yazınız.","Yoğurt ve limon suyu asidik, kabartma tozu baziktir.",2,
+  "Üç malzemeden ikisini doğru gruplayan cevap 1 puan."),
+ ("Yoğurt ile limon suyunda bulunan asitlerin adlarını yazınız.","Yoğurtta laktik asit, limon suyunda sitrik asit bulunur.",2,
+  "Asitlerden yalnız birini doğru adlandıran ya da ikisini yer değiştiren cevap 1 puan."),
+ ("Evde kabartma tozu kalmasaydı onun yerine sirke eklemenin keki neden kabartmayacağını açıklayınız.","Sirke de yoğurt ve limon gibi asidiktir; karışımda tepkimeye gireceği bazik bir madde bulunmaz, bu yüzden gaz çıkışı olmaz ve kek kabarmaz.",3,
+  "Sirkenin asidik olduğunu yazıp ortamda baz kalmadığını belirtmeyen cevap 2 puan; yalnız \"gaz çıkmaz\" diyen cevap 1 puan.")])
 # O8
 CIZ["P58"]=ciftcubuk(["Ev 1","Ev 2","Ev 3","Ev 4"],[8,6,9,5],[5,7,6,4],"Asidik ürün","Bazik ürün","Ürün sayısı",ylim=(0,11),gen=(5,2.8))
 o("veri_yorumlama","orta",
@@ -776,15 +786,14 @@ o("surec_siralama","orta",
  ("Kabartma tozu yerine şeker konulursa şemanın hangi aşamaları değişir? Nedenini yazınız.","3. ve 4. kutular değişir: şeker gaz oluşturmaz, kabarcık oluşmaz ve kek kabarmaz. Şeker nötr bir maddedir ve kabartma tozunun görevini yapamaz.",3,
   "Değişen aşamaları doğru belirtip nedeni yazmayan cevap 2 puan; yalnız \"kek kabarmaz\" diyen cevap 1 puan.")],"P60")
 # O11
-GEM["P61"]=("""Two panels side by side showing a vegetable garden in side cross-section. Panel 1 (left): small, weak, yellowish lettuce seedlings in dark soil; a farmer holds a plastic soil testing kit tube in which the liquid is clearly orange-red. Panel 2 (right): a second garden bed where a gardener spreads a white powder from a sack onto the soil with a shovel; in the cross-section the white powder is being mixed into the topsoil. No text, no numbers, no arrows.""",["1","2"])
 o("gunluk_yasam","zor",
-"Ziraat teknisyeni Kayra, bir bahçenin toprağını test ediyor ve toprağın fazla asidik olduğunu belirliyor. Çizimde test sonucu ve teknisyenin önerdiği uygulama gösterilmiştir.",
-[("2. çizimde toprağa serpilen beyaz tozun ne olabileceğini ve asit-baz grubunu yazınız.","Tarım kireci (sönmüş kireç ya da kireç taşı tozu); bazik bir maddedir.",2,
-  "Maddeyi ya da grubunu tek başına doğru yazan cevap 1 puan."),
- ("Bu uygulamanın toprağa etkisini açıklayınız.","Bazik madde toprağın asitliğini azaltır; toprak bitkilerin gelişebileceği bir duruma yaklaşır.",2,
-  "\"Toprağı iyileştirir\" deyip asitliğin azalmasından söz etmeyen cevap 1 puan."),
- ("Toprağın asitliğinin uygulamadan sonra gerçekten azalıp azalmadığını nasıl kontrol edersiniz? Değişkenleri belirterek yazınız.","Uygulamadan birkaç hafta sonra aynı yerden ve aynı derinlikten toprak örneği alınır, aynı test kitiyle (aynı miktarda toprak ve su kullanılarak) yeniden test edilir; sonuç ilk testle karşılaştırılır. Değişen: kireç uygulaması; ölçülen: test sonucu (asitlik).",3,
-  "Yeniden test etmeyi önerip aynı tutulacak koşulları belirtmeyen cevap 2 puan; yalnız \"bitkiler büyürse azalmıştır\" diyen cevap 1 puan.")],"P61")
+"Bir kütüphanenin restorasyon atölyesinde yüz yıllık kitapların sayfaları sararmış ve kırılganlaşmıştır. Uzman Kayra, üretim sırasında kâğıtta kalan asidin sayfaları yıllar içinde yıprattığını söylüyor. Sağlam sayfalara, içinde ince toz hâlinde bir madde bulunan sıvı püskürtülerek yıpranma yavaşlatılıyor.",
+[("Püskürtülen maddenin asit-baz grubunu nedeniyle yazınız.","Baziktir; bazik madde kâğıtta kalan asitle tepkimeye girerek onun yıpratıcı etkisini azaltır.",2,
+  "\"Bazik\" yazıp asidin etkisinin azaltılmasından söz etmeyen cevap 1 puan."),
+ ("Sayfalara zarar vermeden kâğıdın asidik olduğunu gösterecek bir denemeyi beklenen sonucuyla yazınız.","Kitaptan kendiliğinden kopmuş küçük bir kâğıt parçası az miktarda saf suda bekletilir, suya mavi turnusol kâğıdı batırılır; kâğıt kırmızıya dönerse su asidiktir, asit kâğıttan suya geçmiştir.",3,
+  "Turnusol denemesini sonucuyla yazıp kopmuş parça ya da saf su kullanma gibi koruyucu bir önlem belirtmeyen cevap 2 puan; yalnız \"turnusolle bakılır\" diyen cevap 1 puan."),
+ ("Bir gönüllünün \"Sararan yerleri limon suyuyla ağartalım.\" önerisini değerlendiriniz.","Uygun değildir; limon suyu sitrik asit içerir, kâğıttaki asit miktarını artırıp yıpranmayı hızlandırır.",2,
+  "Uygun olmadığını yazıp limon suyunun asidik olduğunu gerekçe göstermeyen cevap 1 puan.")])
 # O12 — deney tasarlatan
 o("hipotez_sinama","zor",
 "Kuzey, \"Ekşi tadı olan her besin asit içerir; ekşi tadı olmayan besinler ise asit içermez.\" hipotezini sınamak istiyor. Laboratuvarda tadım yapılamayacağını bildiğinden besinlerin tadını önceki deneyimlerine göre yazacak ve turnusol kâğıdı kullanacak.",

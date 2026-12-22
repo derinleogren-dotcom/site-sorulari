@@ -163,22 +163,19 @@ CIZ={
  "P05":agac(["İdrar kesesi idrarı üretir.","Böbrekler bel bölgesinde, omurganın iki yanında bulunur.","Üreter, idrarı böbrekten idrar kesesine taşır.",
              "Deri, ter yoluyla su ve tuz atar.","Akciğerler vücuttan üre atar.","Karaciğer, zararlı azotlu atıkları daha az zararlı üreye dönüştürür.",
              "Kalın bağırsak idrarı depolar."]),
- "P07":tb(["Organ","Uzaklaştırdığı atık","Atığın çıkış biçimi"],
-          [["Böbrek","Üre, fazla su ve tuz","İdrar"],["Deri","Su, tuz ve az miktarda üre","Ter"],
-           ["Akciğer","Karbondioksit ve su buharı","Verilen soluk"],["Kalın bağırsak","Sindirilmemiş besin artıkları","Dışkı"]]),
+ 
  "P09":su_idrar(),
  "P10":tb(["Yapı","Benzetme","Gerekçe"],
           [["Böbrek","Arıtma tesisi","Kanı süzerek atıkları ayırır."],["Üreter","Boru hattı","İdrarı böbrekten keseye taşır."],
            ["İdrar kesesi","Su deposu","İdrarı bir süre biriktirir."],["Üretra","Fabrika","İdrarı üretir."]]),
- "P11":tb(["Malzeme","Sıvı tutar mı?","Doldukça genişler mi?","Boşalınca küçülür mü?"],
-          [["Balon","Evet","Evet","Evet"],["Cam kavanoz","Evet","Hayır","Hayır"],["Sünger","Emer ama sızdırır","Hayır","Hayır"],["Karton kutu","Hayır, ıslanıp dağılır","Hayır","Hayır"]]),
+ 
  "P13":tb(["Gün","Hava","İçilen su (L)","Ter (L)","İdrar (L)"],
           [["1. gün","Serin","2,0","0,2","1,5"],["2. gün","Sıcak","2,0","1,0","0,8"],["3. gün","Serin","3,0","0,2","2,4"]]),
  "P15":kartlar([("1","Üre, kanla böbreklere taşınır."),("2","Hücrelerde proteinlerin kullanılmasıyla zararlı azotlu atık oluşur."),
                 ("3","Zararlı azotlu atık, karaciğerde daha az zararlı üreye dönüştürülür."),("4","Üre böbreklerde kandan süzülür ve idrarla atılır.")],gen=(6.0,2.3),w=28),
  "P17":damar_cubuk(),
- "P18":bosaltim_sema({"bobrek":"K","ureter":"L","kese":"M","uretra":"N","atar":"P"}),
- "P20":tb(["Kişi","İçilen su (L)","Ter (L)","İdrar (L)"],[["Ayla","2,0","0,3","1,4"],["Burak","2,0","1,2","0,6"],["Cansu","3,0","0,3","2,3"]]),
+ 
+ 
  "P23":tb(["Suyun vücuttan çıkış yolu","Bir günde atılan su (mL)"],[["İdrar","1500"],["Ter","500"],["Verilen soluk","400"],["Dışkı","100"]]),
  "P24":tb(["No","İfade","Ahmet'in cevabı"],
           [["1","Böbrekler kanı süzerek idrar oluşturur.","D"],["2","Üretra, idrarı böbrekten idrar kesesine taşır.","D"],
@@ -189,22 +186,17 @@ CIZ={
               [("hu","K","oluşur"),("K","ka","taşınır"),("ka","L","dönüştürür"),("L","bo","kanla gelir"),("bo","M","süzerek oluşturur"),("de","te","salgılar")],
               gen=(6.0,3.4),xlim=(-.2,10.2),ylim=(.1,6)),
  "P29":ter_idrar_grafik(),
- "P30":cubuk(["Kış","İlkbahar","Yaz","Sonbahar"],[1.8,1.5,1.0,1.5],"Günlük idrar miktarı (L)",renk="#fff176",ylim=(0,2.2)),
- "P32":tb(["Karışımdaki madde","Süzgeç kâğıdından geçti mi?","Süzgeç kâğıdında kaldı mı?"],
-          [["Su","Evet","Hayır"],["Suda çözünmüş tuz","Evet","Hayır"],["İnce kum","Hayır","Evet"],["Küçük boncuklar","Hayır","Evet"]]),
- "P35":atik_organ(["akciger","deri","bobrek","kalin"],et=["K","L","M","N"]),
+ 
+ 
+ 
  "P36":karaciger_cubuk(),
  # OYSS
  "P38":tb(["Madde","Böbreğe giren kan","Böbrekten çıkan kan","Üreterdeki idrar"],
           [["Üre (birim)","30","8","Çok"],["Tuz (birim)","9","7","Var"],["Kan hücreleri","Var","Var","Yok"]]),
  "P40":cubuk(["İdrar","Ter","Verilen\nsoluk","Dışkı"],[1300,1100,450,100],"Bir günde atılan su (mL)",renk="#80deea",ylim=(0,1500)),
- "P42":harita({"ka":(1.2,5.2,"Karaciğer",False),"K":(4.8,5.2,"K",True),"bo":(8.6,5.2,"Böbrek",False),"L":(8.6,2.9,"L",True),
-               "M":(4.8,2.9,"M",True),"ur":(1.2,2.9,"Üretra",False),"ak":(4.8,.8,"Akciğer",False),"N":(8.6,.8,"N",True)},
-              [("ka","K","üretir"),("K","bo","kanla taşınır"),("bo","L","oluşturur"),("L","M","üreterle taşınır"),("M","ur","boşaltır"),("ak","N","atar")],
-              gen=(6.0,3.4),xlim=(-.2,10.2),ylim=(.1,6)),
+ 
  "P44":kese_grafik((5.8,3.0),t=(22,23,24,25,26,27,28,29,30,31,32),v=(30,55,80,105,130,155,180,205,230,255,40)),
- "P46":tb(["Gün","İçilen su (L)","Ter (L)","İdrar (L)"],
-          [["1. gün: serin, ders günü","2,0","0,3","1,5"],["2. gün: sıcak, maç günü","2,0","1,3","0,6"],["3. gün: sıcak, maç günü, fazladan su içti","3,2","1,3","1,6"]]),
+ 
 }
 
 # ---------------------------------------------------------------- Gemini istemleri
@@ -230,8 +222,8 @@ GEM={
  # OYSS
  "P37":("Single image: "+_BS+". "+_ISARET+" Place a star pointing at the LEFT kidney, a triangle pointing at the middle of the LEFT ureter, a circle pointing at the bladder, and a square pointing at the urethra. No text, letters or numbers.",[]),
  "P39":("Single scene on a classroom table, top view: a student group's urinary system model made from waste materials glued onto a large piece of cardboard: two kidney shapes cut from a brown egg carton at the upper left and right; two transparent drinking straws running down from them to one small yellow plastic water bottle laid on its side at the bottom centre; a short piece of red cable tube leaving the bottom of the bottle; red and blue wool threads attached to each kidney shape. No text, letters, numbers or logos.",[]),
- "P41":("Single scene: a middle-school boy basketball player in a light grey plain sports shirt sitting on a bench after a game on a hot day, side view; his face, neck and arms are covered with sweat drops; his shirt has dried patches with clear white salt marks; he drinks water from a bottle. No text, letters, numbers or logos.",[]),
- "P43":("Two equal panels side by side, textbook cross-section schematic of the human bladder, isolated, front view, with two ureters entering at its upper sides and the urethra leaving at the bottom. Panel 1: nearly empty bladder, small, thick wrinkled wall, little yellow urine. Panel 2: full bladder, much larger and round, filled with yellow urine, wall stretched thin and smooth. Same scale. No text, letters or numbers; leave an empty band under the panels.",["Sabah 07.00","Öğlen 12.00"]),
+ 
+ 
  "P45":("Single school poster pinned on a wall (only the poster), flat textbook style: a light-grey outline of a standing human body with four organs drawn inside as flat shapes: two pink lungs in the chest, a large brown liver below the right lung, two brown bean-shaped kidneys at waist level, and a pink U-shaped large intestine in the lower abdomen; a patch of skin on the forearm is shown with tiny sweat droplets. "+_ISARET+" Place a star pointing at the lungs, a triangle pointing at the patch of sweating skin, a circle pointing at the large intestine, and a square pointing at the liver. No text, letters, numbers or logos.",[]),
  "P47":("Two equal panels side by side, front-view textbook schematic of the human urinary system shown as isolated organs. Panel 1: two brown bean-shaped kidneys, each with a red and a blue blood vessel and a yellow ureter running down to one bladder, with a urethra below. Panel 2: the same drawing but with ONLY the RIGHT kidney and its ureter present; on the left side there is no kidney, only the short clipped ends of the blood vessels; the remaining right kidney is drawn noticeably larger than in panel 1. No text, letters or numbers; leave an empty band under the panels.",["1. kişi","2. kişi"]),
 }
@@ -289,13 +281,19 @@ t(tip="hata bulma",kalip="görselli",z="kolay",g="P04",
        "İdrar kesesi idrarı oluşturmaz; böbrekte oluşan idrarı depolar, bu yüzden böbrekten sonra gelir."],
   coz="Doğru yol böbrek → üreter → idrar kesesi → üretra → vücut dışıdır. Zeynep idrar kesesini üreterden önce yazmıştır; üreter böbrekte oluşan idrarı keseye taşıdığı için kesenin önünde yer almalıdır. Bu iki yapının yerleri değiştirildiğinde şema düzelir.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",
-  k="Boşaltım sistemi konusunu tekrar eden Can, tanılayıcı dallanmış ağaçtaki ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirdi ve bütün değerlendirmelerini doğru yaptı.\n\n**Can, tanılayıcı ağaçta hangi çıkışa ulaşmıştır?**",
-  s=["5","6","2","7"],
-  cel=[None,"6. çıkışa karaciğerle ilgili ifade yanlış kabul edildiğinde ulaşılır; oysa karaciğer zararlı azotlu atığı üreye dönüştürür.",
-       "2. çıkışa ilk ifade doğru kabul edildiğinde ulaşılır; oysa idrarı idrar kesesi değil böbrekler oluşturur.",
-       "7. çıkışa üreterle ilgili ifade yanlış kabul edildiğinde ulaşılır; oysa üreter idrarı böbrekten keseye taşır."],
-  coz="İlk ifade yanlıştır, çünkü idrarı böbrekler oluşturur; idrar kesesi yalnız depolar. Y yolundan gelinen 'Üreter, idrarı böbrekten idrar kesesine taşır.' ifadesi doğrudur. Ardından gelen karaciğer ifadesi de doğru olduğu için Can 5. çıkışa ulaşır. Bu ağaç, idrarın oluştuğu ve depolandığı yerleri karıştıran öğrenciyi ilk basamakta ayırır.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P05",kurgu="KG5",
+ k="Yaylada içtiği üç bardak ayranın ardından tuvalete giden Kuzey, \"İçtiğim sıvı bir borudan doğruca keseme indi, idrarı kesem yaptı.\" diye düşünüyor. Böbreklerin yerini ve derinin görevini ise doğru biliyor.\n\n**Kuzey ağacın ilk ifadesinden başlarsa hangi çıkışa ulaşır?**",
+ s=["1",
+ "5",
+ "6",
+ "8"],
+ cel=[None,
+ "Kuzey'in düşüncesi dikkate alınmamış, ilk ifade doğru bilgiyle Y sayılmıştır.",
+ "Kuzey'in ilk ifadeye Y diyeceği sanılmış, karaciğer ifadesinde de yanıldığı düşünülmüştür.",
+ "Kuzey'in düşüncesi üreter kutusuna uygulanmıştır; oysa ilk ifadeye D dediği için o kutuya hiç gelmez."],
+ coz="Kuzey idrarı kesenin yaptığını düşündüğü için \"İdrar kesesi idrarı üretir.\" ifadesine D der. Üst dalda böbreklerin yerini soran ifadeyi ve derinin terle su ve tuz attığını bildiren ifadeyi de doğru bulur; D, D, D yolu 1. çıkışa gider. Gerçekte idrar böbreklerde oluşur, kesede yalnız depolanır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1"))
 
 t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P06",
   k="Bir sağlık meslek lisesini ziyaret eden 7. sınıf öğrencilerine, böbreğe bağlı kan damarlarını gösteren bir şema verildi; şemada kanın akış yönü oklarla belirtilmişti.\n\n**Şemadaki damarlarda bulunan kanla ilgili aşağıdaki karşılaştırmalardan hangisi doğrudur?**",
@@ -306,18 +304,18 @@ t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P06",
   cel=[None,"Yıldızla gösterilen damar böbreğe kan getirir; bu kan henüz süzülmediği için üre bakımından daha zengindir.",
        "Böbrek kandaki üreyi süzerek idrara geçirir; böbrekten çıkan kanda üre azalır.",
        "İdrarı keseye üreter taşır; üçgenle gösterilen yapı kan taşıyan bir toplardamardır."],
-  coz="Yıldızla gösterilen atardamar böbreğe süzülmemiş kanı getirir. Böbrek bu kandaki üreyi, fazla su ve tuzu süzerek idrar oluşturur. Üçgenle gösterilen toplardamardan ayrılan kanda bu yüzden üre daha azdır. Son çeldirici, kan damarı ile idrarı taşıyan üreteri karıştıran öğrenciyi yakalar.")
+  coz="Yıldızla gösterilen atardamar böbreğe süzülmemiş kanı getirir. Böbrek bu kandaki üreyi, fazla su ve tuzu süzerek idrar oluşturur. Üçgenle gösterilen toplardamardan ayrılan kanda bu yüzden üre daha azdır. Üreter ise kan damarı değildir; böbrekte oluşan idrarı taşır.",kurgu="KG12",islev="Öğrenci damarlardaki kanın akış yönü bilgisini yalnız görselden alır.")
 
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P07",
-  k="Bir sağlık dergisindeki tabloda, vücuttaki bazı organların uzaklaştırdığı atıklar ve bu atıkların vücuttan çıkış biçimi verildi.\n\n**Dergideki tabloya göre aşağıdakilerden hangisi söylenebilir?**",
-  s=["Üre, hem böbrekler hem de deri yoluyla vücuttan atılabilir.",
-     "Karbondioksit vücuttan ter yoluyla uzaklaştırılır.",
-     "Vücuttaki atıkların tamamı idrarla atılır.",
-     "Kalın bağırsak, vücuttaki fazla tuzu uzaklaştırır."],
-  cel=[None,"Tabloda karbondioksiti akciğerlerin verilen solukla attığı yazmaktadır.",
-       "Tabloda ter, verilen soluk ve dışkı gibi başka çıkış biçimleri de vardır.",
-       "Tabloya göre tuz böbrek ve deri yoluyla atılır; kalın bağırsak sindirilmemiş besin artıklarını uzaklaştırır."],
-  coz="Tabloda üre hem böbreğin (idrar) hem de derinin (ter) satırında yer alır; bu nedenle üre iki yolla atılabilir. Deri ile atılan üre çok azdır, ürenin büyük kısmı idrarla atılır. Karbondioksit akciğerlerden, sindirilmemiş besin artıkları kalın bağırsaktan uzaklaştırılır.")
+CIZ["P70"]=tb(["Numune","Kan hücresi","Üre (birim)","Numunenin rengi"],
+              [["K","Var","30","Kırmızı"],["L","Var","24","Kırmızı"],["M","Yok","1800","Sarı"],["N","Yok","25","Renksiz"]],gen=(5.6,1.9))
+t(tip="karşılaştırma",kalip="görselli",z="orta",g="P70",kurgu="KG15",islev="Öğrenci numunelerdeki kan hücresi ve üre bilgisini yalnız görselden alır.",
+  k="Araştırma laboratuvarında dört numunenin etiketi düştü. Numunelerin aynı kişinin böbreğine kan getiren atardamardan, böbrekten kan götüren toplardamardan, üreterinden ve terinden alındığı biliniyor. Laborant Sevim Hanım, numuneleri yeniden etiketlemek için ölçüm sonuçlarını tabloya yazdı.\n\n**Sevim Hanım \"böbrekten kan götüren toplardamar\" etiketini hangi numuneye yapıştırmalıdır?**",
+  sira=True,dogru="L",s=["K","L","M","N"],
+  cel=["Kan hücresi bulunan iki numuneden üresi fazla olanı seçer; oysa kan böbrekten çıkarken üresinin bir kısmını bırakmıştır.",None,
+       "Böbreğin üreyi topladığını düşünüp en çok üre içeren numuneye gider; kan hücresi bulunmadığını gözden kaçırır.",
+       "Üre miktarını L numunesininkine yakın bulup kan hücresi sütununa bakmaz; bu numune terdir."],
+  coz="Damarlardan alınan numunelerde kan hücresi bulunur; bu yüzden aranan numune K ya da L'dir. Böbrek, kendisine gelen kandaki ürenin bir kısmını süzerek idrara geçirir. Bu nedenle böbrekten çıkan kanda üre, giren kandakinden az olmalıdır. 24 < 30 olduğu için toplardamardan alınan numune L'dir. M, ürenin çok yoğun olduğu idrar; N ise terdir.")
+
 
 t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="I ve III",
   k="Doğa yürüyüşünde rehberlik yapan Murat Bey, mola sırasında öğrencilere boşaltımla ilgili şu bilgileri verdi:\nI. Böbrekler kandaki üre, fazla su ve tuzu süzerek idrar oluşturur.\nII. Üretra, idrarı böbreklerden idrar kesesine taşır.\nIII. Terleme sırasında vücuttan su ve tuz atılır.\n\n**Murat Bey'in verdiği bilgilerden hangileri doğrudur?**",
@@ -328,7 +326,7 @@ t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="I ve
   coz="Böbrekler kanı süzer; kandaki üre, fazla su ve tuz idrara geçer (I). Terleme sırasında deriden su ve tuz atılır (III). İdrarı böbrekten idrar kesesine taşıyan yapı üreterdir; üretra ise idrarı keseden vücut dışına atar, bu yüzden II yanlıştır. 'I ve II' çeldiricisi, üreter ile üretrayı karıştıran öğrenciyi yakalar.")
 
 t(tip="varsayım",kalip="görselli",z="zor",g="P08",
-  k="Fen öğretmeni Deniz Hanım, sınıftaki boşaltım sistemi modelinin sol pipetine bir mandal takarak pipeti kapattı. Ardından öğrencilerine \"Gerçek bir vücutta bu durum yaşansaydı ne olurdu?\" diye sordu.\n\n**Mandal takılmış modelin temsil ettiği durum gerçek vücutta yaşansaydı aşağıdakilerden hangisi beklenirdi?**",
+  k="Fen öğretmeni Deniz Hanım, sınıftaki boşaltım sistemi modelinin sol pipetine bir mandal takarak pipeti kapattı. Ardından öğrencilerine \"Gerçek bir vücutta bu durum yaşansaydı ne olurdu?\" diye sordu. (Modelin solu ve sağı, resme bakan kişiye göredir.)\n\n**Mandal takılmış modelin temsil ettiği durum gerçek vücutta yaşansaydı aşağıdakilerden hangisi beklenirdi?**",
   s=["Sol böbrekte oluşan idrar keseye ulaşamaz, sağ böbrekten keseye idrar akışı sürerdi.",
      "İki böbrekten de idrar kesesine idrar akışı tamamen dururdu.",
      "Sol böbrekte oluşan idrar, sağ üreter yoluyla idrar kesesine ulaşırdı.",
@@ -357,24 +355,23 @@ t(tip="model-benzetme",kalip="görselli",z="orta",g="P10",
        "Su deposu suyu bir süre biriktirir; idrar kesesi de idrarı biriktirir."],
   coz="Üretra idrar üretmez; idrar böbreklerde oluşur. Üretranın görevi idrar kesesinde biriken idrarı vücut dışına atmaktır; bu nedenle 'fabrika' benzetmesi ve gerekçesi yanlıştır. Üretra için 'deponun boşaltma musluğu' gibi bir benzetme daha uygundur. Diğer üç benzetme, yapıların görevleriyle uyumludur.")
 
-t(tip="olumsuz kök",kalip="bağlam",z="kolay",
-  k="Sağlık ocağındaki bilgilendirme saatinde Selin Hanım, öğrencilere idrar kesesinin özelliklerini anlattı.\n\n**Aşağıdakilerden hangisi idrar kesesinin özelliklerinden biri değildir?**",
-  s=["Kandaki üreyi süzerek idrar oluşturur.",
-     "İçinde idrarı bir süre depolar.",
-     "İdrar doldukça genişleyebilen kaslı bir yapıdır.",
-     "Üreterlerle getirilen idrarı toplar."],
-  cel=[None,"İdrar kesesinin temel görevi idrarı depolamaktır.",
-       "İdrar kesesinin duvarı esnek ve kaslıdır; idrar biriktikçe genişler.",
-       "İki üreter böbreklerde oluşan idrarı idrar kesesine getirir."],
-  coz="Kanı süzerek üreyi ayırmak ve idrar oluşturmak böbreklerin görevidir. İdrar kesesi, üreterlerle gelen idrarı toplar ve esnek, kaslı duvarı sayesinde genişleyerek bir süre depolar. Bu nedenle idrar kesesinin özelliği olmayan ifade, 'kandaki üreyi süzerek idrar oluşturur' ifadesidir.")
+t(tip="görüş değerlendirme",kalip="bağlam",z="orta",kurgu="KG10",
+  k="Kitap kulübünde Görkem, \"Vücudumuzda oluşan atıkların hepsi dışarıya idrarla çıkar.\" dedi. Kulüp arkadaşı Nil, bu genellemenin yanlış olduğunu günlük hayattan bir örnekle göstermek istiyor.\n\n**Nil'in vereceği örneklerden hangisi Görkem'in genellemesini çürütür?**",
+  s=["Soğuk cama üflenen soluğun camda buğu oluşturması","Az su içilen günlerde idrar renginin koyulaşması","Çok sıvı içilen günlerde tuvalete daha sık gidilmesi","Sabah uyanınca tuvalet ihtiyacının fazla olması"],
+  cel=[None,"İdrarın yoğunluğundaki değişmeyi başka bir atılma yolu sanır; bu örnekte atıklar yine idrarla çıkmaktadır.",
+       "İdrar miktarının artmasını genellemeye aykırı görür; örnek yalnız böbreklerin çalışmasıyla ilgilidir.",
+       "Gece boyunca kesede biriken idrarı farklı bir atık türü sayar; atılma yolu değişmemiştir."],
+  coz="Bir genellemeyi çürütmek için ona uymayan tek bir örnek yeterlidir. Görkem'in sözüne göre atıklar yalnız idrarla çıkmalıdır. Camdaki buğu, akciğerlerden verilen soluktaki su buharının yoğuşmasıyla oluşur; yani su, idrar dışında bir yolla da vücuttan uzaklaşmaktadır. Diğer üç örnekte atıkların çıktığı yol yine idrardır, bu yüzden genellemeyi çürütmezler.")
 
-t(tip="karar-tercih",kalip="görselli",z="orta",g="P11",
-  k="Boşaltım sistemi modeli yapacak olan Ozan, idrar kesesini temsil edecek malzemeyi seçmek için bazı malzemeleri inceledi ve sonuçlarını tabloya yazdı.\n\n**Ozan'ın tablosuna göre idrar kesesini en iyi temsil edecek malzeme hangisidir?**",
-  s=["Balon","Cam kavanoz","Sünger","Karton kutu"],
-  cel=[None,"Cam kavanoz sıvı tutar ama doldukça genişleyemez; idrar kesesinin esnekliğini göstermez.",
-       "Sünger sıvıyı emer ama sızdırır; içinde sıvı biriktiremez.",
-       "Karton kutu ıslanıp dağılır; sıvı tutamaz."],
-  coz="İdrar kesesi idrarı tutan, doldukça genişleyen ve boşaldıkça küçülen bir yapıdır. Tabloda üç ölçütün hepsinde 'Evet' yazan tek malzeme balondur. Cam kavanoz sıvıyı tutsa da genişleyip küçülemediği için en güçlü çeldiricidir.")
+
+t(tip="karar-tercih",kalip="bağlam",z="zor",kurgu="KG9",
+  k="Bir bisiklet takımının doktoru, sporcu Mert'in idrar miktarının bir hafta boyunca azaldığını ölçtü. Doktor bu azalmanın su kaybının başka bir yolla artmasından mı, yoksa Mert'in az su içmesinden mi kaynaklandığını ayırt etmek istiyor.\n\n**Doktorun bu ayrımı yapabilmesi için her gün kaydedilmesini istemesi gereken bilgiler hangileridir?**",
+  s=["İçtiği su miktarı ile terle kaybettiği su miktarı","İdrar yaptığı saatler ile idrarının rengi","Antrenman süresi ile kalp atış sayısı","İçtiği su miktarı ile yediği tuz miktarı"],
+  cel=[None,"İdrarla ilgili ek ayrıntı toplar; bunlar azalmayı yeniden gösterir ama hangi nedenden kaynaklandığını ayırmaz.",
+       "Çok antrenman yapanın çok terlediğini varsayar; ter miktarını ölçmediği gibi içilen suyu da bilmez.",
+       "İçilen suyu doğru seçer ama ikinci bilgiyi yanlış alır; terle kaybedilen su bilinmeden ilk olasılık sınanamaz."],
+  coz="Doktorun sınadığı iki olasılık vardır: vücuttan terle daha çok su çıkması ya da vücuda daha az su girmesi. Birinci olasılık için terle kaybedilen su, ikinci olasılık için içilen su bilinmelidir. Bu iki değer yan yana yazıldığında idrardaki azalmanın hangisiyle birlikte ortaya çıktığı görülür. Yalnız birini bilmek öteki olasılığı dışarıda bırakmaya yetmez.")
+
 
 t(tip="model-benzetme",kalip="görselli",z="zor",g="P12",
   k="Fen laboratuvarında Nehir, tuzlu suya ince kum ve küçük boncuklar ekledi. Hazırladığı karışımı süzgeç kâğıdı yerleştirilmiş huniden süzdü ve düzeneğini böbreğin kanı süzmesine benzetti.\n\n**Nehir'in benzetmesine göre süzgeç kâğıdı ile süzgeç kâğıdında kalan kum ve boncuklar sırasıyla neyi temsil eder?**",
@@ -441,16 +438,14 @@ t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P17",
        "Karbondioksit böbrekten ayrılan kanda artmıştır; karbondioksit akciğerlerden atılır."],
   coz="Grafikte üre 30 birimden 8 birime inmiştir; böbrek üreyi kandan ayırıp idrara geçirmiştir. Glikoz neredeyse aynı kaldığı için vücudun ihtiyaç duyduğu bu madde kanda tutulmuştur. Oksijenin azalıp karbondioksitin artması böbrek hücrelerinin de oksijen kullandığını gösterir; karbondioksiti vücuttan akciğerler atar.")
 
-t(tip="yapı-görev eşleştirme",kalip="görselli",z="kolay",g="P18",
-  k="Fen bilimleri yazılısına hazırlanan Yağmur, boşaltım sistemi şemasındaki yapıları harflerle işaretleyip görevleriyle eşleştirmeye çalıştı.\n\n**Şemadaki harf ile yapının görevi aşağıdaki eşleştirmelerden hangisinde doğru verilmiştir?**",
-  s=["L – Oluşan idrarı böbrekten idrar kesesine taşır.",
-     "K – İdrarı bir süre depolar.",
-     "N – Oluşan idrarı böbrekten idrar kesesine taşır.",
-     "P – Böbrekte oluşan idrarı taşır."],
-  cel=[None,"K böbrektir; böbrek idrarı oluşturur, depolamaz.",
-       "N üretradır; üretra idrarı idrar kesesinden vücut dışına atar.",
-       "P bir kan damarıdır; kan taşır, idrar taşımaz."],
-  coz="Şemada K böbrek, L üreter, M idrar kesesi, N üretra, P ise böbreklere kan getiren ana atardamardır. Böbrekte oluşan idrarı idrar kesesine taşıyan yapı üreterdir; bu yüzden doğru eşleştirme L'dir. 'N' çeldiricisi, adları birbirine benzeyen üreter ile üretrayı karıştıran öğrenciyi yakalar.")
+t(tip="sıralama-süreç",kalip="uzun şıklı",z="orta",kurgu="KG17",
+  k="Türkçe ödevi için \"Bir Su Damlasının Günlüğü\" adlı öykü yazan Yağmur, kahramanı Damla'yı vücutta gezdiriyor. Öyküde Damla önce kanla bir organa gelip orada süzülüyor. Sonra kendini duvarları gerilebilen bir odada bulup saatlerce bekliyor. Sonunda kısa bir kanaldan geçip gün ışığına çıkıyor. Öğretmeni, öyküde bir durağın unutulduğunu söylüyor.\n\n**Yağmur'un öyküye eklemesi gereken bölüm aşağıdakilerden hangisidir?**",
+  s=["Süzüldükten sonra ince ve uzun bir borudan aşağı inmesi","Odadan çıkınca yeniden kana karışıp süzülmesi","Süzülmeden önce karaciğerde üreye dönüşmesi","Kısa kanaldan sonra ikinci bir odada bekletilmesi"],
+  cel=[None,"Kesedeki idrarın yeniden kana verildiğini düşünür; idrar keseden yalnız dışarıya boşaltılır.",
+       "Karaciğerde üreye dönüşen maddeyi su sanır; üreye dönüşen, zararlı azotlu atıktır.",
+       "Üretradan sonra da bir depo bulunduğunu düşünür; üretra doğrudan vücut dışına açılır."],
+  coz="Öyküdeki ilk organ, kanı süzen böbrektir. Duvarları gerilebilen oda idrar kesesini, kısa kanal ise üretrayı anlatır. İdrar böbrekten keseye kendiliğinden geçmez; üreter adı verilen ince ve uzun borularla taşınır. Bu yüzden öyküde eksik olan durak üreterdir ve süzülme ile bekleme arasına yazılmalıdır.")
+
 
 t(tip="karşılaştırma",kalip="görselli",z="orta",g="P19",
   k="Kış ve yaz tatillerinde çekilen fotoğraflarına bakan Emir, iki fotoğrafta da vücudundan farklı yollarla madde atıldığını fark etti.\n\n**Fotoğraflardaki durumlarda vücuttan atılan maddeler ve bu maddeleri atan organlar için aşağıdakilerden hangisi doğrudur?**",
@@ -463,13 +458,16 @@ t(tip="karşılaştırma",kalip="görselli",z="orta",g="P19",
        "Böbrekler su buharı atmaz, idrar oluşturur; ter de karbondioksit içermez."],
   coz="1. durumda soğuk havada görünen beyaz bulut, verilen soluktaki su buharının yoğuşmasıdır; akciğerler soluk verirken su buharı ve karbondioksit atar. 2. durumda deri ter yoluyla su ve tuz atar. İki durum da vücuttan atık uzaklaştıran organların yalnız böbrekler olmadığını gösterir.")
 
-t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",g="P20",sira=True,dogru="I ve III",
-  k="Ayla, Burak ve Cansu aynı gün içtikleri suyu, terle kaybettikleri yaklaşık suyu ve attıkları idrar miktarını ölçüp tabloya yazdı. Ardından şu yorumları yaptılar:\nI. Burak'ın idrar miktarının en az olması, terle daha çok su kaybetmesiyle açıklanabilir.\nII. Tabloya göre içilen su miktarı idrar miktarını etkilememektedir.\nIII. Ayla ile Cansu'nun verileri karşılaştırılarak içilen suyun idrar miktarına etkisi incelenebilir.\n\n**Tablodaki verilere göre yapılan yorumlardan hangileri doğrudur?**",
-  s=ONC,
-  cel=["III de doğrudur; Ayla ile Cansu'nun ter miktarı aynı, içtikleri su farklıdır.",
-       "II yanlıştır; daha çok su içen Cansu'nun idrarı Ayla'nınkinden fazladır.",None,
-       "II yanlıştır; ayrıca I doğru olduğu hâlde bu seçenekte yer almaz."],
-  coz="Burak ile Ayla aynı miktarda su içmiştir; Burak daha çok terlemiş ve idrarı daha az olmuştur (I). Ayla ile Cansu'nun ter miktarı aynıdır; daha çok su içen Cansu'nun idrarı da fazladır. Bu karşılaştırma içilen suyun idrar miktarını etkilediğini gösterir (III) ve II'yi çürütür. 'Yalnız I' çeldiricisi, tabloyu değişken kontrolü açısından okuyamayan öğrenciyi yakalar.")
+CIZ["P72"]=grafik([0,1,2,3,4,5,6,7,8],[([40,30,21,15,10,7,5,4,3],"Kanda kalan fazla vitamin","-o","#c62828"),([0,9,17,23,28,31,33,34,35],"İdrarla atılan toplam vitamin","-s","#1565c0")],
+                  "Geçen süre (saat)","Miktar (birim)",gen=(5.8,3.3),ylim=(0,50),deger=True)
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",g="P72",kurgu="KG3",islev="Öğrenci vitaminin kandaki ve idrardaki miktarının zamanla değişimini yalnız görselden alır.",
+  k="Suda çözünen bir vitaminin fazlası vücutta depolanmadığında kandan uzaklaştırılır. Diyetisyen Ayla Hanım, bir gönüllünün kanındaki 40 birimlik fazla vitaminin sekiz saatlik değişimini izleyip grafiğe aktardı ve grafikten üç yorum çıkardı.\n\nI. Böbrekler, üreden başka maddelerin fazlasını da idrara geçirebilir.\nII. İlk iki saatte idrara geçen vitamin, son iki saatte geçenden fazladır.\nIII. Sekizinci saatte fazla vitaminin tamamı idrarla atılmıştır.\n\n**Grafikteki verilere göre bu yorumlardan hangileri doğrudur?**",
+  sira=True,dogru="I ve II",s=["Yalnız I","I ve II","II ve III","I, II ve III"],
+  cel=["Böbreğin görevini bilir ama iki aralığı hesaplamaz: ilk iki saatte 17, son iki saatte 35 − 33 = 2 birim atılmıştır.",None,
+       "Aralıkları doğru karşılaştırır ama idrar eğrisinin 40'a ulaştığını sanır; ayrıca I. yorumu eler.",
+       "Eğrinin yataya yaklaşmasını işlemin bittiği biçiminde okur; idrarda 35 birim vardır, kanda 3 birim kalmıştır."],
+  coz="Kandaki vitamin azalırken idrardaki vitamin artmaktadır; demek ki böbrekler üre dışındaki fazla maddeleri de idrara geçirebilir (I doğru). İlk iki saatte idrara 17 birim, altıncı ile sekizinci saat arasında 35 − 33 = 2 birim vitamin geçmiştir (II doğru). Sekizinci saatte idrardaki miktar 35 birimdir ve kanda hâlâ 3 birim bulunmaktadır; 40 birimin tamamı atılmamıştır (III yanlış).")
+
 
 t(tip="bilgi doğrulama",kalip="uzun şıklı",z="kolay",
   k="İnternette karaciğer hakkında okuduğu bilgileri ders kitabıyla karşılaştıran Taylan, boşaltımla ilgili doğru bilgiyi defterine not etmek istiyor.\n\n**Taylan'ın defterine yazması gereken doğru bilgi aşağıdakilerden hangisidir?**",
@@ -597,7 +595,7 @@ t(tip="karşılaştırma",kalip="uzun şıklı",z="orta",
   cel=[None,"Bu açıklamada iki yapının görevleri yer değiştirmiştir.",
        "Üreter kan damarı değildir; idrar taşır. Böbrekten keseye idrar taşıyan yapı da üretra değil üreterdir.",
        "Üreter ve üretra farklı yerlerde bulunan farklı yapılardır; her böbrekten bir üreter çıkar, üretra ise tektir."],
-  coz="Her böbrekten bir üreter çıkar ve böbrekte oluşan idrarı idrar kesesine taşır. Üretra ise idrar kesesinden çıkan tek kanaldır; kesede biriken idrarı vücut dışına atar. İkinci seçenek, görevleri yer değiştirmiş biçimiyle bu iki yapıyı karıştıran öğrenciyi yakalayan en güçlü çeldiricidir.")
+  coz="Her böbrekten bir üreter çıkar ve böbrekte oluşan idrarı idrar kesesine taşır. Üretra ise idrar kesesinden çıkan tek kanaldır; kesede biriken idrarı vücut dışına atar. Bu iki yapının görevlerini yer değiştirmek, adlarının benzemesinden kaynaklanan en sık hatadır.",kurgu="KG1")
 
 t(tip="deney tasarımı",kalip="bağlam",z="orta",
   k="Zehra, \"Ortam sıcaklığı arttıkça terleme artar ve idrar miktarı azalır.\" hipotezini sınamak için ailesinin yardımıyla iki hafta sürecek bir çalışma planlıyor.\n\n**Zehra'nın planında sabit tutması gereken değişken aşağıdakilerden hangisidir?**",
@@ -607,21 +605,24 @@ t(tip="deney tasarımı",kalip="bağlam",z="orta",
        "Terle kaybedilen su da sıcaklıkla değişmesi beklenen ve ölçülen bir değişkendir."],
   coz="Zehra'nın bağımsız değişkeni ortam sıcaklığıdır; terleme ve idrar miktarı ise ölçeceği bağımlı değişkenlerdir. İçilen su miktarı da idrar miktarını etkilediği için her gün aynı tutulmalıdır. Aksi hâlde idrardaki değişimin sıcaklıktan mı, içilen sudan mı kaynaklandığı anlaşılamaz.")
 
-t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P30",
-  k="Aile hekimi Nur Hanım'ın paylaştığı sütun grafiği, sağlıklı bir gencin mevsimlere göre ortalama günlük idrar miktarını gösteriyor.\n\n**Sütun grafiğindeki verilere göre idrar miktarının yaz mevsiminde en az olmasının nedeni aşağıdakilerden hangisidir?**",
-  s=["Yazın terle daha çok su kaybedilmesi","Yazın daha çok su içilmesi","Yazın idrar kesesinin daha çok idrar depolaması","Yazın ürenin akciğerlerden atılması"],
-  cel=[None,"Daha çok su içmek idrar miktarını artırır, azaltmaz.",
-       "İdrar kesesinin depoladığı idrar, oluşan idrar miktarını değiştirmez; kese er geç boşaltılır.",
-       "Üre akciğerlerden atılmaz; akciğerler karbondioksit ve su buharı atar."],
-  coz="Grafikte günlük idrar miktarı kışın 1,8 L iken yazın 1,0 L'ye inmiştir. Yazın hava sıcak olduğu için terle daha çok su kaybedilir; böbrekler vücuttaki suyu korumak için daha az idrar oluşturur. 'Daha çok su içilmesi' çeldiricisi, su içmenin idrar miktarına etkisini tersine düşünen öğrenciyi yakalar.")
+CIZ["P73"]=cubuk(["1. menü\n(40 g protein)","2. menü\n(60 g protein)","3. menü\n(80 g protein)","4. menü\n(100 g protein)"],[13,20,27,33],"İdrarla atılan üre (g)",renk="#b39ddb",ylim=(0,40))
+t(tip="neden-sonuç",kalip="grafikli",z="orta",g="P73",kurgu="KG17",islev="Öğrenci menülerdeki protein miktarı ile atılan üre arasındaki ilişkiyi yalnız görselden alır.",
+  k="Beslenme bilimi öğrencisi Taner, aynı kişinin farklı haftalarda uyguladığı dört menüyü inceliyor. Menülerde içilen su ve toplam enerji aynı, protein miktarı farklıdır. Taner her menü için bir günde idrarla atılan üreyi ölçüp sütun grafiğini hazırlıyor.\n\n**Taner'in grafiğindeki değişimin nedeni aşağıdakilerden hangisidir?**",
+  s=["Proteinler kullanıldıkça karaciğerde daha çok üre oluşması","Proteinlerin fazlasının böbreklerde üreye dönüştürülmesi","Proteinlerin sindirilmeden doğrudan idrara geçmesi","Protein arttıkça böbreklerin daha çok su süzmesi"],
+  cel=[None,"Ürenin atıldığı yer ile oluştuğu yeri karıştırır; böbrek üreyi üretmez, kandan süzer.",
+       "Üreyi sindirilmemiş besin sanır; proteinler sindirilip hücrelerde kullanıldıktan sonra azotlu atık oluşur.",
+       "Grafikte ölçülmeyen su miktarını neden sayar; menülerde içilen suyun aynı olduğunu gözden kaçırır."],
+  coz="Menüdeki protein 40 gramdan 100 grama çıktıkça idrardaki üre 13 gramdan 33 grama yükselmiştir. Proteinler hücrelerde kullanılınca zararlı azotlu atık oluşur; karaciğer bu atığı daha az zararlı olan üreye dönüştürür. Üre kanla böbreklere taşınıp süzülür. Kullanılan protein arttığında oluşan üre de, idrarla atılan üre de artar.")
 
-t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",sira=True,dogru="II ve III",
-  k="Bekleme salonundaki sağlık dergisini okuyan Kemal Bey, boşaltıma yardımcı organlarla ilgili şu bilgileri not aldı:\nI. Ter ile vücuttan atılan maddelerin tamamı sudur.\nII. Deri, ter yoluyla vücuttan su, tuz ve az miktarda üre atar.\nIII. Akciğerler, verilen solukla karbondioksit ve su buharı atar.\n\n**Kemal Bey'in notlarından hangileri doğrudur?**",
-  s=ONC2,
-  cel=["III de doğrudur; akciğerler verilen solukla karbondioksit ve su buharı atar.",
-       "I yanlıştır; terde su ile birlikte tuz ve az miktarda üre de bulunur.",None,
-       "I yanlıştır; ter yalnız sudan oluşmaz, kuruyan ter tuz lekeleri bırakır."],
-  coz="Ter, su ile birlikte tuz ve az miktarda üre içerir; bu nedenle I yanlıştır. Deri ter yoluyla su, tuz ve az miktarda üre atar (II). Akciğerler verilen solukla karbondioksit ve su buharını vücuttan uzaklaştırır (III). 'I, II ve III' çeldiricisi, I'deki 'tamamı' sözcüğünü gözden kaçıran öğrenciyi yakalar.")
+
+t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",kurgu="KG15",
+  k="Bekleme salonundaki sağlık dergisini okuyan Kemal Bey, boşaltıma yardımcı organlarla ilgili şu bilgileri not aldı:\n\nI. Karaciğer, oluşturduğu üreyi doğrudan idrar kesesine boşaltır.\nII. Deri, ter yoluyla vücuttan su, tuz ve az miktarda üre atar.\nIII. Akciğerler, verilen solukla karbondioksit ve su buharı atar.\n\n**Kemal Bey'in notlarından hangileri doğrudur?**",
+  sira=True,dogru="II ve III",s=["Yalnız II","I ve III","II ve III","I, II ve III"],
+  cel=["Su buharını atık saymayıp III. notu eler; akciğerler verilen solukla su buharını da uzaklaştırır.",
+       "Ürenin karaciğerde oluştuğunu bilir ama kana verilip böbreklerde süzüldüğünü atlar; terdeki üreyi de yanlış sayar.",None,
+       "Karaciğerin üre oluşturduğunu okuyunca I. notun kalanına bakmaz; üre keseye doğrudan geçmez."],
+  coz="Karaciğer üreyi oluşturur ama bu üre önce kanla böbreklere taşınır; idrar kesesine ancak böbrekte süzülüp idrarın içinde ulaşır (I yanlış). Deri ter yoluyla su, tuz ve az miktarda üre atar (II doğru). Akciğerler verilen solukla karbondioksit ve su buharını uzaklaştırır (III doğru). Doğru notlar II ve III'tür.")
+
 
 t(tip="hata bulma",kalip="uzun şıklı",z="zor",
   k="Okul gazetesine \"Böbreklerimiz\" başlıklı bir yazı hazırlayan Defne'nin yazısındaki cümlelerden biri bilimsel olarak hatalıdır:\n(1) Böbrekler bel bölgesinde, omurganın iki yanında bulunur. (2) Böbreklere atardamarla getirilen kan süzülür ve atıklar kandan ayrılır. (3) Böbrekten ayrılan toplardamardaki kanda üre, böbreğe gelen kandakinden fazladır. (4) Oluşan idrar, üreterlerle idrar kesesine taşınır.\n\n**Defne'nin yazısındaki hatalı cümle ve doğru düzeltmesi hangi seçenekte verilmiştir?**",
@@ -642,16 +643,15 @@ t(tip="model-benzetme",kalip="görselli",z="zor",g="P31",
        "Depo görevini böbrek değil idrar kesesi yapar; üreterler de böbreğe değil keseye idrar getirir."],
   coz="Su deposu suyu bir süre biriktirdiği için idrar kesesine benzer. Depoya iki ayrı kaynaktan su getiren borular, iki böbrekten keseye idrar getiren iki üretere karşılık gelir. Depodan çıkan ve musluğa giden tek boru ise idrarı keseden vücut dışına atan üretraya benzer. Kapalı musluk da kesenin idrarı istendiğinde boşaltmasını temsil eder.")
 
-t(tip="model-benzetme",kalip="görselli",z="kolay",g="P32",
-  k="Fen kulübünde Doğa, farklı maddeleri suyla karıştırıp süzgeç kâğıdından süzdü ve sonuçları tabloya yazdı. Öğretmeni, süzgeç kâğıdının böbreklerin kanı süzmesine benzediğini söyledi.\n\n**Süzme deneyinin sonuçlarına göre böbrekler için yapılabilecek benzetmelerden hangisi en uygundur?**",
-  s=["Süzgeç kâğıdından geçen su ve tuz gibi, kandaki fazla su ve tuz da idrara geçebilir.",
-     "Süzgeç kâğıdında kalan kum gibi, kandaki üre de böbrekte kalır ve hiç atılmaz.",
-     "Süzgeç kâğıdı bütün maddeleri tuttuğu gibi, böbrek de kandaki bütün maddeleri tutar.",
-     "Süzgeç kâğıdından geçen boncuklar gibi, kan hücreleri de idrara geçer."],
-  cel=[None,"Üre böbrekte kalmaz; kandan süzülür ve idrarla atılır.",
-       "Tabloda su ve tuz süzgeç kâğıdından geçmiştir; kâğıt bütün maddeleri tutmamıştır.",
-       "Tabloya göre boncuklar süzgeç kâğıdından geçmemiş, kâğıtta kalmıştır."],
-  coz="Tabloda su ve suda çözünmüş tuz süzgeç kâğıdından geçmiş, ince kum ve boncuklar kâğıtta kalmıştır. Böbrek de kanı süzerken su, tuz ve üre gibi maddeleri idrara geçirir, kan hücreleri gibi büyük yapıları kanda tutar. Bu yüzden ilk benzetme en uygundur.")
+GEM["P71"]=("Single clear side-view cutaway illustration of a glass home aquarium with two small orange fish and a few green plants. Attached to the outside wall is a transparent box filter shown in cross-section: a tube takes cloudy greenish water from the tank into the filter box, the water passes through a thick yellow sponge that is visibly full of trapped brown dirt, and clear water flows back into the tank through a small spout. Small plain arrows show the direction of water. The dirt stays in the sponge; do NOT show any drain, waste pipe or waste container leaving the filter. No people. No text, letters or numbers.",[])
+t(tip="model-benzetme",kalip="görselli",z="zor",g="P71",kurgu="KG12",islev="Öğrenci filtrede ayrılan kirlerin nereye gittiği bilgisini yalnız görselden alır.",
+  k="Akvaryumunun filtresini temizleyen Doğa, filtrenin çalışmasını böbreğe benzetti: \"Kirli su kanı, sünger böbreği, akvaryuma dönen su da böbrekten çıkan kanı temsil eder.\" Ağabeyi, benzetmenin işe yaradığını ama bir yönden eksik kaldığını söyledi.\n\n**Akvaryum filtresi, böbreğin çalışmasıyla ilgili aşağıdakilerden hangisini gösterememektedir?**",
+  s=["Ayrılan atıkların bir kanalla dışarı taşınmasını","Sıvının süzülmek üzere sürekli içeri alınmasını","Atıkların sıvıdan ayrılarak azaltılmasını","Süzülen sıvının geldiği yere geri dönmesini"],
+  cel=[None,"Filtreye su girişini atlar; kirli suyun tüpten alınması, kanın böbreğe gelmesini gösterir.",
+       "Süngerdeki kirleri görmez; filtre suyu kirden arındırdığı için bu yönü temsil eder.",
+       "Akvaryuma dönen temiz suyu fark etmez; bu akış, süzülen kanın dolaşıma dönmesine karşılık gelir."],
+  coz="Filtre suyu içeri alır, kirleri süngerde ayırır ve suyu akvaryuma geri verir; bu üç yön kanın böbreğe gelmesine, süzülmesine ve dolaşıma dönmesine benzer. Ancak filtrede kirler süngerde birikip kalır. Böbrekte ise kandan ayrılan maddeler idrarı oluşturur ve idrar üreterle böbrekten uzaklaştırılır. Model bu taşınmayı gösteremez.")
+
 
 t(tip="deney tasarımı",kalip="görselli",z="orta",g="P33",
   k="Yiğit, iki farklı kaba huni yardımıyla eşit miktarda su doldurarak sınıfta bir gösteri yaptı ve sonuçları resimledi.\n\n**Yiğit bu gösteriyle kapların hangi özelliğini idrar kesesine benzerlik açısından sınamıştır?**",
@@ -661,13 +661,14 @@ t(tip="deney tasarımı",kalip="görselli",z="orta",g="P33",
        "Gösteride sıvının rengi ya da kokusu karşılaştırılmamıştır."],
   coz="Gösteride iki kaba aynı miktarda su doldurulmuş, balon genişleyerek suyu tutmuş, kâğıt torba ise genişleyemeyip yırtılmıştır. Bu düzenek, kapların doldukça genişleyebilme özelliğini sınar. İdrar kesesi de esnek, kaslı duvarı sayesinde idrar biriktikçe genişler; bu yüzden modelde balon kullanılması daha uygundur.")
 
-t(tip="olumsuz kök",kalip="bağlam",z="kolay",
-  k="Kart oyunu oynayan kardeşler Mina ile Kuzey, \"Vücuttan atık uzaklaştıran organlar\" grubuna girecek kartları ayırıyor.\n\n**Kardeşlerin bu gruba koymaması gereken kart aşağıdakilerden hangisidir?**",
-  s=["Kalp","Deri","Akciğer","Böbrek"],
-  cel=[None,"Deri, ter yoluyla vücuttan su, tuz ve az miktarda üre atar.",
-       "Akciğerler, verilen solukla karbondioksit ve su buharı atar.",
-       "Böbrekler, kanı süzerek üre, fazla su ve tuzu idrarla atar."],
-  coz="Böbrekler idrarla, deri terle, akciğerler verilen solukla vücuttan atık uzaklaştırır. Kalp kanı pompalayarak atıkların böbreklere ve akciğerlere taşınmasına yardım eder ama atıkları vücut dışına atmaz. Bu nedenle kalp kartı bu gruba girmemelidir.")
+t(tip="karar-tercih",kalip="bağlam",z="kolay",kurgu="KG8",
+  k="Kart oyunu oynayan kardeşler Mina ile Kuzey, ipuçlarından organı bulmaya çalışıyor. Mina'nın okuduğu kartta şunlar yazıyor: \"Vücuttan su uzaklaştırırım. Attığım maddeler arasında karbondioksit vardır. İdrar oluşturmam.\"\n\n**Kuzey'in bu üç ipucuna uyan organ olarak söylemesi gereken cevap hangisidir?**",
+  s=["Akciğer","Böbrek","Deri","Karaciğer"],
+  cel=[None,"Yalnız su uzaklaştırma ipucuna bakar; böbrek idrar oluşturduğu için üçüncü ipucuna uymaz.",
+       "Terle su atıldığını hatırlar ama ikinci ipucunu atlar; terle su, tuz ve az miktarda üre atılır.",
+       "Üre oluşturmayı atık uzaklaştırma sayar; karaciğer zararlı atığı dönüştürür, vücuttan su atmaz."],
+  coz="Vücuttan su uzaklaştıran organlar böbrek, deri ve akciğerdir; karaciğer bu nedenle elenir. Attığı maddeler arasında karbondioksit bulunan organ akciğerdir, çünkü verilen solukta karbondioksit ve su buharı vardır. İdrar oluşturmama ipucu da böbreği eler. Üç ipucuna birden uyan tek organ akciğerdir.")
+
 
 t(tip="karar-tercih",kalip="görselli",z="kolay",g="P34",
   k="Üç grubun atık malzemelerle hazırladığı boşaltım sistemi modelleri sınıfta sergilendi. Öğretmen, yapı sayısı ve bağlantıları doğru olan modeli ödüllendirecek.\n\n**Öğretmenin ödüllendirmesi gereken model hangi gruba aittir?**",
@@ -688,13 +689,15 @@ t(tip="neden-sonuç",kalip="bağlam",z="kolay",
        "Üreterler idrarı böbrekten keseye taşır; idrarı böbreğe geri göndermez."],
   coz="Böbrekler kanı sürekli süzer ve idrar da sürekli oluşur. Oluşan idrar üreterlerle idrar kesesine taşınır ve kesede birikir. Kese dolunca tuvalete gitme ihtiyacı duyulur ve idrar üretrayla atılır; idrar kesesi sayesinde sürekli tuvalete gitmek gerekmez.")
 
-t(tip="yapı-görev eşleştirme",kalip="görselli",z="orta",g="P35",
-  k="Vücuttan atık uzaklaştıran organların resimlerini panoya asan Ilgın, her organın altına bir harf yazdı.\n\n**Panodaki harfle gösterilen organ ile vücuttan uzaklaştırdığı atık aşağıdaki eşleştirmelerden hangisinde doğru verilmiştir?**",
-  s=["M – Üre, fazla su ve tuz","K – Üre ve tuz","L – Karbondioksit","N – Fazla su ve üre"],
-  cel=[None,"K akciğerdir; akciğerler karbondioksit ve su buharı atar, üre ve tuz atmaz.",
-       "L deridir; deri ter yoluyla su ve tuz atar, karbondioksit atmaz.",
-       "N kalın bağırsaktır; kalın bağırsak sindirilmemiş besin artıklarını dışkıyla uzaklaştırır."],
-  coz="Panoda K akciğer, L deri, M böbrek, N kalın bağırsaktır. Böbrekler kandaki üre, fazla su ve tuzu süzerek idrarla atar; bu yüzden doğru eşleştirme M'dir. Akciğerler karbondioksit ve su buharı, deri su ve tuz, kalın bağırsak ise sindirilmemiş besin artıkları atar.")
+GEM["P74"]=("Single full-body illustration of a motorcyclist standing next to a parked motorcycle, seen from BEHIND at a slight angle, wearing four clearly separate protective items over plain light-grey clothes: a red helmet on the head, a blue shoulder-and-upper-back protector, a wide black padded elastic belt around the waist at the lower back, and green knee-and-shin guards. "+_ISARET+" Place a star pointing at the upper-back protector, a triangle pointing at the wide waist belt, a circle pointing at the helmet, and a square pointing at one knee guard. Do NOT draw any internal organs. No text, letters, numbers or logos.",[])
+t(tip="yapı-görev eşleştirme",kalip="görselli",z="orta",g="P74",kurgu="KG15",islev="Öğrenci koruyucu ekipmanların vücuttaki yerini yalnız görselden alır.",
+  k="Uzun yola çıkacak motosikletçi Ilgın, dört koruyucu ekipmanını giydi. Satıcı ekipmanlardan birinin, kanı süzerek idrar oluşturan organların bulunduğu bölgeyi darbelerden ve sarsıntıdan koruduğunu söylemişti.\n\n**Satıcının sözünü ettiği ekipman hangi işaretle gösterilmiştir?**",
+  s=["Üçgen","Yıldız","Daire","Kare"],
+  cel=[None,"Böbreklerin göğüs hizasında, akciğerlerin arkasında olduğunu düşünür; böbrekler daha aşağıda, bel bölgesindedir.",
+       "En önemli organı koruyan ekipmanı seçer; kask beyni korur, idrar oluşturan organlar başta değildir.",
+       "Dizlikleri vücudun alt bölümünü koruyan ekipman sayıp seçer; böbrekler bacaklarda değil bel hizasındadır."],
+  coz="Kanı süzerek idrar oluşturan organlar böbreklerdir. Böbrekler bel bölgesinde, omurganın iki yanında yer alır. Dört ekipmandan bel bölgesini saran, üçgenle gösterilen kalın kuşaktır; bu yüzden böbrekleri darbeden koruyan ekipman odur. Yıldızla gösterilen parça sırtın üst bölümünü, daire başı, kare ise dizleri korur.")
+
 
 t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P36",
   k="Bir araştırmacı, karaciğere giren ve karaciğerden çıkan kandaki iki maddenin miktarını ölçerek sonuçları sütun grafiğinde gösterdi.\n\n**Sütun grafiğindeki değişimin nedeni ve sonucu birlikte hangi seçenekte doğru açıklanmıştır?**",
@@ -725,50 +728,50 @@ def o(**k): O.append(k)
 o(tip="yapı-görev",z="kolay",g="P37",
   k="Bilim şenliğindeki bir standda boşaltım sistemini gösteren bir şema sergilendi. Şemadaki bazı yapılar işaretlerle gösterildi ve ziyaretçilerden bu yapıları tanımaları istendi.",
   p=[("Yıldız, üçgen, daire ve kare ile gösterilen yapıların adlarını yazınız.",
-      "Yıldız: böbrek (sol böbrek); üçgen: üreter; daire: idrar kesesi; kare: üretra.",4,
+      "Yıldız: böbrek; üçgen: üreter; daire: idrar kesesi; kare: üretra.",4,
       "Her doğru adlandırma 1 puandır; üreter ile üretranın yerini karıştıran öğrenci diğer ikisini doğru yazdıysa 2 puan alır."),
      ("Daireyle gösterilen yapının görevini ve bu görevi yapabilmesini sağlayan özelliğini açıklayınız.",
       "İdrar kesesi, üreterlerle gelen idrarı bir süre depolar. Duvarı esnek ve kaslı olduğu için idrar biriktikçe genişler, boşaldığında küçülür.",3,
       "Yalnız 'idrarı depolar' yazıp esneklik ya da kaslı yapıdan söz etmeyen öğrenciye 2 puan; görevi 'idrar üretir' diye yazana puan verilmez."),
      ("Üçgenle gösterilen yapı tıkanırsa, yıldızla gösterilen yapıda oluşan idrar nasıl etkilenir? Açıklayınız.",
-      "Sol üreter tıkanırsa sol böbrekte oluşan idrar idrar kesesine ulaşamaz; sağ böbrekte oluşan idrar ise kendi üreteriyle keseye taşınmaya devam eder.",3,
-      "Sol böbrekteki idrarın keseye ulaşamayacağını yazıp sağ tarafın çalışmayı sürdürdüğünü belirtmeyen öğrenciye 2 puan; 'bütün idrar durur' yazana 1 puan verilir.")])
+      "Bir üreter tıkanırsa o taraftaki böbrekte oluşan idrar, idrar kesesine ulaşamaz; öteki böbrekte oluşan idrar ise kendi üreteriyle keseye taşınmaya devam eder.",3,
+      "O taraftaki idrarın keseye ulaşamayacağını yazıp öteki tarafın çalışmayı sürdürdüğünü belirtmeyen öğrenciye 2 puan; 'bütün idrar durur' yazana 1 puan verilir.")])
 
 o(tip="veri analizi",z="orta",g="P38",
   k="Bir hastane laboratuvarının eğitim amaçlı hazırladığı tabloda; böbreğe atardamarla giren kandan, böbrekten toplardamarla çıkan kandan ve üreterdeki idrardan alınan örneklerdeki bazı maddeler karşılaştırıldı.",
   p=[("Böbreğe giren kan ile böbrekten çıkan kanı üre miktarı bakımından karşılaştırınız. Farkın nedenini açıklayınız.",
       "Böbreğe giren kanda üre 30 birim, böbrekten çıkan kanda 8 birimdir. Böbrek kanı süzerek üreyi kandan ayırıp idrara geçirdiği için böbrekten ayrılan kanda üre azalmıştır.",4,
       "Değerleri doğru karşılaştırıp nedeni yazmayan öğrenciye 2 puan; nedeni doğru yazıp değerlere değinmeyen öğrenciye 2 puan verilir."),
-     ("Üreterdeki idrarda kan hücrelerinin bulunmaması böbreğin süzme işlevi hakkında ne gösterir?",
+     ("Üreterdeki idrarda kan hücrelerinin bulunmamasından yararlanarak böbreğin süzme işlevi hakkında bir çıkarım yazınız.",
       "Böbrek, kandaki üre, su ve tuz gibi maddeleri idrara geçirirken kan hücreleri gibi büyük yapıları süzmez ve kanda tutar. Böbrek seçici bir süzgeç gibi çalışır.",3,
       "Kan hücrelerinin kanda kaldığını yazıp böbreğin seçici süzme yaptığı sonucunu çıkarmayan öğrenciye 2 puan verilir."),
      ("Üreterdeki idrarın vücut dışına atılana kadar izleyeceği yolu yazınız.",
       "Üreter → idrar kesesi (idrar burada bir süre depolanır) → üretra → vücut dışı.",3,
-      "Yapıları doğru sırayla yazıp kesenin depolama görevini belirtmeyen öğrenciye 2 puan; üreter ile üretrayı karıştırana 1 puan verilir.")])
+      "Yapıları doğru sırayla yazıp kesenin depolama görevini belirtmeyen öğrenciye 2 puan; üreter ile üretrayı karıştırana 1 puan verilir.")],kurgu="KG3",islev="Öğrenci kan ve idrardaki maddelerin miktarı bilgisini yalnız görselden alır.")
 
 o(tip="model değerlendirme",z="orta",g="P39",
   k="Bir grup öğrenci, atık malzemelerden yaptığı boşaltım sistemi modelini fen bilimleri dersinde sundu. Modelde yumurta kolisinden kesilmiş parçalar, pipetler, yan yatırılmış küçük bir plastik şişe, kırmızı bir kablo borusu ile kırmızı ve mavi yün ipler kullanıldı.",
-  p=[("Modeldeki yumurta kolisi parçaları, pipetler, plastik şişe ve kablo borusu boşaltım sisteminde hangi yapıları temsil etmektedir?",
+  p=[("Modeldeki yumurta kolisi parçalarını, pipetleri, plastik şişeyi ve kablo borusunu boşaltım sisteminde temsil ettikleri yapılarla eşleştiriniz.",
       "Yumurta kolisi parçaları: böbrekler; pipetler: üreterler; plastik şişe: idrar kesesi; kablo borusu: üretra.",4,
       "Her doğru eşleştirme 1 puandır; pipetleri ve kablo borusunu yer değiştirerek eşleştiren öğrenci diğer iki eşleştirme doğruysa 2 puan alır."),
      ("Kırmızı ve mavi yün ipler hangi yapıları temsil ediyor olabilir? Bu yapıların böbrekle ilişkisini açıklayınız.",
       "Kırmızı ip böbreğe kan getiren atardamarı, mavi ip böbrekten kan götüren toplardamarı temsil eder. Atardamar süzülecek kanı böbreğe getirir, toplardamar ise atıkları azalmış kanı böbrekten uzaklaştırır.",3,
       "Damarları doğru belirtip kanın akış yönünü ya da süzme ilişkisini açıklamayan öğrenciye 2 puan verilir."),
-     ("Modeldeki plastik şişe, temsil ettiği yapının hangi özelliğini gösterememektedir? Bu eksikliği gidermek için hangi malzeme kullanılabilir?",
+     ("Modeldeki plastik şişenin, temsil ettiği yapının gösteremediği bir özelliğini belirtiniz. Bu eksikliği giderecek bir malzeme öneriniz.",
       "Plastik şişe sert olduğu için idrar biriktikçe genişleme ve boşalınca küçülme özelliğini gösteremez. Bunun yerine balon gibi esnek bir malzeme kullanılabilir.",3,
-      "Eksikliği doğru belirtip uygun bir malzeme önermeyen öğrenciye 2 puan; esnek olmayan bir malzeme (kavanoz, kutu) önerene 1 puan verilir.")])
+      "Eksikliği doğru belirtip uygun bir malzeme önermeyen öğrenciye 2 puan; esnek olmayan bir malzeme (kavanoz, kutu) önerene 1 puan verilir.")],kurgu="KG12",islev="Öğrenci modelde parçaların nasıl bağlandığı bilgisini yalnız görselden alır.")
 
 o(tip="deney tasarımı",z="zor",
   k="Fen kulübündeki öğrenciler, böbreklerin kanı süzerken bazı maddeleri idrara geçirip bazılarını kanda tuttuğunu bir düzenekle göstermek istiyor. Kulüp dolabında huni, süzgeç kâğıdı, beherglas, su, tuz, ince kum, mercimek ve kaşık bulunuyor.",
   p=[("Bu malzemelerle böbreğin süzme işlevini gösterecek bir deney düzeneği tasarlayınız. Deneyin basamaklarını sırasıyla yazınız.",
       "Beherglasa su koyup içinde bir kaşık tuz çözülür, ardından ince kum ve mercimek eklenip karıştırılır. Huniye süzgeç kâğıdı yerleştirilip huni boş bir beherglasın ağzına konur. Karışım yavaşça huniden süzülür. Süzgeç kâğıdında kalanlar ve beherglasa geçen sıvı incelenir; sıvının tuzlu olup olmadığı tadına bakmadan, buharlaştırılarak kontrol edilir.",4,
       "Karışımı hazırlayıp süzme basamağını doğru yazan ama sonuçların nasıl inceleneceğini belirtmeyen öğrenciye 2 puan; yalnız malzemeleri sıralayan öğrenciye 1 puan verilir."),
-     ("Düzenekte süzgeç kâğıdı, süzgeçten geçen sıvı ve süzgeçte kalan maddeler boşaltım sisteminde neyi temsil eder?",
+     ("Süzgeç kâğıdının, süzgeçten geçen sıvının ve süzgeçte kalan maddelerin boşaltımda neyi temsil ettiğini yazınız.",
       "Süzgeç kâğıdı böbreği; süzgeçten geçen tuzlu su idrarı (kandan ayrılan su, tuz ve üre); süzgeçte kalan kum ve mercimek ise kanda tutulan kan hücreleri gibi büyük yapıları temsil eder.",3,
       "Üç eşleştirmeden ikisini doğru yapan öğrenciye 2 puan; süzgeçten geçen ile süzgeçte kalanı ters eşleştiren öğrenciye 1 puan verilir."),
      ("Bu modelin gerçek böbrekten farklı olan bir yönünü yazınız.",
       "Örnek: Gerçek böbrek, kanın akışı sırasında sürekli süzme yapar; model ise bir kez süzer. Böbrek, vücudun ihtiyacına göre idrardaki su miktarını ayarlayabilir; süzgeç kâğıdı bunu yapamaz.",3,
-      "Modelle böbrek arasında bilimsel olarak doğru bir fark yazıp açıklamayan öğrenciye 2 puan; 'model daha küçüktür' gibi yüzeysel bir fark yazana 1 puan verilir.")])
+      "Modelle böbrek arasında bilimsel olarak doğru bir fark yazıp açıklamayan öğrenciye 2 puan; 'model daha küçüktür' gibi yüzeysel bir fark yazana 1 puan verilir.")],kurgu="KG11")
 
 o(tip="veri analizi",z="orta",g="P40",
   k="Yaz kampındaki bir futbolcunun antrenman yaptığı sıcak bir günde vücudundan attığı su miktarları sütun grafiğinde gösterildi. Aynı futbolcu, serin ve dinlenme günlerinde idrarla yaklaşık 1500 mL, terle yaklaşık 500 mL su atmaktadır.",
@@ -782,17 +785,18 @@ o(tip="veri analizi",z="orta",g="P40",
       "Futbolcu antrenmandan hemen önce ve hemen sonra, aynı kıyafetlerle ve tuvalete gitmeden tartılır. Antrenman sırasında içtiği su da ölçülür. Kilo farkına içilen su eklendiğinde terle (ve solukla) kaybedilen su yaklaşık olarak bulunur.",4,
       "Önce ve sonra tartılmayı önerip içilen suyu ya da sabit tutulacak koşulları hesaba katmayan öğrenciye 2 puan; ölçülebilir olmayan bir yöntem (gözle bakmak) önerene 1 puan verilir.")])
 
-o(tip="gözlem yorumlama",z="kolay",g="P41",
-  k="Okul basketbol takımındaki Kaya, sıcak bir günde oynanan maçın ardından bankta dinlenirken çizildi. Kaya'nın formasında maçtan sonra beyaz izler oluşmuştu.",
-  p=[("Kaya'nın formasındaki beyaz izlerin nasıl oluştuğunu açıklayınız.",
-      "Ter, su ile birlikte tuz ve az miktarda üre içerir. Formayı ıslatan terin suyu buharlaşınca tuz kumaşta kalır ve beyaz izler oluşturur.",3,
-      "İzlerin tuzdan oluştuğunu yazıp suyun buharlaşmasından söz etmeyen öğrenciye 2 puan; izleri 'kir' olarak açıklayan öğrenciye puan verilmez."),
-     ("Deri ve böbreklerin boşaltımdaki görevlerini bir benzer ve bir farklı yönüyle karşılaştırınız.",
-      "Benzer yön: İkisi de vücuttan su, tuz ve üre atar. Farklı yön: Böbrekler üreyi büyük miktarda ve idrarla atarken deri ter yoluyla yalnız az miktarda üre atar; ter deriden doğrudan çıkar, idrar kesede depolanıp üretrayla atılır.",4,
-      "Yalnız benzer ya da yalnız farklı yönü doğru yazan öğrenciye 2 puan; terin üre içerdiğini bilmeyip yalnız 'ikisi de su atar' diyen öğrenciye 1 puan verilir."),
-     ("Kaya'nın maçtan sonra su içmesi, böbreklerinin oluşturacağı idrarı nasıl etkiler?",
-      "Terle kaybedilen su yerine konduğu için böbrekler daha çok su içeren idrar oluşturabilir; idrar miktarı artar ve rengi açılır.",3,
-      "Miktarın artacağını yazıp rengini ya da nedenini açıklamayan öğrenciye 2 puan verilir.")])
+o(tip="hata bulma",z="kolay",kurgu="KG4",
+  k="Çizgi roman yazarı Kaya, \"Vücut Şehri\" adlı kitabının taslağını hazırladı. Taslakta üre, küçük bir yolcu olarak anlatılıyor:\n1. sahne: Karaciğer fabrikasında zararlı azotlu atık, daha az zararlı olan üreye dönüşür.\n2. sahne: Üre, üreter borusuna binip karaciğerden böbreğe gelir.\n3. sahne: Böbrekte kan süzülür, üre idrarın içine geçer.\n4. sahne: İdrar, üretra borusundan aşağı inip idrar kesesine ulaşır.",
+  p=[("Taslaktaki bilimsel hata içeren iki sahnenin numarasını yazınız. Bu sahneleri düzeltiniz.",
+      "2. sahne hatalıdır: üre karaciğerden böbreğe üreterle değil, kan yoluyla taşınır. 4. sahne hatalıdır: idrar böbrekten idrar kesesine üretrayla değil, üreterle iner.",4,
+      "Her hatalı sahneyi bulmak 1, doğru düzeltmek 1 puandır; 4. sahneyi bulup üretra yerine 'damar' yazan öğrenci o sahneden 1 puan alır."),
+     ("3. sahnede böbreğe giren kan ile böbrekten çıkan kanı üre miktarı bakımından karşılaştırınız.",
+      "Böbreğe giren kanda üre daha fazladır. Böbrek ürenin bir kısmını süzüp idrara geçirdiği için çıkan kandaki üre azalır.",3,
+      "Miktarları doğru karşılaştırıp azalmanın süzülmeden kaynaklandığını yazmayan öğrenciye 2 puan verilir."),
+     ("Üre yolcusunun vücuttan ayrılışını anlatan 5. sahneyi bir ya da iki cümleyle yazınız.",
+      "İdrar, idrar kesesinde bir süre birikir. Kese dolunca üre, idrarla birlikte üretradan geçerek vücut dışına çıkar.",3,
+      "Üretradan çıkışı yazıp kesede birikmeyi belirtmeyen öğrenciye 2 puan; üretra yerine üreter yazana 1 puan verilir.")])
+
 
 o(tip="görüş değerlendirme",z="orta",
   k="Fen dersinde karaciğerin boşaltımdaki rolü tartışıldı.\nEge: \"Karaciğer de böbrek gibi kanı süzer ve idrar oluşturur.\"\nSude: \"Karaciğer, hücrelerde oluşan zararlı azotlu atığı daha az zararlı olan üreye dönüştürür; üreyi vücuttan atan ise böbreklerdir.\"",
@@ -806,29 +810,33 @@ o(tip="görüş değerlendirme",z="orta",
       "Hücrelerde zararlı azotlu atık oluşur → kanla karaciğere taşınır → karaciğerde üreye dönüştürülür → üre kanla böbreklere taşınır → böbreklerde süzülüp idrara geçer → üreter → idrar kesesi → üretra → vücut dışı.",4,
       "Karaciğer ve böbrek basamaklarını doğru yazıp idrarın böbrekten sonraki yolunu eksik yazan öğrenciye 2 puan; karaciğer ile böbreğin sırasını ters yazana 1 puan verilir.")])
 
-o(tip="kavram ilişkilendirme",z="orta",g="P42",
-  k="Boşaltım konusunu tekrar eden Asya, bir kavram haritası hazırladı ancak bazı kavramların yerine harf yazdı.",
-  p=[("Kavram haritasında K, L, M ve N harflerinin yerine yazılması gereken kavramları belirtiniz.",
-      "K: üre; L: idrar; M: idrar kesesi; N: karbondioksit ve su buharı.",4,
-      "Her doğru kavram 1 puandır; N için yalnız 'karbondioksit' yazan öğrenciye de tam puan verilir."),
-     ("Haritaya deriyi eklemek isteyen Asya, deriyi hangi kavrama nasıl bir bağlantı sözcüğüyle bağlamalıdır? Önerinizi yazınız.",
-      "Örnek: 'Deri —ter yoluyla atar→ su, tuz ve az miktarda üre' ya da 'Deri —salgılar→ Ter'. Deri, haritadaki üre (K) kavramına 'az miktarda atar' bağlantısıyla da bağlanabilir.",3,
-      "Deriyi doğru bir kavrama bağlayıp bağlantı sözcüğü yazmayan öğrenciye 2 puan; deriyi idrara bağlayana puan verilmez."),
-     ("Haritadaki 'Böbrek → oluşturur → L' bağlantısını bir cümleyle açıklayınız.",
-      "Böbrek, kanla gelen üreyi, fazla suyu ve tuzu kandan süzerek idrar oluşturur.",3,
-      "Böbreğin idrar oluşturduğunu yazıp süzme işlemine ya da idrarın içeriğine değinmeyen öğrenciye 2 puan verilir.")])
+GEM["P75"]=("Single cutaway illustration of a small space station cabin. An astronaut in plain clothes floats while running on a treadmill, with visible sweat drops on the forehead and a faint cloud of breath. A ceiling vent sucks in the moist air and a transparent tube carries small water droplets from the vent to a machine on the wall. A second tube comes from a closed small toilet cabin door and carries yellow liquid to the same machine. Inside the machine a cylindrical filter is visible; on one side a closed grey waste container is attached to it, and on the other side a clear tube fills a transparent bag with clean water. "+_ISARET+" Place a star pointing at the cylindrical filter, a triangle pointing at the ceiling vent, and a circle pointing at the grey waste container. No text, letters, numbers, flags or logos.",[])
+o(tip="model değerlendirme",z="orta",g="P75",kurgu="KG12",islev="Öğrenci suyun hangi yollarla toplandığını ve ayrılan atıkların yerini yalnız görselden alır.",
+  k="Uzay istasyonuna su taşımak çok pahalı olduğu için astronotların vücudundan atılan su toplanır, temizlenir ve yeniden içme suyu yapılır. Fen dersinde Asya, istasyondaki su geri kazanım düzenini anlatan bir çizim hazırladı.",
+  p=[("Üçgenle gösterilen yerden toplanan suyun astronotun hangi iki organından atıldığını yazınız. Bu suyun hangi yollarla atıldığını belirtiniz.",
+      "Su, akciğerlerden verilen soluktaki su buharıyla ve deriden terle atılmıştır; havaya karışan bu nem üçgenle gösterilen havalandırmadan toplanır.",4,
+      "Her organ 1, her atılma yolu 1 puandır; böbreği yazan öğrenci o organ için puan alamaz, çünkü idrar ayrı bir boruyla toplanmaktadır."),
+     ("Yıldızla ve daireyle gösterilen parçaları boşaltım sistemindeki birer yapı ya da maddeyle eşleştirip gerekçenizi yazınız.",
+      "Yıldız: böbrek, çünkü sıvıyı süzerek istenmeyen maddeleri ayırır. Daire: idrar (ya da idrarın biriktiği idrar kesesi), çünkü ayrılan atıklar burada toplanır.",3,
+      "Yalnız yıldızı gerekçesiyle doğru eşleştiren öğrenciye 2 puan; iki eşleştirmeyi gerekçesiz yazana 1 puan verilir."),
+     ("Astronot egzersizi artırıp aynı miktarda su içerse iki boruda toplanan su miktarlarının nasıl değişeceğini açıklayınız.",
+      "Terleme artacağı için havalandırmadan toplanan su artar. Vücutta kalan su azalacağından böbreklerde daha az idrar oluşur ve tuvalet borusundan gelen sıvı azalır.",3,
+      "Yalnız ter artışını yazıp idrarın azalacağını belirtmeyen öğrenciye 1 puan; iki değişimi nedensiz yazana 2 puan verilir.")])
 
-o(tip="gözlem yorumlama",z="orta",g="P43",
-  k="Sabah 07.00'de uyanıp tuvalete giden Can'ın idrar kesesi, kesit şemasında o an ve öğlen 12.00'de çizildi. Can bu arada kahvaltı yapmış, okulda su içmiş ve hiç tuvalete gitmemişti.",
-  p=[("Şemadaki iki durumu kesenin büyüklüğü ve duvarı bakımından karşılaştırınız.",
-      "07.00'de kese küçük, duvarı kalın ve kıvrımlıdır. 12.00'de kese idrarla dolmuş, büyümüş ve duvarı gerilerek incelmiştir.",3,
-      "Yalnız büyüklükteki değişimi yazan öğrenciye 2 puan; duvarın kalınlaştığını yazan öğrenciye 1 puan verilir."),
-     ("07.00 ile 12.00 arasında kesede biriken idrarın nerede oluştuğunu ve keseye nasıl ulaştığını açıklayınız.",
-      "İdrar böbreklerde, kanın süzülmesiyle sürekli oluşur. Oluşan idrar üreterlerle idrar kesesine taşınır ve burada birikir.",4,
-      "İdrarın böbreklerde oluştuğunu yazıp keseye üreterlerle taşındığını belirtmeyen öğrenciye 2 puan; idrarın kesede oluştuğunu yazana puan verilmez."),
-     ("Can 12.05'te tuvalete giderse kese şemadaki hangi duruma benzer? İdrarın keseden nasıl atılacağını yazınız.",
-      "Kese 07.00'deki duruma benzer; küçülür ve duvarı yeniden kalınlaşıp kıvrımlı olur. İdrar, keseden üretra yoluyla vücut dışına atılır.",3,
-      "Kesenin küçüleceğini yazıp idrarın üretrayla atıldığını belirtmeyen öğrenciye 2 puan verilir.")])
+
+GEM["P76"]=("Single wide colourful illustration of an indoor inflatable play park that children crawl through, shown as a cutaway from the side. From left to right: a red round tunnel entrance leads children into a large brown bean-shaped inflatable room hung with soft sponge curtains; from this room a blue round tunnel leads some children back out to the left; from the bottom of the same room a long narrow yellow slide goes down to a big round yellow inflatable hall whose soft walls bulge outward, where many children sit and wait; at the bottom of the hall there is one short narrow exit tunnel with a curtain. There is only ONE bean-shaped room and only ONE slide. No text, letters, numbers, logos or labels.",[])
+o(tip="model değerlendirme",z="orta",g="P76",kurgu="KG12",islev="Öğrenci parktaki bölümlerin birbirine nasıl bağlandığını yalnız görselden alır.",
+  k="Bilim merkezinde çocuklar için içinde gezilebilen şişme bir \"Boşaltım Parkuru\" kuruldu. Kırmızı tünelden giren çocuklar süngerli odada görevlinin verdiği karta göre ayrılıyor: Bir bölümü mavi tünele, bir bölümü uzun kaydırağa yöneliyor. Can, gezi sonrası parkuru sınıfına anlatacak.",
+  p=[("Süngerli odayı, uzun kaydırağı, yuvarlak salonu ve kısa çıkış tünelini boşaltım sisteminde karşılık geldikleri yapılarla eşleştiriniz.",
+      "Süngerli oda böbreği, uzun kaydırak üreteri, yuvarlak salon idrar kesesini, kısa çıkış tüneli üretrayı temsil eder.",4,
+      "Her doğru eşleştirme 1 puandır; kaydırak ile çıkış tünelini yer değiştiren öğrenci öteki ikisi doğruysa 2 puan alır."),
+     ("\"Üre\" kartı alan çocuk ile \"kan hücresi\" kartı alan çocuğun süngerli odadan sonra girmesi gereken yolları gerekçesiyle yazınız.",
+      "Üre kartı alan çocuk kaydırağa yönelir, çünkü böbrek üreyi kandan süzüp idrara geçirir. Kan hücresi kartı alan çocuk mavi tünele girer, çünkü kan hücreleri süzülmez, toplardamarla dolaşıma döner.",3,
+      "İki yolu doğru yazıp gerekçe belirtmeyen öğrenciye 2 puan; yalnız bir çocuğun yolunu gerekçesiyle açıklayana 1 puan verilir."),
+     ("Parkurun gerçek boşaltım sistemine göre eksik bir yönünü belirtiniz. Bu eksikliği gidermek için parkura eklenmesi gerekeni yazınız.",
+      "Parkurda yalnız bir böbrek ve bir üreter vardır; gerçekte ikişer tanedir. İkinci bir süngerli oda ile onu salona bağlayan ikinci bir kaydırak eklenmelidir.",3,
+      "Böbreğin tek olduğunu yazıp ikinci üreteri (kaydırağı) eklemeyi unutan öğrenciye 2 puan verilir. Bilimsel olarak doğru başka bir eksik de kabul edilir.")])
+
 
 o(tip="veri analizi",z="zor",g="P44",
   k="Bir uyku araştırmasında, sağlıklı bir gencin akşam 22.00'den sabah 08.00'e kadar idrar kesesindeki idrar miktarı tahmin edilerek çizgi grafiğinde gösterildi. Genç gece boyunca uyudu ve hiç sıvı içmedi; gündüzleri ise kesesinde saatte yaklaşık 50 mL idrar birikmektedir.",
@@ -847,12 +855,12 @@ o(tip="model tasarımı",z="zor",
   p=[("Eylül'ün modelinde hangi malzemenin hangi yapıyı temsil edeceğini ve kaç tane kullanılacağını gerekçeleriyle yazınız.",
       "İki sünger iki böbreği (kanı süzer); iki pipet iki üreteri (idrarı böbrekten keseye taşır); balon idrar kesesini (genişleyerek idrarı depolar); hortum parçası üretrayı (idrarı dışarı atar); kırmızı ve mavi ipler böbreğe bağlı atardamar ve toplardamarı temsil eder. Fazla iki pipet kullanılmaz.",4,
       "Yapıların sayısını doğru belirtip gerekçe yazmayan öğrenciye 2 puan; dört pipetin dördünü de üreter olarak kullanan öğrenciye 2 puan verilir."),
-     ("Modelin idrarın yolunu doğru göstermesi için parçalar kartona hangi sırayla ve nasıl bağlanmalıdır?",
+     ("Modelin idrarın yolunu doğru göstermesi için parçaların kartona nasıl yerleştirilip bağlanacağını sırasıyla anlatınız.",
       "Süngerler kartonun üst kısmına, bel hizasında iki yana yerleştirilir. Her süngerden bir pipet aşağıya, ortadaki balona bağlanır. Hortum balonun alt ucuna takılır ve dışarı doğru uzatılır.",3,
       "Bağlantı sırasını doğru yazıp yerleşimi (üstte böbrekler, altta kese) belirtmeyen öğrenciye 2 puan verilir."),
      ("Model tamamlandıktan sonra idrarın yolunu göstermek için yapılabilecek bir deneme öneriniz ve modelin bu denemede gösteremeyeceği bir özelliği yazınız.",
       "Süngerlere renkli su damlatılıp pipetlerden balona ve hortumdan dışarı aktığı gösterilebilir. Model, böbreklerin kanı süzerek idrar oluşturmasını ya da vücudun ihtiyacına göre idrar miktarını ayarlamasını gösteremez.",3,
-      "Uygun bir deneme önerip modelin sınırlılığını yazmayan öğrenciye 2 puan verilir.")])
+      "Uygun bir deneme önerip modelin sınırlılığını yazmayan öğrenciye 2 puan verilir.")],kurgu="KG12")
 
 o(tip="görüş değerlendirme",z="orta",g="P45",
   k="Okul hemşiresinin hazırladığı bir posterde vücuttan atık uzaklaştırılmasında görev alan dört organ işaretlendi. Posteri inceleyen Kuzey, \"Vücudumuzda boşaltımı yalnız böbrekler yapar.\" dedi.",
@@ -866,20 +874,21 @@ o(tip="görüş değerlendirme",z="orta",g="P45",
       "Kuzey'in görüşü eksiktir. Böbrekler idrarla üre, fazla su ve tuzu atan temel organlardır; ancak akciğerler karbondioksit ve su buharını, deri su ve tuzu, kalın bağırsak da sindirilmemiş artıkları vücuttan uzaklaştırır.",4,
       "Görüşün yanlış olduğunu yazıp yalnız bir organı örnek gösteren öğrenciye 2 puan; posterden en az iki organla gerekçelendiren ama böbreklerin temel rolünü belirtmeyene 3 puan verilir.")])
 
-o(tip="deney tasarımı",z="zor",g="P46",
-  k="Melek, üç farklı gün içtiği suyu, terle kaybettiği yaklaşık suyu ve attığı idrar miktarını ölçüp tabloya yazdı.",
-  p=[("Tablodaki 1. ve 2. günleri karşılaştırınız. Bu karşılaştırmadan hangi sonuca ulaşılır?",
-      "İlk iki günde içilen su aynıdır (2,0 L). Maç gününde ter 0,3 L'den 1,3 L'ye çıkmış, idrar 1,5 L'den 0,6 L'ye inmiştir. Terle kaybedilen su arttıkça böbreklerin oluşturduğu idrar azalır.",4,
-      "Değerleri doğru karşılaştırıp sonuç cümlesi yazmayan öğrenciye 2 puan; içilen suyun aynı olduğuna değinmeden sonuç yazana 3 puan verilir."),
-     ("Tablodaki 2. ve 3. günleri karşılaştırınız. Melek'in fazladan su içmesinin idrar miktarına etkisini açıklayınız.",
-      "İki maç gününde ter miktarı aynıdır (1,3 L). Fazladan su içtiği gün idrar 0,6 L'den 1,6 L'ye çıkmıştır. Kaybedilen su yerine konduğunda böbrekler fazla suyu idrarla atabilmiştir.",3,
-      "Değişimi doğru yazıp ter miktarının sabit olduğunu belirtmeyen öğrenciye 2 puan verilir."),
-     ("Melek, \"Ortam sıcaklığı idrar miktarını etkiler.\" hipotezini sınamak istiyor. Değişkenleri belirterek kısa bir deney planı yazınız.",
-      "Melek, serin ve sıcak birer haftada her gün aynı miktarda su içer, benzer etkinlikler yapar ve gün sonunda idrar miktarını aynı ölçü kabıyla ölçer. Bağımsız değişken: ortam sıcaklığı; bağımlı değişken: günlük idrar miktarı; sabit tutulacaklar: içilen su, yapılan etkinlik, ölçüm yöntemi.",3,
-      "Plan yazıp değişkenleri belirtmeyen öğrenciye 1 puan; değişkenleri doğru yazıp içilen suyu sabit tutmayı unutan öğrenciye 2 puan verilir.")])
+o(tip="deney tasarımı",z="zor",kurgu="KG11",
+  k="Melek, antrenmandan sonra dudağına gelen terin tuzlu olduğunu fark etti ve \"Terde suda çözünmüş maddeler bulunur.\" hipotezini tadına bakmadan sınamaya karar verdi. Elinde üç özdeş siyah cam tabak, damlalık, saf su, tuzlu su, temiz bir kapta toplanmış ter ve bir masa lambası var.",
+  p=[("Melek'in hipotezini sınayacağı deneyin basamaklarını yazınız. Deneyde sabit tutulması gereken iki değişkeni belirtiniz.",
+      "Üç cam tabağa ayrı ayrı eşit sayıda saf su, tuzlu su ve ter damlatılır; tabaklar lambanın altında sular tamamen buharlaşana kadar bekletilir ve tabaklarda iz kalıp kalmadığına bakılır. Damla sayısı, tabakların özdeş olması, lambaya uzaklık ve bekleme süresi sabit tutulur.",4,
+      "Basamakları doğru yazıp yalnız bir sabit değişken belirten öğrenciye 3 puan; yalnız ter damlatıp karşılaştırma yapmayan öğrenciye 1 puan verilir."),
+     ("Hipotezi destekleyecek sonucu, üç tabakta görülmesi beklenen izleri karşılaştırarak yazınız.",
+      "Saf su tabağında iz kalmaz, tuzlu su tabağında beyaz iz kalır. Ter tabağında da iz kalırsa su buharlaştıktan sonra geride çözünmüş maddeler kaldığı anlaşılır ve hipotez desteklenir.",3,
+      "Ter tabağında iz kalacağını yazıp saf su tabağıyla karşılaştırmayan öğrenciye 2 puan verilir."),
+     ("Bu deneyin terde üre bulunup bulunmadığını göstermeye yetip yetmeyeceğini gerekçesiyle açıklayınız.",
+      "Yetmez. Kalan iz, suyun içinde çözünmüş bir maddenin bulunduğunu gösterir ama izin tuz mu üre mi olduğunu ayırt ettirmez; bunun için üreye özgü ayrı bir inceleme gerekir.",3,
+      "Yetmeyeceğini yazıp izin hangi maddeye ait olduğunun anlaşılamayacağını belirtmeyen öğrenciye 1 puan verilir.")])
+
 
 o(tip="örnek olay",z="orta",g="P47",
-  k="Ali Bey, böbreklerinden birini kardeşine bağışladı. Doktoru, bağıştan bir yıl sonra yapılan kontrolde Ali Bey'in sağlığının yerinde olduğunu söyledi. Ali Bey'in kardeşi ile kendisinin boşaltım sistemi şemaları birlikte çizildi.",
+  k="Ali Bey, böbreklerinden birini kardeşine bağışladı. Doktoru, bağıştan bir yıl sonra yapılan kontrolde Ali Bey'in sağlığının yerinde olduğunu söyledi. Doktor, ameliyatın sonucunu anlatmak için Ali Bey'in boşaltım sistemini hiç ameliyat geçirmemiş bir kişininkiyle yan yana çizdi.",
   p=[("Şemadaki iki kişiyi böbrek ve üreter sayısı bakımından karşılaştırınız. Ali Bey hangi şemayla gösterilmiştir?",
       "1. kişide iki böbrek ve iki üreter, 2. kişide bir böbrek ve bir üreter vardır. Ali Bey, böbreğinin birini bağışladığı için 2. kişi olarak gösterilmiştir.",3,
       "Sayıları doğru karşılaştırıp Ali Bey'i belirlemeyen öğrenciye 2 puan verilir."),
@@ -887,8 +896,8 @@ o(tip="örnek olay",z="orta",g="P47",
       "Kalan tek böbrek, iki böbreğin yaptığı süzme işini üstlenir. Şemada kalan böbreğin büyümüş olması, bu böbreğin daha fazla iş yapacak biçimde uyum sağladığını gösterir. Böylece kandaki üre, fazla su ve tuz yine idrarla atılabilir.",4,
       "Tek böbreğin işi üstlendiğini yazıp şemadaki büyümeye değinmeyen öğrenciye 2 puan; 'deri böbreğin işini yapar' diye açıklayana puan verilmez."),
      ("Ali Bey'in tek böbreğinde oluşan idrarın vücut dışına atılana kadar izlediği yolu yazınız.",
-      "Sağ böbrek → sağ üreter → idrar kesesi → üretra → vücut dışı.",3,
-      "Yolu doğru yazıp üreterin tek olduğunu belirtmeyen öğrenciye de tam puan verilir; üreter ile üretrayı karıştırana 1 puan verilir.")])
+      "Böbrek → üreter → idrar kesesi → üretra → vücut dışı.",3,
+      "Yolu doğru yazıp üreterin tek olduğunu belirtmeyen öğrenciye de tam puan verilir; üreter ile üretrayı karıştırana 1 puan verilir.")],kurgu="KG2",islev="Öğrenci iki kişinin böbrek ve üreter sayısı bilgisini yalnız görselden alır.")
 
 o(tip="varsayım",z="zor",
   k="Fen bilimleri öğretmeni Gül Hanım, derste \"Vücudumuzda idrar kesesi olmasaydı ne olurdu?\" sorusunu tartışmaya açtı. Öğrencilerden boşaltım sisteminin yapılarını ve görevlerini kullanarak düşünmelerini istedi.",
@@ -898,6 +907,6 @@ o(tip="varsayım",z="zor",
      ("Bu durum günlük yaşamı nasıl etkilerdi? İdrar kesesinin bize sağladığı bir yararı yazınız.",
       "Kişi idrarın atılmasını kontrol edemez, okulda, yolculukta ya da uykuda sürekli zorlanırdı. İdrar kesesi idrarı biriktirerek idrarın uygun zamanda, belirli aralıklarla atılmasını sağlar.",3,
       "Yararı doğru yazıp günlük yaşamdan örnek vermeyen öğrenciye 2 puan verilir."),
-     ("İdrar kesesi yerinde olduğu hâlde iki üreter de tıkansaydı, ortaya çıkan sorun idrar kesesinin olmamasından nasıl farklı olurdu?",
+     ("İdrar kesesi yerinde olduğu hâlde iki üreterin de tıkandığını düşününüz. Bu durumda ortaya çıkacak sorunu, idrar kesesinin olmaması durumuyla karşılaştırınız.",
       "Üreterler tıkansaydı böbreklerde oluşan idrar keseye ulaşamaz ve vücuttan atılamazdı; kese olmadığında ise idrar atılır ama biriktirilemez. Birinde idrar dışarı çıkamaz, diğerinde depolanamaz.",3,
-      "İki durumdan yalnız birini doğru açıklayan öğrenciye 2 puan; iki durumu karşılaştırmadan aynı sonucu yazan öğrenciye 1 puan verilir.")])
+      "İki durumdan yalnız birini doğru açıklayan öğrenciye 2 puan; iki durumu karşılaştırmadan aynı sonucu yazan öğrenciye 1 puan verilir.")],kurgu="KG5")

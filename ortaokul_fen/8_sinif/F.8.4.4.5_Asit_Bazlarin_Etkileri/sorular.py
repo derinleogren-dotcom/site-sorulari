@@ -246,14 +246,17 @@ def phmetreler(liste,gen=None,ara=1.9,fs=9):
 
 # ===================== TEST =====================
 # 1
-CIZ["P01"]=beherler([dict(sivi="renksiz",cisim="şerit",cisim_renk="#cfd8dc",kab=16,et="Magnezyum"),dict(sivi="renksiz",cisim="şerit",cisim_renk="#b0bec5",kab=8,et="Çinko"),dict(sivi="renksiz",cisim="şerit",cisim_renk="#d08a5a",kab=0,et="Bakır")],baslik="Seyreltik hidroklorik asit çözeltisi",gen=(5.4,3.0))
+CIZ["P70"]=beherler([dict(sivi="renksiz",cisim="şerit",cisim_renk="#8d8d8d",kab=14,et="1\nKaplamasız"),dict(sivi="renksiz",cisim="şerit",cisim_renk="#ffe082",kab=0,et="2\nVazelin sürülmüş"),dict(sivi="renksiz",cisim="şerit",cisim_renk="#64b5f6",kab=0,et="3\nPlastik kaplı")],gen=(5.4,3.0))
 q("deney_yorumlama","görselli","kolay",
-"Laboratuvar dersinde Arif, aynı asit çözeltisinden eşit miktarda konan üç behere özdeş boyutta magnezyum, çinko ve bakır şeritler bırakıyor ve bir dakika sonra beherleri gözlemliyor.\n\n**Arif'in beherlerine göre aşağıdakilerden hangisi söylenebilir?**",
-["Asit magnezyum ve çinkoyla tepkimeye girmiş, bakırla girmemiştir.","Asit üç metalle de aynı hızda tepkimeye girmiştir.","Asit yalnız bakırla tepkimeye girmiştir.","Asit hiçbir metalle tepkimeye girmemiştir."],
-[None,"Beherlerdeki kabarcık sayıları farklıdır; bakırlı beherde hiç kabarcık yoktur.",
- "Bakır şeridin çevresinde hiç kabarcık yoktur; tepkime gözlenmemiştir.",
- "Magnezyum ve çinko şeritlerin çevresinde gaz kabarcıkları oluşmuştur."],
-"Beherlerde gaz kabarcıkları magnezyum ve çinko şeritlerin çevresinde oluşmuştur; bu, asidin bu metallerle tepkimeye girdiğini gösterir. Bakır şeridin çevresinde ise hiç kabarcık yoktur; seyreltik hidroklorik asit bakırla tepkimeye girmez. İkinci seçenek kabarcık sayılarındaki farkı gözden kaçırır; magnezyumlu beherde kabarcık daha fazladır.","P01")
+"Bisiklet tamircisi Arif, özdeş üç demir çubuktan birini olduğu gibi bırakıyor, ikisinin yüzeyini kaplıyor. Çubukları aynı asit çözeltisinden eşit miktarda bulunan kaplara koyup bir süre bekliyor.\n\n**Arif'in gözlemini en iyi açıklayan ifade hangisidir?**",
+["Kaplama, asidin demire değmesini önlemiş; tepkime yalnız 1. kapta olmuştur.",
+ "Demir asitle tepkimeye girmez; kabarcıklar 1. kaptaki havadan oluşmuştur.",
+ "Kaplama, çözeltiyi nötr hâle getirmiş; 2. ve 3. kaplarda asit kalmamıştır.",
+ "Asit, kaplama maddeleriyle demirden daha hızlı tepkimeye girmiştir."],
+[None,"Kabarcıkları tepkimeye değil havaya bağlar; aynı sıvıdaki öteki iki kapta kabarcık yoktur.",
+ "Kabarcık çıkmamasını asidin bitmesi sayar; vazelin ve plastik asitle tepkimeye girmez.",
+ "Tepkimenin olduğu kabı karıştırır; kaplanmış çubukların çevresinde kabarcık yoktur."],
+"Üç kapta asit çözeltisi ve demir aynıdır; değişen yalnız çubuğun yüzeyidir. Kabarcıklar yalnız kaplamasız çubuğun çevresinde oluşmuştur; asit demirle tepkimeye girmiş ve gaz çıkmıştır. Vazelin ve plastik, asidin demire değmesini engellediği için öteki kaplarda tepkime görülmez.","P70",kurgu="KG3",islev="Öğrenci hangi kapta kabarcık oluştuğunu yalnız görselden alır.")
 # 2
 GEM["P02"]=("""Three panels side by side showing the same fresh white chicken egg in a clear glass jar filled with clear vinegar. Panel 1 (start): the egg sits at the bottom with its normal hard white shell; many small gas bubbles cover the shell surface. Panel 2 (after one day): the shell looks thinner and patchy, a foamy layer of bubbles on the liquid surface. Panel 3 (after two days): the egg has no hard shell left; it looks translucent, slightly larger and rubbery, with the yolk faintly visible inside, held only by a thin membrane. No text, no numbers, no arrows.""",["Başlangıç","1 gün sonra","2 gün sonra"])
 q("neden_sonuc","görselli","kolay",
@@ -262,16 +265,16 @@ q("neden_sonuc","görselli","kolay",
 [None,"Sirke asetik asit içerir; bazik değildir.",
  "Kabuk emilimle yumuşamamış, tepkimeyle çözülmüştür; kabarcıklar tepkimenin göstergesidir.",
  "Yumurta kabuğu suda çözünmez; aynı yumurta suda günlerce bozulmadan kalır."],
-"Birinci çizimde kabuğun yüzeyinde gaz kabarcıkları, son çizimde ise kabuğun tamamen kaybolduğu görülür. Yumurta kabuğu kalsiyum karbonat içerir; sirkedeki asetik asit bu maddeyle tepkimeye girer, karbon dioksit gazı açığa çıkar ve kabuk çözülür. Kabarcıkların oluşması bir kimyasal tepkimenin gerçekleştiğini gösterir; üçüncü seçenek bunu basit bir emilim sanır.","P02")
+"Birinci çizimde kabuğun yüzeyinde gaz kabarcıkları, son çizimde ise kabuğun tamamen kaybolduğu görülür. Yumurta kabuğu kalsiyum karbonat içerir; sirkedeki asetik asit bu maddeyle tepkimeye girer, karbon dioksit gazı açığa çıkar ve kabuk çözülür. Kabarcıkların oluşması bir kimyasal tepkimenin gerçekleştiğini gösterir; C seçeneği bunu basit bir emilim sanır.","P02",kurgu='KG17',islev='Öğrenci kabuğun günlere göre değişimini yalnız görselden alır.')
 # 3
 CIZ["P03"]=tablo(["Metal","Asit çözeltisi","Baz çözeltisi"],[["Magnezyum","tepkime var","tepkime yok"],["Çinko","tepkime var","tepkime var"],["Alüminyum","tepkime var","tepkime var"],["Bakır","tepkime yok","tepkime yok"]],gen=(4.8,2.2))
 q("veri_yorumlama","tablolu","kolay",
 "Bir kimya öğretmeni, dört metalin asit ve baz çözeltileriyle verdiği tepkimeleri tabloda özetliyor.\n\n**Öğretmenin tablosuna göre aşağıdakilerden hangisi doğrudur?**",
-["Hem asitle hem bazla tepkimeye giren metaller çinko ve alüminyumdur.","Asitler bütün metallerle tepkimeye girer.","Bazlar hiçbir metalle tepkimeye girmez.","Magnezyum yalnız bazla tepkimeye girer."],
+["Çinko ve alüminyum hem asitle hem bazla tepkimeye girer.","Asitler bütün metallerle tepkimeye girer.","Bazlar hiçbir metalle tepkimeye girmez.","Magnezyum yalnız bazla tepkimeye girer."],
 [None,"Bakır asitle tepkimeye girmemiştir; genelleme yanlıştır.",
  "Çinko ve alüminyum bazla da tepkimeye girmiştir.",
  "Magnezyum asitle tepkimeye girmiş, bazla girmemiştir; ilişki ters kurulmuştur."],
-"Tabloda çinko ve alüminyum hem asit hem baz çözeltisiyle tepkimeye girmiştir. Magnezyum yalnız asitle, bakır ise ikisiyle de tepkimeye girmemiştir. Bu tablo, asitlerin birçok metali aşındırdığını ama hepsini aşındırmadığını, bazların da bazı metallerle tepkimeye girebildiğini gösterir.","P03")
+"Tabloda çinko ve alüminyum hem asit hem baz çözeltisiyle tepkimeye girmiştir. Magnezyum yalnız asitle, bakır ise ikisiyle de tepkimeye girmemiştir. Bu tablo, asitlerin birçok metali aşındırdığını ama hepsini aşındırmadığını, bazların da bazı metallerle tepkimeye girebildiğini gösterir.","P03",kurgu='KG8',islev='Öğrenci metallerin iki çözeltideki sonucunu yalnız görselden alır.')
 # 4
 GEM["P04"]=("""Two panels side by side. Panel 1 (left): an old marble statue of a seated figure in a city square, its surface rough and eroded, facial details worn away, dark streaks running down from the head. Panel 2 (right): a close-up of the same kind of marble block on a laboratory bench with a few drops of clear lemon juice on it; small foaming bubbles appear where the drops touch the stone. No text, no numbers, no arrows.""",["1","2"])
 q("neden_sonuc","görselli","orta",
@@ -283,12 +286,15 @@ q("neden_sonuc","görselli","orta",
 "İkinci çizimde limon suyunun değdiği yerde mermer köpürmekte, yani gaz çıkararak tepkimeye girmektedir. Mermer kalsiyum karbonat içerir ve asitlerle tepkimeye girerek aşınır; açık havadaki heykeller de yağmurla gelen asidik maddeler nedeniyle yıllar içinde aşınır. Görevli bu iki gözlemi birleştirerek heykeldeki aşınmanın nedenini anlatmaktadır.","P04")
 # 5
 q("karar_tasarim","uzun şıklı","kolay",
-"Bir kimya laboratuvarında yeni bir hidroklorik asit çözeltisi hazırlanmıştır. Laborant, çözeltiyi uzun süre saklayacağı bir kap seçecektir.\n\n**Laborantın seçmesi gereken kap ve gerekçesi hangi seçenekte doğru verilmiştir?**",
-["Cam şişe; çünkü cam asitle tepkimeye girmez.","Çinko kutu; çünkü çinko asitle tepkimeye girmez.","Alüminyum kutu; çünkü alüminyum hafif ve dayanıklıdır.","Demir bidon; çünkü demir asidin etkisini azaltır."],
-[None,"Çinko asitle tepkimeye girer; kap aşınır ve delinebilir.",
- "Alüminyum asitle tepkimeye girer; hafif olması kabı uygun yapmaz.",
- "Demir asitle tepkimeye girerek aşınır; asidi güvenle saklayamaz."],
-"Asitler magnezyum, çinko, demir, alüminyum gibi birçok metalle tepkimeye girerek onları aşındırır; bu nedenle metal kaplarda saklanmaz. Cam ise asitlerle tepkimeye girmediği için laboratuvarlarda asitler cam şişelerde saklanır. Üçüncü seçenek kabın fiziksel özelliğine odaklanır ama kimyasal tepkimeyi gözden kaçırır.")
+"Otel çamaşırhanesinde çalışan Gülten Hanım'ın iki işi vardır: havlulardaki yağ lekesini çıkarmak ve kazanın içinde biriken kireci temizlemek. Elinde biri asidik, öteki bazik iki temizleyici bulunuyor.\n\n**Gülten Hanım'ın işlere uygun seçimi ve gerekçesi hangisidir?**",
+["Yağ için bazik, kireç için asidik; bazlar yağı, asitler kireci çözer.",
+ "Yağ için asidik, kireç için bazik; asitler yağı, bazlar kireci çözer.",
+ "İki iş için de asidik; asitler hem yağı hem kireci çözer.",
+ "İki iş için de bazik; bazlar hem yağı hem kireci çözer."],
+[None,"Asit ve bazın etkilerini yer değiştirerek eşleştirir; yağı çözen bazlardır.",
+ "Asitlerin her lekeyi çözdüğünü sanır; asitler yağı çözmez.",
+ "Bazların her lekeyi çözdüğünü sanır; bazlar kirece (kalsiyum karbonat) etki etmez."],
+"Bazlar yağları çözer; bu yüzden sabun ve yağ çözücüler baziktir. Kireç, kalsiyum karbonattır ve asitlerle tepkimeye girerek çözülür; kireç sökücüler bu yüzden asidiktir. Yağ lekesi için bazik, kazan kireci için asidik temizleyici seçilir ve iki ürün birbirine karıştırılmaz.",kurgu="KG8")
 # 6
 GEM["P06"]=("""Single panel: a bathroom sink seen in side cut-away. The drain pipe below shows a thick clump of hair and grease; a gloved hand pours clear liquid from a plastic drain-cleaner bottle (corrosion hazard diamond icon, no letters) into the drain. In a small circular inset: the hair clump partly dissolved, with only thin strands left, and water flowing through the pipe. No text, no numbers, no arrows.""",[])
 q("neden_sonuc","görselli","kolay",
@@ -319,11 +325,11 @@ q("gorus_degerlendirme","bağlam","orta",
 CIZ["P09"]=cubuklar(["Limon\nsuyu","Sirke","Saf su","Sabunlu\nsu"],[1.8,1.2,0,0],"Kütle kaybı (g)",renk=["#fdd835","#ffe082","#bbdefb","#c8e6c9"],ylim=(0,2.2),gen=(4.6,2.8))
 q("deney_tasarimi","grafikli","orta",
 "Gülay, özdeş dört mermer parçasını eşit hacimde dört farklı sıvıya bırakıyor ve bir gün sonra her parçanın kütle kaybını ölçüyor.\n\n**Gülay'ın deneyinde saf su bulunan kabın kullanılmasının amacı nedir?**",
-["Asit içermeyen bir ortamla karşılaştırma yaparak kütle kaybının asitten kaynaklandığını göstermek","Mermerin kütlesini artırmak","Sabunlu suyun etkisini artırmak","Limon suyunu seyreltmek"],
-[None,"Saf su mermerin kütlesini artırmaz; grafikte saf sudaki kütle kaybı 0'dır.",
+["Asit bulunmayan bir ortamla karşılaştırma yapmak","Mermerin suda çözünerek aşındığını göstermek","Sabunlu suyun mermere etkisini artırmak","Limon suyunun mermere etkisini azaltmak"],
+[None,"Saf suyun mermeri aşındırdığını sanır; grafikte saf sudaki kütle kaybı 0'dır.",
  "Saf su ayrı bir kaptadır; sabunlu suyla karışmaz.",
  "Saf su ayrı bir kaptadır; limon suyunu seyreltmez."],
-"Grafikte limon suyu ve sirkedeki mermer parçaları kütle kaybetmiş, saf su ve sabunlu sudakiler kaybetmemiştir. Saf su kabı, asit içermeyen bir ortamda mermerin aşınmadığını göstererek bir karşılaştırma (kontrol) sağlar. Böylece kütle kaybının sıvının içindeki asitten kaynaklandığı sonucuna güvenle varılabilir.","P09")
+"Grafikte limon suyu ve sirkedeki mermer parçaları kütle kaybetmiş, saf su ve sabunlu sudakiler kaybetmemiştir. Saf su kabı, asit içermeyen bir ortamda mermerin aşınmadığını göstererek bir karşılaştırma (kontrol) sağlar. Böylece kütle kaybının sıvının içindeki asitten kaynaklandığı sonucuna güvenle varılabilir.","P09",kurgu='KG11',islev='Öğrenci mermerin dört sıvıdaki kütle kaybını yalnız görselden alır.')
 # 10
 GEM["P10"]=("""Two panels side by side. Panel 1 (left): a closed glass bottle with a glass stopper containing a clear liquid, standing on a lab shelf, perfectly intact after a long time (a thin layer of dust on the stopper shows time passed). Panel 2 (right): a small metal tin can that contained the same clear liquid, now with a corroded, pitted surface and a small hole near the bottom from which a few drops are leaking onto the shelf; rust-coloured stains around the hole. No text, no numbers, no arrows.""",["Cam şişe","Metal kutu"])
 q("deney_yorumlama","görselli","kolay",
@@ -350,11 +356,11 @@ q("deney_yorumlama","görselli","orta",
 # 13
 q("hata_bulma","bağlam","orta",
 "Rapor yazan Kadir, deney sonucunu şöyle yorumluyor: \"Sirkeye koyduğum bakır tel bir gün sonra hiç değişmedi. Demek ki sirke asidik değildir.\"\n\n**Kadir'in yorumundaki hata aşağıdakilerden hangisidir?**",
-["Bakır asitlerle tepkimeye girmeyen metallerdendir; bakırın değişmemesi sirkenin asidik olmadığını göstermez.","Sirke bazik olduğu için bakır değişmemiştir.","Bakır tel bir gün yerine bir saat bekletilmelidir.","Bakır, asitle tepkimeye girdiğinde rengi değişmez."],
+["Bakırın değişmemesi, sirkenin asitliğini sınamaz.","Sirke bazik olduğu için bakır değişmemiştir.","Bakır tel bir gün yerine bir saat bekletilmelidir.","Bakır, asitle tepkimeye girdiğinde rengi değişmez."],
 [None,"Sirke asetik asit içerir; bazik değildir.",
  "Süreyi kısaltmak sonucu değiştirmez; bakır sirkeyle tepkimeye girmez.",
  "Sorun rengin değişip değişmemesi değil, bakırın asitle tepkimeye girmemesidir."],
-"Bakır, seyreltik asitlerle tepkimeye girmeyen metallerdendir; sirkeye konduğunda değişmemesi beklenen bir sonuçtur. Bu nedenle bakırın değişmemesi sirkenin asidik olmadığını göstermez. Kadir sirkenin asitliğini sınamak için magnezyum ya da çinko gibi asitle tepkimeye giren bir metal ya da bir ayraç kullanmalıydı.")
+"Bakır, seyreltik asitlerle tepkimeye girmeyen metallerdendir; sirkeye konduğunda değişmemesi beklenen bir sonuçtur. Bu nedenle bakırın değişmemesi sirkenin asidik olmadığını göstermez. Kadir sirkenin asitliğini sınamak için magnezyum ya da çinko gibi asitle tepkimeye giren bir metal ya da bir ayraç kullanmalıydı.",kurgu='KG4')
 # 14
 CIZ["P14"]=cizgiler([0,1,2,3,4,5],[[0,18,32,42,48,50],[0,8,15,21,26,30],[0,0,0,0,0,0]],["Magnezyum","Çinko","Bakır"],"Süre (dakika)","Toplanan gaz (mL)",ylim=(0,55),gen=(5.2,3.0))
 q("veri_yorumlama","grafikli","zor",
@@ -363,7 +369,7 @@ q("veri_yorumlama","grafikli","zor",
 [None,"Her zaman aralığında çinkodan toplanan gaz magnezyumdan azdır.",
  "Bakır için toplanan gaz her zaman 0 mL'dir; tepkime hiç olmamıştır.",
  "5. dakikada magnezyumdan 50 mL, çinkodan 30 mL, bakırdan 0 mL gaz toplanmıştır."],
-"Grafikte aynı sürede en çok gaz magnezyum şeritten toplanmıştır; örneğin 1. dakikada magnezyumdan 18 mL, çinkodan 8 mL gaz çıkmıştır. Bakır için çizgi hep 0'dadır; bakır bu asitle tepkimeye girmemiştir. Üçüncü seçenek bakırın \"yavaş\" tepkime verdiğini sanır; oysa hiç gaz çıkmaması tepkimenin olmadığını gösterir.","P14")
+"Grafikte aynı sürede en çok gaz magnezyum şeritten toplanmıştır; örneğin 1. dakikada magnezyumdan 18 mL, çinkodan 8 mL gaz çıkmıştır. Bakır için çizgi hep 0'dadır; bakır bu asitle tepkimeye girmemiştir. C seçeneği bakırın \"yavaş\" tepkime verdiğini sanır; oysa hiç gaz çıkmaması tepkimenin olmadığını gösterir.","P14",kurgu='KG3',islev='Öğrenci metallerden çıkan gaz miktarlarını yalnız görselden alır.')
 # 15
 GEM["P15"]=("""Single panel: a car repair garage. Close-up of a mechanic's blue cotton work overalls hanging on a hook; on the trouser leg there are several small holes with brownish burnt edges, clearly eaten through the fabric. Below on the workbench, an old car battery with a corrosion hazard diamond icon (no letters) and a few drops of liquid on its top. No people visible except the overalls. No text, no numbers, no arrows.""",[])
 q("neden_sonuc","görselli","orta",
@@ -380,7 +386,7 @@ q("varsayim","bağlam","zor",
 [None,"Alüminyum, bazlarla tepkimeye giren metallerdendir.",
  "Bazik temizleyici koruyucu bir kaplama oluşturmaz; tersine metali aşındırır.",
  "Bazlar yağı çözer ama alüminyumla da tepkimeye girer; metal etkilenir."],
-"Bazlar metallerin çoğuyla tepkimeye girmez, ancak alüminyum ve çinko gibi bazı metallerle tepkimeye girerek onları aşındırır. Kuvvetli bazik bir temizleyici alüminyum kabın yüzeyini aşındırır ve tarihî esere zarar verir. Son seçenek bazların yağ çözme özelliğini doğru verir, ama alüminyumla olan tepkimeyi gözden kaçırır.")
+"Bazlar metallerin çoğuyla tepkimeye girmez, ancak alüminyum ve çinko gibi bazı metallerle tepkimeye girerek onları aşındırır. Kuvvetli bazik bir temizleyici alüminyum kabın yüzeyini aşındırır ve tarihî esere zarar verir. D seçeneği bazların yağ çözme özelliğini doğru verir, ama alüminyumla olan tepkimeyi gözden kaçırır.",kurgu='KG5')
 # 17
 CIZ["P17"]=kartlar([("1","Mermeri\naşındırır."),("2","Yağları\nçözer."),("3","Birçok metali\naşındırır."),("4","Saçı ve deriyi\nçözebilir."),("5","Yumurta kabuğunu\nçözer."),("6","Alüminyumla\ntepkimeye girer.")],sutun=3,gen=(5.4,2.5),h=.95,renk="#e8f5e9",kenar="#2e7d32")
 q("siniflandirma","görselli","orta",
@@ -410,12 +416,12 @@ q("hipotez_sinama","tablolu","zor",
 "1 ve 4. beherlerde asidik sirke, kalsiyum karbonat içeren yumurta kabuğu ve mermerle kabarcık oluşturmuştur; bu gözlemler hipotezi destekler. 3. beher, aynı yumurta kabuğunun asit olmayan bir ortamda (sabunlu su) değişmediğini gösterir ve karşılaştırma sağlar. 2. beherdeki bakır kalsiyum karbonat içermediği için hipotezle doğrudan ilgili değildir.","P19")
 # 20
 q("olumsuz_kok","uzun şıklı","kolay",
-"Bir fen kitabında asitlerin etkilerine örnekler verilmiştir.\n\n**Aşağıdakilerden hangisi asitlerin bir maddeye etkisine örnek <u>değildir</u>?**",
+"Buse, asitlerin maddelere etkisini anlatan bir poster için dört örnek yazıyor. Arkadaşı, örneklerden birinin bu postere uygun olmadığını söylüyor.\n\n**Buse'nin örneklerinden hangisi postere <u>uygun değildir</u>?**",
 ["Lavabo açıcının gider borusundaki saçları çözmesi","Limon suyu damlatılan mermerin köpürmesi","Tuz ruhunun demir üzerindeki pası çözmesi","Gazlı içeceklerin diş minesini aşındırması"],
 [None,"Limon suyu asidiktir; mermerle tepkimeye girer.",
  "Tuz ruhu hidroklorik asittir; pası çözer.",
  "Gazlı içecekler asidiktir; mineyi aşındırır."],
-"Limon suyunun mermeri köpürtmesi, tuz ruhunun pası çözmesi ve gazlı içeceklerin diş minesini aşındırması asitlerin etkileridir. Lavabo açıcının saçları çözmesi ise bazların etkisidir; lavabo açıcılar sodyum hidroksit gibi kuvvetli bazlar içerir. Güçlü bir temizlik etkisi olduğu için lavabo açıcının asit sanılması yaygın bir yanılgıdır.")
+"Limon suyunun mermeri köpürtmesi, tuz ruhunun pası çözmesi ve gazlı içeceklerin diş minesini aşındırması asitlerin etkileridir. Lavabo açıcının saçları çözmesi ise bazların etkisidir; lavabo açıcılar sodyum hidroksit gibi kuvvetli bazlar içerir. Güçlü bir temizlik etkisi olduğu için lavabo açıcının asit sanılması yaygın bir yanılgıdır.",kurgu='KG8')
 # 21
 CIZ["P21"]=beherler([dict(sivi="renksiz",cisim="parça",cisim_renk="#eceff1",kab=12,et="K\nMermer"),dict(sivi="renksiz",cisim="parça",cisim_renk="#eceff1",kab=0,et="L\nMermer"),dict(sivi="renksiz",cisim="yumurta",cisim_renk="#f5e6c8",kab=10,et="M\nYumurta")],gen=(5.4,3.0))
 q("deney_yorumlama","görselli","zor",
@@ -436,12 +442,12 @@ q("deney_yorumlama","görselli","zor",
 "Asitler magnezyum, çinko gibi metallerle tepkimeye girdiğinde hidrojen gazı açığa çıkar. Hidrojen yanıcı bir gazdır; tüpün ağzına yanan kıymık yaklaştırıldığında küçük bir patlama sesi duyulur. Karbon dioksit de asit tepkimelerinde çıkan bir gazdır, ama metallerle değil kalsiyum karbonatlı maddelerle oluşur ve alevi söndürür.","P22")
 # 23
 q("dy_dizisi","öncüllü","orta",
-"Asit ve bazların maddelere etkisiyle ilgili aşağıdaki ifadeler Necla tarafından doğru (D) ya da yanlış (Y) olarak değerlendiriliyor:\n\n• Asitler mermeri aşındırır.\n• Bazlar yumurta kabuğunu çözer.\n• Bazlar yağları çözer.\n• Asitler altını aşındırır.\n\n**Necla'nın ifadeleri doğru değerlendirdiği sıralama hangisidir?**",
-["D, Y, D, Y","D, D, D, Y","Y, Y, D, D","D, Y, Y, Y"],
-[None,"Yumurta kabuğunu bazlar değil asitler çözer.",
- "Asitler mermeri aşındırır; ilk ifade doğrudur. Altın ise asitlerden etkilenmez.",
- "Bazlar yağları çözer; üçüncü ifade doğrudur."],
-"Asitler mermerle tepkimeye girerek onu aşındırır (D). Yumurta kabuğunu çözen bazlar değil asitlerdir (Y). Bazlar yağları çözer (D). Altın asitlerle tepkimeye girmeyen bir metaldir (Y).")
+"Fen şenliğinde ziyaretçiler, dört deneyin sonucunu önceden tahmin edip karta doğru (D) ya da yanlış (Y) yazıyor:\n\n• Midye kabuğu asit çözeltisine konunca kabarcık çıkar.\n• Yağlı bez, bazik suda asitli sudakinden daha iyi temizlenir.\n• Alüminyum folyo yalnız asitte kabarcık çıkarır, kuvvetli bazda değişmez.\n• Seyreltik asitte bekleyen altın kolyenin kütlesi değişmez.\n\n**Bütün tahminleri doğru olan Necla'nın kartında hangi dizi yazmaktadır?**",
+["D, D, Y, D","D, D, D, D","Y, D, Y, D","D, Y, Y, D"],
+[None,"Bazların hiçbir metalle tepkimeye girmediğini sanır; kuvvetli bazlar alüminyumla tepkimeye girip gaz çıkarır.",
+ "Midye kabuğunun kalsiyum karbonat içerdiğini gözden kaçırır; kabuk asitle tepkimeye girip kabarcık çıkarır.",
+ "Yağı asitlerin çözdüğünü sanır; yağları çözen bazlardır."],
+"Midye kabuğu kalsiyum karbonat içerir; asitle tepkimeye girip gaz çıkarır (D). Bazlar yağları çözdüğü için yağlı bez bazik suda daha iyi temizlenir (D). Alüminyum hem asitlerle hem kuvvetli bazlarla tepkimeye girer; üçüncü tahmin yanlıştır (Y). Altın seyreltik asitlerden etkilenmez, kütlesi değişmez (D).",kurgu="KG5")
 # 24
 CIZ["P24"]=ciftcubuk(["Mermer","Demir\nçivi","Altın\nyüzük","Bakır\ntel"],[2.4,0.8,0,0],[0,0,0,0],"Sirkede","Sabunlu suda","Bir haftada kütle kaybı (g)",ylim=(0,3),gen=(5,2.9))
 q("veri_yorumlama","grafikli","orta",
@@ -462,21 +468,21 @@ q("gunluk_yasam","görselli","orta",
 "Çizimde sıvının sürüldüğü yerde pas çözülmüş ve gri metal ortaya çıkmıştır; pas sökücüler tuz ruhu gibi seyreltik asitler içerir. Asitler demirle de tepkimeye girdiği için sıvı uzun süre bırakılırsa menteşenin kendisi de aşınır; bu yüzden işlemden sonra yüzey yıkanmalıdır. Ustanın eldiven ve gözlük kullanması da asidin cilde ve göze zarar verebileceği içindir.","P25")
 # 26
 q("karsilastirma","bağlam","orta",
-"Bir öğretmen, asitlerin ve bazların maddelere etkilerini karşılaştıran bir soru soruyor.\n\n**Aşağıdakilerden hangisi hem asitlerin hem bazların gösterebildiği bir etkidir?**",
-["Bazı metallerle tepkimeye girerek gaz çıkarmak","Mermeri aşındırmak","Yağları çözmek","Yumurta kabuğunu çözmek"],
+"Fen dersinde Ozan, asitlerin ve bazların maddelere etkilerini iki sütunlu bir tabloya yazıyor. Etkilerden birini iki sütuna da yazması gerektiğini fark ediyor.\n\n**Ozan'ın iki sütuna da yazması gereken etki hangisidir?**",
+["Alüminyumu aşındırmak","Mermeri aşındırmak","Yağları çözmek","Yumurta kabuğunu çözmek"],
 [None,"Mermeri aşındırmak yalnız asitlerin etkisidir.",
  "Yağları çözmek bazların etkisidir.",
  "Yumurta kabuğunu çözmek asitlerin etkisidir."],
-"Asitler magnezyum, çinko, demir, alüminyum gibi birçok metalle tepkimeye girerek hidrojen gazı çıkarır. Bazlar da alüminyum ve çinko gibi bazı metallerle tepkimeye girerek gaz çıkarır. Mermeri ve yumurta kabuğunu aşındırmak asitlere, yağları çözmek bazlara özgü etkilerdir.")
+"Asitler magnezyum, çinko, demir, alüminyum gibi birçok metalle tepkimeye girerek hidrojen gazı çıkarır. Bazlar da alüminyum ve çinko gibi bazı metallerle tepkimeye girerek gaz çıkarır. Mermeri ve yumurta kabuğunu aşındırmak asitlere, yağları çözmek bazlara özgü etkilerdir.",kurgu='KG2')
 # 27
 CIZ["P27"]=tablo(["Deneme","Asit çözeltisi (mL)","Metal","Metal şeridin boyu (cm)","Gaz çıkışı"],[["1","50","çinko","3","yavaş"],["2","50","magnezyum","3","hızlı"],["3","100","magnezyum","6","çok hızlı"],["4","50","bakır","3","yok"]],gen=(6,2.0))
 q("hata_bulma","tablolu","zor",
 "Ercan, \"Metalin türü, asitle tepkimenin hızını etkiler.\" sorusunu araştırıyor ve dört denemenin sonucunu tabloya yazıyor. Raporunda 3. denemeyi de kullanarak \"Magnezyum en hızlı tepkime veren metaldir.\" sonucuna varıyor.\n\n**Ercan'ın 3. denemeyi karşılaştırmaya katmasının hatası nedir?**",
-["3. denemede asit miktarı ve şerit boyu da değiştiği için sonuç yalnız metalin türüne bağlanamaz.","3. denemede bakır kullanılmalıydı.","3. denemede gaz çıkışı ölçülmemiştir.","3. denemede asit yerine baz kullanılmıştır."],
+["3. denemede asit miktarı ve şeridin boyu da değişmiştir.","3. denemede bakır kullanılmalıydı.","3. denemede gaz çıkışı ölçülmemiştir.","3. denemede asit yerine baz kullanılmıştır."],
 [None,"Bakır 4. denemede zaten kullanılmıştır; 3. denemenin sorunu metal türü değildir.",
  "Tabloda 3. denemenin gaz çıkışı \"çok hızlı\" olarak kaydedilmiştir.",
  "Tablo başlığında bütün denemelerde asit çözeltisi kullanıldığı görülmektedir."],
-"Metal türünün etkisini görmek için asit miktarı ve şerit boyu sabit tutulmalı, yalnız metal değiştirilmelidir. 1, 2 ve 4. denemelerde asit 50 mL, şerit 3 cm'dir; 3. denemede ise asit 100 mL, şerit 6 cm'dir. 3. denemedeki \"çok hızlı\" gaz çıkışı metal türünden değil, artan miktarlardan da kaynaklanabilir; doğru karşılaştırma 1, 2 ve 4. denemelerle yapılmalıdır.","P27")
+"Metal türünün etkisini görmek için asit miktarı ve şerit boyu sabit tutulmalı, yalnız metal değiştirilmelidir. 1, 2 ve 4. denemelerde asit 50 mL, şerit 3 cm'dir; 3. denemede ise asit 100 mL, şerit 6 cm'dir. 3. denemedeki \"çok hızlı\" gaz çıkışı metal türünden değil, artan miktarlardan da kaynaklanabilir; doğru karşılaştırma 1, 2 ve 4. denemelerle yapılmalıdır.","P27",kurgu='KG11',islev='Öğrenci denemelerdeki asit miktarı ve şerit boyunu yalnız görselden alır.')
 # 28
 GEM["P28"]=("""Single panel: a home kitchen sink. A person (adult, apron) is pouring white vinegar from a bottle onto a stainless steel tap that has white chalky limescale deposits around its base; where the vinegar touches the white deposits, small foaming bubbles appear. A folded cloth lies beside the tap. No text, no numbers, no arrows.""",[])
 q("gunluk_yasam","görselli","kolay",
@@ -495,14 +501,17 @@ q("varsayim","uzun şıklı","zor",
  "Asit bir ayraç değildir; önlüğü maviye boyamaz, folyoya da madde eklemez."],
 "Kuvvetli asitler kumaşı aşındırarak delikler açar ve alüminyum gibi metallerle tepkimeye girerek onları aşındırır. Önlem alınmasaydı önlükte delikler oluşur, folyo da aşınırdı. Bu nedenle asit sıçradığında bölge hemen bol suyla yıkanır ve öğretmene haber verilir.")
 # 30
-CIZ["P30"]=cizgiler([0,1,2,3,4,5],[[10,9.2,8.5,7.9,7.4,7.0],[10,10,10,10,10,10]],["Sirkedeki parça","Saf sudaki parça"],"Süre (gün)","Mermerin kütlesi (g)",ylim=(6,11),gen=(5.2,3),xt=[0,1,2,3,4,5])
+CIZ["P71"]=cizgiler([0,1,2,3,4,5,6],[[10,9.3,8.7,8.2,8.2,8.2,8.2]],[""],"Süre (gün)","Mermer parçasının kütlesi (g)",ylim=(7.5,10.5),gen=(5.2,3),xt=[0,1,2,3,4,5,6])
 q("karsilastirma","grafikli","zor",
-"Restorasyon uzmanı Kemal Bey, özdeş iki mermer parçasından birini sirkede, diğerini saf suda bekletiyor ve kütlelerini her gün ölçüyor (temsilî veriler).\n\n**Kemal Bey'in grafiğine göre aşağıdakilerden hangisi doğrudur?**",
-["Sirkedeki mermer beş günde 3 g kütle kaybetmiş, saf sudaki değişmemiştir.","Saf sudaki mermer sirkedekinden daha çok aşınmıştır.","Sirkedeki mermerin kütlesi her gün eşit miktarda azalmıştır.","İki mermer parçası da kütle kaybetmiştir."],
-[None,"Saf sudaki mermerin kütlesi hep 10 g'dır; hiç aşınmamıştır.",
- "Günlük azalmalar 0,8; 0,7; 0,6; 0,5; 0,4 g'dır; eşit değildir.",
- "Saf sudaki parçanın kütlesi değişmemiştir."],
-"Grafikte sirkedeki mermerin kütlesi 10 g'dan 7 g'a inmiştir; beş günde 3 g kütle kaybetmiştir. Saf sudaki mermerin kütlesi ise sürekli 10 g'dır. Bu karşılaştırma aşınmanın sirkedeki asitten kaynaklandığını gösterir; ayrıca günlük kütle kaybı giderek azalmıştır, bu yüzden üçüncü seçenek yanlıştır.","P30")
+"Heykeltıraş Kemal Bey, sirke dolu bir kaba bıraktığı mermer parçasını her gün çıkarıp kurutuyor, tartıyor ve kaba geri koyuyor (temsilî veriler). Çırağı bir gün kapta bir değişiklik yapıyor ama bunu ustasına söylemiyor.\n\n**Çırağın yaptığı değişiklik aşağıdakilerden hangisi olabilir?**",
+["3. günde sirkeyi boşaltıp kaba saf su koymuştur.",
+ "3. günde kaptaki sirkeye daha asidik bir sıvı eklemiştir.",
+ "1. günde sirkeyi boşaltıp kaba saf su koymuştur.",
+ "3. günde mermer parçasını küçük parçalara ayırmıştır."],
+[None,"Asitliğin artmasının aşınmayı durdurduğunu sanır; daha asidik sıvıda kütle daha hızlı azalırdı.",
+ "Çizginin yatay olduğu günü yanlış okur; 1. ile 3. gün arasında kütle azalmayı sürdürmüştür.",
+ "Parçalamanın tepkimeyi durdurduğunu sanır; asitle temas eden yüzey büyüdüğü için kütle daha hızlı azalırdı."],
+"Grafikte kütle ilk üç gün 10 g'dan 8,2 g'a inmiştir; sirkedeki asit mermeri aşındırmıştır. 3. günden sonra kütle 8,2 g'da kalmıştır, yani aşınma durmuştur. Aşınmanın durması için asidin ortamdan kalkması gerekir; sirkenin yerine saf su konması bunu açıklar.","P71",kurgu="KG6",islev="Öğrenci kütlenin hangi günden sonra değişmediğini yalnız görselden alır.")
 # 31
 q("neden_sonuc","bağlam","orta",
 "Lavabo açıcı kullanan bir kişi eldiven takmadığı için ellerinde bir kayganlık hissediyor ve kısa süre sonra cildi kızarıyor.\n\n**Bu durumun nedeni aşağıdakilerden hangisidir?**",
@@ -512,12 +521,21 @@ q("neden_sonuc","bağlam","orta",
  "Kızarıklık sıcaklıktan değil, bazın cilde etkisinden kaynaklanır."],
 "Lavabo açıcılar sodyum hidroksit gibi kuvvetli bazlar içerir. Bazlar yağları ve protein yapılı maddeleri çözdüğü için cildin yüzeyini de çözmeye başlar; bu sırada kayganlık hissedilir ve cilt tahriş olarak kızarır. Bu nedenle bazik temizlik ürünleri eldivenle kullanılmalıdır.")
 # 32
-CIZ["P32"]=agac(["Asitler bakırla tepkimeye girerek hidrojen gazı çıkarır.","Bazlar yağları çözer.","Asitler mermerle tepkimeye girer."])
-q("tanilayici_agac","görselli","orta",
-"Fen kulübü panosundaki tanılayıcı dallanmış ağaçta Melike, ifadeleri I'den başlayarak doğru (D) ya da yanlış (Y) diye değerlendiriyor ve doğru çıkışa ulaşıyor.\n\n**Melike hangi çıkışa ulaşmıştır?**",
-["1","3","5","6"],
-["1. çıkış D-D-D yoludur; I yanlış bir ifadedir.","3. çıkış D-Y-D yoludur; I ve II ters değerlendirilmiştir.",None,"6. çıkış Y-D-Y yoludur; III doğru bir ifadedir."],
-"I yanlıştır: bakır seyreltik asitlerle tepkimeye girmez. II doğrudur: bazlar yağları çözer. III doğrudur: mermer asitlerle tepkimeye girerek aşınır. Y-D-D yolu 5. çıkışa götürür.","P32",sira=True,dogru="5")
+CIZ["P32"]=agac(["Seyreltik asitler bakırla tepkimeye girip hidrojen gazı çıkarır.",
+ "Bazlar yağları çözer.",
+ "....................  ?  ...................."])
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="orta",g="P32",kurgu="KG9",
+ k="Metal işleri atölyesindeki güvenlik köşesine asılan ağaçta III. ifadenin yazılı olduğu etiket düşmüş. Ustabaşı, hiç yanılmayan çırağın 6. çıkışa ulaştığını hatırlıyor.\n\n**Düşen etikette hangi ifade yazıyor olabilir?**",
+ s=["Seyreltik asitler altınla tepkimeye girer.",
+ "Kuvvetli bazlar cilde zarar verir.",
+ "Asitler mermeri aşındırır.",
+ "Çinko, asitlerle tepkimeye girince gaz çıkar."],
+ cel=[None,
+ "Kuvvetli bazlar cildi tahriş eder; ifade doğru olduğundan hatasız yol 5. çıkışa giderdi.",
+ "Mermer asitle tepkimeye girip aşınır; doğru olan bu ifadede D dalı izlenir ve 6. çıkışa varılmaz.",
+ "Çinko ile asidin tepkimesinde hidrojen gazı çıkar; ifade doğru olduğu için yol 5. çıkışta biterdi."],
+ coz="6. çıkışın yolu Y, D, Y'dir. Bakır seyreltik asitlerle tepkimeye girmez (I: Y), bazlar yağları çözer (II: D). III. ifadede Y denmesi için ifadenin yanlış olması gerekir. Altın da seyreltik asitlerle tepkimeye girmeyen bir metaldir; yanlış olan ifade budur.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 33
 GEM["P33"]=("""Single panel: a seaside scene. A girl holds a large white seashell in her palm; next to her on a rock there is a small glass of clear vinegar into which a broken piece of the same kind of shell has been dropped; small gas bubbles rise from the shell piece. A boy with a notebook kneels beside her. No text, no numbers, no arrows.""",[])
 q("hipotez_sinama","görselli","kolay",
@@ -526,7 +544,7 @@ q("hipotez_sinama","görselli","kolay",
 [None,"Sirke asidiktir; gözlem bazlarla ilgili bilgi vermez.",
  "Kabarcık oluşumu çözünme değil, gaz çıkaran bir tepkimedir; ayrıca deneyde saf su kullanılmamıştır.",
  "Kabarcıkların çıkması bir tepkime olduğunu gösterir."],
-"Çizimde sirkeye atılan kabuk parçasından gaz kabarcıkları çıkmaktadır. Sirke asidik olduğuna göre bu gözlem deniz kabuklarının asitlerle tepkimeye girdiği hipotezini destekler; kalsiyum karbonat içeren maddeler asitle karbon dioksit çıkarır. Gözlem bazlar hakkında bilgi vermez; ikinci seçenekteki hipotezi sınamak için bazik bir sıvı da denenmelidir.","P33")
+"Çizimde sirkeye atılan kabuk parçasından gaz kabarcıkları çıkmaktadır. Sirke asidik olduğuna göre bu gözlem deniz kabuklarının asitlerle tepkimeye girdiği hipotezini destekler; kalsiyum karbonat içeren maddeler asitle karbon dioksit çıkarır. Gözlem bazlar hakkında bilgi vermez; B seçeneğindeki hipotezi sınamak için bazik bir sıvı da denenmelidir.","P33",kurgu='KG18',islev='Öğrenci kabuk parçasındaki kabarcıkları yalnız görselden alır.')
 # 34
 q("karar_tasarim","bağlam","orta",
 "Tarihî bir caminin mermer avlusunu temizleyecek ekip, iki temizleyiciden birini seçecek: X (asidik kireç sökücü) ve Y (nötr temizleyici).\n\n**Ekibin seçmesi gereken temizleyici ve gerekçesi hangi seçenekte doğru verilmiştir?**",
@@ -534,16 +552,19 @@ q("karar_tasarim","bağlam","orta",
 [None,"Asit mermeri parlatmaz; aşındırır.",
  "Asitler mermerle tepkimeye girer; gerekçe yanlıştır.",
  "Seçim doğru ama gerekçe yanlıştır; nötr temizleyici mermerle tepkimeye girmediği için güvenlidir."],
-"Mermer kalsiyum karbonat içerir ve asitlerle tepkimeye girerek aşınır; asidik kireç sökücü tarihî mermere kalıcı zarar verir. Nötr temizleyici mermerle tepkimeye girmediği için güvenle kullanılabilir. Son seçenek doğru temizleyiciyi seçer, ama onun mermerle tepkimeye girdiğini söyleyerek gerekçeyi yanlış kurar.")
+"Mermer kalsiyum karbonat içerir ve asitlerle tepkimeye girerek aşınır; asidik kireç sökücü tarihî mermere kalıcı zarar verir. Nötr temizleyici mermerle tepkimeye girmediği için güvenle kullanılabilir. D seçeneği doğru temizleyiciyi seçer, ama onun mermerle tepkimeye girdiğini söyleyerek gerekçeyi yanlış kurar.",kurgu='KG8')
 # 35
-CIZ["P35"]=sema(["Gaz\nkabarcıkları\nçıkar","Şerit\nincelir","Şerit\ntamamen\nkaybolur","Sıvı\nberrak\nkalır"],gen=(6,1.45),w=1.75,h=1.0,renk="#e1f5fe",kenar="#0277bd")
+CIZ["P72"]=sema(["Yağmur suyu\nhavadaki gazla\nhafif asidik\nolur","Su, kireç\ntaşının\nçatlaklarına\nsızar","?","Çatlaklar\nyüzyıllar içinde\ngenişler, mağara\noluşur"],gen=(6,1.6),w=1.9,h=1.25,renk="#e1f5fe",kenar="#0277bd")
 q("surec_siralama","görselli","kolay",
-"Fen dersinde Recep, asit çözeltisine bıraktığı küçük bir magnezyum şeridin başına gelenleri sırasıyla akış şemasına yazıyor.\n\n**Recep'in şemasında anlatılan olay için aşağıdakilerden hangisi doğrudur?**",
-["Magnezyum asitle tepkimeye girerek aşınmış ve sonunda tükenmiştir.","Magnezyum asitte yalnızca eriyerek sıvı hâle geçmiştir.","Asit magnezyumla tepkimeye girmemiş, şerit dibe çökmüştür.","Magnezyum bazla tepkimeye girerek tükenmiştir."],
-[None,"Gaz çıkışı bir kimyasal tepkimeyi gösterir; erime fiziksel bir değişimdir.",
- "Şemada şeridin incelip kaybolduğu yazılıdır; tepkime gerçekleşmiştir.",
- "Çözelti asittir; magnezyum bazla tepkimeye girmez."],
-"Şemada önce gaz kabarcıkları çıkmış, şerit incelmiş ve sonunda tamamen kaybolmuştur. Asitler magnezyumla tepkimeye girer; tepkime sırasında hidrojen gazı çıkar ve metal aşınarak tükenir. İkinci seçenek şeridin kaybolmasını erime sanır; oysa gaz çıkışı bunun bir kimyasal tepkime olduğunu gösterir.","P35")
+"Mağara gezisine katılan Recep, kireç taşı bölgelerinde mağaraların nasıl oluştuğunu anlatan panoyu fotoğraflıyor. Panodaki kutulardan birinin yazısı silinmiştir.\n\n**Recep'in panosundaki soru işaretli kutuya hangisi yazılmalıdır?**",
+["Asidik su kireç taşıyla tepkimeye girip onu aşındırır.",
+ "Bazik su kireç taşının içindeki yağları çözüp taşır.",
+ "Kireç taşı suyu emerek şişer ve büyür.",
+ "Kireç taşı suyun içinde ısınarak erir."],
+[None,"Bazların yağ çözme etkisini kireç taşına uygular; önceki kutuda su asidiktir ve taşta yağ yoktur.",
+ "Taşın büyüdüğünü sanır; son kutuda çatlaklar genişlemiştir, yani taş madde kaybetmiştir.",
+ "Tepkimeyi erime sayar; kireç taşı yağmur suyunun sıcaklığında erimez."],
+"İlk kutuda yağmur suyu hafif asidik olmuştur, ikinci kutuda bu su çatlaklara sızmıştır. Kireç taşı kalsiyum karbonattır ve asitlerle tepkimeye girerek aşınır. Aşınma yüzyıllarca sürünce çatlaklar genişler; son kutudaki mağara böyle oluşur.","P72",kurgu="KG17",islev="Öğrenci olayın öteki basamaklarını yalnız görselden alır.")
 # 36
 GEM["P36"]=("""Two panels side by side. Panel 1 (left): an aluminium cooking pot on a kitchen counter next to a bottle of strong drain cleaner (corrosion hazard diamond icon, no letters); a person is about to pour the drain cleaner into the pot. Panel 2 (right): the same kind of aluminium pot with its inner surface dull, pitted and covered with small bubbles where the strong basic liquid touches it. No text, no numbers, no arrows.""",["1","2"])
 q("gunluk_yasam","görselli","zor",
@@ -569,12 +590,15 @@ q("karsilastirma","görselli","zor",
 "1. beherde asit magnezyumla tepkimeye girmiş ve hidrojen gazı çıkmıştır. 2. beherde asit, kalsiyum karbonat içeren mermerle tepkimeye girmiş ve karbon dioksit gazı çıkmıştır. 3. beherde baz alüminyumla tepkimeye girmiş ve yine hidrojen gazı çıkmıştır; metallerle olan tepkimelerde çıkan gaz hidrojendir.","P38")
 # 39
 q("deney_tasarimi","uzun şıklı","zor",
-"Selahattin, \"Asitler bazı metallerle tepkimeye girerken bazılarıyla girmez.\" hipotezini sınamak istiyor.\n\n**Selahattin'in hipotezini sınamak için yapacağı en uygun deney hangisidir?**",
-["Aynı miktarda asit çözeltisi bulunan tüplere özdeş büyüklükte farklı metal şeritler koyup gaz çıkışını karşılaştırmak","Farklı miktarlarda asit çözeltisi bulunan tüplere aynı metal şeritten koyup gaz çıkışını karşılaştırmak","Aynı metal şeridi önce asit, sonra baz çözeltisine koyup gaz çıkışını karşılaştırmak","Farklı metal şeritleri saf suya koyup gaz çıkışını karşılaştırmak"],
-[None,"Bu deneyde metal türü değil asit miktarı değişir; hipotezin konusu sınanmaz.",
- "Bu deney asit ile bazın etkisini karşılaştırır; farklı metalleri karşılaştırmaz.",
- "Saf su asit değildir; asitlerin metallere etkisi sınanamaz."],
-"Hipotez farklı metallerin asitle tepkimeye girip girmediğini konu alır; bu nedenle değiştirilen değişken metalin türü olmalıdır. Asit çözeltisinin miktarı ve şeritlerin büyüklüğü her tüpte aynı tutulur; gaz çıkışı gözlenen değişkendir. İkinci seçenek metal türünü değil asit miktarını değiştirdiği için hipotezi sınamaz.")
+"Selahattin, \"Suyun bazlığı arttıkça yağ lekesi daha iyi temizlenir.\" hipotezini sınamak istiyor. Elinde yağ sürülmüş bezler ve pH değerleri 8, 10 ve 12 olan sular var.\n\n**Selahattin'in hipotezini sınayan deney aşağıdakilerden hangisidir?**",
+["Eşit lekeli üç bezi pH 8, 10 ve 12 olan suların eşit miktarlarında aynı süre bekletmek",
+ "Eşit lekeli üç bezi pH 10 olan suyun farklı miktarlarında aynı süre bekletmek",
+ "Eşit lekeli üç bezi pH 8 suda 1, pH 10 suda 2, pH 12 suda 3 saat bekletmek",
+ "Az, orta ve çok lekeli üç bezi sırayla pH 8, 10 ve 12 olan sularda aynı süre bekletmek"],
+[None,"pH değerini sabit tutar; değişen suyun miktarıdır, bazlığın etkisi görülmez.",
+ "pH ile süreyi birlikte değiştirir; temizlenme farkı süreden de kaynaklanabilir.",
+ "pH ile leke miktarını birlikte değiştirir; fark lekenin büyüklüğünden de kaynaklanabilir."],
+"Hipotezde değiştirilen değişken suyun bazlığı, yani pH değeridir. Lekenin büyüklüğü, su miktarı ve süre aynı tutulmalıdır. Yalnız pH değerinin 8, 10 ve 12 olarak değiştirildiği deneyde temizlenme farkı bazlığa bağlanabilir.",kurgu="KG11")
 # 40
 CIZ["P40"]=cubuklar(["Su","Sabunlu\nsu","Karbonatlı\nsu","Sirke"],[10,85,70,12],"Temizlenen yağ (%)",renk=["#bbdefb","#c8e6c9","#dcedc8","#ffe082"],ylim=(0,100),gen=(4.8,2.8))
 q("veri_yorumlama","grafikli","kolay",
@@ -602,14 +626,14 @@ q("model_benzetme","bağlam","orta",
  "Mermer suda belirgin biçimde değişmez, asitte ise aşınır."],
 "Şekerin çayda erimesi yeni madde oluşmayan bir çözünmedir. Köpüren tablet ise gaz çıkararak yeni maddeler oluşturur; asidin mermerle tepkimesinde de karbon dioksit gazı çıkar. Öğretmen bu karşılaştırmayla asidin mermere etkisinin kimyasal bir değişim olduğunu vurgular.")
 # 43
-CIZ["P43"]=renk_tablo(["Madde","Sirkeye konunca","Lavabo açıcıya konunca"],[["Yumurta kabuğu","gaz çıkışı","değişim yok"],["Tavuk yağı","değişim yok","çözülür"],["Çinko","gaz çıkışı","gaz çıkışı"],["Altın","değişim yok","değişim yok"]],ilk_gen=1.9,gen_h=2.1)
+CIZ["P73"]=tablo(["Kumaş","Kuvvetli asitte","Kuvvetli bazda"],[["Pamuklu","lifleri dağılır","değişmez"],["Yünlü","değişmez","lifleri çözülür"]],gen=(5.0,1.3))
 q("siniflandirma","tablolu","zor",
-"Bir öğretmen dört maddenin sirkeye ve lavabo açıcıya konunca gösterdiği değişimleri tabloyla veriyor.\n\n**Öğretmenin tablosuna göre aşağıdakilerden hangisi doğrudur?**",
-["Hem asitten hem bazdan etkilenen tek madde çinkodur.","Yumurta kabuğu hem asitten hem bazdan etkilenir.","Tavuk yağı asitten etkilenir, bazdan etkilenmez.","Altın yalnız bazdan etkilenir."],
-[None,"Yumurta kabuğu lavabo açıcıda değişmemiştir.",
- "Tavuk yağı sirkede değişmemiş, lavabo açıcıda çözülmüştür.",
- "Altın iki sıvıda da değişmemiştir."],
-"Tabloda yumurta kabuğu yalnız sirkede (asit), tavuk yağı yalnız lavabo açıcıda (baz) değişmiştir. Çinko iki sıvıda da gaz çıkışı göstermiştir; hem asitten hem bazdan etkilenen tek madde odur. Altın ise iki sıvıda da değişmemiştir.","P43")
+"Bir iş güvenliği firması iki çalışana önlük hazırlıyor. Cemre akülere asit dolduruyor, Tufan ise fabrikanın yağlı kazanlarını kuvvetli bazik temizleyiciyle yıkıyor. Firma, iki kumaşı kısa süre asit ve baz çözeltisinde bekletip deniyor.\n\n**Deneme sonuçlarına göre çalışanlara hangi önlükler verilmelidir?**",
+["Cemre'ye yünlü, Tufan'a pamuklu","Cemre'ye pamuklu, Tufan'a yünlü","İkisine de pamuklu","İkisine de yünlü"],
+[None,"Yağlı işi asitle, akü işini bazla eşleştirir; akü sıvısı asittir, asit pamuklu kumaşı dağıtır.",
+ "Yalnız baz sütununa bakar; Cemre'nin çalıştığı asit pamuklu kumaşın liflerini dağıtır.",
+ "Yalnız asit sütununa bakar; Tufan'ın çalıştığı baz yünlü kumaşın liflerini çözer."],
+"Cemre asitle çalışır; asitte değişmeyen kumaş yünlüdür. Tufan bazla çalışır; bazda değişmeyen kumaş pamukludur. Asit ve bazların maddelere etkisi maddenin cinsine göre değiştiği için iki çalışana aynı kumaş uygun değildir.","P73",kurgu="KG15",islev="Öğrenci kumaşların asit ve bazdaki değişimini yalnız görselden alır.")
 # 44
 GEM["P44"]=("""Two panels side by side. Panel 1 (left): a close-up of a single human tooth model, the enamel surface smooth and glossy, next to a glass of water. Panel 2 (right): the same tooth model after being kept in a glass of fizzy cola for a long time, the enamel surface dull, rough and slightly pitted; the glass of dark cola with bubbles stands next to it. No text, no numbers, no arrows.""",["Su","Kola"])
 q("gunluk_yasam","görselli","kolay",
@@ -628,31 +652,31 @@ q("olumsuz_kok","bağlam","zor",
  "Asitler kumaşı aşındırdığı için bu kural asitlerin etkisiyle açıklanır."],
 "Asitlerin metal kaplarda saklanmaması, metallerle tepkimeye girmelerinden; eldiven takılması, bazların cilde etkisinden; kumaşın yıkanması, asitlerin kumaşı aşındırmasından kaynaklanır. Laboratuvarda koşmamak ise genel bir güvenlik kuralıdır; kaza ve yaralanmaları önler, ama asit ve bazların maddelere etkisiyle doğrudan ilgili değildir.")
 # 46
-CIZ["P46"]=tablo(["Tüp","Sıvı","Kireç taşı","Süre","Gaz kabarcığı"],[["1","sirke (10 mL)","toz","1 dk","çok"],["2","sirke (10 mL)","tek parça","1 dk","az"],["3","saf su (10 mL)","toz","1 dk","yok"],["4","saf su (10 mL)","tek parça","1 dk","yok"]],gen=(5.6,2.0))
+CIZ["P74"]=tablo(["Atık","Asit çözeltisinde","Kuvvetli baz çözeltisinde"],[["1","kabarcık çıkar","değişmez"],["2","kabarcık çıkar","kabarcık çıkar"],["3","değişmez","çözülür"]],gen=(5.4,1.6))
 q("deney_yorumlama","tablolu","zor",
-"Tülay, eşit kütlede kireç taşını bir kez toz hâlinde, bir kez tek parça hâlinde sirke ve saf suya koyuyor ve gözlemlerini tabloya yazıyor.\n\n**Tülay'ın tablosundan çıkarılabilecek sonuç aşağıdakilerden hangisidir?**",
-["Asitle tepkime, kireç taşı toz hâlindeyken daha hızlı gerçekleşir; saf su kireç taşıyla tepkimeye girmez.","Kireç taşı saf suyla tepkimeye girer ama sirkeyle girmez.","Kireç taşının toz ya da parça olması tepkimeyi etkilemez.","Saf su toz kireç taşıyla daha hızlı tepkimeye girer."],
-[None,"Tablo tersini gösterir; saf suda hiç kabarcık oluşmamıştır.",
- "1 ve 2. tüplerde kabarcık miktarları farklıdır; toz hâli tepkimeyi hızlandırmıştır.",
- "Saf su iki durumda da kabarcık oluşturmamıştır; tepkime yoktur."],
-"1 ve 2. tüplerde sirke kireç taşıyla tepkimeye girmiş; toz hâlindeki kireç taşı aynı sürede daha çok kabarcık çıkarmıştır. 3 ve 4. tüplerde saf suyla hiç kabarcık oluşmamıştır. Asit, kireç taşıyla tepkimeye girer; toz hâlinde asidin değdiği yüzey daha büyük olduğu için tepkime daha hızlıdır.","P46")
+"Geri dönüşüm tesisinde üç küçük atığın katılaşmış yağ, mermer ve alüminyum olduğu biliniyor ama hangisinin hangisi olduğu ayırt edilemiyor. Teknisyen Tülay Hanım atıklardan aldığı örnekleri iki çözeltide deniyor.\n\n**Tülay Hanım'ın deneme sonuçlarına göre atıklar hangi seçenekte doğru tanınmıştır?**",
+["1: mermer, 2: alüminyum, 3: yağ","1: alüminyum, 2: mermer, 3: yağ","1: mermer, 2: yağ, 3: alüminyum","1: yağ, 2: alüminyum, 3: mermer"],
+[None,"Metallerin yalnız asitle tepkimeye girdiğini sanır; alüminyum kuvvetli bazla da tepkimeye girer.",
+ "Bazda çözülen maddeyi metal sanır; bazda çözülen yağdır, alüminyum ise asitte de kabarcık çıkarır.",
+ "Yağı asitlerin çözdüğünü sanır; yağ asitte değişmez, mermer ise asitte kabarcık çıkarır."],
+"Mermer kalsiyum karbonattır; asitte kabarcık çıkarır, bazda değişmez: 1. atık. Alüminyum hem asitle hem kuvvetli bazla tepkimeye girip gaz çıkarır: 2. atık. Yağ asitte değişmez, bazda çözülür: 3. atık.","P74",kurgu="KG6",islev="Öğrenci atıkların iki çözeltide verdiği sonuçları yalnız görselden alır.")
 # 47
 GEM["P47"]=("""Single panel: a school laboratory. A student has accidentally spilled a few drops of a clear liquid on the back of her hand; she is holding the hand under a running cold-water tap at the lab sink, while the teacher, wearing goggles, stands next to her pointing at the tap. On the bench behind, an open bottle with a corrosion hazard diamond icon (no letters). No text, no numbers.""",[])
 q("karar_tasarim","görselli","orta",
 "Deney sırasında Zerrin'in eline birkaç damla kuvvetli asit çözeltisi sıçrıyor.\n\n**Öğretmenin Zerrin'e yaptırdığı ilk müdahalenin gerekçesi aşağıdakilerden hangisidir?**",
-["Bol suyla asidi seyreltip uzaklaştırarak cilde etkisini azaltmak","Asidi kuvvetli bir bazla nötrleştirmek","Asidin cilde işlemesini hızlandırmak","Suyla asidin rengini değiştirmek"],
+["Asidi seyreltip ciltten uzaklaştırmak","Asidi kuvvetli bir bazla nötrleştirmek","Asidin cilde işlemesini hızlandırmak","Suyla asidin rengini değiştirmek"],
 [None,"Cilde kuvvetli baz dökmek de yanığa neden olur; ilk müdahale bol suyla yıkamaktır.",
  "Su asidin etkisini hızlandırmaz, seyrelterek azaltır.",
  "Asit renksizdir; yıkamanın amacı renk değil, asidi uzaklaştırmaktır."],
-"Çizimde öğretmen Zerrin'in elini akan suyun altında tutmasını sağlamaktadır. Asitler cildi aşındırdığı için asit en kısa sürede uzaklaştırılmalıdır; bol su hem asidi seyreltir hem de ciltten temizler. Kuvvetli bir bazla nötrleştirmeye çalışmak cilde ikinci bir zarar verebileceği için doğru bir ilk müdahale değildir.","P47")
+"Çizimde öğretmen Zerrin'in elini akan suyun altında tutmasını sağlamaktadır. Asitler cildi aşındırdığı için asit en kısa sürede uzaklaştırılmalıdır; bol su hem asidi seyreltir hem de ciltten temizler. Kuvvetli bir bazla nötrleştirmeye çalışmak cilde ikinci bir zarar verebileceği için doğru bir ilk müdahale değildir.","P47",kurgu='KG17',islev='Öğrenci öğretmenin yaptırdığı müdahaleyi yalnız görselden alır.')
 # 48
-q("surec_siralama","öncüllü","kolay",
-"Bir öğrenci, asitlerin metallere etkisini gözlemlemek için yaptığı deneyin basamaklarını yazıyor:\n\n1. Gözlük ve eldiven takmak\n2. Tüplere eşit miktarda seyreltik asit koymak\n3. Tüplere özdeş büyüklükte magnezyum, çinko ve bakır şeritler bırakmak\n4. Gaz çıkışını gözlemleyip tabloya yazmak\n\n**Bu basamaklarla ilgili aşağıdakilerden hangisi doğrudur?**",
-["Basamaklar uygun sıradadır; 1. basamak güvenlik, 2 ve 3. basamaklar kontrollü bir karşılaştırma içindir.","1. basamak deneyden sonra yapılmalıdır.","3. basamakta metal şeritler farklı büyüklükte olmalıdır.","4. basamak gereksizdir; gözlemler kaydedilmez."],
-[None,"Koruyucu ekipman asitle çalışmaya başlamadan önce takılmalıdır.",
- "Şeritlerin büyüklüğü farklı olursa sonuç yalnız metal türüne bağlanamaz.",
- "Gözlemlerin kaydedilmesi sonuçları karşılaştırmak için gereklidir."],
-"Önce gözlük ve eldiven takılarak güvenlik sağlanır. Tüplere eşit miktarda asit ve özdeş büyüklükte şeritler konarak yalnız metal türünün değiştiği kontrollü bir deney kurulur. Son basamakta gaz çıkışı gözlenip kaydedilir; böylece hangi metallerin asitle tepkimeye girdiği karşılaştırılır.")
+q("surec_siralama","öncüllü","orta",
+"Taş oymacısı Rüstem Usta, kireç taşı levhada kabartma desen elde etmek için mumla kaplı yerlerin asitten etkilenmemesinden yararlanıyor. İşlemleri karışık olarak yazmıştır:\n\nK. Levha asitten çıkarılıp bol suyla yıkanır.\nL. Desenin olduğu yerler mumla kaplanır.\nM. Mum levhadan kazınarak temizlenir.\nN. Levha seyreltik asit çözeltisinde bir süre bekletilir.\n\n**Desenin kabartma olarak kalması için işlemler hangi sırayla yapılmalıdır?**",
+["L, N, K, M","N, L, K, M","L, N, M, K","L, M, N, K"],
+[None,"Mumu asitten sonra sürer; desen korunmadığı için bütün yüzey aşınır.",
+ "Mumu levha yıkanmadan kazır; yüzeyde kalan asit bu kez deseni aşındırır.",
+ "Mumu asitten önce kazır; desen korunmadan asitte kaldığı için kabartma oluşmaz."],
+"Asit, kireç taşıyla tepkimeye girip onu aşındırır; mum bu teması önler. Önce desen mumla kaplanır (L), sonra levha asitte bekletilir ve yalnız mumsuz yerler aşınır (N). Levha yıkanarak asit uzaklaştırılır (K); ancak bundan sonra mum temizlenir (M). Böylece desen yüzeyden yüksekte kalır.",kurgu="KG17")
 # 49
 CIZ["P49"]=cizgiler([0,2,4,6,8,10],[[0,25,45,58,64,65]],[""],"Süre (dakika)","Toplanan gaz (mL)",ylim=(0,75),gen=(5,2.9))
 q("grafik_yorumlama","grafikli","zor",
@@ -664,13 +688,15 @@ q("grafik_yorumlama","grafikli","zor",
 "Grafikte gaz miktarı ilk dakikalarda hızla artmış, 8. dakikadan sonra 64-65 mL'de sabitlenmiştir. Mermer fazla olduğu ve beherde hâlâ mermer bulunduğu için tepkimenin durmasının nedeni asidin tükenmesidir. Tepkimeye giren iki maddeden biri bittiğinde gaz çıkışı da durur.","P49")
 # 50
 q("hata_bulma","bağlam","kolay",
-"Sınav öncesi notlarına Tamer şunu yazıyor: \"Sirkeye konan yumurtanın kabuğunda kabarcıklar oluştu. Bu kabarcıklar hidrojen gazıdır, çünkü asit kabukla tepkimeye girdi.\"\n\n**Tamer'in ifadesindeki hata aşağıdakilerden hangisidir?**",
-["Asit ile yumurta kabuğunun tepkimesinde hidrojen değil karbon dioksit gazı çıkar.","Sirke yumurta kabuğuyla tepkimeye girmez.","Kabarcıklar tepkime değil, kabuğun erimesi sonucu oluşur.","Sirke bazik olduğu için kabarcık oluşmaz."],
-[None,"Sirke yumurta kabuğuyla tepkimeye girer; kabarcıklar bunun göstergesidir.",
- "Kabarcıklar bir kimyasal tepkimenin sonucu oluşan gazdır; erime değildir.",
- "Sirke asidiktir; ayrıca kabarcık oluştuğu gözlenmiştir."],
-"Öğrencinin gözlemi doğrudur: sirkeye konan yumurta kabuğunda kabarcıklar oluşur. Hata çıkan gazın adındadır; yumurta kabuğu kalsiyum karbonat içerdiği için asitle tepkimesinden karbon dioksit gazı çıkar. Hidrojen gazı ise asitlerin magnezyum, çinko gibi metallerle tepkimesinde oluşur.")
-
+"Bisiklet zincirini onaran Tamer'in elleri yağlanıyor. Ellerini sabunlu suyla yıkayınca yağın çıktığını görüyor ve not alıyor: \"Sabun yağı çözdü. Yağları asitler çözdüğüne göre sabun asidiktir.\"\n\n**Tamer'in notundaki hata hangisidir?**",
+["Yağları bazlar çözer; bu gözlem sabunun bazik olmasıyla açıklanır.",
+ "Sabun yağı çözmez; yağ yalnız suyun etkisiyle çıkmıştır.",
+ "Yağları nötr maddeler çözer; bu gözlem sabunun nötr olmasıyla açıklanır.",
+ "Asitler yağları çözer ama sabun yağla değil deriyle tepkimeye girer."],
+[None,"Gözlemi yok sayar; su yağı tek başına çıkarmaz, sabun etkili olmuştur.",
+ "Sabunu nötr sanır; sabunlu su baziktir.",
+ "Yanlış bilgiyi (asitler yağı çözer) doğru kabul eder; yağları çözen bazlardır."],
+"Tamer'in gözlemi doğrudur: sabunlu su yağı çıkarmıştır. Hata, kullandığı bilgidedir; yağları asitler değil bazlar çözer. Sabun bazik özellik gösterdiği için yağı temizler.",kurgu="KG4")
 # ===================== OYSS =====================
 # O1 — deney tasarlatan
 GEM["P51"]=("""Single panel: laboratory materials neatly laid out on a white bench, seen from slightly above: six identical test tubes in a rack, a bottle of dilute acid with a corrosion hazard diamond icon (no letters), a 10 mL graduated cylinder, small strips of three different metals (silvery magnesium ribbon, grey zinc strip, reddish copper strip) cut to equal size, tweezers, a pair of goggles and gloves, a stopwatch with a blank face. No people, no text, no numbers.""",[])
@@ -681,7 +707,7 @@ o("deney_tasarimi","orta",
  ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: metalin türü. Bağımlı: gaz çıkışı (kabarcık oluşup oluşmaması ya da miktarı). Kontrol: asit çözeltisinin türü ve miktarı, şeritlerin büyüklüğü, süre.",3,
   "Üç değişken türünden ikisini doğru yazan cevap 2 puan; yalnız birini doğru yazan cevap 1 puan."),
  ("Deneyde alınması gereken iki güvenlik önlemini yazınız.","Gözlük ve eldiven takmak; asidi dereceli silindirle dikkatle ölçmek, tüpleri kendine ve arkadaşına doğrultmamak; çıkan gazı koklamamak, alev yaklaştırmamak (herhangi ikisi).",2,
-  "Yalnız bir önlem yazan cevap 1 puan.")])
+  "Yalnız bir önlem yazan cevap 1 puan.")],"P51")
 # O2
 CIZ["P52"]=beherler([dict(sivi="renksiz",cisim="şerit",cisim_renk="#cfd8dc",kab=16,et="1\nMagnezyum"),dict(sivi="renksiz",cisim="şerit",cisim_renk="#9e9e9e",kab=5,et="2\nDemir"),dict(sivi="renksiz",cisim="şerit",cisim_renk="#ffd54f",kab=0,et="3\nAltın")],baslik="Aynı asit çözeltisi",gen=(5.4,3.1))
 o("deney_yorumlama","orta",
@@ -748,7 +774,7 @@ o("hata_bulma","orta",
 "Bir laboratuvar dersinde dört öğrenci gözlemlerini ve yorumlarını tabloya yazıyor.",
 [("Hangi öğrencilerin yorumları hatalıdır? Doğrusunu yazınız.","Lütfi: çinko ile asidin tepkimesinden çıkan gaz hidrojendir. Nuri: bakır asitle tepkimeye girmediği için değişmemiştir; bu, sirkenin asidik olmadığını göstermez.",3,
   "İki hatalı yorumu bulup yalnız birini düzelten cevap 2 puan; yalnız bir hatalı yorumu bulup düzelten cevap 1 puan."),
- ("Nuri, sirkenin asidik olduğunu göstermek için deneyini nasıl değiştirmelidir?","Bakır yerine magnezyum ya da çinko kullanmalı (kabarcık çıkışı gözlenir) ya da sirkeyi mavi turnusol ya da lahana suyuyla denemelidir.",2,
+ ("Nuri'nin sirkenin asidik olup olmadığını sınamak için deneyinde yapması gereken değişikliği ve beklenen sonucu yazınız.","Bakır yerine magnezyum ya da çinko kullanmalı (kabarcık çıkışı gözlenir) ya da sirkeyi mavi turnusolle denemelidir (kâğıt kırmızıya döner).",2,
   "Geçerli bir değişiklik önerip beklenen sonucu yazmayan cevap 1 puan."),
  ("Okan'ın gözleminin hangi günlük hayat ürününün çalışma ilkesini açıkladığını yazınız.","Lavabo açıcının (bazik gider açıcının) saç tıkanıklığını açması.",2,
   "Ürünü doğru yazıp ilkeyi (bazın saçı çözmesi) belirtmeyen cevap 1 puan.")],"P58")
@@ -758,7 +784,7 @@ o("deney_yorumlama","orta",
 "Bir fen kulübü \"çıplak yumurta\" deneyi yapıyor: yumurtaları sirkede bekletip kabuksuz hâle getiriyor ve sonra farklı sıvılara koyuyor.",
 [("1. çizimde kabuk üzerinde oluşan kabarcıkların nedenini açıklayınız.","Yumurta kabuğu kalsiyum karbonat içerir; sirkedeki asetik asit kabukla tepkimeye girer ve karbon dioksit gazı çıkar.",2,
   "Asitle tepkimeyi yazıp gazın adını ya da kabuğun içeriğini belirtmeyen cevap 1 puan."),
- ("2. çizimde yumurtanın içinin görünür hâle gelmesine rağmen dağılmamasının nedenini yazınız.","Asit yalnız kalsiyum karbonatlı kabuğu çözmüş; kabuğun altındaki zar asitten etkilenmemiş ve yumurtayı bir arada tutmuştur.",2,
+ ("2. çizimdeki yumurtanın hangi bölümünün asitten etkilendiğini, hangi bölümünün etkilenmediğini açıklayınız.","Asit yalnız kalsiyum karbonatlı kabuğu çözmüş; kabuğun altındaki zar asitten etkilenmemiş ve yumurtayı bir arada tutmuştur.",2,
   "Zarın kaldığını yazıp asidin etkisinin kabukla sınırlı olduğunu belirtmeyen cevap 1 puan."),
  ("Kabuğu çözülen yumurtayı sirke yerine sabunlu suda bekletseydik kabuk çözülür müydü? Gerekçesiyle yazınız.","Çözülmezdi; sabunlu su baziktir ve yumurta kabuğunu (kalsiyum karbonatı) çözen asitlerdir.",3,
   "\"Çözülmezdi\" deyip sabunlu suyun bazik olduğunu belirtmeyen cevap 2 puan; yalnız \"sabun yumurtayı temizler\" gibi ilgisiz gerekçe yazan cevap 1 puan.")],"P59")
@@ -766,7 +792,7 @@ o("deney_yorumlama","orta",
 CIZ["P60"]=sema(["Asit sıçradı","Bölgeyi\nbol suyla\nyıka","Öğretmene\nhaber ver","Kirlenen\nkıyafeti\nçıkar"],gen=(6,1.45),w=1.75,h=1.0,renk="#ffebee",kenar="#c62828")
 o("surec_siralama","kolay",
 "Bir laboratuvarın kapısına, asit sıçradığında yapılacakları gösteren bir akış şeması asılmıştır.",
-[("Şemanın 2. adımında bol suyla yıkamanın amacını asitlerin etkisiyle açıklayınız.","Asitler cildi ve kumaşı aşındırır; bol su asidi seyreltip uzaklaştırarak etkisini azaltır.",2,
+[("Bölgeyi bol suyla yıkamanın amacını asitlerin etkisiyle açıklayınız.","Asitler cildi ve kumaşı aşındırır; bol su asidi seyreltip uzaklaştırarak etkisini azaltır.",2,
   "Yıkamanın amacını yazıp asitlerin cilde etkisini belirtmeyen cevap 1 puan."),
  ("Asit sıçrayan kıyafetin neden çıkarılması gerektiğini yazınız.","Kıyafete emilen asit kumaşı aşındırır ve cilde temas etmeyi sürdürerek yanığa neden olabilir.",2,
   "Kumaşın aşınmasını ya da ciltle temasın sürmesini tek başına yazan cevap 1 puan."),
@@ -779,7 +805,7 @@ o("hipotez_sinama","zor",
   "Farklı metallerin aynı baz çözeltisinde denendiği planı yazıp kontrol edilen değişkenleri ya da güvenliği belirtmeyen cevap 2 puan; yalnız \"metalleri baza atarım\" diyen cevap 1 puan."),
  ("Beklenen sonuçlara göre hipotez desteklenir mi, çürütülür mü? Açıklayınız.","Çürütülür; alüminyum ve çinko şeritlerin çevresinde gaz kabarcıkları oluşur, yani baz bu metallerle tepkimeye girer.",2,
   "\"Çürütülür\" deyip hangi metallerin tepkimeye girdiğini yazmayan cevap 1 puan."),
- ("Hipotezi çürütmek için kaç metalin tepkimeye girmesi yeterlidir? Neden?","Bir tanesi yeterlidir; \"hiçbiriyle\" diyen bir genellemeyi tek bir aykırı örnek çürütür.",2,
+ ("Hipotezi çürütmek için en az kaç metalin tepkimeye girmesi gerektiğini gerekçesiyle yazınız.","Bir tanesi yeterlidir; \"hiçbiriyle\" diyen bir genellemeyi tek bir aykırı örnek çürütür.",2,
   "Doğru sayıyı gerekçesiz veren cevap 1 puan.")])
 # O12
 CIZ["P62"]=agac(["Asitler cam kaplarda saklanabilir.","Bazlar alüminyumla tepkimeye girmez.","Asitle yumurta kabuğunun tepkimesinde karbon dioksit çıkar."])
@@ -807,7 +833,7 @@ o("gorus_degerlendirme","orta",
 "Fen dersinde üç öğrenci asit ve bazların maddelere etkisiyle ilgili görüşlerini kartlara yazıyor.",
 [("Hangi öğrencilerin görüşleri doğrudur? Gerekçelendiriniz.","Pelin doğru: bazlar cildin yüzeyindeki yağ ve protein yapısını çözmeye başlar, kayganlık hissi bundandır. Sevda doğru: asitler mermerle tepkimeye girerek onu aşındırır.",3,
   "İki öğrenciyi bulup yalnız biri için gerekçe yazan cevap 2 puan; yalnız bir öğrenciyi gerekçesiyle veren cevap 1 puan."),
- ("Rıza'nın görüşünü iki karşı örnekle çürütünüz.","Altın, bakır, cam ve plastik asitlerden etkilenmez (herhangi ikisi).",2,
+ ("Rıza'nın görüşünü iki karşı örnekle çürütünüz.","Altın, cam ve birçok plastik asitlerden etkilenmez; bakır da seyreltik asitlerle tepkimeye girmez (herhangi ikisi).",2,
   "Bir karşı örnek veren cevap 1 puan."),
  ("Rıza'nın görüşünü doğru bir ifadeye dönüştürünüz.","Asitler bazı metalleri (magnezyum, çinko, demir) ve mermer gibi kalsiyum karbonatlı maddeleri aşındırır; bazı maddeleri ise aşındırmaz.",2,
   "\"Asitler bazı maddeleri aşındırır\" deyip örnek vermeyen cevap 1 puan.")],"P64")

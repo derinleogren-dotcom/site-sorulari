@@ -1,1189 +1,1284 @@
 {
+ "kademe": "ortaokul",
+ "ders": "Fen Bilimleri",
+ "ders_kod": "fen",
+ "sinif": 6,
  "kazanim": "FB.6.2.3",
  "ad": "Sürat ve hız kavramlarını karşılaştırabilme",
  "sorular": [
   {
    "no": 1,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yol-yd",
-   "zorluk": "orta",
+   "tip": "model_okuma",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir öğrencinin K noktasından L'ye, sonra L'den M'ye gidişi verilmiştir.\n\n**Öğrencinin aldığı yol ve yer değiştirmesi kaç metredir?**",
+   "kok": "Ekmek dağıtan Halil Usta, fırından çıkıp gölün çevresinden dolaşarak okula gidiyor. İzlediği yol krokide mavi oklarla gösterilmiştir. Oğlu, krokiye babasının yer değiştirmesini gösteren bir ok çizecektir.\n\n**Bu ok nereden başlayıp nerede bitmelidir?**",
    "secenekler": [
-    "Yol 10 m, yer değiştirme 70 m",
-    "Yol 40 m, yer değiştirme 30 m",
-    "Yol 70 m, yer değiştirme 10 m",
-    "Yol 70 m, yer değiştirme 70 m"
+    "C'de başlayıp A'da bitmelidir.",
+    "A'da başlayıp B'de bitmelidir.",
+    "A'da başlamalı, B'den geçip C'de bitmelidir.",
+    "A'da başlayıp C'de bitmelidir."
    ],
-   "cevap": "C",
-   "cozum": "40 + 30 = 70 m yol; K'den M'ye 10 m.",
+   "cevap": "D",
+   "cozum": "Yer değiştirme, ilk konumdan son konuma çizilen düz bir okla gösterilir. Halil Usta A'dan (fırın) başlamış, C'de (okul) durmuştur. Ok A'dan C'ye düz çizilir. B'den geçen kırık çizgi ise alınan yoldur.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Yalnız bir bölüm alınmıştır.",
-    "D": "Yer değiştirme baş-son arasıdır."
+    "A": "İki ucu doğru bulur ama yönü ters alır; ok ilk konumdan son konuma çizilir.",
+    "B": "Yolun yalnız ilk parçasını yer değiştirme sanır, son konumu dikkate almaz.",
+    "C": "İzlenen yolu çizer; bu, yer değiştirmeyi değil alınan yolu gösterir."
    },
-   "gorsel": "gorseller/G01.png"
+   "kurgu": "KG12",
+   "gorsel": "gorseller/P01.png",
+   "gorsel_islev": "Başlangıç, ara ve bitiş noktaları yalnız krokide görülür."
   },
   {
    "no": 2,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yol-yd",
-   "zorluk": "orta",
+   "tip": "gorsel_yorumlama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir öğrencinin evden okula gidip tekrar eve dönüşü verilmiştir.\n\n**Öğrencinin yer değiştirmesi kaç metredir?**",
+   "kok": "Bir otomobil fabrikasında iki aracın gösterge panelleri karşılaştırılıyor. Araçlar o sırada test pistinde hareket ediyor.\n\n**Hangi aracın göstergelerinden hız bilgisi tam olarak okunabilir?**",
    "secenekler": [
-    "50",
-    "100",
-    "0",
-    "25"
+    "Yalnız 2. aracın",
+    "Yalnız 1. aracın",
+    "İki aracın da",
+    "Hiçbir aracın"
    ],
-   "cevap": "C",
-   "cozum": "Başladığı yere döndüğü için 0.",
+   "cevap": "A",
+   "cozum": "Hız, süratten farklı olarak yön bilgisi de içerir. 1. araçta yalnız süratgöstergesi vardır; 72 km/h sürattir. 2. araçta süratgöstergesinin yanında pusula da bulunur; araç kuzeye doğru 72 km/h ile gitmektedir. Büyüklük ve yön birlikte bilindiği için hız okunabilir.",
    "celdiriciler": {
-    "A": "Tek yöndür.",
-    "B": "Alınan yoldur.",
-    "D": "Yarısıdır."
+    "B": "Süratgöstergesinin hızı verdiğini sanır; bu gösterge yön bildirmez.",
+    "C": "72 km/h değerini hız için yeterli sayar, yön bilgisini aramaz.",
+    "D": "Hızın göstergeden okunamayacağını düşünür; pusula ile süratgöstergesi birlikte yeterlidir."
    },
-   "gorsel": "gorseller/G02.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P02.png",
+   "gorsel_islev": "Panellerde hangi göstergelerin bulunduğu yalnız görselde görülür."
   },
   {
    "no": 3,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "kavram",
-   "zorluk": "kolay",
+   "tip": "karar",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde A'dan B'ye, B'den C'ye gidilen yol kırmızı, yer değiştirme kesikli okla gösterilmiştir.\n\n**Bu durumla ilgili hangisi doğrudur?**",
+   "kok": "Hava çekimi yapan bir ekip, düz bir hatta uçan dört drone'un kayıtlarını inceliyor. Ekip, hızı K drone'u ile aynı olan drone'u bulup ikisinin görüntülerini birleştirecektir.\n\n**Ekip hangi drone'u seçmelidir?**",
    "secenekler": [
-    "Alınan yol, yer değiştirmeden büyüktür.",
-    "Alınan yol, yer değiştirmeden küçüktür.",
-    "Alınan yol ile yer değiştirme eşittir.",
-    "Yer değiştirme sıfırdır."
+    "L",
+    "M",
+    "L ya da N",
+    "N"
    ],
-   "cevap": "A",
-   "cozum": "Kırık yol, düz yer değiştirmeden uzundur.",
+   "cevap": "D",
+   "cozum": "Hızların aynı olması için hem büyüklük hem yön aynı olmalıdır. K 12 m/s ile doğuya uçar. L'nin yönü, M'nin büyüklüğü farklıdır. N de 12 m/s ile doğuya uçar. Uçuş süresinin 8 dakika olması hızı değiştirmez; yalnız daha uzağa gitmesini sağlar.",
    "celdiriciler": {
-    "B": "Kırmızı yol daha uzundur.",
-    "C": "Yol kırıktır.",
-    "D": "Başlangıç ve bitiş farklıdır."
+    "A": "Göstergedeki değerin aynı olmasını yeterli sayar; L batıya uçmaktadır.",
+    "B": "Yönün aynı olmasını yeterli sayar; M'nin göstergesi 15 m/s'dir.",
+    "C": "Yalnız sürate bakar; süreleri ve yönleri karşılaştırmaz."
    },
-   "gorsel": "gorseller/G03.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P03.png",
+   "gorsel_islev": "Göstergeler ve yönler yalnız tabloda verilir."
   },
   {
    "no": 4,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "yol-yd",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde bir koşucunun P'den başlayıp R, S, T noktalarından geçerek yeniden P'ye dönüşü verilmiştir.\n\n**Koşucunun aldığı yol ve yer değiştirmesi hangisidir?**",
+   "kok": "Sahilde yan yana koşan iki sporcu, koşu boyunca birbirinden hiç ayrılmıyor. Koşu düz bir yolda yapılmaktadır.\n\n**Bu iki sporcunun**\n\nI. süratleri eşittir.\nII. hızlarının yönü aynıdır.\nIII. hızları eşittir.\n\n**yargılarından hangileri doğrudur?**",
    "secenekler": [
-    "Yol 0, yer değiştirme 140 m",
-    "Yol 70 m, yer değiştirme 70 m",
-    "Yol 140 m, yer değiştirme 0",
-    "Yol 140 m, yer değiştirme 140 m"
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
    ],
-   "cevap": "C",
-   "cozum": "3+4+3+4 = 14 kare = 140 m; başa döndüğü için 0.",
+   "cevap": "D",
+   "cozum": "Sporcular hiç ayrılmadığına göre birim zamanda eşit yol alırlar, süratleri eşittir; I doğrudur. İkisi de aynı yöne bakmakta ve koşmaktadır; II doğrudur. Hem büyüklük hem yön aynı olduğu için hızları da eşittir; III de doğrudur.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Hesap hatalıdır.",
-    "D": "Başladığı yere dönmüştür."
+    "A": "Hızların farklı kişilerde eşit olamayacağını sanır, yönün aynı olduğunu dikkate almaz.",
+    "B": "Sürat ve yön eşitken hızın da eşit olacağı sonucuna varamaz.",
+    "C": "Sürat ile hızın birbirinden bağımsız olduğunu sanır; hızları eşitse süratleri de eşittir."
    },
-   "gorsel": "gorseller/G04.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P04.png",
+   "gorsel_islev": "Sporcuların aynı yöne koştuğu yalnız görselden anlaşılır."
   },
   {
    "no": 5,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "tanım",
-   "zorluk": "kolay",
+   "tip": "hata_bulma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda sürat ve hız karşılaştırılmıştır.\n\n**Soru işaretli yere ne yazılmalıdır?**",
+   "kok": "Beden eğitimi dersinde dört öğrencinin hareketleri matris tabloya kaydediliyor. Öğretmen tabloyu görür görmez, bir satırdaki ölçümlerin olamayacağını söylüyor.\n\n**Öğretmenin sözünü ettiği satır kime aittir?**",
    "secenekler": [
-    "Alınan yol / zaman",
-    "Zaman / yol",
-    "Kütle / hacim",
-    "Yer değiştirme / zaman"
+    "Bilge",
+    "Rüya",
+    "Kerem",
+    "Mina"
    ],
-   "cevap": "D",
-   "cozum": "Hız = yer değiştirme / zaman.",
+   "cevap": "A",
+   "cozum": "Yer değiştirme, iki konum arasındaki en kısa uzaklıktır; alınan yoldan büyük olamaz. Bilge'nin satırında alınan yol 40 m, yer değiştirme 55 m yazmaktadır. Düz yolda ikisi eşit, tam turda yer değiştirme sıfır, dolambaçlı yolda alınan yol daha büyük olur.",
    "celdiriciler": {
-    "A": "Süratin tanımıdır.",
-    "B": "Ters bölmedir.",
-    "C": "Yoğunluktur."
+    "B": "İki değerin farklı olmasını hata sanır; dolambaçlı yolda alınan yol daha büyüktür.",
+    "C": "İki değerin eşit olamayacağını düşünür; düz yolda tek yönde gidince eşit olurlar.",
+    "D": "120 m koşan birinin yer değiştirmesinin sıfır olamayacağını sanır; başladığı yere dönmüştür."
    },
-   "gorsel": "gorseller/G05.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P05.png",
+   "gorsel_islev": "Alınan yol ve yer değiştirme değerleri yalnız tabloda bulunur."
   },
   {
    "no": 6,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "karşılaştırma",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "neden_sonuc",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte dört öğrencinin koşu süratleri verilmiştir.\n\n**En hızlı koşan öğrenci hangisidir?**",
+   "kok": "Hava durumu sunucusu, haritanın önünde şöyle diyor: \"Yarın kıyılarda rüzgâr, güneyden kuzeye doğru saatte 40 kilometre ile esecek.\" Ardından ekrana \"Rüzgârın hızı\" yazısı geliyor.\n\n**Yazıda \"sürat\" yerine \"hız\" denmesinin nedeni hangisidir?**",
    "secenekler": [
-    "Banu",
-    "Ali",
-    "Cem",
-    "Dila"
+    "Rüzgârın çok kuvvetli esecek olması",
+    "Değerin saatte kilometre ile verilmesi",
+    "Rüzgârın gözle görülemeyen bir şey olması",
+    "Rüzgârın hangi yöne estiğinin de söylenmesi"
    ],
-   "cevap": "A",
-   "cozum": "Sürati en büyük Banu (6 m/s).",
+   "cevap": "D",
+   "cozum": "Sürat yalnız hareketin ne kadar çabuk olduğunu, hız ise bunun yanında yönünü de bildirir. Sunucu hem 40 km/h değerini hem de güneyden kuzeye doğru yönünü söylemiştir. İkisi birlikte verildiği için 'hız' demek doğrudur.",
    "celdiriciler": {
-    "B": "4 m/s'dir.",
-    "C": "En yavaştır.",
-    "D": "5 m/s'dir."
+    "A": "Hızı yüksek sürat anlamında kullanır; hızı süratten ayıran, değerin büyüklüğü değildir.",
+    "B": "km/h biriminin yalnız hıza ait olduğunu sanır; sürat de bu birimle yazılır.",
+    "C": "Kavram seçimini hareket eden şeyin türüne bağlar; bu, iki kavramı ayırmaz."
    },
-   "gorsel": "gorseller/G06.png"
+   "kurgu": "KG17"
   },
   {
    "no": 7,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "hesap",
+   "tip": "varsayim",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda üç koşucunun aldığı yollar ve süreleri verilmiştir.\n\n**Süratleri büyükten küçüğe sıralayan hangisidir?**",
+   "kok": "Üç izci, kamptan göle üç farklı yoldan gidecektir. İzciler aynı anda yola çıkıyor ve hepsi yol boyunca aynı süratle yürüyor.\n\n**Göle ilk hangi yolu seçen izci ulaşır ve neden?**",
    "secenekler": [
-    "K, M, L",
-    "L, M, K",
-    "M, K, L",
-    "M, L, K"
+    "1. yolu seçen; yer değiştirmesi en kısadır.",
+    "3. yolu seçen; aldığı yol en uzundur.",
+    "2. yolu seçen; aldığı yol en kısadır.",
+    "Üçü birlikte ulaşır; yer değiştirmeleri eşittir."
    ],
    "cevap": "C",
-   "cozum": "K 5, L 4, M 6 m/s.",
+   "cozum": "Üç izcinin başlangıcı ve bitişi aynı olduğundan yer değiştirmeleri eşittir. Süratleri eşit olduğu için kısa yolu seçen önce ulaşır. 2. yol kamptan göle düz gider ve en kısadır. 1 ve 3. yollar dolanarak gittiği için daha uzundur.",
    "celdiriciler": {
-    "A": "M 6, K 5 m/s'dir.",
-    "B": "L en yavaştır.",
-    "D": "L en yavaştır."
+    "A": "Yer değiştirmelerin farklı olduğunu sanır; üçü de aynı iki nokta arasında gider.",
+    "B": "Uzun yol alanın daha süratli olduğunu düşünür; süratler eşit verilmiştir.",
+    "D": "Varış süresini yer değiştirmeye bağlar; süratler eşitken süreyi alınan yol belirler."
    },
-   "gorsel": "gorseller/G07.png"
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P07.png",
+   "gorsel_islev": "Yolların biçimi ve uzunluğu yalnız planda görülür."
   },
   {
    "no": 8,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "hesap",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "gorsel_yorumlama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte düz bir yolda tek yönde giden bir bisikletin konum-zaman değişimi verilmiştir.\n\n**Bisikletin sürati kaç m/s'dir?**",
+   "kok": "Lunaparkta dönme dolaba binen Açelya, kırmızı kabindedir. Annesi dolap dönerken aynı yerden üç fotoğraf çekiyor.\n\n**Açelya'nın yer değiştirmesi hangi iki an arasında sıfırdır?**",
    "secenekler": [
-    "5",
-    "20",
-    "4",
-    "10"
+    "1. an ile 2. an arasında",
+    "1. an ile 3. an arasında",
+    "2. an ile 3. an arasında",
+    "Hiçbir an arasında"
    ],
-   "cevap": "A",
-   "cozum": "20 m / 4 s = 5 m/s.",
+   "cevap": "B",
+   "cozum": "Yer değiştirme yalnız ilk ve son konuma bağlıdır. 1. ve 3. anda kırmızı kabin en alttadır, yani aynı yerdedir; yer değiştirme sıfırdır. Bu arada Açelya bir tam tur atmış, alınan yol sıfır olmamıştır. 2. anda ise kabin en üsttedir.",
    "celdiriciler": {
-    "B": "Toplam yoldur.",
-    "C": "Süredir.",
-    "D": "Yanlış okumadır."
+    "A": "Kabinin yalnız yukarı çıkmasını önemsiz sayar; en alttan en üste gelince konum değişmiştir.",
+    "C": "Dolabın yarım tur atmasını başa dönüş sanır; kabin üstten alta inmiştir.",
+    "D": "Dolap döndüğü için yer değiştirmenin olması gerektiğini sanır, alınan yolla karıştırır."
    },
-   "gorsel": "gorseller/G08.png"
+   "kurgu": "KG16",
+   "gorsel": "gorseller/P08.png",
+   "gorsel_islev": "Kırmızı kabinin her andaki yeri yalnız görselde görülür."
   },
   {
    "no": 9,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "hesap",
-   "zorluk": "zor",
+   "tip": "hata_bulma",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir oyuncak arabanın 5 saniyede yaptığı hareket verilmiştir.\n\n**Arabanın sürati ve hızının büyüklüğü kaç m/s'dir?**",
+   "kok": "Yaren, sürat ile hızı karşılaştırmak için iç içe iki daire çiziyor. Ortak özellikleri dairelerin kesiştiği yere, farklı olanları dışta kalan bölümlere yazıyor.\n\n**Yaren hangi özelliği yanlış bölüme yazmıştır?**",
    "secenekler": [
-    "Sürat 0,4, hız 2",
-    "Sürat 2, hız 2",
-    "Sürat 2, hız 0,4",
-    "Sürat 1,2, hız 0,4"
+    "1. özelliği",
+    "2. özelliği",
+    "3. özelliği",
+    "4. özelliği"
    ],
    "cevap": "C",
-   "cozum": "Yol 6+4 = 10 m → 2 m/s; yer değiştirme 2 m → 0,4 m/s.",
+   "cozum": "Kesişim bölgesinde iki kavramda da bulunan özellikler yer alır. Yön ise yalnız hızda vardır; sürat yön bildirmez. Bu yüzden 3. özellik yalnız 'Hız' bölümüne yazılmalıydı. Zaman ikisi için de gerekir; alınan yol süratin, yer değiştirme hızın özelliğidir.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Yer değiştirme farklıdır.",
-    "D": "Yol yanlış hesaplanmıştır."
+    "A": "Alınan yolun hızla ilgili olduğunu sanır; sürat birim zamandaki alınan yoldur.",
+    "B": "Zamanın yalnız sürat için gerektiğini düşünür; ikisi de zamanla ilgilidir.",
+    "D": "Yer değiştirmenin süratle ilgili olduğunu sanır; hız birim zamandaki yer değiştirmedir."
    },
-   "gorsel": "gorseller/G09.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P09.png",
+   "gorsel_islev": "Özelliklerin hangi bölüme yazıldığı yalnız çizimde görülür."
   },
   {
    "no": 10,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "yön",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "gerekli_bilgi",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda iki aracın süratleri ve hareket yönleri verilmiştir.\n\n**Bu araçlarla ilgili hangisi doğrudur?**",
+   "kok": "Kontrol kulesi, sisli havada bir pilota şunu soruyor: \"Hızınızı bildirin.\" Pilot \"800 km/h.\" cevabını veriyor. Kule görevlisi bu cevabı yetersiz buluyor.\n\n**Görevlinin cevabı yetersiz bulmasının nedeni hangisidir?**",
    "secenekler": [
-    "Süratleri eşit, hızları farklıdır.",
-    "Hızları eşit, süratleri farklıdır.",
-    "Hem sürat hem hızları eşittir.",
-    "Hem sürat hem hızları farklıdır."
+    "Pilot değeri m/s yerine km/h ile söylemiş, bu birim hız için kullanılamaz.",
+    "Pilot yalnız hızını söylemiş, uçağın süratini ayrıca bildirmemiştir.",
+    "Pilot yalnız süratini söylemiş, uçağın hangi yöne gittiğini bildirmemiştir.",
+    "Pilot yer değiştirmeyi söylemiş, uçağın aldığı yolu bildirmemiştir."
    ],
-   "cevap": "A",
-   "cozum": "Yön farklı olduğundan hızlar farklıdır.",
+   "cevap": "C",
+   "cozum": "800 km/h, uçağın birim zamanda ne kadar yol aldığını bildirir; bu sürattir. Hız için yön de söylenmelidir: örneğin 'doğuya doğru 800 km/h'. Sisli havada kule, uçağın nereye gittiğini bilmek zorundadır. Birim doğrudur; sürat ve hız aynı birimlerle yazılır.",
    "celdiriciler": {
-    "B": "Süratleri eşittir.",
-    "C": "Yönleri farklıdır.",
-    "D": "Süratleri eşittir."
+    "A": "Birimin iki kavramı ayırdığını sanır; m/s ve km/h ikisi için de kullanılır.",
+    "B": "Kavramları ters kullanır; 800 km/h tek başına sürattir.",
+    "D": "km/h değerini uzunluk sanır; pilot ne yol ne yer değiştirme söylemiştir."
    },
-   "gorsel": "gorseller/G10.png"
+   "kurgu": "KG9"
   },
   {
    "no": 11,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "karşılaştırma",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "karsilastirma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Grafikte bazı canlı ve araçların yaklaşık süratleri verilmiştir.\n\n**Araba ile bisiklet karşılaştırıldığında hangisi doğrudur?**",
+   "kok": "Bir depoda iki robot, başlangıç noktalarından aynı anda çıkıyor ve 1 dakika sonra aynı anda duruyor. İzledikleri yollar kareli zemine boyanmıştır.\n\n**Robotların 1 dakikalık hareketi için hangisi doğrudur?**",
    "secenekler": [
-    "Bisiklet arabadan hızlıdır.",
-    "Süratleri eşittir.",
-    "Araba bisikletten 5 kat hızlıdır.",
-    "Araba bisikletten 50 kat hızlıdır."
+    "Hızları eşittir; sürati daha fazla olan mavi robottur.",
+    "Süratleri eşittir; aynı sürede durdukları için hızları da eşittir.",
+    "Süratleri eşittir; hızının büyüklüğü daha fazla olan kırmızı robottur.",
+    "Süratleri eşittir; hızının büyüklüğü daha fazla olan mavi robottur."
    ],
-   "cevap": "C",
-   "cozum": "25 ÷ 5 = 5.",
+   "cevap": "D",
+   "cozum": "Mavi robot 4 + 2 = 6 kare, kırmızı robot 2 + 1 + 2 + 1 = 6 kare yol almıştır. Süreler eşit olduğundan süratleri eşittir. Kırmızı robot başlangıcından yalnız 2 kare uzakta durmuştur, mavi robot ise daha uzakta bitirmiştir. Aynı sürede yer değiştirmesi büyük olan mavi robotun hızı daha büyüktür.",
    "celdiriciler": {
-    "A": "25 > 5.",
-    "B": "Farklıdır.",
-    "D": "Oran 5'tir."
+    "A": "Kavramları yer değiştirir; eşit olan alınan yollar, farklı olan yer değiştirmelerdir.",
+    "B": "Sürat eşitliğinin hız eşitliği anlamına geldiğini sanır; bitiş noktalarının uzaklığına bakmaz.",
+    "C": "Çok dönen robotun daha hızlı olduğunu düşünür; kırmızı robot başlangıcına yakın bitirmiştir."
    },
-   "gorsel": "gorseller/G11.png"
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P11.png",
+   "gorsel_islev": "Yolların kare sayısı ve bitiş yerleri yalnız çizimden bulunur."
   },
   {
    "no": 12,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yol-yd",
+   "tip": "gorsel_yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde bir öğrencinin X'ten Y'ye, Y'den Z'ye gidişi verilmiştir.\n\n**Öğrencinin aldığı yol kaç metredir?**",
+   "kok": "Bir araba, manzaralı bir yolda ilerlerken helikopterden görüntüleniyor. Arabanın süratgöstergesi yol boyunca hep 40 km/h gösteriyor. Arabanın üç andaki yeri yıldız, üçgen ve daire ile işaretlenmiştir.\n\n**Bu üç anda arabanın sürati ve hızı için hangisi doğrudur?**",
    "secenekler": [
-    "500",
-    "300",
-    "400",
-    "700"
+    "Sürati ve hızı değişmemiştir.",
+    "Sürati değişmiş, hızı değişmemiştir.",
+    "Sürati değişmemiş, hızı değişmiştir.",
+    "Sürati ve hızı değişmiştir."
    ],
-   "cevap": "D",
-   "cozum": "300 + 400 = 700 m.",
+   "cevap": "C",
+   "cozum": "Süratgöstergesi hep 40 km/h olduğundan sürat değişmemiştir. Araba yıldızda sağa, üçgende çapraz, dairede ise yukarı doğru gitmektedir. Hareketin yönü değiştiği için hız da değişmiştir. Hızın aynı kalması için hem değerin hem yönün aynı kalması gerekir.",
    "celdiriciler": {
-    "A": "Yer değiştirmenin büyüklüğüdür.",
-    "B": "Yalnız ilk bölümdür.",
-    "C": "Yalnız ikinci bölümdür."
+    "A": "Göstergenin aynı kalmasını hız için de yeterli sayar, yolun dönüşünü dikkate almaz.",
+    "B": "Kavramları ters kullanır; gösterge süratin aynı kaldığını bildirir.",
+    "D": "Yön değişince süratin de değişeceğini sanır; gösterge hep 40 km/h'dir."
    },
-   "gorsel": "gorseller/G12.png"
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P12.png",
+   "gorsel_islev": "Arabanın her işarette hangi yöne gittiği yalnız görselde görülür."
   },
   {
    "no": 13,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yol-yd",
-   "zorluk": "orta",
+   "tip": "siniflama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Tabloda alınan yol ve yer değiştirmeye örnekler verilmiştir.\n\n**Soru işaretli yere yazılabilecek örnek hangisidir?**",
+   "kok": "Birim avı oyununda öğrenciler, altı karttan yalnız sürat ve hız için kullanılabilenleri topluyor. Yanlış kart toplayan oyuncu puan kaybediyor.\n\n**Puan kaybetmek istemeyen oyuncu hangi kartları toplamalıdır?**",
    "secenekler": [
-    "Koşucunun pistte koştuğu toplam 400 m",
-    "400 m'lik pistte bir tur atan koşucunun başladığı yere dönmesiyle 0 m",
-    "Koşucunun harcadığı enerji",
-    "Koşucunun süresi"
+    "1 ve 3",
+    "2 ve 4",
+    "2, 4 ve 5",
+    "Yalnız 4"
    ],
    "cevap": "B",
-   "cozum": "Başa dönülürse yer değiştirme sıfırdır.",
+   "cozum": "Sürat ve hız, birim zamandaki uzunlukla ilgilidir; birimlerinde hem uzunluk hem zaman bulunur. Bu yüzden km/h (2. kart) ve m/s (4. kart) toplanır. m uzunluk, s zaman, N kuvvet, kg kütle birimidir.",
    "celdiriciler": {
-    "A": "Alınan yoldur.",
-    "C": "Enerji değildir.",
-    "D": "Zaman değildir."
+    "A": "Yol ve zaman birimlerini ayrı ayrı seçer; sürat biriminde ikisi birlikte bulunur.",
+    "C": "Newtonu da hareket birimi sanır; N kuvvet birimidir.",
+    "D": "km/h'nin yalnız araçların göstergesinde kullanıldığını sanır, birim saymaz."
    },
-   "gorsel": "gorseller/G13.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P13.png",
+   "gorsel_islev": "Kartlardaki birimler yalnız görselde yazar."
   },
   {
    "no": 14,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "karşılaştırma",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "gorus_degerlendirme",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte aynı yönde hareket eden K ve L'nin konum-zaman değişimi verilmiştir.\n\n**K ve L'nin süratleri için hangisi doğrudur?**",
+   "kok": "Futbol antrenmanından sonra üç arkadaş, sahanın çevresinde tam bir tur atıp başladıkları yerde duruyor.\nMetehan: \"Hem yol aldık hem yer değiştirdik.\"\nSarp: \"Yol aldık ama yer değiştirmemiz sıfır.\"\nEgemen: \"Aynı yere döndüğümüz için aldığımız yol da sıfır.\"\n\n**Kimin söylediği doğrudur?**",
    "secenekler": [
-    "L'nin sürati K'ninkinin iki katıdır.",
-    "Süratleri eşittir.",
-    "K durmaktadır.",
-    "K'nin sürati L'ninkinin iki katıdır."
+    "Yalnız Metehan",
+    "Yalnız Egemen",
+    "Yalnız Sarp",
+    "Metehan ve Sarp"
    ],
-   "cevap": "D",
-   "cozum": "K 4, L 2 m/s.",
+   "cevap": "C",
+   "cozum": "Alınan yol, hareket boyunca izlenen yolun tamamıdır; sahanın çevresi kadar yol alınmıştır. Yer değiştirme ise ilk ve son konum arasındaki değişikliktir. Başladıkları yerde durdukları için yer değiştirme sıfırdır. İki bilgiyi de doğru söyleyen Sarp'tır.",
    "celdiriciler": {
-    "A": "K daha dik eğimlidir.",
-    "B": "Farklıdır.",
-    "C": "K hareket etmektedir."
+    "A": "Hareket eden herkesin yer değiştirdiğini sanır; ilk ve son konum aynıdır.",
+    "B": "Alınan yolu iki konum arasındaki uzaklık sanır; tur boyunca yol alınmıştır.",
+    "D": "İkisinin de 'yol aldık' demesine bakar; yer değiştirme için söyledikleri zıttır."
    },
-   "gorsel": "gorseller/G14.png"
+   "kurgu": "KG18"
   },
   {
    "no": 15,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yol-yd",
-   "zorluk": "orta",
+   "tip": "karsilastirma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde bir öğrencinin bahçede yaptığı yürüyüş verilmiştir.\n\n**Öğrencinin yer değiştirmesi ve aldığı yol hangisidir?**",
+   "kok": "Düz bir metro hattında iki tren, hattın iki ucundan aynı anda yola çıkıyor. Duraklar arasındaki uzaklıklar eşittir ve trenler hiç durmadan ilerliyor. Tabelada durakların yanında trenlerin geçiş saatleri yazıyor.\n\n**Bu iki tren için hangisi doğrudur?**",
    "secenekler": [
-    "Yer değiştirme 80 m, yol 0",
-    "Yer değiştirme 0, yol 80 m",
-    "Yer değiştirme 20 m, yol 80 m",
-    "Yer değiştirme 80 m, yol 80 m"
+    "Süratleri ve hızları eşittir.",
+    "Süratleri eşit, hızları farklıdır.",
+    "Süratleri farklı, hızları eşittir.",
+    "Süratleri ve hızları farklıdır."
    ],
    "cevap": "B",
-   "cozum": "2+2+2+2 = 8 kare = 80 m; başa dönmüştür.",
+   "cozum": "Mavi tren Liman'dan Stadyum'a, kırmızı tren Stadyum'dan Liman'a gitmiştir. İkisi de aynı uzunluktaki yolu 08.00 ile 08.12 arasında, 12 dakikada almıştır; süratleri eşittir. Hareket yönleri zıt olduğu için hızları farklıdır.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "C": "Başa dönmüştür.",
-    "D": "Yer değiştirme sıfırdır."
+    "A": "Aynı yolu aynı sürede almalarını hız için de yeterli sayar; yönleri zıttır.",
+    "C": "İki kavramı yer değiştirir; eşit olan süratlerdir.",
+    "D": "Farklı duraklardan başladıkları için süratlerin de farklı olduğunu sanır; yol ve süre eşittir."
    },
-   "gorsel": "gorseller/G15.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P15.png",
+   "gorsel_islev": "Trenlerin yönü, durakları ve saatleri yalnız tabelada verilir."
   },
   {
    "no": 16,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "oran yorumu",
+   "tip": "karsilastirma",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Tabloda iki öğrencinin aldığı yol, süre ve sürat bilgileri verilmiştir.\n\n**Soru işaretli yere ne yazılmalıdır?**",
+   "kok": "Yüzme kursunda iki öğrenci aynı havuzun sol duvarından başlıyor. Biri antrenmanı sağ duvarda, öteki yine sol duvarda bitiriyor. Suda bıraktıkları izler noktalı çizgilerle belirgindir.\n\n**Hangi yüzücünün aldığı yol, yer değiştirmesine eşittir?**",
    "secenekler": [
-    "5",
-    "75",
-    "1 350",
-    "6"
+    "Yalnız kırmızı bonelinin",
+    "İki yüzücünün de",
+    "Yalnız sarı bonelinin",
+    "İki yüzücünün de değildir"
    ],
-   "cevap": "D",
-   "cozum": "90 / 15 = 6 m/s.",
+   "cevap": "C",
+   "cozum": "Alınan yol ile yer değiştirme, cisim düz bir çizgide hep aynı yönde giderse eşit olur. Sarı boneli soldan sağa bir kez yüzmüştür; aldığı yol da yer değiştirmesi de havuzun boyu kadardır. Kırmızı boneli geri dönmüştür: yolu iki havuz boyu, yer değiştirmesi sıfırdır.",
    "celdiriciler": {
-    "A": "Ece'nin süratidir.",
-    "B": "Toplamdır.",
-    "C": "Çarpmadır."
+    "A": "Gidiş ile dönüşün eşit olmasını yol ile yer değiştirmenin eşitliği sanır; yer değiştirmesi sıfırdır.",
+    "B": "Düz çizgide yüzmeyi yeterli sayar; kırmızı boneli geri dönmüştür.",
+    "D": "Alınan yolun her zaman yer değiştirmeden büyük olduğunu sanır; düz ve tek yönde eşittir."
    },
-   "gorsel": "gorseller/G16.png"
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P16.png",
+   "gorsel_islev": "Yüzücülerin izlediği yol yalnız sudaki izlerden anlaşılır."
   },
   {
    "no": 17,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "hesap",
+   "tip": "veri_yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde okuldan kütüphaneye düz yolda gidiş verilmiştir. Yolculuk 250 saniye sürmüştür.\n\n**Bu harekette sürat ve hızın büyüklüğü için hangisi doğrudur?**",
+   "kok": "Bir yelken yarışından önce P, R, S ve T kıyılarındaki rüzgârlar haritaya işleniyor. Oklar rüzgârın estiği yönü, sayılar gösterge değerini bildiriyor.\n\n**Hangi iki kıyıda rüzgârların süratleri eşit, hızları farklıdır?**",
    "secenekler": [
-    "Sürat 2 m/s, hız 0'dır.",
-    "İkisi de 2 m/s'dir.",
-    "Sürat 0, hız 2 m/s'dir.",
-    "İkisi de 500 m/s'dir."
+    "S ve T",
+    "P ve R",
+    "R ve T",
+    "P ve S"
    ],
-   "cevap": "B",
-   "cozum": "Tek yönlü düz harekette yol = yer değiştirme = 500 m; 500/250 = 2.",
+   "cevap": "D",
+   "cozum": "Süratlerin eşit olması için sayılar aynı olmalıdır; bu koşulu yalnız P ve S (20 km/h) sağlar. P'de rüzgâr doğuya, S'de batıya eser. Yönleri farklı olduğu için hızları da farklıdır. S ile T aynı yönde eser ama süratleri eşit değildir.",
    "celdiriciler": {
-    "A": "Yer değiştirme 500 m'dir.",
-    "C": "Yol 500 m'dir.",
-    "D": "Bölme yapılmamıştır."
+    "A": "Yönlerin aynı olmasına bakar; bu kıyılarda değerler 20 ve 15 km/h'dir.",
+    "B": "Yönlerin farklı olduğunu görür ama değerleri karşılaştırmaz: 20 ve 35 km/h.",
+    "C": "Yönü ve değeri farklı olan ikiliyi seçer; süratlerin de eşit olması istenmiştir."
    },
-   "gorsel": "gorseller/G17.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P17.png",
+   "gorsel_islev": "Rüzgârların yönü ve değeri yalnız haritada görülür."
   },
   {
    "no": 18,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "karşılaştırma",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte Ali'nin üç gün boyunca evden okula giderken aldığı yol verilmiştir. Ali 1. gün 10 dakikada, 2. gün 12 dakikada, 3. gün 8 dakikada okula varmıştır.\n\n**Ali en yüksek ortalama süratle hangi gün yürümüştür?**",
+   "kok": "Kavram defterine \"Sürat ve hızın benzerlikleri\" başlığını atan Nisa, altına üç cümle yazıyor. Öğretmeni cümleleri tek tek değerlendiriyor.\n\n**Nisa'nın yazdığı**\n\nI. İkisi de m/s birimiyle ifade edilebilir.\nII. İkisini bulmak için de geçen süre bilinmelidir.\nIII. İkisi de hareketin yönünü bildirir.\n\n**cümlelerinden hangileri doğrudur?**",
    "secenekler": [
-    "1. gün",
-    "3. gün",
-    "2. gün",
-    "Üç gün de aynı"
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
    ],
    "cevap": "B",
-   "cozum": "Aynı yolu en kısa sürede aldığı gün.",
+   "cozum": "Sürat birim zamandaki alınan yol, hız birim zamandaki yer değiştirmedir. İkisi de m/s ya da km/h ile yazılır (I) ve ikisi için de süre gerekir (II). Yön bilgisi yalnız hızda vardır; bu bir benzerlik değil farklılıktır (III yanlış).",
    "celdiriciler": {
-    "A": "Süre daha uzundur.",
-    "C": "En uzun süre bu gündür.",
-    "D": "Süreler farklıdır."
+    "A": "Sürenin yalnız sürat için gerektiğini sanır; hız da birim zamana göre bulunur.",
+    "C": "Süratin de yön bildirdiğini düşünür, süreyi benzerlik saymaz.",
+    "D": "Yön bilgisinin yalnız hıza ait olduğunu gözden kaçırır."
    },
-   "gorsel": "gorseller/G18.png"
+   "kurgu": "KG14"
   },
   {
    "no": 19,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "birim",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "karsilastirma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda bazı birimler ve ölçtükleri verilmiştir.\n\n**Soru işaretli yere ne yazılmalıdır?**",
+   "kok": "Su parkında kırmızı mayolu Ada ile yeşil mayolu Efe, aynı platformdan aynı anda kaymaya başlıyor. İkisi havuza aynı anda ulaşıyor. Kaydırakların biçimi farklıdır.\n\n**Çocukların kayma süresince hareketleri için hangisi doğrudur?**",
    "secenekler": [
-    "Zaman",
-    "Kütle",
-    "Sürat ve hız",
-    "Kuvvet"
+    "Ada'nın sürati daha büyüktür; hızlarının büyüklüğü ise eşittir.",
+    "Efe'nin sürati daha büyüktür; hızlarının büyüklüğü ise eşittir.",
+    "Süratleri eşittir; Efe'nin hızının büyüklüğü ise daha fazladır.",
+    "Süratleri eşittir; hızlarının büyüklüğü de birbirine eşittir."
    ],
-   "cevap": "C",
-   "cozum": "km/sa da sürat-hız birimidir.",
+   "cevap": "B",
+   "cozum": "Ada düz, Efe kıvrımlı kaydıraktan iner; Efe'nin aldığı yol daha uzundur. Süreler eşit olduğundan birim zamanda daha çok yol alan Efe'nin sürati daha büyüktür. İkisi de aynı platformdan aynı havuza gittiği için yer değiştirmeleri ve bu yüzden hızlarının büyüklüğü eşittir.",
    "celdiriciler": {
-    "A": "Saat zaman birimidir.",
-    "B": "Kg kütle birimidir.",
-    "D": "N kuvvet birimidir."
+    "A": "Düz kaydırağın daha süratli olduğunu sanır; aynı sürede daha uzun yolu Efe almıştır.",
+    "C": "Aynı anda ulaşmayı sürat eşitliği sanır, uzun yolu hızla ilişkilendirir.",
+    "D": "Sürelerin ve bitişin aynı olmasını yeterli sayar, alınan yolların farkını görmez."
    },
-   "gorsel": "gorseller/G19.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P19.png",
+   "gorsel_islev": "Kaydırakların düz ve kıvrımlı oluşu yalnız görselde görülür."
   },
   {
    "no": 20,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yol-yd",
-   "zorluk": "zor",
+   "tip": "hata_bulma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde bir oyuncunun A'dan B'ye koşup sonra C'ye geri döndüğü verilmiştir. Hareket 10 saniye sürmüştür.\n\n**Oyuncunun sürati ve hızının büyüklüğü kaç m/s'dir?**",
+   "kok": "Berfin, sürat ve hız konusunu kavram haritasıyla özetliyor. Haritadaki bağlantıları numaralandırmıştır. Kardeşi kitabına bakınca iki bağlantının yanlış kutulara gittiğini görüyor.\n\n**Hangi bağlantıların uçları birbiriyle değiştirilmelidir?**",
    "secenekler": [
-    "Sürat 11, hız 3",
-    "Sürat 3, hız 11",
-    "Sürat 7, hız 3",
-    "Sürat 11, hız 11"
+    "1 ve 2",
+    "1 ve 3",
+    "2 ve 3",
+    "3 ve 4"
    ],
    "cevap": "A",
-   "cozum": "Yol 70+40 = 110 m → 11 m/s; yer değiştirme 30 m → 3 m/s.",
+   "cozum": "Sürat birim zamandaki alınan yoldur, hız ise birim zamandaki yer değiştirmedir. Haritada 1. bağlantı sürati yer değiştirmeye, 2. bağlantı hızı alınan yola götürmektedir; bu ikisi yer değiştirmelidir. Hızın yön içerdiği ve m/s ile yazıldığı doğrudur.",
    "celdiriciler": {
-    "B": "Ters yazılmıştır.",
-    "C": "Yol yanlış hesaplanmıştır.",
-    "D": "Yer değiştirme farklıdır."
+    "B": "Yön bilgisinin sürate ait olduğunu sanır; 3. bağlantı doğrudur.",
+    "C": "Yön bilgisi ile alınan yolun yer değiştirmesi gerektiğini düşünür; hız yön içerir.",
+    "D": "m/s ve km/h'nin hızın birimi olamayacağını sanır; 4. bağlantı doğrudur."
    },
-   "gorsel": "gorseller/G20.png"
+   "kurgu": "KG12",
+   "gorsel": "gorseller/P20.png",
+   "gorsel_islev": "Bağlantıların hangi kutuları birleştirdiği yalnız haritada görülür."
   },
   {
    "no": 21,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "yön",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "gorsel_yorumlama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte düz bir yolda koşan bir öğrencinin konum-zaman değişimi verilmiştir.\n\n**8 saniyelik harekette aldığı yol ve yer değiştirme hangisidir?**",
+   "kok": "Yamaçtaki dağ evine Kamil teleferikle, ablası ise yürüyüş yolundan gidiyor. İkisi de vadideki istasyondan yola çıkmıştır.\n\n**Dağ evine ulaştıklarında iki kardeş için hangisi doğrudur?**",
    "secenekler": [
-    "Yol 40 m, yer değiştirme 0",
-    "Yol 20 m, yer değiştirme 20 m",
-    "Yol 0, yer değiştirme 40 m",
-    "Yol 40 m, yer değiştirme 40 m"
+    "Yer değiştirmeleri eşit, aldıkları yollar farklıdır.",
+    "Yer değiştirmeleri farklı, aldıkları yollar eşittir.",
+    "Hem yer değiştirmeleri hem aldıkları yollar eşittir.",
+    "Hem yer değiştirmeleri hem aldıkları yollar farklıdır."
    ],
    "cevap": "A",
-   "cozum": "20 m gidip 20 m dönmüştür.",
+   "cozum": "Yer değiştirme yalnız ilk ve son konuma bağlıdır. İki kardeş de istasyondan başlayıp dağ evine varmıştır, yer değiştirmeleri eşittir. Teleferik düz bir hat izler, yürüyüş yolu ise zikzaklar çizer; bu yüzden ablanın aldığı yol daha uzundur.",
    "celdiriciler": {
-    "B": "Yalnız gidiştir.",
-    "C": "Ters yazılmıştır.",
-    "D": "Başa dönmüştür."
+    "B": "İki kavramı ters kullanır; aynı olan ilk ve son konumlardır.",
+    "C": "Aynı yere varmayı aynı yolu almak sanır; yürüyüş yolu zikzaklıdır.",
+    "D": "Farklı yoldan gidince yer değiştirmenin de değişeceğini düşünür."
    },
-   "gorsel": "gorseller/G21.png"
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P21.png",
+   "gorsel_islev": "Teleferiğin düz, yolun zikzaklı olduğu yalnız görselde görülür."
   },
   {
    "no": 22,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "tanım",
-   "zorluk": "kolay",
+   "tip": "karar",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda sürat ve hız bazı ifadelere göre karşılaştırılmıştır.\n\n**Soru işaretli yere ne yazılmalıdır?**",
+   "kok": "Kodlama yarışmasında oyuncular, bir kaplumbağa çiziciyi kareli zeminde yürütüyor. Görev kartında \"Yer değiştirmen doğuya doğru 3 kare olsun.\" yazıyor. Zeminde sağ taraf doğudur.\n\n**Hangi oyuncuların çizimi görevi yerine getirir?**",
    "secenekler": [
-    "Hayır",
-    "Evet",
-    "Bazen",
-    "Bilinmez"
+    "2 ve 3",
+    "1 ve 3",
+    "1 ve 4",
+    "Yalnız 3"
    ],
    "cevap": "B",
-   "cozum": "Hız yönlü bir büyüklüktür.",
+   "cozum": "Yer değiştirme için başlangıç ile bitiş karşılaştırılır. 1. çizim yukarı çıkıp dolansa da başlangıcının 3 kare doğusunda bitmiştir; 3. çizim de düz gidip 3 kare doğuda bitmiştir. 2. çizim ayrıca 2 kare yukarıdadır. 4. çizim ise 3 kare batıda bitmiştir.",
    "celdiriciler": {
-    "A": "Hızın yönü vardır.",
-    "C": "Her zaman yönü vardır.",
-    "D": "Bilinen bir özelliktir."
+    "A": "Doğuya 3 kare gidilmesine bakar; 2. çizim başlangıcından 2 kare de yukarıda bitmiştir.",
+    "C": "Biçimlerinin aynı olmasına bakar; 4. çizim başlangıcının 3 kare batısında bitmiştir.",
+    "D": "Dolanarak gidilince yer değiştirmenin değişeceğini sanır; yalnız ilk ve son konum önemlidir."
    },
-   "gorsel": "gorseller/G22.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P22.png",
+   "gorsel_islev": "Çizimlerin başlangıç ve bitiş yerleri yalnız kareli zeminde görülür."
   },
   {
    "no": 23,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "hesap",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Görselde evden markete düz bir yol verilmiştir. Elif bu yolu 75 saniyede yürümüştür.\n\n**Elif'in sürati kaç m/s'dir?**",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "tanim",
+   "zorluk": "kolay",
+   "baglam": false,
+   "kok": "Bir büyüklük, birim zamandaki yer değiştirmeyi ve hareketin yönünü birlikte bildiriyor.\n\n**Bu büyüklük hangisidir?**",
    "secenekler": [
-    "3",
-    "2",
-    "150",
-    "50"
+    "Hız",
+    "Sürat",
+    "Alınan yol",
+    "Kuvvet"
    ],
-   "cevap": "B",
-   "cozum": "150 m / 75 s = 2 m/s.",
+   "cevap": "A",
+   "cozum": "Birim zamandaki yer değiştirmeye hız denir. Hız hem büyüklük hem yön bildirir. Sürat ise birim zamandaki alınan yoldur; yön bilgisi içermez.",
    "celdiriciler": {
-    "A": "Kare sayısıdır.",
-    "C": "Yoldur.",
-    "D": "Ölçek değeridir."
+    "B": "Birim zaman ifadesine bakar; sürat alınan yolla ilgilidir ve yön bildirmez.",
+    "C": "Yer değiştirme ile alınan yolu karıştırır; alınan yol zamana göre tanımlanmaz.",
+    "D": "Yön bildiren her büyüklüğü aynı sanır; kuvvet zamandaki yer değiştirmeyi anlatmaz."
    },
-   "gorsel": "gorseller/G23.png"
+   "kurgu": "KG14"
   },
   {
    "no": 24,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "yön",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "gorsel_yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte P, R ve S araçlarının süratleri verilmiştir. P kuzeye, R güneye, S kuzeye gitmektedir.\n\n**Hangi araçların hızları eşittir?**",
+   "kok": "Alışveriş merkezindeki iki yürüyen merdiven aynı modeldir ve göstergelerinde aynı değer yazar. Bu iki kişi basamaklarda kıpırdamadan durmaktadır.\n\n**Kadın ile erkeğin hareketi için hangisi söylenebilir?**",
    "secenekler": [
-    "P ve R",
-    "R ve S",
-    "P ve S",
-    "P, R ve S"
+    "Süratleri farklı, hızlarının yönü aynıdır.",
+    "Süratleri eşit, hızlarının yönü farklıdır.",
+    "İkisinin de sürati ve hızı sıfırdır.",
+    "Süratleri ve hızları birbirine eşittir."
    ],
-   "cevap": "C",
-   "cozum": "Aynı sürat ve aynı yönde olanlar.",
+   "cevap": "B",
+   "cozum": "Merdivenlerin göstergeleri aynı olduğundan iki kişi de birim zamanda eşit yol alır, süratleri eşittir. Kadın yukarı, erkek aşağı doğru taşınmaktadır. Hareket yönleri farklı olduğu için hızları eşit değildir.",
    "celdiriciler": {
-    "A": "Yönleri farklıdır.",
-    "B": "Yönleri farklıdır.",
-    "D": "R'nin yönü farklıdır."
+    "A": "İnişin çıkıştan daha süratli olduğunu sanır, yönleri de karşılaştırmaz.",
+    "C": "Basamakta kıpırdamadan durmayı hareketsizlik sanır; merdiven onları taşımaktadır.",
+    "D": "Aynı model merdiveni hız eşitliği için yeterli sayar; biri yukarı, öteki aşağı gider."
    },
-   "gorsel": "gorseller/G24.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P24.png",
+   "gorsel_islev": "Kişilerin hangi yöne taşındığı yalnız görselden anlaşılır."
   },
   {
    "no": 25,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yön",
+   "tip": "gerekli_bilgi",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda üç aracın hızları verilmiştir.\n\n**Bu araçlarla ilgili hangisi doğrudur?**",
+   "kok": "Bisikletiyle göl çevresinde gezen Tunahan'ın bisiklet bilgisayarında dört gösterge vardır. Tunahan bir yerde durup o ana kadarki yer değiştirmesinin büyüklüğünü öğrenmek istiyor.\n\n**Tunahan hangi göstergeye bakmalıdır?**",
    "secenekler": [
-    "K ve L'nin süratleri eşit, hızları farklıdır.",
-    "K ve M'nin hızları eşittir.",
-    "L ve M'nin süratleri eşittir.",
-    "Üç aracın hızları eşittir."
+    "1. göstergeye",
+    "2. göstergeye",
+    "3. göstergeye",
+    "4. göstergeye"
    ],
-   "cevap": "A",
-   "cozum": "K ve L 20 m/s ama zıt yönlüdür.",
+   "cevap": "B",
+   "cozum": "Yer değiştirmenin büyüklüğü, başlangıç ile son konum arasındaki düz uzaklıktır. 2. göstergede 'başlangıca düz uzaklık' yazar. 1. gösterge alınan yolu, 3. gösterge sürati, 4. gösterge süreyi verir. Yol kıvrımlı olduğu için alınan yol (6 km) yer değiştirmeden (4 km) büyüktür.",
    "celdiriciler": {
-    "B": "Büyüklükleri farklıdır.",
-    "C": "Büyüklükleri farklıdır.",
-    "D": "Farklıdır."
+    "A": "Tekerleğin aldığı toplam yolu yer değiştirme sanır; bu, alınan yoldur.",
+    "C": "km/h birimli değeri uzunluk sanır; bu gösterge sürati bildirir.",
+    "D": "Yolculuğun ne kadar sürdüğüne bakar; süre, konum değişimini göstermez."
    },
-   "gorsel": "gorseller/G25.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P25.png",
+   "gorsel_islev": "Göstergelerin hangi bilgiyi verdiği yalnız ekranda yazar."
   },
   {
    "no": 26,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "yol-yd",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde bir öğrencinin 1'den başlayıp 2, 3 ve 4 noktalarından geçtiği yol verilmiştir.\n\n**Öğrencinin aldığı yol ve yer değiştirmesi kaç metredir?**",
+   "kok": "Hilal üç gün boyunca evden okula yürüyerek gidiyor. Her gün aynı evden çıkıp aynı okul kapısında duruyor. İzlediği yolu ve süreyi tabloya yazıyor.\n\n**Tablodaki kayıtlara göre Hilal'in**\n\nI. pazartesi ve çarşamba hızlarının büyüklüğü eşittir.\nII. pazartesi ve çarşamba süratleri eşittir.\nIII. salı günkü sürati pazartesi günkünden büyüktür.\n\n**ifadelerinden hangileri doğrudur?**",
    "secenekler": [
-    "Yol 30 m, yer değiştirme 110 m",
-    "Yol 70 m, yer değiştirme 40 m",
-    "Yol 110 m, yer değiştirme 110 m",
-    "Yol 110 m, yer değiştirme 30 m"
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "D",
-   "cozum": "4+3+4 = 11 kare = 110 m; 1'den 4'e 3 kare = 30 m.",
+   "cevap": "C",
+   "cozum": "Ev ve okul aynı olduğu için üç günün yer değiştirmesi eşittir. Pazartesi ve çarşamba süreler de eşittir (15 dakika); hızların büyüklüğü eşit olur, I doğrudur. Çarşamba aynı sürede daha uzun yol alınmıştır, süratler farklıdır, II yanlıştır. Salı aynı yol daha kısa sürede alınmıştır, sürat daha büyüktür, III doğrudur.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Hesap hatalıdır.",
-    "C": "Yer değiştirme baş-son arasıdır."
+    "A": "Yollar farklı olunca hızların da farklı olacağını sanır; ev ile okulun yeri değişmemiştir.",
+    "B": "Sürelerin eşit olmasını sürat eşitliği için yeterli sayar; çarşamba günü daha uzun yol alınmıştır.",
+    "D": "Süratleri süreye göre karşılaştırır, çarşamba günkü 1200 m'yi gözden kaçırır."
    },
-   "gorsel": "gorseller/G26.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P26.png",
+   "gorsel_islev": "Yol ve süre değerleri yalnız tabloda bulunur."
   },
   {
    "no": 27,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "hesap",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "varsayim",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Grafikte düz yolda tek yönde giden bir arabanın konum-zaman değişimi verilmiştir.\n\n**Arabanın sürati kaç m/s'dir?**",
+   "kok": "Postacı Rıfat Bey, köyden kasabaya düz bir yoldan gidip mektupları bırakıyor ve aynı yoldan köye dönüyor. Ertesi gün kasabaya yine aynı yoldan gidiyor ama bu kez geceyi kasabada geçiriyor.\n\n**İkinci günün hareketi, ilk günle karşılaştırılınca hangisi söylenir?**",
    "secenekler": [
-    "12",
-    "4",
-    "1",
-    "3"
+    "Aldığı yol yarıya inmiş, yer değiştirmesi ise sıfırken köy-kasaba arası kadar olmuştur.",
+    "Aldığı yol yarıya inmiş, yer değiştirmesi de buna bağlı olarak yarıya inmiştir.",
+    "Aldığı yol aynı kalmış, yer değiştirmesi ise sıfırken köy-kasaba arası kadar olmuştur.",
+    "Aldığı yol yarıya inmiş, yer değiştirmesi ise köy-kasaba arası kadarken sıfır olmuştur."
    ],
-   "cevap": "D",
-   "cozum": "12 / 4 = 3 m/s.",
+   "cevap": "A",
+   "cozum": "İlk gün Rıfat Bey gitmiş ve dönmüştür; alınan yol, köy-kasaba arasının iki katı, yer değiştirme sıfırdır. İkinci gün yalnız gitmiştir; alınan yol bu uzaklık kadardır, yani yarıya inmiştir. Son konumu kasaba olduğu için yer değiştirmesi artık sıfır değildir.",
    "celdiriciler": {
-    "A": "Toplam yoldur.",
-    "B": "Süredir.",
-    "C": "Hatalı okumadır."
+    "B": "İki büyüklüğün birlikte azalıp arttığını sanır; ilk gün yer değiştirme sıfırdır.",
+    "C": "Dönüş yolunu alınan yola katmaz; ilk gün aynı yol iki kez alınmıştır.",
+    "D": "Yolu doğru bulur ama yer değiştirmenin hangi gün sıfır olduğunu karıştırır."
    },
-   "gorsel": "gorseller/G27.png"
+   "kurgu": "KG5"
   },
   {
    "no": 28,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "oran yorumu",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda iki yolculuğun uzunlukları ve süreleri verilmiştir.\n\n**İki yolculuğun ortalama süratleri için hangisi doğrudur?**",
+   "kok": "Duvar saatinin yelkovanının ucuna bir yıldız yapıştırılmıştır. Saat tam on biri gösterirken Kuzey, yıldızın hareketini izlemeye başlıyor.\n\n**Yıldızın hareketiyle ilgili**\n\nI. İlk 15 dakika ve ilk 45 dakika sonundaki yer değiştirmelerinin büyüklüğü eşittir.\nII. İlk 15 dakikada ve ilk 45 dakikada aldığı yollar eşittir.\nIII. 60 dakikanın sonunda yer değiştirmesi sıfırdır.\n\n**çıkarımlarından hangileri doğrudur?**",
    "secenekler": [
-    "Ankara-Kırıkkale daha hızlıdır.",
-    "Ankara-Eskişehir daha hızlıdır.",
-    "Eşittir, 80 km/sa",
-    "Eşittir, 240 km/sa"
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "II ve III"
    ],
    "cevap": "C",
-   "cozum": "80/1 = 240/3 = 80 km/sa.",
+   "cozum": "Yıldız başta 12'dedir. 15 dakika sonra 3'ün, 45 dakika sonra 9'un üzerindedir. 3 ve 9, 12'ye eşit uzaklıktadır; I doğrudur. 45 dakikada çeyrek turun üç katı yol alınır; II yanlıştır. 60 dakikada bir tam tur atıp 12'ye döner; III doğrudur.",
    "celdiriciler": {
-    "A": "İkisi de 80 km/sa.",
-    "B": "İkisi de 80 km/sa.",
-    "D": "Bölme yapılmamıştır."
+    "A": "45 dakikada daha çok döndüğü için yer değiştirmenin de büyük olduğunu sanır.",
+    "B": "Yer değiştirme eşitliğini alınan yol için de geçerli sayar; 45 dakikada üç kat yol alınır.",
+    "D": "Üç ile dokuzun karşılıklı olmasını yol eşitliği sanır, yer değiştirmeleri karşılaştırmaz."
    },
-   "gorsel": "gorseller/G28.png"
+   "kurgu": "KG16",
+   "gorsel": "gorseller/P28.png",
+   "gorsel_islev": "Yıldızın saat üzerindeki yeri görselden belirlenir."
   },
   {
    "no": 29,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "hesap",
-   "zorluk": "zor",
+   "tip": "veri_yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde bir koşucunun gidip başladığı yere geri dönüşü verilmiştir. Hareket 100 saniye sürmüştür.\n\n**Koşucunun ortalama sürati ve ortalama hızının büyüklüğü hangisidir?**",
+   "kok": "Üç oyuncak otobüs, düz şeritlerde aynı anda harekete başlıyor. 10 saniye sonra üçü de aynı anda durduruluyor. Şeritlerdeki çizgiler eşit aralıklıdır.\n\n**Otobüslerin süratleri büyükten küçüğe nasıl sıralanır?**",
    "secenekler": [
-    "Sürat 0, hız 8 m/s",
-    "Sürat 4 m/s, hız 4 m/s",
-    "Sürat 8 m/s, hız 8 m/s",
-    "Sürat 8 m/s, hız 0"
+    "K > L > M",
+    "K > M > L",
+    "L > K > M",
+    "L > M > K"
    ],
    "cevap": "D",
-   "cozum": "Yol 800 m → 8 m/s; yer değiştirme 0.",
+   "cozum": "Süreler eşit olduğu için daha çok yol alanın sürati daha büyüktür. Kesikli kutudan dolu kutuya K 4, L 12, M 8 aralık ilerlemiştir. Sıralama L > M > K olur. M'nin sola gitmesi hızının yönünü değiştirir ama süratini karşılaştırmayı etkilemez.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Gidiş hesaplanmıştır.",
-    "C": "Yer değiştirme sıfırdır."
+    "A": "Son konumlarının ne kadar sağda olduğuna bakar, ne kadar yol aldıklarını saymaz.",
+    "B": "Alınan yolları doğru bulur ama küçükten büyüğe doğru sıralar.",
+    "C": "Sola giden M'nin süratini en küçük sayar; sürat yöne bağlı değildir."
    },
-   "gorsel": "gorseller/G29.png"
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P29.png",
+   "gorsel_islev": "Otobüslerin ilk ve son yerleri yalnız çizimde görülür."
   },
   {
    "no": 30,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "karşılaştırma",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karsilastirma",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte bir öğrencinin aynı yolu gidiş ve dönüşteki süratleri verilmiştir.\n\n**Bu verilere göre hangisi doğrudur?**",
+   "kok": "Yol kenarındaki kamera, yan yana duran bir motosiklet ile kamyonu iki kez görüntülüyor. Araçlar düz yolda ilerlemektedir.\n\n**Bu 5 saniyelik harekette araçlar için hangisi doğrudur?**",
    "secenekler": [
-    "Dönüş, gidişin iki katı sürmüştür.",
-    "Gidiş, dönüşün iki katı sürmüştür.",
-    "Gidiş ve dönüş eşit sürmüştür.",
-    "Dönüşte daha hızlı gidilmiştir."
+    "Motosikletin hem sürati hem hızının büyüklüğü daha fazladır.",
+    "Kamyonun hem sürati hem hızının büyüklüğü daha fazladır.",
+    "Süratleri farklıdır ama hızlarının büyüklükleri eşittir.",
+    "Süratleri eşittir ama hızlarının büyüklükleri farklıdır."
    ],
    "cevap": "A",
-   "cozum": "Aynı yolda yarı sürat, iki kat süre.",
+   "cozum": "İki araç aynı yerden başlamış, 5 saniyede motosiklet üçüncü, kamyon ikinci ağaca ulaşmıştır. Motosiklet aynı sürede daha uzun yol aldığından sürati büyüktür. Yol düz olduğu için yer değiştirmesi de daha büyüktür; hızının büyüklüğü de fazladır.",
    "celdiriciler": {
-    "B": "Gidiş daha hızlıdır.",
-    "C": "Süratler farklıdır.",
-    "D": "Dönüş daha yavaştır."
+    "B": "Büyük aracın daha süratli olduğunu düşünür; kamyon daha geride kalmıştır.",
+    "C": "Aynı yöne gitmelerini hız eşitliği sayar; yer değiştirmeleri farklıdır.",
+    "D": "Aynı süre hareket etmelerini sürat eşitliği sanır; aldıkları yollar farklıdır."
    },
-   "gorsel": "gorseller/G30.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P30.png",
+   "gorsel_islev": "Araçların hangi ağaca ulaştığı yalnız görselde görülür."
   },
   {
    "no": 31,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "kavram",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "genelleme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda iki durum için alınan yol ve yer değiştirme verilmiştir.\n\n**Soru işaretli yere ne yazılmalıdır?**",
+   "kok": "Oğuz, \"İki kişiden daha uzun yol alanın yer değiştirmesi de her zaman daha büyüktür.\" diyor. Arkadaşları bu genellemeyi bozan bir örnek arıyor.\n\n**Hangi örnek Oğuz'un genellemesini çürütür?**",
    "secenekler": [
-    "100 m",
-    "50 m",
-    "25 m",
-    "0"
+    "Sahada iki tam tur atan antrenör ve sahanın bir ucundan karşı ucuna yürüyen hakem",
+    "Düz yolda 100 m yürüyen Aliye ve aynı yolda aynı yönde 60 m yürüyen Feride",
+    "Düz koridorda 30 m giden temizlik robotu ve aynı koridorda 30 m giden başka bir robot",
+    "Duvar dibinde kıpırdamadan oturan kedi ve bahçenin bir ucundan öbür ucuna koşan köpek"
    ],
-   "cevap": "D",
-   "cozum": "İleri-geri eşit: yer değiştirme sıfır.",
+   "cevap": "A",
+   "cozum": "Genellemeyi çürütmek için uzun yol alıp az yer değiştiren biri gerekir. Antrenör iki tur atarak hakemden daha uzun yol alır ama başladığı yere döndüğü için yer değiştirmesi sıfırdır. Hakemin yolu kısa, yer değiştirmesi ise sıfırdan büyüktür. Öteki örneklerde yol ile yer değiştirme birlikte büyür ya da yollar eşittir.",
    "celdiriciler": {
-    "A": "Alınan yoldur.",
-    "B": "Yalnız gidiştir.",
-    "C": "Yarısıdır."
+    "B": "Yolu uzun olanın yer değiştirmesi de büyüktür; bu örnek genellemeye uyar.",
+    "C": "Yollar eşittir; genelleme, yolları farklı olan iki kişiyle ilgilidir.",
+    "D": "Yolu uzun olan köpeğin yer değiştirmesi de büyüktür; bu örnek genellemeyi destekler."
    },
-   "gorsel": "gorseller/G31.png"
+   "kurgu": "KG10"
   },
   {
    "no": 32,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "yol-yd",
+   "tip": "siniflama",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir öğrencinin K'den L'ye, L'den M'ye gidişi verilmiştir.\n\n**Öğrencinin aldığı yol kaç metredir?**",
+   "kok": "Trafik merkezine aynı araçla ilgili dört mesaj geliyor. Görevli, bilgisayara aracın hızını yazmak zorundadır ve yalnız bir mesaj kullanabilir.\n\n**Görevli hangi mesajı kullanmalıdır?**",
    "secenekler": [
-    "40",
-    "70",
-    "30",
-    "50"
+    "1. mesajı",
+    "2. mesajı",
+    "3. mesajı",
+    "4. mesajı"
    ],
-   "cevap": "B",
-   "cozum": "40 + 30 = 70 m.",
+   "cevap": "C",
+   "cozum": "Hız yazabilmek için hem büyüklük hem yön gerekir. 1. mesaj yalnız sürati, 2. mesaj yalnız yönü bildirir. 4. mesajda alınan yol ve süre vardır, yön yoktur. 3. mesaj aracın kuzeye doğru 80 km/h ile gittiğini söyler; hız bilgisi tamdır.",
    "celdiriciler": {
-    "A": "Yalnız ilk bölümdür.",
-    "C": "Yalnız ikinci bölümdür.",
-    "D": "Yer değiştirmenin büyüklüğüdür."
+    "A": "Sürati hız sanır; mesajda aracın yönü yoktur.",
+    "B": "Yön bilgisini hız için yeterli sayar; ne kadar çabuk gittiği yazmaz.",
+    "D": "Yol ve sürenin birlikte verilmesine bakar; yön bilgisi bulunmaz."
    },
-   "gorsel": "gorseller/G32.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P32.png",
+   "gorsel_islev": "Mesajlardaki bilgiler yalnız kartlarda yazar."
   },
   {
    "no": 33,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "tanım",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "karar",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Sürat ve hız ile ilgili:\nI. İkisinin de birimi m/s olabilir.\nII. Hız yönlü bir büyüklüktür.\nIII. Sürat yer değiştirmenin zamana oranıdır.\n\n**Hangileri doğrudur?**",
+   "kok": "Bir belgesel yapımcısı, izleyicilere \"Sürat hiç değişmese de hız değişebilir.\" bilgisini tek bir sahneyle göstermek istiyor. Ekibi dört sahne öneriyor.\n\n**Yapımcı hangi sahneyi çekmelidir?**",
    "secenekler": [
-    "Yalnız I",
-    "I ve III",
-    "II ve III",
-    "I ve II"
+    "Düz pistte 5 m/s ile koşan atletin geri dönüp yine 5 m/s ile koşması",
+    "Düz pistte 5 m/s ile koşan atletin aynı yönde 8 m/s ile koşmaya başlaması",
+    "Düz pistte iki atletin yan yana, aynı yönde ve 5 m/s ile koşması",
+    "Düz pistte koşan atletin yavaşlayıp bitiş çizgisinde durması"
    ],
-   "cevap": "D",
-   "cozum": "Sürat = alınan yol / zaman.",
+   "cevap": "A",
+   "cozum": "Sahnede sürat aynı kalmalı, hız değişmelidir. Hız yön bilgisi içerdiği için yön değişince hız da değişir. Atlet geri döndüğünde sürati yine 5 m/s'dir ama hareket yönü tersine dönmüştür; hızı değişmiştir. Öteki sahnelerde ya sürat değişir ya da ikisi de aynı kalır.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "B": "Sürat alınan yolun zamana oranıdır.",
-    "C": "III yanlıştır."
-   }
+    "B": "Hız değişir ama sürat de değişmiştir; bilginin ilk yarısı gösterilmez.",
+    "C": "Sürat de hız da değişmez; sahnede yön değişikliği yoktur.",
+    "D": "Sürat azalarak sıfır olur; süratin sabit kalması koşulu bozulur."
+   },
+   "kurgu": "KG18"
   },
   {
    "no": 34,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "tanım",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "gerekli_bilgi",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Sürat ve hızın benzerlikleri ile ilgili:\nI. İkisi de hareketin ne kadar hızlı olduğunu anlatır.\nII. İkisinin de birimi km/sa olabilir.\nIII. İkisi de yön bildirir.\n\n**Hangileri doğrudur?**",
+   "kok": "Pembe montlu Dilara ile mavi montlu Rüzgâr, deniz fenerinin girişinden aynı anda yukarı çıkmaya başlıyor. Rüzgâr lamba odasına Dilara'dan önce ulaşıyor. Aldıkları yolların uzunluğu ölçülmemiştir.\n\n**Bu bilgilerle hangisi kesin olarak söylenebilir?**",
    "secenekler": [
-    "I ve II",
-    "Yalnız I",
-    "I ve III",
-    "II ve III"
+    "Dilara'nın sürati daha fazladır; merdivende daha uzun bir yol almıştır.",
+    "Rüzgâr'ın hızının büyüklüğü daha fazladır; aynı yer değiştirmeyi daha kısa sürede yapmıştır.",
+    "Rüzgâr'ın yer değiştirmesi daha fazladır; lamba odasına daha önce ulaşmıştır.",
+    "İkisinin hızlarının büyüklüğü eşittir; aynı yerden başlayıp aynı yerde durmuşlardır."
    ],
-   "cevap": "A",
-   "cozum": "Yalnız hız yön bildirir.",
+   "cevap": "B",
+   "cozum": "İkisi de girişten lamba odasına çıkmıştır, yer değiştirmeleri eşittir. Rüzgâr bunu daha kısa sürede yaptığı için birim zamandaki yer değiştirmesi, yani hızının büyüklüğü daha fazladır. Dilara dönen merdivende daha uzun yol almış ama daha uzun süre de harcamıştır; ölçüm olmadan süratleri kesin karşılaştırılamaz.",
    "celdiriciler": {
-    "B": "II de doğrudur.",
-    "C": "Sürat yön bildirmez.",
-    "D": "III yanlıştır."
-   }
+    "A": "Uzun yolu yüksek sürat sanır; Dilara'nın süresi de uzundur, kesin karşılaştırma yapılamaz.",
+    "C": "Önce varmayı çok yer değiştirme sanır; ikisinin de ilk ve son konumu aynıdır.",
+    "D": "Yer değiştirme eşitliğini hız eşitliği sanır; süreler farklıdır."
+   },
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P34.png",
+   "gorsel_islev": "Asansörün düz, merdivenin dolanarak çıktığı yalnız görselde görülür."
   },
   {
    "no": 35,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "yön",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "veri_yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Düz bir yolda doğuya 10 m/s ile giden bir bisikletçi, aynı süratle batıya dönüyor:\nI. Sürati değişmemiştir.\nII. Hızı değişmiştir.\nIII. Hızı ve sürati değişmemiştir.\n\n**Hangileri doğrudur?**",
+   "kok": "Bir gemi kaptanı, dört dakika boyunca süratgöstergesini ve pusulayı kaydediyor. Kayıtlardan geminin süratinin ve hızının ne zaman değiştiğini bulmaya çalışıyor.\n\n**Hangi geçişte geminin sürati aynı kalmış, hızı değişmiştir?**",
    "secenekler": [
-    "I ve II",
-    "Yalnız I",
-    "I ve III",
-    "II ve III"
+    "2. dakikadan 3. dakikaya",
+    "1. dakikadan 2. dakikaya",
+    "3. dakikadan 4. dakikaya",
+    "Hiçbir geçişte"
    ],
-   "cevap": "A",
-   "cozum": "Yön değişince hız değişir.",
+   "cevap": "B",
+   "cozum": "1. dakikadan 2. dakikaya geçerken gösterge 20 km/h'de kalmış, pusula kuzeyden doğuya dönmüştür: sürat aynı, hız farklıdır. 2'den 3'e sürat de hız da değişir. 3'ten 4'e gösterge de pusula da aynıdır; ikisi de değişmez.",
    "celdiriciler": {
-    "B": "II de doğrudur.",
-    "C": "Hız değişmiştir.",
-    "D": "III yanlıştır."
-   }
+    "A": "Yönün aynı kaldığı, süratin 20'den 35 km/h'ye çıktığı geçişi seçer.",
+    "C": "Süratin aynı kalmasına bakar; yön de değişmediği için hız aynı kalmıştır.",
+    "D": "Sürat değişmeden hızın değişemeyeceğini sanır, pusulayı önemsemez."
+   },
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P35.png",
+   "gorsel_islev": "Gösterge ve pusula değerleri yalnız tabloda verilir."
   },
   {
    "no": 36,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "karşılaştırma",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "tanim",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Öğretmen sürat ve hız arasındaki farkı açıklamalarını istiyor.\n\n**Aşağıdaki açıklamalardan hangisi doğrudur?**",
+   "kok": "Sağlıklı yaşam günü için Tülin Hanım'a bir adımsayar veriliyor. Tülin Hanım evden çıkıp parkı dolaşıyor, markete uğruyor ve yeniden evine dönüyor. Adımsayar, gün sonunda \"3 km\" gösteriyor.\n\n**Adımsayarın gösterdiği değer hangi büyüklüktür?**",
    "secenekler": [
-    "Sürat yön bildirir, hız bildirmez.",
-    "Sürat alınan yolun zamana oranıdır ve yön bildirmez; hız yer değiştirmenin zamana oranıdır ve yön bildirir.",
-    "Sürat ve hız her durumda birbirine eşittir.",
-    "Hız alınan yolun zamana oranıdır; sürat yer değiştirmenin zamana oranıdır."
+    "Yer değiştirme",
+    "Sürat",
+    "Hız",
+    "Alınan yol"
    ],
-   "cevap": "B",
-   "cozum": "Sürat yönsüz, hız yönlüdür.",
+   "cevap": "D",
+   "cozum": "Adımsayar atılan bütün adımları sayar ve toplam uzunluğu verir; bu, alınan yoldur. Tülin Hanım evine döndüğü için ilk ve son konumu aynıdır, yer değiştirmesi sıfırdır. Sürat ve hız için süre de gerekirdi.",
    "celdiriciler": {
-    "A": "Ters ifadedir.",
-    "C": "Yön ve yol farkı vardır.",
-    "D": "Tanımlar ters verilmiştir."
-   }
+    "A": "Yürünen her uzunluğu yer değiştirme sanır; eve döndüğü için yer değiştirme sıfırdır.",
+    "B": "Hareketle ilgili her değeri sürat sayar; kilometre, birim zamandaki yolu göstermez.",
+    "C": "Süre ve yön bilgisi aramaz; 3 km yalnız bir uzunluktur."
+   },
+   "kurgu": "KG12"
   },
   {
    "no": 37,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "yol-yd",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci 'Bir cismin yer değiştirmesi asla aldığı yoldan büyük olamaz.' diyor.\n\n**Bu ifadeyle ilgili en doğru değerlendirme hangisidir?**",
+   "kok": "Buz pistinde Ilgın ile Sinan, kırmızı noktadan zıt taraflara doğru aynı anda kaymaya başlıyor. Bir dakika sonra sarı noktada karşılaşıyorlar. İkisi de pistin kenarını izlemiştir.\n\n**Bu bir dakikalık harekette iki patencinin**\n\nI. aldıkları yollar eşittir.\nII. yer değiştirmeleri eşittir.\nIII. her andaki hızları eşittir.\n\n**ifadelerinden hangileri doğrudur?**",
    "secenekler": [
-    "Doğrudur; yer değiştirme en fazla, düz bir yolda tek yönde gidildiğinde alınan yola eşit olur.",
-    "Yanlıştır; yer değiştirme her zaman alınan yoldan büyüktür.",
-    "Yanlıştır; ikisi her zaman eşittir.",
-    "Doğrudur; yer değiştirme her zaman sıfırdır."
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I, II ve III"
    ],
-   "cevap": "A",
-   "cozum": "Yer değiştirme ≤ alınan yol.",
+   "cevap": "C",
+   "cozum": "İkisi de çemberin yarısını dolaşmıştır; alınan yollar eşittir, I doğrudur. İkisi de kırmızı noktadan sarı noktaya gelmiştir; yer değiştirmeleri aynıdır, II doğrudur. Yol boyunca biri üst, öteki alt yarıdan gittiği için hareket yönleri farklıdır; her andaki hızları eşit değildir, III yanlıştır.",
    "celdiriciler": {
-    "B": "Büyük olamaz.",
-    "C": "Kırık yolda farklıdır.",
-    "D": "Her zaman sıfır değildir."
-   }
+    "A": "Farklı taraflardan gittikleri için yer değiştirmelerinin zıt olduğunu sanır; başlangıç ve bitişleri aynıdır.",
+    "B": "Pistin iki yarısının uzunluğunun eşit olduğunu fark etmez.",
+    "D": "Baştaki ve sondaki konumların aynı olmasını yol boyunca yön eşitliği sanır."
+   },
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P37.png",
+   "gorsel_islev": "Patencilerin izlediği yarım çemberler yalnız görselde görülür."
   },
   {
    "no": 38,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "hesap",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "gerekli_bilgi",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir otomobil 2 saatte 180 km yol alıyor.\n\n**Otomobilin ortalama sürati kaç km/sa'tir?**",
+   "kok": "Bir spor uygulaması, dört sporcunun antrenman kayıtlarının bir bölümünü kaybetmiştir. Antrenör, hem süratini hem hızını bulabileceği sporcuyu arıyor.\n\n**Antrenörün aradığı sporcu hangisidir?**",
    "secenekler": [
-    "360",
-    "90",
-    "180",
-    "45"
+    "K",
+    "L",
+    "N",
+    "M"
    ],
-   "cevap": "B",
-   "cozum": "180 / 2 = 90 km/sa.",
+   "cevap": "D",
+   "cozum": "Sürat için alınan yol ile süre, hız için yer değiştirme (yönüyle) ile süre bilinmelidir. K'de yer değiştirme, L'de süre, N'de alınan yol kaydedilmemiştir. Üç bilginin de bulunduğu tek satır M'dir: 300 m, 120 m kuzey ve 150 s.",
    "celdiriciler": {
-    "A": "Çarpma yapılmıştır.",
-    "C": "Yoldur.",
-    "D": "Hesap hatalıdır."
-   }
+    "A": "Alınan yol ve süre ile yetinir; hız için yer değiştirme de gerekir.",
+    "B": "Yol ve yer değiştirmenin bulunmasını yeterli sayar; süre olmadan ikisi de bulunamaz.",
+    "C": "Yer değiştirme ve süre ile yetinir; sürat için alınan yol da gerekir."
+   },
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P38.png",
+   "gorsel_islev": "Hangi bilgilerin eksik olduğu yalnız tabloda görülür."
   },
   {
    "no": 39,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "hesap",
+   "tip": "olumsuz_kok",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir koşucu 400 m'lik pistte bir tur atıp başladığı yere 80 saniyede dönüyor.\n\n**Koşucunun ortalama sürati ve ortalama hızının büyüklüğü hangisidir?**",
+   "kok": "Fen dersinde öğrenciler \"Yer değiştirmesi sıfır olan hareketler\" başlığıyla bir liste hazırlıyor. Her örnekte hareketin başı ve sonu belirtilmiştir.\n\n**Listeye <u>yazılmaması</u> gereken hareket hangisidir?**",
    "secenekler": [
-    "Sürat 0, hız 5 m/s",
-    "Sürat 5 m/s, hız 5 m/s",
-    "Sürat 320 m/s, hız 0",
-    "Sürat 5 m/s, hız 0"
+    "Atlıkarıncada üç tam tur atıp duran tahta atın hareketi",
+    "Yolcularını bir kıyıdan alıp karşı kıyıya bırakan vapurun hareketi",
+    "Zemin kattan beşinci kata çıkıp zemin kata dönen asansörün hareketi",
+    "Yuvadan çıkıp yem toplayan ve aynı yuvaya dönen karıncanın hareketi"
    ],
-   "cevap": "D",
-   "cozum": "400/80 = 5 m/s; yer değiştirme 0.",
+   "cevap": "B",
+   "cozum": "Yer değiştirmenin sıfır olması için hareket başladığı yerde bitmelidir. Tahta at, asansör ve karınca başladıkları yere dönmüştür. Vapur ise bir kıyıdan karşı kıyıya geçmiş, ilk ve son konumu farklı olmuştur; listeye yazılmamalıdır.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Başa dönmüştür.",
-    "C": "Çarpma yapılmıştır."
-   }
+    "A": "Çok dönmenin yer değiştirme oluşturduğunu sanır; at başladığı yerde durmuştur.",
+    "C": "Asansörün yukarı çıkmasını yeterli sayar; ilk ve son konum zemin kattır.",
+    "D": "Alınan yolun uzunluğuna bakar; karınca başladığı yere dönmüştür."
+   },
+   "kurgu": "KG3"
   },
   {
    "no": 40,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "yön",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "gorsel_yorumlama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Hava durumu sunucusu 'Rüzgâr kuzeyden güneye 40 km/sa hızla esecek.' diyor.\n\n**Sunucu neden 'sürat' değil 'hız' kavramını kullanmıştır?**",
+   "kok": "Mavi tişörtlü Bartu ile kırmızı tişörtlü Alperen, yarım saat koşuyor. İkisinin de koşu süresi ve temposu aynıdır.\n\n**Yarım saat sonunda hangi çocuğun konumu değişmiştir ve neden?**",
    "secenekler": [
-    "Rüzgârın çok hızlı olduğu için",
-    "Rüzgârın yönünü de belirttiği için",
-    "Birim km/sa olduğu için",
-    "Rüzgâr gözle görülmediği için"
+    "Yalnız Alperen'in; parkta ilerlemiş, bankları geride bırakmıştır.",
+    "Yalnız Bartu'nun; koşu bandı ayaklarının altında hareket etmiştir.",
+    "İkisinin de; koşan herkesin yer değiştirmesi olur.",
+    "İkisinin de değil; ikisi de aynı tempoyla koşmuştur."
    ],
-   "cevap": "B",
-   "cozum": "Yön belirtilen büyüklük hızdır.",
+   "cevap": "A",
+   "cozum": "Bartu koşu bandındadır; saksının yanından ayrılmaz, salondaki konumu değişmez. Alperen park yolunda ilerlemiş, bankları geçmiştir. Yer değiştirme, konumun değişmesidir; bu yüzden yalnız Alperen yer değiştirmiştir.",
    "celdiriciler": {
-    "A": "Büyüklük kavramı belirlemez.",
-    "C": "Sürat de km/sa olabilir.",
-    "D": "İlgisizdir."
-   }
+    "B": "Bandın hareketini çocuğun yer değiştirmesi sanır; Bartu aynı yerde kalmıştır.",
+    "C": "Bacakların hareketini konum değişimi sayar, Bartu'nun saksının yanında kaldığını görmez.",
+    "D": "Aynı tempoyu konumun değişmemesi sanır; Alperen yolda ilerlemiştir."
+   },
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P40.png",
+   "gorsel_islev": "Çocukların nerede koştuğu yalnız görselden anlaşılır."
   },
   {
    "no": 41,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "birim",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "veri_yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci süratin birimini yazarken hata yapmıştır.\n\n**Aşağıdakilerden hangisi bir sürat birimi değildir?**",
+   "kok": "Limandaki yük aracı, depodan aldığı kasayı iskeleye taşıyor. Aracın izlediği yol kareli planda gösterilmiştir. Planda K kuzeyi, D doğuyu gösterir.\n\n**Aracın aldığı yol ve yer değiştirmesi hangisidir?**",
    "secenekler": [
-    "m/s",
-    "km/sa",
-    "cm/s",
-    "kg/m"
+    "120 m; 20 m, kuzeye",
+    "20 m; 120 m, kuzeye",
+    "120 m; 120 m, kuzeye",
+    "120 m; 20 m, batıya"
    ],
-   "cevap": "D",
-   "cozum": "Sürat birimi uzunluk/zaman olmalıdır.",
+   "cevap": "A",
+   "cozum": "Araç 5 kare doğuya, 2 kare kuzeye, 5 kare batıya gitmiştir: 12 kare, yani 120 m yol almıştır. İskele deponun 2 kare kuzeyindedir; yer değiştirme 20 m ve kuzeye doğrudur. Aracın sonunda batıya gitmesi yer değiştirmenin yönünü belirlemez.",
    "celdiriciler": {
-    "A": "Sürat birimidir.",
-    "B": "Sürat birimidir.",
-    "C": "Sürat birimidir."
-   }
+    "B": "İki kavramı yer değiştirir; alınan yol, yer değiştirmeden küçük olamaz.",
+    "C": "Yer değiştirmeyi izlenen yolun uzunluğu sanır, bitiş noktasını başlangıçla karşılaştırmaz.",
+    "D": "Büyüklüğü bulur ama yönü aracın son hareketine göre yazar."
+   },
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P41.png",
+   "gorsel_islev": "Yolun kareleri ve ölçek yalnız planda bulunur."
   },
   {
    "no": 42,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "hesap",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karsilastirma",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Ece evinden düz bir yolda doğuya 300 m yürüyüp markete gidiyor, sonra aynı yolda batıya 100 m yürüyüp eczaneye varıyor. Tüm yürüyüş 200 saniye sürüyor.\n\n**Ece'nin ortalama sürati ve ortalama hızı hangisidir?**",
+   "kok": "Robot yarışmasında K ve L robotları aynı anda harekete başlıyor ve 20 saniye sonra aynı anda duruyor. Hakem, robotların yollarını kareli zeminde inceliyor.\n\n**Hakem, robotların 20 saniyelik hareketi için ne yazmalıdır?**",
    "secenekler": [
-    "Sürat 1 m/s, hız 2 m/s doğu",
-    "Sürat 2 m/s, hız 2 m/s doğu",
-    "Sürat 2 m/s, hız 1 m/s doğu",
-    "Sürat 2 m/s, hız 1 m/s batı"
+    "Süratleri farklı, hızlarının büyüklüğü eşit, yönü farklıdır.",
+    "Süratleri eşit, hızlarının büyüklüğü farklı, yönü farklıdır.",
+    "Süratleri eşit, hızlarının büyüklüğü eşit, yönü aynıdır.",
+    "Süratleri eşit, hızlarının büyüklüğü eşit, yönü farklıdır."
    ],
-   "cevap": "C",
-   "cozum": "Yol 400 m → 2 m/s; yer değiştirme 200 m doğu → 1 m/s doğu.",
+   "cevap": "D",
+   "cozum": "K 3 + 1 + 1 = 5 kare, L 3 + 1 + 1 = 5 kare yol almıştır; süreler eşit olduğundan süratler eşittir. K başlangıcının 2 kare sağında ve 1 kare yukarısında, L 1 kare sağında ve 2 kare yukarısında durmuştur. Başlangıca uzaklıkları eşit ama yönleri farklıdır; hızların büyüklüğü eşit, yönü farklı olur.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Yer değiştirme 200 m'dir.",
-    "D": "Yer değiştirme doğuya doğrudur."
-   }
+    "A": "Yolların biçimi farklı olunca uzunluklarının da farklı olduğunu sanır; ikisi de 5 karedir.",
+    "B": "Bitiş yerlerinin farklı olmasını uzaklık farkı sanır; 2 ve 1 karelik kaymalar yer değiştirmiştir.",
+    "C": "Büyüklükleri doğru bulur ama K'nin daha çok sağa, L'nin daha çok yukarı bittiğini görmez."
+   },
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P42.png",
+   "gorsel_islev": "Robotların yolları ve bitiş yerleri yalnız çizimde görülür."
   },
   {
    "no": 43,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "karşılaştırma",
-   "zorluk": "orta",
+   "tip": "tanim",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Ali 100 m'yi 20 s'de, Banu 60 m'yi 10 s'de koşuyor.\n\n**Hangi öğrenci daha hızlıdır?**",
+   "kok": "Hayvanat bahçesindeki bilgi levhasında \"Kanguru 15 m/s süratle koşabilir.\" yazıyor. Küçük Defne, ağabeyine bu yazının ne anlama geldiğini soruyor.\n\n**Ağabeyi hangi açıklamayı yapmalıdır?**",
    "secenekler": [
-    "Banu; sürati 6 m/s'dir.",
-    "Ali; sürati 5 m/s'dir.",
-    "Eşit süratlidirler.",
-    "Ali; daha uzun yol koşmuştur."
+    "Kanguru koşarken 15 saniyede 1 metre yol alabilir.",
+    "Kanguru en fazla 15 metre uzağa kadar koşabilir.",
+    "Kanguru koşarken her saniyede 15 metre yol alabilir.",
+    "Kanguru hep aynı yöne doğru 15 saniye koşabilir."
    ],
-   "cevap": "A",
-   "cozum": "Ali 5, Banu 6 m/s.",
+   "cevap": "C",
+   "cozum": "Sürat, birim zamanda alınan yoldur. m/s biriminde birim zaman 1 saniye, yol ise metre ile ölçülür. 15 m/s, kangurunun her saniyede 15 metre yol alabildiğini anlatır; toplam yolu, süreyi ya da yönü bildirmez.",
    "celdiriciler": {
-    "B": "Banu'nunki daha büyüktür.",
-    "C": "5 ≠ 6.",
-    "D": "Uzun yol hızlılık göstermez."
-   }
+    "A": "Yol ile sürenin yerini değiştirir; m/s, bir saniyedeki metreyi bildirir.",
+    "B": "Sürati alınabilecek toplam yol sanır; birimdeki saniyeyi okumaz.",
+    "D": "Sayıyı süre sayar; sürat, yön bilgisi de içermez."
+   },
+   "kurgu": "KG18"
   },
   {
    "no": 44,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "tanım",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "neden_sonuc",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir arabanın göstergesi 50 km/sa gösteriyor.\n\n**Gösterge hangi büyüklüğü göstermektedir?**",
+   "kok": "Bahçedeki bir tırtıl, toprağa dikili çubuğa tırmanıyor. Tepeye ulaştıktan sonra başı aşağıda geri iniyor. Kırmızı kurdele çubuğun tam ortasına bağlıdır.\n\n**1. durumdan 3. duruma kadar tırtılın aldığı yol ile yer değiştirmesi için hangisi doğrudur?**",
    "secenekler": [
-    "Hız",
-    "Sürat",
-    "Yer değiştirme",
-    "Zaman"
+    "İkisi eşittir; tırtıl düz bir çubukta hareket etmiştir.",
+    "Yol daha büyüktür; tırtıl tepeye çıkıp geri dönmüştür.",
+    "Yer değiştirme sıfırdır; tırtıl aşağıya inmiştir.",
+    "Yer değiştirme daha büyüktür; tırtıl yukarıda kalmıştır."
    ],
    "cevap": "B",
-   "cozum": "Yönsüz değer sürattir.",
+   "cozum": "Tırtıl önce çubuğun boyu kadar yukarı çıkmış, sonra boyun yarısı kadar inmiştir; aldığı yol bir buçuk çubuk boyudur. 3. durumda çubuğun ortasındadır; yer değiştirmesi yarım çubuk boyu ve yukarı doğrudur. Yön değiştirdiği için yol daha büyüktür.",
    "celdiriciler": {
-    "A": "Yön bilgisi yoktur.",
-    "C": "Birimi farklıdır.",
-    "D": "Birimi farklıdır."
-   }
+    "A": "Düz çizgiyi eşitlik için yeterli sayar; hareketin yönü değişmiştir.",
+    "C": "İnmeyi başa dönmek sanır; tırtıl çubuğun ortasındadır.",
+    "D": "Yer değiştirmenin yoldan büyük olabileceğini sanır."
+   },
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P44.png",
+   "gorsel_islev": "Tırtılın üç durumdaki yeri yalnız görselde görülür."
   },
   {
    "no": 45,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "yön",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karsilastirma",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir atletizm pistinde iki koşucu aynı anda aynı noktadan zıt yönlere 5 m/s süratle koşmaya başlıyor.\n\n**Bu koşucularla ilgili hangisi doğrudur?**",
+   "kok": "Parktaki dört nokta, düz bir çizgi üzerinde eşit aralıklarla sıralanmıştır. Naz, Eren ve Işık kapıdan aynı anda çıkıyor ve hareketleri 5 dakika sonra aynı anda bitiyor.\n\n**Bu 5 dakikalık harekette hangi eşitlikler vardır?**",
    "secenekler": [
-    "Hızları eşittir ama süratleri farklıdır.",
-    "Süratleri eşittir ama hızları farklıdır, çünkü hareket yönleri zıttır.",
-    "Hem süratleri hem hızları eşittir.",
-    "Hem süratleri hem hızları farklıdır."
+    "Naz ile Işık'ın süratleri, Naz ile Eren'in hızları eşittir.",
+    "Naz ile Eren'in süratleri, Naz ile Işık'ın hızları eşittir.",
+    "Üçünün süratleri eşit, Eren ile Işık'ın hızları eşittir.",
+    "Naz ile Işık'ın süratleri, Eren ile Işık'ın hızları eşittir."
    ],
-   "cevap": "B",
-   "cozum": "Yön farkı hızı farklılaştırır.",
+   "cevap": "A",
+   "cozum": "İki komşu nokta arasına 1 aralık diyelim. Naz banka gidip çeşmeye döner: yol 3, yer değiştirme 1 aralık. Eren çeşmeye gider: ikisi de 1 aralık. Işık salıncağa gider: ikisi de 3 aralık. Süreler eşit olduğundan yolu eşit olan Naz ile Işık'ın süratleri, yer değiştirmesi aynı olan Naz ile Eren'in hızları eşittir.",
    "celdiriciler": {
-    "A": "Süratleri eşittir.",
-    "C": "Yönleri farklıdır.",
-    "D": "Süratleri eşittir."
-   }
+    "B": "Kavramları yer değiştirir; aynı yerde bitirmek hız, aynı yolu almak sürat eşitliği verir.",
+    "C": "Süreler eşit olunca süratlerin de eşit olduğunu sanır; Eren daha kısa yol almıştır.",
+    "D": "Sürati doğru bulur; hızda yalnız yöne bakar, yer değiştirmelerin farklı olduğunu görmez."
+   },
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P45.png",
+   "gorsel_islev": "Kimin nereye gidip döndüğü yalnız çizimde görülür."
   },
   {
    "no": 46,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "benzerlik",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "genelleme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir arabanın hareketi ile ilgili:\nI. Sürati 20 m/s'dir.\nII. Hızı 20 m/s doğudur.\nIII. 20 m/s'lik değeri yön içermez.\n\n**Hangileri hızın bir ifadesidir?**",
+   "kok": "Nurgül, \"Bir aracın sürati ile hızının büyüklüğü bazen eşit olabilir.\" cümlesini savunuyor. Arkadaşları bu cümleyi destekleyen bir kanıt istiyor.\n\n**Nurgül hangi gözlemi kanıt olarak göstermelidir?**",
    "secenekler": [
-    "Yalnız I",
-    "I ve III",
-    "Yalnız II",
-    "II ve III"
+    "Dönel kavşakta bir tam tur atan otobüsün yer değiştirmesi sıfır çıkmıştır.",
+    "Virajlı dağ yolunda giden kamyonun aldığı yol, yer değiştirmesinden uzun çıkmıştır.",
+    "Düz rayda hiç dönmeden giden trenin aldığı yol, yer değiştirmesine eşit çıkmıştır.",
+    "Düz caddede gidip geri dönen taksinin süratgöstergesi hep aynı değeri göstermiştir."
    ],
    "cevap": "C",
-   "cozum": "Yön içeren ifade hızdır.",
+   "cozum": "Sürat birim zamandaki yol, hızın büyüklüğü birim zamandaki yer değiştirmedir. Aynı sürede ikisinin eşit olması için alınan yol ile yer değiştirme eşit olmalıdır. Bu, düz çizgide ve hep aynı yönde giden cisimlerde görülür; düz raydaki tren böyledir.",
    "celdiriciler": {
-    "A": "Yön yoktur.",
-    "B": "Yön yoktur.",
-    "D": "III yön içermez."
-   }
+    "A": "Yer değiştirme sıfırken alınan yol sıfır değildir; bu gözlem eşitliği değil farkı gösterir.",
+    "B": "Yol ile yer değiştirme farklıdır; aynı sürede sürat, hızın büyüklüğünden fazla olur.",
+    "D": "Göstergenin sabit kalmasını kanıt sayar; taksi geri döndüğü için yol ile yer değiştirme farklıdır."
+   },
+   "kurgu": "KG18"
   },
   {
    "no": 47,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "benzerlik",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata_bulma",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci sürat ve hızın ortak yönlerini listeliyor.\n\n**Aşağıdakilerden hangisi sürat ve hızın bir benzerliği değildir?**",
+   "kok": "Çınar, proje panosu için sürat ile hızı karşılaştıran bir tablo hazırlıyor. Tablodaki satırlardan birinde yanlış bilgi vardır.\n\n**Yanlış satır ve doğrusu hangi seçenekte verilmiştir?**",
    "secenekler": [
-    "İkisinin de m/s birimiyle ifade edilebilmesi",
-    "İkisinin de yön bildirmesi",
-    "İkisinin de zamana bağlı hesaplanması",
-    "İkisinin de hareketin ne kadar hızlı olduğunu anlatması"
+    "3. satır; süratin karşısına \"Evet\" yazılmalıdır.",
+    "1. satır; süratin karşısına \"Evet\" yazılmalıdır.",
+    "2. satır; hızın karşısına \"Hayır\" yazılmalıdır.",
+    "4. satır; hızın karşısına \"Evet\" yazılmalıdır."
    ],
-   "cevap": "B",
-   "cozum": "Sürat yön bildirmez.",
+   "cevap": "A",
+   "cozum": "Sürat birim zamandaki alınan yoldur; bulmak için süre bilinmelidir. Çınar 3. satırda sürat için 'Hayır' yazmıştır, doğrusu 'Evet'tir. Yön yalnız hızda gerekir, m/s ikisinin de birimidir, alınan yol yalnız süratle ilgilidir; öteki satırlar doğrudur.",
    "celdiriciler": {
-    "A": "Ortak özelliktir.",
-    "C": "Ortak özelliktir.",
-    "D": "Ortak özelliktir."
-   }
+    "B": "Süratin yön bilgisi içerdiğini sanır; bu bilgi yalnız hız için gerekir.",
+    "C": "m/s'nin yalnız sürat birimi olduğunu sanır; iki kavram da bu birimle yazılır.",
+    "D": "Hızın da alınan yola göre bulunduğunu düşünür; hız yer değiştirmeyle ilgilidir."
+   },
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P47.png",
+   "gorsel_islev": "Satırlara yazılan bilgiler yalnız tabloda bulunur."
   },
   {
    "no": 48,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "kavram",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "siniflama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir hayvanat bahçesi gezisinde Can, girişten başlayıp tüm hayvanları gezerek 2 km yürüdükten sonra yeniden girişe dönüyor. Gezi 1 saat sürüyor.\n\n**Can'ın gezisi için hangisi doğrudur?**",
+   "kok": "Can Deniz, oyuncak trenini üç farklı ray düzeninde çalıştırıyor. Trenin sürati bütün raylarda aynı ve sabittir.\n\n**Trenin hızı hangi rayda, yol boyunca hiç değişmez?**",
    "secenekler": [
-    "Ortalama sürati 0, ortalama hızı 2 km/sa'tir.",
-    "Ortalama sürati ve hızı 2 km/sa'tir.",
-    "Ortalama sürati 2 km/sa, ortalama hızı 0'dır.",
-    "Ortalama sürati ve hızı 0'dır."
+    "Yalnız 1'de",
+    "2 ve 3'te",
+    "1, 2 ve 3'te",
+    "Yalnız 2'de"
    ],
-   "cevap": "C",
-   "cozum": "Yol 2 km; yer değiştirme 0.",
+   "cevap": "D",
+   "cozum": "Sürat sabit olsa da yön değişirse hız değişir. 1'de tren çember üzerinde döndüğü için, 3'te U dönüşünde yönü değiştiği için hızı değişir. 2'de ray düzdür; tren hep aynı yöne aynı süratle gider ve hızı değişmez.",
    "celdiriciler": {
-    "A": "Ters yazılmıştır.",
-    "B": "Başa dönmüştür.",
-    "D": "Yol alınmıştır."
-   }
+    "A": "Trenin sürekli dönmesini değişmezlik sanır; çemberde hareket yönü sürekli değişir.",
+    "B": "U biçimli rayın düz bölümlerine bakar; dönüşte trenin yönü değişir.",
+    "C": "Süratin sabit olmasını hızın da sabit olması sanır."
+   },
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P48.png",
+   "gorsel_islev": "Rayların biçimi yalnız görselde görülür."
   },
   {
    "no": 49,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "tanım",
+   "tip": "gorus_degerlendirme",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Öğretmen 'Birim zamanda alınan yol' ifadesini tahtaya yazıyor.\n\n**Bu ifade hangi kavramın tanımıdır?**",
+   "kok": "Spor sayfası hazırlayan öğrenciler, haberlerde \"hız\" ve \"sürat\" sözcüklerini bilimsel anlamına uygun kullanmak istiyor. Editör dört cümleden yalnız birini onaylıyor.\n\n**Editörün onayladığı cümle hangisidir?**",
    "secenekler": [
-    "Sürat",
-    "Hız",
-    "Yer değiştirme",
-    "Kuvvet"
+    "Bisikletçi, 40 kilometre süratle doğuya doğru ilerledi.",
+    "Bisikletçi, yarışı ortalama 40 km/h süratle tamamladı.",
+    "Bisikletçinin hızı, doğuya doğru 40 kilometreydi.",
+    "Bisikletçinin hızı 40 km/h idi, yönünü ise kimse bilmiyordu."
    ],
-   "cevap": "A",
-   "cozum": "Sürat birim zamanda alınan yoldur.",
+   "cevap": "B",
+   "cozum": "40 km/h değeri yön olmadan verildiğinde sürattir; 'ortalama 40 km/h süratle tamamladı' cümlesi doğrudur. Yön bildiren büyüklük sürat değil hızdır. Kilometre yalnız uzunluk birimidir. Yönü bilinmeyen harekette hız tam olarak söylenemez.",
    "celdiriciler": {
-    "B": "Hız yer değiştirmeyle tanımlanır.",
-    "C": "Zaman içermez.",
-    "D": "Hareketle ilgisi farklıdır."
-   }
+    "A": "Uzunluk birimini sürat için kullanır; süratin biriminde zaman da bulunur.",
+    "C": "Uzunluk birimini hız için kullanır; hızın biriminde zaman da bulunur.",
+    "D": "Yönü bilinmeyen bir değere hız der; yalnız büyüklük verilince sürat denir."
+   },
+   "kurgu": "KG14"
   },
   {
    "no": 50,
    "kazanim": "FB.6.2.3",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "oran yorumu",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "dy_dizisi",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Grafikte aynı yönde hareket eden K ve L'nin konum-zaman değişimi verilmiştir.\n\n**L, K'nin 5 saniyede aldığı yolu kaç saniyede alır?**",
+   "kok": "Tırmanma duvarında Elvan önce yukarı çıkıyor, sonra bir miktar inip dinlenme basamağında duruyor. Çıkış ve iniş aynı düz ip boyunca yapılmış, çizimde karışmaması için yan yana gösterilmiştir.\n\n1. Elvan'ın aldığı yol 3 m'dir.\n2. Elvan'ın yer değiştirmesi 3 m ve yukarı doğrudur.\n3. Elvan başlangıç noktasına kadar inerse yer değiştirmesi sıfır olur.\n\n**Cümlelerin doğru (D) ya da yanlış (Y) sırası hangisidir?**",
    "secenekler": [
-    "5",
-    "20",
-    "2,5",
-    "10"
+    "D, D, D",
+    "Y, Y, D",
+    "Y, D, Y",
+    "Y, D, D"
    ],
    "cevap": "D",
-   "cozum": "K 20 m alır; L 2 m/s ile 10 s'de.",
+   "cozum": "Elvan 5 m çıkmış, 2 m inmiştir; aldığı yol 7 m'dir, 1. cümle yanlıştır. Son yeri başlangıcın 5 − 2 = 3 m yukarısındadır, 2. cümle doğrudur. Başlangıca inerse ilk ve son konumu aynı olur; yer değiştirme sıfırlanır, 3. cümle doğrudur.",
    "celdiriciler": {
-    "A": "K'nin süresidir.",
-    "B": "Yol değeridir.",
-    "C": "Yarısıdır."
+    "A": "Alınan yolu başlangıç ile son yer arasındaki uzaklık sanır; yol 5 + 2 = 7 m'dir.",
+    "B": "Yer değiştirmeyi çıkılan en büyük yükseklik olan 5 m sanır.",
+    "C": "Çok yol alındığı için yer değiştirmenin sıfır olamayacağını düşünür."
    },
-   "gorsel": "gorseller/G14.png"
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P50.png",
+   "gorsel_islev": "Çıkış ve iniş uzunlukları yalnız çizimden sayılır."
   }
  ]
 }

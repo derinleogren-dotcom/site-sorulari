@@ -16,6 +16,12 @@ def tbl(baslik,satir,gen=(6.0,2.0),gw=None,fs=9):
     W=gen[0]-.25; n=len(baslik); R=[list(map(str,baslik))]+[list(map(str,r)) for r in satir]
     if gw is None: gw=[min(max(max(len(r[j]) for r in R),5),34) for j in range(n)]
     cw=[W*g/sum(gw) for g in gw]; cpi=72/(fs*.62)
+    mn=[(max(len(w)*(1.12 if i==0 else 1) for i,r in enumerate(R) for w in r[j].split() or [""])+1)/cpi+.14 for j in range(n)]  # en uzun sözcük bölünmesin
+    if sum(mn)<W:
+        for _ in range(9):
+            ac=sum(max(0,m-c) for m,c in zip(mn,cw)); bol=sum(max(0,c-m) for m,c in zip(mn,cw))
+            if ac<1e-6: break
+            cw=[m if c<m else c-(c-m)/bol*ac for m,c in zip(mn,cw)]
     rows=[["\n".join(textwrap.wrap(c,max(4,int((cw[j]-.12)*cpi)))) or "" for j,c in enumerate(r)] for r in R]
     lh=fs*1.22/72; rh=[max(c.count("\n")+1 for c in r)*lh+.13 for r in rows]; H=sum(rh)
     def f(ax):
@@ -150,21 +156,44 @@ def enerji_kartlari(kart):
 def iki_yay_grafik():
     def f(ax):
         x=[0,1,2,3,4]
-        ax.plot(x,[0,20,40,60,80],"-o",c="#2e7d32",label="A yayı"); ax.plot(x,[0,35,70,105,140],"-s",c="#6a1b9a",label="B yayı")
-        ax.set_xticks(x); ax.set_ylim(0,155); ax.set_xlabel("Yayın sıkıştırılma miktarı (cm)"); ax.set_ylabel("Topun çıktığı yükseklik (cm)")
+        ax.plot(x,[0,5,20,45,80],"-o",c="#2e7d32",label="A yayı"); ax.plot(x,[0,10,40,90,160],"-s",c="#6a1b9a",label="B yayı")
+        ax.set_xticks(x); ax.set_ylim(0,175); ax.set_xlabel("Yayın sıkıştırılma miktarı (cm)"); ax.set_ylabel("Topun çıktığı yükseklik (cm)")
         ax.grid(alpha=.35); ax.legend(fontsize=9); ax.spines[["top","right"]].set_visible(False)
     return (f,(5.4,3.0))
+
+def dron():
+    """Ekseni ikiye böler: üstte yükseklik, altta hız."""
+    def f(ax):
+        ax.axis("off"); fig=ax.figure
+        for i,(y,yl,c,tk) in enumerate((([0,30,30,10,10],"Yükseklik (m)","#1565c0",[0,10,20,30]),([3,3,6,6,0],"Hız (m/s)","#ef6c00",[0,3,6]))):
+            a=ax.inset_axes([.02+.53*i,.02,.44,.94]); a.plot([0,10,20,30,40],y,"-",c=c,lw=2.4)
+            a.set_xticks([0,10,20,30,40]); a.set_yticks(tk); a.set_ylim(0,max(tk)*1.15); a.set_xlim(0,40)
+            a.set_xlabel("Zaman (s)"); a.set_ylabel(yl); a.grid(alpha=.4); a.spines[["top","right"]].set_visible(False)
+    return (f,(6.4,2.6))
+
+def nokta4():
+    def f(ax):
+        for e,x,y in (("K",2,1),("L",2,3),("M",5,3),("N",5,1)):
+            ax.plot(x,y,"o",ms=9,c="#1565c0"); ax.text(x+.15,y+.12,e,fontsize=12,weight="bold")
+        ax.set_xlim(0,6); ax.set_ylim(0,4); ax.set_xticks(range(7)); ax.set_yticks(range(5)); ax.grid(alpha=.4)
+        ax.set_xlabel("Paketin kütlesi (kg)"); ax.set_ylabel("Rafın yerden yüksekliği (m)"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(4.8,3.0))
 
 def g2(c,gen): return (c[0],gen)
 
 # ================================================================ TEST
 # 1
-CIZ["P01"]=arabalar([("K","1000 kg","20 km/h",1.2),("L","1000 kg","50 km/h",3.0)])
-q("karşılaştırma","görselli","kolay",
-"Bir sürücü kursunda iki özdeş otomobil, düz bir pistte farklı hızlarla ilerliyor. Eğitmen otomobillerin kütlelerini ve hızlarını şemaya işledi.\n\n**Şemadaki bilgilere göre hangi otomobilin kinetik enerjisi daha büyüktür?**",
-["L; kütleleri eşitken hızı daha büyüktür.","K; hızı daha küçük olduğu için enerjisini korur.","İkisininki eşittir; kütleleri aynıdır.","L; pistte daha önde gittiği için."],
-[None,"Kinetik enerji hız azaldıkça azalır; daha yavaş giden otomobilin kinetik enerjisi daha küçüktür.","Kinetik enerji yalnız kütleye değil hıza da bağlıdır.","Kinetik enerji cismin konumuna değil, kütlesine ve hızına bağlıdır."],
-"Şemada iki otomobilin kütlesi de 1000 kg'dır; K 20 km/h, L 50 km/h hızla gitmektedir. Kütleleri eşit olan cisimlerden hızı büyük olanın kinetik enerjisi daha büyüktür; bu nedenle L'nin kinetik enerjisi büyüktür. 'İkisininki eşittir' çeldiricisi, kinetik enerjinin yalnız kütleye bağlı olduğunu sanan öğrenciyi yakalar.")
+CIZ["P55"]=tbl(["Hayvan","Kütle (kg)","Hız (m/s)"],[["Çita","50","25"],["Ceylan","25","20"],["Zebra","300","15"],["Devekuşu","100","15"]],gen=(4.6,2.0))
+q(tip='karşılaştırma',
+  kalip='görselli',
+  z='orta',
+  k='Belgesel ekibi, düz bir ovada koşan dört hayvanın kütlesini ve o andaki hızını ölçüp kaydetti.\n\n**Ekibin ölçümlerine göre hayvanların kinetik enerjileri için hangisi söylenebilir?**',
+  s=['Çitanınki ceylanınkinden büyüktür; hem kütlesi hem hızı daha büyüktür.', 'Ceylanınki zebranınkinden büyüktür; daha hızlı koştuğu için kütlesi önemsizdir.', 'Zebranınki ile devekuşununki eşittir; ikisi de aynı hızla koşmaktadır.', 'Devekuşununki zebranınkinden büyüktür; daha hafif cisimlerin enerjisi büyüktür.'],
+  cel=[None, 'Yalnız hıza bakar; zebranın kütlesi ceylanınkinin 12 katıdır, kütle göz ardı edilemez.', 'Hızların eşitliğini yeterli sayar; aynı hızda kütlesi büyük olan zebranın kinetik enerjisi daha büyüktür.', 'Kütlenin etkisini ters kurar; hızlar eşitken kütlesi küçük olanın kinetik enerjisi küçüktür.'],
+  coz='Kinetik enerji hem kütle hem hız arttıkça artar. Çita (50 kg, 25 m/s) iki ölçütte de ceylandan (25 kg, 20 m/s) üstündür; bu yüzden kinetik enerjisi kesinlikle daha büyüktür. Zebra ile devekuşunun hızları eşit, zebranın kütlesi büyüktür; zebranın kinetik enerjisi daha büyüktür.',
+  g='P55',
+  kurgu='KG1',
+  islev='Öğrenci hayvanların kütle ve hız bilgisini yalnız görselden alır.')
 
 # 2
 GEM["P02"]=("""Four equal square panels in one row, each with a thin grey border, scenes in a school playground. Panel 1: a child sits completely still at the very top of a tall slide, holding the side rails, not yet sliding. Panel 2: a boy runs fast across the flat ground of the playground, with small motion lines behind him. Panel 3: a girl stands on the ground holding a toy bow with the string pulled far back and the arrow ready, not yet released. Panel 4: a bicycle stands parked on its kickstand on the flat ground; nobody touches it. No text, letters or numbers; leave an empty band under the panels.""",["1","2","3","4"])
@@ -175,49 +204,63 @@ q("sınıflandırma","görselli","kolay",
 "Hareketinden dolayı sahip olunan enerji kinetik enerjidir. 2. karedeki çocuk düz zeminde koşmaktadır; hareketlidir ama yerden yüksekte değildir, bu yüzden yalnız kinetik enerjiye sahiptir. 1. kare en güçlü çeldiricidir; kaydırağın tepesindeki çocuğun enerjisi hareketinden değil konumundan (yükseklikten) kaynaklanır.")
 
 # 3
-CIZ["P03"]=tbl(["Cisim","Hareket ediyor mu?","Yerden yüksekte mi?","Esnemiş ya da sıkışmış mı?"],
- [["K: Düz yolda giden bisiklet","Evet","Hayır","Hayır"],["L: Raftaki vazo","Hayır","Evet","Hayır"],["M: Gökyüzünde uçan kuş","Evet","Evet","Hayır"],
-  ["N: Gerilmiş lastik","Hayır","Hayır","Evet"],["P: Yerdeki taş","Hayır","Hayır","Hayır"]],gen=(6.0,2.2))
-q("veri yorumlama","görselli","orta",
-"Fen kulübü, beş cisim hakkındaki gözlemlerini bir matris tabloya kaydetti. Yükseklik için yer, başlangıç düzeyi kabul edildi.\n\n**Matris tablodaki kayıtlara göre hem kinetik hem çekim potansiyel enerjisine sahip olan cisim hangisidir?**",
-["M","K","L","N"],
-[None,"Bisiklet hareketlidir ama yerden yüksekte değildir; yalnız kinetik enerjisi vardır.","Raftaki vazo yüksekte durur ama hareket etmez; yalnız çekim potansiyel enerjisi vardır.","Gerilmiş lastiğin esneklik potansiyel enerjisi vardır; hareket etmez ve yüksekte değildir."],
-"Kinetik enerji için cisim hareket etmeli, çekim potansiyel enerjisi için yerden yüksekte olmalıdır. Tabloda iki sütunu da 'Evet' olan tek cisim M'dir: uçan kuş hem hareketlidir hem yerden yüksektedir. L en güçlü çeldiricidir; vazonun yalnız konumundan kaynaklanan enerjisi vardır, hareket etmediği için kinetik enerjisi yoktur.")
+CIZ["P56"]=dron()
+q(tip='veri yorumlama',
+  kalip='grafikli',
+  z='orta',
+  k='Bir tarım dronu tarlanın üzerinde 40 saniye uçuyor. Dronun yerden yüksekliği ve hızı iki ayrı grafiğe aktarılıyor. Uçuş boyunca dronun kütlesi değişmiyor.\n\n**Hangi zaman aralığında dronun kinetik enerjisi değişmezken çekim potansiyel enerjisi azalmıştır?**',
+  s=['0-10 s', '10-20 s', '20-30 s', '30-40 s'],
+  cel=["Bu aralıkta hız sabittir ama yükseklik 0'dan 30 m'ye çıkar; çekim potansiyel enerjisi azalmaz, artar.", 'İki grafiği karıştırır; burada sabit olan yükseklik, değişen ise hızdır.', None, "Yükseklik 10 m'de sabittir; azalan nicelik hızdır, yani kinetik enerjidir."],
+  coz="Kinetik enerjinin değişmemesi için hız, çekim potansiyel enerjisinin azalması için yükseklik azalırken hızın sabit kalması gerekir. 20-30 s aralığında hız 6 m/s'de sabittir, yükseklik 30 m'den 10 m'ye iner. İki grafiği birlikte okumak gerekir; tek grafik yeterli değildir.",
+  g='P56',
+  kurgu='KG15',
+  islev='Öğrenci yüksekliğin ve hızın zamanla değişimini yalnız görselden alır.',
+  sira=True,
+  dogru='20-30 s')
 
 # 4
 CIZ["P04"]=raflar([("K",1,"2 kg"),("L",2,"2 kg"),("M",2,"4 kg"),("N",3,"4 kg")],gen=(6.0,2.8))
 q("deney tasarımı","görselli","kolay",
 "Zehra, çekim potansiyel enerjisinin yüksekliğe bağlı olup olmadığını araştırmak istiyor. Laboratuvardaki dört topun kütlelerini ve bulundukları rafların yüksekliklerini şemaya işledi.\n\n**Zehra, şemadaki toplardan hangi ikisini karşılaştırmalıdır?**",
-["K ve L","L ve M","K ve N","M ve L"],
-[None,"L ve M aynı yüksekliktedir, kütleleri farklıdır; bu ikili kütlenin etkisini gösterir.","K ve N'de hem kütle hem yükseklik farklıdır; sonuç hangi değişkene bağlanacağı belirsizdir.","M ve L aynı yükseklikte olduğundan yüksekliğin etkisini göstermez."],
-"Yüksekliğin etkisini görmek için kütleleri eşit, yükseklikleri farklı iki top seçilmelidir. Şemada K (1 m) ve L (2 m) toplarının ikisi de 2 kg'dır; tek fark yüksekliktir. 'L ve M' en güçlü çeldiricidir; orada yükseklik aynı, kütle farklıdır ve kütlenin etkisi incelenir.")
+["K ve L","L ve M","K ve N","K ve M"],
+[None,"L ve M aynı yüksekliktedir, kütleleri farklıdır; bu ikili kütlenin etkisini gösterir.","K ve N'de hem kütle hem yükseklik farklıdır; sonucun hangi değişkenden kaynaklandığı anlaşılmaz.","K ve M'nin yükseklikleri farklıdır ama kütleleri de farklıdır (2 kg ve 4 kg); yalnız yüksekliğin etkisi görülmez."],
+"Yüksekliğin etkisini görmek için kütleleri eşit, yükseklikleri farklı iki top seçilmelidir. Şemada K (1 m) ve L (2 m) toplarının ikisi de 2 kg'dır; tek fark yüksekliktir. 'L ve M' en güçlü çeldiricidir; orada yükseklik aynı, kütle farklıdır ve kütlenin etkisi incelenir.",kurgu='KG11')
 
 # 5
 GEM["P05"]=("""Single wide landscape scene, side view, flat textbook style: a large concrete dam wall in the middle holds back a big lake on the left side; the lake surface is high, near the top of the dam. On the right side, far below, a narrow river flows out from the bottom of the dam through a small opening and continues through a valley. A small power station building sits at the base of the dam on the right. Mountains in the background. No people. No text, letters or numbers.""",[])
-q("neden-sonuç","görselli","kolay",
-"Mühendislik gezisinde öğrenciler bir barajı inceledi. Rehber, suyun barajın arkasında yüksekte biriktirildiğini ve barajın dibindeki santrale doğru akıtıldığını anlattı.\n\n**Barajın arkasında biriken suyun enerji depolamasının nedeni nedir?**",
-["Su yerden yüksekte tutulduğu için çekim potansiyel enerjisine sahiptir.",
- "Su gölde hareketsiz durduğu için kinetik enerjisi en büyüktür.",
- "Su sıkıştırıldığı için esneklik potansiyel enerjisine sahiptir.",
- "Suyun enerjisi yalnız santrale ulaştığında oluşur."],
-[None,"Hareketsiz cismin kinetik enerjisi yoktur; kinetik enerji hareketten kaynaklanır.","Göldeki su sıkıştırılmış ya da esnetilmiş bir cisim değildir.","Su, santrale ulaşmadan önce de yüksekteki konumu nedeniyle enerjiye sahiptir."],
-"Barajın arkasındaki göl, nehrin aktığı vadinin çok üstündedir. Yerden yüksekte bulunan cisimler konumlarından dolayı çekim potansiyel enerjisine sahiptir; baraj suyu yüksekte tutarak bu enerjiyi depolar. 'Hareketsiz durduğu için kinetik enerjisi en büyüktür' çeldiricisi, hareket ile kinetik enerji arasındaki ilişkiyi ters kuran öğrenciyi yakalar.")
+q(tip='karşılaştırma',
+  kalip='görselli',
+  z='orta',
+  k='Mühendislik gezisindeki öğrenciler, eşit kütlede iki su örneğini karşılaştırıyor: K örneği barajın arkasındaki gölün durgun yüzeyinden, L örneği barajın dibinden çıkıp akan nehirden alınmıştır. Nehir yatağı başlangıç düzeyi kabul ediliyor.\n\n**Örnekler alınmadan hemen önceki durumlarına göre K ve L sularının enerjileri nasıl karşılaştırılır?**',
+  s=["K'nin çekim potansiyel enerjisi, L'nin kinetik enerjisi daha büyüktür.", "K'nin hem çekim potansiyel enerjisi hem kinetik enerjisi daha büyüktür.", "L'nin hem çekim potansiyel enerjisi hem kinetik enerjisi daha büyüktür.", "K'nin kinetik enerjisi, L'nin çekim potansiyel enerjisi daha büyüktür."],
+  cel=[None, 'Yüksekteki suyun her enerjisini büyük sanır; durgun suyun kinetik enerjisi yoktur.', 'Akan suyun her enerjisini büyük sanır; nehirdeki su göl yüzeyinden çok daha alçaktadır.', 'Hareketi konumla, konumu hareketle ilişkilendirir; iki enerji türünün kaynağını yer değiştirir.'],
+  coz='Eşit kütledeki sulardan göl yüzeyindeki çok daha yüksekte olduğu için çekim potansiyel enerjisi daha büyüktür. Göl yüzeyindeki su durgun, nehirdeki su hareketlidir; bu yüzden kinetik enerjisi büyük olan nehir suyudur.',
+  g='P05',
+  kurgu='KG1',
+  islev='Öğrenci göl yüzeyi ile nehrin yükseklik farkını yalnız görselden alır.')
 
 # 6
-CIZ["P06"]=yay_ciz([("K","normal",""),("L","sikisik","2 cm sıkışık"),("M","cok_sikisik","4 cm sıkışık")])
-q("karşılaştırma","görselli","orta",
-"Bir oyuncak tasarımcısı, özdeş üç yayın önüne birer tahta blok koyup yayları farklı miktarlarda sıkıştırdı. Kesikli çizgi yayların serbest uzunluğunu göstermektedir.\n\n**Şemadaki yayların esneklik potansiyel enerjileri için hangisi doğrudur?**",
-["K'nin esneklik potansiyel enerjisi yoktur, en büyük enerji M'dedir.","Üç yayın esneklik potansiyel enerjisi eşittir.",
- "K'nin enerjisi en büyüktür; çünkü en uzun yaydır.","M'nin enerjisi en küçüktür; çünkü en kısa yaydır."],
-[None,"Yaylar özdeş olsa da farklı miktarlarda sıkışmıştır; enerjileri de farklıdır.","K serbest uzunluğundadır; esnemediği ve sıkışmadığı için esneklik potansiyel enerjisi yoktur.","Yay ne kadar çok sıkışırsa o kadar çok enerji depolar; en kısa olan M en çok sıkışandır."],
-"Esneklik potansiyel enerjisi, esnek bir cismin sıkışması ya da gerilmesiyle depolanır ve sıkışma miktarı arttıkça artar. K kesikli çizgiye kadar uzanır; sıkışmamıştır, bu yüzden esneklik potansiyel enerjisi yoktur. M, 4 cm ile en çok sıkışan yaydır. 'K'nin enerjisi en büyüktür' çeldiricisi, uzunluğu enerjiyle karıştıran öğrenciyi yakalar.")
+GEM["P70"]=('Three equal panels in one row, each with a thin grey border, close-up side view of the same wooden clothes peg with a visible metal coil spring, same scale in all panels. Panel 1: the peg lies untouched on a white table, its jaws fully closed. Panel 2: the peg grips the edge of one thin piece of cloth, its jaws open only as much as the cloth thickness. Panel 3: a thumb and forefinger squeeze the two handles completely together so the jaws are opened as wide as possible, nothing between the jaws. No arrows, no glow, no highlighting. No text, letters or numbers; leave an empty band under the panels.',['1', '2', '3'])
+q(tip='karşılaştırma',
+  kalip='görselli',
+  z='orta',
+  k='Bir terzi, metal yaylı aynı mandalı üç farklı durumda fotoğraflıyor ve yayda depolanan esneklik potansiyel enerjisini karşılaştırıyor.\n\n**Mandalın yayında en çok enerji hangi durumda ve hangi nedenle depolanmıştır?**',
+  s=["3'te; mandalın kolları sonuna kadar sıkıldığı için yay en çok biçim değiştirmiştir.", "2'de; mandal kumaşı tuttuğu ve kumaşa kuvvet uyguladığı için yay en çok enerjiyi depolar.", "1'de; mandalın ağzı kapalı olduğu için yay en sıkışık durumundadır.", 'Üçünde de eşittir; aynı mandal kullanıldığı için yayın depoladığı enerji değişmez.'],
+  cel=[None, 'Yayın iş görmesini enerji miktarı sanır; ince kumaşta mandal çok az açılmıştır, yay 3. durumdakinden az biçim değiştirmiştir.', 'Ağzın kapalı olmasını yayın sıkışması sanır; mandal kapalıyken yay en az zorlanan durumundadır.', 'Enerjiyi yalnız yayın türüne bağlar; aynı yay farklı miktarda biçim değiştirince farklı enerji depolar.'],
+  coz='Esnek bir cisim ne kadar çok biçim değiştirirse o kadar çok esneklik potansiyel enerjisi depolar. Ağzı en çok açılan mandalın yayı en çok zorlanmıştır; bu 3. durumdur. 1. durumda ağız kapalı, 2. durumda ince kumaş kadar aralıktır.',
+  g='P70',
+  kurgu='KG2',
+  islev='Öğrenci mandalın her durumda ne kadar açıldığını yalnız görselden alır.')
 
 # 7
-q("görüş değerlendirme","bağlam","kolay",
-"Ders sırasında masanın üstünde duran bir elma hakkında öğrenciler şu görüşleri bildirdi:\nAsli: Elma hareket etmediği için hiç enerjisi yoktur.\nTaylan: Elma, yere göre yüksekte olduğu için çekim potansiyel enerjisine sahiptir.\nGizem: Elmanın kinetik enerjisi, potansiyel enerjisinden büyüktür.\nUfuk: Elma yuvarlak olduğu için esneklik potansiyel enerjisi vardır.\n\n**Yer, başlangıç düzeyi kabul edildiğinde hangi öğrencinin görüşü doğrudur?**",
-["Taylan","Asli","Gizem","Ufuk"],
-[None,"Hareketsiz cisimlerin kinetik enerjisi yoktur ama konumlarından dolayı potansiyel enerjileri olabilir.","Elma hareket etmediği için kinetik enerjisi sıfırdır.","Esneklik potansiyel enerjisi biçimin yuvarlak olmasından değil, sıkışma ya da gerilmeden kaynaklanır."],
-"Masadaki elma yere göre yüksektedir; bu konum nedeniyle çekim potansiyel enerjisine sahiptir. Elma hareket etmediğinden kinetik enerjisi yoktur, sıkışmış ya da gerilmiş de değildir. Asli'nin görüşü en güçlü çeldiricidir; 'duran cismin enerjisi olmaz' yanılgısı potansiyel enerjiyi gözden kaçırır.")
+q(tip='görüş değerlendirme',
+  kalip='bağlam',
+  z='kolay',
+  k='Ayakkabı tasarımcısı Mine, bir köpük tabanı ve bir parça oyun hamurunu parmağıyla aynı miktarda bastırıyor. Parmağını çekince köpük eski biçimine dönüyor, hamur ezik kalıyor. Öğrenciler, basılı durumdaki iki malzeme için şunları söylüyor:\nDuru: Köpük esneklik potansiyel enerjisi depolamıştır; bırakılınca eski biçimine dönmesi bunu gösterir.\nEren: İkisi de aynı miktarda ezildiği için eşit esneklik potansiyel enerjisi depolamıştır.\nSelin: Hamur daha çok enerji depolamıştır; ezik kalması enerjiyi içinde tuttuğunu gösterir.\nOğuz: İkisi de enerji depolamamıştır; bu enerji yalnız metal yaylarda bulunur.\n\n**Gözleme dayanarak doğru açıklama yapan öğrenci kimdir?**',
+  s=['Duru', 'Eren', 'Selin', 'Oğuz'],
+  cel=[None, 'Yalnız ezilme miktarına bakar; eski biçimine dönmeyen hamur esnek davranmamıştır.', 'Biçimin bozuk kalmasını enerji depolama sanır; depolanan enerji hamuru eski biçimine döndürürdü.', 'Esnekliği metal yaylarla sınırlar; köpük, lastik gibi maddeler de esnektir.'],
+  coz='Esneklik potansiyel enerjisi, biçimi değişen ve bırakılınca eski biçimine dönen esnek cisimlerde depolanır. Köpük geri döndüğü için basılıyken bu enerjiye sahiptir. Hamur ezik kaldığından bu enerjiyi depolayan esnek bir cisim gibi davranmamıştır.',
+  kurgu='KG14')
 
 # 8
 CIZ["P07"]=g2(cubuk(["0,5 m","1 m","1,5 m","2 m"],[1.2,2.3,3.5,4.6],"Kumda oluşan çukurun derinliği (cm)",renk="#ffcc80",ylim=(0,5.5)),(5.0,3.0))
@@ -229,15 +272,17 @@ q("deney yorumlama","grafikli","orta",
 "Grafikte bırakma yüksekliği 0,5 m'den 2 m'ye çıktıkça çukur derinliği 1,2 cm'den 4,6 cm'ye artmıştır. Aynı bilye kullanıldığı için bu artış yalnız yüksekliğe bağlanabilir: daha yüksekteki bilyenin çekim potansiyel enerjisi daha büyüktür. 'Kütle arttıkça' çeldiricisi, deneyde sabit tutulan değişkeni değişmiş sanan öğrenciyi yakalar.")
 
 # 9
-CIZ["P08"]=tbl(["Bilye","Kütle (g)","Bırakma yüksekliği (m)","Çukur derinliği (cm)"],[["Cam","20","1","1,1"],["Çelik","60","1","2,8"],["Kurşun","120","1","4,9"]],gen=(5.4,1.6))
-q("hipotez sınama","görselli","orta",
-"Volkan, 'Aynı yükseklikteki cisimlerden kütlesi büyük olanın çekim potansiyel enerjisi daha büyüktür.' hipotezini sınamak için üç bilyeyi kum havuzuna bıraktı ve sonuçları tabloya yazdı.\n\n**Volkan'ın tablosu, hipotezi için ne göstermektedir?**",
-["Hipotezi destekler; kütle arttıkça aynı yükseklikten bırakılan bilyenin açtığı çukur derinleşmiştir.",
- "Hipotezi desteklemez; bilyeler farklı maddelerden yapıldığı için sonuç değerlendirilemez.",
- "Hipotezi destekler; yükseklik arttıkça çukur derinleşmiştir.",
- "Hipotezi desteklemez; en hafif bilye en derin çukuru açmıştır."],
-[None,"Bilyelerin maddesi farklıdır ama hipotez kütleyle ilgilidir; kütle farkı bu maddelerle sağlanmıştır.","Bu deneyde yükseklik 1 m'de sabittir; değişen kütledir.","Tabloya göre en derin çukuru en ağır olan kurşun bilye açmıştır."],
-"Tabloda üç bilye de 1 m'den bırakılmıştır; yükseklik sabittir. Kütle 20 g'dan 120 g'a çıktıkça çukur derinliği 1,1 cm'den 4,9 cm'ye artmıştır. Bu, aynı yükseklikte kütlesi büyük olan cismin çekim potansiyel enerjisinin daha büyük olduğunu gösterir ve hipotezi destekler. 'Yükseklik arttıkça' çeldiricisi, sabit tutulan değişkeni değişen sanan öğrenciyi yakalar.")
+CIZ["P57"]=tbl(["Atış","Topun kütlesi (kg)","Topun hızı (m/s)","Devrilen labut sayısı"],[["K","4","5","3"],["L","6","5","4"],["M","6","8","9"],["N","4","8","7"]],gen=(5.6,2.0))
+q(tip='hipotez sınama',
+  kalip='görselli',
+  z='orta',
+  k="Bovling oynayan öğrenciler, 'Aynı hızla atılan toplardan kütlesi büyük olanın kinetik enerjisi daha büyüktür.' hipotezini sınıyor. Topun devirdiği labut sayısını kinetik enerjinin göstergesi kabul edip dört atışı kaydediyorlar.\n\n**Kayıtlardaki hangi atış çiftleri bu hipotezi destekleyen kanıttır?**",
+  s=['K-L ve N-M', 'K-N ve L-M', 'K-M ve N-L', 'K-L ve K-N'],
+  cel=[None, 'Bu çiftlerde kütleler eşit, hızlar farklıdır; hızın etkisini gösterir.', 'Bu çiftlerde kütle de hız da farklıdır; sonuç tek bir değişkene bağlanamaz.', "K-L uygundur ama K-N'de kütleler eşittir; bu çift hızın etkisini gösterir."],
+  coz="Hipotez kütleyle ilgilidir; kanıt için hızları eşit, kütleleri farklı atışlar gerekir. K-L'de hız 5 m/s, N-M'de hız 8 m/s'dir. İki çiftte de 6 kg'lık top 4 kg'lıktan daha çok labut devirmiştir (4'e 3, 9'a 7); bu sonuç hipotezi destekler.",
+  g='P57',
+  kurgu='KG18',
+  islev='Öğrenci atışların kütle, hız ve labut verilerini yalnız görselden alır.')
 
 # 10
 GEM["P09"]=("""Two equal panels side by side, side view, in a carpentry workshop. In both panels a carpenter's hand holds the same hammer above the same nail standing upright in a wooden board on a workbench; only the height of the hammer head differs. Panel 1: the hammer head is held a short distance (about one hand-width) above the nail head. Panel 2: the hammer head is raised high, about three times higher than in panel 1, above the same nail. A faint dashed vertical line from the nail head up to the hammer head in each panel. No text, letters or numbers; leave an empty band under the panels.""",["1. konum","2. konum"])
@@ -288,13 +333,14 @@ q("hipotez sınama","grafikli","orta",
 "Grafikte araba 1 m/s hızla çarptığında blok 3 cm, 5 m/s hızla çarptığında 75 cm kaymıştır. Aynı araba kullanıldığı için kütle sabittir; bloğun daha uzağa kayması, hız arttıkça arabanın kinetik enerjisinin arttığını gösterir. 'Sınanamaz' çeldiricisi, kontrol değişkenini deneyin eksiği sanan öğrenciyi yakalar.")
 
 # 15
-CIZ["P13"]=kartlar([("K","Topu farklı yüksekliklerden kum havuzuna bırakmak"),("L","Kumu düzleyip yüzeyini pürüzsüz hâle getirmek"),
-                    ("M","Çukurların derinliklerini cetvelle ölçüp tabloya yazmak"),("N","Yükseklik arttıkça çukurun nasıl değiştiğine karar vermek")])
-q("süreç sıralama","görselli","kolay",
-"Okulun bilim şenliğinde Cansu, çekim potansiyel enerjisinin yüksekliğe bağlılığını gösteren bir deney yapacak. Deney adımlarını kartlara yazdı ama kartlar karıştı.\n\n**Cansu'nun kartları hangi sırayla uygulaması gerekir?**",
-["L - K - M - N","K - L - M - N","L - M - K - N","L - K - N - M"],
-[None,"Kum düzlenmeden bırakılan topun açtığı çukur doğru ölçülemez.","Çukurlar, top bırakılmadan ölçülemez.","Karar, ölçümler tabloya yazıldıktan sonra verilir."],
-"Önce kum düzlenir (L), sonra top farklı yüksekliklerden bırakılır (K). Oluşan çukurların derinlikleri ölçülüp tabloya yazılır (M) ve en son verilerden sonuç çıkarılır (N). 'L - K - N - M' çeldiricisi, ölçüm yapmadan sonuca varmaya çalışan öğrenciyi yakalar.")
+q(tip='süreç sıralama',
+  kalip='bağlam',
+  z='kolay',
+  k='Can, yerde duran yaylı oyuncak kurbağaya önce hiç dokunmuyor. Sonra kurbağayı eliyle yere bastırıp yayını sıkışık tutuyor. Elini çekince kurbağa yukarı sıçrıyor. Can, kurbağanın enerjisini üç kartla gösteriyor:\nK: Yalnız esneklik potansiyel enerjisi var.\nL: Kinetik ve çekim potansiyel enerjisi var.\nM: Bu üç enerji türünden hiçbiri yok.\nYer, başlangıç düzeyidir.\n\n**Kartların, dokunulmadan bekleme, basılı tutulma ve havada yükselme anlarına göre sırası nasıldır?**',
+  s=['M - K - L', 'K - M - L', 'M - L - K', 'L - K - M'],
+  cel=[None, 'Dokunulmayan kurbağanın yayını sıkışık sanır; yay ancak basılınca enerji depolar.', 'Basılı tutulan kurbağayı hareketli sanır; o anda kurbağa durur, yalnız yayı sıkışıktır.', 'Sıralamayı sondan başa kurar; ilk anda kurbağa ne hareketli ne de yüksektedir.'],
+  coz='Dokunulmadan yerde duran kurbağa hareketsizdir, yüksekte değildir ve yayı sıkışmamıştır (M). Basılı tutulurken yay sıkışır, kurbağa hareketsiz ve yerdedir (K). Sıçrayınca hem hareketli hem yerden yüksekte olur (L).',
+  kurgu='KG17')
 
 # 16
 GEM["P14"]=("""Four equal square panels in one row, each with a thin grey border, each showing one toy or object on a plain white table, side view. Panel 1: a wooden slingshot held by a child's hand with the rubber band pulled far back holding a small soft ball. Panel 2: a closed jack-in-the-box toy with the lid latched shut; a cut-away window on its side shows the coiled spring squeezed tightly inside. Panel 3: a wind-up toy car with its large key turned; a cut-away window shows a tightly wound flat spiral spring. Panel 4: a soft sponge ball simply lying on the table, round and not squeezed by anything. No text, letters or numbers; leave an empty band under the panels.""",["1","2","3","4"])
@@ -308,9 +354,9 @@ q("olumsuz kök","görselli","orta",
 CIZ["P15"]=arabalar([("K","800 kg","60 km/h",2.4),("L","1600 kg","30 km/h",1.2),("M","1600 kg","60 km/h",2.4)])
 q("deney tasarımı","görselli","orta",
 "Trafik güvenliği dersinde öğretmen, üç aracın kütlelerini ve hızlarını şemada gösterdi. Öğrencilerden kinetik enerjinin kütleye bağlı olduğunu gösterecek iki aracı seçmelerini istedi.\n\n**Öğrenciler şemadaki hangi iki aracı seçmelidir?**",
-["K ve M","K ve L","L ve M","Üç araç da gereklidir."],
-[None,"K ve L'de hem kütle hem hız farklıdır; etki ayrılamaz.","L ve M'nin kütleleri aynıdır, hızları farklıdır; bu ikili hızın etkisini gösterir.","Kütlenin etkisini görmek için yalnız kütlesi farklı, hızı aynı iki araç yeterlidir."],
-"Kütlenin etkisini göstermek için hızları eşit, kütleleri farklı iki araç karşılaştırılmalıdır. K ve M'nin hızları 60 km/h'tir; kütleleri 800 kg ve 1600 kg'dır. 'L ve M' en güçlü çeldiricidir; bu ikilide kütle sabit, hız farklı olduğundan hızın etkisi incelenir.")
+["K ve M","K ve L","L ve M","K, L ve M"],
+[None,"K ve L'de hem kütle hem hız farklıdır; etki ayrılamaz.","L ve M'nin kütleleri aynıdır, hızları farklıdır; bu ikili hızın etkisini gösterir.","Üç aracın hepsini almak gerektiğini sanır; L'nin hızı farklı olduğu için sonuca hızın etkisi de karışır."],
+"Kütlenin etkisini göstermek için hızları eşit, kütleleri farklı iki araç karşılaştırılmalıdır. K ve M'nin hızları 60 km/h'tir; kütleleri 800 kg ve 1600 kg'dır. 'L ve M' en güçlü çeldiricidir; bu ikilide kütle sabit, hız farklı olduğundan hızın etkisi incelenir.",kurgu='KG11')
 
 # 18
 CIZ["P16"]=tbl(["No","İfade","Ozan'ın cevabı"],
@@ -332,13 +378,17 @@ q("varsayım","bağlam","zor",
 "Kinetik enerji kütle ve hıza bağlıdır; yolcuların kütlesi ve asansörün hızı değişmediğinden kinetik enerjileri sabit kalır. Çekim potansiyel enerjisi yüksekliğe bağlıdır; asansör aşağı indikçe yükseklik, dolayısıyla potansiyel enerji azalır. 'İki enerji de değişmezdi' çeldiricisi, sabit hızı her şeyin sabit kalması sanan öğrenciyi yakalar.")
 
 # 20
-CIZ["P17"]=tbl(["Deneme","Lastiğin gerilme miktarı (cm)","Kâğıt topun gittiği uzaklık (m)"],[["1","2","0,9"],["2","4","1,8"],["3","6","2,6"],["4","8","3,5"]],gen=(5.4,1.9))
-q("deney yorumlama","görselli","orta",
-"Bilim kulübünden Serkan, aynı lastiği farklı miktarlarda gerip aynı kâğıt topu fırlattı. Topun gittiği uzaklığı, gerilmiş lastikte depolanan enerjinin göstergesi olarak kullandı.\n\n**Serkan'ın tablosundaki ölçümlerden hangi sonuç çıkarılabilir?**",
-["Lastik daha çok gerildikçe depoladığı esneklik potansiyel enerjisi artmıştır.","Topun kütlesi arttıkça gittiği uzaklık artmıştır.",
- "Lastiğin gerilme miktarı topun gittiği uzaklığı etkilememiştir.","Lastik az gerildiğinde daha çok enerji depolamıştır."],
-[None,"Her denemede aynı kâğıt top kullanılmıştır; kütle değişmemiştir.","Gerilme 2 cm'den 8 cm'ye çıkınca uzaklık 0,9 m'den 3,5 m'ye çıkmıştır.","En az gerilmede top en kısa uzaklığa gitmiştir."],
-"Tabloda gerilme miktarı arttıkça topun gittiği uzaklık da düzenli olarak artmıştır. Aynı lastik ve aynı top kullanıldığı için bu artış gerilme miktarına bağlanır: lastik daha çok gerildikçe daha çok esneklik potansiyel enerjisi depolar. 'Kütle arttıkça' çeldiricisi, sabit tutulan değişkeni değişmiş sanan öğrenciyi yakalar.")
+CIZ["P58"]=tbl(["Deneme","Tokmağın kütlesi (kg)","Bırakma yüksekliği (m)","Kazığın batma miktarı (cm)"],[["1","200","1","2"],["2","200","2","4"],["3","400","1","4"],["4","400","2","?"]],gen=(6.0,2.1))
+q(tip='deney yorumlama',
+  kalip='görselli',
+  z='orta',
+  k='İnşaat ekibi, zemine kazık çakmak için ağır bir tokmağı belli bir yükseklikten kazığın üzerine bırakıyor. Her denemede aynı kazık türü ve aynı zemin kullanılıyor. 4. denemenin ölçümü henüz yapılmamıştır.\n\n**Ekibin ilk üç ölçümüne göre 4. denemede kazığın batma miktarı için hangi öngörü uygundur?**',
+  s=["4 cm'den fazla olur; 2. denemeye göre kütle, 3. denemeye göre yükseklik artmıştır.", '4 cm olur; tokmağın kütlesi 3. denemedekiyle aynı olduğu için sonuç değişmez.', '2 cm ile 4 cm arasında olur; iki etki birbirini kısmen azaltır.', "2 cm'den az olur; tokmak ağırlaştıkça kazığa daha az enerji aktarır."],
+  cel=[None, "Yalnız kütleye bakar; yükseklik 1 m'den 2 m'ye çıkınca çekim potansiyel enerjisi de artar.", 'Kütle ile yüksekliğin birbirini azalttığını sanır; ikisi de çekim potansiyel enerjisini artırır.', 'Kütlenin etkisini ters kurar; 1 ve 3. denemeler kütle artınca batmanın arttığını gösterir.'],
+  coz="1 ve 2. denemeler yüksekliğin, 1 ve 3. denemeler kütlenin artmasıyla kazığın daha çok battığını gösterir. 4. denemede ikisi de büyük değerdedir. Tokmağın çekim potansiyel enerjisi 2 ve 3. denemelerdekinden büyük olacağı için batma 4 cm'yi geçer.",
+  g='P58',
+  kurgu='KG5',
+  islev='Öğrenci tokmağın kütle, yükseklik ve batma verilerini yalnız görselden alır.')
 
 # 21
 GEM["P18"]=("""Two equal panels side by side in an orchard, side view, same apple tree. Panel 1: a ripe red apple hangs still on a branch high in the tree, well above the ground. Panel 2: the same kind of apple lies still on the grass directly under the tree. A boy and a girl stand next to the tree in both panels, looking at the apple. No motion lines anywhere. No text, letters or numbers; leave an empty band under the panels.""",["1. kare","2. kare"])
@@ -382,7 +432,7 @@ q("neden-sonuç","görselli","kolay",
 ["Kinetik enerji; hava hareket hâlindedir.","Çekim potansiyel enerjisi; hava yerden yüksektedir.",
  "Esneklik potansiyel enerjisi; hava sıkışmıştır.","Kinetik enerji; kanatlar yerden yüksektedir."],
 [None,"Kanatları iten şey havanın yüksekliği değil hareketidir.","Rüzgârdaki hava sıkıştırılmış bir yay gibi değildir; hareketi önemlidir.","Enerji türü doğru, gerekçe yanlıştır; kinetik enerji yükseklikten değil hareketten kaynaklanır."],
-"Rüzgâr, hareket eden havadır. Hareket eden her cisim gibi rüzgâr da kinetik enerjiye sahiptir ve bu enerjiyle türbin kanatlarını döndürür. Son seçenek en güçlü çeldiricidir: enerji türünü doğru bulan ama kinetik enerjiyi yükseklikle açıklayan öğrenciyi yakalar.")
+"Rüzgâr, hareket eden havadır. Hareket eden her cisim gibi rüzgâr da kinetik enerjiye sahiptir ve bu enerjiyle türbin kanatlarını döndürür. D seçeneği en güçlü çeldiricidir: enerji türünü doğru bulan ama kinetik enerjiyi yükseklikle açıklayan öğrenciyi yakalar.")
 
 # 26
 GEM["P22"]=("""Single scene in a gymnastics hall, side view: a round trampoline with a black elastic bed. A girl in a sports outfit is at the lowest point of her bounce: her feet press the bed deeply downward so that the bed is stretched into a deep V shape, the springs around the frame are visibly stretched long. She is momentarily still at this lowest point, knees bent; no motion lines. A coach stands nearby. No text, letters or numbers.""",[])
@@ -395,7 +445,7 @@ q("görüş değerlendirme","görselli","orta",
 # 27
 GEM["P23"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: a shallow tray of smooth damp sand; three balls of exactly the same size but different materials (a steel ball, a wooden ball, a plastic ball); a vertical metre stick on a small stand; a ruler; a stopwatch; a small thermometer. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 q("deney tasarımı","görselli","kolay",
-"Hande, kütlenin çekim potansiyel enerjisine etkisini kum havuzu deneyiyle incelemek istiyor. Masaya hazırladığı malzemeler fotoğraflandı.\n\n**Hande bu deneyde hangi değişkeni sabit tutmalıdır?**",
+"Hande, kütlenin çekim potansiyel enerjisine etkisini kum havuzu deneyiyle incelemek istiyor. Masaya hazırladığı malzemeler görselde gösterilmiştir.\n\n**Hande bu deneyde hangi değişkeni sabit tutmalıdır?**",
 ["Topların bırakıldığı yüksekliği","Topların kütlesini","Çukurların derinliğini","Topların yapıldığı maddeyi"],
 [None,"Kütle bu deneyin bağımsız değişkenidir; değiştirilmesi gerekir.","Çukur derinliği ölçülen bağımlı değişkendir; sabit tutulamaz.","Topların maddesi kütleyi değiştirmek için farklı seçilmiştir."],
 "Deneyde kütlenin etkisi incelenecektir; bu yüzden kütleleri farklı toplar (çelik, tahta, plastik) kullanılır. Ölçülen değişken çukur derinliğidir. Sonucun yalnız kütleye bağlanabilmesi için toplar aynı yükseklikten bırakılmalıdır; metre çubuğu bu amaçla masadadır. Kronometre ve termometre bu deney için gereksizdir. 'Topların kütlesini' çeldiricisi, bağımsız değişkeni kontrol değişkeni ile karıştırır.")
@@ -403,10 +453,10 @@ q("deney tasarımı","görselli","kolay",
 # 28
 GEM["P24"]=("""Three equal panels in one row, side view, each showing the same shallow tray of smooth sand on the floor and a vertical metre stick standing beside it. In each panel one ball of the same size hangs from a hand exactly at the same height next to the metre stick, about to be dropped into the sand: Panel 1: a shiny steel ball; Panel 2: a light-brown wooden ball; Panel 3: a white plastic ball. A thin dashed horizontal line runs across all three panels at the release height. No text, letters or numbers; leave an empty band under the panels.""",["Çelik","Tahta","Plastik"])
 q("deney tasarımı","görselli","orta",
-"Fen kulübünden Sarp, aynı büyüklükteki üç topu kum havuzuna bırakıp oluşan çukurların derinliğini ölçecek. Hazırladığı düzenekler fotoğraflandı.\n\n**Sarp'ın düzenekleriyle çekim potansiyel enerjisinin hangi değişkene bağlılığı incelenmektedir?**",
+"Fen kulübünden Sarp, aynı büyüklükteki üç topu kum havuzuna bırakıp oluşan çukurların derinliğini ölçecek. Hazırladığı düzenekler görselde gösterilmiştir.\n\n**Sarp'ın düzenekleriyle çekim potansiyel enerjisinin hangi değişkene bağlılığı incelenmektedir?**",
 ["Kütleye","Yüksekliğe","Hıza","Topun büyüklüğüne"],
 [None,"Kesikli çizgi üç topun aynı yükseklikten bırakılacağını göstermektedir; yükseklik sabittir.","Toplar serbest bırakılacaktır; hız bu düzenekte değiştirilen bir değişken değildir.","Toplar aynı büyüklüktedir; büyüklük sabit tutulmuştur."],
-"Fotoğraflarda üç top aynı büyüklüktedir ve kesikli çizgiyle gösterilen aynı yükseklikte tutulmaktadır. Toplar çelik, tahta ve plastikten yapıldığı için kütleleri farklıdır; değiştirilen değişken kütledir. 'Yüksekliğe' çeldiricisi, düzenekte sabit tutulan yüksekliği bağımsız değişken sanan öğrenciyi yakalar.")
+"Görsellerde üç top aynı büyüklüktedir ve kesikli çizgiyle gösterilen aynı yükseklikte tutulmaktadır. Toplar çelik, tahta ve plastikten yapıldığı için kütleleri farklıdır; değiştirilen değişken kütledir. 'Yüksekliğe' çeldiricisi, düzenekte sabit tutulan yüksekliği bağımsız değişken sanan öğrenciyi yakalar.")
 
 # 29
 GEM["P25"]=("""Three equal panels in one row, each with a thin grey border. Panel 1: a colourful kite flying high in the sky above a field, its string slanting down out of the panel, small motion lines behind the kite showing it is moving. Panel 2: a small car parked with its handbrake on at the very top of a steep hill, no driver visible, no motion lines; the road goes down the hill to the right. Panel 3: an archer standing on flat ground at a target range, holding a bow with the string pulled far back and the arrow not yet released. No text, letters or numbers; leave an empty band under the panels.""",["1","2","3"])
@@ -418,22 +468,26 @@ ONC,
 
 # 30
 GEM["P26"]=("""Two equal panels side by side at a building demolition site, side view. In both panels a large crane holds a heavy round iron wrecking ball on a chain next to an old brick wall. Panel 1: the wrecking ball hangs completely still, a short distance away from the wall; no motion lines. Panel 2: the wrecking ball swings fast toward the same wall, with curved motion lines behind it, just touching the wall where bricks begin to break and fly. No people visible except a small worker far away wearing a hard hat. No text, letters or numbers; leave an empty band under the panels.""",["1. an","2. an"])
-q("neden-sonuç","görselli","kolay",
-"Eski bir binanın yıkımında kullanılan yıkım topunun iki anı fotoğraflandı.\n\n**2. anda yıkım topunun duvarı yıkabilmesi, topun hangi özelliğinden kaynaklanır?**",
-["Hareket ettiği için kinetik enerjiye sahip olmasından","Zincirin gerilip esneklik potansiyel enerjisi depolamasından",
- "Topun duvara değdiği için kütlesinin artmasından","Topun hareketsiz olduğu için enerjisini korumasından"],
-[None,"Duvarı yıkan şey zincir değil, hızla çarpan toptur.","Kütle çarpışmayla artmaz; topun kütlesi sabittir.","2. anda top hareketsiz değildir; hızla duvara doğru gitmektedir."],
-"2. fotoğrafta top hızla duvara doğru sallanmaktadır. Hareket eden cisimler kinetik enerjiye sahiptir; büyük kütleli ve hızlı top bu enerjiyle duvarı yıkar. 1. fotoğrafta hareketsiz asılı duran topun kinetik enerjisi yoktur. Zincirle ilgili çeldirici, enerjinin topta değil asıldığı yerde olduğunu sanan öğrenciyi yakalar.")
+q(tip='neden-sonuç',
+  kalip='görselli',
+  z='kolay',
+  k='Yıkım ekibinin şefi, vinç topunun sallanmadan önceki (1) ve duvara çarparkenki (2) anlarını fotoğraflarla inceliyor. Topun kütlesi değişmiyor, yer başlangıç düzeyi kabul ediliyor.\n\n**Topun bu iki anda sahip olduğu enerji türleri hangi seçenekte doğru verilmiştir?**',
+  s=['1: çekim potansiyel; 2: kinetik ve çekim potansiyel', '1: hiçbiri; 2: yalnız kinetik', '1: çekim potansiyel; 2: yalnız kinetik', '1: kinetik ve çekim potansiyel; 2: yalnız kinetik'],
+  cel=[None, 'Hareketsiz cismin enerjisi olmadığını sanır; asılı duran top yerden yüksektedir.', 'Hareket başlayınca çekim potansiyel enerjisinin bittiğini sanır; top çarpma anında da yerden yüksektedir.', 'Asılı olmayı hareket sayar; 1. anda top durmaktadır, kinetik enerjisi yoktur.'],
+  coz='1. anda top zincirin ucunda hareketsizdir ama yerden yüksektedir; yalnız çekim potansiyel enerjisi vardır. 2. anda top hızla hareket eder ve hâlâ yerden yüksektedir; iki enerjiye birden sahiptir.',
+  g='P26',
+  kurgu='KG2',
+  islev='Öğrenci topun iki andaki hareketini ve konumunu yalnız görselden alır.')
 
 # 31
-q("görüş değerlendirme","uzun şıklı","kolay",
-"Fen öğretmeni, 'Potansiyel enerji nedir?' diye sordu ve dört öğrenci cevap verdi.\n\n**Hangi öğrencinin cevabı potansiyel enerjiyi doğru açıklamaktadır?**",
-["Kerim: Cismin konumundan ya da biçiminin değişmesinden dolayı sahip olduğu enerjidir.",
- "Lara: Cismin hareketinden dolayı sahip olduğu enerjidir.",
- "Mert: Yalnız yerden yüksekte duran cisimlerin sahip olduğu, kütleye bağlı olmayan enerjidir.",
- "Nur: Yalnız hareketsiz cisimlerin sahip olabildiği, birimi newton olan enerjidir."],
-[None,"Hareketten kaynaklanan enerji kinetik enerjidir.","Esneklik potansiyel enerjisi de vardır; ayrıca çekim potansiyel enerjisi kütleye bağlıdır.","Hareket eden cisimlerin de potansiyel enerjisi olabilir; enerjinin birimi joule'dür."],
-"Potansiyel enerji, bir cismin konumundan (çekim potansiyel enerjisi) ya da sıkışma, gerilme gibi biçim değişikliğinden (esneklik potansiyel enerjisi) dolayı sahip olduğu enerjidir. Kerim'in cevabı iki türü de kapsar. Mert'in cevabı en güçlü çeldiricidir; esneklik potansiyel enerjisini dışarıda bırakır ve kütlenin etkisini yok sayar.")
+q(tip='görüş değerlendirme',
+  kalip='uzun şıklı',
+  z='orta',
+  k="Fen dersinde Kerim, 'Potansiyel enerjisi olan her cisim yerden yüksektedir.' genellemesini yaptı. Yer, başlangıç düzeyi kabul edilmektedir. Arkadaşları bu genellemenin her zaman geçerli olup olmadığını tartıştı.\n\n**Hangi örnek Kerim'in genellemesinin geçerli olmadığını gösterir?**",
+  s=['Yerdeki kapalı kutunun içinde sıkışık duran yay; yüksekte olmasa da enerji depolamıştır.', 'Yerde hızla yuvarlanan bovling topu; yüksekte olmasa da hareketi nedeniyle enerjisi vardır.', 'Dolabın üstünde duran bavul; hareket etmese de konumu nedeniyle enerjisi vardır.', 'Alçaktan uçan güvercin; hareket ettiği için hem kinetik hem potansiyel enerjisi vardır.'],
+  cel=[None, 'Enerji türlerini ayırmaz; yuvarlanan topun enerjisi kinetiktir, genelleme potansiyel enerjiyle ilgilidir.', 'Genellemeye uyan bir örneği karşı örnek sanır; bavul zaten yerden yüksektedir.', 'Alçakta uçmayı yerde olmak sayar; güvercin de yerden yüksektedir ve genellemeye uyar.'],
+  coz='Genellemeyi çürütmek için potansiyel enerjisi olan ama yerden yüksekte olmayan bir cisim gerekir. Yerdeki sıkışık yay bu koşulu sağlar; enerjisi yükseklikten değil biçim değişikliğinden kaynaklanan esneklik potansiyel enerjisidir.',
+  kurgu='KG10')
 
 # 32
 CIZ["P27"]=enerji_kartlari([("K",3,0),("L",0,2),("M",2,3),("N",0,0)])
@@ -447,30 +501,39 @@ q("model-benzetme","görselli","orta",
 CIZ["P28"]=agac(["Hareketsiz cismin kinetik enerjisi yoktur.","Gerilmiş lastik enerji depolar.","Kinetik enerji yalnız kütleye bağlıdır.",
                  "Çekim potansiyel enerjisi yükseklikle azalır.","Aynı hızda ağır cismin kinetik enerjisi büyüktür.",
                  "Yerdeki taşın potansiyel enerjisi en büyüktür.","Uçan kuşun kinetik enerjisi vardır."])
-q("dallanmış ağaç","görselli","zor",
-"Fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlayıp ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren öğrenci ağaçta hangi çıkışa ulaşır?**",
-["2","1","3","7"],
-[None,"'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine D diyen öğrenci 1'e ulaşır; oysa yükseklik arttıkça bu enerji artar.","'Gerilmiş lastik enerji depolar.' ifadesine Y diyen öğrenci alt kola geçer ve 3 ya da 4'e ulaşır.","İlk ifadeyi yanlış bulan öğrenci ağacın alt yarısına sapar."],
-"İlk ifade doğrudur: hareketsiz cismin kinetik enerjisi yoktur; D okuyla 'Gerilmiş lastik enerji depolar.' ifadesine gidilir. Bu ifade de doğrudur (esneklik potansiyel enerjisi); D okuyla 'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine ulaşılır. Yükseklik arttıkça çekim potansiyel enerjisi arttığı için bu ifade yanlıştır; Y okuyla 2. çıkışa varılır. 1. çıkış en güçlü çeldiricidir; yükseklik ile potansiyel enerji ilişkisini ters kuran öğrenciyi yakalar.")
+q(tip="dallanmış ağaç",kalip="görselli",z="zor",kurgu="KG8",
+ k="Lunaparktaki \"Enerji Avı\" parkurunda her durakta bir ifade asılı. İfadeyi doğru bulan oyuncu D yolundan, yanlış bulan Y yolundan yürüyor.\n\n**Parkuru hiç hata yapmadan tamamlayan oyuncu hangi çıkışta ödülünü alır?**",
+ s=["2",
+ "1",
+ "3",
+ "7"],
+ cel=[None,
+ "'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine D diyen öğrenci 1'e ulaşır; oysa yükseklik arttıkça bu enerji artar.",
+ "'Gerilmiş lastik enerji depolar.' ifadesine Y diyen öğrenci alt kola geçer ve 3 ya da 4'e ulaşır.",
+ "İlk ifadeyi yanlış bulan öğrenci ağacın alt yarısına sapar."],
+ coz="İlk ifade doğrudur: hareketsiz cismin kinetik enerjisi yoktur; D okuyla 'Gerilmiş lastik enerji depolar.' ifadesine gidilir. Bu ifade de doğrudur (esneklik potansiyel enerjisi); D okuyla 'Çekim potansiyel enerjisi yükseklikle azalır.' ifadesine ulaşılır. Yükseklik arttıkça çekim potansiyel enerjisi arttığı için bu ifade yanlıştır; Y okuyla 2. çıkışa varılır. 1. çıkış en güçlü çeldiricidir; yükseklik ile potansiyel enerji ilişkisini ters kuran öğrenciyi yakalar.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.")
 
 # 34
-CIZ["P29"]=cizgi_kirik([0.5,1.0,1.5,2.0],[0.8,1.6,2.4,3.2],"Bırakma yüksekliği (m)","Çukur derinliği (cm)",gen=(5.2,3.0))
-q("varsayım","grafikli","zor",
-"Ahu, kütlesi 100 g olan bir bilyeyi kum havuzuna farklı yüksekliklerden bıraktı ve çukur derinliklerini grafiğe işledi.\n\n**Ahu aynı büyüklükteki 200 g'lık bir bilyeyi 1 m yükseklikten bıraksaydı, grafikteki verilere göre hangi sonuç beklenirdi?**",
-["Çukur, 100 g'lık bilyenin 1 m'den açtığı çukurdan daha derin olurdu.",
- "Çukur, 100 g'lık bilyenin 1 m'den açtığı çukurla aynı derinlikte olurdu.",
- "Çukur, 100 g'lık bilyenin 0,5 m'den açtığı çukurdan daha sığ olurdu.",
- "Bilye kum havuzunda hiç çukur açmazdı."],
-[None,"Yükseklik aynı olsa da kütle iki katına çıkmıştır; çekim potansiyel enerjisi daha büyük olur.","200 g'lık bilyenin 1 m'deki enerjisi, 100 g'lık bilyenin 0,5 m'deki enerjisinden küçük olamaz.","Yerden yüksekte bırakılan her cisim çekim potansiyel enerjisine sahiptir; çukur açar."],
-"Grafikte 100 g'lık bilye 1 m'den bırakıldığında 1,6 cm derinliğinde çukur açmıştır. Aynı yükseklikte kütlesi daha büyük olan cismin çekim potansiyel enerjisi daha büyüktür; bu nedenle 200 g'lık bilye daha derin bir çukur açar. 'Aynı derinlikte' çeldiricisi, potansiyel enerjinin yalnız yüksekliğe bağlı olduğunu düşünen öğrenciyi yakalar.")
+CIZ["P59"]=cubuk(["K","L","M"],[4,8,12],"Kinetik enerji (J)")
+q(tip='varsayım',
+  kalip='grafikli',
+  z='zor',
+  k="Oyuncak müzesinde K, L ve M kamyonları düz bir rayda eşit hızla ilerlerken kinetik enerjileri ölçülüp grafiğe aktarılıyor. Daha sonra yalnız K kamyonunun hızı, kinetik enerjisi L'ninkine eşit olana kadar değiştiriliyor.\n\n**Son durumda K ve L kamyonları için hangi karşılaştırma doğrudur?**",
+  s=["K'nin kütlesi daha küçük, hızı daha büyüktür.", "K'nin kütlesi daha küçük, hızı da daha küçüktür.", "K ile L'nin kütleleri eşit, hızları da eşittir.", "K'nin kütlesi daha büyük, hızı daha küçüktür."],
+  cel=[None, "Kinetik enerjiyi artırmak için hızın azaltılacağını sanır; K'nin enerjisi 4 J'den 8 J'ye çıkarılmıştır.", 'Enerjilerin eşitliğini kütle ve hızın da eşitliği sanır; kütleler değişmemiş, başlangıçta farklı çıkmıştır.', 'Grafikteki küçük sütunu büyük kütle diye yorumlar; eşit hızda enerjisi küçük olanın kütlesi küçüktür.'],
+  coz="İlk durumda hızlar eşittir; K'nin kinetik enerjisi (4 J) L'ninkinden (8 J) küçük olduğuna göre K'nin kütlesi daha küçüktür. Kütle değişmediği için K'nin enerjisini L'ninkine çıkarmanın yolu hızını artırmaktır. Son durumda K daha hafif ama daha hızlıdır.",
+  g='P59',
+  kurgu='KG6',
+  islev='Öğrenci kamyonların eşit hızdaki kinetik enerjilerini yalnız görselden alır.')
 
 # 35
 CIZ["P30"]=tbl(["Araba","Kütle (kg)","Hız (m/s)","Bloğun kayma uzaklığı (cm)"],[["K","1","2","4"],["L","4","1,5","9"],["M","1","4","16"]],gen=(5.4,1.7))
 q("hipotez sınama","görselli","zor",
-"Gamze, 'Hızı büyük olan cismin kinetik enerjisi her zaman daha büyüktür.' hipotezini ileri sürdü. Arkadaşları üç arabayı bir bloğa çarptırıp bloğun kayma uzaklıklarını ölçtü.\n\n**Tablodaki hangi iki arabanın ölçümleri Gamze'nin hipotezini çürütür?**",
-["K ve L","K ve M","L ve M","Hiçbir ikili çürütmez."],
-[None,"M, K'den hızlıdır ve bloğu daha uzağa itmiştir; hipotezle çelişmez.","M, L'den hızlıdır ve bloğu daha uzağa itmiştir; bu ikili hipotezle çelişmez.","K, L'den hızlı olduğu hâlde bloğu daha az kaydırmıştır; çürüten ikili vardır."],
-"K'nin hızı (2 m/s) L'ninkinden (1,5 m/s) büyüktür; ama K bloğu 4 cm, L ise 9 cm kaydırmıştır. Daha hızlı olan K'nin kinetik enerjisi daha küçük çıkmıştır; çünkü L'nin kütlesi çok daha büyüktür. Bu ikili, kinetik enerjinin yalnız hıza değil kütleye de bağlı olduğunu gösterir ve hipotezi çürütür. 'K ve M' çeldiricisi hipotezle uyumlu bir ikilidir.")
+"Gamze, 'Hızı büyük olan cismin kinetik enerjisi her zaman daha büyüktür.' hipotezini ileri sürdü. Arkadaşları üç arabayı bir bloğa çarptırıp bloğun kayma uzaklıklarını ölçtü.\n\n**Tablodaki hangi karşılaştırma Gamze'nin hipotezini çürütür?**",
+["K ve L","K ve M","L ve M","K-M ve L-M"],
+[None,"M, K'den hızlıdır ve bloğu daha uzağa itmiştir; hipotezle çelişmez.","M, L'den hızlıdır ve bloğu daha uzağa itmiştir; bu ikili hipotezle çelişmez.","İki çiftte de hızlı olan M bloğu daha uzağa itmiştir; bunlar hipoteze uyan örneklerdir."],
+"K'nin hızı (2 m/s) L'ninkinden (1,5 m/s) büyüktür; ama K bloğu 4 cm, L ise 9 cm kaydırmıştır. Daha hızlı olan K'nin kinetik enerjisi daha küçük çıkmıştır; çünkü L'nin kütlesi çok daha büyüktür. Bu ikili, kinetik enerjinin yalnız hıza değil kütleye de bağlı olduğunu gösterir ve hipotezi çürütür. 'K ve M' çeldiricisi hipotezle uyumlu bir ikilidir.",kurgu='KG10')
 
 # 36
 CIZ["P31"]=tbl(["Satır","Durum","Aylin'in yazdığı enerji türü"],[["1","Gerilmiş okçu yayı","Esneklik potansiyel"],["2","Yokuş aşağı yuvarlanan top","Kinetik ve çekim potansiyel"],
@@ -482,12 +545,14 @@ q("hata bulma","görselli","kolay",
 "Sıkıştırılmış yatak yayı hareket etmez; biçimi değiştiği için esneklik potansiyel enerjisi depolar. Aylin bu satıra kinetik enerji yazdığı için 3. satır hatalıdır. 2. satır en güçlü çeldiricidir; yokuş aşağı yuvarlanan top aynı anda hem hareketli hem de yerden yüksekte olduğu için iki enerji türüne de sahiptir.")
 
 # 37
-CIZ["P32"]=raflar([("K",2,"3 kg"),("L",4,"1 kg"),("M",4,"3 kg")],gen=(5.0,3.0))
-q("karşılaştırma","görselli","orta",
-"Bir depodaki raflarda üç koli bulunuyor. Depo görevlisi kolilerin kütlelerini ve raf yüksekliklerini şemaya işledi.\n\n**Şemaya göre çekim potansiyel enerjisi en büyük olan koli hangisidir?**",
-["M","L","K","K ile L eşittir, en büyüktür."],
-[None,"L, M ile aynı yüksekliktedir ama kütlesi daha küçüktür.","K, M ile aynı kütlededir ama daha alçaktadır.","M hem en yüksekte hem de en büyük kütleli kolidir; K ve L ondan küçüktür."],
-"Çekim potansiyel enerjisi kütle ve yükseklik arttıkça artar. M, L ile aynı yükseklikte (4 m) ama daha büyük kütlededir; K ile aynı kütlede (3 kg) ama daha yüksektedir. Bu yüzden M'nin enerjisi hem K'den hem L'den büyüktür. 'L' çeldiricisi, yalnız yüksekliğe bakıp kütleyi gözden kaçıran öğrenciyi yakalar.")
+q(tip='karşılaştırma',
+  kalip='bağlam',
+  z='orta',
+  k="İki mahallenin su deposu farklı tepelerdedir. Mühendis Serra, depolardaki suların çekim potansiyel enerjilerinden hangisinin büyük olduğunu bulmak istiyor. İki mahalle de aynı ovadadır ve ova başlangıç düzeyi kabul ediliyor.\n\n**Serra'nın bu karşılaştırmayı yapabilmesi için hangi bilgiler gerekli ve yeterlidir?**",
+  s=['Suların kütleleri ve depoların ovadan yükseklikleri', 'Suların kütleleri ve borulardaki akış hızları', 'Depoların ovadan yükseklikleri ve boruların uzunlukları', 'Suların akış hızları ve depoların ovadan yükseklikleri'],
+  cel=[None, 'Hızı da gerekli sanır, yüksekliği dışarıda bırakır; hız kinetik enerjiyi belirler.', 'Kütleyi unutur; boru uzunluğu enerjiyi belirlemez, aynı yükseklikte kütlesi büyük olan suyun enerjisi büyüktür.', 'Kinetik ve çekim potansiyel enerjisinin etkenlerini karıştırır; kütle bilinmeden karşılaştırma yapılamaz.'],
+  coz='Çekim potansiyel enerjisi cismin kütlesine ve başlangıç düzeyinden yüksekliğine bağlıdır. Bu iki bilgi depolar için bilinirse karşılaştırma yapılabilir. Akış hızı kinetik enerjiyle ilgilidir; boruların uzunluğu ise depodaki suyun enerjisini etkilemez.',
+  kurgu='KG9')
 
 # 38
 q("karar-tercih","uzun şıklı","zor",
@@ -517,7 +582,7 @@ q("hipotez sınama","görselli","kolay",
 ["Yay daha çok sıkıştırıldıkça depolanan esneklik potansiyel enerjisi artar.","Topun kütlesi arttıkça kinetik enerjisi artar.",
  "Yay türü değiştikçe esneklik potansiyel enerjisi değişir.","Fırlatıcı daha yükseğe konursa top daha hızlı fırlar."],
 [None,"Toplar özdeştir; kütle bu düzenekte değişmemektedir.","Fırlatıcılar özdeştir; yay türü sabit tutulmuştur.","Üç fırlatıcı da aynı masada durmaktadır; yükseklik değiştirilmemiştir."],
-"Fotoğrafta fırlatıcılar ve toplar özdeştir; tek fark yayların sıkıştırılma miktarıdır. Bu düzenek, sıkıştırma miktarının yayda depolanan esneklik potansiyel enerjisine etkisini sınar. 'Yay türü' çeldiricisi, özdeş yaylarda sabit tutulan değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
+"Görselde fırlatıcılar ve toplar özdeştir; tek fark yayların sıkıştırılma miktarıdır. Bu düzenek, sıkıştırma miktarının yayda depolanan esneklik potansiyel enerjisine etkisini sınar. 'Yay türü' çeldiricisi, özdeş yaylarda sabit tutulan değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
 
 # 41
 q("hipotez sınama","bağlam","orta",
@@ -546,18 +611,20 @@ q("veri yorumlama","grafikli","zor",
  "İki yayda da sıkıştırma miktarı arttıkça depolanan enerji azalır.",
  "A yayı 2 cm sıkıştırıldığında, B yayının 2 cm sıkıştırılmasından daha çok enerji depolar.",
  "Yayların depoladığı enerji yalnız sıkıştırma miktarına bağlıdır; yay türü etkili değildir."],
-[None,"İki doğru da yukarı doğru gitmektedir; sıkıştırma arttıkça yükseklik artar.","2 cm sıkıştırmada A ile top 40 cm, B ile 70 cm çıkmıştır; B daha çok enerji depolar.","Aynı sıkıştırmada iki yay farklı yükseklik verdiği için yay türü de etkilidir."],
-"Grafikte her sıkıştırma miktarında B yayıyla fırlatılan top daha yükseğe çıkmıştır; örneğin 2 cm'de A ile 40 cm, B ile 70 cm. Bu, aynı sıkışmada B'nin daha çok esneklik potansiyel enerjisi depoladığını gösterir. Ayrıca iki yayda da sıkıştırma arttıkça yükseklik artmıştır. 'Yay türü etkili değildir' çeldiricisi grafikteki iki farklı doğruyu açıklayamaz.")
+[None,"İki eğri de yukarı doğru gitmektedir; sıkıştırma arttıkça yükseklik artar.","2 cm sıkıştırmada A ile top 20 cm, B ile 40 cm çıkmıştır; B daha çok enerji depolar.","Aynı sıkıştırmada iki yay farklı yükseklik verdiği için yay türü de etkilidir."],
+"Grafikte her sıkıştırma miktarında B yayıyla fırlatılan top daha yükseğe çıkmıştır; örneğin 2 cm'de A ile 20 cm, B ile 40 cm. Bu, aynı sıkışmada B'nin daha çok esneklik potansiyel enerjisi depoladığını gösterir. Ayrıca iki yayda da sıkıştırma arttıkça yükseklik artmıştır. 'Yay türü etkili değildir' çeldiricisi grafikteki iki farklı eğriyi açıklayamaz.",kurgu='KG3')
 
 # 44
-q("hata bulma","bağlam","kolay",
-"Ece, enerji konusunun özetini çıkarırken defterine şu cümleyi yazdı: 'Kinetik enerji cismin konumundan, potansiyel enerji ise cismin hareketinden kaynaklanır.'\n\n**Ece'nin cümlesindeki hata nedir?**",
-["Enerji türlerinin kaynakları yer değiştirmiştir; kinetik enerji hareketten, potansiyel enerji konumdan kaynaklanır.",
- "Cümlede hata yoktur; iki enerji türü de doğru tanımlanmıştır.",
- "Yalnız kinetik enerjinin tanımı yanlıştır; potansiyel enerji gerçekten hareketten kaynaklanır.",
- "Kinetik enerji de potansiyel enerji de yalnız konumdan kaynaklanır."],
-[None,"Kinetik enerji konumdan kaynaklanmaz; tanımlar ters verilmiştir.","Potansiyel enerji hareketten değil konumdan ya da biçim değişikliğinden kaynaklanır.","Kinetik enerji konumdan değil hareketten kaynaklanır."],
-"Kinetik enerji, cismin hareketinden dolayı sahip olduğu enerjidir. Potansiyel enerji ise cismin konumundan (yükseklik) ya da biçim değişikliğinden (sıkışma, gerilme) dolayı sahip olduğu enerjidir. Ece iki enerji türünün kaynaklarını yer değiştirmiştir.")
+q(tip='hata bulma',
+  kalip='bağlam',
+  z='orta',
+  k="Ece, dolabın üstündeki bavul ile yerdeki özdeş bavulun enerjilerini karşılaştırırken defterine şu adımları yazıyor:\n1. adım: İki bavul da hareketsiz olduğu için kinetik enerjileri yoktur.\n2. adım: Bavullar özdeş olduğu için kütleleri eşittir.\n3. adım: Kütleleri eşit olduğu için çekim potansiyel enerjileri de eşittir.\n4. adım: Çekim potansiyel enerjileri eşit olduğu için iki bavulun toplam enerjisi de eşittir.\nYer, başlangıç düzeyidir.\n\n**Ece'nin akıl yürütmesindeki ilk hata hangi adımdadır?**",
+  s=['1. adım', '2. adım', '3. adım', '4. adım'],
+  cel=['Hareketsiz cismin de kinetik enerjisi olduğunu sanır; duran bavulların kinetik enerjisi gerçekten yoktur.', 'Yüksekteki cismin kütlesini farklı sanır; kütle yüksekliğe göre değişmez, özdeş bavulların kütlesi eşittir.', None, 'Yanlış sonuca bakıp hatanın orada başladığını sanır; bu adım 3. adımdaki hatalı bilgiden çıkmıştır.'],
+  coz='Çekim potansiyel enerjisi yalnız kütleye değil yüksekliğe de bağlıdır. Dolabın üstündeki bavul daha yüksekte olduğu için enerjisi daha büyüktür. Ece 3. adımda yüksekliği hesaba katmamış, 4. adımdaki yanlış sonuç da bu hatadan doğmuştur.',
+  kurgu='KG4',
+  sira=True,
+  dogru='3. adım')
 
 # 45
 GEM["P37"]=("""Three equal panels in one row showing the front of the same apartment building, side by side views. Panel 1: a SMALL flower pot sits on the railing of a balcony on the fifth floor. Panel 2: a LARGE flower pot sits on the railing of a balcony on the fifth floor. Panel 3: a LARGE flower pot, identical to the one in panel 2, sits on the railing of a balcony on the second floor. The building and floors are drawn identically in all three panels, with the floors clearly countable (ground floor plus five floors). The selected balcony is outlined with a thin dark line. No people. No text, letters or numbers; leave an empty band under the panels.""",["1","2","3"])
@@ -601,30 +668,34 @@ q("varsayım","bağlam","zor",
 "Çekim potansiyel enerjisi, cismin yere doğru çekilmesinden kaynaklanır; bu yüzden ağırlığa ve yüksekliğe bağlıdır. Ay'da kutunun kütlesi değişmez ama ağırlığı yaklaşık altıda birine iner; aynı yükseklikte çekim potansiyel enerjisi de küçülür. 'Aynı olurdu' çeldiricisi, kütle ile ağırlığı karıştıran öğrenciyi yakalar.")
 
 # 49
-CIZ["P40"]=tbl(["Deneme","Lastiğin gerilme miktarı (cm)","Fırlatılan topun kütlesi (g)","Topun gittiği uzaklık (m)"],[["1","5","10","4,0"],["2","5","20","2,0"],["3","10","10","8,1"],["4","10","20","4,0"]],gen=(6.0,1.9))
+CIZ["P40"]=tbl(["Deneme","Lastiğin gerilme miktarı (cm)","Fırlatılan topun kütlesi (g)","Topun gittiği uzaklık (m)"],[["1","5","10","4,0"],["2","5","40","1,0"],["3","10","10","16,0"],["4","10","40","4,0"]],gen=(6.0,1.9))
 q("deney yorumlama","görselli","zor",
-"Rüzgâr, aynı lastikle farklı kütlelerdeki topları fırlatıp ölçümlerini tabloya yazdı.\n\n**Tablodaki ölçümlere göre hangi çıkarım doğrudur?**",
+"Bilim şenliğine hazırlanan Rüzgâr, bir lastiği farklı miktarlarda gerip kütleleri farklı topları aynı açıyla fırlatıyor. Her denemede aynı lastiği kullanıyor ve topların gittiği uzaklığı ölçüyor.\n\n**Tablodaki ölçümlere göre hangi çıkarım doğrudur?**",
 ["Gerilme miktarının etkisi 1 ve 3. denemelerden, topun kütlesinin etkisi 1 ve 2. denemelerden anlaşılır.",
  "1 ve 4. denemelerde uzaklık eşit olduğu için lastikte depolanan enerjiler eşittir.",
  "Gerilme miktarı arttıkça lastikte depolanan esneklik potansiyel enerjisi azalır.",
  "2 ve 3. denemeler karşılaştırılarak gerilmenin etkisi anlaşılır."],
-[None,"4. denemede lastik 10 cm, 1. denemede 5 cm gerilmiştir; depolanan enerji 4. denemede daha büyüktür, ama daha ağır top fırlatılmıştır.","Gerilme 5 cm'den 10 cm'ye çıkınca aynı top iki kat uzağa gitmiştir; enerji artmıştır.","2 ve 3. denemelerde hem gerilme hem kütle farklıdır; tek değişkenin etkisi ayrılamaz."],
-"1 ve 3. denemelerde top kütlesi (10 g) aynı, gerilme farklıdır: gerilme artınca uzaklık 4,0 m'den 8,1 m'ye çıkmıştır. 1 ve 2. denemelerde gerilme (5 cm) aynı, kütle farklıdır. 1 ve 4. denemelerin uzaklıkları eşit olsa da 4. denemede lastik daha çok gerildiği için daha çok enerji depolamıştır. Bu çeldirici, gidilen uzaklığı tek başına enerji ölçüsü sanan öğrenciyi yakalar.")
+[None,"4. denemede lastik 10 cm, 1. denemede 5 cm gerilmiştir; depolanan enerji 4. denemede daha büyüktür, ama daha ağır top fırlatılmıştır.","Gerilme 5 cm'den 10 cm'ye çıkınca 10 g'lık top 4 m yerine 16 m gitmiştir; enerji artmıştır.","2 ve 3. denemelerde hem gerilme hem kütle farklıdır; tek değişkenin etkisi ayrılamaz."],
+"1 ve 3. denemelerde top kütlesi (10 g) aynı, gerilme farklıdır: gerilme artınca uzaklık 4,0 m'den 16,0 m'ye çıkmıştır. 1 ve 2. denemelerde gerilme (5 cm) aynı, kütle farklıdır. 1 ve 4. denemelerin uzaklıkları eşit olsa da 4. denemede lastik daha çok gerildiği için daha çok enerji depolamıştır. Bu çeldirici, gidilen uzaklığı tek başına enerji ölçüsü sanan öğrenciyi yakalar.",kurgu='KG3')
 
 # 50
-CIZ["P41"]=kartlar([("K","Görsellerdeki enerjileri 'hareket' ve 'konum' olarak sınıflandırmak"),("L","Günlük yaşamdan enerji görsellerini incelemek"),
-                    ("M","Benzer ve farklı özellikleri Venn şemasına yazmak"),("N","Sınıflandırma sonuçlarından iki enerji türünün özelliklerini belirlemek")])
-q("süreç sıralama","görselli","kolay",
-"Fen dersinde Çağla'nın grubu, kinetik ve potansiyel enerjiyi karşılaştırma etkinliğinin basamaklarını kartlara yazdı.\n\n**Grubun basamakları hangi sırayla yürütmesi uygun olur?**",
-["L - K - N - M","K - L - N - M","L - N - K - M","L - K - M - N"],
-[None,"Görseller incelenmeden sınıflandırma yapılamaz.","Özellikler, sınıflandırma sonuçlarından çıkarılır; sınıflandırma önce gelir.","Venn şemasına yazılacak benzerlik ve farklılıklar, özellikler belirlendikten sonra listelenir."],
-"Önce günlük yaşam görselleri incelenir (L), görsellerdeki enerjiler hareket ve konuma göre sınıflandırılır (K). Sınıflandırmadan yararlanarak iki enerji türünün özellikleri belirlenir (N) ve en son benzer ve farklı özellikler Venn şemasında listelenir (M). 'L - K - M - N' çeldiricisi, özellikleri belirlemeden karşılaştırma yapmaya çalışan öğrenciyi yakalar.")
+CIZ["P60"]=tbl(["Durum","Kinetik enerji","Çekim potansiyel enerjisi"],[["K","Yok","En büyük"],["L","Var","Artıyor"],["M","Yok","Yok"],["N","Var","Azalıyor"]],gen=(5.2,2.0))
+q(tip='süreç sıralama',
+  kalip='görselli',
+  z='kolay',
+  k='Bir teleferik kabini alt istasyonda yolcu bekliyor, yukarı çıkıyor, üst istasyonda duruyor ve aşağı iniyor. Ayça, bu dört durumdaki enerjileri karışık sırayla bir tabloya yazıyor. Alt istasyon başlangıç düzeyidir.\n\n**Tablodaki satırlar yolculuğun sırasına göre nasıl dizilmelidir?**',
+  s=['M - L - K - N', 'M - N - K - L', 'K - L - M - N', 'M - L - N - K'],
+  cel=[None, 'Çıkış ile inişi yer değiştirir; çıkarken yükseklik arttığı için çekim potansiyel enerjisi de artar.', 'Yolculuğu üst istasyondan başlatır; alt istasyonda bekleyen kabin başlangıç düzeyindedir, enerjisi yoktur.', 'Kabinin üst istasyonda durmadan indiğini sanır; inişten önce kinetik enerjinin olmadığı bekleme vardır.'],
+  coz='Alt istasyonda bekleyen kabin hareketsiz ve başlangıç düzeyindedir (M). Çıkarken hareketlidir ve yükseldikçe çekim potansiyel enerjisi artar (L). Üst istasyonda durunca kinetik enerjisi yoktur, çekim potansiyel enerjisi en büyüktür (K). İnerken çekim potansiyel enerjisi azalır (N).',
+  g='P60',
+  kurgu='KG17',
+  islev='Öğrenci her durumdaki enerji bilgisini yalnız görselden alır.')
 
 # ================================================================ OYSS
 # O1 — deney tasarlatan
 GEM["P42"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: a deep rectangular tray filled with smooth flour; one steel ball; a one-metre wooden measuring stick; a ruler; a small flat spatula for levelling the flour; a notebook and pencil. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","orta",
-"Bilim kulübünden Merve, 'Bir cismin yerden yüksekliği çekim potansiyel enerjisini nasıl etkiler?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler fotoğraflandı.",
+"Bilim kulübünden Merve, 'Bir cismin yerden yüksekliği çekim potansiyel enerjisini nasıl etkiler?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir.",
 [("Merve'nin araştırması için sınanabilir bir hipotez yazınız.","Bilye daha yüksekten bırakıldıkça çekim potansiyel enerjisi artar; unda daha derin çukur açar.",2,
   "Yükseklik ile enerji arasındaki ilişkinin yönünü verip ölçülecek göstergeyi (çukur) belirtmeyen cevap 1 puan alır."),
  ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: bırakma yüksekliği. Bağımlı: unda oluşan çukurun derinliği. Kontrol: aynı bilye, aynı un tepsisi, unun her seferinde düzlenmesi.",4,
@@ -633,15 +704,12 @@ o("deney tasarımı","orta",
   "Yüksekliğin değiştirildiği ve derinliğin ölçüldüğü adımlar sıralanmış ama unun her denemede düzlenmesi belirtilmemişse 3 puan; yalnız 'bilyeyi bırakıp ölçerim' düzeyindeki cevap 1 puan alır.")],"P42")
 
 # O2
-CIZ["P43"]=tbl(["Deneme","Bilye kütlesi (g)","Bırakma yüksekliği (cm)","Çukur derinliği (mm)"],[["1","50","40","6"],["2","50","80","12"],["3","100","40","12"],["4","100","80","24"],["5","150","40","18"]],gen=(5.8,2.2))
-o("veri yorumlama","orta",
-"Bir fen laboratuvarında öğrenciler farklı kütlelerdeki bilyeleri kum havuzuna farklı yüksekliklerden bırakıp çukur derinliklerini tabloya yazdı.",
-[("Yüksekliğin çekim potansiyel enerjisine etkisini görmek için hangi denemeleri karşılaştırırsınız? Bu karşılaştırmadan çıkan sonucu yazınız.","1 ve 2 (ya da 3 ve 4). Kütle sabitken yükseklik artınca çukur derinleşmiştir; yükseklik arttıkça çekim potansiyel enerjisi artar.",4,
-  "Doğru denemeleri seçip sonucu yazmayan 2 puan; sonucu doğru yazıp denemeleri yanlış seçen 1 puan alır."),
- ("Kütlenin etkisini gösteren denemeleri yazınız ve sonucu belirtiniz.","1, 3 ve 5 (yükseklik 40 cm sabit). Kütle arttıkça çukur derinleşmiştir; kütle arttıkça çekim potansiyel enerjisi artar.",3,
-  "Üç denemeden ikisini doğru seçip sonucu yazan 2 puan alır."),
- ("2 ve 3. denemelerde çukur derinliklerinin eşit çıkmasını açıklayınız.","2. denemede bilye hafif ama daha yüksekten, 3. denemede ağır ama daha alçaktan bırakılmıştır; iki etki birbirini dengelediği için potansiyel enerjiler ve çukurlar eşit olmuştur.",3,
-  "Yalnız 'biri yüksek biri ağır' diyen ama eşitliği enerjiyle ilişkilendirmeyen cevap 2 puan alır.")],"P43")
+CIZ["P61"]=tbl(["Araç","Kütle (kg)","Hız (km/h)"],[["Motosiklet","200","30"],["Otomobil","1200","30"],["Kamyon","8000","30"],["Otobüs","10 000","0"]],gen=(4.8,2.0))
+o(tip='veri yorumlama',
+  z='orta',
+  k='Trafik eğitim parkında öğrenciler, dört aracın kütlesini ve park içindeki bir anda ölçülen hızını tabloya yazdı.',
+  p=[('Tablodaki hareketli araçların kinetik enerjilerini büyükten küçüğe sıralayınız ve sıralamanın gerekçesini yazınız.', 'Kamyon, otomobil, motosiklet. Üçünün hızı aynıdır; aynı hızda kütlesi büyük olanın kinetik enerjisi daha büyüktür.', 4, 'Sıralamayı doğru yapıp gerekçe yazmayan 2 puan; gerekçede hızların eşit olduğunu belirtmeden yalnız kütleden söz eden 3 puan alır.'), ("'Kütlesi en büyük olan aracın kinetik enerjisi de en büyüktür.' görüşünün doğru olup olmadığını tablodaki bir kanıtla değerlendiriniz.", 'Doğru değildir. Otobüsün kütlesi en büyüktür (10 000 kg) ama durduğu için kinetik enerjisi yoktur; kinetik enerji hıza da bağlıdır.', 3, 'Görüşün yanlış olduğunu söyleyip otobüs örneğini vermeyen 1 puan; otobüsü gösterip hızının sıfır olduğuna değinmeyen 2 puan alır.'), ('Motosikletin kinetik enerjisinin artmasını sağlayacak bir değişiklik yazınız ve nedenini açıklayınız.', 'Motosikletin hızının artması ya da motosiklete bir yolcu daha binmesi (kütlenin artması). Kinetik enerji hız ve kütle arttıkça artar.', 3, 'Uygun değişikliği yazıp hız ya da kütleyle ilişkilendirmeyen 2 puan alır.')],
+  g='P61')
 
 # O3
 GEM["P44"]=("""Single busy scene in a city park, side view, flat textbook style, with five clearly separated elements, each marked by a small solid dark-grey geometric symbol placed beside it with a thin leader line (use each symbol once: star, triangle, circle, square, diamond). Star: a boy sitting still on a high branch of a tree. Triangle: a girl riding a bicycle fast along a flat path, with motion lines. Circle: a kite flying high in the sky with motion lines. Square: a toddler sitting still on the flat grass. Diamond: a child jumping on a small trampoline at the lowest point, the trampoline bed stretched down deeply. No text, letters or numbers.""",[])
@@ -649,9 +717,9 @@ o("sınıflandırma","kolay",
 "Bir parkta çekilen fotoğrafta beş durum geometrik işaretlerle gösterilmiştir. Yer, başlangıç düzeyi kabul edilmektedir.",
 [("Yalnız kinetik enerjiye sahip olan ve yalnız çekim potansiyel enerjisine sahip olan durumları işaretleriyle yazınız.","Yalnız kinetik: üçgen (bisiklet süren kız). Yalnız çekim potansiyel: yıldız (dalda oturan çocuk).",4,
   "İki durumdan yalnız birini doğru yazan 2 puan alır."),
- ("Hem kinetik hem çekim potansiyel enerjisine sahip olan durum hangisidir? Nedenini yazınız.","Daire (uçurtma); hem hareket etmekte hem de yerden yüksekte bulunmaktadır.",3,
+ ("Hem kinetik hem çekim potansiyel enerjisine sahip olan durumu işaretiyle yazınız ve nedenini açıklayınız.","Daire (uçurtma); hem hareket etmekte hem de yerden yüksekte bulunmaktadır.",3,
   "Daireyi seçip gerekçe yazmayan 2 puan alır."),
- ("Baklava işaretiyle gösterilen trampolinde hangi enerji türü depolanmıştır? Karedeki çocuğun enerjisi hakkında ne söylenebilir?","Trampolinde esneklik potansiyel enerjisi depolanmıştır (yatak gerilmiştir). Çimde hareketsiz oturan çocuğun kinetik ve çekim potansiyel enerjisi yoktur.",3,
+ ("Baklava işaretli trampolinde depolanan enerji türünü yazınız. Kare işaretli çocuğun kinetik ve çekim potansiyel enerjisi olup olmadığını belirtiniz.","Trampolinde esneklik potansiyel enerjisi depolanmıştır (yatak gerilmiştir). Çimde hareketsiz oturan çocuğun kinetik ve çekim potansiyel enerjisi yoktur.",3,
   "İki bölümden yalnız birini doğru yazan 1 puan; trampolin için 'potansiyel' deyip türünü belirtmeyen 2 puan alır.")],"P44")
 
 # O4
@@ -683,18 +751,18 @@ o("karşılaştırma","orta",
   "Doğru karşılaştırıp gerekçe yazmayan 2 puan alır."),
  ("K ve M arabalarının kinetik enerjilerini karşılaştırınız ve gerekçesini yazınız.","M'nin kinetik enerjisi büyüktür; hızları eşit, M'nin kütlesi daha büyüktür.",3,
   "Doğru karşılaştırıp gerekçe yazmayan 2 puan alır."),
- ("Kinetik enerjinin kütleye bağlılığını gösteren bir deney için hangi iki arabayı seçersiniz? Neden?","K ve M; hızları aynı, yalnız kütleleri farklı olduğu için sonuçtaki fark kütleye bağlanabilir.",4,
+ ("Kinetik enerjinin kütleye bağlılığını gösteren bir deneyde karşılaştırılması gereken iki arabayı yazınız ve nedenini açıklayınız.","K ve M; hızları aynı, yalnız kütleleri farklı olduğu için sonuçtaki fark kütleye bağlanabilir.",4,
   "Doğru ikiliyi seçip gerekçe yazmayan 2 puan; L ve M'yi seçip kütlenin etkisini görmek istediğini yazan 1 puan alır.")],"P46")
 
 # O7 — deney tasarlatan
 GEM["P47"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: two springs of the same length but clearly different thickness (one made of thin wire, one made of thick wire); a short transparent vertical tube that a spring fits into; one small light plastic ball; a tall vertical measuring stick on a stand; a ruler. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","zor",
-"Mühendislik kulübünden Kerem, 'Yayın türü, depolanan esneklik potansiyel enerjisini etkiler mi?' sorusunu araştırmak istiyor. Kulübün malzemeleri fotoğraflandı.",
+"Mühendislik kulübünden Kerem, 'Yayın türü, depolanan esneklik potansiyel enerjisini etkiler mi?' sorusunu araştırmak istiyor. Kulübün malzemeleri görselde gösterilmiştir.",
 [("Kerem'in deneyinde bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: yayın türü (ince ya da kalın telli yay). Bağımlı: topun çıktığı yükseklik (enerjinin göstergesi). Kontrol: aynı top, aynı sıkıştırma miktarı, aynı tüp, ölçümün aynı yöntemle yapılması.",4,
   "Bağımsız ve bağımlı değişkenleri yazan 2 puan; kontrol değişkenlerinden 'aynı sıkıştırma miktarı'nı yazan 1, bir başkasını yazan 1 puan daha alır."),
  ("Deneyin adımlarını yazınız.","1) İnce yayı tüpe yerleştirip cetvelle 2 cm sıkıştırmak. 2) Topu yayın üstüne koyup yayı serbest bırakmak, topun çıktığı yüksekliği ölçüm çubuğundan okumak. 3) Aynı işlemi kalın yayla aynı sıkıştırmayla yapmak. 4) Her yay için ölçümü üçer kez tekrarlayıp ortalamaları karşılaştırmak.",4,
   "Yayların aynı miktarda sıkıştırıldığı belirtilmeden adımlar yazılmışsa 2 puan; tekrar ve ortalama dışında her şey doğruysa 3 puan verilir."),
- ("Ölçümleri tekrarlamak neden önemlidir?","Tek ölçümde yapılabilecek okuma ya da bırakma hatalarının etkisini azaltmak ve sonucun güvenilir olmasını sağlamak için.",2,
+ ("Kerem'in her yayla ölçümü birkaç kez tekrarlamasının deneye katkısını açıklayınız.","Tek ölçümde yapılabilecek okuma ya da bırakma hatalarının etkisini azaltmak ve sonucun güvenilir olmasını sağlamak için.",2,
   "Yalnız 'doğru sonuç için' diyen cevap 1 puan alır.")],"P47")
 
 # O8
@@ -742,18 +810,14 @@ o("sınıflandırma","kolay",
   "İki cisimden yalnız birini yazan 1 puan alır."),
  ("Masada bekleyen kurulmuş oyuncak arabanın sahip olduğu enerji türlerini tablodaki verilere dayanarak yazınız.","Çekim potansiyel enerjisi (masada, yerden yüksekte) ve esneklik potansiyel enerjisi (içindeki yay sıkışmış). Hareket etmediği için kinetik enerjisi yoktur.",4,
   "İki potansiyel enerji türünden yalnız birini yazan 2 puan; kinetik enerji de ekleyen cevaptan 1 puan düşülür."),
- ("Tablodaki hangi cismin hiçbir enerji türüne sahip olmadığı söylenebilir? Bu cisme çekim potansiyel enerjisi kazandırmak için ne yapılabilir?","Yerdeki kum torbası. Torba yerden yukarı kaldırılıp yüksek bir yere konursa çekim potansiyel enerjisi kazanır.",4,
+ ("Tabloda bu üç enerji türünden hiçbirine sahip olmayan cismi yazınız. Bu cisme çekim potansiyel enerjisi kazandıracak bir yol öneriniz.","Yerdeki kum torbası. Torba yerden yukarı kaldırılıp yüksek bir yere konursa çekim potansiyel enerjisi kazanır.",4,
   "Cismi doğru bulup öneri yazmayan 2 puan alır.")],"P50")
 
 # O11
-o("neden-sonuç","orta",
-"Bir apartmanın girişine 'Balkon korkuluklarına saksı koymayınız!' uyarısı asılmıştır. Yönetici, uyarının fen bilimleriyle açıklanmasını istiyor.",
-[("Korkuluktaki saksının sahip olduğu enerji türünü ve bu enerjinin kaynağını yazınız.","Çekim potansiyel enerjisi; saksının yerden yüksekte bulunmasından kaynaklanır.",3,
-  "Yalnız 'potansiyel enerji' deyip kaynağını yazmayan 2 puan alır."),
- ("Aynı saksı daha üst kattaki bir balkonda olsaydı tehlike neden daha büyük olurdu?","Yükseklik arttıkça çekim potansiyel enerjisi artar; düşen saksının çarpma etkisi daha büyük olur.",3,
-  "'Daha yüksek' deyip enerjiyle ilişkilendirmeyen 1 puan alır."),
- ("Aynı kattaki iki saksıdan hangisi daha tehlikelidir? Açıklayınız.","Kütlesi büyük olan saksı; aynı yükseklikte kütlesi büyük olan cismin çekim potansiyel enerjisi daha büyüktür.",4,
-  "Büyük kütleli saksıyı seçip gerekçe yazmayan 2 puan alır.")])
+o(tip='neden-sonuç',
+  z='orta',
+  k='Yüzme havuzunda tramplen tahtasının ucunda duran bir sporcunun altında tahta aşağı doğru bükülmüştür. Sporcu bu sırada hareketsizdir. Sonra tahta düzelirken sporcu yukarı doğru sıçrar. Suyun yüzeyi başlangıç düzeyi kabul edilmektedir.',
+  p=[('Bükülmüş tahtada depolanan enerji türünü ve bu enerjinin kaynağını yazınız.', 'Esneklik potansiyel enerjisi; tahtanın bükülmesinden, yani biçim değişikliğinden kaynaklanır.', 3, "'Potansiyel enerji' deyip türünü belirtmeyen 1 puan; türünü doğru yazıp kaynağını yazmayan 2 puan alır."), ('Tahtanın ucunda daha ağır bir sporcu dursaydı tahtada depolanan enerjinin nasıl değişeceğini nedeniyle açıklayınız.', 'Tahta daha çok bükülür; biçim değişikliği arttığı için depolanan esneklik potansiyel enerjisi artar.', 3, "'Artar' deyip bükülme miktarıyla ilişkilendirmeyen 1 puan alır."), ('Sporcunun havada yükselirken sahip olduğu iki enerji türünü yazınız ve bu türlerin ortak bir özelliğini belirtiniz.', "Kinetik enerji ve çekim potansiyel enerjisi. İkisinin de birimi joule'dür (ya da ikisi de kütle arttıkça artar).", 4, 'İki enerji türünü yazıp ortak özellik belirtmeyen 2 puan; bir türü ve doğru bir ortak özelliği yazan 3 puan alır.')])
 
 # O12
 GEM["P51"]=("""Two equal panels side by side, side view of the same mountain valley. Panel 1: a tall concrete dam holds a big lake; the lake surface is high, close to the top of the dam wall. Panel 2: the same dam during a long drought; the lake surface is very low, near the bottom of the dam wall, with dry cracked lake bed visible above the water. The small power station at the foot of the dam is the same in both panels. No people. No text, letters or numbers; leave an empty band under the panels.""",["Bahar","Kuraklık"])
@@ -761,31 +825,28 @@ o("karşılaştırma","zor",
 "Bir hidroelektrik santralinin barajı, baharda ve uzun bir kuraklık döneminde fotoğraflanmıştır.",
 [("Hangi fotoğraftaki barajda su daha çok çekim potansiyel enerjisi depolamaktadır? İki nedeniyle açıklayınız.","Bahar fotoğrafındaki; su seviyesi daha yüksektir ve barajda daha çok (daha büyük kütlede) su vardır.",4,
   "Doğru fotoğrafı seçip yalnız bir nedeni yazan 2 puan alır."),
- ("Göldeki durgun suyun kinetik enerjisi hakkında ne söylenebilir? Su santrale doğru aktığında bu durum nasıl değişir?","Durgun suyun kinetik enerjisi yoktur (ya da çok azdır); su aktığında hareket ettiği için kinetik enerji kazanır.",3,
+ ("Göldeki durgun suyun kinetik enerjisini, santrale doğru akan suyunkiyle karşılaştırınız ve farkın nedenini açıklayınız.","Durgun suyun kinetik enerjisi yoktur (ya da çok azdır); su aktığında hareket ettiği için kinetik enerji kazanır.",3,
   "İki bölümden yalnız birini doğru yazan 1 puan alır."),
  ("Kuraklık döneminde santralin daha az elektrik üretmesini enerji kavramıyla açıklayınız.","Barajdaki su azaldığı ve seviyesi düştüğü için depolanan çekim potansiyel enerjisi azalır; santrale aktarılabilecek enerji de azalır.",3,
   "'Su azaldı' deyip potansiyel enerjiyle ilişkilendirmeyen 1 puan alır.")],"P51")
 
 # O13
-CIZ["P52"]=g2(cizgi([0,1,2,3,4],[[0,15,30,45,60],[0,25,50,75,100]],["İnce telli yay","Kalın telli yay"],"Yayın gerilme miktarı (cm)","Fırlatılan bilyenin gittiği uzaklık (cm)"),(5.4,3.0))
-o("grafik yorumlama","zor",
-"Bir öğrenci aynı uzunluktaki ince ve kalın telli iki yayı farklı miktarlarda gerip aynı bilyeyi fırlattı. Bilyenin gittiği uzaklık, yayda depolanan esneklik potansiyel enerjisinin göstergesidir.",
-[("Grafiğe göre gerilme miktarı ile depolanan enerji arasındaki ilişkiyi yazınız.","İki yayda da gerilme miktarı arttıkça bilye daha uzağa gitmiştir; gerilme arttıkça esneklik potansiyel enerjisi artar.",3,
-  "İlişkiyi yalnız bir yay için yazan 2 puan alır."),
- ("Aynı gerilme miktarında hangi yay daha çok enerji depolar? Grafikten bir kanıt gösteriniz.","Kalın telli yay; örneğin 2 cm gerilmede bilye kalın telli yayla 50 cm, ince telli yayla 30 cm gitmiştir.",4,
-  "Doğru yayı seçip kanıt göstermeyen 2 puan alır."),
- ("İnce telli yayla bilyeyi 75 cm uzağa fırlatmak için yayın yaklaşık ne kadar gerilmesi gerektiğini tahmin ediniz ve nasıl düşündüğünüzü yazınız.","Yaklaşık 5 cm; ince telli yayda her 1 cm gerilme bilyeyi yaklaşık 15 cm daha uzağa gönderir (60 cm'den 15 cm sonra 75 cm).",3,
-  "4-6 cm arasında bir tahmin yazıp akıl yürütmeyi göstermeyen 2 puan alır.")],"P52")
+CIZ["P62"]=nokta4()
+o(tip='grafik yorumlama',
+  z='zor',
+  k='Bir lojistik merkezinde dört paketin kütlesi ve durduğu rafın yerden yüksekliği grafikte birer noktayla gösterilmiştir. Yer, başlangıç düzeyidir.',
+  p=[('Çekim potansiyel enerjisi en büyük ve en küçük olan paketleri gerekçesiyle belirleyiniz.', 'En büyük M, en küçük K. M hem en büyük kütleye hem en büyük yüksekliğe, K hem en küçük kütleye hem en küçük yüksekliğe sahiptir.', 4, 'Paketlerden birini gerekçesiyle doğru belirleyen ya da ikisini gerekçesiz yazan 2 puan alır.'), ('Yalnız yüksekliğin çekim potansiyel enerjisine etkisini gösterecek iki paket çifti yazınız.', 'K ile L (ikisi de 2 kg) ve N ile M (ikisi de 5 kg).', 2, 'Çiftlerden yalnız birini doğru yazan 1 puan alır.'), ("Depo görevlisi 'L, N'den daha yüksekte olduğu için çekim potansiyel enerjisi kesinlikle daha büyüktür.' diyor. Bu gerekçenin yeterli olup olmadığını kütle ve yükseklik verilerini kullanarak değerlendiriniz.", 'Yeterli değildir. L daha yüksektedir (3 m) ama kütlesi küçüktür (2 kg); N alçaktadır (1 m) ama kütlesi büyüktür (5 kg). Çekim potansiyel enerjisi iki etkene birden bağlı olduğundan yalnız yüksekliğe bakarak karar verilemez.', 4, "'Yeterli değildir' deyip kütlenin de etkili olduğunu söyleyen ama grafikten veri yazmayan 2 puan; yalnız bir paketin verilerini kullanan 3 puan alır.")],
+  g='P62')
 
 # O14 — deney tasarlatan
 GEM["P53"]=("""Single side-view scene on a long laboratory table: a short wooden ramp is placed at the left end of the table; its height can be changed by stacking books under its raised end (show two books under it now, and two more books lying next to it). A small toy cart sits at the top of the ramp. At the bottom of the ramp, on the flat table, a small wooden block rests a short distance in front of the ramp. A ruler lies along the table next to the block. No people. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","zor",
 "Ece, 'Bir cismin hızı arttıkça kinetik enerjisi artar mı?' sorusunu araştırmak istiyor. Hazırladığı düzenekte rampadan inen oyuncak araba, masadaki tahta bloğa çarpacak.",
-[("Ece arabanın bloğa çarpma hızını nasıl değiştirebilir? Kinetik enerjinin göstergesi olarak neyi ölçmelidir?","Rampanın yüksekliğini (altındaki kitap sayısını) değiştirerek hızı değiştirebilir. Kinetik enerjinin göstergesi olarak bloğun kayma uzaklığını cetvelle ölçmelidir.",4,
+[("Ece'nin arabanın bloğa çarpma hızını değiştirmek için ne yapması gerektiğini yazınız. Kinetik enerjinin göstergesi olarak ölçmesi gereken niceliği belirtiniz.","Rampanın yüksekliğini (altındaki kitap sayısını) değiştirerek hızı değiştirebilir. Kinetik enerjinin göstergesi olarak bloğun kayma uzaklığını cetvelle ölçmelidir.",4,
   "İki bölümden yalnız birini doğru yazan 2 puan alır."),
  ("Deneyde sabit tutulması gereken en az üç değişkeni yazınız.","Aynı araba (kütle), aynı blok, bloğun rampadan uzaklığı, masanın yüzeyi, arabanın rampadaki başlangıç noktası.",3,
   "İki değişken yazan 2 puan, bir değişken yazan 1 puan alır."),
- ("Ece'nin hipotezi doğruysa ölçümlerde ne görmesi beklenir?","Rampa yükseldikçe (araba daha hızlı çarptıkça) blok daha uzağa kayar.",3,
+ ("Hız arttıkça kinetik enerji artıyorsa Ece'nin ölçümlerinde görmeyi beklediğiniz sonucu yazınız.","Rampa yükseldikçe (araba daha hızlı çarptıkça) blok daha uzağa kayar.",3,
   "Yalnız 'blok kayar' diyen, değişimin yönünü belirtmeyen cevap 1 puan alır.")],"P53")
 
 # O15
@@ -794,7 +855,7 @@ o("veri yorumlama","orta",
 "Bir okul deneyinde kütleleri farklı dört araba, aynı rampanın aynı noktasından bırakılarak aynı hızla bir bloğa çarptırıldı. Bloğun kayma uzaklıkları sütun grafiğinde gösterilmiştir.",
 [("Grafikteki verilere göre kütle ile kinetik enerji arasındaki ilişkiyi yazınız.","Hızları aynıyken kütle arttıkça bloğun kayma uzaklığı, dolayısıyla kinetik enerji artmıştır.",3,
   "İlişkiyi yazıp hızın aynı olduğuna değinmeyen 2 puan alır."),
- ("Arabaların aynı noktadan bırakılmasının deney için önemi nedir?","Arabaların bloğa aynı hızla çarpmasını sağlar; böylece sonuçtaki fark yalnız kütleye bağlanabilir.",3,
+ ("Arabaların rampada aynı noktadan bırakılmasının deney için önemini açıklayınız.","Arabaların bloğa aynı hızla çarpmasını sağlar; böylece sonuçtaki fark yalnız kütleye bağlanabilir.",3,
   "Yalnız 'adil olsun diye' diyen cevap 1 puan alır."),
- ("Kütlesi 2,5 kg olan bir araba aynı noktadan bırakılsaydı blok yaklaşık kaç cm kayardı? Nasıl tahmin ettiğinizi yazınız.","Yaklaşık 20 cm; her 0,5 kg artışta kayma 4 cm artmaktadır.",4,
+ ("Kütlesi 2,5 kg olan bir araba aynı noktadan bırakılsa bloğun yaklaşık kaç cm kayacağını tahmin ediniz ve nasıl düşündüğünüzü yazınız.","Yaklaşık 20 cm; her 0,5 kg artışta kayma 4 cm artmaktadır.",4,
   "18-22 cm arası bir tahmini gerekçesiz yazan 2 puan alır.")],"P54")

@@ -170,7 +170,7 @@ coz="Çelikle çoğaltılan bitkiler ana bitkiyle aynı genlere sahiptir. Fotoğ
 CIZ["P02"]=sutun(["15","20","25","30","35"],[100,98,90,12,0],"Kırmızı çiçek açan\nbitki (%)",renk=["#e53935","#e53935","#e57373","#ef9a9a","#eeeeee"],xl="Seranın sıcaklığı (°C)",ylim=115,gen=(5,3.1))
 t(tip="deney_yorumlama",kalip="grafikli",z="orta",g="P02",
 k="Bir süs bitkisi üreticisi, aynı ana bitkiden çoğaltılan çuha çiçeklerini sıcaklıkları farklı beş serada yetiştiriyor ve çiçeklenme döneminde kırmızı çiçek açan bitkileri sayıyor. Kırmızı açmayan bitkilerin çiçekleri beyazdır. Veriler temsilîdir.\n\n**Üreticinin grafiğine göre aşağıdakilerden hangisi söylenebilir?**",
-s=["Aynı genlere sahip çuha çiçekleri düşük sıcaklıklarda kırmızı, yüksek sıcaklıklarda beyaz çiçek açmaktadır.",
+s=["Aynı genlere sahip çuhalar farklı sıcaklıklarda farklı renkte çiçek açabilir.",
    "Sıcaklık arttıkça kırmızı çiçek açan bitkilerin oranı artmaktadır.",
    "35 °C'de yetiştirilen bitkilerin genleri değişmiştir.",
    "Çiçek rengi sıcaklıktan etkilenmemektedir."],
@@ -234,14 +234,15 @@ cel=[None,"pH değerini yükseltmek toprağı daha bazik yapar; ölçeğe göre 
      "Sulama toprağın pH değerini mavi çiçek aralığına getirmez."],
 coz="Ölçeğe göre pH değeri 5,5'in altındaki asidik topraklarda ortancalar mavi, 6,5'in üstündeki topraklarda pembe çiçek açar. Hülya Hanım'ın toprağının pH değeri 7,3'tür; bu yüzden ortancalar pembe açmaktadır. Toprağın pH değeri 5,5'in altına düşürülürse aynı bitkiler genleri değişmeden mavi çiçek açar.")
 # 8
-CIZ["P07"]=kartlar([("Bora'nın notları",["1. Modifikasyon, çevre koşullarının etkisiyle oluşur.","2. Modifikasyonda canlının genleri değişmez.","3. Modifikasyonlar kuşaktan kuşağa aktarılır.","4. Sıcaklık, ışık ve besin modifikasyona yol açabilir."])],w=6.6,h=2.7,gen=(5.2,2.1),fs=9.5)
-t(tip="hata_bulma",kalip="görselli",z="orta",g="P07",
-k="Bora, modifikasyon konusunu tekrar ederken defterine dört bilgi yazıyor. Arkadaşı Duygu, bilgilerden birinin yanlış olduğunu söylüyor.\n\n**Bora'nın notlarındaki yanlış bilgi hangisidir?**",
-s=["3","1","2","4"],
-cel=[None,"Modifikasyonlar sıcaklık, ışık, besin gibi çevre koşullarının etkisiyle oluşur; bilgi doğrudur.",
-     "Modifikasyonda canlının görünüşü değişir, genleri değişmez; bilgi doğrudur.",
-     "Himalaya tavşanında sıcaklık, fidelerde ışık, arılarda besin modifikasyona yol açar; bilgi doğrudur."],
-coz="Modifikasyonlar genleri değiştirmediği için üreme hücreleriyle yavrulara aktarılmaz. Örneğin güneşte bronzlaşan bir annenin bebeği bronz tenli doğmaz. Bu yüzden 3. bilgi yanlıştır. Diğer bilgiler modifikasyonun tanımına ve örneklerine uygundur.")
+
+CIZ["P72"]=tablo(["Örnek","Canlı","Etkili olan koşul","Gözlenen özellik"],[["1","Kayın ağacı","Işık miktarı","Güneş alan yapraklar kalın"],["2","Sincap","Kar yağışı","Doğuştan beyaz tüylü yavru"],["3","Ortanca","Toprağın pH değeri","Mavi ya da pembe çiçek"],["4","Bal arısı","Larvanın besini","Kraliçe ya da işçi arı"]],gen=(5.8,2.1))
+t(tip="hata_bulma",kalip="tablolu",z="orta",g="P72",kurgu="KG4",islev="Öğrenci her örnekteki koşulu ve gözlenen özelliği yalnız görselden alır.",
+k="Duygu, modifikasyon örneklerini bir tabloda topluyor. Öğretmeni, örneklerden birinde özelliğin çevre koşulundan değil, genlerdeki kalıcı bir değişiklikten kaynaklandığını; bu nedenle o satırın tabloya ait olmadığını söylüyor.\n\n**Duygu'nun tablodan çıkarması gereken örnek hangisidir?**",
+s=["2. örnek","1. örnek","3. örnek","4. örnek"],
+cel=[None,"Aynı ağacın güneş alan ve gölgede kalan yaprakları aynı genlere sahiptir; kalınlık farkını ışık oluşturur.",
+     "Ortancada çiçek rengi toprağın pH değerine göre değişir; bitkinin genleri aynı kalır.",
+     "Larvanın kraliçe ya da işçi arıya dönüşmesini beslenme biçimi belirler; genler değişmez."],
+coz="Modifikasyonda çevre koşulu, genleri değiştirmeden canlının görünüşünü etkiler. Işık, toprağın pH değeri ve besin bu biçimde etki eder; 1, 3 ve 4. örnekler doğrudur. Sincabın doğuştan beyaz tüylü olması ise renk maddesi yapımını sağlayan gendeki bir mutasyondan kaynaklanır; kar yağışı bu özelliği oluşturmaz. Beyaz tüyü karlı ortama uyum için kazanılmış sanan öğrenci bu satırdaki hatayı fark edemez.")
 # 9
 t(tip="onculu",kalip="öncüllü",z="orta",sira=True,dogru="I ve III",
 k="Arıcılık kursunda eğitmen, aynı kovandaki kraliçe arı ve işçi arıları anlatıyor: Kraliçe arı da işçi arılar da aynı kraliçenin döllenmiş yumurtalarından gelişir. Larva dönemi boyunca yalnız arı sütüyle beslenen larvalar kraliçe arıya, arı sütüyle kısa süre beslenip sonra bal ve polenle beslenen larvalar işçi arıya dönüşür.\n\nI. Larvanın kraliçe ya da işçi arı olmasını beslenme belirler.\nII. Kraliçe arının genleri, arı sütü nedeniyle işçi arılarınkinden farklı hâle gelir.\nIII. Kraliçe arı ile işçi arı arasındaki fark bir modifikasyon örneğidir.\n\n**Eğitmenin anlattıklarına göre yargılardan hangileri doğrudur?**",
@@ -285,14 +286,14 @@ cel=[None,"Fidelerin aynı bitkiden gelmesi genlerin aynı olmasını sağlar; b
      "Saksıların aynı büyüklükte olması sabit tutulan bir değişkendir; hata değildir."],
 coz="Deneyde yalnız ışık değiştirilmeli, diğer koşullar aynı tutulmalıdır. Fotoğrafta ışıklı ortamdaki saksının toprağı nemli ve yanında sulama kabı vardır; karanlıktaki saksının toprağı ise kuru ve çatlaktır. Saksılar farklı miktarda su aldığı için fideler arasındaki farkın ışıktan mı yoksa sudan mı kaynaklandığı anlaşılamaz.")
 # 13
-CIZ["P11"]=kartlar([("K",["Bitki yeni çiçekler açar;","çiçekler mavidir."]),("L",["Toprağa asitlendirici","bir madde eklenir."]),("M",["Toprağın pH değeri","5'e düşer."]),("N",["Pembe çiçek açan ortanca","bazik toprağı olan bir","saksıdan alınır."])],w=3.0,h=1.9,gen=(5,3.1),ncol=2)
-t(tip="surec_siralama",kalip="görselli",z="kolay",g="P11",
-k="Peyzaj mimarı Leyla Hanım, aynı ortanca bitkisinin çiçek renginin nasıl değiştirilebileceğini anlatmak için dört kart hazırlıyor; ancak kartlar karışmıştır.\n\n**Leyla Hanım'ın kartlarının doğru sıralaması aşağıdakilerden hangisidir?**",
-s=["N, L, M, K","L, N, M, K","N, M, L, K","K, N, L, M"],
-cel=[None,"Önce rengi değiştirilecek pembe ortanca seçilmeli, sonra toprağa madde eklenmelidir.",
-     "Toprağın pH değeri, asitlendirici madde eklendikten sonra düşer; M, L'den sonra gelir.",
-     "Mavi çiçekler sürecin sonunda, toprak değiştikten sonra ortaya çıkar."],
-coz="Süreç pembe çiçek açan ortancayla başlar (N). Toprağa asitlendirici bir madde eklenir (L), böylece toprağın pH değeri düşer (M). Bitki bu toprakta açtığı yeni çiçeklerde mavi renk gösterir (K). Bitkinin genleri değişmemiştir; renk farkı toprağın özelliğinden kaynaklanan bir modifikasyondur.")
+
+t(tip="surec_siralama",kalip="bağlam",z="orta",kurgu="KG17",
+k="Kar tavşanlarının tüy rengi mevsime göre değişir. Bir doğa rehberi, sonbahardan ilkbahara kadar aynı tavşanda gözlenenleri kartlara yazıyor ancak kartlar karışıyor.\nK: Yeni çıkan tüylerde koyu renk maddesi yapılmaz, tavşan beyazlaşır.\nL: Günler uzamaya başlar ve yeni çıkan tüylerde renk maddesi yeniden yapılır.\nM: Günler kısalır, tavşanın gözleri ışık alınan sürenin azaldığını algılar.\nN: Tavşan yeniden kahverengi görünür.\n\n**Rehberin sonbahardan başlayan anlatımında kartların sırası hangisi olmalıdır?**",
+s=["M, K, L, N","K, M, L, N","M, L, K, N","L, N, M, K"],
+cel=[None,"Tüylerin beyazlaşması, kısalan günlerin algılanmasının sonucudur; bu yüzden M, K'den önce gelir.",
+     "Günlerin uzaması kışın sonuna aittir; tavşan beyazlaşmadan önce gerçekleşmez.",
+     "Bu sıra ilkbahardan başlar; rehberin anlatımı ise sonbaharda günlerin kısalmasıyla başlamaktadır."],
+coz="Sonbaharda günler kısalır ve tavşan bunu algılar (M). Yeni çıkan tüylerde koyu renk maddesi yapılmadığı için tavşan beyazlaşır (K). İlkbahara doğru günler uzayınca renk maddesi yeniden yapılır (L) ve tavşan kahverengi görünür (N). Tavşanın genleri bu sürede değişmez; ışık alınan süre, genlerin etkisinin nasıl ortaya çıkacağını belirler. Değişikliğin geri dönmesi modifikasyonlarda sık görülen bir durumdur.")
 # 14
 t(tip="gorus_degerlendirme",kalip="bağlam",z="orta",
 k="Yaz tatilini sahilde geçiren üç arkadaş, tatil dönüşü bronzlaşan tenleri hakkında konuşuyor.\nNehir: \"Bronzlaşma güneş ışığının etkisiyle oluşur; genlerimiz değişmez.\"\nTuna: \"İleride çocuklarımız olursa onlar da bronz tenli doğar.\"\nAli: \"Kışın güneş ışığı azalınca tenimiz yeniden açılır.\"\n\n**Arkadaşlardan hangilerinin görüşü bilimsel olarak doğrudur?**",
@@ -314,13 +315,19 @@ CIZ["P12"]=agac(["Modifikasyon, genlerde değişiklik olmadan çevre etkisiyle o
                  "Modifikasyonlar yavrulara aktarılır.","Modifikasyonlar yalnız bitkilerde görülür.",
                  "Ortanca çiçeğinin rengi toprağın pH değerinden etkilenir.","Kraliçe arı ile işçi arının farkı beslenmeden kaynaklanır.",
                  "Bronzlaşma bir modifikasyondur.","Tek yumurta ikizlerinin genleri farklıdır."])
-t(tip="tanilayici_agac",kalip="görselli",z="zor",g="P12",
-k="Didem, modifikasyon konusundaki bilgilerini sınamak için hazırlanmış bir tanılayıcı ağaçta ilk ifadeden başlıyor. Her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip okları izleyerek ilerliyor ve bütün değerlendirmelerini doğru yapıyor.\n\n**Didem tanılayıcı ağaçta hangi çıkışa ulaşır?**",
-s=["3","1","4","5"],
-cel=[None,"1. çıkışa ulaşmak için \"Modifikasyonlar yavrulara aktarılır.\" ifadesini doğru saymak gerekir; bu ifade yanlıştır.",
-     "4. çıkış, kraliçe arı ve işçi arı farkının beslenmeden kaynaklandığını yanlış sayan öğrencinin ulaştığı çıkıştır.",
-     "5. çıkışa ulaşmak için ilk ifadeyi yanlış saymak gerekir; modifikasyon genler değişmeden çevre etkisiyle oluşur."],
-coz="İlk ifade doğrudur (D), bu yüzden \"Modifikasyonlar yavrulara aktarılır.\" ifadesine gelinir. Modifikasyonlar genleri değiştirmediği için aktarılmaz; bu ifade yanlıştır (Y). Ardından \"Kraliçe arı ile işçi arının farkı beslenmeden kaynaklanır.\" ifadesine gelinir; bu ifade doğrudur (D). Didem 3. çıkışa ulaşır.")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P12",kurgu="KG5",
+ k="Plajda çalışan bir cankurtaran, \"Yıllardır güneşte esmerleştim; bebeğim de benim gibi bronz doğar.\" diyor. Cankurtaran, modifikasyonun tanımını ve çiçeklerin toprağa göre renk değiştirmesini doğru biliyor.\n\n**Cankurtaran, tanılayıcı ağaçta bu düşünceyle ilerlerse hangi çıkışa ulaşır?**",
+ s=["1",
+ "2",
+ "3",
+ "8"],
+ cel=[None,
+ "Çevrenin ortancaya etkisini bilmediği sanılmıştır; oysa bu bilgisinin doğru olduğu verilmiştir.",
+ "Cankurtaranın sözü değerlendirmeye katılmamış, aktarılma ifadesi bilimsel doğruya göre Y sayılmıştır.",
+ "Yanlış düşüncenin tanımla ilgili olduğu sanılıp ilk ifadede Y oku izlenmiştir."],
+ coz="Cankurtaran tanımı bildiği için ilk ifadeye D der. Bronzlaşmasının bebeğine geçeceğini düşündüğünden \"Modifikasyonlar yavrulara aktarılır.\" ifadesine de D der. Ortancanın renginin topraktan etkilendiğini bilir, yine D der ve 1. çıkışa ulaşır. Modifikasyonda genler değişmediği için bronzlaşma yavruya geçmez; doğru yol 3. çıkıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1"))
 # 17
 GEM["P13"]=("""Two panels side by side in a zoo. Panel 1: a group of three flamingos standing in a shallow pond, with bright PINK-ORANGE feathers. Panel 2: the same kind of flamingos a year later in another enclosure, with very PALE, almost WHITE feathers; next to them is a feeding trough with plain grain pellets. Same species, same body shape and size in both panels. No people, no text, no numbers.""",["1. fotoğraf","2. fotoğraf"])
 t(tip="neden_sonuc",kalip="görselli",z="orta",g="P13",
@@ -346,7 +353,7 @@ coz="1. yıl gübreli topraktaki bitkiler 62 cm, gübresiz topraktakiler 36 cm'd
 # 19
 GEM["P15"]=("""One panel, close-up cross-section view of a honeycomb frame from a beehive. On the left, several ordinary small hexagonal wax cells each contain a small white bee larva with a little yellow pollen-and-honey food. On the right, one large, elongated peanut-shaped cell hangs downward from the comb; inside it a larger white larva floats on a thick pool of milky-white royal jelly. A few adult worker bees walk on the comb. No people, no text, no numbers.""",["İşçi arı gözleri","Kraliçe arı gözü"])
 t(tip="olumsuz_kok",kalip="görselli",z="orta",g="P15",
-k="Bir arıcılık belgeselinde kovandan çıkarılan petek çerçevesi yakından gösteriliyor. Anlatıcı, bütün larvaların aynı kraliçenin döllenmiş yumurtalarından çıktığını ve büyük gözdeki larvanın bütün larva dönemi boyunca arı sütüyle beslendiğini söylüyor.\n\n**Belgeseldeki petek fotoğrafıyla ilgili aşağıdakilerden hangisi söylenemez?**",
+k="Bir arıcılık belgeselinde kovandan çıkarılan petek çerçevesi yakından gösteriliyor. Anlatıcı, bütün larvaların aynı kraliçenin döllenmiş yumurtalarından çıktığını ve büyük gözdeki larvanın bütün larva dönemi boyunca arı sütüyle beslendiğini söylüyor.\n\n**Belgeseldeki petek fotoğrafıyla ilgili aşağıdakilerden hangisi <u>söylenemez</u>?**",
 s=["Büyük gözdeki larvanın genleri, arı sütü nedeniyle diğer larvalarınkinden farklıdır.",
    "Büyük gözdeki larva kraliçe arıya dönüşecektir.",
    "Küçük gözlerdeki larvalar bal ve polenle beslenmektedir.",
@@ -386,18 +393,18 @@ cel=[None,"Boy uzaması yer çekimine bağlı geçici bir değişikliktir; genle
      "İkizlerin genleri aynıdır; uzayda kalmak genleri değiştirmediği için böyle bir fark beklenmez."],
 coz="Uzayda boyun uzaması ve kas-kemik zayıflaması, yer çekiminin azlığı gibi çevre koşullarından kaynaklanır; Dünya'ya dönülünce de çoğu ortadan kalkmıştır. Bu değişiklikler genleri değiştirmeyen modifikasyonlardır; üreme hücrelerine geçmez. Bu nedenle astronotun çocuğuna aktarılmaz.")
 # 23
-CIZ["P16"]=tablo(["Larvaların geliştiği\ngünlük ışık süresi","İncelenen\nkelebek","Turuncu desenli\n(ilkbahar tipi)","Siyah-beyaz desenli\n(yaz tipi)"],
-                 [["10 saat","80","78","2"],["13 saat","80","41","39"],["16 saat","80","1","79"]],gen=(6,2.0))
-t(tip="veri_yorumlama",kalip="tablolu",z="kolay",g="P16",
-k="Avrupa harita kelebeğinin ilkbaharda görülen bireyleri turuncu, yazın görülen bireyleri siyah-beyaz desenlidir. Bir araştırmacı, aynı çiftin yumurtalarından çıkan larvaları günlük ışık süreleri farklı üç ortamda geliştiriyor. Veriler temsilîdir.\n\n**Araştırmacının tablosuna göre aşağıdakilerden hangisi söylenebilir?**",
-s=["Larvaların geliştiği günlük ışık süresi uzadıkça siyah-beyaz desenli kelebek sayısı artmaktadır.",
-   "Kanat deseni, larvaların geliştiği ışık süresinden etkilenmemektedir.",
-   "13 saatlik ortamdaki kelebeklerin hepsi turuncu desenlidir.",
-   "Kısa ışık süresinde gelişen larvaların hepsi siyah-beyaz desenli kelebeklere dönüşmüştür."],
-cel=[None,"Işık süresi 10 saatten 16 saate çıkınca turuncu kelebek sayısı 78'den 1'e düşmüştür; desen ışık süresinden etkilenmiştir.",
-     "13 saatlik ortamda 41 turuncu, 39 siyah-beyaz kelebek vardır.",
-     "10 saatlik ortamda 80 kelebekten 78'i turuncu desenlidir."],
-coz="Tabloda günlük ışık süresi 10 saatken siyah-beyaz desenli kelebek sayısı 2, 13 saatken 39, 16 saatken 79'dur. Işık süresi uzadıkça siyah-beyaz desenli kelebekler artmıştır. Larvaların hepsi aynı çiftin yumurtalarından geldiği için desen farkı çevre koşulu olan ışık süresinden kaynaklanan bir modifikasyondur.")
+
+GEM["P71"]=("""One panel, a cross-section side view of a calm clear pond, the water surface as a horizontal line across the middle. A single flowering water-crowfoot plant (Ranunculus aquatilis) is rooted in the muddy bottom; one continuous stem rises to the surface so it is clear that it is ONE plant. All leaves UNDER the water are finely divided into thin hair-like threads. All leaves FLOATING on the surface are broad, flat, green and lobed. Two small white flowers with yellow centres stand just above the surface. Botanically accurate textbook illustration, both leaf shapes large and clearly visible. Do not show arrows, magnifying circles, sun rays, thermometers, genes or DNA. No fish, no people, no text, no numbers, no letters.""",[])
+t(tip="deney_yorumlama",kalip="görselli",z="orta",g="P71",kurgu="KG3",islev="Öğrenci su altındaki ve su yüzeyindeki yaprakların biçim farkını yalnız görselden alır.",
+k="Bir gölette bitki örtüsünü inceleyen Defne, su düğün çiçeğinin tek bir bitkisini kökünden çiçeğine kadar çiziyor. Daha sonra bitkinin suyun altından yeni çıkan bir sürgünü gölet kuruyunca havada büyümeye devam ediyor ve bu sürgünde yüzeydekilere benzeyen yapraklar oluşuyor.\n\n**Defne'nin çizimi ve gözlemi birlikte değerlendirildiğinde hangi sonuca ulaşılır?**",
+s=["Yaprağın biçimini, geliştiği ortamın koşulları etkilemektedir.",
+   "Su altındaki yapraklar ile yüzeydekilerin genleri birbirinden farklıdır.",
+   "Yaprakların biçimi bitkinin yaşına bağlıdır, ortamdan etkilenmez.",
+   "Göletin kuruması bitkinin genlerinde kalıcı bir değişiklik oluşturmuştur."],
+cel=[None,"Yapraklar tek bir bitkiye aittir; bir bitkinin vücut hücreleri aynı genleri taşır.",
+     "Yeni sürgün havada kalınca yaprak biçimi değişmiştir; aynı zamanda çıkan yapraklar ortama göre farklı olabilir.",
+     "Bitki yüzeyde zaten geniş yapraklar oluşturuyordu; bunu sağlayan genler gölet kurumadan önce de vardı."],
+coz="Çizimde aynı bitkinin su altındaki yaprakları ince ve iplik gibi, yüzeydeki yaprakları geniş ve yassıdır. Tek bir bitkinin yaprakları aynı genlere sahip olduğundan fark genlerden kaynaklanmaz. Su çekildiğinde yeni sürgünün geniş yapraklar oluşturması, biçimi ortam koşullarının etkilediğini gösterir. Genler değişmeden çevre etkisiyle ortaya çıkan bu farklılık bir modifikasyondur. D seçeneği, ortam değişince genlerin de değiştiğini sanan yanılgıya dayanır.")
 # 24
 GEM["P17"]=("""Three panels side by side showing aquatic buttercup plants (white five-petalled flowers with yellow centres). Panel 1: a natural pond, one plant with two kinds of leaves on the same stem: the leaves floating on the water surface are broad, rounded and lobed; the leaves under the water are finely divided, thin and thread-like. Panel 2: a glass aquarium completely filled with water, a cutting of the same plant fully submerged, all of its leaves thread-like. Panel 3: a pot of wet mud outside water, a cutting of the same plant growing in air, all of its leaves broad, rounded and lobed. No people, no text, no numbers.""",["1. gölet","2. akvaryum","3. saksı"])
 t(tip="deney_yorumlama",kalip="görselli",z="zor",g="P17",
@@ -450,17 +457,17 @@ cel=[None,"Hipotez fidelerin boyuyla değil, rengiyle ilgilidir; boy farkı hipo
      "Hipotez renkle ilgilidir ve renk sonuçları gruplar arasında açıkça farklıdır."],
 coz="Işıkta kalan fideler yeşil, karanlıkta kalanlar sarıdır. Karanlıkta başlayıp ışığa çıkarılan fideler de yeşillenmiştir. Fidelerin genleri aynı olduğu hâlde renk ışığa göre değişmiştir; bu sonuçlar hipotezi destekler. 3. grubun yeşillenmesi, karanlıkta genlerin değişmediğini, yalnız etkisini gösteremediğini de ortaya koyar.")
 # 27
-t(tip="onculu",kalip="öncüllü",z="zor",sira=True,dogru="I ve III",
-k="Tek yumurta ikizi iki kardeşten biri yıllarca tarlada güneş altında çalışmış, diğeri kapalı bir ofiste çalışmıştır. Altmış yaşına geldiklerinde tarlada çalışan kardeşin yüz derisinin daha koyu, kırışık ve lekeli olduğu görülüyor.\n\nI. Kardeşlerin deri görünüşündeki fark çevre koşullarından kaynaklanmaktadır.\nII. Tarlada çalışan kardeşin bütün hücrelerindeki genler güneş nedeniyle değişmiştir.\nIII. Kardeşlerin genleri doğuştan aynı olduğu için aralarındaki bu fark kalıtsal bir farkla açıklanamaz.\n\n**Kardeşlerle ilgili yargılardan hangileri doğrudur?**",
-s=ONC2,
-cel=["II yanlıştır; güneş ışığı kardeşin bütün hücrelerindeki genleri değiştirmez. I ve III ise doğrudur.",None,
-    "II yanlıştır; güneş ışığı bütün hücrelerin genlerini değiştirmez, kardeşin görünüşünü etkiler.",
-    "II yanlıştır; güneş ışığı yalnız deriyi etkiler ve bütün hücrelerdeki genleri değiştirmez."],
-coz="Tek yumurta ikizleri aynı döllenmiş yumurtadan geliştiği için genleri doğuştan aynıdır (III doğru). Aralarındaki deri farkı, birinin yıllarca güneş altında çalışması gibi çevre koşullarından kaynaklanır (I doğru). Güneş ışığı kardeşin bütün hücrelerindeki genleri değiştirmez (II yanlış); deri görünüşündeki fark çevrenin etkisidir.")
+t(tip="onculu",kalip="öncüllü",z="zor",kurgu="KG2",
+k="Bir maraton koşucusu, oksijenin az olduğu yüksek bir dağ kampında altı hafta çalışıyor. Kamp sonunda kanındaki alyuvar sayısının arttığı, deniz kıyısındaki evine döndükten birkaç hafta sonra ise eski değerine yaklaştığı belirleniyor. Antrenörü şu değerlendirmeleri yapıyor:\n\nI. Alyuvar sayısındaki artışa, dağdaki çevre koşulları yol açmıştır.\nII. Eve dönünce sayının azalması, değişen genlerin eski hâline dönmesinden kaynaklanmıştır.\nIII. Koşucunun kamptan sonra doğacak çocuğuna bu artış aktarılmaz.\n\n**Antrenörün değerlendirmelerinden hangileri doğrudur?**",
+s=ONC,sira=True,dogru="I ve III",
+cel=["III de doğrudur; çevre etkisiyle oluşan bu artış genlere işlenmediği için çocuğa geçmez.",
+     "II yanlıştır; genler kampta da değişmemiştir, sayı oksijen miktarına bağlı olarak azalmıştır.",None,
+     "I doğrudur; artış oksijenin az olduğu dağda ortaya çıkmıştır. II ise genlerin değiştiğini varsaydığı için yanlıştır."],
+coz="Dağda oksijen az olduğu için vücut daha çok alyuvar üretmiştir; artışın nedeni çevre koşuludur (I). Kıyıya dönünce bu koşul ortadan kalktığı için sayı azalmıştır; genler ne kampta ne dönüşte değişmiştir (II yanlış). Çevre etkisiyle oluşan ve genleri değiştirmeyen bu özellik çocuğa aktarılmaz (III). II'yi seçen öğrenci, geri dönen her değişikliğin genlerin geri dönmesi olduğunu düşünmektedir.")
 # 28
 GEM["P20"]=("""Two panels side by side showing two neighbouring wheat fields at harvest time under the same sky. Panel 1: a dense, tall, golden wheat field with large, full ears of grain, dark and moist soil visible between the rows, and a drip irrigation pipe. Panel 2: a sparse, short wheat field with small, thin ears of grain, many gaps between the plants, and pale, dry, cracked sandy soil. No people, no text, no numbers.""",["Ahmet Bey'in tarlası","Hasan Bey'in tarlası"])
 t(tip="karar",kalip="görselli",z="orta",g="P20",
-k="İki komşu çiftçi geçen sonbaharda aynı tohum çuvalından aldıkları buğday tohumlarını kendi tarlalarına ekmiştir. Hasan Bey hasatta tarlalar arasındaki farkı görünce gelecek yıl daha iyi ürün almak istiyor.\n\n**Tarlaların fotoğraflarına göre Hasan Bey'in vermesi gereken en uygun karar aşağıdakilerden hangisidir?**",
+k="Komşu çiftçiler Ahmet Bey ve Hasan Bey, geçen sonbaharda aynı tohum çuvalından aldıkları buğday tohumlarını kendi tarlalarına ekiyor. Hasan Bey hasatta tarlalar arasındaki farkı görünce gelecek yıl daha iyi ürün almak istiyor.\n\n**Tarlaların fotoğraflarına göre Hasan Bey'in vermesi gereken en uygun karar aşağıdakilerden hangisidir?**",
 s=["Tarlasının toprağını iyileştirip sulama düzenini kurmak",
    "Ahmet Bey'in tarlasındaki iri başaklardan tohum alıp aynı koşullarda kendi tarlasına ekmek",
    "Kendi tarlasındaki en küçük başakların tohumlarını seçip ekmek",
@@ -480,21 +487,21 @@ cel=[None,"Kerem yanılmaktadır; ana bitkinin pembe açması o bitkinin bulundu
 coz="Çelikler ana bitkiyle aynı genlere sahiptir; ancak ortancanın çiçek rengi toprağın pH değerine göre değişir. Asidik toprağa dikilen çelikler mavi çiçek açacaktır; bu yüzden Nazlı haklıdır. Kerem rengin ana bitkiden aktarılacağını, Umut ise renk değişince genlerin değişeceğini düşünmektedir; ikisi de modifikasyonun genleri değiştirmediğini göz ardı etmektedir.")
 # 30
 CIZ["P22"]=tablo(["Kap","Suya eklenen","Kasklı doğan\nyavru (%)"],
-                 [["1","Hiçbir şey eklenmedi","4"],["2","Yırtıcı böcek larvalarının\nyaşadığı sudan bir miktar","76"],["3","Yırtıcı larvaların bulunduğu\nama larvalar alınmış sudan","71"]],gen=(5.4,2.4))
+                 [["1","Hiçbir şey eklenmedi","4"],["2","Kafes içinde yırtıcı\nböcek larvaları","76"],["3","Yırtıcı larvaların yaşadığı su\n(larva eklenmedi)","71"]],gen=(5.4,2.4))
 t(tip="neden_sonuc",kalip="tablolu",z="zor",g="P22",
-k="Su pireleri, gölcüklerde yaşayan küçük kabuklu canlılardır ve dişiler döllenme olmadan kendileriyle aynı genlere sahip yavrular doğurabilir. Bir araştırmacı tek bir dişinin bu yolla doğan yavrularını üç kaba ayırıyor. Bazı yavruların başında yırtıcıların yakalamasını zorlaştıran sivri bir kask oluşuyor. Veriler temsilîdir.\n\n**Araştırmacının tablosuna göre 2. ve 3. kaplarda kasklı yavruların çok olmasının en olası nedeni aşağıdakilerden hangisidir?**",
+k="Su pireleri, gölcüklerde yaşayan küçük kabuklu canlılardır ve dişiler döllenme olmadan kendileriyle aynı genlere sahip yavrular doğurabilir. Bir araştırmacı tek bir dişinin bu yolla doğan yavrularını üç kaba ayırıyor; yırtıcı eklenen kapta larvalar ince delikli bir kafestedir ve su pirelerine ulaşamıyor. Bazı yavruların başında yırtıcıların yakalamasını zorlaştıran sivri bir kask oluşuyor. Veriler temsilîdir.\n\n**Araştırmacının tablosuna göre 2. ve 3. kaplarda kasklı yavruların çok olmasının en olası nedeni aşağıdakilerden hangisidir?**",
 s=["Suda yırtıcıların bıraktığı kimyasal izlerin bulunması",
    "Bu kaplardaki su pirelerinin genlerinin farklı olması",
    "Yırtıcı larvaların su pirelerini kaskı olmayanlardan başlayarak yemesi",
    "Kasklı yavruların mutasyon geçirmiş olması"],
 cel=[None,"Su pirelerinin hepsi tek bir dişiden döllenme olmadan doğmuştur; genleri aynıdır.",
-     "3. kapta larvalar alınmıştır; yine de kasklı yavru oranı yüksektir. Fark yırtıcıların yemesiyle açıklanamaz.",
+     "2. kaptaki larvalar kafestedir, 3. kapta ise larva yoktur; iki kapta da su pireleri yenmemiştir.",
      "Mutasyon rastlantısaldır; iki farklı kapta yavruların büyük çoğunluğunda aynı anda ortaya çıkmaz."],
-coz="Su pirelerinin hepsi aynı genlere sahiptir. 1. kapta kasklı yavru oranı %4'tür. 2. kapta larvaların yaşadığı su, 3. kapta larvaları alınmış ama onların yaşadığı su eklenmiştir; iki kapta da oran %70'in üstündedir. Larvaların kendisi olmasa da suda bıraktıkları kimyasal izler kask oluşumuna yol açmıştır. Genler değişmeden çevre koşuluyla oluşan bu değişiklik bir modifikasyondur.")
+coz="Su pirelerinin hepsi aynı genlere sahiptir. 1. kapta kasklı yavru oranı %4'tür. 2. kapta kafes içindeki larvalar, 3. kapta yalnız larvaların yaşadığı su vardır; iki kapta da oran %70'in üstündedir. 3. kapta larva olmadığı hâlde oranın yüksek çıkması, larvaların suya bıraktığı kimyasal izlerin kask oluşumuna yol açtığını gösterir. Genler değişmeden çevre koşuluyla oluşan bu değişiklik bir modifikasyondur.")
 # 31
 CIZ["P23"]=akis2([["Güneş ışığı deriye ulaşır","\u2003\u2003?\u2003\u2003\n\u2003","Deri koyulaşır (bronzlaşma)","Güneş ışığı azalınca deri açılır"]],gen=(6,1.4),fs=9,w=2.0)
 t(tip="surec_siralama",kalip="görselli",z="orta",g="P23",
-k="Sağlık bilgisi öğretmeni Nurten Hanım, yaz aylarında derinin neden bronzlaştığını bir akış şemasıyla anlatıyor. Şemadaki bir kutuyu öğrencilerin doldurması için boş bırakıyor.\n\n**Nurten Hanım'ın akış şemasında \"?\" ile gösterilen kutuya aşağıdakilerden hangisi yazılmalıdır?**",
+k="Sağlık bilgisi öğretmeni Nurten Hanım, yaz aylarında derinin neden bronzlaştığını bir akış şemasıyla anlatıyor. Şemadaki bir kutuyu öğrencilerin doldurması için boş bırakıyor.\n\n**Nurten Hanım'ın akış şemasında boş bırakılan kutuya aşağıdakilerden hangisi yazılmalıdır?**",
 s=["Deri hücreleri daha fazla renk maddesi üretir.","Deri hücrelerindeki genler değişir.",
    "Deri hücreleri renk maddesi üretmeyi bırakır.","Ten rengi geni üreme hücrelerine geçer."],
 cel=[None,"Bronzlaşmada genler değişmez; genlerin etkisiyle üretilen renk maddesinin miktarı artar.",
@@ -527,7 +534,7 @@ coz="Tek yumurta ikizlerinin genleri aynı olduğu için aralarındaki boy fark�
 # 34
 GEM["P25"]=("""Two panels side by side, each showing a whole dandelion plant dug out of the ground so both the leaves and the roots are visible against a plain background. Panel 1: a lowland garden plant: tall flower stalk with a yellow flower, large long toothed leaves, and a medium-length root. Panel 2: a mountain plant of the same species grown high on a cold, windy rocky slope: a very short, flat rosette of small leaves pressed close to the ground, a short flower stalk with a yellow flower, and a very long, thick root. Same scale in both panels. No people, no text, no numbers.""",["Ovada yetişen parça","Dağda yetişen parça"])
 t(tip="olumsuz_kok",kalip="görselli",z="zor",g="P25",
-k="Bir botanikçi, tek bir karahindiba bitkisinin kökünü ikiye bölüyor. Parçalardan birini ovadaki bir bahçeye, diğerini soğuk ve rüzgârlı bir dağ yamacına dikiyor. İki yıl sonra iki bitkiyi topraktan çıkarıp fotoğraflıyor.\n\n**Botanikçinin fotoğraflarına göre aşağıdakilerden hangisi söylenemez?**",
+k="Bir botanikçi, tek bir karahindiba bitkisinin kökünü ikiye bölüyor. Parçalardan birini ovadaki bir bahçeye, diğerini soğuk ve rüzgârlı bir dağ yamacına dikiyor. İki yıl sonra iki bitkiyi topraktan çıkarıp fotoğraflıyor.\n\n**Botanikçinin fotoğraflarına göre aşağıdakilerden hangisi <u>söylenemez</u>?**",
 s=["Dağda yetişen bitkinin tohumları ovaya ekilirse bodur ve uzun köklü bitkiler oluşur.",
    "İki bitkinin genleri aynıdır.",
    "Bitkilerin boy, yaprak ve kök farkları çevre koşullarından kaynaklanmıştır.",
@@ -547,29 +554,36 @@ cel=[None,"Himalaya tavşanında koyu tüyler, vücudun soğuk olan uç bölgele
      "Karanlıkta sarı kalan fideler ışığa çıkınca yeşillenir; etkili koşul ışıktır."],
 coz="Kraliçe arının oluşmasında etkili olan çevre koşulu ışık değil, beslenmedir: larva dönemi boyunca arı sütüyle beslenen larvalar kraliçe arıya dönüşür. Bu nedenle 3. eşleştirme yanlıştır. Diğer eşleştirmelerde tavşan için sıcaklık, ortanca için toprağın pH değeri, fide için ışık doğru verilmiştir.")
 # 36
-t(tip="karsilastirma",kalip="bağlam",z="kolay",
-k="Bir doğa müzesinde yan yana iki pano bulunuyor. Birinci panoda Himalaya tavşanının soğuk bölgelerinde koyu tüy çıkması, ikinci panoda ortancanın asidik toprakta mavi, bazik toprakta pembe çiçek açması anlatılıyor.\n\n**Müzedeki iki panoda anlatılan örneklerin ortak özelliği aşağıdakilerden hangisidir?**",
-s=["İkisinde de genler değişmeden çevre koşulu canlının görünüşünü değiştirmiştir.",
-   "İkisinde de etkili olan çevre koşulu sıcaklıktır.",
-   "İkisinde de ortaya çıkan özellik yavrulara aktarılır.",
-   "İkisinde de canlının genleri çevre koşuluna göre değişmiştir."],
-cel=[None,"Tavşanda sıcaklık, ortancada ise toprağın pH değeri etkilidir.",
-     "Modifikasyonlar genleri değiştirmediği için yavrulara aktarılmaz.",
-     "Çevre koşulları genleri değiştirmez; genlerin etkisinin nasıl ortaya çıkacağını etkiler."],
-coz="Himalaya tavşanında tüy rengi sıcaklığa, ortancada çiçek rengi toprağın pH değerine göre değişir. Etkili çevre koşulları farklıdır, ancak iki örnekte de canlının genleri değişmeden görünüşü değişmiştir. İkisi de modifikasyon örneğidir ve yavrulara aktarılmaz.")
+def _iki_asama():
+    def fn(ax):
+        def saksi(x,y,b):
+            ax.add_patch(mp.Polygon([(x-.45,y),(x+.45,y),(x+.33,y-.6),(x-.33,y-.6)],fc="#bcaaa4",ec="#5d4037",lw=1.2)); bitki(ax,x,b,"mor",y0=y)
+        ax.text(2.6,5.6,"Bulundukları yerde",ha="center",fontsize=9.5,weight="bold"); ax.text(8.0,5.6,"Yavruları verimli toprakta",ha="center",fontsize=9.5,weight="bold")
+        for y,e,b in ((3.3,"K",1.7),(.0,"L",.8)):
+            ax.text(.6,y+.5,e,ha="center",va="center",fontsize=13,weight="bold"); bitki(ax,2.6,.8,"mor",y0=y)
+            ax.plot([1.8,3.4],[y,y],c="#6d4c41",lw=2); _ok(ax,(3.9,y+.5),(5.5,y+.5))
+            for i in range(3): saksi(6.7+i*1.3,y,b)
+        ax.set_xlim(0,10.4); ax.set_ylim(-.8,6); ax.set_aspect("equal"); ax.axis("off")
+    return (fn,(5.6,3.4))
+CIZ["P73"]=_iki_asama()
+t(tip="karsilastirma",kalip="görselli",z="orta",g="P73",kurgu="KG18",islev="Öğrenci K ve L bitkilerinin yavrularının boyunu yalnız görselden alır.",
+k="Kayalık bir yamaçta aynı türden kısa boylu iki bitki bulan botanikçi, bunlara K ve L adını veriyor. İki bitkinin kendi kendine tozlaşmasıyla oluşan tohumları toplayıp aynı verimli toprakta, aynı koşullarda yetiştiriyor. Bu türün bitkileri verimli toprakta genellikle uzun boylu olur.\n\n**Botanikçinin çizimine göre K ve L bitkilerinin kısa boylu olmasıyla ilgili hangi yorum en uygundur?**",
+s=["K'nin kısalığı modifikasyon, L'ninki kalıtsal olabilir.","K'nin kısalığı kalıtsal, L'ninki modifikasyon olabilir.","İki bitkinin kısalığı da kayalık yamaçtan kaynaklanmıştır.","İki bitkinin kısalığı da yavrularına aktarılmıştır."],
+cel=[None,"K'nin yavruları uzun, L'nin yavruları kısadır; yavrulara aktarılan özellik L'nin kısalığıdır, yorum ters kurulmuştur.",
+     "L'nin yavruları verimli toprakta da kısa kalmıştır; bu bitkinin kısalığı yalnız yamaçla açıklanamaz.",
+     "K'nin yavruları uzun boylu olmuştur; K'nin kısalığı yavrularına aktarılmamıştır."],
+coz="K'nin yavruları verimli toprakta uzun boylu olmuştur; demek ki K'nin kısalığı yamaçtaki koşullardan kaynaklanmış ve yavrulara aktarılmamıştır. Bu bir modifikasyondur. L'nin yavruları aynı verimli toprakta kısa kalmıştır; kısalık genlerle aktarılıyor olabilir. Yamaçta iki bitki aynı göründüğü için nedeni yalnız dış görünüşe bakarak anlamak mümkün değildir; yavruların ortak koşullarda yetiştirilmesi gerekir.")
 # 37
-CIZ["P27"]=tablo(["Dönem","Seranın sıcaklığı","Yeni açan çiçeklerin rengi"],
-                 [["Mart","20 °C","Kırmızı"],["Nisan","35 °C","Beyaz"],["Mayıs","20 °C","Kırmızı"]],gen=(5,1.8))
-t(tip="deney_yorumlama",kalip="tablolu",z="kolay",g="P27",
-k="Selim, saksıdaki bir çuha çiçeğini üç ay boyunca sıcaklığı ayarlanabilen bir serada tutuyor. Her ayın sonunda bitkide yeni açan çiçeklerin rengini kaydediyor.\n\n**Selim'in kayıt tablosuna göre aşağıdakilerden hangisi söylenebilir?**",
-s=["Sıcaklığın yol açtığı renk değişikliği geri dönebilmektedir.",
-   "Nisan ayında bitkinin çiçek rengi geni kaybolmuştur.",
-   "Bitkinin çiçek rengi sıcaklıktan etkilenmemektedir.",
-   "Mayıs ayında bitkinin genleri yeniden değişmiştir."],
-cel=[None,"Gen kaybolsaydı mayısta yeniden kırmızı çiçek açılmazdı.",
-     "Sıcaklık 35 °C'ye çıkınca çiçekler beyaz açmıştır; renk sıcaklıktan etkilenmektedir.",
-     "Sıcaklık genleri değiştirmez; aynı genler farklı sıcaklıkta farklı renk ortaya çıkarır."],
-coz="Bitki 20 °C'de kırmızı, 35 °C'de beyaz çiçek açmış; sıcaklık yeniden 20 °C'ye düşünce yine kırmızı çiçek açmıştır. Aynı bitkinin genleri değişmediği hâlde çiçek rengi sıcaklığa göre değişmiş ve koşul ortadan kalkınca eski hâline dönmüştür. Bu, modifikasyonların genleri değiştirmediğini gösterir.")
+
+_p74=sutun(["6 ay\nyumuşak besin","6 ay\nsert besin","6 ay sert, sonra\n6 ay yumuşak"],[8,14,10],"Çene genişliği (mm)",renk=["#90caf9","#ffcc80","#a5d6a7"],ylim=17,gen=(5.2,3.1))
+CIZ["P74"]=(lambda ax:(_p74[0](ax),ax.set_yticks(range(0,17,4))),_p74[1])
+t(tip="veri_yorumlama",kalip="grafikli",z="orta",g="P74",kurgu="KG1",islev="Öğrenci üç gruptaki balıkların çene genişliğini yalnız görselden alır.",
+k="Bir akvaryum araştırmacısı, aynı anne ve babadan gelen, çene genişlikleri eşit yetişkin balıkları üç gruba ayırıyor. Gruplara aynı miktarda ama sertliği farklı besinler veriyor. İki grubun çene genişliğini altıncı ayda, besini değiştirilen grubunkini on ikinci ayda ölçüyor. Veriler temsilîdir.\n\n**Araştırmacının grafiği balıkların çene genişliği hakkında hangi sonucu destekler?**",
+s=["Besinin sertliğiyle artan genişlik, besin değişince azalabilir.","Sert besin, balıkların çene genişliğini kalıcı olarak belirler.","Yumuşak besinle beslenen balıkların çeneleri daha geniş olur.","Çene genişliği yalnız balıkların genlerine bağlıdır."],
+cel=[None,"Sert besinden yumuşak besine geçen grupta genişlik 14 mm değil 10 mm'dir; etki bütünüyle kalıcı değildir.",
+     "Yalnız yumuşak besin alan grupta genişlik 8 mm ile en düşük değerdedir.",
+     "Kardeş balıkların genleri benzer olduğu hâlde gruplar arasında besine bağlı belirgin farklar oluşmuştur."],
+coz="Grafikte yumuşak besin alan balıkların çenesi 8 mm, sert besin alanların 14 mm'dir; besinin sertliği genişliği artırmıştır. Altı ay sert besinden sonra yumuşak besine geçen grupta değer 10 mm'dir. Bu değer altı ay sert besin alan grubunkinden düşüktür; besin değişince genişlik azalmıştır. Genler değişmeden çevre koşuluyla oluşan bu farklar modifikasyondur. B seçeneği üçüncü sütunu dikkate almayan öğrencinin sonucudur.")
 # 38
 GEM["P28"]=("""One panel, a veterinary clinic table. A cream-coloured Siamese cat with dark brown ears, face mask, paws and tail sits calmly. On the outer side of its pale cream thigh there is a clearly visible rectangular patch where the fur was shaved for an earlier operation and has regrown DARK BROWN, contrasting with the surrounding cream fur. A vet's stethoscope lies on the table. No people, no text, no numbers.""",[])
 t(tip="varsayim",kalip="görselli",z="kolay",g="P28",
@@ -585,7 +599,7 @@ coz="Fotoğrafta kedinin açık renkli bacağında, tıraş edilen bölgede koyu
 # 39
 t(tip="hipotez_sinama",kalip="bağlam",z="zor",
 k="Aras, \"Arı sütü larvaların genlerini değiştirir; kraliçe arı bu yüzden işçi arılardan farklıdır.\" hipotezini ileri sürüyor. Öğretmeni hipotezini sınamak için bazı bulguları araştırmasını öneriyor.\n\n**Aras'ın hipotezini çürüten bulgu aşağıdakilerden hangisi olur?**",
-s=["Aynı kraliçenin yumurtalarından gelişen bir kraliçe arı ile işçi arıların DNA'larında arı sütüne bağlı bir fark bulunmaması",
+s=["Kraliçe arı ile işçi arıların DNA'larında arı sütüne bağlı bir fark bulunmaması",
    "Larva dönemi boyunca arı sütüyle beslenen larvaların kraliçe arıya dönüşmesi",
    "Kraliçe arının işçi arılardan daha büyük olması",
    "Kraliçe arının yumurta bırakabilmesi, işçi arıların ise bırakamaması"],
@@ -628,15 +642,15 @@ cel=[None,"Antrenman genleri değiştirmez; kas gelişimi genler değişmeden ol
      "Antrenman süresince kas kütlesi 30 kg'dan 36 kg'a artmıştır; küçülme antrenman bırakılınca başlamıştır."],
 coz="Grafikte kas kütlesi antrenmanla 30 kg'dan 36 kg'a çıkmış, antrenman bırakıldıktan 6 ay sonra 31 kg'a düşmüştür. Kas gelişimi düzenli sporun yol açtığı bir modifikasyondur; genleri değiştirmez. Bu yüzden değişikliğe yol açan etki ortadan kalkınca kas kütlesi de eski değerine yaklaşmıştır.")
 # 43
-t(tip="onculu",kalip="öncüllü",z="kolay",sira=True,dogru="I ve II",
-k="Bir hayvan barınağında çalışan veteriner, ziyaretçilere Himalaya tavşanını tanıtıyor: Bu tavşanların kulak, burun, ayak ve kuyruk uçları koyu, gövdeleri beyazdır. Vücudun uç bölgeleri gövdeden daha serindir.\n\nI. Kulak tüylerinin koyu olmasında sıcaklık etkilidir.\nII. Gövdedeki hücrelerde de koyu tüy rengi geni bulunur.\nIII. Soğuk ortamda büyüyen bir tavşanın yavruları koyu tüylü doğar.\n\n**Veterinerin anlattıklarıyla ilgili yargılardan hangileri doğrudur?**",
-s=ONC,
-cel=["II de doğrudur; gövdesi soğutulan tavşanda koyu tüy çıkması genin gövde hücrelerinde de bulunduğunu gösterir.",None,
-    "III yanlıştır; soğuğun yol açtığı tüy rengi değişikliği genleri değiştirmediği için yavrulara aktarılmaz.",
-    "III yanlıştır; modifikasyonlar yavrulara aktarılmaz. I ise doğrudur."],
-coz="Himalaya tavşanında koyu renk, vücudun serin olan uç bölgelerinde ortaya çıkar; sıcaklık etkilidir (I doğru). Koyu tüy geni vücudun bütün hücrelerinde bulunur; gövdesi soğutulan tavşanda da koyu tüy çıkar (II doğru). Soğuğun yol açtığı değişiklik genleri değiştirmez ve yavrulara aktarılmaz (III yanlış).")
+t(tip="onculu",kalip="öncüllü",z="kolay",kurgu="KG3",
+k="Meşe ağacında yaşayan bir kelebek türünün aynı anneden gelen tırtılları iki gruba ayrılıyor. Meşe çiçeğiyle beslenen tırtıllar sarı ve pürüzlü olup çiçeğe, meşe yaprağıyla beslenenler ise gri-yeşil ve düz olup ince bir dala benziyor. Araştırmacı şu yargıları tartışıyor:\n\nI. İki gruptaki tırtıllar farklı türlere aittir.\nII. Tırtılların görünüşünü, yedikleri besin etkilemektedir.\nIII. Çiçekle beslenen tırtılların yavruları yaprakla beslenirse dala benzeyebilir.\n\n**Araştırmacının yargılarından hangileri doğrudur?**",
+s=["Yalnız II","I ve II","I ve III","II ve III"],sira=True,dogru="II ve III",
+cel=["III de doğrudur; besinin etkisi genleri değiştirmediği için yavruların görünüşü kendi besinlerine göre oluşur.",
+     "I yanlıştır; tırtılların hepsi aynı anneden gelmiştir, görünüşleri farklı olsa da türleri aynıdır.",
+     "I yanlıştır; görünüş farkı farklı tür olmaktan değil, farklı besin almaktan kaynaklanır.",None],
+coz="Tırtıllar aynı anneden geldiği için aynı türdendir (I yanlış). Gruplar arasındaki tek fark besindir; görünüşleri de besine göre değişmiştir (II doğru). Bu değişiklik genlere işlenmez. Bu nedenle çiçekle beslenen tırtılların yavruları yaprakla beslenirse dala benzeyebilir (III doğru). Çevre koşulunun genleri değiştirmeden görünüşü değiştirmesine modifikasyon denir.")
 # 44
-GEM["P30"]=("""One panel, a wooden laboratory table with a white sheet of paper and a ruler. Two leaves from the same large beech tree lie side by side on the paper. Leaf 1, taken from the sunny top of the tree, is small, thick, dark green and slightly leathery. Leaf 2, taken from deep shade inside the lower crown, is clearly about twice as large, thin, lighter green and almost translucent. A small hand lens lies next to the leaves. No people, no text, no numbers.""",["1. yaprak: ağacın güneş alan tepesinden","2. yaprak: ağacın gölgede kalan iç kısmından"])
+GEM["P30"]=("""One panel, a wooden laboratory table with a white sheet of paper and a ruler. Two leaves from the same large beech tree lie side by side on the paper. Leaf 1, taken from the sunny top of the tree, is small, thick, dark green and slightly leathery. Leaf 2, taken from deep shade inside the lower crown, is clearly about twice as large, thin, lighter green and almost translucent. A small hand lens lies next to the leaves. No people, no text, no numbers.""",["1. yaprak: güneş alan tepe","2. yaprak: gölgede kalan iç kısım"])
 t(tip="deney_yorumlama",kalip="görselli",z="zor",g="P30",
 k="Batuhan, okul bahçesindeki büyük bir kayın ağacının tepesinden ve gölgede kalan iç kısmından yirmişer yaprak topluyor. Yaprakları ölçüp karşılaştırdığında iki grup arasında belirgin farklar buluyor ve fotoğrafta her gruptan bir yaprağı örnek olarak gösteriyor.\n\n**Batuhan'ın fotoğrafındaki yapraklara göre çıkarılabilecek en uygun sonuç aşağıdakilerden hangisidir?**",
 s=["Aynı ağacın yapraklarında büyüklük ve kalınlık farkını yaprağın geliştiği yerdeki ışık miktarı oluşturmuştur.",
@@ -710,14 +724,15 @@ cel=[None,"Okan da haklıdır; beslenme vücut büyüklüğünü etkiler ama gen
      "Sevgi'nin görüşü, çevre etkisiyle kazanılan özelliklerin kalıtsal olduğu yanılgısını yansıtır."],
 coz="Buzağının iriliğinde özel yemle beslenmenin etkisi vardır (Cemal haklı). Beslenme genleri değiştirmez (Okan haklı). Genler değişmediği için bu irilik yavrulara aktarılmaz; yavrular normal yemle beslenirse kendi genlerinin ve koşullarının izin verdiği büyüklüğe ulaşır (Sevgi yanılıyor).")
 # 50
-CIZ["P35"]=sutun(["Mavi","Mor","Pembe"],[30,8,2],"Bitki sayısı",renk=["#5c6bc0","#9575cd","#f48fb1"],xl="Çiçek rengi",ylim=36,gen=(4.6,3))
-t(tip="oran_hesabi",kalip="grafikli",z="kolay",g="P35",
-k="Bir belediye parkında aynı ana bitkiden çoğaltılan 40 ortanca, asidik topraklı bir tarha dikiliyor. Çiçeklenme döneminde bitkilerin çiçek renkleri sayılıyor.\n\n**Parkın grafiğine göre mavi çiçek açan ortancaların bütün ortancalara oranı yüzde kaçtır?**",
-s=["%75","%30","%80","%25"],
-cel=[None,"30, mavi çiçek açan bitki sayısıdır; yüzdeyi bulmak için toplam bitki sayısına (40) bölmek gerekir.",
-     "Mor ve pembe açan bitkiler de toplamın içindedir; 30/40 = 0,75'tir.",
-     "%25, mavi açmayan (mor ve pembe) bitkilerin oranıdır."],
-coz="Toplam bitki sayısı 30 + 8 + 2 = 40'tır. Mavi çiçek açanların oranı 30 / 40 = 0,75, yani %75'tir. Asidik toprakta bitkilerin büyük çoğunluğunun mavi açması, ortancanın çiçek renginin toprağın pH değerinden etkilendiğini gösterir. Az sayıda bitkinin mor ya da pembe açması, tarhın bazı yerlerinde toprağın özelliklerinin farklı olmasından kaynaklanabilir.")
+
+CIZ["P70"]=tablo(["Kafes","Toplam\nçekirge","Kahverengi\nçekirge"],[["1","10","2"],["2","40","12"],["3","120","96"]],gen=(4.2,1.9))
+t(tip="oran_hesabi",kalip="tablolu",z="orta",g="P70",kurgu="KG7",islev="Öğrenci kafeslerdeki toplam ve kahverengi çekirge sayılarını yalnız görselden alır.",
+k="Bazı çöl çekirgeleri tek başına yaşarken yeşil, kalabalıkta büyüdüklerinde ise kahverengi olur. Bir araştırmacı aynı anne ve babadan gelen yavruları eşit büyüklükteki üç kafese farklı sayılarda yerleştiriyor. Kalabalığın etkisini belirlemek için kahverengi çekirgelerin kafesteki oranlarını hesaplıyor. Veriler temsilîdir.\n\n**Araştırmacının verilerine göre en kalabalık kafesteki kahverengi çekirge oranı, en az çekirge bulunan kafestekinin kaç katıdır?**",
+s=["4","8","12","48"],sira=True,dogru="4",
+cel=[None,"3. kafesteki kahverengi sayısı 2. kafestekine bölünmüştür; istenen, 3 ve 1. kafeslerdeki oranların karşılaştırılmasıdır.",
+     "12, toplam çekirge sayılarının birbirine bölümüdür; kahverengi olanların oranını göstermez.",
+     "48, kahverengi çekirge sayılarının birbirine bölümüdür; kafeslerdeki toplam sayıların farklı olduğu hesaba katılmamıştır."],
+coz="1. kafeste 10 çekirgenin 2'si kahverengidir; oran %20'dir. 3. kafeste 120 çekirgenin 96'sı kahverengidir; oran %80'dir. 80 / 20 = 4 olduğundan oran 4 katına çıkmıştır. Toplam sayılar farklı olduğu için kahverengi çekirge sayılarını doğrudan bölmek yanıltır. Kardeş çekirgelerin rengi kalabalığın etkisiyle, genler değişmeden farklılaşmıştır; bu bir modifikasyondur.")
 
 # ===================== OYSS =====================
 # O1 — deney tasarımı (Himalaya tavşanı)
@@ -750,24 +765,25 @@ p=[("Kardeşlerin yüz şekli ve göz renginin aynı olmasının nedenini açık
    ("Birinci kardeşin çocukları olsaydı derisindeki bu değişikliklerin çocuklarına aktarılıp aktarılmayacağını açıklayınız.","Aktarılmaz; bu değişiklikler genleri değiştirmeyen modifikasyonlardır ve üreme hücreleriyle çocuklara geçmez.",2,
     "\"Aktarılmaz\" deyip nedenini açıklamayan cevap 1 puan.")])
 # O4 — pH ölçeği
-CIZ["P38"]=ph_skala(6.0,"Zeynep Hanım'ın\nbahçesi: 6,0",gen=(6,2.1))
-o(tip="karar",z="orta",g="P38",
-k="Peyzaj firmasında çalışan Zeynep Hanım, kendi bahçesindeki ortancaların çiçek rengini bir ölçek yardımıyla değerlendiriyor. Bahçe toprağının pH değeri 6,0 olarak ölçülmüştür. Müşterilerinden biri pembe, diğeri mavi ortanca istemektedir.",
-p=[("Zeynep Hanım'ın bahçesindeki ortancaların hangi renkte çiçek açmasını beklersiniz? Ölçeğe dayanarak açıklayınız.","Mor; pH değeri 6,0, ölçekte 5,5 ile 6,5 arasındaki mor bölgededir.",2,
-    "Rengi doğru yazıp ölçekteki aralığı belirtmeyen cevap 1 puan."),
-   ("Aynı bitkiden alınan çeliklerle iki müşterinin isteğini karşılamak için toprağa ne yapılması gerektiğini ayrı ayrı yazınız.","Pembe isteyen müşteri için toprağın pH değeri 6,5'in üstüne çıkarılmalı (ör. kireç eklenmeli); mavi isteyen müşteri için pH değeri 5,5'in altına düşürülmelidir (ör. asitlendirici madde eklenmeli).",3,
-    "Bir müşteri için doğru işlemi yazan cevap 2 puan; yalnız \"toprağı değiştiririz\" diyen cevap 1 puan."),
-   ("Mavi çiçek açan bitkiden alınan çeliklerin, pH değeri 7,5 olan bir bahçede hangi renkte açacağını gerekçesiyle yazınız.","Pembe açar; çiçek rengi genlerle değil toprağın pH değeriyle belirlenir. Ana bitkinin mavi açması çeliklere aktarılmaz.",2,
-    "Rengi doğru yazıp modifikasyonun aktarılmadığını açıklamayan cevap 1 puan.")])
+
+CIZ["P75"]=tablo(["Sera","Işık","Sıcaklık\n(°C)","Kırmızılık\npuanı (1-10)","Bir marulun\nkütlesi (g)"],[["1","Az","24","2","260"],["2","Çok","24","6","290"],["3","Çok","16","8","240"],["4","Çok","8","9","130"]],gen=(5.4,2.2))
+o(tip="karar",z="orta",g="P75",kurgu="KG8",islev="Öğrenci seraların koşullarını, marulların renk puanını ve kütlesini yalnız görselden alır.",
+k="Zeynep Hanım, aynı marul çeşidinin tohumlarını koşulları farklı dört serada yetiştiriyor. Bir lokanta, kırmızılık puanı en az 7 ve kütlesi en az 200 g olan marullar istiyor. Zeynep Hanım deneme sonuçlarını temsilî verilerle tabloya yazıyor.",
+p=[("Lokantanın iki ölçütünü de karşılayan serayı belirleyip kararınızı tablodaki değerlerle gerekçelendiriniz.","3. sera. Kırmızılık puanı 8, marul kütlesi 240 g'dır. 1 ve 2. seralarda renk puanı 7'nin altında, 4. serada kütle 200 g'ın altındadır.",2,
+    "3. serayı seçip gerekçede yalnız bir ölçütü kullanan cevap 1 puan."),
+   ("Seralardaki marulların renklerinin farklı olmasını genler ve çevre koşulları bakımından açıklayınız.","Marullar aynı çeşidin tohumlarından yetiştiği için genleri benzerdir. Işık ve sıcaklık, kırmızı renk maddesinin ne kadar yapılacağını etkilemiştir. Genler değişmeden çevre etkisiyle oluşan bu fark bir modifikasyondur.",3,
+    "Farkı çevre koşullarına bağlayıp genlerin değişmediğini belirtmeyen cevap 2 puan; yalnız \"modifikasyondur\" diyen cevap 1 puan."),
+   ("Komşusunun \"4. seradaki en kırmızı marulların tohumlarını 1. serada yetiştirirsen yine çok kırmızı marul alırsın.\" önerisini değerlendiriniz.","Öneri uygun değildir. 4. seradaki koyu kırmızılık bol ışık ve düşük sıcaklıktan kaynaklanmıştır, tohumla aktarılmaz. 1. seranın koşullarında yetişen marulların kırmızılık puanı yine düşük olur.",2,
+    "Önerinin uygun olmadığını yazıp rengin çevre koşullarından kaynaklandığını belirtmeyen cevap 1 puan.")])
 # O5 — deney tasarımı (ışık ve fide rengi)
-o(tip="deney_tasarimi",z="kolay",
-k="Bir ortaokulun bilim şenliğinde, \"Işık, fasulye fidelerinin yeşil renk kazanmasını etkiler.\" hipotezini sınayan bir deney gösterilecek. Kulübün elinde aynı paketten çıkan fasulye tohumları, aynı büyüklükte saksılar, toprak, bir karton kutu ve cetvel var.",
-p=[("Deneyin bağımsız ve bağımlı değişkenlerini yazınız.","Bağımsız değişken: fidelerin ışık alıp almaması. Bağımlı değişken: fidelerin rengi.",2,
+o(tip="deney_tasarimi",z="kolay",kurgu="KG11",
+k="Rüzgârlı tepelerdeki bitkilerin genellikle kısa ve kalın gövdeli olduğunu fark eden bir okul kulübü, \"Gövdesi her gün hafifçe sallanan fasulye fideleri, sallanmayanlardan daha kısa olur.\" hipotezini sınayacak. Kulübün elinde aynı bitkiden alınmış fasulye tohumları, aynı büyüklükte saksılar, toprak ve cetvel var.",
+p=[("Deneyin bağımsız ve bağımlı değişkenlerini yazınız.","Bağımsız değişken: fidelerin gövdesinin sallanıp sallanmaması. Bağımlı değişken: fidelerin boyu.",2,
     "Yalnız bir değişkeni doğru yazan cevap 1 puan."),
-   ("Deneyin nasıl kurulacağını sabit tutulacak değişkenlerle birlikte açıklayınız.","Tohumlar iki saksıya aynı derinlikte ekilir. Saksılardan biri pencere önüne konur, diğeri karton kutunun içine kapatılır. İki saksıya aynı miktarda su verilir; toprak, saksı büyüklüğü ve sıcaklık aynı tutulur. Bir hafta sonra fidelerin rengi karşılaştırılır.",3,
-    "İki grubu doğru kurup sabit tutulacak değişkenlerden yalnız birini yazan cevap 2 puan; sabit değişken yazmayan cevap 1 puan."),
-   ("Karanlıktaki fideler sarı kalırsa, bu fideler ışığa çıkarıldığında ne olmasını beklersiniz? Nedenini açıklayınız.","Fideler birkaç gün içinde yeşillenir; çünkü karanlık fidelerin genlerini değiştirmemiştir, yalnız yeşil renk maddesinin yapılması için gereken ışık yoktur.",2,
-    "Yeşilleneceğini yazıp genlerin değişmediğini belirtmeyen cevap 1 puan.")])
+   ("Deneyin nasıl yapılacağını, aynı tutulacak koşulları da belirterek açıklayınız.","Tohumlar saksılara ekilir, benzer boydaki fideler iki gruba ayrılır. Bir grubun gövdeleri her gün aynı süre hafifçe sallanır, diğer gruba dokunulmaz. Işık, su, sıcaklık ve toprak aynı tutulur; birkaç hafta sonra boylar ölçülür.",3,
+    "İki grubu doğru kurup aynı tutulacak koşullardan en az ikisini yazmayan cevap 2 puan; yalnız bir grubun yapılışını yazan cevap 1 puan."),
+   ("Sallanan fidelerin daha kısa kaldığını varsayarak bu özelliğin tohumlarla sonraki kuşağa geçip geçmeyeceğini açıklayınız.","Geçmez. Kısalık, sallanmanın yani çevrenin etkisiyle oluşmuş bir modifikasyondur; fidelerin genleri değişmemiştir. Tohumlardan yetişen fideler sallanmazsa normal boya ulaşır.",2,
+    "\"Geçmez\" deyip genlerin değişmediğini belirtmeyen cevap 1 puan.")])
 # O6 — arıcı tablosu
 CIZ["P39"]=tablo(["Larva","1-3. gün besini","4-6. gün besini","Yetişkin olduğunda"],
                  [["1","Arı sütü","Arı sütü","Kraliçe arı"],["2","Arı sütü","Bal ve polen","İşçi arı"],["3","Arı sütü","Bal ve polen","İşçi arı"]],gen=(5.6,1.9))

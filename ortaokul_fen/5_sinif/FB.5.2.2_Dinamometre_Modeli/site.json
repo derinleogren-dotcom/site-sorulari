@@ -1,711 +1,976 @@
 {
+ "kademe": "ortaokul",
+ "ders": "Fen Bilimleri",
+ "ders_kod": "fen",
+ "sinif": 5,
  "kazanim": "FB.5.2.2",
- "ad": "Basit araç gereçle dinamometre modeli oluşturma",
+ "ad": "Basit araç gereçle bilimsel bir dinamometre modeli oluşturabilme",
  "sorular": [
   {
    "no": 1,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "model okuma",
+   "tip": "model-gerçek eşleme",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir öğrencinin karton, lastik ve bardakla yaptığı dinamometre modeli verilmiştir.\n\n**Modelde lastiğin görevi aşağıdakilerden hangisidir?**",
+   "kok": "Yağız, bilim şenliği için evdeki malzemelerle bir dinamometre modeli yapmış ve modelin dört parçasını şekillerle işaretlemiştir.\n\n**Kuvvet uygulanınca uzayıp kuvvet kalkınca eski hâline dönen parça hangi şekille işaretlenmiştir?**",
    "secenekler": [
-    "Ölçek çizgilerini göstermek",
-    "Cismi koymak için kap olmak",
-    "Uygulanan kuvvetle uzayarak ölçüm yapılmasını sağlamak",
-    "Modeli süslemek"
+    "Yıldız",
+    "Üçgen",
+    "Daire",
+    "Kare"
    ],
-   "cevap": "C",
-   "cozum": "Esnek lastik, kuvvetle uzayarak dinamometredeki yayın görevini yapar.",
+   "cevap": "A",
+   "cozum": "Uzayıp eski hâline dönen parça esnek olan parçadır. Modelde yıldızın çizgisi lastiğe gitmektedir; lastik, yük asılınca uzar ve yük alınınca kısalır. Ataş gösterge, şerit ölçek, bardak ise yükün konduğu yerdir.",
    "celdiriciler": {
-    "A": "Bu kartonun görevidir.",
-    "B": "Bu bardağın görevidir.",
-    "D": "Lastik ölçüm parçasıdır."
+    "B": "Üçgen ataşı gösterir; ataş uzamaz, yalnızca değerin okunacağı yeri belirtir.",
+    "C": "Daire çizgili şeridi gösterir; şerit ölçektir ve ölçüm sırasında boyu değişmez.",
+    "D": "Kare bardağı gösterir; bardak yükü taşır, esneyerek ölçüm yapmaz."
    },
-   "gorsel": "gorseller/G01.png"
+   "kurgu": "KG12",
+   "gorsel": "gorseller/P01.png",
+   "gorsel_islev": "Öğrenci hangi şeklin hangi parçayı gösterdiğini yalnız görselden alır."
   },
   {
    "no": 2,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "malzeme seçimi",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "deney tasarımı",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde üç dinamometre modeli verilmiştir: K'de lastik, L'de yay, M'de esnemeyen bir ip kullanılmıştır.\n\n**Hangi modellerle kuvvet ölçülebilir?**",
+   "kok": "Dinamometre modeli için lastik seçen bir grup, lastiğin kalınlığının uzamayı etkileyip etkilemediğini merak ediyor. Bunun için dört düzenek hazırlıyor.\n\n**Grup, yalnızca kalınlığın etkisini görmek için tablodaki hangi iki düzeneği karşılaştırmalıdır?**",
    "secenekler": [
-    "Yalnız M",
-    "K ve M",
+    "K ve L",
+    "K ve N",
     "L ve M",
-    "K ve L"
+    "M ve N"
    ],
-   "cevap": "D",
-   "cozum": "Ölçüm için esnek parça gerekir; lastik ve yay esner, ip esnemez.",
+   "cevap": "A",
+   "cozum": "Kalınlığın etkisini görmek için yalnız kalınlık farklı, öteki koşullar aynı olmalıdır. K ve L'de lastiklerin boyu 10 cm, asılan yük 2 N'dur; biri ince, öteki kalındır. Diğer çiftlerde ya kalınlık aynıdır ya da birden çok koşul değişmiştir.",
    "celdiriciler": {
-    "A": "İp esnemez.",
-    "B": "İp esnemez.",
-    "C": "İp esnemez."
+    "B": "K ile N'de lastikler aynı kalınlıktadır; değişen asılan yüktür.",
+    "C": "L ile M'de iki lastik de kalındır; değişen lastiğin boyudur.",
+    "D": "M ile N'de kalınlık, boy ve yük birlikte değişir; hangisinin etkili olduğu anlaşılmaz."
    },
-   "gorsel": "gorseller/G03.png"
+   "kurgu": "KG11",
+   "gorsel": "gorseller/P02.png",
+   "gorsel_islev": "Öğrenci düzeneklerin kalınlık, boy ve yük bilgisini yalnız tablodan alır."
   },
   {
    "no": 3,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "tablo okuma",
-   "zorluk": "orta",
+   "tip": "karar verme",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir öğrenci modelini ayarlamak için bardağa bilinen ağırlıkta bilyeler koydu ve lastiğin ucunun yerini tabloya yazdı.\n\n**Tabloya göre bu modelde 1 N kuvvet lastiğin ucunu kaç cm aşağı indirir?**",
+   "kok": "Elif, modelinde kullanacağı esnek parçayı seçmek için dört malzemeyi önce çekiyor, sonra bırakıyor. Kesikli çizgi, malzemelerin çekilmeden önceki boyunu gösteriyor.\n\n**Elif'in denemesine göre modelin esnek parçası olarak hangi malzeme seçilmelidir?**",
    "secenekler": [
-    "1",
-    "5",
-    "2",
-    "6"
+    "K",
+    "L",
+    "M",
+    "N"
    ],
-   "cevap": "C",
-   "cozum": "1 N'de uç 2 cm iner.",
+   "cevap": "B",
+   "cozum": "Esnek parça iki koşulu birden sağlamalıdır: çekilince uzamalı, bırakılınca eski boyuna dönmelidir. Üst sırada K, L ve N uzamış; alt sırada bunlardan yalnız L kesikli çizgiye geri dönmüştür. L çelik yaydır ve modele uygundur.",
    "celdiriciler": {
-    "A": "Kuvvet değeri yazılmış.",
-    "B": "Bilye sayısı alınmış.",
-    "D": "3 N'deki değer alınmış."
+    "A": "Oyun hamuru uzamış ama bırakılınca kısalmamıştır; gösterge sıfıra dönemez.",
+    "C": "Pamuk ip çekilince uzamamıştır; gösterge yer değiştirmez.",
+    "D": "Poşet şeridi uzamış ama bırakılınca eski boyuna dönmemiştir."
    },
-   "gorsel": "gorseller/G04.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P03.png",
+   "gorsel_islev": "Öğrenci hangi malzemenin uzadığını ve eski boyuna döndüğünü yalnız görselden alır."
   },
   {
    "no": 4,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "grafikli",
-   "tip": "grafik karşılaştırma",
-   "zorluk": "zor",
+   "tip": "veri yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte bir yayın ve bir lastiğin uygulanan kuvvete göre uzama miktarları verilmiştir.\n\n**Grafiğe göre dinamometre modeli için hangisi daha uygundur ve nedeni nedir?**",
+   "kok": "Bora, bulduğu bir yayı dinamometre modelinde kullanmak istiyor. Yaya sırayla yükler asıyor ve yayın ne kadar uzadığını ölçüyor.\n\n**Grafiğe göre Bora, ölçeğin çizgilerini en çok kaç N'a kadar eşit aralıklı çizebilir?**",
    "secenekler": [
-    "Yay; çünkü eşit kuvvet artışlarında eşit uzar, ölçek eşit aralıklı yapılabilir.",
-    "Lastik; çünkü daha az uzar.",
-    "Lastik; çünkü uzaması düzensizdir.",
-    "İkisi de uygun değildir; çünkü ikisi de uzar."
+    "5",
+    "6",
+    "7",
+    "10"
    ],
    "cevap": "A",
-   "cozum": "Yayın grafiği düz çizgidir; her 1 N için 2 cm uzar, eşit aralıklı ölçek kurulabilir.",
+   "cozum": "Çizgilerin eşit aralıklı olması için her 1 N'da uzamanın aynı miktarda artması gerekir. Grafikte 0'dan 5 N'a kadar uzama her seferinde 2 cm artar. 6 N'da artış 3 cm, 7 N'da 4 cm olur; bu yüzden eşit aralık 5 N'da biter.",
    "celdiriciler": {
-    "B": "Az uzamak uygunluğu göstermez.",
-    "C": "Düzensiz uzama ölçümü zorlaştırır.",
-    "D": "Uzama ölçüm için gereklidir."
+    "B": "5 N'dan 6 N'a geçişte uzama 2 cm değil 3 cm artar; bu artış da eşit sanılmıştır.",
+    "C": "Grafikteki son noktayı ölçüm sınırı sayar, artışların eşitliğini denetlemez.",
+    "D": "5 N'daki 10 cm'lik uzamayı kuvvet değeri olarak okur."
    },
-   "gorsel": "gorseller/G05.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P04.png",
+   "gorsel_islev": "Öğrenci her yükteki uzama değerini yalnız grafikten okur."
   },
   {
    "no": 5,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "hata bulma",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "karar verme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görseldeki modelde ölçek çizgileri arasındaki aralıklar eşit çizilmemiştir. Modelde eşit uzayan bir lastik kullanılmıştır.\n\n**Bu modelle yapılan ölçümlerle ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Ada'nın yapacağı model 0 ile 5 N arasındaki kuvvetleri ölçecek. Modelin arkasındaki şerit 20 cm uzunluğunda. Ada, denediği dört esnek şeridin sonuçlarını not ediyor.\n\n**Tabloya göre Ada'nın seçimi ve gerekçesi hangisi olmalıdır?**",
    "secenekler": [
-    "Ölçümler doğru olur; aralıkların önemi yoktur.",
-    "Model kütle ölçer.",
-    "Ölçümler yalnızca 0'da doğrudur, diğer değerler de doğru çıkar.",
-    "Ölçümler hatalı olur; ölçek çizgileri eşit aralıklı olmalıdır."
+    "L; uzaması rahat görüldüğü, şeride sığdığı ve eski boyuna döndüğü için",
+    "K; en çok uzayan şeridin çizgileri birbirinden en uzak olacağı için",
+    "M; en az uzayan şerit en dayanıklısı ve en doğru ölçeni olacağı için",
+    "N; 5 N'da şeride sığdığı ve 1 N'da L kadar uzadığı için"
    ],
-   "cevap": "D",
-   "cozum": "Eşit uzayan lastikte ölçek de eşit aralıklı olmalıdır.",
+   "cevap": "A",
+   "cozum": "Üç koşul birlikte aranır: uzama görülebilmeli, 5 N'da 20 cm'yi aşmamalı ve şerit eski boyuna dönmelidir. L, 1 N'da 3 cm, 5 N'da 16 cm uzar ve geri döner. K şeride sığmaz, M'nin uzaması fark edilmez, N ise uzun kalır.",
    "celdiriciler": {
-    "A": "Aralıklar ölçümü etkiler.",
-    "B": "Model kuvvet ölçer.",
-    "C": "Aralıklar yanlışsa değerler hatalıdır."
+    "B": "K, 5 N'da 32 cm uzar; bu uzama 20 cm'lik şeride sığmaz.",
+    "C": "M'nin 1 N'daki uzaması fark edilmez; küçük kuvvetler okunamaz.",
+    "D": "N yük alınınca uzun kalır; gösterge sıfıra dönmediği için sonraki ölçümler yanlış olur."
    },
-   "gorsel": "gorseller/G06.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P05.png",
+   "gorsel_islev": "Öğrenci dört şeridin uzama ve geri dönme bilgisini yalnız tablodan alır."
   },
   {
    "no": 6,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "eksik bilgi",
+   "tip": "deney yorumlama",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görseldeki yaylı modelin ölçek çizgilerine sayı yazılmamıştır.\n\n**Bu modelle kuvvetin büyüklüğünü N cinsinden ölçebilmek için öncelikle ne yapılmalıdır?**",
+   "kok": "Mina, modelindeki bardağa oyuncak arabasını koymadan önce ve koyduktan sonra modelinin fotoğrafını çekiyor. İki fotoğrafı yan yana getirip inceliyor.\n\n**Araba bardağa konunca modelde değişen ve değişmeyen özellikler hangisinde doğru verilmiştir?**",
    "secenekler": [
-    "Bilinen kuvvetler asılarak çizgiler numaralandırılmalıdır.",
-    "Yay çıkarılıp yerine ip takılmalıdır.",
-    "Bardak büyütülmelidir.",
-    "Model yatay tutulmalıdır."
+    "Değişen: çizgilerin aralığı — Değişmeyen: lastiğin boyu",
+    "Değişen: çizgilerin sayısı — Değişmeyen: göstergenin yeri",
+    "Değişen: lastiğin boyu — Değişmeyen: çizgilerin aralığı",
+    "Değişen: göstergenin yeri — Değişmeyen: lastiğin kalınlığı"
    ],
-   "cevap": "A",
-   "cozum": "Ölçeğin değeri bilinen kuvvetlerle belirlenmelidir (ayarlama).",
+   "cevap": "C",
+   "cozum": "İki fotoğrafta mukavva, şerit ve şeridin çizgileri aynı kalmıştır. Araba konunca lastik uzayıp incelmiş, gösterge birinci çizgiden altıncı çizgiye inmiştir. Ölçüm, değişmeyen çizgilere bakılarak yapılır.",
    "celdiriciler": {
-    "B": "İp esnemez.",
-    "C": "Bardak ölçümü sağlamaz.",
-    "D": "Model dik tutulur."
+    "A": "Uzayan parçayı şerit sanır; iki fotoğrafta da çizgiler aynı yerdedir.",
+    "B": "Şeritte iki durumda da on çizgi vardır; yer değiştiren ise göstergedir.",
+    "D": "Göstergenin yeri değişmiştir ama lastik uzarken aynı zamanda incelmiştir."
    },
-   "gorsel": "gorseller/G07.png"
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P06.png",
+   "gorsel_islev": "Öğrenci iki durum arasındaki farkı yalnız görselden bulur."
   },
   {
    "no": 7,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "tablo tamamlama",
-   "zorluk": "kolay",
+   "tip": "veri yorumlama",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci dinamometre modelinde kullandığı malzemeleri ve görevlerini tabloya yazdı.\n\n**Tablodaki soru işaretli yere yazılması gereken görev aşağıdakilerden hangisidir?**",
+   "kok": "Modelini hazırlayan Tuna, göstergenin yerini cetvelle ölçüp not ediyor. Ancak yük yokken aldığı ilk kayıt silinmiştir. Yay, her 1 N'da eşit miktarda uzamaktadır.\n\n**Çizimdeki öteki iki kayda göre \"0\" çizgisi cetvelin kaçıncı santimetresine çizilmelidir?**",
    "secenekler": [
-    "Ölçek",
-    "Cisim koyma kabı",
-    "Kuvvetle uzayan esnek parça",
-    "Askı çengeli"
+    "0",
+    "5",
+    "7",
+    "8"
    ],
-   "cevap": "C",
-   "cozum": "Lastik ya da yay kuvvetle uzayan esnek parçadır.",
+   "cevap": "B",
+   "cozum": "3 N'da gösterge 11 cm'de, 5 N'da 15 cm'dedir. 2 N'luk artış 4 cm uzama yaptığına göre 1 N, 2 cm uzama yapar. 3 N'un uzaması 6 cm'dir; yük yokken gösterge 11 − 6 = 5 cm'de durur.",
    "celdiriciler": {
-    "A": "Ölçek kartondur.",
-    "B": "Kap bardaktır.",
-    "D": "Çengel ayrı bir parçadır."
+    "A": "Sıfır çizgisini cetvelin başlangıcı ile aynı sanır; yayın yüksüz hâlde de bir boyu vardır.",
+    "C": "2 N'daki 4 cm'lik artışı 1 N'un artışı sanıp 11'den bir kez 4 çıkarır.",
+    "D": "1 N'un 1 cm uzama yaptığını sanıp 11'den 3 çıkarır."
    },
-   "gorsel": "gorseller/G08.png"
+   "kurgu": "KG6",
+   "gorsel": "gorseller/P07.png",
+   "gorsel_islev": "Öğrenci göstergenin 3 N ve 5 N'daki yerini yalnız çizimdeki cetvelden okur."
   },
   {
    "no": 8,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "yeni kanıt",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "hata bulma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci, lastikli dinamometre modeline her gün aynı 2 N'lik yükü asıp uzamayı ölçtü ve grafikteki sonuçları buldu.\n\n**Bu kanıta göre öğrenci modelini nasıl yenilemelidir?**",
+   "kok": "Selin'in modeli 1 N'lik yükü ölçerken yanlış değer gösteriyor. Selin sorunu bulmak için ölçeği hazırlarken tuttuğu notlara dönüyor.\n\n**Tablodaki notlara göre ilk hatalı adım hangisidir?**",
    "secenekler": [
-    "Hiçbir değişiklik yapmamalıdır; ölçümler aynıdır.",
-    "Lastik zamanla esnekliğini kaybettiği için lastiği yay ile değiştirmeli ya da ölçeği sık sık yeniden ayarlamalıdır.",
-    "Daha ağır yükler asarak lastiği daha çok germelidir.",
-    "Ölçek çizgilerini silip modeli ölçeksiz kullanmalıdır."
+    "1. adım",
+    "2. adım",
+    "3. adım",
+    "4. adım"
    ],
-   "cevap": "B",
-   "cozum": "Aynı yük günden güne daha çok uzatıyor; lastik esnekliğini kaybediyor.",
+   "cevap": "C",
+   "cozum": "Göstergenin yeri, bardak hareketsiz kalınca işaretlenmelidir. Selin 3. adımda bardak sallanırken 1 yazmıştır; gösterge o anda durması gereken yerde değildir. 2. adımda boş bardak dururken sıfır yazılmış, 4. adımda bardağın durması beklenmiştir.",
    "celdiriciler": {
-    "A": "Uzama günden güne artmıştır.",
-    "C": "Lastik daha da bozulur.",
-    "D": "Ölçeksiz ölçüm yapılamaz."
+    "A": "Lastiğin üst ucunun sabit olması gerekir; bu adım doğrudur.",
+    "B": "Boş bardak da lastiği biraz uzatır; sıfırın bardak takılıyken yazılması doğrudur.",
+    "D": "İkinci yükte bardağın durması beklenmiştir; hata daha önce yapılmıştır."
    },
-   "gorsel": "gorseller/G09.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P08.png",
+   "gorsel_islev": "Öğrenci hangi adımda ne yapıldığını yalnız tablodaki notlardan öğrenir."
   },
   {
    "no": 9,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "model-gerçek eşleme",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte bir öğrencinin dinamometre modelinin bilinen kuvvetlere göre uzama miktarları verilmiştir.\n\n**Bu modelde 3 cm uzama kaç N kuvvete karşılık gelir?**",
+   "kok": "Pazarda soğan satan dedesinin el kantarını inceleyen Kerem, pipet, tahta cetvel, lastik ve şişe kapağıyla kendi modelini yapıyor. Sonra kantarın işaretli parçalarını kendi modelindeki parçalarla eşleştiriyor.\n\n**Aşağıdaki eşleştirmelerden hangisi doğrudur?**",
    "secenekler": [
-    "1",
-    "4",
-    "3",
-    "6"
+    "Yıldız: lastik — Üçgen: pipet parçası",
+    "Yıldız: pipet parçası — Üçgen: lastik",
+    "Daire: şişe kapağı — Kare: çizgili şerit",
+    "Daire: lastik — Kare: şişe kapağı"
    ],
-   "cevap": "C",
-   "cozum": "Her 1 N için 1 cm uzama; 3 cm için 3 N.",
+   "cevap": "A",
+   "cozum": "Kantarda yıldız yayı, üçgen kırmızı ibreyi, daire çizgileri, kare kancayı gösterir. Modelde yayın görevini lastik, ibrenin görevini pipet parçası yapar. Çizgili şerit ölçeğin, şişe kapağı da kancanın karşılığıdır.",
    "celdiriciler": {
-    "A": "Bir değer okunmuş.",
-    "B": "Bir sonraki değer okunmuş.",
-    "D": "İki katı alınmış."
+    "B": "Yıldız yayı, üçgen ibreyi gösterir; iki parçanın görevi yer değiştirmiştir.",
+    "C": "Daire çizgileri, kare kancayı gösterir; ölçek ile taşıyan parça karıştırılmıştır.",
+    "D": "Kare doğru eşleştirilmiştir ama daire çizgilerdir; karşılığı lastik değil çizgili şerittir."
    },
-   "gorsel": "gorseller/G10.png"
+   "kurgu": "KG12",
+   "gorsel": "gorseller/P09.png",
+   "gorsel_islev": "Öğrenci işaretlerin kantarda hangi parçaları gösterdiğini yalnız görselden alır."
   },
   {
    "no": 10,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "karşılaştırma",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "kanıt seçme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde aynı yaydan yapılmış iki özdeş modele farklı cisimler asılmıştır.\n\n**Buna göre aşağıdakilerden hangisi söylenebilir?**",
+   "kok": "Ege, lastikli modeline beş hafta boyunca her pazartesi aynı 2 N'lik yükü asıyor. Modelden okuduğu değerleri grafiğe işliyor.\n\n**Grafikteki hangi kanıt, Ege'nin modelini yenilemesi gerektiğini gösterir?**",
    "secenekler": [
-    "1. modele asılan cismin uyguladığı kuvvet daha büyüktür.",
-    "2. modele asılan cismin uyguladığı kuvvet daha büyüktür.",
-    "İki cismin uyguladığı kuvvet eşittir.",
-    "Yayların esnekliği farklıdır."
+    "Okunan değerler beş hafta boyunca hep 2 N'un üzerinde kalmıştır.",
+    "Aynı yükte okunan değer üçüncü haftadan sonra 2 N'dan uzaklaşmıştır.",
+    "Asılan yük haftalar geçtikçe büyüdüğü için sütunlar uzamıştır.",
+    "İlk iki haftada aynı değerin okunması lastiğin bozulduğunu gösterir."
    ],
    "cevap": "B",
-   "cozum": "Özdeş yaylarda daha çok uzama daha büyük kuvveti gösterir.",
+   "cozum": "Yük hep 2 N olduğuna göre model de hep 2 N göstermelidir. İlk iki hafta böyledir; üçüncü haftada 2,1 N, dördüncüde 2,3 N, beşincide 2,6 N okunmuştur. Lastik gevşediği için lastiği değiştirip ölçeği yeniden hazırlamak gerekir.",
    "celdiriciler": {
-    "A": "1. yay daha az uzamıştır.",
-    "C": "Uzamalar farklıdır.",
-    "D": "Yaylar özdeştir."
+    "A": "İlk iki haftada tam 2 N okunmuştur; bu ifade grafikle uyuşmaz.",
+    "C": "Yük her hafta aynıdır; değişen, modelin gösterdiği değerdir.",
+    "D": "Aynı yükte aynı değerin okunması modelin düzgün çalıştığını gösterir."
    },
-   "gorsel": "gorseller/G11.png"
+   "kurgu": "KG18",
+   "gorsel": "gorseller/P10.png",
+   "gorsel_islev": "Öğrenci haftalara göre okunan değerleri yalnız grafikten alır."
   },
   {
    "no": 11,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "model değerlendirme",
+   "tip": "neden-sonuç",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda üç öğrencinin dinamometre modellerinin özellikleri verilmiştir.\n\n**Hangi model doğru ölçüm yapmaya en uygundur?**",
+   "kok": "Asya, modelindeki göstergeyi üç farklı yükseklikten bakarak okuyor. Yük aynı olduğu hâlde her seferinde başka bir çizgi görüyor. Şeritteki sayılar yukarıdan aşağıya doğru büyümektedir.\n\n**Çizimdeki bakış çizgilerine göre Asya, gerçek değerden daha büyük değeri hangi durumda okur?**",
    "secenekler": [
-    "B",
-    "C",
-    "A",
-    "Hiçbiri"
+    "Yalnız 1",
+    "Yalnız 2",
+    "Yalnız 3",
+    "1 ve 3"
    ],
-   "cevap": "C",
-   "cozum": "A'da esnek yay, eşit aralıklı ölçek ve sıfır çizgisi vardır.",
+   "cevap": "A",
+   "cozum": "Sayılar aşağı doğru büyüdüğü için bakış çizgisi göstergenin altındaki bir çizgiye giderse büyük değer okunur. 1. durumda göz yukarıdadır ve çizgi göstergenin altına ulaşır. 3. durumda ise üstteki çizgi görülür; doğru okuma 2. durumdadır.",
    "celdiriciler": {
-    "A": "İp esnemez.",
-    "B": "Ölçek rastgele ve sıfır yok.",
-    "D": "A uygundur."
+    "B": "2. durumda göz gösterge ile aynı hizadadır; gerçek değer okunur.",
+    "C": "3. durumda bakış çizgisi göstergenin üstündeki çizgiye gider; daha küçük değer okunur.",
+    "D": "İki durumda da okuma yanlıştır ama 3. durumda değer büyük değil küçük çıkar."
    },
-   "gorsel": "gorseller/G12.png"
+   "kurgu": "KG16",
+   "gorsel": "gorseller/P11.png",
+   "gorsel_islev": "Öğrenci bakış çizgisinin şeride nerede ulaştığını yalnız görselden görür."
   },
   {
    "no": 12,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "veri yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte üç farklı esnek parçanın 1 N kuvvetle uzama miktarları verilmiştir. Bir öğrenci çok küçük kuvvetleri ölçecek bir model yapmak istiyor.\n\n**Öğrenci hangi parçayı seçmelidir ve nedeni nedir?**",
+   "kok": "Bir yaya 1 N asılınca 2 cm, 2 N asılınca 4 cm, 3 N asılınca 6 cm uzadığı ölçülüyor. Bu yayla yapılacak model için dört öğrenci birer ölçek şeridi çiziyor. Yük yokken gösterge cetvelin 0 çizgisi hizasındadır.\n\n**Yayın ölçümlerine uyan şerit hangisidir?**",
    "secenekler": [
-    "Kalın lastik; en az uzadığı için.",
-    "İnce lastik; küçük kuvvetlerde daha çok uzadığı için fark kolay görülür.",
-    "Yay; çünkü her zaman en iyisidir.",
-    "Hepsi aynıdır."
+    "K",
+    "L",
+    "M",
+    "N"
    ],
    "cevap": "B",
-   "cozum": "Küçük kuvvetleri göstermek için çok uzayan parça seçilir.",
+   "cozum": "Yay her 1 N'da 2 cm uzadığı için çizgiler 0, 2, 4, 6 ve 8 cm'de olmalıdır. L şeridi bu yerleri gösterir. N'de çizgiler 2 cm aralıklı olsa da sıfır yanlış yerdedir; bu şeritle her ölçüm 1 N eksik çıkar.",
    "celdiriciler": {
-    "A": "Az uzayan parça küçük kuvvetleri zor gösterir.",
-    "C": "Duruma göre seçim yapılmalıdır.",
-    "D": "Uzamalar farklıdır."
+    "A": "K'de çizgiler 1 cm aralıklıdır; 1 N'un 1 cm uzama yaptığı sanılmıştır.",
+    "C": "M'de aralıklar aşağı doğru açılmaktadır; oysa yay her 1 N'da eşit uzamıştır.",
+    "D": "N'de aralıklar doğrudur ama sıfır çizgisi göstergenin yüksüz yerinden 2 cm aşağıdadır."
    },
-   "gorsel": "gorseller/G13.png"
+   "kurgu": "KG7",
+   "gorsel": "gorseller/P12.png",
+   "gorsel_islev": "Öğrenci şeritlerdeki çizgilerin yerini yalnız çizimdeki cetvelden okur."
   },
   {
    "no": 13,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçüm okuma",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "karar verme",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görseldeki modele bir cisim asılmıştır. Gösterge, ölçeğin 2 çizgisindedir.\n\n**Cismin uyguladığı kuvvet kaç N'dir?**",
+   "kok": "Zeynep'in modeli silgi, anahtar ve kalem gibi 1 N'dan küçük kuvvet uygulayan eşyaları karşılaştıracak. Zeynep, küçük farkların da şeritte kolay görülmesini istiyor.\n\n**Grafikteki esnek parçalardan hangisi, hangi nedenle seçilmelidir?**",
    "secenekler": [
-    "2",
-    "3",
-    "1",
-    "0"
+    "L; 6 N'a kadar düzgün uzadığı için",
+    "M; aynı kuvvette en az uzadığı için",
+    "M; en büyük kuvveti en az uzamayla ölçtüğü için",
+    "K; küçük kuvvette bile çok uzadığı için"
    ],
-   "cevap": "A",
-   "cozum": "Gösterge 2 çizgisindedir: 2 N.",
+   "cevap": "D",
+   "cozum": "Küçük farkların görülebilmesi için parça küçük kuvvette çok uzamalıdır. Grafikte 1 N'da K 4 cm, L 2 cm, M ise yalnız 0,5 cm uzar. K'nin ölçüm aralığı dardır ama eşyalar 1 N'dan küçük olduğu için bu sorun olmaz.",
    "celdiriciler": {
-    "B": "Bir çizgi fazla okunmuş.",
-    "C": "Bir çizgi eksik okunmuş.",
-    "D": "Cisim asılıdır."
+    "A": "Zeynep'in 6 N'a ihtiyacı yoktur; L aynı kuvvette K'nin yarısı kadar uzar.",
+    "B": "Az uzayan parçada küçük kuvvetlerin farkı görülmez; amaç bunun tersidir.",
+    "C": "Büyük kuvvet ölçmek amaç değildir; M 1 N'da yalnız yarım santimetre uzar."
    },
-   "gorsel": "gorseller/G14.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P13.png",
+   "gorsel_islev": "Öğrenci parçaların aynı kuvvetteki uzamasını yalnız grafikten okur."
   },
   {
    "no": 14,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "sınır belirleme",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata bulma",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte bir lastiğin uygulanan kuvvete göre uzaması verilmiştir.\n\n**Bu lastikle yapılacak model için en uygun ölçüm sınırı aşağıdakilerden hangisidir?**",
+   "kok": "Umut, bahçede bulduğu taşı modelinin bardağına koyuyor. Taş elinde ağır geldiği hâlde gösterge neredeyse hiç inmiyor.\n\n**Umut'un modelinde göstergenin inmemesinin nedeni aşağıdakilerden hangisidir?**",
    "secenekler": [
-    "8 N",
-    "6 N",
-    "2 N",
-    "10 N"
+    "Göstergenin kürdandan yapılması",
+    "Şeritteki çizgilerin eşit aralıklı olması",
+    "Bardağın tabureye oturması",
+    "Taşın bardağa göre küçük olması"
    ],
-   "cevap": "B",
-   "cozum": "0-6 N arasında uzama düzenli (her 2 N için 1 cm); sonrası düzensizdir.",
+   "cevap": "C",
+   "cozum": "Bardağın tabanı tabureye değmekte, bardağı tutan ipler gevşek durmaktadır. Taşı tabure taşıdığı için lastik çekilmemekte ve uzamamaktadır. Model yükseğe asılıp bardak serbest bırakılırsa gösterge iner.",
    "celdiriciler": {
-    "A": "6 N'den sonra uzama düzensizleşir.",
-    "C": "Gereksiz küçük sınırdır.",
-    "D": "Grafik 8 N'ye kadardır ve sonu düzensizdir."
+    "A": "Kürdan hafif ve ince bir göstergedir; lastiğin uzamasını engellemez.",
+    "B": "Eşit aralıklı çizgiler okumayı kolaylaştırır, uzamayı engellemez.",
+    "D": "Taşın küçük olması önemli değildir; bardağı aşağı çeken kuvvet lastiğe ulaşmamaktadır."
    },
-   "gorsel": "gorseller/G15.png"
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P14.png",
+   "gorsel_islev": "Öğrenci bardağın tabureye değdiğini ve iplerin gevşek olduğunu yalnız görselden görür."
   },
   {
    "no": 15,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "sıralama",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "kanıt seçme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda dinamometre modeli yapma adımları verilmiş, ilk adım boş bırakılmıştır.\n\n**İlk adıma yazılması gereken aşağıdakilerden hangisidir?**",
+   "kok": "Üç grup, yaptıkları modelleri aynı 3 N'lik yükle beşer kez deniyor. Sınıf, sonuçlara bakarak her gruba bir yenileme önerisi verecek.\n\n**Grafikteki ölçümlere göre 2. gruba verilecek en uygun öneri hangisidir?**",
    "secenekler": [
-    "Lastik ya da yayı kartona tutturup boşken sıfır çizgisini işaretleme",
-    "Ölçeği numaralandırma",
-    "Bilinmeyen cismi ölçme",
-    "Bilinen kuvvetleri asma"
+    "Ölçümler birbirinden çok farklı; gevşeyen parçaları sıkıca bağlayıp yeniden deneyin.",
+    "Ölçümler hem birbirine hem 3 N'a yakın; modelde değişiklik yapmanıza gerek yok.",
+    "Ölçümler birbirine yakın ama 1 N az; daha kolay uzayan bir lastik takın.",
+    "Ölçümler birbirine yakın ama 1 N fazla; ölçek çizgilerini bilinen yüklerle yeniden belirleyin."
    ],
-   "cevap": "A",
-   "cozum": "Önce model kurulur ve yüksüz konum sıfır olarak işaretlenir.",
+   "cevap": "D",
+   "cozum": "2. grubun beş ölçümü 3,9 ile 4,1 N arasındadır; model her seferinde aynı sonucu verir ama yükün gerçek değeri 3 N'dur. Hata hep 1 N olduğuna göre sorun çizgilerin yerindedir. Bilinen yüklerle ölçeği yeniden hazırlamak bu kaymayı giderir.",
    "celdiriciler": {
-    "B": "Bu 3. adımdır.",
-    "C": "Bu son adımdır.",
-    "D": "Bu 2. adımdır."
+    "A": "Birbirinden uzak ölçümler 3. grubundur; 2. grubun noktaları bir aradadır.",
+    "B": "3 N çizgisine yakın olan 1. grubun ölçümleridir; 2. grup 4 N çevresinde ölçmüştür.",
+    "C": "Değerler az değil fazladır; daha kolay uzayan lastik okunan değeri iyice büyütür."
    },
-   "gorsel": "gorseller/G16.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P15.png",
+   "gorsel_islev": "Öğrenci grupların ölçümlerini ve gerçek değerden farkını yalnız grafikten görür."
   },
   {
    "no": 16,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "esneklik",
+   "tip": "neden-sonuç",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde bir lastiğe yük asıldığında ve yük alındıktan sonraki durumu verilmiştir.\n\n**Bu gözleme göre lastikle ilgili aşağıdakilerden hangisi söylenebilir?**",
+   "kok": "Bir öğrenci aynı elmayı aynı modelle iki kez ölçüyor. İki ölçümde modelin asılışı farklı oluyor. Ekin, 1. ölçümde okunan değerin gerçeğinden farklı çıktığını söylüyor.\n\n**1. ölçümde ne olmuştur?**",
    "secenekler": [
-    "Lastik kalıcı olarak uzamıştır.",
-    "Lastik hiç uzamamıştır.",
-    "Lastik koptuğu için kısalmıştır.",
-    "Yük alındığında lastik eski hâline geri dönmüştür; esnektir."
+    "Yay kenara sürtündüğü için çok uzamış, okunan değer büyük çıkmıştır.",
+    "Kutu eğik durduğu için elmanın yaya uyguladığı kuvvet artmıştır.",
+    "Yay kenara sürtündüğü için az uzamış, okunan değer küçük çıkmıştır.",
+    "Kutu eğik durduğu için şeridin çizgileri birbirine yaklaşmıştır."
    ],
-   "cevap": "D",
-   "cozum": "Yük kaldırılınca kısalıp eski hâline döner.",
+   "cevap": "C",
+   "cozum": "1. ölçümde kutu eğiktir; yay kutunun kenarına yaslanmış ve bükülmüştür. Kenar yayı tuttuğu için yay 2. ölçümdekinin yarısı kadar uzamıştır. Az uzama küçük değer okutur; model dik asılmalı ve yay serbest sarkmalıdır.",
    "celdiriciler": {
-    "A": "Lastik kısalmıştır.",
-    "B": "Yük asılınca uzamıştır.",
-    "C": "Lastik kopmamıştır."
+    "A": "Kenara değen yay daha çok değil daha az uzamıştır; iki yayın boyu karşılaştırılmamıştır.",
+    "B": "Elma aynıdır; 1. ölçümde yay daha az uzadığı için artan bir kuvvetten söz edilemez.",
+    "D": "Şerit kutuya yapışıktır; kutunun eğilmesi çizgilerin aralığını değiştirmez."
    },
-   "gorsel": "gorseller/G17.png"
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P16.png",
+   "gorsel_islev": "Öğrenci yayın kenara değdiğini ve iki ölçümdeki uzama farkını yalnız görselden görür."
   },
   {
    "no": 17,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "güvenilirlik",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "veri yorumlama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir öğrenci aynı cismi modeliyle üç kez ölçtü ve grafikteki sonuçları buldu.\n\n**Bu sonuçlar model hakkında neyi gösterir?**",
+   "kok": "Çınar, okul çantasındaki kalem kutusunu dinamometre modeline asıyor. Modelin ölçeğinde bazı çizgilere sayı yazılmış, aradaki çizgiler boş bırakılmıştır.\n\n**Çınar'ın ölçeğine göre kalem kutusunun uyguladığı kuvvet kaç N'dur?**",
    "secenekler": [
-    "Model her ölçümde farklı sonuç vermektedir.",
-    "Model aynı cisim için tutarlı sonuç vermektedir.",
-    "Cismin ağırlığı değişmiştir.",
-    "Model kütle ölçmektedir."
+    "2,3",
+    "3",
+    "3,5",
+    "5"
    ],
-   "cevap": "B",
-   "cozum": "Üç ölçümde de 3 N; model tutarlıdır.",
+   "cevap": "C",
+   "cozum": "2 N ile 4 N arasında dört eşit aralık vardır. 4 − 2 = 2 N dörde bölününce bir aralık 0,5 N olur. Gösterge 2 N'un üç aralık altındadır: 2 + 3 · 0,5 = 3,5 N.",
    "celdiriciler": {
-    "A": "Değerler aynıdır.",
-    "C": "Cisim aynıdır.",
-    "D": "Model kuvvet ölçer."
+    "A": "2'den sonraki üç çizgiyi 0,3 olarak okur; bir aralığın değerini hesaplamaz.",
+    "B": "2 çizgisinden sonra üç yerine iki aralık sayar.",
+    "D": "2'den sonraki her aralığı 1 N sayıp üç aralık ekler."
    },
-   "gorsel": "gorseller/G18.png"
+   "kurgu": "KG7",
+   "gorsel": "gorseller/P17.png",
+   "gorsel_islev": "Öğrenci göstergenin yerini ve ara çizgi sayısını yalnız çizimden alır."
   },
   {
    "no": 18,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "güvenilirlik",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "süreç sıralama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Başka bir öğrenci aynı cismi kendi modeliyle üç kez ölçtü ve grafikteki sonuçları buldu.\n\n**Öğrencinin modelini yenilemesi için en uygun öneri aşağıdakilerden hangisidir?**",
+   "kok": "Bilim kulübü bir dinamometre modeli tasarlayacak. Kulüp öğretmeni, tasarım sürecinin dört basamağını kartlara yazıp karıştırıyor.\n\n**Kartlardaki basamaklar hangi sırayla uygulanmalıdır?**",
    "secenekler": [
-    "Esnekliğini kaybetmiş olabilecek lastiği değiştirmeli ve ölçeği bilinen kuvvetlerle yeniden ayarlamalıdır.",
-    "Ölçümleri toplayıp sonucu 12 N kabul etmelidir.",
-    "Modeli olduğu gibi kullanmaya devam etmelidir.",
-    "Cismi değiştirip başka bir cisim ölçmelidir."
+    "L – K – N – M",
+    "L – N – K – M",
+    "N – L – K – M",
+    "N – K – L – M"
    ],
-   "cevap": "A",
-   "cozum": "Aynı cisim için artan değerler lastiğin bozulduğunu gösterir.",
+   "cevap": "B",
+   "cozum": "Önce sorun ve sınırlılıklar belirlenir (L). Sonra uygun malzeme seçilir, model çizilip kurulur (N). Kurulan model bilinen yüklerle denenir (K); sonuçlara göre değiştirilip yeniden denenir (M).",
    "celdiriciler": {
-    "B": "Toplamak ölçüm hatasını düzeltmez.",
-    "C": "Sonuçlar tutarsızdır.",
-    "D": "Sorun cisimde değil modeldedir."
+    "A": "Model kurulmadan denenemez; K kartı N'den önce gelemez.",
+    "C": "Sorun ve sınırlılıklar bilinmeden malzeme seçilemez; L en başta olmalıdır.",
+    "D": "Hem sorunu belirlemek sona bırakılmış hem de malzeme gelişigüzel seçilmiştir."
    },
-   "gorsel": "gorseller/G19.png"
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P18.png",
+   "gorsel_islev": "Öğrenci hangi harfin hangi basamağı anlattığını yalnız kartlardan öğrenir."
   },
   {
    "no": 19,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "tablo tamamlama",
-   "zorluk": "orta",
+   "tip": "karşılaştırma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci modelini ayarlarken tabloyu doldurdu.\n\n**4 N için yazılması gereken değer kaç cm'dir?**",
+   "kok": "Boyları eşit olan üç lastiğe içi görünmeyen birer torba asılıyor. Lastikler aynı maddeden yapılmıştır, yalnızca kalınlıkları farklıdır. Torbalar asıldıktan sonra lastiklerin boyları görseldeki gibi oluyor.\n\n**Torbaların lastiklere uyguladığı kuvvetler için ne söylenebilir?**",
    "secenekler": [
-    "5",
-    "6",
-    "4",
-    "8"
+    "En büyük kuvveti K'deki torba uygulamaktadır.",
+    "En büyük kuvveti M'deki torba uygulamaktadır.",
+    "Üç torbanın uyguladığı kuvvet birbirine eşittir.",
+    "Torbaların içi görünmediği için kuvvetler karşılaştırılamaz."
    ],
    "cevap": "B",
-   "cozum": "Her 1 N için 1,5 cm; 4 × 1,5 = 6 cm.",
+   "cozum": "Üç lastik de aynı boya kadar uzamıştır. Aynı maddeden ve aynı boydaki lastiklerden kalın olan daha zor uzar. En kalın lastik M'dir; onu ince lastik kadar uzatmak için en büyük kuvvet gerekir.",
    "celdiriciler": {
-    "A": "1 cm eklenmiş.",
-    "C": "Kuvvet değeri yazılmış.",
-    "D": "2 katı alınmış."
+    "A": "İnce lastik kolay uzar; K'yi bu boya getirmek için küçük bir kuvvet yeterlidir.",
+    "C": "Boyların eşitliğini kuvvetlerin eşitliği sanır; lastiklerin kalınlığını hesaba katmaz.",
+    "D": "İçi görünmese de lastiğin kalınlığı ile uzaması birlikte bilgi verir."
    },
-   "gorsel": "gorseller/G20.png"
+   "kurgu": "KG6",
+   "gorsel": "gorseller/P19.png",
+   "gorsel_islev": "Öğrenci lastiklerin kalınlığını ve eşit uzadığını yalnız görselden görür."
   },
   {
    "no": 20,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "model değerlendirme",
-   "zorluk": "kolay",
+   "tip": "genelleme",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde esnemeyen bir iple yapılmış bir model verilmiştir.\n\n**Bu modelle ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Fen dersinde her öğrenci, dinamometre modelleriyle ilgili bir ağaç etkinliği yapıyor. En üstteki kutudan başlanıyor; ifade doğruysa D, yanlışsa Y yolundan gidiliyor.\n\n**Bütün kararları doğru veren bir öğrenci kaçıncı çıkışa ulaşır?**",
    "secenekler": [
-    "Model çok hassas ölçüm yapar.",
-    "Model yalnızca büyük kuvvetleri ölçer.",
-    "Model kütle ölçer.",
-    "İp uzamadığı için gösterge hareket etmez, kuvvet ölçülemez."
+    "1",
+    "2",
+    "3",
+    "4"
    ],
-   "cevap": "D",
-   "cozum": "Ölçüm esnek parçanın uzamasına dayanır.",
+   "cevap": "C",
+   "cozum": "Esnemeyen ip uzamaz, bu yüzden lastiğin görevini yapamaz; ilk ifade yanlıştır ve Y yoluna gidilir. Sağdaki kutuda ölçeğin değeri bilinen kuvvetlerle işaretlendiği yazar; bu doğrudur. D yolu 3. çıkışa götürür.",
    "celdiriciler": {
-    "A": "Uzama olmadan ölçüm olmaz.",
-    "B": "Uzama olmadan ölçüm olmaz.",
-    "C": "Model ölçüm yapamaz."
+    "A": "Hem esnemeyen ipin uygun olduğunu hem de kalın lastiğin kolay uzadığını doğru sayar.",
+    "B": "İkinci kararı doğrudur ama ilk ifadeyi doğru sayarak yanlış yola girmiştir.",
+    "D": "İlk kararı doğrudur; ölçeğin bilinen kuvvetlerle işaretlenmesini ise yanlış saymıştır."
    },
-   "gorsel": "gorseller/G21.png"
+   "kurgu": "KG14",
+   "gorsel": "gorseller/P20.png",
+   "gorsel_islev": "Öğrenci ifadeleri ve çıkış numaralarını yalnız ağaçtan okur."
   },
   {
    "no": 21,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "model-gerçek eşleme",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Grafikte bir yaya uygulanan kuvvet ile uzaması verilmiştir.\n\n**Grafiğe göre bu yayla yapılan modelin ölçüm sınırı en çok kaç N olmalıdır?**",
+   "kok": "Nehir, tükenmez kalemden çıkardığı yayla parmağının itme kuvvetini ölçen bir model yapıyor. Tüpün üzerindeki şeride henüz çizgi çizmemiştir. Kırmızı halka gösterge olarak kullanılacaktır.\n\n**Nehir ölçeğini nasıl hazırlamalıdır?**",
    "secenekler": [
-    "6",
-    "8",
-    "1",
-    "5"
+    "0'ı halkanın 1. durumdaki yerine yazmalı, sayıları aşağı doğru büyütmelidir.",
+    "0'ı halkanın 2. durumdaki yerine yazmalı, sayıları yukarı doğru büyütmelidir.",
+    "0'ı halkanın 1. durumdaki yerine yazmalı, sayıları yukarı doğru büyütmelidir.",
+    "0'ı tüpün en alt ucuna yazmalı, sayıları yukarı doğru büyütmelidir."
    ],
-   "cevap": "D",
-   "cozum": "5 N'ye kadar her 1 N için 1 cm; 6 N'de düzen bozulmuştur.",
+   "cevap": "A",
+   "cozum": "1. durumda kimse çubuğa dokunmaz; kuvvet yoktur ve halka yukarıdadır, sıfır buraya yazılır. Parmak ittikçe yay sıkışır ve halka aşağı iner. Bu yüzden büyük kuvvetlerin çizgileri sıfırın altında yer almalıdır.",
    "celdiriciler": {
-    "A": "6 N'de uzama düzensizleşmiştir.",
-    "B": "8 uzama değeridir.",
-    "C": "Gereksiz küçüktür."
+    "B": "2. durumda parmak kuvvet uygulamaktadır; kuvvet varken halkanın yeri sıfır olamaz.",
+    "C": "Sıfırın yeri doğrudur ama kuvvet artınca halka yukarı değil aşağı gider.",
+    "D": "Yük yokken halka tüpün altında değildir; bu ölçekte model boşken de değer gösterir."
    },
-   "gorsel": "gorseller/G22.png"
+   "kurgu": "KG16",
+   "gorsel": "gorseller/P21.png",
+   "gorsel_islev": "Öğrenci halkanın kuvvet yokken ve varken nerede olduğunu yalnız görselden görür."
   },
   {
    "no": 22,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "hata bulma",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "karşılaştırma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda üç öğrencinin modelleriyle ölçüm yaparken yaptıkları verilmiştir.\n\n**Hangi öğrenci doğru davranmıştır?**",
+   "kok": "Dört grup, modellerini aynı yükle deneyip ölçme hatasını buluyor. Ardından her grup modelini yeniliyor ve aynı denemeyi tekrarlıyor.\n\n**Grafiğe göre hatasını en çok azaltan model ile son durumda en az hata yapan model hangi seçenekte sırasıyla verilmiştir?**",
    "secenekler": [
-    "Ali",
-    "Banu",
-    "Cem",
-    "Hiçbiri"
+    "K, M",
+    "L, N",
+    "L, M",
+    "K, L"
    ],
-   "cevap": "B",
-   "cozum": "Sıfır ayarı yapmak doğrudur.",
+   "cevap": "C",
+   "cozum": "Azalmalar K'de 1,0 − 0,5 = 0,5 N; L'de 0,8 − 0,2 = 0,6 N; M'de 0,5 − 0,1 = 0,4 N'dur. N'de hata artmıştır. En çok azalma L'dedir; son durumda en küçük hata ise 0,1 N ile M'dedir.",
    "celdiriciler": {
-    "A": "Model dik tutulmalıdır.",
-    "C": "Sınır aşılmamalıdır.",
-    "D": "Banu doğrudur."
+    "A": "K'nin hatası 0,5 N azalmıştır; L'deki azalma 0,6 N'dur. İlk hatası en büyük olan seçilmiştir.",
+    "B": "N, yenilemeden önce en az hata yapan modeldir; son durumda hatası 0,4 N'a çıkmıştır.",
+    "D": "K ilk hatası en büyük olandır; L'nin son hatası 0,2 N, M'ninki 0,1 N'dur."
    },
-   "gorsel": "gorseller/G23.png"
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P22.png",
+   "gorsel_islev": "Öğrenci modellerin önceki ve sonraki hatalarını yalnız grafikten okur."
   },
   {
    "no": 23,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçek karşılaştırma",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "karar verme",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde özdeş yaylarla yapılmış iki modelin ölçekleri farklı numaralandırılmıştır. X modeli bilinen kuvvetlerle doğru ayarlanmıştır.\n\n**Y modeliyle ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Sınıfta üç model, dört ölçütlü bir kontrol listesiyle değerlendiriliyor. Her grup, listede \"hayır\" yazan özelliği düzeltecek.\n\n**Kontrol listesine göre hangi eşleştirme doğrudur?**",
    "secenekler": [
-    "Y modeli X modelinden daha doğrudur.",
-    "Y modeli kütle ölçer.",
-    "Yaylar özdeş olduğu için Y'nin ölçeği yanlış numaralandırılmıştır; ölçümler 2 kat fazla çıkar.",
-    "Y modelinde yay daha az uzar."
+    "L: lastiğin ucuna kâğıttan bir ok yapıştırmak",
+    "M: ip yerine esnek bir yay takmak",
+    "K: göstergeyi yük yokken 0 hizasına getirmek",
+    "K: çizgilerin yerini 1 N'lik yüklerle belirlemek"
    ],
-   "cevap": "C",
-   "cozum": "Aynı uzamaya X 1, Y 2 diyor; Y değerleri 2 kat fazla gösterir.",
+   "cevap": "D",
+   "cozum": "K'nin tek eksiği çizgilerin bilinen yüklerle bulunmamış olmasıdır; 1 N'lik yükler asılarak bu düzeltilir. L'de sıfır ayarı, M'de gösterge eksiktir. Öteki seçeneklerde öneriler bu eksiklere uymaz.",
    "celdiriciler": {
-    "A": "Aynı yay aynı kuvvette aynı uzar.",
-    "B": "Ölçüm türü değişmez.",
-    "D": "Yaylar özdeştir."
+    "A": "L'nin göstergesi vardır; eksik olan sıfır ayarıdır.",
+    "B": "M'de esnek parça vardır; bu modelin eksiği göstergedir.",
+    "C": "K yük yokken zaten 0 göstermektedir; bu ayar L için gereklidir."
    },
-   "gorsel": "gorseller/G24.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P23.png",
+   "gorsel_islev": "Öğrenci hangi modelde hangi özelliğin eksik olduğunu yalnız listeden görür."
   },
   {
    "no": 24,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "güvenilirlik",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata bulma",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir öğrenci modeline aynı yükü günün farklı saatlerinde asıp uzamayı grafikteki gibi kaydetti.\n\n**Bu sonuçlar model hakkında neyi gösterir?**",
+   "kok": "İrem'in modelindeki yay, kovaya konan fındıklarla uzuyor. Yine de İrem, yayın hangi çizgiye kadar uzadığını kesin olarak söyleyemiyor.\n\n**İrem modeline ne eklerse değeri kolayca okur?**",
    "secenekler": [
-    "Yay gün boyunca bozulmuştur.",
-    "Model aynı yük için aynı uzamayı göstermektedir.",
-    "Yük gün içinde değişmiştir.",
-    "Model ölçüm yapmamaktadır."
+    "Kovanın yanına, aynı büyüklükte ikinci bir kova",
+    "Yayın üst ucuna, yayı daha sıkı tutan bir düğüm",
+    "Yayın alt ucuna, şeride kadar uzanan ince bir çubuk",
+    "Şeridin arkasına, daha kalın bir tahta parçası"
    ],
-   "cevap": "B",
-   "cozum": "Uzama her seferinde 2 cm; model tutarlıdır.",
+   "cevap": "C",
+   "cozum": "Yay ile çizgili şerit arasında boşluk vardır ve modelde gösterge yoktur. Yayın alt ucuna takılacak ince bir çubuk şeride kadar uzanır ve hangi çizginin okunacağını gösterir. Diğer eklemeler bu eksiği gidermez.",
    "celdiriciler": {
-    "A": "Uzama değişmemiştir.",
-    "C": "Yük aynıdır.",
-    "D": "Model ölçüm yapmaktadır."
+    "A": "İkinci kova yükü artırır; yay ucunun hizasını göstermez.",
+    "B": "Düğüm yayı sağlamlaştırır ama yay ile şerit arasındaki boşluğu kapatmaz.",
+    "D": "Tahta şeridi sağlamlaştırır; değerin nerede okunacağını göstermez."
    },
-   "gorsel": "gorseller/G25.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P24.png",
+   "gorsel_islev": "Öğrenci modelde göstergenin bulunmadığını ve şeridin uzakta olduğunu yalnız görselden görür."
   },
   {
    "no": 25,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "grafikli",
-   "tip": "grafik karşılaştırma",
+   "tip": "deney yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte P ve R lastiklerinin kuvvete göre uzamaları verilmiştir.\n\n**Aynı kuvvet uygulandığında P lastiği R'ye göre nasıl uzar?**",
+   "kok": "Modelinin ölçüm sınırını belirlemek isteyen Mira, dört yeni ve özdeş lastiğin her birine bir gün boyunca farklı bir yük asıyor. Yükleri alınca lastiklerin boyunu yeniden ölçüyor.\n\n**Grafiğe göre lastiğin esnekliğine zarar vermediği görülen en büyük yük kaç N'dur?**",
    "secenekler": [
-    "Yarısı kadar uzar.",
-    "Eşit uzar.",
-    "Hiç uzamaz.",
-    "2 kat fazla uzar."
+    "2",
+    "4",
+    "6",
+    "8"
    ],
-   "cevap": "D",
-   "cozum": "1 N'de P 2 cm, R 1 cm uzar.",
+   "cevap": "B",
+   "cozum": "Zarar görmeyen lastik, yük alınınca 10 cm'lik ilk boyuna döner. 2 N ve 4 N'dan sonra boy yine 10 cm'dir. 6 N'dan sonra 11 cm, 8 N'dan sonra 13 cm kalmıştır; geri dönen en büyük yük 4 N'dur.",
    "celdiriciler": {
-    "A": "Ters okunmuş.",
-    "B": "Değerler farklıdır.",
-    "C": "P uzar."
+    "A": "2 N'da da boy değişmemiştir ama 4 N daha büyük ve yine zararsızdır.",
+    "C": "6 N'dan sonra lastik 11 cm kalmıştır; 1 cm'lik fark önemsiz sayılmıştır.",
+    "D": "En büyük yükü sınır sayar; bu yükten sonra lastik 3 cm uzun kalmıştır."
    },
-   "gorsel": "gorseller/G26.png"
+   "kurgu": "KG13",
+   "gorsel": "gorseller/P25.png",
+   "gorsel_islev": "Öğrenci yük alındıktan sonraki boyları yalnız grafikten okur."
   },
   {
    "no": 26,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "ölçüm okuma",
-   "zorluk": "orta",
+   "tip": "genelleme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde ayarlanmış bir yaylı modele M cismi asılmıştır.\n\n**Gösterge hangi değeri gösteriyorsa M'nin uyguladığı kuvvet odur. Görsele göre M'nin uyguladığı kuvvet yaklaşık kaç N'dir?**",
+   "kok": "Bir grubun tek lastikli modeli büyük kuvvetlerde fazla uzuyor ve gösterge şeridin dışına çıkıyor. Grup, özdeş lastikleri farklı biçimde bağlayıp aynı yükle deniyor.\n\n**Denemenin sonucuna göre grup, aynı şeritle daha büyük kuvvetleri ölçmek için ne yapmalıdır?**",
    "secenekler": [
-    "1",
-    "5",
-    "0",
-    "3"
+    "İki lastiği uç uca bağlamalı; çünkü aynı yükte uzama artar.",
+    "İki lastiği yan yana bağlamalı; çünkü aynı yükte uzama azalır.",
+    "İki lastiği uç uca bağlamalı; çünkü yük iki lastiğe paylaştırılır.",
+    "Tek lastiği kullanmalı; çünkü bağlanış uzamayı etkilemez."
    ],
-   "cevap": "D",
-   "cozum": "Gösterge 3 çizgisinin hizasındadır.",
+   "cevap": "B",
+   "cozum": "Göstergenin şeritte kalması için aynı yükte uzama küçük olmalıdır. 2 N'da tek lastik 4 cm, yan yana iki lastik 2 cm, uç uca iki lastik 8 cm uzamıştır. Yan yana bağlanınca uzama azalır; böylece şeride daha büyük kuvvetler sığar.",
    "celdiriciler": {
-    "A": "Gösterge 1'in altındadır.",
-    "B": "Gösterge 5'e ulaşmamıştır.",
-    "C": "Cisim asılıdır."
+    "A": "Uç uca bağlamada uzama 8 cm olur; gösterge şeridin dışına daha çabuk çıkar.",
+    "C": "Yükü paylaşan, yan yana bağlanan lastiklerdir; uç uca bağlıyken uzama artmıştır.",
+    "D": "Aynı yükte 2, 4 ve 8 cm uzama ölçülmüştür; bağlanış uzamayı etkilemektedir."
    },
-   "gorsel": "gorseller/G27.png"
+   "kurgu": "KG14",
+   "gorsel": "gorseller/P26.png",
+   "gorsel_islev": "Öğrenci bağlanış biçimlerini ve uzamaları yalnız çizimden alır."
   },
   {
    "no": 27,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "tablo okuma",
-   "zorluk": "orta",
+   "tip": "deney yorumlama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir öğrenci modelini bilinen kuvvetlerle ayarladıktan sonra bir silgiyi asıp sonucu tabloya yazdı.\n\n**Silginin uyguladığı kuvvet kaç N'dir?**",
+   "kok": "Doruk, lastikli modelinin çalışıp çalışmadığını anlamak için ona dolu sırt çantasını asıyor. Çantayı aldıktan sonra lastiği yeniden inceliyor. Kesikli çizgi lastiğin ilk boyunu gösteriyor.\n\n**Doruk'un gözleminden hangi sonuç çıkar?**",
    "secenekler": [
-    "3",
-    "2",
-    "1,5",
-    "1"
+    "Lastik eski boyuna dönmüştür; model güvenle kullanılabilir.",
+    "Çanta lastiği uzatmamıştır; daha ince bir lastik takılmalıdır.",
+    "Lastik kısalmıştır; göstergenin sıfırı yukarı alınmalıdır.",
+    "Çanta lastiğe zarar vermiştir; lastik değiştirilmelidir."
    ],
-   "cevap": "C",
-   "cozum": "1 N için 2 cm uzama; 3 cm için 1,5 N.",
+   "cevap": "D",
+   "cozum": "Esnek bir lastik, yük alınınca ilk boyuna dönmelidir. 3. durumda lastiğin ucu kesikli çizginin altında kalmış ve yüzeyi çatlamıştır. Çanta bu lastik için fazla ağırdır; lastik yenilenmeli ve daha küçük yüklerle çalışılmalıdır.",
    "celdiriciler": {
-    "A": "Uzama değeri yazılmış.",
-    "B": "2 N'de 4 cm uzar.",
-    "D": "1 N'de 2 cm uzar."
+    "A": "Son durumda lastiğin ucu kesikli çizginin altındadır; eski boyuna dönmemiştir.",
+    "B": "2. durumda lastik çok uzamıştır; ince lastik bu yükte daha da çabuk bozulur.",
+    "C": "Lastik kısalmamış, uzun kalmıştır; ayrıca üzerinde çatlaklar oluşmuştur."
    },
-   "gorsel": "gorseller/G28.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P27.png",
+   "gorsel_islev": "Öğrenci lastiğin yükten sonraki boyunu ve çatlakları yalnız görselden görür."
   },
   {
    "no": 28,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "veri yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte üç dinamometre modelinin ölçüm sınırları verilmiştir. 8 N'lik bir çanta ölçülecektir.\n\n**Hangi model kullanılmalıdır?**",
+   "kok": "Poyraz ölçüme başlamadan önce boş modeline bakmayı unutuyor. Taşı ölçtükten sonra bardağı boşaltıp modelini yeniden inceliyor. Yay her 1 N'da eşit uzamaktadır.\n\n**İki duruma göre taşın yaya uyguladığı kuvvet kaç N'dur?**",
    "secenekler": [
-    "Model 3",
-    "Model 1",
-    "Model 2",
-    "Hiçbiri"
+    "1",
+    "3",
+    "4",
+    "5"
    ],
-   "cevap": "A",
-   "cozum": "Yalnız model 3'ün sınırı (10 N) 8 N'den büyüktür.",
+   "cevap": "B",
+   "cozum": "Bardak boşken gösterge 0'da olmalıdır ama 1 N'dadır; model her ölçümü 1 N fazla gösterir. Taş varken okunan değer 4 N'dur. Taşın uyguladığı kuvvet 4 − 1 = 3 N'dur; ölçümden önce sıfır ayarı yapılmalıdır.",
    "celdiriciler": {
-    "B": "Sınır 2 N'dir.",
-    "C": "Sınır 5 N'dir.",
-    "D": "Model 3 uygundur."
+    "A": "Boş bardakta okunan başlangıç değerini taşın değeri sanır.",
+    "C": "Yalnız son değeri okur; boşken 1 N gösterdiğini hesaba katmaz.",
+    "D": "Başlangıç değerini çıkarmak yerine 4'e ekler."
    },
-   "gorsel": "gorseller/G29.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P28.png",
+   "gorsel_islev": "Öğrenci göstergenin iki durumdaki yerini yalnız çizimden okur."
   },
   {
    "no": 29,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "neden-sonuç",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Dinamometre modeli yapacak bir öğrenciye şu öneriler veriliyor:\n\nI. Esnek bir parça kullan.\nII. Ölçek çizgilerini gözünle rastgele çiz.\nIII. Ölçeği bilinen kuvvetlerle ayarla.\n\n**Bu önerilerden hangileri doğrudur?**",
+   "kok": "Deneme sırasında lastiği iki kez kopan Lara, modeline beyaz bir ip ekliyor. İpi, lastiğin bağlı olduğu kanca ile kovanın sapı arasına bağlıyor.\n\n**Beyaz ipin bu modeldeki görevi nedir?**",
    "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "I ve III",
-    "II ve III"
+    "Küçük yüklerde lastiğin yerine uzayıp değeri göstermek",
+    "Lastiği sıkıştırıp her yükte aynı boyda kalmasını sağlamak",
+    "Kovadaki yükün uyguladığı kuvveti azaltıp ölçümü küçültmek",
+    "Lastik fazla uzayınca gerilip yükü taşımak ve lastiği korumak"
    ],
-   "cevap": "C",
-   "cozum": "Esnek parça ve bilinen kuvvetlerle ayarlama gerekir.",
+   "cevap": "D",
+   "cozum": "1. durumda az yük vardır; ip gevşektir ve ölçümü yalnız lastik yapar. 2. durumda kova ağırlaşmış, ip gerilmiştir; bundan sonra kova daha aşağı inemez. İp böylece lastiğin sınırını aşıp kopmasını önler.",
    "celdiriciler": {
-    "A": "III de doğrudur.",
-    "B": "II yanlıştır.",
-    "D": "II yanlıştır."
-   }
+    "A": "Küçük yükte ip gevşek durmaktadır; ip uzamaz ve değer göstermez.",
+    "B": "İki durumda lastiğin boyu farklıdır; ip lastiği sabit boyda tutmaz.",
+    "C": "İp yükün kendisini değiştirmez; yalnız yük fazla olunca onu taşımaya başlar."
+   },
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P29.png",
+   "gorsel_islev": "Öğrenci ipin hangi yükte gevşek, hangi yükte gergin olduğunu yalnız görselden görür."
   },
   {
    "no": 30,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "kanıt seçme",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Ölçeğini hazırlayan Alya, her yükte göstergenin cetveldeki yerini yazıyor. Yayın her 1 N'da eşit miktarda uzadığını biliyor. Kayıtlarını okuyunca ölçümlerden birinde yanlış yaptığını anlıyor.\n\n**Alya, tablodaki hangi yükün ölçümünü tekrarlamalıdır?**",
+   "secenekler": [
+    "0 N",
+    "2 N",
+    "3 N",
+    "5 N"
+   ],
+   "cevap": "C",
+   "cozum": "Göstergenin yeri her 1 N'da 2 cm artmalıdır: 4, 6, 8, 10, 12, 14 cm. Tabloda 3 N için 10 cm yerine 11 cm yazılıdır; önceki artış 3 cm, sonraki artış 1 cm olmuştur. Tekrarlanacak ölçüm 3 N'dur.",
+   "celdiriciler": {
+    "A": "Yük yokken yayın da bir boyu vardır; göstergenin 4 cm'de olması hata değildir.",
+    "B": "1 N'dan 2 N'a geçişte artış 2 cm'dir; bu ölçüm düzene uyar.",
+    "D": "4 N'dan 5 N'a geçişte artış yine 2 cm'dir; bu ölçüm düzene uyar."
+   },
+   "kurgu": "KG18",
+   "gorsel": "gorseller/P30.png",
+   "gorsel_islev": "Öğrenci göstergenin her yükteki yerini yalnız tablodan alır."
+  },
+  {
+   "no": 31,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karar verme",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrencinin lastikli modeli zamanla hatalı ölçmeye başladı. Öğrenciye şunlar öneriliyor:\n\nI. Lastiği yenisiyle değiştir.\nII. Lastik yerine yay kullan.\nIII. Ölçeği bilinen kuvvetlerle yeniden ayarla.\n\n**Bu önerilerden hangileri modeli yeni kanıta göre iyileştirir?**",
+   "kok": "Lastikli modelinin ölçeğini 1 N'lik yüklerle hazırlayan Rüzgâr, 4 N'a kadar olan çizgileri bulmuştur. Şimdi 5 N çizgisini eklemek istiyor.\n\n**Rüzgâr'ın şeridine göre 5 N çizgisi için en güvenilir yol hangisidir?**",
+   "secenekler": [
+    "4 N çizgisinin 2 cm sonrasına çizmek; çünkü ilk aralık 2 cm'dir",
+    "4 N çizgisinin 5 cm sonrasına çizmek; çünkü son aralık 5 cm'dir",
+    "14 cm'yi dörde bölüp bulunan uzunluk kadar sonrasına çizmek",
+    "Beşinci yükü de ekleyip göstergenin durduğu yeri işaretlemek"
+   ],
+   "cevap": "D",
+   "cozum": "Şeritte aralıklar 2, 3, 4 ve 5 cm'dir; lastik her 1 N'da aynı miktarda uzamamıştır. Bu yüzden yeni çizginin yeri eski aralıklara bakılarak kesin bilinemez. En güvenilir yol, 5 N'luk yükü asıp göstergenin yerini görmektir.",
+   "celdiriciler": {
+    "A": "Aralıklar 2, 3, 4, 5 cm diye büyümektedir; ilk aralık sonrakiler için kullanılamaz.",
+    "B": "Her aralık bir öncekinden büyüktür; son aralığın aynen süreceği söylenemez.",
+    "C": "Bütün aralıkları eşit sayar; oysa bu lastik her 1 N'da farklı uzamıştır."
+   },
+   "kurgu": "KG10",
+   "gorsel": "gorseller/P31.png",
+   "gorsel_islev": "Öğrenci çizgiler arasındaki farklı aralıkları yalnız şeritten okur."
+  },
+  {
+   "no": 32,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata bulma",
+   "zorluk": "zor",
+   "baglam": true,
+   "kok": "Defne'nin modelinde yay limonlar konunca uzuyor. Fakat Defne hem boş hem dolu file için hep aynı değeri okuyor.\n\n**Defne modelini nasıl düzeltmelidir?**",
+   "secenekler": [
+    "Çizgili şeridi yaydan ayırıp mukavvaya yapıştırmalıdır.",
+    "Kırmızı göstergeyi de çizgili şeridi de mukavvaya yapıştırmalıdır.",
+    "Yayı daha kolay uzayan ince bir yayla değiştirmelidir.",
+    "Çizgili şeride daha sık aralıklı yeni çizgiler eklemelidir."
+   ],
+   "cevap": "A",
+   "cozum": "Şerit, gösterge gibi yayın alt ucuna bağlanmıştır; limonlar konunca ikisi birlikte inmiştir. Bu yüzden gösterge hep üçüncü çizgide kalır. Ölçek yerinde durmalı, yalnız gösterge hareket etmelidir; bunun için şerit mukavvaya yapıştırılır.",
+   "celdiriciler": {
+    "B": "İkisi de sabit olursa yay uzasa bile okunan değer değişmez.",
+    "C": "Yay zaten uzamaktadır; ince yayda da şerit gösterge ile birlikte iner.",
+    "D": "Şerit gösterge ile birlikte indiği sürece kaç çizgi olursa olsun aynı çizgi okunur."
+   },
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P32.png",
+   "gorsel_islev": "Öğrenci şeridin de yayla birlikte aşağı indiğini yalnız görselden görür."
+  },
+  {
+   "no": 33,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karar verme",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Deniz, evdeki çalışma masasının çekmecesini açmak için kaç N kuvvet gerektiğini ölçecek. Elinde kendi yaptığı iki model vardır.\n\n**Deniz'in bu ölçüm için seçeceği model ve nedeni hangisidir?**",
+   "secenekler": [
+    "1. model; bardağı ağır yükleri taşıyabildiği için",
+    "2. model; lastiği 1. modelinkinden daha çok uzadığı için",
+    "2. model; kancası çekmecenin kulpuna takılabildiği için",
+    "1. model; şeridindeki çizgiler daha sık olduğu için"
+   ],
+   "cevap": "C",
+   "cozum": "Çekmeceyi açma kuvvetini ölçmek için model kulpa takılıp çekilmelidir. İki modelin lastiği, göstergesi ve şeridi aynıdır; 1. modelin ucunda bardak, 2. modelin ucunda kanca vardır. Kulpa takılabilen 2. modeldir.",
+   "celdiriciler": {
+    "A": "Çekmece bardağa konamaz; ölçülecek kuvvet bir çekme kuvvetidir.",
+    "B": "İki modelde aynı lastik kullanılmıştır; farkları uçlarındaki parçadır.",
+    "D": "İki modelin şeridi aynıdır; çizgilerin aralığı seçimi etkilemez."
+   },
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P33.png",
+   "gorsel_islev": "Öğrenci iki modelin ucundaki farklı parçaları yalnız görselden görür."
+  },
+  {
+   "no": 34,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "neden-sonuç",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Can, armudu modeline asınca gösterge bir türlü yerinde durmuyor. Öğretmeni modeli asma biçimini değiştirmesini öneriyor. Can ikinci denemede tek bir değer okuyabiliyor.\n\n**Can'ın ikinci denemede yaptığı hangi değişiklik göstergenin durmasını sağlamıştır?**",
+   "secenekler": [
+    "Modeli elinde tutmak yerine sabit bir çubuğa bağlaması",
+    "Modele daha hafif ve daha küçük bir armut asması",
+    "Modelin yayını daha kalın bir yayla değiştirmesi",
+    "Göstergeye bakarken modelden daha uzakta durması"
+   ],
+   "cevap": "A",
+   "cozum": "1. denemede model Can'ın elindedir; el oynadıkça armut sallanır ve gösterge inip çıkar. 2. denemede model sabit bir metal çubuğa bağlanmıştır ve armut hareketsizdir. Gösterge durduğu için değer güvenle okunur.",
+   "celdiriciler": {
+    "B": "İki denemede de aynı armut kullanılmıştır; yük değişmemiştir.",
+    "C": "İki denemede de aynı yaylı model vardır; değişen modelin asıldığı yerdir.",
+    "D": "Can'ın durduğu yer armudun sallanmasını önlemez; sallanma elin hareketinden gelir."
+   },
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P34.png",
+   "gorsel_islev": "Öğrenci iki denemede modelin nereye asıldığını yalnız görselden görür."
+  },
+  {
+   "no": 35,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "varsayım",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Barış'ın ince lastikli modeli bilinen yüklerle hazırlanmıştır ve doğru ölçmektedir. Barış, lastik eskiyince yerine aynı boyda ama daha kalın bir lastik takıyor. Şeritteki çizgileri değiştirmiyor.\n\n**Barış bu modelle 3 N'lik bir yükü ölçerse ne olur?**",
+   "secenekler": [
+    "Kalın lastik daha çok uzayacağı için 3 N'dan büyük değer okur.",
+    "Kalın lastik daha az uzayacağı için 3 N'dan küçük değer okur.",
+    "Lastiklerin boyu eşit olduğu için yine tam 3 N okur.",
+    "Kalın lastik hiç uzamayacağı için gösterge hep 0'da kalır."
+   ],
+   "cevap": "B",
+   "cozum": "Ölçekteki çizgiler ince lastiğin uzamasına göre bulunmuştur. Kalın lastik aynı yükte daha az uzar ve gösterge 3 N çizgisine inemez. Bu nedenle esnek parça değişince ölçek de bilinen yüklerle yeniden hazırlanmalıdır.",
+   "celdiriciler": {
+    "A": "Kalın lastik daha zor uzar; aynı yükte ince lastikten çok uzaması beklenmez.",
+    "C": "Boy aynı olsa da kalınlık uzamayı değiştirir; eski çizgiler yeni lastiğe uymaz.",
+    "D": "Kalın lastik de esnektir; 3 N'da az da olsa uzar."
+   },
+   "kurgu": "KG5"
+  },
+  {
+   "no": 36,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "genelleme",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Masal, ödevine şu cümleyi yazıyor: \"Çekilince uzayan her malzeme, dinamometre modelinde esnek parça olarak kullanılabilir.\" Arkadaşı bu cümlenin yanlış olduğunu bir örnekle göstermek istiyor.\n\n**Hangi örnek Masal'ın genellemesini çürütür?**",
+   "secenekler": [
+    "Çekilince uzayan ve bırakılınca kısalan saç lastiği",
+    "Çekilince uzamayan ve sert duran tahta çubuk",
+    "Çekilince uzayan ve bırakılınca kısalan kalem yayı",
+    "Çekilince uzayan ama bırakılınca kısalmayan sakız"
+   ],
+   "cevap": "D",
+   "cozum": "Genellemeyi çürütmek için uzayan ama modelde kullanılamayan bir malzeme gerekir. Sakız çekilince uzar, bırakılınca uzun kalır; gösterge sıfıra dönemez. Saç lastiği ile kalem yayı cümleyi destekler, tahta çubuk ise uzamadığı için cümlenin konusu değildir.",
+   "celdiriciler": {
+    "A": "Saç lastiği uzar ve geri döner; genellemeyi çürütmez, onu destekler.",
+    "B": "Tahta çubuk uzamaz; cümle yalnız uzayan malzemelerle ilgilidir.",
+    "C": "Kalem yayı uzar ve geri döner; modelde kullanılabilir."
+   },
+   "kurgu": "KG10"
+  },
+  {
+   "no": 37,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "öncüllü değerlendirme",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Okulun model yarışmasında üç sınırlılık vardır: model en çok 30 cm boyunda olacak, atık malzemeden yapılacak ve 4 N'a kadar ölçecektir. Üç grup tasarımını anlatıyor:\n\nI. 25 cm'lik süt kutusu ve 6 N'da kopan eski bir lastik kullandık.\nII. 28 cm'lik ayakkabı kutusu ve mağazadan yeni alınmış bir yay kullandık.\nIII. 20 cm'lik karton rulo ve 2 N'da kopan eski bir lastik kullandık.\n\n**Bu tasarımlardan hangileri sınırlılıkların tümüne uyar?**",
+   "secenekler": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "I ve III"
+   ],
+   "cevap": "A",
+   "cozum": "I: 25 cm, 30 cm'yi aşmaz; malzemeler atıktır; lastik 6 N'a kadar dayandığı için 4 N ölçülür. II: boyu uygundur ama yay yeni alınmıştır. III: boyu ve malzemesi uygundur ama lastik 2 N'da kopar. Yalnız I üç koşulu da sağlar.",
+   "celdiriciler": {
+    "B": "III'teki lastik 2 N'da kopar; 4 N ölçülemez.",
+    "C": "II'deki yay atık değil yeni alınmıştır; malzeme koşulu sağlanmaz.",
+    "D": "I uygundur ama III'te lastiğin 4 N'a dayanmadığı gözden kaçmıştır."
+   },
+   "kurgu": "KG8"
+  },
+  {
+   "no": 38,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "öncüllü değerlendirme",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Yaman, yaptığı modelin güvenilir olduğunu sınıfa kanıtlamak istiyor. Bunun için üç deneme yapıyor:\n\nI. Değeri 2 N olan yükü astı, model 2 N gösterdi.\nII. Aynı silgiyi beş kez astı, her seferinde aynı değeri okudu.\nIII. Yükleri aldı, gösterge her seferinde 0'a döndü.\n\n**Bu denemelerden hangileri modelin iyi çalıştığına kanıt olur?**",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -713,474 +978,301 @@
     "I, II ve III"
    ],
    "cevap": "D",
-   "cozum": "Üçü de esneklik kaybı sorununu giderir.",
+   "cozum": "I, modelin bilinen bir kuvveti doğru gösterdiğini kanıtlar. II, aynı cisimde hep aynı sonucu verdiğini gösterir. III, esnek parçanın eski boyuna döndüğünü gösterir. Üçü de modelin iyi çalıştığını destekler.",
    "celdiriciler": {
-    "A": "II ve III de iyileştirir.",
-    "B": "III de iyileştirir.",
-    "C": "I de iyileştirir."
-   }
-  },
-  {
-   "no": 31,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Aşağıdaki malzemeler veriliyor:\n\nI. Lastik bant\nII. Tahta çubuk\nIII. Metal tel parçası (esnemeyen)\n\n**Bunlardan hangisi dinamometre modelinde esnek parça olarak kullanılabilir?**",
-   "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "I ve III",
-    "II ve III"
-   ],
-   "cevap": "A",
-   "cozum": "Yalnız lastik bant esnektir.",
-   "celdiriciler": {
-    "B": "Tahta esnemez.",
-    "C": "Tel esnemez.",
-    "D": "İkisi de esnemez."
-   }
-  },
-  {
-   "no": 32,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "sayısal",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Bir öğrencinin modelinde 1 N kuvvet lastiği 3 cm uzatıyor. Ölçeği 0-15 cm arasındaki bir karton şeride çizecek.\n\n**Bu modelin ölçüm sınırı en çok kaç N olur?**",
-   "secenekler": [
-    "3",
-    "15",
-    "5",
-    "45"
-   ],
-   "cevap": "C",
-   "cozum": "15 ÷ 3 = 5 N.",
-   "celdiriciler": {
-    "A": "Uzama değeri alınmış.",
-    "B": "cm değeri N sanılmış.",
-    "D": "Çarpma yapılmış."
-   }
-  },
-  {
-   "no": 33,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "yöntem",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Bir öğrenci modelinin ölçeğini numaralandırmak istiyor ama elinde gerçek dinamometre yok. Elinde her biri 1 N gelen özdeş bilyeler var.\n\n**Öğrencinin yapması gereken aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Bilyeleri bir kerede asıp tek çizgi çekmelidir.",
-    "Ölçeği cetvelin santimetre değerleriyle aynen numaralandırmalıdır.",
-    "Bilyeleri tek tek asıp her seferinde göstergenin yerini 1, 2, 3 diye işaretlemelidir.",
-    "Bilye kullanmadan tahmini sayılar yazmalıdır."
-   ],
-   "cevap": "C",
-   "cozum": "Bilinen kuvvetler tek tek eklenip işaretlenir.",
-   "celdiriciler": {
-    "A": "Tek çizgi ölçek oluşturmaz.",
-    "B": "cm değeri N değildir.",
-    "D": "Tahmin ölçüm değildir."
-   }
-  },
-  {
-   "no": 34,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "karar verme",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Okulda dinamometre modeli yarışması var. Jüri, modelin aynı cismi her seferinde aynı değerde ölçmesine bakacak.\n\n**Jürinin baktığı özellik aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Renk",
-    "Boyut",
-    "Fiyat",
-    "Tutarlılık (güvenilirlik)"
-   ],
-   "cevap": "D",
-   "cozum": "Aynı sonucu tekrar vermek tutarlılıktır.",
-   "celdiriciler": {
-    "A": "Renk ölçümü etkilemez.",
-    "B": "Boyut ölçümü belirlemez.",
-    "C": "Fiyat ölçüm özelliği değildir."
-   }
-  },
-  {
-   "no": 35,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "uzun şıklı yorum",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Ece lastikli dinamometre modeliyle ilk hafta doğru ölçümler aldı. İkinci hafta aynı 2 N'lik bilyeleri astığında göstergenin 2,5 çizgisine indiğini gördü.\n\n**Ece'nin bu yeni kanıtı yorumlaması ve modelini yenilemesi için en uygun seçenek hangisidir?**",
-   "secenekler": [
-    "Lastik esnekliğini kısmen kaybetmiş ve daha çok uzamaktadır; lastiği yenilemeli ya da yay kullanmalı, ardından ölçeği bilinen kuvvetlerle yeniden ayarlamalıdır.",
-    "Bilyeler ağırlaşmıştır; yeni bilye almalı ama modele dokunmamalıdır.",
-    "Model doğru ölçmektedir; 2,5 N gerçek değerdir ve ilk haftaki ölçümler hatalıdır.",
-    "Kartonun rengi solduğu için çizgiler kaymıştır; kartonu boyamalıdır."
-   ],
-   "cevap": "A",
-   "cozum": "Bilinen kuvvet aynı, uzama artmış: lastik bozulmuştur.",
-   "celdiriciler": {
-    "B": "Bilyelerin ağırlığı değişmez.",
-    "C": "Bilinen 2 N değişmemiştir.",
-    "D": "Renk ölçümü etkilemez."
-   }
-  },
-  {
-   "no": 36,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "uzun şıklı yorum",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Dört öğrenci dinamometre modellerini tanıtıyor.\n\n**Hangi öğrencinin açıklaması bilimsel olarak doğru bir model tanımlar?**",
-   "secenekler": [
-    "Kartona ip bağladım, ucuna bardak astım ve çizgileri cetveldeki gibi santimetre olarak yazdım.",
-    "Kartona yay tutturdum, boşken sıfırı işaretledim, 1 N'lik ağırlıklar ekleyerek çizgileri numaralandırdım.",
-    "Kartona lastik tutturdum ama sıfır çizgisi koymadım; göz kararı sayılar yazdım.",
-    "Bir kutuya taş koydum, kutunun ne kadar ağır olduğunu elimle tahmin ettim."
-   ],
-   "cevap": "B",
-   "cozum": "Esnek parça, sıfır ayarı ve bilinen kuvvetlerle ayarlama doğru modeldir.",
-   "celdiriciler": {
-    "A": "İp esnemez, birim yanlıştır.",
-    "C": "Sıfır ve ayarlama yoktur.",
-    "D": "Bu bir ölçüm aracı değildir."
-   }
-  },
-  {
-   "no": 37,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "neden-sonuç",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Bir öğrenci modelini ayarladıktan sonra çok ağır bir çantayı astı. Çantayı çıkardığında lastik eski boyuna dönmedi.\n\n**Bu durumun nedeni aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Çanta lastiği kısaltmıştır.",
-    "Lastik çantanın kütlesini depolamıştır.",
-    "Ölçek çizgileri lastiği uzatmıştır.",
-    "Lastiğe ölçüm sınırını aşan kuvvet uygulandığı için esnekliğini kaybetmiştir."
-   ],
-   "cevap": "D",
-   "cozum": "Sınırı aşan kuvvet esnek parçayı kalıcı olarak bozar.",
-   "celdiriciler": {
-    "A": "Lastik uzamıştır.",
-    "B": "Kütle depolanmaz.",
-    "C": "Çizgiler etki etmez."
-   }
-  },
-  {
-   "no": 38,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "varsayım (olsaydı)",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Bir öğrenci, “Modelimde lastik yerine çok sert bir yay kullansaydım ne olurdu?” diye sordu.\n\n**Bu sorunun en doğru cevabı aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Model hiç ölçüm yapamazdı.",
-    "Küçük kuvvetlerde yay çok az uzar; küçük kuvvetleri ölçmek zorlaşır ama büyük kuvvetler ölçülebilir.",
-    "Model küçük kuvvetleri daha hassas ölçerdi.",
-    "Model kütle ölçmeye başlardı."
-   ],
-   "cevap": "B",
-   "cozum": "Sert yay az uzar; küçük kuvvetlerde fark görülmez, büyük kuvvetler ölçülür.",
-   "celdiriciler": {
-    "A": "Sert yay da biraz uzar.",
-    "C": "Sert yay az uzar, hassaslık azalır.",
-    "D": "Model kuvvet ölçer."
-   }
+    "A": "Doğru değer bulmayı tek kanıt sayar; tekrar edilebilirliği ve sıfıra dönmeyi göz ardı eder.",
+    "B": "Göstergenin sıfıra dönmesinin lastiğin bozulmadığını gösterdiğini atlar.",
+    "C": "Bilinen bir yükün doğru okunmasının da kanıt olduğunu atlar."
+   },
+   "kurgu": "KG18"
   },
   {
    "no": 39,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "kavram",
-   "zorluk": "kolay",
+   "tip": "süreç sıralama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Öğretmen, “Dinamometre modelinde bardak boşken göstergenin bulunduğu yere ne yazılmalıdır?” diye sordu.\n\n**Bu sorunun cevabı aşağıdakilerden hangisidir?**",
+   "kok": "Aylin, modeline bir oyuncak astığında olanları slayta yazıyor. Slayttaki dört olay karışık sıradadır: (1) Gösterge aşağı iner. (2) Oyuncak lastiği aşağı çeker. (3) Şeritten değer okunur. (4) Lastik uzar.\n\n**Olayların neden-sonuç sırası hangisidir?**",
    "secenekler": [
-    "0",
-    "1",
-    "10",
-    "Hiçbir şey"
+    "2 – 1 – 4 – 3",
+    "2 – 4 – 1 – 3",
+    "4 – 2 – 1 – 3",
+    "4 – 1 – 2 – 3"
    ],
-   "cevap": "A",
-   "cozum": "Yük yokken gösterge sıfırı göstermelidir.",
+   "cevap": "B",
+   "cozum": "Oyuncak lastiğe kuvvet uygular (2), bu kuvvetle lastik uzar (4). Lastiğin ucuna bağlı gösterge aşağı iner (1). Gösterge durunca hizasındaki değer okunur (3).",
    "celdiriciler": {
-    "B": "Yük yokken kuvvet ölçülmez.",
-    "C": "Sınır değeri değildir.",
-    "D": "Sıfır noktası işaretlenmelidir."
-   }
+    "A": "Gösterge kendiliğinden inmez; önce bağlı olduğu lastiğin uzaması gerekir.",
+    "C": "Lastik, bir kuvvet çekmeden uzamaz; çekme ilk sırada olmalıdır.",
+    "D": "Hem uzama çekmeden önceye konmuş hem de çekme göstergeden sonra yazılmıştır."
+   },
+   "kurgu": "KG17"
   },
   {
    "no": 40,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "karşılaştırma",
-   "zorluk": "orta",
+   "tip": "varsayım",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Gerçek bir dinamometre ile kartondan yapılan lastikli model karşılaştırılıyor.\n\n**İkisinin ortak özelliği aşağıdakilerden hangisidir?**",
+   "kok": "Bir öğrencinin dolabında geçen yıldan kalma bir dinamometre modeli bulunuyor. Modelin lastiği sağlam, göstergesi yerinde, çizgileri eşit aralıklıdır; ama çizgilere sayı yazılmamıştır.\n\n**Modeli kullanarak kuvvetleri N cinsinden söyleyebilmek için hangi bilgi gereklidir?**",
    "secenekler": [
-    "İkisi de kütleyi kg cinsinden ölçer.",
-    "İkisinin de ölçüm sınırı yoktur.",
-    "İkisi de esnek bir parçanın uzamasıyla kuvvet ölçer.",
-    "İkisi de aynı hassaslıktadır."
+    "İki çizgi arasının kaç santimetre olduğu",
+    "Modelin hangi gün ve kaç dakikada yapıldığı",
+    "Lastiğin modelde hangi renkte seçildiği",
+    "Bir çizgi aralığının kaç N'a karşılık geldiği"
    ],
-   "cevap": "C",
-   "cozum": "İkisi de esnek parçanın uzamasıyla çalışır.",
+   "cevap": "D",
+   "cozum": "Çizgiler eşit aralıklı olsa da her aralığın kaç N olduğu bilinmeden kuvvet okunamaz. Bu bilgi, değeri bilinen bir yük asılıp göstergenin kaç aralık indiğine bakılarak bulunur. Aralığın santimetre değeri yalnız uzamayı söyler.",
    "celdiriciler": {
-    "A": "Dinamometre kuvvet ölçer.",
-    "B": "Her ölçüm aracının sınırı vardır.",
-    "D": "Hassaslıkları farklı olabilir."
-   }
+    "A": "Santimetre uzunluk birimidir; uzamayı verir, kuvvetin değerini vermez.",
+    "B": "Yapım süresi çizgilerin değerini göstermez.",
+    "C": "Lastiğin rengi ölçülen kuvveti belirlemez."
+   },
+   "kurgu": "KG9"
   },
   {
    "no": 41,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçüm okuma",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "öncüllü değerlendirme",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görseldeki lastikli modele küçük bir cisim asılmıştır.\n\n**Gösterge hangi iki çizgi arasındadır?**",
+   "kok": "Laboratuvardaki yaylı dinamometre ile öğrencilerin lastikli karton modeli yan yana duruyor. Gülce iki aracı karşılaştırıp şunları yazıyor:\n\nI. İkisi de esnek bir parçanın uzamasıyla ölçüm yapar.\nII. Karton modelin parçaları kullanıldıkça daha çabuk yıpranabilir.\nIII. Karton model kuvveti değil, asılan cismin boyunu ölçer.\n\n**Gülce'nin yazdıklarından hangileri doğrudur?**",
    "secenekler": [
-    "0 ile 1 arasında",
-    "1 ile 2 arasında",
-    "3 ile 4 arasında",
-    "Ölçeğin dışında"
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "cozum": "Gösterge 0 ile 1 çizgileri arasındadır.",
+   "cevap": "B",
+   "cozum": "I doğrudur: birinde yay, ötekinde lastik kuvvetle uzar. II doğrudur: karton yırtılabilir, lastik gevşeyebilir. III yanlıştır: ölçeği bilinen yüklerle hazırlanan model, cismin uyguladığı kuvveti N olarak gösterir; cismin boyuyla ilgisi yoktur.",
    "celdiriciler": {
-    "B": "Gösterge 1'e ulaşmamıştır.",
-    "C": "Gösterge çok yukarıdadır.",
-    "D": "Gösterge ölçek içindedir."
+    "A": "Karton ve lastiğin metal gövde ile çelik yaydan dayanıksız olduğunu atlar.",
+    "C": "Ölçeği bilinen yüklerle hazırlanan model kuvveti ölçer; III yanlıştır.",
+    "D": "Ortak çalışma biçimini atlar, cismin boyunun ölçüldüğünü sanır."
    },
-   "gorsel": "gorseller/G30.png"
+   "kurgu": "KG12"
   },
   {
    "no": 42,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçek",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "kanıt seçme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde yaylı bir model verilmiştir. Ölçekte 0'dan 4'e kadar sayılar eşit aralıklarla yazılmıştır.\n\n**Bu ölçeğin eşit aralıklı yapılabilmesi için yayın hangi özelliğe sahip olması gerekir?**",
+   "kok": "Nil, \"Modelim aynı kuvvet için her zaman aynı değeri gösterir.\" diyor. Sınıf bu iddiayı desteklemek için gereken kanıtı tartışıyor.\n\n**Nil'in iddiasını en iyi hangi deneme destekler?**",
    "secenekler": [
-    "Eşit kuvvet artışlarında eşit uzaması",
-    "Hiç uzamaması",
-    "Kuvvet arttıkça kısalması",
-    "Renkli olması"
+    "On farklı kitabı birer kez asıp okunan değerleri yazmak",
+    "Aynı kitabı bir kez asıp değeri bir dinamometreyle karşılaştırmak",
+    "Aynı kitabı on kez asıp her seferinde okunan değeri yazmak",
+    "Kitap asmadan göstergenin 0'da durduğunu göstermek"
    ],
-   "cevap": "A",
-   "cozum": "Eşit kuvvetlerde eşit uzama, eşit aralıklı ölçeği mümkün kılar.",
+   "cevap": "C",
+   "cozum": "İddia, aynı kuvvette aynı değerin yeniden elde edilmesiyle ilgilidir. Bunu görmek için yük aynı kalmalı ve ölçüm çok kez yapılmalıdır. Tek ölçüm ya da farklı kitaplarla yapılan ölçümler sonucun tekrarlandığını göstermez.",
    "celdiriciler": {
-    "B": "Uzama olmadan ölçüm olmaz.",
-    "C": "Yay kuvvetle uzar.",
-    "D": "Renk ölçümü etkilemez."
+    "A": "Her kitabın uyguladığı kuvvet farklı olabilir; değerlerin değişmesi modeli sınamaz.",
+    "B": "Bir ölçüm değerin doğruluğunu sınar ama hep aynı sonucun çıkıp çıkmadığını göstermez.",
+    "D": "Sıfır ayarı gereklidir; yük varken sonucun tekrar edip etmediğini göstermez."
    },
-   "gorsel": "gorseller/G02.png"
+   "kurgu": "KG18"
   },
   {
    "no": 43,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "tahmin",
-   "zorluk": "orta",
+   "tip": "görüş değerlendirme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrencinin modelinde 2 N kuvvet lastiği 4 cm uzatıyor.\n\n**Lastik eşit uzuyorsa 3 N kuvvet lastiği kaç cm uzatır?**",
+   "kok": "Üç arkadaş, boş bardağın modeldeki etkisini tartışıyor.\nArda: \"Boş bardak da lastiği biraz uzatır; 0'ı bardak takılıyken yazmalıyız.\"\nBeril: \"Bardak boşken kuvvet uygulamaz; 0'ı bardak takılmadan da yazabiliriz.\"\nCemre: \"0'ı bardak takılmadan yazarsak her ölçüm gerçeğinden büyük çıkar.\"\n\n**Hangi öğrencilerin düşüncesi doğrudur?**",
    "secenekler": [
-    "4",
-    "3",
-    "8",
-    "6"
+    "Yalnız Arda",
+    "Yalnız Beril",
+    "Arda ve Cemre",
+    "Beril ve Cemre"
    ],
-   "cevap": "D",
-   "cozum": "1 N için 2 cm; 3 N için 6 cm.",
+   "cevap": "C",
+   "cozum": "Boş bardak da lastiği aşağı çeker ve biraz uzatır; Arda haklıdır. Sıfır bardaksız yazılırsa bardak takılınca gösterge sıfırın altına iner. Her ölçüme bardağın etkisi de eklenir ve değerler büyük çıkar; Cemre de haklıdır.",
    "celdiriciler": {
-    "A": "2 N'nin değeri.",
-    "B": "Kuvvet uzama sanılmış.",
-    "C": "4 N'nin değeri."
-   }
+    "A": "Cemre'nin söylediğinin Arda'nın düşüncesinin sonucu olduğunu fark etmez.",
+    "B": "Bardağın hafif de olsa lastiği aşağı çektiğini göz ardı eder.",
+    "D": "Beril ile Cemre birbirine karşıt şeyler söyler; ikisi birden doğru olamaz."
+   },
+   "kurgu": "KG18"
   },
   {
    "no": 44,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "malzeme seçimi",
-   "zorluk": "kolay",
+   "tip": "varsayım",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci dinamometre modelinde ölçeği çizmek için bir malzeme seçecek.\n\n**En uygun malzeme aşağıdakilerden hangisidir?**",
+   "kok": "Sude, doğru çalışan modelindeki küçük bardağı çıkarıp yerine daha ağır bir bardak takıyor. Yay, her 1 N'da eşit uzamaya devam ediyor.\n\n**Bu değişiklikten sonra Sude modelinde neyi yeniden ayarlamalıdır?**",
    "secenekler": [
-    "Su",
-    "Düz karton şerit",
-    "Pamuk",
-    "Kum"
+    "Yalnızca çizgiler arasındaki uzaklığı",
+    "Hem 0'ın yerini hem çizgiler arasındaki uzaklığı",
+    "Yalnızca yayın bağlandığı kancanın kalınlığını",
+    "Yalnızca 0'ın göstergeyle aynı hizaya gelmesini"
    ],
-   "cevap": "B",
-   "cozum": "Düz karton üzerine çizgiler kolayca çizilir.",
+   "cevap": "D",
+   "cozum": "Ağır bardak yayı biraz daha uzatır; gösterge boşken artık 0'ın altındadır. Yay aynı kaldığı için 1 N'un yaptığı uzama değişmez. Bu yüzden şeridi kaydırıp 0'ı göstergenin hizasına getirmek yeterlidir.",
    "celdiriciler": {
-    "A": "Su üzerine çizilmez.",
-    "C": "Pamuk düz değildir.",
-    "D": "Kuma çizgi çizilemez."
-   }
+    "A": "Yay değişmemiştir; her 1 N'daki uzama aynı olduğu için aralıklar da aynı kalır.",
+    "B": "0'ın yeri değişir ama yay aynı olduğu için çizgi aralıkları değişmez.",
+    "C": "Kancanın kalınlığı ölçümü değiştirmez; değişen göstergenin yüksüz yeridir."
+   },
+   "kurgu": "KG2"
   },
   {
    "no": 45,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "iyileştirme",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "görüş değerlendirme",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir öğrencinin modeli 1 N aralıklarla numaralandırılmış. Öğretmen, 0,5 N'lik farkları da ölçebilmesini istiyor.\n\n**Öğrenci modelini nasıl iyileştirmelidir?**",
+   "kok": "Modeller sergilenirken bir öğrenci Duru'ya şu notu bırakıyor: \"Modelin düzgün ölçüyor ama çizgilerin çok ince, uzaktan göremedim.\" Duru bu notu modelini geliştirmek için kullanacak.\n\n**Duru'nun nota uygun davranışı hangisidir?**",
    "secenekler": [
-    "Bütün çizgileri silip yalnızca 0'ı bırakmalıdır.",
-    "Daha sert bir yay takıp ölçeği değiştirmemelidir.",
-    "Her iki çizginin tam ortasına yeni bir çizgi ekleyip ölçeği 0,5 N aralıklı yapmalıdır.",
-    "Ölçeği 2 N aralıklı yapmalıdır."
+    "Çizgileri kalınlaştırıp ölçümün değişmediğini bir yükle denetlemek",
+    "Lastiği daha kalın bir lastikle değiştirip çizgileri aynı bırakmak",
+    "Model düzgün ölçtüğü için nottaki öneriyi dikkate almamak",
+    "Çizgilerin yarısını silip kalan çizgilere yeni sayılar yazmak"
    ],
-   "cevap": "C",
-   "cozum": "Ara çizgiler bölme değerini 0,5 N yapar; eşit uzayan yayda orta nokta 0,5 N'dir.",
+   "cevap": "A",
+   "cozum": "Notta iki bilgi vardır: ölçüm doğrudur, çizgiler zor görülür. Bu yüzden yalnız çizgiler belirginleştirilmelidir. Değişiklikten sonra bilinen bir yükle denemek, ölçeğin yerinden kaymadığını gösterir.",
    "celdiriciler": {
-    "A": "Ölçek gerekir.",
-    "B": "Sert yay hassaslığı azaltır.",
-    "D": "Aralık büyür, hassaslık azalır."
-   }
+    "B": "Not lastikle ilgili değildir; lastik değişirse eski çizgiler de yanlış olur.",
+    "C": "Model doğru ölçse de okunması zordur; not geliştirilecek bir yön gösterir.",
+    "D": "Çizgileri silmek modeli daha az duyarlı yapar ve okunurluk sorununu çözmez."
+   },
+   "kurgu": "KG15"
   },
   {
    "no": 46,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "deney tasarımı",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir dinamometre modelinde şu parçalar bulunuyor:\n\nI. Esnek parça\nII. Ölçek\nIII. Pil\n\n**Bunlardan hangileri modelin kuvvet ölçebilmesi için gereklidir?**",
+   "kok": "Kaan, \"Lastiğin boyu uzadıkça aynı yükte uzaması da artar mı?\" sorusunu araştıracak. Elinde farklı boy ve kalınlıkta lastikler ile farklı yükler vardır.\n\n**Kaan'ın planı hangisi olmalıdır?**",
    "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "I ve III",
-    "II ve III"
+    "Aynı boyda, farklı kalınlıkta lastiklere eşit yükler asmak",
+    "Aynı boyda ve kalınlıkta lastiklere farklı yükler asmak",
+    "Farklı boyda ve kalınlıkta lastiklere eşit yükler asmak",
+    "Aynı kalınlıkta, farklı boyda lastiklere eşit yükler asmak"
    ],
-   "cevap": "B",
-   "cozum": "Esnek parça ve ölçek gerekir; pil gerekmez.",
+   "cevap": "D",
+   "cozum": "Araştırılan özellik lastiğin boyudur; yalnız o değiştirilmelidir. Kalınlık ve asılan yük aynı kalırsa uzamadaki farkın boydan geldiği söylenebilir. Birden çok özelliğin değiştiği planda neden belirlenemez.",
    "celdiriciler": {
-    "A": "Ölçek de gereklidir.",
-    "C": "Pil gerekmez.",
-    "D": "Esnek parça da gereklidir."
-   }
+    "A": "Bu planda değişen kalınlıktır; lastik boyunun etkisi görülmez.",
+    "B": "Bu planda değişen yüktür; araştırılan lastik boyu hep aynı kalır.",
+    "C": "Boy ile kalınlık birlikte değişir; uzama farkının hangisinden geldiği anlaşılmaz."
+   },
+   "kurgu": "KG11"
   },
   {
    "no": 47,
    "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "hata bulma",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Emir, modelinin çizgilerini cetvele bakarak 1 cm arayla çizmiş ve 1, 2, 3 yazmıştır. Lastiğe bilinen hiçbir yük asmamıştır. Sonra taş için \"3 N\" sonucunu yazmıştır.\n\n**Emir'in sonucu için hangisi söylenebilir?**",
+   "secenekler": [
+    "Kuvvet 3 N'dur; çünkü 1 cm uzama hep 1 N demektir.",
+    "Lastik 3 cm uzamıştır ama kuvvetin 3 N olduğu bilinemez.",
+    "Lastik 3 cm uzadığı için taşın uzunluğu 3 cm'dir.",
+    "Çizgiler eşit aralıklı olduğu için sonuç kesin doğrudur."
+   ],
+   "cevap": "B",
+   "cozum": "Emir'in sayıları santimetreyi gösterir; 1 cm'lik uzamanın kaç N olduğu denenmemiştir. Bu yüzden yalnız uzamanın 3 cm olduğu söylenebilir. Değeri bilinen yükler asılıp göstergenin yeri işaretlenirse model N ölçer.",
+   "celdiriciler": {
+    "A": "1 N'un lastiği ne kadar uzattığı lastiğe göre değişir; hep 1 cm değildir.",
+    "C": "Ölçülen lastiğin uzamasıdır; taşın uzunluğuyla ilgisi yoktur.",
+    "D": "Eşit aralık yeterli değildir; çizgilerin kaç N olduğu bilinen yüklerle bulunmalıdır."
+   },
+   "kurgu": "KG4"
+  },
+  {
+   "no": 48,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "varsayım",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci modelini test etmek için şunları düşünüyor:\n\nI. Modeli yalnızca bir kez kullanıp sonucu kesin kabul etmek\nII. Değeri bilinen bir cismi asıp okunan değeri karşılaştırmak\nIII. Aynı cismi birkaç kez ölçüp sonuçların aynı olup olmadığına bakmak\n\n**Bunlardan hangileri modelin doğruluğunu test etmek için uygundur?**",
+   "kok": "Ela'nın modelinde yay her 1 N'da 3 cm uzamaktadır. Ela, 0 çizgisinden başlayarak ölçeği 20 cm uzunluğundaki şeride çizecek ve yalnız tam sayılı değerleri gösterecektir.\n\n**Bu şeritte gösterilebilecek en büyük kuvvet kaç N'dur?**",
    "secenekler": [
-    "Yalnız I",
+    "6",
+    "7",
+    "17",
+    "20"
+   ],
+   "cevap": "A",
+   "cozum": "Her 1 N için 3 cm gerekir: 6 N için 18 cm, 7 N için 21 cm. Şerit 20 cm olduğu için 7 N çizgisi sığmaz. Gösterilebilecek en büyük tam sayılı değer 6 N'dur.",
+   "celdiriciler": {
+    "B": "20 : 3 işleminde artan 2 cm'yi de 1 N sayar; 7 N için 21 cm gerekir.",
+    "C": "20'den 3 çıkarır; her newtonun 3 cm yer kapladığını hesaba katmaz.",
+    "D": "1 N'un 1 cm uzama yaptığını sanır; şeridin boyunu kuvvet sayar."
+   },
+   "kurgu": "KG13"
+  },
+  {
+   "no": 49,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "olumsuz kök",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Öykü, lastiği gevşediği için yanlış ölçen modelini yenileyecek. Bir kâğıda yapabileceği işleri yazıyor.\n\n**Öykü'nün yazdıklarından hangisi ölçümlerin düzelmesini <u>sağlamaz</u>?**",
+   "secenekler": [
+    "Mukavvayı daha canlı bir renge boyamak",
+    "Gevşeyen lastiğin yerine yeni bir lastik takmak",
+    "Yeni lastikten sonra çizgileri yüklerle yeniden bulmak",
+    "Yük yokken göstergenin 0'da durduğunu denetlemek"
+   ],
+   "cevap": "A",
+   "cozum": "Sorun lastiğin gevşemesidir; lastiği değiştirmek, ölçeği yeniden hazırlamak ve sıfırı denetlemek ölçümü düzeltir. Mukavvanın rengi yalnız görünüşü değiştirir, lastiğin uzamasını etkilemez.",
+   "celdiriciler": {
+    "B": "Yeni lastik yük alınınca eski boyuna döner; bu adım sorunu giderir.",
+    "C": "Yeni lastik farklı uzayabilir; ölçeği yeniden hazırlamak ölçümü düzeltir.",
+    "D": "Sıfır denetimi, ölçümlerin baştan kaymasını önler."
+   },
+   "kurgu": "KG2"
+  },
+  {
+   "no": 50,
+   "kazanim": "FB.5.2.2",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "öncüllü değerlendirme",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Toprak, modelinin ipini, bardağını ve lastiğini kontrol ettikten sonra bir oyuncağı ölçecek. Ölçüm sırasında yapacaklarını not ediyor:\n\nI. Oyuncağı bardağa koyar koymaz ilk gördüğüm değeri yazacağım.\nII. Göz hizamı göstergeyle aynı yüksekliğe getireceğim.\nIII. Bardağın duvara ya da masaya değmediğine bakacağım.\n\n**Toprak'ın notlarından hangileri doğru ölçüm yapmasını sağlar?**",
+   "secenekler": [
+    "Yalnız II",
     "I ve II",
     "I ve III",
     "II ve III"
    ],
    "cevap": "D",
-   "cozum": "Bilinen cisimle karşılaştırma ve tekrarlı ölçüm modeli test eder.",
+   "cozum": "I yanlıştır: bardak sallanırken gösterge inip çıkar, durması beklenmelidir. II doğrudur: göstergeye aynı hizadan bakılmazsa başka çizgi okunur. III doğrudur: bardak bir yere değerse yükün bir bölümünü o yüzey taşır.",
    "celdiriciler": {
-    "A": "I uygun değildir.",
-    "B": "I uygun değildir.",
-    "C": "I uygun değildir."
-   }
-  },
-  {
-   "no": 48,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "kavram",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Bir öğrenci modelini ayarlarken her biri 1 N olan bilyeleri kullanıyor.\n\n**Bu bilyelerin modeldeki işlevi aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Lastiği süslemek",
-    "Ölçek çizgilerinin değerini belirlemek için bilinen kuvvet sağlamak",
-    "Bardağın devrilmesini önlemek",
-    "Kartonu sabitlemek"
-   ],
-   "cevap": "B",
-   "cozum": "Bilinen kuvvetler ölçeğin numaralandırılmasını sağlar.",
-   "celdiriciler": {
-    "A": "Bilyeler ölçüm için kullanılır.",
-    "C": "Amaç ayarlamadır.",
-    "D": "Amaç ayarlamadır."
-   }
-  },
-  {
-   "no": 49,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "kavram",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Selin, dinamometre modelinin göstergesini yapmak için lastiğin ucuna küçük bir kâğıt ok yapıştırdı.\n\n**Bu okun görevi aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Ölçekte okunacak değeri göstermek",
-    "Lastiğin uzamasını engellemek",
-    "Bardağı taşımak",
-    "Modeli ağırlaştırmak"
-   ],
-   "cevap": "A",
-   "cozum": "Ok, ölçek üzerindeki değeri gösterir.",
-   "celdiriciler": {
-    "B": "Ok uzamayı engellemez.",
-    "C": "Bardak ayrı parçadır.",
-    "D": "Amaç ağırlık değildir."
-   }
-  },
-  {
-   "no": 50,
-   "kazanim": "FB.5.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "uzun şıklı yorum",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "İki öğrenci aynı malzemeyle model yaptı. Ali ölçeğini 1 N'lik bilyelerle ayarladı. Banu ise ölçeğini cetveldeki santimetre değerlerine göre numaralandırdı.\n\n**İki model ile ilgili en doğru değerlendirme hangisidir?**",
-   "secenekler": [
-    "Ali'nin modeli N cinsinden ölçer; Banu'nun modeli yalnızca uzamayı cm olarak gösterir, bilinen kuvvetlerle ayarlanmadıkça kuvvet ölçemez.",
-    "İki model de aynı sonucu verir, çünkü aynı malzemeyle yapılmıştır.",
-    "Banu'nun modeli daha doğrudur, çünkü cetvel kullanmıştır.",
-    "Ali'nin modeli kütle, Banu'nunki kuvvet ölçer."
-   ],
-   "cevap": "A",
-   "cozum": "Kuvveti N cinsinden ölçmek için ölçek bilinen kuvvetlerle ayarlanmalıdır.",
-   "celdiriciler": {
-    "B": "Ölçekler farklı birimdedir.",
-    "C": "cm kuvvet birimi değildir.",
-    "D": "İkisi de uzamaya dayanır; Ali'ninki kuvvet ölçer."
-   }
+    "A": "Bardak bir yere değerse lastiğin yeterince uzamayacağını atlar.",
+    "B": "Gösterge sallanırken okunan ilk değer gerçek değer olmayabilir.",
+    "C": "İlk değeri yazmayı doğru sayar, göz hizasının önemini atlar."
+   },
+   "kurgu": "KG17"
   }
  ]
 }

@@ -17,16 +17,16 @@
    "kok": "Kızılay'ın bağış noktasında, ilk kez kan bağışı yapacak olanlar için sürecin basamakları bir akış şemasıyla anlatılıyor; bir basamağın adı K harfiyle gizlenmiştir.\n\n**K ile gösterilen basamakta aşağıdakilerden hangisi yapılır?**",
    "secenekler": [
     "Bağışlanan kan bileşenlerine ayrılır.",
-    "Bağışçının nabzı, tansiyonu ve kanındaki demir düzeyi ölçülür.",
     "Bağışçıya ikram verilerek dinlenmesi sağlanır.",
-    "Kan, hastanedeki hastaya nakledilir."
+    "Kan, hastanedeki hastaya nakledilir.",
+    "Bağışçının nabzı, tansiyonu ve kanındaki demir düzeyi ölçülür."
    ],
-   "cevap": "B",
+   "cevap": "D",
    "cozum": "Şemada K, kayıt ile kan alma arasındadır; bu basamak ön muayenedir. Ön muayenede bağışçının nabzı, tansiyonu, ateşi ve kanındaki demir (hemoglobin) düzeyi kontrol edilerek bağış yapmasının kendi sağlığı için uygun olup olmadığına bakılır. Dinlenme ve ikram kan alındıktan sonra, bileşenlere ayırma ise kan merkezinde yapılır.",
    "celdiriciler": {
     "A": "Bileşenlere ayırma, kan bağış noktasında değil, kan alındıktan sonra kan merkezinde yapılır.",
-    "C": "İkram ve dinlenme, kan alındıktan sonraki son basamaktır.",
-    "D": "Nakil, hastanede ve süreç tamamlandıktan çok sonra gerçekleşir."
+    "B": "İkram ve dinlenme, kan alındıktan sonraki son basamaktır.",
+    "C": "Nakil, hastanede ve süreç tamamlandıktan çok sonra gerçekleşir."
    },
    "gorsel": "gorseller/P01.png"
   },
@@ -34,25 +34,27 @@
    "no": 2,
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
-   "kalip": "grafikli",
-   "tip": "veri yorumlama",
+   "kalip": "görselli",
+   "tip": "oranla karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir kan merkezi, elindeki kan stokunun kaç gün yeteceğini aylara göre izleyip bir grafik hazırladı.\n\n**Grafiğe dayanan aşağıdaki yorumlardan hangisi en uygundur?**",
+   "kok": "Bir ilin kan merkezi, dayanışma ödülünü bağış yapabilecek yaştaki nüfusuna oranla en çok bağış toplayan ilçeye verecek.\n\n**Ödülü hangi ilçe almalıdır?**",
    "secenekler": [
-    "Stok yaz aylarında azaldığı için bu dönemde bağış kampanyaları daha da önem kazanır.",
-    "Stok bütün yıl boyunca aynı düzeyde kalmıştır.",
-    "En düşük stok ocak ayında görülmüştür.",
-    "Kış aylarında hastaların hiç kana ihtiyacı olmaz."
+    "K",
+    "L",
+    "N",
+    "M"
    ],
-   "cevap": "A",
-   "cozum": "Grafikte stokun yeteceği gün sayısı ocak-şubatta 6 iken haziranda 3'e, temmuz ve ağustosta 2'ye düşmüş; eylülden sonra yeniden artmıştır. Yaz aylarında tatil gibi nedenlerle bağış azalırken hastaların ihtiyacı sürer. Bu nedenle bu dönemde bağış kampanyaları daha da önemlidir; 'kışın kana ihtiyaç olmaz' çeldiricisi stok ile ihtiyacı karıştırır.",
+   "cevap": "D",
+   "cozum": "Karşılaştırma nüfusa oranla yapılır. Her 100 kişiye düşen bağış K'de 4, L'de 3, M'de 5, N'de 2,5'tir. En çok bağış L'de toplanmıştır ama nüfusu da çok büyüktür. Oranı en yüksek ilçe M olduğu için ödülü M almalıdır.",
    "celdiriciler": {
-    "B": "Stok 6 günden 2 güne kadar düşmüş, sonra yeniden artmıştır; sabit değildir.",
-    "C": "Ocak ayında stok 6 gündür; en düşük değer (2 gün) temmuz ve ağustostadır.",
-    "D": "Kış aylarında stokun yüksek olması ihtiyacın olmadığını değil, bağışın yeterli olduğunu gösterir."
+    "A": "Her 100 kişiye 4 bağış düşer (4 000 : 100 000); M'de bu sayı 5'tir.",
+    "B": "Yalnız bağış sayısına bakar; 12 000 en büyük sayıdır ama her 100 kişiye 3 bağış düşer.",
+    "C": "Bağış sayısı M'nin iki katıdır; ancak nüfusu dört katı olduğundan her 100 kişiye 2,5 bağış düşer."
    },
-   "gorsel": "gorseller/P02.png"
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P70.png",
+   "gorsel_islev": "Öğrenci ilçelerin nüfusunu ve bağış sayısını yalnız görselden alır."
   },
   {
    "no": 3,
@@ -76,6 +78,7 @@
     "C": "Vücut kaybedilen kanı zamanla yeniler; üç katını üretmez.",
     "D": "Bağışlar arasında en az birkaç ay beklenmelidir; aynı gün birden fazla bağış yapılmaz."
    },
+   "kurgu": "KG12",
    "gorsel": "gorseller/P03.png"
   },
   {
@@ -89,15 +92,15 @@
    "kok": "Bir hastanede kanser tedavisi gören hastalara sık sık kan pulcuğu verilmesi gerekiyor. Hastanenin kan merkezi, bileşenlerin saklama koşullarını bir tabloda gösteriyor.\n\n**Tabloya göre kan pulcuğu ihtiyacının karşılanması için bağışların neden sürekli yapılması gerekir?**",
    "secenekler": [
     "Kan pulcukları dondurulduğu için çözülmeleri uzun sürer.",
-    "Kan pulcukları en çok 5 gün saklanabildiği için stok çok kısa sürede yenilenmelidir.",
     "Kan pulcukları buzdolabında 42 gün saklanabildiği için stokta fazlası birikir.",
+    "Kan pulcukları en çok 5 gün saklanabildiği için stok çok kısa sürede yenilenmelidir.",
     "Kan pulcukları yalnız ameliyatlarda kullanıldığı için ihtiyaç bellidir."
    ],
-   "cevap": "B",
+   "cevap": "C",
    "cozum": "Tabloda kan pulcuklarının oda sıcaklığında, sürekli çalkalanarak en çok 5 gün saklanabildiği görülmektedir; bu süre alyuvarlarınkinden (42 gün) ve plazmanınkinden çok kısadır. Bu nedenle kan pulcuğu stoku birkaç günde bir yenilenmeli, yani bağışlar yıl boyunca düzenli yapılmalıdır. Alyuvarın süresini kan pulcuğuna atfeden seçenek, tablodaki satırları karıştıran öğrenciyi yakalar.",
    "celdiriciler": {
     "A": "Tabloya göre plazma dondurulur; kan pulcukları oda sıcaklığında çalkalanarak saklanır.",
-    "C": "42 gün alyuvarlara ait süredir; kan pulcukları en çok 5 gün saklanabilir.",
+    "B": "42 gün alyuvarlara ait süredir; kan pulcukları en çok 5 gün saklanabilir.",
     "D": "Kök, kan pulcuklarının kanser tedavisinde de kullanıldığını belirtmektedir; ayrıca bu durum saklama süresini değiştirmez."
    },
    "gorsel": "gorseller/P04.png"
@@ -112,10 +115,10 @@
    "baglam": true,
    "kok": "Sınıf tartışmasında öğretmen, 'Kan bağışı neden toplumsal dayanışmanın bir parçasıdır?' sorusunu yöneltti.\n\n**Öğrencilerin verdiği cevaplardan hangisi mantıklı bir temele dayanır?**",
    "secenekler": [
-    "Kan bağışı yapanlar bir daha hiç hastalanmaz.",
-    "Kan bağışı yalnız tanıdıklarımız için yapılırsa anlamlıdır.",
-    "Ünlü kişiler kan bağışı yaptığı için bağış önemlidir.",
-    "Kan yapay olarak üretilemediği için hastaların ihtiyacı yalnız gönüllülerin bağışlarıyla karşılanabilir."
+    "Kan bağışı yapanlar bağıştan sonra bir daha hiç hastalanmaz.",
+    "Kan bağışı yalnız tanıdıklarımız için yapılırsa anlamlı olur.",
+    "Ünlü kişiler de bağış yaptığı için kan bağışı önemlidir.",
+    "Kan yapay olarak üretilemediği için hastalar bağışa ihtiyaç duyar."
    ],
    "cevap": "D",
    "cozum": "Mantıklı bir temellendirme doğru bilgilere ve neden-sonuç ilişkisine dayanır. Kan laboratuvarda üretilemez; kaza, ameliyat ve bazı tedavilerde gereken kan yalnız insanların gönüllü bağışlarıyla sağlanır. Bu da toplumdaki bireylerin birbirine destek olmasını, yani dayanışmayı gösterir. 'Ünlüler yaptığı için' gerekçesi popülerliğe dayanan bir mantık hatasıdır.",
@@ -135,17 +138,17 @@
    "baglam": true,
    "kok": "Bir veli toplantısında Murat Bey şunları söylüyor: 'Kan bağışı herkesin yapması gereken çok önemli bir görev. Ama ben kanımı tanımadığım insanlara vermem; yalnız ailemden biri hastalanırsa bağış yaparım.'\n\n**Murat Bey'in sözlerindeki mantıksal çelişki hangisidir?**",
    "secenekler": [
-    "Kan bağışının önemli olduğunu söylemesi",
-    "Ailesine yardım etmek istemesi",
-    "Bağışın herkes için önemli bir görev olduğunu söylerken kendi bağışını yalnız ailesiyle sınırlaması",
-    "Kan bağışını bir görev olarak görmesi"
+    "Bağışın önemli olduğunu söylerken onu bir görev olarak görmesi",
+    "Bağışı herkesin görevi sayarken kendi bağışını ailesiyle sınırlaması",
+    "Ailesine yardım etmek isterken hastalanan yakınlarını düşünmesi",
+    "Bağışa karşı olduğunu söylerken toplantıda bağıştan söz etmesi"
    ],
-   "cevap": "C",
+   "cevap": "B",
    "cozum": "Murat Bey, kan bağışının herkesin yapması gereken önemli bir görev olduğunu, yani toplumun bütün bireylerine yönelik bir dayanışma olduğunu savunmaktadır. Ardından kendi bağışını yalnız ailesiyle sınırlamaktadır. Bir ilkenin herkes için geçerli olduğunu söyleyip kendi davranışında bu ilkeyi daraltmak mantıksal bir çelişkidir; ayrıca bağışlanan kan, kime ulaşacağı önceden bilinmeden ihtiyacı olana verilir.",
    "celdiriciler": {
-    "A": "Bağışın önemli olduğunu söylemek tek başına çelişki değildir; çelişki bu düşünceyle davranışı arasındadır.",
-    "B": "Ailesine yardım etmek istemek doğaldır; çelişki, genel ilkesini kendi davranışına uygulamamasıdır.",
-    "D": "Bağışı görev saymak çelişki oluşturmaz; çelişki, görevi yalnız ailesi için kabul etmesidir."
+    "A": "Bağışı hem önemli hem görev saymak birbirini destekler; çelişki sözüyle davranışı arasındadır.",
+    "C": "Ailesine yardım etmek ile hasta yakınını düşünmek çelişmez; ikisi aynı isteğin parçasıdır.",
+    "D": "Murat Bey bağışa karşı olduğunu söylememiştir; tersine çok önemli bulduğunu belirtmiştir."
    }
   },
   {
@@ -184,15 +187,15 @@
    "secenekler": [
     "Yıldız",
     "Daire",
-    "Üçgen",
-    "Kare"
+    "Kare",
+    "Üçgen"
    ],
-   "cevap": "C",
+   "cevap": "D",
    "cozum": "Bağıştan sonra vücut kısa bir süre kaybedilen sıvıyı yerine koymaya çalışır; bu nedenle oturup dinlenmek, sıvı içmek ve hafif bir şeyler yemek önerilir. Üçgenle gösterilen kişi, kolunda bant varken yerden ağır bir koli kaldırmaktadır; bağış günü ağır yük kaldırmak baş dönmesine ve iğne yerinde kanamaya yol açabilir. Diğer kişilerin davranışları önerilere uygundur.",
    "celdiriciler": {
     "A": "Yıldızla gösterilen kişi oturup meyve suyu içmekte ve bisküvi yemektedir; bu önerilen bir davranıştır.",
     "B": "Daireyle gösterilen kişi su içerek sıvı kaybını karşılamaktadır.",
-    "D": "Karede hemşire bağışçının nabzını kontrol etmektedir; bu güvenli bir uygulamadır."
+    "C": "Karede hemşire bağışçının nabzını kontrol etmektedir; bu güvenli bir uygulamadır."
    },
    "gorsel": "gorseller/P06.png"
   },
@@ -230,19 +233,19 @@
    "baglam": true,
    "kok": "Yapılandırılmış grid etkinliğinde dokuz kutuya kan bağışıyla ilgili ifadeler yazıldı. Öğrencilerden bilimsel olarak doğru ifadelerin bulunduğu kutuları seçmeleri istendi.\n\n**Doğru ifadelerin bulunduğu kutuların tamamı hangi seçenekte verilmiştir?**",
    "secenekler": [
-    "1, 3, 5 ve 9",
-    "1, 3, 4, 5, 7 ve 9",
-    "1, 5, 7, 8 ve 9",
-    "1, 3, 5, 7 ve 9"
+    "1, 4, 5 ve 9",
+    "1, 4, 5, 8 ve 9",
+    "1, 3, 4, 5, 8 ve 9",
+    "1, 4, 7, 8 ve 9"
    ],
-   "cevap": "D",
-   "cozum": "Bağışta her seferinde yeni steril set kullanılır (1), vücut kanın sıvı kısmını kısa sürede yeniler (3), bağıştan önce sağlık kontrolü yapılır (5), bir ünite kan birden fazla hastaya yarayabilir (7) ve bağış gönüllülüğe dayanır (9). Bağışlanan kan yenilenir (2 yanlış), kan üretilemez (4 yanlış), ihtiyaç yalnız savaşta değil her zaman vardır (6 yanlış) ve bağışçı aç gelmemelidir (8 yanlış).",
+   "cevap": "B",
+   "cozum": "Bağışta her seferinde yeni steril set kullanılır (1), vücut kanın sıvı kısmını kısa sürede yeniler (4), bağıştan önce sağlık kontrolü yapılır (5), bir ünite kan birden fazla hastaya yarayabilir (8) ve bağış gönüllülüğe dayanır (9). Bağışlanan kan yenilenir (2 yanlış), kan üretilemez (3 yanlış), ihtiyaç yalnız savaşta değil her zaman vardır (6 yanlış) ve bağışçı aç gelmemelidir (7 yanlış).",
    "celdiriciler": {
-    "A": "7. kutu da doğrudur; bir ünite kan bileşenlerine ayrılıp birden fazla hastaya verilebilir.",
-    "B": "4. kutu yanlıştır; kan laboratuvarda yapay olarak üretilemez.",
-    "C": "3. kutu doğrudur, 8. kutu yanlıştır; bağışçı bağıştan önce yemek yemelidir."
+    "A": "8. kutu da doğrudur; bir ünite kan bileşenlerine ayrılıp birden fazla hastaya verilebilir.",
+    "C": "3. kutu yanlıştır; kan laboratuvarda yapay olarak üretilemez.",
+    "D": "5. kutu doğrudur, 7. kutu yanlıştır; bağışçı bağıştan önce yemek yemelidir."
    },
-   "gorsel": "gorseller/P08.png"
+   "gorsel": "gorseller/P71.png"
   },
   {
    "no": 11,
@@ -276,7 +279,7 @@
    "tip": "öncüllü çıkarım",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Sosyal bilgiler ve fen öğretmenleri, kan bağışı yapmak isteyenlerin nereye başvurabileceğini anlatan bir pano hazırladı:\nI. Türk Kızılay kan bağışı kabul eden resmî bir kuruluştur.\nII. Kan bağışı yalnız başkentteki tek bir merkezde yapılabilir.\nIII. Kan bağış merkezlerine ve mobil bağış araçlarına başvurulabilir.\n\n**Panodaki bilgilerden hangileri doğrudur?**",
+   "kok": "Komşusunun ameliyatı nedeniyle ilk kez kan bağışı yapmaya karar veren Derya Hanım'a yakınları üç yol öneriyor:\nI. Türk Kızılay'ın resmî sitesinden en yakın bağış noktasını bulup oraya gitmek\nII. Sosyal medyada 'Kanınızı satın alırız.' yazan bir hesaba adresini göndermek\nIII. Meydana gelen Kızılay bağış aracına kimliğiyle başvurmak\n\n**Derya Hanım hangi yollarla güvenli biçimde bağış yapabilir?**",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -284,12 +287,13 @@
     "II ve III"
    ],
    "cevap": "C",
-   "cozum": "Ülkemizde kan bağışı Türk Kızılay ve yetkili sağlık kuruluşlarının kan bağış merkezlerinde kabul edilir (I). Bağışçılar bu merkezlere ya da okul, meydan ve iş yerlerine gelen mobil bağış araçlarına başvurabilir (III). Bağış yalnız tek bir merkezle sınırlı olmadığı için II yanlıştır.",
+   "cozum": "Ülkemizde kan bağışı Türk Kızılay ile yetkili sağlık kuruluşlarında, gönüllü ve ücretsiz yapılır. Bağış noktası resmî siteden bulunabilir (I) ve mobil bağış araçlarına başvurulabilir (III). Kan satın almayı öneren bir hesap (II) hem gönüllülüğe aykırıdır hem de güvenli değildir.",
    "celdiriciler": {
-    "A": "III de doğrudur; bağış merkezleri ve mobil araçlar başvuru yerleridir.",
-    "B": "II yanlıştır; bağış birçok ildeki merkezlerde ve mobil araçlarda yapılabilir.",
-    "D": "I de doğrudur; II ise yanlıştır."
-   }
+    "A": "Bağış yalnız sabit merkezlerde yapılmaz; Kızılay'ın mobil araçları da resmî bağış noktasıdır.",
+    "B": "Kan alınıp satılmaz; para öneren kimliği belirsiz bir hesap resmî bir kuruluş değildir.",
+    "D": "Mobil araç uygundur ama satın alma öneren hesap güvenli değildir; I de uygun bir yoldur."
+   },
+   "kurgu": "KG8"
   },
   {
    "no": 13,
@@ -301,17 +305,17 @@
    "baglam": true,
    "kok": "Bir şehrin meydanındaki mobil bağış aracının çevresi, sıradan bir günde ve komşu ildeki depremin ertesi günü çizilmiştir. Kızılay yetkilisi ikinci gün 'Bugünkü ilginiz için teşekkür ederiz; lütfen bağışlarınızı yıl boyunca düzenli yapın.' çağrısında bulunuyor.\n\n**Yetkilinin, yoğun ilgiye rağmen düzenli bağış istemesinin en güçlü gerekçesi hangisidir?**",
    "secenekler": [
-    "Kan bileşenleri sınırlı süre saklanabilir; ihtiyaç ise yalnız afetlerde değil yıl boyunca süreklidir.",
-    "Afetten sonra toplanan kan hiçbir zaman kullanılmaz.",
-    "Düzenli bağış yapanlar, afetlerde bağış yapamaz.",
-    "Bir kişi bir günde birden fazla bağış yaparsa stoklar hemen dolar."
+    "Afetten sonra toplanan kan hastalara hiçbir zaman verilmez.",
+    "Kan sınırlı süre saklanabilir, ihtiyaç ise yıl boyunca sürer.",
+    "Düzenli bağış yapanlar afet günlerinde bağış yapamaz.",
+    "Kısa sürede toplanan kan yıl boyunca bütün hastalara yeter."
    ],
-   "cevap": "A",
+   "cevap": "B",
    "cozum": "Çizimde 1. durumda araçta yalnız iki kişi beklerken, depremden sonraki 2. durumda uzun bir kuyruk oluşmuştur. Afet sonrası bu ilgi dayanışmanın güzel bir örneğidir; ancak kan bileşenleri sınırlı süre saklanabildiğinden kısa sürede toplanan fazla kan aylarca beklemeye uygun değildir. Ameliyat, kaza ve tedavilerdeki ihtiyaç yıl boyunca sürdüğü için bağışların düzenli olması gerekir.",
    "celdiriciler": {
-    "B": "Afetten sonra toplanan kan ihtiyaç sahiplerine ulaştırılır; sorun, fazlasının uzun süre saklanamamasıdır.",
+    "A": "Afetten sonra toplanan kan ihtiyaç sahiplerine ulaştırılır; sorun, fazlasının uzun süre saklanamamasıdır.",
     "C": "Düzenli bağışçılar da koşulları uygunsa afet sonrasında bağış yapabilir.",
-    "D": "Bir kişi aynı gün birden fazla bağış yapamaz; ayrıca bu bir gerekçe değildir."
+    "D": "Kan bileşenlerinin saklama süresi sınırlıdır; bir günde toplanan kan yıl boyunca bekletilemez."
    },
    "gorsel": "gorseller/P10.png"
   },
@@ -323,21 +327,23 @@
    "tip": "D-Y değerlendirme",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Kan bağışı tartışmasının sonunda öğretmen bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin tamamını doğru değerlendiren öğrencinin ulaştığı çıkış hangisidir?**",
+   "kok": "Kızılay gönüllüsü Hülya, bağış otobüsünün camına asacağı ağacın ilk kutusunu boş bırakmış. Ağacı hatasız tamamlayan ziyaretçiler 8. çıkışa ulaşsın istiyor.\n\n**Hülya'nın ilk kutuya yazması gereken ifade hangisidir?**",
    "secenekler": [
-    "1",
-    "3",
-    "5",
-    "2"
+    "Alınan kan, laboratuvarda incelendikten sonra kullanılır.",
+    "15 yaşındaki sağlıklı bir genç kan bağışlayabilir.",
+    "Ameliyat olan hastalar bağış kanına ihtiyaç duyabilir.",
+    "Bağışlanan kan, bileşenlerine ayrılabilir."
    ],
-   "cevap": "D",
-   "cozum": "'Kan yapay olarak üretilemez.' ifadesi doğrudur; D okuyla 'Bağış yapan kişiye her seferinde yeni steril iğne kullanılır.' ifadesine geçilir. Bu da doğru olduğundan D okuyla 'Bir ünite kan yalnız tek bir hastaya verilebilir.' ifadesine ulaşılır. Kan bileşenlerine ayrılıp birden fazla hastaya verilebildiği için bu ifade yanlıştır; Y okuyla 2. çıkışa varılır.",
+   "cevap": "B",
+   "cozum": "8. çıkışa giden yol Y, Y, Y'dir. Kan bağışı zorunlu değildir ve bağıştan önce sağlık kontrolü yapılır; bu iki kutuda Y demek doğrudur. İlk kutuda da Y denmesi için yanlış bir ifade gerekir. Kan bağışı için en az 18 yaşında olmak gerektiğinden 15 yaşındaki gençle ilgili ifade yanlıştır.",
    "celdiriciler": {
-    "A": "Bir ünite kanın yalnız tek hastaya verilebildiğini sanan öğrenci bu ifadeye D der ve 1. çıkışa ulaşır.",
-    "B": "Steril iğne ifadesine Y diyen öğrenci alt dala geçer; 3. çıkış bu yanlış değerlendirmenin sonucudur.",
-    "C": "İlk ifadeye Y diyen öğrenci, yani kanın üretilebildiğini sanan öğrenci alt dala geçer."
+    "A": "Bağışlanan kan önce test edilir; ifade doğru olduğu için ziyaretçi D okuyla üst kola gider.",
+    "C": "Ameliyatlarda kan gerekebilir; bu doğru ifade ziyaretçiyi 1-4 numaralı çıkışlara yöneltir.",
+    "D": "Kan alyuvar, plazma gibi bileşenlere ayrılabilir; ifade doğru olduğu için 8. çıkışın yolu açılmaz."
    },
-   "gorsel": "gorseller/P11.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P11.png",
+   "gorsel_islev": "Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."
   },
   {
    "no": 15,
@@ -347,21 +353,23 @@
    "tip": "veri yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir il kan merkezi, bir yılda bağış yapan kişileri yaş gruplarına ve ilk kez ya da düzenli bağışçı olmalarına göre gruplandırdı.\n\n**Grafiğe göre aşağıdakilerden hangisi söylenebilir?**",
+   "kok": "Bir il kan merkezi, bir yılda bağış yapan kişileri yaş gruplarına ve ilk kez ya da düzenli bağışçı olmalarına göre gruplandırdı. Merkez, ilk bağışını yapmış ama bunu sürdürmemiş kişileri düzenli bağışçı yapmak için tek bir yaş grubuna mektup gönderecek.\n\n**Mektup hangi yaş grubuna gönderilirse amaca en uygun olur?**",
    "secenekler": [
-    "Düzenli bağışçı sayısı en fazla 18-24 yaş grubundadır.",
-    "18-24 yaş grubunda ilk kez bağış yapanlar çok, düzenli bağışçılar azdır.",
-    "Her yaş grubunda düzenli bağışçılar ilk kez bağış yapanlardan fazladır.",
-    "55-65 yaş grubunda hiç düzenli bağışçı yoktur."
+    "18-24",
+    "25-34",
+    "35-44",
+    "55-65"
    ],
-   "cevap": "B",
-   "cozum": "Grafikte 18-24 yaş grubunda ilk kez bağış yapanlar 40, düzenli bağışçılar 10 (yüz kişi) olarak verilmiştir; bu grupta ilk bağışı alışkanlığa dönüştürenler azdır. Düzenli bağışçılar 35-44 yaş grubunda en fazladır. Bu veri, gençlerin bağışı düzenli bir alışkanlık hâline getirmesinin desteklenmesi gerektiğini düşündürür.",
+   "cevap": "A",
+   "cozum": "Mektubun hedefi, ilk kez bağış yapıp düzenli bağışçı olmayan kişilerdir. 18-24 grubunda ilk kez bağış yapanlar 40, düzenli bağışçılar 10 (yüz kişi) ile aradaki fark en büyüktür. 25-34'te bu değerler 30 ve 25'tir; 35 yaşından sonra düzenli bağışçılar daha fazladır. Bu yüzden mektup 18-24 yaş grubuna gönderilmelidir.",
    "celdiriciler": {
-    "A": "Düzenli bağışçı sayısı en fazla 35-44 yaş grubundadır (30).",
-    "C": "18-24 ve 25-34 gruplarında ilk kez bağış yapanlar daha fazladır.",
-    "D": "55-65 grubunda 13 (yüz kişi) düzenli bağışçı vardır."
+    "B": "Toplam bağışçı en çok bu gruptadır (55) ama ilk kez bağış yapanlarla düzenli bağışçılar birbirine yakındır.",
+    "C": "Düzenli bağışçı en çok bu gruptadır (30); mektubun hedeflediği kişiler burada azdır.",
+    "D": "Toplam bağışçı en az bu gruptadır; ilk kez bağış yapan yalnız 6 (yüz kişi) vardır."
    },
-   "gorsel": "gorseller/P12.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P12.png",
+   "gorsel_islev": "Öğrenci yaş gruplarındaki ilk kez ve düzenli bağışçı sayılarını yalnız görselden alır."
   },
   {
    "no": 16,
@@ -375,15 +383,15 @@
    "secenekler": [
     "Berk",
     "Cansu",
-    "Ayça",
-    "Deniz"
+    "Deniz",
+    "Ayça"
    ],
-   "cevap": "C",
+   "cevap": "D",
    "cozum": "Ayça'nın görüşü, bir bağışçının organlarının birden fazla hastaya nakledilebilmesi gibi doğru bir bilgiye dayanır ve bunu dayanışmayla ilişkilendirir. Berk'in görüşü kurgusal bir örnekten genelleme, Cansu'nunki çoğunluğa dayanma hatasıdır. Deniz'in ifadesi ise organ bağışının büyük bölümünün yaşamını yitirmiş kişilerden yapıldığını gözden kaçırır.",
    "celdiriciler": {
     "A": "Kurgusal bir diziden genelleme yapmak geçerli bir gerekçe değildir.",
     "B": "Bir görüşün çok kişi tarafından savunulması onu doğru yapmaz.",
-    "D": "Organ bağışının çoğu, kişi yaşamını yitirdikten sonra gerçekleşir; bu ifade bilimsel değildir."
+    "C": "Organ bağışının çoğu, kişi yaşamını yitirdikten sonra gerçekleşir; bu ifade bilimsel değildir."
    }
   },
   {
@@ -396,17 +404,17 @@
    "baglam": true,
    "kok": "Okul meclisindeki tartışmada Selim şöyle diyor: 'Kan bağışı tamamen gönüllülük işidir; kimse zorlanmamalıdır. Bu yüzden okulumuzdaki bağış gününde bağış yapmayan öğretmenlerin isimlerini panoya asalım.'\n\n**Selim'in önerisindeki çelişki hangisidir?**",
    "secenekler": [
-    "Kan bağışının gönüllülük işi olduğunu söylemesi",
-    "Okulda bir bağış günü düzenlenmesini desteklemesi",
-    "Gönüllülüğü savunurken bağış yapmayanlar üzerinde baskı oluşturacak bir yöntem önermesi",
-    "Öğretmenlerin de bağış yapabileceğini düşünmesi"
+    "Bağış gününü savunurken okulda etkinlik yapılmasını istemesi",
+    "Bağışı gönüllülük sayarken kimsenin zorlanmamasını istemesi",
+    "Gönüllülüğü savunurken bağış yapmayanlara baskı oluşturması",
+    "Bağışı önemserken öğretmenlerin de bağış yapmasını istemesi"
    ],
    "cevap": "C",
    "cozum": "Selim önce kan bağışının gönüllü olması ve kimsenin zorlanmaması gerektiğini söylemektedir. Ardından bağış yapmayanların isimlerinin panoya asılmasını önermektedir; bu, insanlar üzerinde baskı oluşturur ve gönüllülük ilkesine aykırıdır. Ayrıca bir kişinin sağlık durumu gibi nedenlerle bağış yapamaması kişisel bir bilgidir ve teşhir edilmemelidir.",
    "celdiriciler": {
-    "A": "Gönüllülüğü savunmak çelişki değildir; çelişki önerdiği yöntemdedir.",
-    "B": "Bağış günü düzenlemek gönüllülükle çelişmez.",
-    "D": "Öğretmenlerin bağış yapabilmesi doğrudur; çelişki isimlerin teşhir edilmesindedir."
+    "A": "Bağış gününü savunmak ile okulda etkinlik istemek aynı düşüncenin parçasıdır; çelişmez.",
+    "B": "Gönüllülük zaten kimsenin zorlanmaması demektir; bu iki düşünce birbirini destekler.",
+    "D": "Öğretmenlerin bağış yapmasını istemek bağışı önemsemekle uyumludur; çelişki isimlerin asılmasındadır."
    }
   },
   {
@@ -441,21 +449,22 @@
    "tip": "mantıksal çelişki",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Kerem'in sosyal medya hesabında farklı zamanlarda yaptığı üç paylaşım kartlara aktarılmıştır.\n\n**Kerem'in hangi iki paylaşımı birbiriyle çelişir?**",
+   "kok": "Kerem'in sosyal medya hesabında kan bağışıyla ilgili farklı zamanlarda yaptığı dört paylaşım kartlara aktarılmıştır. Arkadaşları iki paylaşımının birbirini tutmadığını fark etmiştir.\n\n**Kerem'in hangi iki paylaşımı birbiriyle çelişir?**",
    "secenekler": [
     "K ve L",
-    "K ve M",
     "L ve M",
-    "Hiçbiri"
+    "M ve N",
+    "K ve N"
    ],
-   "cevap": "C",
-   "cozum": "L kartında Kerem, iğnelerin başkalarında da kullanıldığını ve hastalık bulaştığını iddia etmektedir. M kartında ise kendi bağışında iğne paketinin önünde açıldığını, yani yeni ve steril iğne kullanıldığını anlatmaktadır. Kendi gözlemi, L'deki iddiasını doğrudan çürütür; bu nedenle en açık çelişki L ile M arasındadır.",
+   "cevap": "B",
+   "cozum": "L'de Kerem, iğnelerin başkalarında da kullanıldığını öne sürer. M'de ise kendi bağışında yeni iğne paketinin önünde açıldığını anlatır. Kendi gözlemi, L'deki iddiasını çürütür; bu iki paylaşım çelişir. K ve N başka konulardaki doğru bilgilerdir ve hiçbiriyle çelişmez.",
    "celdiriciler": {
-    "A": "K'de bağışın önemini savunup düzenli bağış yaptığını söylemesi L ile de çelişir; ancak doğrudan gözlemle çürütülen iddia L'dir ve en açık çelişki L ile M arasındadır.",
-    "B": "K ve M birbirini destekler: düzenli bağış yaptığını söyler ve son bağışını anlatır.",
-    "D": "L ile M açıkça çelişmektedir."
+    "A": "K kanın üretilemediğini, L iğnelerle ilgili bir iddiayı anlatır; konuları farklıdır, biri ötekini çürütmez.",
+    "C": "M bağıştan önce, N bağıştan sonra olanları anlatır; ikisi aynı bağışın birbirini tamamlayan anlarıdır.",
+    "D": "Bağışın değerli olması ile bağış sonrası dinlenmek birbiriyle uyumludur."
    },
-   "gorsel": "gorseller/P14.png"
+   "gorsel": "gorseller/P72.png",
+   "gorsel_islev": "Öğrenci dört paylaşımın içeriğini yalnız görselden alır."
   },
   {
    "no": 20,
@@ -467,17 +476,17 @@
    "baglam": true,
    "kok": "Bir şehirde iki ay boyunca, çeşitli nedenlerle hiç kan bağışı yapılamadığını düşünelim.\n\n**Böyle bir durumda aşağıdakilerden hangisinin olması beklenir?**",
    "secenekler": [
+    "Kan gerektiren ameliyatlar ertelenir, acil durumlarda hastalara kan bulmak zorlaşır.",
     "Hastaneler gereken kanı laboratuvarda kolayca üretir.",
     "Hastaların kana olan ihtiyacı kendiliğinden ortadan kalkar.",
-    "Stoktaki kan bileşenleri yıllarca bozulmadan kullanılır.",
-    "Kan gerektiren ameliyatlar ertelenir, acil durumlarda hastalara kan bulmak zorlaşır."
+    "Stoktaki kan bileşenleri yıllarca bozulmadan kullanılır."
    ],
-   "cevap": "D",
+   "cevap": "A",
    "cozum": "Kan üretilemediği ve bileşenleri sınırlı süre saklanabildiği için bağış iki ay durursa stoklar tükenir. Bu durumda kan gerektiren ameliyatlar ertelenebilir, kaza geçirenler ve tedavi gören hastalar için kan bulmak zorlaşır. Bu örnek, düzenli bağışın toplum sağlığı için ne kadar önemli olduğunu gösterir.",
    "celdiriciler": {
-    "A": "Kan yapay olarak üretilemez.",
-    "B": "Kaza, ameliyat ve tedavilerdeki ihtiyaç bağış yapılmasa da sürer.",
-    "C": "Alyuvarlar en çok 42 gün, kan pulcukları en çok 5 gün saklanabilir."
+    "B": "Kan yapay olarak üretilemez.",
+    "C": "Kaza, ameliyat ve tedavilerdeki ihtiyaç bağış yapılmasa da sürer.",
+    "D": "Alyuvarlar en çok 42 gün, kan pulcukları en çok 5 gün saklanabilir."
    }
   },
   {
@@ -490,15 +499,15 @@
    "baglam": true,
    "kok": "Kan bağışını altı şapka tekniğiyle tartışan bir grubun çizimi yapılmıştır; her öğrencinin şapkası farklı renktedir.\n\n**Yıldızla gösterilen öğrencinin söylemesi şapkasının rolüne en uygun cümle hangisidir?**",
    "secenekler": [
-    "Bağıştan önce sağlık kontrolü yapılmazsa bağışçı zarar görebilir.",
     "Bağış yapmak insana mutluluk veriyor.",
+    "Bağıştan önce sağlık kontrolü yapılmazsa bağışçı zarar görebilir.",
     "Okul bahçesine mobil bağış aracı getirtebiliriz.",
     "Konuşulanları özetleyip karar verelim."
    ],
-   "cevap": "A",
+   "cevap": "B",
    "cozum": "Çizimde yıldızla gösterilen öğrenci siyah şapka takmaktadır. Siyah şapka, riskleri ve dikkat edilmesi gereken olumsuz yönleri dile getirir. 'Sağlık kontrolü yapılmazsa bağışçı zarar görebilir' cümlesi bir riski belirttiği için bu role uygundur; diğer cümleler kırmızı, yeşil ve mavi şapkalara aittir.",
    "celdiriciler": {
-    "B": "Duyguları dile getirmek kırmızı şapkanın rolüdür.",
+    "A": "Duyguları dile getirmek kırmızı şapkanın rolüdür.",
     "C": "Yeni ve yaratıcı fikirler yeşil şapkanın (üçgen) rolüdür.",
     "D": "Tartışmayı özetleyip yönetmek mavi şapkanın (daire) rolüdür."
    },
@@ -509,24 +518,26 @@
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "hata bulma",
+   "tip": "mantıksal çelişki",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir kan bağış merkezinde bağışçılara verilen bilgi kartının taslağı hazırlanırken bir maddeye yanlış bilgi yazıldı.\n\n**Bilgi kartındaki hangi madde yanlıştır?**",
+   "kok": "Derin, kan bağışı tartışması için düşüncesini dört adımda yazıp panoya astı. Arkadaşları adımların birbirini izlemediğini, bir yerde öncekiyle çelişen bir sonuca varıldığını fark etti.\n\n**Derin'in akıl yürütmesindeki hata ilk olarak hangi adımda ortaya çıkmıştır?**",
    "secenekler": [
-    "1. madde",
-    "3. madde",
-    "2. madde",
-    "4. madde"
+    "1. adım",
+    "2. adım",
+    "3. adım",
+    "4. adım"
    ],
-   "cevap": "B",
-   "cozum": "Bağıştan sonra vücut kaybedilen sıvıyı ve kan hücrelerini yeniden üretir; bunun için dengeli beslenmek ve bol sıvı almak gerekir. 3. maddedeki 'o gün hiçbir şey yemeyin' önerisi tam tersine baş dönmesine yol açabilir ve kanın yenilenmesini desteklemez. Diğer üç madde bağış sonrasında önerilen doğru davranışlardır.",
+   "cevap": "C",
+   "cozum": "İlk iki adım doğrudur: bir ünite kan bileşenlerine ayrılır ve bileşenler farklı hastalara verilir. Bu bilgilerden çıkması gereken sonuç, bir ünite kanın birden fazla hastaya yarayabileceğidir. 3. adım bunun tersini söyleyerek 2. adımla çelişir. 4. adım ise 3. adımdaki yanlışın devamıdır.",
    "celdiriciler": {
-    "A": "Bağıştan sonra dinlenmek ve içecek almak sıvı kaybını karşılamaya yardımcı olur.",
-    "C": "Bol sıvı tüketmek, vücudun kaybedilen sıvıyı yerine koymasını kolaylaştırır.",
-    "D": "Ağır yük ve egzersiz baş dönmesine ve iğne yerinde kanamaya yol açabilir; bu öneri doğrudur."
+    "A": "Kan alyuvar, plazma ve kan pulcuğu olarak bileşenlerine ayrılabilir; bu bilgi doğrudur.",
+    "B": "Her bileşen başka bir hastanın tedavisinde kullanılabilir; bu bilgi doğrudur ve 1. adımı izler.",
+    "D": "Bu sonuç da yanlıştır ama hata burada başlamamıştır; 3. adımdaki yanlıştan kaynaklanır."
    },
-   "gorsel": "gorseller/P16.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P73.png",
+   "gorsel_islev": "Öğrenci akıl yürütmenin dört adımını yalnız görselden alır."
   },
   {
    "no": 23,
@@ -534,47 +545,51 @@
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
    "tip": "mantıksal temellendirme",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Münazara hazırlığında dört öğrenci, kan bağışıyla ilgili görüşlerini gerekçeleriyle birlikte kartlara yazdı. Öğretmen, geçerli gerekçeye dayanan kartların panoya asılacağını söyledi.\n\n**Panoya asılacak kartlar hangileridir?**",
+   "kok": "Okul gazetesine yazı hazırlayan Ada, 'Kan bağışı, tanımadığımız insanlara kadar uzanan bir dayanışmadır.' düşüncesini tek bir veriyle desteklemek istiyor. Kan merkezinin raporunda dört veri buluyor.\n\n**Ada'nın düşüncesini en güçlü destekleyen veri hangisidir?**",
    "secenekler": [
-    "K ve L",
-    "L ve M",
-    "L ve N",
-    "K, L ve N"
+    "L",
+    "M",
+    "N",
+    "K"
    ],
-   "cevap": "C",
-   "cozum": "Geçerli bir gerekçe doğru bilgilere dayanır ve sonucu destekler. L kartı kanın üretilemediğini ve ihtiyacın sürekli olduğunu, N kartı bileşenlerin sınırlı süre saklanabildiğini gerekçe olarak gösterir; ikisi de doğru bilgidir. K kartı ünlü birinin davranışına, M kartı tek bir kişinin deneyiminden genellemeye dayanır; bunlar mantık hatalarıdır.",
+   "cevap": "D",
+   "cozum": "Bir düşünceyi desteklemek için verinin doğrudan o düşünceyle ilgili olması gerekir. Ada'nın düşüncesinin özü, kanın tanınmayan insanlara ulaşmasıdır. K'de kan alan 100 hastadan 94'ünün bağışçısını tanımadığı belirtilir; bu, düşünceyi doğrudan destekler. Öteki veriler doğru olsa da başka bir konuyu anlatır.",
    "celdiriciler": {
-    "A": "K kartındaki gerekçe ünlü birinin davranışıdır; bir düşüncenin doğruluğu onu kimin yaptığına bağlı değildir.",
-    "B": "M kartında tek bir kişinin deneyiminden herkese genelleme yapılmıştır.",
-    "D": "K kartı popülerliğe dayanan bir mantık hatası içerir."
+    "A": "Bağışçının duygusunu anlatır; kanın kime ulaştığı konusunda bilgi vermez.",
+    "B": "Bu veri tanıdığı için bağış yapanları gösterir; Ada'nın düşüncesini değil, tersini örnekler.",
+    "C": "Bağışın arttığını gösterir ama bağışların tanınmayan insanlara gidip gitmediğini göstermez."
    },
-   "gorsel": "gorseller/P17.png"
+   "kurgu": "KG18",
+   "gorsel": "gorseller/P74.png",
+   "gorsel_islev": "Öğrenci dört veriyi yalnız görselden alır."
   },
   {
    "no": 24,
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
-   "kalip": "görselli",
-   "tip": "karşılaştırma",
+   "kalip": "grafikli",
+   "tip": "veriden çıkarım",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Sağlık sınıfındaki öğrenciler, kan bağışı ile organ bağışını karşılaştıran bir tablo hazırladı.\n\n**Tablodaki bilgilere dayanan karşılaştırmalardan hangisi doğrudur?**",
+   "kok": "Bir bölgede organ bekleyen hastalar ile o yıl organ nakli yapılabilen hastaların sayısı dört yıl boyunca izleniyor. Sağlık müdürlüğü bu verilerle bir bilgilendirme toplantısı hazırlıyor.\n\n**Toplantıda bu verilere dayanarak hangi sonuç açıklanabilir?**",
    "secenekler": [
-    "Kan bağışında bağışlanan kan zamanla yenilenir; organ bağışında bağışlanan organ yenilenmez.",
-    "Organ bağışı yalnız yaşarken, kan bağışı yalnız yaşamını yitirdikten sonra yapılabilir.",
-    "İki bağıştan da yalnız kaza geçiren hastalar yararlanır.",
-    "Kan bağışında bağışlanan kan yenilenmez; organ bağışında organ yenilenir."
+    "Nakil sayısı arttığı için organ bekleyen hastalar azalmaktadır.",
+    "Nakil sayısı değişmediği için organ bekleyen hastalar artmaktadır.",
+    "Organ bekleyen hastaların yarısına aynı yıl nakil yapılmaktadır.",
+    "Nakil sayısı artsa da bağışlar artan ihtiyaca yetişememektedir."
    ],
-   "cevap": "A",
-   "cozum": "Tabloda kanın vücutta zamanla yenilendiği, bağışlanan organın ise yenilenmediği belirtilmiştir. Kan bağışı yaşarken yapılır; organ bağışı ise yaşarken yalnız böbrek ya da karaciğerin bir bölümü gibi bazı organlar için mümkündür. Her iki bağış da farklı hasta gruplarının yaşamını sürdürmesine katkı sağlayarak toplumsal dayanışmayı güçlendirir.",
+   "cevap": "D",
+   "cozum": "Dört yılda nakil sayısı 60 artmış (500'den 560'a), bekleyen hasta sayısı ise 400 artmıştır (2000'den 2400'e). İhtiyaç, bağıştan daha hızlı büyümektedir. Bu nedenle daha çok kişinin organ bağışı konusunda bilgilendirilmesi, toplumsal dayanışma açısından önemlidir.",
    "celdiriciler": {
-    "B": "Tabloya göre kan bağışı yaşarken yapılır; organ bağışı ise yaşarken yalnız bazı organlarda mümkündür.",
-    "C": "Tabloda kandan ameliyat ve tedavi gören hastaların, organdan organı görevini yapamayan hastaların yararlandığı yazılıdır.",
-    "D": "Yenilenme durumları ters verilmiştir."
+    "A": "Bekleyen hasta sayısı 2000'den 2400'e çıkmıştır; azalma yoktur.",
+    "B": "Nakil sayısı 500'den 560'a yükselmiştir; sabit kalmamıştır.",
+    "C": "2025'te 2400 hastanın 560'ına nakil yapılmıştır; bu, yarıdan çok daha azdır."
    },
-   "gorsel": "gorseller/P18.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P75.png",
+   "gorsel_islev": "Öğrenci bekleyen ve nakil yapılan hasta sayılarını yalnız görselden alır."
   },
   {
    "no": 25,
@@ -586,15 +601,15 @@
    "baglam": true,
    "kok": "Okulun spor salonunda düzenlenen kan bağışı gününde veliler ve öğretmenler bağış yaparken bazı yedinci sınıf öğrencileri de etkinlikte görev aldı. Öğrencilerin katkısı sınıfta tartışılıyor.\n\n**Çizimdeki öğrencilerin katkısıyla ilgili en uygun değerlendirme hangisidir?**",
    "secenekler": [
-    "Yaşları bağışa uygun olmasa da ikram ve bilgilendirmeyle dayanışmaya katılmışlardır.",
     "Kan bağışı yapmadıkları için dayanışmaya hiçbir katkıları olmamıştır.",
+    "Yaşları bağışa uygun olmasa da ikram ve bilgilendirmeyle dayanışmaya katılmışlardır.",
     "Öğrenciler de bağış yapmalıydı; yaş koşulu önemli değildir.",
     "Öğrencilerin broşür dağıtması bağışçıları korkuttuğu için yanlıştır."
    ],
-   "cevap": "A",
+   "cevap": "B",
    "cozum": "Çizimde bağışı yetişkinler yapmakta; öğrencilerin bir kısmı bağışını tamamlayanlara meyve suyu ve bisküvi vermekte, bir kısmı da sıradakilere bilgilendirme broşürü dağıtmaktadır. Yedinci sınıf öğrencileri yaşları nedeniyle bağış yapamaz ama gönüllü çalışma ve bilgilendirmeyle dayanışmaya katılabilir. Bu katılım, ileride gönüllü bağışçı olmaları için de farkındalık oluşturur.",
    "celdiriciler": {
-    "B": "Dayanışma yalnız kan vermekle değil, bilgilendirme ve gönüllü destekle de gösterilir.",
+    "A": "Dayanışma yalnız kan vermekle değil, bilgilendirme ve gönüllü destekle de gösterilir.",
     "C": "18 yaş koşulu bağışçının sağlığını korumak içindir; öğrenciler bağış yapamaz.",
     "D": "Doğru bilgilendirme, yanlış inanışları giderdiği için bağışçıları destekler."
    },
@@ -605,24 +620,26 @@
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "grafikli",
-   "tip": "veri yorumlama",
+   "tip": "sonuçtan başa gitme",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir hastanenin kan merkezi, bir hafta boyunca her gün sonunda elindeki alyuvar stokunu ve günlük ihtiyacı grafikte gösterdi.\n\n**Grafiğe göre stokun ihtiyacın altına düştüğü günler ve bu durumda yapılması gereken hangi seçenekte doğru verilmiştir?**",
+   "kok": "Bir hastanenin kan merkezi, elindeki alyuvar stokunu bir hafta boyunca her günün sonunda kaydetti. Hastalara her gün, grafikteki günlük ihtiyaç kadar kan verildi. Bozulan ya da başka yere gönderilen kan olmadı.\n\n**6. gün merkeze kaç ünite alyuvar bağışlanmıştır?**",
    "secenekler": [
-    "1 ve 7. günler; bağış kampanyaları durdurulmalıdır.",
-    "Yalnız 5. gün; stok hiç azalmadığı için önlem gerekmez.",
-    "2. ve 6. günler; ihtiyacın azaltılması için ameliyatlar iptal edilmelidir.",
-    "3, 4 ve 5. günler; bağışçılara çağrı yapılarak bağış artırılmalıdır."
+    "20",
+    "80",
+    "120",
+    "190"
    ],
-   "cevap": "D",
-   "cozum": "Grafikte günlük ihtiyaç 100 ünitedir. Stok 3. günde 95'e, 4. günde 80'e, 5. günde 70'e düşmüş; 6. günde 90'a, 7. günde 130'a çıkmıştır. Hem 3, 4, 5 hem de 6. günde stok ihtiyacın altında olsa da seçeneklerden yalnız birincisi bu günleri doğru içerir ve uygun önlemi (bağışçılara çağrı) önerir.",
+   "cevap": "C",
+   "cozum": "5. günün sonunda stok 70, 6. günün sonunda 90 ünitedir. O gün hastalara 100 ünite verilmiştir. Bağış olmasaydı stok yetmezdi; stokun 20 artabilmesi için bağış, verilen 100 üniteyi karşılayıp 20 ünite de artırmalıdır: 100 + 20 = 120 ünite. Denetleme: 70 + 120 - 100 = 90.",
    "celdiriciler": {
-    "A": "1 ve 7. günlerde stok ihtiyacın üstündedir (120 ve 130).",
-    "B": "3 ve 4. günlerde de stok 100 ünitenin altındadır; ayrıca stok 120'den 70'e azalmıştır.",
-    "C": "2. ve 6. günlerde stok 100'ün altında değildir (110) ya da yalnız 6. günde 90'dır; ameliyat iptali ilk çözüm değildir."
+    "A": "Yalnız stoktaki artışı bulur (90 - 70); o gün hastalara verilen 100 üniteyi hesaba katmaz.",
+    "B": "Hastalara verilen miktardan artışı çıkarır (100 - 20); bağış hem verileni hem artışı karşılamalıdır.",
+    "D": "6. günün sonundaki stokla verilen kanı toplar (90 + 100); bir önceki günden kalan 70 üniteyi unutur."
    },
-   "gorsel": "gorseller/P20.png"
+   "kurgu": "KG6",
+   "gorsel": "gorseller/P20.png",
+   "gorsel_islev": "Öğrenci günlük stok ve ihtiyaç değerlerini yalnız görselden alır."
   },
   {
    "no": 27,
@@ -634,17 +651,17 @@
    "baglam": true,
    "kok": "Bağış merkezinde ön muayene odasının çizimi bilgilendirme broşürüne konmuştur. Çizimde hemşire bağışçı adayına bazı ölçümler yapmaktadır.\n\n**Bu ölçümlerin kan alınmadan önce yapılmasının temel amacı hangisidir?**",
    "secenekler": [
+    "Bağışın, bağışçının sağlığı için uygun olup olmadığını belirlemek",
     "Bağışçının kan grubunu belirleyip ona göre ücret ödemek",
     "Bağışçıya hangi hastaya kan vereceğini söylemek",
-    "Bağışçının bağışa zorlanıp zorlanmadığını anlamak",
-    "Bağışın, bağışçının sağlığı için uygun olup olmadığını belirlemek"
+    "Bağışçının bağışa zorlanıp zorlanmadığını anlamak"
    ],
-   "cevap": "D",
+   "cevap": "A",
    "cozum": "Çizimde hemşire bağışçının parmağından alınan bir damla kanla demir (hemoglobin) düzeyini ölçmekte, kolundaki manşetle tansiyonunu kontrol etmektedir; köşede kütlenin ölçüldüğü tartı vardır. Bu ön muayene, bağışçının kan vermesinin kendi sağlığına zarar verip vermeyeceğini anlamak içindir. Örneğin demir düzeyi düşük ya da kütlesi 50 kg'ın altında olan kişiden kan alınmaz.",
    "celdiriciler": {
-    "A": "Kan bağışı karşılığında ücret ödenmez; bağış gönüllüdür.",
-    "B": "Bağışlanan kanın kime gideceği önceden bilinmez.",
-    "C": "Ölçümler sağlık durumuna yöneliktir; gönüllülük başvuru sırasında sorulur."
+    "B": "Kan bağışı karşılığında ücret ödenmez; bağış gönüllüdür.",
+    "C": "Bağışlanan kanın kime gideceği önceden bilinmez.",
+    "D": "Ölçümler sağlık durumuna yöneliktir; gönüllülük başvuru sırasında sorulur."
    },
    "gorsel": "gorseller/P21.png"
   },
@@ -708,15 +725,15 @@
    "secenekler": [
     "Kaza ve yaralanmalar, kanın en çok kullanıldığı alandır.",
     "Doğumda kana hiç ihtiyaç duyulmamaktadır.",
-    "Kanser tedavisinde kullanılan kan, ameliyatlarda kullanılandan fazladır.",
-    "Kanın yalnız %20'si kaza ve yaralanmalarda kullanılmaktadır; büyük bölümü ameliyat ve tedavilerde gerekir."
+    "Kanın yalnız %20'si kaza ve yaralanmalarda kullanılmaktadır; büyük bölümü ameliyat ve tedavilerde gerekir.",
+    "Kanser tedavisinde kullanılan kan, ameliyatlarda kullanılandan fazladır."
    ],
-   "cevap": "D",
+   "cevap": "C",
    "cozum": "Egemen kanın yalnız kazalarda gerektiğini savunmaktadır. Grafikte ise kaza ve yaralanmaların payı %20'dir; ameliyatlar %35, kanser tedavisi %25, doğum %10 ve diğer alanlar %10'dur. Kanın büyük bölümünün kazalar dışında kullanılması, Egemen'in görüşünü veriye dayalı olarak çürütür.",
    "celdiriciler": {
     "A": "Grafikte en büyük pay ameliyatlara (%35) aittir; kazalar %20'dir.",
     "B": "Doğum %10'luk bir paya sahiptir; ihtiyaç vardır.",
-    "C": "Kanser tedavisi %25, ameliyatlar %35'tir; ayrıca bu bilgi Egemen'in görüşünü doğrudan çürütmez."
+    "D": "Kanser tedavisi %25, ameliyatlar %35'tir; ayrıca bu bilgi Egemen'in görüşünü doğrudan çürütmez."
    },
    "gorsel": "gorseller/P24.png"
   },
@@ -724,25 +741,25 @@
    "no": 31,
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
-   "kalip": "görselli",
-   "tip": "sınıflandırma",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "tip": "genelleme çürütme",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Organ bağışı konusunda yapılan grid etkinliğinde altı kutuya ifadeler yazıldı. Öğrencilerden doğru ifadelerin bulunduğu kutuları seçmeleri istendi.\n\n**Doğru ifadelerin bulunduğu kutular hangi seçenekte eksiksiz verilmiştir?**",
+   "kok": "Organ bağışı üzerine yapılan bir söyleşide izleyicilerden biri 'Organ bağışı yalnız bağışçının kendi ailesine yarar sağlar.' diyor. Konuşmacı bu genellemeyi gerçek bir olayla çürütmek istiyor.\n\n**Konuşmacının anlatacağı olay hangisi olmalıdır?**",
    "secenekler": [
-    "1 ve 3",
-    "1, 2, 3 ve 5",
-    "3, 4 ve 5",
-    "1, 3 ve 5"
+    "Bir bağışçının böbreklerinin başka şehirlerdeki iki hastaya nakledilmesi",
+    "Bir annenin böbreklerinden birini hasta olan oğluna bağışlaması",
+    "Bir gencin organlarını bağışlama kararını ailesine anlatması",
+    "Bir organ nakli ameliyatının sekiz saatte tamamlanması"
    ],
-   "cevap": "D",
-   "cozum": "Organ bağışı birden fazla hastanın yaşamını kurtarabilir (1), gönüllülüğe dayanır (3) ve kararın aileyle paylaşılması önerilir (5). Organ bağışı yalnız akrabalara yapılmaz (2), nakledilen organ alıcının vücudunda yeniden üretilmez (4) ve bağış kararı yalnız hastanede yatanlarla sınırlı değildir; 18 yaşını doldurmuş herkes başvurabilir (6).",
+   "cevap": "A",
+   "cozum": "'Yalnız kendi ailesine' genellemesini çürütmek için aile dışından birinin yarar gördüğü tek bir örnek yeter. Böbrekleri başka şehirlerdeki iki hastaya nakledilen bağışçı, tanımadığı insanlara yardım etmiştir. Organ bağışı da kan bağışı gibi toplumsal dayanışmanın bir örneğidir.",
    "celdiriciler": {
-    "A": "5. kutu da doğrudur; kararın aileyle paylaşılması, gerektiğinde isteğin yerine getirilmesini kolaylaştırır.",
-    "B": "2. kutu yanlıştır; organ bağışı akrabalarla sınırlı değildir.",
-    "C": "1. kutu doğru, 4. kutu yanlıştır; nakledilen organ yeniden üretilmez."
+    "B": "Bu olayda yarar gören bağışçının ailesidir; genellemeyi çürütmez, ona uyar.",
+    "C": "Kararın aileyle paylaşılması önemlidir ama organın kime ulaştığını göstermez.",
+    "D": "Ameliyatın süresi, bağıştan kimin yararlandığı hakkında bilgi vermez."
    },
-   "gorsel": "gorseller/P25.png"
+   "kurgu": "KG10"
   },
   {
    "no": 32,
@@ -755,15 +772,15 @@
    "kok": "Mobil kan bağış aracının haftalık programı mahalle panosuna asıldı. Ayşe Hanım hafta içi her gün 08.00-17.00 saatleri arasında çalışıyor, cumartesi günü ise şehir dışında olacak.\n\n**Programa göre Ayşe Hanım bu hafta hangi gün ve yerde bağış yapabilir?**",
    "secenekler": [
     "Pazartesi, okul bahçesi",
-    "Cuma, AVM önü",
     "Çarşamba, belediye meydanı",
+    "Cuma, AVM önü",
     "Cumartesi, spor salonu"
    ],
-   "cevap": "B",
+   "cevap": "C",
    "cozum": "Ayşe Hanım hafta içi 17.00'ye kadar çalıştığı için yalnız 17.00'den sonra açık olan noktaya gidebilir. Programda pazartesi 16.00'da, çarşamba 17.00'de kapanmaktadır; cuma ise araç AVM önünde 20.00'ye kadar açıktır. Cumartesi şehir dışında olacağından uygun tek seçenek cuma günü AVM önüdür.",
    "celdiriciler": {
     "A": "Pazartesi araç 16.00'da kapanır; Ayşe Hanım bu saatte çalışmaktadır.",
-    "C": "Çarşamba araç 17.00'de kapanır; Ayşe Hanım işten çıktığında araç kapanmış olur.",
+    "B": "Çarşamba araç 17.00'de kapanır; Ayşe Hanım işten çıktığında araç kapanmış olur.",
     "D": "Cumartesi Ayşe Hanım şehir dışındadır."
    },
    "gorsel": "gorseller/P26.png"
@@ -773,23 +790,24 @@
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "olumsuz kök",
+   "tip": "ilkeyi uygulama",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Kan bağışının toplumsal dayanışma açısından önemi üzerine yazılan kompozisyonlar okunuyor.\n\n**Kompozisyonlarda yer alan ifadelerden hangisi kan bağışının dayanışmadaki önemini <u>açıklamaz</u>?**",
+   "kok": "Kan bağışında bağışçı, kanının kime verileceğini bilmez ve yaptığı yardım için karşılık beklemez. Öğretmen, sınıftan aynı dayanışma anlayışını taşıyan bir davranış bulmalarını istiyor.\n\n**Hangi davranış aynı dayanışma anlayışını taşır?**",
    "secenekler": [
-    "Bağışlanan kan, tanımadığımız bir hastanın yaşamını kurtarabilir.",
-    "Afetlerde yapılan bağışlar toplumun birlikte hareket ettiğini gösterir.",
-    "Kan bağışı yapanlara ücret ödendiği için bağış önemlidir.",
-    "Düzenli bağışlar sayesinde ihtiyaç anında kan bulunabilir."
+    "Komşusunun eşyasını ücret karşılığı taşımak",
+    "Yarışmada ödül almak için çevreyi temizlemek",
+    "Kendisine de verilmesi koşuluyla defterini paylaşmak",
+    "Okul kitaplığına adını yazmadan kitap bırakmak"
    ],
-   "cevap": "C",
-   "cozum": "Toplumsal dayanışma, bireylerin karşılık beklemeden birbirine destek olmasıdır. Ülkemizde kan bağışı gönüllüdür ve bağışçıya ücret ödenmez; bu nedenle 'ücret ödendiği için önemlidir' ifadesi hem yanlıştır hem de dayanışmayı açıklamaz. Diğer üç ifade bağışın başkalarının yaşamına katkısını ve toplumun birlikte hareket etmesini vurgular.",
+   "cevap": "D",
+   "cozum": "Aranan davranışın iki özelliği vardır: yardımın kime ulaşacağı bilinmez ve karşılık beklenmez. Adını yazmadan kitap bırakan kişi, kitabı kimin okuyacağını bilmez ve bir şey istemez. Öteki davranışlarda ücret, ödül ya da koşul biçiminde bir karşılık beklentisi vardır.",
    "celdiriciler": {
-    "A": "Bu ifade, karşılık beklemeden başkasına yardım etmeyi, yani dayanışmayı açıklar.",
-    "B": "Afetlerde birlikte hareket etmek dayanışmanın açık bir örneğidir.",
-    "D": "Düzenli bağış, toplumun ihtiyaç anında birbirine destek olmasını sağlar."
-   }
+    "A": "Yardım edilen kişi bellidir ve yapılan iş için ücret alınmaktadır.",
+    "B": "Çevreye yarar sağlar ama davranışın amacı ödül, yani karşılık almaktır.",
+    "C": "Paylaşma bir koşula bağlıdır; karşılık beklenmektedir."
+   },
+   "kurgu": "KG14"
   },
   {
    "no": 34,
@@ -801,16 +819,16 @@
    "baglam": true,
    "kok": "Bir sağlık dergisinde, kan bağışından sonra vücudun kanın sıvı kısmını (plazmayı) ve alyuvarları yenileme süreci grafikle gösterilmiştir.\n\n**Grafiğe göre iki kan bağışı arasında haftalarca beklenmesinin nedeni hangisidir?**",
    "secenekler": [
-    "Alyuvarların bağış öncesi düzeyine dönmesi yaklaşık sekiz hafta sürer.",
     "Plazmanın yenilenmesi aylar sürer.",
     "Bağıştan sonra alyuvarlar hiç yenilenmez.",
+    "Alyuvarların bağış öncesi düzeyine dönmesi yaklaşık sekiz hafta sürer.",
     "Plazma ve alyuvarlar aynı hızla, iki günde yenilenir."
    ],
-   "cevap": "A",
+   "cevap": "C",
    "cozum": "Grafikte plazma bağıştan sonraki 2. günde bağış öncesi düzeyine (%100) dönmüştür. Alyuvarlar ise yavaş artmış; 28. günde %98'e, 56. günde (yaklaşık 8 hafta) %100'e ulaşmıştır. İki bağış arasında haftalarca beklenmesi, alyuvarların tamamen yenilenmesi ve bağışçının sağlığının korunması içindir.",
    "celdiriciler": {
-    "B": "Grafikte plazma 2. günde %100'e ulaşmıştır; birkaç gün içinde yenilenir.",
-    "C": "Alyuvar miktarı 56. günde %100'e ulaşmıştır; yenilenir ama yavaştır.",
+    "A": "Grafikte plazma 2. günde %100'e ulaşmıştır; birkaç gün içinde yenilenir.",
+    "B": "Alyuvar miktarı 56. günde %100'e ulaşmıştır; yenilenir ama yavaştır.",
     "D": "2. günde plazma %100'e ulaşırken alyuvarlar yalnız %91'dedir."
    },
    "gorsel": "gorseller/P28.png"
@@ -820,24 +838,26 @@
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "sıralama-süreç",
+   "tip": "süre hesaplama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Kızılay'ın tanıtım filminde bir ünite kanın bağıştan hastaya kadar yolculuğu akış şemasıyla gösterilmiş; bir basamağın adı K harfiyle gizlenmiştir.\n\n**K basamağında yapılan işlem ve amacı hangi seçenekte doğru verilmiştir?**",
+   "kok": "Kan pulcukları bağışın yapıldığı günden sonra en çok 5 gün kullanılabilir. Bir hastane, eline ulaşan pulcukları süresi dolmadan hastalara verebilmek için plan yapıyor.\n\n**Pulcuklar hastanede en çok kaç gün bekletilebilir?**",
    "secenekler": [
-    "Kan alma; bağışçıdan kanın alınması",
-    "Hastaya nakil; kanın ihtiyacı olana verilmesi",
-    "Ön muayene; bağışçının sağlığının kontrol edilmesi",
-    "Laboratuvar testleri; kanın hastaya güvenle verilebileceğinden emin olmak"
+    "2",
+    "3",
+    "4",
+    "5"
    ],
-   "cevap": "D",
-   "cozum": "Şemada K, 'Bağış' ile 'Bileşenlere ayırma' arasındadır. Bağışlanan her ünite kan, hastaya verilmeden önce laboratuvarda bulaşıcı hastalıklar yönünden test edilir ve kan grubu belirlenir. Böylece kanın alıcıya güvenle verilebileceğinden emin olunur; ön muayene ise bağıştan önce, bağışçının sağlığı için yapılır.",
+   "cevap": "B",
+   "cozum": "Süre bağış günüyle başlar. Testler ve bileşenlere ayırma 1 gün, hastaneye gönderme 1 gün sürer; pulcuklar hastaneye ulaştığında 2 gün geçmiştir. Geriye 5 - 2 = 3 gün kalır. Bu kadar kısa süre, pulcuk stokunun neden sürekli yeni bağışlarla beslenmesi gerektiğini gösterir.",
    "celdiriciler": {
-    "A": "Kan alma, şemadaki ilk basamak olan 'Bağış'tır.",
-    "B": "Nakil, şemanın son basamağıdır.",
-    "C": "Ön muayene bağıştan önce yapılır; K ise bağıştan sonra gelir."
+    "A": "Bağış gününü de bir gün sayıp 5 - 1 - 1 - 1 işlemini yapar; oysa o aşama aynı gün biter.",
+    "C": "Yalnız testlerin süresini çıkarır; hastaneye gönderme de 1 gün sürer.",
+    "D": "Süreyi pulcuğun hastaneye geldiği günden başlatır; oysa süre bağış günüyle başlar."
    },
-   "gorsel": "gorseller/P29.png"
+   "kurgu": "KG13",
+   "gorsel": "gorseller/P76.png",
+   "gorsel_islev": "Öğrenci kan pulcuğunun hastaneye varana kadar geçirdiği süreyi yalnız görselden alır."
   },
   {
    "no": 36,
@@ -851,15 +871,15 @@
    "secenekler": [
     "Bağışta hastalık bulaşmayacağı",
     "Bağışlanan kanın yenileneceği",
-    "Üç bilgide de artış eşit olmuştur",
-    "Bir ünite kanın birkaç hastaya yarayabileceği"
+    "Bir ünite kanın birkaç hastaya yarayabileceği",
+    "Üç bilgide de artış eşit olmuştur"
    ],
-   "cevap": "D",
+   "cevap": "C",
    "cozum": "Seminerden önce ve sonraki değerler arasındaki farklar hesaplanır: 'Bağışta hastalık bulaşmaz' için 85 - 40 = 45, 'Bağışlanan kan yenilenir' için 90 - 55 = 35, 'Bir ünite kan birkaç hastaya yarar' için 75 - 20 = 55 puan. En büyük artış üçüncü bilgidedir. Seminerden sonraki en yüksek değere (%90) bakan öğrenci yanlış olarak ikinci bilgiyi seçer.",
    "celdiriciler": {
     "A": "Bu bilgide artış %40'tan %85'e, yani 45 puandır; en büyük artış değildir.",
     "B": "Bu bilgide artış %55'ten %90'a, yani 35 puandır.",
-    "C": "Artışlar 45, 35 ve 55 puandır; eşit değildir."
+    "D": "Artışlar 45, 35 ve 55 puandır; eşit değildir."
    },
    "gorsel": "gorseller/P30.png"
   },
@@ -874,16 +894,16 @@
    "kok": "Okulun kan bağışı kampanyası için öğrencilerin önerdiği dört slogan kartlara yazıldı. Jüri, bilimsel olarak yanıltıcı bir slogan kullanılmamasını istiyor.\n\n**Jürinin <u>seçmemesi</u> gereken slogan hangisidir?**",
    "secenekler": [
     "K",
-    "M",
     "L",
-    "N"
+    "N",
+    "M"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "cozum": "Bir slogan kısa olsa da doğru bilgiye dayanmalıdır. M kartındaki 'Kan ver, hiç hastalanma!' sloganı, kan bağışının bağışçıyı hastalıklardan koruduğunu ima eder; böyle bir etki yoktur ve bu ifade yanıltıcıdır. Diğer sloganlar kanın üretilemediği, bir bağışın birden fazla hastaya yarayabileceği ve düzenli bağışın önemi gibi doğru bilgilere dayanır.",
    "celdiriciler": {
     "A": "K kartı doğrudur: kan üretilemez, ancak bağışla paylaşılabilir.",
-    "C": "L kartı, bir ünite kanın bileşenlerine ayrılıp birden fazla hastaya ulaşabilmesine dayanır.",
-    "D": "N kartı düzenli bağışın stokları güvenceye almasını anlatır; doğru bir mesajdır."
+    "B": "L kartı, bir ünite kanın bileşenlerine ayrılıp birden fazla hastaya ulaşabilmesine dayanır.",
+    "C": "N kartı düzenli bağışın stokları güvenceye almasını anlatır; doğru bir mesajdır."
    },
    "gorsel": "gorseller/P31.png"
   },
@@ -898,15 +918,15 @@
    "kok": "Bölge kan merkezinde bir hafta içinde 300 ünite kan bağışlandı. Aynı hafta bölgedeki hastanelerden gelen istekler tabloda verilmiştir. Merkezde her ünite kan alyuvar, plazma ve kan pulcuğu olarak üç bileşene ayrılmakta ve her bileşen bir hastanın ihtiyacını karşılamaktadır (temsilî).\n\n**Kan bileşenlerine ayrılamasaydı ve her ünite kan yalnız bir hastaya verilebilseydi, tabloya göre bu haftaki durum nasıl olurdu?**",
    "secenekler": [
     "Yine 550 hastanın tamamının ihtiyacı karşılanırdı.",
-    "Yalnız alyuvar bekleyen 280 hastanın ihtiyacı karşılanabilirdi, diğer hastalar etkilenmezdi.",
     "En fazla 300 hastanın ihtiyacı karşılanır, en az 250 hasta bekleyen olurdu.",
+    "Yalnız alyuvar bekleyen 280 hastanın ihtiyacı karşılanabilirdi, diğer hastalar etkilenmezdi.",
     "Her ünite üç hastaya verilebileceği için 900 hastanın ihtiyacı karşılanırdı."
    ],
-   "cevap": "C",
+   "cevap": "B",
    "cozum": "Tabloda toplam 280 + 150 + 120 = 550 hasta vardır. Bileşenlere ayırma yapıldığında 300 ünite; 300 alyuvar, 300 plazma ve 300 kan pulcuğu bileşeni verir ve 550 hastanın tamamına yeter. Ayırma yapılamasaydı her ünite tek hastaya gider; en fazla 300 hastaya yardım edilir ve en az 550 - 300 = 250 hasta beklemek zorunda kalırdı.",
    "celdiriciler": {
     "A": "Bileşenlere ayırma sayesinde 300 ünite 550 hastaya yetmektedir; ayırma olmasaydı bu mümkün olmazdı.",
-    "B": "Bileşenlere ayrılmayan 300 ünite, hangi bileşene ihtiyaç duyulursa duyulsun en fazla 300 hastaya verilebilir; plazma ve pulcuk bekleyenler de etkilenir.",
+    "C": "Bileşenlere ayrılmayan 300 ünite, hangi bileşene ihtiyaç duyulursa duyulsun en fazla 300 hastaya verilebilir; plazma ve pulcuk bekleyenler de etkilenir.",
     "D": "Bir ünitenin üç hastaya yaraması, bileşenlere ayrılmasıyla mümkündür; varsayımda bu ayırma yapılamamaktadır."
    },
    "gorsel": "gorseller/P27.png"
@@ -921,15 +941,15 @@
    "baglam": true,
    "kok": "Okulun münazara kulübünde 'Kan bağışı herkes için zorunlu olmalı mı?' sorusu tartışılıyor.\nİrem: Zorunlu olursa stoklar hiç azalmaz; bu yüzden zorunlu olmalı.\nOğuz: Bağış gönüllü olduğu için değerlidir; ayrıca her insan sağlık durumu nedeniyle bağış yapamaz.\nPınar: Gönüllülük korunmalı ama insanlar düzenli bağışa bilgilendirmeyle özendirilmeli.\nUmut: Kan bağışı gerekli değil; çünkü hastanelerde her zaman kan vardır.\n\n**Bu görüşlerle ilgili hangi değerlendirme en geçerlidir?**",
    "secenekler": [
-    "İrem'in görüşü en geçerlidir; çünkü zorunlu bağış, bağışa uygun olmayan kişiler de dâhil herkesin kan vermesini sağlayarak stok sorununu tamamen çözer.",
     "Oğuz ile Pınar'ın görüşleri, bağışın gönüllülüğe dayandığı ve herkesin bağışa uygun olmadığı bilgisiyle tutarlıdır; Pınar ayrıca stok sorununa uygulanabilir bir çözüm önerir.",
+    "İrem'in görüşü en geçerlidir; çünkü zorunlu bağış, bağışa uygun olmayan kişiler de dâhil herkesin kan vermesini sağlayarak stok sorununu tamamen çözer.",
     "Umut'un görüşü en geçerlidir; çünkü hastanelerde kan bulunması, bağışçılara artık ihtiyaç olmadığını gösterir ve tartışmayı gereksiz kılar.",
     "Dört görüş de aynı derecede geçerlidir; çünkü tartışmada her öğrenci kendi düşüncesini söylemekte özgürdür ve görüşler kanıtla değerlendirilemez."
    ],
-   "cevap": "B",
+   "cevap": "A",
    "cozum": "Kan bağışı gönüllülük esasına dayanır ve yaş, kütle, sağlık durumu gibi koşullar nedeniyle herkes bağış yapamaz; Oğuz bunu doğru belirtmiştir. Pınar da gönüllülüğü korurken düzenli bağışı artırmak için bilgilendirme gibi uygulanabilir bir öneri sunmuştur. İrem'in önerisi uygun olmayan kişileri de bağışa zorlar; Umut ise hastanedeki kanın bağışçılardan geldiğini gözden kaçırır.",
    "celdiriciler": {
-    "A": "Bağışa sağlık durumu uygun olmayanların kan vermesi onların sağlığını tehlikeye atar; ayrıca kan bağışı ülkemizde gönüllülüğe dayanır.",
+    "B": "Bağışa sağlık durumu uygun olmayanların kan vermesi onların sağlığını tehlikeye atar; ayrıca kan bağışı ülkemizde gönüllülüğe dayanır.",
     "C": "Hastanelerdeki kan, gönüllülerin yaptığı bağışlardan gelir; bağış durursa stoklar kısa sürede tükenir.",
     "D": "Görüş bildirmek herkesin hakkıdır, ancak görüşlerin geçerliliği bilimsel bilgilere ve kanıtlara göre değerlendirilebilir."
    }
@@ -962,24 +982,26 @@
    "kazanim": "FB.7.3.4",
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "D-Y değerlendirme",
+   "tip": "gözlem yorumlama",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Fen bilimleri dersinde öğrenciler, kan bağışıyla ilgili kartlardaki ifadeleri doğru (D) ya da yanlış (Y) olarak işaretleyecek.\n\n**Kartlardaki ifadelerin 1'den 4'e doğru işaretlenmesi hangi seçenekte verilmiştir?**",
+   "kok": "Alyuvar torbaları bağıştan hastaya kadar 2-6 °C'ta tutulmalıdır. Isınan torba hastaya verilemez ve bağışçının emeği boşa gider. Bir eğitimde kan torbalarının taşınmasıyla ilgili üç durum gösteriliyor.\n\n**Hangi durumda bağışlanan kan kullanılamaz hâle gelebilir?**",
    "secenekler": [
-    "D, Y, Y, D",
-    "D, D, Y, D",
-    "Y, Y, D, D",
-    "D, Y, D, Y"
+    "Yalnız L",
+    "Yalnız K",
+    "K ve M",
+    "L ve M"
    ],
    "cevap": "A",
-   "cozum": "Bağıştan sonra vücut, kanın sıvı kısmını birkaç günde, alyuvarları birkaç haftada yeniler (1: D). Kan bağışı gönüllüdür ve ücret ödenmez (2: Y). Alyuvarlar yaklaşık 42 gün, kan pulcukları yalnız birkaç gün saklanabilir (3: Y). Bağışlanan kan tanımadığımız hastaların yaşamını kurtarabilir (4: D).",
+   "cozum": "L'de torbalar güneş alan bir arabanın koltuğunda, soğutucu olmadan durmaktadır; sıcaklıkları kısa sürede 6 °C'ı aşar. K'de buz aküleri bulunan yalıtımlı kutu, M'de buzdolabı torbaları soğuk tutar. Doğru taşıma ve saklama, bağışın hastaya ulaşması için bağışın kendisi kadar önemlidir.",
    "celdiriciler": {
-    "B": "2. kart yanlıştır; kan bağışı gönüllüdür ve bağışçıya ücret ödenmez.",
-    "C": "1. kart doğru, 3. kart yanlıştır; vücut kanı yeniler, kan bileşenleri ise sınırlı süre saklanabilir.",
-    "D": "3. kart yanlış, 4. kart doğrudur."
+    "B": "K'de torbalar buz aküleriyle birlikte yalıtımlı kutuya konmaktadır; soğuk kalırlar.",
+    "C": "Soğutmalı kutu da buzdolabı da torbaları soğuk tutar; ikisi de uygun koşuldur.",
+    "D": "L uygun değildir ama M'de torbalar buzdolabına yerleştirilmektedir; bu doğru saklama biçimidir."
    },
-   "gorsel": "gorseller/P32.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P78.png",
+   "gorsel_islev": "Öğrenci kan torbalarının hangi koşulda tutulduğunu yalnız görselden alır."
   },
   {
    "no": 42,
@@ -991,17 +1013,17 @@
    "baglam": true,
    "kok": "Komşu iki şehrin kan merkezleri farklı yöntemler uyguluyor: A şehri yalnız stok çok azaldığında büyük bir kampanya yapıyor, B şehri ise her ay düzenli bağış günleri düzenliyor. İki şehirdeki stokun kaç gün yeteceği altı ay boyunca izlenip grafiğe aktarıldı.\n\n**Grafiğe göre hangi yorum doğrudur?**",
    "secenekler": [
-    "B şehrinde stok her ay birbirine yakın kalmış; düzenli bağış ihtiyacı daha güvenli karşılamıştır.",
-    "A şehrinde stok her ay B şehrinden yüksektir.",
-    "A şehrinde kampanyadan sonra stok sürekli artmıştır.",
-    "İki şehirde de stok altı ay boyunca hiç değişmemiştir."
+    "B şehrinde her ay yapılan bağış, stoku daha dengeli tutmuştur.",
+    "A şehrinde stok, altı ayın tamamında B şehrinden yüksek kalmıştır.",
+    "A şehrinde stok, kampanyadan sonraki aylarda sürekli artmıştır.",
+    "B şehrinde stok, A şehrinin kampanya yaptığı ayda en aza inmiştir."
    ],
    "cevap": "A",
    "cozum": "Grafikte B şehrinde stok her ay 5-6 gün arasında kalmıştır. A şehrinde ise kampanya ayında stok 9 güne çıkmış, ardından kan bileşenleri sınırlı süre saklanabildiği ve kullanıldığı için 1 güne kadar düşmüştür. Düzenli bağış, ihtiyacın sürekli karşılanması açısından daha güvenlidir.",
    "celdiriciler": {
     "B": "A şehrinde stok yalnız 3. ve 4. aylarda B'den yüksektir; 1, 2, 5 ve 6. aylarda daha düşüktür.",
     "C": "A şehrinde stok 3. aydan sonra 6, 3 ve 1 güne düşmüştür.",
-    "D": "A şehrinde stok 1 ile 9 gün arasında büyük değişiklikler göstermiştir."
+    "D": "Kampanya 3. aydadır; B şehrinde o ay stok 6 gündür, yani en yüksek değerlerinden biridir."
    },
    "gorsel": "gorseller/P33.png"
   },
@@ -1015,10 +1037,10 @@
    "baglam": true,
    "kok": "İlçe sağlık müdürlüğü, 'Kan bağışı konusunda bilgilendirme yapılan mahallelerde bağışçı sayısı artar.' hipotezini sınamak istedi. Nüfusları birbirine yakın dört mahallenin ikisinde ev ev bilgilendirme yapıldı, diğer ikisinde yapılmadı.\n\n**Tablodaki veriler bu hipotezi nasıl değerlendirmeye olanak verir?**",
    "secenekler": [
-    "Hipotezi çürütür; bilgilendirme yapılmayan B mahallesinde de bağışçı sayısı artmıştır.",
-    "Hipotez sınanamaz; mahallelerin nüfusları birbirinden çok farklıdır.",
-    "Hipotezi destekler; bilgilendirme yapılan A ve C'de bağışçı sayısı belirgin artarken yapılmayan B ve D'de neredeyse değişmemiştir.",
-    "Hipotezi destekler; en çok bağışçı, bilgilendirme yapılmadan önce A mahallesindedir."
+    "Çürütür; bilgilendirme yapılmayan B mahallesinde de bağışçı sayısı artmıştır.",
+    "Sınanmasına izin vermez; mahallelerin nüfusları birbirinden çok farklıdır.",
+    "Destekler; bilgilendirilen iki mahallede bağışçı 25 ve 30 kişi artmıştır, ötekiler neredeyse aynıdır.",
+    "Destekler; bilgilendirmeden önce en çok bağışçı A mahallesindedir."
    ],
    "cevap": "C",
    "cozum": "Hipotezi sınamak için bilgilendirme yapılan ve yapılmayan mahallelerdeki değişim karşılaştırılır. A'da 40'tan 70'e (+30), C'de 35'ten 60'a (+25) artış olmuştur; B'de yalnız +2, D'de -1 değişim vardır. Nüfusların birbirine yakın olması karşılaştırmayı adil kılar; veriler hipotezi destekler.",
@@ -1062,16 +1084,16 @@
    "baglam": true,
    "kok": "Elif, okulunda asılacak kan bağışı afişlerinin velilerin bağış yapma isteğini artırıp artırmadığını araştırmak istiyor. Okulda aynı sayıda öğrencisi bulunan iki bina var ve iki binadaki velilerle de bağış gününden önce anket yapılacak.\n\n**Elif'in araştırmasını geçerli kılacak en uygun plan hangisidir?**",
    "secenekler": [
+    "Afişleri yalnız bir binaya asmalı, iki binadaki velilere aynı anketi aynı zamanda uygulayıp sonuçları karşılaştırmalı.",
     "Afişleri iki binaya da asmalı, ardından yalnız bir binadaki velilere anket uygulamalı.",
     "Afişleri bir binaya asmalı, o binada ankette farklı, diğer binada farklı sorular sormalı.",
-    "Afişleri yalnız bir binaya asmalı, iki binadaki velilere aynı anketi aynı zamanda uygulayıp sonuçları karşılaştırmalı.",
     "Hiç afiş asmadan iki binadaki velilere anket uygulamalı ve sonuca göre afişin etkili olduğuna karar vermeli."
    ],
-   "cevap": "C",
+   "cevap": "A",
    "cozum": "Afişin etkisini anlamak için afiş olan ve olmayan iki grup karşılaştırılmalıdır. Bu nedenle afiş yalnız bir binaya asılır; anket soruları, uygulama zamanı ve öğrenci sayısı gibi diğer koşullar iki binada aynı tutulur. Böylece iki binanın sonuçları arasındaki fark afişe bağlanabilir.",
    "celdiriciler": {
-    "A": "İki binaya da afiş asılırsa afiş olmayan bir karşılaştırma grubu kalmaz.",
-    "B": "Anketin soruları değiştirilirse sonuçlardaki fark afişten mi sorulardan mı kaynaklandığı anlaşılamaz.",
+    "B": "İki binaya da afiş asılırsa afiş olmayan bir karşılaştırma grubu kalmaz.",
+    "C": "Anketin soruları değiştirilirse sonuçlardaki fark afişten mi sorulardan mı kaynaklandığı anlaşılamaz.",
     "D": "Afiş hiç kullanılmazsa afişin etkisi hakkında bilgi elde edilemez."
    }
   },
@@ -1087,15 +1109,15 @@
    "secenekler": [
     "K",
     "L",
-    "N",
-    "M"
+    "M",
+    "N"
    ],
-   "cevap": "C",
+   "cevap": "D",
    "cozum": "Toplumsal dayanışma, insanların karşılık beklemeden birbirine destek olmasıdır. K'de afetten sonra bağış kuyruğu, L'de bağışlanan kanın bir hastaya verilmesi, M'de öğrencilerin bağış kampanyasını tanıtması dayanışmayı gösterir. N'de kişi kan sıkıntısı haberini duyduğu hâlde ilgisiz kalmaktadır; bu sahne dayanışmaya katkı göstermez.",
    "celdiriciler": {
     "A": "K'de insanlar afetten sonra tanımadıkları kişiler için bağışa gelmiştir; bu bir dayanışma örneğidir.",
     "B": "L'de bağışlanan kan bir hastaya ulaşmıştır; dayanışmanın sonucunu gösterir.",
-    "D": "M'de öğrenciler bağış kampanyasına bilgilendirme yaparak destek olmaktadır."
+    "C": "M'de öğrenciler bağış kampanyasına bilgilendirme yaparak destek olmaktadır."
    },
    "gorsel": "gorseller/P35.png"
   },
@@ -1105,22 +1127,23 @@
    "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
    "tip": "neden-sonuç",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Dokuz günlük bir tatilin ardından bir hastanenin kan bankasında alyuvar stokunun yeterli olduğu, ancak kan pulcuğu stokunun neredeyse tükendiği görüldü. Tatil boyunca bağış merkezlerine gelen bağışçı sayısı çok azalmıştı.\n\n**Bu durumun en olası nedeni hangisidir?**",
+   "kok": "Bir ilçede her hafta yapılan bağış sayısı değişmemiş, saklama süresi dolduğu için atılan hiçbir alyuvar torbası olmamıştır. Buna karşın alyuvar stoku her hafta biraz daha azalmaktadır.\n\n**Stoktaki azalmayı hangisi açıklar?**",
    "secenekler": [
-    "Tatilde bağış yapanlar yalnız alyuvar bağışlamış, kan pulcuğu bağışlamamıştır.",
-    "Kan pulcukları yalnız birkaç gün saklanabildiği için tatil öncesinde toplanan pulcukların süresi dolmuş ve yenileri gelmemiştir.",
-    "Kan pulcukları buzdolabında saklandığı için donarak bozulmuştur.",
-    "Tatil boyunca hastalara hiç alyuvar verilmediği için alyuvar stoku artmıştır."
+    "Bağışçıların vücudunun verdikleri kanı yenileyememesi",
+    "Kanın bileşenlerine ayrılırken alyuvarların yok olması",
+    "Hastalara bir haftada verilen kanın bağışlanandan çok olması",
+    "Bağışçıların bağıştan sonra yeterince dinlenmemesi"
    ],
-   "cevap": "B",
-   "cozum": "Kan pulcukları oda sıcaklığında yalnız yaklaşık beş gün saklanabilir; alyuvarlar ise buzdolabında yaklaşık 42 gün dayanır. Dokuz günlük tatilde bağış azalınca, tatil öncesi toplanan pulcukların süresi dolmuş ve yerine yenisi gelmemiştir. Bu durum, pulcuk stokunun ancak sürekli ve düzenli bağışla korunabileceğini gösterir.",
+   "cevap": "C",
+   "cozum": "Stok, giren ve çıkan kanın farkına bağlıdır. Giren miktar aynıdır ve süresi dolup atılan torba yoktur. O hâlde çıkan, yani hastalara verilen kan artmış ve gelen kanı geçmiştir. Stokun korunması için ihtiyaç arttığında bağışçı sayısının da artması gerekir.",
    "celdiriciler": {
-    "A": "Normal kan bağışında kişi bir ünite tam kan verir; bileşenler daha sonra laboratuvarda ayrılır.",
-    "C": "Kan pulcukları buzdolabında değil, oda sıcaklığında sürekli çalkalanarak saklanır.",
-    "D": "Alyuvar stokunun yeterli olması, alyuvarların yaklaşık 42 gün saklanabilmesiyle açıklanır; kullanılmadığına dair bir bilgi yoktur."
-   }
+    "A": "Vücut kanı yeniler; ayrıca bağış sayısının değişmediği verilmiştir, sorun bağışçılarda değildir.",
+    "B": "Bileşenlere ayırma alyuvarları yok etmez, ayrı torbada toplar.",
+    "D": "Dinlenmemek bağışçının sağlığını etkiler; merkezdeki torba sayısını değiştirmez."
+   },
+   "kurgu": "KG17"
   },
   {
    "no": 48,
@@ -1130,12 +1153,12 @@
    "tip": "mantıksal çelişki",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Sınıf tartışmasında Tolga şu iki cümleyi söylüyor:\n1. 'Kan üretilemediği için hastaların yaşamı tamamen bağışçılara bağlıdır.'\n2. 'Yine de benim bağış yapmama gerek yok; nasılsa başkaları bağış yapar.'\n\n**Tolga'nın görüşündeki çelişki en iyi hangi seçenekte açıklanmıştır?**",
+   "kok": "Sınıf tartışmasında Tolga şu iki cümleyi söylüyor:\n1. 'Kan üretilemediği için hastaların yaşamı tamamen bağışçılara bağlıdır.'\n2. 'Yine de benim bağış yapmama gerek yok; nasılsa başkaları bağış yapar.'\n\n**Tolga'nın görüşündeki çelişki hangisidir?**",
    "secenekler": [
-    "Kanın laboratuvarda üretilebildiğini söyleyip ardından üretilemediğini savunmaktadır.",
-    "Bağışın yalnız afetlerde gerektiğini söyleyip ardından her gün gerektiğini savunmaktadır.",
-    "Bağış yapmanın zorunlu olduğunu söyleyip ardından gönüllü olduğunu savunmaktadır.",
-    "Bağışın hayati olduğunu kabul ederken herkesin 'başkaları yapar' diye düşünmesi durumunda hiç bağış yapılmayacağını gözden kaçırmaktadır."
+    "Kanın üretilemediğini söylerken üretilebildiğini de savunması",
+    "Bağışın afette gerektiğini söylerken her gün gerektiğini savunması",
+    "Bağışın zorunlu olduğunu söylerken gönüllü olduğunu savunması",
+    "Bağışı hayati sayarken bu sorumluluğu başkalarına bırakması"
    ],
    "cevap": "D",
    "cozum": "Tolga birinci cümlede kanın üretilemediğini ve hastaların bağışçılara bağlı olduğunu kabul eder. İkinci cümlede ise sorumluluğu başkalarına bırakır. Herkes aynı şekilde düşünürse kimse bağış yapmaz; bu da Tolga'nın birinci cümlede kabul ettiği gerçekle çelişir.",
@@ -1156,15 +1179,15 @@
    "kok": "Dört gönüllü aynı sabah saat 10.00'da kan bağışı yapmak üzere randevu aldı. Çizimde gönüllülerin o sabah erken saatteki durumları gösterilmiştir.\n\n**Hangi gönüllü bağış için en uygun şekilde hazırlanmıştır?**",
    "secenekler": [
     "L",
-    "K",
     "M",
+    "K",
     "N"
    ],
-   "cevap": "B",
+   "cevap": "C",
    "cozum": "Bağış öncesinde dinlenmiş olmak, kahvaltı yapmak ve su içmek önerilir. K hem dinlenmiş hem de kahvaltısını yapıp su içmiştir. L hastadır, M uykusuzdur, N ise aç karnına yola çıkmıştır; bu kişilerin bağış sırasında ya da sonrasında sağlık sorunları yaşama olasılığı yüksektir.",
    "celdiriciler": {
     "A": "L ateşli ve hastadır; hasta kişiden kan alınmaz, iyileşmesi beklenir.",
-    "C": "M gece uyumamıştır; yorgun ve uykusuz kişilerde bağış sırasında baş dönmesi görülebilir.",
+    "B": "M gece uyumamıştır; yorgun ve uykusuz kişilerde bağış sırasında baş dönmesi görülebilir.",
     "D": "N kahvaltı yapmadan çıkmıştır; aç karnına bağış yapmak baş dönmesine yol açabilir."
    },
    "gorsel": "gorseller/P36.png"

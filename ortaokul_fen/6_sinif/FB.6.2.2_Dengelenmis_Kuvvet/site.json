@@ -1,1189 +1,1282 @@
 {
+ "kademe": "ortaokul",
+ "ders": "Fen Bilimleri",
+ "ders_kod": "fen",
+ "sinif": 6,
  "kazanim": "FB.6.2.2",
  "ad": "Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme",
  "sorular": [
   {
    "no": 1,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "durum",
+   "tip": "deney_yorumlama",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde duran bir arabaya iki kuvvet uygulanmaktadır.\n\n**Arabanın hareketi ile ilgili hangisi doğrudur?**",
+   "kok": "Aras, masadaki arabayı iki yandan iplerle çeken bir düzenek kuruyor. Kaplar özdeş, içlerindeki bilyeler de özdeştir. Aras üç denemede de arabayı önce parmağıyla tutuyor, sonra bırakıyor.\n\n**Araba hangi denemelerde bırakıldıktan sonra da durmaya devam eder?**",
    "secenekler": [
-    "Araba sağa hızlanır.",
-    "Kuvvetler dengelenmiştir; araba durmaya devam eder.",
-    "Araba sola hızlanır.",
-    "Araba yukarı kalkar."
+    "1 ve 3",
+    "Yalnız 1",
+    "Yalnız 2",
+    "1, 2 ve 3"
    ],
-   "cevap": "B",
-   "cozum": "Bileşke sıfır; duran cisim durur.",
+   "cevap": "A",
+   "cozum": "Arabayı çeken kuvvet, kaplardaki bilye sayısına bağlıdır. 1. denemede 3-3, 3. denemede 2-2 bilye vardır; iki yandaki kuvvetler eşit ve zıt yönlüdür, bileşke sıfırdır, araba durur. 2. denemede 4-2 bilye olduğundan araba sola doğru harekete geçer.",
    "celdiriciler": {
-    "A": "Kuvvetler eşittir.",
-    "C": "Kuvvetler eşittir.",
-    "D": "Kuvvetler yataydır."
+    "B": "Dengelenme için kaplarda çok bilye bulunması gerektiğini sanır; 3. denemede de iki yan eşittir.",
+    "C": "En çok bilyenin bir kapta toplanmasını denge sanır; iki yana farklı kuvvet etki eder.",
+    "D": "Üç denemede de iki yanda bilye olmasını yeterli sayar, sayılarını karşılaştırmaz."
    },
-   "gorsel": "gorseller/G01.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P01.png",
+   "gorsel_islev": "Kaplardaki bilye sayıları yalnız görselden bulunur."
   },
   {
    "no": 2,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "durum",
+   "tip": "hata_bulma",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde duran bir arabaya iki kuvvet uygulanmaktadır.\n\n**Arabanın hareketi ile ilgili hangisi doğrudur?**",
+   "kok": "Miray, duran bir arabaya zıt yönlerde kuvvet uyguladığı deneyde gözlemlerini tabloya geçiriyor. Sonradan bir satırdaki gözlemi yanlış yazdığını fark ediyor. Zeminin etkisi önemsizdir.\n\n**Yanlış yazılan gözlem hangi denemededir?**",
    "secenekler": [
-    "Dengelenmiş kuvvet etkisiyle durur.",
-    "Dengelenmemiş kuvvet etkisiyle sağa doğru harekete geçer.",
-    "Sola doğru harekete geçer.",
-    "Sabit süratle sola gider."
+    "1. deneme",
+    "2. deneme",
+    "3. deneme",
+    "4. deneme"
    ],
-   "cevap": "B",
-   "cozum": "Bileşke 7 N sağa.",
+   "cevap": "C",
+   "cozum": "Duran bir araba bileşke kuvvetin yönünde harekete geçer. 3. denemede sağa 4 N, sola 7 N uygulanmıştır; bileşke 3 N ve sola doğrudur. Bu yüzden gözlem 'sola hareket etti' olmalıdır. Öteki üç satır kuvvetlerle uyumludur.",
    "celdiriciler": {
-    "A": "Kuvvetler eşit değildir.",
-    "C": "Bileşke sağadır.",
-    "D": "Bileşke sağadır."
+    "A": "Kuvvet uygulanan her cismin hareket edeceğini sanır; eşit ve zıt kuvvetlerde araba durur.",
+    "B": "Sola doğru kuvvet de bulunduğu için arabanın sağa gidemeyeceğini düşünür; 9 N, 5 N'dan büyüktür.",
+    "D": "Kuvvetlerin küçük olmasını hareketin nedeni sanır; 3 N ile 3 N birbirini dengeler."
    },
-   "gorsel": "gorseller/G02.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P02.png",
+   "gorsel_islev": "Kuvvetler ve gözlemler yalnız tabloda bulunur."
   },
   {
    "no": 3,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "degisken_belirleme",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte bir arabanın konumunun zamanla değişimi verilmiştir.\n\n**Arabaya etki eden kuvvetler için hangisi söylenebilir?**",
+   "kok": "Ela, \"Dengelenmemiş kuvvetin büyüklüğü, duran bir kamyonun 2 saniyede aldığı yolu etkiler mi?\" sorusunu araştırıyor. Arkadaşları dört düzenek kurmuştur ve pulların hepsi özdeştir.\n\n**Ela bu soruya cevap bulmak için hangi iki düzeneği karşılaştırmalıdır?**",
    "secenekler": [
-    "Dengelenmemiştir; araba hızlanır.",
-    "Dengelenmemiştir; araba yavaşlar.",
-    "Dengelenmiştir; araba sabit süratle gider.",
-    "Arabaya kuvvet etki etmez; araba durur."
+    "2 ve 3",
+    "2 ve 4",
+    "1 ve 2",
+    "1 ve 4"
    ],
    "cevap": "C",
-   "cozum": "Her saniye 2 m; sabit sürat, bileşke sıfır.",
+   "cozum": "Araştırma sorusunda değiştirilecek olan, çeken kuvvettir; kamyon ve zemin aynı kalmalıdır. 1 ve 2'de kamyon boş, zemin ahşaptır; yalnız pul sayısı 1'den 3'e çıkmıştır. Öteki eşleştirmelerde zemin ya da yük değiştiği için sorunun cevabı bulunamaz.",
    "celdiriciler": {
-    "A": "Eşit sürelerde eşit yol alınır.",
-    "B": "Konum düzgün artar.",
-    "D": "Araba hareket etmektedir."
+    "A": "Bu iki düzenekte pul sayısı aynıdır; değişen kuvvet değil, zemindir.",
+    "B": "Pul sayıları aynıdır; değişen, kamyonun yüküdür.",
+    "D": "Pul sayısı değişir ama kamyona tuğla da eklenmiştir; sonucun nedeni ayırt edilemez."
    },
-   "gorsel": "gorseller/G03.png"
+   "kurgu": "KG11",
+   "gorsel": "gorseller/P03.png",
+   "gorsel_islev": "Pul sayısı, zemin ve yük yalnız görselde görülür."
   },
   {
    "no": 4,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "grafikli",
-   "tip": "grafik",
-   "zorluk": "zor",
+   "tip": "grafik_yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte bir arabanın konumunun zamanla değişimi verilmiştir.\n\n**Bu arabaya etki eden kuvvetler için hangisi söylenebilir?**",
+   "kok": "Bir grup öğrenci, duran bir arabaya her denemede farklı bir bileşke kuvvet uyguluyor. Arabanın 2 saniyede aldığı yolu ölçüp grafiği çiziyor. Araba ve zemin hiç değişmiyor.\n\n**Grafik hangi çıkarımı destekler?**",
    "secenekler": [
-    "Dengelenmemiştir; araba hızlanmaktadır.",
-    "Dengelenmiştir; araba sabit süratle gider.",
-    "Dengelenmiştir; araba durur.",
-    "Dengelenmemiştir; araba yavaşlamaktadır."
+    "Dengelenmemiş kuvvet büyüdükçe araba aynı yolu daha uzun sürede alır.",
+    "Dengelenmiş kuvvetlerin etkisindeki araba da az da olsa yol alır.",
+    "Arabanın kütlesi büyüdükçe aynı sürede aldığı yol da artar.",
+    "Dengelenmemiş kuvvet büyüdükçe araba aynı sürede daha uzun yol alır."
    ],
-   "cevap": "A",
-   "cozum": "Her saniye alınan yol artıyor: 1, 3, 5, 7, 9 m.",
+   "cevap": "D",
+   "cozum": "Yatay eksende bileşke kuvvet, düşey eksende 2 saniyede alınan yol vardır. Kuvvet 0, 1, 2, 3 N olurken yol 0, 20, 40, 60 cm olmuştur. Kuvvet büyüdükçe yol artmıştır. Kütle hiç değişmediği için onunla ilgili sonuç çıkarılamaz.",
    "celdiriciler": {
-    "B": "Alınan yol her saniye artar.",
-    "C": "Araba hareketlidir.",
-    "D": "Alınan yollar artıyor."
+    "A": "Çubukların uzamasını sürenin uzaması sanır; grafikte süre sabittir, yol değişir.",
+    "B": "0 N'luk denemeyi okumaz; bu denemede alınan yol 0 cm'dir.",
+    "C": "Yatay eksendeki kuvveti kütle sanır; deneyde kütle değiştirilmemiştir."
    },
-   "gorsel": "gorseller/G04.png"
+   "kurgu": "KG18",
+   "gorsel": "gorseller/P04.png",
+   "gorsel_islev": "Kuvvet ve yol değerleri yalnız grafikte verilir."
   },
   {
    "no": 5,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "degisken_belirleme",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte bir arabanın süratinin zamanla değişimi verilmiştir.\n\n**Arabaya etki eden bileşke kuvvet için hangisi doğrudur?**",
+   "kok": "Bahar, \"Bileşke kuvvet büyüdükçe duran bir bilye 3 saniyede daha uzun yol alır.\" hipotezini sınamak istiyor. Her denemede bilyeye farklı kuvvet uyguluyor, aynı bilyeyi ve aynı masayı kullanıyor.\n\n**Bu deneyde bağımlı değişken hangisidir?**",
    "secenekler": [
-    "Hareket yönündedir.",
-    "Hareketin tersine yöneliktir.",
-    "Sıfırdır.",
-    "Sürekli artmaktadır."
+    "Bilyeye uygulanan kuvvet",
+    "Bilyenin kütlesi",
+    "Bilyenin aldığı yol",
+    "Masanın yüzeyi"
    ],
    "cevap": "C",
-   "cozum": "Sabit sürat, dengelenmiş kuvvetler.",
+   "cozum": "Bağımsız değişken araştırmacının değiştirdiği, bağımlı değişken bu değişikliğe göre ölçülen büyüklüktür. Bahar bileşke kuvveti değiştirir, bilyenin 3 saniyede aldığı yolu ölçer. Bilye ve masa sabit tutulur. Bu yüzden bağımlı değişken alınan yoldur.",
    "celdiriciler": {
-    "A": "Sürat artardı.",
-    "B": "Sürat azalırdı.",
-    "D": "Sürat değişirdi."
+    "A": "Bahar'ın her denemede değiştirdiği kuvveti, sonucu gösteren değişken sanır; bu bağımsız değişkendir.",
+    "B": "Aynı bilye kullanıldığı için sabit tutulan bir değişkeni sonuç sanır.",
+    "D": "Sonucu etkileyebilecek her şeyi bağımlı değişken sayar; masa hiç değiştirilmemiştir."
    },
-   "gorsel": "gorseller/G05.png"
+   "kurgu": "KG9"
   },
   {
    "no": 6,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "dengeleyici",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte bir arabanın süratinin zamanla değişimi verilmiştir.\n\n**Bu harekete neden olan kuvvetler için hangisi doğrudur?**",
+   "kok": "Maketçi Hakan, rayda duran vagona aynı doğrultuda üç kuvvet uyguluyor. Dördüncü bir kuvvet daha ekleyerek vagonun durmaya devam etmesini sağlayacaktır.\n\n**Hakan hangi kuvveti eklemelidir?**",
    "secenekler": [
-    "Dengelenmiş; bileşke sıfırdır.",
-    "Dengelenmemiş; bileşke hareketin tersinedir.",
-    "Arabaya hiç kuvvet etki etmemektedir.",
-    "Dengelenmemiş; bileşke hareket yönündedir."
+    "12 N, sağa",
+    "20 N, sola",
+    "12 N, sola",
+    "9 N, sola"
    ],
-   "cevap": "D",
-   "cozum": "Sürat artıyor; bileşke hareket yönünde.",
+   "cevap": "C",
+   "cozum": "Sağa toplam 13 + 3 = 16 N, sola 4 N uygulanır; bileşke 12 N ve sağa doğrudur. Dengeleyici kuvvet, bileşkeyle eşit büyüklükte ve zıt yönlüdür: 12 N, sola. Bu kuvvet eklenince iki yan da 16 N olur ve bileşke sıfırlanır.",
    "celdiriciler": {
-    "A": "Sürat sabit olurdu.",
-    "B": "Sürat azalırdı.",
-    "C": "Sürat değişmezdi."
+    "A": "Bileşkenin büyüklüğünü doğru bulur ama dengeleyici kuvveti onunla aynı yönde alır.",
+    "B": "Üç kuvveti yönlerine bakmadan toplar: 13 + 3 + 4.",
+    "D": "Yalnız 13 N ile 4 N'un farkını alır, sağa olan 3 N'u unutur."
    },
-   "gorsel": "gorseller/G06.png"
+   "kurgu": "KG6",
+   "gorsel": "gorseller/P06.png",
+   "gorsel_islev": "Kuvvetlerin yönü ve büyüklüğü yalnız çizimde yer alır."
   },
   {
    "no": 7,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "siniflama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte bir arabanın süratinin zamanla değişimi verilmiştir.\n\n**Bu harekete neden olan bileşke kuvvet için hangisi doğrudur?**",
+   "kok": "Selin, poster hazırlarken dört fotoğrafı iki gruba ayıracaktır: dengelenmiş kuvvetlerin etkisinde duran cisimler ve dengelenmemiş kuvvetin etkisiyle harekete geçen cisimler.\n\n**Dengelenmiş kuvvetler grubuna hangi fotoğraflar konmalıdır?**",
    "secenekler": [
-    "Hareketin tersine yöneliktir; araba yavaşlar.",
-    "Hareket yönündedir; araba hızlanır.",
-    "Sıfırdır; araba sabit süratle gider.",
-    "Sıfırdır; araba durur."
+    "1 ve 3",
+    "2 ve 4",
+    "Yalnız 1",
+    "1, 3 ve 4"
    ],
    "cevap": "A",
-   "cozum": "Sürat azalıyor; bileşke harekete zıt.",
+   "cozum": "Vazo rafta, lamba tavanda hareketsizdir. Ağırlıkları aşağı, raf ve kordon ise yukarı doğru eşit kuvvet uygular; kuvvetler dengelenmiştir. Topa ayak vurmuş, kızağı at çekmeye başlamıştır; ikisi de dengelenmemiş kuvvetle harekete geçmektedir.",
    "celdiriciler": {
-    "B": "Sürat azalıyor.",
-    "C": "Sürat değişiyor.",
-    "D": "Araba yavaşlayarak durur."
+    "B": "Kuvvetin yalnız hareket başlatınca dengelendiğini düşünür, grupları ters kurar.",
+    "C": "Asılı lambaya yer çekimi etki ettiği için dengelenmediğini sanır; ip onu yukarı çeker.",
+    "D": "Kızak yavaş hareket ettiği için duruyormuş gibi düşünür; arkasındaki iz harekete geçtiğini gösterir."
    },
-   "gorsel": "gorseller/G07.png"
+   "kurgu": "KG14",
+   "gorsel": "gorseller/P07.png",
+   "gorsel_islev": "Cisimlerin durup durmadığı yalnız görselden anlaşılır."
   },
   {
    "no": 8,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "deney",
-   "zorluk": "kolay",
+   "tip": "veri_yorumlama",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda bir arabayla yapılan iki denemenin sonuçları verilmiştir.\n\n**Soru işaretli yere yazılması beklenen gözlem hangisidir?**",
+   "kok": "Fen öğretmeninin yardımıyla kurulan rayda bir ekip, her kuvvet için üç ölçüm yapıyor. Değerler ekrana yazılınca ekip başkanı, bir ölçümün hatalı yapıldığını ve yinelenmesi gerektiğini söylüyor.\n\n**Hangi ölçüm yinelenmelidir?**",
    "secenekler": [
-    "Araba durdu.",
-    "Araba sola doğru hareket etti.",
-    "Araba sağa doğru hareket etti.",
-    "Araba yukarı kalktı."
+    "4 N'un 2. ölçümü",
+    "2 N'un 2. ölçümü",
+    "6 N'un 1. ölçümü",
+    "4 N'un 3. ölçümü"
    ],
-   "cevap": "C",
-   "cozum": "Bileşke 5 N sağa.",
+   "cevap": "A",
+   "cozum": "Aynı kuvvetle yapılan ölçümler birbirine yakın çıkmalıdır. 2 N'da 40-42, 6 N'da 119-121 cm arasındadır. 4 N'da ise 80 ve 81 cm'nin yanında 52 cm vardır; bu değer ötekilerden yaklaşık 30 cm farklıdır. Araba bu denemede bir engele takılmış ya da süre yanlış ölçülmüş olabilir.",
    "celdiriciler": {
-    "A": "Kuvvetler dengelenmemiştir.",
-    "B": "Bileşke sağadır.",
-    "D": "Kuvvetler yataydır."
+    "B": "Kendi satırındaki en küçük değeri hata sanır; 40 cm, 41 ve 42 cm'ye çok yakındır.",
+    "C": "Tablodaki en büyük sayıyı hata sayar; 121 cm, öteki iki ölçümle uyumludur.",
+    "D": "Hatayı doğru satırda arar ama öteki ölçümlerle uyuşan 81 cm'yi seçer."
    },
-   "gorsel": "gorseller/G08.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P08.png",
+   "gorsel_islev": "Ölçümlerin birbirine yakınlığı yalnız tablodan görülür."
   },
   {
    "no": 9,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "veri",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "gorus_degerlendirme",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda bir arabanın konum ölçümleri verilmiştir.\n\n**Bu ölçümlere göre arabaya etki eden kuvvetler için hangisi doğrudur?**",
+   "kok": "Müze gezisinde öğrenciler, salonun ortasında yıllardır duran taş heykeli konuşuyor.\nBeril: \"Heykele hiç kuvvet etki etmiyor, bu yüzden duruyor.\"\nTimur: \"Heykele kuvvetler etki ediyor ama bunların bileşkesi sıfır.\"\nOkan: \"Heykele yalnız ağırlığı etki ediyor, taş ağır olduğu için duruyor.\"\n\n**Hangi öğrencinin düşüncesi doğrudur?**",
    "secenekler": [
-    "Dengelenmemiştir; araba hızlanır.",
-    "Dengelenmemiştir; araba yavaşlar.",
-    "Dengelenmiştir; araba sabit süratle hareket eder.",
-    "Araba durmaktadır."
+    "Yalnız Beril",
+    "Beril ve Timur",
+    "Timur ve Okan",
+    "Yalnız Timur"
    ],
-   "cevap": "C",
-   "cozum": "Eşit sürede eşit yol: sabit sürat.",
+   "cevap": "D",
+   "cozum": "Heykelin ağırlığı aşağı, zeminin uyguladığı kuvvet yukarı doğrudur. Bu iki kuvvet eşit büyüklükte ve zıt yönlüdür; bileşke sıfırdır, heykel durur. Kuvvetlerin olmaması ile dengelenmesi aynı şey değildir. Timur'un düşüncesi doğrudur.",
    "celdiriciler": {
-    "A": "Her saniye 3 m alınmıştır.",
-    "B": "Her saniye 3 m alınmıştır.",
-    "D": "Konum değişmektedir."
+    "A": "Duran cisme kuvvet etki etmediğini sanır; heykelin ağırlığı vardır, zemin de onu yukarı iter.",
+    "B": "Bileşkenin sıfır olmasını hiç kuvvet olmaması ile aynı sayar.",
+    "C": "Zeminin yukarı doğru uyguladığı kuvveti unutur; yalnız ağırlık etki etse heykel aşağı hareket ederdi."
    },
-   "gorsel": "gorseller/G09.png"
+   "kurgu": "KG10"
   },
   {
    "no": 10,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "veri",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "neden_sonuc",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Tabloda bir arabanın sürat ölçümleri verilmiştir.\n\n**Bu ölçümlere göre hangisi doğrudur?**",
+   "kok": "Pınar, balkonda tavana asılı duran boş saksının ipini kesiyor. Saksının altına bir minder koymuştur. İp kesilmeden önceki ve kesildikten sonraki durum aşağıdadır.\n\n**Saksının 2. durumda hareket etmesinin nedeni hangisidir?**",
    "secenekler": [
-    "Arabaya dengelenmiş kuvvetler etki eder.",
-    "Araba yavaşlamaktadır.",
-    "Arabanın sürati değişmemektedir.",
-    "Arabaya dengelenmemiş kuvvetler etki eder; araba hızlanır."
+    "İp kesilince saksının ağırlığı artmış, bu yüzden aşağı doğru inmiştir.",
+    "İpin yukarı doğru kuvveti kalkmış, saksının ağırlığı dengelenmemiştir.",
+    "İp kesilince saksıya etki eden bütün kuvvetler ortadan kalkmıştır.",
+    "Minder saksıyı kendine doğru çekmiş, ipin kuvvetini yenmiştir."
    ],
-   "cevap": "D",
-   "cozum": "Sürat her saniye 2 m/s artıyor.",
+   "cevap": "B",
+   "cozum": "1. durumda ip saksıyı yukarı, yer çekimi aşağı eşit büyüklükte kuvvetle çeker; saksı durur. İp kesilince yukarı doğru kuvvet ortadan kalkar ama ağırlık aynen kalır. Dengelenmemiş ağırlık, saksıyı aşağı doğru harekete geçirir.",
    "celdiriciler": {
-    "A": "Sürat değişmektedir.",
-    "B": "Sürat artmaktadır.",
-    "C": "Sürat artmaktadır."
+    "A": "Düşmeyi ağırlığın artmasına bağlar; saksı aynıdır, ağırlığı değişmemiştir.",
+    "C": "Yalnız ipin kuvveti kalkar; hiç kuvvet kalmasaydı duran saksı hareket etmezdi.",
+    "D": "Cismin vardığı yeri hareketin nedeni sanır; saksıyı aşağı çeken yer çekimidir."
    },
-   "gorsel": "gorseller/G10.png"
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P10.png",
+   "gorsel_islev": "İpin gergin ve kesik olduğu durumlar görselde görülür."
   },
   {
    "no": 11,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "durum",
-   "zorluk": "kolay",
+   "tip": "deney_tasarimi",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde yerde duran bir kutuya iki kuvvet uygulanmaktadır.\n\n**Kutunun durumu ile ilgili hangisi doğrudur?**",
+   "kok": "Sınıfta \"Dengelenmiş kuvvetler, duran bir cismi harekete geçirmez.\" hipotezi sınanacaktır. Dört grup birer deney planı hazırlamış ve planlarını tabloya yazmıştır.\n\n**Hipotezi sınamak için hangi plan uygundur?**",
    "secenekler": [
-    "Sağa hareket eder.",
-    "Sola hareket eder.",
-    "Durmaya devam eder.",
-    "Hızlanarak sola gider."
+    "1. plan",
+    "2. plan",
+    "3. plan",
+    "4. plan"
    ],
-   "cevap": "C",
-   "cozum": "Bileşke sıfırdır.",
+   "cevap": "B",
+   "cozum": "Hipotezi sınayan planda üç koşul bulunmalıdır: kuvvetler eşit ve zıt yönlü olmalı, cisim başta durmalı, harekete geçip geçmediği kaydedilmelidir. Bu üç koşulu yalnız 2. plan sağlar. Öteki planların her birinde koşullardan biri eksiktir.",
    "celdiriciler": {
-    "A": "Kuvvetler eşittir.",
-    "B": "Kuvvetler eşittir.",
-    "D": "Bileşke sıfırdır."
+    "A": "Kuvvetlerin eşit olmasını yeterli sayar; araba elle itildiği için başlangıçta durmamaktadır.",
+    "C": "Arabanın durmasına bakar; kuvvetler 8 N ve 5 N olduğundan dengelenmemiştir.",
+    "D": "Kuvvetler ve başlangıç uygundur ama renk ile boy, arabanın hareket edip etmediğini göstermez."
    },
-   "gorsel": "gorseller/G11.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P11.png",
+   "gorsel_islev": "Planların koşulları yalnız tabloda verilir."
   },
   {
    "no": 12,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "varsayim",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte K ve L arabalarının konum-zaman değişimi verilmiştir.\n\n**Arabalara etki eden kuvvetler için hangisi doğrudur?**",
+   "kok": "Tuna, depodaki ağır sandığı 40 N büyüklüğünde yatay kuvvetle itiyor ama sandık yerinden oynamıyor. Tuna itmeyi 55 N'a çıkarıyor, sandık yine hareket etmiyor.\n\n**Tuna 55 N ile iterken zeminin sandığa uyguladığı sürtünme kuvveti nasıldır?**",
    "secenekler": [
-    "K'ye dengelenmemiş, L'ye dengelenmiş kuvvetler etki eder.",
-    "İkisine de dengelenmiş kuvvetler etki eder.",
-    "K'ye dengelenmiş, L'ye dengelenmemiş kuvvetler etki eder.",
-    "İkisine de dengelenmemiş kuvvetler etki eder."
+    "40 N, itmeye zıt yönde",
+    "55 N, itme ile aynı yönde",
+    "55 N'dan büyük, zıt yönde",
+    "55 N, itmeye zıt yönde"
    ],
-   "cevap": "C",
-   "cozum": "K düzgün, L hızlanarak ilerler.",
+   "cevap": "D",
+   "cozum": "Sandık durduğuna göre yatay kuvvetlerin bileşkesi sıfırdır. Tuna 55 N ile iterken sürtünme de 55 N olmalı ve zıt yönde etki etmelidir. 40 N ile iterken sürtünme 40 N'dur; sandık hareket etmediği sürece sürtünme itme kuvvetini dengeler.",
    "celdiriciler": {
-    "A": "K sabit süratlidir.",
-    "B": "L hızlanır.",
-    "D": "K sabit süratlidir."
+    "A": "Sürtünmenin ilk denemedeki değerinde kaldığını sanır; o durumda 15 N'luk bileşke sandığı hareket ettirirdi.",
+    "B": "Büyüklüğü bulur ama sürtünmenin itmeyi desteklediğini düşünür.",
+    "C": "Durmayı sürtünmenin itmeyi yenmesi sanır; daha büyük olsaydı bileşke sıfır olmazdı."
    },
-   "gorsel": "gorseller/G12.png"
+   "kurgu": "KG5"
   },
   {
    "no": 13,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "değişken",
-   "zorluk": "orta",
+   "tip": "hata_bulma",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Tabloda bir deneydeki değişkenler verilmiştir.\n\n**Bu deneyde bağımsız değişken hangisidir?**",
+   "kok": "Gökçe, deney raporunu V diyagramı biçiminde hazırlıyor. Bilgi notlarını diyagrama yapıştırırken iki notun yerini birbirine karıştırıyor.\n\n**Gökçe hangi iki bölümdeki notların yerini değiştirmelidir?**",
    "secenekler": [
-    "Sola çeken kuvvet",
-    "Sağa çeken kuvvet",
-    "Arabanın hareketi",
-    "Arabanın rengi"
+    "Kavramlar ile kayıtlar",
+    "Odak sorusu ile düzenek",
+    "Kavramlar ile odak sorusu",
+    "Kayıtlar ile düzenek"
    ],
-   "cevap": "B",
-   "cozum": "Değiştirilen değişken bağımsızdır.",
+   "cevap": "D",
+   "cozum": "Kayıtlar bölümünde deneyde ölçülen değerler, düzenek bölümünde kullanılan araçlar bulunur. Gökçe araçları (araba, ip, makara) kayıtlara, ölçümleri (2 N ile 30 cm, 4 N ile 60 cm) düzeneğe yapıştırmıştır. Bu iki not yer değiştirmelidir.",
    "celdiriciler": {
-    "A": "Sabit tutulmuştur.",
-    "C": "Bağımlı değişkendir.",
-    "D": "Deneyle ilgisi yoktur."
+    "A": "Deney araçlarını kavram sanır; bileşke kuvvet ve dengelenmiş kuvvet doğru yerdedir.",
+    "B": "Ölçüm değerlerinin soruda yer alacağını düşünür; araştırılan soru doğru yazılmıştır.",
+    "C": "Kavramlar ve soru birbirine benzediği için karıştığını sanır; ikisi de yerindedir."
    },
-   "gorsel": "gorseller/G13.png"
+   "kurgu": "KG12",
+   "gorsel": "gorseller/P13.png",
+   "gorsel_islev": "Notların nereye yapıştırıldığı yalnız diyagramda görülür."
   },
   {
    "no": 14,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "durum",
+   "tip": "varsayim",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde sağa doğru 4 m/s süratle giden bir arabaya iki kuvvet etki etmektedir.\n\n**Arabanın hareketi nasıl devam eder?**",
+   "kok": "Kargo taşıyan bir drone havada hareketsiz duruyor. Drone'un ağırlığı 18 N, paketin ağırlığı 7 N'dur. Drone pervanelerin gücünü değiştirmeden paketi bırakıyor.\n\n**Paket bırakıldığı anda drone'a etki eden bileşke kuvvet nedir ve drone nasıl hareket eder?**",
    "secenekler": [
-    "Hemen durur.",
-    "4 m/s sabit süratle sağa gitmeye devam eder.",
-    "Hızlanır.",
-    "Sola döner."
+    "0 N; drone havada durmaya devam eder.",
+    "18 N aşağı; drone alçalmaya başlar.",
+    "7 N yukarı; drone yükselmeye başlar.",
+    "25 N yukarı; drone yükselmeye başlar."
    ],
-   "cevap": "B",
-   "cozum": "Dengelenmiş kuvvetler; sabit sürat.",
+   "cevap": "C",
+   "cozum": "Drone paketle birlikte dururken pervanelerin yukarı kuvveti toplam ağırlığa eşittir: 18 + 7 = 25 N. Paket bırakılınca aşağı doğru yalnız 18 N kalır. Bileşke 25 − 18 = 7 N yukarı olur; drone dengelenmemiş kuvvetle yükselmeye başlar.",
    "celdiriciler": {
-    "A": "Bileşke sıfırsa sürat değişmez.",
-    "C": "Bileşke sıfırdır.",
-    "D": "Bileşke sıfırdır."
+    "A": "Pervanelerin gücü değişmediği için dengenin süreceğini sanır, paketin ağırlığının kalktığını hesaba katmaz.",
+    "B": "Yalnız drone'un ağırlığını düşünür, pervanelerin yukarı kuvvetini unutur.",
+    "D": "Yönü bulur ama drone'un kendi ağırlığını çıkarmaz."
    },
-   "gorsel": "gorseller/G14.png"
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P14.png",
+   "gorsel_islev": "Paketin drone'a asılı ve drone'un havada olduğu görselden anlaşılır."
   },
   {
    "no": 15,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "araç",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda bir kuvvet-hareket deneyinde kullanılan araçlar verilmiştir.\n\n**Soru işaretli yere ne yazılmalıdır?**",
+   "kok": "Özdeş K, L, M ve N arabaları aynı masada durmaktadır. Her birine zıt yönlerde iki kuvvet uygulanıyor ve 2 saniye sonra aldıkları yollar ölçülüyor.\n\n**Grafikteki kuvvetlere göre**\n\nI. K durmaya devam eder.\nII. L, M'den daha uzun yol alır.\nIII. N, L ile aynı yönde hareket eder.\n\n**ifadelerinden hangileri doğrudur?**",
    "secenekler": [
-    "Kuvvet",
-    "Kütle",
-    "Sıcaklık",
-    "Hacim"
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "cozum": "Dinamometre kuvvet ölçer.",
+   "cevap": "B",
+   "cozum": "K'de 8 − 8 = 0'dır, araba durur; I doğrudur. L'de bileşke 10 − 4 = 6 N sağa, M'de 9 − 6 = 3 N soladır; özdeş arabalarda büyük bileşke daha uzun yol aldırır, II doğrudur. N'de 7 − 5 = 2 N soladır; L ise sağa gider, III yanlıştır.",
    "celdiriciler": {
-    "B": "Terazi ile ölçülür.",
-    "C": "Termometre ile ölçülür.",
-    "D": "Dereceli kapla ölçülür."
+    "A": "Yolun bileşkeye bağlı olduğunu görmez; M'nin sola kuvveti büyük diye daha uzun yol alacağını sanır.",
+    "C": "N'nin iki kuvvetini karşılaştırmaz, L gibi sağa gideceğini düşünür.",
+    "D": "K'ye kuvvet uygulandığı için hareket edeceğini sanır, N'nin yönünü de ters bulur."
    },
-   "gorsel": "gorseller/G15.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P15.png",
+   "gorsel_islev": "Arabalara uygulanan kuvvetler yalnız grafikten okunur."
   },
   {
    "no": 16,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "veri",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "olcme",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte bir arabayla yapılan 4 denemedeki bileşke kuvvetler verilmiştir. Araba her denemede başlangıçta durmaktadır.\n\n**Hangi denemede araba hareket etmez?**",
+   "kok": "Barış, aynı arabaya önce 3 N, sonra 6 N büyüklüğünde bileşke kuvvet uyguluyor. Hangi kuvvetin arabayı daha çok etkilediğini ölçümle göstermek istiyor.\n\n**Barış her denemede neyi ölçmelidir?**",
    "secenekler": [
-    "2",
-    "3",
-    "4",
-    "1"
+    "Arabanın deneyden önceki kütlesini",
+    "Arabanın durduğu masanın uzunluğunu",
+    "Arabanın tekerleklerinin kaç tane olduğunu",
+    "Arabanın 2 saniyede ne kadar yol aldığını"
    ],
    "cevap": "D",
-   "cozum": "Bileşke sıfır olan 1. deneme.",
+   "cozum": "Kuvvetin etkisi arabanın hareketinde görülür. Aynı sürede alınan yol ölçülürse iki kuvvetin etkisi sayılarla karşılaştırılabilir. Kütle, masanın boyu ve tekerlek sayısı iki denemede de aynıdır; bunlar kuvvetin etkisini göstermez.",
    "celdiriciler": {
-    "A": "Bileşke 3 N'dir.",
-    "B": "Bileşke 6 N'dir.",
-    "C": "Bileşke 9 N'dir."
+    "A": "Sonucu etkileyebilecek bir özelliği sonuç sanır; aynı araba kullanıldığı için kütle değişmez.",
+    "B": "Yol ölçümünü masanın boyuyla karıştırır; bu değer iki denemede de aynıdır.",
+    "C": "Arabayı tanımaya yönelik bilgiyi ölçüm sayar; hareket hakkında bilgi vermez."
    },
-   "gorsel": "gorseller/G16.png"
+   "kurgu": "KG9"
   },
   {
    "no": 17,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "veri",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "deney_yorumlama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte bir arabaya uygulanan bileşke kuvvet ile 2 saniyedeki sürat artışı arasındaki ilişki verilmiştir.\n\n**Bu deneyden ulaşılabilecek sonuç hangisidir?**",
+   "kok": "Duran üç arabanın her birine sabit kuvvetler uygulanıyor. Arabaların altındaki damlalık, saniyede bir damla boya bırakıyor. İzler, arabaların beş saniyelik hareketini gösteriyor.\n\n**İzlere göre arabalara etki eden bileşke kuvvetler hangisinde doğru verilmiştir?**",
    "secenekler": [
-    "Bileşke kuvvet arttıkça sürat değişimi azalır.",
-    "Bileşke kuvvetin sürate etkisi yoktur.",
-    "Bileşke kuvvet arttıkça sürat değişimi artar.",
-    "Bileşke kuvvet sıfırken sürat en çok artar."
+    "K: sıfır, L: sağa, M: sola",
+    "K: sağa, L: sıfır, M: sıfır",
+    "K: sıfır, L: sola, M: sağa",
+    "K: sıfır, L: sağa, M: sağa"
    ],
-   "cevap": "C",
-   "cozum": "Doğrusal artan ilişki.",
+   "cevap": "A",
+   "cozum": "K'nin bütün damlaları aynı yere düşmüştür; araba durmuş, bileşke kuvvet sıfırdır. L soldaki yeşil çizgiden başlayıp sağa, M sağdaki çizgiden başlayıp sola gitmiştir. Duran araba bileşke kuvvetin yönünde harekete geçtiğinden L'de bileşke sağa, M'de sola doğrudur.",
    "celdiriciler": {
-    "A": "Grafik artandır.",
-    "B": "İlişki vardır.",
-    "D": "Sıfırda artış yoktur."
+    "B": "Damlaların bir arada olmasını büyük kuvvete, yayılmasını dengeye bağlar.",
+    "C": "L ve M'nin yeşil başlangıç çizgilerine bakmaz, hareket yönlerini ters okur.",
+    "D": "M'nin de soldan başladığını sanır; başlangıç çizgisi sağ uçtadır."
    },
-   "gorsel": "gorseller/G17.png"
+   "kurgu": "KG7",
+   "gorsel": "gorseller/P17.png",
+   "gorsel_islev": "Damlaların yeri ve başlangıç çizgileri yalnız çizimde görülür."
   },
   {
    "no": 18,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "bileşke yorumu",
+   "tip": "gorsel_yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde duran K cismine iki kuvvet uygulanmaktadır.\n\n**K'nin hareketi ile ilgili hangisi doğrudur?**",
+   "kok": "Yusuf, iki halka mıknatısı bir kaleme geçiriyor. Bıraktığında üstteki mıknatıs aşağıdaki gibi hareketsiz kalıyor. Üstteki mıknatısın ağırlığı 2 N'dur.\n\n**Üstteki mıknatısa etki eden kuvvetlerle ilgili hangisi doğrudur?**",
    "secenekler": [
-    "Durur.",
-    "5 N'lik bileşke etkisiyle sağa hızlanarak hareket eder.",
-    "Sola sabit süratle gider.",
-    "13 N'lik bileşke etkisiyle sağa gider."
+    "Alttaki mıknatıs onu yukarı doğru 2 N ile iter.",
+    "Alttaki mıknatıs onu 2 N'dan büyük kuvvetle iter.",
+    "Alttaki mıknatıs onu aşağı doğru 2 N ile çeker.",
+    "Havada durduğu için ona hiçbir kuvvet etki etmez."
    ],
-   "cevap": "B",
-   "cozum": "9 − 4 = 5 N sağa.",
+   "cevap": "A",
+   "cozum": "Üstteki mıknatıs hiçbir yere değmeden durmaktadır. Ağırlığı onu 2 N ile aşağı çeker. Hareketsiz kaldığına göre bileşke sıfırdır; alttaki mıknatıs onu 2 N ile yukarı iter. İtme daha büyük olsaydı mıknatıs yükselirdi, daha küçük olsaydı inerdi.",
    "celdiriciler": {
-    "A": "Kuvvetler dengelenmemiştir.",
-    "C": "Bileşke sağadır.",
-    "D": "Zıt kuvvetler toplanmaz."
+    "B": "Havada kalmak için itmenin ağırlığı yenmesi gerektiğini sanır; o durumda mıknatıs yükselirdi.",
+    "C": "İtme ile çekmeyi karıştırır; çekseydi mıknatıslar yapışırdı.",
+    "D": "Durmayı kuvvetsizlik sanır; ağırlık her zaman etki eder."
    },
-   "gorsel": "gorseller/G18.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P18.png",
+   "gorsel_islev": "Mıknatısın havada, bir yere değmeden durduğu görselden anlaşılır."
   },
   {
    "no": 19,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "durum",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "hata_bulma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda bileşke kuvveti sıfır olan iki topun durumu verilmiştir.\n\n**Soru işaretli yere ne yazılmalıdır?**",
+   "kok": "Nehir, bileşke kuvvetin arabanın aldığı yola etkisini araştırıyor. Üç denemede de aynı sonucu bulunca \"Kuvvetin büyüklüğü alınan yolu etkilemez.\" yazıyor. Öğretmeni bu sonucun güvenilir olmadığını söylüyor.\n\n**Öğretmenin gerekçesi hangisidir?**",
    "secenekler": [
-    "Hemen durur.",
-    "Hızlanır.",
-    "Geri döner.",
-    "Sabit süratle hareketine devam eder."
+    "Her denemede farklı kuvvet uygulanmış, bu yüzden denemeler karşılaştırılamamıştır.",
+    "Kuvvetle birlikte arabanın yükü de değiştirilmiş, iki etki birbirine karışmıştır.",
+    "Alınan yollar eşit çıkmış, bu da ölçümlerin yanlış yapıldığını göstermiştir.",
+    "Süre her denemede 2 saniye alınmış, bu da kuvvetin etkisini gizlemiştir."
    ],
-   "cevap": "D",
-   "cozum": "Bileşke sıfırsa hareketli cisim sabit süratle gider.",
+   "cevap": "B",
+   "cozum": "Adil bir deneyde yalnız araştırılan değişken değiştirilir. Tabloda kuvvet 2, 4, 6 N olurken yük de 1, 2, 3 kitap olmuştur. Büyük kuvvet yolu artırır, büyük yük azaltır; iki etki birbirini kapatınca yollar eşit çıkmıştır. Yük her denemede aynı tutulmalıdır.",
    "celdiriciler": {
-    "A": "Kuvvet gerekir.",
-    "B": "Bileşke gerekir.",
-    "C": "Bileşke gerekir."
+    "A": "Araştırılan değişkenin değiştirilmesini hata sanır; kuvvet zaten değiştirilmelidir.",
+    "C": "Beklemediği sonucu ölçüm hatası sayar; kütle de arttığı için yollar gerçekten eşit çıkabilir.",
+    "D": "Süreyi değiştirmek gerektiğini sanır; süre sabit tutulmalıdır."
    },
-   "gorsel": "gorseller/G19.png"
+   "kurgu": "KG11",
+   "gorsel": "gorseller/P19.png",
+   "gorsel_islev": "Birlikte değişen iki değişken yalnız tabloda fark edilir."
   },
   {
    "no": 20,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte bir arabanın süratinin zamanla değişimi verilmiştir.\n\n**Arabaya etki eden kuvvetler için hangisi doğrudur?**",
+   "kok": "Fen kulübünün kart oyununda bir öğrenci \"dengeleyici kuvvet\" kartını çekiyor. Arkadaşlarının kartı bulabilmesi için ipuçları veriyor.\n\n**Dengeleyici kuvvet için**\n\nI. Bileşke kuvvetle eşit büyüklüktedir.\nII. Bileşke kuvvetle zıt yönlüdür.\nIII. Cisme eklendiğinde bileşke kuvvet sıfır olur.\n\n**ipuçlarından hangileri doğrudur?**",
    "secenekler": [
-    "0-2 s arasında dengelenmiş, 2-5 s arasında dengelenmemiştir.",
-    "0-2 s arasında dengelenmemiş, 2-5 s arasında dengelenmiştir.",
-    "Her iki aralıkta da dengelenmiştir.",
-    "Her iki aralıkta da dengelenmemiştir."
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
    ],
-   "cevap": "A",
-   "cozum": "Önce sabit, sonra artan sürat.",
+   "cevap": "D",
+   "cozum": "Dengeleyici kuvvet, bileşke kuvvetin etkisini ortadan kaldıran kuvvettir. Bunun için onunla eşit büyüklükte (I) ve zıt yönlü (II) olmalıdır. Eşit ve zıt iki kuvvet birbirini götürdüğü için yeni bileşke sıfır olur (III). Üç ipucu da doğrudur.",
    "celdiriciler": {
-    "B": "İlk aralıkta sürat sabittir.",
-    "C": "İkinci aralıkta sürat artar.",
-    "D": "İlk aralıkta sürat sabittir."
+    "A": "Büyüklüğün eşit olmasını yeterli sayar, yönü ve sonucu düşünmez.",
+    "B": "Eşit ve zıt yönlü bir kuvvetin bileşkeyi sıfırlayacağı sonucuna varamaz.",
+    "C": "Büyüklükler eşit olmasa da kuvvetlerin dengelenebileceğini sanır."
    },
-   "gorsel": "gorseller/G20.png"
+   "kurgu": "KG14"
   },
   {
    "no": 21,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "veri",
+   "tip": "genelleme",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda bir arabanın iki zaman aralığındaki sürat durumu verilmiştir.\n\n**2-5 s aralığında arabaya etki eden bileşke kuvvet için hangisi doğrudur?**",
+   "kok": "Alp, \"Kuvvet uygulanan her duran cisim harekete geçer.\" diyor. Öğretmeni, kırmızı çarpıların cisimlerin ilk yerini gösterdiği dört fotoğrafı Alp'e veriyor.\n\n**Alp'in düşüncesinin yanlış olduğunu hangi fotoğraf gösterir?**",
    "secenekler": [
-    "Sıfırdır.",
-    "Hareket yönündedir.",
-    "Hareketin tersine yöneliktir.",
-    "Sürekli azalmaktadır."
+    "1",
+    "2",
+    "3",
+    "4"
    ],
    "cevap": "B",
-   "cozum": "Sürat artıyorsa bileşke hareket yönündedir.",
+   "cozum": "Düşünceyi çürütmek için kuvvet uygulandığı hâlde durmaya devam eden bir cisim gerekir. 2. fotoğrafta iki çocuk topu iki yandan iter ama top çarpının üzerinde kalır; kuvvetler dengelenmiştir. Öteki üç cisim ilk yerinden ayrılmıştır.",
    "celdiriciler": {
-    "A": "Sürat artmaktadır.",
-    "C": "Sürat artmaktadır.",
-    "D": "Bilgi yoktur."
+    "A": "Ayağın topa bir kez değmesini kuvvetin bitmesi sanır; top yine de harekete geçmiştir.",
+    "C": "İple çekmeyi kuvvet saymaz; vagon çekilmiş ve yerinden ayrılmıştır.",
+    "D": "Hareketin küçük olmasını durma sayar; araba işaretten uzaklaşmıştır."
    },
-   "gorsel": "gorseller/G21.png"
+   "kurgu": "KG10",
+   "gorsel": "gorseller/P21.png",
+   "gorsel_islev": "Cisimlerin ilk yerinden ayrılıp ayrılmadığı yalnız görselde görülür."
   },
   {
    "no": 22,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "bileşke yorumu",
+   "tip": "dy_dizisi",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde karda duran bir kızağa iki kuvvet uygulanmaktadır.\n\n**Kızak için hangisi doğrudur?**",
+   "kok": "Kağan, başlangıçta duran üç özdeş kutuyla yaptığı deneyi tabloya yazıyor. Tabloya bakarak üç tahminde bulunuyor.\n\n1. L'ye sola doğru 5 N daha uygulansaydı L dururdu.\n2. K'ye iki yandan 3'er N daha uygulansaydı K sağa giderdi.\n3. M'nin üzerindeki iki kuvvet yer değiştirseydi M sağa giderdi.\n\n**Tahminlerin doğru (D) ya da yanlış (Y) sırası hangisidir?**",
    "secenekler": [
-    "12 N'lik bileşke etkisiyle sağa doğru harekete geçer.",
-    "Kuvvetler dengelenmiştir.",
-    "28 N'lik bileşke etkisiyle sola gider.",
-    "Kızak hareket etmez."
+    "D, Y, D",
+    "D, D, D",
+    "Y, Y, D",
+    "D, Y, Y"
    ],
    "cevap": "A",
-   "cozum": "20 − 8 = 12 N sağa.",
+   "cozum": "L'de sola 7 + 5 = 12 N olur, sağa 12 N ile dengelenir; 1. tahmin doğrudur. K'de iki yan da 15 N olur, bileşke yine sıfırdır; 2. tahmin yanlıştır. M'de sağa 8 N, sola 5 N olur, bileşke 3 N sağadır; 3. tahmin doğrudur.",
    "celdiriciler": {
-    "B": "Kuvvetler eşit değildir.",
-    "C": "Bileşke sağadır.",
-    "D": "Bileşke sıfır değildir."
+    "B": "İki yana eşit kuvvet eklenince dengenin bozulacağını sanır; 15 N ile 15 N yine dengelenir.",
+    "C": "L'de 7 + 5 = 12 N olduğunu, iki yanın eşitlendiğini hesaplamaz.",
+    "D": "Kuvvetler yer değiştirse de M'nin sola gideceğini düşünür; 8 N artık sağa etki eder."
    },
-   "gorsel": "gorseller/G22.png"
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P22.png",
+   "gorsel_islev": "Kutulara uygulanan kuvvetler yalnız tabloda verilir."
   },
   {
    "no": 23,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "hipotez_kurma",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte bir bisikletin süratinin zamanla değişimi verilmiştir. Bisikletçi 2. saniyede pedal çevirmeyi bırakmıştır.\n\n**2-5 s aralığında bisiklete etki eden kuvvetler için hangisi doğrudur?**",
+   "kok": "Öğretmen, dengelenmemiş kuvvetle ilgili deneyden önce her öğrenciden deneyle sınanabilecek bir hipotez yazmasını istiyor.\n\n**Hangi öğrencinin yazdığı cümle bir hipotezdir?**",
    "secenekler": [
-    "Dengelenmemiştir; sürtünme bisikleti yavaşlatır.",
-    "Dengelenmiştir; bisiklet sabit süratle gider.",
-    "Dengelenmemiştir; bisiklet hızlanır.",
-    "Bisiklete hiç kuvvet etki etmez."
+    "Koray: Duran arabaya kuvvet uygulanınca acaba ne olur ve neden olur?",
+    "Simge: Arabayı masanın ortasına koy ve iki ipi zıt yönlerde çek.",
+    "Ceren: Bir yandan daha büyük kuvvet uygulanırsa duran araba o yöne gider.",
+    "Volkan: Kuvvet deneyleri, fen dersinin en eğlenceli deneyleridir."
    ],
-   "cevap": "A",
-   "cozum": "Sürat azalıyor; bileşke harekete zıt.",
+   "cevap": "C",
+   "cozum": "Hipotez, araştırma sorusuna verilen ve deneyle sınanabilen geçici cevaptır. Ceren neyi değiştireceğini (bir yandaki kuvvet) ve ne beklediğini (arabanın o yöne gitmesi) söyler. Koray'ın cümlesi soru, Simge'ninki yönerge, Volkan'ınki kişisel görüştür.",
    "celdiriciler": {
-    "B": "Sürat azalmaktadır.",
-    "C": "Sürat azalmaktadır.",
-    "D": "Sürtünme vardır."
+    "A": "Merak edilen soruyu hipotez sanır; hipotez, soruya verilen sınanabilir bir cevaptır.",
+    "B": "Deneyin yapılışını hipotez sanır; bu cümle bir yönergedir.",
+    "D": "Kişisel beğeniyi hipotez sayar; ölçümle sınanamaz."
    },
-   "gorsel": "gorseller/G23.png"
+   "kurgu": "KG8"
   },
   {
    "no": 24,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "veri",
-   "zorluk": "zor",
+   "tip": "olcme",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Tabloda bir arabaya farklı bileşke kuvvetler uygulandığında 2 s sonraki sürat değerleri verilmiştir.\n\n**Soru işaretli yere yazılması beklenen değer kaç m/s'dir?**",
+   "kok": "Bir grup, farklı kuvvetlerle çekilen arabanın 1 metrelik yolu kaç saniyede aldığını bulacaktır. Malzemelerini masaya dizince ölçüm için bir aracın eksik olduğunu fark ediyorlar.\n\n**Masaya hangi araç eklenmelidir?**",
    "secenekler": [
-    "2",
-    "6",
-    "12",
-    "3"
+    "Termometre",
+    "Kronometre",
+    "Cetvel",
+    "Dereceli silindir"
    ],
-   "cevap": "D",
-   "cozum": "Bileşke 2 N arttıkça sürat 1 m/s artıyor.",
+   "cevap": "B",
+   "cozum": "Grup iki şeyi ölçecektir: 1 metrelik yolu ve bu yolun alındığı süreyi. Masada araba, ip, makara, pullar, bant ve uzunluk ölçen katlanır metre vardır. Süreyi ölçecek araç yoktur; bu yüzden kronometre eklenmelidir.",
    "celdiriciler": {
-    "A": "2. denemenin değeridir.",
-    "B": "Bileşke değeridir.",
-    "C": "İki katı alınmıştır."
+    "A": "Laboratuvarda sık görülen bir aracı seçer; sıcaklık bu deneyde ölçülmez.",
+    "C": "Yol ölçümünü düşünür ama masada zaten uzunluk ölçen bir araç vardır.",
+    "D": "Ölçü aracı olmasını yeterli sayar; hacim ölçmek bu deneyde işe yaramaz."
    },
-   "gorsel": "gorseller/G24.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P24.png",
+   "gorsel_islev": "Eldeki araçlar ve eksik olan yalnız görselden bulunur."
   },
   {
    "no": 25,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "bileşke yorumu",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "grafik_yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde duran bir kutuya üç kuvvet uygulanmaktadır.\n\n**Kutunun durumu hangisidir?**",
+   "kok": "Yağmur, duran bir arabaya uyguladığı bileşke kuvveti her denemede değiştirip arabanın 2 saniyede aldığı yolu ölçüyor. 3 N'luk denemeyi yapmaya zamanı kalmıyor.\n\n**Grafiğe göre Yağmur 3 N'luk denemede arabanın kaç santimetre yol almasını beklemelidir?**",
    "secenekler": [
-    "Kuvvetler dengelenmiştir; kutu durur.",
-    "Kutu sağa hızlanır.",
-    "Kutu sola hızlanır.",
-    "Kutu 14 N'lik kuvvetle hareket eder."
+    "30 cm",
+    "45 cm",
+    "60 cm",
+    "90 cm"
    ],
-   "cevap": "A",
-   "cozum": "Sağa 7 N, sola 7 N.",
+   "cevap": "B",
+   "cozum": "Grafikte bileşke kuvvet her 1 N arttığında alınan yol 15 cm artmaktadır: 1 N'da 15 cm, 2 N'da 30 cm, 4 N'da 60 cm. 3 N, 2 ile 4'ün tam ortasındadır; yol da 30 ile 60'ın ortası olan 45 cm olmalıdır.",
    "celdiriciler": {
-    "B": "7 = 4 + 3.",
-    "C": "Bileşke sıfırdır.",
-    "D": "Zıt kuvvetler toplanmaz."
+    "A": "3 N'dan önceki son ölçüm olan 2 N'un değerini yazar.",
+    "C": "3 N'dan sonraki ilk ölçüm olan 4 N'un değerini yazar.",
+    "D": "2 N ve 4 N'un değerlerini toplar: 30 + 60."
    },
-   "gorsel": "gorseller/G25.png"
+   "kurgu": "KG7",
+   "gorsel": "gorseller/P25.png",
+   "gorsel_islev": "Ölçülen değerler yalnız grafikten okunur."
   },
   {
    "no": 26,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "veri",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "karar",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte başlangıçta durmakta olan K, L ve M cisimlerine etki eden bileşke kuvvetler verilmiştir.\n\n**Hangi cisimler harekete geçer?**",
+   "kok": "Oyuncak bir arabaya sağa ve sola 8'er N büyüklüğünde kuvvet uygulanıyor, araba duruyor. Irmak, arabanın sağa doğru harekete geçmesini istiyor ama yalnız bir değişiklik yapabiliyor.\n\n**Irmak hangi değişikliği yapmalıdır?**",
    "secenekler": [
-    "Yalnız L",
-    "K ve L",
-    "L ve M",
-    "K ve M"
+    "Sola doğru olan kuvveti 5 N'a düşürmelidir.",
+    "Sağa ve sola 3'er N kuvvet daha eklemelidir.",
+    "Sola doğru olan kuvveti 11 N'a çıkarmalıdır.",
+    "İki kuvveti de yarıya, 4'er N'a indirmelidir."
    ],
-   "cevap": "D",
-   "cozum": "Bileşkesi sıfırdan farklı olanlar harekete geçer.",
+   "cevap": "A",
+   "cozum": "Arabanın sağa gitmesi için sağa doğru toplam kuvvet daha büyük olmalıdır. Sola kuvvet 5 N'a düşerse bileşke 8 − 5 = 3 N ve sağa olur. İki kuvvete eşit miktar eklemek ya da ikisini de yarıya indirmek dengeyi bozmaz.",
    "celdiriciler": {
-    "A": "L'nin bileşkesi sıfırdır.",
-    "B": "L hareket etmez.",
-    "C": "L hareket etmez."
+    "B": "Kuvvetleri büyütmenin hareket için yeterli olduğunu sanır; iki yan da 11 N olur.",
+    "C": "Yönü karıştırır; bu durumda bileşke 3 N ve sola olur.",
+    "D": "Kuvvet azalınca arabanın serbest kalacağını sanır; iki yan yine eşittir."
    },
-   "gorsel": "gorseller/G26.png"
+   "kurgu": "KG5"
   },
   {
    "no": 27,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "neden_sonuc",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Grafikte bir kutunun süratinin zamanla değişimi verilmiştir.\n\n**Kutu ile ilgili hangisi doğrudur?**",
+   "kok": "Üç grup, aynı araba ve ayarları doğru dinamometrelerle aynı deneyi yapıyor. Her grup farklı bir masada çalışıyor. Bir grubun gözlemi ötekilerden farklı çıkıyor.\n\n**Bu farkı en iyi açıklayan durum hangisidir?**",
    "secenekler": [
-    "Sabit süratle hareket etmektedir.",
-    "Durmaktadır; kuvvetler dengelenmiştir ya da hiç kuvvet yoktur.",
-    "Hızlanmaktadır.",
-    "Yavaşlamaktadır."
+    "3. grup daha büyük kuvvetler uygulamıştır; büyük kuvvetler eşit olsa da arabayı hareket ettirir.",
+    "3. grubun masası sola doğru eğimlidir; ağırlığın etkisi arabayı sola harekete geçirmiştir.",
+    "3. grubun masası daha pürüzlüdür; pürüzlü yüzey arabayı sola doğru itmiştir.",
+    "3. grup deneyi doğru yapmıştır; dengelenmiş kuvvetler duran arabayı yavaşça hareket ettirir."
    ],
    "cevap": "B",
-   "cozum": "Sürat sürekli sıfırdır.",
+   "cozum": "Üç grupta da sağa ve sola 5 N uygulanmıştır; düz masada araba durmalıdır. 3. grupta araba sola gittiğine göre sola doğru başka bir etki vardır. Masa sola eğimliyse ağırlık arabayı eğim yönünde aşağı kaydırır. Büyük ya da küçük, eşit ve zıt kuvvetler birbirini dengeler.",
    "celdiriciler": {
-    "A": "Sürat sıfırdır.",
-    "C": "Sürat değişmez.",
-    "D": "Sürat değişmez."
+    "A": "Tabloyu okumaz; üç grup da 5 N uygulamıştır ve eşit kuvvetler büyüklüğünden bağımsız dengelenir.",
+    "C": "Sürtünmenin hareketi başlattığını sanır; sürtünme harekete karşı koyar.",
+    "D": "Tek sonucu kural sayar; öteki iki grubun gözlemi buna uymaz."
    },
-   "gorsel": "gorseller/G27.png"
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P27.png",
+   "gorsel_islev": "Grupların kuvvetleri ve gözlemleri yalnız tabloda bulunur."
   },
   {
    "no": 28,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "hipotez",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "karsilastirma",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda iki öğrencinin deney öncesi hipotezleri verilmiştir.\n\n**Deney sonucunda hangi hipotezin desteklenmesi beklenir?**",
+   "kok": "Okçu Melis, yayı gerip birkaç saniye hareketsiz bekliyor, sonra parmaklarını açıyor. Antrenörü bu iki anda oka etki eden yatay kuvvetleri soruyor.\n\n**Melis'in vermesi gereken doğru cevap hangisidir?**",
    "secenekler": [
-    "Yalnız Banu'nun",
-    "İkisinin de",
-    "Yalnız Ali'nin",
-    "Hiçbirinin"
+    "1'de el ile kirişin kuvvetleri dengelenir; 2'de kirişin kuvveti dengelenmediği için ok hareketlenir.",
+    "1'de oka yatay kuvvet etki etmez; 2'de kirişin kuvveti etki etmeye başladığı için ok hareketlenir.",
+    "1'de kirişin kuvveti elinkinden küçüktür; 2'de kirişin kuvveti büyüdüğü için ok hareketlenir.",
+    "1'de elin kuvveti kirişinkinden büyüktür; 2'de kuvvetler dengelendiği için ok hareketlenir."
    ],
-   "cevap": "C",
-   "cozum": "Dengelenmemiş kuvvet hareket değişimi yapar.",
+   "cevap": "A",
+   "cozum": "1. durumda gerilmiş kiriş oku ileri iter, el ise geri çeker. Ok durduğu için bu iki kuvvet eşit ve zıt yönlüdür. Parmaklar açılınca elin kuvveti kalkar; kirişin kuvveti dengelenmemiş kalır ve ok ileri doğru harekete geçer.",
    "celdiriciler": {
-    "A": "Dengelenmiş kuvvet hızlandırmaz.",
-    "B": "Banu'nunki yanlıştır.",
-    "D": "Ali'ninki doğrudur."
+    "B": "Duran oka kuvvet etki etmediğini sanır; gerilmiş kiriş oku iter, el ise geri tutar.",
+    "C": "Parmaklar açılınca kiriş kuvvetinin arttığını düşünür; değişen, elin kuvvetinin kalkmasıdır.",
+    "D": "Dengelenmeyi hareketin nedeni sanır; dengelenmiş kuvvetler duran oku harekete geçirmez."
    },
-   "gorsel": "gorseller/G28.png"
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P28.png",
+   "gorsel_islev": "Okun durduğu ve fırladığı anlar yalnız görselde ayırt edilir."
   },
   {
    "no": 29,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "durum",
+   "tip": "siniflama",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde duran bir topa tek bir kuvvet uygulanmaktadır.\n\n**Topun durumu ile ilgili hangisi doğrudur?**",
+   "kok": "Düz bir masada duran dört kutuya aynı doğrultuda kuvvetler uygulanıyor. Kuvvetler ölçekli oklarla çizilmiştir.\n\n**Kutulardan hangileri durmaya devam eder?**",
    "secenekler": [
-    "Dengelenmemiş kuvvet etkisiyle sağa doğru hareket eder.",
-    "Durmaya devam eder.",
-    "Sola hareket eder.",
-    "Kuvvetler dengelenmiştir."
+    "K ve M",
+    "Yalnız K",
+    "K ve N",
+    "L ve N"
    ],
    "cevap": "A",
-   "cozum": "Tek kuvvet dengelenmemiştir.",
+   "cozum": "Kutunun durması için sağa ve sola toplam kuvvetler eşit olmalıdır. K'de 5 N ile 5 N, M'de sağa 3 + 6 = 9 N ile sola 9 N eşittir. L'de bileşke 3 N sağa, N'de 6 N sağadır; bu iki kutu harekete geçer.",
    "celdiriciler": {
-    "B": "Bileşke sıfır değildir.",
-    "C": "Kuvvet sağadır.",
-    "D": "Tek kuvvet dengelenmez."
+    "B": "İki yandaki ok sayısının eşit olmasını arar; M'de 3 + 6 = 9 N, sola 9 N'u dengeler.",
+    "C": "Kuvvetlerin eşit olmasına bakar; N'de iki kuvvet de sağa doğrudur.",
+    "D": "Küçük kuvvetlerin kutuyu hareket ettiremeyeceğini sanır; ikisinde de bileşke sıfır değildir."
    },
-   "gorsel": "gorseller/G29.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P29.png",
+   "gorsel_islev": "Okların yönü ve değerleri yalnız çizimden okunur."
   },
   {
    "no": 30,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "veri",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "tersine_dusunme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Tabloda bir arabanın sürat ölçümleri verilmiştir.\n\n**Arabaya etki eden kuvvetler için hangisi doğrudur?**",
+   "kok": "Bir buzdolabını hareket ettirmek isteyen Orhan Bey, 18 N büyüklüğünde kuvvetle itiyor ama dolap yerinden oynamıyor. Bu zeminde sürtünme kuvveti, en çok 30 N'a kadar olan itmeleri dengeleyebiliyor. Oğlu da babasıyla aynı yönde itmeye başlıyor.\n\n**Dolabın harekete geçmesi için oğlu, tam sayı olarak en az kaç newton uygulamalıdır?**",
    "secenekler": [
-    "Dengelenmemiştir; araba hızlanır.",
-    "Dengelenmemiştir; araba yavaşlar.",
-    "Araba durmaktadır.",
-    "Dengelenmiştir."
+    "12 N",
+    "13 N",
+    "30 N",
+    "31 N"
    ],
-   "cevap": "D",
-   "cozum": "Sabit sürat, dengelenmiş kuvvetler.",
+   "cevap": "B",
+   "cozum": "Sürtünme 30 N'a kadar olan itmeleri dengeler; dolabın hareketi için toplam itme 30 N'u aşmalıdır. En küçük tam sayı 31 N'dur. Orhan Bey 18 N uyguladığı için oğluna 31 − 18 = 13 N düşer. 12 N uygularsa toplam 30 N olur ve dolap durmaya devam eder.",
    "celdiriciler": {
-    "A": "Sürat değişmez.",
-    "B": "Sürat değişmez.",
-    "C": "Sürat 5 m/s'dir."
+    "A": "18 + 12 = 30 N'a ulaşmayı yeterli sayar; bu değerde sürtünme itmeyi hâlâ dengeler.",
+    "C": "Babasının 18 N'luk katkısını unutur, sürtünmenin sınırını yazar.",
+    "D": "Sınırı aşmak gerektiğini görür ama babasının itişini hesaba katmaz."
    },
-   "gorsel": "gorseller/G30.png"
+   "kurgu": "KG13"
   },
   {
    "no": 31,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "varsayim",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte duran bir arabaya kuvvet uygulandıktan sonraki sürat değişimi verilmiştir.\n\n**Arabaya etki eden kuvvetler için hangisi doğrudur?**",
+   "kok": "Alev, makaradan geçirdiği ipin iki ucuna özdeş kovalar bağlıyor. Kovalar 1. durumda kendiliğinden hareketsiz kalıyor. 2. durumda sağdaki kovaya para ekliyor ve kovaları bir cetvelle tutuyor.\n\n**Alev 2. durumda cetveli çekerse ne gözler?**",
    "secenekler": [
-    "0-2 s arasında dengelenmiş, 2-5 s arasında dengelenmemiştir.",
-    "0-2 s arasında dengelenmemiş, 2-5 s arasında dengelenmiştir.",
-    "Her iki aralıkta da dengelenmiştir.",
-    "Her iki aralıkta da dengelenmemiştir."
+    "Sağdaki kova iner, soldaki kova yükselir.",
+    "Soldaki kova iner, sağdaki kova yükselir.",
+    "İki kova da bulundukları yerde kalır.",
+    "İki kova da aynı anda aşağı iner."
    ],
-   "cevap": "B",
-   "cozum": "Önce hızlanır, sonra sabit süratle gider.",
+   "cevap": "A",
+   "cozum": "1. durumda kovalarda eşit sayıda para vardır, ipin iki ucundaki kuvvetler dengelenir. 2. durumda sağda 7, solda 4 para bulunur; sağ yandaki ağırlık daha büyüktür. Kuvvetler dengelenmediği için cetvel çekilince sağdaki kova iner, soldaki yükselir.",
    "celdiriciler": {
-    "A": "İlk aralıkta sürat artar.",
-    "C": "İkinci aralıkta sürat sabittir.",
-    "D": "İlk aralıkta sürat artar."
+    "B": "Hafif olan yanın aşağı ineceğini sanır; ağır olan kova ipi daha büyük kuvvetle çeker.",
+    "C": "1. durumdaki dengenin sürdüğünü düşünür, eklenen paraları hesaba katmaz.",
+    "D": "Kovaların aynı ipe bağlı olduğunu unutur; biri inerken öteki yükselir."
    },
-   "gorsel": "gorseller/G31.png"
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P31.png",
+   "gorsel_islev": "Kovalardaki para sayıları yalnız görselden sayılır."
   },
   {
    "no": 32,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "bileşke yorumu",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde duran bir arabaya iki kuvvet uygulanmaktadır.\n\n**Araba hangi yöne hareket eder?**",
+   "kok": "Lina, deney raporunun ölçüm bölümünü tamamlamış, sonuç bölümünü boş bırakmıştır. Arkadaşları bu bölüm için üç cümle öneriyor.\n\n**Rapordaki ölçümler**\n\nI. Dengelenmiş kuvvetler duran arabayı harekete geçirmemiştir.\nII. Bileşke kuvvet büyüdükçe arabanın 2 saniyede aldığı yol artmıştır.\nIII. Arabanın kütlesi büyüdükçe aldığı yol azalmıştır.\n\n**cümlelerinden hangilerini destekler?**",
    "secenekler": [
-    "Sağa",
-    "Hareket etmez",
-    "Sola",
-    "Yukarı"
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
    ],
-   "cevap": "C",
-   "cozum": "11 − 6 = 5 N sola.",
+   "cevap": "B",
+   "cozum": "İlk ölçümde kuvvetler eşittir ve yol 0 cm'dir; I desteklenir. Bileşke 2, 4, 6 N olurken yol 30, 60, 90 cm olmuştur; II desteklenir. Raporda arabanın her denemede aynı olduğu yazar; kütle değiştirilmediği için III doğru bir bilgi olsa bile bu ölçümlerle desteklenemez.",
    "celdiriciler": {
-    "A": "Büyük kuvvet soladır.",
-    "B": "Kuvvetler eşit değildir.",
-    "D": "Kuvvetler yataydır."
+    "A": "4 N ile 4 N'luk ilk ölçümün dengelenmiş kuvvetleri gösterdiğini fark etmez.",
+    "C": "Bildiği bir bilgiyi verinin gösterdiğini sanır; raporda araba hiç değiştirilmemiştir.",
+    "D": "Üç cümle de doğru göründüğü için verinin kütleyi sınayıp sınamadığına bakmaz."
    },
-   "gorsel": "gorseller/G32.png"
+   "kurgu": "KG18",
+   "gorsel": "gorseller/P32.png",
+   "gorsel_islev": "Ölçümler ve sabit tutulan değişken raporda yazar."
   },
   {
    "no": 33,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "tasarım",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "olcme",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Elif, dengelenmiş kuvvetlerin duran bir cisme etkisini göstermek istiyor. Elinde bir oyuncak araba ve iki dinamometre var.\n\n**Elif'in kurması gereken düzenek hangisidir?**",
+   "kok": "Bilim şenliğine hazırlanan bir grup, arabanın 2 saniyede aldığı yolu her kuvvet için bir kez değil, beş kez ölçüyor. Sonra beş değerin ortalamasını alıyor.\n\n**Grubun ölçümü yinelemesinin amacı hangisidir?**",
    "secenekler": [
-    "İki dinamometreyi aynı yönde çekmek",
-    "Tek dinamometreyle arabayı çekmek",
-    "Dinamometreleri arabanın iki ucuna takıp zıt yönlerde eşit kuvvetle çekmek",
-    "Dinamometreleri zıt yönde farklı kuvvetlerle çekmek"
+    "Arabaya uygulanan kuvvetin her seferinde büyümesini sağlamak",
+    "Arabanın aynı sürede daha uzun yol almasını sağlamak",
+    "Tek ölçümde yapılabilecek bir hatanın sonuca etkisini azaltmak",
+    "Deneyde değiştirilen değişkenin sayısını artırmak"
    ],
    "cevap": "C",
-   "cozum": "Zıt yönlü eşit kuvvetler dengelenir.",
+   "cozum": "Kronometreye geç basmak ya da cetveli yanlış okumak tek ölçümü bozabilir. Ölçüm aynı koşullarda birkaç kez yapılıp ortalaması alınırsa böyle bir hatanın etkisi azalır ve sonuç daha güvenilir olur. Yineleme kuvveti ya da hareketi değiştirmez.",
    "celdiriciler": {
-    "A": "Bileşke sıfır olmaz.",
-    "B": "Tek kuvvet dengelenmez.",
-    "D": "Kuvvetler dengelenmez."
-   }
+    "A": "Yinelemeyi kuvveti artırmak sanır; aynı kuvvet beş kez uygulanır.",
+    "B": "Ortalamanın yolu uzattığını düşünür; ortalama, ölçülen değerleri değiştirmez.",
+    "D": "Ölçüm sayısını değişken sayısı sanır; değiştirilen yine yalnız kuvvettir."
+   },
+   "kurgu": "KG17"
   },
   {
    "no": 34,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "tasarım",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata_bulma",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Can, dengelenmemiş kuvvetin duran bir cismi harekete geçirdiğini göstermek istiyor.\n\n**Can'ın yapması gereken uygulama hangisidir?**",
+   "kok": "Efe, duran arabanın 2 saniyede aldığı yolu ölçüyor. Arabanın yerini hareketten önce ve sonra şerit metre üzerinde parmağıyla gösteriyor. Arkadaşı, ölçümün gerçek yoldan kısa çıkacağını söylüyor.\n\n**Efe'nin hatası nedir?**",
    "secenekler": [
-    "Arabayı zıt yönlerde eşit kuvvetlerle çekmek",
-    "Arabayı zıt yönlerde farklı büyüklükte kuvvetlerle çekmek",
-    "Arabaya hiç dokunmamak",
-    "Arabayı masaya yapıştırmak"
+    "Şerit metreyi arabanın yanına düz biçimde sermesi",
+    "Arabayı metrenin ilk çizgisinden başlatması",
+    "Yolu araba durduğu yerden değil, hareket ettikten sonra ölçmesi",
+    "Başlangıçta ön tamponu, bitişte arka tamponu ölçmesi"
    ],
-   "cevap": "B",
-   "cozum": "Farklı kuvvetler dengelenmemiştir.",
+   "cevap": "D",
+   "cozum": "Alınan yol ölçülürken arabanın hep aynı noktası izlenmelidir. Efe başlangıçta ön tamponu ilk çizgiye koymuş, bitişte ise arka tamponu göstermiştir. Böylece ölçülen değer gerçek yoldan arabanın boyu kadar kısa çıkar. Bitişte de ön tampon okunmalıdır.",
    "celdiriciler": {
-    "A": "Dengelenmiş kuvvettir.",
-    "C": "Kuvvet yoktur.",
-    "D": "Hareket engellenir."
-   }
+    "A": "Doğru yapılan bir işi hata sanır; metre harekete paralel ve düz olmalıdır.",
+    "B": "Sıfırdan başlamayı yanlış sanır; bu, okumayı kolaylaştırır.",
+    "C": "Bitiş yerinin işaretlenmesini hata sayar; alınan yol zaten hareketten sonra ölçülür."
+   },
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P34.png",
+   "gorsel_islev": "Hangi tamponun ölçüldüğü yalnız görselde görülür."
   },
   {
    "no": 35,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "değişken",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "grafik_yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci 'Bileşke kuvvet arttıkça araba daha hızlı harekete geçer.' hipotezini test edecektir.\nI. Arabanın kütlesi\nII. Zeminin cinsi\nIII. Bileşke kuvvetin büyüklüğü\n\n**Bu deneyde hangileri sabit tutulmalıdır?**",
+   "kok": "Doğa, aynı tahta kutuyu dört farklı zeminde dinamometreyle yatay olarak çekiyor. Kutunun yerinden oynadığı anda dinamometrenin gösterdiği değeri kaydediyor. Sonra her zeminde kutuyu yalnız 7 N ile çekiyor.\n\n**Kutu 7 N ile çekildiğinde hangi zeminlerde durmaya devam eder?**",
    "secenekler": [
-    "I ve II",
-    "Yalnız I",
-    "I ve III",
-    "II ve III"
+    "Mermer ve parke",
+    "Yalnız çim",
+    "Halı ve çim",
+    "Parke, halı ve çim"
    ],
-   "cevap": "A",
-   "cozum": "Bağımsız değişken bileşke kuvvettir.",
+   "cevap": "C",
+   "cozum": "Kutunun harekete geçmesi için çeken kuvvet grafikteki değere ulaşmalıdır. Mermerde 3 N, parkede 5 N yeterlidir; 7 N ile kutu hareket eder. Halıda 9 N, çimde 12 N gerekir; 7 N yetmez, zeminin sürtünme kuvveti çekmeyi dengeler ve kutu durur.",
    "celdiriciler": {
-    "B": "II de sabit tutulmalıdır.",
-    "C": "III değiştirilecektir.",
-    "D": "III değiştirilecektir."
-   }
+    "A": "Koşulu ters kurar; bu zeminlerde 7 N, hareket için gereken değerden büyüktür.",
+    "B": "Halı için gereken 9 N'un da 7 N'dan büyük olduğunu fark etmez.",
+    "D": "Parkenin 5 N'luk sınırını 7 N'un altında değil üstünde sanır."
+   },
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P35.png",
+   "gorsel_islev": "Zeminlerin sınır değerleri yalnız grafikten okunur."
   },
   {
    "no": 36,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "durum",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Dengelenmemiş kuvvetin bir cisme etkisi ile ilgili:\nI. Duran cismi harekete geçirebilir.\nII. Hareketli cismi hızlandırabilir ya da yavaşlatabilir.\nIII. Cismin sürati hiçbir zaman değişmez.\n\n**Hangileri doğrudur?**",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "neden_sonuc",
+   "zorluk": "kolay",
+   "baglam": false,
+   "kok": "Duran bir cisme etki eden kuvvetlerin bileşkesi sıfırdan farklı oluyor.\n\n**Bu cisim için hangisi söylenir?**",
    "secenekler": [
-    "I ve II",
-    "Yalnız I",
-    "I ve III",
-    "II ve III"
+    "Durmaya devam eder, yalnız ağırlaşır.",
+    "En küçük kuvvetin yönünde harekete geçer.",
+    "Bileşke kuvvete zıt yönde harekete geçer.",
+    "Bileşke kuvvetin yönünde harekete geçer."
    ],
-   "cevap": "A",
-   "cozum": "Dengelenmemiş kuvvet hareketi değiştirir.",
+   "cevap": "D",
+   "cozum": "Bileşkesi sıfırdan farklı olan kuvvetlere dengelenmemiş kuvvetler denir. Dengelenmemiş kuvvetler cismin hareket durumunu değiştirir. Cisim başta durduğuna göre bileşke kuvvetin yönünde harekete geçer. Zıt yön, dengeleyici kuvvetin yönüdür.",
    "celdiriciler": {
-    "B": "II de doğrudur.",
-    "C": "Sürat değişir.",
-    "D": "III yanlıştır."
-   }
+    "A": "Kuvvetin cismin ağırlığını değiştirdiğini sanır; bileşke kuvvet hareket durumunu değiştirir.",
+    "B": "Hareket yönünü küçük kuvvete göre belirler; belirleyici olan bileşkenin yönüdür.",
+    "C": "Dengeleyici kuvvetin yönü ile hareket yönünü karıştırır."
+   },
+   "kurgu": "KG17"
   },
   {
    "no": 37,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "durum",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "karsilastirma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Dengelenmiş kuvvetlerin etkisindeki bir cisim için:\nI. Duruyorsa durmaya devam eder.\nII. Hareketliyse sabit süratle devam eder.\nIII. Mutlaka hızlanır.\n\n**Hangileri doğrudur?**",
+   "kok": "Bir kuş yemliği, dala asılı bir yayın ucunda hareketsiz duruyor. Bir süre sonra yemliğe serçeler konuyor ve yemlik yeni yerinde yine hareketsiz kalıyor.\n\n**Yayın yemliği yukarı çeken kuvveti için hangisi söylenebilir?**",
    "secenekler": [
-    "Yalnız I",
-    "I ve III",
-    "II ve III",
-    "I ve II"
+    "İki durumda da yemlik durduğu için yayın kuvveti aynıdır; yalnız yayın boyu değişmiştir.",
+    "2'de yemlik aşağı indiği için ağırlık yayın kuvvetinden büyüktür; bileşke aşağı doğrudur.",
+    "2'de yay uzadığı için gevşemiştir; bu yüzden yayın kuvveti 1'dekinden küçüktür.",
+    "İki durumda da toplam ağırlığı dengeler; 2'de ağırlık arttığı için yayın kuvveti de artmıştır."
    ],
    "cevap": "D",
-   "cozum": "Dengelenmiş kuvvet hareket durumunu değiştirmez.",
+   "cozum": "Yemlik iki durumda da hareketsizdir, bileşke kuvvet ikisinde de sıfırdır. 1'de yay yalnız yemliğin ağırlığını, 2'de yemlik ile serçelerin toplam ağırlığını dengeler. Ağırlık arttığı için yayın yukarı kuvveti de artmıştır; yayın daha çok uzaması bunu gösterir.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "B": "Hızlanmaz.",
-    "C": "III yanlıştır."
-   }
+    "A": "Durmayı kuvvetlerin değişmemesi sanır; bileşke sıfır kalırken kuvvetler büyüyebilir.",
+    "B": "İnmenin sürdüğünü sanır; yemlik yeni yerinde durduğu için kuvvetler eşittir.",
+    "C": "Uzamayı gevşeme sanır; yay uzadıkça daha büyük kuvvetle çeker."
+   },
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P37.png",
+   "gorsel_islev": "Yayın boyu ve serçelerin konması yalnız görselde görülür."
   },
   {
    "no": 38,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "veri",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "genelleme",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci arabaya farklı bileşke kuvvetler uygulayıp her denemede arabanın 1 m yolu kaç saniyede aldığını ölçüyor. Bileşke kuvvet arttıkça süre kısalıyor.\n\n**Öğrencinin bu veriden ulaşması gereken sonuç hangisidir?**",
+   "kok": "Rana, duran arabalarla yaptığı üç denemeyi tabloya yazıyor ve bir kural buluyor. Dördüncü denemede özdeş bir arabanın 2 saniyede sağa doğru 40 cm gitmesini istiyor.\n\n**Rana hangi kuvvetleri uygulamalıdır?**",
    "secenekler": [
-    "Bileşke kuvvet arttıkça araba yavaşlar.",
-    "Bileşke kuvvet arttıkça araba aynı yolu daha kısa sürede alır; yani daha hızlı hareket eder.",
-    "Bileşke kuvvetin arabanın hareketine etkisi yoktur.",
-    "Süre kısaldıkça bileşke kuvvet azalır."
+    "Sağa 10 N, sola 8 N",
+    "Sağa 9 N, sola 5 N",
+    "Sağa 5 N, sola 9 N",
+    "Sağa 7 N, sola 4 N"
    ],
    "cevap": "B",
-   "cozum": "Kısa süre daha hızlı hareket demektir.",
+   "cozum": "Tabloda bileşke 0 iken hareket yoktur, 2 N iken yol 20 cm, 4 N iken 40 cm'dir. Araba bileşke kuvvetin yönünde gider. 40 cm sağa gitmesi için bileşke 4 N ve sağa olmalıdır: 9 − 5 = 4 N. Kuvvetlerin tek tek büyüklüğü değil, farkı belirleyicidir.",
    "celdiriciler": {
-    "A": "Süre kısalıyor.",
-    "C": "Etki vardır.",
-    "D": "Neden-sonuç terstir."
-   }
+    "A": "Büyük sayıların uzun yol aldıracağını sanır; bileşke 2 N'dur, araba 20 cm gider.",
+    "C": "Bileşkenin büyüklüğünü 4 N bulur ama yönünü ters seçer.",
+    "D": "2. denemedeki kuvvetleri birer ikişer azaltır; bileşke 3 N'dur, 4 N değildir."
+   },
+   "kurgu": "KG14",
+   "gorsel": "gorseller/P38.png",
+   "gorsel_islev": "Yol ile bileşke arasındaki kural yalnız tablodan çıkarılır."
   },
   {
    "no": 39,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "uzun şıklı",
-   "tip": "ölçme",
-   "zorluk": "orta",
+   "tip": "deney_tasarimi",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir deney sonucunda ölçümlerin güvenilir olması isteniyor.\n\n**Aşağıdakilerden hangisi ölçümlerin güvenilirliğini artırır?**",
+   "kok": "Dorukan'ın hipotezi şudur: \"Dengelenmemiş kuvvet büyüdükçe duran bir araba 2 saniyede daha uzun yol alır.\" Elinde boş ve yüklü arabalar, farklı zeminler ve çekme kuvvetini ayarlayan bir motor vardır.\n\n**Dorukan bu hipotezi hangi deneyle sınayabilir?**",
    "secenekler": [
-    "Ölçümü bir kez yapmak",
-    "Sonuçları tahminle yazmak",
-    "Farklı denemelerde farklı arabalar kullanmak",
-    "Her denemeyi birkaç kez tekrarlayıp ortalamayı almak"
+    "Aynı arabayı üç farklı zeminde 4 N ile çekip 2 saniyede aldığı yolları ölçerek",
+    "Üç farklı yükteki arabayı aynı zeminde 4 N ile çekip aldıkları yolları ölçerek",
+    "Aynı arabayı aynı zeminde 2 N, 4 N ve 6 N ile çekip 2 saniyede aldığı yolları ölçerek",
+    "Boş arabayı 2 N, yüklü arabayı 6 N ile çekip 2 saniyede aldıkları yolları ölçerek"
    ],
-   "cevap": "D",
-   "cozum": "Tekrar ve ortalama hatayı azaltır.",
+   "cevap": "C",
+   "cozum": "Hipotezde değişen kuvvet, ölçülen ise 2 saniyede alınan yoldur. Bu yüzden yalnız kuvvet değiştirilmeli; araba, zemin ve süre aynı kalmalıdır. Kuvvetin 2, 4 ve 6 N yapıldığı deney bu koşulları sağlar. Yalnız zeminin ya da yükün değiştiği deneyler başka hipotezleri sınar.",
    "celdiriciler": {
-    "A": "Hata payı artar.",
-    "B": "Bilimsel değildir.",
-    "C": "Değişken kontrol edilmez."
-   }
+    "A": "Kuvveti değiştirmez; bu deney zeminin etkisini gösterir.",
+    "B": "Kuvveti değiştirmez; bu deney yükün etkisini gösterir.",
+    "D": "Kuvvetle birlikte yükü de değiştirir; sonucun nedeni ayırt edilemez."
+   },
+   "kurgu": "KG11"
   },
   {
    "no": 40,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "tasarım",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "deney_yorumlama",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir öğrenci 'Hareketli bir cisme etki eden kuvvetler dengelenirse cisim durur.' iddiasını test etmek istiyor.\n\n**Bu iddiayı test etmek için en uygun deney hangisidir?**",
+   "kok": "Bir çiftlikte iki keçi kafa kafaya vermiş, birbirini itiyor. Fotoğrafçı aynı yerden iki fotoğraf çekiyor. Çitteki direk yerinden oynamamıştır.\n\n**Fotoğraflara göre keçilerin birbirini itişi için hangisi doğrudur?**",
    "secenekler": [
-    "Duran bir arabaya tek yönde kuvvet uygulamak",
-    "Sürtünmesiz zeminde hareket eden bir arabaya zıt yönde eşit kuvvetler uygulayıp süratini ölçmek",
-    "Arabayı masaya sabitleyip itmek",
-    "Arabayı yukarıdan bırakıp düşmesini izlemek"
+    "1'de kuvvetler dengelenmemiş, 2'de dengelenmiştir.",
+    "İki fotoğrafta da kuvvetler dengelenmiştir.",
+    "İki fotoğrafta da kuvvetler dengelenmemiştir.",
+    "1'de kuvvetler dengelenmiş, 2'de dengelenmemiştir."
    ],
-   "cevap": "B",
-   "cozum": "Sürat sabit kalırsa iddia çürütülür.",
+   "cevap": "D",
+   "cozum": "1. fotoğrafta keçiler tam direğin önündedir ve yerde kayma izi yoktur; kuvvetler dengelenmiştir. 2. fotoğrafta ikisi de direğin sağına kaymıştır ve ayak izleri uzamıştır. Hareket başladığına göre kuvvetler dengelenmemiş, bileşke sağa doğru olmuştur.",
    "celdiriciler": {
-    "A": "Duran cisim iddiayla ilgisizdir.",
-    "C": "Hareket yoktur.",
-    "D": "Düşey hareket farklı bir durumdur."
-   }
+    "A": "Zorlanan keçileri dengesiz sanır; direğin önünde kalmaları dengeyi gösterir.",
+    "B": "Kafaların birbirine değmesini denge sanır, yerdeki kayma izlerini görmez.",
+    "C": "Kuvvet uygulandığı sürece dengenin olamayacağını düşünür."
+   },
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P40.png",
+   "gorsel_islev": "Keçilerin direğe göre yeri ve kayma izleri görselden bulunur."
   },
   {
    "no": 41,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "durum",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "dengeleyici",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir araba otoyolda sabit 90 km/sa süratle gitmektedir.\n\n**Arabaya etki eden kuvvetler için hangisi doğrudur?**",
+   "kok": "Rayda duran dört vagona etki eden bileşke kuvvetler grafikte verilmiştir. Makinist, bu vagonlardan yalnız birine sağa doğru 6 N büyüklüğünde bir kuvvet daha uygulayacak ve onun durmaya devam etmesini sağlayacaktır.\n\n**Makinist kuvveti hangi vagona uygulamalıdır?**",
    "secenekler": [
-    "Dengelenmiştir.",
-    "Dengelenmemiştir; araba hızlanır.",
-    "Arabaya hiç kuvvet etki etmez.",
-    "Dengelenmemiştir; araba yavaşlar."
+    "K",
+    "L",
+    "M",
+    "N"
    ],
-   "cevap": "A",
-   "cozum": "Sabit sürat dengelenmiş kuvvet gösterir.",
+   "cevap": "B",
+   "cozum": "Eklenen 6 N sağa kuvvetin dengeleyici olması için vagondaki bileşke 6 N ve sola doğru olmalıdır. Grafikte bu vagon L'dir. K'de bileşke 12 N sağa çıkar, M'de 6 N sola kalır, N'de 6 N sağa olur; bu üç vagon hareket eder.",
    "celdiriciler": {
-    "B": "Sürat sabittir.",
-    "C": "Motor ve sürtünme kuvvetleri vardır.",
-    "D": "Sürat sabittir."
-   }
+    "A": "6 N değerini görür ama bileşkenin zaten sağa olduğunu fark etmez; bileşke 12 N'a çıkar.",
+    "C": "Yönü doğru düşünür ama 6 N, sola doğru 12 N'u dengelemeye yetmez.",
+    "D": "Zaten dengede olan vagonu seçer; 6 N eklenince denge bozulur."
+   },
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P41.png",
+   "gorsel_islev": "Bileşkelerin yönü ve büyüklüğü yalnız grafikte görülür."
   },
   {
    "no": 42,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "durum",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "veri_yorumlama",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Buz üzerinde kayan bir hokey diskinin zamanla yavaşladığı gözleniyor.\n\n**Bu gözlemin nedeni hangisidir?**",
+   "kok": "Bir öğrenci, \"Bileşke kuvvet büyüyünce araba aynı yolu daha kısa sürede alır.\" iddiasını kanıtlamak istiyor. Elindeki tabloda farklı koşullarda yapılmış dört ölçüm vardır.\n\n**İddiaya kanıt olarak hangi iki satır gösterilmelidir?**",
    "secenekler": [
-    "Diske etki eden kuvvetler dengelenmiştir.",
-    "Sürtünme kuvveti dengelenmemiş bir kuvvet olarak harekete zıt etki eder.",
-    "Diske hareket yönünde kuvvet etki eder.",
-    "Disk kendi kendine yavaşlar."
+    "2 ve 3",
+    "3 ve 4",
+    "1 ve 2",
+    "1 ve 3"
    ],
-   "cevap": "B",
-   "cozum": "Yavaşlama dengelenmemiş, zıt kuvvetle olur.",
+   "cevap": "C",
+   "cozum": "Kanıt olacak iki satırda yalnız kuvvet farklı olmalıdır. 1 ve 2'de araba boş, zemin parkedir; kuvvet 1 N'dan 4 N'a çıkınca süre 4,0 saniyeden 2,0 saniyeye inmiştir. Öteki ikililerde yük ya da zemin de değiştiği için sürenin neden değiştiği söylenemez.",
    "celdiriciler": {
-    "A": "Sürat değişiyor.",
-    "C": "Sürat azalıyor.",
-    "D": "Kuvvet olmadan sürat değişmez."
-   }
+    "A": "Bu satırlarda kuvvet aynıdır; süreyi değiştiren arabanın yüküdür.",
+    "B": "Kuvvetin 4 N'dan 2 N'a inmesine bakar; zemin de değiştiği için neden belli değildir.",
+    "D": "Kuvvetin arttığını ve sürenin kısaldığını görür; araba boşken yüklü olmuştur."
+   },
+   "kurgu": "KG18",
+   "gorsel": "gorseller/P42.png",
+   "gorsel_islev": "Koşullar ve süreler yalnız tabloda bulunur."
   },
   {
    "no": 43,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "ölçme",
+   "tip": "olumsuz_kok",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir deneyde arabanın belirli bir yolu ne kadar sürede aldığı ölçülecektir.\n\n**Bu ölçüm için gereken araçlar hangileridir?**",
+   "kok": "Kerem, evlerinde ve sokakta gördüğü cisimleri \"dengelenmiş kuvvetlerin etkisindeki duran cisimler\" başlığı altında listeliyor. Listeyi okuyan ablası, bir örneğin buraya uygun olmadığını söylüyor.\n\n**Listeye uygun <u>olmayan</u> örnek hangisidir?**",
    "secenekler": [
-    "Termometre ve terazi",
-    "Dinamometre ve termometre",
-    "Metre ve kronometre",
-    "Dereceli kap ve terazi"
+    "Duvardaki çiviye asılı duran tablo",
+    "Ayaklığı üzerinde park edilmiş bisiklet",
+    "Masanın üzerinde duran dolu sürahi",
+    "Dalından kopup düşmeye başlayan elma"
    ],
-   "cevap": "C",
-   "cozum": "Yol metreyle, zaman kronometreyle ölçülür.",
+   "cevap": "D",
+   "cozum": "Tablo, bisiklet ve sürahi hareketsizdir; ağırlıkları çivi, yer ya da masa tarafından dengelenir. Elma dalından kopunca onu yukarı tutan kuvvet kalkar. Ağırlığı dengelenmediği için aşağı doğru harekete geçer; bu yüzden listeye uymaz.",
    "celdiriciler": {
-    "A": "Sıcaklık ve kütle ölçer.",
-    "B": "Sıcaklık gereksizdir.",
-    "D": "Hacim ve kütle ölçer."
-   }
+    "A": "Asılı cismin dengede olmadığını sanır; çivi tabloyu ağırlığı kadar kuvvetle yukarı çeker.",
+    "B": "Bisikletin hareket edebilen bir araç olmasına bakar; şu anda durmaktadır.",
+    "C": "Ağır cisimlerde kuvvetlerin dengelenmediğini düşünür; masa ağırlığı dengeler."
+   },
+   "kurgu": "KG3"
   },
   {
    "no": 44,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "hipotez",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "deney_yorumlama",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrencinin hipotezi: 'Duran bir cisme zıt yönde eşit kuvvetler uygulanırsa cisim hareket etmez.'\n\n**Bu hipotezi test eden deneyin bağımlı değişkeni hangisidir?**",
+   "kok": "Beden eğitimi öğretmeni, başlangıç çizgisinde duran özdeş üç arabaya aynı anda farklı bileşke kuvvetler uyguluyor. Kuvvetlerden biri 0 N, biri 2 N, biri 4 N'dur. Fotoğraf 2 saniye sonra çekilmiştir.\n\n**Arabalara uygulanan bileşke kuvvetler hangisinde doğru eşleştirilmiştir?**",
    "secenekler": [
-    "Uygulanan kuvvetlerin büyüklüğü",
-    "Cismin rengi",
-    "Dinamometrenin markası",
-    "Cismin hareket edip etmemesi"
+    "Kırmızı 0 N, sarı 2 N, mavi 4 N",
+    "Kırmızı 4 N, sarı 2 N, mavi 0 N",
+    "Kırmızı 2 N, sarı 0 N, mavi 4 N",
+    "Kırmızı 0 N, sarı 4 N, mavi 2 N"
    ],
-   "cevap": "D",
-   "cozum": "Gözlenen sonuç bağımlı değişkendir.",
+   "cevap": "A",
+   "cozum": "Kırmızı araba başlangıç çizgisindedir; bileşke kuvveti sıfırdır. Sarı araba biraz, mavi araba daha çok ilerlemiştir. Özdeş arabalarda aynı sürede daha uzun yol alan, daha büyük bileşke kuvvetin etkisindedir: sarı 2 N, mavi 4 N.",
    "celdiriciler": {
-    "A": "Bağımsız değişkendir.",
-    "B": "İlgisizdir.",
-    "C": "İlgisizdir."
-   }
+    "B": "İlişkiyi ters kurar; çizgide kalan arabanın en büyük kuvveti aldığını düşünür.",
+    "C": "Çizgide kalan arabaya da küçük bir bileşke etki ettiğini sanır, sarının ilerlediğini gözden kaçırır.",
+    "D": "Duran arabayı doğru bulur ama daha az ilerleyene daha büyük kuvvet verir."
+   },
+   "kurgu": "KG6",
+   "gorsel": "gorseller/P44.png",
+   "gorsel_islev": "Arabaların ne kadar ilerlediği yalnız görselden anlaşılır."
   },
   {
    "no": 45,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "veri",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karar",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci aynı arabaya önce 4 N, sonra 8 N bileşke kuvvet uyguluyor. 8 N'de arabanın sürat değişiminin 4 N'dekinin iki katı olduğunu görüyor.\n\n**Bu sonuçtan çıkarılabilecek en uygun genelleme hangisidir?**",
+   "kok": "Kuvvet kartları oyununda oyuncu, duran bir kutuyu hareket ettirmeden olabildiğince çok kart kullanmaya çalışıyor. Seçilen kartlardaki kuvvetler kutuya aynı anda uygulanıyor.\n\n**Oyuncu hangi kartları seçmelidir?**",
    "secenekler": [
-    "Bileşke kuvvet azaldıkça sürat değişimi artar.",
-    "Sürat değişimi kuvvetten bağımsızdır.",
-    "Kuvvet iki katına çıkınca araba durur.",
-    "Bileşke kuvvet arttıkça süratteki değişim de artar."
+    "1, 3 ve 4",
+    "1, 2 ve 3",
+    "1, 2, 3 ve 4",
+    "2 ve 3"
    ],
-   "cevap": "D",
-   "cozum": "Kuvvet ve sürat değişimi birlikte artar.",
+   "cevap": "B",
+   "cozum": "Kutunun durması için sağa ve sola toplamlar eşit olmalıdır. 1. kart sağa 9 N, 2 ve 3. kartlar sola 4 + 5 = 9 N verir; bileşke sıfırdır. 4. kart da eklenirse sağa 6 N artar ve kutu sağa gider.",
    "celdiriciler": {
-    "A": "Ters ilişki yoktur.",
-    "B": "Bağımlıdır.",
-    "C": "Araba hızlanır."
-   }
+    "A": "İki yöne de kart koymayı yeterli sayar; sağa 15 N, sola 5 N olur.",
+    "C": "En çok kartı kullanmaya odaklanır; sağa 15 N, sola 9 N ile bileşke 6 N kalır.",
+    "D": "Birbirine yakın değerlerin dengelendiğini sanır; ikisi de sola doğrudur."
+   },
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P45.png",
+   "gorsel_islev": "Kartlardaki kuvvetler yalnız görselde yazar."
   },
   {
    "no": 46,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "öncüllü",
-   "tip": "tasarım",
+   "tip": "oncullu",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir deney raporunda şu bölümler bulunmaktadır:\nI. Hipotez\nII. Değişkenler ve kullanılan malzemeler\nIII. Ölçüm tablosu ve sonuç\n\n**Bir deney raporunda bu bölümlerden hangileri bulunmalıdır?**",
+   "kok": "Gergin üç ip, duran bir sandığı aynı doğrultuda çekiyor ve sandık durmaya devam ediyor. İlk iki ipin kuvvetleri 12 N ve 7 N'dur ama hangi yönlerde çektikleri not edilmemiştir.\n\n**Üçüncü ipin kuvveti**\n\nI. 5 N\nII. 7 N\nIII. 19 N\n\n**değerlerinden hangileri olabilir?**",
    "secenekler": [
-    "I, II ve III",
     "Yalnız I",
-    "I ve II",
+    "Yalnız III",
+    "I ve III",
     "II ve III"
    ],
-   "cevap": "A",
-   "cozum": "Rapor hipotez, değişken, veri ve sonuç içerir.",
+   "cevap": "C",
+   "cozum": "İlk iki ip zıt yönlerde çekiyorsa bileşkeleri 12 − 7 = 5 N'dur; üçüncü ip 5 N ile dengeler, I olabilir. Aynı yönde çekiyorsa 12 + 7 = 19 N'dur; üçüncü ip 19 N ile dengeler, III olabilir. 7 N her iki durumda da bileşkeyi sıfırlamaz.",
    "celdiriciler": {
-    "B": "Hepsi gereklidir.",
-    "C": "Sonuç gereklidir.",
-    "D": "Hipotez gereklidir."
-   }
+    "A": "İlk iki ipin yalnız zıt yönde çekebileceğini düşünür.",
+    "B": "İlk iki ipin yalnız aynı yönde çekebileceğini düşünür.",
+    "D": "7 N'luk ipin kendine eşit bir kuvvetle dengeleneceğini sanır, 12 N'u hesaba katmaz."
+   },
+   "kurgu": "KG6"
   },
   {
    "no": 47,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "ölçme",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "veri_yorumlama",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci deneyinde arabayı çeken kuvveti ölçmek istiyor.\n\n**Öğrencinin kullanması gereken araç hangisidir?**",
+   "kok": "Üç grup aynı arabaya aynı bileşke kuvveti uygulayıp arabanın 2 saniyede aldığı yolu beşer kez ölçüyor. Grupların ortalaması aynı çıkıyor. Her nokta bir ölçümü gösteriyor.\n\n**Hangi grubun ölçümlerine daha çok güvenilir ve bunun gerekçesi nedir?**",
    "secenekler": [
-    "Dinamometre",
-    "Termometre",
-    "Dereceli silindir",
-    "Eşit kollu terazi"
+    "2. grubun; çünkü ölçümleri en geniş aralığa yayılmıştır.",
+    "2. grubun; çünkü en uzun yolu bu grup ölçmüştür.",
+    "1. grubun; çünkü yinelenen ölçümleri birbirine en yakın çıkmıştır.",
+    "Üç grubun da; çünkü ortalamaları birbirine eşit çıkmıştır."
    ],
-   "cevap": "A",
-   "cozum": "Kuvvet dinamometreyle ölçülür.",
+   "cevap": "C",
+   "cozum": "Aynı koşullarda yapılan ölçümlerin birbirine yakın olması beklenir. 1. grubun değerleri 48-52 cm, 3. grubunki 43-57 cm, 2. grubunki 30-70 cm arasındadır. Ortalamalar 50 cm olsa da en az dağılan, yani en güvenilir ölçümler 1. grubundur.",
    "celdiriciler": {
-    "B": "Sıcaklık ölçer.",
-    "C": "Hacim ölçer.",
-    "D": "Kütle ölçer."
-   }
+    "A": "Farklı değerlerin çokluğunu iyi ölçüm sanır; dağılma, ölçme hatalarını gösterir.",
+    "B": "En büyük değeri en doğru değer sayar; öteki dört ölçümle uyuşmaz.",
+    "D": "Yalnız ortalamaya bakar, ölçümlerin ne kadar dağıldığını önemsemez."
+   },
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P47.png",
+   "gorsel_islev": "Ölçümlerin ne kadar dağıldığı yalnız grafikte görülür."
   },
   {
    "no": 48,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "hipotez",
+   "tip": "genelleme",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Ece, 'Duran bir topa tek bir kuvvet uygulanırsa top hareket eder.' diyor ve topa vurarak bunu deniyor.\n\n**Ece'nin bu çalışmasındaki 'Duran bir topa tek bir kuvvet uygulanırsa top hareket eder.' ifadesi bilimsel süreçte neyi gösterir?**",
+   "kok": "Eylül, \"dengelenmiş kuvvetler\" için sözlük kartı hazırlıyor. Kartın arkasına kısa bir tanım, bir de günlük yaşam örneği yazacaktır.\n\n**Karta hangi tanım ve örnek yazılmalıdır?**",
    "secenekler": [
-    "Sonucu",
-    "Bağımlı değişkeni",
-    "Hipotezi",
-    "Ölçüm aracını"
+    "Bileşkesi sıfır olan kuvvetler; yerde duran koli",
+    "Bileşkesi sıfır olan kuvvetler; itilince kayan koli",
+    "Aynı yönde etki eden kuvvetler; yerde duran koli",
+    "Bileşkesi sıfırdan farklı kuvvetler; itilince kayan koli"
    ],
-   "cevap": "C",
-   "cozum": "Test edilecek önerme hipotezdir.",
+   "cevap": "A",
+   "cozum": "Kuvvetlerin bileşkesi sıfırsa kuvvetler dengelenmiştir ve duran cisim durmaya devam eder. Yerde duran kolinin ağırlığını zemin dengeler; tanım ile örnek uyuşur. İtilince kayan koli, dengelenmemiş kuvvetin etkisiyle harekete geçmiştir.",
    "celdiriciler": {
-    "A": "Deneyden önce kurulan önermedir.",
-    "B": "Değişken değildir.",
-    "D": "Araç değildir."
-   }
+    "B": "Tanımı bilir ama harekete geçen cismi örnek verir; bu koliye dengelenmemiş kuvvet etki eder.",
+    "C": "Aynı yönlü kuvvetlerin birbirini götürdüğünü sanır; bu kuvvetler toplanır.",
+    "D": "Dengelenmemiş kuvvetin tanımını ve örneğini yazar."
+   },
+   "kurgu": "KG18"
   },
   {
    "no": 49,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "uzun şıklı",
-   "tip": "tasarım",
+   "tip": "varsayim",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci, kuvvet uygulanmayan hareketli bir cismin hareketini incelemek istiyor ancak sınıfta sürtünmeyi tamamen ortadan kaldıramıyor.\n\n**Öğrencinin deneyini geliştirmek için yapabileceği en uygun değişiklik hangisidir?**",
+   "kok": "Toprak, masadaki arabayı bir yandan duvara bağlı dinamometreye, öteki yandan makaradan geçen iple 6 N'luk bir ağırlığa bağlıyor. Araba hareketsizdir. Toprak birazdan soldaki ipi kesecektir.\n\n**İp kesilmeden önce ve kesildikten sonra ne gözlenir?**",
    "secenekler": [
-    "Arabayı tek bir zeminde bir kez itmek",
-    "Arabanın rengini değiştirmek",
-    "Arabayı iten kuvveti her denemede rastgele değiştirmek",
-    "Arabayı farklı kayganlıktaki zeminlerde iterek, sürtünme azaldıkça arabanın daha uzun yol aldığını karşılaştırmak"
+    "Önce dinamometre 0 N gösterir; ip kesilince araba sağa doğru harekete geçer.",
+    "Önce dinamometre 6 N gösterir; ip kesilince araba durmaya devam eder.",
+    "Önce dinamometre 12 N gösterir; ip kesilince araba sola doğru harekete geçer.",
+    "Önce dinamometre 6 N gösterir; ip kesilince araba sağa doğru harekete geçer."
    ],
    "cevap": "D",
-   "cozum": "Sürtünme azaldıkça hareket uzar; ideal duruma yaklaşılır.",
+   "cozum": "Araba durduğuna göre iki yandaki kuvvetler eşittir. Ağırlık arabayı sağa 6 N ile çeker, dinamometre de sola 6 N ile dengeler. Soldaki ip kesilince bu dengeleyici kuvvet kalkar. Sağa doğru 6 N dengelenmemiş kalır ve araba sağa doğru harekete geçer.",
    "celdiriciler": {
-    "A": "Karşılaştırma yapılamaz.",
-    "B": "İlgisiz değişkendir.",
-    "C": "Değişken kontrolü bozulur."
-   }
+    "A": "Araba durduğu için dinamometrenin kuvvet uygulamadığını sanır; 6 N'u dengeleyen odur.",
+    "B": "Dengeyi sağlayan kuvvetin kalktığını fark etmez; sağa çeken 6 N dengelenmeden kalır.",
+    "C": "İki yandaki kuvvetleri toplar ve arabanın kesilen ipe doğru gideceğini düşünür."
+   },
+   "kurgu": "KG5",
+   "gorsel": "gorseller/P49.png",
+   "gorsel_islev": "İplerin hangi yandan ve neye bağlı olduğu görselden anlaşılır."
   },
   {
    "no": 50,
    "kazanim": "FB.6.2.2",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "değişken",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata_bulma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Grafikte bir arabaya uygulanan bileşke kuvvet ile 2 saniyedeki sürat artışı verilmiştir. Öğrenci deneyi tekrarlarken arabaya ağırlık ekliyor ve aynı kuvvetlerde sürat artışının azaldığını görüyor.\n\n**Bu yeni gözlem deney tasarımı için ne anlama gelir?**",
+   "kok": "Zehra, masada duran 8 N ağırlığındaki kitaba etki eden kuvvetleri deftere çiziyor. Altına \"Kitap duruyor, kuvvetler dengelenmiştir.\" yazıyor. Yazdığı cümle doğru, çizimi ise yanlıştır.\n\n**Çizimin doğru olması için ne yapılmalıdır?**",
    "secenekler": [
-    "Bileşke kuvvetin sürate etkisi yoktur.",
-    "Arabanın kütlesi de sonucu etkiler; ilk deneyde sabit tutulması gerekir.",
-    "Kütlenin sonuca etkisi yoktur.",
-    "Grafik tamamen yanlıştır."
+    "Yukarı doğru ok kısaltılıp yanına 8 N yazılmalıdır.",
+    "Aşağı doğru ok uzatılıp yanına 12 N yazılmalıdır.",
+    "Yukarı doğru ok silinmeli, yalnız ağırlık kalmalıdır.",
+    "İki ok da aşağı doğru ve 8 N olarak çizilmelidir."
    ],
-   "cevap": "B",
-   "cozum": "Kütle sonucu etkileyen bir değişkendir; sabit tutulmalıdır.",
+   "cevap": "A",
+   "cozum": "Kitap durduğu için masanın yukarı doğru kuvveti, kitabın 8 N'luk ağırlığına eşit olmalıdır. Zehra bu kuvveti 12 N çizmiştir; böyle olsaydı bileşke 4 N yukarı olur ve kitap yükselirdi. Yukarı okun boyu ağırlık okuyla aynı olmalı, yanına 8 N yazılmalıdır.",
    "celdiriciler": {
-    "A": "Kuvvet etkilidir.",
-    "C": "Kütle etkili çıkmıştır.",
-    "D": "Grafik sabit kütleye aittir."
+    "B": "Okları eşitler ama kitabın ağırlığını değiştirir; ağırlık 8 N olarak verilmiştir.",
+    "C": "Masanın kitaba kuvvet uygulamadığını sanır; o durumda kitap aşağı giderdi.",
+    "D": "Büyüklükleri eşitler ama aynı yönlü kuvvetler birbirini dengelemez."
    },
-   "gorsel": "gorseller/G17.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P50.png",
+   "gorsel_islev": "Çizilen kuvvetlerin büyüklüğü yalnız çizimde yazar."
   }
  ]
 }

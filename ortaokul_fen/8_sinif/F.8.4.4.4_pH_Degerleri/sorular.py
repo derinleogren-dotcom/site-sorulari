@@ -81,8 +81,8 @@ def ph_cetvel(isaret=(),renkli=True,sayi=True,bolge=True,baslik="",gen=(6,2.2),o
         if sayi:
             for i in range(15): ax.text(i,.3,str(i),ha="center",va="center",fontsize=9,weight="bold",color="white" if renkli and i not in (5,6,7) else "#222")
         if bolge:
-            ax.annotate("",(-.5,-.25),(6.5,-.25),arrowprops=dict(arrowstyle="<-",lw=1.2)); ax.text(3,-.32,"asitlik artar",ha="center",va="top",fontsize=8.5)
-            ax.annotate("",(14.5,-.25),(7.5,-.25),arrowprops=dict(arrowstyle="<-",lw=1.2)); ax.text(11,-.32,"bazlık artar",ha="center",va="top",fontsize=8.5)
+            ax.annotate("",(-.5,-.25),(6.5,-.25),arrowprops=dict(arrowstyle="->",lw=1.2)); ax.text(1.9,-.32,"asitlik artar",ha="center",va="top",fontsize=8.5)
+            ax.annotate("",(14.5,-.25),(7.5,-.25),arrowprops=dict(arrowstyle="->",lw=1.2)); ax.text(13,-.32,"bazlık artar",ha="center",va="top",fontsize=8.5)
             ax.text(7,-.32,"nötr",ha="center",va="top",fontsize=8.5)
         sv=sorted(isaret)
         for j,(p,y) in enumerate(sv):
@@ -262,21 +262,22 @@ q("siniflandirma","görselli","kolay",
 [None,"Sınıflandırma ters yapılmıştır; pH değeri 7'den küçük olan K asidiktir.",
  "L'nin pH değeri 7'dir; nötrdür. M'nin pH değeri 11'dir; baziktir.",
  "K'nin pH değeri 3'tür; nötr değil asidiktir."],
-"pH metre K'de 3,0, L'de 7,0, M'de 11,0 değerini göstermektedir. pH değeri 7'den küçük olan K asidik, 7 olan L nötr, 7'den büyük olan M baziktir. İkinci seçenek pH değeri büyüdükçe asitliğin arttığını sanan yaygın bir yanılgıya dayanır.","P02")
+"pH metre K'de 3,0, L'de 7,0, M'de 11,0 değerini göstermektedir. pH değeri 7'den küçük olan K asidik, 7 olan L nötr, 7'den büyük olan M baziktir. B seçeneği pH değeri büyüdükçe asitliğin arttığını sanan yaygın bir yanılgıya dayanır.","P02",kurgu='KG8',islev='Öğrenci sıvıların pH değerlerini yalnız görselden alır.')
 # 3
-q("oncullu","öncüllü","kolay",
-"Bir öğrenci pH kavramıyla ilgili şu bilgileri not ediyor:\n\nI. pH değeri 7 olan çözeltiler nötrdür.\nII. pH değeri 7'den küçük olan çözeltiler baziktir.\nIII. pH değeri 14'e yaklaştıkça bazlık artar.\n\n**Öğrencinin notlarından hangileri doğrudur?**",
-ONC,["III de doğrudur; pH büyüdükçe bazlık artar.","II yanlıştır; pH değeri 7'den küçük çözeltiler asidiktir.",None,"II yanlıştır; I ise doğrudur."],
-"pH değeri 7 olan çözeltiler nötrdür (I). 7'den küçük pH değerleri asidik ortamı gösterir; bu nedenle II yanlıştır. pH değeri 7'den 14'e doğru büyüdükçe bazlık artar (III doğru). II'yi doğru sanan öğrenci asidik ve bazik bölgeleri karıştırmıştır.",sira=True,dogru="I ve III")
+CIZ["P70"]=tablo(["Belge","Kâğıdın pH değeri"],[["K","4,6"],["L","7,2"],["M","5,8"],["N","9,0"]],gen=(3.8,1.9))
+q("oncullu","öncüllü","orta",
+"Eski belgeleri koruyan bir arşivde kâğıtların pH değeri 6,5 ile 8,5 arasında tutulmaya çalışılıyor. Aralığa en uzak belge öncelikle işleme alınıyor. Arşiv uzmanı Sevda Hanım'ın dört belgede yaptığı ölçümler tablodadır.\n\nI. Uygun aralıkta olan tek belge L'dir.\nII. Öncelikle işleme alınması gereken belge N'dir.\nIII. K ve M'nin pH değeri büyütülmeli, N'nin pH değeri küçültülmelidir.\n\n**Sevda Hanım'ın ölçümlerine göre hangi yargılar doğrudur?**",
+ONC,["III'ü gözden kaçırır; 6,5'in altındaki K ve M'nin pH değeri büyütülerek, 8,5'in üstündeki N'ninki küçültülerek aralığa getirilir.","En büyük sayıyı en sorunlu belge sayar; N aralığa 0,5, K ise 1,9 birim uzaktır.",None,"II'de N'yi seçer, I'de ise M'nin 5,8 değerini aralığın içinde sanır."],
+"I doğrudur: 6,5-8,5 aralığında yalnız 7,2 değeriyle L vardır. II yanlıştır: K aralığın 6,5 - 4,6 = 1,9 birim altında, N ise 9,0 - 8,5 = 0,5 birim üstündedir; öncelik K'nindir. III doğrudur: K ve M asidiktir, pH değerleri büyütülmelidir; N fazla baziktir, pH değeri küçültülmelidir.","P70",sira=True,dogru="I ve III",kurgu="KG8",islev="Öğrenci belgelerin pH değerlerini yalnız görselden alır.")
 # 4
 CIZ["P04"]=cubuklar(["Mide\nözsuyu","Kola","Portakal\nsuyu","Süt","Kan","Deniz\nsuyu"],[1.5,2.5,3.5,6.5,7.4,8.2],"pH",renk=["#d50000","#ff6d00","#ffc400","#c6ff00","#76d275","#26a69a"],ylim=(0,10),gen=(5.4,3),yatay=7,yatay_et="nötr (pH 7)")
 q("veri_yorumlama","grafikli","orta",
-"Bir sağlık dergisinde vücut sıvıları ve bazı içeceklerin pH değerleri grafikle verilmiştir.\n\n**Grafiğe göre aşağıdakilerden hangisi doğrudur?**",
+"Bir sağlık dergisinde vücut sıvıları ve bazı içeceklerin pH değerleri grafikle verilmiştir. Dergiyi okuyan Nazlı, çubukların pH 7 çizgisine göre yerini inceliyor.\n\n**Grafiğe göre aşağıdakilerden hangisi doğrudur?**",
 ["Kan hafif bazik, süt hafif asidiktir.","Kan ile deniz suyu asidiktir.","Mide özsuyu en az asidik sıvıdır.","Portakal suyu kola içeceğinden daha asidiktir."],
 [None,"Kanın pH değeri 7,4, deniz suyununki 8,2'dir; ikisi de 7'den büyük olduğu için baziktir.",
  "Mide özsuyunun pH değeri en küçüktür (1,5); en asidik sıvıdır.",
  "Kolanın pH değeri (2,5) portakal suyununkinden (3,5) küçüktür; kola daha asidiktir."],
-"Grafikte kanın pH değeri 7,4'tür; 7'nin biraz üstünde olduğu için hafif baziktir. Sütün pH değeri 6,5'tir; 7'nin biraz altında olduğu için hafif asidiktir. Dördüncü seçenek pH değeri büyük olanın daha asidik olduğunu sanan yanılgıya dayanır; oysa pH küçüldükçe asitlik artar.","P04")
+"Grafikte kanın pH değeri 7,4'tür; 7'nin biraz üstünde olduğu için hafif baziktir. Sütün pH değeri 6,5'tir; 7'nin biraz altında olduğu için hafif asidiktir. D seçeneği pH değeri büyük olanın daha asidik olduğunu sanan yanılgıya dayanır; oysa pH küçüldükçe asitlik artar.","P04",kurgu='KG3',islev='Öğrenci sıvıların pH değerlerini yalnız görselden alır.')
 # 5
 GEM["P05"]=("""Single panel: a close-up of a hand holding a strip of universal indicator paper next to a printed colour chart card. The chart card shows fifteen equal coloured squares in a row going from deep red (left) through orange, yellow, green, blue to deep purple (right); leave an empty white band under each square where numbers will be added later. The paper strip in the hand has been dipped into a small glass of liquid at the bottom of the image and its dipped end is clearly orange, matching the fourth square from the left. No text, no numbers, no letters.""",["pH kâğıdının renk skalası: soldan sağa pH 0 … 14 (dördüncü kare pH 3)"])
 q("deney_yorumlama","görselli","kolay",
@@ -285,7 +286,7 @@ q("deney_yorumlama","görselli","kolay",
 [None,"pH değeri 3 olan bir sıvı 7'den küçük olduğu için asidiktir, bazik değildir.",
  "Kâğıdın rengi skalanın kırmızı-turuncu tarafındadır; pH 11 mavi-mor tarafa karşılık gelir.",
  "pH 7 skalada yeşil renge karşılık gelir; kâğıt turuncudur."],
-"Çizimde pH kâğıdının batırılan ucu turuncu olmuş ve skalanın soldan dördüncü karesiyle eşleşmiştir; bu kare pH 3'e karşılık gelir. pH değeri 7'den küçük olduğu için meyve suyu asidiktir. İkinci seçenek değeri doğru okur ama asidik-bazik bölgeleri karıştırır.","P05")
+"Çizimde pH kâğıdının batırılan ucu turuncu olmuş ve skalanın soldan dördüncü karesiyle eşleşmiştir; bu kare pH 3'e karşılık gelir. pH değeri 7'den küçük olduğu için meyve suyu asidiktir. B seçeneği değeri doğru okur ama asidik-bazik bölgeleri karıştırır.","P05",kurgu='KG3',islev='Öğrenci kâğıdın rengini ve renk skalasını yalnız görselden alır.')
 # 6
 CIZ["P06"]=cizgiler([0,50,100,150,200],[[2,2.6,3.0,3.3,3.5]],[""],"Eklenen saf su (mL)","pH",ylim=(0,8),gen=(5,2.9),yatay=7,yatay_et="nötr")
 q("deney_yorumlama","grafikli","orta",
@@ -294,7 +295,7 @@ q("deney_yorumlama","grafikli","orta",
 [None,"Grafikte pH değeri 2'den 3,5'e çıkmıştır; azalmamıştır.",
  "pH değerleri hiçbir noktada 7'yi geçmemiştir; çözelti asidik kalmıştır.",
  "Grafikteki değerler her eklemede değişmiştir."],
-"Grafikte su eklendikçe pH değeri 2'den 3,5'e yükselmiştir; çözelti seyreldikçe asitliği azalmıştır. Ancak değerler 7'ye yaklaşmakta, onu aşmamaktadır; çözelti hâlâ asidiktir. Saf su nötr olduğu için asidik bir çözeltiyi bazik yapamaz; üçüncü seçenek bu nedenle yanlıştır.","P06")
+"Grafikte su eklendikçe pH değeri 2'den 3,5'e yükselmiştir; çözelti seyreldikçe asitliği azalmıştır. Ancak değerler 7'ye yaklaşmakta, onu aşmamaktadır; çözelti hâlâ asidiktir. Saf su nötr olduğu için asidik bir çözeltiyi bazik yapamaz; C seçeneği bu nedenle yanlıştır.","P06",kurgu='KG3',islev='Öğrenci su eklendikçe pH değişimini yalnız görselden alır.')
 # 7
 q("gorus_degerlendirme","bağlam","kolay",
 "Bir fen sınıfında pH ile ilgili üç görüş tartışılıyor.\nDilek: \"pH değeri 2 olan bir çözelti, pH değeri 5 olan bir çözeltiden daha asidiktir.\"\nEmir: \"pH değeri 12 olan bir çözelti, pH değeri 9 olan bir çözeltiden daha az baziktir.\"\nFatih: \"pH değeri 7 olan bir çözelti ne asidik ne baziktir.\"\n\n**Hangi öğrencilerin görüşleri doğrudur?**",
@@ -311,7 +312,7 @@ q("karar_tasarim","görselli","zor",
 [None,"Test tüpü sarı-yeşildir (pH 6,5); su bazik değil hafif asidiktir.",
  "pH 6,5 uygun aralığın (7-7,5) altındadır; düzenleme gerekir.",
  "pH 6,5 kuvvetli asidik değildir; ayrıca sirke asidi artırır, sorunu büyütür."],
-"Test tüpündeki sarı-yeşil renk, renk kartına göre pH 6,5'e karşılık gelir. Bu değer 7'nin altında olduğu için su hafif asidiktir ve istenen aralığın (7-7,5) altında kalmıştır. pH değerini biraz yükseltmek için hafif bazik bir düzenleyici kullanılmalıdır; ikinci seçenek suyun asidik mi bazik mi olduğunu karıştırır.","P08")
+"Test tüpündeki sarı-yeşil renk, renk kartına göre pH 6,5'e karşılık gelir. Bu değer 7'nin altında olduğu için su hafif asidiktir ve istenen aralığın (7-7,5) altında kalmıştır. pH değerini biraz yükseltmek için hafif bazik bir düzenleyici kullanılmalıdır; B seçeneği suyun asidik mi bazik mi olduğunu karıştırır.","P08",kurgu='KG8',islev='Öğrenci tüpün rengini ve renk kartını yalnız görselden alır.')
 # 9
 CIZ["P09"]=tablo(["Madde","pH"],[["Sirke","3"],["Kahve","5"],["Karbonatlı su","8,5"],["Sabunlu su","10"],["Lavabo açıcı","13,5"]],gen=(3.6,2.3))
 q("karsilastirma","tablolu","kolay",
@@ -320,7 +321,7 @@ q("karsilastirma","tablolu","kolay",
 [None,"Bu sıralama bazlığı azalan sıradadır.",
  "Sirke ve kahve asidiktir; bazlık sıralamasına girmez.",
  "Karbonatlı suyun pH değeri sabunlu sudan küçüktür; daha az baziktir."],
-"Tabloda pH değeri 7'den büyük olan bazik maddeler karbonatlı su (8,5), sabunlu su (10) ve lavabo açıcıdır (13,5). pH büyüdükçe bazlık artığı için bazlığı artan sıra karbonatlı su, sabunlu su, lavabo açıcıdır. İkinci seçenek aynı maddeleri ters sırada verir.","P09")
+"Tabloda pH değeri 7'den büyük olan bazik maddeler karbonatlı su (8,5), sabunlu su (10) ve lavabo açıcıdır (13,5). pH büyüdükçe bazlık arttığı için bazlığı artan sıra karbonatlı su, sabunlu su, lavabo açıcıdır. B seçeneği aynı maddeleri ters sırada verir.","P09",kurgu='KG1',islev='Öğrenci maddelerin pH değerlerini yalnız görselden alır.')
 # 10
 q("varsayim","bağlam","orta",
 "pH değeri 12 olan bir temizlik çözeltisinden bir bardak alınıp üzerine bol miktarda saf su ekleniyor.\n\n**Bu işlemden sonra çözeltinin pH değeri için aşağıdakilerden hangisi beklenir?**",
@@ -328,7 +329,7 @@ q("varsayim","bağlam","orta",
 [None,"Saf su eklemek bazlığı artırmaz; çözelti seyrelir ve bazlığı azalır.",
  "Su eklendikçe pH 7'ye yaklaşır ama bazik madde ortamda durduğu için tam nötr olmaz.",
  "Saf su nötrdür; bazik bir çözeltiyi asidik hâle getiremez."],
-"Bazik bir çözeltiye saf su eklendiğinde çözelti seyrelir ve bazlığı azalır; pH değeri 12'den küçülür. Ancak ortamdaki baz yok olmadığı için değer 7'ye yaklaşır, 7'nin altına inmez. Asit eklenmediği için çözelti asidik olamaz; dördüncü seçenek seyreltme ile nötrleşmeyi karıştırır.")
+"Bazik bir çözeltiye saf su eklendiğinde çözelti seyrelir ve bazlığı azalır; pH değeri 12'den küçülür. Ancak ortamdaki baz yok olmadığı için değer 7'ye yaklaşır, 7'nin altına inmez. Asit eklenmediği için çözelti asidik olamaz; D seçeneği seyreltme ile nötrleşmeyi karıştırır.",kurgu='KG5')
 # 11
 CIZ["P11"]=ph_cetvel([(3,"K"),(6,"L"),(8,"M"),(11,"N")],bolge=False)
 q("model_benzetme","görselli","orta",
@@ -341,21 +342,24 @@ q("model_benzetme","görselli","orta",
 # 12
 GEM["P12"]=("""Single panel: a vegetable field in early spring. An agricultural engineer (adult, cap, vest) kneels and pushes the long metal probe of a handheld digital soil pH meter into the soil; the meter's display is a blank light-green rectangle (no digits). Behind her, small rows of young plants; a farmer with a shovel watches. No text, no numbers, no letters.""",["Ölçüm sonucu: pH 5,0"])
 q("karar_tasarim","görselli","kolay",
-"Ziraat mühendisi Gülşen Hanım, çiftçi İbrahim'in tarlasının toprağını pH metreyle ölçüyor. Çiftçi bu tarlaya çay mı, yonca mı, yoksa şeker pancarı mı ekeceğine karar verecek. Çay pH 4,5-5,5; yonca pH 6,5-7,5; şeker pancarı pH 7-8 aralığındaki topraklarda iyi yetişir.\n\n**Ölçüm sonucuna göre çiftçinin bu tarlaya ekmesi en uygun bitki hangisidir?**",
+"Ziraat mühendisi Gülşen Hanım, çiftçi İbrahim'in tarlasının toprağını pH metreyle ölçüyor. Çiftçi, tarladaki ürünü topladıktan sonra buraya çay mı, yonca mı, yoksa şeker pancarı mı ekeceğine karar verecek. Çay pH 4,5-5,5; yonca pH 6,5-7,5; şeker pancarı pH 7-8 aralığındaki topraklarda iyi yetişir.\n\n**Ölçüm sonucuna göre çiftçinin bu tarlaya ekmesi en uygun bitki hangisidir?**",
 ["Çay","Yonca","Şeker pancarı","Üç bitki de aynı derecede uygundur."],
 [None,"Yonca 6,5-7,5 aralığını sever; pH 5 bu aralığın altındadır.",
  "Şeker pancarı nötr-hafif bazik toprak ister; pH 5 bu bitki için çok asidiktir.",
  "Bitkilerin uygun pH aralıkları farklıdır; ölçülen değer yalnız birine uyar."],
 "Ölçüm sonucu pH 5,0'dır; toprak asidiktir. Bu değer yalnız çayın iyi yetiştiği 4,5-5,5 aralığının içindedir. Yonca ve şeker pancarı daha az asidik, nötre yakın topraklarda iyi yetişir; bu tarla onlar için fazla asidiktir.","P12")
 # 13
-CIZ["P13"]=tablo(["Ölçüm","Çözelti","pH"],[["1","Limon suyu (seyreltilmemiş)","2,2"],["2","Limon suyu + eşit hacim su","2,6"],["3","Limon suyu + iki kat hacim su","2,8"],["4","Limon suyu + dört kat hacim su","3,1"]],gen=(5.4,2.0))
+CIZ["P71"]=tablo(["Meyve","Ham iken pH","Olgunlaşınca pH"],[["Erik","2,8","3,5"],["Üzüm","2,9","3,8"],["Elma","3,2","3,6"]],gen=(5.0,1.7))
 q("hipotez_sinama","tablolu","orta",
-"Yasin, \"Asidik bir çözelti suyla seyreltildikçe asitliği azalır.\" hipotezini sınamak için limon suyunu farklı oranlarda suyla seyreltip pH değerlerini ölçüyor.\n\n**Yasin'in tablosundaki veriler hipotez hakkında ne gösterir?**",
-["Hipotezi destekler; su arttıkça pH değeri büyümüş, asitlik azalmıştır.","Hipotezi çürütür; su arttıkça pH değeri büyümüş, asitlik artmıştır.","Hipotezi destekler; su arttıkça pH değeri küçülmüştür.","Hipotezi çürütür; çünkü pH değeri 7'ye ulaşmamıştır."],
-[None,"pH büyüdükçe asitlik artmaz, azalır; ilişki ters kurulmuştur.",
- "Tabloda pH değerleri 2,2'den 3,1'e büyümüştür; küçülmemiştir.",
- "Hipotez asitliğin azalacağını söyler, nötr olacağını söylemez; 7'ye ulaşmaması hipotezi çürütmez."],
-"Tabloda eklenen su miktarı arttıkça pH değeri 2,2'den 3,1'e çıkmıştır. pH değeri büyüdükçe asitlik azaldığı için veriler hipotezi destekler. Değerlerin 7'ye ulaşmaması çözeltinin hâlâ asidik olduğunu gösterir; hipotez nötrleşmeyi değil asitliğin azalmasını öngördüğü için bu durum onunla çelişmez.","P13")
+"Meyve bahçesi olan Yasin, \"Olgunlaşma, bütün meyvelerin asitliğini azaltır ve pH değerlerini aynı miktarda değiştirir.\" hipotezini kuruyor. Üç meyvenin suyunu ham ve olgun hâlde ölçüyor.\n\n**Yasin'in ölçümleri hipotezi için neyi gösterir?**",
+["Hipotezin yalnız ilk bölümünü destekler; asitlik azalmış ama pH farkları eşit çıkmamıştır.",
+ "Hipotezin tamamını destekler; üç meyvede de pH değeri büyümüştür.",
+ "Hipotezin yalnız ikinci bölümünü destekler; asitlik artmış ama pH farkları eşit çıkmıştır.",
+ "Hipotezin iki bölümünü de çürütür; pH değeri büyüdükçe asitlik artmış, farklar eşit çıkmamıştır."],
+[None,"Yalnız değişimin yönüne bakar; farkları (0,7; 0,9; 0,4) hesaplamaz.",
+ "pH büyümesini asitlik artışı sayar, farkları da hesaplamadan eşit kabul eder.",
+ "Farkların eşit olmadığını bulur ama pH büyüdükçe asitliğin arttığını sanır."],
+"pH değeri üç meyvede de büyümüştür: erikte 2,8'den 3,5'e, üzümde 2,9'dan 3,8'e, elmada 3,2'den 3,6'ya. pH büyüdükçe asitlik azaldığı için hipotezin ilk bölümü desteklenir. Değişim miktarları 0,7; 0,9 ve 0,4'tür; birbirine eşit değildir, bu yüzden ikinci bölüm desteklenmez.","P71",kurgu="KG3",islev="Öğrenci meyvelerin ham ve olgun hâldeki pH değerlerini yalnız görselden alır.")
 # 14
 GEM["P14"]=("""Single panel: an outdoor swimming pool. A pool maintenance worker (adult, uniform) sits at the edge holding a small transparent test block with two chambers of pool water: the left chamber is clearly pink-red. Beside her on the tiles lie a plain colour comparison card with five squares from yellow to deep red with empty white bands under them, and two closed plastic chemical containers with plain blank labels. A few swimmers in the background. No text, no numbers, no letters.""",["Ölçüm sonucu: pH 8,2 · Havuz suyu için uygun aralık: pH 7,2 - 7,6"])
 q("neden_sonuc","görselli","zor",
@@ -364,15 +368,19 @@ q("neden_sonuc","görselli","zor",
 [None,"pH 8,2, 7'den büyüktür; su asidik değil baziktir. pH'yi yükseltmek sorunu büyütür.",
  "Yapılacak işlem doğru ama gerekçe yanlıştır; pH 8,2 asidik değil bazik bir değerdir.",
  "Nötr değer pH 7'dir; 8,2 hafif bazik bir değerdir ve uygun aralığın dışındadır."],
-"Ölçüm sonucu pH 8,2'dir; bu değer 7'den büyük olduğu için su baziktir ve 7,2-7,6 aralığının üstündedir. Suyu uygun aralığa getirmek için pH değerini düşüren, yani hafif asidik bir düzenleyici eklenmelidir. Üçüncü seçenek doğru işlemi önerir ama suyun asidik olduğunu söyleyerek gerekçeyi ters kurar.","P14")
+"Ölçüm sonucu pH 8,2'dir; bu değer 7'den büyük olduğu için su baziktir ve 7,2-7,6 aralığının üstündedir. Suyu uygun aralığa getirmek için pH değerini düşüren, yani hafif asidik bir düzenleyici eklenmelidir. C seçeneği doğru işlemi önerir ama suyun asidik olduğunu söyleyerek gerekçeyi ters kurar.","P14",kurgu='KG8',islev='Öğrenci ölçüm sonucunu ve uygun aralığı yalnız görselden alır.')
 # 15
-q("olumsuz_kok","uzun şıklı","kolay",
-"Bir ders kitabında pH ile ilgili bilgiler verilmiştir.\n\n**Aşağıdaki ifadelerden hangisi <u>yanlıştır</u>?**",
-["pH değeri 3 olan bir çözeltiye bol su eklenirse çözelti bazik olur.","pH değeri, çözeltinin asitlik ya da bazlık derecesini gösterir.","pH değeri pH kâğıdı ya da pH metre ile ölçülebilir.","Saf suyun pH değeri 7'dir."],
-[None,"pH, asitlik-bazlık derecesinin ölçüsüdür; ifade doğrudur.",
- "pH kâğıdı renk skalasıyla, pH metre doğrudan sayıyla ölçüm yapar; ifade doğrudur.",
- "Saf su nötrdür ve pH değeri 7'dir; ifade doğrudur."],
-"Asidik bir çözeltiye su eklendiğinde çözelti seyrelir ve pH değeri 7'ye yaklaşır; ancak saf su nötr olduğu için çözeltiyi bazik hâle getiremez. Bu nedenle ilk ifade yanlıştır. Diğer ifadeler pH kavramı ve ölçüm araçları için doğru bilgiler verir.")
+CIZ["P72"]=tablo(["Ölçülen madde","pH"],[["Doğal saç teli","4,5 - 5,5"],["Şampuan","6,0"],["Saç boyası","10,5"],["Saç kremi","4,0"]],gen=(4.4,1.9))
+q("olumsuz_kok","uzun şıklı","orta",
+"Kuaför çırağı Mina, ustasının ölçtüğü pH değerlerinden yararlanarak müşterilere bilgi kartı hazırlıyor. Ustası, kartlardan birinin ölçümlerle çeliştiğini söylüyor.\n\n**Mina'nın kartlarındaki bilgilerden hangisi <u>yanlıştır</u>?**",
+["Boyadan sonra sürülen krem, saçın pH değerini daha da büyütür.",
+ "Saçın doğal pH aralığından en uzak ürün saç boyasıdır.",
+ "Şampuan asidiktir ama saç kreminden daha az asidiktir.",
+ "Boya bazik özellik gösterir, saç kremi ise asidiktir."],
+[None,"Boyanın pH değeri 10,5'tir; aralığın üst sınırına 5 birim uzaktır, öteki ürünler çok daha yakındır. Bilgi doğrudur.",
+ "Şampuanın pH değeri 6,0, kremin 4,0'dır; ikisi de 7'den küçüktür ve küçük olan daha asidiktir. Bilgi doğrudur.",
+ "10,5 değeri 7'den büyük, 4,0 değeri 7'den küçüktür. Bilgi doğrudur."],
+"Boyanın pH değeri 10,5'tir ve saçı bazik ortama taşır. Kremin pH değeri 4,0'dır; asidik olduğu için boyadan kalan bazın etkisini azaltır ve saçın pH değerini küçültür. Bu nedenle kremin pH değerini büyüttüğünü söyleyen kart yanlıştır.","P72",kurgu="KG15",islev="Öğrenci saç telinin ve ürünlerin pH değerlerini yalnız görselden alır.")
 # 16
 CIZ["P16"]=cizgiler([0,10,20,30,40,50],[[1.5,2.0,3.0,7.0,11.5,12.0]],[""],"Eklenen baz çözeltisi (mL)","Karışımın pH değeri",ylim=(0,14),gen=(5.2,3),yatay=7,yatay_et="nötr")
 q("veri_yorumlama","grafikli","zor",
@@ -381,15 +389,15 @@ q("veri_yorumlama","grafikli","zor",
 [None,"pH 11,5'tir; 7'den büyük olduğu için karışım asidik değildir.",
  "Nötr değer 30 mL'de (pH 7) görülür; 40 mL'de karışım baziktir.",
  "pH değerinin büyümesi asitliğin arttığını değil, azaldığını ve bazlığın arttığını gösterir."],
-"Grafikte baz eklendikçe pH değeri 1,5'ten yükselmiş, 30 mL'de 7 olmuş ve 40 mL'de 11,5'e çıkmıştır. 30 mL'de asidin etkisi tamamen giderilmiş, karışım nötr olmuştur; bundan sonra eklenen baz karışımı bazik yapmıştır. Üçüncü seçenek asit ile baz karıştırılan her karışımın nötr olduğunu sanan yanılgıya dayanır.","P16")
+"Grafikte baz eklendikçe pH değeri 1,5'ten yükselmiş, 30 mL'de 7 olmuş ve 40 mL'de 11,5'e çıkmıştır. 30 mL'de asidin etkisi tamamen giderilmiş, karışım nötr olmuştur; bundan sonra eklenen baz karışımı bazik yapmıştır. C seçeneği asit ile baz karıştırılan her karışımın nötr olduğunu sanan yanılgıya dayanır.","P16",kurgu='KG3',islev='Öğrenci baz eklendikçe pH değişimini yalnız görselden alır.')
 # 17
-q("siniflandirma","bağlam","kolay",
-"Bir şampuan şişesinin etiketinde \"pH değeri 5,5\" yazdığını gören Nesrin, ürünün hangi grupta olduğunu merak ediyor.\n\n**Nesrin'in şampuanı için aşağıdakilerden hangisi doğrudur?**",
-["Hafif asidiktir.","Kuvvetli asidiktir.","Nötrdür.","Hafif baziktir."],
-[None,"pH 5,5, 7'ye yakın bir değerdir; kuvvetli asitler 0-2 gibi çok küçük pH değerlerine sahiptir.",
- "Nötr değer pH 7'dir.",
- "pH 5,5, 7'den küçüktür; bazik değil asidiktir."],
-"pH değeri 7'den küçük olan maddeler asidiktir; 5,5 değeri 7'nin altında ama ona yakındır. Bu nedenle şampuan hafif asidiktir. İkinci seçenek pH değerinin 7'den küçük olmasını asitliğin derecesiyle karıştırır; değer 7'ye yaklaştıkça asitlik azalır.")
+q("siniflandirma","bağlam","orta",
+"Gözyaşının pH değeri yaklaşık 7,4'tür. Bir göz damlasının gözü yakmaması için pH değerinin gözyaşınınkine olabildiğince yakın olması isteniyor. Eczacı Nesrin Hanım'ın elindeki damlaların pH değerleri şöyledir: K 6,9; L 7,3; M 7,8.\n\n**Nesrin Hanım'ın önermesi gereken damla ve bu damlanın özelliği hangisidir?**",
+["L; hafif bazik","K; hafif asidik","L; hafif asidik","M; hafif bazik"],
+[None,"Gözyaşına değil nötr noktaya (pH 7) en yakın damlayı seçer; K'nin gözyaşına uzaklığı 0,5'tir.",
+ "Damlayı doğru bulur ama 7,3'ü gözyaşının değerinden küçük olduğu için asidik sayar; ölçüt 7'dir.",
+ "Gözyaşı bazik diye en bazik damlayı seçer; M'nin gözyaşına uzaklığı 0,4'tür."],
+"Her damlanın gözyaşına uzaklığı bulunur: K için 7,4 - 6,9 = 0,5; L için 7,4 - 7,3 = 0,1; M için 7,8 - 7,4 = 0,4. En yakın damla L'dir. L'nin pH değeri 7,3'tür; 7'den biraz büyük olduğu için hafif baziktir.",kurgu="KG8")
 # 18
 CIZ["P18"]=phmetreler([dict(ph="2,4",et="1. bardak"),dict(ph="4,1",et="2. bardak"),dict(ph="5,8",et="3. bardak")],gen=(5,3.0))
 q("deney_tasarimi","görselli","zor",
@@ -398,7 +406,7 @@ q("deney_tasarimi","görselli","zor",
 [None,"pH değeri büyüdükçe asitlik azalır; 3. bardak en az asidiktir.",
  "pH değerinin ortada olması karışım oranlarının eşit olduğunu göstermez.",
  "Üçü de asidik olsa da pH değerleri farklı olduğu için asitlik dereceleri karşılaştırılabilir."],
-"Ölçümlerde 1. bardağın pH değeri 2,4, 2. bardağınki 4,1, 3. bardağınki 5,8'dir. Limon suyu oranı arttıkça çözelti daha asidik olur ve pH değeri küçülür; en küçük pH değeri 1. bardaktadır. Dördüncü seçenek pH'nin yalnız asidik-bazik ayrımı yaptığını sanır; oysa pH, aynı gruptaki çözeltilerin asitlik derecesini de karşılaştırmaya yarar.","P18")
+"Ölçümlerde 1. bardağın pH değeri 2,4, 2. bardağınki 4,1, 3. bardağınki 5,8'dir. Limon suyu oranı arttıkça çözelti daha asidik olur ve pH değeri küçülür; en küçük pH değeri 1. bardaktadır. D seçeneği pH'nin yalnız asidik-bazik ayrımı yaptığını sanır; oysa pH, aynı gruptaki çözeltilerin asitlik derecesini de karşılaştırmaya yarar.","P18",kurgu='KG6',islev='Öğrenci bardakların pH değerlerini yalnız görselden alır.')
 # 19
 GEM["P19"]=("""Single panel: a dentist's office. A dentist shows a large model of teeth to a girl sitting in the dental chair. Beside them on a tray: a can of fizzy cola, a glass of water and a toothbrush with toothpaste. A cut-away inset circle next to the model tooth shows a tooth whose outer white enamel has a slightly rough, worn surface. No text, no numbers, no letters.""",["Kola: pH 2,5 · Diş minesi pH 5,5'in altındaki ortamlarda aşınmaya başlar"])
 q("neden_sonuc","görselli","kolay",
@@ -407,7 +415,7 @@ q("neden_sonuc","görselli","kolay",
 [None,"Kolanın pH değeri (2,5), 5,5'ten küçüktür; büyük değildir.",
  "pH 2,5 olan bir içecek asidiktir; bazik değildir.",
  "pH 2,5 nötr bir değer değildir; nötr değer 7'dir."],
-"Çizimin altındaki bilgiye göre diş minesi pH 5,5'in altındaki ortamlarda aşınmaya başlar ve kolanın pH değeri 2,5'tir. pH 2,5, 5,5'ten küçük olduğu için ağızdaki ortam bu sınırın altına iner ve mine aşınır. Üçüncü seçenek kolayı bazik sayar; oysa pH değeri 7'nin çok altında olan kola asidiktir.","P19")
+"Çizimin altındaki bilgiye göre diş minesi pH 5,5'in altındaki ortamlarda aşınmaya başlar ve kolanın pH değeri 2,5'tir. pH 2,5, 5,5'ten küçük olduğu için ağızdaki ortam bu sınırın altına iner ve mine aşınır. C seçeneği kolayı bazik sayar; oysa pH değeri 7'nin çok altında olan kola asidiktir.","P19",kurgu='KG17',islev='Öğrenci kolanın pH değerini ve minenin aşınma sınırını yalnız görselden alır.')
 # 20
 q("dy_dizisi","öncüllü","orta",
 "pH ile ilgili aşağıdaki ifadeler Kerem tarafından doğru (D) ya da yanlış (Y) olarak değerlendiriliyor:\n\n• pH değeri 1 olan çözelti, pH değeri 4 olan çözeltiden daha asidiktir.\n• Bazik bir çözeltiye su eklendikçe pH değeri artar.\n• pH değeri 9 olan bir çözelti mavi turnusol kâğıdını kırmızıya çevirir.\n• Asidik ve bazik çözeltiler karıştırıldığında pH değeri 7'ye yaklaşabilir.\n\n**Kerem'in ifadeleri doğru değerlendirdiği sıralama hangisidir?**",
@@ -417,23 +425,26 @@ q("dy_dizisi","öncüllü","orta",
  "pH 9 olan çözelti baziktir; mavi turnusolü kırmızıya çevirmez. Son ifade de doğrudur."],
 "pH değeri küçüldükçe asitlik arttığı için ilk ifade doğrudur. Bazik çözelti seyreltildiğinde pH değeri 7'ye doğru azalır; ikinci ifade yanlıştır. pH 9 olan çözelti baziktir ve mavi turnusolün rengini değiştirmez (Y). Asit ve baz birbirinin etkisini azalttığı için karışımın pH değeri 7'ye yaklaşabilir (D).")
 # 21
-CIZ["P21"]=ph_cetvel([(1.5,"Mide özsuyu"),(5,"Kahve"),(7.4,"Kan"),(11,"Amonyaklı\ntemizleyici")],renkli=False,bolge=False)
+CIZ["P73"]=ph_cetvel([(3,"Sirke"),(5,"Yumurta akı"),(6.5,"Süt"),(10,"Sabunlu su")],renkli=False,bolge=False)
 q("hata_bulma","görselli","orta",
-"Selda, bazı maddelerin yerlerini gösterdiği pH cetvelini sunumunda kullanacak. Arkadaşı, cetvelde bir maddenin yanlış yere işaretlendiğini söylüyor.\n\n**Selda'nın cetvelindeki hata aşağıdakilerden hangisidir?**",
-["Hatalı madde yoktur; arkadaşı yanılmaktadır.","Kan asidik bölgeye işaretlenmiştir.","Kahve bazik bölgeye işaretlenmiştir.","Amonyaklı temizleyici asidik bölgeye işaretlenmiştir."],
-[None,"Kan 7,4'e, yani 7'nin biraz sağına işaretlenmiştir; bu hafif bazik bölgedir ve doğrudur.",
- "Kahve 5'e işaretlenmiştir; bu asidik bölgedir ve kahvenin hafif asidik olmasıyla uyumludur.",
- "Amonyaklı temizleyici 11'e işaretlenmiştir; bu bazik bölgedir ve doğrudur."],
-"Cetvelde mide özsuyu 1,5'te (kuvvetli asidik), kahve 5'te (hafif asidik), kan 7,4'te (hafif bazik), amonyaklı temizleyici 11'de (bazik) gösterilmiştir. Bu değerlerin hepsi maddelerin gerçek özellikleriyle uyumludur. Kanın asidik sanılması yaygın bir yanılgıdır; oysa kanın pH değeri 7'nin biraz üstündedir.","P21")
+"Selda'nın defterindeki ölçümler şöyledir: sirke 3, süt 6,5, yumurta akı 9, sabunlu su 10. Selda bu maddeleri sunumunda kullanacağı pH cetveline yerleştiriyor, ancak birini yanlış yere koyuyor.\n\n**Selda'nın cetvelinde yapılması gereken düzeltme hangisidir?**",
+["Yumurta akı, nötr noktanın bazik tarafına taşınmalıdır.",
+ "Yumurta akı, asidik tarafta 0'a daha yakın bir yere taşınmalıdır.",
+ "Süt, nötr noktanın bazik tarafına taşınmalıdır.",
+ "Sabunlu su, nötr noktanın asidik tarafına taşınmalıdır."],
+[None,"Yanlış maddeyi bulur ama 9 değerinin asidik olduğunu sanır; 9, 7'den büyüktür.",
+ "6,5'i 7'ye yakın diye bazik sayar; süt defterdeki değere uygun yerdedir.",
+ "Büyük pH değerini asidik sayar; sabunlu su defterdeki gibi 10'dadır."],
+"Defterdeki değerler cetvelle tek tek karşılaştırılır. Sirke 3'te, süt 6,5'te, sabunlu su 10'dadır; bunlar doğrudur. Yumurta akının pH değeri 9 olduğu hâlde 5'e konmuştur. 5 asidik, 9 bazik bölgededir; bu nedenle yumurta akı 7'nin öteki tarafına, 9'a taşınmalıdır.","P73",kurgu="KG4",islev="Öğrenci maddelerin cetvelde konduğu yerleri yalnız görselden alır.")
 # 22
-CIZ["P22"]=cizgiler([0,10,20,30,40],[[12.5,12.0,11.6,11.3,11.0],[12.5,9.0,7.0,4.0,2.5]],["Su eklenen","Sirke eklenen"],"Eklenen sıvı (mL)","pH",ylim=(0,14),gen=(5.2,3.1),yatay=7,yatay_et="nötr")
+CIZ["P22"]=cizgiler([0,10,20,30,40],[[12.5,12.0,11.6,11.3,11.0],[12.5,11.4,7.0,5.2,4.8]],["Su eklenen","Sirke eklenen"],"Eklenen sıvı (mL)","pH",ylim=(0,14),gen=(5.2,3.1),yatay=7,yatay_et="nötr")
 q("karsilastirma","grafikli","zor",
 "Kimya öğretmeni Nur Hanım, pH değeri 12,5 olan iki özdeş baz çözeltisinin birine su, diğerine sirke ekleyerek pH değişimini grafikte karşılaştırıyor (temsilî veriler).\n\n**Nur Hanım'ın grafiğine göre aşağıdakilerden hangisi doğrudur?**",
 ["Su eklenen çözelti bazik kalmış, sirke eklenen çözelti 20 mL'den sonra asidik olmuştur.","İki çözelti de 40 mL eklemenin sonunda asidik olmuştur.","Su eklenen çözeltinin pH değeri sirke eklenenden daha hızlı azalmıştır.","Sirke eklenen çözelti hiçbir anda nötr olmamıştır."],
 [None,"Su eklenen çözeltinin pH değeri 40 mL'de 11'dir; bazik kalmıştır.",
- "Su eklenen çözeltinin pH değeri 1,5 azalırken sirke eklenenin değeri 10 azalmıştır.",
+ "Su eklenen çözeltinin pH değeri 1,5 azalırken sirke eklenenin değeri 7,7 azalmıştır.",
  "Sirke eklenen çözeltinin pH değeri 20 mL'de 7'dir; bu anda nötrdür."],
-"Grafikte su eklenen çözeltinin pH değeri 12,5'ten yalnız 11'e inmiştir; çözelti seyrelmiş ama bazik kalmıştır. Sirke eklenen çözeltinin pH değeri 20 mL'de 7 olmuş, sonra 7'nin altına inerek asidik bölgeye geçmiştir. Su yalnız seyreltirken asidik sirke bazın etkisini gidermiş ve fazlası ortamı asidik yapmıştır.","P22")
+"Grafikte su eklenen çözeltinin pH değeri 12,5'ten yalnız 11'e inmiştir; çözelti seyrelmiş ama bazik kalmıştır. Sirke eklenen çözeltinin pH değeri 20 mL'de 7 olmuş, sonra 7'nin altına inerek asidik bölgeye geçmiştir. Su yalnız seyreltirken asidik sirke bazın etkisini gidermiş ve fazlası ortamı asidik yapmıştır.","P22",kurgu='KG1',islev='Öğrenci iki çözeltinin pH değişimini yalnız görselden alır.')
 # 23
 GEM["P23"]=("""Single panel: a school laboratory bench. Three identical beakers in a row containing colourless liquids, each with a strip of universal indicator paper lying in front of it after being dipped: the strip in front of the first beaker is red, in front of the second is green, in front of the third is dark blue-purple. A student wearing safety goggles and gloves holds a dropper; a pH colour chart card (row of coloured squares from red to purple, with blank white bands for numbers) lies on the bench. No text, no numbers, no letters.""",["1","2","3"])
 q("deney_yorumlama","görselli","kolay",
@@ -442,15 +453,18 @@ q("deney_yorumlama","görselli","kolay",
 [None,"pH kâğıdı asidik ortamda kırmızı, bazik ortamda mavi-mor olur; eşleştirme ters yapılmıştır.",
  "Kırmızı renk nötr değil asidik ortamı, yeşil renk nötr ortamı gösterir.",
  "Yeşil renk pH 7 civarını, yani nötr ortamı gösterir; bazik değildir."],
-"pH kâğıdının renk skalasında kırmızı küçük pH değerlerine (asidik), yeşil pH 7 civarına (nötr), mavi-mor büyük pH değerlerine (bazik) karşılık gelir. Çizimde 1. beherin önündeki kâğıt kırmızı, 2.'ninki yeşil, 3.'nünkü mavi-mordur. Kırmızıyı \"tehlike\" ve dolayısıyla baz sanan öğrenci ikinci seçeneğe yönelebilir.","P23")
+"pH kâğıdının renk skalasında kırmızı küçük pH değerlerine (asidik), yeşil pH 7 civarına (nötr), mavi-mor büyük pH değerlerine (bazik) karşılık gelir. Çizimde 1. beherin önündeki kâğıt kırmızı, 2.'ninki yeşil, 3.'nünkü mavi-mordur. Kırmızıyı \"tehlike\" ve dolayısıyla baz sanan öğrenci B seçeneğine yönelebilir.","P23")
 # 24
-q("karar_tasarim","uzun şıklı","kolay",
-"Laboratuvar dersinde Sevgi, pH değeri 4 olan bir çözeltinin pH değerini 6'ya çıkarmak istiyor. Elinde saf su, sirke ve limon suyu var.\n\n**Sevgi'nin seçmesi gereken yol ve gerekçesi hangi seçenekte doğru verilmiştir?**",
-["Çözeltiye saf su eklemeli; çözelti seyreldikçe asitliği azalır ve pH değeri büyür.","Çözeltiye sirke eklemeli; sirke pH değerini büyütür.","Çözeltiye limon suyu eklemeli; limon suyu asitliği azaltır.","Hiçbir şey eklememeli; asidik bir çözeltinin pH değeri değiştirilemez."],
-[None,"Sirke asidiktir; eklenirse asitlik artar ve pH değeri küçülür.",
- "Limon suyu da asidiktir; asitliği artırır.",
- "Seyreltme ya da baz ekleme ile asidik bir çözeltinin pH değeri değiştirilebilir."],
-"pH değerini 4'ten 6'ya çıkarmak asitliği azaltmak demektir. Elindeki maddelerden yalnız saf su asidik değildir; asidik çözeltiye su eklendikçe çözelti seyrelir, asitliği azalır ve pH değeri 7'ye doğru büyür. Sirke ve limon suyu asidik olduğundan pH değerini daha da küçültür.")
+q("karar_tasarim","uzun şıklı","orta",
+"Bir zeytin işleme tesisinde biriken atık suyun pH değeri 3,2'dir. Belediye, yalnız pH değeri 6 ile 9 arasında olan suların kanalizasyona verilmesine izin veriyor. Tesis sorumlusu Sevgi Hanım suyu boşaltmadan önce ne yapacağına karar verecek.\n\n**Sevgi Hanım'ın izlemesi gereken yol hangisidir?**",
+["Suya azar azar kireçli su katmak; pH değeri 7 dolayına gelince boşaltmak",
+ "Suya azar azar sirke katmak; pH değeri 2 dolayına gelince boşaltmak",
+ "Suya bol miktarda kireçli su katmak; pH değeri 12 dolayına gelince boşaltmak",
+ "Suya hiçbir şey katmamak; pH değeri 9'dan küçük olduğu için hemen boşaltmak"],
+[None,"Asidik suya asidik madde katarak pH değerini daha da küçültür; aralıktan uzaklaşır.",
+ "Baz kullanır ama fazlasını katar; pH 12 aralığın üst sınırını aşar.",
+ "Yalnız üst sınıra bakar; 3,2 değeri alt sınır olan 6'dan küçüktür."],
+"Suyun pH değeri 3,2'dir; asidiktir ve aralığın altındadır. pH değerini büyütmek için bazik bir madde gerekir; kireçli su baziktir. Baz fazla katılırsa pH değeri 9'u aşar, bu yüzden azar azar eklenip ölçülmeli ve su, 6-9 aralığına giren 7 dolayında boşaltılmalıdır.",kurgu="KG8")
 # 25
 CIZ["P25"]=tablo(["Ürün","pH","Kullanım yeri"],[["Mide ilacı","9,5","sindirim"],["El sabunu","10","temizlik"],["Cilt temizleme jeli","5,5","yüz bakımı"],["Çamaşır suyu","12,5","beyazlatma"]],gen=(4.8,2.0))
 q("siniflandirma","tablolu","orta",
@@ -468,15 +482,15 @@ q("neden_sonuc","görselli","zor",
 [None,"pH değerinin düşmesi asitliğin arttığını gösterir; süt bazik olmamıştır.",
  "pH değeri düştükçe asitlik artar, azalmaz.",
  "Sütün kesilmesi buharlaşmadan değil, bakterilerin ürettiği asitten kaynaklanır."],
-"Çizimin altındaki ölçümlere göre sütün pH değeri 6,7'den 4,6'ya düşmüştür; süt daha asidik olmuştur. Sıcak ortamda çoğalan bakteriler süt şekerinden laktik asit üretir; artan asitlik sütün kesilmesine yol açar. Üçüncü seçenek pH ile asitlik arasındaki ters ilişkiyi karıştırır.","P26")
+"Çizimin altındaki ölçümlere göre sütün pH değeri 6,7'den 4,6'ya düşmüştür; süt daha asidik olmuştur. Sıcak ortamda çoğalan bakteriler süt şekerinden laktik asit üretir; artan asitlik sütün kesilmesine yol açar. C seçeneği pH ile asitlik arasındaki ters ilişkiyi karıştırır.","P26",kurgu='KG17',islev='Öğrenci sütün iki ölçümdeki pH değerini yalnız görselden alır.')
 # 27
 q("hipotez_sinama","bağlam","orta",
 "Ebru, \"Rengi koyu olan sıvılar daha asidiktir.\" hipotezini kuruyor. Kahve (koyu kahverengi, pH 5), kola (koyu kahverengi, pH 2,5), limon suyu (açık sarı, pH 2,2) ve sirke (renksiz, pH 3) ölçümlerini inceliyor.\n\n**Ebru'nun verileri hipotez hakkında ne gösterir?**",
-["Hipotezi çürütür; açık renkli limon suyu ve renksiz sirke, koyu renkli kahveden daha asidiktir.","Hipotezi destekler; koyu renkli kola en asidik sıvıdır.","Hipotezi destekler; koyu renkli kahve en asidik sıvıdır.","Hipotez hakkında bilgi vermez; çünkü bütün sıvılar asidiktir."],
+["Hipotezi çürütür; renksiz sirke, koyu renkli kahveden daha asidiktir.","Hipotezi destekler; koyu renkli kola en asidik sıvıdır.","Hipotezi destekler; koyu renkli kahve en asidik sıvıdır.","Hipotez hakkında bilgi vermez; çünkü bütün sıvılar asidiktir."],
 [None,"En küçük pH değeri limon suyundadır (2,2); kola en asidik değildir.",
  "Kahvenin pH değeri (5) en büyüktür; en az asidik sıvıdır.",
  "Sıvıların hepsi asidik olsa da asitlik dereceleri farklıdır; bu farklar rengin etkisini sınamaya yeter."],
-"Hipoteze göre koyu renkli kahve ve kolanın en asidik sıvılar olması gerekirdi. Oysa en küçük pH değeri açık sarı limon suyuna (2,2), ardından kolaya (2,5) ve renksiz sirkeye (3) aittir; koyu renkli kahve ise pH 5 ile en az asidik sıvıdır. Bu veriler sıvının rengi ile asitliği arasında hipotezdeki gibi bir ilişki olmadığını gösterir.")
+"Hipoteze göre koyu renkli kahve ve kolanın en asidik sıvılar olması gerekirdi. Oysa en küçük pH değeri açık sarı limon suyuna (2,2), ardından kolaya (2,5) ve renksiz sirkeye (3) aittir; koyu renkli kahve ise pH 5 ile en az asidik sıvıdır. Bu veriler sıvının rengi ile asitliği arasında hipotezdeki gibi bir ilişki olmadığını gösterir.",kurgu='KG10')
 # 28
 CIZ["P28"]=ph_cetvel([(2.5,"X"),(9,"Y")],ok_alt=[(4,"?"),(11.5,"?")],bolge=True)
 q("varsayim","görselli","zor",
@@ -534,7 +548,7 @@ q("gunluk_yasam","görselli","orta",
 [None,"pH 4,5 değeri 7'den küçüktür; su bazik değil asidiktir.",
  "Nötr değer pH 7'dir; ölçülen değer 4,5'tir.",
  "pH 4,5 bazik değildir ve 6,5-8 aralığının dışındadır."],
-"Ölçülen pH değeri 4,5'tir; balıklar için uygun aralık 6,5-8'dir. Bu değer aralığın çok altında kaldığı için göl suyu balıklar için fazla asidiktir ve ölümlerin olası bir nedenidir. pH 4,5 değeri asidik bölgededir; ikinci seçenek değeri doğru okusa da asidik-bazik bölgeleri karıştırır.","P34")
+"Ölçülen pH değeri 4,5'tir; balıklar için uygun aralık 6,5-8'dir. Bu değer aralığın çok altında kaldığı için göl suyu balıklar için fazla asidiktir ve ölümlerin olası bir nedenidir. pH 4,5 değeri asidik bölgededir; B seçeneği değeri doğru okusa da asidik-bazik bölgeleri karıştırır.","P34",kurgu='KG15',islev='Öğrenci gölün pH değerini ve uygun aralığı yalnız görselden alır.')
 # 35
 q("hata_bulma","bağlam","kolay",
 "Bir öğrenci deney raporuna şu sonucu yazıyor: \"Sirkenin pH değeri 3, limon suyunun pH değeri 2 çıktı. Sirkenin pH değeri daha büyük olduğu için sirke limon suyundan daha asidiktir.\"\n\n**Öğrencinin çıkarımındaki hata aşağıdakilerden hangisidir?**",
@@ -544,22 +558,28 @@ q("hata_bulma","bağlam","kolay",
  "Sirke ve limon suyu asidiktir; ölçümler bu bilgiyle uyumludur."],
 "Ölçümler doğrudur: sirkenin pH değeri 3, limon suyununki 2'dir ve ikisi de asidiktir. Hata çıkarımdadır; pH değeri küçüldükçe asitlik artar. Limon suyunun pH değeri daha küçük olduğu için limon suyu sirkeden daha asidiktir.")
 # 36
-CIZ["P36"]=phmetreler([dict(ph="1,8",et="Mide özsuyu\n(aç karnına)"),dict(ph="4,5",et="Mide özsuyu\n(ilaçtan sonra)")],gen=(4,3.2),ara=2.2)
+CIZ["P74"]=phmetreler([dict(ph="3,0",et="Başlangıçtaki\nçözelti"),dict(ph="3,3",et="Q eklenince"),dict(ph="9,0",et="R eklenince")],gen=(5.4,3.2),ara=2.1)
 q("deney_yorumlama","görselli","zor",
-"Bir hastanede, mide yanması şikâyeti olan bir hastanın mide özsuyundan alınan örneklerin pH değeri ilaçtan önce ve sonra ölçülüyor.\n\n**Ölçümlere göre hastaya verilen ilaç için aşağıdakilerden hangisi söylenebilir?**",
-["İlaç bazik özelliktedir; mide özsuyunun asitliğini azaltmıştır.","İlaç asidik özelliktedir; mide özsuyunun asitliğini artırmıştır.","İlaç bazik özelliktedir; mide özsuyunu bazik hâle getirmiştir.","İlaç nötr özelliktedir; mide özsuyunun pH değerini değiştirmemiştir."],
-[None,"pH değeri 1,8'den 4,5'e çıkmıştır; asitlik artmamış, azalmıştır.",
- "İlaçtan sonra pH 4,5'tir; 7'den küçük olduğu için mide özsuyu hâlâ asidiktir.",
- "pH değeri değişmiştir; ilacın bir etkisi olmuştur."],
-"İlaçtan önce mide özsuyunun pH değeri 1,8, ilaçtan sonra 4,5'tir. pH değerinin büyümesi asitliğin azaldığını gösterir; bu etkiyi bazik bir ilaç yapar. Ancak 4,5 değeri hâlâ 7'den küçüktür; mide özsuyu bazik olmamış, yalnız daha az asidik hâle gelmiştir.","P36")
+"Laborant Nevin Hanım, etiketleri düşmüş Q ve R şişelerinde ne olduğunu bilmiyor. pH değeri 3,0 olan çözeltiyi iki behere eşit miktarda bölüyor; birine Q, ötekine R sıvısından ekleyip ölçüm yapıyor.\n\n**Nevin Hanım'ın ölçümlerinden Q ve R için kesin olarak çıkarılabilecek sonuç hangisidir?**",
+["R baziktir; Q ise saf su da olabilir, bazik bir sıvı da.",
+ "Q ve R'nin ikisi de baziktir; ikisi de pH değerini büyütmüştür.",
+ "Q ve R'nin ikisi de saf sudur; ikisi de çözeltiyi seyreltmiştir.",
+ "Q baziktir; R ise saf su da olabilir, bazik bir sıvı da."],
+[None,"pH değerini büyüten her sıvıyı bazik sayar; saf su da asidik çözeltiyi seyrelterek pH değerini büyütür.",
+ "Suyun pH değerini 7'nin üstüne çıkarabileceğini sanır; R'li beher 9,0'a ulaşmıştır.",
+ "İki sıvının sonucunu karıştırır; 7'yi aşan beher Q'nun değil R'nin eklendiğidir."],
+"Asidik çözeltiye saf su eklenirse pH değeri 7'ye doğru büyür ama 7'yi aşamaz. R eklenince değer 9,0 olmuş, yani 7 aşılmıştır; bunu yalnız bazik bir sıvı yapabilir. Q eklenince değer 3,3'tür; bu artış saf suyla seyreltmeden de az miktarda bazdan da kaynaklanabilir, bu ölçüm ikisini ayırt etmez.","P74",kurgu="KG6",islev="Öğrenci eklemeden önceki ve sonraki pH değerlerini yalnız görselden alır.")
 # 37
 q("model_benzetme","uzun şıklı","zor",
-"Fen dersinde Tarkan, pH cetvelini bir tahterevalliye benzetiyor: \"Ortadaki destek pH 7'dir. Sol tarafa ağırlık eklemek asitliği, sağ tarafa ağırlık eklemek bazlığı artırır.\"\n\n**Bu benzetmeye göre, asidik bir çözeltiye su eklenmesi tahterevallide neye karşılık gelir?**",
-["Sol taraftaki ağırlığın bir kısmının ortaya doğru kaydırılmasına; çözelti nötre yaklaşır ama sağa geçmez.","Sol tarafa yeni ağırlık eklenmesine; çözelti daha asidik olur.","Sağ tarafa ağırlık eklenmesine; çözelti bazik olur.","Tahterevallinin yerinden kaldırılmasına; pH değeri yok olur."],
-[None,"Su asit eklemez; asitliği artırmaz, azaltır.",
- "Su bazik değildir; asidik çözeltiyi bazik bölgeye geçiremez.",
- "Su eklemek pH değerini ortadan kaldırmaz; değeri 7'ye yaklaştırır."],
-"Benzetmede sol taraf asitliği, orta destek nötr noktayı (pH 7) gösterir. Asidik bir çözeltiye su eklendiğinde asitlik azalır ve pH 7'ye yaklaşır; bu, sol taraftaki ağırlığın ortaya doğru kaymasına benzer. Su nötr olduğu için çözelti hiçbir zaman sağ tarafa, yani bazik bölgeye geçmez.")
+"Tarkan, pH değerlerini bir koşu yarışının sonuç listesine benzetiyor: \"Listede sıra numarası küçüldükçe koşucu öne geçer. pH değeri küçüldükçe de çözelti asitlikte öne geçer.\" Öğretmeni, benzetmenin yararlı olduğunu ama pH'nin bir özelliğini göstermediğini söylüyor.\n\n**Tarkan'ın benzetmesinin gösteremediği özellik hangisidir?**",
+["7'den sonra çözeltilerin bazik özellik göstermeye başlaması",
+ "pH değeri 2 olan çözeltinin 5 olandan daha asidik olması",
+ "pH değeri büyüdükçe çözeltinin asitliğinin azalması",
+ "Çözeltilerin asitlik derecesine göre sıralanabilmesi"],
+[None,"Benzetme bunu gösterir: 2. sıradaki koşucu, 5. sıradakinin önündedir.",
+ "Benzetme bunu gösterir: sıra numarası büyüdükçe koşucu geriye düşer.",
+ "Benzetme bunu gösterir: sonuç listesi zaten bir sıralamadır."],
+"Yarış listesi, sayı küçüldükçe bir özelliğin öne çıktığını gösterir; bu yönüyle pH değeri ile asitlik arasındaki ters ilişkiye uyar. Listede koşucuların türünün değiştiği bir orta nokta yoktur. pH'de ise 7 nötr noktadır ve 7'den büyük değerlerde çözelti artık baziktir; benzetme bunu göstermez.",kurgu="KG12")
 # 38
 CIZ["P38"]=renk_tablo(["Sıvı","pH kâğıdı rengi","Lahana suyu rengi"],[["1","renk:kırmızı","renk:pembe-kırmızı"],["2","renk:yeşil","renk:mor"],["3","renk:lacivert","renk:yeşil"],["4","renk:turuncu","renk:pembe"]],ilk_gen=1.0,gen_h=2.1)
 q("siniflandirma","tablolu","zor",
@@ -577,41 +597,41 @@ q("gunluk_yasam","görselli","zor",
 [None,"Akü sıvısı sülfürik asit içerir; pH değeri 7'den küçüktür.",
  "Sıvı olmak pH değerinin 7 olacağını göstermez; asidik ve bazik sıvılar da vardır.",
  "Saf suyun pH değeri 0 değil 7'dir; akü sıvısı da bazik değil asidiktir."],
-"Akü sıvısı sülfürik asit içerdiği için kuvvetli asidiktir; pH değeri 7'den çok küçüktür. Araba şampuanı sabun gibi bazik özellik gösterir; pH değeri 7'den büyüktür. Saf su nötrdür ve pH değeri 7'dir; ikinci seçenek asit ve bazı yer değiştirerek verir.","P39")
+"Akü sıvısı sülfürik asit içerdiği için kuvvetli asidiktir; pH değeri 7'den çok küçüktür. Araba şampuanı sabun gibi bazik özellik gösterir; pH değeri 7'den büyüktür. Saf su nötrdür ve pH değeri 7'dir; B seçeneği asit ve bazı yer değiştirerek verir.","P39",kurgu='KG5',islev='Öğrenci numaralandırılmış sıvıların hangileri olduğunu yalnız görselden alır.')
 # 40
 q("olumsuz_kok","bağlam","orta",
-"pH değeri 10 olan bir çözelti hazırlanmıştır.\n\n**Bu çözelti için aşağıdakilerden hangisi <u>söylenemez</u>?**",
+"Cam temizleyicisi üreten bir atölyede çalışan Pelin, hazırladığı karışımın pH değerini 10 ölçüyor ve bu karışımla yapacağı denemeleri önceden tahmin ediyor.\n\n**Pelin'in karışımı için aşağıdaki tahminlerden hangisi <u>yanlıştır</u>?**",
 ["Mavi turnusol kâğıdını kırmızıya çevirir.","Kırmızı lahana suyunu yeşile çevirir.","Kırmızı turnusol kâğıdını maviye çevirir.","Üzerine saf su eklenirse pH değeri küçülür."],
 [None,"pH 10 olan çözelti baziktir; lahana suyu bazik ortamda yeşil olur.",
- "Bazik çözeltiler kırmızı turnusolü maviye çevirir; söylenebilir.",
- "Bazik çözelti seyreldikçe pH değeri 7'ye doğru küçülür; söylenebilir."],
-"pH değeri 10 olan çözelti baziktir. Bazik çözelti kırmızı turnusolü maviye çevirir ve lahana suyunu yeşile döndürür; su eklenirse seyrelir ve pH değeri 7'ye doğru küçülür. Mavi turnusolü kırmızıya çevirmek ise asidik çözeltilerin özelliğidir; bu nedenle bu çözelti için söylenemez.")
+ "Bazik çözeltiler kırmızı turnusolü maviye çevirir; tahmin doğrudur.",
+ "Bazik çözelti seyreldikçe pH değeri 7'ye doğru küçülür; tahmin doğrudur."],
+"pH değeri 10 olan çözelti baziktir. Bazik çözelti kırmızı turnusolü maviye çevirir ve lahana suyunu yeşile döndürür; su eklenirse seyrelir ve pH değeri 7'ye doğru küçülür. Mavi turnusolü kırmızıya çevirmek ise asidik çözeltilerin özelliğidir; bu nedenle bu tahmin yanlıştır.",kurgu='KG5')
 # 41
-CIZ["P41"]=cizgiler([0,1,2,3,4,5,6],[[6.8,6.5,6.0,5.5,5.0,4.6,4.4]],[""],"Süre (saat)","Yoğurdun pH değeri",ylim=(4,7.2),gen=(5,2.9),xt=[0,1,2,3,4,5,6])
-q("veri_yorumlama","grafikli","kolay",
-"Bir mandırada yoğurt mayalanırken karışımın pH değeri saat başı ölçülüyor ve sonuçlar grafiğe aktarılıyor (temsilî veriler).\n\n**Mandıradaki ölçümlere göre mayalanma süresince karışım için ne söylenebilir?**",
-["Zamanla daha asidik hâle gelmiştir.","Zamanla daha bazik hâle gelmiştir.","Başlangıçta bazik, sonunda asidiktir.","pH değeri hiç değişmemiştir."],
-[None,"pH değeri azalmıştır; bazlık artmamış, asitlik artmıştır.",
- "Başlangıçtaki pH değeri 6,8'dir; 7'den küçük olduğu için başlangıçta da hafif asidiktir.",
- "Grafikte pH değeri 6,8'den 4,4'e düşmüştür."],
-"Grafikte pH değeri 6,8'den 4,4'e düşmüştür; pH küçüldükçe asitlik arttığı için karışım zamanla daha asidik hâle gelmiştir. Bunun nedeni mayadaki bakterilerin laktik asit üretmesidir. Üçüncü seçenek başlangıç değerini nötr ya da bazik sanar; oysa 6,8 değeri 7'nin altındadır.","P41")
+CIZ["P75"]=cizgiler([0,1,2,3,4,5,6],[[6.6,5.3,5.0,6.1,7.4,8.1,8.0]],[""],"Süre (hafta)","Karışımın pH değeri",ylim=(4,9),gen=(5,2.9),xt=[0,1,2,3,4,5,6])
+q("veri_yorumlama","grafikli","orta",
+"Okul bahçesindeki kompost kutusuna sebze artıkları ve kuru yaprak atan öğrenciler, karışımın pH değerini her hafta ölçüyor (temsilî veriler). Öğretmenleri, kompostun asidik evreden bazik evreye geçtiği zamanı bulmalarını istiyor.\n\n**Öğrencilerin aradığı geçiş hangi haftalar arasında gerçekleşmiştir?**",
+["3. ile 4. hafta","0. ile 1. hafta","2. ile 3. hafta","4. ile 5. hafta"],
+[None,"pH değerinin en hızlı değiştiği aralığı seçer; değer 6,6'dan 5,3'e inmiş, karışım asidik kalmıştır.",
+ "Değerin küçülmeyi bırakıp büyümeye başladığı yeri seçer; 5,0 ve 6,1'in ikisi de 7'den küçüktür.",
+ "En büyük değere ulaşılan aralığı seçer; karışım 4. haftada zaten baziktir (7,4)."],
+"Asidik ile bazik ortamı ayıran değer 7'dir. Grafikte pH değeri 3. haftada 6,1 (asidik), 4. haftada 7,4'tür (bazik); 7 bu iki ölçüm arasında aşılmıştır. 2. haftadan sonra pH değeri büyümeye başlasa da karışım 7'yi aşana kadar asidik kalır.","P75",kurgu="KG3",islev="Öğrenci haftalara göre pH değişimini yalnız görselden alır.")
 # 42
 GEM["P42"]=("""Two panels side by side showing two school students doing the same experiment at a lab bench. Panel 1 (left): student A dips a strip of universal indicator paper into a beaker and compares its colour to a colour chart card. Panel 2 (right): student B dips the metal probe of a digital pH meter (display blank, no digits) into an identical beaker. Both wear goggles. No text, no numbers, no letters.""",["1. öğrenci: pH kâğıdı → yaklaşık 4","2. öğrenci: pH metre → 4,3"])
 q("karsilastirma","görselli","kolay",
-"Aynı limonata örneğinin pH değerini iki öğrenci farklı araçlarla ölçüyor.\n\n**Öğrencilerin kullandıkları araçlar için aşağıdakilerden hangisi doğrudur?**",
+"Aynı limonata örneğinin pH değerini iki öğrenci farklı araçlarla ölçüyor. Çıkan değerler aynı olmayınca öğretmenlerine danışıyorlar.\n\n**Öğrencilerin kullandıkları araçlar için aşağıdakilerden hangisi doğrudur?**",
 ["İkisi de limonatanın asidik olduğunu gösterir; pH metre daha ayrıntılı bir değer verir.","pH kâğıdı limonatanın bazik, pH metre asidik olduğunu gösterir.","İki araç farklı sonuç verdiği için ölçümlerden biri kesinlikle yanlıştır.","pH metre yalnız bazik, pH kâğıdı yalnız asidik çözeltileri ölçer."],
 [None,"pH kâğıdı yaklaşık 4 değerini göstermiştir; bu da asidik bir değerdir.",
  "4 ile 4,3 birbirine çok yakındır; fark ölçüm araçlarının duyarlılığından kaynaklanır.",
  "İki araç da 0-14 aralığındaki bütün değerleri ölçebilir."],
-"Çizimin altındaki sonuçlara göre pH kâğıdı yaklaşık 4, pH metre 4,3 değerini vermiştir; iki değer de 7'den küçüktür ve limonatanın asidik olduğunu gösterir. pH kâğıdı rengi skalayla karşılaştırarak yaklaşık bir değer verirken pH metre ondalıklı, daha ayrıntılı bir değer verir. Bu küçük fark ölçümlerden birinin yanlış olduğunu değil, araçların duyarlılığının farklı olduğunu gösterir.","P42")
+"Çizimin altındaki sonuçlara göre pH kâğıdı yaklaşık 4, pH metre 4,3 değerini vermiştir; iki değer de 7'den küçüktür ve limonatanın asidik olduğunu gösterir. pH kâğıdı rengi skalayla karşılaştırarak yaklaşık bir değer verirken pH metre ondalıklı, daha ayrıntılı bir değer verir. Bu küçük fark ölçümlerden birinin yanlış olduğunu değil, araçların duyarlılığının farklı olduğunu gösterir.","P42",kurgu='KG1',islev='Öğrenci iki aracın verdiği değerleri yalnız görselden alır.')
 # 43
 q("surec_siralama","öncüllü","zor",
 "Staj yapan bir teknisyen adayı, sabunlu suyun pH değerini pH metreyle ölçmek için şu işlemleri sırasıyla yazıyor:\n\n1. pH metrenin ucunu saf suyla yıkayıp kurulamak\n2. Ucu sabunlu suya daldırıp gösterge sabitlenince değeri okumak\n3. Değeri tabloya kaydetmek\n4. Ucu yeniden saf suyla yıkamak\n\n**Adayın 1. ve 4. adımları yapmasının amacı aşağıdakilerden hangisidir?**",
-["Önceki ve sonraki ölçümlerin birbirine karışmasını önlemek","pH metrenin pH değerini 7'ye ayarlamak","Sabunlu suyun pH değerini düşürmek","Sabunlu suyu daha bazik hâle getirmek"],
+["Farklı ölçümlerin birbirini etkilemesini önlemek","pH metrenin pH değerini 7'ye ayarlamak","Sabunlu suyun pH değerini düşürmek","Sabunlu suyu daha bazik hâle getirmek"],
 [None,"Yıkama ayarlama (kalibrasyon) işlemi değildir; ucu temizler.",
  "Yıkama sabunlu suya değil pH metrenin ucuna yapılır; sabunlu su seyreltilmez.",
  "Saf su bazlığı artırmaz; ayrıca yıkama sabunlu suyu değiştirmek için yapılmaz."],
-"pH metrenin ucunda önceki ölçümden kalan bir sıvı varsa yeni ölçümü etkiler. 1. adımda uç ölçümden önce, 4. adımda ölçümden sonra saf suyla yıkanarak hem bu ölçümün hem de bir sonrakinin başka sıvı kalıntılarından etkilenmesi önlenir. Yıkama, sabunlu suyun kendisini değiştirmek için yapılmaz.")
+"pH metrenin ucunda önceki ölçümden kalan bir sıvı varsa yeni ölçümü etkiler. 1. adımda uç ölçümden önce, 4. adımda ölçümden sonra saf suyla yıkanarak hem bu ölçümün hem de bir sonrakinin başka sıvı kalıntılarından etkilenmesi önlenir. Yıkama, sabunlu suyun kendisini değiştirmek için yapılmaz.",kurgu='KG17')
 # 44
 CIZ["P44"]=ph_cetvel([(1,"K"),(4,"L"),(7,"M"),(13,"N")],bolge=False,gen=(6,1.7))
 q("varsayim","görselli","zor",
@@ -645,34 +665,39 @@ q("deney_tasarimi","uzun şıklı","orta",
 [None,"Turnusol iki sıvının da asidik olduğunu gösterir ama hangisinin daha asidik olduğunu göstermez.",
  "Tadım güvenli ve bilimsel bir ölçüm yöntemi değildir.",
  "Karşılaştırma için iki sıvının da ölçülmesi gerekir."],
-"Hipotez iki sıvının asitlik derecelerini karşılaştırır; bunun için sayısal bir ölçüm gerekir. Aynı pH metreyle eşit hacimdeki iki meyve suyunun pH değeri ölçülür; pH değeri küçük olan daha asidiktir. Turnusol kâğıdı yalnız asidik-bazik ayrımı yaptığı için ikinci seçenek bu karşılaştırmaya yetmez.")
+"Hipotez iki sıvının asitlik derecelerini karşılaştırır; bunun için sayısal bir ölçüm gerekir. Aynı pH metreyle eşit hacimdeki iki meyve suyunun pH değeri ölçülür; pH değeri küçük olan daha asidiktir. Turnusol kâğıdı yalnız asidik-bazik ayrımı yaptığı için B seçeneği bu karşılaştırmaya yetmez.",kurgu='KG11')
 # 48
 CIZ["P48"]=agac(["pH değeri 7'den büyük olan çözeltiler baziktir.","pH değeri küçüldükçe asitlik azalır.","Asidik bir çözeltiye su eklenirse pH değeri 7'yi aşabilir."])
-q("tanilayici_agac","görselli","orta",
-"Sınıf etkinliğinde Tülin, pH ile ilgili tanılayıcı dallanmış ağaçta ifadeleri I'den başlayarak doğru (D) ya da yanlış (Y) diye değerlendiriyor ve doğru çıkışa ulaşıyor.\n\n**Tülin hangi çıkışa ulaşmıştır?**",
-["2","3","4","8"],
-["2. çıkış D-D-Y yoludur; II'nin yanlış olduğu gözden kaçırılmıştır.",
- "3. çıkış D-Y-D yoludur; III'ün yanlış olduğu gözden kaçırılmıştır.",None,
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="orta",g="P48",kurgu="KG8",
+ k="Yüzme havuzunun bakım görevlisi Tülin, pH eğitiminin sonunda verilen ağaçta I. ifadeden başlıyor; doğru bulduğu ifadede D, yanlış bulduğunda Y dalından ilerliyor. Eğitmen, Tülin'in üç kararını da onaylıyor.\n\n**Tülin ağaçta hangi çıkışa ulaşmıştır?**",
+ s=["2",
+ "3",
+ "4",
+ "8"],
+ cel=["2. çıkış D-D-Y yoludur; II'nin yanlış olduğu gözden kaçırılmıştır.",
+ "3. çıkış D-Y-D yoludur; III'ün yanlış olduğu gözden kaçırılmıştır.",
+ None,
  "8. çıkış Y-Y-Y yoludur; I doğru bir ifadedir."],
-"I doğrudur: pH değeri 7'den büyük çözeltiler baziktir. II yanlıştır: pH değeri küçüldükçe asitlik artar. III yanlıştır: asidik bir çözelti seyreltildikçe pH 7'ye yaklaşır ama onu aşamaz. D-Y-Y yolu 4. çıkışa götürür.","P48",sira=True,dogru="4")
+ coz="I doğrudur: pH değeri 7'den büyük çözeltiler baziktir. II yanlıştır: pH değeri küçüldükçe asitlik artar. III yanlıştır: asidik bir çözelti seyreltildikçe pH 7'ye yaklaşır ama onu aşamaz. D-Y-Y yolu 4. çıkışa götürür.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="4"))
 # 49
 GEM["P49"]=("""Single panel: a hospital laboratory. A lab technician in a white coat holds a small test tube with a red blood sample next to a compact blood gas analyser machine whose screen is blank (no digits). In the background shelves with plain sample racks. No text, no numbers, no letters.""",["Sağlıklı insanda kan pH'si: 7,35 - 7,45","Hastanın kan pH'si: 7,25"])
 q("hata_bulma","görselli","orta",
 "Laborant Saliha Hanım, bir hastanın kan pH değerini ölçüyor. Stajyer öğrenci sonucu görünce \"Kanın pH değeri 7'den büyük, demek ki hasta normal.\" diyor.\n\n**Stajyerin yorumundaki hata aşağıdakilerden hangisidir?**",
-["Hastanın kan pH'si sağlıklı aralığın altındadır; 7'den büyük olması normal olduğu anlamına gelmez.","Kanın pH değeri 7'den küçük olmalıdır; ölçüm hatalıdır.","pH değeri 7,25 olan kan asidiktir; çünkü 7,35'ten küçüktür.","Kanın pH değeri ölçülemez; sonuç geçersizdir."],
+["Ölçüt 7'yi aşmak değil, sağlıklı aralıkta olmaktır; sonuç bu aralığın altındadır.","Kanın pH değeri 7'den küçük olmalıdır; ölçüm hatalıdır.","pH değeri 7,25 olan kan asidiktir; çünkü 7,35'ten küçüktür.","Kanın pH değeri ölçülemez; sonuç geçersizdir."],
 [None,"Sağlıklı kanın pH değeri 7,35-7,45'tir; 7'den büyüktür.",
  "pH 7,25, 7'den büyük olduğu için asidik değil hafif baziktir; ancak sağlıklı aralığa göre düşüktür.",
  "Kan pH'si laboratuvarda ölçülebilir ve tanıda kullanılır."],
-"Çizimin altındaki bilgiye göre sağlıklı kan pH'si 7,35-7,45 aralığındadır; hastanın değeri 7,25'tir. Bu değer 7'den büyük olsa da sağlıklı aralığın altındadır; vücut için önemli olan dar bir aralıkta kalmaktır. Üçüncü seçenek değerin düşük olduğunu doğru görür ama 7,25'i yanlış biçimde asidik sayar.","P49")
+"Çizimin altındaki bilgiye göre sağlıklı kan pH'si 7,35-7,45 aralığındadır; hastanın değeri 7,25'tir. Bu değer 7'den büyük olsa da sağlıklı aralığın altındadır; vücut için önemli olan dar bir aralıkta kalmaktır. C seçeneği değerin düşük olduğunu doğru görür ama 7,25'i yanlış biçimde asidik sayar.","P49",kurgu='KG4',islev='Öğrenci hastanın kan pH değerini ve sağlıklı aralığı yalnız görselden alır.')
 # 50
 q("karsilastirma","bağlam","kolay",
-"İki sıvının pH değerleri ölçülüyor: X sıvısının pH değeri 3, Y sıvısının pH değeri 11'dir.\n\n**X ve Y sıvıları için aşağıdakilerden hangisi doğrudur?**",
-["X'e lahana suyu eklenirse pembe-kırmızı, Y'ye eklenirse yeşil renk oluşur.","X ve Y nötr noktaya eşit uzaklıkta olduğu için ikisi de nötrdür.","Y'ye su eklenirse pH değeri 3'e kadar düşebilir.","X bazik, Y asidiktir."],
-[None,"İki sıvı 7'ye eşit uzaklıktadır ama biri asidik, diğeri baziktir; nötr değildir.",
- "Bazik bir sıvıya su eklenirse pH değeri 7'ye yaklaşır, 7'nin altına inmez.",
- "pH değeri 7'den küçük olan X asidik, büyük olan Y baziktir."],
-"X'in pH değeri 3'tür; asidik olduğu için lahana suyunu pembe-kırmızıya çevirir. Y'nin pH değeri 11'dir; bazik olduğu için lahana suyunu yeşile çevirir. İkinci seçenek iki sıvının 7'ye uzaklıklarının eşit olmasını nötr olmakla karıştırır.")
-
+"İçme sularında pH değerinin 6,5 ile 9,5 arasında olması isteniyor. Bir köyün muhtarı dört çeşmenin suyunu ölçtürüyor: 1. çeşme 6,1; 2. çeşme 6,8; 3. çeşme 8,4; 4. çeşme 9,9.\n\n**Muhtarın ölçtürdüğü sulardan hangisi istenen aralıktadır ve asidiktir?**",
+["2. çeşme","1. çeşme","3. çeşme","4. çeşme"],
+[None,"Yalnız asidik olmasına bakar; 6,1 değeri 6,5'ten küçüktür, aralığın dışındadır.",
+ "Yalnız aralığa bakar; 8,4 değeri 7'den büyüktür, su baziktir.",
+ "En büyük pH değerini en asidik sayar; 9,9 hem baziktir hem aralığın dışındadır."],
+"İki koşul birlikte aranır. 6,5-9,5 aralığında olan sular 2. (6,8) ve 3. (8,4) çeşmelerdedir. Asidik olması için pH değeri 7'den küçük olmalıdır; bu iki sudan yalnız 2. çeşmeninki 7'den küçüktür.",kurgu="KG8")
 # ===================== OYSS =====================
 # O1 — deney tasarlatan
 GEM["P51"]=("""Single panel: laboratory materials laid out on a white bench, seen from slightly above: a digital pH meter with probe (blank display), a wash bottle of distilled water, five identical clean beakers, a 100 mL graduated cylinder, a bottle of lemon juice, a jug of distilled water, a dropper, a notebook and pencil, safety goggles. No people, no text, no numbers.""",[])
@@ -682,8 +707,8 @@ o("deney_tasarimi","orta",
   "pH'nin büyüyeceğini yazıp 7'yi aşmayacağını belirtmeyen cevap 1 puan."),
  ("Deneyin adımlarını değişkenleri de belirterek yazınız.","Beş behere eşit hacimde (ör. 20 mL) limon suyu konur; dereceli silindirle sırasıyla 0, 20, 40, 60, 80 mL saf su eklenir. Her beherin pH değeri ölçülür; ölçümler arasında pH metrenin ucu saf suyla yıkanır. Bağımsız: eklenen su miktarı; bağımlı: pH değeri; kontrol: limon suyu miktarı, aynı pH metre, sıcaklık.",3,
   "Su miktarının değiştirildiği ve pH'nin ölçüldüğü adımları yazıp değişkenlerden birini belirtmeyen cevap 2 puan; yalnız \"suya ekleyip ölçerim\" düzeyindeki cevap 1 puan."),
- ("Sonuçları göstermek için hangi tür grafik çizersiniz? Eksenleri ve beklenen biçimi yazınız.","Çizgi grafiği; yatay eksen eklenen su (mL), dikey eksen pH. pH değeri artan ama 7'ye yaklaştıkça artışı yavaşlayan bir eğri beklenir.",2,
-  "Eksenleri doğru yazıp beklenen biçimi vermeyen cevap 1 puan.")])
+ ("Sonuçları gösterecek grafiğin eksenlerini ve beklediğiniz biçimini yazınız.","Çizgi grafiği; yatay eksen eklenen su (mL), dikey eksen pH. pH değeri artan ama 7'ye yaklaştıkça artışı yavaşlayan bir eğri beklenir.",2,
+  "Eksenleri doğru yazıp beklenen biçimi vermeyen cevap 1 puan.")],"P51")
 # O2
 CIZ["P52"]=ph_cetvel([(2,"Limon"),(3,"Sirke"),(6.5,"Süt"),(8.5,"Karbonatlı su"),(10,"Sabunlu su"),(12.5,"Çamaşır suyu")],gen=(6,2.4))
 o("veri_yorumlama","kolay",
@@ -692,8 +717,8 @@ o("veri_yorumlama","kolay",
   "Beş maddeyi doğru gruplayan cevap 1 puan."),
  ("En asidik ve en bazik maddeyi gerekçesiyle yazınız.","En asidik: limon (pH değeri en küçük, 2). En bazik: çamaşır suyu (pH değeri en büyük, 12,5).",2,
   "İkisini gerekçesiz ya da yalnız birini gerekçesiyle veren cevap 1 puan."),
- ("Süt nötre en yakın maddedir. Bu bilgiyi cetvelden nasıl çıkardığınızı açıklayınız.","Sütün pH değeri 6,5'tir; 7'ye uzaklığı 0,5'tir ve cetveldeki diğer maddelerin hepsinden 7'ye daha yakındır.",2,
-  "pH değerini okuyup 7'ye uzaklık karşılaştırması yapmayan cevap 1 puan.")],"P52")
+ ("Nötr noktaya en yakın maddeyi belirleyiniz ve kararınızı pH değerleriyle açıklayınız.","Süt; pH değeri 6,5'tir, 7'ye uzaklığı 0,5'tir ve cetveldeki diğer maddelerin hepsinden 7'ye daha yakındır.",2,
+  "Sütü bulup 7'ye uzaklıkları karşılaştırmayan cevap 1 puan.")],"P52")
 # O3
 CIZ["P53"]=cizgiler([0,5,10,15,20,25],[[12,11.6,11,7,3,2.5]],[""],"Eklenen asit çözeltisi (mL)","pH",ylim=(0,14),gen=(5,2.9),yatay=7,yatay_et="nötr")
 o("grafik_yorumlama","zor",
@@ -712,7 +737,7 @@ o("gunluk_yasam","orta",
   "Kısmi puan yoktur."),
  ("Toprağa serpilen kirecin pH değerini nasıl değiştirdiğini ölçümlerle açıklayınız.","Kireç baziktir; topraktaki asidin etkisini azaltmış ve pH 4,8'den 6,6'ya yükselmiştir. Toprak hâlâ hafif asidiktir ama nötre yaklaşmıştır.",3,
   "pH'nin yükseldiğini ve kirecin bazik olduğunu yazıp toprağın hâlâ hafif asidik olduğunu belirtmeyen cevap 2 puan; yalnız \"pH yükseldi\" diyen cevap 1 puan."),
- ("Mühendis gereğinden fazla kireç kullanırsa toprakta ne olabilir? Neden?","Toprak bazik hâle gelebilir (pH 7'nin üstüne çıkabilir); kireç bazik olduğu için fazlası ortamı bazik yapar. Bu da nötr-hafif asidik toprak seven bitkilerin verimini düşürebilir.",3,
+ ("Gereğinden fazla kireç kullanılırsa toprağın pH değerinde ve üründe neler olabileceğini nedeniyle açıklayınız.","Toprak bazik hâle gelebilir (pH 7'nin üstüne çıkabilir); kireç bazik olduğu için fazlası ortamı bazik yapar. Bu da nötr-hafif asidik toprak seven bitkilerin verimini düşürebilir.",3,
   "Toprağın bazikleşeceğini söyleyip nedeni ya da sonucu yazmayan cevap 2 puan; yalnız \"zarar verir\" diyen cevap 1 puan.")],"P54")
 # O5
 CIZ["P55"]=tablo(["Ürün","pH"],[["Cilt temizleme jeli","5,5"],["Bulaşık deterjanı","8"],["Kireç sökücü","1"],["Çamaşır suyu","12,5"],["Saf su","7"]],gen=(3.8,2.3))
@@ -745,15 +770,15 @@ o("karar_tasarim","orta",
  ("Asitli bir içecek içildikten sonra dişleri korumak için yapılabilecek bir şey öneriniz ve pH kavramıyla açıklayınız.","Ağzı suyla çalkalamak: su asidi seyreltir ve ağızdaki pH'yi 7'ye yaklaştırır. (Ya da bir süre sonra hafif bazik diş macunuyla fırçalamak: asidin etkisini azaltır.)",3,
   "Uygun bir öneri yazıp pH'nin nasıl değiştiğini açıklamayan cevap 2 puan; yalnız \"diş fırçalamak\" diyen cevap 1 puan.")],"P57")
 # O8
-GEM["P58"]=("""Single panel: an aquarium shop. A shop assistant explains to a girl customer using a small test kit: a test tube with aquarium water that is clearly blue-green, and a plain colour card with five coloured squares from yellow to blue with empty white bands below. On the counter: two small plain bottles of water conditioner, one with a red cap and one with a blue cap. Fish tanks in the background. No text, no numbers, no letters.""",["Ölçüm: pH 8,0","Kırmızı kapaklı: pH düşürücü · Mavi kapaklı: pH yükseltici","Balıklar için uygun aralık: pH 6,8 - 7,4"])
+CIZ["P76"]=tablo(["Ölçülen su","pH"],[["K deterjanlı su","7,2"],["L deterjanlı su","10,5"],["Havluların 1. durulama suyu","9,5"],["Havluların 2. durulama suyu","8,6"],["Havluların 3. durulama suyu","7,8"]],gen=(4.8,2.3))
 o("karar_tasarim","orta",
-"Akvaryumcuda çalışan Yeliz, müşterinin getirdiği akvaryum suyunu test ediyor ve hangi düzenleyicinin kullanılacağına karar veriyor.",
-[("Ölçülen suyun asitlik-bazlık durumunu ve uygun aralığa göre konumunu yazınız.","pH 8,0; hafif baziktir ve uygun aralığın (6,8-7,4) üstündedir.",2,
-  "Durumu doğru yazıp aralıkla karşılaştırma yapmayan cevap 1 puan."),
- ("Yeliz hangi kapaklı düzenleyiciyi önermelidir? Gerekçesiyle yazınız.","Kırmızı kapaklı pH düşürücü; suyun pH değerinin 8,0'dan uygun aralığa inmesi gerekir.",2,
-  "Doğru şişeyi gerekçesiz seçen cevap 1 puan."),
- ("Düzenleyici bir kerede çok fazla eklenirse ne olabilir? Nasıl uygulanmalıdır?","pH değeri uygun aralığın altına düşüp su fazla asidik olabilir; düzenleyici azar azar eklenmeli ve her eklemeden sonra pH yeniden ölçülmelidir.",3,
-  "Riski yazıp uygulama yolunu belirtmeyen cevap 2 puan; yalnız \"balıklar zarar görür\" diyen cevap 1 puan.")],"P58")
+"Çamaşırhane işleten Yeliz Hanım, yünlü giysilerin pH değeri 8'den büyük sularda zarar gördüğünü, pamuklu havluların ise bu sulara dayandığını biliyor. Havluları L deterjanıyla yıkayıp üç kez saf suyla duruluyor ve ölçümlerini tabloya yazıyor.",
+[("Yeliz Hanım'ın yünlü kazaklar için seçmesi gereken deterjanı tablodaki değerle gerekçelendirerek yazınız.","K deterjanı; suyunun pH değeri 7,2'dir ve 8'den küçüktür. L deterjanlı suyun pH değeri 10,5'tir, yüne zarar verir.",2,
+  "K'yi seçip pH değerini 8 sınırıyla karşılaştırmayan cevap 1 puan."),
+ ("Durulama suyunun pH değerindeki değişimi nedeniyle açıklayınız.","pH değeri 9,5'ten 8,6'ya, sonra 7,8'e inmiştir. Her durulamada havluda kalan bazik deterjan azalır ve suyla seyrelir; bu yüzden suyun bazlığı azalır.",3,
+  "Değerlerin küçüldüğünü yazıp bunu deterjanın azalmasına bağlamayan cevap 1 puan; deterjanın azaldığını yazıp bazlığın azaldığını belirtmeyen cevap 2 puan."),
+ ("Yeni çalışan, \"Birkaç kez daha saf suyla durularsak su asidik olur.\" diyor. Bu düşüncenin doğru olup olmadığını gerekçesiyle değerlendiriniz.","Doğru değildir. Saf su nötrdür; durulama bazı seyreltir, pH değeri 7'ye yaklaşır ama saf su ortama asit katmadığı için 7'nin altına inmez.",2,
+  "\"Doğru değildir\" deyip pH değerinin 7'ye yaklaşacağını yazan ama saf suyun asit katmadığını belirtmeyen cevap 1 puan.")],"P76")
 # O9
 CIZ["P59"]=tablo(["Öğrenci","Ölçülen sıvı","pH","Öğrencinin yorumu"],[["Seda","sirke","3","bazik"],["Tarık","kireç suyu","12","bazik"],["Ümran","tuzlu su","7","asidik"],["Volkan","portakal suyu","3,5","asidik"]],gen=(5.4,2.0))
 o("hata_bulma","orta",
@@ -770,9 +795,9 @@ o("neden_sonuc","orta",
 "Bir sağlık broşüründe midenin yapısı ve mide ilacıyla ilgili bilgiler verilmiştir.",
 [("Mide özsuyunun asitlik-bazlık durumunu pH değeriyle açıklayınız.","Mide özsuyunun pH değeri 1,5-3,5 arasındadır; 7'den çok küçük olduğu için kuvvetli asidiktir.",2,
   "\"Asidik\" deyip pH değerini kullanmayan cevap 1 puan."),
- ("Mide ilacı içildikten sonra mide özsuyunun pH değeri nasıl değişir? Neden?","Büyür (asitlik azalır); ilaç bazik olduğu için asidin bir kısmının etkisini giderir.",3,
+ ("Mide ilacı içildikten sonra mide özsuyunun pH değerindeki değişimi nedeniyle açıklayınız.","Büyür (asitlik azalır); ilaç bazik olduğu için asidin bir kısmının etkisini giderir.",3,
   "Değişimi doğru yazıp nedeni açıklamayan cevap 2 puan; yalnız \"değişir\" diyen cevap 1 puan."),
- ("İlaç içildikten sonra mide özsuyunun pH değerinin 9 olmasının beklenmemesinin nedenini yazınız.","Midede çok miktarda asit vardır ve ilaç yalnız bir kısmının etkisini giderir; karışım nötre yaklaşsa da genellikle asidik kalır. Ayrıca mide sürekli yeni asit üretir.",2,
+ ("Bir hasta, \"İlacın pH değeri 9 olduğuna göre mide özsuyum da pH 9 olur.\" diyor. Bu düşüncenin doğru olup olmadığını gerekçesiyle değerlendiriniz.","Doğru değildir. Midede çok miktarda asit vardır ve ilaç yalnız bir kısmının etkisini giderir; karışım nötre yaklaşsa da genellikle asidik kalır. Ayrıca mide sürekli yeni asit üretir.",2,
   "Asidin fazla olduğunu ya da midenin yeni asit ürettiğini tek başına yazan cevap 1 puan.")],"P60")
 # O11
 CIZ["P61"]=cubuklar(["Göl A","Göl B","Göl C","Göl D"],[7.2,5.0,6.6,4.4],"Göl suyunun pH'si",renk="#80deea",ylim=(0,8.5),gen=(4.8,2.8),yatay=6.5,yatay_et="balıklar için alt sınır (pH 6,5)")
@@ -789,9 +814,9 @@ o("hipotez_sinama","zor",
 "Gizem, \"Bir bazik çözeltiye ne kadar çok su eklenirse eklensin çözelti asidik olmaz.\" hipotezini sınamak istiyor. Elinde pH değeri 11 olan sabunlu su, saf su, pH metre ve dereceli silindir var.",
 [("Hipotezi sınamak için yapacağınız deneyi adımlarıyla yazınız.","Eşit hacimde (ör. 10 mL) sabunlu su beş behere konur; sırayla 0, 50, 100, 200, 400 mL saf su eklenir; her beherin pH değeri aynı pH metreyle ölçülür ve kaydedilir.",3,
   "Su miktarını değiştirip pH ölçen ama sabunlu su miktarını sabit tutmayan ya da ölçüm aralığını belirtmeyen cevap 2 puan; yalnız \"su ekleyip ölçerim\" diyen cevap 1 puan."),
- ("Hipotezi destekleyen sonuçlar nasıl olmalıdır?","Su arttıkça pH değeri 11'den 7'ye doğru azalmalı ama hiçbir ölçümde 7'nin altına inmemelidir.",2,
+ ("Hipotezi destekleyecek ölçüm sonuçlarının nasıl olması gerektiğini yazınız.","Su arttıkça pH değeri 11'den 7'ye doğru azalmalı ama hiçbir ölçümde 7'nin altına inmemelidir.",2,
   "pH'nin azalacağını yazıp 7'nin altına inmeyeceğini belirtmeyen cevap 1 puan."),
- ("Bir ölçümde pH 6,8 çıkarsa bunun olası bir nedeni ne olabilir?","Saf su havadaki karbon dioksiti çözüp hafif asidikleşmiş olabilir ya da pH metrenin ucu iyi yıkanmamış, önceki asidik bir ölçümün kalıntısı karışmış olabilir; ölçüm hatası da olabilir.",2,
+ ("Ölçümlerden birinde pH 6,8 çıkmasının olası bir nedenini açıklayınız.","Saf su havadaki karbon dioksiti çözüp hafif asidikleşmiş olabilir ya da pH metrenin ucu iyi yıkanmamış, önceki asidik bir ölçümün kalıntısı karışmış olabilir; ölçüm hatası da olabilir.",2,
   "Geçerli bir neden yazıp açıklamayan cevap 1 puan.")])
 # O13
 CIZ["P63"]=renk_tablo(["pH","0-2","3-5","6-8","9-11","12-14"],[["Renk","renk:kırmızı","renk:turuncu","renk:yeşil","renk:mavi","renk:mor"]],ilk_gen=.9,gen_h=.95,fs=8.5)
@@ -801,8 +826,8 @@ o("deney_yorumlama","kolay",
   "İki sıvının rengini doğru yazan cevap 2 puan; bir sıvının rengini doğru yazan cevap 1 puan."),
  ("pH kâğıdının turnusol kâğıdından üstün olan yönünü yazınız.","pH kâğıdı yalnız asidik-bazik ayrımını değil, asitlik ya da bazlığın derecesini (yaklaşık pH değerini) de gösterir.",2,
   "\"Daha çok renk var\" deyip derece bilgisinden söz etmeyen cevap 1 puan."),
- ("pH kâğıdıyla iki asidik sıvının asitliğini karşılaştırmanın neden her zaman mümkün olmadığını açıklayınız.","İki sıvının pH değeri aynı renk aralığında (ör. 3-5) ise kâğıt aynı rengi verir; küçük farklar ayırt edilemez. Bu durumda pH metre gerekir.",2,
-  "Aynı renk aralığı sorununu yazıp çözüm önermeyen cevap 1 puan.")],"P63")
+ ("Alper'in, pH değerleri 3,5 ve 4,5 olan iki sıvının asitliğini bu kâğıtla karşılaştırıp karşılaştıramayacağını gerekçesiyle değerlendiriniz.","Karşılaştıramaz; iki değer de 3-5 aralığındadır ve kâğıt ikisinde de turuncu olur. Aradaki farkı görmek için pH metre gerekir.",2,
+  "\"Karşılaştıramaz\" deyip iki değerin aynı renk aralığında olduğunu belirtmeyen cevap 1 puan.")],"P63")
 # O14
 GEM["P64"]=("""Single panel: a dairy workshop. A worker in a white cap stands next to a large steel yogurt vat; she dips the probe of a digital pH meter (blank display) into the vat. On a wall-mounted plain board next to her, an empty chart area (no lines, no text). A clock on the wall without numbers. No text, no numbers, no letters.""",["Başlangıç: pH 6,7 · 3 saat sonra: pH 5,2 · 5 saat sonra: pH 4,6"])
 o("neden_sonuc","zor",
