@@ -663,7 +663,7 @@ q("karar_tercih","görselli","orta",
 [None,"Çizimde tekerlekli makine en çok batmıştır; tekerleklerin zemine değen yüzeyi küçüktür.",
  "Büyük basınç makinenin daha çok batmasına yol açar; amaç batmayı azaltmaktır.",
  "Seçim doğru, gerekçe yanlıştır; paletler ağırlığı değiştirmez, ağırlığı daha büyük yüzeye dağıtır."],
-"Üç makinenin ağırlığı aynıdır; zemine uyguladıkları basıncı belirleyen, ağırlığın dağıldığı yüzeydir. Çizimde tekerlekli makine aksına kadar, dar paletli makine yarı yarıya batmış, geniş paletli makine ise çok az batmıştır. Geniş paletler ağırlığı en büyük yüzeye dağıttığı için en küçük basıncı uygular. D seçeneği doğru makineyi seçse de basıncın azalmasını ağırlığın azalması sanır.","P43")
+"Üç makinenin ağırlığı aynıdır; zemine uyguladıkları basıncı belirleyen, ağırlığın dağıldığı yüzeydir. Çizimdeki zemin kesitinde en derin çöküntü tekerlekli makinenin altındadır; dar paletli makinenin altındaki çöküntü daha azdır, geniş paletli makine ise zemini neredeyse hiç çökertmemiştir. Geniş paletler ağırlığı en büyük yüzeye dağıttığı için en küçük basıncı uygular. D seçeneği doğru makineyi seçse de basıncın azalmasını ağırlığın azalması sanır.","P43")
 # 44
 q("model_benzetme","bağlam","orta",
 "Fen öğretmeni Gökhan Bey, hidrolik krikoyu uzun bir demir çubukla ağır bir taşı kaldırmaya benzetiyor: \"Çubuğun uzun ucuna küçük bir kuvvetle bastırırsın, uzun ucu çok aşağı iner, taş ise biraz yükselir. Krikoda da buna benzer bir durum vardır.\"\n\n**Bu benzetmede çubuğun uzun ucunun çok yol alıp taşın az yükselmesi, krikoda hangi duruma karşılık gelir?**",
