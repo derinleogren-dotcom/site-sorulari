@@ -920,7 +920,7 @@ O.append({'tip': 'çözüm tasarlama',
         'puan; ilişkiyi eksiksiz kurup sürenin uzayacağını söylemeyen cevap 3 puan alır.')]})
 
 o(tip="çözüm değerlendirme",z="orta",g="P41",
-  k="Görevini tamamlayan bir uzay istasyonu, yakıtı kullanılarak kontrollü biçimde Dünya'ya düşürüldü. Parçalar, haritada işaretlenen okyanus bölgesinde, gemilerin bulunmadığı bir saatte suya düştü.",
+  k="Görevini tamamlayan bir uzay istasyonu, yakıtı kullanılarak kontrollü biçimde Dünya'ya düşürüldü. Parçalar, haritada işaretlenen okyanus bölgesinde, araştırma gemisinin çok uzağında suya düştü.",
   p=[("İstasyonun bu bölgeye düşürülmesinin nedenini açıklayınız.",
       "Bu bölge karaya ve yerleşim yerlerine en uzak okyanus bölgesidir; yanmayan büyük parçalar düştüğünde insanlara ve yapılara zarar verme olasılığı en azdır.",3,
       "Yalnız 'okyanus olduğu için' yazan, karaya uzaklığı belirtmeyen öğrenciye 1 puan verilir."),
@@ -1069,7 +1069,7 @@ O.append({'tip': 'çözüm tasarlama',
         3,
         'Değişkenlerden yalnız birini doğru yazan öğrenciye 1 puan; adlandırmayı ters yapan öğrenciye 2 puan verilir.'),
        ('Deneyde sabit tutulması gereken iki değişkeni yazınız ve deneyin nasıl yapılacağını kısaca açıklayınız.',
-        'Fenerin toplara uzaklığı ve parlaklığı, topların büyüklüğü ve kameranın konumu sabit tutulur. Oda karartılır, fener yakılır ve iki top aynı fotoğrafta çekilir; '
+        'Fenerin parlaklığı, fenerin toplara uzaklığı, topların büyüklüğü ve kameranın konumu sabit tutulur (düzenekte siyah top fenere daha uzaktır, eşit uzaklığa getirilmelidir). Oda karartılır, fener yakılır ve iki top aynı fotoğrafta çekilir; '
         'fotoğraftaki parlaklıkları karşılaştırılır.',
         4,
         'İki sabit değişkeni doğru yazıp deney adımlarını yazmayan öğrenciye 2 puan; adımları yazıp yalnız bir sabit değişken belirten öğrenciye 3 puan verilir.'),
