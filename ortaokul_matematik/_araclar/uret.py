@@ -149,3 +149,4 @@ if YAZ:
         for q in Q[t].values(): q.pop("_h", None)
         json.dump(D[t], open(f"{KL}/{t}/sorular.json", "w"), ensure_ascii=False, indent=1)
     os.makedirs(f"{H}/istem", exist_ok=True); json.dump(istem, open(f"{H}/istem/{kod}.json", "w"), ensure_ascii=False, indent=1); print("yazıldı")
+if YAZ: import subprocess; subprocess.run([sys.executable, f"{H}/yama.py", kod])

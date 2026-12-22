@@ -194,7 +194,7 @@ def sekil(W, H, P):
     return svg(W, H, o)
 def prizma(a, b, c, ea="", eb="", ec="", birim=False, olcek=None, renk=0):
     """Dikdörtgenler prizması/küp: a en (ön yüz), b derinlik, c yükseklik; e* kenar yazıları; birim=True ise birimküplere bölünür."""
-    k = olcek or min(300 / (a + b * .5), 210 / (c + b * .5)); d = b * k * .5 * .85; x, y = 50, 20 + d; w, h = a * k, c * k; o = ""
+    k = olcek or min(300 / (a + b * .5), 210 / (c + b * .5)); d = b * k * .5 * .85; x, y = max(50, 22 + en(ec, 17) * 1.1), 20 + d; w, h = a * k, c * k; o = ""
     o += f'<polygon points="{x},{y} {x+d:.1f},{y-d:.1f} {x+w+d:.1f},{y-d:.1f} {x+w:.1f},{y}" fill="#eef4ff" stroke="{C}" stroke-width="2"/><polygon points="{x+w:.1f},{y} {x+w+d:.1f},{y-d:.1f} {x+w+d:.1f},{y+h-d:.1f} {x+w:.1f},{y+h:.1f}" fill="#b5c6e8" stroke="{C}" stroke-width="2"/>' + dik(x, y, w, h, ACIK[renk], C, sw=2)
     if birim:
         for i in range(1, a): o += cz(x+i*k, y, x+i*k, y+h, C, 1.1) + cz(x+i*k, y, x+i*k+d, y-d, C, 1.1)
@@ -204,3 +204,14 @@ def prizma(a, b, c, ea="", eb="", ec="", birim=False, olcek=None, renk=0):
     if ec: o += yaz(x - 8, y + h/2 + 6, ec, 17, a="end", w=700)
     if eb: o += yaz(x + w + d/2 + 10, y + h - d/2 + 18, eb, 17, a="start", w=700)
     return svg(x + w + d + 80, y + h + 36, o)
+def kupler(yuk, k=34, renk="mavi"):
+    """Eş küplerden yapı. yuk: satırlar arkadan öne, sütunlar soldan sağa sütun yükseklikleri; ön yüz sol alttan, sağ yüz sağ alttan görünür."""
+    ust, on, yan = {"mavi": ("#dbe7ff", "#7ea6f5", "#a9c1f7"), "sari": ("#fff3c9", "#f7c948", "#fbe08a"), "yesil": ("#d8f1e3", "#6cc296", "#a3dcbd"), "kahve": ("#eadfd6", "#b08968", "#cbb09a")}[renk]
+    R, S, mx = len(yuk), len(yuk[0]), max(map(max, yuk)); c, s = k * .866, k * .5; x0, y0 = 14 + (R - 1) * c + c, 14 + mx * k
+    P = lambda i, j, z: (x0 + (j - i) * c, y0 + (i + j) * s - z * k); o = ""
+    def yuz(n, f): return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in n)}" fill="{f}" stroke="{C}" stroke-width="1.6" stroke-linejoin="round"/>'
+    for i in range(R):
+        for j in range(S):
+            for z in range(yuk[i][j]):
+                o += yuz([P(i+1, j, z), P(i+1, j+1, z), P(i+1, j+1, z+1), P(i+1, j, z+1)], on) + yuz([P(i+1, j+1, z), P(i, j+1, z), P(i, j+1, z+1), P(i+1, j+1, z+1)], yan) + yuz([P(i, j, z+1), P(i, j+1, z+1), P(i+1, j+1, z+1), P(i+1, j, z+1)], ust)
+    return svg(28 + (R + S) * c, 28 + mx * k + (R + S) * s, o)
