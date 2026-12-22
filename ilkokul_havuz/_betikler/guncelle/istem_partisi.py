@@ -11,6 +11,6 @@ for i in range(0,len(I),100):
     n=n0+i//100+1;p=f'{O}/ilkokul_parti_{n:02d}.txt'
     with open(p,'w',encoding='utf-8') as f:
         f.write(f'İlkokul görsel partisi {n:02d}. Her istemin sonuna aşağıdaki stil eklenir. Görsellerde yazı, harf, rakam olmayacak. Nesne sayıları istemdekiyle birebir tutmalı; tutmayanı yeniden üret.\nTeslim: hepsi tek zip, /mnt/project-files/havuz_guncelleme/gorsel_zip/ilkokul_parti_{n:02d}.zip, içinde <kod>.png\n\nSTİL:\n{stil}\n\n')
-        for x in I[i:i+100]: f.write(f"### {x['kod']}.png\n{x['istem']}\n\n");G[x['kod']]=n
+        for x in I[i:i+100]: f.write(f"### {x['kod']}.png\nFlat 2D vector textbook illustration. {x['istem']}\n\n");G[x['kod']]=n
     print(p,len(I[i:i+100]))
 json.dump(G,open(gp,'w'),indent=0)
