@@ -982,8 +982,8 @@ O.append({'tip': 'deney tasarlama',
 O.append({'tip': 'karşılaştırma',
  'z': 'zor',
  'g': 'P39',
- 'k': 'Uzay temalı bir sergideki iki panelde, büyük kütleli yıldızların yaşamının sonunda oluşabilen iki gök cismi çizilmiştir. Panellerin altına aynı ölçekte Dünya da '
-      'çizilmiştir.',
+ 'k': 'Uzay temalı bir sergideki iki panelde, büyük kütleli yıldızların yaşamının sonunda oluşabilen iki gök cismi çizilmiştir. Panellerin altına karşılaştırma için '
+      'Dünya da çizilmiştir (büyüklükler tam ölçekli değildir).',
  'p': [('1 ve 2 numaralı panellerde gösterilen gök cisimlerinin adlarını yazınız.',
         '1: Kara delik, 2: Nötron yıldızı.',
         2,
