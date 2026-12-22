@@ -24,25 +24,25 @@
     "durum": "cizildi",
     "cizen": "Claude (vektorkit harita)"
    },
-   "kok": "Bir tarih atlasındaki haritada Mustafa Kemal'in askerlik hayatında görev yaptığı bazı yerler numaralarla gösterilmiştir: 1 Tobruk, 2 Gelibolu, 3 Sofya, 4 Muş, 5 Halep. Öğretmen, bu yerlerden yalnızca I. Dünya Savaşı (1914-1918) yıllarına ait olanları ayırmalarını istemiştir.\n\n<b>Mustafa Kemal'in I. Dünya Savaşı sırasında cephede savaştığı yerlerin numaraları hangi seçenekte birlikte verilmiştir?</b>",
+   "kok": "Bir atlasta numaralı yerlerden üçünü tanıtan notlar sırasıyla şöyledir: “Mustafa Kemal burada Balkan Savaşı sırasında kuzeyden gelen Bulgar ordusuna karşı görev aldı. / Burada gönüllülerle birlikte İtalyanlara karşı başarı kazandı. / Burada Osmanlı Devleti'ni askerî ataşe olarak temsil etti.”\n\n<b>Notlarda anlatılan yerler haritada sırasıyla hangi numaralarla gösterilmiştir?</b>",
    "secenekler": [
-    "2, 4 ve 5",
-    "1, 2 ve 3",
-    "1, 3 ve 4",
-    "3, 4 ve 5"
+    "1 – 2 – 3",
+    "2 – 1 – 3",
+    "2 – 5 – 3",
+    "4 – 1 – 2"
    ],
-   "cevap": "A",
-   "ilke": "Gelibolu (Çanakkale 1915), Muş (Kafkas 1916) ve Halep (Suriye 1918) I. Dünya Savaşı'na aittir; Tobruk 1911, Sofya 1913-1914'tür.",
-   "veri": "I. Dünya Savaşı → 2, 4, 5.",
-   "sonuc": "2, 4 ve 5. Cevap A.",
+   "cevap": "B",
+   "ilke": "Her not önce olaya, sonra olayın geçtiği bölgeye çevrilir.",
+   "veri": "Bulgarlara karşı savunma Gelibolu Yarımadası'nda (2), İtalyanlara karşı başarı Trablusgarp'ın Tobruk kıyısında (1), ataşelik Sofya'dadır (3).",
+   "sonuc": "2 – 1 – 3. Cevap B.",
    "celdiriciler": {
-    "B": "Savaşın başlangıcını 1911 sayar; Tobruk Trablusgarp Savaşı'na, Sofya ise ataşelik görevine aittir.",
-    "C": "Muş'u doğru bulur, Trablusgarp Savaşı'nı da I. Dünya Savaşı'nın cephesi sanır.",
-    "D": "Muş ve Halep'i bulur, 1913-1914'teki ataşeliği cephe görevi sayıp Gelibolu'yu atlar."
+    "A": "Yerleri numara sırasına dizer; İtalyanlara karşı savaş kuzeyde değil, Afrika kıyısındadır.",
+    "C": "Gönüllülerle savaşılan yeri Akdeniz'in doğusunda arar; Trablusgarp Afrika'nın kuzeyindedir.",
+    "D": "Bulgar ordusunu Doğu Anadolu'da düşünür; Bulgaristan Balkanlardadır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 4,
+   "surum": 5,
    "no": 1,
    "gorsel": "gorseller/1.png",
    "mantik": "K3",
@@ -50,9 +50,12 @@
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
    "kurgu": "KG8",
-   "duzeltme": "onar",
-   "duzeltme_nedeni": "iki çeldiricinin gerekçesi aynıydı",
-   "yama": "384ab6ea"
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "01503742",
+   "baglam_alani": "tarih atlası",
+   "gorsel_islev": "Öğrenci yerlerin konumunu yalnız haritadan bulur.",
+   "sira_sabit": true
   },
   {
    "kalip": "görselli",
@@ -61,41 +64,67 @@
    "uyaran": "resim",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "zaman şeridi",
-    "tarif": "Altı kutulu yatay şerit; beşincisi '?'.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (vektorkit)"
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "Kerem'in şeridi",
+     "duraklar": [
+      [
+       "1909",
+       "Hareket Ordusu'nda görev"
+      ],
+      [
+       "1910",
+       "?"
+      ],
+      [
+       "1911",
+       "Trablusgarp'a gönüllü gidiş"
+      ],
+      [
+       "1912",
+       "Bolayır'da görev"
+      ],
+      [
+       "1913",
+       "Sofya'ya atanma"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Kerem, Mustafa Kemal'in askerlik hayatındaki bazı görev ve savaşları kronolojik sırayla bir zaman şeridine yerleştirmiştir. Şeritteki kutulardan birini doldurmayı unutmuş ve oraya “?” koymuştur.\n\n<b>Önceki ve sonraki kutuların tarihleri dikkate alındığında Kerem'in “?” yerine yazması gereken bilgi hangisidir?</b>",
+   "kok": "Kerem, Mustafa Kemal'in bazı görevlerini yıl sırasıyla bir şeride yerleştirmiş, bir kutuyu boş bırakmıştır.\n\n<b>Boş kutuya hangi görev yazılmalıdır?</b>",
    "secenekler": [
-    "1916 – Kafkas Cephesi'nde Muş ve Bitlis'i geri alması",
-    "1912 – Balkan Savaşları'nda Bolayır'da görev alması",
-    "1910 – Pikardi manevralarını izlemesi",
-    "1919 – Samsun'a çıkması"
+    "Şam'daki 5. Ordu'ya atanması",
+    "Edirne harekâtında görev alması",
+    "Tobruk'ta başarı kazanması",
+    "Fransa'daki manevraları izlemesi"
    ],
-   "cevap": "A",
-   "ilke": "Çanakkale (1915) ile Yıldırım Orduları (1918) arasında 1916 Kafkas Cephesi gelir.",
-   "veri": "1915 ile 1918 arası → 1916 Kafkas.",
-   "sonuc": "Cevap: 1916 Kafkas. Cevap A.",
+   "cevap": "D",
+   "ilke": "Boş kutunun yılı, önceki ve sonraki duraklarla sınırlanır.",
+   "veri": "Kutu 1909 ile 1911 arasındadır. Mustafa Kemal, 1910'da Pikardi manevralarını izlemek üzere Fransa'ya gitmiştir.",
+   "sonuc": "Fransa'daki manevraları izlemesi. Cevap D.",
    "celdiriciler": {
-    "B": "1912, Trablusgarp ile Sofya arasındadır.",
-    "C": "1910, Hareket Ordusu ile Trablusgarp arasındadır.",
-    "D": "1919, 1918'den sonradır."
+    "A": "İlk görevin yılını bilmez; Şam'a 1905'te, şeritten önce gitmiştir.",
+    "B": "Balkan Savaşları'nı Trablusgarp'tan önceye koyar; harekât 1913'tedir.",
+    "C": "Tobruk'u ayrı bir yıl sanır; bu başarı 1911'de, Trablusgarp'tadır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 2,
-   "gorsel": "gorseller/2.png",
+   "gorsel": "gorseller/T05_02_g2.svg",
    "mantik": "K8",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "kurgu": "KG12",
-   "duzeltme": "birak"
+   "kurgu": "KG17",
+   "duzeltme": "yenile",
+   "baglam_alani": "görev şeridi",
+   "gorsel_islev": "Öğrenci boş kutunun yerini ve komşu olayları yalnız şeritten görür.",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "01503742"
   },
   {
    "kalip": "öncüllü",
@@ -103,34 +132,36 @@
    "zorluk": "orta",
    "uyaran": "metin",
    "kok_tipi": "öncüllü",
-   "kok": "Çanakkale gezisinde rehber şöyle anlatmıştır: “25 Nisan 1915'te Arıburnu'nda Mustafa Kemal'in emriyle düşmana saldıran 57. Alay çok ağır kayıplar verdi. Ancak bu fedakârlık sayesinde yardımcı kuvvetler bölgeye ulaştı ve düşmanın ilerleyişi durduruldu. Bugün Gelibolu Yarımadası'nda bu alayın şehitleri için yapılmış bir şehitlik ve anıt bulunmaktadır.”\n\n<b>Rehberin anlattıklarına göre</b>\nI. 57. Alay'ın askerleri büyük bir fedakârlık göstermiştir.\nII. 57. Alay'ın anısı günümüzde de yaşatılmaktadır.\nIII. 57. Alay, yardımcı kuvvetler geldikten sonra saldırıya geçmiştir.\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "kok": "Bir tarih kitabında şu bilgi yer almaktadır: “Balkan Savaşı sırasında Bolayır'da birlikte görev yapan Fethi Bey ile Mustafa Kemal, harekâtın yönetiminde gördükleri yanlışları yetkililere yazılı olarak bildirdi. Yazılarında bu yanlışların nedenlerine de yer verdiler.”\n\n<b>Kitaptaki bilgiye dayanarak Mustafa Kemal ile ilgili</b>\nI. Gördüğü yanlışları üstlerine söylemekten çekinmemiştir.\nII. Yenilginin nedenlerini araştırmaya önem vermiştir.\nIII. Yazısı üzerine yanlış yapan komutanlar görevden alınmıştır.\n<b>değerlendirmelerinden hangileri yapılabilir?</b>",
    "secenekler": [
     "Yalnız I",
-    "Yalnız II",
+    "Yalnız III",
     "I ve II",
     "I, II ve III"
    ],
    "cevap": "C",
-   "ilke": "Bir metinden, açıkça yazılan ya da zorunlu olarak ortaya çıkan sonuçlar söylenebilir.",
-   "veri": "Alayın ağır kayıplara rağmen saldırıyı sürdürmesi fedakârlığı, şehitlik ve anıt anının yaşatıldığını gösterir. Saldırı, yardım gelene kadar zaman kazandırmıştır.",
+   "ilke": "Metinden yalnız anlatılan davranışların gösterdiği yargılar çıkarılır; sonuç verilmemişse eklenmez.",
+   "veri": "I ✓: yanlışlar yetkililere yazıyla bildirilmiştir. II ✓: nedenler de yazılmıştır. III ✗: yazının sonucundan söz edilmez.",
    "sonuc": "I ve II. Cevap C.",
    "celdiriciler": {
-    "A": "Fedakârlığı görür, şehitlik ve anıtın anıyı yaşatmak olduğunu düşünmez.",
-    "B": "Anıtı görür, ağır kayıplara rağmen saldırının sürmesini fedakârlık olarak değerlendirmez.",
-    "D": "Olayların sırasını karıştırır; saldırı, yardımcı kuvvetlerin gelişinden öncedir."
+    "A": "Açık sözlülüğü görür, yanlışların nedenlerinin de incelendiğini gözden kaçırır.",
+    "B": "Yazının mutlaka sonuç doğurduğunu varsayar; metinde yetkililerin ne yaptığı anlatılmaz.",
+    "D": "İlk iki yargıyı bulur, metinde olmayan bir sonucu da bilgi sayar."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 4,
+   "surum": 5,
    "no": 3,
    "mantik": "K1",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
    "kurgu": "KG3",
-   "duzeltme": "onar",
-   "duzeltme_nedeni": "III. öncül metnin açık tersiydi, çözümde metinde olmayan bilgi vardı",
-   "yama": "384ab6ea"
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "01503742",
+   "baglam_alani": "yenilginin ardından",
+   "sira_sabit": true
   },
   {
    "kalip": "tablolu",
@@ -271,19 +302,19 @@
    },
    "kok": "Mustafa Kemal'in Trablusgarp'tan arkadaşı Salih Bey'e (Bozok) yazdığı mektubun sadeleştirilmiş bir bölümü tabloda verilmiştir. (selamet: kurtuluş, güvenlik)\n\n<b>Mustafa Kemal bu sözlerle vatanın geleceğine duyduğu güveni neye dayandırmaktadır?</b>",
    "secenekler": [
+    "Vatan evlatlarının yaşam koşullarının iyileşmesine",
     "Savaşın kısa sürede kazanılacağına inanmasına",
-    "Millet için kendi mutluluğundan vazgeçebilen insanlara",
     "Osmanlı ordusunun silah bakımından güçlü olmasına",
-    "Vatan evlatlarının yaşam koşullarının iyileşmesine"
+    "Millet için kendi mutluluğundan vazgeçebilen insanlara"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "Bir düşüncenin dayanağı, çoğu kez “çünkü” sözcüğünden sonra verilir.",
    "veri": "“Çünkü” sözünden sonra kendi selamet ve saadetini memleket için feda edebilen vatan evlatlarının çokluğu gösterilir.",
-   "sonuc": "Millet için kendi mutluluğundan vazgeçebilen insanlara. Cevap B.",
+   "sonuc": "Millet için kendi mutluluğundan vazgeçebilen insanlara. Cevap D.",
    "celdiriciler": {
-    "A": "Güven duygusunu askerî sonuca bağlar; sözlerde savaşın süresi geçmez.",
-    "C": "Vatanın korunmasını silahla ilişkilendirir; gerekçe insanların fedakârlığıdır.",
-    "D": "“Saadet” sözüne takılır; anlatılan, kendi mutluluğunu elde etmek değil feda etmektir."
+    "A": "“Saadet” sözüne takılır; anlatılan, kendi mutluluğunu elde etmek değil feda etmektir.",
+    "B": "Güven duygusunu askerî sonuca bağlar; sözlerde savaşın süresi geçmez.",
+    "C": "Vatanın korunmasını silahla ilişkilendirir; gerekçe insanların fedakârlığıdır."
    },
    "baglam": false,
    "uyaranlar": [],
@@ -309,7 +340,7 @@
    "kok_tipi": "olumlu",
    "kok": "1912 yılının sonbaharında Balkan devletleri Osmanlı Devleti'ne saldırmaya hazırlanıyordu. Bunun üzerine Osmanlı Devleti, İtalya ile Uşi Antlaşması'nı imzalayarak Trablusgarp'ı bıraktı. Mustafa Kemal de Trablusgarp'tan ayrılarak Balkan Cephesi'ne geçti.\n\n<b>Osmanlı Devleti'nin Trablusgarp'tan vazgeçmeyi göze almasını açıklayan en güçlü gerekçe hangisidir?</b>",
    "secenekler": [
-    "Balkanlardaki tehlikenin başkente daha yakın ve daha büyük olması",
+    "Balkanlardaki tehlikenin başkente daha yakın olması",
     "Trablusgarp'taki yerel halkın savaşmaktan vazgeçmiş olması",
     "İtalya'nın Balkan devletleriyle birlikte savaşa girmesi",
     "Trablusgarp'ın daha önceden İngiltere'ye bırakılmış olması"
@@ -317,7 +348,7 @@
    "cevap": "A",
    "ilke": "İki cephede birden savaşamayan devlet, başkente yakın tehlikeye öncelik vermiştir.",
    "veri": "Başkente yakın Balkan toprakları tehlikeye girince devlet iki cephede birden savaşmamak için İtalya ile barış yapmış, kuvvetlerini Balkanlara yöneltmiştir.",
-   "sonuc": "Balkanlardaki tehlikenin başkente daha yakın ve daha büyük olması. Cevap A.",
+   "sonuc": "Balkanlardaki tehlikenin başkente daha yakın olması. Cevap A.",
    "celdiriciler": {
     "B": "Barışın nedenini halka bağlar; metinde vazgeçme yoktur, Balkan tehlikesi vardır.",
     "C": "İki savaşın karşı taraflarını birleştirir; İtalya ile barış yapılmıştır.",
@@ -325,7 +356,7 @@
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "no": 7,
    "mantik": "Tip3c",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -333,8 +364,8 @@
    "dil_surum": 2,
    "kurgu": "KG17",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "çeldiriciler tek bakışta eleniyordu",
-   "yama": "384ab6ea"
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "01503742"
   },
   {
    "kalip": "tablolu",
@@ -411,13 +442,39 @@
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "numaralı not kartı",
-    "tarif": "1–4 not.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Emre'nin notları (1911-1912)",
+     "basliklar": [
+      "No",
+      "Not"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Trablusgarp'a Mısır üzerinden gitti."
+      ],
+      [
+       "2",
+       "Tobruk'ta İtalyanlara karşı başarı kazandı."
+      ],
+      [
+       "3",
+       "Uşi Antlaşması ile Trablusgarp İtalya'ya bırakıldı."
+      ],
+      [
+       "4",
+       "Trablusgarp'tan dönünce Hareket Ordusu'na katıldı."
+      ]
+     ],
+     "genislik": [
+      1,
+      7
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "kok": "Emre, Mustafa Kemal'in 1911-1912 yıllarındaki askerlik hayatına ait bilgileri dört not hâlinde yazmıştır. Öğretmeni, notlardan birindeki bilginin tarihî gerçeklerle uyuşmadığını belirtmiştir.\n\n<b>Öğretmenin uyardığı, tarihî gerçeklerle uyuşmayan not hangisidir?</b>",
    "secenekler": [
@@ -427,8 +484,8 @@
     "4"
    ],
    "cevap": "D",
-   "ilke": "Trablusgarp'tan sonra Balkan Savaşları'na katılmıştır; Çanakkale 1915'tedir.",
-   "veri": "Trablusgarp'tan 1912'de dönmüş ve Balkan Savaşı için Gelibolu'da görev almıştır. Çanakkale Cephesi 1915'te açılmıştır; 4 numaralı not hatalıdır.",
+   "ilke": "Trablusgarp'tan dönen Mustafa Kemal, Balkan Savaşı'na katılmıştır; Hareket Ordusu 1909'dadır.",
+   "veri": "1, 2 ve 3 numaralı notlar 1911-1912 olaylarıyla uyumludur. Mustafa Kemal 1912 sonunda Gelibolu'da göreve başlamıştır. Hareket Ordusu ise Trablusgarp Savaşı'ndan iki yıl öncedir; 4 numaralı not hatalıdır.",
    "sonuc": "4. Cevap D.",
    "celdiriciler": {
     "A": "Deniz yolunun açık olduğunu sanır; deniz İtalyan donanmasının denetiminde olduğu için Mısır'dan gidilmiştir.",
@@ -437,18 +494,18 @@
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "no": 9,
-   "gorsel": "gorseller/9.svg",
+   "gorsel": "gorseller/T05_09_g2.svg",
    "mantik": "K10",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA814_T05_09",
    "kurgu": "KG4",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "gerekçeler kısaydı",
-   "yama": "384ab6ea"
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "01503742",
+   "gorsel_islev": "Öğrenci notları yalnız tablodan okur."
   },
   {
    "kalip": "uzun şıklı",
@@ -461,20 +518,20 @@
     "Doğduğu şehir Selanik'in kaybedilmesi ve annesinin İstanbul'a göç etmek zorunda kalması",
     "Gelibolu Yarımadası'nın savunmasında Bolayır bölgesinde görev alması",
     "II. Balkan Savaşı sırasında Edirne'nin yeniden Osmanlı Devleti'ne katılmasına tanık olması",
-    "Arıburnu'nda karaya çıkan İtilaf kuvvetlerine karşı 19. Tümen ile savaşması"
+    "Selanik'ten gelen birliklerle İstanbul'daki 31 Mart ayaklanmasını bastırması"
    ],
    "cevap": "D",
-   "ilke": "Arıburnu çıkarması 1915'te, I. Dünya Savaşı'nda olmuştur.",
-   "veri": "Belgesel 1912-1913 yıllarını anlatır. Arıburnu çıkarması 25 Nisan 1915'te, I. Dünya Savaşı'nda yaşanmıştır; bu döneme giremez.",
-   "sonuc": "Arıburnu'nda karaya çıkan İtilaf kuvvetlerine karşı 19. Tümen ile savaşması. Cevap D.",
+   "ilke": "31 Mart Olayı 1909'dadır; Balkan Savaşları 1912'de başlamıştır.",
+   "veri": "Belgesel 1912-1913 yıllarını anlatır. Hareket Ordusu ayaklanmayı 1909'da bastırmıştır; bu sahne döneme giremez.",
+   "sonuc": "Selanik'ten gelen birliklerle İstanbul'daki 31 Mart ayaklanmasını bastırması. Cevap D.",
    "celdiriciler": {
-    "A": "Selanik'in I. Dünya Savaşı'nda kaybedildiğini sanır; şehir Kasım 1912'de elden çıkmıştır.",
-    "B": "Gelibolu'yu yalnız 1915'le ilişkilendirir; Bolayır'daki görev Balkan Savaşı sırasındadır.",
-    "C": "Edirne'nin geri alınışını Kurtuluş Savaşı'na taşır; şehir Temmuz 1913'te geri alınmıştır."
+    "A": "Selanik'in daha geç kaybedildiğini sanır; şehir Kasım 1912'de elden çıkmıştır.",
+    "B": "Bolayır'daki görevi başka bir savaşa ait sayar; görev Balkan Savaşı sırasındadır.",
+    "C": "Edirne'nin kaybını bilir, geri alındığını bilmez; şehir Temmuz 1913'te geri alınmıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "no": 10,
    "mantik": "K4",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -482,8 +539,8 @@
    "dil_surum": 2,
    "kurgu": "KG8",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "gerekçeler kısaydı",
-   "yama": "384ab6ea"
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "01503742"
   },
   {
    "kalip": "bağlam",
@@ -495,13 +552,13 @@
    "secenekler": [
     "Cumalı'daki tatbikata kaç subay katılmıştır?",
     "Kitapçık, orduda hangi değişikliklere yol açmıştır?",
-    "Cumalı Ordugâhı adlı kitapçığın konusu nereden gelmektedir?",
+    "Cumalı Ordugâhı'nın konusu nereden gelmektedir?",
     "Mustafa Kemal'in ilk askerî eseri hangisidir?"
    ],
    "cevap": "C",
    "ilke": "Bir bilgi, sorunun cevabını içinde bulunduruyorsa o soru için yeterlidir.",
    "veri": "Not, kitapçığın tatbikatta görülenler ve öneriler toplanarak hazırlandığını söyler; konunun kaynağı böylece bellidir.",
-   "sonuc": "Cumalı Ordugâhı adlı kitapçığın konusu nereden gelmektedir?. Cevap C.",
+   "sonuc": "Cumalı Ordugâhı'nın konusu nereden gelmektedir?. Cevap C.",
    "celdiriciler": {
     "A": "Tatbikattan söz edilmesini yeterli bulur; notta katılanların sayısı yoktur.",
     "B": "Önerilerin uygulandığını varsayar; not kitapçığın sonucunu anlatmaz.",
@@ -509,7 +566,7 @@
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "no": 11,
    "mantik": "H1",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -517,9 +574,9 @@
    "dil_surum": 2,
    "kurgu": "KG9",
    "baglam_alani": "araştırma sorusu",
-   "duzeltme": "yenile",
-   "duzeltme_nedeni": "olgu-yorum ayırma kalıbı fazlaydı",
-   "yama": "384ab6ea"
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "01503742"
   },
   {
    "kalip": "uzun şıklı",
@@ -527,25 +584,25 @@
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Mustafa Kemal, Arıburnu'nda yaşanan muharebeleri sonradan ayrıntılı bir rapor hâlinde yazdı. Bu raporda yapılan doğru hamleleri, karşılaşılan güçlükleri ve çıkarılması gereken dersleri kayda geçirdi.\n\n<b>Aşağıdaki örneklerin hangisinde, Mustafa Kemal'in Arıburnu raporunda olduğu gibi yaşanan deneyimden ders çıkarma çabası görülür?</b>",
+   "kok": "Mustafa Kemal, 1911'de Selanik'te bir piyade alayının eğitimiyle ilgilenirken her tatbikattan sonra subayları topladı. Yapılan doğru hareketleri ve hataları onlarla konuştu, sonraki tatbikatı buna göre hazırladı.\n\n<b>Aşağıdaki örneklerin hangisinde, bu tatbikatlardaki gibi yaşanan deneyimden ders çıkarma çabası görülür?</b>",
    "secenekler": [
-    "Bir öğrencinin, sınavda yaptığı yanlışları gizleyip yalnız doğrularını ailesine göstermesi",
-    "Bir takım kaptanının, oynadıkları maçın kaydını izleyip iyi ve hatalı hareketleri not alarak sonraki maçlara bu notlarla hazırlanması",
+    "Bir öğrencinin, sınavda yaptığı yanlışları gizleyip yalnız doğru cevaplarını ailesine göstermesi",
+    "Bir takım kaptanının, maç kaydını izleyip hataları not alarak sonraki maça buna göre hazırlanması",
     "Bir takımın, kazandığı maçın fotoğraflarını albümde toplayarak kulüp odasında sergilemesi",
     "Bir öğrencinin, sunumdan sonra arkadaşlarının övgülerini defterine tek tek yazması"
    ],
    "cevap": "B",
-   "ilke": "Yaşananları kayda geçirip ders çıkarmak ve geleceğe hazırlanmak.",
-   "veri": "Raporda doğru hamleler, güçlükler ve dersler birlikte yer alır. Kaptan da iyi ve hatalı hareketleri yazıp sonraki maça hazırlanır.",
-   "sonuc": "Bir takım kaptanının, oynadıkları maçın kaydını izleyip iyi ve hatalı hareketleri not alarak sonraki maçlara bu notlarla hazırlanması. Cevap B.",
+   "ilke": "Deneyimden ders çıkarmak, hatayı belirleyip sonraki çalışmayı buna göre değiştirmektir.",
+   "veri": "Tatbikatta doğrular ve hatalar konuşulmuş, sonraki tatbikat buna göre hazırlanmıştır. Kaptan da maçtaki hataları belirleyip hazırlığını değiştirmektedir.",
+   "sonuc": "Maç kaydından hataları not alıp hazırlanan kaptan aynı yolu izlemiştir. Cevap B.",
    "celdiriciler": {
-    "A": "Sınavın değerlendirilmesine bakar; güçlükleri kaydedip ders çıkarma yoktur.",
+    "A": "Sınavın değerlendirilmesine bakar; hatalar incelenmemiş, saklanmıştır.",
     "C": "Kayda geçirmeyi yeterli bulur; albüm anıyı saklar, hatalardan ders çıkarmaz.",
-    "D": "Not almaya bakar; yalnız olumlu sözler yazılmış, güçlükler incelenmemiştir."
+    "D": "Not almaya bakar; yalnız olumlu sözler yazılmış, hatalar incelenmemiştir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "no": 12,
    "mantik": "Tip3k",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -553,8 +610,8 @@
    "dil_surum": 2,
    "kurgu": "KG14",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "çeldiriciler tek bakışta eleniyordu",
-   "yama": "384ab6ea"
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "01503742"
   },
   {
    "kalip": "tablolu",
@@ -596,13 +653,13 @@
    "secenekler": [
     "Avrupa orduları tatbikatları nasıl yapıyordu?",
     "Yabancı bir orduyu gözlemlemek Mustafa Kemal'e ne kattı?",
-    "Bir ülkenin meclisindeki tartışmalar aylar içinde nasıl değişti?",
+    "Bir ülkenin meclisindeki tartışmalar zamanla nasıl değişti?",
     "Osmanlı Devleti yurt dışına neden subay gönderdi?"
    ],
    "cevap": "C",
    "ilke": "Yalnız bir kaynağın cevaplayabileceği soru, o kaynağın ötekinde bulunmayan özelliğine dayanır.",
    "veri": "Meclis yalnız Sofya sütunundadır; değişimi aylarca izlemek de ancak bir yıldan uzun süren görevde mümkündür.",
-   "sonuc": "Bir ülkenin meclisindeki tartışmalar aylar içinde nasıl değişti?. Cevap C.",
+   "sonuc": "Bir ülkenin meclisindeki tartışmalar zamanla nasıl değişti?. Cevap C.",
    "celdiriciler": {
     "A": "Avrupa'yı iki görevin ortak konusu sayar; manevra alanı Pikardi'dir.",
     "B": "Sofya'daki ordu gözlemini görür; bu soruya Pikardi görevi de cevap verir.",
@@ -610,7 +667,7 @@
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "no": 13,
    "gorsel": "gorseller/T05_13_g2.svg",
    "mantik": "K5",
@@ -620,52 +677,89 @@
    "kurgu": "KG8",
    "baglam_alani": "iki yurt dışı görevi",
    "gorsel_islev": "Görevlerin süresi, yeri ve konusu yalnız tabloda karşılaştırılmıştır.",
-   "duzeltme": "yenile",
-   "duzeltme_nedeni": "boş küme kalıbı ve benzer şema tekrar ediyordu",
-   "yama": "384ab6ea"
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "01503742"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "eşleştirme",
    "zorluk": "zor",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "eşleştirme tablosu",
-    "tarif": "Dört rütbe/unvan, dört durum.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Temsilî kaynaklar (1912)",
+     "basliklar": [
+      "No",
+      "Kaynak",
+      "İçeriği"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Osmanlı subayının günlüğü",
+       "Bir gece baskınını anlatıyor."
+      ],
+      [
+       "2",
+       "Osmanlı karargâhının telgrafı",
+       "Cephane ve ilaç istiyor."
+      ],
+      [
+       "3",
+       "İtalyan gazetesinin haberi",
+       "Aynı baskını anlatıyor."
+      ],
+      [
+       "4",
+       "Derne çevresinin haritası",
+       "Tepeleri ve kuyuları gösteriyor."
+      ]
+     ],
+     "genislik": [
+      1,
+      5,
+      5
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in askerlik hayatında aldığı bazı rütbe ve unvanlar ile bunları kazandığı durumlar, bir sınav hazırlık föyünde iki sütun hâlinde karışık olarak verilmiştir.\n\n<b>Föydeki rütbe ve unvanlar kazanıldıkları durumlarla eşleştirildiğinde hangi sonuç bulunur?</b>",
+   "kok": "Bir araştırmacı, “Derne'deki savaşı iki taraf nasıl anlattı?” sorusuna cevap aramaktadır. Elindeki temsilî kaynaklar tabloda verilmiştir.\n\n<b>Araştırmacının sorusunu cevaplaması için hangi iki kaynağı birlikte kullanması gerekir?</b>",
    "secenekler": [
-    "I-b, II-d, III-c, IV-a",
-    "I-d, II-b, III-a, IV-c",
-    "I-b, II-a, III-d, IV-c",
-    "I-b, II-d, III-a, IV-c"
+    "1 ve 2",
+    "1 ve 3",
+    "2 ve 4",
+    "3 ve 4"
    ],
-   "cevap": "D",
-   "ilke": "Harp Akademisi mezuniyeti kurmay yüzbaşılık, Çanakkale Anafartalar Kahramanı unvanı, generallik paşalık, 1918 Yıldırım Orduları komutanlığıdır.",
-   "veri": "I-b, II-d, III-a, IV-c.",
-   "sonuc": "Cevap I-b, II-d, III-a, IV-c. Cevap D.",
+   "cevap": "B",
+   "ilke": "Bakış açılarını karşılaştırmak için her taraftan, savaşı anlatan birer kaynak gerekir.",
+   "veri": "1 Osmanlı subayının, 3 İtalyan gazetesinin anlatımıdır. 2 yine Osmanlı tarafındandır; 4 anlatım içermez.",
+   "sonuc": "1 ve 3. Cevap B.",
    "celdiriciler": {
-    "A": "Paşalık ile Yıldırım Orduları karıştırılmış.",
-    "B": "Kurmay yüzbaşı ile Anafartalar karıştırılmış.",
-    "C": "Anafartalar ile paşalık karıştırılmış."
+    "A": "Aynı günlerde yazılmış iki kaynak seçer; ikisi de Osmanlı tarafına aittir.",
+    "C": "Cephenin yazılı ve çizili belgesini yeterli bulur; İtalyan tarafının anlatımı eksiktir.",
+    "D": "İtalyan kaynağını bulur; harita bir tarafın savaşı nasıl anlattığını göstermez."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 14,
-   "gorsel": "gorseller/14.svg",
+   "gorsel": "gorseller/T05_14_g2.svg",
    "mantik": "K6",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "kurgu": "KG12",
-   "duzeltme": "birak"
+   "kurgu": "KG9",
+   "duzeltme": "yenile",
+   "baglam_alani": "kaynak seçimi",
+   "gorsel_islev": "Öğrenci kaynakların sahibini ve içeriğini yalnız tablodan alır.",
+   "sira_sabit": true,
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "01503742"
   }
  ]
 }

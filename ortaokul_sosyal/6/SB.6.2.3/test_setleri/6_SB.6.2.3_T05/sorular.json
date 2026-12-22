@@ -14,44 +14,69 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "grafikli + işlem",
-   "kok": "Türk Dünyası Haftası'ndaki etkinliklere katılan öğrenci sayıları resimli bir grafikle okul bültenine konuyor.\n\nBültendeki grafiğe göre yemek ve çay etkinliğine katılanlar, halk müziği etkinliğine katılanlardan kaç kişi fazladır?",
+   "kalip": "grafikli + ek koşul",
+   "kok": "Azerbaycanlı bir halk oyunları topluluğu, bir festivalin en çok ziyaretçi gelen gününde gösteri yapmak istemektedir. Ancak topluluğun cumartesi günü başka bir şehirde gösterisi vardır.\n\n<b>Topluluk festivalde hangi gün sahneye çıkmalıdır?</b>",
    "secenekler": [
-    "5",
-    "10",
-    "15",
-    "35"
+    "Cuma",
+    "Cumartesi",
+    "Pazar",
+    "Pazartesi"
    ],
-   "cevap": "A",
-   "ilke": "Resimli grafikte simge sayısı anahtardaki değerle çarpılır.",
+   "cevap": "C",
+   "ilke": "Karar verirken grafikteki veri ile metindeki koşul birlikte değerlendirilir.",
    "veri": "",
-   "sonuc": "Yemek ve çay 3,5 simge (35), halk müziği 3 simge (30) öğrencidir. 35 − 30 = 5. Cevap A.",
+   "sonuc": "En çok ziyaretçi cumartesi (300) gelir ama topluluk o gün gelemez. Kalan günler içinde en çok ziyaretçi 260 ile pazar günüdür. Cevap C.",
    "celdiriciler": {
-    "B": "Yarım simge 10 öğrenci sayılmıştır.",
-    "C": "Kitap okuma ile otağ sergisi arasındaki farktır.",
-    "D": "Bu, yemek ve çay etkinliğine katılanların sayısıdır."
+    "A": "Cumartesiden bir önceki günü seçer; pazar günü daha çok ziyaretçi vardır.",
+    "B": "En uzun sütunu seçer; topluluğun o gün başka şehirde olduğunu atlar.",
+    "D": "Cumartesiden sonraki boş günü düşünür; ziyaretçi en az o gündür."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T03",
-   "gorsel": "gorseller/T05_01.svg",
+   "gorsel": "gorseller/T05_01_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "resimli grafik",
-    "tarif": "Türk Dünyası Haftası (V06)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Festivale gelen ziyaretçi sayısı",
+     "x": [
+      "Cuma",
+      "Cumartesi",
+      "Pazar",
+      "Pazartesi"
+     ],
+     "seriler": {
+      "Ziyaretçi": [
+       120,
+       300,
+       260,
+       90
+      ]
+     },
+     "birim": "kişi"
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 1,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "baglam_alani": "konser planı",
+   "gorsel_islev": "Öğrenci günlük ziyaretçi sayılarını yalnız grafikten okur.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "orta",
@@ -60,7 +85,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + harita",
-   "kok": "Bir haritada Ankara'dan Türk devletlerinin başkentlerine uzanan uçuş çizgileri gösteriliyor ve başkentler numaralandırılıyor. Kazakistan'dan Büyük Öğrenci Projesi ile Türkiye'ye gelen Aliya, ülkesinin başkentinden uçağa biniyor.\n\nAliya'nın yola çıktığı başkent haritada kaç numarayla gösterilmiştir?",
+   "kok": "Bir haritada Ankara'dan Türk devletlerinin başkentlerine uzanan uçuş çizgileri gösteriliyor ve başkentler numaralandırılıyor. Kazakistan'dan Büyük Öğrenci Projesi ile Türkiye'ye gelen Aliya, ülkesinin başkentinden uçağa biniyor.\n\n<b>Aliya'nın yola çıktığı başkent haritada kaç numarayla gösterilmiştir?</b>",
    "secenekler": [
     "1",
     "2",
@@ -96,7 +121,9 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -105,7 +132,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + kavram",
-   "kok": "Bir zaman şeridinde Türkiye'nin Türk dünyasıyla yaptığı kültürel iş birlikleri sıralanıyor. Şeridin son örneği, radyo ve televizyon gibi araçlarla yapılan ortak yayınlar.\n\nZaman şeridinin son örneğine uygun çalışma hangisidir?",
+   "kok": "Bir zaman şeridinde Türkiye'nin Türk dünyasıyla yaptığı kültürel iş birlikleri sıralanıyor. Şeridin son örneği, radyo ve televizyon gibi araçlarla yapılan ortak yayınlar.\n\n<b>Zaman şeridinin son örneğine uygun çalışma hangisidir?</b>",
    "secenekler": [
     "Ortak ders kitabı çalışmaları",
     "TÜRKSOY'un kurulması",
@@ -117,11 +144,11 @@
    "veri": "",
    "sonuc": "TRT Avaz Türk dünyasına yönelik yayın yapan bir televizyon kanalıdır; ortak yayınlara örnektir. Cevap D.",
    "celdiriciler": {
-    "B": "TÜRKSOY bir kültür teşkilatıdır.",
+    "B": "Kültür teşkilatını yayın kuruluşu sanır; TÜRKSOY şeridin ikinci örneğidir.",
     "C": "Büyük Öğrenci Projesi eğitim alanındadır.",
     "A": "Ortak ders kitapları şeridin üçüncü örneğidir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3e",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -141,7 +168,11 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "orta",
@@ -150,7 +181,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + yeniden ifade",
-   "kok": "Zeynep ve Can kütüphanede ödev hazırlarken bir kaynakta şu cümleyi buluyor: \"Türk dünyası için hazırlanan ortak tarih kitabı, Türk devletlerinden tarihçilerin birlikte çalışmasıyla oluşturulmuştur.\"\n\nCan bu cümleyi ödevine kendi sözleriyle yazacak. Hangi seçenek cümlenin anlamını değiştirmeden aktarmaktadır?",
+   "kok": "Zeynep ve Can kütüphanede ödev hazırlarken bir kaynakta şu cümleyi buluyor: \"Türk dünyası için hazırlanan ortak tarih kitabı, Türk devletlerinden tarihçilerin birlikte çalışmasıyla oluşturulmuştur.\"\n\n<b>Can bu cümleyi ödevine kendi sözleriyle yazacak. Hangi seçenek cümlenin anlamını değiştirmeden aktarmaktadır?</b>",
    "secenekler": [
     "Türk devletlerinin tarihçileri ortak bir tarih dergisi çıkarmak için birlikte çalışmıştır.",
     "Ortak tarih kitabını Türk devletlerinden tek bir tarihçi hazırlamıştır.",
@@ -186,7 +217,9 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -195,7 +228,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "tablolu + hata bulma",
-   "kok": "Selin, Türk dünyasının ortak kültürüyle ilgili bazı kavramları numaralı satırlarla açıklayan bir tablo hazırlıyor.\n\nSelin'in tablosunun hangi satırında hata vardır?",
+   "kok": "Selin, Türk dünyasının ortak kültürüyle ilgili bazı kavramları numaralı satırlarla açıklayan bir tablo hazırlıyor.\n\n<b>Selin'in tablosunun hangi satırında hata vardır?</b>",
    "secenekler": [
     "1",
     "2",
@@ -231,7 +264,9 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -239,44 +274,75 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + hata bulma",
-   "kok": "Mert, Türkiye'nin Türk dünyasıyla kültürel iş birliği alanlarını ve örneklerini bir kavram haritasına yazıyor.\n\nMert'in kavram haritasının hangi dalında yanlış bir örnek verilmiştir?",
+   "kalip": "tablolu + eksik bilgi",
+   "kok": "Bir sınıf, Türk dünyasıyla spor alanında bir proje hazırlamış ve planını velilere göndermiştir. Veliler, çocuklarıyla şenliğe gelmek istemektedir.\n\n<b>Velilerin gelebilmesi için plana hangi bilgi eklenmelidir?</b>",
    "secenekler": [
-    "Eğitim",
-    "Dil",
-    "Yayın",
-    "Kültür ve sanat"
+    "Okçuluğun kaç yıllık bir gelenek olduğu",
+    "Şenliğin yapılacağı gün ve saat",
+    "Katılan ülkelerin başkentleri ve nüfusları",
+    "Yarışacak sporcuların okul numaraları"
    ],
    "cevap": "B",
-   "ilke": "Gümrük anlaşmaları ekonomik iş birliğidir.",
+   "ilke": "Bir projenin planında amaç, alan, katılımcı, yer ve zaman bulunmalıdır.",
    "veri": "",
-   "sonuc": "Gümrük anlaşması ekonomik bir iş birliğidir; dil alanına örnek değildir. Cevap B.",
+   "sonuc": "Planda projenin adı, alanı, katılımcıları ve yeri vardır; zamanı yoktur. Veliler günü ve saati bilmeden şenliğe gelemez. Cevap B.",
    "celdiriciler": {
-    "C": "Ortak TV kanalı yayın alanına örnektir.",
-    "D": "Ortak tiyatro kültür ve sanat alanına örnektir.",
-    "A": "Burslu öğrenciler eğitim alanına örnektir."
+    "A": "Sporu tanıtır; velinin nereye, ne zaman geleceğini açıklamaz.",
+    "C": "Ülkeler hakkında bilgi verir; katılmayı kolaylaştırmaz.",
+    "D": "Yarışma düzeni için gerekebilir; velinin gelişiyle ilgisi yoktur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3h",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T05_06.svg",
+   "gorsel": "gorseller/T05_06_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "kavram haritası",
-    "tarif": "Hatalı dal",
-    "kaynak": "kod (svg)",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Proje planı",
+     "basliklar": [
+      "Bölüm",
+      "Yazılan bilgi"
+     ],
+     "satirlar": [
+      [
+       "Projenin adı",
+       "Aynı Yayın İzinde Okçuluk Şenliği"
+      ],
+      [
+       "Alanı",
+       "Spor"
+      ],
+      [
+       "Katılımcılar",
+       "Türkiye, Kazakistan ve Kırgızistan"
+      ],
+      [
+       "Yeri",
+       "İlçe stadı"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 6,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "baglam_alani": "proje planı",
+   "gorsel_islev": "Öğrenci planda bulunan ve bulunmayan bilgileri yalnız tablodan belirler.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "orta",
@@ -285,23 +351,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + bilgi",
-   "kok": "Bir radyo programında Türk Dünyası Kültür Başkenti uygulaması anlatılıyor ve şu bilgiler veriliyor:\n\nI. Kültür başkenti TÜRKSOY tarafından seçilir.\nII. Seçilen şehir o yıl kültür ve sanat etkinliklerine ev sahipliği yapar.\nIII. Seçilen şehir bulunduğu ülkenin yeni başkenti olur.\n\nProgramda verilen bilgilerden hangileri doğrudur?",
+   "kok": "Bir radyo programında Türk Dünyası Kültür Başkenti uygulaması için şu bilgiler verilmiştir:\nI. Kültür başkenti TÜRKSOY tarafından seçilir.\nII. Seçilen şehir o yıl kültür ve sanat etkinliklerine ev sahipliği yapar.\nIII. Bir kez seçilen şehir bu görevi sonraki yıllarda da sürdürür.\n\n<b>Bu bilgilerden hangileri doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
-    "Yalnız III",
+    "I ve III",
     "II ve III",
     "I ve II"
    ],
    "cevap": "D",
    "ilke": "Kültür başkenti bir kültürel unvandır.",
    "veri": "",
-   "sonuc": "Kültür başkentini TÜRKSOY seçer (I); şehir o yıl etkinliklere ev sahipliği yapar (II). Ülkenin başkenti değişmez (III). Cevap D.",
+   "sonuc": "Kültür başkentini TÜRKSOY seçer (I); şehir o yıl etkinliklere ev sahipliği yapar (II). Ertesi yıl başka bir şehir seçildiği için görev sürekli değildir (III). Cevap D.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "B": "III yanlıştır.",
-    "C": "III yanlıştır."
+    "A": "Seçimi bilir, şehrin etkinliklere ev sahipliği yaptığını atlar.",
+    "B": "Unvanın her yıl başka şehre geçtiğini bilmez.",
+    "C": "Seçimi TÜRKSOY'un yaptığını bilmez, unvanı sürekli sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip1",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -311,7 +377,11 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "III. öncül T02 ve T04'teki yanılgının aynısıydı",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "kolay",
@@ -319,24 +389,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kalip": "olumsuz + ilişki",
-   "kok": "Türkiye ile Türk devletleri arasındaki kültürel bağlar çeşitli çalışmalarla güçleniyor. Bir öğrenci bu çalışmaları listelerken bağları zayıflatacak bir durumu da yazıyor.\n\nAşağıdakilerden hangisi kültürel bağların güçlenmesine katkı sağlayan çalışmalardan biri DEĞİLDİR?",
+   "kalip": "bağlam + çürüten örnek",
+   "kok": "Bir öğrenci, “Türk dünyasıyla kültürel iş birliklerini devlet kurumları yürütür, başkaları yürütemez.” demiştir.\n\n<b>Hangi örnek bu genellemenin yanlış olduğunu gösterir?</b>",
    "secenekler": [
-    "Türk devletleriyle iletişimin kesilmesi",
-    "Ortak müzik festivalleri düzenlenmesi",
-    "Ortak kitaplar yayımlanması",
-    "Karşılıklı sanatçı ziyaretleri yapılması"
+    "TİKA'nın bir müzenin kurulmasına destek vermesi",
+    "YTB'nin üniversite öğrencilerine burs sağlaması",
+    "TRT Avaz'ın Türk dünyasına yayın yapması",
+    "İki ülkeden müzikseverlerin kendi aralarında koro kurması"
    ],
-   "cevap": "A",
-   "ilke": "İletişim ve ortak çalışmalar kültürel bağları güçlendirir.",
+   "cevap": "D",
+   "ilke": "Kültürel iş birliğine kurumlar kadar vatandaşlar da katkı verebilir.",
    "veri": "",
-   "sonuc": "İletişimin kesilmesi bağları zayıflatır; katkı sağlamaz. Cevap A.",
+   "sonuc": "Koroyu iki ülkeden vatandaşlar kendi istekleriyle kurmuştur. Bu örnek, iş birliğini devlet kurumlarından başka kişilerin de yürütebildiğini gösterir. Cevap D.",
    "celdiriciler": {
-    "B": "Festivaller halkları bir araya getirir.",
-    "C": "Ortak kitaplar ortak kültürü yaşatır.",
-    "D": "Ziyaretler tanışmayı sağlar."
+    "A": "İş birliğine örnektir; TİKA bir devlet kurumudur, genellemeye uyar.",
+    "B": "Yararlanan öğrencilere bakar; bursu veren devlet kurumudur.",
+    "C": "Televizyonu özel girişim sanır; TRT bir kamu kuruluşudur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -346,7 +416,12 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "baglam_alani": "iş birliğini kim yapar",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "“değildir” kalıbı altı sette vardı, doğru şık okumadan bulunuyordu",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "orta",
@@ -355,23 +430,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + dönüştürme",
-   "kok": "TÜRKSOY'un amacı, Türk dünyasının ortak kültür ve sanatını korumak, tanıtmak ve gelecek kuşaklara aktarmaktır. Defne bu amacı bir afiş sloganına dönüştürmek istiyor.\n\nDefne'nin afişi için önerilen sloganlardan hangisi amacın anlamını korumaktadır?",
+   "kok": "TÜRKSOY'un amacı, Türk dünyasının ortak kültür ve sanatını korumak, tanıtmak ve gelecek kuşaklara aktarmaktır. Defne bu amacı bir afiş sloganına dönüştürmek istiyor.\n\n<b>Defne'nin afişi için önerilen sloganlardan hangisi amacın anlamını korumaktadır?</b>",
    "secenekler": [
-    "Ortak sınırlarımızı birlikte çiziyoruz!",
-    "Her ülke yalnızca kendi kültürünü tanısın!",
-    "Ortak mirasımızı yaşatıyor, dünyaya tanıtıyor, çocuklarımıza bırakıyoruz!",
-    "Ortak kültürümüzü koruyoruz, onu kimseyle paylaşmıyoruz!"
+    "Mirasımızı müzelerde saklıyor, onu herkesten koruyoruz!",
+    "Her ülkenin sanatını tek bir sanatta birleştiriyoruz!",
+    "Ortak mirası yaşatıyor, dünyaya ve yarınlara taşıyoruz!",
+    "Ortak kültürümüzü dünyaya satıyor, kazanç sağlıyoruz!"
    ],
    "cevap": "C",
    "ilke": "Bir bilgi farklı bir biçime dönüştürülürken anlamı korunmalıdır.",
    "veri": "",
-   "sonuc": "Yaşatmak korumayı, dünyaya tanıtmak tanıtmayı, çocuklara bırakmak gelecek kuşaklara aktarmayı anlatır; slogan amaçla aynı anlamı taşır. Cevap C.",
+   "sonuc": "Yaşatmak korumayı, dünyaya taşımak tanıtmayı, yarınlara taşımak gelecek kuşaklara aktarmayı anlatır; slogan üç amacı da taşır. Cevap C.",
    "celdiriciler": {
-    "B": "TÜRKSOY ortak kültürü tanıtır; yalnızca kendi kültürünü değil.",
-    "D": "Amaç kültürü tanıtmak ve aktarmaktır; paylaşmamak amaçla çelişir.",
-    "A": "TÜRKSOY sınırlarla ilgili değildir."
+    "A": "Korumayı bulur; tanıtma ve aktarma eksiktir, amaçla çelişir.",
+    "B": "Ortak kültürü aynılaşma sanır; amaç farklılıkları yok etmek değildir.",
+    "D": "Tanıtmayı ticaret olarak yorumlar; amaç kültürel mirası yaşatmaktır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4d",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -391,7 +466,11 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "orta",
@@ -400,23 +479,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + varsayım",
-   "kok": "Ankara'dan Türk devletlerinin başkentlerine doğrudan uçuşlar yapılıyor. Öğrenciler, sanatçılar ve bilim insanları bu uçuşlarla kolayca seyahat edebiliyor.\n\nBu doğrudan uçuşlar olmasaydı ne zorlaşırdı?",
+   "kok": "Ankara'dan Türk devletlerinin başkentlerine doğrudan uçuşlar yapılmaktadır. Öğrenciler, sanatçılar ve bilim insanları bu uçuşlardan yararlanmaktadır.\n\n<b>Doğrudan uçuşlar yapılmasaydı ne değişirdi?</b>",
    "secenekler": [
-    "Öğrenci ve sanatçı ziyaretlerinin zorlaşması",
-    "Türk devletleriyle bütün kültürel iş birliklerinin sona ermesi",
-    "Sanatçıların Türk devletlerine daha sık gitmesi",
-    "Türkiye ile Türk devletleri arasındaki yolculukların kısalması"
+    "Öğrenci ve sanatçıların ziyaretleri zorlaşırdı.",
+    "Ortak televizyon yayınları izlenemezdi.",
+    "Türkçedeki ortak kelimeler azalırdı.",
+    "Türk devletleri kültür başkenti seçemezdi."
    ],
    "cevap": "A",
    "ilke": "Ulaşım olanakları kültürel iş birliklerini kolaylaştırır.",
    "veri": "",
    "sonuc": "Doğrudan uçuşlar seyahati kolaylaştırır; bunlar olmasaydı öğrenci ve sanatçı ziyaretleri zorlaşırdı. Cevap A.",
    "celdiriciler": {
-    "B": "Uçuşlar olmasa da ortak yayın gibi başka iş birlikleri sürerdi.",
-    "C": "Doğrudan uçuşlar olmasaydı ziyaretler artmaz, azalırdı.",
-    "D": "Doğrudan uçuşlar olmasaydı yolculuklar kısalmaz, uzardı."
+    "B": "Bütün iş birliklerini uçuşa bağlar; yayın için yolculuk gerekmez.",
+    "C": "İletişimin azalmasını dile yansıtır; ortak kelimeler çok eskiye dayanır.",
+    "D": "Toplantı ve etkinliği uçuşa bağlar; seçim başka yollarla da yapılabilir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -426,7 +505,11 @@
    "no": 10,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG5",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "zor",
@@ -435,23 +518,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı + bağlam",
-   "kok": "Şehri Türk Dünyası Kültür Başkenti seçilen Nehir, bu haberi sevinçle ailesine anlatıyor.\n\nBu durumun Nehir gibi bir öğrenci için anlamını en iyi açıklayan ifade hangisidir?",
+   "kok": "Şehri Türk Dünyası Kültür Başkenti seçilen Nehir, bu haberi sevinçle ailesine anlatıyor.\n\n<b>Bu durumun Nehir gibi bir öğrenci için anlamını en iyi açıklayan ifade hangisidir?</b>",
    "secenekler": [
-    "Öğrenci yıl boyunca şehrinde düzenlenen etkinliklerde Türk dünyasının farklı ülkelerinden sanatçıları ve kültürlerini tanıma fırsatı bulur.",
-    "Öğrenci yıl boyunca yalnızca kendi şehrinin geleneklerini tanıtan etkinliklere katılır ve kendi kültürünü daha iyi öğrenir.",
-    "Öğrenci şehrine gelen turistlerin artmasıyla şehrinin ekonomisinin geliştiğini görür ve ticaretle ilgili bilgi edinir.",
-    "Öğrenci, şehrinin o yıl Türk dünyasındaki bütün ülkelerin ortak başkenti olarak yönetildiğini öğrenir."
+    "Şehrindeki etkinliklerde Türk dünyasından sanatçıları ve onların kültürlerini tanıma fırsatı bulur.",
+    "Etkinliklerde kendi şehrinin geleneklerini öğrenir, öteki ülkelerin kültürünü tanımak için yurt dışına gider.",
+    "Şehrine gelen turistlerin artmasıyla ailesinin iş yerinin daha çok kazandığını görür.",
+    "Şehrinin o yıl Türk devletlerinin toplantı ve yönetim merkezi olduğunu öğrenir."
    ],
    "cevap": "A",
    "ilke": "Kültür başkentlerinde Türk dünyasından sanatçıların katıldığı etkinlikler yapılır.",
    "veri": "",
    "sonuc": "Kültür başkentinde yıl boyunca Türk dünyasından sanatçıların katıldığı etkinlikler düzenlenir; öğrenci farklı kültürleri tanıma fırsatı bulur. Cevap A.",
    "celdiriciler": {
-    "B": "Etkinlikler yalnızca o şehrin değil, Türk dünyasının kültürlerini tanıtır.",
-    "C": "Bu ekonomik bir sonuçtur; unvanın anlamı kültüreldir.",
-    "D": "Kültür başkenti bir unvandır; şehir ülkelerin ortak başkenti olmaz."
+    "B": "Etkinlikleri yerel sanır; öteki ülkelerin sanatçıları o şehre gelir.",
+    "C": "Olabilecek ekonomik bir sonuçtur; unvanın öğrenci için anlamı kültüreldir.",
+    "D": "“Başkent” sözcüğünü yönetim merkezi olarak anlar; bu bir kültür unvanıdır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3f",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -461,7 +544,11 @@
    "no": 11,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiricilerde “yalnızca” ele veriyordu",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "kolay",
@@ -470,7 +557,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + kavram",
-   "kok": "İki ya da daha fazla devletin ortak amaçlar için kurduğu ve birlikte yönettiği kuruluşlara verilen ad hangisidir? TÜRKSOY da bu kuruluşlardan biridir.",
+   "kok": "TÜRKSOY gibi bazı kuruluşları, iki ya da daha fazla devlet ortak amaçlar için kurar ve birlikte yönetir.\n\n<b>Bu tür kuruluşlara ne ad verilir?</b>",
    "secenekler": [
     "Sivil toplum kuruluşu",
     "Uluslararası kuruluş",
@@ -486,7 +573,7 @@
     "D": "Bakanlık tek bir devletin yönetim birimidir.",
     "A": "Sivil toplum kuruluşlarını devletler değil, vatandaşlar kurar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -496,7 +583,11 @@
    "no": 12,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "soru cümlesi sonda değildi",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "orta",
@@ -505,7 +596,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + işlem",
-   "kok": "Bir kitap fuarının düzenleyicileri, satılan Türk dünyası kitaplarının türlerine göre sayılarını bir grafikte açıklıyor.\n\nFuar grafiğine göre masal ve destan kitaplarının toplamı, roman ve şiir kitaplarının toplamından kaç fazladır?",
+   "kok": "Bir kitap fuarının düzenleyicileri, satılan Türk dünyası kitaplarının türlerine göre sayılarını bir grafikte açıklıyor.\n\n<b>Fuar grafiğine göre masal ve destan kitaplarının toplamı, roman ve şiir kitaplarının toplamından kaç fazladır?</b>",
    "secenekler": [
     "20",
     "30",
@@ -517,11 +608,11 @@
    "veri": "",
    "sonuc": "Masal + destan = 45 + 30 = 75. Roman + şiir = 25 + 20 = 45. 75 − 45 = 30. Cevap B.",
    "celdiriciler": {
-    "A": "Masal ile roman arasındaki farktır.",
-    "C": "Roman ve şiir toplamıdır.",
-    "D": "Masal ve destan toplamıdır."
+    "A": "Dört tür yerine yalnız masal ile romanı karşılaştırır.",
+    "C": "Roman ve şiirin toplamını bulur, karşılaştırmayı yapmaz.",
+    "D": "Masal ve destanın toplamını bulur, çıkarmayı yapmaz."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -541,7 +632,11 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "ec7650c5"
   },
   {
    "zorluk": "kolay",
@@ -550,23 +645,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + tamamlama",
-   "kok": "Türk devletlerinden sanatçıların ortak bir müzik albümü hazırlama süreci dört kutulu bir akış şemasıyla anlatılıyor. Üçüncü kutu boş bırakılmış.\n\nAlbüm sürecini anlatan şemada soru işaretli kutuya ne yazılmalıdır?",
+   "kok": "Türk devletlerinden sanatçıların ortak bir müzik albümü hazırlama süreci dört kutulu bir akış şemasıyla anlatılıyor. Üçüncü kutu boş bırakılmış.\n\n<b>Albüm sürecini anlatan şemada soru işaretli kutuya ne yazılmalıdır?</b>",
    "secenekler": [
-    "Sanatçılar ülkelerine döner",
-    "Albüm fikri ortaya atılır",
-    "Şarkılar birlikte kaydedilir",
-    "Radyo yayını durdurulur"
+    "Sanatçılar albüme davet edilir.",
+    "Albüme katılacak ülkeler seçilir.",
+    "Şarkılar birlikte kaydedilir.",
+    "Dinleyicilerin görüşleri toplanır."
    ],
    "cevap": "C",
    "ilke": "Bir iş birliği fikir, buluşma, ortak ürün ve paylaşım aşamalarıyla ilerler.",
    "veri": "",
    "sonuc": "Sanatçılar buluştuktan sonra şarkıları birlikte kaydeder; ardından albüm radyoda çalınır. Cevap C.",
    "celdiriciler": {
-    "B": "Fikir ilk aşamadır.",
-    "D": "Son kutuda albüm radyoda çalınmaktadır.",
-    "A": "Sanatçılar ülkelerine dönerse ortak ürün oluşmaz."
+    "A": "Daveti buluşmadan sonraya koyar; davet 2. adımdan önce olmalıdır.",
+    "B": "Hazırlık adımını üretim adımı sanır; buluşmadan önce yapılır.",
+    "D": "Paylaşımdan sonraki adımı öne alır; albüm henüz çalınmamıştır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3i",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -586,7 +681,11 @@
    "no": 14,
    "ogrenme_ciktisi": "SB.6.2.3 Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
    "kaynak": "Program SB.6.2.3 · Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "ec7650c5"
   }
  ],
  "set_no": "T05"

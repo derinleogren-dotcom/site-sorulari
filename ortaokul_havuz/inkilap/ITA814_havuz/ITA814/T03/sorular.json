@@ -67,7 +67,7 @@
     "durum": "cizildi",
     "cizen": "Claude (vektorkit)"
    },
-   "kok": "Bir askerî müzede canlandırılan karargâhın yanında şu temsilî anı yer almaktadır: “Komutanımız, bir harekâttan önce araziyi bizzat dolaşarak incelerdi. Ardından karargâhta haritalar üzerinde ayrıntılı planlar hazırlar, her ihtimale karşı önlemler belirlerdi.”\n\n<b>Anıda anlatılan çalışma biçimini en iyi özetleyen ifade hangisidir?</b>",
+   "kok": "Bir askerî müzede, 1912'de Derne çevresinde kurulmuş bir karargâh canlandırılmıştır. Canlandırmanın yanında şu temsilî anı yer almaktadır: “Komutanımız, bir harekâttan önce araziyi bizzat dolaşarak incelerdi. Ardından haritalar üzerinde ayrıntılı planlar hazırlar, her ihtimale karşı önlemler belirlerdi.”\n\n<b>Anıda anlatılan çalışma biçimini en iyi özetleyen ifade hangisidir?</b>",
    "secenekler": [
     "Planlı ve hazırlıklı çalışması",
     "Kararlarını hızla verip hemen uygulaması",
@@ -85,18 +85,20 @@
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 2,
    "gorsel": "gorseller/2.png",
    "mantik": "K2",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA814_T03_02",
+   "gorsel_bekleyen": "ITA814_T03_02_v2",
    "kurgu": "KG1",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "anı gerçek alıntı gibi sunuluyordu, çeldiriciler açık tersti",
-   "yama": "51479c0d"
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "89f07d1d",
+   "gorsel_islev": "Öğrenci arazi incelemesi ile harita çalışmasının birbirini izlediğini resimde görür.",
+   "gorsel_etiketleri": []
   },
   {
    "kalip": "görselli",
@@ -105,42 +107,68 @@
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "olay kartları",
-    "tarif": "Beş olay kartı (I–V).",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "Bir öğrencinin zaman şeridi",
+     "duraklar": [
+      [
+       "1908",
+       "Trablusgarp'ta meşrutiyeti anlattı."
+      ],
+      [
+       "1909",
+       "Fransa'da Pikardi manevralarını izledi."
+      ],
+      [
+       "1910",
+       "Hareket Ordusu'nda görev aldı."
+      ],
+      [
+       "1911",
+       "Trablusgarp'a gönüllü gitti."
+      ],
+      [
+       "1913",
+       "Sofya'ya ataşe oldu."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Bir sınav hazırlık kitabındaki etkinlikte, Mustafa Kemal'in askerlik hayatından beş gelişme numaralı kartlara yazılmış ve karışık sırayla verilmiştir.\n\n<b>Kartlardaki gelişmeler kronolojik olarak sıralanırsa hangi dizilim elde edilir?</b>",
+   "kok": "Bir öğrencinin hazırladığı zaman şeridinde iki olay yanlışlıkla birbirinin yerine yazılmıştır.\n\n<b>Şeridin doğru olması için hangi yılların altındaki olaylar yer değiştirmelidir?</b>",
    "secenekler": [
-    "I - II - III - V - IV",
-    "II - I - III - V - IV",
-    "II - I - V - III - IV",
-    "II - III - I - V - IV"
+    "1908 ve 1909",
+    "1909 ve 1910",
+    "1910 ve 1911",
+    "1911 ve 1913"
    ],
    "cevap": "B",
-   "ilke": "Hareket Ordusu 1909, Pikardi 1910, Sofya 1913, Muş-Bitlis 1916, Yıldırım Orduları 1918.",
-   "veri": "II → I → III → V → IV.",
-   "sonuc": "Cevap II - I - III - V - IV. Cevap B.",
+   "ilke": "Şeritteki her olay bilinen yılıyla karşılaştırılır; yanlış iki olay bulununca yerleri değiştirilir.",
+   "veri": "31 Mart Olayı ve Hareket Ordusu 1909'da, Pikardi manevraları 1910'dadır. Şeritte ikisi ters yazılmıştır; öteki üç yıl doğrudur.",
+   "sonuc": "1909 ve 1910. Cevap B.",
    "celdiriciler": {
-    "A": "Hareket Ordusu (1909) Pikardi'den (1910) öncedir.",
-    "C": "Sofya (1913) Muş-Bitlis'ten (1916) öncedir.",
-    "D": "Pikardi (1910) Sofya'dan (1913) öncedir."
+    "A": "İlk olayı yanlış sanır; Trablusgarp'ta meşrutiyeti anlatma görevi 1908'dedir.",
+    "C": "1910'daki hatayı fark eder, yanlış komşuyu seçer; Trablusgarp'a gönüllü gidiş 1911'dedir.",
+    "D": "Sofya'yı savaştan önceye koyar; ataşelik Balkan Savaşları'ndan sonradır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 3,
-   "gorsel": "gorseller/3.svg",
+   "gorsel": "gorseller/T03_03_g2.svg",
    "mantik": "K7",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA814_T03_03",
-   "kurgu": "KG12",
-   "duzeltme": "birak"
+   "kurgu": "KG4",
+   "duzeltme": "yenile",
+   "baglam_alani": "sınıf şeridi",
+   "gorsel_islev": "Öğrenci yıl-olay eşleşmelerini yalnız şeritten okur.",
+   "sira_sabit": true,
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "89f07d1d"
   },
   {
    "kalip": "öncüllü",
@@ -184,43 +212,60 @@
    "uyaran": "grafik",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "sütun grafiği",
-    "tarif": "Trablusgarp 30, Çanakkale 34, generallik 35, Yıldırım Orduları 37.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "matplotlib"
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Mustafa Kemal'in göreve başladığı yaş",
+     "x": [
+      "Şam",
+      "Hareket Ordusu",
+      "Trablusgarp",
+      "Sofya"
+     ],
+     "seriler": {
+      "yaş": [
+       24,
+       28,
+       30,
+       32
+      ]
+     },
+     "birim": "yaş, yaklaşık"
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Bir sütun grafiğinde Mustafa Kemal'in askerlik hayatındaki bazı önemli gelişmeler sırasında kaç yaşında olduğu gösterilmiştir.\n\n<b>Grafikteki yaş bilgileriyle örtüşen ifade aşağıdakilerden hangisidir?</b>",
+   "kok": "Grafikte Mustafa Kemal'in bazı görevlere başladığında yaklaşık kaç yaşında olduğu gösterilmiştir.\n\n<b>Grafiğe göre aşağıdakilerden hangisi söylenebilir?</b>",
    "secenekler": [
-    "Mustafa Kemal, 35 yaşında general rütbesine yükselmiştir.",
-    "Mustafa Kemal, Çanakkale Savaşları sırasında 40 yaşını geçmişti.",
-    "Mustafa Kemal, Trablusgarp'a gittiğinde 25 yaşındaydı.",
-    "Mustafa Kemal, Yıldırım Orduları Grubu Komutanı olduğunda 30 yaşındaydı."
+    "Hareket Ordusu'nda görev aldığında otuz yaşına girmemişti.",
+    "Şam'daki ilk görevine otuz yaşını geçtikten sonra başlamıştı.",
+    "Trablusgarp'a gönüllü gittiğinde yirmili yaşlarının ortasındaydı.",
+    "Sofya'ya atandığında kırk yaşına bir yıl kalmıştı."
    ],
    "cevap": "A",
-   "ilke": "Grafikte generallik 1916, yaş 35'tir.",
-   "veri": "Generallik çubuğu 35 yaşı gösterir. Bu da 1881'de doğan Mustafa Kemal'in 1916'daki yaşıyla uyumludur.",
-   "sonuc": "Mustafa Kemal, 35 yaşında general rütbesine yükselmiştir. Cevap A.",
+   "ilke": "Grafikteki her sütunun değeri, seçenekteki yaş ifadesiyle karşılaştırılır.",
+   "veri": "Hareket Ordusu sütunu 28'dir; bu, otuzdan küçüktür. Öteki değerler 24, 30 ve 32'dir.",
+   "sonuc": "Hareket Ordusu'nda görev aldığında otuz yaşına girmemişti. Cevap A.",
    "celdiriciler": {
-    "B": "Çanakkale'yi yaşamının geç dönemine yerleştirir; grafikte 34 yaşındadır.",
-    "C": "Doğum yılıyla savaş yılını yanlış çıkarır; grafikte 30 yaşındadır.",
-    "D": "Trablusgarp çubuğunu Yıldırım Orduları çubuğu sanır; grafikte 37 yaşındadır."
+    "B": "En kısa sütunu okumaz; ilk görevinde 24 yaşındadır.",
+    "C": "Gönüllülüğü çok genç yaşla ilişkilendirir; grafikte bu görevin karşısında 30 vardır.",
+    "D": "Ataşeliği ileri yaşta verilen görev sanır; grafikte 32 yaşındadır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 5,
-   "gorsel": "gorseller/5.png",
+   "gorsel": "gorseller/T03_05_g2.svg",
    "mantik": "S1",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
    "kurgu": "KG15",
-   "duzeltme": "onar",
-   "duzeltme_nedeni": "gerekçeler kısaydı",
-   "yama": "51479c0d"
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "89f07d1d",
+   "baglam_alani": "yaş grafiği",
+   "gorsel_islev": "Öğrenci yaşları yalnız grafikten okur."
   },
   {
    "kalip": "görselli",
@@ -241,13 +286,13 @@
    "secenekler": [
     "Yeniçeri Ocağının yeniden kurulmasını istemesi",
     "Baloda bir ataşe olduğunun anlaşılmasını önlemek istemesi",
-    "Yabancı temsilciler arasında Türk tarihini gururla tanıtmak istemesi",
+    "Yabancı temsilcilere Türk tarihini gururla tanıtmak istemesi",
     "Bulgar ordusunun törenlerinde aynı giysinin kullanılması"
    ],
    "cevap": "C",
    "ilke": "Kıyafet balosunda seçilen giysi, kişinin kendini ve ülkesini nasıl tanıtmak istediğini gösterir.",
    "veri": "Resimde farklı ülkelerin giysileriyle gelen konukların ilgisi yeniçeri giysisinde toplanmıştır; giysi Türk tarihine aittir.",
-   "sonuc": "Yabancı temsilciler arasında Türk tarihini gururla tanıtmak istemesi. Cevap C.",
+   "sonuc": "Yabancı temsilcilere Türk tarihini gururla tanıtmak istemesi. Cevap C.",
    "celdiriciler": {
     "A": "Giysiyi siyasi bir istek sayar; ocak 1826'da kaldırılmış, o yenilikçi bir subaydır.",
     "B": "Trablusgarp'taki kimlik gizleme olayıyla karıştırır; bu giysi dikkat çekicidir.",
@@ -255,7 +300,7 @@
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 6,
    "gorsel": "gorseller/6.svg",
    "mantik": "K13",
@@ -267,9 +312,9 @@
    "baglam_alani": "kıyafet balosu",
    "gorsel_islev": "Konukların farklı ülkelerden olduğu ve ilgisi yalnız resimden görülür.",
    "gorsel_etiketleri": [],
-   "duzeltme": "yenile",
-   "duzeltme_nedeni": "“hangi öğrenci” kalıbı fazlaydı",
-   "yama": "51479c0d"
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "89f07d1d"
   },
   {
    "kalip": "bağlam",
@@ -280,18 +325,18 @@
    "kok": "Mustafa Kemal, 1910'da Fransa'da yapılan Pikardi manevralarını izlemek üzere gönderilen Osmanlı heyetinde yer aldı. Burada Avrupa ordularının eğitim yöntemlerini ve teknik imkânlarını yakından gözlemledi. Yurda döndüğünde Osmanlı ordusunun eğitiminin geliştirilmesine yönelik önerilerde bulundu.\n\n<b>Mustafa Kemal'in Pikardi'den dönünce öneriler getirmesi, gözlemlerine hangi amaçla yaklaştığını gösterir?</b>",
    "secenekler": [
     "Avrupa ordularının yöntemlerini hiç değiştirmeden uygulatmak istemesi",
-    "Gözlemlerini kendi ordusunun gelişmesi için kullanmak istemesi",
+    "Avrupa'da uzun süreli bir göreve atanmak istemesi",
     "Fransa ile bir askerî ittifak kurulmasını sağlamak istemesi",
-    "Avrupa'da uzun süreli bir göreve atanmak istemesi"
+    "Gözlemlerini kendi ordusunun gelişmesi için kullanmak istemesi"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "Gözlem → öneri: edindiği bilgiyi ülkesinin yararına kullanmak.",
    "veri": "Avrupa ordularının eğitimini ve tekniğini gözlemlemiş, dönünce Osmanlı ordusunun eğitimi için öneriler getirmiştir; gözlem yurdundaki işe yaramıştır.",
-   "sonuc": "Gözlemlerini kendi ordusunun gelişmesi için kullanmak istemesi. Cevap B.",
+   "sonuc": "Gözlemlerini kendi ordusunun gelişmesi için kullanmak istemesi. Cevap D.",
    "celdiriciler": {
     "A": "Örnek almayı aynen kopyalamak sanır; metinde geliştirme önerisi vardır.",
-    "C": "Heyetin gidişini siyasi görüşme sayar; metinde konu eğitim ve tekniktir.",
-    "D": "Yurt dışı ilgisini kişisel isteğe bağlar; öneriler Osmanlı ordusu içindir."
+    "B": "Yurt dışı ilgisini kişisel isteğe bağlar; öneriler Osmanlı ordusu içindir.",
+    "C": "Heyetin gidişini siyasi görüşme sayar; metinde konu eğitim ve tekniktir."
    },
    "baglam": true,
    "uyaranlar": [],
@@ -450,34 +495,35 @@
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumsuz",
-   "kok": "Mustafa Kemal, I. Dünya Savaşı (1914-1918) sırasında Osmanlı Devleti'nin farklı cephelerinde görev almıştır. \"I. Dünya Savaşı'nda Mustafa Kemal\" başlıklı bir pano hazırlayan öğrenciler, panoya yalnızca bu savaş sırasında yürüttüğü görevleri asacaktır.\n\n<b>Aşağıdaki görevlerden hangisinin bu panoda yer alması <u>yanlış olur</u>?</b>",
+   "kok": "Bir münazarada öğrencilerden biri şöyle demiştir: “Mustafa Kemal, I. Dünya Savaşı'ndan önce yalnız düşmanla savaşarak başarı kazanmış bir askerdi.”\n\n<b>Bu genellemeyi çürütmek için kullanılabilecek en güçlü örnek hangisidir?</b>",
    "secenekler": [
-    "Çanakkale Cephesi'nde Arıburnu ve Anafartalar'da düşmanın ilerleyişini durdurarak boğazların savunmasına katkı sağlaması",
-    "Kafkas Cephesi'nde Ruslara karşı savaşarak Muş ve Bitlis'in yeniden Osmanlı yönetimine geçmesini sağlaması",
-    "Suriye-Filistin Cephesi'nde 7. Ordu komutanı olarak İngiliz kuvvetlerine karşı savunma hattı oluşturması",
-    "Trablusgarp'ta yerel halkı örgütleyerek İtalyan kuvvetlerine karşı Derne ve Tobruk çevresinde direniş göstermesi"
+    "Tobruk'ta yerel gönüllülerle birlikte İtalyan mevzilerine baskın düzenleyip başarı kazanması",
+    "1908'de Trablusgarp'ta yeni yönetime tepki gösterenleri konuşarak ikna edip ortamı yatıştırması",
+    "Gelibolu'daki birliklerle birlikte Edirne'nin geri alındığı harekâtta görev yapması",
+    "Derne Komutanı olarak şehrin çevresindeki savunmayı aylarca başarıyla sürdürmesi"
    ],
-   "cevap": "D",
-   "ilke": "Trablusgarp Savaşı 1911-1912'de, I. Dünya Savaşı'ndan önce yapılmıştır.",
-   "veri": "Trablusgarp Savaşı 1911-1912 yıllarında İtalya ile yapılmıştır. I. Dünya Savaşı 1914'te başladığı için bu görev panoya giremez.",
-   "sonuc": "Trablusgarp'ta yerel halkı örgütleyerek İtalyan kuvvetlerine karşı Derne ve Tobruk çevresinde direniş göstermesi. Cevap D.",
+   "cevap": "B",
+   "ilke": "Bir genellemeyi, onun “yalnız” dediği durumun dışında kalan tek bir örnek çürütür.",
+   "veri": "Genelleme başarıyı savaşa bağlar. 1908'deki görevde silah kullanılmadan, konuşarak sonuç alınmıştır. Öteki üç örnek savaş alanında geçer.",
+   "sonuc": "1908'de Trablusgarp'ta yeni yönetime tepki gösterenleri konuşarak ikna edip ortamı yatıştırması. Cevap B.",
    "celdiriciler": {
-    "A": "Çanakkale Savaşları'nı ayrı bir savaş sanır; 1915'te I. Dünya Savaşı içinde yapılmıştır.",
-    "B": "Kafkas Cephesi'nin Balkan Savaşları'yla ilgili olduğunu düşünür; görev 1916 yılındadır.",
-    "C": "Suriye'deki görevini 1905'teki Şam göreviyle karıştırır; bu görev 1917-1918 yıllarındadır."
+    "A": "Az imkânla kazanılan başarıyı farklı bulur; bu da düşmana karşı bir savaştır.",
+    "C": "Şehrin kolay alınmasını savaşsız başarı sanır; olay bir askerî harekâttır.",
+    "D": "Savunmayı savaş saymaz; Derne'de İtalyanlara karşı savaşılmıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 10,
    "mantik": "K4",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "kurgu": "KG4",
-   "duzeltme": "onar",
-   "duzeltme_nedeni": "gerekçeler kısaydı",
-   "yama": "51479c0d"
+   "kurgu": "KG10",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "89f07d1d",
+   "baglam_alani": "münazara"
   },
   {
    "kalip": "bağlam",
@@ -485,25 +531,25 @@
    "zorluk": "kolay",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Elif, Mustafa Kemal'in Çanakkale Cephesi'ndeki görevlerini araştırırken birinci elden ve ikinci elden kaynakları ayırmaya çalışmaktadır. Öğretmeni, olayın yaşandığı dönemde ortaya çıkan kaynakların birinci elden, sonradan bu kaynaklara dayanılarak hazırlananların ise ikinci elden kaynak olduğunu söylemiştir.\n\n<b>Öğretmenin tanımına göre Elif'in bulduğu kaynaklardan hangisi ikinci elden kaynaktır?</b>",
+   "kok": "Elif, Mustafa Kemal'in Trablusgarp Savaşı'ndaki görevlerini araştırırken birinci elden ve ikinci elden kaynakları ayırmaktadır. Öğretmeni, olayın yaşandığı dönemde ortaya çıkan kaynakların birinci elden, sonradan bu kaynaklara dayanılarak hazırlananların ise ikinci elden kaynak olduğunu söylemiştir.\n\n<b>Öğretmenin tanımına göre Elif'in bulduğu kaynaklardan hangisi ikinci elden kaynaktır?</b>",
    "secenekler": [
-    "Bir tarihçinin 2010 yılında yazdığı Çanakkale Savaşları kitabı",
-    "Mustafa Kemal'in 1915'te cepheden üst komutanlığa gönderdiği rapor",
-    "Cepheden 1915'te gönderilen bir telgraf",
-    "Bir askerin 1915'te cepheden ailesine yazdığı mektup"
+    "Bir tarihçinin 2012'de yazdığı Trablusgarp kitabı",
+    "Mustafa Kemal'in 1912'de Derne'den gönderdiği mektup",
+    "Derne'deki karargâhta 1912'de çekilmiş bir fotoğraf",
+    "Bir subayın savaş sırasında tuttuğu günlük"
    ],
    "cevap": "A",
-   "ilke": "Olaydan sonra başka kaynaklara dayanarak yazılan eser ikinci elden kaynaktır.",
-   "veri": "Ölçüt, kaynağın olay yaşanırken ortaya çıkıp çıkmadığıdır. 2010'da yazılan kitap, 1915'in belgelerine dayanılarak sonradan hazırlanmıştır.",
-   "sonuc": "Bir tarihçinin 2010 yılında yazdığı Çanakkale Savaşları kitabı. Cevap A.",
+   "ilke": "Bir kaynağın birinci ya da ikinci elden olması, ortaya çıktığı zamana bağlıdır.",
+   "veri": "Mektup, fotoğraf ve günlük 1911-1912 yıllarında ortaya çıkmıştır. 2012'de yazılan kitap bu kaynaklara dayanır.",
+   "sonuc": "Bir tarihçinin 2012'de yazdığı kitap ikinci elden kaynaktır. Cevap A.",
    "celdiriciler": {
-    "B": "Raporun sonradan arşivde bulunmasına bakar; belge savaş sırasında komutanın kendisi tarafından yazılmıştır.",
-    "C": "Kısa olduğu için telgrafı kaynak saymaz; olay anında gönderilmiş bir belgedir.",
-    "D": "Aileye yazılmasını tarihle ilgisiz bulur; yazan kişi olayı yaşayan askerdir."
+    "B": "Kişisel yazışmayı güvenilmez bulup ikinci elden sayar; mektup olayın içinden yazılmıştır.",
+    "C": "Yazılı olmayan belgeyi kaynak saymaz; fotoğraf o dönemde çekilmiştir.",
+    "D": "Günlüğü anı kitabıyla karıştırır; notlar savaş sürerken yazılmıştır."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 11,
    "mantik": "H1",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -511,8 +557,8 @@
    "dil_surum": 2,
    "kurgu": "KG18",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "gerekçeler birbirinin aynısıydı",
-   "yama": "51479c0d"
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "89f07d1d"
   },
   {
    "kalip": "uzun şıklı",
@@ -520,34 +566,35 @@
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "1918'de Suriye Cephesi'nde Osmanlı kuvvetleri ağır kayıplar vererek geri çekilirken Mustafa Kemal, ordunun dağılmasını önledi. Birlikleri düzen içinde geri çekerek Halep'in kuzeyinde sağlam bir savunma hattı kurdu ve düşmanın daha fazla ilerlemesine engel oldu.\n\n<b>Aşağıdaki kişilerden hangisi zor bir durumda, Mustafa Kemal'in Suriye Cephesi'ndeki tavrına benzer biçimde davranmıştır?</b>",
+   "kok": "Mustafa Kemal, Şam'da halktan haksız toplanan paradan pay almayı reddetmiş, kararsız kalan arkadaşını da bundan vazgeçirmiştir. Bir okul bu olaydan yola çıkarak “Yarının İnsanı” ödülü verecektir. Ödül için üç ölçüt vardır: haksız kazancı reddetmek, bunun bedelini göze almak, bir arkadaşını da doğruya yöneltmek.\n\n<b>Ölçütlerin üçünü birden karşılayan öğrenci hangisidir?</b>",
    "secenekler": [
-    "Bir yolcunun, fırtına başlayınca cankurtaran yeleğini giyip görevlileri sakince beklemesi",
-    "Bir kaptanın, fırtınaya yakalanan gemisini ve mürettebatını paniğe kapılmadan güvenli bir limana ulaştırması",
-    "Bir kaptanın, hava durumunu önceden öğrenip fırtına çıkmadan yolculuğu başka güne bırakması",
-    "Bir denizcinin, fırtınada büyük bir cesaretle tek başına denize atlayıp yüzerek kıyıya ulaşması"
+    "Kopya teklifini geri çeviren ve kopya çeken arkadaşlarıyla konuşmayı kesip kendi işine bakan öğrenci",
+    "Bulduğu cüzdanı görevliye veren ve bu davranışı için okulda törenle ödüllendirilen öğrenci",
+    "Arkadaşını kopya çekmemesi için uyaran, sınavda ise notu düşmesin diye kopyaya katılan öğrenci",
+    "Gruptan çıkarılacağını bile bile kopyayı reddeden ve bir arkadaşını da bundan vazgeçiren öğrenci"
    ],
-   "cevap": "B",
-   "ilke": "Zor koşullarda soğukkanlı kalıp düzeni koruyarak birliği güvenli bir noktaya ulaştırmak.",
-   "veri": "Birlikler zor durumda dağılmamış, düzenle çekilip savunma kurmuştur. Kaptan da ekibini koruyarak güvenli bir noktaya ulaştırmıştır.",
-   "sonuc": "Bir kaptanın, fırtınaya yakalanan gemisini ve mürettebatını paniğe kapılmadan güvenli bir limana ulaştırması. Cevap B.",
+   "cevap": "D",
+   "ilke": "Birden çok ölçüt varsa her seçenek bütün ölçütlerle tek tek sınanır.",
+   "veri": "Doğru örnekte kopya reddedilmiş (1), gruptan çıkarılma göze alınmış (2), bir arkadaş vazgeçirilmiştir (3). Ötekilerde en az bir ölçüt eksiktir.",
+   "sonuc": "Gruptan çıkarılacağını bile bile kopyayı reddeden ve bir arkadaşını da bundan vazgeçiren öğrenci. Cevap D.",
    "celdiriciler": {
-    "A": "Soğukkanlılığa bakar; başkalarını yönetip güvenli yere ulaştırma yoktur.",
-    "C": "Önlem almayı benzetir; burada zor durum yaşanırken yönetim söz konusudur.",
-    "D": "Cesareti yeterli bulur; ekibini düzen içinde koruma yoktur."
+    "A": "İlk iki ölçütü görür; arkadaşını doğruya yöneltme ölçütü eksiktir.",
+    "B": "Dürüstlüğü yeterli bulur; bedel göze alınmamış, arkadaş ikna edilmemiştir.",
+    "C": "Uyarmayı yeterli sayar; öğrenci haksız kazancı kendisi reddetmemiştir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 12,
    "mantik": "Tip3k",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "kurgu": "KG14",
-   "duzeltme": "onar",
-   "duzeltme_nedeni": "çeldiriciler tek bakışta eleniyordu",
-   "yama": "51479c0d"
+   "kurgu": "KG8",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "89f07d1d",
+   "baglam_alani": "okul ödülü"
   },
   {
    "kalip": "tablolu",
@@ -582,23 +629,23 @@
    },
    "kok": "Mustafa Kemal, 1913'te Bolayır Kolordusunda kurmay subay olarak Edirne'nin geri alınmasıyla sonuçlanan harekâtta görev aldı. Tabloda iki Balkan savaşı karşılaştırılmıştır.\n\n<b>Tabloya göre Edirne'nin geri alınmasını kolaylaştıran gelişme hangisidir?</b>",
    "secenekler": [
-    "Osmanlı Devleti'nin Bulgaristan ile ittifak kurması",
+    "Balkan devletlerinin anlaşmazlığa düşüp birbiriyle savaşması",
     "Balkan devletlerinin Osmanlı'ya karşı yeniden birleşmesi",
     "Avrupa devletlerinin bölgeye asker göndermesi",
-    "Balkan devletlerinin aralarındaki anlaşmazlık yüzünden bölünmesi"
+    "Osmanlı Devleti'nin Bulgaristan ile ittifak kurması"
    ],
-   "cevap": "D",
+   "cevap": "A",
    "ilke": "Karşı tarafın birliği bozulduğunda, daha önce kaybedilen bir yer geri alınabilir.",
    "veri": "Balkan devletleri birlikteyken Edirne kaybedilmiş, birbirleriyle savaşırken geri alınmıştır; değişen koşul aralarındaki birliktir.",
-   "sonuc": "Balkan devletlerinin aralarındaki anlaşmazlık yüzünden bölünmesi. Cevap D.",
+   "sonuc": "Balkan devletlerinin anlaşmazlığa düşüp birbiriyle savaşması. Cevap A.",
    "celdiriciler": {
-    "A": "Sofya'daki sonraki görevi ittifak sanır; Edirne Bulgarlardan geri alınmıştır.",
     "B": "Birinci sütundaki bilgiyi ikinciye taşır; bu durum Edirne'nin kaybına yol açmıştır.",
-    "C": "Büyük devletlerin yardım ettiğini varsayar; tabloda böyle bir bilgi yoktur."
+    "C": "Büyük devletlerin yardım ettiğini varsayar; tabloda böyle bir bilgi yoktur.",
+    "D": "Sofya'daki sonraki görevi ittifak sanır; Edirne Bulgarlardan geri alınmıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 13,
    "gorsel": "gorseller/T03_13_g2.svg",
    "mantik": "K5",
@@ -608,9 +655,9 @@
    "kurgu": "KG17",
    "baglam_alani": "Edirne'nin geri alınışı",
    "gorsel_islev": "Balkan devletlerinin değişen durumu yalnız tabloda karşılaştırılmıştır.",
-   "duzeltme": "yenile",
-   "duzeltme_nedeni": "boş küme kalıbı ve benzer şema tekrar ediyordu",
-   "yama": "51479c0d"
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "89f07d1d"
   },
   {
    "kalip": "görselli",

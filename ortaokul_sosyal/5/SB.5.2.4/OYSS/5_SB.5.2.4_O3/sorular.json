@@ -28,13 +28,13 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (10 PUAN)",
       "tam_cevap": "1: Edirne → Yunanistan, Bulgaristan · 2: Artvin → Gürcistan · 3: Iğdır → Ermenistan, Azerbaycan (Nahçıvan), İran · 4: Hakkari → İran, Irak · 5: Hatay → Suriye. Her il için il adı 1, komşu(lar) 1 puan.",
-      "kismi": "1.1. KISMİ PUAN (5 PUAN): İşlemi doğru kurup («1 – Edirne → Yunanistan, Bulgaristan · 2 – Artvin →…») hesaplama hatası yapan cevaba 5 puan verilir.",
+      "kismi": "1.1. KISMİ PUAN: Doğru yazılan her il adı 1 puan. Komşu ülkeleri eksiksiz yazılan her il 1 puan; Iğdır'da bir ülke unutulursa 0,5 puan verilir.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Numaralı illerden hangisi üç ülkeyle sınırdır? Yazınız.",
+     "kok": "Numaralı illerden üç ülkeyle sınır olanın numarasını ve adını yazınız.",
      "beklenen": "3 numaralı il, Iğdır.",
      "puan": 3,
      "surec_bileseni": "b",
@@ -42,13 +42,13 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "3 numaralı il, Iğdır.",
-      "kismi": "1.2. KISMİ PUAN (1 PUAN): İstenen 3 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «3 numaralı il, Iğdır»).",
+      "kismi": "1.2. KISMİ PUAN: Yalnız 3 numarayı ya da yalnız Iğdır adını yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Numaralı illerden hangisi hem bir komşu ülkeyle sınırdır hem de Akdeniz'e kıyıdır? Yazınız.",
+     "kok": "Numaralı illerden hem bir komşu ülkeyle sınır hem de Akdeniz'e kıyısı olanın numarasını ve adını yazınız.",
      "beklenen": "5 numaralı il, Hatay.",
      "puan": 3,
      "surec_bileseni": "b",
@@ -56,7 +56,7 @@
      "puanlama": {
       "tam": "1.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "5 numaralı il, Hatay.",
-      "kismi": "1.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («5 numaralı il, Hatay») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "1.3. KISMİ PUAN: Yalnız 5 numarayı ya da yalnız Hatay adını yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -66,8 +66,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Sınır illerimiz komşu ülkelerle bağlantımızı gösterir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1: Edirne → Yunanistan, Bulgaristan · 2: Artvin → Gürcistan · 3: Iğdır → Ermenistan, Azerbaycan (Nahçıvan), İran · 4: Hakkari → İran, Irak · 5: Hatay → Suriye. Her il için il adı 1, komşu(lar) 1 puan. b) 3 numaralı il, Iğdır. c) 5 numaralı il, Hatay.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O3_01.svg",
@@ -83,7 +83,10 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f6ead69e"
   },
   {
    "tur": "açık uçlu",
@@ -105,21 +108,21 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Basılı: Elif (harita), Emre (gazete) · Dijital: Zeynep (tablet) · Sözlü: Can (yaşlı bir aile büyüğüyle görüşme; \"dede\", \"yaşlı biri\" gibi ifadeler kabul edilir). Her doğru yerleştirme 2 puan.",
-      "kismi": "2.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («Basılı – Elif (harita), Emre (gazete) · Dijital – Zeynep…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "2.1. KISMİ PUAN: Doğru satıra yazılan her öğrenci ya da kaynak 2 puan; gazeteyi dijital kaynağa yazana o kaynaktan puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sözlü kaynaktan elde edilen bilgilerin neden başka kaynaklarla da kontrol edilmesi gerektiğini açıklayınız.",
-     "beklenen": "Kişiler bilgileri yanlış ya da eksik hatırlayabilir; kendi görüşlerini katabilir. Bu nedenle özellikle sayısal bilgiler yazılı kaynaklarla kontrol edilmelidir.",
+     "kok": "Sözlü kaynaktan öğrenilen bilgilerin başka kaynaklarla kontrol edilme nedenini, bir örnekle açıklayınız.",
+     "beklenen": "Kişiler bilgiyi yanlış ya da eksik hatırlayabilir, kendi görüşünü katabilir. Örnek: Dede, gittiği yolun uzunluğunu yanlış hatırlayabilir; uzunluk haritadan ya da resmî siteden kontrol edilir. Neden 3, örnek 3 puan.",
      "puan": 6,
      "surec_bileseni": "c",
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Kişiler bilgileri yanlış ya da eksik hatırlayabilir; kendi görüşlerini katabilir. Bu nedenle özellikle sayısal bilgiler yazılı kaynaklarla kontrol edilmelidir.",
-      "kismi": "2.2. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Kişiler bilgileri yanlış ya da eksik hatırlayabilir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "tam_cevap": "Kişiler bilgiyi yanlış ya da eksik hatırlayabilir, kendi görüşünü katabilir. Örnek: Dede, gittiği yolun uzunluğunu yanlış hatırlayabilir; uzunluk haritadan ya da resmî siteden kontrol edilir. Neden 3, örnek 3 puan.",
+      "kismi": "2.2. KISMİ PUAN: Yanlış ya da eksik hatırlamayı yazan cevap 3 puan; tarih, uzaklık gibi uygun bir örnek veren cevap 3 puan daha alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -129,8 +132,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Kaynaklar basılı, dijital ve sözlü olarak gruplandırılabilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Basılı: Elif (harita), Emre (gazete) · Dijital: Zeynep (tablet) · Sözlü: Can (yaşlı bir aile büyüğüyle görüşme; \"dede\", \"yaşlı biri\" gibi ifadeler kabul edilir). Her doğru yerleştirme 2 puan. b) Kişiler bilgiyi yanlış ya da eksik hatırlayabilir, kendi görüşünü katabilir. Örnek: Dede, gittiği yolun uzunluğunu yanlış hatırlayabilir; uzunluk haritadan ya da resmî siteden kontrol edilir. Neden 3, örnek 3 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O3_02.svg",
@@ -146,7 +149,10 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f6ead69e"
   },
   {
    "tur": "açık uçlu",
@@ -168,7 +174,7 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Yunanistan, Bulgaristan, Gürcistan. Her doğru ülke 1 puan.",
-      "kismi": "3.1. KISMİ PUAN (1 PUAN): İstenen 3 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «Yunanistan, Bulgaristan, Gürcistan. Her doğru ülke 1 puan»).",
+      "kismi": "3.1. KISMİ PUAN: Adı doğru yazılan her ülke 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -182,13 +188,13 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (9 PUAN)",
       "tam_cevap": "Örnek: Yunanistan: başkenti Atina, Ege Denizi kıyısında. Bulgaristan: başkenti Sofya, Karadeniz kıyısında, Edirne ve Kırklareli ile sınırı var. Gürcistan: başkenti Tiflis, Karadeniz kıyısında, Artvin ve Ardahan ile sınırı var. Her doğru bilgi 1,5 puan.",
-      "kismi": "3.2. KISMİ PUAN (4,5 PUAN): İstenen 2 öğeden her doğru öğe için 4,5 puan verilir (beklenen öğeler «Yunanistan – başkenti Atina, Ege Denizi kıyısında. Bulgaristan – başkenti Sofya, Karadeniz kıyısında, Edirne…»).",
+      "kismi": "3.2. KISMİ PUAN: Doğru yazılan her bilgi 1,5 puan; başkent bir ülkeden ötekine kaymışsa o bilgiye puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yazdığınız bilgilerin güvenilir olduğunu göstermek için defterinize ne eklemeniz gerekir?",
+     "kok": "Bilgilerin nereden alındığını göstermek için defterinize ekleyeceğiniz iki bilgiyi yazınız.",
      "beklenen": "Bilgilerin alındığı kaynağın adı ve tarihi.",
      "puan": 3,
      "surec_bileseni": "ç",
@@ -196,7 +202,7 @@
      "puanlama": {
       "tam": "3.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "Bilgilerin alındığı kaynağın adı ve tarihi.",
-      "kismi": "3.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Bilgilerin alındığı kaynağın adı ve tarihi») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "3.3. KISMİ PUAN: Yalnız kaynağın adını yazan cevap 2 puan; yalnız tarih yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -206,8 +212,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bilgiler düzenli olarak ve kaynaklarıyla kaydedilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Yunanistan, Bulgaristan, Gürcistan. Her doğru ülke 1 puan. b) Örnek: Yunanistan: başkenti Atina, Ege Denizi kıyısında. Bulgaristan: başkenti Sofya, Karadeniz kıyısında, Edirne ve Kırklareli ile sınırı var. Gürcistan: başkenti Tiflis, Karadeniz kıyısında, Artvin ve Ardahan ile sınırı var. Her doğru bilgi 1,5 puan. c) Bilgilerin alındığı kaynağın adı ve tarihi.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O3_03.svg",
@@ -223,7 +229,10 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f6ead69e"
   },
   {
    "tur": "açık uçlu",
@@ -245,13 +254,13 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Üçüncü güvenilir bir kaynağa (atlas, resmî site) bakarlar; bilgiyi iki kaynakla karşılaştırırlar; doğru bilgiyi belirlerler. Her adım 2 puan.",
-      "kismi": "4.1. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («Üçüncü güvenilir bir kaynağa (atlas, resmî site) bakarlar») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "kismi": "4.1. KISMİ PUAN: Üçüncü kaynağa bakma, bilgiyi karşılaştırma ve doğru olanı belirleme adımlarının her biri 2 puan; ansiklopediyi hemen doğru kabul eden cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Irak'ın başkenti hangisidir? Hangi kaynak hatalıdır? Yazınız.",
+     "kok": "Irak'ın başkentini ve hatalı kaynağı yazınız.",
      "beklenen": "Bağdat. Can'ın baktığı internet sitesi hatalıdır (Basra, Irak'ın bir liman şehridir). Başkent 2, hatalı kaynak 2 puan.",
      "puan": 4,
      "surec_bileseni": "c",
@@ -259,13 +268,13 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Bağdat. Can'ın baktığı internet sitesi hatalıdır (Basra, Irak'ın bir liman şehridir). Başkent 2, hatalı kaynak 2 puan.",
-      "kismi": "4.2. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Bağdat») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "4.2. KISMİ PUAN: Bağdat yazan cevap 2 puan; internet sitesinin hatalı olduğunu yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Doğrulanan bilgiyi nasıl kaydedersiniz? Bir örnek yazınız.",
+     "kok": "Doğrulanan bilgiyi defterinize nasıl kaydedeceğinizi gösteren bir örnek yazınız.",
      "beklenen": "Örnek: \"Irak – Başkent: Bağdat (Kaynak: Ansiklopedi ve okul atlası)\". Bilgi 2, kaynak 2 puan.",
      "puan": 4,
      "surec_bileseni": "ç",
@@ -273,7 +282,7 @@
      "puanlama": {
       "tam": "4.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Örnek: \"Irak – Başkent: Bağdat (Kaynak: Ansiklopedi ve okul atlası)\". Bilgi 2, kaynak 2 puan.",
-      "kismi": "4.3. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («\"Irak – Başkent») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "4.3. KISMİ PUAN: Başkenti doğru yazan kayıt 2 puan; kaynağın adını da veren kayıt 2 puan daha alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -283,8 +292,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Çelişkili bilgiler üçüncü bir kaynakla doğrulanır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Üçüncü güvenilir bir kaynağa (atlas, resmî site) bakarlar; bilgiyi iki kaynakla karşılaştırırlar; doğru bilgiyi belirlerler. Her adım 2 puan. b) Bağdat. Can'ın baktığı internet sitesi hatalıdır (Basra, Irak'ın bir liman şehridir). Başkent 2, hatalı kaynak 2 puan. c) Örnek: \"Irak – Başkent: Bağdat (Kaynak: Ansiklopedi ve okul atlası)\". Bilgi 2, kaynak 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O3_04.svg",
@@ -300,7 +309,10 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f6ead69e"
   },
   {
    "tur": "açık uçlu",
@@ -322,13 +334,13 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "K: Yunanistan, Atina · L: Bulgaristan, Sofya. Her doğru bilgi 1,5 puan.",
-      "kismi": "5.1. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («K») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "5.1. KISMİ PUAN: Doğru yazılan her ülke ve her başkent 1,5 puan; K ile L yer değiştirmiş ama ülke-başkent eşleşmesi doğruysa 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "M ile gösterilen yer neresidir? Bu yerde K veya L ile sınırı olan illerimizden birini yazınız.",
+     "kok": "M ile gösterilen yerin adını ve bu yerde K ya da L ile sınırı olan bir ilimizi yazınız.",
      "beklenen": "M, Türkiye'nin Trakya bölümüdür (\"Doğu Trakya\", \"Avrupa yakası\" da kabul). Edirne (her iki ülkeyle) ya da Kırklareli (Bulgaristan ile). Yer 2, il 2 puan.",
      "puan": 4,
      "surec_bileseni": "b",
@@ -336,7 +348,7 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "M, Türkiye'nin Trakya bölümüdür (\"Doğu Trakya\", \"Avrupa yakası\" da kabul). Edirne (her iki ülkeyle) ya da Kırklareli (Bulgaristan ile). Yer 2, il 2 puan.",
-      "kismi": "5.2. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («M, Türkiye'nin Trakya bölümüdür (\"Doğu Trakya\", \"Avrupa…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "5.2. KISMİ PUAN: Trakya yazan cevap 2 puan; Edirne ya da Kırklareli yazan cevap 2 puan. Tekirdağ yazılırsa il puanı verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -350,7 +362,7 @@
      "puanlama": {
       "tam": "5.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "K: Ege Denizi (Akdeniz ya da İyon Denizi de kabul) · L: Karadeniz. Her biri 1,5 puan.",
-      "kismi": "5.3. KISMİ PUAN (1 PUAN): İşlemi doğru kurup («K – Ege Denizi (Akdeniz ya da İyon Denizi de kabul) · L –…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "kismi": "5.3. KISMİ PUAN: Doğru yazılan her deniz 1,5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -360,8 +372,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Batı komşularımız Yunanistan ve Bulgaristan'dır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) K: Yunanistan, Atina · L: Bulgaristan, Sofya. Her doğru bilgi 1,5 puan. b) M, Türkiye'nin Trakya bölümüdür (\"Doğu Trakya\", \"Avrupa yakası\" da kabul). Edirne (her iki ülkeyle) ya da Kırklareli (Bulgaristan ile). Yer 2, il 2 puan. c) K: Ege Denizi (Akdeniz ya da İyon Denizi de kabul) · L: Karadeniz. Her biri 1,5 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O3_05.svg",
@@ -377,7 +389,10 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f6ead69e"
   },
   {
    "tur": "açık uçlu",
@@ -399,13 +414,13 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (9 PUAN)",
       "tam_cevap": "1: Suriye · 2: Irak · 3: İran. Her doğru ülke 3 puan.",
-      "kismi": "6.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («1 – Suriye · 2 – Irak · 3 – İran. Her doğru ülke 3 puan») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "6.1. KISMİ PUAN: Adı doğru yazılan her ülke 3 puan; Suriye ile Irak yer değiştirmişse yalnız İran'ın 3 puanı verilir.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Metinde 3 numaralı ülkenin başkenti verilmemiştir. Bu bilgiyi bulmak için hangi kaynağa başvurursunuz? Başkenti yazınız.",
+     "kok": "Metinde 3 numaralı ülkenin başkenti verilmemiştir. Bu bilgiyi bulmak için başvuracağınız kaynağı ve ülkenin başkentini yazınız.",
      "beklenen": "Atlas, ansiklopedi ya da resmî site. Başkent: Tahran. Kaynak 2, başkent 3 puan.",
      "puan": 5,
      "surec_bileseni": "a",
@@ -413,7 +428,7 @@
      "puanlama": {
       "tam": "6.2. TAM PUAN (5 PUAN)",
       "tam_cevap": "Atlas, ansiklopedi ya da resmî site. Başkent: Tahran. Kaynak 2, başkent 3 puan.",
-      "kismi": "6.2. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Atlas, ansiklopedi ya da resmî site. Başkent – Tahran.…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "6.2. KISMİ PUAN: Atlas, ansiklopedi ya da resmî site yazan cevap 2 puan; Tahran yazan cevap 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -423,8 +438,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Yazılı belgelerdeki bilgiler haritayla birlikte yorumlanır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1: Suriye · 2: Irak · 3: İran. Her doğru ülke 3 puan. b) Atlas, ansiklopedi ya da resmî site. Başkent: Tahran. Kaynak 2, başkent 3 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O3_06.svg",
@@ -440,7 +455,10 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f6ead69e"
   },
   {
    "tur": "açık uçlu",
@@ -462,7 +480,7 @@
      "puanlama": {
       "tam": "7.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "1) Güvenilirliği belli olmayan tek bir kaynak kullanmıştır. 2) Bilgileri doğrulamamıştır. 3) Kaynak belirtmemiştir. Herhangi iki hata, her biri 3 puan.",
-      "kismi": "7.1. KISMİ PUAN (3 PUAN): İstenen 2 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «1) Güvenilirliği belli olmayan tek bir kaynak kullanmıştır. 2) Bilgileri doğrulamamıştır. 3) Kaynak…»).",
+      "kismi": "7.1. KISMİ PUAN: Tek kaynak kullanma, doğrulamama ve kaynak yazmama hatalarından yazılan her biri 3 puan; “ödevi kötü” gibi genel ifadeye puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -476,7 +494,7 @@
      "puanlama": {
       "tam": "7.2. TAM PUAN (8 PUAN)",
       "tam_cevap": "Kaynak belirleme: atlas, ansiklopedi, resmî siteler gibi güvenilir kaynaklar seç. Bulma: bilgileri bu kaynaklarda ara. Doğrulama: bilgileri en az iki kaynakla karşılaştır. Kaydetme: bilgileri tabloya yaz ve kaynakları belirt. Her öneri 2 puan.",
-      "kismi": "7.2. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («Kaynak belirleme – atlas, ansiklopedi, resmî siteler gibi…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "7.2. KISMİ PUAN: Doğru aşamanın altına yazılan her uygun öneri 2 puan; yanlış aşamaya yazılan uygun öneri 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -486,14 +504,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Güvenilir kaynaklardan toplanan bilgiler doğrulanır ve kaynaklarıyla kaydedilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1) Güvenilirliği belli olmayan tek bir kaynak kullanmıştır. 2) Bilgileri doğrulamamıştır. 3) Kaynak belirtmemiştir. Herhangi iki hata, her biri 3 puan. b) Kaynak belirleme: atlas, ansiklopedi, resmî siteler gibi güvenilir kaynaklar seç. Bulma: bilgileri bu kaynaklarda ara. Doğrulama: bilgileri en az iki kaynakla karşılaştır. Kaydetme: bilgileri tabloya yaz ve kaynakları belirt. Her öneri 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "f6ead69e"
   }
  ],
  "set_no": "O3"

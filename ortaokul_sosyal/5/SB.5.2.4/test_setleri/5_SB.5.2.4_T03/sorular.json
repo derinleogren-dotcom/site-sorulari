@@ -15,7 +15,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + kaynak seçimi",
-   "kok": "Defne, komşu ülkelerle ilgili topladığı bilgileri sınıfta duvar haritası yardımıyla sunuyor. Ali ve Elif de onu dinliyor.\n\nDefne'nin duvar haritasını kullanarak arkadaşlarına en kolay gösterebileceği bilgi aşağıdakilerden hangisidir?",
+   "kok": "Defne, komşu ülkelerle ilgili topladığı bilgileri sınıfta duvar haritası yardımıyla sunuyor. Ali ve Elif de onu dinliyor.\n\n<b>Defne'nin duvar haritasını kullanarak arkadaşlarına en kolay gösterebileceği bilgi aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Komşu ülkelerin Türkiye'ye göre hangi yönde olduğu",
     "Komşu ülkelerde hangi dillerin konuşulduğu",
@@ -51,7 +51,9 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -59,44 +61,74 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kalip": "görselli + olumsuz",
-   "kok": "Mehmet, araştırdığı komşu ülkeleri haritada renkli olarak boyadı.\n\nHaritaya göre aşağıdaki ülkelerden hangisi Mehmet'in araştırdığı ülkeler arasında YER ALMAZ?",
+   "kalip": "tablolu + eşleştirme",
+   "kok": "Mehmet, üç komşu ülkenin konumunu tabloya yazdı. Arkadaşları tahmin etsin diye ülkelerin adını yazmadı.\n\n<b>1, 2 ve 3 numaralı ülkeler sırasıyla hangileridir?</b>",
    "secenekler": [
-    "Gürcistan",
-    "Ermenistan",
-    "İran",
-    "Irak"
+    "Bulgaristan, Gürcistan, Ermenistan",
+    "Bulgaristan, Gürcistan, İran",
+    "Yunanistan, Gürcistan, Ermenistan",
+    "Gürcistan, Bulgaristan, Ermenistan"
    ],
-   "cevap": "D",
-   "ilke": "Haritada ülkelerin yerleri ve komşulukları incelenerek bilgi bulunur.",
+   "cevap": "A",
+   "ilke": "Bir ülke, yönü ve kıyısı birlikte düşünülerek tanınabilir.",
    "veri": "",
-   "sonuc": "Haritada kuzeydoğudaki Gürcistan, doğudaki Ermenistan, Azerbaycan (Nahçıvan) ve İran renklidir. Türkiye'nin güneydoğusundaki Irak ise renksizdir. Cevap D.",
+   "sonuc": "Karadeniz kıyısındaki kuzeybatı komşumuz Bulgaristan, kuzeydoğu komşumuz Gürcistan'dır. Doğumuzda olup denize kıyısı bulunmayan komşumuz ise Ermenistan'dır. Cevap A.",
    "celdiriciler": {
-    "A": "Gürcistan kuzeydoğuda renkli gösterilmiştir.",
-    "B": "Ermenistan doğuda renkli gösterilmiştir.",
-    "C": "İran doğuda renkli gösterilmiştir."
+    "B": "İran'ın Hazar Denizi'ne kıyısı olduğunu bilmez.",
+    "C": "Yunanistan'ın Karadeniz'e kıyısı olduğunu sanır.",
+    "D": "Karadeniz kıyısındaki iki komşunun yönlerini karıştırır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_02.svg",
+   "gorsel": "gorseller/T03_02_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "harita",
-    "tarif": "Doğu komşuları (V03)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Bu ülkeler hangileri?",
+     "basliklar": [
+      "Numara",
+      "Türkiye'ye göre yönü",
+      "Denize kıyısı"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Kuzeybatı",
+       "Karadeniz"
+      ],
+      [
+       "2",
+       "Kuzeydoğu",
+       "Karadeniz"
+      ],
+      [
+       "3",
+       "Doğu",
+       "Yok"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "baglam_alani": "konum",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı harita üç soruda kullanılıyordu, kök yalnız renge baktırıyordu",
+   "yama": "dd6c7e09"
   },
   {
    "zorluk": "orta",
@@ -104,44 +136,74 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kalip": "görselli + olumsuz + kayıt",
-   "kok": "Bir öğrenci, Gürcistan hakkında bir bilgi kartı hazırladı. Bulduğu bazı bilgileri kartın alt kısmına simgelerle kaydetti.\n\nKarttaki simgeler aşağıdaki bilgilerden hangisini göstermek için kullanılmış OLAMAZ?",
+   "kalip": "tablolu + gerekli bilgi",
+   "kok": "Duru, araştırdığı ülke için defterine “Bayrağında beyaz, yeşil ve kırmızı var.” yazdı. Ülkenin adını yazmayı unuttu. Sonra tabloda bu renkleri iki ülkede gördü.\n\n<b>Duru'nun notunda hangi bilgi de olsaydı ülke kesin olarak bulunurdu?</b>",
    "secenekler": [
-    "Ülkenin dağlık bir yapıya sahip olduğu",
-    "Ülkenin büyük bölümünün çöllerle kaplı olduğu",
-    "Ülkede çayın sevilen bir içecek olduğu",
-    "Ülkeye trenle ulaşım yapılabildiği"
+    "Ülkenin bize komşu olduğu",
+    "Çizgilerin yatay olduğu",
+    "Bayraktaki renklerin sayısı",
+    "Renklerin üstten alta sırası"
    ],
-   "cevap": "B",
-   "ilke": "Bilgiler simgelerle de kaydedilebilir.",
+   "cevap": "D",
+   "ilke": "Eksik kaydedilen bilgi birden çok ülkeye uyabilir; ayırt eden özellik de yazılmalıdır.",
    "veri": "",
-   "sonuc": "Kartta dağ, su, çay takımı ve tren simgeleri vardır. Çölü gösteren bir simge yoktur; ayrıca Gürcistan çöllerle kaplı değildir. Cevap B.",
+   "sonuc": "Beyaz, yeşil ve kırmızı hem Bulgaristan'ın hem İran'ın bayrağında vardır. Sıra yazılsaydı en üstte beyaz mı yeşil mi olduğu anlaşılır, iki ülke ayrılırdı. Cevap D.",
    "celdiriciler": {
-    "A": "Dağ simgesi bu bilgiyi gösterir.",
-    "C": "Çay takımı simgesi bu bilgiyi gösterir.",
-    "D": "Tren simgesi bu bilgiyi gösterir."
+    "A": "Tablodaki ülkelerin hepsinin komşumuz olduğunu atlar.",
+    "B": "Tablodaki sıranın üstten alta verildiğini, çizgilerin hep yatay olduğunu görmez.",
+    "C": "İki bayrakta da üç renk olduğunu fark etmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3g",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "ç",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_03.svg",
+   "gorsel": "gorseller/T03_03_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "bilgi kartı",
-    "tarif": "Gürcistan kartı (V13)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Komşu ülkelerin bayraklarındaki yatay çizgiler",
+     "basliklar": [
+      "Ülke",
+      "Üstten alta renkler"
+     ],
+     "satirlar": [
+      [
+       "Bulgaristan",
+       "Beyaz, yeşil, kırmızı"
+      ],
+      [
+       "Ermenistan",
+       "Kırmızı, mavi, turuncu"
+      ],
+      [
+       "İran",
+       "Yeşil, beyaz, kırmızı"
+      ],
+      [
+       "Azerbaycan",
+       "Mavi, kırmızı, yeşil"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "baglam_alani": "bağımsızlık sembolleri",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "simge kartı üç soruda kullanılıyordu, çeldiriciler görselden okunuyordu",
+   "yama": "dd6c7e09"
   },
   {
    "zorluk": "orta",
@@ -150,7 +212,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + görüş değerlendirme + sütunlu",
-   "kok": "Ali ve Zeynep, komşu ülkeler hakkında nasıl bilgi topladıklarını konuşuyor. Ali'nin elinde tablet, Zeynep'in elinde ansiklopedi var.\n\nHangi öğrencinin yöntemi daha doğrudur ve bunun nedeni nedir?",
+   "kok": "Ali ve Zeynep, komşu ülkeler hakkında nasıl bilgi topladıklarını konuşuyor. Ali'nin elinde tablet, Zeynep'in elinde ansiklopedi var.\n\n<b>Hangi öğrencinin yöntemi daha doğrudur ve bunun nedeni nedir?</b>",
    "secenekler": [
     [
      "Ali",
@@ -202,7 +264,9 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -210,44 +274,71 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + bağlam",
-   "kok": "Can ve Elif, kütüphanede Suriye'nin başkentiyle ilgili buldukları bilgileri konuşuyor.\n\nCan ve Elif'in bu konuşmada bilgi toplamanın hangi aşamasını gerçekleştirdikleri söylenebilir?",
+   "kalip": "şeritli + hata bulma",
+   "kok": "Kerem, Suriye'nin başkentini atlastan bulmak istedi. Defterine “Halep” yazdı. Kerem'in yaptıkları şeritte sırasıyla verilmiştir.\n\n<b>Kerem'i yanlış bilgiye götüren adım hangisidir?</b>",
    "secenekler": [
-    "Bilgiyi doğrulama",
-    "Kaynakları belirleme",
-    "Bilgiyi kaydetme",
-    "Araştırma konusunu seçme"
+    "1. adım: Kaynak olarak atlası seçmesi",
+    "2. adım: Dizinden sayfayı bulması",
+    "3. adım: Sınırımıza yakın kenti seçmesi",
+    "4. adım: Bulduğunu deftere yazması"
    ],
-   "cevap": "A",
-   "ilke": "Aynı bilginin farklı kaynaklarda aynı olması bilginin doğru olduğunu destekler.",
+   "cevap": "C",
+   "ilke": "Haritalarda başkentler özel bir işaretle gösterilir; işaretin anlamı harita anahtarında yazar.",
    "veri": "",
-   "sonuc": "Can bilgiyi internet sitesinde, Elif ise ansiklopedide aramış; iki kaynakta da aynı bilgiyi bulmuşlardır. Bu, bilgiyi doğrulamadır. Cevap A.",
+   "sonuc": "Atlas seçmek ve dizine bakmak doğrudur. Kerem 3. adımda başkent işaretini aramamış, sınırımıza yakın büyük kenti başkent sanmıştır. Suriye'nin başkenti Şam'dır. Cevap C.",
    "celdiriciler": {
-    "B": "Kaynaklar zaten belirlenmiş ve kullanılmaktadır.",
-    "C": "Bilgiyi bir yere yazmamışlardır.",
-    "D": "Konu zaten seçilmiştir."
+    "A": "Atlasta başkentlerin gösterilmediğini sanır.",
+    "B": "Dizin kullanmanın yanlış sayfaya götürdüğünü düşünür.",
+    "D": "Hatanın yazarken değil, daha önce yapıldığını fark etmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_05.svg",
+   "gorsel": "gorseller/T03_05_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "sahne",
-    "tarif": "Kütüphanede doğrulama (V18)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "Kerem'in çalışması",
+     "duraklar": [
+      [
+       "1. adım",
+       "Atlas seçti."
+      ],
+      [
+       "2. adım",
+       "Dizinden Suriye haritasını buldu."
+      ],
+      [
+       "3. adım",
+       "Sınırımıza yakın büyük kenti başkent saydı."
+      ],
+      [
+       "4. adım",
+       "Deftere “Halep” yazdı."
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "baglam_alani": "atlas kullanımı",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "doğrulama aşamasını tanıma tekrar ediyordu",
+   "yama": "dd6c7e09"
   },
   {
    "zorluk": "orta",
@@ -256,7 +347,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + harita + sütunlu",
-   "kok": "Ders kitabındaki haritada, Türkiye'nin güneyinde ve doğusunda yer alan komşu ülkeler numaralandırılmış.\n\nHaritada başkenti Bağdat olan ülkenin numarası ve bu ülkenin adı aşağıdakilerin hangisinde birlikte verilmiştir?",
+   "kok": "Ders kitabındaki haritada, Türkiye'nin güneyinde ve doğusunda yer alan komşu ülkeler numaralandırılmış.\n\n<b>Haritada başkenti Bağdat olan ülkenin numarası ve bu ülkenin adı aşağıdakilerin hangisinde birlikte verilmiştir?</b>",
    "secenekler": [
     [
      "1",
@@ -308,7 +399,9 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -316,24 +409,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + yargı",
-   "kok": "Okul koridorunda Türkiye'yi ve kara sınırı komşularını gösteren büyük bir harita asılı.\n\nKoridordaki haritaya göre aşağıdakilerden hangisi doğrudur?",
+   "kalip": "görselli + eşleştirme",
+   "kok": "Defne, yere büyük bir pusula gülü çizdi. Ortasını Türkiye saydı. Komşu ülkelerin adlarını yazdığı kartları uygun yönlere koyacak.\n\n<b>Hangi iki kartın yeri doğru verilmiştir?</b>",
    "secenekler": [
-    "Yunanistan, Türkiye'nin doğusunda yer alır.",
-    "Gürcistan'ın Akdeniz'e kıyısı vardır.",
-    "Bulgaristan ile İran arasında kara sınırı vardır.",
-    "Suriye ve Irak, Türkiye'nin güneyinde yer alır."
+    "Gürcistan L'de, Yunanistan N'de",
+    "Gürcistan K'de, İran N'de",
+    "Suriye L'de, İran N'de",
+    "Yunanistan K'de, Suriye M'de"
    ],
    "cevap": "D",
-   "ilke": "Haritalar komşu ülkelerin yönünü ve kıyılarını gösterir.",
+   "ilke": "Ülkelerin konumu, Türkiye'ye göre yönleri söylenerek anlatılır.",
    "veri": "",
-   "sonuc": "Suriye (bej) ve Irak (turuncu) Türkiye'nin güneyinde yer alır. Yunanistan batıdadır, Gürcistan Karadeniz kıyısındadır, Bulgaristan ile İran birbirinden çok uzaktır. Cevap D.",
+   "sonuc": "Pusula gülünde K batıyı, L kuzeydoğuyu, M güneyi, N doğuyu gösterir. Yunanistan batımızda, Suriye güneyimizdedir. Gürcistan L'ye, İran N'ye konur. Cevap D.",
    "celdiriciler": {
-    "A": "Yunanistan batıdadır.",
-    "B": "Gürcistan Karadeniz kıyısındadır.",
-    "C": "İki ülke arasında Türkiye vardır."
+    "A": "Doğu ile batıyı karıştırır, Yunanistan'ı doğuya koyar.",
+    "B": "Gürcistan'ı batıda sanır; oysa kuzeydoğudadır.",
+    "C": "Güney komşumuz Suriye'yi kuzeydoğuya koyar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4d",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -353,7 +446,21 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "baglam_alani": "yön",
+   "gorsel_bekleyen": "SB.5.2.4_T03_07_v2",
+   "gorsel_etiketleri": [
+    "Kuzey = üstteki uç",
+    "K = soldaki kart",
+    "L = sağ üst çaprazdaki kart",
+    "M = alttaki kart",
+    "N = sağdaki kart",
+    "Türkiye = pusula gülünün ortası"
+   ],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı komşu haritası üç soruda kullanılıyordu",
+   "yama": "dd6c7e09"
   },
   {
    "zorluk": "zor",
@@ -362,7 +469,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + işlem",
-   "kok": "Bir okuldaki 40 öğrenciye \"Komşu bir ülkeyle ilgili bulduğunuz bilgiyi doğrulamak için hangi kaynağa bakarsınız?\" sorusu soruldu. Her öğrenci bir kaynak seçti. Sonuçlar grafikte gösteriliyor.\n\nGrafiğe göre güvenilirliği kesin olmayan bir kaynağı seçen öğrenci sayısı ile resmî siteyi seçen öğrenci sayısı arasındaki fark kaçtır?",
+   "kok": "Bir okuldaki 40 öğrenciye \"Komşu bir ülkeyle ilgili bulduğunuz bilgiyi doğrulamak için hangi kaynağa bakarsınız?\" sorusu soruldu. Her öğrenci bir kaynak seçti. Sonuçlar grafikte gösteriliyor.\n\n<b>Grafiğe göre güvenilirliği kesin olmayan bir kaynağı seçen öğrenci sayısı ile resmî siteyi seçen öğrenci sayısı arasındaki fark kaçtır?</b>",
    "secenekler": [
     "4",
     "8",
@@ -398,7 +505,9 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -407,7 +516,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + karşılaştırma + sütunlu",
-   "kok": "Ece ve Kaan, Ermenistan hakkında topladıkları bilgileri birer nota kaydetti.\n\nKaan'ın kaydında eksik olan bilgi ve bu bilginin neden gerekli olduğu aşağıdakilerin hangisinde birlikte verilmiştir?",
+   "kok": "Ece ve Kaan, Ermenistan hakkında topladıkları bilgileri birer nota kaydetti.\n\n<b>Kaan'ın kaydında eksik olan bilgi ve bu bilginin neden gerekli olduğu aşağıdakilerin hangisinde birlikte verilmiştir?</b>",
    "secenekler": [
     [
      "Ülkenin adı",
@@ -459,7 +568,9 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG1",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -468,7 +579,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + bağlam",
-   "kok": "Bir öğrenci, okul atlasını kullanarak komşu ülkeler hakkında bilgi toplamak istemektedir. Öğrencinin aradığı bilgiler şunlardır:\n\nI. Yunanistan'ın başkenti\nII. Irak'ın hangi ülkelerle komşu olduğu\nIII. Gürcistan'da bir ailenin dün akşam ne yediği\n\nBu bilgilerden hangileri atlasta bulunabilir?",
+   "kok": "Bir öğrenci, okul atlasını kullanarak komşu ülkeler hakkında bilgi toplamak istiyor. Merak ettiği bilgiler şunlardır:\n\nI. Yunanistan'ın başkenti\nII. Irak'ın hangi ülkelerle komşu olduğu\nIII. Gürcistan'da geçen hafta açılan serginin konusu\n\n<b>Öğrenci bu bilgilerden hangilerini atlasta bulabilir?</b>",
    "secenekler": [
     "I ve II",
     "Yalnız I",
@@ -480,11 +591,11 @@
    "veri": "",
    "sonuc": "Atlasta başkentler (I) ve ülkelerin komşuları (II) gösterilir. Bir ailenin ne yediği (III) atlasta yer almaz; bu ancak o aileyle konuşularak öğrenilebilir. Cevap A.",
    "celdiriciler": {
-    "B": "II de atlasta bulunabilir.",
-    "C": "III atlasta bulunamaz.",
-    "D": "III atlasta bulunamaz."
+    "B": "Haritadaki sınır çizgilerinden komşuların bulunacağını düşünmez.",
+    "C": "Atlasta güncel haberlerin yer aldığını sanır.",
+    "D": "Geçen haftaki bir olayın basılı atlasta olamayacağını düşünmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip1",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -493,7 +604,11 @@
    "tur": "T01",
    "no": 10,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG9",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "üçüncü öncül gülünç kalıyordu",
+   "yama": "dd6c7e09"
   },
   {
    "zorluk": "orta",
@@ -501,24 +616,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "uzun şıklı + bağlam",
-   "kok": "Bilgi toplama sürecinin bir aşaması, aranan bilgiye kaynak içinden ulaşmaktır.\n\nAşağıdakilerden hangisi bu aşamaya, yani bilgiyi bulmaya örnektir?",
+   "kalip": "uzun şıklı + karar",
+   "kok": "Elif, 600 sayfalık bir ansiklopedide Yunanistan maddesini arıyor. Maddeler alfabe sırasıyla dizilmiş. Elif sayfaları baştan tek tek çeviriyor ve zaman kaybediyor.\n\n<b>Elif maddeye daha kısa sürede nasıl ulaşır?</b>",
    "secenekler": [
-    "Araştırmaya başlamadan önce kütüphaneye gidip gitmemeye karar vermek",
-    "Kaydedilen bilgilerin altına kullanılan kaynakların adını ve tarihini yazmak",
-    "Bulunan bilgiyi bir arkadaşının kullandığı başka bir kaynakla karşılaştırmak",
-    "Ansiklopedinin içindekiler bölümünden Yunanistan maddesini bulup okumak"
+    "Resimli sayfalarda durup denizi gösteren bir fotoğraf arayarak",
+    "Komşu ülke olduğu için K harfiyle başlayan maddeleri inceleyerek",
+    "Kitabın ortasını açıp oradan başa doğru sayfaları tek tek çevirerek",
+    "Kitabın sonlarına doğru gidip Y harfiyle başlayan maddelere bakarak"
    ],
    "cevap": "D",
-   "ilke": "Bilgiyi bulma aşamasında kaynak içinde aranan bilgiye ulaşılır.",
+   "ilke": "Alfabe sırasıyla dizilen kaynaklarda madde, adının ilk harfine göre aranır.",
    "veri": "",
-   "sonuc": "Ansiklopedide ilgili maddeyi bulup okumak, bilgiyi bulmadır. Diğer seçenekler kaynak belirleme, kaydetme ve doğrulama aşamalarına örnektir. Cevap D.",
+   "sonuc": "Yunanistan Y harfiyle başlar. Y alfabenin sonlarında olduğu için Elif kitabın sonlarına yakın sayfaları açarsa maddeye daha çabuk ulaşır. Cevap D.",
    "celdiriciler": {
-    "A": "Bu, kaynak belirleme aşamasıdır.",
-    "B": "Bu, kaydetme aşamasıdır.",
-    "C": "Bu, doğrulama aşamasıdır."
+    "A": "Resimden madde aramanın sıralamadan daha hızlı olduğunu sanır.",
+    "B": "Maddelerin konuya göre değil ada göre dizildiğini atlar.",
+    "C": "Y harfinin alfabenin sonlarında olduğunu düşünmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -527,7 +642,12 @@
    "tur": "Sözel",
    "no": 11,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kütüphane",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aşama tanıma sorusu üç sette aynı kalıpla soruluyordu",
+   "yama": "dd6c7e09"
   },
   {
    "zorluk": "orta",
@@ -536,23 +656,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + sonuç çıkarma",
-   "kok": "Nehir, 2010 yılında basılmış bir ansiklopedide Bulgaristan'ın para biriminin \"leva\" olduğunu okumuştur. Daha sonra Bulgaristan'ın resmî internet sitesinde ülkenin 2026 yılından itibaren \"avro\" kullandığını görmüştür.\n\nNehir'in yaşadığı durumdan çıkarılabilecek en doğru sonuç aşağıdakilerden hangisidir?",
+   "kok": "Nehir, 2010'da basılmış bir ansiklopedide Bulgaristan'ın para biriminin leva olduğunu okudu. Bulgaristan'ın resmî internet sitesinde ise ülkenin 2026'dan başlayarak avro kullandığını gördü.\n\n<b>Nehir bu durumdan hangi kuralı çıkarmalıdır?</b>",
    "secenekler": [
-    "Ansiklopediler hiçbir zaman kullanılmamalıdır.",
-    "İnternet sitelerindeki her bilgi doğrudur.",
-    "Bilginin güncel olup olmadığı kaynağın tarihine bakılarak kontrol edilmelidir.",
-    "Para birimi gibi bilgiler hiçbir zaman değişmez."
+    "İki kaynak farklıysa basılı olan kaynak doğru kabul edilmelidir.",
+    "Bilginin güncelliğini anlamak için kaynağın tarihine bakılmalıdır.",
+    "Ansiklopediler ülkeler hakkında bilgi toplamak için uygun değildir.",
+    "Para birimi değişmediği için bu bilginin tarihi önemli değildir."
    ],
-   "cevap": "C",
+   "cevap": "B",
    "ilke": "Bazı bilgiler zamanla değişir; bu nedenle kaynakların tarihi kontrol edilir.",
    "veri": "",
-   "sonuc": "Ansiklopedi basıldığında doğru olan bilgi zamanla değişmiştir. Güncel resmî kaynak yeni bilgiyi vermektedir. Bu durum, kaynağın tarihine bakılması gerektiğini gösterir. Cevap C.",
+   "sonuc": "Ansiklopedi basıldığında doğru olan bilgi zamanla değişmiştir. Güncel resmî kaynak yeni bilgiyi vermektedir. Bu durum, kaynağın tarihine bakılması gerektiğini gösterir. Cevap B.",
    "celdiriciler": {
-    "A": "Ansiklopediler değişmeyen bilgiler için güvenilirdir.",
-    "B": "Her internet sitesi güvenilir değildir; burada güvenilen resmî sitedir.",
-    "D": "Bulgaristan'ın para birimi değişmiştir."
+    "A": "Basılı kaynağın eskiyebileceğini düşünmez.",
+    "C": "Tek bir bilginin eskimesinden bütün kaynağın değersiz olduğunu çıkarır.",
+    "D": "Bulgaristan örneğinde para biriminin değiştiğini görmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3j",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -561,7 +681,11 @@
    "tur": "Sözel",
    "no": 12,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler “hiçbir zaman, her” sözcükleriyle kendini ele veriyordu",
+   "yama": "dd6c7e09"
   },
   {
    "zorluk": "orta",
@@ -569,24 +693,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "sıralama + bağlam",
-   "kok": "Arda, komşu ülkeler hakkında bir araştırma yapmıştır. Arda'nın yaptığı işler karışık olarak verilmiştir:\n\nK. Bilgileri tabloya yazdı.\nL. Atlas ve ansiklopedi kullanmaya karar verdi.\nM. Bulduğu başkent bilgilerini ansiklopediden kontrol etti.\nN. Atlasta ülkelerin başkentlerini buldu.\n\nArda'nın yaptığı işlerin doğru sıralaması aşağıdakilerden hangisidir?",
+   "kalip": "grafikli + en az",
+   "kok": "Arda, İran'ın başkentini iki farklı kaynaktan kontrol etmek istiyor. Grafik, her kaynağa bakmanın kaç dakika sürdüğünü gösteriyor.\n\n<b>Arda bu işi en az kaç dakikada bitirebilir?</b>",
    "secenekler": [
-    "L, N, M, K",
-    "N, L, K, M",
-    "L, M, N, K",
-    "K, N, M, L"
+    "13",
+    "15",
+    "5",
+    "18"
    ],
    "cevap": "A",
-   "ilke": "Bilgi toplama sırası: kaynak belirleme, bulma, doğrulama, kaydetme.",
+   "ilke": "Doğrulama için en az iki farklı kaynağa bakılır.",
    "veri": "",
-   "sonuc": "Önce kaynaklar belirlenir (L), sonra bilgi bulunur (N), ardından doğrulanır (M) ve en son kaydedilir (K). Cevap A.",
+   "sonuc": "En kısa süren iki kaynak atlas (5 dakika) ve resmî internet sitesidir (8 dakika). 5 + 8 = 13 dakika. Tek kaynağa bakmak doğrulama sayılmaz. Cevap A.",
    "celdiriciler": {
-    "B": "Kaynak belirlenmeden bilgi bulunamaz.",
-    "C": "Bulunmayan bilgi doğrulanamaz.",
-    "D": "Kaydetme en son yapılır."
+    "B": "Atlas ile ansiklopediyi toplar, daha kısa süren siteyi görmez.",
+    "C": "En kısa süreyi alır, ikinci kaynağı unutur.",
+    "D": "İnternet sitesi ile ansiklopediyi toplar, atlası atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3i",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -595,7 +719,37 @@
    "tur": "Sözel",
    "no": 13,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "zaman planlama",
+   "cizim": {
+    "tur": "yatay",
+    "veri": {
+     "tur": "yatay",
+     "baslik": "Kaynağa bakma süresi",
+     "x": [
+      "Atlas",
+      "Resmî internet sitesi",
+      "Ansiklopedi",
+      "Aile büyüğüyle görüşme"
+     ],
+     "seriler": {
+      "Süre": [
+       5,
+       8,
+       10,
+       25
+      ]
+     },
+     "birim": "dakika"
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aşama sıralama iki sette daha soruluyordu",
+   "yama": "dd6c7e09",
+   "gorsel": "gorseller/T03_13_g2.svg"
   },
   {
    "zorluk": "kolay",
@@ -604,7 +758,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + karar",
-   "kok": "Hasan, bir sosyal medya paylaşımında \"Suriye'nin denize kıyısı yoktur.\" yazdığını görmüştür. Paylaşımı yapan kişinin kim olduğu belli değildir.\n\nHasan'ın bu bilgiyle ilgili yapması gereken en doğru davranış aşağıdakilerden hangisidir?",
+   "kok": "Hasan, bir sosyal medya paylaşımında \"Suriye'nin denize kıyısı yoktur.\" yazdığını görmüştür. Paylaşımı yapan kişinin kim olduğu belli değildir.\n\n<b>Hasan'ın bu bilgiyle ilgili yapması gereken en doğru davranış aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Bilgiyi hemen defterine yazıp kaynak olarak paylaşımı göstermek",
     "Bilgiyi atlas gibi güvenilir bir kaynaktan kontrol etmek",
@@ -629,7 +783,9 @@
    "tur": "Sözel",
    "no": 14,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   }
  ],
  "set_no": "T03"

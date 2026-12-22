@@ -24,25 +24,25 @@
     "durum": "cizildi",
     "cizen": "Claude (vektorkit harita)"
    },
-   "kok": "Trakya'yı gösteren bir haritada bazı yerler numaralarla işaretlenmiştir. Haritanın açıklamasında şu bilgi yer alır: \"Mustafa Kemal, 1915 başında komutanı olduğu 19. Tümen'i bir şehirde kurdu; daha önce I. Balkan Savaşı sırasında ise Gelibolu Yarımadası'nın girişindeki bir yerde kolordu kurmayı olarak görev yapmıştı.\"\n\n<b>Açıklamada sözü edilen tümenin kurulduğu şehir ve Balkan Savaşı'ndaki görev yeri haritada sırasıyla hangi numaralardır?</b>",
+   "kok": "Trakya haritasının açıklamasında şu bilgi yer alır: “Mustafa Kemal, 1912 sonunda Gelibolu Yarımadası'nın girişindeki bölgede savunma hazırlıklarına katıldı. Temmuz 1913'te buradan ilerleyen birlikler, daha önce Bulgarların eline geçen şehri geri aldı.”\n\n<b>Birliklerin yola çıktığı yer ile geri aldığı şehir haritada sırasıyla hangi numaralardır?</b>",
    "secenekler": [
     "1 – 4",
+    "4 – 1",
     "4 – 2",
-    "2 – 4",
     "3 – 1"
    ],
-   "cevap": "C",
-   "ilke": "19. Tümen Tekirdağ'da (2) kurulmuş; Balkan Savaşı'nda Bolayır'da (4) görev yapmıştır.",
-   "veri": "Tekirdağ = 2, Bolayır = 4.",
-   "sonuc": "Cevap 2 – 4. Cevap C.",
+   "cevap": "B",
+   "ilke": "Metindeki yer tarifi haritadaki konuma çevrilir, sonra ilerleme yönü izlenir.",
+   "veri": "Yarımadanın girişi 4 numaradadır. Bulgarlardan geri alınan şehir Edirne'dir ve 1 numarayla gösterilmiştir.",
+   "sonuc": "4 – 1. Cevap B.",
    "celdiriciler": {
-    "A": "1 Edirne'dir.",
-    "B": "Sıra ters verilmiştir.",
-    "D": "3 İstanbul, 1 Edirne'dir."
+    "A": "Yönü ters kurar; birlikler yarımadadan şehre doğru ilerlemiştir.",
+    "C": "Çıkış yerini bulur; geri alınan şehir Marmara kıyısında değil, sınıra yakındır.",
+    "D": "Birliklerin İstanbul'dan yola çıktığını sanır; açıklamada yarımadanın girişi yazılıdır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 1,
    "gorsel": "gorseller/1.png",
    "mantik": "K3",
@@ -50,7 +50,12 @@
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
    "kurgu": "KG8",
-   "duzeltme": "birak"
+   "duzeltme": "yenile",
+   "baglam_alani": "Trakya haritası",
+   "gorsel_islev": "Öğrenci yerlerin konumunu yalnız haritadan bulur.",
+   "sira_sabit": true,
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "264debf7"
   },
   {
    "kalip": "bağlam",
@@ -60,7 +65,7 @@
    "kok_tipi": "olumlu",
    "kok": "Kongre tutanaklarını inceleyen bir tarihçi şunu aktarıyor: \"Mustafa Kemal, 1909'da Selanik'te yapılan İttihat ve Terakki Cemiyeti kongresinde, subayların siyasetle uğraşmasının orduyu zayıflatacağını söyledi. Ordunun siyasetten uzak durarak yalnızca askerlik göreviyle ilgilenmesi gerektiğini savundu.\"\n\n<b>Tutanaklarda yer alan bu görüş, Mustafa Kemal'in askerlik mesleğine bakışı hakkında neyi ortaya koyar?</b>",
    "secenekler": [
-    "Ordunun birliğini ve tarafsızlığını önemseyen ilkeli bir asker olması",
+    "Ordunun birliğini ve tarafsızlığını önemsemesi",
     "Subayların ülke sorunlarını hiç düşünmemesini istemesi",
     "Orduyu yönetme yetkisinin cemiyete verilmesini savunması",
     "Siyasete girmek için askerlikten ayrılmayı planlaması"
@@ -68,7 +73,7 @@
    "cevap": "A",
    "ilke": "Ordunun siyasetten uzak tutulmasını savunmak, güçlü ve tarafsız ordu anlayışıdır.",
    "veri": "Subayların siyasetle uğraşmasının orduyu zayıflatacağını söylemiş, ordunun yalnız askerlik göreviyle ilgilenmesini savunmuştur; bu, tarafsız ve güçlü ordu düşüncesidir.",
-   "sonuc": "Ordunun birliğini ve tarafsızlığını önemseyen ilkeli bir asker olması. Cevap A.",
+   "sonuc": "Ordunun birliğini ve tarafsızlığını önemsemesi. Cevap A.",
    "celdiriciler": {
     "B": "Siyasetten uzak durmayı ilgisizlik sayar; istenen, orduyu siyasi çekişmeye katmamaktır.",
     "C": "Kongredeki konuşmayı cemiyeti destekleme sanır; görüş, orduyu cemiyetten ayırır.",
@@ -76,7 +81,7 @@
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 2,
    "mantik": "K2",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -84,8 +89,8 @@
    "dil_surum": 2,
    "kurgu": "KG1",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "çeldiriciler görüşün açık tersiydi",
-   "yama": "8cba7d63"
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "264debf7"
   },
   {
    "kalip": "görselli",
@@ -94,15 +99,45 @@
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "olay kartları",
-    "tarif": "Beş numaralı kart.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Tarih zinciri halkaları",
+     "basliklar": [
+      "Halka",
+      "Gelişme"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "Derne Komutanı oldu."
+      ],
+      [
+       "II",
+       "Şam'daki 5. Ordu'ya atandı."
+      ],
+      [
+       "III",
+       "Sofya'da askerî ataşe oldu."
+      ],
+      [
+       "IV",
+       "Pikardi manevralarını izledi."
+      ],
+      [
+       "V",
+       "Hareket Ordusu'nda görev aldı."
+      ]
+     ],
+     "genislik": [
+      1,
+      6
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in askerlik hayatına ait beş gelişme, bir \"tarih zinciri\" oyununda numaralı halkalara yazılmıştır. Oyunda halkaların, olayların yaşandığı sırayla birbirine eklenmesi gerekmektedir.\n\n<b>Zinciri doğru kuran bir oyuncu halkaları hangi sırayla eklemiştir?</b>",
+   "kok": "Mustafa Kemal'in askerlik hayatına ait beş gelişme, bir “tarih zinciri” oyununda numaralı halkalara yazılmıştır. Oyunda halkaların, olayların yaşandığı sırayla birbirine eklenmesi gerekmektedir.\n\n<b>Zinciri doğru kuran bir oyuncu halkaları hangi sırayla eklemiştir?</b>",
    "secenekler": [
     "II - IV - V - I - III",
     "II - V - IV - I - III",
@@ -110,26 +145,28 @@
     "II - V - I - IV - III"
    ],
    "cevap": "B",
-   "ilke": "Şam 1905, Tobruk 1911, Sofya 1913, Conkbayırı 1915, Halep 1918.",
-   "veri": "II → V → IV → I → III.",
-   "sonuc": "Cevap II - V - IV - I - III. Cevap B.",
+   "ilke": "Şam 1905, Hareket Ordusu 1909, Pikardi 1910, Derne Komutanlığı 1912, Sofya 1913.",
+   "veri": "Yıllara göre sıra II (1905), V (1909), IV (1910), I (1912), III (1913) olur.",
+   "sonuc": "II - V - IV - I - III. Cevap B.",
    "celdiriciler": {
-    "A": "Tobruk Sofya'dan öncedir.",
-    "C": "Şam ilk görevdir.",
-    "D": "Sofya Conkbayırı'ndan öncedir."
+    "A": "Pikardi gezisini Hareket Ordusu'ndan önceye koyar; gezi bir yıl sonra, 1910'dadır.",
+    "C": "Selanik'ten yola çıkan orduyu ilk görevi sanır; önce Şam'da görev yapmıştır.",
+    "D": "Derne'yi Pikardi'den önceye alır; Trablusgarp Savaşı 1911'de başlamıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 3,
-   "gorsel": "gorseller/3.svg",
+   "gorsel": "gorseller/T12_03_g2.svg",
    "mantik": "K7",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA814_T12_03",
    "kurgu": "KG12",
-   "duzeltme": "birak"
+   "duzeltme": "onar",
+   "gorsel_islev": "Öğrenci halkalardaki gelişmeleri yalnız tablodan okur.",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "264debf7"
   },
   {
    "kalip": "öncüllü",
@@ -173,41 +210,52 @@
    "uyaran": "grafik",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "yatay zaman çubukları",
-    "tarif": "1915'teki üç görev, aylar.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "matplotlib"
+    "tur": "daire",
+    "veri": {
+     "tur": "daire",
+     "baslik": "Raporların konuları (temsilî)",
+     "dilimler": {
+      "Ordu": 9,
+      "Siyaset": 6,
+      "Ekonomi": 3,
+      "Toplum hayatı": 2
+     },
+     "birim": "rapor"
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Bir zaman grafiğinde Mustafa Kemal'in 1915 yılındaki görevleri aylara göre yaklaşık olarak gösterilmiştir. Grafiğin altındaki notta, onun 1 Haziran 1915'te albay rütbesine yükseldiği belirtilmektedir.\n\n<b>Notta verilen tarih grafikte bulunduğunda Mustafa Kemal'in o sırada yürüttüğü görev hangisidir?</b>",
+   "kok": "Grafikte, Sofya'daki bir askerî ataşenin bir yılda yazdığı raporların temsilî konu dağılımı verilmiştir.\n\n<b>Grafiğe göre ataşenin çalışması için hangisi söylenebilir?</b>",
    "secenekler": [
-    "Tekirdağ'da 19. Tümen'in kuruluş çalışmaları",
-    "Arıburnu'nda 19. Tümen Komutanlığı",
-    "Anafartalar Grubu Komutanlığı",
-    "Sofya'da askerî ataşelik"
+    "Ekonomi ile toplumu, siyasetten daha çok incelemiştir.",
+    "Ordu için, öteki konuların toplamından çok yazmıştır.",
+    "Siyaset konusunda, ordunun yarısından az rapor yazmıştır.",
+    "Raporlarının yarısından çoğunu ordu dışı konulara ayırmıştır."
    ],
-   "cevap": "B",
-   "ilke": "Haziran ayı 19. Tümen Komutanlığı (Arıburnu) çubuğunun içindedir.",
-   "veri": "Haziran → mavi çubuk.",
-   "sonuc": "Cevap: 19. Tümen Komutanlığı. Cevap B.",
+   "cevap": "D",
+   "ilke": "Dilimler tek tek değil, toplamla karşılaştırılarak yorumlanır.",
+   "veri": "Toplam 9 + 6 + 3 + 2 = 20 rapordur. Ordu dışındakiler 6 + 3 + 2 = 11'dir ve yarıyı (10) geçer. Bu, ülkeyi çok yönlü gözlemlediğini gösterir.",
+   "sonuc": "Raporlarının yarısından çoğunu ordu dışı konulara ayırmıştır. Cevap D.",
    "celdiriciler": {
-    "A": "Mart başında bitmiştir.",
-    "C": "Ağustos'ta başlamıştır.",
-    "D": "1915 başında sona ermiştir; grafikte yoktur."
+    "A": "İki küçük dilimi büyük sanır; toplamları 5, siyaset ise 6 rapordur.",
+    "B": "En büyük dilimi yarıdan fazla sayar; ordu 9, öteki konular 11 rapordur.",
+    "C": "Siyaseti önemsiz görür; 6 rapor, 9'un yarısından fazladır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 5,
-   "gorsel": "gorseller/5.png",
+   "gorsel": "gorseller/T12_05_g2.svg",
    "mantik": "S1",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "kurgu": "KG15",
-   "duzeltme": "birak"
+   "kurgu": "KG3",
+   "duzeltme": "yenile",
+   "baglam_alani": "ataşe raporları",
+   "gorsel_islev": "Öğrenci rapor sayılarını yalnız grafikten okur.",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "264debf7"
   },
   {
    "kalip": "tablolu",
@@ -244,14 +292,14 @@
    "kok": "Mustafa Kemal, 1908'de Selanik'teki askerî görevinin yanında tablodaki görevi de üstlendi.\n\n<b>Bu görevin ona sağladığı yarar aşağıdakilerden hangisi olabilir?</b>",
    "secenekler": [
     "Avrupa ordularının savaş yöntemlerini öğrenmesi",
-    "Rumeli'nin farklı yerlerini ve halkını yakından tanıması",
+    "Rumeli'nin farklı yerlerini ve halkını tanıması",
     "İtalya'ya karşı savaş deneyimi kazanması",
     "Yabancı bir ülkede devletini temsil etmesi"
    ],
    "cevap": "B",
    "ilke": "Bir görevin kazandırdığı deneyim, o görevde yapılan işe ve gidilen yerlere bağlıdır.",
    "veri": "Görev, Selanik ile Üsküp arasındaki istasyonları gezmeyi gerektirir. Böylece Rumeli'deki şehirler ve insanlar yerinde görülür.",
-   "sonuc": "Rumeli'nin farklı yerlerini ve halkını yakından tanıması. Cevap B.",
+   "sonuc": "Rumeli'nin farklı yerlerini ve halkını tanıması. Cevap B.",
    "celdiriciler": {
     "A": "Demir yolunu Avrupa gezisiyle karıştırır; hat Osmanlı toprakları içindedir.",
     "C": "Tarihleri karıştırır; Trablusgarp Savaşı 1911'de başlamıştır.",
@@ -259,7 +307,7 @@
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 6,
    "gorsel": "gorseller/T12_06_g2.svg",
    "mantik": "K13",
@@ -269,9 +317,9 @@
    "kurgu": "KG17",
    "baglam_alani": "demir yolu müfettişliği",
    "gorsel_islev": "Görevin adı, hattı ve işi yalnız tablodadır.",
-   "duzeltme": "yenile",
-   "duzeltme_nedeni": "“hangi öğrenci” kalıbı fazlaydı, konu 1917'ydi",
-   "yama": "8cba7d63"
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "264debf7"
   },
   {
    "kalip": "bağlam",
@@ -279,32 +327,35 @@
    "zorluk": "zor",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Mustafa Kemal'in Arıburnu, Conkbayırı ve Anafartalar'da kazandığı başarılar dönemin gazetelerinde yer aldı. Cepheden dönen askerler de onun cesaretini ve yönetim becerisini anlattı. Mustafa Kemal, kısa sürede “Anafartalar Kahramanı” olarak anılmaya başlandı.\n\n<b>Gazete haberleri ve asker anlatıları, Mustafa Kemal'in sonraki yıllarını nasıl etkilemiş olabilir?</b>",
+   "kok": "Bir yazar şöyle demektedir: “1913'te cephelerden sonra bir başkente gönderilen Mustafa Kemal, bu sakin dönemi dinlenerek değil, <b>ordusuna yararlı bir iş üreterek</b> geçirdi.”\n\n<b>Yazarın görüşünü en iyi destekleyen bilgi hangisidir?</b>",
    "secenekler": [
-    "Ordu ve halk arasında tanınarak güven duyulan bir komutan hâline gelmesi",
-    "Askerlikten ayrılarak hemen siyasete atılması",
-    "Savaşın geri kalanında hiçbir cephede görev almaması",
-    "Yabancı bir ülkeye askerî ataşe olarak gönderilmesi"
+    "Sofya'daki elçilikte arkadaşı Fethi Bey'le birlikte çalışması",
+    "Subayların yetişmesi üzerine düşüncelerini bir eserde toplaması",
+    "Sofya'da bulunduğu sırada yarbaylığa yükseltilmesi",
+    "Sofya'daki davetlerde ve operada birçok kişiyle tanışması"
    ],
-   "cevap": "A",
-   "ilke": "Başarıların duyulması ona ordu ve halk nezdinde itibar ve güven kazandırmıştır.",
-   "veri": "Gazete + askerler + unvan → tanınma ve güven.",
-   "sonuc": "Cevap: tanınan ve güvenilen komutan olması. Cevap A.",
+   "cevap": "B",
+   "ilke": "Kanıt, görüşün iki koşulunu da karşılamalıdır: bir iş üretmek ve bunun orduya yararlı olması.",
+   "veri": "Mustafa Kemal, 1914'te Sofya'da Zabit ve Kumandan ile Hasbıhal'i yazmıştır. Eser, subayların yetişmesiyle ilgilidir; yani hem üretimdir hem orduya yöneliktir.",
+   "sonuc": "Subayların yetişmesi üzerine düşüncelerini bir eserde toplaması. Cevap B.",
    "celdiriciler": {
-    "B": "Askerliği sürdürmüştür.",
-    "C": "1916'da Kafkas Cephesi'ne gitmiştir.",
-    "D": "Ataşelik Çanakkale'den öncedir."
+    "A": "İyi bir çalışma ortamını üretim sayar; ortaya çıkan bir iş belirtilmez.",
+    "C": "Terfiyi yapılan işin kanıtı sanır; rütbe, ne ürettiğini göstermez.",
+    "D": "Etkin bir yaşamı yeterli bulur; bunun orduya yararı belirtilmemiştir."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 7,
    "mantik": "Tip3c",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "kurgu": "KG17",
-   "duzeltme": "birak"
+   "kurgu": "KG18",
+   "duzeltme": "yenile",
+   "baglam_alani": "Sofya yılı değerlendirmesi",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "264debf7"
   },
   {
    "kalip": "grafikli",
@@ -405,21 +456,21 @@
    "secenekler": [
     "“Tobruk'ta İtalyanlara karşı ilk başarımızı kazandık.”",
     "“Hareket Ordusu yarın İstanbul'a girecek.”",
-    "“Düşman bu sabah Arıburnu'na asker çıkardı.”",
+    "“Edirne'yi geri almak için bugün yola çıkıyoruz.”",
     "“Dün Bulgar meclisindeki tartışmaları izledim.”"
    ],
    "cevap": "D",
    "ilke": "Bir canlandırma metni, yer ve zaman bilgisiyle uyumlu olmalıdır.",
    "veri": "Aralık 1913'te Mustafa Kemal Sofya'da ataşedir ve Bulgar meclisinin çalışmalarını izlemektedir; öteki olaylar başka yıllara aittir.",
-   "sonuc": "“Dün Bulgar meclisindeki tartışmaları izledim.”. Cevap D.",
+   "sonuc": "“Dün Bulgar meclisindeki tartışmaları izledim. Cevap D.",
    "celdiriciler": {
     "A": "Yurt dışındaki görevleri karıştırır; Tobruk başarısı Aralık 1911'dedir.",
     "B": "Bilinen bir görevini seçer; bu olay Nisan 1909'dadır.",
-    "C": "Sofya'dan sonraki görevini önceye alır; çıkarma Nisan 1915'tedir."
+    "C": "Balkan Savaşı'nı ataşelik döneminde sürüyor sanır; Edirne Temmuz 1913'te geri alınmıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 9,
    "gorsel": "gorseller/T12_09_g2.svg",
    "mantik": "K9",
@@ -429,9 +480,9 @@
    "kurgu": "KG15",
    "baglam_alani": "Sofya'dan mektup",
    "gorsel_islev": "Mektubun yeri ve tarihi yalnız zarftan okunur.",
-   "duzeltme": "yenile",
-   "duzeltme_nedeni": "doğru-yanlış dizisi kalıbı fazlaydı, konu 1918'di",
-   "yama": "8cba7d63"
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "264debf7"
   },
   {
    "kalip": "uzun şıklı",
@@ -441,23 +492,23 @@
    "kok_tipi": "olumsuz",
    "kok": "İleri görüşlülük, olayların gelecekte nasıl gelişeceğini önceden kestirebilmektir. Bir öğrenci, Mustafa Kemal'in bu özelliğini gösteren örnekleri bir listede toplamıştır.\n\n<b>Verilen tanım dikkate alındığında listedeki örneklerden hangisi bu listeye <u>uymaz</u>?</b>",
    "secenekler": [
-    "Gelibolu Yarımadası'nda düşmanın çıkarma yapabileceği yerleri önceden tahmin ederek birliklerini buna göre hazırlaması",
-    "1917'de Alman cephesini inceledikten sonra Almanya'nın savaşı kaybedeceğini önceden kestirmesi",
-    "Osmanlı Devleti'nin I. Dünya Savaşı'na Almanya'nın yanında girmesinin ağır sonuçlar doğurabileceğini önceden belirtmesi",
-    "Conkbayırı'nda göğsüne şarapnel parçası isabet etmesine rağmen saldırıyı yönetmeyi sürdürerek askerlerine cesaret vermesi"
+    "1909'da, subaylar siyasete girerse ordunun savaşta birlikte hareket edemeyeceğini belirtmesi",
+    "1914 yazında, Almanya'nın savaşı kısa sürede kazanacağına güvenilmemesi gerektiğini yazması",
+    "Savaşa hazırlıksız girmenin Osmanlı Devleti için ağır sonuçlar doğurabileceğini arkadaşlarına bildirmesi",
+    "Derne'de birbirinden ayrı duran kabilelerin liderlerini toplayıp ortak karar almalarını sağlaması"
    ],
    "cevap": "D",
-   "ilke": "Conkbayırı olayı cesaret ve soğukkanlılıktır; diğerleri geleceği kestirme örnekleridir.",
-   "veri": "Conkbayırı'nda o an yaşanan tehlikeye karşı cesaret ve soğukkanlılık gösterilmiştir; gelecekle ilgili bir tahmin yapılmamıştır.",
-   "sonuc": "Conkbayırı'nda göğsüne şarapnel parçası isabet etmesine rağmen saldırıyı yönetmeyi sürdürerek askerlerine cesaret vermesi. Cevap D.",
+   "ilke": "İleri görüşlülükte henüz yaşanmamış bir sonuç önceden değerlendirilir.",
+   "veri": "Üç örnekte gelecekteki bir gelişme önceden belirtilmiştir. Kabile liderlerini bir araya getirmek o günkü bir sorunu çözer; teşkilatçılığı gösterir.",
+   "sonuc": "Kabile liderlerini toplayıp ortak karar almalarını sağlaması listeye uymaz. Cevap D.",
    "celdiriciler": {
-    "A": "Hazırlık yapmayı öngörü saymaz; çıkarma yerini önceden tahmin etmek geleceği kestirmektir.",
-    "B": "Gözleme dayandığı için öngörü olmadığını düşünür; sonuç bir yıl sonra gerçekleşmiştir.",
-    "C": "Uyarıyı yalnız görüş bildirme sayar; savaşın sonuçlarını önceden kestirmiştir."
+    "A": "Uyarıyı yalnız siyasi görüş sayar; Balkan Savaşı'nda yaşanacak sorunu üç yıl önceden görmüştür.",
+    "B": "O günlerde herkesin böyle düşündüğünü sanır; yaygın beklenti Almanya'nın kazanmasıydı.",
+    "C": "Uyarıyı korkaklık sayar; henüz yaşanmamış bir sonucu değerlendirmiştir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 10,
    "mantik": "K4",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -465,8 +516,8 @@
    "dil_surum": 2,
    "kurgu": "KG4",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "çözümde yanlış seçenek yazıyordu, gerekçeler kısaydı",
-   "yama": "8cba7d63"
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "264debf7"
   },
   {
    "kalip": "görselli",
@@ -522,12 +573,12 @@
     "Sakatlanan bir oyuncunun, doktor izin vermeden ağrılı biçimde maça devam etmesi",
     "Hafif sakatlanan bir oyuncunun, tedavisi bitince başka bir takıma geçmesi",
     "Bir antrenörün, sakatlanan oyuncusunun yerine hemen yeni bir oyuncu bulması",
-    "Maçta sakatlanan bir kaptanın, kısa bir tedavinin ardından takımını bırakmamak için yeniden sahaya dönmesi"
+    "Sakatlanan bir kaptanın, tedavisi biter bitmez takımını bırakmayıp sahaya dönmesi"
    ],
    "cevap": "D",
    "ilke": "Engel ortadan kalkar kalkmaz görevine dönmek görev bağlılığıdır.",
    "veri": "Rahatsızlık, tedavi ve biter bitmez aynı göreve dönüş vardır. Bu üç adımın tümü kaptan örneğinde bulunur.",
-   "sonuc": "Maçta sakatlanan bir kaptanın, kısa bir tedavinin ardından takımını bırakmamak için yeniden sahaya dönmesi. Cevap D.",
+   "sonuc": "Sakatlanan bir kaptanın, tedavisi biter bitmez takımını bırakmayıp sahaya dönmesi. Cevap D.",
    "celdiriciler": {
     "A": "Fedakârlığa bakar; Mustafa Kemal önce tedavi görmüş, sonra dönmüştür.",
     "B": "Tedaviden sonra dönmeyi görür; aynı göreve bağlılık yoktur.",
@@ -535,7 +586,7 @@
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 2,
+   "surum": 3,
    "no": 12,
    "mantik": "Tip3k",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
@@ -543,8 +594,8 @@
    "dil_surum": 2,
    "kurgu": "KG14",
    "duzeltme": "onar",
-   "duzeltme_nedeni": "çeldiriciler tek bakışta eleniyordu",
-   "yama": "8cba7d63"
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu",
+   "yama": "264debf7"
   },
   {
    "kalip": "tablolu",
@@ -610,47 +661,73 @@
    "yama": "8cba7d63"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "eşleştirme",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "eşleştirme tablosu",
-    "tarif": "Dört kişi, dört açıklama.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Hayalî röportaj",
+     "basliklar": [
+      "No",
+      "Cevap"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Parayı almadım; çünkü halktan haksız yere toplanmıştı."
+      ],
+      [
+       "2",
+       "Kitabı çevirdim; çünkü subaylarımız yeni yöntemleri öğrenmeliydi."
+      ],
+      [
+       "3",
+       "Siperleri dolaştım; çünkü derdini bilmediğim askeri yönetemem."
+      ]
+     ],
+     "genislik": [
+      1,
+      8
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in askerlik hayatında yolu kesişen bazı kişiler ve bu kişilerle ilişkisini açıklayan ifadeler, bir tarih dergisinin eşleştirme köşesinde karışık olarak verilmiştir.\n\n<b>Eşleştirme köşesinde her kişiyi doğru açıklamayla buluşturan okur hangi sonuca ulaşır?</b>",
+   "kok": "Bir öğrenci, Mustafa Kemal'le yapılmış gibi hayalî bir röportaj yazmıştır. Tabloda röportajdan üç cevap verilmiştir.\n\n<b>3 numaralı cevap hangi düşünceye dayanmaktadır?</b>",
    "secenekler": [
-    "I-a, II-c, III-d, IV-b",
-    "I-c, II-b, III-d, IV-a",
-    "I-b, II-d, III-c, IV-a",
-    "I-b, II-c, III-d, IV-a"
+    "Subay, yabancı orduları izlemelidir.",
+    "Asker, halkın malını korumalıdır.",
+    "Komutan, askerini yakından tanımalıdır.",
+    "Komutan, kararını tek başına vermelidir."
    ],
-   "cevap": "D",
-   "ilke": "Liman von Sanders Yıldırım'ı devretti, Falkenhayn eleştirilen Alman general, Enver Sarıkamış, Vahdettin Almanya gezisi.",
-   "veri": "I-b, II-c, III-d, IV-a.",
-   "sonuc": "Cevap I-b, II-c, III-d, IV-a. Cevap D.",
+   "cevap": "C",
+   "ilke": "Bir davranışın gerekçesi, kişinin benimsediği ilkeyi gösterir.",
+   "veri": "3 numaralı cevapta komutan siperleri askerin derdini öğrenmek için dolaştığını söyler; bu, askeri tanımaya verdiği önemdir.",
+   "sonuc": "Komutan, askerini yakından tanımalıdır. Cevap C.",
    "celdiriciler": {
-    "A": "Liman von Sanders ile Vahdettin karıştırılmış.",
-    "B": "İki Alman general karıştırılmış.",
-    "C": "Falkenhayn ile Enver karıştırılmış."
+    "A": "2 numaralı cevapla karıştırır; orada yabancı bir kitabın çevrilmesi anlatılır.",
+    "B": "1 numaralı cevaba bakar; haksız para konusu orada geçer.",
+    "D": "Siperleri kendisinin dolaşmasını tek başına karar vermek sanır; amacı askeri dinlemektir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 14,
-   "gorsel": "gorseller/14.svg",
+   "gorsel": "gorseller/T12_14_g2.svg",
    "mantik": "K6",
    "ogrenme_ciktisi": "İTA.8.1.4 Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir.",
    "kaynak": "Program İTA.8.1.4 · Mustafa Kemal'in askerlik hayatı ile ilgili olayları ve olguları onun kişilik özellikleri ile ilişkilendirir. — dayanak",
    "dil_surum": 2,
-   "kurgu": "KG12",
-   "duzeltme": "birak"
+   "kurgu": "KG3",
+   "duzeltme": "yenile",
+   "baglam_alani": "hayalî röportaj",
+   "gorsel_islev": "Öğrenci cevapları yalnız tablodan okur.",
+   "duzeltme_nedeni": "kapsam: İTA.8.1.4 I. Dünya Savaşı öncesiyle sınırlı",
+   "yama": "264debf7"
   }
  ]
 }

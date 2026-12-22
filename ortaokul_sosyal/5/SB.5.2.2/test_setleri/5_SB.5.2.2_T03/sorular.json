@@ -14,44 +14,68 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + sonuç",
-   "kok": "Dedesinin köyüne giden Sena, köyün ulaşımının geçmişteki ve bugünkü hâlini iki resimde karşılaştırıyor.\n\nBu değişimin insanların yaşamına etkisi aşağıdakilerden hangisidir?",
+   "kalip": "grafikli",
+   "kok": "Sena, köyünden il merkezine gidiş süresinin yıllar içinde nasıl değiştiğini bir grafikte topluyor.\n\n<b>Grafiğe göre süre, hangi değişimle en çok kısalmıştır?</b>",
    "secenekler": [
-    "Başka yerlere daha kısa sürede ulaşılması",
-    "Tarlaların daha geç sürülmesi",
-    "Yolculukların daha uzun sürmesi",
-    "Köyden hiç çıkılmaması"
+    "Kağnının yerini minibüsün almasıyla",
+    "Minibüsün yerini kağnının almasıyla",
+    "Çevre yolunun yapılmasıyla",
+    "Toprak yolun asfaltlanmasıyla"
    ],
    "cevap": "A",
-   "ilke": "Ulaşımdaki gelişmeler insanların yaşamını kolaylaştırır.",
+   "ilke": "Ulaşım araçları ve yollar değiştikçe yolculuk süresi de değişir.",
    "veri": "",
-   "sonuc": "Kağnının yerini hızlı tren almıştır; yolculuklar kısalmıştır. Cevap A.",
+   "sonuc": "Süre minibüsle 300 dakikadan 120 dakikaya iner; kısalma 180 dakikadır. Asfalt yolda 60, çevre yolunda 15 dakikadır. Cevap A.",
    "celdiriciler": {
-    "B": "Görselde tarla sürme yoktur.",
-    "C": "Tren yolculuğu kısaltır.",
-    "D": "Ulaşım kolaylaşınca yolculuk artar."
+    "B": "Değişimin yönünü ters okur; süre o zaman uzar.",
+    "C": "En kısa süreyi en büyük kısalma ile karıştırır.",
+    "D": "120 − 60 = 60 dakikalık kısalmayı en büyük sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4d",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_01.svg",
+   "gorsel": "gorseller/T03_01_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "önce/sonra",
-    "tarif": "Kağnı → tren (V18)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "yatay",
+    "veri": {
+     "tur": "yatay",
+     "baslik": "Köyden il merkezine gidiş süresi (dakika)",
+     "x": [
+      "Kağnı, toprak yol",
+      "Minibüs, toprak yol",
+      "Minibüs, asfalt yol",
+      "Minibüs, çevre yolu"
+     ],
+     "seriler": {
+      "Süre": [
+       300,
+       120,
+       60,
+       45
+      ]
+     },
+     "birim": "Süre (dakika)"
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "baglam_alani": "köy yolu",
+   "gorsel_islev": "Öğrenci dört dönemin süresini yalnız grafikten okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kağnı-tren resmi üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "orta",
@@ -60,7 +84,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + bağlam",
-   "kok": "Ece ve Kerem, mahallelerinde uzun yıllardır çalışan bir esnafla konuşuyor.\n\nEce ve Kerem'in kullandığı yöntem ve elde ettikleri bilgi aşağıdakilerin hangisinde doğru verilmiştir?",
+   "kok": "Ece ve Kerem, mahallelerinde uzun yıllardır çalışan bir esnafla konuşuyor.\n\n<b>Ece ve Kerem'in kullandığı yöntem ve elde ettikleri bilgi aşağıdakilerin hangisinde doğru verilmiştir?</b>",
    "secenekler": [
     [
      "Gözlem",
@@ -112,7 +136,9 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "zor",
@@ -120,44 +146,69 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "grafikli + bağlam",
-   "kok": "Bir ilçe belediyesi, ilçe nüfusunun yıllara göre değişimini grafikle inceliyor ve 2005 ile 2015 arasında artan nüfus için yeni konutlar planlıyor.\n\nGrafiğe göre, her konutta 3 kişi yaşayacağı düşünülürse bu dönemde artan nüfus için kaç konut gerekir?",
+   "kalip": "grafikli + iki işlem",
+   "kok": "Bir kasabaya fabrika açılınca okuldaki öğrenci sayısı yıllar içinde artıyor. Okulda 16 derslik vardır. Her derslikte 20 öğrenci okuyacaktır.\n\n<b>2025 yılındaki öğrenciler için okula kaç derslik daha yapılmalıdır?</b>",
    "secenekler": [
-    "3 bin",
-    "10 bin",
-    "30 bin",
-    "90 bin"
+    "3",
+    "6",
+    "16",
+    "19"
    ],
-   "cevap": "B",
-   "ilke": "Nüfus artışı, konut ihtiyacını artırarak çevrenin değişmesine yol açar.",
+   "cevap": "A",
+   "ilke": "Nüfus artışı okul gibi yapılara olan ihtiyacı artırır.",
    "veri": "",
-   "sonuc": "2005'te 80, 2015'te 110 bin kişi vardır; artış 30 bin kişidir. 30 bin ÷ 3 = 10 bin konut. Cevap B.",
+   "sonuc": "380 ÷ 20 = 19 derslik gerekir. Okulda 16 derslik vardır: 19 − 16 = 3. Cevap A.",
    "celdiriciler": {
-    "A": "30 bin, 3'e bölünmelidir; sonuç 10 bindir.",
-    "C": "30 bin artan kişi sayısıdır.",
-    "D": "Kişi sayısı 3 ile çarpılmamalıdır."
+    "B": "2015 ile 2025 arasındaki artışı 20'ye böler, var olan derslikleri kullanmaz.",
+    "C": "Okulda zaten bulunan derslik sayısını cevap sanır.",
+    "D": "Gereken bütün derslikleri bulur, var olan 16'yı çıkarmaz."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T03",
-   "gorsel": "gorseller/T03_03.svg",
+   "gorsel": "gorseller/T03_03_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "sütun grafiği",
-    "tarif": "Nüfus 30-50-80-110 (V05)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Okuldaki öğrenci sayısı",
+     "x": [
+      "2010",
+      "2015",
+      "2020",
+      "2025"
+     ],
+     "seriler": {
+      "Öğrenci": [
+       200,
+       260,
+       320,
+       380
+      ]
+     },
+     "birim": "Öğrenci sayısı"
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "baglam_alani": "okul ve derslik",
+   "gorsel_islev": "Öğrenci 2025 yılının öğrenci sayısını yalnız grafikten okur.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı nüfus grafiği üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "orta",
@@ -165,24 +216,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + sonuç",
-   "kok": "Bir yerleşim yerinin geçmişteki ve bugünkü görünümü iki resimde karşılaştırılıyor.\n\nResimlerdeki değişimin olumsuz sonuçlarından biri ne olabilir?",
+   "kalip": "görselli + önce-sonra",
+   "kok": "Bir kasabada nehrin iki yakası arasına köprü yapılıyor. Resimlerde aynı yerin önceki ve sonraki durumu görülüyor.\n\n<b>Köprünün yapılması hangi unsuru olumsuz etkilemiştir?</b>",
    "secenekler": [
-    "Okula ulaşımın kolaylaşması",
-    "Yeni iş yerlerinin açılması",
-    "Sağlık hizmetlerine kolay ulaşılması",
-    "Gürültünün ve trafiğin artması"
+    "Araçların nehri geçişini",
+    "Nehir kıyısındaki ağaçları",
+    "İki yaka arasındaki ulaşımı",
+    "Karşı yakadaki evlere gidişi"
    ],
-   "cevap": "D",
-   "ilke": "Kentleşmenin olumlu sonuçlarının yanında olumsuz sonuçları da vardır.",
+   "cevap": "B",
+   "ilke": "Ulaşımı kolaylaştıran bir yapı, doğal çevreye zarar verebilir.",
    "veri": "",
-   "sonuc": "Apartmanların ve araçların artması gürültüyü ve trafiği artırır. Diğer seçenekler olumlu sonuçlardır. Cevap D.",
+   "sonuc": "Sonraki resimde kıyıdaki ağaçların çoğu yoktur. Ulaşım ise köprüyle kolaylaşmıştır. Cevap B.",
    "celdiriciler": {
-    "A": "Bu olumlu bir sonuçtur.",
-    "B": "Bu olumlu bir sonuçtur.",
-    "C": "Bu olumlu bir sonuçtur."
+    "A": "Araçların önceden nehri geçemediğini gözden kaçırır.",
+    "C": "Sandalın kaldırılmasını ulaşımın zorlaşması sanır.",
+    "D": "Köprünün evlere yolu kısalttığını düşünmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -202,7 +253,18 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG2",
+   "baglam_alani": "iki yaka arasında köprü",
+   "gorsel_islev": "Öğrenci kıyıdaki ağaçların azaldığını iki resmi karşılaştırarak bulur.",
+   "gorsel_bekleyen": "SB.5.2.2_T03_04_v2",
+   "gorsel_etiketleri": [
+    "Önce = sol resmin üstü",
+    "Sonra = sağ resmin üstü"
+   ],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "köy-kent resmi üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "kolay",
@@ -211,7 +273,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + sınıflandırma",
-   "kok": "Bir akarsu üzerine baraj yapılıyor. Barajın bazı sonuçları bir şemada sıralanıyor.\n\nŞemadaki sonuçlardan hangisi olumsuzdur?",
+   "kok": "Bir akarsu üzerine baraj yapılıyor. Barajın bazı sonuçları bir şemada sıralanıyor.\n\n<b>Şemadaki sonuçlardan hangisi olumsuzdur?</b>",
    "secenekler": [
     "Elektrik üretildi.",
     "Tarlalar sulandı.",
@@ -247,7 +309,9 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -256,7 +320,7 @@
    "baglam": true,
    "kok_tipi": "olumsuz",
    "kalip": "tablolu + olumsuz",
-   "kok": "Doruk, çevredeki değişimlerle ilgili bir neden-sonuç tablosu hazırlıyor.\n\nDoruk'un tablosundaki eşleştirmelerden hangisi <u>yanlıştır</u>?",
+   "kok": "Doruk, çevredeki değişimlerle ilgili bir neden-sonuç tablosu hazırlıyor.\n\n<b>Doruk'un tablosundaki eşleştirmelerden hangisi <u>yanlıştır</u>?</b>",
    "secenekler": [
     "1",
     "2",
@@ -292,7 +356,9 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -300,44 +366,70 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + etkilenen",
-   "kok": "Bir fabrikanın ve çevresinin önceki ve sonraki durumu iki resimde görülüyor.\n\nBu değişimden en olumlu etkilenen doğal unsur hangisidir?",
+   "kalip": "grafikli + açıklama",
+   "kok": "Bir derenin kıyısındaki fabrikalar atık sularını yıllarca dereye boşaltıyor. 2015 yılında bir arıtma tesisi açılıyor ve atık sular temizleniyor.\n\n<b>Deredeki balık türü sayısının değişimini hangisi açıklar?</b>",
    "secenekler": [
-    "Hava",
-    "Toprak altındaki madenler",
-    "Denizler",
-    "Dağlar"
+    "Dere kirlenince türler azalmış, sular arıtılınca artmıştır.",
+    "Tesis açılınca türler azalmış, sonra hep aynı kalmıştır.",
+    "Türler kirlilikten etkilenmemiş, her dönemde artmıştır.",
+    "Dere kirlenince türler artmış, sular arıtılınca azalmıştır."
    ],
    "cevap": "A",
-   "ilke": "Fabrikaların aldığı önlemler, hava kirliliğini azaltır.",
+   "ilke": "İnsanlar doğal çevreyi kirletebilir; aldıkları önlemle iyileştirebilir de.",
    "veri": "",
-   "sonuc": "Önceki görselde koyu duman ve gri gökyüzü, sonrakinde temiz mavi gökyüzü vardır; hava temizlenmiştir. Cevap A.",
+   "sonuc": "Tür sayısı 2015'e kadar 9'dan 2'ye inmiş, tesis açıldıktan sonra 8'e çıkmıştır. Cevap A.",
    "celdiriciler": {
-    "B": "Madenler görselde yoktur.",
-    "C": "Görselde deniz yoktur.",
-    "D": "Görselde dağ yoktur."
+    "B": "2015'ten sonra sütunların yükseldiğini görmez.",
+    "C": "İlk ve son yıla bakar, aradaki azalmayı atlar.",
+    "D": "Grafikteki inişi ve çıkışı ters okur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3e",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_07.svg",
+   "gorsel": "gorseller/T03_07_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "önce/sonra",
-    "tarif": "Dumanlı → temiz fabrika (V20)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Deredeki balık türü sayısı",
+     "x": [
+      "2005",
+      "2010",
+      "2015",
+      "2020",
+      "2025"
+     ],
+     "seriler": {
+      "Balık türü": [
+       9,
+       4,
+       2,
+       6,
+       8
+      ]
+     },
+     "birim": "Tür sayısı"
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "baglam_alani": "dere ve arıtma tesisi",
+   "gorsel_islev": "Öğrenci tür sayısının azalıp arttığını yalnız grafikten okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "dumanlı fabrika resmi üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "orta",
@@ -346,43 +438,80 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + tablolu",
-   "kok": "Bir ilçenin geçmişteki ve bugünkü orman, ev, fabrika ve otobüs sayıları simgeli bir tabloda karşılaştırılıyor.\n\nI. Geçmişte hiç fabrika yokken bugün fabrikalar vardır.\nII. Ev sayısı üç katına çıkmıştır.\nIII. Bugün otobüs simgeleri orman simgelerinden fazladır.\n\nSimgeli tablo bu yargılardan hangilerini doğrular?",
+   "kok": "Selin, mahallesindeki bazı unsurların sayısını iki yıl için tabloya yazıyor. Evlere 2000 yılında şebeke suyu bağlanmıştır.\n\nI. Bahçeli evlerin bir bölümünün yerine apartman yapılmış olabilir.\nII. Şebeke suyunun gelmesi kuyuların kullanılmamasına yol açmış olabilir.\nIII. Mahallede park olarak ayrılan yerler azalmıştır.\n\n<b>Tabloya ve verilen bilgiye göre hangi yargılara ulaşılır?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
-    "II ve III",
-    "I, II ve III"
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "D",
-   "ilke": "Tablolar, değişimi sayılarla karşılaştırmayı sağlar.",
+   "cevap": "B",
+   "ilke": "Tablodaki değişimler birlikte okunursa aralarındaki ilişki görülür.",
    "veri": "",
-   "sonuc": "Fabrika 0'dan 2'ye (I), ev 2'den 6'ya, yani üç katına (II) çıkmıştır. Bugün 4 otobüs, 2 orman simgesi vardır (III). Cevap D.",
+   "sonuc": "Bahçeli ev azalırken apartman artmıştır (I). Su evlere gelince kuyu kalmamıştır (II). Park sayısı 1'den 3'e çıkmıştır (III yanlış). Cevap B.",
    "celdiriciler": {
-    "A": "II ve III de doğrudur.",
-    "B": "III de doğrudur.",
-    "C": "I de doğrudur."
+    "A": "Şebeke suyu ile kuyu sayısı arasındaki bağı kurmaz.",
+    "C": "Yapılar artınca parkların da azaldığını sanır, tabloya bakmaz.",
+    "D": "Ev ve apartman sayılarındaki ters değişimi ilişkilendirmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T01",
-   "gorsel": "gorseller/T03_08.svg",
+   "gorsel": "gorseller/T03_08_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "simgeli tablo",
-    "tarif": "Geçmiş/bugün (V10)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Mahalledeki değişim",
+     "basliklar": [
+      "Unsur",
+      "1990",
+      "2025"
+     ],
+     "satirlar": [
+      [
+       "Bahçeli ev",
+       "60",
+       "15"
+      ],
+      [
+       "Apartman",
+       "5",
+       "40"
+      ],
+      [
+       "Kullanılan kuyu",
+       "20",
+       "0"
+      ],
+      [
+       "Park",
+       "1",
+       "3"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "baglam_alani": "eski mahalle",
+   "gorsel_islev": "Öğrenci unsurların sayısını yalnız tablodan alır.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "simgeli tablo üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "zor",
@@ -391,7 +520,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı",
-   "kok": "Ödevinde neden-sonuç cümlesi kurması istenen Elif, dört cümle yazıyor.\n\nElif'in cümlelerinden hangisinde çevredeki bir değişim, nedeni ve sonucuyla birlikte ifade edilmiştir?",
+   "kok": "Ödevinde neden-sonuç cümlesi kurması istenen Elif, dört cümle yazıyor.\n\n<b>Elif'in cümlelerinden hangisinde çevredeki bir değişim, nedeni ve sonucuyla birlikte ifade edilmiştir?</b>",
    "secenekler": [
     "İlimizde son yıllarda çok sayıda yeni apartman yapılmış ve satışa çıkarılmıştır.",
     "Ovaya fabrikalar kurulduğu için tarım alanları azalmış, havadaki kirlilik artmıştır.",
@@ -417,7 +546,9 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -425,44 +556,85 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + çözüm",
-   "kok": "Bir kasabanın geçmişteki ve bugünkü kuşbakışı planı belediye meclisinde inceleniyor. Turuncu kareler yapıları, yeşil daireler ağaçları gösteriyor.\n\nPlanlara göre kasabada bugün yapılması gereken en uygun çalışma hangisidir?",
+   "kalip": "tablolu + karar",
+   "kok": "Belediye, dere kıyısındaki alan için bir proje seçecek. Proje ağaçları koruyacak, taşkın tehlikesini azaltacak ve çocukların kullanımına açık olacak.\n\n<b>Hangi proje üç koşula da uyar?</b>",
    "secenekler": [
-    "Yeni parklar ve yeşil alanlar oluşturmak",
-    "Kalan ağaçları da keserek yeni yapılar yapmak",
-    "Dereyi kurutarak üzerine yol yapmak",
-    "Kasabadaki yolları kapatmak"
+    "Beton kanal",
+    "Botanik bahçesi",
+    "Oyun salonu",
+    "Dere boyu parkı"
    ],
-   "cevap": "A",
-   "ilke": "Yapılaşmanın arttığı yerlerde yeşil alanlar korunmalı ve artırılmalıdır.",
+   "cevap": "D",
+   "ilke": "Çevrede yapılacak bir değişiklik birden çok ölçütle değerlendirilir.",
    "veri": "",
-   "sonuc": "Bugün yapılar çok artmış, ağaçlar azalmıştır. Yeşil alan oluşturmak bu sorunu azaltır. Cevap A.",
+   "sonuc": "Dere boyu parkında ağaçlar korunur, taşkın tehlikesi azalır ve çocuklar alanı kullanır. Ötekiler en az bir koşula uymaz. Cevap D.",
    "celdiriciler": {
-    "B": "Bu, yeşil alanları daha da azaltır.",
-    "C": "Dereyi kurutmak doğal çevreye zarar verir.",
-    "D": "Yolları kapatmak ulaşımı engeller."
+    "A": "Taşkın koşuluna bakar, ağaçların kesileceğini atlar.",
+    "B": "Ağaçların korunmasına bakar, taşkın koşulunu atlar.",
+    "C": "Çocukların kullanmasını yeterli görür, öteki koşulları atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3h",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_10.svg",
+   "gorsel": "gorseller/T03_10_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "kuşbakışı",
-    "tarif": "Kasaba (V11)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Dere kıyısı için projeler",
+     "basliklar": [
+      "Proje",
+      "Ağaçlar",
+      "Taşkın tehlikesi",
+      "Çocuklara açık mı?"
+     ],
+     "satirlar": [
+      [
+       "Beton kanal",
+       "Kesilir",
+       "Azalır",
+       "Hayır"
+      ],
+      [
+       "Botanik bahçesi",
+       "Korunur",
+       "Değişmez",
+       "Evet"
+      ],
+      [
+       "Dere boyu parkı",
+       "Korunur",
+       "Azalır",
+       "Evet"
+      ],
+      [
+       "Oyun salonu",
+       "Kesilir",
+       "Artar",
+       "Evet"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 10,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "dere kıyısı projesi",
+   "gorsel_islev": "Öğrenci projelerin etkilerini yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kasaba planı üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "orta",
@@ -471,7 +643,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli",
-   "kok": "Muhtar, köyün nüfusunun yıllara göre değişimini bir grafikle gösteriyor.\n\nGrafikteki değişimin nedeni ne olabilir?",
+   "kok": "Muhtar, köyün nüfusunun yıllara göre değişimini bir grafikle gösteriyor.\n\n<b>Grafikteki değişimin nedeni ne olabilir?</b>",
    "secenekler": [
     "Köye yeni fabrikaların kurulması",
     "Köyde yeni okulların açılması",
@@ -507,7 +679,9 @@
    "no": 11,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -515,44 +689,42 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + bağlam",
-   "kok": "Köylerinin yakınına kurulan fabrikayla ilgili bir çiftçi ile dede dertleşiyor.\n\nKonuşmaya göre fabrikadan olumsuz etkilenen doğal unsur aşağıdakilerden hangisidir?",
+   "kalip": "iki konuşmayı birleştirme",
+   "kok": "Arıcı Hasan Bey: “Kovan sayım aynı ama balım yarıya indi. Arılar eskisi kadar çiçek bulamıyor.”\n\nMuhtar Elif Hanım: “Geçen yıl çiçeklerle kaplı yamacımızdan taş ocağı açıldı.”\n\n<b>İki konuşma birlikte düşünülünce balın azalması nasıl açıklanır?</b>",
    "secenekler": [
-    "Toprak",
-    "Dere",
-    "Orman",
-    "Dağ"
+    "Hasan Bey kovanlarının yarısını satmış, bal azalmıştır.",
+    "Taş ocağı çiçekli alanı azaltmış, arılar az bal yapmıştır.",
+    "Arılar azalmış, bu yüzden yamaca taş ocağı açılmıştır.",
+    "Çiçekler çoğalmış, arılar yamaçtan uzaklaşmıştır."
    ],
    "cevap": "B",
-   "ilke": "Fabrika atıkları akarsuları kirletebilir.",
+   "ilke": "Beşerî bir değişim, doğal çevre yoluyla insanların işini de etkileyebilir.",
    "veri": "",
-   "sonuc": "Çiftçi atık suyun dereye karıştığını, dede eskiden derede balık tutulduğunu söylemiştir; dere kirlenmiştir. Cevap B.",
+   "sonuc": "Taş ocağı açılınca yamaçtaki çiçekler azalmıştır. Çiçek bulamayan arılar daha az bal yapmıştır. Cevap B.",
    "celdiriciler": {
-    "A": "Konuşmada toprak geçmemektedir.",
-    "C": "Konuşmada orman geçmemektedir.",
-    "D": "Konuşmada dağ geçmemektedir."
+    "A": "Kovan sayısının aynı kaldığını söyleyen cümleyi atlar.",
+    "C": "Nedenle sonucun yerini değiştirir.",
+    "D": "Arıların çiçek bulamadığını ters anlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_12.svg",
    "ek_uyaran": [
     "gorsel"
    ],
-   "cizim": {
-    "tur": "sahne",
-    "tarif": "Çiftçi ve dede (V12)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
-    "sizdirma": "yok"
-   },
    "no": 12,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "baglam_alani": "arıcılık",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "çiftçi ve dede resmi üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "orta",
@@ -560,44 +732,68 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + tahmin",
-   "kok": "Bir gölün ve çevresindeki tarlaların üç dönemdeki kuşbakışı görünümü yan yana çizilmiş. Sarı dikdörtgenler tarlaları gösteriyor.\n\nGöldeki değişim bu şekilde devam ederse ileride ortaya çıkabilecek sorun aşağıdakilerden hangisidir?",
+   "kalip": "grafikli + önlem",
+   "kok": "Bir ovada çiftçiler tarlalarını kuyu suyuyla suluyor. Grafik, kuyularda suya ulaşılan derinliği gösteriyor.\n\n<b>Çiftçilerin hangi değişikliği suyun daha derine çekilmesini yavaşlatır?</b>",
    "secenekler": [
-    "Tarla sayısının azalarak sıfıra inmesi",
-    "Gölün taşarak tarlaları basması",
-    "Tarlaları sulayacak suyun kalmaması",
-    "Gölün çevresinde ormanların genişlemesi"
+    "Kuyuları daha derine kazıp daha çok su çekmeleri",
+    "Çok su isteyen ürünlerin ekildiği alanı büyütmeleri",
+    "Tarlaları öğle sıcağında daha uzun sulamaları",
+    "Az su isteyen ürünler ekip damla sulama yapmaları"
    ],
-   "cevap": "C",
-   "ilke": "Doğal kaynakların bilinçsizce kullanılması ileride kaynakların tükenmesine yol açabilir.",
+   "cevap": "D",
+   "ilke": "Doğal kaynaklar tasarruflu kullanılırsa daha yavaş azalır.",
    "veri": "",
-   "sonuc": "Göl her dönemde küçülmüştür. Bu sürerse göl kuruyabilir ve tarlalar sulanamaz. Cevap C.",
+   "sonuc": "Suya ulaşılan derinlik 10 metreden 40 metreye inmiştir. Daha az su çekilirse bu değişim yavaşlar. Cevap D.",
    "celdiriciler": {
-    "A": "Tarla sayısı artmaktadır.",
-    "B": "Göl küçülmektedir, taşmaz.",
-    "D": "Görselde orman yoktur."
+    "A": "Suya ulaşmayı kolaylaştıran işi suyu koruyan önlem sanır.",
+    "B": "Daha çok üretimin suyu da çoğaltacağını düşünür.",
+    "C": "Sıcakta suyun buharlaşıp boşa gittiğini bilmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_13.svg",
+   "gorsel": "gorseller/T03_13_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "kuşbakışı",
-    "tarif": "Göl küçülüyor (V04)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Kuyularda suya ulaşılan derinlik",
+     "x": [
+      "2005",
+      "2010",
+      "2015",
+      "2020"
+     ],
+     "seriler": {
+      "Derinlik": [
+       10,
+       20,
+       30,
+       40
+      ]
+     },
+     "birim": "Derinlik (metre)"
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 13,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG5",
+   "baglam_alani": "kuyular ve sulama",
+   "gorsel_islev": "Öğrenci suyun giderek derine indiğini grafikten görür.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "küçülen göl resmi üç soruda kullanılıyordu",
+   "yama": "7892166a"
   },
   {
    "zorluk": "orta",
@@ -605,44 +801,76 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + düzeltme",
-   "kok": "Elif, çevreyi değiştiren nedenleri \"doğal\" ve \"beşerî\" diye iki gruba ayırıyor. Öğretmeni, bir nedenin yanlış gruba yazıldığını söylüyor.\n\nElif'in yanlış gruba yazdığı neden hangisidir?",
+   "kalip": "tablolu + kanıt",
+   "kok": "Elif, ilçesi için şöyle diyor: “Son yıllardaki bir değişim, ilçemizin <u>doğal çevresini</u> olumlu etkiledi.”\n\n<b>Elif'in görüşünü tablodaki hangi haber destekler?</b>",
    "secenekler": [
-    "Baraj yapımı",
-    "Sel",
-    "Yol yapımı",
-    "Maden çıkarılması"
+    "1. haber",
+    "2. haber",
+    "3. haber",
+    "4. haber"
    ],
-   "cevap": "A",
-   "ilke": "İnsanların yaptığı her çalışma beşerî nedendir.",
+   "cevap": "C",
+   "ilke": "Kanıt, görüşteki bütün koşullara uymalıdır.",
    "veri": "",
-   "sonuc": "Baraj insanlar tarafından yapılır; beşerî nedenler grubuna yazılmalıdır. Cevap A.",
+   "sonuc": "3. haberde fidanlar büyümüş ve kuş türleri artmıştır. Bu, doğal çevredeki olumlu bir değişimdir. Cevap C.",
    "celdiriciler": {
-    "B": "Sel doğal bir olaydır; doğru gruptadır.",
-    "C": "Yol yapımı beşerîdir; doğru gruptadır.",
-    "D": "Maden çıkarma beşerîdir; doğru gruptadır."
+    "A": "Ulaşımın kolaylaşması beşerî çevre için olumludur; doğal çevreyi anlatmaz.",
+    "B": "Dükkânların çoğalmasını doğal çevreye yarar sanır.",
+    "D": "Doğal çevreyle ilgili haberi seçer ama etkisinin olumsuz olduğunu atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3d",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T03",
-   "gorsel": "gorseller/T03_14.svg",
+   "gorsel": "gorseller/T03_14_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "karşılaştırma",
-    "tarif": "İki grup neden",
-    "kaynak": "kod (svg)",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "İlçe gazetesinden haberler",
+     "basliklar": [
+      "No",
+      "Haber"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "Yeni yol, hastaneye gidişi 25 dakika kısalttı."
+      ],
+      [
+       "2",
+       "Çarşıya 60 yeni dükkân açıldı."
+      ],
+      [
+       "3",
+       "Dikilen fidanlar büyüdü, kuş türleri arttı."
+      ],
+      [
+       "4",
+       "Taş ocağı çevresindeki ağaçlar kurudu."
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 14,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "baglam_alani": "ilçe haberleri",
+   "gorsel_islev": "Öğrenci haberlerin içeriğini yalnız tablodan alır.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "yanlış gruba yazılanı bulma işi iki sette vardı",
+   "yama": "7892166a"
   }
  ],
  "set_no": "T03"

@@ -15,7 +15,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + sorun-çözüm",
-   "kok": "Lale Sokak'ta oturanlar, sokakta fark ettikleri dört sorunu bir çizimde numaralarla gösteriyor ve her biri için muhtarlığa bir öneri sunuyor.\n\nÇizimdeki 4 numaralı soruna yönelik öneri hangisidir?",
+   "kok": "Lale Sokak'ta oturanlar, sokakta fark ettikleri dört sorunu bir çizimde numaralarla gösteriyor ve her biri için muhtarlığa bir öneri sunuyor.\n\n<b>Çizimdeki 4 numaralı soruna yönelik öneri hangisidir?</b>",
    "secenekler": [
     "Apartmanlarda gece sessizlik saatleri belirlenmesi",
     "Sokağa daha büyük çöp konteynerleri konması",
@@ -51,7 +51,9 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -59,44 +61,80 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + neden",
-   "kok": "Çevre kulübü, okul çevresindeki çöp sorununun nedenlerini balık kılçığı şemasında topluyor. Kutulardan birini boş bırakıyor.\n\nKulübün şemasındaki soru işaretli kutuya ne yazılabilir?",
+   "kalip": "tablolu + çürütme",
+   "kok": "Bir öğrenci, “Bahçemiz kirli, çünkü çöp kutusu yok.” diyor. Çevre kulübü dört yerde sayım yapıp sonuçları tabloya yazıyor.\n\n<b>Tablodaki hangi yer, bu öğrencinin açıklamasının yeterli olmadığını gösterir?</b>",
    "secenekler": [
-    "Okul bahçesine çöp kutusu konmalıdır.",
-    "Kantin ambalajlarının bahçeye atılması",
-    "Okul çevresi temiz ve düzenlidir.",
-    "Çevre kirliliği hastalıklara yol açar."
+    "Bahçe girişi",
+    "Kantin önü",
+    "Basket sahası",
+    "Çardak"
    ],
    "cevap": "B",
-   "ilke": "Bir sorunun nedeni, sonucu ve çözümü birbirinden ayırt edilmelidir.",
+   "ilke": "Bir neden, veriyle sınanır; veriye uymayan durum başka nedenler de olduğunu gösterir.",
    "veri": "",
-   "sonuc": "Şemaya sorunun nedenleri yazılır. Kantin ambalajlarının bahçeye atılması çöp sorununun nedenlerindendir. Cevap B.",
+   "sonuc": "Kantin önünde çöp kutusu vardır ama yerde 19 ambalaj sayılmıştır. Demek ki kirliliğin kutu eksikliği dışında nedenleri de vardır. Cevap B.",
    "celdiriciler": {
-    "C": "Bu, sorunun olmadığını söyler.",
-    "D": "Bu, kirliliğin bir sonucudur.",
-    "A": "Bu bir çözüm önerisidir."
+    "A": "Kutunun bulunmasına bakar; ambalaj az olduğu için açıklamayı destekler.",
+    "C": "Ambalajın çokluğuna bakar; kutu olmadığı için açıklamayı destekler.",
+    "D": "En çok ambalajı arar; kutu olmadığı için açıklamayı destekler."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3e",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T03_02.svg",
+   "gorsel": "gorseller/T03_02_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "balık kılçığı",
-    "tarif": "Çöp sorununun nedenleri (V05)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Çevre kulübünün sayımı",
+     "basliklar": [
+      "Yer",
+      "Çöp kutusu",
+      "Yerdeki ambalaj"
+     ],
+     "satirlar": [
+      [
+       "Bahçe girişi",
+       "Var",
+       "4"
+      ],
+      [
+       "Çardak",
+       "Yok",
+       "21"
+      ],
+      [
+       "Basket sahası",
+       "Yok",
+       "18"
+      ],
+      [
+       "Kantin önü",
+       "Var",
+       "19"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 2,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "baglam_alani": "okuldaki ambalajlar",
+   "gorsel_islev": "Öğrenci kutu ve ambalaj bilgisini yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "balık kılçığı görseli 3 soruda kullanılıyordu",
+   "yama": "43abf86e"
   },
   {
    "zorluk": "kolay",
@@ -105,7 +143,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + düzenleme",
-   "kok": "Öğrenci meclisi, dilek-öneri kutusundan çıkan dört numaralı kartı okuyor. Meclis, benzer önerileri birleştirip okul yönetimine tek bir öneri olarak sunmak istiyor.\n\nKutudan çıkan kartlardan hangi ikisi birleştirilmelidir?",
+   "kok": "Öğrenci meclisi, dilek-öneri kutusundan çıkan dört numaralı kartı okuyor. Meclis, benzer önerileri birleştirip okul yönetimine tek bir öneri olarak sunmak istiyor.\n\n<b>Kutudan çıkan kartlardan hangi ikisi birleştirilmelidir?</b>",
    "secenekler": [
     "2 ve 4",
     "1 ve 2",
@@ -141,7 +179,9 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -149,24 +189,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + uygunluk",
-   "kok": "Bir gazetede şu haber yer alıyor:\n\n\"Şehrimizde kişi başına düşen park ve yeşil alan miktarı çok düşük kaldı. Uzmanlar bu durumun hava kalitesini de olumsuz etkilediğini belirtiyor.\"\n\nÇevre kulübü, numaralı resimlerle dört çözüm önerisi hazırlıyor.\n\nKulübün önerilerinden hangisi haberdeki soruna en doğrudan yöneliktir?",
+   "kalip": "görselli + çözüm",
+   "kok": "Bir sınıf, mahalledeki otobüs durağında yaşanan sorunu resmederek muhtara veriyor. Muhtar, resimdeki yolcuların ihtiyacına yönelik bir öneri istiyor.\n\n<b>Muhtarın isteğine en uygun öneri hangisidir?</b>",
    "secenekler": [
-    "4",
-    "1",
-    "2",
-    "3"
+    "Durağın önüne araçları yavaşlatan kasis yapılması",
+    "Durağa büyük bir otobüs saatleri levhası asılması",
+    "Durağın kapalı ve oturmalı hâle getirilmesi",
+    "Durağın yanına yeni bir çöp kutusu konması"
    ],
-   "cevap": "A",
-   "ilke": "Çözüm önerisi sorunun kendisine yönelik olmalıdır.",
+   "cevap": "C",
+   "ilke": "Çözüm önerisi, sorundan etkilenen kişilerin ihtiyacını karşılamalıdır.",
    "veri": "",
-   "sonuc": "Haberdeki sorun yeşil alanların azlığıdır. 4 numaralı görselde fidan dikilmektedir; ağaçlandırma bu soruna en doğrudan çözümdür. Cevap A.",
+   "sonuc": "Yaşlı yolcular yağmurda, üstü açık ve oturacak yeri olmayan bir durakta ayakta beklemektedir. Kapalı ve oturmalı durak iki eksiği de giderir. Cevap C.",
    "celdiriciler": {
-    "B": "Geri dönüşüm atık sorununa yöneliktir.",
-    "C": "Bisiklet ulaşım ve trafik sorununa yöneliktir.",
-    "D": "Toplu taşıma trafik sorununa yöneliktir."
+    "A": "Yoldaki araçları düşünür; resimdeki güçlük bekleme koşullarıdır.",
+    "B": "Beklemeyi bilgisizliğe bağlar; levha yağmurdan ve ayakta kalmaktan korumaz.",
+    "D": "Her durakta gereken eşyayı düşünür; resimde çöp sorunu yoktur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -186,7 +226,15 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "açık durak",
+   "gorsel_islev": "Öğrenci durağın üstünün açık ve oturaksız olduğunu yalnız görselden görür.",
+   "gorsel_bekleyen": "SB.6.1.3_T03_04_v2",
+   "gorsel_etiketleri": [],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "dört çözüm görseli 3 soruda kullanılıyordu",
+   "yama": "43abf86e"
   },
   {
    "zorluk": "orta",
@@ -195,23 +243,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + uzlaşma",
-   "kok": "Bir sınıfta öğretmen yönetiminde \"Okulda cep telefonu kullanımı\" konusu müzakere ediliyor. Arda, Can, Ece ve Selin iki gruba ayrılmış; her grubun görüşü bir konuşma balonunda yazılı.\n\nİki grubun görüşleri dikkate alınarak hazırlanan uzlaşı önerisi hangisidir?",
+   "kok": "Bir sınıfta öğretmen yönetiminde \"Okulda cep telefonu kullanımı\" konusu müzakere ediliyor. Arda, Can, Ece ve Selin iki gruba ayrılmış; her grubun görüşü bir konuşma balonunda yazılı.\n\n<b>İki grubun görüşleri dikkate alınarak hazırlanan uzlaşı önerisi hangisidir?</b>",
    "secenekler": [
-    "Telefonlar okulda her zaman ve her yerde serbestçe kullanılsın.",
-    "Telefonlar ders saatlerinde kapalı tutulsun, teneffüste yalnızca acil durumlarda kullanılsın.",
-    "Telefonlar okula hiçbir şekilde getirilmesin ve bu konu bir daha konuşulmasın.",
-    "Telefon kullanımına yalnızca soldaki grubun istediği gibi karar verilsin."
+    "Telefon konusu oylansın, kazanan grubun görüşü olduğu gibi uygulansın.",
+    "Telefonlar derste kapalı tutulsun, teneffüste yalnız acil durumda kullanılsın.",
+    "Telefonlar derste kapalı tutulsun, teneffüslerde istenen her amaçla kullanılsın.",
+    "Telefonlar okulda kapalı tutulsun, okul çıkışında öğrencilere geri verilsin."
    ],
    "cevap": "B",
    "ilke": "Uzlaşı önerisi, farklı görüşlerin haklı yanlarını birleştirir.",
    "veri": "",
    "sonuc": "Soldaki grup tam yasak, sağdaki grup derste kapalı tutmayı istemektedir. Derste kapalı tutup teneffüste yalnızca acil durumda kullanmak iki görüşü de dikkate alır. Cevap B.",
    "celdiriciler": {
-    "C": "Yalnızca birinci grubun görüşüdür; tartışmayı da kapatır.",
-    "D": "İkinci grubun görüşünü yok sayar.",
-    "A": "İki grubun görüşüne de aykırıdır."
+    "A": "Oylamayı uzlaşma sanır; kaybeden grubun görüşü dikkate alınmaz.",
+    "C": "Sağdaki grubu izler; soldaki grubun kaygısına yer vermez.",
+    "D": "Yasak isteyen grubu izler; sağdaki grup ders dışında kullanmak istemektedir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3d",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -231,7 +279,11 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler öğrencinin düşünme yanlışını göstermiyordu, çeldiriciler zayıftı",
+   "yama": "43abf86e"
   },
   {
    "zorluk": "orta",
@@ -240,7 +292,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "tablolu + neden",
-   "kok": "Okul önünde sabahları trafik sıkışıklığı yaşanıyor. Sorunun nedenini araştıran öğrenciler bir ulaşım anketi yapıp sonuçları tabloya yazıyor.\n\nAnket tablosuna dayanarak öğrenciler hangi sonuca ulaşabilir?",
+   "kok": "Okul önünde sabahları trafik sıkışıklığı yaşanıyor. Sorunun nedenini araştıran öğrenciler bir ulaşım anketi yapıp sonuçları tabloya yazıyor.\n\n<b>Anket tablosuna dayanarak öğrenciler hangi sonuca ulaşabilir?</b>",
    "secenekler": [
     "Okul servisi kullanan öğrenci sayısı, toplam öğrencilerin yarısından fazladır.",
     "Okula bisikletle gelen öğrenci sayısı, servisle gelenlerden fazladır.",
@@ -276,7 +328,9 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -285,7 +339,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + kural",
-   "kok": "Sınıf müzakeresinden önce öğrenciler uyacakları kuralları belirliyor:\n\nI. Söz alarak konuşmak\nII. Farklı görüşlere saygı göstermek\nIII. Görüşünü gerekçe ve kanıtlarla desteklemek\n\nBelirlenen kurallardan hangileri müzakereye uygundur?",
+   "kok": "Sınıf müzakeresinden önce öğrenciler uyacakları kuralları belirliyor:\n\nI. Söz alarak konuşmak\nII. Farklı görüşlere saygı göstermek\nIII. Görüşünü gerekçe ve kanıtlarla desteklemek\n\n<b>Belirlenen kurallardan hangileri müzakereye uygundur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -297,11 +351,11 @@
    "veri": "",
    "sonuc": "Söz alarak konuşmak, farklı görüşlere saygı ve gerekçeli konuşmak müzakerenin temel kurallarıdır. Cevap D.",
    "celdiriciler": {
-    "A": "II ve III de müzakere kuralıdır.",
-    "B": "III de müzakere kuralıdır.",
-    "C": "I de müzakere kuralıdır."
+    "A": "Müzakereyi yalnız sırayla konuşmak sanır; saygı ve gerekçe de gerekir.",
+    "B": "Kibar konuşmayı yeterli bulur; görüşler gerekçeyle desteklenmelidir.",
+    "C": "Gerekçe ve saygıya bakar; söz almadan konuşulursa kimse dinlenemez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip1",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -311,7 +365,11 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler öğrencinin düşünme yanlışını göstermiyordu, çeldiriciler zayıftı",
+   "yama": "43abf86e"
   },
   {
    "zorluk": "orta",
@@ -320,7 +378,7 @@
    "baglam": true,
    "kok_tipi": "olumsuz",
    "kalip": "olumsuz + gerekçe",
-   "kok": "Okul meclisinde bir öğrenci, okul bahçesine gölgelik yapılmasını öneriyor ve önerisini birkaç gerekçeyle savunuyor.\n\nÖğrencinin kullandığı gerekçelerden hangisi uygun DEĞİLDİR?",
+   "kok": "Okul meclisinde bir öğrenci, okul bahçesine gölgelik yapılmasını öneriyor ve önerisini birkaç gerekçeyle savunuyor.\n\n<b>Öğrencinin kullandığı gerekçelerden hangisi uygun DEĞİLDİR?</b>",
    "secenekler": [
     "Herkes böyle düşünüyor, öyleyse bu öneri doğrudur.",
     "Haziranda teneffüslerde güneş altında kalan öğrenciler başının ağrıdığını söylüyor.",
@@ -346,7 +404,9 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -355,23 +415,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + savunma",
-   "kok": "Bir ilçede 2022 yılında ana caddeye bisiklet yolu yapılıyor. Belediye, bisikletle işe giden kişi sayısını yıllara göre bir grafikte yayımlıyor.\n\nBelediyenin grafiği hangi öneriyi savunurken kanıt olarak kullanılabilir?",
+   "kok": "Bir ilçede 2022 yılında ana caddeye bisiklet yolu yapılıyor. Belediye, bisikletle işe giden kişi sayısını yıllara göre bir grafikte yayımlıyor.\n\n<b>Belediyenin grafiği hangi öneriyi savunurken kanıt olarak kullanılabilir?</b>",
    "secenekler": [
-    "Bisiklet yolu yerine yeni bir otopark yapılması",
-    "Ana caddedeki bisiklet yolunun kaldırılması",
     "Bisiklet yolunun ilçenin diğer caddelerine de yapılması",
-    "İlçede bisiklet kullanımının yasaklanması"
+    "Ana caddedeki otobüs seferlerinin azaltılması",
+    "Bisiklet sürücülerine kask takma zorunluluğu getirilmesi",
+    "İlçeye bisikletle gelenler için yeni otel açılması"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "Çözüm önerileri veriyle desteklenerek savunulur.",
    "veri": "",
-   "sonuc": "Bisiklet yolu yapıldıktan sonra bisikletle işe gidenler her yıl artmış, 200'den 900'e çıkmıştır. Bu veri, bisiklet yollarının artırılması önerisini destekler. Cevap C.",
+   "sonuc": "Bisiklet yolu yapıldıktan sonra bisikletle işe gidenler her yıl artmış, 200'den 900'e çıkmıştır. Bu veri, bisiklet yollarının artırılması önerisini destekler. Cevap A.",
    "celdiriciler": {
-    "B": "Veri bisiklet yolunun işe yaradığını gösterir.",
-    "D": "Veri bisiklet kullanımının arttığını gösterir.",
-    "A": "Grafik otoparkla ilgili bilgi vermez."
+    "B": "Bisikletlilerin otobüsten geldiğini varsayar; grafikte otobüs verisi yoktur.",
+    "C": "Bisikletle ilgili her öneriye uygun sanır; grafikte güvenlik bilgisi yoktur.",
+    "D": "Artan sayıyı turist sanır; grafik işe gidenleri gösterir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -391,7 +451,11 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "iki çeldirici grafiğe bakmadan eleniyordu",
+   "yama": "43abf86e"
   },
   {
    "zorluk": "orta",
@@ -399,24 +463,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "bağlam + varsayım",
-   "kok": "Toplumsal sorunlara çözüm bulmanın ilk adımı, sorunu fark etmektir.\n\nBir mahallede yaşayanlar mahallelerindeki sorunları fark etmeseydi zamanla ne olurdu?",
+   "kalip": "bağlam + neden-sonuç",
+   "kok": "Bir kavşakta trafik lambası bozuluyor. Mahalleli bunu görüyor ama herkes “Biri haber vermiştir.” diye düşünüyor. Bir ay boyunca iki kaza oluyor. Sonunda bir öğrenci durumu belediyeye bildiriyor, lamba ertesi gün onarılıyor.\n\n<b>Lambanın bir ay bozuk kalmasının temel nedeni nedir?</b>",
    "secenekler": [
-    "Sorunların kendiliğinden ortadan kalkması",
-    "Sorunların büyüyerek daha çok insanı etkilemesi",
-    "Çözüm önerilerinin sayısının artması",
-    "Mahallede iş birliğinin güçlenmesi"
+    "Kavşakta bir ay içinde iki kazanın yaşanması",
+    "Belediyenin onarım için yeterli ustasının olmaması",
+    "Mahallelinin bozuk lambayı fark etmemesi",
+    "Fark edilen sorunun yetkililere bildirilmemesi"
    ],
-   "cevap": "B",
-   "ilke": "Fark edilmeyen sorunlara çözüm üretilemez.",
+   "cevap": "D",
+   "ilke": "Bir sorunun çözülmesi için fark edilmesi yetmez, ilgililere iletilmesi de gerekir.",
    "veri": "",
-   "sonuc": "Sorun fark edilmezse çözüm için hiçbir şey yapılmaz; sorun büyüyerek daha çok insanı etkileyebilir. Cevap B.",
+   "sonuc": "Lamba, haber verilen günün ertesinde onarılmıştır. Gecikme onarımdan değil, herkesin bildirmeyi başkasından beklemesinden kaynaklanmıştır. Cevap D.",
    "celdiriciler": {
-    "C": "Fark edilmeyen soruna öneri üretilmez.",
-    "D": "Sorun fark edilmezse iş birliği için bir neden olmaz.",
-    "A": "Toplumsal sorunlar kendiliğinden kaybolmaz."
+    "A": "Sonucu neden sanır; kazalar lamba bozuk kaldığı için olmuştur.",
+    "B": "Gecikmeyi kuruma bağlar; bildirilince lamba ertesi gün onarılmıştır.",
+    "C": "Bildirilmemeyi görülmemek sanır; mahalleli arızayı görmüştür."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -426,7 +490,12 @@
    "no": 10,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "baglam_alani": "arızalı kavşak lambası",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "“olmasaydı ne olurdu” kalıbı 6 sette vardı",
+   "yama": "43abf86e"
   },
   {
    "zorluk": "zor",
@@ -435,19 +504,19 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı + bağlam",
-   "kok": "Bir sokakta her cumartesi semt pazarı kuruluyor. Sokakta oturanlar, pazar günü araçlarını çıkaramadıklarını ve pazardan sonra sokağın çok kirli kaldığını söyleyerek pazarın kaldırılmasını istiyor. Pazarcılar ise pazar kaldırılırsa geçimlerinin zorlaşacağını belirtiyor. Belediye, pazarın sokağın hemen yanındaki boş alana taşınmasını ve pazardan sonra temizlik ekibinin artırılmasını öneriyor.\n\nBelediyenin önerisini en iyi açıklayan ifade hangisidir?",
+   "kok": "Bir sokakta her cumartesi semt pazarı kuruluyor. Sokakta oturanlar, pazar günü araçlarını çıkaramadıklarını ve pazardan sonra sokağın çok kirli kaldığını söyleyerek pazarın kaldırılmasını istiyor. Pazarcılar ise pazar kaldırılırsa geçimlerinin zorlaşacağını belirtiyor. Belediye, pazarın sokağın hemen yanındaki boş alana taşınmasını ve pazardan sonra temizlik ekibinin artırılmasını öneriyor.\n\n<b>Belediyenin önerisini en iyi açıklayan ifade hangisidir?</b>",
    "secenekler": [
-    "Hem sokakta oturanların hem de pazarcıların kaygılarını dikkate alan bir öneridir.",
     "Yalnızca sokakta oturanların isteğini karşılayan ve pazarcıları yok sayan bir öneridir.",
+    "Hem sokakta oturanların hem de pazarcıların kaygılarını dikkate alan bir öneridir.",
     "Yalnızca pazarcıların isteğini karşılayan ve sokaktaki kirliliği göz ardı eden bir öneridir.",
     "Pazarcıların geçim kaygısını dikkate alan ama sokaktaki kirlilik sorununa çözüm getirmeyen bir öneridir."
    ],
-   "cevap": "A",
+   "cevap": "B",
    "ilke": "İyi bir çözüm önerisi farklı tarafların kaygılarını birlikte dikkate alır.",
    "veri": "",
-   "sonuc": "Pazarın yan alana taşınması sokakta oturanların araç sorununu, temizlik ekibinin artırılması kirlilik sorununu çözer; pazar sürdüğü için pazarcıların geçimi de korunur. Cevap A.",
+   "sonuc": "Pazarın yan alana taşınması sokakta oturanların araç sorununu, temizlik ekibinin artırılması kirlilik sorununu çözer; pazar sürdüğü için pazarcıların geçimi de korunur. Cevap B.",
    "celdiriciler": {
-    "B": "Pazar kaldırılmamış, taşınmıştır.",
+    "A": "Pazar kaldırılmamış, taşınmıştır.",
     "C": "Temizlik ekibinin artırılması kirliliğe yöneliktir.",
     "D": "Temizlik ekibinin artırılması kirlilik sorununa yöneliktir."
    },
@@ -461,7 +530,9 @@
    "no": 11,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -470,21 +541,21 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + kavram",
-   "kok": "Bir sorun üzerinde anlaşamayan tarafların, isteklerinin bir kısmından vazgeçerek herkesin kabul edebileceği ortak bir noktada buluşmasına ne ad verilir?",
+   "kok": "<b>Bir sorun üzerinde anlaşamayan tarafların, isteklerinin bir kısmından vazgeçerek herkesin kabul edebileceği ortak bir noktada buluşmasına ne ad verilir?</b>",
    "secenekler": [
     "Oylama",
     "Şikâyet",
-    "Önyargı",
-    "Uzlaşma"
+    "Uzlaşma",
+    "Önyargı"
    ],
-   "cevap": "D",
+   "cevap": "C",
    "ilke": "Uzlaşma, tarafların ortak bir noktada buluşmasıdır.",
    "veri": "",
-   "sonuc": "Tarafların karşılıklı olarak bazı isteklerinden vazgeçip ortak noktada buluşması uzlaşmadır. Cevap D.",
+   "sonuc": "Tarafların karşılıklı olarak bazı isteklerinden vazgeçip ortak noktada buluşması uzlaşmadır. Cevap C.",
    "celdiriciler": {
+    "A": "Oylamada çoğunluğun isteği kabul edilir; taraflar vazgeçmek zorunda değildir.",
     "B": "Şikâyet, bir sorundan duyulan rahatsızlığı bildirmektir.",
-    "C": "Önyargı, bilmeden önceden yargıya varmaktır.",
-    "A": "Oylamada çoğunluğun isteği kabul edilir; taraflar vazgeçmek zorunda değildir."
+    "D": "Önyargı, bilmeden önceden yargıya varmaktır."
    },
    "surum": 1,
    "tip": "Tip4a",
@@ -495,7 +566,9 @@
    "tur": "Sözel",
    "no": 12,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
-   "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak"
+   "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
+   "kurgu": "KG14",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -504,23 +577,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + kurum",
-   "kok": "Ali, mahallesindeki parkta fark ettiği bir sorunu ailesine anlatıyor.\n\nAli'nin anlattığı sorunun çözümü için başvurulacak en uygun kurum hangisidir?",
+   "kok": "Ali, mahallesindeki parkta fark ettiği bir sorunu ailesine anlatıyor ve birlikte resmî bir başvuru yazmaya karar veriyorlar.\n\n<b>Aile, dilekçesini hangi kuruma vermelidir?</b>",
    "secenekler": [
-    "Nüfus müdürlüğü",
-    "Hastane",
     "Belediye",
-    "Okul kantini"
+    "İl millî eğitim müdürlüğü",
+    "İl sağlık müdürlüğü",
+    "Emniyet müdürlüğü"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "ilke": "Toplumsal sorunların çözümünde ilgili kurumlara başvurulur.",
    "veri": "",
-   "sonuc": "Parkların yapımı ve bakımı belediyenin görevidir. Kırık oyun araçları için belediyeye başvurulur. Cevap C.",
+   "sonuc": "Mahalle parklarının yapımı ve bakımı belediyenin görevidir. Zinciri kopmuş salıncak ve kırık kaydırağın onarımı için belediyeye başvurulur. Cevap A.",
    "celdiriciler": {
-    "B": "Hastane sağlık hizmeti verir.",
-    "D": "Kantin okulda yiyecek satılan yerdir.",
-    "A": "Nüfus müdürlüğü kimlik ve kayıt işleriyle ilgilenir."
+    "B": "Çocukların kullandığı yeri okulla ilişkilendirir; park okula ait değildir.",
+    "C": "Yaralanma sözüne bakar; istenen tedavi değil, araçların onarılmasıdır.",
+    "D": "Yaralanma tehlikesini güvenlik sorunu sanır; emniyet suç ve asayişle ilgilenir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -540,7 +613,11 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler okumadan eleniyordu",
+   "yama": "43abf86e"
   },
   {
    "zorluk": "orta",
@@ -549,7 +626,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + sıralama",
-   "kok": "6/B sınıfı, okul bahçesindeki çöp sorununu çözerken yaptığı çalışmaları numaralı kartlara yazıyor ama kartlar karışıyor.\n\nKartlardaki çalışmaların yapılış sırası hangisidir?",
+   "kok": "6/B sınıfı, okul bahçesindeki çöp sorununu çözerken yaptığı çalışmaları numaralı kartlara yazıyor ama kartlar karışıyor.\n\n<b>Kartlardaki çalışmaların yapılış sırası hangisidir?</b>",
    "secenekler": [
     "2 - 4 - 5 - 1 - 3",
     "2 - 5 - 4 - 3 - 1",
@@ -585,7 +662,9 @@
    "no": 14,
    "ogrenme_ciktisi": "SB.6.1.3 Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
    "kaynak": "Program SB.6.1.3 · Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   }
  ],
  "set_no": "T03"

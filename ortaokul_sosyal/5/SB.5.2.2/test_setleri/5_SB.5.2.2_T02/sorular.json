@@ -15,7 +15,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli",
-   "kok": "Şehrin kenarındaki bir alana konutlar yapılıyor. \"Önce\" ve \"Sonra\" resimleri bu alanın değişimini gösteriyor.\n\nBu değişimden en çok etkilenen doğal unsur hangisidir?",
+   "kok": "Şehrin kenarındaki bir alana konutlar yapılıyor. \"Önce\" ve \"Sonra\" resimleri bu alanın değişimini gösteriyor.\n\n<b>Bu değişimden en çok etkilenen doğal unsur hangisidir?</b>",
    "secenekler": [
     "Akarsular",
     "Bitki örtüsü",
@@ -51,7 +51,9 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -59,44 +61,71 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "grafikli",
-   "kok": "Orman müdürlüğü, bir ilçedeki orman alanının yıllara göre değişimini grafikle gösteriyor.\n\nGrafiğe göre 1980 ile 2020 yılları arasında orman alanı kaç bin dekar azalmıştır?",
+   "kalip": "grafikli + iki çizgi",
+   "kok": "Bir mahalledeki apartman ve bahçeli ev sayıları grafikte gösterilmiştir.\n\n<b>Grafiğe göre mahalledeki konutlarla ilgili hangisi doğrudur?</b>",
    "secenekler": [
-    "4",
-    "5",
-    "6",
-    "7"
+    "2020 yılında bahçeli evler apartmanlardan fazladır.",
+    "2010 yılından sonra bahçeli evler artmaya başlamıştır.",
+    "2010 ile 2020 arasında apartmanlar bahçeli evleri geçmiştir.",
+    "2000 ile 2010 arasında apartmanlar bahçeli evleri geçmiştir."
    ],
    "cevap": "C",
-   "ilke": "Orman alanlarındaki azalma, grafik üzerinden izlenebilir.",
+   "ilke": "İki çizgi kesiştiğinde sayıların büyüklük sırası değişir.",
    "veri": "",
-   "sonuc": "1980'de 10, 2020'de 4 bin dekardır. 10 − 4 = 6. Cevap C.",
+   "sonuc": "2010'da bahçeli ev 50, apartman 30'dur. 2020'de apartman 60, bahçeli ev 20'dir. Sıra bu iki yıl arasında değişmiştir. Cevap C.",
    "celdiriciler": {
-    "A": "2020 değeri 4'tür; azalma miktarı değildir.",
-    "B": "10 − 4 = 6'dır.",
-    "D": "10 − 4 = 6'dır."
+    "A": "2020'deki değerleri 2000 yılının değerleriyle karıştırır.",
+    "B": "İki çizgiyi karıştırır; artan çizgi apartmanlara aittir.",
+    "D": "2010'da apartmanların 30, bahçeli evlerin 50 olduğuna bakmaz."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T03",
-   "gorsel": "gorseller/T02_02.svg",
+   "gorsel": "gorseller/T02_02_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "çizgi grafik",
-    "tarif": "Orman 10-9-7-5-4 (V06)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "cizgi",
+    "veri": {
+     "tur": "cizgi",
+     "baslik": "Bir mahalledeki konut sayısı",
+     "x": [
+      "2000",
+      "2010",
+      "2020"
+     ],
+     "seriler": {
+      "Apartman": [
+       10,
+       30,
+       60
+      ],
+      "Bahçeli ev": [
+       80,
+       50,
+       20
+      ]
+     },
+     "birim": "Konut sayısı"
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "baglam_alani": "mahalle konutları",
+   "gorsel_islev": "Öğrenci konut sayılarını yalnız grafikten okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı orman grafiği üç soruda, iki değerin farkı beş soruda vardı",
+   "yama": "0e8406e9"
   },
   {
    "zorluk": "orta",
@@ -105,7 +134,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + sıralama",
-   "kok": "Bir yerin üç farklı dönemdeki görünümü 1., 2. ve 3. dönem başlıklarıyla sıralanmış.\n\nBu görünümlere göre tarım alanlarının azalmasına yol açan yapılar, ortaya çıkış sırasına göre hangi seçenekte doğru verilmiştir?",
+   "kok": "Bir yerin üç farklı dönemdeki görünümü 1., 2. ve 3. dönem başlıklarıyla sıralanmış.\n\n<b>Bu görünümlere göre tarım alanlarının azalmasına yol açan yapılar, ortaya çıkış sırasına göre hangi seçenekte doğru verilmiştir?</b>",
    "secenekler": [
     [
      "Fabrika",
@@ -157,7 +186,9 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG2",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -166,11 +197,11 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + bağlam",
-   "kok": "Can, yaşadığı köyün geçmişini öğrenmek için dedesini dinliyor ve duvardaki eski fotoğrafı inceliyor.\n\nCan'ın köyündeki değişimi öğrenirken yararlandığı bilgi kaynakları aşağıdakilerin hangisinde birlikte verilmiştir?",
+   "kok": "Can, yaşadığı köyün geçmişini öğrenmek için dedesini dinliyor ve duvardaki eski fotoğrafı inceliyor.\n\n<b>Can'ın köyündeki değişimi öğrenirken yararlandığı bilgi kaynakları aşağıdakilerin hangisinde birlikte verilmiştir?</b>",
    "secenekler": [
-    "Gazete ve harita",
-    "İnternet ve ansiklopedi",
-    "Televizyon ve dergi",
+    "Gazete haberi ve eski harita",
+    "Gazete haberi ve eski fotoğraf",
+    "Sözlü anlatım ve eski harita",
     "Sözlü anlatım ve eski fotoğraf"
    ],
    "cevap": "D",
@@ -178,11 +209,11 @@
    "veri": "",
    "sonuc": "Can dedesinin anlattıklarını dinlemekte (sözlü anlatım) ve eski fotoğrafa bakmaktadır. Cevap D.",
    "celdiriciler": {
-    "A": "Görselde gazete ve harita kullanılmamaktadır.",
-    "B": "İnternet kullanılmamaktadır.",
-    "C": "Televizyon kullanılmamaktadır."
+    "A": "Resimde kullanılan iki kaynağa da dikkat etmez.",
+    "B": "Fotoğrafı görür, dedenin anlattıklarını kaynak saymaz.",
+    "C": "Dedenin anlattıklarını seçer, duvardaki fotoğrafı harita sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip1",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -202,7 +233,11 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler bir bakışta eleniyordu",
+   "yama": "0e8406e9"
   },
   {
    "zorluk": "orta",
@@ -210,44 +245,85 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + neden",
-   "kok": "Ahmet, ailesinin yaşadığı değişimi \"Köyde yaşam\"dan \"Fabrikada iş\"e uzanan dört kutuda anlatıyor.\n\nAhmet'in kutularına göre ailenin göç etmesinin temel nedeni ne olabilir?",
+   "kalip": "tablolu + bağlam",
+   "kok": "İş, ulaşım ve okul, insanların bir yerde kalmasını ya da oradan göç etmesini etkiler. Dört köydeki değişimler tabloda verilmiştir.\n\n<b>Hangi köyden kente göçün en çok olması beklenir?</b>",
    "secenekler": [
-    "Köyde deprem olması",
-    "Kentte deniz bulunması",
-    "Köydeki evin çok büyük olması",
-    "Kentte iş bulma isteği"
+    "Pınarlı",
+    "Dereli",
+    "Çamlı",
+    "Yeşilova"
    ],
-   "cevap": "D",
-   "ilke": "İş imkânları, insanların köyden kente göç etmesinin önemli nedenlerindendir.",
+   "cevap": "C",
+   "ilke": "İş, ulaşım ve eğitim imkânları azalınca insanların göç etme isteği artar.",
    "veri": "",
-   "sonuc": "Akış, kentte fabrikada işle sona ermektedir; aile iş bulmak için göç etmiştir. Cevap D.",
+   "sonuc": "Çamlı'da iş azalmış, yol bozulmuş, okul kapanmıştır. Öteki köylerde en az bir durum iyileşmiştir. Cevap C.",
    "celdiriciler": {
-    "A": "Görselde deprem yoktur.",
-    "B": "Görselde deniz yoktur.",
-    "C": "Evin büyüklüğü göç nedeni olarak gösterilmemiştir."
+    "A": "Yol ve okula bakar, köyde iş imkânının arttığını atlar.",
+    "B": "Yalnız iş sütununa bakar, yolun ve okulun iyi durumda olduğunu atlar.",
+    "D": "Olumlu değişimlerin göçü artırdığını sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3j",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "ç",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T02_05.svg",
+   "gorsel": "gorseller/T02_05_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "akış",
-    "tarif": "Köy → göç → kent → iş (V13)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Dört köydeki değişimler",
+     "basliklar": [
+      "Köy",
+      "İş imkânı",
+      "Yol",
+      "Okul"
+     ],
+     "satirlar": [
+      [
+       "Yeşilova",
+       "Arttı",
+       "Onarıldı",
+       "Açık"
+      ],
+      [
+       "Çamlı",
+       "Azaldı",
+       "Bozuldu",
+       "Kapandı"
+      ],
+      [
+       "Pınarlı",
+       "Arttı",
+       "Bozuldu",
+       "Kapandı"
+      ],
+      [
+       "Dereli",
+       "Azaldı",
+       "Onarıldı",
+       "Açık"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "dört köy",
+   "gorsel_islev": "Öğrenci köylerin durumunu yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "göç akışı üç soruda aynı resimle soruluyordu",
+   "yama": "0e8406e9"
   },
   {
    "zorluk": "orta",
@@ -256,7 +332,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + çözüm",
-   "kok": "Heyelan yaşanan bir yamaçta köylüler bir çalışma yapıyor. Yamacın çalışmadan önceki ve sonraki durumu iki resimde görülüyor.\n\nKöylülerin yaptığı çalışma ve bu çalışmanın amacı aşağıdakilerin hangisinde doğru verilmiştir?",
+   "kok": "Heyelan yaşanan bir yamaçta köylüler bir çalışma yapıyor. Yamacın çalışmadan önceki ve sonraki durumu iki resimde görülüyor.\n\n<b>Köylülerin yaptığı çalışma ve bu çalışmanın amacı aşağıdakilerin hangisinde doğru verilmiştir?</b>",
    "secenekler": [
     [
      "Ağaç dikmek",
@@ -308,7 +384,9 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -317,11 +395,11 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + neden",
-   "kok": "Bir kıyı kasabasının yıllar içindeki değişimi \"Önce\" ve \"Sonra\" resimleriyle anlatılıyor.\n\nKıyıdaki bu değişime yol açan beşerî faaliyetler hangi seçenekte birlikte verilmiştir?",
+   "kok": "Bir kıyı kasabasının yıllar içindeki değişimi \"Önce\" ve \"Sonra\" resimleriyle anlatılıyor.\n\n<b>Kıyıdaki bu değişime yol açan beşerî faaliyetler hangi seçenekte birlikte verilmiştir?</b>",
    "secenekler": [
-    "Ormancılık ve hayvancılık",
-    "Madencilik ve arıcılık",
-    "Tarım ve balıkçılık",
+    "Tarım ve madencilik",
+    "Turizm ve madencilik",
+    "Tarım ve deniz ticareti",
     "Turizm ve deniz ticareti"
    ],
    "cevap": "D",
@@ -329,11 +407,11 @@
    "veri": "",
    "sonuc": "Sonraki görselde kıyıda büyük yapılar (otel, konut) ve yük gemisi vardır. Cevap D.",
    "celdiriciler": {
-    "A": "Görselde orman ve hayvan yoktur.",
-    "B": "Maden ve arı görselde yoktur.",
-    "C": "Tarla görselde yoktur."
+    "A": "Yapılaşmanın kıyıdaki işlerle ilişkisini kurmaz.",
+    "B": "Otelleri görür, yük gemisini madenle ilişkilendirir.",
+    "C": "Gemiyi görür, kıyıdaki otelleri tarımla karıştırır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -353,7 +431,11 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG6",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler resme bakmadan eleniyordu",
+   "yama": "0e8406e9"
   },
   {
    "zorluk": "zor",
@@ -362,7 +444,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı + görselli",
-   "kok": "Bir mahallenin iki farklı zamandaki durumu \"Önce\" ve \"Sonra\" resimlerinde karşılaştırılıyor.\n\nResimlerdeki değişimi en doğru açıklayan ifade hangisidir?",
+   "kok": "Bir mahallenin iki farklı zamandaki durumu \"Önce\" ve \"Sonra\" resimlerinde karşılaştırılıyor.\n\n<b>Resimlerdeki değişimi en doğru açıklayan ifade hangisidir?</b>",
    "secenekler": [
     "Deprem sonrası hasarlı binaların yerine dayanıklı binalar yapılmış, toplanma alanı belirlenmiştir.",
     "Sel sonrası dere yatağı genişletilmiş, kıyıya yüksek duvarlar örülerek mahalle korunmuştur.",
@@ -398,7 +480,9 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG6",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -406,44 +490,75 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + sonuç",
-   "kok": "Bir köyün tarım çalışmaları, \"Geçmişte\" ve \"Bugün\" başlıklı iki resimle karşılaştırılıyor.\n\nBu değişimin çiftçilere sağladığı kolaylık aşağıdakilerden hangisidir?",
+   "kalip": "tablolu + sonuç",
+   "kok": "Bir köyde aynı büyüklükteki buğday tarlasının geçmişte ve bugün nasıl biçildiği tabloda gösterilmiştir.\n\n<b>Tablodaki değişim köyde hangi sonucu doğurmuş olabilir?</b>",
    "secenekler": [
-    "Tarlaların daha küçük olması",
-    "Hayvanların daha çok çalışması",
-    "Ürünlerin elle toplanması",
-    "Daha kısa sürede daha çok ürün alınması"
+    "Tarla işleri için köye dışarıdan işçi çağrılmıştır.",
+    "Köyde yük taşımak için daha çok hayvan beslenmiştir.",
+    "Biçilen buğdayın tarladan kaldırılması gecikmiştir.",
+    "Tarlada iş bulamayan bazı kişiler kentte iş aramıştır."
    ],
    "cevap": "D",
-   "ilke": "Teknolojik araçlar tarımda üretimi hızlandırır.",
+   "ilke": "Makineler işi hızlandırır ve gereken işçi sayısını azaltır.",
    "veri": "",
-   "sonuc": "Kağnının yerini traktör ve kamyon almıştır; işler daha hızlı yapılır ve ürün kolayca taşınır. Cevap D.",
+   "sonuc": "Çalışan kişi sayısı 12'den 2'ye inmiştir. Tarlada iş azalınca bazı köylüler başka yerde iş arayabilir. Cevap D.",
    "celdiriciler": {
-    "A": "Tarlalar küçülmemiştir.",
-    "B": "Bugün hayvan gücü yerine makine kullanılmaktadır.",
-    "C": "Ürünler makineyle toplanır."
+    "A": "Makineleşmeyle işçi ihtiyacının arttığını sanır.",
+    "B": "Kamyonun hayvan gücünün yerini aldığını düşünmez.",
+    "C": "Sürenin 10 günden 1 güne indiğini ters yorumlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T02_09.svg",
+   "gorsel": "gorseller/T02_09_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "önce/sonra",
-    "tarif": "Kağnı → traktör (V19)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Buğday hasadı",
+     "basliklar": [
+      "",
+      "Geçmişte",
+      "Bugün"
+     ],
+     "satirlar": [
+      [
+       "Kullanılan araç",
+       "Orak, kağnı",
+       "Biçerdöver, kamyon"
+      ],
+      [
+       "Çalışan kişi",
+       "12",
+       "2"
+      ],
+      [
+       "Süre",
+       "10 gün",
+       "1 gün"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 9,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "baglam_alani": "buğday hasadı",
+   "gorsel_islev": "Öğrenci çalışan sayısını ve süreyi yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "kağnı-traktör resmi üç soruda kullanılıyordu",
+   "yama": "0e8406e9"
   },
   {
    "zorluk": "orta",
@@ -452,7 +567,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + eşleştirme",
-   "kok": "Kentlerin büyümesinin bazı sonuçları dört numaralı resimle anlatılıyor. Bu sonuçların adları da harflerle sıralanıyor.\n\na) Trafik sorununun artması\nb) Tarım alanlarının azalması\nc) Hava kirliliğinin artması\nd) Yeşil alanların azalması\n\nNumaralı resimler hangi seçenekte sonuçlarla doğru eşleştirilmiştir?",
+   "kok": "Kentlerin büyümesinin bazı sonuçları dört numaralı resimle anlatılıyor. Bu sonuçların adları da harflerle sıralanıyor.\n\na) Trafik sorununun artması\nb) Tarım alanlarının azalması\nc) Hava kirliliğinin artması\nd) Yeşil alanların azalması\n\n<b>Numaralı resimler hangi seçenekte sonuçlarla doğru eşleştirilmiştir?</b>",
    "secenekler": [
     "1-a, 2-c, 3-d, 4-b",
     "1-c, 2-a, 3-b, 4-d",
@@ -488,7 +603,9 @@
    "no": 10,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -497,7 +614,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + bağlam",
-   "kok": "Bir ilde yeni bir havalimanı açılıyor. Yerel gazete, bu değişimin neleri etkileyeceğini tartışıyor:\n\nI. şehre gelen turist sayısı,\nII. havalimanının yapıldığı yerdeki tarım arazileri,\nIII. denizlerin tuzluluğu\n\nHavalimanının açılmasından bu unsurlardan hangilerinin etkilenmesi beklenir?",
+   "kok": "Bir ilde yeni bir havalimanı açılıyor. Yerel gazete, bu değişimin neleri etkileyeceğini tartışıyor.\n\nI. İle gelen turist sayısı\nII. Havalimanının yapıldığı yerdeki tarım arazileri\nIII. İlin komşu illere göre yönü\n\n<b>Havalimanı bu unsurlardan hangilerini değiştirebilir?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -507,13 +624,13 @@
    "cevap": "B",
    "ilke": "Bir beşerî değişim, hem insanları hem de doğal çevreyi etkileyebilir.",
    "veri": "",
-   "sonuc": "Havalimanı ulaşımı kolaylaştırarak turist sayısını (I), yapıldığı araziyi (II) etkiler. Denizlerin tuzluluğu etkilenmez. Cevap B.",
+   "sonuc": "Ulaşım kolaylaşınca turist sayısı artabilir (I). Havalimanı, yapıldığı araziyi değiştirir (II). İlin yeri değişmediği için komşu illere göre yönü aynı kalır (III). Cevap B.",
    "celdiriciler": {
-    "A": "II de etkilenir.",
-    "C": "III etkilenmez.",
-    "D": "III etkilenmez."
+    "A": "Havalimanının tarlaların üzerine yapıldığını düşünmez.",
+    "C": "Ulaşım kolaylaşınca ilin yönünün de değişeceğini sanır.",
+    "D": "Kolay ulaşımın turist sayısını artırdığını atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -523,7 +640,11 @@
    "no": 11,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "üçüncü öncül konu dışıydı",
+   "yama": "0e8406e9"
   },
   {
    "zorluk": "orta",
@@ -532,7 +653,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + bağlam",
-   "kok": "Bir ilde 100 kişiye \"İlimizde son 20 yılda en çok ne değişti?\" diye soruluyor; cevaplar grafikle gösteriliyor.\n\nGrafiğe göre insanların yaptığı yapılarla ilgili cevap veren (konutlar ve ulaşım) kaç kişi vardır?",
+   "kok": "Bir ilde 100 kişiye \"İlimizde son 20 yılda en çok ne değişti?\" diye soruluyor; cevaplar grafikle gösteriliyor.\n\n<b>Grafiğe göre insanların yaptığı yapılarla ilgili cevap veren (konutlar ve ulaşım) kaç kişi vardır?</b>",
    "secenekler": [
     "50",
     "60",
@@ -568,7 +689,9 @@
    "no": 12,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "zor",
@@ -577,7 +700,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + koşul",
-   "kok": "Ulaştırma bakanlığının broşüründe bazı ulaşım yatırımları numaralı resimlerle tanıtılıyor.\n\nBroşürdeki yatırımlardan hangisi yalnızca denize kıyısı olan bir ilde yapılabilir?",
+   "kok": "Ulaştırma bakanlığının broşüründe bazı ulaşım yatırımları numaralı resimlerle tanıtılıyor.\n\n<b>Broşürdeki yatırımlardan hangisi yalnızca denize kıyısı olan bir ilde yapılabilir?</b>",
    "secenekler": [
     "1",
     "2",
@@ -613,7 +736,9 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -621,24 +746,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kalip": "olumsuz",
-   "kok": "Ömer, mahallesinin son 50 yılda nasıl değiştiğini araştıracak.\n\nAşağıdakilerden hangisi Ömer'in başvurabileceği bilgi kaynaklarından biri <u>değildir</u>?",
+   "kalip": "çürütme",
+   "kok": "Ömer, derste şöyle diyor: “İnsanların yaptığı her değişiklik doğal çevreye zarar verir.”\n\n<b>Hangi örnek Ömer'in görüşünü çürütür?</b>",
    "secenekler": [
-    "Hayal ürünü bir masal kitabı",
-    "Belediyenin eski fotoğraf arşivi",
-    "Mahallenin yaşlılarıyla yapılan görüşme",
-    "Aynı yere ait eski ve yeni haritalar"
+    "Şiddetli yağmur yağınca dere yatağı genişledi.",
+    "Çıplak yamaca fidan dikilince toprak kayması azaldı.",
+    "Tarlalara çok su çekilince gölün kıyısı geri çekildi.",
+    "Ormandan yol geçirilince yüzlerce ağaç kesildi."
    ],
-   "cevap": "A",
-   "ilke": "Çevredeki değişim; fotoğraflar, haritalar, belgeler ve büyüklerle yapılan görüşmelerle öğrenilir.",
+   "cevap": "B",
+   "ilke": "“Her” diyen bir görüşü çürütmek için ona uymayan bir örnek yeter.",
    "veri": "",
-   "sonuc": "Masal kitapları hayal ürünüdür; gerçek değişimi göstermez. Cevap A.",
+   "sonuc": "Fidan dikmek insanların yaptığı bir değişikliktir ve toprağı koruyarak doğal çevreye yarar sağlamıştır. Cevap B.",
    "celdiriciler": {
-    "B": "Eski fotoğraflar değişimi gösterir.",
-    "C": "Yaşlılar geçmişi anlatabilir.",
-    "D": "Haritalar değişimi gösterir."
+    "A": "Bu değişimi insanların yapmadığını gözden kaçırır.",
+    "C": "Görüşü destekleyen bir örneği çürüten örnek sanır.",
+    "D": "Yolun insanlara yararına bakar, doğaya zararını atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -648,7 +773,12 @@
    "no": 14,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "baglam_alani": "görüş ve örnek",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "bilgi kaynağı sorusu aynı sette ikinci kez geliyordu",
+   "yama": "0e8406e9"
   }
  ],
  "set_no": "T02"

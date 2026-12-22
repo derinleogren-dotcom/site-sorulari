@@ -28,7 +28,7 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Batı ve kuzeybatı: Yunanistan, Bulgaristan · Kuzeydoğu ve doğu: Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran · Güney ve güneydoğu: Irak, Suriye. Her doğru yerleştirilen ülke 1 puan.",
-      "kismi": "1.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («Batı ve kuzeybatı – Yunanistan, Bulgaristan · Kuzeydoğu ve…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "1.1. KISMİ PUAN: Doğru satıra yazılan her ülke 1 puan. İran'ı güneydoğuya yazan cevap da bu ülke için puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -42,7 +42,7 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Bulgaristan ve Gürcistan. Her biri 2 puan.",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Bulgaristan ve Gürcistan. Her biri 2 puan»).",
+      "kismi": "1.2. KISMİ PUAN: Doğru yazılan her ülke 2 puan; ikisinin yanına Yunanistan ya da Ermenistan da eklenirse 1 puan düşülür.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -56,7 +56,7 @@
      "puanlama": {
       "tam": "1.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Ermenistan.",
-      "kismi": "1.3. KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -66,8 +66,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Komşu devletlerin konumu yönler ve kıyılar yardımıyla belirlenir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Batı ve kuzeybatı: Yunanistan, Bulgaristan · Kuzeydoğu ve doğu: Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran · Güney ve güneydoğu: Irak, Suriye. Her doğru yerleştirilen ülke 1 puan. b) Bulgaristan ve Gürcistan. Her biri 2 puan. c) Ermenistan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_01.svg",
@@ -83,7 +83,10 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   },
   {
    "tur": "açık uçlu",
@@ -105,13 +108,13 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "1: B · 2: B · 3: D · 4: D · 5: D · 6: D · 7: G · 8: G. Her doğru harf 1 puan.",
-      "kismi": "2.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («1 – B · 2 – B · 3 – D · 4 – D · 5 – D · 6 – D · 7 – G · 8 –…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "2.1. KISMİ PUAN: Doğru harf yazılan her numara 1 puan; İran (6) için G yazılırsa puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi harf grubunda en çok ülke vardır? Bu gruptaki ülkelerin adlarını yazınız.",
+     "kok": "En çok ülkenin bulunduğu harf grubunu ve bu gruptaki ülkelerin adlarını yazınız.",
      "beklenen": "D grubu: Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran. Grup 1, ülke adları 1 puan.",
      "puan": 2,
      "surec_bileseni": "b",
@@ -119,7 +122,7 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (2 PUAN)",
       "tam_cevap": "D grubu: Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran. Grup 1, ülke adları 1 puan.",
-      "kismi": "2.2. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («D grubu») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "2.2. KISMİ PUAN: D grubunu bulup dört ülkeden birini unutan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -129,8 +132,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Kurallara göre kodlama bilgiyi düzenli kaydetmeyi sağlar.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1: B · 2: B · 3: D · 4: D · 5: D · 6: D · 7: G · 8: G. Her doğru harf 1 puan. b) D grubu: Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran. Grup 1, ülke adları 1 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_02.svg",
@@ -146,7 +149,10 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   },
   {
    "tur": "açık uçlu",
@@ -168,13 +174,13 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Örnek: Atlas, ülkelerin konumu ve başkentleri; ansiklopedi, dil ve kültür; resmî internet sitesi, güncel nüfus; aile büyükleriyle görüşme, gezi anıları vb. Her uygun kaynak-bilgi eşleşmesi 3 puan.",
-      "kismi": "3.1. KISMİ PUAN (3 PUAN): İstenen 2 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «Atlas, ülkelerin konumu ve başkentleri; ansiklopedi, dil ve kültür; resmî internet sitesi, güncel nüfus; aile…»).",
+      "kismi": "3.1. KISMİ PUAN: Kaynak ve ondan alınacak bilgi uygunsa her çift 3 puan; bilgi yazılmadan söylenen her kaynak 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Renkli gösterilen ülkelerden hangisinin hiçbir denize kıyısı yoktur? Bu bilgiyi hangi kaynakla doğrularsınız?",
+     "kok": "Renkli gösterilen ülkelerden denize kıyısı olmayanı ve bu bilgiyi doğrulayacağınız kaynağı yazınız.",
      "beklenen": "Ermenistan (2 puan). Atlas, harita, küre ya da güncel ansiklopedi (2 puan).",
      "puan": 4,
      "surec_bileseni": "c",
@@ -182,7 +188,7 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Ermenistan (2 puan). Atlas, harita, küre ya da güncel ansiklopedi (2 puan).",
-      "kismi": "3.2. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Ermenistan (2 puan)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "3.2. KISMİ PUAN: Ermenistan yazan cevap 2 puan; atlas, harita ya da küre gibi uygun bir kaynak 2 puan. “İnternet” deyip site belirtmeyen cevaba kaynak için 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -192,8 +198,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bilgi toplamaya kaynak belirleyerek başlanır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Örnek: Atlas, ülkelerin konumu ve başkentleri; ansiklopedi, dil ve kültür; resmî internet sitesi, güncel nüfus; aile büyükleriyle görüşme, gezi anıları vb. Her uygun kaynak-bilgi eşleşmesi 3 puan. b) Ermenistan (2 puan). Atlas, harita, küre ya da güncel ansiklopedi (2 puan).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_03.svg",
@@ -209,7 +215,10 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   },
   {
    "tur": "açık uçlu",
@@ -223,7 +232,7 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Resimde öğrencilerin kullandığı kaynaklardan ikisini yazınız. Bu kaynaklardan hangisi dijital bir kaynaktır?",
+     "kok": "Resimde öğrencilerin kullandığı kaynaklardan ikisini yazınız ve dijital olanı belirtiniz.",
      "beklenen": "Tablet (internet), ansiklopedi, küre kaynaklarından herhangi ikisi. Dijital kaynak: tablet. Kaynaklar 2, dijital kaynak 2 puan.",
      "puan": 4,
      "surec_bileseni": "a",
@@ -231,13 +240,13 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Tablet (internet), ansiklopedi, küre kaynaklarından herhangi ikisi. Dijital kaynak: tablet. Kaynaklar 2, dijital kaynak 2 puan.",
-      "kismi": "4.1. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Tablet (internet), ansiklopedi, küre kaynaklarından herhangi ikisi») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "4.1. KISMİ PUAN: Resimdeki her doğru kaynak 1 puan; tabletin dijital olduğunu belirten cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Zeynep, tabletteki bir sitede \"Ermenistan Türkiye'nin kuzeybatısındadır.\" yazdığını okumuştur. Emre bu bilgiyi masasındaki küreyle nasıl kontrol edebilir? Kontrol sonucunda neyi fark eder? Açıklayınız.",
+     "kok": "Zeynep, tabletteki bir sitede “Ermenistan Türkiye'nin kuzeybatısındadır.” yazdığını okudu. Emre'nin bu bilgiyi küreyle nasıl kontrol edeceğini ve ne fark edeceğini açıklayınız.",
      "beklenen": "Kürede Türkiye'yi ve Ermenistan'ı bulup Ermenistan'ın Türkiye'ye göre yönüne bakar. Ermenistan'ın doğuda (kuzeydoğuda) olduğunu, sitedeki bilginin yanlış olduğunu fark eder. Kontrol yolu 3, sonuç 3 puan.",
      "puan": 6,
      "surec_bileseni": "c",
@@ -245,13 +254,13 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Kürede Türkiye'yi ve Ermenistan'ı bulup Ermenistan'ın Türkiye'ye göre yönüne bakar. Ermenistan'ın doğuda (kuzeydoğuda) olduğunu, sitedeki bilginin yanlış olduğunu fark eder. Kontrol yolu 3, sonuç 3 puan.",
-      "kismi": "4.2. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Kürede Türkiye'yi ve Ermenistan'ı bulup Ermenistan'ın…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "4.2. KISMİ PUAN: Kürede iki ülkeyi bulup yönüne bakmayı yazan cevap 3 puan; yalnız “site yanlış” deyip Ermenistan'ın doğuda olduğunu yazmayan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu durumdan bilgi toplamayla ilgili hangi dersi çıkarırsınız?",
+     "kok": "Bu durumdan bilgi toplamayla ilgili çıkardığınız dersi yazınız.",
      "beklenen": "İnternetteki her bilgi doğru değildir; bilgiler başka kaynaklarla doğrulanmalıdır.",
      "puan": 2,
      "surec_bileseni": "c",
@@ -259,7 +268,7 @@
      "puanlama": {
       "tam": "4.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "İnternetteki her bilgi doğru değildir; bilgiler başka kaynaklarla doğrulanmalıdır.",
-      "kismi": "4.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («İnternetteki her bilgi doğru değildir») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "4.3. KISMİ PUAN: “İnternete güvenmem” deyip başka kaynakla karşılaştırmayı söylemeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -269,8 +278,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bilgiler farklı kaynaklarla doğrulanır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Tablet (internet), ansiklopedi, küre kaynaklarından herhangi ikisi. Dijital kaynak: tablet. Kaynaklar 2, dijital kaynak 2 puan. b) Kürede Türkiye'yi ve Ermenistan'ı bulup Ermenistan'ın Türkiye'ye göre yönüne bakar. Ermenistan'ın doğuda (kuzeydoğuda) olduğunu, sitedeki bilginin yanlış olduğunu fark eder. Kontrol yolu 3, sonuç 3 puan. c) İnternetteki her bilgi doğru değildir; bilgiler başka kaynaklarla doğrulanmalıdır.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_04.svg",
@@ -286,7 +295,10 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   },
   {
    "tur": "açık uçlu",
@@ -296,11 +308,11 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "K4",
-   "kok": "Okul kütüphanesinde kullanılabilecek bazı bilgi kaynakları resimde numaralandırılmış.\n\nAşağıdaki araştırma soruları için en uygun kaynağın numarasını seçiniz ve seçiminizin gerekçesini yazınız.",
+   "kok": "Okul kütüphanesinde kullanılabilecek bazı bilgi kaynakları resimde numaralandırılmış.\n\nAşağıdaki soruları resimdeki kaynak numaralarını kullanarak cevaplayınız.",
    "parts": [
     {
      "label": "a",
-     "kok": "Nahçıvan, Türkiye'nin hangi yönündedir? Yazınız.",
+     "kok": "Nahçıvan'ın Türkiye'nin hangi yönünde olduğunu bulmak için kullanacağınız kaynağı, nedeniyle yazınız.",
      "beklenen": "1 (küre) ya da 6 (harita). Gerekçe: ülkelerin yeri ve yönü kürede/haritada görülür. Seçim 2, gerekçe 2 puan.",
      "puan": 4,
      "surec_bileseni": "a",
@@ -308,13 +320,13 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "1 (küre) ya da 6 (harita). Gerekçe: ülkelerin yeri ve yönü kürede/haritada görülür. Seçim 2, gerekçe 2 puan.",
-      "kismi": "5.1. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 (küre) ya da 6 (harita). Gerekçe – ülkelerin yeri ve yönü…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "5.1. KISMİ PUAN: 1 ya da 6 yazan cevap 2 puan; küre veya haritanın yön gösterdiğini söyleyen gerekçe 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Geçen ay Gürcistan sınır kapısında hangi gelişmeler yaşandı? Yazınız.",
+     "kok": "Geçen ay Gürcistan sınır kapısında yaşanan gelişmeleri öğrenmek için kullanacağınız kaynağı, nedeniyle yazınız.",
      "beklenen": "4 (gazete) ya da 3 (tablet/haber sitesi). Gerekçe: güncel haberler gazetede ve haber sitelerinde yer alır. Seçim 2, gerekçe 2 puan.",
      "puan": 4,
      "surec_bileseni": "a",
@@ -322,13 +334,13 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "4 (gazete) ya da 3 (tablet/haber sitesi). Gerekçe: güncel haberler gazetede ve haber sitelerinde yer alır. Seçim 2, gerekçe 2 puan.",
-      "kismi": "5.2. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («4 (gazete) ya da 3 (tablet/haber sitesi). Gerekçe – güncel…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "5.2. KISMİ PUAN: 3 ya da 4 yazan cevap 2 puan; “haber orada olur” deyip güncellikten söz etmeyen gerekçe 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yunanistan'da hangi dil konuşulur? Yazınız.",
+     "kok": "Yunanistan'da konuşulan dili öğrenmek için kullanacağınız kaynağı, nedeniyle yazınız.",
      "beklenen": "2 (ansiklopedi), 5 (kitap) ya da 3 (tablet/resmî site). Gerekçe: ülkelerin dil, kültür gibi bilgileri ansiklopedide ve güvenilir sitelerde bulunur. Seçim 2, gerekçe 2 puan.",
      "puan": 4,
      "surec_bileseni": "a",
@@ -336,7 +348,7 @@
      "puanlama": {
       "tam": "5.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "2 (ansiklopedi), 5 (kitap) ya da 3 (tablet/resmî site). Gerekçe: ülkelerin dil, kültür gibi bilgileri ansiklopedide ve güvenilir sitelerde bulunur. Seçim 2, gerekçe 2 puan.",
-      "kismi": "5.3. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («2 (ansiklopedi), 5 (kitap) ya da 3 (tablet/resmî site).…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "5.3. KISMİ PUAN: 2, 3 ya da 5 yazan cevap 2 puan; ansiklopedi ya da sitenin ülkeler hakkında ayrıntılı bilgi verdiğini söyleyen gerekçe 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -346,8 +358,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bilginin türüne göre uygun kaynak seçilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1 (küre) ya da 6 (harita). Gerekçe: ülkelerin yeri ve yönü kürede/haritada görülür. Seçim 2, gerekçe 2 puan. b) 4 (gazete) ya da 3 (tablet/haber sitesi). Gerekçe: güncel haberler gazetede ve haber sitelerinde yer alır. Seçim 2, gerekçe 2 puan. c) 2 (ansiklopedi), 5 (kitap) ya da 3 (tablet/resmî site). Gerekçe: ülkelerin dil, kültür gibi bilgileri ansiklopedide ve güvenilir sitelerde bulunur. Seçim 2, gerekçe 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_05.svg",
@@ -363,7 +375,10 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   },
   {
    "tur": "açık uçlu",
@@ -377,7 +392,7 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi ülkenin nüfus bilgisi iki kaynakta farklıdır? Resimden kanıt göstererek yazınız.",
+     "kok": "Nüfus bilgisi iki kaynakta farklı olan ülkeyi, resimden kanıt göstererek yazınız.",
      "beklenen": "Irak. Yeşil çubuklar iki kaynakta belirgin biçimde farklı boydadır; mavi ve turuncu çubuklar aynıdır. Ülke 2, kanıt 2 puan.",
      "puan": 4,
      "surec_bileseni": "c",
@@ -385,13 +400,13 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Irak. Yeşil çubuklar iki kaynakta belirgin biçimde farklı boydadır; mavi ve turuncu çubuklar aynıdır. Ülke 2, kanıt 2 puan.",
-      "kismi": "6.1. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Irak») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "6.1. KISMİ PUAN: Irak yazan cevap 2 puan; yeşil çubukların boyunun farklı olduğunu yazan kanıt 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu bilginin doğru olanını bulmak için ne yapılmalıdır? Adım adım yazınız.",
+     "kok": "Bu bilginin doğru olanını bulmak için yapılacakları adım adım yazınız.",
      "beklenen": "Üçüncü güvenilir bir kaynak (resmî site, güncel atlas vb.) bulunur; Irak'ın nüfus bilgisi bu kaynakta okunur; iki kaynaktaki bilgiyle karşılaştırılır; hangisiyle aynıysa o bilgi kaydedilir. Her uygun adım 2 puan (en fazla 6).",
      "puan": 6,
      "surec_bileseni": "c",
@@ -399,7 +414,7 @@
      "puanlama": {
       "tam": "6.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Üçüncü güvenilir bir kaynak (resmî site, güncel atlas vb.) bulunur; Irak'ın nüfus bilgisi bu kaynakta okunur; iki kaynaktaki bilgiyle karşılaştırılır; hangisiyle aynıysa o bilgi kaydedilir. Her uygun adım 2 puan (en fazla 6).",
-      "kismi": "6.2. KISMİ PUAN (3 PUAN): İşlemi doğru kurup («Üçüncü güvenilir bir kaynak (resmî site, güncel atlas vb.)…») hesaplama hatası yapan cevaba 3 puan verilir.",
+      "kismi": "6.2. KISMİ PUAN: Üçüncü bir kaynak bulma, bilgiyi okuma ve karşılaştırma adımlarının her biri 2 puan; yalnız “tekrar bakarım” diyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -413,7 +428,7 @@
      "puanlama": {
       "tam": "6.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Nüfus zamanla değişir; kaynaklardan biri eski tarihli olabilir ya da hatalı yazılmış olabilir.",
-      "kismi": "6.3. KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Nüfus zamanla değişir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "kismi": "6.3. KISMİ PUAN: “Kaynaklar farklıdır” deyip tarih ya da nüfusun değişmesinden söz etmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -423,8 +438,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Kaynaklar arasında farklılık varsa bilgi doğrulanır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Irak. Yeşil çubuklar iki kaynakta belirgin biçimde farklı boydadır; mavi ve turuncu çubuklar aynıdır. Ülke 2, kanıt 2 puan. b) Üçüncü güvenilir bir kaynak (resmî site, güncel atlas vb.) bulunur; Irak'ın nüfus bilgisi bu kaynakta okunur; iki kaynaktaki bilgiyle karşılaştırılır; hangisiyle aynıysa o bilgi kaydedilir. Her uygun adım 2 puan (en fazla 6). c) Nüfus zamanla değişir; kaynaklardan biri eski tarihli olabilir ya da hatalı yazılmış olabilir.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_06.svg",
@@ -440,7 +455,10 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   },
   {
    "tur": "açık uçlu",
@@ -462,7 +480,7 @@
      "puanlama": {
       "tam": "7.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Gürcistan (3. satır) için Bakü yazılmış, doğrusu Tiflis. Azerbaycan (5. satır) için Tiflis yazılmış, doğrusu Bakü. Her hata 4 puan (hatayı bulma 2, düzeltme 2).",
-      "kismi": "7.1. KISMİ PUAN (4 PUAN): İstenen 2 öğeden her doğru öğe için 4 puan verilir (beklenen öğeler «Gürcistan (3. satır) için Bakü yazılmış, doğrusu Tiflis. Azerbaycan (5. satır) için Tiflis yazılmış, doğrusu…»).",
+      "kismi": "7.1. KISMİ PUAN: Yanlış yazılan her başkenti bulan cevap 2 puan, doğrusunu yazan cevap 2 puan daha alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -476,13 +494,13 @@
      "puanlama": {
       "tam": "7.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Yunanistan: Ege Denizi (Akdeniz ya da İyon Denizi de kabul) · Bulgaristan: Karadeniz · Gürcistan: Karadeniz · Suriye: Akdeniz. Her doğru cevap 1,5 puan.",
-      "kismi": "7.2. KISMİ PUAN (3 PUAN): İşlemi doğru kurup («Yunanistan – Ege Denizi (Akdeniz ya da İyon Denizi de…») hesaplama hatası yapan cevaba 3 puan verilir.",
+      "kismi": "7.2. KISMİ PUAN: Doğru yazılan her deniz 1,5 puan; Bulgaristan ya da Gürcistan için Akdeniz yazılırsa o ülkeden puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu tabloya bilgilerin güvenilirliğini göstermek için hangi sütun eklenmelidir? Yazınız.",
+     "kok": "Bilgilerin güvenilir olduğunu göstermek için bu tabloya eklenecek sütunun başlığını yazınız.",
      "beklenen": "Kaynak sütunu (bilginin alındığı yer ve tarih).",
      "puan": 2,
      "surec_bileseni": "ç",
@@ -490,7 +508,7 @@
      "puanlama": {
       "tam": "7.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Kaynak sütunu (bilginin alındığı yer ve tarih).",
-      "kismi": "7.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kaynak sütunu (bilginin alındığı yer ve tarih)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "7.3. KISMİ PUAN: Yalnız “tarih” yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -500,8 +518,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Kayıt tabloları güvenilir kaynaklarla kontrol edilip düzeltilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Gürcistan (3. satır) için Bakü yazılmış, doğrusu Tiflis. Azerbaycan (5. satır) için Tiflis yazılmış, doğrusu Bakü. Her hata 4 puan (hatayı bulma 2, düzeltme 2). b) Yunanistan: Ege Denizi (Akdeniz ya da İyon Denizi de kabul) · Bulgaristan: Karadeniz · Gürcistan: Karadeniz · Suriye: Akdeniz. Her doğru cevap 1,5 puan. c) Kaynak sütunu (bilginin alındığı yer ve tarih).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_07.svg",
@@ -517,7 +535,10 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   },
   {
    "tur": "açık uçlu",
@@ -539,7 +560,7 @@
      "puanlama": {
       "tam": "8.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "1) İnternetteki her bilgi doğru değildir; yazarı belli olmayan, eski ya da yanlış bilgiler olabilir. 2) Kaynağı yazmamak hatalıdır; kaynak, bilginin kontrol edilmesini sağlar ve emeğe saygıdır. Her hata 4 puan (hata 2, açıklama 2).",
-      "kismi": "8.1. KISMİ PUAN (4 PUAN): İstenen 2 öğeden her doğru öğe için 4 puan verilir (beklenen öğeler «1) İnternetteki her bilgi doğru değildir; yazarı belli olmayan, eski ya da yanlış bilgiler olabilir. 2)…»).",
+      "kismi": "8.1. KISMİ PUAN: Hatayı bulan cevap 2 puan; neden hatalı olduğunu açıklayan cevap 2 puan daha alır. Aynı hata iki kez yazılırsa bir kez puanlanır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -553,7 +574,7 @@
      "puanlama": {
       "tam": "8.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Örnek: \"İnternette bulduğum bilgiyi güvenilir başka kaynaklarla kontrol etmeliyim ve bilgiyi nereden aldığımı ödevime yazmalıyım.\" Doğrulama 3, kaynak gösterme 3 puan.",
-      "kismi": "8.2. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («\"İnternette bulduğum bilgiyi güvenilir başka kaynaklarla kontrol…») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "kismi": "8.2. KISMİ PUAN: Bilgiyi başka kaynakla kontrol etmeyi yazan cevap 3 puan; kaynağın adını ödeve yazmayı belirten cevap 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -563,14 +584,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bilgiler doğrulanır ve kaynakları belirtilerek kaydedilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1) İnternetteki her bilgi doğru değildir; yazarı belli olmayan, eski ya da yanlış bilgiler olabilir. 2) Kaynağı yazmamak hatalıdır; kaynak, bilginin kontrol edilmesini sağlar ve emeğe saygıdır. Her hata 4 puan (hata 2, açıklama 2). b) Örnek: \"İnternette bulduğum bilgiyi güvenilir başka kaynaklarla kontrol etmeliyim ve bilgiyi nereden aldığımı ödevime yazmalıyım.\" Doğrulama 3, kaynak gösterme 3 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "6fb97ef2"
   }
  ],
  "set_no": "O1"
