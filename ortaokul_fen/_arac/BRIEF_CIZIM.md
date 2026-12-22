@@ -18,5 +18,8 @@
 - YALNIZ sana verilen kazanımların `svg/` ve `ham/Pxx.png` dosyalarına yaz. sorular.py, _arac, PDF, öteki klasörler ve git'e DOKUNMA; kur2.py çalıştırma. Kitaplığa ortak nesne eklemek istersen kendi ciz.py dosyana yaz. /mnt/project-files altına yazma. Geçici dosyalar /tmp/w altında.
 - Alt ajan açma.
 
+- Etiketler tek satırda, alta, eşit sütunlarla basılır: etiketli ögeleri yan yana eşit sütunlara diz (alt alta ya da 2×2 istenmiş olsa bile). Tek sahnede hangi ögenin hangisi olduğu alttaki yazıdan anlaşılmıyorsa yanına küçük rakam koy.
+- Eşit miktar, oran, sayı ve konumları sayısal hesapla yerleştir (uzama, yansıma açısı, gölge, gezegen boyu). Cevap sayıya bağlıysa çizimden sayarak doğrula.
+
 ## Rapor (kısa)
 Çizilenler; "Gemini'ye geri" adları ve nedeni; istemden saptığın yerler; soruda gördüğün hata (varsa satır alıntısı ve öneri).
