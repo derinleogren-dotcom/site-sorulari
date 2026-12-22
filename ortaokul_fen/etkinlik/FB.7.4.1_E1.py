@@ -11,7 +11,7 @@ E = dict(
   dict(t="gorev", no=1, tur="Gözlem", k="İki resmi karşılaştırınız. Değişen ve değişmeyen birer özellik yazınız.", satir=2,
        cev="Değişen: Bardağın içinde su var ve ok ters yöne bakıyor. Değişmeyen: Kart, okun kartın üstündeki yönü, bardağın ve kartın yeri."),
   dict(t="gorev", no=2, tur="Tahmin et, sonra dene", k="Bir kâğıda ok çizip su dolu düz bir bardağın arkasına tutacaksınız. Önce ilk iki sütunu doldurunuz, sonra deneyip gördüğünüzü yazınız.",
-       tablo=dict(yuk=10.5, gen=["36mm", "30mm", "42mm", "40mm", ""], bas=["Durum", "Tahminim", "Gerekçem", "Denedim, gördüğüm", "Konu sonunda: Düzeltmem"], satir=[
+       tablo=dict(yuk=10.5, gen=["42mm", "28mm", "37mm", "43mm", ""], bas=["Durum", "Tahminim", "Gerekçem", "Denedim, gördüğüm", "Konu sonunda: Düzeltmem"], satir=[
         ["Ok kâğıdı bardaktan bir karış geride", ("?", "Öğrenciye göre değişir"), ("?", "Öğrenciye göre değişir"), ("?", "Ok ters yöne bakar."), ("?", "Konu bitince")],
         ["Ok kâğıdı bardağa yapışık", ("?", ""), ("?", ""), ("?", "Ok ters dönmez, daha geniş görünür."), ("?", "")],
         ["Bardak yarıya kadar dolu, ok bir karış geride", ("?", ""), ("?", ""), ("?", "Suyun arkasında ters, suyun üstünde kalan boş kısımda düz."), ("?", "")],
