@@ -304,7 +304,7 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 ## Aralık 2026 güncellemesi (yeni soru yazım ölçüsü)
 - 225 kazanımın 452 setindeki 5.655 soru yeniden yazıldı (7-8: 3.150, 5-6: 2.505). Araçlar ve kurallar: `_guncelleme/`.
 - 4.530 test sorusu cevap anahtarı görülmeden çözüldü: 1 uyuşmazlık. Uyuşmayan ve itiraz doğurabilecek 71 soru düzeltilip yeniden çözüldü. OYSS'nin açık uçlu soruları kör çözümden geçmedi.
-- 708 soru Gemini/ChatGPT sahnesi bekliyor (7-8: 387, 5-6: 321). Bu soruların yeni hâli setin `bekleyen.json` dosyasındadır; PDF'te sahne gelene kadar eski soru basılır. Uygulama: `SAHNE=<png klasörü> python3 _guncelleme/uygula.py --sahne .`
+- 8. sınıfın bütün sahneleri yerleşti. 444 soru Gemini/ChatGPT sahnesi bekliyor (7: 173, 6: 155, 5: 116). Bu soruların yeni hâli setin `bekleyen.json` dosyasındadır; PDF'te sahne gelene kadar eski soru basılır. Uygulama: `SAHNE=<png klasörü> python3 _guncelleme/uygula.py --sahne .`
 - Maarif etkinlikleri: `etkinlik/<sınıf>/`, basım `_guncelleme/etkinlik.py`.
 
 ### Maarif etkinlikleri (22.12.2026)
@@ -313,4 +313,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - Basım ve biçim denetimi: `_guncelleme/etkinlik.py`; yazım kuralları: `_guncelleme/BRIEF_ETKINLIK.md`.
 - Cevaplar yazanlarca kontrol edildi, 18 etkinlik ayrıca baştan sona okundu; bağımsız kör çözüm yapılmadı.
 - 5. sınıf 40, 6. sınıf 59 kazanıma da birer etkinlik yazıldı (toplam 225); bunların 6 tanesi baştan sona okundu.
-- Mert'in kararıyla görseller karma üretiliyor: 75 insansız sahne elle SVG çizildi (`cizimler/`, kurallar `_guncelleme/BRIEF_CIZIM.md`), insanlı 571 sahne Gemini/ChatGPT'den bekleniyor.
+- Mert'in kararıyla görseller karma üretiliyor: 75 insansız sahne elle SVG çizildi (`cizimler/`, kurallar `_guncelleme/BRIEF_CIZIM.md`), insanlı sahneler Gemini/ChatGPT'den geliyor.
