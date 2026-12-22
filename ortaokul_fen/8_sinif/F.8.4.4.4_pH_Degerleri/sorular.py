@@ -342,7 +342,7 @@ q("model_benzetme","görselli","orta",
 # 12
 GEM["P12"]=("""Single panel: a vegetable field in early spring. An agricultural engineer (adult, cap, vest) kneels and pushes the long metal probe of a handheld digital soil pH meter into the soil; the meter's display is a blank light-green rectangle (no digits). Behind her, small rows of young plants; a farmer with a shovel watches. No text, no numbers, no letters.""",["Ölçüm sonucu: pH 5,0"])
 q("karar_tasarim","görselli","kolay",
-"Ziraat mühendisi Gülşen Hanım, çiftçi İbrahim'in tarlasının toprağını pH metreyle ölçüyor. Çiftçi bu tarlaya çay mı, yonca mı, yoksa şeker pancarı mı ekeceğine karar verecek. Çay pH 4,5-5,5; yonca pH 6,5-7,5; şeker pancarı pH 7-8 aralığındaki topraklarda iyi yetişir.\n\n**Ölçüm sonucuna göre çiftçinin bu tarlaya ekmesi en uygun bitki hangisidir?**",
+"Ziraat mühendisi Gülşen Hanım, çiftçi İbrahim'in tarlasının toprağını pH metreyle ölçüyor. Çiftçi, tarladaki ürünü topladıktan sonra buraya çay mı, yonca mı, yoksa şeker pancarı mı ekeceğine karar verecek. Çay pH 4,5-5,5; yonca pH 6,5-7,5; şeker pancarı pH 7-8 aralığındaki topraklarda iyi yetişir.\n\n**Ölçüm sonucuna göre çiftçinin bu tarlaya ekmesi en uygun bitki hangisidir?**",
 ["Çay","Yonca","Şeker pancarı","Üç bitki de aynı derecede uygundur."],
 [None,"Yonca 6,5-7,5 aralığını sever; pH 5 bu aralığın altındadır.",
  "Şeker pancarı nötr-hafif bazik toprak ister; pH 5 bu bitki için çok asidiktir.",
