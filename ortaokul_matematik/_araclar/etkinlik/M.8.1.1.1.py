@@ -1,0 +1,35 @@
+# .gz: yanıt katmanı; öğrencide gizli, öğretmende cevap metnine konan AC stiliyle görünür
+GZ = lambda s: f'<g class="gz" style="display:none">{s}</g>'
+AC = "<style>.gz{display:inline!important}.gy{display:none}</style>"
+KR = "#c0392b"; S = lambda s: f"<sup>{s}</sup>"
+kasa = K.svg(400, 250, K.dik(70, 10, 260, 212, "#5b6b7a", "#1f2a33", 14, 3) + K.dik(88, 28, 224, 176, "#8494a8", "#1f2a33", 8, 2) + K.dik(96, 222, 34, 14, "#1f2a33") + K.dik(270, 222, 34, 14, "#1f2a33") + K.dik(104, 42, 192, 40, "#fff7e6", "#8a5a00", 5, 2) + K.yaz(200, 70, "Kasa sayısı: 72", 22, w=700) + "".join(K.dik(112 + 46 * i, 96, 38, 48, "#1f2a33", "#cfd8e3", 5, 2) + K.yaz(131 + 46 * i, 129, "?", 26, "#a7f3a0", w=700) for i in range(4)) + '<circle cx="200" cy="175" r="21" fill="#cfd8e3" stroke="#1f2a33" stroke-width="3"/>' + "".join(f'<line x1="200" y1="175" x2="{200+a}" y2="{175+b}" stroke="#1f2a33" stroke-width="4"/>' for a, b in ((0, -21), (18, 11), (-18, 11))))
+# ağaç: (x, y, sayı, görünür mü, asal mı, ebeveyn sırası)
+A1 = [(150, 26, 72, 1, 0, None), (80, 82, 8, 1, 0, 0), (220, 82, 9, 0, 0, 0), (44, 138, 2, 1, 1, 1), (112, 138, 4, 0, 0, 1), (188, 138, 3, 0, 1, 2), (252, 138, 3, 0, 1, 2), (82, 194, 2, 0, 1, 4), (142, 194, 2, 0, 1, 4)]
+A2 = [(150, 26, 72, 1, 0, None), (80, 82, 6, 1, 0, 0), (220, 82, 12, 0, 0, 0), (44, 138, 2, 0, 1, 1), (112, 138, 3, 0, 1, 1), (188, 138, 2, 1, 1, 2), (252, 138, 6, 0, 0, 2), (222, 194, 2, 0, 1, 6), (282, 194, 3, 0, 1, 6)]
+def agac():
+    o = ""
+    for dx, ad, A in ((0, "1. ağaç", A1), (320, "2. ağaç", A2)):
+        o += K.yaz(dx + 16, 30, ad, 17, K.K, "start", 700)
+        for x, y, s, g, p, e in A:
+            if e is not None: o += K.cz(dx + x, y, dx + A[e][0], A[e][1], "#5b6b7a", 2)
+        for x, y, s, g, p, e in A: o += f'<circle cx="{dx+x}" cy="{y}" r="20" fill="{"#e8efff" if g else "#fff"}" stroke="#2563eb" stroke-width="2"/>' + (lambda t: t if g else GZ(t))(K.yaz(dx + x, y + 6, s, 18, K.C if g else KR, w=700))
+    return K.svg(640, 220, o)
+E = dict(kod="M.8.1.1.1", sinif=8, cikti="Pozitif tam sayıların çarpanlarını bulur, çarpanları üslü ifadelerin çarpımı şeklinde yazar.", tur="Yapılandırma (konu sırasında)", ad="Kasanın Şifresi", calisma="Grup çalışması (3-4 kişi)", sure="35 dakika",
+ amac="Bir sayıyı asal sayılara ayırıp üslü yazmak, bu yazılıştan sayının bütün çarpanlarına ulaşan yolu bulmak.",
+ giris="<p>Kuyumcu Meryem'in kasasında her gün başka bir <b>kasa sayısı</b> yazar. Dört haneli şifre bu sayının içinde saklıdır.</p><p>Şifre kuralı şudur: Kasa sayısı, iki asal sayının kuvvetlerinin çarpımı olarak yazılır. Küçük asal sayı ve üssü, sonra büyük asal sayı ve üssü yan yana dizilir.</p>",
+ gorsel=kasa, gorsel_mm=54, kes=3,
+ gorevler=[
+  ("İKİ AĞAÇ", "Her sayı, altındaki iki sayının çarpımıdır. Ağaçlardaki boş daireleri doldurup uçlarda kalan asal sayıları boyayınız.", [("svg", agac(), 168), ("metin", "<b>İki ağacı karşılaştırınız. Değişen ve değişmeyen şeyleri yazınız.</b>"), ("satir", 2)], AC + "Ağaçların yolu ve ara sayıları değişir. Uçlardaki asal sayılar değişmez: üç tane 2, iki tane 3."),
+  ("ŞİFREYİ ÇÖZ", "İlk satırı örnek alarak tabloyu doldurunuz.", [("tablo", ["Kasa sayısı", "Asal sayıların çarpımı", "Üslü yazılışı", "Şifre"], [[O("50"), O("2 · 5 · 5"), O("2¹ · 5²"), O("2152")], ["72", C("2 · 2 · 2 · 3 · 3"), C("2³ · 3²"), C("2332")], ["20", C("2 · 2 · 5"), C("2² · 5¹"), C("2251")], ["108", C("2 · 2 · 3 · 3 · 3"), C("2² · 3³"), C("2233")], [C("80"), C("2 · 2 · 2 · 2 · 5"), C("2⁴ · 5¹"), "2451"]], [1.2, 3, 2, 1.2], 12)], None),
+  ("ÇARPIM TABLOSU KUR", "Üst satırdaki sayıları sol sütundaki sayılarla çarpıp iki tabloyu doldurunuz. Tablodaki sayıların kasa sayısıyla ilişkisini yazınız.", [("tablo", ["72 için ×", "1", "2", "2²", "2³"], [["1"] + [C(z) for z in ("1", "2", "4", "8")], ["3"] + [C(z) for z in ("3", "6", "12", "24")], ["3²"] + [C(z) for z in ("9", "18", "36", "72")]], [1.3, 1, 1, 1, 1], 8), ("bos", 3), ("tablo", ["20 için ×", "1", "2", "2²"], [["1"] + [C(z) for z in ("1", "2", "4")], ["5"] + [C(z) for z in ("5", "10", "20")]], [1.3, 1, 1, 1], 8), ("satir", 2)], "Tablodaki her sayı, kasa sayısını kalansız böler. Tabloda kasa sayısının bütün çarpanları birer kez vardır: 72'nin 12, 20'nin 6 çarpanı."),
+  ("YOLUNU YAZ", "Üslü yazılışı bilinen bir sayının bütün çarpanlarını eksiksiz bulma yolunu yazınız. Kaç çarpan çıkacağının tablo doldurulmadan nasıl anlaşılacağını açıklayınız.", [("satir", 5)], "Her asal sayının 1'den başlayıp kendi üssüne kadar olan kuvvetleri yazılır; birinin kuvvetleri ötekinin kuvvetleriyle tek tek çarpılır. Çarpan sayısı, tablonun satır sayısı ile sütun sayısının çarpımıdır. Üs 3 ise 1, 2, 2², 2³ olmak üzere 4 sütun vardır; yani her birinde üsten bir fazla."),
+  ("YOLUNU SINA", "Önce çarpan sayısını tahmin ediniz. Sonra çarpanları yazarak tahmininizi denetleyiniz.", [("tablo", ["Sayı", "Üslü yazılışı", "Tahminim: kaç çarpan?", "Çarpanların hepsi"], [["45", C("3² · 5¹"), C("3 · 2 = 6"), C("1, 3, 5, 9, 15, 45")], ["100", C("2² · 5²"), C("3 · 3 = 9"), C("1, 2, 4, 5, 10, 20, 25, 50, 100")]], [.8, 1.5, 1.7, 4], 13)], None),
+  ("YENİ BİR KASA SAYISI", "Tam 8 çarpanı olan ve şifre kuralına uyan bir kasa sayısı bulunuz. Sayının şifresini ve çarpanlarını yazınız.", [("bos", 34)], "Örnek: 24 = 2³ · 3¹, şifre 2331, çarpanlar 1, 2, 3, 4, 6, 8, 12, 24. Başka yanıtlar: 40 (2351), 54 (2133), 56 (2371), 135 (3351). Üslerinden biri 3, öteki 1 olan her sayının 8 çarpanı vardır.")],
+ ogretmen=[("Süreç", "Öğrenci sayıyı asal sayılara ayırır (1. görev), üslü yazar (2), çarpanların bu yazılıştan nasıl kurulduğunu tabloda görür (3), yolunu kendi sözüyle yazar (4), yeni sayılarda sınar (5) ve tersinden kullanır (6)."),
+  ("Uygulama", ["6 dk: Ağaçlar bireysel doldurulur, grupta karşılaştırılır.", "7 dk: Şifre tablosu bölüşülerek yapılır.", "8 dk: Çarpım tabloları doldurulur.", "6 dk: Önce herkes kendi yolunu yazar, sonra grup ortak cümlede uzlaşır.", "8 dk: 5 ve 6. görevler. Gruplar 6. görevde bulduğu sayıyı başka gruba şifre olarak sorar."]),
+  ("Dikkat", "Çarpan sayısı bağıntısını formül olarak vermeyiniz ve ezberletmeyiniz. Amaç, çarpanların asal kuvvetlerden kurulduğunun görülmesidir. Üs 1 olduğunda şifrede 1 yazılır; sayının kendi yazılışında üs 1 yazılmayabilir."),
+  ("Olası yanılgılar ve sorulacak soru", ["\"72'nin çarpanları yalnız 2 ve 3'tür.\" Sorunuz: 72'yi 6'ya bölünce kalan var mı? 6 nereden geldi?", "\"2³ = 6\" Sorunuz: 1. ağacın uçlarındaki üç tane 2'yi çarpınca kaç oluyor?", "1'i çarpan saymaz. Sorunuz: Tablonun ilk satırındaki 1'i silersek hangi çarpanlar kaybolur?"]),
+  ("Kabul edilen farklı yanıtlar", "4. görevde \"Satırla sütunu çarparım.\" ya da örnek üzerinde yapılan açıklama kabul edilir. Kural harfle yazılmak zorunda değildir."),
+  ("Destek", "Ağaçta zorlanan öğrenci sayıyı en küçük asal sayıya art arda bölerek ilerlesin."),
+  ("Zenginleştirme", "Yalnız bir asal sayıdan oluşan 32 = 2⁵ için tablo nasıl olur? Tek satırlıdır, 6 çarpan vardır: 1, 2, 4, 8, 16, 32."),
+  ("Dayanak", "2018 programı M.8.1.1.1. Bağlam kurgudur.")])
