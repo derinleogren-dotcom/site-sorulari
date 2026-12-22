@@ -1,0 +1,24 @@
+const M=require('./lib.js');Object.assign(globalThis,M);const X=globalThis;const {c}=M;
+X.n1=v=>(+v).toFixed(2);
+X.F=(x,y,a,b,z=36,f='#222')=>{const w=Math.max((''+a).length,(''+b).length)*z*.7+z*.3;return T(x,y-z*.62,a,z,{f})+L(x-w/2,y,x+w/2,y,z*.09,f)+T(x,y+z*.62,b,z,{f})};
+X.pt=(x,y,r,d)=>[x+r*Math.cos(d*Math.PI/180),y+r*Math.sin(d*Math.PI/180)];
+X.sec=(x,y,r,a,b,f='#fff',e='')=>{const p=pt(x,y,r,a),q=pt(x,y,r,b);return P(`M${x} ${y}L${n1(p[0])} ${n1(p[1])}A${r} ${r} 0 ${b-a>180?1:0} 1 ${n1(q[0])} ${n1(q[1])}Z`,f,e)};
+X.PG=(ps,f='#fff',e='')=>P('M'+ps.map(q=>n1(q[0])+' '+n1(q[1])).join('L')+'Z',f,e);
+X.pie=(x,y,r,n,f,a0=-90)=>N(n,i=>sec(x,y,r,a0+i*360/n,a0+(i+1)*360/n,f(i)));
+X.ngon=(x,y,r,n,f,a0=-90)=>N(n,i=>PG([[x,y],pt(x,y,r,a0+i*360/n),pt(x,y,r,a0+(i+1)*360/n)],f(i)));
+X.gr=(x,y,w,h,co,ro,f)=>N(ro,j=>N(co,i=>R(n1(x+i*w/co),n1(y+j*h/ro),n1(w/co),n1(h/ro),f(i,j))))+P(`M${x} ${y}h${w}v${h}h${-w}Z`,'none','style="stroke-width:4"');
+X.DS='stroke-dasharray="9 8"';
+X.tik=(x,y,s=1)=>Q(`M${x-15*s} ${y}L${x-4*s} ${y+13*s}L${x+17*s} ${y-15*s}`,8*s,'#2E8B44');
+X.car=(x,y,s=1)=>Q(`M${x-13*s} ${y-13*s}L${x+13*s} ${y+13*s}M${x+13*s} ${y-13*s}L${x-13*s} ${y+13*s}`,8*s,'#D2382B');
+X.leaf=(x,y,r,a,w,f)=>G(x,y,1,P(`M0 0C${r*.3} ${-w} ${r*.85} ${-w} ${r} 0C${r*.85} ${w} ${r*.3} ${w} 0 0Z`,f),a); // taç yaprak
+X.yap=(x,y,r,a,n,f)=>{const t=Math.PI/n*.94,q=r*.6,X1=n1(q*Math.cos(t)),Y=n1(q*Math.sin(t)),k=n1(q*Math.sin(t)*1.45);return G(x,y,1,P(`M0 0L${X1} ${-Y}C${n1(r*.85)} ${-k} ${r} ${n1(-Y*.5)} ${r} 0C${r} ${n1(Y*.5)} ${n1(r*.85)} ${k} ${X1} ${Y}Z`,f),a)};
+X.brush=(x,y,s,a,f)=>G(x,y,s,P('M0 0Q14 -22 40 -13V13Q14 14 0 0Z',f)+R(40,-14,26,28,c.gr,2)+P('M66 -10Q130 -16 190 -5V5Q130 16 66 10Z','#D99A55'),a);
+X.tree=(x,y,s,f=c.g)=>G(x,y,s,P('M-10 0L-7 -60H7L10 0Z',c.br)+P('M0 -170Q40 -174 46 -138Q74 -120 54 -90Q44 -58 0 -62Q-44 -58 -54 -90Q-74 -120 -46 -138Q-40 -174 0 -170Z',f));
+X.tick=(x,y,w,n,s=14)=>L(x,y,x+w,y,4)+N(n+1,i=>L(n1(x+i*w/n),y-s,n1(x+i*w/n),y+s,4))+T(x,y+s+28,'0',34)+T(x+w,y+s+28,'1',34);
+X.dolu=(x,y,s=1)=>G(x,y,s,E(0,0,12,17,'#8CC3EA'));
+X.damla=(x,y,s=1)=>G(x,y,s,P('M0 -16Q14 4 10 11Q0 22 -10 11Q-14 4 0 -16Z','#8CC3EA'));
+X.kr='#F6E6C4';
+X.go=async(set)=>{const fs=require('fs');const only=process.argv.slice(2);const{chromium}=require('/opt/node-tools/node_modules/playwright');const b=await chromium.launch();const p=await b.newPage({deviceScaleFactor:2,viewport:{width:1000,height:1000}});const Fn=fs.readFileSync(__dirname+'/caveat.ttf').toString('base64');
+const pat=(id,bg,fg)=>`<pattern id="${id}" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="${bg}"/><rect width="5" height="14" fill="${fg}"/></pattern>`;
+let n=0;for(const[k,v]of Object.entries(set)){if(only.length&&!only.some(o=>k.endsWith(o)))continue;if(/undefined|NaN/.test(v[2]))console.log('BOZUK',k);const d=`/tmp/w/ciz/${k.split('_')[0]}`;fs.mkdirSync(d,{recursive:true});
+await p.setContent(`<style>@font-face{font-family:Cav;src:url(data:font/ttf;base64,${Fn});font-weight:400 700}</style><body style="margin:0"><span style="font-family:Cav;position:absolute;top:-99px">a</span><svg xmlns="http://www.w3.org/2000/svg" width="${v[0]}" height="${v[1]}" style="display:block;background:#fff;font-family:'DejaVu Sans'"><defs>${pat('hb','#fff','#2F74B8')+pat('hr','#FBE3DC','#D9432F')+pat('hm','#6FAEDD','#2F74B8')}</defs>${v[2]}</svg>`);await p.evaluate(()=>document.fonts.ready);await p.locator('svg').screenshot({path:`${d}/${k}_y.png`});n++}await b.close();console.log(n)};
