@@ -90,9 +90,16 @@ def bos_bant(im):  # panellerin altında bırakılmış boş etiket bandı: (üs
     alt = y
     while y > 0 and not dolu[y]: y -= 1
     return (y, alt) if 50 <= alt - y <= .3 * im.height else None
-def etiketle(src, et, p):
+def izgara_mi(src, et, istem, im):  # 2x2 panel: alt şeritteki dört etiket yanlış panele düşer, etiket panelin köşesine yazılır
+    return len(et) == 4 and src.endswith(".jpg") and im.width / im.height < 2.1 and re.search(r"2 ?[x×] ?2|2-by-2|two[- ]by[- ]two", istem, re.I)
+def etiketle(src, et, p, istem=""):
     im = kirp(Image.open(src).convert("RGB")); W = 1400; im = im.resize((W, int(im.height * W / im.width)))
-    if et:
+    if et and izgara_mi(src, et, istem, im):
+        dr = ImageDraw.Draw(im); f = ImageFont.truetype(FB, 40)
+        for i, t in enumerate(et):
+            x, y = (i % 2) * W // 2 + 22, (i // 2) * im.height // 2 + 22; g = max(60, dr.textlength(t, font=f) + 28)
+            dr.rounded_rectangle((x, y, x + g, y + 60), 30, fill="white", outline="#222", width=3); dr.text((x + g / 2, y + 30), t, font=f, fill="#222", anchor="mm")
+    elif et:
         n = len(et); h = 90; f = ImageFont.truetype(FB, 44); bant = bos_bant(im)
         while max(ImageDraw.Draw(im).textlength(t, font=f) for t in et) > W / n - 20 and f.size > 26: f = ImageFont.truetype(FB, f.size - 2)
         if bant: y0 = (bant[0] + bant[1]) / 2 - f.size * .6
@@ -110,7 +117,7 @@ def ciz(ad):
     if ad in GEM:
         istem, et = GEM[ad] if isinstance(GEM[ad], tuple) else (GEM[ad], [])
         kod = f"{S.KOD}_{ad}"; png = ham(ad)
-        etiketle(png, et, p) if png else yer_tutucu(p, kod, istem)
+        etiketle(png, et, p, istem) if png else yer_tutucu(p, kod, istem)
     else:
         c = CIZ[ad]; fn, gen = c if isinstance(c, tuple) else (c, (5, 3))
         fig, ax = plt.subplots(figsize=gen); fn(ax); fig.tight_layout(); fig.savefig(p, dpi=200); plt.close(fig)
