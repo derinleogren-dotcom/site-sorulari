@@ -9,12 +9,12 @@ E = dict(
  sayfalar=[[
   dict(t="uyaran", gorsel="FB.7.4.1_E1_G1", en=96, metin="<p>Zeynep, lokantada yemeğini beklerken masadaki kartın üzerinde sağı gösteren bir ok görür. Garson, kartın önündeki boş bardağı suyla doldurunca Zeynep aynı karta yeniden bakar. Karta kimse dokunmamıştır ama ok artık sola dönüktür.</p>"),
   dict(t="gorev", no=1, tur="Gözlem", k="İki resmi karşılaştırınız. Değişen ve değişmeyen birer özellik yazınız.", satir=2,
-       cev="Değişen: Bardağın içinde su var ve ok ters yöne bakıyor. Değişmeyen: Kart, okun kartın üstündeki yönü, bardağın ve kartın yeri."),
+       cev="Değişen: Bardağın içinde su var ve ok ters yöne bakıyor. Değişmeyen: Bardağın ve kartın yeri."),
   dict(t="gorev", no=2, tur="Tahmin et, sonra dene", k="Bir kâğıda ok çizip su dolu düz bir bardağın arkasına tutacaksınız. Önce ilk iki sütunu doldurunuz, sonra deneyip gördüğünüzü yazınız.",
        tablo=dict(yuk=10.5, gen=["42mm", "28mm", "37mm", "43mm", ""], bas=["Durum", "Tahminim", "Gerekçem", "Denedim, gördüğüm", "Konu sonunda: Düzeltmem"], satir=[
-        ["Ok kâğıdı bardaktan bir karış geride", ("?", "Öğrenciye göre değişir"), ("?", "Öğrenciye göre değişir"), ("?", "Ok ters yöne bakar."), ("?", "Konu bitince")],
+        ["Ok kâğıdı bardaktan bir karış geride", ("?", "Serbest"), ("?", "Serbest"), ("?", "Ok ters yöne bakar."), ("?", "Konu bitince")],
         ["Ok kâğıdı bardağa yapışık", ("?", ""), ("?", ""), ("?", "Ok ters dönmez, daha geniş görünür."), ("?", "")],
-        ["Bardak yarıya kadar dolu, ok bir karış geride", ("?", ""), ("?", ""), ("?", "Suyun arkasında ters, suyun üstünde kalan boş kısımda düz."), ("?", "")],
+        ["Bardak yarıya kadar dolu, ok bir karış geride", ("?", ""), ("?", ""), ("?", "Su hizasında ters, suyun üstünde düz."), ("?", "")],
         ["Ok yukarıyı gösteriyor, bir karış geride", ("?", ""), ("?", ""), ("?", "Ok yine yukarıyı gösterir."), ("?", "")]])),
   dict(t="gorev", no=3, tur="Düşünceni çiz", k="Düzeneğe yukarıdan bakıldığını düşününüz. Kırmızı noktadan çıkan ışığın göze ulaşırken izlediği yolu tahmin ederek çiziniz.", ciz=USTTEN,
        cev="Bu aşamada her gerekçeli çizim kabul edilir. Konu sonunda beklenen: Işık havada düz gider; bardağa girerken ve bardaktan çıkarken doğrultu değiştirir. Işınlar bardağın arkasında kesiştiği için sağ ile sol yer değiştirir."),
