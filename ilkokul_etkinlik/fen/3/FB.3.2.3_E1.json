@@ -4,7 +4,7 @@
  "kod": "FB.3.2.3",
  "no": "05",
  "kazanim": "Canlıların yaşam döngülerini açıklamada tümevarımsal akıl yürütebilme",
- "baslik": "Yaşam Bir Döngüdür",
+ "baslik": "Yaşam Nereden Başlar, Nereye Döner?",
  "sure": "2 ders saati",
  "bicim": "grup",
  "sayfalar": [
@@ -12,17 +12,19 @@
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Kelebeğin yaşamındaki aşamalar karışmış. Kartları incele, harflerini doğru sıraya göre kutulara yaz.",
-    "gyuk": 26,
+    "yonerge": "Kelebeğin yaşamı karışmış. Harfleri sıraya koy. Sonra bu dört aşamayı grubunla hareketlerle canlandır.",
+    "cevap": "B (yumurta) → D (tırtıl) → A (pupa) → C (kelebek). Canlandırma kelebekten sonra yeniden yumurtaya döner.",
+    "gyuk": 34,
     "gsutun": 25,
+    "rozet": "Oyun",
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V05.png",
       "kirp": [
-       0,
-       0,
+       0.0,
+       0.0,
        0.25,
-       1
+       1.0
       ],
       "etiket": "A"
      },
@@ -30,9 +32,9 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V05.png",
       "kirp": [
        0.25,
-       0,
+       0.0,
        0.5,
-       1
+       1.0
       ],
       "etiket": "B"
      },
@@ -40,9 +42,9 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V05.png",
       "kirp": [
        0.5,
-       0,
+       0.0,
        0.75,
-       1
+       1.0
       ],
       "etiket": "C"
      },
@@ -50,9 +52,9 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V05.png",
       "kirp": [
        0.75,
-       0,
-       1,
-       1
+       0.0,
+       1.0,
+       1.0
       ],
       "etiket": "D"
      }
@@ -80,139 +82,189 @@
        }
       ]
      }
-    ],
-    "cevap": "B (yumurta) → D (tırtıl) → A (pupa) → C (kelebek)"
+    ]
    },
    {
     "tip": "gorsel",
-    "genislik": "yarim",
     "ikon": "ciz",
-    "yonerge": "Kurbağanın döngüsünde boş kalan aşamayı yandaki kutuya çiz.",
+    "yonerge": "Kurbağanın döngüsünde bir aşama eksik. Oraya ne gelmeli? Çiz.",
+    "cevap": "Genç kurbağa: bacakları çıkmış, kuyruğu henüz kaybolmamış.",
+    "genislik": "yarim",
     "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V02.png",
-    "gyuk": 38,
+    "gyuk": 48,
     "alt": [
      {
       "tip": "cizim",
-      "yuk": 24,
-      "cevap": "Genç kurbağa (kuyruğu küçülmüş, bacakları çıkmış)"
+      "yuk": 38,
+      "etiket": "",
+      "cevap": "Bacaklı, kuyruklu genç kurbağa"
      }
-    ],
-    "cevap": "Genç kurbağa"
+    ]
    },
    {
     "tip": "gorsel",
-    "genislik": "yarim",
     "ikon": "ciz",
-    "yonerge": "Tavuğun döngüsünde boş kalan aşamayı kutuya çiz.",
+    "yonerge": "Tavuğun döngüsünde bir aşama eksik. Oraya ne gelmeli? Çiz.",
+    "cevap": "Civciv.",
+    "genislik": "yarim",
     "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V04.png",
-    "gyuk": 38,
+    "gyuk": 48,
     "alt": [
      {
       "tip": "cizim",
-      "yuk": 24,
+      "yuk": 38,
+      "etiket": "",
       "cevap": "Civciv"
      }
-    ],
-    "cevap": "Civciv"
-   },
-   {
-    "tip": "eslestir",
-    "ikon": "eslestir",
-    "yonerge": "Yavruyu, büyüyünce olacağı canlıyla eşleştir.",
-    "sol": [
-     "İribaş",
-     "Tırtıl",
-     "Civciv",
-     "Çimlenen tohum"
-    ],
-    "sag": [
-     "kelebek",
-     "bitki",
-     "kurbağa",
-     "tavuk"
-    ],
-    "cevap": "İribaş → kurbağa · Tırtıl → kelebek · Civciv → tavuk · Çimlenen tohum → bitki"
+    ]
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Tabloda kelebeğin, kurbağanın ve fasulyenin yaşam döngüsü var. Üçünde de ortak olan nedir? Bütün canlılar için bir kural yaz.",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V10.png",
-    "gyuk": 46,
-    "satir": 2,
-    "cevap": "Her canlı yumurtadan ya da tohumdan başlar; büyür, gelişir ve yeni canlılar oluşturur. Canlıların yaşamı bir döngüdür."
-   },
-   {
-    "tip": "gorsel",
     "ikon": "yaz",
-    "yonerge": "Kerem fasulyesinin boyunu 2 günde bir ölçüp grafiğe işledi. Grafiğe bakarak tabloyu doldur. (Alt çizgi: gün, sol çizgi: boy, cm)",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V09.png",
+    "yonerge": "Fasulyeyi de incele. Dört canlıyı tabloda karşılaştır.",
+    "cevap": "Hepsinde bir başlangıç, büyüme ve yeniden başlama var.",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V11.png",
+    "kirp": [
+     0.14,
+     0.1,
+     0.86,
+     0.74
+    ],
     "gyuk": 40,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "4. gün boyu",
-       "8. gün boyu",
-       "Fasulye boyu zamanla nasıl değişti?"
+       "Canlı",
+       "Yaşamı ne ile başladı?",
+       "Büyüyünce ne oldu?",
+       "Döngü yeniden nasıl başlar?"
       ],
-      "satir_yuk": 10,
       "satirlar": [
        [
+        "Kelebek",
         {
-         "cevap": "3 cm"
+         "cevap": "yumurta"
         },
         {
-         "cevap": "10 cm"
+         "cevap": "kelebek"
         },
         {
-         "cevap": "Gittikçe uzadı (büyüdü)."
+         "cevap": "Yumurta bırakır."
+        }
+       ],
+       [
+        "Kurbağa",
+        {
+         "cevap": "yumurta"
+        },
+        {
+         "cevap": "kurbağa"
+        },
+        {
+         "cevap": "Yumurta bırakır."
+        }
+       ],
+       [
+        "Tavuk",
+        {
+         "cevap": "yumurta"
+        },
+        {
+         "cevap": "tavuk"
+        },
+        {
+         "cevap": "Yumurtlar."
+        }
+       ],
+       [
+        "Fasulye",
+        {
+         "cevap": "tohum"
+        },
+        {
+         "cevap": "bitki"
+        },
+        {
+         "cevap": "Yeni tohumlar verir."
         }
        ]
-      ]
+      ],
+      "satir_yuk": 10
      }
-    ],
-    "cevap": "4. gün 3 cm · 8. gün 10 cm · Fasulye gittikçe büyüdü."
+    ]
    },
    {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Döngü canlandırması! Grubunuzla kelebeğin yaşam döngüsünü hareketlerle gösterin.",
-    "adimlar": [
-     "Yumurta: Yere çömelip top gibi küçülün.",
-     "Tırtıl: Yavaşça sürünerek ilerleyin.",
-     "Pupa: Kollarınızı göğsünüzde kavuşturup durun.",
-     "Kelebek: Kollarınızı açıp kanat çırpın. Sonra yeniden yumurta olun!"
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "Tabloda dört canlının ortak yanı ne? Bütün canlılar için bir kural yaz.",
+    "satir": 2,
+    "cevap": "Örnek: Canlılar yaşama başlar, büyür, gelişir ve yeni canlılar oluşturur; yaşam böyle sürer."
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "isaretle",
+    "yonerge": "Kuralını iki yeni canlıda sına. Uyuyor mu? Uymayan yeri varsa kuralını düzelt.",
+    "cevap": "İkisine de uyar. Elma: çekirdek → fidan → ağaç → meyve ve yeni çekirdek. Kedi yumurtadan çıkmaz, doğar; “Bütün canlılar yumurtadan çıkar.” yazan öğrenci kuralını düzeltir.",
+    "gyuk": 38,
+    "gsutun": 50,
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V08.png",
+      "etiket": "Elma ağacı"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.2.3/FB.3.2.3_V15.png",
+      "etiket": "Kedi"
+     }
     ],
-    "cevap": "Öğrenciler aşamaları doğru sırayla ve döngüyü yeniden başlatarak canlandırır."
+    "satir": 3
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Bir canlının yaşam döngüsündeki aşamaları sıralayabiliyorum.",
-  "Farklı canlıların döngülerindeki ortak noktayı söyleyebiliyorum.",
-  "Yavru ile büyüyünce olacağı canlıyı eşleştirebiliyorum."
+  "Bir canlının yaşam aşamalarını sıralayabiliyorum.",
+  "Farklı canlıların döngülerindeki ortak yanı bulabiliyorum.",
+  "Kuralımı yeni canlılarda sınayıp düzeltebiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci farklı canlıların (kelebek, kurbağa, tavuk, fasulye) yaşam döngülerini inceleyerek tek tek örneklerden “canlılar doğar/çimlenir, büyür, çoğalır; yaşam bir döngüdür” genellemesine ulaşır.",
   "materyal": [
-   "Döngü aşama kartları (isteğe bağlı)",
-   "Islak pamukta çimlendirilmiş fasulye (sınıf gözlemi için)"
+   "Boya kalemi",
+   "İsteğe bağlı: ıslak pamukta çimlenmiş fasulye"
   ],
   "uygulama": [
-   "“Siz bebekken nasıldınız? Şimdi nasılsınız?” sorusuyla başlayın.",
-   "1-4. görevlerde tek tek canlıların döngüsünü inceletin; her döngüde okun başa döndüğüne dikkat çekin.",
-   "5. görev tümevarım adımıdır: öğrencilerin kurallarını tahtaya yazın, birleştirerek sınıfın ortak cümlesini oluşturun.",
-   "6. görevde grafiği birlikte okuyun: önce alttaki günü bulup yukarı, sonra sola gidin.",
-   "7. görevi sınıfın boş bir alanında 4-5 kişilik gruplarla yaptırın; diğer gruplar sırayı denetlesin."
+   "**1. görev**de sıralama bitince 4 kişilik gruplar aşamaları canlandırsın; kelebekten sonra ne olacağını söylemeden bekleyin.",
+   "**2 ve 3. görev**de çizimin güzelliğine değil, aşamanın ayırt edici özelliğine bakın (bacak ve kuyruk, civciv).",
+   "**4. görev**de son sütunu birlikte bir örnekle başlatın.",
+   "**5. görev** tümevarım adımıdır. Kuralı siz söylemeyin; öğrencilerin kurallarını yazın, tabloyla karşılaştırtın.",
+   "**6. görev**de kedi örneği bilerek seçildi: “yumurta” diyen kuralı düzelttirir."
+  ],
+  "kabul": [
+   "2. görevde kuyruklu, iki ya da dört bacaklı çizim.",
+   "5. görevde “Doğar, büyür, yavrular.” ya da “Hep başa döner.”"
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Tırtıl ve kelebek iki ayrı canlıdır.",
+    "soru": "Pupanın içinden ne çıktı?"
+   },
+   {
+    "yanilgi": "Her canlı yumurtadan çıkar.",
+    "soru": "Kedi yavrusu yumurtadan mı çıkar, fasulye neyle başlar?"
+   },
+   {
+    "yanilgi": "Döngü yetişkin olunca biter.",
+    "soru": "Tavuk yumurtlayınca ok nereye gidiyor?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Aşama kartlarını kesip öğrencinin masada sıralamasını sağlayın; sonra kitapçığa geçsin.",
-   "zengin": "Öğrenci kendi seçtiği bir canlının (ör. elma ağacı) döngüsünü dört aşamalı çizsin ve kuralına uyup uymadığını kontrol etsin."
+   "destek": "Aşama resimlerini kesip masada sıralasın; tabloyu ilk iki canlıyla doldursun.",
+   "zengin": "Seçtiği bir canlının döngüsünü dört aşamada çizsin, kuralıyla karşılaştırsın."
   },
-  "olcme": "Öğrenci aşamaları doğru sıralıyor mu? Genellemesini birden fazla örneğe dayandırıyor mu? Tırtıl ile kelebeğin farklı canlılar olduğu yanılgısı var mı?"
- }
+  "olcme": "Aşamaları doğru sıralıyor mu? Kuralını birden çok örneğe dayandırıyor mu? Kedi örneğinde gerekirse kuralını değiştiriyor mu?"
+ },
+ "etk_sinifi": "E2"
 }

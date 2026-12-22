@@ -4,315 +4,172 @@
  "kod": "HB.1.1.2",
  "no": "01",
  "kazanim": "Sınıf ve okul ortamını tanıyabilme",
- "baslik": "Okulumu Geziyorum",
+ "baslik": "Okul Kâşifi",
  "sure": "2 ders saati",
- "bicim": "bireysel",
+ "bicim": "grup",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Okulumuzun planına bak. Ece girişte. Kesik çizgiyi parmağınla izle. Ece hangi bölüme gidiyor? Orayı yeşile boya.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V01.png",
-    "gyuk": 46.4,
-    "cevap": "Kütüphane (kitaplık simgeli oda) boyanır."
+    "yonerge": "Ece okulun kapısında. Yolu parmağınla izle. Nereye gidiyor? Orada ne yapar, anlat.",
+    "gorsel": "gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V01.png",
+    "gyuk": 88,
+    "cevap": "Kütüphaneye gidiyor (kitaplık resimli oda). Kitap okur, kitap seçer."
    },
    {
     "tip": "gorsel",
-    "ikon": "eslestir",
-    "yonerge": "Bu bölümlerde ne yaparız? Öğretmenin okuduğu cümleyi dinle. Bölümün numarasını kutuya yaz.",
+    "ikon": "deney",
+    "yonerge": "Okulumuzda bunlar var mı? Tahminini çiz: ✓ ya da ✗. Gezince gördüğünü yaz.",
     "gorseller": [
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
+      "yol": "gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
       "kirp": [
        0.0,
-       0.0,
+       0,
        0.25,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "1"
+       1
+      ]
      },
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
+      "yol": "gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
       "kirp": [
        0.25,
-       0.0,
+       0,
        0.5,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "2"
+       1
+      ]
      },
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
+      "yol": "gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
       "kirp": [
        0.5,
-       0.0,
+       0,
        0.75,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "3"
+       1
+      ]
      },
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
+      "yol": "gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V04.png",
       "kirp": [
        0.75,
-       0.0,
+       0,
        1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "4"
-     }
-    ],
-    "gsutun": 25,
-    "gyuk": 17.9,
-    "alt": [
-     {
-      "tip": "ogeler",
-      "ogeler": [
-       "1 · Kitap okuruz.",
-       "2 · Yiyecek alırız.",
-       "3 · Spor yaparız.",
-       "4 · Gösteri izleriz."
+       1
       ]
      }
     ],
-    "cevap": "Kütüphane 1, kantin 2, spor sahası 3, konferans salonu 4"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Sınıfta kullanmadığımız şeyi bul. Altındaki kutuya ✗ koy.",
-    "gorseller": [
+    "gsutun": 25,
+    "gyuk": 32,
+    "cevap": "Okula göre değişir.",
+    "alt": [
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V06.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.3333,
-       0.5
+      "tip": "tablo",
+      "baslik": [
+       "",
+       "Kütüphane",
+       "Kantin",
+       "Spor alanı",
+       "Salon"
       ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V06.png",
-      "kirp": [
-       0.3333,
-       0.0,
-       0.6667,
-       0.5
+      "satirlar": [
+       [
+        "Tahminim",
+        {
+         "cevap": "Öğrenciye özgü"
+        },
+        {
+         "cevap": "Öğrenciye özgü"
+        },
+        {
+         "cevap": "Öğrenciye özgü"
+        },
+        {
+         "cevap": "Öğrenciye özgü"
+        }
+       ],
+       [
+        "Gördüm",
+        {
+         "cevap": "✓/✗"
+        },
+        {
+         "cevap": "✓/✗"
+        },
+        {
+         "cevap": "✓/✗"
+        },
+        {
+         "cevap": "✓/✗"
+        }
+       ]
       ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V06.png",
-      "kirp": [
-       0.6667,
-       0.0,
-       1.0,
-       0.5
-      ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V06.png",
-      "kirp": [
-       0.0,
-       0.5,
-       0.3333,
-       1.0
-      ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V06.png",
-      "kirp": [
-       0.3333,
-       0.5,
-       0.6667,
-       1.0
-      ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V06.png",
-      "kirp": [
-       0.6667,
-       0.5,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✗"
+      "satir_yuk": 13
      }
-    ],
-    "gsutun": 33,
-    "gyuk": 17.9,
-    "cevap": "İnek"
+    ]
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "eslestir",
-    "yonerge": "Okulumuzda çalışan kişiler. Kim ne iş yapar? Öğretmen sorsun, sen kişiyi göster ve söyle.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V07.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.25,
-       1.0
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V07.png",
-      "kirp": [
-       0.25,
-       0.0,
-       0.5,
-       1.0
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V07.png",
-      "kirp": [
-       0.5,
-       0.0,
-       0.75,
-       1.0
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V07.png",
-      "kirp": [
-       0.75,
-       0.0,
-       1.0,
-       1.0
-      ]
-     }
-    ],
-    "gsutun": 25,
-    "gyuk": 22.4,
+    "ikon": "konus",
+    "yonerge": "Gezerken bu kişileri ara. Birine “Okulda ne iş yaparsınız?” diye sor. Öğrendiğini anlat.",
+    "gorsel": "gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V07.png",
+    "gyuk": 58,
+    "cevap": "Öğretmen ders anlatır, müdür okulu yönetir, kantin görevlisi yiyecek satar, sağlık görevlisi hastaya bakar.",
     "alt": [
      {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Bize ders anlatan: öğretmen",
-        "dogru": true
-       },
-       {
-        "metin": "Okulu yöneten: okul müdürü",
-        "dogru": true
-       },
-       {
-        "metin": "Yiyecek satan: kantinci",
-        "dogru": true
-       },
-       {
-        "metin": "Hasta olunca bakan: sağlık görevlisi",
-        "dogru": true
-       }
-      ]
+      "tip": "metin",
+      "metin": "**Güvenlik:** Öğretmenden ayrılma. Merdivende koşma. Kapıyı çalmadan girme."
      }
-    ],
-    "cevap": "Öğretmen ders anlatır; müdür okulu yönetir; kantinci yiyecek satar; sağlık görevlisi hastaya bakar. (Her doğru eşleştirme için kutu işaretlenir.)"
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Hangi sınıf düzenli? Altına ✓ koy.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V15.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V15.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✓"
-     }
-    ],
-    "gsutun": 50,
-    "gyuk": 20.9,
-    "cevap": "2. resim"
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "isaretle",
-    "yonerge": "Kerem spor salonuna gidecek. Hangi kapıdan girmeli? O kapıyı yeşile boya.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V13.png",
-    "gyuk": 25.4,
-    "cevap": "Top simgeli yeşil kapı"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Sınıfın en sevdiği yerler. Her resim bir öğrenci. En çok sevilen yeri daire içine al. En az sevileni ✗ ile işaretle.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.1.2/HB.1.1.2_V14.png",
-    "gyuk": 29.9,
-    "cevap": "En çok: bahçe (6) · En az: kantin (2)"
+    ]
    },
    {
     "tip": "cizim",
-    "ikon": "grup",
-    "rozet": "Okul gezisi",
-    "yonerge": "Sınıfça okulu gezin. En çok sevdiğin bölümü çiz.",
-    "yuk": 25.4,
+    "ikon": "ciz",
+    "yonerge": "Okulda en sevdiğin yeri çiz. Neden orayı seçtin, arkadaşına söyle.",
+    "cevap": "Öğrenciye özgü çizim; nedeni o yerde yapılan bir işle açıklar.",
+    "yuk": 78,
     "etiket": "Okulda en sevdiğim yer"
    }
   ]
  ],
  "oz_degerlendirme": [
   "Okulumun bölümlerini tanıyorum.",
-  "Okulda kimin ne iş yaptığını biliyorum.",
-  "Sınıfımdaki eşyaları tanıyorum."
+  "Kimin ne iş yaptığını soruyorum.",
+  "Gezerken güvenlik kurallarına uyuyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci sınıfını ve okulunun bölümlerini tanır; bölümlerde ne yapıldığını ve okul çalışanlarının görevlerini söyler.",
+  "amac": "Öğrenci okulun bölümlerini tahmin eder, gezip gözler, gördüğünü kaydeder; bölümlerde yapılan işleri ve çalışanları tanır.",
   "materyal": [
-   "Boya kalemleri",
-   "Okul gezisi için öğretmen eşliği"
+   "Boya kalemleri, altlık",
+   "Gezi için önceden haber verilmiş görevliler"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun. 1. görevde planı tahtaya yansıtın ve simgelerle odaları birlikte adlandırın.",
-   "2. görevde cümleleri okuyun; öğrenci resimdeki bölümü bulup numarasını yazsın.",
-   "3. görevde her resmi adlandırın: “Bunu sınıfta kullanır mıyız?”",
-   "4. görevde her kişiyi kıyafetinden tanımaya çalışın; okulunuzdaki gerçek çalışanların adlarını da söyleyin.",
-   "5. görevden sonra sınıfı birlikte toplayın.",
-   "7. görevde simgeleri sayın; en uzun ve en kısa satırı karşılaştırın.",
-   "8. görev için okulu gezin: kütüphane, kantin, spor salonu, öğretmenler odası, revir. Dönünce çizim yapılsın."
+   "1. sınıf öğrencisi henüz okuyamaz; bütün yönergeleri siz okuyun, resimdeki yeri parmakla gösterin.",
+   "1. görevde plandaki simgeleri birlikte adlandırın: kitaplık, kantin, top, sahne.",
+   "2. görevin tahmin satırı geziden önce, “Gördüm” satırı gezi sırasında doldurulur. Okulunuzda olmayan yere ✗ konur.",
+   "3. görevde soruyu çocuklar sorsun. Resimdeki kişiyi bulamazsanız okulunuzdaki başka görevliyle konuşun.",
+   "Dönünce tahmin ile görüleni karşılaştırın, sonra 4. görevi yaptırın."
   ],
   "farklilastirma": {
-   "destek": "3. görevde resim sayısını 3’e indirin. 4. görevde kişiyi göstermesi yeterli.",
-   "zengin": "Öğrenci okul girişinden sınıfına giden yolu sözlü anlatsın (sağa, sola, düz)."
+   "destek": "Tahmin için yalnız iki yer seçin; öğrenci resmi göstererek yanıtlasın.",
+   "zengin": "Okul kapısından sınıfa giden yolu sırayla anlatsın: önce, sonra, en son."
   },
-  "olcme": "Öğrenci okul bölümlerini ve orada yapılanları eşleştirebiliyor mu? Okul çalışanlarının görevlerini söyleyebiliyor mu? Okul içinde yolunu bulabiliyor mu?"
- }
+  "olcme": "**Yeterli:** Bölümü ve orada yapılanı söyler, gördüğünü kaydeder. **Gelişiyor:** Bölümü tanır, yapılan işi yardımla söyler. **Desteklenmeli:** Bölümü yalnız resimden gösterir.",
+  "yanilgilar": [
+   {
+    "yanilgi": "Her okulda aynı bölümlerin olduğunu sanır.",
+    "soru": "Gezerken bunu gördün mü? Bizim okulda onun yerine ne var?"
+   },
+   {
+    "yanilgi": "Okulda yalnız öğretmenlerin çalıştığını sanır.",
+    "soru": "Okulu kim temizliyor, hastalanınca kim bakıyor?"
+   }
+  ],
+  "kabul": [
+   "Okulunuzda sağlık görevlisi yoksa öğrenci hizmetli ya da güvenlik görevlisini anlatabilir."
+  ]
+ },
+ "etk_sinifi": "E4"
 }

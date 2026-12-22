@@ -29,7 +29,7 @@ const kro=(n,sag,x0,y0)=>{const X2=sag?95:325,d=sag?1:-1,yy=130;const p=v=>X2+d*
  s+=R(p(kop)-34,yy-30,68,60,'#C08A4E',3,3)+[-20,-7,7,20].map(a=>ln(`M${p(kop)+a},${yy-28}V${yy+28}`,2.5,'#7A4B2A')).join('')+ln(`M${p(kop)-36},${yy-31}h72M${p(kop)-36},${yy+31}h72`,6,'#7A4B2A');
  s+=ln(`M${X2},306V${yy}H${p(24)}`,0);s+=ln(`M${X2},290V${yy+6}Q${X2},${yy} ${p(6)},${yy}H${p(40)}`,6,C.kir)+ok(p(36),yy,p(60),yy,C.kir,6,20);
  s+=G(X2,yy-28,.82,B.cesme);
- evl.forEach((v,i)=>{if(!v)return;const x=p(v),y=yy+128;s+=G(x,y-22,.62*1.15,oN.ev);if(i==m)s+=ln(`M${x-22},${y-44}l44,44m0,-44l-44,44`,10,'#fff')+ln(`M${x-22},${y-44}l44,44m0,-44l-44,44`,7,C.kir)});
+ evl.forEach((v,i)=>{if(!v)return;const x=p(v),y=yy+128;s+=G(x,y-22,.62*1.15,oN.ev);if(i==m)s+=ln(`M${x},${y-46}V${y-96}`,5)+D(`M${x},${y-97}L${x+36},${y-83}L${x},${y-69}Z`,C.kir,3)});
  return G(x0,y0,1,s+no(sag?384:36,36,n,'#fff'))};
 const nk4=(x,y,n,f,ic)=>notk(x,y,420,230,f)+bant(x+210,y+2,90,-3)+no(x+38,y+40,n,'#fff')+ic;
 const kh=(o)=>{};

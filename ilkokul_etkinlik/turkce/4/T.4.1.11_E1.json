@@ -11,125 +11,129 @@
   [
    {
     "tip": "gorsel",
-    "yonerge": "Öğretmenin bir reklam metni okuyacak. Dinle ve değerlendir.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V04.png",
-    "gyuk": 28,
-    "cevap": "Reklam şekerli içeceği öneriyor; abartılı ve sağlığa uygun değil.",
+    "yonerge": "Radyodaki gazoz reklamını dinle. Reklam dedektifi ol, her söz için kararını ve nedenini yaz.",
+    "ikon": "dinle",
+    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.22/T.4.3.22_V15.png",
+    "kirp": [
+     0.69,
+     0.12,
+     0.97,
+     0.62
+    ],
+    "gyuk": 30,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "Reklam ne öneriyor?",
-       "Doğru bir bilgi mi?",
-       "Neden?"
+       "Reklamda duyduğum söz",
+       "İnanır mısın?",
+       "                                      Neden?                                      "
       ],
       "satirlar": [
        [
-        {
-         "cevap": "Her gün şekerli içecek içmek"
-        },
+        "“Bir günde şampiyon ol!”",
         {
          "cevap": "Hayır"
         },
         {
-         "cevap": "Fazla şeker sağlığa zararlıdır."
+         "cevap": "Abartı; şampiyonluk uzun çalışmayla olur."
+        }
+       ],
+       [
+        "“İçinde bol şeker var.”",
+        {
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Gazozda şeker bulunur; etiketinden bakılır."
+        }
+       ],
+       [
+        "“Artık su içmene gerek yok.”",
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Vücudumuzun suya ihtiyacı var."
         }
        ]
       ],
-      "satir_yuk": 14
+      "satir_yuk": 23.0
      }
-    ],
-    "ikon": "dinle"
+    ]
    },
    {
-    "tip": "dy",
-    "yonerge": "Reklamdaki ifadeler doğru mu? İşaretle.",
-    "ifadeler": [
-     {
-      "ifade": "“Bu içecek seni bir günde şampiyon yapar.”",
-      "cevap": "Y"
-     },
-     {
-      "ifade": "“İçinde şeker vardır.”",
-      "cevap": "D"
-     },
-     {
-      "ifade": "“Su yerine bunu için.”",
-      "cevap": "Y"
-     }
+    "tip": "tablo",
+    "yonerge": "Şimdi diş hekiminin sözlerini dinle. İki konuşmayı karşılaştır.",
+    "ikon": "dusun",
+    "baslik": [
+     "",
+     "           Reklam           ",
+     "                             Diş hekimi                             "
     ],
-    "duzeltme": "Abartılı ve sağlığa uygun olmayan ifadeler yanlıştır.",
-    "ikon": "isaretle"
-   },
-   {
-    "tip": "gorsel",
-    "yonerge": "Dede ve Kerem belgesel izliyor. Belgeselin doğru bilgi verdiğinden nasıl emin olabilirler?",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.D.2.1/T.D.2.1_V14.png",
-    "gyuk": 22,
-    "satir": 1,
-    "cevap": "Bilgiyi başka güvenilir kaynaklarla (kitap, ansiklopedi, uzman) karşılaştırarak.",
-    "ikon": "dusun"
+    "satirlar": [
+     [
+      "Ne istiyor?",
+      {
+       "cevap": "Gazoz satmak"
+      },
+      {
+       "cevap": "Sağlığımızı korumak"
+      }
+     ],
+     [
+      "Sözünü neye dayandırıyor?",
+      {
+       "cevap": "Dayanak söylemiyor."
+      },
+      {
+       "cevap": "Muayene ettiği hastalara, bilgiye"
+      }
+     ],
+     [
+      "Hangisine güvenirim? Neden?",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": "Hekime; konunun uzmanı ve bir şey satmıyor."
+      }
+     ]
+    ],
+    "satir_yuk": 23.0
    }
   ],
   [
    {
-    "tip": "isaretle",
-    "yonerge": "Dinlediğim/izlediğim bir içeriği değerlendirirken kendime sorarım:",
-    "secenekler": [
-     {
-      "metin": "Bu bilgi doğru mu?",
-      "dogru": true
-     },
-     {
-      "metin": "Abartı var mı?",
-      "dogru": true
-     },
-     {
-      "metin": "Kim, ne amaçla söylüyor?",
-      "dogru": true
-     },
-     {
-      "metin": "Sesi güzel mi?",
-      "dogru": false
-     }
-    ],
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.22/T.4.3.22_V14.png",
-    "gyuk": 18,
-    "ikon": "dusun"
+    "tip": "gorsel",
+    "yonerge": "Kerem'in masasındaki bir yiyecek için dürüst bir reklam yaz. Abartma, yanlış bilgi verme.",
+    "ikon": "konus",
+    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V04.png",
+    "gyuk": 50,
+    "satir": 5,
+    "cevap": "Örnek: Portakal! Sulu ve lezzetli. İçinde C vitamini var. Kahvaltıda bir tane ye, güne renk kat."
    },
    {
-    "tip": "eslestir",
-    "yonerge": "İçerikleri amaçlarıyla eşleştir.",
-    "sol": [
-     "Reklam",
-     "Haber",
-     "Belgesel"
-    ],
-    "sag": [
-     "Bir olayı duyurmak",
-     "Ürün satmak",
-     "Bilgi vermek"
-    ],
-    "cevap": "Reklam → satmak · Haber → duyurmak · Belgesel → bilgi vermek",
-    "ikon": "eslestir"
-   },
-   {
-    "tip": "adimlar",
-    "yonerge": "Grubunuzla sağlıklı bir yiyecek için doğru bilgiler içeren kısa bir reklam hazırlayıp sunun.",
-    "adimlar": [
-     "Ürünü seçin.",
-     "Doğru bilgileri yazın.",
-     "Sınıfa sunun."
-    ],
-    "alt": [
+    "tip": "siniflandir",
+    "yonerge": "Evden boş ve temiz bir ambalaj getir. Ön yüzündeki sözü arka yüzündeki bilgiyle karşılaştır.",
+    "ikon": "gozle",
+    "cevap": "Ambalaja göre değişir; karar iki yüzdeki bilgiye dayanmalı.",
+    "rozet": "Gerçek nesne",
+    "gruplar": [
      {
-      "tip": "yazi",
-      "satir": 1
+      "ad": "Ön yüzde ne yazıyor?",
+      "cevap": "Örnek: “Gerçek çilekli!”"
+     },
+     {
+      "ad": "İçindekiler bölümünde ne yazıyor?",
+      "cevap": "Örnek: % 2 çilek, şeker, su"
+     },
+     {
+      "ad": "Birbirini tutuyor mu? Neden?",
+      "cevap": "Örnek: Çilek var ama çok az."
      }
     ],
-    "cevap": "Öğrenciye özgü; abartısız, doğru bilgi.",
-    "ikon": "grup",
-    "rozet": "Grup"
+    "yuk": 36.0
    }
   ]
  ],
@@ -139,20 +143,36 @@
   "İçeriğin amacını belirleyebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci dinlediği/izlediği içeriği doğruluk, abartı ve amaç bakımından değerlendirir.",
+  "amac": "Öğrenci dinlediği içeriği doğruluk, abartı, amaç ve dayanak bakımından değerlendirir.",
   "materyal": [
    "Etkinlik sayfası",
-   "Dinleme metni (reklam)"
+   "Dinleme metinleri",
+   "Boş, temiz yiyecek ambalajları"
   ],
   "uygulama": [
-   "**Dinleme metni** (iki kez, anlamlı vurgu ve tonlamayla okuyun): (Reklam okuyunuz, abartılı tonla) “Şimşek Gazoz! Her gün üç şişe iç, bir günde şampiyon ol! İçinde bol şeker var, sana enerji verir. Artık su içmene gerek yok, Şimşek Gazoz yeter! Hemen al, hemen iç!”",
-   "Reklamı abartılı bir tonla okuyun.",
-   "Sağlıklı beslenme bilgisiyle ilişkilendirin."
+   "**1. dinleme metni** (abartılı reklam tonuyla okuyun): “Şimşek Gazoz! Her gün üç şişe iç, bir günde şampiyon ol! İçinde bol şeker var, sana enerji verir. Artık su içmene gerek yok, Şimşek Gazoz yeter! Hemen al, hemen iç!”",
+   "**2. dinleme metni** (sakin okuyun): “Ben diş hekimiyim. Çok gazoz içen hastalarımın dişlerinde daha sık çürük görüyorum. Susadığınızda önce su için. Şekerli bir şey yediyseniz dişlerinizi fırçalamayı unutmayın.”",
+   "1. görevden önce 1. metni, 2. görevden önce 2. metni okuyun.",
+   "4. görev için bir gün önceden ambalaj isteyin. Gerçek marka adlarını tahtaya yazmayın; amaç ürün yermek değil, bilgiyi sınamaktır."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Reklamdaki her sözü yanlış sayar.",
+    "soru": "“İçinde bol şeker var.” sözü doğru olabilir mi, nereden anlarız?"
+   },
+   {
+    "yanilgi": "Sesi etkileyici olana inanır.",
+    "soru": "Konuşan kişi sen inanınca ne kazanıyor?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Doğru ve yanlış ifadeleri renkli kartla ayırsın.",
-   "zengin": "Evde izlediği bir reklamı değerlendirsin."
+   "destek": "Reklam sözlerini inanırım, inanmam diye iki yana dizsin, birinin nedenini söylesin.",
+   "zengin": "Aynı ürün için bir abartılı, bir dürüst reklam yazıp farklarını anlatsın."
   },
-  "olcme": "Abartıyı ve amacı fark ediyor mu?"
- }
+  "olcme": "Kararını sözün amacına ve dayanağına bakarak açıklıyor mu?",
+  "kabul": [
+   "1. görevde “emin değilim, etiketine bakarım” yanıtı, nedeni yazılmışsa"
+  ]
+ },
+ "etk_sinifi": "E3"
 }

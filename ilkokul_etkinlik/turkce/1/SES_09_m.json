@@ -9,58 +9,124 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Adı **m** sesiyle başlayanı boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/m/SES_m_B1.png",
-    "gyuk": 30,
-    "genislik": "yarim",
-    "cevap": "muz"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Adı **m** sesiyle başlayanı boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/m/SES_m_B2.png",
-    "gyuk": 30,
-    "genislik": "yarim",
-    "cevap": "mektup"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Hangisinin adı **m** sesiyle başlamıyor? Daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/m/SES_m_C.png",
-    "gyuk": 26,
-    "genislik": "tam",
-    "cevap": "ev"
+    "ikon": "dinle",
+    "yonerge": "Resimlerin adını söyle. Adında **m** sesini duyduğun resmin kutusuna **m** yaz.",
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/m/SES_m_B1.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "m"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_C.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/l/SES_l_C.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "m"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "m"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/k/SES_k_A.png",
+      "kirp": [
+       0.6667,
+       0.5,
+       1.0,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/d/SES_d_B2.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "m"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/i/SES_i_B1.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_ü_D.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "m"
+     }
+    ],
+    "gyuk": 27,
+    "gsutun": 25,
+    "bos_en": 16,
+    "cevap": "muz, mektup, elma, kamyon, kalem"
    },
    {
     "tip": "ogeler",
-    "ikon": "gozle",
-    "yonerge": "**m** harflerini bul, daire içine al.",
+    "ikon": "yaz",
+    "yonerge": "**m** harflerini bul, daire içine al. Sonra satıra yaz.",
     "ogeler": [
      "m",
      "n",
-     "m",
+     "M",
      "u",
      "m",
      "a",
-     "m",
+     "M",
      "r",
      "m"
     ],
-    "cevap": "m: 5 tane"
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "balon": "m M"
+     }
+    ],
+    "cevap": "m: 3 tane. Yazıda harfin yönüne ve satıra oturmasına bakın."
    },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Harfleri örnekteki gibi satıra yaz. Yeşil noktadan başla, satırın içinde kal.",
-    "satir": 2,
-    "balon": "m M",
-    "cevap": "Gözlem: harfin yazılış yönü ve satıra oturması."
-   }
-  ],
-  [
    {
     "tip": "tablo",
     "ikon": "oku",
@@ -77,160 +143,161 @@
       }
      ],
      [
-      "e + l + m + a",
+      "m + a + m + a",
       {
-       "cevap": "elma"
+       "cevap": "mama"
       }
      ],
      [
-      "k + a + l + e + m",
+      "l + i + m + a + n",
       {
-       "cevap": "kalem"
+       "cevap": "liman"
       }
      ]
     ],
-    "satir_yuk": 10
-   },
-   {
-    "tip": "tablo",
-    "ikon": "dinle",
-    "yonerge": "Öğretmenin söylediği sözcüklerde **m** sesini nerede duydun? ✓ koy.",
-    "baslik": [
-     "Sözcük",
-     "Başta",
-     "Ortada",
-     "Sonda"
-    ],
-    "satirlar": [
-     [
-      "1",
-      {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "2",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": "✓"
-      }
-     ]
-    ],
-    "satir_yuk": 8
-   },
+    "satir_yuk": 11
+   }
+  ],
+  [
    {
     "tip": "gorsel",
     "ikon": "yaz",
     "yonerge": "Resimlerin adını altlarına yaz.",
     "gorseller": [
      {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_A.png",
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/a/SES_a_A.png",
       "kirp": [
-       0.6666666666666666,
-       0.0,
-       1.0,
-       0.5
+       0.3333,
+       0.5,
+       0.6667,
+       1.0
       ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_ü_D.png",
-      "kirp": [
-       0.3333333333333333,
-       0.0,
-       0.6666666666666666,
-       0.5
-      ],
-      "bos": true
+      "bos": true,
+      "cevap": "ekmek"
      },
      {
       "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/i/SES_i_A.png",
       "kirp": [
-       0.6666666666666666,
+       0.6667,
        0.0,
        1.0,
        0.5
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "inek"
      },
      {
       "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/r/SES_r_B2.png",
       "kirp": [
-       0.6666666666666666,
-       0,
+       0.6667,
+       0.0,
        1.0,
-       1
+       1.0
       ],
-      "bos": true
-     }
-    ],
-    "gyuk": 17,
-    "gsutun": 24,
-    "bos_en": 24,
-    "cevap": "elma, kalem, inek, kek"
-   },
-   {
-    "tip": "metin",
-    "ikon": "oku",
-    "yonerge": "Cümleleri oku. Birini aşağıya yaz; büyük harfle başla, nokta koy.",
-    "metin": "Emel elma al. Murat kalem tut. Mert mum tut.",
-    "alt": [
+      "bos": true,
+      "cevap": "kek"
+     },
      {
-      "tip": "yazi",
-      "satir": 1
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/t/SES_t_A.png",
+      "kirp": [
+       0.0,
+       0.5,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "tren"
      }
     ],
-    "cevap": "Emel elma al."
+    "gyuk": 22,
+    "gsutun": 25,
+    "bos_en": 30,
+    "cevap": "ekmek, inek, kek, tren"
    },
    {
     "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Ses oyunu",
+    "ikon": "yaz",
+    "yonerge": "Minik sözlük yapıyorum",
     "adimlar": [
-     "Öğretmenin sözcükler söyler. Sözcükte **m** sesini duyarsan ayağa kalk, duymazsan otur."
+     "Kâğıdı ortadan iki kez katla. Küçük bir kitap oldu.",
+     "Kapağına adını yaz.",
+     "İçine okuyabildiğin üç şeyin resmini çiz. Altlarına adlarını yaz."
     ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: sesi sözcük içinde ayırt eder."
+    "cevap": "Ürün: kapaklı, üç resimli, üç sözcüklü minik kitap.",
+    "rozet": "Ürün"
+   },
+   {
+    "tip": "cizim",
+    "ikon": "ciz",
+    "yonerge": "Sözlüğünün kapağını önce burada dene. Hangi üç sözcüğü seçtin? Nedenini söyle.",
+    "yuk": 34,
+    "cevap": "Öğrenciye özgü; en az bir sözcüğünde m sesi olması istenir.",
+    "etiket": "Kapağım"
+   },
+   {
+    "tip": "isaretle",
+    "ikon": "isaretle",
+    "yonerge": "Sözlüğünü arkadaşına ver, okusun. Tamam olanlara ✓ koyun.",
+    "secenekler": [
+     {
+      "metin": "Kapakta adım var."
+     },
+     {
+      "metin": "Üç resim, üç sözcük var."
+     },
+     {
+      "metin": "Bir sözcüğümde **m** harfi var."
+     },
+     {
+      "metin": "Arkadaşım sözcükleri okuyabildi."
+     }
+    ],
+    "rozet": "İkili",
+    "cevap": "Öğrenciye özgü kontrol listesi. Eksik madde varsa sözlük düzeltilir."
    }
   ]
  ],
  "oz_degerlendirme": [
   "m sesini sözcüklerde duyabiliyorum.",
   "m harfini doğru yazabiliyorum.",
-  "Öğrendiğim seslerle hece ve sözcük okuyabiliyorum."
+  "Okunabilen bir sözlük hazırladım."
  ],
  "ogretmen": {
-  "amac": "Öğrenci m sesini sözcüklerde ayırt eder, harfini doğru yönde ve satır içinde yazar; öğrendiği seslerle hece, sözcük ve cümle okur.",
+  "amac": "Öğrenci m sesini ayırt eder ve yazar; okuyabildiği sözcüklerle resimli minik bir sözlük hazırlar, arkadaşının okumasıyla sınar.",
   "materyal": [
-   "Boya kalemleri",
-   "Ses/harf kartları"
+   "Her öğrenciye bir A4 kâğıt",
+   "Boya kalemleri"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun.",
    "Bu sayfa yıllık plandaki 11. hafta (m sesi) içindir.",
-   "Resim görevlerinde önce resimlerin adını sınıfça söyleyin; sesi uzatarak vurgulayın.",
-   "Resim adı yazma: elma, kalem, inek, kek.",
-   "Ses yeri tablosu için sözcükleri sırayla, sesi uzatarak söyleyin: muz, kalem.",
-   "Harf yazımını önce havada, sonra tahtada, en son defterde çalıştırın."
+   "Yönergeleri siz okuyun; resimlerin adını önce sınıfça söyleyin.",
+   "1. görev resimleri: muz, ev, mektup, elma, kedi, kamyon, saat, kalem.",
+   "Harfi önce havada, sonra tahtada gösterin; yazım yönünü siz modelleyin.",
+   "4. görev resimleri: ekmek, inek, kek, tren.",
+   "5. görevde katlamayı adım adım gösterin. Sözcüklerin yalnız öğrenilen harflerle (a, n, e, t, i, l, k, u, r, ı, m) yazılmasına dikkat edin: elma, mum, kalem, kar, arı, nar.",
+   "7. görevi ikili yaptırın; ölçütleri siz okuyun. Bitince sözlükleri sınıf kitaplığına koyun."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "m ile n harfini karıştırır.",
+    "soru": "“m” derken dudakların ne yapıyor? Harfin kaç bacağı var?"
+   },
+   {
+    "yanilgi": "Resmini çizdiği şeyin adını öğrenmediği harfle yazmaya çalışır.",
+    "soru": "Bu sözcüğün bütün harflerini biliyor musun? Bildiklerinle hangi şeyi yazabilirsin?"
+   }
+  ],
+  "kabul": [
+   "4. görevde pastaya “kek” ya da “pasta” denebilir; p henüz öğrenilmediği için “kek” yazılır."
   ],
   "farklilastirma": {
-   "destek": "Harf kartını sırasına koyun; resimli görevlerde sözcüğü siz söyleyin, o sesi duyunca el kaldırsın.",
-   "zengin": "Adında m sesi olan yeni sözcükler bulup listesini yapsın."
+   "destek": "Sözlüğünde bir sözcük yeterli; harf kartlarıyla dizip bakarak yazsın.",
+   "zengin": "Sözlüğüne “Emel, elma al.” gibi bir cümle sayfası eklesin."
   },
-  "olcme": "Sesi başta, ortada ve sonda ayırt edebiliyor mu? Harfi doğru yönde yazıyor mu? Hece birleştirmede takıldığı ses var mı?"
+  "olcme": "**3 · Yeterli:** üç sözcük resmiyle uyumlu ve okunaklı. **2 · Gelişiyor:** üç sözcükten birinde harf eksik. **1 · Desteklenmeli:** sözcüğü bakarak yazar."
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E5"
 }

@@ -6,15 +6,16 @@
  "bicim": "bireysel",
  "sure": "2 ders saati",
  "kazanim": "Rakamları ve 20’ye kadar olan sayıları (20 dâhil), niceliklerin büyüklüklerini temsil etmek için kullanabilme",
- "baslik": "Sayılarla Tanışıyorum",
+ "baslik": "Çiftlikte Sayım Günü",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "yaz",
-    "yonerge": "Çiftlikteki hayvanları say. Sayılarını kutulara yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V01.png",
-    "gyuk": 52,
+    "yonerge": "Çiftçi hayvanlarını sayıyor. Sen de say, sayıları yaz.",
+    "gorsel": "gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V01.png",
+    "gyuk": 85,
+    "cevap": "İnek 3, tavuk 5, koyun 2, civciv 7",
     "alt": [
      {
       "tip": "tablo",
@@ -24,7 +25,6 @@
        "Koyun",
        "Civciv"
       ],
-      "satir_yuk": 12,
       "satirlar": [
        [
         {
@@ -40,112 +40,18 @@
          "cevap": "7"
         }
        ]
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Her satırdaki nesneleri say. Sayıyı satırın sonundaki karta yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V02.png",
-    "genislik": "yarim",
-    "gyuk": 58,
-    "cevap": "6 elma, 9 yıldız, 3 balon, 8 kalem"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Onluk çerçevelerdeki pulları say. Hepsi kaç tane?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V03.png",
-    "genislik": "yarim",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "17"
-         }
-        ],
-        "ok": false,
-        "on": "Hepsi:"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "kutular",
-    "ikon": "yaz",
-    "yonerge": "Rakamları sırayla yaz.",
-    "satirlar": [
-     {
-      "degerler": [
-       "0",
-       "1",
-       {
-        "cevap": "2"
-       },
-       "3",
-       {
-        "cevap": "4"
-       },
-       "5",
-       {
-        "cevap": "6"
-       },
-       "7",
-       {
-        "cevap": "8"
-       },
-       "9"
       ],
-      "ok": true
-     }
-    ]
-   }
-  ],
-  [
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Her kuledeki küpleri say. Sayıyı altındaki kutuya yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V07.png",
-    "gyuk": 46,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "5"
-         },
-         {
-          "cevap": "8"
-         },
-         {
-          "cevap": "12"
-         },
-         {
-          "cevap": "15"
-         }
-        ],
-        "ok": false
-       }
-      ]
+      "satir_yuk": 13
      }
     ]
    },
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Kerem bir kartı yanlış yazmış. O kartı daire içine al. Doğrusunu kutuya yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V09.png",
-    "gyuk": 40,
+    "ikon": "dusun",
+    "yonerge": "Kerem çiftlikteki kartları saydı. Bir karta yanlış sayı yazdı. Yanlışı bul, doğrusunu yaz.",
+    "gorsel": "gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V09.png",
+    "gyuk": 50,
+    "cevap": "Balonlu kart yanlış: 7 balon var, 6 yazılmış. Doğrusu 7.",
     "alt": [
      {
       "tip": "kutular",
@@ -159,50 +65,82 @@
         "ok": false,
         "on": "Doğrusu:"
        }
-      ]
+      ],
+      "yan": true
      }
-    ],
-    "cevap": "7 balonun altındaki 6 yanlış; doğrusu 7."
-   },
+    ]
+   }
+  ],
+  [
    {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Sayı doğrusundaki boş kutulara yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/1/MAT.1.1.1/MAT.1.1.1_V05.png",
-    "gyuk": 28,
-    "cevap": "13 ve 17"
+    "tip": "cizim",
+    "ikon": "grup",
+    "yonerge": "Bir avuç fasulye al. Onarlı ayırıp say. Gördüğünü çiz.",
+    "cevap": "Örnek: 13 fasulye için bir onluk küme ve yanında 3 fasulye çizilir. Sayı, avuçtaki fasulyeye göre değişir.",
+    "yuk": 56,
+    "etiket": "Fasulyelerim",
+    "alt": [
+     {
+      "tip": "kutular",
+      "satirlar": [
+       {
+        "degerler": [
+         {
+          "cevap": "Sayılan"
+         }
+        ],
+        "ok": false,
+        "on": "Hepsi:"
+       }
+      ],
+      "yan": true
+     }
+    ]
    },
    {
     "tip": "cizim",
     "ikon": "ciz",
-    "yonerge": "Bir pasta çiz. Pastana yaşın kadar mum koy. Yaşını köşeye yaz.",
-    "yuk": 44,
+    "yonerge": "Bir pasta çiz. Üstüne yaşın kadar mum koy.",
+    "cevap": "Mum sayısı öğrencinin yaşı kadar olur.",
+    "yuk": 52,
     "etiket": "Yaşım: ......"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Rakamları doğru yazarım.",
-  "20’ye kadar nesneleri sayarım.",
-  "Saydığım nesnelerin sayısını yazarım."
+  "Nesneleri birer birer sayarım.",
+  "Saydığım sayıyı yazarım.",
+  "Yanlış sayılanı düzeltirim."
  ],
  "ogretmen": {
-  "amac": "Öğrenci 20’ye kadar nesneleri sayar, çokluğu rakam ve sayıyla gösterir; onluk çerçeve, küp kulesi ve sayı doğrusu gibi temsilleri kullanır.",
+  "amac": "Öğrenci 20’ye kadar nesneyi sayar, çokluğu sayıyla gösterir; onluk ve birlik kümeyi kendi eliyle oluşturur.",
   "materyal": [
-   "Kalem",
-   "Saymak için pul, fasulye ya da küp"
+   "Kalem, boya kalemleri",
+   "Her öğrenciye 10-20 arası fasulye ya da düğme",
+   "Güvenlik: Fasulyeler ağza, buruna, kulağa sokulmaz; ders sonunda sayarak toplayın."
   ],
   "uygulama": [
-   "1. sınıf öğrencisi henüz okuyamaz; bütün yönergeleri siz yüksek sesle okuyun ve resimdeki yeri parmakla gösterin.",
-   "Sayma sırasında her nesneye dokunarak saymayı (birebir eşleme) gösterin.",
-   "3. görevde dolu çerçevenin 10 olduğunu fark ettirin; 10’dan sonra saymaya devam etsinler.",
-   "5. görevde kulelerdeki renk değişiminin beşerli gruplar olduğunu söyleyin.",
-   "Rakam yazımında yazım yönünü tahtada gösterin."
+   "1. sınıf öğrencisi henüz okuyamaz; bütün yönergeleri siz okuyun, resimdeki yeri parmakla gösterin.",
+   "1. görevde sayılan hayvanın üstüne küçük bir çizgi koydurun; aynı hayvan iki kez sayılmasın.",
+   "2. görevde kartları sırayla birlikte sayın. Yanlış kartı söylemeyin, öğrenci bulsun.",
+   "3. görevde önce “Kaç tane vardır?” diye sorun, sonra onluk küme yaptırın. Avuçta 20’den çok fasulye varsa fazlasını geri koydurun.",
+   "4. görevde birkaç öğrenciye mumlarını saydırın."
   ],
   "farklilastirma": {
-   "destek": "10’a kadar sayılarla başlayın, somut nesneyle sayıp sonra resme geçin.",
-   "zengin": "Öğrenci evde 20’ye kadar olan bir nesne grubunu sayıp resmini çizsin."
+   "destek": "10’a kadar fasulyeyle çalışsın; her fasulyeye dokunup sayıyı sesli söylesin.",
+   "zengin": "Öğrenci avucundaki fasulyeyi iki farklı biçimde dizip ikisinde de sayının aynı kaldığını göstersin."
   },
-  "olcme": "Öğrenci aynı nesneyi iki kez sayıyor mu? 6-9 ve 2-5 rakamlarını ters yazıyor mu? 10’dan sonraki sayıları sırayla söyleyebiliyor mu?"
- }
+  "olcme": "Sayarken her nesneye bir sayı söylüyor mu? Son söylediği sayının “hepsi” olduğunu biliyor mu? Onluğu bozmadan üstüne sayabiliyor mu?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Dağınık nesneleri iki kez sayar ya da atlar.",
+    "soru": "Hangilerini saydığını nasıl anlayacaksın?"
+   },
+   {
+    "yanilgi": "Yalnız sayıları sıralar, son sayının hepsini anlattığını bilmez.",
+    "soru": "Peki hepsi kaç tane? Tekrar saymadan söyleyebilir misin?"
+   }
+  ]
+ },
+ "etk_sinifi": "E3"
 }

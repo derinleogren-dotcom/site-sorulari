@@ -3,135 +3,169 @@
  "kod": "T.O.2.1",
  "no": "11",
  "kazanim": "Okuma sürecini yönetebilme",
- "baslik": "Okuma Yolculuğum",
+ "baslik": "Kitap Danışmanı",
  "sayfalar": [
   [
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Ayşe kitabı nasıl tutmalı? Doğru resmin altına ✓, yanlışın altına ✗ koy.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V01.png",
-    "gyuk": 36,
-    "genislik": "yarim",
-    "cevap": "1. resim ✓ (uygun uzaklık) · 2. resim ✗ (çok yakın)"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Ece nerede okumalı? Doğru resmin altına ✓ koy. Nedenini yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V02.png",
-    "gyuk": 36,
-    "genislik": "yarim",
-    "satir": 1,
-    "cevap": "Aydınlık oda; karanlıkta gözler yorulur."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Yusuf okumadan önce, okurken ve okuduktan sonra ne yaptı? Resimlerin altına yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V08.png",
-    "gyuk": 38,
-    "cevap": "Önce: kapağa baktı · Okurken: kitabı okudu · Sonra: okuduğunun resmini çizdi"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Yazı araçları eskiden yeniye nasıl değişti? Resimleri sırala. Altlarına 1, 2, 3, 4 yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V05.png",
-    "gyuk": 36,
-    "cevap": "E-kitap 4 · Kil tablet 1 · Eski kitap 3 · Papirüs 2"
-   }
-  ],
-  [
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Çocukların bu ay okuduğu kitaplar grafikte. Pembe Ece, mavi Kerem, yeşil Ayşe, kırmızı Yusuf. Tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V12.png",
-    "gyuk": 42,
+    "tip": "metin",
+    "ikon": "oku",
+    "yonerge": "Bugün kitapçıda çalışıyorsun. Kapaklar, soldan sağa bu kitapların. Her müşteriye bir kitap öner.",
+    "gorsel": "gorseller/turkce/2/T.D.2.1/T.D.2.1_V02.png",
+    "gyuk": 52,
+    "metin": "<b>1.</b> Pati’nin Bir Günü · hikâye · 8 sayfa<br><b>2.</b> Ağaçlar Nasıl Büyür? · bilgi kitabı · 20 sayfa<br><b>3.</b> Ay’a Yolculuk · hikâye · 24 sayfa<br><b>4.</b> Leylekler Nereye Gider? · bilgi kitabı · 40 sayfa",
     "alt": [
      {
       "tip": "tablo",
-      "ikon": "yaz",
-      "yonerge": "",
       "baslik": [
-       "Ece",
-       "Kerem",
-       "Ayşe",
-       "Yusuf"
+       "Müşteri ne istiyor?",
+       "Kaçıncı?",
+       "                Neden?                "
       ],
       "satirlar": [
        [
+        "Can: Hayvanları severim. Ama yalnız beş dakikam var.",
+        {
+         "cevap": "1"
+        },
+        {
+         "cevap": "Hayvan hikâyesi, 8 sayfa; kısa"
+        }
+       ],
+       [
+        "Elif: Göç eden kuşlar için bilgi topluyorum.",
         {
          "cevap": "4"
         },
         {
+         "cevap": "Kuşlar hakkında bilgi kitabı"
+        }
+       ],
+       [
+        "Mert: Uyumadan önce bir macera okumak isterim.",
+        {
+         "cevap": "3"
+        },
+        {
+         "cevap": "Ay’a yolculuk hikâyesi"
+        }
+       ],
+       [
+        "Defne: Bahçeye fidan dikeceğim.",
+        {
          "cevap": "2"
         },
         {
-         "cevap": "5"
-        },
-        {
-         "cevap": "3"
+         "cevap": "Ağaçların büyümesini anlatır"
         }
        ]
       ],
-      "satir_yuk": 10
+      "satir_yuk": 21
      }
     ],
-    "cevap": "Ece 4 · Kerem 2 · Ayşe 5 · Yusuf 3"
+    "cevap": "Can 1 · Elif 4 · Mert 3 · Defne 2. Neden, hem isteğe hem kitap bilgisine dayanmalı."
+   }
+  ],
+  [
+   {
+    "tip": "adimlar",
+    "ikon": "oku",
+    "yonerge": "Şimdi kendi kitabını seç. Raftan iki kitap al, birinde karar kıl.",
+    "adimlar": [
+     "Kapağına bak, tahminini yaz.",
+     "İyi okuyabileceğin bir yer ve oturuş seç.",
+     "Ortasında dur, tahminini yeniden düşün. Sonra bitir."
+    ],
+    "rozet": "Gerçek kitapla",
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Okuma kartım",
+       "                                    Notum                                    "
+      ],
+      "satirlar": [
+       [
+        "Kitabımın adı",
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "Neden bunu seçtim?",
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "Okumadan önceki tahminim",
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "Nerede, nasıl oturarak okudum?",
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "Ortasında ne düşündüm?",
+        {
+         "cevap": ""
+        }
+       ]
+      ],
+      "satir_yuk": 20
+     }
+    ],
+    "cevap": "Öğrenciye özgü; tahmin ve gerekçe aranır."
    },
    {
     "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "En çok kim okudu? En az kim okudu? Yaz.",
-    "satir": 2,
-    "cevap": "En çok Ayşe (5), en az Kerem (2) okudu."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Hangi amaçla hangisini okursun? Altlarına yaz: **haber**, **masal**, **mektup**.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V03.png",
-    "gyuk": 40,
-    "cevap": "Gazete: haber · Kitap: masal · Mektup: mektup (e-kitap ve tablet: masal ya da bilgi)"
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Okuma köşemiz",
-    "adimlar": [
-     "Grupça sınıfta bir okuma köşesi tasarlayın.",
-     "Köşede neler olmalı? Işık, minder, kitaplık…",
-     "Köşenin kurallarını yazıp asın."
-    ],
-    "rozet": "Grup",
-    "cevap": "Gözlem: okumaya uygun ortamın özelliklerini sayar."
+    "ikon": "dusun",
+    "yonerge": "Kararın nedir? Bu kitabı kime önerirsin, kime önermezsin? Neden?",
+    "satir": 3,
+    "cevap": "Öğrenciye özgü; kitabın konusu, türü ya da uzunluğuyla gerekçelendirir."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Okumaya uygun yer ve duruşu seçiyorum.",
-  "Okumadan önce kapağa bakıp tahmin yapıyorum.",
-  "Amacıma uygun okuma materyalini seçiyorum."
+  "Amacıma uygun kitap seçebiliyorum.",
+  "Okumadan önce tahmin yapıyorum.",
+  "Okumak için uygun yer ve oturuş buluyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci okumaya uygun ortam ve duruşu seçer, okuma öncesi-sırası-sonrası stratejilerini kullanır, amacına uygun materyali belirler.",
+  "amac": "Öğrenci amacına uygun okuma materyalini kanıta dayanarak seçer; okuma öncesi, sırası ve sonrasında sürecini yönetir.",
   "materyal": [
-   "Sınıf kitaplığı, minder, masa lambası (varsa)"
+   "Sınıf ya da okul kitaplığından kısa kitaplar"
   ],
   "uygulama": [
-   "4. görevde kil tabletten e-kitaba yazının yolculuğunu kısaca anlatın; ezber istenmez.",
-   "5. görevde grafiği birlikte okuyun: her kitap simgesi bir kitaptır.",
-   "7. görevdeki altı materyal: e-kitap, gazete, kitap, mektup, eski kitap, tablet. Birden fazla doğru cevap olabilir; gerekçe isteyin."
+   "1. görevde önce kitap bilgilerini birlikte okuyun, sonra müşterilere geçin.",
+   "Can’ın isteğinde iki hayvan kitabı vardır (1 ve 4); süreyi düşünmesi beklenir.",
+   "2. görevde öğrencilere 10-15 dakika sessiz okuma verin. Ortada bir çan ya da işaretle durdurun.",
+   "Işık, uzaklık ve oturuş için “böyle yapın” demeyin; “Gözün, sırtın rahat mı?” diye sorun."
   ],
+  "kabul": [
+   "Mert için 1 (kısa hikâye) seçen öğrenci, uyku öncesini gerekçe gösterip macera isteğini de açıklarsa"
+  ],
+  "olcme": "**İyi:** Önerisini hem isteğe hem kitap bilgisine bağlar, kendi okumasını kartta izler. **Gelişiyor:** Doğru kitabı seçer, nedeni tek bilgiye dayanır. **Destek gerekir:** Yalnız kapağa göre seçer.",
   "farklilastirma": {
-   "destek": "Grafikte simgeleri parmakla saydırın. 4. görevde yalnız en eski ve en yeniyi buldurun.",
-   "zengin": "Kendi okuma grafiğini bir hafta boyunca tutsun."
+   "destek": "1. görevde iki müşteriyle çalışsın. Okuma kartını sözlü doldursun.",
+   "zengin": "Sınıftaki üç arkadaşına isteklerini sorup kitap önersin."
   },
-  "olcme": "Okuma ortamını gerekçesiyle seçiyor mu? Okuma öncesi-sonrası stratejilerini biliyor mu? Grafikten bilgi çıkarabiliyor mu?"
+  "yanilgilar": [
+   {
+    "yanilgi": "Kitabı yalnız kapağının güzelliğine göre seçer.",
+    "soru": "Kapağı güzel ama istediğin bilgi içinde yoksa ne yaparsın?"
+   },
+   {
+    "yanilgi": "Tahmini değişince yanıldığı için üzülür.",
+    "soru": "Ortasında tahminini değiştiren hangi olaydı?"
+   }
+  ]
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "ikili",
+ "etk_sinifi": "E5"
 }

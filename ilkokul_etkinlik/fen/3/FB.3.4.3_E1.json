@@ -4,23 +4,24 @@
  "kod": "FB.3.4.3",
  "no": "10",
  "kazanim": "Atıkların ayrıştırılmasına ilişkin problem çözebilme",
- "baslik": "Atığı Doğru Kutuya!",
+ "baslik": "Taşan Kutunun Çözümü",
  "sure": "2 ders saati",
  "bicim": "grup",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Atık kartlarını incele. Harflerini atılacakları kutuya yaz. (Mavi: kâğıt, Sarı: plastik, Yeşil: cam, Gri: metal, Kahverengi: organik, Kırmızı: atık pil)",
-    "gyuk": 20,
-    "gsutun": 11.1,
+    "ikon": "grup",
+    "yonerge": "Bu atıkları hangi kutuya atarsın? Harfleri kutulara yaz.",
+    "cevap": "Mavi: A gazete, G koli · Sarı: B plastik şişe · Yeşil: C cam şişe, I kavanoz · Gri: D teneke kutu · Kahverengi: E elma, H muz kabuğu · Kırmızı: F pil",
+    "gyuk": 26,
+    "gsutun": 20,
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V02.png",
       "kirp": [
-       0,
-       0,
+       0.0,
+       0.0,
        0.3333,
        0.3333
       ],
@@ -30,7 +31,7 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V02.png",
       "kirp": [
        0.3333,
-       0,
+       0.0,
        0.6667,
        0.3333
       ],
@@ -40,8 +41,8 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V02.png",
       "kirp": [
        0.6667,
-       0,
-       1,
+       0.0,
+       1.0,
        0.3333
       ],
       "etiket": "C"
@@ -49,7 +50,7 @@
      {
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V02.png",
       "kirp": [
-       0,
+       0.0,
        0.3333,
        0.3333,
        0.6667
@@ -71,7 +72,7 @@
       "kirp": [
        0.6667,
        0.3333,
-       1,
+       1.0,
        0.6667
       ],
       "etiket": "F"
@@ -79,10 +80,10 @@
      {
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V02.png",
       "kirp": [
-       0,
+       0.0,
        0.6667,
        0.3333,
-       1
+       1.0
       ],
       "etiket": "G"
      },
@@ -92,7 +93,7 @@
        0.3333,
        0.6667,
        0.6667,
-       1
+       1.0
       ],
       "etiket": "H"
      },
@@ -101,8 +102,8 @@
       "kirp": [
        0.6667,
        0.6667,
-       1,
-       1
+       1.0,
+       1.0
       ],
       "etiket": "I"
      }
@@ -112,161 +113,156 @@
       "tip": "siniflandir",
       "gruplar": [
        {
-        "ad": "Mavi",
+        "ad": "Mavi: kâğıt",
         "cevap": "A, G"
        },
        {
-        "ad": "Sarı",
+        "ad": "Sarı: plastik",
         "cevap": "B"
        },
        {
-        "ad": "Yeşil",
+        "ad": "Yeşil: cam",
         "cevap": "C, I"
        },
        {
-        "ad": "Gri",
+        "ad": "Gri: metal",
         "cevap": "D"
        },
        {
-        "ad": "Kahverengi",
+        "ad": "Kahverengi: yemek artığı",
         "cevap": "E, H"
        },
        {
-        "ad": "Kırmızı",
+        "ad": "Kırmızı: pil",
         "cevap": "F"
        }
       ],
-      "yuk": 11
+      "yuk": 16
      }
-    ],
-    "cevap": "Mavi: A gazete, G koli · Sarı: B plastik şişe · Yeşil: C cam şişe, I kavanoz · Gri: D teneke · Kahverengi: E elma koçanı, H muz kabuğu · Kırmızı: F pil"
+    ]
    },
    {
     "tip": "gorsel",
     "ikon": "dusun",
-    "yonerge": "Ece plastik şişeyi yeşil kutuya atıyor. Bir sorun var mı? Ece ne yapmalı?",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V03.png",
-    "gyuk": 34,
-    "satir": 2,
-    "cevap": "Evet, sorun var. Yeşil kutu cam atıklar içindir. Ece plastik şişeyi sarı kutuya atmalı."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Sarı kutu dolup taşmış, şişeler yere düşmüş. Yanındaki mavi kutu boş. Bu sorunu çözmek için iki öneri yaz.",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V09.png",
-    "gyuk": 30,
-    "satir": 2,
-    "cevap": "Örnek: Şişeleri mavi kutuya atmayız, okul yönetimine haber verip sarı kutunun boşaltılmasını isteriz. Şişeleri ezerek az yer kaplamasını sağlarız. Daha büyük ya da ikinci bir sarı kutu konmasını öneririz."
+    "yonerge": "Grafik, bir okulda bir haftada toplanan torbaları gösteriyor. Okul yalnız bir kutu daha alabilecek. Hangi renk alınmalı? Kanıtını yaz.",
+    "cevap": "Mavi (kâğıt). En çok kâğıt toplanmış: 12 torba. Plastik 8, metal 5, cam 3 torba.",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V08.png",
+    "gyuk": 52,
+    "satir": 2
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Sınıfın bir haftada topladığı atıklar grafikte gösterildi. Grafiğe bakarak tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V08.png",
-    "gyuk": 52,
+    "ikon": "dusun",
+    "yonerge": "Başka bir okulda sarı kutu dolmuş, şişeler yere düşmüş. Sorunu adım adım çöz.",
+    "cevap": "Örnek çözümler tabloda. Şişeleri boş duran mavi kutuya atmak çözüm değildir; mavi kutu kâğıt içindir.",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V09.png",
+    "gyuk": 36,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "En çok toplanan atık",
-       "En az toplanan atık",
-       "Kâğıt, plastikten kaç torba fazla?"
+       "",
+       "                                              Benim düşüncem                                              "
       ],
-      "satir_yuk": 10,
       "satirlar": [
        [
+        "Sorun ne? Neden oldu?",
         {
-         "cevap": "Kâğıt (12 torba)"
-        },
+         "cevap": "Sarı kutu taşmış. Şişe çok, kutu az; geç boşaltılıyor ya da şişeler ezilmeden atılıyor."
+        }
+       ],
+       [
+        "1. çözüm",
         {
-         "cevap": "Cam (3 torba)"
-        },
+         "cevap": "Şişeleri ezip kapağını kapatarak atmak."
+        }
+       ],
+       [
+        "2. çözüm",
         {
-         "cevap": "4 torba"
+         "cevap": "Kutuyu daha sık boşaltmak ya da matara kullanmak."
+        }
+       ],
+       [
+        "Hangisini seçtim? Neden?",
+        {
+         "cevap": "Örn. Matara: Şişe hiç çöp olmaz, kutu dolmaz."
         }
        ]
-      ]
+      ],
+      "satir_yuk": 17
      }
-    ],
-    "cevap": "En çok kâğıt (12), en az cam (3); kâğıt plastikten 4 torba fazla."
+    ]
    },
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Atık piller neden ayrı kutuda toplanmalıdır?",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V06.png",
-    "gyuk": 34,
-    "satir": 2,
-    "cevap": "Piller toprağa ve suya zarar veren maddeler içerir. Ayrı toplanınca doğa korunur."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
+    "tip": "cizim",
     "ikon": "ciz",
-    "yonerge": "Plastik şişe saksıya dönüştü. Sen de bir atıktan yapabileceğin bir eşyayı kutuya çiz.",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.3/FB.3.4.3_V11.png",
-    "gyuk": 18,
+    "rozet": "Grup",
+    "yonerge": "Grubunla sınıfınız için bir atık kutusu yap. Önce tasarımını çiz, üstüne koyacağın etiketi göster.",
+    "yuk": 62,
+    "etiket": "Kutumuz ve etiketi",
+    "cevap": "Öğrenciye özgü. Kutu rengi ve etiketteki resim atık türüne uymalı.",
     "alt": [
      {
-      "tip": "cizim",
-      "yuk": 24,
-      "cevap": "Örn. teneke kutudan kalemlik, koliden oyuncak ev"
+      "tip": "isaretle",
+      "secenekler": [
+       {
+        "metin": "Kutunun rengi, atığın türüne uygun."
+       },
+       {
+        "metin": "Etiketi okuma bilmeyen biri de anlar."
+       },
+       {
+        "metin": "Bir hafta kullandık, taşıp taşmadığına baktık."
+       }
+      ]
      }
-    ],
-    "cevap": "Öğrenciye özgü (yeniden kullanım örneği)"
-   },
-   {
-    "tip": "tablo",
-    "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Atık ayrıştırma yarışı! Öğretmeninizin dağıttığı temiz atık kartlarını grubunuzla doğru kutulara koşarak bırakın. Puanınızı yazın.",
-    "satir_yuk": 9,
-    "baslik": [
-     "Grup",
-     "Doğru kutuya atılan",
-     "Yanlış kutuya atılan"
-    ],
-    "satirlar": [
-     [
-      "Bizim grup",
-      {
-       "cevap": "Örn. 9"
-      },
-      {
-       "cevap": "Örn. 1"
-      }
-     ]
-    ],
-    "cevap": "Gruba göre değişir."
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Atıkları türüne göre doğru kutuya ayırabiliyorum.",
-  "Atıklarla ilgili bir soruna çözüm önerebiliyorum.",
-  "Atıkları yeniden kullanmaya örnek verebiliyorum."
+  "Atıkları türüne göre ayırabiliyorum.",
+  "Bir atık sorununa iki çözüm bulup birini seçebiliyorum.",
+  "Grubumla işe yarayan bir kutu yapabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci atıkları türlerine (kâğıt, plastik, cam, metal, organik, pil) göre ayrıştırır; yanlış atma, taşma gibi atık sorunlarına çözüm üretir.",
   "materyal": [
-   "Renkli kâğıtlarla hazırlanmış 6 kutu (mavi, sarı, yeşil, gri, kahverengi, kırmızı)",
-   "Temiz atık örnekleri ya da atık resim kartları"
+   "Boş koliler, renkli kâğıt, yapıştırıcı, çocuk makası",
+   "Temiz, kırılmaz atık örnekleri (kesici ve pil kullanmayın)"
   ],
   "uygulama": [
-   "Sınıftaki çöp kutusunu boşaltmadan “Bunların hepsi çöp mü?” diye sorun.",
-   "1. görevde renk anahtarını tahtaya yazın. Sıfır Atık kutu renklerini kullanın.",
-   "2-3. görevler problem çözme adımlarıdır: sorun ne, neden oluyor, ne yapabiliriz?",
-   "4. görevde grafiği birlikte okuyun; çıkarma işlemini sözlü yaptırın.",
-   "7. görevi sınıfın arkasında 6 kutuyla yapın. Gerçek atık kullanacaksanız yalnız temiz, kırılmaz ve kesici olmayan atık seçin; pil kullanmayın."
+   "**1. görev**de sınıfın bir günlük temiz atıklarını da ayırtın. Renkler Sıfır Atık kutu renkleridir.",
+   "**2. görev**de “Neden sarı değil?” diye sorup grafikten sayı okutun.",
+   "**3. görev**de nedeni bulmadan çözüme geçmeyin. İki çözümü karşılaştırtın: Hangisi daha kolay, hangisi sorunu kökünden çözer?",
+   "**4. görev**de grup kutuyu kolilerden yapsın; makası paylaşmayı ve kesmeyi izleyin. Alttaki üç madde grubun kontrol listesidir, bir hafta sonra tamamlanır."
+  ],
+  "kabul": [
+   "2. görevde “Boşaltma günü artsın, kutu yine mavi olsun.”",
+   "3. görevde ikinci bir sarı kutu, nöbetçi öğrenci, yönetime haber verme."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Kutu doluysa yandakine atarım.",
+    "soru": "Mavi kutudaki kâğıtlar şişeyle karışırsa ne olur?"
+   },
+   {
+    "yanilgi": "Geri dönüşüm varsa çok atık çıkarmak sorun değil.",
+    "soru": "Hiç çıkmayan atığı ayırmak gerekir mi?"
+   },
+   {
+    "yanilgi": "Pil küçük olduğu için çöpe atılabilir.",
+    "soru": "Pilin içindekiler toprağa karışırsa ne olur?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Her kutunun üstüne ilgili atık resmini yapıştırın; öğrenci resimle eşleştirsin.",
-   "zengin": "Öğrenci okulda bir atık sorunu (ör. kantindeki karışık çöp) bulup çözüm afişi tasarlasın."
+   "destek": "Kutuların üstüne örnek resim koyun; üç renk ile başlasın.",
+   "zengin": "Bir plastik şişeyi ya da kutuyu yeniden kullanacağı bir eşya tasarlasın."
   },
-  "olcme": "Öğrenci kutu renklerini atık türüyle doğru eşleştiriyor mu? Çözüm önerileri uygulanabilir mi? Pil ve organik atığın ayrı toplanma nedenini açıklayabiliyor mu?"
- }
+  "olcme": "3 düzey: Tam: Kararını sayıyla ve nedenle savunuyor, kutusu işe yarıyor. · Gelişiyor: Çözüm üretiyor, seçimini açıklamıyor. · Destek gerekiyor: Atık türü ile rengi karıştırıyor."
+ },
+ "etk_sinifi": "E5"
 }

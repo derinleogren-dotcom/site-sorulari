@@ -9,180 +9,248 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Resimlerin adını söyle. Adı **c** sesiyle başlayanları boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_c_D.png",
-    "gyuk": 30,
-    "cevap": "cetvel, ceylan"
-   },
-   {
-    "tip": "gorsel",
     "ikon": "dinle",
-    "yonerge": "Adında **ş** sesini duyduğun resmi boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/g/SES_g_A.png",
-    "gyuk": 40,
-    "cevap": "güneş"
+    "yonerge": "Resmin adını söyle. **c** duyarsan **c**, **ş** duyarsan **ş** yaz.",
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_c_D.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "c"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/g/SES_g_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "ş"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/k/SES_k_A.png",
+      "kirp": [
+       0.0,
+       0.5,
+       0.3333,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/s/SES_s_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_c_D.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "c"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_ı_D.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "ş"
+     }
+    ],
+    "gyuk": 27,
+    "gsutun": 33,
+    "bos_en": 16,
+    "cevap": "c: cetvel, ceylan · ş: güneş, ışık · çanta ve sepetin kutusu boş kalır."
    },
    {
     "tip": "ogeler",
-    "ikon": "gozle",
-    "yonerge": "**c** ve **ş** harflerini bul, daire içine al.",
+    "ikon": "yaz",
+    "yonerge": "**c** ve **ş** harflerini bul, daire içine al. Sonra satıra yaz.",
     "ogeler": [
      "c",
-     "ş",
+     "Ş",
      "ç",
      "s",
+     "ş",
+     "C",
      "c",
      "ş",
-     "c",
-     "ş",
-     "g"
+     "s"
     ],
-    "cevap": "c: 3 tane, ş: 3 tane"
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "balon": "c C   ş Ş"
+     }
+    ],
+    "cevap": "c: 2 tane, ş: 2 tane. Yazıda harfin yönüne ve satıra oturmasına bakın."
    },
    {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Harfleri örnekteki gibi satıra yaz. Yeşil noktadan başla, satırın içinde kal.",
-    "satir": 2,
-    "balon": "c C   ş Ş",
-    "cevap": "Gözlem: harfin yazılış yönü ve satıra oturması."
-   }
-  ],
-  [
-   {
     "tip": "tablo",
-    "ikon": "oku",
-    "yonerge": "Sesleri birleştir. Oku ve yaz.",
+    "ikon": "yaz",
+    "yonerge": "Soldaki sözcüğü oku. Harfin altına küçük çengel koy, yeni sözcüğü yaz.",
     "baslik": [
-     "Sesler",
-     "Okuyorum, yazıyorum"
+     "Çengelsiz",
+     "Çengelli"
     ],
     "satirlar": [
      [
-      "c + e + m",
+      "sal",
       {
-       "cevap": "Cem"
+       "cevap": "şal"
       }
      ],
      [
-      "ş + e + k + e + r",
+      "kas",
       {
-       "cevap": "şeker"
+       "cevap": "kaş"
       }
      ],
      [
-      "k + u + ş",
+      "cam",
       {
-       "cevap": "kuş"
+       "cevap": "çam"
+      }
+     ],
+     [
+      "acı",
+      {
+       "cevap": "açı"
       }
      ]
     ],
     "satir_yuk": 10
+   }
+  ],
+  [
+   {
+    "tip": "adimlar",
+    "ikon": "grup",
+    "yonerge": "Çengel ne yaptı?",
+    "adimlar": [
+     "Bir çift seç: sal–şal, kas–kaş ya da cam–çam. İkisini de canlandır.",
+     "Arkadaşın bulsun. Çengel sözcükte neyi değiştirdi? Anlat."
+    ],
+    "cevap": "Çengel harfin sesini değiştirir; ses değişince sözcüğün anlamı da değişir.",
+    "rozet": "Oyun"
    },
    {
-    "tip": "tablo",
+    "tip": "kutular",
     "ikon": "dinle",
-    "yonerge": "Öğretmenin söylediği sözcüklerde **c** sesini nerede duydun? ✓ koy.",
-    "baslik": [
-     "Sözcük",
-     "Başta",
-     "Ortada",
-     "Sonda"
-    ],
+    "yonerge": "Öğretmenin iki sözcük söyler. Dinle, yaz.",
     "satirlar": [
-     [
-      "1",
-      {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "2",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "3",
-      {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ]
+     {
+      "on": "1",
+      "degerler": [
+       {
+        "cevap": "d"
+       },
+       {
+        "cevap": "i"
+       },
+       {
+        "cevap": "ş"
+       }
+      ]
+     },
+     {
+      "on": "2",
+      "degerler": [
+       {
+        "cevap": "g"
+       },
+       {
+        "cevap": "ü"
+       },
+       {
+        "cevap": "ç"
+       }
+      ]
+     }
     ],
-    "satir_yuk": 8
+    "yan": true,
+    "cevap": "1. diş · 2. güç"
    },
    {
     "tip": "metin",
     "ikon": "oku",
-    "yonerge": "Cümleleri oku. Birini aşağıya yaz; büyük harfle başla, nokta koy.",
-    "metin": "Cem şeker aldı. Şule cesur bir kız. Güneş ısıttı.",
+    "yonerge": "Cümleleri oku. Birini aşağıya yaz.",
+    "metin": "Cem şeker aldı. Şule cesur bir kız.",
     "alt": [
      {
       "tip": "yazi",
       "satir": 1
      }
     ],
-    "cevap": "Cem şeker aldı."
+    "cevap": "Öğrencinin seçtiği cümle; büyük harfle başlar, noktayla biter."
    },
    {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Ses oyunu",
-    "adimlar": [
-     "Öğretmenin sözcükler söyler. Sözcükte **c** sesini duyarsan ayağa kalk, duymazsan otur."
-    ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: sesi sözcük içinde ayırt eder."
+    "tip": "cizim",
+    "ikon": "ciz",
+    "yonerge": "Adında **ş** sesi olan bir şey çiz.",
+    "yuk": 50,
+    "cevap": "Öğrenciye özgü: şapka, şemsiye, kuş, güneş, şişe…"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "c-ş sesini sözcüklerde duyabiliyorum.",
-  "c-ş harfini doğru yazabiliyorum.",
-  "Öğrendiğim seslerle hece ve sözcük okuyabiliyorum."
+  "c ve ş seslerini sözcüklerde duyabiliyorum.",
+  "c ile ç’yi, s ile ş’yi ayırabiliyorum.",
+  "Yeni sözcükleri okuyabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci c-ş sesini sözcüklerde ayırt eder, harfini doğru yönde ve satır içinde yazar; öğrendiği seslerle hece, sözcük ve cümle okur.",
+  "amac": "Öğrenci c ve ş seslerini ayırt eder; çengelin harfin sesini ve sözcüğün anlamını değiştirdiğini sözcük çiftlerinden çıkarır.",
   "materyal": [
-   "Boya kalemleri",
-   "Ses/harf kartları"
+   "Kurşun kalem, boya kalemleri"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun.",
-   "Bu sayfa yıllık plandaki 15-16. hafta (c-ş sesi) içindir.",
-   "Resim görevlerinde önce resimlerin adını sınıfça söyleyin; sesi uzatarak vurgulayın.",
-   "1. görev: cetvel, kedi, ceylan (“cetvel”deki v henüz öğrenilmedi; yalnız ilk ses sorulur). 2. görev: ambulans, havlu, güneş, gemi, ev, gitar; ş yalnız güneşte var.",
-   "ş ile başlayan nesne resmi olmadığından oyunda sözlü sözcükler kullanın: şapka, şemsiye, şeker, şişe.",
-   "Ses yeri tablosu için sözcükleri sırayla, sesi uzatarak söyleyin: cep, ağaca, ceket.",
-   "Ek okuma sözcükleri (tahtaya yazın): Cem, şeker, kuş, güneş, ceket, Şule.",
-   "Harf yazımını önce havada, sonra tahtada, en son defterde çalıştırın."
+   "Bu sayfa yıllık plandaki 15-16. hafta (c ve ş sesleri) içindir.",
+   "Yönergeleri siz okuyun; resimlerin adını önce sınıfça söyleyin.",
+   "1. görev resimleri: cetvel, güneş, çanta, sepet, ceylan, ışık (trafik ışığı). “Işık” adını siz verin.",
+   "Harfi önce havada, sonra tahtada gösterin; yazım yönünü siz modelleyin.",
+   "3. görevde sözcüklerin anlamını kısaca söyleyin: sal (suda yüzen tahta taşıt), şal, kas, kaş, cam, çam, acı, açı.",
+   "Farkı siz söylemeyin; 4. görevde öğrenciden alın.",
+   "5. görevde sırayla “diş” ve “güç” deyin; bulunan fark bu iki yeni sözcükte sınanır."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "ş yerine s okur ve yazar.",
+    "soru": "“kas” mı dedim, “kaş” mı? Yüzünde göster."
+   },
+   {
+    "yanilgi": "Çengeli c’nin üstüne koyar.",
+    "soru": "Çanta yazarken küçük işaret nereye geliyordu?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Harf kartını sırasına koyun; resimli görevlerde sözcüğü siz söyleyin, o sesi duyunca el kaldırsın.",
-   "zengin": "Adında c-ş sesi olan yeni sözcükler bulup listesini yapsın."
+   "destek": "3. görevde ilk iki satırı yapsın; sözcükleri siz okuyun.",
+   "zengin": "Bir çiftle iki cümle kursun (Cam kırıldı. Çam uzadı.)."
   },
-  "olcme": "Sesi başta, ortada ve sonda ayırt edebiliyor mu? Harfi doğru yönde yazıyor mu? Hece birleştirmede takıldığı ses var mı?"
+  "olcme": "Çengelli ve çengelsiz harfi hem okurken hem yazarken ayırıyor mu? Değişikliği kendi sözüyle anlatıyor mu?"
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E2"
 }

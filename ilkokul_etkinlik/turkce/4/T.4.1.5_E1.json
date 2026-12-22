@@ -11,41 +11,77 @@
   [
    {
     "tip": "gorsel",
-    "yonerge": "Öğretmenin bir metin okuyacak. Dinle ve metnin konusunu bul.",
+    "yonerge": "Metni dinle, aklında kalan dört önemli sözü yaz. Sonra hepsinin ortak konusunu alttaki satıra yaz.",
+    "ikon": "dinle",
     "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V02.png",
-    "gyuk": 30,
-    "satir": 1,
-    "cevap": "Deprem çantasının hazırlanması.",
-    "ikon": "dinle"
+    "gyuk": 52,
+    "cevap": "Örnek sözler: deprem, su, düdük, kapıya yakın. Konu: deprem çantasının hazırlanması.",
+    "alt": [
+     {
+      "tip": "siniflandir",
+      "gruplar": [
+       {
+        "ad": "1. söz",
+        "cevap": "deprem"
+       },
+       {
+        "ad": "2. söz",
+        "cevap": "su"
+       },
+       {
+        "ad": "3. söz",
+        "cevap": "düdük"
+       },
+       {
+        "ad": "4. söz",
+        "cevap": "kapıya yakın"
+       }
+      ],
+      "yuk": 24.0
+     },
+     {
+      "tip": "yazi",
+      "satir": 3,
+      "cevap": "Konu: Deprem çantasının hazırlanması."
+     }
+    ]
    },
    {
-    "tip": "isaretle",
-    "yonerge": "Metnin konusunu bulmak için hangi soruyu sorarız?",
-    "secenekler": [
-     {
-      "metin": "Metin ne hakkında?",
-      "dogru": true
-     },
-     {
-      "metin": "Metin kaç cümle?",
-      "dogru": false
-     },
-     {
-      "metin": "Metinde kim konuşuyor?",
-      "dogru": false
-     }
+    "tip": "tablo",
+    "yonerge": "İki arkadaşın konuyu böyle söyledi. İkisi de tam uymuyor. Nedenini yaz.",
+    "ikon": "dusun",
+    "baslik": [
+     "Konuyu böyle söylediler",
+     "                                 Neden tam uymuyor?                                 "
     ],
-    "ikon": "isaretle"
-   },
+    "satirlar": [
+     [
+      "Kerem: “Konu, el feneridir.”",
+      {
+       "cevap": "Fener çantadaki eşyalardan yalnız biri; metin çantanın tamamını anlatıyor."
+      }
+     ],
+     [
+      "Ece: “Konu, doğal afetlerdir.”",
+      {
+       "cevap": "Çok geniş; metinde sel, çığ gibi afetler yok, deprem çantası var."
+      }
+     ]
+    ],
+    "satir_yuk": 24.0
+   }
+  ],
+  [
    {
     "tip": "gorsel",
-    "yonerge": "Bu resimler hangi konuyu anlatıyor? Altlarına yaz.",
+    "yonerge": "Bu resimler üç radyo programını anlatıyor. Altlarına programın konusunu yaz.",
+    "ikon": "gozle",
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V03.png",
       "etiket": "",
       "bos": true,
-      "cevap": "Trafik kuralları"
+      "cevap": "Yolda güvenlik"
      },
      {
       "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V04.png",
@@ -57,88 +93,83 @@
       "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V07.png",
       "etiket": "",
       "bos": true,
-      "cevap": "Tasarruf"
+      "cevap": "Tutumlu olmak"
      }
     ],
-    "gyuk": 22,
+    "gyuk": 44,
     "gsutun": 33,
-    "bos_en": 34,
-    "cevap": "Trafik · sağlıklı beslenme · tasarruf",
-    "ikon": "gozle"
-   }
-  ],
-  [
-   {
-    "tip": "siniflandir",
-    "yonerge": "Hangileri deprem çantasına konur?",
-    "gruplar": [
-     {
-      "ad": "Konur",
-      "cevap": "A, B, D, E"
-     },
-     {
-      "ad": "Konmaz",
-      "cevap": "C, F"
-     }
-    ],
-    "yuk": 12,
-    "ogeler": [
-     "A. Su",
-     "B. El feneri",
-     "C. Oyun konsolu",
-     "D. İlk yardım çantası",
-     "E. Düdük",
-     "F. Ağır kitaplar"
-    ],
-    "ikon": "eslestir"
+    "bos_en": 52,
+    "cevap": "Yolda güvenlik (karşıya geçme) · sağlıklı beslenme · tutumlu olmak (para biriktirme)"
    },
    {
     "tip": "yazi",
-    "yonerge": "Bu metne bir başlık önerir misin? Başlık ile konu arasındaki farkı düşün.",
-    "satir": 1,
-    "cevap": "Örnek başlık: Hazırlıklı Olalım. Konu: deprem çantası hazırlamak.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.28/T.4.3.28_V12.png",
-    "gyuk": 20,
-    "ikon": "dusun"
+    "yonerge": "Radyocu sen ol! Bu konulardan birini seç, konuyu söylemeden üç cümle hazırla. Arkadaşına oku, konuyu bulsun.",
+    "ikon": "konus",
+    "satir": 6,
+    "cevap": "Örnek: Önce sola, sonra sağa bakarım. Yeşil ışığı beklerim. Yaya geçidini kullanırım. (Konu: karşıya güvenle geçmek)",
+    "rozet": "İkili"
    },
    {
-    "tip": "adimlar",
-    "yonerge": "Ailenle evinizdeki deprem çantasını kontrol edin.",
-    "adimlar": [
-     "Listeyi okuyun.",
-     "Eksikleri yazın."
-    ],
-    "alt": [
+    "tip": "siniflandir",
+    "yonerge": "Ailenle evdeki deprem çantasını aç ya da birlikte bir çanta hazırla. Metinde duyduğun malzemeleri karşılaştır.",
+    "ikon": "grup",
+    "cevap": "Öğrenciye özgü.",
+    "rozet": "Ev görevi",
+    "gruplar": [
      {
-      "tip": "yazi",
-      "satir": 1
+      "ad": "Çantada var",
+      "cevap": "su, fener"
+     },
+     {
+      "ad": "Çantada eksik",
+      "cevap": "düdük"
+     },
+     {
+      "ad": "Yenilenmeli",
+      "cevap": "son kullanma tarihi geçen yiyecek"
      }
     ],
-    "cevap": "Öğrenciye özgü.",
-    "ikon": "grup",
-    "rozet": "Aile"
+    "yuk": 42.0
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Dinlediğimin konusunu bulabiliyorum.",
-  "Konuyu tek cümleyle söyleyebiliyorum.",
-  "Konu ile başlığı ayırt edebiliyorum."
+  "Önemli sözleri yakalayabiliyorum.",
+  "Dinlediğimin konusunu kısaca söyleyebiliyorum.",
+  "Çok dar ve çok geniş konuyu ayırt edebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci dinlediği/izlediği metnin konusunu belirler.",
+  "amac": "Öğrenci dinlediği metindeki önemli sözlerin ortak yanından metnin konusunu belirler.",
   "materyal": [
    "Etkinlik sayfası",
-   "Dinleme metni"
+   "Dinleme metni",
+   "Evdeki deprem çantası"
   ],
   "uygulama": [
    "**Dinleme metni** (iki kez, anlamlı vurgu ve tonlamayla okuyun): Deprem ülkemizde sık görülen bir doğal afettir. Bu yüzden her evde bir deprem çantası bulunmalıdır. Çantaya su, uzun süre bozulmayan yiyecekler, el feneri, yedek pil, düdük, ilk yardım malzemeleri ve önemli belgelerin birer kopyası konmalıdır. Çanta, kapıya yakın ve kolay ulaşılan bir yerde durmalıdır. Çantadaki su ve yiyecekler belirli aralıklarla yenilenmelidir.",
-   "Konunun “Ne hakkında?” sorusunun cevabı olduğunu vurgulayın."
+   "1. görevde önemli sözleri ikinci okuyuşta yazdırın. Konuyu siz söylemeyin.",
+   "2. görevde “çok dar” ve “çok geniş” ayrımını öğrencilerin kendi sözleriyle kurdurun.",
+   "4. görevde eşler yer değiştirsin. 5. görevi eve verin, ertesi gün paylaştırın."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Metinde geçen bir ayrıntıyı konu sanır.",
+    "soru": "Bütün cümleler bundan mı söz ediyor?"
+   },
+   {
+    "yanilgi": "Konu ile başlığı aynı şey sanır.",
+    "soru": "Bu metne iki farklı başlık koysan konusu değişir mi?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Seçenekler arasından konu seçsin.",
-   "zengin": "Başka bir afet için hazırlık listesi yapsın."
+   "destek": "Önemli sözleri karta yazıp yan yana dizsin, ortak yanını sözlü söylesin.",
+   "zengin": "Aynı konuda ama farklı ayrıntılarla ikinci bir radyo metni yazsın."
   },
-  "olcme": "Konuyu tek ifadeyle doğru söylüyor mu?"
- }
+  "olcme": "Konuyu ne çok dar ne çok geniş, kısa bir ifadeyle söylüyor mu?",
+  "kabul": [
+   "1. görevde metinde geçen başka sözler",
+   "3. görevde yaya geçidi, trafik ışıkları; kumbara, para biriktirme"
+  ]
+ },
+ "etk_sinifi": "E3"
 }

@@ -10,130 +10,159 @@
  "sayfalar": [
   [
    {
-    "tip": "gorsel",
-    "yonerge": "Kerem büyüteçle ansiklopediye bakıyor. Bir bilgiyi hızla bulmak için ne yapmalı?",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.O.3.1/T.O.3.1_V04.png",
-    "gyuk": 24,
-    "satir": 1,
-    "cevap": "Göz gezdirerek (tarayarak) okumalı, başlık ve anahtar kelimelere bakmalı.",
-    "ikon": "gozle"
-   },
-   {
-    "tip": "eslestir",
-    "yonerge": "Okuma stratejilerini açıklamalarıyla eşleştir.",
-    "sol": [
-     "Göz gezdirme",
-     "Soru sorarak okuma",
-     "Not alarak okuma",
-     "Tahmin ederek okuma"
-    ],
-    "sag": [
-     "Önemli bilgileri yazarım.",
-     "Sonra ne olacağını kestiririm.",
-     "Metne hızla bakıp genel fikir edinirim.",
-     "Okurken kendime sorular sorarım."
-    ],
-    "cevap": "Göz gezdirme → hızla bakma · Soru sorma → sorular · Not alma → yazma · Tahmin → kestirme",
-    "ikon": "eslestir"
-   },
-   {
     "tip": "metin",
-    "yonerge": "Metni oku. Okumadan önce başlığa bakıp bir soru yaz.",
-    "metin": "<b>Neden Sonbaharda Yapraklar Sararır?</b><br>Yapraklar yeşil rengini klorofil denen maddeden alır. Sonbaharda günler kısalır, ağaçlar klorofil üretmeyi azaltır. Yeşil renk kaybolunca yapraklardaki sarı ve turuncu renkler görünür. Sonra yapraklar dökülür.",
+    "yonerge": "Metnin önce yalnız başlığına ve resmine bak, bir soru yaz. Sonra metni sorunun cevabını arayarak oku.",
+    "ikon": "oku",
+    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.28/T.4.3.28_V04.png",
+    "gyuk": 50,
+    "metin": "<b>Yapraklar Neden Renk Değiştirir?</b><br>Yapraklar yeşil rengini klorofil denen maddeden alır. Sonbaharda günler kısalır, hava soğur. Ağaçlar klorofil üretmeyi azaltır. Yeşil renk kaybolunca yapraklardaki sarı ve turuncu renkler görünür. Sonra yapraklar dökülür.",
+    "cevap": "Örnek soru: Sarı renk yaprağa nereden geliyor?",
     "alt": [
      {
-      "tip": "yazi",
-      "satir": 1
+      "tip": "siniflandir",
+      "gruplar": [
+       {
+        "ad": "Okumadan önceki sorum",
+        "cevap": "Sarı renk yaprağa nereden geliyor?"
+       },
+       {
+        "ad": "Okuyunca bulduğum cevap",
+        "cevap": "Zaten yaprakta varmış; yeşil kaybolunca görünüyor."
+       }
+      ],
+      "yuk": 40.0
+     }
+    ]
+   },
+   {
+    "tip": "siniflandir",
+    "yonerge": "Metni bir daha oku. Olayların zincirini kısa notlarla tamamla.",
+    "ikon": "yaz",
+    "cevap": "Günler kısalır → klorofil azalır → yeşil renk kaybolur → sarı ve turuncu görünür → yapraklar dökülür",
+    "gruplar": [
+     {
+      "ad": "Günler kısalınca…",
+      "cevap": "Klorofil üretimi azalır."
+     },
+     {
+      "ad": "Bu yüzden…",
+      "cevap": "Yeşil renk kaybolur."
+     },
+     {
+      "ad": "Sonunda…",
+      "cevap": "Sarı ve turuncu görünür, yapraklar dökülür."
      }
     ],
-    "cevap": "Örnek soru: Yapraklar neden renk değiştirir?",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.28/T.4.3.28_V04.png",
-    "gyuk": 18,
-    "ikon": "oku"
+    "yuk": 36.0
    }
   ],
   [
    {
-    "tip": "tablo",
-    "baslik": [
-     "Neden?",
-     "Sonuç"
-    ],
-    "satirlar": [
-     [
-      {
-       "cevap": "Günler kısalır."
-      },
-      {
-       "cevap": "Ağaç az klorofil üretir."
-      }
-     ],
-     [
-      {
-       "cevap": "Yeşil renk kaybolur."
-      },
-      {
-       "cevap": "Sarı, turuncu renkler görünür."
-      }
-     ]
-    ],
-    "satir_yuk": 10,
-    "yonerge": "Okurken not al.",
-    "ikon": "yaz"
-   },
-   {
-    "tip": "isaretle",
-    "yonerge": "Bu metni okurken hangi stratejileri kullandın?",
-    "secenekler": [
-     {
-      "metin": "Başlığa bakıp soru sordum.",
-      "dogru": false
-     },
-     {
-      "metin": "Not aldım.",
-      "dogru": false
-     },
-     {
-      "metin": "Bilmediğim kelimeyi (klorofil) metinden çıkardım.",
-      "dogru": false
-     }
-    ],
-    "cevap": "Öğrenciye özgü.",
-    "ikon": "isaretle"
+    "tip": "yazi",
+    "yonerge": "Kerem kalın bir kitapta tek bir bilgiyi arıyor. Kitabı baştan sona mı okusun, göz mü gezdirsin? Tahminini ve nedenini yaz.",
+    "ikon": "dusun",
+    "satir": 3,
+    "cevap": "Öğrenciye özgü tahmin."
    },
    {
     "tip": "adimlar",
-    "yonerge": "Eşinle “Okuma Dedektifi” olun: Birinize bir bilgi sorulsun, metinde göz gezdirerek en hızlı bulan kazansın.",
+    "yonerge": "Arama deneyini ders kitabınla yap. Eşin sana, okuduğunuz bir metinden iki soru sorsun.",
+    "ikon": "deney",
     "adimlar": [
-     "Soru sorun.",
-     "Metinde arayın.",
-     "Bulduğunuz cümleyi okuyun."
+     "Birinci sorunun cevabını metni baştan sona okuyarak bul.",
+     "İkinci sorunun cevabını yalnız başlıklara ve anahtar kelimelere göz gezdirerek bul.",
+     "Eşin sürelerini yazsın. Sonra yer değiştir."
     ],
-    "cevap": "Gözlem.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.O.3.1/T.O.3.1_V14.png",
-    "gyuk": 16,
-    "ikon": "grup",
-    "rozet": "Oyun"
+    "cevap": "Süreler öğrenciye özgü.",
+    "rozet": "İkili",
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Okuma yolu",
+       "                  Süre (saniye)                  ",
+       "      Bulduğum cevap doğru mu?      "
+      ],
+      "satirlar": [
+       [
+        "Baştan sona okudum",
+        {
+         "cevap": "ör. 95"
+        },
+        {
+         "cevap": "Evet"
+        }
+       ],
+       [
+        "Göz gezdirdim",
+        {
+         "cevap": "ör. 25"
+        },
+        {
+         "cevap": "Evet"
+        }
+       ]
+      ],
+      "satir_yuk": 16.0
+     },
+     {
+      "tip": "metin",
+      "metin": "<b>Güvenlik:</b> Otururken çalış, sayfaları hızla çevirirken kenarlarına dikkat et."
+     }
+    ]
+   },
+   {
+    "tip": "yazi",
+    "yonerge": "Sonuçlarına göre Kerem'e öğüt ver: Hangi durumda göz gezdirsin, hangi durumda baştan sona okusun?",
+    "ikon": "dusun",
+    "satir": 4,
+    "cevap": "Örnek: Tek bir bilgi arıyorsa göz gezdirsin. Konuyu iyice öğrenmek ya da öykünün tadını çıkarmak istiyorsa baştan sona okusun."
+   },
+   {
+    "tip": "yazi",
+    "yonerge": "Süreni okuma yolundan başka ne etkilemiş olabilir?",
+    "ikon": "dusun",
+    "satir": 1,
+    "cevap": "Örnek: İkinci soru daha kolaydı; metni bir kez okuyunca yerini hatırladım."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Amacıma uygun okuma stratejisi seçebiliyorum.",
-  "Okurken soru sorup not alabiliyorum.",
-  "Göz gezdirerek bilgi bulabiliyorum."
+  "Okumadan önce soru sorabiliyorum.",
+  "Okurken kısa notlar alabiliyorum.",
+  "Amacıma uygun okuma yolunu seçebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci okuma stratejilerini (göz gezdirme, soru sorma, not alma, tahmin) uygular.",
+  "amac": "Öğrenci soru sorarak, not alarak ve göz gezdirerek okuma stratejilerini dener, amaca uygun olanı ölçümle seçer.",
   "materyal": [
-   "Etkinlik sayfası"
+   "Etkinlik sayfası",
+   "Türkçe ders kitabı",
+   "Saat ya da kronometre"
   ],
   "uygulama": [
-   "Stratejileri birer örnekle modelleyin."
+   "1. görevde metnin üstünü bir kâğıtla kapattırıp önce başlık ve resme baktırın.",
+   "2. görevde cümle değil kısa not yazdırın.",
+   "4. görevden önce herkes tahminini yazmış olsun. Sorular kısa cevaplı seçilsin: tarih, yer, kişi adı.",
+   "5 ve 6. görevde farklı sonuç bulan eşleri karşılaştırın; tek deneme yetmezse yinelenebilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Hızlı okumayı her zaman en iyi yol sanır.",
+    "soru": "Göz gezdirdiğin metnin sonunu şimdi anlatabilir misin?"
+   },
+   {
+    "yanilgi": "Not alırken cümleleri olduğu gibi kopyalar.",
+    "soru": "Bu cümleyi iki kelimeye indirsen hangileri kalır?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Önce yalnız göz gezdirmeyle çalışsın.",
-   "zengin": "Bir bilgi metni için kendi soru listesini hazırlasın."
+   "destek": "Anahtar kelimeyi önce birlikte belirleyin, sonra arasın.",
+   "zengin": "Aynı deneyi sözlükte yapıp harf sırasının işini nasıl kolaylaştırdığını yazsın."
   },
-  "olcme": "Amaca uygun strateji seçiyor mu?"
- }
+  "olcme": "**3** Sürelerini kaydeder, amaca göre yol seçer, bir hata kaynağı söyler. **2** Kaydeder ama hangi durumda hangi yolu seçeceği belirsizdir. **1** Ölçüm eksiktir ya da öğüdü ölçüme dayanmaz.",
+  "kabul": [
+   "Göz gezdirmenin daha uzun sürdüğü sonuç, kaydıyla birlikte"
+  ]
+ },
+ "etk_sinifi": "E4"
 }

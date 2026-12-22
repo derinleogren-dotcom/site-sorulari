@@ -4,18 +4,18 @@
  "kod": "HB.1.3.1",
  "no": "01",
  "kazanim": "Ailenin özelliklerini ifade edebilme",
- "baslik": "Benim Ailem",
+ "baslik": "Ailemiz Kaç Kişi?",
  "sure": "2 ders saati",
- "bicim": "bireysel",
+ "bicim": "ikili",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Ece’nin ailesinde kaç kişi var? Say, kutuya yaz.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V01.png",
-    "gyuk": 30,
+    "ikon": "yaz",
+    "yonerge": "Her satırda bir çocuğun ailesi var. Kişileri say, sayıları yaz.",
+    "gorsel": "gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V04.png",
+    "gyuk": 72,
+    "cevap": "Ece 3, Kerem 5, Ayşe 4, Yusuf 6",
     "alt": [
      {
       "tip": "kutular",
@@ -25,128 +25,144 @@
          {
           "cevap": "3"
          }
-        ]
-       }
-      ]
-     }
-    ],
-    "cevap": "3"
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Kerem’in ailesinde kaç kişi var? Say, kutuya yaz.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V02.png",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
+        ],
+        "ok": false,
+        "on": "Ece:"
+       },
        {
         "degerler": [
          {
           "cevap": "5"
          }
-        ]
+        ],
+        "ok": false,
+        "on": "Kerem:"
+       },
+       {
+        "degerler": [
+         {
+          "cevap": "4"
+         }
+        ],
+        "ok": false,
+        "on": "Ayşe:"
+       },
+       {
+        "degerler": [
+         {
+          "cevap": "6"
+         }
+        ],
+        "ok": false,
+        "on": "Yusuf:"
        }
-      ]
+      ],
+      "yan": true
      }
-    ],
-    "cevap": "5"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "eslestir",
-    "yonerge": "Kerem’in aile ağacına bak. Kerem’in dedesini ve ninesini yeşile, annesini ve babasını sarıya boya.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V03.png",
-    "gyuk": 44,
-    "cevap": "Üst sıra (dede, nine) yeşil · Orta sıra (baba, anne) sarı"
+    ]
    },
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Ailelerimiz kaç kişi? En kalabalık aileyi daire içine al. En az kişili aileye ✗ koy.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V04.png",
-    "gyuk": 40,
-    "cevap": "En kalabalık: Yusuf (6) · En az: Ece (3)"
+    "yonerge": "İki aileye bak. Kerem’in evinde olup Ece’nin evinde olmayan kişileri çevrele.",
+    "gorseller": [
+     {
+      "yol": "gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V01.png",
+      "etiket": "Ece’nin ailesi"
+     },
+     {
+      "yol": "gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V02.png",
+      "etiket": "Kerem’in ailesi"
+     }
+    ],
+    "gsutun": 50,
+    "gyuk": 58,
+    "cevap": "Kerem’in dedesi ve ninesi çevrelenir."
+   },
+   {
+    "tip": "metin",
+    "ikon": "konus",
+    "yonerge": "Dört aileyi düşün. Bütün aileler aynı mı? Bulduğunu arkadaşına söyle.",
+    "cevap": "Aileler aynı değildir; kişi sayısı ve kişiler değişebilir. Hepsi ailedir. (Sözlü yanıt)",
+    "metin": "Söze şöyle başla: **“Aileler…”**"
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Ayşe ailesiyle ne yapıyor? Senin ailenle yaptıklarını ✓ ile işaretle.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/1/HB.1.3.1/HB.1.3.1_V05.png",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Piknik yaparız."
-       },
-       {
-        "metin": "Birlikte yemek yeriz."
-       },
-       {
-        "metin": "Oyun oynarız."
-       },
-       {
-        "metin": "Kitap okuruz."
-       }
-      ]
-     }
-    ],
-    "cevap": "Ayşe ailesiyle piknik yapıyor. (İşaretlemeler öğrenciye özgü.)"
-   },
-   {
     "tip": "cizim",
-    "ikon": "grup",
-    "rozet": "Ailemle",
-    "yonerge": "Ailenin resmini çiz. Ailende kaç kişi olduğunu say, kutuya yaz.",
-    "yuk": 46,
+    "ikon": "ciz",
+    "yonerge": "Senin ailende kimler var? Çiz ve say.",
+    "cevap": "Öğrenciye özgü.",
+    "yuk": 88,
     "etiket": "Benim ailem",
     "alt": [
      {
       "tip": "kutular",
       "satirlar": [
        {
-        "on": "Ailemde",
         "degerler": [
          {
           "cevap": "Öğrenciye özgü"
          }
-        ]
+        ],
+        "ok": false,
+        "on": "Ailemde"
        }
-      ]
+      ],
+      "yan": true
      }
+    ]
+   },
+   {
+    "tip": "adimlar",
+    "ikon": "grup",
+    "yonerge": "Parmak kuklalarıyla ailemizi anlatalım.",
+    "cevap": "Örnek: Biz dört kişiyiz, siz üç kişisiniz. İkimiz de piknik yaparız.",
+    "adimlar": [
+     "Her parmağına küçük bir yüz çiz. Her yüz ailenden biri olsun.",
+     "Kuklaları konuştur: Birlikte ne yapmayı seversiniz?",
+     "Arkadaşının ailesiyle aynı ve farklı bir şey bulun."
     ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Ailemdeki kişileri söyleyebiliyorum.",
-  "Ailemizin kaç kişi olduğunu biliyorum.",
-  "Ailemle birlikte yaptıklarımızı anlatabiliyorum."
+  "Ailemdeki kişileri söylerim.",
+  "Ailemle neler yaptığımızı anlatırım.",
+  "Ailelerin farklı olabileceğini bilirim."
  ],
  "ogretmen": {
-  "amac": "Öğrenci ailesindeki bireyleri tanıtır, aile büyüklüklerinin farklı olabileceğini fark eder ve ailesiyle yaptığı etkinlikleri anlatır.",
+  "amac": "Öğrenci örneklerden ailelerin kişi sayısı ve kişileri bakımından farklı olabileceğini çıkarır, kendi ailesini tanıtır.",
   "materyal": [
    "Boya kalemleri",
-   "İsteyen öğrenciler için aile fotoğrafı"
+   "Yıkanabilir kalem ya da kâğıttan parmak yüzükleri"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun. Her ailenin farklı olduğunu, hiçbir ailenin daha iyi olmadığını vurgulayın.",
-   "1-2. görevde iki aileyi karşılaştırın: kimler var, kaç kişi?",
-   "3. görevde aile ağacındaki çizgileri parmakla izletin.",
-   "4. görevde simgeleri birlikte sayın.",
-   "6. görevde ailesini anlatmak istemeyen öğrenciyi zorlamayın; sevdiği bir yakınını çizebilir."
+   "1. sınıf öğrencisi henüz okuyamaz; bütün yönergeleri siz okuyun, resimdeki yeri parmakla gösterin.",
+   "Her öğrencinin ailesi farklıdır. Anne ya da babasıyla yaşamayan, koruyucu ailede kalan öğrenciyi düşünerek “birlikte yaşadığın, seni seven kişiler” deyin.",
+   "1. görevde satırdaki bütün başlar sayılır; soldaki yuvarlak resim ailenin çocuğunu tanıtır, ayrıca sayılmaz.",
+   "2. görevde dede ve nineyi öğrenciler adlandırsın.",
+   "3. görevde sonucu öğrenciler kurar; “En iyi aile hangisi?” gibi karşılaştırma yapmayın.",
+   "4 ve 5. görev, öğrencinin kendi ailesi ile arkadaşının ailesini iki yeni örnek olarak kullanır. Anlatmak istemeyeni zorlamayın."
   ],
   "farklilastirma": {
-   "destek": "Sayma görevlerinde parmakla dokunarak saydırın.",
-   "zengin": "Öğrenci ailesindeki büyüklerin adlarını ve onlarla yaptığı bir şeyi anlatsın."
+   "destek": "Ailesinden yalnız iki kişiyi çizip tanıtsın.",
+   "zengin": "Dede, nine, hala, dayı gibi akrabalarından birini tanıtsın."
   },
-  "olcme": "Öğrenci ailesindeki bireyleri ve sayısını söyleyebiliyor mu? Ailelerin farklı olabileceğini kabul ediyor mu?"
- }
+  "olcme": "Öğrenci ailesindeki kişileri söyleyebiliyor mu? Farklı aileden saygıyla söz ediyor mu? Birlikte yapılan bir işi anlatıyor mu?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Her ailede anne, baba ve çocuk olması gerektiğini sanır.",
+    "soru": "Ninesiyle yaşayan bir çocuğun ailesi yok mu?"
+   },
+   {
+    "yanilgi": "Ailesini sayarken kendini unutur.",
+    "soru": "Sen de o evde yaşıyor musun?"
+   }
+  ],
+  "kabul": [
+   "Öğrenci birlikte yaşamadığı yakınlarını ya da evdeki hayvanını çizmek isteyebilir; kişi sayısını nasıl saydığını sorun."
+  ]
+ },
+ "etk_sinifi": "E2"
 }

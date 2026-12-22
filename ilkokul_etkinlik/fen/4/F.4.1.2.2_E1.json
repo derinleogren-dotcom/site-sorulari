@@ -7,218 +7,148 @@
  "baslik": "Gece, Gündüz ve Yıl",
  "sure": "2 ders saati",
  "bicim": "grup",
+ "etk_sinifi": "E4",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "deney",
-    "yonerge": "Karanlık sınıfta lamba Güneş’i, küre Dünya’yı gösteriyor. Kürede kırmızı ve mavi iki nokta var. Tabloyu doldur.",
+    "yonerge": "Lamba Güneş, küre Dünya olsun. Küreye resimdeki gibi karşılıklı iki nokta yapıştır.",
+    "rozet": "Grup",
     "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.1.2.2/F.4.1.2.2_V01.png",
-    "gyuk": 40,
+    "gyuk": 52,
     "alt": [
      {
-      "tip": "tablo",
-      "baslik": [
-       "",
-       "Işık alıyor mu?",
-       "Orada gece mi, gündüz mü?"
-      ],
-      "satir_yuk": 9,
-      "satirlar": [
-       [
-        "Kırmızı nokta",
-        {
-         "cevap": "Evet"
-        },
-        {
-         "cevap": "Gündüz"
-        }
-       ],
-       [
-        "Mavi nokta",
-        {
-         "cevap": "Hayır"
-        },
-        {
-         "cevap": "Gece"
-        }
-       ]
-      ]
+      "tip": "metin",
+      "metin": "⚠ <b>Güvenlik:</b> Lambanın ampulüne dokunma, ısınabilir. Işığa doğrudan bakma. Karanlıkta yürüme, kabloya basma."
      },
      {
       "tip": "metin",
-      "metin": "Küreyi kendi ekseni çevresinde yarım tur döndürürsek kırmızı noktada ne olur? Yaz."
+      "metin": "<b>Tahminim:</b> Küreyi yarım tur döndürürsem kırmızı nokta:"
+     },
+     {
+      "tip": "yazi",
+      "satir": 1,
+      "cevap": "Öğrenciye özgü. Örn. Karanlıkta kalır."
      }
-    ],
-    "cevap": "Yarım tur dönünce kırmızı nokta karanlıkta kalır, orada gece olur.",
-    "satir": 1
+    ]
    },
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Aynı ev, bir günün farklı zamanlarında çizildi ama resimler karışmış. Sabahtan başlayarak harfleri sırala.",
-    "gyuk": 24,
-    "gsutun": 25,
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.1.2.2/F.4.1.2.2_V02.png",
-      "kirp": [
-       0,
-       0,
-       0.25,
-       1
-      ],
-      "etiket": "A"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.1.2.2/F.4.1.2.2_V02.png",
-      "kirp": [
-       0.25,
-       0,
-       0.5,
-       1
-      ],
-      "etiket": "B"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.1.2.2/F.4.1.2.2_V02.png",
-      "kirp": [
-       0.5,
-       0,
-       0.75,
-       1
-      ],
-      "etiket": "C"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.1.2.2/F.4.1.2.2_V02.png",
-      "kirp": [
-       0.75,
-       0,
-       1,
-       1
-      ],
-      "etiket": "D"
-     }
+    "tip": "tablo",
+    "ikon": "yaz",
+    "yonerge": "Küreyi yavaşça döndür, her durakta dur. Noktanın <b>aydınlık</b> mı, <b>karanlık</b> mı olduğunu kaydet.",
+    "satir_yuk": 12,
+    "baslik": [
+     "Durak",
+     "Geçen süre",
+     "Kırmızı nokta",
+     "Mavi nokta"
     ],
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "ok": true,
-        "degerler": [
-         {
-          "cevap": "B"
-         },
-         {
-          "cevap": "D"
-         },
-         {
-          "cevap": "A"
-         },
-         {
-          "cevap": "C"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "cevap": "B (sabah) → D (öğle) → A (akşam) → C (gece)"
+    "satirlar": [
+     [
+      "Başlangıç",
+      "0 saat",
+      {
+       "cevap": "Aydınlık"
+      },
+      {
+       "cevap": "Karanlık"
+      }
+     ],
+     [
+      "Yarım tur",
+      {
+       "cevap": "12 saat"
+      },
+      {
+       "cevap": "Karanlık"
+      },
+      {
+       "cevap": "Aydınlık"
+      }
+     ],
+     [
+      "Tam tur",
+      "24 saat",
+      {
+       "cevap": "Aydınlık"
+      },
+      {
+       "cevap": "Karanlık"
+      }
+     ]
+    ]
+   },
+   {
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "Tablona bakarak açıkla: Kırmızı noktada yaşayan biri için gece ve gündüz nasıl oluşur?",
+    "satir": 2,
+    "cevap": "Dünya kendi ekseni çevresinde döner. Nokta Güneş’e bakınca gündüz, öbür yana geçince gece olur."
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Ece 8 yaşından 9 yaşına girdi. Bu sürede Dünya, Güneş’in çevresinde kaç tur dolandı? Dolanma hareketi hangi zaman birimini oluşturur?",
+    "ikon": "gozle",
+    "yonerge": "Pastalardaki mumları say. İki doğum günü arasında Dünya hangi hareketi yaptı, kaç tur tamamladı?",
     "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.1.2.2/F.4.1.2.2_V07.png",
-    "gyuk": 30,
+    "gyuk": 42,
     "satir": 2,
-    "cevap": "1 tur dolandı. Dolanma hareketi 1 yılı oluşturur."
+    "cevap": "İlk pastada 8, ikincide 9 mum var; 1 yıl geçmiş. Dünya, Güneş’in çevresinde 1 tur dolandı."
    },
    {
     "tip": "tablo",
     "ikon": "yaz",
-    "yonerge": "Tabloyu doldur.",
-    "satir_yuk": 10,
+    "yonerge": "Kendi yaşını kullanarak hesapla. Son sütuna hesabının dayandığı hareketi yaz.",
+    "satir_yuk": 13,
     "baslik": [
-     "Dünya’nın hareketi",
-     "Bir tur süresi",
-     "Sonucunda ne olur?"
+     "Soru",
+     "Yanıtım",
+     "Dayandığım hareket"
     ],
     "satirlar": [
      [
-      "Dönme",
+      "Doğduğundan beri Dünya, Güneş’in çevresinde kaç tur dolandı?",
       {
-       "cevap": "1 gün (24 saat)"
+       "cevap": "Örn. 9 yaşındaysa 9 tur"
       },
       {
-       "cevap": "Gece ve gündüz oluşur."
+       "cevap": "Dolanma: 1 tur 1 yıl"
       }
      ],
      [
-      "Dolanma",
+      "Son bir haftada Dünya kendi çevresinde kaç tur döndü?",
       {
-       "cevap": "1 yıl (365 gün)"
+       "cevap": "7 tur"
       },
       {
-       "cevap": "Yıl oluşur."
+       "cevap": "Dönme: 1 tur 1 gün"
       }
      ]
-    ],
-    "cevap": "Dönme: 1 gün, gece-gündüz · Dolanma: 1 yıl, yıl"
+    ]
    },
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Bazı canlılar gündüz, bazıları gece etkindir. Dünya dönmeseydi bu canlılar için ne değişirdi?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.1.2.2/F.4.1.2.2_V11.png",
-    "gyuk": 26,
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Küçük kardeşine modelini kullanarak yanıt ver. Sözündeki yanlışı kırmadan düzelt.",
+    "balon": "Kardeşin: “Akşam olunca Güneş evine gidip uyuyor.”",
     "satir": 3,
-    "cevap": "Gece ve gündüz birbirini izlemezdi. Bir yer hep aydınlık, bir yer hep karanlık kalırdı; canlıların uyku ve beslenme düzeni bozulurdu."
+    "cevap": "Örnek: Güneş bir yere gitmiyor. Dünya döndüğü için bizim olduğumuz yer Güneş’e sırtını dönüyor, o zaman gece oluyor."
    },
    {
-    "tip": "adimlar",
-    "genislik": "yarim",
-    "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Dünya ol! Bir arkadaşınız Güneş olsun, siz Dünya.",
-    "adimlar": [
-     "Güneş’e yüzünüz dönükken “Gündüz!” deyin.",
-     "Yavaşça kendi çevrenizde dönün; sırtınız dönünce “Gece!” deyin.",
-     "Dönmeye devam ederek Güneş’in çevresinde bir tur yürüyün: “Bir yıl geçti!”"
-    ],
-    "cevap": "Öğrenciler dönmeyi gece-gündüzle, dolanmayı yılla doğru ilişkilendirir."
-   },
-   {
-    "tip": "dy",
-    "ikon": "isaretle",
-    "yonerge": "Doğru ifadeler için D, yanlış ifadeler için Y harfini daire içine al.",
-    "ifadeler": [
-     {
-      "ifade": "Gece ve gündüz, Dünya’nın dönme hareketi sonucunda oluşur.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Güneş, Dünya’nın çevresinde döndüğü için gece ve gündüz olur.",
-      "cevap": "Y"
-     },
-     {
-      "ifade": "Dünya’nın bir yarısında gündüz yaşanırken diğer yarısında gece yaşanır.",
-      "cevap": "D"
-     }
-    ],
-    "duzeltme": "2. Gece ve gündüz, Dünya’nın kendi ekseni çevresinde dönmesiyle oluşur."
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "Modelin gerçek Dünya’dan hangi yönleriyle farklı? İki fark yaz.",
+    "satir": 2,
+    "cevap": "Örnek: Lamba Güneş’ten çok küçük. Küreyi ben döndürüyorum, Dünya kendisi döner. Modelde bir tur birkaç saniye, gerçekte 24 saat sürer."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Gece ve gündüzün nasıl oluştuğunu açıklayabiliyorum.",
-  "Dolanma hareketinin yılı oluşturduğunu biliyorum.",
-  "Dünya’nın hareketlerini bir modelle gösterebiliyorum."
+  "Gece ve gündüzün nasıl oluştuğunu modelle gösterebiliyorum.",
+  "Bir yılın nasıl oluştuğunu açıklayabiliyorum.",
+  "Modelimin gerçekten farkını söyleyebiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci Dünya’nın dönme hareketi sonucunda gece ve gündüzün, dolanma hareketi sonucunda yılın oluştuğunu açıklar.",
@@ -228,16 +158,43 @@
    "Perdeler (sınıfı karartmak için)"
   ],
   "uygulama": [
-   "“Dün sabahtan bu sabaha kadar Dünya ne yaptı?” sorusuyla başlayın.",
-   "1. görevi sınıfı karartıp lamba-küre modeliyle gösterin; noktalara yapışkan etiket koyun. Lambaya dokunulmamasını hatırlatın.",
-   "2. görevde gökyüzünün rengine ve Güneş’in yüksekliğine dikkat çektirin.",
-   "3-4. görevlerde yaş günü ile bir yıl arasındaki ilişkiyi kurun. Program gereği mevsimlere girmeyin.",
-   "6. görevi sınıf ortasında 3-4 çift halinde yaptırın; Güneş olan öğrenciyi sabit tutun."
+   "1. görevde sınıfı karartıp lambayı siz yakın. Tahmin deneyden önce yazılsın.",
+   "2. görevde lamba sabit kalsın, yalnız küre dönsün. 3. görevde açıklama tablodaki gözleme dayansın.",
+   "4. görevde önce mumları saydırın. Program gereği mevsimlere girmeyin.",
+   "5. görevde doğum gününü henüz kutlamamış öğrenci tamamladığı yaşı yazsın.",
+   "6 ve 7. görevleri bireysel yazdırın; birkaç yanıtı okutun."
   ],
   "farklilastirma": {
    "destek": "Öğrenci el feneri ve topla kendi modelini kurup gündüz ve gece olan yeri parmağıyla göstersin.",
    "zengin": "Öğrenci Türkiye’de gündüzken gece yaşanan bir ülkeyi küre üzerinde bulsun."
   },
-  "olcme": "Öğrenci “Güneş Dünya’nın çevresinde döner” yanılgısını sürdürüyor mu? Dönme-gece/gündüz ve dolanma-yıl eşleşmesini karıştırıyor mu?"
+  "olcme": "3 = Gözlemini doğru kaydeder; gece-gündüzü dönmeye, yılı dolanmaya bağlayarak açıklar. 2 = Kaydı doğrudur, açıklamada bir bağlantı eksiktir. 1 = Kaydı yardımla tamamlar.",
+  "yanilgilar": [
+   {
+    "yanilgi": "Gece olunca Güneş söner ya da saklanır.",
+    "soru": "Modelde lamba hiç sönmedi; kırmızı nokta neden karanlıkta kaldı?"
+   },
+   {
+    "yanilgi": "Gece her yerde aynı anda olur.",
+    "soru": "Kırmızı nokta karanlıktayken mavi nokta nasıldı?"
+   },
+   {
+    "yanilgi": "Dolanma gece ve gündüzü oluşturur.",
+    "soru": "Güneş’in çevresinde bir tur ne kadar sürüyor?"
+   }
+  ],
+  "kabul": [
+   "3. görevde “Dünya dönünce ışık alan taraf değişir.”",
+   "7. görevde boyut, uzaklık, süre ya da döndüren kişiyle ilgili her doğru fark."
+  ],
+  "cevaplar": [
+   "Öğrenciye özgü. Örn. Karanlıkta kalır.",
+   "Başlangıç: Aydınlık / Karanlık · Yarım tur: 12 saat / Karanlık / Aydınlık · Tam tur: Aydınlık / Karanlık",
+   "Dünya kendi ekseni çevresinde döner. Nokta Güneş’e bakınca gündüz, öbür yana geçince gece olur.",
+   "İlk pastada 8, ikincide 9 mum var; 1 yıl geçmiş. Dünya, Güneş’in çevresinde 1 tur dolandı.",
+   "Doğduğundan beri Dünya, Güneş’in çevresinde kaç tur dolandı?: Örn. 9 yaşındaysa 9 tur / Dolanma: 1 tur 1 yıl · Son bir haftada Dünya kendi çevresinde kaç tur döndü?: 7 tur / Dönme: 1 tur 1 gün",
+   "Örnek: Güneş bir yere gitmiyor. Dünya dönünce bizim yerimiz karanlıkta kalıyor, gece oluyor.",
+   "Örnek: Lamba Güneş’ten çok küçük. Küreyi ben döndürüyorum, Dünya kendisi döner."
+  ]
  }
 }

@@ -7,126 +7,83 @@
  "baslik": "Hâllerin Özellikleri",
  "sure": "2 ders saati",
  "bicim": "deney",
+ "etk_sinifi": "E6",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Kutular katı, sıvı ve gaz hâlindeki maddelerin taneciklerini gösteriyor. Her kutunun altına hâlini yaz.",
-    "gyuk": 28,
-    "gsutun": 33.3,
-    "bos_en": 28,
+    "ikon": "deney",
+    "yonerge": "Üç istasyonu gez. Her birinde katı, sıvı ya da gazın nasıl davrandığını gözle, tabloya yaz.",
+    "rozet": "Grup",
+    "gyuk": 30,
+    "gsutun": 100,
     "gorseller": [
      {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V01.png",
-      "kirp": [
-       0,
-       0,
-       0.3333,
-       1
-      ],
-      "etiket": "A ",
-      "bos": true,
-      "cevap": " gaz"
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V02.png",
+      "etiket": "1. istasyon: Kum, su ve hava dolu şırıngalar itiliyor."
      },
      {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V01.png",
-      "kirp": [
-       0.3333,
-       0,
-       0.6667,
-       1
-      ],
-      "etiket": "B ",
-      "bos": true,
-      "cevap": " katı"
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V03.png",
+      "etiket": "2. istasyon: Su geniş kaba, sonra yine silindire boşaltılıyor."
      },
      {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V01.png",
-      "kirp": [
-       0.6667,
-       0,
-       1,
-       1
-      ],
-      "etiket": "C ",
-      "bos": true,
-      "cevap": " sıvı"
+      "yol": "gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V06.png",
+      "etiket": "3. istasyon: Tahta blok ve su eğik tepside."
      }
     ],
-    "cevap": "A gaz (tanecikler çok uzak) · B katı (tanecikler sıkı ve düzenli) · C sıvı (tanecikler yakın, düzensiz)"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "deney",
-    "rozet": "Deney",
-    "yonerge": "Ucu kapalı üç şırıngada kum, su ve hava var. Pistonlar itildi. Tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V02.png",
-    "gyuk": 30,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "Şırınga",
-       "Hâli",
-       "Sıkıştı mı?"
+       "İstasyon",
+       "Ne gördüm?",
+       "Ne anladım?"
       ],
-      "satir_yuk": 9,
+      "satir_yuk": 15,
       "satirlar": [
        [
-        "Kum",
+        "1",
         {
-         "cevap": "Katı"
+         "cevap": "Hava sıkıştı; kum ve su sıkışmadı."
         },
         {
-         "cevap": "Hayır"
+         "cevap": "Gazlar sıkıştırılabilir."
         }
        ],
        [
-        "Su",
+        "2",
         {
-         "cevap": "Sıvı"
+         "cevap": "Suyun şekli değişti, çentiği aynı kaldı."
         },
         {
-         "cevap": "Hayır"
+         "cevap": "Sıvının hacmi belirli, şekli kabına göre."
         }
        ],
        [
-        "Hava",
+        "3",
         {
-         "cevap": "Gaz"
+         "cevap": "Tahta kaldı, su aktı."
         },
         {
-         "cevap": "Evet"
+         "cevap": "Sıvı akar; katının şekli bellidir."
         }
        ]
       ]
      }
     ],
-    "cevap": "Kum ve su sıkışmadı; hava sıkıştı. Gazlar sıkıştırılabilir."
+    "cevap": "1: Hava sıkıştı. 2: Suyun hacmi değişmedi, şekli değişti. 3: Su aktı, tahta akmadı."
    },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Silindirdeki su geniş bir kaba, sonra yeniden silindire döküldü. Su aynı çentiğe geldi. Suyun şekli ve hacmi için ne söyleyebilirsin?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V03.png",
-    "gyuk": 22,
-    "satir": 2,
-    "cevap": "Suyun şekli konduğu kaba göre değişti ama hacmi değişmedi. Sıvıların belirli hacmi vardır, belirli şekli yoktur."
-   }
-  ],
-  [
    {
     "tip": "tablo",
     "ikon": "yaz",
-    "yonerge": "Öğrendiklerine göre tabloyu “evet” ya da “hayır” yazarak doldur.",
-    "satir_yuk": 9,
+    "yonerge": "Gözlemlerini birleştir. “Evet” ya da “hayır” yaz; emin olamadığında istasyona geri dön.",
+    "satir_yuk": 10,
     "baslik": [
      "Hâl",
-     "Belirli şekli var mı?",
-     "Belirli hacmi var mı?",
+     "Şekli belirli mi?",
+     "Hacmi belirli mi?",
      "Akar mı?",
-     "Sıkıştırılabilir mi?"
+     "Sıkışır mı?"
     ],
     "satirlar": [
      [
@@ -168,81 +125,171 @@
        "cevap": "Hayır"
       },
       {
-       "cevap": "Evet (yayılır)"
+       "cevap": "Evet"
       },
       {
        "cevap": "Evet"
       }
      ]
-    ],
-    "cevap": "Katı: şekil ✓ hacim ✓ · Sıvı: hacim ✓ akar ✓ · Gaz: akar/yayılır ✓ sıkışır ✓"
-   },
+    ]
+   }
+  ],
+  [
    {
     "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Musluk açılınca gaz ne yaptı? Bu, gazların hangi özelliğini gösterir?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V04.png",
-    "gyuk": 20,
-    "satir": 3,
-    "cevap": "İki kaba da yayıldı. Gazlar bulundukları kabın tamamını doldurur, belirli hacimleri yoktur."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Eğik tepside tahta blok yerinde kaldı, su aktı. Neden?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V06.png",
-    "gyuk": 20,
-    "satir": 3,
-    "cevap": "Tahta katıdır, belirli şekli vardır ve akmaz. Su sıvıdır, akar."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Bir öğrenci maddeleri hâllerine göre kutulara koydu. Bir madde yanlış kutuda. Bul ve doğru kutusunu yaz. (Dikkat: aksa da tanecikleri katıdır!)",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V08.png",
-    "gyuk": 28,
-    "satir": 1,
-    "cevap": "Kum, sıvı kutusunda yanlış yerde. Kum katıdır; küçük taneleri olduğu için akıyormuş gibi görünür."
-   },
-   {
-    "tip": "adimlar",
     "ikon": "grup",
+    "yonerge": "Tanecik dansı! Kutulardaki taneleri arkadaşlarınla canlandır, hangi hâl olduğunu altına yaz.",
     "rozet": "Grup",
-    "yonerge": "Tanecik dansı! Sınıfta tanecik olun ve öğretmeninizin söylediği hâli canlandırın.",
-    "adimlar": [
-     "Katı: Omuz omuza sıkı durun, yerinizde hafifçe sallanın.",
-     "Sıvı: Birbirinize yakın kalarak yavaşça aranızdan kayın.",
-     "Gaz: Bütün sınıfa dağılın, hızlıca hareket edin."
+    "gyuk": 32,
+    "gsutun": 33.3,
+    "bos_en": 30,
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V01.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "etiket": "A",
+      "bos": true,
+      "cevap": " gaz"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V01.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       1.0
+      ],
+      "etiket": "B",
+      "bos": true,
+      "cevap": " katı"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V01.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "etiket": "C",
+      "bos": true,
+      "cevap": " sıvı"
+     }
     ],
-    "cevap": "Öğrenciler tanecik düzenini doğru canlandırır."
+    "cevap": "A gaz (taneler uzak) · B katı (taneler sıkı ve düzenli) · C sıvı (taneler yakın, düzensiz)"
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "dusun",
+    "yonerge": "Maddeleri kutulayan öğrenci bir yanlış yapmış. Bul, doğru kutuyu nedeniyle yaz.",
+    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.3.1/F.4.4.3.1_V08.png",
+    "gyuk": 40,
+    "satir": 2,
+    "cevap": "Kum, sıvı kutusunda duruyor; katı kutusuna konmalı. Tek bir kum tanesinin şekli bellidir, kaba göre değişmez."
+   },
+   {
+    "tip": "tablo",
+    "ikon": "konus",
+    "yonerge": "Çıkış bileti: Evdeki üç maddeyi yaz. Hâlini ve bunu hangi özelliğinden anladığını belirt.",
+    "satir_yuk": 11,
+    "baslik": [
+     "Madde",
+     "Hâli",
+     "Nereden anladım?"
+    ],
+    "satirlar": [
+     [
+      {
+       "cevap": "Örn. kaşık"
+      },
+      {
+       "cevap": "Katı"
+      },
+      {
+       "cevap": "Şekli değişmiyor."
+      }
+     ],
+     [
+      {
+       "cevap": "Örn. zeytinyağı"
+      },
+      {
+       "cevap": "Sıvı"
+      },
+      {
+       "cevap": "Akıyor, şişenin şeklini alıyor."
+      }
+     ],
+     [
+      {
+       "cevap": "Örn. bisiklet lastiğindeki hava"
+      },
+      {
+       "cevap": "Gaz"
+      },
+      {
+       "cevap": "Sıkışıyor, her yeri dolduruyor."
+      }
+     ]
+    ],
+    "cevap": "Öğrenciye özgü; üç hâlden de birer örnek beklenir."
    }
   ]
  ],
  "oz_degerlendirme": [
   "Katı, sıvı ve gazın özelliklerini karşılaştırabiliyorum.",
-  "Gazların sıkıştırılabildiğini deneyle gösterebiliyorum.",
-  "Taneli katıların sıvı olmadığını açıklayabiliyorum."
+  "Gözlemlerimi tek tabloda birleştirebiliyorum.",
+  "Bir maddenin hâlini özelliğinden anlayabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci katı, sıvı ve gazların şekil, hacim, akışkanlık ve sıkıştırılabilirlik özelliklerini deney ve modellerle karşılaştırır.",
   "materyal": [
-   "Ucu kapalı (iğnesiz) üç şırınga: kum, su, hava",
-   "Dereceli silindir ve geniş kap, su",
+   "Ucu kapalı, iğnesiz üç şırınga: kum, su, hava",
+   "Dereceli silindir, geniş kap, su, bez",
    "Eğik tepsi, tahta blok"
   ],
   "uygulama": [
    "Bir taş, bir bardak su ve bir balon gösterip “Üçünün ortak ve farklı yanları neler?” diye sorun.",
-   "2. görevi iğnesiz şırıngalarla yaptırın.",
-   "4. görevdeki tabloyu tahtada birlikte tamamlayın.",
-   "7. görevde kum ve un gibi taneli katılarla ilgili yanılgıyı düzeltin.",
-   "8. görevi sınıfın ortasında boşluk açarak yapın; hareketli bölümde çarpışmalara dikkat edin."
+   "1. görevde üç istasyonu önceden kurun. Şırıngalar iğnesiz ve ucu kapalı olsun; yere dökülen su hemen silinsin. Gruplar 5’er dakikada yer değiştirsin.",
+   "2. görevde her yanıt için “Bunu hangi istasyonda gördün?” diye sorun. Gazın hacmi için kokunun odaya yayılmasını hatırlatın.",
+   "3. görevde 6-8 kişilik gruplar A, B ve C kutularını sırayla canlandırsın; çarpışmamaları için alan açın.",
+   "4. görevde un ve şekeri de örnek gösterebilirsiniz.",
+   "5. görevi ders sonunda toplayıp değerlendirin."
   ],
   "farklilastirma": {
    "destek": "Tanecik kutularını gerçek bilyelerle (sıkı, gevşek, dağınık) canlandırın.",
-   "zengin": "Öğrenci evde bir gazın yayılmasına örnek bulup (kolonya, yemek kokusu) açıklasın."
+   "zengin": "Öğrenci evde bir gazın yayılmasına örnek bulup (yemek kokusu gibi) kokunun hangi odalara ne kadar sürede ulaştığını kaydetsin."
   },
-  "olcme": "Öğrenci hâlleri dört özellikle karşılaştırabiliyor mu? Kum gibi taneli katıları sıvı sanıyor mu?"
+  "olcme": "3 = Üç hâli dört özellikle doğru karşılaştırır, çıkış biletindeki her karara neden yazar. 2 = Bir iki özellikte yanılır ya da bir nedeni eksik bırakır. 1 = Hâlleri adlandırır, özellikle ilişkilendiremez.",
+  "yanilgilar": [
+   {
+    "yanilgi": "Kum aktığı için sıvıdır.",
+    "soru": "Tek bir kum tanesini başka kaba koyunca şekli değişir mi?"
+   },
+   {
+    "yanilgi": "Sıvı geniş kaba konunca azalır.",
+    "soru": "Su yeniden silindire dökülünce hangi çentiğe geldi?"
+   },
+   {
+    "yanilgi": "Havanın yer kapladığı söylenemez, şırınga boştur.",
+    "soru": "Pistonu sonuna kadar itebildin mi? Seni ne durdurdu?"
+   }
+  ],
+  "kabul": [
+   "Gazın akması için “yayılır” yanıtı.",
+   "Çıkış biletinde “dokununca sert” gibi doğru ama ek özellikler."
+  ],
+  "cevaplar": [
+   "1: Hava sıkıştı. 2: Suyun hacmi değişmedi, şekli değişti. 3: Su aktı, tahta akmadı.",
+   "Katı: Evet / Evet / Hayır / Hayır · Sıvı: Hayır / Evet / Evet / Hayır · Gaz: Hayır / Hayır / Evet / Evet",
+   "A gaz (taneler uzak) · B katı (taneler sıkı ve düzenli) · C sıvı (taneler yakın, düzensiz)",
+   "Kum, sıvı kutusunda duruyor; katı kutusuna konmalı. Tek bir kum tanesinin şekli bellidir, kaba göre değişmez.",
+   "Öğrenciye özgü; üç hâlden de birer örnek beklenir."
+  ]
  }
 }

@@ -3,51 +3,55 @@
  "kod": "T.Y.2.5",
  "no": "18",
  "kazanim": "Yazma sürecini değerlendirebilme",
- "baslik": "Yazımı Gözden Geçiriyorum",
+ "baslik": "Mektup Yola Çıkıyor",
  "sayfalar": [
   [
    {
     "tip": "metin",
     "ikon": "oku",
-    "yonerge": "Kerem bir mektup yazdı. Oku.",
-    "metin": "sevgili dedeciğim<br>nasılsın. ben çok iyiyim Okulda yeni arkadaşlarım var. dün parkta top oynadık Seni çok özledim. yaz tatilinde köye geleceğim.<br>torunun kerem"
+    "yonerge": "Kerem mektubunu postaya vermeden sana gösterdi. Beş hatayı bul, altını çiz. Mektubu düzelterek yaz.",
+    "metin": "sevgili Dedeciğim,<br>Nasılsın. Ben çok iyiyim. Okulda yeni arkadaşlarım var. dün parkta top oynadık Seni çok özledim. Yaz tatilinde köye geleceğim.<br>Torunun kerem",
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 7,
+      "cevap": "Sevgili Dedeciğim, / Nasılsın? / Dün parkta top oynadık. / Torunun Kerem. (Beş hata: s, ?, d, nokta, k)"
+     }
+    ]
    },
    {
     "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Mektuptaki hataları bul. Altlarını çiz. Kaç hata buldun?",
-    "satir": 1,
-    "cevap": "Hatalar: sevgili (S), nasılsın. (? olmalı), ben (B), iyiyim (nokta eksik), oynadık (nokta eksik), yaz (Y), kerem (K). Toplam 7."
-   },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Mektubu düzelterek yeniden yaz.",
-    "satir": 5,
-    "cevap": "Sevgili Dedeciğim, Nasılsın? Ben çok iyiyim. Okulda yeni arkadaşlarım var. Dün parkta top oynadık. Seni çok özledim. Yaz tatilinde köye geleceğim. Torunun Kerem"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Mektubun bölümleri nereye yazılır? Kutuların içine yaz: **tarih**, **hitap**, **imza**.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.Y.2.3/T.Y.2.3_V04.png",
-    "gyuk": 40,
-    "cevap": "Sağ üst: tarih · Sol üst: hitap · Sağ alt: imza"
+    "ikon": "gozle",
+    "yonerge": "Mektubu şemayla karşılaştır. Kerem hangi bölümü unutmuş? Bu bilgi dedesinin ne işine yarar?",
+    "satir": 2,
+    "cevap": "Sağ üstteki tarihi unutmuş. Dedesi mektubun ne zaman yazıldığını, “dün”ün hangi gün olduğunu anlar.",
+    "gorsel": "gorseller/turkce/2/T.Y.2.3/T.Y.2.3_V04.png",
+    "gyuk": 72
    }
   ],
   [
    {
+    "tip": "cizim",
+    "ikon": "yaz",
+    "yonerge": "Şimdi sen yaz! Uzaktaki bir yakınına gerçek bir mektup yaz. Önce kime, ne anlatacağını düşün.",
+    "yuk": 112,
+    "cevap": "Öğrenciye özgü; tarih, seslenme, en az üç cümle ve ad bulunur.",
+    "etiket": "Mektubum"
+   },
+   {
     "tip": "tablo",
-    "ikon": "isaretle",
-    "yonerge": "Kendi yazını kontrol et. Bir mektup ya da kısa bir yazı yaz, sonra bu listeyle kontrol et.",
+    "ikon": "grup",
+    "yonerge": "Mektubunu bir arkadaşınla değiştir. Arkadaşın baksın, sen düzelt.",
+    "rozet": "İkili",
     "baslik": [
-     "Kontrol listesi",
-     "Evet",
-     "Hayır"
+     "Mektupta var mı?",
+     "Var",
+     "Eklemeli"
     ],
+    "satir_yuk": 8.5,
     "satirlar": [
      [
-      "Cümlelerime büyük harfle başladım.",
+      "Tarih, seslenme ve ad",
       {
        "cevap": ""
       },
@@ -56,7 +60,7 @@
       }
      ],
      [
-      "Cümle sonlarına noktalama işareti koydum.",
+      "Cümle başında ve adlarda büyük harf",
       {
        "cevap": ""
       },
@@ -65,25 +69,7 @@
       }
      ],
      [
-      "Özel adları büyük harfle yazdım.",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "Sözcükler arasında boşluk bıraktım.",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "Yazım okunaklı ve düzenli.",
+      "Cümle sonunda doğru işaret",
       {
        "cevap": ""
       },
@@ -92,71 +78,57 @@
       }
      ]
     ],
-    "satir_yuk": 9,
-    "cevap": "Öğrenciye özgü öz değerlendirme."
-   },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Yazımın en güzel yanı:",
-    "satir": 1,
-    "genislik": "yarim",
-    "cevap": "Öğrenciye özgü"
-   },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Bir dahaki yazımda daha iyi yapacağım şey:",
-    "satir": 1,
-    "genislik": "yarim",
-    "cevap": "Öğrenciye özgü"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Düzenli ve düzensiz iki defter. Senin defterin hangisine benziyor? Neden? Yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.Y.2.3/T.Y.2.3_V02.png",
-    "gyuk": 34,
-    "satir": 2,
-    "cevap": "Öğrenciye özgü; satır düzeni, kenar boşluğu, okunaklılık üzerinden gerekçe."
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Yazı arkadaşım",
-    "adimlar": [
-     "Yazını bir arkadaşınla değiş.",
-     "Arkadaşın yazında beğendiği bir yeri yıldızla işaretlesin.",
-     "Düzeltilecek bir yeri kurşun kalemle nazikçe göstersin."
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 1,
+      "cevap": "Öğrenciye özgü.",
+      "balon": "Bu mektupta en sevdiğim yer:"
+     }
     ],
-    "rozet": "İkili",
-    "cevap": "Gözlem: akranının yazısını kurallara göre değerlendirir."
+    "cevap": "Akran değerlendirmesi; düzeltmeyi yazar kendisi yapar."
    }
   ]
  ],
  "oz_degerlendirme": [
   "Yazımdaki hataları bulup düzeltebiliyorum.",
-  "Yazımı kontrol listesiyle gözden geçiriyorum.",
+  "Mektubun bölümlerini tamamlıyorum.",
   "Arkadaşımın yazısına nazikçe öneri veriyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci kendi ve arkadaşlarının yazılarını yazım, noktalama, düzen ve içerik yönünden değerlendirir; hatalarını düzeltir.",
+  "amac": "Öğrenci bir mektubu yazım, noktalama ve bölümler yönünden değerlendirip düzeltir; kendi mektubunu yazıp gözden geçirir.",
   "materyal": [
-   "Renkli kalem (düzeltme için)"
+   "Renkli kalem (düzeltme için)",
+   "Temiz kâğıt, zarf ve varsa pul"
   ],
   "uygulama": [
-   "Mektuptaki hatalar bilinçlidir; bulduktan sonra sınıfça düzeltin.",
-   "4. görevdeki şemada tarih, hitap ve imza yerleri kesik çizgili kutulardır.",
-   "5. görevdeki kontrol listesini sınıfa asın; her yazı çalışmasının sonunda kullanın.",
-   "9. görevde önce olumlu geri bildirim kuralını hatırlatın."
+   "1. görevdeki beş hata bilinçlidir: sevgili, “Nasılsın.” (soru işareti olmalı), dün, “oynadık”tan sonra nokta, kerem.",
+   "2. görevde tarih, seslenme ve ad kutularını öğrenci mektuptaki yerleriyle eşleştirsin.",
+   "3. görev taslaktır. 4. görevden sonra mektubu temiz kâğıda geçirsin.",
+   "Mektubu zarfa koyup ailesiyle göndersin; cevap gelirse sınıfta paylaşın. Adresi öğrenciden değil, ailesinden isteyin.",
+   "Çıkış bileti: “Bugün mektubumda … düzelttim, çünkü …”"
   ],
+  "kabul": [
+   "1. görevde “Nasılsın?” ile “Ben çok iyiyim.” cümlelerinin ayrı satırlara yazılması"
+  ],
+  "olcme": "**İyi:** En az dört hatayı düzeltir, mektubunu bölümleriyle yazar, öneriyle geliştirir. **Gelişiyor:** İki üç hatayı düzeltir, bir bölümü unutur. **Destek gerekir:** Hatayı gösterilince düzeltir.",
   "farklilastirma": {
-   "destek": "Mektupta hatalı satırların altını siz çizin, öğrenci yalnız düzeltsin.",
-   "zengin": "Kontrol listesine kendi maddesini eklesin."
+   "destek": "Hatalı üç satırı gösterin. Kendi mektubunda üç cümle yeterli.",
+   "zengin": "Zarfın üstünü gönderen ve alıcı yerlerine dikkat ederek tasarlasın."
   },
-  "olcme": "Hataları bulma oranı nedir? Düzeltmeleri doğru mu? Öz değerlendirmesi yazısıyla tutarlı mı? Arkadaşına yapıcı öneri veriyor mu?"
+  "yanilgilar": [
+   {
+    "yanilgi": "Yazıyı bir kez yazınca bittiğini düşünür.",
+    "soru": "Mektubu yeniden okuyunca neyi değiştirdin?"
+   },
+   {
+    "yanilgi": "Yalnız harf hatasına bakar, eksik bilgiyi görmez.",
+    "soru": "Mektubu alan kişi bunu kimin, ne zaman yazdığını biliyor mu?"
+   }
+  ]
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E6"
 }

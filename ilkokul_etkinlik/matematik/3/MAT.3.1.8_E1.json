@@ -3,203 +3,224 @@
  "sinif": 3,
  "kod": "MAT.3.1.8",
  "no": "08",
- "bicim": "bireysel",
+ "etk_sinifi": "E4",
+ "bicim": "ikili",
  "sure": "2 ders saati",
  "kazanim": "Bir çokluktaki ilişkilerden yararlanarak 100’e kadar olan nesnelerin sayısını tahmin edebilme",
- "baslik": "Göz Kararı",
+ "baslik": "Göz Kararı Deneyi",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "dusun",
-    "yonerge": "Küçük kavanozda 20 bilye var. Büyük kavanozda yaklaşık kaç bilye var?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V01.png",
-    "gyuk": 34,
+    "yonerge": "Küçük kavanozda 20 bilye var. Büyük kavanozdakileri tahmin et, nasıl düşündüğünü yaz.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V01.png",
+    "gyuk": 52,
     "alt": [
      {
       "tip": "kutular",
       "satirlar": [
        {
+        "on": "Tahminim:",
         "degerler": [
          {
-          "cevap": "80"
+          "cevap": "≈ 80"
          }
         ],
         "ok": false
        }
       ]
      }
-    ]
+    ],
+    "satir": 2,
+    "cevap": "Yaklaşık 80; küçük kavanozun dört katı kadar."
    },
    {
     "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Alan 4 eş bölgeye ayrılmış. Bir bölgede 18 yıldız var. Hepsi yaklaşık kaç?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V02.png",
-    "gyuk": 40,
+    "ikon": "gozle",
+    "yonerge": "Bahçede kaç çiçek var? Tahmin için kullanacağın öbeği çevrele, sonra tek tek denetle.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V12.png",
+    "gyuk": 62,
     "alt": [
      {
       "tip": "kutular",
       "satirlar": [
        {
+        "on": "Öbeğim:",
         "degerler": [
          {
-          "cevap": ""
+          "cevap": "10"
          }
         ],
-        "ok": false,
-        "on": "Tahminim:"
+        "ok": false
        },
        {
+        "on": "Tahminim:",
         "degerler": [
          {
-          "cevap": "72"
+          "cevap": "≈ 90"
          }
         ],
-        "ok": false,
-        "on": "Saydım:"
-       }
-      ],
-      "yan": true
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Tribünün ilk sırasını say. Tribünde yaklaşık kaç seyirci var?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V03.png",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "18"
-         }
-        ],
-        "ok": false,
-        "on": "Bir sıra:"
+        "ok": false
        },
        {
+        "on": "Gerçek sayı:",
         "degerler": [
          {
           "cevap": "90"
          }
         ],
-        "ok": false,
-        "on": "Tahminim:"
+        "ok": false
        }
       ],
       "yan": true
      }
-    ]
+    ],
+    "cevap": "Bir sırada 10 çiçek, 9 sıra; 90 çiçek."
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangi tarafta daha çok nesne var? Görünüşe aldanma.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V08.png",
-    "gyuk": 30,
-    "cevap": "Sağdaki (70 küçük bilye)."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Tabaktaki kirazlar hangi sayıya en yakın? Daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V09.png",
-    "genislik": "yarim",
-    "gyuk": 30,
-    "cevap": "40"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Ok yaklaşık hangi sayıyı gösteriyor?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.8/MAT.3.1.8_V06.png",
-    "genislik": "yarim",
-    "gyuk": 22,
+    "tip": "adimlar",
+    "ikon": "deney",
+    "yonerge": "Kavanoza kaşıkla fasulye, düğme ve makarna doldurup tahmin et. Sonra say ve farkı bul.",
+    "rozet": "İkili",
+    "adimlar": [
+     "Bir kaşık doldur, içindekileri say.",
+     "Kavanoza kaç kaşık koyduğunu say.",
+     "Tahminini yaz. Sonra kavanozu boşalt, onarlı öbeklerle say."
+    ],
     "alt": [
      {
-      "tip": "kutular",
+      "tip": "tablo",
+      "baslik": [
+       "Ne koydum?",
+       "Bir kaşıkta",
+       "Kaşık sayısı",
+       "Tahminim",
+       "Saydığım",
+       "Fark"
+      ],
       "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "70"
-         }
-        ],
-        "ok": false
-       }
-      ]
+       [
+        "Fasulye",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "Düğme",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "Makarna",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ]
+      ],
+      "satir_yuk": 17
+     },
+     {
+      "tip": "metin",
+      "metin": "**Güvenlik:** Taneleri ağzına, burnuna, kulağına sokma. Yere düşeni hemen topla."
      }
-    ]
+    ],
+    "cevap": "Sınıfa göre değişir. Tahmin = bir kaşıktaki tane × kaşık sayısı."
    },
    {
-    "tip": "tablo",
-    "baslik": [
-     "Ne?",
-     "Kullandığım öbek",
-     "Tahminim",
-     "Saydım"
-    ],
-    "satirlar": [
-     [
-      "Bir sayfadaki satırlar",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "Kavanozdaki düğmeler",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ]
-    ],
-    "satir_yuk": 11,
-    "ikon": "grup",
-    "rozet": "İkili",
-    "yonerge": "Bir öbek seç, tahmin et, sonra say.",
-    "cevap": "Sınıfa göre değişir."
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "En yakın tahminin hangisiydi? Tahminin neden tam tutmadı, yaz.",
+    "satir": 4,
+    "cevap": "Örnek: Her kaşıkta aynı sayıda tane yoktu; büyük taneler kaşığa az sığdı."
+   },
+   {
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Tahminini daha yakın yapmak için neyi değiştirirsin? Arkadaşına anlat, birini dene.",
+    "satir": 3,
+    "cevap": "Örnek: İki kaşık sayıp ortasını almak, kaşığı silme doldurmak."
    }
   ]
  ],
  "oz_degerlendirme": [
   "Bir öbekten yararlanarak tahmin ederim.",
   "Tahminimi sayarak denetlerim.",
-  "Tahminimin neden yakın ya da uzak olduğunu açıklarım."
+  "Tahminimin neden şaştığını açıklarım."
  ],
  "ogretmen": {
-  "amac": "Öğrenci bir referans öbeği (bir sıra, bir bölge, bir kaşık) kullanarak 100’e kadar çoklukları tahmin eder.",
+  "amac": "Öğrenci bir öbeği ölçü alarak 100’e kadar çoklukları tahmin eder, sayarak denetler ve hata kaynağını açıklar.",
   "materyal": [
-   "Kavanoz, düğme ya da fasulye"
+   "İkili başına saydam kavanoz, tatlı kaşığı",
+   "Kuru fasulye, düğme, makarna"
   ],
   "uygulama": [
-   "Tahminden önce öbeğin kaç kez tekrar ettiğini sordurun.",
-   "5. görevde nesne büyüklüğünün yanıltıcı olduğunu tartışın.",
-   "Son görevde ikililer tahmin ile sayı arasındaki farkı yazsın."
+   "1. görevde iki kavanozu karşılaştırtın; tek doğru sayı aramayın.",
+   "2. görevde öbek bir sıra ya da bir sütun olabilir.",
+   "3. görevde toplam 100’ü geçmesin; 5-8 kaşık yeter. Yutma tehlikesine karşı masaları dolaşın.",
+   "4. görevde farkı en küçük ve en büyük nesneyi karşılaştırtın.",
+   "5. görevde öneriyi bir kez deneyip yeni farkı ölçsünler."
+  ],
+  "kabul": [
+   "1. görevde 65 ile 95 arasındaki gerekçeli tahminler kabul edilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Tahmin ederken tek tek saymaya çalışır.",
+    "soru": "Yalnız bir kaşığı sayarak bütün kavanozu nasıl bulursun?"
+   },
+   {
+    "yanilgi": "Büyük nesnelerin sayısı çoktur sanır.",
+    "soru": "Aynı kaşığa fasulye mi, düğme mi daha çok sığdı?"
+   },
+   {
+    "yanilgi": "Tahmini saydığına uydurmak için siler.",
+    "soru": "Şaşan tahmin bize ne öğretir?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Öbek büyüklüğünü 10 seçin ve somut nesneyle çalışın.",
-   "zengin": "Öğrenci kitapta bir sayfadaki kelime sayısını tahmin etsin."
+   "destek": "Onlu öbekle ve tek nesneyle çalıştırın.",
+   "zengin": "Bir sayfadaki satır ve sözcüklerden, sayfadaki sözcük sayısını tahmin etsin."
   },
-  "olcme": "Öğrenci tahmininde öbeği kullanıyor mu? Tahmin ile sayı arasındaki fark azalıyor mu?"
+  "olcme": "İyi: öbekle tahmin eder, farkı bulur, nedenini söyler. Gelişiyor: öbeği kullanır, nedenini söyleyemez. Destek gerekir: rastgele sayı söyler."
  }
 }
