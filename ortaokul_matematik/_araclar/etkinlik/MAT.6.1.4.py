@@ -1,0 +1,41 @@
+def _fid(x, y, r): return f'<path d="M{x} {y+16}v-10" stroke="#8a5a34" stroke-width="3"/><circle cx="{x}" cy="{y}" r="8.5" fill="{r}" stroke="{K.C}" stroke-width="1"/>'
+def _kasa(x0, n, r, ad): return K.dik(x0, 6, 232, 214, "#fbf6ee", "#8a5a34", 8, 1.8) + "".join(_fid(x0 + 17 + 22 * (i % 10), 24 + 26 * (i // 10), r) for i in range(n)) + K.yaz(x0 + 116, 248, ad, 23, w=700)
+_g = K.svg(490, 258, _kasa(4, 54, "#f3a6bd", "54 badem") + _kasa(254, 72, "#6cc296", "72 ceviz"))
+def _kroki(d):
+    o = K.dik(24, 6, 500, 208, "#f4efe4", "#8a5a34", sw=1.6)
+    for i in range(22):
+        for j in range(10):
+            x, y = 41 + 22.2 * i, 20 + 20 * j; o += f'<circle cx="{x:.1f}" cy="{y}" r="2" fill="#7f8ea3"/>'
+            if d and i < 14 and j < 9: o += f'<circle cx="{x:.1f}" cy="{y}" r="7.5" fill="{"#f3a6bd" if i < 6 else "#6cc296"}" stroke="{K.C}"/>'
+    return K.svg(530, 220, o)
+def _cizgi(d):
+    o = ""
+    for k, (ad, a, b) in enumerate((("I. plan", 4, 10), ("II. plan", 6, 10), ("III. plan", 5, 10))):
+        y = 32 + 82 * k; X = lambda v: 100 + 10.4 * v
+        o += K.yaz(4, y + 6, ad, 17, K.K, "start", 700) + K.cz(94, y, 734, y, K.C, 2)
+        for v in range(61): o += K.cz(X(v), y - (11 if v % 10 == 0 else 5), X(v), y + (11 if v % 10 == 0 else 5), K.C, 2 if v % 10 == 0 else 1)
+        for v in range(0, 61, 10): o += K.yaz(X(v), y + 43, v, 16)
+        if d:
+            for v in range(a, 61, a): o += f'<circle cx="{X(v):.1f}" cy="{y - 18}" r="6" fill="#d9465f"/>'
+            for v in range(b, 61, b): o += f'<path d="M{X(v):.1f} {y + 13}l7 13h-14Z" fill="#15936b"/>'
+    return K.svg(746, 246, o)
+E = dict(kod="MAT.6.1.4", sinif=6, cikti="Günlük hayat problemleri ya da matematiksel durumlar üzerinden ortak kat ve ortak böleni yorumlayabilme", tur="Karar verme (konu sonu)", ad="Fidanlar Nasıl Sıralansın?", calisma="Grup çalışması (3-4 kişi)", sure="40 dakika",
+ amac="Ortak bölenlerden yararlanıp dikim düzenine, ortak katlardan yararlanıp sulama planına karar vermek.",
+ giris="<p>Yangından zarar gören bir yamaca köylüler 54 badem ve 72 ceviz fidanı dikecektir. Bütün fidanlar dikilecek, <b>her sırada eşit sayıda ve tek tür</b> fidan olacaktır.</p><p>Dikimden sonra bademleri Halil, cevizleri Songül sulayacaktır. Dikim düzenini ve sulama planını sizin grubunuz seçecektir.</p>",
+ gorsel=_g, gorsel_mm=68, kes=4,
+ gorevler=[
+  ("BİR SIRAYA KAÇ FİDAN?", "54'ün ve 72'nin bölenlerini ayrı ayrı yazınız. İkisinde de bulunanları yuvarlak içine alıp bu sayıların fidan dikiminde neyi gösterdiğini açıklayınız.", [("tablo", ["Sayı", "Bölenleri"], [["54", C("<b>1, 2, 3, 6, 9, 18</b>, 27, 54")], ["72", C("<b>1, 2, 3</b>, 4, <b>6</b>, 8, <b>9</b>, 12, <b>18</b>, 24, 36, 72")]], [1, 8], 8), ("satir", 2)], "Ortak bölenler 1, 2, 3, 6, 9 ve 18'dir. Bir sıraya dikilebilecek fidan sayılarını gösterir; başka sayıda sıra eksik kalır ya da fidan artar."),
+  ("DÜZENLERİ KARŞILAŞTIR", "Kartları okuyunuz. 1 ve 2 dışındaki ortak bölenleri ilk sütuna yazıp tabloyu tamamlayınız.", [("kart", [("Aralık", "Bir sırada komşu iki fidanın arası 5 m'dir. Örneğin 3 fidanlık sıra 10 m sürer."), ("Yamaç", "Bir sıra en çok 60 m olabilir. Yamaca en çok 22 sıra sığar."), ("Ekipler", "Dikime 21 ekip gelecektir. Bir ekip yalnız bir sıra diker ve her fidan için 10 dakika harcar."), ("Musluk", "Her sıranın başına bir musluk takılacaktır. Bir musluk 150 TL'dir.")]), ("tablo", ["Bir sıradaki fidan", "Badem sırası", "Ceviz sırası", "Toplam sıra", "Sıranın uzunluğu (m)", "Yamaca uyar mı?", "Musluk gideri (TL)", "Dikim süresi (dk)"], [[O(z) for z in ("2", "27", "36", "63", "5", "Hayır", "–", "–")]] + [[C(n), C(54 // n), C(72 // n), C(126 // n), C(5 * (n - 1)), C("Evet" if n in (6, 9) else "Hayır"), C({6: "3150", 9: "2100"}.get(n, "–")), C({6: "60", 9: "90"}.get(n, "–"))] for n in (3, 6, 9, 18)], [1.1, 1, 1, 1, 1.3, 1.2, 1.2, 1.2], 8.2)], "Bir sırada 1 fidan olursa 126 sıra gerekir, yamaca sığmaz. 18 fidanlık sıra 85 m sürer. Yalnız 6'lı ve 9'lu düzen uygundur."),
+  ("BİR FİDAN KIRILINCA", "Yolda bir badem kırılsaydı 53 badem kalırdı. 53 ile 72'nin ortak bölenlerini bulup bu durumda köylülere bir öneri yazınız.", [("satir", 2)], "Tek ortak bölen 1'dir; fidanlar birden çok fidanlı eşit sıralara dizilemez. Öneri: 1 badem eklenir (54). 5 badem ayrılıp 48 badem de dikilebilir; o zaman 6, 8, 12 ve 24'lü sıralar da kurulur."),
+  ("KROKİYİ ÇİZ", "6'lı ve 9'lu düzenden birini seçip krokide gösteriniz. Bademe B, cevize C yazınız; sıraları yukarıdan aşağıya kurunuz.", [("svg", _kroki(0), 100, _kroki(1))], "Çizim 9'lu düzeni gösterir: 6 badem sırası, 8 ceviz sırası. 6'lı düzende 9 badem ve 12 ceviz sırası çizilir."),
+  ("SULAMA PLANLARI", "Dikim günü 0. gündür ve herkes sulama yapmıştır. Halil'in günlerini çizginin üstüne ●, Songül'ün günlerini altına ▲ ile işaretleyip tabloyu doldurunuz.", [("kart", [("Su", "Bademlerin bir sulaması 2 ton, cevizlerinki 3 ton su ister. 60 gün için 45 ton su vardır."), ("Ana vana", "Vanayı iki kişi birlikte temizler. Halil ile Songül en geç 30 günde bir aynı gün gelmelidir.")]), ("svg", _cizgi(0), 172, _cizgi(1)), ("tablo", ["Plan", "Badem", "Ceviz", "60 günde ortak günler", "Harcanan su (ton)", "Koşullara uyar mı?"], [["I", "4 günde bir", "10 günde bir", C("20, 40, 60"), C("15 · 2 + 6 · 3 = 48"), C("Hayır, su yetmez")], ["II", "6 günde bir", "10 günde bir", C("30, 60"), C("10 · 2 + 6 · 3 = 38"), C("Evet")], ["III", "5 günde bir", "10 günde bir", C("10, 20, 30, 40, 50, 60"), C("12 · 2 + 6 · 3 = 42"), C("Evet")]], [.6, 1.2, 1.3, 1.9, 2, 1.6], 7)], None),
+  ("KARARINI YAZ", "Dikim düzeninizi ve sulama planınızı yazınız. Her kararınızı en az iki kanıtla savununuz.", [("satir", 3)], "Tek doğru yanıt yoktur. 9'lu düzen 1050 TL ucuzdur ve yalnız 14 ekip ister; 6'lı düzende 21 ekibin hepsi iş bulur, dikim 30 dakika erken biter. II. plan 4 ton su kazandırır; III. planda ana vana 10 günde bir temizlenir, bademler daha sık sulanır."),
+  ("ÇALIŞMAMI DEĞERLENDİRİYORUM", "Her satırda size uyan kutuyu işaretleyiniz.", [("tablo", ["", "Evet", "Kısmen", "Henüz değil"], [["Ortak bölen ile ortak katı ne için kullandığımı anlatabilirim.", "☐", "☐", "☐"], ["Grubun kararına bir kanıtla katkı verdim.", "☐", "☐", "☐"]], [4, 1, 1, 1.3], 5.4)], None)],
+ ogretmen=[("Süreç", "Ortak bölenleri inceleme (1, 2 ve 3. görev), çizimle ve sayı doğrusuyla gösterme (4 ve 5), ortak kat ve bölenin anlamını kendi cümlesiyle açıklama (1 ve 6)."),
+  ("Uygulama", ["5 dk: 1. görevde bölenler grupta paylaşılır.", "10 dk: 2. görevin satırları paylaşılır, sonuçlar değişilerek denetlenir.", "3 dk: 3. görev ikili konuşulur.", "5 dk: 4. görevde bir kişi çizer, ötekiler sayar.", "10 dk: 5. görevde her üye bir planı işaretler.", "7 dk: Karar yazılır, farklı karar veren iki grup savunma yapar; 7. görev bireysel işaretlenir."]),
+  ("Dikkat", "Programda EBOB ve EKOK adlarına yer verilmez, siz de kullanmayınız. 3. görevden sonra tek ortak böleni 1 olan sayılara \"aralarında asal\" dendiğini söyleyiniz."),
+  ("Olası yanılgılar ve sorulacak soru", ["9 fidanlık sırayı 45 m bulur. Sorunuz: 3 fidan arasında kaç boşluk var?", "İlk ortak günü iki sayıyı çarparak bulur (6 · 10 = 60). Sorunuz: Çizgide 60'tan önce ● ile ▲ hiç buluştu mu?", "Ortak bölen ile ortak katı karıştırır. Sorunuz: Aradığınız sayı 54'ü bölüyor mu, yoksa 6'nın katı mı?"]),
+  ("Destek", "2. görev için 12 ve 18 düğmeyle küçük bir deneme yaptırınız: Her sırada eşit sayıda ve tek renk düğme olsun."),
+  ("Zenginleştirme", "Bademin 4, cevizin 9 günde bir sulandığı planı incelesinler. İlk ortak gün 36'dır, vana koşuluna uymaz. Su 15 · 2 + 6 · 3 = 48 ton eder, bu da yetmez."),
+  ("Dayanak", "Türkiye Yüzyılı Maarif Modeli MAT.6.1.4. Ölçüler, süreler ve fiyatlar kurgudur.")],
+ puanlama=[["Ortak bölen ve ortak kat", "Ortak bölenlerin ve ortak günlerin hepsini bulur", "En çok iki değeri eksik ya da yanlış yazar", "Bölenleri ya da katları yazar ama ortak olanları seçemez"], ["Çizimle gösterme", "Kroki ve üç sayı doğrusu tabloyla tutar", "Birinde yanlış ya da eksik işaret vardır", "Yalnız krokiyi ya da yalnız bir planı doğru gösterir"], ["Karar ve gerekçe", "İki kararı da ikişer kanıtla savunur", "Bir kararı iki, ötekini tek kanıtla savunur", "Kararını kanıtsız yazar ya da koşula uymayan planı seçer"]])

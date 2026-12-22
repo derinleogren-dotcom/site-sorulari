@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Maarif etkinliği PDF'i basar: python3 etkinlik_bas.py [KOD …] (kod verilmezse etkinlik/*.py dosyalarının hepsi).
 Her etkinlik/<KOD>.py bir E sözlüğü tanımlar. Çıktı: <sınıf>/<KOD>/etkinlik/etkinlik-ogrenci.pdf ve etkinlik-ogretmen.pdf (cevaplı kâğıt + öğretmen sayfası).
-Görev: (etiket, yönerge, [bloklar], cevap ya da None). Blok: ("svg", çizim, genişlik mm) · ("tablo", başlıklar, satırlar, oranlar, satır mm) · ("satir", n) · ("bos", mm) · ("kart", [(ad, metin), …]) · ("metin", yazı)
-E["kes"]: öğrenci kâğıdında yeni sayfaya geçen görevin sırası. Tabloda C("cevap") hücresi öğrencide boş, öğretmende kırmızıdır; O("…") örnek satırdır."""
+Görev: (etiket, yönerge, [bloklar], cevap ya da None). Blok: ("svg", çizim, genişlik mm[, öğretmendeki çözülmüş çizim]) · ("tablo", başlıklar, satırlar, oranlar, satır mm) · ("satir", n) · ("bos", mm) · ("kart", [(ad, metin), …]) · ("metin", yazı)
+E["kes"]: öğrenci kâğıdında yeni sayfaya geçen görevin sırası. Tabloda C("cevap") hücresi öğrencide boş, öğretmende kırmızıdır; O("…") örnek satırdır. Hazır adlar: KS(pay, payda) üst üste kesir, KOK(sayı, katsayı) üstü çizgili karekök."""
 import glob, os, re, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(H); sys.path[:0] = [H, "/mnt/project-files/sayfa_duzeni/kod"]
@@ -24,10 +24,15 @@ table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:9.8pt;mar
 .sat{height:8mm;border-bottom:.25mm solid #aaa}.svg{text-align:center;margin:1mm auto}.svg svg{width:100%;height:auto;display:block}
 .kr{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm;margin:1mm 0}.kart{border:.3mm solid var(--c);border-top:1.4mm solid var(--c);border-radius:1.5mm;padding:1.5mm 2.5mm;font-size:10pt}.kart b{color:var(--cd);font-family:Barlow}
 .cv{color:#c0392b;font-weight:600}.cev{border-left:1mm solid #c0392b;background:#fdeeec;color:#b03024;padding:1.2mm 2.5mm;margin-top:1mm;font-size:10pt}
-@page og{margin-top:0}.og{page:og;break-before:page}.kes{break-before:page}.sut{columns:2;column-gap:9mm;font-size:9.8pt}h3{display:inline-block;background:var(--cd);color:#fff;font:700 9pt Barlow;border-radius:1mm;padding:.6mm 2mm;margin:0 0 1mm;break-after:avoid}section{break-inside:avoid;margin-bottom:2.5mm}ul{margin:0;padding-left:4.5mm}
+@page og{margin-top:0}sup{line-height:0;font-size:.72em}.ks{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05}.ks span{display:block;padding:0 .8mm}.ks span+span{border-top:.25mm solid}.og{page:og;break-before:page}.kes{break-before:page}.sut{columns:2;column-gap:9mm;font-size:9.8pt}h3{display:inline-block;background:var(--cd);color:#fff;font:700 9pt Barlow;border-radius:1mm;padding:.6mm 2mm;margin:0 0 1mm;break-after:avoid}section{break-inside:avoid;margin-bottom:2.5mm}ul{margin:0;padding-left:4.5mm}
 .pu td{text-align:left;font-size:9.2pt}.pu{margin-top:2mm;break-inside:avoid}"""
+_US = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻ⁿ", "0123456789−n")
+def us(h): return "".join(p if p.startswith("<svg") else re.sub("[⁰¹²³⁴⁵⁶⁷⁸⁹⁻ⁿ]+", lambda m: f"<sup>{m[0].translate(_US)}</sup>", p) for p in re.split(r"(<svg.*?</svg>)", h, flags=re.S))
+def KS(a, b): return f'<span class="ks"><span>{a}</span><span>{b}</span></span>'
+def KOK(x, k=""): return f'{k}<span style="white-space:nowrap">√<span style="border-top:.25mm solid">{x}</span></span>'
 def blok(b, cevapli):
     t, *a = b
+    if t == "svg" and len(a) > 2 and cevapli: a[0] = a[2]
     if t == "svg": return f'<div class="svg" style="width:{a[1]}mm">{a[0]}</div>'
     if t == "metin": return f"<p>{a[0]}</p>"
     if t == "kart": return '<div class="kr">' + "".join(f'<div class="kart"><b>{x}</b><br>{y}</div>' for x, y in a[0]) + "</div>"
@@ -49,10 +54,10 @@ def ogretmen(e):
     if e.get("puanlama"): s += '<div class="pu"><h3>Dereceli puanlama</h3><table><tr><th>Ölçüt</th><th>3 puan</th><th>2 puan</th><th>1 puan</th></tr>' + "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in e["puanlama"]) + "</table></div>"
     return s + "</main></div>"
 def bas(f):
-    g = {"C": C, "O": O, "K": cizim}; exec(compile(open(f).read(), f, "exec"), g); e = g["E"]; k = e["kod"]; d = f"{R}/{'8' if k.startswith('M.') else k.split('.')[1]}_sinif/{k}/etkinlik"; os.makedirs(d, exist_ok=True); t = TEMA["matematik"]
+    g = {"C": C, "O": O, "K": cizim, "KS": KS, "KOK": KOK}; exec(compile(open(f).read(), f, "exec"), g); e = g["E"]; k = e["kod"]; d = f"{R}/{'8' if k.startswith('M.') else k.split('.')[1]}_sinif/{k}/etkinlik"; os.makedirs(d, exist_ok=True); t = TEMA["matematik"]
     for ad, ic in (("ogrenci", kagit(e, False)), ("ogretmen", kagit(e, True) + ogretmen(e))):
         with tempfile.TemporaryDirectory() as T:
-            open(f"{T}/a.html", "w").write(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>{e["ad"]}</title><style>{FONT}{CSS}:root{{--c:{t[0]};--cd:{t[1]};--cl:{t[2]}}}</style><body>{ic}</body></html>')
+            open(f"{T}/a.html", "w").write(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>{e["ad"]}</title><style>{FONT}{CSS}:root{{--c:{t[0]};--cd:{t[1]};--cl:{t[2]}}}</style><body>{us(ic)}</body></html>')
             subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer", "--virtual-time-budget=5000", f"--user-data-dir={T}/u", f"--print-to-pdf={d}/etkinlik-{ad}.pdf", f"file://{T}/a.html"], capture_output=True, timeout=100, check=True)
     return f"ok {k}"
 if __name__ == "__main__":

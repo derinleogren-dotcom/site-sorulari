@@ -1,0 +1,22 @@
+_k = 34; _p = ""
+for _i in range(5):
+    for _j in range(5):
+        _x, _y = 8 + _i * _k, 8 + _j * _k
+        _p += K.dik(_x, _y, _k, _k, "#e8f3f5", "#1f5f73", sw=1.6) + f'<path d="M{_x+17} {_y+5}L{_x+29} {_y+17}L{_x+17} {_y+29}L{_x+5} {_y+17}Z" fill="#2c8aa3"/><circle cx="{_x+17}" cy="{_y+17}" r="4.5" fill="#f7c948"/>'
+_m = "".join(K.dik(x, 38, 160, 62, f, "#46566b", 8, 1.5) for x, f in ((10, "#cfe0ff"), (550, "#ffe3b0"))) + K.yaz(90, 64, "Bir kenardaki", 17, w=700) + K.yaz(90, 86, "karo sayısı", 17, w=700) + K.yaz(630, 64, "Panodaki", 17, w=700) + K.yaz(630, 86, "bütün karolar", 17, w=700)
+_m += K.cz(178, 52, 536, 52, K.C, 2) + '<path d="M544 52l-13 -6v12Z" fill="#1f2a33"/>' + K.cz(184, 88, 542, 88, K.C, 2) + '<path d="M176 88l13 -6v12Z" fill="#1f2a33"/>' + K.yaz(360, 40, "Kendisiyle çarp.", 17, w=700) + K.cz(200, 124, 520, 124, "#8a94a3", 1.3, "3 4")
+E = dict(kod="M.8.1.3.1", sinif=8, cikti="Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.", tur="Keşif (konudan önce)", ad="Karolardan Kare Pano", calisma="İkili çalışma", sure="10 dakika",
+ amac="Karo sayısı bilinen kare panonun bir kenarında kaç karo olduğunu bulmanın yolunu aramak.",
+ giris="<p>Kütahya'da seramik ustası Elmas, eş kare karolarla kare biçimli duvar panoları yapar. Karoları kesmez ve aralarında boşluk bırakmaz.</p><p>Müşteriler siparişte yalnız toplam karo sayısını yazar. Elmas Usta işe başlamadan önce bir kenara kaç karo dizeceğini bilmek ister. Çizimdeki pano 25 karoludur.</p>",
+ gorsel=K.svg(186, 186, _p), gorsel_mm=42,
+ gorevler=[
+  ("ÇİZEREK DENE", "9, 12 ve 16 karoyla birer kare pano çizmeyi deneyiniz. Kare olmayan panonun karo sayısını yazınız.", [("svg", K.izgara(4, 24, kare=30), 168)], "9 karo 3 × 3, 16 karo 4 × 4 dizilir. 12 karoyla kare olmaz: 3 × 3 için 3 karo artar, 4 × 4 için 4 karo eksik kalır."),
+  ("TAHMİN ET, SONRA KONTROL ET", "Önce ikinci ve üçüncü sütunu doldurunuz. Kontrol için bir kenardaki sayıyı kendisiyle çarpınız.", [("tablo", ["Siparişteki karo sayısı", "Bir kenarda kaç karo olur? (tahminim)", "Gerekçem", "Kontrol", "Konu sonunda: Düzeltmem"], [["36", C("6"), C("Serbest"), C("6 × 6 = 36"), C("Konu bitince")], ["50", C("Kare olmaz"), C("Serbest"), C("7 × 7 = 49, 8 × 8 = 64"), ""], ["81", C("9"), C("Serbest"), C("9 × 9 = 81"), ""], ["400", C("20"), C("Serbest"), C("20 × 20 = 400"), ""]], [1.7, 2.4, 3.2, 2.5, 2.4], 9)], "İkinci sütundaki yanlış tahmin silinmez, kontrol sütununda düzeltilir. Gerekçesi olan her tahmin kabul edilir."),
+  ("GERİ DÖNÜŞ YOLUNU ANLAT", "Alttaki okun yaptığı işi kendi sözcüklerinizle noktalı çizgiye yazınız. Yazdığınız yolu 225 karoyla deneyiniz.", [("svg", K.svg(720, 112, f'<g transform="translate(0 -18)">{_m}</g>'), 160), ("satir", 1)], "Örnek: \"Hangi sayı kendisiyle çarpılınca bütün karoları verir, onu bul.\" 15 × 15 = 225 olduğundan bir kenarda 15 karo vardır. Konunun terimi beklenmez."),
+  ("PANOYU BÜYÜT", "Bir müşteri, çizimdeki panonun 4 katı karo kullanılan yeni bir kare pano istiyor. Bir kenardaki karo sayısının kaç katına çıktığını bulunuz.", [("satir", 2)], "4 · 25 = 100 karo gerekir. 10 × 10 = 100 olduğundan bir kenarda 10 karo olur. Kenar 5'ten 10'a, yani 2 katına çıkar.")],
+ ogretmen=[("Dersteki yeri", "Tam kare sayılar ve karekök tanıtılmadan hemen önce yapılır, puanlanmaz. Öğrenci kâğıdında bu terimler bilerek geçmez; siz de etkinlik bitene kadar kullanmayınız."),
+  ("Uygulama", ["2 dk: 1. görev ikili yapılır.", "4 dk: Tahminler bireysel yazılır, sonra ikili kontrol edilir.", "2 dk: 3. görevde üç farklı cümle tahtaya alınır.", "2 dk: 4. görev yapılır."]),
+  ("Geri dönüş", "Konu işlendikten sonra tablonun son sütunu doldurulur. Öğrenci 36, 81, 400 ve 225 için √36 = 6 biçiminde birer eşitlik yazar. 3. görevdeki okun adını da kendisi koyar."),
+  ("Olası yanılgılar ve sorulacak soru", ["\"36 karoluk panonun kenarında 9 karo olur, 36'yı 4'e böldüm.\" Sorunuz: 9 × 9 kaç karo eder?", "\"36'nın yarısı 18'dir, kenar 18 olur.\" Sorunuz: Çizimdeki 25 karoluk panoda bu yol tutuyor mu?", "\"Karo 4 katına çıkınca kenar da 4 katına çıkar.\" Sorunuz: Kenarı 20 olan panoda kaç karo olur?"]),
+  ("Destek", "1'den 10'a kadar kenarlı panoların karo sayılarını sırayla yazdırınız: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100."),
+  ("Zenginleştirme", "Elmas Usta'nın 150 karosu vardır. Yapabileceği en büyük kare panoyu ve artan karo sayısını bulsunlar (12 × 12 = 144, 6 karo artar)."), ("Dayanak", "2018 programı M.8.1.3.1. Bağlam kurgudur.")])
