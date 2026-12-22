@@ -13,41 +13,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Medya okuryazarlığı dersinde öğrencilere, bazı hücreleri boş bırakılmış bir analiz tablosu dağıtılmıştır.",
+   "kok": "Bir medya kulübü, üç medya metnini incelemek için tablo hazırlamış; tablonun bir bölümünü boş bırakmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki \"?\" ile gösterilen hücreleri uygun bilgilerle doldurunuz.",
-     "beklenen": "Hava durumu-teknik: harita, simge, sayısal veri; Şampuan reklamı-amaç: ikna etme; Çizgi film-amaç: eğlendirme, teknik: renkli karakterler, mizah, hareket; Belgesel-teknik: görüntü, uzman anlatımı, müzik, tanıklık",
-     "puan": 9
+     "kok": "<b>Her metnin amacını ve hedef kitlesini yazınız; I. metinde amacı gösteren bir ipucu belirtiniz.</b>",
+     "beklenen": "I: ikna etme (satış), küçük çocuklar ve onların aileleri; ipucu: “koş, annene söyle” çağrısı. II: bilgilendirme, bölgedeki sürücüler ve yolcular. III: olay yorumlama, gazete okurları ya da futbolla ilgilenenler. Kısmi puan: Her doğru amaç 2, her doğru hedef kitle 0,5 puan; ipucu 1,5 puandır.",
+     "puan": 9,
+     "puanlama": {
+      "tam_cevap": "I: ikna etme (satış), küçük çocuklar ve onların aileleri; ipucu: “koş, annene söyle” çağrısı. II: bilgilendirme, bölgedeki sürücüler ve yolcular. III: olay yorumlama, gazete okurları ya da futbolla ilgilenenler.",
+      "kismi": "Her doğru amaç 2, her doğru hedef kitle 0,5 puan; ipucu 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tablodaki reklam örneğinden yola çıkarak bir medya metnini eleştirel izlemenin neden önemli olduğunu açıklayınız.",
-     "beklenen": "Örnek: Reklam ünlü kişiye duyulan hayranlığı ürüne aktarır; eleştirel izleyici ürünün gerçek niteliğini sorgular ve gereksiz alışverişten korunur.",
-     "puan": 3
+     "kok": "<b>I. metnin hedef kitlesine seslenme biçimini doğru bulup bulmadığınızı bir gerekçeyle yazınız.</b>",
+     "beklenen": "Örnek: Doğru değildir; çünkü küçük çocuk reklamın amacını ayırt edemez, ailesini alışverişe zorlaması beklenir. Gerekçesi tutarlı karşıt görüş de kabul edilir. Kısmi puan: Yalnız görüş bildiren, gerekçe yazmayan cevap 1 puan alır.",
+     "puan": 3,
+     "puanlama": {
+      "tam_cevap": "Örnek: Doğru değildir; çünkü küçük çocuk reklamın amacını ayırt edemez, ailesini alışverişe zorlaması beklenir. Gerekçesi tutarlı karşıt görüş de kabul edilir.",
+      "kismi": "Yalnız görüş bildiren, gerekçe yazmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Hava durumu-teknik: harita, simge, sayısal veri; Şampuan reklamı-amaç: ikna etme; Çizgi film-amaç: eğlendirme, teknik: renkli karakterler, mizah, hareket; Belgesel-teknik: görüntü, uzman anlatımı, müzik, tanıklık; b) Örnek: Reklam ünlü kişiye duyulan hayranlığı ürüne aktarır; eleştirel izleyici ürünün gerçek niteliğini sorgular ve gereksiz alışverişten korunur.",
-   "puanlama_anahtari": {
-    "tam": "a) Beş hücre doğru (her biri yaklaşık 1,5 puan, toplam 7); b) reklam örneğine dayalı gerekçe 5 puan: 12 puan.",
-    "kismi": "a) Her doğru hücre 1-2 puan; b) örneğe dayanmayan genel açıklama 2 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: dört medya metni (hava durumu bülteni, şampuan reklamı, çizgi film, halk oyunları belgeseli), amaç ve teknik sütunları; beş hücre \"?\".",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_29_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_29_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_29_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_29_OYSS_01_v2.png",
+   "gorsel_islev": "İncelenecek metinler yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dede, her akşam aynı saatte radyosunu açıp en sevdiği programı dinlemektedir.",
+   "kok": "Bir sabun firmasının tanıtım filminden alınan sahne görülmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dedenin dinlediği radyo programının amacını yazınız.",
-     "beklenen": "Kültür aktarma",
-     "puan": 6
+     "kok": "<b>Sahnenin izleyicide uyandırmak istediği duyguyu, iki görsel ayrıntıya dayanarak yazınız.</b>",
+     "beklenen": "Güven, sıcaklık, geçmişe özlem ya da doğallık duygusu. Ayrıntılar: ninenin gülümsemesi, torunla birlikte yapılması, zeytin ağaçları, eski bakır kazan, sıcak güneş ışığı (ikisi yeterlidir). Kısmi puan: Duygu 2 puan, her doğru ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Güven, sıcaklık, geçmişe özlem ya da doğallık duygusu. Ayrıntılar: ninenin gülümsemesi, torunla birlikte yapılması, zeytin ağaçları, eski bakır kazan, sıcak güneş ışığı (ikisi yeterlidir).",
+      "kismi": "Duygu 2 puan, her doğru ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu amaca hizmet eden başka bir medya metni örneği veriniz.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "<b>Sahnenin, sabunun gerçekten böyle üretildiğini kanıtlayıp kanıtlamadığını gerekçesiyle değerlendiriniz.</b>",
+     "beklenen": "Kanıtlamaz. Bu, kurgulanmış bir reklam sahnesidir; sabun fabrikada üretiliyor olabilir. Üretim yeri ve içeriği için etikete, belgeye ya da bağımsız bir kaynağa bakmak gerekir. Kısmi puan: “Kanıtlamaz.” deyip gerekçe yazmayan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kanıtlamaz. Bu, kurgulanmış bir reklam sahnesidir; sabun fabrikada üretiliyor olabilir. Üretim yeri ve içeriği için etikete, belgeye ya da bağımsız bir kaynağa bakmak gerekir.",
+      "kismi": "“Kanıtlamaz.” deyip gerekçe yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kültür aktarma; b) Uygun",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Radyo programı: masadaki radyodan halk müziği (saz simgesi balonda); koltukta gözlerini kapatıp dinleyen dede.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_29_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
    "no": 2,
-   "gorsel": "gorseller/T8_3_29_V13.png"
+   "gorsel": "gorseller/T8_3_29_OYSS_02_v2.png",
+   "gorsel_islev": "Duyguyu oluşturan ayrıntılar yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -96,41 +105,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yağız, bir spor mağazasının vitrinindeki reklam afişini fotoğraflayıp medya okuryazarlığı dersine getirmiştir.",
+   "kok": "Aynı su kesintisi iki ayrı medya metninde şöyle yer almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Afişte kullanılan iki ikna tekniğini, afişten örnek vererek yazınız.",
-     "beklenen": "Ünlü kişiyi kullanma (\"Ünlü atlet Selin Ak da giyiyor\"); aciliyet/sınırlı süre (\"Sadece bu hafta\", \"Stoklar tükenmeden\"); istatistikle güven verme (\"10 kişiden 9'u\"); başarı duygusuna seslenme (\"Okulun en hızlısı sen ol\") — bunlardan ikisi",
-     "puan": 6
+     "kok": "<b>İki metnin amacını yazınız ve 2. metinden, amacını gösteren iki söz alıntılayınız.</b>",
+     "beklenen": "1. metin bilgilendirme, 2. metin olay yorumlama amacı taşır. Yorum bildiren sözler: “sabrımız taştı”, “beceriksizlik”, “kimse inanmasın” (ikisi yeterlidir). Kısmi puan: Her doğru amaç 1 puan, her doğru alıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. metin bilgilendirme, 2. metin olay yorumlama amacı taşır. Yorum bildiren sözler: “sabrımız taştı”, “beceriksizlik”, “kimse inanmasın” (ikisi yeterlidir).",
+      "kismi": "Her doğru amaç 1 puan, her doğru alıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yıldızlı dipnotu dikkate alarak \"10 kişiden 9'u çok memnun!\" ifadesini eleştirel bir gözle değerlendiriniz.",
-     "beklenen": "Anket yalnızca 10 kişiyle ve firmanın kendi müşterileriyle yapılmıştır; örneklem küçük ve taraflıdır, bu yüzden ifade ürünün gerçekten iyi olduğunu kanıtlamaz.",
-     "puan": 6
+     "kok": "<b>Yalnız 2. metni okuyan birinin hangi bilgilerden yoksun kalacağını ve bunun olaya bakışını nasıl etkileyebileceğini açıklayınız.</b>",
+     "beklenen": "Kesintinin nedenini (ana borunun patlaması), süresini ve kaç mahalleyi etkilediğini öğrenemez. Bu yüzden kesintinin yalnız ihmalden kaynaklandığını sanabilir, yazarın görüşünü gerçek gibi benimseyebilir. Kısmi puan: Yoksun kalınan bilgileri yazan 3 puan, etkisini açıklayan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kesintinin nedenini (ana borunun patlaması), süresini ve kaç mahalleyi etkilediğini öğrenemez. Bu yüzden kesintinin yalnız ihmalden kaynaklandığını sanabilir, yazarın görüşünü gerçek gibi benimseyebilir.",
+      "kismi": "Yoksun kalınan bilgileri yazan 3 puan, etkisini açıklayan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ünlü kişiyi kullanma (\"Ünlü atlet Selin Ak da giyiyor\"); aciliyet/sınırlı süre (\"Sadece bu hafta\", \"Stoklar tükenmeden\"); istatistikle güven verme (\"10 kişiden 9'u\"); başarı duygusuna seslenme (\"Okulun en hızlısı sen ol\") — bunlardan ikisi; b) Anket yalnızca 10 kişiyle ve firmanın kendi müşterileriyle yapılmıştır; örneklem küçük ve taraflıdır, bu yüzden ifade ürünün gerçekten iyi olduğunu kanıtlamaz.",
-   "puanlama_anahtari": {
-    "tam": "a) İki teknik ve afişten örnek (her biri 3 puan); b) örneklemin küçüklüğü ve taraflılığı 6 puan: 12 puan.",
-    "kismi": "a) Örneksiz teknik 1-2 puan; b) yalnız \"inandırıcı değil\" demek 2 puan, tek gerekçe 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Metin kartı: Zıpla koşu ayakkabısı reklam afişi — slogan, ünlü atlet, \"10 kişiden 9'u memnun*\" ve küçük yıldızlı dipnot, \"sadece bu hafta %50 indirim\".",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py",
-    "kaynak": "gorseller/T8_3_29_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_29_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
    "no": 3,
-   "gorsel": "gorseller/T8_3_29_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_29_OYSS_03_v2.png",
+   "gorsel_islev": "Metinler yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -138,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sude, bir hafta boyunca izlediği içeriklerin sürelerini not edip amaçlarına göre grafikte göstermiştir.",
+   "kok": "Bir gıda firması, reklamında “Satışlarımız uçtu!” demiş ve bu grafiği kullanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sude'nin bir haftada içerik izlemeye ayırdığı toplam süreyi saat olarak ve eğlendirmeye ayrılan sürenin toplamın yarısından fazla olup olmadığını yazınız.",
-     "beklenen": "Toplam 480 dakika = 8 saat; eğlendirme 300 dakika, 240'tan (yarı) fazladır.",
-     "puan": 5
+     "kok": "<b>Satışların 2023’ten 2025’e ne kadar arttığını hesaplayınız ve reklamdaki sözün bu artışa uyup uymadığını yazınız.</b>",
+     "beklenen": "2025’te 104, 2023’te 100 bin satılmıştır; artış 4 bindir (%4). “Uçtu” sözü bu küçük artışı abartmaktadır, uymaz. Kısmi puan: Artışı doğru bulan 3 puan, sözle karşılaştıran 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "2025’te 104, 2023’te 100 bin satılmıştır; artış 4 bindir (%4). “Uçtu” sözü bu küçük artışı abartmaktadır, uymaz.",
+      "kismi": "Artışı doğru bulan 3 puan, sözle karşılaştıran 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak Sude'nin medya kullanımını değerlendiriniz ve ona bir öneride bulununuz.",
-     "beklenen": "Örnek: Sude'nin izlediklerinin çoğu eğlendirme amaçlıdır; reklama maruz kaldığı süre kültür aktaran içeriklerin iki katıdır. Belgesel gibi bilgilendirici ve kültür aktaran içeriklere daha çok zaman ayırabilir.",
-     "puan": 6
+     "kok": "<b>Bu reklamı gören bir tüketicinin, ürünün kaliteli olduğuna karar vermeden önce araştırması gereken iki bilgiyi, nedenleriyle yazınız.</b>",
+     "beklenen": "Örnek: Satışların artmasının nedeni (indirim ya da nüfus artışı olabilir); ürünün içeriği (çok satmak sağlıklı olduğunu göstermez); benzer ürünlerin satışı; verinin kaynağı. Nedeniyle yazılan ikisi yeterlidir. Kısmi puan: Her bilgi 1,5 puan, her neden 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Satışların artmasının nedeni (indirim ya da nüfus artışı olabilir); ürünün içeriği (çok satmak sağlıklı olduğunu göstermez); benzer ürünlerin satışı; verinin kaynağı. Nedeniyle yazılan ikisi yeterlidir.",
+      "kismi": "Her bilgi 1,5 puan, her neden 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Toplam 480 dakika = 8 saat; eğlendirme 300 dakika, 240'tan (yarı) fazladır.; b) Örnek: Sude'nin izlediklerinin çoğu eğlendirme amaçlıdır; reklama maruz kaldığı süre kültür aktaran içeriklerin iki katıdır. Belgesel gibi bilgilendirici ve kültür aktaran içeriklere daha çok zaman ayırabilir.",
-   "puanlama_anahtari": {
-    "tam": "a) 8 saat ve yarıdan fazla olduğu 6 puan; b) veriye dayalı değerlendirme + öneri 6 puan: 12 puan.",
-    "kismi": "a) Yalnız toplam ya da yalnız karşılaştırma 3 puan; b) veriye dayanmayan öneri 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafiği: Sude'nin bir haftalık içerik süresi — eğlendirme 300, bilgilendirme 90, reklam 60, kültür aktarma 30 dakika.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_29_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_29_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_29_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_29_OYSS_04_v2.png",
+   "gorsel_islev": "Satış sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -180,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son günlerde izlediğiniz ya da gördüğünüz bir reklamı (televizyon, internet, afiş vb.) analiz eden bir yazı yazınız. Yazınızda reklamın amacını, hedef kitlesini, kullandığı en az iki ikna tekniğini belirtiniz ve reklamdaki bilgilerin güvenilirliğini sorgulayınız.",
+   "kok": "Bir medya eleştirmeni olduğunuzu düşününüz. Son günlerde gördüğünüz bir reklamı, kısa videoyu ya da haber başlığını seçiniz. <b>Bu medya metninin amacını, hedef kitlesini ve izleyeni etkilemek için kullandığı en az iki yolu örneklerle anlatan, bilgilerinin güvenilir olup olmadığını sorgulayan bir eleştiri yazısı yazınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Reklamın amaç, kitle, teknik ve güvenilirlik analizi.",
+   "beklenen": "Seçilen metin tanıtılır; amaç ve hedef kitle belirtilir; renk, müzik, slogan, abartı, ünlü kişi, acele ettirme gibi iki yol örneklenir; “Kim hazırladı, kaynağı ne, söylenmeyen ne?” sorularıyla güvenilirlik değerlendirilir.",
    "puanlama_anahtari": {
     "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Amaç ve hedef kitle (12); iki teknik (16); güvenilirlik sorgusu (15); yazım (10).",
-    "sifir": "Metin yok."
+    "kismi": "Amaç ve hedef kitle (12): her biri 6 puan. İki etkileme yolu ve örneği (16): örneksiz yol 4 puan. Güvenilirliğin sorgulanması (15): soru sorulup dayanak gösterilmemişse 7 puan. Yazım, noktalama ve anlatım (10).",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 140,
    "kod": "T8_3_29_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.29. Medya metinlerini analiz eder.",
    "hafta": "2. Tema · medya metinleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

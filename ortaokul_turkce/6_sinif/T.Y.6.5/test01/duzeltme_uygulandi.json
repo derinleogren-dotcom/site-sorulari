@@ -1,0 +1,616 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "nar bahçesi",
+   "kok": "Toprak, teyzesinden gelen mesajı yanıtlayacaktır.\n\n<b>Teyzenin öğrenmek istediklerinin hepsini karşılayan yanıt hangisidir?</b>",
+   "dogru": "Geliyoruz teyze. Kardeşimle ben sekizde orada oluruz.",
+   "yanlis": {
+    "Geliyoruz teyze. Sabah erkenden yola çıkarız, kahvaltıya yetişiriz.": "“Erkenden” sözünü saat yerine sayar; teyze kesin saati ve kişi sayısını sormuştur, ikisi de yoktur.",
+    "Kardeşimle ben geliyoruz teyze. Nar toplamayı çok özledik.": "Kaç kişi gelecekleri bellidir; ancak teyzenin sorduğu geliş saati yazılmamıştır.",
+    "Saat sekizde geliyoruz teyze. Sepetleri de yanımızda getiririz.": "Saati yazdığı için yeterli sanır; “geliyoruz” sözünden kaç kişi oldukları anlaşılmaz."
+   },
+   "ilke": "Uygun bir yanıt, mesajda sorulan her şeyi açıkça karşılar.",
+   "sonuc": "Teyze iki şey sorar: geliş saati ve kişi sayısı. “Kardeşimle ben” sözü iki kişi olduklarını, “sekizde” sözü saati bildirir. Öteki yanıtlarda bu bilgilerden en az biri eksiktir.",
+   "belge": {
+    "tur": "mesaj",
+    "kisi": "Teyzem",
+    "mesajlar": [
+     [
+      "Teyzem",
+      "Yarın bahçede nar toplayacağız. Geliyor musunuz?",
+      "18.20"
+     ],
+     [
+      "Teyzem",
+      "Saat kaçta burada olacağınızı ve kaç kişi geleceğinizi yaz, kahvaltıyı ona göre hazırlayayım.",
+      "18.21"
+     ]
+    ]
+   },
+   "gorsel_islev": "Teyzenin soruları yalnız mesajdadır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 2,
+   "karar": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "uçak gözlemi",
+   "kok": "Uçakları izlemeyi seven Tibet, arkadaşına yanıt yazmıştır. Yazışmadaki ilk mesaj silinmiştir.\n\n<b>Tibet'in yanıtına göre silinen mesaj aşağıdakilerden hangisi olabilir?</b>",
+   "dogru": "Pisti en iyi kuzeydeki tepe görür. Yarın birlikte gidelim mi, dürbünün var mı?",
+   "yanlis": {
+    "Uçakları sen hangi tepeden izliyorsun? Yarın beni de götürür, dürbününü verir misin?": "Dürbün ve tepe sözlerine bakar; Tibet yeri söyleyen değil, “Orayı bilmiyordum” diyerek yeni öğrenen kişidir.",
+    "Pisti en iyi nereden izleriz? Yarın dürbünümü getireyim mi, sen ne dersin?": "Soranla yanıtlayanı karıştırır; dürbünü getirecek olan ve yeri öğrenen kişi Tibet'tir.",
+    "Yarın kuzeydeki tepeye çıkıyorum. Dönünce sana uçak fotoğraflarını göstereyim mi?": "Tepeden söz edilmesine bakar; Tibet “birlikte” gitmeyi kabul etmektedir, burada ise çağrı yoktur."
+   },
+   "ilke": "Bir yanıttaki her cümle, önceki mesajdaki bir soruya ya da öneriye karşılıktır.",
+   "sonuc": "“Orayı bilmiyordum, teşekkürler” sözü bir yer önerildiğini, “Dürbünüm var” sözü dürbünün sorulduğunu, “gidelim” sözü de birlikte gitme önerildiğini gösterir. Üçü yalnız kuzeydeki tepeyi öneren mesajda bulunur.",
+   "belge": {
+    "tur": "mesaj",
+    "kisi": "Tibet",
+    "mesajlar": [
+     [
+      "ben",
+      "(Bu mesaj silindi.)",
+      "15.02"
+     ],
+     [
+      "Tibet",
+      "Orayı bilmiyordum, teşekkürler! Dürbünüm var, getiririm. Olur, gidelim ama güneş gözümüze gelmesin diye öğleden önce çıkalım.",
+      "15.10"
+     ]
+    ]
+   },
+   "gorsel_islev": "Tibet'in yanıtı yalnız ekrandadır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 3,
+   "karar": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "semt kütüphanesi",
+   "kok": "Semt kütüphanesinden e-posta alan Sarp, perşembe sabahı şehir dışına çıkacak ve pazar gecesi dönecektir.\n\n<b>Sarp'ın göndermesi gereken yanıt aşağıdakilerden hangisidir?</b>",
+   "dogru": "Cuma günü şehir dışındayım. Süreyi uzatırsanız kitabı pazartesi alırım.",
+   "yanlis": {
+    "Cuma günü şehir dışındayım. Süreyi uzatırsanız kitabı pazar günü alırım.": "Yalnız uzatma süresine bakar; pazar günü kütüphane kapalıdır, Sarp da gece dönmektedir.",
+    "Cuma günü şehir dışındayım. Süreyi uzatırsanız kitabı salı günü alırım.": "Üç günlük uzatmayı yanlış sayar; cumadan sonraki üçüncü gün pazartesidir, salı süreyi aşar.",
+    "Cuma günü şehir dışındayım. Dönünce ilk fırsatta uğrayıp kitabı alırım.": "Nedeni yazmayı yeterli bulur; e-postada özellikle istenen günü bildirmez."
+   },
+   "ilke": "Yanıt yazarken gelen iletideki koşullar ile kendi durumumuz birlikte düşünülür.",
+   "sonuc": "Süre cuma günü biter ve üç gün, yani pazartesiye dek uzatılabilir. Sarp pazar gecesi döner, pazar günü de kütüphane kapalıdır. Öyleyse hem uzatma isteyen hem de pazartesiyi yazan yanıt bütün koşulları karşılar.",
+   "belge": {
+    "tur": "eposta",
+    "kimden": "Çınaraltı Semt Kütüphanesi",
+    "kime": "Sarp Uygun",
+    "konu": "Ayırttığınız kitap geldi",
+    "metin": [
+     "Ayırttığınız “Denizin Altındaki Köy” kitabını cuma 17.00'ye dek alabilirsiniz.",
+     "Gelemeyecekseniz hangi gün uğrayacağınızı yazınız. Süreyi en çok üç gün uzatabiliriz. Pazar günleri kapalıyız."
+    ]
+   },
+   "gorsel_islev": "Kütüphanenin koşulları yalnız e-postadadır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 4,
+   "karar": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "tekne tamiri",
+   "kok": "Tekne ustası Şükrü ile çırağı Rıza yazışmış, arada bir yanlış anlama olmuştur.\n\n<b>Rıza'nın yanlış anlamasına yol açan söz hangisidir?</b>",
+   "dogru": "“Gelirken halat da al.”",
+   "yanlis": {
+    "“Tekneyi boyadım, kurusun.”": "Yazışmanın ilk sözünü neden sayar; Rıza tekneyle ilgili yanlış bir şey yazmamıştır.",
+    "“Yarın gel, suya indirelim.”": "Buluşma sözünü belirsiz bulur; Rıza saatini sormuş ve bu konuyu çözmüştür.",
+    "“Kayıkhanedekini getir yeter.”": "Yanlış anlamayı düzelten sözü onun nedeni sanır; bu söz en sonda yazılmıştır."
+   },
+   "ilke": "İki anlama gelebilen bir söz, yazışmada yanlış anlamaya yol açabilir.",
+   "sonuc": "Usta “al” derken kayıkhanedeki halatı yanına almasını istemiştir. Rıza bunu “satın al” diye anlayıp çarşıya gitmeyi düşünmüştür. Usta son mesajında bunu düzeltmiştir.",
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Şükrü Usta",
+      "Tekneyi boyadım, kurusun. Yarın gel, suya indirelim."
+     ],
+     [
+      "Rıza",
+      "Saat ikide gelsem olur mu?"
+     ],
+     [
+      "Şükrü Usta",
+      "Olur. Gelirken halat da al."
+     ],
+     [
+      "Rıza",
+      "Tamam, çarşıya uğrar yenisini alırım."
+     ],
+     [
+      "Şükrü Usta",
+      "Yenisine gerek yok. Kayıkhanedekini getir yeter."
+     ]
+    ]
+   },
+   "gorsel_islev": "Yazışma yalnız görseldedir.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 5,
+   "karar": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "bez bebek atölyesi",
+   "kok": "Nergis, iki arkadaşını cumartesi günkü bez bebek atölyesine çağırmış ve iki yanıt almıştır.\n\n<b>Bu yanıtların karşılaştırılmasıyla ilgili aşağıdakilerden hangisi doğrudur?</b>",
+   "dogru": "İkisi de gelemeyeceğini bildirir; yalnız Beste atölyeye katkı önerir.",
+   "yanlis": {
+    "İkisi de gelemeyeceğini bildirir; yalnız Koray bunun nedenini açıklar.": "Nedeni yanlış kişide arar; kursu olduğunu yazan Beste'dir, Koray neden belirtmez.",
+    "Beste gelemeyeceğini bildirir; Koray ise başka bir gün geleceğine söz verir.": "“Başka gün olsaydı” sözünü söz verme sayar; Koray yalnız günden yakınmaktadır.",
+    "Beste kumaş ister; Koray ise atölye için seçilen günü uygun bulduğunu yazar.": "Kumaş yollamayı kumaş istemekle karıştırır; Koray da günü uygun bulmamaktadır."
+   },
+   "ilke": "Yanıtlar karşılaştırılırken bildirilen karar, neden ve öneri ayrı ayrı bulunur.",
+   "sonuc": "Beste kursu olduğunu yazıp kumaş yollamayı önerir. Koray yalnız günü beğenmediğini belirtir. İkisi de cumartesi gelemeyecektir; katkı öneren Beste'dir.",
+   "belge": {
+    "tur": "kartlar",
+    "numara": "",
+    "kartlar": [
+     [
+      "Beste'nin yanıtı",
+      "Çok isterdim ama cumartesi kursum var. Çiçekli kumaşlarımı kardeşimle yollayayım, bebeklere elbise olur."
+     ],
+     [
+      "Koray'ın yanıtı",
+      "Cumartesi olmaz. Başka gün olsaydı gelirdim."
+     ]
+    ]
+   },
+   "gorsel_islev": "İki yanıt yalnız kartlardadır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 6,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "salep satıcısı",
+   "kok": "Bir müşteri ile salepçi, işletmenin sayfasında yazışmıştır.\n\n<b>Buna göre</b>\n\nI. Hamdi Bey, eleştiriyi kabul edip aldığı önlemi bildirmiştir.\nII. Nazlı, ilk yorumunda hem beğendiği hem beğenmediği yönü yazmıştır.\nIII. Nazlı'nın son yorumu, bardakla ilgili sorunun sürdüğünü göstermektedir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "“Salep güzeldi” sözünü atlar; Nazlı ilk yorumunda beğendiğini de belirttiği için II doğrudur.",
+    "C": "Yeniden yorum yazılmasını yakınma sanır; son yorumda teşekkür vardır, III yanlıştır.",
+    "D": "Özür dilemeyi önlem saymaz ve III'ü doğru bulur; oysa karton kılıf açık bir önlemdir."
+   },
+   "ilke": "Eleştiriye uygun yanıt, sorunu kabul eder ve ne yapıldığını bildirir.",
+   "sonuc": "I doğrudur: Hamdi Bey özür dilemiş, karton kılıf kullanmaya başlamıştır. II doğrudur: Salep beğenilmiş, sıcak bardak beğenilmemiştir. III yanlıştır: Nazlı son yorumunda teşekkür etmektedir.",
+   "belge": {
+    "tur": "yorum",
+    "baslik": "Köşebaşı Salepçisi · Yorumlar",
+    "yorumlar": [
+     [
+      "Nazlı",
+      "Salep güzeldi ama bardak elimi yaktı."
+     ],
+     [
+      "Hamdi Bey (salepçi)",
+      "Haklısınız, özür dilerim. Pazartesiden beri bardakları karton kılıfla veriyorum."
+     ],
+     [
+      "Nazlı",
+      "Dün yine uğradım, teşekkür ederim. Tarçını da boldu!"
+     ]
+    ]
+   },
+   "gorsel_islev": "Yazışma yalnız görseldedir.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 7,
+   "karar": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "trafik parkı",
+   "kok": "Lara bu fotoğrafı arkadaşı Tuna'ya yollamış, altına yalnız “Günüm böyle geçti.” yazmıştır.\n\n<b>Fotoğrafa bakan Tuna'nın yazacağı yanıt aşağıdakilerden hangisi olmalıdır?</b>",
+   "dogru": "Zincir tam da bugün mü kopmuş! Akşam birlikte onaralım mı?",
+   "yanlis": {
+    "Harika bir gün geçirmişsin! Parkuru kaç dakikada bitirdin?": "“Günüm böyle geçti” sözünü sevinçli sanır; Lara üzgündür ve parkuru sürememiştir.",
+    "Düşmüşsün, çok geçmiş olsun! Dizin hâlâ acıyor mu?": "Üzgün yüzü yaralanmaya bağlar; fotoğrafta yara yoktur, sorun kopan zincirdir.",
+    "Kaskın çok yakışmış! Bana da aynı renkten bulur musun?": "Öne çıkmayan bir ayrıntıya takılır; arkadaşının üzüntüsünü fark ettiğini göstermez."
+   },
+   "ilke": "Görselle gelen mesaja yanıt verirken kişinin duygusu ve bunun nedeni görselden anlaşılır.",
+   "sonuc": "Lara'nın elinde kopmuş bir zincir vardır; elleri yağlı, yüzü üzgündür. Arkadaşları sürerken o kenarda kalmıştır. Bu durumu anlayıp yardım öneren yanıt uygundur.",
+   "istem": "An outdoor children's traffic training park with miniature roads, small traffic lights and zebra crossings, sunny afternoon. In the foreground an 11-year-old girl with a yellow helmet and blue jacket sits on the kerb beside her bicycle; she holds a broken bicycle chain in her greasy black-stained hands and looks at it with a sad, disappointed face. Her bicycle has no chain on it. In the background three other children happily ride bicycles on the miniature road. The girl has no injury, no bandage and no torn clothes. No text, letters or numbers anywhere, signs are blank.",
+   "gorsel_islev": "Lara'nın duygusu ve nedeni yalnız fotoğraftan anlaşılır.",
+   "uyaran": "resim"
+  },
+  {
+   "no": 8,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "su terazisi",
+   "kok": "Derya, semtlerindeki tarihî bir yapı için belediyeye e-posta yazmıştır.\n\n<b>Belediyenin yapıya ekip yollayabilmesi için bu e-postaya hangi bilgi <u>eklenmelidir</u>?</b>",
+   "dogru": "Yapının hangi sokakta bulunduğu",
+   "yanlis": {
+    "Taşın ne zaman düştüğü": "Olayın zamanını eksik sanır; e-postada taşın “dün” düştüğü yazılıdır.",
+    "Belediyeden ne istendiği": "İsteğin belirsiz kaldığını düşünür; çevrenin kapatılması açıkça rica edilmiştir.",
+    "E-postayı kimin yazdığı": "İmzayı gözden kaçırır; Derya e-postanın sonuna adını ve soyadını yazmıştır."
+   },
+   "ilke": "Bir istek yazısında kim, ne, ne zaman ve nerede sorularının yanıtı bulunmalıdır.",
+   "sonuc": "E-postada yazanın adı, istek ve olayın zamanı vardır. Yapının yeri ise hiç belirtilmemiştir. Ekip nereye gideceğini bilemez; bu yüzden sokağın yazılması gerekir.",
+   "belge": {
+    "tur": "eposta",
+    "kimden": "Derya Sunar",
+    "kime": "Belediye Başvuru Birimi",
+    "konu": "Eski su terazisi",
+    "metin": [
+     "Sayın Yetkili,",
+     "Eskiden mahallelere su dağıtan taş kulenin, yani su terazisinin taşları dökülüyor. Dün bir çocuğun ayağının dibine taş düştü. Çevresinin kapatılmasını rica ederim.",
+     "Saygılarımla, Derya Sunar"
+    ]
+   },
+   "gorsel_islev": "E-postada bulunan ve bulunmayan bilgiler yalnız görselden anlaşılır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 9,
+   "karar": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "eski gramofon",
+   "kok": "Rüya, arkadaşına şu mesajı yazmıştır: “Selam! Yarın 10.00'daki sunumda dedenin gramofonunu çalalım. İğnesiyle getirsene :)” Arkadaşı hasta olunca Rüya aynı isteği müze müdürüne yazmaya karar vermiştir.\n\n<b>Aynı bilgileri koruyan ve yeni alıcıya uyan yazı hangisidir?</b>",
+   "dogru": "Sayın Müdürüm, yarın 10.00'daki sunumumuz için gramofonunuzu iğnesiyle ödünç verir misiniz?",
+   "yanlis": {
+    "Sayın Müdürüm, yarınki sunumumuzda çalmak için gramofonunuzu iğnesiyle birlikte ödünç verir misiniz?": "Nazik hitabı yeterli bulur; ilk mesajdaki saat bilgisi kaybolmuştur.",
+    "Merhaba, yarın 10.00'daki sunumda gramofon çalacağız; siz de iğnesini unutmadan getirirseniz iyi olur.": "Bütün bilgilerin geçmesine bakar; hitap ve anlatım bir müdüre yazılacak kadar saygılı değildir.",
+    "Sayın Müdürüm, yarın 10.00'daki sunumumuz için gramofonunuzu bize ödünç verebilir misiniz acaba?": "Saygılı anlatıma bakıp eksik bilgiyi fark etmez; iğnenin de istendiği yazılmamıştır."
+   },
+   "ilke": "Alıcı değişince hitap ve anlatım değişir, iletilecek bilgiler aynı kalır.",
+   "sonuc": "Korunacak bilgiler yarın, saat 10.00, sunum, gramofon ve iğnedir. Müdüre saygılı bir hitapla ve rica biçiminde yazılmalıdır. Beş bilgiyi de taşıyıp rica eden yazı bir tanedir.",
+   "uyaran": "metin"
+  },
+  {
+   "no": 10,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "kunduz barajı",
+   "kok": "Doğa günlüğü yazan Akın, sayfasında okurlarına bir soru sormuştur.\n\n<b>Hangi yorum, Akın'ın sorusuna yanıt vermektedir?</b>",
+   "dogru": "Daha çok gece çalışır, amcam akşamları izliyor.",
+   "yanlis": {
+    "Kuyruğu yassıdır, yüzerken ona dümen olur.": "Konunun kunduz olmasını yeterli sayar; Akın kuyruğu değil, çalışma zamanını sormuştur.",
+    "Ben de geçen yıl derede bir su samuru gördüm.": "Dere ile ilgili bir anıyı yanıt sanır; yorum başka bir hayvandan söz etmektedir.",
+    "Üç ağacı da aynı kunduz mu kemirmiş acaba?": "Konuyla ilgili yeni bir soruyu yanıt sayar; Akın'ın sorusu yine cevapsız kalır."
+   },
+   "ilke": "Bir soruya verilen yanıt, aynı konuda olmakla kalmamalı, sorulanı karşılamalıdır.",
+   "sonuc": "Akın, kunduzun günün hangi vaktinde çalıştığını sormaktadır. Bu soruya yalnız “gece” bilgisini veren yorum karşılık verir.",
+   "belge": {
+    "tur": "web",
+    "adres": "akinindogagunlugu.example",
+    "baslik": "Derede bir baraj!",
+    "metin": [
+     "Bugün derenin önünde dallardan yapılmış bir baraj gördüm. Kıyıdaki üç ağacın gövdesi kemirilmişti. Ama kunduzu bir türlü göremedim.",
+     "<b>Sizce kunduz ne zaman çalışır, gündüz mü, gece mi?</b>"
+    ]
+   },
+   "gorsel_islev": "Akın'ın sorusu yalnız sayfadadır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 11,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "çevrim içi satış",
+   "kok": "Bir satıcı, kargosunu soran müşterilere dört farklı yanıt göndermiştir. Her yanıtı 50 kişiye yollamış, sonra yeniden soru soranları saymıştır.\n\n<b>Grafikten çıkarılabilecek sonuç aşağıdakilerden hangisidir?</b>",
+   "dogru": "Geliş zamanını bildiren yanıt, müşterilerin çoğuna yetmiştir.",
+   "yanlis": {
+    "Teşekkür içeren yanıt, müşterilerin sorusunu en iyi karşılamıştır.": "Nazik sözün yettiğini düşünür; teşekkürden sonra 41 kişi yeniden sormuştur.",
+    "Kargonun yolda olduğunu bilmek, müşterilerin yarısına yetmiştir.": "29'u yarıdan az sanır; 50 kişinin yarısı 25'tir, yarıdan çoğu yeniden sormuştur.",
+    "“Bekleyiniz.” yanıtı kısa olduğu için en kolay anlaşılan yanıttır.": "Uzun çubuğu başarı sayar; grafik yeniden soranları gösterir, 45 en kötü sonuçtur."
+   },
+   "ilke": "Grafiği okurken önce çubukların neyi saydığına bakılır.",
+   "sonuc": "Çubuk kısaysa yeniden soran azdır, yani yanıt yeterli bulunmuştur. Geliş zamanını yazan yanıttan sonra yalnız 6 kişi yeniden sormuştur. 50 kişinin 44'ü bu bilgiyi yeterli bulmuştur.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "yatay",
+    "baslik": "Yanıttan sonra yeniden soru soranlar",
+    "etiketler": [
+     "Bekleyiniz.",
+     "Teşekkür ederiz.",
+     "Kargonuz yolda.",
+     "Kargonuz yarın 14.00'te gelir."
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       45,
+       41,
+       29,
+       6
+      ]
+     ]
+    ],
+    "birim": ""
+   },
+   "gorsel_islev": "Yeniden soranların sayısı yalnız grafiktedir.",
+   "uyaran": "grafik"
+  },
+  {
+   "no": 12,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "yüzme kulübü",
+   "kok": "Bir yüzme kulübü, yanıtlarını iki ölçüte göre denetlemektedir:\n1. Yanıt, soruyu karşılamalıdır.\n2. Yanıt, soranı kırmamalıdır.\n\n<b>Hangi yanıt birinci ölçüte uyduğu hâlde ikinci ölçüte <u>uymaz</u>?</b>",
+   "secenekler": [
+    "1. yanıt",
+    "2. yanıt",
+    "3. yanıt",
+    "4. yanıt"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Kısa yanıtı kırıcı sayar; “Bekleriz.” sözü nazik bir çağrıdır, soru da karşılanmıştır.",
+    "B": "Yanlış günü bildiren yanıtı seçer; bu yanıt naziktir ama birinci ölçüte uymaz.",
+    "D": "Kırıcı olduğu için seçer; ancak bu yanıt soruyu da karşılamaz, iki ölçüte de uymaz."
+   },
+   "ilke": "İki ölçütlü soruda her yanıt iki ölçütle ayrı ayrı sınanır.",
+   "sonuc": "1. yanıt iki ölçüte de uyar. 2. yanıt hafta sonu sorulduğu hâlde hafta içini söyler. 3. yanıt yaş sınırını bildirir ama “Okusaydınız” diyerek kırar. 4. yanıt hem kırar hem bilgi vermez.",
+   "belge": {
+    "tur": "tablo",
+    "basliklar": [
+     "",
+     "Soru",
+     "Yanıt"
+    ],
+    "satirlar": [
+     [
+      "1",
+      "Bonem yok, orada bulabilir miyim?",
+      "Girişte satılıyor. Bekleriz."
+     ],
+     [
+      "2",
+      "Hafta sonu kaçta kapanıyorsunuz?",
+      "Hafta içi 21.00'de kapanıyoruz. İyi günler."
+     ],
+     [
+      "3",
+      "Kardeşim 5 yaşında, katılabilir mi?",
+      "Sınır 6 yaş. Okusaydınız görürdünüz."
+     ],
+     [
+      "4",
+      "Kaydımı nasıl silebilirim?",
+      "Herkes buluyor, siz de arayın."
+     ]
+    ]
+   },
+   "gorsel_islev": "Sorular ve yanıtlar yalnız tablodadır.",
+   "uyaran": "tablo"
+  },
+  {
+   "no": 13,
+   "karar": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "çiçek dikimi",
+   "kok": "İki arkadaşın yazışması karışık olarak kartlara yazılmıştır.\n\n<b>Bu mesajların doğru sırası hangisidir?</b>",
+   "secenekler": [
+    "II - I - IV - III",
+    "II - IV - I - III",
+    "II - IV - III - I",
+    "IV - II - I - III"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "Onayı sorudan önceye koyar; “Elbette gelsin” sözü ancak kardeş sorulduktan sonra yazılabilir.",
+    "C": "Sevinme sözünü izinden önce sayar; kardeşe haber vermek için önce izin çıkması gerekir.",
+    "D": "Yazışmayı yanıtla başlatır; “Ben gelemem” sözü bir çağrıya karşılık verilmiştir."
+   },
+   "ilke": "Yazışmada her mesaj bir öncekine karşılıktır; bu bağ sırayı gösterir.",
+   "sonuc": "Önce çağrı yapılır (II). Çağrıya gelemeyen kişi kardeşini sorar (IV). Buna izin verilir (I). İzin çıkınca kardeşe haber verileceği yazılır (III).",
+   "belge": {
+    "tur": "kartlar",
+    "numara": "I",
+    "kartlar": [
+     [
+      "",
+      "Elbette gelsin, bir kürek de ona ayırırız."
+     ],
+     [
+      "",
+      "Pazar günü sokağa çiçek dikiyoruz, gelir misin?"
+     ],
+     [
+      "",
+      "Çok sevinecek, hemen haber veriyorum."
+     ],
+     [
+      "",
+      "Ben gelemem ama kardeşim gelebilir mi?"
+     ]
+    ]
+   },
+   "gorsel_islev": "Mesajlar yalnız kartlardadır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 14,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "teşekkür mektubu",
+   "kok": "Köy okuluna kitap yollayan bir yazar, öğrencilerden gelen mektup için şöyle demiştir: “Teşekkür etmeleri güzeldi. Ama beni asıl sevindiren, kitapların <u>okunduğunu</u> anlamak oldu.”\n\n<b>Yazara bunu düşündüren cümle aşağıdakilerden hangisidir?</b>",
+   "dogru": "Kayıp anahtarı kimin sakladığını sınıfça tartıştık.",
+   "yanlis": {
+    "Kitaplarınızı yeni rafımıza boy sırasıyla dizdik.": "Kitaplara özen gösterilmesini okunma kanıtı sayar; dizilen kitap henüz okunmamış olabilir.",
+    "Yolladığınız koliyi öğretmenimizle birlikte açtık.": "Kolinin ulaşmasını yeterli görür; cümle yalnız kitapların teslim alındığını bildirir.",
+    "Bizi düşünüp kitap yollamanız hepimizi duygulandırdı.": "Duygulanmayı okumayla karıştırır; bu cümle bir teşekkürdür, kitabın içeriğine değinmez."
+   },
+   "ilke": "Bir düşüncenin kanıtı, onu doğrudan gösteren ayrıntıdır.",
+   "sonuc": "Kayıp anahtar, kitabın içindeki bir olaydır. Bunu sınıfça tartışabilmek için kitabı okumuş olmak gerekir. Öteki cümleler kitaplar hiç açılmadan da yazılabilir.",
+   "uyaran": "metin"
+  },
+  {
+   "no": 15,
+   "karar": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "resim paylaşma",
+   "kok": "Kerime, arkadaşının çizimine “Bu kez güzel olmuş.” yorumunu yazmıştır. Yiğit “Öncekiler kötü müydü?” diye karşılık verince Kerime, istemeden onu kırdığını anlamıştır.\n\n<b>Aynı kırgınlığa yol <u>açmayacak</u> yorum hangisidir?</b>",
+   "dogru": "Güzel olmuş, gölgeleri yine çok iyi vermişsin.",
+   "yanlis": {
+    "Sonunda güzel olmuş, gölgeleri iyi vermişsin.": "Övgü sözlerine bakar; “sonunda” da öncekilerin güzel olmadığını düşündürür.",
+    "Eskisinden güzel olmuş, gölgeler yerine oturmuş.": "Karşılaştırmayı övgü sayar; “eskisinden” sözü önceki çizimleri küçümsemiş olur.",
+    "Bak, isteyince güzel oluyormuş, gölgeler çok iyi.": "Cesaret verdiğini sanır; “isteyince” sözü daha önce çabalamadığını düşündürür."
+   },
+   "ilke": "Bir sözcük, açıkça söylenmeyen bir yargıyı da sezdirebilir.",
+   "sonuc": "“Bu kez” sözü, öncekilerin güzel olmadığını sezdirmiştir. “Sonunda”, “eskisinden” ve “isteyince” sözleri de aynı etkiyi yapar. “Yine” ise önceki çizimlerin de iyi olduğunu anlatır.",
+   "uyaran": "metin"
+  },
+  {
+   "no": 16,
+   "karar": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "yeni doğan kuzu",
+   "kok": "Çoban Bekir bu fotoğrafı köyün mesaj grubuna yollamış, altına “Sabaha karşı geldi.” yazmıştır.\n\n<b>Fotoğrafa uygun yorum aşağıdakilerden hangisidir?</b>",
+   "dogru": "Gözün aydın, sağlıkla büyüsün! Adını koydun mu?",
+   "yanlis": {
+    "Hoş geldin, yolculuk nasıl geçti? Çok yoruldun mu?": "“Geldi” sözünü yolculuk sanır; fotoğrafta gelen kişi değil, yeni doğan kuzudur.",
+    "Geçmiş olsun, çok üzüldüm! Baytar ne dedi?": "Battaniyeyi hastalık belirtisi sayar; çobanın sevinçli yüzü kötü bir haber olmadığını gösterir.",
+    "Kar yine bastırmış, kolay gelsin! Yollar kapandı mı?": "Arkadaki kara odaklanır; paylaşımın asıl haberi olan kuzuyu fark etmez."
+   },
+   "ilke": "Fotoğrafla gelen haberi anlamak için kişinin yüzüne ve öne çıkan nesneye bakılır.",
+   "sonuc": "Çoban gülümseyerek yeni doğmuş kuzuyu göstermektedir. “Geldi” sözü kuzunun doğduğunu anlatır. Buna iyi dilekle karşılık veren yorum uygundur.",
+   "istem": "Early morning in front of a stone sheep barn in a snowy Anatolian mountain village, soft pink dawn light. A cheerful shepherd in his fifties with a grey moustache, a brown felt cloak and a knitted cap kneels and proudly holds a tiny newborn white lamb wrapped in a checked wool blanket; he smiles widely at the viewer. The mother sheep stands next to him sniffing the lamb. An oil lantern hangs by the barn door. No other people, no vehicle, no bandage, no text.",
+   "gorsel_islev": "Haberin ne olduğu yalnız fotoğraftan anlaşılır.",
+   "uyaran": "resim"
+  },
+  {
+   "no": 17,
+   "karar": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "ödev duyurusu",
+   "kok": "Bir öğretmen, sınıf grubundaki “Ödev neydi?” mesajlarını günlere göre saymıştır. Çarşamba sabahı duyurularının biçimini değiştirmiştir.\n\n<b>Öğretmenin yaptığı değişiklik aşağıdakilerden hangisi olabilir?</b>",
+   "dogru": "Duyuruya sayfa numarasını ve teslim gününü eklemiştir.",
+   "yanlis": {
+    "Duyuruyu kısaltıp yalnız “Ödeviniz var.” yazmıştır.": "Kısa duyurunun daha açık olduğunu düşünür; ödevin ne olduğu yazılmayınca sorular artardı.",
+    "Duyuruyu ödevin teslim edileceği günün sabahı yollamıştır.": "Zaman değişikliğini çözüm sanır; geç duyuru, öğrencilerin daha çok sormasına yol açardı.",
+    "Duyurunun sonuna çalışmayla ilgili bir özlü söz eklemiştir.": "Güzel sözün etkili olduğunu düşünür; özlü söz, ödevin ne olduğunu açıklamaz."
+   },
+   "ilke": "Açık ve eksiksiz bir ileti, okurun yeniden sormasını önler.",
+   "sonuc": "Soru sayısı salıdan çarşambaya 11'den 3'e düşmüştür. Öğrenciler sorularının yanıtını artık duyuruda bulmaktadır. Bunu, sayfayı ve teslim gününü yazmak sağlar.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "cizgi",
+    "baslik": "“Ödev neydi?” mesajlarının sayısı",
+    "etiketler": [
+     "Pazartesi",
+     "Salı",
+     "Çarşamba",
+     "Perşembe"
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       12,
+       11,
+       3,
+       2
+      ]
+     ]
+    ],
+    "eksen": "Mesaj"
+   },
+   "gorsel_islev": "Mesaj sayısındaki düşüş yalnız grafiktedir.",
+   "uyaran": "grafik"
+  },
+  {
+   "no": 18,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "kayıp eşya",
+   "kok": "Parktaki afişi gören dört kişi, verilen adrese yazmıştır.\n\n<b>Afişi hazırlayanların çantayı güvenle verebileceği kişinin yanıtı hangisidir?</b>",
+   "dogru": "Çanta benim. Ön gözünde baykuş anahtarlık, içinde yarım bir resim defteri var.",
+   "yanlis": {
+    "Çanta benim. Mavi renkli, sırtta taşınıyor; dün parkta oynarken unutmuşum.": "Doğru bilgiler verdiğini düşünür; bunların hepsi afişte yazılıdır, sahipliği kanıtlamaz.",
+    "Çanta benim. Bulduğunuz için ne kadar teşekkür etsem az, hemen gelip alayım.": "Nazik anlatımı güven verici bulur; yanıtta çantayla ilgili hiçbir ayrıntı yoktur.",
+    "Çanta kardeşimin olabilir. Fotoğrafını yollarsanız bakar, size hemen yazarım.": "İlgili davranmayı yeterli sayar; istenen ayrıntıyı vermek yerine afiştekilerden bilgi ister."
+   },
+   "ilke": "Uygun yanıt, karşı tarafın istediği bilgiyi verir; bilinen bilgiyi yinelemek yetmez.",
+   "sonuc": "Afiş, çantayı yalnız sahibinin bilebileceği bir ayrıntı istemektedir. Renk, yer ve gün zaten afiştedir. Anahtarlık ile yarım defteri ise ancak çantanın sahibi bilebilir.",
+   "belge": {
+    "tur": "afis",
+    "baslik": "BU ÇANTA KİMİN?",
+    "alt": "Dün oyun parkında mavi bir sırt çantası bulduk.",
+    "satirlar": [
+     "Yanlış kişiye vermek istemiyoruz.",
+     "Çanta seninse yalnız sahibinin bilebileceği bir ayrıntı yaz."
+    ],
+    "dip": "cantabulundu@park.example"
+   },
+   "gorsel_islev": "Çantayla ilgili bilinenler ve istenen bilgi yalnız afiştedir.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 19,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "apartman notu",
+   "kok": "Komşusunun kapısına bıraktığı notu okuyan Pelin, notun altına bir cümle yazacaktır.\n\n<b>Nottaki sorunu çözecek cümle aşağıdakilerden hangisidir?</b>",
+   "dogru": "Özür dilerim, artık akşam sekizden sonra çalmayacağım.",
+   "yanlis": {
+    "Bebeğiniz hayırlı olsun, adını ne koyduğunuzu merak ettim.": "Bebek haberine yanıt verir; komşunun yakındığı ses sorununa hiç değinmez.",
+    "Ben gündüz çalışıyorum, piyanoya ancak gece vaktim kalıyor.": "Durumunu açıklamayı yeterli bulur; bu cümle gece çalmayı sürdüreceğini düşündürür.",
+    "Piyano çalmayı seviyorsanız size de ders verebilirim.": "Piyano sözüne takılır; komşu ders istememekte, geceki sesten uyuyamadığını yazmaktadır."
+   },
+   "ilke": "Bir sorunu bildiren yazıya verilecek yanıt, o soruna çözüm getirmelidir.",
+   "sonuc": "Komşu, gece çalınan piyano yüzünden uyuyamamaktadır. Akşamdan sonra çalmamak bu sorunu ortadan kaldırır.",
+   "belge": {
+    "tur": "defter",
+    "baslik": "Sevgili komşum,",
+    "satirlar": [
+     "Dün gece piyano sesinden",
+     "bebeğimi uyutamadım.",
+     "Güzel çalıyorsunuz ama saat on birdi.",
+     "Bir çözüm bulabilir miyiz?",
+     "7 numaradan Sevgi"
+    ]
+   },
+   "gorsel_islev": "Komşunun yakındığı durum yalnız nottadır.",
+   "uyaran": "belge"
+  },
+  {
+   "no": 20,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "okur köşesi",
+   "kok": "Bir dergide okur mektubu ile yazarın yanıtı yayımlanmıştır.\n\n<b>Buna göre</b>\n\nI. Yazar, Aras'ı ipucu vererek düşünmeye yöneltmiştir.\nII. Aras, öyküyü beğenmediği için yazara mektup yollamıştır.\nIII. Yazar, sonucu neden açıkça söylemediğini belirtmiştir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Yazarın son cümlesini atlar; “öykünün yarısını elinden almış olurum” sözü bir nedendir, III de doğrudur.",
+    "B": "Anlayamamayı beğenmemek sayar; Aras öyküyü iki kez okumuş ve merakla sormuştur.",
+    "D": "I'i yanlış sayar; feneri kimin yaktığına bakmasını istemek açık bir ipucudur."
+   },
+   "ilke": "Bir yanıt, soruyu karşılarken karşıdakini düşünmeye de çağırabilir.",
+   "sonuc": "I doğrudur: Fener ipucu verilmiştir. II yanlıştır: Aras beğenmediğini değil, anlayamadığını yazmıştır. III doğrudur: Yazar, sonucu söylerse okurun payını almış olacağını belirtmiştir.",
+   "belge": {
+    "tur": "gazete",
+    "gazete": "ÇOCUK ve KİTAP",
+    "tarih": "Mayıs 2026",
+    "sayfa": "Okur Köşesi",
+    "baslik": "“Göldeki Işık” üzerine",
+    "metin": [
+     "<b>Aras:</b> Öykünüzü iki kez okudum. Balıkçının neden geri döndüğünü yine anlayamadım. Açıklar mısınız?",
+     "<b>Yazar:</b> Sevgili Aras, ikinci sayfadaki feneri kimin yaktığına bir daha bak. Sonucu ben söylersem öykünün yarısını elinden almış olurum."
+    ]
+   },
+   "gorsel_islev": "Mektup ve yanıt yalnız dergi sayfasındadır.",
+   "uyaran": "belge"
+  }
+ ]
+}

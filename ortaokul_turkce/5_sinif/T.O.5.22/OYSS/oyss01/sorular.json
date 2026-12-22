@@ -13,40 +13,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem, beş hafta boyunca kitap okumaya ayırdığı süreyi grafikte gösterdi. Kesikli çizgi, Kerem'in haftalık 150 dakikalık hedefidir.",
+   "kok": "Simge, haftada 120 dakika okumayı hedeflemiş, beş haftalık okuma süresini grafikte göstermiştir. Dördüncü haftanın yanına “Sınavlarım vardı.” notunu düşmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kerem'in hedefine ulaşamadığı haftaları yazınız.",
-     "beklenen": "1. hafta (120), 3. hafta (140), 5. hafta (100)",
-     "puan": 6
+     "kok": "<b>Simge'nin hedefinin altında kaldığı haftaları ve her birinde kaç dakika eksik okuduğunu yazınız.</b>",
+     "beklenen": "2. hafta: 20 dakika eksik (100). 4. hafta: 60 dakika eksik (60). Kısmi puan: Haftaları doğru yazıp eksik süreleri hesaplamayan cevap 3 puan; bir haftayı süresiyle doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2. hafta: 20 dakika eksik (100). 4. hafta: 60 dakika eksik (60).",
+      "kismi": "Haftaları doğru yazıp eksik süreleri hesaplamayan cevap 3 puan; bir haftayı süresiyle doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kerem'in 5. haftadaki düşüş için alabileceği bir tedbiri yazınız.",
-     "beklenen": "Örnek: Her gün belirli bir saatte en az 25 dakika okumayı planlamak.",
-     "puan": 5
+     "kok": "<b>Simge'nin sınav haftalarında okumayı bütünüyle aksatmaması için bir önlem yazınız.</b>",
+     "beklenen": "Örnek: Sınav haftasında hedefini küçültüp her gün yatmadan önce 10 dakika okuyabilir. (Sınav haftasına uygun, ne zaman ve ne kadar okuyacağını gösteren başka önlemler de kabul edilir.) Kısmi puan: “Daha çok okumalı.” gibi nasıl yapılacağını göstermeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: Sınav haftasında hedefini küçültüp her gün yatmadan önce 10 dakika okuyabilir. (Sınav haftasına uygun, ne zaman ve ne kadar okuyacağını gösteren başka önlemler de kabul edilir.)",
+      "kismi": "“Daha çok okumalı.” gibi nasıl yapılacağını göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1. hafta (120), 3. hafta (140), 5. hafta (100); b) Örnek: Her gün belirli bir saatte en az 25 dakika okumayı planlamak.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da her hafta 2; b 5 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: Kerem'in haftalık okuma süresi (120, 160, 140, 170, 100 dk), 150 dk hedef çizgisi",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_O22_OYSS_01",
    "ogrenme_ciktisi": "T.O.5.22. Okuma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · okuma sürecini değerlendirme",
    "no": 1,
-   "gorsel": "gorseller/T5_O22_OYSS_01.png"
+   "gorsel": "gorseller/T5_O22_OYSS_01_v2.png",
+   "gorsel_islev": "Okuma süreleri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Melis, bu dönem okuduğu kitapları türlerine göre grafikte gösterdi.",
+   "kok": "Oya, dönem boyunca okuduğu kitaplara puan vermiş, sonra şöyle demiştir: “Kısa kitapları seviyorum, uzun kitaplar bana göre değil.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Melis'in en çok ve en az okuduğu türleri yazınız.",
-     "beklenen": "En çok: masal (6) · En az: şiir ve biyografi (1'er)",
-     "puan": 5
+     "kok": "<b>Oya'nın en yüksek ve en düşük puan verdiği kitapları sayfa sayılarıyla birlikte yazınız.</b>",
+     "beklenen": "En yüksek: Fırtına Adası, 210 sayfa (5 puan). En düşük: Mavi Bisiklet, 45 sayfa (2 puan). Kısmi puan: Kitaplardan yalnız birini sayfa sayısıyla doğru yazan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "En yüksek: Fırtına Adası, 210 sayfa (5 puan). En düşük: Mavi Bisiklet, 45 sayfa (2 puan).",
+      "kismi": "Kitaplardan yalnız birini sayfa sayısıyla doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Melis'e gelecek dönem için okuma önerisinde bulununuz ve gerekçesini yazınız.",
-     "beklenen": "Örnek: Şiir ve biyografi kitaplarına daha çok yer vermeli; böylece farklı türleri tanıyıp bilgisini genişletir.",
-     "puan": 6
+     "kok": "<b>Oya'nın kendisiyle ilgili düşüncesinin doğru olup olmadığını tablodaki verilerle değerlendiriniz.</b>",
+     "beklenen": "Doğru değildir. En uzun iki kitaba 5 ve 4, en kısa iki kitaba 2 ve 3 puan vermiştir; uzun kitapları daha çok sevmiştir. Ayrıca uzun kitapların ikisi de macera türündedir. Kısmi puan: “Doğru değildir.” deyip tablodan veri göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Doğru değildir. En uzun iki kitaba 5 ve 4, en kısa iki kitaba 2 ve 3 puan vermiştir; uzun kitapları daha çok sevmiştir. Ayrıca uzun kitapların ikisi de macera türündedir.",
+      "kismi": "“Doğru değildir.” deyip tablodan veri göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) En çok: masal (6) · En az: şiir ve biyografi (1'er); b) Örnek: Şiir ve biyografi kitaplarına daha çok yer vermeli; böylece farklı türleri tanıyıp bilgisini genişletir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b'de öneri 3, gerekçe 3 puan.",
-    "sifir": "Grafik yorumlanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafik: Melis'in bu dönem okuduğu kitap türleri (masal 6, macera 3, şiir 1, biyografi 1)",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_O22_OYSS_03",
    "ogrenme_ciktisi": "T.O.5.22. Okuma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · okuma sürecini değerlendirme",
    "no": 3,
-   "gorsel": "gorseller/T5_O22_OYSS_03.png"
+   "gorsel": "gorseller/T5_O22_OYSS_03_v2.png",
+   "gorsel_islev": "Kitap bilgileri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Burak, mart ayı boyunca kitap okuduğu günleri takvimde işaretledi.",
+   "kok": "Kuzey, aynı bilim yazısını iki ayrı günde okumuş, her okumadan sonra defterine not almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Burak'ın okuma sürecindeki bir güçlü ve bir gelişmeye açık yönünü takvimden yararlanarak yazınız.",
-     "beklenen": "Güçlü: 1. ve 4. haftalarda her gün okuması / takvim tutması · Gelişmeye açık: 3. haftada 15-19 Mart arasında 5 gün ara vermesi",
-     "puan": 6
+     "kok": "<b>Kuzey'in iki okuması arasındaki iki farkı yazınız.</b>",
+     "beklenen": "İlk okumada başlıkları atlamış, ikincide önce başlıklara bakmıştır. İlk okumada anlamadığı yeri geçmiş, ikincide şemayla karşılaştırmıştır. İlkinde bir, ikincide dört bilgi aklında kalmıştır (ikisi yeterlidir). Kısmi puan: Tek farkı doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlk okumada başlıkları atlamış, ikincide önce başlıklara bakmıştır. İlk okumada anlamadığı yeri geçmiş, ikincide şemayla karşılaştırmıştır. İlkinde bir, ikincide dört bilgi aklında kalmıştır (ikisi yeterlidir).",
+      "kismi": "Tek farkı doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Burak'ın güçlü yönünü önümüzdeki aya nasıl aktarabileceğini yazınız.",
-     "beklenen": "Örnek: 4. haftadaki gibi her gün aynı saatte okumayı sürdürür, takvimini işaretlemeye devam eder.",
-     "puan": 5
+     "kok": "<b>Kuzey'in ikinci okumada kullandığı bir yolu, başka bir derste nasıl kullanabileceğini örnek vererek yazınız.</b>",
+     "beklenen": "Örnek: Sosyal bilgilerde üniteye başlamadan alt başlıkları okuyup ne anlatılacağını tahmin edebilir. (Metindeki bir yolu belirli bir derse uygulayan başka örnekler de kabul edilir.) Kısmi puan: Yolu yazıp hangi derste nasıl kullanılacağını göstermeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: Sosyal bilgilerde üniteye başlamadan alt başlıkları okuyup ne anlatılacağını tahmin edebilir. (Metindeki bir yolu belirli bir derse uygulayan başka örnekler de kabul edilir.)",
+      "kismi": "Yolu yazıp hangi derste nasıl kullanılacağını göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Güçlü: 1. ve 4. haftalarda her gün okuması / takvim tutması · Gelişmeye açık: 3. haftada 15-19 Mart arasında 5 gün ara vermesi; b) Örnek: 4. haftadaki gibi her gün aynı saatte okumayı sürdürür, takvimini işaretlemeye devam eder.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da her yön 3; b 5 puan.",
-    "sifir": "Değerlendirme yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Burak'ın Mart okuma takvimi: 1-2. hafta neredeyse her gün; 3. hafta 15-19 Mart art arda boş; 4. hafta her gün",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_O22_OYSS_04",
    "ogrenme_ciktisi": "T.O.5.22. Okuma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · okuma sürecini değerlendirme",
    "no": 4,
-   "gorsel": "gorseller/T5_O22_OYSS_04.png"
+   "gorsel": "gorseller/T5_O22_OYSS_04_v2.png",
+   "gorsel_islev": "Okuma notları yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bu dönem kendi okuma sürecinizi değerlendiren, en az 8 cümlelik bir yazı yazınız. Yazınızda okuduğunuz kitap sayısını ve türlerini, okuma sürecinizdeki en az iki güçlü yönü ve iki gelişmeye açık yönü belirtiniz. Her gelişmeye açık yönünüz için bir tedbir yazınız. Son olarak güçlü yönlerinizi gelecek dönem nasıl sürdüreceğinizi açıklayınız. Yazınıza bir başlık koyunuz.",
+   "kok": "Kendinizi bir “okur” olarak tanıtacağınız bir mektubu, gelecek yıl aynı sırada oturacak 5. sınıf öğrencisine yazınız. <b>En az 8 cümlelik mektubunuzda okurken iyi yaptığınız iki şeyi, zorlandığınız bir şeyi ve bu zorluğu aşmak için denediğiniz ya da deneyeceğiniz yolu anlatınız.</b> Mektubunuzu ona vereceğiniz bir okuma önerisiyle bitiriniz.",
    "parts": [],
    "puan": 55,
-   "beklenen": "Okuma deneyimine dayanan; örneğin düzenli okuma ve iyi anlama gibi güçlü yönleri, okuma hızı ve tür çeşitliliği gibi gelişmeye açık yönleri ve bunlara uygun tedbirleri (tekrarlı okuma, farklı türlerden kitap seçme) içeren, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Hitap ve bitiş sözü olan, en az 8 cümlelik bir mektup. Örneklerle anlatılmış iki güçlü yön, bir zorluk, bu zorluğa uygun bir çözüm yolu ve gerekçeli bir okuma önerisi yer alır. Puanlama: güçlü yönler 16, zorluk ve çözüm yolu 16, okuma önerisi 10, mektup düzeni ile yazım ve noktalama 13 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 55 puan.",
-    "kismi": "Başlık 3; kitap sayısı ve türleri 6; iki güçlü yön 10; iki gelişmeye açık yön 10; her biri için uygun tedbir 12; güçlü yönleri sürdürme planı 6; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 55 puan.",
+    "kismi": "Tek güçlü yön yazan o ölçütten 8 puan; zorluğu yazıp çözüm yolu belirtmeyen 7 puan; önerisinin nedenini yazmayan 5 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_O22_OYSS_05",
    "ogrenme_ciktisi": "T.O.5.22. Okuma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · okuma sürecini değerlendirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

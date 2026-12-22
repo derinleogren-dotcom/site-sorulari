@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, tavan arasında bulduğu eski kutudan çıkan madalyayı ve sararmış kâğıdı dedesine göstermiş; dedesinin gözleri dolmuştur.",
+   "kok": "Bit pazarından alınan eski bir bavulun gizli gözünden üç şey çıkmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Madalyanın aile için önemiyle ilgili bir çıkarım yazınız ve iki ipucu gösteriniz.",
-     "beklenen": "Madalya ailenin geçmişine ait değerli bir hatıradır · İpuçları: eski kutu, sararmış kâğıt, dedenin gözyaşı (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Bavulun sahibinin yolculuğuyla ilgili bir çıkarım yazınız ve dayandığınız iki ipucunu belirtiniz.</b>",
+     "beklenen": "Kişi, planladığı yolculuğa çıkmamıştır. İpuçları: biletin kullanılmamış olması, notta \"Gitme\" yazması, karanfilin saklanması (ikisi yeterlidir). Kısmi puan: Çıkarım 2, her doğru ipucu 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kişi, planladığı yolculuğa çıkmamıştır. İpuçları: biletin kullanılmamış olması, notta \"Gitme\" yazması, karanfilin saklanması (ikisi yeterlidir).",
+      "kismi": "Çıkarım 2, her doğru ipucu 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Dedenin madalyayı Elif'e uzatmasının derin anlamını yazınız.",
-     "beklenen": "Geçmişin değerlerini ve hatırasını yeni kuşağa emanet etmesi",
-     "puan": 6
+     "kok": "<b>Karanfilin yıllarca saklanmasının ne anlama gelebileceğini bir cümleyle açıklayınız.</b>",
+     "beklenen": "Karanfil, notu yazan kişiye duyulan sevgiyi ya da o güne verilen değeri gösterir. (Değer, sevgi ya da anı anlamı taşıyan başka cevaplar kabul edilir.) Kısmi puan: \"Çiçekleri seviyormuş.\" gibi olayla bağ kurmayan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Karanfil, notu yazan kişiye duyulan sevgiyi ya da o güne verilen değeri gösterir. (Değer, sevgi ya da anı anlamı taşıyan başka cevaplar kabul edilir.)",
+      "kismi": "\"Çiçekleri seviyormuş.\" gibi olayla bağ kurmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Madalya ailenin geçmişine ait değerli bir hatıradır · İpuçları: eski kutu, sararmış kâğıt, dedenin gözyaşı (herhangi ikisi); b) Geçmişin değerlerini ve hatırasını yeni kuşağa emanet etmesi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da çıkarım 2, her ipucu 2; b 6 puan.",
-    "sifir": "Çıkarım yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç numaralı kare: 1. karede Elif tavan arasında eski bir kutuya eğiliyor; 2. karede Elif kutudan çıkan madalyayı ve sararmış kâğıdı dedesine gösteriyor; 3. karede oturan dedenin gözünden yaş süzülüyor, madalyayı Elif'e uzatıyor.",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_O8_OYSS_01",
    "ogrenme_ciktisi": "T.O.6.8. Metnin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · basit çıkarım",
    "no": 1,
-   "gorsel": "gorseller/T6_O8_V01.png"
+   "gorsel": "gorseller/T6_O8_OYSS_01_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "6-A sınıfı ekim ayında bir çocuk kitapları yazarıyla söyleşi yapmıştır. Grafikte sınıfın aylara göre okul kütüphanesinden ödünç aldığı roman sayısı verilmiştir.",
+   "kok": "Bir köy minibüsünün yolcu sayıları grafikte gösterilmiştir. Şoför defterine şu notu eklemiştir: “Çarşamba sabahı bagaj boş sepetle, akşam dolu sepetle doluyor.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Eylül'den kasıma ödünç alınan roman sayısındaki toplam artışı hesaplayınız.",
-     "beklenen": "31 − 10 = 21",
-     "puan": 6
+     "kok": "<b>Çarşamba günü yolcu sayısının artmasının nedenini, grafikten ve nottan birer ipucuyla açıklayınız.</b>",
+     "beklenen": "Çarşamba günü ilçede pazar kuruluyor olabilir. Grafikte yolcu sayısı 5–7 iken çarşamba 21'e çıkmıştır; notta boş sepetler dolu dönmektedir. Kısmi puan: Neden 2, grafikteki sayı 2, nottaki sepet ipucu 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Çarşamba günü ilçede pazar kuruluyor olabilir. Grafikte yolcu sayısı 5–7 iken çarşamba 21'e çıkmıştır; notta boş sepetler dolu dönmektedir.",
+      "kismi": "Neden 2, grafikteki sayı 2, nottaki sepet ipucu 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak yazar söyleşisinin öğrenciler üzerindeki etkisini bir çıkarımla yazınız.",
-     "beklenen": "Söyleşi öğrencilerin roman okumaya ilgisini artırmış, bu ilgi söyleşiden sonraki ay da sürmüştür.",
-     "puan": 6
+     "kok": "<b>Bir çarşamba günü minibüs çalışmazsa köyde ne gibi bir sorun yaşanacağını tahmin edip gerekçesini yazınız.</b>",
+     "beklenen": "Köylüler pazara gidemez, haftalık yiyeceğini alamaz ya da ürününü satamaz; çünkü yolcuların çoğu pazara sepetle gitmektedir. Kısmi puan: Yalnız \"Köylüler ilçeye gidemez.\" yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Köylüler pazara gidemez, haftalık yiyeceğini alamaz ya da ürününü satamaz; çünkü yolcuların çoğu pazara sepetle gitmektedir.",
+      "kismi": "Yalnız \"Köylüler ilçeye gidemez.\" yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 31 − 10 = 21; b) Söyleşi öğrencilerin roman okumaya ilgisini artırmış, bu ilgi söyleşiden sonraki ay da sürmüştür.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da işlem 3, sonuç 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 6-A'nın ödünç aldığı roman sayısı: Eylül 10, Ekim (yazar söyleşisi) 24, Kasım 31.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_O8_OYSS_03",
    "ogrenme_ciktisi": "T.O.6.8. Metnin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · basit çıkarım",
    "no": 3,
-   "gorsel": "gorseller/T6_O8_OYSS_03.png"
+   "gorsel": "gorseller/T6_O8_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, akşam saatlerinde odasında tek başına oturmaktadır.",
+   "kok": "Bir öykü parçası ile iki öğrencinin çıkarımı kartlarda verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın duygu durumunu iki ipucuyla birlikte yazınız.",
-     "beklenen": "Özlem/hüzün · İpuçları: yağmur, loş ışık, eğik baş, asker fotoğrafı (herhangi ikisi)",
-     "puan": 5
+     "kok": "<b>Hangi öğrencinin çıkarımının metinle desteklendiğini iki ipucu göstererek belirleyiniz.</b>",
+     "beklenen": "Nermin'in çıkarımı desteklenir. İpuçları: ışığın yanık kalması, kapının aralık bırakılması, masaya iki bardak konması (ikisi yeterlidir). Kısmi puan: Nermin'i yazan 1, her doğru ipucu için 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Nermin'in çıkarımı desteklenir. İpuçları: ışığın yanık kalması, kapının aralık bırakılması, masaya iki bardak konması (ikisi yeterlidir).",
+      "kismi": "Nermin'i yazan 1, her doğru ipucu için 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Resimdeki ayrıntılardan yola çıkarak Can'ın düşünceleri hakkında, kesinlik bildirmeyen bir tahmin cümlesi yazınız.",
-     "beklenen": "Örnek: Can, belki de uzakta görev yapan bir yakınını özlüyor olabilir.",
-     "puan": 6
+     "kok": "<b>Öteki öğrencinin çıkarımını destekleyecek biçimde parçanın ikinci ve üçüncü cümlelerini yeniden yazınız.</b>",
+     "beklenen": "Saatçinin kimseyi istemediğini ya da yorgun olduğunu sezdiren iki cümle. Örnek: \"Işığı söndürdü, perdeyi sonuna kadar çekti. Başını masaya koyup gözlerini kapadı.\" Kısmi puan: Uygun her cümle 3 puandır. \"Saatçi yorgundu.\" gibi doğrudan söyleyen cümle 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Saatçinin kimseyi istemediğini ya da yorgun olduğunu sezdiren iki cümle. Örnek: \"Işığı söndürdü, perdeyi sonuna kadar çekti. Başını masaya koyup gözlerini kapadı.\"",
+      "kismi": "Uygun her cümle 3 puandır. \"Saatçi yorgundu.\" gibi doğrudan söyleyen cümle 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Özlem/hüzün · İpuçları: yağmur, loş ışık, eğik baş, asker fotoğrafı (herhangi ikisi); b) Örnek: Can, belki de uzakta görev yapan bir yakınını özlüyor olabilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da duygu 1, her ipucu 2; b 6 puan.",
-    "sifir": "Duygu belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yağmurlu bir akşam, loş odada Can masada başını eğmiş oturuyor; raftaki çerçevede asker üniformalı bir fotoğraf; pencerede yağmur damlaları.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_O8_OYSS_04",
    "ogrenme_ciktisi": "T.O.6.8. Metnin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · basit çıkarım",
    "no": 4,
-   "gorsel": "gorseller/T6_O8_V04.png"
+   "gorsel": "gorseller/T6_O8_OYSS_04_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kurtuluş Savaşı yıllarında kağnılarla cephane taşıyan bir köylü kadının bir gecesini anlatan kısa bir öykü yazınız. Öykünüz en az 8 cümleden oluşsun. Kahramanınızın duygularını ve kararlılığını doğrudan söylemeyiniz; bunları davranışları, konuşmaları ve çevresindeki ayrıntılar (hava, ışık, sesler) aracılığıyla okura sezdiriniz. Öykünüze bir başlık koyunuz. Öykünüzün altına, okurun hangi ipucundan hangi çıkarımı yapmasını istediğinizi iki örnekle açıklayınız.",
+   "kok": "Uzun süredir görüşmeyen iki arkadaş, bir vapur iskelesinde karşılaşır. <b>Bu karşılaşmayı, arkadaşların duygularını adıyla söylemeden davranış, konuşma ve çevre ayrıntılarıyla sezdiren bir öykü yazınız.</b> Öykünün altına, okurun yapmasını beklediğiniz iki çıkarımı ve bunların ipuçlarını ekleyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Başlıklı; duyguları doğrudan söylemeden davranış ve ortam ayrıntılarıyla sezdiren; en az 8 cümlelik öykü ve altında iki ipucu-çıkarım açıklaması.",
+   "beklenen": "İki arkadaşın karşılaşmasını anlatan, duyguları davranış ve ayrıntılarla sezdiren öykü; altında iki çıkarım ve her birinin öyküdeki ipucu (ör. \"Kırgındılar: Selamlaşırken ellerini ceplerinden çıkarmadılar.\"). Puanlama: olayın kuruluşu 13, duyguların sezdirilmesi 16, iki çıkarım ve ipucu 16, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
     "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; konuya uygun olay örgüsü 8; duygu ve kararlılığın davranışlarla sezdirilmesi 14; ortam ayrıntıları 8; iki ipucu-çıkarım açıklaması 10; en az 8 cümle 4; yazım-noktalama 3; tutarlılık 3.",
-    "sifir": "Yazı yazılmamış."
+    "kismi": "Duygu adı söylenmişse sezdirme ölçütünden en çok 6 puan; ipucu yazılmayan her çıkarım için 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T6_O8_OYSS_05",
    "ogrenme_ciktisi": "T.O.6.8. Metnin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · basit çıkarım",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "Görsel yoktur; yazma görevidir.",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

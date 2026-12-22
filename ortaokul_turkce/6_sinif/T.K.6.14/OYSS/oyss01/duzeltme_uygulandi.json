@@ -1,0 +1,152 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "karar": "yenile",
+   "kok": "Bir belediye, parkta çektiği bu fotoğraf için kasabalılardan sesli yorum istemiştir.",
+   "parts": [
+    {
+     "kok": "<b>Fotoğrafta gördüğünüz iki ayrıntıyı, yorum katmadan yazınız.</b>",
+     "beklenen": "Herkesin görebileceği iki ayrıntı. Örnek: Bankın üstünde eski botlar var. Botların içinde çiçek açmış. Yanında bir baston duruyor.",
+     "kismi": "Her yorumsuz ayrıntı 3 puandır. \"Biri botlarını özlemiş.\" gibi yorum içeren söz puan almaz.",
+     "puan": 6
+    },
+    {
+     "kok": "<b>Fotoğrafı “bence” diye başlayan ve gerekçesini fotoğraftan alan bir cümleyle yorumlayınız.</b>",
+     "beklenen": "Görüş ve fotoğraftan gerekçe içeren cümle. Örnek: \"Bence bu fotoğraf eskiyen şeylerin de yeni bir yaşama yer açtığını anlatıyor; çünkü yıpranmış botlarda çiçekler büyüyor.\"",
+     "kismi": "Görüş 3, fotoğraftan gerekçe 3 puandır.",
+     "puan": 6
+    }
+   ],
+   "istem": "A park bench under a big plane tree in soft morning light. On the bench stands a pair of very old, worn-out brown leather boots with cracked toes; colourful small flowers grow out of them like flowerpots. A wooden walking stick leans against the bench. Fallen leaves on the path. No people in the picture. No text, letters or numbers anywhere in the image.",
+   "gorsel_islev": "Sahnedeki kişi, nesne ve olaylar yalnız görseldedir."
+  },
+  {
+   "no": 2,
+   "karar": "yenile",
+   "kok": "Bir müzede rehber ile ziyaretçi, camın arkasındaki kırık testi üzerine konuşmuştur.",
+   "parts": [
+    {
+     "kok": "<b>Ziyaretçinin konuşmasındaki gözlem cümlesini ve yorum cümlesini ayırarak yazınız.</b>",
+     "beklenen": "Gözlem: \"Testinin kulpu kırılmış, sonra telle bağlanmış.\" Yorum: \"Bence sahibi onu çok seviyormuş.\"",
+     "kismi": "Doğru yazılan her cümle 3 puandır.",
+     "puan": 6
+    },
+    {
+     "kok": "<b>Rehberin sorusuna, ziyaretçinin yorumunu destekleyecek gerekçeli bir cevap yazınız.</b>",
+     "beklenen": "Kırık testiyi atmayıp onarma ile değer verme arasında bağ kuran cevap. Örnek: \"Çünkü kırılınca atmamış, uğraşıp telle onarmış; insan ancak değer verdiği eşyaya böyle emek verir.\"",
+     "kismi": "Yalnız \"Çünkü onarmış.\" yazan cevap 3 puan alır; onarma ile sevgi arasındaki bağı açıklayan cevap tam puan alır.",
+     "puan": 6
+    }
+   ],
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Rehber",
+      "“Bu testi, bir köy evinin temelinden çıktı.”"
+     ],
+     [
+      "Ziyaretçi",
+      "“Testinin kulpu kırılmış, sonra telle bağlanmış. Bence sahibi onu çok seviyormuş.”"
+     ],
+     [
+      "Rehber",
+      "“Neden böyle düşündünüz?”"
+     ]
+    ]
+   },
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir."
+  },
+  {
+   "no": 3,
+   "karar": "yenile",
+   "kok": "Bir sokakta trafiğe kapalı saatler uygulaması başlamıştır. Dışarıda oynayan çocuk sayısı grafikte gösterilmiştir.",
+   "parts": [
+    {
+     "kok": "<b>Grafikteki değişimi iki veri kullanarak, yorum katmadan aktarınız.</b>",
+     "beklenen": "Dışarıda oynayan çocuk sayısı 1. haftada 8 iken 4. haftada 32 olmuştur. (Başka iki haftanın doğru karşılaştırılması da kabul edilir.)",
+     "kismi": "Doğru kullanılan her veri 2, değişimi belirtme 2 puandır.",
+     "puan": 6
+    },
+    {
+     "kok": "<b>Bu değişimle ilgili görüşünüzü, veriye dayanan bir gerekçeyle iki cümlede ifade ediniz.</b>",
+     "beklenen": "Kişisel görüş ve veriye dayalı gerekçe. Örnek: \"Bana göre sokaklar daha sık kapatılmalı. Çünkü araç olmayınca oynayan çocuk sayısı dört katına çıkmış.\"",
+     "kismi": "Görüş 3, grafikten alınan gerekçe 3 puandır.",
+     "puan": 6
+    }
+   ],
+   "belge": {
+    "tur": "grafik",
+    "cins": "sutun",
+    "baslik": "Sokakta oynayan çocuklar",
+    "etiketler": [
+     "1. hafta",
+     "2. hafta",
+     "3. hafta",
+     "4. hafta"
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       8,
+       15,
+       24,
+       32
+      ]
+     ]
+    ],
+    "eksen": "Çocuk sayısı"
+   },
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "uyaran": "grafik"
+  },
+  {
+   "no": 4,
+   "karar": "yenile",
+   "kok": "“Son Vagon” öyküsünün sonunda kahraman, treni beklerken biletini yırtıp istasyondan ayrılır. İki okur bu sonu yorumlamıştır.",
+   "parts": [
+    {
+     "kok": "<b>Hangi okurun yorumunun gerekçeli olduğunu, gerekçesini göstererek yazınız.</b>",
+     "beklenen": "Nurcan'ın yorumu gerekçelidir. Gerekçesi, kahramanın trene binmek yerine evine giden yola dönmesidir.",
+     "kismi": "Doğru okuru yazma 2, gerekçeyi gösterme 3 puandır.",
+     "puan": 5
+    },
+    {
+     "kok": "<b>Öykünün sonu için bu iki yorumdan farklı bir yorum yapıp onu gerekçelendiriniz.</b>",
+     "beklenen": "Biletin yırtılmasına dayanan farklı bir yorum. Örnek: \"Bence kahraman birine kızgındı; çünkü bileti cebine koymak yerine yırttı.\"",
+     "kismi": "Farklı yorum 3, sondaki olaya dayanan gerekçe 3 puandır.",
+     "puan": 6
+    }
+   ],
+   "belge": {
+    "tur": "yorum",
+    "baslik": "“Son Vagon” okur yorumları",
+    "yorumlar": [
+     [
+      "Haydar",
+      "“Bence çok kötü bir son. Hiç olmamış, beğenmedim.”"
+     ],
+     [
+      "Nurcan",
+      "“Bence kahraman kalmayı seçti; çünkü biletini yırttıktan sonra evine giden yola döndü.”"
+     ]
+    ]
+   },
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir."
+  },
+  {
+   "no": 5,
+   "karar": "yenile",
+   "kok": "Belleğinizde yer eden bir şarkıyı, filmi ya da öyküyü seçiniz. <b>Bu eserle ilgili yorumunuzu, bir yayında sesli olarak sunacakmış gibi yazınız.</b> Önce eseri iki cümleyle tanıtınız, sonra görüşünüzü iki gerekçe ve eserden birer örnekle destekleyiniz, sonunda farklı düşünenlere saygılı bir dille söz bırakınız.",
+   "beklenen": "Dinleyiciye seslenen bir konuşma metni: eserin kısa tanıtımı, \"bence, bana göre\" gibi sözlerle bildirilen görüş, iki gerekçe ve eserden iki örnek, farklı görüşlere açık bir kapanış. Puanlama: tanıtma 8, görüş 8, gerekçeler 14, örnekler 12, saygılı kapanış 5, yazım ve noktalama 6 puan.",
+   "gorsel_islev": "Görsel yoktur; yazma görevidir.",
+   "puanlama_anahtari": {
+    "tam": "Ölçütlerin tamamı: 53 puan.",
+    "kismi": "Her gerekçe 7, her örnek 6 puandır; \"çok güzeldi\" gibi görüşü yineleyen söz gerekçe sayılmaz. Eserin olayını anlatıp görüş bildirmeyen yazı yalnız tanıtma ve yazım ölçütlerinden puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+   }
+  }
+ ]
+}

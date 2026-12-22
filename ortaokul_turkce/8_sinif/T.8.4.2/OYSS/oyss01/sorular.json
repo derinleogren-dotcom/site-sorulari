@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesinin bu sayısında \"Arılar\" konulu bilgilendirici bir yazı yer alacaktır. Yazıyı hazırlayacak öğrenci bir kaynaktan not almıştır.",
+   "kok": "Bir deniz dergisinin “Kıyılarımızın Canlıları” köşesi için Akdeniz foku tanıtılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Notlara uygun, bilgilendirici metne yakışan bir başlık yazınız.",
-     "beklenen": "Ör. \"Sofralarımızın Görünmez Emekçileri: Arılar\" (konuyu yansıtan, kısa)",
-     "puan": 4
+     "kok": "<b>Karttaki bilgilere uygun, bilgilendirici metne yakışan bir başlık yazınız.</b>",
+     "beklenen": "Örnekler: “Mağaraların Sessiz Sakini: Akdeniz Foku”, “Kıyılarımızın Utangaç Yüzücüsü”. Kartla uyumlu ve konuyu belirten her başlık kabul edilir. Kısmi puan: “Deniz Canlıları” gibi konusu fazla geniş başlık 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnekler: “Mağaraların Sessiz Sakini: Akdeniz Foku”, “Kıyılarımızın Utangaç Yüzücüsü”. Kartla uyumlu ve konuyu belirten her başlık kabul edilir.",
+      "kismi": "“Deniz Canlıları” gibi konusu fazla geniş başlık 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Notlardan yararlanarak en az iki cümlelik bir giriş paragrafı yazınız; paragrafta en az bir sayısal veri kullanınız.",
-     "beklenen": "Nesnel dil, konuyu tanıtan giriş, ör. tarım ürünlerinin üçte birinin arılara bağlı olduğu bilgisi.",
-     "puan": 8
+     "kok": "<b>Karttan yararlanarak en az iki cümlelik bir giriş paragrafı yazınız; paragrafta bir tanım ve bir sayısal bilgi kullanınız.</b>",
+     "beklenen": "Örnek: “Akdeniz foku, kayalık kıyılardaki mağaralarda yaşayan bir deniz memelisidir. Boyu yaklaşık 2,5 metreyi bulan bu canlı, balık ve ahtapotla beslenir.” Bilgiler karttakiyle uyuşmalı, anlatım nesnel olmalıdır. Kısmi puan: Tanım 3, doğru sayısal bilgi 3, nesnel ve bağlantılı anlatım 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Akdeniz foku, kayalık kıyılardaki mağaralarda yaşayan bir deniz memelisidir. Boyu yaklaşık 2,5 metreyi bulan bu canlı, balık ve ahtapotla beslenir.” Bilgiler karttakiyle uyuşmalı, anlatım nesnel olmalıdır.",
+      "kismi": "Tanım 3, doğru sayısal bilgi 3, nesnel ve bağlantılı anlatım 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ör. \"Sofralarımızın Görünmez Emekçileri: Arılar\" (konuyu yansıtan, kısa); b) Nesnel dil, konuyu tanıtan giriş, ör. tarım ürünlerinin üçte birinin arılara bağlı olduğu bilgisi.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 4; b 8.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Arılar konulu üç bilgi notu ve kaynak kartı.",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_2_OYSS_01",
    "ogrenme_ciktisi": "T.8.4.2. Bilgilendirici metin yazar.",
    "hafta": "Yazma · bilgilendirici metin",
    "no": 1,
-   "gorsel": "gorseller/T8_4_2_OYSS_01.png"
+   "gorsel": "gorseller/T8_4_2_OYSS_01_v2.png",
+   "gorsel_islev": "Akdeniz fokuna ilişkin bilgiler yalnız karttadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, \"Buğdayın sofraya yolculuğu\" konulu bilgilendirici metni için köydeki bir çiftçiyle görüşmeye gitti.",
+   "kok": "Bir öğrenci, “Ahşap Tekne Nasıl Yapılır?” başlıklı bilgilendirici metni için bir tekne ustasının atölyesine gitmiş ve bu fotoğrafı çekmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın çiftçiye sorabileceği iki soru yazınız.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "<b>Fotoğrafta görülenleri nesnel biçimde anlatan iki bilgi cümlesi yazınız.</b>",
+     "beklenen": "Örnek: “Teknenin iskeletini, omurgaya dik yerleştirilen eğri tahtalar oluşturur. Usta, buharla yumuşatılan tahtayı iskelete mengeneyle sabitler.” Fotoğrafta görülen ve yorum içermeyen başka cümleler de kabul edilir. Kısmi puan: Her nesnel ve doğru cümle 3 puandır; “Usta işini çok seviyor.” gibi yorum içeren cümle puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Teknenin iskeletini, omurgaya dik yerleştirilen eğri tahtalar oluşturur. Usta, buharla yumuşatılan tahtayı iskelete mengeneyle sabitler.” Fotoğrafta görülen ve yorum içermeyen başka cümleler de kabul edilir.",
+      "kismi": "Her nesnel ve doğru cümle 3 puandır; “Usta işini çok seviyor.” gibi yorum içeren cümle puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Çiftçiden alınan bilgilerin metinde hangi düşünceyi geliştirme yoluyla kullanılabileceğini yazınız.",
-     "beklenen": "Tanık gösterme",
-     "puan": 6
+     "kok": "<b>Ustaya sorulacak iki soru yazınız ve yanıtların metnin hangi eksiğini tamamlayacağını açıklayınız.</b>",
+     "beklenen": "Örnek: “Tahta buharda ne kadar bekletiliyor?” (sürece sayısal bilgi ekler). “Neden bu ağacı seçtiniz?” (gelişme bölümüne neden bildiren açıklama ekler). Kısmi puan: Fotoğraftan yanıtlanamayan her uygun soru 2 puan, sağlayacağı katkının açıklanması 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Tahta buharda ne kadar bekletiliyor?” (sürece sayısal bilgi ekler). “Neden bu ağacı seçtiniz?” (gelişme bölümüne neden bildiren açıklama ekler).",
+      "kismi": "Fotoğraftan yanıtlanamayan her uygun soru 2 puan, sağlayacağı katkının açıklanması 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Tanık gösterme",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Veri toplama: tarlada çiftçiyle konuşan Can; elinde not defteri; arkada buğday tarlası ve traktör.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_4_2_OYSS_02",
    "ogrenme_ciktisi": "T.8.4.2. Bilgilendirici metin yazar.",
    "hafta": "Yazma · bilgilendirici metin",
    "no": 2,
-   "gorsel": "gorseller/T8_4_2_V15.png"
+   "gorsel": "gorseller/T8_4_2_OYSS_02_v2.png",
+   "gorsel_islev": "Atölyede yapılan iş yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, \"Geri dönüşüm\" konulu bilgilendirici metni için bir kartta notlar topladı.",
+   "kok": "Bir öğrenci, itfaiye müzesini tanıtan bilgilendirici metninin ilk taslağını yazmıştır. Taslakta <u>iki cümle</u> bilgilendirici metne uygun değildir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Notlardan metne alınmaması gerekeni belirleyiniz ve nedenini açıklayınız.",
-     "beklenen": "4. not; konuyla ilgisiz ve öznel bir bilgidir.",
-     "puan": 8
+     "kok": "<b>Metne uygun olmayan iki cümlenin numarasını yazınız ve her birinin çıkarılma nedenini açıklayınız.</b>",
+     "beklenen": "II: “Dünyanın en güzel kırmızısı” kişisel beğenidir, nesnel değildir. IV: Otobüs durağındaki simitçi, müze konusuyla ilgisizdir. Kısmi puan: Doğru belirlenen her cümle 2 puan, doğru açıklanan her neden 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "II: “Dünyanın en güzel kırmızısı” kişisel beğenidir, nesnel değildir. IV: Otobüs durağındaki simitçi, müze konusuyla ilgisizdir.",
+      "kismi": "Doğru belirlenen her cümle 2 puan, doğru açıklanan her neden 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kalan notları giriş, gelişme ve sonuç bölümlerine yerleştirerek metnin planını yazınız.",
-     "beklenen": "Giriş: 1 (tanım); gelişme: 2 ve 3 (sayısal veri, karşılaştırma); sonuç: 5 (öneri).",
-     "puan": 4
+     "kok": "<b>Tulumbanın ne olduğunu bilmeyen okurlar için taslağa eklenecek bir tanım cümlesi yazınız.</b>",
+     "beklenen": "Örnek: “Tulumba, suyu elle çalıştırılan bir pompayla basan, eskiden yangın söndürmede kullanılan araçtır.” Kısmi puan: Tulumbanın ne olduğunu söyleyip işlevini belirtmeyen ya da yalnız işlevini yazan cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Tulumba, suyu elle çalıştırılan bir pompayla basan, eskiden yangın söndürmede kullanılan araçtır.”",
+      "kismi": "Tulumbanın ne olduğunu söyleyip işlevini belirtmeyen ya da yalnız işlevini yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 4. not; konuyla ilgisiz ve öznel bir bilgidir.; b) Giriş: 1 (tanım); gelişme: 2 ve 3 (sayısal veri, karşılaştırma); sonuç: 5 (öneri).",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Elif'in geri dönüşüm konulu beş numaralı not kartı (biri konu dışı).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_2_OYSS_03",
    "ogrenme_ciktisi": "T.8.4.2. Bilgilendirici metin yazar.",
    "hafta": "Yazma · bilgilendirici metin",
    "no": 3,
-   "gorsel": "gorseller/T8_4_2_OYSS_03.png"
+   "gorsel": "gorseller/T8_4_2_OYSS_03_v2.png",
+   "gorsel_islev": "Taslağın cümleleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çevre kulübü, okulda bir dönem boyunca toplanan atıkları türlerine göre tartmış ve sonuçları grafikle göstermiştir.",
+   "kok": "Bir kentte toplu taşıma araçlarını kullanan günlük yolcu sayıları grafikte gösterilmiştir. Bu grafik, bilgilendirici bir metinde kullanılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre en çok ve en az toplanan atık türlerini miktarlarıyla yazınız.",
-     "beklenen": "Kâğıt 120 kg; metal 15 kg.",
-     "puan": 5
+     "kok": "<b>Grafiğe dayanarak biri artış, biri azalış bildiren iki bilgi cümlesini sayılarıyla yazınız.</b>",
+     "beklenen": "Örnek: “Metronun günlük yolcu sayısı 2022’de 40 bin iken 2025’te 75 bine çıkmıştır. Otobüs yolcusu ise aynı dönemde 90 binden 70 bine inmiştir.” (Tramvay 25 binden 28 bine çıkmıştır.) Kısmi puan: Artış cümlesi 2,5 puan, azalış cümlesi 2,5 puandır; sayı kullanılmayan cümle 1 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Metronun günlük yolcu sayısı 2022’de 40 bin iken 2025’te 75 bine çıkmıştır. Otobüs yolcusu ise aynı dönemde 90 binden 70 bine inmiştir.” (Tramvay 25 binden 28 bine çıkmıştır.)",
+      "kismi": "Artış cümlesi 2,5 puan, azalış cümlesi 2,5 puandır; sayı kullanılmayan cümle 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu verileri kullanarak, içinde bir karşılaştırma bulunan iki cümlelik bilgilendirici bir paragraf yazınız.",
-     "beklenen": "Ör. Okulumuzda bir dönemde en çok kâğıt atık (120 kg) toplanmıştır. Kâğıt atık, cam atığın üç katıdır. (Nesnel, veriye dayalı)",
-     "puan": 6
+     "kok": "<b>Bir öğrencinin yazdığı “Kentte artık herkes metroyu seviyor.” cümlesinin bu metne uygunluğunu değerlendirip cümleyi düzeltiniz.</b>",
+     "beklenen": "Uygun değildir. Grafik sevgiyi değil kullanımı gösterir; “herkes” sözü de yanlıştır, 2025’te otobüsü 70 bin, tramvayı 28 bin kişi kullanmaktadır. Düzeltme örneği: “2025’te en çok kullanılan toplu taşıma aracı metrodur.” Kısmi puan: Uygun olmadığını grafiğe dayanarak açıklayan 3 puan, nesnel ve doğru cümle yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Uygun değildir. Grafik sevgiyi değil kullanımı gösterir; “herkes” sözü de yanlıştır, 2025’te otobüsü 70 bin, tramvayı 28 bin kişi kullanmaktadır. Düzeltme örneği: “2025’te en çok kullanılan toplu taşıma aracı metrodur.”",
+      "kismi": "Uygun olmadığını grafiğe dayanarak açıklayan 3 puan, nesnel ve doğru cümle yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Kâğıt 120 kg; metal 15 kg.; b) Ör. Okulumuzda bir dönemde en çok kâğıt atık (120 kg) toplanmıştır. Kâğıt atık, cam atığın üç katıdır. (Nesnel, veriye dayalı)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafiği: bir dönemde toplanan atıklar — kâğıt 120, plastik 85, cam 40, metal 15 kg.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_2_OYSS_04",
    "ogrenme_ciktisi": "T.8.4.2. Bilgilendirici metin yazar.",
    "hafta": "Yazma · bilgilendirici metin",
    "no": 4,
-   "gorsel": "gorseller/T8_4_2_OYSS_04.png"
+   "gorsel": "gorseller/T8_4_2_OYSS_04_v2.png",
+   "gorsel_islev": "Yolcu sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Güneş enerjisi\" konusunda giriş, gelişme ve sonuç bölümlerinden oluşan bilgilendirici bir metin yazınız. Metninizde en az bir tanım, bir örnek ve bir sayısal veri kullanınız; nesnel bir dil kullanmaya dikkat ediniz ve metninize uygun bir başlık koyunuz.",
+   "kok": "“Işık kirliliği” konusunda araştırma yapan bir öğrencinin notları şöyledir:\n\n• Işığın gereğinden fazla ya da yanlış yöne kullanılması\n• Gece göç eden kuşların yolunu şaşırması\n• Deniz kaplumbağası yavrularının deniz yerine kıyıdaki ışığa yönelmesi\n• Karanlık bir yerde binlerce, kent merkezinde ancak onlarca yıldızın görülebilmesi\n• Sokak lambalarının yalnız yere bakacak biçimde yapılması\n\n<b>Bu notlardan yararlanarak giriş, gelişme ve sonuç bölümlerinden oluşan bilgilendirici bir metin yazınız. Metninizde bir tanım, bir örnek ve bir karşılaştırma bulundurunuz; metninize uygun bir başlık koyunuz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Üç bölümlü, tanım-örnek-veri içeren nesnel bilgilendirici metin.",
+   "beklenen": "Giriş: Işık kirliliğinin tanımı. Gelişme: Canlılara ve gökyüzünün görünüşüne etkileri; kaplumbağa ya da kuş örneği; karanlık yer ile kent merkezinin karşılaştırılması. Sonuç: Sorunun toparlanması ve çözüm (yalnız yere bakan lambalar). Anlatım nesnel olmalıdır. Puanlama: bölümler ve düzen 14, tanım 8, örnek 8, karşılaştırma 8, nesnel anlatım 7, başlık 3, yazım ve noktalama 5 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Yapı (12); tanım, örnek, veri (18); nesnel dil (10); başlık ve yazım (13).",
-    "sifir": "Metin yok."
+    "tam": "Yedi ölçütün tamamı: 53 puan.",
+    "kismi": "Notları cümle kurmadan sıralayan metin düzen ölçütünden 4 puan; eksik her bölüm için 5 puan düşülür; “bence” gibi öznel sözlerin sık kullanıldığı metin nesnellikten 2 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_4_2_OYSS_05",
    "ogrenme_ciktisi": "T.8.4.2. Bilgilendirici metin yazar.",
    "hafta": "Yazma · bilgilendirici metin",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

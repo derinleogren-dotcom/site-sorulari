@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Coğrafya kulübü, sergisi için hazırladığı kavram haritasının merkezini boş bırakmıştır.",
+   "kok": "Bir ansiklopedinin ipek böceği sayfası, anahtar kelimeleri belirlenmek üzere öğrencilere dağıtılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haritanın merkezine yazılması gereken anahtar kelimeyi yazınız ve bu kelimeyi nasıl bulduğunuzu açıklayınız.",
-     "beklenen": "Erozyon. Dallardaki sebep, sonuç ve önlemlerin hepsi toprağın su ve rüzgârla taşınmasıyla ilgilidir; hepsini kapsayan kavram erozyondur.",
-     "puan": 6
+     "kok": "<b>Metnin üç anahtar kelimesini yazınız.</b>",
+     "beklenen": "İpek böceği, koza, ipek. (“Dut yaprağı” ya da “tel” üçüncü kelime olarak kabul edilir.) Kısmi puan: Doğru yazılan her anahtar kelime 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İpek böceği, koza, ipek. (“Dut yaprağı” ya da “tel” üçüncü kelime olarak kabul edilir.)",
+      "kismi": "Doğru yazılan her anahtar kelime 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Haritadaki bir sebep, bir sonuç ve bir önlemi kullanarak anahtar kelimeyi açıklayan iki cümle yazınız.",
-     "beklenen": "Örn. Yamaçtaki tarlaların aşağı yukarı sürülmesi erozyona yol açar ve tarlalar verimini yitirir. Bunu önlemek için yamaçlara ağaç dikilmeli ya da taraça yapılmalıdır.",
-     "puan": 6
+     "kok": "<b>“Sıcak su” sözünün neden anahtar kelime olmadığını metne dayanarak açıklayınız.</b>",
+     "beklenen": "Metin ipeğin böcekten elde edilişini anlatır. Sıcak su yalnız kozayı yumuşatmak için kullanılan bir araçtır, bir kez geçer; çıkarılsa da metnin konusu anlaşılır. Kısmi puan: Yalnız “Bir kez geçiyor.” diyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Metin ipeğin böcekten elde edilişini anlatır. Sıcak su yalnız kozayı yumuşatmak için kullanılan bir araçtır, bir kez geçer; çıkarılsa da metnin konusu anlaşılır.",
+      "kismi": "Yalnız “Bir kez geçiyor.” diyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Erozyon; kapsayıcılık gerekçesi. b) Sebep, sonuç ve önlemi içeren iki cümle.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru kelime ve gerekçe, b'de üç ögeyi kullanan iki cümle: 12 puan.",
-    "kismi": "a: kelime 4 + gerekçe 2; b: her öge 2.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kavram haritası: merkez \"?\"; dallar: toprağın taşınması, sel, ağaçlandırma, yamaç sürümü, verimsiz tarla, rüzgâr.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O15_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O15_OYSS_01",
    "ogrenme_ciktisi": "T.O.7.15. Bilgilendirici metinde anahtar kelimeleri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · anahtar kelimeler",
    "no": 1,
-   "gorsel": "gorseller/T7_O15_OYSS_01.png"
+   "gorsel": "gorseller/T7_O15_OYSS_01_v2.png",
+   "gorsel_islev": "Metin yalnız ansiklopedi sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,33 +59,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Mercan resifleri, denizlerin yalnızca yüzde birini kaplar ama deniz canlılarının dörtte birine ev sahipliği yapar. Ne var ki deniz suyunun ısınması mercanların renk kaybetmesine, yani ağarmasına neden olur. Ağaran mercanlar zamanla ölür ve resifte yaşayan canlılar yuvasız kalır.\"",
+   "kok": "Bir belediyenin tanıtım panosu için hazırlanan bu çizimin yanına, konuyu açıklayan kısa bir metin yazılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Metnin üç anahtar kelimesini yazınız.",
-     "beklenen": "Mercan resifi, ısınma, ağarma",
-     "puan": 6
+     "kok": "<b>Çizimin konusunu bildiren bir anahtar kelime ile onu tamamlayan iki yan kelimeyi yazınız.</b>",
+     "beklenen": "Anahtar kelime: yağmur suyu toplama (yağmur hasadı). Yan kelimeler: çatı, oluk, fıçı, sulama, bahçe (ikisi yeterlidir). Kısmi puan: Anahtar kelime 2, uygun her yan kelime 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Anahtar kelime: yağmur suyu toplama (yağmur hasadı). Yan kelimeler: çatı, oluk, fıçı, sulama, bahçe (ikisi yeterlidir).",
+      "kismi": "Anahtar kelime 2, uygun her yan kelime 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu anahtar kelimeleri kullanarak metni bir cümleyle özetleyiniz.",
-     "beklenen": "Deniz suyunun ısınması mercan resiflerini ağartarak yok ediyor.",
-     "puan": 6
+     "kok": "<b>Yazdığınız üç kelimeyi de kullanarak çizimi açıklayan iki cümlelik bir metin yazınız.</b>",
+     "beklenen": "Üç kelimeyi doğru ilişkiyle kullanan iki cümle. Örnek: “Yağmur suyu toplama yönteminde çatıya düşen su, olukla fıçıya iner. Fıçıdaki suyla bahçe sulanır.” Kısmi puan: Kelimelerden birini kullanmayan ya da yanlış ilişki kuran cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Üç kelimeyi doğru ilişkiyle kullanan iki cümle. Örnek: “Yağmur suyu toplama yönteminde çatıya düşen su, olukla fıçıya iner. Fıçıdaki suyla bahçe sulanır.”",
+      "kismi": "Kelimelerden birini kullanmayan ya da yanlış ilişki kuran cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Mercan resifi, ısınma, ağarma; b) Deniz suyunun ısınması mercan resiflerini ağartarak yok ediyor.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her biri 2; b 6.",
-    "sifir": "Anahtar kelime yazılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_O15_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.15. Bilgilendirici metinde anahtar kelimeleri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · anahtar kelimeler",
-   "no": 2
+   "no": 2,
+   "gorsel_islev": "Suyun izlediği yol yalnız çizimdedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_O15_OYSS_02_v2.png",
+   "cizim": {
+    "tur": "sahne",
+    "durum": "cizildi",
+    "cizen": "elle SVG (cizimler/T7_O15_OYSS_02.svg)"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -89,41 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen dersinde öğrencilerden, bir bilim dergisinden alınan paragrafın anahtar kelimelerini belirleyip bunlarla özet yazmaları istenmiştir.",
+   "kok": "“Fenerler, kıyıya yaklaşan gemilere yol gösterir. Her fenerin ışığı farklı aralıklarla yanıp söner. Kaptan, bu aralığı haritasındaki bilgiyle karşılaştırıp hangi kıyıda olduğunu anlar.”\n\nBu metin için iki öğrenci ayrı anahtar kelime listesi hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Paragrafın dört anahtar kelimesini yazınız ve birini neden seçtiğinizi açıklayınız.",
-     "beklenen": "Işık kirliliği, gereksiz aydınlatma, göçmen kuşlar / kaplumbağa yavruları, yıldızlar (ya da aşağıya bakan lamba). Örn. \"Işık kirliliği\" metnin tanımladığı ve bütün bilgilerin bağlandığı kavramdır.",
-     "puan": 6
+     "kok": "<b>Hangi listenin metni daha iyi temsil ettiğini gerekçesiyle yazınız.</b>",
+     "beklenen": "İlhan’ın listesi. Metnin asıl bilgisi, fenerin ışık aralığıyla kaptanın yerini bulmasıdır; liste bu üç kavramı içerir. Gülsüm’ün listesindeki “gemi” ve “harita” yardımcı ayrıntıdır. Kısmi puan: Yalnız doğru listeyi seçen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlhan’ın listesi. Metnin asıl bilgisi, fenerin ışık aralığıyla kaptanın yerini bulmasıdır; liste bu üç kavramı içerir. Gülsüm’ün listesindeki “gemi” ve “harita” yardımcı ayrıntıdır.",
+      "kismi": "Yalnız doğru listeyi seçen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Seçtiğiniz anahtar kelimeleri kullanarak paragrafı iki cümleyle özetleyiniz.",
-     "beklenen": "Örn. Gereksiz aydınlatmanın yol açtığı ışık kirliliği yıldızları görmemizi engeller ve göçmen kuşlarla kaplumbağa yavrularının yönünü şaşırtır. Aşağıya bakan lambalar kullanmak ve gereksiz ışıkları kapatmak bu sorunu azaltır.",
-     "puan": 6
+     "kok": "<b>Gülsüm’ün listesinden bir kelimeyi değiştirerek listeyi düzeltiniz ve değişikliğin nedenini açıklayınız.</b>",
+     "beklenen": "Örnek: “gemi” yerine “ışık aralığı” yazılmalıdır; çünkü kaptan hangi kıyıda olduğunu bu bilgiyle anlar ve liste bu kavram olmadan metnin asıl bilgisini vermez. Kısmi puan: Uygun değişiklik 3 puan, metne dayanan neden 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “gemi” yerine “ışık aralığı” yazılmalıdır; çünkü kaptan hangi kıyıda olduğunu bu bilgiyle anlar ve liste bu kavram olmadan metnin asıl bilgisini vermez.",
+      "kismi": "Uygun değişiklik 3 puan, metne dayanan neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ana bilgiyi taşıyan dört kelime ve gerekçe. b) Anahtar kelimeleri kullanan iki cümlelik özet.",
-   "puanlama_anahtari": {
-    "tam": "a'da dört uygun kelime ve gerekçe, b'de sorun-etki-çözümü veren özet: 12 puan.",
-    "kismi": "a: her kelime 1 + gerekçe 2; b: her cümle 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Bilim dergisi kartı: ışık kirliliği paragrafı (gökyüzü parlaması, yıldızların görünmemesi, göçmen kuşların yön şaşırması, deniz kaplumbağası yavruları, gereksiz aydınlatma).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O15_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O15_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.15. Bilgilendirici metinde anahtar kelimeleri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · anahtar kelimeler",
    "no": 3,
-   "gorsel": "gorseller/T7_O15_OYSS_03.png"
+   "gorsel": "gorseller/T7_O15_OYSS_03_v2.png",
+   "gorsel_islev": "Öğrencilerin listeleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -131,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci, \"Ege'nin Gümüş Ağacı: Zeytin\" başlıklı metinde bazı sözcüklerin kaç kez geçtiğini sayıp grafiğe dökmüştür.",
+   "kok": "Bir öğrenci, “Rüzgârdan Elektrik” adlı metindeki sözcükleri saymış ve “En sık geçen sözcük anahtar kelimedir; öyleyse anahtar kelime ‘bu’dur.” demiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe dayanarak metnin iki anahtar kelimesini yazınız ve seçiminizi sayılarla gerekçelendiriniz.",
-     "beklenen": "Zeytin (11) ve yağ (8): en sık geçen ve metnin konusunu taşıyan sözcüklerdir.",
-     "puan": 6
+     "kok": "<b>Öğrencinin vardığı sonucun doğru olup olmadığını gerekçesiyle yazınız.</b>",
+     "beklenen": "Doğru değildir. “Bu” her metinde sık geçen, konu bildirmeyen bir sözcüktür. Anahtar kelime, metnin konusunu taşıyan sözcükler arasından seçilir. Kısmi puan: Yalnız “Doğru değildir.” yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Doğru değildir. “Bu” her metinde sık geçen, konu bildirmeyen bir sözcüktür. Anahtar kelime, metnin konusunu taşıyan sözcükler arasından seçilir.",
+      "kismi": "Yalnız “Doğru değildir.” yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Ege\" sözcüğü metinde yalnızca 3 kez geçmiştir. Bu sözcüğün yine de metin için önemli olabileceğini başlığı da dikkate alarak açıklayınız.",
-     "beklenen": "Ege başlıkta yer alır ve zeytinin yetiştiği bölgeyi belirtir; anahtar kelime seçerken sıklık tek ölçüt değildir, başlıktaki ve konuyu sınırlayan sözcükler de önemlidir.",
-     "puan": 6
+     "kok": "<b>Grafikteki sözcüklerden metnin iki anahtar kelimesini seçiniz; başlığı ve sayıları kullanarak gerekçelendiriniz.</b>",
+     "beklenen": "Rüzgâr (11) ve elektrik (9). İkisi de başlıktadır ve konuyu taşıyan sözcükler içinde en sık geçenlerdir. Kanat (4), elektriğin nasıl üretildiğini açıklayan bir ayrıntıdır. Kısmi puan: İki kelimeyi doğru seçen 3 puan, hem başlığa hem sayıya dayanan gerekçe 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Rüzgâr (11) ve elektrik (9). İkisi de başlıktadır ve konuyu taşıyan sözcükler içinde en sık geçenlerdir. Kanat (4), elektriğin nasıl üretildiğini açıklayan bir ayrıntıdır.",
+      "kismi": "İki kelimeyi doğru seçen 3 puan, hem başlığa hem sayıya dayanan gerekçe 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Zeytin ve yağ, sayılarla. b) Başlıkta geçme ve konuyu sınırlama; sıklığın tek ölçüt olmadığı.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki kelime ve sayısal gerekçe, b'de başlık ilişkisi ve genelleme: 12 puan.",
-    "kismi": "a: her kelime ve gerekçe 3; b: başlık ilişkisi 3 + sıklık yorumu 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: \"Ege'nin Gümüş Ağacı: Zeytin\" metninde sözcük sayıları — zeytin 11, yağ 8, ağaç 6, hasat 5, Ege 3, sofra 2.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O15_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O15_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.15. Bilgilendirici metinde anahtar kelimeleri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · anahtar kelimeler",
    "no": 4,
-   "gorsel": "gorseller/T7_O15_OYSS_04.png"
+   "gorsel": "gorseller/T7_O15_OYSS_04_v2.png",
+   "gorsel_islev": "Sözcüklerin sıklığı yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -173,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İlginizi çeken bir konuyu (ör. bir hayvan, bir buluş, bir tarihî olay) anlatan bilgilendirici bir metin yazınız. Metninizde üç anahtar kelime belirleyip bunları metin boyunca tutarlı biçimde kullanınız; en az birinin tanımını yapınız. Metninizin altına anahtar kelimelerinizi yazıp her birinin neden anahtar kelime olduğunu birer cümleyle açıklayınız ve bunlarla bir kavram haritası çiziniz. Metniniz en az 8 cümle olsun.",
+   "kok": "Her gün kullandığınız bir aracın (makas, şemsiye, termos, fermuar vb.) nasıl çalıştığını anlatan bilgilendirici bir metin yazacaksınız.\n\n<b>Yazmadan önce üç anahtar kelime belirleyiniz; bu kelimeleri kullanarak en az 8 cümlelik metninizi yazınız.</b> Metninizde anahtar kelimelerin altını çiziniz, birini tanımlayınız ve her birini neden seçtiğinizi metnin altına birer cümleyle yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Üç anahtar kelimeyi tutarlı kullanan, en az birini tanımlayan, en az 8 cümlelik metin; gerekçeler ve kavram haritası.",
+   "beklenen": "Araçla ilgili birbirini tamamlayan üç anahtar kelime (ör. termos: ısı, boşluk, yansıtma); bu kelimelerin çevresinde kurulan, en az 8 cümlelik bilgilendirici bir metin; kelimelerden birinin tanımı; her seçim için metne dayanan bir gerekçe. Puanlama: üç kelimenin metinde tutarlı kullanımı 15, tanım 8, gerekçeler 12, en az 8 cümlelik bilgilendirici bütünlük 10, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç anahtar kelimenin tutarlı kullanımı (her biri 5) 15; tanım 6; gerekçeler 9; kavram haritası 9; en az 8 cümle 6; yazım-noktalama 8.",
-    "sifir": "Metin yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Metinde kullanılmayan her anahtar kelime için 5 puan düşülür; gerekçe yerine “önemli olduğu için” yazılmışsa o gerekçe 1 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T7_O15_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.15. Bilgilendirici metinde anahtar kelimeleri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · anahtar kelimeler",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

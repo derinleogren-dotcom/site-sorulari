@@ -52,44 +52,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, okul gazetesindeki kısa haberi kim, ne, nerede, ne zaman, nasıl ve neden sorularıyla okumaktadır.",
+   "kok": "Gazete bayisi Şükrü Bey, her sabah gelen bir yazıyı okur ve kenarına notlar yazar.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haberde yanıtı bulunan soruları ve yanıtlarını yazınız.",
-     "beklenen": "Kim: 7-A sınıfı. Ne: göl kıyısında temizlik, 40 torba çöp. Nerede: Gölbaşı'ndaki göl kıyısı. Ne zaman: 12 Nisan cumartesi sabahı. Nasıl: eldiven ve çöp torbalarıyla, üç saatte.",
-     "puan": 6
+     "kok": "<b>Notlarda kullanılan üç farklı okuma stratejisini yazınız.</b>",
+     "beklenen": "1: tahmin etme. 2: metindeki bilgiyi kendi yaşantısıyla ilişkilendirme. 3: metne ya da yazara soru sorma, bilgiyi sorgulama. Kısmi puan: Her doğru strateji 2 puandır; stratejiyi adıyla değil, yaptığı işle anlatan cevap da tam puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: tahmin etme. 2: metindeki bilgiyi kendi yaşantısıyla ilişkilendirme. 3: metne ya da yazara soru sorma, bilgiyi sorgulama.",
+      "kismi": "Her doğru strateji 2 puandır; stratejiyi adıyla değil, yaptığı işle anlatan cevap da tam puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Haberde yanıtı olmayan soruyu belirleyiniz, bu eksikliğin okuru nasıl etkilediğini açıklayınız ve haberi tamamlayan bir cümle yazınız.",
-     "beklenen": "Neden? Okur, etkinliğin amacını öğrenemez; haber eksik kalır. Örn. \"Öğrenciler, göldeki kuşların plastik atıklardan zarar gördüğünü fark ettikleri için bu etkinliği düzenledi.\"",
-     "puan": 6
+     "kok": "<b>3. nottaki sorunun yanıtını bulmak için nasıl bir okuma yapılması gerektiğini açıklayınız.</b>",
+     "beklenen": "Sayının kaynağını gösteren bölüm ya da başka bir güvenilir kaynak taranır; bulunan kısım ayrıntılı okunup yazıdaki sayıyla karşılaştırılır. Kısmi puan: Yalnız “Araştırmalıdır.” yazan, okuma yöntemi belirtmeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sayının kaynağını gösteren bölüm ya da başka bir güvenilir kaynak taranır; bulunan kısım ayrıntılı okunup yazıdaki sayıyla karşılaştırılır.",
+      "kismi": "Yalnız “Araştırmalıdır.” yazan, okuma yöntemi belirtmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Beş sorunun yanıtları. b) Neden sorusu, etkisi ve tamamlayıcı cümle.",
-   "puanlama_anahtari": {
-    "tam": "a'da beş yanıt, b'de eksik soru, etki ve cümle: 12 puan.",
-    "kismi": "a: her yanıt 1 (en fazla 5) + 1 düzen; b: soru 2 + etki 2 + cümle 2.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul gazetesi haberi: 7-A sınıfı 12 Nisan cumartesi göl kıyısında temizlik yaptı, üç saatte 40 torba çöp toplandı; neden belirtilmemiş.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O2_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O2_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.2. Okumada strateji ve yöntem seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · okuma stratejisi ve yöntemi seçme",
    "no": 2,
-   "gorsel": "gorseller/T7_O2_OYSS_02.png"
+   "gorsel": "gorseller/T7_O2_OYSS_02_v2.png",
+   "gorsel_islev": "Yazıdan bölümler ve notlar yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -97,83 +101,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kaan, altı hafta boyunca her gün okuma alıştırması yapmış; öğretmeni her hafta okuma hızını ölçmüştür. Bu sürede Kaan'ın bir satırdaki geriye dönüş sayısı 6'dan 1'e inmiştir.",
+   "kok": "Kütüphanedeki bir okuma atölyesinde, aynı metni okuyan iki gruptan bir hafta sonra hatırladıkları sorulmuştur. Birinci grup metni art arda üç kez okumuş; ikinci grup bir kez okuyup metni kapatmış, hatırladıklarını yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kaan'ın okuma hızının altı haftada ne kadar arttığını hesaplayınız ve hızın en çok arttığı haftayı grafiğe dayanarak belirtiniz.",
-     "beklenen": "102 − 62 = 40 sözcük artmıştır. En büyük artış 4. haftadan 5. haftaya (85 → 94, 9 sözcük).",
-     "puan": 6
+     "kok": "<b>Bir hafta sonra iki grubun hatırladığı bilgi oranlarını karşılaştırınız ve hangi grubun daha az unuttuğunu belirtiniz.</b>",
+     "beklenen": "Birinci grup %82’den %38’e, ikinci grup %74’ten %63’e inmiştir. Birinci grup 44, ikinci grup 11 puan kaybetmiştir; ikinci grup daha az unutmuştur. Kısmi puan: Yalnız bir hafta sonraki oranları karşılaştıran, düşüşü hesaplamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci grup %82’den %38’e, ikinci grup %74’ten %63’e inmiştir. Birinci grup 44, ikinci grup 11 puan kaybetmiştir; ikinci grup daha az unutmuştur.",
+      "kismi": "Yalnız bir hafta sonraki oranları karşılaştıran, düşüşü hesaplamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Geriye dönüş sayısının azalmasıyla okuma hızının artması arasındaki ilişkiyi açıklayınız ve Kaan'a gelişimini sürdürmesi için iki öneri yazınız.",
-     "beklenen": "Göz geri dönmedikçe okuma kesintisiz ilerler ve hız artar. Öneriler: sözcük gruplarına odaklanmak, ilgi duyduğu kitaplarla her gün düzenli okumak, süre tutarak okuma, anlamayı kontrol etmek için kısa özet yazmak.",
-     "puan": 6
+     "kok": "<b>Bu sonuca göre sınava bir hafta kala okuma yapacak birine bir yöntem öneriniz ve önerinizi gerekçelendiriniz.</b>",
+     "beklenen": "Metni yalnız yeniden okumak yerine kapatıp hatırladıklarını yazması ya da anlatması önerilir. Çünkü bu yöntem, bilgiyi bir hafta sonra daha çok korumuştur. Kısmi puan: Uygun yöntemi yazıp grafikteki sonuca dayandırmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Metni yalnız yeniden okumak yerine kapatıp hatırladıklarını yazması ya da anlatması önerilir. Çünkü bu yöntem, bilgiyi bir hafta sonra daha çok korumuştur.",
+      "kismi": "Uygun yöntemi yazıp grafikteki sonuca dayandırmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 40 sözcük; en büyük artış 4→5. hafta. b) İlişki açıklaması ve iki öneri.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru hesap ve hafta, b'de ilişki ve iki öneri: 12 puan.",
-    "kismi": "a: hesap 3 + hafta 3; b: ilişki 2 + her öneri 2.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çizgi grafik: Kaan'ın altı haftalık okuma hızı (dakikada sözcük) 62, 70, 78, 85, 94, 102.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O2_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O2_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.2. Okumada strateji ve yöntem seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · okuma stratejisi ve yöntemi seçme",
    "no": 3,
-   "gorsel": "gorseller/T7_O2_OYSS_03.png"
+   "gorsel": "gorseller/T7_O2_OYSS_03_v2.png",
+   "gorsel_islev": "Hatırlama oranları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "defter",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, iki akşamki okuma çalışmasını okuma günlüğüne not etmiştir.",
+   "kok": "Sahra, okuduğu gezi yazısıyla ilgili planını ve gerçekte yaptıklarını günlüğüne yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki akşamın okuma verimini karşılaştırınız ve salı akşamki düşüşün iki sebebini günlüğe dayanarak yazınız.",
-     "beklenen": "Pazartesi 40 sayfa okunmuş ve anlaşılmış; salı yalnızca 12 sayfa okunmuş, akılda kalmamış. Sebepler: loş ışık ve yatakta okumak (yorgunluk, uyku); telefon bildirimleri (dikkat dağınıklığı).",
-     "puan": 6
+     "kok": "<b>Sahra’nın planını hangi noktada ve neden değiştirdiğini yazınız.</b>",
+     "beklenen": "İkinci sayfada; yer adları çoğaldığı ve yolu gözünde canlandıramadığı için sessiz, kesintisiz okumayı bırakıp harita üzerinde izleyerek okumaya başlamıştır. Kısmi puan: Değişikliği yazıp nedenini belirtmeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "İkinci sayfada; yer adları çoğaldığı ve yolu gözünde canlandıramadığı için sessiz, kesintisiz okumayı bırakıp harita üzerinde izleyerek okumaya başlamıştır.",
+      "kismi": "Değişikliği yazıp nedenini belirtmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Elif'in salı akşamki ortamını düzeltmesi için üç öneri yazınız.",
-     "beklenen": "Masada okumak; lambayı açmak / yeterli ışık; telefonu başka odaya koymak ya da sessize almak; belirli bir saatte, dinlenmişken okumak.",
-     "puan": 6
+     "kok": "<b>“Okumaya başlamadan yapılan plan sonuna kadar değiştirilmemelidir.” görüşünü günlükten bir kanıtla değerlendiriniz.</b>",
+     "beklenen": "Bu görüşe katılmak güçtür. Sahra planını değiştirince, haritada izlediği yolu ertesi gün kitaba bakmadan anlatabilmiştir. Okur, anlamadığını fark ettiğinde yöntemini değiştirmelidir. Kısmi puan: Görüşünü açıklayıp günlükten kanıt göstermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bu görüşe katılmak güçtür. Sahra planını değiştirince, haritada izlediği yolu ertesi gün kitaba bakmadan anlatabilmiştir. Okur, anlamadığını fark ettiğinde yöntemini değiştirmelidir.",
+      "kismi": "Görüşünü açıklayıp günlükten kanıt göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Verim karşılaştırması ve iki sebep. b) Üç uygun öneri.",
-   "puanlama_anahtari": {
-    "tam": "a'da karşılaştırma ve iki sebep, b'de üç öneri: 12 puan.",
-    "kismi": "a: karşılaştırma 2 + her sebep 2; b: her öneri 2.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Elif'in iki günlük okuma günlüğü: pazartesi masada, lamba açık, telefon başka odada, 40 sayfa; salı yatakta, loş ışık, telefon yanında, 4 bildirim, 12 sayfa.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O2_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O2_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.2. Okumada strateji ve yöntem seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · okuma stratejisi ve yöntemi seçme",
    "no": 4,
-   "gorsel": "gorseller/T7_O2_OYSS_04.png"
+   "gorsel": "gorseller/T7_O2_OYSS_04_v2.png",
+   "gorsel_islev": "Plan ve değişiklik yalnız günlüktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +193,24 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir hafta içinde okuyacağınız üç farklı metni düşününüz: bir ders kitabı bölümü, bir roman ve bir gazete haberi. Her metin için hangi okuma strateji ya da yöntemini (tarama, ön inceleme, not alma, soru sorarak okuma, sesli/sessiz okuma, kavram haritası vb.) seçeceğinizi ve nedenini açıklayan bir yazı yazınız. Yazınızın sonunda okurken bir sorunla karşılaştığınızda stratejinizi nasıl değiştireceğinizi belirtiniz. Yazınız en az 8 cümle olsun.",
+   "kok": "Bir haftalık bir yelken kampına katılacaksınız. Yanınızda üç metin var: güvenlik yönergesi, denizde geçen bir roman ve bölgenin rüzgârlarını anlatan bir bilim yazısı. <b>Bu üç metni nasıl okuyacağınızı anlatan bir yazı yazınız.</b> Her metin için okuma amacınızı, seçtiğiniz yöntem ya da stratejiyi ve seçiminizin gerekçesini belirtiniz; bir metinde anlamadığınız bir yerle karşılaşınca ne yapacağınızı da açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Üç metin türü için gerekçeli strateji seçimi ve sorun karşısında strateji değiştirme planı içeren en az 8 cümlelik yazı.",
+   "beklenen": "Yönerge: uygulamak; önce bütününü, sonra adım adım ayrıntılı okuma. Roman: zevk almak; sessiz, kesintisiz, zihinde canlandırarak okuma. Bilim yazısı: bilgi edinmek; ön inceleme, not alma, şema çizme. Anlaşılmayan yerde geri dönme, bağlamdan ya da sözlükten yararlanma, hız düşürme. Amaçla uyumlu başka seçimler kabul edilir. Puanlama: her metin 12 (amaç 4, yöntem 4, gerekçe 4), sorunla karşılaşınca yapılacaklar 9, düzen ile yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç metin için strateji ve gerekçe (her biri 10) 30; strateji değiştirme planı 10; en az 8 cümle 3; düzen ve anlatım 4; yazım-noktalama 6.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Üç metin ile öteki iki ölçütün tamamı: 53 puan.",
+    "kismi": "Üç metin için de aynı yöntemi yazan yanıtta yöntem ve gerekçe puanı yalnız bir metin için verilir; gerekçesiz seçimler 4 puanlık gerekçe bölümünü alamaz.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T7_O2_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.2. Okumada strateji ve yöntem seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · okuma stratejisi ve yöntemi seçme",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "",
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

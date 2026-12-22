@@ -51,43 +51,49 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kütüphane haftası için Elif'i konu alan bir karikatür çizilmiştir.",
+   "kok": "Belediye, bozuk musluklarla ilgili bu afişi hazırlamış; afişin üst bölümünü resim için boş bırakmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Karikatürdeki kayık ve kitaptan çıkan yolun neyi simgelediğini yazınız.",
-     "beklenen": "Kayık yolculuğu; yol kitabın götürdüğü hayal dünyasını/ülkeleri simgeler.",
-     "puan": 6
+     "kok": "<b>Afişin okura vermek istediği iletiyi bir cümleyle yazınız.</b>",
+     "beklenen": "Bozuk musluğu bekletmeden onarın / onartın; küçük damlalar büyük su kaybına yol açar. Kısmi puan: “Su önemlidir.” gibi yalnız konuyu söyleyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bozuk musluğu bekletmeden onarın / onartın; küçük damlalar büyük su kaybına yol açar.",
+      "kismi": "“Su önemlidir.” gibi yalnız konuyu söyleyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Karikatürün iletisini bir cümleyle yazınız.",
-     "beklenen": "Kitap okumak insanı hayal yoluyla farklı dünyalara götürür.",
-     "puan": 6
+     "kok": "<b>Bu iletiyi güçlendirecek bir resim önerip nedenini açıklayınız.</b>",
+     "beklenen": "Örnek: Damlayan musluğun altında sıralanmış, taşan kovalar. Neden: “30 kova” sözünü göze gösterir, kaybın büyüklüğünü fark ettirir. İletiyle bağlantılı başka resimler de kabul edilir. Kısmi puan: İletiye uygun resim 3 puan, resmi iletiye bağlayan neden 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Damlayan musluğun altında sıralanmış, taşan kovalar. Neden: “30 kova” sözünü göze gösterir, kaybın büyüklüğünü fark ettirir. İletiyle bağlantılı başka resimler de kabul edilir.",
+      "kismi": "İletiye uygun resim 3 puan, resmi iletiye bağlayan neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kayık yolculuğu; yol kitabın götürdüğü hayal dünyasını/ülkeleri simgeler.; b) Kitap okumak insanı hayal yoluyla farklı dünyalara götürür.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her simge 3; b 6 puan.",
-    "sifir": "Simge yorumlanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Karikatür: kayığın içindeki sandalyede kitap okuyan Elif; açık kitaptan yükselen renkli bir yol üzerinde piramit, yel değirmeni ve iglo; altında su.",
+    "tur": "afis",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_O7_OYSS_02",
    "ogrenme_ciktisi": "T.O.6.7. Görselle iletilen anlamı belirleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · görselle iletilen anlam",
    "no": 2,
-   "gorsel": "gorseller/T6_O7_V03.png"
+   "gorsel": "gorseller/T6_O7_OYSS_02_v2.png",
+   "baglam_alani": "su tasarrufu afişi",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +101,93 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte dört şehrin ocak ayındaki ortalama sıcaklıkları verilmiştir. Erzurum, Doğu Anadolu'da yüksek bir platoda, denizden uzak bir şehirdir.",
+   "kok": "Bir kaplıcanın iki bölümüne dört mevsimde gelenlerin sayısı grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ocak ayında en sıcak ve en soğuk şehirleri değerleriyle yazınız.",
-     "beklenen": "En sıcak: Antalya (10 °C) · En soğuk: Erzurum (−9 °C)",
-     "puan": 6
+     "kok": "<b>Açık havuzla ilgili iki bilgiyi grafikteki sayıları kullanarak yazınız.</b>",
+     "beklenen": "Örnek: En çok yazın (75 kişi), en az kışın (5 kişi) gelinmiştir. İlkbaharda 40, sonbaharda 30 kişi gelmiştir. Sayılara dayanan başka doğru bilgiler de kabul edilir. Kısmi puan: Sayısıyla yazılan her doğru bilgi 3 puandır; sayısız doğru bilgi 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: En çok yazın (75 kişi), en az kışın (5 kişi) gelinmiştir. İlkbaharda 40, sonbaharda 30 kişi gelmiştir. Sayılara dayanan başka doğru bilgiler de kabul edilir.",
+      "kismi": "Sayısıyla yazılan her doğru bilgi 3 puandır; sayısız doğru bilgi 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Erzurum'daki değeri, şehrin konumuyla ilişkilendirerek açıklayınız.",
-     "beklenen": "Erzurum yüksek bir yerde ve denizden uzaktadır; denizin ılıtıcı etkisinden yararlanamadığı ve yükseklik arttıkça sıcaklık düştüğü için kışları çok soğuk geçer.",
-     "puan": 6
+     "kok": "<b>Mevsime göre iki bölümün ziyaretçisinin nasıl değiştiğini karşılaştırıp olası nedenini yazınız.</b>",
+     "beklenen": "Hava ısındıkça açık havuza gelen artar, kapalı havuza gelen azalır. İnsanlar soğukta kapalı, sıcakta açık havuzu seçmektedir. Kısmi puan: Değişimi karşılaştırma 4 puan, nedeni 2 puandır; yalnız bir havuzu anlatan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Hava ısındıkça açık havuza gelen artar, kapalı havuza gelen azalır. İnsanlar soğukta kapalı, sıcakta açık havuzu seçmektedir.",
+      "kismi": "Değişimi karşılaştırma 4 puan, nedeni 2 puandır; yalnız bir havuzu anlatan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En sıcak: Antalya (10 °C) · En soğuk: Erzurum (−9 °C); b) Erzurum yüksek bir yerde ve denizden uzaktadır; denizin ılıtıcı etkisinden yararlanamadığı ve yükseklik arttıkça sıcaklık düştüğü için kışları çok soğuk geçer.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her şehir ve değeri 3; b'de yükseklik ya da denizden uzaklıktan biri 3, ikisi 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: ocak ayı ortalama sıcaklık: Antalya 10 °C, İzmir 9 °C, Ankara 0 °C, Erzurum −9 °C.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_O7_OYSS_03",
    "ogrenme_ciktisi": "T.O.6.7. Görselle iletilen anlamı belirleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · görselle iletilen anlam",
    "no": 3,
-   "gorsel": "gorseller/T6_O7_OYSS_03.png"
+   "gorsel": "gorseller/T6_O7_OYSS_03_v2.png",
+   "baglam_alani": "kaplıca ziyaretçileri",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali ile Can'ın kutuplarda tanışmasını anlatan üç karelik bir çizgi roman hazırlanmıştır.",
+   "kok": "Dergideki yazısız karikatürde bir adam, elindeki telefona bakarak yürümektedir. Telefonunun ekranında “yıldızlı gökyüzü” fotoğrafı vardır. Başının üstünde ise gerçek yıldızlar parlamaktadır. İki öğrenci karikatürü yorumlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kareleri sorun, çözüm ve sonuç olarak adlandırınız.",
-     "beklenen": "1. kare sorun · 2. kare çözüm · 3. kare sonuç",
-     "puan": 5
+     "kok": "<b>Hangi öğrencinin yorumunun karikatüre daha uygun olduğunu bir ayrıntı göstererek açıklayınız.</b>",
+     "beklenen": "Tolga’nın yorumu uygundur. Adam ekranda gökyüzü fotoğrafına bakarken başının üstündeki gerçek yıldızları görmemektedir. Kısmi puan: Yalnız öğrencinin adını yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Tolga’nın yorumu uygundur. Adam ekranda gökyüzü fotoğrafına bakarken başının üstündeki gerçek yıldızları görmemektedir.",
+      "kismi": "Yalnız öğrencinin adını yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "3. kare için bir konuşma balonu cümlesi yazınız; cümle çizgi romanın iletisini yansıtsın.",
-     "beklenen": "Örnek: Paylaşınca hem ısındık hem de dost olduk!",
-     "puan": 6
+     "kok": "<b>Karikatürün iletisini bir cümleyle yazıp günlük yaşamdan bu iletiye uyan bir örnek veriniz.</b>",
+     "beklenen": "İleti: Ekrana dalan kişi, yanındaki gerçek güzellikleri kaçırır. Örnek: Konseri telefonla çekerken müziği dinlememek. Kısmi puan: İleti 3 puan, iletiye uyan örnek 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İleti: Ekrana dalan kişi, yanındaki gerçek güzellikleri kaçırır. Örnek: Konseri telefonla çekerken müziği dinlememek.",
+      "kismi": "İleti 3 puan, iletiye uyan örnek 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1. kare sorun · 2. kare çözüm · 3. kare sonuç; b) Örnek: Paylaşınca hem ısındık hem de dost olduk!",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da sorun 2, çözüm 2, sonuç 1; b 6 puan.",
-    "sifir": "Kareler yorumlanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç karelik çizgi roman, kareler numaralı: 1. karede karda Ali titriyor; 2. karede Can, Ali'ye kırmızı atkısını uzatıyor; 3. karede ikisi iglonun önünde oturmuş, aralarında ateşte balık pişiyor.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_O7_OYSS_04",
    "ogrenme_ciktisi": "T.O.6.7. Görselle iletilen anlamı belirleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · görselle iletilen anlam",
    "no": 4,
-   "gorsel": "gorseller/T6_O7_V07.png"
+   "gorsel": "gorseller/T6_O7_OYSS_04_v2.png",
+   "baglam_alani": "yazısız karikatür",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +195,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda \"Farklı Dünyalar Haftası\" düzenlenecek ve sizden etkinliğe bir afiş tasarlamanız isteniyor. Tasarlayacağınız afişi yazıyla anlatınız. Yazınız en az 8 cümleden oluşsun. Afişte hangi resimleri ve simgeleri kullanacağınızı, renkleri neden seçtiğinizi ve ögeleri afişte nasıl yerleştireceğinizi açıklayınız. Afişinizin vermek istediği iletiyi açıkça yazınız ve bu iletiyi destekleyen kısa bir slogan ekleyiniz. Son olarak afişinizi gören birinin hangi duyguyu yaşamasını istediğinizi belirtiniz.",
+   "kok": "Bir fotoğraf yarışmasına tek kareyle katılacağınızı düşününüz. Karenizin iletisi “Birlikte olunca iş kolaylaşır.” olacaktır. <b>Çekeceğiniz fotoğrafı ve bu iletiyi nasıl vereceğini anlatan bir yazı yazınız.</b> Yazınızda kişileri ve hareketlerini, mekânı, öne çıkaracağınız bir ayrıntıyı ve bu ayrıntıyı neden seçtiğinizi belirtiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Farklı kültürleri yansıtan en az üç simge, gerekçeli renk seçimi ve yerleşim açıklaması içeren; açık bir iletisi, uygun bir sloganı ve hedeflenen duyguyu belirten en az 8 cümlelik afiş tasarım yazısı.",
+   "beklenen": "Belirli bir mekânı ve en az iki kişiyi hareketleriyle anlatan, öne çıkan bir ayrıntıyı seçme nedenini ileti ile bağlayan yazı. Örnek: “Karede ağır bir tekneyi kıyıya çeken altı el görünecek; yüzleri değil elleri göstereceğim, çünkü iletiyi eller taşıyor.” Puanlama: mekân 10, kişiler ve hareketleri 13, ayrıntının iletiyle bağı 18, bütünlük ile yazım ve noktalama 12 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Resim ve simgeler (en az üç) 12; renk seçimi ve gerekçesi 8; yerleşim 6; açık ileti 10; slogan 6; okurda uyandırılacak duygu 5; en az 8 cümle 3; yazım-noktalama 3.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Kişiler yazılmış ama ne yaptıkları anlatılmamışsa o ölçütten 5 puan; ayrıntı seçilmiş ama nedeni yazılmamışsa o ölçütten 8 puan; yalnız mekânın adı yazılmışsa 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T6_O7_OYSS_05",
    "ogrenme_ciktisi": "T.O.6.7. Görselle iletilen anlamı belirleyebilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · görselle iletilen anlam",
-   "no": 5
+   "no": 5,
+   "baglam_alani": "fotoğrafı yazıyla anlatma",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

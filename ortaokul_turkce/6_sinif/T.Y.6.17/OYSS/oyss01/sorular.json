@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Kutup Bölgeleri\" yazısı için dört cümle kartı hazırlanmıştır.",
+   "kok": "Asrın, pekmez kaynatmayı anlattığı yazısı için üç cümle hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her kartta kullanılan düşünceyi geliştirme yolunu yazınız.",
-     "beklenen": "1 sayısal veri · 2 tanık gösterme · 3 karşılaştırma · 4 örnekleme",
-     "puan": 6
+     "kok": "<b>Her kartta kullanılan düşünceyi geliştirme yolunu yazınız.</b>",
+     "beklenen": "1. kart tanımlama, 2. kart sayısal veri, 3. kart benzetmedir. Kısmi puan: Her doğru yol 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. kart tanımlama, 2. kart sayısal veri, 3. kart benzetmedir.",
+      "kismi": "Her doğru yol 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Kutup bölgesi\" konusunda kartlarda kullanılmayan benzetme yoluyla bir cümle yazınız.",
-     "beklenen": "Örnek: Buzullar, denizin üstünde yüzen beyaz saraylar gibidir.",
-     "puan": 6
+     "kok": "<b>Pekmez hakkında karşılaştırma yoluyla bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Pekmez, baldan daha koyu renklidir.” (Pekmezi başka bir yiyecekle aynı ölçüte göre karşılaştıran cümleler kabul edilir.) Kısmi puan: Pekmezi başka bir yiyecekle birlikte anıp ortak ölçüt kurmayan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Pekmez, baldan daha koyu renklidir.” (Pekmezi başka bir yiyecekle aynı ölçüte göre karşılaştıran cümleler kabul edilir.)",
+      "kismi": "Pekmezi başka bir yiyecekle birlikte anıp ortak ölçüt kurmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 sayısal veri · 2 tanık gösterme · 3 karşılaştırma · 4 örnekleme; b) Örnek: Buzullar, denizin üstünde yüzen beyaz saraylar gibidir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her kart 1,5; b 6 puan.",
-    "sifir": "Yollar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Dört kart: 1 kutup ayısının ağırlığı (600 kg), 2 buzul bilimcinin sözü, 3 Arktik-Antarktika karşılaştırması, 4 kutup hayvanı örnekleri.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y17_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.17. Yazısında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · düşünceyi geliştirme yolları",
    "no": 1,
-   "gorsel": "gorseller/T6_Y17_OYSS_01.png"
+   "gorsel": "gorseller/T6_Y17_OYSS_01_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte, bir sınıfın 26 bilgilendirici yazısında düşünceyi geliştirme yollarının ilk taslakta ve son metinde kaç yazıda kullanıldığı gösterilmiştir.",
+   "kok": "Rana, “Gezici kütüphane köyümüzde okumayı artırdı.” düşüncesini savunan bir yazı yazmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her yolun ilk taslaktan son metne artışını yazınız.",
-     "beklenen": "Örnekleme 8 · tanımlama 5 · karşılaştırma 7 · sayısal veri 6 · tanık gösterme 3",
-     "puan": 6
+     "kok": "<b>Rana’nın düşüncesini grafikteki iki sayıyı kullanarak destekleyen bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Kütüphane gelmeden önce ayda 15 kitap okunurken şimdi 60 kitap okunuyor.” (“Dört katına çıktı”, “45 kitap arttı” gibi doğru ifadeler de kabul edilir.) Kısmi puan: Yalnız bir sayıyı doğru kullanan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kütüphane gelmeden önce ayda 15 kitap okunurken şimdi 60 kitap okunuyor.” (“Dört katına çıktı”, “45 kitap arttı” gibi doğru ifadeler de kabul edilir.)",
+      "kismi": "Yalnız bir sayıyı doğru kullanan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Son metinde en az kullanılan yolu ve bu yolun yazıya bir katkısını yazınız.",
-     "beklenen": "Tanık gösterme (4 yazı); bir uzmanın ya da tanığın sözü yazıyı daha inandırıcı kılar.",
-     "puan": 6
+     "kok": "<b>Aynı düşünceyi tanık gösterme yoluyla destekleyen bir cümle yazınız.</b>",
+     "beklenen": "Örnek: Köyün öğretmeni Arda Bey, “Çocuklar artık otobüsün yolunu gözlüyor.” diyor. (Konuyla ilgili bir kişinin düşünceyi destekleyen sözü kabul edilir.) Kısmi puan: Kişiyi yazıp düşünceyle ilgisiz söz aktaran cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Köyün öğretmeni Arda Bey, “Çocuklar artık otobüsün yolunu gözlüyor.” diyor. (Konuyla ilgili bir kişinin düşünceyi destekleyen sözü kabul edilir.)",
+      "kismi": "Kişiyi yazıp düşünceyle ilgisiz söz aktaran cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnekleme 8 · tanımlama 5 · karşılaştırma 7 · sayısal veri 6 · tanık gösterme 3; b) Tanık gösterme (4 yazı); bir uzmanın ya da tanığın sözü yazıyı daha inandırıcı kılar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her artış 1,2; b'de yol 3, katkı 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplu sütun grafik, 26 yazı, ilk taslak / son metin: örnekleme 9/17, tanımlama 7/12, karşılaştırma 3/10, sayısal veri 2/8, tanık gösterme 1/4.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y17_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.17. Yazısında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · düşünceyi geliştirme yolları",
    "no": 3,
-   "gorsel": "gorseller/T6_Y17_OYSS_03.png"
+   "gorsel": "gorseller/T6_Y17_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, \"Nehirler\" yazısı için altı cümle kartı hazırlamış, her kartta farklı bir düşünceyi geliştirme yolu kullanmıştır.",
+   "kok": "İki öğrenci, “Sokak lambaları kuşları etkiler.” düşüncesini savunan birer paragraf yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Altı kartta kullanılan düşünceyi geliştirme yollarını yazınız.",
-     "beklenen": "1 tanımlama · 2 örnekleme · 3 karşılaştırma · 4 sayısal veri · 5 tanık gösterme · 6 benzetme",
-     "puan": 6
+     "kok": "<b>Hangi paragrafın düşünceyi daha iyi geliştirdiğini gerekçesiyle değerlendiriniz.</b>",
+     "beklenen": "2. paragraf daha iyi geliştirir; örnek (kızılgerdanın gece ötmesi) ve gözlem sayısı vardır. 1. paragraf aynı yargıyı başka sözlerle tekrarlar. Kısmi puan: Yalnız paragrafı doğru seçen cevap 2 puan alır; 1. paragraftaki tekrarı ya da 2. paragraftaki kanıtlardan birini gösteren 5 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "2. paragraf daha iyi geliştirir; örnek (kızılgerdanın gece ötmesi) ve gözlem sayısı vardır. 1. paragraf aynı yargıyı başka sözlerle tekrarlar.",
+      "kismi": "Yalnız paragrafı doğru seçen cevap 2 puan alır; 1. paragraftaki tekrarı ya da 2. paragraftaki kanıtlardan birini gösteren 5 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Kuzey ışıkları\" konusunda benzetme ve tanımlama yollarıyla birer cümle yazınız.",
-     "beklenen": "Örnek: Kuzey ışıkları, gökyüzünde dalgalanan renkli bir perde gibidir. (benzetme) / Kuzey ışıkları, kutup bölgelerinde gece gökyüzünde görülen renkli ışık olayıdır. (tanımlama)",
-     "puan": 6
+     "kok": "<b>Zayıf olan paragrafı, istediğiniz bir yolla geliştiren bir cümle yazınız ve yolun adını belirtiniz.</b>",
+     "beklenen": "Örnek: “Kuş gözlemcisi Selen Hanım, ‘Işık, göç eden kuşun yolunu şaşırtır.’ diyor.” (tanık gösterme). Yolu doğru adlandırılmış, düşünceyi destekleyen başka cümleler kabul edilir. Kısmi puan: Uygun cümle 4 puan, yolun doğru adı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kuş gözlemcisi Selen Hanım, ‘Işık, göç eden kuşun yolunu şaşırtır.’ diyor.” (tanık gösterme). Yolu doğru adlandırılmış, düşünceyi destekleyen başka cümleler kabul edilir.",
+      "kismi": "Uygun cümle 4 puan, yolun doğru adı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1 tanımlama · 2 örnekleme · 3 karşılaştırma · 4 sayısal veri · 5 tanık gösterme · 6 benzetme; b) Örnek: Kuzey ışıkları, gökyüzünde dalgalanan renkli bir perde gibidir. (benzetme) / Kuzey ışıkları, kutup bölgelerinde gece gökyüzünde görülen renkli ışık olayıdır. (tanımlama)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her kart 1; b'de her cümle 3 puan.",
-    "sifir": "Yollar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Altı kart: 1 nehir tanımı, 2 Türkiye nehirleri örnekleri, 3 Kızılırmak-Fırat karşılaştırması, 4 Kızılırmak'ın uzunluğu, 5 profesörün sözü, 6 gümüş şerit benzetmesi.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y17_OYSS_04",
    "ogrenme_ciktisi": "T.Y.6.17. Yazısında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · düşünceyi geliştirme yolları",
    "no": 4,
-   "gorsel": "gorseller/T6_Y17_OYSS_04.png"
+   "gorsel": "gorseller/T6_Y17_OYSS_04_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Farklı ülkelerde çocukluk\" konulu bilgilendirici bir yazı yazınız. Yazınızda en az dört farklı düşünceyi geliştirme yolu kullanınız (tanımlama, örnekleme, karşılaştırma, sayısal veri, tanık gösterme, benzetme). Kullandığınız her yolun altını çiziniz ve yanına adını yazınız. Yazınız giriş, gelişme ve sonuç bölümlerinden oluşsun ve en az 8 cümle olsun.",
+   "kok": "“Çevremde değişen bir yer” konulu bilgilendirici bir yazı yazınız; bu yer bir park, sokak, dere ya da dükkân olabilir. <b>Yazınızda karşılaştırma, örnekleme ve benzetme yollarının her birini en az bir kez kullanınız; kullandığınız yolun adını cümlenin yanına ayraç içinde yazınız.</b> Yazınız en az 8 cümle olsun.",
    "parts": [],
    "puan": 53,
-   "beklenen": "En az dört düşünceyi geliştirme yolu doğru kullanılmış ve adlandırılmış, bölümlü, en az 8 cümlelik bilgilendirici yazı.",
+   "beklenen": "Seçilen yerin değişimini anlatan bir yazı; eski ve yeni hâli karşılaştıran bir cümle, değişime örnekler veren bir cümle, yeri tanıdık bir şeye benzeten bir cümle ve ayraç içinde doğru yol adları. Puanlama: karşılaştırma 13, örnekleme 13, benzetme 13, konu bütünlüğü ile yazım 14 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Dört farklı yolun doğru kullanımı (her biri 6) 24; yolların doğru adlandırılması 8; giriş-gelişme-sonuç 10; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Yol doğru kullanılıp adı yazılmamış ya da yanlış yazılmışsa o ölçütten 8 puan; yazı 8 cümleden kısaysa bütünlük ölçütünden 7 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_Y17_OYSS_05",
    "ogrenme_ciktisi": "T.Y.6.17. Yazısında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · düşünceyi geliştirme yolları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

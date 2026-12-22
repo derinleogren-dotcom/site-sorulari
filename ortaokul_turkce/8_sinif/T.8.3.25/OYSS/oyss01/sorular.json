@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, odasındaki iki saksıdan yalnızca birini düzenli sulamıştır. Birkaç hafta sonra saksıların görünümü görseldeki gibi olmuştur.",
+   "kok": "Bir çömlek ustası, aynı çamurdan yaptığı iki testinin başına gelenleri kartlara yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin iki saksısını anlatan bir koşul cümlesi yazınız.",
-     "beklenen": "Düzenli sularsan çiçek açar",
-     "puan": 6
+     "kok": "<b>Kartlardaki bilgilerden yararlanarak bir neden-sonuç cümlesi yazınız.</b>",
+     "beklenen": "Örnek: “Güneşte kurutulduğu için ikinci testi çatladı.” ya da “Gölgede ağır ağır kuruduğundan birinci testi sağlam kaldı.” Kısmi puan: Doğru bilgi 3, neden-sonuç ilişkisinin kurulması 3 puandır; “Güneşte kurutursan çatlar.” gibi koşul cümlesi 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Güneşte kurutulduğu için ikinci testi çatladı.” ya da “Gölgede ağır ağır kuruduğundan birinci testi sağlam kaldı.”",
+      "kismi": "Doğru bilgi 3, neden-sonuç ilişkisinin kurulması 3 puandır; “Güneşte kurutursan çatlar.” gibi koşul cümlesi 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Aynı durumu neden-sonuç cümlesiyle yazınız.",
-     "beklenen": "Sulanmadığı için kurudu",
-     "puan": 6
+     "kok": "<b>Aynı bilgilerden yararlanarak ustanın çırağına söyleyebileceği bir koşul cümlesi yazınız.</b>",
+     "beklenen": "Örnek: “Testiyi gölgede kurutursan çatlamaz.” ya da “Güneşte bırakırsan testi çatlar.” Kısmi puan: Doğru bilgi 3, koşul ilişkisinin kurulması 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Testiyi gölgede kurutursan çatlamaz.” ya da “Güneşte bırakırsan testi çatlar.”",
+      "kismi": "Doğru bilgi 3, koşul ilişkisinin kurulması 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Düzenli sularsan çiçek açar; b) Sulanmadığı için kurudu",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Koşul, iki saksı: solda düzenli sulanan, yaprakları canlı, çiçek açmış bitki ve yanında Emre / sağda sulanmamış, boynu bükük, yaprakları kuruyan bitki.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_25_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.25. Okudukları ile ilgili çıkarımlarda bulunur.",
    "hafta": "2. Tema · cümlede anlam ilişkileri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_25_V14.png"
+   "gorsel": "gorseller/T8_3_25_OYSS_01_v2.png",
+   "gorsel_islev": "Testilerin nasıl kurutulduğu ve sonucu yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,41 +59,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kütüphane haftası için hazırlanan \"Dünden Bugüne Okumak\" afişinde iki okuma aracı yan yana tanıtılmıştır.",
+   "kok": "Bir balıkçı barınağında sabahın erken saatinde çekilen bu kare, bir öyküye başlangıç olacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Afişteki bilgilerden yararlanarak kil tablet ile e-kitap okuyucuyu karşılaştıran bir cümle yazınız.",
-     "beklenen": "Örnek: E-kitap okuyucu, kil tabletten beş kat daha hafiftir ve binlerce kitap saklayabilir. (\"-den daha\", \"kadar\" gibi karşılaştırma yapısı ve afişten bir veri)",
-     "puan": 6
+     "kok": "<b>Gece havanın nasıl olduğunu, karedeki iki ayrıntıya dayanarak çıkarınız.</b>",
+     "beklenen": "Gece fırtına olmuştur. Ayrıntılar: ters dönmüş kayık, kıyıya savrulmuş kasalar ve yosunlar, yırtık tente, su birikintileri (ikisi yeterlidir). Kısmi puan: Çıkarım 2 puan, onu destekleyen her ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gece fırtına olmuştur. Ayrıntılar: ters dönmüş kayık, kıyıya savrulmuş kasalar ve yosunlar, yırtık tente, su birikintileri (ikisi yeterlidir).",
+      "kismi": "Çıkarım 2 puan, onu destekleyen her ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Afişe göre e-kitap okuyucunun bir sınırlılığını neden-sonuç ilişkisi kuran bir cümleyle yazınız.",
-     "beklenen": "Örnek: E-kitap okuyucu şarjla çalıştığı için şarjı bittiğinde okunamaz.",
-     "puan": 6
+     "kok": "<b>İhtiyar balıkçının ne hissettiğini ve bunun olası nedenini bir cümleyle yazınız.</b>",
+     "beklenen": "Örnek: “Kendi teknesi sağlam kaldığı için rahatlamış.” Duygu (rahatlama, şükür) ve nedeni (teknesinin zarar görmemesi) birlikte verilmelidir. Kısmi puan: Yalnız duyguyu ya da yalnız nedeni yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kendi teknesi sağlam kaldığı için rahatlamış.” Duygu (rahatlama, şükür) ve nedeni (teknesinin zarar görmemesi) birlikte verilmelidir.",
+      "kismi": "Yalnız duyguyu ya da yalnız nedeni yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: E-kitap okuyucu, kil tabletten beş kat daha hafiftir ve binlerce kitap saklayabilir. (\"-den daha\", \"kadar\" gibi karşılaştırma yapısı ve afişten bir veri); b) Örnek: E-kitap okuyucu şarjla çalıştığı için şarjı bittiğinde okunamaz.",
-   "puanlama_anahtari": {
-    "tam": "a) Afişten veri içeren doğru karşılaştırma cümlesi; b) şarj sınırlılığını \"-dığı için, -den, çünkü\" gibi neden bildiren yapıyla anlatan cümle: 12 puan.",
-    "kismi": "a) Veri içermeyen ama karşılaştırma yapısı doğru cümle 3 puan, tam doğru 6 puan; b) Sınırlılık doğru ama neden-sonuç yapısı yoksa 3 puan, tam doğru 6 puan.",
-    "sifir": "Yanıt yok ya da karşılaştırma/neden-sonuç kurulmamış."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Metin kartları: kütüphane haftası afişi — kil tablet ile e-kitap okuyucunun ağırlık, kapasite, dayanıklılık ve enerji özellikleri.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py",
-    "kaynak": "gorseller/T8_3_25_OYSS_02.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_25_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.25. Okudukları ile ilgili çıkarımlarda bulunur.",
    "hafta": "2. Tema · cümlede anlam ilişkileri",
    "no": 2,
-   "gorsel": "gorseller/T8_3_25_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_25_OYSS_02_v2.png",
+   "gorsel_islev": "Gecenin izleri ve balıkçının hâli yalnız karede görülür.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -96,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, dedesini anlatan bir yazı hazırlarken 1. ve 2. resmi kullanmak istemektedir.",
+   "kok": "Kapanmak üzere olan bir sinemanın gişesinde kısa bir konuşma geçmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki resmi kullanarak dedeyle ilgili bir benzetme cümlesi kurunuz.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "<b>Yaşlı adamın bu sinemayla geçmişte nasıl bir bağı olduğunu, sözlerine dayanarak çıkarınız.</b>",
+     "beklenen": "Sinemaya yıllar önce eşiyle ya da sevdiği biriyle gelmiştir. Dayanak: Hep aynı iki koltuğu bilmesi, iki bilet istemesi ve “O hep cam tarafını severdi.” demesi. Kısmi puan: Çıkarım 3, konuşmadan gösterilen dayanak 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sinemaya yıllar önce eşiyle ya da sevdiği biriyle gelmiştir. Dayanak: Hep aynı iki koltuğu bilmesi, iki bilet istemesi ve “O hep cam tarafını severdi.” demesi.",
+      "kismi": "Çıkarım 3, konuşmadan gösterilen dayanak 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Benzetmenizde benzeyen, benzetilen ve benzetme yönünü belirtiniz.",
-     "beklenen": "Dede, çınar, güç",
-     "puan": 6
+     "kok": "<b>Adamın yanındaki koltuğun neden boş kalacağını ve gişecinin bunu anlayınca ne yaptığını açıklayınız.</b>",
+     "beklenen": "Yanında gelecek kişi artık yoktur (ölmüş ya da ayrılmış olabilir). Gişeci bunu sezince ikinci biletin parasını almamış, saygısını böyle göstermiştir. Kısmi puan: Boş kalma nedeni 3, gişecinin davranışının yorumu 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yanında gelecek kişi artık yoktur (ölmüş ya da ayrılmış olabilir). Gişeci bunu sezince ikinci biletin parasını almamış, saygısını böyle göstermiştir.",
+      "kismi": "Boş kalma nedeni 3, gişecinin davranışının yorumu 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Dede, çınar, güç",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Benzetme, iki panel: solda köy meydanında kökleri sağlam, gövdesi kalın yaşlı çınar / sağda bastonlu, dimdik duran ak saçlı dede.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_25_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.25. Okudukları ile ilgili çıkarımlarda bulunur.",
    "hafta": "2. Tema · cümlede anlam ilişkileri",
    "no": 3,
-   "gorsel": "gorseller/T8_3_25_V05.png"
+   "gorsel": "gorseller/T8_3_25_OYSS_03_v2.png",
+   "gorsel_islev": "Konuşma yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -137,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mahalle kütüphanesinin beş aylık ziyaretçi kayıtları grafikte gösterilmiştir. Grafiğin altındaki not, Mart ayında başlayan bir etkinliği bildirmektedir.",
+   "kok": "Bir köyde son dört kışta yakılan odun miktarı ile evlerin yalıtım durumu izlenmiştir. İlk yalıtımlar 2023 yazında yapılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki Ocak ve Mayıs aylarını karşılaştıran bir cümle yazınız.",
-     "beklenen": "Örnek: Mayıs'ta kütüphaneye gelen kişi sayısı, Ocak'takinin iki buçuk katından fazladır.",
-     "puan": 5
+     "kok": "<b>2022 ile 2025 kışlarını hane başına yakılan odun bakımından karşılaştıran bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “2025 kışında hane başına yakılan odun, 2022 kışındakinin yarısına indi.” (6 tondan 3 tona; 3 ton azaldı ifadesi de kabul edilir.) Kısmi puan: Karşılaştırma kurup sayıyı yanlış okuyan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: “2025 kışında hane başına yakılan odun, 2022 kışındakinin yarısına indi.” (6 tondan 3 tona; 3 ton azaldı ifadesi de kabul edilir.)",
+      "kismi": "Karşılaştırma kurup sayıyı yanlış okuyan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe ve nota dayanarak bir neden-sonuç cümlesi yazınız.",
-     "beklenen": "Örnek: Mart'ta masal saati başladığı için kütüphanenin ziyaretçi sayısı iki katına çıktı.",
-     "puan": 6
+     "kok": "<b>Grafikten ve verilen bilgiden yararlanarak bir neden-sonuç cümlesi yazınız; bu çıkarımı zayıflatabilecek bir durumu da belirtiniz.</b>",
+     "beklenen": "Örnek: “Evler yalıtıldığı için yakılan odun azaldı.” Zayıflatan durum: Son kışların daha ılık geçmiş olması ya da bazı evlerin başka yakıta geçmesi. Kısmi puan: Neden-sonuç cümlesi 3, zayıflatan durum 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Evler yalıtıldığı için yakılan odun azaldı.” Zayıflatan durum: Son kışların daha ılık geçmiş olması ya da bazı evlerin başka yakıta geçmesi.",
+      "kismi": "Neden-sonuç cümlesi 3, zayıflatan durum 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Örnek: Mayıs'ta kütüphaneye gelen kişi sayısı, Ocak'takinin iki buçuk katından fazladır.; b) Örnek: Mart'ta masal saati başladığı için kütüphanenin ziyaretçi sayısı iki katına çıktı.",
-   "puanlama_anahtari": {
-    "tam": "a) İki ayı grafikteki değerlerle doğru karşılaştıran cümle; b) Masal saatini neden, ziyaretçi artışını sonuç olarak veren cümle: 12 puan.",
-    "kismi": "a) Değer vermeden doğru karşılaştırma 3 puan, tam 6 puan; b) Neden ve sonuç yer değiştirmişse 2 puan, tam 6 puan.",
-    "sifir": "Yanıt yok ya da grafikle ilgisiz."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çizgi grafik: mahalle kütüphanesinin aylık ziyaretçi sayısı — Ocak 120, Şubat 130, Mart 260, Nisan 290, Mayıs 310; not: masal saati Mart'ta başladı.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_25_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_25_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.25. Okudukları ile ilgili çıkarımlarda bulunur.",
    "hafta": "2. Tema · cümlede anlam ilişkileri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_25_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_25_OYSS_04_v2.png",
+   "gorsel_islev": "Odun miktarları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -179,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okul gezisi\" konulu bir paragraf yazınız. Paragrafınızda neden-sonuç, amaç-sonuç, koşul, karşılaştırma ve benzetme ilişkilerinin her birine en az bir kez yer veriniz; ayrıca bir nesnel ve bir öznel cümle kullanınız. Paragrafın altına hangi cümlede hangi ilişkiyi kullandığınızı yazınız.",
+   "kok": "Bir dağ kulübesinde bulunan şu not, bir öykünün tek ipucudur: “Kar durursa sabah iniyorum. Durmazsa ışığı yanık bırakacağım.” <b>Bu nottan yola çıkarak üç paragraflık bir öykü yazınız. Öykünüzde neden-sonuç, amaç-sonuç, koşul ve benzetme ilişkilerinin her birine en az bir kez yer veriniz; olayın sonunu açıkça söylemeyip okura iki ipucuyla sezdiriniz.</b> Öykünün altına dört ilişkiyi hangi cümlelerde kurduğunuzu yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Beş anlam ilişkisi ve nesnel/öznel cümleli paragraf.",
+   "beklenen": "Nottaki koşula bağlı bir olay; doğru kurulmuş dört anlam ilişkisi; açıkça söylenmeyen ama iki ipucuyla sezilen bir son (ör. sabah hâlâ yanan ışık, kapıdaki ayak izleri); altta doğru eşleştirme. Puanlama: olay örgüsü 12, dört ilişki 24, sezdirilen son 10, düzen ile yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Beş anlam ilişkisi (25); nesnel-öznel (8); eşleştirme (10); yazım (10).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Doğru kurulan her ilişki 4, altta doğru gösterilmesi 2 puandır; son açıkça söylenmişse o ölçütten 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_25_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.25. Okudukları ile ilgili çıkarımlarda bulunur.",
    "hafta": "2. Tema · cümlede anlam ilişkileri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -13,41 +13,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, bahar konulu bir dörtlüğün dizelerini hece kutucuklarına bölmüş ve durakları kalın mavi çizgiyle göstermiştir.",
+   "kok": "Bir öğrenci, “Fırtına” adlı dörtlüğünü şiir panosuna asmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dörtlüğün ölçüsünü ve durak yapısını yazınız; ölçüye uymayan dizeyi belirleyip nedenini açıklayınız.",
-     "beklenen": "8'li hece ölçüsü, 4+4 durak. 3. dize 7 hecedir ve durağı 3+4'tür; hem hece sayısı hem durak yapısı bozuktur.",
-     "puan": 6
+     "kok": "<b>Dörtlüğün hece ölçüsünü yazınız; ölçüye uymayan dizeyi belirleyip hece sayısını gösteriniz.</b>",
+     "beklenen": "7'li hece ölçüsü. Ölçüye uymayan dize 3. dizedir: “Kapılar gıcır gıcırdar” Ka-pı-lar gı-cır gı-cır-dar, 8 hecedir. Kısmi puan: Ölçü 2 puan, uymayan dize 2 puan, hecenin gösterilmesi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "7'li hece ölçüsü. Ölçüye uymayan dize 3. dizedir: “Kapılar gıcır gıcırdar” Ka-pı-lar gı-cır gı-cır-dar, 8 hecedir.",
+      "kismi": "Ölçü 2 puan, uymayan dize 2 puan, hecenin gösterilmesi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ölçüye uymayan dizeyi anlamını bozmadan 4+4 duraklı 8 heceye uygun biçimde yeniden yazınız.",
-     "beklenen": "Örn. \"Kuzular da / koşar kıra\" (Ku-zu-lar-da / ko-şar-kı-ra: 4+4).",
-     "puan": 6
+     "kok": "<b>Dörtlükte en çok yinelenen ünsüzü ve bu yinelemenin şiire katkısını yazınız.</b>",
+     "beklenen": "“r” sesi (rüzgâr, vurur, durur, kapılar, gıcır, gıcırdar, gürler). Gıcırtıyı ve fırtınanın uğultusunu, sertliğini duyurur. Kısmi puan: Sesi doğru yazıp katkısını açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“r” sesi (rüzgâr, vurur, durur, kapılar, gıcır, gıcırdar, gürler). Gıcırtıyı ve fırtınanın uğultusunu, sertliğini duyurur.",
+      "kismi": "Sesi doğru yazıp katkısını açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 8'li, 4+4; 3. dize 7 hece, 3+4. b) Örn. \"Kuzular da koşar kıra\".",
-   "puanlama_anahtari": {
-    "tam": "a'da ölçü, durak ve sorunlu dize gerekçesiyle; b'de 8 heceli, 4+4 duraklı anlamlı dize: 12 puan.",
-    "kismi": "a: ölçü 2 + durak 2 + dize 2; b: hece sayısı 3 + durak/anlam 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Hece kutucukları: dört dize, 8'li 4+4; 3. dize \"Kuzular koşar kıra\" 7 hece, durak 3. heceden sonra.",
+    "tur": "siir",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O17_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O17_OYSS_01",
    "ogrenme_ciktisi": "T.O.7.17. Şiirin biçim özelliklerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · şiirin biçim özellikleri",
    "no": 1,
-   "gorsel": "gorseller/T7_O17_OYSS_01.png"
+   "gorsel": "gorseller/T7_O17_OYSS_01_v2.png",
+   "baglam_alani": "fırtına şiiri",
+   "gorsel_islev": "Cevabın dayanağı olan bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,33 +60,46 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Akşam iner köyün taşları\nSessizce döner kuşları\"",
+   "kok": "Bir dergi, okurlarından bu resme uygun dizeler istemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dizelerdeki redifi ve uyağı yazınız.",
-     "beklenen": "Redif: -ları; uyak: -ş (yarım uyak)",
-     "puan": 6
+     "kok": "<b>Resimdeki iki sesi ve bu sesleri duyurabilecek birer yansıma sözcüğü yazınız.</b>",
+     "beklenen": "Akan su: şırıl, şarıl, çağıl; dönen tahta çark: gıcır, takır; ördekler: vak vak (ikisi yeterlidir). Kısmi puan: Her doğru ses 1,5 puan, ona uygun yansıma sözcük 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Akan su: şırıl, şarıl, çağıl; dönen tahta çark: gıcır, takır; ördekler: vak vak (ikisi yeterlidir).",
+      "kismi": "Her doğru ses 1,5 puan, ona uygun yansıma sözcük 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Uyağın türünü gerekçesiyle yazınız.",
-     "beklenen": "Yarım uyak; tek ses (ş) benzeşiyor",
-     "puan": 6
+     "kok": "<b>Resmi anlatan, yedi heceli ve son sesleri uyumlu iki dize yazınız.</b>",
+     "beklenen": "Örnek: “Su şarıl şarıl akar, / Çark döner, ördek bakar.” (Su şa-rıl şa-rıl a-kar: 7; Çark dö-ner ör-dek ba-kar: 7) Kısmi puan: İki dizenin yedişer hece olması 3 puan, son seslerin uyumu 2 puan, resme uygunluk 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Su şarıl şarıl akar, / Çark döner, ördek bakar.” (Su şa-rıl şa-rıl a-kar: 7; Çark dö-ner ör-dek ba-kar: 7)",
+      "kismi": "İki dizenin yedişer hece olması 3 puan, son seslerin uyumu 2 puan, resme uygunluk 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Redif: -ları; uyak: -ş (yarım uyak); b) Yarım uyak; tek ses (ş) benzeşiyor",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Redif-uyak ayrılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_O17_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.17. Şiirin biçim özelliklerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · şiirin biçim özellikleri",
-   "no": 2
+   "no": 2,
+   "baglam_alani": "su değirmeni",
+   "gorsel_islev": "Dizelerin duyuracağı sesler yalnız resimdedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_O17_OYSS_02_v2.png",
+   "cizim": {
+    "tur": "sahne",
+    "durum": "cizildi",
+    "cizen": "elle SVG (cizimler/T7_O17_OYSS_02.svg)"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -89,41 +107,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe kitabında gece konulu iki şiir karşılaştırılmak üzere yan yana verilmiştir.",
+   "kok": "Pencere üzerine yazılmış iki şiir bölümü karşılaştırılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki şiir arasındaki üç biçim farkını şiirlerden örnek vererek yazınız.",
-     "beklenen": "Ölçü: 1. şiirin her dizesi 7 hece; 2. şiirde hece sayıları düzensiz (ör. 6 ve 9). Uyak: 1. şiirde köyüme/öyküme/gönlüme (aaba); 2. şiirde uyak yok. Nazım birimi: 1. şiir dörtlük; 2. şiir belli bir kıta düzeni olmayan 5 dize.",
-     "puan": 6
+     "kok": "<b>İki bölüm arasındaki üç biçim farkını örnek göstererek yazınız.</b>",
+     "beklenen": "1. bölümde dizeler eşit heceli (8), ikincide farklıdır. Birincide “perde–nerede” sözcükleri uyumludur, ikincide dize sonu uyumu yoktur. Birincide dizeler benzer uzunluktadır, ikincide “Cam.” gibi tek sözcüklük dize vardır; ikincide yineleme (“bir”) ritim kurar. Kısmi puan: Her doğru fark 1 puan, ona ait örnek 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. bölümde dizeler eşit heceli (8), ikincide farklıdır. Birincide “perde–nerede” sözcükleri uyumludur, ikincide dize sonu uyumu yoktur. Birincide dizeler benzer uzunluktadır, ikincide “Cam.” gibi tek sözcüklük dize vardır; ikincide yineleme (“bir”) ritim kurar.",
+      "kismi": "Her doğru fark 1 puan, ona ait örnek 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. şiirin ilk iki dizesindeki düşünceyi 7'li hece ölçüsüyle yazılmış, uyaklı iki dizeye dönüştürünüz.",
-     "beklenen": "Örn. \"Şehrin ışığı yandı / Yıldızlarım utandı\" (7+7 hece, -andı uyağı). Her dize 7 hece ve uyaklı olmalı.",
-     "puan": 6
+     "kok": "<b>İkinci bölümde “Cam.” sözcüğünün tek başına bir dize yapılmasının etkisini açıklayınız.</b>",
+     "beklenen": "Okuru durdurur, dikkati cama çeker; dışarıyla içeriyi ayıran engeli ve sessizliği hissettirir. Kısmi puan: “Dikkat çeker.” deyip neye dikkat çektiğini yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Okuru durdurur, dikkati cama çeker; dışarıyla içeriyi ayıran engeli ve sessizliği hissettirir.",
+      "kismi": "“Dikkat çeker.” deyip neye dikkat çektiğini yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ölçü, uyak, nazım birimi farkları örnekli. b) 7'li, uyaklı iki dize.",
-   "puanlama_anahtari": {
-    "tam": "a'da örnekli üç fark, b'de 7 heceli uyaklı iki dize: 12 puan.",
-    "kismi": "a: her fark 2; b: hece 3 + uyak 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki şiir: 1. şiir 7'li hece, aaba (köyüme/öyküme/süzülür/gönlüme); 2. şiir serbest, uyaksız.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O17_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O17_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.17. Şiirin biçim özelliklerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · şiirin biçim özellikleri",
    "no": 3,
-   "gorsel": "gorseller/T7_O17_OYSS_03.png"
+   "gorsel": "gorseller/T7_O17_OYSS_03_v2.png",
+   "baglam_alani": "pencere şiirleri",
+   "gorsel_islev": "Cevabın dayanağı olan bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -131,41 +154,46 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bora, iki dörtlükten oluşan şiirinin her dizesindeki heceleri sayıp grafiğe dökmüştür.",
+   "kok": "Bir araştırmacı, derlediği dörtlüğün dizelerini hecelerine göre incelemiş ve grafiği çizmiştir. Derleyen kişi, ses kaydındaki bir sözcüğü yazmayı unutmuştur. Eksik dize şöyledir: “Yaylada kaldı kuzum.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Şiirin hangi ölçüyle yazılmak istendiğini ve ölçüye uymayan dizeyi grafikteki değerlere dayanarak yazınız. Şiirde toplam kaç hece olduğunu hesaplayınız.",
-     "beklenen": "11'li hece ölçüsü (8 dizenin 7'si 11 hece). 6. dize 10 hece olduğu için uymaz. Toplam 7 × 11 + 10 = 87 hece.",
-     "puan": 6
+     "kok": "<b>Grafiğe göre dörtlüğün ölçüsünü, eksik dizenin kaçıncı dize olduğunu ve kaç hece eksik kaldığını yazınız.</b>",
+     "beklenen": "Ölçü 8'li hecedir; üç dize 8 hecedir. Eksik dize 3. dizedir; 7 hecelidir, 1 hece eksiktir. Kısmi puan: Ölçü 2 puan, eksik dize 2 puan, eksik hece sayısı 1 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Ölçü 8'li hecedir; üç dize 8 hecedir. Eksik dize 3. dizedir; 7 hecelidir, 1 hece eksiktir.",
+      "kismi": "Ölçü 2 puan, eksik dize 2 puan, eksik hece sayısı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bora, 6. dizeyi düzeltmek için dizeye bir hece ekleyecektir. Hece eklerken dikkat etmesi gereken iki noktayı açıklayınız.",
-     "beklenen": "Eklenen sözcük dizenin anlamını bozmamalı ve şiirin anlam bütünlüğüne uymalı; durak yeri (ör. 6+5) diğer dizelerle aynı kalmalı; uyak düzeni korunmalı.",
-     "puan": 6
+     "kok": "<b>Eksik dizeyi, anlamını koruyarak ölçüye uygun biçimde tamamlayınız ve hecelerine ayırınız.</b>",
+     "beklenen": "Örnek: “Yaylada kaldı ak kuzum” Yay-la-da kal-dı ak ku-zum: 8 hece. Bir hecelik uygun başka sözcükler (bir, tek, can) kabul edilir. Kısmi puan: Dizeyi doğru tamamlayan 4 puan, hecelerine doğru ayıran 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yaylada kaldı ak kuzum” Yay-la-da kal-dı ak ku-zum: 8 hece. Bir hecelik uygun başka sözcükler (bir, tek, can) kabul edilir.",
+      "kismi": "Dizeyi doğru tamamlayan 4 puan, hecelerine doğru ayıran 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 11'li; 6. dize; 87 hece. b) Anlam bütünlüğü ve durak/uyak düzeninin korunması.",
-   "puanlama_anahtari": {
-    "tam": "a'da ölçü, dize ve toplam; b'de iki dikkat noktası: 12 puan.",
-    "kismi": "a: ölçü 2 + dize 2 + toplam 2; b: her nokta 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: Bora'nın iki dörtlüğünde dizelerin hece sayıları 11, 11, 11, 11, 11, 10, 11, 11.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O17_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O17_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.17. Şiirin biçim özelliklerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · şiirin biçim özellikleri",
    "no": 4,
-   "gorsel": "gorseller/T7_O17_OYSS_04.png"
+   "gorsel": "gorseller/T7_O17_OYSS_04_v2.png",
+   "baglam_alani": "türkü derlemesi",
+   "gorsel_islev": "Cevabın dayanağı olan bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -173,21 +201,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Doğayı ya da okulunuzu konu alan, iki dörtlükten oluşan bir şiir yazınız. Şiirinizde bütün dizeler aynı hece sayısında olsun ve kıtalarda çapraz (abab) ya da düz (aabb) uyak düzenini kullanınız. Şiirin altına her dizenin hece sayısını, kullandığınız uyak düzenini, en az bir uyak ve bir redif örneğini yazınız.",
+   "kok": "“Pazar sabahı” ya da “terk edilmiş istasyon” konularından birini seçerek iki dörtlükten oluşan bir şiir yazınız. <b>Şiirinizde bütün dizeleri 7 ya da 8 heceli kurunuz, dize sonlarında ses benzerliği sağlayınız ve bir sesi ya da sözcüğü bilinçli biçimde yineleyiniz.</b> Şiirin altına, yaptığınız yinelemenin anlatıma katkısını bir cümleyle yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Eşit heceli, abab ya da aabb uyak düzeninde iki dörtlük ve biçim çözümlemesi.",
+   "beklenen": "Seçilen konuya uygun, iki dörtlüklük bir şiir. Dizeler kendi içinde 7'li ya da 8'li ölçüdedir; dize sonlarında uyum vardır. Örnek açıklama: “‘Kimse’ sözcüğünü yineleyerek istasyonun ıssızlığını duyurdum.”",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki dörtlük 8; eşit hece sayısı 10; uyak düzeni 10; uyak örneği 6; redif örneği 6; hece sayılarının gösterilmesi 5; yazım-noktalama 8.",
-    "sifir": "Şiir yazılmamış."
+    "tam": "İki dörtlük 8, eşit hece 12, dize sonu uyumu 10, bilinçli yineleme 8, yinelemenin katkısı 7, konuya uygunluk ile yazım ve noktalama 8: toplam 53 puan.",
+    "kismi": "Ölçüye uymayan her dize için hece ölçütünden 1,5 puan düşülür. Yinelemeyi yapıp katkısını yazmayan öğrenci son açıklamanın 7 puanını alamaz.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T7_O17_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.17. Şiirin biçim özelliklerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · şiirin biçim özellikleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -13,82 +13,91 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, sunum provasında üç farklı biçimde durarak fotoğraflarını çektirmiştir.",
+   "kok": "Fotoğraf, köy meydanında fidan dikimiyle ilgili konuşma yapan Harun'u göstermektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin doğru duruşunun hangi karede olduğunu yazınız.",
-     "beklenen": "2. kare",
-     "puan": 4
+     "kok": "<b>Harun'un konuşma yeriyle ilgili sorunu yazınız.</b>",
+     "beklenen": "Kalın ağacın yanında durduğu için dinleyicilerin bir bölümü onu görememektedir. Kısmi puan: “Yeri kötü.” gibi nedeni yazılmayan cevap 1 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Kalın ağacın yanında durduğu için dinleyicilerin bir bölümü onu görememektedir.",
+      "kismi": "“Yeri kötü.” gibi nedeni yazılmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Diğer iki karedeki duruş hatalarını açıklayınız.",
-     "beklenen": "1: eğik, özgüvensiz; 3: sırtı dönük",
-     "puan": 8
+     "kok": "<b>Harun'un beden dilindeki iki yanlışı belirleyiniz ve her biri için birer düzeltme yazınız.</b>",
+     "beklenen": "Kâğıt yüzünün yarısını kapatmaktadır; kâğıdı indirip dinleyicilere bakmalıdır. Bir eli cebindedir; elini çıkarıp sözünü destekleyen hareketler yapmalıdır. Kısmi puan: Her doğru yanlış 2 puan, her uygun düzeltme 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Kâğıt yüzünün yarısını kapatmaktadır; kâğıdı indirip dinleyicilere bakmalıdır. Bir eli cebindedir; elini çıkarıp sözünü destekleyen hareketler yapmalıdır.",
+      "kismi": "Her doğru yanlış 2 puan, her uygun düzeltme 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 2. kare; b) 1: eğik, özgüvensiz; 3: sırtı dönük",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 4; b 8.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Duruş: üç kare.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K25_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "1. Tema · beden dili ve mekân",
    "no": 1,
-   "gorsel": "gorseller/T7_K25_V01.png"
+   "gorsel": "gorseller/T7_K25_OYSS_01_v2.png",
+   "gorsel_islev": "Konuşmacının yeri ve duruşu yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, Tolga'nın beş dakikalık sunumu boyunca hangi dinleyici grubuna kaç kez baktığını bir forma işlemiştir.",
+   "kok": "Songül, orman yangınlarıyla ilgili konuşmasında yapacağı hareketleri planlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Forma göre Tolga'nın göz temasındaki yanlışı verilerle açıklayınız.",
-     "beklenen": "Bakışlarını neredeyse yalnız orta sıranın önündekilere (12 kez) yöneltmiş; kapı tarafına hiç, pencere kenarına bir kez bakmıştır.",
-     "puan": 6
+     "kok": "<b>Tablodaki hangi hareketin sözle uyuşmadığını nedeniyle yazınız.</b>",
+     "beklenen": "“Bu yangında yüzlerce hayvan öldü.” cümlesi; acı veren bir bilgi gülümseyip omuz silkerek söylenirse dinleyici konunun önemsenmediğini düşünür. Kısmi puan: Yalnız uyumsuz satırı yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Bu yangında yüzlerce hayvan öldü.” cümlesi; acı veren bir bilgi gülümseyip omuz silkerek söylenirse dinleyici konunun önemsenmediğini düşünür.",
+      "kismi": "Yalnız uyumsuz satırı yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu yanlışın kapı tarafındaki dinleyiciler üzerindeki etkisini yazınız ve Tolga'ya bir öneride bulununuz.",
-     "beklenen": "Kendilerini konuşmanın dışında hisseder, ilgilerini kaybederler. Öneri: bakışlarını sırayla sol, orta, sağ ve arka gruplara dağıtmalı.",
-     "puan": 6
+     "kok": "<b>Uyumsuz satır için uygun bir yüz ifadesi ve hareket yazınız; bunların dinleyicide uyandıracağı etkiyi açıklayınız.</b>",
+     "beklenen": "Örnek: Yüzü ciddileşir, başını hafifçe eğip birkaç saniye susar. Dinleyici kaybın büyüklüğünü düşünür, konuya duygusuyla da bağlanır. Kısmi puan: Uygun ifade ya da hareketi yazıp etkisini açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Yüzü ciddileşir, başını hafifçe eğip birkaç saniye susar. Dinleyici kaybın büyüklüğünü düşünür, konuya duygusuyla da bağlanır.",
+      "kismi": "Uygun ifade ya da hareketi yazıp etkisini açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bakışlar orta-öne yığılmış (12), kapı tarafı 0. b) Dışlanmışlık, ilgi kaybı; bakışları gruplara sırayla dağıtma önerisi.",
-   "puanlama_anahtari": {
-    "tam": "a'da verili açıklama, b'de etki ve öneri: 12 puan.",
-    "kismi": "a: yanlış 3 + veri 3; b: etki 3 + öneri 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: göz teması gözlem formu; dinleyici gruplarına bakış sayısı (pencere kenarı 1, orta ön 12, orta arka 2, kapı tarafı 0).",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K25_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K25_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "1. Tema · beden dili ve mekân",
    "no": 2,
-   "gorsel": "gorseller/T7_K25_OYSS_02.png"
+   "gorsel": "gorseller/T7_K25_OYSS_02_v2.png",
+   "gorsel_islev": "Söz ve hareket eşleşmeleri yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -96,41 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sena, okul kütüphanesinde öğleden sonra bir kitap tanıtımı yapacaktır. Planda konuşmacı için düşünülen üç yer harflerle gösterilmiştir.",
+   "kok": "Celal, “Unutulan Sokak Oyunları” konulu konuşmasında topaç çevirmeyi de uygulamalı gösterecektir. İki yerden birini seçebilecektir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sena için en uygun yeri yazınız ve seçiminizi iki gerekçeyle açıklayınız.",
-     "beklenen": "C; bütün masalar görebilir, dinleyicilerle göz teması kolaydır, duvar panosunu kullanabilir, arkasında güneş yoktur.",
-     "puan": 6
+     "kok": "<b>Celal'in hangi yeri seçmesi gerektiğini iki gerekçeyle yazınız.</b>",
+     "beklenen": "Avluyu seçmelidir: Dinleyiciler halka olduğu için hepsi topacı görebilir; taş zeminde topaç dönebilir. (Cam salonu yankıya karşın rüzgârsız ve oturmalı olduğu için seçip gerekçelendiren cevap da kabul edilir.) Kısmi puan: Yeri yazıp tek gerekçe gösteren cevap 4 puan, yalnız yeri yazan cevap 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Avluyu seçmelidir: Dinleyiciler halka olduğu için hepsi topacı görebilir; taş zeminde topaç dönebilir. (Cam salonu yankıya karşın rüzgârsız ve oturmalı olduğu için seçip gerekçelendiren cevap da kabul edilir.)",
+      "kismi": "Yeri yazıp tek gerekçe gösteren cevap 4 puan, yalnız yeri yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "A ve B noktalarının her birinin bir sakıncasını yazınız.",
-     "beklenen": "A: arkasından gelen güneş dinleyicilerin gözünü kamaştırır, konuşmacının yüzü karanlıkta kalır. B: kitaplık konuşmacıyı kapatır, dinleyiciler onu göremez ve arkaya dönmek zorunda kalır.",
-     "puan": 6
+     "kok": "<b>Seçtiğiniz yerin bir sakıncasını ve Celal'in bunu beden dili ya da ses kullanımıyla nasıl azaltacağını yazınız.</b>",
+     "beklenen": "Avluda rüzgâr sesi dağıtır; halkanın içinde yavaşça dönerek, sesini yükselterek ve hareketlerini büyüterek anlatabilir. Salon için: Yankıya karşı daha yavaş konuşup sözcük aralarında durabilir. Kısmi puan: Yalnız sakıncayı yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Avluda rüzgâr sesi dağıtır; halkanın içinde yavaşça dönerek, sesini yükselterek ve hareketlerini büyüterek anlatabilir. Salon için: Yankıya karşı daha yavaş konuşup sözcük aralarında durabilir.",
+      "kismi": "Yalnız sakıncayı yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) C; herkes görür, göz teması ve pano kullanımı kolay, güneş arkada değil. b) A: güneş kamaştırır; B: kitaplık görüşü kapatır.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru yer ve iki gerekçe, b'de iki sakınca: 12 puan.",
-    "kismi": "a: yer 2 + gerekçe 4; b: her sakınca 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul kütüphanesi planı: dört okuma masası, sağ üstte güneş alan büyük pencere, solda yüksek kitaplık; konuşmacı için A (pencere önü), B (kitaplığın arkası), C (masaların karşısında duvar panosu önü) noktaları.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K25_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K25_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "1. Tema · beden dili ve mekân",
    "no": 3,
-   "gorsel": "gorseller/T7_K25_OYSS_03.png"
+   "gorsel": "gorseller/T7_K25_OYSS_03_v2.png",
+   "gorsel_islev": "Yerlerin özellikleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -138,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul konuşma kulübü, dinleyicilere konuşmacıların hangi davranışından en çok rahatsız olduklarını sormuştur. Her öğrenci tek davranış seçmiştir.",
+   "kok": "Dört dakikalık bir konuşmada dinleyicilerin yüzde kaçının konuşmacıya baktığı ölçülmüştür. Konuşmacı ikinci dakikada kürsünün arkasına geçip metni okumaya başlamış, dördüncü dakikada öne çıkıp elindeki eski feneri göstermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az seçilen davranışları sayılarıyla yazınız. En çok seçilen davranışın ankete katılanların yüzde kaçı tarafından seçildiğini hesaplayınız.",
-     "beklenen": "En çok: notlardan okuma 12; en az: tek yöne bakma 4. 12/30 = %40.",
-     "puan": 6
+     "kok": "<b>Konuşmacının yaptıklarıyla dinleyicilerin bakışı arasındaki ilişkiyi grafikteki verilerle açıklayınız.</b>",
+     "beklenen": "Kürsünün arkasına geçip okuyunca bakanların oranı %90'dan %55'e, sonra %30'a düşmüştür. Öne çıkıp feneri gösterince %85'e yükselmiştir. Yer ve nesne kullanımı ilgiyi etkilemiştir. Kısmi puan: Düşüşü ya da yükselişi yalnız birini verisiyle açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kürsünün arkasına geçip okuyunca bakanların oranı %90'dan %55'e, sonra %30'a düşmüştür. Öne çıkıp feneri gösterince %85'e yükselmiştir. Yer ve nesne kullanımı ilgiyi etkilemiştir.",
+      "kismi": "Düşüşü ya da yükselişi yalnız birini verisiyle açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "En çok seçilen davranış için konuşmacılara iki çözüm önerisi yazınız.",
-     "beklenen": "Konuşmayı provayla iyice öğrenmek; notları yalnız anahtar sözcüklerden oluşan küçük kartlara yazmak; dinleyiciye bakarak konuşmak.",
-     "puan": 6
+     "kok": "<b>Üçüncü dakikadaki durumu önlemek için konuşmacının yapabileceği iki şeyi yazınız.</b>",
+     "beklenen": "Metni okumak yerine küçük notlara göz atıp dinleyicilere bakabilir; kürsünün önünde kalabilir; feneri daha erken gösterebilir; dinleyicilere soru sorabilir. (İkisi yeterlidir.) Kısmi puan: Uygun tek öneri yazan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Metni okumak yerine küçük notlara göz atıp dinleyicilere bakabilir; kürsünün önünde kalabilir; feneri daha erken gösterebilir; dinleyicilere soru sorabilir. (İkisi yeterlidir.)",
+      "kismi": "Uygun tek öneri yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Notlardan okuma 12, tek yöne bakma 4; %40. b) Prova, anahtar sözcük kartları vb.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki davranış ve yüzde, b'de iki öneri: 12 puan.",
-    "kismi": "a: davranışlar 3 + yüzde 3; b: her öneri 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: dinleyicileri en çok rahatsız eden konuşmacı davranışı anketi (30 öğrenci): notlardan okuma 12, yerinde sallanma 8, elleri cepte 6, tek yöne bakma 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K25_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K25_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "1. Tema · beden dili ve mekân",
    "no": 4,
-   "gorsel": "gorseller/T7_K25_OYSS_04.png"
+   "gorsel": "gorseller/T7_K25_OYSS_04_v2.png",
+   "gorsel_islev": "Bakış oranları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -180,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzun konferans salonunda \"Teknoloji bağımlılığı\" konulu bir konuşma yapacaksınız. Konuşmanız sırasında beden dilini ve mekânı nasıl kullanacağınızı anlatan bir hazırlık planı yazınız. Planınızda duruşunuzu, göz temasını, en az iki jest ve yüz ifadesi kullanımını, sahnedeki yerinizi ve hareketlerinizi konuşmanızın giriş, gelişme ve sonuç bölümleriyle ilişkilendirerek açıklayınız.",
+   "kok": "Evinizdeki eski bir eşyayı (radyo, kahve değirmeni, saat vb.) kütüphanenin bahçesinde halka olmuş yirmi kişiye tanıtacaksınız. <b>Bu tanıtım için en az on cümlelik bir konuşma metni yazınız; metnin içine, ayraçlar arasında beden dilinizi ve yerinizi gösteren en az beş not ekleyiniz.</b> Notlardan en az ikisi mekânı, en az biri göz temasını anlatmalıdır.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Beden dili ve mekân kullanımını bölümlerle ilişkilendiren hazırlık planı.",
+   "beklenen": "Selamlama, eşyanın tanıtımı ve kapanıştan oluşan bir konuşma; sözle uyumlu en az beş not. Örnek: “Bu radyo dedemindi. (Radyoyu iki eliyle kaldırır, halkada yavaşça dönerek herkese gösterir.)” Mekân notları halka düzenine ve bahçeye uygun olmalıdır. Puanlama: konuşmanın içeriği ve bölümleri 13, beden dili notlarının sözle uyumu 18, mekân notları 10, göz teması notu 4, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Duruş (8); göz teması (10); jest-mimik (12); mekân kullanımı (10); bölümlerle ilişki (6); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Sözle uyumlu her beden dili notu 6 puandır (en çok üç not), her mekân notu 5 puandır. “El hareketi yapar.” gibi ne yapıldığı anlaşılmayan not 2 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_K25_OYSS_05",
    "ogrenme_ciktisi": "T.K.7.25. Konuşmasında beden dilini ve mekânı etkili kullanabilme",
    "hafta": "1. Tema · beden dili ve mekân",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

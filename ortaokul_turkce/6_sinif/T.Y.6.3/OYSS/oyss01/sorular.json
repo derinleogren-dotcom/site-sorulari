@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir paragrafın cümleleri numaralanarak kartlara yazılmıştır.",
+   "kok": "Balıkçı barınağını anlatan bir yazıdan iki paragraf seçilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Paragraftaki giriş (konu) cümlesini, destekleyici cümleleri ve sonuç cümlesini numaralarıyla yazınız.",
-     "beklenen": "1 giriş (konu) cümlesi · 2, 3, 4 destekleyici cümleler · 5 sonuç cümlesi",
-     "puan": 6
+     "kok": "<b>Her paragrafın türünü (betimleyici, öyküleyici, açıklayıcı) bir kanıtla yazınız.</b>",
+     "beklenen": "1. paragraf öyküleyicidir; Cevdet Kaptan’ın yaptıkları sırayla anlatılır. 2. paragraf betimleyicidir; ağların rengi, kedi ve ışık görünüşü verir. Kısmi puan: Her doğru tür 1,5 puan, her doğru kanıt 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. paragraf öyküleyicidir; Cevdet Kaptan’ın yaptıkları sırayla anlatılır. 2. paragraf betimleyicidir; ağların rengi, kedi ve ışık görünüşü verir.",
+      "kismi": "Her doğru tür 1,5 puan, her doğru kanıt 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Spor yapmak sağlığımızı korur.\" konu cümlesi için bir destekleyici, bir sonuç cümlesi yazınız.",
-     "beklenen": "Örnek destek: Düzenli yürüyüş kalbimizi güçlendirir. · Sonuç: Bu yüzden her gün biraz hareket etmeliyiz.",
-     "puan": 6
+     "kok": "<b>Barınağı bilmeyen birine ağların nasıl onarıldığını öğretecek açıklayıcı bir cümle yazınız.</b>",
+     "beklenen": "Yapılışı bildiren bir cümle. Örnek: “Yırtılan ağ, mekik denen araçla ve naylon iple düğüm düğüm örülerek onarılır.” Onarımı öğreten benzer cümleler kabul edilir. Kısmi puan: Ağ onarımından söz eden ama nasıl yapıldığını söylemeyen cümle 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yapılışı bildiren bir cümle. Örnek: “Yırtılan ağ, mekik denen araçla ve naylon iple düğüm düğüm örülerek onarılır.” Onarımı öğreten benzer cümleler kabul edilir.",
+      "kismi": "Ağ onarımından söz eden ama nasıl yapıldığını söylemeyen cümle 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 giriş (konu) cümlesi · 2, 3, 4 destekleyici cümleler · 5 sonuç cümlesi; b) Örnek destek: Düzenli yürüyüş kalbimizi güçlendirir. · Sonuç: Bu yüzden her gün biraz hareket etmeliyiz.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bölüm 2; b'de her cümle 3 puan.",
-    "sifir": "Bölümler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Beş numaralı cümle kartı: 1 kitap okumak insanı geliştirir, 2 yeni kelimeler, 3 farklı hayatlar, 4 hayal gücü, 5 bu yüzden her gün okumalıyız.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y3_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-18. hafta · içerik ve yapı seçimleri",
    "no": 1,
-   "gorsel": "gorseller/T6_Y3_OYSS_01.png"
+   "gorsel": "gorseller/T6_Y3_OYSS_01_v2.png",
+   "gorsel_islev": "Kartlardaki metinler yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "6-E sınıfının yazılarında en sık görülen yapı sorunları ve bu sorunların kaç yazıda görüldüğü grafikte verilmiştir.",
+   "kok": "Bir mahallede ağaç gölgesi bulunan ve bulunmayan iki sokağın öğle sıcaklığı ölçülmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "En sık ve en az görülen yapı sorunlarını sayılarıyla yazınız.",
-     "beklenen": "En sık: konu dışı cümle (12) · en az: sonuç yok (4)",
-     "puan": 6
+     "kok": "<b>Bu verilerle yazılacak metin için uygun bir metin yapısı seçiniz ve seçiminizin nedenini açıklayınız.</b>",
+     "beklenen": "Karşılaştırma yapısı: İki sokak aynı ölçüte, sıcaklığa göre yan yana verilmiştir. Neden-sonuç yapısı da ağaç gölgesinin sokağı serinlettiği açıklanırsa kabul edilir. Kısmi puan: Uygun yapıyı yazıp nedenini açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Karşılaştırma yapısı: İki sokak aynı ölçüte, sıcaklığa göre yan yana verilmiştir. Neden-sonuç yapısı da ağaç gölgesinin sokağı serinlettiği açıklanırsa kabul edilir.",
+      "kismi": "Uygun yapıyı yazıp nedenini açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "En sık görülen sorunu önlemek için bir öneri yazınız.",
-     "beklenen": "Örnek: Her cümleyi yazdıktan sonra ana fikri destekleyip desteklemediğini kontrol etmek",
-     "puan": 6
+     "kok": "<b>Seçtiğiniz yapıya uygun, grafikteki iki değeri kullanan bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Temmuzda gölgesiz sokak 41 °C’a çıkarken ağaçlı sokak 34 °C’ta kalmıştır.” Aynı aya ait iki doğru değeri bağlayan cümleler kabul edilir. Kısmi puan: Tek değeri doğru kullanan cümle 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Temmuzda gölgesiz sokak 41 °C’a çıkarken ağaçlı sokak 34 °C’ta kalmıştır.” Aynı aya ait iki doğru değeri bağlayan cümleler kabul edilir.",
+      "kismi": "Tek değeri doğru kullanan cümle 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En sık: konu dışı cümle (12) · en az: sonuç yok (4); b) Örnek: Her cümleyi yazdıktan sonra ana fikri destekleyip desteklemediğini kontrol etmek",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her sorun ve sayısı 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 6-E sınıfının yazılarında yapı sorunları: girinti yok 6, başlık konuya uymuyor 9, konu dışı cümle 12, sonuç yok 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y3_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-18. hafta · içerik ve yapı seçimleri",
    "no": 3,
-   "gorsel": "gorseller/T6_Y3_OYSS_03.png"
-  },
-  {
-   "tur": "açık uçlu",
-   "zorluk": "zor",
-   "uyaran": "resim",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Farklı okurlar için hazırlanmış üç yazının özellikleri tabloda verilmiştir.",
-   "parts": [
-    {
-     "label": "a",
-     "kok": "Üç yazının okurunu ve birer yapısal özelliğini yazınız.",
-     "beklenen": "1: belediye başkanı (resmî kurum), hitap-tarih-imza · 2: yakın arkadaş, kısa ve samimi mesaj · 3: anaokulu çocukları, iri harf, resim, kısa cümle",
-     "puan": 6
-    },
-    {
-     "label": "b",
-     "kok": "Anaokulu öğrencileri için \"diş fırçalama\" konulu yazacağınız sayfanın içerik ve yapısını nasıl seçeceğinizi yazınız.",
-     "beklenen": "Örnek: Büyük resimler, büyük harfler, kısa ve basit cümleler, eğlenceli anlatım",
-     "puan": 6
-    }
-   ],
-   "puan": 11,
-   "beklenen": "a) 1: belediye başkanı (resmî kurum), hitap-tarih-imza · 2: yakın arkadaş, kısa ve samimi mesaj · 3: anaokulu çocukları, iri harf, resim, kısa cümle; b) Örnek: Büyük resimler, büyük harfler, kısa ve basit cümleler, eğlenceli anlatım",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her yazı 2; b 6 puan.",
-    "sifir": "Okurlar belirlenememiş."
-   },
-   "surum": 1,
-   "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: 1. yazı: Sayın Belediye Başkanı hitabı, tarih, resmî dil, imza; 2. yazı: Selam! Yarın parkta buluşalım mı? kısa samimi mesaj, gülen yüz; 3. yazı: büyük resim, iri harfler, Bu bir ayı. Ayı bal sever.",
-    "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
-   },
-   "kod": "T6_Y3_OYSS_04",
-   "ogrenme_ciktisi": "T.Y.6.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
-   "hafta": "1. Tema Dilimizin Zenginliği · 1-18. hafta · içerik ve yapı seçimleri",
-   "no": 4,
-   "gorsel": "gorseller/T6_Y3_OYSS_04.png"
+   "gorsel": "gorseller/T6_Y3_OYSS_03_v2.png",
+   "gorsel_islev": "Veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +146,68 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Türkçemizi doğru kullanalım\" konulu, okul panosu için bir yazı yazınız. Yazınıza konuya uygun ve ilgi çekici bir başlık koyunuz. Yazınız giriş, gelişme ve sonuç bölümlerinden oluşsun; her paragrafa girintiyle başlayınız. Gelişme bölümünde ana fikri destekleyen en az iki örnek veriniz ve konu dışı cümle kullanmayınız. Yazınız en az 8 cümle olsun.",
+   "kok": "Tarık, apartman komşularını bisiklet yeri yapılmasına ikna etmek için bir yazı hazırlamıştır.",
+   "parts": [
+    {
+     "label": "a",
+     "kok": "<b>Amaca hizmet etmeyen paragrafın numarasını nedeniyle birlikte yazınız.</b>",
+     "beklenen": "2. paragraf. Bisikletin tarihini anlatır; komşuların bisiklet yeri yapılmasını kabul etmesi için bir gerekçe vermez. Kısmi puan: Yalnız paragrafın numarasını yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "2. paragraf. Bisikletin tarihini anlatır; komşuların bisiklet yeri yapılmasını kabul etmesi için bir gerekçe vermez.",
+      "kismi": "Yalnız paragrafın numarasını yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "<b>Bu paragrafın yerine geçecek, istek ve gerekçe içeren iki cümle yazınız.</b>",
+     "beklenen": "İkna edici iki cümle. Örnek: “Bisikletler merdivende durduğu için yaşlı komşularımız zor geçiyor. Bahçeye beş bisikletlik bir yer yapılmasını öneriyorum.” Kısmi puan: Yalnız istek ya da yalnız gerekçe yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İkna edici iki cümle. Örnek: “Bisikletler merdivende durduğu için yaşlı komşularımız zor geçiyor. Bahçeye beş bisikletlik bir yer yapılmasını öneriyorum.”",
+      "kismi": "Yalnız istek ya da yalnız gerekçe yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    }
+   ],
+   "puan": 11,
+   "surum": 2,
+   "cizim": {
+    "tur": "defter",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   },
+   "kod": "T6_Y3_OYSS_04",
+   "ogrenme_ciktisi": "T.Y.6.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
+   "hafta": "1. Tema Dilimizin Zenginliği · 1-18. hafta · içerik ve yapı seçimleri",
+   "no": 4,
+   "gorsel": "gorseller/T6_Y3_OYSS_04_v2.png",
+   "gorsel_islev": "Notlar yalnız defter sayfasındadır.",
+   "duzeltme": "yenile"
+  },
+  {
+   "tur": "açık uçlu",
+   "zorluk": "zor",
+   "uyaran": "metin",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Mahallenizde ya da köyünüzde kaldırılması düşünülen eski bir yeri (çeşme, park, ağaç, köprü vb.) seçiniz. <b>Bu yerin korunmasını sağlamak için muhtara üç paragraflık bir yazı yazınız: Birinci paragrafta yeri betimleyiniz, ikinci paragrafta orada yaşanmış bir olayı anlatınız, üçüncü paragrafta isteğinizi gerekçesiyle belirtiniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Başlıklı, girintili, giriş-gelişme-sonuç bölümlü, iki örnekli ve konu bütünlüğü olan en az 8 cümlelik yazı.",
+   "beklenen": "Hitapla başlayan, her paragrafı istenen türde yazılmış üç paragraf: duyulara dayalı betimleme, kişi ve olay içeren öyküleme, istek ve en az bir gerekçe. Puanlama: betimleme 14, öyküleme 14, istek ve gerekçe 14, bütünlük ile yazım ve noktalama 11 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Uygun başlık 5; giriş 7; gelişme ve iki örnek 14; sonuç 7; konu bütünlüğü (konu dışı cümle yok) 8; paragraf düzeni ve girinti 4; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Paragraf istenen türde değilse o ölçütten 4 puan; istek yazılıp gerekçe yazılmamışsa üçüncü ölçütten 7 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_Y3_OYSS_05",
    "ogrenme_ciktisi": "T.Y.6.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-18. hafta · içerik ve yapı seçimleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

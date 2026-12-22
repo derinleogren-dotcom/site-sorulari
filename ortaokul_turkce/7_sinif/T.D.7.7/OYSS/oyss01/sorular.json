@@ -10,166 +10,186 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir aile dizisinin bu sahnesinde Emre, okul dönüşü eve yeni girmiştir.",
+   "kok": "Bir belgesel, sözsüz geçen bu kareyle başlamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin nereden ve nasıl geldiğine ilişkin bir çıkarım yazınız.",
-     "beklenen": "Yağmurda topraklı yoldan yürüyerek",
-     "puan": 6
+     "kok": "<b>Masadaki kişinin mesleği ve o andaki durumu hakkında birer çıkarım yazınız.</b>",
+     "beklenen": "Mesleği: saat ustası ya da saat tamircisi. Durumu: Uzun süredir çalışmaktadır, yorgundur ama işi bitirmekte kararlıdır; gece boyunca uyumamıştır. Kısmi puan: Meslekle ve durumla ilgili her doğru çıkarım 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Mesleği: saat ustası ya da saat tamircisi. Durumu: Uzun süredir çalışmaktadır, yorgundur ama işi bitirmekte kararlıdır; gece boyunca uyumamıştır.",
+      "kismi": "Meslekle ve durumla ilgili her doğru çıkarım 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Çıkarımınızı destekleyen iki ipucunu yazınız.",
-     "beklenen": "Çamurlu ayakkabı, iz, pencerede yağmur",
-     "puan": 6
+     "kok": "<b>Bu çıkarımların her birini karedeki birer ayrıntıyla destekleyiniz.</b>",
+     "beklenen": "Meslek: masadaki saat parçaları, büyüteç, duvardaki saatler. Durum: pencereden günün ağarması, yanan lamba, boş çay bardakları, göz altları (birer ayrıntı yeterlidir). Kısmi puan: Her çıkarım için uygun ayrıntı 3 puandır; çıkarımla ilgisi olmayan ayrıntı puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Meslek: masadaki saat parçaları, büyüteç, duvardaki saatler. Durum: pencereden günün ağarması, yanan lamba, boş çay bardakları, göz altları (birer ayrıntı yeterlidir).",
+      "kismi": "Her çıkarım için uygun ayrıntı 3 puandır; çıkarımla ilgisi olmayan ayrıntı puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yağmurda topraklı yoldan yürüyerek; b) Çamurlu ayakkabı, iz, pencerede yağmur",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Emre çamurlu ayakkabılarla içeri giriyor.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_D7_OYSS_01",
    "ogrenme_ciktisi": "T.D.7.7. Dinlediğinin/izlediğinin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "1. Tema · 3-4. hafta · basit çıkarım",
    "no": 1,
-   "gorsel": "gorseller/T7_D7_V01.png"
+   "gorsel": "gorseller/T7_D7_OYSS_01_v2.png",
+   "gorsel_islev": "Meslek ve durumla ilgili ipuçları yalnız karededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne'nin bir gününden iki an, kısa bir animasyonda sırasıyla gösterilmiştir; 1. kare öğle saatlerinde, 2. kare aynı günün akşamında geçmektedir.",
+   "kok": "Bir podcast bölümünde, ağabey ile kardeşin konuşması yer almaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Defne'nin duygusundaki değişimi ve nedenini açıklayınız.",
-     "beklenen": "Üzgünken mutlu oldu; resmi onarılıp asıldı",
-     "puan": 6
+     "kok": "<b>Ağabeyin “Bu yıl deniz soğukmuş.” sözüyle gerçekte ne anlatmak istediğini açıklayınız.</b>",
+     "beklenen": "Ailenin parası yetmediği için tatile gidemeyeceklerini, bunu kardeşini üzmeden söylemek istediğini anlatır. Kısmi puan: Yalnız “Tatile gitmeyecekler.” yazıp gizlenen nedeni ya da kardeşini koruma isteğini belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ailenin parası yetmediği için tatile gidemeyeceklerini, bunu kardeşini üzmeden söylemek istediğini anlatır.",
+      "kismi": "Yalnız “Tatile gitmeyecekler.” yazıp gizlenen nedeni ya da kardeşini koruma isteğini belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki kare arasında yaşanmış olabilecek olayı yazınız.",
-     "beklenen": "Biri resmi bantlayıp çerçeveledi",
-     "puan": 6
+     "kok": "<b>Kardeşin gerçeği anlayıp anlamadığını, konuşmadan bir kanıtla değerlendiriniz.</b>",
+     "beklenen": "Anlamıştır. Kumbarasını getirmeyi önermesi ya da “leğende de yüzülür” demesi, sorunun denizin soğukluğu değil para olduğunu bildiğini gösterir. Kısmi puan: Kanıt göstermeden “Anlamıştır.” yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Anlamıştır. Kumbarasını getirmeyi önermesi ya da “leğende de yüzülür” demesi, sorunun denizin soğukluğu değil para olduğunu bildiğini gösterir.",
+      "kismi": "Kanıt göstermeden “Anlamıştır.” yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Üzgünken mutlu oldu; resmi onarılıp asıldı; b) Biri resmi bantlayıp çerçeveledi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Defne'nin yırtık resmi onarılıp çerçeveleniyor.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_D7_OYSS_02",
    "ogrenme_ciktisi": "T.D.7.7. Dinlediğinin/izlediğinin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "1. Tema · 3-4. hafta · basit çıkarım",
    "no": 2,
-   "gorsel": "gorseller/T7_D7_V04.png"
+   "gorsel": "gorseller/T7_D7_OYSS_02_v2.png",
+   "gorsel_islev": "Konuşma yalnız dökümdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "kitap",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yağmurlu bir akşam, apartmanına dönen Ayşe kapının önünde bir karton kutu fark etmiştir.",
+   "kok": "Sesli öykünün son bölümü kitapta şöyle yer almaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ayşe'nin kişiliğiyle ilgili iki çıkarım yazınız.",
-     "beklenen": "Merhametli, fedakâr",
-     "puan": 6
+     "kok": "<b>Kaptanın küçük tekneyi satmaktan neden vazgeçtiğini açıklayınız.</b>",
+     "beklenen": "Teknenin dibindeki çocuk yazısını görünce tekneyle yaşanan anıların paradan değerli olduğunu fark etmiştir. Kısmi puan: “Kızının adını gördü.” diyerek yalnız olayı söyleyen, nedene bağlamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Teknenin dibindeki çocuk yazısını görünce tekneyle yaşanan anıların paradan değerli olduğunu fark etmiştir.",
+      "kismi": "“Kızının adını gördü.” diyerek yalnız olayı söyleyen, nedene bağlamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sahnenin devamında ne olabileceğini ipucuna dayanarak yazınız.",
-     "beklenen": "Kediyi eve götürür",
-     "puan": 6
+     "kok": "<b>Öykünün derin anlamını bir cümleyle yazınız.</b>",
+     "beklenen": "Bazı eşyaların değeri parayla değil, taşıdığı anılarla ölçülür. (Aynı yargıyı bildiren başka cümleler de kabul edilir.) Kısmi puan: “Kaptan teknesini satmadı.” gibi olayı özetleyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bazı eşyaların değeri parayla değil, taşıdığı anılarla ölçülür. (Aynı yargıyı bildiren başka cümleler de kabul edilir.)",
+      "kismi": "“Kaptan teknesini satmadı.” gibi olayı özetleyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Merhametli, fedakâr; b) Kediyi eve götürür",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Ayşe ıslak kediyi şemsiyesiyle koruyor.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_D7_OYSS_03",
    "ogrenme_ciktisi": "T.D.7.7. Dinlediğinin/izlediğinin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "1. Tema · 3-4. hafta · basit çıkarım",
    "no": 3,
-   "gorsel": "gorseller/T7_D7_V05.png"
+   "gorsel": "gorseller/T7_D7_OYSS_03_v2.png",
+   "gorsel_islev": "Öykü bölümü yalnız kitap sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul radyosunda atık pil kampanyasıyla ilgili bir haber yayımlanmış, sınıfların sonuçları tabloyla paylaşılmıştır.",
+   "kok": "Bir kasaba radyosu, dilek programına gelen aramaların konusunu ve arayanların yaşını tabloyla açıklamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dört sınıf toplam kaç pil toplamıştır? İşleminizi gösteriniz.",
-     "beklenen": "120 + 45 + 150 + 60 = 375",
-     "puan": 5
+     "kok": "<b>70 yaş üstündekilerin en çok hangi konuda aradığını belirleyip bunun nedeni hakkında bir çıkarım yazınız.</b>",
+     "beklenen": "En çok “birine selam gönderme” için aramışlardır (18 arama). Yakınlarından uzak ya da yalnız yaşadıkları, bağ kurmak istedikleri çıkarılabilir. Kısmi puan: Konuyu doğru belirleyip çıkarım yazmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "En çok “birine selam gönderme” için aramışlardır (18 arama). Yakınlarından uzak ya da yalnız yaşadıkları, bağ kurmak istedikleri çıkarılabilir.",
+      "kismi": "Konuyu doğru belirleyip çıkarım yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tablodan toplama kutusunun etkisi hakkında bir çıkarım yazınız ve sayılarla gerekçelendiriniz.",
-     "beklenen": "Sınıfta kutu olması daha çok pil toplanmasını sağlamış olabilir: kutulu sınıflar 120 ve 150, kutusuz sınıflar 45 ve 60 pil toplamış.",
-     "puan": 6
+     "kok": "<b>“Gençler programı yalnız eğlenmek için arıyor.” yargısının doğru olup olmadığını tablodan bir sayıyla değerlendiriniz.</b>",
+     "beklenen": "Doğru değildir. Gençler en çok şarkı istemek için arasa da 7 kez selam göndermiş, 4 kez yardım duyurusu yapmıştır; “yalnız” sözü tabloyla çelişir. Kısmi puan: “Doğru değildir.” deyip sayı kullanmayan cevap 2 puan, “yalnız” sözüne değinmeden sayı veren cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Doğru değildir. Gençler en çok şarkı istemek için arasa da 7 kez selam göndermiş, 4 kez yardım duyurusu yapmıştır; “yalnız” sözü tabloyla çelişir.",
+      "kismi": "“Doğru değildir.” deyip sayı kullanmayan cevap 2 puan, “yalnız” sözüne değinmeden sayı veren cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 120 + 45 + 150 + 60 = 375; b) Sınıfta kutu olması daha çok pil toplanmasını sağlamış olabilir: kutulu sınıflar 120 ve 150, kutusuz sınıflar 45 ve 60 pil toplamış.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a: işlem doğru sonuç yanlış 3; b: çıkarım 3, sayısal gerekçe 3.",
-    "sifir": "Yanıt yok ya da tabloyla ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: atık pil kampanyasında sınıfların topladığı pil sayısı ve sınıfta toplama kutusu olup olmadığı.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_D7_OYSS_04",
    "ogrenme_ciktisi": "T.D.7.7. Dinlediğinin/izlediğinin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "1. Tema · 3-4. hafta · basit çıkarım",
    "no": 4,
-   "gorsel": "gorseller/T7_D7_OYSS_04.png"
+   "gorsel": "gorseller/T7_D7_OYSS_04_v2.png",
+   "gorsel_islev": "Arama sayıları yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,24 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aşağıdaki hikâyenin dinlendiğini düşününüz:\n\"Burak, maç bitince sahanın kenarına oturdu. Formasının numarası çamura bulanmıştı. Takım arkadaşları birbirine sarılıp sevinirken o, gözlerini penaltı noktasından ayıramıyordu. Antrenörü yanına gelip omzuna dokundu ve 'Bir sonraki maçta da sen atacaksın.' dedi. Burak'ın yüzünde hafif bir gülümseme belirdi.\"\nBu hikâyeye ilişkin çıkarımlarınızı açıklayan bir yazı yazınız. Yazınızda maçta ne olduğu, Burak'ın duyguları ve bu duyguların değişimi, antrenörün sözünün amacı hakkında çıkarımlarınızı hikâyedeki ipuçlarına dayandırınız.",
+   "kok": "Şu öykünün radyoda okunduğunu düşününüz: “Kar küresi satan Vasıf Amca, her akşam kürelerden birini vitrine ters koyardı. Çocuklar içeri girer, ‘Amca, bu ters duruyor.’ derdi. O da ‘Sağ olun, görmemişim.’ der, küreyi düzelttirir, bir çay koyardı. Kapanışta küreyi yine ters çevirirdi.” <b>Bu öyküyle ilgili çıkarımlarınızı açıklayan bir yazı yazınız.</b> Yazınızda Vasıf Amca’nın küreyi neden ters koyduğunu, nasıl bir yaşam sürdüğünü ve öykünün derin anlamını öyküden kanıtlarla anlatınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Burak'ın penaltı kaçırdığını, takımın yine kazandığını, üzüntüsünün antrenörün güven veren sözüyle hafiflediğini ipuçlarıyla açıklayan yazı.",
+   "beklenen": "Neden: Küreyi bilerek ters koyar; çocukların içeri girip konuşmasını ister (her kapanışta yeniden çevirmesi). Yaşamı: yalnızdır, sohbeti ve çocukları sever (çay koyması). Derin anlam: Yalnız insanlar yakınlık kurmak için küçük bahaneler arar; bir çift söz onlara iyi gelir. Puanlama: neden 14, yaşam çıkarımı 13, derin anlam 13, kanıt kullanımı ile yazının düzeni 13 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Maç olayı çıkarımı (12); Burak'ın duyguları (12); duygu değişimi (10); antrenörün amacı (10); ipuçlarına dayandırma ve yazım (9).",
-    "sifir": "Yazı yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Kürenin yanlışlıkla ters kaldığını düşünen yazı neden ölçütünden 3 puan; kanıt göstermeden yapılan doğru çıkarımlar ilgili ölçütün yarısını alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_D7_OYSS_05",
    "ogrenme_ciktisi": "T.D.7.7. Dinlediğinin/izlediğinin derin anlamını belirlemeye yönelik basit çıkarımlar yapabilme",
    "hafta": "1. Tema · 3-4. hafta · basit çıkarım",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "",
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

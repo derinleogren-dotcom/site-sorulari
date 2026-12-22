@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, sınıfta karşılaştırma konuşması yapmaktadır. Perdenin sol yarısı Malazgirt Savaşı'nı (1071), sağ yarısı Büyük Taarruz'u (1922) temsil etmektedir.",
+   "kok": "Köy pansiyonu ile otel arasında kalan bir aileye danışmanlık yapacaksınız.",
    "parts": [
     {
      "label": "a",
-     "kok": "Perdede karşılaştırılan iki savaşın görsel ögelerini yazınız.",
-     "beklenen": "Malazgirt: ok-yay, çadır, at · Büyük Taarruz: siper, top, kağnı",
-     "puan": 6
+     "kok": "<b>Pansiyon ile oteli tablodaki iki ölçüte göre karşılaştıran iki cümle kurunuz.</b>",
+     "beklenen": "Örnek: “Pansiyonda dört oda varken otelde seksen oda var.” “Pansiyonda kahvaltıyı ev sahibi hazırlar, otelde ise açık büfe kurulur.” Aynı ölçütte iki yeri de anlatan başka cümleler kabul edilir. Kısmi puan: Her tam karşılaştırma cümlesi 3 puandır; iki yerden yalnız birini anlatan cümle 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Pansiyonda dört oda varken otelde seksen oda var.” “Pansiyonda kahvaltıyı ev sahibi hazırlar, otelde ise açık büfe kurulur.” Aynı ölçütte iki yeri de anlatan başka cümleler kabul edilir.",
+      "kismi": "Her tam karşılaştırma cümlesi 3 puandır; iki yerden yalnız birini anlatan cümle 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki savaş arasında bir benzerlik ve bir farklılık cümlesi kurunuz.",
-     "beklenen": "Benzerlik: İkisinde de vatan için zafer kazanıldı. · Farklılık: Malazgirt'te ok-yay, Büyük Taarruz'da top kullanıldı.",
-     "puan": 6
+     "kok": "<b>Bebeği olan ve sessizlik isteyen bu aileye önerinizi, karşılaştırmaya dayanan bir gerekçeyle yazınız.</b>",
+     "beklenen": "Örnek: Pansiyonu öneririm; çünkü dört odası olduğu için otelden sessizdir. Gerekçede iki yerin de geçmesi beklenir. Kısmi puan: Öneriyi yazıp karşılaştırmaya dayanmayan gerekçe gösteren cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Pansiyonu öneririm; çünkü dört odası olduğu için otelden sessizdir. Gerekçede iki yerin de geçmesi beklenir.",
+      "kismi": "Öneriyi yazıp karşılaştırmaya dayanmayan gerekçe gösteren cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Malazgirt: ok-yay, çadır, at · Büyük Taarruz: siper, top, kağnı; b) Benzerlik: İkisinde de vatan için zafer kazanıldı. · Farklılık: Malazgirt'te ok-yay, Büyük Taarruz'da top kullanıldı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de her cümle 3.",
-    "sifir": "Karşılaştırma yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İkiye bölünmüş perde: solda ok-yay, çadır, at; sağda siper, top, kağnı; Emre perdeyi gösteriyor; altta terazi biçimli ayak.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_K12_OYSS_01",
    "ogrenme_ciktisi": "T.K.6.12. Konuşmasında karşılaştırma yapabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · konuşmada karşılaştırma",
    "no": 1,
-   "gorsel": "gorseller/T6_K12_V01.png"
+   "gorsel": "gorseller/T6_K12_OYSS_01_v2.png",
+   "gorsel_islev": "Karşılaştırma ölçütleri yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,122 +59,137 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ahu, \"Mektup ile e-posta\" konulu karşılaştırma konuşması için bu tabloyu hazırlamıştır.",
+   "kok": "Turan, “Sakin bir kitap okuru ile hareketli bir balık avcısı” başlıklı şaka konuşmasını hazırlarken bu iki kuşu gözlemlemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki dört karşılaştırma ölçütünü yazınız.",
-     "beklenen": "Ulaşma süresi · kâğıt kullanımı · internet gereksinimi · saklama biçimi",
-     "puan": 6
+     "kok": "<b>Resimdeki iki kuşun bir benzer, iki farklı yönünü yazınız.</b>",
+     "beklenen": "Benzerlik: İkisi de su kıyısındadır ya da ikisinin de gagası uzundur. Farklar: Leylek hareketsiz durur, yalıçapkını suya dalar; leylek büyük ve beyaz, yalıçapkını küçük ve parlak mavidir. Kısmi puan: Resme uygun her doğru yön 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Benzerlik: İkisi de su kıyısındadır ya da ikisinin de gagası uzundur. Farklar: Leylek hareketsiz durur, yalıçapkını suya dalar; leylek büyük ve beyaz, yalıçapkını küçük ve parlak mavidir.",
+      "kismi": "Resme uygun her doğru yön 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu ölçütlerden ikisine göre mektup ile e-postayı karşılaştıran birer cümle yazınız.",
-     "beklenen": "Örnek: Mektup günlerce yol alırken e-posta saniyeler içinde ulaşır. · Mektup kâğıda yazılır, oysa e-posta için kâğıt gerekmez.",
-     "puan": 6
+     "kok": "<b>Bu yönleri kullanarak konuşmada söylenecek iki karşılaştırma cümlesi kurunuz.</b>",
+     "beklenen": "Örnek: “Leylek kıyıda taş gibi beklerken yalıçapkını ok gibi suya dalıyor.” “İkisi de karnını aynı sudan doyuruyor.” İki kuşu birlikte ele alan cümleler kabul edilir. Kısmi puan: Her karşılaştırma cümlesi 3 puandır; tek kuşu anlatan cümle 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Leylek kıyıda taş gibi beklerken yalıçapkını ok gibi suya dalıyor.” “İkisi de karnını aynı sudan doyuruyor.” İki kuşu birlikte ele alan cümleler kabul edilir.",
+      "kismi": "Her karşılaştırma cümlesi 3 puandır; tek kuşu anlatan cümle 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ulaşma süresi · kâğıt kullanımı · internet gereksinimi · saklama biçimi; b) Örnek: Mektup günlerce yol alırken e-posta saniyeler içinde ulaşır. · Mektup kâğıda yazılır, oysa e-posta için kâğıt gerekmez.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her ölçüt 1,5); b 6 (her cümle 3).",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: ulaşma süresi: günler / saniyeler; kâğıt: gerekir / gerekmez; internet: gerekmez / gerekir; saklama: kutuda, zarfta / bilgisayarda, bulutta.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "elle SVG (cizimler/T6_K12_OYSS_02.svg)"
    },
    "kod": "T6_K12_OYSS_02",
    "ogrenme_ciktisi": "T.K.6.12. Konuşmasında karşılaştırma yapabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · konuşmada karşılaştırma",
    "no": 2,
-   "gorsel": "gorseller/T6_K12_OYSS_02.png"
+   "gorsel": "gorseller/T6_K12_OYSS_02_v2.png",
+   "gorsel_islev": "İki kuşun özellikleri yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Nisa ile Tuna'nın karşılaştırma konuşmalarında bazı ifadeleri kaç kez kullandıkları sayılmıştır.",
+   "kok": "Bir konuşmacı, buharlı tren ile hızlı treni karşılaştırdığı konuşmasını kaydetmiş ve yazıya dökmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki öğrencinin karşılaştırma ifadelerini kullanma toplamlarını yazınız.",
-     "beklenen": "Nisa: 4 + 2 + 3 + 3 = 12 · Tuna: 1 + 1 + 0 + 1 = 3",
-     "puan": 6
+     "kok": "<b>Konuşmada aynı ölçüte göre yapılmayan karşılaştırmayı bularak nedenini açıklayınız.</b>",
+     "beklenen": "“Buharlı tren kömürle çalışırdı, hızlı trenin koltukları rahattır.” cümlesi. Birinci bölümde enerji kaynağı, ikinci bölümde rahatlık anlatılmıştır; ölçütler farklıdır. Kısmi puan: Cümleyi bulup nedenini açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Buharlı tren kömürle çalışırdı, hızlı trenin koltukları rahattır.” cümlesi. Birinci bölümde enerji kaynağı, ikinci bölümde rahatlık anlatılmıştır; ölçütler farklıdır.",
+      "kismi": "Cümleyi bulup nedenini açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tuna'nın hiç kullanmadığı ifadeyi bularak bu ifadeyle bir karşılaştırma cümlesi kurunuz.",
-     "beklenen": "\"-e göre\" · Örnek: Bisiklete göre otobüs çok daha hızlıdır.",
-     "puan": 6
+     "kok": "<b>Bu cümleyi iki treni aynı ölçüte göre karşılaştıracak biçimde düzeltiniz.</b>",
+     "beklenen": "Örnek: “Buharlı tren kömürle çalışırdı, hızlı tren ise elektrikle çalışıyor.” İki treni aynı ölçütle anlatan başka cümleler de kabul edilir. Kısmi puan: Ölçütü düzeltip trenlerden birini belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Buharlı tren kömürle çalışırdı, hızlı tren ise elektrikle çalışıyor.” İki treni aynı ölçütle anlatan başka cümleler de kabul edilir.",
+      "kismi": "Ölçütü düzeltip trenlerden birini belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Nisa: 4 + 2 + 3 + 3 = 12 · Tuna: 1 + 1 + 0 + 1 = 3; b) \"-e göre\" · Örnek: Bisiklete göre otobüs çok daha hızlıdır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her toplam 3); b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Gruplu sütun grafik: daha Nisa 4, Tuna 1; en 2, 1; -e göre 3, 0; oysa 3, 1.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_K12_OYSS_03",
    "ogrenme_ciktisi": "T.K.6.12. Konuşmasında karşılaştırma yapabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · konuşmada karşılaştırma",
    "no": 3,
-   "gorsel": "gorseller/T6_K12_OYSS_03.png"
+   "gorsel": "gorseller/T6_K12_OYSS_03_v2.png",
+   "gorsel_islev": "Düzeltilecek karşılaştırma yalnız konuşma dökümündedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Batu, \"Semt pazarı ile süpermarket\" konuşması için bir karşılaştırma tablosu hazırlamıştır.",
+   "kok": "Bir münazarada konu “Çocuklar boş zamanını sokakta mı, evde mi geçirmeli?”dir. Kartlarda iki takımın notları yer almaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki dört karşılaştırma ölçütünü yazınız.",
-     "beklenen": "Ürünlerin tazeliği · pazarlık · açık olduğu günler · insan ilişkileri",
-     "puan": 6
+     "kok": "<b>İki takımın aynı ölçütle ele aldığı konuyu bularak her takımın görüşünü yazınız.</b>",
+     "beklenen": "Ortak ölçüt güvenliktir. Sokak takımı, büyüklerin göz kulak olduğu sokağın güvenli olduğunu; ev takımı ise evde trafik tehlikesi bulunmadığını savunur. Kısmi puan: Ölçütü bulan 2 puan, görüşlerin her biri için 1,5 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Ortak ölçüt güvenliktir. Sokak takımı, büyüklerin göz kulak olduğu sokağın güvenli olduğunu; ev takımı ise evde trafik tehlikesi bulunmadığını savunur.",
+      "kismi": "Ölçütü bulan 2 puan, görüşlerin her biri için 1,5 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki ölçüte göre semt pazarı ile süpermarketi karşılaştıran birer cümle yazınız.",
-     "beklenen": "Örnek: Semt pazarı haftada bir gün kurulurken süpermarket her gün açıktır. · Pazarda satıcıyla sohbet edilir, oysa süpermarkette alışveriş çoğu zaman sessizce yapılır.",
-     "puan": 6
+     "kok": "<b>Bir takım seçiniz ve “hareket” ölçütüne göre iki seçeneği karşılaştıran bir savunma yazınız.</b>",
+     "beklenen": "Örnek (sokak): “Sokakta çocuk koşar, zıplar; evde ise çoğu zaman oturur. Bu yüzden sokak bedenimiz için daha yararlıdır.” Ev takımını evde yapılabilecek hareketlerle savunan karşılaştırma da kabul edilir. Kısmi puan: Karşılaştırma yapmadan yalnız bir seçeneği öven cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek (sokak): “Sokakta çocuk koşar, zıplar; evde ise çoğu zaman oturur. Bu yüzden sokak bedenimiz için daha yararlıdır.” Ev takımını evde yapılabilecek hareketlerle savunan karşılaştırma da kabul edilir.",
+      "kismi": "Karşılaştırma yapmadan yalnız bir seçeneği öven cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Ürünlerin tazeliği · pazarlık · açık olduğu günler · insan ilişkileri; b) Örnek: Semt pazarı haftada bir gün kurulurken süpermarket her gün açıktır. · Pazarda satıcıyla sohbet edilir, oysa süpermarkette alışveriş çoğu zaman sessizce yapılır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6 (her cümle 3).",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: tazelik: tarladan yeni gelir / depodan gelir; pazarlık: yapılabilir / yapılamaz; açık olduğu gün: haftada bir / her gün; insan ilişkileri: satıcıyla sohbet / kısa selamlaşma.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_K12_OYSS_04",
    "ogrenme_ciktisi": "T.K.6.12. Konuşmasında karşılaştırma yapabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · konuşmada karşılaştırma",
    "no": 4,
-   "gorsel": "gorseller/T6_K12_OYSS_04.png"
+   "gorsel": "gorseller/T6_K12_OYSS_04_v2.png",
+   "gorsel_islev": "Takımların görüşleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Dedelerimizin bayramları ile bugünün bayramları\" konusunda sınıfta karşılaştırma konuşması yapacağınızı düşününüz. Konuşmanızın metnini yazınız. Metninizde en az üç karşılaştırma ölçütü (örneğin bayram hazırlıkları, ziyaretler, ikramlar) belirleyiniz; her ölçütte benzerlik ya da farklılıkları \"daha, -e göre, oysa, ise\" gibi ifadelerle anlatınız ve karşılaştırmanızdan bir sonuç çıkararak konuşmanızı bitiriniz. Yazınız en az 8 cümle olsun.",
+   "kok": "“Kalabalık sofra ile tek kişilik sofra” konusunda dinleyicilere seslenen bir konuşma metni yazınız. <b>Metninizde iki sofrayı en az üç ölçüte göre karşılaştırınız; bir benzerliğe, bir örnek olaya ve karşılaştırmadan çıkardığınız sonuca yer veriniz.</b> Karşılaştırma yaparken “ise, oysa, -den daha, ikisi de” sözlerinden en az ikisini kullanınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Üç ölçüte göre benzerlik ve farklılıkları karşılaştırma ifadeleriyle anlatan ve bir sonuçla biten en az 8 cümlelik konuşma metni.",
+   "beklenen": "Dinleyiciye seslenen bir giriş; iki sofra için de bilgi verilen üç ölçüt (ses, paylaşma, süre, yemek çeşidi gibi); bir benzerlik; bir örnek olay; karşılaştırmaya dayanan sonuç; en az iki karşılaştırma sözü. Puanlama: ölçütler 21, benzerlik 6, örnek olay 7, sonuç 7, seslenme ve karşılaştırma sözleri 7, yazım ve noktalama 5 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki ögenin tanıtılması 6; üç ölçüt (her biri 6) 18; karşılaştırma ifadeleri 10; sonuç 9; en az 8 cümle 5; yazım-noktalama 5.",
-    "sifir": "Metin yazılmamış."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Her karşılaştırma ölçütü 7 puandır; ölçütte sofralardan yalnız biri anlatılmışsa 3 puan verilir. Sonuç, karşılaştırmayla ilgisizse 2 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_K12_OYSS_05",
    "ogrenme_ciktisi": "T.K.6.12. Konuşmasında karşılaştırma yapabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · konuşmada karşılaştırma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

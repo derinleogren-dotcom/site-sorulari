@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, sözlü özetlemeyi anlatırken tahtaya bir huni çizmiştir.",
+   "kok": "Bir belgeselin konuşma metnini dinleyen Ayaz, notlarını kartlara yazmıştır. Bu notlarla belgeseli sınıfa sözlü olarak özetleyecektir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Huniden yalnızca üç simgenin çıkmasını özetleme açısından açıklayınız.",
-     "beklenen": "Temel bilgiler seçilir, ayrıntı elenir",
-     "puan": 6
+     "kok": "<b>Kartlardan özete alınmasa da olacak iki bilgiyi seçiniz ve her birinin neden çıkarılabileceğini açıklayınız.</b>",
+     "beklenen": "2 ve 4. kart. Kaptanın yeşil şapkası da geminin adının anlamı da batığın nasıl bulunduğunu ve neden önemli olduğunu açıklamaz. Kısmi puan: Doğru seçilen her kart 1,5 puan, her uygun gerekçe 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2 ve 4. kart. Kaptanın yeşil şapkası da geminin adının anlamı da batığın nasıl bulunduğunu ve neden önemli olduğunu açıklamaz.",
+      "kismi": "Doğru seçilen her kart 1,5 puan, her uygun gerekçe 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Özette ayıklanması gereken iki bilgi türü yazınız.",
-     "beklenen": "Ayrıntı, tekrar, örnek, kişisel yorum",
-     "puan": 6
+     "kok": "<b>Kalan bilgileri kullanarak belgeselin en çok iki cümlelik sözlü özetini yazınız.</b>",
+     "beklenen": "Batığın bulunuşu, yükü ve önemi yer almalıdır. Örnek: “Sünger dalgıçları, ağlarının takıldığı yerde bin yıllık bir batık bulmuş. İçindeki cam yük, o çağdaki deniz ticaretini aydınlatmış.” Kısmi puan: Bulunuş, yük ve önem bilgilerinin her biri 2 puandır. İki cümleyi aşan ya da kendi yorumunu katan cevaptan 1 puan düşülür.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Batığın bulunuşu, yükü ve önemi yer almalıdır. Örnek: “Sünger dalgıçları, ağlarının takıldığı yerde bin yıllık bir batık bulmuş. İçindeki cam yük, o çağdaki deniz ticaretini aydınlatmış.”",
+      "kismi": "Bulunuş, yük ve önem bilgilerinin her biri 2 puandır. İki cümleyi aşan ya da kendi yorumunu katan cevaptan 1 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Temel bilgiler seçilir, ayrıntı elenir; b) Ayrıntı, tekrar, örnek, kişisel yorum",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Özet hunisi.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_K15_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.15. Sözlü olarak özetleyebilme",
    "hafta": "1. Tema · sözlü özetleme",
    "no": 1,
-   "gorsel": "gorseller/T7_K15_V01.png"
+   "gorsel": "gorseller/T7_K15_OYSS_01_v2.png",
+   "gorsel_islev": "Notlar yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sena, dinlediği bir hikâyeyi sınıfa özetlemeden önce bir hikâye haritası hazırlamıştır.",
+   "kok": "Bu üç bölümlü duvar resmini görmeyen birine, resimdeki öykü sözlü olarak anlatılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hikâye haritasına göre hikâyeyi üç cümleyle, kendi cümlelerinizle sözlü olarak özetleyiniz.",
-     "beklenen": "Deniz dedesiyle kayıkla balığa çıkar. Motor bozulur ve sis çöker, kıyıyı göremezler. Dede fenerin ışığını izleyip kürekle onları kıyıya ulaştırır.",
-     "puan": 8
+     "kok": "<b>Resimdeki öyküyü en az üç, en çok dört cümleyle, olay sırasını koruyarak özetleyiniz.</b>",
+     "beklenen": "1: Yaşlı fırıncının kapısına her gün üşüyen bir kedi gelir (ya da kedi karda fırının önünde bekler). 2: Fırıncı eski un sandığını kedi evine dönüştürür. 3: Kedi, yavrularıyla sandıktadır; gelen çocuklar da mama getirir. Olaylar bağlantı sözleriyle birleştirilmelidir. Kısmi puan: Her resmin temel olayı 2 puan, doğru sıra ve bağlantı 2 puandır. Resimde olmayan bir olay eklenmişse 1 puan düşülür.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "1: Yaşlı fırıncının kapısına her gün üşüyen bir kedi gelir (ya da kedi karda fırının önünde bekler). 2: Fırıncı eski un sandığını kedi evine dönüştürür. 3: Kedi, yavrularıyla sandıktadır; gelen çocuklar da mama getirir. Olaylar bağlantı sözleriyle birleştirilmelidir.",
+      "kismi": "Her resmin temel olayı 2 puan, doğru sıra ve bağlantı 2 puandır. Resimde olmayan bir olay eklenmişse 1 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Özetinizde olay sırasını ve olaylar arasındaki bağlantıyı nasıl koruduğunuzu belirtiniz.",
-     "beklenen": "Başlangıç – sorun – çözüm sırasını izledim; 'ancak, bu yüzden, sonunda' gibi bağlayıcılar kullandım.",
-     "puan": 4
+     "kok": "<b>Özetinizde kullandığınız iki bağlantı sözünü yazınız ve bunlardan birinin hangi iki olayı nasıl bağladığını açıklayınız.</b>",
+     "beklenen": "“Bunun üzerine, sonra, -ınca, bu yüzden, sonunda” gibi iki söz. Örnek açıklama: “Bunun üzerine” sözü, fırıncının kedinin üşüdüğünü görmesi ile ona ev yapmasını neden sonuç olarak bağlar. Kısmi puan: İki bağlantı sözü 2 puan, doğru açıklama 2 puandır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "“Bunun üzerine, sonra, -ınca, bu yüzden, sonunda” gibi iki söz. Örnek açıklama: “Bunun üzerine” sözü, fırıncının kedinin üşüdüğünü görmesi ile ona ev yapmasını neden sonuç olarak bağlar.",
+      "kismi": "İki bağlantı sözü 2 puan, doğru açıklama 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Deniz dedesiyle kayıkla balığa çıkar. Motor bozulur ve sis çöker, kıyıyı göremezler. Dede fenerin ışığını izleyip kürekle onları kıyıya ulaştırır.; b) Başlangıç – sorun – çözüm sırasını izledim; 'ancak, bu yüzden, sonunda' gibi bağlayıcılar kullandım.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: her doğru cümle 2–3 puan (kendi cümleleri değilse yarım); b: 4 puan (yalnızca sıra 2).",
-    "sifir": "Yanıt yok ya da haritayla ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Hikâye haritası kartları: başlangıç (kayıkla balığa çıkış), sorun (motor arızası ve sis), çözüm (fener ışığıyla kıyıya dönüş).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K15_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.15. Sözlü olarak özetleyebilme",
    "hafta": "1. Tema · sözlü özetleme",
    "no": 2,
-   "gorsel": "gorseller/T7_K15_OYSS_02.png"
+   "gorsel": "gorseller/T7_K15_OYSS_02_v2.png",
+   "gorsel_islev": "Öykü yalnız resimlerden izlenir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, okul gezisini sınıf grubuna sesli mesajla anlatmak istemiştir; ancak uygulama en fazla 30 saniyelik kayda izin vermektedir. Bu yüzden mesajını kısaltması gerekmektedir.",
+   "kok": "Taş ustası Şakir’le yapılan söyleşiyi dinleyen Lerzan, sınıf arkadaşlarına bir özet sunmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Zeynep'in mesajından çıkarması gereken iki bilgiyi yazınız ve neden çıkarılması gerektiğini açıklayınız.",
-     "beklenen": "Selin'in pembe çantası, soğuk patatesler; gezinin ana olaylarıyla ilgisi olmayan gereksiz ayrıntılar.",
-     "puan": 6
+     "kok": "<b>Lerzan’ın özetinde söyleşideki bilgiyle uyuşmayan sözü bulunuz ve doğrusunu yazınız.</b>",
+     "beklenen": "“Taşı kırarak öğrendiğini” sözü uyuşmaz. Usta, işi babasının artan taşlarında duvar örerek öğrendiğini söylemiştir. Kısmi puan: Yanlış sözü bulan cevap 3 puan, doğrusunu yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Taşı kırarak öğrendiğini” sözü uyuşmaz. Usta, işi babasının artan taşlarında duvar örerek öğrendiğini söylemiştir.",
+      "kismi": "Yanlış sözü bulan cevap 3 puan, doğrusunu yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Zeynep için 30 saniyede söylenebilecek bir özet yazınız.",
-     "beklenen": "Örn. \"Sabah Anıtkabir'e gittik, saygı duruşunda bulunup müzeyi gezdik. Ardından Kurtuluş Savaşı panoramasını izledik ve akşam okula döndük.\"",
-     "puan": 6
+     "kok": "<b>Lerzan’ın özetine kattığı kişisel yorumu belirleyiniz ve özeti yorumdan arındırarak iki cümleyle yeniden yazınız.</b>",
+     "beklenen": "Yorum: “Bence artık kimse böyle sabırlı değil.” Örnek özet: “Şakir Usta mesleği babasının artan taşlarıyla duvar örerek öğrenmiş. Ona göre iyi duvar, taşın yerini beklemekle örülür.” Kısmi puan: Yorumu bulan 2 puan; yorumsuz ve söyleşiye uygun özet 4 puan alır. Özette yanlış bilgi yinelenirse 2 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yorum: “Bence artık kimse böyle sabırlı değil.” Örnek özet: “Şakir Usta mesleği babasının artan taşlarıyla duvar örerek öğrenmiş. Ona göre iyi duvar, taşın yerini beklemekle örülür.”",
+      "kismi": "Yorumu bulan 2 puan; yorumsuz ve söyleşiye uygun özet 4 puan alır. Özette yanlış bilgi yinelenirse 2 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Selin'in pembe çantası, soğuk patatesler; gezinin ana olaylarıyla ilgisi olmayan gereksiz ayrıntılar.; b) Örn. \"Sabah Anıtkabir'e gittik, saygı duruşunda bulunup müzeyi gezdik. Ardından Kurtuluş Savaşı panoramasını izledik ve akşam okula döndük.\"",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: 6 puan (eksik/gerekçesiz 3); b: 6 puan (eksik/gerekçesiz 3).",
-    "sifir": "Yanıt yok ya da görselle ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Zeynep'in 1 dakika 40 saniyelik gezi sesli mesajının metni kartı (gereksiz ayrıntılar içeriyor).",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T7_K15_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.15. Sözlü olarak özetleyebilme",
    "hafta": "1. Tema · sözlü özetleme",
    "no": 3,
-   "gorsel": "gorseller/T7_K15_OYSS_03.png"
+   "gorsel": "gorseller/T7_K15_OYSS_03_v2.png",
+   "gorsel_islev": "Söyleşi ve özet yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ezgi, okuduğu bir kitabı üç farklı biçimde sözlü olarak özetlemiş; sınıf arkadaşları her özeti 10 üzerinden puanlamıştır.",
+   "kok": "Bir deniz kıyısında yapılan üç yıllık temizliğin sonuçları grafikte verilmiştir. Grafiği radyoda anlatacak kişinin yalnız iki cümlelik zamanı vardır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabloya göre en etkili özeti belirleyiniz ve bunu iki veriyle destekleyiniz.",
-     "beklenen": "1. özet: ana fikir verilmiş, yalnızca 1 gereksiz ayrıntı var, puanı en yüksek (9).",
-     "puan": 5
+     "kok": "<b>Grafikteki genel değişimi, bütün sayıları okumadan tek cümleyle özetleyiniz.</b>",
+     "beklenen": "Örnek: “Kıyıdan toplanan çöp üç yılda yarıdan da aza inmiş.” (900’den 400’e, 400’den 300’e düşüş; “sürekli azalmış” diyen cevap da kabul edilir.) Kısmi puan: Yalnız bir yılın sayısını okuyan cevap 1 puan; bütün sayıları sıralayıp genel yargı bildirmeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kıyıdan toplanan çöp üç yılda yarıdan da aza inmiş.” (900’den 400’e, 400’den 300’e düşüş; “sürekli azalmış” diyen cevap da kabul edilir.)",
+      "kismi": "Yalnız bir yılın sayısını okuyan cevap 1 puan; bütün sayıları sıralayıp genel yargı bildirmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. ve 3. özetlerin daha düşük puan almasının nedenlerini karşılaştırarak açıklayınız.",
-     "beklenen": "2. özet çok sayıda gereksiz ayrıntıyla uzamış, ana fikir gölgelenmiş; 3. özet çok kısa tutulmuş ve ana fikri vermemiş.",
-     "puan": 6
+     "kok": "<b>Azalmanın en çok hangi iki yıl arasında gerçekleştiğini belirtiniz ve bu bilgiyi özete ekleyecek bir cümle yazınız.</b>",
+     "beklenen": "2023 ile 2024 arasında: 900’den 400’e, 500 kilogram azalmıştır; sonraki yıl azalma 100 kilogramdır. Örnek: “Asıl düşüş ilk yıl yaşanmış.” Kısmi puan: Doğru yıl aralığı 3 puan, bunu dinleyiciye aktaran uygun cümle 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2023 ile 2024 arasında: 900’den 400’e, 500 kilogram azalmıştır; sonraki yıl azalma 100 kilogramdır. Örnek: “Asıl düşüş ilk yıl yaşanmış.”",
+      "kismi": "Doğru yıl aralığı 3 puan, bunu dinleyiciye aktaran uygun cümle 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1. özet: ana fikir verilmiş, yalnızca 1 gereksiz ayrıntı var, puanı en yüksek (9).; b) 2. özet çok sayıda gereksiz ayrıntıyla uzamış, ana fikir gölgelenmiş; 3. özet çok kısa tutulmuş ve ana fikri vermemiş.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a: özet 2, her veri 1–2 puan; b: her özetin nedeni 3 puan.",
-    "sifir": "Yanıt yok ya da tabloyla ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Tablo: Ezgi'nin aynı kitap için yaptığı üç sözlü özetin süresi, ana fikir, gereksiz ayrıntı sayısı ve dinleyici puanı.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_K15_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.15. Sözlü olarak özetleyebilme",
    "hafta": "1. Tema · sözlü özetleme",
    "no": 4,
-   "gorsel": "gorseller/T7_K15_OYSS_04.png"
+   "gorsel": "gorseller/T7_K15_OYSS_04_v2.png",
+   "gorsel_islev": "Miktarlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son okuduğunuz kitabı ya da izlediğiniz bir filmi, onu bilmeyen bir arkadaşınıza sözlü olarak özetleyeceksiniz. Yapacağınız özetin metnini yazınız. Metninizde ana fikri belirtiniz, temel olayları başlangıç-sorun-çözüm sırasıyla aktarınız, gereksiz ayrıntı ve kişisel yorum eklemeyiniz, özeti kendi cümlelerinizle ve bir dakikada söylenebilecek uzunlukta yazınız.",
+   "kok": "Sizi etkileyen bir masalı, filmi ya da başınızdan geçmiş uzunca bir olayı, onu hiç bilmeyen birine <b>bir dakikada anlatacağınız sözlü özetin metni olarak yazınız.</b> Metninizde ana olayı, olayların sırasını ve sonucu veriniz; ayrıntıları ve kişisel yorumunuzu dışarıda bırakınız. <b>Metnin altına özetinize almadığınız iki ayrıntıyı ve almama nedeninizi yazınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ana fikri ve temel olayları sırayla, kısa ve kendi cümleleriyle aktaran özet metni.",
+   "beklenen": "Yaklaşık 100–140 sözcükte kişi, sorun ve sonucu olay sırasıyla ve öğrencinin kendi cümleleriyle anlatan metin; altında ana olayı değiştirmeyen iki ayrıntı ve gerekçesi. Örnek ayrıntı: “Kahramanın atının rengi; olayların gidişini etkilemiyor.”",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ana fikir (12); olay sırası (14); ayrıntı ayıklama (10); kendi cümleleri ve uygun uzunluk (10); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Ana olay ve sonuç (14), olay sırası ve bağlantı (13), ayrıntıların ve yorumun ayıklanması ile iki ayrıntının gerekçesi (12), uygun uzunluk (7), yazım ve noktalama (7): 53 puan.",
+    "kismi": "Sonuç eksikse ilk ölçütten 7 puan; sırası bozuk her olay için ikinci ölçütten 3 puan düşülür; ayrıntı yazılıp gerekçe verilmemişse üçüncü ölçütten en çok 7 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_K15_OYSS_05",
    "ogrenme_ciktisi": "T.K.7.15. Sözlü olarak özetleyebilme",
    "hafta": "1. Tema · sözlü özetleme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

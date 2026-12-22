@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ulaşım kulübü, okula gelişte kullanılabilecek iki aracı bir Venn şemasıyla karşılaştırmıştır.",
+   "kok": "Bir yemek kitabında yoğurt yapımıyla ilgili bir sayfa bulunmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Şemadaki bilgileri kullanarak iki aracı karşılaştıran 3-4 cümlelik bir paragraf yazınız. En az iki karşılaştırma ifadesi (örneğin \"ise\", \"-ken\", \"her ikisi de\") kullanınız.",
-     "beklenen": "Örn. Her ikisi de egzoz gazı çıkarmaz ve bisiklet yolunu kullanır. Bisiklet pedal çevrilerek ilerlerken scooter şarjla çalışır. Bisiklet egzersiz sağlar; scooter ise ayakta kullanılır. İkisinde de kask takılmalıdır.",
-     "puan": 6
+     "kok": "<b>Sayfadaki işlemleri yapılış sırasına göre yazınız.</b>",
+     "beklenen": "Sütü kaynatma, serçe parmağı yakmayacak kadar soğutma, mayayı ekleme, kabı sarıp bekletme, buzdolabına koyma. Kısmi puan: Her doğru sıradaki iki işlem için 2 puan verilir; beşi de doğruysa 6 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sütü kaynatma, serçe parmağı yakmayacak kadar soğutma, mayayı ekleme, kabı sarıp bekletme, buzdolabına koyma.",
+      "kismi": "Her doğru sıradaki iki işlem için 2 puan verilir; beşi de doğruysa 6 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Okula 2 km uzaklıkta oturan ve daha çok hareket etmesi önerilen bir arkadaşınıza hangi aracı önerirsiniz? Şemadan iki bilgiye dayanarak gerekçelendiriniz.",
-     "beklenen": "Bisiklet: egzersiz sağlar (hareket ihtiyacı) ve egzoz gazı çıkarmaz; şarj gerektirmez. Gerekçe şemadaki bilgilere dayanmalı.",
-     "puan": 6
+     "kok": "<b>Mayayı süt kaynarken eklemenin nasıl bir sonuç doğuracağını, metinden yararlanarak neden-sonuç cümlesiyle yazınız.</b>",
+     "beklenen": "Örnek: \"Süt çok sıcakken maya eklenirse mayadaki canlılar öldüğü için yoğurt tutmaz.\" Kısmi puan: Sonucu yazıp nedenini belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Süt çok sıcakken maya eklenirse mayadaki canlılar öldüğü için yoğurt tutmaz.\"",
+      "kismi": "Sonucu yazıp nedenini belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ortak ve farklı özellikleri karşılaştırma ifadeleriyle veren paragraf. b) Şemaya dayalı gerekçeli öneri (bisiklet).",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru bilgilerle en az iki karşılaştırma ifadesi, b'de şemadan iki gerekçe: 12 puan.",
-    "kismi": "a: bilgiler 3 + ifadeler 3; b: her gerekçe 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Venn şeması: Bisiklet (pedalla, egzersiz) – ortak (kask, egzoz yok, bisiklet yolu) – Elektrikli scooter (şarjla, ayakta).",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O14_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O14_OYSS_01",
    "ogrenme_ciktisi": "T.O.7.14. Bilgilendirici metinlerde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · bilgilendirici metin yapıları",
    "no": 1,
-   "gorsel": "gorseller/T7_O14_OYSS_01.png"
+   "gorsel": "gorseller/T7_O14_OYSS_01_v2.png",
+   "gorsel_islev": "Yapılış bilgisi yalnız kitap sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,41 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul güvenlik kurulu, yangın tatbikatının adımlarını bir akış şemasıyla duyurmuştur.",
+   "kok": "Bir kentteki iki eski çarşıyla ilgili bilgiler tabloda toplanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Şemadaki adımları, sıralama ifadeleri kullanarak tek bir bilgilendirici paragrafa dönüştürünüz.",
-     "beklenen": "Örn. İlk olarak zil üç kez uzun çalar. Ardından öğretmen pencereleri kapatır. Daha sonra sınıf tek sıra hâlinde merdivenden iner. Toplanma alanında yoklama alınır ve son olarak eksik varsa görevliye haber verilir.",
-     "puan": 6
+     "kok": "<b>Tablodaki bilgilerle iki çarşıyı karşılaştıran üç cümlelik bir paragraf yazınız. En az iki karşılaştırma sözü kullanınız.</b>",
+     "beklenen": "Örnek: \"İki çarşı da taştan yapılmıştır. Ancak Bakırcılar Çarşısı'nın üstü açık, Kumaşçılar Çarşısı'nınki ise kapalıdır. Birinde ustalar çalışırken ötekinde yalnız satış yapılır.\" Kısmi puan: Doğru kullanılan her bilgi 1 puan (en çok 4), her karşılaştırma sözü 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"İki çarşı da taştan yapılmıştır. Ancak Bakırcılar Çarşısı'nın üstü açık, Kumaşçılar Çarşısı'nınki ise kapalıdır. Birinde ustalar çalışırken ötekinde yalnız satış yapılır.\"",
+      "kismi": "Doğru kullanılan her bilgi 1 puan (en çok 4), her karşılaştırma sözü 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yoklama, sınıf merdivenden inmeden önce alınsaydı ne gibi bir sorun ortaya çıkabilirdi? Bu örnekten hareketle sıralama yapısındaki metinlerde adımların yerinin neden önemli olduğunu açıklayınız.",
-     "beklenen": "İnme sırasında geride kalan ya da kaybolan öğrenci fark edilemez; yoklama güvenli alanda alınmalıdır. Sıralama yapısında her adım bir öncekine bağlıdır; yer değişirse amaç gerçekleşmez.",
-     "puan": 6
+     "kok": "<b>Yağmurlu bir günde bakırın nasıl işlendiğini görmek isteyen birinin karşılaşacağı güçlüğü açıklayınız.</b>",
+     "beklenen": "Bakırın işlenişi Bakırcılar Çarşısı'nda görülür ama bu çarşının üstü açıktır; ziyaretçi yağmurda ıslanır. Kapalı olan Kumaşçılar Çarşısı'nda ise üretim yoktur. Kısmi puan: Yalnız gidilecek çarşıyı doğru yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bakırın işlenişi Bakırcılar Çarşısı'nda görülür ama bu çarşının üstü açıktır; ziyaretçi yağmurda ıslanır. Kapalı olan Kumaşçılar Çarşısı'nda ise üretim yoktur.",
+      "kismi": "Yalnız gidilecek çarşıyı doğru yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sıralama ifadeleriyle doğru sırada paragraf. b) Sorunun belirlenmesi ve adım sırasının önemi.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru sıra ve en az üç sıralama ifadesi, b'de sorun ve genelleme: 12 puan.",
-    "kismi": "a: sıra 3 + ifadeler 3; b: sorun 3 + açıklama 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Akış şeması: yangın tatbikatı — alarm, pencereleri kapatma, sırayla merdivenden inme, toplanma alanında yoklama, eksik varsa görevliye bildirme.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O14_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O14_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.14. Bilgilendirici metinlerde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · bilgilendirici metin yapıları",
    "no": 2,
-   "gorsel": "gorseller/T7_O14_OYSS_02.png"
+   "gorsel": "gorseller/T7_O14_OYSS_02_v2.png",
+   "gorsel_islev": "Çarşıların özellikleri yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -97,41 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesi muhabiri Ali, kantin kuyruğuyla ilgili iki ayda tuttuğu notlardan bir haber yazacaktır.",
+   "kok": "Bir çevre dergisi, sorun-çözüm yapısındaki yazısı için bu fotoğrafı seçmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Notlardaki bilgileri kullanarak problem-çözüm yapısında kısa bir haber metni yazınız. Metninizde problemi, sebebini ve uygulanan çözümü açıkça belirtiniz.",
-     "beklenen": "Problem: öğrencilerin bir kısmı teneffüste alışveriş yapamıyor. Sebep: 10 dakikalık teneffüste kuyrukta ortalama 8 dakika bekleniyor. Çözüm: ikinci satış penceresi ve ön sipariş kutusu.",
-     "puan": 6
+     "kok": "<b>Fotoğrafta görülen sorunu ve uygulanan çözümü yazınız.</b>",
+     "beklenen": "Sorun: Hayvanların yaşadığı orman yolla ikiye bölünmüştür, karşıya geçmek tehlikelidir. Çözüm: Yolun üstüne bitkilerle kaplı bir geçit (yaban hayatı köprüsü) yapılmıştır. Kısmi puan: Sorun 3 puan, çözüm 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sorun: Hayvanların yaşadığı orman yolla ikiye bölünmüştür, karşıya geçmek tehlikelidir. Çözüm: Yolun üstüne bitkilerle kaplı bir geçit (yaban hayatı köprüsü) yapılmıştır.",
+      "kismi": "Sorun 3 puan, çözüm 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Uygulanan çözümün işe yarayıp yaramadığını notlardaki bir veriye dayanarak değerlendiriniz ve soruna yönelik bir öneri daha yazınız.",
-     "beklenen": "İşe yaramıştır: bekleme 8 dakikadan 3 dakikaya inmiştir. Öneri: teneffüs saatlerini sınıflar arasında kaydırmak, su ve meyve için otomat koymak vb.",
-     "puan": 6
+     "kok": "<b>Yazının giriş paragrafı için sorunu tanıtan iki cümle yazınız.</b>",
+     "beklenen": "Örnek: \"Yeni yol ormanı ikiye ayırdı. Suya inmek isteyen geyikler, her akşam hızla geçen araçların arasında kaldı.\" Çözüm girişte verilmemelidir. Kısmi puan: Uygun tek cümle ya da çözümü de anlatan giriş 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Yeni yol ormanı ikiye ayırdı. Suya inmek isteyen geyikler, her akşam hızla geçen araçların arasında kaldı.\" Çözüm girişte verilmemelidir.",
+      "kismi": "Uygun tek cümle ya da çözümü de anlatan giriş 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Problem, sebep ve çözümü içeren haber. b) Veriye dayalı değerlendirme ve ek öneri.",
-   "puanlama_anahtari": {
-    "tam": "a'da problem, sebep ve çözüm; b'de veriye dayalı değerlendirme ve öneri: 12 puan.",
-    "kismi": "a: her öge 2; b: değerlendirme 3 + öneri 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kart: Eylül notu (teneffüs 10 dk, kantin kuyruğu ort. 8 dk, öğrencilerin üçte biri alışveriş yapamıyor) / Ekim notu (ikinci satış penceresi, ön sipariş kutusu, bekleme ort. 3 dk).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O14_OYSS_03.png"
+    "cizen": "elle SVG (cizimler/T7_O14_OYSS_03.svg)"
    },
    "kod": "T7_O14_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.14. Bilgilendirici metinlerde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · bilgilendirici metin yapıları",
    "no": 3,
-   "gorsel": "gorseller/T7_O14_OYSS_03.png"
+   "gorsel": "gorseller/T7_O14_OYSS_03_v2.png",
+   "gorsel_islev": "Sorun ve çözüm yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,33 +151,39 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Depremler oluş nedenlerine göre üçe ayrılır: Yer kabuğundaki kırılmalarla oluşan tektonik depremler, yanardağ patlamalarıyla oluşan volkanik depremler ve yer altındaki boşlukların çökmesiyle oluşan çöküntü depremleri.\"",
+   "kok": "“Bir ağacın gölgesi, asfalt yolun sıcaklığını düşürür. Gölgeli sokakta insanlar daha uzun oturur, konuşur, alışveriş eder. Esnaf da kapısının önündeki fidanı sular. Sulanan fidan büyüdükçe gölgesi genişler.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Metindeki bilgileri bir sınıflandırma ağacı biçiminde gösteriniz.",
-     "beklenen": "Deprem → tektonik / volkanik / çöküntü (nedenleriyle)",
-     "puan": 5
+     "kok": "<b>Metindeki olayları birbirine bağlayan şemayı oklarla çiziniz.</b>",
+     "beklenen": "Ağacın gölgesi → sokak serinler → insanlar sokakta daha uzun kalır, alışveriş eder → esnaf fidanı sular → ağaç büyür, gölge genişler → (başa döner). Kısmi puan: Halkaların sırası 4 puan (her doğru bağ 1 puan), son halkanın başa bağlanması 1 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Ağacın gölgesi → sokak serinler → insanlar sokakta daha uzun kalır, alışveriş eder → esnaf fidanı sular → ağaç büyür, gölge genişler → (başa döner).",
+      "kismi": "Halkaların sırası 4 puan (her doğru bağ 1 puan), son halkanın başa bağlanması 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Metne uygun bir ara başlık yazınız.",
-     "beklenen": "Oluş Nedenlerine Göre Deprem Türleri",
-     "puan": 6
+     "kok": "<b>Metne uygun bir başlık yazınız ve başlığınızın metnin yapısına neden uyduğunu açıklayınız.</b>",
+     "beklenen": "Örnek: \"Gölge Gölgeyi Büyütür\". Metinde son olay ilk olayı yeniden güçlendirir; başlık bu döngüyü yansıtır. Kısmi puan: Konuya uygun başlık 3 puan, yapıyla bağlantısını kuran açıklama 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Gölge Gölgeyi Büyütür\". Metinde son olay ilk olayı yeniden güçlendirir; başlık bu döngüyü yansıtır.",
+      "kismi": "Konuya uygun başlık 3 puan, yapıyla bağlantısını kuran açıklama 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Deprem → tektonik / volkanik / çöküntü (nedenleriyle); b) Oluş Nedenlerine Göre Deprem Türleri",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Şema çizilmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_O14_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.14. Bilgilendirici metinlerde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · bilgilendirici metin yapıları",
-   "no": 4
+   "no": 4,
+   "duzeltme": "yenile",
+   "gorsel": null
   },
   {
    "tur": "açık uçlu",
@@ -173,21 +191,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Seçtiğiniz bir konuda (ör. sağlıklı uyku, geri dönüşüm, haberleşmenin tarihi) bilgilendirici bir metin yazınız. Metninizde en az iki farklı metin yapısı (sebep-sonuç, problem-çözüm, karşılaştırma, sıralama, sınıflandırma, tanımlama-örnekleme) kullanınız ve her yapıyı uygun ipucu sözcüklerle belirginleştiriniz. Metninize bir başlık ve en az iki ara başlık koyunuz. Metnin altına hangi yapıları nerede kullandığınızı yazınız. Metniniz en az 8 cümle olsun.",
+   "kok": "Bildiğiniz bir araç, oyun ya da yiyecek hakkında (düdüklü tencere, mangala, lokum gibi) bir çocuk ansiklopedisi maddesi yazınız. <b>Maddenizin birinci bölümünü tanımlama, ikinci bölümünü sıralama, üçüncü bölümünü karşılaştırma yapısıyla kurunuz ve her bölüme bir ara başlık koyunuz.</b> Her yapıyı belli eden en az bir sözün altını çiziniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İki metin yapısını ipucu sözcüklerle kullanan, başlıklı ve ara başlıklı en az 8 cümlelik bilgilendirici metin.",
+   "beklenen": "Seçilen varlığın ne olduğunu söyleyen tanım; yapılışını ya da kullanılışını sırayla veren bölüm; benzeriyle en az bir ortak ve bir farklı yönünü gösteren karşılaştırma; üç uygun ara başlık; altı çizili yapı sözleri (\"denir, önce, ise\" gibi). Puanlama: tanımlama 10, sıralama 12, karşılaştırma 12, ara başlıklar 6, altı çizili sözler 6, düzen ile yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki metin yapısının doğru kullanımı (her biri 10) 20; ipucu sözcükler 6; başlık ve ara başlıklar 6; yapıların gösterilmesi 6; bilgi doğruluğu 4; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Metin yazılmamış."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Karşılaştırmada yalnız benzerlik ya da yalnız farklılık varsa 6 puan; altı çizili söz tek yapı için gösterilmişse 2 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T7_O14_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.14. Bilgilendirici metinlerde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · bilgilendirici metin yapıları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

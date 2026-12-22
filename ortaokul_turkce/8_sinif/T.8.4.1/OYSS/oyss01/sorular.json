@@ -10,126 +10,140 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "metin",
+   "uyaran": "siir",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şiir atölyesinde öğrencilere, uyaklı bir dörtlük yazmaları için on kelime fişi dağıtılmıştır.",
+   "kok": "Bir öğrenci, 7’li hece ölçüsüyle yazdığı dörtlüğün iki dizesini tamamlayamamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Fişlerdeki kelimelerden dört uyaklı kelime çifti oluşturunuz ve eşi olmayan iki kelimeyi belirtiniz.",
-     "beklenen": "yürek – gerek, yağmur – çamur, kalem – âlem, bahar – akar; eşi olmayanlar: okul, kitap",
-     "puan": 6
+     "kok": "<b>Boş bırakılan iki dizeyi, 7 heceli ve abab uyak düzenine uygun olarak yazınız.</b>",
+     "beklenen": "3. dize “çay” ile, 4. dize “gözlüyor” ile uyaklı ve yedişer heceli olmalıdır. Örnek: “Perdede bir ince ay, / Saat bile özlüyor.” Ölçüye, uyağa ve anlama uyan başka dizeler kabul edilir. Kısmi puan: Her dize için hece sayısı 1, uyak 1, anlam bütünlüğü 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "3. dize “çay” ile, 4. dize “gözlüyor” ile uyaklı ve yedişer heceli olmalıdır. Örnek: “Perdede bir ince ay, / Saat bile özlüyor.” Ölçüye, uyağa ve anlama uyan başka dizeler kabul edilir.",
+      "kismi": "Her dize için hece sayısı 1, uyak 1, anlam bütünlüğü 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Oluşturduğunuz çiftlerden ikisini kullanarak abab düzeninde bir dörtlük yazınız.",
-     "beklenen": "Örnek: Pencereme vurur yağmur (a) / Okula koşar yürek (b) / Ayağımda kalmaz çamur (a) / Bilmek için ne gerek (b)… (1-3 ve 2-4. dizeler uyaklı olmalı.)",
-     "puan": 6
+     "kok": "<b>Dörtlükte yarattığınız duyguyu adlandırıp bu duyguyu veren iki sözcüğü ya da imgeyi gösteriniz.</b>",
+     "beklenen": "Örnek: Özlem ve bekleyiş; “boş iskemle” imgesi ile “gözlüyor” sözcüğü. Yazılan dizelere uyan başka duygu ve imgeler kabul edilir. Kısmi puan: Duygu 2 puan, her sözcük ya da imge 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Özlem ve bekleyiş; “boş iskemle” imgesi ile “gözlüyor” sözcüğü. Yazılan dizelere uyan başka duygu ve imgeler kabul edilir.",
+      "kismi": "Duygu 2 puan, her sözcük ya da imge 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) yürek – gerek, yağmur – çamur, kalem – âlem, bahar – akar; eşi olmayanlar: okul, kitap; b) Örnek: Pencereme vurur yağmur (a) / Okula koşar yürek (b) / Ayağımda kalmaz çamur (a) / Bilmek için ne gerek (b)… (1-3 ve 2-4. dizeler uyaklı olmalı.)",
-   "puanlama_anahtari": {
-    "tam": "a) Dört doğru çift ve iki eşsiz kelime 6 puan; b) abab düzenine uyan anlamlı dörtlük 6 puan: 12 puan.",
-    "kismi": "a) Her doğru çift 1,5 puan; b) uyak düzeni bir yerde bozuksa 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "On kelime fişi: yürek, yağmur, kalem, okul, bahar, gerek, çamur, âlem, kitap, akar (dört uyaklı çift + iki çeldirici sözcük).",
+    "tur": "siir",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_4_1_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_1_OYSS_01",
    "ogrenme_ciktisi": "T.8.4.1. Şiir yazar.",
    "hafta": "Yazma · şiir yazma",
    "no": 1,
-   "gorsel": "gorseller/T8_4_1_OYSS_01.png"
+   "gorsel": "gorseller/T8_4_1_OYSS_01_v2.png",
+   "gorsel_islev": "Çözüm için gereken metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, akşamüstü sahilde gördüklerini şiirine konu etmek istemektedir.",
+   "kok": "Bir şiir defterinin boş sayfasına bu resim yapıştırılmış, altına “Bu resmin şiiri yazılacak.” notu düşülmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin gördüğü manzaradan üç imge belirleyiniz.",
-     "beklenen": "Gün batımı, yelkenli, kumsal",
-     "puan": 6
+     "kok": "<b>Resimden yola çıkarak biri görme, biri işitme, biri dokunma duyusuna seslenen üç imge yazınız.</b>",
+     "beklenen": "Örnek: Görme: “lambanın çevresinde dönen altın tozu”; işitme: “cama tık tık vuran yağmur”; dokunma: “ninemin ellerinde ılık yün”. Resme uyan başka imgeler kabul edilir. Kısmi puan: Doğru duyuya seslenen ve resme dayanan her imge 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Görme: “lambanın çevresinde dönen altın tozu”; işitme: “cama tık tık vuran yağmur”; dokunma: “ninemin ellerinde ılık yün”. Resme uyan başka imgeler kabul edilir.",
+      "kismi": "Doğru duyuya seslenen ve resme dayanan her imge 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu imgelerle iki dize yazınız.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "<b>Bu imgelerden en az ikisini kullanarak bir dörtlük yazınız.</b>",
+     "beklenen": "Resimdeki yağmurlu akşamı anlatan, en az iki imgeyi içeren dört dize. Serbest ya da ölçülü olabilir. Kısmi puan: Dört dizenin kurulması 2 puan, kullanılan her imge 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Resimdeki yağmurlu akşamı anlatan, en az iki imgeyi içeren dört dize. Serbest ya da ölçülü olabilir.",
+      "kismi": "Dört dizenin kurulması 2 puan, kullanılan her imge 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Gün batımı, yelkenli, kumsal; b) Uygun",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gün batımında sahilde kumsala eğilmiş, defterine yazan Emre; denizde yelkenli.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_4_1_OYSS_02",
    "ogrenme_ciktisi": "T.8.4.1. Şiir yazar.",
    "hafta": "Yazma · şiir yazma",
    "no": 2,
-   "gorsel": "gorseller/T8_4_1_V14.png"
+   "gorsel": "gorseller/T8_4_1_OYSS_02_v2.png",
+   "gorsel_islev": "İmgelerin dayanacağı ayrıntılar yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, çocuk dergisinin şiir köşesi için görseldeki resmi çizmiştir.",
+   "kok": "Bir öğrenci şiirinin ilk taslağını paylaşmış, arkadaşı kenarına üç öneri yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Defne'nin resmini kişileştirme sanatıyla anlatan iki dize yazınız.",
-     "beklenen": "Uygun",
-     "puan": 8
+     "kok": "<b>Taslağı üç öneriye de uyarak dört dize hâlinde yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Kapı aralık kalmış, / bir çift terlik bekliyor eşikte; / saat, ayak seslerini sayıyor, / hangisi babamınki?” Özlem sözcüğü geçmez, bir eşya kişileştirilir, son dize sorudur. Kısmi puan: Her öneriye uyma 2 puan, dört dizenin konu bütünlüğü 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kapı aralık kalmış, / bir çift terlik bekliyor eşikte; / saat, ayak seslerini sayıyor, / hangisi babamınki?” Özlem sözcüğü geçmez, bir eşya kişileştirilir, son dize sorudur.",
+      "kismi": "Her öneriye uyma 2 puan, dört dizenin konu bütünlüğü 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Dizelerinizde insana özgü hangi özellikleri kullandığınızı belirtiniz.",
-     "beklenen": "Uygun",
-     "puan": 4
+     "kok": "<b>Yaptığınız değişikliklerden hangisinin şiiri en çok güçlendirdiğini nedeniyle yazınız.</b>",
+     "beklenen": "Örnek: Saati konuşan, sayan biri gibi göstermek; bekleyişin uzunluğunu söylemeden duyurduğu için. Kısmi puan: Değişiklik 1 puan, şiire etkisini açıklayan neden 3 puandır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: Saati konuşan, sayan biri gibi göstermek; bekleyişin uzunluğunu söylemeden duyurduğu için.",
+      "kismi": "Değişiklik 1 puan, şiire etkisini açıklayan neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Uygun",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kişileştirme: gülümseyen yüzlü güneş ve gülümseyen yüzlü ağaç; ağacın dalına konmuş serçe.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_1_OYSS_03",
    "ogrenme_ciktisi": "T.8.4.1. Şiir yazar.",
    "hafta": "Yazma · şiir yazma",
    "no": 3,
-   "gorsel": "gorseller/T8_4_1_V09.png"
+   "gorsel": "gorseller/T8_4_1_OYSS_03_v2.png",
+   "gorsel_islev": "Çözüm için gereken metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -137,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulun şiir yarışmasına geçen yıl ve bu yıl gönderilen şiirler temalarına göre sayılıp grafikte karşılaştırılmıştır.",
+   "kok": "Bir şair, on şiirinin ilk ve son biçimlerindeki söyleyiş özelliklerini saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre geçen yıla göre en çok artan ve en çok azalan temaları, değişim miktarıyla birlikte yazınız.",
-     "beklenen": "En çok artan: doğa (15 → 22, 7 artış); en çok azalan: vatan (18 → 14, 4 azalış).",
-     "puan": 5
+     "kok": "<b>Şairin düzeltme yaparken en çok neyi azalttığını, en çok neyi artırdığını sayılarla yazınız.</b>",
+     "beklenen": "En çok duygu adı bildiren sözcükleri azaltmıştır: 26’dan 7’ye, 19 azalma. En çok somut imgeyi artırmıştır: 9’dan 24’e, 15 artış. Kısmi puan: Doğru özellik her biri için 1 puan; iki değişim miktarının ikisi de doğruysa 3, biri doğruysa 2 puan verilir.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "En çok duygu adı bildiren sözcükleri azaltmıştır: 26’dan 7’ye, 19 azalma. En çok somut imgeyi artırmıştır: 9’dan 24’e, 15 artış.",
+      "kismi": "Doğru özellik her biri için 1 puan; iki değişim miktarının ikisi de doğruysa 3, biri doğruysa 2 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Gelecek yıl yarışmaya katılacak olsaydınız hangi temayı seçeceğinizi, grafikteki verilere dayanarak gerekçelendiriniz.",
-     "beklenen": "Örnek: Öğretmen temasını seçerim; iki yılda da en az işlenen tema (6 ve 5) olduğu için şiirim özgün olur ve dikkat çeker. (Grafikteki bir veriye dayanan her gerekçeli tercih kabul edilir.)",
-     "puan": 6
+     "kok": "<b>Bu iki değişikliği birlikte gösteren bir örnek veriniz: Önce duygunun adını taşıyan bir dize, sonra aynı duyguyu imgeyle veren bir dize yazınız.</b>",
+     "beklenen": "Örnek: “Yalnızlık çok zor.” → “Masada tek bardak, iki kaşık.” İkinci dizede duygunun adı geçmemeli, somut bir görüntü bulunmalıdır. Kısmi puan: Duygunun adını taşıyan dize 2 puan, aynı duyguyu somut görüntüyle veren dize 4 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yalnızlık çok zor.” → “Masada tek bardak, iki kaşık.” İkinci dizede duygunun adı geçmemeli, somut bir görüntü bulunmalıdır.",
+      "kismi": "Duygunun adını taşıyan dize 2 puan, aynı duyguyu somut görüntüyle veren dize 4 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) En çok artan: doğa (15 → 22, 7 artış); en çok azalan: vatan (18 → 14, 4 azalış).; b) Örnek: Öğretmen temasını seçerim; iki yılda da en az işlenen tema (6 ve 5) olduğu için şiirim özgün olur ve dikkat çeker. (Grafikteki bir veriye dayanan her gerekçeli tercih kabul edilir.)",
-   "puanlama_anahtari": {
-    "tam": "a) İki tema ve değişim miktarları 5 puan; b) grafikteki veriye dayanan gerekçeli tercih 6 puan: 11 puan.",
-    "kismi": "a) Temalar doğru, miktarlar eksik 2-3 puan; b) veriye dayanmayan gerekçe 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplanmış sütun grafiği: şiir yarışmasına gönderilen şiirler, temalara göre — geçen yıl: vatan 18, doğa 15, anne 12, arkadaşlık 9, öğretmen 6; bu yıl: 14, 22, 11, 13, 5.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_4_1_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_1_OYSS_04",
    "ogrenme_ciktisi": "T.8.4.1. Şiir yazar.",
    "hafta": "Yazma · şiir yazma",
    "no": 4,
-   "gorsel": "gorseller/T8_4_1_OYSS_04.png"
+   "gorsel": "gorseller/T8_4_1_OYSS_04_v2.png",
+   "gorsel_islev": "Çözüm için gereken metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -179,21 +197,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okulum\" ya da \"Doğa\" temasından birini seçerek en az iki dörtlükten oluşan bir şiir yazınız. Şiirinizde en az bir benzetme ve bir kişileştirme kullanınız; dörtlüklerin uyak düzenini dize sonlarına harflerle (a, b) işaretleyiniz.",
+   "kok": "“Kapı”, “köprü” ya da “rüzgâr” sözcüklerinden birini seçip en az iki dörtlükten oluşan bir şiir yazınız. <b>Şiirinizde seçtiğiniz sözcüğün anlattığı duygunun adını kullanmayınız; en az bir kişileştirme ve bir özgün benzetmeye yer veriniz.</b> Ölçülü ve uyaklı ya da serbest yazabilirsiniz. Şiirinizin altına anlatmak istediğiniz duyguyu yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İki dörtlüklü, söz sanatlı, uyak düzeni işaretli şiir.",
+   "beklenen": "Seçilen sözcük çevresinde kurulan, duyguyu adını söylemeden veren en az iki dörtlük; altında duygu adı. Puanlama: tema bütünlüğü 12, duygunun imgelerle sezdirilmesi 13, kişileştirme 8, özgün benzetme 8, ahenk (ölçü, uyak ya da yineleme) 7, yazım ve düzen 5 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Temaya uygunluk ve imge (15); iki söz sanatı (14); uyak ve işaretleme (14); ahenk ve yazım (10).",
-    "sifir": "Metin yok."
+    "tam": "Bütün ölçütler karşılanmıştır: 53 puan.",
+    "kismi": "Duygunun adı şiirde geçiyorsa sezdirme ölçütünden en çok 6 puan; “inci gibi diş” türü kalıplaşmış benzetme kullanılmışsa benzetme ölçütünden 4 puan verilir. Tek dörtlük yazılmışsa toplam puanın yarısı aşılmaz.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_4_1_OYSS_05",
    "ogrenme_ciktisi": "T.8.4.1. Şiir yazar.",
    "hafta": "Yazma · şiir yazma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

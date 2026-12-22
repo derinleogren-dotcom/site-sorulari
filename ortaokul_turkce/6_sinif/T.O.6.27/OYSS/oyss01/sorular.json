@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tuna, aynı okuma öz değerlendirme ölçeğini ekim ve aralık aylarında iki kez doldurmuştur. Tabloda Tuna'nın her ayda seçtiği cevaplar yer almaktadır.",
+   "kok": "Mina, bir hafta boyunca okuma günlüğü tutmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tuna'nın ekimden aralığa gelişme gösterdiği iki beceriyi yazınız.",
-     "beklenen": "1. Okumadan önce tahmin yapma (Bazen → Başarıyla); 2. Bilmediği sözcüklerin anlamını bağlamdan çıkarma (Henüz → Bazen)",
-     "puan": 6
+     "kok": "<b>Mina'nın okurken yaşadığı güçlüğü ve bu güçlüğün nedenini günlükten yararlanarak yazınız.</b>",
+     "beklenen": "Güçlük: Okuduklarını hatırlayamamak. Neden: Gece geç saatte, uykuluyken okumak. Sabah okuduğunda hatırlaması bunu gösterir. Kısmi puan: Güçlüğü yazan 3 puan, nedenini günlüğe dayanarak yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Güçlük: Okuduklarını hatırlayamamak. Neden: Gece geç saatte, uykuluyken okumak. Sabah okuduğunda hatırlaması bunu gösterir.",
+      "kismi": "Güçlüğü yazan 3 puan, nedenini günlüğe dayanarak yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tuna'nın aralıkta hâlâ \"Henüz yapamıyorum\" dediği beceri için kendine bir hedef cümlesi yazınız.",
-     "beklenen": "Örnek: Bu ay okuduğum her bilgilendirici metinde en az bir bilgiyi \"Bu doğru mu, nereden biliyoruz?\" diye sorgulayıp başka bir kaynaktan kontrol edeceğim.",
-     "puan": 6
+     "kok": "<b>Mina'nın gelecek hafta okumasında yapması gereken değişikliği, nedenini de belirterek yazınız.</b>",
+     "beklenen": "Kitabını sabah okulu beklerken ya da uykusu gelmeden, akşamın erken saatinde okumalıdır; çünkü dinç olduğunda okuduğunu hatırlamaktadır. Kısmi puan: Uygun değişikliği yazıp nedenini belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kitabını sabah okulu beklerken ya da uykusu gelmeden, akşamın erken saatinde okumalıdır; çünkü dinç olduğunda okuduğunu hatırlamaktadır.",
+      "kismi": "Uygun değişikliği yazıp nedenini belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1. Okumadan önce tahmin yapma (Bazen → Başarıyla); 2. Bilmediği sözcüklerin anlamını bağlamdan çıkarma (Henüz → Bazen); b) Örnek: Bu ay okuduğum her bilgilendirici metinde en az bir bilgiyi \"Bu doğru mu, nereden biliyoruz?\" diye sorgulayıp başka bir kaynaktan kontrol edeceğim.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her beceri 3; b'de sorgulama becerisine yönelik, ölçülebilir hedef 6, genel hedef 3 puan.",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: beş ifade için ekim ve aralık cevapları: 1 Bazen→Başarıyla, 2 Henüz→Bazen, 3 Başarıyla→Başarıyla, 4 Bazen→Bazen, 5 Henüz→Henüz.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_O27_OYSS_01",
    "ogrenme_ciktisi": "T.O.6.27. Okuma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · okumada öz yansıtma",
    "no": 1,
-   "gorsel": "gorseller/T6_O27_OYSS_01.png"
+   "gorsel": "gorseller/T6_O27_OYSS_01_v2.png",
+   "gorsel_islev": "Güçlük ve nedeni yalnız günlükten çıkarılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Rüzgâr, dört haftalık okuma hedeflerini ve okuduğu sayfa sayılarını grafikte karşılaştırmıştır.",
+   "kok": "Tarkan, üç farklı türde metin okumuş; her birindeki okuma hızını ve on soruda kaç doğru yaptığını grafiğe dökmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "Rüzgâr'ın hedefin gerisinde kaldığı haftaları ve her birinde kaç sayfa eksik okuduğunu yazınız.",
-     "beklenen": "2. hafta 20 sayfa; 4. hafta 30 sayfa",
-     "puan": 6
+     "kok": "<b>Tarkan'ın hangi türde okuma hızını değiştirmesi gerektiğini, grafikteki iki veriyi kullanarak yazınız.</b>",
+     "beklenen": "Bilim yazısında. Bu türde hızı en yüksek (14 sayfa), doğru yanıtı en düşüktür (4). Hızlı okuduğu için yeterince anlamamıştır. Kısmi puan: Türü doğru yazan 2 puan, kullandığı her doğru veri için 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bilim yazısında. Bu türde hızı en yüksek (14 sayfa), doğru yanıtı en düşüktür (4). Hızlı okuduğu için yeterince anlamamıştır.",
+      "kismi": "Türü doğru yazan 2 puan, kullandığı her doğru veri için 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "4. haftadaki düşüş için Rüzgâr'ın kendine soracağı bir öz yansıtma sorusu ve bir uyarlama önerisi yazınız.",
-     "beklenen": "Örnek: Bu hafta neden hedefime ulaşamadım? / Hedefin arttığı haftalarda okuma saatimi günlük planıma yazarım.",
-     "puan": 6
+     "kok": "<b>Tarkan'ın bu tür metinleri okurken uygulayabileceği iki yol yazınız.</b>",
+     "beklenen": "Örnek: Hızını düşürmek, terimlerin anlamına bakmak, her paragraftan sonra durup özetlemek, önemli bilgilerin altını çizmek (ikisi yeterlidir). Kısmi puan: Her uygun yol 3 puandır; “Dikkatli okumalı.” gibi genel söz 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Hızını düşürmek, terimlerin anlamına bakmak, her paragraftan sonra durup özetlemek, önemli bilgilerin altını çizmek (ikisi yeterlidir).",
+      "kismi": "Her uygun yol 3 puandır; “Dikkatli okumalı.” gibi genel söz 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 2. hafta 20 sayfa; 4. hafta 30 sayfa; b) Örnek: Bu hafta neden hedefime ulaşamadım? / Hedefin arttığı haftalarda okuma saatimi günlük planıma yazarım.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her hafta ve eksik sayfa 3; b'de soru 3, öneri 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplu sütun grafik: dört hafta, hedef 80, 80, 100, 100; okunan 85, 60, 100, 70.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_O27_OYSS_02",
    "ogrenme_ciktisi": "T.O.6.27. Okuma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · okumada öz yansıtma",
    "no": 2,
-   "gorsel": "gorseller/T6_O27_OYSS_02.png"
+   "gorsel": "gorseller/T6_O27_OYSS_02_v2.png",
+   "gorsel_islev": "Hız ve anlama verileri yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -133,43 +143,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ömer, okurken yaşadığı güçlükleri ve bunlar için yaptıklarını üç not kartına yazmıştır.",
+   "kok": "İki öğrenci, aynı uzun romanı okuma biçimini anlatmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ömer'in çözdüğü ve henüz çözemediği güçlükleri kartlara dayanarak yazınız.",
-     "beklenen": "Çözdüğü: uzun paragraflarda ana fikri kaçırma · Çözemediği: şiirleri çok hızlı okuma, okurken telefona bakma",
-     "puan": 6
+     "kok": "<b>İki öğrencinin okuma biçimindeki bir benzerliği ve bir farkı yazınız.</b>",
+     "beklenen": "Benzerlik: İkisi de günde yirmi sayfa okumaktadır. Fark: Yaren her bölümden sonra durup kısa not yazmakta, Kuzey ise durmadan ilerlemekte ve kişileri karıştırmaktadır. Kısmi puan: Benzerlik 2 puan, fark 3 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Benzerlik: İkisi de günde yirmi sayfa okumaktadır. Fark: Yaren her bölümden sonra durup kısa not yazmakta, Kuzey ise durmadan ilerlemekte ve kişileri karıştırmaktadır.",
+      "kismi": "Benzerlik 2 puan, fark 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Çözülmemiş güçlüklerden biri için Ömer'e uygulanabilir bir öneri yazınız.",
-     "beklenen": "Örnek: Okuma saatinde telefonunu başka bir odaya bırakmalı. / Şiirleri sesli ve dizelerin sonunda durarak okumalı.",
-     "puan": 6
+     "kok": "<b>Kuzey'in Yaren'den örnek alabileceği davranışı ve bunun hangi sorununu gidereceğini yazınız.</b>",
+     "beklenen": "Her bölümden sonra kim olduğunu ve ne yaptığını not etmelidir. Böylece kişileri karıştırma sorunu giderilir; geri dönüp baştan okuması gerekmez. Kısmi puan: Yalnız davranışı ya da yalnız sorunu yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Her bölümden sonra kim olduğunu ve ne yaptığını not etmelidir. Böylece kişileri karıştırma sorunu giderilir; geri dönüp baştan okuması gerekmez.",
+      "kismi": "Yalnız davranışı ya da yalnız sorunu yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Çözdüğü: uzun paragraflarda ana fikri kaçırma · Çözemediği: şiirleri çok hızlı okuma, okurken telefona bakma; b) Örnek: Okuma saatinde telefonunu başka bir odaya bırakmalı. / Şiirleri sesli ve dizelerin sonunda durarak okumalı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da çözülen 3, çözülmeyenler 3; b 6 puan.",
-    "sifir": "Kartlar yorumlanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Üç not kartı: 1 ana fikri kaçırma, paragraf notlarıyla çözülmüş; 2 şiirleri hızlı okuma, henüz bir şey denenmemiş; 3 telefona bakma, sessize almak işe yaramamış.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_O27_OYSS_04",
    "ogrenme_ciktisi": "T.O.6.27. Okuma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · okumada öz yansıtma",
    "no": 4,
-   "gorsel": "gorseller/T6_O27_OYSS_04.png"
+   "gorsel": "gorseller/T6_O27_OYSS_04_v2.png",
+   "gorsel_islev": "Okuma biçimleri yalnız konuşmadadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son okuduğunuz kitabı ya da metni düşünerek okuma sürecinize yönelik bir öz yansıtma yazısı yazınız. Yazınız en az 8 cümle olsun. Okumada güçlü yanlarınıza, zorlandığınız yerlere, bu güçlüklerle nasıl başa çıktığınıza ve bir sonraki okumanızda neyi farklı yapacağınıza yer veriniz.",
+   "kok": "Okurken zorlandığınız bir metni ya da kitabı düşününüz. <b>Bu okuma deneyiminizi anlatan üç paragraflık bir yazı yazınız: Birinci paragrafta zorlandığınız yeri ve nedenini, ikinci paragrafta denediğiniz çözümü ve sonucunu, üçüncü paragrafta bir sonraki okumanızda yapacağınız değişikliği anlatınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Okuma sürecindeki güçlü yanları, güçlükleri, başa çıkma yollarını ve sonraki okuma için uyarlama kararlarını içeren en az 8 cümlelik öz yansıtma yazısı.",
+   "beklenen": "Belirli bir metin ve belirli bir güçlük, nedeni; denenen somut bir çözüm ve sonucu; güçlüğe bağlı, uygulanabilir bir değişiklik. Puanlama: güçlük ve neden 14, çözüm ve sonuç 14, sonraki okuma için değişiklik 13, paragraf düzeni 6, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Güçlü yanların belirtilmesi 8; zorlanılan yerlerin somut belirtilmesi 10; başa çıkma yollarının anlatılması 10; sonraki okuma için uyarlama kararı 12; düzenli anlatım 6; en az 8 cümle 3; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Güçlüğü yazıp nedenini belirtmeyen 7 puan; çözümü yazıp sonucunu belirtmeyen 7 puan; “Daha çok okuyacağım.” gibi genel bir değişiklik yazan 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_O27_OYSS_05",
    "ogrenme_ciktisi": "T.O.6.27. Okuma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · okumada öz yansıtma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

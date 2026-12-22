@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, fen bilimleri sınavından önce su döngüsünü üç not kartına yazmış ve her kartta önemli bir yeri farklı bir yolla öne çıkarmıştır.",
+   "kok": "Amatör denizcilik kursuna giden Sıtkı Bey, sınavdan önce üç not kartı hazırlamış ve her kartta bir bölümü farklı biçimde öne çıkarmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "1, 2 ve 3 numaralı not kartlarında kullanılan vurgulama yollarını yazınız.",
-     "beklenen": "1: başlığı büyük ve kalın (farklı punto/koyu) yazma; 2: sözcüğü daire içine alma; 3: satırı okla gösterme",
-     "puan": 6
+     "kok": "<b>Her kartta kullanılan vurgulama yolunu ve vurgulanan bilgiyi yazınız.</b>",
+     "beklenen": "1: Koyu yazma, “çapa” terimi. 2: Altını çizme, “sağ taraf”. 3: Çerçeveye alma, can yeleğiyle ilgili uyarı. Kısmi puan: Her kart için yol 1, vurgulanan bilgi 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: Koyu yazma, “çapa” terimi. 2: Altını çizme, “sağ taraf”. 3: Çerçeveye alma, can yeleğiyle ilgili uyarı.",
+      "kismi": "Her kart için yol 1, vurgulanan bilgi 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu yollardan birini seçerek kendi ders notunuzda hangi bilgiyi neden o yolla vurgulayacağınızı açıklayınız.",
-     "beklenen": "Örnek: Bir tanımın anahtar sözcüğünü daire içine alırım; çünkü tekrar ederken göz önce ona takılır.",
-     "puan": 6
+     "kok": "<b>Sıtkı Bey üç kartın tamamını renkle boyasaydı notlarından nasıl yararlanacağını, kartlardan bir örnek vererek açıklayınız.</b>",
+     "beklenen": "Her yer aynı göründüğü için önemli bilgiyi hemen bulamazdı. Örneğin 2. kartta yol verilecek teknenin hangi tarafta olduğunu görmek için bütün cümleyi yeniden okuması gerekirdi. Kısmi puan: Vurgunun etkisini yitireceğini söyleyip kartlardan örnek vermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Her yer aynı göründüğü için önemli bilgiyi hemen bulamazdı. Örneğin 2. kartta yol verilecek teknenin hangi tarafta olduğunu görmek için bütün cümleyi yeniden okuması gerekirdi.",
+      "kismi": "Vurgunun etkisini yitireceğini söyleyip kartlardan örnek vermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: başlığı büyük ve kalın (farklı punto/koyu) yazma; 2: sözcüğü daire içine alma; 3: satırı okla gösterme; b) Örnek: Bir tanımın anahtar sözcüğünü daire içine alırım; çünkü tekrar ederken göz önce ona takılır.",
-   "puanlama_anahtari": {
-    "tam": "a) Üç yol doğru (her biri 2 puan); b) yol + vurgulanacak bilgi + gerekçe 6 puan: 12 puan.",
-    "kismi": "a) Her doğru yol 2 puan; b) gerekçesiz açıklama 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Üç not kartı (gerçek metin, su döngüsü): 1) başlık büyük ve kalın, 2) \"bulutları\" sözcüğü daire içine alınmış, 3) \"Yağış\" satırı kırmızı okla gösterilmiş.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_28_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_28_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.28. Metinde önemli noktaların vurgulanış biçimlerini kavrar.",
    "hafta": "2. Tema · vurgulama biçimleri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_28_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_28_OYSS_01_v2.png",
+   "gorsel_islev": "Vurgulama biçimleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,41 +59,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, sınıfın mesajlaşma grubuna yarınki gezi hakkında bir mesaj göndermiştir.",
+   "kok": "Köy evinin kilerinde birbirine benzeyen kavanozlar durmaktadır. Kavanozlardan birinde yiyecek değil, temizlikte kullanılan bir toz vardır. Ev sahibi Şaziye Hanım bu kavanozu fotoğraftaki gibi ayırmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mesajdaki kırmızı ve kalın cümlenin bu biçimde yazılma amacını açıklayınız.",
-     "beklenen": "Kalkış saatini ve geç kalanın beklenmeyeceğini kimsenin gözden kaçırmamasını sağlamak; en önemli/uyarı niteliğindeki bilgiyi öne çıkarmak.",
-     "puan": 6
+     "kok": "<b>Şaziye Hanım'ın bu kavanozu öne çıkarmak için yaptığı iki şeyi yazınız ve amacını açıklayınız.</b>",
+     "beklenen": "Kavanoza kırmızı kurdele bağlamış ve onu ötekilerden ayrı, tek başına bir rafa koymuştur. Amacı, tozun yanlışlıkla yiyecek sanılmasını önlemektir. Kısmi puan: Her doğru ayrıntı 2, amaç 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kavanoza kırmızı kurdele bağlamış ve onu ötekilerden ayrı, tek başına bir rafa koymuştur. Amacı, tozun yanlışlıkla yiyecek sanılmasını önlemektir.",
+      "kismi": "Her doğru ayrıntı 2, amaç 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Mesajda kullanılan başka bir vurgulama yolunu bulunuz ve dijital ortamlarda kullanılan bir vurgulama yolu daha yazınız.",
-     "beklenen": "Mesajda: dosya adı mavi ve altı çizili (bağlantı). Dijital ortamda: büyük harfle yazma, emoji/simge, ünlem, sabitleme (pinleme), etiketleme (@ad) gibi.",
-     "puan": 6
+     "kok": "<b>Şaziye Hanım kavanozlardaki maddelerin listesini yazsaydı bu uyarıyı listede nasıl öne çıkarabileceğini iki vurgulama yolu ve gerekçesiyle yazınız.</b>",
+     "beklenen": "Örnek: Tozun adını kırmızı ve büyük harflerle yazar, çünkü renk ve punto onu yiyeceklerden ayırır; satırı çerçeveye alır, çünkü çerçeve bir uyarı bulunduğunu gösterir. Kısmi puan: Her uygun vurgulama yolu 2, gerekçesi 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Tozun adını kırmızı ve büyük harflerle yazar, çünkü renk ve punto onu yiyeceklerden ayırır; satırı çerçeveye alır, çünkü çerçeve bir uyarı bulunduğunu gösterir.",
+      "kismi": "Her uygun vurgulama yolu 2, gerekçesi 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kalkış saatini ve geç kalanın beklenmeyeceğini kimsenin gözden kaçırmamasını sağlamak; en önemli/uyarı niteliğindeki bilgiyi öne çıkarmak.; b) Mesajda: dosya adı mavi ve altı çizili (bağlantı). Dijital ortamda: büyük harfle yazma, emoji/simge, ünlem, sabitleme (pinleme), etiketleme (@ad) gibi.",
-   "puanlama_anahtari": {
-    "tam": "a) Amaç doğru 6 puan; b) mesajdaki bağlantı vurgusu 3 puan + başka bir dijital yol 3 puan: 12 puan.",
-    "kismi": "a) Yalnız \"önemli olduğu için\" 3 puan; b) her doğru yol 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Mesajlaşma ekranı (gerçek metin): Defne'nin sınıf grubuna gezi mesajı; \"Otobüs 08.00'de kalkıyor, geç kalan beklenmeyecek!\" kırmızı ve kalın; dosya adı mavi altı çizili bağlantı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_28_OYSS_02.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_28_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.28. Metinde önemli noktaların vurgulanış biçimlerini kavrar.",
    "hafta": "2. Tema · vurgulama biçimleri",
    "no": 2,
-   "gorsel": "gorseller/T8_3_28_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_28_OYSS_02_v2.png",
+   "gorsel_islev": "Kavanozun nasıl öne çıkarıldığı yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -97,41 +105,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Eren, ödevi için bir haber sitesindeki yazıyı incelemiş ve yazıda farklı vurgulama yollarının kullanıldığını fark etmiştir.",
+   "kok": "Yerel bir gazetede yayımlanan haberde farklı vurgulama yolları kullanılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haber sayfasında kullanılan vurgulama yollarından üçünü, vurgulanan ifadelerle birlikte yazınız.",
-     "beklenen": "Başlık büyük ve kalın; \"yüzde 40\" koyu yazılmış; \"yeraltı sularının aşırı kullanımı\" mavi ve altı çizili; \"yuva kurmadı\" sarıyla boyanmış — bunlardan üçü",
-     "puan": 4
+     "kok": "<b>Haberde kullanılan iki vurgulama yolunu, vurguladıkları bilgilerle birlikte yazınız.</b>",
+     "beklenen": "İri punto: başlıktaki dev balık. Koyu yazma: balığın 41 kilogram geldiği. (Altı çizili bölüm: göle girmenin yasaklandığı.) İkisi yeterlidir. Kısmi puan: Her yol 1, vurguladığı bilgi 1 puandır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "İri punto: başlıktaki dev balık. Koyu yazma: balığın 41 kilogram geldiği. (Altı çizili bölüm: göle girmenin yasaklandığı.) İkisi yeterlidir.",
+      "kismi": "Her yol 1, vurguladığı bilgi 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Mavi ve altı çizili ifadenin, basılı bir kitapta altı çizilen bir ifadeden farkını açıklayınız.",
-     "beklenen": "Mavi altı çizili ifade bir bağlantıdır; tıklanınca okuru o konuyla ilgili başka bir sayfaya götürür. Kitaptaki altı çizili ifade yalnızca önemli bilgiyi gösterir.",
-     "puan": 8
+     "kok": "<b>Haberde okur için en önemli bilginin yeterince öne çıkarılıp çıkarılmadığını değerlendiriniz ve bir düzeltme öneriniz.</b>",
+     "beklenen": "Yeterince öne çıkarılmamıştır. Göle girmenin yasaklanması okurun güvenliğini ilgilendirir ama en son satırda, yalnız altı çizilerek verilmiştir. Başlık bu yasağı duyurmalı ya da yasak çerçeveye alınıp üste taşınmalıdır. Kısmi puan: Değerlendirme 2, okurun güvenliğine dayanan gerekçe 3, uygulanabilir düzeltme 3 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Yeterince öne çıkarılmamıştır. Göle girmenin yasaklanması okurun güvenliğini ilgilendirir ama en son satırda, yalnız altı çizilerek verilmiştir. Başlık bu yasağı duyurmalı ya da yasak çerçeveye alınıp üste taşınmalıdır.",
+      "kismi": "Değerlendirme 2, okurun güvenliğine dayanan gerekçe 3, uygulanabilir düzeltme 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Başlık büyük ve kalın; \"yüzde 40\" koyu yazılmış; \"yeraltı sularının aşırı kullanımı\" mavi ve altı çizili; \"yuva kurmadı\" sarıyla boyanmış — bunlardan üçü; b) Mavi altı çizili ifade bir bağlantıdır; tıklanınca okuru o konuyla ilgili başka bir sayfaya götürür. Kitaptaki altı çizili ifade yalnızca önemli bilgiyi gösterir.",
-   "puanlama_anahtari": {
-    "tam": "a) Üç yol ve ifadeleri doğru (her biri 2 puan); b) bağlantı işlevi ile vurgulama işlevi ayrımı 6 puan: 12 puan.",
-    "kismi": "a) İfade verilmeden yalnız yol adı 1 puan; b) yalnız \"tıklanır\" 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Haber sitesi sayfası (gerçek metin): büyük kalın başlık, \"yüzde 40\" koyu, \"yeraltı sularının aşırı kullanımı\" mavi altı çizili bağlantı, \"yuva kurmadı.\" sarıyla vurgulanmış.",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_28_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_28_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.28. Metinde önemli noktaların vurgulanış biçimlerini kavrar.",
    "hafta": "2. Tema · vurgulama biçimleri",
    "no": 3,
-   "gorsel": "gorseller/T8_3_28_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_28_OYSS_03_v2.png",
+   "gorsel_islev": "Vurgulama biçimleri yalnız gazete sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Asya, iki ders kitabının ilk ünitesinde hangi vurgulama yolunun kaç kez kullanıldığını sayarak grafikte göstermiştir.",
+   "kok": "Bir kullanma kılavuzu ile bir romanın ilk yirmi sayfası incelenmiş, vurgulama yollarının kaç kez kullanıldığı sayılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre iki kitap arasında kullanım sayısı en çok farklılaşan vurgulama yolunu ve farkı yazınız.",
-     "beklenen": "Koyu yazma: Fen Bilimleri 48, Türkçe 20; fark 28.",
-     "puan": 5
+     "kok": "<b>İki kitap arasında kullanım sayısı en çok farklılaşan vurgulama yolunu ve aradaki farkı yazınız.</b>",
+     "beklenen": "Koyu yazı; 24 − 2 = 22. Kısmi puan: Yolu doğru, farkı yanlış yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Koyu yazı; 24 − 2 = 22.",
+      "kismi": "Yolu doğru, farkı yanlış yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Fen Bilimleri kitabında eğik yazmanın Türkçe kitabına göre çok daha sık kullanılmasının olası nedenini açıklayınız.",
-     "beklenen": "Fen kitabında canlıların bilimsel (Latince) adları ve yabancı terimler çoktur; bunlar eğik yazılarak ayırt edilir.",
-     "puan": 6
+     "kok": "<b>Romanda eğik yazının kılavuzdakinden çok kullanılmasının iki olası nedenini romanların özelliğine dayanarak açıklayınız.</b>",
+     "beklenen": "Romanda kahramanın iç sesi, okuduğu mektup, hatırladığı sözler ya da yabancı sözcükler anlatıcının sözünden ayrılmak için eğik yazılabilir. Kılavuzda böyle bir ayrıma az gerek duyulur. (İki neden yeterlidir.) Kısmi puan: Her uygun neden 3 puandır; romanla ilişkilendirilmeyen \"dikkat çekmek için\" cevabı 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Romanda kahramanın iç sesi, okuduğu mektup, hatırladığı sözler ya da yabancı sözcükler anlatıcının sözünden ayrılmak için eğik yazılabilir. Kılavuzda böyle bir ayrıma az gerek duyulur. (İki neden yeterlidir.)",
+      "kismi": "Her uygun neden 3 puandır; romanla ilişkilendirilmeyen \"dikkat çekmek için\" cevabı 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Koyu yazma: Fen Bilimleri 48, Türkçe 20; fark 28.; b) Fen kitabında canlıların bilimsel (Latince) adları ve yabancı terimler çoktur; bunlar eğik yazılarak ayırt edilir.",
-   "puanlama_anahtari": {
-    "tam": "a) Koyu yazma ve 28 farkı 6 puan; b) bilimsel ad/terim gerekçesi 6 puan: 12 puan.",
-    "kismi": "a) Yol doğru, fark yanlış ya da eğik yazma (26) seçilmişse 3 puan; b) \"fen terimleri çok\" gibi genel gerekçe 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplanmış sütun grafiği: Fen Bilimleri ve Türkçe kitaplarının ilk ünitesinde vurgulama yolları — koyu 48/20, renkli çerçeve 22/8, eğik 30/4, altını çizme 6/26.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_28_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_28_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.28. Metinde önemli noktaların vurgulanış biçimlerini kavrar.",
    "hafta": "2. Tema · vurgulama biçimleri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_28_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_28_OYSS_04_v2.png",
+   "gorsel_islev": "Kullanım sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf panosuna asılacak \"Deprem anında yapılması gerekenler\" konulu kısa bir bilgilendirme metni hazırlayınız. Metninizde başlık, en az üç madde ve bir uyarı cümlesi bulunsun. Hangi bölümü hangi vurgulama yoluyla (büyük punto, kalın yazı, renk, altını çizme, çerçeve vb.) öne çıkaracağınızı belirtip nedenini açıklayınız.",
+   "kok": "Yaylada çadır kuracaklar için girişteki panoya asılacak kısa bir bilgilendirme metni yazınız. <b>Metninizde bir başlık, en az üç bilgi ve bir uyarı cümlesi bulunsun; hangi bölümü hangi vurgulama yoluyla öne çıkaracağınızı ve bunun nedenini açıklayınız.</b> En az üç farklı vurgulama yolu kullanınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Vurgulama yolları gerekçeli bilgilendirme metni.",
+   "beklenen": "Başlık, çadır kurmayla ilgili en az üç doğru bilgi (yer, su, çöp, ateş vb.) ve bir uyarı cümlesi; en az üç vurgulama yolunun yerinde kullanılması; her yolun neden o bölüm için seçildiğinin açıklanması. Örnek: Uyarı çerçeveye alınır, çünkü kaçırılırsa yangın çıkabilir. Puanlama: içerik 15, vurgulama yolları 15, gerekçeler 15, yazım ve anlatım 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İçerik (15); en az üç vurgulama yolu (15); gerekçeler (15); yazım (8).",
-    "sifir": "Metin yok."
+    "tam": "İçerik, üç vurgulama yolu, gerekçeler, yazım ve anlatım: 53 puan.",
+    "kismi": "Her yerinde kullanılan yol 5, bilginin önemine dayanan gerekçesi 5 puandır; bütün metni aynı yolla vurgulayan yazı vurgulama ölçütünden 3 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_28_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.28. Metinde önemli noktaların vurgulanış biçimlerini kavrar.",
    "hafta": "2. Tema · vurgulama biçimleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

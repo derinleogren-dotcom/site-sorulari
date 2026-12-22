@@ -54,40 +54,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Rehber öğretmen, zamanı planlamayı anlatmak için üç aşamalı bir kavanoz deneyi göstermiştir.",
+   "kok": "Bir öykü dergisinde “Terazi” adlı kısa öykü yayımlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "2. ve 3. kare arasındaki farkı yazınız.",
-     "beklenen": "2'de önce büyük taşlar: hepsi sığar; 3'te önce kum: taşlar dışarıda",
-     "puan": 6
+     "kok": "<b>Bakkalın teraziye parmağını koyma biçiminin neyi gösterdiğini yazınız.</b>",
+     "beklenen": "Bakkal parmağıyla müşterinin değil kendisinin zararına tartmakta, yoksul kadına belli etmeden fazla vermektedir. Gizli iyilik, inceliktir. Kısmi puan: \"Bakkal iyi biridir.\" gibi parmak ayrıntısına dayanmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bakkal parmağıyla müşterinin değil kendisinin zararına tartmakta, yoksul kadına belli etmeden fazla vermektedir. Gizli iyilik, inceliktir.",
+      "kismi": "\"Bakkal iyi biridir.\" gibi parmak ayrıntısına dayanmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Taşlar ve kumun hayatınızda neyi temsil edebileceğini örnekleyiniz.",
-     "beklenen": "Taş: ders, sağlık, aile · Kum: oyun, sosyal medya vb.",
-     "puan": 6
+     "kok": "<b>Bakkalın \"Terazim bozuk.\" demesinin nedenini, öykünün derin anlamıyla ilişkilendirerek açıklayınız.</b>",
+     "beklenen": "Kadının utanmaması için iyiliğini gizler. Derin anlam: Gerçek iyilik, karşıdakini borçlu ya da küçük düşmüş hissettirmeden yapılır. Kısmi puan: Yalnız nedeni ya da yalnız derin anlamı yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kadının utanmaması için iyiliğini gizler. Derin anlam: Gerçek iyilik, karşıdakini borçlu ya da küçük düşmüş hissettirmeden yapılır.",
+      "kismi": "Yalnız nedeni ya da yalnız derin anlamı yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 2'de önce büyük taşlar: hepsi sığar; 3'te önce kum: taşlar dışarıda; b) Taş: ders, sağlık, aile · Kum: oyun, sosyal medya vb.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Fark belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kavanoz: önce büyük taşlar sığar, önce kum konunca sığmaz.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_O8_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.8. Metnin derin anlamını belirlemeye yönelik üst düzey çıkarımlar yapabilme",
    "hafta": "1. Tema · 1-6. hafta · üst düzey çıkarım",
    "no": 2,
-   "gorsel": "gorseller/T7_O8_V10.png"
+   "gorsel": "gorseller/T7_O8_OYSS_02_v2.png",
+   "gorsel_islev": "Bakkalın davranışı yalnız öykü sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,74 +100,85 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Köyün kuyusu yıllarca herkesin suyunu karşıladı. Bir yaz köylüler, kuyunun kendi bahçelerine yakın olmadığını söyleyerek her biri kendi kuyusunu kazdı. Ertesi yaz yer altı suyu azaldı; köydeki kuyuların hiçbirinden su çıkmadı.",
+   "kok": "“Nehir, iki köyün arasından akardı. Yukarı köy suyu bulandırdı, aşağı köy sustu. Aşağı köy suyu çevirdi, yukarı köy kızdı. Derken nehir yatağını değiştirip dağın öte yanına gitti. İki köy, kuru taşların başında ilk kez aynı şeyi söyledi.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Metnin derin anlamını bir cümleyle yazınız.",
-     "beklenen": "Bireysel çıkar ortak yararı tüketir; paylaşılan kaynak birlikte korunmalı",
-     "puan": 6
+     "kok": "<b>Köylülerin söylediği sözü tahmin ederek yazınız ve tahmininizi metindeki bir ayrıntıyla gerekçelendiriniz.</b>",
+     "beklenen": "Örnek: \"Keşke konuşsaydık.\" ya da \"Suyumuzu biz kaybettik.\" Dayanak: Aşağı köyün susması, iki köyün anlaşmak yerine karşılık vermesi ya da ilk kez aynı şeyi söylemeleri. Kısmi puan: Metne uygun söz 3 puan, ayrıntıya dayalı gerekçe 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Keşke konuşsaydık.\" ya da \"Suyumuzu biz kaybettik.\" Dayanak: Aşağı köyün susması, iki köyün anlaşmak yerine karşılık vermesi ya da ilk kez aynı şeyi söylemeleri.",
+      "kismi": "Metne uygun söz 3 puan, ayrıntıya dayalı gerekçe 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu anlamı günümüzden bir örnekle ilişkilendiriniz.",
-     "beklenen": "İklim, su tasarrufu, ortak alanlar vb.",
-     "puan": 6
+     "kok": "<b>Metnin derin anlamını bir cümleyle yazınız ve günlük yaşamdan bir örnekle ilişkilendiriniz.</b>",
+     "beklenen": "Derin anlam: Ortak değeri korumak için konuşmayanlar, onu birlikte yitirir. Örnek: Apartmandakilerin bahçe için tartışıp bakmaması ve ağaçların kuruması. Kısmi puan: Derin anlam 3 puan, uygun örnek 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Derin anlam: Ortak değeri korumak için konuşmayanlar, onu birlikte yitirir. Örnek: Apartmandakilerin bahçe için tartışıp bakmaması ve ağaçların kuruması.",
+      "kismi": "Derin anlam 3 puan, uygun örnek 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bireysel çıkar ortak yararı tüketir; paylaşılan kaynak birlikte korunmalı; b) İklim, su tasarrufu, ortak alanlar vb.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Derin anlam belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 3,
    "kod": "T7_O8_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.8. Metnin derin anlamını belirlemeye yönelik üst düzey çıkarımlar yapabilme",
    "hafta": "1. Tema · 1-6. hafta · üst düzey çıkarım",
-   "no": 3
+   "no": 3,
+   "duzeltme": "yenile",
+   "gorsel": null
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne'nin odasındaki satranç tahtası, kardeşiyle eskiden her akşam oynadıkları oyundur. Defne'nin bu akşamki hâli aşağıdadır.",
+   "kok": "Bir kentte insanların bankta otururken ne yaptıkları iki farklı yılda gözlenmiş, sonuçlar grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Görseldeki karşıt iki ögeyi ve anlamlarını yazınız.",
-     "beklenen": "Kalpler (sanal ilgi) – tozlu oyun/boş sandalye (ihmal edilen gerçek ilişki)",
-     "puan": 5
+     "kok": "<b>İki yıl arasında en çok değişen davranışı, sayıları kullanarak yazınız.</b>",
+     "beklenen": "Telefona bakanlar 10'dan 58'e çıkmıştır; artış 48 kişidir. Yanındakiyle konuşanlar 62'den 21'e inmiş, 41 kişi azalmıştır. En çok değişen telefona bakmaktır. Kısmi puan: Davranışı doğru yazıp fark hesaplamayan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Telefona bakanlar 10'dan 58'e çıkmıştır; artış 48 kişidir. Yanındakiyle konuşanlar 62'den 21'e inmiş, 41 kişi azalmıştır. En çok değişen telefona bakmaktır.",
+      "kismi": "Davranışı doğru yazıp fark hesaplamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Görsele bir başlık koyunuz.",
-     "beklenen": "İletiye uygun başlık",
-     "puan": 6
+     "kok": "<b>Bir şair bu grafiğe bakıp \"Banklar kalabalık, insanlar yalnız.\" demiştir. Bu sözle anlatılmak isteneni grafikten yararlanarak açıklayınız.</b>",
+     "beklenen": "Bankta oturan kişi sayısı çoktur ama birbirleriyle konuşanlar azalmıştır. İnsanlar yan yana oldukları hâlde telefonlarına dalıp birbirinden uzak kalmaktadır. Kısmi puan: Sözü açıklayıp grafikteki veriye bağlamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bankta oturan kişi sayısı çoktur ama birbirleriyle konuşanlar azalmıştır. İnsanlar yan yana oldukları hâlde telefonlarına dalıp birbirinden uzak kalmaktadır.",
+      "kismi": "Sözü açıklayıp grafikteki veriye bağlamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Kalpler (sanal ilgi) – tozlu oyun/boş sandalye (ihmal edilen gerçek ilişki); b) İletiye uygun başlık",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Karşıtlık belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Telefondan kalpler uçuşan Defne; tozlu iki kişilik oyun, boş sandalye.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_O8_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.8. Metnin derin anlamını belirlemeye yönelik üst düzey çıkarımlar yapabilme",
    "hafta": "1. Tema · 1-6. hafta · üst düzey çıkarım",
    "no": 4,
-   "gorsel": "gorseller/T7_O8_V11.png"
+   "gorsel": "gorseller/T7_O8_OYSS_04_v2.png",
+   "gorsel_islev": "Sayılar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +186,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir nesneyi (mum, anahtar, köprü, pusula gibi) simge olarak kullanarak derin bir anlam taşıyan kısa bir hikâye yazınız. Hikâyede bu anlamı doğrudan söylemeyiniz; okurun nesne ve olaylardan çıkarmasını sağlayınız. Hikâyenin altına, seçtiğiniz nesnenin neyi simgelediğini ve okurun hangi derin anlama ulaşmasını istediğinizi iki cümleyle açıklayınız. Hikâyeniz en az 8 cümle olsun.",
+   "kok": "“Paslı Çan” başlıklı kısa bir öykü yazınız. Öykünüzdeki çan, yalnız bir eşya olmasın; unutulan bir değeri, bir sözü ya da bir kişiyi simgelesin. <b>Öykünüzde bu anlamı doğrudan söylemeyiniz, olaylarla ve en az iki ayrıntıyla sezdiriniz.</b> Öykünün altına, çanın neyi simgelediğini ve okurun ulaşmasını istediğiniz derin anlamı iki cümleyle açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Bir nesneyi simge olarak kullanan, derin anlamı sezdiren en az 8 cümlelik hikâye ve iki cümlelik açıklama.",
+   "beklenen": "Çanın olayın içinde bir işlevinin bulunduğu, başı ve sonu olan öykü; simgesel anlamı sezdiren iki ayrıntı (ör. pasın silinmesi, çalınca eskilerin toplanması); anlamın öyküde açıkça söylenmemesi; simgeyi ve derin anlamı doğru anlatan açıklama. Puanlama: olay örgüsü 14, sezdiren ayrıntılar 14, simge ile derin anlamın açıklanması 14, dil ile yazım ve noktalama 11 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Simgenin tutarlı kullanımı 12; anlamın doğrudan söylenmeden sezdirilmesi 12; olay örgüsü 8; açıklama cümleleri 8; en az 8 cümle 5; yazım-noktalama 8.",
-    "sifir": "Hikâye yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Tek ayrıntıyla sezdirilmişse 7 puan; anlam öyküde öğüt olarak söylenmişse ayrıntı ölçütünden 5 puan; açıklamada yalnız simge yazılmışsa 7 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 120,
    "kod": "T7_O8_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.8. Metnin derin anlamını belirlemeye yönelik üst düzey çıkarımlar yapabilme",
    "hafta": "1. Tema · 1-6. hafta · üst düzey çıkarım",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

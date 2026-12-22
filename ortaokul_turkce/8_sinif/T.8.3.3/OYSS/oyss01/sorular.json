@@ -13,41 +13,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, farklı yazı karakterleriyle yazılmış dört yazı örneğini kartlara yerleştirip sınıfa getirmiştir.",
+   "kok": "Bir çay bahçesinin sahibi, dört ayrı yazı için dört yazı karakteri denemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "1, 2, 3 ve 4 numaralı kartlardaki yazı karakterlerini adlandırarak her biriyle günlük yaşamda nerede karşılaşabileceğinizi yazınız.",
-     "beklenen": "1: eğik/el yazısı – aile notu, mektup; 2: daktilo (eşit aralıklı) yazı – resmî duyuru, eski belge; 3: büyük harfli kalın yazı – tabela, levha; 4: matbaa (tırnaklı düz) yazısı – kitap, gazete",
-     "puan": 8
+     "kok": "<b>Her karttaki yazının nereye konacağını tahmin ederek karakterinin bu yere uygunluğunu bir özelliğiyle açıklayınız.</b>",
+     "beklenen": "1: Giriş kapısı; süslü yazı konuğa zarif bir karşılama havası verir. 2: Merdiven; kalın büyük harfler uzaktan ve çabuk görülür. 3: Günlük menü tahtası ya da not; el yazısı sıcak ve kişisel bir etki bırakır. 4: Hesap fişi; eşit aralıklı daktilo yazısında rakamlar karışmaz. Kısmi puan: Her kart için yer 1 puan, karakter özelliği 1 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "1: Giriş kapısı; süslü yazı konuğa zarif bir karşılama havası verir. 2: Merdiven; kalın büyük harfler uzaktan ve çabuk görülür. 3: Günlük menü tahtası ya da not; el yazısı sıcak ve kişisel bir etki bırakır. 4: Hesap fişi; eşit aralıklı daktilo yazısında rakamlar karışmaz.",
+      "kismi": "Her kart için yer 1 puan, karakter özelliği 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu dört karttan okumakta en çok zorlandığınızı gerekçesiyle yazınız.",
-     "beklenen": "Örnek: 1. kart; harfleri eğik ve birbirine yakın olduğu için tek tek seçmek zor.",
-     "puan": 4
+     "kok": "<b>2. karttaki uyarı, 1. karttaki karakterle yazılsaydı ortaya çıkabilecek sorunu nedeniyle yazınız.</b>",
+     "beklenen": "Süslü ve ince harfler çabuk okunamayacağı için basamak geç fark edilir, müşteri takılıp düşebilir. Kısmi puan: Yalnız sorunu yazan cevap 2 puan alır; nedenini yazı karakterine bağlayan cevap tam puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Süslü ve ince harfler çabuk okunamayacağı için basamak geç fark edilir, müşteri takılıp düşebilir.",
+      "kismi": "Yalnız sorunu yazan cevap 2 puan alır; nedenini yazı karakterine bağlayan cevap tam puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: eğik/el yazısı – aile notu, mektup; 2: daktilo (eşit aralıklı) yazı – resmî duyuru, eski belge; 3: büyük harfli kalın yazı – tabela, levha; 4: matbaa (tırnaklı düz) yazısı – kitap, gazete; b) Örnek: 1. kart; harfleri eğik ve birbirine yakın olduğu için tek tek seçmek zor.",
-   "puanlama_anahtari": {
-    "tam": "a) Dört kartın karakteri ve kullanım yeri doğru (her biri 2 puan); b) yazının görünüşüne dayalı gerekçe 4 puan: 12 puan.",
-    "kismi": "a) Yalnız karakter ya da yalnız yer 1 puan; b) gerekçesiz seçim 1 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Dört yazı örneği kartı (gerçek metin): 1) eğik el yazısına benzer not, 2) daktilo yazısıyla veli toplantısı duyurusu, 3) büyük kalın kırmızı \"ECZANE\" tabelası, 4) tırnaklı matbaa harfiyle kitap cümlesi.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_3_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_3_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 1,
-   "gorsel": "gorseller/T8_3_3_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_01_v2.png",
+   "gorsel_islev": "Dört yazı karakteri yalnız kartlarda görülür.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,41 +59,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can ve annesi, çarşıda tabelaları farklı yazı karakterleriyle hazırlanmış üç dükkânın önünden geçmektedir.",
+   "kok": "Emekli bir posta dağıtıcısının evrakı arasında, sahibine ulaşamamış bir mektup bulunmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabelalardan ikisini seçerek yazı karakterinin dükkânın niteliğiyle nasıl uyum sağladığını açıklayınız.",
-     "beklenen": "Örnek: Pastanenin süslü eğik yazısı tatlı, zarif ve geleneksel bir hava verir; saatçinin daktilo yazısı düzenli, eski usul ustalığı çağrıştırır; kırtasiyenin kalın düz yazısı uzaktan kolay okunur ve sade bir alışveriş yerini yansıtır.",
-     "puan": 6
+     "kok": "<b>Mektuba göre ilacı kimin getireceğini, Tevfik'in ne zaman yola çıkacağını ve neden beklediğini yazınız.</b>",
+     "beklenen": "İlacı tüccar Asım Bey getirecek. Tevfik mart ayı başlayınca yola çıkacak. Kar yolu kapattığı için bekliyor. Kısmi puan: Her doğru bilgi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlacı tüccar Asım Bey getirecek. Tevfik mart ayı başlayınca yola çıkacak. Kar yolu kapattığı için bekliyor.",
+      "kismi": "Her doğru bilgi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Çocuk kitapları satan bir kitapçı için tabela yazı karakteri öneriniz ve önerinizi gerekçelendiriniz.",
-     "beklenen": "Örnek: Büyük, yuvarlak hatlı, renkli ve düz bir yazı; çocuklar kolay okur ve eğlenceli bir hava verir.",
-     "puan": 6
+     "kok": "<b>“Validenin” sözcüğünü okuyamayan birinin bu sözcüğü çözmek için izleyebileceği iki adımı, mektuptaki ipuçlarını kullanarak yazınız.</b>",
+     "beklenen": "Örnek: \"V\" harfini mektuptaki başka büyük harflerle, \"l, d\" harflerini \"kaldı\" ve \"yolu\" sözcükleriyle karşılaştırır. Cümlenin anlamına bakar: İlaç bir kişi içindir ve mektubu yazan ağabeydir, öyleyse aileden biri (anne) olabilir; sözlükten doğrular. Kısmi puan: Mektuptan ipucu gösteren her adım 3 puan, ipucu göstermeyen genel adım 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"V\" harfini mektuptaki başka büyük harflerle, \"l, d\" harflerini \"kaldı\" ve \"yolu\" sözcükleriyle karşılaştırır. Cümlenin anlamına bakar: İlaç bir kişi içindir ve mektubu yazan ağabeydir, öyleyse aileden biri (anne) olabilir; sözlükten doğrular.",
+      "kismi": "Mektuptan ipucu gösteren her adım 3 puan, ipucu göstermeyen genel adım 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: Pastanenin süslü eğik yazısı tatlı, zarif ve geleneksel bir hava verir; saatçinin daktilo yazısı düzenli, eski usul ustalığı çağrıştırır; kırtasiyenin kalın düz yazısı uzaktan kolay okunur ve sade bir alışveriş yerini yansıtır.; b) Örnek: Büyük, yuvarlak hatlı, renkli ve düz bir yazı; çocuklar kolay okur ve eğlenceli bir hava verir.",
-   "puanlama_anahtari": {
-    "tam": "a) İki tabela için karakter-nitelik ilişkisi (her biri 3 puan); b) öneri + okunaklılık/hedef kitle gerekçesi 6 puan: 12 puan.",
-    "kismi": "a) Yalnız karakter adı 1 puan; b) gerekçesiz öneri 2 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Üç dükkân tabelası (gerçek metin): 1) \"KALEM KUTUSU\" büyük kalın düz yazı, 2) \"Tatlı Rüya\" süslü eğik yazı, 3) \"SAATÇİ ZAMAN\" daktilo (eşit aralıklı) yazı.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_3_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_3_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 2,
-   "gorsel": "gorseller/T8_3_3_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_02_v2.png",
+   "gorsel_islev": "El yazısı mektup yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -97,41 +105,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dede, gençliğinde arkadaşından aldığı bir mektubu sandıktan çıkarıp torunu Zehra'ya okuması için vermiştir.",
+   "kok": "Göç eden kuşları halkalayan bir gönüllü, karşılaştığı bir okuma güçlüğünü bu fotoğrafla anlatmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mektubun nerede ve ne zaman yazıldığını, kimin kime yazdığını yazınız.",
-     "beklenen": "İzmir'de, 14 Mart 1968'de; Mehmet, Hasan'a (dedeye) yazmıştır.",
-     "puan": 6
+     "kok": "<b>Halkadaki yazının okunmasını güçleştiren iki nedeni fotoğraftaki ayrıntılarla yazınız.</b>",
+     "beklenen": "Halka çok küçüktür (kuşun ince ayağındadır, büyüteç kullanılmaktadır). Halkanın yarısını çamur kapatmaktadır. (Kuşun canlı olması nedeniyle kımıldaması da kabul edilir.) Kısmi puan: Her neden 2 puan, onu gösteren ayrıntı 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Halka çok küçüktür (kuşun ince ayağındadır, büyüteç kullanılmaktadır). Halkanın yarısını çamur kapatmaktadır. (Kuşun canlı olması nedeniyle kımıldaması da kabul edilir.)",
+      "kismi": "Her neden 2 puan, onu gösteren ayrıntı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Mektuptaki eski yazı karakterini ve \"latif, valide\" gibi sözcükleri okumayı kolaylaştıracak iki yöntem yazınız.",
-     "beklenen": "Harfleri tanıdık sözcüklerle karşılaştırmak; cümleyi bağlamdan tahmin etmek; bilinmeyen sözcükleri sözlükten bakmak ya da dededen sormak; yavaş ve sesli okumak — bunlardan ikisi",
-     "puan": 6
+     "kok": "<b>Gönüllünün masadaki araçları kullanarak yazıyı yanlışsız kaydetmesini sağlayacak üç adımı sırasıyla yazınız.</b>",
+     "beklenen": "Örnek: Fırçayı ıslatıp çamuru temizler. Büyüteçle okur ya da telefonla yakın fotoğraf çekip büyütür. Okuduğunu ayrık harf ve rakamlarla deftere yazar, sonra halkayla yeniden karşılaştırır. Kısmi puan: Araçla bağlantılı her uygun adım 2 puandır; sıralama anlamsızsa toplamdan 1 puan düşülür.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Fırçayı ıslatıp çamuru temizler. Büyüteçle okur ya da telefonla yakın fotoğraf çekip büyütür. Okuduğunu ayrık harf ve rakamlarla deftere yazar, sonra halkayla yeniden karşılaştırır.",
+      "kismi": "Araçla bağlantılı her uygun adım 2 puandır; sıralama anlamsızsa toplamdan 1 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) İzmir'de, 14 Mart 1968'de; Mehmet, Hasan'a (dedeye) yazmıştır.; b) Harfleri tanıdık sözcüklerle karşılaştırmak; cümleyi bağlamdan tahmin etmek; bilinmeyen sözcükleri sözlükten bakmak ya da dededen sormak; yavaş ve sesli okumak — bunlardan ikisi",
-   "puanlama_anahtari": {
-    "tam": "a) Yer, tarih, yazan ve alıcı doğru (her biri 1,5 puan); b) iki uygun yöntem (her biri 3 puan): 12 puan.",
-    "kismi": "a) Her doğru bilgi 1,5 puan; b) her yöntem 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Eski mektup (gerçek metin, eğik el yazısına benzer karakter, sararmış kâğıt): İzmir, 14 Mart 1968; Mehmet'ten Hasan'a; \"latif\", \"validenize\", \"hürmetle\" gibi eski sözcükler.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_3_OYSS_03.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_3_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 3,
-   "gorsel": "gorseller/T8_3_3_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_03_v2.png",
+   "gorsel_islev": "Kişinin okurken yaşadığı güçlük yalnız sahneden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe kulübü, aynı 100 kelimelik metni beş farklı yazı karakteriyle yazdırmış ve öğrencilerin ortalama okuma sürelerini grafikte göstermiştir.",
+   "kok": "Bir hastane, gece vardiyasındaki hemşirelere verilecek ilaç etiketleri için dört yazı karakterini denemiştir. Her karakterle yazılmış 50 etiket okutulmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre en hızlı ve en yavaş okunan yazı karakterlerini ve aralarındaki süre farkını yazınız.",
-     "beklenen": "En hızlı: düz yazı (45 sn); en yavaş: süslü yazı (95 sn); fark 50 saniye.",
-     "puan": 5
+     "kok": "<b>Düz yazıyla “ilacın adı kalın” olan düz yazıyı karşılaştırarak kalın yazmanın neyi değiştirip neyi değiştirmediğini yazınız.</b>",
+     "beklenen": "Okuma süresi değişmemiştir, ikisinde de 3 saniyedir. Yanlış okunan etiket sayısı 2'den 0'a inmiştir. Kısmi puan: Değişeni veriyle yazmak 2,5 puan, değişmeyeni veriyle yazmak 2,5 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Okuma süresi değişmemiştir, ikisinde de 3 saniyedir. Yanlış okunan etiket sayısı 2'den 0'a inmiştir.",
+      "kismi": "Değişeni veriyle yazmak 2,5 puan, değişmeyeni veriyle yazmak 2,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafikteki sonuçlardan yararlanarak bir trafik uyarı levhası için hangi yazı karakterinin seçilmesi gerektiğini gerekçesiyle yazınız.",
-     "beklenen": "Düz yazı; en kısa sürede okunduğu için sürücü uyarıyı hızla okuyup tepki verebilir. Süslü ya da tamamı büyük harfli yazı okumayı yavaşlatır.",
-     "puan": 6
+     "kok": "<b>“Büyük harf daha büyük göründüğü için en doğru okunan yazıdır.” görüşünü tablodaki iki veriyle değerlendiriniz.</b>",
+     "beklenen": "Görüş yanlıştır. Tümü büyük harfle yazılan etiketlerde 4 yanlış vardır; düz yazıda 2, ilacın adı kalın olanda 0 yanlış yapılmıştır. Süre de düz yazıdan uzundur (4 sn, 3 sn). Kısmi puan: Görüşün desteklenmediğini belirtmek 2 puan, her doğru veri 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Görüş yanlıştır. Tümü büyük harfle yazılan etiketlerde 4 yanlış vardır; düz yazıda 2, ilacın adı kalın olanda 0 yanlış yapılmıştır. Süre de düz yazıdan uzundur (4 sn, 3 sn).",
+      "kismi": "Görüşün desteklenmediğini belirtmek 2 puan, her doğru veri 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) En hızlı: düz yazı (45 sn); en yavaş: süslü yazı (95 sn); fark 50 saniye.; b) Düz yazı; en kısa sürede okunduğu için sürücü uyarıyı hızla okuyup tepki verebilir. Süslü ya da tamamı büyük harfli yazı okumayı yavaşlatır.",
-   "puanlama_anahtari": {
-    "tam": "a) İki karakter ve 50 saniye farkı 6 puan; b) veriye dayalı seçim ve gerekçe 6 puan: 12 puan.",
-    "kismi": "a) Fark yanlış 3 puan; b) veriye dayanmayan gerekçe 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafiği: aynı 100 kelimelik metnin okunma süresi (saniye) — düz yazı 45, daktilo 52, eğik 58, tamamı büyük harf 70, süslü yazı 95.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_3_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_3_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
    "no": 4,
-   "gorsel": "gorseller/T8_3_3_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_3_OYSS_04_v2.png",
+   "gorsel_islev": "Ölçüm sonuçları yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ninenizin size el yazısıyla bıraktığı eski bir mektup, sokakta gördüğünüz bir dükkân tabelası ve elinize geçen bir davetiye arasındaki yazı farklarını anlatan bir yazı yazınız. Yazınızda her yazı türünün özelliklerini, okurken karşılaştığınız zorlukları ve bu zorlukları nasıl aştığınızı açıklayınız.",
+   "kok": "Bir tiyatro topluluğu, yeni oyunu için sizden üç yazı istiyor: sokağa asılacak bir afiş yazısı, seyirciye gönderilecek bir davetiye ve kulise asılacak bir uyarı. <b>Üç yazının metnini yazınız ve her biri için hangi yazı karakterini neden seçtiğinizi açıklayınız.</b> Açıklamalarınızda okurun yazıyı nerede, ne kadar sürede ve hangi ışıkta okuyacağını dikkate alınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Üç farklı yazı karakterini karşılaştıran ve okuma stratejisi öneren yazı.",
+   "beklenen": "Afiş: oyunun adı, günü ve yeri; uzaktan görülen kalın, iri harfler. Davetiye: nazik bir çağrı; süslü ya da eğik yazı, tarih ve saat için düz yazı. Kulis uyarısı: kısa bir emir cümlesi; loş ışıkta okunan kalın, açık aralıklı harfler. Her seçim okuma koşuluna bağlanır.",
    "puanlama_anahtari": {
     "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç yazı türünün özellikleri (21); zorluklar (12); çözümler (12); yazım (8).",
-    "sifir": "Metin yok."
+    "kismi": "Üç yazının metni 18 puan (her biri 6), karakter seçimi 9 puan, seçimin okuma koşuluyla gerekçelendirilmesi 18 puan (her biri 6; yalnız \"güzel görünür\" diyen 1), yazım ve noktalama 8 puan.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 140,
    "kod": "T8_3_3_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.3. Farklı yazı karakterleri ile yazılmış yazıları okur.",
    "hafta": "1. Tema · farklı yazı karakterleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

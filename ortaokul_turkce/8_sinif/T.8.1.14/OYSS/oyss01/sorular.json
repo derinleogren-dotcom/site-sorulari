@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf başkanı Berk, panoya asmak için bir \"Dinleme Kuralları\" afişi hazırlamıştır. Ancak afişteki kurallardan biri yanlıştır.",
+   "kok": "Yayladan dönen iki kardeş, terminalde aynı anonsu farklı amaçlarla dinlemektedir. Hacer, Artvin otobüsüne binecek; Yusuf ise kaybolan çantasını aramaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Afişteki yanlış kuralı bulunuz ve doğru biçimde yeniden yazınız.",
-     "beklenen": "3. kural yanlış; \"Sorunuzu konuşmacının sözü bitince söz alarak sorun.\"",
-     "puan": 6
+     "kok": "<b>Hacer'in ve Yusuf'un anonstan seçmesi gereken bilgileri ayrı ayrı yazınız.</b>",
+     "beklenen": "Hacer: Artvin otobüsü 6 numaralı perondan 40 dakika geç kalkacak. Yusuf: Çay bahçesinde kahverengi bir çanta bulunmuş, danışmadan alınabilir. Kısmi puan: Her kişi için doğru bilgi 3 puandır; Hacer için peron ya da gecikmeden yalnız birini yazan cevap o kişiden 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Hacer: Artvin otobüsü 6 numaralı perondan 40 dakika geç kalkacak. Yusuf: Çay bahçesinde kahverengi bir çanta bulunmuş, danışmadan alınabilir.",
+      "kismi": "Her kişi için doğru bilgi 3 puandır; Hacer için peron ya da gecikmeden yalnız birini yazan cevap o kişiden 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sizce afişteki en önemli kural hangisidir? Gerekçesiyle yazınız.",
-     "beklenen": "Kural seçimi + gerekçe",
-     "puan": 6
+     "kok": "<b>İki kardeşin aynı anonstan farklı bilgiler seçmesinin nedenini, kullandıkları dinleme stratejisini adlandırarak açıklayınız.</b>",
+     "beklenen": "İkisi de seçici dinleme yapmıştır. Dinleme amaçları farklı olduğu için biri yolculuk, öteki kayıp eşya bilgisine odaklanmıştır. Kısmi puan: Yalnız \"seçici dinleme\" yazan cevap 3 puan, stratejiyi adlandırmadan amaç farkını açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İkisi de seçici dinleme yapmıştır. Dinleme amaçları farklı olduğu için biri yolculuk, öteki kayıp eşya bilgisine odaklanmıştır.",
+      "kismi": "Yalnız \"seçici dinleme\" yazan cevap 3 puan, stratejiyi adlandırmadan amaç farkını açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 3. kural; söz bitince söz alarak sorma; b) Gerekçeli seçim",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a bulma 3, düzeltme 3; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Doldurulmuş 'Dinleme Kuralları' afişi: dört kural, biri yanlış.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_14_OYSS_01",
    "ogrenme_ciktisi": "T.8.1.14. Dinleme stratejilerini uygular.",
    "hafta": "1. Tema · dinleme stratejileri",
    "no": 1,
-   "gorsel": "gorseller/T8_1_14_OYSS_01.png"
+   "gorsel": "gorseller/T8_1_14_OYSS_01_v2.png",
+   "gorsel_islev": "Anons yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, radyoda dinlediği bir haber için 5N1K not kartı hazırlamış, ancak bir satırı boş bırakmıştır.",
+   "kok": "Kazı evinde konuşan bir arkeoloğun sözleri kaydedilip yazıya geçirilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Not kartında hangi soru boş kalmıştır? Bu satıra yazılması gereken bilgiyi haberden bulup yazınız.",
-     "beklenen": "Neden?; \"Kıyıda biriken plastik atıklar deniz canlılarına zarar verdiği için\"",
-     "puan": 6
+     "kok": "<b>Bu konuşmayı not alarak dinleyen birinin yazacağı, her biri en çok beş sözcüklük üç not yazınız.</b>",
+     "beklenen": "Örnek: \"Ocakta yanmış buğday: ekmek.\" / \"Çukurda balık kılçığı.\" / \"Deniz iki gün uzakta: alışveriş?\" Aynı bilgileri taşıyan başka kısa notlar da kabul edilir. Kısmi puan: Konuşmadaki bir bilgiyi doğru taşıyan her kısa not 2 puandır; beş sözcüğü aşan ya da cümleyi aynen yazan not 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Ocakta yanmış buğday: ekmek.\" / \"Çukurda balık kılçığı.\" / \"Deniz iki gün uzakta: alışveriş?\" Aynı bilgileri taşıyan başka kısa notlar da kabul edilir.",
+      "kismi": "Konuşmadaki bir bilgiyi doğru taşıyan her kısa not 2 puandır; beş sözcüğü aşan ya da cümleyi aynen yazan not 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu kartın hangi dinleme stratejisine yardımcı olduğunu ve dinleyiciye katkısını açıklayınız.",
-     "beklenen": "Not alarak dinleme; ana bilgileri düzenler, unutmayı önler",
-     "puan": 6
+     "kok": "<b>Konuşmayı eleştirel dinleyen birinin, \"burada ekmek pişiriliyordu\" çıkarımını sınamak için soracağı bir soru yazınız ve bu soruyu neden sorduğunu açıklayınız.</b>",
+     "beklenen": "Örnek: \"Buğday un hâline getirilmiş miydi?\" Çünkü yanmış buğday, ekmek değil kavrulmuş buğday ya da yangın kalıntısı da olabilir. (Çıkarımın dayanağını sorgulayan başka sorular kabul edilir.) Kısmi puan: Çıkarımla ilgili soru 3 puan, sorunun neyi sınadığını açıklayan gerekçe 3 puandır; yalnız bilgi isteyen soru (kaç yaşında, kim buldu) 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Buğday un hâline getirilmiş miydi?\" Çünkü yanmış buğday, ekmek değil kavrulmuş buğday ya da yangın kalıntısı da olabilir. (Çıkarımın dayanağını sorgulayan başka sorular kabul edilir.)",
+      "kismi": "Çıkarımla ilgili soru 3 puan, sorunun neyi sınadığını açıklayan gerekçe 3 puandır; yalnız bilgi isteyen soru (kaç yaşında, kim buldu) 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Neden? + gerekçe bilgisi; b) Not alarak dinleme + katkı",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a soru 2, bilgi 4; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Ali'nin doldurduğu 5N1K not kartı (Neden satırı boş) + haber özeti.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_14_OYSS_02",
    "ogrenme_ciktisi": "T.8.1.14. Dinleme stratejilerini uygular.",
    "hafta": "1. Tema · dinleme stratejileri",
    "no": 2,
-   "gorsel": "gorseller/T8_1_14_OYSS_02.png"
+   "gorsel": "gorseller/T8_1_14_OYSS_02_v2.png",
+   "gorsel_islev": "Konuşmanın dökümü yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, dört farklı dinleme durumunu kısa kartlarla tahtaya asmıştır.",
+   "kok": "Bu fotoğraf, bir tiyatronun kulisinde oyun başlamadan on dakika önce çekilmiştir. Yönetmen, son değişiklikleri anlatmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dört kartta uygulanan dinleme stratejilerini adlandırınız.",
-     "beklenen": "1 eleştirel dinleme, 2 not alarak dinleme, 3 empati kurarak dinleme, 4 seçici dinleme",
-     "puan": 8
+     "kok": "<b>Yönetmeni etkili dinleyen iki kişiyi ve etkili dinlemeyen iki kişiyi, fotoğraftaki birer davranışlarıyla belirtiniz.</b>",
+     "beklenen": "Etkili dinleyenler: denizci kostümlü genç (yönetmene bakıp not alıyor), ipi tutan sahne görevlisi (öne eğilip gösterilen yere bakıyor). Dinlemeyenler: kırmızı elbiseli oyuncu (aynaya bakıp ruj sürüyor), kral kostümlü adam (telefonuna bakıp gülüyor). Kısmi puan: Davranışıyla birlikte doğru belirtilen her kişi 2 puan, davranışı yazılmayan her kişi 1 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Etkili dinleyenler: denizci kostümlü genç (yönetmene bakıp not alıyor), ipi tutan sahne görevlisi (öne eğilip gösterilen yere bakıyor). Dinlemeyenler: kırmızı elbiseli oyuncu (aynaya bakıp ruj sürüyor), kral kostümlü adam (telefonuna bakıp gülüyor).",
+      "kismi": "Davranışıyla birlikte doğru belirtilen her kişi 2 puan, davranışı yazılmayan her kişi 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu stratejilerden ikisini kendi yaşamınızdan birer örnekle açıklayınız.",
-     "beklenen": "İki strateji + uygun örnek",
-     "puan": 4
+     "kok": "<b>Etkili dinlemeyen kişilerden birinin oyun sırasında yaşayabileceği bir sorunu, nedenine bağlayarak yazınız.</b>",
+     "beklenen": "Örnek: Kral rolündeki oyuncu, değişikliği duymadığı için sahneye yanlış yerden girebilir. Dinlememe ile sonuç arasında bağ kuran başka cevaplar kabul edilir. Kısmi puan: Yalnız sorunu yazıp nedenine bağlamayan cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kral rolündeki oyuncu, değişikliği duymadığı için sahneye yanlış yerden girebilir. Dinlememe ile sonuç arasında bağ kuran başka cevaplar kabul edilir.",
+      "kismi": "Yalnız sorunu yazıp nedenine bağlamayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Eleştirel, not alarak, empatik, seçici; b) İki örnek",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her doğru 2; b her örnek 2.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört numaralı dinleme durumu kartı (not alma, seçici, eleştirel, empatik) metin olarak.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_1_14_OYSS_03",
    "ogrenme_ciktisi": "T.8.1.14. Dinleme stratejilerini uygular.",
    "hafta": "1. Tema · dinleme stratejileri",
    "no": 3,
-   "gorsel": "gorseller/T8_1_14_OYSS_03.png"
+   "gorsel": "gorseller/T8_1_14_OYSS_03_v2.png",
+   "gorsel_islev": "Dinleyicilerin davranışı yalnız fotoğraftan anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir Türkçe öğretmeni, aynı uzunluktaki dinleme metinlerini öğrencilere farklı ortamlarda dinletmiş ve her dinlemeden sonra 10 soruluk bir test uygulamıştır.",
+   "kok": "Gece vardiyasında çalışacak dört ekibe aynı güvenlik konuşması dinletilmiştir. Ekiplerin dinleme öncesinde ve sırasında yaptıkları farklıdır; ardından 10 soruluk bir test uygulanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En başarılı ve en başarısız ortam arasındaki farkı hesaplayınız ve ortamları başarıya göre sıralayınız.",
-     "beklenen": "8 − 3 = 5 doğru fark; sessiz sınıf > müzik açık > televizyon açık > inşaat gürültüsü",
-     "puan": 6
+     "kok": "<b>Soru hazırlamanın ve not almanın, yalnız dinlemeye göre doğru sayısını ayrı ayrı kaç artırdığını hesaplayınız ve hangisinin daha etkili olduğunu yazınız.</b>",
+     "beklenen": "Soru hazırlamak 6 − 4 = 2, not almak 7 − 4 = 3 artırmıştır. Tek başına not almak daha etkilidir. Kısmi puan: Her doğru fark 2 puan, doğru karşılaştırma 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Soru hazırlamak 6 − 4 = 2, not almak 7 − 4 = 3 artırmıştır. Tek başına not almak daha etkilidir.",
+      "kismi": "Her doğru fark 2 puan, doğru karşılaştırma 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sonuçları dinlemeyi engelleyen etkenler açısından yorumlayıp öğrencilere bir öneri yazınız.",
-     "beklenen": "Dış gürültü dikkati dağıtır, başarı düşer; dinlerken sessiz ortam seçilmeli, ekranlar kapatılmalı",
-     "puan": 6
+     "kok": "<b>Yeni işe başlayan bir ekibe, grafikteki en yüksek sonuca dayanarak dinleme öncesi ve dinleme sırası için birer öneri yazınız.</b>",
+     "beklenen": "En yüksek sonuç (9) iki stratejiyi birlikte kullananlarındır. Dinleme öncesi: Konuyla ilgili merak edilen soruları yazmak. Dinleme sırası: Bu soruların yanıtlarını kısa notlarla kaydetmek. Kısmi puan: Her uygun öneri 2 puan, önerileri grafikteki 9 değerine dayandırmak 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En yüksek sonuç (9) iki stratejiyi birlikte kullananlarındır. Dinleme öncesi: Konuyla ilgili merak edilen soruları yazmak. Dinleme sırası: Bu soruların yanıtlarını kısa notlarla kaydetmek.",
+      "kismi": "Her uygun öneri 2 puan, önerileri grafikteki 9 değerine dayandırmak 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
-   "puan": 11,
-   "beklenen": "a) 5 doğru; sıralama; b) Dış engel yorumu + öneri",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a fark 3, sıralama 3; b yorum 3, öneri 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "puan": 12,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: farklı ortamlarda dinlenen metinden sonra 10 sorudan ortalama doğru — sessiz sınıf 8, müzik açık 6, televizyon açık 4, inşaat gürültüsü 3.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_14_OYSS_04",
    "ogrenme_ciktisi": "T.8.1.14. Dinleme stratejilerini uygular.",
    "hafta": "1. Tema · dinleme stratejileri",
    "no": 4,
-   "gorsel": "gorseller/T8_1_14_OYSS_04.png"
+   "gorsel": "gorseller/T8_1_14_OYSS_04_v2.png",
+   "gorsel_islev": "Süre ve doğru sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir hafta boyunca karşılaştığınız dinleme durumlarını (ders, anons, arkadaş sohbeti, reklam, masal ya da müzik) düşününüz. Bu durumlardan en az üçünde hangi dinleme stratejisini kullandığınızı ya da kullanmanız gerektiğini açıklayan bir yazı yazınız. Her durum için stratejinin neden uygun olduğunu gerekçelendiriniz ve dinleme becerinizi geliştirmek için kendinize bir hedef belirleyiniz.",
+   "kok": "Bir belgesel ekibi sizi bir günlüğüne yanına almıştır. Sabah bir kuş bilimcinin göç yollarıyla ilgili açıklamasını, öğle arasında ekipten birinin ailesini özlediğini anlatmasını, akşam da “Bu ilaç kuşların hepsini kurtarır!” diyen bir satıcıyı dinlediniz. <b>Bu üç konuşmada hangi dinleme stratejilerini neden kullandığınızı anlatan bir günlük yazınız.</b> Günlüğünüzde duyduğunuz birer cümleye ve o cümle karşısında yaptığınız işe yer veriniz.",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Üç dinleme durumunda uygun stratejiyi gerekçelendiren yazı.",
+   "puan": 52,
+   "beklenen": "Sabah konuşması için not alarak ya da seçici dinleme, özlem anlatan kişi için empati kurarak dinleme, satıcı için eleştirel dinleme uygun biçimde gerekçelendirilir. Her konuşma için kurmaca bir cümle ve dinleyicinin yaptığı iş (not alma, duyguyu yansıtma, dayanak sorma) yazılır. Metin günlük türüne uygundur.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç durum ve doğru strateji (24); gerekçeler (14); hedef (8); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Ölçütlerin tamamı: 52 puan.",
+    "kismi": "Üç strateji ve gerekçesi 24 puan (her biri 8; strateji doğru, gerekçe yoksa 4), duyulan cümle ve yapılan iş 15 puan (her konuşma 5), günlük türüne uygun anlatım 7 puan, yazım ve noktalama 6 puan.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_1_14_OYSS_05",
    "ogrenme_ciktisi": "T.8.1.14. Dinleme stratejilerini uygular.",
    "hafta": "1. Tema · dinleme stratejileri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"
