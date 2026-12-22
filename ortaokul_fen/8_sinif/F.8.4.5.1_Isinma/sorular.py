@@ -666,12 +666,12 @@ def o(tip,z,k,p,g=None):
 
 GEM["P74"]=("""One photorealistic panel, slightly from above: a sunny school garden with a wooden table in full sunlight. Laid out separately on the table: two identical EMPTY shallow white metal trays; an open small bag of dry sand; a clear jug of water; a digital kitchen scale with a blank display; two identical glass thermometers without readable marks; a wristwatch-style stopwatch with a blank display; a notebook and pencil. The trays are empty and nothing is being measured yet. No people, no text, no numbers, no letters.""",[])
 o("deney_tasarimi","orta",
-"Yaz tatilinde deniz kıyısında kumun ayağını yaktığını, suyun ise serin olduğunu fark eden Kadir, \"Güneş altında kum mu su mu daha çabuk ısınır?\" sorusunu okul bahçesinde fotoğraftaki malzemelerle araştıracak.",
+"Yaz tatilinde deniz kıyısında kumun ayağını yaktığını, suyun ise serin olduğunu fark eden Kadir, \"Güneş altında kum mu su mu daha çabuk ısınır?\" sorusunu okul bahçesinde görseldeki malzemelerle araştıracak.",
 [("Kadir'in sorusuna uygun, sınanabilir bir hipotez yazınız.","Örnek: Eşit kütledeki kum ve su güneş altında aynı süre bekletilirse kumun sıcaklığı sudan daha çok artar.",2,
   "Kum ile suyu karşılaştırıp ölçülecek niceliği (sıcaklık artışı) belirtmeyen cevap 1 puan."),
  ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: maddenin cinsi (kum, su). Bağımlı: aynı sürede oluşan sıcaklık artışı. Kontrol: kütle, ilk sıcaklık, tepsinin büyüklüğü ve rengi, güneşte kalma süresi ve yeri.",3,
   "Bağımsız ve bağımlı değişkeni doğru yazıp tek kontrol değişkeni yazan cevap 2 puan; yalnız bağımsız değişkeni doğru yazan cevap 1 puan."),
- ("Deneyin adımlarını sırasıyla yazınız ve fotoğraftaki terazinin hangi adımda kullanılacağını belirtiniz.","1) Terazi ile tepsilere eşit kütlede kum ve su konur. 2) İki maddenin ilk sıcaklığı ölçülür; eşit değilse gölgede bekletilip eşitlenir. 3) Tepsiler aynı anda güneşe, yan yana konur ve saat başlatılır. 4) Eşit aralıklarla sıcaklıklar okunup yazılır, artışlar karşılaştırılır.",3,
+ ("Deneyin adımlarını sırasıyla yazınız ve görseldeki terazinin hangi adımda kullanılacağını belirtiniz.","1) Terazi ile tepsilere eşit kütlede kum ve su konur. 2) İki maddenin ilk sıcaklığı ölçülür; eşit değilse gölgede bekletilip eşitlenir. 3) Tepsiler aynı anda güneşe, yan yana konur ve saat başlatılır. 4) Eşit aralıklarla sıcaklıklar okunup yazılır, artışlar karşılaştırılır.",3,
   "Tartma, ilk sıcaklık ölçme, birlikte güneşe koyma ve düzenli ölçme adımlarından üçünü yazan cevap 2 puan; terazinin yerini belirtmeyen ya da yalnız iki adım yazan cevap 1 puan.")],"P74")
 # O2
 CIZ["P39"]=cizgiG([0,1,2,3,4],[[20,25,30,35,40],[20,30,40,50,60],[20,32,44,56,68]],["Su","Zeytinyağı","X sıvısı"],"Isıtma süresi (dk)","Sıcaklık (°C)",ylim=(0,80),gen=(5.0,3.0))

@@ -474,7 +474,7 @@ q("karsilastirma","grafikli","kolay",
 # 31
 GEM["P31"]=("""Two panels side by side, kitchen stove scene, straight side view. Each panel shows an identical stainless-steel cooking pot full of water that is boiling (bubbles and a little steam), on an identical gas burner. Inside each pot stands an identical long glass cooking thermometer clipped to the rim, its red liquid column clearly visible; the red column reaches EXACTLY the same height in both thermometers. Panel 1: the blue gas flame under the pot is very small and low. Panel 2: the blue gas flame under the pot is large and high, licking the sides of the pot, and the boiling is more vigorous with much more steam. No people, no text, no readable numbers.""",["1","2"])
 q("olumsuz_kok","görselli","orta",
-"Makarna haşlamak için iki tencerede su kaynatan bir aşçı, tencerelerin altındaki ateşi farklı ayarlıyor ve her tencereye aynı tür bir mutfak termometresi yerleştiriyor.\n\n**Fotoğraftaki ateşleri ve termometreleri inceleyen biri için aşağıdaki yorumlardan hangisi <u>yanlıştır</u>?**",
+"Makarna haşlamak için iki tencerede su kaynatan bir aşçı, tencerelerin altındaki ateşi farklı ayarlıyor ve her tencereye aynı tür bir mutfak termometresi yerleştiriyor.\n\n**Görseldeki ateşleri ve termometreleri inceleyen biri için aşağıdaki yorumlardan hangisi <u>yanlıştır</u>?**",
 ["2. tenceredeki su daha yüksek sıcaklıkta kaynamaktadır.",
  "İki tenceredeki su da ocaktan ısı almaktadır.",
  "2. tenceredeki su daha hızlı buharlaşarak azalır.",
@@ -482,7 +482,7 @@ q("olumsuz_kok","görselli","orta",
 [None,"İki tencerenin altında da ateş yanmaktadır; kaynayan su ısı almayı sürdürür, bu yorum doğrudur.",
  "Büyük ateş aynı sürede daha çok ısı verir; su daha hızlı kaynayarak buharlaşır, bu yorum doğrudur.",
  "Saf su kaynarken sıcaklığı sabit kalır; bu yorum doğrudur."],
-"Fotoğrafta 2. tencerenin altındaki ateş büyük olduğu hâlde iki termometredeki kırmızı sıvı aynı yüksekliktedir; iki tenceredeki suyun sıcaklığı eşittir. Kaynama sırasında suyun sıcaklığı sabit kalır, ateşi açmak yalnız kaynamayı hızlandırır, yani suyun daha çabuk buharlaşmasını sağlar. Bu yüzden 'daha yüksek sıcaklıkta kaynar' yorumu yanlıştır; makarnanın pişme sıcaklığı da değişmez.","P31")
+"Görselde 2. tencerenin altındaki ateş büyük olduğu hâlde iki termometredeki kırmızı sıvı aynı yüksekliktedir; iki tenceredeki suyun sıcaklığı eşittir. Kaynama sırasında suyun sıcaklığı sabit kalır, ateşi açmak yalnız kaynamayı hızlandırır, yani suyun daha çabuk buharlaşmasını sağlar. Bu yüzden 'daha yüksek sıcaklıkta kaynar' yorumu yanlıştır; makarnanın pişme sıcaklığı da değişmez.","P31")
 # 32
 q("hata_bulma","uzun şıklı","zor",
 "Mustafa, deney raporuna şu dört cümleyi yazıyor:\n(1) 100 g buzu −10 °C'den başlayarak ısıttım.\n(2) Sıcaklık 0 °C'ye ulaşınca 5 dakika boyunca değişmedi.\n(3) Bu sürede buz ısı almadığı için sıcaklığı sabit kaldı.\n(4) Buz tamamen eridikten sonra sıcaklık yeniden yükseldi.\n\n**Mustafa'nın raporundaki hatalı cümle ve doğrusu hangi seçenekte verilmiştir?**",
@@ -667,7 +667,7 @@ q("neden_sonuc","uzun şıklı","kolay",
 # 49
 GEM["P49"]=("""Two panels side by side, school laboratory, side view. Panel 1: a LARGE glass beaker filled to the top with crushed ice, standing directly on a large ELECTRIC HOT PLATE; a thermometer is in the middle of the ice. Panel 2: a small glass test tube containing only a SMALL amount of white naphthalene crystals (a short layer at the bottom), held by a clamp in a small beaker of water (water bath) which is heated by a small SPIRIT LAMP with a small blue flame; a thermometer is in the naphthalene. The difference in the amount of substance (large beaker of ice versus a little naphthalene) and the different heat sources (electric hot plate versus small spirit lamp) must be very clear. No people, no text, no numbers.""",["1","2"])
 q("deney_tasarimi","görselli","zor",
-"Mina, buzun ve naftalinin erimesi için gereken ısıyı karşılaştırmak istiyor. Fotoğraftaki iki düzeneği kuruyor, iki maddenin erime sürelerini ölçüyor ve \"Buzu eritmek, naftalini eritmekten daha çok ısı gerektirir.\" sonucuna varıyor.\n\n**Mina'nın düzeneklerindeki hangi durum bu karşılaştırmayı geçersiz kılar?**",
+"Mina, buzun ve naftalinin erimesi için gereken ısıyı karşılaştırmak istiyor. Görseldeki iki düzeneği kuruyor, iki maddenin erime sürelerini ölçüyor ve \"Buzu eritmek, naftalini eritmekten daha çok ısı gerektirir.\" sonucuna varıyor.\n\n**Mina'nın düzeneklerindeki hangi durum bu karşılaştırmayı geçersiz kılar?**",
 ["Maddelerin miktarları ve ısı kaynakları farklıdır.",
  "Termometreler maddelerin içine yerleştirilmiştir.",
  "Naftalin su banyosunda ısıtılmıştır.",
@@ -675,7 +675,7 @@ q("deney_tasarimi","görselli","zor",
 [None,"Termometrenin maddenin içinde olması doğru bir uygulamadır; karşılaştırmayı bozmaz.",
  "Su banyosu naftalinin güvenli ve dengeli ısınmasını sağlar; asıl sorun ısı kaynağının farklı olmasıdır.",
  "Erime noktalarının farklı olması maddelerin doğal özelliğidir; karşılaştırmayı geçersiz kılan bir düzenek hatası değildir."],
-"Erime için gereken ısıyı erime süreleriyle karşılaştırabilmek için maddelerin kütleleri eşit olmalı ve özdeş ısı kaynakları kullanılmalıdır. Fotoğrafta büyük bir beher dolusu buz güçlü bir elektrikli ısıtıcıyla, az miktardaki naftalin ise küçük bir ispirto ocağıyla ısıtılmaktadır. Süre farkı maddenin cinsinden mi, miktardan mı, ısı kaynağından mı kaynaklanıyor, anlaşılamaz. C seçeneği, su banyosunu hata sanan öğrencinin seçeceği çeldiricidir.","P49")
+"Erime için gereken ısıyı erime süreleriyle karşılaştırabilmek için maddelerin kütleleri eşit olmalı ve özdeş ısı kaynakları kullanılmalıdır. Görselde büyük bir beher dolusu buz güçlü bir elektrikli ısıtıcıyla, az miktardaki naftalin ise küçük bir ispirto ocağıyla ısıtılmaktadır. Süre farkı maddenin cinsinden mi, miktardan mı, ısı kaynağından mı kaynaklanıyor, anlaşılamaz. C seçeneği, su banyosunu hata sanan öğrencinin seçeceği çeldiricidir.","P49")
 # 50
 CIZ["P50"]=gr([([0,2,6,10,16,18],[140,90,90,30,30,10])],list(range(0,19,2)),list(range(0,161,20)),gen=(5.2,3.0))
 q("oncullu","öncüllü","zor",
@@ -689,10 +689,10 @@ ONC2,["I ve III de doğrudur; yoğuşma noktası kaynama noktasına eşittir ve 
 # O1 — deney tasarlatan
 GEM["P51"]=("""One panel: laboratory materials laid out neatly on a white bench, seen from slightly above. From left to right: three identical empty glass beakers; a bowl of finely crushed ice with a small scoop; an electronic balance with a blank display; three identical small electric hot plates; three identical glass thermometers; a digital stopwatch with a blank display; a glass stirring rod; a pad of square-grid graph paper and a pencil. Everything clearly separated and recognisable. No people, no text, no numbers.""",[])
 o("deney_tasarimi","orta",
-"Bir fen kulübü, \"Buzun kütlesi, ısınma grafiğindeki erime bölümünü nasıl etkiler?\" sorusunu araştıracak. Kulüp sorumlusu masaya fotoğraftaki malzemeleri hazırlamıştır.",
+"Bir fen kulübü, \"Buzun kütlesi, ısınma grafiğindeki erime bölümünü nasıl etkiler?\" sorusunu araştıracak. Kulüp sorumlusu masaya görseldeki malzemeleri hazırlamıştır.",
 [("Bu araştırma için sınanabilir bir hipotez yazınız.","Buzun kütlesi arttıkça, özdeş ısıtıcıyla ısıtılan buzun erime süresi (grafikteki yatay bölümün uzunluğu) artar; erime sıcaklığı ise değişmez.",2,
   "Kütle ile erime süresi arasındaki ilişkinin yönünü doğru yazıp ısıtıcıların özdeş olacağını ya da sıcaklığın değişmeyeceğini belirtmeyen cevap 1 puan; yalnız \"kütle erimeyi etkiler\" diyen cevap 0 puan."),
- ("Fotoğraftaki malzemeleri kullanarak deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: buzun kütlesi (teraziyle ölçülen farklı kütleler, ör. 50, 100, 150 g). Bağımlı: yatay bölümün süresi (kronometreyle) ve sıcaklığı (termometreyle). Kontrol: özdeş ısıtıcılar, özdeş beherler, buzun başlangıç sıcaklığı ve kırılmış hâli, ölçüm aralığı.",3,
+ ("Görseldeki malzemeleri kullanarak deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: buzun kütlesi (teraziyle ölçülen farklı kütleler, ör. 50, 100, 150 g). Bağımlı: yatay bölümün süresi (kronometreyle) ve sıcaklığı (termometreyle). Kontrol: özdeş ısıtıcılar, özdeş beherler, buzun başlangıç sıcaklığı ve kırılmış hâli, ölçüm aralığı.",3,
   "Bağımsız değişkeni kütle olarak veren 1 puan; bağımlı değişkeni erime süresi ya da yatay bölüm olarak veren 1 puan; kontrol değişkenleri arasında en az özdeş ısıtıcıyı yazan 1 puan alır. Kontrol olarak yalnız \"buz\" yazana son puan verilmez."),
  ("Deneyin adımlarını sırasıyla yazınız.","1) Teraziyle üç farklı kütlede kırılmış buzu ölçüp özdeş beherlere koymak. 2) Termometreleri buzların ortasına yerleştirmek. 3) Özdeş ısıtıcıları ve kronometreyi aynı anda başlatmak. 4) Her dakika sıcaklıkları okuyup tabloya yazmak, ara ara karıştırmak. 5) Her buz için grafik çizip yatay bölümlerin süresini ve sıcaklığını karşılaştırmak.",3,
   "Kütlenin ölçülmesi, eşit aralıklı sıcaklık ölçümü ve grafiklerin karşılaştırılması adımlarını içeren ama özdeş ısıtıcı kullanımını ya da termometrenin buzun içine konmasını belirtmeyen cevap 2 puan; yalnız \"buzları ısıtıp ölçerim\" düzeyinde kalan cevap 1 puan.")],"P51")
@@ -803,7 +803,7 @@ o("varsayim","zor",
 # O12 — deney tasarlatan
 GEM["P60"]=("""One panel: laboratory materials on a white bench, slightly from above. From left to right: a small sealed brown glass bottle of an unknown clear liquid; a round-bottom flask; a few small white boiling chips in a dish; a lab stand with a clamp; an electric heating mantle; a glass thermometer; safety goggles; a digital stopwatch with a blank display; a pad of graph paper with a pencil. No people, no text, no labels, no numbers.""",[])
 o("deney_tasarimi","zor",
-"Bir laboratuvarda kaynama noktası bilinmeyen saf bir sıvının kaynama noktası belirlenecek. Teknisyen masaya fotoğraftaki malzemeleri hazırlamıştır.",
+"Bir laboratuvarda kaynama noktası bilinmeyen saf bir sıvının kaynama noktası belirlenecek. Teknisyen masaya görseldeki malzemeleri hazırlamıştır.",
 [("Kaynama noktasını ısınma grafiğinden belirlemek için deneyin adımlarını yazınız.","1) Gözlüğü takmak. 2) Sıvıyı balona koyup kaynama taşlarını eklemek. 3) Balonu ısıtıcıya oturtup kıskaçla sabitlemek, termometrenin haznesini sıvının içine yerleştirmek. 4) Isıtıcıyı ve kronometreyi başlatıp her dakika sıcaklığı yazmak. 5) Grafiği çizip yatay bölümün sıcaklığını okumak.",3,
   "Isıtma, düzenli ölçüm ve grafikten yatay bölümü okuma adımlarını içeren ama termometrenin yerini ya da güvenlik önlemini belirtmeyen cevap 2 puan; yalnız \"ısıtıp ölçerim\" düzeyinde kalan cevap 1 puan."),
  ("Grafikte kaynama noktasının nasıl tanınacağını ve kapta bu sırada ne gözleneceğini yazınız.","Sıvının sıcaklığının bir süre sabit kaldığı yatay bölümün sıcaklığı kaynama noktasıdır. Bu sırada sıvının her yerinden kabarcıklar çıkar, sıvı ve buhar bir arada bulunur.",2,

@@ -272,11 +272,11 @@ q("veri yorumlama","grafikli","zor",
 # 13
 GEM["P11"]=("""Three equal panels in one row showing the same pendulum (a heavy ball on a string hanging from a fixed bar) photographed at the far end of its swing at three different times, side view. A faint vertical dashed line marks the rest position in each panel, and a faint curved dotted arc shows the swing path. Panel 1: the ball is at a wide angle, high to the right. Panel 2: the ball reaches a clearly smaller angle, lower to the right. Panel 3: the ball reaches only a small angle, just slightly to the right of the dashed line. The bar, string and ball are identical in all panels. No text, letters or numbers; leave an empty band under the panels.""",["Başlangıç","5 dakika sonra","15 dakika sonra"])
 q("neden-sonuç","görselli","orta",
-"Bir sarkaç salınmaya bırakıldı ve aynı tarafta ulaştığı en uç konum farklı zamanlarda fotoğraflandı.\n\n**Fotoğraflara göre sarkacın zamanla daha az yükseğe çıkmasının nedeni nedir?**",
+"Bir sarkaç salınmaya bırakıldı ve aynı tarafta ulaştığı en uç konum, farklı zamanlar için görselde gösterilmiştir.\n\n**Görsellere göre sarkacın zamanla daha az yükseğe çıkmasının nedeni nedir?**",
 ["Enerjisinin bir kısmı sürtünmeyle ısıya dönüşmüştür.","Enerjisinin bir kısmı salınım sırasında yok olmuştur.",
  "Kütlesi salınım boyunca giderek azalmıştır.","İpi zamanla uzadığı için daha alçakta kalmıştır."],
-[None,"Enerji yok olmaz; sarkacın hareket enerjisi azalırken çevreye ısı aktarılır.","Kütle ile yükselmeyi ilişkilendirir; fotoğraflarda aynı top vardır, kütle değişmemiştir.","Fotoğraflarda ip ve top aynıdır; boy değişmemiştir."],
-"Fotoğraflarda sarkacın ulaştığı uç konum zamanla düşmüştür; bu, her salınımda sarkacın daha az potansiyel enerjiye ulaştığını gösterir. Sarkaç hareket ederken hava direnci ve asıldığı noktadaki sürtünme, enerjinin bir kısmını ısıya dönüştürür. Toplam enerji korunur ama sarkacın kinetik ve potansiyel enerjilerinin toplamı azalır. 'Enerji yok olmuştur' çeldiricisi en güçlüsüdür.")
+[None,"Enerji yok olmaz; sarkacın hareket enerjisi azalırken çevreye ısı aktarılır.","Kütle ile yükselmeyi ilişkilendirir; görsellerde aynı top vardır, kütle değişmemiştir.","Görsellerde ip ve top aynıdır; boy değişmemiştir."],
+"Görsellerde sarkacın ulaştığı uç konum zamanla düşmüştür; bu, her salınımda sarkacın daha az potansiyel enerjiye ulaştığını gösterir. Sarkaç hareket ederken hava direnci ve asıldığı noktadaki sürtünme, enerjinin bir kısmını ısıya dönüştürür. Toplam enerji korunur ama sarkacın kinetik ve potansiyel enerjilerinin toplamı azalır. 'Enerji yok olmuştur' çeldiricisi en güçlüsüdür.")
 
 # 14
 def iki_cizgi():
@@ -396,7 +396,7 @@ q("karşılaştırma","görselli","kolay",
 # 25
 GEM["P21"]=("""Two equal panels side by side on a white table, side view. Panel 1: a closed jack-in-the-box toy; a cut-away window on its side shows a tightly squeezed coiled spring inside, and a small clown figure folded on top of it. Panel 2: the lid has just opened and the clown figure is shooting upward on the now stretched-out spring, with upward motion lines. No people. No text, letters or numbers; leave an empty band under the panels.""",["1. an","2. an"])
 q("neden-sonuç","görselli","kolay",
-"Bir oyuncak kutusunun kapağı açıldığında içindeki palyaço yukarı fırlıyor. Kutunun açılmadan önceki ve açıldıktan hemen sonraki anları fotoğraflandı.\n\n**Palyaçonun yukarı fırlamasını sağlayan enerji dönüşümü hangisidir?**",
+"Bir oyuncak kutusunun kapağı açıldığında içindeki palyaço yukarı fırlıyor. Kutunun açılmadan önceki ve açıldıktan hemen sonraki anları görselde gösterilmiştir.\n\n**Palyaçonun yukarı fırlamasını sağlayan enerji dönüşümü hangisidir?**",
 ["Sıkışmış yaydaki esneklik potansiyel enerjisinin kinetik enerjiye dönüşmesi","Palyaçonun kinetik enerjisinin esneklik potansiyel enerjisine dönüşmesi",
  "Kutunun çekim potansiyel enerjisinin palyaçoya geçmesi","Kapağın açılmasıyla enerjinin yoktan oluşması"],
 [None,"Dönüşüm ters yazılmıştır; palyaço başlangıçta hareketsizdir.","Kutunun yüksekliği değişmemektedir; enerji yaydan gelir.","Enerji yoktan var olmaz; yayda depolanmış enerji açığa çıkar."],
@@ -413,7 +413,7 @@ q("görüş değerlendirme","görselli","orta",
 # 27
 GEM["P23"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: a metal stand with a clamp and a horizontal rod; a ball of string; three metal balls of the same size; a vertical ruler on a small base; a protractor; a stopwatch; a small cup of water. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 q("deney tasarımı","görselli","kolay",
-"Elif, bir sarkaçta potansiyel enerjinin kinetik enerjiye, kinetik enerjinin de yeniden potansiyel enerjiye dönüştüğünü göstermek istiyor. Masadaki malzemeler fotoğraflandı.\n\n**Elif'in bu dönüşümü göstermek için sarkaçta ölçmesi gereken en uygun büyüklük hangisidir?**",
+"Elif, bir sarkaçta potansiyel enerjinin kinetik enerjiye, kinetik enerjinin de yeniden potansiyel enerjiye dönüştüğünü göstermek istiyor. Masadaki malzemeler görselde gösterilmiştir.\n\n**Elif'in bu dönüşümü göstermek için sarkaçta ölçmesi gereken en uygun büyüklük hangisidir?**",
 ["Sarkacın bırakıldığı yükseklik ile öbür tarafta ulaştığı yükseklik","Sarkacın bir gidiş gelişini tamamlaması için geçen süre",
  "Sarkaç ipinin uzunluğu ile ucundaki topun kütlesi","Sarkacın asıldığı çubuğun masadan yüksekliği"],
 [None,"Kronometreyi görünce süreyi ölçmeyi yeterli sanır; süre, potansiyel enerjinin geri kazanılıp kazanılmadığını göstermez.","Düzeneğin özelliklerini ölçmeyi yeterli sanır; bu değerler salınım boyunca değişmez, dönüşümü göstermez.","Sabit duran çubuğun yüksekliğini topun yüksekliğiyle karıştırır; çubuğun konumu salınımda değişmez."],
@@ -422,11 +422,11 @@ q("deney tasarımı","görselli","kolay",
 # 28
 GEM["P24"]=("""Three equal panels in one row, side view, each showing an identical smooth wooden ramp leading onto an identical flat table, and an identical toy cart at the top of the ramp. Only the height of the ramp's raised end differs: Panel 1: the raised end rests on one book; Panel 2: on two books; Panel 3: on three books. At the bottom of each ramp a tall paper strip stands a short distance ahead on the table as a finish line. No people. No text, letters or numbers; leave an empty band under the panels.""",["1. düzenek","2. düzenek","3. düzenek"])
 q("deney tasarımı","görselli","orta",
-"Tuncer, özdeş arabaları üç rampanın tepesinden bırakıp arabaların rampanın dibindeki hızlarını karşılaştıracak. Düzenekler fotoğraflandı.\n\n**Tuncer'in düzenekleriyle hangi soru araştırılmaktadır?**",
+"Tuncer, özdeş arabaları üç rampanın tepesinden bırakıp arabaların rampanın dibindeki hızlarını karşılaştıracak. Düzenekler görselde gösterilmiştir.\n\n**Tuncer'in düzenekleriyle hangi soru araştırılmaktadır?**",
 ["Rampanın yüksekliği arttıkça arabanın dipteki kinetik enerjisi artar mı?","Arabanın kütlesi arttıkça dipteki hızı artar mı?",
  "Rampanın yüzeyi pürüzlüleştikçe araba yavaşlar mı?","Arabanın tekerlek sayısı hızını etkiler mi?"],
-[None,"Fotoğraflarda arabalar özdeştir; kütle değişmemektedir.","Rampalar özdeş ve düzgündür; yüzey sabit tutulmuştur.","Arabalar özdeştir; tekerlek sayısı değişmemektedir."],
-"Fotoğraflarda rampalar ve arabalar özdeştir; tek fark rampanın altındaki kitap sayısı, yani yüksekliktir. Daha yüksekten bırakılan arabanın potansiyel enerjisi daha büyüktür ve dipte daha çok kinetik enerjiye dönüşür. Bu düzenek, yükseklik ile dipteki kinetik enerji arasındaki ilişkiyi araştırır. 'Kütle' çeldiricisi sabit tutulan değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
+[None,"Görsellerde arabalar özdeştir; kütle değişmemektedir.","Rampalar özdeş ve düzgündür; yüzey sabit tutulmuştur.","Arabalar özdeştir; tekerlek sayısı değişmemektedir."],
+"Görsellerde rampalar ve arabalar özdeştir; tek fark rampanın altındaki kitap sayısı, yani yüksekliktir. Daha yüksekten bırakılan arabanın potansiyel enerjisi daha büyüktür ve dipte daha çok kinetik enerjiye dönüşür. Bu düzenek, yükseklik ile dipteki kinetik enerji arasındaki ilişkiyi araştırır. 'Kütle' çeldiricisi sabit tutulan değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
 
 # 29
 GEM["P25"]=("""Three equal panels in one row at an athletics stadium, side view, showing the same pole vaulter. Panel 1: the athlete sprints along the flat runway holding the long pole, with long motion lines. Panel 2: the end of the pole is planted in the box and the pole is bent strongly into a deep curve while the athlete hangs on it low above the ground. Panel 3: the athlete is at the highest point, body curved over the high crossbar, the pole straight again and falling away. No text, letters or numbers; leave an empty band under the panels.""",["1. an","2. an","3. an"])
@@ -671,10 +671,10 @@ q("süreç sıralama","görselli","kolay",
 # O1 — deney tasarlatan
 GEM["P42"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: a metal stand with a clamp; a ball of string; one heavy metal ball with a small hook; a vertical one-metre measuring stick on a base; a smartphone on a small tripod (for filming); a pair of scissors; a roll of tape. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","orta",
-"Fen kulübünden Burak, 'Bir sarkaç bırakıldığı yüksekliğe geri çıkar mı?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler fotoğraflandı.",
+"Fen kulübünden Burak, 'Bir sarkaç bırakıldığı yüksekliğe geri çıkar mı?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir.",
 [("Burak'ın araştırması için sınanabilir bir hipotez yazınız.","Sürtünme ve hava direnci az olduğunda sarkaç, bırakıldığı yüksekliğe çok yakın bir yüksekliğe çıkar.",2,
   "Hipotezi yazıp sürtünme ya da hava direncine değinmeyen cevap 1 puan alır."),
- ("Fotoğraftaki malzemelerle sarkacı nasıl kurup ölçümleri nasıl yapacağını adım adım yazınız.","1) İpi ayağa bağlayıp ucuna metal topu asmak. 2) Ölçüm çubuğunu sarkacın yanına dikmek. 3) Topu belirli bir yüksekliğe çekip bırakmak. 4) Telefonla çekim yapıp topun öbür tarafta ulaştığı yüksekliği görüntüden okumak. 5) Farklı yüksekliklerde tekrarlayıp tabloya yazmak.",5,
+ ("Görseldeki malzemelerle sarkacı nasıl kurup ölçümleri nasıl yapacağını adım adım yazınız.","1) İpi ayağa bağlayıp ucuna metal topu asmak. 2) Ölçüm çubuğunu sarkacın yanına dikmek. 3) Topu belirli bir yüksekliğe çekip bırakmak. 4) Telefonla çekim yapıp topun öbür tarafta ulaştığı yüksekliği görüntüden okumak. 5) Farklı yüksekliklerde tekrarlayıp tabloya yazmak.",5,
   "Bırakma ve ulaşma yüksekliklerinin ikisinin de ölçüldüğü adımlar yazılmış ama tekrar ya da kayıt adımı yoksa 3 puan; yalnız bırakma yüksekliği ölçülüyorsa 1 puan verilir."),
  ("Ulaşılan yükseklik bırakma yüksekliğinden biraz düşük çıkarsa bunun nedenini enerji dönüşümüyle açıklayınız.","Hava direnci ve asılma noktasındaki sürtünme, sarkacın enerjisinin bir kısmını ısıya dönüştürür; toplam enerji korunur ama sarkaca kalan potansiyel enerji azalır.",3,
   "Yalnız 'sürtünme' diyen, enerjinin ısıya dönüştüğünü belirtmeyen cevap 1 puan alır.")],"P42")
@@ -736,7 +736,7 @@ o("veri yorumlama","orta",
 # O7 — deney tasarlatan
 GEM["P47"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: one long wooden board that can be used as a ramp; three removable covers of the same size for the board (a sheet of glass, a piece of carpet, a sheet of coarse sandpaper); a stack of identical books; a small toy cart; a metre stick; a digital stopwatch; an infrared thermometer. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","zor",
-"Feride, 'Rampanın yüzeyi, rampadan inen arabanın dipteki kinetik enerjisini etkiler mi?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler fotoğraflandı.",
+"Feride, 'Rampanın yüzeyi, rampadan inen arabanın dipteki kinetik enerjisini etkiler mi?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir.",
 [("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: rampanın yüzeyi (cam, halı, zımpara). Bağımlı: arabanın dipteki hızı ya da dipten sonra aldığı yol (kinetik enerji göstergesi). Kontrol: aynı araba, aynı rampa yüksekliği (aynı kitap sayısı), aynı bırakma noktası.",4,
   "Bağımsız ve bağımlı değişkenleri yazan 2 puan; kontrol değişkenlerinden ikisini yazan 2, birini yazan 1 puan daha alır."),
  ("Deneyin adımlarını yazınız.","1) Rampayı aynı sayıda kitapla yükseltip cam kaplamayı takmak. 2) Arabayı tepeden bırakıp dibe varış süresini kronometreyle ya da dipten sonra aldığı yolu metreyle ölçmek. 3) Rampanın yüzeyini termometreyle ölçmek. 4) Aynı işlemleri halı ve zımparayla tekrarlamak; her ölçümü üçer kez yapmak.",4,
@@ -818,7 +818,7 @@ o(tip='grafik yorumlama',
 # O14 — deney tasarlatan
 GEM["P53"]=("""Single side-view scene on a laboratory table: a vertical clear plastic tube about one metre tall is fixed upright on a stand; at its bottom a spring sits inside the tube with a small ball resting on it; a thin rod with a handle can push the spring down. A vertical measuring stick stands right next to the tube. A smartphone on a small tripod faces the tube. No people. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","zor",
-"Kerem, sıkıştırılmış bir yayın topu yukarı fırlatmasıyla ilgili 'Yay daha çok sıkıştırıldıkça top daha yükseğe çıkar.' hipotezini sınamak istiyor. Hazırladığı düzenek fotoğraflandı.",
+"Kerem, sıkıştırılmış bir yayın topu yukarı fırlatmasıyla ilgili 'Yay daha çok sıkıştırıldıkça top daha yükseğe çıkar.' hipotezini sınamak istiyor. Hazırladığı düzenek görselde gösterilmiştir.",
 [("Kerem'in deneyinde bağımsız ve bağımlı değişkenleri, en az iki kontrol değişkeniyle birlikte yazınız.","Bağımsız: yayın sıkıştırılma miktarı. Bağımlı: topun çıktığı en yüksek nokta. Kontrol: aynı top, aynı yay, aynı tüp, ölçümün aynı yöntemle yapılması.",4,
   "Bağımsız ve bağımlı değişkenleri yazan 2 puan; her uygun kontrol değişkeni için 1 puan (en çok 2) verilir."),
  ("Deneyde topun çıktığı en yüksek noktayı nasıl ölçeceğini ve sonuçların güvenilirliğini nasıl artıracağını yazınız.","Telefonla yavaş çekim yapıp topun en yüksekte bulunduğu kareyi ölçüm çubuğuyla karşılaştırır; her sıkıştırma miktarı için ölçümü birkaç kez tekrarlayıp ortalama alır.",3,

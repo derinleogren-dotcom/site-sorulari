@@ -359,14 +359,14 @@ q("sınıflandırma","görselli","zor",
 # 13
 GEM["P11"]=("""Three equal panels in one row, side view, on a plain table. A long, soft, light-coloured fabric tube (like a thin stocking leg) lies horizontally, and a small orange ball is inside it, visible as a bulge. Two hands squeeze the tube tightly just behind the ball. Panel 1: the ball is near the left end of the tube, hands squeezing just to the left of the ball. Panel 2: the ball is in the middle of the tube, hands squeezing just to the left of it. Panel 3: the ball is near the right end of the tube, hands squeezing just to the left of it. The tube is otherwise relaxed. A thin arrow above each panel points to the right. No text, letters or numbers; leave an empty band under the panels.""",["1","2","3"])
 q("model-benzetme","görselli","orta",
-"Fen dersinde Ömer, içine top yerleştirdiği kumaş bir boruyu topun hemen arkasından sıkarak topu ileri itti. Modelin üç aşaması fotoğraflandı.\n\n**Fotoğraflardaki model, sindirim sisteminde hangi olayı açıklamak için kullanılmıştır?**",
+"Fen dersinde Ömer, içine top yerleştirdiği kumaş bir boruyu topun hemen arkasından sıkarak topu ileri itti. Modelin üç aşaması görselde gösterilmiştir.\n\n**Görsellerdeki model, sindirim sisteminde hangi olayı açıklamak için kullanılmıştır?**",
 ["Yemek borusu kaslarının sırayla kasılıp gevşeyerek lokmayı mideye doğru itmesi",
  "Lokmanın yalnızca yer çekimi etkisiyle mideye düşmesi",
  "Tükürüğün nişastayı daha küçük birimlere ayırması",
  "Sindirilmiş besinlerin ince bağırsak çeperinden kana geçmesi"],
 [None,"Modelde top yatay borudadır; ilerlemeyi yer çekimi değil, sıkıştırma sağlar.","Modelde bir sıvının besine etkisi yoktur; yalnız itme hareketi vardır.",
  "Modelde top borunun içinden çıkmaz; emilim gösterilmez."],
-"Modelde eller topun hemen arkasını sıkarak topu ileri iter; sıkılan bölge her aşamada topla birlikte ilerler. Yemek borusunun kasları da lokmanın arkasında sırayla kasılıp önünde gevşer ve lokmayı mideye iletir. Borunun yatay olması, ilerlemenin yer çekimine bağlı olmadığını vurgular. 'Yer çekimi' çeldiricisi, lokmanın mideye kendiliğinden düştüğünü sanan öğrenciyi yakalar.")
+"Modelde kumaş boru, topun hemen arkasından sıkılarak top ileri itilir; sıkılan bölge her aşamada topla birlikte ilerler. Yemek borusunun kasları da lokmanın arkasında sırayla kasılıp önünde gevşer ve lokmayı mideye iletir. Borunun yatay olması, ilerlemenin yer çekimine bağlı olmadığını vurgular. 'Yer çekimi' çeldiricisi, lokmanın mideye kendiliğinden düştüğünü sanan öğrenciyi yakalar.")
 
 # 14
 q(tip='hipotez sınama',
@@ -514,7 +514,7 @@ q("deney tasarımı","görselli","kolay",
 ["İyot çözeltisi","Safra","Mide öz suyu","Zeytinyağı"],
 [None,"Safra yağları küçük damlacıklara ayırır; nişastanın varlığını göstermez.","Mide öz suyu nişastayı sindirmez ve renk değişimiyle nişastayı göstermez.",
  "Zeytinyağı bir besindir; nişastayı saptamaya yaramaz."],
-"Deneyde nişastanın sindirilip sindirilmediği, karışımda nişasta kalıp kalmadığına bakılarak anlaşılır. İyot çözeltisi nişastayla koyu mavi renk verir; bu yüzden nişastayı saptamak için gereklidir. Fotoğraftaki tezgâhta renkli bir çözelti yoktur. 'Mide öz suyu' çeldiricisi, sindirim sıvısıyla saptama maddesini karıştıran öğrenciyi yakalar.")
+"Deneyde nişastanın sindirilip sindirilmediği, karışımda nişasta kalıp kalmadığına bakılarak anlaşılır. İyot çözeltisi nişastayla koyu mavi renk verir; bu yüzden nişastayı saptamak için gereklidir. Görseldeki tezgâhta renkli bir çözelti yoktur. 'Mide öz suyu' çeldiricisi, sindirim sıvısıyla saptama maddesini karıştıran öğrenciyi yakalar.")
 
 # 28
 GEM["P24"]=("""Two identical glass test tubes standing side by side in a rack, front view, on a lab bench. Both tubes contain the same amount of the same clear, slightly cloudy liquid, filled to the same height. Tube 1 (left): one single whole cube of white bread is floating in the liquid. Tube 2 (right): the same amount of the same white bread, crumbled into many tiny crumbs, is spread through the liquid. A small digital thermometer stands in each tube showing a blank display. No text, letters or numbers; leave an empty band under the tubes.""",["1. tüp","2. tüp"])
@@ -784,10 +784,10 @@ q(tip='veri yorumlama',
 # O1
 GEM["P42"]=("""A school laboratory bench seen from the front, neatly arranged: a rack with six clean empty glass test tubes; a glass beaker with a cloudy milky-white liquid; a small clean plastic cup; a small brown glass dropper bottle with a dropper cap; a warm-water bath (a clear plastic container of water) with a simple glass thermometer standing in it; a plastic measuring cylinder; an empty glass dropper; a stopwatch; a marker pen. No text, letters or numbers on any object.""",[])
 o("deney tasarımı","orta",
-"Fen kulübünden Volkan, 'Tükürük nişastayı kimyasal olarak sindirir mi?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler fotoğraflandı: beherde nişasta çözeltisi, kahverengi damlalıklı şişede iyot çözeltisi, plastik bardakta tükürük toplanacak.",
+"Fen kulübünden Volkan, 'Tükürük nişastayı kimyasal olarak sindirir mi?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir: beherde nişasta çözeltisi, kahverengi damlalıklı şişede iyot çözeltisi, plastik bardakta tükürük toplanacak.",
 [("Volkan'ın araştırması için sınanabilir bir hipotez yazınız.","Tükürük eklenen nişasta çözeltisinde, bir süre sonra iyotla nişasta saptanmaz; tükürük nişastayı kimyasal olarak sindirir.",2,
   "Tükürük ile nişasta arasındaki ilişkiyi kuran ama sınanabilir biçimde yazılmamış (gözlenecek sonucu belirtmeyen) hipotez 1 puan alır."),
- ("Fotoğraftaki malzemeleri kullanarak deneyin adımlarını yazınız. Kontrol tüpünü ve sabit tutulan değişkenleri de belirtiniz.","1) İki tüpe ölçü silindiriyle eşit miktarda nişasta çözeltisi koymak. 2) Birine tükürük, diğerine aynı miktarda su eklemek (su eklenen tüp kontrol tüpüdür). 3) İki tüpü aynı süre ılık su banyosunda bekletmek. 4) Süre sonunda iki tüpe de birkaç damla iyot ekleyip renkleri karşılaştırmak. Sabit: nişasta miktarı, sıvı miktarı, sıcaklık, bekleme süresi.",5,
+ ("Görseldeki malzemeleri kullanarak deneyin adımlarını yazınız. Kontrol tüpünü ve sabit tutulan değişkenleri de belirtiniz.","1) İki tüpe ölçü silindiriyle eşit miktarda nişasta çözeltisi koymak. 2) Birine tükürük, diğerine aynı miktarda su eklemek (su eklenen tüp kontrol tüpüdür). 3) İki tüpü aynı süre ılık su banyosunda bekletmek. 4) Süre sonunda iki tüpe de birkaç damla iyot ekleyip renkleri karşılaştırmak. Sabit: nişasta miktarı, sıvı miktarı, sıcaklık, bekleme süresi.",5,
   "Kontrol tüpü kurulmuş ama sabit değişkenlerden en az ikisi yazılmamışsa 3 puan; kontrol tüpü yoksa ve yalnız tükürüklü tüp test ediliyorsa 1 puan verilir."),
  ("Hipotez doğruysa iki tüpte gözlenmesi beklenen renkleri nedenleriyle yazınız.","Tükürüklü tüpte koyu mavi renk oluşmaz, çünkü nişasta sindirilmiştir; kontrol tüpünde koyu mavi renk oluşur, çünkü nişasta olduğu gibi durmaktadır.",3,
   "İki tüpün rengini doğru yazıp nedenini açıklamayan 2 puan; yalnız bir tüpü doğru açıklayan 1 puan alır.")])
@@ -844,7 +844,7 @@ o("veri yorumlama","orta",
 # O7
 GEM["P47"]=("""A tidy classroom table with materials for a model experiment, seen from the front: three strips of material of exactly the same length and width laid side by side — a smooth clear plastic strip, a flat thin cotton cloth strip, and a thick looped terry-towel strip; three identical clear glass bowls each filled with the same amount of water; a plastic measuring cylinder; a kitchen timer; a pair of tweezers. No text, letters or numbers on any object.""",[])
 o("deney tasarımı","zor",
-"Sarp, 'İnce bağırsağın iç yüzeyindeki çok sayıda çıkıntı, emilimi artırır.' fikrini bir modelle sınamak istiyor. Kullanabileceği malzemeler fotoğraflandı: aynı boyutta plastik şerit, düz bez ve ilmekli havlu, eşit miktarda su bulunan üç kap, ölçü silindiri ve zamanlayıcı.",
+"Sarp, 'İnce bağırsağın iç yüzeyindeki çok sayıda çıkıntı, emilimi artırır.' fikrini bir modelle sınamak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir: aynı boyutta plastik şerit, düz bez ve ilmekli havlu, eşit miktarda su bulunan üç kap, ölçü silindiri ve zamanlayıcı.",
 [("Modelde emilimin ölçüsü olacak niceliği belirleyiniz ve deneyin bağımsız ile bağımlı değişkenini yazınız.","Şeritlerin tuttuğu (emdiği) su miktarı ölçülür. Bağımsız değişken: şeridin yüzey yapısı (düz ya da ilmekli). Bağımlı değişken: şeridin tuttuğu su miktarı.",4,
   "Ölçülecek niceliği doğru yazıp değişkenlerden birini yanlış yazan 2 puan alır."),
  ("Deneyin adımlarını, sabit tutulan değişkenleri de belirterek yazınız.","1) Şeritleri eşit miktarda su bulunan kaplara aynı anda batırmak. 2) Zamanlayıcıyla aynı süre (örneğin 1 dakika) bekletmek. 3) Şeritleri çıkarıp kaplarda kalan suyu ölçü silindiriyle ölçmek. 4) Tutulan suyu başlangıçtaki sudan çıkararak hesaplamak. Sabit: şerit boyutu, su miktarı, bekletme süresi.",4,
@@ -913,10 +913,10 @@ o("veri yorumlama","zor",
 # O14
 GEM["P53"]=("""A kitchen table with materials for a simple experiment, seen from the front: two identical round plain crackers on a small plate; a stone mortar and pestle; two identical clear glass cups each filled with the same amount of water; a digital kitchen stopwatch with a blank display; a teaspoon. No text, letters or numbers on any object.""",[])
 o("deney tasarımı","zor",
-"Ümran, 'Besinlerin dişlerle küçük parçalara ayrılması, sindirim sıvılarının besinlere etki etmesini hızlandırır.' hipotezini bir modelle sınamak istiyor. Kullanabileceği malzemeler fotoğraflandı: iki özdeş kraker, havan, eşit miktarda su bulunan iki bardak ve kronometre. Modelde su, sindirim sıvısının; krakerin suda dağılması ise sindirimin yerine kullanılacak.",
+"Ümran, 'Besinlerin dişlerle küçük parçalara ayrılması, sindirim sıvılarının besinlere etki etmesini hızlandırır.' hipotezini bir modelle sınamak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir: iki özdeş kraker, havan, eşit miktarda su bulunan iki bardak ve kronometre. Modelde su, sindirim sıvısının; krakerin suda dağılması ise sindirimin yerine kullanılacak.",
 [("Deneyin bağımsız ve bağımlı değişkenini yazınız.","Bağımsız değişken: krakerin parçalanma durumu (bütün ya da havanda ezilmiş). Bağımlı değişken: krakerin suda tamamen dağılma süresi.",3,
   "İki değişkenden yalnız birini doğru yazan 1 puan; ikisini yer değiştirerek yazan 0 puan alır."),
- ("Fotoğraftaki malzemelerle deneyin adımlarını yazınız.","1) Krakerlerden birini havanda ezmek, diğerini bütün bırakmak. 2) İkisini aynı anda eşit miktarda su bulunan bardaklara koymak. 3) Kronometreyle her birinin suda tamamen dağılma süresini ölçmek. 4) Deneyi birkaç kez tekrarlayıp sonuçları tabloya yazmak.",4,
+ ("Görseldeki malzemelerle deneyin adımlarını yazınız.","1) Krakerlerden birini havanda ezmek, diğerini bütün bırakmak. 2) İkisini aynı anda eşit miktarda su bulunan bardaklara koymak. 3) Kronometreyle her birinin suda tamamen dağılma süresini ölçmek. 4) Deneyi birkaç kez tekrarlayıp sonuçları tabloya yazmak.",4,
   "Ezme, aynı anda koyma ve süre ölçme adımlarını yazıp tekrar ya da kayıt adımı olmayan plan 3 puan; süre ölçülmeyen plan 1 puan alır."),
  ("Hipotez doğruysa beklenen sonucu yazınız ve bu sonucu dişlerin görevleriyle ilişkilendiriniz.","Ezilmiş kraker daha kısa sürede dağılır. Dişler besini parçalayarak sindirim sıvılarının etki ettiği yüzeyi artırır; bu da kimyasal sindirimi hızlandırır.",3,
   "Beklenen sonucu yazıp dişlerle ilişkilendirmeyen 1 puan alır.")])

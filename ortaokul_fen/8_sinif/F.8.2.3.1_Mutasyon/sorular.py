@@ -641,7 +641,7 @@ s=["Klorofil yapamadıkları için besin üretememeleri",
 cel=[None,"Bütün fideler aynı tepside aynı koşullarda yetişmiştir; su farkından söz edilmemektedir.",
      "Bu fideler diğerleriyle aynı ışığı almaktadır; sorun ışık değil, klorofil eksikliğidir.",
      "Tohum büyüklüğü klorofil üretimini belirlemez; neden gendeki değişikliktir."],
-coz="Fotoğrafta yirmi fideden üçü tamamen beyazdır; bu fidelerde klorofil yapımını sağlayan gen değişmiştir. Klorofili olmayan bitki fotosentez yapamaz ve kendi besinini üretemez; tohumdaki besin bitince ölür. Bu örnek, mutasyonların canlı için zararlı, hatta öldürücü olabileceğini gösterir. Bütün fideler aynı ışık ve su koşullarında yetiştiği için B ve C seçenekleri farkı açıklamaz.")
+coz="Görselde yirmi fideden üçü tamamen beyazdır; bu fidelerde klorofil yapımını sağlayan gen değişmiştir. Klorofili olmayan bitki fotosentez yapamaz ve kendi besinini üretemez; tohumdaki besin bitince ölür. Bu örnek, mutasyonların canlı için zararlı, hatta öldürücü olabileceğini gösterir. Bütün fideler aynı ışık ve su koşullarında yetiştiği için B ve C seçenekleri farkı açıklamaz.")
 # 43
 CIZ["P30"]=dna_dizi([("Normal dizi","ATGCCTGAA"),("1. birey","ATGCATGAA"),("2. birey","ATGCTGAA"),("3. birey","ATGCCTGAA")],gen=(5.6,3.0))
 t(tip="karsilastirma",kalip="görselli",z="orta",g="P30",

@@ -228,7 +228,7 @@ q("olumsuz_kok","bağlam","kolay",
 # 6
 GEM["P04"]=("""Two panels side by side, school laboratory, straight side view, same scale. Panel 1: a glass beaker filled halfway with clear vinegar, with several small white eggshell pieces at the bottom; many tiny gas bubbles are forming on the surface of the eggshell pieces and rising to the top. Panel 2: an identical glass beaker filled halfway with clear tap water, with the same amount of eggshell pieces at the bottom; there are no bubbles at all. Both beakers stand on a white bench. No people, no text, no numbers.""",["Sirke","Su"])
 q("deney_yorumlama","görselli","orta",
-"Bir mutfak atölyesinde aşçı adayı Barış, yumurta kabuğu parçalarını iki bardağa paylaştırıyor. Birinci bardağa sirke, ikinci bardağa su ekliyor ve birkaç dakika gözlem yapıyor.\n\n**Fotoğraflardaki gözlemlere göre Barış'ın ulaşabileceği en uygun sonuç hangisidir?**",
+"Bir mutfak atölyesinde aşçı adayı Barış, yumurta kabuğu parçalarını iki bardağa paylaştırıyor. Birinci bardağa sirke, ikinci bardağa su ekliyor ve birkaç dakika gözlem yapıyor.\n\n**Görsellerdeki gözlemlere göre Barış'ın ulaşabileceği en uygun sonuç hangisidir?**",
 ["Sirke yumurta kabuğuyla tepkimeye girerek gaz oluşturmuş ve kabuğu aşındırmaya başlamıştır.","Su da sirke gibi yumurta kabuğunu aşındırmıştır.","Sirkede görülen kabarcıklar, sirkenin kaynamaya başladığını gösterir.","Yumurta kabuğu sirkede yalnızca küçük parçalara bölünmüş, yeni madde oluşmamıştır."],
 [None,"Sudaki kabukların yüzeyinde hiç kabarcık yoktur; su kabukla tepkimeye girmemiştir.",
  "Deney oda sıcaklığında yapılmıştır; kabarcıklar yalnız kabuk parçalarının yüzeyinde oluşmaktadır, kaynama değildir.",
@@ -247,7 +247,7 @@ q("hipotez_sinama","tablolu","orta",
 # 8
 GEM["P06"]=("""Two panels side by side, school laboratory, straight side view, same scale. Each panel shows an identical simple circuit: a single AA battery in a holder, a small flashlight bulb in a holder, red and black wires, and two separate vertical metal rods dipped into a glass beaker of clear liquid; the rods do not touch each other. Panel 1: the beaker contains clear distilled water and the bulb is completely dark. Panel 2: the beaker contains clear vinegar and the bulb is glowing bright yellow. Everything else identical. No people, no text, no numbers.""",["Saf su","Saf su + sirke"])
 q("varsayim","görselli","orta",
-"Bir öğretmen, aynı devrenin metal çubuklarını önce saf suya daldırıyor; sonra aynı saf suya bir miktar sirke ekleyip deneyi tekrarlıyor. Fotoğraflar iki denemeyi göstermektedir.\n\n**Öğretmen saf suya sirke yerine aynı miktarda şeker ekleseydi ampul için ne gözlenirdi?**",
+"Bir öğretmen, aynı devrenin metal çubuklarını önce saf suya daldırıyor; sonra aynı saf suya bir miktar sirke ekleyip deneyi tekrarlıyor. Görseller iki denemeyi göstermektedir.\n\n**Öğretmen saf suya sirke yerine aynı miktarda şeker ekleseydi ampul için ne gözlenirdi?**",
 ["Yanmazdı; çünkü şeker suda iyon oluşturmaz.","Yanardı; çünkü suda çözünen her madde akımı iletir.","Yanardı; çünkü şeker de sirke gibi tatlı bir maddedir.","Daha parlak yanardı; çünkü şeker sirkeden daha kolay çözünür."],
 [None,"Şeker suda çözünür ama iyon oluşturmaz; çözünmek, akım iletmek için yeterli değildir.",
  "Sirkenin tadı ekşidir; ayrıca ampulün yanması tatla değil çözeltideki iyonlarla ilgilidir.",
@@ -329,7 +329,7 @@ q("onculu","öncüllü","kolay",
 # 16
 GEM["P12"]=("""One panel: materials laid out on a school laboratory table, seen from slightly above: a battery in a holder, a small bulb in a holder, three wires with crocodile clips, two metal rods, three identical empty glass beakers, a bottle of distilled water, a bottle of clear vinegar, a measuring cylinder, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
 q("deney_tasarimi","görselli","orta",
-"Doğa bilimleri kulübündeki Tuna, \"Asitlerin sulu çözeltileri elektrik akımını iletir.\" düşüncesini fotoğraftaki malzemelerle göstermek istiyor.\n\n**Tuna'nın yapacağı en uygun deney aşağıdakilerden hangisidir?**",
+"Doğa bilimleri kulübündeki Tuna, \"Asitlerin sulu çözeltileri elektrik akımını iletir.\" düşüncesini görseldeki malzemelerle göstermek istiyor.\n\n**Tuna'nın yapacağı en uygun deney aşağıdakilerden hangisidir?**",
 ["Aynı devreyi eşit miktarda saf su ve sirkeli suda sırayla denemek","Devreyi yalnız sirkeli suyla kurup ampulün yanıp yanmadığına bakmak","Saf suyu bir devreyle, sirkeli suyu pil sayısı farklı başka bir devreyle denemek","Sirkeli suyu ve saf suyu karıştırıp tek bir beherde denemek"],
 [None,"Karşılaştırma yapılmazsa ampulün yanmasının sudan mı sirkeden mi kaynaklandığı anlaşılamaz.",
  "İki denemede devre farklı olursa ampuldeki fark pil sayısından da kaynaklanabilir.",
@@ -417,7 +417,7 @@ q("karar","tablolu","zor",
 # 25
 GEM["P20"]=("""Three identical glass test tubes standing in a test-tube rack, school laboratory, straight side view, same scale. Each tube contains the same number of small grey zinc granules at the bottom and is half filled with a clear colorless liquid. Tube 1: many gas bubbles are forming on the zinc granules and rising quickly. Tube 2: no bubbles at all. Tube 3: no bubbles at all. No people, no text, no numbers.""",["1","2","3"])
 q("deney_yorumlama","görselli","zor",
-"Bir öğrenci, aynı miktarda çinko parçası koyduğu üç deney tüpünün birine seyreltik asit çözeltisi, birine saf su, birine de şekerli su ekliyor. Hangi tüpe hangi sıvıyı eklediğini not almayı unutuyor.\n\n**Fotoğraftaki tüplerde yapılan gözleme göre aşağıdakilerden hangisi kesin olarak söylenebilir?**",
+"Bir öğrenci, aynı miktarda çinko parçası koyduğu üç deney tüpünün birine seyreltik asit çözeltisi, birine saf su, birine de şekerli su ekliyor. Hangi tüpe hangi sıvıyı eklediğini not almayı unutuyor.\n\n**Görseldeki tüplerde yapılan gözleme göre aşağıdakilerden hangisi kesin olarak söylenebilir?**",
 ["Asit çözeltisi 1. tüpe eklenmiştir.","Saf su 2. tüpe eklenmiştir.","Şekerli su 1. tüpe eklenmiştir.","Üç tüpte de çinko aşınmıştır."],
 [None,"2 ve 3. tüplerde de kabarcık yoktur; saf suyun hangisine eklendiği gözlemle ayırt edilemez.",
  "Şekerli su çinkoyla tepkimeye girmez; gaz çıkışı asidin özelliğidir.",
@@ -435,12 +435,12 @@ q("hipotez_sinama","görselli","zor",
 # 27
 GEM["P22"]=("""Close-up, straight side view, school laboratory. A small glass beaker half filled with a clear colorless liquid. A single strip of blue litmus paper is held vertically by plastic tweezers clamped on a small stand (no hands), with its lower half dipped into the liquid. The lower, dipped half of the strip has turned clearly red, while the upper half above the liquid is still blue. Beside the beaker on the white bench lies a dry, unused strip of red litmus paper. No people, no text, no numbers.""",["X sıvısı"])
 q("varsayim","görselli","kolay",
-"Bir öğrenci, X sıvısına mavi turnusol kâğıdı batırıyor ve fotoğraftaki görüntüyü elde ediyor. Masada kullanılmamış bir kırmızı turnusol kâğıdı da durmaktadır.\n\n**Öğrenci masadaki kırmızı turnusol kâğıdını da X sıvısına batırsaydı ne gözlerdi?**",
+"Bir öğrenci, X sıvısına mavi turnusol kâğıdı batırıyor ve görseldeki görüntüyü elde ediyor. Masada kullanılmamış bir kırmızı turnusol kâğıdı da durmaktadır.\n\n**Öğrenci masadaki kırmızı turnusol kâğıdını da X sıvısına batırsaydı ne gözlerdi?**",
 ["Kâğıdın rengi değişmez, kırmızı kalırdı.","Kâğıt maviye dönerdi.","Kâğıt önce maviye sonra yeniden kırmızıya dönerdi.","Kâğıdın rengi beyaza dönerdi."],
 [None,"Kırmızı turnusolü maviye çeviren maddeler bazlardır; X mavi turnusolü kırmızıya çevirdiğine göre asittir.",
  "Turnusol kâğıdında böyle bir ara renk değişimi gözlenmez.",
  "Turnusol kâğıdı asit ya da bazda beyaza dönmez."],
-"Fotoğrafta mavi turnusolün sıvıya batan kısmı kırmızıya dönmüştür; X bir asittir. Asitler kırmızı turnusol kâğıdının rengini değiştirmez. Bu yüzden kırmızı turnusol X'e batırıldığında kırmızı kalır.","P22")
+"Görselde mavi turnusolün sıvıya batan kısmı kırmızıya dönmüştür; X bir asittir. Asitler kırmızı turnusol kâğıdının rengini değiştirmez. Bu yüzden kırmızı turnusol X'e batırıldığında kırmızı kalır.","P22")
 # 28
 CIZ["P23"]=iyon([("K",[("H⁺",4),("Cl⁻",4)]),("L",[]),("M",[("HCl",4)])],lejant="Su molekülleri gösterilmemiştir.",seed=12)
 q("surec_siralama","görselli","orta",
@@ -597,12 +597,12 @@ q("veri_yorumlama","grafikli","kolay",
 # 44
 GEM["P36"]=("""Two panels side by side, school laboratory, straight side view, same scale. Each panel shows an identical glass beaker half filled with clear vinegar. Panel 1: a long, shiny, silver-grey strip of magnesium ribbon has just been put in; the ribbon is intact and smooth, with only a few tiny bubbles. Panel 2: the same beaker 20 minutes later; the ribbon is now much shorter and thinner, with a rough dull surface, and many gas bubbles are still rising from it. No people, no text, no numbers.""",["Başlangıç","20 dakika sonra"])
 q("neden_sonuc","görselli","zor",
-"Bir öğretmen, sirkeye bir magnezyum şerit koyuyor ve 20 dakika sonra şeridin görünümünü başlangıçtaki görünümle karşılaştırıyor.\n\n**Fotoğraflardaki değişimin nedeni ve sonucu hangi seçenekte doğru verilmiştir?**",
+"Bir öğretmen, sirkeye bir magnezyum şerit koyuyor ve 20 dakika sonra şeridin görünümünü başlangıçtaki görünümle karşılaştırıyor.\n\n**Görsellerdeki değişimin nedeni ve sonucu hangi seçenekte doğru verilmiştir?**",
 ["Sirkedeki asit magnezyumla tepkimeye girmiş; gaz oluşmuş ve şerit aşınarak incelmiştir.","Sirkedeki su magnezyumu eritmiş; şerit yalnızca hâl değiştirmiştir.","Sirkedeki asit şeridi soğutmuş; şerit büzülerek kısalmıştır.","Sirkedeki baz şeridi kaygan yapmış; şerit kayarak parçalara ayrılmıştır."],
 [None,"Magnezyum suda erimez; gaz çıkışı ve aşınma kimyasal bir tepkimeyi gösterir.",
  "Şeridin kısalmasının nedeni soğuma değil, asidin metali aşındırmasıdır.",
  "Sirke baz değil, asit özelliği gösterir."],
-"İkinci fotoğrafta şerit kısalmış, incelmiş ve yüzeyi pürüzlü hâle gelmiştir; üzerinden sürekli gaz kabarcıkları çıkmaktadır. Asitler magnezyum gibi bazı metallerle tepkimeye girerek hidrojen gazı oluşturur ve metali aşındırır. Bu yüzden asitler metal kaplarda saklanmaz.","P36")
+"İkinci görselde şerit kısalmış, incelmiş ve yüzeyi pürüzlü hâle gelmiştir; üzerinden sürekli gaz kabarcıkları çıkmaktadır. Asitler magnezyum gibi bazı metallerle tepkimeye girerek hidrojen gazı oluşturur ve metali aşındırır. Bu yüzden asitler metal kaplarda saklanmaz.","P36")
 # 45
 CIZ["P37"]=kartlar([("1","Şeker: suda çözünür, iyon oluşturmaz."),("2","Sirke: suda çözünür, H⁺ iyonu oluşturur."),
    ("3","Zeytinyağı: suda çözünmez."),("4","Alkol: suda çözünür, iyon oluşturmaz.")])
@@ -646,7 +646,7 @@ q("veri_yorumlama","tablolu","zor",
 # 49
 GEM["P40"]=("""Four identical shallow glass Petri dishes in a row on a white laboratory bench, top view, same scale. Each dish contains a thin layer of clear colorless liquid and two short litmus paper strips lying in the liquid side by side: one red strip on the left and one blue strip on the right. Dish 1: the red strip is still red; the blue strip has turned red. Dish 2: the red strip has turned blue; the blue strip is still blue. Dish 3: the red strip is still red and the blue strip is still blue. Dish 4: the red strip is still red; the blue strip has turned red. Colors must be clearly distinguishable. No people, no text, no numbers.""",["K","L","M","N"])
 q("olumsuz_kok","görselli","zor",
-"Bir su arıtma tesisinde çalışan mühendis, dört farklı sıvı örneğini Petri kaplarına koyup her kaba bir kırmızı ve bir mavi turnusol kâğıdı bırakıyor. Fotoğraf, kâğıtların birkaç saniye sonraki görünümünü göstermektedir.\n\n**Petri kaplarındaki gözlemlere göre aşağıdaki yargılardan hangisi kesin olarak <u>söylenemez</u>?**",
+"Bir su arıtma tesisinde çalışan mühendis, dört farklı sıvı örneğini Petri kaplarına koyup her kaba bir kırmızı ve bir mavi turnusol kâğıdı bırakıyor. Görsel, kâğıtların birkaç saniye sonraki görünümünü göstermektedir.\n\n**Petri kaplarındaki gözlemlere göre aşağıdaki yargılardan hangisi kesin olarak <u>söylenemez</u>?**",
 ["M'deki sıvı elektrik akımını iletmez.","K ve N'deki sıvılar mermerle tepkimeye girer.","L'deki sıvı suda OH⁻ iyonu oluşturan bir madde içerir.","K'deki sıvı kırmızı turnusolün rengini değiştirmemiştir."],
 [None,"K ve N mavi turnusolü kırmızıya çevirmiştir; asittir ve asitler mermerle tepkimeye girer.",
  "L kırmızı turnusolü maviye çevirmiştir; bazdır ve bazlar suda OH⁻ iyonu oluşturur.",
@@ -697,7 +697,7 @@ o("veri_yorumlama","kolay",
 # O4 — deney tasarlatan
 GEM["P45"]=("""One panel: materials on a school laboratory bench, seen from slightly above: a digital kitchen scale with a blank display, several small white marble chips of similar size in a dish, two identical empty glass beakers, a bottle of clear vinegar, a bottle of tap water, a measuring cylinder, plastic tweezers, a stack of paper towels, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
 o("deney_tasarimi","zor",
-"Bir öğrenci, fotoğraftaki malzemelerle \"Asitler mermeri aşındırır.\" düşüncesini ölçüm yaparak sınamak istiyor.",
+"Bir öğrenci, görseldeki malzemelerle \"Asitler mermeri aşındırır.\" düşüncesini ölçüm yaparak sınamak istiyor.",
 [("Deneyinizin bağımsız, bağımlı ve kontrol edilen değişkenlerini yazınız.","Bağımsız: mermerin konduğu sıvının türü (sirke ya da su). Bağımlı: mermer parçasının kütlesindeki azalma. Kontrol edilen: mermer parçasının büyüklüğü, sıvı miktarı, bekleme süresi, sıcaklık.",3,
   "Üç değişken türünü doğru verip kontrol edilenlerden yalnız birini yazan cevap 2 puan; yalnız bağımsız ve bağımlı değişkeni doğru veren cevap 1 puan."),
  ("Deneyin adımlarını yazınız.","Eşit kütleli iki mermer parçası tartılıp kütleleri not edilir. Birine eşit hacimde sirke, diğerine su eklenir. Aynı süre (ör. bir gün) bekletildikten sonra parçalar maşayla çıkarılır, kâğıt havluyla kurulanır ve yeniden tartılır.",2,
@@ -721,7 +721,7 @@ o("neden_sonuc","orta",
   "Asidin metali aşındırdığını söyleyip tepkimeden söz etmeyen cevap 2 puan; yalnız \"asit yakıcıdır\" diyen cevap 1 puan."),
  ("Asitlerin hangi tür kaplarda saklanması gerektiğini ve kapların üzerine hangi uyarının konması gerektiğini yazınız.","Asitlerle tepkimeye girmeyen cam (ya da uygun plastik) kaplarda, ağzı sıkıca kapalı saklanmalıdır. Kabın üzerine \"aşındırıcı\" uyarı işareti konmalıdır.",2,
   "Uygun kap türünü yazıp uyarı işaretini belirtmeyen ya da yalnız uyarıyı yazan cevap 1 puan."),
- ("Metal kutudan sızan sıvının raftaki mermer bir zemine damlaması durumunda gözlenebilecek değişimleri yazınız.","Asit mermerle tepkimeye girer; damlanın değdiği yerde köpürme (gaz çıkışı) olur ve mermer aşınarak matlaşır.",2,
+ ("Metal kutudan sızan sıvının mermer bir zemine damlaması durumunda gözlenebilecek değişimleri yazınız.","Asit mermerle tepkimeye girer; damlanın değdiği yerde köpürme (gaz çıkışı) olur ve mermer aşınarak matlaşır.",2,
   "Yalnız köpürmeyi ya da yalnız aşınmayı yazan cevap 1 puan.")],"P47")
 # O7
 o("gorus_degerlendirme","orta",
@@ -746,7 +746,7 @@ o("karsilastirma","kolay",
 # O9
 GEM["P49"]=("""Two panels side by side, school laboratory, straight side view, same scale. Each panel shows an identical glass conical flask containing clear dilute acid and a few grey zinc granules, with an uninflated red balloon stretched over its mouth. Panel 1 (start): the balloon is empty and hanging limp, a few small bubbles on the zinc. Panel 2 (10 minutes later): the balloon is clearly inflated upright, many bubbles rise from the zinc, and the zinc granules are visibly smaller. No people, no text, no numbers.""",["Başlangıç","10 dakika sonra"])
 o("deney_yorumlama","orta",
-"Bir öğrenci, içinde seyreltik asit çözeltisi bulunan erlene çinko parçaları atıyor ve erlenin ağzına hemen bir balon geçiriyor. Fotoğraflar başlangıcı ve 10 dakika sonrasını göstermektedir.",
+"Bir öğrenci, içinde seyreltik asit çözeltisi bulunan erlene çinko parçaları atıyor ve erlenin ağzına hemen bir balon geçiriyor. Görseller başlangıcı ve 10 dakika sonrasını göstermektedir.",
 [("10 dakika sonra yapılan gözlemleri yazıp bu gözlemlerin neyi gösterdiğini açıklayınız.","Çinkodan kabarcıklar çıkmış, balon şişmiş ve çinko parçaları küçülmüştür. Asit çinkoyla tepkimeye girerek gaz (hidrojen) oluşturmuş ve metali aşındırmıştır.",3,
   "Gözlemlerden ikisini yazıp tepkimeyle açıklayan cevap 2 puan; yalnız gözlemleri yazan cevap 1 puan."),
  ("Erlendeki asit yerine aynı miktarda saf su kullanılsaydı balonda beklenen durumu nedeniyle yazınız.","Balon şişmezdi; su çinkoyla tepkimeye girmez, gaz oluşmaz.",2,
@@ -806,10 +806,10 @@ o("surec_siralama","kolay",
 # O15
 GEM["P53"]=("""A school laboratory bench seen from slightly above. On the bench, a small glass bottle without any label lies tipped over, and a puddle of clear colorless liquid has spread from it across part of the bench. Neatly arranged at the side of the bench, away from the puddle: a pair of safety goggles, a pair of rubber gloves, a small box of red and blue litmus paper strips, a glass dropper, a roll of paper towels, and a bucket of clean water. No people, no text, no numbers.""",["Laboratuvar tezgâhı"])
 o("karar","orta",
-"Laboratuvara giren bir öğretmen, fotoğraftaki gibi devrilmiş etiketsiz bir şişe ve masaya yayılmış renksiz bir sıvı görüyor. Sıvının asit, baz ya da su olabileceğini düşünüyor.",
+"Laboratuvara giren bir öğretmen, görseldeki gibi devrilmiş etiketsiz bir şişe ve masaya yayılmış renksiz bir sıvı görüyor. Sıvının asit, baz ya da su olabileceğini düşünüyor.",
 [("Sıvıya müdahale etmeden önce öğretmenin alması gereken iki önlemi yazınız.","Koruyucu gözlük ve eldiven takmalı, öğrencileri masadan uzaklaştırmalı; sıvıya çıplak elle dokunmamalı ve koklamamalıdır.",2,
   "Yalnız bir önlem yazan cevap 1 puan."),
- ("Sıvının türünü fotoğraftaki malzemelerle nasıl belirleyeceğini ve sonuçları nasıl yorumlayacağını yazınız.","Damlalıkla sıvıdan alıp kırmızı ve mavi turnusol kâğıtlarına damlatır. Mavi turnusol kırmızıya dönerse asit, kırmızı turnusol maviye dönerse baz, hiçbiri değişmezse ne asit ne bazdır.",3,
+ ("Sıvının türünü görseldeki malzemelerle nasıl belirleyeceğini ve sonuçları nasıl yorumlayacağını yazınız.","Damlalıkla sıvıdan alıp kırmızı ve mavi turnusol kâğıtlarına damlatır. Mavi turnusol kırmızıya dönerse asit, kırmızı turnusol maviye dönerse baz, hiçbiri değişmezse ne asit ne bazdır.",3,
   "Yöntemi yazıp yalnız asit ya da yalnız baz sonucunu yorumlayan cevap 2 puan; yalnız \"turnusol kullanır\" yazan cevap 1 puan."),
  ("Sıvının asit çıkması durumunda masadaki metal eşyaların sıvıdan uzak tutulmasının neden önemli olduğunu açıklayınız.","Asitler bazı metallerle tepkimeye girerek onları aşındırır; metal eşyalar zarar görebilir.",2,
   "\"Zarar verir\" deyip aşındırmadan söz etmeyen cevap 1 puan.")],"P53")

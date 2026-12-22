@@ -340,13 +340,13 @@ q("olumsuz_kok","bağlam","kolay",
 # 18
 GEM["P12"]=("""Three panels side by side in a school laboratory, straight side view, same scale. Panel 1: on a white watch glass, a loose mixture of fine grey iron filings and pale yellow sulfur powder; a red-and-silver horseshoe magnet held just above it (no hand, held by a stand) with many grey iron filings clinging to the magnet ends while the yellow powder stays on the glass. Panel 2: a test tube held by a wooden clamp over a small blue gas burner flame, containing the grey-yellow powder mixture, glowing red-orange inside. Panel 3: on a white watch glass, a lump of dull black-grey solid, with the same horseshoe magnet held above it and nothing attached to the magnet. No people, no text, no numbers.""",["1","2","3"])
 q("olumsuz_kok","görselli","orta",
-"Bir öğretmen, demir tozu ile kükürt tozunu karıştırıp karışıma mıknatıs yaklaştırıyor. Ardından karışımı deney tüpünde ısıtıyor ve oluşan katıya yeniden mıknatıs yaklaştırıyor.\n\n**Fotoğraflardaki gözlemlere göre aşağıdakilerden hangisi <u>söylenemez</u>?**",
-["3. fotoğraftaki katıdan demir, mıknatısla ayrılabilir.","1. fotoğrafta demir ve kükürt özelliklerini korumaktadır.",
- "2. fotoğrafta demir ve kükürt tepkimeye girmiştir.","3. fotoğraftaki katı, demir ve kükürtten oluşan bir bileşiktir."],
-[None,"1. fotoğrafta demir mıknatısa yapışmış, kükürt camda kalmıştır; karışımda maddeler özelliklerini korur.",
+"Bir öğretmen, demir tozu ile kükürt tozunu karıştırıp karışıma mıknatıs yaklaştırıyor. Ardından karışımı deney tüpünde ısıtıyor ve oluşan katıya yeniden mıknatıs yaklaştırıyor.\n\n**Görsellerdeki gözlemlere göre aşağıdakilerden hangisi <u>söylenemez</u>?**",
+["3. görseldeki katıdan demir, mıknatısla ayrılabilir.","1. görselde demir ve kükürt özelliklerini korumaktadır.",
+ "2. görselde demir ve kükürt tepkimeye girmiştir.","3. görseldeki katı, demir ve kükürtten oluşan bir bileşiktir."],
+[None,"1. görselde demir mıknatısa yapışmış, kükürt camda kalmıştır; karışımda maddeler özelliklerini korur.",
  "Isıtmada karışım kızarmış ve farklı görünüşte bir katı oluşmuştur; bu tepkimenin göstergesidir.",
  "Oluşan katı mıknatısa yapışmamaktadır; demir ve kükürt kimyasal olarak birleşerek bileşik oluşturmuştur."],
-"1. fotoğrafta mıknatıs demiri çekmiş, kükürt camda kalmıştır; karışımdaki maddeler özelliklerini korur ve fiziksel yolla ayrılabilir. Isıtmayla demir ve kükürt tepkimeye girmiş, 3. fotoğraftaki siyah katı oluşmuştur. Bu katı mıknatısa yapışmaz; çünkü demir atomları artık kükürt atomlarıyla bağlanarak özellikleri farklı bir bileşik oluşturmuştur. Bileşikteki demir mıknatısla ayrılamaz.","P12")
+"1. görselde mıknatıs demiri çekmiş, kükürt camda kalmıştır; karışımdaki maddeler özelliklerini korur ve fiziksel yolla ayrılabilir. Isıtmayla demir ve kükürt tepkimeye girmiş, 3. görseldeki siyah katı oluşmuştur. Bu katı mıknatısa yapışmaz; çünkü demir atomları artık kükürt atomlarıyla bağlanarak özellikleri farklı bir bileşik oluşturmuştur. Bileşikteki demir mıknatısla ayrılamaz.","P12")
 # 19
 CIZ["P13"]=tablo(["Özellik","Demir + kükürt karışımı","Demir sülfür bileşiği"],
    [["Oluşumu","tozlar karıştırılarak","karışım ısıtılıp tepkime ile"],["Mıknatısa davranışı","demir tanecikleri çekilir","çekilmez"],
@@ -474,7 +474,7 @@ q("dy","grafikli","zor",
 # 30
 GEM["P21"]=("""Two panels side by side, school laboratory, side view, same scale. Panel 1: a digital kitchen scale with a blank dark display; on it a glass conical flask containing clear liquid and a small paper cup of white powder next to the flask on the same scale. Panel 2: the same scale with blank display; the white powder has been poured into the flask, the liquid is foaming strongly with bubbles rising and escaping from the open mouth of the flask; the empty paper cup still on the scale. No people, no text, no numbers on the display.""",["1 · Önce: 185,0 g","2 · Sonra: 181,8 g"])
 q("deney_yorumlama","görselli","orta",
-"Defne, tartının üzerindeki ağzı açık erlende bulunan sirkeye, yine tartıdaki kâğıt bardaktan karbonatı döküyor. Fotoğrafların altında tartıda okunan değerler yazılıdır.\n\n**Defne'nin ölçümlerine göre aşağıdakilerden hangisi doğrudur?**",
+"Defne, tartının üzerindeki ağzı açık erlende bulunan sirkeye, yine tartıdaki kâğıt bardaktan karbonatı döküyor. Görsellerin altında tartıda okunan değerler yazılıdır.\n\n**Defne'nin ölçümlerine göre aşağıdakilerden hangisi doğrudur?**",
 ["Tepkimede oluşan gazın kütlesi en az 3,2 g'dır.","Tepkimede 3,2 g madde yok olmuştur.",
  "Tepkimeye girenlerin kütlesi ürünlerinkinden 3,2 g azdır.","Karbonatın kütlesi 3,2 g'dır."],
 [None,"Madde yok olmaz; azalan 3,2 g, havaya karışan gazın kütlesidir.",
@@ -636,15 +636,15 @@ q("karar","uzun şıklı","kolay",
 # 46
 GEM["P28"]=("""Two panels side by side, straight side view, same scale. Panel 1: a balloon-shaped glass container filled with a pale yellow-green gas next to a small dish holding a shiny soft silver-grey metal lump being cut with a knife (no hands, knife on stand). Panel 2: a white ceramic salt shaker and a small heap of white cubic salt crystals on a dark plate beside a bowl of salad. No people, no text, no numbers.""",["1 · Klor ve sodyum","2 · Sofra tuzu"])
 q("hipotez_sinama","görselli","orta",
-"Bir öğrenci, \"Bir bileşik, onu oluşturan elementlerin özelliklerini taşır.\" hipotezini sınamak istiyor. Öğretmeni, zehirli bir gaz olan klor ile suyla şiddetle tepkimeye giren yumuşak bir metal olan sodyumun tepkimesinden sofra tuzunun oluştuğunu anlatıyor ve fotoğrafları gösteriyor.\n\n**Bu bilgiler hipotez için hangi sonucu destekler?**",
+"Bir öğrenci, \"Bir bileşik, onu oluşturan elementlerin özelliklerini taşır.\" hipotezini sınamak istiyor. Öğretmeni, zehirli bir gaz olan klor ile suyla şiddetle tepkimeye giren yumuşak bir metal olan sodyumun tepkimesinden sofra tuzunun oluştuğunu anlatıyor ve görselleri gösteriyor.\n\n**Bu bilgiler hipotez için hangi sonucu destekler?**",
 ["Hipotez çürütülür; sofra tuzu zehirli değildir ve suyla şiddetli tepkime vermez.",
  "Hipotez desteklenir; sofra tuzu da klor gibi gaz hâlindedir.",
  "Hipotez desteklenir; sofra tuzu da sodyum gibi parlak bir metaldir.",
  "Hipotez sınanamaz; çünkü tuz bir bileşik değildir."],
-[None,"Fotoğrafta tuz beyaz katı kristallerdir; klor gibi gaz değildir.",
+[None,"Görselde tuz beyaz katı kristallerdir; klor gibi gaz değildir.",
  "Tuz parlak bir metal değil, beyaz kristalli bir katıdır.",
  "Sofra tuzu sodyum ve klorun tepkimesiyle oluşan bir bileşiktir."],
-"1. fotoğrafta sarı-yeşil klor gazı ve gümüş renkli yumuşak sodyum, 2. fotoğrafta beyaz tuz kristalleri görülür. Sofra tuzu zehirli değildir, yemeklerde kullanılır ve suda tepkime vermeden çözünür; özellikleri onu oluşturan elementlerden çok farklıdır. Bu durum hipotezi çürütür: bileşikler, elementlerinin özelliklerini taşımaz.","P28")
+"1. görselde sarı-yeşil klor gazı ve gümüş renkli yumuşak sodyum, 2. görselde beyaz tuz kristalleri görülür. Sofra tuzu zehirli değildir, yemeklerde kullanılır ve suda tepkime vermeden çözünür; özellikleri onu oluşturan elementlerden çok farklıdır. Bu durum hipotezi çürütür: bileşikler, elementlerinin özelliklerini taşımaz.","P28")
 # 47
 q("surec_siralama","bağlam","kolay",
 "Bilgisayar dersinde Tuna, hidrojen ile klordan hidrojen klorür oluşumunu anlatan bir animasyon hazırlıyor. Animasyonda dört sahne vardır:\n(K) Hidrojen ve klor molekülleri birbirine çarpıyor.\n(L) Hidrojen klorür molekülleri kapta dolaşıyor.\n(M) Moleküllerdeki bağlar kopuyor, atomlar ayrılıyor.\n(N) Her hidrojen atomu bir klor atomuna bağlanıyor.\nTuna yanlışlıkla animasyonu sondan başa doğru oynatıyor.\n\n**Ekranda sahneler hangi sırayla görülür?**",
@@ -681,12 +681,12 @@ q("veri_yorumlama","tablolu","zor",
 # 50
 GEM["P30"]=("""Two panels side by side, side view, same scale. Panel 1: a glass laboratory apparatus for electrolysis of water: a glass container of water with two upside-down glass tubes standing in it, each tube over a metal electrode, wires connecting the electrodes to a battery; at this moment no gas in the tubes. Panel 2: the same apparatus after some time: gas bubbles rising from both electrodes, the left tube is filled with gas to about two thirds of its height, the right tube only to one third, the water level in the tubes pushed down accordingly. No people, no text, no numbers.""",["1 · Başlangıç","2 · Bir süre sonra"])
 q("neden_sonuc","görselli","zor",
-"Bir laboratuvarda suya elektrik akımı veriliyor; iki tüpte farklı gazlar toplanıyor. Bir su molekülünde iki hidrojen ve bir oksijen atomu bulunur; hidrojen ve oksijen gazları iki atomlu moleküllerden oluşur.\n\n**2. fotoğrafta sol tüpte toplanan gazın, sağ tüptekinin yaklaşık iki katı olmasının nedeni nedir?**",
+"Bir laboratuvarda suya elektrik akımı veriliyor; iki tüpte farklı gazlar toplanıyor. Bir su molekülünde iki hidrojen ve bir oksijen atomu bulunur; hidrojen ve oksijen gazları iki atomlu moleküllerden oluşur.\n\n**2. görselde sol tüpte toplanan gazın, sağ tüptekinin yaklaşık iki katı olmasının nedeni nedir?**",
 ["Su moleküllerinde hidrojen atomu sayısı oksijen atomu sayısının iki katı olduğu için sol tüpte hidrojen toplanmıştır.",
  "Sol tüpteki elektrot daha büyük olduğu için daha çok gaz toplanmıştır.",
  "Su ayrışırken bir miktar oksijen yok olduğu için sağ tüpte daha az gaz toplanmıştır.",
  "Sol tüpte toplanan gaz, suyun buharlaşmasıyla oluşan su buharıdır."],
-[None,"Fotoğrafta elektrotlar özdeştir; fark suyun yapısından kaynaklanır.",
+[None,"Görselde elektrotlar özdeştir; fark suyun yapısından kaynaklanır.",
  "Tepkimede atomlar yok olmaz; oksijen atomları sağ tüpte oksijen molekülü olarak toplanır.",
  "Elektrikle ayrışma kimyasal bir değişimdir; toplanan gazlar hidrojen ve oksijendir, su buharı değildir."],
 "Suyun elektrikle ayrışmasında su molekülleri bozulur ve atomları hidrojen ile oksijen moleküllerine düzenlenir. Her su molekülünde iki hidrojen ve bir oksijen atomu bulunduğundan oluşan hidrojen molekülü sayısı oksijen molekülü sayısının iki katıdır. Bu yüzden sol tüpte toplanan hidrojen gazının hacmi, sağ tüpteki oksijeninkinin yaklaşık iki katıdır.","P30")
@@ -751,8 +751,8 @@ o("veri_yorumlama","zor",
 # O5
 GEM["P35"]=("""Two panels side by side, straight side view, same scale. Panel 1: a shallow white porcelain dish on a tripod over a small blue gas flame, containing a thin layer of shiny reddish-orange copper powder. Panel 2: the same dish after long heating in open air, the powder has turned completely dull black, the flame turned off. No people, no text, no numbers.""",["1 · Isıtmadan önce: 8,0 g","2 · Isıttıktan sonra: 10,0 g"])
 o("neden_sonuc","zor",
-"Bir öğrenci, açık havada porselen kapta bakır tozunu uzun süre ısıtıyor. Tozun rengi kızıldan siyaha dönüyor. Kabın kütlesi çıkarıldığında tozun kütleleri fotoğrafların altında verilmiştir.",
-[("Isıtma sırasında bakır tozunda hangi tür değişim olmuştur? Fotoğraftaki iki gözleme dayanarak açıklayınız.","Kimyasal değişim; tozun rengi kızıldan siyaha dönmüş ve kütlesi 8,0 g'dan 10,0 g'a çıkmıştır. Bakırdan farklı yeni bir madde oluşmuştur.",2,
+"Bir öğrenci, açık havada porselen kapta bakır tozunu uzun süre ısıtıyor. Tozun rengi kızıldan siyaha dönüyor. Kabın kütlesi çıkarıldığında tozun kütleleri görsellerin altında verilmiştir.",
+[("Isıtma sırasında bakır tozunda hangi tür değişim olmuştur? Görseldeki iki gözleme dayanarak açıklayınız.","Kimyasal değişim; tozun rengi kızıldan siyaha dönmüş ve kütlesi 8,0 g'dan 10,0 g'a çıkmıştır. Bakırdan farklı yeni bir madde oluşmuştur.",2,
   "Türü doğru verip yalnız bir gözlemi kullanan cevap 1 puan."),
  ("Tozun kütlesinin artmasını açıklayınız. Bakırla birleşen maddenin kütlesi kaç gramdır?","Bakır, havadaki oksijenle tepkimeye girerek siyah renkli bir bileşik oluşturmuştur; bileşikte bakırın yanında havadan gelen oksijen de vardır. Birleşen oksijen 10,0 − 8,0 = 2,0 g'dır.",3,
   "Oksijenle birleşmeyi açıklayıp kütleyi bulmayan ya da yalnız kütleyi doğru bulan cevap 2 puan; yalnız \"oksijen\" diyen cevap 1 puan."),
@@ -802,7 +802,7 @@ o("deney_tasarimi","zor",
 GEM["P38"]=("""Two panels side by side, straight side view, same scale. Each shows an identical simple equal-arm balance (beam balance) on a stand. Panel 1: on the left pan a fluffy grey ball of steel wool, on the right pan a small brass weight; the beam is perfectly horizontal (balanced). Panel 2: the steel wool on the left pan has been burnt in open air and is now dark brown-black and slightly shrunken; the same brass weight on the right pan; the beam is clearly tilted with the LEFT pan lower. No people, no text, no numbers.""",["1 · Yakmadan önce","2 · Yaktıktan sonra"])
 o("deney_yorumlama","orta",
 "Eşit kollu bir terazinin sol kefesine çelik yünü, sağ kefesine bir ağırlık konuyor ve terazi dengeleniyor. Ardından çelik yünü kefede açık havada yakılıyor.",
-[("2. fotoğrafta terazinin sola yatmasının neyi gösterdiğini yazınız.","Yanma sonunda sol kefedeki maddenin kütlesi artmıştır.",1,
+[("2. görselde terazinin sola yatmasının neyi gösterdiğini yazınız.","Yanma sonunda sol kefedeki maddenin kütlesi artmıştır.",1,
   "Bu madde tam ya da sıfır puanlanır."),
  ("Çelik yünündeki kütle artışının nedenini açıklayınız.","Çelik yünündeki demir havadaki oksijenle tepkimeye girerek yeni bir bileşik oluşturmuştur; havadan gelen oksijen atomları da kefedeki maddeye katıldığı için kütle artmıştır.",3,
   "Oksijenle birleşmeyi yazıp yeni bileşik oluştuğunu belirtmeyen cevap 2 puan; yalnız \"oksijen eklendi\" diyen cevap 1 puan."),
@@ -830,7 +830,7 @@ o("model_benzetme","kolay",
 # O12 — deney tasarlatan
 GEM["P40"]=("""One panel: materials on a classroom table seen from slightly above: a small digital scale with a blank display, a short white candle on a small metal tray, a tall clear glass jar large enough to cover the candle and tray, a box of matches, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
 o("deney_tasarimi","zor",
-"Yanma tepkimesinde de kütlenin korunduğunu göstermek isteyen bir öğrenci, fotoğraftaki malzemeleri kullanacaktır.",
+"Yanma tepkimesinde de kütlenin korunduğunu göstermek isteyen bir öğrenci, görseldeki malzemeleri kullanacaktır.",
 [("Deneyin adımlarını sırasıyla yazınız.","1) Tepsiyi, mumu ve cam kavanozu birlikte tartmak. 2) Mumu yakıp hemen kavanozla tepsinin üzerine kapatmak. 3) Mum sönene kadar beklemek. 4) Düzeneği açmadan yeniden tartmak ve iki değeri karşılaştırmak.",3,
   "Kapalı düzenekte önce ve sonra tartmayı içeren ama kavanozun da ilk tartıma katılmasını belirtmeyen cevap 2 puan; yalnız mumu yakıp tartmayı anlatan cevap 1 puan."),
  ("Deney kavanoz kullanılmadan yapılsaydı tartıda okunan değerin nasıl değişeceğini nedeniyle yazınız.","Azalırdı; mumun yanmasıyla oluşan karbondioksit ve su buharı havaya karışır ve tartılmaz.",2,

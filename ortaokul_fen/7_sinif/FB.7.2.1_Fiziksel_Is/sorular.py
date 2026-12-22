@@ -678,11 +678,11 @@ q("veri yorumlama","grafikli","zor",
 # 40
 GEM["P34"]=("""Single wide view of a long school corridor floor, seen from the side. Three identical toy cars stand side by side behind one common start line (a strip of tape on the floor) on the left. In front of each car, along its own lane, a small triangular flag on a stand marks the finish point: the flag of the top lane is near the start line, the flag of the middle lane is about twice as far, and the flag of the bottom lane is about three times as far. Each car has an identical spring scale (force meter) hooked to its front, lying on the floor pointing toward its flag. No people. No text, letters or numbers; leave an empty band under the image.""",[])
 q("hipotez sınama","görselli","kolay",
-"Barış, üç özdeş oyuncak arabayı aynı büyüklükteki kuvvetle, şeritlerindeki bayraklara kadar çekecek ve her arabaya yaptığı işi hesaplayacak. Hazırladığı düzenek fotoğraflandı.\n\n**Barış'ın düzeneğiyle hangi hipotez sınanabilir?**",
+"Barış, üç özdeş oyuncak arabayı aynı büyüklükteki kuvvetle, şeritlerindeki bayraklara kadar çekecek ve her arabaya yaptığı işi hesaplayacak. Hazırladığı düzenek görselde gösterilmiştir.\n\n**Barış'ın düzeneğiyle hangi hipotez sınanabilir?**",
 ["Kuvvet aynıyken yer değiştirme arttıkça yapılan iş artar.","Arabanın kütlesi arttıkça yapılan iş artar.",
  "Yüzey pürüzlüleştikçe yapılan iş artar.","Araba hızlandıkça yapılan iş azalır."],
 [None,"Arabalar özdeştir; kütle bu düzenekte değişmemektedir.","Üç araba da aynı koridor zemininde çekilmektedir; yüzey sabittir.","Düzenekte hız ölçülmemektedir; ayrıca iş hıza bağlı değildir."],
-"Fotoğrafta üç araba aynı başlangıç çizgisinden başlamakta, bayraklar ise farklı uzaklıklarda durmaktadır; değiştirilen değişken yer değiştirmedir. Arabalar özdeş, zemin aynı ve kuvvet aynı olduğu için bu düzenek yalnız yer değiştirmenin işe etkisini sınar. 'Kütle' çeldiricisi, düzenekte sabit tutulan bir değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
+"Görselde üç araba aynı başlangıç çizgisinden başlamakta, bayraklar ise farklı uzaklıklarda durmaktadır; değiştirilen değişken yer değiştirmedir. Arabalar özdeş, zemin aynı ve kuvvet aynı olduğu için bu düzenek yalnız yer değiştirmenin işe etkisini sınar. 'Kütle' çeldiricisi, düzenekte sabit tutulan bir değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
 
 # 41
 T.append({'tip': 'hipotez sınama',
@@ -842,12 +842,12 @@ T.append({'tip': 'süreç sıralama',
 # O1 — deney tasarlatan
 GEM["P42"]=("""Single top-down view of materials laid out on a white laboratory table, each object separate with space around it: a wooden block with a small metal hook screwed into one end; a long smooth wooden board; a spring scale (force meter) with a hook; a one-metre wooden metre stick; a roll of masking tape; three identical small sand bags. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","orta",
-"Fen kulübünden Tülin, 'Kuvvet aynı kalırken yer değiştirme artarsa yapılan iş nasıl değişir?' sorusunu araştırmak istiyor. Kulüp dolabından aldığı malzemeler fotoğraflandı.",
+"Fen kulübünden Tülin, 'Kuvvet aynı kalırken yer değiştirme artarsa yapılan iş nasıl değişir?' sorusunu araştırmak istiyor. Kulüp dolabından aldığı malzemeler görselde gösterilmiştir.",
 [("Tülin'in araştırması için sınanabilir bir hipotez yazınız.","Takoz aynı kuvvetle çekildiğinde yer değiştirme arttıkça takoza yapılan iş artar.",2,
   "İş ile yer değiştirme arasındaki ilişkinin yönünü verip kuvvetin sabit tutulacağını belirtmeyen cevap 1 puan alır."),
- ("Fotoğraftaki malzemelere göre deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: takozun çekildiği uzaklık (yer değiştirme). Bağımlı: takoza yapılan iş. Kontrol: takozun kendisi ve üzerindeki kum torbası sayısı (dolayısıyla çekme kuvveti), tahtanın yüzeyi, dinamometrenin yatay tutulması.",4,
+ ("Görseldeki malzemelere göre deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: takozun çekildiği uzaklık (yer değiştirme). Bağımlı: takoza yapılan iş. Kontrol: takozun kendisi ve üzerindeki kum torbası sayısı (dolayısıyla çekme kuvveti), tahtanın yüzeyi, dinamometrenin yatay tutulması.",4,
   "Bağımsız değişkeni yer değiştirme olarak yazan 1 puan, bağımlı değişkeni iş olarak yazan 1 puan alır; kontrol değişkenlerinden en az ikisini (aynı takoz/kum torbası sayısı, aynı yüzey, kuvvetin yatay uygulanması) yazan 2 puan, yalnız birini yazan 1 puan alır."),
- ("Deneyin adımlarını sırasıyla yazınız ve işi nasıl hesaplayacağınızı belirtiniz.","1) Başlangıç noktasını bantla işaretlemek. 2) Takozu dinamometreyle yatay ve sabit hızla çekip dinamometredeki değeri okumak. 3) Takozu 0,5 m, 1 m ve 1,5 m çekip her seferinde yolu metreyle ölçmek. 4) Her deneme için iş = kuvvet × yer değiştirme hesabını yapıp sonuçları tabloya yazmak.",4,
+ ("Deneyin adımlarını sırasıyla yazınız ve işi nasıl hesaplayacağınızı belirtiniz.","1) Başlangıç noktasını bantla işaretlemek. 2) Takozu dinamometreyle yatay ve sabit hızla çekip dinamometredeki değeri okumak. 3) Takozu 0,25 m, 0,5 m ve 0,75 m çekip her seferinde yolu metreyle ölçmek. 4) Her deneme için iş = kuvvet × yer değiştirme hesabını yapıp sonuçları tabloya yazmak.",4,
   "Uzaklığın değiştirildiği ve kuvvetin ölçüldüğü adımlar doğru sıralanmış ama iş hesabı (kuvvet × yer değiştirme) yazılmamışsa 2 puan; yalnız 'takozu çekip ölçerim' düzeyinde kalan cevap 1 puan alır.")],"P42")
 
 # O2
@@ -935,7 +935,7 @@ O.append({'tip': 'hesaplama-yorum',
 GEM["P47"]=("""Single top-down view of materials laid out on a white laboratory table, each object separate: one wooden block with a small metal hook; three equal-size flat boards lying side by side, the first covered with coarse sandpaper, the second covered with carpet, the third covered with a smooth glass sheet; a spring scale (force meter); a measuring tape; a roll of masking tape. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 O.append({'tip': 'deney tasarımı',
  'z': 'zor',
- 'k': "Yunus, 'Bir takoz farklı yüzeylerde aynı uzaklığa çekildiğinde takoza yapılan iş değişir mi?' sorusunu araştırmak istiyor. Hazırladığı malzemeler fotoğraflandı.",
+ 'k': "Yunus, 'Bir takoz farklı yüzeylerde aynı uzaklığa çekildiğinde takoza yapılan iş değişir mi?' sorusunu araştırmak istiyor. Hazırladığı malzemeler görselde gösterilmiştir.",
  'p': [("Yunus'un deneyindeki bağımsız, bağımlı ve kontrol değişkenlerini yazınız.",
         'Bağımsız: yüzeyin cinsi (zımpara, halı, cam). Bağımlı: takoza yapılan iş (ölçülen kuvvet ile uzaklıktan hesaplanır). Kontrol: aynı takoz, aynı çekme uzaklığı, '
         'dinamometrenin yatay tutulması, sabit hızla çekme.',

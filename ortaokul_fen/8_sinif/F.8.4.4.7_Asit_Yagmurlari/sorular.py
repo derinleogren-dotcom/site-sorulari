@@ -732,7 +732,7 @@ def o(tip,z,k,p,g=None):
 # O1 — deney tasarlatan
 GEM["P36"]=("""One panel: school laboratory materials laid out neatly on a white table, seen from slightly above, all clearly separated. Six equal-sized white chalk pieces in a row; four identical empty glass beakers; a bottle of white vinegar; a jug of tap water; a graduated measuring cylinder; a small digital kitchen scale; a strip pack of pH indicator paper with its colour chart card (colour squares only, no numbers); a pair of safety goggles. No people, no text, no numbers, no readable labels.""",[])
 o("deney_tasarimi","orta",
-"Laboratuvarda çalışan İrem'e, yağmurun asitliğinin tarihî yapılardaki aşınmaya etkisini araştırması için fotoğraftaki malzemeler veriliyor. Tebeşirin mermerle aynı ana maddeden oluştuğu biliniyor.",
+"Laboratuvarda çalışan İrem'e, yağmurun asitliğinin tarihî yapılardaki aşınmaya etkisini araştırması için görseldeki malzemeler veriliyor. Tebeşirin mermerle aynı ana maddeden oluştuğu biliniyor.",
 [("Bu araştırma için sınanabilir bir hipotez yazınız.","Örnek: Sirke oranı artırılarak pH'ı düşürülen çözeltilerde bekletilen tebeşir parçaları daha fazla kütle kaybeder.",2,
   "Asitlik (pH) ile aşınma arasında ilişki kurup ilişkinin yönünü belirtmeyen cevap 1 puan."),
  ("Malzemeleri kullanarak deneyin adımlarını yazınız.","1) Su ve sirkeyi farklı oranlarda karıştırıp dört beherde farklı pH'ta eşit hacimli çözeltiler hazırlamak ve pH kâğıdıyla pH'larını belirlemek (birinde yalnız su). 2) Eşit kütleli tebeşirleri tartıp her behere birer tane koymak. 3) Aynı süre bekletip tebeşirleri çıkarmak, kurutup yeniden tartmak. 4) Kütle kayıplarını tabloya yazıp karşılaştırmak.",4,
@@ -795,7 +795,7 @@ o("karsilastirma","orta",
 # O6 — deney tasarlatan
 GEM["P41"]=("""One panel: materials for a seed germination experiment laid out neatly on a white table, seen from slightly above, clearly separated. Five identical empty glass petri dishes in a row; a stack of white cotton pads; a small paper bag with wheat seeds spilling a few seeds; a bottle of white vinegar; a jug of tap water; a graduated measuring cylinder; a dropper; a strip pack of pH indicator paper with its colour chart card (colour squares only); a roll of masking tape and a marker pen. No people, no text, no numbers, no readable labels.""",[])
 o("deney_tasarimi","zor",
-"Ziraat mühendisi olmak isteyen Talha, asit yağmurlarının tarım ürünlerine etkisini araştırmak için fotoğraftaki malzemelerle bir çimlenme deneyi tasarlayacaktır.",
+"Ziraat mühendisi olmak isteyen Talha, asit yağmurlarının tarım ürünlerine etkisini araştırmak için görseldeki malzemelerle bir çimlenme deneyi tasarlayacaktır.",
 [("Talha'nın araştırma sorusunu ve bu soruya uygun bir hipotez yazınız.","Soru: Sulama suyunun asitliği buğday tohumlarının çimlenmesini nasıl etkiler? Hipotez: Sulama suyunun pH'ı düştükçe çimlenen tohum sayısı azalır.",2,
   "Soruyu ya da hipotezi doğru yazıp diğerini yazmayan ya da hipotezi yönsüz yazan cevap 1 puan."),
  ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: sulama suyunun pH'ı. Bağımlı: bir hafta sonra çimlenen tohum sayısı. Kontrol: tohumun türü ve sayısı, pamuğun miktarı, verilen su miktarı, ışık ve sıcaklık.",3,

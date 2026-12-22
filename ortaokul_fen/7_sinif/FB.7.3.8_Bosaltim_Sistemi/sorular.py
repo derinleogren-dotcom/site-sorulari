@@ -326,7 +326,7 @@ t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="I ve
   coz="Böbrekler kanı süzer; kandaki üre, fazla su ve tuz idrara geçer (I). Terleme sırasında deriden su ve tuz atılır (III). İdrarı böbrekten idrar kesesine taşıyan yapı üreterdir; üretra ise idrarı keseden vücut dışına atar, bu yüzden II yanlıştır. 'I ve II' çeldiricisi, üreter ile üretrayı karıştıran öğrenciyi yakalar.")
 
 t(tip="varsayım",kalip="görselli",z="zor",g="P08",
-  k="Fen öğretmeni Deniz Hanım, sınıftaki boşaltım sistemi modelinin sol pipetine bir mandal takarak pipeti kapattı. Ardından öğrencilerine \"Gerçek bir vücutta bu durum yaşansaydı ne olurdu?\" diye sordu.\n\n**Mandal takılmış modelin temsil ettiği durum gerçek vücutta yaşansaydı aşağıdakilerden hangisi beklenirdi?**",
+  k="Fen öğretmeni Deniz Hanım, sınıftaki boşaltım sistemi modelinin sol pipetine bir mandal takarak pipeti kapattı. Ardından öğrencilerine \"Gerçek bir vücutta bu durum yaşansaydı ne olurdu?\" diye sordu. (Modelin solu ve sağı, resme bakan kişiye göredir.)\n\n**Mandal takılmış modelin temsil ettiği durum gerçek vücutta yaşansaydı aşağıdakilerden hangisi beklenirdi?**",
   s=["Sol böbrekte oluşan idrar keseye ulaşamaz, sağ böbrekten keseye idrar akışı sürerdi.",
      "İki böbrekten de idrar kesesine idrar akışı tamamen dururdu.",
      "Sol böbrekte oluşan idrar, sağ üreter yoluyla idrar kesesine ulaşırdı.",
@@ -728,14 +728,14 @@ def o(**k): O.append(k)
 o(tip="yapı-görev",z="kolay",g="P37",
   k="Bilim şenliğindeki bir standda boşaltım sistemini gösteren bir şema sergilendi. Şemadaki bazı yapılar işaretlerle gösterildi ve ziyaretçilerden bu yapıları tanımaları istendi.",
   p=[("Yıldız, üçgen, daire ve kare ile gösterilen yapıların adlarını yazınız.",
-      "Yıldız: böbrek (sol böbrek); üçgen: üreter; daire: idrar kesesi; kare: üretra.",4,
+      "Yıldız: böbrek; üçgen: üreter; daire: idrar kesesi; kare: üretra.",4,
       "Her doğru adlandırma 1 puandır; üreter ile üretranın yerini karıştıran öğrenci diğer ikisini doğru yazdıysa 2 puan alır."),
      ("Daireyle gösterilen yapının görevini ve bu görevi yapabilmesini sağlayan özelliğini açıklayınız.",
       "İdrar kesesi, üreterlerle gelen idrarı bir süre depolar. Duvarı esnek ve kaslı olduğu için idrar biriktikçe genişler, boşaldığında küçülür.",3,
       "Yalnız 'idrarı depolar' yazıp esneklik ya da kaslı yapıdan söz etmeyen öğrenciye 2 puan; görevi 'idrar üretir' diye yazana puan verilmez."),
      ("Üçgenle gösterilen yapı tıkanırsa, yıldızla gösterilen yapıda oluşan idrar nasıl etkilenir? Açıklayınız.",
-      "Sol üreter tıkanırsa sol böbrekte oluşan idrar idrar kesesine ulaşamaz; sağ böbrekte oluşan idrar ise kendi üreteriyle keseye taşınmaya devam eder.",3,
-      "Sol böbrekteki idrarın keseye ulaşamayacağını yazıp sağ tarafın çalışmayı sürdürdüğünü belirtmeyen öğrenciye 2 puan; 'bütün idrar durur' yazana 1 puan verilir.")])
+      "Bir üreter tıkanırsa o taraftaki böbrekte oluşan idrar, idrar kesesine ulaşamaz; öteki böbrekte oluşan idrar ise kendi üreteriyle keseye taşınmaya devam eder.",3,
+      "O taraftaki idrarın keseye ulaşamayacağını yazıp öteki tarafın çalışmayı sürdürdüğünü belirtmeyen öğrenciye 2 puan; 'bütün idrar durur' yazana 1 puan verilir.")])
 
 o(tip="veri analizi",z="orta",g="P38",
   k="Bir hastane laboratuvarının eğitim amaçlı hazırladığı tabloda; böbreğe atardamarla giren kandan, böbrekten toplardamarla çıkan kandan ve üreterdeki idrardan alınan örneklerdeki bazı maddeler karşılaştırıldı.",
@@ -896,7 +896,7 @@ o(tip="örnek olay",z="orta",g="P47",
       "Kalan tek böbrek, iki böbreğin yaptığı süzme işini üstlenir. Şemada kalan böbreğin büyümüş olması, bu böbreğin daha fazla iş yapacak biçimde uyum sağladığını gösterir. Böylece kandaki üre, fazla su ve tuz yine idrarla atılabilir.",4,
       "Tek böbreğin işi üstlendiğini yazıp şemadaki büyümeye değinmeyen öğrenciye 2 puan; 'deri böbreğin işini yapar' diye açıklayana puan verilmez."),
      ("Ali Bey'in tek böbreğinde oluşan idrarın vücut dışına atılana kadar izlediği yolu yazınız.",
-      "Sağ böbrek → sağ üreter → idrar kesesi → üretra → vücut dışı.",3,
+      "Böbrek → üreter → idrar kesesi → üretra → vücut dışı.",3,
       "Yolu doğru yazıp üreterin tek olduğunu belirtmeyen öğrenciye de tam puan verilir; üreter ile üretrayı karıştırana 1 puan verilir.")],kurgu="KG2",islev="Öğrenci iki kişinin böbrek ve üreter sayısı bilgisini yalnız görselden alır.")
 
 o(tip="varsayım",z="zor",

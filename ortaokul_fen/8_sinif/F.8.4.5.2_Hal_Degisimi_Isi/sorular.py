@@ -695,7 +695,7 @@ def o(tip,z,k,p,g=None):
 
 GEM["P74"]=("""One photorealistic panel, slightly from above, a white school lab bench: exactly THREE identical glass beakers containing only crushed ice at three clearly different amounts (left: one quarter full, centre: half full, right: three quarters full), standing in a row NEXT TO three identical small electric hot plates that are switched off; also a digital kitchen scale with a blank display, a digital stopwatch with a blank display, a glass stirring rod and one glass thermometer without readable marks. The ice is not melting yet; no water in the beakers. No people, no text, no numbers, no letters.""",[])
 o("deney_tasarimi","orta",
-"Soğuk hava deposunda buz kalıplarının neden farklı sürelerde eridiğini merak eden Kadir, okul laboratuvarında fotoğraftaki malzemeleri hazırlıyor. Beherlerdeki buzların hepsi erime sıcaklığındadır.",
+"Soğuk hava deposunda buz kalıplarının neden farklı sürelerde eridiğini merak eden Kadir, okul laboratuvarında görseldeki malzemeleri hazırlıyor. Beherlerdeki buzların hepsi erime sıcaklığındadır.",
 [("Kadir'in bu malzemelerle araştırabileceği sınanabilir bir araştırma sorusu yazınız.","Örnek: Buzun kütlesi arttıkça tamamen erimesi için geçen süre (gereken ısı) nasıl değişir?",2,
   "Kütleye değinip ölçülecek niceliği (süre ya da ısı) belirtmeyen soru 1 puan."),
  ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: buzun kütlesi. Bağımlı: buzun tamamen erimesi için geçen süre. Kontrol: maddenin cinsi, buzun ilk sıcaklığı (0 °C), buz parçalarının büyüklüğü, ısıtıcıların gücü, beherlerin cinsi.",3,

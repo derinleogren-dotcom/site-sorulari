@@ -371,7 +371,7 @@ s=["Tohumların yaklaşık yarısı sarı, yarısı yeşil olurdu.",
 cel=[None,"Tepsideki sonuç sarı atanın saf döl (SS) olmasıyla açıklanır; ata melez olsaydı yarısı s geni aktarırdı.",
      "Dörtte bir oranı iki melez atanın (Ss × Ss) çaprazlanmasında beklenir; burada atalardan biri yeşildir.",
      "Melez ata gametlerinin yarısına S geni verir; bu gametlerden oluşan tohumlar sarı olur."],
-coz="Tepsideki dört baklada 24 tohumun hepsi sarıdır; bu, sarı atanın her yavruya S verdiğini, yani saf döl (SS) olduğunu gösterir. Sarı ata melez (Ss) olsaydı Ss × ss çaprazlamasında yavruların yarısı Ss (sarı), yarısı ss (yeşil) olurdu. Dörtte bir seçeneği en güçlü çeldiricidir; bu oran iki melez ata için geçerlidir.")
+coz="Tepsideki dört baklada 24 tohumun hepsi sarıdır; bu, sarı atanın her yavruya S verdiğini, yani saf döl (SS) olduğunu güçlü biçimde destekler. Sarı ata melez (Ss) olsaydı Ss × ss çaprazlamasında yavruların yarısı Ss (sarı), yarısı ss (yeşil) olurdu. Dörtte bir seçeneği en güçlü çeldiricidir; bu oran iki melez ata için geçerlidir.")
 # 19
 GEM["P17"]=("""One panel, a cosy rabbit hutch with straw on the floor, side view. Two adult rabbits stand at the back: both have completely BLACK fur. In front of them four young rabbits (kits) sit in a row: the first, second and fourth kits have completely black fur, the third kit has completely WHITE fur with pink eyes. All rabbits are of the same breed and body shape; the kits are clearly smaller than the adults. No people, no text, no numbers.""",["Anne ve baba tavşanlar arkada, yavrular önde"])
 t(tip="deney_yorumlama",kalip="görselli",z="kolay",g="P17",
@@ -645,7 +645,7 @@ s=["%50","%0","%25","%100"],
 cel=[None,"Ön sıradaki bitkiler melezdir (Mm); gametlerinin yarısı m taşır ve beyaz yavrular oluşabilir.",
      "%25, iki melez bitki çaprazlandığında beklenen orandır; burada atalardan biri beyazdır.",
      "Ön sıradaki bitki her yavruya m vermez; yarısına M gen geçer ve bu yavrular mor olur."],
-coz="Seradaki ön sıradaki sekiz yavrunun hepsi mor çiçeklidir; beyaz atadan m geni aldıkları hâlde mor oldukları için mor ata saf döldür (MM) ve yavruların hepsi melezdir (Mm). Mm × mm çaprazlamasında yavruların yarısı Mm (mor), yarısı mm (beyaz) olur; beyaz oranı %50'dir. %25 seçeneği, iki melez atanın çaprazlanmasıyla karıştıran öğrencinin seçimidir.")
+coz="Seradaki ön sıradaki sekiz yavrunun hepsi mor çiçeklidir; beyaz atadan m geni aldıkları hâlde mor olmaları, mor atanın saf döl (MM) olduğunu güçlü biçimde destekler. Mor yavruların hepsi melezdir (Mm); çünkü beyaz atadan m geni almışlardır. Mm × mm çaprazlamasında yavruların yarısı Mm (mor), yarısı mm (beyaz) olur; beyaz oranı %50'dir. %25 seçeneği, iki melez atanın çaprazlanmasıyla karıştıran öğrencinin seçimidir.")
 # 43
 
 def _kocan():

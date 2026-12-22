@@ -582,7 +582,7 @@ q("surec_siralama","görselli","zor",
 # 34
 GEM["P25"]=("""Two panels side by side showing close-ups of two identical steel plates welded together along a straight seam, straight top view, same scale. Panel 1: a welder's torch with a thin blue flame over the seam, a grey gas cylinder with a hose beside the plates; the finished part of the weld seam is smooth, shiny and silvery, evenly rippled. Panel 2: the same kind of plates welded without any gas cylinder; the weld seam is rough, dark brown-black, full of small holes and bubbles, and flaky. No people's faces, no text, no numbers.""",["1","2"])
 q("neden_sonuc","görselli","orta",
-"Bir kaynak atölyesinde usta, aynı çelik levhaları önce tüpten argon gazı vererek, sonra gaz vermeden birleştiriyor ve iki kaynak dikişini çırağına gösteriyor.\n\n**Fotoğraflardaki dikişlerin farklı olmasının nedeni aşağıdakilerden hangisidir?**",
+"Bir kaynak atölyesinde usta, aynı çelik levhaları önce tüpten argon gazı vererek, sonra gaz vermeden birleştiriyor ve iki kaynak dikişini çırağına gösteriyor.\n\n**Görsellerdeki dikişlerin farklı olmasının nedeni aşağıdakilerden hangisidir?**",
 ["1. kaynakta argon, eriyen metalin havadaki oksijenle tepkimeye girmesini önlemiştir.",
  "1. kaynakta argon, eriyen metalle tepkimeye girerek onu parlatmıştır.",
  "2. kaynakta havadaki argon fazla geldiği için dikiş kararmıştır.",
@@ -590,7 +590,7 @@ q("neden_sonuc","görselli","orta",
 [None,"Argon bir soygazdır; metalle tepkimeye girmez. Dikişi parlak tutan, tepkimenin önlenmesidir.",
  "Kararmanın nedeni havadaki oksijenin eriyen metalle tepkimeye girmesidir; argon tepkimeye yol açmaz.",
  "Bir element başka bir sınıftaki elemente dönüşmez; kararma oksijenle oluşan tepkimeden kaynaklanır."],
-"1. fotoğraftaki dikiş parlak ve düzgün, 2. fotoğraftaki dikiş koyu renkli ve gözeneklidir. Kaynak sırasında eriyen metal havadaki oksijenle kolayca tepkimeye girer; tüpten verilen argon eriyik metalin çevresini kaplayıp havayı uzaklaştırır. Argonun kendisi soygaz olduğu için tepkimeye girmez; B seçeneği argonun asıl işlevini tersine çevirir.","P25")
+"1. görseldeki dikiş parlak ve düzgün, 2. görseldeki dikiş koyu renkli ve gözeneklidir. Kaynak sırasında eriyen metal havadaki oksijenle kolayca tepkimeye girer; tüpten verilen argon eriyik metalin çevresini kaplayıp havayı uzaklaştırır. Argonun kendisi soygaz olduğu için tepkimeye girmez; B seçeneği argonun asıl işlevini tersine çevirir.","P25")
 # 35
 CIZ["P26"]=tablo(["Malzeme","Element sınıfı","Elektrik iletkenliği","Işığa duyarlılığı"],
    [["Bakır","metal","çok iyi","yok"],["Silisyum","yarı metal","ara düzeyde, ışıkta artar","var"],
@@ -646,15 +646,15 @@ q("hata_bulma","tablolu","kolay",
 # 40
 GEM["P71"]=("""Two panels side by side on a white laboratory table, straight side view, same scale. Panel 1: a simple electric circuit with one battery in a holder, wires, one small light bulb and two crocodile clips; a thin dark grey pencil lead rod (graphite) is held between the two clips and the bulb is clearly glowing. Panel 2: an identical dark grey pencil lead rod lies on a small steel block, broken into several short pieces with some fine grey powder, a small hammer resting beside it. No wooden pencil body, no hands, no people, no chemical symbols, no text, no numbers, no letters.""",["1","2"])
 q("deney_yorumlama","görselli","zor",
-"Poyraz, arkadaşının \"Elektriği ileten her element metaldir.\" sözünü sınamak istiyor. Bu iş için kurşun kalemin içindeki gri ucu kullanıyor. Kalem ucunun büyük bölümü, periyodik tabloda basamaklı çizginin sağında bulunan karbon elementidir. Poyraz uçla iki deneme yapıyor.\n\n**Fotoğraflardaki sonuçlar arkadaşının sözü hakkında ne gösterir?**",
+"Poyraz, arkadaşının \"Elektriği ileten her element metaldir.\" sözünü sınamak istiyor. Bu iş için kurşun kalemin içindeki gri ucu kullanıyor. Kalem ucunun büyük bölümü, periyodik tabloda basamaklı çizginin sağında bulunan karbon elementidir. Poyraz uçla iki deneme yapıyor.\n\n**Görsellerdeki sonuçlar arkadaşının sözü hakkında ne gösterir?**",
 ["Söz yanlıştır; karbon elektriği iletir ama metal gibi yassılaşmayan bir ametaldir.",
  "Söz doğrudur; karbon elektriği iletir ve metal gibi dövülünce yassılaşır.",
  "Söz doğrudur; karbon elektriği iletmez ve ametal gibi dövülünce kırılır.",
  "Söz yanlıştır; karbon elektriği iletir ama tepkimeye girmeyen bir soygazdır."],
-[None,"2. fotoğrafta kalem ucu yassılaşmamış, parçalara ayrılmıştır; metal davranışı göstermemiştir.",
- "1. fotoğrafta devredeki ampul yanmaktadır; kalem ucu elektriği iletmiştir.",
+[None,"2. görselde kalem ucu yassılaşmamış, parçalara ayrılmıştır; metal davranışı göstermemiştir.",
+ "1. görselde devredeki ampul yanmaktadır; kalem ucu elektriği iletmiştir.",
  "Karbon oda koşulunda katıdır ve 14. gruptadır; soygazlar ise 18. gruptaki gazlardır."],
-"1. fotoğrafta ampulün yanması kalem ucundaki karbonun elektriği ilettiğini, 2. fotoğrafta ucun parçalanması ise kırılgan olduğunu gösterir. Karbon basamaklı çizginin sağında yer alan bir ametaldir. Elektriği ileten bir ametal bulunduğuna göre arkadaşının genellemesi yanlıştır. Bir elementin sınıfı tek özelliğe değil, özelliklerin bütününe bakılarak belirlenir.","P71",kurgu="KG10",islev="Öğrenci ampulün yanması ve ucun kırılması bilgisini yalnız görselden alır.")
+"1. görselde ampulün yanması kalem ucundaki karbonun elektriği ilettiğini, 2. görselde ucun parçalanması ise kırılgan olduğunu gösterir. Karbon basamaklı çizginin sağında yer alan bir ametaldir. Elektriği ileten bir ametal bulunduğuna göre arkadaşının genellemesi yanlıştır. Bir elementin sınıfı tek özelliğe değil, özelliklerin bütününe bakılarak belirlenir.","P71",kurgu="KG10",islev="Öğrenci ampulün yanması ve ucun kırılması bilgisini yalnız görselden alır.")
 
 # 41
 CIZ["P30"]=tablo(["Örnek","Bükülünce","Kesit yüzeyi","Ampul testi"],
@@ -762,8 +762,8 @@ def o(tip,z,k,p,g=None):
 # O1 — deney tasarlatan
 GEM["P35"]=("""One panel: laboratory materials laid out neatly on a white table, seen from slightly above. Left: a simple circuit kit consisting of one battery in a holder, one small light bulb in a holder, and three insulated wires ending in two crocodile clips. Middle: a small steel hammer and a small steel anvil block. Right: four unlabelled element samples of the same size in four small identical glass dishes: a dull grey rod, a shiny grey strip, a small shiny dark-grey crystal piece, and a dull pale yellow lump. Also a pair of safety goggles and protective gloves. No people, no text, no numbers.""",["Devre takımı","Çekiç ve örs","Dört örnek"])
 o("deney_tasarimi","orta",
-"Bir laboratuvar teknisyeni, etiketleri kaybolmuş dört element örneğinin hangilerinin metal olduğunu belirlemek istiyor. Kullanabileceği malzemeler fotoğrafta gösterilmiştir.",
-[("Örneklerin metal olup olmadığını anlamak için fotoğraftaki malzemelerle yapılabilecek iki test yazınız ve her testte neyi gözleyeceğinizi belirtiniz.","1) Devre testi: Örneği iki kıskacın arasına bağlayıp ampulün ışık verip vermediğini gözlemek. 2) Çekiç testi: Örneği örs üzerinde dövüp kırılmadan yassılaşıp yassılaşmadığını gözlemek.",3,
+"Bir laboratuvar teknisyeni, etiketleri kaybolmuş dört element örneğinin hangilerinin metal olduğunu belirlemek istiyor. Kullanabileceği malzemeler görselde gösterilmiştir.",
+[("Örneklerin metal olup olmadığını anlamak için görseldeki malzemelerle yapılabilecek iki test yazınız ve her testte neyi gözleyeceğinizi belirtiniz.","1) Devre testi: Örneği iki kıskacın arasına bağlayıp ampulün ışık verip vermediğini gözlemek. 2) Çekiç testi: Örneği örs üzerinde dövüp kırılmadan yassılaşıp yassılaşmadığını gözlemek.",3,
   "İki testi doğru yazıp yalnız birinde gözlenecek sonucu belirten cevap 2 puan; yalnız bir testi gözlemiyle birlikte yazan cevap 1 puan."),
  ("Devre testinde sonuçların karşılaştırılabilir olması için hangi değişkenler sabit tutulmalıdır? İki tanesini yazınız.","Aynı pil, aynı ampul ve kablolar kullanılmalı; örneklerin boyu ve kalınlığı birbirine yakın olmalı; kıskaçlar örneklere aynı uzaklıktan bağlanmalıdır.",2,
   "Sabit tutulması gereken değişkenlerden yalnız birini yazan cevap 1 puan."),
@@ -783,7 +783,7 @@ o("karsilastirma","orta",
 GEM["P37"]=("""Three panels side by side showing tests on three different solid element samples of equal size, straight side view, same scale. Panel 1: a shiny reddish metal strip connected between two crocodile clips of a battery-and-bulb circuit; the bulb is glowing brightly. Panel 2: a shiny dark blue-grey crystalline piece connected in an identical circuit; the bulb glows only dimly. Panel 3: a dull pale yellow lump connected in an identical circuit; the bulb is completely dark. All three circuits use identical batteries, bulbs and wires. No people, no text, no numbers.""",["1","2","3"])
 o("deney_yorumlama","kolay",
 "Bir öğrenci, aynı boyuttaki üç element örneğini özdeş devrelere bağlayarak ampullerin durumunu gözlemliyor.",
-[("Fotoğraflardaki ampullerin durumuna göre örnekleri elektrik iletkenliği bakımından çoktan aza sıralayınız.","1 > 2 > 3. 1. örnekte ampul parlak, 2. örnekte sönük yanmış, 3. örnekte hiç yanmamıştır.",2,
+[("Görsellerdeki ampullerin durumuna göre örnekleri elektrik iletkenliği bakımından çoktan aza sıralayınız.","1 > 2 > 3. 1. örnekte ampul parlak, 2. örnekte sönük yanmış, 3. örnekte hiç yanmamıştır.",2,
   "Sıralamayı doğru verip ampullerin durumunu gerekçe olarak göstermeyen cevap 1 puan."),
  ("Her örneğin hangi sınıfta olabileceğini gözleme dayanarak yazınız.","1: metal (parlak ve elektriği iyi iletir). 2: yarı metal (parlak ama elektriği az iletir). 3: ametal (mat ve elektriği iletmez).",3,
   "Üç örnekten ikisini doğru sınıflandıran cevap 2 puan; birini doğru sınıflandıran cevap 1 puan."),
@@ -855,7 +855,7 @@ o("veri_yorumlama","orta",
 GEM["P43"]=("""Two panels side by side, each showing a close-up of a clear incandescent light bulb lying on a white table after many hours of use, same scale, straight side view. Panel 1: the bulb glass is perfectly clear and the thin coiled filament inside is intact and continuous. Panel 2: the bulb glass has a dark grey-black deposit on the inside, and the coiled filament is broken in the middle, the two broken ends hanging apart. No text, no numbers, no logos.""",["1","2"])
 o("varsayim","zor",
 "Bir lamba fabrikasının kalite kontrol bölümünde, aynı süre çalıştırılmış iki ampul inceleniyor. Bunlardan birinin içi argonla doldurulmuştur, diğerinin camında üretim sırasında görünmeyen ince bir çatlak oluşmuştur.",
-[("Hangi ampulün camı çatlaktır? Fotoğraftaki gözleme dayanarak açıklayınız.","2. ampulün; çatlaktan içeri hava girmiş, havadaki oksijen ısınan telle tepkimeye girmiştir. Bu yüzden 2. ampulde tel kopmuş, cam kararmıştır.",3,
+[("Hangi ampulün camı çatlaktır? Görseldeki gözleme dayanarak açıklayınız.","2. ampulün; çatlaktan içeri hava girmiş, havadaki oksijen ısınan telle tepkimeye girmiştir. Bu yüzden 2. ampulde tel kopmuş, cam kararmıştır.",3,
   "2. ampulü seçip telin kopmasını gerekçe gösteren ama oksijenden söz etmeyen cevap 2 puan; yalnız \"2. ampul\" diyen cevap 1 puan."),
  ("1. ampulde telin sağlam kalmasını argonun sınıfıyla ilişkilendirerek açıklayınız.","Argon bir soygazdır; tepkimeye girme eğilimi çok az olduğu için ısınan telle tepkimeye girmez, tel bozulmaz.",2,
   "Argonun tepkimeye girmediğini yazıp soygaz olduğunu belirtmeyen cevap 1 puan."),
@@ -874,7 +874,7 @@ o("model_benzetme","orta",
 # O12 — deney tasarlatan
 GEM["P45"]=("""One panel: materials on a school laboratory table, side view. Two identical tall clear glass jars, two identical short white candles on small saucers, a box of matches, a grey gas cylinder with a valve and a thin rubber hose, and a pair of safety goggles. Nothing else. No people, no text, no numbers.""",[])
 o("deney_tasarimi","orta",
-"Bir öğretmen, fotoğraftaki malzemelerle argonun yanmayı desteklemediğini öğrencilerine göstermek istiyor. Gaz tüpünde argon vardır.",
+"Bir öğretmen, görseldeki malzemelerle argonun yanmayı desteklemediğini öğrencilerine göstermek istiyor. Gaz tüpünde argon vardır.",
 [("Bu gösteri deneyinin adımlarını yazınız.","1) İki mumu aynı anda yakmak. 2) Kavanozlardan birini hortumla tüpten gelen argonla doldurmak, diğerini hava ile bırakmak. 3) İki kavanozu aynı anda mumların üzerine kapatmak. 4) Mumların ne kadar sürede söndüğünü gözlemek.",3,
   "Bir kavanozun argonla doldurulduğunu ve karşılaştırma için hava dolu bir kavanoz kullanıldığını belirten ama sırayı eksik veren cevap 2 puan; yalnız argonlu kavanozu anlatan cevap 1 puan."),
  ("Hava dolu kavanozun deneydeki görevini açıklayınız.","Karşılaştırma (kontrol) düzeneğidir; mumun sönmesinin kavanozun kapatılmasından değil argondan kaynaklandığını gösterir.",2,

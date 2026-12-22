@@ -921,7 +921,7 @@ o("bilimin_dogasi","orta",
 GEM["P64"]=("""Two rows, clean textbook illustration. Top row: a single garden pea plant in a pot with green, smooth pods. A thin arrow points down to the bottom row. Bottom row: six young pea plants in identical pots side by side, each with pods; four of them have green pods and two of them (the second and the fifth from the left) have yellow pods. No text, no numbers.""",["Ebeveyn bitki","Yavru bitkiler"])
 o("hipotez_sinama","orta",
 "Volkan, yeşil baklalı bir bezelye bitkisinin bakla rengi bakımından saf döl olduğunu düşünüyor. Bu düşüncesini sınamak için bitkiyi kendi çiçek tozuyla tozlaştırıp elde ettiği tohumları ekiyor. Bezelyede yeşil bakla sarıya baskındır.",
-[("Fotoğraftaki sonucun Volkan'ın düşüncesini destekleyip desteklemediğini açıklayınız.","Desteklemez; yavru bitkilerden bazılarının baklaları sarıdır. Ebeveyn bitki saf döl olsaydı yavruların hepsi yeşil baklalı olurdu.",2,
+[("Görseldeki sonucun Volkan'ın düşüncesini destekleyip desteklemediğini açıklayınız.","Desteklemez; yavru bitkilerden bazılarının baklaları sarıdır. Ebeveyn bitki saf döl olsaydı yavruların hepsi yeşil baklalı olurdu.",2,
   "\"Desteklemez\" deyip sarı baklalı yavrulara değinmeyen cevap 1 puan."),
  ("Ebeveyn bitkinin bakla rengi genotipini (Y: yeşil, y: sarı) yazıp gerekçelendiriniz.","Yy. Bitki yeşil baklalıdır, yani baskın Y genini taşır; yavrularda sarı bakla görüldüğü için çekinik y genini de taşımaktadır.",3,
   "Yy yazıp gerekçede yalnız Y ya da yalnız y geninin varlığını açıklayan cevap 2 puan; genotipi yanlış yazıp sarı baklalı yavruları fark eden cevap 1 puan."),

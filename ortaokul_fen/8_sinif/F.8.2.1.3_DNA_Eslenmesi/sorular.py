@@ -519,7 +519,7 @@ q("model_benzetme","görselli","kolay",
 [None,"Sıraların ayrılabilmesi modelin güçlü yönüdür; zincirlerin ayrılmasını iyi gösterir.",
  "Yandaki serbest tuğlalar hücredeki serbest nükleotidleri temsil eder; bu modelin eksiği değildir.",
  "İki sıra, DNA'nın iki zincirini doğru biçimde temsil eder."],
-"Modelde sıraların ayrılması zincirlerin ayrılmasını, yandaki tuğlalar serbest nükleotidleri iyi temsil eder. Ancak fotoğraftaki sıralarda kırmızı yeşile, mavi maviye takılmıştır; tuğlalar renkten bağımsız olarak birbirine takılabilir. Oysa DNA'da adenin yalnız timinle, guanin yalnız sitozinle eşleşir; model bu kuralı gösteremez.","P24")
+"Modelde sıraların ayrılması zincirlerin ayrılmasını, yandaki tuğlalar serbest nükleotidleri iyi temsil eder. Ancak görseldeki sıralarda kırmızı yeşile, mavi maviye takılmıştır; tuğlalar renkten bağımsız olarak birbirine takılabilir. Oysa DNA'da adenin yalnız timinle, guanin yalnız sitozinle eşleşir; model bu kuralı gösteremez.","P24")
 # 25
 q("karar_tercih","uzun şıklı","orta",
 "Ortaokul öğrencisi Zeynep, eşlenmeyi anlatan bir maket hazırlayacak. İzleyenlerin \"Eşlenmeden sonra eski zincirler nerede?\" sorusunu maketine bakarak yanıtlayabilmesini istiyor.\n\n**Zeynep'in amacına en uygun maket planı hangisidir?**",
@@ -968,7 +968,7 @@ o("model_benzetme","kolay",
  ("Dramanın eşleşme kuralını daha iyi göstermesi için bir öneride bulununuz.","Yelek renkleri eşleştirilmeli: örneğin kırmızı yelekliler yalnız mavi yeleklilerle, yeşil yelekliler yalnız sarı yeleklilerle el ele tutuşmalıdır; böylece A–T ve G–C eşleşmesi gösterilir.",2,
   "Renk eşleştirmesi önerip hangi rengin hangisiyle eşleşeceğini belirtmeyen cevap 1 puan.")],"P58")
 # O9 — gözlem planı tasarlatan
-GEM["P59"]=("""One panel: a single long white onion root lying straight on a glass microscope slide, enlarged and clean textbook illustration, side view, root tip pointing right. Three regions of the root are visible: near the very tip on the right, a small slightly darker, dense, rounded tip region; in the middle, a smooth translucent region; on the left, an older region near the bulb with a few thin root hairs. No microscope, no people, no text, no numbers.""",["K","L","M"])
+GEM["P59"]=("""One panel: a single long white onion root lying straight on a glass microscope slide, enlarged and clean textbook illustration, side view, root tip pointing left. Three regions of the root are visible: near the very tip on the left, a small slightly darker, dense, rounded tip region; in the middle, a smooth translucent region; on the right, an older region near the bulb with a few thin root hairs. No microscope, no people, no text, no numbers.""",["K","L","M"])
 o("deney_tasarimi","zor",
 "Ufuk, soğan kökünün farklı bölgelerinde DNA eşlenmesinin ne sıklıkla gerçekleştiğini karşılaştırmak istiyor. Laboratuvarda mikroskop, lam, lamel ve hücreleri boyayan bir boya bulunuyor. Eşlenmiş kromozomların bölünen hücrelerde kalın, iki kollu yapılar olarak görülebildiğini biliyor.",
 [("Ufuk'un sınayabileceği bir hipotez yazınız.","Kök ucuna yakın K bölgesinde, eşlenmiş kromozom taşıyan (bölünmekte olan) hücre sayısı L ve M bölgelerindekinden fazladır.",2,

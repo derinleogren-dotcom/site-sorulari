@@ -204,7 +204,7 @@ def o(tip,z,k,p,g=None):
 # 1
 GEM["P01"]=("""Two panels side by side, a shaded wooden table on a sunny summer terrace, same light. Panel 1: a traditional UNGLAZED reddish-brown porous clay water jug; its outer surface shows clearly darker damp patches and many tiny beads of water seeping out, a small wet ring on the table under it. Panel 2: a clear GLASS carafe of the same size filled with water; its outer surface is completely dry, no droplets, no wet ring. Both filled to the same level. No people, no text, no numbers.""",["1","2"])
 q("neden_sonuc","görselli","kolay",
-"Ege kıyısındaki bir köyde Güler Teyze, yaz günlerinde suyunu iki farklı kapta saklıyor. İki kabı da aynı sıcaklıktaki suyla doldurup gölgedeki masaya koyuyor.\n\n**Fotoğraftaki kaplardan hangisi suyu daha serin tutar ve bunun nedeni nedir?**",
+"Ege kıyısındaki bir köyde Güler Teyze, yaz günlerinde suyunu iki farklı kapta saklıyor. İki kabı da aynı sıcaklıktaki suyla doldurup gölgedeki masaya koyuyor.\n\n**Görseldeki kaplardan hangisi suyu daha serin tutar ve bunun nedeni nedir?**",
 ["1; dış yüzeyine sızan su buharlaşırken kaptan ve içindeki sudan ısı alır.",
  "2; cam, soğukluğu topraktan daha iyi koruyan bir maddedir.",
  "1; toprak kap, içindeki suya soğukluk verir.",
@@ -212,7 +212,7 @@ q("neden_sonuc","görselli","kolay",
 [None,"Serinliği sağlayan kabın maddesi değil, yüzeyden olan buharlaşmadır; cam sürahinin yüzeyi kuru olduğu için serinleme olmaz.",
  "'Soğukluk verme' diye bir aktarım yoktur; serinleme, suyun buharlaşırken ısı almasıyla olur.",
  "Buharlaşmanın olmaması serinlemeyi önler; cam sürahideki su ortamın sıcaklığına ulaşır."],
-"Fotoğrafta 1 numaralı toprak testinin yüzeyi ıslaktır; gözeneklerden sızan su yüzeyde buharlaşmaktadır. Buharlaşma ısı alan bir hâl değişimidir; buharlaşan su gereken ısıyı testiden ve içindeki sudan alır, bu yüzden su serinler. 2 numaralı cam sürahinin yüzeyi kuru olduğu için böyle bir ısı kaybı yoktur. C seçeneği, soğukluğun bir maddeden ötekine 'geçtiğini' düşünen yaygın yanılgıya dayanır.","P01")
+"Görselde 1 numaralı toprak testinin yüzeyi ıslaktır; gözeneklerden sızan su yüzeyde buharlaşmaktadır. Buharlaşma ısı alan bir hâl değişimidir; buharlaşan su gereken ısıyı testiden ve içindeki sudan alır, bu yüzden su serinler. 2 numaralı cam sürahinin yüzeyi kuru olduğu için böyle bir ısı kaybı yoktur. C seçeneği, soğukluğun bir maddeden ötekine 'geçtiğini' düşünen yaygın yanılgıya dayanır.","P01")
 # 2
 CIZ["P02"]=gr([([0,1,2,3,4,5,6],[30]*7,"Hava (iki yerde de)"),([0,1,2,3,4,5,6],[30,27,25,24,23,23,23],"Odadaki testi"),([0,1,2,3,4,5,6],[30,24,21,19.5,19,19,19],"Rüzgârlı balkondaki testi")],
               list(range(0,7,1)),list(range(10,36,5)),xl="Zaman (saat)",yl="Su sıcaklığı (°C)",gen=(5.4,3.2))
@@ -229,15 +229,15 @@ q("veri_grafik","grafikli","kolay",
 # 3
 GEM["P03"]=("""One panel: a café table on a hot humid summer day. On the left a tall glass of iced lemonade with many ice cubes; the OUTSIDE of this glass is covered with many small water droplets, and a few droplets run down to form a small wet ring on the table. On the right a glass of hot black tea (a little steam rising); the outside of the tea glass is completely dry. Both glasses clearly visible side by side. No people, no text, no numbers.""",["Limonata","Çay"])
 q("neden_sonuc","görselli","kolay",
-"Sıcak ve nemli bir günde bir kafeye oturan Tolga, masadaki iki bardağın dış yüzeylerinin farklı göründüğünü fark ediyor.\n\n**Fotoğraftaki gözleme göre damlacıklar hangi bardakta oluşmuştur ve bu sırada ısı alışverişi nasıldır?**",
+"Sıcak ve nemli bir günde bir kafeye oturan Tolga, masadaki iki bardağın dış yüzeylerinin farklı göründüğünü fark ediyor.\n\n**Görseldeki gözleme göre damlacıklar hangi bardakta oluşmuştur ve bu sırada ısı alışverişi nasıldır?**",
 ["Limonata bardağında; havadaki su buharı yoğuşurken bardağa ısı verir.",
  "Limonata bardağında; bardaktaki içecek dışarı sızarken havadan ısı alır.",
  "Çay bardağında; çaydan çıkan buhar bardağın dışında yoğuşurken ısı alır.",
  "Limonata bardağında; havadaki su buharı yoğuşurken bardaktan ısı alır."],
 [None,"Cam su geçirmez; damlacıklar içecekten değil, havadaki su buharından gelir.",
- "Fotoğrafta çay bardağının dışı kurudur; sıcak yüzeyde yoğuşma olmaz.",
+ "Görselde çay bardağının dışı kurudur; sıcak yüzeyde yoğuşma olmaz.",
  "Yoğuşma ısı veren bir hâl değişimidir; su buharı yoğuşurken ısı alamaz."],
-"Fotoğrafta damlacıklar yalnız buzlu limonata bardağının dışında oluşmuştur. Havadaki su buharı soğuk cama değince yoğuşur ve sıvı hâle geçer; yoğuşma sırasında su buharı cama ısı verir. Sıcak çay bardağının yüzeyi soğuk olmadığı için yoğuşma olmaz. D seçeneği en güçlü çeldiricidir: olay doğru adlandırılmış, ama ısının yönü ters verilmiştir.","P03")
+"Görselde damlacıklar yalnız buzlu limonata bardağının dışında oluşmuştur. Havadaki su buharı soğuk cama değince yoğuşur ve sıvı hâle geçer; yoğuşma sırasında su buharı cama ısı verir. Sıcak çay bardağının yüzeyi soğuk olmadığı için yoğuşma olmaz. D seçeneği en güçlü çeldiricidir: olay doğru adlandırılmış, ama ısının yönü ters verilmiştir.","P03")
 # 4
 GEM["P04"]=("""One panel: inside a simple stone fruit cellar at night in winter, lit by a single lantern. Wooden crates full of apples and potatoes stand along the walls. Between the crates, on the floor, stand four open metal buckets full of water; on the surface of the water in each bucket a thin layer of ice has clearly formed (white, cracked ice skin), while the water below is still liquid. Frost on the small window. No people, no text, no numbers.""",[])
 q("neden_sonuc","görselli","kolay",
@@ -552,7 +552,7 @@ q("karsilastirma","görselli","kolay",
 # 31
 GEM["P31"]=("""One panel: a school science bench with three identical glass thermometers standing upright in a rack, side by side, in front of a small electric fan that blows on all three (no readable numbers). Thermometer 1: its bulb is wrapped in a piece of cotton soaked with water (visibly wet, dark, dripping). Thermometer 2: its bulb is wrapped in an identical piece of DRY cotton (white, fluffy). Thermometer 3: its bulb is bare, no cotton at all. Same cotton size on 1 and 2. A beaker of water and a dropper next to the rack. No people, no text, no numbers.""",["1","2","3"])
 q("deney_tasarimi","görselli","orta",
-"Elif, \"Buharlaşma, ıslak yüzeyi serinletir.\" fikrini sınamak için fotoğraftaki düzeneği kuruyor. Termometrelerin değerlerini 10 dakika boyunca karşılaştıracak.\n\n**Elif'in düzeneğinde 2 numaralı termometrenin kullanılma amacı nedir?**",
+"Elif, \"Buharlaşma, ıslak yüzeyi serinletir.\" fikrini sınamak için görseldeki düzeneği kuruyor. Termometrelerin değerlerini 10 dakika boyunca karşılaştıracak.\n\n**Elif'in düzeneğinde 2 numaralı termometrenin kullanılma amacı nedir?**",
 ["Serinlemenin pamuktan değil, buharlaşan sudan geldiğini göstermek",
  "Pamuktaki suyun buharlaşma hızını ölçmek",
  "Vantilatörün havayı ne kadar soğuttuğunu ölçmek",
@@ -560,7 +560,7 @@ q("deney_tasarimi","görselli","orta",
 [None,"2 numaralı termometrede su yoktur; buharlaşma olmadığı için buharlaşma hızı ölçülemez.",
  "Vantilatörün etkisini görmek için vantilatörlü ve vantilatörsüz düzenek gerekir; bu düzenekte üç termometre de rüzgâr almaktadır.",
  "Kuru pamuklu termometre nemi ölçmez; yalnızca pamuğun etkisini ayırmak için kullanılır."],
-"Fotoğrafta 1 numaralı termometre ıslak pamukla, 2 numaralı termometre aynı büyüklükte kuru pamukla sarılıdır. 1 ile 2 arasında tek fark pamuğun ıslaklığıdır; 1 soğur, 2 soğumazsa serinlemenin pamuktan değil buharlaşan sudan kaynaklandığı anlaşılır. 3 numaralı termometre ise oda havasının sıcaklığını gösterir. C seçeneği, vantilatörün havayı soğuttuğunu sanan öğrencinin seçeceği çeldiricidir.","P31")
+"Görselde 1 numaralı termometre ıslak pamukla, 2 numaralı termometre aynı büyüklükte kuru pamukla sarılıdır. 1 ile 2 arasında tek fark pamuğun ıslaklığıdır; 1 soğur, 2 soğumazsa serinlemenin pamuktan değil buharlaşan sudan kaynaklandığı anlaşılır. 3 numaralı termometre ise oda havasının sıcaklığını gösterir. C seçeneği, vantilatörün havayı soğuttuğunu sanan öğrencinin seçeceği çeldiricidir.","P31")
 # 32
 q("oncullu","öncüllü","orta",
 "Kaloriferli bir sınıfta, kış sabahları soğuk pencere camlarının iç yüzeyinde su damlacıkları oluştuğu görülüyor.\n\nI. Damlacıklar, sınıf havasındaki su buharının soğuk camda yoğuşmasıyla oluşur.\nII. Su buharı yoğuşurken cama ısı verir.\nIII. Sınıfın havası nemlendikçe camda damlacık oluşumu azalır.\n\n**Bu olayla ilgili yukarıdaki yargılardan hangileri doğrudur?**",
@@ -630,12 +630,12 @@ q("neden_sonuc","görselli","zor",
 # 38
 GEM["P38"]=("""Three panels side by side, the same sunny picnic spot on a hot day, each showing two identical bottles of water. Panel 1: the bottles stand in a cooler bag filled with ICE CUBES. Panel 2: the bottles are wrapped in a SOAKING WET cotton towel (visibly dripping) and hung on a tree branch in the shade, where a breeze moves the leaves. Panel 3: the bottles are inside a CLOSED black plastic bag lying in full sun on the grass. No people, no text, no numbers.""",["1","2","3"])
 q("karar","görselli","kolay",
-"Bir aile, elektriğin olmadığı bir piknik alanında şişelerdeki suyu serin tutmak istiyor. Yanlarında buz yok, ama bir kova su ve pamuklu havlular var. Ailenin düşündüğü üç seçenek fotoğrafta gösterilmiştir.\n\n**Ailenin elindeki malzemelerle uygulayabileceği en uygun yöntem hangisidir?**",
+"Bir aile, elektriğin olmadığı bir piknik alanında şişelerdeki suyu serin tutmak istiyor. Yanlarında buz yok, ama bir kova su ve pamuklu havlular var. Ailenin düşündüğü üç seçenek görselde gösterilmiştir.\n\n**Ailenin elindeki malzemelerle uygulayabileceği en uygun yöntem hangisidir?**",
 ["2","1","3","1 ve 3"],
 [None,"Bu yöntem suyu serinletir ama ailenin yanında buz yoktur; uygulanamaz.",
  "Kapalı siyah torba güneşte ısınır; buharlaşacak su da olmadığından şişeler ısınır.",
  "3 numaralı yöntem şişeleri ısıtır; 1 numaralı yöntem için de buz yoktur."],
-"Ailenin elinde buz olmadığı için 1 numaralı yöntem uygulanamaz. 2 numaralı yöntemde ıslak havludaki su gölgede ve rüzgârda buharlaşır; buharlaşan su gereken ısıyı havludan ve şişelerden alır, şişeler serinler. 3 numaralı yöntemde güneş, siyah torbayı ve şişeleri ısıtır. A seçeneği, malzeme koşulunu gözden kaçıran öğrencinin seçeceği çeldiricidir.","P38")
+"Ailenin elinde buz olmadığı için 1 numaralı yöntem uygulanamaz. 2 numaralı yöntemde ıslak havludaki su gölgede ve rüzgârda buharlaşır; buharlaşan su gereken ısıyı havludan ve şişelerden alır, şişeler serinler. 3 numaralı yöntemde güneş, siyah torbayı ve şişeleri ısıtır. B seçeneği, malzeme koşulunu gözden kaçıran öğrencinin seçeceği çeldiricidir.","P38")
 # 39
 q("olumsuz_kok","bağlam","kolay",
 "Malatya'da kayısı üreten bir aile, yıkadığı kayısıları ikiye bölüp güneşli ve rüzgârlı bir damda tepsilere seriyor. Birkaç gün içinde kayısıların suyunun çoğu buharlaşıyor.\n\n**Kayısılar kururken aşağıdakilerden hangisi <u>beklenmez</u>?**",
@@ -767,10 +767,10 @@ ONC,["II de desteklenir; 1 ile 3, 2 ile 4 karşılaştırıldığında nemli gü
 # O1 — deney tasarlatan
 GEM["P51"]=("""One panel: materials laid out neatly on a white lab bench, slightly from above. From left to right: four identical glass thermometers in a rack; a bag of cotton wool and rubber bands; three small dropper bottles with clear liquids (one water, one cologne, one cooking oil, no labels); a small electric desk fan; a digital stopwatch with a blank display; a notebook and pencil. Everything clearly separated. No people, no text, no numbers.""",[])
 o("deney_tasarimi","orta",
-"Okulun bilim şenliğinde bir grup, \"Bir sıvının buharlaşma hızı, yüzeyi ne kadar serinlettiğini etkiler mi?\" sorusunu araştıracak. Grubun kullanabileceği malzemeler fotoğrafta gösterilmiştir.",
+"Okulun bilim şenliğinde bir grup, \"Bir sıvının buharlaşma hızı, yüzeyi ne kadar serinlettiğini etkiler mi?\" sorusunu araştıracak. Grubun kullanabileceği malzemeler görselde gösterilmiştir.",
 [("Bu soruya uygun, sınanabilir bir hipotez yazınız.","Daha hızlı buharlaşan bir sıvı, ıslattığı termometre haznesini daha çok soğutur (ör. kolonya sudan, su da sıvı yağdan daha çok soğutur).",2,
   "Buharlaşma hızı ile soğuma arasındaki ilişkiyi yönüyle kuran ama örnek ya da karşılaştırma içermeyen cevap 1 puan; yalnız \"sıvılar serinletir\" diyen cevap 0 puan."),
- ("Fotoğraftaki malzemelerle deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: pamuğu ıslatan sıvının cinsi (su, kolonya, sıvı yağ). Bağımlı: termometrelerin belli bir süre sonraki sıcaklık düşüşü. Kontrol: pamuk miktarı, damlatılan sıvı miktarı, vantilatörün durumu (hepsinde aynı), bekleme süresi; dördüncü termometre kuru pamukla kontrol olarak kullanılır.",3,
+ ("Görseldeki malzemelerle deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: pamuğu ıslatan sıvının cinsi (su, kolonya, sıvı yağ). Bağımlı: termometrelerin belli bir süre sonraki sıcaklık düşüşü. Kontrol: pamuk miktarı, damlatılan sıvı miktarı, vantilatörün durumu (hepsinde aynı), bekleme süresi; dördüncü termometre kuru pamukla kontrol olarak kullanılır.",3,
   "Bağımsız ve bağımlı değişkenleri doğru verip kontrol değişkenlerinden en az ikisini yazmayan cevap 2 puan; yalnız bağımsız değişkeni doğru veren cevap 1 puan."),
  ("Deneyin adımlarını sırasıyla yazınız.","1) Dört termometrenin haznesine eşit miktarda pamuk sarmak. 2) Üç pamuğu eşit miktarda su, kolonya ve sıvı yağla ıslatmak, birini kuru bırakmak. 3) Başlangıç sıcaklıklarını yazmak, kronometreyi başlatmak. 4) Her dakika sıcaklıkları okumak. 5) 5-10 dakika sonra sıcaklık düşüşlerini ve pamukta kalan sıvıyı karşılaştırmak.",3,
   "Adımlar doğru sıralanmış ama eşit sıvı miktarı ya da kuru pamuklu kontrol termometresi belirtilmemişse 2 puan; yalnız \"sıvıları damlatıp ölçerim\" düzeyinde kalan cevap 1 puan.")],"P51")
@@ -880,7 +880,7 @@ o("karsilastirma","orta",
 # O12 — deney tasarlatan
 GEM["P60"]=("""One panel: lab materials on a white bench, seen from slightly above: two identical glass thermometers on small stands, a roll of white cotton cloth and scissors, a beaker of water, a small electric desk fan, a cardboard screen that can be placed between the fan and a thermometer, a digital stopwatch with a blank display, and a notebook. No people, no text, no numbers.""",[])
 o("deney_tasarimi","zor",
-"Bir öğrenci grubu, \"Rüzgâr, ıslak bir yüzeyin buharlaşmayla serinlemesini nasıl etkiler?\" sorusunu fotoğraftaki malzemelerle araştıracak.",
+"Bir öğrenci grubu, \"Rüzgâr, ıslak bir yüzeyin buharlaşmayla serinlemesini nasıl etkiler?\" sorusunu görseldeki malzemelerle araştıracak.",
 [("Deney düzeneğini tarif ediniz.","İki termometrenin haznesi eşit büyüklükte, eşit miktarda suyla ıslatılmış bezle sarılır. Vantilatör çalıştırılır; termometrelerden biri vantilatörün rüzgârını alır, ötekinin önüne karton perde konarak rüzgâr alması engellenir. İki termometre aynı odadadır.",3,
   "İki termometrenin ıslak bezle sarıldığını ve yalnız birinin rüzgâr aldığını belirten ama bezlerin eşit ıslatıldığını belirtmeyen cevap 2 puan; yalnız tek termometreli düzenek tarif eden cevap 1 puan."),
  ("Deneyde toplanacak verileri ve bunların nasıl düzenleneceğini yazınız.","İki termometrenin sıcaklıkları eşit aralıklarla (ör. her dakika) okunur; zaman ve sıcaklık sütunlarından oluşan bir tabloya yazılıp aynı kâğıda iki çizgili grafik çizilir.",2,

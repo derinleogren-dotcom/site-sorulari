@@ -461,7 +461,7 @@ q("varsayim","bağlam","orta",
 # 29
 GEM["P29"]=("""Three panels side by side, each showing one identical clear plastic bottle standing in a glass bowl of water; each bottle contains the same amount of light brown liquid (sugar water with dissolved yeast) and has an identical deflated balloon stretched over its mouth at the start. The pictures show the result after 30 minutes. Panel 1: the bowl contains water with ice cubes floating; the balloon on the bottle is still almost flat. Panel 2: the bowl contains lukewarm water (show a few gentle wavy lines only); the balloon is clearly inflated to the size of a large orange, and a thick layer of foam is visible on the liquid. Panel 3: the bowl contains very hot steaming water (show steam rising); the balloon is flat and no foam is visible. No thermometers with numbers, no text.""",["Buzlu su","Ilık su","Çok sıcak su"])
 q("deney_yorumlama","görselli","orta",
-"Ekmek yapımında kullanılan maya canlı bir mantardır ve şekerle beslenirken karbondioksit gazı üretir. Mehmet, özdeş üç şişeye eşit miktarda şekerli su ve maya koyup ağızlarına balon geçiriyor ve şişeleri farklı sıcaklıktaki sulara bırakıyor. 30 dakika sonraki görünüş fotoğraftaki gibidir.\n\n**Mehmet'in gözlemine göre hangisi söylenebilir?**",
+"Ekmek yapımında kullanılan maya canlı bir mantardır ve şekerle beslenirken karbondioksit gazı üretir. Mehmet, özdeş üç şişeye eşit miktarda şekerli su ve maya koyup ağızlarına balon geçiriyor ve şişeleri farklı sıcaklıktaki sulara bırakıyor. 30 dakika sonraki görünüş görseldeki gibidir.\n\n**Mehmet'in gözlemine göre hangisi söylenebilir?**",
 ["Maya en çok ılık suda gaz üretmiştir; çok sıcak su mayayı öldürmüş olabilir.",
  "Maya en çok çok sıcak suda gaz üretmiştir; sıcaklık arttıkça gaz da artar.",
  "Mayanın gaz üretimi sıcaklıktan etkilenmez.",
@@ -469,7 +469,7 @@ q("deney_yorumlama","görselli","orta",
 [None,"Çok sıcak sudaki balon sönüktür ve köpük yoktur; gaz üretimi olmamıştır.",
  "Üç şişedeki balonlar çok farklı şişmiştir; sıcaklık gaz üretimini etkilemiştir.",
  "Buzlu sudaki şişede köpük oluşmamış ve balon şişmemiştir; gaz üretildiğine dair kanıt yoktur."],
-"Fotoğrafta yalnız ılık sudaki şişenin balonu belirgin biçimde şişmiş ve sıvının üstünde köpük oluşmuştur; maya en çok bu sıcaklıkta gaz üretmiştir. Buzlu suda maya çok yavaş çalıştığı için balon şişmemiştir. Çok sıcak suda ise köpük de gaz da yoktur; yüksek sıcaklık canlı olan mayayı öldürmüş olabilir. Fırıncıların hamuru ılık ortamda bekletmesi, bu geleneksel biyoteknoloji uygulamasının bilgisine dayanır.","P29")
+"Görselde yalnız ılık sudaki şişenin balonu belirgin biçimde şişmiş ve sıvının üstünde köpük oluşmuştur; maya en çok bu sıcaklıkta gaz üretmiştir. Buzlu suda maya çok yavaş çalıştığı için balon şişmemiştir. Çok sıcak suda ise köpük de gaz da yoktur; yüksek sıcaklık canlı olan mayayı öldürmüş olabilir. Fırıncıların hamuru ılık ortamda bekletmesi, bu geleneksel biyoteknoloji uygulamasının bilgisine dayanır.","P29")
 # 30
 q("hata_bulma","bağlam","zor",
 "Arda, performans ödevinde şu sonuca varıyor: \"Yoğurt yapımında bakteriler kullanılır. Genetik mühendisliği de canlıları kullanan bir bilim dalıdır. Öyleyse yoğurt yapımı bir genetik mühendisliği uygulamasıdır.\"\n\n**Arda'nın akıl yürütmesindeki hata hangisidir?**",
@@ -505,7 +505,7 @@ ONC2,[None,"I aşılama, III ıslahtır; bu uygulamalarda genlere doğrudan müd
 # 33
 GEM["P33"]=("""Two panels side by side showing toy building-brick towers on a table (generic bricks, no brand marks). Panel 1: on the left, a tall tower A built of blue bricks with one single yellow brick in its middle; on the right, a tall tower B built entirely of green bricks; a child's hand is pulling the single yellow brick out of tower A. Panel 2: tower A now has a small gap where the yellow brick was, and tower B is unchanged except that the yellow brick has been inserted into the middle of tower B, between its green bricks. The towers are the same size in both panels. No text, no numbers.""",["1. aşama","2. aşama"])
 q("model_benzetme","görselli","kolay",
-"Fen öğretmeni Rabia Hanım, oyuncak tuğlalarla bir model kuruyor. Tuğla kulelerinin her biri bir canlının genetik yapısını, tuğlalar ise genleri temsil ediyor. Modelin aşamaları fotoğraflardaki gibidir.\n\n**Rabia Hanım'ın modeli hangi biyoteknoloji uygulamasını en iyi temsil eder?**",
+"Fen öğretmeni Rabia Hanım, oyuncak tuğlalarla bir model kuruyor. Tuğla kulelerinin her biri bir canlının genetik yapısını, tuğlalar ise genleri temsil ediyor. Modelin aşamaları görsellerdeki gibidir.\n\n**Rabia Hanım'ın modeli hangi biyoteknoloji uygulamasını en iyi temsil eder?**",
 ["Gen aktarımı","Klonlama","Islah","Aşılama"],
 [None,"Klonlamada bir kulenin tıpatıp aynısı yapılırdı; modelde yalnız tek bir tuğla taşınmıştır.",
  "Islahta en iyi kuleler seçilip birleştirilirdi; modelde seçim ve çaprazlama yoktur.",
@@ -588,7 +588,7 @@ q("siniflandirma","görselli","kolay",
 # 41
 GEM["P41"]=("""Two panels side by side, each showing one identical white ceramic bowl filled with cooked rice on a plain table, side view from slightly above. Panel 1: ordinary white rice grains. Panel 2: rice grains with a distinct golden-yellow colour. Above the bowls, a small circular inset over panel 2 shows a ripe yellow daffodil flower and a soil bacterium, drawn tiny, suggesting the source of the transferred genes. Plain background. No text, no numbers, no arrows.""",["Normal pirinç","Sarı pirinç"])
 q("neden_sonuc","görselli","zor",
-"Pirincin temel besin olduğu bazı bölgelerde çocuklarda A vitamini eksikliğine bağlı görme sorunları sık görülmektedir. Normal pirinç tanesi A vitamininin öncülü olan maddeyi üretemez. Bilim insanları nergis bitkisinden ve bir toprak bakterisinden aldıkları genleri pirince aktarıyor ve fotoğraftaki pirinci elde ediyor.\n\n**Fotoğraftaki pirincin sarı renkte olmasının nedeni ve bu pirincin amacı hangi seçenekte doğru verilmiştir?**",
+"Pirincin temel besin olduğu bazı bölgelerde çocuklarda A vitamini eksikliğine bağlı görme sorunları sık görülmektedir. Normal pirinç tanesi A vitamininin öncülü olan maddeyi üretemez. Bilim insanları nergis bitkisinden ve bir toprak bakterisinden aldıkları genleri pirince aktarıyor ve görseldeki pirinci elde ediyor.\n\n**Görseldeki pirincin sarı renkte olmasının nedeni ve bu pirincin amacı hangi seçenekte doğru verilmiştir?**",
 ["Aktarılan genler sayesinde pirinç tanesi A vitamini öncülünü üretir; amaç A vitamini eksikliğini azaltmaktır.",
  "Pirinç pişirilirken sarı boya eklenmiştir; amaç pirinci daha iştah açıcı yapmaktır.",
  "Nergis ve bakteri genleri pirincin verimini artırmıştır; amaç daha çok pirinç üretmektir.",

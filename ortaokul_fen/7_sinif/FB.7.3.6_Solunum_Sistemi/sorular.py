@@ -730,7 +730,7 @@ t(tip="model-benzetme",kalip="görselli",z="zor",g="P31",
   cel=[None,"Çizimde körüğü eller açıp kapatmaktadır; akciğerlerde de kas yoktur.",
        "1. durumda körük açılmış ve içine hava dolmaktadır; hava 2. durumda, körük kapanınca çıkar.",
        "Körük havayı depolamaz, iter; akciğerler de havayı depolamaz, sürekli alıp verir."],
-  coz="Çizimde körüğün kolları ellerle ayrılınca körük genişlemekte, kollar birleştirilince havanın uçtan çıktığı görülmektedir. Akciğerlerde de kas yoktur; diyafram ve kaburgalar arasındaki kaslar göğüs boşluğunu genişletince akciğerler genişleyip hava alır, daralınca hava verir. 'Akciğerler kendi kaslarıyla kasılır' çeldiricisi, en yaygın kavram yanılgısını temsil eder.")
+  coz="Çizimde körüğün kolları ayrılınca körük genişlemekte, kollar birleştirilince havanın uçtan çıktığı görülmektedir. Akciğerlerde de kas yoktur; diyafram ve kaburgalar arasındaki kaslar göğüs boşluğunu genişletince akciğerler genişleyip hava alır, daralınca hava verir. 'Akciğerler kendi kaslarıyla kasılır' çeldiricisi, en yaygın kavram yanılgısını temsil eder.")
 
 t(tip='hipotez sınama',kalip='görselli',z='kolay',kurgu='KG5',g='P78',
   islev='Öğrenci iki cam yüzeyde biriken toz miktarını yalnız görselden alır.',

@@ -278,7 +278,7 @@ q("varsayim","bağlam","zor",
 # 14
 GEM["P09"]=("""Two panels side by side, side view, school laboratory table. Panel 1: a glass conical flask (Erlenmeyer) containing clear colourless vinegar up to one third, its mouth covered by a deflated red balloon whose bottom hangs to the side and visibly contains white powder. Panel 2: the same flask after the balloon has been lifted upright so the white powder has fallen into the vinegar: the liquid is foaming strongly with many bubbles, and the red balloon on the mouth is inflated round and upright. No people, no text, no numbers.""",["1 · Önce","2 · Sonra"])
 q("deney_yorumlama","görselli","kolay",
-"Nehir, balonun içine karbonat koyup balonu sirke bulunan bir erlenin ağzına geçiriyor. Ardından balonu kaldırarak karbonatı sirkeye döküyor.\n\n**Fotoğraflardaki gözlemlerden hangisi erlende kimyasal bir değişim olduğunu gösterir?**",
+"Nehir, balonun içine karbonat koyup balonu sirke bulunan bir erlenin ağzına geçiriyor. Ardından balonu kaldırarak karbonatı sirkeye döküyor.\n\n**Görsellerdeki gözlemlerden hangisi erlende kimyasal bir değişim olduğunu gösterir?**",
 ["Sirke köpürürken çıkan gazın balonu şişirmesi",
  "Karbonatın balonun içinden sirkeye dökülmesi",
  "Erlenin cam olması ve içinin görülebilmesi",
@@ -286,7 +286,7 @@ q("deney_yorumlama","görselli","kolay",
 [None,"Karbonatın dökülmesi yalnızca yer değiştirmedir; yeni madde oluşturmaz.",
  "Kabın özellikleri, içindeki maddelerde değişim olup olmadığını göstermez.",
  "Başlangıçtaki renk bir değişimi değil, sirkenin özelliğini anlatır."],
-"1. fotoğrafta balon sönük ve sirke durgundur; 2. fotoğrafta sirke köpürmüş, balon şişmiştir. Balonu şişiren gaz (karbondioksit), sirke ile karbonat karşılaşınca oluşan yeni bir maddedir. Önceden olmayan bir gazın oluşması kimyasal değişimin kanıtıdır; diğer seçenekler değişimi değil, düzeneği ya da başlangıç durumunu anlatır.","P09")
+"1. görselde balon sönük ve sirke durgundur; 2. görselde sirke köpürmüş, balon şişmiştir. Balonu şişiren gaz (karbondioksit), sirke ile karbonat karşılaşınca oluşan yeni bir maddedir. Önceden olmayan bir gazın oluşması kimyasal değişimin kanıtıdır; diğer seçenekler değişimi değil, düzeneği ya da başlangıç durumunu anlatır.","P09")
 # 15
 CIZ["P10"]=tablo(["Olay","Gözlenen renk değişimi","Yeni madde oluştu mu?"],
    [["Sarı ve mavi boyanın karıştırılması","yeşil renk","hayır"],["Muzun bekletilmesi","sarıdan kahverengiye","evet"],
@@ -517,13 +517,13 @@ q("hata_bulma","tablolu","kolay",
 # 37
 GEM["P25"]=("""Two panels side by side, side view. Panel 1: a clear glass test tube held in a rack containing perfectly clear colourless liquid, with a drinking straw dipped into the liquid. Panel 2: the same test tube, a student's lips gently blowing into the straw (only the lower face and hand visible, no full person), bubbles rising, and the liquid has turned clearly milky white and cloudy. No text, no numbers.""",["1 · Üflemeden önce","2 · Üfledikten sonra"])
 q("deney_yorumlama","görselli","kolay",
-"Ecrin, öğretmeninin hazırladığı berrak kireç suyuna pipetle yavaşça üflüyor. Öğretmeni, kireç suyunun soluktaki karbondioksitle tepkimeye girdiğini anlatıyor.\n\n**Fotoğraftaki bulanıklık aşağıdakilerden hangisini gösterir?**",
+"Ecrin, öğretmeninin hazırladığı berrak kireç suyuna pipetle yavaşça üflüyor. Öğretmeni, kireç suyunun soluktaki karbondioksitle tepkimeye girdiğini anlatıyor.\n\n**Görseldeki bulanıklık aşağıdakilerden hangisini gösterir?**",
 ["Sıvının içinde suda çözünmeyen, yeni bir katı maddenin oluştuğunu","Kireç suyunun donmaya başladığını",
  "Soluktaki su buharının sıvıda yoğunlaştığını","Pipetteki havanın kireç suyunu ısıttığını"],
 [None,"Oda sıcaklığında üflemeyle sıvı donmaz; bulanıklık beyaz katı taneciklerden kaynaklanır.",
  "Soluktaki su buharı yoğunlaşsa bile sıvıyı süt gibi bulandırmaz; bulanıklık yeni bir katıdan gelir.",
  "Üflenen hava sıvıyı belirgin biçimde ısıtmaz; ısınma bulanıklık oluşturmaz."],
-"1. fotoğrafta berrak olan kireç suyu 2. fotoğrafta süt gibi bulanmıştır. Soluktaki karbondioksit kireç suyuyla tepkimeye girerek suda çözünmeyen beyaz bir katı oluşturur; sıvıyı bulandıran bu yeni maddedir. Sıvının içinde katı oluşması (çökelti) kimyasal değişimin gözlenebilir işaretlerinden biridir.","P25")
+"1. görselde berrak olan kireç suyu 2. görselde süt gibi bulanmıştır. Soluktaki karbondioksit kireç suyuyla tepkimeye girerek suda çözünmeyen beyaz bir katı oluşturur; sıvıyı bulandıran bu yeni maddedir. Sıvının içinde katı oluşması (çökelti) kimyasal değişimin gözlenebilir işaretlerinden biridir.","P25")
 # 38
 q("varsayim","bağlam","kolay",
 "Bir enerji fabrikasında arı su ısıtılıp buhara çevriliyor; buhar çarkı döndürdükten sonra soğutulup yeniden su olarak kazana dönüyor. Mühendis Ahmet, aynı suyu ısıtmak yerine elektrik akımıyla hidrojen ve oksijen gazlarına ayırmayı öneriyor.\n\n**Ahmet'in önerisi uygulansaydı sudaki değişim için ne söylenirdi?**",
@@ -687,7 +687,7 @@ def o(tip,z,k,p,g=None):
 # O1 — deney tasarlatan
 GEM["P36"]=("""One panel: materials neatly laid out on a school laboratory table, seen from slightly above. Four identical empty glass test tubes in a wooden rack, four identical shiny new iron nails, a beaker of tap water, a small bottle of yellow cooking oil, a small dish of white drying crystals, a few rubber stoppers, a piece of cotton wool, and a small beaker of salty water with a few salt crystals beside it. No people, no text, no numbers.""",["Malzemeler"])
 o("deney_tasarimi","zor",
-"Fotoğraftaki malzemeleri kullanan bir öğrenci, \"Demirin paslanması için hem hava hem su gerekir.\" hipotezini sınayacaktır. Beyaz kristaller havadaki nemi çeker; yağ, suyun yüzeyini kaplayarak havayla temasını keser.",
+"Görseldeki malzemeleri kullanan bir öğrenci, \"Demirin paslanması için hem hava hem su gerekir.\" hipotezini sınayacaktır. Beyaz kristaller havadaki nemi çeker; yağ, suyun yüzeyini kaplayarak havayla temasını keser. Beherdeki su kaynatılıp soğutulmuş, böylece içindeki hava uzaklaştırılmıştır.",
 [("Hipotezi sınamak için en az üç tüp hazırlayınız. Her tüpte çivinin hangi ortamda bulunacağını yazınız.","1. tüp: kuru hava (beyaz kristaller ve pamuk, ağzı tıkalı). 2. tüp: havası alınmış (kaynatılmış) su ve üstünde yağ katmanı, ağzı tıkalı. 3. tüp: hem su hem hava (çivinin yarısı suda, ağzı açık).",3,
   "Üç ortamı doğru kurup birinde havanın ya da suyun nasıl uzaklaştırıldığını açıklamayan cevap 2 puan; yalnız iki ortam kuran cevap 1 puan."),
  ("Deneyde sabit tutulması gereken iki değişken yazınız.","Çivilerin özdeş olması (aynı boy, aynı demir), bekleme süresi, ortam sıcaklığı, tüplerin büyüklüğü.",2,
@@ -708,10 +708,10 @@ o("model_benzetme","orta",
 # O3
 GEM["P38"]=("""Three panels side by side, straight side view, same scale, white background. Panel 1: an unused wooden matchstick with a red head lying on a small white ceramic dish. Panel 2: the same matchstick held by tweezers (no hand visible) burning with a bright yellow flame and a thin wisp of grey smoke. Panel 3: the burnt matchstick lying on the dish: the head is gone, the wooden stick is black, curled and thin, with a little grey ash next to it. No text, no numbers.""",["1","2","3"])
 o("deney_yorumlama","kolay",
-"Fotoğraflarda bir kibrit çöpünün yakılmadan önceki, yanarken ve yandıktan sonraki hâli gösterilmiştir.",
-[("2. fotoğrafta kimyasal değişim olduğunu gösteren iki gözlem yazınız.","Işık ve ısı veren alev oluşması; duman çıkması (yeni bir maddenin oluşması).",2,
+"Görsellerde bir kibrit çöpünün yakılmadan önceki, yanarken ve yandıktan sonraki hâli gösterilmiştir.",
+[("2. görselde kimyasal değişim olduğunu gösteren iki gözlem yazınız.","Işık ve ısı veren alev oluşması; duman çıkması (yeni bir maddenin oluşması).",2,
   "Yalnız bir gözlem yazan cevap 1 puan."),
- ("3. fotoğraftaki siyah kalıntı ve kül, kibrit çöpünün ufalanmış parçaları mıdır? Açıklayınız.","Hayır; bunlar yanma sırasında oluşan, tahtadan farklı özellikte yeni maddelerdir. Tahta oksijenle tepkimeye girerek kömürleşmiş ve kül, duman, gazlar oluşmuştur.",2,
+ ("3. görseldeki siyah kalıntı ve kül, kibrit çöpünün ufalanmış parçaları mıdır? Açıklayınız.","Hayır; bunlar yanma sırasında oluşan, tahtadan farklı özellikte yeni maddelerdir. Tahta oksijenle tepkimeye girerek kömürleşmiş ve kül, duman, gazlar oluşmuştur.",2,
   "\"Hayır\" deyip yeni madde oluştuğunu söylemeyen cevap 1 puan."),
  ("Kibrit çöpünü yakmak yerine ikiye kırsaydınız hangi tür değişim olurdu? Gerekçesiyle yazınız.","Fiziksel değişim olurdu; parçaların ikisi de yine tahtadır, yalnızca biçim ve büyüklük değişir, yeni madde oluşmaz.",2,
   "Türü doğru yazıp gerekçe vermeyen cevap 1 puan.")],"P38")
@@ -762,7 +762,7 @@ o("deney_tasarimi","orta",
 GEM["P42"]=("""Two panels side by side, close-up side view of two identical bicycle chains on old bicycles that were left outside in the rain for one winter, same scale. Panel 1: a chain that was regularly oiled: the metal links are dark grey and shiny with a thin oily film, no rust. Panel 2: a chain that was never oiled: the links are covered with orange-brown flaky rust, some rust powder fallen on the ground below. No people, no text, no numbers.""",["1 · Yağlanan zincir","2 · Yağlanmayan zincir"])
 o("neden_sonuc","orta",
 "Bir bisiklet tamircisi, kış boyunca dışarıda kalan iki bisikletin zincirlerini karşılaştırıyor. Zincirlerden biri düzenli olarak yağlanmış, diğeri hiç yağlanmamıştır.",
-[("2. zincirde gerçekleşen değişim hangi türdendir? Fotoğraftaki gözlemlerle gerekçelendiriniz.","Kimyasal değişimdir; zincirin yüzeyinde demirden farklı renkte (turuncu-kahverengi), ufalanan yeni bir madde (pas) oluşmuştur.",2,
+[("2. zincirde gerçekleşen değişim hangi türdendir? Görseldeki gözlemlerle gerekçelendiriniz.","Kimyasal değişimdir; zincirin yüzeyinde demirden farklı renkte (turuncu-kahverengi), ufalanan yeni bir madde (pas) oluşmuştur.",2,
   "Türü doğru verip gözleme dayanmayan cevap 1 puan."),
  ("Yağın 1. zinciri paslanmaktan nasıl koruduğunu açıklayınız.","Yağ, metalin yüzeyini ince bir katmanla kaplayarak su ve havayla temasını keser; paslanma için gereken su ve hava metale ulaşamaz.",2,
   "Yağın kaplama yaptığını yazıp su ve havayla teması kestiğini belirtmeyen cevap 1 puan."),

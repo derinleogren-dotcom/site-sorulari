@@ -194,7 +194,7 @@ q("neden-sonuç","görselli","orta","KG17",
 "Kiraz bahçesinde çalışan bir teknisyen, işaretlediği tek bir çiçeği nisan ve haziran arasında üç kez kesit olarak çiziyor.\n\n**Çizimlere göre çiçeğin kısımlarının dönüşümü hangisidir?**",
 ["Yumurtalık meyveye, içindeki tohum taslağı tohuma dönüşmüştür.","Yumurtalık tohuma, içindeki tohum taslağı meyveye dönüşmüştür.","Taç yapraklar meyveye, erkek organ tohuma dönüşmüştür.","Taç yapraklar tohuma, yumurtalık çiçeğin sapına dönüşmüştür."],
 ["Dıştaki etli kısım ile içteki sert kısmı ters eşler.","Dökülen taç yaprakların etlendiğini sanır; çizimde bunlar düşmüştür.","Taç yaprağın içe girdiğini düşünür; tohum yumurtalığın içinde oluşur."],
-"İlk çizimde şişkin yeşil yumurtalığın içinde küçük bir tohum taslağı vardır. Taç yapraklar düşerken yumurtalık büyümüş, sonunda etli kiraz olmuştur. Kirazın ortasındaki tohum, tohum taslağından gelişmiştir. Taç yaprak ve erkek organ görevini bitirip kurumuştur.","P08","çiçek kısımlarının üç zamandaki durumu")
+"İlk çizimde şişkin yeşil yumurtalığın içinde küçük bir tohum taslağı vardır. Taç yapraklar düşerken yumurtalık büyümüş, sonunda etli kiraz olmuştur. Kirazın çekirdeğinin içindeki tohum, tohum taslağından gelişmiştir. Taç yaprak ve erkek organ görevini bitirip kurumuştur.","P08","çiçek kısımlarının üç zamandaki durumu")
 
 def _harita(ax):
     ax.set_xlim(-.3,10.6); ax.set_ylim(-.9,5.6); ax.axis("off")

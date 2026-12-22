@@ -445,7 +445,7 @@ q("görüş değerlendirme","görselli","orta",
 # 27
 GEM["P23"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: a shallow tray of smooth damp sand; three balls of exactly the same size but different materials (a steel ball, a wooden ball, a plastic ball); a vertical metre stick on a small stand; a ruler; a stopwatch; a small thermometer. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 q("deney tasarımı","görselli","kolay",
-"Hande, kütlenin çekim potansiyel enerjisine etkisini kum havuzu deneyiyle incelemek istiyor. Masaya hazırladığı malzemeler fotoğraflandı.\n\n**Hande bu deneyde hangi değişkeni sabit tutmalıdır?**",
+"Hande, kütlenin çekim potansiyel enerjisine etkisini kum havuzu deneyiyle incelemek istiyor. Masaya hazırladığı malzemeler görselde gösterilmiştir.\n\n**Hande bu deneyde hangi değişkeni sabit tutmalıdır?**",
 ["Topların bırakıldığı yüksekliği","Topların kütlesini","Çukurların derinliğini","Topların yapıldığı maddeyi"],
 [None,"Kütle bu deneyin bağımsız değişkenidir; değiştirilmesi gerekir.","Çukur derinliği ölçülen bağımlı değişkendir; sabit tutulamaz.","Topların maddesi kütleyi değiştirmek için farklı seçilmiştir."],
 "Deneyde kütlenin etkisi incelenecektir; bu yüzden kütleleri farklı toplar (çelik, tahta, plastik) kullanılır. Ölçülen değişken çukur derinliğidir. Sonucun yalnız kütleye bağlanabilmesi için toplar aynı yükseklikten bırakılmalıdır; metre çubuğu bu amaçla masadadır. Kronometre ve termometre bu deney için gereksizdir. 'Topların kütlesini' çeldiricisi, bağımsız değişkeni kontrol değişkeni ile karıştırır.")
@@ -453,10 +453,10 @@ q("deney tasarımı","görselli","kolay",
 # 28
 GEM["P24"]=("""Three equal panels in one row, side view, each showing the same shallow tray of smooth sand on the floor and a vertical metre stick standing beside it. In each panel one ball of the same size hangs from a hand exactly at the same height next to the metre stick, about to be dropped into the sand: Panel 1: a shiny steel ball; Panel 2: a light-brown wooden ball; Panel 3: a white plastic ball. A thin dashed horizontal line runs across all three panels at the release height. No text, letters or numbers; leave an empty band under the panels.""",["Çelik","Tahta","Plastik"])
 q("deney tasarımı","görselli","orta",
-"Fen kulübünden Sarp, aynı büyüklükteki üç topu kum havuzuna bırakıp oluşan çukurların derinliğini ölçecek. Hazırladığı düzenekler fotoğraflandı.\n\n**Sarp'ın düzenekleriyle çekim potansiyel enerjisinin hangi değişkene bağlılığı incelenmektedir?**",
+"Fen kulübünden Sarp, aynı büyüklükteki üç topu kum havuzuna bırakıp oluşan çukurların derinliğini ölçecek. Hazırladığı düzenekler görselde gösterilmiştir.\n\n**Sarp'ın düzenekleriyle çekim potansiyel enerjisinin hangi değişkene bağlılığı incelenmektedir?**",
 ["Kütleye","Yüksekliğe","Hıza","Topun büyüklüğüne"],
 [None,"Kesikli çizgi üç topun aynı yükseklikten bırakılacağını göstermektedir; yükseklik sabittir.","Toplar serbest bırakılacaktır; hız bu düzenekte değiştirilen bir değişken değildir.","Toplar aynı büyüklüktedir; büyüklük sabit tutulmuştur."],
-"Fotoğraflarda üç top aynı büyüklüktedir ve kesikli çizgiyle gösterilen aynı yükseklikte tutulmaktadır. Toplar çelik, tahta ve plastikten yapıldığı için kütleleri farklıdır; değiştirilen değişken kütledir. 'Yüksekliğe' çeldiricisi, düzenekte sabit tutulan yüksekliği bağımsız değişken sanan öğrenciyi yakalar.")
+"Görsellerde üç top aynı büyüklüktedir ve kesikli çizgiyle gösterilen aynı yükseklikte tutulmaktadır. Toplar çelik, tahta ve plastikten yapıldığı için kütleleri farklıdır; değiştirilen değişken kütledir. 'Yüksekliğe' çeldiricisi, düzenekte sabit tutulan yüksekliği bağımsız değişken sanan öğrenciyi yakalar.")
 
 # 29
 GEM["P25"]=("""Three equal panels in one row, each with a thin grey border. Panel 1: a colourful kite flying high in the sky above a field, its string slanting down out of the panel, small motion lines behind the kite showing it is moving. Panel 2: a small car parked with its handbrake on at the very top of a steep hill, no driver visible, no motion lines; the road goes down the hill to the right. Panel 3: an archer standing on flat ground at a target range, holding a bow with the string pulled far back and the arrow not yet released. No text, letters or numbers; leave an empty band under the panels.""",["1","2","3"])
@@ -582,7 +582,7 @@ q("hipotez sınama","görselli","kolay",
 ["Yay daha çok sıkıştırıldıkça depolanan esneklik potansiyel enerjisi artar.","Topun kütlesi arttıkça kinetik enerjisi artar.",
  "Yay türü değiştikçe esneklik potansiyel enerjisi değişir.","Fırlatıcı daha yükseğe konursa top daha hızlı fırlar."],
 [None,"Toplar özdeştir; kütle bu düzenekte değişmemektedir.","Fırlatıcılar özdeştir; yay türü sabit tutulmuştur.","Üç fırlatıcı da aynı masada durmaktadır; yükseklik değiştirilmemiştir."],
-"Fotoğrafta fırlatıcılar ve toplar özdeştir; tek fark yayların sıkıştırılma miktarıdır. Bu düzenek, sıkıştırma miktarının yayda depolanan esneklik potansiyel enerjisine etkisini sınar. 'Yay türü' çeldiricisi, özdeş yaylarda sabit tutulan değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
+"Görselde fırlatıcılar ve toplar özdeştir; tek fark yayların sıkıştırılma miktarıdır. Bu düzenek, sıkıştırma miktarının yayda depolanan esneklik potansiyel enerjisine etkisini sınar. 'Yay türü' çeldiricisi, özdeş yaylarda sabit tutulan değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
 
 # 41
 q("hipotez sınama","bağlam","orta",
@@ -695,7 +695,7 @@ q(tip='süreç sıralama',
 # O1 — deney tasarlatan
 GEM["P42"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: a deep rectangular tray filled with smooth flour; one steel ball; a one-metre wooden measuring stick; a ruler; a small flat spatula for levelling the flour; a notebook and pencil. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","orta",
-"Bilim kulübünden Merve, 'Bir cismin yerden yüksekliği çekim potansiyel enerjisini nasıl etkiler?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler fotoğraflandı.",
+"Bilim kulübünden Merve, 'Bir cismin yerden yüksekliği çekim potansiyel enerjisini nasıl etkiler?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir.",
 [("Merve'nin araştırması için sınanabilir bir hipotez yazınız.","Bilye daha yüksekten bırakıldıkça çekim potansiyel enerjisi artar; unda daha derin çukur açar.",2,
   "Yükseklik ile enerji arasındaki ilişkinin yönünü verip ölçülecek göstergeyi (çukur) belirtmeyen cevap 1 puan alır."),
  ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: bırakma yüksekliği. Bağımlı: unda oluşan çukurun derinliği. Kontrol: aynı bilye, aynı un tepsisi, unun her seferinde düzlenmesi.",4,
@@ -757,7 +757,7 @@ o("karşılaştırma","orta",
 # O7 — deney tasarlatan
 GEM["P47"]=("""Single top-down view of materials neatly arranged on a white laboratory table, each separate: two springs of the same length but clearly different thickness (one made of thin wire, one made of thick wire); a short transparent vertical tube that a spring fits into; one small light plastic ball; a tall vertical measuring stick on a stand; a ruler. No people, no hands. No text, letters or numbers readable anywhere.""",[])
 o("deney tasarımı","zor",
-"Mühendislik kulübünden Kerem, 'Yayın türü, depolanan esneklik potansiyel enerjisini etkiler mi?' sorusunu araştırmak istiyor. Kulübün malzemeleri fotoğraflandı.",
+"Mühendislik kulübünden Kerem, 'Yayın türü, depolanan esneklik potansiyel enerjisini etkiler mi?' sorusunu araştırmak istiyor. Kulübün malzemeleri görselde gösterilmiştir.",
 [("Kerem'in deneyinde bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: yayın türü (ince ya da kalın telli yay). Bağımlı: topun çıktığı yükseklik (enerjinin göstergesi). Kontrol: aynı top, aynı sıkıştırma miktarı, aynı tüp, ölçümün aynı yöntemle yapılması.",4,
   "Bağımsız ve bağımlı değişkenleri yazan 2 puan; kontrol değişkenlerinden 'aynı sıkıştırma miktarı'nı yazan 1, bir başkasını yazan 1 puan daha alır."),
  ("Deneyin adımlarını yazınız.","1) İnce yayı tüpe yerleştirip cetvelle 2 cm sıkıştırmak. 2) Topu yayın üstüne koyup yayı serbest bırakmak, topun çıktığı yüksekliği ölçüm çubuğundan okumak. 3) Aynı işlemi kalın yayla aynı sıkıştırmayla yapmak. 4) Her yay için ölçümü üçer kez tekrarlayıp ortalamaları karşılaştırmak.",4,
