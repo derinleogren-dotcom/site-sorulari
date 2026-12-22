@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T01",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -30,53 +30,62 @@
    ],
    "cevap": "B",
    "ilke": "Olay-tarih eşleşmesi çizelgeden okunur.",
-   "veri": "Nobel → 2015.",
+   "veri": "Çizelgede 'won the Nobel Prize in Chemistry' yazısının üstünde 2015 vardır; öteki yıllar doğum ve okul yıllarıdır.",
    "sonuc": "2015. Cevap B.",
    "celdiriciler": {
-    "A": "Doğum yılı.",
-    "C": "Doktora yılı.",
-    "D": "Tıp fakültesini bitirdiği yıl."
+    "A": "Çizelgedeki ilk yılı alır; 1946 Aziz Sancar'ın doğum yılıdır.",
+    "C": "Doktorasını bitirdiği yılı ödül yılı sanır.",
+    "D": "Tıp fakültesinden mezun olduğu yılı ödülle karıştırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen zaman çizelgesi",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T02",
-   "tip": "Görselli · zaman çizelgesi",
+   "tip": "Görselli · kasabanın eski yapıları",
    "kalip": "Görselli · zaman çizelgesi",
    "beceri": "hesap",
    "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A radio programme called \"Women in Science\" is talking about Dr Elif Tan. The presenter says: <i>\"She was born in 1958. Twenty-four years later, she finished medical school.\"</i>\n\n**Which year does the presenter mean, according to the timeline?**",
+   "kok": "A guide is showing some visitors around a small town:\n\n<i>\"Our town library is on the left. Next to it, you can see the old cinema. It opened ten years before the library. My parents met there! It closed in 1990, and now it is a café.\"</i>\n\nOne of the visitors has got an information sheet, but a year is missing.\n\n**Which year is missing on the sheet?**",
    "secenekler": [
-    "1976",
-    "1982",
-    "1990",
-    "2011"
+    "1962",
+    "1952",
+    "1972",
+    "1990"
    ],
    "cevap": "B",
-   "ilke": "Doğum yılına söylenen süre eklenir, sonuç zaman çizelgesindeki olayla doğrulanır.",
-   "veri": "1958 doğum; 1976 tıp fakültesine başladı; 1982 tıp fakültesini bitirdi; 1990 Kanada; 2011 bilim ödülü.",
-   "sonuc": "1958 + 24 = 1982; çizelgede 1982 'finished medical school'. Cevap B.",
+   "ilke": "Metindeki süre, belgedeki yıla uygulanır; 'before' önceki bir yılı gösterir.",
+   "veri": "Belge: Library opened in 1962. Metin: the cinema opened ten years before the library.",
+   "sonuc": "1962 − 10 = 1952.",
    "celdiriciler": {
-    "A": "1976 fakülteye başladığı yıldır.",
-    "C": "1990'da Kanada'ya taşındı.",
-    "D": "2011'de ödül aldı."
+    "A": "Kütüphanenin açıldığı yılı sinemanın yılı sanır.",
+    "C": "'Before' sözcüğünü 'after' gibi anlar ve on yıl ekler.",
+    "D": "Sinemanın kapandığı yılı açıldığı yıl diye alır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
-   "gorsel": "gorseller/T02.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "gorsel": "gorseller/v3_T02.png",
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "kasabanın eski yapıları",
+   "gorsel_islev": "Kütüphanenin açılış yılı yalnız bilgi kâğıdındadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kütüphanenin açılış yılı yalnız bilgi kâğıdındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 3,
@@ -110,45 +119,54 @@
    "gorsel": "gorseller/T03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T04",
-   "tip": "Görselli · tablo",
+   "tip": "Görselli · müze dedektifi",
    "kalip": "Görselli · tablo",
    "beceri": "tarih",
-   "zorluk": "kolay",
+   "zorluk": "zor",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The music teacher shows a card about a famous Turkish singer and says: <i>\"Barış Manço was a famous singer. He was born in ______ .\"</i>\n\n**What is the missing information, according to the card?**",
+   "kok": "In a radio play, Detective Mira is talking to the museum guard:\n\n<i>\"Someone took the gold coin yesterday at three o'clock. This person arrived before two o'clock and left after three. The camera shows a person in a red coat.\"</i>\n\nThe guard gives her yesterday's visitor list.\n\n**Who should the detective talk to?**",
    "secenekler": [
-    "1999",
-    "1977",
-    "1943",
-    "1913"
+    "Mr Kara",
+    "Ms Ova",
+    "Mr Sel",
+    "Ms Tan"
    ],
    "cevap": "C",
-   "ilke": "Kart bilgisi okunur.",
-   "veri": "Born: 1943.",
-   "sonuc": "1943. Cevap C.",
+   "ilke": "Metindeki üç koşul listedeki her kişiye tek tek uygulanır.",
+   "veri": "Koşullar: ikiden önce geldi, üçten sonra çıktı, kırmızı palto. Mr Sel: 1.15, 3.30, red.",
+   "sonuc": "Üç koşulu birden sağlayan kişi Mr Sel'dir.",
    "celdiriciler": {
-    "A": "Ölüm yılı.",
-    "B": "Kartta yok.",
-    "D": "Sabiha Gökçen'in doğum yılı."
+    "A": "Yalnız geliş saatine ve paltoya bakar; o kişi 2.45'te, saat üçten önce çıkmıştır.",
+    "B": "Çıkış saatini ve paltoyu uygun bulur, ikiden sonra geldiğini fark etmez.",
+    "D": "İki saati de uygun bulur ama paltonun rengini dinlemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
-   "gorsel": "gorseller/T04.png",
-   "gorsel_kaynak": "kodla çizilen veri tablosu",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "gorsel": "gorseller/v3_T04.png",
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "müze dedektifi",
+   "gorsel_islev": "Ziyaretçilerin saatleri ve palto renkleri yalnız listededir.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Ziyaretçilerin saatleri ve palto renkleri yalnız listededir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T05",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -166,23 +184,24 @@
    ],
    "cevap": "C",
    "ilke": "Ayrıntı karttan bulunur.",
-   "veri": "TV show: 7'den 77'ye.",
+   "veri": "Kartta 'TV show' satırında 7'den 77'ye (1988 – 1998) yazar; bu da on yıl eder.",
    "sonuc": "7'den 77'ye. Cevap C.",
    "celdiriciler": {
-    "A": "Doğum yeri.",
-    "B": "Kişinin adı.",
-    "D": "Konu dışı."
+    "A": "Karttaki yer adını okur; İstanbul onun doğduğu şehirdir.",
+    "B": "Kartın başlığını program adı sanır; bu, kişinin adıdır.",
+    "D": "Kartta geçmeyen bir ödülün adını seçer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T06",
    "tip": "Bağlam · dinleme metni",
    "kalip": "Bağlam · dinleme metni",
@@ -203,122 +222,133 @@
    "veri": "Tabela: Architect: Mimar Sinan · Built: 1568 – 1575 · Sinan's age at the end: over 80.",
    "sonuc": "Mimar: Mimar Sinan; bitiş yılı 1575. Cevap D.",
    "celdiriciler": {
-    "A": "1568 başlangıç yılıdır.",
-    "B": "Zeynep'in babası camiyi yapmadı.",
-    "C": "Sinan bitirdiğinde 80 yaşın üzerindeydi; genç değildi."
+    "A": "Kişiyi doğru bulur ama yapımın başladığı yılı seçer.",
+    "B": "Bitiş yılını bulur, konuşan kişinin babasını mimar sanır.",
+    "C": "Başlangıç yılını alır, mimarın seksen yaşını geçtiğini dinlemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T07",
-   "tip": "Bağlam · dinleme metni",
+   "tip": "Bağlam · göle düşen telefon",
    "kalip": "Bağlam · dinleme metni",
    "beceri": "zaman ifadesi",
    "zorluk": "orta",
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep's talk about her summer holiday continues:\n\n<i>\"Last summer we went to Edirne. We visited the Selimiye Mosque. Mimar Sinan built it. He was over eighty years old when he finished it!\"</i>\n\n**When did Zeynep go to Edirne?**",
+   "kok": "Derya gets a voice message from her cousin Naz on Monday evening:\n\n<i>\"Hi Derya! Sorry I didn't call you on Sunday. On Saturday we went to the lake. I tried to take a photo of a duck, and my phone fell into the water! I was at school all day today, but after school I bought a new phone. Is your number still the same?\"</i>\n\n**Why didn't Naz call Derya on Sunday?**",
    "secenekler": [
-    "last summer",
-    "last winter",
-    "eighty years ago",
-    "yesterday"
+    "Because she didn't have a phone that day.",
+    "Because she was at school all day.",
+    "Because she was at the lake that day.",
+    "Because she didn't know Derya's number."
    ],
    "cevap": "A",
-   "ilke": "Zaman ifadesi dinlenir.",
-   "veri": "'Last summer…'",
-   "sonuc": "last summer. Cevap A.",
+   "ilke": "Olaylar günlere yerleştirilir: cumartesi, pazar, pazartesi.",
+   "veri": "Saturday: telefon suya düştü. Monday: yeni telefon aldı.",
+   "sonuc": "Pazar günü telefonu yoktu; bu yüzden arayamadı.",
    "celdiriciler": {
-    "B": "Metinde 'summer'.",
-    "C": "Mimar Sinan'ın yaşı.",
-    "D": "Metinde yok."
+    "B": "Pazartesi gününe ait bilgiyi pazar gününün nedeni sanır.",
+    "C": "Göle cumartesi gidildiğini kaçırır; gün adlarını karıştırır.",
+    "D": "Mesajın sonundaki soruyu neden gibi alır; o soru arayamama nedeni değildir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "göle düşen telefon"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T08",
-   "tip": "Görselli · zaman çizelgesi",
+   "tip": "Bağlam · bisikletle Türkiye turu",
    "kalip": "Görselli · zaman çizelgesi",
    "beceri": "hesap",
    "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "At an art gallery, the guide shows a timeline about the painter Leyla Ak and says: <i>\"She moved to another country seven years after her first exhibition.\"</i>\n\n**Which country did Leyla move to, and when?**",
+   "kok": "You hear this news on the radio:\n\n<i>\"Cyclist Defne Alp finished her long journey yesterday. She started in İzmir on 3 May. She arrived in Ankara on 12 May and rested there for two days. She got to Kayseri on 18 May, and finally she arrived in Van on 5 June.\"</i>\n\n**Which note shows Defne's journey correctly?**",
    "secenekler": [
-    "Trabzon – 1950",
-    "Paris, France – 1975",
-    "Paris, France – 1982",
-    "Art school – 1968"
+    "İzmir: 3 May – Ankara: 14 May – Kayseri: 18 May – Van: 5 June",
+    "İzmir: 3 May – Kayseri: 12 May – Ankara: 18 May – Van: 5 June",
+    "İzmir: 3 May – Ankara: 12 May – Kayseri: 18 May – Van: 5 June",
+    "İzmir: 5 May – Ankara: 12 May – Kayseri: 18 May – Van: 3 June"
    ],
    "cevap": "C",
-   "ilke": "1975 + 7 = 1982.",
-   "veri": "1982 moved to Paris.",
-   "sonuc": "Paris, 1982. Cevap C.",
+   "ilke": "Haberde her şehir bir tarihle birlikte söylenir; şehir–tarih çiftleri nota aktarılır.",
+   "veri": "started in İzmir on 3 May; arrived in Ankara on 12 May; got to Kayseri on 18 May; arrived in Van on 5 June.",
+   "sonuc": "Dört çifti de doğru gösteren not C'dir.",
    "celdiriciler": {
-    "A": "Doğum yeri.",
-    "B": "1975 ilk sergi.",
-    "D": "Okul."
+    "A": "Ankara'ya varış yerine oradan ayrıldığı günü yazar.",
+    "B": "Ankara ile Kayseri'nin sırasını değiştirir.",
+    "D": "İlk ve son günün sayılarını birbirine karıştırır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
-   "gorsel": "gorseller/T08.png",
-   "gorsel_kaynak": "kodla çizilen zaman çizelgesi",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "gorsel": null,
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "bisikletle Türkiye turu"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T09",
-   "tip": "Görselli · olumsuz kök",
+   "tip": "Görselli · okul bahçesindeki zaman kutusu",
    "kalip": "Görselli · olumsuz kök",
    "beceri": "tarih",
-   "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "zorluk": "zor",
+   "uyaran": "belge",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "At a photography exhibition, a guide talks about the life of Mert Aydın. Next to the photos, there is a timeline.\n\n**Which of the guide's sentences is NOT correct, according to the timeline?**",
+   "kok_tipi": "olumlu",
+   "kok": "The students find an old box under a tree in the school garden. The headteacher tells the story of the box:\n\n<i>\"Your parents' class put this box here. Look at the note on it! We forgot about the box, so you are opening it two years late. Today is 14 May 2026.\"</i>\n\n**When did the parents' class put the box there?**",
    "secenekler": [
-    "He was born in 1960.",
-    "He bought his first camera in 1978.",
-    "He moved to London in 1993.",
-    "He had his first exhibition in London."
+    "in 2026",
+    "in 2024",
+    "in 2006",
+    "in 2004"
    ],
    "cevap": "D",
-   "ilke": "Olumsuz kökte her cümledeki yıl ve yer çizelgeyle tek tek karşılaştırılır.",
-   "veri": "1960 Kars'ta doğdu; 1978 ilk fotoğraf makinesi; 1985 Ankara'da ilk sergi; 1993 Londra'ya taşındı; 2008 fotoğraf kitabı.",
-   "sonuc": "İlk sergi Londra'da değil Ankara'da. Cevap D.",
+   "ilke": "Son durumdan geriye gidilir: önce gecikme, sonra nottaki süre çıkarılır.",
+   "veri": "Kutu 2026'da, iki yıl geç açıldı → açılması gereken yıl 2024. Not: 'open after twenty years'.",
+   "sonuc": "2024 − 20 = 2004.",
    "celdiriciler": {
-    "A": "1960 doğum yılıdır.",
-    "B": "1978'de ilk makinesini aldı.",
-    "C": "1993'te Londra'ya taşındı."
+    "A": "Kutunun açıldığı yılı konulduğu yıl sanır.",
+    "B": "Yalnız iki yıllık gecikmeyi çıkarır, nottaki yirmi yılı unutur.",
+    "C": "Yalnız yirmi yılı çıkarır; iki yıllık gecikmeyi hesaba katmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
-   "gorsel": "gorseller/T09.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "gorsel": "gorseller/v3_T09.png",
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "okul bahçesindeki zaman kutusu",
+   "gorsel_islev": "Yirmi yıl bilgisi yalnız kutunun üstündeki nottadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yirmi yıl bilgisi yalnız kutunun üstündeki nottadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T10",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -336,23 +366,24 @@
    ],
    "cevap": "A",
    "ilke": "1955 + 10.",
-   "veri": "On yaşında taşındı.",
+   "veri": "Dede 1955'te doğdu ve 'when he was ten' yani on yaşındayken İstanbul'a taşındı: 1955 + 10.",
    "sonuc": "1965. Cevap A.",
    "celdiriciler": {
-    "B": "Doğum yılı.",
-    "C": "Hesap hatası.",
-    "D": "Hesap hatası."
+    "B": "Dedenin doğduğu yılı taşındığı yıl olarak alır.",
+    "C": "On yaş yerine beş yaş eklenmiş gibi hesaplar.",
+    "D": "On yıl yerine yirmi yıl ekler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T11",
    "tip": "Görselli · müze",
    "kalip": "Görselli · müze",
@@ -364,59 +395,61 @@
    "kok": "On a school trip to a museum, the guide stops in front of a statue and says: <i>\"This statue is very old. You can find all the information on the museum label.\"</i>\n\n**According to the museum label, which information is correct?**",
    "secenekler": [
     "People made the statue about 2,000 years ago.",
-    "People made the statue in 1904.",
-    "The statue is in Room 5.",
-    "The statue is made of wood."
+    "People made the statue in Ephesus in 1904.",
+    "Visitors can see the statue in Room 5.",
+    "People made the statue of wood."
    ],
    "cevap": "A",
    "ilke": "Etiketteki her satır seçeneklerle karşılaştırılır; yapım tarihi ile bulunma tarihi ayırt edilir.",
    "veri": "Etiket: Marble statue of a young woman · made about 2,000 years ago · found in Ephesus in 1904 · Room 3.",
    "sonuc": "Heykel yaklaşık 2.000 yıl önce yapıldı. Cevap A.",
    "celdiriciler": {
-    "B": "1904 bulunduğu yıldır, yapıldığı yıl değil.",
-    "C": "Heykel 3 numaralı salondadır.",
-    "D": "Heykel mermerdendir."
+    "B": "Heykelin bulunduğu yılı yapıldığı yıl sanır; 1904 bulunma yılıdır.",
+    "C": "Salon numarasını yanlış okur; heykel 3 numaralı salondadır.",
+    "D": "Malzeme satırına bakmaz; heykel mermerden yapılmıştır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T12",
-   "tip": "Görselli · tablo",
+   "tip": "Bağlam · yazarın pes etmeyişi",
    "kalip": "Görselli · tablo",
    "beceri": "çıkarım",
    "zorluk": "orta",
-   "uyaran": "tablo",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The Maths teacher shows a card about a famous mathematician and says: <i>\"In 2009, people started to see his face every day.\"</i>\n\n**Why did people start to see his face every day, according to the card?**",
+   "kok": "A podcast tells the story of the writer Derya Ak:\n\n<i>\"Derya wrote her first children's book in 2001. Nine companies read it and said no. She worked on the story again, and in 2004 she sent it to a tenth company. The book came out in 2005. Today children in thirty countries read it.\"</i>\n\n**Which information shows that Derya didn't give up?**",
    "secenekler": [
-    "His picture was on the 10 lira note.",
-    "He was on TV every day.",
-    "He wrote a book.",
-    "He was a pilot."
+    "She wrote her first children's book in 2001.",
+    "Nine companies read her book and said no.",
+    "She sent her book to a tenth company in 2004.",
+    "Children in thirty countries read her book today."
    ],
-   "cevap": "A",
-   "ilke": "Tarih-olay eşleşmesi.",
-   "veri": "On the money: 10 TL (2009).",
-   "sonuc": "Banknotta resmi vardı. Cevap A.",
+   "cevap": "C",
+   "ilke": "'Didn't give up' olumsuz bir yanıttan sonra yeniden denemeyi anlatır; kanıt bir davranış olmalıdır.",
+   "veri": "Dokuz yayınevi 'no' dedi; Derya öyküyü yeniden yazdı ve onuncu yayınevine gönderdi.",
+   "sonuc": "Yeniden denediğini gösteren bilgi C'dir.",
    "celdiriciler": {
-    "B": "Kartta TV yok.",
-    "C": "Kartta yok.",
-    "D": "Matematikçi."
+    "A": "İşe başlamayı pes etmemenin kanıtı sanır; henüz bir güçlük yoktur.",
+    "B": "Yaşadığı güçlüğü söyler ama Derya'nın bundan sonra ne yaptığını göstermez.",
+    "D": "Sonuçtaki başarıyı seçer; çabasını gösteren davranışı değil."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
-   "gorsel": "gorseller/T12.png",
-   "gorsel_kaynak": "kodla çizilen veri tablosu",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "gorsel": null,
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "yazarın pes etmeyişi"
   },
   {
    "no": 13,
@@ -450,11 +483,12 @@
    "gorsel": "gorseller/T13.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T14",
    "tip": "Bağlam · soru türü",
    "kalip": "Bağlam · soru türü",
@@ -475,20 +509,21 @@
    "veri": "Kart: School: Atatürk Secondary School, İzmir · Class 7-B · Started school: 2019 · Lessons start: 08.30.",
    "sonuc": "Okula başladığı yıl 2019. Cevap D.",
    "celdiriciler": {
-    "A": "08.30 derslerin başlama saatidir.",
-    "B": "'When' sorusuna evet/hayır cevabı verilmez.",
-    "C": "İzmir yer bilgisidir."
+    "A": "Derslerin başlama saatini okula başladığı yıl yerine yazar.",
+    "B": "'When' sorusuna evet/hayır cevabı vermeye çalışır.",
+    "C": "Kartta okulun bulunduğu şehri okur; soru zaman sorar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T14.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T15",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -506,57 +541,66 @@
    ],
    "cevap": "C",
    "ilke": "1980 + 5 = 1985 → fırın.",
-   "veri": "1985: opened a bakery.",
+   "veri": "Düğün 1980'dedir; beş yıl sonrası 1985'tir ve orada 'opened a bakery' yazar.",
    "sonuc": "Fırın. Cevap C.",
    "celdiriciler": {
-    "A": "Lise bitirme.",
-    "B": "Hediye düğünü simgeliyor.",
-    "D": "Çizelgede yok."
+    "A": "1972'deki okul bitirme olayını iş kurma sanır.",
+    "B": "1980'deki hediye resmine bakar; o resim düğünü gösterir.",
+    "D": "Çizelgede bulunmayan bir işi köy sözcüğünden çıkarır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T15.png",
    "gorsel_kaynak": "kodla çizilen zaman çizelgesi",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T16",
-   "tip": "Görselli · olumsuz kök",
+   "tip": "Görselli · kayıp eşya bürosu",
    "kalip": "Görselli · olumsuz kök",
    "beceri": "bilgi yeterliliği",
    "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "form",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Tuna's grandma talks about her life on a family video, and Tuna makes a timeline from her words.\n\n**Which question can NOT be answered with Tuna's timeline?**",
+   "kok_tipi": "olumlu",
+   "kok": "Suna calls the lost property office of the bus company:\n\n<i>\"Hello! My name is Suna Er. I lost my bag on the bus yesterday afternoon. It's a small green bag, and there was a book in it. Can you help me?\"</i>\n\nThe officer writes her answers on this form.\n\n**Which question should the officer ask Suna to complete the form?**",
    "secenekler": [
-    "When was Grandma Ayşe born?",
-    "What was the name of her first school?",
-    "When did she get married?",
-    "What did she write in 2015?"
+    "When did you lose the bag?",
+    "Which bus were you on?",
+    "What colour was the bag?",
+    "What was there in the bag?"
    ],
    "cevap": "B",
-   "ilke": "Çizelgede bulunan ve bulunmayan bilgi ayırt edilir.",
-   "veri": "1952 Sinop'ta doğdu; 1970 öğretmen oldu; 1974 evlendi; 1999 emekli oldu; 2015 yemek kitabı yazdı.",
-   "sonuc": "Okulun adı çizelgede yok. Cevap B.",
+   "ilke": "Dinlenen bilgiler formdaki satırlara yerleştirilir; boş kalan satır için soru sorulur.",
+   "veri": "Name: Suna Er; item: small green bag; inside: a book; lost: yesterday afternoon. Bus number söylenmedi.",
+   "sonuc": "Eksik bilgi otobüs numarasıdır: Which bus were you on?",
    "celdiriciler": {
-    "A": "1952 çizelgede var.",
-    "C": "1974 evlilik yılıdır.",
-    "D": "2015'te yemek kitabı yazdı."
+    "A": "Suna 'yesterday afternoon' diyerek zamanı zaten söylemiştir.",
+    "C": "Çantanın yeşil olduğunu dinlememiş olur.",
+    "D": "Çantada kitap olduğu bilgisini kaçırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
-   "gorsel": "gorseller/T16.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "gorsel": "gorseller/v3_T16.png",
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "kayıp eşya bürosu",
+   "gorsel_islev": "Görevlinin hangi bilgilere gerek duyduğu yalnız formdadır.",
+   "cizim": {
+    "tur": "form",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Görevlinin hangi bilgilere gerek duyduğu yalnız formdadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T17",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -574,23 +618,24 @@
    ],
    "cevap": "C",
    "ilke": "Dinlenen bilgi grafikte doğrulanır.",
-   "veri": "1 kitap = September.",
+   "veri": "Grafikte tek kitabı gösteren sütun eylüldür; okulun açılması da bu ayla uyumludur.",
    "sonuc": "September. Cevap C.",
    "celdiriciler": {
-    "A": "2 kitap.",
-    "B": "3 kitap.",
-    "D": "En çok: 6."
+    "A": "Mart sütununda bir değil iki kitap vardır.",
+    "B": "Mayıs sütununda bir değil üç kitap vardır.",
+    "D": "Defne'nin en çok kitap okuduğu ayı seçer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T17.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T18",
    "tip": "Uzun şıklı · dinleme",
    "kalip": "Uzun şıklı · dinleme",
@@ -611,20 +656,21 @@
    "veri": "1967 doğum. Tablo: 1988 Seoul gold, 1992 Barcelona gold, 1996 Atlanta gold.",
    "sonuc": "1988–1996 arasında üç olimpiyat altını. Cevap B.",
    "celdiriciler": {
-    "A": "1967 doğum yılıdır.",
-    "C": "Seul'de yalnız bir altın kazandı.",
-    "D": "1988 doğum yılı değil, ilk altın yılıdır."
+    "A": "Doğum yılını ilk madalya yılı sanır; 1967'de doğmuştur.",
+    "C": "Bütün altınları ilk şehirde sanır; tabloda üç ayrı şehir vardır.",
+    "D": "İlk altın madalya yılını doğum yılıyla karıştırır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": "gorseller/T18.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_L1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T19",
    "tip": "Bağlam · boşluk",
    "kalip": "Bağlam · boşluk",
@@ -633,7 +679,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A podcast for students tells the life stories of scientists. The presenter says:\n\n<i>\"Cahit Arf was a great mathematician. He ______ in 1910 in Thessaloniki.\"</i>\n\n**Which words complete the presenter's sentence?**",
+   "kok": "A podcast for students tells the life stories of scientists. The presenter says:\n\n<i>\"Marie Curie was a great scientist. She ______ in 1867 in Warsaw, Poland. She won two Nobel Prizes.\"</i>\n\n**Which words complete the presenter's sentence?**",
    "secenekler": [
     "is born",
     "born",
@@ -641,24 +687,25 @@
     "was born"
    ],
    "cevap": "D",
-   "ilke": "Doğum: was/were born.",
-   "veri": "He + was born.",
-   "sonuc": "was born. Cevap D.",
+   "ilke": "Doğum bilgisi geçmiş zamanda 'was / were born' ile verilir.",
+   "veri": "Özne 'She' tekildir ve olay 1867'de, geçmişte olmuştur; bu yüzden 'was' gerekir.",
+   "sonuc": "She was born in 1867.",
    "celdiriciler": {
-    "A": "Geçmiş olay; 'was'.",
-    "B": "Yardımcı fiil eksik.",
-    "C": "Tekil özne."
+    "A": "Geçmişteki bir doğumu geniş zamandaki 'is' ile anlatır.",
+    "B": "'Born' sözcüğünü yardımcı fiil olmadan kullanır.",
+    "C": "'She' tekil öznesiyle çoğul 'were' kullanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3L1_T20",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -676,19 +723,20 @@
    ],
    "cevap": "D",
    "ilke": "Ayrıntı dinlenir.",
-   "veri": "'We saw an old telephone.'",
+   "veri": "Emre 'We saw an old telephone. It was from 1876!' der; gördüğü eşya eski bir telefondur.",
    "sonuc": "Eski telefon. Cevap D.",
    "celdiriciler": {
-    "A": "Eski telefon.",
-    "B": "Metinde yok.",
-    "C": "Metinde yok."
+    "A": "Emre eski bir telefondan söz eder; bilgisayar hiç geçmez.",
+    "B": "'Science museum' sözünden bir bilim insanıyla karşılaştığını sanır.",
+    "C": "'With my class' sözünü sergilenen fotoğraflar sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.L1 Students will be able to recognize specific information in oral texts dealing with past events and dates.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak"
+   "kaynak": "Program E7.3.L1 · Students will be able to recognize specific information in oral texts dealing with past events and dates. — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }

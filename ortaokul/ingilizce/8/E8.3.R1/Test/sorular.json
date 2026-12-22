@@ -26,24 +26,24 @@
     "D"
    ],
    "cevap": "A",
-   "ilke": "Metindeki süreç → ayran.",
-   "veri": "Yoğurt, su, tuz, köpük, soğuk.",
-   "sonuc": "A.",
+   "ilke": "Ürün, metindeki malzeme ve sunuş biçiminden bulunur.",
+   "veri": "Yoğurt, soğuk su, tuz; köpürene kadar çırpılıyor, bardakta soğuk içiliyor.",
+   "sonuc": "Anlatılan içecek ayrandır: A.",
    "celdiriciler": {
-    "B": "Çay sıcak içilir.",
-    "C": "Çorba; yoğurt + su değil.",
-    "D": "Kek fırında."
+    "B": "Geleneksel içecek deyince çayı seçer; metinde soğuk içiliyor.",
+    "C": "Tuz ve suyu çorba malzemesi sanır.",
+    "D": "'Whisk' fiilini kek hamuru çırpmakla eşler."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: ayran bardağı, çay, çorba, kek.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -64,16 +64,16 @@
     "Chocolate cake"
    ],
    "cevap": "C",
-   "ilke": "Malzemeler + adımlar → yemek.",
-   "veri": "Soğan, biber, domates, yumurta, tava.",
-   "sonuc": "Menemen.",
+   "ilke": "Malzemeler ve pişirme yolu birlikte yemeği gösterir.",
+   "veri": "Soğan, biber, domates ve yumurta tavada pişiriliyor, ekmekle yeniyor.",
+   "sonuc": "Karttaki yemek menemendir.",
    "celdiriciler": {
-    "A": "İçecek değil.",
-    "B": "Yumurta, soğan, kızartma.",
-    "D": "Fırın, şeker yok."
+    "A": "Kartta adı yazmadığı için içecek olabileceğini düşünür.",
+    "B": "'Chop' fiilini meyve doğramakla eşler.",
+    "D": "Yumurtayı görünce kek yapıldığını sanır; un ve şeker yok."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/02.png",
    "cizim": {
     "tur": "belge",
@@ -81,7 +81,8 @@
     "tarif": "Buzdolabında annenin tarif kartı: soğan-biber kızart, domates, 4 yumurta (menemen; ad yazmıyor).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -90,36 +91,39 @@
    "ogrenme_ciktisi": "E8.3.R1 Students will be able to understand the overall meaning of short texts about a process.",
    "beceri": "adım sırası",
    "zorluk": "orta",
-   "uyaran": "ekran",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem is watching a cooking show, and the chef's steps for a breakfast dish appear on the screen.\n\n**According to the screen, what do you do just before you add the eggs?**",
+   "kok": "Nehir started to make a bowl in a pottery workshop last Saturday. Saturday was Day 1. There is a plan on the workshop wall.\n\n**Where was Nehir's bowl on Monday?**",
    "secenekler": [
-    "Chop the onion.",
-    "Cook the tomatoes for five minutes.",
-    "Serve with bread.",
-    "Fry the peppers."
+    "It was waiting for a shape.",
+    "It was drying on a shelf.",
+    "It was in a very hot oven.",
+    "It was ready for the paint."
    ],
    "cevap": "B",
-   "ilke": "Yumurtadan hemen önceki adım.",
-   "veri": "… domates ekle, 5 dk pişir → yumurta.",
-   "sonuc": "Domatesi pişirmek.",
+   "ilke": "Gün sayısı bulunur, sonra plandaki aşamayla eşlenir.",
+   "veri": "Cumartesi 1., pazar 2., pazartesi 3. gün; 2. ve 3. günlerde kâse rafta kuruyor.",
+   "sonuc": "Pazartesi günü kâse rafta kurumaktaydı.",
    "celdiriciler": {
-    "A": "İlk adım.",
-    "C": "Son adım.",
-    "D": "Domatesten önce."
+    "A": "Cumartesiyi birinci gün saymaz, süreci pazartesi başlatır.",
+    "C": "Pazartesiyi dördüncü gün sayar; o gün salıdır.",
+    "D": "Kuruma biter bitmez boyandığını sanır, fırını atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/03.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.png",
    "cizim": {
-    "tur": "ekran",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "TV ekranında 5 adım: doğra, kızart, domatesi 5 dk pişir, yumurta kır, ekmekle servis.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi gün ne yapıldığı yalnız plandadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "seramik atölyesi",
+   "gorsel_islev": "Hangi gün ne yapıldığı yalnız plandadır."
   },
   {
    "no": 4,
@@ -134,22 +138,23 @@
    "kok_tipi": "olumlu",
    "kok": "A science magazine for children has a short article about honey:\n\"Have you ever wondered how honey reaches your table? First, bees collect nectar from flowers. They carry it to the hive and turn it into honey. Then beekeepers take the honeycombs out of the hive. Finally, the honey is separated from the wax and put into jars.\"\n\n**What is the article mainly about?**",
    "secenekler": [
-    "Why bees are dangerous",
-    "How to plant flowers",
-    "The price of honey in markets",
-    "The process of making honey"
+    "How bees find the best flowers",
+    "How people build a new hive",
+    "How honey helps us stay healthy",
+    "How honey comes to our tables"
    ],
    "cevap": "D",
-   "ilke": "Ana fikir sürecin bütünü.",
-   "veri": "Nektar → kovan → petek → kavanoz.",
-   "sonuc": "Bal yapımı.",
+   "ilke": "Ana konu, metindeki bütün aşamaları kapsar.",
+   "veri": "Nektar toplama, kovan, petekleri çıkarma, balı ayırma ve kavanozlama anlatılıyor.",
+   "sonuc": "Metin balın soframıza gelişini anlatıyor.",
    "celdiriciler": {
-    "A": "Tehlike yok.",
-    "B": "Çiçek dikimi yok.",
-    "C": "Fiyat yok."
+    "A": "İlk adımdaki çiçekleri metnin bütünü sanır.",
+    "B": "'Hive' sözcüğünden kovan yapımı anlatıldığını çıkarır.",
+    "C": "Balla ilgili bildiği bir bilgiyi metne ekler."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -170,16 +175,16 @@
     "Picture 4"
    ],
    "cevap": "B",
-   "ilke": "Her görsel metindeki adımla eşlenir.",
-   "veri": "1 kabuk, 2 toprak, 3 market sepeti, 4 su.",
-   "sonuc": "Market adımı yok.",
+   "ilke": "Her resim, yönergedeki bir adımla eşlenir.",
+   "veri": "Kabuk toplama 1, büyük saksı 2, su ekleme 4; alışveriş sepetinin karşılığı yok.",
+   "sonuc": "Yönergede olmayan resim 3'tür.",
    "celdiriciler": {
-    "A": "Kabuk toplama.",
-    "C": "Toprak ekleme.",
-    "D": "Sulama."
+    "A": "Kabuğu toplama adımını meyve yemek sanır.",
+    "C": "Saksının 'big pot' olduğunu fark etmez.",
+    "D": "Her hafta su eklendiğini gözden kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "şema",
@@ -187,7 +192,8 @@
     "tarif": "Kompost resimleri: 1 kabuk, 2 saksı, 3 alışveriş sepeti (ilgisiz), 4 sulama kabı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 6,
@@ -208,16 +214,17 @@
     "I, II and III"
    ],
    "cevap": "C",
-   "ilke": "Öncüller metinle karşılaştırılır.",
-   "veri": "İki saat, nişasta, soğuduktan sonra kesilir.",
-   "sonuc": "II ve III.",
+   "ilke": "Her öncül metindeki ilgili cümleyle karşılaştırılır.",
+   "veri": "İki saat pişiyor (I yanlış); kaynatılan karışıma nişasta ekleniyor (II); soğuyunca kesiliyor (III).",
+   "sonuc": "II ve III doğrudur.",
    "celdiriciler": {
-    "A": "Uzun sürüyor.",
-    "B": "I yanlış.",
-    "D": "I yanlış."
+    "A": "'Takes time' sözünü 'hızlı yapılır' diye anlar.",
+    "B": "Nişastayı doğru bulur, sürecin uzun sürdüğünü atlar.",
+    "D": "Üç cümlenin de metinden sözcük taşımasına aldanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -226,36 +233,39 @@
    "ogrenme_ciktisi": "E8.3.R1 Students will be able to understand the overall meaning of short texts about a process.",
    "beceri": "metin-grafik",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A café menu gives the recipe for Turkish coffee:\n\"For one cup of Turkish coffee, you need 70 ml of water, 7 grams of coffee and, if you like, 5 grams of sugar.\"\nA student made a graph of the amounts for her project.\n\n**Which bar in the student's graph is NOT correct?**",
+   "kok": "Deniz followed the instructions in a science magazine to make sugar crystals, but there were no crystals at the end. He wrote about it in his notebook.\n\n**What was Deniz's mistake?**",
    "secenekler": [
-    "Coffee",
-    "Water",
-    "Sugar",
-    "None of them"
+    "He didn't mix the sugar and water well.",
+    "He didn't heat the water at the start.",
+    "He didn't put a string in the jar.",
+    "He didn't wait for a week."
    ],
    "cevap": "A",
-   "ilke": "Değerler metinle karşılaştırılır.",
-   "veri": "Kahve çubuğu 17; 7 olmalı.",
-   "sonuc": "Kahve.",
+   "ilke": "Yapılanlar, yönergedeki adımlarla sırayla karşılaştırılır.",
+   "veri": "Yönerge 'Stir until you can't see the sugar' diyor; Deniz bir kez karıştırmış ve şeker dipte kalmış.",
+   "sonuc": "Hata, şekeri suyla iyice karıştırmamasıdır.",
    "celdiriciler": {
-    "B": "70; doğru.",
-    "C": "5; doğru.",
-    "D": "Kahve 17 gösteriyor."
+    "B": "Defterde ilk cümlede suyu ısıttığını yazdığını atlar.",
+    "C": "İpi astığını söyleyen cümleyi gözden kaçırır.",
+    "D": "Sonucun olmamasını beklememeye bağlar; bir hafta beklemiş."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/07.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T07.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı grafik: water 70, coffee 17 (hatalı; 7 olmalı), sugar 5.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yönerge ve Deniz'in yaptıkları iki karttadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "şeker kristali deneyi",
+   "gorsel_islev": "Yönerge ve Deniz'in yaptıkları iki karttadır."
   },
   {
    "no": 8,
@@ -276,16 +286,16 @@
     "How to Make Strawberry Jam"
    ],
    "cevap": "D",
-   "ilke": "Başlık = sürecin ürünü.",
-   "veri": "Çilek + şeker + kavanoz.",
-   "sonuc": "Reçel.",
+   "ilke": "Başlık, sürecin sonunda ortaya çıkan ürünü anlatır.",
+   "veri": "Çilek şeker ve limonla kırk dakika pişiriliyor, kavanoza konuyor.",
+   "sonuc": "Uygun başlık çilek reçeli yapımıdır.",
    "celdiriciler": {
-    "A": "Yetiştirme yok.",
-    "B": "Ziyaret yok.",
-    "C": "İçecek değil."
+    "A": "Çilek sözcüğünü yetiştirmekle ilişkilendirir.",
+    "B": "Taze meyveden çiftlik gezisi çıkarır.",
+    "C": "Limon suyunu görünce içecek tarifi sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "şema",
@@ -293,7 +303,8 @@
     "tarif": "Ninenin adımları: yıka-kes, şeker-limon, 40 dk pişir, kavanoza koy.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -302,36 +313,39 @@
    "ogrenme_ciktisi": "E8.3.R1 Students will be able to understand the overall meaning of short texts about a process.",
    "beceri": "duyuru süreci",
    "zorluk": "orta",
-   "uyaran": "belge",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A new notice about a cooking workshop is on the school board.\n\n**According to the notice, what do students need to do FIRST?**",
+   "kok": "Kaya ordered a book online. He opens the website of the delivery company to learn where his parcel is.\n\n**What can Kaya understand from the page?**",
    "secenekler": [
-    "Bring an apron.",
-    "Cook pizza with the chef.",
-    "Sign up in Room 5.",
-    "Pay for the pizza."
+    "His parcel is in his city, but it isn't at his door yet.",
+    "His parcel is at the company, but it has no label yet.",
+    "His parcel has a label, but it isn't in his city yet.",
+    "His parcel is still in the shop, and nobody has taken it."
    ],
    "cevap": "C",
-   "ilke": "Duyurudaki ilk talimat.",
-   "veri": "1) Oda 5'te kayıt 2) önlük getir 3) pişir.",
-   "sonuc": "Kayıt olmak.",
+   "ilke": "Tamamlanan son adım, sürecin hangi noktada olduğunu gösterir.",
+   "veri": "Mağazadan alma ve etiketleme ✓; şehre taşıma ve kapıya getirme ✗.",
+   "sonuc": "Paket etiketlenmiş ama Kaya'nın şehrine daha ulaşmamıştır.",
    "celdiriciler": {
-    "A": "İkinci adım.",
-    "B": "Etkinlik günü.",
-    "D": "Ücretsiz."
+    "A": "Üçüncü adımın bittiğini sanır; yanında çarpı var.",
+    "B": "Etiket adımının tamamlandığını görmez.",
+    "D": "İlk adımın yanındaki tik işaretini okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/09.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.png",
    "cizim": {
-    "tur": "belge",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Pizza atölyesi duyurusu: 1 Oda 5'te kayıt, 2 önlük getir, 3 şefle pizza.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi adımların tamamlandığı yalnız sayfadadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "kargo takip sayfası",
+   "gorsel_islev": "Hangi adımların tamamlandığı yalnız sayfadadır."
   },
   {
    "no": 10,
@@ -346,22 +360,23 @@
    "kok_tipi": "olumlu",
    "kok": "A cake recipe in a cookbook has this step:\n\"Melt the chocolate in a bowl over hot water. Then pour it on the cake.\"\n\n**What does 'melt' mean in the recipe?**",
    "secenekler": [
-    "make something solid become liquid with heat",
-    "cut something into small pieces",
-    "put something in the fridge",
-    "mix something quickly"
+    "to make something soft and liquid with heat",
+    "to cut something into very small pieces",
+    "to put something in a very cold place",
+    "to mix something quickly with a spoon"
    ],
    "cevap": "A",
-   "ilke": "Bağlam: sıcak su + dökmek.",
-   "veri": "Çikolata sıvılaşıyor.",
-   "sonuc": "Eritmek.",
+   "ilke": "Bilinmeyen sözcüğün anlamı, çevresindeki ipuçlarından çıkarılır.",
+   "veri": "Kâse sıcak suyun üstünde; çikolata sonra kekin üzerine dökülüyor.",
+   "sonuc": "'Melt' ısıyla eritmek demektir.",
    "celdiriciler": {
-    "B": "chop.",
-    "C": "chill.",
-    "D": "whisk."
+    "B": "Çikolatanın önce parçalanacağını düşünür; metinde ısı var.",
+    "C": "Çikolatanın sertleştiği adımla karıştırır.",
+    "D": "'In a bowl' ifadesinden karıştırma anlamı çıkarır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -382,24 +397,24 @@
     "II – III – I"
    ],
    "cevap": "D",
-   "ilke": "Metin sırası görsellere uygulanır.",
-   "veri": "I şişe, II zeytin ağacı/toplama, III fabrika.",
-   "sonuc": "II – III – I.",
+   "ilke": "Metindeki aşamalar sırayla resimlere yerleştirilir.",
+   "veri": "Toplama II, fabrikada yıkama ve ezme III, şişeleme I.",
+   "sonuc": "Sıra II – III – I olur.",
    "celdiriciler": {
-    "A": "Şişe en sonda.",
-    "B": "Toplama önce.",
-    "C": "Fabrika şişeden önce."
+    "A": "Resimleri verildikleri sırayla kabul eder; şişeleme en sondadır.",
+    "B": "Fabrikadan başlar; zeytinlerin önce toplandığını atlar.",
+    "C": "Yağın fabrikadan önce şişeye konduğunu sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/11.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T11.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "I şişe, II zeytin toplama, III fabrika.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -414,22 +429,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ece wants to cook dinner for her family tonight, and her grandma sends her some messages.\n\n**Why does Grandma write to Ece, according to the chat?**",
    "secenekler": [
-    "To invite Ece to dinner",
+    "To invite Ece and her family to dinner",
     "To explain how to make her special soup",
-    "To ask Ece to buy vegetables",
-    "To say that the soup was bad"
+    "To ask Ece to buy some vegetables",
+    "To say that Ece's soup was too salty"
    ],
    "cevap": "B",
-   "ilke": "Mesajların amacı.",
-   "veri": "Adım adım çorba tarifi.",
-   "sonuc": "Tarif açıklamak.",
+   "ilke": "Yazışmanın amacı, mesajların bütününden çıkarılır.",
+   "veri": "Nine tarhana miktarını, suyu, karıştırma süresini ve ekleneceklerini sırayla yazıyor.",
+   "sonuc": "Amacı çorbanın yapılışını anlatmaktır.",
    "celdiriciler": {
-    "A": "Davet yok.",
-    "C": "Alışveriş isteği yok.",
-    "D": "Eleştiri yok."
+    "A": "'Tonight' sözcüğünden akşam yemeği daveti çıkarır.",
+    "C": "Malzeme adlarını alışveriş listesi sanır.",
+    "D": "'I'll try it' yanıtını bir şikâyete karşılık sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/12.png",
    "cizim": {
     "tur": "ekran",
@@ -437,7 +452,8 @@
     "tarif": "Nine–Ece telefon sohbeti: tarhana çorbası tarifi adım adım.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 13,
@@ -458,16 +474,17 @@
     "Milk"
    ],
    "cevap": "D",
-   "ilke": "Malzeme listesi kontrolü.",
-   "veri": "Süt yok.",
-   "sonuc": "Süt.",
+   "ilke": "Her malzeme metinde tek tek aranır.",
+   "veri": "Un, su, tuz, maya, pekmez ve susam geçiyor.",
+   "sonuc": "Süt metinde yoktur.",
    "celdiriciler": {
-    "A": "Var.",
-    "B": "Var.",
-    "C": "Var."
+    "A": "Son cümlelerdeki 'sesame seeds' ifadesini görmez.",
+    "B": "'Grape molasses' sözünün anlamını bilmediği için yok sayar.",
+    "C": "Malzeme listesinin sonundaki mayayı atlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -482,22 +499,23 @@
    "kok_tipi": "olumlu",
    "kok": "An environmental poster at school explains what happens to old paper:\n\"Paper can be recycled easily. Used paper is collected and taken to a factory. There it is mixed with water and becomes a soft pulp. The pulp is cleaned, pressed and dried. Finally, it becomes new paper.\"\n\n**Which sentence summarises the poster best?**",
    "secenekler": [
-    "Paper factories use a lot of water and electricity every day.",
-    "People should stop using paper because it is harmful.",
-    "Old paper is collected, turned into pulp and made into new paper.",
-    "Paper is made from trees in the forest."
+    "Paper factories use a lot of clean water every day.",
+    "People should use less paper to save the trees.",
+    "Old paper is turned into pulp and becomes new paper.",
+    "New paper is made from the trees in our forests."
    ],
    "cevap": "C",
-   "ilke": "Özet sürecin ana adımlarını kapsar.",
-   "veri": "Toplama → hamur → yeni kâğıt.",
-   "sonuc": "Doğru özet.",
+   "ilke": "Özet, sürecin başını, ortasını ve sonunu birlikte verir.",
+   "veri": "Eski kâğıt toplanıyor, suyla hamur oluyor, temizlenip kurutuluyor, yeni kâğıt oluyor.",
+   "sonuc": "Bütün süreci özetleyen cümle C'dir.",
    "celdiriciler": {
-    "A": "Ayrıntı/yeni bilgi.",
-    "B": "Metinde yok.",
-    "D": "Geri dönüşüm anlatılıyor."
+    "A": "Sudan söz eden bir ayrıntıyı metnin özeti sanır.",
+    "B": "Konuyla ilgili bir öneriyi metinde varmış gibi seçer.",
+    "D": "Kâğıdın ilk üretimiyle geri dönüşümünü karıştırır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -510,32 +528,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Before the class picnic, the class president wrote a note: \"Elif makes sandwiches, Kerem brings fruit juice, and Ali prepares a salad. Nobody bakes a cake.\" Then she made a table, but one row has a mistake.\n\n**Which row of the table is WRONG?**",
+   "kok": "Class 8/A has made a small cookbook. Ece reads the page about yoghurt dishes and says, \"We need heat to make all of these dishes.\"\n\n**Which dish shows that Ece is wrong?**",
    "secenekler": [
-    "Kerem's row",
-    "Elif's row",
-    "Ali's row",
-    "No row is wrong"
+    "Cacık",
+    "Yoghurt soup",
+    "Mantı",
+    "Yoghurt cake"
    ],
    "cevap": "A",
-   "ilke": "Her satır metinle karşılaştırılır.",
-   "veri": "Kerem satırında kek ✓; metinde kimse kek yapmıyor.",
-   "sonuc": "Kerem.",
+   "ilke": "Bir genellemeyi çürütmek için kurala uymayan tek örnek yeter.",
+   "veri": "Çorba pişiriliyor, mantı haşlanıyor, kek fırına giriyor; cacık yalnız karıştırılıp buzdolabına konuyor.",
+   "sonuc": "Isı istemeyen yemek cacıktır.",
    "celdiriciler": {
-    "B": "Sandviç ✓.",
-    "C": "Salata ✓.",
-    "D": "Kerem'de kek ✓."
+    "B": "Çorbanın yoğurtla karıştırıldığı adıma bakar, pişirildiğini atlar.",
+    "C": "Yoğurdun üzerine soğuk eklendiğini görür, haşlama adımını kaçırır.",
+    "D": "Karıştırma adımında durur, fırına konduğunu okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
     "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Adlı piknik görev tablosu: Kerem satırında fazladan kek (hatalı).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yemeklerin yapılışı yalnız kitap sayfasındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "sınıf yemek kitabı",
+   "gorsel_islev": "Yemeklerin yapılışı yalnız kitap sayfasındadır."
   },
   {
    "no": 16,
@@ -550,22 +571,23 @@
    "kok_tipi": "olumlu",
    "kok": "A short text is printed on the side of a box:\n\"Never put metal plates in the microwave. Use only glass or special plastic dishes. Cover the food so it doesn't dry out, and always stir it halfway through.\"\n\n**Who is this text probably for?**",
    "secenekler": [
-    "People who want to buy a new oven",
-    "People who want to use a microwave safely",
-    "Chefs who work in big restaurants",
-    "Children who learn to wash dishes"
+    "People who want to sell an old oven",
+    "People who use a microwave at home",
+    "People who clean plates in a restaurant",
+    "People who make plastic boxes for food"
    ],
    "cevap": "B",
-   "ilke": "Metnin hedef kitlesi.",
-   "veri": "Mikrodalga kullanım talimatı.",
-   "sonuc": "Güvenli kullanım.",
+   "ilke": "Metnin kime yazıldığı, verdiği yönergelerden anlaşılır.",
+   "veri": "Metal koymamak, yemeği kapatmak ve yarı yolda karıştırmak mikrodalga kullanana yöneliktir.",
+   "sonuc": "Metin evinde mikrodalga kullananlar içindir.",
    "celdiriciler": {
-    "A": "Satın alma yok.",
-    "C": "Genel güvenlik talimatı.",
-    "D": "Bulaşık yok."
+    "A": "Mutfak aletinden söz edilince satış metni sanır.",
+    "C": "'Plates' ve 'dishes' sözcüklerini bulaşıkla ilişkilendirir.",
+    "D": "'Special plastic dishes' ifadesini üretim bilgisi sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -573,37 +595,40 @@
    "tip": "Sahne · metin",
    "ogrenme_ciktisi": "E8.3.R1 Students will be able to understand the overall meaning of short texts about a process.",
    "beceri": "süreçte konum",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "zor",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A village school's newspaper explains how Grandpa Hasan's family makes yoghurt:\n\"In the morning, Grandpa milks the cow. Grandma boils the milk and adds a little yoghurt. She waits until the next day, and the milk becomes yoghurt.\"\n\n**Which step is Grandpa doing in the picture?**",
+   "kok": "Why are there small holes in our bread? A children's science page answers this question step by step.\n\n**According to the page, where do the holes come from?**",
    "secenekler": [
-    "The last step of making yoghurt",
-    "The first step of making yoghurt",
-    "Boiling the milk",
-    "Buying yoghurt from the market"
+    "From the sugar that melts in the oven",
+    "From the bubbles of gas in the dough",
+    "From the water that we add to the flour",
+    "From the yeast that the oven burns"
    ],
    "cevap": "B",
-   "ilke": "Görsel + metin sırası.",
-   "veri": "Dede inekle; sağım.",
-   "sonuc": "İlk adım.",
+   "ilke": "Neden–sonuç zinciri, sonuçtan geriye doğru izlenir.",
+   "veri": "Maya şekeri kullanıp gaz çıkarıyor; gaz baloncuk oluyor; fırında baloncukların yeri delik kalıyor.",
+   "sonuc": "Delikler hamurdaki gaz baloncuklarından oluşur.",
    "celdiriciler": {
-    "A": "Sağım ilk adım.",
-    "C": "Nine kaynatıyor.",
-    "D": "Çiftlikte."
+    "A": "Şekeri deliklerin nedeni sanır; mayanın onu gaza çevirdiğini atlar.",
+    "C": "Sayfada geçmeyen bir nedeni kendi bilgisiyle ekler.",
+    "D": "Fırın adımını nedenin başlangıcı sanır; gaz daha önce oluşuyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/17.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T17.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Çiftlikte inek ve dede; süt kovası.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Neden–sonuç adımları yalnız sayfadadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "ekmeğin delikleri",
+   "gorsel_islev": "Neden–sonuç adımları yalnız sayfadadır."
   },
   {
    "no": 18,
@@ -618,22 +643,23 @@
    "kok_tipi": "olumlu",
    "kok": "The school garden club wrote a short message on the school website:\n\"Our school garden needs your help! Every Friday we plant vegetables. When they grow, we pick them and cook a meal together in the school kitchen. Join us!\"\n\n**What is the writer trying to do?**",
    "secenekler": [
-    "Sell vegetables to students",
-    "Complain about the school kitchen",
-    "Explain how to cook pasta",
-    "Encourage students to join a garden activity"
+    "Sell fresh vegetables to the students",
+    "Complain about the food in the kitchen",
+    "Teach students how to cook a meal",
+    "Invite students to join the garden club"
    ],
    "cevap": "D",
-   "ilke": "'Join us!' çağrı.",
-   "veri": "Bahçe ve yemek etkinliği.",
-   "sonuc": "Katılım çağrısı.",
+   "ilke": "Yazarın amacı, okurdan ne istediğine bakılarak bulunur.",
+   "veri": "'Our school garden needs your help!' ve 'Join us!' birer çağrıdır.",
+   "sonuc": "Yazar öğrencileri bahçe etkinliğine çağırıyor.",
    "celdiriciler": {
-    "A": "Satış yok.",
-    "B": "Şikâyet yok.",
-    "C": "Makarna yok."
+    "A": "Sebzelerin toplanmasını satış hazırlığı sanır.",
+    "B": "'Needs your help' sözünü şikâyet diye yorumlar.",
+    "C": "Birlikte yemek pişirmeyi tarif anlatımı sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -646,32 +672,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can is going to cook pasta for the first time, so he reads the instructions on the back of the packet.\n\n**According to the packet, how long should Can cook the pasta?**",
+   "kok": "Melis's grandma keeps aubergines for winter in two different ways, and she wrote them on two cards. Next week, Melis is going to stay in a mountain hut for ten days. There is no electricity there. She wants to take some aubergines with her.\n\n**Which aubergines should Melis take, and why?**",
    "secenekler": [
-    "For two minutes",
-    "For one hour",
-    "For eight to ten minutes",
-    "Until the water is cold"
+    "The frozen ones, because they are ready in minutes.",
+    "The frozen ones, because they can wait in small bags.",
+    "The dried ones, because they can wait in a cupboard.",
+    "The dried ones, because you can cook them without water."
    ],
    "cevap": "C",
-   "ilke": "Etiketteki süre bilgisi.",
-   "veri": "'Cook for 8–10 minutes.'",
-   "sonuc": "8–10 dakika.",
+   "ilke": "İki sürecin sonunda ürünün nasıl saklandığı karşılaştırılır ve verilen koşulla eşlenir.",
+   "veri": "Dondurulanlar dondurucuda, yani elektrikle saklanıyor; kurutulanlar dolapta bekliyor ama pişmeden önce sıcak suya konuyor.",
+   "sonuc": "Elektriksiz dağ evine kurutulmuş patlıcan götürülmelidir.",
    "celdiriciler": {
-    "A": "Sos ısıtma süresi.",
-    "B": "Metinde yok.",
-    "D": "Kaynar su."
+    "A": "Çabuk piştiğine bakar; elektrik olmayan yerde dondurucu çalışmadığını atlar.",
+    "B": "Poşete konmasını saklama için yeterli sanır; poşetler dondurucuda duruyor.",
+    "D": "Doğru yöntemi bulur; pişirmeden önce sıcak suda bekletildiğini gözden kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/19.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T19.png",
    "cizim": {
     "tur": "belge",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Makarna paketi talimatı: 1 litre su kaynat, makarna+tuz, 8–10 dk, süz, sos 2 dk.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki saklama yönteminin adımları yalnız kartlardadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "kışlık patlıcan",
+   "gorsel_islev": "İki saklama yönteminin adımları yalnız kartlardadır."
   },
   {
    "no": 20,
@@ -692,16 +721,17 @@
     "Coffee is brewed in a double teapot."
    ],
    "cevap": "A",
-   "ilke": "İki süreç karşılaştırılır.",
-   "veri": "Çay: kurut, demle; kahve: kavur, öğüt, cezvede pişir.",
-   "sonuc": "Kahve öğütülür.",
+   "ilke": "İki sürecin adımları karıştırılmadan karşılaştırılır.",
+   "veri": "Çay yaprağı kurutulup demleniyor; kahve çekirdeği kavruluyor, öğütülüyor, cezvede pişiyor.",
+   "sonuc": "Öğütme yalnız kahve için söyleniyor.",
    "celdiriciler": {
-    "B": "Çaydanlık.",
-    "C": "Kurutulur.",
-    "D": "Cezve."
+    "B": "Cezveyi çayla eşler; metinde kahve için söyleniyor.",
+    "C": "'Dried' ile 'roasted' fiillerini aynı anlamda sanır.",
+    "D": "Çift katlı demliği kahveye yakıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   }
  ]
 }

@@ -20,7 +20,7 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · zaman şeridi · oruç süresi",
    "mantik": "K2",
-   "kok": "Zeynep, Ramazan'da bir günün önemli vakitlerini saatleriyle zaman şeridine yazıyor. Oruç, tan yerinin ağardığı imsak vaktinde başlar ve güneşin battığı akşam vaktinde sona erer.\n\n**Şeride göre Zeynep o gün hangi saatler arasında oruçlu kalmıştır?**",
+   "kok": "Zeynep, Ramazan'da bir günün önemli vakitlerini saatleriyle zaman şeridine yazmıştır.\n\n**Zeynep o gün hangi saatler arasında oruçlu kalmıştır?**",
    "secenekler": [
     "04.20 – 19.45",
     "06.00 – 19.45",
@@ -28,16 +28,16 @@
     "06.00 – 13.10"
    ],
    "cevap": "A",
-   "ilke": "Oruç imsaktan güneşin batışına kadar tutulur.",
-   "veri": "İmsak 04.20, akşam 19.45.",
-   "sonuc": "04.20 – 19.45",
+   "ilke": "Oruç, tan yerinin ağardığı imsak vaktinde başlar ve güneşin battığı akşam vaktinde biter.",
+   "veri": "Şeritte imsak 04.20, akşam 19.45; güneşin doğuşu ve öğle orucun sınırı değildir.",
+   "sonuc": "Zeynep 04.20 ile 19.45 arasında oruçludur.",
    "celdiriciler": {
-    "B": "Güneşin doğuşu orucun başlangıcı sanılmıştır.",
-    "C": "Oruç öğle vaktinde bitirilmiştir.",
-    "D": "Hem başlangıç hem bitiş yanlış seçilmiştir."
+    "B": "Orucun imsakta değil güneş doğunca başladığını sanır; 06.00'yı alır.",
+    "C": "Başlangıcı doğru bulur, orucu öğle ezanında bitirir.",
+    "D": "Başlangıcı güneşin doğuşu, bitişi öğle ezanı sanır; iki sınırı da kaçırır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/1.svg",
    "cizim": {
     "tur": "kod · zaman şeridi",
@@ -47,7 +47,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 1,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -63,24 +64,25 @@
    "mantik": "Tip3a",
    "kok": "Ramazan'ın ilk günü cami imamı vaazına şu ayetle başlıyor:\n\n“Ey iman edenler! Allah'a karşı gelmekten sakınmanız için oruç, sizden öncekilere farz kılındığı gibi, size de farz kılındı.” (Bakara suresi, 183. ayet)\n\n**İmamın okuduğu ayete göre aşağıdakilerden hangisi söylenebilir?**",
    "secenekler": [
-    "Oruç, daha önceki ümmetlere de farz kılınmış bir ibadettir.",
-    "Oruç yalnızca Müslümanlara özgü, daha önce hiç olmayan yeni bir ibadettir.",
-    "Oruç tutmak isteğe bağlı bir ibadettir.",
-    "Oruç yalnızca peygamberlere farz kılınmıştır."
+    "Oruç, önceki ümmetlere de emredilmiş bir ibadettir.",
+    "Oruç, ilk kez Müslümanlara emredilmiş bir ibadettir.",
+    "Oruç, dileyenin tutacağı isteğe bağlı bir ibadettir.",
+    "Oruç, önceki ümmetlerden sonra kaldırılmış bir ibadettir."
    ],
    "cevap": "A",
-   "ilke": "Oruç farzdır; öncekilere de farz kılınmıştır.",
-   "veri": "Bakara 183.",
-   "sonuc": "Öncekilere de farz",
+   "ilke": "Farz, dinin yapılmasını kesin olarak istediği görevdir; oruç önceki ümmetlere de farz kılınmıştır.",
+   "veri": "Ayette “sizden öncekilere farz kılındığı gibi” denir.",
+   "sonuc": "Ayete göre oruç, Müslümanlardan önceki ümmetlerin de ibadetidir.",
    "celdiriciler": {
-    "B": "Ayet öncekilere de farz kılındığını söyler.",
-    "C": "Ayette “farz kılındı” denir.",
-    "D": "Ayet “Ey iman edenler!” diye seslenir."
+    "B": "“Size de farz kılındı” sözünü okur, “öncekilere” sözünü atlar.",
+    "C": "Ramazan orucunu nafile oruçla karıştırır; ayette “farz kılındı” denir.",
+    "D": "“Öncekilere” sözünü geçmişte kalmış bir görev gibi yorumlar."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 2,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -88,81 +90,87 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "imsak ve iftar",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · zaman şeridi · vakit adları",
    "mantik": "K7",
-   "kok": "Yusuf, oruçlu bir gününü akış şemasıyla anlatıyor; şemada orucun başladığı ve bittiği vakitlerin adını yazmamış.\n\n**Şemadaki 1 ve 2 numaralı yerlere yazılması gereken vakitler hangi seçenekte doğru verilmiştir?**",
+   "kok": "Okula yurt dışından gelen öğrenciler için “Orucu Tanıyalım” adlı bir rehber hazırlanmıştır. Din kültürü öğretmeni, basılmadan önce rehberin taslağını incelemiş ve bir maddenin düzeltilmesini istemiştir.\n\n**Öğretmenin düzeltilmesini istediği madde hangisidir?**",
    "secenekler": [
-    "1: Öğle, 2: Yatsı",
-    "1: İftar, 2: İmsak",
-    "1: Sahur, 2: Teravih",
-    "1: İmsak, 2: İftar"
+    "1. madde",
+    "2. madde",
+    "3. madde",
+    "4. madde"
    ],
    "cevap": "D",
-   "ilke": "İmsak başlangıç, iftar bitiş.",
-   "veri": "Çerçevenin iki ucu.",
-   "sonuc": "İmsak, iftar",
+   "ilke": "Yolculuk geçici bir engeldir; yolcu tutamadığı orucu sonra kaza eder. Fidye, oruca hiç gücü yetmeyenler içindir.",
+   "veri": "1, 2 ve 3. maddeler doğru; 4. madde yolcuya fidye vermesini söylüyor.",
+   "sonuc": "Düzeltilecek madde 4'tür: Yolcu, tutamadığı günler sayısınca oruç tutar.",
    "celdiriciler": {
-    "A": "Oruç bu vakitlerle sınırlanmaz.",
-    "B": "Oruç imsakta başlar, iftarda biter.",
-    "C": "Teravih gece kılınan namazdır."
+    "A": "Orucun imsakta değil güneş doğunca başladığını sanır.",
+    "B": "Sahura kalkmayı orucun şartı sanır; sahur sünnettir.",
+    "C": "Unutarak yemenin orucu bozduğunu sanır; kişi orucuna devam eder."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/3.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.svg",
    "cizim": {
-    "tur": "kod · akış şeması",
-    "tarif": "Sahur → (1) → gün boyu oruç → (2) → teravih",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 3,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "misafir öğrenci rehberi",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 4,
    "id": "DKAB.6.2.2-004",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "imsak ve iftar",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "zor",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · saat okuma · iftar",
    "mantik": "K3",
-   "kok": "Ayşe, oruç tuttuğu bir günü saat saat tabloya geçiriyor.\n\n**Ayşe'nin tablosunda soru işaretli yere aşağıdakilerden hangisi yazılmalıdır?**",
+   "kok": "Bir il müftülüğünün hazırladığı tabloda dört ilçenin aynı güne ait vakitleri verilmiştir.\n\n**O gün hangi ilçede oruç en uzun sürer?**",
    "secenekler": [
-    "Sahur yemeği yer.",
-    "Orucunu açar.",
-    "Oruca niyet edip yemeyi bırakır.",
-    "Bayram namazına gider."
+    "I. ilçe",
+    "II. ilçe",
+    "III. ilçe",
+    "IV. ilçe"
    ],
    "cevap": "B",
-   "ilke": "Güneş batınca iftar yapılır.",
-   "veri": "Batan güneş, 18.45.",
-   "sonuc": "Orucunu açar.",
+   "ilke": "Oruç süresi, imsak ile akşam vakti arasında geçen zamandır; güneşin doğuşu başlangıç değildir.",
+   "veri": "I: 15 saat 17 dk; II: 15 saat 30 dk; III: 15 saat 15 dk; IV: 15 saat 12 dk.",
+   "sonuc": "En uzun oruç II. ilçede tutulur.",
    "celdiriciler": {
-    "A": "Sahur gece, imsaktan önce yapılır.",
-    "C": "Bu, imsak vaktinde olur.",
-    "D": "Bayram namazı sabah kılınır."
+    "A": "Süreyi imsaktan değil güneşin doğuşundan başlatır; 05.35-19.42 arasını en uzun bulur.",
+    "C": "İmsak vakti en erken olan ilçeyi seçer, akşam vaktine bakmaz.",
+    "D": "Akşam vakti en geç olan ilçeyi seçer, imsak vaktine bakmaz."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/4.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T04.svg",
    "cizim": {
-    "tur": "kod · tablo",
-    "tarif": "Saat-gökyüzü-davranış tablosu; 18.45 soru işaretli",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 4,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "dört ilçenin vakitleri",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 5,
@@ -178,65 +186,69 @@
    "mantik": "Tip3b",
    "kok": "Sahur sofrasında babası, Elif'e oruçla ilgili şu ayeti okuyor:\n\n“…Şafağın aydınlığı gecenin karanlığından ayırt edilinceye (tan yeri ağarıncaya) kadar yiyin, için. Sonra da akşama kadar orucu tam tutun…” (Bakara suresi, 187. ayet)\n\n**Babanın okuduğu ayete göre orucun başlangıç ve bitiş zamanı hangi seçenekte doğru verilmiştir?**",
    "secenekler": [
-    "Akşam başlar, sabah biter.",
-    "Güneş doğunca başlar, öğle olunca biter.",
-    "Tan yeri ağarınca başlar, akşam biter.",
-    "Öğle vakti başlar, yatsı vakti biter."
+    "Akşam olunca başlar, tan yeri ağarınca biter.",
+    "Güneş doğunca başlar, akşam olunca biter.",
+    "Tan yeri ağarınca başlar, akşam olunca biter.",
+    "Tan yeri ağarınca başlar, öğle olunca biter."
    ],
    "cevap": "C",
-   "ilke": "Oruç şafaktan akşama.",
-   "veri": "Tan yeri ağarıncaya kadar yiyin; akşama kadar tam tutun.",
-   "sonuc": "Şafaktan akşama",
+   "ilke": "Bakara suresinin 187. ayeti orucun iki sınırını belirler: tan yerinin ağarması ve akşam.",
+   "veri": "“Tan yeri ağarıncaya kadar yiyin, için.” başlangıcı; “akşama kadar orucu tam tutun” bitişi gösterir.",
+   "sonuc": "Oruç tan yeri ağarınca başlar, akşam olunca biter.",
    "celdiriciler": {
-    "A": "Ayette gece yiyip içmeye izin verilir.",
-    "B": "Ayette tan yeri ve akşam geçer.",
-    "D": "Ayette böyle bir sınır yoktur."
+    "A": "Ayetteki iki zamanı bulur, yeme içmeye izin verilen geceyi oruç süresi sanır.",
+    "B": "Tan yerinin ağarmasını güneşin doğuşuyla aynı an sanır.",
+    "D": "Başlangıcı bulur, “akşama kadar” ifadesini atlar."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 5,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 6,
    "id": "DKAB.6.2.2-006",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucu bozan durumlar",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · sınıflandırma · sepet",
    "mantik": "K6",
-   "kok": "Oruç kulübünde öğrenciler davranış kartlarını “Orucu bozar” ve “Orucu bozmaz” sepetlerine yerleştirip sonucu tabloya yazıyor. Diyanet İşleri Başkanlığının açıklamalarına göre yemek, içmek ve ağız yoluyla ilaç almak orucu bozar; oruçlu olduğunu unutarak yemek, göze damla damlatmak, yıkanmak ve güzel bir koku almak ise orucu bozmaz.\n\n**Tabloya göre 2 numaralı kart hangi sepete konmalıdır?**",
+   "kok": "Ramazan'da din kültürü öğretmeninin soru kutusuna dört oruçlu öğrenci not bırakmıştır. Notlarda, oruçluyken yaptıkları işler yazılıdır.\n\n**Öğretmen hangi öğrenciye “Bu orucu kaza etmelisin.” yanıtını verir?**",
    "secenekler": [
-    "Hiçbir sepete",
-    "Orucu bozmaz",
-    "Her iki sepete",
-    "Orucu bozar"
+    "Ali",
+    "Nil",
+    "Can",
+    "Mina"
    ],
    "cevap": "D",
-   "ilke": "İçmek orucu bozar.",
-   "veri": "Su bardağı.",
-   "sonuc": "Orucu bozar",
+   "ilke": "Güneşin battığını sanarak iftar etmek orucu bozar; unutarak yemek, yıkanmak ve suyu yutmadan ağzı çalkalamak bozmaz. Bozulan oruç kaza edilir.",
+   "veri": "Mina, akşam ezanı okunmadan yemeğe başlamıştır; öteki üç durumda oruç bozulmaz.",
+   "sonuc": "Kaza etmesi gereken öğrenci Mina'dır.",
    "celdiriciler": {
-    "A": "İçmek orucu bozan bir durumdur.",
-    "B": "Bilerek su içmek orucu bozar.",
-    "C": "Kart yalnız bir sepete uygundur."
+    "A": "Unutarak yemenin orucu bozduğunu sanır; kişi hatırlayınca orucuna devam eder.",
+    "B": "Suyun tene değmesini su içmek gibi sayar; yıkanmak orucu bozmaz.",
+    "C": "Ağza su alınmasını su içmek sayar; yutulmadıkça ağzı çalkalamak orucu bozmaz."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/6.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T06.svg",
    "cizim": {
-    "tur": "kod · tablo",
-    "tarif": "Dört davranış kartı ve sepetleri; 2. kart soru işaretli",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 6,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "öğretmene sorulan sorular",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 7,
@@ -258,16 +270,16 @@
     "I, II ve III"
    ],
    "cevap": "C",
-   "ilke": "Ağız yoluyla alınan bozar.",
-   "veri": "Hap bozar; havlu, çiçek, göz damlası bozmaz.",
-   "sonuc": "I ve II",
+   "ilke": "Bir davranışın orucu bozup bozmadığına, ağız yoluyla bilerek bir şey alınıp alınmadığına bakılarak karar verilir.",
+   "veri": "1, 2 ve 3. kartlarda bilerek yeme, içme ve ağızdan ilaç alma var; 4, 5 ve 6. kartlarda yok.",
+   "sonuc": "I ve II doğrudur; III, ağızdan alınan ilaç orucu bozduğu için yanlıştır.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "B": "III yanlıştır; ağızdan ilaç almak orucu bozar.",
-    "D": "III yanlıştır."
+    "A": "4, 5 ve 6. kartları doğru yerleştirir, bilerek su içmeyi bozmaz sayar.",
+    "B": "İlacı yiyecek saymadığı için orucu bozmadığını düşünür.",
+    "D": "I ve II'yi doğrular, 3. karttaki ilacın ağızdan alındığını gözden kaçırır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/7.svg",
    "cizim": {
     "tur": "kod · ikonlu kartlar",
@@ -277,7 +289,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 7,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -291,24 +304,24 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · panel · fidye",
    "mantik": "K8",
-   "kok": "Ramazan'da oruç tutamayan üç kişinin durumu, din kültürü dersinde bir tabloya yazılmıştır.\n\n**Tablodaki hangi kişinin satırına “fidye verir” yazılmalıdır?**",
+   "kok": "Ramazan'da oruç tutamayan üç kişinin durumu, din kültürü dersinde bir tabloya yazılmıştır.\n\n**“Fidye verir” ifadesi tablonun hangi satırına ya da satırlarına yazılmalıdır?**",
    "secenekler": [
-    "1",
-    "3",
-    "2",
-    "1 ve 2"
+    "Yalnız 1. satıra",
+    "Yalnız 3. satıra",
+    "2. ve 3. satırlara",
+    "1. ve 3. satırlara"
    ],
    "cevap": "B",
-   "ilke": "Oruca gücü yetmeyen fidye verir.",
-   "veri": "3. kişi: çok yaşlı, iyileşme ümidi yok.",
-   "sonuc": "3",
+   "ilke": "Geçici engeli olan (hasta, yolcu) orucunu sonra kaza eder; oruca hiç gücü yetmeyen fidye verir.",
+   "veri": "Selin'in gribi ve Ahmet Bey'in yolculuğu geçicidir; Nuri Dede'nin iyileşme ümidi yoktur.",
+   "sonuc": "“Fidye verir” ifadesi 3. satıra yazılır.",
    "celdiriciler": {
-    "A": "Hasta iyileşince orucunu kaza eder.",
-    "C": "Yolcu tutamadığı orucu sonra kaza eder.",
-    "D": "İkisi de kaza eder; fidye vermez."
+    "A": "Her hastanın fidye vereceğini sanır; Selin birkaç günde iyileşecektir.",
+    "C": "Yolculuğu da kalıcı engel sayar; yolcu orucunu kaza eder.",
+    "D": "Hastalık ile iyileşme ümidi olmayan durumu birbirinden ayırmaz."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/8.svg",
    "cizim": {
     "tur": "kod · tablo",
@@ -318,89 +331,96 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 8,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 9,
    "id": "DKAB.6.2.2-009",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "nafile oruç",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · haftalık çizelge · gün",
    "mantik": "K2",
-   "kok": "Defne, Ramazan dışında kendi isteğiyle tuttuğu oruçları haftalık çizelgesine işaretliyor.\n\n**Çizelgeye göre Defne hangi günlerde oruç tutmuştur?**",
+   "kok": "Selma Hanım, bir hicri yıl boyunca tuttuğu oruçları defterine yazmıştır.\n\n**Deftere göre Selma Hanım o yıl kaç gün nafile oruç tutmuştur?**",
    "secenekler": [
-    "Pazartesi ve çarşamba",
-    "Salı ve cuma",
-    "Pazartesi ve perşembe",
-    "Cumartesi ve pazar"
+    "2",
+    "6",
+    "8",
+    "12"
    ],
    "cevap": "C",
-   "ilke": "Pazartesi ve perşembe nafile oruç.",
-   "veri": "1. ve 4. gün.",
-   "sonuc": "Pazartesi ve perşembe",
+   "ilke": "Nafile oruç, farz olmadığı hâlde kişinin kendi isteğiyle tuttuğu oruçtur; tutulamayan günün yerine tutulan oruç kazadır.",
+   "veri": "Kendi isteğiyle: Şevval'de 6, Muharrem'de 2 gün. Şevval'deki 4 gün kazadır.",
+   "sonuc": "Nafile oruç 6 + 2 = 8 gündür.",
    "celdiriciler": {
-    "A": "İkinci işaretli gün perşembedir.",
-    "B": "İşaretli günler 1. ve 4. günlerdir.",
-    "D": "İşaretli günler hafta başındadır."
+    "A": "Yalnız Muharrem'deki orucu nafile sayar, Şevval'in ikinci kaydını atlar.",
+    "B": "Yalnız Şevval'deki nafile orucu alır, Muharrem'i eklemez.",
+    "D": "Kaza orucunu da nafile sayar: 4 + 6 + 2."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/9.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.svg",
    "cizim": {
-    "tur": "kod · haftalık çizelge",
-    "tarif": "Pazartesi ve perşembe işaretli çizelge",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 9,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "yıllık oruç defteri",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 10,
    "id": "DKAB.6.2.2-010",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "oruç süresi",
-   "zorluk": "zor",
-   "uyaran": "grafik",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli · fark hesabı",
    "mantik": "K4",
-   "kok": "Ali, yaşadığı şehirde her mevsimin ortasındaki bir günde orucun kaç saat sürdüğünü araştırıp sütun grafiğine aktarıyor.\n\n**Grafiğe göre yazın tutulan bir günlük oruç, kışın tutulandan kaç saat daha uzundur?**",
+   "kok": "Yağız, aile albümündeki iftar fotoğraflarının arkasında yazan tarihlerden Ramazan'ın başladığı günleri çizelgeye aktarmıştır.\n\n**Çizelgedeki değişim, aynı şehirde yaşayan ailenin günlük oruç süresini nasıl etkilemiştir?**",
    "secenekler": [
-    "5",
-    "2",
-    "3",
-    "27"
+    "Kısaltmıştır; Ramazan, gündüzün kısaldığı aylara kaymıştır.",
+    "Uzatmıştır; Ramazan, gecenin uzun sürdüğü aylara kaymıştır.",
+    "Değiştirmemiştir; oruç her mevsimde aynı saatte biter.",
+    "Değiştirmemiştir; Ramazan ayı her yıl aynı sayıda gündür."
    ],
    "cevap": "A",
-   "ilke": "16 − 11",
-   "veri": "Yaz 16, kış 11 saat.",
-   "sonuc": "5",
+   "ilke": "Oruç imsaktan güneşin batışına kadar tutulur; gündüz kısaldıkça oruç süresi de kısalır.",
+   "veri": "Ramazan haziran ortasından mart başına kaymış; martta gündüz hazirandakinden kısadır.",
+   "sonuc": "Günlük oruç süresi kısalmıştır.",
    "celdiriciler": {
-    "B": "Yaz ile ilkbahar arasındaki farktır.",
-    "C": "İlkbahar ile kış arasındaki farktır.",
-    "D": "Süreler toplanmıştır."
+    "B": "Orucun gündüz tutulduğunu unutur, süreyi geceye göre düşünür.",
+    "C": "İftarın güneşin batışına bağlı olduğunu bilmez, saati sabit sanır.",
+    "D": "Ayın kaç gün sürdüğü ile bir günlük orucun kaç saat sürdüğünü karıştırır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/10.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T10.svg",
    "cizim": {
-    "tur": "kod · sütun grafiği",
-    "tarif": "Mevsimlere göre oruç süresi: 14, 16, 13, 11 saat",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 10,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "aile albümü",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 11,
@@ -414,33 +434,36 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · ayet · sahur sınırı",
    "mantik": "K5",
-   "kok": "Gece 03.30'da sahura kalkan Hira'nın sofrası görselde gösterilmiştir. Hira'nın dedesi ona şu ayeti hatırlatır:\n\n“…Şafağın aydınlığı gecenin karanlığından ayırt edilinceye (tan yeri ağarıncaya) kadar yiyin, için. Sonra da akşama kadar orucu tam tutun…” (Bakara suresi, 187. ayet)\n\n**Ayete göre Hira en geç ne zamana kadar yiyip içebilir?**",
+   "kok": "Hira gece 03.30'da sahura kalkmıştır. Pencereden bakınca gökyüzünün karanlık olduğunu ve yıldızların parladığını görür. “Uyandığım an oruç başladı, artık su bile içemem.” der.\n\n**Hira'nın bu düşüncesi için aşağıdakilerden hangisi söylenebilir?**",
    "secenekler": [
-    "Tan yeri ağarıncaya kadar",
-    "Güneş tamamen doğup yükselinceye kadar",
-    "Öğle vakti girinceye kadar",
-    "Gece yarısı olana kadar"
+    "Yanlıştır; tan yeri ağarıncaya kadar yiyip içebilir.",
+    "Yanlıştır; güneş ufukta görününceye kadar yiyip içebilir.",
+    "Doğrudur; oruç, kişinin sahura kalktığı anda başlar.",
+    "Doğrudur; oruç, gece yarısı geçtikten sonra başlar."
    ],
    "cevap": "A",
-   "ilke": "Sahur imsakla biter.",
-   "veri": "Tan yeri ağarıncaya kadar yiyin, için.",
-   "sonuc": "Tan yeri ağarıncaya kadar",
+   "ilke": "Oruç imsakta, yani tan yeri ağarınca başlar; o vakte kadar yemek içmek serbesttir.",
+   "veri": "Gökyüzü karanlık ve yıldızlı olduğuna göre tan yeri henüz ağarmamıştır.",
+   "sonuc": "Hira yiyip içebilir; düşüncesi yanlıştır.",
    "celdiriciler": {
-    "B": "Ayette tan yerinin ağarması sınır olarak verilir.",
-    "C": "Oruç tan yeri ağarınca başlar.",
-    "D": "Ayet tan yeri ağarıncaya kadar izin verir."
+    "B": "Hatayı fark eder ama orucun başlangıcını güneşin doğuşu sanır.",
+    "C": "Sahura kalkmayı niyetle birlikte orucun başlangıcı sayar.",
+    "D": "Takvimde günün değiştiği gece yarısını oruç vaktiyle karıştırır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/11.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T11.svg",
    "cizim": {
     "tur": "resim",
-    "tarif": "Gece: pencereden yıldızlar, hilal ve ışıkları yanan evler; önde yer sofrasında çorba, ekmek, hurma, su ve mum [D622_V11]",
-    "kodlar": [],
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
    },
    "havuz_no": 11,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "sahur sofrası"
   },
   {
    "no": 12,
@@ -462,16 +485,16 @@
     "Muharrem, 1. ay"
    ],
    "cevap": "B",
-   "ilke": "Farz oruç Ramazan'da.",
-   "veri": "9. ay koyu.",
-   "sonuc": "Ramazan, 9. ay",
+   "ilke": "Ramazan, hicri takvimin dokuzuncu ayıdır; farz oruç bu ayda tutulur ve onu Şevval izler.",
+   "veri": "Şeritte 9. kutu koyu renkli ve hilallidir; bayram şekeri 10. kutunun üstündedir.",
+   "sonuc": "İşaretlenen ay Ramazan'dır ve 9. aydır.",
    "celdiriciler": {
-    "A": "Şevval bayramın kutlandığı aydır.",
-    "C": "Ramazan'dan önceki aydır.",
-    "D": "Hicri yılın ilk ayıdır."
+    "A": "Bayram şekerinin durduğu ayı oruç ayı sanır; o ay Şevval'dir.",
+    "C": "Ramazan'dan önceki ayı seçer; şeritte 8. kutu işaretli değildir.",
+    "D": "Farz orucun hicri yılın ilk ayında tutulduğunu sanır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/12.svg",
    "cizim": {
     "tur": "resim",
@@ -480,7 +503,8 @@
     "durum": "cizildi"
    },
    "havuz_no": 12,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
@@ -502,16 +526,16 @@
     "3. kart"
    ],
    "cevap": "C",
-   "ilke": "Şartlar: Müslüman, akıllı, ergen.",
-   "veri": "Zenginlik şart değildir.",
-   "sonuc": "4. kart",
+   "ilke": "Ramazan orucunun farz olması için Müslüman, akıllı ve ergenlik çağına girmiş olmak gerekir.",
+   "veri": "1, 2 ve 3. kartlar bu üç şartı yazıyor; zenginlik zekât ve hac için aranan bir şarttır.",
+   "sonuc": "Şart olmayan ifade 4. karttadır.",
    "celdiriciler": {
-    "A": "Akıllı olmak şarttır.",
-    "B": "Oruç Müslümanlara farzdır.",
-    "D": "Ergenlik çağına girmek şarttır."
+    "A": "Akıllı olmayı şart saymaz; aklı yerinde olmayan kişi sorumlu değildir.",
+    "B": "Müslüman olmayı şart saymaz; ibadetler Müslümanlara farzdır.",
+    "D": "Çocukların da sorumlu olduğunu düşünür, ergenlik şartını atlar."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/13.svg",
    "cizim": {
     "tur": "bilgi kartları",
@@ -520,7 +544,8 @@
     "durum": "cizildi"
    },
    "havuz_no": 13,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -534,7 +559,7 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · tanılayıcı ağaç · hükümler",
    "mantik": "K12",
-   "kok": "Bilgi yarışmasında Efe, oruçla ilgili üç yargıyı doğru-yanlış ağacında değerlendiriyor. Diyanet İşleri Başkanlığının açıklamalarına göre yemek, içmek ve ağız yoluyla ilaç almak orucu bozar; oruçlu olduğunu unutarak yemek, göze damla damlatmak, yıkanmak ve güzel bir koku almak ise orucu bozmaz.\n\nI. Oruçlu olduğunu unutarak yiyip içen kişinin orucu bozulur.\nII. Göze damla damlatmak orucu bozmaz.\nIII. Yolculuk sebebiyle tutulamayan oruç sonra kaza edilir.\n\n**Yargıları doğru değerlendiren Efe ağaçta kaç numaralı çıkışa ulaşır?**",
+   "kok": "Bilgi yarışmasında Efe, oruçla ilgili üç yargıyı doğru-yanlış ağacında değerlendiriyor.\n\nI. Oruçlu olduğunu unutarak yiyip içen kişinin orucu bozulur.\nII. Koku sürmek orucu bozmaz.\nIII. Yolculuk sebebiyle tutulamayan oruç sonra kaza edilir.\n\n**Yargıları doğru değerlendiren Efe kaç numaralı çıkışa ulaşır?**",
    "secenekler": [
     "1",
     "5",
@@ -542,16 +567,16 @@
     "6"
    ],
    "cevap": "B",
-   "ilke": "Unutarak yemek bozmaz.",
-   "veri": "I Y, II D, III D.",
-   "sonuc": "5",
+   "ilke": "Unutarak yemek ve koku sürmek orucu bozmaz; yolcu tutamadığı orucu sonra kaza eder.",
+   "veri": "I yanlış (Y), II doğru (D), III doğru (D). Ağaçta sırayla Y, D, D yolu izlenir.",
+   "sonuc": "Efe 5 numaralı çıkışa ulaşır.",
    "celdiriciler": {
-    "A": "I'i doğru saymış.",
-    "C": "II'yi yanlış saymış.",
-    "D": "III'ü yanlış saymış."
+    "A": "I. yargıyı doğru sayar; unutarak yemenin orucu bozduğunu düşünür.",
+    "C": "II. yargıyı yanlış sayar; güzel koku sürmeyi yiyip içmek gibi değerlendirir.",
+    "D": "III. yargıyı yanlış sayar; yolcunun fidye vereceğini düşünür."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/14.svg",
    "cizim": {
     "tur": "tanılayıcı ağaç",
@@ -560,7 +585,8 @@
     "durum": "cizildi"
    },
    "havuz_no": 14,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -576,24 +602,25 @@
    "mantik": "Tip3d",
    "kok": "Teneffüste oruçlu olduğunu unutup su içen Kaan'a öğretmeni şu hadisi hatırlatır:\n\nPeygamberimiz şöyle buyurmuştur: “Kim oruçlu olduğunu unutarak yer veya içerse orucunu tamamlasın. Çünkü onu Allah yedirmiş ve içirmiştir.” (Buhârî, Savm, 26)\n\n**Hadise göre Kaan ne yapmalıdır?**",
    "secenekler": [
-    "O gün yemeye içmeye devam edebilir.",
-    "Orucunu bozup ertesi gün kaza etmelidir.",
-    "Fidye vermelidir.",
-    "Orucuna devam edip tamamlamalıdır."
+    "O gün yiyip içmeye devam etmelidir.",
+    "Orucunu bozup başka gün kaza etmelidir.",
+    "O gün için bir fidye vermelidir.",
+    "Orucuna akşama kadar devam etmelidir."
    ],
    "cevap": "D",
-   "ilke": "Unutarak yemek orucu bozmaz.",
-   "veri": "Orucunu tamamlasın.",
-   "sonuc": "Orucunu tamamlar.",
+   "ilke": "Unutarak yiyip içmek orucu bozmaz; kişi hatırlayınca bırakır ve orucunu sürdürür.",
+   "veri": "Hadiste “orucunu tamamlasın” denir ve bunun Allah'ın ikramı olduğu belirtilir.",
+   "sonuc": "Kaan o gün orucuna devam etmelidir.",
    "celdiriciler": {
-    "A": "Hatırlayınca oruca devam edilir.",
-    "B": "Hadis orucun tamamlanmasını ister.",
-    "C": "Fidye oruca gücü yetmeyenler içindir."
+    "A": "“Allah yedirmiş ve içirmiştir” sözünü yemeyi sürdürme izni sanır.",
+    "B": "Unutarak içmeyi bilerek içmek gibi değerlendirir.",
+    "C": "Fidyeyi her hatanın karşılığı sanır; fidye oruca gücü yetmeyenler içindir."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 15,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -615,25 +642,26 @@
     "Adak"
    ],
    "cevap": "B",
-   "ilke": "Gücü yetmeyen fidye verir.",
-   "veri": "Yaşlı, iyileşme ümidi yok.",
-   "sonuc": "Fidye",
+   "ilke": "Oruca gücü yetmeyen ve iyileşme ümidi olmayan kişi, her gün için bir yoksulu doyuracak kadar yardım yapar.",
+   "veri": "Nuri Bey'in iyileşme ümidi yok; tutamadığı her gün için yardım gönderiyor.",
+   "sonuc": "Bu yardımın adı fidyedir.",
    "celdiriciler": {
-    "A": "Tutulamayan orucu sonra tutmaktır.",
-    "C": "Bayramdan önce herkesin verdiği sadakadır.",
-    "D": "Bir dilek için verilen sözdür."
+    "A": "Tutulamayan oruçla ilgili olduğunu görür ama kaza, orucu sonradan tutmaktır.",
+    "C": "Ramazan'da yoksula verilen yardımları karıştırır; fitre bayramdan önce, oruç tutana da gereken sadakadır.",
+    "D": "Allah'a verilmiş bir söz olduğunu sanır; metinde dilek ya da söz yoktur."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/16.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T16.svg",
    "cizim": {
     "tur": "resim",
-    "tarif": "Yardım kolisi ve bozuk paralar; ok bir evin kapısına uzanır [D622_V07]",
-    "kodlar": [],
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
    },
    "havuz_no": 16,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -655,16 +683,16 @@
     "1-b, 2-d, 3-a, 4-c"
    ],
    "cevap": "D",
-   "ilke": "Oruç çeşitleri.",
-   "veri": "Dört tür.",
-   "sonuc": "1-b, 2-d, 3-a, 4-c",
+   "ilke": "Oruç çeşitleri tutulma nedenine göre ayrılır: emir (farz), tamamlama (kaza), istek (nafile), söz (adak).",
+   "veri": "Ramazan'da tutulan b; tutulamayanın yerine tutulan d; isteyerek tutulan a; dilek için söz verilen c.",
+   "sonuc": "Doğru eşleştirme 1-b, 2-d, 3-a, 4-c'dir.",
    "celdiriciler": {
-    "A": "Ramazan orucu farzdır, kaza değildir.",
-    "B": "Kaza, tutulamayan orucu sonra tutmaktır.",
-    "C": "Farz oruç Ramazan orucudur."
+    "A": "Farz ile kazanın açıklamalarını yer değiştirir; ikisi de Ramazan orucuyla ilgilidir.",
+    "B": "Kaza ile adağı karıştırır; adakta önce Allah'a söz verilir.",
+    "C": "Farz ile nafileyi karıştırır; pazartesi-perşembe orucu isteğe bağlıdır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/17.svg",
    "cizim": {
     "tur": "eşleştirme",
@@ -673,7 +701,8 @@
     "durum": "cizildi"
    },
    "havuz_no": 17,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -681,39 +710,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucun tanımı",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · akış · oruç günü",
    "mantik": "K7",
-   "kok": "Bora, oruçlu bir gününün aşamalarını akış şemasında sıraya koymuş; bir aşamanın yerine soru işareti bırakmıştır.\n\n**Akış şemasındaki soru işaretli aşamaya aşağıdakilerden hangisi yazılmalıdır?**",
+   "kok": "Öykü, “Kimler oruç tutmakla sorumludur?” sorusunu araştırırken bulduğu dört kaynağı tabloya yazmıştır. Ödevinde, hazırlayanı ve dinî dayanağı belli bir kaynak kullanmak istemektedir.\n\n**Öykü hangi kaynağı kullanmalıdır?**",
    "secenekler": [
-    "Teravih namazını kılma",
-    "Gün boyu yemekten, içmekten uzak durma",
-    "Bayram namazına gitme",
-    "Sahur yemeği için gece yeniden uykudan kalkma"
+    "1. kaynak",
+    "2. kaynak",
+    "3. kaynak",
+    "4. kaynak"
    ],
    "cevap": "B",
-   "ilke": "İmsak ile iftar arası oruç.",
-   "veri": "İmsak ile iftar arası.",
-   "sonuc": "Gün boyu uzak durma",
+   "ilke": "Dinî bilgi toplarken hazırlayanın kim olduğuna ve bilginin ayet ya da hadise dayanıp dayanmadığına bakılır.",
+   "veri": "2. kaynakta kurum adı var, ayet ve hadisler kaynağıyla verilmiş; ötekilerde ölçütlerden en az biri eksik.",
+   "sonuc": "Öykü 2. kaynağı kullanmalıdır.",
    "celdiriciler": {
-    "A": "Teravih iftardan sonra, gece kılınır.",
-    "C": "Bayram namazı Ramazan bitince kılınır.",
-    "D": "Sahur imsaktan öncedir."
+    "A": "Videonun ilgi çekici olmasına bakar; hazırlayan ve dayanak belli değildir.",
+    "C": "Yazarın adını yeterli bulur; bilgi anılara dayanır, dinî bir dayanak verilmez.",
+    "D": "Çok beğenilmeyi doğruluk ölçütü sanır; dayanak yalnız yaygın uygulamadır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/18.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T18.svg",
    "cizim": {
-    "tur": "akış şeması",
-    "tarif": "Sahur → imsak → ? → iftar",
-    "kodlar": [],
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
     "durum": "cizildi"
    },
    "havuz_no": 18,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "kaynak seçme",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 19,
@@ -729,24 +762,25 @@
    "mantik": "Tip3c",
    "kok": "Elif 10 yaşındadır ve henüz ergenlik çağına girmemiştir. Ramazan'da ailesiyle birlikte bazı günler oruç tutmaktadır. Ramazan orucu, ergenlik çağına girmiş ve akıllı olan Müslümanlara farzdır.\n\n**Elif'in durumu ile ilgili aşağıdakilerden hangisi doğrudur?**",
    "secenekler": [
-    "Tutamadığı günleri kaza etmek zorundadır.",
-    "Tutamadığı günler için fidye vermesi gerekir.",
-    "Ramazan'ın bütün günlerini eksiksiz tutmak zorundadır; aksi hâlde günah işlemiş olur.",
-    "Oruç ona henüz farz değildir; tutması alışması için güzeldir."
+    "Oruç ona farzdır; tutamadığı günleri kaza etmesi gerekir.",
+    "Oruç ona farz değildir; tutmadığı günler için fidye verir.",
+    "Oruç ona henüz farz değildir; tuttuğu günlerin değeri yoktur.",
+    "Oruç ona henüz farz değildir; tuttuğu günler onu alıştırır."
    ],
    "cevap": "D",
-   "ilke": "Ergenlik şartı.",
-   "veri": "10 yaş, ergen değil.",
-   "sonuc": "Henüz farz değil",
+   "ilke": "Ramazan orucu, ergenlik çağına girmiş ve akıllı Müslümanlara farzdır; farz olmayan orucun kazası ya da fidyesi gerekmez.",
+   "veri": "Elif 10 yaşındadır ve ergenlik çağına girmemiştir.",
+   "sonuc": "Oruç ona farz değildir; tuttuğu günler alışmasına yardım eder.",
    "celdiriciler": {
-    "A": "Farz olmayan orucun kazası gerekmez.",
-    "B": "Oruç ona farz olmadığı için fidye gerekmez.",
-    "C": "Henüz ergenlik çağına girmemiştir."
+    "A": "Ailesiyle oruç tutmasını sorumlu olduğunun kanıtı sayar, ergenlik şartını atlar.",
+    "B": "Farz olmadığını bulur ama fidyeyi oruç tutmayan herkese gerekli sanır.",
+    "C": "Farz olmamayı değersiz olmakla karıştırır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 1,
+   "surum": 2,
    "havuz_no": 19,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -768,16 +802,16 @@
     "Yolcu, tutamadığı günler sayısınca başka günlerde oruç tutar."
    ],
    "cevap": "A",
-   "ilke": "Yolcu kaza eder.",
-   "veri": "Hasta ve yolcu başka günlerde tutar.",
-   "sonuc": "Fidye yargısı yanlış",
+   "ilke": "Hasta ve yolcu tutamadığı günler sayısınca başka günlerde oruç tutar; oruca gücü yetmeyen fidye verir.",
+   "veri": "Ayette yolculuk hastalıkla birlikte anılır ve “başka günlerde tutar” denir.",
+   "sonuc": "Yolcu için fidyeden söz eden yargı yanlıştır.",
    "celdiriciler": {
-    "B": "Ayete uygundur.",
-    "C": "Ayete uygundur.",
-    "D": "Ayete uygundur."
+    "B": "Hastanın da fidye vereceğini sanır; Ece'nin hastalığı geçicidir, yargı ayete uygundur.",
+    "C": "Fidyeyi hiç kimsenin veremeyeceğini sanır; gücü yetmeyen için ayet bunu söyler.",
+    "D": "Yolculuğu orucu ortadan kaldıran bir durum sanır; ayet başka günlerde tutmayı ister."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/20.svg",
    "cizim": {
     "tur": "kod · ikonlu kartlar",
@@ -787,48 +821,45 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 20,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 21,
    "id": "DKAB.6.2.2-021",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "oruç çeşitleri",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · tablo · eksik başlık",
    "mantik": "K8",
-   "kok": "Ezgi, oruç çeşitlerini kavram haritasında topluyor; dallardan birinin adını yazmayı unutmuş.\n\n**Kavram haritasındaki soru işaretli dala aşağıdakilerden hangisi yazılmalıdır?**",
+   "kok": "Dedesi Ramazan'da grip olmuş ve iyileşinceye kadar oruç tutamamıştır. Bayramdan sonra Asya'ya, “Tutamadığım oruçları tamamlayacağım.” der. Asya, dedesinin kaç gün oruç tutacağını hesaplamak ister.\n\n**Asya'nın bilmesi gereken bilgi aşağıdakilerden hangisidir?**",
    "secenekler": [
-    "Fidye",
-    "Kaza orucu",
-    "Adak orucu",
-    "Farz oruç"
+    "O yıl Ramazan ayının otuz gün sürüp sürmediği",
+    "Dedesinin kaç gün hasta yattığı için oruç tutamadığı",
+    "O yıl belirlenen bir günlük fidyenin kaç lira olduğu",
+    "Şevval ayında kaç pazartesi ve perşembe bulunduğu"
    ],
    "cevap": "B",
-   "ilke": "Kaza: sonradan tutmak.",
-   "veri": "Geri dönen ok.",
-   "sonuc": "Kaza orucu",
+   "ilke": "Kaza orucu, tutulamayan gün sayısı kadar tutulur.",
+   "veri": "Hastalık geçicidir; dede iyileşmiştir ve fidye gerekmez.",
+   "sonuc": "Gerekli bilgi, oruç tutulamayan gün sayısıdır.",
    "celdiriciler": {
-    "A": "Fidye oruç değil, yardımdır.",
-    "C": "Bir dilek için söz verilen oruçtur.",
-    "D": "Ramazan orucudur."
+    "A": "Dedesinin bütün ayı yeniden tutacağını sanır; yalnız tutamadığı günler kaza edilir.",
+    "C": "Geçici hastalıkta da fidye verildiğini düşünür.",
+    "D": "Kaza orucunu pazartesi-perşembe tutulan nafile oruçla karıştırır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/21.svg",
-   "cizim": {
-    "tur": "kod · kavram haritası",
-    "tarif": "Farz, nafile, ? (kaza) dalları",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
-   },
+   "surum": 3,
+   "gorsel": null,
    "havuz_no": 21,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "kaza gününü hesaplama"
   },
   {
    "no": 22,
@@ -842,7 +873,7 @@
    "kok_tipi": "öncüllü",
    "kalip": "bilgi · öncüllü · niyet",
    "mantik": "K1",
-   "kok": "Din kültürü dersinde Ozan, oruca niyetle ilgili öğrendiklerini üç maddeyle defterine yazmıştır:\n\nI. Oruca niyet kalpten yapılır.\nII. Oruç tutmak amacıyla sahura kalkmak niyet yerine geçer.\nIII. Niyet yalnızca Arapça yapılırsa geçerli olur.\n\n**Ozan'ın yazdığı yargılardan hangileri doğrudur?**",
+   "kok": "Din kültürü dersinde Ozan, oruca niyetle ilgili öğrendiklerini üç maddeyle defterine yazmıştır:\n\nI. Oruca başlamadan önce niyet edilir.\nII. Kalbinden niyet eden kişinin, bunu diliyle söylemeyi unutsa da niyeti geçerlidir.\nIII. Niyet yalnızca Arapça yapılırsa geçerli olur.\n\n**Ozan'ın yazdığı yargılardan hangileri doğrudur?**",
    "secenekler": [
     "Yalnız I",
     "I ve III",
@@ -850,18 +881,19 @@
     "I ve II"
    ],
    "cevap": "D",
-   "ilke": "Niyet kalple yapılır.",
-   "veri": "Sahura kalkmak niyettir.",
-   "sonuc": "I ve II",
+   "ilke": "Oruca başlamadan önce niyet edilir. Niyet kalbin kararıdır; dille söylenmesi unutulsa da geçerlidir ve belli bir dille söylenmesi gerekmez.",
+   "veri": "I ve II bu bilgiye uygundur; III, niyeti Arapça söze bağlıyor.",
+   "sonuc": "I ve II doğru, III yanlıştır.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "B": "III yanlıştır; niyet her dilde yapılabilir.",
-    "C": "III yanlıştır."
+    "A": "Niyetin dille söylenmesini şart sanır, kalpten yapılan niyeti yeterli görmez.",
+    "B": "Orucun niyetle başladığını bilir ama niyet sözünün Arapça olmasını şart sanır.",
+    "C": "Kalpten niyetin yettiğini bilir ama niyetin oruca başlamadan edildiğini atlar."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 22,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 23,
@@ -869,39 +901,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucu bozmayan durumlar",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · yol ayrımı · unutma",
    "mantik": "K13",
-   "kok": "Okulda oruçlu olan Defne, oruçlu olduğunu unutarak su içmiştir. Şemada arkadaşı Kerem'in söyleyebileceği iki söz verilmiştir; soldaki kutu 1. seçenek, sağdaki kutu 2. seçenektir.\n\n**Şemadaki doğru bilgi içeren seçenek ve dayanağı aşağıdakilerin hangisinde doğru verilmiştir?**",
+   "kok": "Tarık, “Ramazan'da orucunu tutamayan herkes fidye verir.” demektedir. Arkadaşı bu genellemenin yanlış olduğunu göstermek için bir örnek aramaktadır.\n\n**Kartlardaki kişilerden hangisi Tarık'ın genellemesini çürütür?**",
    "secenekler": [
-    "2. seçenek; okulda oruç tutmak gerekmez.",
-    "1. seçenek; su içmek her durumda ve her şekilde orucu bozar.",
-    "2. seçenek; unutarak yiyip içmek orucu bozmaz.",
-    "1. seçenek; bozulan oruç için fidye verilir."
+    "Nuri Dede",
+    "Hasan",
+    "Ayşe",
+    "Sevim Hanım"
    ],
    "cevap": "C",
-   "ilke": "Unutarak yemek bozmaz.",
-   "veri": "Unutarak içti.",
-   "sonuc": "2. seçenek",
+   "ilke": "Geçici bir engel yüzünden tutulamayan oruç kaza edilir; bir genellemeyi, ona uymayan tek örnek çürütür.",
+   "veri": "Ayşe dört gün oruç tutamamış ama fidye vermemiş, iyileşince dört gün oruç tutmuştur.",
+   "sonuc": "Genellemeyi Ayşe'nin durumu çürütür.",
    "celdiriciler": {
-    "A": "Dayanak unutarak içmektir.",
-    "B": "Unutarak içmek orucu bozmaz.",
-    "D": "Defne'nin orucu bozulmamıştır."
+    "A": "Genellemeye uyan örneği seçer; o gerçekten fidye vermektedir.",
+    "B": "Orucunu tam tutan kişinin genellemenin konusu olmadığını fark etmez.",
+    "D": "Bayramdan önce verilen fitreyi fidye sanır; onun tutamadığı oruç yoktur."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/23.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T23.svg",
    "cizim": {
-    "tur": "yol ayrımı şeması",
-    "tarif": "Unutarak içme karşısında iki seçenek",
-    "kodlar": [],
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
     "durum": "cizildi"
    },
    "havuz_no": 23,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "yanlış genelleme",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 24,
@@ -915,34 +951,37 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · çizelge · toplam",
    "mantik": "K4",
-   "kok": "Selin, Ramazan ayının 30 gününün tamamında oruç tutmuştur. Ramazan'ın ardından gelen Şevval ayının ilk dört haftasında da takviminde işaretlediği günlerde nafile oruç tutmuştur.\n\n**Takvime göre Selin, Ramazan'da ve Şevval'in bu dört haftasında toplam kaç gün oruç tutmuştur?**",
+   "kok": "Selin, hastalığı nedeniyle Ramazan'da 5 gün oruç tutamamıştır. Şevval takviminde “Oruç” yazan günlerde önce bu borcunu tamamlamış, kalan günlerde kendi isteğiyle oruç tutmuştur.\n\n**Takvime göre Selin'in Şevval'deki oruçları nasıl sınıflandırılır?**",
    "secenekler": [
-    "38",
-    "34",
-    "32",
-    "8"
+    "5 gün kaza, 3 gün nafile",
+    "3 gün kaza, 5 gün nafile",
+    "5 gün farz, 3 gün kaza",
+    "8 gün nafile, 0 gün kaza"
    ],
    "cevap": "A",
-   "ilke": "30 + 8",
-   "veri": "Takvimde 8 oruç günü işaretli.",
-   "sonuc": "38",
+   "ilke": "Tutulamayan Ramazan orucunun yerine tutulan oruç kaza, isteyerek tutulan oruç nafiledir.",
+   "veri": "Takvimde 8 oruç günü var; 5'i tutulamayan günlerin yerine, 8 − 5 = 3'ü istekle tutulmuş.",
+   "sonuc": "5 gün kaza, 3 gün nafiledir.",
    "celdiriciler": {
-    "B": "Her haftada yalnız bir gün sayılmıştır.",
-    "C": "Nafile oruçların yalnız bir haftası sayılmıştır.",
-    "D": "Ramazan orucu eklenmemiştir."
+    "B": "Toplamı doğru sayar, kaza ile nafilenin anlamını yer değiştirir.",
+    "C": "Ramazan'ın yerine tutulanı farz, isteyerek tutulanı kaza diye adlandırır.",
+    "D": "Ramazan dışında tutulan her orucun nafile olduğunu sanır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/24.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T24.svg",
    "cizim": {
-    "tur": "kod · takvim",
-    "tarif": "Şevval'in 28 günü; pazartesi ve perşembeler (8 gün) oruç işaretli",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "resim",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Oruç tutulan gün sayısı yalnız takvimdedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 24,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "Şevval takvimi",
+   "gorsel_islev": "Oruç tutulan gün sayısı yalnız takvimdedir."
   },
   {
    "no": 25,
@@ -956,33 +995,34 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · simge · niyet",
    "mantik": "K3",
-   "kok": "Annesi Ramazan'ın ilk gecesi Ali'yi sahura kaldırmış ve “Orucu kalbimizle başlatırız.” demiştir. Ali bu sözü gece, kalp ve sahur sofrasından oluşan bir resimle anlatmıştır.\n\n**Ali'nin resmindeki kalp simgesi orucun hangi unsurunu anlatmaktadır?**",
+   "kok": "Annesi Ramazan'ın ilk gecesi Ali'yi sahura kaldırmış ve “Orucu kalbimizle başlatırız.” demiştir. Ali bu sözü gece, kalp ve sahur sofrasından oluşan bir resimle anlatmıştır.\n\n**Ali'nin resmindeki kalp, orucun hangi unsurunu anlatmaktadır?**",
    "secenekler": [
     "Niyet",
+    "Sahur",
     "İftar",
-    "Fidye",
     "Teravih"
    ],
    "cevap": "A",
-   "ilke": "Niyet kalple yapılır.",
-   "veri": "Kalp, gece.",
-   "sonuc": "Niyet",
+   "ilke": "Niyet, ibadeti Allah için yapmaya kalben karar vermektir; oruç niyetle başlar.",
+   "veri": "Annenin “kalbimizle başlatırız” sözü ve resimdeki kalp bu kararı anlatır.",
+   "sonuc": "Kalp simgesi niyeti anlatır.",
    "celdiriciler": {
-    "B": "Akşam orucu açmaktır.",
-    "C": "Oruç tutamayanların yardımıdır.",
-    "D": "Ramazan gecelerinde kılınan namazdır."
+    "B": "Sofrayı görüp kalbi yemekle ilişkilendirir; söz, orucu başlatan karardan söz eder.",
+    "C": "Orucun başlangıcını değil bitişini düşünür.",
+    "D": "Gece manzarasını görüp Ramazan gecelerinde kılınan namazı seçer."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 3,
-   "gorsel": "gorseller/25.svg",
+   "surum": 4,
+   "gorsel": "gorseller/v3_T25.svg",
    "cizim": {
     "tur": "resim",
-    "tarif": "Yıldızlı gece; hilal, büyük kalp ve küçük sahur sofrası [D622_V10]",
-    "kodlar": [],
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
    },
    "havuz_no": 25,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 26,
@@ -990,39 +1030,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "imsak ve iftar",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · saat okuma · imsak",
    "mantik": "K2",
-   "kok": "Eren, Ramazan'da bir gün iki farklı saatte penceresinden dışarıya bakıp gördüklerini iki panelde çizmiştir. 1. panelde gece karanlığı ve 04.30'u gösteren saat, 2. panelde batan güneş ve 18.45'i gösteren saat vardır.\n\n**Eren'in 1. panelde çizdiği vakitte ne olur?**",
+   "kok": "Ömer, aynı sokakta yaşayan dört kişinin durumunu tabloya yazmış ve Ramazan orucunun kime farz olduğunu bulmaya çalışmaktadır.\n\n**Ramazan orucu tablodaki kişilerden hangisine farzdır?**",
    "secenekler": [
-    "Teravih namazı kılınır.",
-    "Oruç açılır ve iftar sofrası kurulur.",
-    "Sahur sona erer ve oruç başlar.",
-    "Bayram namazı kılınır."
+    "Bulut",
+    "Peter",
+    "Kaan",
+    "Rıza Dede"
    ],
    "cevap": "C",
-   "ilke": "İmsakta oruç başlar.",
-   "veri": "04.30 imsak.",
-   "sonuc": "Oruç başlar.",
+   "ilke": "Ramazan orucu Müslüman, akıllı ve ergenlik çağına girmiş kişiye farzdır; üç şart birlikte aranır.",
+   "veri": "Bulut ergen değil; Peter Müslüman değil; Rıza Dede bunama yüzünden günleri ayırt edemiyor; Kaan üç şartı da taşıyor.",
+   "sonuc": "Oruç Kaan'a farzdır.",
    "celdiriciler": {
-    "A": "Teravih yatsıdan sonra kılınır.",
-    "B": "Bu, 2. paneldeki vakitte olur.",
-    "D": "Bayram namazı Ramazan bitince kılınır."
+    "A": "Müslüman olmasına bakar, ergenlik çağına girmediğini atlar.",
+    "B": "Yetişkin ve sağlıklı olmayı yeterli sayar, Müslüman olma şartını atlar.",
+    "D": "Müslüman ve yetişkin olmasına bakar, akıl şartının kalktığını görmez."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 3,
-   "gorsel": "gorseller/26.svg",
+   "surum": 4,
+   "gorsel": "gorseller/v3_T26.svg",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: gece penceresi ve 04.30'u gösteren saat; gün batımı penceresi ve 18.45'i gösteren saat [D622_V02]",
-    "kodlar": [],
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
     "durum": "cizildi"
    },
    "havuz_no": 26,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "sorumluluk tablosu",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 27,
@@ -1044,16 +1088,16 @@
     "Şevval; Ramazan Bayramı"
    ],
    "cevap": "D",
-   "ilke": "Ramazan'dan sonra Şevval.",
-   "veri": "10. ay, şeker kâsesi.",
-   "sonuc": "Şevval; Ramazan Bayramı",
+   "ilke": "Hicri takvimde Ramazan'dan sonraki ay Şevval'dir; Ramazan Bayramı bu ayın ilk üç gününde kutlanır.",
+   "veri": "Tabloda 9. ay Ramazan, soru işaretli ay 10. aydır ve ilk üç günü bayramdır.",
+   "sonuc": "Ay Şevval, bayram Ramazan Bayramı'dır.",
    "celdiriciler": {
-    "A": "Şevval'de Ramazan Bayramı kutlanır.",
-    "B": "Şaban, Ramazan'dan önceki aydır.",
-    "C": "Zilhicce hicri yılın son ayıdır."
+    "A": "Ayı doğru bulur, bayramı Zilhicce'de kutlanan Kurban Bayramı'yla karıştırır.",
+    "B": "Bayramı doğru bulur, ayı Ramazan'dan önceki Şaban sanır.",
+    "C": "Bayram deyince Kurban Bayramı'nı düşünür; Zilhicce 12. aydır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/27.svg",
    "cizim": {
     "tur": "kod · tablo",
@@ -1063,7 +1107,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 27,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 28,
@@ -1077,7 +1122,7 @@
    "kok_tipi": "öncüllü",
    "kalip": "grafikli · öncüllü · süre",
    "mantik": "K1",
-   "kok": "Meteoroloji kulübünden Burak, aynı şehirde mevsimlere göre bir günlük orucun süresini çizgi grafikle gösteriyor. Grafikle ilgili şu yargılar verilmiştir:\n\nI. En uzun oruç yaz mevsiminde tutulur.\nII. İlkbaharda tutulan oruç, sonbaharda tutulandan 1 saat uzundur.\nIII. Kışın tutulan oruç, yazın tutulanın yarısı kadardır.\n\n**Grafikle ilgili yargılardan hangileri doğrudur?**",
+   "kok": "Meteoroloji kulübünden Burak, aynı şehirde mevsimlere göre bir günlük orucun süresini çizgi grafikle gösteriyor. Grafikle ilgili şu yargılar verilmiştir.\n\nI. En uzun oruç yaz mevsiminde tutulur.\nII. Grafikteki süreler, imsaktan güneşin batışına kadar geçen zamanı gösterir.\nIII. Kışın tutulan oruç, yazın tutulanın yarısı kadardır.\n\n**Yargılardan hangileri doğrudur?**",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -1085,16 +1130,16 @@
     "I, II ve III"
    ],
    "cevap": "B",
-   "ilke": "Grafik okuma.",
-   "veri": "14, 16, 13, 11 saat.",
-   "sonuc": "I ve II",
+   "ilke": "Oruç gündüz tutulduğu için gündüzün uzunluğuna göre süresi değişir; grafikteki değerler karşılaştırılarak yargılar sınanır.",
+   "veri": "Yaz 16, ilkbahar 14, sonbahar 13, kış 11 saat; süreler imsaktan güneşin batışına kadardır.",
+   "sonuc": "I ve II doğru; 16'nın yarısı 8 olduğu için III yanlıştır.",
    "celdiriciler": {
-    "A": "II de doğrudur: 14 − 13 = 1.",
-    "C": "III yanlıştır: 16'nın yarısı 8'dir, kış 11 saattir.",
-    "D": "III yanlıştır."
+    "A": "Süreyi güneşin doğuşundan başlatır, II'yi yanlış sayar.",
+    "C": "11 saati 16 saatin yarısı gibi görür, grafikte oran hesabı yapmaz.",
+    "D": "I ve II'yi doğrular, III'teki “yarısı” sözünü hesaplamadan kabul eder."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/28.svg",
    "cizim": {
     "tur": "kod · çizgi grafik",
@@ -1104,7 +1149,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 28,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 29,
@@ -1120,65 +1166,69 @@
    "mantik": "Tip3a",
    "kok": "Ramazan'da yolculuk sebebiyle beş gün oruç tutamayan Kemal Bey, bu günlerin orucunu Ramazan'dan sonra tutacaktır.\n\n**Kemal Bey'in tutacağı bu oruca ne ad verilir?**",
    "secenekler": [
-    "Kaza",
-    "Fidye",
-    "Nafile",
-    "Sahur"
+    "Kaza orucu",
+    "Adak orucu",
+    "Nafile oruç",
+    "Sünnet oruç"
    ],
    "cevap": "A",
-   "ilke": "Kaza tanımı.",
-   "veri": "Sonradan tutmak.",
-   "sonuc": "Kaza",
+   "ilke": "Tutulamayan farz orucun yerine, gün sayısınca sonradan tutulan oruca kaza orucu denir.",
+   "veri": "Kemal Bey yolculuk yüzünden beş gün tutamamış, bu beş günü Ramazan'dan sonra tutacaktır.",
+   "sonuc": "Bu oruç kaza orucudur.",
    "celdiriciler": {
-    "B": "Oruç tutamayanın verdiği yardımdır.",
-    "C": "İsteğe bağlı tutulan oruçtur.",
-    "D": "İmsaktan önce yenen yemektir."
+    "B": "Sonradan tutulacağını söylemesini Allah'a verilmiş bir söz sanır.",
+    "C": "Ramazan dışında tutulan her orucu isteğe bağlı sanır.",
+    "D": "Peygamberimizin tavsiye ettiği oruçlarla karıştırır; burada bir borç tamamlanmaktadır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 29,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 30,
    "id": "DKAB.6.2.2-030",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucun tanımı",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli · varsayım · süre",
    "mantik": "K9",
-   "kok": "Coğrafya kulübünün hazırladığı çubuk grafikte bir şehirde mevsimlere göre bir günlük orucun süresi verilmiştir. Oruç tan yerinin ağarmasından güneşin batışına kadar tutulduğu için gündüzün uzunluğu değiştikçe oruç süresi de değişir.\n\n**Oruç her mevsimde güneşe bağlı olmadan sabit 12 saat tutulsaydı bu grafik nasıl görünürdü?**",
+   "kok": "Bir köyde haziran ve aralık aylarında tutulan iki oruç günü, 24 saatlik şeritlerle karşılaştırılmıştır.\n\n**İki oruç günü arasında değişmeyen nedir?**",
    "secenekler": [
-    "Yaz çubuğu yine en uzun olurdu.",
-    "Bütün çubuklar aynı yükseklikte olurdu.",
-    "Kış çubuğu en uzun olurdu.",
-    "Çubukların yükseklik sırası aynı kalırdı."
+    "Oruçlunun yeme içmeden uzak kaldığı sürenin uzunluğu",
+    "Orucun imsakta başlayıp güneş batınca bitmesi",
+    "Ailenin iftar için sofraya oturduğu saatin kendisi",
+    "Sahur yemeğini bitirmek için gereken en geç saat"
    ],
    "cevap": "B",
-   "ilke": "Süre gündüz uzunluğuna bağlıdır.",
-   "veri": "Sabit 12 saat varsayımı.",
-   "sonuc": "Çubuklar eşit",
+   "ilke": "Oruç saate göre değil, güneşin hareketine göre belirlenen vakitlerle tutulur; saatler değişir, vakitler değişmez.",
+   "veri": "Haziranda 03.24-20.30, aralıkta 06.24-17.00 oruçludur; süre ve saatler farklıdır.",
+   "sonuc": "Değişmeyen, başlangıcın imsak, bitişin güneşin batışı olmasıdır.",
    "celdiriciler": {
-    "A": "Süre sabit olunca mevsim farkı kalmaz.",
-    "C": "Bütün süreler eşit olurdu.",
-    "D": "Süreler eşitlenince sıra kalmaz."
+    "A": "Şeritlerdeki renkli bölümlerin uzunluğunu karşılaştırmaz; hazirandaki daha uzundur.",
+    "C": "İftarın kural olarak akşam vaktine bağlı olmasını sabit bir saat sanır.",
+    "D": "İmsak saatinin mevsime göre değiştiğini şeritten okumaz."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/30.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T30.svg",
    "cizim": {
-    "tur": "kod · çubuk grafik",
-    "tarif": "Yatay çubuklar: 14, 16, 13, 11 saat",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 30,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "yaz ve kış orucu",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 31,
@@ -1192,7 +1242,7 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · ayet · başlangıç anı",
    "mantik": "K5",
-   "kok": "Kur'an kursunda hoca, oruçla ilgili şu ayeti okuyup akış şemasıyla açıklıyor:\n\n“…Şafağın aydınlığı gecenin karanlığından ayırt edilinceye (tan yeri ağarıncaya) kadar yiyin, için. Sonra da akşama kadar orucu tam tutun…” (Bakara suresi, 187. ayet)\n\n**Ayette sözü edilen “şafağın aydınlığı”nın belirdiği an şemada hangi numarayla gösterilmiştir ve bu anın adı nedir?**",
+   "kok": "Kur'an kursunda hoca, oruçla ilgili şu ayeti okuyup akış şemasıyla açıklıyor:\n\n“…Şafağın aydınlığı gecenin karanlığından ayırt edilinceye (tan yeri ağarıncaya) kadar yiyin, için. Sonra da akşama kadar orucu tam tutun…” (Bakara suresi, 187. ayet)\n\n**Ayetteki “şafağın aydınlığı” şemada kaç numarayla gösterilmiştir ve bu vaktin adı nedir?**",
    "secenekler": [
     "1; iftar",
     "2; iftar",
@@ -1200,16 +1250,16 @@
     "2; imsak"
    ],
    "cevap": "C",
-   "ilke": "Şafak imsakı belirler.",
-   "veri": "Soldaki ok şafakta.",
-   "sonuc": "1; imsak",
+   "ilke": "Tan yerinin ağardığı vakte imsak denir ve oruç bu anda başlar; güneşin batışı iftar vaktidir.",
+   "veri": "Ayette “şafağın aydınlığı” yemeyi bırakma anıdır; şemada tan yeri 1. anda ağarır.",
+   "sonuc": "Aranan yer 1 numara, vaktin adı imsaktır.",
    "celdiriciler": {
-    "A": "1 numaralı kutu imsak anıdır.",
-    "B": "Şafak, günün başlangıcındadır.",
-    "D": "2 numaralı kutu güneşin batışıdır."
+    "A": "Anın yerini doğru bulur, imsak ile iftarın adlarını karıştırır.",
+    "B": "Akşamki gün batımı aydınlığını şafak sanır; şafak sabahtadır.",
+    "D": "Vaktin adını bilir, onu güneşin battığı 2. ana yerleştirir."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/31.svg",
    "cizim": {
     "tur": "kod · akış şeması",
@@ -1219,7 +1269,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 31,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 32,
@@ -1227,40 +1278,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucu bozan durumlar",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · olumsuz · hüküm",
    "mantik": "K11",
-   "kok": "Nisa, oruçluyken karşılaşılabilecek altı durumu bir tabloda numaralandırmıştır. Diyanet İşleri Başkanlığının açıklamalarına göre yemek, içmek ve ağız yoluyla ilaç almak orucu bozar; oruçlu olduğunu unutarak yemek, göze damla damlatmak, yıkanmak ve güzel bir koku almak ise orucu bozmaz.\n\n**Tablodaki durumlarla ilgili aşağıdaki yargılardan hangisi <u>yanlıştır</u>?**",
+   "kok": "İrem, sunumunda “Ramazan'da yemek içmek geceleri serbesttir.” cümlesini kuracaktır. Bu bilginin dayanağını dört kart arasından seçmek istemektedir.\n\n**İrem hangi kartı dayanak göstermelidir?**",
    "secenekler": [
-    "6 numaralı durumdaki gibi göze damla damlatmak orucu bozar.",
-    "3 numaralı durumdaki gibi ilacı ağızdan yutmak orucu bozar.",
-    "5 numaralı durumdaki gibi çiçek koklamak orucu bozmaz.",
-    "4 numaralı durumdaki gibi havluyla kurulanmak orucu bozmaz."
+    "1. kart",
+    "2. kart",
+    "3. kart",
+    "4. kart"
    ],
    "cevap": "A",
-   "ilke": "Göz damlası bozmaz.",
-   "veri": "Kural metni.",
-   "sonuc": "6 numaralı kart yargısı yanlış",
+   "ilke": "Bir bilginin dayanağı, o bilgiyi doğrudan söyleyen ayet ya da hadistir.",
+   "veri": "1. kartta “tan yeri ağarıncaya kadar yiyin, için” denir; bu, gece yemeye izin verildiğini gösterir.",
+   "sonuc": "Dayanak 1. karttır.",
    "celdiriciler": {
-    "B": "Doğrudur.",
-    "C": "Doğrudur.",
-    "D": "Doğrudur; yıkanmak orucu bozmaz."
+    "B": "Oruçla ilgili ilk bildiği ayeti seçer; bu ayet orucun farz oluşunu ve amacını anlatır.",
+    "C": "“Başka günlerde” sözünü yeme izni sanır; ayet kaza ve fidyeden söz eder.",
+    "D": "“Yer veya içerse” sözünü yeme izni sanır; hadis unutarak yemeyi anlatır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/32.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T32.svg",
    "cizim": {
-    "tur": "kod · tablo",
-    "tarif": "Altı durum: elma, su, hap, havlu, gül, göz damlası",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 32,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "sunum kanıtı",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 33,
@@ -1268,40 +1322,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "oruç çeşitleri",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "şema",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · tablo · farz oruç",
    "mantik": "K6",
-   "kok": "Arda, oruç çeşitlerini karşılaştırmak için bir tablo hazırlıyor.\n\n**Tablonun ilk satırındaki soru işaretli yere hangi oruç çeşidi yazılmalıdır?**",
+   "kok": "Arda, Ramazan orucu ile nafile orucu iki kümeli bir şemada karşılaştırıyor. İki orucun ortak özelliğini kesişim bölümüne yazacaktır.\n\n**Soru işaretli yere aşağıdakilerden hangisi yazılabilir?**",
    "secenekler": [
-    "Adak orucu",
-    "Ramazan orucu",
-    "Fidye",
-    "Pazartesi orucu"
+    "Ergen ve akıllı Müslümana farz olması",
+    "İmsaktan akşama kadar tutulması",
+    "Hicri yılın belirli bir ayında tutulması",
+    "Kişinin gününü kendisinin seçmesi"
    ],
    "cevap": "B",
-   "ilke": "Hilal Ramazan'ı simgeler.",
-   "veri": "Hilal.",
-   "sonuc": "Ramazan orucu",
+   "ilke": "Oruçların hükmü ve zamanı değişebilir; yapılışı, yani imsaktan akşama kadar yeme içmeden uzak durmak ortaktır.",
+   "veri": "Şemada solda farz ve Ramazan'da olma, sağda isteğe bağlı olma yazılı.",
+   "sonuc": "Ortak özellik, imsaktan akşama kadar tutulmasıdır.",
    "celdiriciler": {
-    "A": "Hilal Ramazan'ın başlangıcını simgeler.",
-    "C": "Fidye bir oruç türü değildir.",
-    "D": "Nafile oruç ikinci sütundadır."
+    "A": "Farz olma özelliğini her oruç için geçerli sanır; nafile oruç farz değildir.",
+    "C": "Ramazan orucunun zamanını nafile oruca da genişletir.",
+    "D": "Nafile orucun özelliğini Ramazan orucuna da genişletir."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/33.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T33.svg",
    "cizim": {
-    "tur": "kod · tablo",
-    "tarif": "Oruç çeşitleri tablosu; ilk satır soru işaretli",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "şema",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 33,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "karşılaştırma şeması",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 34,
@@ -1318,23 +1375,24 @@
    "kok": "Hastalığı sebebiyle Ramazan'da beş gün oruç tutamayan Ayten Hanım iyileşmiştir. Komşusu ona şu ayeti okur:\n\n“Oruç, sayılı günlerdedir. Sizden kim hasta, ya da yolculukta olursa, tutamadığı günler sayısınca başka günlerde tutar. Oruca gücü yetmeyenler ise bir yoksul doyumu fidye verir…” (Bakara suresi, 184. ayet)\n\n**Ayete göre Ayten Hanım ne yapmalıdır?**",
    "secenekler": [
     "Başka günlerde beş gün oruç tutmalıdır.",
-    "Beş gün için fidye vermelidir.",
-    "Hiçbir şey yapmasına gerek yoktur.",
-    "Gelecek yılki Ramazan orucunu iki kez tutmalıdır."
+    "Her gün için birer fidye vermelidir.",
+    "Gelecek Ramazan'ı on gün uzatmalıdır.",
+    "İyileştiği gün bir gün oruç tutmalıdır."
    ],
    "cevap": "A",
-   "ilke": "Hasta iyileşince kaza eder.",
-   "veri": "Tutamadığı günler sayısınca.",
-   "sonuc": "Beş gün kaza",
+   "ilke": "Geçici hastalık bitince tutulamayan gün sayısı kadar oruç tutulur; fidye oruca gücü yetmeyenler içindir.",
+   "veri": "Ayette “tutamadığı günler sayısınca başka günlerde tutar” denir; Ayten Hanım iyileşmiştir.",
+   "sonuc": "Başka günlerde beş gün oruç tutmalıdır.",
    "celdiriciler": {
-    "B": "Fidye oruca gücü yetmeyenler içindir.",
-    "C": "Ayet tutulamayan günlerin başka günlerde tutulmasını ister.",
-    "D": "Ayet tutamadığı günler sayısınca tutmasını ister."
+    "B": "Ayetin son cümlesini hasta için sanır; fidye gücü yetmeyenler içindir.",
+    "C": "Kazanın ancak Ramazan'da tutulabileceğini sanır; ayet “başka günlerde” der.",
+    "D": "Tek bir orucun bütün günlerin yerine geçeceğini sanır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 34,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 35,
@@ -1356,16 +1414,16 @@
     "7"
    ],
    "cevap": "A",
-   "ilke": "Hastaya ruhsat vardır.",
-   "veri": "I D, II Y, III D.",
-   "sonuc": "3",
+   "ilke": "Sahur sünnettir; hasta iyileşinceye kadar orucu erteleyebilir; fidyeyi oruca gücü yetmeyenler verir.",
+   "veri": "I doğru (D), II yanlış (Y), III doğru (D). Ağaçta D, Y, D yolu izlenir.",
+   "sonuc": "Melis 3 numaralı çıkışa ulaşır.",
    "celdiriciler": {
-    "B": "II'yi doğru saymış.",
-    "C": "III'ü yanlış saymış.",
-    "D": "I'i yanlış saymış."
+    "B": "II. yargıyı doğru sayar; hastaya tanınan kolaylığı bilmez.",
+    "C": "III. yargıyı yanlış sayar; fidyeyi başka bir yardımla karıştırır.",
+    "D": "I. yargıyı yanlış sayar; sahurun sünnet olduğunu bilmez."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/35.svg",
    "cizim": {
     "tur": "tanılayıcı ağaç",
@@ -1374,48 +1432,52 @@
     "durum": "cizildi"
    },
    "havuz_no": 35,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 36,
    "id": "DKAB.6.2.2-036",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "oruç tutamayanlar",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · simge · mazeret",
    "mantik": "K3",
-   "kok": "Ramazan sohbetinde hoca, oruç tutmayı zorlaştıran durumları üç kartla anlatıyor.\n\n**2. kartta anlatılan durum aşağıdakilerden hangisidir?**",
+   "kok": "Nermin Hanım Ramazan'da ameliyat olmuş ve oruç tutamamıştır. Komşusu, “Artık her gün için fidye ver.” demiştir. Nermin Hanım'ın elinde doktorunun raporu vardır.\n\n**Rapora göre komşusunun önerisi için ne söylenebilir?**",
    "secenekler": [
-    "Yaşlılık",
-    "Hastalık",
-    "Yolculuk",
-    "Bayram"
+    "Doğrudur; ameliyat olan kişi orucun yerine fidye verir.",
+    "Doğrudur; hasta kişi isterse oruç, isterse fidye seçer.",
+    "Yanlıştır; iyileşince tutamadığı gün kadar oruç tutar.",
+    "Yanlıştır; raporlu günler için bir şey yapması gerekmez."
    ],
    "cevap": "C",
-   "ilke": "Yolculuk bir mazerettir.",
-   "veri": "Otobüs.",
-   "sonuc": "Yolculuk",
+   "ilke": "Fidye, iyileşme ümidi olmayan ya da oruca gücü yetmeyenler içindir; geçici hastalıkta oruç kaza edilir.",
+   "veri": "Rapor 20 günlük dinlenmeden sonra oruç tutabileceğini yazıyor; engel geçicidir.",
+   "sonuc": "Nermin Hanım iyileşince kaza orucu tutar; öneri yanlıştır.",
    "celdiriciler": {
-    "A": "3. panelde baston ile simgelenir.",
-    "B": "1. panelde termometre ile simgelenir.",
-    "D": "Otobüs bir mazereti simgeler."
+    "A": "Ameliyatı kalıcı bir engel sayar, raporun son satırını okumaz.",
+    "B": "Kaza ile fidyeyi iki serbest seçenek sanır; fidye gücü yetmeyenler içindir.",
+    "D": "Hastalığın orucu tümüyle kaldırdığını sanır; oruç yalnız ertelenir."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/36.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T36.svg",
    "cizim": {
-    "tur": "kod · ikonlu kartlar",
-    "tarif": "Üç durum kartı; 2. kart otobüs yolculuğu",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 36,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "doktor raporu",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 37,
@@ -1423,39 +1485,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucu bozan durumlar",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · diyalog · yanlış bilgi",
    "mantik": "K10",
-   "kok": "Oruç grubundaki dört öğrenci, oruçla ilgili öğrendiklerini mesajla paylaşıyor. Diyanet İşleri Başkanlığının açıklamalarına göre yemek, içmek ve ağız yoluyla ilaç almak orucu bozar; oruçlu olduğunu unutarak yemek, göze damla damlatmak, yıkanmak ve güzel bir koku almak ise orucu bozmaz.\n\n**Mesajlara göre hangi öğrencinin yazdığı bilgi yanlıştır?**",
+   "kok": "Utku, oruçlu geçirdiği bir günü saatleriyle yazmıştır. Günlüğü okuyan ablası, bir satırdaki kararın yanlış olduğunu söylemiştir.\n\n**Utku yanlış kararı saat kaçta vermiştir?**",
    "secenekler": [
-    "Emre",
-    "Ada",
-    "Zeynep",
-    "Can"
+    "04.05",
+    "12.30",
+    "14.10",
+    "19.36"
    ],
    "cevap": "C",
-   "ilke": "Ağız yoluyla ilaç bozar.",
-   "veri": "Zeynep'in mesajı.",
-   "sonuc": "Zeynep",
+   "ilke": "Unutarak yiyen ya da içen kişinin orucu bozulmaz; hatırlayınca bırakıp orucuna devam eder.",
+   "veri": "14.10'da Utku unutarak su içmiş, orucunun bozulduğunu sanıp yemeğe oturmuştur.",
+   "sonuc": "Yanlış karar 14.10'dadır.",
    "celdiriciler": {
-    "A": "Doğrudur.",
-    "B": "Doğrudur.",
-    "D": "Doğrudur."
+    "A": "Sahuru orucun parçası sanır, imsaktan önce yemenin serbest olduğunu unutur.",
+    "B": "Yıkanmanın orucu bozduğunu düşünür; duş almak orucu bozmaz.",
+    "D": "İftar için yatsı ezanını beklemek gerektiğini sanır; oruç akşam ezanıyla açılır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/37.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T37.svg",
    "cizim": {
-    "tur": "mesajlaşma ekranı",
-    "tarif": "Dört öğrencinin oruçla ilgili mesajları",
-    "kodlar": [],
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
     "durum": "cizildi"
    },
    "havuz_no": 37,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "bir oruç günlüğü",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 38,
@@ -1469,26 +1535,27 @@
    "kok_tipi": "olumlu",
    "kalip": "durum · kaza hesabı",
    "mantik": "Tip3c",
-   "kok": "Yusuf Bey, Ramazan'ın 4 gününde hastalığı, 2 gününde de yolculuğu sebebiyle oruç tutamamıştır. Ramazan'dan sonra sağlığına kavuşmuş ve yolculuğu da bitmiştir.\n\n**Yusuf Bey'in tutamadığı oruçlar için yapması gereken aşağıdakilerin hangisinde doğru verilmiştir?**",
+   "kok": "Yusuf Bey, Ramazan'ın 4 gününde hastalığı, 2 gününde de yolculuğu sebebiyle oruç tutamamıştır. Ramazan'dan sonra sağlığına kavuşmuş ve yolculuğu da bitmiştir.\n\n**Yusuf Bey bu günler için ne yapmalıdır?**",
    "secenekler": [
-    "6 gün kaza orucu tutar ve ayrıca fidye verir.",
-    "6 gün kaza orucu tutar; fidye vermesi gerekmez.",
-    "Yalnız 4 gün kaza eder; yolculuk günleri sayılmaz.",
-    "6 gün için fidye verir; oruç tutması gerekmez."
+    "6 gün oruç tutar, 6 gün de fidye verir.",
+    "6 gün oruç tutar, fidye vermez.",
+    "4 gün oruç tutar, 2 gün fidye verir.",
+    "2 gün oruç tutar, 4 gün fidye verir."
    ],
    "cevap": "B",
-   "ilke": "Hasta ve yolcu kaza eder.",
-   "veri": "4 + 2 gün.",
-   "sonuc": "6 gün kaza",
+   "ilke": "Hastalık ve yolculuk geçici engellerdir; ikisinde de tutulamayan gün kadar kaza orucu tutulur.",
+   "veri": "4 gün hastalık + 2 gün yolculuk = 6 gün; engellerin ikisi de sona ermiş.",
+   "sonuc": "6 gün kaza orucu tutar, fidye vermesi gerekmez.",
    "celdiriciler": {
-    "A": "Kaza eden kişinin fidye vermesi gerekmez.",
-    "C": "Yolcu da tutamadığı günleri kaza eder.",
-    "D": "Gücü yeten kişi kaza eder."
+    "A": "Kaza ile fidyeyi birlikte gerekli sanır; gücü yeten yalnız kaza eder.",
+    "C": "Hastalık için kaza, yolculuk için fidye gerektiğini sanır.",
+    "D": "Yolculuk için kaza, geçici hastalık için fidye gerektiğini sanır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 1,
+   "surum": 2,
    "havuz_no": 38,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 39,
@@ -1507,19 +1574,19 @@
     "Farz oruç",
     "Nafile oruç",
     "Kaza orucu",
-    "Fidye orucu"
+    "Adak orucu"
    ],
    "cevap": "B",
-   "ilke": "İsteğe bağlı oruç nafiledir.",
-   "veri": "Kendi isteğiyle.",
-   "sonuc": "Nafile oruç",
+   "ilke": "Farz ya da borç olmadığı hâlde sevap umarak tutulan oruca nafile oruç denir.",
+   "veri": "Kerem, Ramazan'dan iki ay sonra, perşembe günü ve kendi isteğiyle oruçlu olduğunu yazıyor.",
+   "sonuc": "Bu oruç nafiledir.",
    "celdiriciler": {
-    "A": "Farz oruç Ramazan'da tutulur.",
-    "C": "Tutulamayan Ramazan orucu değildir.",
-    "D": "Fidye bir oruç türü değildir."
+    "A": "Oruç denince yalnız Ramazan orucunu düşünür; Kerem farz olmadığını yazıyor.",
+    "C": "Ramazan'dan sonra tutulan her orucu kaza sanır; tutamadığı günden söz edilmiyor.",
+    "D": "Sevap umarak tutmayı bir dilek için söz vermek gibi yorumlar."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/39.svg",
    "cizim": {
     "tur": "kod · telefon mesaj ekranı",
@@ -1529,7 +1596,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 39,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 40,
@@ -1545,22 +1613,22 @@
    "mantik": "K9",
    "kok": "Selin, Ramazan'da hastalığı sebebiyle tutamadığı üç günün orucunu Şevval ayında tutmaktadır. Öğretmeni oruç çeşitlerini numaralı üç karta yazmıştır.\n\n**Selin'in Şevval'de tuttuğu oruç hangi karttaki oruç çeşidine örnektir?**",
    "secenekler": [
-    "1 ve 2",
-    "1",
-    "2",
-    "3"
+    "Yalnız 1",
+    "Yalnız 2",
+    "2 ve 3",
+    "Yalnız 3"
    ],
    "cevap": "D",
-   "ilke": "Sonradan tutulan oruç kazadır.",
-   "veri": "Geri dönen ok.",
-   "sonuc": "3",
+   "ilke": "Oruç çeşidini, hangi ayda tutulduğu değil neden tutulduğu belirler; tutulamayan günün yerine tutulan oruç kazadır.",
+   "veri": "Selin, Ramazan'da hastalık yüzünden tutamadığı üç günü Şevval'de tutuyor.",
+   "sonuc": "Oruç 3. karttaki kaza orucuna örnektir.",
    "celdiriciler": {
-    "A": "Kaza orucu üçüncü sütundadır.",
-    "B": "Ramazan orucu Ramazan'da tutulur.",
-    "C": "Selin'in orucu nafile değil, kazadır."
+    "A": "Yerine tutulduğu için Ramazan orucunun kendisi sanır; ay artık Şevval'dir.",
+    "B": "Şevval'de tutulan her orucu nafile sayar.",
+    "C": "Aynı orucun hem isteğe bağlı hem borç olabileceğini sanır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/40.svg",
    "cizim": {
     "tur": "kod · ikonlu kartlar",
@@ -1570,7 +1638,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 40,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 41,
@@ -1584,7 +1653,7 @@
    "kok_tipi": "öncüllü",
    "kalip": "bilgi · öncüllü · fidye",
    "mantik": "K1",
-   "kok": "Fidye konusunu araştıran Burak, öğrendiklerini üç maddeyle sunumuna yazmıştır:\n\nI. Fidye, iyileşme ümidi olmayan hasta ve yaşlıların tutamadıkları oruç için verdikleri yardımdır.\nII. Fidye ancak Ramazan bittikten bir yıl sonra verilebilir.\nIII. Fidye ile ihtiyaç sahiplerine yardım edilmiş olur.\n\n**Burak'ın sunumundaki yargılardan hangileri doğrudur?**",
+   "kok": "Fidye konusunu araştıran Burak, öğrendiklerini üç maddeyle sunumuna yazmıştır.\n\nI. Fidye, iyileşme ümidi olmayan hasta ve yaşlıların tutamadıkları oruç için verdikleri yardımdır.\nII. Fidye ancak Ramazan bittikten bir yıl sonra verilebilir.\nIII. Fidye ile ihtiyaç sahiplerine yardım edilmiş olur.\n\n**Burak'ın yargılarından hangileri doğrudur?**",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -1592,18 +1661,19 @@
     "II ve III"
    ],
    "cevap": "C",
-   "ilke": "Fidye: yoksulu doyurmak.",
-   "veri": "Üç yargı.",
-   "sonuc": "I ve III",
+   "ilke": "Fidye, oruca gücü yetmeyen ve iyileşme ümidi olmayan kişinin her gün için bir yoksulu doyuracak yardımıdır.",
+   "veri": "I tanıma uygundur; III yardımın yoksula ulaştığını söyler; II'deki bir yıl bekleme şartı yoktur.",
+   "sonuc": "I ve III doğru, II yanlıştır.",
    "celdiriciler": {
-    "A": "III de doğrudur.",
-    "B": "II yanlıştır.",
-    "D": "II yanlıştır; I doğrudur."
+    "A": "I'i doğrular, fidyenin bir yoksulu doyurma yardımı olduğunu atlar.",
+    "B": "Fidyeyi kaza gibi Ramazan'dan sonraya bırakılan bir borç sanır.",
+    "D": "Fidyenin kimlere ait olduğunu bilmez, bekleme şartını doğru sayar."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 41,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 42,
@@ -1611,40 +1681,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "imsak ve iftar",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · zaman şeridi · eksik vakit",
    "mantik": "K8",
-   "kok": "Cami panosuna asılan Ramazan imsakiyesinin bir gününe ait bilgiler tabloda verilmiştir.\n\n**İmsakiyedeki soru işaretli vaktin adı aşağıdakilerden hangisidir?**",
+   "kok": "Sınıfın hazırladığı oruç sözlüğünde dört kavram açıklanmıştır. Açıklamalardan birinde hata vardır.\n\n**Sözlükte hangi kavramın açıklaması düzeltilmelidir?**",
    "secenekler": [
-    "Teravih",
     "Sahur",
-    "Öğle",
-    "İftar"
+    "İftar",
+    "Kaza",
+    "İmsak"
    ],
    "cevap": "D",
-   "ilke": "Oruç iftarla biter.",
-   "veri": "Gün batımı.",
-   "sonuc": "İftar",
+   "ilke": "İmsak, tan yerinin ağardığı ve orucun başladığı vakittir; güneş daha sonra doğar.",
+   "veri": "Sözlük imsakı güneşin ufukta göründüğü an diye açıklıyor.",
+   "sonuc": "Düzeltilecek kavram imsaktır.",
    "celdiriciler": {
-    "A": "Teravih yatsıdan sonra kılınır.",
-    "B": "Sahur imsaktan önce yapılır.",
-    "C": "Oruç güneş batınca biter."
+    "A": "Sahuru gece yarısı yenen yemek diye bilir; açıklama sahur için doğrudur.",
+    "B": "Orucun yatsı vaktinde açıldığını sanır; iftar güneş batınca yapılır.",
+    "C": "Kazayı ceza olarak düşünür; tutulamayan orucu sonradan tutmaktır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/42.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T42.svg",
    "cizim": {
-    "tur": "kod · imsakiye tablosu",
-    "tarif": "İmsak, öğle, ikindi, ? (iftar) vakitleri",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 42,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "oruç sözlüğü",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 43,
@@ -1660,22 +1733,22 @@
    "mantik": "K5",
    "kok": "Okul mescidinin panosuna iki kart ve şu hadis asılmıştır:\n\nPeygamberimiz şöyle buyurmuştur: “Ameller Allah'a pazartesi ve perşembe günleri arz edilir. Ben de amelimin oruçlu iken arz edilmesini isterim.” (Tirmizî, Savm, 44)\n\n**Hadise göre Peygamberimizin kartlardaki günlerde oruç tutmayı sevmesinin sebebi aşağıdakilerden hangisidir?**",
    "secenekler": [
-    "Bu günlerin Ramazan ayında bulunması",
     "Bu günlerde oruç tutmanın farz olması",
-    "Bu günlerin her hafta, hafta sonuna denk gelmesi",
+    "Bu günlerin Ramazan ayının içinde kalması",
+    "Bu günlerde sahura kalkmanın kolay olması",
     "Amellerin bu günlerde Allah'a arz edilmesi"
    ],
    "cevap": "D",
-   "ilke": "Ameller pazartesi-perşembe arz edilir.",
-   "veri": "Hadis.",
-   "sonuc": "Amellerin arzı",
+   "ilke": "Peygamberimiz bazı günlerde nafile oruç tutmuş ve bunun nedenini açıklamıştır.",
+   "veri": "Hadiste “ameller pazartesi ve perşembe günleri arz edilir” denir ve oruçlu olma isteği belirtilir.",
+   "sonuc": "Sebep, amellerin bu günlerde Allah'a arz edilmesidir.",
    "celdiriciler": {
-    "A": "Bu oruçlar Ramazan dışında da tutulur.",
-    "B": "Bu oruçlar nafiledir.",
-    "C": "Pazartesi ve perşembe hafta içidir."
+    "A": "Peygamberimizin sık yaptığı ibadeti farz sanır; bu oruç nafiledir.",
+    "B": "Kartlardaki haftalık günleri Ramazan'la sınırlar; oruç yıl boyunca tutulabilir.",
+    "C": "Hadiste yazmayan bir kolaylık nedeni üretir."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/43.svg",
    "cizim": {
     "tur": "kod · bilgi kartları",
@@ -1685,7 +1758,8 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 43,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 44,
@@ -1693,39 +1767,36 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "oruç tutamayanlar",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · yol ayrımı · fidye",
    "mantik": "K13",
-   "kok": "Kronik hastalığı olan yaşlı Hasan Dede'ye doktoru oruç tutmamasını söylemiştir. Şemada Hasan Dede'nin önündeki iki seçenek verilmiştir; soldaki kutu 1. seçenek, sağdaki kutu 2. seçenektir.\n\n**Dinin hükümlerine uygun olan seçenek ve dayandığı ilke aşağıdakilerin hangisinde doğru verilmiştir?**",
+   "kok": "Bir öğrenci, şu ayetin oruçla ilgili hükümlerde nasıl görüldüğünü araştırmaktadır:\n\n“Allah, hiçbir kimseye gücünün yeteceğinden başkasını yüklemez…” (Bakara suresi, 286. ayet)\n\n**Oruçla ilgili hangi hüküm bu ayete örnek gösterilebilir?**",
    "secenekler": [
-    "2. seçenek; ibadet her durumda aynı şekilde yapılır.",
-    "1. seçenek; din, insana gücünün yetmediği yükü yüklemez.",
-    "1. seçenek; fidye herkes için oruçtan daha faziletlidir.",
-    "2. seçenek; sağlık ibadetten sonra gelir."
+    "Orucun Müslümanlardan önceki ümmetlere de farz kılınması",
+    "İyileşme ümidi olmayan hastanın oruç yerine fidye vermesi",
+    "Orucun tan yeri ağarınca başlayıp akşam olunca bitmesi",
+    "Peygamberimizin pazartesi ve perşembe oruç tutması"
    ],
    "cevap": "B",
-   "ilke": "Gücü yetmeyene fidye.",
-   "veri": "İyileşme ümidi yok.",
-   "sonuc": "1. seçenek",
+   "ilke": "Din, insana gücünün yetmediğini yüklemez; oruçta kaza ve fidye bu ilkenin sonucudur.",
+   "veri": "Oruca gücü yetmeyen hasta için oruç yerine fidye konmuştur.",
+   "sonuc": "Ayete örnek olan hüküm fidyedir.",
    "celdiriciler": {
-    "A": "Din hasta ve yaşlıya kolaylık tanır.",
-    "C": "Fidye yalnızca oruca gücü yetmeyenler içindir.",
-    "D": "Sağlığı korumak da dinin emridir."
+    "A": "Farz sözcüğünü görüp yükümlülükle ilgili sanır; burada bir kolaylık yoktur.",
+    "C": "Orucun zaman sınırını güçle ilgili bir kolaylık gibi yorumlar.",
+    "D": "Güzel bir örnek davranışı gücü aşan yükün kaldırılması sanır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/44.svg",
-   "cizim": {
-    "tur": "yol ayrımı şeması",
-    "tarif": "Oruca gücü yetmeyen yaşlı için iki seçenek",
-    "kodlar": [],
-    "durum": "cizildi"
-   },
+   "surum": 3,
+   "gorsel": null,
    "havuz_no": 44,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "ayet ve uygulama eşleştirme"
   },
   {
    "no": 45,
@@ -1741,24 +1812,25 @@
    "mantik": "Tip3d",
    "kok": "Sahura kalkmakta zorlanan Mete'ye dedesi şu hadisi anlatır:\n\nPeygamberimiz şöyle buyurmuştur: “Sahur yapınız; çünkü sahurda bereket vardır.” (Buhârî, Savm, 20)\n\n**Dedesinin anlattığı hadiste sahurla ilgili hangi özellik vurgulanmıştır?**",
    "secenekler": [
-    "Sahurun iftardan sonra yapılması",
-    "Sahurun farz olması",
-    "Sahurun bereketli olması",
-    "Sahurun yalnızca bayramda yapılması"
+    "Farz olması",
+    "İftardan üstün olması",
+    "Bereketli olması",
+    "Kısa sürmesi"
    ],
    "cevap": "C",
-   "ilke": "Sahurda bereket vardır.",
-   "veri": "Hadis.",
-   "sonuc": "Bereket",
+   "ilke": "Sahur, imsaktan önce yenen yemektir ve Peygamberimiz onu bereketli olduğu için tavsiye etmiştir.",
+   "veri": "Hadiste “sahurda bereket vardır” denir.",
+   "sonuc": "Vurgulanan özellik sahurun bereketli olmasıdır.",
    "celdiriciler": {
-    "A": "Sahur imsaktan önce yapılır.",
-    "B": "Sahur sünnettir.",
-    "D": "Sahur Ramazan gecelerinde yapılır."
+    "A": "“Sahur yapınız” emrini farz hükmü sanır; sahur sünnettir.",
+    "B": "Övgüyü bir karşılaştırma gibi okur; hadiste iftar geçmez.",
+    "D": "Dedesinin öğüdünü çabuk kalkmakla ilgili sanır; hadiste süre yoktur."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 45,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 46,
@@ -1772,67 +1844,74 @@
    "kok_tipi": "olumlu",
    "kalip": "durum · hüküm uygulama",
    "mantik": "Tip3e",
-   "kok": "Öğretmen oruçla ilgili şu bilgiyi tahtaya yazar:\n\nDiyanet İşleri Başkanlığının açıklamalarına göre yemek, içmek ve ağız yoluyla ilaç almak orucu bozar; oruçlu olduğunu unutarak yemek, göze damla damlatmak, yıkanmak ve güzel bir koku almak ise orucu bozmaz.\n\n**Tahtadaki bilgiye göre aşağıdaki oruçlu kişilerden hangisinin orucu bozulmuştur?**",
+   "kok": "Belinay'ın ninesi oruca gücü yetmediği için bu Ramazan fidye verecektir. Fidye miktarı, bir kişinin günlük yemek giderine göre her yıl yeniden belirlenmektedir. Belinay bu yılın miktarını öğrenmek istemektedir.\n\n**Belinay hangi kaynağa başvurmalıdır?**",
    "secenekler": [
-    "Bahçede gül koklayan Nehir",
-    "Oruçlu olduğunu unutarak bir lokma ekmek yiyen Selin",
-    "Öğle vakti duş alan Kaan",
-    "Bilerek ağzından vitamin hapı yutan Ozan"
+    "Diyanet İşleri Başkanlığının on yıl önce bastığı ilmihale",
+    "Komşusunun geçen yıl ödediği fidyenin makbuzuna",
+    "Mahalle marketinin bu yılki Ramazan kolisi ilanına",
+    "Diyanet İşleri Başkanlığının bu yılki fidye duyurusuna"
    ],
    "cevap": "D",
-   "ilke": "Bilerek ağızdan ilaç bozar.",
-   "veri": "Kural metni.",
-   "sonuc": "Ozan",
+   "ilke": "Bilgi toplarken kaynağın hem güvenilir hem güncel olması gerekir.",
+   "veri": "Miktar her yıl yeniden belirleniyor; yetkili kurumun bu yılki duyurusu iki ölçütü birlikte sağlar.",
+   "sonuc": "Başvurulacak kaynak Diyanet'in bu yılki duyurusudur.",
    "celdiriciler": {
-    "A": "Koku almak orucu bozmaz.",
-    "B": "Unutarak yemek orucu bozmaz.",
-    "C": "Yıkanmak orucu bozmaz."
+    "A": "Kurumun güvenilir olmasını yeterli sayar, miktarın her yıl değiştiğini unutur.",
+    "B": "Gerçek bir belge olmasına bakar; makbuz eski yılın miktarını gösterir.",
+    "C": "Güncel olmasına bakar; koli fiyatı fidye miktarı değildir."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 46,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "güncel bilgi arama",
+   "gorsel": null
   },
   {
    "no": 47,
    "id": "DKAB.6.2.2-047",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "oruç süresi",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli · toplam süre",
    "mantik": "K4",
-   "kok": "Ece, bir yıl içinde tuttuğu nafile oruçları ve şehrinde mevsimlere göre bir günlük orucun süresini tabloya yazıyor.\n\n**Tabloya göre Ece bu günlerde toplam kaç saat oruçlu kalmıştır?**",
+   "kok": "Öğretmen, 24 kişilik sınıfta “Orucu bozar mı?” yoklaması yapmış ve her durumu kaç öğrencinin doğru bildiğini grafiğe aktarmıştır. Derste önce en az bilinen durumu açıklayacaktır.\n\n**Öğretmenin önce açıklayacağı bilgi hangisidir?**",
    "secenekler": [
-    "70",
-    "25",
-    "55",
-    "64"
+    "Bilerek su içmek orucu bozar.",
+    "Göz damlası orucu bozmaz.",
+    "Unutarak yemek orucu bozar.",
+    "Unutarak yemek orucu bozmaz."
    ],
    "cevap": "D",
-   "ilke": "3 × 14 + 2 × 11",
-   "veri": "İlkbahar 14 saat × 3 gün, kış 11 saat × 2 gün.",
-   "sonuc": "64",
+   "ilke": "Grafikte en kısa sütun en az bilinen durumu gösterir; o durumun doğru hükmü ayrıca bilinmelidir.",
+   "veri": "Unutarak yemeyi 7 kişi doğru bilmiş; hadise göre unutarak yiyen orucuna devam eder.",
+   "sonuc": "Açıklanacak bilgi: Unutarak yemek orucu bozmaz.",
    "celdiriciler": {
-    "A": "Bütün günler ilkbahar süresiyle hesaplanmıştır.",
-    "B": "Yalnız iki mevsimin birer günlük süreleri toplanmıştır.",
-    "C": "Bütün günler kış süresiyle hesaplanmıştır."
+    "A": "En kısa sütunu değil en uzun sütunu, yani herkesin bildiği durumu seçer.",
+    "B": "İkinci en kısa sütunu en kısa sanır; 13 kişi doğru bilmiştir.",
+    "C": "Durumu grafikten doğru bulur, kendisi de aynı yanlışa düşer."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/47.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T47.svg",
    "cizim": {
-    "tur": "kod · tablo",
-    "tarif": "Mevsim süreleri ve Ece'nin oruç günleri",
-    "kodlar": [],
-    "durum": "cizildi",
-    "faz2": "yeni tekil görsel"
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
+    "durum": "cizildi"
    },
    "havuz_no": 47,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "sınıf bilgi yoklaması",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   },
   {
    "no": 48,
@@ -1846,24 +1925,24 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · simge · sahura kalkmak",
    "mantik": "K2",
-   "kok": "Oruç tutmak amacıyla sahura kalkmak niyet yerine geçer; çünkü niyet kalpten yapılır. Mert, sahurdan sonra arkadaşına mesaj atıyor.\n\n**Bu bilgiye göre Mert'in durumu için ne söylenebilir?**",
+   "kok": "Mert, sahurdan sonra arkadaşıyla mesajlaşmaktadır.\n\n**Mert'in o günkü orucu için aşağıdakilerden hangisi doğrudur?**",
    "secenekler": [
-    "Oruca niyet etmiş sayılır.",
-    "Orucu geçersizdir, kaza etmesi gerekir.",
-    "Fidye vermesi gerekir.",
-    "O gün oruç tutamaz."
+    "Niyet etmiştir; orucu geçerlidir.",
+    "Niyet etmemiştir; orucunu kaza eder.",
+    "Niyet etmemiştir; ama orucu geçerlidir.",
+    "Niyet etmiştir; ama yeniden sahur yapar."
    ],
    "cevap": "A",
-   "ilke": "Sahura kalkmak niyettir.",
-   "veri": "Niyet kalple yapılır.",
-   "sonuc": "Niyet etmiş sayılır.",
+   "ilke": "Niyet, oruç tutmaya kalbiyle karar vermektir; diliyle söylemeyi unutmak niyeti geçersiz kılmaz.",
+   "veri": "Mert oruç tutmaya kalbiyle karar vermiş, sahur yemeğini de bunun için yemiştir. Yalnız niyet cümlesini diliyle söylememiştir.",
+   "sonuc": "Mert niyet etmiştir ve orucu geçerlidir.",
    "celdiriciler": {
-    "B": "Sahura kalkmak niyettir.",
-    "C": "Fidye oruca gücü yetmeyenler içindir.",
-    "D": "Niyeti geçerlidir."
+    "B": "Niyeti dille söylenen bir cümle sanır, kalpteki kararı saymaz.",
+    "C": "Orucun niyetsiz de olabileceğini düşünür; niyet orucun şartıdır.",
+    "D": "Niyeti doğru değerlendirir, sözün eksikliğini sahuru yineleyerek giderilir sanır."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/48.svg",
    "cizim": {
     "tur": "kod · telefon mesaj ekranı",
@@ -1873,14 +1952,15 @@
     "faz2": "yeni tekil görsel"
    },
    "havuz_no": 48,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 49,
    "id": "DKAB.6.2.2-049",
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucun tanımı",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "şema",
    "uyaranlar": [],
    "baglam": true,
@@ -1889,22 +1969,22 @@
    "mantik": "K8",
    "kok": "Ramazan'dan önce Zehra, oruçla ilgili kavramları açıklamalarıyla birlikte bir kavram şemasında topluyor; imsak kavramının açıklamasını henüz yazmamıştır.\n\n**Kavram şemasındaki soru işaretli yere aşağıdakilerden hangisi yazılmalıdır?**",
    "secenekler": [
-    "Tan yerinin ağarmasıyla orucun başladığı vakit",
-    "Güneşin ufuktan tamamen doğup göründüğü an",
-    "Güneşin gökyüzünde tam tepede olduğu öğle vakti",
-    "Yatsı namazının kılındığı vakit"
+    "Tan yeri ağarınca orucun başladığı vakit",
+    "Güneş doğunca orucun başladığı vakit",
+    "Güneş tepedeyken öğle ezanının okunduğu vakit",
+    "Güneş batınca akşam ezanının okunduğu vakit"
    ],
    "cevap": "A",
-   "ilke": "İmsak: orucun başlangıcı.",
-   "veri": "Tan yeri ağarması.",
-   "sonuc": "Tan yeri ağarması",
+   "ilke": "İmsak, tan yerinin ağardığı ve orucun başladığı vakittir; sahur ondan önce, iftar güneş batınca yapılır.",
+   "veri": "Şemada sahur “imsaktan önce”, iftar “güneş batınca” diye açıklanmış.",
+   "sonuc": "Boşluğa orucun tan yeri ağarırken başladığı vakit yazılır.",
    "celdiriciler": {
-    "B": "İmsak güneş doğmadan öncedir.",
-    "C": "Oruç bu vakitte başlamaz.",
-    "D": "Yatsı geceleyin kılınır."
+    "B": "Tan yerinin ağarmasını güneşin doğuşuyla aynı sanır.",
+    "C": "İmsakı gündüzün ortasında bir vakit sanır.",
+    "D": "İmsak ile iftarın yerini karıştırır; iftar şemada ayrıca açıklanmış."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/49.svg",
    "cizim": {
     "tur": "kavram şeması",
@@ -1913,7 +1993,8 @@
     "durum": "cizildi"
    },
    "havuz_no": 49,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "onar"
   },
   {
    "no": 50,
@@ -1921,39 +2002,43 @@
    "ogrenme_ciktisi": "6.2.2 Oruç ibadeti hakkında bilgi toplayabilme",
    "beceri": "orucun farz olma şartları",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli · diyalog · doğru bilgi",
    "mantik": "K10",
-   "kok": "Sınıf grubunda dört öğrenci oruçla ilgili birer bilgi paylaşıyor; bilgilerden yalnızca biri doğrudur.\n\n**Mesajlara göre doğru bilgiyi paylaşan öğrenci hangisidir?**",
+   "kok": "Okul gazetesi için mahalle imamıyla röportaj yapan Duru, ses kaydının bir bölümünde kendi sorusunu duyamamıştır. İmamın yanıtı ise kayıtta açıkça anlaşılmaktadır.\n\n**Duru'nun sorduğu soru aşağıdakilerden hangisi olabilir?**",
    "secenekler": [
-    "Zeynep",
-    "Ada",
-    "Emre",
-    "Can"
+    "İftar ne zaman yapılır ve neden önemlidir?",
+    "Teravih ne zaman kılınır ve neden önemlidir?",
+    "Sahur ne zaman yapılır ve neden önemlidir?",
+    "İmsak ne zaman girer ve nasıl anlaşılır?"
    ],
    "cevap": "C",
-   "ilke": "Farz olma şartları.",
-   "veri": "Emre'nin mesajı.",
-   "sonuc": "Emre",
+   "ilke": "Yanıttaki zaman, iş ve gerekçe hangi kavrama uyuyorsa soru o kavramla ilgilidir.",
+   "veri": "Tan yeri ağarmadan yenen, güç veren ve hadiste bereketli olduğu bildirilen yemek sahurdur.",
+   "sonuc": "Sorulan soru sahurla ilgilidir.",
    "celdiriciler": {
-    "A": "Yolcu tutamadığı orucu kaza eder.",
-    "B": "Oruçluyken su da içilmez.",
-    "D": "Bu oruçlar nafiledir."
+    "A": "Yemekten söz edildiğini görür; iftar tan yeri ağarmadan değil güneş batınca yapılır.",
+    "B": "Gece yapılan her ibadeti teravih sanır; yanıtta yemek anlatılıyor.",
+    "D": "Tan yeri sözünü görüp imsakı seçer; yanıt imsaktan önceki yemeği anlatıyor."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
-   "surum": 2,
-   "gorsel": "gorseller/50.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T50.svg",
    "cizim": {
-    "tur": "mesajlaşma ekranı",
-    "tarif": "Dört öğrencinin oruçla ilgili mesajları",
-    "kodlar": [],
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunun verisi yalnız görseldedir.",
     "durum": "cizildi"
    },
    "havuz_no": 50,
-   "havuz": "ana"
+   "havuz": "ana",
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "röportaj",
+   "gorsel_islev": "Sorunun verisi yalnız görseldedir."
   }
  ]
 }

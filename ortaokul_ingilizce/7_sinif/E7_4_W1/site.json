@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T01",
    "tip": "Görselli · not",
    "kalip": "Görselli · not",
@@ -23,30 +23,31 @@
    "kok_tipi": "olumlu",
    "kok": "For the class wildlife book, Can made notes about brown bears before writing his text.\n\n**Which sentence is correct for Can's text, according to his notes?**",
    "secenekler": [
-    "Brown bears live in the deserts.",
-    "Brown bears live in the forests of the Black Sea.",
-    "Brown bears eat only meat.",
-    "Brown bears never sleep in winter."
+    "Brown bears live in hot and dry deserts.",
+    "Brown bears live in the Black Sea forests.",
+    "Brown bears eat only meat and fish.",
+    "Brown bears sleep for one month in winter."
    ],
    "cevap": "B",
-   "ilke": "Notlar cümleye dönüştürülür.",
-   "veri": "Lives in: forests of the Black Sea.",
-   "sonuc": "İlk seçenek. Cevap B.",
+   "ilke": "Notlar cümleye çevrilirken bilgi değişmez; yalnız özne ve fiil eklenir.",
+   "veri": "Lives in: forests of the Black Sea. Eats: fruit, fish, honey. Sleeps: all winter.",
+   "sonuc": "Notlara uyan cümle B'dir.",
    "celdiriciler": {
-    "A": "Notta orman.",
-    "C": "Meyve, balık, bal.",
-    "D": "Bütün kış uyurlar."
+    "A": "Notlardaki 'Lives in' satırını okumaz; ayılar ormanda yaşar.",
+    "C": "Balığı doğru bulur, meyve ve balı atlayıp 'only' ile yanlış genelleme yapar.",
+    "D": "Kış uykusunu bilir ama nottaki 'all winter' süresini değiştirir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen veri tablosu",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T02",
    "tip": "Görselli · not",
    "kalip": "Görselli · not",
@@ -58,29 +59,31 @@
    "kok": "Can wrote the first draft of his text about brown bears. His teacher says: <i>\"One sentence has a grammar mistake.\"</i>\n\n**Which sentence in Can's draft has a mistake?**",
    "secenekler": [
     "They usually eats fruit, fish and honey.",
+    "Brown bears are big wild animals.",
     "They sleep all winter.",
-    "They weigh about 300 kg.",
-    "They live in forests."
+    "They weigh about 300 kg."
    ],
    "cevap": "A",
    "ilke": "Geniş zamanda çoğul özneyle (they) fiile -s eklenmez.",
    "veri": "Taslak: They live in forests. They usually eats fruit, fish and honey. They sleep all winter. They weigh about 300 kg.",
    "sonuc": "'They usually eats' yanlış; 'eat' olmalı. Cevap A.",
    "celdiriciler": {
-    "B": "'They sleep' doğrudur.",
-    "C": "'They weigh' doğrudur.",
-    "D": "'They live' doğrudur."
+    "B": "'Bears' çoğul olduğu için 'are' doğrudur; hatayı fiilde aramaz.",
+    "C": "'They' ile 'sleeps' gerektiğini sanır; yalın fiil doğrudur.",
+    "D": "'Weigh' yazımını hatalı sanır; çoğul özneyle fiil yalın kalır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T03",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -97,58 +100,69 @@
     "Cats sleep about 20 hours a day."
    ],
    "cevap": "A",
-   "ilke": "Grafikten karşılaştırma.",
-   "veri": "koala 22, lion 20.",
-   "sonuc": "Koalalar daha çok uyur. Cevap A.",
+   "ilke": "Karşılaştırma cümlesindeki iki hayvanın değeri grafikten okunur, sonra sıfatın yönü denetlenir.",
+   "veri": "Koala 22, aslan 20, kedi 13, zürafa 2 saat.",
+   "sonuc": "22 > 20 olduğu için 'Koalas sleep longer than lions.' doğrudur.",
    "celdiriciler": {
-    "B": "2 < 13.",
-    "C": "18 > 2.",
-    "D": "13 saat."
+    "B": "Kedi ile zürafa sütunlarının yerini değiştirir; zürafa 2, kedi 13 saat uyur.",
+    "C": "'Less than' ile 'more than' kalıplarını karıştırır; aslan 20, zürafa 2 saat uyur.",
+    "D": "Aslanın değerini kedinin sütunu sanır; kedi 13 saat uyur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T03.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T04",
    "tip": "Grafikli",
    "kalip": "Grafikli",
    "beceri": "grafikten yazma",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece found a different graph about sleep and is writing a comparison for her project.\n\n**Which sentence can Ece write, according to her graph?**",
+   "kok": "Ece is writing a label for the gazelle in the town museum. The museum sends her three rules for the labels.\n\n**Which label follows all the rules?**",
    "secenekler": [
-    "Bats sleep the least of these animals.",
-    "Horses sleep the least of these animals.",
-    "Dogs sleep more than tigers.",
-    "Bats and tigers sleep the same hours."
+    "Gazelles live in open grasslands. They are brown and have long horns.",
+    "Gazelles live in open grasslands. They eat grass and run very fast.",
+    "Gazelles eat grass and leaves. They can run very fast from lions.",
+    "Gazelles live in open grasslands. They eat grass in the morning."
    ],
    "cevap": "B",
-   "ilke": "Üstünlük (the least) ve karşılaştırma (more than) yapıları grafikteki değerlerle doğrulanır.",
-   "veri": "Grafik (saat/gün): bat 20; tiger 16; dog 11; horse 3.",
-   "sonuc": "En az uyuyan at (3 saat). Cevap B.",
+   "ilke": "Etikette üç bilgi birlikte bulunmalıdır: nerede yaşar, ne yer, ne yapabilir.",
+   "veri": "B: 'live in open grasslands' (yer), 'eat grass' (besin), 'run very fast' (yetenek).",
+   "sonuc": "Üç kuralı da karşılayan etiket B'dir.",
    "celdiriciler": {
-    "A": "Yarasa en çok uyuyandır (20).",
-    "C": "Köpek 11, kaplan 16; daha az.",
-    "D": "20 ve 16 aynı değil."
+    "A": "Yeri yazar, görünüşü ekler; besin ve yetenek bilgisi eksiktir.",
+    "C": "Besin ve yeteneği yazar, yaşadığı yeri belirtmez.",
+    "D": "Yer ve besini yazar; hayvanın ne yapabildiğini söylemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
-   "gorsel": "gorseller/T04.png",
+   "gorsel": "gorseller/v3_T04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "müze etiketi yazma",
+   "gorsel_islev": "Etikette bulunması gereken bilgiler yalnız müzenin notundadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Etikette bulunması gereken bilgiler yalnız müzenin notundadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T05",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -169,20 +183,22 @@
    "veri": "Grafik (km/h): cheetah 110; horse 88; ostrich 70; elephant 40.",
    "sonuc": "Fil 40, devekuşu 70; fil daha yavaş. Cevap C.",
    "celdiriciler": {
-    "A": "Çita 110 ile en hızlıdır.",
-    "B": "At 88 > devekuşu 70.",
-    "D": "Fil 40 ile en yavaştır."
+    "A": "'NOT correct' ifadesini kaçırır; çita 110 ile gerçekten en hızlıdır.",
+    "B": "At ile devekuşunun değerlerini ters okur; 88, 70'ten büyüktür.",
+    "D": "'Slowest' ile 'fastest' sözcüklerini karıştırır; fil 40 ile en yavaştır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T06",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -203,20 +219,22 @@
    "veri": "Çizelge: 06.00 the pack goes back to the den; 07.00 – 18.00 sleep and rest; 20.00 – 04.00 hunt together.",
    "sonuc": "Kurtlar genellikle geceleri avlanır. Cevap B.",
    "celdiriciler": {
-    "A": "Sabah inlerine dönüp dinlenirler.",
-    "C": "'Pack' hâlinde, birlikte yaşarlar.",
-    "D": "Avlandıkları için et yerler."
+    "A": "06.00 satırını av saati sanır; sürü o saatte inine döner.",
+    "C": "'Hunt together' ifadesini atlar; kurtlar sürü hâlinde yaşar.",
+    "D": "Av bilgisini kullanmaz; avlanan hayvanın bitkiyle beslendiğini düşünür."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T07",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -237,20 +255,22 @@
    "veri": "Dosya: Height: about 5.5 m – the tallest animals; Home: Africa; Food: leaves; Sleep: less than 2 hours a day.",
    "sonuc": "Tüm bilgileri doğru olan C.",
    "celdiriciler": {
-    "A": "En büyük değil en uzun; Asya ve et yanlış.",
-    "B": "Asya ve 'a lot of sleep' yanlış.",
-    "D": "Kısa değil; ot değil yaprak yerler."
+    "A": "'Tallest' yerine 'biggest' yazar; yer, besin ve uyku bilgisi de yanlıştır.",
+    "B": "İlk cümleyi doğru bulur, 'Asia' ve 'a lot' bilgilerini denetlemez.",
+    "D": "Son bilgiyi doğru bulur, 'short' ve 'grass' sözcüklerini gözden kaçırır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T07.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T08",
    "tip": "Bağlam · sıklık",
    "kalip": "Bağlam · sıklık",
@@ -271,20 +291,22 @@
    "veri": "Gündüz uyudu: 6 gün (Cumartesi hariç); sabah avlandı: 0 gün.",
    "sonuc": "usually / never. Cevap D.",
    "celdiriciler": {
-    "A": "Gündüz uyuyor; 'never' yanlış.",
-    "B": "Sabah hiç avlanmadı; 'usually' yanlış.",
-    "C": "6/7 gün 'sometimes' değil; sabah avı hiç yok."
+    "A": "İki sıklık zarfının yerini değiştirir; gündüz altı kez uyumuştur.",
+    "B": "Gündüz uykusunu doğru bulur, cumartesi günkü çarpıyı görmez; sabah avı da yoktur.",
+    "C": "Tek çarpıya bakıp 'sometimes' der, ikinci satırdaki yedi çarpıyı ters okur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T08.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T09",
    "tip": "Bağlam · bağlaç",
    "kalip": "Bağlam · bağlaç",
@@ -293,66 +315,79 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "For the school wall, Yusuf prepares a fun fact:\n\n<i>Penguins are birds, ______ they can't fly.</i>\n\n**Which word completes Yusuf's fun fact?**",
+   "kok": "Yusuf wrote a paragraph about camels, but he forgot one sentence: <i>\"That is why they can walk for days without water.\"</i> The numbers show four places in his paragraph.\n\n<i>Camels live in hot deserts. (1) They have got long eyelashes against the sand. (2) They can drink more than 100 litres of water in ten minutes. (3) People use them to carry things. (4)</i>\n\n**Where should Yusuf put the sentence?**",
    "secenekler": [
-    "because",
-    "so",
-    "but",
-    "and"
+    "in place (1)",
+    "in place (2)",
+    "in place (3)",
+    "in place (4)"
    ],
    "cevap": "C",
-   "ilke": "Zıtlık bağlacı.",
-   "veri": "birds ↔ can't fly.",
-   "sonuc": "but. Cevap C.",
+   "ilke": "'That is why' cümlesi, nedenini veren cümlenin hemen ardından gelir.",
+   "veri": "Neden: çok su içebilirler. Sonuç: günlerce susuz yürüyebilirler.",
+   "sonuc": "Cümle, su içmeyle ilgili cümleden sonra (3) numaralı yere yazılır.",
    "celdiriciler": {
-    "A": "Neden değil; zıtlık var.",
-    "B": "Sonuç değil.",
-    "D": "Zıtlık için but."
+    "A": "'Deserts' sözcüğünü susuzlukla ilişkilendirir; çölde yaşamak nedeni açıklamaz.",
+    "B": "'That is why' ifadesini kum ve kirpik bilgisine bağlar; sonuç uymaz.",
+    "D": "Sonuç cümlesinin paragrafın sonunda olması gerektiğini sanır; önceki cümle taşımayı anlatır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "paragrafta cümlenin yeri"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T10",
    "tip": "Bağlam · bağlaç",
    "kalip": "Bağlam · bağlaç",
    "beceri": "bağlaç",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre's wildlife poster has this sentence about cheetahs:\n\n<i>Cheetahs can catch gazelles ______ they are very fast.</i>\n\n**Which word completes Emre's sentence?**",
+   "kok": "Class 7-C is writing an animal book for the first graders at school. Their teacher gives them a list. Emre is writing the page about chameleons.\n\n**Which sentence is suitable for Emre's page?**",
    "secenekler": [
-    "but",
-    "because",
-    "or",
-    "so"
+    "There are about 200 kinds of chameleons.",
+    "Chameleons can change their colour.",
+    "Chameleons catch insects with their long and sticky tongues.",
+    "Chameleons are nice, but some are 60 centimetres long."
    ],
    "cevap": "B",
-   "ilke": "Neden bağlacı.",
-   "veri": "fast → catch.",
-   "sonuc": "because. Cevap B.",
+   "ilke": "Cümle listedeki iki kurala birden uymalıdır: en çok altı sözcük ve sayı yok.",
+   "veri": "B: 'Chameleons can change their colour.' beş sözcüktür ve sayı içermez.",
+   "sonuc": "Birinci sınıflar için uygun cümle B'dir.",
    "celdiriciler": {
-    "A": "Zıtlık yok.",
-    "C": "Seçenek değil.",
-    "D": "Neden bildiren bağlaç gerekir."
+    "A": "Bilgi doğru ve kısa olduğu için seçer; sayı kullanılmaması gerekir.",
+    "C": "İlginç bilgiyi seçer; cümle altı sözcükten uzundur.",
+    "D": "Hayvanı güzel anlattığını düşünür; hem uzundur hem sayı içerir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T10.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "birinci sınıflar için hayvan kitabı",
+   "gorsel_islev": "Kitabın yazım kuralları yalnız öğretmenin listesindedir.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kitabın yazım kuralları yalnız öğretmenin listesindedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T11",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -373,20 +408,22 @@
    "veri": "Antarctica yanlış; car konu dışı.",
    "sonuc": "III ve IV. Cevap D.",
    "celdiriciler": {
-    "A": "Doğru ve ilgili.",
-    "B": "II doğru.",
-    "C": "III de yanlış bilgi."
+    "A": "Karttaki doğru iki bilgiyi 'yanlış cümle' diye çıkarır.",
+    "B": "III'ü doğru bulur; 150 kg bilgisinin kartta olduğunu görmez.",
+    "C": "Yalnız konu dışı cümleyi bulur, 'Antarctica' bilgisini kartla karşılaştırmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T11.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T12",
    "tip": "Bağlam · başlık",
    "kalip": "Bağlam · başlık",
@@ -407,20 +444,22 @@
    "veri": "Metin: Storks are big white birds. In autumn they fly to Africa. In spring they come back to Türkiye and build nests on roofs.",
    "sonuc": "The Journey of Storks. Cevap D.",
    "celdiriciler": {
-    "A": "Leylek evcil hayvan değildir.",
-    "B": "Metin deniz hayvanlarıyla ilgili değil.",
-    "C": "Yuva yapma metnin yalnız bir ayrıntısıdır."
+    "A": "'Favourite' sözcüğünü beğenir; leylek evcil hayvan değildir ve metin sevgi anlatmaz.",
+    "B": "'White birds' ifadesini deniz kuşlarıyla karıştırır; metinde deniz yoktur.",
+    "C": "'Build nests on roofs' ayrıntısını metnin ana konusu sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": "gorseller/T12.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG3"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T13",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -437,58 +476,70 @@
     "4 – 2 – 1 – 3"
    ],
    "cevap": "B",
-   "ilke": "Giriş-gelişme-sonuç.",
-   "veri": "2 giriş, 3 sonuç.",
-   "sonuc": "2-1-4-3. Cevap B.",
+   "ilke": "Paragraf tanıtım cümlesiyle başlar, ayrıntılarla sürer ve sonuç cümlesiyle biter.",
+   "veri": "2 tanıtır (Lions are big wild cats), 1 ve 4 ayrıntı verir, 3 'In short' ile özetler.",
+   "sonuc": "Seçeneklerde bu düzene uyan sıra 2 – 1 – 4 – 3'tür.",
    "celdiriciler": {
-    "A": "Giriş cümlesi 2.",
-    "C": "'In short' sonda.",
-    "D": "'They' önce tanıtım ister."
+    "A": "'They' ile başlayan cümleyi ilk sıraya koyar; 'they' sözcüğünün kimi gösterdiği belli olmaz.",
+    "C": "'In short' ile başlayan sonuç cümlesini ortaya yerleştirir.",
+    "D": "Bir ayrıntıyla başlar; tanıtım cümlesi olan 2 başta gelmelidir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T14",
    "tip": "Görselli · ızgara",
    "kalip": "Görselli · ızgara",
    "beceri": "tarif",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep wrote a riddle for the class wildlife book: <i>\"This animal has beautiful colourful wings. It lives in gardens and forests. It drinks from flowers.\"</i>\n\n**Which picture shows Zeynep's animal?**",
+   "kok": "Zeynep drew a food chain for her page about the lake. An arrow from A to B means \"B eats A\". Now she needs a sentence under the drawing.\n\n**Which sentence describes the drawing correctly?**",
    "secenekler": [
-    "E",
-    "F",
-    "G",
-    "H"
+    "Storks eat grass, and grasshoppers eat frogs.",
+    "Frogs eat storks, and grass eats grasshoppers.",
+    "Grasshoppers eat grass, and storks eat grasshoppers.",
+    "Storks eat frogs, and frogs eat grasshoppers."
    ],
    "cevap": "D",
-   "ilke": "Üç ipucu birlikte kullanılır; arı da çiçekten beslenir ama renkli büyük kanatları yoktur.",
-   "veri": "E serçe, F arı, G baykuş, H kelebek.",
-   "sonuc": "Renkli kanatlı, çiçekten içen: kelebek (H). Cevap D.",
+   "ilke": "Okun gösterdiği hayvan, okun başladığı canlıyı yer.",
+   "veri": "grass → grasshopper → frog → stork: kurbağa çekirgeyi, leylek kurbağayı yer.",
+   "sonuc": "Çizimi doğru anlatan cümle D'dir.",
    "celdiriciler": {
-    "A": "Serçe çiçekten beslenmez.",
-    "B": "Arı çiçekten beslenir ama renkli büyük kanatları yoktur.",
-    "C": "Baykuş fare ve böcek yer."
+    "A": "Zincirin iki ucunu doğrudan bağlar; ok leyleği kurbağaya bağlar.",
+    "B": "Okların yönünü ters okur; ok yiyene doğru gider.",
+    "C": "İlk bölümü doğru yazar, kurbağa halkasını atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
-   "gorsel": "gorseller/T14.png",
+   "gorsel": "gorseller/v3_T14.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "besin zinciri çizimi",
+   "gorsel_islev": "Hangi canlının hangisini yediği yalnız çizimdeki oklardan anlaşılır.",
+   "cizim": {
+    "tur": "şema",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi canlının hangisini yediği yalnız çizimdeki oklardan anlaşılır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T15",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -497,100 +548,123 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can's project is about pandas. He uses an animal file from the library.\n\n**Which sentence is correct for Can's text, according to the animal file?**",
+   "kok": "Can is writing about two sea animals. He wants to start his text with one similarity and one difference.\n\n**Which sentence is correct for Can's text?**",
    "secenekler": [
-    "Pandas live in China and they eat bamboo.",
-    "Pandas live in Africa and they eat meat.",
-    "Pandas live in China and they can't eat bamboo.",
-    "Pandas live in Antarctica and they eat fish."
+    "Both animals eat fish, but only seals sleep on the beach.",
+    "Both animals sleep on the beach, but only dolphins eat fish.",
+    "Both animals eat fish, but only dolphins have got hair.",
+    "Both animals have got hair, but only seals can swim."
    ],
    "cevap": "A",
-   "ilke": "Yer ve besin bilgileri dosyayla birlikte doğrulanır.",
-   "veri": "Dosya: Home: the mountains of China · Food: bamboo · Weight: about 100 kg · Babies: very small at birth.",
-   "sonuc": "Pandas live in China and they eat bamboo. Cevap A.",
+   "ilke": "'Both' ortak satır için, 'but only' farklı satır için kullanılır.",
+   "veri": "Ortak: balık yer, yüzer. Fark: yalnız fok sahilde uyur ve kılı vardır.",
+   "sonuc": "Benzerliği ve farkı doğru veren cümle A'dır.",
    "celdiriciler": {
-    "B": "Afrika ve et yanlış.",
-    "C": "Bambu yerler.",
-    "D": "Antarktika ve balık penguene aittir."
+    "B": "Benzerlik ile farkı yer değiştirir; iki hayvan da balık yer.",
+    "C": "Benzerliği doğru bulur, kıl satırını ters okur.",
+    "D": "Fokun özelliğini ortak sayar; yunus da yüzer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
-   "gorsel": "gorseller/T15.png",
+   "gorsel": "gorseller/v3_T15.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "yunus ile fokun karşılaştırılması",
+   "gorsel_islev": "Ortak ve farklı özellikler yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Ortak ve farklı özellikler yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T16",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
    "beceri": "tablodan yazma",
    "zorluk": "zor",
-   "uyaran": "tablo",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The class is making an \"Animal Facts\" wall. Kerem checks the sentences with the class table.\n\n**Which sentence is NOT correct, according to the table?**",
+   "kok": "The class is making an \"Animal Facts\" wall. Ms. Aydın says: <i>\"Write only facts. Don't write your own ideas.\"</i> Kerem prepares four sentences about octopuses for the wall.\n\n**Which sentence should Kerem NOT put on the wall?**",
    "secenekler": [
-    "Tigers live in Antarctica and eat fish.",
-    "Cheetahs are the fastest land animals.",
-    "Penguins can't fly.",
-    "Pandas eat for 12 hours a day."
+    "Octopuses are the most beautiful sea animals.",
+    "Octopuses have got eight arms and three hearts.",
+    "Octopuses can change their colour very quickly.",
+    "Octopuses haven't got any bones in their bodies."
    ],
    "cevap": "A",
-   "ilke": "Olumsuz kökte her cümle tablodaki satırla karşılaştırılır.",
-   "veri": "tiger – Asia – meat – good swimmer; cheetah – Africa – meat – fastest land animal; penguin – Antarctica – fish – can't fly; panda – China – bamboo – eats 12 hours a day.",
-   "sonuc": "Kaplanlar Asya'da yaşar ve et yer. Cevap A.",
+   "ilke": "Bilgi cümlesi herkesçe denetlenebilir; görüş kişiden kişiye değişir.",
+   "veri": "Kol, kalp, kemik ve renk değiştirme gözlenebilir. 'The most beautiful' bir beğenidir.",
+   "sonuc": "Kerem görüş bildiren A cümlesini duvara koymamalıdır.",
    "celdiriciler": {
-    "B": "Tabloda çita en hızlı kara hayvanı.",
-    "C": "Penguenler uçamaz.",
-    "D": "Pandalar günde 12 saat yer."
+    "B": "Üç kalp bilgisini inanılmaz bulup yanlış sayar; doğrulanabilir bir bilgidir.",
+    "C": "'Very quickly' ifadesini görüş sanır; gözlenebilen bir yetenektir.",
+    "D": "Olumsuz cümlenin bilgi olamayacağını düşünür; bu da doğrulanabilir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
-   "gorsel": "gorseller/T16.png",
+   "gorsel": null,
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "bilgi mi, görüş mü?"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T17",
    "tip": "Grafikli",
    "kalip": "Grafikli",
    "beceri": "grafikten yazma",
    "zorluk": "zor",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mr Kaya's class is writing a short report about tigers. They use a line graph.\n\n**Which sentence is correct for the report, according to the line graph?**",
+   "kok": "The students are writing a leaflet for visitors to Lake Köyceğiz. A ranger gives them a calendar of the animals at the lake.\n\n**Which sentence can they write in the leaflet?**",
    "secenekler": [
-    "The number of wild tigers went up between 1900 and 2010.",
-    "There were more wild tigers in 2022 than in 1970.",
-    "The number of wild tigers went down between 1900 and 2010, but it went up after 2010.",
-    "The number of wild tigers never changed."
+    "You can see swans in July and storks in January.",
+    "You can see turtles in January and storks in April.",
+    "You can see storks in April and turtles in July.",
+    "You can see swans in January and storks in October."
    ],
    "cevap": "C",
-   "ilke": "Grafikteki eğilim iki dönemde ayrı yorumlanır: 1900–2010 düşüş, 2010 sonrası artış.",
-   "veri": "Grafik: 1900 100,000; 1970 20,000; 2010 3,200; 2022 4,500.",
-   "sonuc": "1900–2010 azaldı, 2010'dan sonra arttı. Cevap C.",
+   "ilke": "Cümledeki her ay önce mevsimine çevrilir, sonra tabloda hayvanın satırına bakılır.",
+   "veri": "Nisan ilkbahar: leylek ✓. Temmuz yaz: kaplumbağa ✓.",
+   "sonuc": "İki bilgisi de takvime uyan cümle C'dir.",
    "celdiriciler": {
-    "A": "1900–2010 arasında azaldı.",
-    "B": "2022'de 4,500, 1970'te 20,000.",
-    "D": "Sayı çok değişti."
+    "A": "Kuş satırlarının aylarını karıştırır; kuğular kışın, leylekler ilkbaharda gelir.",
+    "B": "Leylekleri doğru bulur, kaplumbağa satırındaki kış çarpısını görmez.",
+    "D": "Kuğuları doğru bulur, sonbaharda leylek olmadığını atlar."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
-   "gorsel": "gorseller/T17.png",
+   "gorsel": "gorseller/v3_T17.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "göl kıyısı gezi broşürü",
+   "gorsel_islev": "Hayvanların görüldüğü mevsimler yalnız takvimdedir.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hayvanların görüldüğü mevsimler yalnız takvimdedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T18",
    "tip": "Bağlam · öneri",
    "kalip": "Bağlam · öneri",
@@ -601,64 +675,75 @@
    "kok_tipi": "olumlu",
    "kok": "Elif's text for the \"Save Wildlife\" poster begins like this:\n\n<i>\"Many wild animals are in danger. People cut down forests and hunt animals.\"</i>\n\n**Which sentence can Elif add to the end of her text?**",
    "secenekler": [
-    "We should protect forests and stop hunting.",
+    "We should protect the forests.",
     "We should cut down more trees.",
-    "Wild animals are never in danger.",
-    "I want to buy a new bike."
+    "We should visit the forests.",
+    "We should feed the pets at home."
    ],
    "cevap": "A",
-   "ilke": "Sonuç cümlesi çözüm önerir.",
-   "veri": "danger → protect.",
-   "sonuc": "Koruma önerisi. Cevap A.",
+   "ilke": "Sorun anlatan bir metnin son cümlesi o soruna çözüm önerir.",
+   "veri": "Sorun: 'People cut down forests and hunt animals.' Çözüm: ormanları korumak.",
+   "sonuc": "Elif metnini 'We should protect the forests.' ile bitirebilir.",
    "celdiriciler": {
-    "B": "Sorunu büyütür.",
-    "C": "Metinle çelişir.",
-    "D": "Konu dışı."
+    "B": "Metindeki sorunu çözüm sanır; ağaç kesmek sorunu büyütür.",
+    "C": "Ormanla ilgili hoş bir öneri seçer; ağaç kesme ve avlanmayı durdurmaz.",
+    "D": "'Animals' sözcüğünü evcil hayvanlarla karıştırır; metin yaban hayvanlarını anlatır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T19",
    "tip": "Bağlam · yazım",
    "kalip": "Bağlam · yazım",
    "beceri": "düzeltme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can wrote a sentence for his wildlife poster: <i>\"Wolf live in pack and they howls at night.\"</i> His friend helps him.\n\n**Which is the correct sentence?**",
+   "kok": "Defne wrote in her draft: <i>\"Owls hunt at night. Owls are nice.\"</i> Her teacher put a note next to these sentences. Defne writes them again.\n\n**Which new sentence follows the teacher's note?**",
    "secenekler": [
-    "Wolves lives in packs and they howl at night.",
-    "Wolfs live in packs and they howl at night.",
-    "Wolves live in packs and they howls at night.",
-    "Wolves live in packs and they howl at night."
+    "Owls hunt at night because owls can see well in the dark.",
+    "Owls are nice birds, and they usually hunt at night.",
+    "Owls hunt at night because they are nice birds.",
+    "Owls hunt at night because they can see well in the dark."
    ],
    "cevap": "D",
-   "ilke": "Çoğul ve özne-fiil uyumu.",
-   "veri": "wolves, packs, howl.",
-   "sonuc": "İlk seçenek. Cevap D.",
+   "ilke": "Düzeltilmiş cümle nottaki iki isteği birlikte karşılamalıdır: tekrar yok, gerçek bir neden var.",
+   "veri": "D: ikinci kez 'they' kullanıyor ve 'because they can see well in the dark' nedeni veriyor.",
+   "sonuc": "Öğretmenin notuna uyan cümle D'dir.",
    "celdiriciler": {
-    "A": "wolves + live.",
-    "B": "Çoğul: wolves.",
-    "C": "they + howl."
+    "A": "Nedeni doğru ekler, 'owls' sözcüğünü iki kez kullanır.",
+    "B": "Tekrarı düzeltir ama gece avlanmanın nedenini yazmaz.",
+    "C": "Tekrarı düzeltir, avlanmayı açıklamayan bir neden ekler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T19.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "öğretmen notuna göre düzeltme",
+   "gorsel_islev": "Öğretmenin iki isteği yalnız nottadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Öğretmenin iki isteği yalnız nottadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4W1_T20",
    "tip": "Uzun şıklı",
    "kalip": "Uzun şıklı",
@@ -669,26 +754,28 @@
    "kok_tipi": "olumlu",
    "kok": "The English teacher gives a writing task:\n\n<i>Write a short text about an animal in Türkiye. Write where it lives, what it eats and why it is special.</i>\n\n**Which text completes the task?**",
    "secenekler": [
-    "Flamingos are pink birds. I saw them last summer with my family. It was a very hot day.",
-    "Flamingos live near the lakes in Central Anatolia. They are pink and very beautiful birds.",
-    "Flamingos live near the lakes in Central Anatolia. They eat small sea animals and plants. They are special because they are pink.",
-    "Lions live in Africa. They eat meat. They are special because they are strong."
+    "Flamingos are pink birds. I saw them near a lake last summer with my family. It was a very hot day.",
+    "Flamingos live near lakes in Central Anatolia. They are very beautiful birds, and people love them.",
+    "Flamingos live near lakes in Central Anatolia. They eat small shrimps. They are special because they are pink.",
+    "Lions live in Africa. They eat meat. They are special because they are strong and live in groups."
    ],
    "cevap": "C",
    "ilke": "Görevin tüm maddeleri karşılanmalı.",
    "veri": "nerede + ne yer + neden özel.",
    "sonuc": "İlk metin. Cevap C.",
    "celdiriciler": {
-    "A": "Yiyecek ve yaşam yeri yok.",
-    "B": "Ne yedikleri yok.",
-    "D": "Türkiye'de yaşamıyor."
+    "A": "Anıyı bilgi metni sanır; ne yedikleri ve neden özel oldukları yazmaz.",
+    "B": "Yeri yazar ama ne yediklerini unutur.",
+    "D": "Üç bilgiyi de yazar; aslan Türkiye'de yaşayan bir hayvan değildir."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.W1 Students will be able to write pieces describing wildlife.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak"
+   "kaynak": "Program E7.4.W1 · Students will be able to write pieces describing wildlife. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   }
  ]
 }

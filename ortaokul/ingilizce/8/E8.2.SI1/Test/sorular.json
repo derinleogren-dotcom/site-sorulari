@@ -35,15 +35,15 @@
     "D": "Geçmiş tek olay; düzenli etkinlik değil."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Okul bahçesinde Can ve fotoğraf makineli Defne.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -81,7 +81,8 @@
     "tarif": "Emre–Kerem mesajları.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 3,
@@ -94,7 +95,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "After the school match, Elif meets Emre in front of the school. Emre is holding his football, and his answer is in the speech bubble.\n\n**Which question does Elif ask Emre in the picture?**",
+   "kok": "After the school match, Elif talks to Emre next to the football pitch. Emre's answer is in the speech bubble.\n\n**Which question does Elif ask Emre in the picture?**",
    "secenekler": [
     "When did you start playing football?",
     "Do you like football?",
@@ -102,24 +103,24 @@
     "How often do you go to football practice?"
    ],
    "cevap": "D",
-   "ilke": "Yanıt sıklık bildiriyor → 'How often…?'",
+   "ilke": "Soru, yanıttaki bilgi türüne göre bulunur; 'twice a week' sıklık bildirir.",
    "veri": "Emre: 'Twice a week, on Tuesdays and Fridays.'",
-   "sonuc": "Sıklık sorusu.",
+   "sonuc": "Sıklık sorusu 'How often do you go to football practice?' olur.",
    "celdiriciler": {
-    "A": "Yanıt bir başlangıç zamanı değil, sıklık.",
-    "B": "Yanıt 'Yes/No' olmalıydı.",
-    "C": "Yanıt yer değil."
+    "A": "'Tuesdays and Fridays' sözünü başlangıç zamanı sanır; yanıt sıklık bildiriyor.",
+    "B": "Topu görüp sevme sorusu seçer; o soruya 'Yes, I do' denir.",
+    "C": "Yanıtta yer adı olmadığını fark etmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/03.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Elif ve toplu Emre; iki balon.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -140,16 +141,16 @@
     "Can or Elif"
    ],
    "cevap": "A",
-   "ilke": "Üç yanıt aynı satırda doğrulanır.",
-   "veri": "Can: bisiklet ✗, satranç ✓, kamera ✗.",
-   "sonuc": "Can.",
+   "ilke": "Konuşmadaki üç yanıtın hepsi aynı satırda doğrulanmalıdır.",
+   "veri": "B: satranç ✓, fotoğraf ✗, bisiklet ✗. Elif bisiklete biniyor, Emre fotoğraf çekiyor.",
+   "sonuc": "Üç bilgiyi de sağlayan kişi Can'dır.",
    "celdiriciler": {
-    "B": "Elif bisiklete biniyor.",
-    "C": "Emre fotoğraf çekiyor.",
-    "D": "Yalnız bir kişi üç koşulu sağlıyor."
+    "B": "Satranç ve fotoğraf yanıtlarına bakar, Elif'in bisiklete bindiğini atlar.",
+    "C": "Satranç ve bisiklet yanıtlarına bakar, fotoğraf çektiğini görmez.",
+    "D": "Yalnız ilk yanıtı kullanır, son soruyla ikisini ayırabileceğini kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "tablo",
@@ -157,7 +158,8 @@
     "tarif": "Adlı tablo: Can (satranç, piyano), Elif (bisiklet, satranç), Emre (satranç, fotoğraf).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -166,36 +168,39 @@
    "ogrenme_ciktisi": "E8.2.SI1 Students will be able to talk about regular activities of teenagers.",
    "beceri": "sıklık grafiği",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "For a school survey, 28 students answered the question \"How often do you help with housework?\" and the results were put on a graph.\n\n**Which of the following is correct according to the graph?**",
+   "kok": "In the English lesson, students play \"Find someone who…\". They ask questions and write one name on each line. Kerem talks to Naz, and she says:\n\"I usually get up at half past six. I can't stand tea, so I drink milk in the morning. I'd like to play the guitar one day, but I haven't started yet. I only read books when I'm on holiday.\"\n\n**On which line can Kerem write Naz's name?**",
    "secenekler": [
-    "Most students always help with housework.",
-    "Nine students sometimes help with housework.",
-    "Only three students never help with housework.",
-    "More students always help than usually help."
+    "line 1",
+    "line 2",
+    "line 3",
+    "line 4"
    ],
    "cevap": "C",
-   "ilke": "Her çubuk bir sıklık zarfıdır.",
-   "veri": "always 5, usually 9, sometimes 11, never 3.",
-   "sonuc": "Yalnız 3 öğrenci hiç yardım etmiyor.",
+   "ilke": "Her satırdaki ölçüt, Naz'ın sözlerindeki düzenli alışkanlıkla karşılaştırılır.",
+   "veri": "6.30 altıdan sonradır; gitara başlamadı; yalnız tatilde okuyor. 'Can't stand tea, so I drink milk' çay içmediğini gösterir.",
+   "sonuc": "Naz'ın adı 3. satıra yazılır.",
    "celdiriciler": {
-    "A": "'Always' 5; en yüksek 'sometimes' (11).",
-    "B": "'Sometimes' 11.",
-    "D": "Always 5 < usually 9."
+    "A": "'Half past six' saatini altıdan önce sanır.",
+    "B": "'I'd like to play' isteğini şimdiki bir etkinlik diye anlar.",
+    "D": "Tatilde okumasını her günkü bir alışkanlık sayar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/05.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T05.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı sütun grafiği: always 5, usually 9, sometimes 11, never 3 (28 öğrenci).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Satırlardaki ölçütler yalnız oyun kâğıdındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "'Find someone who' oyunu",
+   "gorsel_islev": "Satırlardaki ölçütler yalnız oyun kâğıdındadır."
   },
   {
    "no": 6,
@@ -208,24 +213,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Two photos from Defne's family album show her on two different mornings: Picture I on a Sunday and Picture II on a weekday. At school, Emre asks her:\n<i>Emre:</i> Are you an early bird, Defne?\n\n**Which answer of Defne's matches BOTH pictures?**",
+   "kok": "Two photos from Defne's family album show her on two different mornings: Picture I on a Sunday and Picture II on a weekday. At school, Emre asks her:\nEmre: Do you get up early, Defne?\n\n**Which answer of Defne's matches BOTH pictures?**",
    "secenekler": [
-    "Yes, I always get up at six, even on Sundays.",
-    "On weekdays I get up at six and go jogging, but on Sundays I sleep until ten.",
-    "No, I never get up early.",
-    "On Sundays I go jogging at six, but on weekdays I sleep late."
+    "Yes, I am. I get up at six every day of the week.",
+    "On weekdays I do, but on Sundays I sleep until ten.",
+    "Not at all. I sleep until ten every day of the week.",
+    "On Sundays I do, but on weekdays I sleep until ten."
    ],
    "cevap": "B",
-   "ilke": "İki panelin saati ve etkinliği günlere göre karşılaştırılır.",
-   "veri": "I: pazar 10:00 uyuyor; II: hafta içi 6:00 koşuyor.",
-   "sonuc": "Hafta içi erken, pazar geç.",
+   "ilke": "Yanıt iki resimdeki günü ve saati birlikte doğru vermelidir.",
+   "veri": "I: pazar, saat 10, uyuyor. II: hafta içi, saat 6, koşuyor.",
+   "sonuc": "Hafta içi erken kalkıyor, pazar günü ona kadar uyuyor.",
    "celdiriciler": {
-    "A": "Pazar saat 10'da uyuyor.",
-    "C": "Hafta içi 6'da koşuyor.",
-    "D": "Günler ters."
+    "A": "II. resimdeki hafta içi alışkanlığını pazara da yükler.",
+    "C": "I. resimdeki pazar gününü bütün haftaya yayar.",
+    "D": "İki resmin günlerini birbirinin yerine koyar."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/06.png",
    "cizim": {
     "tur": "resim",
@@ -233,7 +238,8 @@
     "tarif": "I pazar 10'da uyuyan, II hafta içi 6'da koşan Defne.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -248,22 +254,22 @@
    "kok_tipi": "olumlu",
    "kok": "Emre's mum checks the weekly computer report on the family laptop, and then she talks to him.\n<i>Mum:</i> How much time do you spend on the computer every day, Emre?\n<i>Emre:</i> About five hours.\n\n**Considering the report, which is the best reply for Mum?**",
    "secenekler": [
-    "That's a good idea. I agree.",
-    "Yes, you do.",
-    "I'm five years old.",
+    "That's great! You don't use it on Mondays.",
+    "Really? The report says only two hours.",
+    "That's fine. You spend more time outside.",
     "That's too much! You should go out more."
    ],
    "cevap": "D",
-   "ilke": "Annenin tepkisi; süreyi değerlendirip öneri vermesi uygundur.",
-   "veri": "Bilgisayar başında Emre, annesi.",
-   "sonuc": "Fazla bulup öneri verir.",
+   "ilke": "Uygun tepki, rapordaki veriye dayanan bir değerlendirme ve öneridir.",
+   "veri": "Rapor: her gün 4–7 saat; Emre'nin 'about five hours' sözüyle uyumlu.",
+   "sonuc": "Süre fazla olduğu için anne daha çok dışarı çıkmasını önerir.",
    "celdiriciler": {
-    "A": "Öneriye verilen yanıt; burada bilgi verildi.",
-    "B": "Bağlamla ilgisiz kısa yanıt.",
-    "C": "Sayıyı yanlış anlama."
+    "A": "Raporu okumaz; pazartesi günü de 5 saat görünüyor.",
+    "B": "Raporun ortalamasını yanlış okur; en az gün bile 4 saattir.",
+    "C": "Raporun yalnız bilgisayar süresini gösterdiğini, dışarıyı göstermediğini atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/07.png",
    "cizim": {
     "tur": "grafik",
@@ -271,7 +277,8 @@
     "tarif": "Emre'nin haftalık bilgisayar süresi grafiği: her gün 4–7 saat (ortalama ~5).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -280,36 +287,32 @@
    "ogrenme_ciktisi": "E8.2.SI1 Students will be able to talk about regular activities of teenagers.",
    "beceri": "anlatılan etkinliği bulma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A school magazine reporter is interviewing Zeynep for the health page.\n<i>Reporter:</i> What do you do to stay fit?\n<i>Zeynep:</i> I go swimming three times a week. It's the best exercise for me.\n\n**Which of the pictures A–D shows Zeynep's activity?**",
+   "kok": "A school magazine reporter is interviewing Zeynep, who swims for the city team.\nReporter: What time do you get up on school days?\nZeynep: At a quarter to five.\nThe reporter is surprised, and she wants to learn the reason.\n\n**What should the reporter say next?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Really? Why do you get up so early?",
+    "Really? What time do you get up?",
+    "I see. Why don't you get up early?",
+    "Great! I also get up early at home."
    ],
    "cevap": "A",
-   "ilke": "'pool' → yüzme.",
-   "veri": "Yanıt yüzmeyi anlatıyor.",
-   "sonuc": "A.",
+   "ilke": "Konuşmayı sürdüren cümle iki işi yapmalıdır: şaşırdığını göstermek ve nedeni sormak.",
+   "veri": "'Really?' şaşırma bildirir; 'Why do you…?' neden sorar.",
+   "sonuc": "İki işi birden yapan cümle A'dır.",
    "celdiriciler": {
-    "B": "Kitap okumak spor değil.",
-    "C": "Koşu; havuz değil.",
-    "D": "Piyano; spor değil."
+    "B": "Şaşırmayı gösterir ama yanıtı az önce verilen soruyu yineler.",
+    "C": "'Why don't you' ile öneri yapar; nedeni sormuş sanır.",
+    "D": "Kendinden söz eder, Zeynep'in nedenini öğrenmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/08.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: yüzme, okuma, koşu, piyano.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "okul dergisi röportajı, şaşırma ve soru"
   },
   {
    "no": 9,
@@ -330,16 +333,16 @@
     "Almost every day, I'm afraid!"
    ],
    "cevap": "C",
-   "ilke": "'How often' sorusu yer yanıtı istemez.",
-   "veri": "Soru: 'How often do you eat fast food?'",
-   "sonuc": "Yer bildiren yanıt uygun değil.",
+   "ilke": "'How often…?' sorusuna sıklık bildiren bir yanıt verilir.",
+   "veri": "Soru: 'How often do you eat fast food?' C yanıtı yer bildiriyor.",
+   "sonuc": "Yer bildiren yanıt bu soruya uygun değildir.",
    "celdiriciler": {
-    "A": "Sıklık; uygun.",
-    "B": "Sıklık; uygun.",
-    "D": "Sıklık; uygun."
+    "A": "'Once a week' ifadesinin sıklık sorusunu tam yanıtladığını görmez.",
+    "B": "'Hardly ever' sözünün sıklık zarfı olduğunu bilmez.",
+    "D": "'I'm afraid' ekini görünce yanıtı bir ret sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/09.png",
    "cizim": {
     "tur": "ekran",
@@ -347,7 +350,8 @@
     "tarif": "Elif'in Ali'ye telefon mesajı: fast food sıklık sorusu; Ali'nin yanıtı boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -385,7 +389,8 @@
     "tarif": "Kütüphanede Elif ve Zeynep; Elif'in iki balonu boş, Zeynep'in iki yanıtı yazılı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 11,
@@ -394,36 +399,39 @@
    "ogrenme_ciktisi": "E8.2.SI1 Students will be able to talk about regular activities of teenagers.",
    "beceri": "sıklık bildirme",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "At break time, Elif shows her weekly planner to Ali.\n<i>Ali:</i> Do you play the piano every day, Elif?\n\n**According to Elif's planner, which is the best answer?**",
+   "kok": "Elif phones the youth centre and talks to the officer.\nElif: What can I do at the centre on Saturday?\nOfficer: Do you like team sports?\nElif: Not really. I'd rather do something on my own or with one friend. I also prefer being outdoors. Oh, and I'm only free in the morning.\n\n**What will the officer say after checking the list?**",
    "secenekler": [
-    "Yes, I play it every day.",
-    "No, only three times a week.",
-    "No, I never play it.",
-    "No, only on Saturdays."
+    "The basketball group is good for you.",
+    "The nature walk is good for you.",
+    "The climbing wall is good for you.",
+    "The bike tour is good for you."
    ],
    "cevap": "B",
-   "ilke": "Simgeli günler sayılır.",
-   "veri": "Pzt, Çarş, Cuma piyano; Cmt yüzme.",
-   "sonuc": "Haftada üç kez.",
+   "ilke": "Elif'in üç koşulu listede birlikte aranır: takım sporu değil, dışarıda, sabah.",
+   "veri": "Nature walk: outdoors, 9.30 a.m., takım sporu değil.",
+   "sonuc": "Görevli doğa yürüyüşünü önerir.",
    "celdiriciler": {
-    "A": "Yalnız pazartesi, çarşamba, cuma.",
-    "C": "Üç gün piyano var.",
-    "D": "Cumartesi yüzme."
+    "A": "Saat ve yer uygundur ama basketbol bir takım sporudur.",
+    "C": "Saate ve bireysel olmasına bakar, içeride yapıldığını atlar.",
+    "D": "Dışarıda olmasına bakar, öğleden sonra yapıldığını kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/11.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T11.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Elif'in haftalık çizelgesi.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Etkinliklerin yeri ve saati yalnız listededir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "gençlik merkezinde etkinlik seçimi",
+   "gorsel_islev": "Etkinliklerin yeri ve saati yalnız listededir."
   },
   {
    "no": 12,
@@ -431,29 +439,29 @@
    "tip": "Olumsuz kök",
    "ogrenme_ciktisi": "E8.2.SI1 Students will be able to talk about regular activities of teenagers.",
    "beceri": "sıklık zarfı",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Can's family has a chore chart on the fridge, and Can talks about it in his English class: \"I never cook, but I always set the table and wash the dishes after dinner.\"\n\n**Which of the following is NOT true about Can, according to the chart and his words?**",
+   "kok": "On Friday evening, Can's mother is tired. She says, \"I do everything in this house. You never help me, Can!\" Can shows her the chore chart on the fridge and answers politely.\n\n**Which answer can Can prove with the chart?**",
    "secenekler": [
-    "He washes the dishes after dinner.",
-    "He sets the table.",
-    "He cooks dinner every evening.",
-    "He helps at home."
+    "But Mum, I set the table and cook dinner every weekday.",
+    "But Mum, I wash the dishes and cook dinner at weekends.",
+    "But Mum, I set the table and wash the dishes every weekday.",
+    "But Mum, I wash the dishes only on Mondays and Fridays."
    ],
    "cevap": "C",
-   "ilke": "'never cook' yemek yapmadığını kesinleştirir.",
-   "veri": "Mutfakta Can ve annesi.",
-   "sonuc": "Yemek yapmıyor.",
+   "ilke": "Kanıtlanabilir yanıt, çizelgedeki işaretlerle birebir uyuşandır.",
+   "veri": "Yemek pişirme beş gün ✗; sofra kurma ve bulaşık beş gün ✓.",
+   "sonuc": "Can her hafta içi sofrayı kurup bulaşığı yıkadığını gösterebilir.",
    "celdiriciler": {
-    "A": "'always … wash the dishes'.",
-    "B": "'always set the table'.",
-    "D": "Masa kurma ve bulaşık yardım."
+    "A": "Çarpı işaretli 'cook dinner' satırını yapılmış iş sanır.",
+    "B": "Çizelgede hafta sonu olmadığını ve yemek pişirmediğini atlar.",
+    "D": "Yalnız ilk ve son sütunlara bakar; işaretler beş gündedir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/12.png",
    "cizim": {
     "tur": "tablo",
@@ -461,7 +469,11 @@
     "tarif": "Can'ın ev işi çizelgesi: yemek pişirme hiç, sofra kurma ve bulaşık her gün.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "anneye çizelgeyle yanıt",
+   "gorsel_islev": "Can'ın hangi işi hangi gün yaptığı yalnız çizelgededir."
   },
   {
    "no": 13,
@@ -482,16 +494,16 @@
     "Neither of them has lessons on Mondays."
    ],
    "cevap": "A",
-   "ilke": "'Me too' ortak etkinliği gösterir.",
-   "veri": "Elif: drama pazartesi; Defne: 'Me too!' + perşembe sanat; Elif perşembe sinema.",
-   "sonuc": "İkisi de pazartesi drama.",
+   "ilke": "'Me too' sözü, bir önceki mesajdaki etkinliği konuşan için de geçerli kılar.",
+   "veri": "Elif: pazartesi drama kulübü. Defne: 'Me too!'",
+   "sonuc": "İki kız da pazartesileri drama kulübüne gidiyor.",
    "celdiriciler": {
-    "B": "Sanat dersi Defne'nin.",
-    "C": "Sinemaya giden Elif.",
-    "D": "İkisinin de pazartesi drama kulübü var."
+    "B": "Defne'nin perşembe günkü sanat dersini Elif'e verir.",
+    "C": "Elif'in sinema alışkanlığını Defne'nin sanır.",
+    "D": "'I don't have any lessons on Thursdays' cümlesini pazartesiyle karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/13.png",
    "cizim": {
     "tur": "resim",
@@ -499,7 +511,8 @@
     "tarif": "Elif–Defne mesajları.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -514,22 +527,22 @@
    "kok_tipi": "olumlu",
    "kok": "Can meets Emre near the school gate and sees his new bike.\n<i>Can:</i> Do you cycle to school, Emre?\n<i>Emre:</i> Yes, every day. It's faster than walking, and I love it.\n\n**Why does Emre cycle to school, according to the dialogue and his route card?**",
    "secenekler": [
-    "Because the bus is too expensive.",
-    "Because his school is very far.",
-    "Because his dad tells him to.",
-    "Because it is faster and he enjoys it."
+    "It saves him ten minutes, and he enjoys it.",
+    "He can't walk because the school is too far.",
+    "He misses the school bus in the mornings.",
+    "It saves him fifteen minutes, and he enjoys it."
    ],
    "cevap": "D",
-   "ilke": "Neden, 'It's faster… I love it' cümlesindedir.",
-   "veri": "Bisikletli Emre.",
-   "sonuc": "Daha hızlı ve seviyor.",
+   "ilke": "Neden, konuşmadaki bilgi ile karttaki süreler birleştirilerek bulunur.",
+   "veri": "Yürüyerek 25, bisikletle 10 dakika: 25 − 10 = 15. Emre: 'I love it.'",
+   "sonuc": "Bisiklet 15 dakika kazandırıyor ve Emre bunu seviyor.",
    "celdiriciler": {
-    "A": "Otobüsten söz edilmiyor.",
-    "B": "Uzaklık söylenmiyor.",
-    "C": "Geçmiyor."
+    "A": "Bisikletle geçen süreyi (10 dakika) kazanılan süre sanır.",
+    "B": "25 dakikada yürünebildiğini karttan okumaz.",
+    "C": "Yeni bisikletin nedenini uydurur; konuşmada otobüs geçmiyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/14.png",
    "cizim": {
     "tur": "tablo",
@@ -537,7 +550,8 @@
     "tarif": "Emre'nin okul yolu kartı: yürüyerek 25 dk, bisikletle 10 dk.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -562,12 +576,13 @@
    "veri": "Dört çift.",
    "sonuc": "Şu anki eylem beğeni yanıtı değil.",
    "celdiriciler": {
-    "A": "Uygun.",
-    "C": "Uygun.",
-    "D": "Uygun."
+    "A": "'Usually' ile verilen alışkanlık yanıtını hatalı sanır.",
+    "C": "'Twice a month' ifadesinin sıklık olduğunu fark etmez.",
+    "D": "Tam cümle olmayan kısa yanıtı yanlış sayar."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -582,22 +597,23 @@
    "kok_tipi": "olumlu",
    "kok": "On Friday afternoon, Kerem complains to his friend in the corridor.\n<i>Kerem:</i> I'm so bored at weekends. I don't know what to do.\n\n**Which is the best reply to Kerem?**",
    "secenekler": [
-    "Why don't you join the sports club? They meet every Saturday.",
-    "I'm bored too, so I'm going to bed.",
-    "Yes, I did it last weekend.",
-    "Because I don't like weekends."
+    "Why don't you join the sports club?",
+    "Why don't you like your weekends?",
+    "What did you do at the weekend?",
+    "I was so bored in the lesson, too."
    ],
    "cevap": "A",
-   "ilke": "Sıkılan birine öneri ('Why don't you…?') uygun yanıttır.",
-   "veri": "Kerem sıkılıyor.",
-   "sonuc": "Kulüp önerisi.",
+   "ilke": "Ne yapacağını bilmeyen birine öneri yapılır.",
+   "veri": "'I don't know what to do' öneri bekleyen bir cümledir; 'Why don't you + fiil' öneri kalıbıdır.",
+   "sonuc": "Spor kulübüne katılmayı öneren yanıt uygundur.",
    "celdiriciler": {
-    "B": "Öneri değil.",
-    "C": "Zaman ve işlev uyumsuz.",
-    "D": "Neden bildiriyor; öneri değil."
+    "B": "'Why don't you' ile başlayan her cümleyi öneri sanır.",
+    "C": "Hafta sonu sözcüğüne bakar; soru Kerem'in sorununa çözüm getirmez.",
+    "D": "Aynı duyguyu paylaşmayı öneri yerine koyar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -605,29 +621,40 @@
    "tip": "Sıklık zarfı",
    "ogrenme_ciktisi": "E8.2.SI1 Students will be able to talk about regular activities of teenagers.",
    "beceri": "sıklık zarfı",
-   "zorluk": "kolay",
-   "uyaran": "metin",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The school nurse prepared a poster about healthy habits. One sentence on the poster has a gap:\n\"I ______ brush my teeth before I go to bed. I do it every single night.\"\n\n**Which word completes the sentence on the poster?**",
+   "kok": "For a class project, Selin wrote down how she went to school on the last ten school days. Now her friend asks, \"How do you go to school, Selin?\"\n\n**Which answer matches Selin's notes?**",
    "secenekler": [
-    "never",
-    "sometimes",
-    "rarely",
-    "always"
+    "I usually take the bus. I hardly ever walk.",
+    "I always walk. I never take the bus.",
+    "I sometimes walk. I usually go by car.",
+    "I usually walk. I hardly ever take the bus."
    ],
    "cevap": "D",
-   "ilke": "'every single night' → always.",
-   "veri": "Her gece.",
-   "sonuc": "always.",
+   "ilke": "Sayılar sıklık zarfına çevrilir: 10 günde 9 kez 'usually', 1 kez 'hardly ever'.",
+   "veri": "Yürüyerek 9, otobüsle 1, arabayla 0 gün.",
+   "sonuc": "Selin genellikle yürür, otobüse çok seyrek biner.",
    "celdiriciler": {
-    "A": "'every single night' ile çelişir.",
-    "B": "Her gece değil.",
-    "C": "Nadiren; çelişir."
+    "A": "İki satırın sayılarını birbirinin yerine koyar.",
+    "B": "Otobüse binilen bir günü yok sayar.",
+    "C": "Arabayla hiç gitmediğini (0 gün) gözden kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "on okul gününün ulaşım kaydı",
+   "gorsel_islev": "Gün sayıları yalnız Selin'in notundadır.",
+   "gorsel": "gorseller/v3_T17.png",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Gün sayıları yalnız Selin'in notundadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 18,
@@ -635,29 +662,32 @@
    "tip": "Röportaj",
    "ogrenme_ciktisi": "E8.2.SI1 Students will be able to talk about regular activities of teenagers.",
    "beceri": "rutin anlatma",
-   "zorluk": "kolay",
+   "zorluk": "zor",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A reporter from the school radio is preparing a programme about students' days.\n<i>Reporter:</i> What's your daily routine like, Selin?\n\n**Which is the best answer for Selin in the interview?**",
+   "kok": "On the school radio, a guest says, \"All teenagers love going to concerts.\" The reporter asks four people about concerts because she wants to show that this isn't true.\n\n**Whose answer shows that the guest is wrong?**",
    "secenekler": [
-    "I'm fourteen years old.",
-    "I get up at seven, go to school and do my homework in the evening.",
-    "Yes, I like it very much.",
-    "I went to İzmir last summer."
+    "Burak (15): \"I like concerts, but I rarely buy tickets.\"",
+    "Selin (14): \"I can't stand concerts. They're too noisy.\"",
+    "Mr. Şen (45): \"I hate concerts. I prefer quiet places.\"",
+    "Ece (13): \"I love concerts, but my parents don't.\""
    ],
    "cevap": "B",
-   "ilke": "Rutin = günlük düzenli etkinlikler (geniş zaman).",
-   "veri": "Soru günlük rutin.",
-   "sonuc": "Rutin anlatan yanıt.",
+   "ilke": "Bir genellemeyi çürütmek için gruba giren ama kurala uymayan bir örnek yeterlidir.",
+   "veri": "Örnek hem genç (teenager) olmalı hem konserleri sevmemeli: Selin 14 yaşında ve konserlere dayanamıyor.",
+   "sonuc": "Genellemeyi çürüten yanıt Selin'inkidir.",
    "celdiriciler": {
-    "A": "Yaş sorulmadı.",
-    "C": "Evet/hayır sorusu değil.",
-    "D": "Geçmiş olay; rutin değil."
+    "A": "Seyrek gitmeyi sevmemek sanır; Burak konserleri seviyor.",
+    "C": "Görüşe bakar, konuşanın genç olmadığını atlar.",
+    "D": "'Don't' sözünü Ece'nin görüşü sanır; konserleri sevmeyen anne babasıdır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "radyo programı, genellemeyi çürütme"
   },
   {
    "no": 19,
@@ -672,22 +702,23 @@
    "kok_tipi": "olumlu",
    "kok": "For an Internet-use survey, Ali asks his classmates a question:\n<i>Ali:</i> How often do you surf the Internet?\n\n**Which answer gives BOTH a frequency AND a reason?**",
    "secenekler": [
-    "Every evening, on my laptop.",
-    "Because I love online games.",
-    "Every evening, because I chat with my cousins in Germany.",
-    "I surfed the Internet for two hours yesterday."
+    "Every evening, on the old laptop in my room.",
+    "Because I love playing online games so much.",
+    "Every evening, because I chat with my cousins.",
+    "For two hours yesterday, because it was rainy."
    ],
    "cevap": "C",
-   "ilke": "Sıklık ifadesi + 'because' ile neden.",
-   "veri": "İki öğe aranıyor.",
-   "sonuc": "Her ikisini içeren yanıt.",
+   "ilke": "Yanıtta bir sıklık ifadesi ile 'because' ile verilen bir neden birlikte aranır.",
+   "veri": "C: 'every evening' (sıklık) + 'because I chat with my cousins' (neden).",
+   "sonuc": "İki öğeyi birden veren yanıt C'dir.",
    "celdiriciler": {
-    "A": "Sıklık var, neden yok.",
-    "B": "Neden var, sıklık yok.",
-    "D": "Geçmiş tek olay."
+    "A": "Sıklığı bulur, yer bilgisini neden yerine koyar.",
+    "B": "Nedeni bulur, ne kadar sık olduğunun söylenmediğini atlar.",
+    "D": "Dünkü tek olayı ve süreyi düzenli alışkanlık sanır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -717,7 +748,8 @@
     "D": "(2) Neden; sıklık değil."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 2,
+   "duzeltme": "birak"
   }
  ]
 }

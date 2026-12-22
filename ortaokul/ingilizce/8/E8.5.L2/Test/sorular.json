@@ -18,32 +18,33 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can sits down at the family computer to check his e-mails, but there is a problem. One word is missing in his speech bubble.\n\n**Which word completes what Can says in the picture?**",
+   "kok": "Can wants to check his e-mails, but there is a problem. One word is missing in his speech bubble.\n\n**Which word completes what Can says in the picture?**",
    "secenekler": [
     "keyboard",
     "password",
     "screen",
-    "website"
+    "message"
    ],
    "cevap": "B",
-   "ilke": "Hesaba giriş = şifre.",
-   "veri": "E-postalarını açamıyor.",
-   "sonuc": "password.",
+   "ilke": "Bir hesaba girmek için kullanıcının bildiği gizli sözcük gerekir.",
+   "veri": "'I can't open my e-mails. I forgot my ______ again!'",
+   "sonuc": "Unutulan ve e-postayı açmayı engelleyen şey 'password'dür.",
    "celdiriciler": {
-    "A": "Klavye unutulmaz.",
-    "C": "Ekranla giriş yapılmaz.",
-    "D": "Site değil, şifre."
+    "A": "Bilgisayarla ilgili bildiği bir sözcüğü seçer; klavye unutulup hesap kapanmaz.",
+    "C": "'Open' fiilini ekranı açmak diye düşünür.",
+    "D": "Açılmak istenen şeyi, açmak için gereken şeyle karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Salonda Can ve bilgisayar; balonda 'forgot my ___' boşluğu.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Can'ın sorunu yalnız konuşma balonundadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Can'ın sorunu yalnız konuşma balonundadır."
   },
   {
    "no": 2,
@@ -52,36 +53,39 @@
    "ogrenme_ciktisi": "E8.5.L2 Students will be able to comprehend phrases and related vocabulary items.",
    "beceri": "sözcük-görsel",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif lives in İzmir, and her grandmother lives in Kars. Every Sunday they talk online:\n\"Turn on your camera, Grandma! I want to see you during our video call.\"\n\n**Which of pictures A–D shows the thing Elif wants Grandma to turn on?**",
+   "kok": "Elif is on a video call with her grandmother in Kars.\nElif: Grandma, I can hear you very well, but my screen is black. I can't see you!\nThis is what Grandma sees on her tablet.\n\n**What should Grandma turn on?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "the microphone",
+    "the speaker",
+    "the camera",
+    "the Wi-Fi"
    ],
    "cevap": "C",
-   "ilke": "Sözcük-görsel.",
-   "veri": "camera.",
-   "sonuc": "Kamera (C).",
+   "ilke": "Sorun, ekrandaki ayarlarla eşleştirilir: görüntü gelmiyorsa kapalı olan kamera açılır.",
+   "veri": "Elif duyuyor ama görmüyor; ekranda yalnız kamera 'off'.",
+   "sonuc": "Büyükanne kamerayı açmalıdır.",
    "celdiriciler": {
-    "A": "Telefonun kendisi.",
-    "B": "Bilgisayar.",
-    "D": "E-kitap."
+    "A": "Sorunun ses olduğunu sanır; Elif sesi iyi duyuyor, mikrofon da açık.",
+    "B": "'Hear' sözcüğüne takılır; hoparlör açık görünüyor.",
+    "D": "Görüntü yoksa bağlantı yoktur diye düşünür; arama sürüyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: telefon, bilgisayar, kamera, e-kitap.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi ayarın kapalı olduğu yalnız tablet ekranındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "görüntülü aramada sorun",
+   "gorsel_islev": "Hangi ayarın kapalı olduğu yalnız tablet ekranındadır."
   },
   {
    "no": 3,
@@ -97,21 +101,22 @@
    "kok": "On a school trip, Kerem tells his friend how he passes the time on long bus journeys:\n\"I download songs from the Internet and listen to them on the bus.\"\n\n**What does 'download' mean in Kerem's sentence?**",
    "secenekler": [
     "to copy something from the Internet to your device",
-    "to send something to the Internet",
-    "to delete a file",
-    "to turn off a computer"
+    "to send something from your device to the Internet",
+    "to listen to something on the Internet with a friend",
+    "to delete something from your device for more space"
    ],
    "cevap": "A",
-   "ilke": "download = indirmek.",
-   "veri": "Şarkıları cihaza alıyor.",
-   "sonuc": "Doğru tanım.",
+   "ilke": "'Download' bir dosyayı internetten kendi cihazına almaktır.",
+   "veri": "Kerem şarkıları internetten alıp otobüste dinliyor.",
+   "sonuc": "Doğru tanım A'dır.",
    "celdiriciler": {
-    "B": "Bu upload.",
-    "C": "Silmek değil.",
-    "D": "Kapatmak değil."
+    "B": "'Download' ile tersini anlatan 'upload' sözcüğünü karıştırır.",
+    "C": "Cümledeki 'listen' eylemini 'download' sanır.",
+    "D": "'Down' ekini silmek ya da azaltmak diye yorumlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -124,24 +129,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the evening, Ali can't watch a video for his homework, so he calls Defne for help. Their phone call is in the pictures.\n\n**What is Ali's problem in the phone call?**",
+   "kok": "On Saturday afternoon, Ali can't watch a video for his homework, so he calls Defne for help. Their phone call is in the pictures.\n\n**What is Ali's problem in the phone call?**",
    "secenekler": [
-    "He forgot his password.",
-    "His keyboard is broken.",
-    "He can't find Defne's e-mail address.",
+    "His modem is lost, and he can't find it.",
+    "His computer turns off again and again.",
+    "His video is too short for his homework.",
     "His Internet connection is very slow."
    ],
    "cevap": "D",
-   "ilke": "'Connection' anahtar sözcük.",
-   "veri": "Video yüklenmiyor.",
-   "sonuc": "Yavaş bağlantı.",
+   "ilke": "Sorun, Ali'nin ilk sözünde açıkça söylenir.",
+   "veri": "'My Internet connection is so slow today. The video won't load!'",
+   "sonuc": "Ali'nin internet bağlantısı çok yavaştır.",
    "celdiriciler": {
-    "A": "Şifre yok.",
-    "B": "Klavye yok.",
-    "C": "Adres yok."
+    "A": "Defne'nin modem önerisini sorunun kendisi sanır.",
+    "B": "'Turn off … turn on again' önerisini arıza diye anlar.",
+    "C": "'Won't load' ifadesini videonun uzunluğuyla ilgili sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "resim",
@@ -149,7 +154,8 @@
     "tarif": "Ali odasında, Defne salonda.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -164,22 +170,22 @@
    "kok_tipi": "olumlu",
    "kok": "Class 8/D made a graph of the websites they use most, but one label is still missing (?). Emre explains it to the class:\n\"Most of us use this to find information quickly. We type a few words, and it shows us many websites.\"\n\n**Which word is the missing label on the graph?**",
    "secenekler": [
-    "online shop",
-    "video site",
+    "e-mail account",
+    "online game",
     "search engine",
-    "social media"
+    "chat room"
    ],
    "cevap": "C",
-   "ilke": "Tanımdan sözcük.",
-   "veri": "Arama → search engine.",
-   "sonuc": "search engine.",
+   "ilke": "Tanımdaki işlev, sözcüğe götürür.",
+   "veri": "Birkaç sözcük yazılıyor, birçok web sitesi gösteriliyor.",
+   "sonuc": "Bu iş arama motorunun (search engine) işidir.",
    "celdiriciler": {
-    "A": "Etikette var; bilgi aramaz.",
-    "B": "Etikette var.",
-    "D": "Etikette var."
+    "A": "'Type a few words' ifadesini mesaj yazmak sanır.",
+    "B": "En çok kullanılan yerin oyun olacağını varsayar, tanıma bakmaz.",
+    "D": "Yazı yazılan bir yer arar, 'shows many websites' bölümünü atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "grafik",
@@ -187,7 +193,8 @@
     "tarif": "Başlıklı grafik: ? 16, video sitesi 8, sosyal medya 6, online mağaza 3.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 6,
@@ -200,24 +207,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "For an IT vocabulary game, Mrs. Er puts four word cards on the board:\nI. log in\nII. password\nIII. virus\nIV. sandwich\n\n**Which of the words are related to computers and the Internet?**",
+   "kok": "For an IT vocabulary game, Mrs. Er's students write sentences with new words:\nI. I logged in, so I can see my messages now.\nII. I downloaded the map, so I can use it offline.\nIII. I uploaded my video, so my friends can watch it.\nIV. I logged out, so I can answer my e-mails now.\n\n**In which sentences are the words used correctly?**",
    "secenekler": [
     "I and IV",
     "I, II and III",
-    "II and IV",
-    "III and IV"
+    "II, III and IV",
+    "I, III and IV"
    ],
    "cevap": "B",
-   "ilke": "Sözcük alanı.",
-   "veri": "sandwich ilgisiz.",
-   "sonuc": "I, II, III.",
+   "ilke": "Sözcüğün anlamı, 'so' ile gelen sonuçla tutarlı olmalıdır.",
+   "veri": "Giriş → mesajları görür; indirme → çevrim dışı kullanır; yükleme → arkadaşları izler; çıkış → e-posta yazamaz.",
+   "sonuc": "IV tutarsızdır; I, II ve III doğrudur.",
    "celdiriciler": {
-    "A": "IV yiyecek.",
-    "C": "IV yiyecek.",
-    "D": "IV yiyecek."
+    "A": "'Log in' ile 'log out' ifadelerini aynı anlamda sanır.",
+    "C": "İndirme ve yüklemeyi bilir, hesaptan çıkınca e-posta yazılamayacağını atlar.",
+    "D": "'Offline' iken indirilmiş haritanın kullanılabileceğini düşünmez."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "sözcük oyunu cümleleri",
+   "gorsel": null
   },
   {
    "no": 7,
@@ -232,22 +243,22 @@
    "kok_tipi": "olumlu",
    "kok": "Zeynep shared photos from the school trip online, and then she sent Emre a message. The chat is on Emre's phone.\n\n**What does 'comment' mean in the chat?**",
    "secenekler": [
-    "a photo you take with your phone",
-    "a game you play online",
-    "a password for your account",
-    "a short message you write under a post"
+    "a photo that you share after a school trip",
+    "a post that you share on your own page",
+    "a call that you make to thank a friend",
+    "a short message that you write under a post"
    ],
    "cevap": "D",
-   "ilke": "Bağlamda anlam.",
-   "veri": "Gönderinin altına yazmak.",
-   "sonuc": "Yorum.",
+   "ilke": "Sözcüğün anlamı, sohbette onunla ne yapıldığından çıkarılır.",
+   "veri": "'I left a comment under it.' 'Thanks! I'll read it now.'",
+   "sonuc": "Okunan ve gönderinin altına yazılan şey yorumdur.",
    "celdiriciler": {
-    "A": "Fotoğraf değil.",
-    "B": "Oyun değil.",
-    "C": "Şifre değil."
+    "A": "Sohbetteki 'photos' sözcüğüyle yorumu karıştırır.",
+    "B": "'Post' ile 'comment'i aynı şey sanır; yorum gönderinin altındadır.",
+    "C": "'Thanks' sözcüğünü görüp teşekkür araması sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/07.png",
    "cizim": {
     "tur": "ekran",
@@ -255,7 +266,8 @@
     "tarif": "Emre'nin telefonunda Zeynep sohbeti: gönderi ve altına yorum.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -271,21 +283,22 @@
    "kok": "During an IT lesson about computer safety, the teacher describes something without saying its name:\n\"It is a bad program. It can get into your computer through e-mails and damage your files.\"\n\n**What is the teacher talking about?**",
    "secenekler": [
     "a virus",
-    "a keyboard",
-    "a website",
-    "a search engine"
+    "an update",
+    "an attachment",
+    "a password"
    ],
    "cevap": "A",
-   "ilke": "Tanımdan sözcük.",
-   "veri": "Zarar veren program.",
-   "sonuc": "virus.",
+   "ilke": "Tanımda verilen her özellik sözcükle eşlenir.",
+   "veri": "Kötü bir program; e-postayla bulaşır; dosyalara zarar verir.",
+   "sonuc": "Anlatılan şey 'virus'tür.",
    "celdiriciler": {
-    "B": "Donanım.",
-    "C": "Zararlı program değil.",
-    "D": "Arama aracı."
+    "B": "Program olduğunu bulur; güncelleme zarar vermez, iyileştirir.",
+    "C": "'Through e-mails' ipucuna bakar; ek yalnız virüsü taşıyabilir.",
+    "D": "Güvenlik konusunu bulur; şifre dosyaları korur."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -294,36 +307,37 @@
    "ogrenme_ciktisi": "E8.5.L2 Students will be able to comprehend phrases and related vocabulary items.",
    "beceri": "sözcük anlamı",
    "zorluk": "orta",
-   "uyaran": "ekran",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kok": "Defne is sending her science project to her teacher from a library computer. This message appears on the screen.\n\n**What is happening, according to the message on the screen?**",
    "secenekler": [
-    "Defne is deleting her project.",
-    "Defne is downloading a game.",
+    "Defne is copying a project from the Internet.",
+    "Defne has finished sending her project file.",
     "Defne is sending her project file to the Internet.",
-    "Defne's computer has a virus."
+    "Defne is closing the page with her project."
    ],
    "cevap": "C",
-   "ilke": "upload = internete göndermek.",
-   "veri": "%80 yüklendi.",
-   "sonuc": "Dosya gönderiliyor.",
+   "ilke": "'Upload' bilgisayardaki dosyayı internete göndermektir.",
+   "veri": "Ekran: 'Uploading Science Project.pdf … 80% complete.'",
+   "sonuc": "Defne'nin proje dosyası internete gönderiliyor.",
    "celdiriciler": {
-    "A": "Silinmiyor.",
-    "B": "Yükleme; oyun değil.",
-    "D": "Virüs yok."
+    "A": "'Upload' ile 'download' yönünü ters çevirir.",
+    "B": "'Complete' sözcüğünü görür, %80 olduğunu atlar.",
+    "D": "'Don't close this page' uyarısındaki 'don't' sözcüğünü atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/09.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.png",
    "cizim": {
-    "tur": "ekran",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Kütüphanede Defne ve bilgisayar; büyük ekran kutusunda yükleme mesajı.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Dosyanın durumu yalnız ekrandaki iletidedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Dosyanın durumu yalnız ekrandaki iletidedir."
   },
   {
    "no": 10,
@@ -338,22 +352,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ece wants to see her exam results on the school website, but she can't remember her password. The login page is on the screen.\n\n**What should Ece click on the login page?**",
    "secenekler": [
-    "LOG IN",
-    "Username",
-    "Sign out",
-    "Forgot your password?"
+    "the \"LOG IN\" button under the boxes",
+    "the empty box next to \"Username\"",
+    "the empty box next to \"Password\"",
+    "the question \"Forgot your password?\""
    ],
    "cevap": "D",
-   "ilke": "Ekrandaki ifadeler.",
-   "veri": "Şifre unutuldu.",
-   "sonuc": "Forgot your password?",
+   "ilke": "Ekrandaki seçeneklerden, yaşanan soruna uygun olan seçilir.",
+   "veri": "Ece şifresini hatırlamıyor; sayfanın altında 'Forgot your password?' yazıyor.",
+   "sonuc": "Ece 'Forgot your password?' bağlantısına tıklamalıdır.",
    "celdiriciler": {
-    "A": "Şifre olmadan giremez.",
-    "B": "Kullanıcı adı alanı.",
-    "C": "Ekranda yok; çıkış."
+    "A": "Şifre yazmadan giriş yapılabileceğini sanır.",
+    "B": "Kullanıcı adını yazmanın sorunu çözeceğini düşünür.",
+    "C": "Şifrenin yazılacağı kutuyu seçer; Ece onu bilmiyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/10.png",
    "cizim": {
     "tur": "ekran",
@@ -361,7 +375,8 @@
     "tarif": "Okul sitesi giriş ekranı: kullanıcı adı, şifre, LOG IN, 'Forgot your password?'.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -374,24 +389,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne complains about her brother to her friend:\n\"My brother is always online. He chats with his friends all day.\"\n\n**What is the opposite of 'online'?**",
+   "kok": "Defne can't talk to her brother now. She explains the reason to her friend:\n\"He's on a plane, so he can't send or get any messages for four hours. I'll write to him when he lands.\"\n\n**Which word describes Defne's brother now?**",
    "secenekler": [
     "offline",
-    "download",
-    "upload",
-    "website"
+    "online",
+    "logged in",
+    "downloaded"
    ],
    "cevap": "A",
-   "ilke": "Zıt anlam.",
-   "veri": "online ↔ offline.",
-   "sonuc": "offline.",
+   "ilke": "'Offline', internete bağlı olmayan kişi ya da cihaz için kullanılır.",
+   "veri": "Uçakta; dört saat boyunca mesaj gönderemiyor ve alamıyor.",
+   "sonuc": "Kardeşi şu anda çevrim dışıdır.",
    "celdiriciler": {
-    "B": "Zıt değil.",
-    "C": "Zıt değil.",
-    "D": "Zıt değil."
+    "B": "Mesajlaşma konusunu bulur, 'can't' olumsuzluğunu atlar.",
+    "C": "Hesabı olan kişinin bağlı olduğunu varsayar.",
+    "D": "'Lands' (iner) sözcüğünden 'indirmek' anlamına gider."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "uçakta kardeş",
+   "gorsel": null
   },
   {
    "no": 12,
@@ -400,36 +419,39 @@
    "ogrenme_ciktisi": "E8.5.L2 Students will be able to comprehend phrases and related vocabulary items.",
    "beceri": "eşleme",
    "zorluk": "zor",
-   "uyaran": "tablo",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Three friends answered a survey about how they contact people online, and the results are in the table. Then one of them describes their habits in a school podcast:\n\"I send e-mails, but I never make video calls.\"\n\n**Who is speaking in the podcast, according to the table?**",
+   "kok": "Emre wants to join an online lesson. He clicked the link that his teacher sent, and he typed his name. Now he sees this page.\n\n**What does Emre need to do now?**",
    "secenekler": [
-    "Can",
-    "Emre",
-    "Elif",
-    "Nobody"
+    "Click the link again and type his name",
+    "Wait for his teacher to let him in",
+    "Turn on his camera and microphone",
+    "Call his teacher and ask for a password"
    ],
    "cevap": "B",
-   "ilke": "Tablo + sözcük.",
-   "veri": "Emre: e-posta ✓, video ✗.",
-   "sonuc": "Emre.",
+   "ilke": "Ekrandaki 'Please wait' ve 'will let you in' ifadeleri sıradaki işi söyler.",
+   "veri": "'Your teacher will let you in soon.' Kamera derste açılabilir.",
+   "sonuc": "Emre öğretmeninin onu derse almasını beklemelidir.",
    "celdiriciler": {
-    "A": "Can görüntülü arama yapıyor.",
-    "C": "Elif e-posta göndermiyor.",
-    "D": "Emre'nin satırı uyuyor."
+    "A": "Katılamadığını sanıp başa döner; ekran adını almış.",
+    "C": "Kapalı kamerayı sorun sanır; not, sonra açılabileceğini söylüyor.",
+    "D": "Giriş için şifre gerektiğini varsayar; ekranda şifre istenmiyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
-    "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Adlı tablo: Can üçü de; Elif sohbet+görüntülü; Emre sohbet+e-posta (SI2 tekrarından ayrıştı).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Emre'nin hangi aşamada olduğu yalnız ekrandan anlaşılır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "çevrim içi derse katılma",
+   "gorsel_islev": "Emre'nin hangi aşamada olduğu yalnız ekrandan anlaşılır."
   },
   {
    "no": 13,
@@ -444,22 +466,23 @@
    "kok_tipi": "olumlu",
    "kok": "Zeynep writes about her weekend habits in her English diary:\n\"On rainy days, I stay at home and surf the ______ for hours.\"\n\n**Which word completes Zeynep's sentence?**",
    "secenekler": [
-    "keyboard",
     "password",
+    "screen",
     "Internet",
-    "screen"
+    "message"
    ],
    "cevap": "C",
-   "ilke": "surf the Internet.",
-   "veri": "Eşdizim.",
-   "sonuc": "Internet.",
+   "ilke": "Bazı fiiller belli adlarla kullanılır; 'surf' fiili 'the Internet' ile kalıp oluşturur.",
+   "veri": "Yağmurlu günlerde evde saatlerce yapılan iş.",
+   "sonuc": "Doğru kalıp 'surf the Internet'tir.",
    "celdiriciler": {
-    "A": "Eşdizim değil.",
-    "B": "Eşdizim değil.",
-    "D": "Eşdizim değil."
+    "A": "İnternetle ilgili bir ad seçer; şifrede gezinilmez.",
+    "B": "Bakılan yeri seçer; 'surf the screen' kalıbı yoktur.",
+    "D": "'Send' ile kullanılan adı 'surf' ile kullanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -475,29 +498,30 @@
    "kok": "Kerem finished his homework at home, and he calls his teacher at school to ask how to send it. Their phone call is in the pictures.\n\n**What does 'attachment' mean in the phone call?**",
    "secenekler": [
     "a file that you send with an e-mail",
-    "a photo on a wall",
-    "a phone number",
-    "a new computer"
+    "the name that you write in an e-mail",
+    "the address that you send an e-mail to",
+    "the homework that you write on paper"
    ],
    "cevap": "A",
-   "ilke": "Bağlamda anlam.",
-   "veri": "E-postaya eklenen dosya.",
-   "sonuc": "Ek.",
+   "ilke": "'As an attachment' bir dosyanın e-postaya eklenerek gönderilmesidir.",
+   "veri": "Kerem ödevini nereye göndereceğini soruyor; öğretmen 'to my e-mail address as an attachment' diyor.",
+   "sonuc": "Attachment, e-postayla gönderilen dosyadır.",
    "celdiriciler": {
-    "B": "Duvar fotoğrafı değil.",
-    "C": "Numara değil.",
-    "D": "Bilgisayar değil."
+    "B": "E-postadaki konu ya da imza satırıyla karıştırır.",
+    "C": "Aynı cümledeki 'e-mail address' ifadesiyle karıştırır.",
+    "D": "'Homework' sözcüğünü bulur, dosyanın e-postaya eklendiğini atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/14.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T14.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Kerem odasında; öğretmen sınıfta.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Öğretmenin yanıtı yalnız görüşmenin ikinci resmindedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Öğretmenin yanıtı yalnız görüşmenin ikinci resmindedir."
   },
   {
    "no": 15,
@@ -506,36 +530,39 @@
    "ogrenme_ciktisi": "E8.5.L2 Students will be able to comprehend phrases and related vocabulary items.",
    "beceri": "ifade",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali's phone keeps a record of his online time, and he shares the chart with his class during a lesson about screen habits.\n\n**Which sentence is correct, according to the chart?**",
+   "kok": "Ali wants to download a new video program, but this message appears on his tablet. He decides to delete only one group of files.\n\n**Which files should Ali delete?**",
    "secenekler": [
-    "Ali spends most of his online time chatting.",
-    "Ali never plays online games.",
-    "Ali spends the same time on games and videos.",
-    "Ali spends most of his online time watching videos."
+    "the songs",
+    "the photos",
+    "the games",
+    "the videos"
    ],
    "cevap": "D",
-   "ilke": "Grafik + ifade.",
-   "veri": "Video 50, oyun 30, sohbet 20.",
-   "sonuc": "Videolar.",
+   "ilke": "Silinecek grup, boş yerle toplanınca programın istediği yere ulaşmalıdır.",
+   "veri": "Program 5 GB, boş yer 2 GB; en az 3 GB açılmalı. Videolar 4 GB.",
+   "sonuc": "Tek başına yeterli yer açan grup videolardır.",
    "celdiriciler": {
-    "A": "20%.",
-    "B": "30%.",
-    "C": "30 ve 50."
+    "A": "Boş yere 1 GB ekler: 2 + 1 = 3 GB, 5 GB'a yetmez.",
+    "B": "Boş yere 2 GB ekler: 2 + 2 = 4 GB, bir GB eksik kalır.",
+    "C": "En küçük grubu seçer: 2 + 0,5 = 2,5 GB olur."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı pasta: video %50, oyun %30, sohbet %20.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Gereken yer ve dosyaların boyutu yalnız ekrandadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "tablette yer açma",
+   "gorsel_islev": "Gereken yer ve dosyaların boyutu yalnız ekrandadır."
   },
   {
    "no": 16,
@@ -550,22 +577,22 @@
    "kok_tipi": "olumlu",
    "kok": "Yusuf wants to play a new online game, but the website asks him some questions. He tells his sister about it.\n\n**Which of the following is 'personal information' in Yusuf's words in the picture?**",
    "secenekler": [
-    "the name of the game",
+    "the website's address",
     "his home address",
-    "the website",
-    "the colour of his computer"
+    "the name of the game",
+    "the strangers' messages"
    ],
    "cevap": "B",
-   "ilke": "personal information = kişisel bilgi.",
-   "veri": "Ev adresi.",
-   "sonuc": "Adres.",
+   "ilke": "'Personal information' bir kişinin kim olduğunu ya da nerede yaşadığını gösteren bilgidir.",
+   "veri": "'This game website asks for my home address. I don't want to share my personal information.'",
+   "sonuc": "Yusuf'un kişisel bilgisi ev adresidir.",
    "celdiriciler": {
-    "A": "Kişisel değil.",
-    "C": "Kişisel değil.",
-    "D": "Kişisel bilgi değil."
+    "A": "'Address' sözcüğünü bulur, web adresinin herkese açık olduğunu atlar.",
+    "C": "Sitenin sorduğu şeyi değil sitenin adını seçer.",
+    "D": "'Strangers' sözcüğüne takılır; bilgi Yusuf'a ait olmalıdır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/16.png",
    "cizim": {
     "tur": "resim",
@@ -573,7 +600,8 @@
     "tarif": "Salonda Yusuf ve bilgisayar; balonda ev adresi ve kişisel bilgi.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -588,22 +616,23 @@
    "kok_tipi": "olumlu",
    "kok": "A notice is read aloud by the librarian in the school library:\n\"When you finish using the library computers, please log out of your account.\"\n\n**What does 'log out' mean?**",
    "secenekler": [
-    "to make a new account",
-    "to turn on the computer",
+    "to open your account so that you can use it",
+    "to make a new account so that you can join",
     "to leave your account so that others can't use it",
-    "to write a long e-mail"
+    "to turn off the computer so that it can rest"
    ],
    "cevap": "C",
-   "ilke": "Öbek fiil.",
-   "veri": "Hesaptan çıkmak.",
-   "sonuc": "Doğru tanım.",
+   "ilke": "'Log out' hesaptan çıkmaktır; ortak bilgisayarda hesabı başkasına açık bırakmamak için yapılır.",
+   "veri": "'When you finish using the library computers…' işin sonunda yapılıyor.",
+   "sonuc": "Doğru tanım C'dir.",
    "celdiriciler": {
-    "A": "Bu sign up.",
-    "B": "Açmak değil.",
-    "D": "İlgisiz."
+    "A": "Zıt anlamlı 'log in' ile karıştırır.",
+    "B": "'Sign up' ile karıştırır; hesap zaten var.",
+    "D": "Hesaptan çıkmayı bilgisayarı kapatmak sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -612,36 +641,39 @@
    "ogrenme_ciktisi": "E8.5.L2 Students will be able to comprehend phrases and related vocabulary items.",
    "beceri": "sözcük-görsel",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mrs. Aksoy is shopping on a website for her daughter's birthday, and she tells her husband:\n\"I put the shoes in my online shopping cart, but I didn't pay for them yet.\"\n\n**Which of pictures A–D shows the meaning of 'shopping cart'?**",
+   "kok": "Mrs. Aksoy is shopping online for her daughter. She shows her husband the page and says, \"The shoes are in my shopping cart.\"\n\n**What hasn't Mrs. Aksoy done yet?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "She hasn't paid for the shoes.",
+    "She hasn't logged in to the shop.",
+    "She hasn't chosen the size.",
+    "She hasn't written her address."
    ],
    "cevap": "A",
-   "ilke": "Sözcük-görsel.",
-   "veri": "Alışveriş sepeti.",
-   "sonuc": "Sepet (A).",
+   "ilke": "'Shopping cart' seçilen ama henüz ödenmeyen ürünlerin listesidir.",
+   "veri": "Giriş yapılmış, numara seçilmiş, adres yazılmış; 'PAY NOW' düğmesi bekliyor.",
+   "sonuc": "Yapılmayan tek iş ödemedir.",
    "celdiriciler": {
-    "B": "Bisiklet.",
-    "C": "Pasta.",
-    "D": "Radyo."
+    "B": "Sayfanın üstündeki 'Hello, Sevgi Aksoy' satırını görmez.",
+    "C": "Ürün satırındaki 36 numarayı okumaz.",
+    "D": "Teslimat satırındaki adresin yazılı olduğunu atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/18.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T18.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: sepet, bisiklet, pasta, radyo.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi adımların tamamlandığı yalnız sepet sayfasındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "çevrim içi mağaza sepeti",
+   "gorsel_islev": "Hangi adımların tamamlandığı yalnız sepet sayfasındadır."
   },
   {
    "no": 19,
@@ -656,22 +688,23 @@
    "kok_tipi": "olumlu",
    "kok": "At breakfast, Can's father talks about his old computer:\n\"My computer was very slow, so I installed the new update last night. Now it works much faster, and it's safer too.\"\n\n**What does 'update' mean in his words?**",
    "secenekler": [
-    "an old computer that doesn't work anymore",
-    "a website where you can buy cheap computers",
-    "a game that you play with your friends online",
+    "a new part that you buy and put in a computer",
+    "a bad program that makes a computer slower",
+    "a person who comes home and repairs computers",
     "a new version of a program that makes it better"
    ],
    "cevap": "D",
-   "ilke": "Bağlamdan anlam.",
-   "veri": "Daha hızlı ve güvenli.",
-   "sonuc": "Güncelleme.",
+   "ilke": "Bilinmeyen sözcük, cümlenin öncesi ve sonrası karşılaştırılarak çözülür.",
+   "veri": "Bilgisayar yavaştı; 'update' yüklendi; şimdi daha hızlı ve daha güvenli.",
+   "sonuc": "Update, programı iyileştiren yeni sürümdür.",
    "celdiriciler": {
-    "A": "Tersine; iyileştirme.",
-    "B": "Satış yok.",
-    "C": "Oyun değil."
+    "A": "'Installed' fiilini parça takmak diye anlar.",
+    "B": "'Slow' sözcüğünü update'in sonucu sanır; önceki durumdur.",
+    "C": "İyileşmeyi tamirciye bağlar; 'installed' bir programla ilgilidir."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -686,22 +719,22 @@
    "kok_tipi": "olumlu",
    "kok": "Elif spent Saturday at her grandma's house in the village. On Sunday, she finds many messages from Can on her phone.\n\n**Why didn't Elif answer Can's messages, according to the chat?**",
    "secenekler": [
-    "She was angry with Can.",
+    "She left her phone at home on Saturday.",
     "She wasn't connected to the Internet all day.",
-    "She forgot her password.",
-    "Her computer had a virus."
+    "She was too tired after the visit to answer.",
+    "She didn't want to use Wi-Fi in the village."
    ],
    "cevap": "B",
-   "ilke": "offline = bağlı değil.",
-   "veri": "Köyde Wi-Fi yok.",
-   "sonuc": "Çevrimdışıydı.",
+   "ilke": "'Offline' internete bağlı olmamaktır; nedeni de mesajda verilir.",
+   "veri": "'I was offline all day. There's no Wi-Fi in my grandma's village.'",
+   "sonuc": "Elif bütün gün internete bağlı değildi.",
    "celdiriciler": {
-    "A": "Özür diliyor.",
-    "C": "Şifre yok.",
-    "D": "Virüs yok."
+    "A": "Yanıtsız mesajları telefonun yanında olmamasına bağlar.",
+    "C": "Köye gidişi yorgunlukla ilişkilendirir; mesajda böyle bir neden yok.",
+    "D": "'There's no Wi-Fi' ifadesini isteğe bağlı bir seçim sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/20.png",
    "cizim": {
     "tur": "ekran",
@@ -709,7 +742,8 @@
     "tarif": "Elif'in telefonunda Can sohbeti: köyde Wi-Fi yok, çevrimdışıydı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   }
  ]
 }

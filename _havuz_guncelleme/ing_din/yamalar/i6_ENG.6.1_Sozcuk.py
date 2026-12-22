@@ -1,0 +1,122 @@
+# İngilizce 6 · ENG.6.1_Sozcuk
+def R(h, cd, ilke, veri, sonuc, **k): return dict(karar="onar", celdiriciler=dict(zip([x for x in "ABCD" if x != h], cd)), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def RS(s, ilke, veri, sonuc, **k): return dict(karar="onar", **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    k.setdefault("uyaran", "metin")
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, *parts, **k): return dict(karar="onar", kurgu=kg, parts=list(parts), **k)
+def ON(kg, alan, neden, kok, *parts, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=list(parts), **k)
+BT = []; BO = []
+T = {
+1: N("KG14", "açık kapı günü görev kartı", "2, 5, 20 ve O1 ile aynı süpürge–sulama kabı–çöp kutusu resimleri",
+  "Ayşe has a role card for Open Day, but the name of her role is missing.\n\n**Which word completes the card?**",
+  sec("C", "guide", [
+    ("leader", "İnsanların önünde yürüyen kişiyi lider sanır; kartta bir ekibi yönetme işi yoktur."),
+    ("listener", "'Answers their questions' için dinlemek gerektiğini düşünür; asıl iş yer göstermektir."),
+    ("singer", "Açık kapı gününde gösteri yapıldığını düşünür; kartta müzik geçmez.")]),
+  "Rolün adı, kartta yazan işlerin ortak yönünden çıkarılır.", "Meets the visitors at the gate; shows them the classrooms; answers their questions.", "Ziyaretçilere okulu gezdiren kişi 'guide' (rehber) olur.",
+  uyaran="belge", gorsel_islev="Rolün işleri yalnız karttadır.",
+  g=lambda y: F.belge(y, "Ayşe · ________", "–  meets the visitors at the gate\n–  shows them the classrooms and the library\n–  answers their questions about the school", ust="OPEN DAY · ROLE CARD", renk="#5B8C5A", boy=42)),
+2: R("D", ["Kızın eğildiğini görür; elinde sulama kabı ve önünde saksı vardır.", "Yerdeki işe bakar; süpürme 'sweep the floor' ile anlatılır.", "Çöp kutusunun yanındaki öğrenciyi seçer; orada kitap yoktur."],
+  "'Give out' bir şeyi sınıftakilere tek tek vermek anlamına gelir; resimde kitap aranır.", "I çiçek sulama, II süpürme, III çöp kutusu, IV masada kitap yığını.", "Kitapların bulunduğu resim IV'tür."),
+3: RS(sec("A", "clean", [("carry", "Tahtayı taşınacak eşya sanır; duvardaki tahta taşınmaz."), ("greet", "Ders sonunda selamlaşma bekler; 'greet' insanlar için kullanılır."), ("pack", "'Pack your bag' ifadesiyle karıştırır; çanta toplanır, tahta toplanmaz.")]),
+  "Boşluğa gelecek fiil, sonundaki nesneyle doğal bir ikili oluşturmalıdır.", "'Can, please ____ the board.' Dersin sonu; öğretmen tahtayı gösteriyor.", "Tahta için kullanılan fiil 'clean'dir."),
+4: N("KG1", "dönem sonu değerlendirme notları", "Saat okuma sözcük bilgisi ölçmüyordu; Dilbilgisi 14 ile aynı saatler",
+  "At the end of the term, Mr Demir writes short notes about four students.\n\n**Which student is keen but not successful in the exams yet?**",
+  sec("C", "Kerem", [
+    ("Ali", "'Keen' olan öğrenciyi bulur; Ali bütün sınavlarını geçmiştir."),
+    ("Defne", "Sınavı geçtiği hâlde gönüllü olmamasını 'başarısız' diye yorumlar."),
+    ("Ece", "Sınav sonucuna bakar; Ece derse istekli değildir.")]),
+  "'Keen' istekli, 'successful' başarılı demektir; iki özellik ayrı ayrı aranır.", "Kerem: 'always volunteers and tries hard' → keen; 'doesn't pass the exams' → not successful yet.", "İstekli olup sınavları henüz geçemeyen öğrenci Kerem'dir.",
+  uyaran="tablo", gorsel_islev="Öğrencilerin davranışı ve sınav durumu yalnız öğretmenin notlarındadır.",
+  g=lambda y: K8.tablo(y, "Mr Demir's notes", ["Student", "In the lessons", "Exams"], [["Ali", "always volunteers and tries hard", "passes all of them"], ["Defne", "listens quietly, never volunteers", "passes all of them"], ["Kerem", "always volunteers and tries hard", "doesn't pass them"], ["Ece", "doesn't follow the lessons", "doesn't pass them"]], ilk_gen=0.18, renk="mavi", H=780)),
+5: RS(sec("B", "the third student", [("the first student", "Rozetteki okul resmini genel görev sanır; geri dönüşüm simgesi değildir."), ("the second student", "Kitapların kâğıttan olduğunu düşünür; bu rozet kütüphane görevlisinindir."), ("the fourth student", "Çevre ile bitkiyi ilişkilendirir; sulama kabı bitki görevlisinindir.")]),
+  "'Recycling' atıkların toplanmasıyla ilgilidir; simge olarak çöp kutusu aranır.", "Rozetler: 1. okul, 2. kitap, 3. çöp kutusu, 4. sulama kabı.", "Geri dönüşüm görevlisi üçüncü öğrencidir."),
+6: N("KG4", "sözcük kutuları", "Yiyeceği seçtiren resim satırları; 12 ve 16 ile aynı nesne tarama",
+  "Ece puts new words into two boxes: PEOPLE and EVENTS. One word is in the wrong box.\n\n**Which word is in the wrong box?**",
+  sec("B", "speech", [
+    ("listener", "'Listen' fiilini görüp sözcüğü eylem sanır; '-er' ekiyle kişi bildirir."),
+    ("festival", "Festivale insanların katıldığını düşünür; sözcük bir etkinliğin adıdır."),
+    ("parade", "Yürüyen insanları düşünüp sözcüğü kişi sayar; parade bir etkinliktir.")]),
+  "Her sözcüğün bulunduğu kutunun başlığına uyup uymadığı sınanır.", "PEOPLE: leader, guide, listener, speech. 'Speech' konuşma demektir, kişi değildir.", "Yanlış kutudaki sözcük speech'tir.",
+  uyaran="tablo", gorsel_islev="Sözcüklerin hangi kutuda olduğu yalnız görseldedir.",
+  g=lambda y: F.belge(y, "WORD BOXES", "PEOPLE:   leader  ·  guide  ·  listener  ·  speech\n\nEVENTS:   parade  ·  ceremony  ·  festival  ·  assembly", ust="Ece's notebook", renk="#3E7CB1", boy=42)),
+7: R("A", ["Resimleri okul ödevi sanır; ağda defter ya da kitap yoktur.", "Pasta resmine takılır; öteki dallar yiyecek değildir.", "Süslemeyi sınıf işi sayar; süpürge, çöp kutusu gibi görev nesnesi yoktur."],
+  "Ağın ortasına bütün dalları kapsayan üst kavram yazılır.", "Dallar: balon, konfeti, süs, davul–zurna, hediye, pasta; ortada bayrak.", "Hepsini kapsayan sözcük celebration (kutlama) olur."),
+8: R("C", ["Kahvaltı ile uyanmanın sırasını değiştirir; I. resimde saat 7'dir.", "Yemek resmini öğle yemeği, uyanmayı yatma sanır.", "Evde yapılan başka işleri yazar; resimlerde diş fırçası ya da ödev yoktur."],
+  "Her resimdeki yer ve nesne bir rutin ifadesine çevrilir.", "I saat 7, oda → wake up; II masa, sandviç, süt → have breakfast; III sokak, servis → walk to the bus.", "Üç resmin ifadesi C'dedir."),
+9: N("KG7", "öğretmenin övgü sözü", "'Shopkeeper' okulda kantinci için kullanılmaz; portreler mesleği göstermiyor",
+  "After a school project, Ms Kaya says about Elif: \"She's such a team player during all school projects!\"\n\n**Which sentence explains Ms Kaya's words?**",
+  sec("B", "Elif shares her ideas and helps her friends.", [
+    ("Elif plays volleyball in the school team.", "'Team player' ifadesini sözcük sözcük çevirir, spor takımı sanır."),
+    ("Elif finishes her part before her friends.", "Hızlı çalışmayı takım çalışması sayar; işi yalnız yapmaktadır."),
+    ("Elif tells her friends what they should do.", "Yönetmeyi takım oyuncusu olmak sanır; burada paylaşma yoktur.")]),
+  "'Team player', grupla uyumlu çalışan ve arkadaşlarına destek olan kişi demektir.", "Bağlam okul projesidir; spor değil birlikte çalışma anlatılır.", "Sözü açıklayan davranış, fikir paylaşıp yardım etmektir.", gorsel=None),
+10: R("D", ["Kutuların geri dönüşüm için olduğunu bilir, malzemeyi karıştırır; cam şişe içindir.", "En çok duyduğu geri dönüşüm sözcüğünü seçer; gazete plastikten değildir.", "Çöp kutusunu yemek artıklarıyla ilişkilendirir; cümlede gazete ve kitap var."],
+  "Eşyanın yapıldığı malzeme, kutunun adını belirler.", "'Old newspapers and books' → kâğıttan yapılır; mavi kutunun üstünde kitaplar var.", "Boşluğa 'paper' gelir."),
+11: RS(sec("B", "a parade", [("an interview", "Birlikte yürüyen öğrencilerin konuştuğunu sanır; soru soran biri yoktur."), ("an assembly", "Okul toplantısı bir yerde durarak yapılır; öğrenciler sokakta yürüyor."), ("a speech", "Millî gün konuşmasını düşünür; resimde konuşan kimse yoktur.")]),
+  "Etkinlik adı, yapılan eylem ve yerden çıkarılır.", "Bayram günü, sokak, bayraklar, birlikte yürüyen öğrenciler.", "Bayraklarla yapılan yürüyüş 'parade' (geçit) olur.",
+  istem="A town street on Republic Day in autumn, daytime. Twelve middle-school students in white shirts walk together towards the right in three neat rows, smiling; the first row carries one large Turkish flag held flat by its corners. Small Turkish flags hang on strings between the buildings, and families stand on both pavements and clap. Correct Turkish flag: red with a white crescent and a five-pointed star. No cars, no school bags, no balloons, no writing."),
+12: N("KG3", "sınıfa vazo taşıma", "Resimde nesne arama; T16 ile aynı iş",
+  "It is Teachers' Day. Can is carrying a glass vase with flowers to the teachers' room. He walks slowly, holds the vase with two hands and looks at every step.\n\n**How is Can carrying the vase?**",
+  sec("A", "carefully", [
+    ("cheerfully", "Özel gün olduğu için neşeyi seçer; metin yüzünü değil dikkatini anlatır."),
+    ("willingly", "Gönüllü olduğunu varsayar; işi isteyerek yaptığını gösteren bilgi yoktur."),
+    ("regularly", "Zarfların sonundaki '-ly' ekine bakar; işin düzenli yapıldığı söylenmez.")]),
+  "Zarf, eylemin nasıl yapıldığını anlatır ve metindeki davranışlardan çıkarılır.", "slowly, with two hands, looks at every step → dikkat.", "Can vazoyu dikkatle (carefully) taşımaktadır.", gorsel=None),
+13: RS(sec("D", "I: messy   II: tidy", [("I: tidy   II: messy", "Sözcüklerin anlamını ters bilir; yerde çöp olan resim I'dir."), ("I: empty   II: full", "Masaların üstüne bakar; iki resimde de aynı sıralar vardır."), ("I: old   II: new", "Fotoğrafların önce ve sonra çekildiğini yaşla karıştırır.")]),
+  "Zıt sıfatlar iki resim arasındaki farkı anlatır.", "I: yerde kâğıt, kutu, paket. II: yer temiz, süpürge ve kova duruyor.", "I dağınık (messy), II düzenlidir (tidy)."),
+14: R("A", ["Yakın tarihli bayramı seçer; Cumhuriyet Bayramı 29 Ekim'dir.", "'I'm giving a card' ifadesini çocuk bayramına bağlar; o gün 23 Nisan'dır.", "Kart ve çiçek verilen başka günü düşünür; kart öğretmene verilmektedir."],
+  "Özel günün adı tarih ve yapılan işle birlikte bulunur.", "'Today is 24th November … I'm giving a card to my teacher.'", "24 Kasım Teachers' Day'dir."),
+15: R("C", ["'Most students' ifadesini görür; en yüksek sütun I'dir.", "Orta boy sütunlardan birini seçer; III en kısa sütundur.", "Söylenmeyen rolü en az istenen sanır; en az istenen konuşmada geçer."],
+  "'The least popular' en az oy alan, yani en kısa sütunla gösterilen roldür.", "I 12, II 8, III 3, IV 6. 'The library monitor is the least popular role.'", "III. sütun kütüphane görevlisidir."),
+16: N("KG17", "gezi sabahı talimatları", "Açık kartlardaki nesneleri saydırıyordu",
+  "Tomorrow is the class trip. Ms Kaya writes four instructions on the board, but the first word of each instruction is missing.\n\n**Which words complete instructions 1 and 4?**",
+  sec("B", "Pack – Follow", [
+    ("Pass – Follow", "'Pack' ile 'pass' sözcüklerinin yazımını karıştırır; çanta 'pass' edilmez."),
+    ("Pack – Enter", "İlk fiili doğru bulur; 'enter' bir yere girmektir, rehbere girilmez."),
+    ("Greet – Follow", "Son fiili doğru bulur; 'greet' insanlar için kullanılır, çanta için değil.")]),
+  "Fiiller nesneleriyle birlikte düşünülür: pack a bag, enter the bus, greet the driver, follow the guide.", "1: ____ your bag in the evening. 4: ____ the guide in the museum.", "1. talimata Pack, 4. talimata Follow gelir.",
+  uyaran="belge", gorsel_islev="Boş talimatlar ve nesneleri yalnız tahtadadır.",
+  g=lambda y: F.belge(y, "CLASS TRIP", "1.  ________ your bag in the evening.\n2.  ________ the bus one by one.\n3.  ________ the driver: \"Good morning!\"\n4.  ________ the guide in the museum.", renk="#3F7D5B", boy=44)),
+17: RS(sec("B", "I help my teacher and I represent my classmates.", [("I sell sandwiches and I make tea for the teachers.", "Kantin görevlisinin kartını okur; o kart Mr Aksoy'undur."), ("I clean the garden and I empty the bins at school.", "Temizlik görevlisinin kartını okur; o kart Ms Ateş'indir."), ("I help my teacher and I give marks to my classmates.", "İlk işi karttan alır, ikincisini uydurur; not vermek öğretmenin işidir.")]),
+  "Yanıt, sorulan kişinin kartındaki iki işi doğru sözcüklerle anlatmalıdır.", "Emre: help the teacher, represent the class at meetings, listen to classmates' ideas.", "Kartla uyuşan yanıt B'dir."),
+18: RS(sec("D", "flag ceremony", [("school festival", "Bütün öğrencilerin toplandığını görür; festival her pazartesi yapılmaz."), ("class interview", "Toplantı sözcüğü arar; görüşmede marş söylenmez."), ("sports parade", "Bahçedeki kalabalığı yürüyüş sanır; öğrenciler ayakta durmaktadır.")]),
+  "Eksik sözcük, sonraki cümledeki eylemlerden çıkarılır.", "'every Monday morning', 'stand in the schoolyard', 'sing the National Anthem'.", "Bu ipuçları bayrak törenini (flag ceremony) anlatır."),
+19: R("C", ["Tanımı fazla kısa bulur; kantin yiyecek alınan yerdir, tanım doğrudur.", "'Monitor' sözcüğünü bilgisayar ekranı sanır; burada görevli öğrencidir.", "Zilin yalnız ders başında çaldığını düşünür; tanım doğrudur."],
+  "Her tanım, sözcüğün kişi, yer ya da nesne oluşuna göre denetlenir.", "'Timetable' ders programıdır; öğreten kişi 'teacher' olur.", "Yanlış tanım timetable'ın tanımıdır."),
+20: N("KG6", "sözcük bilmecesi", "Harf kutusu sayma sözcük bilgisi istemiyordu; süpürge resmi yedinci kez kullanılıyor",
+  "Ece reads a word riddle to her group:\n\n\"Two people do it. One of them asks questions, and the other answers. Sometimes there is a camera. We often read it later in a magazine.\"\n\n**What is the answer to the riddle?**",
+  sec("D", "an interview", [
+    ("a speech", "Kamera ipucunu kullanır; konuşmayı bir kişi yapar, soru sorulmaz."),
+    ("an instruction", "'Asks' ve 'answers' sözcüklerini sınıf talimatı sanır; talimat tek yönlüdür."),
+    ("a ceremony", "'Camera' ve 'magazine' ipuçlarını törene bağlar; törene iki kişiden çok kişi katılır.")]),
+  "Bilmecenin yanıtı bütün ipuçlarına birden uymalıdır.", "İki kişi, soru soran ve yanıtlayan, kamera, dergide yayımlanma.", "Bütün ipuçlarına uyan sözcük interview'dur.", gorsel=None),
+}
+O = {
+1: P("KG14",
+  ("Write the names of the objects 1–4.", "1 broom, 2 watering can, 3 bin, 4 book", 4, (2, "İki ya da üç nesnenin adını doğru yazan cevap 2 puan alır.")),
+  ("Choose two objects. Write what a student does with each object.", "A student sweeps the floor with a broom. A student puts the rubbish in the bin.", 4, (2, "Nesnelerden yalnız biri için doğru fiil kullanan cevap 2 puan alır.")),
+  ("Explain which object the school needs most on a day after a festival.", "The bin, because there is a lot of rubbish in the schoolyard after a festival.", 2, (1, "Nesneyi seçip nedenini yazmayan cevap 1 puan alır."))),
+2: P("KG15",
+  ("Write the name of the special day for each date.", "29th October: Republic Day. 24th November: Teachers' Day. 23rd April: National Sovereignty and Children's Day.", 6, (3, "Günlerden yalnız birini doğru yazan cevap 2, ikisini yazan 3 puan alır; \"Children's Day\" kabul edilir.")),
+  ("Choose one of the days. Write two things people do on that day. Use the words \"parade\", \"poem\", \"card\" or \"flag\".", "On 29th October, people carry flags in the streets. Students read poems at school.", 4, (2, "Güne uygun bir etkinlik yazan ya da verilen sözcüklerden birini kullanmayan cevap 2 puan alır."))),
+3: ON("KG12", "karne notlarında sıfatlar", "Kutudan sözcük yerleştirme (boşluk doldurma) OYSS maddesi değil",
+  "Ms Aydın knows four useful words: <b>helpful, keen, successful, cheerful</b>. She reads her notes about three students and chooses one word for each student.",
+  ("Write the best word for each student.", "Selin: helpful. Mert: successful. Naz: cheerful.", 3, (1, "Öğrencilerden bir ya da ikisi için doğru sözcüğü yazan cevap 1 puan alır.")),
+  ("Explain your word for Selin. Use the information in the note.", "She is helpful because she carries the books for her teacher and supports the new students.", 3, (1, "Sözcüğün anlamını yazıp nottaki davranışı göstermeyen cevap 1 puan alır.")),
+  ("One word is left. Write a sentence about a student with this word.", "Ali is keen on science, and he always volunteers for the experiments.", 3, (1, "\"Ali is keen\" yazıp sözcüğü açıklayan bir davranış eklemeyen cevap 1 puan alır.")),
+  uyaran="belge", gorsel_islev="Öğrencilerin davranışları yalnız öğretmenin notlarındadır.",
+  g=lambda y: F.belge(y, "Notes about my students", "SELIN carries the books for me and supports the new students.\nMERT tries hard, and he passes all his exams.\nNAZ always smiles, and she sings in the corridors.", ust="Ms Aydın", renk="#C2577A", boy=40)),
+4: P("KG17",
+  ("Write two words to describe the classroom in the picture.", "messy, dirty", 2, (1, "Resme uygun yalnız bir sıfat yazan cevap 1 puan alır.")),
+  ("Write two instructions for the students. Start with a verb.", "Put the rubbish in the bin. Sweep the floor.", 4, (2, "Bir doğru talimat yazan ya da talimatları \"we\" ile kuran cevap 2 puan alır.")),
+  ("Explain why the class should do this work together.", "Because everybody was at the party. / They can finish early when they help each other.", 2, (1, "\"It is good\" gibi neden belirtmeyen bir cevap 1 puan alır."))),
+5: P("KG8",
+  ("Write three school roles for students.", "class president, plant monitor, library monitor, guide, leader (herhangi üçü)", 3, (1, "Bir ya da iki rol yazan cevap 1 puan alır.")),
+  ("Choose one role. Write what this student does.", "The library monitor puts the books on the shelves.", 2, (1, "Görevi doğru yazıp fiilde -s kullanmayan cevap 1 puan alır.")),
+  ("Explain which role is the best for you. Use one adjective about yourself.", "The guide is the best for me because I'm cheerful and I like meeting new people.", 3, (1, "Rolü seçip kendisiyle ilgili bir sıfat ya da neden kullanmayan cevap 1 puan alır."))),
+}

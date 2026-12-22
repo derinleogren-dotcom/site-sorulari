@@ -26,16 +26,16 @@
     "50 TL"
    ],
    "cevap": "C",
-   "ilke": "Tablodan bilgi.",
-   "veri": "2 saat = 35 TL.",
-   "sonuc": "35 TL.",
+   "ilke": "Fiyat listesinde aranan bilgi, süreyle aynı satırdan okunur.",
+   "veri": "2 hours … 35 TL.",
+   "sonuc": "Can iki saat için 35 TL öder.",
    "celdiriciler": {
-    "A": "1 saat.",
-    "B": "2×20 değil; paket fiyat.",
-    "D": "3 saat."
+    "A": "Bir saatlik fiyatı okur; listenin ilk satırında kalır.",
+    "B": "Bir saatlik fiyatı ikiyle çarpar (2 × 20); listede iki saatin ayrı fiyatı var.",
+    "D": "Bir alt satıra kayıp üç saatlik fiyatı okur."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "belge",
@@ -43,7 +43,8 @@
     "tarif": "İnternet kafe fiyat panosu: 1 saat 20, 2 saat 35, 3 saat 50 TL, çıktı sayfası 2 TL.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -56,24 +57,25 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "An online encyclopedia for children gives some facts about e-mail:\n\"Ray Tomlinson sent the first e-mail in 1971. He chose the @ symbol for e-mail addresses. Today, people send more than 300 billion e-mails every day.\"\n\n**When was the first e-mail sent?**",
+   "kok": "An online encyclopedia for children gives some facts about e-mail:\n\"Ray Tomlinson sent the first e-mail in 1971. Queen Elizabeth II sent her first one in 1976. The first advertisement by e-mail came in 1978, and people started to use the smiley face :-) in 1982.\"\n\n**When was the first e-mail sent?**",
    "secenekler": [
     "In 1971",
-    "In 1991",
-    "In 2001",
-    "In 1917"
+    "In 1976",
+    "In 1978",
+    "In 1982"
    ],
    "cevap": "A",
-   "ilke": "Özel bilgi.",
-   "veri": "1971.",
-   "sonuc": "1971.",
+   "ilke": "Birden çok tarih varsa soruda sorulan olayın yanındaki tarih alınır.",
+   "veri": "'Ray Tomlinson sent the first e-mail in 1971.'",
+   "sonuc": "İlk e-posta 1971'de gönderildi.",
    "celdiriciler": {
-    "B": "İlk web sitesi (metinde yok).",
-    "C": "Metinde yok.",
-    "D": "Rakamlar karışık."
+    "B": "Kraliçenin ilk e-postasını dünyadaki ilk e-posta sanır.",
+    "C": "İlk reklam e-postasının tarihini alır.",
+    "D": "Gülen yüz işaretinin ilk kullanıldığı yılı alır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -90,20 +92,20 @@
    "secenekler": [
     "SunnyHouse",
     "sun2025",
-    "2025sun",
-    "Elif2025"
+    "sunny2025",
+    "sun2024"
    ],
    "cevap": "B",
-   "ilke": "Mesajdan bilgi.",
-   "veri": "Ağ adı ≠ şifre.",
-   "sonuc": "sun2025.",
+   "ilke": "Ağ adı ile şifre ayrı bilgilerdir; 'the password is' ifadesinden sonrası okunur.",
+   "veri": "'The network is SunnyHouse and the password is sun2025.'",
+   "sonuc": "Şifre sun2025'tir.",
    "celdiriciler": {
-    "A": "Ağ adı.",
-    "C": "Ters.",
-    "D": "Yok."
+    "A": "Ağın adını şifre sanır; ikisi aynı cümlede geçiyor.",
+    "C": "Ağ adıyla şifreyi birleştirip yanlış hatırlar.",
+    "D": "Sözcüğü bulur, rakamları dikkatle okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/03.png",
    "cizim": {
     "tur": "ekran",
@@ -111,7 +113,8 @@
     "tarif": "Elif'in telefonunda Selma teyze sohbeti: ağ SunnyHouse, şifre sun2025.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -132,16 +135,16 @@
     "March"
    ],
    "cevap": "D",
-   "ilke": "Grafikten özel bilgi.",
-   "veri": "Oca 100, Şub 250, Mar 400, Nis 300.",
-   "sonuc": "Mart.",
+   "ilke": "İstenen sayının sütunu bulunur, altındaki ay adı okunur.",
+   "veri": "Ocak 100, Şubat 250, Mart 400, Nisan 300 (bin).",
+   "sonuc": "400 bin indirme mart ayındadır.",
    "celdiriciler": {
-    "A": "100 bin.",
-    "B": "250 bin.",
-    "C": "300 bin."
+    "A": "İlk sütunu okur; 100 ile 400'ü karıştırır.",
+    "B": "Artışın başladığı ayı seçer; şubat 250 bindir.",
+    "C": "Grafiğin son sütununu en yüksek sanır; nisan 300 bindir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "grafik",
@@ -149,7 +152,8 @@
     "tarif": "Başlıklı grafik (bin): Oca 100, Şub 250, Mar 400, Nis 300.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -162,32 +166,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Three friends signed up for online courses this term. The table shows their courses (book = English, guitar = guitar, camera = photography). Rows from top: Can, Elif, Emre.\n\n**Who takes BOTH the guitar and the photography course, according to the table?**",
+   "kok": "Emre wants to take an online photography course. He has never used a camera before, he is free only on Saturdays, and he can pay 250 TL.\n\n**Which course is suitable for Emre?**",
    "secenekler": [
-    "Can",
-    "Emre",
-    "Elif",
-    "All of them"
+    "Course 1",
+    "Course 2",
+    "Course 3",
+    "Course 4"
    ],
    "cevap": "B",
-   "ilke": "Tablo tarama.",
-   "veri": "Emre: gitar ✓, fotoğraf ✓.",
-   "sonuc": "Emre.",
+   "ilke": "Uygun seçenek, verilen üç koşulun hepsini birden karşılamalıdır.",
+   "veri": "Yeni başlayan, cumartesi, en çok 250 TL.",
+   "sonuc": "Üç koşula da uyan tek satır 2. kurstur.",
    "celdiriciler": {
-    "A": "Can fotoğraf almıyor.",
-    "C": "Elif gitar almıyor.",
-    "D": "Yalnızca Emre."
+    "A": "Günü ve fiyatı uygun bulur, 'advanced' düzeyini atlar.",
+    "C": "Düzeyi ve fiyatı uygun bulur, çarşamba günü olduğunu atlar.",
+    "D": "Düzeyi ve günü uygun bulur, 350 TL'nin bütçeyi aştığını görmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/05.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T05.png",
    "cizim": {
     "tur": "tablo",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "3 kişi × İngilizce/gitar/fotoğraf.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kursların düzeyi, günü ve fiyatı yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "çevrim içi fotoğraf kursu seçme",
+   "gorsel_islev": "Kursların düzeyi, günü ve fiyatı yalnız tablodadır."
   },
   {
    "no": 6,
@@ -208,16 +215,17 @@
     "I, II and III"
    ],
    "cevap": "C",
-   "ilke": "Verilen bilgi.",
-   "veri": "Tarih, 5 kitap; fiyat yok.",
-   "sonuc": "I ve II.",
+   "ilke": "Verilen bilgi, metinde açık karşılığı olan bilgidir.",
+   "veri": "I: 'opens on 1 March'; II: 'up to five e-books'; fiyat hakkında cümle yok.",
+   "sonuc": "Duyuruda I ve II vardır.",
    "celdiriciler": {
-    "A": "II de var.",
-    "B": "Fiyat yok.",
-    "D": "Fiyat yok."
+    "A": "Tarihi bulur, 'up to five e-books' ifadesinin sayı bildirdiğini atlar.",
+    "B": "Tarihi atlar, ödünç almanın ücretli olduğunu varsayar.",
+    "D": "Kitaplarla ilgili sayıları fiyat sanıp III'ü de ekler."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -233,21 +241,21 @@
    "kok": "Kerem's little brother loves computers. Kerem sees this poster in a shop window and takes a photo of it.\n\n**Where will the event on the poster take place?**",
    "secenekler": [
     "At the Science Centre",
-    "At the City Library",
-    "At school",
-    "Online only"
+    "At the shop with the poster",
+    "At Kerem's brother's school",
+    "On a website for kids"
    ],
    "cevap": "A",
-   "ilke": "Afişten bilgi.",
-   "veri": "Place: Science Centre.",
-   "sonuc": "Bilim Merkezi.",
+   "ilke": "Etkinliğin yeri, afişte 'Place' satırında yazar.",
+   "veri": "Date 12 April, time 10 a.m. – 4 p.m., place: Science Centre.",
+   "sonuc": "Etkinlik okulda ya da internette değil, Bilim Merkezi'nde yapılacak.",
    "celdiriciler": {
-    "B": "Yok.",
-    "C": "Yok.",
-    "D": "Yer belirtilmiş."
+    "B": "Afişin asıldığı yeri etkinliğin yeri sanır.",
+    "C": "'Kids' sözcüğünden etkinliğin okulda olduğunu çıkarır.",
+    "D": "Kodlamanın çevrim içi yapılacağını varsayar, 'Place' satırını okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/07.png",
    "cizim": {
     "tur": "belge",
@@ -255,7 +263,8 @@
     "tarif": "Kodlama günü afişi: 12 Nisan, 10–16, Bilim Merkezi, 10–15 yaş, ücretsiz.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -264,36 +273,39 @@
    "ogrenme_ciktisi": "E8.5.R2 Students will be able to find specific information about the Internet in various texts.",
    "beceri": "bilgi tarama",
    "zorluk": "orta",
-   "uyaran": "ekran",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre wants to send his homework to his teacher, but this message appears on his computer screen.\n\n**What should Emre do first, according to the message?**",
+   "kok": "Emre is trying to send his homework on the school website, but this message appears on the screen.\n\n**What should Emre do?**",
    "secenekler": [
-    "Buy a new computer",
-    "Change his password",
-    "Download a game",
-    "Check his Wi-Fi connection"
+    "Change his file to a PDF and try again",
+    "Check his Internet connection and try again",
+    "Give his file a different name and try again",
+    "Make his file smaller and try again"
    ],
    "cevap": "D",
-   "ilke": "Ekrandan bilgi.",
-   "veri": "'Check your Wi-Fi'.",
-   "sonuc": "Wi-Fi kontrolü.",
+   "ilke": "Ekrandaki dosya bilgisi, sitenin istediği koşulla karşılaştırılır.",
+   "veri": "Dosya 30 MB; site en çok 20 MB'lık PDF kabul ediyor.",
+   "sonuc": "Emre dosyasını küçültmelidir.",
    "celdiriciler": {
-    "A": "İstenmiyor.",
-    "B": "İstenmiyor.",
-    "C": "İlgisiz."
+    "A": "Dosya türünün yanlış olduğunu sanır; dosyası zaten PDF.",
+    "B": "Her hatayı bağlantıya bağlar; ekranda bağlantı sorunu yazmıyor.",
+    "C": "Dosya adının kabul edilmediğini sanır; ekran yalnız tür ve boyut sınırı veriyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/08.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T08.png",
    "cizim": {
-    "tur": "ekran",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Salonda Emre ve bilgisayar; büyük ekran kutusunda bağlantı hatası.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Dosyanın boyutu ve sınır yalnız ekrandadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "ödev dosyası yükleme",
+   "gorsel_islev": "Dosyanın boyutu ve sınır yalnız ekrandadır."
   },
   {
    "no": 9,
@@ -314,16 +326,17 @@
     "About ten hours"
    ],
    "cevap": "B",
-   "ilke": "Özel bilgi.",
-   "veri": "Yetişkin 4.",
-   "sonuc": "Dört saat.",
+   "ilke": "Aranan grubun (adults) yanındaki sayı okunur.",
+   "veri": "Gençler yaklaşık 6, yetişkinler yaklaşık 4, 10 yaş altı yaklaşık 2 saat.",
+   "sonuc": "Yetişkinler günde yaklaşık dört saat çevrim içidir.",
    "celdiriciler": {
-    "A": "Gençler.",
-    "C": "10 yaş altı.",
-    "D": "Yok."
+    "A": "Metindeki ilk sayıyı alır; altı saat gençlere aittir.",
+    "C": "Son cümledeki sayıyı alır; iki saat 10 yaş altına aittir.",
+    "D": "Gençler ile yetişkinlerin saatlerini toplar (6 + 4)."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -340,20 +353,20 @@
    "secenekler": [
     "On Monday",
     "On Wednesday",
-    "On Sunday",
+    "On Thursday",
     "On Friday"
    ],
    "cevap": "D",
-   "ilke": "Mesajdan bilgi.",
-   "veri": "Teslimat Cuma.",
-   "sonuc": "Cuma.",
+   "ilke": "Mesajdaki üç günden 'arrive' fiiliyle kullanılanı aranır.",
+   "veri": "Pazartesi sipariş, çarşamba kargoya veriliş, 'They will arrive on Friday.'",
+   "sonuc": "Paket cuma günü gelecek.",
    "celdiriciler": {
-    "A": "Sipariş günü.",
-    "B": "Kargoya veriliş.",
-    "C": "Yok."
+    "A": "Siparişin verildiği günü teslim günü sanır.",
+    "B": "'Sent' ile 'arrive' fiillerini karıştırır; o gün kargoya verilmiş.",
+    "C": "Kargodan bir gün sonra geleceğini varsayar, mesajı okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/10.png",
    "cizim": {
     "tur": "ekran",
@@ -361,7 +374,8 @@
     "tarif": "Ali'nin telefonunda mağaza sohbeti: pazartesi sipariş, çarşamba kargo, cuma teslim.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -376,22 +390,23 @@
    "kok_tipi": "olumlu",
    "kok": "Zeynep reads a short text about Wikipedia for her research homework:\n\"Wikipedia started in 2001. Anyone can write or change its articles. Today, it has more than 60 million articles in over 300 languages. It is free and has no advertisements.\"\n\n**Which of the following is TRUE according to the text?**",
    "secenekler": [
-    "Wikipedia started in 2010, and only experts can write articles.",
-    "You have to pay to read Wikipedia articles.",
+    "Wikipedia started in 2001, and only experts write in it.",
+    "Wikipedia has more than 300 million articles today.",
     "Wikipedia has articles in more than 300 languages.",
-    "Wikipedia shows a lot of advertisements to its users."
+    "Wikipedia is free because it shows advertisements."
    ],
    "cevap": "C",
-   "ilke": "Doğru bilgi.",
-   "veri": "300+ dil.",
-   "sonuc": "Doğru seçenek.",
+   "ilke": "Her seçenek metindeki sayı ve ifadeyle tek tek karşılaştırılır.",
+   "veri": "2001; herkes yazabilir; 60 milyondan çok madde; 300'den çok dil; ücretsiz, reklamsız.",
+   "sonuc": "Metne uyan cümle C'dir.",
    "celdiriciler": {
-    "A": "2001; herkes yazabilir.",
-    "B": "Ücretsiz.",
-    "D": "Reklam yok."
+    "A": "Yılı doğru bulur, 'anyone can write' bilgisini atlar.",
+    "B": "Dil sayısı ile madde sayısını karıştırır.",
+    "D": "'Free' bilgisini bulur, 'no advertisements' ifadesini tersine çevirir."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -404,32 +419,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In a survey, Kerem's school asked students what they use the Internet for, and the results are on a chart in the school newspaper.\n\n**What percentage of students use the Internet for MUSIC?**",
+   "kok": "Kerem's phone company gives him 20 GB of Internet every month. On the last day of the month, he looks at the graph on his phone and reads this message:\n\"Your new 20 GB will start tomorrow. We will also add the GB that you didn't use this month.\"\n\n**How much Internet will Kerem have tomorrow?**",
    "secenekler": [
-    "15%",
-    "50%",
-    "35%",
-    "100%"
+    "24 GB, because he didn't use 4 GB this month.",
+    "20 GB, because he gets the same amount every month.",
+    "36 GB, because he used 16 GB this month.",
+    "32 GB, because he used 8 GB for videos."
    ],
    "cevap": "A",
-   "ilke": "Grafikten yüzde.",
-   "veri": "Ödev 50, oyun 35, müzik 15.",
-   "sonuc": "15%.",
+   "ilke": "İletideki kural (artan miktar yeni aya eklenir) grafikteki veriyle birleştirilir.",
+   "veri": "Kullanılan: 8 + 5 + 2 + 1 = 16 GB; kullanılmayan: 20 − 16 = 4 GB; yeni hak: 20 GB.",
+   "sonuc": "Yarın 20 + 4 = 24 GB interneti olacak.",
    "celdiriciler": {
-    "B": "Ödev.",
-    "C": "Oyun.",
-    "D": "Tümü."
+    "B": "Grafiği okur ama iletideki 'We will also add' cümlesini atlar.",
+    "C": "'Didn't use' yerine kullandığı 16 GB'ı yeni hakka ekler.",
+    "D": "Yalnız video sütununa bakar: 20 − 8 = 12 GB'ı artan sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
     "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı pasta: ödev %50, oyun %35, müzik %15.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Her iş için kullanılan miktar yalnız grafiktedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "telefonun aylık interneti",
+   "gorsel_islev": "Her iş için kullanılan miktar yalnız grafiktedir."
   },
   {
    "no": 13,
@@ -447,19 +465,20 @@
     "Twelve",
     "Eighteen",
     "Thirty",
-    "Six"
+    "Forty-two"
    ],
    "cevap": "B",
-   "ilke": "Sayısal bilgi.",
-   "veri": "12 + 18 = 30.",
-   "sonuc": "On sekiz.",
+   "ilke": "Metindeki üç sayıdan 'joined this year' ile kullanılan aranır.",
+   "veri": "Geçen yıl 12 üye; 'This year, 18 more students joined'; toplam 30.",
+   "sonuc": "Bu yıl on sekiz öğrenci katıldı.",
    "celdiriciler": {
-    "A": "Başlangıç.",
-    "C": "Toplam.",
-    "D": "Yok."
+    "A": "Kulübün geçen yılki üye sayısını alır.",
+    "C": "Şimdiki toplam üye sayısını yeni katılanlar sanır.",
+    "D": "Metindeki sayıları (12 + 30) gereksiz yere toplar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -480,16 +499,16 @@
     "At 10 a.m."
    ],
    "cevap": "A",
-   "ilke": "Konuşmadan bilgi.",
-   "veri": "Cmt 10–2.",
-   "sonuc": "Saat 2.",
+   "ilke": "Gün ve 'close' sözcüğü birlikte aranır.",
+   "veri": "Hafta içi 9–18; cumartesi 10–14.",
+   "sonuc": "Cumartesi günü salon saat 14.00'te (2 p.m.) kapanır.",
    "celdiriciler": {
-    "B": "Hafta içi.",
-    "C": "Açılış.",
-    "D": "Cumartesi açılış."
+    "B": "Hafta içi kapanış saatini cumartesi için de geçerli sayar.",
+    "C": "Hafta içi açılış saatini alır; hem gün hem işlem yanlış.",
+    "D": "Cumartesi satırını bulur ama açılış saatini okur."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/14.png",
    "cizim": {
     "tur": "resim",
@@ -497,7 +516,8 @@
     "tarif": "Defne kütüphaneyi arıyor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -512,22 +532,22 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem is opening an account on the school website. Before he chooses a password, he reads the rules on the screen.\n\n**Which password follows ALL the rules on the screen?**",
    "secenekler": [
-    "moon2026",
+    "moonlight26",
     "Moonlight",
     "Moon2026",
     "Mo26"
    ],
    "cevap": "C",
-   "ilke": "Kurallara göre seçim.",
-   "veri": "8+ karakter, büyük harf, sayı.",
-   "sonuc": "Moon2026.",
+   "ilke": "Seçilen şifre ekrandaki üç kuralın hepsine uymalıdır.",
+   "veri": "En az 8 karakter, bir büyük harf, bir rakam. Moon2026: 8 karakter, M, 2026.",
+   "sonuc": "Kurallara uyan şifre Moon2026'dır.",
    "celdiriciler": {
-    "A": "Büyük harf yok.",
-    "B": "Sayı yok.",
-    "D": "8 karakterden kısa."
+    "A": "Uzunluğu ve rakamı denetler, büyük harf olmadığını görmez.",
+    "B": "Uzunluğu ve büyük harfi denetler, rakam olmadığını görmez.",
+    "D": "Büyük harf ve rakamı görür, yalnız dört karakter olduğunu atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/15.png",
    "cizim": {
     "tur": "ekran",
@@ -535,7 +555,8 @@
     "tarif": "Ekranda şifre kuralları: en az 8 karakter, 1 büyük harf, 1 rakam (SI2 tekrarından ayrıştı).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -544,36 +565,39 @@
    "ogrenme_ciktisi": "E8.5.R2 Students will be able to find specific information about the Internet in various texts.",
    "beceri": "bilgi tarama",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A library website has an advertisement for a reading competition:\n\"Join our online reading competition and win a free E-READER! Read ten e-books before June.\"\n\n**Which of pictures A–D shows the prize?**",
+   "kok": "Mert reads this text for his technology homework, and then he fills in the fact card:\n\"In 1991, scientists at Cambridge University put a camera in front of their coffee machine. They wanted to see from their desks if there was any coffee. In 1993, people all over the world could watch it on the Web. The scientists turned the camera off in 2001.\"\n\n**In which line of the card is there a mistake?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Line 1",
+    "Line 2",
+    "Line 3",
+    "Line 4"
    ],
    "cevap": "D",
-   "ilke": "Ödül bilgisi.",
-   "veri": "E-okuyucu.",
-   "sonuc": "E-okuyucu (D).",
+   "ilke": "Karttaki her satır metindeki bilgiyle tek tek karşılaştırılır.",
+   "veri": "Metin: Cambridge, coffee machine, Web'de 1993, kapanış 2001. Kart 4: 1991.",
+   "sonuc": "1991 başlangıç yılıdır; yanlış olan 4. satırdır.",
    "celdiriciler": {
-    "A": "Bisiklet değil.",
-    "B": "Top değil.",
-    "C": "Gitar değil."
+    "A": "Üniversitenin kent adını değil ülke adını bekler; metinde Cambridge yazıyor.",
+    "B": "Bilginin garip olması nedeniyle yanlış olduğunu düşünür.",
+    "C": "1991 ile 1993'ü karıştırır; Web'e 1993'te açıldı."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/16.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T16.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: bisiklet, top, gitar, tablet.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Mert'in yazdığı bilgiler yalnız karttadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "ilk web kamerası",
+   "gorsel_islev": "Mert'in yazdığı bilgiler yalnız karttadır."
   },
   {
    "no": 17,
@@ -588,22 +612,23 @@
    "kok_tipi": "olumlu",
    "kok": "On Tuesday evening, all students in 8/B get this e-mail from their classmate:\nFrom: zeynep.yildiz@mail.com\nTo: class8b@school.com\nSubject: Science project\n\"Hi everyone! Don't forget: we must upload our science projects to the school website by Thursday. — Zeynep\"\n\n**What must the students do by Thursday?**",
    "secenekler": [
-    "Send Zeynep an e-mail",
-    "Upload their science projects",
-    "Buy a new computer",
-    "Visit the science museum"
+    "Send their projects to Zeynep by e-mail",
+    "Upload their projects to the school website",
+    "Download a project from the school website",
+    "Choose a topic for their science projects"
    ],
    "cevap": "B",
-   "ilke": "E-postadan bilgi.",
-   "veri": "Proje yükleme.",
-   "sonuc": "Yükleme.",
+   "ilke": "E-postadaki görev, 'must' ile kurulan cümlede ve son tarihle birlikte verilir.",
+   "veri": "'We must upload our science projects to the school website by Thursday.'",
+   "sonuc": "Öğrenciler projelerini siteye yüklemelidir.",
    "celdiriciler": {
-    "A": "İstenmiyor.",
-    "C": "Yok.",
-    "D": "Yok."
+    "A": "E-postayı yazan kişiyi projeleri toplayan kişi sanır.",
+    "C": "'Upload' ile 'download' sözcüklerini karıştırır.",
+    "D": "'Project' sözcüğünü bulur; iş konu seçmek değil teslim etmektir."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -624,16 +649,16 @@
     "It's free."
    ],
    "cevap": "D",
-   "ilke": "Tarama: fiyat.",
-   "veri": "Price: FREE.",
-   "sonuc": "Ücretsiz.",
+   "ilke": "Uygulama kartında fiyat 'Price' satırındadır; öteki sayılar başka bilgiler verir.",
+   "veri": "Rating 4.5 / 5, Size 50 MB, Age 10+, Price FREE.",
+   "sonuc": "Uygulama ücretsizdir.",
    "celdiriciler": {
-    "A": "Puan.",
-    "B": "Boyut (MB).",
-    "C": "Yaş sınırı."
+    "A": "Beş üzerinden verilen puanı fiyat sanır.",
+    "B": "Uygulamanın boyutunu (50 MB) fiyat diye okur.",
+    "C": "Yaş sınırını (10+) fiyat diye okur."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/18.png",
    "cizim": {
     "tur": "ekran",
@@ -641,7 +666,8 @@
     "tarif": "Uygulama mağazası kartı: puan 4.5, 50 MB, 10+, ücretsiz.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -662,16 +688,17 @@
     "What do people need to sign up for the free Wi-Fi?"
    ],
    "cevap": "A",
-   "ilke": "Metinde olmayan bilgi.",
-   "veri": "Hız yok.",
-   "sonuc": "Hız sorusu.",
+   "ilke": "Her soru için metinde yanıt aranır; yanıtı bulunmayan seçilir.",
+   "veri": "Yer: meydan ve park; saat: 7–23; gereken: telefon numarası. Hız bilgisi yok.",
+   "sonuc": "Yanıtlanamayan soru hız sorusudur.",
    "celdiriciler": {
-    "B": "Meydan ve park.",
-    "C": "23.00.",
-    "D": "Telefon numarası."
+    "B": "'Main square and the city park' bilgisini gözden kaçırır.",
+    "C": "Saat aralığının kapanış saatini de verdiğini fark etmez.",
+    "D": "'Sign up with your phone number' cümlesini atlar."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -680,36 +707,39 @@
    "ogrenme_ciktisi": "E8.5.R2 Students will be able to find specific information about the Internet in various texts.",
    "beceri": "bilgi tarama",
    "zorluk": "orta",
-   "uyaran": "ekran",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece is doing her homework on the computer in the evening when a reminder appears on the screen.\n\n**What time does Ece's video call with Grandma start, according to the reminder?**",
+   "kok": "Ece hasn't sent her history homework yet. On Friday afternoon, she gets this e-mail from her school.\n\n**What is the latest time that Ece can send her homework now?**",
    "secenekler": [
-    "At 7.20 p.m.",
-    "At 10 p.m.",
-    "At 7.30 p.m.",
-    "At 8 p.m."
+    "Friday, 10 p.m.",
+    "Friday, midnight",
+    "Saturday, 12 noon",
+    "Saturday, 1 a.m."
    ],
    "cevap": "C",
-   "ilke": "Ekrandan bilgi.",
-   "veri": "Başlangıç 7.30.",
-   "sonuc": "7.30.",
+   "ilke": "Değişen bilgi 'the new time' ifadesiyle verilir; eski saat geçersizdir.",
+   "veri": "Site cuma 22.00 – cumartesi 01.00 kapalı; yeni teslim saati cumartesi öğle.",
+   "sonuc": "Ece ödevini en geç cumartesi 12.00'de gönderebilir.",
    "celdiriciler": {
-    "A": "Şimdiki saat.",
-    "B": "Yok.",
-    "D": "Yok."
+    "A": "Sitenin kapanacağı saati son teslim saati sanır.",
+    "B": "Eski teslim saatini alır, değiştiğini okumaz.",
+    "D": "Sitenin yeniden açılacağı saati son teslim saati sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/20.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T20.png",
    "cizim": {
-    "tur": "ekran",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Salonda Ece ve bilgisayar; ekran kutusunda 19.20 hatırlatması, arama 19.30.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kapanış ve yeni teslim saatleri yalnız e-postadadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "ödev teslim saati değişikliği",
+   "gorsel_islev": "Kapanış ve yeni teslim saatleri yalnız e-postadadır."
   }
  ]
 }

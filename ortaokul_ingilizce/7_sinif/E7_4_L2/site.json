@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T01",
    "tip": "Görselli · görsel seçenek",
    "kalip": "Görselli · görsel seçenek",
@@ -29,24 +29,25 @@
     "D"
    ],
    "cevap": "C",
-   "ilke": "Ayırt edici özellik: uzun boyun.",
-   "veri": "giraffe → C.",
-   "sonuc": "C. Cevap C.",
+   "ilke": "'Tallest' en uzun boylu demektir; 'very long neck' bunu tek hayvana indirir.",
+   "veri": "A aslan, B fil, C zürafa, D kurt; uzun boyunlu olan yalnız C.",
+   "sonuc": "Rehberin anlattığı zürafa C resmindedir.",
    "celdiriciler": {
-    "A": "Aslan.",
-    "B": "Fil; en büyük kara hayvanı ama en uzun değil.",
-    "D": "Kurt."
+    "A": "'Animal in the world' deyince en tanınan hayvanı seçer; aslanın uzun boynu yoktur.",
+    "B": "'Tallest' ile 'biggest' sıfatını karıştırıp fili seçer.",
+    "D": "Boyun ipucunu atlayıp resimlerden birini tahmin eder; kurdun boynu kısadır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T02",
    "tip": "Görselli · görsel seçenek",
    "kalip": "Görselli · görsel seçenek",
@@ -67,88 +68,110 @@
    "veri": "Zone A lions – feeding 11.00; Zone B gazelles – 12.00; Zone C wolves – 14.00; Zone D storks – 15.00.",
    "sonuc": "Yeleli 'king of the jungle' aslandır; besleme 11.00 → Zone A.",
    "celdiriciler": {
-    "B": "Ceylanlar 12.00'de beslenir; yelesi yoktur.",
-    "C": "Kurtlar 14.00'te beslenir.",
-    "D": "Leylekler kuştur; 15.00'te beslenir."
+    "B": "Ceylanların besleme saati 12.00'dir; 'mane' sözcüğünün yele olduğunu bilmez.",
+    "C": "Kurdu yırtıcı olduğu için seçer; besleme saati 14.00'tür.",
+    "D": "Son bölgeyi seçer; leyleğin yelesi yoktur, saati 15.00'tir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T03",
    "tip": "Görselli · görsel seçenek",
    "kalip": "Görselli · görsel seçenek",
    "beceri": "hayvan adı",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In a nature quiz on the school radio, Ece reads a clue: <i>\"This animal has big eyes. It is awake at night and it eats mice.\"</i>\n\n**Which picture shows Ece's animal?**",
+   "kok": "The students voted for a new name for the school team. The graph is ready, but the names aren't on it. The PE teacher says: <i>\"The wolf has got the most votes. The bear is in last place. The eagle has got five more votes than the owl.\"</i>\n\n**Which animal is column L?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "the eagle",
+    "the owl",
+    "the wolf",
+    "the bear"
    ],
    "cevap": "A",
-   "ilke": "night, mice → owl.",
-   "veri": "owl → A.",
-   "sonuc": "A. Cevap A.",
+   "ilke": "Konuşmadaki karşılaştırmalar sütunların sayılarıyla eşleştirilir.",
+   "veri": "K 14, L 11, M 6, N 3. En çok: kurt K; sonuncu: ayı N; 11 − 6 = 5.",
+   "sonuc": "Baykuştan beş oy fazla alan kartal L sütunudur.",
    "celdiriciler": {
-    "B": "Ceylan ot yer.",
-    "C": "Leylek gündüz aktif.",
-    "D": "Karınca."
+    "B": "'Five more votes than the owl' cümlesinde fazla oyu baykuşun aldığını sanır.",
+    "C": "'The most votes' bilgisini en yüksek sütun yerine ortadaki sütunla eşler.",
+    "D": "'Last place' ifadesini kaçırır; en az oy N sütunundadır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
-   "gorsel": "gorseller/T03.png",
+   "gorsel": "gorseller/v3_T03.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "okul takımı maskotu oylaması",
+   "gorsel_islev": "Sütunların oy sayıları yalnız grafiktedir.",
+   "cizim": {
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sütunların oy sayıları yalnız grafiktedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T04",
    "tip": "Bağlam · dinleme",
    "kalip": "Bağlam · dinleme",
    "beceri": "ad tanıma",
    "zorluk": "kolay",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On a safari bus, the guide points out of the window and says: <i>\"Those animals with black and white stripes are zebras.\"</i>\n\n**Which animal does the guide talk about?**",
+   "kok": "Grandma is in a toy shop, and she wants to buy a toy animal for Kerem's birthday. She calls his mum. Mum says: <i>\"He has already got a lion and a panda, and he doesn't like snakes. Please don't pay more than 200 liras.\"</i>\n\n**Which toy animal should Grandma buy?**",
    "secenekler": [
-    "tiger",
-    "zebra",
-    "panda",
-    "penguin"
+    "the lion",
+    "the zebra",
+    "the giraffe",
+    "the snake"
    ],
    "cevap": "B",
-   "ilke": "Hayvan adı dinlenir.",
-   "veri": "'…are zebras.'",
-   "sonuc": "zebra. Cevap B.",
+   "ilke": "Doğru oyuncak üç koşulu birden sağlar: Kerem'de yok, sevmediği hayvan değil, 200 lirayı geçmiyor.",
+   "veri": "Aslan ve panda var; yılanı sevmiyor; zürafa 260 lira; zebra 180 lira.",
+   "sonuc": "Üç koşulu da sağlayan zebradır.",
    "celdiriciler": {
-    "A": "Kaplanın çizgileri turuncu-siyah; ad 'zebras'.",
-    "C": "Ad geçmiyor.",
-    "D": "Ad geçmiyor."
+    "A": "Fiyatı uygun bulur ama Kerem'de aslan olduğunu atlar.",
+    "C": "Kerem'de olmayan hayvanı seçer, 260 liranın sınırı aştığına bakmaz.",
+    "D": "En ucuz oyuncağı seçer, 'he doesn't like snakes' cümlesini kaçırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T04.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "oyuncakçıda telefon",
+   "gorsel_islev": "Oyuncakların fiyatı yalnız listededir.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Oyuncakların fiyatı yalnız listededir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T05",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -169,20 +192,22 @@
    "veri": "panda – black and white – bamboo; zebra – black and white – grass; penguin – black and white – fish; tiger – orange and black – meat.",
    "sonuc": "Siyah-beyaz ve bambu yiyen: panda. Cevap C.",
    "celdiriciler": {
-    "A": "Penguen siyah-beyaz ama balık yer.",
-    "B": "Zebra siyah-beyaz ama ot yer.",
-    "D": "Kaplan turuncu-siyahtır, et yer."
+    "A": "Yalnız renge bakar; penguen de siyah beyazdır ama balık yer.",
+    "B": "Rengi tutan ikinci hayvanı seçer; zebra bambu değil ot yer.",
+    "D": "Kaplanın çizgilerini düşünür; kaplan turuncu-siyahtır ve et yer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T06",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -203,20 +228,22 @@
    "veri": "Liste: monkeys ✓, bear ✓, snakes ✗, lions ✓, parrots ✓.",
    "sonuc": "Maymun, ayı ve aslan görüldü; yılan görülmedi. Cevap D.",
    "celdiriciler": {
-    "A": "Yılanı görmedi; ayı ve aslanı gördü.",
-    "B": "Yılanı görmedi.",
-    "C": "Yılanı görmedi; maymun ve ayı eksik."
+    "A": "'I didn't see any snakes' cümlesindeki olumsuzluğu kaçırır, yılanı ekler.",
+    "B": "Ayı ve aslanı doğru bulur, listedeki yılanın çarpı aldığını görmez.",
+    "C": "Duyduğu son iki hayvanı seçer; yılan görülmemiştir, maymun ve ayı eksiktir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T07",
    "tip": "Görselli · resim",
    "kalip": "Görselli · resim",
@@ -233,24 +260,25 @@
     "gazelle"
    ],
    "cevap": "B",
-   "ilke": "biggest → en iri hayvan.",
-   "veri": "Fil en iri.",
-   "sonuc": "Fil. Cevap B.",
+   "ilke": "'Biggest' sıfatı boyu değil bütün gövdenin büyüklüğünü karşılaştırır.",
+   "veri": "Fotoğrafta zürafa, fil, aslan ve ceylan var; zürafa en uzun, fil en iri olandır.",
+   "sonuc": "Ali'nin en sevdiği hayvan fildir.",
    "celdiriciler": {
-    "A": "En uzun ama en büyük değil.",
-    "C": "Daha küçük.",
-    "D": "Daha küçük."
+    "A": "'Biggest' sözcüğünü 'tallest' sanır ve en uzun hayvanı seçer.",
+    "C": "Aslanı 'en güçlü' diye düşünür; fotoğrafta filden çok daha küçüktür.",
+    "D": "Sıfatı bilmediği için en öndeki hayvana yönelir; ceylan en küçüktür."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T07.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T08",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -271,54 +299,66 @@
    "veri": "elephant – long trunk ✓, big ears ✓, long neck ✗; giraffe – ✗ ✗ ✓; rabbit – ✗ ✓ ✗; wolf – ✗ ✗ ✗.",
    "sonuc": "Hem hortumu hem büyük kulakları olan: fil. Cevap A.",
    "celdiriciler": {
-    "B": "Zürafanın uzun boynu var; hortumu yok.",
-    "C": "Tavşanın büyük kulakları var ama hortumu yok.",
-    "D": "Kurtta iki özellik de yok."
+    "B": "'Long trunk' ile 'long neck' özelliklerini karıştırıp zürafayı seçer.",
+    "C": "Yalnız 'big ears' sütununa bakar; tavşanın hortumu yoktur.",
+    "D": "Tablodaki işaretleri okumadan seçer; kurtta iki özellik de yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T08.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T09",
    "tip": "Bağlam · dinleme",
    "kalip": "Bağlam · dinleme",
    "beceri": "tarif",
    "zorluk": "orta",
-   "uyaran": "kart",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On a night walk in the mountains, the guide stops and says: <i>\"These animals live in packs. They howl at the moon.\"</i>\n\n**Which animal is the guide talking about, according to the animal cards?**",
+   "kok": "You are on the zoo train. The driver says: <i>\"We passed the elephants ten minutes ago. Now we are coming to the zebras. After the zebras, you will see the monkeys. The crocodiles are at the last stop.\"</i>\n\n**Which animals are at Stop 4?**",
    "secenekler": [
-    "owl",
-    "wolf",
-    "giraffe",
-    "butterfly"
+    "the zebras",
+    "the monkeys",
+    "the crocodiles",
+    "the elephants"
    ],
    "cevap": "B",
-   "ilke": "'Packs' ve 'howl' ipuçları kartlardaki grup ve ses bilgileriyle eşleştirilir.",
-   "veri": "owl – alone – hoots; wolf – packs – howls; giraffe – herds – hums quietly; butterfly – alone – no sound.",
-   "sonuc": "Sürü (pack) hâlinde yaşayan ve uluyan: kurt. Cevap B.",
+   "ilke": "Trenin yeri çizelgeden bulunur, hayvanlar 'now', 'after' ve 'last' sözcükleriyle duraklara yerleştirilir.",
+   "veri": "2: filler (geçildi), 3: zebralar (şimdi), 4: maymunlar (zebralardan sonra), 5: timsahlar (son).",
+   "sonuc": "Stop 4'te maymunlar vardır.",
    "celdiriciler": {
-    "A": "Baykuş yalnız yaşar ve öter.",
-    "C": "Zürafalar sürü (herd) hâlinde yaşar ama ulumaz.",
-    "D": "Kelebek ses çıkarmaz."
+    "A": "Treni 4. durağa yaklaşıyor sanır; sıradaki durak 3. duraktır.",
+    "C": "'Last stop' ifadesini 4. durak sayar; son durak 5'tir.",
+    "D": "'Passed' sözcüğünü bilmez, fillerin ileride olduğunu düşünür."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
-   "gorsel": "gorseller/T09.png",
+   "gorsel": "gorseller/v3_T09.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "safari treni duyurusu",
+   "gorsel_islev": "Trenin hangi durakta olduğu yalnız çizelgede görülür.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Trenin hangi durakta olduğu yalnız çizelgede görülür.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T10",
    "tip": "Görselli · ızgara",
    "kalip": "Görselli · ızgara",
@@ -339,54 +379,66 @@
    "veri": "E serçe, F tavuk, G leylek, H baykuş.",
    "sonuc": "Sonbaharda Afrika'ya göç eden leylek: G. Cevap C.",
    "celdiriciler": {
-    "A": "Serçe göç etmez.",
-    "B": "Tavuk uçup göç etmez.",
-    "D": "Baykuş göç etmez."
+    "A": "Serçeyi köyde sık gördüğü için seçer; serçe kışın da Türkiye'dedir.",
+    "B": "Kuş olduğu için tavuğu seçer; tavuk uzun yol uçamaz.",
+    "D": "Gece uçan baykuşu göçmen sanır; baykuş Afrika'ya göç etmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T10.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T11",
    "tip": "Bağlam · olumsuz kök",
    "kalip": "Bağlam · olumsuz kök",
    "beceri": "liste",
    "zorluk": "orta",
-   "uyaran": "tabela",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "At the entrance of Yedigöller Forest, a ranger reads the sign to a group of students.\n\n**Which animal is NOT on the sign?**",
+   "kok": "Can sends a photo of his poster to his science teacher. She answers with a voice message: <i>\"Great work, Can! The polar bear, the seal and the arctic fox are all right. Look at the two birds again. One of them doesn't live in the north; it lives near the South Pole.\"</i>\n\n**Which animal should Can take off his poster?**",
    "secenekler": [
-    "bear",
-    "fox",
-    "owl",
-    "dolphin"
+    "the snowy owl",
+    "the seal",
+    "the arctic fox",
+    "the penguin"
    ],
    "cevap": "D",
-   "ilke": "Olumsuz kökte tabeladaki liste seçeneklerle karşılaştırılır.",
-   "veri": "Tabela: deer, brown bears, foxes, owls, woodpeckers.",
-   "sonuc": "Yunus listede yoktur (ormanda yaşamaz). Cevap D.",
+   "ilke": "Önce posterdeki kuşlar ayrılır, sonra 'near the South Pole' ipucuyla yanlış olan bulunur.",
+   "veri": "Posterdeki kuşlar: snowy owl ve penguin. Penguen güneyde, kar baykuşu kuzeyde yaşar.",
+   "sonuc": "Can pengueni posterden çıkarmalıdır.",
    "celdiriciler": {
-    "A": "Bozayı tabelada vardır.",
-    "B": "Tilki tabelada vardır.",
-    "C": "Baykuş tabelada vardır."
+    "A": "İki kuştan birinin yanlış olduğunu anlar, güneyde yaşayanı karıştırır.",
+    "B": "Fokun kuş olmadığını düşünmez; öğretmen onun doğru olduğunu söyler.",
+    "C": "'Are all right' cümlesini kaçırır; tilki öğretmenin doğru dediği hayvandır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
-   "gorsel": "gorseller/T11.png",
+   "gorsel": "gorseller/v3_T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "Kutup posteri düzeltmesi",
+   "gorsel_islev": "Posterdeki iki kuşun hangileri olduğu yalnız görseldedir.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Posterdeki iki kuşun hangileri olduğu yalnız görseldedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T12",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -403,24 +455,25 @@
     "elephant"
    ],
    "cevap": "A",
-   "ilke": "Karşılaştırma + grafik.",
-   "veri": "gazelle 90 > ? > elephant 40; king.",
-   "sonuc": "Aslan. Cevap A.",
+   "ilke": "İki karşılaştırma bir aralık verir: ceylandan yavaş, filden hızlı.",
+   "veri": "Grafik: çita 110, ceylan 90, aslan 80, fil 40 km/h; aralıkta yalnız aslan var.",
+   "sonuc": "Rehber aslanı anlatıyor.",
    "celdiriciler": {
-    "B": "En hızlı; ceylandan da hızlı.",
-    "C": "Karşılaştırılan hayvan.",
-    "D": "En yavaş."
+    "B": "'King' sözcüğünü en hızlı hayvan diye yorumlar; çita ceylandan da hızlıdır.",
+    "C": "Karşılaştırmada adı geçen ceylanı cevap sanır.",
+    "D": "'Faster than an elephant' ifadesindeki fili cevap sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T12.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T13",
    "tip": "Görselli · eşleştirme",
    "kalip": "Görselli · eşleştirme",
@@ -441,20 +494,22 @@
    "veri": "A arı, B leylek, C ceylan, D baykuş.",
    "sonuc": "1 arı A, 2 ceylan C, 3 leylek B, 4 baykuş D. Cevap B.",
    "celdiriciler": {
-    "A": "2 ve 3 yer değiştirmiş.",
-    "C": "1 ve 4 yer değiştirmiş.",
-    "D": "1 ve 3 yanlış."
+    "A": "'Runs very fast' ile 'long legs' ipuçlarını karıştırır, ceylan ile leyleği değiştirir.",
+    "C": "Küçük bal yapan böcek ile gece avlanan kuşu ters eşler.",
+    "D": "'Red beak' ifadesini bilmez; arıyla leyleğin yerini değiştirir."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T13.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T14",
    "tip": "Bağlam · kategori",
    "kalip": "Bağlam · kategori",
@@ -463,32 +518,35 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A documentary presenter talks about meat eaters: <i>\"Lions, tigers, wolves and ______ eat meat.\"</i>\n\n**Which animal completes the presenter's list?**",
+   "kok": "Four people call the wild animal hospital today, and they all hear this message: <i>\"Hello. We are sorry, but our bird rooms are full this week. We can't look after snakes or lizards. You can bring other small wild animals to us every day before six.\"</i>\n\n**Which animal can the hospital take today?**",
    "secenekler": [
-    "pandas",
-    "giraffes",
-    "elephants",
-    "eagles"
+    "an eagle",
+    "a snake",
+    "an owl",
+    "a hedgehog"
    ],
    "cevap": "D",
-   "ilke": "Etçil hayvanlar grubu.",
-   "veri": "Kartal etçildir.",
-   "sonuc": "eagles. Cevap D.",
+   "ilke": "Mesajdaki 'birds', 'snakes' ve 'lizards' grupları elenir; kalan küçük yaban hayvanı kabul edilir.",
+   "veri": "Kartal ve baykuş kuştur, odalar dolu; yılan kabul edilmiyor; kirpi küçük bir yaban hayvanıdır.",
+   "sonuc": "Hastane bugün yalnız kirpiyi alabilir.",
    "celdiriciler": {
-    "A": "Bambu yer.",
-    "B": "Yaprak yer.",
-    "C": "Bitki yer."
+    "A": "'Bird rooms are full' cümlesini duyar ama kartalın kuş olduğunu düşünmez.",
+    "B": "'Can't look after' ifadesindeki olumsuzluğu kaçırır.",
+    "C": "Baykuşu gece hayvanı diye ayırır; baykuş da kuştur ve odalar doludur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "yaban hayatı yardım hattı"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T15",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -509,54 +567,66 @@
    "veri": "Kart: kangaroo – has a pocket for its baby, jumps up to 9 metres; koala – eats leaves, sleeps 20 hours a day.",
    "sonuc": "Keseli ve zıplayan Avustralya hayvanı: kanguru. Cevap A.",
    "celdiriciler": {
-    "B": "Maymunun kesesi yoktur.",
-    "C": "Tavşan zıplar ama kesesi yoktur ve Avustralya'ya özgü değildir.",
-    "D": "Kurbağa zıplar ama kesesi yoktur."
+    "B": "'Jumps' ipucunu maymunla eşler; maymunun cebi (kesesi) yoktur.",
+    "C": "Tavşan da zıplar ama kesesi yoktur; 'pocket' ipucunu atlar.",
+    "D": "Yalnız zıplama bilgisini kullanır; kurbağanın kesesi yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T15.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T16",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
    "beceri": "kart",
    "zorluk": "orta",
-   "uyaran": "kart",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In a science quiz, the teacher shows a mystery animal card and says: <i>\"I'm talking about the animals on the card. They are the biggest animals on land.\"</i>\n\n**What are they?**",
+   "kok": "In a listening game, Ms. Aydın says the name of an animal, and the students make a move. The table shows the first eight words of the game. Now Ms. Aydın says: <i>\"Ostriches!\"</i>\n\n**What should the students do?**",
    "secenekler": [
-    "giraffes",
-    "lions",
-    "whales",
-    "elephants"
+    "clap their hands",
+    "touch their noses",
+    "sit down",
+    "open their arms"
    ],
    "cevap": "D",
-   "ilke": "Karttaki ağırlık, besin ve yaşam yeri bilgileri 'en büyük kara hayvanı' ipucuyla birleştirilir.",
-   "veri": "Kart: up to 6,000 kg · about 150 kg of plants a day · Africa and Asia · the biggest animals on land.",
-   "sonuc": "Afrika ve Asya'da yaşayan en büyük kara hayvanı: fil. Cevap D.",
+   "ilke": "Her hareketin hangi hayvan grubunu gösterdiği örneklerden çıkarılır, yeni hayvan bu gruba yerleştirilir.",
+   "veri": "Kollarını aç: eagles, penguins (kuşlar). Alkış: lions, wolves. Burun: whales, sharks. Otur: snakes, lizards.",
+   "sonuc": "Devekuşu da penguen gibi uçamayan bir kuştur; öğrenciler kollarını açar.",
    "celdiriciler": {
-    "A": "Zürafa en uzun hayvandır, en büyük değil.",
-    "B": "Aslan et yer; bitkiyle beslenmez.",
-    "C": "Balina denizde yaşar; karada değil."
+    "A": "Devekuşunun hızlı koştuğunu bilir ve onu dört ayaklı hayvanlarla bir tutar.",
+    "B": "Grupların kuralını bulmadan seçer; bu hareket deniz hayvanları içindir.",
+    "C": "Devekuşu uçamadığı için yerdeki hayvanlar grubuna koyar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
-   "gorsel": "gorseller/T16.png",
+   "gorsel": "gorseller/v3_T16.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "sınıfta hareket oyunu",
+   "gorsel_islev": "Kural yalnız tablodaki örneklerden çıkarılabilir.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kural yalnız tablodaki örneklerden çıkarılabilir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T17",
    "tip": "Bağlam · dinleme",
    "kalip": "Bağlam · dinleme",
@@ -573,24 +643,25 @@
     "a penguin"
    ],
    "cevap": "B",
-   "ilke": "Bilmece ipuçları.",
-   "veri": "not a bird, flies, upside down, caves.",
-   "sonuc": "Yarasa. Cevap B.",
+   "ilke": "Bilmecede bütün ipuçları aynı hayvanda birleşmelidir.",
+   "veri": "Kuş değil ama uçuyor; gündüz mağarada baş aşağı uyuyor. Bu özelliklerin hepsi yarasada var.",
+   "sonuc": "Sunucu yarasayı (a bat) anlatıyor.",
    "celdiriciler": {
-    "A": "Baykuş kuştur.",
-    "C": "Mağarada baş aşağı uyumaz.",
-    "D": "Uçamaz."
+    "A": "'I can fly' ipucuna bakıp baykuşu seçer; bilmece 'I am not a bird' der.",
+    "C": "Kuş olmayan uçan hayvan olarak kelebeği düşünür; 'caves' ipucunu atlar.",
+    "D": "Uçma ipucunu tersine çevirir; penguen kuştur ve uçamaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T18",
    "tip": "Uzun şıklı · dinleme",
    "kalip": "Uzun şıklı · dinleme",
@@ -607,58 +678,62 @@
     "polar bears and penguins"
    ],
    "cevap": "D",
-   "ilke": "Zaman ifadesi (next week) dikkate alınır.",
-   "veri": "Bugün: polar bears, penguins.",
-   "sonuc": "Kutup ayısı ve penguen. Cevap D.",
+   "ilke": "'Here are / there are' bugünkü hayvanları, 'next week' henüz gelmeyeni gösterir.",
+   "veri": "Bugün: 'polar bears' ve 'penguins'. Gelecek hafta: 'a new seal will come'.",
+   "sonuc": "Ziyaretçiler bugün kutup ayılarını ve penguenleri görebilir.",
    "celdiriciler": {
-    "A": "Fok gelecek hafta gelecek.",
-    "B": "Aslan yok.",
-    "C": "Fok henüz yok."
+    "A": "'Next week' ifadesini kaçırır; fok henüz gelmemiştir.",
+    "B": "'Cold places' bölümünü dinlemez; aslan soğuk yerde yaşamaz ve adı geçmez.",
+    "C": "Son duyduğu hayvanı seçer; fok gelecek hafta gelecektir."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T19",
    "tip": "Görselli · ızgara",
    "kalip": "Görselli · ızgara",
    "beceri": "ad",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In a picture quiz, the teacher says: <i>\"Picture D shows an animal that lives in forests and looks like a big dog.\"</i>\n\n**What is the animal in picture D?**",
+   "kok": "Elif and Can are choosing animal costumes for the school play.\n\nElif: <i>Let's be wolves!</i>\nCan: <i>We can't. 7-B are wolves in their play. What about monkeys?</i>\nElif: <i>Monkeys need long tails, and we don't have time. We've all got brown coats at home. Let's be bears!</i>\nCan: <i>Good idea! Shall we have a fox too?</i>\nElif: <i>No, one kind of animal is enough.</i>\n\n**Which animals will be in Elif and Can's play?**",
    "secenekler": [
-    "a lion",
-    "a giraffe",
-    "a wolf",
-    "an owl"
+    "wolves",
+    "monkeys",
+    "bears",
+    "bears and a fox"
    ],
    "cevap": "C",
-   "ilke": "Tarif (ormanda yaşar, büyük köpeğe benzer) D resmindeki hayvanla doğrulanır.",
-   "veri": "A ceylan, B baykuş, C aslan, D kurt.",
-   "sonuc": "D resmi kurttur. Cevap C.",
+   "ilke": "Konuşmada her öneriye verilen yanıt izlenir; yalnız kabul edilen öneri sonuçtur.",
+   "veri": "Wolves → 'We can't'. Monkeys → zaman yok. Bears → 'Good idea!'. Fox → 'No'.",
+   "sonuc": "Oyunda ayılar olacak.",
    "celdiriciler": {
-    "A": "Aslan C resmindedir ve savanada yaşar.",
-    "B": "Zürafa resimlerde yoktur.",
-    "D": "Baykuş B resmindedir; kuştur."
+    "A": "İlk öneriyi sonuç sanır; Can bu öneriyi reddeder.",
+    "B": "Can'ın önerisini kabul edilmiş sayar; Elif uzun kuyruk için zaman olmadığını söyler.",
+    "D": "'Good idea!' cümlesini tilki için de geçerli sanır; Elif 'No' der."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
-   "gorsel": "gorseller/T19.png",
+   "gorsel": null,
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_L2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "okul oyunu kostümü"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4L2_T20",
    "tip": "Bağlam · ses",
    "kalip": "Bağlam · ses",
@@ -675,20 +750,21 @@
     "an elephant"
    ],
    "cevap": "C",
-   "ilke": "Ses-hayvan eşleşmesi.",
-   "veri": "'whoo-whoo' → owl.",
-   "sonuc": "Baykuş. Cevap C.",
+   "ilke": "Sesin türü ve geldiği yer birlikte değerlendirilir.",
+   "veri": "'Whoo-whoo' sesi ağaçtan geliyor; geceleri ağaçta böyle öten hayvan baykuştur.",
+   "sonuc": "Ses baykuşa aittir.",
    "celdiriciler": {
-    "A": "Kükrer.",
-    "B": "Ulur.",
-    "D": "Böğürür."
+    "A": "Ormanda en korkutucu hayvanı düşünür; aslan kükrer ve ağaçta durmaz.",
+    "B": "Gece sesi deyince kurdu seçer; kurt ulur ve ağaçta değil yerdedir.",
+    "D": "Sesi hortumla ilişkilendirir; fil ağaçta olamaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.L2 Students will be able to identify the names of wild animals in simple oral texts.",
    "gorsel": "gorseller/T20.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak"
+   "kaynak": "Program E7.4.L2 · Students will be able to identify the names of wild animals in simple oral texts. — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }

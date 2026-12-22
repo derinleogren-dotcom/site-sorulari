@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T01",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -33,54 +33,66 @@
    "veri": "Day 2 swam.",
    "sonuc": "She swam in the sea. Cevap B.",
    "celdiriciler": {
-    "A": "Day 3.",
-    "C": "Day 1.",
-    "D": "Day 4."
+    "A": "Çizelgede bir sonraki günü okur; müze üçüncü gündedir.",
+    "C": "Yolculuğun başladığı ilk günü okur.",
+    "D": "Çizelgenin son noktasını okur; dönüş dördüncü gündedir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen zaman çizelgesi",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T02",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
    "beceri": "sıralı anlatım",
    "zorluk": "orta",
-   "uyaran": "zaman çizelgesi",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem shows his classmates a timeline of his holiday in Trabzon.\n\n**Which sentence describes Kerem's holiday correctly?**",
+   "kok": "Kerem's drone had its first flight yesterday. The drone's program drew a graph of the flight. Kerem describes it to his friend.\n\n**Which sentence describes the flight?**",
    "secenekler": [
-    "First he visited Uzungöl, then he arrived by bus.",
-    "He visits his grandparents in Trabzon every summer.",
-    "He arrived by plane and visited a zoo.",
-    "First he arrived by bus, then he visited Uzungöl and ate fish in a restaurant."
+    "It went up, came down and then went up again.",
+    "It stayed on the ground and then went up slowly.",
+    "It went up slowly and never came down again.",
+    "It went up, stayed at the same height and came down."
    ],
    "cevap": "D",
-   "ilke": "Olayların sırası ve ulaşım aracı çizelgeyle karşılaştırılır; zaman (geçmiş) da kontrol edilir.",
-   "veri": "Çizelge: Day 1 arrived by bus; Day 2 visited Uzungöl; Day 3 ate fish in a restaurant; Day 4 came back home.",
-   "sonuc": "Sıra ve araç doğru olan D.",
+   "ilke": "Grafikte çizginin yönü hareketi anlatır: yukarı, düz, aşağı.",
+   "veri": "0, 20, 40, 40, 40, 10, 0 metre.",
+   "sonuc": "Drone yükselmiş, aynı yükseklikte kalmış ve inmiştir.",
    "celdiriciler": {
-    "A": "Sıra ters.",
-    "B": "Geniş zaman; alışkanlık bildirir.",
-    "C": "Otobüsle geldi; hayvanat bahçesi yok."
+    "A": "Düz çizgiyi inip çıkma sanır; ikinci bir yükseliş yoktur.",
+    "B": "Çizginin başındaki sıfırı uzun bir bekleyiş sanır.",
+    "C": "Son iki noktayı okumaz; yükseklik yeniden sıfır olur."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
-   "gorsel": "gorseller/T02.png",
+   "gorsel": "gorseller/v3_T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "drone uçuşu",
+   "gorsel_islev": "Uçuşun yüksekliği yalnız çizgi grafikte görülür.",
+   "cizim": {
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Uçuşun yüksekliği yalnız çizgi grafikte görülür.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T03",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -101,20 +113,22 @@
    "veri": "Çizelge: Day 1 travelled by train; Day 2 visited a museum; Day 3 swam in the sea; Day 5 came back home.",
    "sonuc": "Eve Day 5'te döndü. Cevap D.",
    "celdiriciler": {
-    "A": "Trenle gitti; doğru.",
-    "B": "Day 3'te yüzdü; doğru.",
-    "C": "Day 2'de müze; doğru."
+    "A": "'Travelled' sözcüğünü çizelgede bulamaz; ilk günde tren yazılıdır.",
+    "B": "Müze gününü deniz günüyle karıştırır; üçüncü günde yüzmüştür.",
+    "C": "Cümlede gün yazmadığı için yanlış sayar; müze ikinci gündedir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T04",
    "tip": "Görselli · günlük",
    "kalip": "Görselli · günlük",
@@ -131,58 +145,70 @@
     "He had breakfast."
    ],
    "cevap": "C",
-   "ilke": "Tablodaki 15.00 satırı okunur.",
-   "veri": "15.00 cartoon.",
-   "sonuc": "He watched a cartoon. Cevap C.",
+   "ilke": "'Three o'clock' öğleden sonra 15.00 demektir ve günlükte bu satır aranır.",
+   "veri": "Günlük: 15.00 cartoon.",
+   "sonuc": "Ali saat üçte çizgi film izlemiştir.",
    "celdiriciler": {
-    "A": "20.00.",
-    "B": "11.00.",
-    "D": "09.00."
+    "A": "Günün son satırını okur; kitap 20.00'dedir.",
+    "B": "Sabah 11.00 satırını okur; soru öğleden sonrayı soruyor.",
+    "D": "Günlüğün ilk satırını okur; kahvaltı 09.00'dadır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen veri tablosu",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T05",
    "tip": "Görselli · günlük",
    "kalip": "Görselli · günlük",
    "beceri": "before/after",
    "zorluk": "orta",
-   "uyaran": "günlük",
+   "uyaran": "kart",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Selin's diary page for Saturday is on the classroom wall.\n\n**What did Selin do just before she watched a cartoon?**",
+   "kok": "Nobody was at home between nine and ten, but the kitchen changed. Selin describes what happened with the help of her two notes.\n\n**Which sentence is probably true?**",
    "secenekler": [
-    "She read a book.",
-    "She went to school.",
-    "She played football in the park.",
-    "She watched the news."
+    "The cat slept on the chair for an hour.",
+    "Mum cooked the fish and washed the glass.",
+    "The cat ate the fish and pushed the glass.",
+    "The dog opened the door and took the fish."
    ],
    "cevap": "C",
-   "ilke": "'just before' çizgi filmden hemen önceki satırı ister.",
-   "veri": "Günlük: 08.30 had breakfast; 10.00 went to the library; 14.00 played football in the park; 16.00 watched a cartoon; 21.00 read a book.",
-   "sonuc": "16.00'dan hemen önce 14.00: played football in the park. Cevap C.",
+   "ilke": "İki not karşılaştırılır; her değişiklik evde bulunan tek canlıyla açıklanır.",
+   "veri": "Dokuzda balık tabakta, bardak masada. Onda tabak boş, bardak yerde, kedi masada.",
+   "sonuc": "Balığı yiyen ve bardağı düşüren büyük olasılıkla kedidir.",
    "celdiriciler": {
-    "A": "Kitabı çizgi filmden sonra okudu.",
-    "B": "Cumartesi okul yok; kütüphaneye gitti.",
-    "D": "Haber izlemedi."
+    "A": "Yalnız dokuzdaki notu okur; onda kedi masadadır.",
+    "B": "Balığın yok olmasını yemek yapmakla açıklar; evde kimse yoktu.",
+    "D": "Kendi tahminini ekler; notlarda köpekten söz edilmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
-   "gorsel": "gorseller/T05.png",
+   "gorsel": "gorseller/v3_T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "mutfakta bir saat",
+   "gorsel_islev": "Mutfağın dokuzdaki ve ondaki hâli yalnız notlarda yazılıdır.",
+   "cizim": {
+    "tur": "kart",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Mutfağın dokuzdaki ve ondaki hâli yalnız notlarda yazılıdır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T06",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -203,88 +229,96 @@
    "veri": "Çizelge: 10.30 watched a cartoon; 12.00 visited Grandma; 16.00 watched a documentary about whales; 21.30 went to bed.",
    "sonuc": "Sabah çizgi film, öğleden sonra belgesel. Cevap B.",
    "celdiriciler": {
-    "A": "Ters.",
-    "C": "Geçmiş anlatılmalı.",
-    "D": "21.00."
+    "A": "İki programın yerini değiştirir; belgesel öğleden sonradır.",
+    "C": "Çizgi filmi doğru bulur ama her sabahki alışkanlığı anlatır.",
+    "D": "'In the morning' ifadesini gecenin geç saatiyle karıştırır; uyku 21.30'dadır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T07",
    "tip": "Bağlam · fiil",
    "kalip": "Bağlam · fiil",
    "beceri": "geçmiş fiil",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On Monday morning, Can tells his friends about a film.\n\n**Can:** <i>Last night, I ______ a great film on TV. It ______ about a brave dog.</i>\n\n**Which words complete Can's sentences?**",
+   "kok": "Can tells his friends about Saturday night, but one sentence is missing.\n\n<i>\"We came out of the theatre very late. The last bus left at eleven, and we missed it. ______ We got home at midnight, and my feet hurt!\"</i>\n\n**Which sentence completes Can's story?**",
    "secenekler": [
-    "watch / is",
-    "watched / is",
-    "watching / was",
-    "watched / was"
+    "The bus was full, so we stood.",
+    "The play was long, so we slept.",
+    "Dad drove fast, so we got home early.",
+    "There were no taxis, so we walked."
    ],
    "cevap": "D",
-   "ilke": "Geçmiş zaman + was.",
-   "veri": "Last night.",
-   "sonuc": "watched / was. Cevap D.",
+   "ilke": "Eksik cümle, önceki olayın sonucu ve sonraki olayın nedeni olmalıdır.",
+   "veri": "Önce: otobüs kaçtı. Sonra: gece yarısı varış ve ağrıyan ayaklar.",
+   "sonuc": "İkisini bağlayan olay eve yürümektir.",
    "celdiriciler": {
-    "A": "Last night.",
-    "B": "İkisi de geçmiş.",
-    "C": "Yapı eksik."
+    "A": "Ayakların acımasını ayakta durmaya bağlar; otobüsü kaçırdılar.",
+    "B": "Tiyatro ayrıntısına döner; eve nasıl gittiklerini anlatmaz.",
+    "C": "Eve gidişi anlatır ama gece yarısı varış ve ayak ağrısıyla çelişir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "kaçırılan son otobüs"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T08",
    "tip": "Bağlam · düzensiz fiil",
    "kalip": "Bağlam · düzensiz fiil",
    "beceri": "düzensiz fiil",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "After Elif's birthday party, her friends wrote sentences for the class blog. The teacher is checking them.\n\n**Which sentence on the blog is correct?**",
+   "kok": "A mountain climber wrote only short notes on a stormy day: <i>\"6.00 start. 7.00 storm! Stop. Tent. Hot tea. 10.00 sun. Go!\"</i> In the evening, she told her family about that morning.\n\n**Which sentence did she say?**",
    "secenekler": [
-    "We ate pizza and drank lemonade at the party.",
-    "We eated pizza and drinked lemonade at the party.",
-    "We eat pizza and drank lemonade yesterday.",
-    "We ate pizza and drinks lemonade at the party."
+    "We waited in the tent because of the storm.",
+    "We walked for four hours in the storm.",
+    "We started at ten because we got up late.",
+    "We drank tea and then the storm began."
    ],
    "cevap": "A",
-   "ilke": "Düzensiz fiiller.",
-   "veri": "ate, drank.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Kısa notlar sırası bozulmadan geçmiş zamanlı cümlelere çevrilir.",
+   "veri": "7.00 fırtına, dur, çadır, sıcak çay; 10.00 güneş, yola devam.",
+   "sonuc": "Fırtına yüzünden çadırda beklemişlerdir.",
    "celdiriciler": {
-    "B": "Düzensiz: ate, drank.",
-    "C": "eat → ate.",
-    "D": "drinks → drank."
+    "B": "6.00 ile 10.00 arasını yürüyüş sanır; 'Stop. Tent.' notunu atlar.",
+    "C": "10.00'daki 'Go!' sözcüğünü günün başlangıcı sanır.",
+    "D": "Olayların sırasını ters kurar; çay fırtınadan sonradır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "dağcının kısa notları"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T09",
    "tip": "Bağlam · bağlaç",
    "kalip": "Bağlam · bağlaç",
@@ -301,24 +335,26 @@
     "so"
    ],
    "cevap": "D",
-   "ilke": "Sonuç bağlacı.",
-   "veri": "rain → stayed.",
-   "sonuc": "so. Cevap D.",
+   "ilke": "Önce neden, sonra sonuç söyleniyorsa iki cümle 'so' ile bağlanır.",
+   "veri": "Neden: yağmur yağdı. Sonuç: evde kalıp film izlediler.",
+   "sonuc": "Boşluğa 'so' gelir.",
    "celdiriciler": {
-    "A": "Zıtlık yok.",
-    "B": "Sonuç bildirilir.",
-    "C": "Seçenek değil."
+    "A": "'But' ile karşıtlık kurar; evde kalmak yağmurun beklenen sonucudur.",
+    "B": "Neden ile sonucun yerini değiştirir; 'because' nedeni getirir.",
+    "C": "İki seçenek arandığını sanır; cümlede olay ve sonucu vardır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T09.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T10",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -339,20 +375,22 @@
    "veri": "Kartlar: 1 Then I did my homework. 2 Yesterday I came home at four. 3 Finally, I went to bed at ten. 4 After dinner, I watched a quiz show.",
    "sonuc": "2 – 1 – 4 – 3. Cevap C.",
    "celdiriciler": {
-    "A": "Giriş 2.",
-    "B": "Then önce.",
-    "D": "Finally son."
+    "A": "'Then' kartıyla başlar; öncesinde bir olay anlatılmamıştır.",
+    "B": "Akşam yemeğini ödevden önce koyar; 'Then' eve gelişi izler.",
+    "D": "'Finally' kartını sona bırakmaz; uykudan sonra yarışma izlenmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T10.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T11",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -373,20 +411,22 @@
    "veri": "Last summer, I visited my grandparents in Rize. I helped Grandpa in the tea garden every morning. In the evenings, we sat in the garden and talked. I didn't watch TV at all!",
    "sonuc": "I ve III doğru. Cevap B.",
    "celdiriciler": {
-    "A": "III de doğrudur.",
-    "C": "II yanlıştır.",
-    "D": "II yanlıştır."
+    "A": "'Helped Grandpa' cümlesini görmez; III de doğrudur.",
+    "C": "'Didn't watch TV at all' cümlesindeki olumsuzluğu kaçırır.",
+    "D": "'Every' sözcüğünü televizyonla eşler; her sabah çay bahçesine gitmiştir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T12",
    "tip": "Bağlam · zaman ifadesi",
    "kalip": "Bağlam · zaman ifadesi",
@@ -403,58 +443,62 @@
     "I'm meeting my cousin now."
    ],
    "cevap": "A",
-   "ilke": "ago, V2.",
-   "veri": "met, two years ago.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Geçmiş zaman, fiilin ikinci hâli ve zaman ifadesiyle anlaşılır.",
+   "veri": "'Met' ve 'two years ago' geçmişi gösterir.",
+   "sonuc": "Geçmişi anlatan cümle A'dır.",
    "celdiriciler": {
-    "B": "Rutin.",
-    "C": "Gelecek.",
-    "D": "Şimdi."
+    "B": "'Every day' ifadesinin alışkanlık bildirdiğini gözden kaçırır.",
+    "C": "Oyuncuyla ilgili cümleyi arar; 'tomorrow' geleceği gösterir.",
+    "D": "'Meeting' sözcüğünü geçmiş sanır; 'now' şimdiki zamanı gösterir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T13",
    "tip": "Bağlam · duygu",
    "kalip": "Bağlam · duygu",
    "beceri": "was/were",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif is telling her grandma about a school match on the phone.\n\n**Elif:** <i>Last week, our team won the volleyball match. I ______ very happy.</i>\n\n**Which word completes Elif's sentence?**",
+   "kok": "In the English lesson, students play \"Where was I last Saturday?\". Bilge says: <i>\"I took off my shoes and sat on a big cushion. Everybody was very quiet. I met pirates and a talking parrot! Then I took them home for two weeks.\"</i>\n\n**Where was Bilge last Saturday?**",
    "secenekler": [
-    "were",
-    "am",
-    "was",
-    "did"
+    "at the cinema",
+    "at the pet shop",
+    "at the library",
+    "at the theatre"
    ],
    "cevap": "C",
-   "ilke": "Geçmişte be: was/were.",
-   "veri": "I was.",
-   "sonuc": "was. Cevap C.",
+   "ilke": "Bütün ipuçlarını birlikte açıklayan yer aranır.",
+   "veri": "Sessizlik, minder, korsanlı öykü ve iki haftalık ödünç alma.",
+   "sonuc": "Korsanlar ve papağan ödünç alınan kitaptadır; yer kütüphanedir.",
    "celdiriciler": {
-    "A": "I + was.",
-    "B": "Geçmiş.",
-    "D": "Sıfat önünde be."
+    "A": "Korsanlı film düşünür; film eve iki haftalığına götürülmez.",
+    "B": "Konuşan papağanı gerçek sanır; korsanlar açıklanamaz.",
+    "D": "Sessiz izleyicileri düşünür; oyun kişileri eve götürülmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "hafta sonu neredeydim oyunu"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T14",
    "tip": "Bağlam · soru-cevap",
    "kalip": "Bağlam · soru-cevap",
@@ -475,20 +519,21 @@
    "veri": "was, went.",
    "sonuc": "İlk seçenek. Cevap B.",
    "celdiriciler": {
-    "A": "Geniş zaman.",
-    "C": "Gelecek.",
-    "D": "Tercih."
+    "A": "Soruyu doğru anlar ama geniş zamanla cevap verir.",
+    "C": "Sinema ayrıntısı aynı olduğu için seçer; gelecek planını anlatır.",
+    "D": "Hafta sonu yerine genel beğenisini söyler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T15",
    "tip": "Bağlam · tutarlılık",
    "kalip": "Bağlam · tutarlılık",
@@ -505,24 +550,26 @@
     "(3)"
    ],
    "cevap": "D",
-   "ilke": "Konu ve zaman bütünlüğü.",
-   "veri": "(3) rutin, konu dışı.",
-   "sonuc": "(3). Cevap D.",
+   "ilke": "Bir olay yazısındaki her cümle aynı konuyu ve aynı günü anlatmalıdır.",
+   "veri": "(3) her günkü kahvaltı alışkanlığını geniş zamanla anlatır.",
+   "sonuc": "Stüdyo gezisiyle ilgisi olmayan cümle (3) numaralıdır.",
    "celdiriciler": {
-    "A": "Giriş.",
-    "B": "Olay.",
-    "C": "Sonuç."
+    "A": "Giriş cümlesini gereksiz sanır; geziyi başlatan cümledir.",
+    "B": "Sunucuyla tanışmayı ayrı konu sanır; stüdyodaki olaydır.",
+    "C": "Duygu cümlesini konu dışı sayar; günü değerlendirir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T16",
    "tip": "Bağlam · olumsuz",
    "kalip": "Bağlam · olumsuz",
@@ -531,32 +578,35 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "At school, Ali explains why he missed a programme.\n\n**Ali:** <i>I didn't ______ the news last night because I was at the cinema.</i>\n\n**Which form of the verb completes Ali's sentence?**",
+   "kok": "Doruk tells his teacher: <i>\"I didn't finish my homework because the electricity went off at six and we had no light until the morning.\"</i> His sister tells a friend about the same evening.\n\n**Which of his sister's sentences shows that Doruk's story isn't true?**",
    "secenekler": [
-    "watch",
-    "watched",
-    "watches",
-    "watching"
+    "He played a game on TV at eight.",
+    "He had dinner with candles at seven.",
+    "He couldn't find his torch at nine.",
+    "He went to bed early in the dark."
    ],
    "cevap": "A",
-   "ilke": "Olumsuz geçmiş: didn't + V1.",
-   "veri": "didn't watch.",
-   "sonuc": "watch. Cevap A.",
+   "ilke": "Bir öyküyü çürüten bilgi, onun doğru olması durumunda gerçekleşemeyecek bir olaydır.",
+   "veri": "Altıdan sonra elektrik yoksa televizyon sekizde çalışmaz.",
+   "sonuc": "Sekizde televizyonda oyun oynaması öyküyle çelişir.",
    "celdiriciler": {
-    "B": "didn't + V1.",
-    "C": "V1 yalın.",
-    "D": "V1 yalın."
+    "B": "Mumu özre karşı kanıt sanır; mum elektriğin olmadığını gösterir.",
+    "C": "Olumsuz cümleyi çelişki sanır; fener karanlıkta aranır.",
+    "D": "Erken yatmayı bahane sanır; karanlık, Doruk'un sözüyle uyumludur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "elektrik kesildi özrü"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T17",
    "tip": "Görselli · resimli olay",
    "kalip": "Görselli · resimli olay",
@@ -573,58 +623,69 @@
     "We visited a museum."
    ],
    "cevap": "A",
-   "ilke": "Görsel-cümle.",
-   "veri": "park, yemek.",
-   "sonuc": "Piknik. Cevap A.",
+   "ilke": "Fotoğraftaki yer ve etkinlik, geçmiş zamanlı bir cümleyle anlatılır.",
+   "veri": "Fotoğrafta park, ağaçlar ve bir yiyecek sepeti görülür.",
+   "sonuc": "Ailenin parkta piknik yaptığını söyleyen cümle uygundur.",
    "celdiriciler": {
-    "B": "Park.",
-    "C": "Dışarıda.",
-    "D": "Park."
+    "B": "Tatil fotoğrafı deyince denizi düşünür; fotoğrafta çimen ve ağaçlar vardır.",
+    "C": "Aile etkinliğini evle ilişkilendirir; fotoğraf açık havadadır.",
+    "D": "Hafta sonu gezisini müze sanır; fotoğrafta park görülür."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": "gorseller/T17.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T18",
    "tip": "Görselli · resimli olay",
    "kalip": "Görselli · resimli olay",
    "beceri": "resim",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep's mum took a photo of her yesterday evening.\n\n**What did Zeynep do yesterday evening, according to the photo?**",
+   "kok": "Zehra spent four days in a mountain town. She tells her friend: <i>\"In the morning it snowed, and we made a snowman. In the afternoon the sun came out, and our poor snowman became very small!\"</i>\n\n**Which day does Zehra talk about?**",
    "secenekler": [
-    "She played basketball.",
-    "She watched a documentary about elephants.",
-    "She cooked dinner.",
-    "She went to the zoo."
+    "Friday",
+    "Saturday",
+    "Sunday",
+    "Monday"
    ],
    "cevap": "B",
-   "ilke": "Görsel-cümle.",
-   "veri": "TV, fil.",
-   "sonuc": "Belgesel. Cevap B.",
+   "ilke": "Anlatılan günün hem sabahı hem öğleden sonrası tabloyla eşleşmelidir.",
+   "veri": "Saturday: sabah snowy, öğleden sonra sunny.",
+   "sonuc": "İki bilgiye birden uyan gün cumartesidir.",
    "celdiriciler": {
-    "A": "Görselle uyumsuz.",
-    "C": "Mutfak yok.",
-    "D": "Evde TV."
+    "A": "Sabahki karı bulur; öğleden sonra da kar yağdığını atlar.",
+    "C": "Güneş ile karın sırasını ters okur.",
+    "D": "Öğleden sonraki güneşi bulur; sabah yağmur yağmıştır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
-   "gorsel": "gorseller/T18.png",
+   "gorsel": "gorseller/v3_T18.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "karlı kasabada kardan adam",
+   "gorsel_islev": "Dört günün hava durumu yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Dört günün hava durumu yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T19",
    "tip": "Uzun şıklı",
    "kalip": "Uzun şıklı",
@@ -635,60 +696,72 @@
    "kok_tipi": "olumlu",
    "kok": "For the speaking exam, Mr Kaya says: <i>\"Tell us about your last birthday.\"</i>\n\n**Which student's answer describes the event best?**",
    "secenekler": [
-    "My last birthday was in May. My friends came to my house, we ate cake and played games. It was a lot of fun.",
-    "My birthday is in May. I always have a cake and play games.",
-    "I'm going to have a party next May. My friends are going to come.",
-    "I love birthdays because I get presents and eat cake."
+    "It was in May. My friends came to my house, and we ate cake and played games.",
+    "It is in May. My friends always come to my house, and we eat cake and play games.",
+    "It is next May. My friends are going to come to my house and we are going to eat cake.",
+    "I love birthdays. My friends give me presents, and I like eating cake and playing games."
    ],
    "cevap": "A",
-   "ilke": "Belirli geçmiş olay + ayrıntı + duygu.",
-   "veri": "was, came, ate.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "'Last birthday' geçmişteki belirli bir gündür; cevap baştan sona geçmiş zamanla anlatılır.",
+   "veri": "'Was', 'came', 'ate', 'played': bütün fiiller geçmiş zamandadır.",
+   "sonuc": "Geçen doğum gününü anlatan cevap A'dır.",
    "celdiriciler": {
-    "B": "Geniş zaman; belirli olay değil.",
-    "C": "Gelecek.",
-    "D": "Tercih."
+    "B": "Aynı bilgileri verir ama her yılki alışkanlığı anlatır.",
+    "C": "Doğum günü planını anlatır; soru geçen yılı soruyor.",
+    "D": "Konuyu doğru bulur ama belirli bir günü anlatmaz, beğeni bildirir."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SP2_T20",
    "tip": "Grafikli",
    "kalip": "Grafikli",
    "beceri": "grafikten anlatım",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali recorded his TV time every day last week and made a bar graph. He is talking about it.\n\n**Which of Ali's sentences is correct, according to the graph?**",
+   "kok": "Yağız ran in the school race last Friday. There were ten runners and four laps. The table shows his place after each lap.\n\n**How can Yağız describe his race?**",
    "secenekler": [
-    "I watched TV for three hours on Tuesday.",
-    "I didn't watch TV on Saturday.",
-    "I watched TV for three hours on Saturday, but I didn't watch it on Tuesday.",
-    "I watched TV for two hours every day."
+    "I was first in all four laps of the race.",
+    "I started very well, but I finished eighth.",
+    "I started slowly, but I won the race.",
+    "I was third in lap two and stayed there."
    ],
    "cevap": "C",
-   "ilke": "Grafikten geçmiş anlatım.",
-   "veri": "Sat 3, Tue 0.",
-   "sonuc": "İlk seçenek. Cevap C.",
+   "ilke": "Tablodaki sıra numarası küçüldükçe koşucu öne geçer.",
+   "veri": "1. tur 8., 2. tur 5., 3. tur 3., 4. tur 1.",
+   "sonuc": "Arkadan başlamış ama yarışı kazanmıştır.",
    "celdiriciler": {
-    "A": "Salı 0.",
-    "B": "Cumartesi 3 saat.",
-    "D": "Değerler farklı."
+    "A": "Yalnız son satırı okur ve bütün turlara geneller.",
+    "B": "Tabloyu aşağıdan yukarı okur; başlangıçta sekizincidir.",
+    "D": "Orta satırlarda durur; son turda birinciliğe çıkmıştır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SP2 Students will be able to describe past events in a simple way.",
-   "gorsel": "gorseller/T20.png",
+   "gorsel": "gorseller/v3_T20.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak"
+   "kaynak": "Program E7.5.SP2 · Students will be able to describe past events in a simple way. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "okul koşusu",
+   "gorsel_islev": "Her turdaki sıra yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Her turdaki sıra yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   }
  ]
 }

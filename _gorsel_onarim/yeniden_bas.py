@@ -4,17 +4,20 @@
 Kullanım: python3 yeniden_bas.py liste.txt [-j 6]
 liste.txt: her satırda yeniden basılacak bir PDF yolu (repo köküne göre).
 - SVG görseller cairosvg ile PNG'ye çevrilir (Chrome, <img> içindeki SVG'nin bağlantılı PNG'sini açmaz).
-- Dosya adında 'cozumlu' geçiyorsa --cozumlu basılır.
+- Dosya adında 'cozumlu' ya da 'cevapli' geçiyorsa --cozumlu basılır.
 - İnkılap 2. ünitede OYSS-cozumlu.pdf, setin acik_uclu maddelerinden basılır (eskiden testin kopyasıydı).
 """
 import json, os, re, subprocess, sys, tempfile, shutil, copy
 from multiprocessing import Pool
 import cairosvg
+from PIL import Image
 
 A = "/mnt/project-files/sayfa_duzeni/kod/a_duzeni.py"
 
 def bas(pdf):
     pdf = os.path.abspath(pdf); kl = os.path.dirname(pdf)
+    if not os.path.exists(os.path.join(kl, "sorular.json")):   # Din 5-8: PDF kazanım klasöründe, JSON test/ ya da oyss/ altında
+        kl = os.path.join(kl, "oyss" if "_OYSS_" in os.path.basename(pdf) else "test")
     d = json.load(open(os.path.join(kl, "sorular.json"))); d = copy.deepcopy(d)
     t = tempfile.mkdtemp()
     try:
@@ -28,12 +31,16 @@ def bas(pdf):
             src = os.path.join(kl, g)
             if g.endswith(".svg"):
                 out = os.path.join(t, f"g{i}.png")
-                cairosvg.svg2png(url=src, write_to=out, output_width=1400, unsafe=True)
+                cairosvg.svg2png(url=src, write_to=out, output_width=1400, unsafe=True, background_color="white")
+                im = Image.open(out).convert("RGB")
+                if "<image" in open(src, encoding="utf-8").read():   # fotoğraflı SVG: PNG kalırsa PDF 4 kat büyüyor
+                    out = out[:-3] + "jpg"; im.save(out, quality=88)
+                else: im.convert("P", palette=Image.ADAPTIVE, colors=128).save(out)
                 q["gorsel"] = out
             else:
                 q["gorsel"] = src
         sj = os.path.join(t, "sorular.json"); json.dump(d, open(sj, "w"), ensure_ascii=False)
-        hp = os.path.join(t, "a.html"); coz = "cozumlu" in os.path.basename(pdf)
+        hp = os.path.join(t, "a.html"); ad = os.path.basename(pdf).lower(); coz = "cozumlu" in ad or "cevapli" in ad
         r = subprocess.run(["python3", A, sj, "--html", "-o", hp] + (["--cozumlu"] if coz else []), capture_output=True, text=True)
         if r.returncode: return (pdf, "HTML " + r.stderr[-300:])
         h = open(hp).read().replace("await Promise.all([...document.images].map(i=>i.decode().catch(()=>0)));", "")

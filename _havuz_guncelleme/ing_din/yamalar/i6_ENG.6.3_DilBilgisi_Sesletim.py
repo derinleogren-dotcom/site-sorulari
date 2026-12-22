@@ -1,0 +1,102 @@
+# İngilizce 6 · ENG.6.3_DilBilgisi_Sesletim
+def R(c, ilke, veri, sonuc, **k): return dict(karar="onar", **(c if "secenekler" in c else {"celdiriciler": c}), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    if "g" not in k and not k.pop("kal", 0): k["gorsel"] = None
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, parts, **k): return dict(karar="onar", kurgu=kg, parts=parts, **k)
+def Y(kg, alan, neden, kok, parts, **k):
+    if "g" not in k and not k.pop("kal", 0): k["gorsel"] = None
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=parts, **k)
+BT = []
+BO = []
+T = {
+1: R({"A": "'My sister' tekil öznesini 'I' gibi düşünüp 'have' yazar.", "B": "Yapıyı doğru kurar ama karttaki 'long' bilgisini okumaz.", "D": "Türkçedeki 'saçı uzun' düşüncesiyle 'got' önüne 'is' koyar."},
+  "Tekil öznede (he / she / it) sahiplik 'has got' ile anlatılır.", "Özne 'My sister' tekildir; kartta saç için 'long, straight' yazar.", "Cümle 'My sister has got long hair and blue eyes.' olur.", kurgu="KG15"),
+2: R({"B": "'What … like?' sorusunu 'What does he look like?' ile karıştırıp görünüş söyler.", "C": "Sorudaki 'like' sözcüğünü 'sevmek' fiili sanıp sevdiği yiyeceği söyler.", "D": "Kişilik yerine o anda giydiği giysiyi anlatır."},
+  "'What is he like?' kişiliği, 'What does he look like?' görünüşü sorar.", "Balonda 'What is your brother like?' yazar; kişilik bildiren sıfat gerekir.", "Kişiliği anlatan tek cevap 'He's friendly and funny.' cümlesidir.", kurgu="KG9"),
+3: N("KG15", "voleybol takımı boy listesi", "11, 17 ve 20 ile aynı 'resme uyan cümle' işi; 'are wearing a coat' çeldiricisi bariz",
+  "Four boys play in the school volleyball team. Their coach says about one of them: <i>\"He is taller than Can, but he isn't the tallest player in the team.\"</i>\n\n**Who is the coach talking about?**",
+  sec("B", "Kerem", [("Ali", "'Taller than Can' bölümüne bakar, 'isn't the tallest' koşulunu atlar."), ("Can", "Cümlede adı geçen Can'ı anlatılan kişi sanır."), ("Yusuf", "'Isn't the tallest' ifadesini 'en kısa' diye anlar.")]),
+  "'Taller than' iki kişiyi karşılaştırır; 'the tallest' bir gruptaki en uzun kişiyi gösterir.", "Can 150 cm. Ondan uzun olanlar Ali (160) ve Kerem (155); en uzun Ali'dir.", "İki koşulu birden sağlayan oyuncu Kerem'dir.",
+  uyaran="tablo", gorsel_islev="Oyuncuların boyları yalnız tablodadır.",
+  g=lambda y: F.tablo(y, "Volleyball Team", ["Player", "Height", "Shirt number"], [["Ali", "160 cm", "7"], ["Kerem", "155 cm", "10"], ["Can", "150 cm", "4"], ["Yusuf", "148 cm", "9"]], boy=38)),
+4: R({"A": "Nottaki 'Don't' sütununu okumadan yüzmeyi yapılacak iş sayar.", "B": "'Rest in bed' tavsiyesinin tersini seçer; 'shouldn't' anlamını atlar.", "C": "Öneriyi doğru bulur ama 'should' sözcüğünden sonra 'to' kullanır."},
+  "'Should' tavsiye bildirir ve ardından yalın fiil gelir.", "Nota göre yapılacaklar: ılık çay içmek ve yatakta dinlenmek.", "Hem yapısı doğru hem nota uygun cümle D'dir.", kurgu="KG15"),
+5: N("KG17", "otobüste bulunan cüzdan", "8, 13 ve 19 ile aynı bağlamsız 'has got' doğru biçim sorusu; hedef yapı 'whose' hiç yok",
+  "A bus driver finds a brown wallet on a seat after the last stop. He holds it up and speaks to the passengers.\n\nDriver: \"______ wallet is this?\"\nPassenger: \"It's my brother's. He ______ the same photo in his room.\"\n\n**Which words complete the conversation?**",
+  sec("C", "Whose – has got", [("Who's – has got", "'Whose' ile aynı okunan 'Who's' (who is) yazımını seçer."), ("Whose – have got", "Sahibi sormayı bilir ama 'he' öznesiyle 'have' kullanır."), ("Who – is got", "Kişi sorduğunu düşünüp 'who' seçer, sahipliği 'is' ile kurar.")]),
+  "'Whose' bir eşyanın kime ait olduğunu sorar; 'he' öznesiyle 'has got' kullanılır.", "Cevap 'my brother's' sahibi bildirir; ikinci cümlenin öznesi 'He' tekildir.", "Boşluklara 'Whose' ve 'has got' gelir."),
+6: R({"A": "Kızın pembe elbisesini etek sanır.", "C": "Yağmur ve şemsiyeyi görüp yağmurluk da giydiklerini varsayar.", "D": "Üç cümleyi resimle tek tek karşılaştırmadan doğru kabul eder."},
+  "Her cümle resimdeki kişi ve giysiyle ayrı ayrı karşılaştırılır.", "Kız elbise giyiyor (I yanlış), oğlan şemsiye tutuyor (II doğru), ikisinde de yağmurluk yok (III yanlış).", "Resme uyan yalnız II. cümledir.", kurgu="KG3",
+  istem="A town street on a rainy afternoon with grey clouds, clear rain lines and small puddles. A boy aged 11 in a light blue T-shirt and dark trousers walks on the pavement and holds an open blue umbrella over his head. A girl aged 11 in a plain pink one-piece dress and grey tights walks next to him in the same direction with a green school bag; she has no umbrella. Nobody wears a raincoat, a skirt, a hat or boots. Do not show other people."),
+7: R({"B": "'Kind' sözcüğündeki k sesini duymaz; bu sözcük /k/ sesiyle başlar.", "C": "'Kite' ile 'knee' aynı harfle başladığı için ikisini de sessiz sanır.", "D": "Harfin sözcük ortasında olmasına bakar; 'skirt' içinde k okunur."},
+  "Sözcük başındaki 'kn' birleşiminde k harfi okunmaz: knee, knife, know.", "Kartlardan yalnız 'knee' sözcüğü 'kn' ile başlar.", "K harfinin okunmadığı sözcük 'knee'dir.", kurgu="KG14"),
+8: N("KG1", "yüzme yarışı süreleri", "5, 13 ve 19 ile aynı bağlamsız 'has got' biçim sorusu",
+  "Three friends are in the same swimming club. The club puts the results of the 50-metre race on the wall.\n\n**Which sentence about the results is correct?**",
+  sec("B", "Zeynep is the fastest swimmer.", [("Elif is faster than Zeynep.", "Büyük sayının daha hızlı olduğunu sanır; süre arttıkça hız azalır."), ("Ece is faster than Elif.", "52 ile 48'i karşılaştırırken uzun süreyi üstünlük sayar."), ("Elif is the slowest swimmer.", "'Slowest' sözcüğünü ortadaki süre için kullanır; en yavaş Ece'dir.")]),
+  "Yarışta süresi en kısa olan en hızlıdır; üç kişi içinde 'the fastest' kullanılır.", "Zeynep 45 s, Elif 48 s, Ece 52 s.", "En kısa süre Zeynep'indir; o en hızlı yüzücüdür.",
+  uyaran="tablo", gorsel_islev="Yarış süreleri yalnız sonuç tablosundadır.",
+  g=lambda y: F.tablo(y, "50-Metre Race · Results", ["Swimmer", "Time"], [["Elif", "48 seconds"], ["Zeynep", "45 seconds"], ["Ece", "52 seconds"]], boy=40, renk="#2F7FB5")),
+9: R(sec("D", "More students are wearing blue than red.", [("Most students are wearing green.", "En kısa sütunu en uzun sanır; yeşil 3 kişiyle sondadır."), ("Red and black have got the same number.", "Yan yana duran 7 ve 5'lik sütunları eşit görür."), ("Fewer students are wearing red than black.", "'Fewer' sözcüğünü 'more' anlamında kullanır; kırmızı daha çoktur.")]),
+  "'More … than' ile 'fewer … than' iki sütunu karşılaştırır.", "Mavi 11, kırmızı 7, siyah 5, yeşil 3 öğrenci.", "11, 7'den büyük olduğu için D cümlesi doğrudur.", kurgu="KG3"),
+10: R({"B": "Türkçedeki gibi rengi önce yazar; İngilizcede uzunluk renkten önce gelir.", "C": "Fiili sona koyar, Türkçe cümle sırasını izler.", "D": "Soru sırasıyla başlar ve sıfatları isimden sonra dizer."},
+  "Olumlu cümlede sıra özne + has got + sıfatlar + isimdir; uzunluk sıfatı renkten önce gelir.", "Özne 'she', sıfatlar 'long' ve 'black', isim 'hair'.", "Doğru sıra 'She has got long black hair.' cümlesidir.", kurgu="KG17"),
+11: N("KG4", "ağabey üzerine paragraf", "4 ile aynı 'should' işi; 3, 17 ve 20 ile aynı resme uyan cümle kalıbı",
+  "Yusuf compares himself with his older brother in his English notebook. His teacher says, \"Three sentences are correct, but one sentence has got a grammar mistake.\"\n\n**Which sentence should Yusuf correct?**",
+  sec("D", "sentence 4", [("sentence 1", "Kısa sıfata '-er' geldiğini bilmez, 'more tall' bekler."), ("sentence 2", "'Big' sözcüğündeki g harfinin iki kez yazılmasını hata sanır."), ("sentence 3", "'Patient' uzun sıfatının '-er' almadığını bilmez.")]),
+  "Kısa sıfatlar '-er / -est', uzun sıfatlar 'more / most' alır; 'funny' sözcüğünde y harfi i olur.", "taller, bigger ve more patient doğrudur; 'the most funny' yerine 'the funniest' gerekir.", "Düzeltilmesi gereken cümle 4. cümledir.",
+  uyaran="belge", gorsel_islev="Karşılaştırma cümleleri yalnız defter sayfasındadır.",
+  g=lambda y: F.belge(y, "My Brother and Me", "1.  My brother is taller than me.\n2.  He has got bigger feet than me.\n3.  He is more patient than me.\n4.  He is the most funny person in our family.", ust="Yusuf's notebook", boy=42, cizgili=False)),
+12: R({"A": "'Honest' sözcüğünü iki hecede eşit okur; vurgu ilk hecededir (HON-est).", "B": "Sondaki '-ny' hecesini güçlü okur; vurgu ilk hecededir (FUN-ny).", "C": "Sondaki '-zy' hecesini güçlü okur; vurgu ilk hecededir (LA-zy)."},
+  "İki heceli sözcüklerde vurgu birinci ya da ikinci hecede olabilir; güçlü hece daha uzun ve yüksek okunur.", "HON-est, FUN-ny ve LA-zy ilk hecede; po-LITE ikinci hecede güçlüdür.", "Vurgusu ikinci hecede olan sözcük 'polite'dır.", kurgu="KG14"),
+13: R(sec("C", "My cousins has got blue eyes.", [("My cousin has got blue eyes.", "'Cousin' ile 'cousins' arasındaki farkı görmez; bu cümlede özne tekildir."), ("My uncle hasn't got a beard.", "Olumsuz biçimi hata sanır; 'my uncle' tekildir ve 'hasn't got' alır."), ("My parents have got brown hair.", "'Hair' tekil diye 'has' bekler; fiil özneye, yani 'parents'a uyar.")]),
+  "'Has got' tekil, 'have got' çoğul özneyle kullanılır; fiil sahip olunan şeye değil özneye uyar.", "'My cousins' çoğuldur ama cümlede 'has got' kullanılmış.", "Yanlış olan cümle C'dir; doğrusu 'My cousins have got blue eyes.' olur.", kurgu="KG4",
+  kok="Kerem writes four sentences about his family under his photos. Ms Kaya underlines one of them because the verb is wrong.\n\n**Which sentence did Ms Kaya underline?**"),
+14: R({"A": "Yusuf'un satırındaki çarpı işaretini 'var' diye okur.", "B": "Ece'nin satırındaki tik işaretini görmez; onun bisikleti vardır.", "D": "Ece'nin satırındaki işaretleri Yusuf'a ait sanır."},
+  "Tabloda tik 'has got', çarpı 'hasn't got' ile anlatılır.", "Ece: gözlük var, bisiklet var. Yusuf: gözlük yok, bisiklet yok.", "Tabloya uyan cümle 'Ece has got glasses, but Yusuf hasn't.' cümlesidir.", kurgu="KG7"),
+15: R({"A": "İki zamanın yerini değiştirir; 'today' ile geniş zaman kullanır.", "C": "'Usually' sözcüğünü görmez, iki boşluğa da şimdiki zaman yazar.", "D": "'She' öznesiyle '-s' ekini ve 'is' yardımcı fiilini unutur."},
+  "O anda giyilen giysi 'is wearing', alışkanlık 'usually wears' ile anlatılır.", "Birinci cümlede 'Look!' ve 'today', ikinci cümlede 'usually' var.", "Boşluklara sırayla 'is wearing' ve 'wears' gelir.", kurgu="KG2",
+  kok="Elif visits Ayşe at home on the weekend. She texts her mum:\n\n\"Look! Ayşe ______ (wear) her new dress today. She usually ______ (wear) jeans.\"\n\n**Which words complete Elif's message?**"),
+16: R({"B": "Yazıda 'ee' görmesine karşın sesi 'head' ile aynı sanır; 'feet' uzun i ile okunur.", "C": "Sessiz k harfine takılır, ünlü sesi karşılaştırmaz; 'knee' uzun i ile okunur.", "D": "Sondaki 'th' sesine bakar; soru ünlü sesi sormaktadır."},
+  "Aynı ünlü sesi taşıyan sözcükler uyak gibi duyulur; 'ee' genellikle uzun i sesiyle okunur.", "teeth, knee ve feet uzun i sesiyle; head kısa e sesiyle okunur.", "Ünlü sesi farklı olan sözcük 'head'dir.", kurgu="KG14"),
+17: R(sec("D", "He's got grey hair and he's very patient.", [("He have got grey hair and he's very patient.", "'He' öznesiyle 'have' kullanır; tekil öznede 'has' gerekir."), ("He is got grey hair and he's very patient.", "'Has got' yerine 'is got' yazar; sahipliği 'to be' ile kurar."), ("He's got grey hair and he has very patient.", "Sahiplik yapısını doğru kurar ama 'patient' sıfatını da 'has' ile söyler.")]),
+  "'He's got' ifadesi 'He has got' kısaltmasıdır; kişilik ise 'he's (he is) + sıfat' ile anlatılır.", "Kartta saç: grey; kişilik: very patient.", "Yapısı doğru olan ve karta uyan cümle D'dir.", kurgu="KG15"),
+18: N("KG6", "sahne arkasında bulunan bileklik", "2 ile aynı 'look like / like' ayrımı",
+  "The school play is over. Ms Kaya finds a silver bracelet behind the stage and asks Ece a question. Ece answers: <i>\"It's Zeynep's. She's got the same bracelet in our class photo.\"</i>\n\n**Which question did Ms Kaya ask?**",
+  sec("C", "Whose bracelet is this?", [("Who is wearing a bracelet?", "Cevapta kişi adı gördüğü için 'who' seçer; \"'s\" ekini fark etmez."), ("What colour is the bracelet?", "Kökteki 'silver' sözcüğünü sorunun konusu sanır."), ("Has Ece got a bracelet?", "'Got' sözcüğüne bakar; bu sorunun cevabı 'Yes' ya da 'No' ile başlar.")]),
+  "Bir eşyanın sahibi 'Whose + isim' ile sorulur; cevapta ad \"'s\" eki alır.", "Cevap 'It's Zeynep's.' (Zeynep'in) sahibi bildirir.", "Sorulan soru 'Whose bracelet is this?' sorusudur."),
+19: N("KG14", "seslendirme provası çizelgesi", "Kısaltma yazımı sorusu sesletim çıktısını ölçmüyor",
+  "Kerem and his friends record a video. Before the recording, Ms Kaya shows how the voice moves at the end of a question. She wants the class to find the rule.\n\n**In which question does the voice go down at the end?**",
+  sec("A", "Whose necklace is this?", [("Is this your necklace?", "Aynı sözcükleri gördüğü için aynı ezgiyi bekler; 'Is' ile başlayan soruda ses yükselir."), ("Have you got a necklace?", "'Have' sorusunu soru sözcüğüyle başlamış sayar; cevabı yes/no olur."), ("Are you wearing a necklace?", "Cümlenin uzunluğuna bakar; yardımcı fiille başlayan soruda ses yükselir.")]),
+  "Cevabı 'yes / no' olan sorularda ses sonda yükselir; soru sözcüğüyle başlayan sorularda alçalır.", "Örneklerde 'What' ve 'Where' soruları alçalıyor, 'Has' ve 'Is' soruları yükseliyor.", "'Whose' bir soru sözcüğüdür; A sorusunda ses alçalır.",
+  uyaran="tablo", gorsel_islev="Kuralın çıkarılacağı dört örnek yalnız çizelgededir.",
+  g=lambda y: F.tablo(y, "How does the voice move?", ["Question", "At the end"], [["What colour is his hair?", "goes down"], ["Has he got a beard?", "goes up"], ["Where are my trainers?", "goes down"], ["Is she tall?", "goes up"]], boy=36, ilk_gen=900, renk="#3E8E7E")),
+20: N("KG18", "yaz kampında oda arkadaşları", "Tek bakışta bulunan resim sorusu; 3 ve 11 ile aynı iş",
+  "Mert and Arda share a room at the summer camp. Their camp leader says, \"Mert is more organised than Arda.\" Ece wants to find an example which supports the leader's idea.\n\n**Which sentence is the best example?**",
+  sec("B", "Arda loses his things more often than Mert.", [("Mert's bed is messier than Arda's bed.", "'Messier' sözcüğünü 'daha düzenli' sanır; cümle tersini gösterir."), ("Mert is two years older than Arda.", "Karşılaştırma yapısını görür ama yaş düzenli olmayı göstermez."), ("Arda gets up earlier than Mert.", "Olumlu davranışı seçer ama bunu yapan Arda'dır; Mert'i desteklemez.")]),
+  "'More organised than' ile kurulan karşılaştırma, düzenle ilgili bir davranış farkıyla desteklenir.", "Eşyalarını daha sık kaybeden kişi daha az düzenlidir: Arda.", "Mert'in daha düzenli olduğunu gösteren cümle B'dir."),
+}
+O = {
+1: P("KG1", [
+  ("Write two sentences about person I. Use \"has got\" and \"is wearing\".", "She has got brown hair. She is wearing a pink dress.", 2, (1, "Yalnız görünüşü ya da yalnız giysiyi doğru yazan cevap 1 puan alır.")),
+  ("Write two sentences about person II. Use \"has got\" and \"is wearing\".", "He has got a moustache / white hair. He is wearing a waistcoat and a cap.", 2, (1, "Yalnız görünüşü ya da yalnız giysiyi doğru yazan cevap 1 puan alır.")),
+  ("Compare the two people. Write two sentences with \"-er than\".", "Person II is taller than person I. Person I is younger than person II.", 4, (2, "Doğru kurulan her karşılaştırma 2 puandır; \"more tall\" gibi hatalı biçim 1 puan alır."))],
+  kok="Two people from Ece's family album are in pictures I and II. Ece wants to describe them and then compare them."),
+2: Y("KG8", "spor salonu kayıp eşya masası", "Üç ayrı hastalığa öneri yazma; Dinleme ve Konuşma birimlerinde aynı iş var",
+  "Mr Şen works at the lost property desk of a sports centre. He writes notes about four children and four lost things. Each child has lost one thing.",
+  [("Write Mr Şen's question about the wallet. Start with \"Whose\".", "Whose wallet is this?", 2, (1, "\"Whose\" yazıp cümleyi tamamlamayan ya da \"Who's\" yazan cevap 1 puan alır.")),
+   ("Write whose thing the necklace is. Explain how you know.", "It is Selin's. She has got the same necklace in her photo.", 3, (1, "Yalnız sahibini yazıp nottaki kanıtı göstermeyen cevap 1 puan alır.")),
+   ("Two pairs of trainers are on the desk: size 36 and size 41. Decide which pair is Emir's and give a reason. Use a comparative adjective.", "Size 41 is Emir's because he is older / taller than Can, so his feet are bigger.", 4, (2, "Doğru çifti yazıp gerekçede karşılaştırma sıfatı kullanmayan cevap 2 puan alır."))],
+  uyaran="tablo", gorsel_islev="Eşyaların sahiplerine ilişkin ipuçları yalnız nottadır.",
+  g=lambda y: F.tablo(y, "Lost Property Desk · Notes", ["Child", "Mr Şen's note"], [["Selin (12)", "wears the same necklace in her photo"], ["Duru (10)", "has got her bus card in the wallet"], ["Can (9)", "has got small feet; trainers"], ["Emir (15)", "is much taller than Can; trainers"]], boy=34, ilk_gen=380)),
+3: P("KG4", [
+  ("Rewrite the three sentences correctly.", "My brother has got short hair. He is very funny. Today he is wearing a green T-shirt.", 6, (4, "Doğru düzeltilen her cümle 2 puandır; iki cümleyi düzelten cevap 4 puan alır.")),
+  ("Explain why the verb in the last sentence must change. Use the word \"Today\".", "\"Today\" shows that he is wearing the T-shirt now, so we use \"is wearing\".", 3, (1, "\"It is wrong\" gibi yalnız hatayı söyleyen, zamanı açıklamayan cevap 1 puan alır."))]),
+4: P("KG14", [
+  ("Write the three words with a silent \"k\".", "knee, know, knife", 3, (2, "Doğru yazılan her sözcük 1 puandır; iki sözcüğü bulan cevap 2 puan alır.")),
+  ("Look at the first two letters of these words. Write the rule for the silent \"k\".", "When a word starts with \"kn\", we don't say the \"k\".", 3, (1, "\"kn\" harflerini yazıp k harfinin okunmadığını söylemeyen cevap 1 puan alır.")),
+  ("Use your rule for two new words: \"knit\" and \"kit\". Write which word has a silent \"k\".", "knit", 2, None)]),
+5: P("KG3", [
+  ("Write one sentence about Kerem and one sentence about Ayşe. Use \"has got\" and \"hasn't got\".", "Kerem has got a dog. Ayşe hasn't got a dog.", 4, (2, "Tabloya uygun ve doğru kurulan her cümle 2 puandır.")),
+  ("Ayşe says, \"Kerem and I have got the same pet.\" Decide if she is right. Explain with the table.", "She isn't right. Kerem has got a dog, but she has got a cat.", 4, (2, "\"She isn't right\" yazıp tablodaki hayvanları belirtmeyen cevap 2 puan alır."))]),
+}

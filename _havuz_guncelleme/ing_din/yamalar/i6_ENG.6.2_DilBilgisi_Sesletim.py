@@ -1,0 +1,121 @@
+# İngilizce 6 · ENG.6.2_DilBilgisi_Sesletim
+def R(h, cd, ilke, veri, sonuc, **k): return dict(karar="onar", celdiriciler=dict(zip([x for x in "ABCD" if x != h], cd)), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def RS(s, ilke, veri, sonuc, **k): return dict(karar="onar", **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    k.setdefault("uyaran", "metin")
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, *parts, **k): return dict(karar="onar", kurgu=kg, parts=list(parts), **k)
+def ON(kg, alan, neden, kok, *parts, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=list(parts), **k)
+BT = []; BO = []
+T = {
+1: R("C", ["Sırayı doğru bulur; Kerem tekil olduğu için 'does' gerekir.", "Fiili doğru seçer, şeritte yemeğin ödevden önce olduğunu görmez.", "Geniş zaman cümlesine 'is' ekler, sırayı da ters okur."],
+  "Tekil öznede 'does' kullanılır; before/after seçimi olayların sırasına bağlıdır.", "Şerit: 7.00 yemek → 8.00 ödev → 9.30 yatak.", "Kerem ödevini yemekten sonra yapar: does – after."),
+2: R("D", ["'Three' sayısını saat sanır; 'What time' saat sorar.", "'A week' ifadesini yer bilgisiyle karıştırır.", "'Three' sayısını görünce adet sorusu düşünür; 'How many' sayılabilir ad ister."],
+  "Bir işin ne kadar sık yapıldığı 'How often' ile sorulur.", "Ekrandaki yanıt: 'Three times a week.'", "Soru 'How often do you study English?' olur."),
+3: R("D", ["Tarihi ay gibi düşünür; 'in' yalnız ay adı söylenince kullanılır.", "Tarihi saat gibi düşünür; 'at' saatlerle kullanılır.", "Edatı doğru seçer; takvimde 13 Aralık satranç kulübüdür."],
+  "Tarih 'on the + sıra sayısı + of + ay' biçiminde söylenir.", "Takvim: 3 Aralık Maths exam, 13 Aralık Chess club, 24 Aralık Science fair.", "Sınav 3 Aralık'tadır: on the 3rd of December."),
+4: RS(sec("A", "Ece reads twice a week.", [("Yusuf reads three times a week.", "Kerem'in satırını Yusuf'un satırı sanır; Yusuf yedi gün okumuştur."), ("Kerem reads twice a week.", "Kerem'in tiklerini eksik sayar; üç gün tikli."), ("Ece reads every day.", "En çok tiki olan satırı Ece'nin sanır; o satır Yusuf'undur.")]),
+  "Haftadaki tik sayısı sıklık ifadesine çevrilir: 2 → twice a week, 7 → every day.", "Yusuf 7, Ece 2 (pazartesi, perşembe), Kerem 3 gün okuyor.", "Tabloya uyan cümle: Ece reads twice a week.",
+  uyaran="tablo", gorsel_islev="Öğrencilerin okuduğu günler yalnız çizelgededir.",
+  g=lambda y: K8.tablo(y, "Our Reading Chart · last week", ["", "M", "T", "W", "T", "F", "S", "S"], [["Yusuf"] + ["OK"] * 7, ["Ece", "OK", "", "", "OK", "", "", ""], ["Kerem", "", "OK", "", "OK", "", "OK", ""]], ilk_gen=0.2, renk="mavi", H=560)),
+5: N("KG14", "öğretmenler odası önü sohbeti", "Şıkları bariz güvenlik işareti; temanın hedef yapısı 'question tags' birimde hiç sorulmuyordu",
+  "Ece and Can are waiting in the corridor. Can is almost sure about something, and he wants to check it.\n\n**Which words complete Can's message?**",
+  sec("A", "isn't she", [
+    ("doesn't she", "Cümlenin geniş zamanda olduğunu düşünür; 'is marking' şimdiki zamandır."),
+    ("is she", "Yardımcı fiili doğru bulur; olumlu cümlenin eklentisinin olumsuz olacağını atlar."),
+    ("aren't they", "'Tests' sözcüğünü özne sanır; işi yapan Ms Kaya'dır (she).")]),
+  "Eklenti soru, cümlenin yardımcı fiiliyle kurulur; cümle olumluysa eklenti olumsuz olur.", "'Ms Kaya is marking our tests now, ____?' → is → isn't; Ms Kaya → she.", "Boşluğa 'isn't she' gelir.",
+  uyaran="belge", gorsel_islev="Tamamlanacak cümle yalnız mesajlardadır.",
+  g=lambda y: F.sohbet(y, "Ece", [("ece", "sol", "Why is the door closed?"), ("can", "sag", "Ms Kaya is marking our tests now, ________?"), ("ece", "sol", "Yes, she is. I can see the papers on her desk.")], avatar_ad="ece")),
+6: RS(sec("B", "fifteen: small – BIG / fifty: BIG – small", [("fifteen: BIG – small / fifty: small – BIG", "-teen ve -ty kurallarını birbiriyle değiştirir."), ("fifteen: small – BIG / fifty: small – BIG", "'fifteen' için doğru karar verir, 'fifty' sözcüğünde de sonu vurgular."), ("fifteen: BIG – small / fifty: BIG – small", "'fifty' için doğru karar verir, 'fifteen' sözcüğünde başı vurgular.")]),
+  "-teen ile biten sayılarda son hece, -ty ile bitenlerde ilk hece vurguludur.", "Kart: 13 small–BIG, 30 BIG–small. Aynı kural 15 ve 50'ye uygulanır.", "Vurgular fifTEEN ve FIFty olur."),
+7: N("KG2", "her günkü iş ve bugünkü iş", "Bağlamsız 'hangisi doğru' cümlesi; temanın hedefi iki zamanın karşılaştırılması",
+  "Defne's class writes sentences about the things they normally do and the things they are doing now. Defne is writing about her brother Mert.\n\n**Which sentence about Mert is correct?**",
+  sec("C", "He normally studies at home, but today he is studying at the library.", [
+    ("He is normally studying at home, but today he studies at the library.", "İki zamanın yerini değiştirir; alışkanlık geniş, bugünkü iş şimdiki zamanla anlatılır."),
+    ("He normally studies at the library, but today he is studying at home.", "Zamanları doğru kurar, tablodaki iki yerin yerini değiştirir."),
+    ("He normally study at home, but today he studying at the library.", "Anlamı doğru verir; 'studies' ve 'is studying' biçimlerini eksik yazar.")]),
+  "'Normally' alışkanlık bildirir ve geniş zaman ister; 'today … now' şimdiki zaman ister.", "Tablo: Normally – at home; Today – at the library.", "studies at home / is studying at the library.",
+  uyaran="tablo", gorsel_islev="Mert'in alışkanlığı ve bugünkü durumu yalnız tablodadır.",
+  g=lambda y: K8.tablo(y, "Mert's study time · 5 p.m.", ["Normally", "Today (now)"], [["at home, in his room", "at the library, with his group"]], renk="yesil", H=440)),
+8: R("A", ["Öznelere bakmadan 'is' ve 'are' sözcüklerini yer değiştirir.", "'Thirty' ile 'thirteen' sözcüklerini karıştırır; kartta 30 yazıyor.", "Yapıyı doğru kurar; 3 sayısı tahtaya değil pencereye aittir."],
+  "'There are' çoğul, 'there is' tekil adla kullanılır; sayı karttan denetlenir.", "Kart: Students 30, Teacher 1, Board 1, Windows 3.", "Otuz öğrenci ve bir öğretmen vardır; A doğrudur."),
+9: R("B", ["I. cümleyi doğrular; cuma sütunundaki '–' işaretinin boş gün olduğunu atlar.", "Hesap makinesini fen dersinin simgesi sanır; iki kez geçen ders matematiktir.", "Mikroskobun yalnız çarşamba sütununda olduğunu saymaz."],
+  "Her cümle, plandaki simge ve gün sütunuyla karşılaştırılır.", "Pzt Matematik, Sal İngilizce, Çar Fen, Per Matematik, Cum –.", "I ve II doğru; fen bir kez olduğu için III yanlıştır."),
+10: R("A", ["Sözcüğün başındaki 'th' yazımına bakar; third /θ/ ile, dil dişler arasında titreşimsiz söylenir.", "Sayı adlarının farklı okunduğunu düşünür; thirty de /θ/ ile başlar.", "'th' sonda olduğu için farklı sanır; fourth sözcüğünün sonu da /θ/ sesidir."],
+  "'th' iki sesi gösterir: titreşimsiz /θ/ ve titreşimli /ð/.", "third, thirty, fourth → /θ/; this → /ð/.", "Farklı okunan sözcük this'tir."),
+11: R("B", ["Sayfayı sayılamayan ad sanır; 'pages' çoğuldur ve sayılır.", "'Every day' ifadesine bakar; yanıt sıklık değil sayı veriyor.", "Yanıttaki 'twenty' sözcüğünü saat sanır; ardından 'pages' geliyor."],
+  "Sayılabilen çoğul adların miktarı 'How many' ile sorulur.", "Soruda 'pages', yanıtta 'About twenty' var.", "Öğretmenin sorusu 'How many pages…?' ile başlar."),
+12: N("KG4", "eşya etiketleri", "Hedef yapı iyelik sıfatları hiç sorulmuyordu; ortalama çalışma grafiği 4 ve 9 ile aynı iş",
+  "Students in 6C write sentences about their school things and their work. Ms Kaya reads the page and circles one wrong word.\n\n**In which sentence is the possessive adjective wrong?**",
+  sec("B", "sentence 2", [
+    ("sentence 1", "'Boys' çoğulunu görmez; onların sözlüğü için 'their' doğrudur."),
+    ("sentence 3", "'I' ile 'my' ilişkisini kuramaz; cümle doğrudur."),
+    ("sentence 4", "'Defne and I' grubunu 'they' sayar; konuşan da içinde olduğu için 'our' doğrudur.")]),
+  "İyelik sıfatı eşyaya değil, sahibine göre seçilir.", "1: the boys → their. 2: Ece (kız) → his yazılmış, 'her' olmalı. 3: I → my. 4: Defne and I → our.", "Yanlış iyelik sıfatı 2. cümlededir.",
+  uyaran="belge", gorsel_islev="Denetlenecek dört cümle yalnız sayfadadır.",
+  g=lambda y: F.belge(y, "6C · Our work", "1.  The boys are sharing their dictionary.\n2.  Ece is marking his own answers.\n3.  I always keep my diary on the table.\n4.  Defne and I are practising our dialogue.", renk="#8A5CA8", boy=44)),
+13: R("C", ["Zarfı fiilden sonra koyar; 'usually' 'gets up' ifadesinden önce gelir.", "Saati fiilin önüne alır; zaman bilgisi İngilizcede cümlenin sonundadır.", "Türkçe sırayı izler; özneden hemen sonra saat gelmez."],
+  "Olumlu geniş zaman cümlesi özne + sıklık zarfı + fiil + zaman biçiminde dizilir.", "Ece / usually / gets up / at seven.", "Kartların doğru sırası: Ece usually gets up at seven."),
+14: R("D", ["İki sözcükten oluştuğunu görür; home-work iki hecedir.", "Üç hecede durur; time-ta-ble dört değil üç hecedir.", "Çift 's' harfini ayrı hece sanır; les-son iki hecedir."],
+  "Her hecede bir ünlü ses duyulur; sözcük yavaş söylenerek hece sayılır.", "home-work 2, time-ta-ble 3, les-son 2, dic-tion-a-ry 4.", "Dört kez el çırpılan sözcük dictionary'dir."),
+15: N("KG5", "sessiz okuma saati", "Bağlamsız yanlış cümle bulma; 12 ile aynı iş",
+  "6B has silent reading time every Monday. Zeynep's sentence about it is: \"The students read silently on Mondays.\" Today is Monday, and it is reading time. Zeynep looks at the class and writes a new sentence for this moment.\n\n**What is Zeynep's new sentence?**",
+  sec("C", "The students are reading silently now.", [
+    ("The students read silently now.", "Yalnız zaman sözcüğünü değiştirir; 'now' ile fiil -ing almalıdır."),
+    ("The students is reading silently now.", "Şimdiki zamanı seçer, çoğul özneye 'is' koyar."),
+    ("The students are read silently now.", "'Are' ekler ama fiile -ing getirmeyi unutur.")]),
+  "O anda süren iş 'am/is/are + fiil-ing' ile anlatılır.", "on Mondays → now; read → are reading; 'silently' yerinde kalır.", "Yeni cümle: The students are reading silently now.", gorsel=None),
+16: R("B", ["Fiilleri doğru çeker; kız kardeşin 6.30'da kalktığını okumaz.", "-s ekini 'I' ve 'we' öznelerine koyar, 'my sister' için unutur.", "Saati doğru okur; 'my sister' ve 'we' için ters biçim kullanır."],
+  "I/we ile fiil yalın, 'my sister' ile -s'li olur; saat şeritten alınır.", "Şerit: 6.30 kız kardeş, 7.00 Kerem, 8.00 birlikte okula yürüme.", "get up – gets up – at half past six – walk."),
+17: R("A", ["Saati doğru okur; 'the first lesson' tekil olduğu için 'starts' gerekir.", "Tablonun ikinci satırını okur; 9.20 ikinci dersin başlangıcıdır.", "Fiil ve saat doğrudur; saatten önce 'at' yerine 'in' yazar."],
+  "Tekil özneyle fiil -s alır, saat 'at' ile söylenir.", "Tablo: 1st lesson – starts 8.30, finishes 9.10.", "Doğru yanıt: It starts at half past eight."),
+18: N("KG7", "sesli okuma çalışması", "20. maddesi 6.1 ile aynı 'hangi soru alçalır' sorusu; hedef ses konusu olumsuz bildirim cümlesinin tonu",
+  "Kerem is reading aloud with a partner. The teacher puts a card on the board: \"Your voice goes down ↘ at the end of a negative statement.\"\n\n**In which sentence does Kerem follow the card?**",
+  sec("D", "I'm not working in a group today. ↘", [
+    ("Aren't you working in a group today? ↘", "'Not' sözcüğünü görünce olumsuz bildirim sanır; bu bir evet/hayır sorusudur."),
+    ("I'm not working in a group today. ↗", "Doğru cümleyi seçer, okun yukarıyı gösterdiğini görmez."),
+    ("I'm working in a group today. ↘", "Tonu doğru bulur; cümle olumsuz değil olumludur.")]),
+  "Karttaki iki koşul birlikte aranır: olumsuz bildirim cümlesi ve alçalan ton.", "'I'm not working…' olumsuz bildirimdir; ↘ sesin alçaldığını gösterir.", "İki koşulu birden sağlayan cümle D'dir.", gorsel=None),
+19: N("KG15", "istasyon çalışması", "Resimde nesnesiz duran iki öğrenci; şıkları bariz",
+  "Two groups in 6B change their activity every fifteen minutes. Elif looks at the plan. It is twenty past ten now.\n\n**What can Elif say about Group B now?**",
+  sec("B", "They are practising a dialogue.", [
+    ("They are reading silently.", "Saati doğru bulur, Group A sütununu okur."),
+    ("They are marking their answers.", "Bir sonraki satıra geçer; 10.30 henüz gelmemiştir."),
+    ("They are drawing a poster.", "İlk satırı okur; o etkinlik 10.15'te bitmiştir.")]),
+  "Saat hangi aralıktaysa o satırla grubun sütunu kesiştirilir; o anda süren iş -ing ile söylenir.", "10.20 → 10.15–10.30 satırı; Group B: practise a dialogue.", "B grubu şu anda diyalog çalışıyor.",
+  uyaran="tablo", gorsel_islev="Grupların etkinlik saatleri yalnız plandadır.",
+  g=lambda y: K8.tablo(y, "6B · English lesson", ["Time", "Group A", "Group B"], [["10.00 – 10.15", "do a quiz", "draw a poster"], ["10.15 – 10.30", "read silently", "practise a dialogue"], ["10.30 – 10.45", "write a diary", "mark the answers"]], ilk_gen=0.26, renk="turuncu", H=640)),
+20: N("KG10", "sınıf duvarındaki dil notu", "Bağlamsız sıra sayısı bulma; Sözcük birimiyle aynı iş",
+  "Yusuf writes a note for the class wall: \"We always use <i>is</i> or <i>are</i> in a question tag.\" Ayşe finds a sentence in her book that shows the note is not always true.\n\n**Which sentence does Ayşe find?**",
+  sec("D", "They study in the library every day, don't they?", [
+    ("She is reviewing her notes now, isn't she?", "Eklentide 'is' bulunan cümle Yusuf'un notunu çürütmez, destekler."),
+    ("They are working in pairs now, aren't they?", "'They' öznesine takılır; eklentide 'are' vardır, nota uyar."),
+    ("He is practising with a partner, isn't he?", "Üçüncü tekil kişiyi istisna sanır; bu cümle de nota uyar.")]),
+  "Bir kuralı çürüten örnek, kuralda söylenenin dışına çıkan doğru bir cümledir.", "Şimdiki zamanda is/are; geniş zamanda 'study' → don't they.", "'don't they?' eklentisi is ya da are taşımaz; not yanlıştır.", gorsel=None),
+}
+O = {
+1: P("KG7",
+  ("Write three sentences about Yusuf's week. Use \"on\" and the days.", "Yusuf plays the guitar on Mondays. He goes to the library on Wednesdays. He plays football on Fridays.", 6, (3, "Etkinlikleri doğru okuyup -s ekini ya da \"on\" edatını kullanmayan cevap 3 puan alır.")),
+  ("It is Friday afternoon now. Write what Yusuf is doing.", "He is playing football now.", 2, (1, "Etkinliği doğru bulup geniş zaman kullanan cevap (\"He plays football\") 1 puan alır."))),
+2: P("KG6",
+  ("Write Ece's question for the answer \"I get up at seven.\"", "What time do you get up?", 2, (1, "\"What time\" yazıp soruyu \"do\" kullanmadan kuran cevap 1 puan alır.")),
+  ("Write Ece's question for the answer \"Twice a week.\"", "How often do you go to the library? / How often do you review your notes?", 2, (1, "\"How often\" yazıp soruyu tamamlamayan cevap 1 puan alır.")),
+  ("Write Ece's question for the answer \"There are twenty-eight.\" Explain which word in the answer helped you.", "How many students are there in your class? \"There are\" and the number helped me.", 4, (2, "Soruyu doğru yazıp yardım eden sözcüğü göstermeyen cevap 2 puan alır."))),
+3: P("KG7",
+  ("Write the dates of the three events in words.", "the second of November, the fourteenth of November, the thirtieth of November", 3, (1, "Tarihlerden bir ya da ikisini doğru yazan veya sıra sayısı yerine \"two, fourteen\" yazan cevap 1 puan alır.")),
+  ("Write a sentence about the science event. Use \"on\" and the date.", "The science fair is on the fourteenth of November.", 2, (1, "Tarihi doğru yazıp \"in\" ya da \"at\" kullanan cevap 1 puan alır."))),
+4: P("KG14",
+  ("Write the numbers in words and underline the stressed part.", "thir<u>teen</u>, <u>thir</u>ty, four<u>teen</u>, <u>for</u>ty, nine<u>teen</u>, <u>nine</u>ty", 6, (3, "Sayıları doğru yazıp vurguyu göstermeyen ya da en az üç sayıda ikisini de doğru yapan cevap 3 puan alır.")),
+  ("Explain the difference between the stress in \"-teen\" numbers and \"-ty\" numbers.", "In \"-teen\" numbers the last part is strong. In \"-ty\" numbers the first part is strong. (Türkçe açıklama kabul edilir.)", 2, (1, "İki sayı grubundan yalnız biri için kuralı söyleyen cevap 1 puan alır."))),
+5: ON("KG2", "okul müzik odasında bir öğle arası", "6.2 T8 ile aynı 'there is / there are' işi; çizimde sayılamayan nesneler",
+  "The school band has a room next to the library. The table shows the normal lunch break of the band and the lunch break today.",
+  ("Write two sentences about Naz: what she normally does and what she is doing today.", "Naz normally plays the piano. Today she is listening to the band.", 4, (2, "İki cümleden yalnız birinde doğru zamanı kullanan cevap 2 puan alır.")),
+  ("Can thinks, \"Emre and Ali are practising a new song now.\" Write a question tag to check it.", "Emre and Ali are practising a new song now, aren't they?", 2, (1, "\"are\" kullanıp eklentiyi olumsuz yapmayan cevap (\"are they?\") 1 puan alır.")),
+  ("Explain why Naz isn't playing today. Use the note under the table.", "She isn't playing because her hand hurts.", 3, (1, "\"She has a problem\" yazıp nottaki nedeni belirtmeyen ya da cümleyi şimdiki zamanla kurmayan cevap 1 puan alır.")),
+  uyaran="tablo", gorsel_islev="Normal gün ve bugün yapılan işler yalnız tablodadır.",
+  g=lambda y: K8.tablo(y, "School band · lunch break", ["Student", "Normally", "Today (now)"], [["Naz", "plays the piano", "listens to the band"], ["Emre and Ali", "repeat the old songs", "practise a new song"]], renk="mor", H=560, not_="Note: Naz's hand hurts today.")),
+}

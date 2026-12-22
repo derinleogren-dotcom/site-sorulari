@@ -12,75 +12,91 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T01",
-   "tip": "Görselli · çizelge",
+   "tip": "Görselli · okula yürüme nedenleri",
    "kalip": "Görselli · çizelge",
    "beceri": "gerekçeli rutin",
+   "zorluk": "zor",
+   "uyaran": "grafik",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Some students in 7-D usually walk to school. Ela asks them why, shows the answers on a pie chart and reports the results to the class.\n\n**Which sentence can Ela say, according to the pie chart?**",
+   "secenekler": [
+    "More than half of these students walk because it is healthy.",
+    "More students walk because it is healthy than because it is cheap.",
+    "Students walk because their friends walk more often than because it is healthy.",
+    "Fewer students walk because the school is near than because it is cheap."
+   ],
+   "cevap": "B",
+   "ilke": "Karşılaştırma cümlesindeki iki neden grafikte bulunur ve yüzdeleri karşılaştırılır.",
+   "veri": "It's healthy %40, school is near %30, friends walk %20, it's cheap %10. 40 > 10.",
+   "sonuc": "Sağlık nedeni para nedeninden daha çok söylenmiştir.",
+   "celdiriciler": {
+    "A": "En büyük dilimi yarıdan büyük sanır; yüzde 40, yarıdan azdır.",
+    "C": "'Friends' ile 'healthy' dilimlerini ters karşılaştırır; 20, 40'tan küçüktür.",
+    "D": "'Fewer' sözcüğünü 'more' gibi okur; 30, 10'dan büyüktür."
+   },
+   "uzun_sikli": false,
+   "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
+   "gorsel": "gorseller/v3_T01.png",
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "okula yürüme nedenleri",
+   "gorsel_islev": "Nedenlerin oranı yalnız daire grafiktedir.",
+   "cizim": {
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Nedenlerin oranı yalnız daire grafiktedir.",
+    "durum": "cizildi"
+   }
+  },
+  {
+   "no": 2,
+   "surum": 3,
+   "soru_kodu": "ING7_2SP1_T02",
+   "tip": "Görselli · hava durumuna göre değişen plan",
+   "kalip": "Görselli · rutin",
+   "beceri": "rutin anlatma",
    "zorluk": "kolay",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep is giving a short talk about her week, and she points at her activity chart.\n\n**What can Zeynep say, according to her chart?**\n<i>(always: every day · usually: 5–6 days · often: 3–4 days · sometimes: 2 days · rarely: 1 day · never: 0 days)</i>",
+   "kok": "Ayla plays sports with her cousin after school. She uses this table to decide what to do. A friend asks her, \"What do you usually do when it rains?\"\n\n**What should Ayla say?**",
    "secenekler": [
-    "I never go swimming because I hate water.",
-    "I often go swimming because I love water.",
-    "I always go swimming.",
-    "I rarely go swimming because I'm busy."
-   ],
-   "cevap": "B",
-   "ilke": "Sıklık zarfı + gerekçe (because).",
-   "veri": "Zeynep 3 gün yüzüyor.",
-   "sonuc": "often + gerekçe. Cevap B.",
-   "celdiriciler": {
-    "A": "Haftada 3 gün yüzüyor.",
-    "C": "7 gün değil.",
-    "D": "1 gün değil."
-   },
-   "uzun_sikli": false,
-   "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
-   "gorsel": "gorseller/T01.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
-  },
-  {
-   "no": 2,
-   "surum": 2,
-   "soru_kodu": "ING7_2SP1_T02",
-   "tip": "Görselli · rutin",
-   "kalip": "Görselli · rutin",
-   "beceri": "rutin anlatma",
-   "zorluk": "kolay",
-   "uyaran": "resim",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Ayşe talks about her day at the school assembly and shows four pictures.\n\n**Which sentence can Ayşe say, according to the pictures?**",
-   "secenekler": [
-    "I usually go to bed at half past nine.",
-    "I usually go to bed at seven o'clock.",
-    "I usually play volleyball at nine o'clock.",
-    "I usually have lunch at five o'clock."
+    "I usually play table tennis then because the hall is dry.",
+    "I usually ride my bike then because the park is quiet.",
+    "I usually play table tennis then because I love snow.",
+    "I usually stay at home then because the hall is closed."
    ],
    "cevap": "A",
-   "ilke": "Her resmin altındaki saat ile etkinlik birlikte okunur.",
-   "veri": "07.00 kalkış, 12.30 öğle yemeği, 17.00 voleybol, 21.30 yatma.",
-   "sonuc": "Yatma saati 21.30 = half past nine. Cevap A.",
+   "ilke": "Sorudaki koşul (rain) tabloda bulunur; aynı satırdaki etkinlik ve neden söylenir.",
+   "veri": "Rainy satırı: table tennis · in the sports hall · 'It's dry and open until six.'",
+   "sonuc": "Yağmurlu günlerde salonda masa tenisi oynar.",
    "celdiriciler": {
-    "B": "07.00 kalkış saatidir.",
-    "C": "Voleybol 17.00'de.",
-    "D": "Öğle yemeği 12.30'da."
+    "B": "'Sunny' satırını okur; soru yağmurlu günle ilgilidir.",
+    "C": "Etkinliği doğru satırdan, nedeni başka bir havadan alır.",
+    "D": "Yağmurda spor yapılmayacağını varsayar; tabloda salonun açık olduğu yazar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
-   "gorsel": "gorseller/T02.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "gorsel": "gorseller/v3_T02.png",
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "hava durumuna göre değişen plan",
+   "gorsel_islev": "Havaya göre yapılan spor ve nedeni yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Havaya göre yapılan spor ve nedeni yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T03",
    "tip": "Görselli · iki boşluk",
    "kalip": "Bağlam · neden",
@@ -101,50 +117,59 @@
    "veri": "Günlük: su her gün, süt her sabah, meyve suyu cumartesi, kola hiç yok.",
    "sonuc": "Kola satırı boş → never; 'kötü olduğu için' → because. Cevap D.",
    "celdiriciler": {
-    "A": "Kola hiç işaretlenmemiş.",
-    "B": "'but' zıtlık bildirir, neden değil.",
-    "C": "'so' sonuç bildirir; kola da hiç yok."
+    "A": "Kola satırının boş olduğunu görmez, bağlaca bakarak seçer.",
+    "B": "Zarfı doğru bulur ama nedeni 'but' ile bağlar; 'but' karşıtlık bildirir.",
+    "C": "Meyve suyu satırını kola sanır, 'so' ile neden yerine sonuç yazar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": "gorseller/T03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T04",
-   "tip": "Görselli · çizelge",
+   "tip": "Görselli · zeytin üreticisinin yılı",
    "kalip": "Görselli · çizelge",
    "beceri": "alışkanlık",
-   "zorluk": "orta",
+   "zorluk": "zor",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf is talking about his habits in front of the class, and his chart is on the board.\n\n**Which sentence is correct, according to Yusuf's chart?**",
+   "kok": "Cemal Bey grows olives in Ayvalık. A student asks him about his year for a video, and he prepares this table before he speaks.\n\n**Which sentence can Cemal Bey say?**",
    "secenekler": [
-    "I always read books, but I never eat junk food.",
-    "I never read books, but I always eat junk food.",
-    "I always watch TV on weekdays.",
-    "I sometimes read books because I'm lazy."
+    "I never water the trees in winter because it often rains.",
+    "I never water the trees in summer because it is very hot.",
+    "I always collect the olives in spring because they are ready.",
+    "I rarely work in autumn because the trees are sleeping."
    ],
    "cevap": "A",
-   "ilke": "Çizelgedeki satırlar zarfla anlatılır.",
-   "veri": "Kitap 7/7, TV hafta sonu, abur cubur 0.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Mevsim, iş, sıklık zarfı ve neden aynı satırda tutmalıdır.",
+   "veri": "Winter satırı: watering 'never', weather 'It often rains.'; sonbahar: collecting olives 'every day'.",
+   "sonuc": "Bütün bilgileri tabloyla uyuşan cümle A'dır.",
    "celdiriciler": {
-    "B": "Ters.",
-    "C": "TV yalnız hafta sonu.",
-    "D": "Her gün okuyor."
+    "B": "Yaz ile kışın sulama satırlarını karıştırır; sıcakta her gün sular.",
+    "C": "Hasat mevsimini ilkbahar sanır; tabloda sonbahar yazar.",
+    "D": "Kış satırındaki nedeni sonbahara taşır; sonbahar hasat zamanıdır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
-   "gorsel": "gorseller/T04.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "gorsel": "gorseller/v3_T04.png",
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "zeytin üreticisinin yılı",
+   "gorsel_islev": "Üreticinin mevsimlere göre işleri yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Üreticinin mevsimlere göre işleri yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 5,
@@ -178,11 +203,12 @@
    "gorsel": "gorseller/T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T06",
    "tip": "Görselli · resim",
    "kalip": "Görselli · resim",
@@ -193,30 +219,31 @@
    "kok_tipi": "olumlu",
    "kok": "The PE teacher made a small survey about football in 7-B and wrote the answers in a table.\n\n**Which sentence can Can say, according to the survey?**",
    "secenekler": [
-    "I often play football after school.",
+    "I often play football after school with Ali.",
     "I often play football because I love my team.",
     "I often play football because it keeps me fit.",
-    "Football is a team sport."
+    "I love football because it is a team sport."
    ],
    "cevap": "B",
    "ilke": "Tablodaki 'Why?' sütunu kişinin gerekçesini verir; gerekçe 'because' ile söylenir.",
    "veri": "Ali: often · it keeps me fit. Can: often · I love my team. Ece: sometimes · my friends play it.",
    "sonuc": "Can'ın gerekçesi 'I love my team'. Cevap B.",
    "celdiriciler": {
-    "A": "Gerekçe içermiyor.",
-    "C": "Bu gerekçe Ali'ye aittir.",
-    "D": "Can'ın rutini ya da gerekçesi değildir."
+    "A": "Sıklığı doğru söyler ama nedenini belirtmez; ankette 'Why?' sütunu vardır.",
+    "C": "Ali'nin satırındaki nedeni Can'a ait sanır.",
+    "D": "Genel bir bilgi söyler; Can'ın sıklığını ve nedenini aktarmaz."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T07",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -237,20 +264,21 @@
    "veri": "usually early; sometimes tennis; never miss piano.",
    "sonuc": "I ve III. Cevap C.",
    "celdiriciler": {
-    "A": "III de doğru (never miss).",
-    "B": "II yanlış (sometimes).",
-    "D": "II yanlış."
+    "A": "Erken kalkma bilgisini bulur, 'never miss' ifadesinin 'her zaman gitmek' olduğunu görmez.",
+    "B": "'Sometimes play' ile 'every day' ifadelerini aynı sıklık sayar.",
+    "D": "Piyano bilgisini doğrular, masa tenisindeki 'sometimes' zarfını atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T08",
    "tip": "Bağlam · cümle tamamlama",
    "kalip": "Bağlam · cümle tamamlama",
@@ -271,20 +299,21 @@
    "veri": "rarely watch → başka bir şeyi tercih ediyor.",
    "sonuc": "Kitap okumayı tercih ediyor. Cevap C.",
    "celdiriciler": {
-    "A": "Mantıksız: favori hobi ise sık izler.",
-    "B": "Çelişkili.",
-    "D": "Mantıksız."
+    "A": "'Because' geldiği için cümleyi mantıklı sayar; sevilen bir şey seyrek yapılmaz.",
+    "B": "'Rarely' ile 'every day' ifadelerinin çeliştiğini fark etmez.",
+    "D": "Çizgi film sevmeyi az izlemenin nedeni sanır; tersine çok izlemenin nedenidir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T09",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -305,20 +334,21 @@
    "veri": "volleyball 4, yoga 2, skating 1, swimming 3.",
    "sonuc": "Voleybol paten kaymaktan sık. Cevap B.",
    "celdiriciler": {
-    "A": "Paten 1, voleybol 4.",
-    "C": "Yoga 2 gün.",
-    "D": "4 gün, her gün değil."
+    "A": "Paten ile voleybol çubuklarının değerlerini yer değiştirir; 1, 4'ten azdır.",
+    "C": "Yoga çubuğunu küçük görüp sıfır sayar; yoga iki gündür.",
+    "D": "En yüksek çubuğu 'always' sanır; dört gün her gün demek değildir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": "gorseller/T09.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T10",
    "tip": "Bağlam · zarf yeri",
    "kalip": "Bağlam · zarf yeri",
@@ -339,20 +369,21 @@
    "veri": "is + always.",
    "sonuc": "Emre is always late. Cevap B.",
    "celdiriciler": {
-    "A": "'be' fiilinden sonra gelir.",
-    "C": "Zarf yeri yanlış.",
-    "D": "'always' cümle başında kullanılmaz."
+    "A": "Zarfı 'play' gibi asıl fiillerdeki yerine, 'is'ten önce koyar.",
+    "C": "Zarfı sıfattan sonra yazar; 'late' zarftan sonra gelmelidir.",
+    "D": "Türkçedeki 'Her zaman Emre…' sırasını İngilizceye taşır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T11",
    "tip": "Görselli · konuşma",
    "kalip": "Görselli · konuşma",
@@ -363,30 +394,31 @@
    "kok_tipi": "olumlu",
    "kok": "Ece shows her weekend plan for March and talks about her free time: <i>\"There is a big park near my house. ______\"</i>\n\n**Which sentence completes Ece's speech, according to her plan?**",
    "secenekler": [
-    "I went there last year.",
-    "I'm going there tomorrow.",
+    "I went there last year because it was my birthday.",
+    "I'm going there tomorrow because the weather is nice.",
     "I go there every Saturday because I like being outdoors.",
-    "Do you like parks?"
+    "I never go there at weekends because I visit Grandma."
    ],
    "cevap": "C",
    "ilke": "Plandaki tekrar eden gün sıklık ifadesine, cümledeki 'because' gerekçeye dönüşür.",
    "veri": "Plan: mart ayının dört cumartesisinde de park; pazar günleri büyükanne.",
    "sonuc": "Her cumartesi parka gidiyor. Cevap C.",
    "celdiriciler": {
-    "A": "Geçmiş zaman; rutin anlatmıyor.",
-    "B": "Yalnız yarın için plan; rutin değil.",
-    "D": "Soru sormuyor, kendini anlatıyor."
+    "A": "Park konusunu görür ama geçmişte bir kez yapılan geziyi anlatır.",
+    "B": "Takvimdeki tekrar eden günler yerine yalnız yarınki planı söyler.",
+    "D": "Pazar günkü büyükanne ziyaretini bütün hafta sonu sanır; cumartesi park vardır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": "gorseller/T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T12",
    "tip": "Bağlam · olumsuz kök",
    "kalip": "Bağlam · olumsuz kök",
@@ -404,53 +436,62 @@
    ],
    "cevap": "A",
    "ilke": "Olumsuz kökte çelişen cümle aranır.",
-   "veri": "usually ↔ never.",
+   "veri": "Arda 'usually' yani çoğu sabah büyük bir kahvaltı eder; 'never eats breakfast' bununla çelişir.",
    "sonuc": "Arda never eats breakfast. Cevap A.",
    "celdiriciler": {
-    "B": "usually = çoğu sabah.",
-    "C": "Gerekçe.",
-    "D": "Anlam olarak uygun."
+    "B": "'Usually' zarfının 'most mornings' ile aynı sıklığı anlattığını bilmez.",
+    "C": "'Because I need energy' cümlesini kahvaltının yararı olarak okumaz.",
+    "D": "Arda'nın düzenli kahvaltı etmesinden buna önem verdiğini çıkaramaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T13",
-   "tip": "Görselli · çizelge",
+   "tip": "Görselli · konuşma sınavı puan kartı",
    "kalip": "Görselli · çizelge",
    "beceri": "çizelge-konuşma",
    "zorluk": "zor",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem explains his weekly chart to his friends in the sports club.\n\n**Which sentence is true, according to Kerem's chart?**",
+   "kok": "In the speaking exam, the topic is \"My eating habits\". The teacher gives points with this card.\n\n**Which student gets three points?**",
    "secenekler": [
-    "Kerem often plays tennis, but never at the weekend.",
-    "Kerem always plays tennis.",
-    "Kerem plays tennis on Wednesdays.",
-    "Kerem rarely plays tennis."
+    "Tolga: \"I rarely eat chips because they make me thirsty.\"",
+    "Irmak: \"I rarely eat chips at school or at my friend's house.\"",
+    "Kuzey: \"I eat an apple in the morning because it is healthy.\"",
+    "Yasemin: \"I often run in the park because it is relaxing.\""
    ],
    "cevap": "A",
-   "ilke": "Gün sayısı zarfı, işaretsiz günler 'never at the weekend' bilgisini verir.",
-   "veri": "Tenis: Pzt, Sal, Per, Cum (4 gün); çarşamba gitar dersi; hafta sonu boş.",
-   "sonuc": "4 gün → often; hafta sonu hiç oynamıyor. Cevap A.",
+   "ilke": "Her cümle karttaki üç ölçütle ayrı ayrı puanlanır.",
+   "veri": "Tolga: konu (chips) + zarf (rarely) + neden (because...) = 3. Irmak 2, Kuzey 2, Yasemin 2 puan.",
+   "sonuc": "Üç puanın hepsini alan Tolga'dır.",
    "celdiriciler": {
-    "B": "Her gün oynamıyor.",
-    "C": "Çarşamba gitar dersi var.",
-    "D": "Bir değil dört gün oynuyor."
+    "B": "Zarfı ve konuyu görür, neden bildiren bölümün eksik olduğunu atlar.",
+    "C": "'Because' cümlesine bakar, sıklık zarfı kullanılmadığını görmez.",
+    "D": "Zarf ve nedeni bulur, konunun yeme alışkanlığı olmadığını fark etmez."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
-   "gorsel": "gorseller/T13.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "gorsel": "gorseller/v3_T13.png",
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "konuşma sınavı puan kartı",
+   "gorsel_islev": "Puan ölçütleri yalnız sınav kartındadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Puan ölçütleri yalnız sınav kartındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 14,
@@ -484,11 +525,12 @@
    "gorsel": "gorseller/T14.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T15",
    "tip": "Bağlam · sunum",
    "kalip": "Bağlam · sunum",
@@ -506,57 +548,59 @@
    ],
    "cevap": "D",
    "ilke": "because sonrası neden.",
-   "veri": "'because I want to be healthy'.",
+   "veri": "'I never eat fast food because I want to be healthy' cümlesinde 'because'den sonraki bölüm nedendir.",
    "sonuc": "Sağlıklı olmak istiyor. Cevap D.",
    "celdiriciler": {
-    "A": "Metinde yok.",
-    "B": "Hafta sonu dinleniyor.",
-    "C": "Metinde yok."
+    "A": "Zaman bilgisiyle ilgili bir neden uydurur; sunumda böyle bir cümle yoktur.",
+    "B": "Hafta sonu dinlendiğini duymaz, koşmayı nedenle karıştırır.",
+    "C": "Takım üyesi olmasını duyar ama takımı sevmediğini kendisi ekler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T16",
-   "tip": "Görselli · rutin",
+   "tip": "Bağlam · geç gelen otobüs",
    "kalip": "Görselli · rutin",
    "beceri": "rutin",
    "zorluk": "orta",
-   "uyaran": "tablo",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf marks how he goes to school on a weekly plan. He says: <i>\"I ______ go to school by school bus because my school is far.\"</i>\n\n**Which adverb completes Yusuf's sentence, according to the plan?**",
+   "kok": "Every student in the English club explains one habit. Nazlı's friends don't hear the middle part of her talk:\n\n<i>\"I live far from school, and my bus often comes late. ______ That's why I'm never late for the first lesson.\"</i>\n\n**Which sentence is Nazlı's missing sentence?**",
    "secenekler": [
-    "never",
-    "rarely",
-    "usually",
-    "sometimes"
+    "So I usually wait for the next bus at home.",
+    "So my teacher is often angry with the driver.",
+    "So I always leave home half an hour early.",
+    "So I sometimes miss the first lesson."
    ],
    "cevap": "C",
-   "ilke": "Beş okul gününden kaçında servis kullanıldığı sayılır.",
-   "veri": "Pzt-Sal-Çrş-Per okul servisi; Cuma babasının arabası.",
-   "sonuc": "Beş günün dördünde servis → usually. Cevap C.",
+   "ilke": "Eksik cümle hem öncekinin sonucu hem sonrakinin nedeni olmalıdır.",
+   "veri": "Otobüs sık sık gecikir → erken çıkar → derse hiç geç kalmaz.",
+   "sonuc": "İki yandaki cümleyi de bağlayan C'dir.",
    "celdiriciler": {
-    "A": "Dört gün servisle gidiyor.",
-    "B": "Yalnız bir gün değil.",
-    "D": "İki değil, dört gün."
+    "A": "Otobüsün geç gelmesine bağlar ama bu davranış okula geç kalmaya yol açar.",
+    "B": "'So' ile bağlanabildiği için seçer; derse geç kalmamayı açıklamaz.",
+    "D": "İlk cümlenin beklenen sonucunu yazar; son cümledeki 'never late' ile çelişir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
-   "gorsel": "gorseller/T16.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "gorsel": null,
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "geç gelen otobüs"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T17",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -568,97 +612,107 @@
    "kok": "Emre is always tired in his morning lessons. His teacher asks: <i>\"Why are you always tired in the mornings, Emre?\"</i> Emre's game app shows his playing times this week.\n\n**Which answer gives a good explanation, according to the app?**",
    "secenekler": [
     "Because I often play computer games until midnight.",
-    "Because I always go to bed early.",
-    "Because I like mornings.",
-    "I'm fine, thanks."
+    "Because I always go to bed early on school nights.",
+    "Because I like mornings and I love your lessons.",
+    "I'm fine, thanks. I'm never tired in the mornings."
    ],
    "cevap": "A",
    "ilke": "Tablodaki saatler cevabın gerekçesini destekler: gece yarısı oynanan gün sayısı.",
    "veri": "Uygulama: Pzt 00.10, Sal 23.50, Çrş 00.30, Per 21.00, Cum 00.15'e kadar oyun.",
    "sonuc": "Beş günün dördünde gece yarısına kadar oynuyor. Cevap A.",
    "celdiriciler": {
-    "B": "Uygulama erken yatmadığını gösteriyor.",
-    "C": "Yorgunluğu açıklamaz.",
-    "D": "Soruya cevap değil."
+    "B": "Yorgunluğu açıklamaz; uygulamadaki gece saatleriyle de çelişir.",
+    "C": "Sabahları sevmeyi yorgunluğun nedeni sanır; tabloya bakmaz.",
+    "D": "'How are you?' sorusuna verilen kalıp yanıtı seçer; neden sorulmuştur."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": "gorseller/T17.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T18",
-   "tip": "Görselli · tek doğru",
+   "tip": "Görselli · okul zamanı ve tatil",
    "kalip": "Görselli · tek doğru",
    "beceri": "çizelge",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Four students put their sports on a weekly chart. One of them says: <i>\"I don't like water sports, and I don't like ball games. I never do any sport.\"</i>\n\n**According to the chart, who is talking?**",
+   "kok": "Ilgaz compares his days in school time with his days in the holidays. He wants to tell the class about a habit that never changes.\n\n**Which sentence should Ilgaz say?**",
    "secenekler": [
-    "Kerem",
-    "Mert",
-    "Ayşe",
-    "Ece"
+    "I always get up at seven because I don't like sleeping late.",
+    "I always walk my dog at six because he gets bored at home.",
+    "I always read before I sleep because it is relaxing.",
+    "I always have lunch at school because the food is delicious."
    ],
    "cevap": "B",
-   "ilke": "Boş satır 'never' cümlesine uyar; diğer satırlar spor türüyle elenir.",
-   "veri": "Kerem futbol, Ayşe yüzme, Ece voleybol; Mert'in satırı boş.",
-   "sonuc": "Hiç spor yapmayan Mert'tir. Cevap B.",
+   "ilke": "Değişmeyen alışkanlık, iki sütunda da aynı olan satırdır.",
+   "veri": "Get up: 7.00 / 10.00. Lunch: at school / at Grandma's. 6 p.m.: walk the dog / walk the dog. Before sleep: – / read.",
+   "sonuc": "İki dönemde de aynı olan, saat altıda köpeği gezdirmektir.",
    "celdiriciler": {
-    "A": "Kerem top oyunu (futbol) oynuyor.",
-    "C": "Ayşe su sporu (yüzme) yapıyor.",
-    "D": "Ece top oyunu (voleybol) oynuyor."
+    "A": "Okul zamanı sütununu okur; tatilde ondan önce kalkmaz.",
+    "C": "Tatil sütununu okur; okul zamanında uyumadan önce çantasını hazırlar.",
+    "D": "Öğle yemeğinin iki sütunda da bulunmasına bakar, yerin değiştiğini görmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
-   "gorsel": "gorseller/T18.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_2_SP1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "gorsel": "gorseller/v3_T18.png",
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "okul zamanı ve tatil",
+   "gorsel_islev": "İki dönemin alışkanlıkları yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki dönemin alışkanlıkları yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T19",
-   "tip": "Bağlam · sıralama",
+   "tip": "Bağlam · nedenden alışkanlığa",
    "kalip": "Bağlam · sıralama",
    "beceri": "düzen",
    "zorluk": "orta",
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep is telling the class about her day, but her notes are mixed up.\n\n1. Then I usually have breakfast with my family.\n2. I always get up at half past six.\n3. After that, I go to school by bus.\n4. In the evening, I sometimes go swimming.\n\n**Which order is correct for Zeynep's talk?**",
+   "kok": "In a speaking game, one student reads only the reason, and the others guess the habit. Atlas reads this card:\n\n<i>\"... because the loud music hurts my ears.\"</i>\n\n**Which habit matches Atlas's reason?**",
    "secenekler": [
-    "1 – 2 – 3 – 4",
-    "2 – 3 – 1 – 4",
-    "4 – 2 – 1 – 3",
-    "2 – 1 – 3 – 4"
+    "I often go to rock concerts with my brother ...",
+    "I usually play the drums in the evening ...",
+    "I always turn up the radio in the car ...",
+    "I never sit near the speakers at a concert ..."
    ],
    "cevap": "D",
-   "ilke": "Rutin zaman sırasıyla anlatılır.",
-   "veri": "kalkış → kahvaltı → okul → akşam.",
-   "sonuc": "2-1-3-4. Cevap D.",
+   "ilke": "Alışkanlık, nedenin mantıklı sonucu olmalıdır; olumsuz bir neden kaçınma davranışına götürür.",
+   "veri": "Yüksek ses kulağını acıtan kişi ses kaynağından uzak durur: never sit near the speakers.",
+   "sonuc": "Atlas'ın nedenine uyan alışkanlık D'dir.",
    "celdiriciler": {
-    "A": "'Then' ile başlanmaz.",
-    "B": "Kahvaltı okuldan önce.",
-    "C": "Akşam en sonda."
+    "A": "Konserle ilgili olduğu için seçer; rahatsız olan biri buna sık gitmez.",
+    "B": "Müzikle ilgili bir alışkanlık arar; davul sesi rahatsızlığı artırır.",
+    "C": "'Turn up' ifadesini 'sesi kısmak' sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "nedenden alışkanlığa"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_2SP1_T20",
    "tip": "Bağlam · çıkarım",
    "kalip": "Bağlam · çıkarım",
@@ -676,19 +730,20 @@
    ],
    "cevap": "C",
    "ilke": "Alışkanlıktan çıkarım.",
-   "veri": "Az tatlı, çok meyve.",
+   "veri": "Tatlıyı neredeyse hiç yemez (hardly ever), yemekten sonra genellikle meyve yer (usually eat fruit).",
    "sonuc": "Sağlıklı beslenme. Cevap C.",
    "celdiriciler": {
-    "A": "Tatlıyı nadiren yiyor.",
-    "B": "Akşam yemeğinden sonra meyve yiyor.",
-    "D": "hardly ever ↔ every day."
+    "A": "'Hardly ever eat sweets' ifadesini 'severek yer' diye anlar.",
+    "B": "'After dinner' ifadesini akşam yemeğini atlamak sanır.",
+    "D": "'Hardly ever' ifadesindeki 'ever' sözcüğüne bakıp her gün anlamını çıkarır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.2.SP1 Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak"
+   "kaynak": "Program E7.2.SP1 · Students will be able to talk about routines/daily activities by using frequency adverbs and giving explanations and reasons. — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }

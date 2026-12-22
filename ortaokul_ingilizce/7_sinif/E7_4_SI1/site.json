@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T01",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -33,20 +33,22 @@
    "veri": "Kart: Home: Africa · Food: meat · Sleep: about 20 hours a day · Group: live in prides.",
    "sonuc": "'They eat meat' → What do lions eat? Cevap A.",
    "celdiriciler": {
-    "B": "Cevabı 'In Africa' olurdu.",
-    "C": "Cevabı 'About 20 hours' olurdu.",
-    "D": "Cevabı 'No, they live in prides' olurdu."
+    "B": "Karttaki 'Home' satırına ait soruyu seçer; cevabı 'In Africa' olurdu.",
+    "C": "Karttaki 'Sleep' satırına ait soruyu seçer; cevabı bir süre olurdu.",
+    "D": "Evet/hayır sorusu seçer; 'They eat meat' bu soruya cevap olmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T02",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -55,66 +57,79 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can is preparing questions for a quiz with the class's elephant fact table.\n\n**Which of Can's questions has the answer \"In Africa and Asia\"?**",
+   "kok": "Ali chooses one animal from the table, and Elif tries to find it. She has asked two questions so far.\n\nElif: Can it fly?\nAli: Yes, it can.\nElif: Does it hunt at night?\nAli: Yes, it does.\n\n**Which question will help Elif find the animal now?**",
    "secenekler": [
-    "What do elephants eat?",
-    "How much food do elephants eat?",
-    "Are elephants big?",
-    "Where do elephants live?"
+    "Can it swim?",
+    "Does it sleep at night?",
+    "Has it got wings?",
+    "Is it a bird?"
    ],
    "cevap": "D",
-   "ilke": "Cevaptaki bilgi tablodaki 'Home' satırıyla eşleşir; yer soran kelime 'Where'dir.",
-   "veri": "Tablo: Home – Africa and Asia; Food – grass, leaves, fruit; Food a day – about 150 kg; Life – about 60–70 years.",
-   "sonuc": "Yer bilgisi → Where do elephants live? Cevap D.",
+   "ilke": "İki cevaptan sonra kalan hayvanlar belirlenir; iyi soru bu hayvanları birbirinden ayırır.",
+   "veri": "Uçan ve gece avlananlar: owl ve bat. Tabloda ayrıldıkları tek sütun 'a bird'.",
+   "sonuc": "'Is it a bird?' sorusunun cevabı baykuş mu yarasa mı olduğunu gösterir.",
    "celdiriciler": {
-    "A": "Cevabı 'grass, leaves, fruit' olurdu.",
-    "B": "Cevabı 'about 150 kg' olurdu.",
-    "C": "Evet/hayır sorusudur."
+    "A": "Kalan iki hayvanı ayırmayan bir özellik sorar; tabloda yüzme bilgisi yoktur.",
+    "B": "Cevabı belli olan bilgiyi yeniden sorar; gece avlandığı öğrenilmiştir.",
+    "C": "Kalan iki hayvan da uçar; ikisinin de kanadı olduğu için cevap ayırmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
-   "gorsel": "gorseller/T02.png",
+   "gorsel": "gorseller/v3_T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "hayvanı bul oyunu",
+   "gorsel_islev": "Hayvanların ortak ve farklı özellikleri yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hayvanların ortak ve farklı özellikleri yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T03",
    "tip": "Bağlam · dil yapısı",
    "kalip": "Bağlam · dil yapısı",
    "beceri": "soru yapısı",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem is writing questions for his interview with a zookeeper. He wants to ask about the speed of cheetahs.\n\n**Which of Kerem's questions is grammatically correct?**",
+   "kok": "Kerem asks the smart speaker at home about the length of crocodiles, but there is a lot of noise in the kitchen. The speaker says: <i>\"Crocodiles usually live for about seventy years.\"</i> Kerem laughs because this isn't the answer to his question.\n\n**Which question did the speaker hear?**",
    "secenekler": [
-    "How fast a cheetah can run?",
-    "How fast does a cheetah can run?",
-    "How fast can a cheetah runs?",
-    "How fast can a cheetah run?"
+    "How long are crocodiles?",
+    "How old is this crocodile?",
+    "Where do crocodiles live?",
+    "How long do crocodiles live?"
    ],
    "cevap": "D",
-   "ilke": "How + sıfat + can + özne + V1?",
-   "veri": "can a cheetah run.",
-   "sonuc": "İlk seçenek. Cevap D.",
+   "ilke": "'How long are…?' uzunluğu, 'How long do … live?' yaşam süresini sorar.",
+   "veri": "Cevap 'for about seventy years' bir süre bildirir ve bütün timsahlar için geneldir.",
+   "sonuc": "Hoparlör yaşam süresini soran D sorusunu duymuştur.",
    "celdiriciler": {
-    "A": "Soru düzeni bozuk.",
-    "B": "does + can birlikte olmaz.",
-    "C": "can + yalın fiil."
+    "A": "Kerem'in gerçekten sorduğu uzunluk sorusunu seçer; hoparlör bunu duymamıştır.",
+    "B": "'Years' sözcüğünü yaşla eşler; cevap tek bir timsahtan söz etmez.",
+    "C": "'Live' sözcüğünü yer sorusuna bağlar; cevapta yer adı yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "akıllı hoparlör"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T04",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
@@ -135,20 +150,22 @@
    "veri": "Cevap: 'They can be about five metres tall.'",
    "sonuc": "How tall…? Cevap B.",
    "celdiriciler": {
-    "A": "Cevap boy.",
-    "C": "Cevap boy.",
-    "D": "Cevap sayı değil boy."
+    "A": "'How old' ile 'how tall' kalıplarını karıştırır; cevap yaş değil boydur.",
+    "C": "Renk sorar; 'five metres' bir renk cevabı değildir.",
+    "D": "Cevaptaki 'five' sayısına bakıp kaç zürafa olduğunu sorar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T05",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -157,7 +174,7 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece is preparing questions for a nature club quiz about wild animals. One of her friends wrote a question that is not about animals.\n\nI. What do wolves eat?\nII. Where do penguins live?\nIII. What time is it?\nIV. How long do elephants live?\n\n**Which questions ask about characteristics of wild animals?**",
+   "kok": "A scientist is coming to Ece's class to talk about camels. The students put their questions in a box. Ms. Aydın wants to ask only about the characteristics of camels.\n\nI. How fast can a camel run?\nII. What do a camel's feet look like?\nIII. How much is a camel ride?\nIV. How long can a camel live without water?\n\n**Which questions should Ms. Aydın ask?**",
    "secenekler": [
     "I and III",
     "I, II and IV",
@@ -165,24 +182,27 @@
     "III and IV"
    ],
    "cevap": "B",
-   "ilke": "Hayvan özellikleri: yiyecek, yaşam yeri, ömür.",
-   "veri": "III konu dışı.",
-   "sonuc": "I, II, IV. Cevap B.",
+   "ilke": "Özellik soruları hayvanın gövdesini, yeteneğini ya da yaşamını sorar.",
+   "veri": "I hız, II ayaklar, IV susuz yaşama süresi. III deve gezisinin fiyatı.",
+   "sonuc": "Devenin özelliklerini soran I, II ve IV'tür.",
    "celdiriciler": {
-    "A": "III saat sorusu.",
-    "C": "III saat sorusu.",
-    "D": "III saat sorusu."
+    "A": "III'teki 'How much' kalıbını hayvanın ağırlığı sanır; soru fiyat sorar.",
+    "C": "Hız ve susuzluk sorularını özellik saymaz, fiyat sorusunu seçer.",
+    "D": "'Ride' sözcüğünü devenin yeteneği sanır; bu bir gezinin ücretidir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "deve üzerine sınıf konuşması"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T06",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -203,54 +223,59 @@
    "veri": "Kart: Fly: no · Swim: yes, very well · Home: Antarctica · Food: fish.",
    "sonuc": "No, they can't. But they swim very well. Cevap A.",
    "celdiriciler": {
-    "B": "Kartta uçamadıkları yazıyor.",
-    "C": "'Can' sorusuna 'don't' ile cevap verilmez.",
-    "D": "Uçamazlar ve Afrika'ya göç etmezler."
+    "B": "Kuşların uçtuğunu düşünür; kartta 'Fly: no' yazar.",
+    "C": "Olumsuz cevabı bulur ama 'Can' sorusuna 'don't' ile cevap verir.",
+    "D": "Leyleklerin göçünü penguenlere taşır, 'Can' sorusuna 'do' ile yanıt verir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T07",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
    "beceri": "soru",
    "zorluk": "orta",
-   "uyaran": "kart",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The panda passport is on the wall in the zoo's panda house. Ali is writing quiz questions from it.\n\n**Which of Ali's questions has the answer \"Bamboo\"?**",
+   "kok": "On a boat trip, the guide says: <i>\"Don't worry! Those hippos are herbivores.\"</i> Defne knows what a hippo is, but she doesn't know the word \"herbivore\". She wants to understand the guide's sentence.\n\n**Which question should Defne ask?**",
    "secenekler": [
-    "Where do pandas live?",
-    "What do pandas eat?",
-    "What do tigers eat?",
-    "Can pandas swim?"
+    "How big are those hippos?",
+    "What do herbivores eat?",
+    "How many hippos can you see?",
+    "Are those hippos herbivores?"
    ],
    "cevap": "B",
-   "ilke": "Cevap (bamboo) pasaporttaki 'Food' satırına aittir; soru doğru hayvanı ve doğru soru kelimesini içermelidir.",
-   "veri": "Pasaport: Name: Mei · Home: mountains of China · Food: bamboo · Weight: about 100 kg.",
-   "sonuc": "What do pandas eat? – Bamboo. Cevap B.",
+   "ilke": "Bilinmeyen sözcüğü açıklatan soru, o sözcüğün gösterdiği özelliği sormalıdır.",
+   "veri": "Herbivore: yalnız bitki yiyen hayvan. 'What do herbivores eat?' – 'They eat only plants.'",
+   "sonuc": "Defne sözcüğün anlamını B sorusunun cevabından öğrenir.",
    "celdiriciler": {
-    "A": "Cevabı 'mountains of China' olurdu.",
-    "C": "Kaplanlar et yer; hayvan yanlış.",
-    "D": "Evet/hayır sorusudur."
+    "A": "Bildiği hayvan hakkında bilgi ister; bilmediği sözcüğü açıklatmaz.",
+    "C": "Rehberin sözüyle ilgisiz bir sayı sorar; 'herbivore' yine anlaşılmaz.",
+    "D": "Rehberin söylediğini soruya çevirir; cevap yalnız 'Yes, they are' olur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
-   "gorsel": "gorseller/T07.png",
+   "gorsel": null,
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "rehberin bilinmeyen sözcüğü"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T08",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -271,20 +296,22 @@
    "veri": "Ranger: Wolves usually hunt at night. In the day, they rest in their dens.",
    "sonuc": "Zaman cevabı → When do wolves hunt? Cevap D.",
    "celdiriciler": {
-    "A": "Cevap uyku yeri (dens) olurdu; ilk cümle avlanma zamanını veriyor.",
-    "B": "Cevap bir neden olurdu.",
-    "C": "Cevap bir sayı olurdu."
+    "A": "Cevaptaki 'rest in their dens' bölümüne bakar; asıl cevap 'at night' zamanıdır.",
+    "B": "Neden sorusunu seçer; cevapta 'because' ya da bir neden yoktur.",
+    "C": "Sayı sorusunu seçer; korucunun cevabında sayı yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T08.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T09",
    "tip": "Görselli · olumsuz kök",
    "kalip": "Görselli · olumsuz kök",
@@ -305,20 +332,22 @@
    "veri": "Kart: Sleep: in the day · Hunt: at night · Food: mice and insects · Special: can turn their heads a lot.",
    "sonuc": "Yaşam süresi kartta yok. Cevap B.",
    "celdiriciler": {
-    "A": "Gündüz uyurlar.",
-    "C": "Fare ve böcek yerler.",
-    "D": "Gece avlanırlar."
+    "A": "'Can NOT' ifadesini kaçırır; uyku zamanı kartta vardır.",
+    "C": "'Food' satırını görmez; fare ve böcek yedikleri kartta yazar.",
+    "D": "'How long' ile 'when' sorularını karıştırır; av zamanı kartta vardır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T09.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG9"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T10",
    "tip": "Bağlam · soru kelimesi",
    "kalip": "Bağlam · soru kelimesi",
@@ -339,20 +368,22 @@
    "veri": "Grafik (kg/gün): elephant 150; giraffe 35; panda 20; lion 7.",
    "sonuc": "How much food do elephants eat? Cevap B.",
    "celdiriciler": {
-    "A": "'How many' sayılabilen isimlerle kullanılır.",
-    "C": "Saat sorar.",
-    "D": "Yer sorar."
+    "A": "'How many' kalıbını miktar için kullanır; 'food' sayılamayan bir addır.",
+    "C": "'A day' ifadesini saat bilgisi sanır; cevap kilogramdır.",
+    "D": "Yer sorusunu seçer; '150 kilograms' bir yer adı değildir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T10.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T11",
    "tip": "Görselli · resim",
    "kalip": "Görselli · resim",
@@ -373,20 +404,22 @@
    "veri": "Tabela: Name: Mira · Age: ? · From: India · Food a day: about 150 kg · Height: about 3 metres.",
    "sonuc": "Eksik bilgi yaş: How old is the elephant? Cevap A.",
    "celdiriciler": {
-    "B": "Boy tabelada var (3 m).",
-    "C": "Yiyecek miktarı tabelada var.",
-    "D": "Nereden geldiği tabelada var (India)."
+    "B": "'Height' satırını okumaz; filin boyu tabelada yaklaşık 3 metredir.",
+    "C": "'Food a day' satırını görür ama bilginin verildiğini fark etmez.",
+    "D": "'From: India' satırını atlar; filin nereden geldiği yazılıdır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG9"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T12",
    "tip": "Bağlam · cevap",
    "kalip": "Bağlam · cevap",
@@ -397,30 +430,32 @@
    "kok_tipi": "olumlu",
    "kok": "Before a safari tour, Defne sees a sign next to the road and asks the ranger.\n\n**Defne:** Are lions dangerous?\n**Ranger:** ______\n\n**Which answer is correct, according to the sign?**",
    "secenekler": [
-    "Yes, they are. They are very strong hunters.",
-    "Yes, they do.",
-    "No, they can't.",
-    "They live in Africa."
+    "Yes, they are strong hunters.",
+    "Yes, they do. They hunt at night.",
+    "No, they can't open the car door.",
+    "No, they aren't. You can walk there."
    ],
    "cevap": "A",
    "ilke": "'Are…?' sorusuna 'Yes, they are / No, they aren't' ile cevap verilir; ek bilgi tabelayla uyumlu olmalıdır.",
    "veri": "Tabela: LION AREA · Stay in your car! · Lions are very strong hunters.",
    "sonuc": "Yes, they are. They are very strong hunters. Cevap A.",
    "celdiriciler": {
-    "B": "'Are' sorusuna 'do' ile cevap verilmez.",
-    "C": "'can't' yapı ve anlam olarak uymuyor.",
-    "D": "Soru yer sormuyor."
+    "B": "Doğru içerik arar ama 'Are' sorusuna 'do' ile cevap verir.",
+    "C": "Tabeladaki 'Stay in your car' uyarısından cevap uydurur; yapı da uymaz.",
+    "D": "Yapıyı doğru kurar ama tabeladaki güvenlik uyarısıyla çelişir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T12.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T13",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -437,58 +472,70 @@
     "4 – 3 – 2 – 1"
    ],
    "cevap": "C",
-   "ilke": "Soru-cevap çiftleri.",
-   "veri": "2→3, 4→1.",
-   "sonuc": "2-3-4-1. Cevap C.",
+   "ilke": "Her soru, kendi soru sözcüğüne uyan cevapla eşleştirilir: 'What … look like' görünüş, 'Where' yer ister.",
+   "veri": "2 → 3 (big and white); 4 → 1 (in the Arctic).",
+   "sonuc": "Kerem'in sorularına uyan sıra 2 – 3 – 4 – 1'dir.",
    "celdiriciler": {
-    "A": "Cevap önce olamaz.",
-    "B": "1, 'where' sorusunun cevabı.",
-    "D": "Soru-cevap çiftleri bozuk."
+    "A": "Satırları yazıldığı sırayla bırakır; konuşma cevapla başlayamaz.",
+    "B": "İlk soruyu bulur ama görünüş sorusuna yer cevabı verir.",
+    "D": "Yer sorusuna görünüş cevabı verir; soru–cevap çiftleri ters düşer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T14",
    "tip": "Görselli · ızgara",
    "kalip": "Görselli · ızgara",
    "beceri": "görsel cevap",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In a picture quiz, Ali asks: <i>\"Which animal has a long neck and eats leaves?\"</i>\n\n**Which picture shows the answer to Ali's question?**",
+   "kok": "In a class game, students roll two dice and make a question. The first number gives the question words, and the second number gives the animal. Zeynep rolls a 3 and then a 2.\n\n**Which question should Zeynep make?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "How long do bees live?",
+    "What do whales eat?",
+    "How long do polar bears live?",
+    "Where do polar bears live?"
    ],
    "cevap": "C",
-   "ilke": "İki ipucu (long neck + eats leaves) resimlerle eşleştirilir.",
-   "veri": "A fil, B aslan, C zürafa, D ceylan.",
-   "sonuc": "Uzun boyunlu, yaprak yiyen: zürafa (C). Cevap C.",
+   "ilke": "İlk zar soru sözcüğü sütunundan, ikinci zar hayvan sütunundan okunur; ikisi bir soruda birleşir.",
+   "veri": "3 → How long; 2 → polar bears.",
+   "sonuc": "Kurulacak soru: 'How long do polar bears live?'",
    "celdiriciler": {
-    "A": "Fil yaprak yer ama boynu uzun değildir.",
-    "B": "Aslan et yer.",
-    "D": "Ceylanın boynu uzun değildir."
+    "A": "İlk zarı doğru okur, ikinci zarda 1. satırdaki hayvanı alır.",
+    "B": "Zarların sırasını karıştırır; önce 2, sonra 3 atılmış gibi okur.",
+    "D": "Hayvanı doğru bulur, 'live' fiiline bakıp soru sözcüğünü 'where' yapar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
-   "gorsel": "gorseller/T14.png",
+   "gorsel": "gorseller/v3_T14.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "zarla soru kurma oyunu",
+   "gorsel_islev": "Zardaki sayıların karşılığı yalnız oyun tablosundadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Zardaki sayıların karşılığı yalnız oyun tablosundadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T15",
    "tip": "Uzun şıklı · röportaj",
    "kalip": "Uzun şıklı · röportaj",
@@ -509,20 +556,22 @@
    "veri": "Plan: Guest: Dr Can Er · Topic: tigers · Ask about: home, food, why they are in danger.",
    "sonuc": "Üç konuyu da soran grup D.",
    "celdiriciler": {
-    "A": "Kişisel ve konu dışı sorular.",
-    "B": "Uzmana kendisi hakkında sorulmuş; kaplanlarla ilgili değil.",
-    "C": "Hayvanat bahçesi bilgisi; plana uymuyor."
+    "A": "Röportajı kişisel sohbet sanır; sorular konuğu ve onun duygularını soruyor.",
+    "B": "Soru sözcüklerini doğru bulur ama 'you' ile kaplanı değil uzmanı sorar.",
+    "C": "'Zoo' ile ilgili soruları konu sanır; plandaki üç başlığı kapsamaz."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T15.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T16",
    "tip": "Bağlam · takip sorusu",
    "kalip": "Bağlam · takip sorusu",
@@ -539,24 +588,26 @@
     "Do you like cheetahs?"
    ],
    "cevap": "A",
-   "ilke": "Takip sorusu yeni bilgi ister.",
-   "veri": "Hız miktarı sorulabilir.",
-   "sonuc": "How fast…? Cevap A.",
+   "ilke": "İyi bir devam sorusu, söylenen bilginin eksik kalan ayrıntısını ister.",
+   "veri": "Bilinen: çita karadaki en hızlı hayvan. Bilinmeyen: hızının ne kadar olduğu.",
+   "sonuc": "'How fast can they run?' yeni bilgi isteyen tek sorudur.",
    "celdiriciler": {
-    "B": "Cevabı zaten belli.",
-    "C": "Söylendi.",
-    "D": "Kişisel; özellik sormuyor."
+    "B": "Rehberin söylediğini yeniden sorar; hızlı olduklarını zaten öğrenmiştir.",
+    "C": "Cevabı bir önceki cümlede verilen soruyu seçer; yeni bilgi istemez.",
+    "D": "Rehberin beğenisini sorar; çitanın özelliği hakkında bilgi vermez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG9"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T17",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -577,88 +628,103 @@
    "veri": "Tablo: lion about 20 hours; giraffe less than 2 hours; elephant about 2–4 hours; owl about 12 hours (in the day).",
    "sonuc": "Zürafa günde 2 saatten az uyur. Cevap C.",
    "celdiriciler": {
-    "A": "20 saat aslana aittir.",
-    "B": "Zürafalar uyur, az uyur.",
-    "D": "Tabloda zürafanın uyku zamanı değil süresi var."
+    "A": "Tablonun ilk satırını okur; yirmi saat aslana aittir.",
+    "B": "'Less than two hours' bilgisini hiç uyumazlar diye yorumlar.",
+    "D": "Baykuş satırındaki parantez bilgisini tersine çevirip zürafaya verir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T17.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T18",
    "tip": "Bağlam · do/does",
    "kalip": "Bağlam · do/does",
    "beceri": "yardımcı fiil",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf is writing a question for the nature quiz:\n\n<i>______ an owl hunt at night?</i>\n\n**Which word completes Yusuf's question?**",
+   "kok": "Dr. Er is working in a quiet library. Yusuf shows him a question about owls on his phone. Dr. Er can't speak there, so he only nods his head to say \"yes\".\n\n**Which question did Yusuf show him?**",
    "secenekler": [
-    "Do",
-    "Is",
-    "Does",
-    "Are"
+    "When does an owl hunt?",
+    "What does an owl hunt at night?",
+    "Does an owl hunt at night?",
+    "How does an owl hunt in the dark?"
    ],
    "cevap": "C",
-   "ilke": "Tekil özne → does.",
-   "veri": "an owl.",
-   "sonuc": "Does. Cevap C.",
+   "ilke": "Yalnız 'yes' ya da 'no' ile cevaplanan sorular 'Do / Does / Can / Is' ile başlar.",
+   "veri": "'When', 'What' ve 'How' bir zaman, ad ya da açıklama ister. 'Does an owl hunt at night?' – 'Yes.'",
+   "sonuc": "Baş sallayarak cevaplanabilecek soru C'dir.",
    "celdiriciler": {
-    "A": "Tekil özne: does.",
-    "B": "hunt fiili ile 'is' olmaz.",
-    "D": "Yapı uyumsuz."
+    "A": "Baykuş ve gece bilgisini eşler; 'When' sorusuna baş sallanarak cevap verilmez.",
+    "B": "Şıkta 'at night' geçtiği için seçer; soru avın adını ister.",
+    "D": "Konusu doğru olduğu için seçer; 'How' bir açıklama ister."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "başını sallayan bilim insanı"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T19",
    "tip": "Grafikli",
    "kalip": "Grafikli",
    "beceri": "amaca uygun soru",
    "zorluk": "orta",
-   "uyaran": "tablo",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem found a table about wild tigers on a website, but one number is missing.\n\n**Which question should Kerem ask his teacher to find the missing information?**",
+   "kok": "Elif talked to a zookeeper about elephants, and it was a great interview. Next week, she will talk to him about zebras. She wants to use the same questions, but one of them isn't suitable for zebras.\n\n**Which question should Elif change?**",
    "secenekler": [
-    "How much meat do tigers eat?",
-    "Where did tigers live in 1970?",
-    "How many tigers are there today?",
-    "How many wild tigers were there in 1970?"
+    "question 1",
+    "question 2",
+    "question 3",
+    "question 4"
    ],
    "cevap": "D",
-   "ilke": "Tabloda eksik olan bilgi (1970'teki sayı) belirlenir; geçmiş zamanla ve 'How many' ile sorulur.",
-   "veri": "Tablo: 1900 about 100,000; 1970 ?; 2010 about 3,200; 2022 about 4,500.",
-   "sonuc": "How many wild tigers were there in 1970? Cevap D.",
+   "ilke": "Bir soru, sorduğu özellik yeni hayvanda da varsa yeniden kullanılabilir.",
+   "veri": "Yer, yiyecek ve ağırlık her hayvanda vardır; hortum (trunk) zebrada yoktur.",
+   "sonuc": "Elif hortumla ilgili 4. soruyu değiştirmelidir.",
    "celdiriciler": {
-    "A": "Tabloda besin bilgisi yok, eksik olan sayı.",
-    "B": "Eksik olan yer değil sayı.",
-    "C": "Bugünkü sayı tabloda var (2022)."
+    "A": "Zebra ile filin evinin farklı olduğunu düşünür; soru yine sorulabilir.",
+    "B": "Zebranın başka yiyecek yediğini düşünür; değişen soru değil cevaptır.",
+    "C": "Zebranın daha hafif olduğunu bilir ama ağırlık sorusu her hayvana uyar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
-   "gorsel": "gorseller/T19.png",
+   "gorsel": "gorseller/v3_T19.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "röportajı başka hayvana uygulama",
+   "gorsel_islev": "Röportajın soruları yalnız not sayfasındadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Röportajın soruları yalnız not sayfasındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SI1_T20",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -679,16 +745,18 @@
    "veri": "Kartlar: wolves – howl; bees – dance; elephants – make very low sounds; owls – hoot.",
    "sonuc": "How do wolves talk to each other? – They howl. Cevap C.",
    "celdiriciler": {
-    "A": "Soru yer soruyor; 'in packs' yaşam biçimidir.",
-    "B": "Yemek sorusuna 'They howl' cevabı uymaz.",
-    "D": "Zaman sorusuna besin cevabı uymaz."
+    "A": "'In packs' cevabını yer sanır; soru da konuşma biçimini sormaz.",
+    "B": "Kartı doğru okur ama cevabı yemek sorusuna bağlar.",
+    "D": "Zaman sorusuna besin cevabı verir; ikisi de kartın konusu değildir."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.SI1 Students will be able to ask people questions about characteristics of wild animals.",
    "gorsel": "gorseller/T20.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak"
+   "kaynak": "Program E7.4.SI1 · Students will be able to ask people questions about characteristics of wild animals. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   }
  ]
 }

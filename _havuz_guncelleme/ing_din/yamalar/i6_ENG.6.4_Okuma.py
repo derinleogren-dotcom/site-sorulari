@@ -1,0 +1,102 @@
+# İngilizce 6 · ENG.6.4_Okuma
+def R(c, ilke, veri, sonuc, **k): return dict(karar="onar", **(c if "secenekler" in c else {"celdiriciler": c}), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    if "g" not in k and not k.pop("kal", 0): k["gorsel"] = None
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, parts, **k): return dict(karar="onar", kurgu=kg, parts=parts, **k)
+def Y(kg, alan, neden, kok, parts, **k):
+    if "g" not in k and not k.pop("kal", 0): k["gorsel"] = None
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=parts, **k)
+BT = []
+BO = []
+T = {
+1: R(sec("B", "At the city hospital", [("In a restaurant", "Babasının iş yerini annesininki sanır; restoranda çalışan aşçı babasıdır."), ("At a university", "Nil'in öğrenci olduğu yeri annesinin iş yeri diye okur."), ("At a clinic near their home", "'Doctor' sözcüğünden tahmin eder, metindeki yeri okumaz.")]),
+  "Ayrıntı sorusunda sorulan kişiyle ilgili cümle bulunur.", "'My mother is a doctor. She works at the city hospital.'", "Emre'nin annesi şehir hastanesinde çalışır.", kurgu="KG15"),
+2: N("KG3", "gece çalışan fırıncı", "T1 ve T2 aynı Emre metnini iki kez kullanıyordu",
+  "Defne has only one minute before the bell. She reads this short text quickly and says three things about it.\n\nI. Mr Acar works while many people are sleeping.\nII. Mr Acar has breakfast at the bakery.\nIII. Suna wants a different job from her father's.\n\n**Which of Defne's sentences are correct?**",
+  sec("C", "I and III", [("Only I", "Suna'nın ev tasarlamak istediğini anlatan son cümleyi okumadan bırakır."), ("I and II", "Ekmeğin fırında yapıldığını görüp kahvaltıyı da orada sanır."), ("II and III", "Gece ikide başlayan işi gündüz işi diye düşünür.")]),
+  "Hızlı okumada saatler, yerler ve kişiler taranıp önermelerle karşılaştırılır.", "İş 2'den 7'ye kadar (I doğru); kahvaltı evde (II yanlış); Suna ev tasarlamak istiyor (III doğru).", "I ve III doğrudur.",
+  uyaran="metin", gorsel_islev="Okunacak metin yalnız belgededir.",
+  g=lambda y: F.belge(y, "The Night Baker", "Mr Acar is a baker. He goes to bed at eight in the evening and gets up very early.\nHe makes bread from two to seven in the morning. Then he takes some warm bread home and has breakfast with his family.\nHis daughter Suna helps him on Sundays, but she doesn't want to be a baker. She loves drawing, and her dream is to design houses.")),
+3: N("KG3", "evde oda değişimi", "Cevap sorudaki cümlenin aynısıydı; metin T1 ile üçüncü kez yineleniyordu",
+  "Bora wrote this page in his diary on Thursday night.\n\n**Why are Bora and his grandfather changing rooms?**",
+  sec("C", "Because the stairs are hard for his grandfather now.", [("Because his grandfather wants to sleep in a bigger room.", "Odaların büyüklüğünden söz edilmediği hâlde kendi tahminini ekler."), ("Because Bora doesn't like the room next to the garden.", "Bora'nın o kapıyı özleyeceğini söylediği cümleyi ters anlar."), ("Because the kitchen is too noisy for Bora at night.", "'Next to the kitchen' bilgisinden metinde olmayan bir neden çıkarır.")]),
+  "Metinde açıkça yazmayan neden, ipuçları birleştirilerek bulunur.", "Dedenin odası yukarıda; dizleri ağrıyor; yeni odası aşağıda.", "Dede artık merdiven çıkmakta zorlandığı için oda değiştiriyorlar.",
+  uyaran="metin", gorsel_islev="Günlük metni ve ipuçları yalnız belgededir.",
+  g=lambda y: K8.sayfa(y, "Thursday, 9 p.m.", "Grandpa's bedroom is upstairs, and my bedroom is downstairs, next to the kitchen. These days Grandpa's knees hurt, and he walks very slowly. On Saturday we're changing rooms! I'll miss my little door to the garden, but I'm happy for Grandpa.", tur="gunluk", imza="Bora")),
+4: R(sec("A", "a factory worker", [("a construction worker", "Kaska ve yeleğe bakar; iş yeri satırındaki 'factory' bilgisini atlar."), ("a firefighter", "Kaskı görünce itfaiyeciyi düşünür, iş yerini kontrol etmez."), ("a traffic police officer", "Yeleğe bakıp karar verir; öteki iki satırı okumaz.")]),
+  "Kartın bütün satırlarına uyan tek meslek aranır.", "Workplace: factory; clothes: helmet, orange vest; 7 a.m. – 3 p.m.", "Üç bilgiye de uyan meslek fabrika işçisidir.", kurgu="KG15"),
+5: R(sec("C", "More students want to be doctors than teachers.", [("Teachers and pilots have the same number of votes.", "Yan yana iki sütunu eşit sanır; 5 ve 3 oy var."), ("More students want to be farmers than pilots.", "En kısa sütunu yanlış okur; farmer 2, pilot 3 oydur."), ("Fewer students want to be teachers than pilots.", "'Fewer' sözcüğünü 'more' gibi anlar; 5, 3'ten fazladır.")]),
+  "Karşılaştırma cümlesi, iki sütunun sayısına bakılarak sınanır.", "doctor 9, teacher 5, pilot 3, farmer 2.", "9 > 5 olduğu için C cümlesi doğrudur.", kurgu="KG7"),
+6: R(sec("A", "People live in different kinds of homes in different places.", [("In big cities, many families live in flats in tall buildings.", "Metindeki tek bir ayrıntıyı bütün metnin konusu sanır."), ("Houses in villages are better because they have got gardens.", "Metinde olmayan bir karşılaştırma ve görüş ekler."), ("People in cold places build their homes from snow.", "Yalnız son cümleyi okuyup ana fikir diye seçer.")]),
+  "Ana fikir, metindeki bütün örnekleri kapsayan cümledir.", "Metin: 'People live in different homes.' Ardından şehir, köy, Karadeniz ve soğuk yer örnekleri.", "Dört örneği de kapsayan cümle A'dır.", kurgu="KG18"),
+7: N("KG15", "teknede yaşayan aile", "Eşleştirmenin dayandığı metin soruda yoktu, T6'daydı; soru tek başına çözülemiyordu",
+  "6A reads a text about Eda's home. Then Ms Kaya says, \"Find the clever idea in Eda's home and connect it to <b>your own</b> home.\"\n\n**Which student does this?**",
+  sec("D", "Our flat is small too. The sofa opens at night, and my cousin sleeps on it.", [("I love the sea too. Last summer we went on a boat trip with my cousin.", "Metindeki fikre değil, 'boat' sözcüğüne bağlantı kurar."), ("Eda's table is a bed at night, and she keeps her clothes under the stairs.", "Metni yineler; kendi eviyle ilgili bir şey söylemez."), ("Our flat is big. There's a table in the kitchen and a bed in every room.", "Kendi evini anlatır ama az yerde çok iş fikrini yakalamaz.")]),
+  "Metinle bağ kurmak, metnin fikrine kendi yaşamından benzer örnek vermektir.", "Eda'nın evinde bir eşya iki iş görüyor: masa yatak, merdiven dolap oluyor.", "Gece yatak olan kanepe aynı fikrin kendi evindeki örneğidir: D.",
+  uyaran="metin", gorsel_islev="Eda'nın evindeki fikir yalnız metindedir.",
+  g=lambda y: F.belge(y, "Our Home on the Water", "Eda and her parents live on a boat. The boat has got only two small rooms, so many things in it do two jobs.\nIn the day, they eat and work at the table. At night, the table becomes Eda's bed.\nThere are drawers under the stairs, and the family keeps clothes there.")),
+8: R(sec("C", "On Sunday", [("On Saturday", "Hafta sonunun iki gününü de kapalı sanır; cumartesi açıktır."), ("On Monday", "'Monday' sözcüğünü görür, satırın açılış saati olduğunu okumaz."), ("On Friday", "'Monday – Saturday' aralığının cumayı da kapsadığını düşünmez.")]),
+  "Tabelada 'closed' yazan satırın günü aranır.", "'Monday – Saturday: 9 a.m. – 9 p.m.' ve 'Sunday: CLOSED'.", "Fırın pazar günü kapalıdır; ekmek cumartesi alınmalıdır.", kurgu="KG15"),
+9: R(sec("B", "She is a vet. She looks after sick animals.", [("She is a teacher. She teaches children about animals.", "Hayvan sözcüğünü görüp öğretmenlikle birleştirir; metinde klinik var."), ("She is a farmer. She looks after cows and chickens.", "Hayvanlara bakan herkesi çiftçi sanır; metinde kedi ve köpek geçer."), ("She is a nurse. She works at a children's clinic.", "'Clinic' sözcüğünü okur, 'animal' sözcüğünü atlar.")]),
+  "Mesajda kişinin mesleği ve yaptığı iş birlikte okunur.", "'My aunt is a vet. … She looks after sick cats and dogs.'", "Zeynep'in teyzesi veterinerdir.", kurgu="KG15"),
+10: R({"A": "Cümleleri yazıldıkları sırayla alır, afişteki varış saatine bakmaz.", "B": "Öğle yemeğini araç kontrolünden önceye koyar; afişte 'First' kontroldür.", "D": "'The next morning' ifadesini öğle yemeğinden önce sanır."},
+  "Olaylar, metindeki saat ve sıra sözcüklerine göre dizilir.", "at seven → first → at noon → the next morning.", "Doğru sıra 2 – 1 – 3 – 4'tür.", kurgu="KG17"),
+11: R({"A": "İlandaki 'Village' sözcüğünü görmez, evi şehir merkezinde sanır.", "B": "Bahçe satırını okumadan III'ü yanlış sayar.", "D": "Üç cümleyi de ilanla karşılaştırmadan doğru kabul eder."},
+  "Her önerme ilandaki ilgili satırla karşılaştırılır.", "'3 bedrooms' (I doğru), 'in Çamlı Village' (II yanlış), 'Big garden with fruit trees' (III doğru).", "Doğru olanlar I ve III'tür.", kurgu="KG18"),
+12: R(sec("D", "a person who flies a plane", [("a person who works in a hotel in Japan", "'Japan' sözcüğüne takılır; dayı orada yalnız üç gün kalıyor."), ("a person who sells tickets at an airport", "'Airport' ipucunu alır, 'flies planes' cümlesini atlar."), ("a person who makes uniforms and hats", "Dayının giydiği üniformayı onun ürettiği şey sanır.")]),
+  "Bilinmeyen sözcüğün anlamı, yanındaki cümlelerdeki ipuçlarından bulunur.", "'He flies planes to many countries. … He is often at the airport.'", "Pilot, uçak kullanan kişidir.", kurgu="KG3"),
+13: R({"B": "Tablonun ilk satırını okur; Mrs Kaya'nın çalışma zamanı 'day'dir.", "C": "Çiftçinin erken kalktığını düşünür; tabloda 'day' yazıyor.", "D": "'—' işaretini gece çalışması sanır; Grandpa emeklidir."},
+  "Tabloda önce 'night' yazan hücre, sonra o satırın kişisi bulunur.", "Uncle Mert – security guard – night.", "Gece çalışan kişi Uncle Mert'tir.", kurgu="KG15"),
+14: R(sec("A", "She is a surgeon.", [("She is a pharmacist.", "Resimdeki ilaca bakar; eczacı ameliyat yapmaz."), ("She is a patient.", "'Patients' sözcüğünü annenin kendisi için kullanıldı sanır."), ("She is a hospital cleaner.", "İşin hastanede olduğunu anlar, 'operations' ipucunu kullanmaz.")]),
+  "Metinde yazmayan meslek, yapılan işe ait ipuçlarından çıkarılır.", "'She had three operations today … all the patients are fine.'", "Ameliyat yapan kişi cerrahtır: surgeon.", kurgu="KG3"),
+15: N("KG14", "evde sırayla değişen görevler", "Metin soruda yoktu ve ev malzemesi sorusu T19'da yineleniyordu",
+  "Can reads this text and likes the rule in it. He wants to use the <b>same rule</b> at home with his sister.\n\n**Which plan uses the rule in the text?**",
+  sec("B", "This week I set the table and she waters the plants. Next week we change.", [("Every week I set the table, and my sister waters the plants.", "Görevleri paylaştırır ama değiştirme kuralını uygulamaz."), ("This week we both water the plants. Next week we both set the table.", "Görev değişir ama herkesin ayrı görevi olmaz."), ("This week I do two tasks. Next week my mum does the tasks for us.", "Değişimi yanlış kişiye verir; kardeşinin hiç görevi kalmaz.")]),
+  "Metindeki kural bulunur, sonra yeni duruma aynen uygulanır.", "Kural: herkesin bir görevi var ve pazar günleri görevler değişiyor.", "İki kardeşin ayrı görev alıp sonraki hafta değiştiği plan B'dir.",
+  uyaran="metin", gorsel_islev="Uygulanacak kural yalnız metindedir.",
+  g=lambda y: K8.sayfa(y, "Who Empties the Bin?", "Both my parents work, so everyone in our family has got a role at home. My dad tidies the kitchen, my mum does the shopping, my brother empties the bin, and I feed the cat. Every Sunday we change our tasks. In this way, everyone learns every job, and it isn't boring!", tur="dergi", imza="Elif, 12")),
+16: N("KG3", "yer altındaki ev", "İlan şıkları şıkta aynen yazıyordu ve görsel çiftlikte havada duran panoydu",
+  "Before reading, Kerem looks only at the title and the headings of this magazine article. Then he guesses.\n\n**Which sentence will Kerem probably read in the article?**",
+  sec("D", "There are holes in the roof, and the sun comes into the rooms.", [("A lift takes the family to their flat on the tenth floor.", "'House' sözcüğünden herhangi bir evi düşünür; bu ev yerin altındadır."), ("They carry their tent to a new place every summer.", "'Unusual home' fikrini çadıra bağlar, başlığı kullanmaz."), ("The house stands on wooden legs above the lake.", "'Under' ile 'above' sözcüklerini karıştırır.")]),
+  "Okumadan önce başlık ve ara başlıklar, metinde ne geçeceğini tahmin ettirir.", "Başlık: 'A House Under the Ground'; ara başlık: 'How Do They Get Light?'", "Işığın eve nasıl girdiğini anlatan cümle D'dir.",
+  uyaran="metin", gorsel_islev="Tahminin dayandığı başlıklar yalnız sayfadadır.",
+  g=lambda y: F.afis(y, "A House Under the Ground", ["1. Why Is It Cool in Summer?", "2. How Many Rooms Are There?", "3. How Do They Get Light?", "4. Do They Like Living There?"])),
+17: N("KG9", "veteriner broşürü", "'He' kime gönderme yapıyor sorusunun şıkları (laboratuvar, yazar) saçmaydı",
+  "Yusuf wants to be a vet. He has got one question: \"Do vets work at weekends?\" The leaflet is long, so he reads only the first sentence of each paragraph.\n\n**Which paragraph should Yusuf read to find his answer?**",
+  sec("D", "Paragraph 4", [("Paragraph 1", "İlk paragrafı seçer; orada okul dersleri anlatılıyor."), ("Paragraph 2", "Çantadaki araçları anlatan bölümü çalışma günleri sanır."), ("Paragraph 3", "Çalışma yeri ile çalışma zamanını karıştırır.")]),
+  "Hızlı okumada paragrafın ilk cümlesi, o paragrafın konusunu gösterir.", "4. paragraf: 'Animals can get ill on any day of the week.'", "Hafta sonu bilgisi günlerden söz eden 4. paragraftadır.",
+  uyaran="metin", gorsel_islev="Paragrafların ilk cümleleri yalnız broşürdedir.",
+  g=lambda y: F.belge(y, "Do You Want to Be a Vet?", "1  At school, Science is a very important lesson for you. ...\n2  A vet's bag is always full. ...\n3  Some vets have got a clinic in town, and others visit farms. ...\n4  Animals can get ill on any day of the week. ...")),
+18: R(sec("B", "a traffic police officer", [("an ambulance driver", "'Traffic lights' ipucunu alır; sürücü işini aracın içinde yapar."), ("an airline pilot", "Üniforma ve şapkaya bakar, trafik ışıklarını atlar."), ("a school security guard", "İnsanlara yardımı görür, arabalara da yardım ettiğini okumaz.")]),
+  "Bilmecenin cevabı bütün ipuçlarına birden uymalıdır.", "Üniforma ve beyaz şapka; dışarıda; trafik ışıklarında insanlara ve arabalara yardım.", "Dört ipucuna da uyan meslek trafik polisidir.", kurgu="KG15"),
+19: R(sec("D", "stone", [("wood", "Balkonun ahşabına bakar; soru duvarların malzemesini istiyor."), ("tiles", "Çatı için yazılan 'red tiles' etiketini duvara taşır."), ("glass", "Pencereleri görür, evin yapıldığı malzemeyi düşünmez.")]),
+  "'Made of' evin duvarlarının yapıldığı malzemeyi söyler.", "Çizimde çatı 'red tiles'; '?' işaretli duvarlar gri taşlardan.", "Boşluğa 'stone' gelir.", kurgu="KG7"),
+20: R(sec("C", "They will talk about their jobs.", [("They will visit the classrooms.", "'Visit our school' ifadesini sınıf gezisi diye yorumlar."), ("They will take the students to work.", "'Jobs' sözcüğünü görüp velilerin iş yerine gidileceğini sanır."), ("They will watch a film about jobs.", "'Conference Hall' yerinden film izleneceği sonucunu çıkarır.")]),
+  "Duyuruda kimin ne yapacağını söyleyen cümle bulunur.", "'Five parents will visit our school. They will talk about their jobs.'", "Veliler meslekleri hakkında konuşacaktır.", kurgu="KG15"),
+}
+O = {
+1: Y("KG3", "okumadan önce tahmin", "Testteki Emre metninin üçüncü kullanımıydı",
+  "You are going to read this page in a children's magazine. First, you only look at the title, the subtitle and the photo notes.",
+  [("Write the job and the workplace of the mother in the text.", "She is a train driver. She works on a night train.", 3, (1, "Yalnız meslek ya da yalnız iş yeri yazan cevap 1 puan alır.")),
+   ("Write one question that this text will probably answer.", "How does the family have breakfast together?", 3, (1, "Sayfadaki notlarla ilgisi olmayan ama doğru kurulan soru 1 puan alır.")),
+   ("Explain how the photo notes helped you write your question.", "Photo 2 shows breakfast at the station, so the text will tell us about it.", 3, (1, "Hangi nottan yararlandığını belirtmeyen cevap 1 puan alır."))],
+  uyaran="metin", gorsel_islev="Başlık ve fotoğraf notları yalnız sayfadadır.",
+  g=lambda y: F.afis(y, "Mum Drives the Night Train", ["One family, two clocks", "Photo 1: Mum leaves home at 9 p.m.", "Photo 2: Breakfast together at the station, 7 a.m.", "Photo 3: A quiet house in the afternoon - Mum is asleep!"])),
+2: P("KG7", [
+  ("Write the most common type of home in the chart and its number.", "Flat: 14 students.", 2, (1, "Yalnız ev türünü ya da yalnız sayıyı yazan cevap 1 puan alır.")),
+  ("Write one sentence comparing two home types.", "More students live in detached houses than in village houses.", 3, (1, "İki ev türünü yazıp karşılaştırma sözcüğü kullanmayan cevap 1 puan alır.")),
+  ("A student says, \"6C is a village school.\" Use the chart to explain if this is probably right or wrong.", "It is probably wrong because fourteen students live in flats and only four live in village houses.", 3, (1, "Yanlış olduğunu söyleyip grafikten sayı vermeyen cevap 1 puan alır."))]),
+3: P("KG8", [
+  ("Write how many bedrooms the flat has got.", "Two bedrooms.", 1, None),
+  ("Write one good thing and one problem about the flat.", "Good: it is near the park and the school. Problem: there is no lift.", 4, (2, "Yalnız iyi yanı ya da yalnız sorunu yazan cevap 2 puan alır.")),
+  ("Kerem's grandma uses a wheelchair and lives with the family. Write if this flat is suitable for them and why.", "It isn't suitable because the flat is on the fourth floor and there is no lift.", 3, (1, "\"Uygun değil\" deyip ilandan neden göstermeyen cevap 1 puan alır."))]),
+4: P("KG5", [
+  ("Write how many hours Mr Öz works in a day.", "Eight hours (from 6 a.m. to 2 p.m.).", 2, (1, "Başlama ve bitiş saatini yazıp süreyi hesaplamayan cevap 1 puan alır.")),
+  ("Mr Öz's son finishes school at 3 p.m. Explain if Mr Öz can meet him at the school door.", "Yes, he can, because he finishes work at 2 p.m., one hour before his son.", 3, (1, "Doğru sonucu yazıp saatleri karşılaştırmayan cevap 1 puan alır.")),
+  ("Next month he starts work at 2 p.m. and works the same number of hours. Write the new finishing time.", "He finishes at 10 p.m.", 2, (1, "8 saati ekleme yolunu gösterip sonucu yanlış bulan cevap 1 puan alır."))]),
+5: P("KG5", [
+  ("Write what igloos are made of.", "They are made of snow.", 1, None),
+  ("Explain why people do not build igloos in hot places.", "Because snow melts in hot weather, and there isn't any snow there.", 3, (1, "Yalnız \"It is hot\" yazıp karla ilişkisini kurmayan cevap 1 puan alır.")),
+  ("Write what kind of home is good for a hot place and give one reason.", "A stone house is good because its thick walls keep the rooms cool.", 4, (2, "Uygun bir ev türü yazıp neden vermeyen cevap 2 puan alır."))]),
+}
