@@ -617,14 +617,14 @@ T.append({'tip': 'karşılaştırma',
 
 t(tip="karar",kalip="görselli",z="zor",g="P27",
   k="Bir araştırma ekibi Mars gezici modeli için üç tekerlek tasarımını kum ve keskin taşlarla dolu bir test alanında denedi. Kaynaklar, Mars yüzeyinin gevşek kum ve sivri kayalarla kaplı olduğunu belirtiyor.\n\n**Test görüntülerine göre ekibin modelinde kullanması gereken tasarım ve gerekçesi hangisidir?**",
-  s=["2. tasarım; geniş ve tırtıklı olduğu için kuma az batar ve havası olmadığı için taşlarda patlamaz.",
+  s=["2. tasarım; tırtıkları kuma tutunur, metal olduğu için de taşlarda patlamaz.",
      "3. tasarım; şişirilmiş lastik olduğu için taşlı zeminde en güvenli tekerlektir.",
-     "1. tasarım; ince ve düz olduğu için kumun içinde en kolay ilerleyen tekerlektir.",
+     "1. tasarım; yüzeyi düz olduğu için kumun içinde en kolay ilerleyen tekerlektir.",
      "1. tasarım; kuma gömüldüğü için aracın devrilmesini önler."],
   cel=[None,"3. tasarımda sivri taş lastiğe batmış ve hava kaçmaktadır; şişirilmiş lastik keskin kayalarda patlayabilir.",
-       "1. tasarım kuma derin gömülmüştür; ince tekerlek gevşek kumda saplanır.",
+       "1. tasarım kuma derin gömülmüştür; düz yüzeyli tekerlek gevşek kumda saplanır.",
        "Tekerleğin kuma gömülmesi aracın ilerlemesini engeller; devrilmeyi önlemek için tasarlanmış bir özellik değildir."],
-  coz="Test görüntülerinde ince tekerlek kuma derin gömülmüş, şişirilmiş lastik keskin taşla delinmiş, geniş tırtıklı metal tekerlek ise kumun üstünde kalmıştır. Mars'ın gevşek kum ve sivri kayalı yüzeyi için hem az batan hem delinmeyen 2. tasarım uygundur. 3. tasarım en güçlü çeldiricidir; Dünya'daki araçlarda yaygın olduğu için güvenli sanılır.")
+  coz="Test görüntülerinde düz tekerlek kuma derin gömülmüş, şişirilmiş lastik keskin taşla delinmiş, tırtıklı metal tekerlek ise kumun üstünde kalmıştır. Mars'ın gevşek kum ve sivri kayalı yüzeyi için hem az batan hem delinmeyen 2. tasarım uygundur. 3. tasarım en güçlü çeldiricidir; Dünya'daki araçlarda yaygın olduğu için güvenli sanılır.")
 
 T.append({'tip': 'neden-sonuç',
  'kalip': 'grafikli',

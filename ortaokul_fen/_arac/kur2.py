@@ -77,14 +77,30 @@ def yer_tutucu(p, kod, istem):
     sat.append(s)
     for i, t in enumerate(sat[:12]): dr.text((40, 120 + i * 42), t, font=ImageFont.truetype(FN, 28), fill="#777")
     im.save(p)
+def kirp(im):  # dıştaki beyaz boşluğu at (üretilen görsellerde pay çok değişiyor)
+    from PIL import ImageChops
+    b = ImageChops.difference(im, Image.new("RGB", im.size, "white")).convert("L").point(lambda v: 255 if v > 24 else 0).getbbox()
+    if not b: return im
+    m = 14; return im.crop((max(0, b[0] - m), max(0, b[1] - m), min(im.width, b[2] + m), min(im.height, b[3] + m)))
+def bos_bant(im):  # panellerin altında bırakılmış boş etiket bandı: (üst, alt) ya da None
+    import numpy as np
+    a = np.asarray(im.convert("L")); W = a.shape[1]; dolu = (a < 232).mean(axis=1) > .02  # dikey çerçeve çizgileri sayılmaz
+    y = im.height - 1
+    while y > 0 and (not dolu[y] or (a[y] < 232).mean() > .6) and im.height - y < 40: y -= 1
+    alt = y
+    while y > 0 and not dolu[y]: y -= 1
+    return (y, alt) if 50 <= alt - y <= .3 * im.height else None
 def etiketle(src, et, p):
-    im = Image.open(src).convert("RGB"); W = 1400; im = im.resize((W, int(im.height * W / im.width)))
+    im = kirp(Image.open(src).convert("RGB")); W = 1400; im = im.resize((W, int(im.height * W / im.width)))
     if et:
-        h = 90; yeni = Image.new("RGB", (W, im.height + h), "white"); yeni.paste(im, (0, 0)); dr = ImageDraw.Draw(yeni)
-        f = ImageFont.truetype(FB, 44); n = len(et)
+        n = len(et); h = 90; f = ImageFont.truetype(FB, 44); bant = bos_bant(im)
+        while max(ImageDraw.Draw(im).textlength(t, font=f) for t in et) > W / n - 20 and f.size > 26: f = ImageFont.truetype(FB, f.size - 2)
+        if bant: y0 = (bant[0] + bant[1]) / 2 - f.size * .6
+        else:
+            y0 = im.height + 18; yeni = Image.new("RGB", (W, im.height + h), "white"); yeni.paste(im, (0, 0)); im = yeni
+        dr = ImageDraw.Draw(im)
         for i, t in enumerate(et):
-            cx = W * (i + .5) / n; tw = dr.textlength(t, font=f); dr.text((cx - tw / 2, im.height + 18), t, font=f, fill="#222")
-        im = yeni
+            cx = W * (i + .5) / n; dr.text((cx - dr.textlength(t, font=f) / 2, y0), t, font=f, fill="#222")
     im.save(p)
 def ham(ad):
     y = [f"{d}/ham/{ad}.jpg", f"{d}/ham/{ad}.png"] + [f"{GQ}/{S.KOD}_{ad}.{e}" for e in ("png", "jpeg", "jpg")]
