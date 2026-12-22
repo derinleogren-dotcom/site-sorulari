@@ -413,7 +413,7 @@
    "baglam": true,
    "baglam_alani": "sahne ışıkları",
    "kok_tipi": "olumlu",
-   "kok": "Bir sahnedeki üç spotun yandığı anlar çizelgede işaretlenmiştir. Düzen hiç değişmemektedir.",
+   "kok": "Bir sahnedeki iki spotun yandığı anlar çizelgede işaretlenmiştir. Düzen hiç değişmemektedir.",
    "ilke": "Birlikte yanma anları sürelerin ortak katlarıdır.",
    "veri": "",
    "sonuc": "",
@@ -428,14 +428,14 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Her spotun kaç saniyede bir yandığını <b>belirleyiniz.</b>",
-     "beklenen": "A 4, B 6, C 10 saniyede bir",
+     "kok": "İki spotun kaçar saniyede bir yandığını <b>belirleyiniz.</b>",
+     "beklenen": "A 4, B 6 saniyede bir",
      "puan": 3,
      "oy_no": "7.1.",
      "puanlama": {
       "tam": "7.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A 4, B 6, C 10 saniyede bir",
-      "kismi": "KISMİ PUAN (1 PUAN): Üç süreden ikisini doğru okuyan cevap 1 puan alır.",
+      "tam_cevap": "A 4, B 6 saniyede bir",
+      "kismi": "KISMİ PUAN (1 PUAN): Sürelerden yalnız birini doğru okuyan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -454,20 +454,20 @@
     },
     {
      "label": "c",
-     "kok": "Üç spotun 0'dan sonra ilk kez birlikte yanacağı anı, çizelgenin dışında kaldığını da belirterek <b>hesaplayınız.</b>",
-     "beklenen": "4, 6 ve 10'un en küçük ortak katı 60'tır; 60. saniye, çizelge 30'da bittiği için görünmez.",
+     "kok": "Çizelge 60. saniyeye uzatılsaydı eklenen bölümde hangi anlarda birlikte yanacaklarını <b>hesaplayınız.</b>",
+     "beklenen": "4 ile 6'nın ortak katları 12 artarak sürer: 36, 48 ve 60. saniyeler.",
      "puan": 4,
      "oy_no": "7.3.",
      "puanlama": {
       "tam": "7.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4, 6 ve 10'un en küçük ortak katı 60'tır; 60. saniye, çizelge 30'da bittiği için görünmez.",
-      "kismi": "KISMİ PUAN (2 PUAN): 60'ı bulup çizelgeyle ilişkisini belirtmeyen cevap 2 puan alır.",
+      "tam_cevap": "4 ile 6'nın ortak katları 12 artarak sürer: 36, 48 ve 60. saniyeler.",
+      "kismi": "KISMİ PUAN (2 PUAN): 12'şer arttığını yazıp anlardan birini unutan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A 4, B 6, C 10 saniyede bir; b) 0, 12 ve 24. saniyeler; c) 4, 6 ve 10'un en küçük ortak katı 60'tır; 60. saniye, çizelge 30'da bittiği için görünmez."
+   "beklenen": "a) A 4, B 6 saniyede bir; b) 0, 12 ve 24. saniyeler; c) 4 ile 6'nın ortak katları 12 artarak sürer: 36, 48 ve 60. saniyeler."
   },
   {
    "tur": "açık uçlu",
@@ -588,7 +588,7 @@
     },
     {
      "label": "c",
-     "kok": "60 kişilik bir sınıfta herkese birer sandviç ve ayran düşmesi için bu paketlerle kaç tane sandviç ve ayran alınması gerektiğini <b>belirleyiniz.</b>",
+     "kok": "60 kişilik bir sınıfta herkese birer sandviç ve ayran düşmesi için yine eşit sayıda olmak üzere en az kaç sandviç ve ayran alınması gerektiğini <b>belirleyiniz.</b>",
      "beklenen": "60'tan küçük olmayan ilk ortak kat 72'dir; 72 sandviç ve 72 ayran alınır.",
      "puan": 3,
      "oy_no": "9.3.",
@@ -743,7 +743,7 @@
    "baglam": true,
    "baglam_alani": "çikolata atölyesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir çikolata atölyesinin üç çeşit çikolatası grafikte verilmiştir. Her kutuya tek çeşit ve eşit sayıda çikolata konacaktır. Usta, \"Kutulara 15'er çikolata koyarsak hiç artmaz.\" diyor.",
+   "kok": "Bir çikolata atölyesinin iki çeşit çikolatası grafikte verilmiştir. Her kutuya tek çeşit ve eşit sayıda çikolata konacaktır. Usta, \"Kutulara 16'şar çikolata koyarsak hiç artmaz.\" diyor.",
    "ilke": "Kutudaki çikolata sayısı üç sayının da böleni olmalıdır.",
    "veri": "",
    "sonuc": "",
@@ -759,45 +759,45 @@
     {
      "label": "a",
      "kok": "Ustanın sözünü grafikteki sayıları kullanarak <b>sınayınız.</b>",
-     "beklenen": "Yanlıştır; 30 ve 75, 15'e bölünür ama 50, 15'e bölünmez.",
+     "beklenen": "Yanlıştır; 48, 16'ya bölünür ama 72, 16'ya bölünmez (8 çikolata artar).",
      "puan": 4,
      "oy_no": "12.1.",
      "puanlama": {
       "tam": "12.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yanlıştır; 30 ve 75, 15'e bölünür ama 50, 15'e bölünmez.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yalnız iki çeşidi denetleyip karar veren cevap 2 puan alır.",
+      "tam_cevap": "Yanlıştır; 48, 16'ya bölünür ama 72, 16'ya bölünmez (8 çikolata artar).",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir çeşidi denetleyip karar veren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
      "kok": "Bir kutuya en çok kaç çikolata konabileceğini <b>bulunuz.</b>",
-     "beklenen": "30, 50 ve 75'in ortak bölenlerinin en büyüğü 5'tir.",
+     "beklenen": "48 ile 72'nin ortak bölenlerinin en büyüğü 24'tür.",
      "puan": 3,
      "oy_no": "12.2.",
      "puanlama": {
       "tam": "12.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "30, 50 ve 75'in ortak bölenlerinin en büyüğü 5'tir.",
-      "kismi": "KISMİ PUAN (1 PUAN): İki sayının ortak bölenini bulup üçüncüyü hesaba katmayan cevap 1 puan alır.",
+      "tam_cevap": "48 ile 72'nin ortak bölenlerinin en büyüğü 24'tür.",
+      "kismi": "KISMİ PUAN (1 PUAN): 24'ten küçük bir ortak bölen bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
      "kok": "Bu durumda gereken kutu sayısını <b>hesaplayınız.</b>",
-     "beklenen": "6 + 10 + 15 = 31 kutu",
+     "beklenen": "2 + 3 = 5 kutu",
      "puan": 3,
      "oy_no": "12.3.",
      "puanlama": {
       "tam": "12.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6 + 10 + 15 = 31 kutu",
-      "kismi": "KISMİ PUAN (1 PUAN): İki çeşit için kutu sayısını doğru bulan cevap 1 puan alır.",
+      "tam_cevap": "2 + 3 = 5 kutu",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir çeşit için kutu sayısını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Yanlıştır; 30 ve 75, 15'e bölünür ama 50, 15'e bölünmez.; b) 30, 50 ve 75'in ortak bölenlerinin en büyüğü 5'tir.; c) 6 + 10 + 15 = 31 kutu"
+   "beklenen": "a) Yanlıştır; 48, 16'ya bölünür ama 72, 16'ya bölünmez (8 çikolata artar).; b) 48 ile 72'nin ortak bölenlerinin en büyüğü 24'tür.; c) 2 + 3 = 5 kutu"
   },
   {
    "tur": "açık uçlu",
@@ -956,7 +956,7 @@
    "baglam": true,
    "baglam_alani": "oyuncak tren",
    "kok_tipi": "olumlu",
-   "kok": "Bir oyuncak treninde küçük tekerin çevresi 9 cm, büyük tekerin çevresi 15 cm'dir. Tekerlerin yere değen noktaları kırmızıya boyanıyor ve tren kaymadan ilerliyor.",
+   "kok": "Bir oyuncak treninde küçük tekerin çevresi 9 cm, büyük tekerin çevresi 15 cm'dir. Tekerlerin yere değen noktaları işaretleniyor ve tren kaymadan ilerliyor.",
    "ilke": "Teker tam tur attığında aynı nokta yeniden yere değer.",
    "veri": "",
    "sonuc": "",
@@ -971,7 +971,7 @@
    "parts": [
     {
      "label": "a",
-     "kok": "İki kırmızı noktanın birlikte yeniden yere değmesi için trenin kaç cm ilerlemesi gerektiğini <b>bulunuz.</b>",
+     "kok": "İki işaretli noktanın birlikte yeniden yere değmesi için trenin kaç cm ilerlemesi gerektiğini <b>bulunuz.</b>",
      "beklenen": "9 ile 15'in en küçük ortak katı 45'tir; 45 cm.",
      "puan": 4,
      "oy_no": "15.1.",
@@ -1098,7 +1098,7 @@
    "baglam": true,
    "baglam_alani": "göl çevresi",
    "kok_tipi": "olumlu",
-   "kok": "Bir belediye, dörtgen biçimli gölün çevresine köşelere de gelecek biçimde eşit aralıklarla can simidi direği dikecektir. Aralık metre cinsinden bir doğal sayı olacaktır; kenar uzunlukları çizimdedir.",
+   "kok": "Bir belediye, dikdörtgen biçimli süs havuzunun çevresine köşelere de gelecek biçimde eşit aralıklarla can simidi direği dikecektir. Aralık metre cinsinden bir doğal sayı olacaktır; kenar uzunlukları çizimdedir.",
    "ilke": "Köşelere direk gelmesi için aralık bütün kenarları bölmelidir.",
    "veri": "",
    "sonuc": "",
@@ -1114,12 +1114,12 @@
     {
      "label": "a",
      "kok": "Seçilebilecek en büyük aralığı <b>bulunuz.</b>",
-     "beklenen": "45, 60, 45 ve 90'ın en büyük ortak böleni 15'tir; 15 m.",
+     "beklenen": "75 ile 60'ın ortak bölenlerinin en büyüğü 15'tir; 15 m.",
      "puan": 3,
      "oy_no": "17.1.",
      "puanlama": {
       "tam": "17.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "45, 60, 45 ve 90'ın en büyük ortak böleni 15'tir; 15 m.",
+      "tam_cevap": "75 ile 60'ın ortak bölenlerinin en büyüğü 15'tir; 15 m.",
       "kismi": "KISMİ PUAN (1 PUAN): 5 m gibi daha küçük bir ortak bölen bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
@@ -1127,32 +1127,32 @@
     {
      "label": "b",
      "kok": "Bu aralıkla gereken direk sayısını <b>hesaplayınız.</b>",
-     "beklenen": "Çevre 240 m; 240 ÷ 15 = 16 direk",
+     "beklenen": "Çevre 270 m; 270 ÷ 15 = 18 direk",
      "puan": 4,
      "oy_no": "17.2.",
      "puanlama": {
       "tam": "17.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Çevre 240 m; 240 ÷ 15 = 16 direk",
-      "kismi": "KISMİ PUAN (2 PUAN): Çevreyi 240 m bulup direk sayısını yanlış hesaplayan cevap 2 puan alır.",
+      "tam_cevap": "Çevre 270 m; 270 ÷ 15 = 18 direk",
+      "kismi": "KISMİ PUAN (2 PUAN): Çevreyi 270 m bulup direk sayısını yanlış hesaplayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
      "kok": "Aralık 10 m seçilirse köşelerde sorun çıkıp çıkmayacağını <b>açıklayınız.</b>",
-     "beklenen": "Çıkar; 45, 10'a bölünmediğinden 45 m'lik kenarların ucuna direk denk gelmez.",
+     "beklenen": "Çıkar; 75, 10'a bölünmediğinden 75 m'lik kenarların ucuna direk denk gelmez.",
      "puan": 3,
      "oy_no": "17.3.",
      "puanlama": {
       "tam": "17.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çıkar; 45, 10'a bölünmediğinden 45 m'lik kenarların ucuna direk denk gelmez.",
-      "kismi": "KISMİ PUAN (1 PUAN): Sorun çıkacağını söyleyip 45'in bölünmediğini belirtmeyen cevap 1 puan alır.",
+      "tam_cevap": "Çıkar; 75, 10'a bölünmediğinden 75 m'lik kenarların ucuna direk denk gelmez.",
+      "kismi": "KISMİ PUAN (1 PUAN): Sorun çıkacağını söyleyip 75'in bölünmediğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 45, 60, 45 ve 90'ın en büyük ortak böleni 15'tir; 15 m.; b) Çevre 240 m; 240 ÷ 15 = 16 direk; c) Çıkar; 45, 10'a bölünmediğinden 45 m'lik kenarların ucuna direk denk gelmez."
+   "beklenen": "a) 75 ile 60'ın ortak bölenlerinin en büyüğü 15'tir; 15 m.; b) Çevre 270 m; 270 ÷ 15 = 18 direk; c) Çıkar; 75, 10'a bölünmediğinden 75 m'lik kenarların ucuna direk denk gelmez."
   },
   {
    "tur": "açık uçlu",
@@ -1344,7 +1344,7 @@
     },
     {
      "label": "c",
-     "kok": "Cam silme 6 günde bir yapılsaydı aynı güne denk gelme sayısının nasıl değişeceğini <b>açıklayınız.</b>",
+     "kok": "Cam silme, ilki 6 Nisan'da olmak üzere 6 günde bir yapılsaydı aynı güne denk gelme sayısının nasıl değişeceğini <b>açıklayınız.</b>",
      "beklenen": "6'nın her katı 3'ün de katıdır; 6, 12, 18, 24 ve 30 olmak üzere 5 gün denk gelir.",
      "puan": 4,
      "oy_no": "20.3.",
@@ -1624,7 +1624,7 @@
    "baglam": true,
    "baglam_alani": "teleferik",
    "kok_tipi": "olumlu",
-   "kok": "Bir teleferik istasyonunda üç hattın bilgileri tabloda verilmiştir. Üç hattın kabinleri 10.00'da birlikte hareket etmiştir.",
+   "kok": "Bir teleferik istasyonunda iki hattın bilgileri tabloda verilmiştir. İki hattın kabinleri 10.00'da birlikte hareket etmiştir.",
    "ilke": "Birlikte hareket aralığı, sürelerin ortak katlarının en küçüğüdür.",
    "veri": "",
    "sonuc": "",
@@ -1652,33 +1652,33 @@
     },
     {
      "label": "b",
-     "kok": "Üç hattın birlikte hareket edeceği ilk saati <b>hesaplayınız.</b>",
-     "beklenen": "12, 16 ve 18'in en küçük ortak katı 144; 2 saat 24 dakika sonra 12.24",
+     "kok": "10.00'dan sonra 12.00'ye kadar kabinlerin kaç kez birlikte hareket edeceğini saatleriyle <b>belirleyiniz.</b>",
+     "beklenen": "Ortak katlar 48, 96, 144, … dir; 120'yi aşmayan 48 ile 96'dır: 2 kez, 10.48 ve 11.36",
      "puan": 4,
      "oy_no": "25.2.",
      "puanlama": {
       "tam": "25.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "12, 16 ve 18'in en küçük ortak katı 144; 2 saat 24 dakika sonra 12.24",
-      "kismi": "KISMİ PUAN (2 PUAN): 144 dakikayı bulup saati yanlış yazan cevap 2 puan alır.",
+      "tam_cevap": "Ortak katlar 48, 96, 144, … dir; 120'yi aşmayan 48 ile 96'dır: 2 kez, 10.48 ve 11.36",
+      "kismi": "KISMİ PUAN (2 PUAN): 2 kez bulup saatlerden birini yanlış yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Zirve hattının aralığı 24 dakikaya çıkarsa üç hattın buluşma aralığının kaç dakikaya ineceğini <b>belirleyiniz.</b>",
-     "beklenen": "12, 16 ve 24'ün en küçük ortak katı 48; 144 dakikadan 48 dakikaya iner.",
+     "kok": "Göl hattının aralığı 18 dakikaya çıkarsa iki hattın buluşma aralığının kaç dakikaya ineceğini <b>belirleyiniz.</b>",
+     "beklenen": "12 ile 18'in en küçük ortak katı 36; 48 dakikadan 36 dakikaya iner.",
      "puan": 3,
      "oy_no": "25.3.",
      "puanlama": {
       "tam": "25.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12, 16 ve 24'ün en küçük ortak katı 48; 144 dakikadan 48 dakikaya iner.",
-      "kismi": "KISMİ PUAN (1 PUAN): 24'ün 12'nin katı olduğunu söyleyip 48'i bulamayan cevap 1 puan alır.",
+      "tam_cevap": "12 ile 18'in en küçük ortak katı 36; 48 dakikadan 36 dakikaya iner.",
+      "kismi": "KISMİ PUAN (1 PUAN): 12 ile 18'in katlarını yazıp ilk ortak katı seçemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 12 ile 16'nın en küçük ortak katı 48; saat 10.48; b) 12, 16 ve 18'in en küçük ortak katı 144; 2 saat 24 dakika sonra 12.24; c) 12, 16 ve 24'ün en küçük ortak katı 48; 144 dakikadan 48 dakikaya iner."
+   "beklenen": "a) 12 ile 16'nın en küçük ortak katı 48; saat 10.48; b) Ortak katlar 48, 96, 144, … dir; 120'yi aşmayan 48 ile 96'dır: 2 kez, 10.48 ve 11.36; c) 12 ile 18'in en küçük ortak katı 36; 48 dakikadan 36 dakikaya iner."
   },
   {
    "tur": "açık uçlu",
@@ -1695,7 +1695,7 @@
    "baglam": true,
    "baglam_alani": "tesisatçı",
    "kok_tipi": "olumlu",
-   "kok": "Bir tesisatçının elinde uzunlukları çizimde verilen üç boru vardır. Boruları hiç artmadan eş parçalara kesecek, her kesim için 5 TL alacaktır.",
+   "kok": "Bir tesisatçının elinde uzunlukları çizimde verilen iki boru vardır. Boruları hiç artmadan eş parçalara kesecek, her kesim için 5 TL alacaktır.",
    "ilke": "Bir boruda kesim sayısı parça sayısının 1 eksiğidir.",
    "veri": "",
    "sonuc": "",
@@ -1711,12 +1711,12 @@
     {
      "label": "a",
      "kok": "Olabilecek en uzun parçanın boyunu <b>bulunuz.</b>",
-     "beklenen": "54, 72 ve 90'ın en büyük ortak böleni 18'dir; 18 cm.",
+     "beklenen": "54 ile 90'ın ortak bölenlerinin en büyüğü 18'dir; 18 cm.",
      "puan": 3,
      "oy_no": "26.1.",
      "puanlama": {
       "tam": "26.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "54, 72 ve 90'ın en büyük ortak böleni 18'dir; 18 cm.",
+      "tam_cevap": "54 ile 90'ın ortak bölenlerinin en büyüğü 18'dir; 18 cm.",
       "kismi": "KISMİ PUAN (1 PUAN): 18'den küçük bir ortak bölen bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
@@ -1724,32 +1724,32 @@
     {
      "label": "b",
      "kok": "Bu parçalar için ödenecek kesim ücretini <b>hesaplayınız.</b>",
-     "beklenen": "3, 4 ve 5 parça için 2 + 3 + 4 = 9 kesim; 9 · 5 = 45 TL",
+     "beklenen": "3 ve 5 parça için 2 + 4 = 6 kesim; 6 · 5 = 30 TL",
      "puan": 4,
      "oy_no": "26.2.",
      "puanlama": {
       "tam": "26.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3, 4 ve 5 parça için 2 + 3 + 4 = 9 kesim; 9 · 5 = 45 TL",
-      "kismi": "KISMİ PUAN (2 PUAN): Parça sayılarını bulup kesim sayısını parça sayısına eşit alan (60 TL) cevap 2 puan alır.",
+      "tam_cevap": "3 ve 5 parça için 2 + 4 = 6 kesim; 6 · 5 = 30 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Parça sayılarını bulup kesim sayısını parça sayısına eşit alan (40 TL) cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
      "kok": "Parçalar 9 cm olsaydı ücretin iki katına çıkıp çıkmayacağını <b>açıklayınız.</b>",
-     "beklenen": "Çıkmaz; 6, 8 ve 10 parça için 5 + 7 + 9 = 21 kesim, 105 TL olur (90 TL değil).",
+     "beklenen": "Çıkmaz; 6 ve 10 parça için 5 + 9 = 14 kesim, 70 TL olur (60 TL değil).",
      "puan": 3,
      "oy_no": "26.3.",
      "puanlama": {
       "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çıkmaz; 6, 8 ve 10 parça için 5 + 7 + 9 = 21 kesim, 105 TL olur (90 TL değil).",
-      "kismi": "KISMİ PUAN (1 PUAN): 21 kesimi bulup ücretleri karşılaştırmayan cevap 1 puan alır.",
+      "tam_cevap": "Çıkmaz; 6 ve 10 parça için 5 + 9 = 14 kesim, 70 TL olur (60 TL değil).",
+      "kismi": "KISMİ PUAN (1 PUAN): 14 kesimi bulup ücretleri karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 54, 72 ve 90'ın en büyük ortak böleni 18'dir; 18 cm.; b) 3, 4 ve 5 parça için 2 + 3 + 4 = 9 kesim; 9 · 5 = 45 TL; c) Çıkmaz; 6, 8 ve 10 parça için 5 + 7 + 9 = 21 kesim, 105 TL olur (90 TL değil)."
+   "beklenen": "a) 54 ile 90'ın ortak bölenlerinin en büyüğü 18'dir; 18 cm.; b) 3 ve 5 parça için 2 + 4 = 6 kesim; 6 · 5 = 30 TL; c) Çıkmaz; 6 ve 10 parça için 5 + 9 = 14 kesim, 70 TL olur (60 TL değil)."
   },
   {
    "tur": "açık uçlu",

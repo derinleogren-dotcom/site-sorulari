@@ -215,3 +215,33 @@ def kupler(yuk, k=34, renk="mavi"):
             for z in range(yuk[i][j]):
                 o += yuz([P(i+1, j, z), P(i+1, j+1, z), P(i+1, j+1, z+1), P(i+1, j, z+1)], on) + yuz([P(i+1, j+1, z), P(i, j+1, z), P(i, j+1, z+1), P(i+1, j+1, z+1)], yan) + yuz([P(i, j, z+1), P(i, j+1, z+1), P(i+1, j+1, z+1), P(i+1, j, z+1)], ust)
     return svg(28 + (R + S) * c, 28 + mx * k + (R + S) * s, o)
+# ---- süreç ve etiket modelleri ----
+def olay(son, L, etk, ilk=0, sag=""):
+    """L: [(ad, [anlar])], etk: {değer: yazı}"""
+    X = lambda v: 96 + 396 * (v - ilk) / (son - ilk); o = ""; n = len(L); H = 50 + 46 * n
+    for v, t in etk.items(): o += cz(X(v), 14, X(v), H - 34, "#cfd8e3", 1.1, "4 4") + yaz(X(v), H - 14, t, 14)
+    for j, (ad, P) in enumerate(L):
+        y = 32 + 46 * j; o += cz(88, y, 500, y, C, 1.6) + yaz(80, y + 5, ad, 15, a="end", w=700)
+        for v in P: o += (f'<circle cx="{X(v):.1f}" cy="{y}" r="7" fill="{M}"/>', dik(X(v) - 6, y - 6, 12, 12, "#d9465f"), f'<path d="M{X(v):.1f} {y-8}l8 14h-16Z" fill="#15936b"/>')[j]
+    return svg(520, H, o + (yaz(505, H - 14, sag, 14, a="end") if sag else ""))
+def bant(L, kes=None, W=520):
+    """L: [(ad, uzunluk, yazı)]; kes: parça uzunluğu (kesik çizgi)."""
+    m = max(z[1] for z in L); x0 = 18 + max(en(z[0], 16) for z in L); g = W - x0 - 20; o = ""
+    for i, (ad, u, t) in enumerate(L):
+        y = 34 + 62 * i; w = g * u / m; o += yaz(8, y + 20, ad, 16, a="start", w=700) + dik(x0, y, w, 28, ACIK[i % 6], "#46566b", 4, 1.5) + yaz(x0 + w/2, y - 7, t, 15, w=700)
+        if kes:
+            q = kes
+            while q < u - 1e-9: o += cz(x0 + g*q/m, y - 3, x0 + g*q/m, y + 31, C, 1.6, "4 3"); q += kes
+    return svg(W, 24 + 62 * len(L), o)
+def ekran(L, renk="#a7f3a0"):
+    """Dijital göstergeler: [(ad, yazı)]"""
+    n = len(L); g = min(200, (508 - 14*(n-1)) / n); o = ""; b = min(30, *((g - 34) / max(1, len(t)) / .6 for _, t in L))
+    for i, (ad, t) in enumerate(L):
+        x = 6 + i * (g + 14); o += dik(x, 6, g, 84, "#5b6b7a", "#33414e", 14, 2) + dik(x + 10, 20, g - 20, 56, "#1f2a33", rx=6) + yaz(x + g/2, 57, t, b, renk, w=700) + yaz(x + g/2, 112, ad, 16, K, w=700)
+    W = 12 + n*g + 14*(n-1); q = max(0, (420 - W) / 2); return svg(W + 2*q, 124, f'<g transform="translate({q:.0f} 0)">{o}</g>')
+def etiket(L):
+    """Fiyat/ürün etiketleri: [(ad, yazı)]"""
+    n = len(L); g = (508 - 12*(n-1)) / n; o = ""; b = min(20, *((g - 40) / max(1, len(t)) / .57 for _, t in L))
+    for i, (ad, t) in enumerate(L):
+        x = 6 + i*(g + 12); o += f'<path d="M{x} 34L{x+18} 10H{x+g}V58H{x+18}Z" fill="{ACIK[(i+1) % 6]}" stroke="#46566b" stroke-width="1.6"/><circle cx="{x+18}" cy="34" r="4" fill="#fff" stroke="#46566b"/>' + yaz(x + g/2 + 10, 41, t, b, w=700) + yaz(x + g/2 + 6, 82, ad, 16, K, w=700)
+    return svg(520, 94, o)
