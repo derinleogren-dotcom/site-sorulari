@@ -37,9 +37,14 @@ def S(yol, kod, *ogeler, kirp=None):
             _, x, y, w, h, m, uc, boy = o; x0, y0, x1, y1 = x * W, y * H, (x + w) * W, (y + h) * H
             d.rounded_rectangle((x0, y0, x1, y1), 28, fill="white", outline=MUR, width=3)
             if uc:
-                ux, uy = uc[0] * W, uc[1] * H; m0 = min(max(ux, x0 + 60), x1 - 60); ky = y1 if uy > y1 else y0; s = -1 if uy > y1 else 1
-                d.polygon([(m0 - 20, ky + 3 * s), (m0 + 20, ky + 3 * s), (ux, uy)], fill="white")
-                d.line([(m0 - 20, ky), (ux, uy), (m0 + 20, ky)], fill=MUR, width=3)
+                ux, uy = uc[0] * W, uc[1] * H
+                if y0 < uy < y1:                                     # uç balonun yanında: kuyruk yan kenardan çıkar
+                    m0 = min(max(uy, y0 + 50), y1 - 50); kx = x1 if ux > x1 else x0; s = -1 if ux > x1 else 1
+                    a, c, ic = (kx, m0 - 18), (kx, m0 + 18), [(kx + 3 * s, m0 - 18), (kx + 3 * s, m0 + 18)]
+                else:
+                    m0 = min(max(ux, x0 + 60), x1 - 60); ky = y1 if uy > y1 else y0; s = -1 if uy > y1 else 1
+                    a, c, ic = (m0 - 20, ky), (m0 + 20, ky), [(m0 - 20, ky + 3 * s), (m0 + 20, ky + 3 * s)]
+                d.polygon(ic + [(ux, uy)], fill="white"); d.line([a, (ux, uy), c], fill=MUR, width=3)
             while True:
                 f = _font(boy); sat = _sar(d, m, f, x1 - x0 - 44)
                 if len(sat) * boy * 1.25 <= y1 - y0 - 24 and all(d.textlength(s, font=f) <= x1 - x0 - 44 for s in sat): break

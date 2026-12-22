@@ -114,6 +114,13 @@ def yama_yukle(hat, birim):
     if os.path.exists(f2):
         ns["duzelt"] = duzelt; ns["hat_birim"] = (hat, birim); ns["TABAN_GORSEL"] = lambda no: subprocess.run(["git", "show", f"{TABAN}:{os.path.join(os.path.dirname(yollar(hat, birim)['T']), eski[no]['gorsel'])}"], cwd=R, capture_output=True, check=True).stdout
         exec(compile(open(f2, encoding="utf-8").read(), f2, "exec"), dict(ns))   # kopya: yamanın yardımcılarını ezmesin
+    f3 = os.path.join(B, "sahne_yerlesim.py")       # gelen Gemini sahneleri: YER[kod] = çizim, varsa duzelt(...)
+    if os.path.exists(f3):
+        n3 = dict(ns, YER={}); exec(compile(open(f3, encoding="utf-8").read(), f3, "exec"), n3)
+        for t in "TO":
+            for no, d in ns.get(t, {}).items():
+                g = n3["YER"].get(kod(hat, birim, t, no))
+                if g: d["g"] = g; d.pop("istem", None); d.pop("gorsel", None)
     return ns
 
 
