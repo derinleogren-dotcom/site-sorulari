@@ -83,7 +83,38 @@ def kitler(hat):
 
 def yama_yukle(hat, birim):
     f = os.path.join(B, "yamalar", f"{hat}_{birim}.py")
-    ns = kitler(hat); exec(compile(open(f, encoding="utf-8").read(), f, "exec"), ns); return ns
+    ns = kitler(hat); exec(compile(open(f, encoding="utf-8").read(), f, "exec"), ns)
+    # Kör çözümde çıkan kusurların toplu düzeltmesi (yamanın üstüne işlenir)
+    f2 = os.path.join(B, "kor_duzeltme.py"); eski = {}
+
+    def duzelt(h, b, no, kok_=(), sik=None, svg_=(), **k):
+        if (h, b) != (hat, birim): return
+        if not eski: eski.update({q["no"]: q for q in taban(yollar(hat, birim)["T"])["sorular"]})
+        T = ns["T"]; z = eski[no]; d = T.setdefault(no, dict(karar="onar"))
+        if no in ns.get("BT", []): ns["BT"] = [x for x in ns["BT"] if x != no]
+        kok = d.get("kok", z["kok"])
+        for a, y in kok_:
+            assert a in kok, (h, b, no, a); kok = kok.replace(a, y)
+        if kok_: d["kok"] = kok
+        if sik:
+            s = list(d.get("secenekler", z["secenekler"])); c = dict(d.get("celdiriciler", z.get("celdiriciler") or {})); dog = d.get("cevap", z["cevap"])
+            for harf, m in sik.items():
+                s["ABCD".index(harf)] = m[0]
+                if harf != dog: c[harf] = m[1]
+            d["secenekler"] = s; d["celdiriciler"] = c
+        if svg_:
+            yol = os.path.join(os.path.dirname(yollar(hat, birim)["T"]), z["gorsel"])
+            def cizdir(y):
+                m = subprocess.run(["git", "show", f"{TABAN}:{yol}"], cwd=R, capture_output=True, text=True, check=True).stdout
+                for a, yeni in svg_:
+                    assert a in m, (h, b, no, a); m = m.replace(a, yeni)
+                open(y, "w", encoding="utf-8").write(m)
+            d["g"] = cizdir
+        d.update(k)
+    if os.path.exists(f2):
+        ns["duzelt"] = duzelt; ns["hat_birim"] = (hat, birim); ns["TABAN_GORSEL"] = lambda no: subprocess.run(["git", "show", f"{TABAN}:{os.path.join(os.path.dirname(yollar(hat, birim)['T']), eski[no]['gorsel'])}"], cwd=R, capture_output=True, check=True).stdout
+        exec(compile(open(f2, encoding="utf-8").read(), f2, "exec"), dict(ns))   # kopya: yamanın yardımcılarını ezmesin
+    return ns
 
 
 duz = lambda s: re.sub(r"<[^>]+>|\*\*", "", " ".join(s) if isinstance(s, list) else str(s or ""))
