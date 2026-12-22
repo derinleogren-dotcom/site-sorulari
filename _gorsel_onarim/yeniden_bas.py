@@ -13,6 +13,13 @@ import cairosvg
 
 A = "/mnt/project-files/sayfa_duzeni/kod/a_duzeni.py"
 
+def hale(m):
+    """cairosvg paint-order bilmez, beyaz hale yazıyı örter: haleyi ve yazıyı ayrı çizer."""
+    if "paint-order" not in m.group(1): return m.group(0)
+    a = re.sub(r'\s(?:paint-order|stroke[\w-]*)="[^"]*"', "", m.group(1))
+    a = re.sub(r"(?:paint-order|stroke[\w-]*)\s*:[^;\"]*;?", "", a)
+    return m.group(0) + f"<text{a}>{m.group(2)}</text>"
+
 def bas(pdf):
     pdf = os.path.abspath(pdf); kl = os.path.dirname(pdf)
     d = json.load(open(os.path.join(kl, "sorular.json"))); d = copy.deepcopy(d)
@@ -28,7 +35,8 @@ def bas(pdf):
             src = os.path.join(kl, g)
             if g.endswith(".svg"):
                 out = os.path.join(t, f"g{i}.png")
-                cairosvg.svg2png(url=src, write_to=out, output_width=1400, unsafe=True)
+                sv = re.sub(r"<text([^>]*)>(.*?)</text>", hale, open(src, encoding="utf-8").read(), flags=re.S)
+                cairosvg.svg2png(bytestring=sv.encode(), url=src, write_to=out, output_width=1400, unsafe=True)
                 q["gorsel"] = out
             else:
                 q["gorsel"] = src
