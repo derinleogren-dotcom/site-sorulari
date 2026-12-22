@@ -1,5 +1,6 @@
 """python3 yerlestir.py GELEN_KLASÖR [--dene]  — üretilen görselleri, etiketlerini basıp bekleyen sorulara yerleştirir.
 Etiket yerleri etiket_konum.json'dadır: {kod: [[x, y, yazı], …]} (x, y görsele oranla 0-1; tek harf/rakam daire, öteki yazılar kutu olur).
+Kırpılacak görsel {"kirp": [x0, y0, x1, y1], "etiket": […]} diye yazılır; etiket yerleri kırpılmış görsele göredir.
 Etiketi istenen ama konumu yazılmamış görseller yerleştirilmez, listelenir. "ATLA" yazılanlar yerleştirilmez."""
 import sys, os, json, glob
 from PIL import Image, ImageDraw, ImageFont
@@ -20,6 +21,11 @@ def bas(im, L):
         d.text((x - w / 2 - l, y - h / 2 - u), t, font=f, fill="#1d1d1f")
     return im
 
+def hazirla(im, k):
+    if isinstance(k, dict):
+        x0, y0, x1, y1 = k["kirp"]; W, H = im.size; im = im.crop((int(x0*W), int(y0*H), int(x1*W), int(y1*H))); k = k.get("etiket", [])
+    return bas(im, k)
+
 def main():
     G = {os.path.splitext(os.path.basename(f))[0]: f for f in glob.glob(sys.argv[1] + "/*") if f.lower().endswith((".png", ".jpg", ".jpeg", ".webp"))}
     K = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "etiket_konum.json"), encoding="utf-8")); dene = "--dene" in sys.argv
@@ -36,7 +42,7 @@ def main():
                 yol = f"gorseller/{c}.jpg"; n += 1
                 if dene: continue
                 os.makedirs(os.path.join(os.path.dirname(y), "gorseller"), exist_ok=True)
-                bas(Image.open(G[c]).convert("RGB"), K.get(c, [])).save(os.path.join(os.path.dirname(y), yol), quality=88)
+                hazirla(Image.open(G[c]).convert("RGB"), K.get(c, [])).save(os.path.join(os.path.dirname(y), yol), quality=88)
                 s["gorsel"] = yol; s.pop("gorsel_bekleyen"); deg = True
             if deg: json.dump(d, open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("yerleşen", n, "· etiketi eksik", eksik, "· atlanan", atla, "· sorusu bulunmayan", sorted(kalan))
