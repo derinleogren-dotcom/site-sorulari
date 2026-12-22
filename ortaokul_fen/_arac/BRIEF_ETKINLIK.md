@@ -21,3 +21,5 @@ Oku: `/mnt/project-files/fewrite_motorlar/soru-yazim-motoru/SKILL.md` §9 · `..
 
 ## Dönüş (yalnız bu, kısa)
 Etkinlik başına bir satır: KOD_E · başlık · öğrencinin yaptığı iş · görev tipleri. Sonra: doğruladığın gerçekler, emin olmadığın noktalar, yapmadığın kontrol.
+Ek (ilk turdan): tabloda `gen` uzunluğu `bas` ile aynı olmalı. Çizim görevinde yanıtı `cev` içinde sözle ver. Görsele dayanan görevin yanıtını istemde açıkça tarif ettiğin ayrıntıya bağla.
+Yazılmış öteki etkinliklerin başlık ve olaylarıyla çakışma: `grep -h "baslik=" etkinlik/*.py` ile bak.
