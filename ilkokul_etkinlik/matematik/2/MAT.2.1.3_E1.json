@@ -3,18 +3,18 @@
  "sinif": 2,
  "kod": "MAT.2.1.3",
  "no": "08",
- "bicim": "bireysel",
+ "bicim": "grup",
  "sure": "2 ders saati",
  "kazanim": "Sayıların sırasını belirleyebilme",
- "baslik": "Sayıları Sıralıyorum",
+ "baslik": "Sıra Kimde?",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "yaz",
-    "yonerge": "Kartlardaki sayıları küçükten büyüğe sırala.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V01.png",
-    "gyuk": 30,
+    "yonerge": "Numarası küçük olan önce çağrılıyor. Dört kişinin çağrılma sırasını yaz.",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_T35_y.png",
+    "gyuk": 44,
     "alt": [
      {
       "tip": "kutular",
@@ -22,44 +22,10 @@
        {
         "degerler": [
          {
-          "cevap": "40"
-         },
-         "<",
-         {
-          "cevap": "47"
-         },
-         "<",
-         {
-          "cevap": "70"
-         },
-         "<",
-         {
-          "cevap": "74"
-         }
-        ],
-        "ok": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Çocukların kartlarına bak. Büyükten küçüğe doğru adlarını yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V02.png",
-    "gyuk": 40,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "Yusuf"
+          "cevap": "Dede"
          },
          {
-          "cevap": "Kerem"
+          "cevap": "Can"
          },
          {
           "cevap": "Ayşe"
@@ -73,33 +39,70 @@
       ]
      }
     ],
-    "cevap": "Yusuf 85, Kerem 63, Ayşe 58, Ece 36"
+    "cevap": "Dede (58), Can (59), Ayşe (62), Ece (64)"
    },
    {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Dairelere <, > ya da = yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V08.png",
-    "gyuk": 30,
-    "cevap": "56 < 65, 80 > 79, 33 = 33"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Hangi sayı daha büyük? Neden? Yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V04.png",
-    "gyuk": 32,
-    "satir": 1,
-    "cevap": "41 daha büyük; 4 onluk 3 onluktan fazladır (birlik sayısı önemli değil)."
+    "tip": "adimlar",
+    "ikon": "grup",
+    "yonerge": "Grubunla canlandır: <u>Canlı Kuyruk</u>",
+    "adimlar": [
+     "Beş arkadaş 10 ile 99 arasında birer sayı seçip kâğıda yazsın.",
+     "Konuşmadan, küçükten büyüğe yan yana dizilsinler.",
+     "Yeni gelen bir arkadaş sayısını göstersin ve doğru yere girsin."
+    ],
+    "alt": [
+     {
+      "tip": "kutular",
+      "satirlar": [
+       {
+        "degerler": [
+         {
+          "cevap": ""
+         },
+         {
+          "cevap": ""
+         },
+         {
+          "cevap": ""
+         },
+         {
+          "cevap": ""
+         },
+         {
+          "cevap": ""
+         },
+         {
+          "cevap": ""
+         }
+        ],
+        "ok": false,
+        "on": "Kuyruğumuz:"
+       }
+      ]
+     },
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "cevap": "Örnek: 47’den büyük, 53’ten küçük olduğu için ikisinin arasına girdi.",
+      "balon": "Yeni gelen arkadaş neden o iki kişinin arasına girdi?"
+     }
+    ],
+    "cevap": "Sayılar gruba göre değişir; altı sayı küçükten büyüğe olmalı."
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Yusuf kitapları küçükten büyüğe dizdiğini söylüyor. Yanlış yerdeki kitapları daire içine al. Doğru sırayı yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V07.png",
-    "gyuk": 36,
+    "ikon": "dusun",
+    "yonerge": "Yusuf kitapları küçükten büyüğe dizmek istedi ama yanıldı. İki kitabın yerini değiştirerek düzelt, yeni sırayı yaz.",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V07.png",
+    "kirp": [
+     0.28,
+     0,
+     1,
+     1
+    ],
+    "gyuk": 48,
     "alt": [
      {
       "tip": "kutular",
@@ -126,86 +129,106 @@
        }
       ]
      }
-    ]
+    ],
+    "cevap": "94 ile 59 yer değiştirir: 45, 49, 54, 59, 94"
    },
    {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Göğüs numarası en küçük olan Kerem yarışı birinci mi bitirecek? Ne düşünüyorsun?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V06.png",
-    "gyuk": 36,
-    "satir": 1,
-    "cevap": "Yarıştaki sıra konuma göredir, göğüs numarasına göre değil."
+    "tip": "tablo",
+    "ikon": "grup",
+    "yonerge": "Arkadaşınla oyna: 0-9 kartlarından iki kart çek, onlarla en büyük sayını kur. Ortaya <, > ya da = koy.",
+    "baslik": [
+     "Tur",
+     "Benim sayım",
+     "<, >, =",
+     "Arkadaşımın sayısı"
+    ],
+    "satir_yuk": 15,
+    "satirlar": [
+     [
+      "1. tur",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "2. tur",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "3. tur",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ]
+    ],
+    "cevap": "Çekilen kartlara göre değişir. Büyük rakam onlar basamağına konmalı (3 ve 8 → 83)."
    },
    {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Kartlarla iki basamaklı sayılar yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V11.png",
-    "genislik": "yarim",
-    "gyuk": 24,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "75"
-         }
-        ],
-        "ok": false,
-        "on": "En büyük:"
-       }
-      ]
-     },
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "25"
-         }
-        ],
-        "ok": false,
-        "on": "En küçük:"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Puan tablosuna göre birinci kim?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.3/MAT.2.1.3_V10.png",
-    "genislik": "yarim",
-    "gyuk": 40,
-    "satir": 1,
-    "cevap": "Yusuf (97)"
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Kartlarını hangi basamağa koyacağına nasıl karar verdin? Bir örnekle anlat.",
+    "satir": 2,
+    "cevap": "Büyük rakamı onlar basamağına koydum. Örnek: 3 ve 8 ile 83, 38’den büyüktür; çünkü 8 onluk 3 onluktan çoktur."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "İki sayıyı karşılaştırırım.",
-  "Sayıları küçükten büyüğe ve büyükten küçüğe sıralarım.",
+  "Sayıları küçükten büyüğe sıralarım.",
+  "Bir sayının hangi iki sayı arasına gireceğini bulurum.",
   "<, > ve = işaretlerini doğru kullanırım."
  ],
  "ogretmen": {
-  "amac": "Öğrenci 100’e kadar sayıları onluk ve birlik sayısına bakarak karşılaştırır, sıralar ve sembollerle gösterir.",
+  "amac": "Öğrenci 100’e kadar sayıları karşılaştırır, sıralar, verilen bir sayının sıradaki yerini belirler ve kararını basamaklara dayandırır.",
   "materyal": [
-   "Sayı kartları"
+   "Boş kâğıt ve kalın kalem",
+   "Her ikiliye 0-9 rakam kartları"
   ],
   "uygulama": [
-   "1. görevde önce onluklara bakmayı öğretin.",
-   "4. görevde blokları sayarak karşılaştırma yaptırın.",
-   "6. görevde sıra ile numara farkını tartışın."
+   "1. görevde sıra numarası alınan yerleri (banka, hastane) kısaca konuşun.",
+   "2. görevi sınıfın önünde ya da bahçede oynatın; sonra gruplar kendi kuyruğunu yazsın.",
+   "3. görevde yanlış iki kitabı öğrenci bulsun; hangi sırada bozulduğunu gösterttirin.",
+   "4. görevde çekilen kartlar geri konup karıştırılsın.",
+   "5. görevde 0 çekilince ne yapıldığını da sorun."
   ],
+  "kabul": [
+   "2. görevde aynı sayıyı seçen iki kişi yan yana durabilir; eşitlik (=) konuşulur.",
+   "5. görevde “Önce onlara baktım.” gibi kısa yanıtlar, örnekle desteklenirse yeterlidir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "59, 62’den büyüktür; çünkü 9 daha büyüktür.",
+    "soru": "59’da kaç onluk, 62’de kaç onluk var? Bloklarla karşılaştır."
+   },
+   {
+    "yanilgi": "< işareti ters kullanılır.",
+    "soru": "Yazdığını sesli oku: Küçük olan hangi tarafta kaldı?"
+   }
+  ],
+  "olcme": "Önce onluklara bakıyor mu? Araya giren sayının yerini iki komşusuyla açıklıyor mu?",
   "farklilastirma": {
-   "destek": "Sayıları sayı doğrusunda gösterip “sağdaki büyüktür” kuralıyla çalışın.",
-   "zengin": "Öğrenci 3 rakam kartıyla yazılabilecek bütün sayıları büyükten küçüğe sıralasın."
-  },
-  "olcme": "Öğrenci önce onlar basamağına mı bakıyor? 38 ile 41’de birlik sayısına aldanıyor mu?"
- }
+   "destek": "Sayı doğrusu ya da yüzlük tablo üzerinde sayıların yerini gösterterek sıralatın.",
+   "zengin": "Öğrenci üç rakam kartıyla kurulabilecek bütün iki basamaklı sayıları bulup büyükten küçüğe sıralasın."
+  }
+ },
+ "etk_sinifi": "E3"
 }

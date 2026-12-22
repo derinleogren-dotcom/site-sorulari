@@ -3,179 +3,73 @@
  "sinif": 3,
  "kod": "MAT.3.1.14",
  "no": "14",
- "bicim": "bireysel",
+ "etk_sinifi": "E4",
+ "bicim": "ikili",
  "sure": "2 ders saati",
  "kazanim": "Olayların oluş sürelerini tahmin ederek yargıda bulunabilme",
- "baslik": "Ne Kadar Sürer?",
+ "baslik": "Süre Avcıları",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Bu işleri kısa süreden uzun süreye sırala.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.14/MAT.3.1.14_V07.png",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "el yıkama"
-         },
-         "<",
-         {
-          "cevap": "yemek"
-         },
-         "<",
-         {
-          "cevap": "uyku"
-         }
-        ],
-        "ok": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "tablo",
-    "baslik": [
-     "Olay",
-     "Saniye",
-     "Dakika",
-     "Saat",
-     "Gün"
-    ],
-    "satirlar": [
-     [
-      "Diş fırçalamak",
-      "",
-      {
-       "cevap": "✓"
-      },
-      "",
-      ""
-     ],
-     [
-      "Uçakla şehirler arası yolculuk",
-      "",
-      "",
-      {
-       "cevap": "✓"
-      },
-      ""
-     ],
-     [
-      "Tohumun filizlenmesi",
-      "",
-      "",
-      "",
-      {
-       "cevap": "✓"
-      }
-     ],
-     [
-      "İp atlarken 10 sıçrama",
-      {
-       "cevap": "✓"
-      },
-      "",
-      "",
-      ""
-     ]
-    ],
-    "satir_yuk": 10,
-    "ikon": "isaretle",
-    "yonerge": "Her olayın süresini en iyi anlatan birimi ✓ ile işaretle."
-   },
-   {
-    "tip": "gorsel",
     "ikon": "dusun",
-    "yonerge": "Kek fırına saat 14:00’te girdi. Yaklaşık ne zaman çıkar? Tahmin et.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.14/MAT.3.1.14_V05.png",
-    "gyuk": 34,
+    "yonerge": "El yıkama, yemek yeme ve gece uykusu ne kadar sürer? Kısadan uzuna sırala, süresini tahmin et.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.14/MAT.3.1.14_V07.png",
+    "gyuk": 44,
     "alt": [
      {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": ""
-         }
-        ],
-        "ok": false,
-        "on": "Tahminim:"
-       },
-       {
-        "degerler": [
-         {
-          "cevap": "14:40"
-         }
-        ],
-        "ok": false,
-        "on": "Gerçek:"
-       }
+      "tip": "tablo",
+      "baslik": [
+       "Sıra",
+       "İş",
+       "Tahminim (birimiyle)"
       ],
-      "yan": true
+      "satirlar": [
+       [
+        "1",
+        {
+         "cevap": "el yıkama"
+        },
+        {
+         "cevap": "20-30 saniye"
+        }
+       ],
+       [
+        "2",
+        {
+         "cevap": "yemek"
+        },
+        {
+         "cevap": "20-40 dakika"
+        }
+       ],
+       [
+        "3",
+        {
+         "cevap": "uyku"
+        },
+        {
+         "cevap": "9-11 saat"
+        }
+       ]
+      ],
+      "satir_yuk": 11
      }
     ],
-    "cevap": "Kek yaklaşık 40 dakikada pişer; 14:40."
-   }
-  ],
-  [
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Kerem “Okula 5 saatte yürürüm.” diyor. Tahmini akla yatkın mı? Düzelt.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.14/MAT.3.1.14_V12.png",
-    "gyuk": 32,
-    "satir": 2,
-    "cevap": "Hayır; okula yürümek dakikalar sürer (ör. 15 dakika)."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Kerem 50 metreyi 58 saniyede koştu. Bu süre bir dakikadan az mı, çok mu?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.14/MAT.3.1.14_V09.png",
-    "gyuk": 28,
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Az",
-        "dogru": true
-       },
-       {
-        "metin": "Çok"
-       },
-       {
-        "metin": "Eşit"
-       }
-      ]
-     }
-    ]
+    "cevap": "El yıkama 20-30 saniye, yemek 20-40 dakika, uyku 9-11 saat."
    },
    {
     "tip": "tablo",
+    "ikon": "deney",
+    "yonerge": "Biriniz yapsın, biriniz süre tutsun. Önce tahmini, sonra ölçümü yazın.",
+    "rozet": "İkili",
     "baslik": [
-     "Etkinlik",
-     "Tahminim",
-     "Ölçtüğüm"
+     "Ne yapıyoruz?",
+     "Tahminim (saniye)",
+     "Ölçtüğüm (saniye)",
+     "Fark"
     ],
     "satirlar": [
-     [
-      "Sınıfı bir tur yürümek",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
      [
       "Adımı 5 kez yazmak",
       {
@@ -183,10 +77,40 @@
       },
       {
        "cevap": ""
+      },
+      {
+       "cevap": ""
       }
      ],
      [
-      "20’ye kadar saymak",
+      "Yerinde 10 kez sıçramak",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "20 küpü üst üste dizmek",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "Kendi seçtiğim iş:",
+      {
+       "cevap": ""
+      },
       {
        "cevap": ""
       },
@@ -195,33 +119,79 @@
       }
      ]
     ],
-    "satir_yuk": 10,
-    "ikon": "grup",
-    "rozet": "İkili",
-    "yonerge": "Arkadaşınla süre tut. Önce tahmin et, sonra saat ile ölç.",
-    "cevap": "Öğrenciye göre değişir."
+    "satir_yuk": 13,
+    "alt": [
+     {
+      "tip": "metin",
+      "metin": "**Güvenlik:** Sıçramadan önce çevreni boşalt, ayakkabı bağını kontrol et."
+     }
+    ],
+    "cevap": "Öğrenciye göre değişir; fark büyük sayıdan küçük sayı çıkarılarak bulunur."
+   }
+  ],
+  [
+   {
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "En çok hangi işte şaştın? Neden şaştığını ve ölçümde ne yanlış gidebileceğini yaz.",
+    "satir": 3,
+    "cevap": "Örnek: Kronometreyi geç durdurduk; işi hızlı yapacağımı sanmıştım."
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "gozle",
+    "yonerge": "Kutulardaki sayılar günleri gösteriyor. Filizin topraktan çıkma süresini ölçmek için saat mi, takvim mi kullanırsın? Nedenini yaz.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.14/MAT.3.1.14_V10.png",
+    "gyuk": 38,
+    "satir": 2,
+    "cevap": "Takvim. Tohum 1. gün ekilmiş, filiz 4. gün görülmüş; süre günlerle ölçülür."
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "dusun",
+    "yonerge": "Kerem, mahallesindeki okula 5 saatte yürüyeceğini söylüyor. Tahminini düzelt, gerekçeni yaz.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.14/MAT.3.1.14_V12.png",
+    "gyuk": 48,
+    "satir": 2,
+    "cevap": "Örnek: 15 dakika. 5 saat, neredeyse bir okul günü kadar sürer."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Olayların süresini uygun birimle tahmin ederim.",
-  "Tahminimi ölçerek kontrol ederim.",
-  "Akla yatkın olmayan tahmini fark ederim."
+  "Bir işin süresini uygun birimle tahmin ederim.",
+  "Tahminimi ölçerek denetlerim.",
+  "Akla uymayan tahmini düzeltirim."
  ],
  "ogretmen": {
-  "amac": "Öğrenci olayların süresini uygun zaman birimiyle tahmin eder, tahminini ölçümle karşılaştırır ve tahminlerin akla yatkınlığını yargılar.",
+  "amac": "Öğrenci günlük işlerin süresini uygun birimle tahmin eder, ölçer, farkın nedenini açıklar ve tahminlerin akla uygunluğunu yargılar.",
   "materyal": [
-   "Kronometre ya da saniyeli saat"
+   "İkili başına kronometre ya da saniyeli saat",
+   "20 küp"
   ],
   "uygulama": [
-   "2. görevde neden o birimi seçtiklerini sorun.",
-   "4. görevde gerçekçi süreleri tartışın.",
-   "Son görevde süreyi öğretmen ya da bir öğrenci tutsun."
+   "1. görevde sıralamadan sonra “Neden saniye, neden saat?” diye sorun.",
+   "2. görevden önce herkes gözünü kapatıp 30 saniyeyi tahmin etsin; böylece saniye duygusu oluşur.",
+   "2. görevde bütün tahminler ölçümden önce yazılmış olsun. 3. görev bu tabloya dayanır.",
+   "4. görevde kartlardaki gün numaralarını inceletin.",
+   "5. görevde öğrenciler kendi yol sürelerini söylesin."
+  ],
+  "kabul": [
+   "Okula yürüme süresi için 5-40 dakika arası gerekçeli yanıtlar kabul edilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Uzun gelen her işe “saat” der.",
+    "soru": "Bir saat, kaç ders süresinden uzundur?"
+   },
+   {
+    "yanilgi": "Tahmini ölçüme göre değiştirir.",
+    "soru": "Tahminin farklı çıkması neden sorun değil?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Önce 1 dakikanın ne kadar olduğunu sınıfça hissedin (1 dakika sessiz bekleme).",
-   "zengin": "Öğrenci bir günlük programını tahmini sürelerle yazsın."
+   "destek": "Önce 10 saniye ve 1 dakikayı birlikte bekleyip hissettirin.",
+   "zengin": "Akşam programını tahmini sürelerle yazıp evde ölçsün."
   },
-  "olcme": "Öğrenci birim seçimini gerçek yaşamla ilişkilendiriyor mu?"
+  "olcme": "İyi: birimi uygun, farkın nedenini söyler. Gelişiyor: birimi uygun, tahmini uzak. Destek gerekir: saniye, dakika ve saati karıştırır."
  }
 }

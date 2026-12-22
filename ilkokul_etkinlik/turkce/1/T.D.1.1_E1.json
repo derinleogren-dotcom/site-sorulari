@@ -9,71 +9,78 @@
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Öğretmen kitap okuyor. Onu dinlemeyen çocukları daire içine al.",
+    "yonerge": "Öğretmen kitap okuyor. Dinlemeyen çocukları daire içine al. Nereden anladın? Söyle.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.D.1.1/T.D.1.1_V01.png",
-    "gyuk": 58,
-    "cevap": "Birbirine dönüp konuşan iki çocuk (Kerem ve Yusuf)"
+    "gyuk": 56,
+    "cevap": "Birbirine dönük oturan iki çocuk (Yusuf ve Kerem). Gözleri ve bedenleri öğretmene dönük değil."
    },
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Dede masal anlatıyor. Ayşe hangi resimde daha iyi dinler? Altına ✓ koy.",
+    "ikon": "dusun",
+    "yonerge": "Ayşe dedesini dinliyor. İki resimde ne farklı? Hangisinde daha iyi duyar, tahminini söyle.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.D.1.1/T.D.1.1_V02.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Televizyon açıkken"
-       },
-       {
-        "metin": "Televizyon kapalıyken",
-        "dogru": true
-       }
-      ]
-     }
-    ],
-    "cevap": "Televizyon kapalıyken (2. resim)"
+    "gyuk": 44,
+    "cevap": "Birinde televizyon açık, ötekinde kapalı. Tahmin öğrenciye özgüdür; 3. görevde sınanır."
    },
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Yusuf annesini hangi resimde doğru dinliyor? Altına ✓ koy.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.D.1.1/T.D.1.1_V03.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "1. resim",
-        "dogru": true
-       },
-       {
-        "metin": "2. resim"
-       }
-      ]
-     }
+    "tip": "tablo",
+    "ikon": "deney",
+    "yonerge": "Dinleme deneyi: Öğretmenin beş sözcük söyler. Aklında kaç tane kaldı? Önce tahminini, sonra bulduğunu yaz.",
+    "baslik": [
+     "Sınıf nasıl?",
+     "Tahminim",
+     "Aklımda kalan"
     ],
-    "cevap": "1. resim: annesine bakıyor"
+    "satirlar": [
+     [
+      "Gürültülü",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "Sessiz",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ]
+    ],
+    "satir_yuk": 14,
+    "rozet": "Deney",
+    "cevap": "Sayılar öğrenciye özgü (0–5). Çoğunlukla sessiz turda daha çok sözcük kalır."
+   }
+  ],
+  [
+   {
+    "tip": "adimlar",
+    "ikon": "konus",
+    "yonerge": "Ne buldun?",
+    "adimlar": [
+     "Hangisinde daha çok sözcük aklında kaldı? Tahminin tuttu mu?",
+     "Neden böyle oldu? Arkadaşına anlat."
+    ],
+    "cevap": "Gürültüde sesler karışır, dikkat dağılır; sessizlikte konuşanı duyarız.",
+    "rozet": "İkili"
    },
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Resimleri soldan sağa 1, 2, 3, 4 diye say. Doğru dinleyenlerin numarasını yeşil kutuya, dinlemeyenlerinkini kırmızı kutuya yaz.",
+    "yonerge": "Çocuklara 1, 2, 3, 4 de. Dinleyenlerin sayısını bir kutuya, dinlemeyenlerinkini öteki kutuya yaz.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.D.1.1/T.D.1.1_V04.png",
-    "gyuk": 54,
+    "gyuk": 62,
+    "cevap": "Dinliyor: 1, 3 · Dinlemiyor: 2, 4. 3. çocuk söz istiyor; söz istemek de dinlemenin parçasıdır.",
     "alt": [
      {
       "tip": "siniflandir",
-      "ikon": "gozle",
-      "yonerge": "",
       "gruplar": [
        {
-        "ad": "Doğru dinliyor",
+        "ad": "Dinliyor",
         "cevap": "1, 3"
        },
        {
@@ -83,79 +90,58 @@
       ],
       "yuk": 14
      }
-    ],
-    "cevap": "Doğru dinliyor: 1, 3 · Dinlemiyor: 2, 4"
-   }
-  ],
-  [
+    ]
+   },
    {
     "tip": "cizim",
     "ikon": "ciz",
-    "yonerge": "Kendini öğretmenini dinlerken çiz. Gözlerin nereye bakıyor?",
-    "yuk": 44,
-    "genislik": "yarim",
-    "cevap": "Öğrenciye özgü: yüzü ve gözleri öğretmene dönük."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Dinlemeye en uygun yer hangisi? ✓ koy.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.D.2.1/T.D.2.1_V15.png",
-    "gyuk": 44,
-    "genislik": "yarim",
-    "cevap": "Kütüphane (sessiz yer)"
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "dinle",
-    "yonerge": "Sessizlik oyunu",
-    "adimlar": [
-     "Gözlerini kapat. Bir dakika hiç konuşma.",
-     "Duyduğun sesleri aklında tut: kuş, araba, kapı…",
-     "Gözlerini aç. Kaç ses duyduğunu parmaklarınla göster.",
-     "Duyduğun bir sesi arkadaşına söyle."
-    ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: dikkatini sese yöneltir, duyduklarını söyler."
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Ailemle dinleme saati",
-    "adimlar": [
-     "Akşam ailenden biri sana bir masal okusun.",
-     "Televizyon ve telefon kapalı olsun.",
-     "Masalın en sevdiğin yerini yarın sınıfta anlat."
-    ],
-    "rozet": "Ailemle",
-    "cevap": "Gözlem: ertesi gün masaldan bir bölüm anlatır."
+    "yonerge": "Evinde masal dinlemek için en iyi yer neresi? Çiz, nedenini ailene söyle.",
+    "yuk": 46,
+    "cevap": "Öğrenciye özgü; televizyondan ve gürültüden uzak bir yer.",
+    "rozet": "Ailemle"
    }
   ]
  ],
  "oz_degerlendirme": [
   "Dinlerken konuşana bakıyorum.",
   "Dinlerken sessiz oluyorum.",
-  "Gürültülü yerde dinlemenin zor olduğunu biliyorum."
+  "Gürültünün dinlemeyi nasıl etkilediğini söyleyebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci dinlerken konuşana yönelir, sessiz kalır ve dinlemeye uygun ortamı seçer.",
+  "amac": "Öğrenci dinlerken konuşana yönelir; gürültülü ve sessiz ortamda dinlemeyi deneyerek karşılaştırır, dinlemeye uygun ortamı gerekçesiyle seçer.",
   "materyal": [
-   "Boya kalemleri (yeşil ve kırmızı)"
+   "Kurşun kalem",
+   "Gürültü için hafif ses kaynağı (kitapları sıraya vurma, alçak sesli müzik)"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun; öğrenci resme bakarak cevaplar.",
-   "1. görevden önce sınıfa kısa bir masal okuyun; sonra resimdeki çocuklarla kendilerini karşılaştırsınlar.",
-   "4. görevde Ayşe’nin parmak kaldırmasının doğru davranış olduğunu konuşun: söz istemek dinlemenin parçasıdır.",
-   "6. görevde resimler park, kütüphane, sokak ve sahne; neden kütüphane olduğunu sorun.",
-   "7. görevi gün içinde dikkat dağıldığında tekrar oynayabilirsiniz."
+   "Yönergeleri siz okuyun; öğrenci resme bakarak ve konuşarak yanıtlar.",
+   "1. görevden önce kısa bir masal okuyun; öğrenciler resimdeki çocuklarla kendilerini karşılaştırsın.",
+   "3. görev, 1. tur (gürültülü): Sınıfın yarısı kalemini sıraya hafifçe vururken söyleyin: “kedi, masa, elma, güneş, top”. Sonra gruplar yer değiştirsin.",
+   "3. görev, 2. tur (sessiz): “kapı, arı, süt, ağaç, bebek”. İki turda aynı ses tonuyla, aynı hızda söyleyin; yoksa sonuç yanıltır.",
+   "**Güvenlik:** Gürültü hafif olsun, kulağa yakın ses çıkarılmasın; sese duyarlı çocuk kapıya yakın otursun.",
+   "5. görevde resimleri soldan sağa, yukarıdan aşağı birlikte sayın."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Sessiz duran herkesin dinlediğini sanır.",
+    "soru": "Sessiz ama oyuncakla oynayan çocuk, anlatılanı söyleyebilir mi?"
+   },
+   {
+    "yanilgi": "Söz isteyen çocuğu “dinlemiyor” sayar.",
+    "soru": "Parmağını neden kaldırmış olabilir?"
+   }
+  ],
+  "kabul": [
+   "Sessiz turda daha az sözcük tutan öğrencinin sonucu da doğrudur; nedenini konuşun (o sırada dikkati dağılmış olabilir)."
   ],
   "farklilastirma": {
-   "destek": "4. görevde numara yerine resmi yeşil ya da kırmızı ile çerçevelemesini isteyin.",
-   "zengin": "Sınıf için 3 maddelik bir “İyi dinleyici” kuralı resmi tasarlasın."
+   "destek": "Deneyde üç sözcük söyleyin; aklında kalanları parmağıyla göstersin.",
+   "zengin": "Üçüncü bir tur tasarlasın: Konuşana bakmadan dinlesek ne olur?"
   },
-  "olcme": "Dinlerken bakış yönü konuşana dönük mü? Doğru ve yanlış dinleme davranışını gerekçesiyle ayırıyor mu? Gürültülü ortamı fark ediyor mu?"
+  "olcme": "**3 · Yeterli:** tahmin eder, sonucu yazar, nedenini gürültüyle açıklar. **2 · Gelişiyor:** sonucu yazar, nedeni ipucuyla söyler. **1 · Desteklenmeli:** sonucu parmağıyla gösterir, dinleyen çocuğu resimde bulur."
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E4"
 }

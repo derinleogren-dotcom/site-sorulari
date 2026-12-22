@@ -1,0 +1,3 @@
+// node temas.js out.png kod1 kod2 ... (2 sütun, 700px)
+const fs=require('fs');const{chromium}=require('/opt/node-tools/node_modules/playwright');const[,,out,...ks]=process.argv;
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1420,height:600}});await p.setContent('<body style="margin:0;display:grid;grid-template-columns:705px 705px;gap:8px">'+ks.map(k=>{const f=`png/${k}.png`;return`<div style="font:15px sans-serif">${k}<br><img width=700 src="data:image/png;base64,${fs.readFileSync(f).toString('base64')}"></div>`}).join(''));await p.screenshot({path:out,fullPage:true});await b.close()})()

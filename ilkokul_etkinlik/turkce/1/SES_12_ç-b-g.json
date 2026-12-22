@@ -9,58 +9,126 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Resimlerin adını söyle. Adı **ç** sesiyle başlayanları boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/ç/SES_ç_A.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "cevap": "çanta, çadır, çay"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Resimlerin adını söyle. Adı **b** sesiyle başlayanları boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/b/SES_b_A.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "cevap": "balon, bulut, büyüteç"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Resimlerin adını söyle. Adı **g** sesiyle başlayanları boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/g/SES_g_A.png",
-    "gyuk": 46,
-    "genislik": "tam",
-    "cevap": "güneş, gemi, gitar"
+    "ikon": "dinle",
+    "yonerge": "Pazar arabası geldi. Adı **ç**, **b** ya da **g** ile başlayanların kutusuna o harfi yaz.",
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/b/SES_b_A.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "b"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/k/SES_k_A.png",
+      "kirp": [
+       0.0,
+       0.5,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "ç"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/h/SES_h_B2.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_C.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "g"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/l/SES_l_B1.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "ç"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/m/SES_m_B1.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/b/SES_b_B1.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "g"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/b/SES_b_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "b"
+     }
+    ],
+    "gyuk": 27,
+    "gsutun": 25,
+    "bos_en": 16,
+    "cevap": "ç: çanta, çadır · b: balon, bulut · g: gitar, gemi · havlu ve muzun kutusu boş kalır."
    },
    {
     "tip": "ogeler",
-    "ikon": "gozle",
-    "yonerge": "**ç** ve **b** ve **g** harflerini bul, daire içine al.",
+    "ikon": "yaz",
+    "yonerge": "**ç**, **b** ve **g** harflerini bul, daire içine al. Sonra satıra yaz.",
     "ogeler": [
      "ç",
-     "b",
+     "B",
      "g",
      "c",
-     "ç",
+     "Ç",
      "d",
      "b",
      "g",
-     "ğ"
+     "ç",
+     "b"
     ],
-    "cevap": "ç: 2 tane, b: 2 tane, g: 2 tane"
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "balon": "ç Ç   b B   g G"
+     }
+    ],
+    "cevap": "ç: 2 tane, b: 2 tane, g: 2 tane. Yazıda harfin yönüne ve satıra oturmasına bakın."
    },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Harfleri örnekteki gibi satıra yaz. Yeşil noktadan başla, satırın içinde kal.",
-    "satir": 2,
-    "balon": "ç Ç   b B   g G",
-    "cevap": "Gözlem: harfin yazılış yönü ve satıra oturması."
-   }
-  ],
-  [
    {
     "tip": "tablo",
     "ikon": "oku",
@@ -77,160 +145,111 @@
       }
      ],
      [
-      "b + a + l",
-      {
-       "cevap": "bal"
-      }
-     ],
-     [
       "g + ü + l",
       {
        "cevap": "gül"
       }
-     ]
-    ],
-    "satir_yuk": 10
-   },
-   {
-    "tip": "tablo",
-    "ikon": "dinle",
-    "yonerge": "Öğretmenin söylediği sözcüklerde **ç** sesini nerede duydun? ✓ koy.",
-    "baslik": [
-     "Sözcük",
-     "Başta",
-     "Ortada",
-     "Sonda"
-    ],
-    "satirlar": [
-     [
-      "1",
-      {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
      ],
      [
-      "2",
+      "b + a + l + ı + k",
       {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": "✓"
+       "cevap": "balık"
       }
      ]
     ],
-    "satir_yuk": 8
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Resimlerin adını altlarına yaz.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/ç/SES_ç_A.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.3333333333333333,
-       0.5
-      ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/g/SES_g_A.png",
-      "kirp": [
-       0.0,
-       0.5,
-       0.3333333333333333,
-       1.0
-      ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/ç/SES_ç_A.png",
-      "kirp": [
-       0.6666666666666666,
-       0.5,
-       1.0,
-       1.0
-      ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/b/SES_b_A.png",
-      "kirp": [
-       0.6666666666666666,
-       0.0,
-       1.0,
-       0.5
-      ],
-      "bos": true
-     }
-    ],
-    "gyuk": 17,
-    "gsutun": 24,
-    "bos_en": 24,
-    "cevap": "çanta, gemi, çay, bulut"
-   },
-   {
-    "tip": "metin",
-    "ikon": "oku",
-    "yonerge": "Cümleleri oku. Birini aşağıya yaz; büyük harfle başla, nokta koy.",
-    "metin": "Gül çay içti. Begüm balık tuttu. Bebek güldü.",
-    "alt": [
-     {
-      "tip": "yazi",
-      "satir": 1
-     }
-    ],
-    "cevap": "Gül çay içti."
-   },
+    "satir_yuk": 11
+   }
+  ],
+  [
    {
     "tip": "adimlar",
     "ikon": "grup",
-    "yonerge": "Ses oyunu",
+    "yonerge": "Pazar çantam",
     "adimlar": [
-     "Öğretmenin sözcükler söyler. Sözcükte **ç** sesini duyarsan ayağa kalk, duymazsan otur."
+     "İlk çocuk der: “Pazardan **b**al aldım.”",
+     "Sıradaki onu tekrar eder, **ç**, **b** ya da **g** ile başlayan bir şey ekler."
     ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: sesi sözcük içinde ayırt eder."
+    "cevap": "Ör. “Pazardan bal, çilek, gömlek aldım.”",
+    "rozet": "Oyun"
+   },
+   {
+    "tip": "cizim",
+    "ikon": "ciz",
+    "yonerge": "Çantana giren üç şeyi çiz. Hangi sesle başladıklarını arkadaşına söyle.",
+    "yuk": 46,
+    "cevap": "Öğrenciye özgü; adlar ç, b ya da g ile başlamalı.",
+    "etiket": "Pazar çantam"
+   },
+   {
+    "tip": "tablo",
+    "ikon": "dusun",
+    "yonerge": "Sözcükler karışmış. Doğru sıraya koy, cümleyi yaz.",
+    "baslik": [
+     "Karışık",
+     "Cümlem"
+    ],
+    "satirlar": [
+     [
+      "içti · Gül · çay",
+      {
+       "cevap": "Gül çay içti."
+      }
+     ],
+     [
+      "tuttu · balık · Begüm",
+      {
+       "cevap": "Begüm balık tuttu."
+      }
+     ]
+    ],
+    "satir_yuk": 16
    }
   ]
  ],
  "oz_degerlendirme": [
-  "ç-b-g sesini sözcüklerde duyabiliyorum.",
-  "ç-b-g harfini doğru yazabiliyorum.",
-  "Öğrendiğim seslerle hece ve sözcük okuyabiliyorum."
+  "ç, b, g seslerini sözcüklerde duyabiliyorum.",
+  "ç, b, g harflerini doğru yazabiliyorum.",
+  "Karışık sözcüklerden cümle kurabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci ç-b-g sesini sözcüklerde ayırt eder, harfini doğru yönde ve satır içinde yazar; öğrendiği seslerle hece, sözcük ve cümle okur.",
+  "amac": "Öğrenci ç, b, g seslerini ayırt eder, yazar; karışık sözcükleri sıralayıp cümle kurar.",
   "materyal": [
    "Boya kalemleri",
-   "Ses/harf kartları"
+   "Varsa bir pazar filesi ya da bez çanta (oyun için)"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun.",
-   "Bu sayfa yıllık plandaki 13-14. hafta (ç-b-g sesi) içindir.",
-   "Resim görevlerinde önce resimlerin adını sınıfça söyleyin; sesi uzatarak vurgulayın.",
-   "1. görev: çanta, silgi, hurma, çadır, heykel, çay. 2. görev: balon, leylek, bulut, büyüteç, ip, lego. 3. görev: ambulans, havlu, güneş, gemi, ev, gitar.",
-   "Ses yeri tablosu için sözcükleri sırayla, sesi uzatarak söyleyin: çay, ağaç.",
-   "Harf yazımını önce havada, sonra tahtada, en son defterde çalıştırın."
+   "Bu sayfa yıllık plandaki 13-14. hafta (ç, b, g sesleri) içindir.",
+   "Yönergeleri siz okuyun; resimlerin adını önce sınıfça söyleyin.",
+   "1. görev resimleri: balon, çanta, havlu, gitar, çadır, muz, gemi, bulut.",
+   "Harfi önce havada, sonra tahtada gösterin; yazım yönünü siz modelleyin.",
+   "4. görevi altışar kişilik gruplarla oynatın; unutan çocuğa grup sesini fısıldayarak ipucu verir.",
+   "6. görevde sözcükleri kartlara yazıp önce elle dizdirebilirsiniz."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "b ile d harfini karıştırır.",
+    "soru": "Çizgi mi önce geliyor, yuvarlak mı? Yumruğunla b yap, bak."
+   },
+   {
+    "yanilgi": "ç’yi c yazar.",
+    "soru": "Altındaki küçük işareti çıkarınca hangi ses olur?"
+   },
+   {
+    "yanilgi": "Cümlede sözcükleri rastgele dizer.",
+    "soru": "İşi yapan kim? Önce onu söyle."
+   }
+  ],
+  "kabul": [
+   "“Çay içti Gül.” gibi anlamlı sıralar sözlü kabul edilir; yazıda ilk sözcüğün büyük harfini sorun."
   ],
   "farklilastirma": {
-   "destek": "Harf kartını sırasına koyun; resimli görevlerde sözcüğü siz söyleyin, o sesi duyunca el kaldırsın.",
-   "zengin": "Adında ç-b-g sesi olan yeni sözcükler bulup listesini yapsın."
+   "destek": "6. görevde ilk cümleyi kartlarla dizsin, siz okuyun.",
+   "zengin": "Çantasındaki üç şeyle bir cümle kurup yazsın."
   },
-  "olcme": "Sesi başta, ortada ve sonda ayırt edebiliyor mu? Harfi doğru yönde yazıyor mu? Hece birleştirmede takıldığı ses var mı?"
+  "olcme": "Üç sesin ilk seste farkını duyuyor mu? b ve d’yi karıştırıyor mu? Cümleyi büyük harf ve noktayla yazıyor mu?"
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E3"
 }

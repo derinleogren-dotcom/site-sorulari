@@ -1,0 +1,3 @@
+const {n,G,T,s}=require('./s.js');const a=require('./hay.js'),b=require('./h2.js'),o=require('./o2.js');
+n.basla(async()=>{let q='',i=0;const ek=(H,p)=>{for(const k in H){let v;try{v=typeof H[k]=='function'?H[k]():H[k];if(/NaN/.test(v))throw 0}catch(e){continue}q+=G(110+(i%8)*220,170+(i/8|0)*240,.75,v)+T(110+(i%8)*220,235+(i/8|0)*240,p+k,18);i++}};ek(a,'a.');ek(b,'b.');ek(o,'o.');
+await global.pg.setContent(`<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="${240*Math.ceil(i/8)+10}"><defs>${require('./lib.js').defsAl()}</defs>${q}</svg>`);await(await global.pg.$('svg')).screenshot({path:'../t/galh.png'})});

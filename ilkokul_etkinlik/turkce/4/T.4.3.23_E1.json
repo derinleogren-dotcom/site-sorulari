@@ -4,192 +4,167 @@
  "kod": "T.4.3.23",
  "no": "34",
  "kazanim": "Metin türlerini ayırt eder",
- "baslik": "Metin Türleri",
- "sure": "2 ders saati",
+ "etk_sinifi": "E2",
+ "baslik": "Bir Yaprak, Dört Metin",
+ "sure": "1 ders saati",
  "bicim": "grup",
  "sayfalar": [
   [
    {
-    "tip": "gorsel",
-    "yonerge": "Bu metinler hangi türde? Altına yaz.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V01.png",
-      "etiket": "A",
-      "bos": true,
-      "cevap": "Şiir",
-      "kirp": [
-       0,
-       0,
-       0.335,
-       0.5
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V01.png",
-      "etiket": "B",
-      "bos": true,
-      "cevap": "Mektup",
-      "kirp": [
-       0.335,
-       0,
-       0.667,
-       0.5
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V01.png",
-      "etiket": "C",
-      "bos": true,
-      "cevap": "Bilgi kartı",
-      "kirp": [
-       0.667,
-       0,
-       1,
-       0.5
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V01.png",
-      "etiket": "D",
-      "bos": true,
-      "cevap": "Masal",
-      "kirp": [
-       0,
-       0.5,
-       0.335,
-       1
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V01.png",
-      "etiket": "E",
-      "bos": true,
-      "cevap": "Afiş",
-      "kirp": [
-       0.335,
-       0.5,
-       0.667,
-       1
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V01.png",
-      "etiket": "F",
-      "bos": true,
-      "cevap": "Tarif",
-      "kirp": [
-       0.667,
-       0.5,
-       1,
-       1
-      ]
-     }
-    ],
-    "gyuk": 20,
-    "gsutun": 33,
-    "bos_en": 26,
-    "cevap": "A şiir · B mektup · C bilgi kartı · D masal · E afiş · F tarif",
-    "ikon": "gozle"
-   },
-   {
-    "tip": "eslestir",
-    "yonerge": "Metin türlerini özellikleriyle eşleştir.",
-    "sol": [
-     "Masal",
-     "Şiir",
-     "Bilgilendirici metin",
-     "Hikâye"
-    ],
-    "sag": [
-     "Gerçek bilgiler verir.",
-     "“Bir varmış bir yokmuş” diye başlayabilir.",
-     "Dizeler ve kıtalardan oluşur.",
-     "Gerçekte olabilecek olayları anlatır."
-    ],
-    "cevap": "Masal → bir varmış · Şiir → dize, kıta · Bilgilendirici → gerçek bilgi · Hikâye → olabilecek olaylar",
-    "ikon": "eslestir"
-   },
-   {
     "tip": "metin",
-    "yonerge": "Metni oku ve türünü yaz.",
-    "metin": "Bir varmış bir yokmuş, evvel zaman içinde, ormanın derinliklerinde konuşan bir çınar ağacı yaşarmış. Bu ağaç, yolunu kaybeden her çocuğa evinin yolunu gösterirmiş.",
+    "yonerge": "Aynı yaprağı anlatan dört metni oku. Her metni ötekilerden ayıran özelliği yaz.",
+    "metin": "<b>A.</b> Döne döne iner yaprak,<br>Sarı, turuncu, kızıl.<br>Yere yumuşak bir halı,<br>Serer güz usul usul.<br><br><b>B.</b> Bir varmış bir yokmuş, dalından düşmekten korkan bir yaprak varmış. Rüzgâr ona, “Tut elimi, sana dünyayı gezdireyim.” demiş.<br><br><b>C.</b> Sonbaharda günler kısalır. Birçok ağacın yaprağında yeşil renk azalır, sarı ve kırmızı renkler görünür. Sonra yapraklar dökülür.<br><br><b>D.</b> Yusuf parkta kocaman kırmızı bir yaprak buldu. Onu defterinin arasına koydu. Akşam kardeşi yaprağı görünce çok sevindi.",
+    "ikon": "oku",
+    "gorsel": "gorseller/turkce/3/T.D.3.3/T.D.3.3_V13.png",
+    "gyuk": 30,
     "alt": [
      {
-      "tip": "yazi",
-      "satir": 1
+      "tip": "tablo",
+      "baslik": [
+       "Metin",
+       "                           Nasıl yazılmış, ne anlatıyor?                           ",
+       "         Bence türü         "
+      ],
+      "satirlar": [
+       [
+        "A",
+        {
+         "cevap": "Dizelerle yazılmış, sesleri uyumlu."
+        },
+        {
+         "cevap": "şiir"
+        }
+       ],
+       [
+        "B",
+        {
+         "cevap": "“Bir varmış” diye başlıyor, yaprak korkuyor, rüzgâr konuşuyor."
+        },
+        {
+         "cevap": "masal"
+        }
+       ],
+       [
+        "C",
+        {
+         "cevap": "Doğru bilgi veriyor, kişi ya da olay yok."
+        },
+        {
+         "cevap": "bilgilendirici metin"
+        }
+       ],
+       [
+        "D",
+        {
+         "cevap": "Gerçekte yaşanabilecek bir olay, kişi ve yer var."
+        },
+        {
+         "cevap": "hikâye"
+        }
+       ]
+      ],
+      "satir_yuk": 14
      }
-    ],
-    "cevap": "Masal",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.26/T.4.3.26_V01.png",
-    "gyuk": 16,
-    "ikon": "oku"
+    ]
    }
   ],
   [
    {
-    "tip": "siniflandir",
-    "yonerge": "Cümleleri türlerine göre ayır.",
-    "gruplar": [
+    "tip": "metin",
+    "yonerge": "Bir metnin türünü anlamak için nelere bakmalısın? Kuralını yaz, tablodaki iki yeni metinde dene.",
+    "cevap": "Örnek: Nasıl yazıldığına (dize ya da düz yazı), amacına (bilgi, olay, duygu) ve olayın gerçekte olup olamayacağına bakarım.",
+    "ikon": "dusun",
+    "metin": "<b>Kuralım:</b>",
+    "alt": [
      {
-      "ad": "Bilgilendirici",
-      "cevap": "A, C"
+      "tip": "yazi",
+      "satir": 3
      },
      {
-      "ad": "Hikâye edici",
-      "cevap": "B, D"
+      "tip": "tablo",
+      "baslik": [
+       "Metin",
+       "                             Türü ve kanıtım                             "
+      ],
+      "satirlar": [
+       [
+        "<b>E.</b> Deniz feneri, gemilere geceleri yol gösteren kuledir. Işığı uzaktan görülür.",
+        {
+         "cevap": "bilgilendirici metin; doğru bilgi veriyor, olay yok"
+        }
+       ],
+       [
+        "<b>F.</b> Evvel zaman içinde yıldızlarla sohbet eden bir fener yaşarmış.",
+        {
+         "cevap": "masal; “evvel zaman içinde” diyor, fener konuşuyor"
+        }
+       ]
+      ],
+      "satir_yuk": 24
      }
-    ],
-    "yuk": 12,
-    "ogeler": [
-     "A. Leylekler göçmen kuşlardır.",
-     "B. Kerem uçurtmasını alıp tepeye koştu.",
-     "C. Su 100 derecede kaynar.",
-     "D. O gün Ece'nin en mutlu günüydü."
-    ],
-    "ikon": "eslestir"
+    ]
    },
    {
     "tip": "yazi",
-    "yonerge": "En sevdiğin metin türü hangisi? Neden?",
-    "satir": 1,
-    "cevap": "Öğrenciye özgü gerekçeli cevap.",
-    "ikon": "dusun"
+    "yonerge": "“Yağmur damlası” konusunu seçtiğin iki farklı türde yaz. Her biri üç satırı geçmesin.",
+    "satir": 6,
+    "cevap": "Örnek, şiir: Tıp tıp düşer damla / Gülümser camda. Örnek, bilgilendirici: Yağmur damlaları buluttaki küçük su damlacıklarının birleşmesiyle oluşur.",
+    "ikon": "yaz"
    },
    {
     "tip": "adimlar",
-    "yonerge": "Kitaplık avı: Grubunuzla sınıf kitaplığından farklı türlerde üç kitap bulun.",
+    "yonerge": "Kitaplık avına çık.",
     "adimlar": [
-     "Kitapları seçin.",
-     "Türlerini kartlara yazın.",
-     "Sınıfa tanıtın."
+     "Grubunla kitaplıktan üç farklı türde metin bul.",
+     "Her sayfanın arasına türünü ve bir kanıtını yazdığın ayracı koy.",
+     "Başka bir grup ayraçlarını denetlesin."
     ],
-    "cevap": "Gözlem.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V15.png",
-    "gyuk": 16,
+    "cevap": "Gözlem: Kitabın türünü bir özelliğiyle kanıtlar.",
     "ikon": "grup",
     "rozet": "Grup"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Metin türlerini ayırt edebiliyorum.",
-  "Türlerin özelliklerini biliyorum.",
-  "Okuduğum metnin türünü söyleyebiliyorum."
+  "Metin türlerini özelliklerinden ayırt edebiliyorum.",
+  "Bir metnin türünü kanıtlayabiliyorum.",
+  "Aynı konuyu farklı türlerde yazabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci metin türlerini (hikâye, masal, şiir, bilgilendirici metin vb.) ayırt eder.",
+  "amac": "Öğrenci aynı konudaki dört metni karşılaştırarak şiir, masal, hikâye ve bilgilendirici metnin ayırıcı özelliklerini kendisi çıkarır.",
   "materyal": [
    "Etkinlik sayfası",
-   "Sınıf kitaplığı"
+   "Sınıf kitaplığı",
+   "Kâğıt ayraçlar"
   ],
   "uygulama": [
-   "Türlerin örneklerini sınıfa getirin."
+   "1. görevde metinleri dört öğrenciye sesli okutun, türlerini söylemeyin. Tür adını bilmeyen öğrenci kendi adını koyabilir.",
+   "2. görevde kural yazıldıktan sonra doğru tür adlarını verin; tabloda kanıt isteyin.",
+   "3. görev bireysel, 4. görev grupça yapılır."
   ],
   "farklilastirma": {
-   "destek": "Türleri resimli kartlarla tanısın.",
-   "zengin": "Aynı konuyu iki farklı türde yazsın."
+   "destek": "3. görevde yalnız bir türde yazsın.",
+   "zengin": "D metnini bir haber gibi yeniden yazsın."
   },
-  "olcme": "Türleri özelliklerine göre ayırıyor mu?"
+  "olcme": "Türü konusuna göre değil, özelliklerine göre mi belirliyor?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Aynı konudaki metinleri aynı türde sanır.",
+    "soru": "Dört metin de yaprağı anlatıyor; peki hepsi bilgi mi veriyor?"
+   },
+   {
+    "yanilgi": "Masal ile hikâyeyi karıştırır.",
+    "soru": "Bu olay gerçekte yaşanabilir mi?"
+   }
+  ],
+  "kabul": [
+   "D için öykü; C için bilgi yazısı"
+  ],
+  "cevaplar": [
+   "A: Dizelerle yazılmış, sesleri uyumlu / şiir; B: “Bir varmış” diye başlıyor, yaprak korkuyor, rüzgâr konuşuyor / masal; C: Doğru bilgi veriyor, kişi ya da olay yok / bilgilendirici metin; D: Gerçekte yaşanabilecek bir olay, kişi ve yer var / hikâye.",
+   "Örnek: Nasıl yazıldığına (dize ya da düz yazı), amacına (bilgi, olay, duygu) ve olayın gerçekte olup olamayacağına bakarım. E. bilgilendirici metin (doğru bilgi veriyor, olay yok). F. masal (“evvel zaman içinde” diyor, fener konuşuyor).",
+   "Örnek, şiir: Tıp tıp düşer damla / Gülümser camda. Örnek, bilgilendirici: Yağmur damlaları buluttaki küçük su damlacıklarının birleşmesiyle oluşur.",
+   "Gözlem: Kitabın türünü bir özelliğiyle kanıtlar."
+  ]
  }
 }

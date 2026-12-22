@@ -1,0 +1,103 @@
+const X=require('./x.js'),e=require('./e.js');const{P,A,H,N6,N16,N18,N19,go,K,D,R,E,O,G,T,ln,rot,mir,koy,clip,S,rr,el,RS,ES,limb,scal,kisi,parcalar,k,kk,balon,nokta,yatakta,fon,kis,masada,bt,F}=X;const L={};
+const TR=['1. resim','2. resim','3. resim'];
+const ter=(x,y,z=1)=>P.damla(x,y,z);
+L['HB.2.1.2_O01']=()=>{let q=A.okulBahcesi({duzen:1,h:560,zy:330});const y=822,s=1.7;
+ q+=k('elif',{x:155,y,s,yuz:'guler',golge:false});q+=kis(kk('can',{x:450,y,s,stil:'kivir',yelek:null,giysi:'#4F8FCB',cizgi:'#DCEBF5',yuz:'uzgun',ly:.25,golge:false}),{kafa:P.damla(-25,32,1.05)});
+ q+=k('ayse',{x:745,y,s,gozluk:1,sac:'#C98A3E',giysi:'#6BAF5B',yuz:'saskin',golge:false});return[900,560,q]};
+L['HB.2.1.2_O02']=()=>{let q=A.okulBahcesi({duzen:2,h:640,zy:330,bina:'#E9C9B0',zeminR:'#D9A78C'})+ln('M-5,430H905M330,430L250,645',4,'#fff');
+ q+=k('ogr',{x:640,y:600,s:.94,don:.8,yuz:'normal',alt:'pantolon',altR:'#4B535B',kollar:'arkada',motif:''});const on={...F.ogr,x:640,y:600,s:.94};const g=nokta(on).gogus;q+=ln(`M${g[0]-22},${g[1]-62}Q${g[0]-6},${g[1]-10} ${g[0]},${g[1]+2}Q${g[0]+8},${g[1]-10} ${g[0]+24},${g[1]-62}`,3,'#D94B45')+H.duduk(g[0]+2,g[1]+10,.8,'#F5C842');
+ const c=kk('can',{x:300,y:606,s:1.06,stil:'kivir',yuz:'zor',goz:'sik',kol:'kisa',alt:'sort',dirsek:'asagi'});const m=nokta(c).gogus,X0=m[0]+4;
+ q+=kis({...c,sol:{hedef:[X0-6,m[1]+36],el:'tut',aci:-70},sag:{hedef:[X0+10,m[1]-22],el:'tut',aci:80}},{orta:G(X0,m[1]+26,1.15,P.pet(1,1))});
+ const b=nokta(c).bas;q+=ter(b[0]-68,b[1]-20,1.3)+ter(b[0]+72,b[1]-34,1.3)+ter(b[0]-62,b[1]+20,1)+ln(`M${X0+30},${m[1]-52}q14,4 14,18M${X0-22},${m[1]-54}q-14,2 -16,16`,3);
+ return[900,640,q+balon(330,72,150,54,310,158)]};
+L['HB.2.1.2_O04']=()=>{const w=900,h=620;let q=R(0,0,w,h,'#F2D27A',0,0)+R(0,0,w,46,'#EDE6D6',0)+ln('M0,60H900',7)+ln('M0,60H900',3,'#C9CDD1');
+ const pn=(x,W0,t)=>{const d=rr(x,84,W0,186,22);return clip(d,R(x,84,W0,186,'#CDEBFA',0,0)+A.tepe(2000,240,300,'#A5D286',22)+(t?A.ev(x+W0*.5,262,150,84,{cat:'#C9553F'}):A.bulut(x+W0*.6,120,.7)+A.agac(x+W0*.24,272,.9)))+D(d,'none',10)+D(d,'none',5,'#8D949B')};
+ q+=pn(24,400,0)+pn(470,400,1)+R(0,470,w,160,'#8D949B',0)+ln('M0,520H900M0,570H900',2,'#7B8288');
+ const c1='#3F78B5';q+=RS(90,226,700,250,c1,30)+R(130,246,280,56,koy(c1,1.2),16,2)+R(460,246,280,56,koy(c1,1.2),16,2)+ln('M440,232V452',2.4,koy(c1,.7));
+ q+=RS(60,452,760,56,koy(c1,.92),18);q+=RS(100,508,24,92,'#59626B',2)+RS(756,508,24,92,'#59626B',2);
+ const a={x:280,y:600,s:1.12,durus:'otur',otur:104,stil:'dik',sac:'#D9672B',kas:'#A94A1C',giysi:'#F5C842',kol:'kisa',yuz:'mutlu',don:.2,dirsek:'asagi'},n=nokta(a);const bx=n.gogus[0],by=n.gogus[1]+42;
+ const kit=G(bx,by,1.85,S('M0,-42Q-34,-52 -66,-42V36Q-34,26 0,38Q34,26 66,36V-42Q34,-52 0,-42Z','#D94B45',0,0)+D('M0,-37Q-32,-46 -60,-37V30Q-30,20 0,32Q30,20 60,30V-37Q32,-46 0,-37Z','#fff',2.2)+ln('M0,-37V32',2)+dino(-27,14,.46)+mir(0,dino(-27,14,.46)));
+ const sl={hedef:[bx-116,by+34],el:'kavra',aci:-80},sr={hedef:[bx+116,by+34],el:'kavra',aci:80};q+=kisi({...a,sol:sl,sag:sr})+kit+parcalar({...a,sol:{...sl,yalnizEl:1},sag:{...sr,yalnizEl:1}}).kol;
+ const g=kk('ayse',{x:570,y:600,s:1.12,durus:'otur',otur:104,yuz:'saskin',yuz:'mutlu',don:-.75,ly:.35,dirsek:'asagi'}),m=nokta(g).bel;
+ q+=kis({...g,sol:{hedef:[m[0]-52,m[1]-46],el:'kavra',aci:-60},sag:{hedef:[m[0]+52,m[1]-46],el:'kavra',aci:60}},{orta:e.canta(m[0],m[1]+16,1,'#9A78BE')});return[w,h,q]};
+function dino(x,y,z){return G(x,y,z,ln('M-46,-12',1)+S('M54,6C36,8 32,-6 22,-16C18,-34 -2,-44 -18,-40C-26,-52 -24,-70 -20,-82C-18,-96 -30,-104 -42,-102C-56,-102 -64,-94 -62,-86C-58,-78 -46,-80 -40,-78C-46,-60 -52,-40 -46,-20C-44,-10 -40,-4 -38,6V22H-24V8C-16,10 -8,10 0,8V22H14V4C26,14 42,16 54,6Z','#5FAE55',-4,-4,3.4)+[[-14,-44],[2,-42],[16,-30],[26,-16]].map(([a,b])=>D(`M${a-6},${b+4}L${a+1},${b-10}L${a+7},${b+5}Z`,'#F5C842',2.6)).join('')+O(-46,-93,3.4,'#222',0)+O(-14,-20,4,'#3F8A3B',0)+O(2,-14,5,'#3F8A3B',0)+O(-24,-4,3.6,'#3F8A3B',0))}
+L['HB.2.1.2_O06']=()=>{const w=960,h=620;let q=A.sinif({w,h,duzen:2,renk:'krem',tahta:'yesil',zy:360});const s=.92,y=590;
+ q+=k('mert',{x:130,y:566,s:1,yuz:'konus',don:.5,sag:{hedef:[228,310],el:'avuc',nesneUst:e.kabuk(4,-6,.8,0,'#F29BB2')},sol:{hedef:[84,430],el:'normal'}});
+ q+=A.masa(140,456,270,54,100,'#DDB074')+[[58,0,'#F3C7A6'],[116,1,'#E8A65A'],[172,2,'#C9B5E0'],[230,0,'#8FC1D9']].map(([x,t,c])=>e.kabuk(x,496,.82,t,c)).join('');
+ const sy=(x,yn)=>A.sanYan(x,y,.98,'#4F8FCB',yn);
+ q+=sy(412,-1)+k('elif',{x:404,y,s,durus:'oturYan',yon:-1,eg:16,yuz:'guler',bakis:[150,300]});
+ const m=kk('efe',{x:612,y,s,durus:'oturYan',yon:-1,yuz:'normal',goz:'asagi',ly:.8,eg:4});q+=sy(620,-1)+kisi({...m,yakin:{hedef:[548,470],el:'tut',aci:40},uzak:{hedef:[574,472],el:'tut'}})+N6.araba(536,486,.92,'#D94B45');
+ q+=sy(792,1)+k('yusuf',{x:800,y,s,durus:'oturYan',yon:1,yuz:'normal',kollar:null,bas:'yan',yakin:{yer:[52,90],el:'normal'}});return[w,h,q]};
+const karF=(w,h,x,d=1)=>fon(R(0,0,700,h,'#C9DDEC',0,0)+A.apart(60,250,480,2,7,{f:'#F3D9A0',kj:3,kh:80})+R(52,72,496,20,'#fff',8)+A.cam(20,268,1.1,'#5E927E')+A.cam(620,268,1.3,'#5E927E')+D('M-5,250Q180,236 360,250T705,246V600H-5Z','#F6FAFD')+ln('M60,300q40,-10 80,0M300,330q50,-10 90,0M520,300q40,-8 70,0M150,420q40,-10 80,0M420,440q40,-8 80,0',2.4,'#C3D6E4'),x)+N18.kar(w,h,26,3+d);
+L['HB.2.1.2_O07']=()=>{const el0=o=>kk('elif',{ayakTip:'bot',bere2:'#4F8FCB',altR:'#4A5F86',ayakkabi:'#8A4B2C',...o});const c1=o=>({stil:'kisa',giysi:'#4F8FCB',ayakTip:'bot',...o}),c2=o=>({stil:'kivir',giysi:'#6BAF5B',ayakTip:'bot',sac:'#5b3a24',...o});const mr=o=>kk('mor',{giysi:'#8C68B4',ayakTip:'bot',...o});
+ return P.pan([(w,h)=>karF(w,h,10)+G(196,h-54,1.15,e.atki(1))+kisi(el0({x:96,y:h-42,s:.9,durus:'yerdenAl',yon:1,yuz:'saskin',yakin:{hedef:[164,h-62],el:'tut'}})),
+ (w,h)=>{const o=el0({x:62,y:h-30,s:.76,don:.5,yuz:'konus'});return karF(w,h,220,2)+kisi(c1({x:166,y:h-52,s:.72,don:-.6,yuz:'normal'}))+kisi(c2({x:240,y:h-28,s:.72,don:-.6,yuz:'normal'}))+kisi({...o,sag:{hedef:[118,h-210],el:'tut',aci:-90,nesne:e.atkiS(.9)}})+balon(118,70,102,44,84,144)},
+ (w,h)=>{const a=el0({x:80,y:h-34,s:.86,yuz:'guler',don:.5}),b=mr({x:204,y:h-34,s:.86,yuz:'guler',don:-.5});return karF(w,h,400,3)+kisi({...b,sol:{hedef:[162,h-196],el:'avuc'}})+kisi({...a,sag:{hedef:[132,h-206],el:'tut',aci:-90,nesne:e.atkiS(.9)}})}],{lab:TR,h:480})};
+L['HB.2.1.2_O08']=()=>{const w=980,h=640;let q=A.duvar(w,h,400,'#8E4A4A','#5E4036',{desen:'cizgi'});
+ q+=R(-5,60,420,280,'#F6E3B0',0,2.4)+A.agac(60,330,.6,'#8CC56C').slice(0,0)+D('M-5,250Q120,210 415,250V340H-5Z','#C7DFA8',2);
+ const ag=(x,s,o)=>{const p={x,y:336,s:.4,golge:false,giysi:'#8A5A34',altR:'#8A5A34',stil:'kel',yas:'yetiskin',yuz:'guler',...o};const b=nokta(p).bas,c='#5FA552';return kis({...p},{})+(()=>{const sc=pts=>S(scal(pts.map(([a,d])=>[b[0]+a,b[1]+d]),15)+el(b[0],b[1]+3,20,23),c,-4,-4).replace(/<path /g,'<path fill-rule="evenodd" ');return sc([[-26,26],[-44,14],[-50,-8],[-42,-30],[-24,-44],[0,-50],[24,-44],[42,-30],[50,-8],[44,14],[26,26],[0,34]])})()};
+ q+=ag(120,.6,{sol:{yer:[-90,-30],el:'acik',aci:110},sag:{yer:[90,-30],el:'acik',aci:-110},sac:'#5b3a24'})+ag(290,.6,{sol:{yer:[-90,20],el:'acik',aci:80},sag:{yer:[86,-40],el:'acik',aci:-120},sac:'#5b3a24'});
+ q+=RS(-10,336,436,70,'#A8733F',2)+ln('M60,340V404M140,340V404M220,340V404M300,340V404M380,340V404',2,'#7B4F28');
+ q+=S('M-10,0H470V54Q440,84 410,54Q380,84 350,54Q320,84 290,54Q260,84 230,54Q200,84 170,54Q140,84 110,54Q80,84 50,54Q20,84 -10,54Z','#C0504A',-3,-4)+S('M410,40H472C464,180 480,290 470,404H412C424,280 400,160 410,40Z','#C0504A',-6,0)+ln('M430,70C436,200 432,300 436,400M452,70C454,200 450,300 456,400',2.4,'#8E3631');
+ const ko=(x,y,z=1)=>G(x,y,z,go(0,0,62,8)+RS(-8,-40,16,40,'#4B535B',2)+S('M36,-52H58C70,-110 74,-170 66,-212C62,-226 40,-224 36,-210C40,-160 36,-110 26,-70Z','#D0433D',-4,-3)+S('M-56,-78H40Q52,-76 50,-60Q48,-46 36,-46H-54Q-64,-48 -64,-62Q-64,-76 -56,-78Z','#D0433D',-3,-4));
+ const kol=(x,y,z=1)=>G(x,y,z,RS(-42,-128,82,13,'#59332E',6)+RS(-30,-116,10,58,'#59332E',2));
+ // ön sıra
+ const wo={yas:'yetiskin',stil:'kut',sac:'#3b2a20',giysi:'#3F8F8A',altR:'#4B535B',s:.66,x:428,y:520,durus:'oturYan',yon:-1,otur:118,bakis:[900,330],yuz:'kiskanc',goz:'acik'};
+ const de={yas:'yasli',stil:'kisa',sac:'#E3E6E8',kas:'#8D949B',giysi:'#6F7F5B',altR:'#59626B',s:.72,x:360,y:606,durus:'oturYan',yon:-1,otur:118,bakis:[900,330],yuz:'kiskanc',goz:'acik'};
+ const c1=kk('defne',{x:660,y:530,s:.88,durus:'otur',yuz:'guler',don:.8,sol:{yer:[-70,-20],el:'acik',aci:150},sag:{yer:[70,20],el:'acik',aci:-120}}),c2=kk('efe',{x:830,y:530,s:.88,durus:'otur',yuz:'konus',don:-.8,sol:{yer:[-64,30],el:'acik',aci:110},sag:{yer:[72,-30],el:'acik',aci:-150}});
+ return[w,h,q+ko(430,520,.92)+wo_(wo)+kol(430,520,.92)+ko(362,606,1)+wo_(de)+kol(362,606,1)+onK(660,530)+kisi(c1)+onK(830,530)+kisi(c2)+R(0,0,0,0)+ko2(660,0)];
+ function wo_(o){return kisi(o)}function ko2(){return''}
+ function onK(x,y){return G(x,y,1,go(0,2,78,9)+S('M-66,-20V-206Q-64,-232 -36,-232H36Q64,-232 66,-206V-20Z','#D0433D',-6,-4)+RS(-70,-88,140,30,'#C23E39',8)+RS(-60,-58,120,40,koy('#D0433D',.8),3)+RS(-80,-124,16,104,'#59332E',5)+RS(64,-124,16,104,'#59332E',5))}};
+const top_=0;
+L['HB.2.1.2_O11']=()=>{const w=940,h=620;let q=A.park({w,h,zy:270,duzen:3,yok:['yol','cicek'],gunes:0}).replace('','')+A.gunes(840,70,32);q+=ln('M-5,600Q300,560 945,600M-5,392Q200,372 420,392L470,600',5,'#fff');
+ // kale
+ const kx=16,ky=440;q+=ln([...Array(17)].map((_,i)=>`M${kx+16+i*26},${ky-296}L${kx+30+i*24},${ky-6}`).join('')+[...Array(12)].map((_,i)=>`M${kx+8},${ky-290+i*25}H${kx+426}`).join(''),1.8,'#AEB9BF')+ln(`M${kx},${ky}V${ky-300}H${kx+436}V${ky}`,14)+ln(`M${kx},${ky}V${ky-300}H${kx+436}V${ky}`,9,'#fff');
+ const sk={sol:{yer:[-66,60],el:'avuc'},sag:{yer:[66,60],el:'avuc'},dirsek:'asagi'};
+ q+=k('yusuf',{x:96,y:500,s:.86,giysi:'#F5C842',kol:'kisa',alt:'sort',altR:'#3F78B5',yuz:'saskin',don:.5,...sk})+k('ece',{x:368,y:500,s:.86,giysi:'#F5C842',kol:'kisa',alt:'sort',altR:'#3F78B5',yuz:'saskin',don:.5,...sk});
+ q+=k('defne',{x:232,y:560,s:.96,alt:'sort',altR:'#3F78B5',kol:'kisa',yuz:'saskin',don:.6,...sk});
+ q+=k('can',{x:706,y:572,s:.98,durus:'kos',yon:-1,stil:'kivir',yuz:'guler',yakin:{hedef:[596,336],el:'tut',aci:90,nesne:rot(28,e.semsiyeK(1.05),0,0)},uzak:{yer:[-50,50]}});return[w,h,q]};
+const kRobot=(x,y,z=1)=>G(x,y,z,RS(-50,-196,100,72,'#CDA06A',3)+R(-30,-176,18,16,'#fff',3,2)+R(12,-176,18,16,'#fff',3,2)+O(-21,-168,4,'#222',0)+O(21,-168,4,'#222',0)+R(-22,-146,44,10,'#fff',2,2)+ln('M-8,-146v10M6,-146v10',1.8)+RS(-66,-122,132,92,'#D9B07C',3)+ln('M0,-122V-30',2,'#A67C48')+O(-34,-92,9,'#D94B45',2)+O(-10,-92,9,'#F5C842',2)+D('M14,-104H50V-70H14Z','none',2)+RS(-50,-30,40,30,'#CDA06A',2)+RS(10,-30,40,30,'#CDA06A',2));
+L['HB.2.1.2_O12']=()=>{const w=940,h=620;let q=A.sinif({w,h,duzen:3,renk:'yesil',zy:350,t:5,yok:['raf']});
+ const a=kk('yusuf',{x:206,y:596,s:1.06,yuz:'gururlu',goz:'acik',don:-.1,yuz:'normal'});const p=parcalar({...a,sol:{hedef:[142,352],el:'tut',aci:-50},sag:{hedef:[300,362],el:'tut',aci:60}});
+ q+=p.arka+p.govde+p.bas;const u=[k('ela',{x:556,y:596,s:.96,yuz:'uzgun',don:-.6}),k('efe',{x:700,y:596,s:.96,kollar:'kavusuk',yuz:'kiskanc',don:-.6}),k('zeynep',{x:846,y:596,s:.96,yuz:'uzgun',don:-.6,ly:.4})];q+=u.join('');
+ q+=A.masa(470,456,900,86,90,'#DDB074')+go(222,512,74,8)+kRobot(216,512,.92);
+ q+=G(404,512,1,RS(-34,-24,62,24,'#CDA06A',2)+RS(-26,-40,40,16,'#D9B07C',2))+G(500,520,.9,D('M-24,-12L10,-20L26,-6L-6,4Z','#CDA06A',2));
+ q+=p.kol+rot(-24,e.makas(1.1,'#D94B45'),128,330)+rot(18,P.firca('#4F8FCB',74),160,336)+G(312,340,1.1,e.bant(1));
+ // eller öne
+ return[w,h,q]};
+L['HB.2.1.2_O15']=()=>{const w=980,h=660;let q=A.duvar(w,h,370,'#DCEBF5','#D0A878',{desen:'lambri',ah:100,zemin:'karo'})+A.tahta(40,60,330,180,'yesil')+A.pencere(480,50,180,150,{dis:'yaz'})+A.pencere(740,50,180,150,{dis:'yaz'});
+ const t={...F.ogr,x:180,y:600,s:.9,yuz:'dusun',yuz:'zor',don:.2};const b=nokta(t).bas,s=.9;q+=kisi({...t,sol:{hedef:[b[0]-50*s,b[1]+10],el:'normal',aci:170},sag:{hedef:[b[0]+52*s,b[1]+10],el:'normal',aci:-170}});
+ const oy=(a,x,y,z,sl,sg,o={})=>{const p=parcalar(kk(a,{x,y,s:z,yuz:'konus',don:-.4,golge:false,...o,sol:{yer:sl,el:'acik',aci:160},sag:{yer:sg,el:'acik',aci:-160}}));return p.arka+p.govde+p.bas+e.sira(x,y+6,190*z,110*z)+p.kol+(()=>{const m=nokta(kk(a,{x,y,s:z})).agiz;return ln(`M${m[0]-62*z},${m[1]-12*z}q-10,12 0,26M${m[0]-76*z},${m[1]-20*z}q-14,20 0,42`,3)})()};
+ q+=oy('mert',560,470,.8,[-60,-50],[64,-40],{yuz:'guler'})+oy('ece',800,470,.8,[-64,-30],[56,-64],{alt:'pantolon'});
+ q+=oy('yusuf',430,620,.95,[-62,-60],[66,-20])+oy('elif',660,626,.95,[-66,-20],[60,-60],{yuz:'guler'})+oy('can',880,620,.95,[-58,-64],[60,-46],{stil:'kivir'});return[w,h,q]};
+L['HB.2.1.2_T01']=()=>{const w=900,h=600;let q=A.duvar(w,h,360,'#FFF1BF','#C9D6DA',{desen:'karo',ah:120,zemin:'karo'})+A.pencere(80,40,190,140,{dis:'yaz',perde:'#6BAF5B'})+RS(540,70,300,16,'#A8733F',2)+[580,650,720,790].map((x,i)=>i%2?P.kase(x,62,.8,'#5AA6A6'):e.kase?'':P.kase(x,62,.8,'#D94B45')).join('');
+ q+=RS(130,470,640,24,'#B97F48',5)+RS(180,494,24,96,'#A8733F',2)+RS(700,494,24,96,'#A8733F',2);
+ const z=kk('zeynep',{x:330,y:590,s:1.2,durus:'otur',otur:96,don:.75,yuz:'konus',yuz:'normal'}),f=kk('efe',{x:560,y:590,s:1.2,durus:'otur',otur:96,don:-.6,yuz:'dusun'});const zb=nokta(z).bas,fb=nokta(f).bas;
+ const pz=parcalar({...z,sol:{hedef:[256,410],el:'tut',aci:-60,nesneUst:''},sag:{hedef:[422,380],el:'avuc'}}),pf=parcalar({...f,sag:{hedef:[fb[0]+76,fb[1]+12],el:'acik',aci:172},sol:{hedef:[500,470],el:'normal'}});
+ const yan=ES(-14,24,17,15,'#F9C9A2',-2,-2,2.4)+ES(33,24,14,15,'#F9C9A2',-2,-2,2.4)+E(-16,25,7,5,'#F3AF93',0)+E(34,25,6,5,'#F3AF93',0)+ln('M7,31q6,-5 11,0',2.8)+'';
+ q+=pz.arka+pz.govde+pz.bas+bt(z,yan)+pf.arka+pf.govde+pf.bas;
+ q+=pf.kol+pz.kol;const sx=256,sy=404;q+=G(sx-4,sy-24,1.35,P.sandvic(1)+D('M10,-26C6,-18 14,-14 10,-8C6,-2 14,2 10,8C8,14 14,18 12,24H34V-28Z','#FFF1BF',0).slice(0,0)+D('M27,-14A9,9 0 0 0 12,-6A8,8 0 0 0 14,8A9,9 0 0 0 27,14Z','#F9F2DC',2.2));
+ return[w,h,q]};
+L['HB.2.1.2_T02']=()=>{const w=900,h=620;let q=A.sinif({w,h,duzen:1,renk:'lila',zy:360,yok:['tahta'],t:2})+A.pano(300,50,330,170,4);
+ const a=kk('kerem',{x:250,y:606,s:1.08,yuz:'konus',don:.5}),b=kk('ayse',{x:660,y:606,s:1.08,yuz:'mutlu',don:-.5});
+ const pa=parcalar({...a,sol:{hedef:[190,392],el:'tut',aci:-60},sag:{hedef:[322,392],el:'tut',aci:60}}),pb=parcalar({...b,dirsek:'asagi',sol:{hedef:[566,398],el:'tut',aci:150},sag:{hedef:[722,452],el:'normal'}});
+ q+=pa.arka+pa.govde+pa.bas+pb.arka+pb.govde+pb.bas+A.masa(450,448,860,96,90,'#E3BE86');
+ q+=RS(200,330,116,142,'#F5A35A',2,-3,-3)+`<path d="M212,430C234,360 250,440 268,390S296,360 306,350" fill="none" stroke="#3b3b3b" stroke-width="3.4" stroke-dasharray="9 7" stroke-linecap="round"/>`;
+ q+=e.yapistir(450,520,1.15)+[[380,512,'#4F8FCB',10],[520,498,'#6BAF5B',-20],[620,524,'#D94B45',30],[340,526,'#F29BB2',-10],[560,528,'#F5C842',5]].map(([x,y,c,r])=>rot(r,D('M-16,-6L6,-9L16,0L0,8Z',c,2),x,y)).join('');
+ return[w,h,q+pa.kol+rot(-14,e.makas(1.55,'#4C9A4A'),560,372)+pb.kol+balon(290,74,170,56,268,156)]};
+L['HB.2.1.2_T05']=()=>{const og=o=>kk('ogr',{...o}),st=(x,y,z=1)=>e.sira(x,y,190*z,104*z);const f=(w,h,x)=>fon(A.sinif({w:760,h,duzen:2,renk:'mavi',zy:290,tahta:'yesil'}),x);
+ return P.pan([(w,h)=>{const c=kk('elif',{x:96,y:h-2,s:.86,yuz:'normal',ly:.6,don:.1}),t=og({x:226,y:h-26,s:.74,durus:'bukul',yon:-1,yuz:'konus',alt:'etek',eg:18,ly:.5});const pc=parcalar({...c,sol:{hedef:[52,h-122],el:'normal'}}),pt=parcalar({...t,yakin:{isaret:[118,h-112],hedef:[152,h-168],el:'isaret',aci:50},uzak:{gizle:1}});return f(w,h,400)+pt.arka+pt.govde+pt.bas+pc.arka+pc.govde+pc.bas+st(104,h+8)+P.defter(108,h-104,.84,{c:'#D94B45'})+pc.kol+pt.kol},
+ (w,h)=>{const c=kk('elif',{x:178,y:h+4,s:.92,yuz:'dusun',don:-.3,ly:-.2}),p=parcalar({...c,sag:{yer:[48,-86],el:'acik',aci:180},sol:{hedef:[142,h-120],el:'normal'}});return fon(A.sinif({w:760,h,duzen:2,renk:'mavi',zy:290,tahta:'yesil'}),470)+og_(58,h-150,.42,{don:.3})+p.arka+p.govde+p.bas+st(184,h+14)+P.defter(178,h-100,.84,{c:'#D94B45',n:0})+p.kol},
+ (w,h)=>{const c=kk('elif',{x:112,y:h+2,s:.9,yuz:'guler',ly:.5}),p=parcalar({...c,sag:{kalem:[126,h-104],kalemRenk:'#F5C842'},sol:{hedef:[70,h-118],el:'normal'}});return f(w,h,250)+kisi(og({x:226,y:h-96,s:.58,durus:'yuru',yon:1,bas:'yan',yuz:'mutlu'}))+p.arka+p.govde+p.bas+st(118,h+12)+P.defter(112,h-102,.84,{c:'#D94B45',n:3})+p.kol}],{lab:TR,h:480});
+ function og_(x,y,s,o){return kisi(og({x,y,s,...o}))}};
+const kova=(x,y,z=1,c='#4F8FCB')=>G(x,y,z,S('M-52,-78H52L42,0Q0,10 -42,0Z',c,-9,-2)+E(0,-78,52,13,koy(c,.6))+S('M-50,-80C-40,-112 -14,-118 4,-116C28,-116 44,-100 50,-80Q0,-62 -50,-80Z','#E2BE7C',-5,-4)+[[-24,-92],[-4,-104],[18,-90],[-10,-84],[30,-98]].map(([a,b])=>O(a,b,1.8,'#A9824A',0)).join(''));
+L['HB.2.1.2_T07']=()=>{const w=980,h=640;let q=R(0,0,w,h,'#CDEBFA',0,0)+A.gunes(90,86,36)+A.bulut(360,80,1)+A.bulut(740,60,.8)+N16.deniz(w,210,330,'#5FA8D3')+G(620,216,.9,S('M-46,0H50L36,22H-32Z','#D94B45',-3,-2)+ln('M0,0V-80',4)+S('M4,-78L44,-10H4Z','#fff',-2,-2)+S('M-4,-66L-34,-10H-4Z','#F5C842',-2,-2))+D('M-5,318Q240,296 500,322T985,312V645H-5Z','#F3DDA6')+D('M-5,318Q240,296 500,322T985,312','none',7,'#fff');
+ const r=A.rast(6);q+=[...Array(60)].map(()=>O(r()*w,350+r()*280,1.8,'#D3B77C',0)).join('');
+ q+=S('M196,586C210,552 246,540 268,556C290,566 296,580 300,588Z','#E2BE7C',-5,-5)+E(196,590,34,8,'#C9A562',2);
+ q+=k('yusuf',{x:104,y:592,s:.98,durus:'diz',yon:1,eg:14,giysi:'#F5C842',kol:'kisa',alt:'sort',altR:'#3F78B5',kep:'#D94B45',ayakTip:'ciplak',yuz:'mutlu',ly:.5,yakin:{hedef:[176,504],el:'tut',nesne:rot(-14,e.kurekEl(1.35),2,42)}});
+ const c=kk('ela',{x:500,y:596,s:1.02,giysi:'#D94B45',kol:'kisa',alt:'sort',altR:'#4A5F86',ayakTip:'ciplak',yuz:'zor',goz:'sik',govde:'yan',yon:-1,eg:-14,stil:'kisaK'});const kx=390,ky=572;
+ const p=parcalar({...c,yakin:{hedef:[kx+20,ky-164],el:'tut',aci:60},uzak:{hedef:[kx-4,ky-166],el:'tut',aci:60}});q+=go(kx,594,56,7)+p.arka+p.govde+p.bas+ln(`M${kx-52},${ky-78}Q${kx},${ky-250} ${kx+52},${ky-78}`,6)+ln(`M${kx-52},${ky-78}Q${kx},${ky-250} ${kx+52},${ky-78}`,2.6,'#fff')+kova(kx,ky,1.06)+p.kol;
+ const b=nokta(c).bas;q+=ter(b[0]-66,b[1]-34,1.4)+ter(b[0]+66,b[1]-30,1.4)+ter(b[0]-74,b[1]+6,1.1);
+ q+=k('efe',{x:790,y:566,s:.98,durus:'bagdas',yuz:'mutlu',goz:'asagi',ly:.5,alt:'sort',ayakTip:'ciplak',ayakkabi:'#F8D3AE',sol:{hedef:[742,560],el:'tut'}});
+ q+=[[700,0,'#F29BB2'],[764,1,'#fff'],[828,2,'#E8A65A'],[892,0,'#C9B5E0']].map(([x,t,c])=>go(x,612,24,4)+e.kabuk(x,612,.92,t,c)).join('');return[w,h,q]};
+if(require.main==module)X.kos(L,'s2');module.exports=L;

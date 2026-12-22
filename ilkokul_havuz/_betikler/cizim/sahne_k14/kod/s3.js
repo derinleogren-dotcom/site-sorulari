@@ -1,0 +1,66 @@
+const a=require('./a.js');const{Q,A,N,K,D,R,E,O,G,T,ln,rot,mir,koy,clip,S,rr,el,RS,ES,limb,scal,kisi,parcalar,nokta,go,J,dz,masali,arka,serit,testi,kil,cark,kitap,kagit}=a;const L={};
+L['T.4.2.6_T21_y']=()=>{let q=A.oda({duzen:2,renk:'mavi',h:640,zy:390,dis:'gece',perde:'#9A78BE',yok:['raf']})+R(0,0,0,0);
+ q=A.duvar(900,640,380,'#E3E9F6','#C99C6C',{desen:'cizgi'})+A.pencere(60,60,190,180,{perde:'#9A78BE',dis:'yaz'})+RS(600,190,24,240,'#B97F48',5)+RS(612,300,320,60,'#FBFBFB',10)+S('M700,292C760,284 850,290 905,296V372H690C684,340 684,310 700,292Z','#6BAFA8')+RS(608,356,320,40,'#B97F48',3)+S('M622,302C620,270 650,264 690,268C706,276 706,298 700,306Z','#fff',-3,-3,2.6,'#DCE3EA')+A.saksi(330,418,1.15,'#EE8F3F')+A.hali(440,606,720,130,['#9A78BE','#F1E3C2']);
+ const k={x:440,y:560,s:1.2,durus:'bagdas',stil:'kisaK',sac:'#7B4B2C',giysi:'#EE8F3F',kol:'kisa',altR:'#4A5F86',yuz:'mutlu',goz:'kapa',sol:{hedef:[372,522],el:'normal'},sag:{hedef:[500,498],el:'tut',aci:-150}};const n=nokta(k),[bx,by]=n.bas;const s=1.2;
+ q+=S('M270,566C262,540 300,532 440,532C580,532 618,540 610,566C616,590 580,598 440,598C300,598 264,590 270,566Z','#F5C842')+(p=>p.arka+p.govde+p.bas
+ +G(bx,by,s,ln('M-52,2C-60,-92 60,-92 52,2',15)+ln('M-52,2C-60,-92 60,-92 52,2',9.5,'#3E7FC4')+[-1,1].map(i=>S(rr(i*54-14,-18,28,46,12),'#3E7FC4',-3,-3)+S(rr(i*46-7,-14,14,38,7),'#2d3138',-2,-2)).join(''))
+ +ln(`M${bx+54*s},${by+28*s}C${bx+100},${by+110} ${bx+20},${by+130} 512,480`,6)+ln(`M${bx+54*s},${by+28*s}C${bx+100},${by+110} ${bx+20},${by+130} 512,480`,2.6,'#5B6670')
+ +G(508,482,1,RS(-20,-38,40,60,'#fff',7)+R(-13,-31,26,20,'#8FC7DE',3,2)+O(0,6,9,'#D5DBE0',2)+O(0,6,3,'#5B6670',0))+p.kol)(parcalar(k));return[900,640,q]};
+L['T.4.2.6_T23_y']=()=>{let q=A.duvar(900,640,370,'#EEF1E4','#BFA98C',{desen:'',zemin:'karo'})+A.pencere(60,56,190,170,{dis:'sehir'})+A.raf(330,190,220,110,1,{t:3})+A.dolap(810,386,150,270,'#CFD6DB')+A.saksi(812,120,.7);
+ const g=parcalar({x:196,y:604,s:1.02,stil:'orgu',sac:'#46342A',giysi:'#4E9A57',hirka:'#fff',altR:'#4A5F86',yuz:'konus',don:.6,ly:-.2,sag:{hedef:[334,404],el:'isaret',aci:-90},sol:{yer:[-10,112]}}),m=parcalar({x:716,y:606,s:.88,yas:'yetiskin',stil:'kut',sac:'#7B4B2C',giysi:'#5B8FCB',yaka:'gomlek',alt:'etek',altR:'#3C4654',yuz:'normal',don:-.7,ly:.3,sol:{yer:[-14,150]},sag:{yer:[14,170]}});
+ q+=m.arka+m.govde+m.bas+m.kol+A.masa(470,404,390,70,130,'#C98F52',{i:30});
+ q+=G(476,440,1,go(0,4,140,8)+S('M-96,-150L-84,-196H70L82,-150Z','#fff',-2,-3)+D('M-78,-160L-70,-188H56L64,-160Z','#D5DBE0',2)
+  +S(rr(-122,-152,244,100,14),'#FBFBFB',-6,-5,2.6,'#DADFE4')+S(rr(-122,-60,244,60,8),'#EEF1F3',-6,-3,2.6,'#CFD6DB')+RS(-92,-134,162,16,'#4B535B',3)
+  +D('M-86,-124H64L78,-90H-100Z','#fff',2.2)+ln('M-76,-116H52M-80,-108H58M-84,-100H20',2.6,'#9AA3AA')+R(88,-138,22,12,'#5FA552',3,2)+O(99,-114,5,'#D94B45',2)
+  +RS(-96,-46,192,34,'#4B535B',3)+D('M-92,-34H92L112,2H-112Z','#C3CAD0',2.4)+D('M-80,-28H80L94,-6H-94Z','#8A939B',2)+RS(-114,0,228,16,'#EEF1F3',4)+ln('M-20,8H20',3));
+ q+=g.arka+g.govde+g.bas+g.kol;return[900,640,q]};
+L['T.4.2.6_T27_y']=()=>{const w=900,h=660;let q=R(0,0,w,h,'#CDEBFA',0,0)+A.bulut(170,60,.9)+A.bulut(690,50,.8)+A.tepe(w,170,h,'#8CC58A',26)+dz(7,i=>A.agac(60+i*132,206,.62+(i%2)*.1));
+ q+=RS(-10,196,920,60,'#D9DDE0',0,0,-3)+RS(-10,170,920,30,'#EEF1F3',0,0,-3);
+ const rk=['#D9728A','#5FA552','#F5C842','#4F8FCB','#9A78BE','#EE8F3F','#5AA6A6'],st=['at','kisa','kut','dik','kivir','orgu','yan'],sc=['#46342A','#7B4B2C','#2b2523','#C98F3E'];
+ q+=dz(8,i=>{const x=60+i*112,y=330;return kisi({x,y,s:.42,stil:st[i%7],sac:sc[i%4],giysi:rk[i%7],altR:'#4A5F86',yuz:'guler',don:i<4?.3:-.3,sol:{hedef:[x-5,y-108],el:'acik',aci:-150},sag:{hedef:[x+5,y-108],el:'acik',aci:150},golge:false})});
+ q+=RS(-10,268,920,12,'#fff',0,0,0)+dz(10,i=>R(20+i*96,268,10,62,'#fff',0,2));
+ q+=D('M-5,330H905V665H-5Z','#C9603F',2.4)+ln('M-5,400H905M-5,490H905M-5,600H905',4,'#F7EDE6');
+ q+=D('M590,330H616L676,665H640Z','#fff',2.2);
+ q+=RS(586,150,10,184,'#5B6670',2)+RS(700,300,14,336,'#5B6670',2);
+ q+=kisi({x:110,y:500,s:.76,durus:'kos',yon:1,stil:'dik',sac:'#46342A',giysi:'#4F8FCB',kol:'kisa',alt:'sort',altR:'#3C4654',yuz:'zor',goz:'acik'})+kisi({x:300,y:586,s:.84,durus:'kos',yon:1,stil:'orgu',sac:'#2b2523',giysi:'#F5C842',kol:'kisa',alt:'sort',altR:'#5A6470',yuz:'zor',goz:'acik'});
+ const e={x:580,y:566,s:1,durus:'kos',yon:1,stil:'at',sac:'#7B4B2C',giysi:'#D94B45',kol:'kisa',alt:'sort',altR:'#fff',yuz:'guler',ayakkabi:'#fff',yakin:{hedef:[704,204],el:'acik',aci:-160},uzak:{hedef:[530,180],el:'acik',aci:180}};
+ const p=parcalar(e);q+=ln('M592,262Q606,302 640,318',11)+ln('M592,262Q606,302 640,318',6.4,'#F5C842')+p.arka+p.govde+p.bas+p.kol+ln('M598,322Q628,338 654,322Q690,300 704,338',14)+ln('M598,322Q628,338 654,322Q690,300 704,338',9,'#F5C842')+ln('M654,322Q700,350 740,330Q770,316 790,336',13)+ln('M654,322Q700,350 740,330Q770,316 790,336',8,'#F5C842');return[w,h,q]};
+L['T.4.2.6_T48_y']=()=>{const w=900,h=640;let q=A.duvar(w,h,430,'#EFE6D6','#D9CDB8',{desen:'',zemin:'karo'});
+ q+=D('M330,440V130H650V440Z','#CDEBFA',2.6)+clip('M330,440V130H650V440Z',A.bulut(420,180,.6)+A.gunes(590,186,22)+D('M320,330Q420,290 660,330V450H320Z','#A5D286',2)+A.agac(380,350,.7)+A.agac(610,352,.62,'#7FBF63')+D('M450,445Q480,360 470,322H500Q520,360 560,445Z','#EAD9B4',2)+A.cicek(410,400,.7)+A.cicek(600,404,.7,'#F5C842')+A.cicek(586,428,.7,'#F29BB2'));
+ const cer='#8A6A4A';q+=RS(306,106,24,334,cer,2)+RS(650,106,24,334,cer,2)+RS(300,96,380,24,cer,2);
+ // açık cam kapılar
+ q+=D('M330,124L262,96V476L330,440Z','#D9EEF6',2.6,K,'fill-opacity=".85"')+ln('M322,134L272,114V460L322,434Z',5,'#6A7A84')+ln('M282,280V320',8)+ln('M286,190L308,160M286,230L314,188',2.4,'#fff');
+ q+=D('M650,124L718,96V476L650,440Z','#D9EEF6',2.6,K,'fill-opacity=".85"')+ln('M658,134L708,114V460L658,434Z',5,'#6A7A84')+ln('M698,280V320',8)+ln('M668,200L692,166',2.4,'#fff');
+ q+=ln('M360,20V34M620,20V34',5)+RS(310,14,360,72,'#fff',5,0,0)+R(320,24,340,52,'none',3,2);
+ // vitrin + vazo
+ q+=go(130,590,110,10)+RS(40,440,180,150,'#A8733F',3)+R(56,456,148,118,'none',2,2)+D('M50,190H210V440H50Z','#E4F3F9',2.6)+G(130,436,1.5,S('M-20,-128H20L14,-106C16,-92 40,-80 40,-48C40,-20 24,-8 20,0H-20C-24,-8 -40,-20 -40,-48C-40,-80 -16,-92 -14,-106Z','#C9744A')+ln('M-38,-60Q0,-50 38,-60M-39,-40Q0,-30 39,-40',2.4,'#5A2F1C')+ln('M-34,-48l8,8l8,-8l8,9l8,-8l8,8l8,-9l8,8',2.4,'#5A2F1C')+ln('M-14,-106Q-40,-104 -34,-78M14,-106Q40,-104 34,-78',5,'#8E4A2C'))+ln('M66,300L110,220M66,340L100,280',3,'#fff')+RS(44,180,172,14,'#A8733F',2);
+ q+=A.resim(760,150,110,140,D('M-40,40L-10,-30L20,10L40,-10V60H-40Z','#9DB7C9',2)+O(20,-34,10,'#F5C842',2),'#C9A13B');
+ const c={arkadan:1};
+ q+=kisi({...c,x:410,y:560,s:.62,yas:'yetiskin',stil:'uzun',sac:'#7B4B2C',hasir:1,giysi:'#F5C842',alt:'elbise',altR:'#F5C842',kol:'kisa'})+kisi({...c,x:585,y:566,s:.64,yas:'yetiskin',stil:'kisa',sac:'#2b2523',giysi:'#4F8FCB',kol:'kisa',altR:'#7A6A55',sag:{hedef:[640,408],el:'tut',nesne:G(0,14,1,RS(-24,-14,48,32,'#3C4654',5)+R(-10,-22,18,9,'#3C4654',2,2.2)+O(0,2,11,'#8FC7DE',2.6)+O(0,2,5,'#2d3138',0))}})+kisi({...c,x:497,y:600,s:.62,stil:'kuyruk',sac:'#46342A',giysi:'#D94B45',kol:'kisa',alt:'etek',altR:'#4A5F86'});return[w,h,q]};
+// ---- 4.3.1
+L['T.4.3.1_O03_y']=()=>{const W=434,H=560;
+ let p=R(0,0,W,H,'#CDEBFA',0,0)+A.gunes(70,70,28)+A.bulut(310,70,.8)+D(`M-5,250H440V360H-5Z`,'#5FB0D6',2.2)+ln('M30,280q14,-8 28,0t28,0M200,300q14,-8 28,0t28,0M330,270q12,-8 24,0t24,0M90,320q12,-8 24,0',2.4,'#EAF6FB')+D(`M-5,340Q120,320 220,336T440,330V565H-5Z`,'#F0DBA2',2.2);
+ const kum='#E3BE74',kule=(x,y,w,h)=>S(`M${x-w/2},${y}V${y-h}h${w*.2}v10h${w*.2}v-10h${w*.2}v10h${w*.2}v-10h${w*.2}V${y}Z`,kum,-5,-2)+D(`M${x-5},${y-h*.45}q5,-12 10,0v14h-10Z`,'#8A6A34',1.8);
+ p+=go(306,520,120,12)+S('M196,520Q206,470 230,462H382Q406,470 416,520Q306,532 196,520Z',kum)+kule(306,470,100,190)+kule(242,476,56,120)+kule(370,476,56,120)+D('M288,520V488Q306,462 324,488V520Z','#8A6A34',2.2)+ln('M306,280V226',4)+S('M308,226L350,240L308,254Z','#D94B45',-2,-2)+ln('M214,506q8,-6 16,0M380,508q8,-6 16,0M340,420h14M264,430h14M330,360h14',2,'#A9863F')+G(150,540,.8,S('M-26,-40H26L20,0H-20Z','#4F8FCB')+ln('M-26,-40Q0,-72 26,-40',4));
+ p+=kisi({x:112,y:520,s:.94,stil:'kivir',sac:'#46342A',giysi:'#EE8F3F',kol:'kisa',alt:'sort',altR:'#4F8FCB',ayakTip:'ciplak',yuz:'guler',don:.3,sol:{hedef:[40,146],el:'acik',aci:170},sag:{hedef:[190,146],el:'acik',aci:-170}});
+ let r=A.mutfak({w:W,h:H,zy:380,duzen:1,renk:'pembe',yok:['buzdolabi','ocak']});
+ const k=parcalar({x:215,y:546,s:1.02,stil:'at',sac:'#7B4B2C',giysi:'#BFA3DC',alt:'elbise',altR:'#BFA3DC',kol:'kisa',yuz:'uzgun',goz:'acik',kas:'#7B4B2C',don:0,ly:.75,sol:{hedef:[176,352],el:'kavra',aci:-90},sag:{hedef:[256,352],el:'kavra',aci:90}});
+ const kav=G(216,350,1,S('M-34,-46H34Q42,-40 42,-28V34Q42,44 32,46H26V58H-26V46H-32Q-42,44 -42,34V-28Q-42,-40 -34,-46Z','#D6ECF4',-4,-3)+E(0,58,26,6,'#F1F8FB',2.2)+ln('M-28,-30V20M-18,-34V-10',3,'#fff')+ln('M-30,46H30',2));
+ r+=k.arka+k.govde+k.bas+A.masa(217,440,480,60,90,'#D9A265')+G(110,478,1,go(0,2,40,5)+S('M-34,-6Q0,-16 34,-6V2Q0,12 -34,2Z','#EE8F3F',-3,-2)+O(0,-14,6,'#EE8F3F',2.2))+[[214,470],[250,480],[300,474]].map(([x,y])=>E(x,y,4,2.4,'#B5793F',1.4)).join('')+kav+k.kol;
+ return a.paneller(2,W,H,[p,r],['1','2'],16,34)};
+const kediOtur=(c='#A9AFB6')=>{const k=koy(c,.72),g='#F1F1EE';return S('M96,-20C150,-16 176,-70 150,-120C140,-140 118,-132 124,-112C136,-80 120,-54 86,-56Z',c)+S('M-84,0C-112,-30 -110,-100 -92,-150C-84,-190 -100,-214 -84,-236L84,-236C100,-214 86,-190 94,-150C112,-100 114,-30 88,0Q0,14 -84,0Z',c,-9,-4)
+ +S('M-60,-222C-70,-190 -58,-150 -44,-120L-30,-138L-16,-104L0,-126L16,-104L30,-138L44,-120C58,-150 70,-190 60,-222Z',g,-4,-3,2.4,'#D5D5CF')+S('M-46,2C-52,-40 -44,-80 -34,-104H-6V2Q-26,10 -46,2Z',c,-5,0)+S('M46,2C52,-40 44,-80 34,-104H6V2Q26,10 46,2Z',c,-5,0)+S('M-52,4C-54,-14 -4,-14 -2,4Q-26,12 -52,4ZM52,4C54,-14 4,-14 2,4Q26,12 52,4Z',g,-2,-2,2.4,'#D5D5CF')+ln('M-34,-4v8M-20,-4v8M20,-4v8M34,-4v8',2)
+ +ln('M-96,-150l22,8M-104,-116l24,6M-106,-82l24,4M98,-150l-22,8M106,-116l-24,6M108,-82l-24,4',7,k)
+ +S('M-88,-266C-96,-300 -92,-350 -84,-372L-44,-338Q0,-350 44,-338L84,-372C92,-350 96,-300 88,-266L104,-250L86,-240L94,-222L70,-222C40,-196 -40,-196 -70,-222L-94,-222L-86,-240L-104,-250Z',c,-7,-5)+D('M-76,-354L-54,-334L-76,-314ZM76,-354L54,-334L76,-314Z','#F0B8B0',2)
+ +ln('M0,-340V-314M-16,-338L-12,-316M16,-338L12,-316',6,k)+ln('M-88,-268l20,4M-86,-286l18,6M88,-268l-20,4M86,-286l-18,6',5,k)+[-1,1].map(i=>E(i*34,-280,13,15,'#BFD65A',2.4)+E(i*34,-280,4.6,12,'#222',0)+O(i*34+3,-286,3,'#fff',0)).join('')+S('M-30,-246C-30,-262 30,-262 30,-246C28,-226 -28,-226 -30,-246Z',g,-2,-2,2)+D('M-8,-262H8L0,-252Z','#E58A8A',2)+ln('M0,-252V-246Q-10,-236 -18,-244M0,-246Q10,-236 18,-244',2.4)+ln('M-36,-250L-78,-258M-36,-244L-78,-240M36,-250L78,-258M36,-244L78,-240',1.8)};
+L['T.4.3.1_T03_y']=()=>{let q=A.oda({duzen:1,renk:'yesil',h:640,zy:380,perde:'#EE8F3F',yok:['resim','saksi']})+A.raf(720,392,150,250,3,{t:5})+go(470,560,390,60)+ES(470,552,384,60,'#E9D7F0',0,-5)+E(470,550,320,44,'none',4).replace(K,'#9A78BE');
+ q+=G(560,566,1.12,go(0,2,110,12)+kediOtur());
+ const n=0;const k={x:350,y:576,s:.62,stil:'kisa',sac:'#A8764A',giysi:'#F5C842',alt:'pantolon',altR:'#F5C842',ayakTip:'corap',ayakkabi:'#fff',yuz:'guler',don:.7,ly:-.5,govde:'yan',yon:1,yakin:{hedef:[430,404],el:'acik',aci:-130},uzak:{yer:[14,110]}};const p=parcalar(k),ty=y=>576-(576-y)*.76;q+=`<g transform="translate(350,576) scale(1.2,.76) translate(-350,-576)">${p.arka+p.govde}</g><g transform="translate(350,${ty(395)}) scale(1.12) translate(-350,-395)">${p.bas}</g><g transform="translate(350,576) scale(1.2,.76) translate(-350,-576)">${p.kol}</g>`;return[900,640,q]};
+const arabaY=(c='#4F8FCB')=>go(0,0,150,9)+S('M-150,-22V-56Q-148,-74 -120,-78L-84,-84L-48,-124Q-42,-130 -30,-130H48Q58,-130 66,-122L104,-82L136,-76Q150,-72 150,-56V-22Q0,-12 -150,-22Z',c)+D('M-66,-84L-38,-116H0V-84ZM10,-84V-116H46L82,-84Z','#D9EEF6',2.4)+ln('M5,-84V-24M-20,-68h14M20,-68h14')+[-92,92].map(x=>O(x,-22,27,'#3C4654')+O(x,-22,13,'#D5DBE0',2.4)+O(x,-22,4,'#5B6670',0)).join('')+D('M-150,-60q14,-2 16,12h-16Z','#FBE28A',2)+D('M150,-60q-12,0 -12,12h12Z','#D94B45',2)+R(-156,-36,22,10,'#C9CDD1',4,2)+R(134,-36,22,10,'#C9CDD1',4,2);
+L['T.4.3.1_T37_y']=()=>{let q=A.sokak({w:900,h:660,zy:300,duzen:1,t:2,palet:['#F0D58E','#C5CDE3','#E8BE90','#C7D9B4']});
+ q+=RS(-10,470,920,20,'#C2BCB0',0,0,-4)+R(-10,490,920,180,'#7E868D',0,2.4)+dz(6,i=>R(20+i*170,606,90,12,'#fff',0,1.6));
+ q+=kisi({x:150,y:462,s:.7,yas:'yetiskin',durus:'kos',yon:1,stil:'uzun',sac:'#7B4B2C',giysi:'#5FA552',alt:'elbise',altR:'#5FA552',yuz:'bagir',goz:'iri',kas:'#F8D3AE00',ayakkabi:'#7B4B2C',yakin:{hedef:[288,214],el:'acik',aci:-90},uzak:{yer:[-64,110]}}).replace(/x/,'x');
+ q+=kisi({x:396,y:478,s:.72,govde:'yan',yon:1,stil:'dik',sac:'#7B4B2C',giysi:'#D94B45',kol:'kisa',alt:'sort',altR:'#4A5F86',yuz:'normal',eg:6,bakis:[540,570],yakin:{hedef:[446,356],el:'acik',aci:-60},uzak:{yer:[-14,108]}});
+ q+=go(530,584,28,5)+ES(530,560,25,25,'#F5C842')+ln('M508,552Q530,566 552,552M524,536Q516,560 526,584',2,'#A8842A')+ln('M480,560h14M474,572h16',2.4,'#E9ECEE');
+ q+=G(766,596,.98,arabaY());return[900,660,q]};
+module.exports=L;Object.defineProperty(L,'_x',{value:{kediOtur,arabaY},enumerable:false});

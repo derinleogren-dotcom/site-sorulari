@@ -1,0 +1,1 @@
+const B='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';const m=require(B+'sahne_d01/s1.js'),n=require(B+'sahne_d01/s2.js'),z=require(B+'sahne_d01/s3.js');const L={...m.L,...n.L,...z.L};console.log(Object.keys(L));m.Q.baski(L,'/tmp/w/ciz/k01/t/d');

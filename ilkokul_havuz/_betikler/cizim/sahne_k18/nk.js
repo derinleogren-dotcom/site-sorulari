@@ -1,0 +1,3 @@
+const Q=require('/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/kisi.js');
+const f=(ad,o)=>{const n=Q.nokta({x:0,y:0,...o});console.log(ad,Object.entries(n).map(([k,v])=>v&&v.map?k+':'+v.map(Math.round):'').join(' '))};
+f('çocuk',{});f('yet',{yas:'yetiskin'});f('ç otur',{durus:'otur'});f('y otur',{yas:'yetiskin',durus:'otur'});f('ç oturYan',{durus:'oturYan',yon:1});f('y oturYan',{yas:'yetiskin',durus:'oturYan',yon:1});f('ç yan',{govde:'yan',yon:1});f('ç bagdas',{durus:'bagdas'});f('ç dizOn',{durus:'dizOn'});f('ç diz',{durus:'diz',yon:1});f('y diz',{yas:'yetiskin',durus:'diz',yon:1});f('ç topuk',{durus:'topuk',yon:1});f('ç comel',{durus:'comel',yon:1});f('y comel',{yas:'yetiskin',durus:'comel',yon:1});

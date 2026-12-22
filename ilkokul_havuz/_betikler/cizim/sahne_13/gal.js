@@ -1,0 +1,4 @@
+const m=require('./l.js');const{L,DK,G,D,rr,bas_}=m;
+const it=[L.tas(100,80,'#E3A9A0',{doku:DK.granit(100,80)}),L.tas(100,80,'#D8D3C6',{doku:DK.gozenek(100,80,'#D8D3C6')}),L.tas(100,80,'#EBCB7A',{doku:DK.katman(110,90,['#EBCB7A','#F6E3AE','#D9AE5C'])}),L.kristal('#9A6CC4'),L.kristal('#D5E8F0'),L.kulce(80,62,'#F4C430'),L.kulce(80,60,'#C06A3E',8),L.cakil(90,70,'#A8ACB0'),
+L.tas(100,80,'#A8ACB0',{n:9,j:.3}),L.iz3('#8E7D66',1.4),L.balik({s:.6}),L.kurbaga(),L.ammonit(),L.yaprak('#A98A5E',.9,0,{iz:1}),L.yaprak('#74B35E',.9),L.egrelti('#B9BEC4',.8),L.tarak('#FFF8EC'),L.tarak('#7A5638',1,0,{iz:1}),L.kehribar(.8,G(-60,0,1,L.karinca())+G(70,0,.4,L.yaprak('#6BAF5B'))),L.kehribar(.6,L.sinek(1.2)),L.kozalak(),L.firca()];
+bas_({gal:()=>[1500,1000,D(rr(0,0,1500,1000),'#CDBB98',0)+it.map((s,i)=>G(130+i%6*248,130+(i/6|0)*250,1,s)).join('')]},'t');

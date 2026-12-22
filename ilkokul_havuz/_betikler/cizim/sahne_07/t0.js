@@ -1,0 +1,4 @@
+const {k,s,l,N,H}=(()=>{const B='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';return{k:require(B+'sahne_06/kod/k.js'),l:require(B+'sahne_01/lib.js'),H:require(B+'sahne_02/h.js'),N:require(B+'sahne_04/h.js')}})();
+const f=k.n;let q='',i=0;const add=(nm,v,sc=.8)=>{if(typeof v!='string'||/NaN|undefined/.test(v))return;q+=l.G(70+(i%14)*110,80+(i/14|0)*140,sc,v)+l.T(70+(i%14)*110,145+(i/14|0)*140,nm,13);i++};
+for(const [nm,o,sc] of [['N2',f.N2,.8],['A',f.A,.8],['N',f.N,.8],['Z',N.Z||N,.45],['H',H,.6]])for(const x in o){let v='';try{v=typeof o[x]=='function'?o[x]():o[x]}catch(e){}add(nm+'.'+x,v,sc)}
+const{chromium}=require('/opt/node-tools/node_modules/playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1560,height:1900}});await p.setContent(`<svg width="1560" height="${(i/14+1|0)*140+20}">${q}</svg>`);await(await p.$('svg')).screenshot({path:'t/kat.png'});await b.close()})()

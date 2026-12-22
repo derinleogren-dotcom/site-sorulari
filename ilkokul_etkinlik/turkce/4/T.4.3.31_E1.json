@@ -4,149 +4,208 @@
  "kod": "T.4.3.31",
  "no": "40",
  "kazanim": "Metinler arasında karşılaştırma yapar",
- "baslik": "Metinleri Karşılaştırıyorum",
+ "etk_sinifi": "E6",
+ "baslik": "Aynı Ceylan, İki Metin",
  "sure": "2 ders saati",
  "bicim": "ikili",
  "sayfalar": [
   [
    {
-    "tip": "metin",
-    "yonerge": "İki metni oku.",
-    "metin": "<b>1. Metin (Bilgi kartı):</b> Ceylan, ince bacaklı ve çok hızlı koşan bir hayvandır. Bozkırlarda sürüler hâlinde yaşar. Ot ve yaprakla beslenir.<br><b>2. Metin (Masal):</b> Bir zamanlar Ceylan Pırıl, ormanın en hızlı koşucusuydu. Bir gün yarışta tavşana yenildi, çünkü yolda durup çiçek koklamıştı. Pırıl o gün acele etmemenin de güzel olduğunu anladı.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.K.3.2/T.K.3.2_V11.png",
-    "gyuk": 18,
-    "ikon": "oku",
-    "cevap": "Metni okur; bilgiler sonraki görevlerde kullanılır."
-   },
-   {
-    "tip": "tablo",
-    "baslik": [
-     "",
-     "1. Metin",
-     "2. Metin"
-    ],
-    "satirlar": [
-     [
-      "Türü",
-      {
-       "cevap": "Bilgi kartı"
-      },
-      {
-       "cevap": "Masal"
-      }
-     ],
-     [
-      "Amacı",
-      {
-       "cevap": "Bilgi vermek"
-      },
-      {
-       "cevap": "Eğlendirmek, ders vermek"
-      }
-     ],
-     [
-      "Gerçek mi, hayal mi?",
-      {
-       "cevap": "Gerçek"
-      },
-      {
-       "cevap": "Hayal ögeleri var"
-      }
-     ]
-    ],
-    "satir_yuk": 9,
-    "yonerge": "İki metni karşılaştır.",
-    "ikon": "dusun"
-   },
-   {
-    "tip": "isaretle",
-    "yonerge": "İki metnin ortak yönü nedir?",
-    "secenekler": [
+    "tip": "gorsel",
+    "yonerge": "İki metni oku, resimlerin altına hangi metne yakıştığını yaz. Sonra metinleri karşılaştır; son ölçütü sen bul.",
+    "cevap": "Soldaki kart 1. metin · Gece ormanı 2. metin.",
+    "ikon": "gozle",
+    "gorseller": [
      {
-      "metin": "İkisi de ceylanı anlatır.",
-      "dogru": true
+      "yol": "gorseller/turkce/3/T.K.3.2/T.K.3.2_V11.png",
+      "etiket": "",
+      "bos": true,
+      "cevap": "1. metin",
+      "kirp": [
+       0.35,
+       0.07,
+       0.65,
+       0.785
+      ]
      },
      {
-      "metin": "İkisi de bilgi verir.",
-      "dogru": false
-     },
-     {
-      "metin": "İkisi de ceylanın hızından söz eder.",
-      "dogru": true
+      "yol": "gorseller/turkce/3/T.O.3.3/T.O.3.3_V05.png",
+      "etiket": "",
+      "bos": true,
+      "cevap": "2. metin"
      }
     ],
-    "ikon": "isaretle"
+    "gyuk": 36,
+    "gsutun": 50,
+    "bos_en": 30,
+    "alt": [
+     {
+      "tip": "metin",
+      "metin": "<b>1. metin:</b> Ceylan ince bacaklı, çok hızlı koşan bir hayvandır. Bozkırda sürü hâlinde yaşar. Ot ve yaprakla beslenir. Tehlikeyi sezince sıçrayarak kaçar."
+     },
+     {
+      "tip": "metin",
+      "metin": "<b>2. metin:</b> Bir varmış bir yokmuş, Pırıl adında bir ceylan varmış. Bir gece ormanda kurtla karşılaşmış. Kaçmak yerine, “Yarışalım mı?” demiş. Kurt o kadar yorulmuş ki avı unutup arkadaş olmuş."
+     },
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Ölçüt",
+       "                    1. metin                    ",
+       "                    2. metin                    "
+      ],
+      "satirlar": [
+       [
+        "Türü",
+        {
+         "cevap": "bilgilendirici metin"
+        },
+        {
+         "cevap": "masal"
+        }
+       ],
+       [
+        "Yazılma amacı",
+        {
+         "cevap": "bilgi vermek"
+        },
+        {
+         "cevap": "eğlendirmek, düşündürmek"
+        }
+       ],
+       [
+        "Ceylan nasıl biri?",
+        {
+         "cevap": "hızlı, sürüyle yaşar, kaçar"
+        },
+        {
+         "cevap": "cesur, zeki, konuşur"
+        }
+       ],
+       [
+        " .....................",
+        {
+         "cevap": "Örnek, yer: bozkır"
+        },
+        {
+         "cevap": "orman"
+        }
+       ]
+      ],
+      "satir_yuk": 15
+     }
+    ]
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "yonerge": "Aynı konuyu anlatan iki görsel: Hangisi bilgi kartına, hangisi masala uygun?",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V12.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "Bilgi kartı"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.3/T.O.3.3_V05.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "Masal"
-     }
-    ],
-    "gyuk": 22,
-    "gsutun": 50,
-    "bos_en": 34,
-    "cevap": "Kuş kartları → bilgi kartı · Gece ormanda kurt ve ceylan → masal",
-    "ikon": "gozle"
+    "tip": "yazi",
+    "yonerge": "Ece, “İkisi de ceylanı anlatıyor, öyleyse ikisinden de aynı şeyi öğreniriz.” dedi. Ece'nin sözünü düzelt. İki metinden birer örnek ver.",
+    "satir": 4,
+    "cevap": "Konuları ortak ama amaçları farklı. 1. metinden ceylanın otla beslendiğini öğreniriz. 2. metin bilgi vermez; Pırıl'ın cesaretini ve zekâsını anlatır.",
+    "ikon": "dusun"
    },
    {
-    "tip": "eslestir",
-    "yonerge": "Metinlerde geçen kelimeleri eşleştir.",
-    "sol": [
-     "bozkır",
-     "sürü",
-     "yarış"
+    "tip": "tablo",
+    "yonerge": "Evden iki yiyecek ambalajı ya da iki market broşürü getir. Üstlerindeki yazıları karşılaştır.",
+    "baslik": [
+     "Ölçüt",
+     "                1. ürün                ",
+     "                2. ürün                "
     ],
-    "sag": [
-     "Birlikte yaşayan hayvan topluluğu",
-     "Ağaçsız, geniş düzlük",
-     "Kimin daha iyi olduğunu görmek için yapılan yarışma"
+    "satirlar": [
+     [
+      "Ürünün adı",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "Dikkat çekmek için yazılan söz",
+      {
+       "cevap": "Örnek: Çıtır çıtır!"
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "Bilgi veren yazı",
+      {
+       "cevap": "Örnek: son tüketim tarihi"
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "En önemli fark",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ]
     ],
-    "cevap": "bozkır → ağaçsız düzlük · sürü → hayvan topluluğu · yarış → yarışma",
-    "ikon": "eslestir"
+    "satir_yuk": 18,
+    "ikon": "gozle",
+    "rozet": "Gerçek metin",
+    "cevap": "Öğrenciye özgü; yazılar ambalajdan alınır."
    },
    {
     "tip": "yazi",
-    "yonerge": "Hangi metni okumaktan daha çok hoşlandın? Neden?",
-    "satir": 1,
-    "cevap": "Öğrenciye özgü gerekçeli cevap.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.O.3.1/T.O.3.1_V11.png",
-    "gyuk": 16,
+    "yonerge": "Çıkış bileti: İki metni karşılaştırırken en çok işine yarayan ölçüt hangisi oldu? Neden?",
+    "satir": 4,
+    "cevap": "Öğrenciye özgü, gerekçeli yanıt. Örnek: Amaç; çünkü türünü de anlamamı sağladı.",
     "ikon": "dusun",
-    "rozet": "İkili"
+    "rozet": "Çıkış bileti"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Metinleri tür, amaç ve konu yönünden karşılaştırabiliyorum.",
-  "Metinlerin benzer ve farklı yönlerini bulabiliyorum.",
-  "Tercihimi gerekçelendirebiliyorum."
+  "İki metni ölçütlere göre karşılaştırabiliyorum.",
+  "Metinlerin ortak ve farklı yönlerini kanıtlayabiliyorum.",
+  "Günlük hayattaki yazıları karşılaştırabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci metinler arasında tür, konu ve amaç bakımından karşılaştırma yapar.",
+  "amac": "Öğrenci aynı konudaki iki metni ve günlük hayattan iki yazıyı ölçüt belirleyerek karşılaştırır.",
   "materyal": [
-   "Etkinlik sayfası"
+   "Etkinlik sayfası",
+   "Temiz, boş iki yiyecek ambalajı ya da broşür"
   ],
   "uygulama": [
-   "Karşılaştırmayı tahtada tabloyla modelleyin."
+   "Ambalajları bir gün önceden isteyin; getiremeyen için yedek bulundurun.",
+   "1. görevde son ölçütü öğrencilere önerttirin (yer, kahraman, uzunluk).",
+   "2. görevde “Hangi metinden ne öğrendin?” diye sorun.",
+   "4. görevi çıkışta toplayın."
   ],
   "farklilastirma": {
-   "destek": "Tek ölçütle (gerçek/hayal) karşılaştırsın.",
-   "zengin": "Aynı konuda iki farklı türde metin yazsın."
+   "destek": "1. görevde yalnız tür ve amaç ölçütleriyle çalışsın.",
+   "zengin": "1. metindeki bilgileri kullanarak yeni bir ceylan masalı yazsın."
   },
-  "olcme": "Karşılaştırma ölçütlerini doğru kullanıyor mu?"
+  "olcme": "İyi: Ölçüt belirler, ortak ve farklı yönleri metinden örnekler. Gelişiyor: Verilen ölçütlerle karşılaştırır. Destek gerek: İki metni ayrı ayrı anlatır, bağ kurmaz.",
+  "yanilgilar": [
+   {
+    "yanilgi": "Konusu aynı metinleri aynı sayar.",
+    "soru": "Hangisinden ceylanın ne yediğini öğrendin?"
+   },
+   {
+    "yanilgi": "Yalnız farkları söyler.",
+    "soru": "İki metinde de geçen ne var?"
+   }
+  ],
+  "kabul": [
+   "Son ölçüt: yer, kahraman, uzunluk, gerçek - hayalî"
+  ],
+  "cevaplar": [
+   "Soldaki kart 1. metin · Gece ormanı 2. metin. Türü: bilgilendirici metin / masal; Yazılma amacı: bilgi vermek / eğlendirmek, düşündürmek; Ceylan nasıl biri?: hızlı, sürüyle yaşar, kaçar / cesur, zeki, konuşur;  : Örnek, yer: bozkır / orman.",
+   "Konuları ortak ama amaçları farklı. 1. metinden ceylanın otla beslendiğini öğreniriz. 2. metin bilgi vermez; Pırıl'ın cesaretini ve zekâsını anlatır.",
+   "Öğrenciye özgü; yazılar ambalajdan alınır. Dikkat çekmek için yazılan söz: Örnek: Çıtır çıtır!; Bilgi veren yazı: Örnek: son tüketim tarihi.",
+   "Öğrenciye özgü, gerekçeli yanıt. Örnek: Amaç; çünkü türünü de anlamamı sağladı."
+  ]
  }
 }

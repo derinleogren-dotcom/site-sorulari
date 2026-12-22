@@ -11,131 +11,102 @@
   [
    {
     "tip": "gorsel",
-    "yonerge": "Öğretmenin “Güneş ve Rüzgâr” metnini okuyacak. Dinle ve görüşünü yaz: Evlerde güneş paneli kullanılmalı mı?",
+    "yonerge": "Apartmanınızın çatısına güneş paneli kurulsun mu? Metni dinle, duyduğun bilgileri iki yana ayır.",
+    "ikon": "dinle",
     "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V13.png",
-    "gyuk": 28,
-    "satir": 2,
-    "cevap": "Öğrenciye özgü gerekçeli görüş (ör. Evet, çünkü güneş tükenmez ve çevreyi kirletmez).",
-    "ikon": "dinle"
-   },
-   {
-    "tip": "siniflandir",
-    "yonerge": "Metindeki bilgiler ve kişisel görüşler: Harflerini yaz.",
-    "gruplar": [
+    "gyuk": 48,
+    "cevap": "Kurulsun: tükenmez, havayı kirletmez, yıllarca çalışır, faturayı azaltır. Düşündürüyor: panel pahalı olabilir.",
+    "alt": [
      {
-      "ad": "Bilgi",
-      "cevap": "A, C"
-     },
-     {
-      "ad": "Görüş",
-      "cevap": "B, D"
+      "tip": "siniflandir",
+      "gruplar": [
+       {
+        "ad": "“Kurulsun” dedirten bilgiler",
+        "cevap": "Güneş tükenmez. Havayı kirletmez. Yıllarca çalışır, faturayı azaltır."
+       },
+       {
+        "ad": "Bir daha düşündüren bilgiler",
+        "cevap": "Paneller pahalı olabilir."
+       }
+      ],
+      "yuk": 52.0
      }
-    ],
-    "yuk": 12,
-    "ogeler": [
-     "A. Güneş enerjisi tükenmez.",
-     "B. Bence her okula panel konmalı.",
-     "C. Rüzgâr türbinleri elektrik üretir.",
-     "D. Türbinler çok güzel görünüyor."
-    ],
-    "ikon": "eslestir"
+    ]
    },
    {
-    "tip": "gorsel",
-    "yonerge": "Okul bahçesine hangisi yapılsın? Görüşünü bir gerekçeyle yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.K.3.2/T.K.3.2_V04.png",
-    "gyuk": 22,
-    "satir": 1,
-    "cevap": "Öğrenciye özgü gerekçeli görüş.",
-    "ikon": "dusun"
+    "tip": "yazi",
+    "yonerge": "Toplantıda Can böyle konuştu. Sözünü, dinleyenleri kırmayan ve gerekçesi olan bir görüşe çevir.",
+    "ikon": "konus",
+    "satir": 5,
+    "cevap": "Örnek: Bence şimdilik kurulmamalı, çünkü paneller pahalı olabilir. Önce fiyatını öğrenelim.",
+    "balon": "Can: “Panel istemem, işte o kadar! Zaten siz hiçbir şeyden anlamıyorsunuz!”"
    }
   ],
   [
    {
-    "tip": "tablo",
-    "baslik": [
-     "Görüşüm",
-     "Birinci gerekçem",
-     "İkinci gerekçem"
-    ],
-    "satirlar": [
-     [
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ]
-    ],
-    "satir_yuk": 16,
-    "yonerge": "Görüşünü gerekçeleriyle yaz.",
-    "cevap": "Öğrenciye özgü.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.K.3.2/T.K.3.2_V12.png",
-    "gyuk": 18,
-    "ikon": "dusun"
-   },
-   {
-    "tip": "isaretle",
-    "yonerge": "Görüş bildirirken hangi sözleri kullanabilirim?",
-    "secenekler": [
-     {
-      "metin": "Bence…",
-      "dogru": true
-     },
-     {
-      "metin": "Bana göre…",
-      "dogru": true
-     },
-     {
-      "metin": "Kesinlikle sen yanılıyorsun!",
-      "dogru": false
-     },
-     {
-      "metin": "Bu konuda düşüncem…",
-      "dogru": true
-     }
-    ],
-    "ikon": "isaretle"
-   },
-   {
     "tip": "adimlar",
-    "yonerge": "Dört köşe tartışması: “Okula güneş paneli koyalım mı?”",
-    "adimlar": [
-     "Katılıyorum, katılmıyorum, kararsızım köşelerinden birine geç.",
-     "Görüşünü bir gerekçeyle söyle.",
-     "Fikrin değişirse köşe değiştir."
-    ],
-    "cevap": "Gözlem: görüşünü gerekçelendiriyor mu, saygıyla dinliyor mu?",
+    "yonerge": "“Köşeni seç” oyununu oyna.",
     "ikon": "grup",
+    "adimlar": [
+     "Duvardaki üç kâğıttan birinin yanına geç: Kurulsun, Kurulmasın, Kararsızım.",
+     "Köşendekilerle bir gerekçe seçip sınıfa söyle.",
+     "Karşı köşeyi dinle. Fikrin değişirse yerini değiştir ve seni ikna eden sözü söyle."
+    ],
+    "cevap": "Gözlem: görüşünü gerekçelendiriyor, farklı görüşü saygıyla dinliyor.",
     "rozet": "Hareketli"
+   },
+   {
+    "tip": "yazi",
+    "yonerge": "Apartman yöneticisine kısa bir mektup yaz. Görüşünü, metinden iki gerekçeni ve karşı görüşe verdiğin cevabı belirt.",
+    "ikon": "yaz",
+    "satir": 12,
+    "cevap": "Örnek: Sayın Yönetici, bence çatımıza güneş paneli kurulmalı. Çünkü güneş tükenmez ve havayı kirletmez. Bazı komşularımız panelin pahalı olduğunu söylüyor. Ama paneller yıllarca çalışıp faturayı azaltır. Saygılarımla."
+   },
+   {
+    "tip": "yazi",
+    "yonerge": "Oyundan önce düşüncen neydi, şimdi ne? Değiştiyse ya da değişmediyse nedenini yaz.",
+    "ikon": "dusun",
+    "satir": 4,
+    "cevap": "Öğrenciye özgü."
    }
   ]
  ],
  "oz_degerlendirme": [
   "Dinlediklerimle ilgili görüşümü söyleyebiliyorum.",
   "Görüşümü gerekçelerle destekleyebiliyorum.",
-  "Bilgi ile görüşü ayırt edebiliyorum."
+  "Farklı görüşü saygıyla dinliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci dinlediği/izlediği metinle ilgili görüşlerini gerekçeleriyle ifade eder.",
+  "amac": "Öğrenci dinlediği metindeki bilgileri kanıt olarak kullanıp görüşünü gerekçeleriyle ve saygılı bir dille ifade eder.",
   "materyal": [
    "Etkinlik sayfası",
    "Dinleme metni",
-   "Köşe kartları"
+   "Üç köşe kâğıdı: Kurulsun, Kurulmasın, Kararsızım"
   ],
   "uygulama": [
    "**Dinleme metni** (iki kez, anlamlı vurgu ve tonlamayla okuyun): Güneş ve rüzgâr, hiç tükenmeyen enerji kaynaklarıdır. Güneş panelleri, güneş ışığını elektriğe dönüştürür. Rüzgâr türbinleri ise rüzgârın gücüyle döner ve elektrik üretir. Bu kaynaklar havayı kirletmez. Bazı insanlar panellerin pahalı olduğunu söyler. Ancak paneller yıllarca çalışır ve elektrik faturasını azaltır. Pek çok okul ve ev, çatısına güneş paneli kurmaya başladı.",
-   "Bilgi ile görüş farkını örnekle açıklayın.",
-   "6. görevi sınıfın köşelerini kullanarak yapın."
+   "1. görevde yalnız metinde geçen bilgileri yazdırın; kişisel düşünceleri 3. göreve bırakın.",
+   "3. görevden önce köşe kâğıtlarını asın, geçiş yolundaki sıraları kenara çekin.",
+   "4. görevde iki görüş de kabul edilir; puan görüşe değil gerekçeye verilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "“Bence” demenin gerekçe için yettiğini sanır.",
+    "soru": "Seni böyle düşündüren bilgi ne?"
+   },
+   {
+    "yanilgi": "Farklı görüşü yanlış sayar.",
+    "soru": "Karşı köşedeki arkadaşın hangi bilgiye dayanıyor?"
+   }
   ],
   "farklilastirma": {
-   "destek": "“Bence…, çünkü…” kalıbını kullansın.",
-   "zengin": "Görüşünü bir paragraf hâlinde yazsın."
+   "destek": "“Bence …, çünkü …” kalıbıyla iki cümle yazsın.",
+   "zengin": "Mektubuna yöneticinin sorabileceği bir soruyu ve cevabını eklesin."
   },
-  "olcme": "Gerekçeleri metindeki bilgilere dayanıyor mu?"
- }
+  "olcme": "**3** Görüşünü metinden iki gerekçeyle ve karşı görüşe cevap vererek yazar. **2** Görüşü açık, bir gerekçesi var. **1** Görüşünü gerekçesiz söyler.",
+  "kabul": [
+   "“Kurulmasın” ya da “önce araştırılsın” görüşü, metne dayanan gerekçeyle"
+  ]
+ },
+ "etk_sinifi": "E5"
 }

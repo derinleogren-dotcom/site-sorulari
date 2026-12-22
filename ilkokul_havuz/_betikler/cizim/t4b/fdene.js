@@ -1,0 +1,6 @@
+const fs=require('fs'),{chromium}=require('/opt/node-tools/node_modules/playwright');
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1500,height:900}});let css='',h='';
+const add=(n,dir,pre,w=400)=>{for(const e of['latin','latin-ext']){const f=`${__dirname}/font/${dir}/package/files/${pre}-${e}-${w}-normal.woff2`;if(!fs.existsSync(f))continue;css+=`@font-face{font-family:"${n}";src:url(data:font/woff2;base64,${fs.readFileSync(f).toString('base64')});${e=='latin-ext'?'unicode-range:U+0100-02FF,U+1E00-1EFF':''}}`}h+=`<div style="font:14px sans-serif">${n}</div><div style="font:36px '${n}'">Bugün peynir yaptık. Halam sütü ısıttı, ben İğde Şeker çöğür 17 8.30 kaşıkla</div>`};
+for(const d of fs.readdirSync(__dirname+'/font').filter(d=>d.startsWith('pw_')))add(d,d,'playwrite-'+d.slice(3));
+add('dancing','x_fontsource-dancing-script-5.3.1','dancing-script');add('vibes','x_fontsource-great-vibes-5.3.1','great-vibes');add('cprime','x_fontsource-courier-prime-5.3.1','courier-prime');add('caveat','x_fontsource-caveat-5.3.1','caveat');
+await p.setContent(`<style>${css}</style>`+h);await p.waitForTimeout(500);await p.screenshot({path:__dirname+'/fd.png',fullPage:true});await b.close()})()

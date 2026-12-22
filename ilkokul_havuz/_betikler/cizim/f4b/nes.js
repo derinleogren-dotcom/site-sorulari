@@ -1,0 +1,1 @@
+const f=require('./f.js');const{A,G,T}=f;f.calis('',()=>{let s='',i=0;for(const k in A){let v=A[k]();s+=G(85+(i%9)*165,85+(i/9|0)*180,.95,v)+T(85+(i%9)*165,172+(i/9|0)*180,k,16);i++}return{'_n':{x:[1500,180*Math.ceil(i/9)+10,s]}}})

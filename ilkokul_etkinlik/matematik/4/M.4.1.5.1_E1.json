@@ -3,37 +3,25 @@
  "sinif": 4,
  "kod": "M.4.1.5.1",
  "no": "21",
- "bicim": "bireysel",
- "sure": "2 ders saati",
+ "bicim": "ikili",
+ "sure": "40 dakika",
  "kazanim": "Üç basamaklı doğal sayıları en çok iki basamaklı doğal sayılara böler.",
- "baslik": "İki Basamaklı Sayıya Bölme",
+ "baslik": "Düğme Atölyesi",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Bölme işlemini yap. Ara adımları yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V01.png",
-    "genislik": "yarim",
-    "gyuk": 36,
-    "cevap": "32"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Bölme işlemini yap. Kalanı kırmızı kutuya yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V03.png",
-    "genislik": "yarim",
-    "gyuk": 36,
-    "cevap": "10, 10"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "144 bloğu 12 tabağa eşit paylaştır. Her tabağa kaç düşer?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V02.png",
-    "gyuk": 30,
+    "ikon": "deney",
+    "yonerge": "144 düğmeyi basamak bloklarıyla kurup 12 karta eşit paylaştır. Blokları nasıl bozduğunu çizerek anlat.",
+    "cevap": "1 yüzlük 10 onluğa bozulur: 14 onluk. Her karta 1 onluk verilir, 2 onluk artar. 2 onluk 20 birliğe bozulur: 24 birlik. Her karta 2 birlik verilir. Bir kartta 12 düğme olur.",
+    "gorsel": "gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V02.png",
+    "gyuk": 50,
     "alt": [
+     {
+      "tip": "cizim",
+      "yuk": 50,
+      "etiket": "Bozma ve paylaştırma adımlarım"
+     },
      {
       "tip": "kutular",
       "satirlar": [
@@ -46,8 +34,7 @@
          {
           "cevap": "12"
          }
-        ],
-        "ok": false
+        ]
        }
       ]
      }
@@ -56,130 +43,181 @@
    {
     "tip": "gorsel",
     "ikon": "yaz",
-    "yonerge": "Bölme tablosunu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V04.png",
-    "gyuk": 24,
-    "cevap": "25, 20, 12 / 50, 40, 24"
+    "yonerge": "Atölyede her karta 12 düğme dikiliyor. Siparişleri hesapla, sonucunu çarpmayla kontrol et.",
+    "cevap": "276: 23 kart, artan 0, 23 × 12 = 276; 250: 20 kart, artan 10, 20 × 12 + 10 = 250; 365: 30 kart, artan 5, 30 × 12 + 5 = 365",
+    "gorsel": "gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_T49_y.png",
+    "gyuk": 28,
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Düğme sayısı",
+       "Dolan kart",
+       "Artan düğme",
+       "Kontrol: kart × 12 + artan"
+      ],
+      "satirlar": [
+       [
+        "276",
+        {
+         "cevap": "23"
+        },
+        {
+         "cevap": "0"
+        },
+        {
+         "cevap": "23 × 12 + 0 = 276"
+        }
+       ],
+       [
+        "250",
+        {
+         "cevap": "20"
+        },
+        {
+         "cevap": "10"
+        },
+        {
+         "cevap": "20 × 12 + 10 = 250"
+        }
+       ],
+       [
+        "365",
+        {
+         "cevap": "30"
+        },
+        {
+         "cevap": "5"
+        },
+        {
+         "cevap": "30 × 12 + 5 = 365"
+        }
+       ]
+      ],
+      "satir_yuk": 11
+     }
+    ]
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "288 öğrenci 24 kişilik servislere biniyor. Kaç servis gerekir?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V05.png",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "12"
-         }
-        ],
-        "ok": false
-       }
-      ]
-     }
-    ]
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Usta 540 düğmeyi 27 kutuya eşit koyacak. Çırağın yanlışını kanıtla ve düzelt.",
+    "cevap": "2 × 27 = 54 eder, 540 etmez. 54 onluk 27’ye bölününce 2 onluk olur; birler basamağına 0 yazılır: 540 ÷ 27 = 20.",
+    "balon": "Çırak: 54’ü 27’ye böldüm, 2 çıktı. Geriye 0 kaldı, onu bölmeye gerek yok. Her kutuya 2 düğme!",
+    "satir": 4
    },
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Ayşe’nin hatasını bul. Balona yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V06.png",
-    "genislik": "yarim",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "20"
-         }
-        ],
-        "ok": false,
-        "on": "Doğrusu:"
-       }
-      ]
-     }
+    "tip": "adimlar",
+    "ikon": "grup",
+    "yonerge": "“Büyük Kalan” oyununu oynayın. Böleni 15 seçen biri bir turda en çok kaç puan alabilir, neden?",
+    "cevap": "Öğrenciye özgü. Örnek: 431 ÷ 15 = 28, kalan 11 → 11 puan. En çok 14 puan. Kalan bölenden küçük olmalıdır; 15 kalırsa bir kez daha bölünür.",
+    "adimlar": [
+     "1’den 9’a kadar rakam kartlarını karıştırıp üç kart çek. Üç basamaklı bir sayı kur.",
+     "11 ile 19 arasında bir bölen seç, bölmeyi yap.",
+     "Kalan senin puanın. Üç turda puanı çok olan kazanır."
     ],
-    "cevap": "Bölüme birler basamağındaki 0’ı yazmamış."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Bölmeyi çarpmayla kontrol et.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V07.png",
-    "genislik": "yarim",
-    "gyuk": 30,
     "alt": [
      {
-      "tip": "kutular",
+      "tip": "tablo",
+      "baslik": [
+       "Tur",
+       "Bölünen",
+       "Bölen",
+       "Bölüm",
+       "Kalan (puan)"
+      ],
       "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "391"
-         }
-        ],
-        "ok": false
-       }
-      ]
+       [
+        "1",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "2",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "3",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ]
+      ],
+      "satir_yuk": 13
+     },
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "cevap": ""
      }
     ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Eksik rakam kaç?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V08.png",
-    "genislik": "yarim",
-    "gyuk": 22,
-    "cevap": "768 ÷ 24 = 32"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Makineye giren ve çıkan sayıları bul.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V09.png",
-    "genislik": "yarim",
-    "gyuk": 22,
-    "cevap": "15, 270"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "180 yumurta viyollere konuyor. Kaç viyol dolar?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/4/M.4.1.5.1/M.4.1.5.1_V10.png",
-    "gyuk": 28,
-    "cevap": "12"
    }
   ]
  ],
  "oz_degerlendirme": [
   "Üç basamaklı bir sayıyı iki basamaklı bir sayıya bölerim.",
-  "Kalanlı bölme yaparım.",
-  "Bölmeyi çarpmayla kontrol ederim."
+  "Bölme sonucunu çarpmayla kontrol ederim.",
+  "Kalanın neden bölenden küçük olduğunu açıklarım."
  ],
  "ogretmen": {
-  "amac": "Öğrenci üç basamaklı sayıları iki basamaklı sayılara kalanlı ve kalansız böler, bölümde sıfırı unutmaz ve sonucu çarpmayla kontrol eder.",
+  "amac": "Öğrenci üç basamaklı bir sayıyı iki basamaklı bir sayıya paylaştırma yoluyla böler, sonucu çarpmayla kontrol eder ve kalan ile bölen arasındaki ilişkiyi açıklar.",
   "materyal": [
-   "Basamak blokları"
+   "Basamak blokları (yoksa kareli kâğıttan kesilmiş yüzlük, onluk, birlik)",
+   "Her ikiliye 1-9 rakam kartları"
   ],
   "uygulama": [
-   "2. görevde paylaştırmayı bloklarla yaptırın.",
-   "6. görevde bölümdeki 0’ın önemini tartışın.",
-   "Her bölmeden sonra bölen × bölüm + kalan = bölünen kontrolü yaptırın."
+   "1. görevde yüzlüğü bozmadan 12 karta paylaştırmayı denetin; bozma gereğini öğrenci görsün.",
+   "2. görevde kontrol sütunu dolmadan sonraki siparişe geçirmeyin.",
+   "3. görevde öğrencinin çarpmayı kanıt olarak kullanmasını bekleyin.",
+   "4. görevde ikililer birbirinin bölmesini denetlesin; yanlış bölme puan getirmez. Alttaki soruyu oyundan sonra yazdırın."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Bölümün birler basamağındaki 0’ı yazmamak",
+    "soru": "Her kutuya 2 düğme koyarsan toplam kaç düğme yerleşir?"
+   },
+   {
+    "yanilgi": "Kalanı bölenden büyük ya da bölene eşit bırakmak",
+    "soru": "Artan düğmelerle bir kart daha dolar mı?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Önce 10, 20 gibi onluk bölenlerle çalışın.",
-   "zengin": "Öğrenci kalanı 5 olan üç bölme işlemi kursun."
+   "destek": "Bölenin 1, 2, 5 ve 10 katını yazdığı küçük bir çizelge kullansın.",
+   "zengin": "Kalanı 5 olan, bölümü 20 olan üç farklı bölme kursun."
   },
-  "olcme": "Öğrenci kalanın bölenden küçük olması gerektiğini biliyor mu?"
- }
+  "olcme": "Öğrenci artanı kontrol işlemine ekliyor mu? Bölüm basamaklarını doğru yere yazıyor mu?"
+ },
+ "etk_sinifi": "E3"
 }

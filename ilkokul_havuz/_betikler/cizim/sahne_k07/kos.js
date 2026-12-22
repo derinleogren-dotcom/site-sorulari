@@ -1,0 +1,1 @@
+const L={};for(const f of(process.argv[2]||'').split(','))Object.assign(L,require('./'+f+'.js'));const q=process.argv[3];require('/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/kisi.js').baski(q?Object.fromEntries(Object.entries(L).filter(([k])=>new RegExp(q).test(k))):L,__dirname+'/png');

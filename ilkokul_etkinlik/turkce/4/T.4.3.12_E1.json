@@ -4,153 +4,141 @@
  "kod": "T.4.3.12",
  "no": "26",
  "kazanim": "Bağlamdan yararlanarak bilmediği kelime ve kelime gruplarının anlamını tahmin eder",
- "baslik": "Bağlamdan Anlam Tahmini",
- "sure": "2 ders saati",
+ "etk_sinifi": "E1",
+ "baslik": "Kelime Dedektifi",
+ "sure": "1 ders saati",
  "bicim": "ikili",
  "sayfalar": [
   [
    {
     "tip": "metin",
-    "yonerge": "Metni oku. Altı çizili kelimelerin anlamını tahmin et.",
-    "metin": "Dedem köydeki <u>ambar</u>dan buğday çıkardı. Buğdayları <u>değirmen</u>e götürdük. Değirmen taşı döndükçe buğdaylar un oldu. Akşam ninem <u>sac</u>ın üstünde ince ince yufka pişirdi. Sofraya oturduğumuzda herkesin yüzü <u>güleç</u>ti.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.28/T.4.3.28_V15.png",
-    "gyuk": 22,
+    "yonerge": "Metni sözlüğe bakmadan oku.",
+    "metin": "Dedem <u>ambar</u>ın kapısını açtı, içerideki çuvallardan birini sırtladı. Değirmende buğdaylar <u>öğütülünce</u> un oldu. Akşam fırının ateşi söndü, geriye kıpkırmızı <u>köz</u> kaldı. Ekmekler pişince koku bütün köye yayıldı. Ekmeklerin hepsi <u>göz açıp kapayıncaya kadar</u> bitti!",
     "ikon": "oku",
-    "cevap": "Metni okur; bilgiler sonraki görevlerde kullanılır."
+    "gorsel": "gorseller/turkce/4/T.4.3.28/T.4.3.28_V15.png",
+    "gyuk": 50
    },
    {
     "tip": "tablo",
+    "yonerge": "Altı çizili sözler ne demek olabilir? Tahminini ve seni düşündüren ipucunu yaz.",
     "baslik": [
-     "Kelime",
-     "Tahminim",
-     "Sözlük anlamı"
+     "Söz",
+     "        Tahminim        ",
+     "          İpucum          ",
+     "Sonra: düzeltmem"
     ],
     "satirlar": [
      [
       "ambar",
       {
-       "cevap": ""
+       "cevap": "tahıl saklanan yer"
       },
       {
-       "cevap": "Tahıl saklanan yer"
+       "cevap": "içerideki çuvallar"
+      },
+      {
+       "cevap": "sözlükle"
       }
      ],
      [
-      "değirmen",
+      "öğütülmek",
       {
-       "cevap": ""
+       "cevap": "ezilip un yapılmak"
       },
       {
-       "cevap": "Tahılı un yapan yer/araç"
+       "cevap": "buğday un oldu"
+      },
+      {
+       "cevap": "sözlükle"
       }
      ],
      [
-      "sac",
+      "köz",
       {
-       "cevap": ""
+       "cevap": "kor hâlindeki ateş"
       },
       {
-       "cevap": "Yufka pişirilen bombeli demir levha"
+       "cevap": "ateş söndü, kıpkırmızı"
+      },
+      {
+       "cevap": "sözlükle"
       }
      ],
      [
-      "güleç",
+      "göz açıp kapayıncaya kadar",
       {
-       "cevap": ""
+       "cevap": "çok çabuk"
       },
       {
-       "cevap": "Güler yüzlü"
+       "cevap": "hepsi bitti"
+      },
+      {
+       "cevap": "sözlükle"
       }
      ]
     ],
-    "satir_yuk": 8,
-    "yonerge": "Tahminini yaz, sonra sözlükten kontrol et.",
+    "satir_yuk": 13,
     "ikon": "dusun"
    },
    {
-    "tip": "isaretle",
-    "yonerge": "Anlamı tahmin ederken neye baktın?",
-    "secenekler": [
-     {
-      "metin": "Kelimenin geçtiği cümleye",
-      "dogru": true
-     },
-     {
-      "metin": "Önceki ve sonraki cümlelere",
-      "dogru": true
-     },
-     {
-      "metin": "Kelimenin uzunluğuna",
-      "dogru": false
-     }
-    ],
-    "ikon": "isaretle"
-   }
-  ],
-  [
-   {
-    "tip": "gorsel",
-    "yonerge": "Bu araçların adlarını metinden bul ve altına yaz.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V09.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "Buğday tarlası / değirmen"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/3/T.O.3.2/T.O.3.2_V13.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "Fırın"
-     }
-    ],
-    "gyuk": 22,
-    "gsutun": 50,
-    "bos_en": 40,
-    "cevap": "Buğday tarlası ve un fabrikası (değirmen) · köy fırını",
-    "ikon": "gozle"
-   },
-   {
-    "tip": "yazi",
-    "yonerge": "“güleç” kelimesini kendi cümlende kullan.",
-    "satir": 1,
-    "cevap": "Örnek: Yeni öğretmenimiz çok güleç biri.",
-    "ikon": "yaz"
-   },
-   {
     "tip": "adimlar",
-    "yonerge": "Kelime tahmin oyunu: Eşin bilmediğin bir kelimeyi bir cümle içinde söylesin, sen anlamını tahmin et.",
+    "yonerge": "Uydurma kelime oyununu oyna.",
     "adimlar": [
-     "Sırayla oynayın.",
-     "Tahminleri sözlükle kontrol edin."
+     "Oku: “Yağmur başlayınca <u>mırpığımı</u> açtım, hiç ıslanmadım.”",
+     "Mırpık ne olabilir? Hangi sözlerden anladın? Eşine anlat.",
+     "Sen de bir kelime uydur, aşağıya ipuçlu bir cümle yaz. Eşin anlamını bulsun."
     ],
-    "cevap": "Gözlem.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.O.3.1/T.O.3.1_V01.png",
-    "gyuk": 14,
+    "cevap": "Mırpık: şemsiye. İpucu: yağmur, açtım, ıslanmadım. Öğrencinin cümlesi kendine özgüdür.",
     "ikon": "grup",
-    "rozet": "İkili"
+    "rozet": "Oyun",
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2
+     }
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Bilmediğim kelimenin anlamını bağlamdan tahmin edebiliyorum.",
-  "Tahminimi sözlükle kontrol edebiliyorum.",
-  "Yeni kelimeleri cümlede kullanabiliyorum."
+  "Bilmediğim bir sözün anlamını tahmin edebiliyorum.",
+  "Tahminimi hangi sözden çıkardığımı gösterebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci bağlamdan yararlanarak bilmediği kelime ve kelime gruplarının anlamını tahmin eder.",
+  "amac": "Öğrenci bilmediği kelime ve kelime gruplarının anlamını cümledeki ipuçlarından tahmin eder.",
   "materyal": [
    "Etkinlik sayfası",
-   "Sözlük"
+   "Türkçe sözlük (konu sonunda)"
   ],
   "uygulama": [
-   "Tahmin ile sözlük anlamını karşılaştırın."
+   "Konuya başlamadan uygulayın; tahminleri puanlamayın, doğrusunu söylemeyin.",
+   "2. görevde son sütun boş kalır; konu sonunda sözlükle doldurulur.",
+   "3. görevde eşler birbirine yalnız cümleyi okur.",
+   "Kapanışta “En çok işe yarayan ipucu neydi?” diye sorun."
   ],
   "farklilastirma": {
-   "destek": "Kelimenin geçtiği cümleyi birlikte okuyun.",
-   "zengin": "Metinden yeni kelimeler için kelime kartları yapsın."
+   "destek": "Kelimenin önündeki ve arkasındaki cümleyi birlikte okuyun, ipucunu parmağıyla göstersin.",
+   "zengin": "Tek cümleyle bulunamayan bir uydurma kelimeye ikinci bir ipucu cümlesi eklesin."
   },
-  "olcme": "Tahminleri bağlama uygun mu?"
+  "olcme": "Tahminini metindeki bir söze dayandırıyor mu?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Kelimeyi atlayıp okumayı sürdürür.",
+    "soru": "Bu kelime yerine hangi sözü koyarsan cümle anlamlı olur?"
+   },
+   {
+    "yanilgi": "Benzettiği bir kelimenin anlamını yazar.",
+    "soru": "Tahminini cümleye koyup okur musun, uyuyor mu?"
+   }
+  ],
+  "kabul": [
+   "ambar: depo, kiler",
+   "köz: kor, yanan kömür parçası"
+  ],
+  "cevaplar": [
+   "Okuma metni.",
+   "ambar: tahıl saklanan yer / içerideki çuvallar; öğütülmek: ezilip un yapılmak / buğday un oldu; köz: kor hâlindeki ateş / ateş söndü, kıpkırmızı; göz açıp kapayıncaya kadar: çok çabuk / hepsi bitti. Son sütun konu sonunda sözlükle doldurulur.",
+   "Mırpık: şemsiye. İpucu: yağmur, açtım, ıslanmadım. Öğrencinin cümlesi kendine özgüdür."
+  ]
  }
 }

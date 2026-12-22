@@ -3,86 +3,37 @@
  "sinif": 3,
  "kod": "MAT.3.1.13",
  "no": "13",
+ "etk_sinifi": "E6",
  "bicim": "bireysel",
  "sure": "2 ders saati",
  "kazanim": "Zaman ölçü birimlerini çözümleyebilme",
- "baslik": "Gün, Hafta, Ay, Yıl",
+ "baslik": "Zaman Haritam",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Takvimde işaretli satıra bak. Bir hafta kaç gündür?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V01.png",
-    "gyuk": 34,
+    "ikon": "boya",
+    "yonerge": "Doğduğun ayı yıl çemberinde boya. O mevsimin bütün aylarını yaz.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V05.png",
+    "gyuk": 70,
     "alt": [
      {
       "tip": "kutular",
       "satirlar": [
        {
+        "on": "Mevsimimin ayları:",
         "degerler": [
          {
-          "cevap": "7"
+          "cevap": ""
+         },
+         {
+          "cevap": ""
+         },
+         {
+          "cevap": ""
          }
         ],
         "ok": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Yelkovan bir tam tur atınca kaç dakika geçer? Saat kaç olur?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V03.png",
-    "gyuk": 28,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "60"
-         }
-        ],
-        "ok": false,
-        "on": "Dakika:"
-       },
-       {
-        "degerler": [
-         {
-          "cevap": "3:00"
-         }
-        ],
-        "ok": false,
-        "on": "Saat:"
-       }
-      ],
-      "yan": true
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Her mevsim kaç ay sürer? Bir yıl kaç aydır?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V05.png",
-    "genislik": "yarim",
-    "gyuk": 40,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "3"
-         }
-        ],
-        "ok": false,
-        "on": "Mevsim:"
        }
       ]
      },
@@ -90,151 +41,217 @@
       "tip": "kutular",
       "satirlar": [
        {
+        "on": "Bir mevsim:",
+        "degerler": [
+         {
+          "cevap": "3"
+         },
+         "ay"
+        ],
+        "ok": false
+       },
+       {
+        "on": "Bir yıl:",
         "degerler": [
          {
           "cevap": "12"
-         }
+         },
+         "ay"
         ],
-        "ok": false,
-        "on": "Yıl:"
+        "ok": false
        }
-      ]
+      ],
+      "yan": true
      }
-    ]
+    ],
+    "cevap": "Öğrenciye göre değişir. Kış 12, 1, 2; ilkbahar 3, 4, 5; yaz 6, 7, 8; sonbahar 9, 10, 11."
    },
    {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Ölçme araçlarını kısa süreden uzun süreye sırala. Altlarına 1-4 yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V04.png",
-    "genislik": "yarim",
-    "gyuk": 26,
-    "cevap": "Kum saati/kronometre (saniye), duvar saati (dakika-saat), takvim (gün)"
+    "tip": "ogeler",
+    "ikon": "grup",
+    "yonerge": "Zaman birimlerini kâğıtlara yaz, kısadan uzuna diz. Sırayı ve boşluklardaki sayıları yaz.",
+    "ogeler": [
+     "yıl",
+     "dakika",
+     "hafta",
+     "saniye",
+     "ay",
+     "saat",
+     "gün"
+    ],
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 1,
+      "cevap": "saniye, dakika, saat, gün, hafta, ay, yıl"
+     },
+     {
+      "tip": "kutular",
+      "satirlar": [
+       {
+        "on": "1 dakika =",
+        "degerler": [
+         {
+          "cevap": "60"
+         },
+         "saniye"
+        ],
+        "ok": false
+       },
+       {
+        "on": "1 saat =",
+        "degerler": [
+         {
+          "cevap": "60"
+         },
+         "dakika"
+        ],
+        "ok": false
+       },
+       {
+        "on": "1 gün =",
+        "degerler": [
+         {
+          "cevap": "24"
+         },
+         "saat"
+        ],
+        "ok": false
+       },
+       {
+        "on": "1 hafta =",
+        "degerler": [
+         {
+          "cevap": "7"
+         },
+         "gün"
+        ],
+        "ok": false
+       }
+      ],
+      "yan": true
+     }
+    ],
+    "cevap": "saniye, dakika, saat, gün, hafta, ay, yıl; 60, 60, 24, 7, 12"
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Bugün ayın 4’ü. Doğum günü 18’inde. Kaç gün, kaç hafta kaldı?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V08.png",
-    "gyuk": 34,
+    "ikon": "yaz",
+    "yonerge": "Bugün ayın 4’ü, doğum günü partisi yıldızlı günde. Hazırlık planını takvime göre tamamla.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V08.png",
+    "gyuk": 52,
     "alt": [
      {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "14"
-         }
-        ],
-        "ok": false,
-        "on": "Gün:"
-       },
-       {
-        "degerler": [
-         {
-          "cevap": "2"
-         }
-        ],
-        "ok": false,
-        "on": "Hafta:"
-       }
+      "tip": "tablo",
+      "baslik": [
+       "İş",
+       "Ne zaman?",
+       "Ayın kaçı?"
       ],
-      "yan": true
+      "satirlar": [
+       [
+        "Partiye kalan süre",
+        {
+         "cevap": "14 gün, 2 hafta"
+        },
+        "18"
+       ],
+       [
+        "Davetiye dağıtma",
+        "partiden 1 hafta önce",
+        {
+         "cevap": "11"
+        }
+       ],
+       [
+        "Pastayı söyleme",
+        "partiden 3 gün önce",
+        {
+         "cevap": "15"
+        }
+       ]
+      ],
+      "satir_yuk": 12
      }
-    ]
+    ],
+    "cevap": "Partiye 14 gün, 2 hafta var. Davetiye 11’inde, pasta 15’inde."
    },
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Ders 14:20’de başladı, 15:05’te bitti. Kaç dakika sürdü?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V11.png",
-    "gyuk": 22,
+    "ikon": "dusun",
+    "yonerge": "Partideki oyunlar 14:20’de başlayıp 15:05’te bitti. Can “85 dakika sürdü.” diyor; doğru süreyi bul, Can’ın hatasını açıkla.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.1.13/MAT.3.1.13_V11.png",
+    "gyuk": 26,
     "alt": [
      {
       "tip": "kutular",
       "satirlar": [
        {
+        "on": "Doğru süre:",
         "degerler": [
          {
           "cevap": "45"
-         }
+         },
+         "dakika"
         ],
         "ok": false
        }
       ]
      }
-    ]
+    ],
+    "satir": 2,
+    "cevap": "45 dakika. Can 1505’ten 1420’yi çıkarmış; 1 saat 100 değil 60 dakikadır."
    },
    {
-    "tip": "tablo",
-    "baslik": [
-     "",
-     "Dönüştür"
-    ],
-    "satirlar": [
-     [
-      "1 saat",
-      {
-       "cevap": "60 dakika"
-      }
-     ],
-     [
-      "2 hafta",
-      {
-       "cevap": "14 gün"
-      }
-     ],
-     [
-      "1 yıl",
-      {
-       "cevap": "12 ay"
-      }
-     ],
-     [
-      "90 saniye",
-      {
-       "cevap": "1 dakika 30 saniye"
-      }
-     ]
-    ],
-    "satir_yuk": 9,
-    "ikon": "yaz",
-    "yonerge": "Boşlukları doldur."
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Sınıfça oynayalım: <u>Zaman Bingo</u>",
-    "adimlar": [
-     "Öğretmen “bir hafta”, “60 dakika” gibi ifadeler okusun.",
-     "Öğrenciler kartlarında eşini işaretlesin (7 gün, 1 saat).",
-     "İlk dolan satıra bingo!"
-    ]
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "<b>Çıkış bileti:</b> Bir günde kaç dakika teneffüs yaptığını bul, saat ve dakikaya çevir.",
+    "satir": 2,
+    "cevap": "Okula göre değişir. Örnek: 5 teneffüs × 15 dakika = 75 dakika = 1 saat 15 dakika."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Zaman birimlerini sıralarım.",
-  "Birimler arasında dönüşüm yaparım.",
-  "Takvim ve saatte süre hesaplarım."
+  "Zaman birimlerini kısadan uzuna sıralarım.",
+  "Birimleri birbirine çeviririm.",
+  "Takvim ve saatle süre bulurum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci saniye, dakika, saat, gün, hafta, ay, mevsim ve yıl arasındaki ilişkileri açıklar, birimler arası dönüşüm ve süre hesabı yapar.",
+  "amac": "Öğrenci saniyeden yıla kadar zaman birimlerini ilişkilendirir; takvim ve saatle süre hesaplar, hatalı hesabı düzeltir.",
   "materyal": [
-   "Takvim, oyuncak saat"
+   "7 küçük kâğıt",
+   "Sınıf takvimi, oyuncak saat"
   ],
   "uygulama": [
-   "5. görevde takvimde gün gün sayarak kontrol ettirin.",
-   "6. görevde 14:20’den 15:00’e, sonra 15:05’e iki adımda gidin.",
-   "Bingo kartlarını önceden hazırlayın."
+   "1. görevde ay numaralarını ay adlarıyla eşleştirin.",
+   "2. görevde kâğıtlar sırada dizilsin; komşu birimler arasındaki ilişkiyi söyletin.",
+   "3. görevde takvimde geriye doğru saydırın.",
+   "4. görevde 14:20’den 15:00’e, sonra 15:05’e iki adımda gidin.",
+   "5. görevi çıkarken toplayın; bir sonraki dersi buna göre planlayın."
+  ],
+  "kabul": [
+   "5. görevde öğle arası da katılırsa gerekçesi yazılmış sonuç kabul edilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "1 saati 100 dakika sayar.",
+    "soru": "Yelkovan bir turda kaç küçük çizgi geçer?"
+   },
+   {
+    "yanilgi": "Süre sayarken başladığı günü de sayar (15 gün der).",
+    "soru": "Yarına kaç gün var?"
+   },
+   {
+    "yanilgi": "Her ayı 4 hafta sanır.",
+    "soru": "Bu takvimde dört haftadan sonra kaç gün artıyor?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Takvim ve oyuncak saatle somut çalışın.",
-   "zengin": "Öğrenci kendi yaşını ay ve hafta olarak hesaplamaya çalışsın."
+   "destek": "Takvimde parmakla, saatte akrep-yelkovanı çevirerek saydırın.",
+   "zengin": "Kendi yaşını ay olarak hesaplasın."
   },
-  "olcme": "Öğrenci dakika-saat dönüşümünde 100 tabanlı düşünüyor mu (1 saat = 100 dakika hatası)?"
+  "olcme": "İyi: çevirmeleri ve süreyi doğru bulur, hatayı açıklar. Gelişiyor: çevirir, saat başını geçen sürede takılır. Destek gerekir: birimleri sıralayamaz."
  }
 }

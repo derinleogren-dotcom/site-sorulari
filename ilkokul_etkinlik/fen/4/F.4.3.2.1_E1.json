@@ -7,37 +7,25 @@
  "baslik": "Mıknatısın İki Ucu",
  "sure": "1 ders saati",
  "bicim": "deney",
+ "etk_sinifi": "E1",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Mıknatıslar farklı biçimlerde olabilir. Her birinin adını altına yaz.",
-    "alt": [
-     {
-      "tip": "ogeler",
-      "ogeler": [
-       "çubuk mıknatıs",
-       "at nalı mıknatıs",
-       "halka mıknatıs",
-       "disk mıknatıs"
-      ]
-     }
-    ],
-    "gyuk": 22,
+    "yonerge": "Mıknatıslar farklı biçimlerde olur. Masandaki mıknatısa dokun, hangi resme benzediğini ve evde nerede gördüğünü yaz.",
+    "gyuk": 34,
     "gsutun": 25,
-    "bos_en": 32,
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V01.png",
       "kirp": [
-       0,
+       0.0,
        0,
        0.25,
        1
       ],
-      "bos": true,
-      "cevap": " çubuk"
+      "etiket": "çubuk"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V01.png",
@@ -47,8 +35,7 @@
        0.5,
        1
       ],
-      "bos": true,
-      "cevap": " at nalı"
+      "etiket": "at nalı"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V01.png",
@@ -58,174 +45,233 @@
        0.75,
        1
       ],
-      "bos": true,
-      "cevap": " halka"
+      "etiket": "halka"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V01.png",
       "kirp": [
        0.75,
        0,
-       1,
+       1.0,
        1
       ],
-      "bos": true,
-      "cevap": " disk"
+      "etiket": "disk"
      }
     ],
-    "cevap": "Çubuk · at nalı · halka · disk mıknatıs"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "deney",
-    "rozet": "Deney",
-    "yonerge": "Ataçlarla dolu bir kaba çubuk mıknatısı batırıp kaldırdık. Ataçlar mıknatısın en çok nerelerinde toplandı? Bu bize ne anlatır?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V04.png",
-    "gyuk": 30,
     "satir": 2,
-    "cevap": "İki ucunda toplandı, ortasında yok. Mıknatısın çekim etkisi en çok uçlarındadır; bu uçlara kutup denir."
+    "cevap": "Örnek: Çubuk mıknatısa benziyor. Evde buzdolabı süsünün arkasında gördüm."
    },
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Demir tozu serpilmiş kâğıdın altına mıknatıs kondu. Demir tozları nerede yoğun? Kutupları adlandır.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V03.png",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "tablo",
-      "baslik": [
-       "Demir tozlarının yoğun olduğu yer",
-       "Mıknatısın kutupları"
-      ],
-      "satir_yuk": 10,
-      "satirlar": [
-       [
-        {
-         "cevap": "İki uçta"
-        },
-        {
-         "cevap": "N (kuzey) ve S (güney) kutbu"
-        }
-       ]
-      ]
-     }
+    "tip": "tablo",
+    "ikon": "deney",
+    "yonerge": "Çubuk mıknatısın neresi daha çok ataç tutar? Önce tahmin et, sonra üç yerini ataçlara değdirip say.",
+    "rozet": "Grup",
+    "satir_yuk": 13,
+    "baslik": [
+     "Mıknatısın yeri",
+     "Tahminim (kaç ataç?)",
+     "Saydığım"
     ],
-    "cevap": "Tozlar iki uçta yoğun; kutuplar N (kuzey) ve S (güney)"
+    "satirlar": [
+     [
+      "Kırmızı uç",
+      {
+       "cevap": "Öğrenciye özgü"
+      },
+      {
+       "cevap": "Örn. 9"
+      }
+     ],
+     [
+      "Orta",
+      {
+       "cevap": "Öğrenciye özgü"
+      },
+      {
+       "cevap": "Örn. 1"
+      }
+     ],
+     [
+      "Mavi uç",
+      {
+       "cevap": "Öğrenciye özgü"
+      },
+      {
+       "cevap": "Örn. 9"
+      }
+     ]
+    ],
+    "cevap": "Sayılar değişir; uçlar ortadan çok daha fazla ataç tutar."
+   },
+   {
+    "tip": "cizim",
+    "ikon": "ciz",
+    "yonerge": "Mıknatısını ve tuttuğu ataçları çiz. En güçlü yerlerini boya.",
+    "yuk": 42,
+    "etiket": "Mıknatısım",
+    "cevap": "Ataçların çoğu iki uçta gösterilmeli, iki uç boyanmalıdır."
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Kırmızı kısım N kutbunu, mavi kısım S kutbunu gösteriyor. Birinci resimde mıknatıslar birbirine yaklaşıyor, ikincide uzaklaşıyor. Tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V02.png",
-    "gyuk": 24,
+    "ikon": "deney",
+    "yonerge": "İki çubuk mıknatısı resimlerdeki gibi yaklaştır. Ellerinde ne hissettiğini yaz.",
+    "rozet": "İkili",
+    "gyuk": 30,
+    "gsutun": 33,
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V12.png",
+      "kirp": [
+       0.0,
+       0,
+       0.3333,
+       1
+      ],
+      "etiket": "1. mavi – kırmızı"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V12.png",
+      "kirp": [
+       0.3333,
+       0,
+       0.6667,
+       1
+      ],
+      "etiket": "2. mavi – mavi"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V12.png",
+      "kirp": [
+       0.6667,
+       0,
+       1.0,
+       1
+      ],
+      "etiket": "3. kırmızı – kırmızı"
+     }
+    ],
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
        "",
-       "Karşılıklı kutuplar",
-       "İtiyor mu, çekiyor mu?"
+       "Tahminim",
+       "Ne oldu?"
       ],
-      "satir_yuk": 10,
+      "satir_yuk": 11,
       "satirlar": [
        [
-        "1. resim",
+        "1",
         {
-         "cevap": "Farklı (N-S)"
+         "cevap": "Öğrenciye özgü"
         },
         {
-         "cevap": "Çekiyor"
+         "cevap": "Birbirini çekti, yapıştı."
         }
        ],
        [
-        "2. resim",
+        "2",
         {
-         "cevap": "Aynı (S-S ya da N-N)"
+         "cevap": "Öğrenciye özgü"
         },
         {
-         "cevap": "İtiyor"
+         "cevap": "Birbirini itti, kaçtı."
+        }
+       ],
+       [
+        "3",
+        {
+         "cevap": "Öğrenciye özgü"
+        },
+        {
+         "cevap": "Birbirini itti, kaçtı."
         }
        ]
       ]
      }
     ],
-    "cevap": "Farklı (zıt) kutuplar birbirini çeker, aynı kutuplar birbirini iter."
+    "cevap": "1: çekti · 2: itti · 3: itti"
    },
    {
     "tip": "gorsel",
-    "genislik": "yarim",
     "ikon": "dusun",
-    "yonerge": "Kalemdeki üstteki halka mıknatıs neden havada duruyor?",
+    "yonerge": "Üstteki halka mıknatıs havada duruyor! Az önce gördüklerine dayanarak nedenini yaz.",
     "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V08.png",
-    "gyuk": 28,
-    "satir": 3,
-    "cevap": "Karşılıklı gelen kutupları aynı olduğu için birbirini itiyor; üstteki mıknatıs havada kalıyor."
+    "gyuk": 38,
+    "satir": 2,
+    "cevap": "Karşılıklı gelen yüzleri aynı renkte. Aynı renkler birbirini ittiği için üstteki havada kalıyor."
    },
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Bir çubuk mıknatıs ikiye kırıldı. Her parçanın kaç kutbu olur?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.1/F.4.3.2.1_V06.png",
-    "gyuk": 28,
-    "satir": 3,
-    "cevap": "Her parçanın yine iki kutbu (N ve S) olur."
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "rozet": "İkili",
-    "yonerge": "Mıknatıs dansı! Sıra arkadaşınla iki çubuk mıknatısı masaya koyun.",
-    "adimlar": [
-     "Bir mıknatısı sabit tutun, diğerinin N kutbunu ona yaklaştırın. Ne oldu?",
-     "Hareketli mıknatısı ters çevirip S kutbunu yaklaştırın. Ne oldu?",
-     "Hangi durumda mıknatıs kaçtı, hangisinde yapıştı? Arkadaşına anlat."
+    "tip": "tablo",
+    "ikon": "konus",
+    "yonerge": "Sol sütunu şimdi, sağ sütunu konu bitince doldur.",
+    "satir_yuk": 26,
+    "baslik": [
+     "İlk düşüncem: Mıknatısın iki ucu aynı mı?",
+     "Konu sonunda düzeltmem"
     ],
-    "cevap": "Aynı kutuplar yaklaşınca mıknatıs kaçar (iter), zıt kutuplar yaklaşınca yapışır (çeker)."
-   },
-   {
-    "tip": "dy",
-    "ikon": "isaretle",
-    "yonerge": "Doğru ifadeler için D, yanlış ifadeler için Y harfini daire içine al.",
-    "ifadeler": [
-     {
-      "ifade": "Her mıknatısın iki kutbu vardır.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Mıknatısın çekim etkisi en çok orta kısmındadır.",
-      "cevap": "Y"
-     }
+    "satirlar": [
+     [
+      {
+       "cevap": "Öğrenciye özgü."
+      },
+      {
+       "cevap": "Örn. İki uç farklıymış, bunlara kutup deniyormuş: N ve S."
+      }
+     ]
     ],
-    "duzeltme": "2. Çekim etkisi en çok kutuplardadır (uçlarda)."
+    "cevap": "Sağ sütunda beklenen: Mıknatısın iki kutbu vardır (N ve S). Aynı kutuplar iter, zıt kutuplar çeker."
    }
   ]
  ],
  "oz_degerlendirme": [
   "Farklı biçimlerdeki mıknatısları tanıyabiliyorum.",
-  "Mıknatısın iki kutbu olduğunu gösterebiliyorum.",
-  "Aynı kutupların ittiğini, zıt kutupların çektiğini biliyorum."
+  "Mıknatısın güçlü yerlerini deneyerek bulabiliyorum.",
+  "İki mıknatısın birbirine etkisini anlatabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci farklı biçimlerdeki mıknatısları tanır, mıknatısın N ve S olmak üzere iki kutbu olduğunu ve kutupların birbirini itip çektiğini deneylerle keşfeder.",
   "materyal": [
-   "Çubuk, at nalı, halka mıknatıslar",
-   "Ataç, demir tozu (kapalı şeffaf kutuda), beyaz kâğıt",
-   "Kalem (halka mıknatıs deneyi için)"
+   "Çubuk mıknatıs (ikili başına 2)",
+   "At nalı, halka, disk mıknatıs (varsa)",
+   "Ataçlar, kalem"
   ],
   "uygulama": [
-   "Mıknatısı sınıfta dolaştırıp tanıyıp tanımadıklarını sorun.",
-   "2-3. görevleri gerçek malzemeyle yaptırın; demir tozunu kapalı kutuda kullanın, gözle temas ettirmeyin.",
-   "4 ve 7. görevlerde kutup işaretlerinin (N, S ve renkler) anlamını vurgulayın.",
-   "Mıknatısları elektronik cihazlardan, kredi kartlarından uzak tutun; küçük mıknatısları ağza almamalarını hatırlatın."
+   "“Kutup”, “N” ve “S” sözcüklerini bu etkinlikte kullanmayın; öğrenci “uç” ve renk adlarıyla konuşsun.",
+   "1. görevde gerçek mıknatısları dolaştırın. Mıknatısları telefon ve kartlardan uzak tutun, küçükleri ağza alınmasın.",
+   "2. görevde tahminler önce yazılsın. 3. görevde çizim gözleme dayansın.",
+   "4. görevde uçları renksiz mıknatıslara önceden deneyerek kırmızı ve mavi bant yapıştırın.",
+   "5. görevi mümkünse halka mıknatıs ve kalemle gösterin.",
+   "6. görevin sağ sütununu “kutup” terimini verdiğiniz derste doldurtun."
   ],
   "farklilastirma": {
-   "destek": "Mıknatıs uçlarına renkli bant yapıştırın; öğrenci renkleri eşleştirerek itme-çekmeyi görsün.",
-   "zengin": "Öğrenci kırık bir mıknatısın parçalarıyla (V06) kendi deneyini tasarlasın."
+   "destek": "İki mıknatısı siz tutun; öğrenci yalnız “yapıştı” ya da “kaçtı” desin, sonra resme baksın.",
+   "zengin": "Öğrenci bir oyuncak arabayı dokunmadan, yalnız mıknatısla iterek ilerletmeyi denesin."
   },
-  "olcme": "Öğrenci kutupların uçlarda olduğunu fark ediyor mu? Aynı/zıt kutup etkileşimini doğru ifade ediyor mu?"
+  "olcme": "Bu etkinlik puanlanmaz. Öğrenci gücün iki uçta toplandığını fark etti mi? İtme ve çekmenin uçların rengine göre değiştiğini söyleyebiliyor mu?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Mıknatısın her yeri aynı güçtedir.",
+    "soru": "Ortasına kaç ataç tutundu, ucuna kaç?"
+   },
+   {
+    "yanilgi": "Mıknatıslar birbirini hep çeker.",
+    "soru": "İki mavi ucu yaklaştırınca elin ne hissetti?"
+   }
+  ],
+  "kabul": [
+   "2. görevde ortada hiç ataç tutunmaması.",
+   "4. görevde “kaydı”, “ters döndü” gibi gözlemler."
+  ],
+  "cevaplar": [
+   "Örnek: Çubuk mıknatısa benziyor. Evde buzdolabı süsünün arkasında gördüm.",
+   "Sayılar değişir; uçlar ortadan çok daha fazla ataç tutar.",
+   "Ataçların çoğu iki uçta gösterilmeli, iki uç boyanmalıdır.",
+   "1: çekti · 2: itti · 3: itti",
+   "Karşılıklı gelen yüzleri aynı renkte. Aynı renkler birbirini ittiği için üstteki havada kalıyor.",
+   "Sağ sütunda beklenen: Mıknatısın iki kutbu vardır (N ve S). Aynı kutuplar iter, zıt kutuplar çeker."
+  ]
  }
 }

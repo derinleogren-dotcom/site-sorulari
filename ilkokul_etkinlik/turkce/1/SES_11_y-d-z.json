@@ -10,57 +10,126 @@
    {
     "tip": "gorsel",
     "ikon": "dinle",
-    "yonerge": "Resimlerin adını söyle. Adında **y** sesini duyduklarını boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_y_D.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "cevap": "yıldız, yay, yağmur"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Resimlerin adını söyle. Adı **d** sesiyle başlayanları boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/d/SES_d_A.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "cevap": "davul, dondurma, doktor"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dinle",
-    "yonerge": "Resimlerin adını söyle. Adında **z** sesini duyduklarını boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_z_D.png",
-    "gyuk": 46,
-    "genislik": "tam",
-    "cevap": "zar, muz, yıldız"
+    "yonerge": "Adı hangi sesle başlıyor? Kutusuna **y**, **d** ya da **z** yaz.",
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/t/SES_t_A.png",
+      "kirp": [
+       0.6667,
+       0.5,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "y"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/d/SES_d_A.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "d"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_A.png",
+      "kirp": [
+       0.3333,
+       0.5,
+       0.6667,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "z"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/t/SES_t_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_y_D.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "y"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/a/SES_a_A.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "d"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/d/SES_d_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "d"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_y_D.png",
+      "kirp": [
+       0.3333,
+       0.5,
+       0.6667,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "y"
+     }
+    ],
+    "gyuk": 27,
+    "gsutun": 25,
+    "bos_en": 16,
+    "cevap": "y: yıldız, yay, yağmur · d: davul, doktor, dondurma · z: zar · topun kutusu boş kalır."
    },
    {
     "tip": "ogeler",
-    "ikon": "gozle",
-    "yonerge": "**y** ve **d** ve **z** harflerini bul, daire içine al.",
+    "ikon": "yaz",
+    "yonerge": "**y**, **d** ve **z** harflerini bul, daire içine al. Sonra satıra yaz.",
     "ogeler": [
      "y",
      "d",
-     "z",
+     "Z",
      "t",
      "y",
      "s",
+     "D",
      "d",
      "z",
-     "y"
+     "z"
     ],
-    "cevap": "y: 3 tane, d: 2 tane, z: 2 tane"
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "balon": "y Y   d D   z Z"
+     }
+    ],
+    "cevap": "y: 2 tane, d: 2 tane, z: 2 tane. Yazıda harfin yönüne ve satıra oturmasına bakın."
    },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Harfleri örnekteki gibi satıra yaz. Yeşil noktadan başla, satırın içinde kal.",
-    "satir": 2,
-    "balon": "y Y   d D   z Z",
-    "cevap": "Gözlem: harfin yazılış yönü ve satıra oturması."
-   }
-  ],
-  [
    {
     "tip": "tablo",
     "ikon": "oku",
@@ -89,148 +158,139 @@
       }
      ]
     ],
-    "satir_yuk": 10
-   },
+    "satir_yuk": 11
+   }
+  ],
+  [
    {
     "tip": "tablo",
-    "ikon": "dinle",
-    "yonerge": "Öğretmenin söylediği sözcüklerde **y** sesini nerede duydun? ✓ koy.",
+    "ikon": "deney",
+    "yonerge": "Elini boğazına hafifçe koy. Sesi uzat. Titriyor mu? Önce tahminini, sonra bulduğunu yaz: titriyorsa **~**, titremiyorsa **–**",
     "baslik": [
-     "Sözcük",
-     "Başta",
-     "Ortada",
-     "Sonda"
+     "Ses",
+     "Tahminim",
+     "Denedim"
     ],
     "satirlar": [
      [
-      "1",
-      {
-       "cevap": "✓"
-      },
+      "zzz",
       {
        "cevap": ""
       },
       {
-       "cevap": ""
+       "cevap": "~"
       }
      ],
      [
-      "2",
+      "sss",
       {
        "cevap": ""
       },
       {
-       "cevap": "✓"
-      },
+       "cevap": "–"
+      }
+     ],
+     [
+      "mmm",
       {
        "cevap": ""
+      },
+      {
+       "cevap": "~"
+      }
+     ],
+     [
+      "yyy",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": "~"
       }
      ]
     ],
-    "satir_yuk": 8
+    "satir_yuk": 12,
+    "rozet": "Deney",
+    "cevap": "z, m, y: titrer (~) · s: titremez (–). Tahmin öğrenciye özgü."
    },
    {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Resimlerin adını altlarına yaz.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_z_D.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.3333333333333333,
-       0.5
-      ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_y_D.png",
-      "kirp": [
-       0.6666666666666666,
-       0.0,
-       1.0,
-       0.5
-      ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_z_D.png",
-      "kirp": [
-       0.6666666666666666,
-       0.0,
-       1.0,
-       0.5
-      ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_z_D.png",
-      "kirp": [
-       0.3333333333333333,
-       0.5,
-       0.6666666666666666,
-       1.0
-      ],
-      "bos": true
-     }
+    "tip": "adimlar",
+    "ikon": "gozle",
+    "yonerge": "Güvenli deney",
+    "adimlar": [
+     "Boğazına yalnız dokun, bastırma.",
+     "Bağırma, sesini alçak tut."
     ],
-    "gyuk": 17,
-    "gsutun": 24,
-    "bos_en": 24,
-    "cevap": "zar, yay, muz, yıldız"
+    "cevap": "Güvenlik kuralı: boğaza bastırılmaz, bağırılmaz.",
+    "rozet": "Dikkat"
+   },
+   {
+    "tip": "adimlar",
+    "ikon": "konus",
+    "yonerge": "Ne buldun?",
+    "adimlar": [
+     "Tahminin tuttu mu? **z** ile **s** derken ne farklıydı?",
+     "“zar” ve “sar” de. Elin hangisinin başında titredi? Arkadaşına anlat."
+    ],
+    "cevap": "z’de boğaz titrer, s’de titremez. “zar”ın ilk sesinde titreme duyulur.",
+    "rozet": "İkili"
    },
    {
     "tip": "metin",
     "ikon": "oku",
-    "yonerge": "Cümleleri oku. Birini aşağıya yaz; büyük harfle başla, nokta koy.",
-    "metin": "Yazın deniz ılık. Deniz kaydıraktan kaydı. Dede kuzu yünü kesti.",
+    "yonerge": "Cümleleri oku. Birini aşağıya yaz.",
+    "metin": "Yazın deniz ılık. Dede kuzuya su aldı.",
     "alt": [
      {
       "tip": "yazi",
       "satir": 1
      }
     ],
-    "cevap": "Yazın deniz ılık."
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Ses oyunu",
-    "adimlar": [
-     "Öğretmenin sözcükler söyler. Sözcükte **y** sesini duyarsan ayağa kalk, duymazsan otur."
-    ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: sesi sözcük içinde ayırt eder."
+    "cevap": "Öğrencinin seçtiği cümle; büyük harfle başlar, noktayla biter."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "y-d-z sesini sözcüklerde duyabiliyorum.",
-  "y-d-z harfini doğru yazabiliyorum.",
-  "Öğrendiğim seslerle hece ve sözcük okuyabiliyorum."
+  "y, d, z seslerini sözcüklerde duyabiliyorum.",
+  "Tahmin ettim, denedim, sonucu yazdım.",
+  "y, d, z ile sözcük okuyabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci y-d-z sesini sözcüklerde ayırt eder, harfini doğru yönde ve satır içinde yazar; öğrendiği seslerle hece, sözcük ve cümle okur.",
+  "amac": "Öğrenci y, d, z seslerini ayırt eder, yazar; z ile s arasındaki farkı boğazına dokunarak gözler, sonucu söyler.",
   "materyal": [
-   "Boya kalemleri",
-   "Ses/harf kartları"
+   "Kurşun kalem"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun.",
-   "Bu sayfa yıllık plandaki 13. hafta (y-d-z sesi) içindir.",
-   "Resim görevlerinde önce resimlerin adını sınıfça söyleyin; sesi uzatarak vurgulayın.",
-   "2. görevdeki resimler: pizza, davul, dondurma, doktor, kek, bebek.",
-   "Ses yeri tablosu için sözcükleri sırayla, sesi uzatarak söyleyin: yıldız, ayak.",
-   "Harf yazımını önce havada, sonra tahtada, en son defterde çalıştırın."
+   "Bu sayfa yıllık plandaki 13. hafta (y, d, z sesleri) içindir.",
+   "Yönergeleri siz okuyun; resimlerin adını önce sınıfça söyleyin.",
+   "1. görev resimleri: yıldız, davul, zar, top, yay, doktor, dondurma, yağmur. Yalnız ilk ses yazılır.",
+   "Harfi önce havada, sonra tahtada gösterin; yazım yönünü siz modelleyin.",
+   "**Güvenlik:** Boğaza bastırılmaz, bağırılmaz; boğazı ağrıyan çocuk arkadaşını izleyip kaydeder.",
+   "4. görevde önce bütün “Tahminim” sütunu dolsun, sonra denensin. d sesi uzatılamadığı için tabloda yoktur.",
+   "Sınıf çok gürültülüyse titreme hissedilmez; sırayla deneyin (hata kaynağı)."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "z yerine s yazar (yaz yerine yas).",
+    "soru": "Elini boğazına koyup sözcüğü söyle. Son seste titriyor mu?"
+   },
+   {
+    "yanilgi": "d ile b harfini karıştırır.",
+    "soru": "d’nin yuvarlağı çizginin hangi yanında?"
+   },
+   {
+    "yanilgi": "Tahmini tutmayınca siler, değiştirir.",
+    "soru": "Bilim insanları tahminini neden silmeden saklar?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Harf kartını sırasına koyun; resimli görevlerde sözcüğü siz söyleyin, o sesi duyunca el kaldırsın.",
-   "zengin": "Adında y-d-z sesi olan yeni sözcükler bulup listesini yapsın."
+   "destek": "Yalnız z ve s satırlarını denesin; elinin altına bir balon koyup titremeyi duyabilir.",
+   "zengin": "v ve f seslerini de denesin, hangisi z’ye benziyor söylesin."
   },
-  "olcme": "Sesi başta, ortada ve sonda ayırt edebiliyor mu? Harfi doğru yönde yazıyor mu? Hece birleştirmede takıldığı ses var mı?"
+  "olcme": "**3 · Yeterli:** tahminini ve sonucunu kaydeder, z ile s farkını söyler. **2 · Gelişiyor:** dener, farkı ipucuyla söyler. **1 · Desteklenmeli:** denemeyi arkadaşıyla yapar, sonucu işaretle gösterir."
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E4"
 }

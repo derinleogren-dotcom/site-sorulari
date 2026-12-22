@@ -8,82 +8,61 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Ayşe kitabı hangi resimde doğru tutuyor? Altına ✓ koy.",
+    "ikon": "gozle",
+    "yonerge": "Ayşe bir resimde kitabı yanlış tutuyor. Üstüne çarpı koy. Doğrusunu kitabınla göster.",
     "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V01.png",
-    "gyuk": 36,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "1. resim",
-        "dogru": true
-       },
-       {
-        "metin": "2. resim"
-       }
-      ]
-     }
-    ],
-    "cevap": "1. resim (kitap gözlerinden uygun uzaklıkta)"
+    "gyuk": 46,
+    "cevap": "2. resim yanlış: kitap gözüne çok yakın.",
+    "genislik": "yarim"
    },
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangi odada okumak daha iyi? Altına ✓ koy.",
+    "ikon": "ciz",
+    "yonerge": "Ece karanlık odada okuyor. Ona ne lazım? Resmin yanına çiz.",
     "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.1/T.O.2.1_V02.png",
-    "gyuk": 36,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Aydınlık oda",
-        "dogru": true
-       },
-       {
-        "metin": "Karanlık oda"
-       }
-      ]
-     }
-    ],
-    "cevap": "Aydınlık oda"
+    "gyuk": 46,
+    "cevap": "Işık: lamba, açık perde ya da avize.",
+    "genislik": "yarim"
    },
    {
     "tip": "gorsel",
     "ikon": "oku",
-    "yonerge": "Okurken soldan sağa gideriz. Yeşil noktaya parmağını koy. Oku izle, sonra alt satıra in.",
+    "yonerge": "Parmağını yeşil noktaya koy. Oku izle, kırmızıda dur, alt satıra in. Kitabında da böyle dene.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V04.png",
-    "gyuk": 40,
-    "cevap": "Gözlem: yeşil noktadan başlar, kırmızıda biter, alt satıra iner."
+    "gyuk": 58,
+    "cevap": "Gözlem: soldan sağa gider, satır sonunda alt satırın başına döner."
    },
    {
-    "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Adı **t** sesiyle başlayan resimleri boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/t/SES_t_A.png",
-    "gyuk": 48,
-    "genislik": "yarim",
-    "cevap": "Telefon, top, tren"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Adı **e** sesiyle başlamayan resmi daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_C.png",
-    "gyuk": 26,
-    "genislik": "yarim",
-    "cevap": "Gitar"
+    "tip": "kutular",
+    "ikon": "dusun",
+    "yonerge": "Kerem “al” yazısını “la” diye okudu. Nereden başlamış? Parmağınla göster, doğrusunu oku.",
+    "satirlar": [
+     {
+      "degerler": [
+       "a",
+       "l"
+      ]
+     }
+    ],
+    "cevap": "Sağdan başlamış. Doğrusu soldan sağa: a, l → al"
    }
   ],
   [
    {
+    "tip": "adimlar",
+    "ikon": "grup",
+    "yonerge": "Kart kart oku",
+    "adimlar": [
+     "**e l a n t i** kartlarını kes. İki kart seç, yan yana diz, oku.",
+     "Bir kart daha ekle. Yeniden oku."
+    ],
+    "cevap": "Ör. el → tel · al → nal · in → tin (anlamsız ama okunur)",
+    "rozet": "Kes"
+   },
+   {
     "tip": "tablo",
     "ikon": "oku",
-    "yonerge": "Sesleri birleştir. Oku. Okuduğunu yaz.",
+    "yonerge": "Sesleri birleştir. Oku, sonra yaz.",
     "baslik": [
      "Sesler",
      "Okuyorum, yazıyorum"
@@ -102,77 +81,81 @@
       }
      ],
      [
-      "n + e",
+      "t + e + l",
       {
-       "cevap": "ne"
+       "cevap": "tel"
       }
      ],
      [
-      "a + l + i",
-      {
-       "cevap": "Ali"
-      }
-     ],
-     [
-      "e + l + a",
+      "E + l + a",
       {
        "cevap": "Ela"
       }
      ]
     ],
-    "satir_yuk": 11,
-    "cevap": "el, at, ne, Ali, Ela"
+    "satir_yuk": 12
    },
    {
     "tip": "cizim",
     "ikon": "ciz",
-    "yonerge": "Ses avı: Sınıfta adı **k** sesiyle başlayan nesneler bul. Birini çiz.",
-    "yuk": 42,
-    "genislik": "yarim",
-    "rozet": "Oyun",
-    "cevap": "Ör. kalem, kitap, kapı, kalemlik"
+    "yonerge": "Okuduğun sözcüklerden birini çiz. Arkadaşın hangisi olduğunu bulsun.",
+    "yuk": 56,
+    "cevap": "el, at, tel ya da Ela resmi.",
+    "rozet": "İkili"
    },
    {
     "tip": "adimlar",
     "ikon": "oku",
     "yonerge": "Ailemle okuma köşesi",
     "adimlar": [
-     "Evde aydınlık, sessiz bir köşe seç.",
-     "Her akşam ailenle bir kitaba bak.",
-     "Kitabın resimlerine bakıp ne anlattığını tahmin et."
+     "Evde aydınlık ve sessiz bir köşe seç. Ailenle bir kitap aç.",
+     "Resimlere bak, ne anlattığını tahmin et. Sonra birlikte okuyun."
     ],
-    "genislik": "yarim",
-    "rozet": "Ailemle",
-    "cevap": "Gözlem: okuma için uygun ortamı tanır."
+    "cevap": "Gözlem: ertesi gün hangi kitaba baktığını ve tahminini söyler.",
+    "rozet": "Ailemle"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Okurken dik oturuyor, kitabı doğru tutuyorum.",
+  "Kitabı doğru tutuyorum.",
   "Soldan sağa doğru okuyorum.",
   "Sesleri birleştirip okuyabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci okumaya uygun ortamı ve duruşu seçer, soldan sağa okuma yönünü izler, öğrendiği sesleri tanır ve birleştirerek okur.",
+  "amac": "Öğrenci okumaya uygun duruş ve ortamı ayarlar, soldan sağa okuma yönünü izler, öğrendiği sesleri birleştirerek okur.",
   "materyal": [
-   "Boya kalemleri",
-   "Sınıf kitaplığından birkaç resimli kitap"
+   "Sınıf kitaplığından birkaç resimli kitap",
+   "Yarım kâğıt, güvenli makas"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun; öğrenci resme bakarak cevaplar.",
-   "Bu etkinlik e, l, a, n, t, i, k seslerinden sonra (5-9. haftalar) uygundur.",
-   "4. görevdeki resimler: bebek, telefon, top, tren, kask, yıldız. Adları birlikte söyleyin, ilk sesi vurgulayın.",
-   "5. görevdeki resimler: ev, gitar, elma.",
-   "6. görevde sesleri uzatarak birleştirin: “e…l → el”. Özel adların büyük harfle başladığını gösterin.",
-   "7. görevde nesneyi bulan, adını ilk sesini vurgulayarak söyler: “k-k-kalem”."
+   "Yönergeleri siz okuyun; öğrenci resme bakarak ve konuşarak yanıtlar.",
+   "Bu etkinlik a, n, e, t, i, l sesleri öğrenildikten sonra (8. haftadan sonra) uygundur.",
+   "1. görevde her öğrenci bir kitap açsın; kitapla göz arası yaklaşık iki karış olsun.",
+   "4. görevde yanlışın yerini söylemeyin; öğrenci parmağıyla izleyerek bulsun.",
+   "5. görevde a, e, l, t kartlarından ikişer yaptırırsanız sözcük sayısı artar.",
+   "6. görevde sesleri uzatarak birleştirin: “eee-lll → el”. Özel adın büyük harfle başladığını sorun."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Satırı sağdan izler ya da alt satıra inerken atlar.",
+    "soru": "Yeşil nokta satırın hangi ucunda?"
+   },
+   {
+    "yanilgi": "Sesleri tek tek söyler ama birleştirmez (e… l…).",
+    "soru": "İki sesi hiç durmadan söyle. Hangi sözcük çıktı?"
+   }
+  ],
+  "kabul": [
+   "2. görevde “perdeyi açar”, “başka odaya gider” de doğrudur."
   ],
   "farklilastirma": {
-   "destek": "6. görevde yalnız iki sesli heceleri yaptırın; ses kartlarını yan yana koyarak birleştirin.",
-   "zengin": "Öğrendiği seslerle yeni bir sözcük kurup yazsın (ör. ana, kale, iki)."
+   "destek": "Yalnız iki sesli kartlarla çalışsın; siz ilk sesi uzatın, o ikincisini eklesin.",
+   "zengin": "Dört kartla sözcük kurup cümle içinde söylesin (lale, tane, anne)."
   },
-  "olcme": "Kitabı uygun uzaklıkta tutuyor mu? Satırı soldan sağa izliyor mu? İlk sesi duyup ayırt ediyor mu? Sesleri birleştirirken takılıyor mu?"
+  "olcme": "Kitabı uygun uzaklıkta tutuyor mu? Satır sonunda doğru yere dönüyor mu? Sesleri durmadan birleştiriyor mu?"
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E3"
 }

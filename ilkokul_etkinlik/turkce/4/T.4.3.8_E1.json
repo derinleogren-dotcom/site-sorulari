@@ -4,121 +4,209 @@
  "kod": "T.4.3.8",
  "no": "22",
  "kazanim": "Kelimelerin eş anlamlılarını bulur",
- "baslik": "Eş Anlamlılar",
+ "etk_sinifi": "E5",
+ "baslik": "Dedemin Kelimeleri",
  "sure": "2 ders saati",
  "bicim": "bireysel",
  "sayfalar": [
   [
    {
-    "tip": "eslestir",
-    "yonerge": "Eş anlamlı kelimeleri eşleştir.",
-    "sol": [
-     "okul",
-     "öğrenci",
-     "cevap",
-     "kırmızı",
-     "hekim"
-    ],
-    "sag": [
-     "al",
-     "talebe",
-     "doktor",
-     "yanıt",
-     "mektep"
-    ],
-    "cevap": "okul-mektep · öğrenci-talebe · cevap-yanıt · kırmızı-al · hekim-doktor",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V03.png",
-    "gyuk": 18,
-    "ikon": "eslestir"
-   },
-   {
     "tip": "metin",
-    "yonerge": "Metindeki altı çizili kelimelerin yerine eş anlamlılarını yaz.",
-    "metin": "Dedem <u>ihtiyar</u> ama çok <u>çalışkandır</u>. Her sabah erkenden <u>kalkar</u>, bahçeye <u>gider</u>. <u>Yaşlı</u> çınarın altında kitap okur.",
+    "yonerge": "Dedesi Ece'ye bir mektup yazmış. Ece altı çizili kelimeleri bilmiyor. Her birinin altına bugün daha çok kullandığımız eş anlamlısını yaz.",
+    "metin": "Canım torunum,<br><u>Mektep</u> kapanınca köye gel. <u>Misafir</u> odasını senin için hazırladım. Bahçeye <u>al</u> güller diktim. <u>Hekim</u> bana her gün yürümemi söyledi, birlikte yürürüz. Yolda <u>hatıra</u> anlatırım. <u>Cevabını</u> bekliyorum.",
+    "cevap": "mektep → okul · misafir → konuk · al → kırmızı · hekim → doktor · hatıra → anı · cevap → yanıt",
+    "ikon": "oku",
+    "gorsel": "gorseller/turkce/4/T.4.3.17/T.4.3.17_V11.png",
+    "gyuk": 50,
     "alt": [
      {
-      "tip": "yazi",
-      "satir": 2
+      "tip": "tablo",
+      "baslik": [
+       "mektep",
+       "misafir",
+       "al"
+      ],
+      "satirlar": [
+       [
+        {
+         "cevap": "okul"
+        },
+        {
+         "cevap": "konuk"
+        },
+        {
+         "cevap": "kırmızı"
+        }
+       ]
+      ],
+      "satir_yuk": 12
+     },
+     {
+      "tip": "tablo",
+      "baslik": [
+       "hekim",
+       "hatıra",
+       "cevap"
+      ],
+      "satirlar": [
+       [
+        {
+         "cevap": "doktor"
+        },
+        {
+         "cevap": "anı"
+        },
+        {
+         "cevap": "yanıt"
+        }
+       ]
+      ],
+      "satir_yuk": 12
      }
-    ],
-    "cevap": "ihtiyar → yaşlı · kalkar → uyanır · yaşlı → ihtiyar (çalışkan → gayretli)",
-    "ikon": "oku"
+    ]
    },
    {
-    "tip": "gorsel",
-    "yonerge": "Resimdeki varlığın iki farklı adını yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.20/T.4.3.20_V09.png",
-    "gyuk": 22,
-    "satir": 1,
-    "cevap": "doktor - hekim; hastane - şifahane",
-    "ikon": "gozle"
+    "tip": "yazi",
+    "yonerge": "“Al” kelimesi mektupta “kırmızı” demek. “Kitabı masadan al.” cümlesinde “al” yerine “kırmızı” yazılabilir mi? Nedenini açıkla.",
+    "satir": 3,
+    "cevap": "Yazılamaz. Bu cümlede “al”, almak işini anlatır. Eş anlamlı kelime ancak cümlenin anlamı değişmiyorsa kullanılır.",
+    "ikon": "dusun"
    }
   ],
   [
    {
-    "tip": "siniflandir",
-    "yonerge": "Kelimeleri eş anlamlı ve zıt anlamlı çiftler olarak ayır.",
-    "gruplar": [
-     {
-      "ad": "Eş anlamlı",
-      "cevap": "A, C, E"
-     },
-     {
-      "ad": "Zıt anlamlı",
-      "cevap": "B, D"
-     }
+    "tip": "tablo",
+    "yonerge": "Cep sözlüğünü hazırla. Evde ya da okulda bir büyüğünden iki eski kelime öğren, iki kelimeyi de sözlükten bul.",
+    "baslik": [
+     "                      Kelime                      ",
+     "                Eş anlamlısı                ",
+     "                Örnek cümlem                "
     ],
-    "yuk": 12,
-    "ogeler": [
-     "A. siyah - kara",
-     "B. siyah - beyaz",
-     "C. soru - sual",
-     "D. eski - yeni",
-     "E. ak - beyaz"
+    "satirlar": [
+     [
+      "siyah",
+      "kara",
+      "Kara bir kedi gördüm."
+     ],
+     [
+      {
+       "cevap": "talebe"
+      },
+      {
+       "cevap": "öğrenci"
+      },
+      {
+       "cevap": "Örnek: Talebeler bahçede."
+      }
+     ],
+     [
+      {
+       "cevap": "sual"
+      },
+      {
+       "cevap": "soru"
+      },
+      {
+       "cevap": "Örnek: Bir sualim var."
+      }
+     ],
+     [
+      {
+       "cevap": "armağan"
+      },
+      {
+       "cevap": "hediye"
+      },
+      {
+       "cevap": "Örnek: Armağanı açtım."
+      }
+     ],
+     [
+      {
+       "cevap": "güz"
+      },
+      {
+       "cevap": "sonbahar"
+      },
+      {
+       "cevap": "Örnek: Güz geldi."
+      }
+     ]
     ],
-    "ikon": "eslestir"
-   },
-   {
-    "tip": "yazi",
-    "yonerge": "“güzel” kelimesinin eş anlamlısını kullanarak bir cümle yaz.",
-    "satir": 1,
-    "cevap": "Örnek: Bahçemizdeki çiçekler çok hoş kokuyor. (hoş, şirin)",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.Y.3.2/T.Y.3.2_V02.png",
-    "gyuk": 18,
-    "ikon": "yaz"
+    "satir_yuk": 24,
+    "ikon": "yaz",
+    "rozet": "Ürün"
    },
    {
     "tip": "adimlar",
-    "yonerge": "Eş anlamlı hafıza oyunu: Kelimeleri kartlara yazın, ters çevirin, eş anlamlı çiftleri bulun.",
+    "yonerge": "Sözlüğünü dene. Tamamladıklarını işaretle.",
     "adimlar": [
-     "Kartları karıştırın.",
-     "İki kart açın.",
-     "Eş anlamlıysa alın."
+     "Bir örnek cümleni eş anlamlı kelimeyle yeniden söyle.",
+     "Arkadaşına “Anlam değişti mi?” diye sor.",
+     "Anlam değiştiyse cümleni düzelt."
     ],
-    "cevap": "Gözlem.",
+    "cevap": "Gözlem: Eş anlamlıyı cümlede deneyerek denetler.",
     "ikon": "grup",
-    "rozet": "Oyun"
+    "alt": [
+     {
+      "tip": "isaretle",
+      "secenekler": [
+       {
+        "metin": "Dört yeni kelime ekledim."
+       },
+       {
+        "metin": "Her kelimenin eş anlamlısını yazdım."
+       },
+       {
+        "metin": "Eş anlamlıyı cümlede deneyip anlamın aynı kaldığını gördüm."
+       }
+      ]
+     }
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Kelimelerin eş anlamlılarını bulabiliyorum.",
-  "Eş anlamlıları cümlede kullanabiliyorum.",
-  "Eş ve zıt anlamlıları ayırt edebiliyorum."
+  "Kelimelerin eş anlamlısını bulabiliyorum.",
+  "Eş anlamlı kelimeyi cümlede deneyebiliyorum.",
+  "Kendi sözlüğümü hazırlayabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci kelimelerin eş anlamlılarını bulur ve kullanır.",
+  "amac": "Öğrenci kelimelerin eş anlamlılarını bulur, cümlede dener ve küçük bir eş anlamlılar sözlüğü hazırlar.",
   "materyal": [
    "Etkinlik sayfası",
-   "Kelime kartları"
+   "Türkçe sözlük"
   ],
   "uygulama": [
-   "6. görev için kartları önceden hazırlayın."
+   "1. görevde önce cümleden tahmin ettirin, sonra sözlüğe baktırın.",
+   "2. görevde iki cümleyi canlandırarak karşılaştırın.",
+   "3. görevi iki derse bölün: Büyüklerden kelime toplama evde yapılır.",
+   "4. görevde sözlükler denenir, sonra sınıf sözlüğünde birleştirilir."
   ],
   "farklilastirma": {
-   "destek": "İki seçenekten eş anlamlıyı seçsin.",
-   "zengin": "Eş anlamlılar sözlüğü hazırlasın."
+   "destek": "Sözlükte iki kelimeyle çalışsın; eş anlamlıları kartlardan seçsin.",
+   "zengin": "Dedeye, öğrendiği eski kelimelerden üçünü kullanarak bir cevap mektubu yazsın."
   },
-  "olcme": "Eş anlamlıyı bağlama uygun kullanıyor mu?"
+  "olcme": "İyi: 4 kelime, doğru eş anlam ve uygun cümle. Gelişiyor: Kelimeler doğru, cümlelerin bir kısmı uymuyor. Destek gerek: Eş anlam yerine açıklama ya da zıt anlam yazıyor.",
+  "yanilgilar": [
+   {
+    "yanilgi": "Eş anlamlı kelimelerin her cümlede yer değiştirebileceğini düşünür.",
+    "soru": "Kelimeyi değiştirip cümleyi oku; anlam aynı kaldı mı?"
+   },
+   {
+    "yanilgi": "Birlikte kullanılan kelimeleri eş anlamlı sanır (masa - sandalye).",
+    "soru": "İkisi aynı şeyin adı mı?"
+   }
+  ],
+  "kabul": [
+   "misafir → konuk; hatıra → anı ya da yaşanmış olay",
+   "3. görevde sözlükle doğrulanan her kelime"
+  ],
+  "cevaplar": [
+   "mektep → okul · misafir → konuk · al → kırmızı · hekim → doktor · hatıra → anı · cevap → yanıt",
+   "Yazılamaz. Bu cümlede “al”, almak işini anlatır. Eş anlamlı kelime ancak cümlenin anlamı değişmiyorsa kullanılır.",
+   "talebe: öğrenci / Örnek: Talebeler bahçede; sual: soru / Örnek: Bir sualim var; armağan: hediye / Örnek: Armağanı açtım; güz: sonbahar / Örnek: Güz geldi.",
+   "Gözlem: Eş anlamlıyı cümlede deneyerek denetler."
+  ]
  }
 }

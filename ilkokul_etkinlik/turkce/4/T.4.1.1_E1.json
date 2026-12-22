@@ -5,150 +5,154 @@
  "no": "01",
  "kazanim": "Görselden/görsellerden hareketle dinleyeceği/izleyeceği metnin konusunu tahmin eder",
  "baslik": "Resimden Tahmin Ediyorum",
- "sure": "2 ders saati",
+ "sure": "1 ders saati",
  "bicim": "bireysel",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "yonerge": "Öğretmenin bir metin okuyacak. Önce resme bak: Metin ne hakkında olabilir? Tahminini yaz.",
+    "yonerge": "Birazdan bir metin dinleyeceksin. Önce resmi incele, gözüne çarpan üç ipucunu yaz.",
+    "ikon": "gozle",
     "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V05.png",
-    "gyuk": 34,
-    "satir": 1,
-    "cevap": "Arılar, çiçekler ve balın nasıl yapıldığı hakkında olabilir.",
-    "ikon": "dusun"
+    "gyuk": 46,
+    "cevap": "Örnek ipuçları: petek, uçan arılar, çiçeğe konan arı.",
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "           Resimdeki ipucu           ",
+       "                                      Bu bana ne düşündürdü?                                      "
+      ],
+      "satirlar": [
+       [
+        {
+         "cevap": "Petek"
+        },
+        {
+         "cevap": "Bal yapılıyor olabilir."
+        }
+       ],
+       [
+        {
+         "cevap": "Çiçekteki arı"
+        },
+        {
+         "cevap": "Arı çiçekten bir şey topluyor."
+        }
+       ],
+       [
+        {
+         "cevap": "Birden çok arı"
+        },
+        {
+         "cevap": "Birlikte çalışıyorlar."
+        }
+       ]
+      ],
+      "satir_yuk": 19.0
+     }
+    ]
    },
    {
-    "tip": "gorsel",
-    "yonerge": "Bu resimlerle ilgili metinlerin konusunu tahmin et. Kutulara yaz.",
-    "gorseller": [
+    "tip": "siniflandir",
+    "yonerge": "Metnin konusunu tahmin et ve ilk iki sütunu doldur. Son sütunu metni dinledikten sonra yaz.",
+    "ikon": "dusun",
+    "cevap": "İlk iki sütun öğrenciye özgü. Metnin konusu: arıların bal yapması ve bitkilere faydası.",
+    "gruplar": [
      {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V04.png",
-      "etiket": "A",
-      "bos": true,
-      "cevap": "Uzay"
+      "ad": "İlk tahminim",
+      "cevap": "Arılar nasıl bal yapar?"
      },
      {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V09.png",
-      "etiket": "B",
-      "bos": true,
-      "cevap": "Ekmeğin yolculuğu"
+      "ad": "Neden böyle düşündüm?",
+      "cevap": "Petek ve çiçekteki arı var."
      },
      {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V13.png",
-      "etiket": "C",
-      "bos": true,
-      "cevap": "Yenilenebilir enerji"
+      "ad": "Dinledikten sonra düzeltmem",
+      "cevap": "Arıların balı yapması ve bitkilere faydası"
      }
     ],
-    "gyuk": 22,
-    "gsutun": 33,
-    "bos_en": 36,
-    "cevap": "A uzay/uydular · B buğdaydan una, ekmeğe · C güneş ve rüzgâr enerjisi",
-    "ikon": "gozle"
+    "yuk": 42.0
    }
   ],
   [
    {
-    "tip": "tablo",
-    "baslik": [
-     "Tahminim",
-     "Metnin konusu",
-     "Doğru çıktı mı?"
-    ],
-    "satirlar": [
-     [
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": "Arıların bal yapması ve polen taşıması"
-      },
-      {
-       "cevap": ""
-      }
-     ]
-    ],
-    "satir_yuk": 14,
-    "yonerge": "Metni dinle. Tahminin doğru çıktı mı? Karşılaştır.",
-    "cevap": "Metnin konusu: arıların bal yapması ve bitkilere faydası",
-    "ikon": "dinle"
-   },
-   {
-    "tip": "dy",
-    "yonerge": "Dinlediğin metne göre D ya da Y.",
-    "ifadeler": [
+    "tip": "gorsel",
+    "yonerge": "Ece bu resme bakıp şöyle dedi. Tahminini düzelt, gösterdiğin iki ipucunu da yaz.",
+    "ikon": "dusun",
+    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V11.png",
+    "gyuk": 52,
+    "cevap": "Metin halı dokumayı anlatıyor olabilir. İpuçları: dokuma tezgâhı, tezgâhtaki desenli halı, başında oturan nine.",
+    "alt": [
      {
-      "ifade": "Arılar nektarı peteklere doldurur.",
-      "cevap": "D"
+      "tip": "metin",
+      "metin": "Ece: “Odada kitaplık var. Demek ki dinleyeceğimiz metin kitap okumayı anlatacak.”"
      },
      {
-      "ifade": "Bal, arıların kanat çırpmasıyla suyunu kaybeden nektardan oluşur.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Arılar yalnız akşamları çalışır.",
-      "cevap": "Y"
+      "tip": "yazi",
+      "satir": 4,
+      "cevap": "Metin halı dokumayı anlatıyor olabilir. İpuçları: dokuma tezgâhı, üstündeki desenli halı, başında oturan nine."
      }
-    ],
-    "duzeltme": "3. Sabahın erken saatlerinde çıkarlar.",
-    "ikon": "isaretle"
-   },
-   {
-    "tip": "isaretle",
-    "yonerge": "Tahmin yaparken resimde nelere baktın?",
-    "secenekler": [
-     {
-      "metin": "Resimdeki varlıklara",
-      "dogru": true
-     },
-     {
-      "metin": "Renklere ve mevsime",
-      "dogru": true
-     },
-     {
-      "metin": "Resmin boyutuna",
-      "dogru": false
-     }
-    ],
-    "ikon": "gozle"
+    ]
    },
    {
     "tip": "adimlar",
-    "yonerge": "“Resim kutusu” oyunu: Gruptan biri bir resim seçsin, diğerleri metnin konusunu tahmin etsin.",
-    "adimlar": [
-     "Resmi gösterin.",
-     "Herkes bir tahmin söylesin.",
-     "Resmi seçen kişi kısaca bir hikâye anlatsın."
-    ],
-    "cevap": "Gözlem: tahminleri resimdeki ipuçlarına dayanıyor mu?",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.1.1/T.4.1.1_V15.png",
-    "gyuk": 18,
+    "yonerge": "“Üç nesne, bir hikâye” oyununu grubunla oyna.",
     "ikon": "grup",
-    "rozet": "Grup"
+    "adimlar": [
+     "Çantandan ya da sınıftan üç nesne seçip masaya koy.",
+     "Arkadaşların bu nesnelerle anlatılacak hikâyenin konusunu tahmin etsin.",
+     "Hikâyeni kısaca anlat. En yakın tahmini ve onu sağlayan ipucunu yaz."
+    ],
+    "cevap": "Öğrenciye özgü. Tahmin nesnelere dayanmalı.",
+    "rozet": "Oyun",
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 3,
+      "cevap": ""
+     }
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Görsellere bakarak metnin konusunu tahmin edebiliyorum.",
-  "Tahminimi dinlediklerimle karşılaştırabiliyorum.",
-  "Tahmin yaparken ipuçlarını kullanabiliyorum."
+  "Resimdeki ipuçlarını bulabiliyorum.",
+  "İpuçlarından konuyu tahmin edebiliyorum.",
+  "Dinledikten sonra tahminimi düzeltebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci görsellerden hareketle dinleyeceği metnin konusunu tahmin eder ve dinledikten sonra tahminini doğrular.",
+  "amac": "Öğrenci görseldeki ipuçlarını kullanarak dinleyeceği metnin konusunu tahmin eder, dinledikten sonra tahminini düzeltir.",
   "materyal": [
    "Etkinlik sayfası",
-   "Dinleme metni"
+   "Dinleme metni",
+   "Sınıftaki küçük nesneler"
   ],
   "uygulama": [
    "**Dinleme metni** (iki kez, anlamlı vurgu ve tonlamayla okuyun): Arılar sabahın erken saatlerinde kovandan çıkar. Çiçekten çiçeğe konarak nektar toplarlar. Bir arı, bir günde yüzlerce çiçeği ziyaret eder. Kovana dönen arılar nektarı peteklerdeki gözlere doldurur. Kanatlarını hızla çırparak nektarın suyunu buharlaştırırlar. Böylece bal oluşur. Arılar çiçekleri dolaşırken polenleri de taşır. Bu sayede meyve ağaçları ürün verir. Arılar olmasaydı sofralarımızdaki pek çok meyve ve sebze olmazdı.",
-   "1-2. görevleri dinlemeden önce yaptırın.",
-   "Metni okuyun; 3-4. görevleri dinleme sonrası yaptırın."
+   "1. görevi ve 2. görevin ilk iki sütununu dinlemeden önce yaptırın. Tahminleri doğru ya da yanlış diye değerlendirmeyin.",
+   "Metni okuyun, 2. görevin son sütununu doldurtun.",
+   "3. görevde ipucunun resmin neresinde olduğunu parmakla göstertin. 4. görev için gruplara 10 dakika verin."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Resimdeki her ayrıntıyı konu sanır (kitaplık → kitap okumak).",
+    "soru": "Resimdeki kişiler neyle uğraşıyor?"
+   },
+   {
+    "yanilgi": "Tahmini tutmayınca başarısız olduğunu düşünür.",
+    "soru": "Tahminini hangi ipucu yönlendirdi, dinleyince ne eklendi?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Tahminini tek kelimeyle söylesin.",
-   "zengin": "Kendi seçtiği bir resim için kısa bir bilgi metni yazsın."
+   "destek": "İpucunu sözlü söylesin, tahminini iki üç kelimeyle yazsın.",
+   "zengin": "Bir resim seçip onu yanlış konuya götürecek bir ipucu ile doğru konuya götürecek bir ipucunu yazsın."
   },
-  "olcme": "Tahminleri görseldeki ipuçlarıyla tutarlı mı?"
- }
+  "olcme": "Puanlanmaz. Tahminini resimdeki bir ipucuna bağlıyor mu, dinledikten sonra düzeltiyor mu?",
+  "kabul": [
+   "1. görevde sarı papatya, kanat, balın rengi gibi başka ipuçları",
+   "3. görevde el sanatları, eski meslekler, nine ile torun"
+  ]
+ },
+ "etk_sinifi": "E1"
 }

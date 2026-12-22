@@ -1,0 +1,6 @@
+const Q=require('/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/kisi.js');let it=JSON.parse(process.argv[2]);const cek=require('./cek.js');
+let c=[];for(const[f,ns]of it){for(const n of ns){let v;try{v=cek(f,[n])[n]}catch(e){console.log(f,n,e.message);continue}
+ if(v&&typeof v=='object'){for(const k in v){if(typeof v[k]!='function')continue;try{const s=v[k]();if(typeof s=='string'&&s[0]=='<'&&!/NaN|undefined/.test(s))c.push([n+'.'+k,s])}catch(e){}}}
+ else if(typeof v=='function'){let ok=0;for(const a of[[],[0,0,1]]){try{let s=v(...a);if(s&&typeof s=='string'&&!/NaN|undefined/.test(s)){c.push([f.split('/').slice(0,-1).join('').replace('sahne_','')+n,s]);ok=1;break}}catch(e){}}if(!ok)console.log('??',f,n,String(v).slice(0,120))}else console.log('yok',f,n)}}
+const w=190,C=8;const L={};for(let p=0;p*48<c.length;p++){const a=c.slice(p*48,p*48+48);L[process.argv[3]+p]=()=>[C*w,Math.ceil(a.length/C)*w,a.map(([n,s],i)=>{s=s.replace(/id="([^"]+)"/g,(_,q)=>`id="g${p}_${i}_${q}"`).replace(/url\(#([^)]+)\)/g,(_,q)=>`url(#g${p}_${i}_${q})`);return `<svg x="${i%C*w}" y="${(i/C|0)*w}" width="${w}" height="${w}" viewBox="-190 -230 380 380"><rect x="-190" y="-230" width="380" height="380" fill="#eef" stroke="#999"/>${s}<text x="0" y="140" font-size="26" text-anchor="middle" fill="red">${n}</text></svg>`}).join('')]}
+Q.baski(L,'/tmp/w/ciz/n07/kt');

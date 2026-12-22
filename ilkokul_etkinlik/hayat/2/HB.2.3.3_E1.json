@@ -10,186 +10,102 @@
  "sayfalar": [
   [
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Sınıfın görev çizelgesine bak. Kimin hangi görevi olduğunu yaz.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.3.3/HB.2.3.3_V01.png",
-    "gyuk": 32.8,
-    "alt": [
-     {
-      "tip": "tablo",
-      "baslik": [
-       "Öğrenci",
-       "Görevi"
-      ],
-      "satir_yuk": 8,
-      "satirlar": [
-       [
-        "Ece",
-        {
-         "cevap": "Çizelgeye göre"
-        }
-       ],
-       [
-        "Kerem",
-        {
-         "cevap": "Çiçek sulama"
-        }
-       ],
-       [
-        "Ayşe",
-        {
-         "cevap": "Çizelgeye göre"
-        }
-       ],
-       [
-        "Yusuf",
-        {
-         "cevap": "Kitaplık"
-        }
-       ]
-      ]
-     }
+    "tip": "tablo",
+    "baslik": [
+     "Görev",
+     "          Kaç gün yapmış?          ",
+     "        Kaç gün yapmamış?        "
     ],
-    "cevap": "Çizelgedeki işaretlere göre (Kerem: çiçek sulama, Yusuf: kitaplık; Ece ve Ayşe çizelgedeki sütunlarına göre)."
+    "satir_yuk": 13,
+    "satirlar": [
+     [
+      "Çiçek sulama",
+      {
+       "cevap": "4"
+      },
+      {
+       "cevap": "1"
+      }
+     ],
+     [
+      "Kitaplığı düzenleme",
+      {
+       "cevap": "2"
+      },
+      {
+       "cevap": "3"
+      }
+     ]
+    ],
+    "ikon": "gozle",
+    "yonerge": "Kerem’in beş günlük çizelgesine bak. Gülen yüz “yaptı” demek. Günleri say.",
+    "gorsel": "gorseller/hayat_bilgisi/2/HB.2.3.3/HB.2.3.3_V04.png",
+    "gyuk": 54
    },
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Parkta kim sorumluluğunu yerine getiriyor? Altına ✓ koy. Diğerine ne önerirsin?",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.3.3/HB.2.3.3_V03.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✓"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.3.3/HB.2.3.3_V03.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✗"
-     }
-    ],
-    "gsutun": 50,
-    "gyuk": 22.5,
-    "satir": 1,
-    "cevap": "Ece ve Ayşe ✓ · Kerem ✗; çöplerini çöp kutusuna atmalı."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Kerem’in görev takip çizelgesine bak. Kerem görevlerini her gün yapmış mı? Yaz.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.3.3/HB.2.3.3_V04.png",
-    "gyuk": 29.4,
-    "satir": 2,
-    "cevap": "Çizelgede üzgün yüzlü günlerde görevini yapmamış; mutlu yüzlü günlerde yapmış."
+    "tip": "cizim",
+    "ikon": "dusun",
+    "yonerge": "Kerem hangi görevi aksatıyor? Unutmaması için ona bir çözüm bul, çiz ve yaz.",
+    "yuk": 60,
+    "etiket": "Kerem’e çözümüm",
+    "cevap": "Kitaplığı düzenlemeyi aksatıyor (5 günde 3 kez yapmamış). Örnek çözüm: Kitaplığa hatırlatma kartı asmak, görevi her gün aynı saatte yapmak."
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Ece komşusuna yardım ediyor. Sen çevrende kime nasıl yardım edebilirsin?",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.3.3/HB.2.3.3_V05.png",
-    "gyuk": 28,
-    "satir": 2,
-    "cevap": "Öğrenciye özgü (ör. komşumuzun poşetini taşırım)."
-   },
-   {
-    "tip": "dy",
-    "genislik": "yarim",
-    "ikon": "isaretle",
-    "yonerge": "Doğruysa D, yanlışsa Y.",
-    "ifadeler": [
-     {
-      "ifade": "Sınıf görevim yalnız öğretmen bakarken yapılır.",
-      "cevap": "Y"
-     },
-     {
-      "ifade": "Görevimi yapmazsam herkes etkilenir.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Mahallemiz de bizim sorumluluğumuzdadır.",
-      "cevap": "D"
-     }
-    ]
-   },
-   {
-    "tip": "siniflandir",
-    "ikon": "siniflandir",
-    "yonerge": "Görevleri yere göre ayır.",
-    "ogeler": [
-     "çiçek sularım",
-     "yatağımı toplarım",
-     "sınıfı temiz tutarım",
-     "komşuyu selamlarım",
-     "sofrayı kurarım",
-     "parkı kirletmem"
+    "tip": "tablo",
+    "baslik": [
+     "Yer",
+     "          Yapabileceğim bir iş          ",
+     "       Yapmazsam kim etkilenir?       "
     ],
-    "gruplar": [
-     {
-      "ad": "Evde",
-      "cevap": "yatağımı toplarım, sofrayı kurarım"
-     },
-     {
-      "ad": "Okulda",
-      "cevap": "çiçek sularım, sınıfı temiz tutarım"
-     },
-     {
-      "ad": "Mahallede",
-      "cevap": "komşuyu selamlarım, parkı kirletmem"
-     }
+    "satir_yuk": 17,
+    "satirlar": [
+     [
+      "Ev",
+      {
+       "cevap": "Sofrayı kurarım."
+      },
+      {
+       "cevap": "Ailem"
+      }
+     ],
+     [
+      "Okul",
+      {
+       "cevap": "Tahtayı silerim."
+      },
+      {
+       "cevap": "Arkadaşlarım"
+      }
+     ],
+     [
+      "Mahalle",
+      {
+       "cevap": "Komşumun poşetini taşırım."
+      },
+      {
+       "cevap": "Komşum"
+      }
+     ]
     ],
-    "yuk": 20
+    "ikon": "yaz",
+    "yonerge": "Ece komşusuna yardım ediyor. Sen neler yapabilirsin? Her yer için bir iş yaz.",
+    "gorsel": "gorseller/hayat_bilgisi/2/HB.2.3.3/HB.2.3.3_V05.png",
+    "gyuk": 36
    },
    {
     "tip": "tablo",
-    "ikon": "grup",
-    "rozet": "Sınıfça",
-    "yonerge": "Kendi görev çizelgeni yap. Bir hafta görevini yaptığın gün ✓ koy.",
     "baslik": [
-     "Görevim",
-     "Pzt",
-     "Salı",
-     "Çrş",
-     "Prş",
-     "Cuma"
+     "Seçtiğim iş",
+     "1. gün",
+     "2. gün",
+     "3. gün",
+     "4. gün",
+     "5. gün"
     ],
-    "satir_yuk": 10,
+    "satir_yuk": 18,
     "satirlar": [
-     [
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
      [
       {
        "cevap": ""
@@ -211,31 +127,56 @@
       }
      ]
     ],
-    "cevap": "Öğrenciye özgü."
+    "ikon": "grup",
+    "rozet": "Proje",
+    "yonerge": "Bu işlerden birini seç, beş gün yap. Her gün yüz çiz.",
+    "alt": [
+     {
+      "tip": "metin",
+      "metin": "Beş gün sonra: Bu işe devam edecek misin? <br>Neden? ______________________________"
+     }
+    ],
+    "cevap": "Öğrenciye özgü. Kararını çizelgedeki yüzlere bakarak açıklar."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Evde, okulda ve mahallede görevlerimi biliyorum.",
-  "Görevimi aksatmadan yapıyorum.",
-  "Çevremdekilere yardım ediyorum."
+  "Evde, okulda ve mahallede yapabileceğim işleri biliyorum.",
+  "Seçtiğim işi beş gün izledim.",
+  "Bir işi aksatınca çözüm bulabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci evde, okulda ve yakın çevresinde üzerine düşen görev ve sorumlulukları belirler ve günlük yaşamında düzenli olarak yerine getirir.",
+  "amac": "Öğrenci bir görev çizelgesini yorumlayıp aksayan göreve çözüm bulur; kendi seçtiği sorumluluğu beş gün uygular ve değerlendirir.",
   "materyal": [
    "Boya kalemleri",
-   "Sınıf görev panosu"
+   "Sınıf görev panosu (varsa)"
   ],
   "uygulama": [
-   "Sınıfta gerçek bir görev dağılımı yapın; çizelgeyi panoya asın.",
-   "1. görevde çizelgede satır-sütun okumasını birlikte yapın.",
-   "3. görevde düzenli olmanın önemini konuşun.",
-   "7. görevi bir hafta uygulayın, Cuma günü değerlendirin."
+   "“Bugün evde kime yardım ettin?” sorusuyla başlayın.",
+   "1. görevde satırları tek tek okutun: Üst satır çiçek, alt satır kitaplık.",
+   "2. görevde Kerem’i suçlatmayın; çözümün işe yarayıp yaramayacağını sorun.",
+   "3. görevde çocuğun gücüne ve güvenliğine uygun işler seçtirin.",
+   "4. görevi beş gün uygulatın; beşinci gün kararını nedeniyle söyletin."
   ],
   "farklilastirma": {
-   "destek": "6. görevi resimli kartlarla yapın.",
-   "zengin": "Öğrenci mahallesi için bir “iyilik listesi” hazırlasın."
+   "destek": "3. görevde yalnız “ev” ve “okul” satırlarını doldurtun.",
+   "zengin": "Öğrenci işi ikinci hafta da sürdürüp iki haftanın çizelgesini karşılaştırsın."
   },
-  "olcme": "Öğrenci görevlerini ortama göre ayırabiliyor mu? Sınıf görevini bir hafta boyunca düzenli yapıyor mu?"
- }
+  "olcme": "3 düzey: (3) Çizelgeden kanıt gösterir, işini beş gün izler, kararını açıklar. (2) Çizelgeyi okur, işini çoğu gün yapar. (1) İşini söyler ama izlemeyi yardımla sürdürür.",
+  "kabul": [
+   "2. görev: Bir arkadaşıyla nöbetleşme ya da görevi değiştirme önerisi",
+   "4. görev: “Devam etmeyeceğim, çünkü ... Onun yerine ...” gibi gerekçeli karar"
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Görevimi yapmazsam yalnız ben etkilenirim.",
+    "soru": "Çiçekler beş gün sulanmazsa ne olur?"
+   },
+   {
+    "yanilgi": "Sokak benim sorumluluğum değildir.",
+    "soru": "Yerdeki çöpten kimler rahatsız olur?"
+   }
+  ]
+ },
+ "etk_sinifi": "E5"
 }

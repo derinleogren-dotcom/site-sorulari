@@ -4,155 +4,157 @@
  "kod": "T.4.4.2",
  "no": "46",
  "kazanim": "Bir işin işlem basamaklarına ilişkin yönergeler yazar",
- "baslik": "Yönerge Yazıyorum",
+ "etk_sinifi": "E4",
+ "baslik": "Robotum Uçak Katlıyor",
  "sure": "2 ders saati",
  "bicim": "ikili",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "yonerge": "Tohum ekme kartlarını incele. Her kart için bir yönerge cümlesi yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.25/T.4.3.25_V03.png",
-    "gyuk": 22,
-    "cevap": "1. Saksıya toprak doldur. 2. Tohumu toprağa göm. 3. Tohumu sula. 4. Güneşli bir yere koy, filizi bekle.",
+    "yonerge": "Resme bakarak kâğıttan bir uçak katla. Yaptıklarını, resmi hiç görmemiş biri için sırayla yaz.",
+    "ikon": "deney",
+    "gorsel": "gorseller/turkce/4/T.4.3.25/T.4.3.25_V01.png",
+    "kirp": [
+     0,
+     0,
+     1,
+     0.698
+    ],
+    "gyuk": 38,
     "alt": [
      {
       "tip": "yazi",
-      "satir": 4
+      "satir": 10
      }
     ],
-    "ikon": "yaz"
+    "cevap": "Örnek: 1. Kâğıdı dik tut. 2. Uzun kenarları üst üste getirip ikiye katla, sonra aç. 3. Üst iki köşeyi orta çizgiye katla. 4. Kâğıdı orta çizgiden yeniden katla. 5. İki yandan aşağı doğru birer kanat katla."
    },
    {
-    "tip": "isaretle",
-    "yonerge": "Yönerge yazarken nelere dikkat ederim?",
-    "secenekler": [
-     {
-      "metin": "İşlem basamaklarını sırayla yazarım.",
-      "dogru": true
-     },
-     {
-      "metin": "Kısa ve açık cümleler kurarım.",
-      "dogru": true
-     },
-     {
-      "metin": "Basamakları numaralandırırım.",
-      "dogru": true
-     },
-     {
-      "metin": "Gerekli adımları atlarım.",
-      "dogru": false
-     }
-    ],
-    "ikon": "isaretle"
-   },
-   {
-    "tip": "gorsel",
-    "yonerge": "Diş fırçalama adımlarını sırala.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.25/T.4.3.25_V04.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "1",
-      "kirp": [
-       0,
-       0,
-       0.335,
-       1
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.25/T.4.3.25_V04.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "2",
-      "kirp": [
-       0.335,
-       0,
-       0.667,
-       1
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.25/T.4.3.25_V04.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "3",
-      "kirp": [
-       0.667,
-       0,
-       1,
-       1
-      ]
-     }
-    ],
-    "gyuk": 18,
-    "gsutun": 33,
-    "bos_en": 10,
-    "cevap": "Fırça hazırlanır, dişler fırçalanır, su ile çalkalanır.",
-    "ikon": "gozle"
+    "tip": "yazi",
+    "yonerge": "Tahmin et: Eşin en çok hangi adımda takılacak? Nedenini yaz.",
+    "ikon": "dusun",
+    "satir": 3,
+    "cevap": "Öğrenciye özgü tahmin (çoğunlukla köşe ya da kanat katlama adımı)."
    }
   ],
   [
    {
-    "tip": "yazi",
-    "yonerge": "Bir arkadaşına sınıftan kütüphaneye nasıl gideceğini anlatan yönerge yaz.",
-    "satir": 3,
-    "cevap": "Örnek: 1. Sınıftan çık, sağa dön. 2. Koridorun sonuna kadar yürü. 3. Merdivenden in. 4. Soldaki kapı kütüphanedir.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.25/T.4.3.25_V10.png",
-    "gyuk": 20,
-    "ikon": "yaz"
-   },
-   {
-    "tip": "dy",
-    "yonerge": "Bu yönergede eksik var mı?",
-    "ifadeler": [
+    "tip": "adimlar",
+    "yonerge": "Deney: Yönergeni robotla dene. Takıldığı her yeri kaydet.",
+    "ikon": "grup",
+    "rozet": "Deney",
+    "adimlar": [
+     "Eşin “robot” olsun, resmi görmesin. Yönergeni oku; elinle gösterme.",
+     "Robot yalnız duyduğunu yapsın. Takılırsa “Bip!” desin.",
+     "Her “Bip!” sesini tabloya yaz."
+    ],
+    "alt": [
      {
-      "ifade": "“Keki pişir.” yönergesinde fırının ısısı ve süresi yazılmalıdır.",
-      "cevap": "D"
+      "tip": "metin",
+      "metin": "<b>Güvenlik:</b> Uçağı kimsenin yüzüne doğru uçurma."
      },
      {
-      "ifade": "Yönergede adımların sırası önemli değildir.",
-      "cevap": "Y"
+      "tip": "tablo",
+      "baslik": [
+       "              Takıldığı adım              ",
+       "             Robot ne yaptı?             ",
+       "  Cümlemde eksik olan neydi?  "
+      ],
+      "satirlar": [
+       [
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ]
+      ],
+      "satir_yuk": 15
      }
     ],
-    "duzeltme": "2. Sıra çok önemlidir.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.25/T.4.3.25_V14.png",
-    "gyuk": 16,
-    "ikon": "isaretle"
+    "cevap": "Örnek: 3. adım · alt köşeleri katladı · “üst köşeler” demeyi unuttum."
    },
    {
-    "tip": "adimlar",
-    "yonerge": "Robot oyunu: Eşin “robot” olsun. Yazdığın yönergeleri oku, eşin yalnız söylediklerini yapsın.",
-    "adimlar": [
-     "Yönergeni oku.",
-     "Eşin adım adım uygulasın.",
-     "Eksik adım var mı, bakın."
-    ],
-    "cevap": "Gözlem: yönergeler eksiksiz ve sıralı mı?",
-    "ikon": "grup",
-    "rozet": "Oyun"
+    "tip": "yazi",
+    "yonerge": "Robotu en çok şaşırtan cümleleri düzelterek yeniden yaz.",
+    "ikon": "yaz",
+    "satir": 5,
+    "cevap": "Öğrenciye özgü. Yeni cümlede yön, yer ya da miktar belli olmalı. — Sonra: Örnek: Adımlar sıralı ve eksiksiz olmalı; her cümlede tek iş, yön ve yer belli olmalı. Hata kaynağı: robotun uçak katlamayı önceden bilmesi.",
+    "alt": [
+     {
+      "tip": "metin",
+      "metin": "<b>Düzelttiğin yönergeyi başka bir robotla dene. Tahminin tuttu mu, iyi bir yönergede neler olmalı? Yaz.</b>"
+     },
+     {
+      "tip": "yazi",
+      "satir": 5
+     }
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Bir işin basamaklarını sırasıyla yazabiliyorum.",
-  "Yönergeleri kısa ve açık yazabiliyorum.",
-  "Eksik adımları fark edebiliyorum."
+  "Bir işi adım adım ve sırayla yazabiliyorum.",
+  "Yönergemi deneyip eksiğini bulabiliyorum.",
+  "Belirsiz cümleyi açık hâle getirebiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci bir işin işlem basamaklarına ilişkin yönergeler yazar.",
   "materyal": [
-   "Etkinlik sayfası"
+   "Etkinlik sayfası",
+   "Öğrenci başına 3 boş A4 kâğıdı"
   ],
   "uygulama": [
-   "6. görevde robot yalnız söyleneni yapmalı; eksikler eğlenceli biçimde ortaya çıkar."
+   "1. görevde önce katlatın, sonra yazdırın. Eşlerden biri uçak yerine bildiği başka bir katlamayı (gemi, şapka) yazarsa iki robot da yönergeyi ilk kez duyar.",
+   "2. görevi denemeden önce tamamlatın.",
+   "3. görevde “Robot tahmin etmez.” kuralını hatırlatın.",
+   "4. görevde yeni robot, yönergeyi ilk kez duyan biri olsun."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Kendisinin bildiğini okurun da bildiğini sanır.",
+    "soru": "Bu cümleyi ilk kez duyan biri hangi köşeyi katlar?"
+   },
+   {
+    "yanilgi": "Bir cümleye birkaç işi sıkıştırır.",
+    "soru": "Robot önce hangisini yapacak?"
+   },
+   {
+    "yanilgi": "Adım sırasını önemsiz sayar.",
+    "soru": "3. adımı 1. adımdan önce okursan ne olur?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Resimli kartlara bakarak yazsın.",
-   "zengin": "Bir oyunun kurallarını yönerge olarak yazsın."
+   "destek": "Resimli kartların altına birer cümle yazsın.",
+   "zengin": "Bildiği bir oyunun kurallarını yönerge olarak yazıp denesin."
   },
-  "olcme": "Basamaklar sıralı ve eksiksiz mi?"
+  "olcme": "**3:** Adımlar tam ve sıralı; deneme sonucuna göre düzeltir. **2:** Sıralı yazar, bir iki eksiği kalır. **1:** Sırayı ya da eksik adımı destekle bulur."
  }
 }
