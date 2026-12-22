@@ -1,0 +1,2 @@
+const{Q}=require('./o.js');const fs=require('fs');const[f,...s]=process.argv.slice(2);const L=require('./'+f+'.js');const P=Object.fromEntries(Object.entries(L).filter(([k])=>!s.length||s.some(x=>k.includes(x))));
+Q.baski(P,__dirname+'/png').then(()=>{const k=Object.keys(P);for(let i=0;i<k.length;i+=6)require('child_process').execFileSync('python3',['temas.py',`t/${f}${i/6}.jpg`,'2',...k.slice(i,i+6).map(x=>`png/${x}.png`)])});

@@ -10,84 +10,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Batu, \"Ormanlar\" konulu yazısına başlamadan önce bu hazırlık çalışmasını yapmıştır.",
+   "kok": "Sevgi, “Gece Pazarı” başlıklı yazısı için pazarda dolaşırken not almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Batu'nun kullandığı tekniğin adını ve bu tekniği nasıl uyguladığını yazınız.",
-     "beklenen": "Kümeleme; konuyu ortaya yazıp ilgili fikirleri çevresindeki dallara bağlamış.",
-     "puan": 6
+     "kok": "<b>Sevgi'nin hangi yazmaya hazırlık yolunu kullandığını, notlardan iki kanıt göstererek yazınız.</b>",
+     "beklenen": "Gözlem yapmıştır. Kanıtlar: lambanın sallanması, satıcının sesi, mısır kokusu, ayağının altındaki ıslak taş gibi o anda gördüğü, duyduğu ayrıntılar (ikisi yeterlidir). Kısmi puan: Yolu doğru yazan 2 puan, notlardan aldığı her kanıt için 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gözlem yapmıştır. Kanıtlar: lambanın sallanması, satıcının sesi, mısır kokusu, ayağının altındaki ıslak taş gibi o anda gördüğü, duyduğu ayrıntılar (ikisi yeterlidir).",
+      "kismi": "Yolu doğru yazan 2 puan, notlardan aldığı her kanıt için 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Boş dal için bir fikir ve bu fikirle yazılabilecek paragrafın konusunu yazınız.",
-     "beklenen": "Örnek: Ormanların yararları; ormanların temiz hava sağlaması ve toprağı koruması.",
-     "puan": 6
+     "kok": "<b>Notlardaki iki ayrıntıyı kullanarak yazının ilk iki cümlesini yazınız.</b>",
+     "beklenen": "Örnek: “Tezgâhların üstünde sarı lambalar sallanıyordu. Közlenen mısırın kokusu bütün sokağı sarmıştı.” Notlardaki iki ayrıntının kullanıldığı, anlamlı iki cümle kabul edilir. Kısmi puan: Notlardan tek ayrıntı kullanılan ya da tek cümle yazılan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Tezgâhların üstünde sarı lambalar sallanıyordu. Közlenen mısırın kokusu bütün sokağı sarmıştı.” Notlardaki iki ayrıntının kullanıldığı, anlamlı iki cümle kabul edilir.",
+      "kismi": "Notlardan tek ayrıntı kullanılan ya da tek cümle yazılan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kümeleme; konuyu ortaya yazıp ilgili fikirleri çevresindeki dallara bağlamış.; b) Örnek: Ormanların yararları; ormanların temiz hava sağlaması ve toprağı koruması.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da teknik adı 3, uygulama 3; b'de fikir 3, paragraf konusu 3 puan.",
-    "sifir": "Teknik belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Kümeleme haritası: merkez Ormanlar; dallar: Ormandaki hayvanlar (ayı, sincap, baykuş), Ağaç türleri (çam, meşe, kayın), Orman yangınları (nedenleri, önlemler), bir dal boş (? ? ?).",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y2_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · yazma stratejisi ve tekniği seçme",
    "no": 1,
-   "gorsel": "gorseller/T6_Y2_OYSS_01.png"
+   "gorsel": "gorseller/T6_Y2_OYSS_01_v2.png",
+   "gorsel_islev": "Kanıtlar ve ayrıntılar yalnız defter notlarındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Melis, okulda yapılan fidan dikme etkinliğini okul gazetesine haber yapmak için bir 5N1K tablosu hazırlamış, bazı soruları yanıtlamıştır.",
+   "kok": "Mercan, mahalledeki bir olayı haber yapmak için altı soruyu yanıtlamaya başlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabloda yanıtlanmış ve yanıtlanmamış soruları yazınız.",
-     "beklenen": "Yanıtlı: Kim, Ne, Nasıl · Yanıtsız: Ne zaman, Nerede, Niçin",
-     "puan": 6
+     "kok": "<b>Mercan'ın yanıtlamadığı soruları belirleyiniz ve bu bilgileri kimden öğrenebileceğini yazınız.</b>",
+     "beklenen": "Yanıtlanmayan sorular: Nasıl? ve Niçin? Bu bilgileri olayı yaşayan fırıncıdan, itfaiye görevlisinden ya da olayı gören komşulardan öğrenebilir. Kısmi puan: Her doğru soru için 2 puan, uygun bir kişi yazan 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yanıtlanmayan sorular: Nasıl? ve Niçin? Bu bilgileri olayı yaşayan fırıncıdan, itfaiye görevlisinden ya da olayı gören komşulardan öğrenebilir.",
+      "kismi": "Her doğru soru için 2 puan, uygun bir kişi yazan 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Boş satırlar için etkinliğe uygun yanıtlar yazınız.",
-     "beklenen": "Üç yanıt; örnek: Ne zaman: 21 Mart Orman Haftası'nda · Nerede: okulun arka bahçesinde · Niçin: okulumuzu yeşillendirmek ve doğa sevgisi kazandırmak için",
-     "puan": 6
+     "kok": "<b>Tablodaki dört yanıtı kullanarak haberin giriş cümlesini yazınız.</b>",
+     "beklenen": "Örnek: “İtfaiye ekipleri salı sabahı Çınarlı Sokak'ta bacada kalan yavru kediyi kurtardı.” Dört bilginin de geçtiği bir ya da iki cümle kabul edilir. Kısmi puan: Cümlede geçen her doğru bilgi 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “İtfaiye ekipleri salı sabahı Çınarlı Sokak'ta bacada kalan yavru kediyi kurtardı.” Dört bilginin de geçtiği bir ya da iki cümle kabul edilir.",
+      "kismi": "Cümlede geçen her doğru bilgi 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yanıtlı: Kim, Ne, Nasıl · Yanıtsız: Ne zaman, Nerede, Niçin; b) Üç yanıt; örnek: Ne zaman: 21 Mart Orman Haftası'nda · Nerede: okulun arka bahçesinde · Niçin: okulumuzu yeşillendirmek ve doğa sevgisi kazandırmak için",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her soru 1; b'de her yanıt 2 puan.",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "5N1K tablosu: Kim? 6-A sınıfı öğrencileri; Ne? Fidan dikme etkinliği; Nasıl? Her öğrenci bir fidan dikti; Ne zaman?, Nerede?, Niçin? boş.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y2_OYSS_02",
    "ogrenme_ciktisi": "T.Y.6.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · yazma stratejisi ve tekniği seçme",
    "no": 2,
-   "gorsel": "gorseller/T6_Y2_OYSS_02.png"
+   "gorsel": "gorseller/T6_Y2_OYSS_02_v2.png",
+   "gorsel_islev": "Yanıtlanan ve boş kalan sorular yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +105,91 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ozan, pazar yerini betimlemek için beş duyuya ayrılmış bir tablo hazırlamış ve tablonun bir kısmını doldurmuştur.",
+   "kok": "Bir yazı yarışmasında öğrencilerden, bu fotoğraftaki eşyalardan birinin yerine kendilerini koyarak öykü yazmaları istenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki boş duyu satırları için pazar yerine uygun birer ayrıntı yazınız.",
-     "beklenen": "İşitme: satıcıların bağırışları · Koku: taze nane ve maydanoz kokusu · Dokunma: şeftalinin tüylü kabuğu",
-     "puan": 6
+     "kok": "<b>Bir eşya seçiniz ve bu eşyanın fotoğraftaki durumunu, onun duygusunu da belirterek yazınız.</b>",
+     "beklenen": "Örnek: Eski bavul; tozlu çatı katında unutulmuştur, yalnız ve kırgındır. Fotoğraftaki bir eşyanın (bavul, bebek arabası, gramofon, sallanan at) görünen durumuna uygun bir duygu yazılması beklenir. Kısmi puan: Eşyanın durumunu yazıp duygusunu belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Eski bavul; tozlu çatı katında unutulmuştur, yalnız ve kırgındır. Fotoğraftaki bir eşyanın (bavul, bebek arabası, gramofon, sallanan at) görünen durumuna uygun bir duygu yazılması beklenir.",
+      "kismi": "Eşyanın durumunu yazıp duygusunu belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tablodaki ayrıntıları kullanarak iki cümlelik bir betimleme yazınız.",
-     "beklenen": "Duyulara dayalı, en az üç duyuya yer veren iki cümle.",
-     "puan": 6
+     "kok": "<b>Öykünün ilk iki cümlesini bu eşyanın ağzından yazınız.</b>",
+     "beklenen": "Örnek: “Kapağımdaki toz, son yolculuğumdan bu yana hiç silinmedi. Bugün çatı kapısı açılınca yüreğim hop etti.” Eşyanın “ben” diyerek konuştuğu iki cümle kabul edilir. Kısmi puan: Eşyayı dışarıdan anlatan (“Bavul tozluydu.” gibi) iki cümle 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kapağımdaki toz, son yolculuğumdan bu yana hiç silinmedi. Bugün çatı kapısı açılınca yüreğim hop etti.” Eşyanın “ben” diyerek konuştuğu iki cümle kabul edilir.",
+      "kismi": "Eşyayı dışarıdan anlatan (“Bavul tozluydu.” gibi) iki cümle 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) İşitme: satıcıların bağırışları · Koku: taze nane ve maydanoz kokusu · Dokunma: şeftalinin tüylü kabuğu; b) Duyulara dayalı, en az üç duyuya yer veren iki cümle.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her satır 2; b'de her cümle 3 puan.",
-    "sifir": "Duyu ayrıntısı yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Beş duyu tablosu (pazar yeri): Görme: tezgâhlarda kıpkırmızı domatesler; Tat: satıcının ikram ettiği tatlı üzüm; İşitme, Koku, Dokunma satırları boş.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "elle SVG (cizimler/T6_Y2_OYSS_03.svg)"
    },
    "kod": "T6_Y2_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · yazma stratejisi ve tekniği seçme",
    "no": 3,
-   "gorsel": "gorseller/T6_Y2_OYSS_03.png"
+   "gorsel": "gorseller/T6_Y2_OYSS_03_v2.png",
+   "gorsel_islev": "Eşyalar ve durumları yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıftaki yazı türleri panosunda numaralı dört kart bulunmaktadır.",
+   "kok": "İki kardeş, köylerindeki “Yankı Kayası” hakkında birer yazı yazmak istemektedir. Kartlarda kardeşlerin amaçları ve seçtikleri yollar yer almaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartların gösterdiği türleri sırasıyla yazınız.",
-     "beklenen": "1 günlük, 2 mektup, 3 anı, 4 haber",
-     "puan": 5
+     "kok": "<b>Metehan'ın seçtiği yolun amacına uygun olup olmadığını gerekçesiyle değerlendiriniz.</b>",
+     "beklenen": "Uygun değildir. Metehan sesin neden yankılandığını açıklamak istemektedir; bu, bilimsel bilgi gerektirir. Aklına gelenleri durmadan yazması ona bu bilgiyi vermez. Kısmi puan: Uygun olmadığını söyleyip gerekçe göstermeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Uygun değildir. Metehan sesin neden yankılandığını açıklamak istemektedir; bu, bilimsel bilgi gerektirir. Aklına gelenleri durmadan yazması ona bu bilgiyi vermez.",
+      "kismi": "Uygun olmadığını söyleyip gerekçe göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "4. karttaki türü yazarken hangi tekniği seçerdiniz? Nedeniyle yazınız.",
-     "beklenen": "Örnek: 5N1K; olayın bütün yönlerini eksiksiz aktarmak için",
-     "puan": 6
+     "kok": "<b>Metehan ve Gökçe için amaçlarına uygun birer hazırlık yolu önererek nedenini yazınız.</b>",
+     "beklenen": "Metehan: Kaynak tarama ya da bir fen bilimleri öğretmeniyle görüşme; çünkü yankının nedenini güvenilir kaynaktan öğrenmelidir. Gökçe: Köyün yaşlılarıyla görüşme; çünkü efsaneyi onlar bilir. Amaca uygun başka yollar da kabul edilir. Kısmi puan: Her kardeş için uygun yol 1,5 puan, yolun nedeni 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Metehan: Kaynak tarama ya da bir fen bilimleri öğretmeniyle görüşme; çünkü yankının nedenini güvenilir kaynaktan öğrenmelidir. Gökçe: Köyün yaşlılarıyla görüşme; çünkü efsaneyi onlar bilir. Amaca uygun başka yollar da kabul edilir.",
+      "kismi": "Her kardeş için uygun yol 1,5 puan, yolun nedeni 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1 günlük, 2 mektup, 3 anı, 4 haber; b) Örnek: 5N1K; olayın bütün yönlerini eksiksiz aktarmak için",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b teknik 2, neden 4.",
-    "sifir": "Türler belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört numaralı kart: kilitli defter ve takvim yaprağı; zarf ve pul; fotoğraf panosu; gazete ve mikrofon.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y2_OYSS_04",
    "ogrenme_ciktisi": "T.Y.6.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · yazma stratejisi ve tekniği seçme",
    "no": 4,
-   "gorsel": "gorseller/T6_Y2_V04.png"
+   "gorsel": "gorseller/T6_Y2_OYSS_04_v2.png",
+   "gorsel_islev": "Amaçlar ve seçilen yollar yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Türkçemizin zenginliği\" konulu bir yazı yazacaksınız. Önce kümeleme, 5N1K, gözlem, serbest yazma ve kaynak tarama tekniklerinden birini seçerek hazırlığınızı yapınız. Ardından yazınızı yazınız. Yazınızın sonunda seçtiğiniz tekniği, neden seçtiğinizi ve tekniğin yazınıza katkısını iki üç cümleyle değerlendiriniz. Yazınız en az 8 cümle olsun.",
+   "kok": "Çevrenizdeki bir ustayı, esnafı ya da bir işi iyi yapan bir yakınınızı tanıtan bir yazı yazacaksınız. <b>Önce kümeleme, 5N1K, gözlem ya da görüşme sorusu hazırlama yollarından birini seçerek hazırlığınızı kâğıda yapınız; ardından üç paragraflık yazınızı yazınız.</b> Yazınızın altına, seçtiğiniz yolun yazınıza ne kazandırdığını iki cümleyle ekleyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Bir teknikle hazırlanmış, düzenli, en az 8 cümlelik yazı ve teknik seçiminin gerekçeli değerlendirmesi.",
+   "beklenen": "Seçilen yola uygun, dolu bir hazırlık çalışması; hazırlıktaki bilgilerin kullanıldığı giriş, gelişme ve sonuç paragrafları; yolun katkısını örnekle açıklayan iki cümle. Puanlama: hazırlık çalışması 14, hazırlığın yazıya yansıması 15, bölümler ve anlatım 12, katkı açıklaması 6, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Seçilen teknikle hazırlık 10; konuya uygun içerik 12; giriş-gelişme-sonuç düzeni 8; teknik seçimin nedeni 8; katkının değerlendirilmesi 7; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Hazırlıkta yalnız konu adı yazılmışsa o ölçütten 4 puan; yazıda hazırlıktaki bilgilerin tek biri kullanılmışsa yansıma ölçütünden 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_Y2_OYSS_05",
    "ogrenme_ciktisi": "T.Y.6.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · yazma stratejisi ve tekniği seçme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

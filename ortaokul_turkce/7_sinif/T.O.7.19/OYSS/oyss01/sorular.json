@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, \"Sonbahar\" kompozisyonundaki dört cümleyi söz sanatları etkinliği için ayırmıştır.",
+   "kok": "Bir belediye, parklara asacağı uyarı levhaları için dört yazı hazırlatmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her cümlede kullanılan söz sanatını yazınız ve sanatı gösteren sözcük ya da sözcük grubunu belirtiniz.",
-     "beklenen": "1: kişileştirme (rüzgârın kapıyı tıklatıp izin istemesi); 2: konuşturma (kedinin \"...alır mısın?\" demesi; kişileştirme de kabul); 3: benzetme (yapraklar – altın sikkeler – gibi); 4: abartma (burnun buz kesmesi, kulakların düşecek olması).",
-     "puan": 6
+     "kok": "<b>Levhalardaki üç söz sanatını, bulundukları levhanın numarasıyla yazınız.</b>",
+     "beklenen": "1: Konuşturma (çimen söz söylüyor; kişileştirme de kabul edilir). 2: Benzetme (ağaç gölgesi şemsiyeye benzetilmiş). 3: Abartma (bir kâğıdın bütün dağları kaplaması olanaksız). Kısmi puan: Her doğru sanat 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: Konuşturma (çimen söz söylüyor; kişileştirme de kabul edilir). 2: Benzetme (ağaç gölgesi şemsiyeye benzetilmiş). 3: Abartma (bir kâğıdın bütün dağları kaplaması olanaksız).",
+      "kismi": "Her doğru sanat 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Kış\" konusunda, benzetme ve kişileştirmeyi birlikte kullandığınız bir cümle yazınız ve iki sanatın cümlenizde nerede olduğunu gösteriniz.",
-     "beklenen": "Örn. \"Kar, pamuk gibi yumuşak elleriyle kasabanın çatılarını okşadı.\" Benzetme: pamuk gibi; kişileştirme: karın elleriyle okşaması.",
-     "puan": 6
+     "kok": "<b>Söz sanatı bulunmayan levhanın yazısını, kişileştirme kullanarak yeniden yazınız.</b>",
+     "beklenen": "4 numaralı levha. Örnek: “Çeşme de yorulur, işin bitince musluğunu kapat.” (Çeşmeye ya da suya insan özelliği veren başka yazılar da kabul edilir.) Kısmi puan: Levhayı doğru bulup kişileştirme içermeyen bir yazı yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "4 numaralı levha. Örnek: “Çeşme de yorulur, işin bitince musluğunu kapat.” (Çeşmeye ya da suya insan özelliği veren başka yazılar da kabul edilir.)",
+      "kismi": "Levhayı doğru bulup kişileştirme içermeyen bir yazı yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 kişileştirme, 2 konuşturma, 3 benzetme, 4 abartma; dayanaklarıyla. b) İki sanatı içeren, gösterilmiş cümle.",
-   "puanlama_anahtari": {
-    "tam": "a'da dört doğru sanat ve dayanak, b'de iki sanatı içeren cümle ve açıklaması: 12 puan.",
-    "kismi": "a: her cümle 1,5; b: her sanat 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört numaralı kompozisyon cümlesi: kişileştirme, konuşturma, benzetme, abartma.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O19_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O19_OYSS_01",
    "ogrenme_ciktisi": "T.O.7.19. Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · söz sanatları",
    "no": 1,
-   "gorsel": "gorseller/T7_O19_OYSS_01.png"
+   "gorsel": "gorseller/T7_O19_OYSS_01_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,33 +59,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"(I) Deniz, kıyıya fısıldadı: 'Yarın fırtına var, hazırlan.' (II) Babamın kolları demir gibi sağlamdı. (III) Bu kadar çok ödevle bin yıl uğraşsam bitiremem. (IV) Sokak lambası, geç kalan yolcuları sabırla bekliyordu.\"",
+   "kok": "Bir öğrenci, iki farklı yazarın aynı denizi anlattığı bölümleri yan yana koymuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her cümledeki söz sanatını yazınız.",
-     "beklenen": "I konuşturma, II benzetme, III abartma, IV kişileştirme",
-     "puan": 6
+     "kok": "<b>Her iki bölümdeki söz sanatını, onu gösteren sözle birlikte yazınız.</b>",
+     "beklenen": "1. bölüm: Kişileştirme; denizin kıyıyı “okşaması” ve “ninni mırıldanması”. 2. bölüm: Benzetme; dalgaların “at sürüsü gibi” koşması. Kısmi puan: Her doğru sanat 1,5 puan, onu gösteren söz 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. bölüm: Kişileştirme; denizin kıyıyı “okşaması” ve “ninni mırıldanması”. 2. bölüm: Benzetme; dalgaların “at sürüsü gibi” koşması.",
+      "kismi": "Her doğru sanat 1,5 puan, onu gösteren söz 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "II. cümledeki benzetmenin ögelerini yazınız.",
-     "beklenen": "Benzeyen: kollar; benzetilen: demir; edat: gibi; yön: sağlamlık",
-     "puan": 6
+     "kok": "<b>Bu sanatların, denizle ilgili uyandırdığı iki farklı duyguyu karşılaştırarak açıklayınız.</b>",
+     "beklenen": "1. bölümde deniz şefkatli bir insan gibidir, huzur ve güven uyandırır. 2. bölümde koşan at sürüsü gücü ve tehlikeyi düşündürür, ürperti ya da heyecan verir. Kısmi puan: Duygulardan yalnız birini metinle açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. bölümde deniz şefkatli bir insan gibidir, huzur ve güven uyandırır. 2. bölümde koşan at sürüsü gücü ve tehlikeyi düşündürür, ürperti ya da heyecan verir.",
+      "kismi": "Duygulardan yalnız birini metinle açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) I konuşturma, II benzetme, III abartma, IV kişileştirme; b) Benzeyen: kollar; benzetilen: demir; edat: gibi; yön: sağlamlık",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her cümle 1,5; b 6.",
-    "sifir": "Sanatlar belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_O19_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.19. Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · söz sanatları",
-   "no": 2
+   "no": 2,
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_O19_OYSS_02_v2.png",
+   "cizim": {
+    "tur": "kitap",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -89,41 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, okulun kayıp eşya kutusundaki iki eşyadan yola çıkarak bir yazma etkinliği hazırlamıştır.",
+   "kok": "Bir tiyatro topluluğu, terk edilmiş bir oyuncakçı vitrinini konu alan kısa bir oyun yazacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Eldiven ile şemsiye arasında geçen, en az iki konuşma cümlesinden oluşan kısa bir sahne yazınız.",
-     "beklenen": "Örn. Eldiven iç çekti: \"Eşimi kaybettiğimden beri ellerim hep üşüyor.\" Şemsiye kırık koluyla eldivene dokundu: \"Üzülme, ben de yağmurdan kaçamıyorum artık; belki sahiplerimiz bizi birlikte bulur.\"",
-     "puan": 6
+     "kok": "<b>Vitrindeki iki varlık arasında geçen, en az iki sözden oluşan bir konuşma yazınız.</b>",
+     "beklenen": "Örnek: “Tahta at: Kapının zili en son ne zaman çaldı? – Kurmalı ayı: Ben kurulduğum gün. Yayım gevşedi, ondan beri gün saymıyorum.” Kısmi puan: Tek varlığın tek sözünü yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Tahta at: Kapının zili en son ne zaman çaldı? – Kurmalı ayı: Ben kurulduğum gün. Yayım gevşedi, ondan beri gün saymıyorum.”",
+      "kismi": "Tek varlığın tek sözünü yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yazdığınız sahnede hangi söz sanatlarını kullandığınızı örnek göstererek açıklayınız. Sahnenize bir benzetme cümlesi ekleyiniz.",
-     "beklenen": "Konuşturma: eşyaların konuşması; kişileştirme: iç çekme, üzülme gibi insana özgü duygular. Benzetme örn. \"Kutunun içi, unutulmuş bir bekleme salonu gibiydi.\"",
-     "puan": 6
+     "kok": "<b>Bu konuşmaya, vitrinin tozunu ya da örümcek ağını anlatan bir benzetme ekleyip benzeyeni ve kendisine benzetileni belirtiniz.</b>",
+     "beklenen": "Örnek: “Toz, omuzlarımıza serilmiş gri bir şal gibiydi.” Benzeyen: toz; kendisine benzetilen: şal. Kısmi puan: Benzetme cümlesi 4 puan, ögeler 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Toz, omuzlarımıza serilmiş gri bir şal gibiydi.” Benzeyen: toz; kendisine benzetilen: şal.",
+      "kismi": "Benzetme cümlesi 4 puan, ögeler 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Eşyaların konuştuğu sahne. b) Konuşturma ve kişileştirme açıklaması, benzetme cümlesi.",
-   "puanlama_anahtari": {
-    "tam": "a'da en az iki konuşmalı uygun sahne, b'de iki sanatın açıklaması ve benzetme: 12 puan.",
-    "kismi": "a: konuşmalar 6; b: açıklama 3 + benzetme 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul kayıp eşya kutusu kartı: aylardır bekleyen kırmızı tek eldiven ve kolu kırık mavi şemsiye; sahne yazma yönergesi.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O19_OYSS_03.png"
+    "cizen": "elle SVG (cizimler/T7_O19_OYSS_03.svg)"
    },
    "kod": "T7_O19_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.19. Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · söz sanatları",
    "no": 3,
-   "gorsel": "gorseller/T7_O19_OYSS_03.png"
+   "gorsel": "gorseller/T7_O19_OYSS_03_v2.png",
+   "gorsel_islev": "Varlıklar ve ortam yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -131,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Burak, \"Deniz Feneri\" adlı şiirdeki söz sanatlarını sayıp grafiğe dökmüştür.",
+   "kok": "Bir dergi, okurlarından aynı fotoğrafa altyazı yazmalarını istemiş; gelen 50 altyazıdaki söz sanatlarını saymıştır. Her altyazıda tek sanat vardır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Şiirde toplam kaç söz sanatı kullanıldığını hesaplayınız. Kişileştirme ve konuşturmanın toplamının benzetmeyle karşılaştırmasını yapınız.",
-     "beklenen": "Toplam 6 + 4 + 3 + 1 = 14. Kişileştirme ve konuşturma toplamı 7'dir; benzetmeden (6) 1 fazladır.",
-     "puan": 6
+     "kok": "<b>En çok ve en az kullanılan sanatların sayıları arasındaki farkı bulunuz.</b>",
+     "beklenen": "En çok benzetme (22), en az konuşturma (5). Fark 17'dir. Kısmi puan: Sanatları doğru bulup farkı yazmayan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En çok benzetme (22), en az konuşturma (5). Fark 17'dir.",
+      "kismi": "Sanatları doğru bulup farkı yazmayan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Şiirde en az kullanılan sanatı belirleyiniz ve bu sanatla deniz fenerini anlatan bir dize yazınız.",
-     "beklenen": "Abartma. Örn. \"Fenerin ışığı okyanusun öbür ucundaki gemileri bile uyandırır.\"",
-     "puan": 6
+     "kok": "<b>En az kullanılan sanatla, “yağmurda bekleyen bir bisiklet” fotoğrafı için bir altyazı yazınız.</b>",
+     "beklenen": "Örnek: “Bisiklet, ‘Zilim ıslandı, sesimi duyuramıyorum.’ dedi.” (Bisiklete söz söyleten başka altyazılar da kabul edilir.) Kısmi puan: Bisikleti yalnız kişileştiren, söz söyletmeyen altyazı 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Bisiklet, ‘Zilim ıslandı, sesimi duyuramıyorum.’ dedi.” (Bisiklete söz söyleten başka altyazılar da kabul edilir.)",
+      "kismi": "Bisikleti yalnız kişileştiren, söz söyletmeyen altyazı 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 14; 7 > 6. b) Abartma; deniz feneriyle ilgili abartmalı dize.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru toplam ve karşılaştırma, b'de doğru sanat ve uygun dize: 12 puan.",
-    "kismi": "a: toplam 3 + karşılaştırma 3; b: sanat 2 + dize 4.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: \"Deniz Feneri\" şiirinde söz sanatları — benzetme 6, kişileştirme 4, konuşturma 3, abartma 1.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O19_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O19_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.19. Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · söz sanatları",
    "no": 4,
-   "gorsel": "gorseller/T7_O19_OYSS_04.png"
+   "gorsel": "gorseller/T7_O19_OYSS_04_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -173,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzun bahçesini ya da bir mevsimi anlatan kısa bir metin yazınız. Metninizde benzetme, kişileştirme, konuşturma ve abartma sanatlarının her birini en az bir kez kullanınız. Metnin altına her sanatı kullandığınız cümleyi yazıp hangi sanat olduğunu gerekçesiyle belirtiniz. Metniniz en az 8 cümle olsun.",
+   "kok": "Yıllardır aynı köşede duran bir posta kutusunu anlatan kısa bir öykü yazınız. <b>Öykünüzde benzetme, kişileştirme, konuşturma ve abartma sanatlarının her birini en az bir kez kullanınız.</b> Öykünüz en az sekiz cümle olsun. Metnin altına her sanatın geçtiği cümleyi yazıp neden o sanat olduğunu birer cümleyle açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dört söz sanatının kullanıldığı ve gerekçelendirildiği en az 8 cümlelik metin.",
+   "beklenen": "Posta kutusunun başından geçen, başı ve sonu olan bir olay; dört sanatın doğru kullanımı; açıklamalar. Örnek: Benzetme “Kutu, kırmızı bir nöbetçi gibiydi.”; kişileştirme “Yağmurda gözlerini yumdu.”; konuşturma “‘Bugün de kimse yazmadı.’ dedi.”; abartma “Bir mektubu bekleye bekleye köşede kök saldı.” Puanlama: dört sanat 24 (her biri 6), dört açıklama 12 (her biri 3), olay örgüsü 10, yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Dört sanatın doğru kullanımı (her biri 7) 28; gerekçeler (her biri 2) 8; tutarlılık ve akıcılık 6; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Metin yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Sanat kullanılmış ama adı yanlış yazılmışsa o sanattan 3 puan; sekiz cümleden kısa öyküde olay örgüsü ölçütünden 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T7_O19_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.19. Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · söz sanatları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

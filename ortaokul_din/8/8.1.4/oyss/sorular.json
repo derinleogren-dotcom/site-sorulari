@@ -24,36 +24,36 @@
     {
      "label": "a",
      "kok": "Şemadaki boş kutulara yanlış anlayışların adlarını yazınız.",
-     "beklenen": "Soldan sağa: alın yazısı, kara talih (baht), kısmetsizlik (her biri 2 puan).",
+     "beklenen": "Soldan sağa: alın yazısı, kara talih (kara baht), kısmetsizlik.",
      "puan": 6,
      "oy_no": "1.1.",
      "puanlama": {
       "tam": "1.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Soldan sağa: alın yazısı, kara talih (baht), kısmetsizlik (her biri 2 puan).",
-      "kismi": "1.1. KISMİ PUAN (HER DOĞRU ÖGE 2 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 2 puan verilir.",
+      "tam_cevap": "Soldan sağa: alın yazısı, kara talih (kara baht), kısmetsizlik.",
+      "kismi": "1.1. KISMİ PUAN (4 PUAN)\nHer doğru ad 2 puandır; iki kutuyu doğru dolduran cevap 4, bir kutuyu doğru dolduran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu anlayışların ortak yanlışlığını bir cümleyle açıklayınız.",
-     "beklenen": "Üçü de insanın iradesini ve çabasını yok sayıp sonuçları önceden belirlenmiş bir talihe bağlar. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "Bu üç anlayışın insanı hangi davranıştan uzaklaştırdığını bir örnekle açıklayınız.",
+     "beklenen": "Çaba göstermekten uzaklaştırır. Örneğin \"Kısmetim yok.\" diyen kişi iş başvurusu yapmayı bırakır.",
      "puan": 4,
      "oy_no": "1.2.",
      "puanlama": {
       "tam": "1.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Üçü de insanın iradesini ve çabasını yok sayıp sonuçları önceden belirlenmiş bir talihe bağlar. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN)\nDoğru yargıyı belirtip gerekçesini eksik ya da yüzeysel yazan öğrenciye verilir.",
+      "tam_cevap": "Çaba göstermekten uzaklaştırır. Örneğin \"Kısmetim yok.\" diyen kişi iş başvurusu yapmayı bırakır.",
+      "kismi": "1.2. KISMİ PUAN (2 PUAN)\nÇabayı ya da sorumluluğu yazıp örnek vermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Soldan sağa: alın yazısı, kara talih (baht), kısmetsizlik (her biri 2 puan).; b) Üçü de insanın iradesini ve çabasını yok sayıp sonuçları önceden belirlenmiş bir talihe bağlar. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Soldan sağa: alın yazısı, kara talih (kara baht), kısmetsizlik.; b) Çaba göstermekten uzaklaştırır. Örneğin \"Kısmetim yok.\" diyen kişi iş başvurusu yapmayı bırakır.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/1.svg",
    "cizim": {
     "tur": "kavram şeması",
@@ -62,7 +62,9 @@
    },
    "havuz_no": 1,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG14"
   },
   {
    "no": 2,
@@ -71,54 +73,59 @@
    "ogrenme_ciktisi": "8.1.4 Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
    "zorluk": "kolay",
    "oyss_kalip": "Görsel yorumlama",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir haber ajansı, depremden sonra aynı sokaktaki iki binanın fotoğrafını yayımladı. A binası yönetmeliğe uygun yapılmış, B binası ise denetimsiz yapılmıştır.",
+   "kok": "Sisli bir sabah aynı yoldan geçen üç sürücünün bilgileri trafik ekiplerince kaydedildi. Kaza yapan Vedat, “Sis çıktı, kaderimiz buymuş.” dedi.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki bina arasındaki farkı yazınız.",
-     "beklenen": "A binası ayakta ve sağlamdır; B binası yıkılmıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 3,
+     "kok": "Vedat'ı öteki iki sürücüden ayıran iki davranışı tablodan bularak yazınız.",
+     "beklenen": "Daha hızlı gitmesi (95 km/sa) ve öndeki araca daha yakın olması (10 m).",
+     "puan": 4,
      "oy_no": "2.1.",
      "puanlama": {
-      "tam": "2.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A binası ayakta ve sağlamdır; B binası yıkılmıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "2.1. KISMİ PUAN (1 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam": "2.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Daha hızlı gitmesi (95 km/sa) ve öndeki araca daha yakın olması (10 m).",
+      "kismi": "2.1. KISMİ PUAN (2 PUAN)\nİki davranıştan yalnız birini tablodaki değeriyle yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "B binasının sahibinin “Kaderimiz buymuş.” demesini kader inancı açısından değerlendiriniz.",
-     "beklenen": "Doğru değildir; bina denetimsiz yapılarak tedbir ihmal edilmiştir. İnsan, kendi ihmalinin sonuçlarını kadere yükleyemez. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 7,
+     "kok": "Vedat'ın sözünü, sisin üç sürücü için de aynı olduğunu dikkate alarak değerlendiriniz.",
+     "beklenen": "Doğru değildir. Sis herkes için aynıydı; hızını azaltıp mesafe bırakanlar kaza yapmadı. Vedat kendi ihmalinin sonucunu kadere yüklüyor.",
+     "puan": 6,
      "oy_no": "2.2.",
      "puanlama": {
-      "tam": "2.2. TAM PUAN (7 PUAN)",
-      "tam_cevap": "Doğru değildir; bina denetimsiz yapılarak tedbir ihmal edilmiştir. İnsan, kendi ihmalinin sonuçlarını kadere yükleyemez. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "2.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam": "2.2. TAM PUAN (6 PUAN)",
+      "tam_cevap": "Doğru değildir. Sis herkes için aynıydı; hızını azaltıp mesafe bırakanlar kaza yapmadı. Vedat kendi ihmalinin sonucunu kadere yüklüyor.",
+      "kismi": "2.2. KISMİ PUAN (3 PUAN)\n\"Doğru değildir\" deyip sürücüleri karşılaştırmayan ya da yalnız karşılaştırıp yargıya varmayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A binası ayakta ve sağlamdır; B binası yıkılmıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.; b) Doğru değildir; bina denetimsiz yapılarak tedbir ihmal edilmiştir. İnsan, kendi ihmalinin sonuçlarını kadere yükleyemez. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Daha hızlı gitmesi (95 km/sa) ve öndeki araca daha yakın olması (10 m).; b) Doğru değildir. Sis herkes için aynıydı; hızını azaltıp mesafe bırakanlar kaza yapmadı. Vedat kendi ihmalinin sonucunu kadere yüklüyor.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
-   "gorsel": "gorseller/2.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O02.svg",
    "cizim": {
-    "tur": "resim [D814_V01]",
-    "tarif": "",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hız ve mesafe değerleri yalnız tablodadır.",
     "durum": "cizildi"
    },
    "havuz_no": 2,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "siste araç kullanan sürücüler",
+   "gorsel_islev": "Hız ve mesafe değerleri yalnız tablodadır."
   },
   {
    "no": 3,
@@ -135,40 +142,42 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Ayette gaybı kimin bildiği belirtilmiştir? Yazınız.",
+     "kok": "Ayete göre gaybı kimin bildiğini yazınız.",
      "beklenen": "Yalnızca Allah.",
      "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
       "tam": "3.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Yalnızca Allah.",
-      "kismi": "3.1. Bu madde tek ve kesin cevaplı olduğundan kısmi puan verilmez.",
+      "kismi": "3.1. KISMİ PUAN\nBu maddede kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu ayetten hareketle toplumdaki iki yanlış uygulamaya örnek veriniz.",
-     "beklenen": "Örn. fala baktırmak, burç yorumlarına göre karar vermek, geleceği bildiğini iddia edenlere inanmak (her uygun örnek 3 puan). Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "Ayetle bağdaşmayan iki yaygın uygulamayı, neden bağdaşmadığını belirterek yazınız.",
+     "beklenen": "Fala baktırmak ve burç yorumuna göre karar vermek; ikisi de geleceğin insanlarca bilinebileceği iddiasına dayanır.",
      "puan": 6,
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Örn. fala baktırmak, burç yorumlarına göre karar vermek, geleceği bildiğini iddia edenlere inanmak (her uygun örnek 3 puan). Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "3.2. KISMİ PUAN (HER DOĞRU ÖGE 3 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 3 puan verilir.",
+      "tam_cevap": "Fala baktırmak ve burç yorumuna göre karar vermek; ikisi de geleceğin insanlarca bilinebileceği iddiasına dayanır.",
+      "kismi": "3.2. KISMİ PUAN (3 PUAN)\nBir uygulamayı nedeniyle ya da iki uygulamayı neden belirtmeden yazan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 9,
-   "beklenen": "a) Yalnızca Allah.; b) Örn. fala baktırmak, burç yorumlarına göre karar vermek, geleceği bildiğini iddia edenlere inanmak (her uygun örnek 3 puan). Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Yalnızca Allah.; b) Fala baktırmak ve burç yorumuna göre karar vermek; ikisi de geleceğin insanlarca bilinebileceği iddiasına dayanır.",
    "ilke": "Neml 65",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 3,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG3"
   },
   {
    "no": 4,
@@ -177,54 +186,72 @@
    "ogrenme_ciktisi": "8.1.4 Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
    "zorluk": "kolay",
    "oyss_kalip": "İşaretle + açıkla",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Rehberlik köşesinde, toplumda batıl inançlarla ilişkilendirilen dört nesnenin resmi kartlar hâlinde sergilendi.",
+   "kok": "Voleybol seçmelerine hazırlanan Pelin, internette bir ilan gördü ve “Antrenman yerine bunu mu alsam?” diye düşündü.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her kartın hangi batıl inançla ilişkilendirildiğini yazınız.",
-     "beklenen": "1: kara kedinin uğursuzluk getirmesi; 2: merdiven altından geçmenin uğursuzluk getirmesi; 3: kırık aynanın uğursuzluk getirmesi; 4: kahve falıyla geleceği öğrenme (her biri 2 puan).",
-     "puan": 8,
+     "kok": "İlandaki iddialardan kader inancıyla bağdaşmayan ikisini yazınız.",
+     "beklenen": "Taşın şans getireceği (sınavı, maçı kazandıracağı) ve taşın kazalardan koruyacağı.",
+     "puan": 4,
      "oy_no": "4.1.",
      "puanlama": {
-      "tam": "4.1. TAM PUAN (8 PUAN)",
-      "tam_cevap": "1: kara kedinin uğursuzluk getirmesi; 2: merdiven altından geçmenin uğursuzluk getirmesi; 3: kırık aynanın uğursuzluk getirmesi; 4: kahve falıyla geleceği öğrenme (her biri 2 puan).",
-      "kismi": "4.1. KISMİ PUAN (HER DOĞRU ÖGE 2 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 2 puan verilir.",
+      "tam": "4.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Taşın şans getireceği (sınavı, maçı kazandıracağı) ve taşın kazalardan koruyacağı.",
+      "kismi": "4.1. KISMİ PUAN (2 PUAN)\nİlandaki iddialardan yalnız birini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu inançların kader inancıyla neden bağdaşmadığını bir cümleyle açıklayınız.",
-     "beklenen": "Olayları Allah'ın koyduğu yasalar ve insanın iradesi değil, nesnelerin uğursuzluğu belirlemez; geleceği yalnızca Allah bilir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 3,
+     "kok": "Bu iddialardan birinin neden yanlış olduğunu açıklayınız.",
+     "beklenen": "Bir taşın sonucu değiştirme gücü yoktur; başarı insanın emeğiyle, korunma tedbirle ilgilidir ve sonuç Allah'ın takdirindedir.",
+     "puan": 4,
      "oy_no": "4.2.",
      "puanlama": {
-      "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Olayları Allah'ın koyduğu yasalar ve insanın iradesi değil, nesnelerin uğursuzluğu belirlemez; geleceği yalnızca Allah bilir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "4.2. KISMİ PUAN (1 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Bir taşın sonucu değiştirme gücü yoktur; başarı insanın emeğiyle, korunma tedbirle ilgilidir ve sonuç Allah'ın takdirindedir.",
+      "kismi": "4.2. KISMİ PUAN (2 PUAN)\n\"Batıl inançtır\" yazıp nedenini belirtmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Pelin'e, seçmelere doğru biçimde hazırlanması için bir öneri yazınız.",
+     "beklenen": "Eksik olduğu vuruşları düzenli çalışması, ardından sonucu Allah'a bırakması.",
+     "puan": 3,
+     "oy_no": "4.3.",
+     "puanlama": {
+      "tam": "4.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Eksik olduğu vuruşları düzenli çalışması, ardından sonucu Allah'a bırakması.",
+      "kismi": "4.3. KISMİ PUAN (1 PUAN)\n\"Çalışsın\" gibi, seçmelere özgü bir iş ya da güvenme belirtmeyen genel cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1: kara kedinin uğursuzluk getirmesi; 2: merdiven altından geçmenin uğursuzluk getirmesi; 3: kırık aynanın uğursuzluk getirmesi; 4: kahve falıyla geleceği öğrenme (her biri 2 puan).; b) Olayları Allah'ın koyduğu yasalar ve insanın iradesi değil, nesnelerin uğursuzluğu belirlemez; geleceği yalnızca Allah bilir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Taşın şans getireceği (sınavı, maçı kazandıracağı) ve taşın kazalardan koruyacağı.; b) Bir taşın sonucu değiştirme gücü yoktur; başarı insanın emeğiyle, korunma tedbirle ilgilidir ve sonuç Allah'ın takdirindedir.; c) Eksik olduğu vuruşları düzenli çalışması, ardından sonucu Allah'a bırakması.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
-   "gorsel": "gorseller/4.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O04.svg",
    "cizim": {
-    "tur": "resim [D814_V04]",
-    "tarif": "",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Satıcının iddiaları yalnız ilandadır.",
     "durum": "cizildi"
    },
    "havuz_no": 4,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "şans taşı ilanı",
+   "gorsel_islev": "Satıcının iddiaları yalnız ilandadır."
   },
   {
    "no": 5,
@@ -241,40 +268,42 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Bu davranışları “tedbir” ve “batıl inanç” olarak iki gruba ayırınız.",
-     "beklenen": "Tedbir: emniyet kemeri, deprem çantası, tesisat kontrolü. Batıl inanç: uğurlu kalem, nazar boncuğuyla korunacağını sanmak, burç yorumu (her doğru yerleştirme 1 puan).",
+     "kok": "Ailenin not ettiği davranışları “tedbir” ve “batıl inanç” olarak iki gruba ayırınız.",
+     "beklenen": "Tedbir: emniyet kemeri, deprem çantası, tesisat kontrolü. Batıl inanç: uğurlu kalem, nazar boncuğuyla kazadan korunacağını sanmak, burç yorumuna göre karar vermek.",
      "puan": 6,
      "oy_no": "5.1.",
      "puanlama": {
       "tam": "5.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Tedbir: emniyet kemeri, deprem çantası, tesisat kontrolü. Batıl inanç: uğurlu kalem, nazar boncuğuyla korunacağını sanmak, burç yorumu (her doğru yerleştirme 1 puan).",
-      "kismi": "5.1. KISMİ PUAN (HER DOĞRU ÖGE 1 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 1 puan verilir.",
+      "tam_cevap": "Tedbir: emniyet kemeri, deprem çantası, tesisat kontrolü. Batıl inanç: uğurlu kalem, nazar boncuğuyla kazadan korunacağını sanmak, burç yorumuna göre karar vermek.",
+      "kismi": "5.1. KISMİ PUAN (3 PUAN)\nHer doğru yerleştirme 1 puandır; üç davranışı doğru yerleştiren cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tedbir ile batıl inanç arasındaki farkı açıklayınız.",
-     "beklenen": "Tedbir, Allah'ın koyduğu yasalara uygun olarak zararı azaltmak için yapılan akla dayalı davranıştır; batıl inanç ise hiçbir gerçek dayanağı olmayan, sonuçları nesnelere ya da şansa bağlayan inanıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "Ayırırken kullandığınız ölçütü yazıp bu ölçütü listede olmayan bir davranışa uygulayınız.",
+     "beklenen": "Ölçüt: Davranış zararı gerçekten azaltıyor mu? Örneğin kask takmak darbeyi azalttığı için tedbirdir; at nalı asmak azaltmadığı için batıl inançtır.",
      "puan": 5,
      "oy_no": "5.2.",
      "puanlama": {
       "tam": "5.2. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Tedbir, Allah'ın koyduğu yasalara uygun olarak zararı azaltmak için yapılan akla dayalı davranıştır; batıl inanç ise hiçbir gerçek dayanağı olmayan, sonuçları nesnelere ya da şansa bağlayan inanıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "5.2. KISMİ PUAN (2 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam_cevap": "Ölçüt: Davranış zararı gerçekten azaltıyor mu? Örneğin kask takmak darbeyi azalttığı için tedbirdir; at nalı asmak azaltmadığı için batıl inançtır.",
+      "kismi": "5.2. KISMİ PUAN (2 PUAN)\nÖlçütü yazıp yeni bir davranışa uygulamayan ya da ölçütsüz örnek veren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Tedbir: emniyet kemeri, deprem çantası, tesisat kontrolü. Batıl inanç: uğurlu kalem, nazar boncuğuyla korunacağını sanmak, burç yorumu (her doğru yerleştirme 1 puan).; b) Tedbir, Allah'ın koyduğu yasalara uygun olarak zararı azaltmak için yapılan akla dayalı davranıştır; batıl inanç ise hiçbir gerçek dayanağı olmayan, sonuçları nesnelere ya da şansa bağlayan inanıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Tedbir: emniyet kemeri, deprem çantası, tesisat kontrolü. Batıl inanç: uğurlu kalem, nazar boncuğuyla kazadan korunacağını sanmak, burç yorumuna göre karar vermek.; b) Ölçüt: Davranış zararı gerçekten azaltıyor mu? Örneğin kask takmak darbeyi azalttığı için tedbirdir; at nalı asmak azaltmadığı için batıl inançtır.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 5,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG14"
   },
   {
    "no": 6,
@@ -283,48 +312,72 @@
    "ogrenme_ciktisi": "8.1.4 Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
    "zorluk": "orta",
    "oyss_kalip": "Öğrenci hatası + gerekçe",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Üç kez başvurduğu işe alınmayan Yasin, ağabeyine şöyle dedi:\n\n“Benim bahtım kara, hiçbir işte şansım yaver gitmez. Başvuru yapmayı bırakıyorum.”",
+   "kok": "Gençlik orkestrasına ikinci kez kabul edilmeyen Sevim, jüri kâğıdını okumadan “Kısmetim kapalı, kemanı bırakıyorum.” dedi.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yasin'in düşüncesindeki yanlışlığı belirtiniz.",
-     "beklenen": "Sonuçları kara bahta/talihe bağlaması ve çabasını bırakması yanlıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 5,
+     "kok": "Jüri kâğıdına göre Sevim'in ilk seçmeden bu yana geliştirdiği ve hâlâ eksik kalan yönünü yazınız.",
+     "beklenen": "Geliştirdiği: nota okuma (45'ten 80'e). Eksik kalan: ritim (50'den 52'ye).",
+     "puan": 4,
      "oy_no": "6.1.",
      "puanlama": {
-      "tam": "6.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Sonuçları kara bahta/talihe bağlaması ve çabasını bırakması yanlıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "6.1. KISMİ PUAN (2 PUAN)\nCevabın ana fikrini doğru verip açıklamasını eksik bırakan öğrenciye verilir.",
+      "tam": "6.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Geliştirdiği: nota okuma (45'ten 80'e). Eksik kalan: ritim (50'den 52'ye).",
+      "kismi": "6.1. KISMİ PUAN (2 PUAN)\nYönlerden yalnız birini puanlarıyla doğru belirleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yasin'e kader inancı açısından bir öneri yazınız.",
-     "beklenen": "Eksiklerini belirleyip kendini geliştirmesini, başvurmaya devam etmesini ve çabasından sonra Allah'a güvenmesini öneririm; insan ancak çalıştığına erişir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 7,
+     "kok": "Jüri kâğıdındaki bilgilerin “Kısmetim kapalı.” sözünü neden çürüttüğünü açıklayınız.",
+     "beklenen": "Çalıştığı yönde puanı yükselmiştir; demek ki sonucu kısmeti değil çabası etkilemektedir. Kabul edilmemesinin nedeni de bellidir: ritim eksikliği.",
+     "puan": 5,
      "oy_no": "6.2.",
      "puanlama": {
-      "tam": "6.2. TAM PUAN (7 PUAN)",
-      "tam_cevap": "Eksiklerini belirleyip kendini geliştirmesini, başvurmaya devam etmesini ve çabasından sonra Allah'a güvenmesini öneririm; insan ancak çalıştığına erişir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "6.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam": "6.2. TAM PUAN (5 PUAN)",
+      "tam_cevap": "Çalıştığı yönde puanı yükselmiştir; demek ki sonucu kısmeti değil çabası etkilemektedir. Kabul edilmemesinin nedeni de bellidir: ritim eksikliği.",
+      "kismi": "6.2. KISMİ PUAN (2 PUAN)\nSözün yanlış olduğunu yazıp puanlardaki değişmeyi kullanmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Sevim'e bir sonraki seçme için uygulanabilir bir öneri yazınız.",
+     "beklenen": "Her gün metronomla ritim çalışması, sonra sonucu Allah'a bırakması.",
+     "puan": 3,
+     "oy_no": "6.3.",
+     "puanlama": {
+      "tam": "6.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Her gün metronomla ritim çalışması, sonra sonucu Allah'a bırakması.",
+      "kismi": "6.3. KISMİ PUAN (1 PUAN)\nRitim eksikliğine değinmeyen genel bir çalışma önerisi 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sonuçları kara bahta/talihe bağlaması ve çabasını bırakması yanlıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.; b) Eksiklerini belirleyip kendini geliştirmesini, başvurmaya devam etmesini ve çabasından sonra Allah'a güvenmesini öneririm; insan ancak çalıştığına erişir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Geliştirdiği: nota okuma (45'ten 80'e). Eksik kalan: ritim (50'den 52'ye).; b) Çalıştığı yönde puanı yükselmiştir; demek ki sonucu kısmeti değil çabası etkilemektedir. Kabul edilmemesinin nedeni de bellidir: ritim eksikliği.; c) Her gün metronomla ritim çalışması, sonra sonucu Allah'a bırakması.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 6,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "keman seçmesi",
+   "gorsel_islev": "İki seçmenin puanları yalnız jüri kâğıdındadır.",
+   "gorsel": "gorseller/v3_O06.svg",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki seçmenin puanları yalnız jüri kâğıdındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 7,
@@ -337,50 +390,68 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İş güvenliği raporunda, bir inşaat firmasında yıllara göre baret kullanan işçi oranı ve iş kazası sayısı gösterilmiştir.",
+   "kok": "Bir baraj gölünde yıllara göre yaşanan boğulma olaylarının sayısı grafikte verilmiştir. 2023 yılının başında göle cankurtaran görevlendirilmiş ve tehlikeli bölgeler çevrilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki iki çizgi arasındaki ilişkiyi bir cümleyle yazınız.",
-     "beklenen": "Baret kullanım oranı arttıkça iş kazası sayısı azalmıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 4,
+     "kok": "2022 ve 2023 yıllarındaki olay sayılarını okuyup aradaki değişimi hesaplayınız.",
+     "beklenen": "2022'de 13, 2023'te 5; olay sayısı 8 azalmıştır.",
+     "puan": 3,
      "oy_no": "7.1.",
      "puanlama": {
-      "tam": "7.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Baret kullanım oranı arttıkça iş kazası sayısı azalmıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "7.1. KISMİ PUAN (2 PUAN)\nCevabın ana fikrini doğru verip açıklamasını eksik bırakan öğrenciye verilir.",
+      "tam": "7.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2022'de 13, 2023'te 5; olay sayısı 8 azalmıştır.",
+      "kismi": "7.1. KISMİ PUAN (1 PUAN)\nİki sayıyı doğru okuyup farkı yazmayan ya da yanlış hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu ilişkiyi, iş kazalarını kadere bağlayan bir kişiye açıklayınız.",
-     "beklenen": "İş kazalarının önemli bir kısmı tedbirsizlikten kaynaklanır; önlem alındığında kazalar azalır. İhmal kadere yüklenemez, insan tedbir almakla sorumludur. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 7,
+     "kok": "Bu değişimin olası nedenini, verilen bilgiye dayanarak yazınız.",
+     "beklenen": "2023 başında cankurtaran görevlendirilmesi ve tehlikeli bölgelerin çevrilmesi.",
+     "puan": 3,
      "oy_no": "7.2.",
      "puanlama": {
-      "tam": "7.2. TAM PUAN (7 PUAN)",
-      "tam_cevap": "İş kazalarının önemli bir kısmı tedbirsizlikten kaynaklanır; önlem alındığında kazalar azalır. İhmal kadere yüklenemez, insan tedbir almakla sorumludur. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "7.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam": "7.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2023 başında cankurtaran görevlendirilmesi ve tehlikeli bölgelerin çevrilmesi.",
+      "kismi": "7.2. KISMİ PUAN (1 PUAN)\nYalnız \"önlem alındı\" yazıp hangi önlem olduğunu belirtmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "“Boğulanların alnında böyle yazılıydı, önlem bir şeyi değiştirmez.” diyen birine grafikteki verilerle cevap yazınız.",
+     "beklenen": "Önlemlerden sonra olaylar 13'ten 5'e, sonra 3'e düşmüştür; önlem zararı azaltır. Kader, tedbiri bırakmanın gerekçesi değildir.",
+     "puan": 6,
+     "oy_no": "7.3.",
+     "puanlama": {
+      "tam": "7.3. TAM PUAN (6 PUAN)",
+      "tam_cevap": "Önlemlerden sonra olaylar 13'ten 5'e, sonra 3'e düşmüştür; önlem zararı azaltır. Kader, tedbiri bırakmanın gerekçesi değildir.",
+      "kismi": "7.3. KISMİ PUAN (3 PUAN)\nGörüşün yanlış olduğunu açıklayıp sayısal veri kullanmayan ya da yalnız veriyi aktaran cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 11,
-   "beklenen": "a) Baret kullanım oranı arttıkça iş kazası sayısı azalmıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.; b) İş kazalarının önemli bir kısmı tedbirsizlikten kaynaklanır; önlem alındığında kazalar azalır. İhmal kadere yüklenemez, insan tedbir almakla sorumludur. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "puan": 12,
+   "beklenen": "a) 2022'de 13, 2023'te 5; olay sayısı 8 azalmıştır.; b) 2023 başında cankurtaran görevlendirilmesi ve tehlikeli bölgelerin çevrilmesi.; c) Önlemlerden sonra olaylar 13'ten 5'e, sonra 3'e düşmüştür; önlem zararı azaltır. Kader, tedbiri bırakmanın gerekçesi değildir.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
-   "gorsel": "gorseller/7.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O07.svg",
    "cizim": {
-    "tur": "çizgi grafiği",
-    "tarif": "",
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yıllara göre olay sayıları yalnız grafiktedir.",
     "durum": "cizildi"
    },
    "havuz_no": 7,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "baraj gölünde boğulmalar",
+   "gorsel_islev": "Yıllara göre olay sayıları yalnız grafiktedir."
   },
   {
    "no": 8,
@@ -389,54 +460,59 @@
    "ogrenme_ciktisi": "8.1.4 Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
    "zorluk": "orta",
    "oyss_kalip": "Neden-sonuç",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yerel televizyon, aynı sağanak yağış sırasında iki evin görüntüsünü yayımladı. Ev 1 dere yatağına, Ev 2 yüksek bir yamaca yapılmıştır.",
+   "kok": "Lodoslu bir gecede sobadan sızan gazdan zehirlenen aile, komşuları sayesinde hastaneye ulaştı. Evin büyüğü “Yazılan başa gelir.” dedi. İtfaiye ertesi gün evde inceleme yaptı.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ev 1'in sular altında kalmasının nedenini yazınız.",
-     "beklenen": "Evin sel riski taşıyan dere yatağına yapılması. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "İtfaiye raporundan ailenin yerine getirmediği iki önlemi bulunuz.",
+     "beklenen": "Bacanın iki yıldır temizletilmemesi ve lodos uyarısına rağmen sobanın gece söndürülmemesi (gaz alarmı bulunmaması da kabul edilir).",
      "puan": 4,
      "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Evin sel riski taşıyan dere yatağına yapılması. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "8.1. KISMİ PUAN (2 PUAN)\nCevabın ana fikrini doğru verip açıklamasını eksik bırakan öğrenciye verilir.",
+      "tam_cevap": "Bacanın iki yıldır temizletilmemesi ve lodos uyarısına rağmen sobanın gece söndürülmemesi (gaz alarmı bulunmaması da kabul edilir).",
+      "kismi": "8.1. KISMİ PUAN (2 PUAN)\nRapordaki eksiklerden yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu durumu, Allah'ın evrende koyduğu yasalar ve insanın sorumluluğu ile ilişkilendirerek açıklayınız.",
-     "beklenen": "Yağış ve sel, Allah'ın koyduğu doğa yasalarına göre gerçekleşir. İnsan bu yasaları dikkate alarak ev yerini seçmekle sorumludur; bunu ihmal edip zararı kadere bağlamak yanlıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "Bu olayda doğa yasalarının payını ve insanın sorumluluğunu ayrı ayrı açıklayınız.",
+     "beklenen": "Lodosun bacayı geri tepmesi Allah'ın koyduğu doğa yasalarına göre olur, insan bunu durduramaz. Bacayı temizletmek ve sobayı söndürmek ise insanın elindedir; bunları yapmamak kadere yüklenemez.",
      "puan": 7,
      "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (7 PUAN)",
-      "tam_cevap": "Yağış ve sel, Allah'ın koyduğu doğa yasalarına göre gerçekleşir. İnsan bu yasaları dikkate alarak ev yerini seçmekle sorumludur; bunu ihmal edip zararı kadere bağlamak yanlıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "8.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam_cevap": "Lodosun bacayı geri tepmesi Allah'ın koyduğu doğa yasalarına göre olur, insan bunu durduramaz. Bacayı temizletmek ve sobayı söndürmek ise insanın elindedir; bunları yapmamak kadere yüklenemez.",
+      "kismi": "8.2. KISMİ PUAN (3 PUAN)\nYalnız doğa yasasını ya da yalnız insanın sorumluluğunu açıklayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Evin sel riski taşıyan dere yatağına yapılması. Bu anlamdaki farklı ifadeler de doğru kabul edilir.; b) Yağış ve sel, Allah'ın koyduğu doğa yasalarına göre gerçekleşir. İnsan bu yasaları dikkate alarak ev yerini seçmekle sorumludur; bunu ihmal edip zararı kadere bağlamak yanlıştır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Bacanın iki yıldır temizletilmemesi ve lodos uyarısına rağmen sobanın gece söndürülmemesi (gaz alarmı bulunmaması da kabul edilir).; b) Lodosun bacayı geri tepmesi Allah'ın koyduğu doğa yasalarına göre olur, insan bunu durduramaz. Bacayı temizletmek ve sobayı söndürmek ise insanın elindedir; bunları yapmamak kadere yüklenemez.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
-   "gorsel": "gorseller/8.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O08.svg",
    "cizim": {
-    "tur": "resim [D814_V03]",
-    "tarif": "",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Alınmayan önlemler yalnız rapordadır.",
     "durum": "cizildi"
    },
    "havuz_no": 8,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "lodos ve soba zehirlenmesi",
+   "gorsel_islev": "Alınmayan önlemler yalnız rapordadır."
   },
   {
    "no": 9,
@@ -454,39 +530,41 @@
     {
      "label": "a",
      "kok": "Hadiste insana önerilen iki adımı sırasıyla yazınız.",
-     "beklenen": "Önce tedbir almak (deveyi bağlamak), sonra Allah'a güvenmek (tevekkül) (her biri 2 puan).",
+     "beklenen": "Önce tedbir almak (deveyi bağlamak), sonra Allah'a güvenmek (tevekkül).",
      "puan": 4,
      "oy_no": "9.1.",
      "puanlama": {
       "tam": "9.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Önce tedbir almak (deveyi bağlamak), sonra Allah'a güvenmek (tevekkül) (her biri 2 puan).",
-      "kismi": "9.1. KISMİ PUAN (HER DOĞRU ÖGE 2 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 2 puan verilir.",
+      "tam_cevap": "Önce tedbir almak (deveyi bağlamak), sonra Allah'a güvenmek (tevekkül).",
+      "kismi": "9.1. KISMİ PUAN (2 PUAN)\nİki adımı ters sırayla ya da yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu hadisi, iş güvenliği önlemlerini almayan bir şantiye sorumlusunun tutumunu değerlendirmek için kullanınız.",
-     "beklenen": "Şantiye sorumlusu önce korkuluk, ağ, kask gibi önlemleri almalıdır; önlem almadan 'Allah korur' demek tevekkül değil ihmaldir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "İskeleye korkuluk taktırmayıp “Allah korur.” diyen bir şantiye sorumlusunun tutumunu bu hadise göre değerlendiriniz.",
+     "beklenen": "Sorumlu, hadisteki ilk adımı atlamıştır. Korkuluk, ağ ve kask gibi önlemler alınmadan Allah'a güvendiğini söylemek tevekkül değil ihmaldir.",
      "puan": 7,
      "oy_no": "9.2.",
      "puanlama": {
       "tam": "9.2. TAM PUAN (7 PUAN)",
-      "tam_cevap": "Şantiye sorumlusu önce korkuluk, ağ, kask gibi önlemleri almalıdır; önlem almadan 'Allah korur' demek tevekkül değil ihmaldir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "9.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam_cevap": "Sorumlu, hadisteki ilk adımı atlamıştır. Korkuluk, ağ ve kask gibi önlemler alınmadan Allah'a güvendiğini söylemek tevekkül değil ihmaldir.",
+      "kismi": "9.2. KISMİ PUAN (3 PUAN)\nTutumun yanlış olduğunu yazıp hadisteki hangi adımın atlandığını göstermeyen cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Önce tedbir almak (deveyi bağlamak), sonra Allah'a güvenmek (tevekkül) (her biri 2 puan).; b) Şantiye sorumlusu önce korkuluk, ağ, kask gibi önlemleri almalıdır; önlem almadan 'Allah korur' demek tevekkül değil ihmaldir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Önce tedbir almak (deveyi bağlamak), sonra Allah'a güvenmek (tevekkül).; b) Sorumlu, hadisteki ilk adımı atlamıştır. Korkuluk, ağ ve kask gibi önlemler alınmadan Allah'a güvendiğini söylemek tevekkül değil ihmaldir.",
    "ilke": "Tirmizî, Kıyâmet 60",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 9,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG14"
   },
   {
    "no": 10,
@@ -503,40 +581,55 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Bu adımları uygun bir sıraya koyunuz.",
-     "beklenen": "L – K – M ya da L – M – K (nedenlerin araştırılması ilk sırada olmalıdır).",
+     "kok": "Tahtadaki adımları uygun sıraya koyunuz.",
+     "beklenen": "L – K – M ya da L – M – K; nedenlerin araştırılması ilk sırada olmalıdır.",
      "puan": 4,
      "oy_no": "10.1.",
      "puanlama": {
       "tam": "10.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "L – K – M ya da L – M – K (nedenlerin araştırılması ilk sırada olmalıdır).",
-      "kismi": "10.1. KISMİ PUAN (2 PUAN)\nSıralamanın en az yarısı doğru konumdaysa ya da yalnızca ilk ve son öge doğruysa verilir.",
+      "tam_cevap": "L – K – M ya da L – M – K; nedenlerin araştırılması ilk sırada olmalıdır.",
+      "kismi": "10.1. KISMİ PUAN (2 PUAN)\nÜç adımı yazıp L'yi ortaya yerleştiren cevap 2 puan alır; L sondaysa puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kazanın ardından “Kaderde varmış.” deyip bu adımları atlamanın sonuçlarını açıklayınız.",
-     "beklenen": "Kazanın nedenleri öğrenilmez, hatalar düzeltilmez ve benzer kazalar tekrar yaşanabilir; sorumluluk kadere yüklenmiş olur. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 7,
+     "kok": "Nedenleri araştırma adımının neden ilk sırada olması gerektiğini yazınız.",
+     "beklenen": "Neyin eksik olduğu bilinmeden doğru önlem alınamaz ve doğru eğitim verilemez.",
+     "puan": 3,
      "oy_no": "10.2.",
      "puanlama": {
-      "tam": "10.2. TAM PUAN (7 PUAN)",
-      "tam_cevap": "Kazanın nedenleri öğrenilmez, hatalar düzeltilmez ve benzer kazalar tekrar yaşanabilir; sorumluluk kadere yüklenmiş olur. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "10.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam": "10.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Neyin eksik olduğu bilinmeden doğru önlem alınamaz ve doğru eğitim verilemez.",
+      "kismi": "10.2. KISMİ PUAN (1 PUAN)\nYalnız \"önemlidir\" yazıp öteki adımlarla ilişki kurmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "“Kaderde varmış.” deyip bu adımları atlayan bir fabrikada bir yıl içinde neler olabileceğini açıklayınız.",
+     "beklenen": "Kazanın nedeni sürer, eksikler giderilmez ve benzer kazalar yaşanabilir; kimse sorumluluk üstlenmemiş olur.",
+     "puan": 5,
+     "oy_no": "10.3.",
+     "puanlama": {
+      "tam": "10.3. TAM PUAN (5 PUAN)",
+      "tam_cevap": "Kazanın nedeni sürer, eksikler giderilmez ve benzer kazalar yaşanabilir; kimse sorumluluk üstlenmemiş olur.",
+      "kismi": "10.3. KISMİ PUAN (2 PUAN)\n\"Yine kaza olur\" yazıp atlanan adımlarla ilişkilendirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 11,
-   "beklenen": "a) L – K – M ya da L – M – K (nedenlerin araştırılması ilk sırada olmalıdır).; b) Kazanın nedenleri öğrenilmez, hatalar düzeltilmez ve benzer kazalar tekrar yaşanabilir; sorumluluk kadere yüklenmiş olur. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "puan": 12,
+   "beklenen": "a) L – K – M ya da L – M – K; nedenlerin araştırılması ilk sırada olmalıdır.; b) Neyin eksik olduğu bilinmeden doğru önlem alınamaz ve doğru eğitim verilemez.; c) Kazanın nedeni sürer, eksikler giderilmez ve benzer kazalar yaşanabilir; kimse sorumluluk üstlenmemiş olur.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 10,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG16"
   },
   {
    "no": 11,
@@ -553,40 +646,42 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Yanlış olan notların numaralarını yazınız.",
-     "beklenen": "2 ve 4 (her biri 2 puan).",
+     "kok": "Batuhan'ın notlarından yanlış olanların numaralarını belirleyiniz.",
+     "beklenen": "2 ve 4.",
      "puan": 4,
      "oy_no": "11.1.",
      "puanlama": {
       "tam": "11.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2 ve 4 (her biri 2 puan).",
-      "kismi": "11.1. KISMİ PUAN (HER DOĞRU ÖGE 2 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 2 puan verilir.",
+      "tam_cevap": "2 ve 4.",
+      "kismi": "11.1. KISMİ PUAN (2 PUAN)\nYanlış notlardan yalnız birini bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
      "kok": "Yanlış notları doğru biçimde yeniden yazınız.",
-     "beklenen": "2: Günlerin uğurlu ya da uğursuz olması söz konusu değildir; bu batıl bir inançtır. 4: Fal ile gelecek öğrenilemez; gaybı yalnızca Allah bilir (her düzeltme 4 puan). Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "beklenen": "2: Günler uğurlu ya da uğursuz olmaz; işlerin sonucu günle ilgili değildir. 4: Fal geleceği bildirmez; gaybı yalnızca Allah bilir.",
      "puan": 8,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (8 PUAN)",
-      "tam_cevap": "2: Günlerin uğurlu ya da uğursuz olması söz konusu değildir; bu batıl bir inançtır. 4: Fal ile gelecek öğrenilemez; gaybı yalnızca Allah bilir (her düzeltme 4 puan). Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "11.2. KISMİ PUAN (HER DOĞRU ÖGE 4 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 4 puan verilir.",
+      "tam_cevap": "2: Günler uğurlu ya da uğursuz olmaz; işlerin sonucu günle ilgili değildir. 4: Fal geleceği bildirmez; gaybı yalnızca Allah bilir.",
+      "kismi": "11.2. KISMİ PUAN (4 PUAN)\nİki nottan yalnız birini doğru düzelten cevap 4 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 2 ve 4 (her biri 2 puan).; b) 2: Günlerin uğurlu ya da uğursuz olması söz konusu değildir; bu batıl bir inançtır. 4: Fal ile gelecek öğrenilemez; gaybı yalnızca Allah bilir (her düzeltme 4 puan). Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) 2 ve 4.; b) 2: Günler uğurlu ya da uğursuz olmaz; işlerin sonucu günle ilgili değildir. 4: Fal geleceği bildirmez; gaybı yalnızca Allah bilir.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 11,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   },
   {
    "no": 12,
@@ -603,40 +698,42 @@
    "parts": [
     {
      "label": "a",
-     "kok": "İki ayetin insanın sorumluluğu hakkındaki ortak mesajını yazınız.",
-     "beklenen": "İnsanın başına gelenlerde kendi davranışlarının payı vardır; durumunu değiştirmek de insanın çabasına bağlıdır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "İki ayetin insanın sorumluluğu hakkındaki ortak mesajını, ayetlerden birer ifadeyle göstererek yazınız.",
+     "beklenen": "İnsanın başına gelenlerde kendi davranışının payı vardır: \"ellerinizle işledikleriniz\", \"kendi durumunu değiştirmedikçe\".",
      "puan": 5,
      "oy_no": "12.1.",
      "puanlama": {
       "tam": "12.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "İnsanın başına gelenlerde kendi davranışlarının payı vardır; durumunu değiştirmek de insanın çabasına bağlıdır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "12.1. KISMİ PUAN (2 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam_cevap": "İnsanın başına gelenlerde kendi davranışının payı vardır: \"ellerinizle işledikleriniz\", \"kendi durumunu değiştirmedikçe\".",
+      "kismi": "12.1. KISMİ PUAN (2 PUAN)\nOrtak mesajı yazıp ayetlerden ifade göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu ortak mesajın, kader ile ilgili yanlış anlayışlardan birini nasıl düzelttiğini bir örnekle açıklayınız.",
-     "beklenen": "Örn. iş kazasını ya da yıkılan binayı 'kader' diye açıklayan kişi, ayetlere göre ihmalinin payını görmeli ve tedbir alarak durumunu değiştirmelidir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "Her yıl taşan derenin yatağını temizlemeyen bir köyün “Kaderimiz böyle.” sözünü bu ayetlerle değerlendiriniz.",
+     "beklenen": "Köy, taşkında kendi ihmalinin payını görmelidir (I). Yatağı temizleyip önlem alarak durumunu değiştirmeye başlamalıdır (II).",
      "puan": 7,
      "oy_no": "12.2.",
      "puanlama": {
       "tam": "12.2. TAM PUAN (7 PUAN)",
-      "tam_cevap": "Örn. iş kazasını ya da yıkılan binayı 'kader' diye açıklayan kişi, ayetlere göre ihmalinin payını görmeli ve tedbir alarak durumunu değiştirmelidir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "12.2. KISMİ PUAN (3 PUAN)\nDoğru yargıyı belirtip gerekçesini eksik ya da yüzeysel yazan öğrenciye verilir.",
+      "tam_cevap": "Köy, taşkında kendi ihmalinin payını görmelidir (I). Yatağı temizleyip önlem alarak durumunu değiştirmeye başlamalıdır (II).",
+      "kismi": "12.2. KISMİ PUAN (3 PUAN)\nYalnız ihmali ya da yalnız durumu değiştirme gereğini bir ayetle ilişkilendiren cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 12,
-   "beklenen": "a) İnsanın başına gelenlerde kendi davranışlarının payı vardır; durumunu değiştirmek de insanın çabasına bağlıdır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.; b) Örn. iş kazasını ya da yıkılan binayı 'kader' diye açıklayan kişi, ayetlere göre ihmalinin payını görmeli ve tedbir alarak durumunu değiştirmelidir. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) İnsanın başına gelenlerde kendi davranışının payı vardır: \"ellerinizle işledikleriniz\", \"kendi durumunu değiştirmedikçe\".; b) Köy, taşkında kendi ihmalinin payını görmelidir (I). Yatağı temizleyip önlem alarak durumunu değiştirmeye başlamalıdır (II).",
    "ilke": "Şûrâ 30; Ra'd 11",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 12,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 13,
@@ -645,54 +742,59 @@
    "ogrenme_ciktisi": "8.1.4 Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
    "zorluk": "zor",
    "oyss_kalip": "Gerekçeli karar",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir drone, aynı vadideki iki köyün yamaçlarını görüntüledi. Köy A'nın yamacındaki ağaçlar kesilmiş, Köy B'nin yamacı ise ağaçlandırılmıştır. Köy A'da heyelan yaşanmıştır. Köy A'nın halkı yeni yerleşim yeri için iki öneri üzerinde düşünmektedir:\n\nÖneri 1: “Heyelan kaderimizdi; aynı yere evlerimizi yeniden yapalım.”\nÖneri 2: “Uzman görüşü alalım, yamacı ağaçlandıralım ve güvenli bir yerde yaşayalım.”",
+   "kok": "Bir parktaki asırlık çınarın dalı fırtınada kırıldı. Mahalle meclisine, bundan sonrası için üç öneri sunuldu. Uzman, ağacın sağlıklı olduğunu ama iki kuru dalın düşebileceğini bildirdi.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öneriyi seçerdiniz? Gerekçesiyle yazınız.",
-     "beklenen": "Öneri 2; çünkü tedbir almak ve doğa yasalarını dikkate almak insanın sorumluluğudur, heyelan riski azalır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "Hangi öneriyi seçeceğinizi, uzmanın görüşünü kullanarak gerekçesiyle yazınız.",
+     "beklenen": "2. öneri. Ağaç sağlıklı olduğu için kesmek gerekmez; kuru dalları budamak ve altını çevirmek tehlikeyi azaltır.",
      "puan": 6,
      "oy_no": "13.1.",
      "puanlama": {
       "tam": "13.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Öneri 2; çünkü tedbir almak ve doğa yasalarını dikkate almak insanın sorumluluğudur, heyelan riski azalır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "13.1. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam_cevap": "2. öneri. Ağaç sağlıklı olduğu için kesmek gerekmez; kuru dalları budamak ve altını çevirmek tehlikeyi azaltır.",
+      "kismi": "13.1. KISMİ PUAN (3 PUAN)\n2. öneriyi seçip uzmanın görüşüne dayanmayan bir gerekçe yazan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Öneri 1'deki düşüncenin hangi yanlış anlayışa dayandığını açıklayınız.",
-     "beklenen": "Tedbirsizlik sonucu yaşanan zararı kadere yükleme, kaderi çabasızlığa bahane etme anlayışına dayanır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "1. önerideki düşüncenin dayandığı yanlış anlayışı açıklayınız.",
+     "beklenen": "Olacakların önceden yazılı olduğunu ve önlemin işe yaramayacağını sanmaktadır; kaderi tedbirsizliğe gerekçe yapmaktadır.",
      "puan": 6,
      "oy_no": "13.2.",
      "puanlama": {
       "tam": "13.2. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Tedbirsizlik sonucu yaşanan zararı kadere yükleme, kaderi çabasızlığa bahane etme anlayışına dayanır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "13.2. KISMİ PUAN (3 PUAN)\nDoğru yargıyı belirtip gerekçesini eksik ya da yüzeysel yazan öğrenciye verilir.",
+      "tam_cevap": "Olacakların önceden yazılı olduğunu ve önlemin işe yaramayacağını sanmaktadır; kaderi tedbirsizliğe gerekçe yapmaktadır.",
+      "kismi": "13.2. KISMİ PUAN (3 PUAN)\n\"Alın yazısı\" adını yazıp tedbirle ilişkisini açıklamayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Öneri 2; çünkü tedbir almak ve doğa yasalarını dikkate almak insanın sorumluluğudur, heyelan riski azalır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.; b) Tedbirsizlik sonucu yaşanan zararı kadere yükleme, kaderi çabasızlığa bahane etme anlayışına dayanır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) 2. öneri. Ağaç sağlıklı olduğu için kesmek gerekmez; kuru dalları budamak ve altını çevirmek tehlikeyi azaltır.; b) Olacakların önceden yazılı olduğunu ve önlemin işe yaramayacağını sanmaktadır; kaderi tedbirsizliğe gerekçe yapmaktadır.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
-   "gorsel": "gorseller/13.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O13.svg",
    "cizim": {
-    "tur": "resim [D814_V06]",
-    "tarif": "",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Üç önerinin içeriği yalnız tablodadır.",
     "durum": "cizildi"
    },
    "havuz_no": 13,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "parktaki yaşlı çınar",
+   "gorsel_islev": "Üç önerinin içeriği yalnız tablodadır."
   },
   {
    "no": 14,
@@ -701,54 +803,59 @@
    "ogrenme_ciktisi": "8.1.4 Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular.",
    "zorluk": "zor",
    "oyss_kalip": "Karşılaştırma",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Rehberlik panosuna iki fotoğraf asıldı: İlki ters kapatılmış bir kahve fincanını, ikincisi takvim ve plan defterini göstermektedir. İkisi de “geleceğe yönelik” davranışları simgelemektedir.",
+   "kok": "Aynı caddedeki iki lokantanın müşterileri azaldı. Lokanta sahiplerinin yaptıkları ve üç ay sonraki durum tabloda verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki fotoğraftaki davranışları geleceğe bakış açısından karşılaştırınız.",
-     "beklenen": "I. görsel geleceği fal yoluyla bilmeye çalışmayı (batıl), II. görsel geleceğe plan yaparak hazırlanmayı (irade ve çaba) simgeler. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "İki lokanta sahibinin sorunun nedenine bakışını karşılaştırınız.",
+     "beklenen": "Hakkı Bey nedeni dükkânın uğursuzluğunda arıyor; Gönül Hanım müşterilere sorup gerçek nedeni bulmaya çalışıyor.",
      "puan": 6,
      "oy_no": "14.1.",
      "puanlama": {
       "tam": "14.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "I. görsel geleceği fal yoluyla bilmeye çalışmayı (batıl), II. görsel geleceğe plan yaparak hazırlanmayı (irade ve çaba) simgeler. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "14.1. KISMİ PUAN (3 PUAN)\nCevabın ana fikrini doğru verip açıklamasını eksik bırakan öğrenciye verilir.",
+      "tam_cevap": "Hakkı Bey nedeni dükkânın uğursuzluğunda arıyor; Gönül Hanım müşterilere sorup gerçek nedeni bulmaya çalışıyor.",
+      "kismi": "14.1. KISMİ PUAN (3 PUAN)\nYalnız bir lokanta sahibinin bakışını doğru açıklayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Plan yapmanın, geleceği bilmek anlamına gelip gelmediğini açıklayınız.",
-     "beklenen": "Gelmez; plan insanın iradesiyle hazırlanmasıdır, sonucu yine Allah bilir. İnsan plan yapar, çalışır ve sonucu Allah'a bırakır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+     "kok": "Hakkı Bey'in “Dükkânın yeri uğursuz.” sözünü çürüten bilgiyi tablodan bulup açıklayınız.",
+     "beklenen": "İki lokanta da aynı caddededir; Gönül Hanım'ın müşterisi 25'ten 60'a çıkmıştır. Sonucu yer değil, yapılan iş değiştirmiştir.",
      "puan": 6,
      "oy_no": "14.2.",
      "puanlama": {
       "tam": "14.2. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Gelmez; plan insanın iradesiyle hazırlanmasıdır, sonucu yine Allah bilir. İnsan plan yapar, çalışır ve sonucu Allah'a bırakır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "14.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
+      "tam_cevap": "İki lokanta da aynı caddededir; Gönül Hanım'ın müşterisi 25'ten 60'a çıkmıştır. Sonucu yer değil, yapılan iş değiştirmiştir.",
+      "kismi": "14.2. KISMİ PUAN (3 PUAN)\nMüşteri sayılarını yazıp aynı cadde ya da yapılan işle ilişki kurmayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 12,
-   "beklenen": "a) I. görsel geleceği fal yoluyla bilmeye çalışmayı (batıl), II. görsel geleceğe plan yaparak hazırlanmayı (irade ve çaba) simgeler. Bu anlamdaki farklı ifadeler de doğru kabul edilir.; b) Gelmez; plan insanın iradesiyle hazırlanmasıdır, sonucu yine Allah bilir. İnsan plan yapar, çalışır ve sonucu Allah'a bırakır. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "beklenen": "a) Hakkı Bey nedeni dükkânın uğursuzluğunda arıyor; Gönül Hanım müşterilere sorup gerçek nedeni bulmaya çalışıyor.; b) İki lokanta da aynı caddededir; Gönül Hanım'ın müşterisi 25'ten 60'a çıkmıştır. Sonucu yer değil, yapılan iş değiştirmiştir.",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
-   "gorsel": "gorseller/14.svg",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O14.svg",
    "cizim": {
-    "tur": "resim [D814_V10]",
-    "tarif": "",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yapılanlar ve müşteri sayıları yalnız tablodadır.",
     "durum": "cizildi"
    },
    "havuz_no": 14,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "müşterisi azalan iki lokanta",
+   "gorsel_islev": "Yapılanlar ve müşteri sayıları yalnız tablodadır."
   },
   {
    "no": 15,
@@ -765,53 +872,42 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Çevrenizde duyabileceğiniz, kader ile ilgili yanlış anlayış içeren iki söz yazınız.",
-     "beklenen": "Örn. 'Alnımda ne yazıyorsa o olur.', 'Kara bahtlıyım.', 'Kısmetim kapalı.', 'Kaza kaderde varmış.' (her uygun söz 2 puan).",
+     "kok": "Çevrenizde duyabileceğiniz, kaderle ilgili yanlış anlayış içeren iki söz yazınız.",
+     "beklenen": "\"Alnımda ne yazıyorsa o olur.\", \"Kara bahtlıyım.\", \"Kaza kaderde varmış.\" vb.",
      "puan": 4,
      "oy_no": "15.1.",
      "puanlama": {
       "tam": "15.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örn. 'Alnımda ne yazıyorsa o olur.', 'Kara bahtlıyım.', 'Kısmetim kapalı.', 'Kaza kaderde varmış.' (her uygun söz 2 puan).",
-      "kismi": "15.1. KISMİ PUAN (HER DOĞRU ÖGE 2 PUAN)\nİstenen ögelerden yalnızca bir kısmını doğru yazan öğrenciye her doğru öge için 2 puan verilir.",
+      "tam_cevap": "\"Alnımda ne yazıyorsa o olur.\", \"Kara bahtlıyım.\", \"Kaza kaderde varmış.\" vb.",
+      "kismi": "15.1. KISMİ PUAN (2 PUAN)\nYanlış anlayış içeren yalnız bir söz yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yazdığınız sözlerden birine, doğru kader anlayışıyla bir cevap yazınız.",
-     "beklenen": "Örn. 'Allah her şeyi bilir ama insanı zorlamaz; insan iradesiyle çalışır, tedbir alır, sonucu Allah'a bırakır.' Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 6,
+     "kok": "Yazdığınız sözlerden birini doğru anlayışa göre değiştirip okul gazetesi için üç cümlelik bir açıklama yazınız.",
+     "beklenen": "Örneğin: \"Kaza kaderde varmış demek yerine neyi ihmal ettiğime bakarım. Çünkü tedbir almak benim sorumluluğumdur. Elimden geleni yaptıktan sonra Allah'a güvenirim.\"",
+     "puan": 8,
      "oy_no": "15.2.",
      "puanlama": {
-      "tam": "15.2. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Örn. 'Allah her şeyi bilir ama insanı zorlamaz; insan iradesiyle çalışır, tedbir alır, sonucu Allah'a bırakır.' Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "15.2. KISMİ PUAN (3 PUAN)\nCevabın iki temel bileşeninden (yargı ile gerekçe ya da istenen iki öge) yalnızca birini doğru yazan öğrenciye verilir.",
-      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
-    },
-    {
-     "label": "c",
-     "kok": "Bu yanlış anlayışların kişinin hayatına olası bir olumsuz etkisini yazınız.",
-     "beklenen": "Örn. çalışmayı bırakmak, tedbir almamak, sorumluluk üstlenmemek, umutsuzluğa kapılmak. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-     "puan": 3,
-     "oy_no": "15.3.",
-     "puanlama": {
-      "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örn. çalışmayı bırakmak, tedbir almamak, sorumluluk üstlenmemek, umutsuzluğa kapılmak. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
-      "kismi": "15.3. KISMİ PUAN (1 PUAN)\nCevabın ana fikrini doğru verip açıklamasını eksik bırakan öğrenciye verilir.",
+      "tam": "15.2. TAM PUAN (8 PUAN)",
+      "tam_cevap": "Örneğin: \"Kaza kaderde varmış demek yerine neyi ihmal ettiğime bakarım. Çünkü tedbir almak benim sorumluluğumdur. Elimden geleni yaptıktan sonra Allah'a güvenirim.\"",
+      "kismi": "15.2. KISMİ PUAN (4 PUAN)\nSözü düzelten ama sorumluluk ya da tedbirle gerekçelendirmeyen cevap 4 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 13,
-   "beklenen": "a) Örn. 'Alnımda ne yazıyorsa o olur.', 'Kara bahtlıyım.', 'Kısmetim kapalı.', 'Kaza kaderde varmış.' (her uygun söz 2 puan).; b) Örn. 'Allah her şeyi bilir ama insanı zorlamaz; insan iradesiyle çalışır, tedbir alır, sonucu Allah'a bırakır.' Bu anlamdaki farklı ifadeler de doğru kabul edilir.; c) Örn. çalışmayı bırakmak, tedbir almamak, sorumluluk üstlenmemek, umutsuzluğa kapılmak. Bu anlamdaki farklı ifadeler de doğru kabul edilir.",
+   "puan": 12,
+   "beklenen": "a) \"Alnımda ne yazıyorsa o olur.\", \"Kara bahtlıyım.\", \"Kaza kaderde varmış.\" vb.; b) Örneğin: \"Kaza kaderde varmış demek yerine neyi ihmal ettiğime bakarım. Çünkü tedbir almak benim sorumluluğumdur. Elimden geleni yaptıktan sonra Allah'a güvenirim.\"",
    "ilke": "",
    "veri": "Bkz. alt maddeler",
    "sonuc": "Bkz. beklenen cevaplar",
-   "surum": 2,
+   "surum": 3,
    "havuz_no": 15,
    "havuz": "ana",
-   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak"
+   "kaynak": "Program 8.1.4 · Toplumda kader ve kaza ile ilgili yaygın olan yanlış anlayışları sorgular. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   }
  ]
 }

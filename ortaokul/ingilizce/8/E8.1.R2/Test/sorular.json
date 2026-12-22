@@ -30,12 +30,12 @@
    "veri": "'RSVP: Call Elif by Thursday.'",
    "sonuc": "Son yanıt günü perşembe.",
    "celdiriciler": {
-    "B": "Parti günü; yanıt günü değil.",
-    "C": "Partinin başlama saati.",
-    "D": "Parti tarihi."
+    "B": "Partinin yapılacağı günü yanıtın son günü sanır.",
+    "C": "Partinin başlama saatini yanıt zamanı sanır.",
+    "D": "Parti tarihini RSVP satırındaki son günle karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "belge",
@@ -43,7 +43,8 @@
     "tarif": "Doğum günü davetiyesi: tarih, saat, adres, getirilecek şey, RSVP perşembe.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -68,12 +69,12 @@
    "veri": "'If it rains, we will meet at Can's house.'",
    "sonuc": "Yağmurda Can'ın evinde buluşacaklar.",
    "celdiriciler": {
-    "A": "İptal yok; yer değişiyor.",
-    "B": "Erteleme yok.",
-    "D": "Okul geçmiyor."
+    "A": "'Rainy day?' sorusunu iptal duyurusu sanır; davetiyede yer değişiyor.",
+    "B": "Yağmurda günün değişeceğini düşünür; davetiyede erteleme yok.",
+    "D": "Uçurtma notunu yağmurlu gün planıyla birleştirir; okuldan söz edilmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/02.png",
    "cizim": {
     "tur": "belge",
@@ -81,7 +82,8 @@
     "tarif": "Piknik davetiyesi: park, tarih, yiyecek, getirilecekler, yağmur durumunda Can'ın evi.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -106,20 +108,21 @@
    "veri": "'having a movie night at home', 'parents are going out', 'my dad will drive everyone home'.",
    "sonuc": "I ve III doğru.",
    "celdiriciler": {
-    "A": "III: 'My dad will drive everyone home' — eve dönüş sorunu yok.",
-    "C": "'My parents are going out' II'yi yanlışlar.",
-    "D": "II metinle çelişir."
+    "A": "Defne'nin babasının herkesi eve bırakacağını görmez, III'ü yanlış sayar.",
+    "C": "'My parents are going out' cümlesini evde olacaklar diye anlar.",
+    "D": "Eve bırakma bilgisini görür ama anne babanın dışarı çıktığını atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/03.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "E-posta penceresi; gönderen Defne.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Film gecesinin bilgileri yalnız e-postadadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Film gecesinin bilgileri yalnız e-postadadır."
   },
   {
    "no": 4,
@@ -144,12 +147,12 @@
    "veri": "Sol: Can 14, cuma, Can'ın evi; sağ: Mr. Demir, perşembe, okul bahçesi, şarkı getir.",
    "sonuc": "Veda partisine şarkı getirilecek.",
    "celdiriciler": {
-    "A": "Doğum günü Can'ın evinde.",
-    "B": "Mr. Demir için veda partisi.",
-    "C": "Veda partisi perşembe."
+    "A": "Veda partisinin yeri olan okulu doğum gününün yeri sanır.",
+    "B": "İki kartı karıştırıp Mr. Demir'in ayrılmasını doğum günü sanır.",
+    "C": "Yalnız ilk karttaki günü okuyup iki partiye birden uygular."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "belge",
@@ -157,7 +160,8 @@
     "tarif": "İki davetiye kartı: Can'ın doğum günü (cuma, ev) ve Mr. Demir'in veda partisi (perşembe, okul bahçesi, şarkı).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -195,7 +199,8 @@
     "tarif": "Yılmaz ailesinin yeni ev davetiyesi (apartman ikonu, Lale Sokak, cumartesi 16.00).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 6,
@@ -220,12 +225,12 @@
    "veri": "'Sign up with Ms. Kaya by Monday.'",
    "sonuc": "Pazartesiye kadar kayıt.",
    "celdiriciler": {
-    "B": "Okul salonu gösterinin yeri; pazartesi kayıt son günü.",
-    "C": "Afişte resim getirme tarihi yok.",
-    "D": "Cuma gösteri günü."
+    "B": "Kayıt gününü (pazartesi) gösterinin yeriyle birleştirir.",
+    "C": "Cuma günkü resim getirme notunu ilk adım sanır; önce kayıt gerekir.",
+    "D": "Gösteri günü olan cumayı Ms. Kaya'yla konuşma günü sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/06.png",
    "cizim": {
     "tur": "belge",
@@ -233,7 +238,8 @@
     "tarif": "Yetenek gösterisi afişi: etkinlik türleri, tarih/yer, Ms. Kaya'ya pazartesiye kadar kayıt, ressamlara not.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -258,12 +264,12 @@
    "veri": "14 Mart: futbol maçı 10.00-14.00; piknik 11.00-15.00 ile çakışıyor.",
    "sonuc": "O gün futbol maçı var.",
    "celdiriciler": {
-    "A": "Parti 13 Mart cumartesi.",
-    "B": "Kitap kulübü 24 Mart çarşamba.",
-    "C": "14 Mart pazar."
+    "A": "13 Mart cumartesi satırını okur; piknik ertesi gündür.",
+    "B": "24 Mart satırındaki kitap kulübünü 14 Mart'a taşır.",
+    "C": "14 Mart'ın pazar olduğunu görmeyip okul günü sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/07.png",
    "cizim": {
     "tur": "tablo",
@@ -271,7 +277,8 @@
     "tarif": "Can'ın mart takvimi: tarih + plan satırları.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -292,16 +299,16 @@
     "Can is going to buy a new phone."
    ],
    "cevap": "B",
-   "ilke": "Ret mesajı + düşünce balonundaki kitaplar + 'Good luck' → sınav.",
-   "veri": "Ali: müzeye davet; Can: 'Sorry, I can't. I have to study.'; Ali: 'Oh, OK. Good luck!'",
+   "ilke": "Ret gerekçesi ile masadaki not birleştirilince iyi dileğin nedeni anlaşılır.",
+   "veri": "Ali müzeye çağırıyor; Can 'I have to study all weekend' diyor; notta 'Monday 9 a.m.: ENGLISH EXAM' yazıyor.",
    "sonuc": "Can ders çalışacak; Ali sınavı için iyi dilekte bulunuyor.",
    "celdiriciler": {
-    "A": "Can daveti reddetti.",
-    "C": "Mesajlarda maç yok.",
-    "D": "İlgisiz."
+    "A": "Ali'nin davet ettiği yeri Can'ın gideceği yer sanır.",
+    "C": "'Good luck' ifadesini yalnız maçlarda söylenir sanıp maç uydurur.",
+    "D": "Telefon görselinden bir alışveriş planı çıkarır; mesajlarda böyle bir plan yok."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "belge",
@@ -309,7 +316,8 @@
     "tarif": "Ali–Can mesajlaşması ve Can'ın hafta sonu notu (pazartesi İngilizce sınavı).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -322,32 +330,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can finds this card in his school bag. It is from his friend Emre.\n\n**Which of the following is correct according to Emre's card?**",
+   "kok": "Defne got an invitation from a sports club on Monday. On Tuesday, the club sent her an e-mail about a mistake in the invitation.\n\n**Which information about the Judo Day is correct now?**",
    "secenekler": [
-    "It is Emre's birthday on Sunday.",
-    "Can doesn't want to go to the party.",
-    "Emre's sister doesn't know about the party.",
-    "The party is on Saturday."
+    "It starts at 10 a.m. in the City Sports Hall.",
+    "It starts at 8 a.m. in the City Sports Hall.",
+    "It starts at noon in the City Sports Hall.",
+    "It starts at noon in a different sports hall."
    ],
    "cevap": "C",
-   "ilke": "'surprise' ve 'don't tell her' sürprizi gösterir.",
-   "veri": "Sürpriz parti, pazar 14.00.",
-   "sonuc": "Kız kardeşi partiyi bilmiyor.",
+   "ilke": "Düzeltme metni yalnız belirttiği bilgiyi değiştirir; ötekiler ilk davetiyedeki gibi kalır.",
+   "veri": "Davet: 10.00, City Sports Hall. Düzeltme: iki saat sonra, yer aynı, giysi değişti.",
+   "sonuc": "10.00 + 2 saat = 12.00 (noon); yer City Sports Hall.",
    "celdiriciler": {
-    "A": "Doğum günü kız kardeşinin.",
-    "B": "Balonda gülen yüz ve pasta var.",
-    "D": "Parti pazar."
+    "A": "Yalnız ilk davetiyeyi okur, düzeltme e-postasını hesaba katmaz.",
+    "B": "'Two hours later' ifadesini iki saat erken diye anlar.",
+    "D": "Salon kapalı bilgisini yer değişikliği sanır; 'the place is the same' yazıyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/09.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.png",
    "cizim": {
     "tur": "belge",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Emre'nin sürpriz parti kartı (kız kardeşinin 10. yaşı, pazar 14.00).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İlk bilgiler ve düzeltme yalnız iki belgededir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "judo günü daveti ve düzeltme e-postası",
+   "gorsel_islev": "İlk bilgiler ve düzeltme yalnız iki belgededir."
   },
   {
    "no": 10,
@@ -368,16 +379,16 @@
     "D"
    ],
    "cevap": "D",
-   "ilke": "'board and pieces' satranç tahtası ve taşlarıdır.",
-   "veri": "D davetiyesinde satranç simgesi.",
-   "sonuc": "Satranç turnuvası (D).",
+   "ilke": "'Board and pieces' satranç tahtası ile taşlarıdır; 'winner' ve 'medal' bir yarışmayı gösterir.",
+   "veri": "D kartı: Chess Tournament, cumartesi, en iyi oyuncuya ödül.",
+   "sonuc": "Kerem'in anlattığı davet D'dir.",
    "celdiriciler": {
-    "A": "Doğum günü; tahta ve taş yok.",
-    "B": "Piknik; takım oyunu ve tahta yok.",
-    "C": "Konser; müzik dinlenir."
+    "A": "Cumartesi gününe bakıp ilk kartı seçer; doğum gününde taş ve tahta gerekmez.",
+    "B": "'Bring' sözcüğünü pikniğe getirilecek yiyecekle eşler.",
+    "C": "Yarışma ve madalya ipucunu atlayıp konserdeki müzikle ilgi kurar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/10.png",
    "cizim": {
     "tur": "resim",
@@ -385,7 +396,8 @@
     "tarif": "4 küçük davetiye.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -394,36 +406,39 @@
    "ogrenme_ciktisi": "E8.1.R2 Students will be able to understand short and simple invitation letters, cards and e-mails.",
    "beceri": "davetiyeden yer çıkarma",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The class president sends a message about the end-of-year party: \"Our class party will be outside this year. We'll play a football match on a real pitch with goals, and then we'll eat pizza there. See you!\"\n\n**Which of the places in pictures I–III will the party be in?**",
+   "kok": "Class 8/C students are all 13 years old. They get this e-mail from the school museum: \"You are invited to our Old Toys Evening! Please bring one toy which is older than you. It mustn't be electric. Write your name on the toy before you come.\" The table shows the toys of four students.\n\n**Who is ready for the evening?**",
    "secenekler": [
-    "I",
-    "III",
-    "II",
-    "I and III"
+    "Ali",
+    "Kerem",
+    "Ece",
+    "Selin"
    ],
    "cevap": "B",
-   "ilke": "'outside' + 'play football' → spor sahası.",
-   "veri": "Dışarıda, futbol, çimen.",
-   "sonuc": "III.",
+   "ilke": "E-postadaki üç koşul (13 yaşından eski, elektrikli değil, adı yazılı) birlikte aranır.",
+   "veri": "Ali: pilli. Ece: 5 yıllık. Selin: ad yok. Kerem: 35 yıllık tahta tren, adı yazılı.",
+   "sonuc": "Üç koşulu da sağlayan öğrenci Kerem'dir.",
    "celdiriciler": {
-    "A": "Balonlu salon içeride.",
-    "C": "Parkta kale ve saha yok.",
-    "D": "Parti dışarıda; salon olamaz."
+    "A": "Yaşı ve etiketi uygun bulur, robotun pille çalıştığını atlar.",
+    "C": "Bebeğin elektrikli olmadığına bakar, Ece'den yeni olduğunu görmez.",
+    "D": "Oyuncağın eski olduğunu görür, üzerinde ad yazmadığını atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/11.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T11.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "3 parti yeri.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Oyuncakların özellikleri yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "eski oyuncaklar akşamı",
+   "gorsel_islev": "Oyuncakların özellikleri yalnız tablodadır."
   },
   {
    "no": 12,
@@ -448,12 +463,12 @@
    "veri": "'Return this part by Wednesday.'",
    "sonuc": "Doldurup çarşambaya kadar geri vermek.",
    "celdiriciler": {
-    "B": "Alt bölüm çarşambaya kadar geri verilir.",
-    "C": "Üst kısım parti bilgisi.",
-    "D": "Ad yazılacak yer alt bölümde."
+    "B": "Partide istenen havlu gibi kartın da havuza getirileceğini düşünür.",
+    "C": "Koparılacak parçanın misafirde kalacağını sanır; oysa yanıt geri verilir.",
+    "D": "İsim ve yanıt boşluğunun kartın üst bölümünde olduğunu sanır."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/12.png",
    "cizim": {
     "tur": "belge",
@@ -461,7 +476,8 @@
     "tarif": "Koparmalı havuz partisi davetiyesi: üst bilgiler, kesme çizgisi, alt yanıt bölümü (çarşambaya kadar geri ver).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 13,
@@ -470,36 +486,39 @@
    "ogrenme_ciktisi": "E8.1.R2 Students will be able to understand short and simple invitation letters, cards and e-mails.",
    "beceri": "tablodan sayma",
    "zorluk": "zor",
-   "uyaran": "tablo",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece invited three friends to four events this month. She wrote their answers in a table.\n\n**According to the table, who accepted only two invitations?**",
+   "kok": "Mert writes an invitation letter to Mr. Kaya, a scientist. His teacher reads it and says, \"It's very kind, but Mr. Kaya can't come with this information. You must add one important thing.\"\n\n**Which sentence should Mert add to his letter?**",
    "secenekler": [
-    "Can",
-    "Elif",
-    "All of them",
-    "Emre"
+    "We will start at two in the afternoon.",
+    "We need your answer before Tuesday.",
+    "You will see the projects of our class.",
+    "You will find us in the school gym."
    ],
    "cevap": "D",
-   "ilke": "Her sütundaki tikler sayılır.",
-   "veri": "Can: ✓✗✓✓ = 3; Elif: ✓✓✗✓ = 3; Emre: ✗✓✗✓ = 2.",
-   "sonuc": "Emre.",
+   "ilke": "Bir davette olay, gün, saat ve yer bulunmalıdır; yazılanlar işaretlenince eksik olan ortaya çıkar.",
+   "veri": "Mektupta var: bilim şenliği, 12 proje, çarşamba 14.00, pazartesiye kadar yanıt. Yer yok.",
+   "sonuc": "Eksik bilgi yerdir; D cümlesi eklenmelidir.",
    "celdiriciler": {
-    "A": "Can 3 daveti kabul etti.",
-    "B": "Elif 3 daveti kabul etti.",
-    "C": "Yalnız Emre 2."
+    "A": "Mektuptaki '2 p.m.' bilgisini başka sözlerle yineler.",
+    "B": "Yanıtın son günü 'by Monday' diye zaten yazıyor.",
+    "C": "Şenlikte projelerin gösterileceği mektupta var."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/13.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T13.png",
    "cizim": {
-    "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "4 etkinlik (yazılı) × Can, Elif, Emre tik/çarpı tablosu.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi bilgilerin verildiği yalnız mektuptan görülür.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "bilim şenliğine resmî konuk",
+   "gorsel_islev": "Hangi bilgilerin verildiği yalnız mektuptan görülür."
   },
   {
    "no": 14,
@@ -524,12 +543,12 @@
    "veri": "Elif (pizza partisi) ve Emre (maç daveti) mavi = okunmamış.",
    "sonuc": "İki davet e-postası açılmamış.",
    "celdiriciler": {
-    "A": "Defne teşekkür ediyor.",
-    "B": "Can'ınki proje hakkında.",
-    "D": "Elif'in e-postası okunmamış (mavi)."
+    "A": "Defne'nin partiye geldiği için teşekkür ettiğini davet sanır.",
+    "B": "Emre'nin konu satırını Can'ın satırıyla karıştırır.",
+    "D": "Elif'in e-postasının pazartesi geldiğini görür, NEW işaretini atlar."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/14.png",
    "cizim": {
     "tur": "tablo",
@@ -537,7 +556,8 @@
     "tarif": "Gelen kutusu tablosu: gönderen, konu, gün, durum (NEW/read); okunmamışlar vurgulu.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -546,36 +566,39 @@
    "ogrenme_ciktisi": "E8.1.R2 Students will be able to understand short and simple invitation letters, cards and e-mails.",
    "beceri": "grafik yorumlama",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece's class got four invitations last month. Ece made a graph to show how many students said yes to each one.\n\n**Which of the following is correct according to the graph?**",
+   "kok": "The head of the school is writing a formal invitation letter to the mayor of the town. The first sentence is missing.\n\n**Which sentence is the most suitable for the beginning of the letter?**",
    "secenekler": [
-    "More students accepted the chess tournament than the football match.",
-    "The concert was the most popular invitation.",
-    "Nine students went to the football match.",
-    "Fewer students accepted the party than the chess tournament."
+    "We would like to invite you to our Children's Day festival.",
+    "Hey, why don't you come along to our Children's Day festival?",
+    "Thank you very much for inviting us to your festival in the town.",
+    "We are really sorry that you couldn't come to our festival."
    ],
    "cevap": "A",
-   "ilke": "Çubuklar karşılaştırılır.",
-   "veri": "Parti 9, maç 6, konser 4, satranç 7.",
-   "sonuc": "7 > 6.",
+   "ilke": "Cümle hem mektubun amacına (davet) hem de alıcıya uygun resmî dile uymalıdır.",
+   "veri": "Alıcı belediye başkanı, 'Yours sincerely' resmî kapanıştır; şenlik henüz yapılmadı.",
+   "sonuc": "Resmî davet kalıbı 'We would like to invite you' uygundur.",
    "celdiriciler": {
-    "B": "Konser en az kabul edilen (4).",
-    "C": "Maç 6.",
-    "D": "Parti 9 > satranç 7."
+    "B": "Daveti doğru bulur ama 'Hey' gibi arkadaş dilini resmî mektupta kullanır.",
+    "C": "Davet eden ile davet edileni karıştırır; daveti okul yapıyor.",
+    "D": "Şenliği geçmiş sanır; mektup gelecekteki bir gün için yazılmış."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı sütun grafiği, etiketli: party 9, football 6, concert 4, chess 7.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Mektubun dili, zamanı ve alıcısı yalnız belgeden anlaşılır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "belediye başkanına resmî davet",
+   "gorsel_islev": "Mektubun dili, zamanı ve alıcısı yalnız belgeden anlaşılır."
   },
   {
    "no": 16,
@@ -600,12 +623,13 @@
    "veri": "'arrive at 7:30 because Ayşe will come home at 8'",
    "sonuc": "Ayşe'den önce orada olmak için.",
    "celdiriciler": {
-    "A": "Parti 8'de başlıyor.",
-    "C": "Mavi giymek ayrı bir istek.",
-    "D": "Ayşe partiyi bilmiyor (sürpriz)."
+    "A": "8'i partinin bitiş saati sanır; Ayşe 8'de eve gelecek.",
+    "C": "Mavi giyme isteğini erken gelmenin nedeni sanır.",
+    "D": "'Surprise' sözcüğünü atlar; Ayşe partiden habersizdir."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -613,29 +637,40 @@
    "tip": "Davet türü",
    "ogrenme_ciktisi": "E8.1.R2 Students will be able to understand short and simple invitation letters, cards and e-mails.",
    "beceri": "metin türü",
-   "zorluk": "kolay",
-   "uyaran": "metin",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mr. and Mrs. Kaya find a white card with gold letters in their post box:\n\"Dear Mr. and Mrs. Kaya, We are happy to invite you to the wedding of our daughter Selin and Burak on 5 June at 7 p.m. at Lale Garden.\"\n\n**What is the card in the post box?**",
+   "kok": "Selin and Burak sent an invitation card to their aunt in Trabzon. This is the aunt's answer.\n\n**What did Selin and Burak invite their aunt to?**",
    "secenekler": [
-    "a birthday card",
-    "a thank-you note",
-    "a school announcement",
-    "a wedding invitation"
+    "their graduation",
+    "their new flat",
+    "their concert",
+    "their wedding"
    ],
    "cevap": "D",
-   "ilke": "Metin türü, amacından ve anahtar sözcüğünden (wedding, invite) anlaşılır.",
-   "veri": "'invite you to the wedding'",
-   "sonuc": "Düğün davetiyesi.",
+   "ilke": "Yanıt mektubundaki ipuçları birleştirilerek davetin konusu bulunur.",
+   "veri": "'your white dress', 'dance with you', 'a long and happy life together' bir çiftin düğününü anlatır.",
+   "sonuc": "Teyze düğüne davet edilmiştir.",
    "celdiriciler": {
-    "A": "Doğum günü geçmiyor.",
-    "B": "Teşekkür değil, davet.",
-    "C": "Okul değil, aile daveti."
+    "A": "'Beautiful day' ve giysi ipucunu mezuniyetle eşler; 'life together' sözünü atlar.",
+    "B": "'New life' ifadesini yeni bir eve taşınma sanır.",
+    "C": "Dans ve müzik sözlerinden bir gösteriye davet çıkarır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "davete gelen teşekkür mektubu",
+   "gorsel_islev": "Davetin konusuna götüren ipuçları yalnız mektuptadır.",
+   "gorsel": "gorseller/v3_T17.png",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Davetin konusuna götüren ipuçları yalnız mektuptadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 18,
@@ -643,29 +678,40 @@
    "tip": "Sözcük · RSVP",
    "ogrenme_ciktisi": "E8.1.R2 Students will be able to understand short and simple invitation letters, cards and e-mails.",
    "beceri": "davetiye kalıbı",
-   "zorluk": "kolay",
-   "uyaran": "metin",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Deniz got a party invitation from her friend. At the bottom of the card, it says: \"Please RSVP by 10 May.\"\n\n**What should Deniz do according to this note?**",
+   "kok": "Kerem is 13 years old. He wants to go to the school breakfast with his mother, his father and his 8-year-old sister. They read this e-mail from the school.\n\n**How much will Kerem's family pay for the breakfast?**",
    "secenekler": [
-    "Come to the party on 10 May.",
-    "Tell the host if they can come by 10 May.",
-    "Bring a present on 10 May.",
-    "Send an invitation to the host."
+    "120 liras",
+    "180 liras",
+    "240 liras",
+    "60 liras"
    ],
    "cevap": "B",
-   "ilke": "RSVP = davete yanıt verme ricası.",
-   "veri": "'RSVP by 10 May'",
-   "sonuc": "10 Mayıs'a kadar gelip gelmeyeceğini bildirmek.",
+   "ilke": "E-postadaki yaş koşulu her aile üyesine ayrı ayrı uygulanır.",
+   "veri": "12 yaşından küçükler ücretsiz: kız kardeş (8) ödemez. Anne, baba ve Kerem (13) öder: 3 × 60 = 180.",
+   "sonuc": "Aile 180 lira öder.",
    "celdiriciler": {
-    "A": "10 Mayıs yanıt son günü, parti günü değil.",
-    "C": "Hediye istenmiyor.",
-    "D": "Davet eden ev sahibi."
+    "A": "Yalnız anne ile babayı sayar; Kerem'i de ücretsiz çocuk sanır.",
+    "C": "Dört kişinin de ödeyeceğini düşünür, küçük kardeşin ücretsiz olduğunu atlar.",
+    "D": "Kişi başı ücreti bütün ailenin ödeyeceği tutar sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "aile kahvaltısı ücreti",
+   "gorsel_islev": "Ücret ve yaş koşulu yalnız e-postadadır.",
+   "gorsel": "gorseller/v3_T18.png",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Ücret ve yaş koşulu yalnız e-postadadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 19,
@@ -678,24 +724,25 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Ms. Aydın gives her students a note about the class trip:\n\"Our class trip to the zoo is on Friday. The bus leaves at 8 a.m. sharp. Students must bring a permission form signed by their parents. Lunch is not included, so bring your own food. Students must also pay 50 TL for the trip.\"\n\n**Which of the following do the students NOT have to bring according to the note?**",
+   "kok": "Ms. Aydın gives her students a note about the class trip:\n\"Our class trip to the zoo is on Friday. The bus leaves at 8 a.m. sharp. Please bring the permission form with your parents' signature and 50 liras for the ticket. We'll have lunch at the zoo café, and the school will pay for it. It will be hot, so don't forget your hat.\"\n\n**Which of the following do the students <u>NOT</u> have to bring?**",
    "secenekler": [
-    "a signed permission form",
-    "their own food",
-    "a camera",
-    "50 TL"
+    "a signed form",
+    "50 liras",
+    "food for lunch",
+    "a hat"
    ],
    "cevap": "C",
-   "ilke": "Metinde açıkça istenenler ile istenmeyen ayırt edilir.",
-   "veri": "İstenenler: izin formu, yiyecek, 50 TL.",
-   "sonuc": "Fotoğraf makinesi istenmiyor.",
+   "ilke": "Notta istenen eşyalar ile okulun sağladığı şeyler ayrılır.",
+   "veri": "İstenenler: imzalı izin formu, 50 lira, şapka. Öğle yemeğini okul ödüyor.",
+   "sonuc": "Öğrencilerin yiyecek getirmesi gerekmiyor.",
    "celdiriciler": {
-    "A": "Zorunlu.",
-    "B": "Öğle yemeği dahil değil; getirilmeli.",
-    "D": "Gezi ücreti."
+    "A": "'Signature' ile 'signed' sözcüklerini eşleyemez; form isteniyor.",
+    "B": "Okulun ödediği öğle yemeğini bilet parasıyla karıştırır.",
+    "D": "'Don't forget' ifadesini 'gerek yok' diye anlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -710,22 +757,23 @@
    "kok_tipi": "olumlu",
    "kok": "Zeynep got two invitations for Friday and wants to go to both of them.\nInvitation A: \"Movie night at Can's house. Starts at 8 p.m. Bring some snacks!\"\nInvitation B: \"Board game evening at Elif's house. 5–7 p.m.\"\n\n**Can Zeynep go to both events, according to the invitations?**",
    "secenekler": [
-    "Yes, because the board games finish before the movie night starts.",
+    "Yes, because one finishes before the other starts.",
     "No, because both events start at the same time.",
-    "No, because they are on different days.",
-    "Yes, because both events are at Elif's house."
+    "No, because the two events are on different days.",
+    "Yes, because both events are at the same house."
    ],
    "cevap": "A",
-   "ilke": "İki davetin saat ve yerleri karşılaştırılır.",
-   "veri": "B 5–7, A 8'de başlıyor.",
-   "sonuc": "İkisine de gidebilir.",
+   "ilke": "İki etkinliğe birden gidebilmek için saatlerin çakışmaması gerekir.",
+   "veri": "Oyun akşamı 5–7 arasında, film gecesi 8'de başlıyor; ikisi de cuma.",
+   "sonuc": "Oyunlar filmden önce bittiği için Zeynep ikisine de gidebilir.",
    "celdiriciler": {
-    "B": "Biri 5'te, diğeri 8'de başlıyor.",
-    "C": "İkisi de cuma.",
-    "D": "Film gecesi Can'ın evinde."
+    "B": "Aynı akşam oldukları için saatlere bakmadan çakıştırır; biri 5'te, öteki 8'de başlar.",
+    "C": "İki davetin de cuma günü için olduğunu kökte kaçırır.",
+    "D": "Film gecesinin yerini Elif'in evi sanır; iki ev farklıdır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   }
  ]
 }

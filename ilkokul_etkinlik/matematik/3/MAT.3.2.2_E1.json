@@ -3,18 +3,25 @@
  "sinif": 3,
  "kod": "MAT.3.2.2",
  "no": "18",
+ "etk_sinifi": "E6",
  "bicim": "bireysel",
  "sure": "2 ders saati",
  "kazanim": "Toplama ve çıkarma işlemlerini çözümleyebilme",
- "baslik": "Topla, Çıkar, Kontrol Et",
+ "baslik": "İşlem Atölyesi",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Toplamayı yap. Eldeyi kutuya yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V01.png",
-    "gyuk": 34,
+    "ikon": "grup",
+    "yonerge": "256 ve 137’yi bloklarla kur, birleştir. Kaç birlik topladığını ve onları neyle değiştirdiğini yaz.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V02.png",
+    "gyuk": 56,
+    "kirp": [
+     0,
+     0,
+     0.55,
+     1
+    ],
     "alt": [
      {
       "tip": "kutular",
@@ -33,180 +40,129 @@
        }
       ]
      }
-    ]
+    ],
+    "satir": 2,
+    "cevap": "393. 6 + 7 = 13 birlik; 10 birlik 1 onlukla değişir, 3 birlik kalır."
    },
    {
     "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Bloklarla göster: 13 birlik nasıl 1 onluk 3 birlik oldu? Açıkla.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V02.png",
-    "gyuk": 30,
-    "satir": 1,
-    "cevap": "10 birlik 1 onluk yapar; 3 birlik kalır."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Çıkarmayı yap.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V04.png",
-    "genislik": "yarim",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "256"
-         }
-        ],
-        "ok": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Şerit modelinde boş parça kaç?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V07.png",
-    "genislik": "yarim",
-    "gyuk": 26,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         "645",
-         "−",
-         "318",
-         "=",
-         {
-          "cevap": "327"
-         }
-        ],
-        "ok": false
-       }
-      ]
-     }
-    ]
+    "ikon": "grup",
+    "yonerge": "Şimdi 503’ten 247 çıkar. Bloklarla dene, hiç onluk yokken ne yaptığını yaz.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V04.png",
+    "gyuk": 60,
+    "satir": 2,
+    "cevap": "256. 1 yüzlük 10 onluğa, 1 onluk 10 birliğe bozulur: 4 yüzlük, 9 onluk, 13 birlik."
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Yusuf 352 − 127 = 235 bulmuş. Hatasını bul, doğrusunu yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V05.png",
-    "gyuk": 32,
+    "ikon": "dusun",
+    "yonerge": "Yusuf çıkarmada yanılmış. Doğru sonucu bul, toplama yaparak denetle ve hatasını yaz.",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V05.png",
+    "gyuk": 44,
+    "kirp": [
+     0.04,
+     0.15,
+     0.55,
+     1
+    ],
     "alt": [
      {
       "tip": "kutular",
       "satirlar": [
        {
+        "on": "Doğrusu:",
         "degerler": [
          {
           "cevap": "225"
          }
         ],
-        "ok": false,
-        "on": "Doğrusu:"
-       }
-      ]
-     }
-    ],
-    "satir": 1,
-    "cevap": "Onluk bozarken onlar basamağını 1 azaltmayı unutmuş; 225."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Çıkarmanın sonucunu toplama ile kontrol et.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V09.png",
-    "gyuk": 24,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
+        "ok": false
+       },
        {
+        "on": "Denetleme:",
         "degerler": [
-         "237",
+         {
+          "cevap": "225"
+         },
          "+",
-         "286",
+         "127",
          "=",
          {
-          "cevap": "523"
+          "cevap": "352"
          }
         ],
         "ok": false
        }
-      ]
+      ],
+      "yan": true
      }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Kutulara gelen rakamları bul.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V06.png",
-    "genislik": "yarim",
-    "gyuk": 26,
-    "cevap": "446 + 235 = 681"
+    ],
+    "satir": 2,
+    "cevap": "225; 225 + 127 = 352. Onluk bozunca onlar basamağını 1 azaltmamış."
    },
    {
     "tip": "gorsel",
     "ikon": "yaz",
-    "yonerge": "Üç sınıfın kitaplarını topla.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V11.png",
-    "genislik": "yarim",
-    "gyuk": 30,
+    "yonerge": "Tabloda üç sınıfın kitap sayısı var. Hem toplama hem çıkarma gerektiren bir problem yaz, arkadaşına çözdür.",
+    "rozet": "İkili",
+    "gorsel": "gorseller/matematik_ilk/3/MAT.3.2.2/MAT.3.2.2_V11.png",
+    "gyuk": 36,
     "alt": [
      {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "739"
-         }
-        ],
-        "ok": false
-       }
-      ]
+      "tip": "yazi",
+      "satir": 3,
+      "cevap": ""
+     },
+     {
+      "tip": "cizim",
+      "yuk": 30,
+      "etiket": "Arkadaşımın çözümü"
      }
-    ]
+    ],
+    "cevap": "Örnek: Kırmızı ve mavi sınıfın kitapları birlikte, yeşil sınıfınkinden kaç fazladır? 245 + 318 = 563; 563 − 176 = 387."
    },
    {
     "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Toplama ve çıkarma gerektiren bir problem yaz. Arkadaşına çözdür.",
-    "satir": 3,
-    "cevap": "Öğrenciye göre değişir."
+    "ikon": "dusun",
+    "yonerge": "<b>Çıkış bileti:</b> Onluk bozmayı bugün gelmeyen bir arkadaşına nasıl anlatırsın?",
+    "satir": 2,
+    "cevap": "Örnek: Birlik yetmezse bir onluğu 10 birliğe çeviririm, onlukları 1 azaltırım."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Eldeli toplama yaparım.",
-  "Onluk bozarak çıkarma yaparım.",
-  "Çıkarmayı toplamayla kontrol ederim."
+  "Eldeli toplamayı bloklarla açıklarım.",
+  "Onluk ve yüzlük bozarak çıkarırım.",
+  "Sonucumu ters işlemle denetlerim."
  ],
  "ogretmen": {
-  "amac": "Öğrenci üç basamaklı sayılarla eldeli toplama ve onluk bozarak çıkarma yapar, işlemleri basamak modelleriyle açıklar ve kontrol eder.",
+  "amac": "Öğrenci eldeli toplama ve onluk bozmayı modelle açıklar, sonucu ters işlemle denetler ve öğrendiklerini problem kurarak birleştirir.",
   "materyal": [
-   "Yüzlük-onluk-birlik blokları"
+   "Yüzlük, onluk, birlik blokları"
   ],
   "uygulama": [
-   "2. görevde 10 birliği bir onlukla değiştirerek gösterin.",
-   "5. görevde hatayı bloklarla yeniden yaparak bulun.",
-   "6. görevde toplama ile çıkarmanın ters işlem olduğunu vurgulayın."
+   "1. görevde önce birlikleri birleştirtin; değişimi öğrenci söylesin.",
+   "2. görevde “Onluk yoksa onluğu nereden alırız?” diye sorun, iki aşamalı bozmayı bloklarla yaptırın.",
+   "3. görevde hatayı bulmadan önce 352’yi bloklarla kurdurun.",
+   "4. görevde yalnız toplama isteyen problemi çıkarma da gerekecek biçimde geliştirtin; çözümü yazan ile soran sonucu birlikte denetlesin.",
+   "5. görevi ders sonunda toplayın."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Birlik yetmeyince büyük rakamdan küçüğü çıkarır (503 − 247 = 344).",
+    "soru": "Elinde 3 birlik varken 7 birlik verebilir misin?"
+   },
+   {
+    "yanilgi": "Onluğu bozar, onlar basamağını azaltmaz.",
+    "soru": "Bozduğun onluk hâlâ onlukların yanında mı?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Elde ve bozma işlemlerini bloklarla adım adım yaptırın.",
-   "zengin": "Öğrenci 1000’den en az bir basamakta bozma gerektiren bir çıkarma kurup çözsün."
+   "destek": "Önce tek bozma isteyen 352 − 127’yi blokla yaptırın.",
+   "zengin": "4 □ 6 + 2 3 □ = 681 işleminde eksik rakamları bulup yolunu anlatsın (4 ve 5)."
   },
-  "olcme": "Öğrenci eldeyi ekliyor mu? Çıkarmada küçük rakamdan büyüğü çıkarıyor mu (ters çıkarma hatası)?"
+  "olcme": "İyi: işlemler doğru, modeli ve denetlemeyi açıklar. Gelişiyor: işlemi doğru yapar, nedenini söyleyemez. Destek gerekir: bozmayı atlar."
  }
 }

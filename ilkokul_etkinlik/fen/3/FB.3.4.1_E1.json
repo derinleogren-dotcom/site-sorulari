@@ -4,274 +4,237 @@
  "kod": "FB.3.4.1",
  "no": "08",
  "kazanim": "Çevresindeki maddeleri hâllerine göre sınıflandırabilme",
- "baslik": "Katı mı, Sıvı mı, Gaz mı?",
+ "baslik": "Kap Değişince Ne Olur?",
  "sure": "2 ders saati",
  "bicim": "grup",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Kartlardaki maddeleri incele. Harflerini hâllerine göre doğru kutuya yaz.",
-    "gyuk": 22,
-    "gsutun": 12.5,
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0,
-       0,
-       0.3333,
-       0.3333
-      ],
-      "etiket": "A"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0.3333,
-       0,
-       0.6667,
-       0.3333
-      ],
-      "etiket": "B"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0,
-       0.3333,
-       0.3333,
-       0.6667
-      ],
-      "etiket": "C"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0.3333,
-       0.3333,
-       0.6667,
-       0.6667
-      ],
-      "etiket": "D"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0.6667,
-       0.3333,
-       1,
-       0.6667
-      ],
-      "etiket": "E"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0,
-       0.6667,
-       0.3333,
-       1
-      ],
-      "etiket": "F"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0.3333,
-       0.6667,
-       0.6667,
-       1
-      ],
-      "etiket": "G"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V01.png",
-      "kirp": [
-       0.6667,
-       0.6667,
-       1,
-       1
-      ],
-      "etiket": "H"
-     }
-    ],
-    "alt": [
-     {
-      "tip": "siniflandir",
-      "gruplar": [
-       {
-        "ad": "Katı",
-        "cevap": "A, D, E, G"
-       },
-       {
-        "ad": "Sıvı",
-        "cevap": "B, C, F"
-       },
-       {
-        "ad": "Gaz",
-        "cevap": "H (su buharı)"
-       }
-      ],
-      "yuk": 10
-     }
-    ],
-    "cevap": "Katı: A taş, D buz, E kalem, G kitap · Sıvı: B su, C süt, F meyve suyu · Gaz: H su buharı"
-   },
-   {
-    "tip": "gorsel",
     "ikon": "deney",
-    "rozet": "Deney",
-    "yonerge": "Aynı su ve aynı taş farklı kaplara kondu. Resimleri incele, tabloyu doldur.",
-    "gyuk": 26,
+    "yonerge": "Grubunla dene: Her maddeyi bir kaptan başka bir kaba geçir. Gördüğünü “evet” ya da “hayır” diye yaz.",
+    "cevap": "Su ve ayran: şeklini korumaz, akar. Taş ve kalem: şeklini korur, akmaz. Hava: şekli yoktur, her yere yayılır.",
+    "rozet": "Grup",
+    "gyuk": 30,
     "gsutun": 50,
     "gorseller": [
      {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V02.png",
-      "etiket": "Su"
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V02.png"
      },
      {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V03.png",
-      "etiket": "Taş"
+      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V03.png"
      }
     ],
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "",
-       "Konduğu kabın şeklini aldı mı?",
-       "Hâli"
+       "Madde",
+       "Kendi şeklini korudu mu?",
+       "Kaba dökülüp aktı mı?",
+       "Kabın her yerine yayıldı mı?"
       ],
-      "satir_yuk": 9,
       "satirlar": [
        [
-        "Su",
+        "Taş",
         {
          "cevap": "Evet"
         },
         {
-         "cevap": "Sıvı"
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Hayır"
         }
        ],
        [
-        "Taş",
+        "Su",
         {
-         "cevap": "Hayır, şeklini korudu"
+         "cevap": "Hayır"
         },
         {
-         "cevap": "Katı"
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Hayır, dibinde kaldı"
+        }
+       ],
+       [
+        "Kalem",
+        {
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Hayır"
+        }
+       ],
+       [
+        "Ayran",
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Hayır, dibinde kaldı"
+        }
+       ],
+       [
+        "Balondaki hava",
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Hayır, dökülmedi"
+        },
+        {
+         "cevap": "Evet"
         }
        ]
-      ]
+      ],
+      "satir_yuk": 15
      }
-    ],
-    "cevap": "Su kabın şeklini alır (sıvı) · Taş şeklini korur (katı)"
+    ]
    },
    {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Kum saatinde kum akıyor. Yusuf “Kum aktığına göre sıvıdır.” diyor. Katılıyor musun? Büyütülmüş resme bakarak açıkla.",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V09.png",
-    "gyuk": 30,
-    "satir": 2,
-    "cevap": "Katılmıyorum. Kum katıdır. Her kum tanesi kendi şeklini korur; küçük taneler olduğu için akıyormuş gibi görünür."
+    "tip": "siniflandir",
+    "ikon": "grup",
+    "yonerge": "Benzer davranan maddeleri aynı kutuya yaz. Sonra her kutu için kuralını yaz: “Bunlar …”",
+    "gruplar": [
+     {
+      "ad": "Katı",
+      "cevap": "Taş, kalem. Kendi şeklini korur."
+     },
+     {
+      "ad": "Sıvı",
+      "cevap": "Su, ayran. Akar, konduğu kabın şeklini alır."
+     },
+     {
+      "ad": "Gaz",
+      "cevap": "Balondaki hava. Bulunduğu yerin her yanına yayılır."
+     }
+    ],
+    "yuk": 52,
+    "cevap": "Katı: taş, kalem · Sıvı: su, ayran · Gaz: hava. Kurallar tablodan çıkar."
    }
   ],
   [
    {
     "tip": "gorsel",
-    "genislik": "yarim",
     "ikon": "dusun",
-    "yonerge": "Ayşe parfümden uzakta olduğu hâlde kokusunu aldı. Bu, gazların hangi özelliğini gösterir?",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V10.png",
+    "yonerge": "Yusuf “Kum akıyor, öyleyse sıvıdır.” diyor. Büyütülmüş resme bak. Kuralına göre Yusuf haklı mı?",
+    "cevap": "Haklı değil. Her kum tanesi kendi şeklini korur; kum katıdır. Çok küçük taneler birlikte kaydığı için akıyormuş gibi görünür.",
+    "genislik": "yarim",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V09.png",
     "gyuk": 42,
-    "satir": 2,
-    "cevap": "Gazlar yayılır ve bulundukları yeri doldurur."
+    "satir": 4
    },
    {
     "tip": "gorsel",
+    "ikon": "dusun",
+    "yonerge": "Ayşe parfüm şişesinden uzakta ama kokuyu aldı. Koku ona nasıl ulaştı? Kuralını kullan.",
+    "cevap": "Şişeden çıkan gaz odaya yayıldı. Gazlar bulunduğu yerin her yanına yayılır.",
     "genislik": "yarim",
-    "ikon": "yaz",
-    "yonerge": "Kerem pompayla lastiğe ne dolduruyor? Bu madde hangi hâldedir?",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V06.png",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V10.png",
     "gyuk": 42,
-    "satir": 2,
-    "cevap": "Hava dolduruyor. Hava gaz hâlindedir."
+    "satir": 4
    },
    {
-    "tip": "tablo",
-    "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Hâl avı! Grubunuzla sınıfta ve okulda gördüğünüz maddeleri hâllerine göre tabloya yazın. Her sütuna en az üç madde bulmaya çalışın.",
-    "satir_yuk": 26,
-    "baslik": [
-     "Katı",
-     "Sıvı",
-     "Gaz"
-    ],
-    "satirlar": [
-     [
-      {
-       "cevap": "sıra, silgi, kalem"
-      },
-      {
-       "cevap": "su, sıvı sabun, mürekkep"
-      },
-      {
-       "cevap": "hava, top içindeki hava, buhar"
-      }
-     ]
-    ],
-    "cevap": "Örnek: Katı: sıra, silgi · Sıvı: su, sıvı sabun · Gaz: hava"
-   },
-   {
-    "tip": "dy",
-    "ikon": "isaretle",
-    "yonerge": "Doğru ifadeler için D, yanlış ifadeler için Y harfini daire içine al.",
-    "ifadeler": [
+    "tip": "gorsel",
+    "ikon": "yaz",
+    "yonerge": "Mutfak avı! Resimde ya da evindeki mutfakta her hâlden en az iki madde bul. Nasıl anladığını yaz.",
+    "cevap": "Örnek: Katı: masa, meyve · Sıvı: musluktan akan su, çaydanlıktaki su · Gaz: hava, çaydanlıktan çıkan su buharı",
+    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.4.1/FB.3.4.1_V05.png",
+    "gyuk": 48,
+    "alt": [
      {
-      "ifade": "Sıvılar konuldukları kabın şeklini alır.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Buz, su ile aynı maddedir ama hâli katıdır.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Gazları göremediğimiz için gazlar madde değildir.",
-      "cevap": "Y"
+      "tip": "tablo",
+      "baslik": [
+       "Hâl",
+       "                    Bulduklarım                    ",
+       "                 Nasıl anladım?                 "
+      ],
+      "satirlar": [
+       [
+        "Katı",
+        {
+         "cevap": "tabak, elma"
+        },
+        {
+         "cevap": "Yerini değiştirince şekli değişmiyor."
+        }
+       ],
+       [
+        "Sıvı",
+        {
+         "cevap": "su, zeytinyağı"
+        },
+        {
+         "cevap": "Döküldü, kabın şeklini aldı."
+        }
+       ],
+       [
+        "Gaz",
+        {
+         "cevap": "hava, su buharı"
+        },
+        {
+         "cevap": "Tutamadım, her yere yayıldı."
+        }
+       ]
+      ],
+      "satir_yuk": 16
      }
-    ],
-    "duzeltme": "3. Hava gibi gazlar da maddedir; yer kaplar (balonu, lastiği doldurur)."
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Maddeleri katı, sıvı ve gaz olarak ayırabiliyorum.",
-  "Katı ve sıvıların şekil özelliğini açıklayabiliyorum.",
-  "Gazların yayıldığına örnek verebiliyorum."
+  "Maddeleri nasıl davrandıklarına bakarak gruplayabiliyorum.",
+  "Katı, sıvı ve gaz için kural yazabiliyorum.",
+  "Kuralımı yeni maddelerde kullanabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci çevresindeki maddeleri gözlenebilir özelliklerine (şekil koruma, akma, yayılma) dayanarak katı, sıvı ve gaz olarak sınıflandırır.",
   "materyal": [
-   "Şeffaf bardak, kase, şişe",
-   "Su ve küçük bir taş",
-   "Balon",
-   "Kum ya da tuz (gösterim için)"
+   "Grup başına: bardak, kâse, şişe (kırılmaz)",
+   "Su, ayran, küçük taş, kalem, balon",
+   "Bez; bir avuç kum ve büyüteç"
   ],
   "uygulama": [
-   "Bir balon şişirip “İçinde ne var? Göremiyorsak var mıdır?” diye sorun.",
-   "2. görevi sınıfta gerçek kaplarla gösterin; su ve taşı sırayla kaplara aktarın.",
-   "3. görevde kum yanılgısını tartışın; bir avuç kumu büyüteçle inceletin.",
-   "4. görevde sınıfın bir köşesinde kolonya şişesini açıp kokunun ne zaman arka sıralara ulaştığını gözletin.",
-   "6. görevde 10 dakika sınıf ve koridor gezisi yaptırın; gaz bulmakta zorlanırlarsa nefes, top ve balonu ipucu verin."
+   "**1. görev**de beş maddeyi gerçekten deneyin. Kapları tepside tutun, dökülen suyu hemen silin. Balonu şişirip “Hava balonun yalnız altında mı?” diye sorun.",
+   "**2. görev**de kuralı siz vermeyin; “Bu ikisini neden aynı kutuya yazdın?” sorusuyla çıkarttırın.",
+   "**3. görev**de bir avuç kumu büyüteçle inceletin.",
+   "**4. görev**de sınıfın köşesinde bir limon kesip kokunun arka sıraya ne zaman ulaştığını sorun.",
+   "**5. görev** evde de yapılabilir; ertesi gün en şaşırtıcı bulguyu paylaşın."
+  ],
+  "kabul": [
+   "1. görevde hava için “Göremedim ama balonu şişirdi.”",
+   "5. görevde buzdolabındaki buz katı, erimişi sıvı olarak yazılabilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Akan her şey sıvıdır.",
+    "soru": "Tek bir kum tanesi kaba göre şekil değiştirir mi?"
+   },
+   {
+    "yanilgi": "Gazlar madde değildir, çünkü görünmez.",
+    "soru": "Balonu ne doldurdu?"
+   },
+   {
+    "yanilgi": "Sıvı da kabın her yerini doldurur.",
+    "soru": "Yarısı dolu şişede su nerede duruyor?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Üç hâl için hareketli ipucu kullanın: katı = kollar kenetli, sıvı = el ele akış, gaz = dağılma. Öğrenci maddeyi duyunca hareketi yapsın.",
-   "zengin": "Öğrenci aynı maddenin üç hâline (buz, su, buhar) evden örnek bulup çizsin."
+   "destek": "Yalnız taş, su ve balonla çalışsın; yanıtlarını söylesin.",
+   "zengin": "Suyun üç hâlini evde bulup nerede gördüğünü çizsin."
   },
-  "olcme": "Öğrenci gazları madde saymıyor mu? Kum, şeker gibi taneli katıları sıvı sanıyor mu? Sınıflandırırken gerekçe (şekil, akma) söylüyor mu?"
- }
+  "olcme": "Gruplarını gözlemine dayandırıyor mu? Kum için “tane” gerekçesini söylüyor mu? Havayı madde sayıyor mu?"
+ },
+ "etk_sinifi": "E2"
 }

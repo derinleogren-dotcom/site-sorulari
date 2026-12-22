@@ -4,7 +4,7 @@
  "kod": "FB.3.3.2",
  "no": "07",
  "kazanim": "Fosil oluşumu ile ilgili bilgileri sentezleyebilme",
- "baslik": "Taşlardaki Gizli İzler",
+ "baslik": "Müzeye Fosil Hazırlıyoruz",
  "sure": "2 ders saati",
  "bicim": "grup",
  "sayfalar": [
@@ -12,17 +12,18 @@
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Bir balığın fosil olma hikâyesi karışmış. Kartların harflerini doğru sıraya göre kutulara yaz.",
-    "gyuk": 24,
+    "yonerge": "Bu kartlar bir balığın çok uzun hikâyesini anlatıyor. Harfleri sıraya koy. Hikâyeyi arkadaşına anlat.",
+    "cevap": "B (balık yaşıyor) → D (ölüp dibe çöküyor) → C (üstünü katmanlar örtüyor) → A (bilim insanı kazıda buluyor)",
+    "gyuk": 34,
     "gsutun": 25,
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V02.png",
       "kirp": [
-       0,
-       0,
+       0.0,
+       0.0,
        0.25,
-       1
+       1.0
       ],
       "etiket": "A"
      },
@@ -30,9 +31,9 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V02.png",
       "kirp": [
        0.25,
-       0,
+       0.0,
        0.5,
-       1
+       1.0
       ],
       "etiket": "B"
      },
@@ -40,9 +41,9 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V02.png",
       "kirp": [
        0.5,
-       0,
+       0.0,
        0.75,
-       1
+       1.0
       ],
       "etiket": "C"
      },
@@ -50,9 +51,9 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V02.png",
       "kirp": [
        0.75,
-       0,
-       1,
-       1
+       0.0,
+       1.0,
+       1.0
       ],
       "etiket": "D"
      }
@@ -80,52 +81,97 @@
        }
       ]
      }
-    ],
-    "cevap": "B (balık yaşıyor) → D (ölüp dibe çöküyor) → C (çamur katmanları örtüyor) → A (bilim insanı kazıda buluyor)"
+    ]
    },
    {
-    "tip": "gorsel",
+    "tip": "adimlar",
     "ikon": "deney",
-    "rozet": "Deney",
-    "yonerge": "Bir fosil modeli yapalım. Adımları izle. Sonra hamurda ne kaldığını ve fosillerin nasıl oluştuğunu yaz.",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V06.png",
-    "gyuk": 30,
+    "rozet": "Model",
+    "yonerge": "Kendi izini yap! Adımları izle, hamurda kalanı çiz.",
+    "adimlar": [
+     "Oyun hamurunu düzleştir.",
+     "Bir deniz kabuğunu ya da yaprağı bastır.",
+     "Dikkatle kaldır ve hamura bak."
+    ],
     "alt": [
      {
-      "tip": "adimlar",
-      "adimlar": [
-       "Oyun hamurunu düzleştir.",
-       "Bir deniz kabuğunu ya da yaprağı hamura bastır.",
-       "Kabuğu dikkatle kaldır ve kalan ize bak."
-      ]
+      "tip": "cizim",
+      "yuk": 34,
+      "etiket": "Hamurda kalan",
+      "cevap": "Kabuğun ya da yaprağın çukur izi"
      }
     ],
-    "cevap": "Hamurda kabuğun izi kaldı. Fosiller de canlıların kalıntı ya da izlerinin çamurda/taşta korunmasıyla oluşur.",
-    "satir": 2
+    "cevap": "Nesne gitti, izi kaldı. Bazı fosiller de böyle izdir."
    },
    {
     "tip": "gorsel",
     "ikon": "dusun",
-    "yonerge": "Hangi balığın fosil olma olasılığı daha yüksektir? Neden?",
+    "yonerge": "Hangi balıktan geriye fosil kalması daha kolaydır? Neden?",
+    "cevap": "Sağdaki. Üstü çamurla örtülmüş; hayvanlar yiyemez, dağılmaz. Soldaki açıkta kaldığı için bozulur.",
     "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V11.png",
-    "gyuk": 30,
-    "satir": 2,
-    "cevap": "2. resimdeki balık. Çünkü hızla çamurla örtülmüş; kuşlar yiyemez, bozulmadan korunabilir."
+    "kirp": [
+     0,
+     0,
+     1,
+     0.82
+    ],
+    "gyuk": 36,
+    "satir": 2
    }
   ],
   [
    {
+    "tip": "cizim",
+    "ikon": "ciz",
+    "rozet": "Ürün",
+    "yonerge": "Müzeye yeni bir fosil geldi! Fosilini seç ve çiz. Sonra bilgi kartını yaz.",
+    "yuk": 48,
+    "etiket": "Benim fosilim",
+    "cevap": "Örn. yaprak, balık, salyangoz kabuğu, ayak izi",
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "",
+       "                                                Bilgi kartım                                                "
+      ],
+      "satirlar": [
+       [
+        "Bu hangi canlıdan kaldı?",
+        {
+         "cevap": "Örn. bir balıktan"
+        }
+       ],
+       [
+        "Nasıl oluştu?",
+        {
+         "cevap": "Balık öldü, dibe çöktü. Üstü çamurla hızla örtüldü. Çok uzun zamanda taşlaştı."
+        }
+       ],
+       [
+        "Bize ne anlatıyor?",
+        {
+         "cevap": "Burada eskiden su varmış, balıklar yaşamış."
+        }
+       ]
+      ],
+      "satir_yuk": 17
+     }
+    ]
+   },
+   {
     "tip": "gorsel",
     "ikon": "isaretle",
-    "yonerge": "Kartları incele. Fosil olanların ve olmayanların harflerini doğru kutuya yaz.",
-    "gyuk": 22,
-    "gsutun": 16.6,
+    "yonerge": "Müzenin rafına bu üç şey de konmuş. Hangisi fosil değil? Birini seç, nedenini yaz.",
+    "cevap": "Fosil: A. Fosil değil: B (yaşayan kelebek), C (oyuncak). Örnek gerekçe: Oyuncağı insanlar yapmış; bir canlıdan kalmamış.",
+    "gyuk": 26,
+    "gsutun": 33.3,
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V09.png",
       "kirp": [
-       0,
-       0,
+       0.0,
+       0.0,
        0.3333,
        0.5
       ],
@@ -135,7 +181,7 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V09.png",
       "kirp": [
        0.3333,
-       0,
+       0.0,
        0.6667,
        0.5
       ],
@@ -145,149 +191,67 @@
       "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V09.png",
       "kirp": [
        0.6667,
-       0,
-       1,
+       0.0,
+       1.0,
        0.5
       ],
       "etiket": "C"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V09.png",
-      "kirp": [
-       0,
-       0.5,
-       0.3333,
-       1
-      ],
-      "etiket": "D"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V09.png",
-      "kirp": [
-       0.3333,
-       0.5,
-       0.6667,
-       1
-      ],
-      "etiket": "E"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V09.png",
-      "kirp": [
-       0.6667,
-       0.5,
-       1,
-       1
-      ],
-      "etiket": "F"
      }
     ],
-    "alt": [
-     {
-      "tip": "siniflandir",
-      "gruplar": [
-       {
-        "ad": "Fosil",
-        "cevap": "A, E"
-       },
-       {
-        "ad": "Fosil değil",
-        "cevap": "B, C, D, F"
-       }
-      ],
-      "yuk": 10
-     }
-    ],
-    "cevap": "Fosil: A (ammonit), E (yaprak izi) · Fosil değil: B (canlı kelebek), C (oyuncak), D (sade taş), F (canlı balık)"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Toprak katmanları üst üste birikir; alttaki katman daha eskidir. Fosilleri en eskiden en yeniye sırala.",
-    "gorsel": "/mnt/project-files/gorseller/fen/3/FB.3.3.2/FB.3.3.2_V03.png",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "ok": true,
-        "degerler": [
-         {
-          "cevap": "salyangoz kabuğu (ammonit)"
-         },
-         {
-          "cevap": "balık"
-         },
-         {
-          "cevap": "yaprak"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "cevap": "Ammonit (en eski) → balık → yaprak (en yeni)"
+    "satir": 2
    },
    {
     "tip": "yazi",
-    "ikon": "dusun",
-    "yonerge": "Öğrendiklerini birleştir: Fosil nedir, nasıl oluşur, bize ne anlatır? Üç cümleyle yaz.",
-    "satir": 3,
-    "cevap": "Fosil, çok eskiden yaşamış canlıların taşlaşmış kalıntısı ya da izidir. Canlı ölünce çamurla hızla örtülür, katmanlar arasında uzun zamanda taşlaşır. Fosiller bize geçmişte hangi canlıların nerede yaşadığını anlatır."
-   },
-   {
-    "tip": "tablo",
-    "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Küçük kazıcılar! Kum kabına gömülü nesneleri fırça ve kaşıkla, kırmadan çıkarın. Hangi aracı ne için kullandığınızı yazın.",
-    "satir_yuk": 9,
-    "baslik": [
-     "Araç",
-     "Ne için kullandık?"
-    ],
-    "satirlar": [
-     [
-      "Fırça",
-      {
-       "cevap": "Kumu nazikçe temizlemek için"
-      }
-     ],
-     [
-      "Büyüteç",
-      {
-       "cevap": "İzleri yakından incelemek için"
-      }
-     ]
-    ],
-    "cevap": "Fırça: kumu temizlemek · Büyüteç: yakından incelemek"
+    "ikon": "yaz",
+    "rozet": "Çıkış bileti",
+    "yonerge": "Bir dağın tepesinde balık fosili bulundu. Sence orası eskiden nasıl bir yerdi?",
+    "satir": 2,
+    "cevap": "Eskiden deniz ya da göl olabilir. Balık suda yaşar, fosili de yaşadığı yerde oluşur."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Fosilin ne olduğunu açıklayabiliyorum.",
-  "Fosilin oluşma aşamalarını sıralayabiliyorum.",
-  "Fosillerin bize geçmişi anlattığını biliyorum."
+  "Fosilin nasıl oluştuğunu sırayla anlatabiliyorum.",
+  "Öğrendiklerimi birleştirip bilgi kartı yazabiliyorum.",
+  "Bir fosile bakarak eskiyi düşünebiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci fosillerin ne olduğu, nasıl oluştuğu ve ne işe yaradığı ile ilgili parça bilgileri (model deney, kesit, karşılaştırma) birleştirerek bütüncül bir açıklama yapar.",
   "materyal": [
-   "Oyun hamuru ve deniz kabuğu/yaprak (öğrenci başına)",
-   "Kum dolu kap, içine gömülü küçük nesneler (kabuk, plastik dinozor, düğme)",
-   "Fırça, plastik kaşık, büyüteç"
+   "Oyun hamuru (öğrenci başına)",
+   "Deniz kabuğu ya da damarlı yaprak",
+   "Boya kalemi"
   ],
   "uygulama": [
-   "Bir fosil resmi gösterip “Bu taşın üstündeki şekil nereden gelmiş olabilir?” diye sorun.",
-   "1. görevde aşamaları sözlü anlattırın; çok uzun zaman geçtiğini vurgulayın.",
-   "2. görevdeki model deneyi bireysel yaptırın; hamurdaki izin “iz fosili”ne benzediğini söyleyin.",
-   "5. görevde katman fikrini üst üste konmuş kitaplarla gösterin: ilk konan en alttadır.",
-   "6. görev sentez adımıdır; öğrencinin önceki görevlerden bilgi taşımasını isteyin.",
-   "7. görevde kum kaplarını gruplara dağıtın; nesneleri kırmadan çıkarma yarışması yapın."
+   "**1. görev**de ikişerli anlattırın; “Çok uzun zaman” ifadesini öğrenciden bekleyin.",
+   "**2. görev**de modeli çocuklar yapsın. Modelde olmayan iki şeyi sorun: Çok uzun zaman ve taşlaşma.",
+   "**3. görev**de iki resmin farkını önce buldurun, sonra yazdırın.",
+   "**4. görev** bütünleştirme görevidir; ilk üç görevde öğrenilenler karta taşınır. Kartları sınıfta “müze” olarak sergileyin.",
+   "**5. görev**de bir öğrencinin gerekçesini bir başkası tamamlasın. 6. görevi ders sonunda toplayın."
+  ],
+  "kabul": [
+   "4. görevde ayak izi ya da yaprak izi de fosildir.",
+   "6. görevde “deniz”, “göl”, “ırmak”."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Her ölen canlı fosil olur.",
+    "soru": "Soldaki balığın üstü örtülmezse ne olur?"
+   },
+   {
+    "yanilgi": "Her eski taş fosildir.",
+    "soru": "Taşta bir canlıdan kalan iz görüyor musun?"
+   },
+   {
+    "yanilgi": "Fosil kısa zamanda oluşur.",
+    "soru": "Hamurdaki iz neden gerçek fosil değildir?"
+   }
   ],
   "farklilastirma": {
-   "destek": "6. görev için cümle başlatıcıları verin: “Fosil, ...”, “Fosil ... oluşur.”, “Fosiller bize ...”.",
-   "zengin": "Öğrenci Türkiye’de fosil bulunan bir yeri araştırıp hangi canlının fosili bulunduğunu yazsın."
+   "destek": "Bilgi kartında cümle başlatıcı verin: “Bu … kaldı.”, “Önce …, sonra …”.",
+   "zengin": "Türkiye’de bulunan bir fosili araştırıp ikinci bir kart hazırlasın."
   },
-  "olcme": "Öğrenci oyuncak dinozor ya da yaşayan canlıyı fosil sanıyor mu? Hızla örtülmenin önemini açıklayabiliyor mu? Sentezinde oluşum ve önem bilgilerini birleştiriyor mu?"
- }
+  "olcme": "3 düzey: Tam: Kartında oluşumu sırayla ve fosilin anlattığını birlikte yazıyor. · Gelişiyor: İkisinden birini yazıyor. · Destek gerekiyor: Yalnız resmi betimliyor."
+ },
+ "etk_sinifi": "E6"
 }

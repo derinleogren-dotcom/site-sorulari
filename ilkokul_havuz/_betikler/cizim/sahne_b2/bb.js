@@ -1,0 +1,13 @@
+const o=require('/tmp/w/ciz/n08/o.js');const{N,M,X,H,U,A,V}=o;const{chromium}=require('/opt/node-tools/node_modules/playwright');
+const t={};const add=(p,m,l)=>l.split(' ').forEach(k=>{let a=k.split(':');let f=m[a[0]];try{t[p+k]=typeof f=='function'?(a[1]?eval('f('+a[1]+')'):f(0,0,1)):String(f)}catch(e){console.log(p+k,e.message)}});
+add('N.',N,'kitapY kitapT:0,0,1 kitapYan bardak cay topF:0,0,30 ayi blok:0,0,0,"#D94B45" canta:"#4F8FCB" bavul lamba kediUyu yavru kediYuz tablet:0,0,120,80 vazo toprakTum fidan saksiK ibrik yun sepetK kardan yatak:0,0,300');
+add('M.',M,'kediDik semsiye salincak kaydirak cantaS poset kitapAcik kus top:0,0,24 yumak:0,0,22 kova kitapKap');
+add('X.',X,'telefon:1 elma sepet:0,0,100,60 dilim:1 tabure gozluk:1,1 kapsi:"red" bavul:1,"red" lamba tas gemi');
+add('H.',H,'salincak kaydirak otobus telefon:1 kitapAcik top:0,0,24 kmon');
+add('U.',U,'sepet valiz:0,0,1 dag:900,300,100 ay elArabasi kup camSise bant:1');
+add('V.',V,'surahi bardak kova silgi:"red",1 kalemlik:"red" boyaKal:90,"red" kalemy:90 kagit:60,80 kitapAcik kedicik:"#999",1');
+add('A.',A,'agac cali cam cicek bank sanOn sanYan saksi kanepe:0,0 sira:0,0 sokakLamba');
+(async()=>{const b=await chromium.launch(),p=await b.newPage();const ks=Object.keys(t);await p.setContent('<svg width=2000 height=2000>'+ks.map((k,i)=>`<g id="g${i}">${t[k]}</g>`).join('')+'</svg>');
+const r=await p.evaluate(n=>[...Array(n)].map((_,i)=>{const b=document.getElementById('g'+i).getBBox();return[b.x,b.y,b.width,b.height].map(Math.round).join(',')}),ks.length);console.log(ks.map((k,i)=>k+' '+r[i]).join(' | '));
+const P=o.J;const al='X2.kukla X2.sandik I3.kizak I3.tren xI.tren X.kaydirak X.salincak X.merd W.kayik EK.kayik W.surahi W.kazan n1.vazo n1.muzkabuk n3.fidan PM.fidan h5.sincap EK.sincap n3.armut n3.erik W.dondurma X2.dondurma X2.kek X.kitapa n1.supurge I3.bal n3.yavru PM.serce EK.serce Z.serce PM.kus n1.kus W.vapur X.kapi n1.boyakutu W.firca n3.firca n1.kalemkutu X.sandik n1.havuc o2.tabak n1.sepet n1.sapsepet W.patlak h5.marti h2.martiUc X.otob Z.fidan EK.kopekKos o2.limon n3.portakal PM.koltuk W.kaptan X2.atki n1.ekmek n1.arabaust'.split(' ');
+await p.setViewportSize({width:1500,height:900});await p.setContent('<svg width=1500 height=900>'+al.map((k,i)=>{const x=68+(i%11)*136,y=130+(i/11|0)*165;let s;try{const[,,w,h]=P[k].b;s=o.P(k,x,y,Math.min(120,120*h/w))}catch(e){s=''}return s+`<text x=${x} y=${y+22} text-anchor=middle font-size=15>${k}</text>`}).join('')+'</svg>');await p.screenshot({path:'kat.png'});await b.close()})();

@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_O01",
    "tur": "açık uçlu",
    "tip": "öneri yazma",
@@ -23,27 +23,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "At the zoo, a boy wants to throw food to the monkeys.",
-     "beklenen": "You shouldn't feed the monkeys.",
-     "puan": 5,
+     "kok": "Write a suggestion for the boy in Situation a. Use \"should\" or \"shouldn't\".",
+     "beklenen": "You shouldn't throw food to the monkeys.",
+     "puan": 3,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "You shouldn't feed the monkeys.",
-      "kismi": "1.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "1.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "You shouldn't throw food to the monkeys.",
+      "kismi": "1.1. KISMİ PUAN (1 PUAN)\nUygun öneriyi \"should / shouldn't\" kullanmadan yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Your friend wants to see owls.",
-     "beklenen": "You should go to the forest at night.",
-     "puan": 5,
+     "kok": "Write a suggestion for your friend in Situation b. Add a reason with \"because\".",
+     "beklenen": "You should go to the forest at night because owls hunt at night.",
+     "puan": 4,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (5 PUAN)",
-      "tam_cevap": "You should go to the forest at night.",
-      "kismi": "1.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "1.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "You should go to the forest at night because owls hunt at night.",
+      "kismi": "1.2. KISMİ PUAN (2 PUAN)\nÖneriyi yazıp neden eklemeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "The boy in Situation a says, \"But the monkeys are hungry!\" Write your answer to him.",
+     "beklenen": "The zookeepers give them food. Our food can make them ill.",
+     "puan": 3,
+     "oy_no": "1.3.",
+     "puanlama": {
+      "tam": "1.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "The zookeepers give them food. Our food can make them ill.",
+      "kismi": "1.3. KISMİ PUAN (1 PUAN)\n\"No\" ya da \"It is a rule\" yazıp açıklama yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -53,68 +66,80 @@
    "gorsel": "gorseller/O01.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_O02",
    "tur": "açık uçlu",
    "tip": "diyalog",
    "kalip": "OYSS diyalog",
    "zorluk": "orta",
-   "uyaran": "metin",
-   "kok": "Kerem calls his friend on Friday evening. Complete the conversation with suggestions and answers.",
+   "uyaran": "belge",
+   "kok": "Kerem and Ali are planning their Sunday on the phone. Some of Kerem's messages are missing.",
    "parts": [
     {
      "label": "a",
-     "kok": "(1)",
-     "beklenen": "Let's go to the zoo.",
+     "kok": "Write message (1). Suggest going to a place with animals.",
+     "beklenen": "Let's go to the aquarium. / How about going to the aquarium?",
      "puan": 3,
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Let's go to the zoo.",
-      "kismi": "2.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam_cevap": "Let's go to the aquarium. / How about going to the aquarium?",
+      "kismi": "2.1. KISMİ PUAN (1 PUAN)\nYer adını yazıp öneri kalıbı kullanmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "(2)",
-     "beklenen": "How about going next Saturday?",
-     "puan": 3,
+     "kok": "Write message (2). Suggest another activity and use the information in Ali's message.",
+     "beklenen": "Why don't we watch the birds at the lake? It's free.",
+     "puan": 4,
      "oy_no": "2.2.",
      "puanlama": {
-      "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "How about going next Saturday?",
-      "kismi": "2.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "2.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Why don't we watch the birds at the lake? It's free.",
+      "kismi": "2.2. KISMİ PUAN (2 PUAN)\nYeni bir öneri yazıp Ali'nin koşuluna (ücretsiz olması) dikkat etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "(3)",
-     "beklenen": "Good idea! / OK, let's go next Saturday.",
-     "puan": 4,
+     "kok": "Write message (3). Suggest a time and one thing to bring.",
+     "beklenen": "Let's meet at ten. You should bring your camera.",
+     "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
-      "tam": "2.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Good idea! / OK, let's go next Saturday.",
-      "kismi": "2.3. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "2.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Let's meet at ten. You should bring your camera.",
+      "kismi": "2.3. KISMİ PUAN (2 PUAN)\nYalnız saat ya da yalnız eşya öneren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_O02.png",
    "gorsel_kaynak": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "akvaryum planı mesajları",
+   "gorsel_islev": "Ali'nin yanıtları ve koşulları yalnız telefon ekranındadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Ali'nin yanıtları ve koşulları yalnız telefon ekranındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_O03",
    "tur": "açık uçlu",
    "tip": "grafik",
@@ -125,27 +150,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Suggestion 1",
-     "beklenen": "e.g. We should stop hunting tigers.",
-     "puan": 5,
+     "kok": "Choose one problem from the table. Write a suggestion to solve it.",
+     "beklenen": "People cut down forests, so we should protect the forests.",
+     "puan": 4,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "e.g. We should stop hunting tigers.",
-      "kismi": "3.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "3.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "People cut down forests, so we should protect the forests.",
+      "kismi": "3.1. KISMİ PUAN (2 PUAN)\nUygun bir öneri yazıp tablodaki hangi sorunu çözdüğünü göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Suggestion 2",
-     "beklenen": "e.g. We should protect their forests.",
-     "puan": 5,
+     "kok": "Choose another problem. Write a suggestion with \"Let's\" or \"Why don't we\".",
+     "beklenen": "Let's make posters and tell people not to buy tiger skins.",
+     "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
-      "tam": "3.2. TAM PUAN (5 PUAN)",
-      "tam_cevap": "e.g. We should protect their forests.",
-      "kismi": "3.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "3.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Let's make posters and tell people not to buy tiger skins.",
+      "kismi": "3.2. KISMİ PUAN (1 PUAN)\nÖneriyi anlaşılır yazıp istenen kalıbı kullanmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Can suggests, \"Let's keep all the tigers in zoos.\" Decide if this is a good idea. Give one reason.",
+     "beklenen": "It isn't a good idea because tigers need big forests to live and hunt.",
+     "puan": 3,
+     "oy_no": "3.3.",
+     "puanlama": {
+      "tam": "3.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "It isn't a good idea because tigers need big forests to live and hunt.",
+      "kismi": "3.3. KISMİ PUAN (1 PUAN)\nGörüşünü yazıp neden göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -155,11 +193,13 @@
    "gorsel": "gorseller/O03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_O04",
    "tur": "açık uçlu",
    "tip": "kurallar",
@@ -170,14 +210,27 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write your rules.",
-     "beklenen": "e.g. You should stay on the paths. You shouldn't leave rubbish. You shouldn't feed the animals.",
-     "puan": 10,
+     "kok": "Write three suggestions for the visitors. Use \"should\" and \"shouldn't\".",
+     "beklenen": "You should stay on the paths. You shouldn't leave rubbish. You shouldn't feed the animals.",
+     "puan": 6,
      "oy_no": "4.1.",
      "puanlama": {
-      "tam": "4.1. TAM PUAN (10 PUAN)",
-      "tam_cevap": "e.g. You should stay on the paths. You shouldn't leave rubbish. You shouldn't feed the animals.",
-      "kismi": "4.1. KISMİ PUAN (5 PUAN): İki doğru öneri.",
+      "tam": "4.1. TAM PUAN (6 PUAN)",
+      "tam_cevap": "You should stay on the paths. You shouldn't leave rubbish. You shouldn't feed the animals.",
+      "kismi": "4.1. KISMİ PUAN (4 PUAN)\nHer uygun öneri 2 puandır; iki doğru öneri yazan cevap 4, bir öneri yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "Choose one of your suggestions and explain why it is important for the animals.",
+     "beklenen": "Visitors shouldn't leave rubbish because animals eat it and get ill.",
+     "puan": 4,
+     "oy_no": "4.2.",
+     "puanlama": {
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Visitors shouldn't leave rubbish because animals eat it and get ill.",
+      "kismi": "4.2. KISMİ PUAN (2 PUAN)\n\"It is important\" yazıp hayvanlara etkisini söylemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -187,11 +240,13 @@
    "gorsel": "gorseller/O04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_O05",
    "tur": "açık uçlu",
    "tip": "problem-çözüm",
@@ -202,14 +257,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write your suggestions.",
-     "beklenen": "e.g. We should put water bowls in the garden because birds need water. Let's plant trees because birds need shade.",
-     "puan": 10,
+     "kok": "Write two suggestions to help the birds.",
+     "beklenen": "We should put bowls of water in the garden. Let's plant some trees.",
+     "puan": 4,
      "oy_no": "5.1.",
      "puanlama": {
-      "tam": "5.1. TAM PUAN (10 PUAN)",
-      "tam_cevap": "e.g. We should put water bowls in the garden because birds need water. Let's plant trees because birds need shade.",
-      "kismi": "5.1. KISMİ PUAN (5 PUAN): Öneriler doğru ama gerekçe eksik.",
+      "tam": "5.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "We should put bowls of water in the garden. Let's plant some trees.",
+      "kismi": "5.1. KISMİ PUAN (2 PUAN)\nYalnız bir uygun öneri yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "Write a reason for each suggestion.",
+     "beklenen": "Birds need water in summer. They need shade on hot days.",
+     "puan": 4,
+     "oy_no": "5.2.",
+     "puanlama": {
+      "tam": "5.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Birds need water in summer. They need shade on hot days.",
+      "kismi": "5.2. KISMİ PUAN (2 PUAN)\nÖnerilerden yalnız biri için neden yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "There are two cats in the garden. Write where you should put the water and why.",
+     "beklenen": "We should put it on a high place because the cats can't reach it.",
+     "puan": 2,
+     "oy_no": "5.3.",
+     "puanlama": {
+      "tam": "5.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "We should put it on a high place because the cats can't reach it.",
+      "kismi": "5.3. KISMİ PUAN (1 PUAN)\nUygun yeri yazıp kedilerle ilişkisini açıklamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -218,7 +299,9 @@
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": null,
    "gorsel_kaynak": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   }
  ]
 }

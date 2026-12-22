@@ -1,0 +1,2 @@
+const m=require('./l.js');const C0='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';const s=[];for(const[a,M]of[['N2',m.N2],['A',m.A],['M',m.M||{}],['N',m.N]])for(const q in M){let v='';try{v=typeof M[q]=='function'?M[q]():M[q]}catch(e){}if(typeof v=='string'&&v)s.push([a+'.'+q,v])}
+m.bas_({nes:()=>[2000,130*Math.ceil(s.length/18),s.map(([a,v],i)=>m.G(60+i%18*110,60+(i/18|0)*130,.7,v)+m.T(60+i%18*110,122+(i/18|0)*130,a,13)).join('')]},'t')

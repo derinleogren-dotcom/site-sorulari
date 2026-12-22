@@ -13,37 +13,40 @@
    "tip": "K2 En uygun yanıt",
    "ogrenme_ciktisi": "E8.3.SI1 Students will be able to ask and answer questions and exchange ideas and information on a topic related to how something is processed.",
    "beceri": "süreç sorusuna yanıt",
-   "zorluk": "kolay",
-   "uyaran": "ekran",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "After a family visit, Zeynep sends a message to her grandma about the cookies she ate.\n\n**What is Grandma's best answer in the chat?**",
+   "kok": "Naz is at a school fair. She stops at a table with soap and reads the notice. Then she wants to ask the students a question. The answer mustn't be on the notice.\n\n**Which question should Naz ask?**",
    "secenekler": [
-    "I made it yesterday.",
-    "First, you need flour, sugar, eggs and butter.",
-    "Yes, it is delicious.",
-    "It's in the fridge."
+    "Where do you get the oil?",
+    "What do you mix with the oil?",
+    "How long does the soap dry?",
+    "How much is one soap?"
    ],
    "cevap": "B",
-   "ilke": "'How do you make…?' → malzeme/adım.",
-   "veri": "Kurabiye tarifi soruluyor.",
-   "sonuc": "Malzemelerle başlar.",
+   "ilke": "Yeni bilgi isteyen soru, duyurunun yanıtlamadığı sorudur.",
+   "veri": "Yağın kaynağı, kuruma süresi ve fiyat yazıyor; karışıma giren maddeler yazmıyor.",
+   "sonuc": "Sorulması gereken, yağa ne karıştırıldığıdır.",
    "celdiriciler": {
-    "A": "Nasıl yapıldığı sorulmuş.",
-    "C": "'How' sorusuna Yes ile yanıt verilmez.",
-    "D": "Yer bildiriyor."
+    "A": "Yağın okul kantininden geldiğinin yazdığını görmez.",
+    "C": "'For a month' ifadesinin bekleme süresi olduğunu atlar.",
+    "D": "Fiyatın en altta yazdığını gözden kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
-    "tur": "ekran",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Zeynep'in nineye mesajı: kurabiyeyi nasıl yapıyorsun; yanıt boş.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi bilgilerin verildiği yalnız duyurudadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "atık yağdan sabun standı",
+   "gorsel_islev": "Hangi bilgilerin verildiği yalnız duyurudadır."
   },
   {
    "no": 2,
@@ -64,16 +67,16 @@
     "How long do I cook the pasta?"
    ],
    "cevap": "D",
-   "ilke": "Yanıt süre → 'How long…?'",
-   "veri": "Baba: 'For about ten minutes.'",
-   "sonuc": "Süre sorusu.",
+   "ilke": "Eksik soru, ona verilen yanıtın türünden bulunur.",
+   "veri": "Babası 'For about ten minutes' diyerek süre bildiriyor.",
+   "sonuc": "Soru 'How long…?' ile başlamalıdır.",
    "celdiriciler": {
-    "A": "Yanıt süre bildiriyor.",
-    "B": "Yanıt Yes/No değil.",
-    "C": "Yanıt yer değil."
+    "A": "Makarnayla ilgili olağan bir soru seçer; yanıt malzeme değil süre bildiriyor.",
+    "B": "Evet/hayır sorusu seçer; babası sayı ile yanıt veriyor.",
+    "C": "Yer sorusu seçer; yanıtta yer bilgisi yok."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/02.png",
    "cizim": {
     "tur": "ekran",
@@ -81,7 +84,8 @@
     "tarif": "Kerem–baba sohbeti: ikinci mesaj boş; baba 'yaklaşık on dakika' diyor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -102,16 +106,16 @@
     "a – c – d – b"
    ],
    "cevap": "A",
-   "ilke": "Malzeme → 'Then what?' → adım → pişirme sorusu.",
-   "veri": "İlk: 'Can you tell me how to make pancakes?' Son: 'Fry them in a hot pan.'",
-   "sonuc": "a – d – c – b.",
+   "ilke": "Her satır kendinden önceki söze yanıt olmalıdır.",
+   "veri": "Malzemeler (a) → 'Then what?' (d) → 'Mix them all' (c) → 'I've mixed everything. How do I cook them?' (b).",
+   "sonuc": "Doğru sıra a – d – c – b'dir.",
    "celdiriciler": {
-    "B": "Pişirme sorusu karıştırmadan önce olmaz.",
-    "C": "Malzemeler önce.",
-    "D": "'Then what?' karıştırmadan önce gelmeli."
+    "B": "Karıştırdığını söylemeden önce karıştırma adımının gelmesi gerektiğini atlar.",
+    "C": "Malzemeleri söylemeden 'Mix them' denebileceğini sanır.",
+    "D": "'Then what?' sorusunu, yanıtından sonraya koyar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/03.png",
    "cizim": {
     "tur": "ekran",
@@ -119,7 +123,8 @@
     "tarif": "Ali–Ece sohbeti: ilk ve son mesaj yazılı, aradaki dört satır boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -134,22 +139,22 @@
    "kok_tipi": "olumlu",
    "kok": "With the step card from his cooking club, Yusuf makes a tomato salad, but step 3 is covered with a sticker.\n<i>Yusuf:</i> What do I do after I wash the tomatoes?\n\n**What is the best answer to Yusuf's question?**",
    "secenekler": [
-    "You wash them again.",
-    "You eat the salad.",
+    "You wash them with cold water.",
+    "You eat the salad with bread.",
     "You chop them into small pieces.",
-    "You buy some tomatoes."
+    "You buy them at the market."
    ],
    "cevap": "C",
-   "ilke": "Adım 2'den sonra adım 3.",
-   "veri": "1 al, 2 yıka, 3 doğra, 4 yağ ekle.",
-   "sonuc": "Doğramak.",
+   "ilke": "Eksik adım, kendinden önceki ve sonraki adımı bağlamalıdır.",
+   "veri": "2. adımda domatesler yıkanıyor, 4. adımda yağ ve tuz ekleniyor; salata için arada doğranmaları gerekir.",
+   "sonuc": "Uygun yanıt küçük parçalara doğramaktır.",
    "celdiriciler": {
-    "A": "Yıkama yapıldı.",
-    "B": "Son adım değil.",
-    "D": "Yıkamadan önce."
+    "A": "2. adımın yinelendiğini düşünür.",
+    "B": "Yağ ve tuz adımını atlayıp sona gider.",
+    "D": "Kartın ilk adımına geri döner."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "şema",
@@ -157,7 +162,8 @@
     "tarif": "Domates salatası kartı: al, yıka, 3. adım kapalı (?), yağ ve tuz ekle.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -166,36 +172,39 @@
    "ogrenme_ciktisi": "E8.3.SI1 Students will be able to ask and answer questions and exchange ideas and information on a topic related to how something is processed.",
    "beceri": "süreç yanıtı",
    "zorluk": "orta",
-   "uyaran": "ekran",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Defne's grandparents are coming soon, and she wants to make tea, so she sends a quick question to her friend Can.\n\n**Which reply is NOT suitable for Defne's question in the chat?**",
+   "kok": "Onur is making pancakes and his sister İrem is helping him with a page from her cookbook.\nOnur: My pancakes are very brown outside, but they are still liquid inside. What should I do?\nİrem: ______\n\n**What should İrem say, according to the page?**",
    "secenekler": [
-    "Boil some water, put a tea bag in a cup and pour the water.",
-    "I usually have breakfast at seven.",
-    "It's easy. You need hot water and some tea leaves.",
-    "First, boil the water in a kettle."
+    "Add some milk to the mixture.",
+    "Cook them on a lower heat.",
+    "Put more butter in the pan.",
+    "Wait until the pan is hot."
    ],
    "cevap": "B",
-   "ilke": "'How do you make tea?' süreç yanıtı ister.",
-   "veri": "Soru: 'How do you make tea?'",
-   "sonuc": "Rutin yanıtı uygun değil.",
+   "ilke": "Anlatılan sorun, tablodaki doğru satırla eşlenir.",
+   "veri": "'Brown outside, liquid inside' satırında neden 'The heat is too high' yazıyor.",
+   "sonuc": "Isı çok yüksek olduğu için ateş kısılmalıdır.",
    "celdiriciler": {
-    "A": "Uygun.",
-    "C": "Uygun.",
-    "D": "Uygun."
+    "A": "'Liquid' sözcüğüne bakıp hamurla ilgili satırı okur.",
+    "C": "Tavaya yapışma sorununun çözümünü seçer.",
+    "D": "İçi pişmediği için daha çok ısı gerektiğini sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/05.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T05.png",
    "cizim": {
-    "tur": "ekran",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Defne'nin Can'a mesajı: misafir geliyor, çay nasıl yapılır; yanıt boş.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sorunların nedenleri yalnız kitap sayfasındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "krep sorunları tablosu",
+   "gorsel_islev": "Sorunların nedenleri yalnız kitap sayfasındadır."
   },
   {
    "no": 6,
@@ -210,22 +219,22 @@
    "kok_tipi": "olumlu",
    "kok": "For a class survey, Elif asked her classmates \"What do you put in your sandwich?\" and showed the results in a graph. Then her teacher asks her a question.\n<i>Teacher:</i> What is the most popular ingredient, Elif?\n\n**Which answer is correct according to Elif's graph?**",
    "secenekler": [
-    "Cheese. Fourteen students put it in their sandwich.",
-    "Tomato. Most students like it.",
-    "Olives. Nobody likes them.",
-    "Butter and cheese are equally popular."
+    "Cheese. Fourteen students use it.",
+    "Tomato. Nine students use it.",
+    "Olives. Fourteen students use them.",
+    "Butter. Six students use it."
    ],
    "cevap": "A",
-   "ilke": "En yüksek çubuk.",
-   "veri": "peynir 14, domates 9, tereyağı 6, zeytin 3.",
-   "sonuc": "Peynir.",
+   "ilke": "'The most popular' en yüksek çubuğu gösterir.",
+   "veri": "Peynir 14, domates 9, tereyağı 6, zeytin 3 öğrenci.",
+   "sonuc": "En çok kullanılan malzeme 14 öğrenciyle peynirdir.",
    "celdiriciler": {
-    "B": "Domates 9.",
-    "C": "Zeytin 3.",
-    "D": "Tereyağı 6, peynir 14."
+    "B": "Sayıyı doğru okur, ikinci uzun çubuğu en uzun sanır.",
+    "C": "En uzun çubuğun değerini başka bir malzemeye yazar.",
+    "D": "Sayıyı doğru okur, 'most popular' ifadesini anlamaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/06.png",
    "cizim": {
     "tur": "grafik",
@@ -233,7 +242,8 @@
     "tarif": "Başlıklı grafik: cheese 14, tomato 9, butter 6, olives 3.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -254,24 +264,24 @@
     "(1) How much rice and water do we need? (2) How long does it take?"
    ],
    "cevap": "D",
-   "ilke": "Her soru yanıtın türüne uymalı.",
-   "veri": "Miktar + süre.",
-   "sonuc": "How much…? / How long…?",
+   "ilke": "Her soru, altındaki yanıtın verdiği bilgi türünü istemelidir.",
+   "veri": "'Two cups of rice and four cups of water' miktar; 'About twenty minutes' süredir.",
+   "sonuc": "Sorular 'How much…?' ve 'How long…?' olmalıdır.",
    "celdiriciler": {
-    "A": "(2) Süre yanıtı: 'How long'.",
-    "B": "(1) Yanıt miktar bildiriyor.",
-    "C": "(1) Yanıt yer değil."
+    "A": "İkinci yanıttaki süreyi yemek saati sanır.",
+    "B": "İlk yanıtın miktar bildirdiğini görmez, evet/hayır sorusu seçer.",
+    "C": "İkinci soruyu doğru bulur, ilk yanıtı yer bilgisi sanır."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/07.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T07.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Mutfakta Emre ve annesi, pirinç kâsesi; Emre'nin iki balonu boş, annenin yanıtları yazılı.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -292,16 +302,17 @@
     "II and III"
    ],
    "cevap": "C",
-   "ilke": "Her öncül diyalogla karşılaştırılır.",
-   "veri": "6 limon, soğuk su, buz yok.",
-   "sonuc": "I ve III.",
+   "ilke": "Her öncül, Mert'in yanıtıyla tek tek karşılaştırılır.",
+   "veri": "Altı limon (I), 'I never add ice' (II yanlış), 'a litre of cold water' (III).",
+   "sonuc": "I ve III doğrudur.",
    "celdiriciler": {
-    "A": "III de doğru.",
-    "B": "Buz koymuyor.",
-    "D": "II yanlış."
+    "A": "Limon sayısını bulur, suyun soğuk olduğunu atlar.",
+    "B": "'Ice' sözcüğünü duyunca 'never' zarfını kaçırır.",
+    "D": "Soğuk içecekte buz olacağını varsayar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -316,30 +327,31 @@
    "kok_tipi": "olumlu",
    "kok": "Ece baked her first cake today and wrote about it in her baking diary. Now she wants to ask her mum for advice.\n\n**Which question should Ece ask her mum?**",
    "secenekler": [
-    "What did I do wrong? How long should I bake it?",
-    "Can I eat it now?",
-    "Do you like my new dress?",
-    "Where is the supermarket?"
+    "How can I remember the baking time?",
+    "How much sugar do I need for a cake?",
+    "Which cake should I bake next week?",
+    "How long should I bake it next time?"
    ],
    "cevap": "A",
-   "ilke": "Sorunu çözmek için süreç sorusu.",
-   "veri": "Kek yanmış; Ece üzgün.",
-   "sonuc": "Süre sorusu.",
+   "ilke": "Yararlı bir tavsiye sorusu, sorunun gerçek nedenini hedefler.",
+   "veri": "Ece süreyi biliyor (40 dakika) ama zamanlayıcıyı kurmayı unutmuş; keki 70 dakika sonra çıkarmış.",
+   "sonuc": "Sorması gereken, süreyi nasıl unutmayacağıdır.",
    "celdiriciler": {
-    "B": "Yanık kek; neden önemli.",
-    "C": "İlgisiz.",
-    "D": "İlgisiz."
+    "B": "Kekle ilgili bir soru seçer; sorun şekerle ilgili değil.",
+    "C": "Yaşadığı sorunu çözmeden yeni keke geçer.",
+    "D": "Süreyi bilmediğini sanır; tarifte 40 dakika yazıyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/09.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T09.png",
    "cizim": {
     "tur": "belge",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Ece'nin pişirme günlüğü: tarif 40 dk diyor, zamanlayıcıyı unuttu, 70 dk sonra çıkardı, kek yandı.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kekin neden yandığı yalnız günlüktedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Kekin neden yandığı yalnız günlüktedir."
   },
   {
    "no": 10,
@@ -357,19 +369,19 @@
     "Ali",
     "Elif",
     "Kerem",
-    "Ali or Kerem"
+    "Ali or Elif"
    ],
    "cevap": "B",
-   "ilke": "Üç yanıt tabloyla eşlenir.",
-   "veri": "Elif: havuç ✗, peynir ✓, yumurta ✓.",
-   "sonuc": "Elif.",
+   "ilke": "B'nin verdiği üç yanıt aynı satırda bulunmalıdır.",
+   "veri": "Havuç ✗, peynir ✓, yumurta ✓ yalnız Elif'in satırında var.",
+   "sonuc": "B, Elif'tir.",
    "celdiriciler": {
-    "A": "Ali havuç kullanıyor.",
-    "C": "Kerem peynir kullanmıyor.",
-    "D": "Tek kişi."
+    "A": "Peynir ve yumurtaya bakar, Ali'nin havuç da kullandığını atlar.",
+    "C": "Havuç kullanmamasına bakar, Kerem'in peynir eklemediğini görmez.",
+    "D": "Havuç sorusunun Ali'yi elediğini fark etmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/10.png",
    "cizim": {
     "tur": "tablo",
@@ -377,7 +389,8 @@
     "tarif": "Adlı omlet tablosu: Ali hepsi; Elif havuç hariç; Kerem peynir ve havuç hariç.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -386,36 +399,39 @@
    "ogrenme_ciktisi": "E8.3.SI1 Students will be able to ask and answer questions and exchange ideas and information on a topic related to how something is processed.",
    "beceri": "görselden süreç anlatma",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem asks his cousin a question, and his cousin answers with the help of the pictures I–IV on his recipe app.\n<i>Kerem:</i> How do you make a cheese toast?\n\n**Which answer matches the pictures I–IV?**",
+   "kok": "Ela is interviewing a tile master for the school magazine. The master has just said, \"After I paint the plate, I put it in a very hot oven.\" Ela looks at her teacher's rules before she asks the next question.\n\n**Which question follows all of the rules?**",
    "secenekler": [
-    "Put cheese on the bread and eat it cold.",
-    "First, toast the bread for three minutes. Then put cheese on it.",
-    "Make a cheese sandwich and keep it in the fridge.",
-    "Take two slices of bread and put cheese between them. Then toast it for three minutes and serve it."
+    "Is the oven hotter than the one in our kitchen?",
+    "How many people visit your workshop every day?",
+    "Where did you learn to paint these plates?",
+    "How long does the plate stay in the oven?"
    ],
    "cevap": "D",
-   "ilke": "Panel sırası adım sırasıdır.",
-   "veri": "I ekmek, II peynir, III 3 dakika, IV tost.",
-   "sonuc": "Doğru açıklama.",
+   "ilke": "Soru üç kurala birden uymalıdır: yapılış, son yanıt, evet/hayır değil.",
+   "veri": "Son yanıt tabağın fırına girmesi; D süreyi soruyor, yapılışla ilgili ve sayı istiyor.",
+   "sonuc": "Üç kurala uyan soru D'dir.",
    "celdiriciler": {
-    "A": "Kızartma yok.",
-    "B": "Peynir kızartmadan önce.",
-    "C": "Kızartma yok."
+    "A": "Son yanıtla ilgili soruyu seçer; evet/hayır sorusu olduğunu atlar.",
+    "B": "Uzun yanıt isteyen bir soru arar, yapılışla ilgisini denetlemez.",
+    "C": "'Plates' sözcüğüne bakar; soru ustanın geçmişiyle ilgili."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/11.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T11.png",
    "cizim": {
-    "tur": "şema",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Tost adımları: I ekmek, II peynir, III 3 dakika, IV servis.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Soru kuralları yalnız karttadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "çini ustasıyla röportaj",
+   "gorsel_islev": "Soru kuralları yalnız karttadır."
   },
   {
    "no": 12,
@@ -436,16 +452,17 @@
     "pour"
    ],
    "cevap": "C",
-   "ilke": "Annenin yanıtı fiilin anlamını verir.",
-   "veri": "'cut them into small pieces' = chop.",
-   "sonuc": "chop.",
+   "ilke": "Yanıttaki açıklama, sorudaki eksik fiilin anlamını verir.",
+   "veri": "Annesi 'Yes, cut them into small pieces' diyor.",
+   "sonuc": "Küçük parçalara kesmek 'chop' fiilidir.",
    "celdiriciler": {
-    "A": "Annenin yanıtı 'cut'.",
-    "B": "Yanıt doğrama.",
-    "D": "Sıvılar için."
+    "A": "Çorba için kaynatmayı düşünür, annenin 'cut' dediğini atlar.",
+    "B": "Sebzelerin önce kızartıldığını varsayar; yanıt bunu söylemiyor.",
+    "D": "Tencereye eklemekle dökmek fiilini karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 13,
@@ -460,22 +477,23 @@
    "kok_tipi": "olumlu",
    "kok": "A TV reporter is visiting a village famous for its olives.\n<i>Interviewer:</i> How do people make olive oil in your village?\n\n**Which answer explains the process most clearly?**",
    "secenekler": [
-    "First, we pick the olives. Then we wash them and crush them in a machine. After that, the oil is separated from the water.",
-    "We have many olive trees in our village, and they are very old.",
-    "Olive oil is very healthy, so we use it every day.",
-    "We pick the olives in November and sell them in the market."
+    "First, we pick the olives. Then we crush them and take out the oil.",
+    "First, we visit the village. Then we buy some oil from the market.",
+    "We have a lot of olive trees here, and most of them are very old.",
+    "We use olive oil every day because it is good for our health."
    ],
    "cevap": "A",
-   "ilke": "Süreç anlatımı sıralama sözcükleriyle adım verir.",
-   "veri": "Dört yanıt.",
-   "sonuc": "Adımlı yanıt.",
+   "ilke": "'How do people make…?' sorusu, yapım adımlarını ister.",
+   "veri": "A'da toplama, ezme ve yağı çıkarma adımları sırayla veriliyor.",
+   "sonuc": "Süreci anlatan yanıt A'dır.",
    "celdiriciler": {
-    "B": "Süreç değil.",
-    "C": "Fayda; süreç değil.",
-    "D": "Yağ yapımı anlatılmıyor."
+    "B": "Sıralama sözcüklerine bakar; yağın yapılışı anlatılmıyor.",
+    "C": "Zeytinle ilgili bir bilgi seçer, süreç sorulduğunu atlar.",
+    "D": "Zeytinyağının yararını yapılışı sanır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -483,29 +501,32 @@
    "tip": "Kibarlık",
    "ogrenme_ciktisi": "E8.3.SI1 Students will be able to ask and answer questions and exchange ideas and information on a topic related to how something is processed.",
    "beceri": "kibar istek",
-   "zorluk": "kolay",
+   "zorluk": "zor",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Your friend makes delicious smoothies, and you want her to explain how she makes them.\n\n**Which is the most polite question to ask your friend?**",
+   "kok": "Umut is making bread with his grandma.\nUmut: How much flour do I need?\nGrandma: As much as the dough takes!\nUmut can't understand how much this is. He wants to know when he should stop.\n\n**Which question helps Umut most?**",
    "secenekler": [
-    "Tell me the smoothie now!",
-    "Smoothie. How?",
-    "Why do you make smoothies?",
-    "Could you tell me how to make a smoothie, please?"
+    "How much does a kilo of flour cost?",
+    "How long do you bake this bread?",
+    "Which flour do you use for the dough?",
+    "How does the dough feel when it is ready?"
    ],
    "cevap": "D",
-   "ilke": "Kibar istek: 'Could you…please?'",
-   "veri": "İstek kalıbı.",
-   "sonuc": "Kibar soru.",
+   "ilke": "İzleme sorusu, anlaşılmayan noktayı açacak bilgiyi istemelidir.",
+   "veri": "Ninesi miktarı hamurun durumuna bağlıyor; Umut ne zaman duracağını bilmek istiyor.",
+   "sonuc": "Hazır hamurun nasıl olduğunu sormak ona yardım eder.",
    "celdiriciler": {
-    "A": "Kaba.",
-    "B": "Eksik.",
-    "C": "Neden; nasıl değil."
+    "A": "'How much' kalıbını görünce miktar değil fiyat sorusunu seçer.",
+    "B": "Süreçle ilgili ama sonraki adıma ait bir soru seçer.",
+    "C": "Unun türünü sorar; ne zaman duracağını öğrenemez."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "ninenin 'aldığı kadar un' ölçüsü"
   },
   {
    "no": 15,
@@ -526,16 +547,16 @@
     "The potatoes are boiled in water."
    ],
    "cevap": "B",
-   "ilke": "Mesajlardan bilgi çıkarılır.",
-   "veri": "'Bake them in the oven for thirty minutes.'",
-   "sonuc": "Fırında 30 dakika.",
+   "ilke": "Şıklar, mesajlardaki ayrıntılarla karşılaştırılır.",
+   "veri": "Kerem 'Bake them in the oven for thirty minutes' yazıyor; otuz dakika yarım saattir.",
+   "sonuc": "Tarif yarım saat fırın istiyor.",
    "celdiriciler": {
-    "A": "Fırın.",
-    "C": "Kerem anlatıyor.",
-    "D": "Fırında pişiyor."
+    "A": "Yağı görünce tavada kızartma sanır.",
+    "C": "Soruyu soranla tarif vereni karıştırır.",
+    "D": "Patates pişirmenin haşlamak olduğunu varsayar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/15.png",
    "cizim": {
     "tur": "ekran",
@@ -543,7 +564,8 @@
     "tarif": "Zeynep–Kerem sohbeti: patatesleri kes, yağ-tuz, fırında 30 dk.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -564,16 +586,17 @@
     "Which pan should I use? – The big one."
    ],
    "cevap": "C",
-   "ilke": "'How many' sayı ister.",
-   "veri": "Dört çift.",
-   "sonuc": "Uyumsuz çift.",
+   "ilke": "Soru sözcüğü ile yanıtın bilgi türü uyuşmalıdır.",
+   "veri": "'How many eggs' bir sayı ister; 'Mix them for two minutes' ise bir adımdır.",
+   "sonuc": "Uyuşmayan çift C'dir.",
    "celdiriciler": {
-    "A": "Uygun.",
-    "B": "Uygun.",
-    "D": "Uygun."
+    "A": "'How long' sorusunun süre istediğini unutur; yanıt uygundur.",
+    "B": "'What do I do next?' sorusuna adımla yanıt verildiğini görmez.",
+    "D": "'Which' sorusuna kısa yanıt verilemeyeceğini sanır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -581,37 +604,40 @@
    "tip": "Konuşma balonu",
    "ogrenme_ciktisi": "E8.3.SI1 Students will be able to ask and answer questions and exchange ideas and information on a topic related to how something is processed.",
    "beceri": "sonraki adım",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali and his dad are making bread at home. Ali has just put the dough in the tray, and he asks about the next step.\n\n**Which sentence completes Ali's speech bubble?**",
+   "kok": "Two students play a question game in an English lesson. Both of them have the same recipe, but there is a gap on each card. Student A can't see Student B's card.\n\n**What should Student A ask Student B?**",
    "secenekler": [
-    "I don't like bread at all.",
-    "What should I do after I put the dough in the tray?",
-    "I bought this bread last week.",
-    "Bread is cheap."
+    "How long do I freeze the mixture?",
+    "What do I mix with the yoghurt?",
+    "Where do I pour the mixture?",
+    "What do I do after I mix them?"
    ],
    "cevap": "B",
-   "ilke": "Süreç içinde sonraki adımı sorma.",
-   "veri": "Ali fırın tepsisi başında.",
-   "sonuc": "Sonraki adım sorusu.",
+   "ilke": "Bilgi boşluğu sorusu, kendi kartında eksik olup ötekinde bulunan bilgiyi ister.",
+   "veri": "A'nın 1. adımında yoğurtla karışacak malzeme boş; B'de 'strawberries' yazıyor.",
+   "sonuc": "A, yoğurtla neyi karıştıracağını sormalıdır.",
    "celdiriciler": {
-    "A": "Adım sorusu değil.",
-    "C": "Geçmiş; süreç değil.",
-    "D": "Bilgi; soru değil."
+    "A": "B'nin kartındaki boşluğu sorar; A bu süreyi biliyor.",
+    "C": "İki kartta da yazan bir bilgiyi sorar.",
+    "D": "2. adımın kendi kartında yazdığını görmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/17.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T17.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Mutfakta Ali ve babası.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Eksik bilgiler yalnız kartlardadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "meyveli dondurma bilgi boşluğu",
+   "gorsel_islev": "Eksik bilgiler yalnız kartlardadır."
   },
   {
    "no": 18,
@@ -624,24 +650,25 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "At a cultural event, Kerem asks Ayşe about a traditional drink.\n<i>Kerem:</i> How do you make Turkish coffee?\n<i>Ayşe:</i> Put one cup of cold water and a spoon of coffee in the pot. Add sugar if you like. Cook it slowly. Don't let it boil over!\n\n**Which of the following is NOT true according to Ayşe's answer?**",
+   "kok": "At a cultural event, Kerem asks Ayşe about a traditional drink.\nKerem: How do you make Turkish coffee?\nAyşe: Put one cup of cold water and a spoon of coffee in the pot. Add sugar if you like. Cook it slowly. Don't let it boil over!\n\n**Which sentence is false according to Ayşe's answer?**",
    "secenekler": [
-    "You must always add sugar.",
-    "You need cold water.",
-    "You cook it slowly.",
-    "It shouldn't boil over."
+    "Everybody has to add sugar.",
+    "You start with cold water.",
+    "You cook it on low heat.",
+    "You watch it carefully."
    ],
    "cevap": "A",
-   "ilke": "'if you like' isteğe bağlı.",
-   "veri": "Şeker isteğe bağlı.",
-   "sonuc": "Zorunlu değil.",
+   "ilke": "Yanlış cümle, konuşmada söylenenle çelişen cümledir.",
+   "veri": "'Add sugar if you like' şekerin isteğe bağlı olduğunu söylüyor.",
+   "sonuc": "Herkesin şeker eklemesi gerektiği yanlıştır.",
    "celdiriciler": {
-    "B": "Doğru.",
-    "C": "Doğru.",
-    "D": "Doğru."
+    "B": "'Cold water' ayrıntısını kahve için uygun bulmaz, metne bakmaz.",
+    "C": "'Slowly' ile 'on low heat' arasındaki yakınlığı görmez.",
+    "D": "'Don't let it boil over' uyarısının dikkat istediğini çıkaramaz."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -662,16 +689,17 @@
     "(1) Use bananas, apples and strawberries. (2) No, just wash and cut the fruit."
    ],
    "cevap": "D",
-   "ilke": "Boşluklar önceki ve sonraki replikle uyumlu.",
-   "veri": "Öneri + pişirme sorusuna yanıt.",
-   "sonuc": "Uyumlu yanıtlar.",
+   "ilke": "Her boşluk hem önceki soruya hem sonraki tepkiye uymalıdır.",
+   "veri": "'Great!' bir öneriye verilen tepkidir; 'Do I need to cook anything?' pişirmeyi soruyor.",
+   "sonuc": "Öneri ve 'No, just wash and cut the fruit' birlikte uyar.",
    "celdiriciler": {
-    "A": "(2) Meyve salatası pişirilmez.",
-    "B": "(1) 'Great!' tepkisiyle çelişir.",
-    "C": "(2) Soruya yanıt değil."
+    "A": "Malzemeleri doğru bulur; meyve salatasının pişirilmediğini atlar.",
+    "B": "İkinci yanıtı doğru bulur, Elif'in 'Great!' tepkisini hesaba katmaz.",
+    "C": "İlk yanıtı doğru bulur, ikinci sorunun evet/hayır yanıtı istediğini atlar."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -686,22 +714,23 @@
    "kok_tipi": "olumlu",
    "kok": "In the school canteen, Ece shares an opinion with her friend.\n<i>Ece:</i> I think homemade bread is better than bread from the shop. What do you think?\n\n**Which answer exchanges an idea with a reason?**",
    "secenekler": [
-    "I buy bread every morning.",
-    "Bread is made from flour.",
-    "I agree, because it is fresh and has no chemicals.",
-    "What time is it?"
+    "I buy my bread every morning.",
+    "I agree with your idea, Ece.",
+    "I agree, because it is fresher.",
+    "I know how people make bread."
    ],
    "cevap": "C",
-   "ilke": "Görüş + gerekçe.",
-   "veri": "'What do you think?'",
-   "sonuc": "Görüş + neden.",
+   "ilke": "Fikir alışverişi, görüşü ve nedenini birlikte ister.",
+   "veri": "Ece 'What do you think?' diye soruyor; kök nedeni de istiyor.",
+   "sonuc": "Görüşü nedeniyle veren yanıt C'dir.",
    "celdiriciler": {
-    "A": "Rutin; görüş yok.",
-    "B": "Bilgi; görüş yok.",
-    "D": "İlgisiz."
+    "A": "Ekmekle ilgili alışkanlığını söyler, görüş bildirmez.",
+    "B": "Görüş bildirir, neden eklemeyi unutur.",
+    "D": "Yapılışı bildiğini söylemeyi görüş belirtmek sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   }
  ]
 }

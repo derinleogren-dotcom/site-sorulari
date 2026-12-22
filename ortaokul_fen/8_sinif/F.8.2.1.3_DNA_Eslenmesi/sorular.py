@@ -312,7 +312,7 @@ q("neden_sonuc","bağlam","kolay",
 CIZ["P06"]=iki_dna("GACT",ters=True)
 q("hata_bulma","görselli","orta",
 "Sinan, eşlenme sonucunda oluşan iki DNA'yı defterine çiziyor; eski zincirleri koyu, yeni zincirleri turuncu boyuyor. Öğretmeni çizimin eşlenmenin işleyişine uymadığını söylüyor.\n\n**Sinan'ın çizimindeki hata hangisidir?**",
-["Eski iki zincir aynı DNA'da kalmış, yeni iki zincir ayrı bir DNA oluşturmuştur.","İki DNA'nın baz dizilişleri farklı çizilmiştir.","Yeni zincirlerde adenin timinle eşleşmemiştir.","DNA'lar tek zincirli çizilmiştir."],
+["Eski iki zincir aynı DNA'da kalmıştır.","İki DNA'nın baz dizilişleri farklı çizilmiştir.","Yeni zincirlerde adenin timinle eşleşmemiştir.","DNA'lar tek zincirli çizilmiştir."],
 [None,"Çizimdeki iki DNA'nın dizilişi aynıdır (GACT / CTGA); hata zincirlerin dağılımındadır.",
  "Yeni zincirlerde de A–T ve G–C eşleşmeleri doğrudur.",
  "Çizimdeki iki DNA da çift zincirlidir."],
@@ -321,8 +321,8 @@ q("hata_bulma","görselli","orta",
 def _dna_miktar(ax):
     t=[0,2,4,6,8,10,12,14,16,18,20]; y=[1,1,1,1.3,1.6,1.9,2,2,2,1,1]
     ax.step(t,y,where="post",c="#1565c0",lw=2) if False else ax.plot(t,y,"-o",c="#1565c0",ms=4)
-    ax.axvspan(6,12,color="#fff59d",alpha=.5); ax.axvspan(16,18,color="#c8e6c9",alpha=.6)
-    ax.text(9,2.35,"P aralığı",ha="center",fontsize=9.5,weight="bold"); ax.text(17,2.35,"R aralığı",ha="center",fontsize=9.5,weight="bold")
+    ax.axvspan(4,12,color="#fff59d",alpha=.5); ax.axvspan(16,18,color="#c8e6c9",alpha=.6)
+    ax.text(8,2.35,"P aralığı",ha="center",fontsize=9.5,weight="bold"); ax.text(17,2.35,"R aralığı",ha="center",fontsize=9.5,weight="bold")
     ax.set_xticks(t); ax.set_ylim(0,2.6); ax.set_yticks([0,1,2]); ax.set_xlabel("Zaman (saat)",fontsize=9.5); ax.set_ylabel("Çekirdekteki göreli\nDNA miktarı",fontsize=9.5)
     ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
 CIZ["P07"]=(_dna_miktar,(5.6,3.0))
@@ -336,11 +336,11 @@ q("veri_yorumlama","grafikli","orta",
 # 8
 q("varsayim","bağlam","zor",
 "Ders kitabını okuyan Arda, eşlenme sırasında hücrede serbest hâlde bulunan nükleotidlerin eski zincirlerin karşısına eşleşme kuralına uygun olarak yerleştiğini öğreniyor ve bu kural olmasaydı ne olacağını merak ediyor.\n\n**Serbest nükleotidler eski zincirin karşısına rastgele yerleşseydi aşağıdakilerden hangisi beklenirdi?**",
-["Oluşan yeni DNA'ların baz dizilişi, eşlenen DNA'nınkinden farklı olurdu.","Yeni DNA'lar tek zincirli olurdu.","Eşlenme sonunda tek bir DNA oluşurdu.","Eski zincirler eşlenmeden sonra yok olurdu."],
+["Yeni DNA'ların baz dizilişi eski DNA'dan farklı olurdu.","Yeni DNA'lar tek zincirli olurdu.","Eşlenme sonunda tek bir DNA oluşurdu.","Eski zincirler eşlenmeden sonra yok olurdu."],
 [None,"Nükleotidler yine eski zincirin karşısına yerleşirdi; DNA'lar çift zincirli olurdu.",
  "Zincirler yine ayrılıp her biri yeni zincire kalıp olurdu; yine iki DNA oluşurdu.",
  "Eşleşmenin rastgele olması eski zincirlerin korunmasını etkilemez."],
-"Yeni zincirin dizilişi, eski zincir kalıp kullanılarak A–T ve G–C kuralına göre belirlenir; bu sayede yeni DNA'lar eski DNA'nın aynısı olur. Nükleotidler rastgele yerleşseydi yeni zincirlerin dizilişi kalıba uymaz, oluşan DNA'lar eski DNA'dan ve birbirinden farklı olurdu. Bu durumda yeni hücrelere aynı kalıtsal bilgi aktarılamazdı.")
+"Yeni zincirin dizilişi, eski zincir kalıp kullanılarak A–T ve G–C kuralına göre belirlenir; bu sayede yeni DNA'lar eski DNA'nın aynısı olur. Nükleotidler rastgele yerleşseydi yeni zincirlerin dizilişi kalıba uymaz, oluşan DNA'lar eski DNA'dan ve birbirinden farklı olurdu. Bu durumda yeni hücrelere aynı kalıtsal bilgi aktarılamazdı.",kurgu="KG5")
 # 9
 CIZ["P09"]=(catal("GATCCA",3,yeni_u=(4,5),yeni_a=(3,4,5),serbest=[(6.6,1.2,"G"),(6.6,-2.6,"A")],s=1.0),(5.4,3.6))
 q("oncullu","öncüllü","zor",
@@ -366,14 +366,14 @@ q("kural_uygulama","görselli","orta",
  "2. zincirin son bazı C'dir; karşısına C değil G gelmelidir."],
 "Modelde 2. zincirin dizilişi soldan sağa A C G T T C'dir. Eşleşme kuralına göre bu bazların karşısına sırasıyla T G C A A G gelir. Bu dizi 1. zincirle aynıdır; yani 2. zincirin karşısında oluşan yeni zincir, ayrılan 1. zincirin bir benzeri olur. B seçeneği kalıp zincirin kendisini yazmıştır.","P11")
 # 12
-GEM["P12"]=("""One panel: a school stage seen from the audience, clean illustration. Twelve teenage students stand in two facing rows of six. Every student wears a plain coloured vest; there are four vest colours (red, blue, green, yellow). At the left end of the stage, three facing pairs still hold hands across the gap between the rows. At the right end, the two rows have let go of each other's hands and stepped back, leaving a wide gap. Beside the stage on the right, a group of six more students in the same four vest colours stand waiting, ready to step into the gap. No text, no numbers, no letters on vests.""",[])
+GEM["P70"]=("""One panel: a sculptor's workbench seen from slightly above, natural colours, realistic. On a wooden table there are exactly two separate sets, one on the left and one on the right, with a clear empty gap between them. Each set consists of one raised seashell-shaped relief tile and one hollow mould tile with the matching seashell-shaped cavity, lying next to each other. In the left set the raised tile is old, dark grey, worn and chipped, while the hollow mould is brand new, clean and bright white. In the right set the hollow mould is old, dark grey, worn and chipped, while the raised tile is brand new, clean and bright white. Same size tiles, all four fully visible. No people, no text, no letters, no numbers.""",[])
 q("model_benzetme","görselli","kolay",
-"8/B sınıfı, bilim şenliğinde DNA'nın eşlenmesini drama ile canlandırıyor. Karşılıklı el ele tutuşan öğrenciler baz çiftlerini, her öğrencinin yeleğinin rengi bir bazı temsil ediyor.\n\n**Dramada sahnenin yanında bekleyen ve açılan sıraların arasına geçecek öğrenciler eşlenmede neyi temsil eder?**",
-["Hücrede serbest hâlde bulunan nükleotidleri","Eşlenmeden önceki DNA'nın eski zincirlerini","Eşlenme sonunda oluşan yeni hücreleri","DNA'nın paketlendiği kromozomları"],
-[None,"Eski zincirleri sahnede el ele tutuşan iki sıra temsil eder; bekleyen öğrenciler sonradan eklenir.",
- "Dramada hücre bölünmesi canlandırılmamaktadır; bekleyenler zincirlere tek tek eklenecek birimlerdir.",
- "Kromozom, DNA'nın paketlenmiş hâlidir; zincirlere tek tek katılan birimler nükleotidlerdir."],
-"Sahnedeki iki sıra DNA'nın iki eski zincirini, sıraların ayrılması eşlenmenin başlangıcını gösterir. Kenarda bekleyen öğrenciler, açılan zincirlerin karşısına yerleşecek olan ve hücrede serbest hâlde bulunan nükleotidlere karşılık gelir. Yeleklerinin renk taşıması, her nükleotidin bir baz içerdiğini gösterir.","P12")
+"Bir atölyede deniz kabuğu kabartması ile onun çukur kalıbı yıllardır birlikte saklanıyor. Ustabaşı Rıza Bey bu ikiliyi ayırıyor; eski kabartmadan yeni bir kalıp, eski kalıptan da yeni bir kabartma çıkarıyor. Atölyedeki işin bitmiş hâlini fotoğraflayıp DNA'nın eşlenmesine benzetiyor.\n\n**Rıza Bey'in fotoğrafındaki ikililer, eşlenmenin hangi sonucunu gösterir?**",
+["Her DNA'da bir eski, bir yeni zincir bulunduğunu","Eski zincirlerin aynı DNA'da birlikte kaldığını","Yeni DNA'ların yalnız yeni zincirlerden oluştuğunu","Eski zincirlerin kullanıldıktan sonra yok olduğunu"],
+[None,"İki eski parçanın yan yana kaldığını sanır; oysa eski kabartma bir ikilide, eski kalıp öteki ikilidedir.",
+ "Yalnız parlak yeni parçalara bakar; her ikilide yıpranmış bir eski parça da vardır.",
+ "Kalıp olan parçanın tükendiğini sanır; eski parçaların ikisi de işin sonunda yerindedir."],
+"Eski ikili ayrılmış, her eski parça eksik eşinin oluşmasına kalıplık etmiştir. Bu yüzden fotoğraftaki iki ikilinin her birinde bir eski, bir yeni parça vardır. DNA eşlenirken de iki zincir ayrılır, her birinin karşısına yeni zincir kurulur ve oluşan iki DNA'nın her biri bir eski, bir yeni zincir taşır.","P70",kurgu="KG12",islev="Öğrenci eski ve yeni parçaların ikililere nasıl dağıldığı bilgisini yalnız görselden alır.")
 # 13
 GEM["P13"]=("""Three panels side by side, the same child's knee seen from the front in each, textbook-style illustration. Panel 1: a fresh scrape on the knee, a small reddish raw area with a few tiny red dots. Panel 2: the same area covered by a dark brown scab, with thin pink new skin forming around the edges of the scab. Panel 3: the knee completely healed, normal skin with only a very faint lighter patch. No text, no numbers.""",["K","L","M"])
 q("neden_sonuc","görselli","orta",
@@ -447,7 +447,7 @@ def _p18(ax):
     ax.set_xlim(0,8.4); ax.set_ylim(-3.4,.6); ax.axis("off")
 CIZ["P18"]=(_p18,(5.6,2.9))
 q("gorus_degerlendirme","görselli","zor",
-"Fen dersinde DNA'nın eşlenmesi konuşulurken üç öğrenci görüşlerini paylaşıyor.\n\n**Konuşma balonlarındaki görüşlerden hangileri doğrudur?**",
+"Fen dersinde öğretmen, DNA'nın eşlenmesi sırasında zincirlere ne olduğunu ve yeni zincirin nasıl kurulduğunu soruyor. Üç öğrenci bu konudaki görüşünü söylüyor.\n\n**Konuşma balonlarındaki görüşlerden hangileri doğrudur?**",
 ["Deniz ve Ceren'in","Yalnız Deniz'in","Bora ve Ceren'in","Deniz, Bora ve Ceren'in"],
 [None,"Ceren'in görüşü de doğrudur; yeni zincirin dizilişi kalıp olan eski zincire göre belirlenir.",
  "Bora'nın görüşü yanlıştır; eski zincirler ayrılıp farklı DNA'lara geçer.",
@@ -482,16 +482,21 @@ CIZ["P21"]=agac(["Eşlenmede DNA'nın iki zinciri birbirinden ayrılır.",
  "Eşlenmede yalnız bir eski zincir kalıp olur.",
  "Eşlenme, hücre bölündükten sonra gerçekleşir.",
  "Yeni zincirler serbest nükleotidlerden oluşur.",
- "Eşlenme sonunda her DNA'da bir eski zincir bulunur.",
- "Yeni DNA'ların baz dizilişleri farklıdır.",
- "Eşlenmede A ile T, G ile C eşleşir."],fs=9,w=20,gen=(6.0,4.8))
-q("tanilayici_agac","görselli","zor",
-"Okul biyoloji kulübünün hazırladığı bir etkinlikte öğrenciler her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip okları izleyerek bir çıkışa ulaşıyor.\n\n**Tanılayıcı ağaçtaki bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["3","4","1","2"],
-[None,"Son ifade doğrudur; her yeni DNA bir eski zincir taşır. Bunu Y sayan öğrenci 4'e ulaşır.",
- "\"Yalnız bir eski zincir kalıp olur.\" ifadesini doğru sayan öğrenci bu yola girer; oysa iki zincir de kalıp olur.",
- "Bu çıkışa, ikinci ifadeyi D ve yeni zincirlerin serbest nükleotidlerden oluştuğu ifadesini Y sayan öğrenci ulaşır."],
-"İlk ifade doğrudur (D), öğrenci ikinci ifadeye geçer. \"Yalnız bir eski zincir kalıp olur.\" yanlıştır (Y), çünkü iki zincir de kalıp olur; öğrenci \"Eşlenme sonunda her DNA'da bir eski zincir bulunur.\" ifadesine gelir. Bu ifade doğrudur (D) ve öğrenci 3. çıkışa ulaşır.","P21")
+ "     ?     ",
+ "Kalıp zincir eşlenmeden sonra parçalanır.",
+ "Eşlenmede G ile C eşleşir."],fs=9,w=20,gen=(6.0,4.8))
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P21",kurgu="KG9",
+ k="Biyoloji kulübünün bülteninde basılan ağaçta mürekkep lekesi bir kutuyu kapatmış. Bültenin arkasında \"Hatasız ilerleyenler 4. çıkışa ulaşır.\" yazıyor.\n\n**Lekenin altındaki ifade hangisi olabilir?**",
+ s=["Eşlenme sonunda oluşan iki DNA'nın baz dizilişi farklıdır.",
+ "Eşlenme, hücre bölünmeden önce gerçekleşir.",
+ "Eşlenmede adeninin karşısına timin gelir.",
+ "Eşlenme sonunda bir DNA'dan iki DNA oluşur."],
+ cel=[None,
+ "Bu ifade doğrudur; hatasız ilerleyen kişi D okunu izleyip 3. çıkışa giderdi.",
+ "Adenin timinle eşleşir; doğru olan bu ifade kişiyi 4. çıkışa değil 3. çıkışa götürür.",
+ "Eşlenme sonunda iki DNA oluşur; ifade doğru olduğu için 4. çıkışın Y oku izlenmez."],
+ coz="4. çıkışın yolu D, Y, Y'dir. DNA'nın zincirleri ayrılır (D) ve iki eski zincir de kalıp olduğu için ikinci ifade yanlıştır (Y). Kapalı kutuda da Y denmesi gerektiğine göre oradaki ifade yanlış olmalıdır. Oluşan iki DNA'nın baz dizilişi aynıdır; farklı olduğunu söyleyen ifade yanlıştır.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 22
 q("oncullu","öncüllü","orta",
 "Bir fen dergisinde, DNA'nın eşlenmesiyle ilgili bir okuyucu sorusu yanıtlanıyor. Yanıtta şu üç bilgi yer alıyor:\n\nI. Eşlenme sonunda birbirinin aynısı iki DNA oluşur.\nII. Eşlenmede eski zincirler birbirine bağlı kalır, yeni zincirler ayrı bir DNA oluşturur.\nIII. Eşlenmede kullanılan nükleotidler hücrede serbest hâlde bulunur.\n\n**Dergideki yanıtta yer alan bilgilerden hangileri doğrudur?**",
@@ -514,7 +519,7 @@ q("model_benzetme","görselli","kolay",
 [None,"Sıraların ayrılabilmesi modelin güçlü yönüdür; zincirlerin ayrılmasını iyi gösterir.",
  "Yandaki serbest tuğlalar hücredeki serbest nükleotidleri temsil eder; bu modelin eksiği değildir.",
  "İki sıra, DNA'nın iki zincirini doğru biçimde temsil eder."],
-"Modelde sıraların ayrılması zincirlerin ayrılmasını, yandaki tuğlalar serbest nükleotidleri iyi temsil eder. Ancak fotoğraftaki sıralarda kırmızı yeşile, mavi maviye takılmıştır; tuğlalar renkten bağımsız olarak birbirine takılabilir. Oysa DNA'da adenin yalnız timinle, guanin yalnız sitozinle eşleşir; model bu kuralı gösteremez.","P24")
+"Modelde sıraların ayrılması zincirlerin ayrılmasını, yandaki tuğlalar serbest nükleotidleri iyi temsil eder. Ancak görseldeki sıralarda kırmızı yeşile, mavi maviye takılmıştır; tuğlalar renkten bağımsız olarak birbirine takılabilir. Oysa DNA'da adenin yalnız timinle, guanin yalnız sitozinle eşleşir; model bu kuralı gösteremez.","P24")
 # 25
 q("karar_tercih","uzun şıklı","orta",
 "Ortaokul öğrencisi Zeynep, eşlenmeyi anlatan bir maket hazırlayacak. İzleyenlerin \"Eşlenmeden sonra eski zincirler nerede?\" sorusunu maketine bakarak yanıtlayabilmesini istiyor.\n\n**Zeynep'in amacına en uygun maket planı hangisidir?**",
@@ -560,14 +565,13 @@ def _p28(ax):
     ax.text(2.5,2.05,"Üst zincir",ha="center",fontsize=9.5,weight="bold")
     gosterge(ax,-.3,-2.2)
     ax.set_xlim(-.8,6.0); ax.set_ylim(-2.5,2.4); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P28"]=(_p28,(4.6,3.2))
-q("kural_uygulama","görselli","kolay",
-"Bir bilim müzesinde sergilenen DNA modelinde bazlar harfle değil, renkle gösterilmiş; renklerin anlamı modelin altındaki göstergede verilmiş. Rehber, model eşlenince üst zincirin karşısında yeni bir zincir oluşacağını anlatıyor.\n\n**Müzedeki modelin üst zincirinin karşısında oluşacak yeni zincirin baz dizilişi soldan sağa hangisidir?**",
-["C A T G G T","G T A C C A","A C C A T G","C A T G G A"],
-[None,"Bu dizi üst zincirin kendisidir; yeni zincir üst zincirin tamamlayıcısıdır.",
- "Bu dizi üst zincirin tersten okunuşudur; bazlar karşılıklı eşleştirilmemiştir.",
- "Son konumda üst zincirde A (kırmızı) vardır; karşısına A değil T gelmelidir."],
-"Göstergeye göre üst zincirdeki renkler soldan sağa G T A C C A bazlarını gösterir. Eşleşme kuralına göre bu bazların karşısına C A T G G T gelir. Bu dizi modelin alt zinciriyle aynıdır; D seçeneği son bazı eşleştirirken hata yapmıştır.","P28")
+q("kural_uygulama","bağlam","zor",
+"Bir laboratuvarda 1000 nükleotidden oluşan bir DNA bölümü deney tüpünde bir kez eşlenecek. Teknisyen Melek, bu bölümde 200 adenin nükleotidi bulunduğunu biliyor ve tüpe her çeşit nükleotidden tam gerektiği kadar koymak istiyor.\n\n**Melek'in tüpe kaç guanin nükleotidi koyması gerekir?**",
+["200","300","500","600"],
+["Dört nükleotidin sayısını eşit sanır; adeninle eşit olan guanin değil timindir.",None,
+ "Bir yeni zincirdeki toplam nükleotid sayısını bulur; bu sayının dört çeşide dağıldığını unutur.",
+ "1000 − 400 = 600 bulur ama bunun guanin ile sitozinin toplamı olduğunu unutur."],
+"Bölümde 200 adenin varsa karşılarında 200 timin vardır. Kalan 1000 − 400 = 600 nükleotidin yarısı guanin, yarısı sitozindir; yani bölümde 300 guanin bulunur. Bir kez eşlenince aynı bölümden iki tane olur. Eski zincirler korunduğundan ikinci bölümü tamamlamak için tüpte 300 serbest guanin nükleotidi gerekir.",sira=True,dogru="300",kurgu="KG6")
 # 29
 q("neden_sonuc","bağlam","zor",
 "Bir genetik danışmanı, eşlenmede oluşan bir hatanın etkisini anlatmak için şu örneği veriyor: Bir deri hücresinde eşlenme sırasında yeni zincirlerden birine yanlış bir nükleotid yerleşmiş ve hücre bu hatayı onaramadan bölünmüştür.\n\n**Danışmanın örneğindeki bölünmenin sonucuyla ilgili hangisi doğrudur?**",
@@ -583,14 +587,20 @@ def _p30(ax):
     ax.plot(t,k,"-o",c="#1565c0",lw=2,ms=4,label="K hücresi"); ax.plot(tl,l,"--s",c="#e65100",lw=2,ms=4,label="L hücresi")
     ax.set_xticks(range(0,25,2)); ax.set_ylim(0,2.6); ax.set_yticks([0,1,2]); ax.set_xlabel("Zaman (saat)",fontsize=9.5); ax.set_ylabel("Çekirdekteki göreli\nDNA miktarı",fontsize=9.5)
     ax.legend(fontsize=9,frameon=False,loc="upper center",ncol=2); ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False); ax.tick_params(labelsize=9)
-CIZ["P30"]=(_p30,(5.8,3.0))
-q("veri_yorumlama","grafikli","zor",
-"Bir laboratuvarda, iki farklı dokudan alınan K ve L hücrelerinin çekirdeklerindeki DNA miktarı bir gün boyunca izleniyor. Her hücre bölündüğünde ölçüme yeni hücrelerden biriyle devam ediliyor.\n\n**Grafikteki değişimlere göre K ve L hücreleri için hangisi söylenebilir?**",
-["K hücresi bir günde iki kez, L hücresi bir kez DNA'sını eşleyip bölünmüştür.","L hücresi K hücresinden daha sık bölünmüştür.","K hücresinde bölünme, DNA eşlenmeden gerçekleşmiştir.","İki hücre de bir günde aynı sayıda bölünmüştür."],
-[None,"L'de DNA miktarı bir kez artıp bir kez azalmıştır; K'de bu döngü iki kez görülür.",
- "K'de her düşüşten önce DNA miktarı iki katına çıkmıştır; bölünmeden önce eşlenme gerçekleşmiştir.",
- "K'de iki, L'de bir düşüş vardır; bölünme sayıları farklıdır."],
-"Grafikte DNA miktarının 1'den 2'ye çıkması eşlenmeyi, 2'den 1'e inmesi bölünmeyi gösterir. K hücresinde bu artış ve azalış bir gün içinde iki kez (2–4 ve 12–14. saatlerde eşlenme; 9. ve 19. saatlerde bölünme), L hücresinde ise bir kez görülür. Bu nedenle K hücresi L'den daha sık bölünen bir dokuya aittir.","P30")
+def _p71(ax):
+    D=[("K",4,0),("L",2,2),("M",1,3),("N",0,4)]
+    for i,(a,x,y) in enumerate(D):
+        ax.bar(i-.19,x,.36,color="#5d4037",ec="#222",label="İşaretli zincir taşıyan DNA" if i==0 else None); ax.bar(i+.19,y,.36,color="#ffb74d",ec="#222",label="İşaretli zincir taşımayan DNA" if i==0 else None)
+        ax.text(i-.19,x+.08,str(x),ha="center",fontsize=9); ax.text(i+.19,y+.08,str(y),ha="center",fontsize=9)
+    ax.set_xticks(range(4)); ax.set_xticklabels([f"{d[0]} tahmini" for d in D]); ax.set_yticks(range(5)); ax.set_ylim(0,5.6); ax.set_ylabel("DNA sayısı"); ax.legend(fontsize=8.5,ncol=2,loc="upper center"); ax.spines[["top","right"]].set_visible(False)
+CIZ["P71"]=(_p71,(6,3.0))
+q("model_yorumlama","grafikli","zor",
+"Bir araştırmacı, iki zinciri de işaretlenmiş tek bir DNA'yı yalnız işaretsiz nükleotid bulunan bir tüpe koyuyor. DNA art arda iki kez eşleniyor ve dört DNA oluşuyor. Dört öğrenci, bu DNA'ların kaçında işaretli zincir bulunacağını önceden tahmin edip grafiğe geçirmiş.\n\n**Öğrencilerin tahminlerinden hangisi deneyin sonucuyla uyuşur?**",
+["K","L","M","N"],
+["İşaretin her eşlenmede bütün yeni zincirlere geçtiğini sanır; yeni zincirler işaretsiz nükleotidlerden kurulur.",None,
+ "İki eski zincirin aynı DNA'da birlikte kaldığını sanır; zincirler ilk eşlenmede ayrılıp iki farklı DNA'ya geçer.",
+ "Eski zincirlerin eşlenme sırasında yok olduğunu sanır; eski zincirler korunur ve kalıp olur."],
+"İlk eşlenmede iki işaretli zincir ayrılır; oluşan iki DNA'nın her birinde bir işaretli, bir işaretsiz zincir bulunur. İkinci eşlenmede bu iki işaretli zincir yine korunur ve iki ayrı DNA'da yer alır. Öteki iki DNA yalnız işaretsiz zincirlerden oluşur. Dört DNA'nın ikisi işaretli zincir taşır; bu sonuç L tahminidir.","P71",sira=True,dogru="L",kurgu="KG7",islev="Öğrenci öğrencilerin tahmin ettiği DNA sayıları bilgisini yalnız görselden alır.")
 
 # 31
 q("hata_bulma","bağlam","kolay",
@@ -640,17 +650,14 @@ q("karsilastirma","görselli","orta",
  "Eşlenmede hücredeki serbest nükleotidler kullanılır; malzemesiz kopyalama olmaz."],
 "Fotokopide asıl belge bir bütün olarak korunur, kopya ise tamamen yeni kâğıt ve mürekkeple oluşur. Eşlenmede ise asıl DNA'nın iki zinciri birbirinden ayrılır; her eski zincir yeni bir zincirle eşleşerek ayrı bir DNA'da yer alır. İki süreçte de kopya asılla aynıdır; fark, asıl yapının korunma biçimindedir.","P34")
 # 35
-CIZ["P35"]=harita({"d":(0,3.1,"DNA","#e3f2fd"),"k":(0,1.4,"K","#fff59d"),"s":(4.4,3.1,"Serbest\nnükleotid","#e3f2fd"),
-                   "l":(4.4,1.4,"L","#fff59d"),"m":(2.2,-.2,"M","#fff59d")},
-                  [("d","k","zincirleri\nayrılır"),("k","l","kalıp olur"),("s","l","eşleşme kuralıyla\nyerleşir"),("k","m","birlikte\noluşturur"),("l","m","")],
-                  gen=(5.4,3.3),xl=(-1.3,5.9),yl=(-.8,3.7),fs=9.5)
-q("kavram_iliskisi","görselli","orta",
-"Fen bilimleri öğretmeni Esra Hanım, eşlenmeyle ilgili bir kavram haritası hazırlamış; haritadaki üç kavramın yerine K, L ve M harflerini yazmış.\n\n**Esra Hanım'ın kavram haritasında K, L ve M yerine sırasıyla hangi kavramlar gelmelidir?**",
-["Eski zincir – Yeni zincir – Yeni DNA","Yeni zincir – Eski zincir – Yeni DNA","Eski zincir – Serbest nükleotid – Kromozom","Gen – Yeni zincir – Yeni DNA"],
-[None,"Kalıp olan, zincirleri ayrılan DNA'dan gelen eski zincirdir; K ile L yer değiştirmiştir.",
- "Serbest nükleotid haritada zaten verilmiştir; L, nükleotidlerin yerleşmesiyle oluşan yeni zincirdir.",
- "DNA'nın zincirleri ayrıldığında ortaya genler değil, tek tek eski zincirler çıkar."],
-"DNA'nın zincirleri ayrılınca eski zincirler (K) ortaya çıkar ve her biri kalıp olur. Kalıbın karşısına serbest nükleotidlerin eşleşme kuralıyla yerleşmesi yeni zinciri (L) oluşturur. Bir eski ve bir yeni zincir birlikte yeni DNA'yı (M) meydana getirir.","P35")
+CIZ["P72"]=tab(["Tüp","DNA'nın bir zinciri","Tüpteki serbest nükleotidler"],[["K","A A T A T T","Adenin, timin"],["L","G C C G C G","Adenin, timin"],["M","A C G A T C","Adenin, guanin, sitozin"],["N","A A A A A A","Timin"]],gen=(6,2.2))
+q("karar_tercih","tablolu","zor",
+"Biyoteknoloji laboratuvarında çalışan Koray, dört tüpe çift zincirli kısa birer DNA bölümü koyuyor. Tüplere konan serbest nükleotid çeşitleri birbirinden farklı; eşlenme için gereken öteki bütün maddeler ise her tüpte yeterince var.\n\n**Koray hangi tüpteki DNA bölümünün eşlenmesini tamamlamasını beklemelidir?**",
+["K","L","M","N"],
+[None,"Adenin ve timinin her DNA'ya yeteceğini sanır; bu bölümdeki zincirler guanin ve sitozin gerektirir.",
+ "Dört çeşitten üçünün bulunmasını yeterli sayar; adeninlerin karşısına gelecek timin tüpte yoktur.",
+ "Yalnız tabloda yazılı zinciri düşünür; timinlerden oluşan öteki zincirin karşısına adenin gerekir."],
+"Eşlenmede iki zincirin de karşısına yeni zincir kurulur. K'deki bölümün iki zincirinde yalnız adenin ve timin vardır; tüpte ikisi de bulunduğu için eşlenme tamamlanır. L'de guanin ve sitozin, M'de timin eksiktir. N'de yazılı zincir için timin yeter ama karşı zincir timinlerden oluşur ve tüpte adenin yoktur.","P72",kurgu="KG8",islev="Öğrenci tüplerdeki baz dizilişi ve nükleotid çeşidi bilgisini yalnız görselden alır.")
 # 36
 CIZ["P36"]=tab(["Grup","Yeni zincirlerin\nkurulma biçimi","Kuruluma başlanan\nnokta sayısı","Tamamlanma\nsüresi (dk)"],
  [["1","Önce üst, sonra alt zincir","1","24"],["2","İki zincir aynı anda","1","12"],["3","İki zincir aynı anda","3","5"]],gen=(6,1.9),sut=[.1,.4,.27,.23],fs=9)
@@ -662,13 +669,13 @@ q("deney_yorumlama","tablolu","zor",
  "Öğrencilerin dikkati ölçülmemiştir; gruplar arasındaki fark kurma biçimiyle açıklanır."],
 "1. ve 2. gruplar tek noktadan başlamış; iki zinciri aynı anda kuran 2. grup süreyi yarıya indirmiştir. 2. ve 3. gruplar ise iki zinciri aynı anda kurmuş; üç noktadan başlayan 3. grup daha da hızlı bitirmiştir. Böylece iki zincirin aynı anda ve birden çok noktadan kalıp olarak kullanılmasının eşlemeyi hızlandırdığı sonucuna varılır.","P36")
 # 37
-q("olumsuz_kok","bağlam","kolay",
-"Biyoloji öğretmeni Nuri Bey, DNA eşlenmesinin hangi hücrelerde ve ne zaman gerçekleştiğini anlatan bir sunum hazırlıyor.\n\n**Nuri Bey'in sunumunda aşağıdaki ifadelerden hangisi <u>yer almamalıdır</u>?**",
-["Eşlenme yalnız üreme hücrelerini oluşturan hücrelerde gerçekleşir.","Bölünecek bir vücut hücresi DNA'sını önce eşler.","Büyüme ve yara onarımı sırasında eşlenme sık gerçekleşir.","Eşlenme, hücrenin çekirdeğindeki DNA'da gerçekleşir."],
-[None,"Vücut hücreleri de bölünmeden önce DNA'larını eşler; ifade doğrudur.",
- "Büyüme ve onarımda hücre bölünmesi arttığı için eşlenme de sık görülür; ifade doğrudur.",
- "Hücrenin DNA'sının büyük bölümü çekirdektedir ve eşlenme orada gerçekleşir; ifade doğrudur."],
-"Bölünen her hücre, üreme hücresi olsun olmasın, bölünmeden önce DNA'sını eşler. Deri, kemik iliği ve kök ucu gibi bölünen vücut hücrelerinde de eşlenme gerçekleşir. Bu nedenle eşlenmenin yalnız üreme hücrelerine özgü olduğunu söyleyen A ifadesi sunuma girmemelidir.")
+q("kanit_secme","bağlam","orta",
+"Doku kültürü uzmanı Hale, bir kaptaki hücrelerin birkaç saat içinde bölüneceğini düşünüyor. Meslektaşı bu düşünceye ikna olmak için mikroskopla ve ölçüm aletleriyle elde edilmiş bir kanıt istiyor.\n\n**Hale'nin düşüncesini en güçlü biçimde destekleyen kanıt hangisidir?**",
+["Çekirdeklerdeki DNA miktarının iki katına çıkmış olması","Hücrelerin DNA'sında dört çeşit nükleotid bulunması","Hücrelerin hepsinin aynı kalıtsal bilgiyi taşıması","Kaptaki hücre sayısının son bir gündür değişmemesi"],
+[None,"Her hücrede bulunan bir özelliği bölünme belirtisi sanır; bölünmeyen hücrelerin DNA'sında da dört çeşit nükleotid vardır.",
+ "Aynı kalıtsal bilgiyi yeni bölünme belirtisi sanır; aynı canlının bölünmeyen hücreleri de aynı bilgiyi taşır.",
+ "Sayının sabit kalmasını hazırlık belirtisi sanır; bölünmeyi hiç gerçekleştirmeyen hücrelerin sayısı da değişmez."],
+"Hücre bölünmeden önce DNA'sını eşler; böylece çekirdekteki DNA miktarı iki katına çıkar. Hücrelerde bu artışın görülmesi bölünmeye hazırlandıklarını gösterir. Dört çeşit nükleotidin ya da aynı kalıtsal bilginin bulunması bölünmeyen hücreler için de geçerlidir; sayının sabit kalması ise bölünme olmadığını gösterir.",kurgu="KG18")
 # 38
 def _p38(ax):
     d=[("GTAC","CATG","E","Y"),("GTAC","CATG","Y","Y"),("GTAC","CTTG","E","Y"),("GTAC","GTAC","E","Y")]
@@ -688,13 +695,21 @@ q("kural_uygulama","görselli","zor",
  "4. çizimde yeni zincir eski zincirin aynısı çizilmiştir; yeni zincir eski zincirin tamamlayıcısı olmalıdır."],
 "Eşlenmeden sonra oluşan DNA, eski zincirlerden birini (koyu) ve onun karşısına eşleşme kuralıyla kurulmuş yeni bir zinciri (turuncu) taşır. 1. çizimde eski GTAC zincirinin karşısında turuncu CATG zinciri vardır; bu doğru bir üründür. 3. çizimde zincir renkleri doğru olsa da T'nin karşısına yine T çizildiği için eşleşme kuralı bozulmuştur.","P38")
 # 39
-q("neden_sonuc","bağlam","kolay",
-"Kuyruğu kopan bir kertenkelenin birkaç hafta içinde yeni bir kuyruğu çıkıyor. Bir doğa belgeselinde, yeni kuyruğu oluşturan hücrelerin eski kuyruktaki hücrelerle aynı kalıtsal bilgiyi taşıdığı anlatılıyor.\n\n**Yeni kuyruktaki hücrelerin aynı kalıtsal bilgiyi taşımasının nedeni hangisidir?**",
-["Hücreler bölünmeden önce DNA'larını eşlediği için her yeni hücreye aynı DNA geçer.","Her yeni hücre DNA'sını çevredeki besinlerden hazır olarak alır.","Yeni hücrelerde DNA bulunmadığı için kalıtsal bilgi değişmez.","Bölünme sırasında DNA ikiye bölünür ve her hücreye yarısı geçer."],
-[None,"DNA besinlerle hazır alınmaz; hücre kendi DNA'sını eşleyerek yenisini oluşturur.",
- "Canlı hücrelerin hepsi kalıtsal bilgiyi taşıyan DNA'ya sahiptir.",
- "DNA ikiye bölünseydi her hücre eksik bilgi alırdı; eşlenme sayesinde her hücre bilginin tamamını alır."],
-"Yeni kuyruk, kuyruk ucundaki hücrelerin defalarca bölünmesiyle oluşur. Her bölünmeden önce DNA eşlenerek birbirinin aynısı iki DNA oluşur ve bunlardan biri her yeni hücreye geçer. Böylece yeni hücreler eski hücrelerle aynı kalıtsal bilgiyi taşır; D seçeneği eşlenmeyi atlayıp DNA'nın bölündüğünü varsayar.")
+def _p73(ax):
+    def h(x,y,r):
+        ax.add_patch(mp.Circle((x,y),r,fc="#e8f5e9",ec="#2e7d32",lw=1.6)); ax.add_patch(mp.Circle((x,y),r*.38,fc="#b39ddb",ec="#4527a0",lw=1.1))
+    h(0,0,.95)
+    for i in range(8): h(4.2+(i%4)*1.0,.5-(i//4)*1.0,.48)
+    _ok(ax,(1.3,0),(3.3,0)); ax.text(0,-1.45,"Başlangıç",ha="center",fontsize=10,weight="bold"); ax.text(5.7,-1.45,"Gözlemin sonu",ha="center",fontsize=10,weight="bold")
+    ax.set_xlim(-1.2,8); ax.set_ylim(-1.8,1.3); ax.set_aspect("equal"); ax.axis("off")
+CIZ["P73"]=(_p73,(5.6,2.0))
+q("cikarim","görselli","orta",
+"Bir embriyolog, deniz kestanesinin döllenmiş yumurtasını mikroskopta izliyor. Hücrelerin hepsi aynı anda bölünüyor; her bölünmede oluşan yeni hücreler bir sonraki bölünmeden önce DNA'larını yeniden eşliyor. Embriyolog, gözlemin başını ve sonunu çiziyor.\n\n**Embriyoloğun çizdiği son duruma ulaşılana kadar art arda kaç kez DNA eşlenmesi gerçekleşmiştir?**",
+["2","3","4","8"],
+["Bir bölünmeyi eksik sayar; iki bölünme sonunda 4 hücre oluşur.",None,
+ "Hücre sayısını ikiye bölüp 8 : 2 = 4 der; oysa hücre sayısı her bölünmede ikiye katlanır.",
+ "Son durumdaki hücre sayısını eşlenme sayısı sanır; hücreler aynı anda bölündüğü için sayı her seferinde ikiye katlanır."],
+"Çizime göre bir hücreden 8 hücre oluşmuştur. Hücreler aynı anda bölündüğü için sayı 1, 2, 4, 8 biçiminde artar; bu üç bölünme demektir. Her bölünmeden önce DNA bir kez eşlendiği için art arda 3 eşlenme gerçekleşmiştir. Böylece sekiz hücrenin hepsi aynı kalıtsal bilgiyi taşır.","P73",sira=True,dogru="3",kurgu="KG6",islev="Öğrenci gözlemin sonundaki hücre sayısı bilgisini yalnız görselden alır.")
 # 40
 q("gorus_degerlendirme","bağlam","orta",
 "Selin ile Kaan, bölünmeye hazırlanan bir hücredeki DNA miktarının nasıl değiştiğini tartışıyor.\nSelin: \"Eşlenme tamamlandığında hücredeki DNA miktarı iki katına çıkar.\"\nKaan: \"Bölünmeden sonra her yeni hücredeki DNA miktarı, ana hücrenin eşlenmeden önceki miktarına eşit olur.\"\n\n**Selin ile Kaan'ın görüşleri için hangisi doğrudur?**",
@@ -713,16 +728,14 @@ q("karar_tercih","görselli","kolay",
  "Olgun yaprak büyümesini tamamlamıştır; hücre sayısı çok olsa da bölünme sıklığı düşüktür."],
 "Eşlenme bölünmeye hazırlanan hücrelerde gerçekleştiği için hücrelerin sık bölündüğü bir bölge seçilmelidir. Soğanın uzamakta olan beyaz kök uçlarında hücreler sürekli bölünerek kökü uzatır. Hücre sayısının fazla olması (M ve N) tek başına bölünmenin sık olduğunu göstermez.","P41")
 # 42
-q("deney_tasarimi","uzun şıklı","zor",
-"Biyoloji öğretmeni Ayla Hanım, öğrencilerinden \"Soğan kökünün uzaması, kök ucundaki hücrelerin DNA'sını eşlemesine bağlıdır.\" hipotezini sınayan bir deney planlamalarını istiyor. Laboratuvarda DNA eşlenmesini durduran bir madde bulunuyor.\n\n**Bu hipotezi sınamak için en uygun deney planı hangisidir?**",
-["Aynı büyüklükteki iki soğandan birini su, diğerini aynı miktarda su ve eşlenmeyi durduran madde içeren kaba koyup aynı ortamda bekletmek ve kök uzunluklarını karşılaştırmak",
- "Bir soğanı eşlenmeyi durduran madde içeren suya koyup kök uzunluğunu bir hafta boyunca her gün ölçmek ve kaydetmek",
- "Farklı büyüklükteki iki soğandan birini aydınlık, diğerini karanlık ortama koyup kök uzunluklarını karşılaştırmak",
- "İki soğanı da eşlenmeyi durduran madde içeren suya koyup birini sıcak, diğerini soğuk ortamda bekletmek"],
-[None,"Karşılaştırma yapılacak maddesiz bir kap yoktur; kökün yavaş uzamasının nedeni maddeye bağlanamaz.",
- "Bu planda değiştirilen ışıktır; eşlenme hiç etkilenmemektedir. Ayrıca soğanların büyüklüğü farklıdır.",
- "İki kapta da madde vardır; değiştirilen sıcaklıktır, eşlenmenin etkisi sınanamaz."],
-"Hipotez eşlenme ile kök uzaması arasında bir ilişki kurar; bu nedenle tek fark eşlenmenin durdurulup durdurulmaması olmalıdır. A planında soğanların büyüklüğü, su miktarı ve ortam aynı tutulmuş, yalnız bir kaba madde eklenmiştir; kök uzunlukları karşılaştırılarak hipotez sınanabilir. B planı da maddeyi kullanır ama kontrol grubu olmadığı için sonucu yorumlanamaz.")
+CIZ["P74"]=tab(["Kap","Sıcaklık","Besin miktarı","Başlangıçtaki hücre"],[["1","37 °C","10 mL","1000"],["2","30 °C","10 mL","1000"],["3","30 °C","20 mL","1000"],["4","37 °C","10 mL","5000"]],gen=(6,2.2))
+q("deney_tasarimi","tablolu","orta",
+"Maya hücreleriyle çalışan Tolga, \"Sıcaklık, hücrelerin DNA'larını eşleme sıklığını etkiler.\" hipotezini sınamak istiyor. Hazırladığı dört kapta sekiz saat boyunca kaç eşlenme gerçekleştiğini ölçecek; ancak yalnız iki kabı karşılaştırmaya yetecek kadar ölçüm malzemesi var.\n\n**Tolga'nın hipotezini sınamak için hangi iki kabı karşılaştırması gerekir?**",
+["1 ve 2","1 ve 3","2 ve 3","1 ve 4"],
+[None,"Sıcaklığın farklı olmasını yeterli sayar; bu kaplarda besin miktarı da farklıdır, sonucun nedeni bilinemez.",
+ "Tek farklı koşulu doğru arar ama sıcaklığı değil besin miktarını değiştirmiş olur.",
+ "Sıcaklığı aynı tutmayı gerekli sanır; bu kaplarda değişen, başlangıçtaki hücre sayısıdır."],
+"Hipotezde etkisi araştırılan koşul sıcaklıktır; iki kap yalnız sıcaklık bakımından farklı olmalıdır. 1. ve 2. kaplarda sıcaklık 37 °C ve 30 °C, besin miktarı ve başlangıçtaki hücre sayısı ise aynıdır. 1 ile 3'te iki koşul birden değişir; 2 ile 3'te ve 1 ile 4'te sıcaklık aynıdır.","P74",kurgu="KG11",islev="Öğrenci kaplardaki koşullar bilgisini yalnız görselden alır.")
 # 43
 GEM["P43"]=("""Two panels side by side, the same scene style: a clear glass jar filled with water with a brown onion bulb resting on its mouth so that only the bottom of the bulb touches the water, clean textbook illustration, side view. Panel 1: from the bottom of the bulb many long, white, healthy roots hang deep into the water, reaching almost to the bottom of the jar. Panel 2: the same kind of jar and onion of the same size, but only a few tiny white root bumps, a few millimetres long, at the bottom of the bulb. No text, no numbers, no labels.""",["1. kap","2. kap"])
 q("hipotez_sinama","görselli","zor",
@@ -743,26 +756,27 @@ q("hata_bulma","tablolu","orta",
  "Yeni DNA'lar eşleşme kuralıyla kurulduğu için eşlenen DNA ile aynı dizilişe sahiptir; 4. satır doğrudur."],
 "Eşlenmede eski DNA'nın iki zinciri ayrılır ve her biri farklı bir yeni DNA'ya geçer. Bu nedenle eşlenmeden sonra oluşan her DNA'da bir eski zincir bulunur; Kerem 3. satıra 2 yazarak hata yapmıştır. Diğer satırlar DNA sayısının ikiye çıktığını, DNA'ların çift zincirli kaldığını ve dizilişin korunduğunu doğru gösterir.","P44")
 # 45
-CIZ["P45"]=tab(["İfade","Ece","Barış","Nil"],
- [["1. Eşlenmede iki eski zincir de kalıp olur.","D","D","Y"],
-  ["2. Eşlenme, hücre bölündükten sonra gerçekleşir.","Y","D","Y"],
-  ["3. Eşlenmeyle oluşan DNA'ların baz dizilişleri aynıdır.","D","D","D"],
-  ["4. Eşlenme sonunda hücredeki gen çeşitleri artar.","Y","Y","D"]],gen=(6,2.2),sut=[.64,.12,.12,.12],fs=9)
+CIZ["P45"]=tab(["İfade","Ece","Barış","Nil","Kaan"],
+ [["1. Eşlenmede iki eski zincir de kalıp olur.","D","D","Y","D"],
+  ["2. Eşlenme, hücre bölündükten sonra gerçekleşir.","Y","D","Y","Y"],
+  ["3. Eşlenmeyle oluşan DNA'ların baz dizilişleri aynıdır.","D","D","D","Y"],
+  ["4. Eşlenme sonunda hücredeki gen çeşitleri artar.","Y","Y","D","Y"]],gen=(6.2,2.2),sut=[.6,.1,.1,.1,.1],fs=9)
 q("dy_dizisi","tablolu","orta",
-"Üç öğrenci, öğretmenlerinin hazırladığı dört ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendiriyor. Öğretmen öğrencilerin işaretlerini bir tabloda topluyor.\n\n**Öğretmenin tablosuna göre bütün ifadeleri doğru değerlendiren öğrenci kimdir?**",
-["Ece","Barış","Nil","Hiçbiri"],
+"Dört öğrenci, öğretmenlerinin hazırladığı dört ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendiriyor. Öğretmen öğrencilerin işaretlerini bir tabloda topluyor.\n\n**Öğretmenin tablosuna göre bütün ifadeleri doğru değerlendiren öğrenci kimdir?**",
+["Ece","Barış","Nil","Kaan"],
 [None,"Barış 2. ifadeyi D işaretlemiştir; eşlenme bölünmeden önce gerçekleşir.",
  "Nil 1. ifadeyi Y, 4. ifadeyi D işaretlemiştir; ikisi de hatalıdır.",
- "Ece'nin dört işareti de doğrudur."],
+ "Kaan 3. ifadeyi Y işaretlemiştir; yeni zincirler eşleşme kuralıyla kurulduğu için iki DNA'nın dizilişi aynıdır."],
 "1. ve 3. ifadeler doğrudur: iki eski zincir de kalıp olur ve oluşan DNA'lar aynı dizilişe sahiptir. 2. ifade yanlıştır, çünkü eşlenme bölünmeden önce gerçekleşir; 4. ifade de yanlıştır, çünkü eşlenme var olan genleri kopyalar, yeni gen çeşidi oluşturmaz. Doğru dizi D–Y–D–Y'dir ve bu diziyi yalnız Ece işaretlemiştir.","P45")
 # 46
-q("gorus_degerlendirme","bağlam","orta",
-"Fen dersinde öğretmen \"Eşlenme sırasında eski DNA'nın zincirlerine ne olur?\" diye soruyor.\nYusuf: \"Zincirlerden biri korunur, diğeri parçalanıp yeni zincire malzeme olur.\"\nNehir: \"İki zincir de korunur ve her biri yeni oluşan DNA'lardan birinde yer alır.\"\nTuna: \"İki zincir de korunur ve yeni DNA'lardan birinde birlikte kalır.\"\n\n**Öğrencilerden hangisinin yanıtı doğrudur?**",
-["Nehir'in","Yusuf'un","Tuna'nın","Nehir ve Tuna'nın"],
-[None,"Eski zincirler parçalanmaz; ikisi de kalıp olur ve korunur.",
- "Eski zincirler birlikte kalsaydı biri tamamen eski, diğeri tamamen yeni iki DNA oluşurdu.",
- "Tuna'nın yanıtı eşlenmeye uymaz; yalnız Nehir doğru yanıt vermiştir."],
-"Eşlenmede iki eski zincir birbirinden ayrılır ve her biri yeni bir zincir için kalıp olur. Böylece eski zincirlerin ikisi de korunur, ama farklı DNA'larda yer alır; Nehir'in yanıtı bunu anlatır. Tuna'nın yanıtı eski zincirlerin bir arada kaldığını, Yusuf'unki ise birinin yıkıldığını öne sürdüğü için yanlıştır.")
+CIZ["P75"]=tab(["Hücre","Alındığı yer","Ölçülen DNA miktarı (birim)"],[["K","İnsan derisi","12"],["L","İnsan karaciğeri","6"],["M","Soğan kök ucu","68"],["N","Soğan yaprağı","34"]],gen=(6,2.2))
+q("veri_yorumlama","tablolu","zor",
+"Bir araştırma merkezinde dört vücut hücresinin çekirdeğindeki DNA miktarı ölçülüyor. Eşlenmeden önce insanın vücut hücresinde 6 birim, soğanın vücut hücresinde ise 34 birim DNA bulunduğu biliniyor. Araştırmacı Sevda, bölünmeye hazırlanan hücreleri ayırmak istiyor.\n\n**Sevda'nın tablosuna göre hangi hücreler DNA'sını eşlemiştir?**",
+["K ve M","M ve N","L ve N","Yalnız M"],
+[None,"DNA miktarı büyük olan hücreleri seçer; soğan hücresinde eşlenmeden önce de 34 birim DNA vardır.",
+ "Bilinen miktarla aynı değeri taşıyanları seçer; bu hücreler DNA'sını henüz eşlememiştir.",
+ "En büyük değeri arar; insan derisindeki hücrede de miktar 6'dan 12'ye, yani iki katına çıkmıştır."],
+"Eşlenmeyi tamamlayan hücrede DNA miktarı o canlı için bilinen miktarın iki katı olur. İnsanda 6'nın iki katı 12'dir; K bu değeri taşır. Soğanda 34'ün iki katı 68'dir; M bu değeri taşır. L ve N ise eşlenmeden önceki miktardadır. Farklı canlıların hücreleri doğrudan birbiriyle karşılaştırılmaz.","P75",kurgu="KG15",islev="Öğrenci hücrelerde ölçülen DNA miktarı bilgisini yalnız görselden alır.")
 # 47
 def _p47(ax):
     P=[("1",3,(3,4),(3,4)),("2",5,(),()),("3",1,(1,2,3,4),(1,2,3,4))]
@@ -772,14 +786,13 @@ def _p47(ax):
         ax.text(-.2,oy,et,fontsize=12,weight="bold",ha="center",va="center",bbox=dict(boxstyle="circle,pad=.3",fc="#fff9c4",ec="#555"))
     gosterge2(ax,.2,-11.4)
     ax.set_xlim(-.7,5.0); ax.set_ylim(-11.8,2.2); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P47"]=(_p47,(3.4,5.6))
-q("surec_siralama","görselli","orta",
-"Bir belgesel için hazırlanan animasyonun üç karesi, eşlenmekte olan aynı DNA bölümünü farklı anlarda gösteriyor. Karelerde eski zincirler koyu, yeni nükleotidler turuncu.\n\n**Animasyon kareleri zamana göre sıralanırsa doğru dizi hangisi olur?**",
-["2 – 1 – 3","1 – 2 – 3","3 – 1 – 2","2 – 3 – 1"],
-[None,"1. karede zincirler kısmen açılmıştır; tamamen kapalı olan 2. kare daha öncedir.",
- "Bu sıralama ters kurulmuştur; zincirlerin en çok açıldığı kare en sonda olmalıdır.",
- "3. karede zincirler 1. karedekinden daha fazla açılmış ve daha çok yeni nükleotid eklenmiştir; 3, 1'den sonra gelir."],
-"Eşlenmeden önce DNA'nın zincirleri tamamen bağlıdır (2). Zincirler bir uçtan açılmaya başladıkça açılan bölümde yeni nükleotidler yerleşir (1). Açılma ilerledikçe daha uzun bir bölüm ayrılır ve daha fazla yeni nükleotid eklenir (3).","P47")
+q("karsilastirma","bağlam","orta",
+"Bir kök hücre uzmanı, bir hücreyi DNA'sını eşlemeye başlamadan hemen önce inceliyor. Aynı hücreye eşlenme tamamlandıktan sonra, ama hücre henüz bölünmemişken yeniden bakıyor ve iki incelemenin notlarını karşılaştırıyor.\n\n**Uzmanın iki incelemesi arasında aşağıdakilerden hangisi değişmiştir?**",
+["Çekirdekteki toplam nükleotid sayısı","Genlerdeki bazların diziliş sırası","İncelenen hücrenin sayısı","DNA'daki nükleotid çeşidi sayısı"],
+[None,"Yeni DNA'nın farklı bir dizilişle kurulduğunu sanır; eşleşme kuralı dizilişin aynı kalmasını sağlar.",
+ "Eşlenmeyi hücre bölünmesiyle karıştırır; hücre henüz bölünmediği için hâlâ tek hücredir.",
+ "Miktarın artmasıyla yeni çeşitlerin geldiğini sanır; DNA'da yine aynı dört çeşit nükleotid vardır."],
+"Eşlenmede her eski zincirin karşısına yeni nükleotidler yerleşir; çekirdekteki DNA ve toplam nükleotid sayısı iki katına çıkar. Yeni zincirler eşleşme kuralıyla kurulduğu için bazların dizilişi değişmez. Nükleotid çeşidi yine dörttür. Hücre bölünmediği için hücre sayısı da aynıdır.",kurgu="KG2")
 # 48
 GEM["P48"]=("""Two panels side by side, clean illustration on a classroom table. Panel 1: a small child's hand pressing flat into a smooth slab of soft grey clay inside a shallow tray, fingers spread. Panel 2: the same clay slab with a clear hollow hand-shaped imprint in it; next to the tray lies a white plaster hand shape that has just been removed from the imprint, matching it exactly. No text, no numbers.""",[])
 q("model_benzetme","görselli","kolay",
@@ -818,7 +831,7 @@ q("karar_tercih","görselli","zor",
 # 50
 q("model_benzetme","bağlam","kolay",
 "Bir oyuncakçıda satılan iki sıralı yap-boz şeridinde, üst sıradaki her parçanın girintisi alt sıradaki yalnız bir parça biçimine uyuyor. Oyunun amacı, şeridin iki sırası ayrıldıktan sonra her sıranın eksik eşlerini kutudaki parçalarla tamamlamak.\n\n**Bu oyun, DNA eşlenmesinin hangi özelliğini en iyi temsil eder?**",
-["Her eski zincirin karşısına yalnız uygun bazlara sahip nükleotidlerin yerleşmesini","DNA'nın kromozom içinde paketlenmesini","Eşlenmenin yalnız üreme hücrelerinde gerçekleşmesini","Eşlenme sonunda eski zincirlerin yok olmasını"],
+["Eski zincirin karşısına yalnız uygun nükleotidlerin gelmesini","DNA'nın kromozom içinde paketlenmesini","Eşlenmenin yalnız üreme hücrelerinde gerçekleşmesini","Eşlenme sonunda eski zincirlerin yok olmasını"],
 [None,"Oyunda paketlenme ya da sarılma yoktur; yalnız eşleşen parçalar tamamlanmaktadır.",
  "Eşlenme bölünen bütün hücrelerde gerçekleşir; oyun da hücre türüyle ilgili bir bilgi içermez.",
  "Oyunda ayrılan sıralar korunur ve tamamlanır; eski zincirler de eşlenmede korunur."],
@@ -833,7 +846,7 @@ o("model_tasarimi","orta",
   "Renkleri eski/yeni zincirle doğru eşleştirip renk farkının amacını açıklamayan cevap 1 puan."),
  ("Modelle eşlenmeyi göstermek için yapılacak işlemleri sırasıyla yazınız.","1) Kahverengi iki çubuk ve aralarındaki baz çiftleriyle (iki ayıcık takılı kürdanlar) DNA kurulur. 2) Kürdanlardaki ayıcık çiftleri ortadan ayrılarak iki eski zincir birbirinden uzaklaştırılır. 3) Her eski zincirdeki ayıcığın karşısına eşleşme kuralına uygun renkte yeni ayıcık takılır ve bu ayıcıklar turuncu çubukla birleştirilir.",3,
   "Zincirlerin ayrılması ve yeni bazların eklenmesi adımlarını doğru sırada yazıp eşleşme kuralını belirtmeyen cevap 2 puan; adımlardan yalnız birini yazan cevap 1 puan."),
- ("Model tamamlandığında oluşan DNA'ların renk düzeni nasıl olmalıdır?","İki DNA oluşmalı ve her birinde bir kahverengi (eski) ve bir turuncu (yeni) çubuk bulunmalıdır; iki DNA'daki ayıcık dizilişi birbirinin aynısı olmalıdır.",2,
+ ("Model tamamlandığında oluşan DNA'ların renk düzenini yazınız.","İki DNA oluşmalı ve her birinde bir kahverengi (eski) ve bir turuncu (yeni) çubuk bulunmalıdır; iki DNA'daki ayıcık dizilişi birbirinin aynısı olmalıdır.",2,
   "Her DNA'da bir eski bir yeni zincir olduğunu yazıp dizilişlerin aynı olduğunu belirtmeyen cevap 1 puan.")],"P51")
 # O2
 def _p52(ax):
@@ -850,7 +863,7 @@ o("kural_uygulama","orta",
   "İki bazdan yalnız birini doğru gerekçeyle yazan cevap 1 puan."),
  ("Alt eski zincirin karşısında eşlenme tamamlandığında oluşacak yeni zincirin baz dizilişini soldan sağa yazınız.","G C A T T G (üst eski zincirle aynı dizi)",2,
   "Altı bazdan en çok biri hatalı olan cevap 1 puan."),
- ("Eşlenme bittiğinde oluşan iki DNA'nın baz dizilişleri neden aynı olur? Açıklayınız.","İki eski zincir birbirinin tamamlayıcısıdır ve her biri eşleşme kuralına göre kendi tamamlayıcısını kurar. Böylece her yeni DNA'da üst zincir GCATTG, alt zincir CGTAAC olur; iki DNA eşlenen DNA'nın aynısıdır.",2,
+ ("Eşlenme bittiğinde oluşan iki DNA'nın baz dizilişinin aynı olmasını nedeniyle açıklayınız.","İki eski zincir birbirinin tamamlayıcısıdır ve her biri eşleşme kuralına göre kendi tamamlayıcısını kurar. Böylece her yeni DNA'da üst zincir GCATTG, alt zincir CGTAAC olur; iki DNA eşlenen DNA'nın aynısıdır.",2,
   "Eşleşme kuralına değinip iki eski zincirin tamamlayıcı olduğuna bağlamayan cevap 1 puan.")],"P52")
 # O3
 def _p53(ax):
@@ -865,17 +878,17 @@ o("veri_yorumlama","orta",
   "Aralıkları doğru yazıp gerekçe göstermeyen ya da üç aralıktan yalnız ikisini yazan cevap 1 puan."),
  ("6–8, 16–18 ve 26–28. saatlerde DNA miktarının azalmasını açıklayınız.","Bu aralıklarda hücre bölünmüştür; eşlenmeyle oluşan iki DNA'dan biri her yeni hücreye geçtiği için ölçülen hücredeki DNA miktarı yarıya inmiştir.",2,
   "Azalmayı bölünmeye bağlayıp DNA'nın yeni hücrelere paylaştırılmasını açıklamayan cevap 1 puan."),
- ("Grafiğe göre bu hücreler kaç saatte bir bölünmektedir? Bölünmeden önce neden her seferinde eşlenme görüldüğünü açıklayınız.","Yaklaşık 10 saatte bir. Bölünmeyle oluşacak her yeni hücrenin kalıtsal bilginin tamamını alabilmesi için DNA bölünmeden önce eşlenmelidir.",3,
+ ("Bu hücrelerin kaç saatte bir bölündüğünü yazınız; her bölünmeden önce eşlenme görülmesinin nedenini açıklayınız.","Yaklaşık 10 saatte bir. Bölünmeyle oluşacak her yeni hücrenin kalıtsal bilginin tamamını alabilmesi için DNA bölünmeden önce eşlenmelidir.",3,
   "Süreyi doğru bulup eşlenmenin gerekliliğini açıklamayan ya da yalnız açıklamayı doğru yapan cevap 2 puan; süreyi yanlış bulup eşlenmeyi yalnız \"bölünme için\" diye geçiştiren cevap 1 puan.")],"P53")
 # O4 — deney tasarlatan
 GEM["P54"]=("""One panel: laboratory materials neatly arranged on a white bench, clean textbook illustration, seen from slightly above. Four identical small brown onion bulbs without roots; four identical clear glass jars; a jug of water; a small dropper bottle with a plain unlabeled cap; a plastic ruler; a measuring cylinder; a marker pen. No people, no text, no labels, no numbers.""",[])
 o("deney_tasarimi","zor",
-"Gizem, laboratuvardaki dropper şişesinde DNA eşlenmesini durduran bir madde bulunduğunu öğreniyor. \"Kök ucundaki hücreler DNA'larını eşleyemezse soğan kökü uzamaz.\" hipotezini masadaki malzemelerle sınamak istiyor.",
+"Gizem, laboratuvardaki damlalıklı şişede DNA eşlenmesini durduran bir madde bulunduğunu öğreniyor. \"Kök ucundaki hücreler DNA'larını eşleyemezse soğan kökü uzamaz.\" hipotezini masadaki malzemelerle sınamak istiyor.",
 [("Deneyin bağımsız, bağımlı ve iki kontrol değişkenini yazınız.","Bağımsız: suya eşlenmeyi durduran maddenin eklenip eklenmemesi. Bağımlı: belirli bir sürede oluşan kök uzunluğu. Kontrol: soğanların büyüklüğü ve türü, su miktarı, sıcaklık, ışık, bekletme süresi.",3,
   "Bağımsız ve bağımlı değişkeni doğru yazıp tek kontrol değişkeni veren cevap 2 puan; değişkenlerden yalnız birini doğru yazan cevap 1 puan."),
  ("Deneyin adımlarını sırasıyla yazınız.","1) Dört kavanoza ölçü silindiriyle eşit miktarda su koymak. 2) İki kavanoza aynı sayıda damla madde eklemek, ikisini maddesiz bırakmak ve kalemle işaretlemek. 3) Soğanları köksüz tabanları suya değecek biçimde yerleştirip aynı ortamda bekletmek. 4) Örneğin beş gün sonra kökleri cetvelle ölçüp gruplara göre karşılaştırmak.",3,
   "Maddeli ve maddesiz grupları kurup ölçüm yapan ama eşit koşulları (su miktarı, süre, ortam) belirtmeyen cevap 2 puan; yalnız \"suya madde katıp bakarım\" düzeyinde kalan cevap 1 puan."),
- ("Hipotezi destekleyen sonuç ne olmalıdır?","Maddeli kavanozlardaki soğanlarda kökler oluşmamalı ya da maddesiz kavanozlardakilere göre çok kısa kalmalıdır.",1,
+ ("Hipotezi destekleyecek sonucu yazınız.","Maddeli kavanozlardaki soğanlarda kökler oluşmamalı ya da maddesiz kavanozlardakilere göre çok kısa kalmalıdır.",1,
   "Bu maddede kısmi puan yoktur.")],"P54")
 # O5
 def _p55(ax):
@@ -896,16 +909,16 @@ o("hata_bulma","orta",
 # O6
 def _p56(ax):
     c={"E":(ESKI,"#ffcc80"),"Y":(YENI,"#ffe0b2")}
-    def mini(x,y,u,a,hata=False):
-        _lad(ax,x,y,"ATGC",s=.42,ur=c[u][0],ufc=c[u][1],ar=c[a][0],afc=c[a][1],harf=False)
+    def mini(x,y,u,a,hata=False,ust="ATGC",alt="TACG"):
+        _lad(ax,x,y,ust,alt,s=.42,ur=c[u][0],ufc=c[u][1],ar=c[a][0],afc=c[a][1],harf=True,fs=7.5)
         if hata: ax.add_patch(mp.Rectangle((x+2*.42-.19,y-.62),.38,1.24,fc="none",ec="#c62828",lw=2,ls="--",zorder=9))
     mini(0,0,"E","E"); _no(ax,.65,-1.05,"K")
     pos1=[(3.2,1.6,"E","Y",False,"L"),(3.2,-1.6,"Y","E",True,"M")]
     for x,y,u,a,h,et in pos1:
-        mini(x,y,u,a,h); _no(ax,x+.65,y-1.05,et); _ok(ax,(1.5,0 if y>0 else 0),(x-.4,y),fs=9)
+        mini(x,y,u,a,h,ust="ATTC" if h else "ATGC"); _no(ax,x+.65,y-1.05,et); _ok(ax,(1.5,0 if y>0 else 0),(x-.4,y),fs=9)
     pos2=[(6.6,2.4,"P"),(6.6,.8,"R"),(6.6,-.8,"S"),(6.6,-2.4,"T")]
     for i,(x,y,et) in enumerate(pos2):
-        src=pos1[i//2]; u_,a_=(("E","Y") if i%2==0 else ("Y","E")) if i<2 else (("Y","E") if i%2==0 else ("E","Y")); mini(x,y,u_,a_,hata=(i==3)); _no(ax,x+1.7,y,et)
+        src=pos1[i//2]; u_,a_=(("E","Y") if i%2==0 else ("Y","E")) if i<2 else (("Y","E") if i%2==0 else ("E","Y")); mini(x,y,u_,a_,hata=(i==3),ust="ATTC" if i==3 else "ATGC",alt="TAAG" if i==3 else "TACG"); _no(ax,x+1.7,y,et)
         _ok(ax,(src[0]+1.5,src[1]),(x-.4,y))
     ax.text(.65,1.0,"1. eşlenme\nöncesi",ha="center",va="bottom",fontsize=9)
     ax.text(7.4,3.35,"2. eşlenme sonrası",ha="center",fontsize=9)
@@ -917,7 +930,7 @@ def _p56(ax):
 CIZ["P56"]=(_p56,(5.4,4.6))
 o("neden_sonuc","zor",
 "Bir genetik laboratuvarında hazırlanan şemada bir DNA'nın art arda iki kez eşlenmesi gösterilmiştir. Her eşlenmede kalıp olan zincirler koyu, o eşlenmede kurulan zincirler turuncu çizilmiştir. İlk eşlenmede yeni zincirlerden birine yanlış bir nükleotid yerleşmiş ve bu hata onarılmamıştır; hatalı baz çiftleri kesikli kırmızı çerçeveyle gösterilmiştir.",
-[("İlk eşlenmede hata hangi DNA'da oluşmuştur? Hatanın neden yalnız bu DNA'da görüldüğünü açıklayınız.","M'de. Hata, M'deki yeni (turuncu) zincire yanlış nükleotid yerleşmesiyle oluşmuştur; L'deki yeni zincir ayrı bir kalıp üzerinde kurulduğu için bu hatadan etkilenmemiştir.",2,
+[("İlk eşlenmede hatanın oluştuğu DNA'yı yazınız ve hatanın neden yalnız bu DNA'da görüldüğünü açıklayınız.","M'de. Hata, M'deki yeni (turuncu) zincire yanlış nükleotid yerleşmesiyle oluşmuştur; L'deki yeni zincir ayrı bir kalıp üzerinde kurulduğu için bu hatadan etkilenmemiştir.",2,
   "M'yi bulup hatanın tek bir yeni zincirde oluştuğunu açıklamayan cevap 1 puan."),
  ("İkinci eşlenmeden sonra P, R, S, T DNA'larından hangisinin hatayı taşıdığını ve nedenini yazınız.","T. M'nin hatalı yeni zinciri ikinci eşlenmede kalıp olmuş ve karşısına bu hatalı baza uyan nükleotid yerleşmiştir; böylece hata T'de kalıcı bir baz çifti hâline gelmiştir. M'nin doğru olan eski zincirinden oluşan S ise hatasızdır.",3,
   "T'yi bulup hatalı zincirin kalıp olmasıyla açıklamayan cevap 2 puan; yalnız \"M'den gelenler hatalıdır\" diyerek S ile T'yi ayırt etmeyen cevap 1 puan."),
@@ -950,19 +963,19 @@ o("model_benzetme","kolay",
 "Bir okulun bilim şenliğinde öğrenciler, DNA'nın eşlenmesini üç sahneden oluşan bir drama ile canlandırmıştır. Eşlenme sırasında sahneye katılan öğrenciler turuncu şapka takmıştır.",
 [("Her sahnenin eşlenmenin hangi aşamasını temsil ettiğini yazınız.","1: eşlenmeden önceki çift zincirli DNA. 2: DNA'nın iki zincirinin birbirinden ayrılması. 3: serbest nükleotidlerin eski zincirlerin karşısına yerleşmesiyle iki yeni DNA'nın oluşması.",3,
   "Üç sahneden ikisini doğru eşleştiren cevap 2 puan; yalnız birini doğru eşleştiren cevap 1 puan."),
- ("3. sahnede şapkasız ve şapkalı öğrencilerin dizilişi eşlenmeyle ilgili hangi bilgiyi gösterir?","Her yeni DNA'da bir sıra şapkasız (eski zincir) ve bir sıra şapkalı (yeni zincir) öğrenci vardır; eşlenmede her yeni DNA bir eski ve bir yeni zincir taşır.",2,
+ ("3. sahnede şapkasız ve şapkalı öğrencilerin dizilişinden eşlenmeyle ilgili çıkarılacak sonucu yazınız.","Her yeni DNA'da bir sıra şapkasız (eski zincir) ve bir sıra şapkalı (yeni zincir) öğrenci vardır; eşlenmede her yeni DNA bir eski ve bir yeni zincir taşır.",2,
   "Şapkaların eski/yeni zinciri gösterdiğini söyleyip her DNA'daki dağılımı açıklamayan cevap 1 puan."),
  ("Dramanın eşleşme kuralını daha iyi göstermesi için bir öneride bulununuz.","Yelek renkleri eşleştirilmeli: örneğin kırmızı yelekliler yalnız mavi yeleklilerle, yeşil yelekliler yalnız sarı yeleklilerle el ele tutuşmalıdır; böylece A–T ve G–C eşleşmesi gösterilir.",2,
   "Renk eşleştirmesi önerip hangi rengin hangisiyle eşleşeceğini belirtmeyen cevap 1 puan.")],"P58")
 # O9 — gözlem planı tasarlatan
-GEM["P59"]=("""One panel: a single long white onion root lying straight on a glass microscope slide, enlarged and clean textbook illustration, side view, root tip pointing right. Three regions of the root are visible: near the very tip on the right, a small slightly darker, dense, rounded tip region; in the middle, a smooth translucent region; on the left, an older region near the bulb with a few thin root hairs. No microscope, no people, no text, no numbers.""",["K","L","M"])
+GEM["P59"]=("""One panel: a single long white onion root lying straight on a glass microscope slide, enlarged and clean textbook illustration, side view, root tip pointing left. Three regions of the root are visible: near the very tip on the left, a small slightly darker, dense, rounded tip region; in the middle, a smooth translucent region; on the right, an older region near the bulb with a few thin root hairs. No microscope, no people, no text, no numbers.""",["K","L","M"])
 o("deney_tasarimi","zor",
 "Ufuk, soğan kökünün farklı bölgelerinde DNA eşlenmesinin ne sıklıkla gerçekleştiğini karşılaştırmak istiyor. Laboratuvarda mikroskop, lam, lamel ve hücreleri boyayan bir boya bulunuyor. Eşlenmiş kromozomların bölünen hücrelerde kalın, iki kollu yapılar olarak görülebildiğini biliyor.",
 [("Ufuk'un sınayabileceği bir hipotez yazınız.","Kök ucuna yakın K bölgesinde, eşlenmiş kromozom taşıyan (bölünmekte olan) hücre sayısı L ve M bölgelerindekinden fazladır.",2,
   "Bölgeleri karşılaştıran ama ölçülecek şeyi (eşlenmiş kromozom taşıyan hücre sayısı) belirtmeyen cevap 1 puan."),
  ("Gözlemin adımlarını, adil bir karşılaştırma yapılacak biçimde yazınız.","1) K, L ve M bölgelerinden eşit büyüklükte parçalar kesilir. 2) Parçalar aynı boyayla aynı sürede boyanıp lam-lamel arasında ezilir. 3) Her preparatta mikroskobun aynı büyütmesinde, aynı sayıda (ör. 100) hücre sayılır ve bunların kaçında iki kollu kalın kromozom görüldüğü kaydedilir. 4) Gözlem birkaç kökle tekrarlanır.",3,
   "Üç bölgeden örnek alıp sayım yapan ama eşit koşulları (aynı boyama, aynı hücre sayısı, tekrar) belirtmeyen cevap 2 puan; yalnız \"mikroskopta bakarım\" düzeyinde kalan cevap 1 puan."),
- ("Hipotezi destekleyen sonuç ne olur? Bu sonuç kökün büyümesiyle nasıl ilişkilendirilir?","K bölgesinde eşlenmiş kromozom taşıyan hücre oranı en yüksek çıkar. Kök ucundaki hücreler sık bölünerek kökün uzamasını sağlar; her bölünmeden önce DNA eşlendiği için eşlenme en sık burada görülür.",2,
+ ("Hipotezi destekleyecek sonucu yazınız ve bu sonucu kökün büyümesiyle ilişkilendiriniz.","K bölgesinde eşlenmiş kromozom taşıyan hücre oranı en yüksek çıkar. Kök ucundaki hücreler sık bölünerek kökün uzamasını sağlar; her bölünmeden önce DNA eşlendiği için eşlenme en sık burada görülür.",2,
   "Beklenen sonucu yazıp kök uzamasıyla ilişkilendirmeyen cevap 1 puan.")],"P59")
 # O10
 def _p60(ax):
@@ -978,14 +991,14 @@ o("veri_yorumlama","orta",
   "Artışı yazıp eşlenme ve bölünmeyle açıklamayan cevap 1 puan."),
  ("Madde eklendikten sonra hücre sayısının artmamasını açıklayınız.","Madde eşlenmeyi durdurduğu için hücreler DNA'larını eşleyemez; eşlenme olmadan bölünme gerçekleşmediğinden hücre sayısı artmaz.",2,
   "Eşlenmenin durduğunu söyleyip bölünmenin de durmasıyla ilişkilendirmeyen cevap 1 puan."),
- ("Madde eklendikten sonra hücre sayısının azalmamasından hücreler hakkında hangi sonuca varılabilir?","Hücre sayısı yaklaşık aynı kaldığı için madde hücreleri kısa sürede öldürmemiş, yalnız çoğalmalarını durdurmuştur.",2,
+ ("Madde eklendikten sonra hücre sayısının azalmamasından hücreler hakkında çıkarılabilecek sonucu yazınız.","Hücre sayısı yaklaşık aynı kaldığı için madde hücreleri kısa sürede öldürmemiş, yalnız çoğalmalarını durdurmuştur.",2,
   "\"Hücreler yaşıyor\" deyip çoğalmanın durduğunu belirtmeyen cevap 1 puan.")],"P60")
 # O11
 o("varsayim","zor",
 "Bir fen öğretmeni öğrencilerine iki \"ya öyle olsaydı\" durumu veriyor: 1. durumda hücreler DNA'larını eşlemeden bölünmekte, 2. durumda ise hücreler DNA'larını eşledikten sonra hiç bölünmeden yaşamaya devam etmektedir.",
-[("1. durumda oluşan yeni hücrelerin kalıtsal bilgisi nasıl etkilenirdi? Açıklayınız.","Hücredeki tek DNA takımı iki hücreye paylaştırılmak zorunda kalırdı; yeni hücreler kalıtsal bilginin yalnız bir bölümünü alır ya da hücrelerden biri hiç DNA almazdı. Hücreler eksik bilgiyle yaşamlarını sürdüremeyebilirdi.",3,
+[("1. durumda oluşan yeni hücrelerin kalıtsal bilgisinin nasıl etkileneceğini açıklayınız.","Hücredeki tek DNA takımı iki hücreye paylaştırılmak zorunda kalırdı; yeni hücreler kalıtsal bilginin yalnız bir bölümünü alır ya da hücrelerden biri hiç DNA almazdı. Hücreler eksik bilgiyle yaşamlarını sürdüremeyebilirdi.",3,
   "Yeni hücrelerin eksik kalıtsal bilgi alacağını söyleyip bunun nedenini (eşlenmemiş DNA'nın paylaştırılması) açıklamayan cevap 2 puan; yalnız \"hücreler farklı olur\" diyen cevap 1 puan."),
- ("2. durumda hücredeki DNA miktarı ve hücre sayısı nasıl değişirdi?","Hücredeki DNA miktarı iki katına çıkar ama hücre sayısı artmazdı; eşlenme tek başına yeni hücre oluşturmaz.",2,
+ ("2. durumda hücredeki DNA miktarının ve hücre sayısının nasıl değişeceğini yazınız.","Hücredeki DNA miktarı iki katına çıkar ama hücre sayısı artmazdı; eşlenme tek başına yeni hücre oluşturmaz.",2,
   "İki değişkenden yalnız birini doğru yazan cevap 1 puan."),
  ("İki durumu da değerlendirerek eşlenme ile bölünmenin birbirini nasıl tamamladığını açıklayınız.","Eşlenme kalıtsal bilginin iki tam kopyasını hazırlar; bölünme bu kopyaları iki yeni hücreye paylaştırır. Biri olmadan diğeri ya eksik bilgili hücreler ya da çoğalmayan hücreler oluşturur.",2,
   "İki olayın görevini yazıp birbirine bağlamayan cevap 1 puan.")])
@@ -1022,11 +1035,11 @@ o("karsilastirma","orta",
 GEM["P64"]=("""Three panels side by side, the same small brown lizard on a flat grey rock, side view, textbook illustration. Panel 1: the lizard with a full long tail. Panel 2: the lizard with its tail broken off short, leaving a short stump; the detached tail piece lies on the rock behind it. Panel 3: the lizard some weeks later with a new tail grown from the stump; the new part is slightly shorter and a little lighter in colour than the original tail was. No text, no numbers.""",["1","2","3"])
 o("neden_sonuc","orta",
 "Bir doğa belgeselinde, avcısından kaçmak için kuyruğunu koparan bir kertenkelenin birkaç hafta içinde yeni bir kuyruk çıkardığı gösterilmiştir.",
-[("2. ve 3. fotoğraf arasındaki sürede kuyruk kökündeki hücrelerde hangi iki olay sık sık gerçekleşir? Sırasıyla yazınız.","Önce DNA eşlenmesi, ardından hücre bölünmesi. Bu iki olay art arda tekrarlanarak çok sayıda yeni hücre oluşturur.",2,
+[("2. ve 3. fotoğraf arasındaki sürede kuyruk kökündeki hücrelerde sık sık gerçekleşen iki olayı sırasıyla yazınız.","Önce DNA eşlenmesi, ardından hücre bölünmesi. Bu iki olay art arda tekrarlanarak çok sayıda yeni hücre oluşturur.",2,
   "İki olayı yazıp sırasını belirtmeyen ya da yalnız birini yazan cevap 1 puan."),
  ("Yeni kuyruktaki hücrelerin kertenkelenin diğer hücreleriyle aynı kalıtsal bilgiyi taşımasını açıklayınız.","Her bölünmeden önce DNA eşlenir ve birbirinin aynısı iki DNA oluşur; her yeni hücre bunlardan birini aldığı için kalıtsal bilgi değişmeden aktarılır.",3,
   "Eşlenmenin aynı DNA'ları oluşturduğunu ve bunların hücrelere paylaştırıldığını açıklayan ama \"birbirinin aynısı\" vurgusunu yapmayan cevap 2 puan; yalnız \"aynı canlı olduğu için\" diyen cevap 1 puan."),
- ("Kuyruk tamamen yenilendikten sonra bu bölgede eşlenmenin sıklığı nasıl değişir? Neden?","Azalır; yeni hücre ihtiyacı ortadan kalktığı için hücreler daha seyrek bölünür ve eşlenme de seyrekleşir.",2,
+ ("Kuyruk tamamen yenilendikten sonra bu bölgede eşlenme sıklığının nasıl değişeceğini nedeniyle açıklayınız.","Azalır; yeni hücre ihtiyacı ortadan kalktığı için hücreler daha seyrek bölünür ve eşlenme de seyrekleşir.",2,
   "Azalacağını yazıp gerekçelendirmeyen cevap 1 puan.")],"P64")
 # O15
 o("bilimin_dogasi","orta",

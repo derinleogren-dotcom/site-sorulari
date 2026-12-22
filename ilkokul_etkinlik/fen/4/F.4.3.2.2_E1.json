@@ -7,21 +7,22 @@
  "baslik": "Mıknatıs Neyi Çeker?",
  "sure": "1 ders saati",
  "bicim": "deney",
+ "etk_sinifi": "E2",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "deney",
-    "rozet": "Deney",
-    "yonerge": "Önce tahmin et: Mıknatıs hangi nesneleri çeker? Sonra gerçek nesnelerle dene ve sonucu kutulara yaz.",
-    "gyuk": 20,
+    "yonerge": "Yedi nesneye ve bir parça alüminyum folyoya mıknatıs yaklaştır. Her biri için gördüğünü yaz.",
+    "rozet": "Grup",
+    "gyuk": 22,
     "gsutun": 14.2,
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V01.png",
       "kirp": [
-       0,
-       0,
+       0.0,
+       0.0,
        0.25,
        0.5
       ],
@@ -31,7 +32,7 @@
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V01.png",
       "kirp": [
        0.25,
-       0,
+       0.0,
        0.5,
        0.5
       ],
@@ -41,7 +42,7 @@
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V01.png",
       "kirp": [
        0.5,
-       0,
+       0.0,
        0.75,
        0.5
       ],
@@ -51,8 +52,8 @@
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V01.png",
       "kirp": [
        0.75,
-       0,
-       1,
+       0.0,
+       1.0,
        0.5
       ],
       "etiket": "D"
@@ -60,10 +61,10 @@
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V01.png",
       "kirp": [
-       0,
+       0.0,
        0.5,
        0.25,
-       1
+       1.0
       ],
       "etiket": "E"
      },
@@ -73,7 +74,7 @@
        0.25,
        0.5,
        0.5,
-       1
+       1.0
       ],
       "etiket": "F"
      },
@@ -83,7 +84,7 @@
        0.5,
        0.5,
        0.75,
-       1
+       1.0
       ],
       "etiket": "G"
      }
@@ -92,197 +93,253 @@
      {
       "tip": "tablo",
       "baslik": [
-       "",
-       "Mıknatıs çeker",
-       "Mıknatıs çekmez"
+       "Nesne",
+       "Neyden yapılmış?",
+       "Tahminim",
+       "Mıknatıs çekti mi?"
       ],
-      "satir_yuk": 9,
+      "satir_yuk": 11,
       "satirlar": [
        [
-        "Tahminim",
+        "A. Ataç",
+        "çelik",
         {
-         "cevap": "Öğrenciye özgü"
+         "cevap": ""
         },
         {
-         "cevap": "Öğrenciye özgü"
+         "cevap": "Evet"
         }
        ],
        [
-        "Deney sonucu",
+        "B. Çivi",
+        "demir",
         {
-         "cevap": "A ataç, B çivi, C makas"
+         "cevap": ""
         },
         {
-         "cevap": "D silgi, E tahta, F kâğıt, G plastik bardak"
+         "cevap": "Evet"
+        }
+       ],
+       [
+        "C. Makas",
+        "çelik ve plastik",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": "Çelik kısmını çekti"
+        }
+       ],
+       [
+        "D. Silgi",
+        "kauçuk",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": "Hayır"
+        }
+       ],
+       [
+        "E. Tahta parçası",
+        "ağaç",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": "Hayır"
+        }
+       ],
+       [
+        "F. Kâğıt",
+        "ağaç lifi",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": "Hayır"
+        }
+       ],
+       [
+        "G. Bardak",
+        "plastik",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": "Hayır"
+        }
+       ],
+       [
+        "H. Folyo",
+        "alüminyum (metal)",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": "Hayır"
         }
        ]
       ]
      }
     ],
-    "cevap": "Çeker: ataç, çivi, makas (demir/çelik) · Çekmez: silgi, tahta, kâğıt, plastik"
+    "cevap": "Çeker: ataç, çivi, makasın çelik kısmı · Çekmez: silgi, tahta, kâğıt, plastik bardak, alüminyum folyo"
    },
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Bir öğrenci nesneleri “mıknatıs çeker” ve “çekmez” kutularına ayırdı. Bir nesne yanlış kutuda. Bul ve nedenini yaz.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V02.png",
-    "gyuk": 30,
-    "satir": 2,
-    "cevap": "Madenî para yanlış kutuda. Paralarımız mıknatısın çektiği demir gibi bir metalden yapılmadığı için mıknatıs onu çekmez; “çekmez” kutusuna konmalı."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
+    "tip": "yazi",
     "ikon": "dusun",
-    "yonerge": "Mıknatıs kâğıdın arkasından ataçları tutuyor. Bu bize ne anlatır?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V03.png",
-    "gyuk": 28,
+    "yonerge": "Tablonda mıknatısın çektiklerinin ortak yanını bul. Kuralını yaz, folyoyu da açıkla.",
     "satir": 3,
-    "cevap": "Mıknatıs kâğıdın içinden de etki eder; kâğıt çekimi engellemez."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Su dolu bardaktaki ataç, dışarıdaki mıknatısa doğru hareket ediyor. Neden?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V04.png",
-    "gyuk": 28,
-    "satir": 3,
-    "cevap": "Mıknatıs cam ve suyun içinden de ataca etki eder."
+    "cevap": "Mıknatıs demir ve çelikten yapılmış nesneleri çeker. Folyo da metaldir ama çekilmez; demek ki mıknatıs her metali çekmez."
    }
   ],
   [
    {
     "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Ataç önce mıknatısa yakın, sonra uzak konuldu. Hangi durumda mıknatıs atacı çeker? Uzaklık çekimi nasıl etkiler?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V06.png",
+    "ikon": "deney",
+    "yonerge": "Kuralını iki yeni nesnede sına. Önce kuralına göre tahmin et, sonra dene.",
     "gyuk": 30,
-    "satir": 2,
-    "cevap": "Yakınken çeker. Uzaklık arttıkça mıknatısın etkisi azalır."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Üç mıknatısın tutabildiği ataç sayısı grafikte gösterildi (at nalı, çubuk, halka). Tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V08.png",
-    "gyuk": 40,
+    "gsutun": 50,
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V11.png",
+      "kirp": [
+       0.5,
+       0,
+       0.75,
+       1
+      ],
+      "etiket": "Bakır tel"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V11.png",
+      "kirp": [
+       0.75,
+       0,
+       1,
+       1
+      ],
+      "etiket": "Çelik toplu iğne"
+     }
+    ],
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "En çok ataç tutan",
-       "En az ataç tutan",
-       "En güçlü mıknatıs hangisi?"
+       "",
+       "Kuralıma göre",
+       "Deneyince",
+       "Kuralım tuttu mu?"
       ],
-      "satir_yuk": 10,
+      "satir_yuk": 12,
       "satirlar": [
        [
+        "Bakır tel",
         {
-         "cevap": "At nalı (12)"
+         "cevap": "Çekmez"
         },
         {
-         "cevap": "Çubuk (5)"
+         "cevap": "Çekmedi"
         },
         {
-         "cevap": "At nalı mıknatıs"
+         "cevap": "Evet"
+        }
+       ],
+       [
+        "Çelik toplu iğne",
+        {
+         "cevap": "Çeker"
+        },
+        {
+         "cevap": "Çekti"
+        },
+        {
+         "cevap": "Evet"
         }
        ]
       ]
      }
-    ],
-    "cevap": "At nalı 12, çubuk 5; en güçlü at nalı."
+    ]
    },
    {
-    "tip": "tablo",
+    "tip": "gorsel",
     "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Sınıf avı! Grubunuzla mıknatısı sınıftaki beş farklı nesneye yaklaştırın. Sonuçları yazın.",
-    "satir_yuk": 8,
-    "baslik": [
-     "Nesne",
-     "Neyden yapılmış?",
-     "Çekti mi?"
-    ],
-    "satirlar": [
-     [
-      {
-       "cevap": "Örn. sıra ayağı"
-      },
-      {
-       "cevap": "demir"
-      },
-      {
-       "cevap": "Evet"
-      }
-     ],
-     [
-      {
-       "cevap": "Örn. kalem kutusu"
-      },
-      {
-       "cevap": "plastik"
-      },
-      {
-       "cevap": "Hayır"
-      }
-     ],
-     [
-      {
-       "cevap": "Örn. kapı kolu"
-      },
-      {
-       "cevap": "metal"
-      },
-      {
-       "cevap": "Bazen"
-      }
-     ]
-    ],
-    "cevap": "Demir ve çelikten yapılan nesneler çekilir; tahta, plastik, kâğıt, cam çekilmez. Her metal çekilmez."
-   },
-   {
-    "tip": "dy",
-    "ikon": "isaretle",
-    "yonerge": "Doğru ifadeler için D, yanlış ifadeler için Y harfini daire içine al.",
-    "ifadeler": [
+    "yonerge": "Masa altı yarışı! Bir kâğıda yol çiz. Ataca dokunmadan, alttaki mıknatısla onu yolun sonuna götür.",
+    "rozet": "İkili",
+    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.3.2.2/F.4.3.2.2_V12.png",
+    "gyuk": 44,
+    "alt": [
      {
-      "ifade": "Mıknatıs bütün metalleri çeker.",
-      "cevap": "Y"
+      "tip": "metin",
+      "metin": "Kâğıt ve masa çekimi durdurdu mu? Gözlemini yaz."
      },
      {
-      "ifade": "Mıknatıs demirden yapılmış nesneleri çeker.",
-      "cevap": "D"
+      "tip": "yazi",
+      "satir": 1,
+      "cevap": "Durdurmadı. Mıknatıs kâğıdın ve masanın arkasından da atacı çekti. Tahta kalın olunca çekim zayıfladı."
      }
-    ],
-    "duzeltme": "1. Mıknatıs her metali çekmez; alüminyum ve bakır gibi metalleri çekmez."
+    ]
+   },
+   {
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Hurdacının oğlu bir işte yanılıyor. İşe yaramayacağını deneyine dayanarak anlat.",
+    "balon": "“Teneke, bakır, alüminyum… Hepsi metal. Mıknatısla hepsini bir seferde toplarım!”",
+    "satir": 3,
+    "cevap": "Örnek: Mıknatıs her metali çekmez. Deneyde alüminyum folyo ve bakır tel çekilmedi. Mıknatısla yalnız demir ve çelik olanları toplayabilirsin; teneke çelik olduğu için çekilir."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Mıknatısın çektiği ve çekmediği maddeleri deneyle bulabiliyorum.",
-  "Mıknatısın kâğıt, cam ve su arkasından da etki ettiğini biliyorum.",
-  "Deneyde tahminimi sonuçla karşılaştırabiliyorum."
+  "Mıknatısın çektiği maddeleri deneyle bulabiliyorum.",
+  "Deney sonuçlarından kural çıkarabiliyorum.",
+  "Kuralımı yeni nesnelerde sınayabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci deney yaparak mıknatısın demir, çelik gibi maddeleri çektiğini; tahta, plastik, kâğıt, cam ve her metali çekmediğini keşfeder.",
   "materyal": [
    "Mıknatıs (grup başına 1)",
-   "Ataç, çivi, makas, silgi, tahta parçası, kâğıt, plastik bardak",
-   "Madenî para, alüminyum folyo",
-   "Şeffaf bardak, su, cetvel"
+   "Ataç, çivi, makas, silgi, tahta parçası, kâğıt, plastik bardak, alüminyum folyo",
+   "Bakır tel, çelik toplu iğne",
+   "İnce karton ya da ince masa"
   ],
   "uygulama": [
-   "Tahminleri deneyden önce yazdırın; sonra deneyi yaptırıp karşılaştırın.",
-   "2. görevde madenî parayı gerçekten deneyin; “her metal çekilmez” sonucuna ulaşın.",
-   "3-4. görevleri sınıfta kâğıt ve su dolu bardakla gösterin.",
-   "5. görevde atacı cetvel üzerinde yavaşça yaklaştırarak hangi uzaklıkta çekildiğini ölçtürebilirsiniz.",
-   "6. görevde mıknatısı bilgisayar, telefon ve kartlara yaklaştırmayın."
+   "Nesneleri dersten önce kendi mıknatısınızla deneyin; bazı metal eşyaların karışımı farklı olabilir.",
+   "1. görevde tahminler deneyden önce yazılsın. Makas ve çivi dikkatli tutulsun.",
+   "2. görevde kuralı siz söylemeyin. “Metal olduğu hâlde çekilmeyen var mı?” diye sorun.",
+   "3. görevde toplu iğneyi siz tutun ya da banta yapıştırın; öğrenci yalnız mıknatısı yaklaştırsın.",
+   "4. görevde ince masa ya da karton kullanın. Yol eğri çizilsin, süre tutulabilir.",
+   "5. görevi bireysel yazdırın; tenekenin ince çelikten yapıldığını yanıtlardan sonra söyleyin."
   ],
   "farklilastirma": {
    "destek": "Öğrenci nesneleri iki kutuya fiziksel olarak ayırsın, sonra kitapçığa yazsın.",
    "zengin": "Öğrenci mıknatısın kaç kâğıt arkasından ataç tutabildiğini deneyip sonucunu tablo yapsın."
   },
-  "olcme": "Öğrenci “bütün metaller çekilir” yanılgısını sürdürüyor mu? Sonucunu deney verisine dayandırıyor mu?"
+  "olcme": "Öğrenci “demir ve çelik” kuralına kendi verisinden ulaşıyor mu? Folyoyu kuralına katıyor mu? Kuralını yeni nesnede doğru kullanıyor mu?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Mıknatıs bütün metalleri çeker.",
+    "soru": "Alüminyum folyo metal; mıknatıs onu çekti mi?"
+   },
+   {
+    "yanilgi": "Mıknatıs yalnız değince çeker.",
+    "soru": "Masanın altındaki mıknatıs ataca değiyor muydu?"
+   },
+   {
+    "yanilgi": "Parlak olan her şeyi mıknatıs çeker.",
+    "soru": "Folyo parlak mıydı, sonuç ne oldu?"
+   }
+  ],
+  "kabul": [
+   "2. görevde “demirli olanları çeker”.",
+   "5. görevde teneke hakkında bir şey yazılmaması eksik sayılmaz."
+  ],
+  "cevaplar": [
+   "Çeker: ataç, çivi, makasın çelik kısmı · Çekmez: silgi, tahta, kâğıt, plastik bardak, alüminyum folyo",
+   "Mıknatıs demir ve çelikten yapılmış nesneleri çeker. Folyo da metaldir ama çekilmez; demek ki mıknatıs her metali çekmez.",
+   "Bakır tel: Çekmez / Çekmedi / Evet · Çelik toplu iğne: Çeker / Çekti / Evet",
+   "Durdurmadı. Mıknatıs kâğıdın ve masanın arkasından da atacı çekti. Tahta kalın olunca çekim zayıfladı.",
+   "Örnek: Mıknatıs her metali çekmez. Deneyde alüminyum folyo ve bakır tel çekilmedi. Mıknatısla yalnız demir ve çelik olanları toplayabilirsin; teneke çelik olduğu için çekilir."
+  ]
  }
 }

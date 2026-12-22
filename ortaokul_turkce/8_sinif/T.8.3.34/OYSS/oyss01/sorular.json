@@ -13,41 +13,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir bilgilendirici yazının dört paragrafı numaralandırılarak öğrencilere verilmiştir.",
+   "kok": "Bir dergide saat kuleleriyle ilgili kısa bir yazı yayımlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "1, 2, 3 ve 4 numaralı paragraflarda kullanılan düşünceyi geliştirme yollarını yazınız.",
-     "beklenen": "1: tanımlama; 2: sayısal verilerden yararlanma; 3: benzetme; 4: tanık gösterme",
-     "puan": 8
+     "kok": "<b>Yazıdaki numaralı dört cümlede kullanılan düşünceyi geliştirme yollarını sırasıyla yazınız.</b>",
+     "beklenen": "(1) tanımlama, (2) benzetme, (3) örneklendirme, (4) karşılaştırma. Kısmi puan: Her doğru yol 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "(1) tanımlama, (2) benzetme, (3) örneklendirme, (4) karşılaştırma.",
+      "kismi": "Her doğru yol 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. paragraftaki bilgiyi, karşılaştırma yolunu kullanarak yeniden yazınız.",
-     "beklenen": "Örnek: Dünyadaki tuzlu su, tatlı sudan kat kat fazladır; tatlı su toplam suyun yalnızca yüzde 3'ü kadardır.",
-     "puan": 4
+     "kok": "<b>Dördüncü cümledeki düşünceyi, sayısal veriden yararlanarak yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Kuledeki saatin yelkovanı iki metre iken kol saatinin yelkovanı bir santimetreyi geçmez.” Gerçekçi başka ölçüler kabul edilir. Kısmi puan: Düşünceyi koruyup sayı kullanmayan cevap 1 puan, sayı kullanıp düşünceyi değiştiren cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kuledeki saatin yelkovanı iki metre iken kol saatinin yelkovanı bir santimetreyi geçmez.” Gerçekçi başka ölçüler kabul edilir.",
+      "kismi": "Düşünceyi koruyup sayı kullanmayan cevap 1 puan, sayı kullanıp düşünceyi değiştiren cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: tanımlama; 2: sayısal verilerden yararlanma; 3: benzetme; 4: tanık gösterme; b) Örnek: Dünyadaki tuzlu su, tatlı sudan kat kat fazladır; tatlı su toplam suyun yalnızca yüzde 3'ü kadardır.",
-   "puanlama_anahtari": {
-    "tam": "a) Dört yol doğru (her biri 1,5 puan); b) iki şeyi \"-den fazla/az, kadar, farklı olarak\" gibi yapıyla karşılaştıran cümle 6 puan: 12 puan.",
-    "kismi": "a) Her doğru yol 1,5 puan; b) karşılaştırma yapısı var ama bilgi yanlış 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Bilgilendirici metin (gerçek metin): \"SU\" — 1) tanım, 2) yüzde 3 tatlı su verisi, 3) musluğu açık bırakmanın delik kovaya benzetilmesi, 4) hidrologun sözü.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_34_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_34_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.34. Okuduklarında kullanılan düşünceyi geliştirme yollarını belirler.",
    "hafta": "2. Tema · düşünceyi geliştirme yolları",
    "no": 1,
-   "gorsel": "gorseller/T8_3_34_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_34_OYSS_01_v2.png",
+   "gorsel_islev": "Yazının cümleleri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, köy tarihi ödevi için dedesiyle konuşmuş ve dedesinin anlattıklarını not almıştır.",
+   "kok": "“Dağda yükünü bilmek gerekir.” düşüncesini anlatan bir yazıda bu kare kullanılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dedenin sözünü tanık gösterme yoluyla aktaran bir cümle yazınız.",
-     "beklenen": "Uygun",
-     "puan": 6
+     "kok": "<b>Karedeki iki dağcıyı, gördüğünüz iki ayrıntıyla karşılaştıran bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Büyük çantasına tava ve sandalye bağlayan dağcı iki büklüm yürürken küçük çantalı arkadaşı dimdik ilerliyor.” Kısmi puan: Karşılaştırma 2, her doğru ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Büyük çantasına tava ve sandalye bağlayan dağcı iki büklüm yürürken küçük çantalı arkadaşı dimdik ilerliyor.”",
+      "kismi": "Karşılaştırma 2, her doğru ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tanık göstermenin yazıya katkısını açıklayınız.",
-     "beklenen": "İnandırıcılık",
-     "puan": 6
+     "kok": "<b>Yükü ağır olan dağcıyı anlatan bir benzetme cümlesi yazınız ve benzetmenin düşünceye katkısını açıklayınız.</b>",
+     "beklenen": "Örnek: “Evini sırtında taşıyan bir kaplumbağa gibi yürüyordu.” Katkı: Yükün ağırlığını ve yavaşlığı okurun gözünde canlandırır, düşünceyi somutlaştırır. Kısmi puan: Benzetme cümlesi 3, katkının açıklanması 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Evini sırtında taşıyan bir kaplumbağa gibi yürüyordu.” Katkı: Yükün ağırlığını ve yavaşlığı okurun gözünde canlandırır, düşünceyi somutlaştırır.",
+      "kismi": "Benzetme cümlesi 3, katkının açıklanması 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) İnandırıcılık",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tanık gösterme: konuşma balonunda tırnak işaretleri olan dede (ayakta, açıklama yapıyor); yanında not alan Can.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_34_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.34. Okuduklarında kullanılan düşünceyi geliştirme yollarını belirler.",
    "hafta": "2. Tema · düşünceyi geliştirme yolları",
    "no": 2,
-   "gorsel": "gorseller/T8_3_34_V11.png"
+   "gorsel": "gorseller/T8_3_34_OYSS_02_v2.png",
+   "gorsel_islev": "Dağcıların yükü ve duruşu yalnız karede görülür.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -96,41 +105,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen bilimleri dersinde bal arısı ile kelebeği tanıtan iki bilgi kartı öğrencilere dağıtılmıştır.",
+   "kok": "Dilara, okul dergisine “Çevirmenlik kolay bir iş değildir.” düşüncesini savunan bir yazı hazırlamıştır. Editör öğrenci, yazıdaki iki cümlenin yanına soru işareti koymuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartlardaki bilgileri kullanarak bal arısı ile kelebeği iki yönden karşılaştıran bir cümle yazınız.",
-     "beklenen": "Örnek: Bal arısı binlerce arıyla birlikte yaşayıp bal üretirken kelebek tek başına yaşar ve bal üretmez.",
-     "puan": 6
+     "kok": "<b>Birinci cümledeki sayısal verinin düşünceyi inandırıcı kılıp kılmadığını gerekçesiyle değerlendiriniz.</b>",
+     "beklenen": "İnandırıcı kılmaz; çünkü oranın kimler arasında, nasıl elde edildiği belli değildir. “Herkes bilir” sözü kaynak sayılmaz. Kısmi puan: “İnandırıcı değildir.” 2 puan, metne dayanan gerekçe 4 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İnandırıcı kılmaz; çünkü oranın kimler arasında, nasıl elde edildiği belli değildir. “Herkes bilir” sözü kaynak sayılmaz.",
+      "kismi": "“İnandırıcı değildir.” 2 puan, metne dayanan gerekçe 4 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "1. karttaki görev bölümü bilgisini bir benzetmeyle anlatan bir cümle yazınız.",
-     "beklenen": "Örnek: Arı kovanı, herkesin görevini bildiği bir fabrika gibi çalışır.",
-     "puan": 6
+     "kok": "<b>İkinci cümleyi, tanık göstermenin düşünceyi daha iyi desteklemesini sağlayacak biçimde yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Otuz yıldır roman çeviren Hikmet Soylu, ‘Bazen bir cümle için bir hafta beklerim.’ diyor.” Tanığın konuyu bilen biri olması ve sözün düşünceyi desteklemesi gerekir. Kısmi puan: Uygun tanık 3, düşünceyi destekleyen söz 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Otuz yıldır roman çeviren Hikmet Soylu, ‘Bazen bir cümle için bir hafta beklerim.’ diyor.” Tanığın konuyu bilen biri olması ve sözün düşünceyi desteklemesi gerekir.",
+      "kismi": "Uygun tanık 3, düşünceyi destekleyen söz 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: Bal arısı binlerce arıyla birlikte yaşayıp bal üretirken kelebek tek başına yaşar ve bal üretmez.; b) Örnek: Arı kovanı, herkesin görevini bildiği bir fabrika gibi çalışır.",
-   "puanlama_anahtari": {
-    "tam": "a) Kartlardan iki bilgiye dayanan, \"-ken, oysa, -den farklı olarak\" gibi yapılı karşılaştırma 6 puan; b) benzeyen-benzetilen-yön içeren benzetme 6 puan: 12 puan.",
-    "kismi": "a) Tek yönlü karşılaştırma 3 puan; b) benzetme yönü belirsiz 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Metin kartları: bal arısı (koloni, görev bölümü, bal, iğne) ve kelebek (yalnız yaşar, nektar, bal üretmez, renkleriyle korunur) bilgi kartları.",
+    "tur": "yorum",
     "durum": "cizildi",
-    "cizen": "kompoze.py",
-    "kaynak": "gorseller/T8_3_34_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_34_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.34. Okuduklarında kullanılan düşünceyi geliştirme yollarını belirler.",
    "hafta": "2. Tema · düşünceyi geliştirme yolları",
    "no": 3,
-   "gorsel": "gorseller/T8_3_34_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_34_OYSS_03_v2.png",
+   "gorsel_islev": "Dilara’nın cümleleri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -138,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İki kentte kişi başına düşen yeşil alanın yıllara göre değişimi grafikte gösterilmiştir.",
+   "kok": "Bir kasabada iki sinemanın yıllık izleyici sayısı grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre 2015 ve 2025 yıllarında hangi kentin daha çok yeşil alana sahip olduğunu sayılarla yazınız.",
-     "beklenen": "2015: Kent B (15 m²) > Kent A (8 m²). 2025: Kent A (14 m²) > Kent B (9 m²).",
-     "puan": 5
+     "kok": "<b>Taş Sinema’nın hangi yıl Yeni Sinema’yı geçtiğini iki sinemanın sayılarıyla yazınız.</b>",
+     "beklenen": "2024’te geçmiştir: Taş Sinema 14 bin, Yeni Sinema 11 bin izleyici. (Fark 3 bindir.) Kısmi puan: Yalnız yılı yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "2024’te geçmiştir: Taş Sinema 14 bin, Yeni Sinema 11 bin izleyici. (Fark 3 bindir.)",
+      "kismi": "Yalnız yılı yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak hem sayısal veri hem de karşılaştırma içeren tek bir cümle yazınız.",
-     "beklenen": "Örnek: Kent A'da kişi başına yeşil alan on yılda 8 m²'den 14 m²'ye çıkarken Kent B'de 15 m²'den 9 m²'ye düşmüştür.",
-     "puan": 6
+     "kok": "<b>“Eski salon yeniden seviliyor.” düşüncesini, grafikten yararlanıp hem sayısal veri hem karşılaştırma kullanarak bir cümleyle geliştiriniz.</b>",
+     "beklenen": "Örnek: “Taş Sinema’nın izleyicisi 2022’de 5 binken 2025’te 19 bine çıktı; aynı yıllarda Yeni Sinema’nınki 16 binden 9 bine düştü.” Kısmi puan: Doğru sayısal veri 3, karşılaştırma 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Taş Sinema’nın izleyicisi 2022’de 5 binken 2025’te 19 bine çıktı; aynı yıllarda Yeni Sinema’nınki 16 binden 9 bine düştü.”",
+      "kismi": "Doğru sayısal veri 3, karşılaştırma 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 2015: Kent B (15 m²) > Kent A (8 m²). 2025: Kent A (14 m²) > Kent B (9 m²).; b) Örnek: Kent A'da kişi başına yeşil alan on yılda 8 m²'den 14 m²'ye çıkarken Kent B'de 15 m²'den 9 m²'ye düşmüştür.",
-   "puanlama_anahtari": {
-    "tam": "a) İki yıl için doğru kent ve sayılar 6 puan; b) sayı ve karşılaştırma yapısı birlikte 6 puan: 12 puan.",
-    "kismi": "a) Sayısız doğru yanıt 3 puan; b) yalnız sayı ya da yalnız karşılaştırma 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplanmış sütun grafiği: kişi başına yeşil alan (m²) — Kent A 8/10/14, Kent B 15/12/9 (2015/2020/2025).",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_34_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_34_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.34. Okuduklarında kullanılan düşünceyi geliştirme yollarını belirler.",
    "hafta": "2. Tema · düşünceyi geliştirme yolları",
    "no": 4,
-   "gorsel": "gorseller/T8_3_34_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_34_OYSS_04_v2.png",
+   "gorsel_islev": "İzleyici sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -180,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Su tasarrufu\" konusunda bilgilendirici bir yazı yazınız. Yazınızda tanımlama, örneklendirme, karşılaştırma ve sayısal veriden yararlanma yollarının her birini en az bir kez kullanınız. Yazının altına hangi cümlede hangi yolu kullandığınızı belirtiniz.",
+   "kok": "“Bir mesleği yaşatmak, onu anlatmakla başlar.” düşüncesini savunan bir yazı yazınız. <b>Konu olarak kaybolmaya yüz tutmuş bir mesleği seçiniz; düşüncenizi tanımlama, karşılaştırma, benzetme ve örneklendirme yollarının her birini en az bir kez kullanarak geliştiriniz.</b> Yazınızın altına bu yolları hangi cümlelerde kullandığınızı yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dört düşünceyi geliştirme yolunu içeren bilgilendirici yazı.",
+   "beklenen": "Seçilen mesleğe bağlı, tutarlı bir düşünce; doğru kurulmuş dört yol (ör. “Saatçilik, … zanaatıdır.” tanımlama; eski ve yeni saatler arasında karşılaştırma; ustanın elini bir cerrahınkine benzetme; onarılan bir saat örneği); altta doğru eşleştirme. Puanlama: düşünce ve bütünlük 13, dört yol 28, eşleştirme 4, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Dört yol doğru (28); eşleştirme (10); bütünlük ve yazım (15).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Doğru kullanılan her yol 7, doğru eşleştirme 1 puandır; yol kullanılmış ama düşünceyi desteklemiyorsa 3 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_34_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.34. Okuduklarında kullanılan düşünceyi geliştirme yollarını belirler.",
    "hafta": "2. Tema · düşünceyi geliştirme yolları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

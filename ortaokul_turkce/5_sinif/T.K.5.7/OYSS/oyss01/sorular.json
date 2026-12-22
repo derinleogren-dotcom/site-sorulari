@@ -51,43 +51,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yağmur, okul radyosunun canlı yayınına beklenmedik biçimde konuk oldu.",
+   "kok": "Terzi Safiye, dükkânına gelen bir öğrencinin beklemediği sorusuna yanıt vermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yayın kartındaki soruya Yağmur'un vereceği cevabın kısa planını giriş, gelişme ve sonuç olarak yazınız.",
-     "beklenen": "Giriş: Bahçeye ne eklenmesini istediğini söyler · Gelişme: Nedenini örnekle açıklar · Sonuç: Dileğini ya da duygusunu belirtir.",
-     "puan": 6
+     "kok": "<b>Safiye Hanım'ın soruyu yanıtlamayan cümlesini bulup neden konu dışı kaldığını açıklayınız.</b>",
+     "beklenen": "“Bugün hava da çok ısındı.” cümlesi; soru mesleğin en güzel yanıdır, havanın bu konuyla ilgisi yoktur. Kısmi puan: Yalnız cümleyi yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Bugün hava da çok ısındı.” cümlesi; soru mesleğin en güzel yanıdır, havanın bu konuyla ilgisi yoktur.",
+      "kismi": "Yalnız cümleyi yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu cevabın ilk iki cümlesini yazınız.",
-     "beklenen": "Örnek: Okul bahçemize bir sebze bahçesi eklenmesini isterdim. Çünkü teneffüslerde domates ve fasulye yetiştirip onların büyümesini izlemek bize sorumluluk öğretir.",
-     "puan": 6
+     "kok": "<b>Bu yanıtı konu dışı cümle ve dolgu sözler olmadan yeniden yazınız.</b>",
+     "beklenen": "Örnek: “En güzel yanı, insanların sevincini görmek. Geçen hafta bir çocuk, ilk takım elbisesiyle aynanın önünde dans etti.” Kısmi puan: Yalnız dolgu sözleri ya da yalnız konu dışı cümleyi çıkaran cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “En güzel yanı, insanların sevincini görmek. Geçen hafta bir çocuk, ilk takım elbisesiyle aynanın önünde dans etti.”",
+      "kismi": "Yalnız dolgu sözleri ya da yalnız konu dışı cümleyi çıkaran cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Giriş: Bahçeye ne eklenmesini istediğini söyler · Gelişme: Nedenini örnekle açıklar · Sonuç: Dileğini ya da duygusunu belirtir.; b) Örnek: Okul bahçemize bir sebze bahçesi eklenmesini isterdim. Çünkü teneffüslerde domates ve fasulye yetiştirip onların büyümesini izlemek bize sorumluluk öğretir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bölüm 2; b'de soruya doğrudan cevap veren iki cümle 6 puan.",
-    "sifir": "Plan ve cümleler yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Okul radyosu canlı yayın kartı",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_K7_OYSS_02",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
    "no": 2,
-   "gorsel": "gorseller/T5_K7_OYSS_02.png"
+   "gorsel": "gorseller/T5_K7_OYSS_02_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "5-D sınıfındaki 20 öğrencinin her biri, hazırlıksız konuşma etkinliğinde bir konu kartı çekti.",
+   "kok": "Dinleyiciler, iki öğrencinin hazırlıksız konuşmalarına 10 üzerinden puan vermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre en çok ve en az çekilen kart konusunu sayılarıyla yazınız.",
-     "beklenen": "En çok: bilim (7) · En az: müzik (3)",
-     "puan": 6
+     "kok": "<b>Bora ile Esin'in en güçlü olduğu yönleri, puanlarıyla yazınız.</b>",
+     "beklenen": "Bora'nın en güçlü yönü konuda kalmak (9), Esin'in en güçlü yönü ses ve bakıştır (8). Kısmi puan: Her doğru yön 2, her doğru puan 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bora'nın en güçlü yönü konuda kalmak (9), Esin'in en güçlü yönü ses ve bakıştır (8).",
+      "kismi": "Her doğru yön 2, her doğru puan 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Müzik kartını çeken bir arkadaşınıza konuşmaya başlamadan önce yapması gereken iki şeyi öneriniz.",
-     "beklenen": "Kısa bir an düşünmek; söyleyeceklerini giriş-gelişme-sonuç olarak zihninde sıralamak; konudan uzaklaşmamaya karar vermek (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Bora'nın puanı en düşük olan yönünü geliştirmesi için, “En sevdiğim yemek” konusunda söyleyebileceği bir cümle yazınız.</b>",
+     "beklenen": "En düşük yönü örnek vermedir (3). Örnek: “Geçen bayram ninemin mantısını yaparken hamuru ben açtım.” (Konuya uygun, yaşanmış bir örnek olmalıdır.) Kısmi puan: Eksik yönü yazıp örnek cümle kurmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En düşük yönü örnek vermedir (3). Örnek: “Geçen bayram ninemin mantısını yaparken hamuru ben açtım.” (Konuya uygun, yaşanmış bir örnek olmalıdır.)",
+      "kismi": "Eksik yönü yazıp örnek cümle kurmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: bilim (7) · En az: müzik (3); b) Kısa bir an düşünmek; söyleyeceklerini giriş-gelişme-sonuç olarak zihninde sıralamak; konudan uzaklaşmamaya karar vermek (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her konu 3; b'de her öneri 3 puan.",
-    "sifir": "Grafik okunamamış, öneri yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-D sınıfında (20 öğrenci) çekilen konu kartları (bilim 7, müzik 3, sağlık 4, gezi 6)",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_K7_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
    "no": 3,
-   "gorsel": "gorseller/T5_K7_OYSS_03.png"
+   "gorsel": "gorseller/T5_K7_OYSS_03_v2.png",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Komşu nine, Zeynep'i telefonla arayıp bir şey soruyor.",
+   "kok": "Nine, torunu Arin'i telefonla arayıp “Kuzenlerin gelince onları nereye götürelim?” diye sormuştur. Arin'in düşünmek için birkaç saniyesi vardır ve aklından dört söz geçmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Nine \"Akşam bize gelmek ister misin?\" diye sorduğunda Zeynep'in verebileceği nazik ve açık bir cevap yazınız.",
-     "beklenen": "Örnek: Çok teşekkür ederim Ayşe Teyze; annemden izin alıp size haber vereyim.",
-     "puan": 6
+     "kok": "<b>Arin'in soruyu yanıtlarken kullanabileceği iki sözü seçip nedenini yazınız.</b>",
+     "beklenen": "“Hayvanat parkı” ve “Küçük kuzenim fil görmedi”; biri gidilecek yeri, öteki bunun nedenini söyler. Kısmi puan: Yalnız iki sözü doğru seçen cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "“Hayvanat parkı” ve “Küçük kuzenim fil görmedi”; biri gidilecek yeri, öteki bunun nedenini söyler.",
+      "kismi": "Yalnız iki sözü doğru seçen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Telefonda hazırlıksız konuşurken dikkat edilmesi gereken iki kural yazınız.",
-     "beklenen": "Selamlaşmak; soruya açık cevap vermek; nazik bir dil kullanmak; konuşmayı uygun biçimde bitirmek (herhangi ikisi)",
-     "puan": 5
+     "kok": "<b>Seçtiğiniz sözlerle Arin'in ninesine vereceği yanıtı iki cümleyle yazınız.</b>",
+     "beklenen": "Örnek: “Nineciğim, onları hayvanat parkına götürelim. Küçük kuzenim hiç fil görmedi, çok sevinir.” Kısmi puan: Öneriyi yazıp nedenini söylemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Nineciğim, onları hayvanat parkına götürelim. Küçük kuzenim hiç fil görmedi, çok sevinir.”",
+      "kismi": "Öneriyi yazıp nedenini söylemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Örnek: Çok teşekkür ederim Ayşe Teyze; annemden izin alıp size haber vereyim.; b) Selamlaşmak; soruya açık cevap vermek; nazik bir dil kullanmak; konuşmayı uygun biçimde bitirmek (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 6; b'de birinci kural 3, ikinci kural 2 puan.",
-    "sifir": "Cevap kurulamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Evde Zeynep kulağında telefonla konuşuyor; yuvarlak pencerede soru işaretiyle komşu nine.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K7_OYSS_04",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
    "no": 4,
-   "gorsel": "gorseller/T5_K7_V07.png"
+   "gorsel": "gorseller/T5_K7_OYSS_04_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmeniniz sınıfta konu çarkını çevirdi ve ok \"Bir günlüğüne öğretmen olsaydım\" konusunda durdu. Bu konuda iki dakikalık hazırlıksız bir konuşma yapacağınızı düşününüz. Konuşmanızın metnini en az 7 cümleyle yazınız. Önce konuşmanızın kısa planını (giriş, gelişme, sonuç) üç madde hâlinde yazınız. Ardından konuyu açıkça ortaya koyan bir giriş cümlesiyle başlayınız; gelişmede en az iki düşüncenizi örnekle açıklayınız; sonuçta duygunuzu ya da dileğinizi belirtiniz. Konudan uzaklaşmayınız.",
+   "kok": "Okulunuzun bahçesinde yürürken bir radyo muhabiri size şu soruyu soruyor: “Kaybettiğin bir eşyayı geri bulmak nasıl bir duygu?” Düşünmek için yarım dakikanız vardır. <b>Önce aklınıza gelen üç anahtar sözü yazınız, sonra radyoda söyleyeceğiniz konuşmayı en az yedi cümleyle yazınız.</b> Konuşmanızda ilgi çeken bir giriş, yaşanmış bir örnek ve sözünüzü bağlayan bir bitiş bulunsun.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Kısa üç maddelik plan; konuyu açan bir giriş; örneklerle açıklanmış en az iki düşünce; duygu ya da dilekle biten, konudan sapmayan, en az 7 cümlelik konuşma metni.",
+   "beklenen": "Örnek anahtar sözler: “mavi eldiven – otobüs – sevinç”. Konuşma bu sözlere uygun ilerler; giriş soruyla bağlantılıdır, kaybetme ve bulma olayı anlatılır, sonunda duygu bir yargıya bağlanır (ör. “Bulunan eşya, kaybolmadan öncekinden daha değerli geliyor insana.”).",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç maddelik plan 9; konuyu açan giriş 8; iki düşünce 12; örnekler 8; duygu/dilek içeren sonuç 6; konudan sapmama 4; en az 7 cümle 3; yazım-noktalama 3.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Ölçütlerin tamamı: 53 puan. Üç anahtar söz ve konuşmaya yansıması 9; giriş 9; yaşanmış örnek 13; duygunun açıklanması 8; bitiş 8; yazım ve noktalama 6.",
+    "kismi": "Konuşmada kullanılmayan her anahtar söz için 3 puan eksilir; soruyla ilgisiz giriş 3, kişi ya da olay ayrıntısı bulunmayan örnek 6 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K7_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

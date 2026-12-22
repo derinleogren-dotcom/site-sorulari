@@ -10,1752 +10,2289 @@
   {
    "no": 1,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "orta",
-   "oyss_kalip": "K10",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "sınıf partisi",
    "kok_tipi": "olumlu",
-   "kok": "Markette Defne ve Can, 750 TL'lik bir bütçeyle alışveriş yapmaktadır. Alışveriş listesinde 4 paket süt (paketi 32 TL), 2 kg peynir (kilogramı 185 TL) ve 3 ekmek (tanesi 12 TL) vardır.",
-   "gorsel": "gorseller/M512_G15.png",
-   "uyaran": "şema",
+   "kok": "Defne, sınıf partisi için hazırladığı alışveriş listesindeki ürünlerin hepsini alacaktır. Defne'nin 750 TL'si vardır.",
+   "ilke": "Ödenen tutar, adet ile tane fiyatının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/001_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/001_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Sütler ve peynir için ödenecek tutarları ayrı ayrı bulunuz.",
-     "beklenen": "Süt: 4 × 32 = 128 TL; peynir: 2 × 185 = 370 TL.",
-     "puan": 2,
+     "kok": "**Her ürün için ödenecek tutarı hesaplayınız.**",
+     "beklenen": "Meyve suyu 4 · 32 = 128 TL, kek 2 · 185 = 370 TL, peçete 3 · 12 = 36 TL",
+     "puan": 3,
+     "oy_no": "1.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Süt – 4 × 32 = 128 TL; peynir – 2 × 185 = 370 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "1.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Meyve suyu 4 · 32 = 128 TL, kek 2 · 185 = 370 TL, peçete 3 · 12 = 36 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Ürünlerden yalnız birinin ya da ikisinin tutarını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Listedeki ürünlerin toplam tutarını bulunuz.",
-     "beklenen": "128 + 370 + 3 × 12 = 128 + 370 + 36 = 534 TL.",
-     "puan": 2,
+     "kok": "**Defne'nin alışverişten sonra kaç TL'si kalacağını bulunuz.**",
+     "beklenen": "128 + 370 + 36 = 534; 750 − 534 = 216 TL",
+     "puan": 3,
+     "oy_no": "1.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («128 + 370 + 3 × 12 = 128 + 370 + 36 = 534 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "1.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "128 + 370 + 36 = 534; 750 − 534 = 216 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplam 534 TL'yi bulup 750'den çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bütçeden kalan parayı bulunuz ve kalan parayla 1 kg peynir daha alınıp alınamayacağını açıklayınız.",
-     "beklenen": "750 − 534 = 216 TL; 216 > 185 olduğu için alınabilir.",
-     "puan": 3,
+     "kok": "**Kalan parayla kekten en çok kaç kutu daha alınabileceğini gerekçesiyle yazınız.**",
+     "beklenen": "1 kutu; 185 < 216 olduğundan 1 kutu alınır, 2 · 185 = 370 > 216 olduğundan 2 kutu alınamaz.",
+     "puan": 4,
+     "oy_no": "1.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («750 − 534 = 216 TL») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "1.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1 kutu; 185 < 216 olduğundan 1 kutu alınır, 2 · 185 = 370 > 216 olduğundan 2 kutu alınamaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"1 kutu\" yazıp 216 TL'yi 185 TL ya da 370 TL ile karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Süt: 4 × 32 = 128 TL; peynir: 2 × 185 = 370 TL.; b) 128 + 370 + 3 × 12 = 128 + 370 + 36 = 534 TL.; c) 750 − 534 = 216 TL; 216 > 185 olduğu için alınabilir.",
-   "ilke": "Çok adımlı alışveriş problemi.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Meyve suyu 4 · 32 = 128 TL, kek 2 · 185 = 370 TL, peçete 3 · 12 = 36 TL; b) 128 + 370 + 36 = 534; 750 − 534 = 216 TL; c) 1 kutu; 185 < 216 olduğundan 1 kutu alınır, 2 · 185 = 370 > 216 olduğundan 2 kutu alınamaz."
   },
   {
    "no": 2,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "oyss_kalip": "K2",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "oyuncak araba",
    "kok_tipi": "olumlu",
-   "kok": "Bir fabrika her gün 2 345 oyuncak üretmektedir. Ali, fabrikanın 6 günde ürettiği oyuncak sayısını şekildeki defterde görüldüğü gibi hesaplamıştır.",
-   "gorsel": "gorseller/O002.png",
-   "uyaran": "fotoğraf",
+   "kok": "Bir fabrika her gün 345 oyuncak araba üretiyor. Ali, 6 günlük üretimi defterinde, sayıyı basamaklarına ayırarak hesaplamıştır.",
+   "ilke": "Bir sayı basamak değerlerine ayrılarak çarpılabilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/002_defter.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/002_defter.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin hatasını açıklayınız.",
-     "beklenen": "Çarparken her basamaktan gelen eldeleri bir sonraki basamağa eklememiştir.",
-     "puan": 2,
+     "kok": "**Ali'nin çözümündeki hatalı adımı belirleyip hatayı açıklayınız.**",
+     "beklenen": "2. adım; 40 · 6 = 240 olmalıdır. Ali 4 onluğu 4 birlik gibi çarpmıştır.",
+     "puan": 4,
+     "oy_no": "2.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Çarparken her basamaktan gelen eldeleri bir sonraki basamağa…»).",
+      "tam": "2.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2. adım; 40 · 6 = 240 olmalıdır. Ali 4 onluğu 4 birlik gibi çarpmıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"2. adım hatalı\" yazıp 40'ın 4 gibi çarpıldığını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru sonucu bulunuz.",
-     "beklenen": "2 345 × 6 = 14 070.",
-     "puan": 2,
+     "kok": "**6 günde üretilen araba sayısını hesaplayınız.**",
+     "beklenen": "1800 + 240 + 30 = 2070 araba",
+     "puan": 3,
+     "oy_no": "2.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 345 × 6 = 14 070») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1800 + 240 + 30 = 2070 araba",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç çarpımı doğru yazıp toplamayı yanlış yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonucun yaklaşık olarak doğru olup olmadığını tahminle nasıl kontrol edersiniz?",
-     "beklenen": "2 000 × 6 = 12 000 ile 2 500 × 6 = 15 000 arasında olmalı; 14 070 uygundur.",
-     "puan": 2,
+     "kok": "**Ali'nin bulduğu sonucun yanlış olduğunu tahminle gösteriniz.**",
+     "beklenen": "345 yaklaşık 350'dir; 350 · 6 = 2100. 1854 bu tahmine uzak, 2070 yakındır.",
+     "puan": 3,
+     "oy_no": "2.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («2 000 × 6 = 12 000 ile 2 500 × 6 = 15 000 arasında olmalı») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "2.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "345 yaklaşık 350'dir; 350 · 6 = 2100. 1854 bu tahmine uzak, 2070 yakındır.",
+      "kismi": "KISMİ PUAN (1 PUAN): 345'i yuvarlayıp çarpan ama sonucu 1854 ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Çarparken her basamaktan gelen eldeleri bir sonraki basamağa eklememiştir.; b) 2 345 × 6 = 14 070.; c) 2 000 × 6 = 12 000 ile 2 500 × 6 = 15 000 arasında olmalı; 14 070 uygundur.",
-   "ilke": "Eldeli çarpma ve tahminle kontrol.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 2. adım; 40 · 6 = 240 olmalıdır. Ali 4 onluğu 4 birlik gibi çarpmıştır.; b) 1800 + 240 + 30 = 2070 araba; c) 345 yaklaşık 350'dir; 350 · 6 = 2100. 1854 bu tahmine uzak, 2070 yakındır."
   },
   {
    "no": 3,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hata bul ve düzelt",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "oyss_kalip": "K1",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "kitap kulübü",
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci, şekildeki kantin panosundaki fiyatlara göre sınıfın siparişini aşağıdaki tabloya yazmıştır. Tabloda hatalı hesaplamalar vardır.",
-   "gorsel": "gorseller/M512_G10.png",
-   "tablo": {
-    "baslik": [
-     "Ürün",
-     "Adet",
-     "Tutar"
-    ],
-    "satirlar": [
-     [
-      "Simit",
-      "4",
-      "60 TL"
-     ],
-     [
-      "Ayran",
-      "3",
-      "50 TL"
-     ],
-     [
-      "Tost",
-      "2",
-      "90 TL"
-     ],
-     [
-      "Toplam",
-      "",
-      "200 TL"
-     ]
-    ]
+   "kok": "Sınıf başkanı kitap kulübünün siparişini tabloya yazmıştır. Tabloda iki satırın tutarı hatalıdır.",
+   "ilke": "Bir satırdaki hata toplam satırını da etkiler.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/003_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/003_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı satırları belirleyiniz.",
-     "beklenen": "Ayran satırı ve toplam satırı.",
+     "kok": "**Hatalı iki satırı yazınız.**",
+     "beklenen": "Hikâye satırı ve toplam satırı",
      "puan": 2,
+     "oy_no": "3.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Ayran satırı ve toplam satırı») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "3.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Hikâye satırı ve toplam satırı",
+      "kismi": "KISMİ PUAN (1 PUAN): Hatalı satırlardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ayran satırını düzeltiniz.",
-     "beklenen": "3 × 20 = 60 TL.",
-     "puan": 2,
+     "kok": "**Hikâye satırının doğru tutarını hesaplayıp yazınız.**",
+     "beklenen": "6 · 85 = 510 TL",
+     "puan": 3,
+     "oy_no": "3.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 × 20 = 60 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "3.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "6 · 85 = 510 TL",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Doğru toplamı bulunuz.",
-     "beklenen": "60 + 60 + 90 = 210 TL.",
-     "puan": 2,
+     "kok": "**Doğru toplamı bularak kulübün tabloya göre ne kadar eksik para hazırladığını hesaplayınız.**",
+     "beklenen": "480 + 510 + 180 = 1170 TL; 1170 − 1090 = 80 TL eksik",
+     "puan": 5,
+     "oy_no": "3.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («60 + 60 + 90 = 210 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "3.3. TAM PUAN (5 PUAN)",
+      "tam_cevap": "480 + 510 + 180 = 1170 TL; 1170 − 1090 = 80 TL eksik",
+      "kismi": "KISMİ PUAN (3 PUAN): Doğru toplam olan 1170 TL'yi bulup tablodaki tutarla farkını almayan cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Ayran satırı ve toplam satırı.; b) 3 × 20 = 60 TL.; c) 60 + 60 + 90 = 210 TL.",
-   "ilke": "Adet × fiyat ve toplama.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Hikâye satırı ve toplam satırı; b) 6 · 85 = 510 TL; c) 480 + 510 + 180 = 1170 TL; 1170 − 1090 = 80 TL eksik"
   },
   {
    "no": 4,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG1",
    "zorluk": "zor",
-   "oyss_kalip": "K4",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda iki marketin su satış koşulları verilmiştir. Bir aile 12 şişe su alacaktır.",
-   "gorsel": "gorseller/O004.png",
    "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "piknik suyu",
+   "kok_tipi": "olumlu",
+   "kok": "Bir aile piknik için aynı sudan 12 şişe alacaktır. İki marketin satış koşulları tabloda verilmiştir. \"5 alana 1 bedava\" kampanyasında her 6 şişenin 5'inin parası ödenir.",
+   "ilke": "Paketle satılan üründe yalnız tam paket alınabilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/004_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/004_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "A marketinden alırsa kaç TL öder?",
-     "beklenen": "2 paket × 54 = 108 TL.",
-     "puan": 2,
+     "kok": "**Ailenin A marketinde ödeyeceği tutarı hesaplayınız.**",
+     "beklenen": "12 ÷ 6 = 2 paket; 2 · 54 = 108 TL",
+     "puan": 3,
+     "oy_no": "4.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 paket × 54 = 108 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "4.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "12 ÷ 6 = 2 paket; 2 · 54 = 108 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): 2 paket gerektiğini bulup tutarı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "B marketinden alırsa kaç TL öder?",
-     "beklenen": "5 şişe parasıyla 6 şişe alınır; 12 şişe için 10 şişe parası: 100 TL.",
-     "puan": 2,
+     "kok": "**Ailenin B marketinde ödeyeceği tutarı hesaplayınız.**",
+     "beklenen": "12 şişenin 10'unun parası ödenir; 10 · 10 = 100 TL",
+     "puan": 3,
+     "oy_no": "4.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5 şişe parasıyla 6 şişe alınır; 12 şişe için 10 şişe parası…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "4.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "12 şişenin 10'unun parası ödenir; 10 · 10 = 100 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Kampanyayı kullanmadan 12 · 10 = 120 TL bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Hangi marketten almanın daha uygun olduğunu gerekçesiyle yazınız.",
-     "beklenen": "B marketi; 108 − 100 = 8 TL daha ucuz.",
-     "puan": 3,
+     "kok": "**Alınacak su 7 şişe olsaydı hangi marketin daha ucuz olacağını hesaplayarak açıklayınız.**",
+     "beklenen": "B marketi; A'da 2 paket gerekir ve 108 TL ödenir, B'de 6 şişenin parası ödenir: 60 TL.",
+     "puan": 4,
+     "oy_no": "4.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («B marketi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "4.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "B marketi; A'da 2 paket gerekir ve 108 TL ödenir, B'de 6 şişenin parası ödenir: 60 TL.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"B marketi\" yazıp marketlerden yalnız birinin tutarını hesaplayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 2 paket × 54 = 108 TL.; b) 5 şişe parasıyla 6 şişe alınır; 12 şişe için 10 şişe parası: 100 TL.; c) B marketi; 108 − 100 = 8 TL daha ucuz.",
-   "ilke": "Kampanyalı fiyat karşılaştırma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 12 ÷ 6 = 2 paket; 2 · 54 = 108 TL; b) 12 şişenin 10'unun parası ödenir; 10 · 10 = 100 TL; c) B marketi; A'da 2 paket gerekir ve 108 TL ödenir, B'de 6 şişenin parası ödenir: 60 TL."
   },
   {
    "no": 5,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6 temsil okuma",
+   "kurgu": "KG11",
    "zorluk": "zor",
-   "oyss_kalip": "K6",
-   "baglam": true,
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki hesap makinesinin 5 tuşu bozuktur. Ece, bu hesap makinesiyle 2 450 + 1 575 işleminin sonucunu bulmak istemektedir.",
-   "gorsel": "gorseller/O005.png",
-   "uyaran": "şema",
+   "kok": "Ece, üzerinde çarpı bulunan tuşu çalışmayan hesap makinesiyle 2450 + 1575 işleminin sonucunu bulmak istiyor. Öteki tuşlar çalışıyor.",
+   "ilke": "Bir sayı, eşit olan başka toplamlarla yazılabilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Ece'nin 5 tuşunu kullanmadan bu işlemi yapabilmesi için sayıları nasıl yazabileceğini gösteriniz.",
-     "beklenen": "Örneğin 2 440 + 10 + 1 474 + 101 (5 tuşu kullanılmaz).",
-     "puan": 3,
+     "kok": "**Ece'nin bozuk tuşa hiç basmadan aynı sonucu bulabileceği bir işlem yazınız.**",
+     "beklenen": "Örneğin 2449 + 1 + 1574 + 1 ya da 2460 + 1600 − 10 − 26 + 1; toplamı 4025 olan ve 5 rakamı bulunmayan her işlem kabul edilir.",
+     "puan": 4,
+     "oy_no": "5.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 440 + 10 + 1 474 + 101 (5 tuşu kullanılmaz)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "5.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örneğin 2449 + 1 + 1574 + 1 ya da 2460 + 1600 − 10 − 26 + 1; toplamı 4025 olan ve 5 rakamı bulunmayan her işlem kabul edilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir sayıyı 5 rakamı kullanmadan yazan, ötekinde 5 bırakan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İşlemin sonucunu bulunuz.",
-     "beklenen": "4 025.",
+     "kok": "**Yazdığınız işlemin sonucunu hesaplayınız.**",
+     "beklenen": "4025",
      "puan": 2,
+     "oy_no": "5.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 025») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "5.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "4025",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonucu tahminle kontrol ediniz.",
-     "beklenen": "2 500 + 1 600 = 4 100; 4 025 yakındır.",
-     "puan": 2,
+     "kok": "**Aynı makineyle 15 · 12 işleminin sonucunu bulmak için basılabilecek tuşları gösteren bir işlem yazınız.**",
+     "beklenen": "Örneğin 14 · 12 + 12 = 180 ya da 30 · 6 = 180",
+     "puan": 4,
+     "oy_no": "5.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 500 + 1 600 = 4 100; 4 025 yakındır») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "5.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örneğin 14 · 12 + 12 = 180 ya da 30 · 6 = 180",
+      "kismi": "KISMİ PUAN (2 PUAN): 15'i 14 + 1 biçiminde ayırıp 12'nin bir katını eklemeyi unutan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Örneğin 2 440 + 10 + 1 474 + 101 (5 tuşu kullanılmaz).; b) 4 025.; c) 2 500 + 1 600 = 4 100; 4 025 yakındır.",
-   "ilke": "Sayıyı parçalayarak işlem yapma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Örneğin 2449 + 1 + 1574 + 1 ya da 2460 + 1600 − 10 − 26 + 1; toplamı 4025 olan ve 5 rakamı bulunmayan her işlem kabul edilir.; b) 4025; c) Örneğin 14 · 12 + 12 = 180 ya da 30 · 6 = 180",
+   "gorsel": "gorseller/O005.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG8",
    "zorluk": "zor",
-   "oyss_kalip": "K7",
-   "baglam": true,
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kantin panosunda çay, kek, sandviç, meyve suyu ve muzun fiyatları verilmiştir. Emre, panodaki ürünlerden alarak tam 100 TL harcamak istemektedir. Bir üründen birden fazla alabilir.",
-   "gorsel": "gorseller/M512_G25.png",
-   "uyaran": "şema",
+   "kok": "Kantin panosunda yukarıdan aşağıya çay, kek, sandviç, meyve suyu ve muzun fiyatları yazıyor. Emre tam 100 TL harcayacaktır; bir üründen birden fazla alabilir.",
+   "ilke": "Adetler sırayla denenerek bütün durumlar incelenir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Tam 100 TL tutan bir alışveriş yazınız.",
-     "beklenen": "Örneğin 4 meyve suyu (4 × 25 = 100) ya da 1 sandviç + 3 muz (55 + 45).",
-     "puan": 2,
+     "kok": "**Tam 100 TL tutan iki farklı alışveriş yazınız.**",
+     "beklenen": "Örneğin 4 meyve suyu (4 · 25) ile 1 sandviç + 3 muz (55 + 45)",
+     "puan": 4,
+     "oy_no": "6.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 meyve suyu (4 × 25 = 100) ya da 1 sandviç + 3 muz (55 +…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örneğin 4 meyve suyu (4 · 25) ile 1 sandviç + 3 muz (55 + 45)",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir alışverişi tam 100 TL tutan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tam 100 TL tutan farklı bir alışveriş daha yazınız.",
-     "beklenen": "Örneğin 1 kek + 2 meyve suyu + 1 muz (35 + 50 + 15).",
-     "puan": 2,
+     "kok": "**İçinde tam 5 çay bulunan ve 100 TL tutan bir alışveriş yazınız.**",
+     "beklenen": "5 çay + 1 meyve suyu + 1 muz: 60 + 25 + 15 = 100",
+     "puan": 3,
+     "oy_no": "6.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 kek + 2 meyve suyu + 1 muz (35 + 50 + 15)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "5 çay + 1 meyve suyu + 1 muz: 60 + 25 + 15 = 100",
+      "kismi": "KISMİ PUAN (1 PUAN): 5 çaydan sonra 40 TL kaldığını bulup bu parayı tam harcayamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tam 100 TL ile en çok kaç ürün alınabilir? Gösteriniz.",
-     "beklenen": "7 ürün: 5 çay + 1 muz + 1 meyve suyu (60 + 15 + 25 = 100).",
+     "kok": "**Yalnız kek ve sandviç alınırsa neden tam 100 TL harcanamayacağını açıklayınız.**",
+     "beklenen": "1 kek + 1 sandviç 90 TL, 2 kek 70 TL, 2 kek + 1 sandviç 125 TL, 1 kek + 2 sandviç 145 TL, 2 sandviç 110 TL, 3 kek 105 TL tutar; hiçbiri 100 TL değildir.",
      "puan": 3,
+     "oy_no": "6.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («7 ürün») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "6.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1 kek + 1 sandviç 90 TL, 2 kek 70 TL, 2 kek + 1 sandviç 125 TL, 1 kek + 2 sandviç 145 TL, 2 sandviç 110 TL, 3 kek 105 TL tutar; hiçbiri 100 TL değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir ya da iki durumu deneyip ötekileri incelemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Örneğin 4 meyve suyu (4 × 25 = 100) ya da 1 sandviç + 3 muz (55 + 45).; b) Örneğin 1 kek + 2 meyve suyu + 1 muz (35 + 50 + 15).; c) 7 ürün: 5 çay + 1 muz + 1 meyve suyu (60 + 15 + 25 = 100).",
-   "ilke": "Koşula uygun alışveriş üretme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Örneğin 4 meyve suyu (4 · 25) ile 1 sandviç + 3 muz (55 + 45); b) 5 çay + 1 meyve suyu + 1 muz: 60 + 25 + 15 = 100; c) 1 kek + 1 sandviç 90 TL, 2 kek 70 TL, 2 kek + 1 sandviç 125 TL, 1 kek + 2 sandviç 145 TL, 2 sandviç 110 TL, 3 kek 105 TL tutar; hiçbiri 100 TL değildir.",
+   "gorsel": "gorseller/M512_G25.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 7,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG13",
    "zorluk": "orta",
-   "oyss_kalip": "K8",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Aşağıda bir okulun gezi bilgilendirme yazısı verilmiştir.",
-   "belge": {
-    "baslik": "Gezi bilgilendirmesi",
-    "satirlar": [
-     "Geziye 186 öğrenci ve 14 öğretmen katılacaktır.",
-     "Otobüsler 45 kişiliktir; kişi başı ulaşım ücreti 120 TL'dir.",
-     "Müze girişi öğrenciler için 25 TL, öğretmenler için ücretsizdir."
-    ]
-   },
    "uyaran": "belge",
+   "baglam": true,
+   "baglam_alani": "okul müze gezisi",
+   "kok_tipi": "olumlu",
+   "kok": "Bir okul müdürlüğü, okul gezisi için velilere bir bilgilendirme yazısı göndermiştir. Geziye yazıdaki bütün öğrenci ve öğretmenler katılacaktır.",
+   "ilke": "Artan öğrenciler için de bir otobüs gerekir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/007_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/007_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Gezi için en az kaç otobüs gerekir?",
-     "beklenen": "186 + 14 = 200 kişi; 200 ÷ 45 = 4, kalan 20 → 5 otobüs.",
-     "puan": 2,
+     "kok": "**Gezi için en az kaç otobüs gerektiğini bulunuz.**",
+     "beklenen": "186 + 14 = 200 kişi; 200 ÷ 45 = 4, kalan 20. En az 5 otobüs",
+     "puan": 4,
+     "oy_no": "7.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («186 + 14 = 200 kişi; 200 ÷ 45 = 4, kalan 20 → 5 otobüs») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "7.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "186 + 14 = 200 kişi; 200 ÷ 45 = 4, kalan 20. En az 5 otobüs",
+      "kismi": "KISMİ PUAN (2 PUAN): 200 ÷ 45 bölmesini doğru yapıp \"4 otobüs\" yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Okulun ödeyeceği toplam ulaşım ücretini bulunuz.",
-     "beklenen": "200 × 120 = 24 000 TL.",
-     "puan": 2,
+     "kok": "**Müzeye ödenecek toplam giriş ücretini hesaplayınız.**",
+     "beklenen": "186 · 25 = 4650 TL; öğretmenler ücretsiz girer.",
+     "puan": 3,
+     "oy_no": "7.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («200 × 120 = 24 000 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "7.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "186 · 25 = 4650 TL; öğretmenler ücretsiz girer.",
+      "kismi": "KISMİ PUAN (1 PUAN): Öğretmenleri de sayıp 200 · 25 = 5000 TL bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Müze giriş ücreti olarak toplam kaç TL ödenir?",
-     "beklenen": "186 × 25 = 4 650 TL (öğretmenler ücretsiz).",
+     "kok": "**Gezinin kaç saat kaç dakika süreceğini hesaplayınız.**",
+     "beklenen": "08.45'ten 16.20'ye 7 saat 35 dakika",
      "puan": 3,
+     "oy_no": "7.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («186 × 25 = 4 650 TL (öğretmenler ücretsiz)») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "7.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "08.45'ten 16.20'ye 7 saat 35 dakika",
+      "kismi": "KISMİ PUAN (1 PUAN): Saat farkını doğru, dakikayı yanlış hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 186 + 14 = 200 kişi; 200 ÷ 45 = 4, kalan 20 → 5 otobüs.; b) 200 × 120 = 24 000 TL.; c) 186 × 25 = 4 650 TL (öğretmenler ücretsiz).",
-   "ilke": "Belgeden veri seçip çok adımlı çözme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 186 + 14 = 200 kişi; 200 ÷ 45 = 4, kalan 20. En az 5 otobüs; b) 186 · 25 = 4650 TL; öğretmenler ücretsiz girer.; c) 08.45'ten 16.20'ye 7 saat 35 dakika"
   },
   {
    "no": 8,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
    "zorluk": "orta",
-   "oyss_kalip": "K9",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda bir kargo firmasının ücret kuralı verilmiştir.",
-   "gorsel": "gorseller/O008.png",
    "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "kargo kuralı",
+   "kok_tipi": "olumlu",
+   "kok": "Bir kargo firması ücreti, paketin kütlesine göre tablodaki kuralla belirliyor. Kütleler tam kilogramdır.",
+   "ilke": "Ücret, ilk 2 kg'ın ücreti ile sonraki kilogramların ücretinin toplamıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "5 kg'lık bir paketin gönderim ücretini bulunuz.",
-     "beklenen": "60 + 3 × 18 = 114 TL.",
-     "puan": 2,
+     "kok": "**5 kg'lık bir paketin ücretini hesaplayınız.**",
+     "beklenen": "60 + 3 · 18 = 114 TL",
+     "puan": 3,
+     "oy_no": "8.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («60 + 3 × 18 = 114 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "8.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "60 + 3 · 18 = 114 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): 5 kg'ın tamamını 18 ile çarpıp 60 ekleyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "10 kg'lık bir paketin gönderim ücretini bulunuz.",
-     "beklenen": "60 + 8 × 18 = 204 TL.",
-     "puan": 2,
+     "kok": "**Ücreti 240 TL olan paketin kütlesini bulunuz.**",
+     "beklenen": "240 − 60 = 180; 180 ÷ 18 = 10; 2 + 10 = 12 kg",
+     "puan": 4,
+     "oy_no": "8.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («60 + 8 × 18 = 204 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "8.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "240 − 60 = 180; 180 ÷ 18 = 10; 2 + 10 = 12 kg",
+      "kismi": "KISMİ PUAN (2 PUAN): 10 kg'ı bulup ilk 2 kg'ı eklemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Gönderim ücreti 240 TL olan paket kaç kilogramdır?",
-     "beklenen": "240 − 60 = 180; 180 ÷ 18 = 10; 2 + 10 = 12 kg.",
+     "kok": "**Aynı adrese giden 4 kg ve 5 kg'lık iki paketin tek pakette birleştirilmesiyle kaç TL kazanılacağını gösteriniz.**",
+     "beklenen": "Ayrı: 96 + 114 = 210 TL; birlikte 9 kg: 60 + 7 · 18 = 186 TL; kazanç 24 TL",
      "puan": 3,
+     "oy_no": "8.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («240 − 60 = 180; 180 ÷ 18 = 10; 2 + 10 = 12 kg») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "8.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Ayrı: 96 + 114 = 210 TL; birlikte 9 kg: 60 + 7 · 18 = 186 TL; kazanç 24 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Birleştirilmiş paketin ücretini bulup ayrı paketlerle karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 60 + 3 × 18 = 114 TL.; b) 60 + 8 × 18 = 204 TL.; c) 240 − 60 = 180; 180 ÷ 18 = 10; 2 + 10 = 12 kg.",
-   "ilke": "Kurala göre hesaplama.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 60 + 3 · 18 = 114 TL; b) 240 − 60 = 180; 180 ÷ 18 = 10; 2 + 10 = 12 kg; c) Ayrı: 96 + 114 = 210 TL; birlikte 9 kg: 60 + 7 · 18 = 186 TL; kazanç 24 TL",
+   "gorsel": "gorseller/O008.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 9,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG18",
    "zorluk": "orta",
-   "oyss_kalip": "K13",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "spor kompleksi",
    "kok_tipi": "olumlu",
-   "kok": "Okul bahçesinde Ali ve Zeynep okul hakkında konuşmaktadır. Okulda 18 sınıf ve her sınıfta 27 öğrenci vardır.\nAli: \"Okulda 500'den az öğrenci vardır.\"\nZeynep: \"Bütün öğrenciler 45 kişilik otobüslerle taşınırsa en az 11 otobüs gerekir.\"",
-   "gorsel": "gorseller/M512_G39.png",
-   "uyaran": "şema",
+   "kok": "Bir spor kompleksinde 18 soyunma odası ve her odada 27 dolap vardır. Antrenör Zeynep, \"Dolapların 600'den az olduğunu hesap yapmadan anladım.\" diyor.",
+   "ilke": "Yuvarlama, sonucun büyüklüğü hakkında hızlı bilgi verir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin görüşünü işlemle destekleyiniz.",
-     "beklenen": "18 × 27 = 486 < 500.",
-     "puan": 2,
+     "kok": "**Zeynep'in bunu nasıl anlamış olabileceğini tahmin yaparak açıklayınız.**",
+     "beklenen": "18 < 20 ve 27 < 30'dur; iki sayı da büyütülünce 20 · 30 = 600 eder. Bu yüzden 18 · 27, 600'den azdır.",
+     "puan": 4,
+     "oy_no": "9.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («18 × 27 = 486 < 500») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "9.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "18 < 20 ve 27 < 30'dur; iki sayı da büyütülünce 20 · 30 = 600 eder. Bu yüzden 18 · 27, 600'den azdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Sayıları yuvarlayıp çarpan ama sonucun 600 ile ilişkisini söylemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Zeynep'in görüşünü işlemle destekleyiniz.",
-     "beklenen": "486 ÷ 45 = 10, kalan 36; kalan öğrenciler için 1 otobüs daha: 11.",
-     "puan": 3,
+     "kok": "**Komplekste kaç dolap olduğunu bulunuz.**",
+     "beklenen": "18 · 27 = 486 dolap",
+     "puan": 2,
+     "oy_no": "9.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («486 ÷ 45 = 10, kalan 36») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "9.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "18 · 27 = 486 dolap",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Son otobüste kaç koltuk boş kalır?",
-     "beklenen": "45 − 36 = 9.",
-     "puan": 2,
+     "kok": "**Dolap anahtarları 45 anahtar alan kutulara konulursa en az kaç kutu gerektiğini ve son kutuda kaç anahtarlık yer kalacağını hesaplayınız.**",
+     "beklenen": "486 ÷ 45 = 10, kalan 36; 11 kutu gerekir, son kutuda 45 − 36 = 9 yer kalır.",
+     "puan": 4,
+     "oy_no": "9.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («45 − 36 = 9») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "9.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "486 ÷ 45 = 10, kalan 36; 11 kutu gerekir, son kutuda 45 − 36 = 9 yer kalır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 11 kutuyu bulup boş yeri hesaplamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 18 × 27 = 486 < 500.; b) 486 ÷ 45 = 10, kalan 36; kalan öğrenciler için 1 otobüs daha: 11.; c) 45 − 36 = 9.",
-   "ilke": "Kalanlı bölmede kalanı yorumlama.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 18 < 20 ve 27 < 30'dur; iki sayı da büyütülünce 20 · 30 = 600 eder. Bu yüzden 18 · 27, 600'den azdır.; b) 18 · 27 = 486 dolap; c) 486 ÷ 45 = 10, kalan 36; 11 kutu gerekir, son kutuda 45 − 36 = 9 yer kalır."
   },
   {
    "no": 10,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG7",
    "zorluk": "orta",
-   "oyss_kalip": "K14",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kitapçı rafı",
    "kok_tipi": "olumlu",
-   "kok": "Bir kitapçıda roman ve hikâye kitapları vardır. Romanların sayısı hikâye kitaplarının sayısından 245 fazladır. Kitapçıda toplam 1 135 roman ve hikâye kitabı vardır.",
-   "uyaran": "yok",
+   "kok": "Bir kitapçıda toplam 1135 roman ve hikâye kitabı vardır. Romanların sayısı hikâyelerin sayısından 245 fazladır.",
+   "ilke": "Fazlalık çıkarılınca iki eş parça kalır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bu durumu gösteren bir şerit modeli çiziniz.",
-     "beklenen": "Hikâye: [ ? ]; Roman: [ ? ][245]; toplam 1 135.",
-     "puan": 2,
+     "kok": "**Bu durumu gösteren bir şerit modeli çiziniz.**",
+     "beklenen": "Alt alta iki şerit: hikâye [ ? ], roman [ ? ][ 245 ]; ikisinin toplamı 1135",
+     "puan": 3,
+     "oy_no": "10.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hikâye») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "10.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Alt alta iki şerit: hikâye [ ? ], roman [ ? ][ 245 ]; ikisinin toplamı 1135",
+      "kismi": "KISMİ PUAN (1 PUAN): İki şeridi eşit çizen ya da 245'i yanlış şeride ekleyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hikâye kitaplarının sayısını bulunuz.",
-     "beklenen": "(1 135 − 245) ÷ 2 = 890 ÷ 2 = 445.",
-     "puan": 2,
+     "kok": "**Hikâye ve roman kitaplarının sayısını modelden yararlanarak bulunuz.**",
+     "beklenen": "1135 − 245 = 890; 890 ÷ 2 = 445 hikâye; 445 + 245 = 690 roman",
+     "puan": 4,
+     "oy_no": "10.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(1 135 − 245) ÷ 2 = 890 ÷ 2 = 445») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "10.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1135 − 245 = 890; 890 ÷ 2 = 445 hikâye; 445 + 245 = 690 roman",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız hikâye kitaplarının sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Romanların sayısını bulunuz ve sonucu kontrol ediniz.",
-     "beklenen": "445 + 245 = 690; 445 + 690 = 1 135.",
-     "puan": 2,
+     "kok": "**Sonuçlarınızın problemdeki iki bilgiye de uyduğunu gösteriniz.**",
+     "beklenen": "445 + 690 = 1135 ve 690 − 445 = 245",
+     "puan": 3,
+     "oy_no": "10.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («445 + 245 = 690; 445 + 690 = 1 135») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "10.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "445 + 690 = 1135 ve 690 − 445 = 245",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız toplamı ya da yalnız farkı kontrol eden cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Hikâye: [ ? ]; Roman: [ ? ][245]; toplam 1 135.; b) (1 135 − 245) ÷ 2 = 890 ÷ 2 = 445.; c) 445 + 245 = 690; 445 + 690 = 1 135.",
-   "ilke": "Şerit modeliyle toplam-fark problemi.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Alt alta iki şerit: hikâye [ ? ], roman [ ? ][ 245 ]; ikisinin toplamı 1135; b) 1135 − 245 = 890; 890 ÷ 2 = 445 hikâye; 445 + 245 = 690 roman; c) 445 + 690 = 1135 ve 690 − 445 = 245"
   },
   {
    "no": 11,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG2",
    "zorluk": "orta",
-   "oyss_kalip": "K15",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "araç rotası",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki haritada şehirler arasındaki yollar ve uzunlukları verilmiştir.",
-   "gorsel": "gorseller/M512_G23.png",
-   "uyaran": "şema",
+   "kok": "K, L, M ve N şehirlerini birbirine bağlayan yollar ve uzunlukları haritada verilmiştir.",
+   "ilke": "Bir rotanın uzunluğu, geçilen yolların toplamıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "K'dan N'ye giden en kısa yolu işaretleyiniz ve uzunluğunu yazınız.",
-     "beklenen": "K-M-N: 275 + 198 = 473 km.",
-     "puan": 2,
+     "kok": "**K'den N'ye giden en kısa yolu haritada işaretleyip uzunluğunu yazınız.**",
+     "beklenen": "K – M – N; 275 + 198 = 473 km",
+     "puan": 3,
+     "oy_no": "11.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "11.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "K – M – N; 275 + 198 = 473 km",
+      "kismi": "KISMİ PUAN (1 PUAN): Yolu doğru işaretleyip uzunluğunu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bir araç K'dan L üzerinden N'ye gidip M üzerinden K'ya dönerse toplam kaç km yol gider?",
-     "beklenen": "540 + 473 = 1 013 km.",
-     "puan": 2,
+     "kok": "**K'den çıkıp bütün şehirlerden geçerek K'ye dönen aracın gittiği yolu hesaplayınız.**",
+     "beklenen": "186 + 354 + 198 + 275 = 1013 km",
+     "puan": 3,
+     "oy_no": "11.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («540 + 473 = 1 013 km») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "11.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "186 + 354 + 198 + 275 = 1013 km",
+      "kismi": "KISMİ PUAN (1 PUAN): Dört yolu doğru yazıp toplamada hata yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "M'den L'ye doğrudan yol yoktur. M'den L'ye giden en kısa yolu işaretleyiniz ve uzunluğunu yazınız.",
-     "beklenen": "M-K-L: 275 + 186 = 461 km (M-N-L 552 km).",
-     "puan": 3,
+     "kok": "**M'den L'ye giden iki yolu karşılaştırıp hangisinin daha kısa olduğunu gerekçesiyle açıklayınız.**",
+     "beklenen": "M – K – L; 275 + 186 = 461 km, M – N – L ise 198 + 354 = 552 km'dir.",
+     "puan": 4,
+     "oy_no": "11.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "11.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "M – K – L; 275 + 186 = 461 km, M – N – L ise 198 + 354 = 552 km'dir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir yolun uzunluğunu doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) K-M-N: 275 + 198 = 473 km.; b) 540 + 473 = 1 013 km.; c) M-K-L: 275 + 186 = 461 km (M-N-L 552 km).",
-   "ilke": "Rota karşılaştırma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) K – M – N; 275 + 198 = 473 km; b) 186 + 354 + 198 + 275 = 1013 km; c) M – K – L; 275 + 186 = 461 km, M – N – L ise 198 + 354 = 552 km'dir.",
+   "gorsel": "gorseller/M512_G23.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 12,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG16",
    "zorluk": "kolay",
-   "oyss_kalip": "K16",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "yumurta çiftliği",
    "kok_tipi": "olumlu",
-   "kok": "Bir çiftçi 1 248 yumurtayı 30'luk viyollere yerleştirecektir. Kaç viyolün tamamen dolacağı ve kaç yumurtanın artacağı bulunacaktır.",
-   "uyaran": "yok",
+   "kok": "Bir yumurta çiftliğinin günlük üretim kartı verilmiştir. Yumurtalar viyollere konulacak, yalnız tam dolan viyoller satılacaktır.",
+   "ilke": "Bölme işleminin kalanı, viyole sığmayan yumurtaları gösterir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/012_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/012_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Problemi çözmek için izleyeceğiniz adımları sırayla yazınız.",
-     "beklenen": "1) Verilenleri ve isteneni belirle. 2) İşlemi seç: 1 248 ÷ 30. 3) İşlemi yap. 4) Sonucu kontrol et.",
-     "puan": 2,
+     "kok": "**Çiftliğin bir günde kazanacağı parayı bulmak için izlenecek adımları sırayla yazınız.**",
+     "beklenen": "1) Toplam yumurtayı 30'a böl. 2) Bölümü tam dolan viyol sayısı olarak al. 3) Viyol sayısını 120 ile çarp.",
+     "puan": 3,
+     "oy_no": "12.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1) Verilenleri ve isteneni belirle. 2) İşlemi seç – 1 248 ÷…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "12.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1) Toplam yumurtayı 30'a böl. 2) Bölümü tam dolan viyol sayısı olarak al. 3) Viyol sayısını 120 ile çarp.",
+      "kismi": "KISMİ PUAN (1 PUAN): Bölme adımını yazıp viyol sayısını fiyatla çarpma adımını atlayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Problemi çözünüz.",
-     "beklenen": "1 248 ÷ 30 = 41, kalan 18: 41 viyol dolar, 18 yumurta artar.",
-     "puan": 2,
+     "kok": "**Kaç viyolün tam dolacağını ve kaç yumurtanın artacağını bulunuz.**",
+     "beklenen": "1248 ÷ 30 = 41, kalan 18; 41 viyol, 18 yumurta",
+     "puan": 4,
+     "oy_no": "12.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 248 ÷ 30 = 41, kalan 18 – 41 viyol dolar, 18 yumurta artar») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "12.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1248 ÷ 30 = 41, kalan 18; 41 viyol, 18 yumurta",
+      "kismi": "KISMİ PUAN (2 PUAN): Bölümü ya da kalanı doğru, ötekini yanlış bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonucunuzu kontrol ediniz.",
-     "beklenen": "41 × 30 + 18 = 1 230 + 18 = 1 248.",
-     "puan": 2,
+     "kok": "**Çiftliğin bir günlük kazancını hesaplayınız.**",
+     "beklenen": "41 · 120 = 4920 TL",
+     "puan": 3,
+     "oy_no": "12.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («41 × 30 + 18 = 1 230 + 18 = 1 248») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "12.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "41 · 120 = 4920 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): 42 viyol sayıp 42 · 120 = 5040 TL bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 1) Verilenleri ve isteneni belirle. 2) İşlemi seç: 1 248 ÷ 30. 3) İşlemi yap. 4) Sonucu kontrol et.; b) 1 248 ÷ 30 = 41, kalan 18: 41 viyol dolar, 18 yumurta artar.; c) 41 × 30 + 18 = 1 230 + 18 = 1 248.",
-   "ilke": "Problem çözme adımları.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 1) Toplam yumurtayı 30'a böl. 2) Bölümü tam dolan viyol sayısı olarak al. 3) Viyol sayısını 120 ile çarp.; b) 1248 ÷ 30 = 41, kalan 18; 41 viyol, 18 yumurta; c) 41 · 120 = 4920 TL"
   },
   {
    "no": 13,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG8",
    "zorluk": "zor",
-   "oyss_kalip": "K10",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "taksi",
    "kok_tipi": "olumlu",
-   "kok": "Şehirde Elif ve Emre taksiye binecektir. Taksi ücreti açılış için 45 TL ve her kilometre için 22 TL'dir. Elif'in gideceği yer 12 km, Emre'ninki 8 km uzaktadır ve Emre'nin gideceği yer Elif'in yolu üzerindedir.",
-   "gorsel": "gorseller/M512_G40.png",
-   "uyaran": "şema",
+   "kok": "Bir takside açılış ücreti 45 TL'dir, gidilen her kilometre için 22 TL eklenir. Elif 12 km, aynı yol üzerinde daha yakında inen Emre 8 km uzağa gidecektir.",
+   "ilke": "Taksi ücreti = açılış + km sayısı · 1 km ücreti.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif tek başına giderse kaç TL öder?",
-     "beklenen": "45 + 12 × 22 = 45 + 264 = 309 TL.",
-     "puan": 2,
+     "kok": "**Elif ile Emre ayrı taksilere binerse her birinin ödeyeceği ücreti bulunuz.**",
+     "beklenen": "Elif 45 + 12 · 22 = 309 TL; Emre 45 + 8 · 22 = 221 TL",
+     "puan": 4,
+     "oy_no": "13.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («45 + 12 × 22 = 45 + 264 = 309 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "13.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Elif 45 + 12 · 22 = 309 TL; Emre 45 + 8 · 22 = 221 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Ücretlerden yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Emre tek başına giderse kaç TL öder?",
-     "beklenen": "45 + 8 × 22 = 45 + 176 = 221 TL.",
-     "puan": 2,
+     "kok": "**İkisi aynı taksiye binerse toplam kaç TL daha az ödeneceğini hesaplayınız.**",
+     "beklenen": "Tek taksi 309 TL tutar; 309 + 221 = 530; 530 − 309 = 221 TL",
+     "puan": 3,
+     "oy_no": "13.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («45 + 8 × 22 = 45 + 176 = 221 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "13.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Tek taksi 309 TL tutar; 309 + 221 = 530; 530 − 309 = 221 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Tek taksi için 309 TL ödeneceğini belirtip farkı almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İkisi aynı taksiye binerse (Emre yolda iner) toplam ne kadar daha az ödenir?",
-     "beklenen": "Tek taksi 309 TL; ayrı ayrı 530 TL; 530 − 309 = 221 TL daha az.",
+     "kok": "**200 TL'si olan birinin bu taksiyle en çok kaç kilometre gidebileceğini açıklayınız.**",
+     "beklenen": "200 − 45 = 155; 155 ÷ 22 = 7, kalan 1; en çok 7 km",
      "puan": 3,
+     "oy_no": "13.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Tek taksi 309 TL; ayrı ayrı 530 TL; 530 − 309 = 221 TL daha…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "13.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "200 − 45 = 155; 155 ÷ 22 = 7, kalan 1; en çok 7 km",
+      "kismi": "KISMİ PUAN (1 PUAN): Açılış ücretini çıkarmadan 200 ÷ 22 = 9 bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 45 + 12 × 22 = 45 + 264 = 309 TL.; b) 45 + 8 × 22 = 45 + 176 = 221 TL.; c) Tek taksi 309 TL; ayrı ayrı 530 TL; 530 − 309 = 221 TL daha az.",
-   "ilke": "Çok adımlı karşılaştırma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Elif 45 + 12 · 22 = 309 TL; Emre 45 + 8 · 22 = 221 TL; b) Tek taksi 309 TL tutar; 309 + 221 = 530; 530 − 309 = 221 TL; c) 200 − 45 = 155; 155 ÷ 22 = 7, kalan 1; en çok 7 km"
   },
   {
    "no": 14,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası",
+   "kurgu": "KG4",
    "zorluk": "kolay",
-   "oyss_kalip": "K2",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "öğrenci taşıma",
    "kok_tipi": "olumlu",
-   "kok": "250 öğrenci 45 kişilik otobüslerle geziye götürülecektir. Can, gereken otobüs sayısını şekildeki defterde görüldüğü gibi bulmuştur.",
-   "gorsel": "gorseller/O014.png",
-   "uyaran": "fotoğraf",
+   "kok": "250 öğrenci, her biri 45 yolcu alan otobüslerle geziye götürülecektir. Can, kaç otobüs gerektiğini defterinde bulmaya çalışmıştır.",
+   "ilke": "Kalan varsa taşıma işinde bölüme 1 eklenir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın hatasını açıklayınız.",
-     "beklenen": "Kalan 25 öğrenciyi hesaba katmamıştır; onlar için de bir otobüs gerekir.",
-     "puan": 2,
+     "kok": "**Can'ın hatasını açıklayınız.**",
+     "beklenen": "Kalan 25 öğrenciyi hesaba katmamıştır; onlar için bir otobüs daha gerekir.",
+     "puan": 4,
+     "oy_no": "14.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Kalan 25 öğrenciyi hesaba katmamıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "14.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Kalan 25 öğrenciyi hesaba katmamıştır; onlar için bir otobüs daha gerekir.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"6 otobüs gerekir\" deyip kalan öğrencilerden söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Gereken otobüs sayısını bulunuz.",
-     "beklenen": "6 otobüs.",
-     "puan": 2,
+     "kok": "**Otobüsler sırayla doldurulursa son otobüste kaç koltuk boş kalacağını bulunuz.**",
+     "beklenen": "45 − 25 = 20 koltuk",
+     "puan": 3,
+     "oy_no": "14.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 otobüs») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "14.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "45 − 25 = 20 koltuk",
+      "kismi": "KISMİ PUAN (1 PUAN): 6 otobüste 270 koltuk olduğunu bulup 250'yi çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Son otobüste kaç koltuk boş kalır?",
-     "beklenen": "45 − 25 = 20.",
-     "puan": 2,
+     "kok": "**Can'ın \"5 otobüs yeter\" cevabının doğru olacağı bir öğrenci sayısı yazınız.**",
+     "beklenen": "181 ile 225 arasındaki (225 dâhil) herhangi bir sayı; örneğin 220",
+     "puan": 3,
+     "oy_no": "14.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («45 − 25 = 20») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "14.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "181 ile 225 arasındaki (225 dâhil) herhangi bir sayı; örneğin 220",
+      "kismi": "KISMİ PUAN (1 PUAN): 180 ya da daha az öğrenci yazan, 4 otobüsün de yeteceğini görmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Kalan 25 öğrenciyi hesaba katmamıştır; onlar için de bir otobüs gerekir.; b) 6 otobüs.; c) 45 − 25 = 20.",
-   "ilke": "Kalanı yoruma katma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Kalan 25 öğrenciyi hesaba katmamıştır; onlar için bir otobüs daha gerekir.; b) 45 − 25 = 20 koltuk; c) 181 ile 225 arasındaki (225 dâhil) herhangi bir sayı; örneğin 220",
+   "gorsel": "gorseller/O014.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 15,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hata bul ve düzelt",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "oyss_kalip": "K1",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "film gösterimi",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki grafikte bir öğrencinin dört haftada okuduğu sayfa sayıları verilmiştir. Öğrenci grafiğe bakarak aşağıdaki tabloyu doldurmuştur; tabloda hatalar vardır.",
-   "gorsel": "gorseller/M512_G04.png",
-   "tablo": {
-    "baslik": [
-     "Hafta",
-     "Okunan sayfa",
-     "Önceki haftaya göre"
-    ],
-    "satirlar": [
-     [
-      "2.",
-      "980",
-      "270 sayfa azalma"
-     ],
-     [
-      "3.",
-      "1 430",
-      "450 sayfa artış"
-     ],
-     [
-      "4.",
-      "1 100",
-      "230 sayfa azalma"
-     ],
-     [
-      "Toplam",
-      "4 660",
-      ""
-     ]
-    ]
+   "kok": "Bir öğrenci, dört filmin başlama saatini ve süresini kullanarak bitiş saatlerini tabloya yazmıştır. Bitiş saatlerinden ikisi yanlıştır.",
+   "ilke": "Dakikaların toplamı 60 ya da daha çoksa her 60 dakika 1 saat yapılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/015_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/015_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı satırları belirleyiniz.",
-     "beklenen": "4. hafta ve toplam satırları.",
+     "kok": "**Bitiş saati yanlış yazılan filmleri belirleyiniz.**",
+     "beklenen": "Orman ve Kutup",
      "puan": 2,
+     "oy_no": "15.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («4. hafta ve toplam satırları») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "15.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Orman ve Kutup",
+      "kismi": "KISMİ PUAN (1 PUAN): Filmlerden yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "4. hafta satırını düzeltiniz.",
-     "beklenen": "1 430 − 1 100 = 330 sayfa azalma.",
-     "puan": 2,
+     "kok": "**Yanlış yazılan bitiş saatlerini düzeltiniz.**",
+     "beklenen": "Orman 12.25 (10.50 + 95 dk), Kutup 17.05 (15.15 + 110 dk)",
+     "puan": 4,
+     "oy_no": "15.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 430 − 1 100 = 330 sayfa azalma») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "15.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Orman 12.25 (10.50 + 95 dk), Kutup 17.05 (15.15 + 110 dk)",
+      "kismi": "KISMİ PUAN (2 PUAN): Bitiş saatlerinden yalnız birini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Toplam satırını düzeltiniz.",
-     "beklenen": "1 250 + 980 + 1 430 + 1 100 = 4 760.",
-     "puan": 2,
+     "kok": "**Öğrencinin iki yanlışında da yaptığı hatayı açıklayınız.**",
+     "beklenen": "1 saati 100 dakika gibi düşünmüştür; 50 + 95 = 145'i 1 saat 45 dakika yazmıştır. Oysa 145 dakika 2 saat 25 dakikadır.",
+     "puan": 4,
+     "oy_no": "15.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 250 + 980 + 1 430 + 1 100 = 4 760») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "15.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1 saati 100 dakika gibi düşünmüştür; 50 + 95 = 145'i 1 saat 45 dakika yazmıştır. Oysa 145 dakika 2 saat 25 dakikadır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Yanlış toplamış\" deyip 60 dakikanın 1 saat ettiğini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 4. hafta ve toplam satırları.; b) 1 430 − 1 100 = 330 sayfa azalma.; c) 1 250 + 980 + 1 430 + 1 100 = 4 760.",
-   "ilke": "Grafikten veri okuma ve fark.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Orman ve Kutup; b) Orman 12.25 (10.50 + 95 dk), Kutup 17.05 (15.15 + 110 dk); c) 1 saati 100 dakika gibi düşünmüştür; 50 + 95 = 145'i 1 saat 45 dakika yazmıştır. Oysa 145 dakika 2 saat 25 dakikadır."
   },
   {
    "no": 16,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG1",
    "zorluk": "zor",
-   "oyss_kalip": "K4",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "araç kiralama",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki gibi otobüslerle 150 öğrenci geziye gidecektir. A firması 46 koltuklu otobüsleri tanesi 2 400 TL'ye, B firması 52 koltuklu otobüsleri tanesi 2 700 TL'ye kiralamaktadır.",
-   "gorsel": "gorseller/M512_G02.png",
-   "uyaran": "şema",
+   "kok": "Bir okul, 150 öğrencisi için minibüs ya da midibüs kiralayacaktır. Araçların bilgileri tabloda verilmiştir. Yalnız bir tür araç kiralanabilir.",
+   "ilke": "Gereken araç sayısı bulunurken artan öğrenciler de hesaba katılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/016_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/016_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "A firmasından kaç otobüs kiralanmalıdır ve kaç TL ödenir?",
-     "beklenen": "3 × 46 = 138 < 150 → 4 otobüs; 4 × 2 400 = 9 600 TL.",
-     "puan": 2,
+     "kok": "**Her araç türünden en az kaç tane gerektiğini bulunuz.**",
+     "beklenen": "Minibüs 150 ÷ 16 = 9, kalan 6 → 10; midibüs 150 ÷ 27 = 5, kalan 15 → 6",
+     "puan": 4,
+     "oy_no": "16.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 × 46 = 138 < 150 → 4 otobüs; 4 × 2 400 = 9 600 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "16.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Minibüs 150 ÷ 16 = 9, kalan 6 → 10; midibüs 150 ÷ 27 = 5, kalan 15 → 6",
+      "kismi": "KISMİ PUAN (2 PUAN): Araç türlerinden yalnız birinin sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "B firmasından kaç otobüs kiralanmalıdır ve kaç TL ödenir?",
-     "beklenen": "3 × 52 = 156 ≥ 150 → 3 otobüs; 3 × 2 700 = 8 100 TL.",
-     "puan": 2,
+     "kok": "**Her iki seçenekte ödenecek toplam ücreti hesaplayınız.**",
+     "beklenen": "Minibüs 10 · 950 = 9500 TL; midibüs 6 · 1500 = 9000 TL",
+     "puan": 3,
+     "oy_no": "16.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 × 52 = 156 ≥ 150 → 3 otobüs; 3 × 2 700 = 8 100 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "16.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Minibüs 10 · 950 = 9500 TL; midibüs 6 · 1500 = 9000 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Seçeneklerden yalnız birinin ücretini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Hangi firmanın seçilmesi gerektiğini gerekçesiyle yazınız.",
-     "beklenen": "B firması; 9 600 − 8 100 = 1 500 TL daha ucuz.",
+     "kok": "**Daha az ödeme yapılan seçeneği gerekçesiyle yazınız.**",
+     "beklenen": "Midibüs; 9500 − 9000 = 500 TL daha az ödenir.",
      "puan": 3,
+     "oy_no": "16.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («B firması») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "16.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Midibüs; 9500 − 9000 = 500 TL daha az ödenir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız araç adını yazıp ücretleri karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3 × 46 = 138 < 150 → 4 otobüs; 4 × 2 400 = 9 600 TL.; b) 3 × 52 = 156 ≥ 150 → 3 otobüs; 3 × 2 700 = 8 100 TL.; c) B firması; 9 600 − 8 100 = 1 500 TL daha ucuz.",
-   "ilke": "Seçenekleri karşılaştırarak karar verme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Minibüs 150 ÷ 16 = 9, kalan 6 → 10; midibüs 150 ÷ 27 = 5, kalan 15 → 6; b) Minibüs 10 · 950 = 9500 TL; midibüs 6 · 1500 = 9000 TL; c) Midibüs; 9500 − 9000 = 500 TL daha az ödenir."
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6 temsil okuma",
+   "kurgu": "KG2",
    "zorluk": "kolay",
-   "oyss_kalip": "K6",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "yürüyüş yolu",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki sayı doğrusu, 2 000 m'lik bir yürüyüş yolunu göstermektedir ve 8 eş aralığa bölünmüştür.",
-   "gorsel": "gorseller/O017.png",
-   "uyaran": "şema",
+   "kok": "2000 m'lik yürüyüş yolu, çizimde 8 eş aralığa bölünmüştür. Ece başlangıçtan 1250 m yürümüştür. Bora, Ece'nin 375 m gerisindedir.",
+   "ilke": "Bir aralığın uzunluğu, yolun aralık sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/017_sayidogru.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/017_sayidogru.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bir aralık kaç metredir?",
-     "beklenen": "2 000 ÷ 8 = 250 m.",
+     "kok": "**Bir aralığın kaç metre olduğunu bulunuz.**",
+     "beklenen": "2000 ÷ 8 = 250 m",
      "puan": 2,
+     "oy_no": "17.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 000 ÷ 8 = 250 m») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "17.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2000 ÷ 8 = 250 m",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ece başlangıçtan 1 250 m yürümüştür. Ece'nin yerini sayı doğrusunda işaretleyiniz.",
-     "beklenen": "5. çizgi.",
-     "puan": 2,
+     "kok": "**Ece'nin bulunduğu yeri çizimde işaretleyip kaçıncı aralığın sonunda olduğunu yazınız.**",
+     "beklenen": "1250 ÷ 250 = 5; 5. aralığın sonu",
+     "puan": 4,
+     "oy_no": "17.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "17.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1250 ÷ 250 = 5; 5. aralığın sonu",
+      "kismi": "KISMİ PUAN (2 PUAN): 5 aralık olduğunu hesaplayıp yeri çizimde yanlış işaretleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bora, Ece'den 375 m geridedir. Bora'nın kaçıncı metrede olduğunu bulup sayı doğrusunda gösteriniz.",
-     "beklenen": "1 250 − 375 = 875 m; 3. ve 4. çizgiler (750 ile 1 000) arasında.",
-     "puan": 2,
+     "kok": "**Bora'nın yerini, hangi iki çizginin arasında olduğunu söyleyerek açıklayınız.**",
+     "beklenen": "1250 − 375 = 875 m; 750 m ile 1000 m çizgilerinin tam ortasındadır.",
+     "puan": 4,
+     "oy_no": "17.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («1 250 − 375 = 875 m») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "17.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1250 − 375 = 875 m; 750 m ile 1000 m çizgilerinin tam ortasındadır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 875 m'yi bulup hangi iki çizginin arasında olduğunu yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 2 000 ÷ 8 = 250 m.; b) 5. çizgi.; c) 1 250 − 375 = 875 m; 3. ve 4. çizgiler (750 ile 1 000) arasında.",
-   "ilke": "Sayı doğrusunu araç olarak kullanma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 2000 ÷ 8 = 250 m; b) 1250 ÷ 250 = 5; 5. aralığın sonu; c) 1250 − 375 = 875 m; 750 m ile 1000 m çizgilerinin tam ortasındadır."
   },
   {
    "no": 18,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG13",
    "zorluk": "zor",
-   "oyss_kalip": "K7",
-   "baglam": true,
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dört rakam kartının her biri birer kez kullanılarak iki basamaklı iki sayı oluşturulacak ve bu sayılar çarpılacaktır.",
-   "gorsel": "gorseller/O018.png",
-   "uyaran": "şema",
+   "kok": "Dört rakam kartının her biri bir kez kullanılarak iki basamaklı iki sayı oluşturulacak, bu sayılar çarpılacaktır.",
+   "ilke": "Onlar basamağındaki rakam çarpımı birlerdekinden daha çok etkiler.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartlarla oluşturduğunuz iki sayıyı ve çarpımlarını yazınız.",
-     "beklenen": "Örneğin 52 × 84 = 4 368.",
-     "puan": 2,
+     "kok": "**Kurala uygun iki farklı sayı çifti ve çarpımlarını yazınız.**",
+     "beklenen": "Örneğin 52 · 84 = 4368 ile 42 · 58 = 2436",
+     "puan": 4,
+     "oy_no": "18.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («52 × 84 = 4 368») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "18.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örneğin 52 · 84 = 4368 ile 42 · 58 = 2436",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir sayı çiftini çarpımıyla birlikte doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Çarpımın en büyük olması için sayılar ne olmalıdır? Çarpımı bulunuz.",
-     "beklenen": "82 × 54 = 4 428.",
+     "kok": "**Çarpımı en küçük yapan sayı çiftini bulunuz.**",
+     "beklenen": "25 · 48 = 1200",
      "puan": 3,
+     "oy_no": "18.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («82 × 54 = 4 428») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "18.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "25 · 48 = 1200",
+      "kismi": "KISMİ PUAN (1 PUAN): Onlar basamağına 2 ve 4'ü yazıp birler basamağını ters yerleştiren (28 · 45 = 1260) cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çarpımın en küçük olması için sayılar ne olmalıdır? Çarpımı bulunuz.",
-     "beklenen": "25 × 48 = 1 200.",
-     "puan": 2,
+     "kok": "**En büyük çarpım için onlar basamağına hangi rakamların yazılması gerektiğini nedeniyle açıklayınız.**",
+     "beklenen": "8 ve 5; onlar basamağındaki rakamın değeri 10 kat olduğundan büyük rakamlar oraya yazılır (82 · 54 = 4428).",
+     "puan": 3,
+     "oy_no": "18.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («25 × 48 = 1 200») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "18.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "8 ve 5; onlar basamağındaki rakamın değeri 10 kat olduğundan büyük rakamlar oraya yazılır (82 · 54 = 4428).",
+      "kismi": "KISMİ PUAN (1 PUAN): 8 ve 5'i yazıp nedenini basamak değeriyle açıklamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Örneğin 52 × 84 = 4 368.; b) 82 × 54 = 4 428.; c) 25 × 48 = 1 200.",
-   "ilke": "Koşula göre sayı üretme ve karşılaştırma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Örneğin 52 · 84 = 4368 ile 42 · 58 = 2436; b) 25 · 48 = 1200; c) 8 ve 5; onlar basamağındaki rakamın değeri 10 kat olduğundan büyük rakamlar oraya yazılır (82 · 54 = 4428).",
+   "gorsel": "gorseller/O018.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 19,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG5",
    "zorluk": "kolay",
-   "oyss_kalip": "K8",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Aşağıda bir evin elektrik faturasından bir bölüm verilmiştir.",
-   "belge": {
-    "baslik": "Elektrik faturası",
-    "satirlar": [
-     "Önceki sayaç değeri: 12 486",
-     "Son sayaç değeri: 12 798",
-     "1 kWh elektriğin fiyatı: 3 TL"
-    ]
-   },
    "uyaran": "belge",
+   "baglam": true,
+   "baglam_alani": "elektrik faturası",
+   "kok_tipi": "olumlu",
+   "kok": "Bir evin elektrik faturasından alınan bölümde sayacın iki okunuşu yazıyor. Kullanılan elektrik, iki okunuş arasındaki farktır.",
+   "ilke": "Tutar, kullanılan miktar ile birim fiyatın çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/019_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/019_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bu ay kaç kilovatsaat (kWh) elektrik kullanılmıştır?",
-     "beklenen": "12 798 − 12 486 = 312 kWh.",
-     "puan": 2,
+     "kok": "**Bu dönemde kullanılan elektriği bulunuz.**",
+     "beklenen": "12 798 − 12 486 = 312 kWh",
+     "puan": 3,
+     "oy_no": "19.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 798 − 12 486 = 312 kWh») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "19.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "12 798 − 12 486 = 312 kWh",
+      "kismi": "KISMİ PUAN (1 PUAN): Çıkarma işlemini doğru kurup sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Fatura tutarını bulunuz.",
-     "beklenen": "312 × 3 = 936 TL.",
-     "puan": 2,
+     "kok": "**Fatura tutarını hesaplayınız.**",
+     "beklenen": "312 · 3 = 936 TL",
+     "puan": 3,
+     "oy_no": "19.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («312 × 3 = 936 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "19.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "312 · 3 = 936 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Kullanılan miktarı değil, son okunuşu 3 ile çarpan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Fatura 1 000 TL ile ödenirse kaç TL para üstü alınır?",
-     "beklenen": "1 000 − 936 = 64 TL.",
-     "puan": 2,
+     "kok": "**Aile her gün 2 kWh daha az elektrik kullansaydı 30 günlük faturanın kaç TL azalacağını gösteriniz.**",
+     "beklenen": "30 · 2 = 60 kWh; 60 · 3 = 180 TL",
+     "puan": 4,
+     "oy_no": "19.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 000 − 936 = 64 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "19.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "30 · 2 = 60 kWh; 60 · 3 = 180 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): 60 kWh tasarrufu bulup paraya çevirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 12 798 − 12 486 = 312 kWh.; b) 312 × 3 = 936 TL.; c) 1 000 − 936 = 64 TL.",
-   "ilke": "Belgeden veri seçme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 12 798 − 12 486 = 312 kWh; b) 312 · 3 = 936 TL; c) 30 · 2 = 60 kWh; 60 · 3 = 180 TL"
   },
   {
    "no": 20,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "oyss_kalip": "K9",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "bilet kampanyası",
    "kok_tipi": "olumlu",
-   "kok": "Bir sinemada bir bilet 60 TL'dir ve şu kampanya uygulanmaktadır: \"Her 4 bilet alana 1 bilet bedava!\"",
-   "uyaran": "yok",
+   "kok": "Bir sinemada tane fiyatı 60 TL olan biletler için \"4 bilet alana 1 bilet bedava\" kampanyası uygulanıyor; her 5 biletin 4'ünün parası ödeniyor.",
+   "ilke": "Kampanyada biletler beşerli gruplara ayrılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "10 bilet almak isteyen bir aile kaç TL öder?",
-     "beklenen": "8 bilet öder, 2 bilet bedava: 8 × 60 = 480 TL.",
-     "puan": 2,
+     "kok": "**10 bilet alan bir grubun kaç TL ödeyeceğini bulunuz.**",
+     "beklenen": "8 biletin parası ödenir; 8 · 60 = 480 TL",
+     "puan": 3,
+     "oy_no": "20.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 bilet öder, 2 bilet bedava – 8 × 60 = 480 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "20.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "8 biletin parası ödenir; 8 · 60 = 480 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): 2 biletin bedava olduğunu bulup tutarı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "25 öğrenci ve 2 öğretmenden oluşan bir grup için kaç TL ödenir?",
-     "beklenen": "27 bilet; 22 ödenen biletle 5 bedava: 22 × 60 = 1 320 TL.",
-     "puan": 3,
+     "kok": "**27 kişilik bir grubun ödeyeceği tutarı hesaplayınız.**",
+     "beklenen": "25 kişi için 20 bilet, kalan 2 kişi için 2 bilet ödenir; 22 · 60 = 1320 TL",
+     "puan": 4,
+     "oy_no": "20.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («27 bilet; 22 ödenen biletle 5 bedava – 22 × 60 = 1 320 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "20.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "25 kişi için 20 bilet, kalan 2 kişi için 2 bilet ödenir; 22 · 60 = 1320 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): 5 bedava bileti bulup kalan 2 kişinin biletini unutan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "900 TL ile en çok kaç bilet alınabilir?",
-     "beklenen": "900 ÷ 60 = 15 bilet ödenir, 3 bedava: 18 bilet.",
-     "puan": 2,
+     "kok": "**900 TL ile en çok kaç kişinin film izleyebileceğini gösteriniz.**",
+     "beklenen": "900 ÷ 60 = 15 bilet; 12 bilete 3 bedava verilir, 3 bilet daha ödenir: 18 kişi",
+     "puan": 3,
+     "oy_no": "20.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («900 ÷ 60 = 15 bilet ödenir, 3 bedava – 18 bilet») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "20.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "900 ÷ 60 = 15 bilet; 12 bilete 3 bedava verilir, 3 bilet daha ödenir: 18 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): 15 bilet alınabileceğini bulup bedava biletleri eklemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 8 bilet öder, 2 bilet bedava: 8 × 60 = 480 TL.; b) 27 bilet; 22 ödenen biletle 5 bedava: 22 × 60 = 1 320 TL.; c) 900 ÷ 60 = 15 bilet ödenir, 3 bedava: 18 bilet.",
-   "ilke": "Kampanya kuralını uygulama.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 8 biletin parası ödenir; 8 · 60 = 480 TL; b) 25 kişi için 20 bilet, kalan 2 kişi için 2 bilet ödenir; 22 · 60 = 1320 TL; c) 900 ÷ 60 = 15 bilet; 12 bilete 3 bedava verilir, 3 bilet daha ödenir: 18 kişi"
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG10",
    "zorluk": "orta",
-   "oyss_kalip": "K13",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "ağaç dikme kampanyası",
    "kok_tipi": "olumlu",
-   "kok": "Bir okul, şekildeki bağış termometresinde görüldüğü gibi kütüphane için bağış toplamaktadır. Hedef 10 000 TL'dir. Can, \"Hedefe kalan para, toplanan paranın yarısından azdır.\" demiştir.",
-   "gorsel": "gorseller/M512_G36.png",
-   "uyaran": "şema",
+   "kok": "Mahalle halkı, park için ağaç dikme kampanyası başlatmıştır. Dört haftada dikilen ağaç sayıları grafikte gösterilmiştir; hedef 1000 ağaçtır. Can, \"Hedefin yarısından fazlasını tamamladık.\" diyor.",
+   "ilke": "Kalan miktar, bir haftada yapılan işe bölünerek süre bulunur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/021_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/021_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Can'ın görüşünü işlemle destekleyiniz.",
-     "beklenen": "Kalan 10 000 − 6 750 = 3 250; toplananın yarısı 3 375; 3 250 < 3 375.",
+     "kok": "**Dört haftada dikilen toplam ağaç sayısını bulunuz.**",
+     "beklenen": "120 + 145 + 160 + 175 = 600 ağaç",
      "puan": 3,
+     "oy_no": "21.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Kalan 10 000 − 6 750 = 3 250») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "21.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "120 + 145 + 160 + 175 = 600 ağaç",
+      "kismi": "KISMİ PUAN (1 PUAN): Grafikteki dört değeri doğru yazıp toplamada hata yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "50 öğrenci 65'er TL daha bağışlarsa hedefe ulaşılır mı? Gösteriniz.",
-     "beklenen": "50 × 65 = 3 250; tam ulaşılır.",
-     "puan": 2,
+     "kok": "**Can'ın sözünü işlem yaparak destekleyiniz.**",
+     "beklenen": "1000 ÷ 2 = 500 ve 600 > 500",
+     "puan": 3,
+     "oy_no": "21.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («50 × 65 = 3 250») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "21.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1000 ÷ 2 = 500 ve 600 > 500",
+      "kismi": "KISMİ PUAN (1 PUAN): Hedefin yarısının 500 olduğunu yazıp dikilen ağaçla karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Toplanan para 27 günde her gün eşit miktarda toplanmıştır. Aynı hızla hedefe kaç gün sonra ulaşılır?",
-     "beklenen": "6 750 ÷ 27 = 250; 3 250 ÷ 250 = 13 gün.",
-     "puan": 2,
+     "kok": "**Bundan sonra haftada 80 ağaç dikilirse hedefe kaç hafta sonra ulaşılacağını hesaplayınız.**",
+     "beklenen": "1000 − 600 = 400; 400 ÷ 80 = 5 hafta",
+     "puan": 4,
+     "oy_no": "21.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 750 ÷ 27 = 250; 3 250 ÷ 250 = 13 gün») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "21.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1000 − 600 = 400; 400 ÷ 80 = 5 hafta",
+      "kismi": "KISMİ PUAN (2 PUAN): Kalan 400 ağacı bulup haftaya çevirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Kalan 10 000 − 6 750 = 3 250; toplananın yarısı 3 375; 3 250 < 3 375.; b) 50 × 65 = 3 250; tam ulaşılır.; c) 6 750 ÷ 27 = 250; 3 250 ÷ 250 = 13 gün.",
-   "ilke": "Veriyle görüş destekleme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 120 + 145 + 160 + 175 = 600 ağaç; b) 1000 ÷ 2 = 500 ve 600 > 500; c) 1000 − 600 = 400; 400 ÷ 80 = 5 hafta"
   },
   {
    "no": 22,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG2",
    "zorluk": "kolay",
-   "oyss_kalip": "K14",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "etkinlik salonu",
    "kok_tipi": "olumlu",
-   "kok": "Bir salonda 12 sıra ve her sırada 15 sandalye vardır. Bir etkinlik için 3 sıra sandalye kaldırılacaktır.",
-   "uyaran": "yok",
+   "kok": "Bir salonda 12 sıra ve her sırada 15 sandalye vardır. Etkinlik alanı açmak için öndeki 3 sıra kaldırılacaktır.",
+   "ilke": "Kalan miktar hem çıkarmayla hem de kalan sıralarla bulunabilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Salondaki sandalyeleri gösteren bir dizi modeli çiziniz ve toplam sandalye sayısını yazınız.",
-     "beklenen": "12 satır, 15 sütun; 12 × 15 = 180.",
-     "puan": 2,
+     "kok": "**Salondaki sandalyeleri gösteren, 12 satır ve 15 sütunlu bir model çiziniz.**",
+     "beklenen": "12 satır, 15 sütun; satır ve sütun sayıları üzerine yazılmış bir dikdörtgen model de kabul edilir.",
+     "puan": 3,
+     "oy_no": "22.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («12 satır, 15 sütun») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "22.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "12 satır, 15 sütun; satır ve sütun sayıları üzerine yazılmış bir dikdörtgen model de kabul edilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Satır ya da sütun sayısından yalnız birini doğru gösteren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kaldırılan sandalyelerin sayısını modelde gösteriniz ve bulunuz.",
-     "beklenen": "3 × 15 = 45.",
-     "puan": 2,
+     "kok": "**Kaldırılan sandalyeleri modelde boyayıp sayısını yazınız.**",
+     "beklenen": "İlk 3 satır boyanır; 3 · 15 = 45",
+     "puan": 3,
+     "oy_no": "22.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 × 15 = 45») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "22.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "İlk 3 satır boyanır; 3 · 15 = 45",
+      "kismi": "KISMİ PUAN (1 PUAN): 3 satırı boyayıp sayısını yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Salonda kalan sandalye sayısını iki farklı yolla bulunuz.",
-     "beklenen": "180 − 45 = 135 ya da 9 × 15 = 135.",
-     "puan": 2,
+     "kok": "**Kalan sandalye sayısını iki farklı yolla bulunuz.**",
+     "beklenen": "12 · 15 − 45 = 180 − 45 = 135 ve 9 · 15 = 135",
+     "puan": 4,
+     "oy_no": "22.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 2 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «180 − 45 = 135 ya da 9 × 15 = 135»).",
+      "tam": "22.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "12 · 15 − 45 = 180 − 45 = 135 ve 9 · 15 = 135",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir yolla 135'i bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 12 satır, 15 sütun; 12 × 15 = 180.; b) 3 × 15 = 45.; c) 180 − 45 = 135 ya da 9 × 15 = 135.",
-   "ilke": "Dizi modeli çizme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 12 satır, 15 sütun; satır ve sütun sayıları üzerine yazılmış bir dikdörtgen model de kabul edilir.; b) İlk 3 satır boyanır; 3 · 15 = 45; c) 12 · 15 − 45 = 180 − 45 = 135 ve 9 · 15 = 135"
   },
   {
    "no": 23,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG8",
    "zorluk": "orta",
-   "oyss_kalip": "K15",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda dört alışveriş sepetinin içindekiler ve fiyatları verilmiştir. Ece'nin 100 TL'si vardır.",
-   "gorsel": "gorseller/O023.png",
    "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "alışveriş sepeti",
+   "kok_tipi": "olumlu",
+   "kok": "Dört alışveriş sepetindeki ürünlerin adetleri ve fiyatları tabloda verilmiştir. Ece'nin 100 TL'si vardır.",
+   "ilke": "Sepetin tutarı bulunurken önce çarpma yapılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Ece'nin 100 TL ile alabileceği sepetleri işaretleyiniz.",
-     "beklenen": "I (96 TL) ve III (92 TL).",
-     "puan": 2,
+     "kok": "**Ece'nin parasının yettiği sepetleri tabloda işaretleyiniz.**",
+     "beklenen": "I (3 · 28 + 12 = 96 TL) ve III (4 · 23 = 92 TL)",
+     "puan": 4,
+     "oy_no": "23.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "23.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "I (3 · 28 + 12 = 96 TL) ve III (4 · 23 = 92 TL)",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir sepeti doğru işaretleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Alabileceği sepetlerden en az para üstü alacağı sepeti işaretleyiniz ve para üstünü yazınız.",
-     "beklenen": "I; 100 − 96 = 4 TL.",
+     "kok": "**Ece'nin bu sepetlerden pahalı olanı alırsa kaç TL'si kalacağını bulunuz.**",
+     "beklenen": "100 − 96 = 4 TL",
      "puan": 2,
+     "oy_no": "23.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "23.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "100 − 96 = 4 TL",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "II. sepeti almak için Ece'nin kaç TL'ye daha ihtiyacı vardır?",
-     "beklenen": "105 − 100 = 5 TL.",
-     "puan": 2,
+     "kok": "**II ve IV numaralı sepetlerin her biri için Ece'nin kaç TL'ye daha ihtiyacı olduğunu hesaplayınız.**",
+     "beklenen": "II: 105 − 100 = 5 TL; IV: 101 − 100 = 1 TL",
+     "puan": 4,
+     "oy_no": "23.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («105 − 100 = 5 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "23.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "II: 105 − 100 = 5 TL; IV: 101 − 100 = 1 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Sepetlerden yalnız biri için gereken parayı bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) I (96 TL) ve III (92 TL).; b) I; 100 − 96 = 4 TL.; c) 105 − 100 = 5 TL.",
-   "ilke": "Hesaplayıp karşılaştırma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) I (3 · 28 + 12 = 96 TL) ve III (4 · 23 = 92 TL); b) 100 − 96 = 4 TL; c) II: 105 − 100 = 5 TL; IV: 101 − 100 = 1 TL",
+   "gorsel": "gorseller/O023.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 24,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG12",
    "zorluk": "orta",
-   "oyss_kalip": "K16",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "kek tarifi",
    "kok_tipi": "olumlu",
-   "kok": "Bir kek tarifinde 4 kişilik kek için 250 g un, 3 yumurta ve 120 g şeker kullanılmaktadır. Selin 12 kişilik kek yapacaktır.",
-   "uyaran": "yok",
+   "kok": "Selin, tarif kartında 4 kişi için yazılan keki 12 kişi için yapacaktır.",
+   "ilke": "Kişi sayısı kaç katına çıkarsa malzemeler de o kadar katına çıkar.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/024_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/024_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Malzeme miktarlarını bulmak için izleyeceğiniz adımları sırayla yazınız.",
-     "beklenen": "1) 12 ÷ 4 = 3 kat. 2) Her malzemeyi 3 ile çarp. 3) Sonuçları kontrol et.",
-     "puan": 2,
+     "kok": "**Selin'in malzeme miktarlarını bulmak için izleyeceği adımları sırayla yazınız.**",
+     "beklenen": "1) 12 ÷ 4 = 3 kat gerektiğini bul. 2) Her malzemenin miktarını 3 ile çarp.",
+     "puan": 3,
+     "oy_no": "24.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1) 12 ÷ 4 = 3 kat. 2) Her malzemeyi 3 ile çarp. 3)…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "24.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1) 12 ÷ 4 = 3 kat gerektiğini bul. 2) Her malzemenin miktarını 3 ile çarp.",
+      "kismi": "KISMİ PUAN (1 PUAN): Miktarların çarpılacağını yazıp kaç katı alınacağını söylemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "12 kişilik kek için gereken un, yumurta ve şeker miktarlarını bulunuz.",
-     "beklenen": "750 g un, 9 yumurta, 360 g şeker.",
+     "kok": "**12 kişilik kek için gereken un, yumurta ve şeker miktarını hesaplayınız.**",
+     "beklenen": "750 g un, 9 yumurta, 360 g şeker",
      "puan": 3,
+     "oy_no": "24.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («750 g un, 9 yumurta, 360 g şeker») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "24.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "750 g un, 9 yumurta, 360 g şeker",
+      "kismi": "KISMİ PUAN (1 PUAN): Malzemelerden yalnız birinin ya da ikisinin miktarını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "20 kişilik kek için kaç gram un gerekir?",
-     "beklenen": "20 ÷ 4 = 5; 5 × 250 = 1 250 g.",
-     "puan": 2,
+     "kok": "**Selin'in 1 kg unu olsaydı bu tarifle en çok kaç kişilik kek yapabileceğini açıklayınız.**",
+     "beklenen": "1 kg = 1000 g; 1000 ÷ 250 = 4 kat; 4 · 4 = 16 kişilik",
+     "puan": 4,
+     "oy_no": "24.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («20 ÷ 4 = 5; 5 × 250 = 1 250 g») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "24.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1 kg = 1000 g; 1000 ÷ 250 = 4 kat; 4 · 4 = 16 kişilik",
+      "kismi": "KISMİ PUAN (2 PUAN): Tarifin 4 katının yapılabileceğini bulup kişi sayısına çevirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 1) 12 ÷ 4 = 3 kat. 2) Her malzemeyi 3 ile çarp. 3) Sonuçları kontrol et.; b) 750 g un, 9 yumurta, 360 g şeker.; c) 20 ÷ 4 = 5; 5 × 250 = 1 250 g.",
-   "ilke": "Orantılı artırma adımları.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 1) 12 ÷ 4 = 3 kat gerektiğini bul. 2) Her malzemenin miktarını 3 ile çarp.; b) 750 g un, 9 yumurta, 360 g şeker; c) 1 kg = 1000 g; 1000 ÷ 250 = 4 kat; 4 · 4 = 16 kişilik"
   },
   {
    "no": 25,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "zor",
-   "oyss_kalip": "K10",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda bir okul kantininin bir haftalık geliri ve giderleri verilmiştir.",
-   "gorsel": "gorseller/O025.png",
    "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "okul kantini kârı",
+   "kok_tipi": "olumlu",
+   "kok": "Bir okul kantininin bir haftalık geliri ve giderleri tabloda verilmiştir. Kâr, gelirden giderler çıkarılarak bulunur.",
+   "ilke": "Kâr = gelir − gider.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kantinin haftalık toplam giderini bulunuz.",
-     "beklenen": "1 240 + 980 + 1 365 = 3 585 TL.",
-     "puan": 2,
+     "kok": "**Kantinin bir haftalık toplam giderini hesaplayınız.**",
+     "beklenen": "1240 + 980 + 1365 = 3585 TL",
+     "puan": 3,
+     "oy_no": "25.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 240 + 980 + 1 365 = 3 585 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "25.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1240 + 980 + 1365 = 3585 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç gideri doğru yazıp toplamada hata yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kantinin haftalık kârını bulunuz.",
-     "beklenen": "4 850 − 3 585 = 1 265 TL.",
+     "kok": "**Kantinin bir haftalık kârını bulunuz.**",
+     "beklenen": "4850 − 3585 = 1265 TL",
      "puan": 2,
+     "oy_no": "25.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 850 − 3 585 = 1 265 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "25.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "4850 − 3585 = 1265 TL",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kantin 4 hafta boyunca aynı kârı elde ederse 5 000 TL'lik hedefe ulaşır mı? Gösteriniz.",
-     "beklenen": "4 × 1 265 = 5 060 > 5 000; ulaşır, 60 TL fazla.",
-     "puan": 3,
+     "kok": "**Kârın en az 5000 TL'ye ulaşması için kantinin aynı kârla en az kaç hafta çalışması gerektiğini gösteriniz.**",
+     "beklenen": "3 · 1265 = 3795 < 5000 ve 4 · 1265 = 5060 > 5000; en az 4 hafta",
+     "puan": 5,
+     "oy_no": "25.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («4 × 1 265 = 5 060 > 5 000») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "25.3. TAM PUAN (5 PUAN)",
+      "tam_cevap": "3 · 1265 = 3795 < 5000 ve 4 · 1265 = 5060 > 5000; en az 4 hafta",
+      "kismi": "KISMİ PUAN (3 PUAN): \"4 hafta\" yazıp 3 haftanın yetmediğini göstermeyen cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 1 240 + 980 + 1 365 = 3 585 TL.; b) 4 850 − 3 585 = 1 265 TL.; c) 4 × 1 265 = 5 060 > 5 000; ulaşır, 60 TL fazla.",
-   "ilke": "Gelir-gider ve çok adımlı karar.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 1240 + 980 + 1365 = 3585 TL; b) 4850 − 3585 = 1265 TL; c) 3 · 1265 = 3795 < 5000 ve 4 · 1265 = 5060 > 5000; en az 4 hafta",
+   "gorsel": "gorseller/O025.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 26,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası",
+   "kurgu": "KG4",
    "zorluk": "kolay",
-   "oyss_kalip": "K2",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "kitap okuma planı",
    "kok_tipi": "olumlu",
-   "kok": "245 sayfalık bir kitap 7 günde, her gün eşit sayıda sayfa okunarak bitirilecektir. Emre, bir günde okunacak sayfa sayısını şekildeki defterde görüldüğü gibi bulmuştur.",
-   "gorsel": "gorseller/O026.png",
-   "uyaran": "fotoğraf",
+   "kok": "Emre, 245 sayfalık bir kitabı 7 günde, her gün eşit sayıda sayfa okuyarak bitirmek istiyor. Bir günde okuyacağı sayfayı bulmak için defterine bir işlem yazmıştır.",
+   "ilke": "Bulunan sonucun probleme uygun olup olmadığı kontrol edilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin hatasını açıklayınız.",
-     "beklenen": "Eşit paylaştırma için bölme yapmalıyken çarpma yapmıştır.",
-     "puan": 2,
+     "kok": "**Emre'nin hatasını açıklayınız.**",
+     "beklenen": "Sayfalar 7 güne eşit paylaştırılacağı için bölme yapmalıydı; çarpma yapmıştır.",
+     "puan": 3,
+     "oy_no": "26.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Eşit paylaştırma için bölme yapmalıyken çarpma yapmıştır»).",
+      "tam": "26.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Sayfalar 7 güne eşit paylaştırılacağı için bölme yapmalıydı; çarpma yapmıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"İşlem yanlış\" deyip bölme gerektiğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bir günde okunacak sayfa sayısını bulunuz.",
-     "beklenen": "245 ÷ 7 = 35.",
-     "puan": 2,
+     "kok": "**Emre'nin bulduğu sonucun olamayacağını, hesap yapmadan nasıl anlayabileceğini açıklayınız.**",
+     "beklenen": "Bir günde okunan sayfa, kitabın 245 sayfasından çok olamaz; 1715 ise 245'ten büyüktür.",
+     "puan": 4,
+     "oy_no": "26.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («245 ÷ 7 = 35») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "26.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Bir günde okunan sayfa, kitabın 245 sayfasından çok olamaz; 1715 ise 245'ten büyüktür.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Çok büyük\" deyip kitabın sayfa sayısıyla karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonucunuzu kontrol ediniz.",
-     "beklenen": "35 × 7 = 245.",
-     "puan": 2,
+     "kok": "**Emre'nin bir günde okuması gereken sayfa sayısını bulunuz.**",
+     "beklenen": "245 ÷ 7 = 35 sayfa",
+     "puan": 3,
+     "oy_no": "26.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («35 × 7 = 245») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "26.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "245 ÷ 7 = 35 sayfa",
+      "kismi": "KISMİ PUAN (1 PUAN): Bölme işlemini kurup sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Eşit paylaştırma için bölme yapmalıyken çarpma yapmıştır.; b) 245 ÷ 7 = 35.; c) 35 × 7 = 245.",
-   "ilke": "İşlem seçimi.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Sayfalar 7 güne eşit paylaştırılacağı için bölme yapmalıydı; çarpma yapmıştır.; b) Bir günde okunan sayfa, kitabın 245 sayfasından çok olamaz; 1715 ise 245'ten büyüktür.; c) 245 ÷ 7 = 35 sayfa",
+   "gorsel": "gorseller/O026.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 27,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hata bul ve düzelt",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "oyss_kalip": "K1",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda bir fırında bir günde pişirilen ekmekler yazılmıştır. Tabloyu dolduran çırak bazı hatalar yapmıştır.",
-   "gorsel": "gorseller/O027.png",
    "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "fırın tepsileri",
+   "kok_tipi": "olumlu",
+   "kok": "Bir fırında pişirilen ürünlerin tepsi sayıları ve toplamları tabloya yazılmıştır. Tabloda iki toplam yanlıştır.",
+   "ilke": "Toplam, tepsi sayısı ile tepsideki ürün sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/027_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/027_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı satırları belirleyiniz.",
-     "beklenen": "Simit satırı ve 'Hepsi' satırı.",
+     "kok": "**Yanlış yazılan iki toplamı belirleyiniz.**",
+     "beklenen": "Simitlerin toplamı (260) ve \"Hepsi\" satırı (836)",
      "puan": 2,
+     "oy_no": "27.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Simit satırı ve 'Hepsi' satırı») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "27.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Simitlerin toplamı (260) ve \"Hepsi\" satırı (836)",
+      "kismi": "KISMİ PUAN (1 PUAN): Yanlış toplamlardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Simit satırını düzeltiniz.",
-     "beklenen": "15 × 18 = 270.",
-     "puan": 2,
+     "kok": "**Bu iki toplamın doğrusunu hesaplayınız.**",
+     "beklenen": "Simit 15 · 18 = 270; hepsi 288 + 270 + 288 = 846",
+     "puan": 4,
+     "oy_no": "27.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («15 × 18 = 270») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "27.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Simit 15 · 18 = 270; hepsi 288 + 270 + 288 = 846",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplamlardan yalnız birini düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "'Hepsi' satırını düzeltiniz.",
-     "beklenen": "288 + 270 + 288 = 846.",
-     "puan": 2,
+     "kok": "**Somun ile poğaçanın tepsi sayıları farklı olduğu hâlde toplamlarının neden eşit olduğunu açıklayınız.**",
+     "beklenen": "Poğaçada tepsi az ama bir tepsideki ürün çoktur: 12 · 24 = 9 · 32 = 288",
+     "puan": 4,
+     "oy_no": "27.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («288 + 270 + 288 = 846») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "27.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Poğaçada tepsi az ama bir tepsideki ürün çoktur: 12 · 24 = 9 · 32 = 288",
+      "kismi": "KISMİ PUAN (2 PUAN): İki çarpımın da 288 olduğunu yazıp tepsideki ürün sayısından söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Simit satırı ve 'Hepsi' satırı.; b) 15 × 18 = 270.; c) 288 + 270 + 288 = 846.",
-   "ilke": "Çarpma ve toplama kontrolü.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Simitlerin toplamı (260) ve \"Hepsi\" satırı (836); b) Simit 15 · 18 = 270; hepsi 288 + 270 + 288 = 846; c) Poğaçada tepsi az ama bir tepsideki ürün çoktur: 12 · 24 = 9 · 32 = 288"
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG1",
    "zorluk": "zor",
-   "oyss_kalip": "K4",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda bir telefon şirketinin iki tarifesi verilmiştir. Bora ayda 10 GB internet kullanmaktadır.",
-   "gorsel": "gorseller/O028.png",
    "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "internet tarifesi",
+   "kok_tipi": "olumlu",
+   "kok": "Bir telefon şirketinin iki tarifesi tabloda verilmiştir. Bora ayda 10 GB, ablası Nil ayda 6 GB internet kullanmaktadır.",
+   "ilke": "Kullanım miktarı değişince uygun tarife de değişebilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/028_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/028_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bora B tarifesini seçerse ayda kaç TL öder?",
-     "beklenen": "120 + 10 × 15 = 270 TL.",
-     "puan": 2,
+     "kok": "**Bora ve Nil'in B tarifesinde ödeyeceği aylık ücretleri hesaplayınız.**",
+     "beklenen": "Bora 120 + 10 · 15 = 270 TL; Nil 120 + 6 · 15 = 210 TL",
+     "puan": 4,
+     "oy_no": "28.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («120 + 10 × 15 = 270 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "28.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Bora 120 + 10 · 15 = 270 TL; Nil 120 + 6 · 15 = 210 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Ücretlerden yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bora için hangi tarifenin daha uygun olduğunu gerekçesiyle yazınız.",
-     "beklenen": "A tarifesi; 270 − 250 = 20 TL daha ucuz.",
-     "puan": 2,
+     "kok": "**Bora ve Nil için daha ucuz olan tarifeleri gerekçesiyle yazınız.**",
+     "beklenen": "Bora için A (250 < 270), Nil için B (210 < 250)",
+     "puan": 3,
+     "oy_no": "28.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («A tarifesi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "28.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Bora için A (250 < 270), Nil için B (210 < 250)",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir kişi için uygun tarifeyi gerekçesiyle yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "B tarifesinin A tarifesinden daha ucuz olması için ayda en çok kaç GB kullanılmalıdır?",
-     "beklenen": "8 GB: 120 + 8 × 15 = 240 < 250; 9 GB'ta 255 > 250.",
+     "kok": "**B tarifesinin A'dan ucuz kaldığı en büyük GB miktarını deneyerek bulunuz.**",
+     "beklenen": "8 GB; 120 + 8 · 15 = 240 < 250, 9 GB'de 255 > 250",
      "puan": 3,
+     "oy_no": "28.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 GB – 120 + 8 × 15 = 240 250») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "28.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "8 GB; 120 + 8 · 15 = 240 < 250, 9 GB'de 255 > 250",
+      "kismi": "KISMİ PUAN (1 PUAN): \"8 GB\" yazıp 9 GB'nin ücretini göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 120 + 10 × 15 = 270 TL.; b) A tarifesi; 270 − 250 = 20 TL daha ucuz.; c) 8 GB: 120 + 8 × 15 = 240 < 250; 9 GB'ta 255 > 250.",
-   "ilke": "Seçenekleri karşılaştırma.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Bora 120 + 10 · 15 = 270 TL; Nil 120 + 6 · 15 = 210 TL; b) Bora için A (250 < 270), Nil için B (210 < 250); c) 8 GB; 120 + 8 · 15 = 240 < 250, 9 GB'de 255 > 250"
   },
   {
    "no": 29,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG8",
    "zorluk": "orta",
-   "oyss_kalip": "K7",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "kamp grupları",
    "kok_tipi": "olumlu",
-   "kok": "Bir okulda 120 öğrenci, her grupta eşit sayıda öğrenci olacak şekilde gruplara ayrılacaktır. Her gruptaki öğrenci sayısı 10'dan fazla, 30'dan az olmalıdır.",
-   "uyaran": "yok",
+   "kok": "120 öğrenci, izci kampında eşit sayıda öğrenciden oluşan gruplara ayrılacaktır. Grup kuralları kartta yazılıdır.",
+   "ilke": "Gruplar kalabalıklaştıkça grup sayısı azalır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/029_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/029_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bu koşula uyan iki farklı gruplama yazınız.",
-     "beklenen": "Örneğin 10 grup × 12 öğrenci; 8 grup × 15 öğrenci.",
-     "puan": 2,
+     "kok": "**Kurallara uyan iki farklı gruplama yazınız.**",
+     "beklenen": "Örneğin 10 grup · 12 öğrenci ve 8 grup · 15 öğrenci",
+     "puan": 4,
+     "oy_no": "29.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 2 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «10 grup × 12 öğrenci; 8 grup × 15 öğrenci»).",
+      "tam": "29.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örneğin 10 grup · 12 öğrenci ve 8 grup · 15 öğrenci",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir gruplamayı kurallara uygun yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bir gruptaki öğrenci sayısının olabileceği bütün değerleri yazınız.",
-     "beklenen": "12, 15, 20, 24.",
+     "kok": "**Bir gruptaki öğrenci sayısının alabileceği bütün değerleri yazınız.**",
+     "beklenen": "12, 15, 20 ve 24",
      "puan": 3,
+     "oy_no": "29.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («12, 15, 20, 24») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "29.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "12, 15, 20 ve 24",
+      "kismi": "KISMİ PUAN (1 PUAN): Bu değerlerden ikisini ya da üçünü yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "En az kaç grup oluşturulabilir?",
-     "beklenen": "120 ÷ 24 = 5 grup.",
-     "puan": 2,
+     "kok": "**En az kaç grup oluşturulabileceğini hesaplayarak gösteriniz.**",
+     "beklenen": "Gruplar en kalabalık olduğunda: 120 ÷ 24 = 5 grup",
+     "puan": 3,
+     "oy_no": "29.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («120 ÷ 24 = 5 grup») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "29.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Gruplar en kalabalık olduğunda: 120 ÷ 24 = 5 grup",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir grupta 24 öğrenci olması gerektiğini söyleyip bölmeyi yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Örneğin 10 grup × 12 öğrenci; 8 grup × 15 öğrenci.; b) 12, 15, 20, 24.; c) 120 ÷ 24 = 5 grup.",
-   "ilke": "Koşula uyan çözümleri üretme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Örneğin 10 grup · 12 öğrenci ve 8 grup · 15 öğrenci; b) 12, 15, 20 ve 24; c) Gruplar en kalabalık olduğunda: 120 ÷ 24 = 5 grup"
   },
   {
    "no": 30,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG14",
    "zorluk": "kolay",
-   "oyss_kalip": "K9",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Tabloda bir kırtasiyenin fotokopi ücret kuralı verilmiştir.",
-   "gorsel": "gorseller/O030.png",
    "uyaran": "tablo",
+   "baglam": true,
+   "baglam_alani": "fotokopi ücreti",
+   "kok_tipi": "olumlu",
+   "kok": "Bir kırtasiyenin fotokopi ücreti, çekilen sayfa sayısına göre tablodaki kuralla hesaplanıyor.",
+   "ilke": "İlk 50 sayfa ile sonraki sayfalar ayrı ücretlendirilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "30 sayfalık fotokopi için kaç TL ödenir?",
-     "beklenen": "30 × 2 = 60 TL.",
+     "kok": "**30 sayfa fotokopi için ödenecek tutarı bulunuz.**",
+     "beklenen": "30 · 2 = 60 TL",
      "puan": 2,
+     "oy_no": "30.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («30 × 2 = 60 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "30.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "30 · 2 = 60 TL",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "120 sayfalık fotokopi için kaç TL ödenir?",
-     "beklenen": "50 × 2 + 70 × 1 = 170 TL.",
-     "puan": 2,
+     "kok": "**120 sayfa fotokopi için ödenecek tutarı hesaplayınız.**",
+     "beklenen": "50 · 2 + 70 · 1 = 100 + 70 = 170 TL",
+     "puan": 4,
+     "oy_no": "30.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («50 × 2 + 70 × 1 = 170 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "30.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "50 · 2 + 70 · 1 = 100 + 70 = 170 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): İlk 50 sayfa için 100 TL bulup kalan 70 sayfayı 2 TL'den hesaplayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "250 TL ile en çok kaç sayfa fotokopi çektirilebilir?",
-     "beklenen": "İlk 50 sayfa 100 TL; kalan 150 TL ile 150 sayfa: 200 sayfa.",
-     "puan": 2,
+     "kok": "**250 TL ile en çok kaç sayfa fotokopi çektirilebileceğini gösteriniz.**",
+     "beklenen": "İlk 50 sayfa 100 TL; kalan 150 TL ile 150 sayfa; toplam 200 sayfa",
+     "puan": 4,
+     "oy_no": "30.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («İlk 50 sayfa 100 TL; kalan 150 TL ile 150 sayfa – 200 sayfa») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "30.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "İlk 50 sayfa 100 TL; kalan 150 TL ile 150 sayfa; toplam 200 sayfa",
+      "kismi": "KISMİ PUAN (2 PUAN): 150 sayfayı bulup ilk 50 sayfayı eklemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 30 × 2 = 60 TL.; b) 50 × 2 + 70 × 1 = 170 TL.; c) İlk 50 sayfa 100 TL; kalan 150 TL ile 150 sayfa: 200 sayfa.",
-   "ilke": "Kademeli kuralı uygulama.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 30 · 2 = 60 TL; b) 50 · 2 + 70 · 1 = 100 + 70 = 170 TL; c) İlk 50 sayfa 100 TL; kalan 150 TL ile 150 sayfa; toplam 200 sayfa",
+   "gorsel": "gorseller/O030.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 31,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG10",
    "zorluk": "zor",
-   "oyss_kalip": "K13",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "defter kampanyası",
    "kok_tipi": "olumlu",
-   "kok": "Bir kırtasiyede şekildeki kampanya uygulanmaktadır: Her 3 defterden yalnız 2'sinin parası ödenir. Bir defter 24 TL'dir. Bora, \"9 defter alırsam 144 TL öderim.\" demiştir.",
-   "gorsel": "gorseller/O031.png",
-   "uyaran": "fotoğraf",
+   "kok": "Bir kırtasiyede defterler için afişteki kampanya uygulanıyor; alınan her 3 defterin 2'sinin parası ödeniyor. Bir defter 24 TL'dir. Bora, \"9 defter alırsam 144 TL öderim.\" diyor.",
+   "ilke": "Kampanyada defterler üçerli gruplara ayrılır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bora'nın görüşünü işlemle destekleyiniz.",
-     "beklenen": "9 defter = 3 grup; 3 × 2 = 6 defter ödenir; 6 × 24 = 144 TL.",
-     "puan": 2,
+     "kok": "**Bora'nın sözünün doğruluğunu işlemle gösteriniz.**",
+     "beklenen": "9 ÷ 3 = 3 grup; 3 · 2 = 6 defter ödenir; 6 · 24 = 144 TL",
+     "puan": 3,
+     "oy_no": "31.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («9 defter = 3 grup») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "31.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "9 ÷ 3 = 3 grup; 3 · 2 = 6 defter ödenir; 6 · 24 = 144 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): 6 defterin parasının ödeneceğini bulup tutarı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "10 defter alan kişi kaç TL öder?",
-     "beklenen": "3 grup + 1 defter: 7 × 24 = 168 TL.",
-     "puan": 2,
+     "kok": "**10 defter alan bir kişinin ödeyeceği tutarı bulunuz.**",
+     "beklenen": "3 grup ve 1 defter; 7 · 24 = 168 TL",
+     "puan": 3,
+     "oy_no": "31.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 grup + 1 defter – 7 × 24 = 168 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "31.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3 grup ve 1 defter; 7 · 24 = 168 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Onuncu defterin parasını eklemeyen, 144 TL yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "200 TL ile en çok kaç defter alınabilir ve kaç TL artar?",
-     "beklenen": "200 ÷ 24 = 8, kalan 8; 8 ödenen defter = 4 grup → 12 defter; 8 TL artar.",
-     "puan": 3,
+     "kok": "**8 defter ile 9 defter alanların ödeyeceği tutarları karşılaştırıp ilginç olan durumu açıklayınız.**",
+     "beklenen": "8 defter: 2 grup + 2 defter = 6 defter ödenir, 144 TL; 9 defter de 144 TL'dir. Dokuzuncu defter için para ödenmez.",
+     "puan": 4,
+     "oy_no": "31.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («200 ÷ 24 = 8, kalan 8; 8 ödenen defter = 4 grup → 12…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "31.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "8 defter: 2 grup + 2 defter = 6 defter ödenir, 144 TL; 9 defter de 144 TL'dir. Dokuzuncu defter için para ödenmez.",
+      "kismi": "KISMİ PUAN (2 PUAN): 8 defterin 144 TL tuttuğunu bulup 9 defterle karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 9 defter = 3 grup; 3 × 2 = 6 defter ödenir; 6 × 24 = 144 TL.; b) 3 grup + 1 defter: 7 × 24 = 168 TL.; c) 200 ÷ 24 = 8, kalan 8; 8 ödenen defter = 4 grup → 12 defter; 8 TL artar.",
-   "ilke": "Kampanya ile görüş değerlendirme.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 9 ÷ 3 = 3 grup; 3 · 2 = 6 defter ödenir; 6 · 24 = 144 TL; b) 3 grup ve 1 defter; 7 · 24 = 168 TL; c) 8 defter: 2 grup + 2 defter = 6 defter ödenir, 144 TL; 9 defter de 144 TL'dir. Dokuzuncu defter için para ödenmez.",
+   "gorsel": "gorseller/O031.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG3",
    "zorluk": "orta",
-   "oyss_kalip": "K15",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Sütun grafiğinde bir müzenin dört aylık ziyaretçi sayıları verilmiştir. Müzenin aylık hedefi 2 500 ziyaretçidir.",
-   "gorsel": "gorseller/O032.png",
    "uyaran": "grafik",
+   "baglam": true,
+   "baglam_alani": "müze hedefi",
+   "kok_tipi": "olumlu",
+   "kok": "Bir müzenin dört aylık ziyaretçi sayıları grafikte gösterilmiştir. Müzenin her ay için hedefi 2500 ziyaretçidir.",
+   "ilke": "Bir ayın eksiği, başka ayın fazlasıyla kapanabilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Hedefi geçen ayları işaretleyiniz.",
-     "beklenen": "Ocak (2 760) ve mart (3 050).",
+     "kok": "**Hedefin geçildiği ayları grafikte işaretleyiniz.**",
+     "beklenen": "Ocak (2760) ve mart (3050)",
      "puan": 2,
+     "oy_no": "32.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "32.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Ocak (2760) ve mart (3050)",
+      "kismi": "KISMİ PUAN (1 PUAN): Aylardan yalnız birini işaretleyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Dört aydaki toplam ziyaretçi sayısını bulunuz.",
-     "beklenen": "2 760 + 2 480 + 3 050 + 2 390 = 10 680.",
-     "puan": 2,
+     "kok": "**Hedefin altında kalan ayların her birinde kaç ziyaretçi eksik olduğunu bulunuz.**",
+     "beklenen": "Şubat 2500 − 2480 = 20; nisan 2500 − 2390 = 110",
+     "puan": 4,
+     "oy_no": "32.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 760 + 2 480 + 3 050 + 2 390 = 10 680») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "32.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Şubat 2500 − 2480 = 20; nisan 2500 − 2390 = 110",
+      "kismi": "KISMİ PUAN (2 PUAN): Aylardan yalnız birinin eksiğini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "En çok ve en az ziyaretçi gelen aylar arasındaki farkı bulunuz.",
-     "beklenen": "3 050 − 2 390 = 660.",
-     "puan": 2,
+     "kok": "**Dört ayın toplamının dört aylık hedefi geçip geçmediğini hesaplayarak açıklayınız.**",
+     "beklenen": "2760 + 2480 + 3050 + 2390 = 10 680; hedef 4 · 2500 = 10 000. Hedef 680 ziyaretçi geçilmiştir.",
+     "puan": 4,
+     "oy_no": "32.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 050 − 2 390 = 660») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "32.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2760 + 2480 + 3050 + 2390 = 10 680; hedef 4 · 2500 = 10 000. Hedef 680 ziyaretçi geçilmiştir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız ziyaretçi toplamını ya da yalnız dört aylık hedefi bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Ocak (2 760) ve mart (3 050).; b) 2 760 + 2 480 + 3 050 + 2 390 = 10 680.; c) 3 050 − 2 390 = 660.",
-   "ilke": "Grafikten seçme ve hesaplama.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Ocak (2760) ve mart (3050); b) Şubat 2500 − 2480 = 20; nisan 2500 − 2390 = 110; c) 2760 + 2480 + 3050 + 2390 = 10 680; hedef 4 · 2500 = 10 000. Hedef 680 ziyaretçi geçilmiştir.",
+   "gorsel": "gorseller/O032.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 33,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "oyss_kalip": "K16",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kitap ve ayraç",
    "kok_tipi": "olumlu",
-   "kok": "Kaan'ın 1 000 TL'si vardır. Kaan, tanesi 85 TL olan kitaplardan alabildiği kadar alacaktır.",
-   "uyaran": "yok",
+   "kok": "Kaan 1000 TL ile tanesi 85 TL olan kitaplardan alabildiği kadar alacak, artan parayla tanesi 15 TL olan ayraçlardan alacaktır.",
+   "ilke": "Bölünen = bölen · bölüm + kalan.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Problemi çözmek için izleyeceğiniz adımları sırayla yazınız.",
-     "beklenen": "1) İsteneni belirle. 2) 1 000 ÷ 85 işlemini yap. 3) Bölümü kitap, kalanı artan para olarak yorumla. 4) Kontrol et.",
-     "puan": 2,
+     "kok": "**Kaan'ın kaç kitap ve kaç ayraç alacağını bulmak için izleyeceği adımları sırayla yazınız.**",
+     "beklenen": "1) 1000'i 85'e böl, bölüm kitap sayısıdır. 2) Kalan parayı 15'e böl, bölüm ayraç sayısıdır.",
+     "puan": 3,
+     "oy_no": "33.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1) İsteneni belirle. 2) 1 000 ÷ 85 işlemini yap. 3) Bölümü…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "33.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1) 1000'i 85'e böl, bölüm kitap sayısıdır. 2) Kalan parayı 15'e böl, bölüm ayraç sayısıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız kitap sayısını bulma adımını yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kaan kaç kitap alır ve kaç TL'si kalır?",
-     "beklenen": "1 000 ÷ 85 = 11, kalan 65: 11 kitap, 65 TL.",
-     "puan": 3,
+     "kok": "**Kaan'ın alacağı kitap ve ayraç sayısını hesaplayınız.**",
+     "beklenen": "1000 ÷ 85 = 11, kalan 65; 65 ÷ 15 = 4, kalan 5. 11 kitap, 4 ayraç",
+     "puan": 4,
+     "oy_no": "33.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 000 ÷ 85 = 11, kalan 65 – 11 kitap, 65 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "33.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1000 ÷ 85 = 11, kalan 65; 65 ÷ 15 = 4, kalan 5. 11 kitap, 4 ayraç",
+      "kismi": "KISMİ PUAN (2 PUAN): Kitap sayısını ve artan parayı doğru bulup ayraç sayısını bulamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonucunuzu kontrol ediniz.",
-     "beklenen": "11 × 85 + 65 = 935 + 65 = 1 000.",
-     "puan": 2,
+     "kok": "**Bulduğunuz sonucun doğruluğunu bir işlemle gösteriniz.**",
+     "beklenen": "11 · 85 + 4 · 15 + 5 = 935 + 60 + 5 = 1000",
+     "puan": 3,
+     "oy_no": "33.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («11 × 85 + 65 = 935 + 65 = 1 000») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "33.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "11 · 85 + 4 · 15 + 5 = 935 + 60 + 5 = 1000",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız kitaplara ödenen 935 TL'yi hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 1) İsteneni belirle. 2) 1 000 ÷ 85 işlemini yap. 3) Bölümü kitap, kalanı artan para olarak yorumla. 4) Kontrol et.; b) 1 000 ÷ 85 = 11, kalan 65: 11 kitap, 65 TL.; c) 11 × 85 + 65 = 935 + 65 = 1 000.",
-   "ilke": "Kalanlı bölme problemi adımları.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 1) 1000'i 85'e böl, bölüm kitap sayısıdır. 2) Kalan parayı 15'e böl, bölüm ayraç sayısıdır.; b) 1000 ÷ 85 = 11, kalan 65; 65 ÷ 15 = 4, kalan 5. 11 kitap, 4 ayraç; c) 11 · 85 + 4 · 15 + 5 = 935 + 60 + 5 = 1000"
   },
   {
    "no": 34,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG14",
    "zorluk": "kolay",
-   "oyss_kalip": "K14",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "okuma programı",
    "kok_tipi": "olumlu",
-   "kok": "Bir bahçede 6 sıra ve her sırada 9 fidan vardır. Bahçeye aynı düzende 2 sıra daha fidan dikilecektir.",
-   "uyaran": "yok",
+   "kok": "Aslı 1 Nisan'da günde 10 sayfa okuyarak bir kitaba başlamıştır. Her gün bir önceki günden 5 sayfa fazla okumaktadır.",
+   "ilke": "Her gün eşit miktarda artan sayılar eşit aralıklı sütunlarla gösterilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bahçedeki fidanları gösteren bir dizi modeli çiziniz ve fidan sayısını yazınız.",
-     "beklenen": "6 × 9 = 54.",
-     "puan": 2,
+     "kok": "**Aslı'nın ilk 5 günde okuduğu sayfa sayılarını gösteren bir sütun grafiği çiziniz.**",
+     "beklenen": "Yatay eksende günler, dikey eksende sayfa sayısı; sütunlar 10, 15, 20, 25, 30",
+     "puan": 4,
+     "oy_no": "34.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 × 9 = 54») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "34.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yatay eksende günler, dikey eksende sayfa sayısı; sütunlar 10, 15, 20, 25, 30",
+      "kismi": "KISMİ PUAN (2 PUAN): Sütunları doğru çizip eksenlere ad ya da sayı yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yeni sıralar eklendikten sonraki durumu modelde gösteriniz ve fidan sayısını bulunuz.",
-     "beklenen": "8 × 9 = 72.",
-     "puan": 2,
+     "kok": "**İlk 5 günde okunan toplam sayfa sayısını bulunuz.**",
+     "beklenen": "10 + 15 + 20 + 25 + 30 = 100 sayfa",
+     "puan": 3,
+     "oy_no": "34.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 × 9 = 72») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "34.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "10 + 15 + 20 + 25 + 30 = 100 sayfa",
+      "kismi": "KISMİ PUAN (1 PUAN): Beş sayıyı doğru yazıp toplamada hata yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Eklenen fidan sayısını modelden bulunuz.",
-     "beklenen": "2 × 9 = 18 (72 − 54).",
-     "puan": 2,
+     "kok": "**Bir günde 45 sayfanın okunacağı tarihi, artışı kullanarak bulunuz.**",
+     "beklenen": "45 − 10 = 35; 35 ÷ 5 = 7 artış; 1 Nisan'dan 7 gün sonra, 8 Nisan",
+     "puan": 3,
+     "oy_no": "34.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 × 9 = 18 (72 − 54)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "34.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "45 − 10 = 35; 35 ÷ 5 = 7 artış; 1 Nisan'dan 7 gün sonra, 8 Nisan",
+      "kismi": "KISMİ PUAN (1 PUAN): 7 artış olduğunu bulup tarihi 7 Nisan yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 6 × 9 = 54.; b) 8 × 9 = 72.; c) 2 × 9 = 18 (72 − 54).",
-   "ilke": "Dizi modeli.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Yatay eksende günler, dikey eksende sayfa sayısı; sütunlar 10, 15, 20, 25, 30; b) 10 + 15 + 20 + 25 + 30 = 100 sayfa; c) 45 − 10 = 35; 35 ÷ 5 = 7 artış; 1 Nisan'dan 7 gün sonra, 8 Nisan"
   },
   {
    "no": 35,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+   "surum": 2,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG17",
    "zorluk": "zor",
-   "oyss_kalip": "K8",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Aşağıda bir kütüphanenin geç iade kuralları verilmiştir.",
-   "belge": {
-    "baslik": "Kütüphane geç iade kuralları",
-    "satirlar": [
-     "1. Geç getirilen her kitap için gün başına 5 TL ceza ödenir.",
-     "2. Bir kitap 10 günden fazla geç getirilirse o kitap için ayrıca 50 TL ceza ödenir."
-    ]
-   },
    "uyaran": "belge",
+   "baglam": true,
+   "baglam_alani": "kütüphane iadesi",
+   "kok_tipi": "olumlu",
+   "kok": "Bir halk kütüphanesinin kapısında, kitabını geç getirenlere uygulanan ceza kuralları asılıdır.",
+   "ilke": "Kurallar her kitap için ayrı uygulanır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/035_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/035_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "3 kitabı 4 gün geç getiren bir üye kaç TL ceza öder?",
-     "beklenen": "3 × 4 × 5 = 60 TL.",
-     "puan": 2,
+     "kok": "**3 kitabı 4 gün geç getiren üyenin ödeyeceği cezayı hesaplayınız.**",
+     "beklenen": "3 · 4 · 5 = 60 TL",
+     "puan": 3,
+     "oy_no": "35.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 × 4 × 5 = 60 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "35.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3 · 4 · 5 = 60 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir kitabın cezasını (20 TL) bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "1 kitabı 12 gün geç getiren bir üye kaç TL ceza öder?",
-     "beklenen": "12 × 5 + 50 = 110 TL.",
-     "puan": 2,
+     "kok": "**2 kitabı 11 gün geç getiren üyenin ödeyeceği cezayı hesaplayınız.**",
+     "beklenen": "Bir kitap 11 · 5 + 50 = 105 TL; iki kitap 210 TL",
+     "puan": 4,
+     "oy_no": "35.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 × 5 + 50 = 110 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "35.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Bir kitap 11 · 5 + 50 = 105 TL; iki kitap 210 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): 50 TL'yi iki kitap için yalnız bir kez ekleyip 160 TL bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "2 kitabı 11 gün geç getiren bir üye kaç TL ceza öder?",
-     "beklenen": "Her kitap: 11 × 5 + 50 = 105; 2 × 105 = 210 TL.",
+     "kok": "**Bir kitap için tam 100 TL ceza ödenmesinin neden olanaksız olduğunu açıklayınız.**",
+     "beklenen": "10 gün gecikmede 10 · 5 = 50 TL, 11 gün gecikmede 55 + 50 = 105 TL ödenir. Ceza 50 TL'den 105 TL'ye geçer, 100 TL olamaz.",
      "puan": 3,
+     "oy_no": "35.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Her kitap – 11 × 5 + 50 = 105; 2 × 105 = 210 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "35.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "10 gün gecikmede 10 · 5 = 50 TL, 11 gün gecikmede 55 + 50 = 105 TL ödenir. Ceza 50 TL'den 105 TL'ye geçer, 100 TL olamaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): 10 ya da 11 günlük cezadan yalnız birini hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3 × 4 × 5 = 60 TL.; b) 12 × 5 + 50 = 110 TL.; c) Her kitap: 11 × 5 + 50 = 105; 2 × 105 = 210 TL.",
-   "ilke": "Belgedeki kuralları uygulama.",
-   "ogrenme_ciktisi": "MAT.5.1.2 Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 3 · 4 · 5 = 60 TL; b) Bir kitap 11 · 5 + 50 = 105 TL; iki kitap 210 TL; c) 10 gün gecikmede 10 · 5 = 50 TL, 11 gün gecikmede 55 + 50 = 105 TL ödenir. Ceza 50 TL'den 105 TL'ye geçer, 100 TL olamaz."
   }
  ]
 }

@@ -51,43 +51,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, sınıfta yaz tatilinde yaşadıklarını anlatıyor.",
+   "kok": "Doruk, kardeşine ninesinden öğrendiği bu masalı sesli okuyacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in konuşmasındaki sorunu ve bunu nasıl anladığınızı yazınız.",
-     "beklenen": "Sesi çok kısıktır; Ali'nin elini kulağına götürmesi ve soru işareti duyamadığını gösterir.",
-     "puan": 6
+     "kok": "<b>Aslanın ve karıncanın sözlerini hangi ses özellikleriyle okuyacağınızı yazınız.</b>",
+     "beklenen": "Aslan: kalın, gür ya da sert ses. Karınca: ince ve sakin ses (“sakince” sözü geçtiği için titrek ya da korkulu olmamalıdır). Kısmi puan: Her karakter için uygun ses özelliği 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Aslan: kalın, gür ya da sert ses. Karınca: ince ve sakin ses (“sakince” sözü geçtiği için titrek ya da korkulu olmamalıdır).",
+      "kismi": "Her karakter için uygun ses özelliği 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Elif'e sesini daha iyi kullanması için iki öneri yazınız.",
-     "beklenen": "Derin nefes almak; sesini yükseltmek; yüzünü dinleyicilere dönmek; sözcükleri açık söylemek (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Üç noktanın bulunduğu yerde ne yapacağınızı ve bunun dinleyende nasıl bir etki bırakacağını açıklayınız.</b>",
+     "beklenen": "Kısa süre durulur, sessiz kalınır. Dinleyen, aslanın ne diyeceğini ya da ne yapacağını merak eder. Kısmi puan: Durulacağını yazan 3 puan, merak etkisini yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kısa süre durulur, sessiz kalınır. Dinleyen, aslanın ne diyeceğini ya da ne yapacağını merak eder.",
+      "kismi": "Durulacağını yazan 3 puan, merak etkisini yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sesi çok kısıktır; Ali'nin elini kulağına götürmesi ve soru işareti duyamadığını gösterir.; b) Derin nefes almak; sesini yükseltmek; yüzünü dinleyicilere dönmek; sözcükleri açık söylemek (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da sorun 3, ipucu 3; b'de her öneri 3 puan.",
-    "sifir": "Sorun belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sınıfta tahtanın önünde Elif kısık sesle konuşuyor; arka sırada Ali elini kulağına götürmüş, başının üstünde soru işareti.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K8_OYSS_02",
    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma",
    "no": 2,
-   "gorsel": "gorseller/T5_K8_V05.png"
+   "gorsel": "gorseller/T5_K8_OYSS_02_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen bilimleri kulübü, okuldaki dört ortamda ses düzeyini ölçtü ve sonuçları grafikte gösterdi.",
+   "kok": "Aynı öykü, dört ayrı gruba farklı hızlarda okunmuştur. Sonra dinleyenlere 10 soru sorulmuş, doğru cevapların ortalaması grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre rahatsızlık sınırının altında kalan ortamları yazınız.",
-     "beklenen": "Sınıf (55) ve kütüphane (40)",
-     "puan": 6
+     "kok": "<b>En iyi anlaşılan okuma hızını ve bu hızdaki doğru cevap sayısını yazınız.</b>",
+     "beklenen": "Dakikada 120 sözcük; 9 doğru cevap. Kısmi puan: Hızı doğru yazan 3 puan, doğru cevap sayısını yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Dakikada 120 sözcük; 9 doğru cevap.",
+      "kismi": "Hızı doğru yazan 3 puan, doğru cevap sayısını yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak teneffüs bahçesinde konuşurken nasıl davranılması gerektiğini bir gerekçeyle yazınız.",
-     "beklenen": "Bağırmadan, yakınımızdakilere yetecek bir sesle konuşmalıyız; çünkü teneffüs bahçesindeki ses 80 desibelle 70 desibellik sınırı aşıyor ve kulağı rahatsız ediyor.",
-     "puan": 6
+     "kok": "<b>Öyküyü dakikada 200 sözcük hızla okuyan birine, grafikteki iki sayıyı kullanarak bir öneri yazınız.</b>",
+     "beklenen": "Hızını azaltmasını, dakikada 120 sözcüğe yaklaşmasını önermeli; 200 sözcükte doğru sayısı 4 iken 120 sözcükte 9 olduğunu belirtmelidir. Kısmi puan: Sayı kullanmadan yalnız “Yavaş oku.” yazan cevap 2 puan, tek sayı kullanan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Hızını azaltmasını, dakikada 120 sözcüğe yaklaşmasını önermeli; 200 sözcükte doğru sayısı 4 iken 120 sözcükte 9 olduğunu belirtmelidir.",
+      "kismi": "Sayı kullanmadan yalnız “Yavaş oku.” yazan cevap 2 puan, tek sayı kullanan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sınıf (55) ve kütüphane (40); b) Bağırmadan, yakınımızdakilere yetecek bir sesle konuşmalıyız; çünkü teneffüs bahçesindeki ses 80 desibelle 70 desibellik sınırı aşıyor ve kulağı rahatsız ediyor.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her ortam 3; b'de davranış 3, grafiğe dayalı gerekçe 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: sınıf 55, kütüphane 40, teneffüs bahçesi 80, müzik odası 75 dB ve 70 dB sınır",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_K8_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma",
    "no": 3,
-   "gorsel": "gorseller/T5_K8_OYSS_03.png"
+   "gorsel": "gorseller/T5_K8_OYSS_03_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, kardeşine kartta verilen masal bölümünü okuyacak.",
+   "kok": "Aynı cümle, farklı sorulara cevap olarak kullanılabilir. Tabloda bu cümleyle cevaplanacak üç soru verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Metindeki parantez içi açıklamalara uyarak okumanın masalı nasıl etkileyeceğini yazınız.",
-     "beklenen": "Karakterlerin duyguları sesle yansır; masal canlı ve ilgi çekici olur, dinleyici karakterleri ayırt eder.",
-     "puan": 5
+     "kok": "<b>Cümlenin her soruya cevap verirken vurgulanması gereken sözcüğünü yazınız.</b>",
+     "beklenen": "1. soru: Pelin. 2. soru: yarın. 3. soru: tepeye. Kısmi puan: Her doğru sözcük 1 puan, üçü de doğruysa 5 puan verilir.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "1. soru: Pelin. 2. soru: yarın. 3. soru: tepeye.",
+      "kismi": "Her doğru sözcük 1 puan, üçü de doğruysa 5 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Horozun ve tilkinin son sözlerini hangi ses tonu ve hızla söylemek gerektiğini nedenleriyle yazınız.",
-     "beklenen": "Horoz: neşeli, yüksek ses; çünkü tilkiyi alt etmenin sevincini yaşıyor · Tilki: telaşlı, hızlı; çünkü köpeklerden korkup kaçmak istiyor.",
-     "puan": 6
+     "kok": "<b>“Uçurtmayı” sözcüğü vurgulandığında cümlenin hangi soruya cevap olacağını yazınız ve bunun nedenini açıklayınız.</b>",
+     "beklenen": "“Pelin yarın tepeye neyi götürecek?” sorusuna cevap olur; çünkü vurgu, sorulan bilgiyi öne çıkarır ve burada öne çıkan bilgi götürülecek eşyadır. Kısmi puan: Soruyu doğru yazan 3 puan, nedenini açıklayan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Pelin yarın tepeye neyi götürecek?” sorusuna cevap olur; çünkü vurgu, sorulan bilgiyi öne çıkarır ve burada öne çıkan bilgi götürülecek eşyadır.",
+      "kismi": "Soruyu doğru yazan 3 puan, nedenini açıklayan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Karakterlerin duyguları sesle yansır; masal canlı ve ilgi çekici olur, dinleyici karakterleri ayırt eder.; b) Horoz: neşeli, yüksek ses; çünkü tilkiyi alt etmenin sevincini yaşıyor · Tilki: telaşlı, hızlı; çünkü köpeklerden korkup kaçmak istiyor.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de her karakter 3 puan.",
-    "sifir": "Ses kullanımı açıklanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Masal metni kartı: tilki ve horoz, parantez içi ses açıklamaları",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_K8_OYSS_04",
    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma",
    "no": 4,
-   "gorsel": "gorseller/T5_K8_OYSS_04.png"
+   "gorsel": "gorseller/T5_K8_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzun bahçesinde yapılacak bir oyun şenliğini, sınıf sınıf dolaşarak duyuracaksınız. Önce duyuru metninizi en az 6 cümleyle yazınız: şenliğin adını, yerini, zamanını ve hangi oyunların oynanacağını belirtiniz. Ardından bu duyuruyu sınıflarda okurken sesinizi nasıl kullanacağınızı en az 4 cümleyle açıklayınız; nefes, ses şiddeti, konuşma hızı, vurgu ve tonlamadan en az dördüne değininiz ve hangi sözcükleri neden vurgulayacağınızı örnekle gösteriniz.",
+   "kok": "Mahallenizde kaybolan bir kedi için sokakta duyuru yapacaksınız. <b>En az 5 cümlelik duyuru metninizi yazınız; ardından bu metni okurken sesinizi nasıl kullanacağınızı en az 4 cümleyle anlatınız.</b> Açıklamanızda ses şiddeti, konuşma hızı, durak ve vurguya değininiz; vurgulayacağınız iki sözcüğü nedeniyle belirtiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ad, yer, zaman ve oyunları içeren en az 6 cümlelik duyuru; nefes, şiddet, hız, vurgu ve tonlamadan en az dördünü açıklayan ve vurgulanacak sözcüğü örnekle gerekçelendiren en az 4 cümlelik açıklama.",
+   "beklenen": "Duyuruda kedinin tanıtıcı özelliği, kaybolduğu yer ve haber verilecek kişi bulunur. Açıklamada açık havada sesin yükseltileceği, sözcüklerin acele etmeden söyleneceği, önemli bilgiden önce durulacağı ve iki sözcüğün neden vurgulanacağı yazılır. Puanlama: duyuru bilgileri 15, ses şiddeti 6, hız 6, durak 6, iki vurgu ve nedeni 12, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Duyuruda ad, yer, zaman, oyunlar 12; en az 6 cümle 5; ses kullanımında dört öge 20; vurgu örneği ve gerekçesi 8; açıklık ve düzen 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Duyurudaki üç bilgiden her biri 5 puandır. Vurgulanacak sözcükleri yazıp nedenini belirtmeyen cevap vurgu ölçütünden 6 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K8_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

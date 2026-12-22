@@ -260,13 +260,13 @@ q("hata_bulma","görselli","orta",
  "3 numaralı baz A'dır ve karşısındaki T ile doğru eşleşmiştir."],
 "Modeldeki her basamakta A'nın T ile, G'nin C ile eşleşmesi gerekir. Numaralı bazlar sırayla incelendiğinde 1 (G–C), 2 (A–T) ve 3 (T–A) doğru eşleşmiştir. 4 numaralı konumda üst zincirde C, alt zincirde de C vardır; sitozin sitozinle eşleşmez. Bu baz guaninle değiştirilmelidir.","P04")
 # 5
-q("kural_uygulama","bağlam","kolay",
-"Bir genetik laboratuvarında bir DNA parçasının tek zincirindeki bazların dizilişi \"A A T G C T\" olarak okunuyor. Teknisyen, karşı zincirin dizilişini aynı yönde yazacak.\n\n**Teknisyenin yazması gereken diziliş hangisidir?**",
-["T T A C G A","A A T G C T","T T A G C A","G G C A T C"],
-[None,"Karşı zincir aynı dizilişte değildir; bazlar eşleşme kuralına göre tamamlayıcıdır.",
- "A ile T doğru eşleştirilmiş ama G ile C'nin yerleri karışmıştır; dördüncü konumda G'nin karşısına C gelir.",
- "A'nın karşısına G, T'nin karşısına C yazılmıştır; DNA'da A yalnız T ile, G yalnız C ile eşleşir."],
-"Karşı zincir, A–T ve G–C eşleşme kuralına göre yazılır. A A T G C T dizisinin her bazının karşılığı sırasıyla T, T, A, C, G, A olur. C seçeneği G ile C'yi yer değiştirmiş, B seçeneği ise karşı zincirin aynı olduğu yanılgısına dayanır.")
+q("kural_uygulama","bağlam","orta",
+"Bir belediye, parka cam plakalardan çift zincirli bir DNA heykeli yaptırıyor. Her cam plaka bir bazı gösteriyor ve plakalar DNA'daki eşleşme kuralına göre karşılıklı takılıyor. Heykelde toplam 40 plaka var; bunların 12'si adenini gösteren kırmızı plaka.\n\n**Heykelde sitozini gösteren kaç plaka vardır?**",
+["8","12","16","28"],
+[None,"Dört bazdan her birinin aynı sayıda olduğunu sanır; adeninle eşit olan sitozin değil timindir.",
+ "40 − 24 = 16 bulur ama bu sayının guanin ile sitozinin toplamı olduğunu unutur; ikiye bölmez.",
+ "Yalnız adenini çıkarır: 40 − 12 = 28 der; timin ve guanin plakalarını hesaba katmaz."],
+"Adenin yalnız timinle eşleştiği için 12 adeninin karşısında 12 timin vardır; ikisi birlikte 24 plakadır. Geriye 40 − 24 = 16 plaka kalır. Bunlar karşılıklı eşleşen guanin ve sitozindir ve sayıları eşittir. 16 : 2 = 8 olduğundan heykelde 8 sitozin plakası vardır.",sira=True,dogru="8",kurgu="KG6")
 # 6
 GEM["P06"]=("""One panel, top view of a classroom table: a student-made DNA model lying completely flat on the table like a straight ladder. Two long red licorice sticks form the two straight parallel side rails. Between them, ten wooden toothpicks form the rungs; on each toothpick there are exactly two gummy candies touching in the middle. Gummy colours: red always paired with green, yellow always paired with white, in varying order along the ladder. Along each licorice rail, small marshmallows are stuck at each rung position. The whole model is straight and flat, NOT twisted. No people, no text, no numbers.""",[])
 q("model_benzetme","görselli","orta",
@@ -283,14 +283,20 @@ def _uv(ax):
     for a,b in zip(t,y): ax.text(a,b+.7,str(b),ha="center",fontsize=9)
     ax.set_xticks(t); ax.set_ylim(0,18); ax.set_yticks(range(0,19,3)); ax.set_xlabel("UV ışığına maruz kalma süresi (dakika)",fontsize=9.5); ax.set_ylabel("Onarılamayan DNA hatası\n(her 1000 hücrede)",fontsize=9.5)
     ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
-CIZ["P07"]=(_uv,(5.4,3.0))
+def _p70(ax):
+    D=[("K",[30,30,20,20]),("L",[22,22,28,28]),("M",[31,24,27,18]),("N",[18,18,32,32])]
+    for j,(b,c) in enumerate(zip("ATGC",("#ef9a9a","#90caf9","#a5d6a7","#fff176"))):
+        for i,(_,v) in enumerate(D):
+            ax.bar(i+(j-1.5)*.21,v[j],.2,color=c,ec="#222",label={"A":"Adenin","T":"Timin","G":"Guanin","C":"Sitozin"}[b] if i==0 else None); ax.text(i+(j-1.5)*.21,v[j]+.6,str(v[j]),ha="center",fontsize=8.5)
+    ax.set_xticks(range(4)); ax.set_xticklabels([f"{a} örneği" for a,_ in D]); ax.set_ylim(0,45); ax.set_ylabel("DNA'daki bazların oranı (%)"); ax.legend(fontsize=8.5,ncol=4,loc="upper center"); ax.spines[["top","right"]].set_visible(False)
+CIZ["P70"]=(_p70,(6,3.0))
 q("veri_yorumlama","grafikli","orta",
-"Bir üniversite laboratuvarında maya hücreleri farklı sürelerle UV ışığına maruz bırakılıyor. Hücrelerin kendi onarım sistemlerinin çalışması için bir gün bekleniyor ve onarılamadan kalan DNA hataları sayılıyor.\n\n**Grafikteki sonuçlarla ilgili hangisi söylenebilir?**",
-["UV ışığında kalma süresi uzadıkça onarılamayan DNA hatası artmıştır.","UV ışığı, DNA'daki hataların hepsinin onarılmasını sağlar.","Hücreler 10 dakikadan sonra DNA hatalarını hiç onaramaz.","DNA hataları yalnızca 50 dakika ışıkta kalan hücrelerde oluşur."],
-[None,"UV süresi arttıkça onarılamayan hata sayısı artmıştır; UV ışığı onarım sağlamaz, hata oluşturur.",
- "Grafik yalnız onarılamayan hataları gösterir; onarılan hataların sayısı hakkında bilgi vermez.",
- "10, 20, 30 ve 40 dakikada da onarılamayan hatalar vardır."],
-"Grafikte UV ışığına hiç maruz kalmayan hücrelerde onarılamayan hata yoktur; 10 dakikada 1, 50 dakikada 15 hata vardır. Süre uzadıkça onarılamadan kalan hata sayısı düzenli olarak artmıştır. Hücreler DNA'daki hataların çoğunu onarabilir, ama hata sayısı arttıkça bazıları onarılamadan kalır; C seçeneği bu kısmi onarımı hiç onarım yok gibi yorumlar.","P07")
+"Canlıların DNA'sı çift zincirlidir; ancak bazı virüslerin DNA'sı tek zincirlidir. Bir araştırmacı, etiketleri silinmiş dört DNA örneğindeki bazların oranını ölçüyor. Örneklerden yalnız biri tek zincirli DNA taşıyan bir virüse ait.\n\n**Araştırmacının ölçümlerine göre virüse ait örnek hangisidir?**",
+["K","L","M","N"],
+["Oranların ikişer ikişer eşit olmasını tek zincir belirtisi sanır; bu eşitlik tersine çift zincirde bazların eşleştiğini gösterir.",
+ "Dört bazın birbirine yakın oranda bulunmasını ölçüt alır; oysa adenin–timin ve guanin–sitozin eşitliğine bakılmalıdır.",None,
+ "Guanin ve sitozinin adenin ve timinden çok fazla olmasını aykırı sanır; çiftlerin kendi içinde eşit olması yeterlidir."],
+"Çift zincirli DNA'da her adeninin karşısında timin, her guaninin karşısında sitozin bulunur; bu yüzden adenin ile timin, guanin ile sitozin oranları eşit olur. K, L ve N örneklerinde bu eşitlik vardır. M'de adenin %31, timin %24; guanin %27, sitozin %18'dir. Bazlar karşılıklı eşleşmediği için M tek zincirli DNA'dır.","P70",sira=True,dogru="M",kurgu="KG10",islev="Öğrenci örneklerdeki baz oranları bilgisini yalnız görselden alır.")
 # 8
 GEM["P08"]=("""One panel: an old black-and-white scientific X-ray diffraction photograph style image, square format with a dark grey background. In the centre, a clear symmetric X-shaped (cross-shaped) pattern made of short dark horizontal dashes/smudges arranged in two crossing diagonal arms, with a blank diamond-shaped region at the top and bottom. Slightly blurred, scientific photograph look. No text, no numbers, no scale bar, no letters.""",[])
 q("neden_sonuc","görselli","orta",
@@ -371,21 +377,26 @@ q("karsilastirma","görselli","orta",
 # 14
 q("varsayim","bağlam","zor",
 "DNA'da adenin yalnız timinle, guanin yalnız sitozinle eşleşir. Bir öğrenci, \"Bu kural olmasaydı ve her baz herhangi bir bazla eşleşebilseydi ne olurdu?\" diye merak ediyor.\n\n**Öğrencinin sorusuna verilebilecek en uygun yanıt aşağıdakilerden hangisidir?**",
-["Bir zincirin baz dizilişinden diğer zincirin dizilişi kesin olarak bulunamazdı.","DNA'daki nükleotid çeşidi dörtten fazla olurdu.","DNA tek zincirli bir molekül olurdu.","Şeker ve fosfatlar basamakları oluştururdu."],
+["Bir zincirden diğerinin dizilişi kesin olarak bulunamazdı.","DNA'daki nükleotid çeşidi dörtten fazla olurdu.","DNA tek zincirli bir molekül olurdu.","Şeker ve fosfatlar basamakları oluştururdu."],
 [None,"Eşleşme kuralı nükleotid çeşidini belirlemez; çeşit sayısı yine dört olurdu.",
  "Varsayımda bazlar yine eşleşmektedir; iki zincir yine olurdu, yalnız tamamlayıcı olmazdı.",
  "Eşleşme kuralının ortadan kalkması merdivenin kenar ve basamaklarının yerini değiştirmez."],
-"Eşleşme kuralı sayesinde zincirler birbirini tamamlar: bir zincirde A varsa karşısında mutlaka T, G varsa mutlaka C bulunur. Her baz her bazla eşleşebilseydi, örneğin A'nın karşısında A, G ya da C de olabilirdi; bu durumda bir zincirin dizilişi bilindiğinde diğeri kesin olarak yazılamazdı. Diğer seçenekler kuralın kaldırılmasını DNA'nın temel yapısının değişmesiyle karıştırır.")
+"Eşleşme kuralı sayesinde zincirler birbirini tamamlar: bir zincirde A varsa karşısında mutlaka T, G varsa mutlaka C bulunur. Her baz her bazla eşleşebilseydi, örneğin A'nın karşısında A, G ya da C de olabilirdi; bu durumda bir zincirin dizilişi bilindiğinde diğeri kesin olarak yazılamazdı. Diğer seçenekler kuralın kaldırılmasını DNA'nın temel yapısının değişmesiyle karıştırır.",kurgu="KG5")
 # 15
 CIZ["P15"]=agac(["DNA iki zincirlidir.","Adenin, guaninle eşleşir.","DNA sarmal yapıdadır.","Nükleotidlerin hepsinde aynı baz bulunur.",
  "Zincirin kenarlarını şeker ve fosfat oluşturur.","Bazlar zincirin dış kısmında yer alır.","DNA'da dört çeşit nükleotid vardır."])
-q("tanilayici_agac","görselli","zor",
-"Ceyda, dallanmış ağaçta ilk kutudan başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendiriyor ve okları izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren Ceyda hangi çıkışa ulaşır?**",
-["3","4","1","2"],
-[None,"\"Zincirin kenarlarını şeker ve fosfat oluşturur.\" ifadesi yanlış sanılmıştır; bu ifade doğrudur.",
- "\"Adenin, guaninle eşleşir.\" ifadesi doğru sanılmış, \"Nükleotidlerin hepsinde aynı baz bulunur.\" ifadesi de doğru kabul edilmiştir.",
- "\"Adenin, guaninle eşleşir.\" ifadesi doğru sanılmıştır; adenin timinle eşleşir."],
-"İlk ifade doğrudur (D); DNA iki zincirlidir. D okuyla \"Adenin, guaninle eşleşir.\" ifadesine gelinir; adenin timinle eşleştiği için bu yanlıştır (Y). Y okuyla \"Zincirin kenarlarını şeker ve fosfat oluşturur.\" ifadesine ulaşılır; bu doğrudur (D) ve 3. çıkışa gidilir. 2. çıkış, adeninin guaninle eşleştiğini sanan öğrencinin vardığı yerdir.","P15")
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P15",kurgu="KG4",
+ k="Boncuklarla DNA modeli yapan Poyraz ile Asya, molaya çıkınca bir dallanmış ağaç çözüyor. Poyraz 2. çıkışa, Asya 4. çıkışa ulaşıyor ve ikisi de kendi yolunun hatasız olduğunu savunuyor.\n\n**Poyraz ile Asya'nın yolları için hangisi doğrudur?**",
+ s=["İkisi de birer hata yapmış, yolları adenin–guanin ifadesinde ayrılmıştır.",
+ "Yalnız Poyraz hata yapmış, yolları adenin–guanin ifadesinde ayrılmıştır.",
+ "Yalnız Asya hata yapmış, yolları şeker ve fosfat ifadesinde ayrılmıştır.",
+ "İkisi de birer hata yapmış, yolları sarmal yapı ifadesinde ayrılmıştır."],
+ cel=[None,
+ "Asya'nın son kutuda şeker ve fosfat ifadesine Y dediği, yani bu doğru ifadede yanıldığı gözden kaçmıştır.",
+ "Şeker ve fosfat ifadesine yalnız Asya gelmiştir; yollar ondan önce ayrılmıştır ve Poyraz'ın da hatası vardır.",
+ "Sarmal yapı kutusuna ilk ifadede Y diyenler gelir; iki öğrenci de ilk ifadeye D demiştir."],
+ coz="Poyraz'ın yolu D, D, Y; Asya'nın yolu D, Y, Y'dir; \"Adenin, guaninle eşleşir.\" ifadesinde ayrılmışlardır. Adenin timinle eşleştiği için burada D diyen Poyraz yanılmıştır; sonraki kararı doğrudur. Asya burada doğru karar vermiş, ama zincirin kenarlarını şeker ve fosfatın oluşturduğu ifadesine Y diyerek yanılmıştır. Her birinin bir hatası vardır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 16
 q("dy_dizisi","bağlam","orta",
 "Bir çalışma kâğıdında DNA'nın yapısıyla ilgili dört ifade yer alıyor:\n• DNA'da oluşan hatalar hücredeki onarım sistemleriyle düzeltilebilir.\n• DNA'da oluşan hataların hepsi mutlaka onarılır.\n• Onarılamayan hatalar DNA'da kalıcı değişikliklere yol açabilir.\n• DNA'nın iki zinciri aynı baz dizilişine sahiptir.\n\n**İfadeler sırasıyla doğru (D) ya da yanlış (Y) olarak işaretlendiğinde hangi sıralama elde edilir?**",
@@ -485,22 +496,22 @@ q("model_benzetme","görselli","zor",
  "DNA iki zincirlidir; iki şerit bu özelliği doğru temsil eder."],
 "Fermuar benzetmesi iki zinciri, zincirlerin arasında karşılıklı kenetlenen yapıları ve zincirlerin ayrılabilmesini başarıyla gösterir. Ancak resimdeki fermuarın bütün dişleri aynı biçim ve renktedir; herhangi bir diş karşısındaki herhangi bir dişle kenetlenebilir. DNA'da ise dört çeşit baz vardır ve adenin yalnız timinle, guanin yalnız sitozinle eşleşir; fermuar bu eşleşme kuralını gösteremez.","P23")
 # 24
-CIZ["P24"]=cift_kart([("ATGC","TACG"),("ATGC","ATGC"),("ATGC","TAGC"),("ATGC","GCAT")],et=list("1234"),gen=(6,1.7),fs=12)
-q("kural_uygulama","görselli","kolay",
-"Bir bilgi yarışmasında ekrana çift zincirli dört DNA parçası yansıtılıyor. Her kartta üst satır bir zinciri, alt satır karşı zinciri gösteriyor.\n\n**Kartlardan hangisi gerçek bir DNA parçasını doğru gösterir?**",
-["1","2","3","4"],
-[None,"2. kartta iki zincir aynıdır; adeninin karşısında adenin bulunamaz.",
- "3. kartta ilk iki konum doğru, son iki konumda G–G ve C–C eşleşmesi vardır.",
- "4. kartta adeninin karşısında guanin, timinin karşısında sitozin vardır; eşleşmeler yanlıştır."],
-"Her kartta üst ve alt satırdaki harfler konum konum karşılaştırılır. 1. kartta A–T, T–A, G–C ve C–G eşleşmeleri vardır; bütün konumlar kurala uygundur. 2. kart zincirlerin aynı olduğu yanılgısını, 3. kart kısmen doğru eşleşmeyi, 4. kart ise A'yı G ile, T'yi C ile eşleştirme yanlışını gösterir.","P24")
+CIZ["P71"]=tab(["Paket","Fosfat boncuğu","Şeker boncuğu","Baz parçası"],[["K","6","6","12"],["L","12","12","6"],["M","12","12","12"],["N","12","6","12"]],gen=(5.4,2.2))
+q("kural_uygulama","tablolu","kolay",
+"Nil, çift zincirli ve altı basamaklı bir DNA modeli yapacak. Kırtasiyede içindeki parça sayıları farklı dört hazır paket var; Nil, modeli hiç parça artmadan ve eksik kalmadan bitirmek istiyor.\n\n**Nil'in hangi paketi alması gerekir?**",
+["K","L","M","N"],
+["Kenarları tek zincir gibi düşünür: altı basamak için altı fosfat ve altı şeker yeter sanır; ikinci zincirin kenarı eksik kalır.",
+ "Her basamağı tek baz sayar; altı basamakta karşılıklı eşleşen 12 baz bulunur.",None,
+ "Şekerlerin iki zincirde ortak kullanıldığını sanır; her nükleotidin kendi şekeri vardır."],
+"Her basamakta karşılıklı iki baz vardır; altı basamakta 6 · 2 = 12 baz bulunur. Her baz bir nükleotidin parçasıdır, yani modelde 12 nükleotid vardır. Her nükleotidde bir fosfat ve bir şeker de bulunduğu için 12 fosfat, 12 şeker ve 12 baz gerekir. Bu sayılar yalnız M paketindedir.","P71",sira=True,dogru="M",kurgu="KG8",islev="Öğrenci paketlerdeki parça sayıları bilgisini yalnız görselden alır.")
 # 25
-q("olumsuz_kok","bağlam","kolay",
-"Fen bilimleri dergisi, okurlarına DNA'nın yapısıyla ilgili kısa bir test hazırlıyor.\n\n**DNA'nın yapısıyla ilgili aşağıdaki bilgilerden hangisi <u>yanlıştır</u>?**",
-["Organik bazlar, şeker-fosfat zincirinin dış yüzünde yer alır.","DNA iki zincirden oluşur.","İki zincir birbiri etrafında dönerek sarmal oluşturur.","Bir nükleotid fosfat, şeker ve organik bazdan oluşur."],
-[None,"DNA'nın iki zincirli olduğu doğrudur.",
- "DNA'nın ikili sarmal yapısı doğru verilmiştir.",
- "Nükleotidin yapısı doğru verilmiştir."],
-"DNA'da şeker ve fosfatlar zincirlerin dış kenarlarını oluşturur; organik bazlar ise iki zincirin arasında, içeride yer alır ve karşılıklı eşleşir. Bu nedenle bazların dış yüzde olduğunu söyleyen ifade yanlıştır. Diğer üç ifade DNA'nın iki zincirli, sarmal yapısını ve nükleotidin bileşenlerini doğru anlatır.")
+q("model_degerlendirme","bağlam","kolay",
+"Okulun fen laboratuvarındaki büyük DNA modeli taşınırken bozulmuş. Fen kulübü, modelin düşen ve kayan parçalarını onarmak için dört işlem planlıyor; danışman öğretmen bunlardan birini durduruyor.\n\n**Öğretmenin durdurduğu işlem aşağıdakilerden hangisidir?**",
+["Eşi kopan adenin parçasının karşısına guanin parçası takmak","Eşi kopan sitozin parçasının karşısına guanin parçası takmak","Düşen fosfat boncuğunu iki şeker boncuğunun arasına takmak","Düzleşen iki kenarı yeniden birbirinin etrafında döndürmek"],
+[None,"Guanin ile sitozinin eşleşmediğini sanır; bu iki baz DNA'da karşılıklı bulunur, işlem doğrudur.",
+ "Zincirin kenarında yalnız şeker bulunduğunu sanır; kenarda fosfat ve şekerler sırayla dizilir, işlem doğrudur.",
+ "DNA'nın düz bir merdiven olduğunu sanır; iki zincir birbirinin etrafında dönerek sarmal oluşturur, işlem doğrudur."],
+"Onarılan model DNA'nın yapısına uymalıdır. Sitozinin karşısına guanin gelir, kenarlarda fosfat ve şekerler sırayla dizilir, iki zincir sarmal oluşturur; bu üç işlem doğrudur. Adenin ise guaninle değil timinle eşleşir. Öğretmen, adeninin karşısına guanin takılmasını bu yüzden durdurmuştur.",kurgu="KG4")
 # 26
 def _zaman(ax):
     E=[(1869,"Miescher: Hücre çekirdeğinden \"nüklein\" adlı maddeyi elde etti."),(1950,"Chargaff: DNA'da adenin miktarının timine, guaninin sitozine eşit olduğunu buldu."),
@@ -650,7 +661,7 @@ def _p38(ax):
     ax.set_xlim(-.8,4.6); ax.set_ylim(-2.3,1.95); ax.set_aspect("equal"); ax.axis("off")
 CIZ["P38"]=(_p38,(3.6,2.6))
 q("olumsuz_kok","görselli","zor",
-"Bir öğretmen, DNA modelinde dört yeri numaralandırıyor: 1 ve 4 bir fosfatı, 2 bir şekeri, 3 ise kesikli çerçeveyle gösterilen bir basamağı işaret ediyor.\n\n**Numaralı kısımlardan hangisi tek bir nükleotidin parçası olarak gösterilemez?**",
+"Bir öğretmen, DNA modelinde dört yeri numaralandırıyor: 1 ve 4 bir fosfatı, 2 bir şekeri, 3 ise kesikli çerçeveyle gösterilen bir basamağı işaret ediyor.\n\n**Numaralı kısımlardan hangisi tek bir nükleotidin parçası olarak <u>gösterilemez</u>?**",
 ["3","1","2","4"],
 [None,"1 numaralı fosfat, üst zincirdeki bir nükleotidin parçasıdır.",
  "2 numaralı şeker, üst zincirdeki bir nükleotidin merkezidir.",
@@ -689,11 +700,11 @@ q("surec_siralama","görselli","zor",
 # 41
 q("varsayim","bağlam","kolay",
 "DNA'da organik bazlar iki zincirin arasında, içeride yer alır ve karşılıklı eşleşir. Bir öğrenci, bazların zincirlerin dış yüzünde olduğu bir DNA hayal ediyor.\n\n**Bazlar zincirlerin dış yüzünde olsaydı aşağıdakilerden hangisi beklenirdi?**",
-["Karşılıklı bazlar eşleşemeyeceği için iki zincir bazlar aracılığıyla bir arada tutulamazdı.","DNA'daki nükleotid çeşidi artardı.","Her nükleotidde iki şeker bulunurdu.","DNA'nın şeker-fosfat zincirleri ortadan kalkardı."],
+["Bazlar eşleşemez, iki zincir bazlarla bir arada tutulamazdı.","DNA'daki nükleotid çeşidi artardı.","Her nükleotidde iki şeker bulunurdu.","DNA'nın şeker-fosfat zincirleri ortadan kalkardı."],
 [None,"Bazların yeri değişse de çeşitleri değişmez.",
  "Bazların yeri nükleotiddeki şeker sayısını değiştirmez.",
  "Şeker-fosfat zincirleri yine bulunurdu; yalnız bazlar içe değil dışa bakardı."],
-"İki zincir, aralarında karşılıklı eşleşen bazlar sayesinde bir arada durur. Bazlar zincirlerin dış yüzünde olsaydı iki zincirin bazları birbirine uzanamaz ve eşleşemezdi; zincirleri birbirine tutturan basamaklar oluşmazdı. Diğer seçenekler bazların yeriyle ilgisi olmayan değişiklikler önerir.")
+"İki zincir, aralarında karşılıklı eşleşen bazlar sayesinde bir arada durur. Bazlar zincirlerin dış yüzünde olsaydı iki zincirin bazları birbirine uzanamaz ve eşleşemezdi; zincirleri birbirine tutturan basamaklar oluşmazdı. Diğer seçenekler bazların yeriyle ilgisi olmayan değişiklikler önerir.",kurgu="KG5")
 # 42
 CIZ["P42"]=tab(["Grup","İki zincir","Doğru baz\neşleşmesi","Şeker-fosfat\nkenarlar","Sarmal biçim"],
  [["1","✓","✗","✓","✓"],["2","✓","✓","✓","✗"],["3","✗","✗","✓","✓"],["4","✓","✓","✗","✗"]],gen=(5.6,2.3),sut=[.12,.2,.24,.24,.2])
@@ -723,13 +734,13 @@ q("model_benzetme","görselli","kolay",
  "Parçalar düz bir masada eşleştirilmiştir; modelde sarmal biçim yoktur."],
 "Modelde kırmızı parça yalnız maviye, yeşil parça yalnız sarıya tam oturmaktadır; kırmızı ile sarı ise birbirine oturmaz. Bu durum DNA'da adeninin yalnız timinle, guaninin yalnız sitozinle eşleşmesine benzer. Diğer seçenekler DNA'nın doğru özellikleridir ama yapboz modeli bu özellikleri göstermez.","P44")
 # 45
-q("olumsuz_kok","bağlam","kolay",
-"Bir bilim tarihi dergisi, Watson ve Crick'in 1953'te önerdiği DNA modelini tanıtan bir yazı hazırlıyor. Editör, yazıdaki bilgilerden birinin modelle uyuşmadığını fark ediyor.\n\n**Aşağıdakilerden hangisi Watson ve Crick'in DNA modelinde yer <u>almaz</u>?**",
-["DNA'nın tek bir düz zincirden oluşması","İki zincirin birbiri etrafında dönmesi","Adeninin timinle, guaninin sitozinle eşleşmesi","Şeker-fosfat zincirlerinin dışta, bazların içte olması"],
-[None,"Sarmal yapı modelin temel özelliğidir.",
- "Baz eşleşmesi modelin temel özelliklerinden biridir.",
- "Modelde şeker-fosfat zincirleri dışta, bazlar içte yer alır."],
-"Watson ve Crick'in modeli DNA'yı birbiri etrafında dönen iki zincirden oluşan bir ikili sarmal olarak tanımlar. Modelde şeker-fosfat zincirleri dışta, bazlar içtedir ve A–T, G–C eşleşmeleri vardır. DNA'nın tek bir düz zincirden oluştuğu fikri bu modelle uyuşmaz.")
+q("model_benzetme","bağlam","kolay",
+"Francis Crick, 1953'te 12 yaşındaki oğluna yazdığı mektupta yeni kurdukları DNA modelini anlatır. Mektupta, bir zincirdeki bazların sırası verilirse öteki zincirin sırasının da yazılabileceğini belirtir. Bu mektubu okuyan Derin, anlatılan özelliği gösteren bir model yapmak istiyor.\n\n**Derin'in modelinde bu özelliğin görülebilmesi için hangisi yapılmalıdır?**",
+["Her baz parçasını yalnız kendi eşine takılacak biçimde kesmek","Baz parçalarının hepsini aynı renge ve biçime getirmek","İki zinciri farklı sayıda baz parçasıyla kurmak","Baz parçalarını iki kenarın dış tarafına yapıştırmak"],
+[None,"Parçaların aynı olmasını düzen sanır; bütün parçalar aynıysa karşı zincire hangi bazın geleceği bilinemez.",
+ "Zincirlerin birbirinden bağımsız kurulabileceğini sanır; her bazın karşısında bir eşi bulunmalıdır.",
+ "Bazların yerinin önemsiz olduğunu sanır; dışa yapıştırılan bazlar karşılıklı eşleşemez."],
+"Mektupta anlatılan özellik iki zincirin birbirini tamamlamasıdır. Adenin yalnız timinle, guanin yalnız sitozinle eşleştiği için bir zincir ötekini belirler. Modelde her baz parçası yalnız kendi eşine takılabilirse bir zincir kurulduğunda karşısına gelecek parçalar da kesinleşir ve özellik görülür.",kurgu="KG12")
 # 46
 CIZ["P46"]=cift_kart([("ATGCCA","TACGGT"),("GGCATA","CCGTAT")],et=["Fasulye","Sincap"],gen=(4.6,1.7),fs=12)
 q("karsilastirma","görselli","orta",
@@ -787,7 +798,7 @@ o("model_tasarimi","orta",
   "Üç bileşeni malzemelerle eşleştirip dört bazı dört farklı renkle göstermeyen cevap 1 puan."),
  ("Basamakları nasıl kuracağını, eşleşme kuralını da kullanarak açıklayınız.","Her kürdana iki ayıcık şeker takılır ve kürdanın iki ucu karşılıklı zincirlerdeki şekerlere (marşmelovlara) tutturulur. Adenini gösteren renk yalnız timini gösteren renkle, guanini gösteren renk yalnız sitozini gösteren renkle aynı kürdana takılır.",3,
   "Basamağın iki bazdan oluştuğunu ve şekerlere bağlandığını doğru anlatıp eşleşme kuralını renklerle göstermeyen cevap 2 puan; yalnız \"kürdanlara şeker takarım\" diyen cevap 1 puan."),
- ("Model bitince DNA'nın gerçek biçimine benzemesi için ne yapılmalıdır?","İki kenar, basamaklar bozulmadan birbiri etrafında çevrilerek modele sarmal biçim verilmelidir.",2,
+ ("Model bitince DNA'nın gerçek biçimine benzemesi için yapılması gereken işlemi yazınız.","İki kenar, basamaklar bozulmadan birbiri etrafında çevrilerek modele sarmal biçim verilmelidir.",2,
   "\"Çevirmek/bükmek\" deyip iki zincirin birbiri etrafında dönmesine ya da sarmal kavramına değinmeyen cevap 1 puan.")],"P51")
 # O2
 CIZ["P52"]=dna("GCTAATGC",alt=list("CGAGTACT"),numara=[("1","b",3,"a"),("2","b",7,"a")],gen=(4.8,2.5))
@@ -818,9 +829,9 @@ CIZ["P54"]=tab(["Grup","Maya hücresi","UV ışığı","Bir gün sonra yaşayan\
  [["1","Onarım sistemi çalışıyor","Yok","98"],["2","Onarım sistemi çalışıyor","20 dakika","85"],["3","Onarım sistemi bozuk","Yok","97"],["4","Onarım sistemi bozuk","20 dakika","30"]],gen=(6,2.3),sut=[.1,.4,.17,.33])
 o("deney_yorumlama","zor",
 "Bir araştırma grubu, iki tür maya hücresini UV ışığına maruz bırakıp ya da bırakmayıp bir gün sonra yaşayan hücrelerin oranını ölçmüştür.",
-[("1 ve 3. grupların sonuçları neden birbirine yakındır? Açıklayınız.","İki grup da UV ışığına maruz kalmamıştır; DNA'da UV kaynaklı hata oluşmadığı için onarım sisteminin bozuk olması yaşamayı belirgin biçimde etkilememiştir.",2,
+[("1 ve 3. grupların sonuçlarının birbirine yakın olmasının nedenini açıklayınız.","İki grup da UV ışığına maruz kalmamıştır; DNA'da UV kaynaklı hata oluşmadığı için onarım sisteminin bozuk olması yaşamayı belirgin biçimde etkilememiştir.",2,
   "UV verilmediğini söyleyip bunun hata oluşmaması ile ilişkisini kurmayan cevap 1 puan."),
- ("2 ve 4. grupların karşılaştırılmasından hangi sonuca ulaşılır?","Aynı UV ışığına maruz kalan hücrelerden onarım sistemi bozuk olanların çok daha azı yaşamıştır (%30'a karşı %85). Bu, onarım sisteminin UV ışığının DNA'da oluşturduğu hataları düzelterek hücrelerin yaşamasına katkı verdiğini gösterir.",3,
+ ("2 ve 4. grupları karşılaştırarak onarım sistemi hakkında ulaşılan sonucu yazınız.","Aynı UV ışığına maruz kalan hücrelerden onarım sistemi bozuk olanların çok daha azı yaşamıştır (%30'a karşı %85). Bu, onarım sisteminin UV ışığının DNA'da oluşturduğu hataları düzelterek hücrelerin yaşamasına katkı verdiğini gösterir.",3,
   "Verileri doğru karşılaştırıp sonucu onarım sisteminin DNA hatalarını düzeltmesine bağlamayan cevap 2 puan; yalnız \"4. grupta daha az hücre yaşamış\" diyen cevap 1 puan."),
  ("2. grupta da yaşayan hücre oranının %100 olmamasını açıklayınız.","Onarım sistemi çalışsa da UV ışığının oluşturduğu hataların hepsini onaramaz; onarılamayan hatalar bazı hücrelerin ölümüne yol açmıştır.",2,
   "Bazı hataların onarılamadığını söyleyip hücre ölümüyle ilişkilendirmeyen cevap 1 puan.")],"P54")
@@ -832,7 +843,7 @@ o("deney_tasarimi","zor",
   "Bağımsız ve bağımlı değişkeni doğru yazıp tek kontrol değişkeni veren cevap 2 puan; değişkenlerden yalnız birini doğru yazan cevap 1 puan."),
  ("Deneyin adımlarını sırasıyla yazınız.","1) Kapların hepsini aynı şeffaf filmle örtmek. 2) Üç kabın filmine eşit miktarda güneş kremi sürmek, üçünü kremsiz bırakmak. 3) Gözlük takarak bütün kapları aynı uzaklıktan aynı süre UV lambasıyla aydınlatmak. 4) Kapları aynı ortamda bir gün bekletip yaşayan maya miktarını karşılaştırmak.",3,
   "Kremli ve kremsiz grupları kurup UV uygulayan ama aynı süre/uzaklık koşulunu belirtmeyen cevap 2 puan; yalnız \"kreme sürüp ışık tutarım\" düzeyinde kalan cevap 1 puan."),
- ("Hipotezi destekleyen sonuç ne olmalıdır?","Kremli kaplarda bir gün sonra yaşayan maya miktarı kremsiz kaplardakinden fazla olmalıdır.",1,
+ ("Hipotezi destekleyecek deney sonucunu yazınız.","Kremli kaplarda bir gün sonra yaşayan maya miktarı kremsiz kaplardakinden fazla olmalıdır.",1,
   "Bu maddede kısmi puan yoktur.")],"P55")
 # O6
 o("bilimin_dogasi","orta",
@@ -841,13 +852,13 @@ o("bilimin_dogasi","orta",
   "\"İş birliği\" ya da \"birikim\" fikrinden yalnız birini açıklamasız yazan cevap 1 puan."),
  ("Franklin'in fotoğrafının modelin hangi özelliğine kanıt oluşturduğunu yazınız.","DNA'nın sarmal (helezon) yapıda olduğuna.",2,
   "Bu maddede kısmi puan yoktur."),
- ("Watson ve Crick'in modelinde A–T ve G–C eşleşmesinin yer alması, Chargaff'ın hangi bulgusuyla uyumludur?","Chargaff, DNA'da adenin miktarının timine, guanin miktarının sitozine eşit olduğunu bulmuştur; bazların bu çiftler hâlinde eşleşmesi bu eşitliği açıklar.",2,
+ ("Modeldeki A–T ve G–C eşleşmesinin, Chargaff'ın hangi bulgusunu nasıl açıkladığını yazınız.","Chargaff, DNA'da adenin miktarının timine, guanin miktarının sitozine eşit olduğunu bulmuştur; bazların bu çiftler hâlinde eşleşmesi bu eşitliği açıklar.",2,
   "Eşitliği doğru yazıp eşleşmeyle ilişkilendirmeyen cevap 1 puan.")])
 # O7
 GEM["P56"]=("""One panel: an elegant spiral staircase inside a lighthouse tower, viewed from the side as a clean illustration with the outer wall cut away so the whole staircase is visible. Two continuous curved handrails wind around each other upward in a regular spiral, and evenly spaced flat steps connect the two handrails like rungs. No people, no text, no numbers.""",[])
 o("model_benzetme","kolay",
 "Bir mimar, bir deniz fenerindeki döner merdiveni inceleyen öğrencilere bu merdivenin DNA'ya benzediğini söylüyor.",
-[("Merdivenin korkulukları ve basamakları DNA'nın hangi yapılarına benzer?","Korkuluklar şeker ve fosfatlardan oluşan iki zincire, basamaklar ise karşılıklı eşleşen baz çiftlerine benzer.",2,
+[("Merdivenin korkuluklarının ve basamaklarının DNA'nın hangi yapılarına benzediğini yazınız.","Korkuluklar şeker ve fosfatlardan oluşan iki zincire, basamaklar ise karşılıklı eşleşen baz çiftlerine benzer.",2,
   "Yalnız birini doğru eşleştiren cevap 1 puan."),
  ("Merdivenin DNA'nın hangi biçimsel özelliğini gösterdiğini yazınız.","İki zincirin birbiri etrafında dönerek oluşturduğu ikili sarmal yapıyı gösterir.",2,
   "\"Döner\" deyip iki zincirin birbiri etrafında dolandığını belirtmeyen cevap 1 puan."),
@@ -921,7 +932,7 @@ o("bilimin_dogasi","zor",
   "Çelişen bulguyu adlandırıp nedenini açıklamayan cevap 1 puan."),
  ("Watson ve Crick'in modelinin Chargaff'ın bulgularını Pauling'in modelinden daha iyi açıklamasının nedenini yazınız.","Watson ve Crick modelinde bazlar içte A–T ve G–C çiftleri hâlinde eşleşir; her A'nın bir T'si, her G'nin bir C'si olduğundan miktarlar eşit olur. Pauling'in modelinde bazlar dışta ve eşleşmemiştir; bu eşitliği açıklamaz.",3,
   "Watson-Crick modelindeki eşleşmeyi eşitliğe bağlayıp Pauling modelinin neden açıklayamadığını belirtmeyen cevap 2 puan; yalnız \"bazlar eşleşmiştir\" diyen cevap 1 puan."),
- ("Bu karşılaştırma bilimsel modellerin seçilmesiyle ilgili ne gösterir?","Bilim insanları, eldeki kanıtların hepsini en iyi açıklayan modeli kabul eder; kanıtlarla çelişen modeller terk edilir ya da değiştirilir.",2,
+ ("Bu karşılaştırmadan, bilimsel bir modelin nasıl seçildiği hakkında çıkan sonucu yazınız.","Bilim insanları, eldeki kanıtların hepsini en iyi açıklayan modeli kabul eder; kanıtlarla çelişen modeller terk edilir ya da değiştirilir.",2,
   "\"Kanıta uyan model seçilir\" deyip çelişen modellerin değiştirildiğine/terk edildiğine değinmeyen cevap 1 puan.")],"P60")
 # O12
 def _hata_bar(ax):
@@ -950,9 +961,9 @@ o("model_tasarimi","orta",
 # O14
 o("varsayim","orta",
 "DNA'da şeker ve fosfatlar zincirin kenarlarını, bazlar ise basamakları oluşturur. Basamaklarda iki baz karşılıklı eşleşir.",
-[("DNA tek zincirli olsaydı, bir zincirde oluşan hatayı onarmak neden daha zor olurdu? Açıklayınız.","Çift zincirli DNA'da hatalı bazın karşısındaki zincir doğru bazın ne olması gerektiğini gösterir. Tek zincirde böyle bir karşılık olmadığı için hangi bazın doğru olduğu bilinemezdi.",3,
+[("DNA tek zincirli olsaydı oluşan bir hatanın onarılmasının nasıl etkileneceğini nedeniyle açıklayınız.","Çift zincirli DNA'da hatalı bazın karşısındaki zincir doğru bazın ne olması gerektiğini gösterir. Tek zincirde böyle bir karşılık olmadığı için hangi bazın doğru olduğu bilinemezdi.",3,
   "Karşı zincirin kalıp/rehber işlevini belirtip tek zincirde bu bilginin olmayacağını açıklamayan cevap 2 puan; yalnız \"karşı zincir yoktur\" diyen cevap 1 puan."),
- ("Bütün bazlar aynı uzunlukta olmasaydı ve rastgele eşleşseydi DNA'nın görünümünde ne değişirdi?","Basamakların uzunlukları farklı olurdu; zincirler arasındaki uzaklık yer yer değişir, düzgün bir merdiven ya da sarmal görünüm oluşmazdı.",2,
+ ("Adenin ve guanin büyük, timin ve sitozin küçük bazlardır. Bazlar rastgele eşleşseydi DNA'nın görünümünde oluşacak değişikliği yazınız.","Basamakların uzunlukları farklı olurdu; zincirler arasındaki uzaklık yer yer değişir, düzgün bir merdiven ya da sarmal görünüm oluşmazdı.",2,
   "Basamakların düzensizleşeceğini söyleyip zincirler arası uzaklık/biçim bozulmasına değinmeyen cevap 1 puan.")])
 # O15
 o("kavram_iliskisi","kolay",

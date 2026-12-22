@@ -1,613 +1,1020 @@
 {
+ "kademe": "ortaokul",
+ "ders": "Fen Bilimleri",
+ "ders_kod": "fen",
+ "sinif": 5,
  "kazanim": "FB.5.2.1",
- "ad": "Kuvveti büyüklüğü ile operasyonel tanımlama",
+ "ad": "Kuvveti büyüklüğü ile operasyonel tanımlayabilme",
  "sorular": [
   {
    "no": 1,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "ölçüm okuma",
+   "tip": "siniflandirma",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir cisim dinamometreye asılmıştır.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",
+   "kok": "Bir taşınma günü evdekiler farklı işler yapıyor. Komşuları Hale, kimin itme, kimin çekme kuvveti uyguladığını anlamaya çalışıyor. Her kişinin üstünde bir işaret bulunuyor ve hepsi eşyaya elleriyle dokunuyor.\n\n**Çekme kuvveti uygulayan iki kişinin işaretleri hangileridir?**",
    "secenekler": [
-    "4",
-    "10",
-    "60",
-    "6"
+    "Yıldız ve kare",
+    "Yıldız ve üçgen",
+    "Üçgen ve daire",
+    "Daire ve kare"
    ],
-   "cevap": "D",
-   "cozum": "Kırmızı gösterge 6 çizgisindedir: 6 N.",
+   "cevap": "C",
+   "cozum": "Çekmede eşya, kuvveti uygulayan kişiye doğru gelir. Üçgenli kişi çekmeceyi kendine doğru açmakta, daireli kişi bavulu arkasından getirmektedir. Yıldızlı ve kareli kişiler ise eşyanın arkasında durup onu ileri itmektedir.",
    "celdiriciler": {
-    "A": "Gösterge 6'dadır.",
-    "B": "10 ölçüm sınırıdır.",
-    "C": "Bölme değeri 1 N'dir."
+    "A": "İtme ile çekmeyi karıştırır; bu iki kişi eşyayı kendinden uzaklaştırmaktadır.",
+    "B": "Yalnız elin eşyaya değmesine bakar; yıldızlı kişi koltuğu önüne katıp itmektedir.",
+    "D": "Bavul çekmeyi doğru bulur ama kutuyu gövdesinden ileri süren kişiyi de çekiyor sanır."
    },
-   "gorsel": "gorseller/G01.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P01.png",
+   "gorsel_islev": "Kişilerin eşyaya göre duruşu ve hareketi yalnız görselde görülür."
   },
   {
    "no": 2,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "ölçüm karşılaştırma",
+   "tip": "olcum_okuma",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde X ve Y cisimleri özdeş dinamometrelere asılmıştır.\n\n**Buna göre aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Bir depo görevlisi, sandığı çekerken ne kadar kuvvet uyguladığını merak ediyor. Dinamometrenin kancasını sandığa takıp öteki ucundan tutuyor ve sandığı sabit bir hızla sağa doğru çekiyor.\n\n**Görevlinin uyguladığı kuvvetin büyüklüğü kaç N'dir?**",
    "secenekler": [
-    "Y'nin uyguladığı kuvvet X'inkinden 5 N fazladır.",
-    "X'in uyguladığı kuvvet Y'ninkinden büyüktür.",
-    "İki cismin uyguladığı kuvvet eşittir.",
-    "Y'nin uyguladığı kuvvet 3 N'dir."
+    "6",
+    "10",
+    "14",
+    "16"
    ],
-   "cevap": "A",
-   "cozum": "X: 3 N, Y: 8 N; fark 5 N.",
+   "cevap": "C",
+   "cozum": "Ölçekte 10 ile 15 arasında 5 eşit bölme vardır; her bölme 1 N'dir. Kırmızı gösterge 10'dan 4 bölme sonradadır: 10 + 4 = 14. Kuvvetin büyüklüğü 14 N'dir; ölçek yatay dursa da okuma sıfırdan başlar.",
    "celdiriciler": {
-    "B": "X 3 N, Y 8 N'dir.",
-    "C": "Değerler farklıdır.",
-    "D": "3 N X'e aittir."
+    "A": "Bölmeleri sıfırdan değil 20'den geriye doğru sayar; 20 − 14 = 6 bulur.",
+    "B": "Göstergeye en yakın yazılı sayılardan küçüğünü yazar, aradaki dört bölmeyi saymaz.",
+    "D": "15'ten geriye bir bölme gitmek yerine ileriye bir bölme gider."
    },
-   "gorsel": "gorseller/G02.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P02.png",
+   "gorsel_islev": "Göstergenin yeri ve bölmeler yalnız dinamometrenin çiziminde görülür."
   },
   {
    "no": 3,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "bölme değeri",
+   "tip": "arac_secimi",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görseldeki dinamometrenin 0 ile 10 N arasında 20 eşit bölmesi vardır.\n\n**Bu dinamometrenin bir bölmesi kaç N'yi gösterir?**",
+   "kok": "Havaalanında görevli Selim, dolu bavulların tutamağına uygulanan kuvveti ölçecek. Önünde, içindeki yayı görünen üç dinamometre var. Yayların boyu ve cinsi aynı, yalnız kalınlıkları farklıdır.\n\n**Selim'in hangi dinamometreyi seçmesi uygundur ve bunun nedeni nedir?**",
    "secenekler": [
-    "1",
-    "2",
-    "0,5",
-    "20"
+    "Üçgenli; kalın yay, büyük kuvvetle çekilince esnekliğini kolay kaybetmez.",
+    "Yıldızlı; ince yay, büyük kuvvetle çekilince daha az uzar ve bozulmaz.",
+    "Daireli; orta kalınlıktaki yay, her büyüklükteki kuvveti ölçmeye uygundur.",
+    "Yıldızlı; ince yay, bavulun uyguladığı kuvveti azaltıp ölçümü kolaylaştırır."
    ],
-   "cevap": "C",
-   "cozum": "10 N ÷ 20 bölme = 0,5 N.",
+   "cevap": "A",
+   "cozum": "Dolu bavul büyük bir kuvvet uygular. Büyük kuvvetler kalın yaylı dinamometreyle ölçülür; görselde en kalın yay üçgenli dinamometrededir. İnce yay büyük kuvvetle çok fazla uzar ve eski boyuna dönemeyebilir.",
    "celdiriciler": {
-    "A": "10 bölme sanılmış.",
-    "B": "5 bölme sanılmış.",
-    "D": "Bölme sayısı değer sanılmış."
+    "B": "İnce yayın zor uzadığını sanır; ince yay aynı kuvvetle daha çok uzar ve büyük kuvvette bozulabilir.",
+    "C": "Tek dinamometrenin her kuvveti ölçeceğini sanır; yay, ölçülecek kuvvete göre seçilir.",
+    "D": "Yayın kuvveti azalttığını sanır; dinamometre kuvveti değiştirmez, yalnız ölçer."
    },
-   "gorsel": "gorseller/G03.png"
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P03.png",
+   "gorsel_islev": "Yayların kalınlığı yalnız görselde görülür."
   },
   {
    "no": 4,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "ok uzunluğu",
-   "zorluk": "kolay",
+   "tip": "olcum_okuma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde bir kutuya uygulanan iki kuvvet oklarla gösterilmiştir. Okların uzunluğu kuvvetin büyüklüğüyle orantılıdır.\n\n**Buna göre aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Bir spor bilimci, sporcunun parmağıyla uyguladığı kuvveti ölçüyor. Dinamometrenin ölçeği uzun olduğu için yalnız göstergenin bulunduğu bölümün yakından fotoğrafını çekiyor.\n\n**Fotoğraftaki ölçeğe göre ölçülen kuvvet kaç N'dir?**",
    "secenekler": [
-    "F₂, F₁'den büyüktür.",
-    "İki kuvvetin yönü zıttır.",
-    "F₁'in büyüklüğü F₂'ninkinin 2 katıdır.",
-    "İki kuvvetin büyüklüğü eşittir."
+    "6,3",
+    "6,5",
+    "6,6",
+    "7,4"
    ],
    "cevap": "C",
-   "cozum": "F₁ oku F₂ okunun 2 katı uzunluktadır.",
+   "cozum": "6 ile 7 arasında 5 eşit bölme vardır; bir bölme 1 : 5 = 0,2 N'dir. Gösterge 6'dan sonraki 3. çizgidedir: 3 · 0,2 = 0,6. Ölçülen kuvvet 6 + 0,6 = 6,6 N'dir.",
    "celdiriciler": {
-    "A": "F₁ oku daha uzundur.",
-    "B": "İkisi de sağa yönelir.",
-    "D": "Oklar farklı uzunluktadır."
+    "A": "Her bölmeyi 0,1 N sanır; 6 ile 7 arası 10 değil 5 bölmeye ayrılmıştır.",
+    "B": "Göstergeyi iki sayının tam ortasında sanır; ortada bölme çizgisi yoktur.",
+    "D": "Bölmeleri 7'den geriye sayar ama bulduğu 0,4'ü 7'ye ekler."
    },
-   "gorsel": "gorseller/G04.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P04.png",
+   "gorsel_islev": "Bölme sayısı ve göstergenin yeri yalnız fotoğraftaki ölçekten okunur."
   },
   {
    "no": 5,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "etki belirleme",
+   "tip": "temsil",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir oyun hamuruna yukarıdan kuvvet uygulanmadan önceki ve sonraki hâli verilmiştir.\n\n**Kuvvetin hamur üzerindeki etkisi aşağıdakilerden hangisidir?**",
+   "kok": "Animasyon stüdyosunda bir çizer, bir geminin halatına uygulanan kuvveti okla gösterecek. Senaryoda kuvvetin 15 N büyüklüğünde ve sola doğru olduğu yazıyor. Çizer dört ok deniyor.\n\n**Senaryoya uyan ok hangisidir?**",
    "secenekler": [
-    "Hareketini başlatmıştır.",
-    "Yönünü değiştirmiştir.",
-    "Hızını artırmıştır.",
-    "Şeklini değiştirmiştir."
+    "K",
+    "L",
+    "M",
+    "N"
    ],
-   "cevap": "D",
-   "cozum": "Hamur ezilip yassılmıştır; kuvvet şekil değiştirmiştir.",
+   "cevap": "A",
+   "cozum": "Bir kare kenarı 5 N'yi gösterdiğine göre 15 N'lik ok 15 : 5 = 3 kare uzunluğunda olmalıdır. Aynı zamanda sola bakmalıdır. İki koşulu birlikte sağlayan ok K'dir. L ve M'nin yönü, N'nin büyüklüğü uygun değildir.",
    "celdiriciler": {
-    "A": "Hamur yerinde kalmıştır.",
-    "B": "Hamur hareket etmemiştir.",
-    "C": "Hız değişimi yoktur."
+    "B": "Yalnız büyüklüğü denetler; L oku da 3 kare uzunluğundadır ama sağa doğrudur.",
+    "C": "Yalnız uzunluğa bakar; M oku 3 kare uzunluğunda ama aşağı doğrudur.",
+    "D": "Yalnız yönü denetler; N oku sola doğrudur ama 5 kare, yani 25 N'dir."
    },
-   "gorsel": "gorseller/G05.png"
+   "kurgu": "KG7",
+   "gorsel": "gorseller/P05.png",
+   "gorsel_islev": "Okların yönü, uzunluğu ve ölçeği yalnız çizimdedir."
   },
   {
    "no": 6,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "etki belirleme",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "kayit_denetleme",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir tenis topunun rakete çarpmadan önceki ve sonraki hareket yönleri oklarla gösterilmiştir.\n\n**Raketin topa uyguladığı kuvvetin etkisi aşağıdakilerden hangisidir?**",
+   "kok": "Dört öğrenci aynı dolabın kapağını dinamometreyle çekerek açıyor. Her öğrenci kapağı açarken uyguladığı kuvveti deftere farklı biçimde yazıyor. Öğretmen, kuvvetin büyüklüğünü birimiyle birlikte veren kaydı arıyor.\n\n**Öğretmenin aradığı kayıt kimindir?**",
    "secenekler": [
-    "Topun hareket yönünü değiştirmiştir.",
-    "Topu durdurmuştur.",
-    "Topun şeklini kalıcı olarak değiştirmiştir.",
-    "Topa hiç etki etmemiştir."
+    "Oya",
+    "Pelin",
+    "Rıza",
+    "Sarp"
    ],
    "cevap": "A",
-   "cozum": "Top çarpmadan sonra başka yöne gitmiştir.",
+   "cozum": "Kuvvetin büyüklüğü bir sayı ve Newton (N) birimiyle yazılır. Tabloda bu iki parçayı taşıyan kayıt Oya'nın \"8 N\" kaydıdır. Pelin birimi unutmuş, Rıza kuvvet birimi olmayan gramı kullanmış, Sarp ise ölçüm yerine yorum yazmıştır.",
    "celdiriciler": {
-    "B": "Top hareketine devam etmiştir.",
-    "C": "Kalıcı şekil değişimi görülmüyor.",
-    "D": "Yön değişmiştir."
+    "B": "Kuvvetin sayısını yeterli sayar; birim yazılmadığı için kayıt eksiktir.",
+    "C": "Ölçümde gram kullanıldığını sanır; gram kuvvet birimi değildir.",
+    "D": "Karşılaştırma yapan sözü ölçüm sanır; bu kayıtta sayı da birim de yoktur."
    },
-   "gorsel": "gorseller/G06.png"
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P06.png",
+   "gorsel_islev": "Öğrencilerin kayıtları yalnız tabloda yazılıdır."
   },
   {
    "no": 7,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "etki belirleme",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "veri_yorumlama",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde kaleye doğru giden top, kaleci tarafından tutulmaktadır.\n\n**Kalecinin topa uyguladığı kuvvetin etkisi aşağıdakilerden hangisidir?**",
+   "kok": "Bir mutfak aletleri şirketi, kavanoz açacağını deniyor. Açacağın kolunu çeken kuvvet her saniye ölçülüyor. Kapak açıldığı anda kolu çekmek birden kolaylaşıyor.\n\n**Grafiğe göre kapak hangi zaman aralığında ve en çok kaç N'lik kuvvet uygulandıktan sonra açılmıştır?**",
    "secenekler": [
-    "Duran topu harekete geçirmiştir.",
-    "Topun büyüklüğünü değiştirmiştir.",
-    "Hareket eden topu durdurmuştur.",
-    "Topun rengini değiştirmiştir."
+    "0-1. saniyeler arasında, 6 N",
+    "2-3. saniyeler arasında, 18 N",
+    "4-5. saniyeler arasında, 4 N",
+    "3-4. saniyeler arasında, 18 N"
    ],
-   "cevap": "C",
-   "cozum": "Kaleci topu tutarak durdurmuştur.",
+   "cevap": "D",
+   "cozum": "Kuvvet 0'dan 3. saniyeye kadar artıp 18 N olur, sonra 4. saniyede 4 N'ye iner. Kolaylaşma 3. ve 4. saniyeler arasındadır; kapak bu aralıkta açılmıştır. Açılmadan önce uygulanan en büyük kuvvet 18 N'dir.",
    "celdiriciler": {
-    "A": "Top zaten hareket ediyordu.",
-    "B": "Büyüklük değişmez.",
-    "D": "Renk kuvvetle değişmez."
+    "A": "İlk ölçümü açılma anı sanır; bu sırada kuvvet hâlâ artmaktadır.",
+    "B": "En büyük kuvveti doğru okur ama kolaylaşmanın 3. saniyeden sonra başladığını gözden kaçırır.",
+    "C": "Kuvvetin sabit kaldığı bölüme bakar; kapak o sırada çoktan açılmıştır."
    },
-   "gorsel": "gorseller/G07.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P07.png",
+   "gorsel_islev": "Kuvvetin zamanla nasıl değiştiği yalnız grafikte görülür."
   },
   {
    "no": 8,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "etki belirleme",
+   "tip": "siniflandirma",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde duran bir oyuncak arabaya itme kuvveti uygulanmıştır.\n\n**Bu kuvvetin araba üzerindeki etkisi aşağıdakilerden hangisidir?**",
+   "kok": "Bir spor dergisi, \"Kuvvet neyi değiştirir?\" başlıklı sayfaya dört fotoğraf koyacak. Fotoğraflardaki oklar, kuvvet uygulanmadan önceki ve uygulandıktan sonraki hareketi gösteriyor.\n\n**Hangi işaretli fotoğraf, kuvvetin cismin şeklini değiştirdiğini anlatmaktadır?**",
    "secenekler": [
-    "Arabayı durdurmuştur.",
-    "Arabanın şeklini bozmuştur.",
-    "Arabanın kütlesini artırmıştır.",
-    "Duran arabayı harekete geçirmiştir."
+    "Kare",
+    "Yıldız",
+    "Üçgen",
+    "Daire"
    ],
-   "cevap": "D",
-   "cozum": "İtme kuvveti duran arabayı harekete geçirmiştir.",
+   "cevap": "A",
+   "cozum": "Kare işaretli fotoğrafta elin sıktığı hamur yassılmıştır; kuvvet cismin şeklini değiştirmiştir. Yıldızlı fotoğrafta duran top harekete geçer, üçgenlide gelen top durur, dairelide topun yönü değişir.",
    "celdiriciler": {
-    "A": "Araba duruyordu.",
-    "B": "Şekil değişmemiştir.",
-    "C": "Kütle değişmez."
+    "B": "Topun harekete geçmesini şekil değişimi sanır; topun biçimi aynı kalmıştır.",
+    "C": "Topun durdurulmasını şekil değişimi sanır; burada değişen yalnız harekettir.",
+    "D": "Topun yön değiştirmesini şekil değişimi sanır; topun biçimi bozulmamıştır."
    },
-   "gorsel": "gorseller/G08.png"
+   "kurgu": "KG12",
+   "gorsel": "gorseller/P08.png",
+   "gorsel_islev": "Cisimlerin önceki ve sonraki durumu yalnız fotoğraflardadır."
   },
   {
    "no": 9,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "duyarlılık",
+   "tip": "karsilastirma",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde aynı P cismi iki farklı dinamometreyle ölçülmüştür.\n\n**Hangi dinamometreyle yapılan ölçüm daha hassastır ve nedeni nedir?**",
+   "kok": "Bir hayvan barınağında K, L ve M mama torbaları farklı dinamometrelere asılıyor. Gönüllü Ferhat, göstergesi en aşağıda duran dinamometredeki torbanın en büyük kuvveti uyguladığını düşünüyor.\n\n**Ölçeklere göre torbaların uyguladığı kuvvetler büyükten küçüğe nasıl sıralanır?**",
    "secenekler": [
-    "Sağdaki; çünkü ölçüm aralığı daha büyüktür.",
-    "İkisi de aynı hassaslıktadır; çünkü aynı cismi ölçmüşlerdir.",
-    "Soldaki; çünkü bir bölmesi daha küçük değeri gösterir.",
-    "Sağdaki; çünkü göstergesi daha yukarıdadır."
+    "K - L - M",
+    "L - K - M",
+    "M - L - K",
+    "M - K - L"
    ],
    "cevap": "C",
-   "cozum": "Soldaki 0,5 N, sağdaki 2 N bölmelidir; küçük bölmeli olan daha hassastır.",
+   "cozum": "Her dinamometrenin kendi ölçeği okunur: K 4 N, L 6 N, M 10 N. Büyükten küçüğe sıra M, L, K'dir. Göstergenin aşağıda durması tek başına büyük kuvvet demek değildir, çünkü dinamometrelerin ölçüm sınırları farklıdır.",
    "celdiriciler": {
-    "A": "Büyük aralık hassaslığı artırmaz.",
-    "B": "Bölme değerleri farklıdır.",
-    "D": "Gösterge yeri hassaslığı göstermez."
+    "A": "Ferhat gibi yalnız göstergenin yüksekliğine bakar; ölçeklerdeki sayılar farklıdır.",
+    "B": "K ile L'yi doğru sıralar ama M'nin göstergesi yukarıda durduğu için onu en küçük sanır.",
+    "D": "M'nin en büyük olduğunu bulur ama K'nin göstergesi daha aşağıda diye K'yi L'den büyük sanır."
    },
-   "gorsel": "gorseller/G09.png"
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P09.png",
+   "gorsel_islev": "Ölçeklerin sınırları ve göstergelerin yeri yalnız çizimdedir."
   },
   {
    "no": 10,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "ölçüm okuma",
-   "zorluk": "orta",
+   "tip": "hata_bulma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görseldeki dinamometrenin ölçüm aralığı 0-20 N'dir.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",
+   "kok": "Bir bisiklet tamircisi, fren kolunu çeken kuvveti ölçtükten sonra dinamometrenin boşken de sıfırı göstermediğini fark ediyor. Dinamometreyi boş durumda ve kola takılıyken gösteren iki çizim yapıyor.\n\n**Fren kolu gerçekte dinamometreye kaç N'lik kuvvet uygulamıştır?**",
    "secenekler": [
+    "1",
+    "5",
     "6",
-    "12",
-    "14",
-    "10"
+    "7"
    ],
    "cevap": "B",
-   "cozum": "Her bölme 2 N'dir; gösterge 12 N'dedir.",
+   "cozum": "Dinamometre boşken 1 N göstermektedir; bu yüzden her ölçümde değeri 1 N fazla gösterir. Kola takılıyken 6 N okunmuştur. Gerçek kuvvet 6 − 1 = 5 N'dir. Doğru ölçüm için önce sıfır ayarı yapılmalıydı.",
    "celdiriciler": {
-    "A": "Bölme değeri 1 alınmış.",
-    "C": "Bir bölme fazla okunmuş.",
-    "D": "Bir bölme eksik okunmuş."
+    "A": "Boş dinamometrenin gösterdiği değeri yazar; bu değer ölçümdeki hatadır.",
+    "C": "İkinci çizimde okunan değeri doğru sayar, başlangıçtaki kaymayı hesaba katmaz.",
+    "D": "Kaymayı çıkarmak yerine ekler: 6 + 1 = 7."
    },
-   "gorsel": "gorseller/G10.png"
+   "kurgu": "KG6",
+   "gorsel": "gorseller/P10.png",
+   "gorsel_islev": "Boş ve takılı durumda okunan değerler yalnız çizimlerdedir."
   },
   {
    "no": 11,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "araç seçme",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "dy_dizisi",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Tabloda üç dinamometrenin ölçüm aralıkları ve bir bölmesinin değeri verilmiştir. Bir öğrenci yaklaşık 3,5 N gelen bir kalem kutusunu en hassas biçimde ölçmek istiyor.\n\n**Öğrenci hangi dinamometreyi seçmelidir?**",
+   "kok": "Okul radyosunda \"Fende bir dakika\" bölümü için dört cümle hazırlanıyor: \"Kuvvet, cisimleri itme ya da çekmedir.\" \"Dinamometrenin içinde esnek bir yay bulunur.\" \"Kuvvetin büyüklüğü gram ile yazılır.\" \"Bir dinamometre her büyüklükteki kuvveti ölçebilir.\"\n\n**Cümleler sırayla doğru (D) ya da yanlış (Y) olarak işaretlenirse hangi dizi oluşur?**",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "Hiçbiri"
+    "D - Y - Y - D",
+    "D - D - D - Y",
+    "D - D - Y - Y",
+    "Y - D - Y - D"
    ],
-   "cevap": "A",
-   "cozum": "1 numara 0-5 N aralığında ve 0,5 N bölmelidir; 3,5 N'yi en hassas ölçer.",
+   "cevap": "C",
+   "cozum": "İlk iki cümle doğrudur; itme ve çekme kuvvettir, dinamometre esnek yayla çalışır. Üçüncü cümle yanlıştır, birim Newton'dur (N). Dördüncü cümle de yanlıştır; her dinamometrenin bir ölçüm sınırı vardır.",
    "celdiriciler": {
-    "B": "2 daha az hassastır.",
-    "C": "3 en az hassastır.",
-    "D": "1 uygundur."
+    "A": "Yayın esnek olması gerektiğini bilmez ve tek dinamometrenin yeteceğini sanır.",
+    "B": "Gramı kuvvet birimi sanır; kuvvetin birimi Newton'dur (N).",
+    "D": "Kuvveti yalnız çekme sanır ve dinamometrenin ölçüm sınırı olduğunu unutur."
    },
-   "gorsel": "gorseller/G11.png"
+   "kurgu": "KG10"
   },
   {
    "no": 12,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "kuvvet nitelikleri",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "arac_secimi",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Görselde bir sandığa uygulanan kuvvet okla gösterilmiştir.\n\n**Bu kuvvetle ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Bir atölye, uygulanan küçük kuvvet farklarını kolayca gösterecek bir dinamometre istiyor. Bu dinamometreyle en çok 8 N'lik kuvvetler ölçülecek. Atölyenin elinde K ve L yayları var.\n\n**Grafiğe göre hangi yay seçilmelidir ve bunun nedeni nedir?**",
    "secenekler": [
-    "Büyüklüğü 30 kg'dır.",
-    "Büyüklüğü 30 N'dir ve sola doğrudur.",
-    "Yönü sağa doğrudur.",
-    "Kuvvetin yönü yoktur."
+    "K; 8 N'de sınırı aşmaz ve her 1 N'de daha az uzar.",
+    "L; 8 N'de sınırı aşmaz ve her 1 N'de daha çok uzar.",
+    "L; 50 N'ye dayandığı için küçük farkları daha iyi gösterir.",
+    "K; 8 N'de sınırı aşmaz ve her 1 N'de daha çok uzar."
    ],
-   "cevap": "B",
-   "cozum": "Kuvvetin büyüklüğü (30 N) ve yönü (sola) vardır.",
+   "cevap": "D",
+   "cozum": "K yayı 10 N'de 20 cm uzar; her 1 N'de 2 cm eder. L yayı 50 N'de 20 cm uzar; her 1 N'de yarım santimetreden azdır. İki yay da 8 N'ye dayanır ama küçük kuvvet farkları K'de daha büyük uzama olarak görülür.",
    "celdiriciler": {
-    "A": "Kuvvet birimi N'dir.",
-    "C": "Ok sola yönelir.",
-    "D": "Kuvvetin yönü vardır."
+    "A": "Doğru yayı seçer ama gerekçesi terstir; K her 1 N'de 2 cm uzar, bu L'den çoktur.",
+    "B": "Çizginin sağa doğru uzamasını çok uzama sanır; L 50 N'de ancak 20 cm uzar.",
+    "C": "Ölçüm sınırının büyük olmasını duyarlı ölçüm sanır; L'nin göstergesi küçük farklarda az oynar."
    },
-   "gorsel": "gorseller/G12.png"
+   "kurgu": "KG15",
+   "gorsel": "gorseller/P11.png",
+   "gorsel_islev": "Yayların uzama miktarları ve sınırları yalnız grafiktedir."
   },
   {
    "no": 13,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "sıralama",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "hata_bulma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde A, B ve C cisimleri özdeş dinamometrelere asılmıştır.\n\n**Cisimlerin dinamometrelere uyguladığı kuvvetlerin büyükten küçüğe sıralanışı aşağıdakilerden hangisidir?**",
+   "kok": "Üç grup aynı dört eşyayı, sınırları yeterli olan özdeş dinamometrelerle ölçüyor. Öğretmen, sonuçlardan birinin ötekilerle uyuşmadığını görüyor ve o ölçümün yinelenmesini istiyor.\n\n**Tabloya göre hangi ölçüm yinelenmelidir?**",
    "secenekler": [
-    "A, B, C",
-    "B, C, A",
-    "C, A, B",
-    "C, B, A"
+    "2. grubun matara ölçümü",
+    "1. grubun kalemlik ölçümü",
+    "3. grubun sözlük ölçümü",
+    "2. grubun makas ölçümü"
    ],
-   "cevap": "D",
-   "cozum": "C: 9 N, B: 5 N, A: 2 N.",
+   "cevap": "A",
+   "cozum": "Aynı eşyanın üç ölçümü birbirine yakın olmalıdır. Kalemlik 2 - 2,5 - 2, makas 1 - 1 - 1,5, sözlük 12 - 12 - 12,5 N'dir. Matarada iki grup 6 N bulmuşken 2. grup 9 N yazmıştır; bu ölçüm yinelenmelidir.",
    "celdiriciler": {
-    "A": "Sıra ters verilmiş.",
-    "B": "C en büyüktür.",
-    "C": "A en küçüktür."
+    "B": "En küçük değerlerden birini hatalı sanır; kalemlik için üç grup da 2-2,5 N bulmuştur.",
+    "C": "En büyük değeri hatalı sanır; sözlük için üç grup da 12 N'ye yakın değer bulmuştur.",
+    "D": "Aynı sütundaki hatayı öteki satıra taşır; makas için üç değer birbirine yakındır."
    },
-   "gorsel": "gorseller/G13.png"
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P12.png",
+   "gorsel_islev": "Grupların ölçüm sonuçları yalnız tabloda verilir."
   },
   {
    "no": 14,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "neden_sonuc",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci bazı eşyaları dinamometreye asıp ölçtüğü kuvvetleri grafikte gösterdi.\n\n**Grafiğe göre aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Balık halinde çalışan Cahit, ince yaylı küçük dinamometresine çok büyük bir balık kasası asıyor. Kasayı çıkardıktan sonra dinamometrenin boş hâline bakıyor. Yıldızlı görsel kasa asılmadan önceki, üçgenli görsel kasa çıkarıldıktan sonraki durumu gösteriyor.\n\n**Üçgenli görseldeki duruma yol açan olay aşağıdakilerden hangisidir?**",
    "secenekler": [
-    "Kitap en büyük kuvveti uygulamıştır.",
-    "Su şişesinin uyguladığı kuvvet, silginin uyguladığı kuvvetin 10 katıdır.",
-    "Kalem kutusu ile kitabın uyguladığı kuvvetler eşittir.",
-    "Silgi 5 N kuvvet uygulamıştır."
+    "Kasanın uyguladığı kuvvet çok küçük kalmış, yay hiç uzamamıştır.",
+    "Kasa çıkarılınca yaya uygulanan kuvvet artmış, yay biraz daha uzamıştır.",
+    "Yay eski boyuna dönmüş, yalnız göstergenin rengi değişmiştir.",
+    "Kasanın uyguladığı kuvvet yayın sınırını aşmış, yay esnekliğini kaybetmiştir."
    ],
-   "cevap": "B",
-   "cozum": "5 ÷ 0,5 = 10.",
+   "cevap": "D",
+   "cozum": "Yıldızlı görselde yay sık sarımlıdır ve gösterge en üsttedir. Üçgenli görselde kasa olmadığı hâlde sarımlar açık, gösterge aşağıdadır. Yay esnek bir cisimdir ama sınırından büyük bir kuvvetle çekilirse eski boyuna dönemez. Bu dinamometre artık doğru ölçüm yapmaz.",
    "celdiriciler": {
-    "A": "En büyük su şişesidir.",
-    "C": "2 N ve 4 N farklıdır.",
-    "D": "Silgi 0,5 N'dir."
+    "A": "Yayın boyunun değiştiğini gözden kaçırır; yay, kasa çıkarıldıktan sonra bile uzundur.",
+    "B": "Kasa yokken de kuvvetin sürdüğünü sanır; kasa çıkarılınca bu kuvvet ortadan kalkar.",
+    "C": "İki görseli karşılaştırmaz; üçgenli görselde yayın sarımları açılmış, gösterge aşağıda kalmıştır."
    },
-   "gorsel": "gorseller/G14.png"
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P13.png",
+   "gorsel_islev": "Yayın önceki ve sonraki durumu yalnız iki görsel karşılaştırılarak anlaşılır."
   },
   {
    "no": 15,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "birim",
-   "zorluk": "kolay",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "dallanmis_agac",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Fen bilimleri dersinde öğretmen, kuvvetin büyüklüğünün belirli bir birimle ifade edildiğini söyledi.\n\n**Kuvvetin birimi aşağıdakilerden hangisidir?**",
+   "kok": "Bir bilim merkezinin labirentinde ziyaretçiler, duvardaki ifade doğruysa \"D\", yanlışsa \"Y\" yolundan gidiyor. Ziyaretçi Leman her ifadede doğru kararı veriyor.\n\n**Leman labirentten hangi çıkışla ayrılır?**",
    "secenekler": [
-    "Kilogram (kg)",
-    "Metre (m)",
-    "Newton (N)",
-    "Litre (L)"
+    "1. çıkış",
+    "2. çıkış",
+    "3. çıkış",
+    "4. çıkış"
    ],
    "cevap": "C",
-   "cozum": "Kuvvet birimi Newton'dır (N).",
+   "cozum": "İlk ifade yanlıştır; dinamometre sıcaklığı değil kuvvetin büyüklüğünü ölçer, Y yolu izlenir. Sağ kutudaki ifade doğrudur; aynı ölçekte çizilen oklardan uzun olanı daha büyük kuvveti gösterir. D yolu 3. çıkışa götürür.",
    "celdiriciler": {
-    "A": "Kütle birimidir.",
-    "B": "Uzunluk birimidir.",
-    "D": "Hacim birimidir."
-   }
+    "A": "Dinamometrenin sıcaklık ölçtüğünü doğru sayar; dinamometre kuvveti ölçer.",
+    "B": "İlk ifadede yanılıp soldaki yola girer; ilk ifade yanlış olduğundan sağdaki yol izlenmelidir.",
+    "D": "Sağdaki yolu doğru seçer ama ok uzunluğunun büyüklüğü gösterdiğini bilmediği için Y yoluna sapar."
+   },
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P14.png",
+   "gorsel_islev": "Karar verilecek ifadeler yalnız labirent şemasında yazılıdır."
   },
   {
    "no": 16,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçüm hatası",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "oruntu_tahmin",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Görseldeki dinamometreye henüz cisim asılmamıştır.\n\n**Bu dinamometre ile ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Kütüphane kulübü, bir çantaya birer birer özdeş kitap koyuyor ve çantanın dinamometreye uyguladığı kuvveti her seferinde ölçüyor. Sonuçları grafikte gösteriyor. Kulüp, çantaya 6 kitap konunca da ölçüm yapmak istiyor.\n\n**6 kitap için beklenen kuvvet ve seçilmesi gereken dinamometre hangisidir?**",
    "secenekler": [
-    "Ölçüm yapılmadan önce göstergesi 10'a ayarlanmalıdır.",
-    "Gösterge sıfırda olduğu için ölçüme hazırdır.",
-    "Bu dinamometre bozuktur, çünkü bir değer göstermiyor.",
-    "Bu dinamometre yalnızca kütle ölçer."
+    "18 N; ölçüm sınırı 20 N olan",
+    "22 N; ölçüm sınırı 20 N olan",
+    "26 N; ölçüm sınırı 50 N olan",
+    "22 N; ölçüm sınırı 50 N olan"
    ],
-   "cevap": "B",
-   "cozum": "Yüksüz dinamometre sıfırı göstermelidir; bu dinamometre hazırdır.",
+   "cevap": "D",
+   "cozum": "Grafikte boş çanta 4 N, her yeni kitap 3 N daha uygular: 4, 7, 10, 13. 6 kitap için 4 + 6 · 3 = 22 N beklenir. Bu değer 20 N sınırını aşar; ölçüm sınırı 50 N olan dinamometre seçilmelidir.",
    "celdiriciler": {
-    "A": "Başlangıç sıfır olmalıdır.",
-    "C": "Cisim asılmadığında sıfır göstermesi doğrudur.",
-    "D": "Dinamometre kuvvet ölçer."
+    "A": "Yalnız kitapları hesaplar (6 · 3 = 18), boş çantanın uyguladığı 4 N'yi unutur.",
+    "B": "Kuvveti doğru bulur ama 22 N'nin 20 N sınırını aştığını denetlemez.",
+    "C": "3 kitaptaki 13 N'yi ikiye katlar; boş çantanın uyguladığı kuvveti iki kez saymış olur."
    },
-   "gorsel": "gorseller/G24.png"
+   "kurgu": "KG14",
+   "gorsel": "gorseller/P15.png",
+   "gorsel_islev": "Boş çantanın ve her kitabın uyguladığı kuvvet yalnız grafikten bulunur."
   },
   {
    "no": 17,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "ok karşılaştırma",
-   "zorluk": "orta",
+   "tip": "karsilastirma",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görselde bir kutuya farklı zamanlarda uygulanan üç kuvvet oklarla gösterilmiştir.\n\n**Kuvvetler ve okların uzunluğu ile ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Bir köy şenliğinde dört çocuk, ortadaki sandığa bağlı halatları çekiyor. Yukarıdan çekilen fotoğrafta her çocuğun yanında bir işaret bulunuyor. Çocuklar halatı kendilerine doğru çekiyor.\n\n**Yıldızlı çocuğun uyguladığı kuvvetle zıt yönlü kuvveti hangi çocuk uygular?**",
    "secenekler": [
-    "Ok uzunluğu kuvvetin yönünü gösterir; büyüklüğünü göstermez.",
-    "Kuvvetin büyüklüğü arttıkça ok uzunluğu da artar.",
-    "Okların hepsi aynı büyüklükteki kuvveti gösterir.",
-    "Ok kısaldıkça kuvvet büyür."
+    "Üçgenli çocuk",
+    "Kareli çocuk",
+    "Üçgenli ve kareli çocuklar",
+    "Daireli çocuk"
    ],
-   "cevap": "B",
-   "cozum": "5 N, 10 N ve 15 N için oklar uzamaktadır.",
+   "cevap": "D",
+   "cozum": "Kuvvetin büyüklüğü gibi yönü de vardır. Yıldızlı çocuk sandığın solunda durup sola doğru çeker. Sandığın tam karşı tarafında, sağda duran daireli çocuk sağa doğru çeker; bu iki yön birbirine zıttır.",
    "celdiriciler": {
-    "A": "Ok uzunluğu büyüklüğü gösterir.",
-    "C": "Uzunluklar farklıdır.",
-    "D": "İlişki terstir."
+    "A": "Yandaki çocuğu seçer; üçgenli çocuk sandığı yukarı doğru çekmektedir.",
+    "B": "Zıt yönü yalnız farklı yön sanır; kareli çocuk aşağı doğru çekmektedir.",
+    "C": "Birbirine zıt olan öteki iki çocuğu seçer; onlar yıldızlı çocuğa göre zıt yönde değildir."
    },
-   "gorsel": "gorseller/G16.png"
+   "kurgu": "KG2",
+   "gorsel": "gorseller/P16.png",
+   "gorsel_islev": "Çocukların sandığa göre yeri yalnız fotoğrafta görülür."
   },
   {
    "no": 18,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "görselli",
-   "tip": "tablo tamamlama",
-   "zorluk": "orta",
+   "tip": "gorus_degerlendirme",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci bir yaya farklı büyüklükte kuvvetler uygulayıp yayın uzamasını tabloya yazdı.\n\n**Tablodaki soru işaretli yere yazılacak değer kaç cm'dir?**",
+   "kok": "Bir marangoz, aynı tahtayı iki farklı dinamometreye asıyor. Çırağı, \"Göstergeler farklı yükseklikte durduğuna göre tahta iki dinamometreye farklı kuvvet uyguluyor.\" diyor. Marangoz çırağına katılmıyor.\n\n**Marangozun görüşünü destekleyen açıklama hangisidir?**",
    "secenekler": [
-    "3",
-    "4",
-    "6",
-    "2"
+    "İki gösterge de 6 N'yi gösteriyor; yükseklik farkı ölçeklerin farklı olmasındandır.",
+    "Göstergesi aşağıda duran dinamometre daha büyük ölçer; tahta ona 8 N uygulamıştır.",
+    "Ölçüm sınırı büyük olan dinamometre daha doğrudur; ötekinin sonucu sayılmaz.",
+    "İki göstergenin ortası alınmalıdır; tahtanın uyguladığı kuvvet 15 N'dir."
    ],
    "cevap": "A",
-   "cozum": "Her 2 N için 1 cm uzama; 6 N için 3 cm.",
+   "cozum": "Sol ölçek 0-10 N, sağ ölçek 0-20 N arasındadır ve ikisinde de gösterge 6 N'dedir. Tahta aynı olduğundan uyguladığı kuvvet değişmez. Sınırı büyük olan ölçekte 6 çizgisi daha yukarıda olduğu için göstergeler farklı yükseklikte durur.",
    "celdiriciler": {
-    "B": "İki katı alınmış.",
-    "C": "Kuvvet değeri yazılmış.",
-    "D": "Önceki değer tekrar edilmiş."
+    "B": "Ölçekteki sayıya bakmadan yüksekliği okur; gösterge iki ölçekte de 6 çizgisindedir.",
+    "C": "Sınırı büyük olanın her zaman daha doğru ölçtüğünü sanır; 6 N iki dinamometrenin de sınırı içindedir.",
+    "D": "Ölçüm sınırları olan 10 ile 20'nin ortasını alır; göstergelerin okunan değerini kullanmaz."
    },
-   "gorsel": "gorseller/G17.png"
+   "kurgu": "KG18",
+   "gorsel": "gorseller/P17.png",
+   "gorsel_islev": "İki ölçeğin sınırı ve gösterdiği değer yalnız çizimde okunur."
   },
   {
    "no": 19,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "arac_secimi",
+   "zorluk": "zor",
+   "baglam": true,
+   "kok": "Bir oyuncak fabrikasında, tetiği çekmek için gereken kuvvetin 7,5 N olup olmadığı denetlenecek. Mühendis, bu kuvveti ölçüm sınırını aşmadan ve ölçekte tam bir çizgiye denk gelecek biçimde okumak istiyor.\n\n**Tablodaki dinamometrelerden hangisi bu iş için uygundur?**",
+   "secenekler": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "cevap": "B",
+   "cozum": "K'nin ölçüm sınırı 5 N'dir, 7,5 N'yi ölçemez. M'nin çizgileri 7 ve 8'e, N'nin çizgileri 5 ve 10'a denk gelir; 7,5 arada kalır. L'nin sınırı 10 N, bir bölmesi 0,5 N'dir; 7,5 : 0,5 = 15. çizgiye tam denk gelir.",
+   "celdiriciler": {
+    "A": "En küçük bölmeli olanı seçer ama 7,5 N'nin 5 N sınırını aştığını gözden kaçırır.",
+    "C": "Sınırı yeterli bulur ama 1 N'lik bölmelerde 7,5 değerinin çizgiye denk gelmediğini atlar.",
+    "D": "Sınırı en büyük olanı en iyi sanır; 5 N'lik bölmelerde 7,5 iki çizginin arasında kalır."
+   },
+   "kurgu": "KG13",
+   "gorsel": "gorseller/P18.png",
+   "gorsel_islev": "Dinamometrelerin sınırları ve bölme değerleri yalnız tabloda verilir."
+  },
+  {
+   "no": 20,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karsilastirma",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Gökçe aynı paket lastiğini üç kez farklı kuvvetlerle çekiyor. Her çekişte lastiğin bir fotoğrafı alınıyor ve fotoğraflar işaretleniyor. Lastik kopmuyor ve bırakılınca eski boyuna dönüyor.\n\n**Fotoğraflara göre uygulanan kuvvetler büyükten küçüğe nasıl sıralanır?**",
+   "secenekler": [
+    "Daire - yıldız - üçgen",
+    "Yıldız - üçgen - daire",
+    "Üçgen - yıldız - daire",
+    "Daire - üçgen - yıldız"
+   ],
+   "cevap": "A",
+   "cozum": "Esnek bir cisim, daha büyük kuvvetle çekilince daha çok uzar. Lastik en uzun daireli, en kısa üçgenli fotoğraftadır; yıldızlı fotoğrafta ikisinin arasındadır. Kuvvetler de büyükten küçüğe daire, yıldız, üçgen diye sıralanır.",
+   "celdiriciler": {
+    "B": "Fotoğrafların soldan sağa sırasını yazar, lastiğin boylarını karşılaştırmaz.",
+    "C": "Kısa kalan lastiğe daha büyük kuvvet uygulandığını sanır; ilişki terstir.",
+    "D": "En çok uzayanı doğru bulur ama kalan iki fotoğraftaki boyları karıştırır."
+   },
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P19.png",
+   "gorsel_islev": "Lastiğin üç durumdaki boyu yalnız fotoğraflarda görülür."
+  },
+  {
+   "no": 21,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "grafikli",
+   "tip": "karar_verme",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Bir anaokulu, çocuklar için dolap alacak. Çekmeceler 10 N'den küçük bir kuvvetle açılabilmeli, ama kendiliğinden açılmaması için bu kuvvet 5 N'den büyük olmalıdır.\n\n**Grafiğe göre okul hangi dolabı almalıdır?**",
+   "secenekler": [
+    "Plastik dolabı",
+    "Cam dolabı",
+    "Ahşap dolabı",
+    "Metal dolabı"
+   ],
+   "cevap": "D",
+   "cozum": "Aranan değer 5 N'den büyük, 10 N'den küçük olmalıdır. Ahşap 14 N, cam 11 N ile üst sınırı aşar; plastik 4 N ile alt sınırın altındadır. Metal dolabın çekmecesi 9 N ile açılır ve iki koşulu da sağlar.",
+   "celdiriciler": {
+    "A": "En kolay açılanı seçer; 4 N, istenen 5 N'den küçüktür ve çekmece kendiliğinden açılabilir.",
+    "B": "10 N'ye yakın değeri uygun sayar; 11 N, istenen sınırdan büyüktür.",
+    "C": "En büyük kuvveti en güvenli sanır; 14 N çocukların açması için fazladır."
+   },
+   "kurgu": "KG8",
+   "gorsel": "gorseller/P20.png",
+   "gorsel_islev": "Çekmeceleri açan kuvvetler yalnız grafikte verilir."
+  },
+  {
+   "no": 22,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "olcum_okuma",
    "zorluk": "orta",
    "baglam": true,
-   "kok": "Dinamometre ile ilgili şu bilgiler veriliyor:\n\nI. Kuvvetin büyüklüğünü ölçer.\nII. Ölçüm sınırından büyük kuvvetler de güvenle ölçülebilir.\nIII. İçinde esnek bir yay bulunur.\n\n**Bu bilgilerden hangileri doğrudur?**",
+   "kok": "Bir tırmanış salonunda, ipi çeken sporcunun uyguladığı kuvvet, ibreli yuvarlak bir dinamometreyle ölçülüyor. Antrenör, ibrenin gösterdiği değeri çalışma defterine yazacak.\n\n**Antrenör deftere hangi değeri yazmalıdır?**",
+   "secenekler": [
+    "33 N",
+    "34 N",
+    "36 N",
+    "44 N"
+   ],
+   "cevap": "C",
+   "cozum": "30 ile 40 arasında 5 eşit bölme vardır; bir bölme 10 : 5 = 2 N'dir. İbre 30'dan sonraki 3. çizgidedir: 30 + 3 · 2 = 36 N. Her çizgiyi 1 N saymak yanlış sonuca götürür.",
+   "celdiriciler": {
+    "A": "30'dan sonraki 3 çizgiyi 1'er N sayar; bir bölme 2 N'dir.",
+    "B": "30'dan sonra yalnız 2 bölme sayar; ibre üçüncü çizgidedir.",
+    "D": "Bölmeleri 40'tan geriye sayar ama bulduğu 4'ü çıkarmak yerine ekler."
+   },
+   "kurgu": "KG9",
+   "gorsel": "gorseller/P21.png",
+   "gorsel_islev": "İbrenin yeri ve bölme sayısı yalnız çizimdeki kadranda görülür."
+  },
+  {
+   "no": 23,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata_bulma",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "İki kardeş, aynı elmanın dinamometreye uyguladığı kuvveti ölçüyor. Yıldızlı fotoğrafta ablanın, üçgenli fotoğrafta küçük kardeşin ölçümü görülüyor. Dinamometreler özdeş olduğu hâlde küçük kardeş daha küçük bir değer okuyor.\n\n**Küçük kardeşin daha küçük değer okumasının nedeni nedir?**",
+   "secenekler": [
+    "Dinamometreyi ölçüm sırasında ters çevirip tutması",
+    "Elmayı ölçüm sırasında alttan eliyle desteklemesi",
+    "Elmayı kancaya sapından takıp serbest bırakması",
+    "Dinamometreyi ablasından daha yükseğe kaldırması"
+   ],
+   "cevap": "B",
+   "cozum": "İki fotoğraf arasındaki tek fark, üçgenli fotoğrafta elmanın altında duran eldir. El elmayı yukarı doğru ittiğinden elma dinamometreyi daha az çeker ve daha küçük değer okunur. Doğru ölçümde cisim kancada serbest durmalıdır.",
+   "celdiriciler": {
+    "A": "Dinamometrelerin duruşuna bakmaz; iki fotoğrafta da kanca aşağıdadır.",
+    "C": "Ablanın doğru yöntemini hata sanır; küçük kardeş elmayı serbest bırakmamıştır.",
+    "D": "Yüksekliğin ölçümü değiştirdiğini sanır; fotoğraflarda yükseklikler aynıdır."
+   },
+   "kurgu": "KG11",
+   "gorsel": "gorseller/P22.png",
+   "gorsel_islev": "İki ölçümün farkı yalnız fotoğraflar karşılaştırılarak bulunur."
+  },
+  {
+   "no": 24,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "surec_siralama",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Öğretmen, dinamometreyle ölçüm yapmanın dört adımını not kâğıtlarına yazıp mantar panoya karışık olarak tutturuyor. Sınıftan, notları doğru ölçüm sırasına koymasını istiyor.\n\n**Panodaki notların doğru sırası hangisidir?**",
+   "secenekler": [
+    "T - S - R - P",
+    "R - S - T - P",
+    "R - T - S - P",
+    "R - T - P - S"
+   ],
+   "cevap": "C",
+   "cozum": "Önce ölçülecek kuvvete uygun dinamometre seçilir (R). Dinamometre boşken sıfırı gösterdiği denetlenir (T). Sonra cisim kancaya yavaşça asılır (S). Gösterge durunca göz hizasından değer okunur (P).",
+   "celdiriciler": {
+    "A": "Cismi astıktan sonra dinamometre seçer; seçim, ölçülecek kuvvete göre en başta yapılır.",
+    "B": "Sıfırı cisim asılıyken denetler; sıfır denetimi dinamometre boşken yapılır.",
+    "D": "Cismi asmadan değer okur; gösterge ancak cisim asılınca hareket eder."
+   },
+   "kurgu": "KG17",
+   "gorsel": "gorseller/P23.png",
+   "gorsel_islev": "Adımların ne olduğu yalnız panodaki notlarda yazılıdır."
+  },
+  {
+   "no": 25,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Bir yay fabrikası, aynı boyda ve aynı telden sarılmış ince, orta ve kalın üç yayı sınıyor. Her yaya önce 5 N, sonra 20 N kuvvet uygulanıyor. Ölçümler tabloya yazılıyor.\n\n**Tablodaki sonuçlara göre**\nI. 5 N'lik kuvvet en çok ince yayı uzatmıştır.\nII. Kalın yay, 20 N'lik kuvvette esnekliğini korumuştur.\nIII. 20 N'lik kuvvetleri ölçmek için ince yay uygundur.\n\n**ifadelerinden hangileri doğrudur?**",
    "secenekler": [
     "Yalnız I",
     "I ve II",
     "I ve III",
     "II ve III"
    ],
-   "cevap": "C",
-   "cozum": "Dinamometre kuvvet ölçer ve içinde yay vardır; sınırı aşan kuvvet yayı bozar.",
+   "cevap": "B",
+   "cozum": "I doğrudur; 5 N'de ince yay 10 cm, orta yay 4 cm, kalın yay 1 cm uzamıştır. II doğrudur; kalın yay 20 N kaldırılınca eski boyuna dönmüştür. III yanlıştır; ince yay 20 N'den sonra eski boyuna dönmediği için bu kuvveti ölçmeye uygun değildir.",
    "celdiriciler": {
-    "A": "III de doğrudur.",
-    "B": "II yanlıştır.",
-    "D": "II yanlıştır."
-   }
-  },
-  {
-   "no": 20,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "hata bulma",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Dört öğrenci aynı cismin dinamometre ile ölçüm sonucunu tablodaki gibi yazdı.\n\n**Hangi öğrenci ölçüm sonucunu doğru birimle yazmıştır?**",
-   "secenekler": [
-    "Aras",
-    "Cem",
-    "Bade",
-    "Dila"
-   ],
-   "cevap": "C",
-   "cozum": "Dinamometre kuvvet ölçer; birimi N'dir.",
-   "celdiriciler": {
-    "A": "kg kütle birimidir.",
-    "B": "cm uzunluk birimidir.",
-    "D": "m uzunluk birimidir."
+    "A": "Kalın yayın eski boyuna döndüğünü gösteren satırı okumaz; II de doğrudur.",
+    "C": "Çok uzayan yayın her kuvvete uygun olduğunu sanır; ince yay 20 N'den sonra eski boyuna dönmemiştir.",
+    "D": "5 N'deki uzamaları karşılaştırmaz; en büyük uzama 10 cm ile ince yaydadır."
    },
-   "gorsel": "gorseller/G27.png"
-  },
-  {
-   "no": 21,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçüm okuma",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Görseldeki dinamometrenin ölçüm aralığı 0-5 N ve bir bölmesi 0,5 N'dir.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",
-   "secenekler": [
-    "3",
-    "1",
-    "2",
-    "1,5"
-   ],
-   "cevap": "D",
-   "cozum": "Gösterge 3. bölmede: 3 × 0,5 = 1,5 N.",
-   "celdiriciler": {
-    "A": "Bölme sayısı değer sanılmış.",
-    "B": "Bir bölme eksik okunmuş.",
-    "C": "Bir bölme fazla okunmuş."
-   },
-   "gorsel": "gorseller/G28.png"
-  },
-  {
-   "no": 22,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "karşılaştırma",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Görselde aynı T cismi iki farklı anda iki özdeş dinamometreyle ölçülmüştür. Öğretmen iki ölçümden birinde dinamometrenin sıfır ayarının yapılmadığını söyledi.\n\n**Bu durumda aşağıdakilerden hangisi söylenebilir?**",
-   "secenekler": [
-    "Cismin ağırlığı ölçümler arasında değişmiştir.",
-    "İki ölçüm de doğrudur.",
-    "Dinamometreler kuvvet ölçmez.",
-    "Aynı cisim için iki farklı sonuç çıkması ölçümlerden birinin hatalı olduğunu gösterir."
-   ],
-   "cevap": "D",
-   "cozum": "Aynı cisim aynı yerde aynı değeri vermelidir; farklı değer hatalı ölçümü gösterir.",
-   "celdiriciler": {
-    "A": "Aynı cisim aynı yerde değişmez.",
-    "B": "Sonuçlar farklıdır.",
-    "C": "Dinamometre kuvvet ölçer."
-   },
-   "gorsel": "gorseller/G29.png"
-  },
-  {
-   "no": 23,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "tablo tamamlama",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Bir öğrenci üç olayda kuvvetin etkisini tabloya yazacaktır.\n\n**Tablodaki soru işaretli yerlere sırasıyla yazılması gerekenler aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Şekil değiştirir, hareket başlatır, durdurur",
-    "Durdurur, durdurur, durdurur",
-    "Hareket başlatır, şekil değiştirir, hareketin yönünü ve hızını değiştirir",
-    "Hareket başlatmaz, şekil değiştirmez, yön değiştirmez"
-   ],
-   "cevap": "C",
-   "cozum": "Kapı hareket eder, yay şekil değiştirir, topun hareketi değişir.",
-   "celdiriciler": {
-    "A": "Sıra karışmıştır.",
-    "B": "Olaylar farklı etkiler gösterir.",
-    "D": "Kuvvet bu olaylarda etki gösterir."
-   },
-   "gorsel": "gorseller/G23.png"
-  },
-  {
-   "no": 24,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "sınıflandırma",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Ece, bir kapıyı açarken kapıyı itti, bir çekmeceyi açarken çekmeceyi kendine doğru çekti.\n\n**Ece'nin uyguladığı kuvvetler ile ilgili aşağıdakilerden hangisi doğrudur?**",
-   "secenekler": [
-    "Kapıya itme, çekmeceye çekme kuvveti uygulamıştır.",
-    "İkisine de itme kuvveti uygulamıştır.",
-    "İkisine de çekme kuvveti uygulamıştır.",
-    "Kapıya çekme, çekmeceye itme kuvveti uygulamıştır."
-   ],
-   "cevap": "A",
-   "cozum": "Kapı itilir, çekmece çekilir.",
-   "celdiriciler": {
-    "B": "Çekmece çekilmiştir.",
-    "C": "Kapı itilmiştir.",
-    "D": "Sıra ters verilmiştir."
-   }
-  },
-  {
-   "no": 25,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçüm okuma",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Görselde K cismi dinamometreye asılmıştır.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",
-   "secenekler": [
-    "7",
-    "3",
-    "10",
-    "8"
-   ],
-   "cevap": "A",
-   "cozum": "Gösterge 7 çizgisindedir.",
-   "celdiriciler": {
-    "B": "Gösterge ters okunmuş.",
-    "C": "Ölçüm sınırı okunmuş.",
-    "D": "Bir bölme fazla okunmuş."
-   },
-   "gorsel": "gorseller/G18.png"
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P24.png",
+   "gorsel_islev": "Yayların uzaması ve eski boyuna dönüp dönmediği yalnız tabloda verilir."
   },
   {
    "no": 26,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "temsil",
+   "zorluk": "zor",
+   "baglam": true,
+   "kok": "Bir ev eşyası firması, dolabı iten üç işçinin kuvvetlerini aynı ölçekle çizilen oklarla gösteriyor. Dinamometreyle yapılan ölçümde P kuvvetinin büyüklüğü 8 N bulunuyor.\n\n**Aynı ölçeğe göre R ve S kuvvetlerinin büyüklükleri hangisidir?**",
+   "secenekler": [
+    "R: 9 N, S: 12 N",
+    "R: 3 N, S: 6 N",
+    "R: 16 N, S: 24 N",
+    "R: 12 N, S: 24 N"
+   ],
+   "cevap": "D",
+   "cozum": "P oku 2 kare uzunluğundadır ve 8 N'yi gösterir; bir kare 8 : 2 = 4 N'dir. R oku 3 kare olduğundan 3 · 4 = 12 N, S oku 6 kare olduğundan 6 · 4 = 24 N'dir.",
+   "celdiriciler": {
+    "A": "Fazla olan her kareyi 1 N sayar: 8 + 1 = 9 ve 8 + 4 = 12 bulur.",
+    "B": "Okların kare sayısını doğrudan kuvvet olarak yazar; bir kare 1 N değildir.",
+    "C": "R okunu P'nin iki katı sanır; R oku 4 değil 3 kare uzunluğundadır."
+   },
+   "kurgu": "KG14",
+   "gorsel": "gorseller/P25.png",
+   "gorsel_islev": "Okların kaç kare uzunluğunda olduğu yalnız çizimden sayılır."
+  },
+  {
+   "no": 27,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "model_benzetme",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Kurtuluş, kuvveti ölçen bir alet için uygun malzeme arıyor. Dört malzemeye aynı süre kuvvet uyguluyor, sonra kuvveti kaldırıyor. Her satırda malzemenin önceki, kuvvet altındaki ve kuvvet kaldırıldıktan sonraki hâli görülüyor.\n\n**Kurtuluş, ölçme aletinde hangi işaretli malzemeyi kullanmalıdır?**",
+   "secenekler": [
+    "Yıldız; kuvvetle uzamış, kuvvet kalkınca uzun hâlde kalmıştır.",
+    "Daire; kuvvet altında da kuvvet kalkınca da boyu değişmemiştir.",
+    "Kare; kuvvet altında ikiye ayrılmış, kuvvet kalkınca ayrı kalmıştır.",
+    "Üçgen; kuvvetle uzamış, kuvvet kalkınca eski boyuna dönmüştür."
+   ],
+   "cevap": "D",
+   "cozum": "Kuvvet ölçen alette malzeme, kuvvet uygulanınca belirgin biçimde uzamalı ve kuvvet kalkınca eski boyuna dönmelidir. Bu özellik esnekliktir ve üçgenli satırda görülür. Yıldızlı malzeme uzun kalmış, daireli hiç uzamamış, kareli kopmuştur.",
+   "celdiriciler": {
+    "A": "Yalnız uzamayı yeterli sayar; eski hâline dönmeyen malzemeyle ikinci bir ölçüm yapılamaz.",
+    "B": "Değişmeyen malzemeyi sağlam diye seçer; uzamayan malzeme kuvveti göstermez.",
+    "C": "Kopmayı uzama sanır; kopan malzeme ölçmede kullanılamaz."
+   },
+   "kurgu": "KG12",
+   "gorsel": "gorseller/P26.png",
+   "gorsel_islev": "Malzemelerin kuvvet kalkınca nasıl göründüğü yalnız görselde vardır."
+  },
+  {
+   "no": 28,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "karar_verme",
+   "zorluk": "zor",
+   "baglam": true,
+   "kok": "Bir çiftlikte meyve toplayan robotun parmakları, tuttuğu meyveye ayarlanan büyüklükte kuvvet uyguluyor. Kuvvet küçük kalırsa meyve düşüyor, fazla olursa eziliyor. Çiftçi, tablodaki üç meyve için ayarı hiç değiştirmeden aynı kuvveti kullanmak istiyor.\n\n**Robotun ayarlanması gereken kuvvet kaç N olabilir?**",
+   "secenekler": [
+    "2",
+    "4",
+    "6",
+    "9"
+   ],
+   "cevap": "B",
+   "cozum": "Çilek için 1-4 N, domates için 3-8 N, limon için 2-20 N uygundur. Üçüne birden uyan kuvvet en az 3 N, en çok 4 N olmalıdır. Seçeneklerdeki değerlerden yalnız 4 N bu aralıktadır.",
+   "celdiriciler": {
+    "A": "Yalnız limonun ve çileğin alt sınırına bakar; 2 N'de domates düşer.",
+    "C": "Domates ile limona uyar; 6 N, çileğin en çok 4 N olan sınırını aşar ve çilek ezilir.",
+    "D": "Yalnız limona uygun bir değer seçer; 9 N'de çilek de domates de ezilir."
+   },
+   "kurgu": "KG13",
+   "gorsel": "gorseller/P27.png",
+   "gorsel_islev": "Meyvelerin alt ve üst kuvvet sınırları yalnız tabloda verilir."
+  },
+  {
+   "no": 29,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karsilastirma",
    "zorluk": "kolay",
    "baglam": true,
-   "kok": "Kuvvetin cisimler üzerindeki etkileri ile ilgili şunlar veriliyor:\n\nI. Duran cismi harekete geçirebilir.\nII. Hareket eden cismi durdurabilir.\nIII. Cismin şeklini değiştirebilir.\n\n**Bunlardan hangileri doğrudur?**",
+   "kok": "Bir jimnastik salonunda üç sporcu, birbirinin aynısı üç trambolinin ortasında kımıldamadan duruyor. Trambolinlerin esnek örtüleri farklı miktarda çöküyor.\n\n**Örtüsüne en küçük kuvveti uygulayan sporcu hangi işaretli trambolindedir?**",
+   "secenekler": [
+    "Yıldızlı trambolinde",
+    "Daireli trambolinde",
+    "Üçgenli trambolinde",
+    "Yıldızlı ve daireli trambolinlerde"
+   ],
+   "cevap": "B",
+   "cozum": "Örtüler özdeş olduğu için daha büyük kuvvet örtüyü daha çok çökertir. Görselde en az çöken örtü daireli trambolindedir; oradaki sporcu en küçük kuvveti uygular. En büyük kuvvet ise üçgenli trambolindedir.",
+   "celdiriciler": {
+    "A": "Soldaki ilk sporcuyu seçer; onun örtüsü daireli trambolindekinden daha çok çökmüştür.",
+    "C": "En çok çöken örtüye en küçük kuvvetin uygulandığını sanır; ilişki terstir.",
+    "D": "Yalnız üçgenli trambolinin farkını görür; kalan iki örtünün çökmesi eşit değildir."
+   },
+   "kurgu": "KG3",
+   "gorsel": "gorseller/P28.png",
+   "gorsel_islev": "Örtülerin ne kadar çöktüğü yalnız görselde görülür."
+  },
+  {
+   "no": 30,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "karsilastirma",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Bir halı mağazasında dört rulonun dinamometreye uyguladığı kuvvet ölçülüyor. Görevli, dört sonucu aynı ölçeğin üzerine harflerle işaretliyor. Müşteri, uyguladıkları kuvvetlerin farkı 3 N olan iki ruloyu istiyor.\n\n**Müşterinin istediği iki rulo hangileridir?**",
+   "secenekler": [
+    "K ve L",
+    "L ve M",
+    "M ve P",
+    "K ve M"
+   ],
+   "cevap": "A",
+   "cozum": "Ölçekten K 2 N, L 5 N, M 6 N, P 10 N okunur. K ile L'nin farkı 5 − 2 = 3 N'dir. L ile M arasında 1 N, K ile M ve M ile P arasında 4 N fark vardır.",
+   "celdiriciler": {
+    "B": "Yan yana duran işaretleri seçer; 6 − 5 = 1 N'dir.",
+    "C": "İki işaret arasındaki boş çizgileri sayar ve 3 bulur; fark 10 − 6 = 4 N'dir.",
+    "D": "2 ile 6'nın arasında kalan üç sayıyı sayar; oysa fark 6 − 2 = 4 N'dir."
+   },
+   "kurgu": "KG1",
+   "gorsel": "gorseller/P29.png",
+   "gorsel_islev": "Ruloların kuvvet değerleri yalnız ölçekteki işaretlerden okunur."
+  },
+  {
+   "no": 31,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "deney_tasarimi",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "İki öğrenci grubu, aynı oyuncak kamyonu masanın üzerinde çekerek uyguladıkları kuvveti ölçüyor. Kamyonlar okların gösterdiği yönde ilerliyor. Yıldızlı grubun göstergesi rahatça hareket ederken üçgenli grubun göstergesi gövdeye sürtünüp takılıyor.\n\n**Üçgenli grubun düzgün bir ölçüm yapması için neyi değiştirmesi gerekir?**",
+   "secenekler": [
+    "Dinamometreyi, kamyonu çektiği doğrultuda düz tutmalıdır.",
+    "Dinamometreyi, kamyonun yanına koyup kancasını boş bırakmalıdır.",
+    "Dinamometrenin kancasını, kamyon yerine masaya takmalıdır.",
+    "Dinamometreyi, ölçüm sürerken sağa sola hızla sallamalıdır."
+   ],
+   "cevap": "A",
+   "cozum": "Yıldızlı grubun dinamometresi kamyonun çekildiği doğrultudadır; yay düzgün uzar. Üçgenli grubun dinamometresi çekme yönüne göre eğri durduğundan yay gövdeye sürtünür ve gösterge takılır. Dinamometre, uygulanan kuvvetin doğrultusunda düz tutulmalıdır.",
+   "celdiriciler": {
+    "B": "Dinamometrenin kuvveti kendiliğinden ölçtüğünü sanır; kanca kamyona takılı olmalıdır.",
+    "C": "Kuvvetin hangi cisme uygulandığını karıştırır; ölçülen, kamyonu çeken kuvvettir.",
+    "D": "Sallamanın takılmayı çözeceğini sanır; gösterge sallanırken değer okunamaz."
+   },
+   "kurgu": "KG11",
+   "gorsel": "gorseller/P30.png",
+   "gorsel_islev": "Dinamometrelerin çekme yönüne göre duruşu yalnız görselde görülür."
+  },
+  {
+   "no": 32,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "tablolu",
+   "tip": "hipotez_sinama",
+   "zorluk": "zor",
+   "baglam": true,
+   "kok": "Bir araştırma kulübünde Nehir, \"Boyutu büyük olan cisim dinamometreye her zaman daha büyük kuvvet uygular.\" diyor. Kulüp dört cismin uzunluğunu ve dinamometreye uyguladığı kuvveti ölçüyor.\n\n**Hangi iki cismin karşılaştırılması Nehir'in görüşünü çürütür?**",
+   "secenekler": [
+    "Kaşık ile çekiç",
+    "Strafor levha ile çekiç",
+    "Strafor levha ile tahta kalas",
+    "Kaşık ile tahta kalas"
+   ],
+   "cevap": "B",
+   "cozum": "\"Her zaman\" diyen bir görüşü tek bir ters örnek çürütür. Strafor levha 60 cm, çekiç 30 cm'dir; ama levha 1 N, çekiç 7 N uygular. Büyük olan cisim daha küçük kuvvet uyguladığı için görüş yanlıştır. Öteki çiftlerde uzun olan daha büyük kuvvet uygular.",
+   "celdiriciler": {
+    "A": "Uzun olan çekiç daha büyük kuvvet uygular; bu çift görüşle uyuşur, onu çürütmez.",
+    "C": "Uzun olan kalas daha büyük kuvvet uygular; bu çift de görüşle uyuşur.",
+    "D": "En küçükle en büyüğü seçer; uzun olan kalas yine daha büyük kuvvet uygulamıştır."
+   },
+   "kurgu": "KG10",
+   "gorsel": "gorseller/P31.png",
+   "gorsel_islev": "Cisimlerin boyu ve uyguladıkları kuvvetler yalnız tabloda verilir."
+  },
+  {
+   "no": 33,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "görselli",
+   "tip": "hata_bulma",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Defterine \"Masa, 30 N büyüklüğünde bir kuvvetle doğuya itiliyor.\" yazan Yonca, bu kuvveti kareli kâğıtta bir okla gösteriyor. Sıra arkadaşı, çizimin cümleye uymadığını söylüyor.\n\n**Yonca çizimini nasıl düzeltmelidir?**",
+   "secenekler": [
+    "Oku sağa çevirip 2 kare uzunluğunda çizmelidir.",
+    "Oku sağa çevirip 3 kare uzunluğunda çizmelidir.",
+    "Okun yönünü koruyup 3 kare uzunluğunda çizmelidir.",
+    "Okun yönünü koruyup 30 kare uzunluğunda çizmelidir."
+   ],
+   "cevap": "B",
+   "cozum": "Ölçekte bir kare kenarı 10 N'dir; 30 N için ok 3 kare uzunluğunda olmalıdır. Doğu sağ taraftadır, ok ise sola doğru çizilmiştir. Yonca hem yönü sağa çevirmeli hem uzunluğu 2 kareden 3 kareye çıkarmalıdır.",
+   "celdiriciler": {
+    "A": "Yalnız yönü düzeltir; 2 kare 20 N'yi gösterir.",
+    "C": "Yalnız büyüklüğü düzeltir; ok hâlâ batıyı gösterir.",
+    "D": "Bir kareyi 1 N sanır; çizimde bir kare kenarı 10 N'yi gösterir."
+   },
+   "kurgu": "KG4",
+   "gorsel": "gorseller/P32.png",
+   "gorsel_islev": "Okun yönü, uzunluğu ve ölçek yalnız çizimde verilir."
+  },
+  {
+   "no": 34,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "olcum_okuma",
+   "zorluk": "zor",
+   "baglam": true,
+   "kok": "Bir kuyumcunun eski dinamometresinde yalnız 0 ve 30 sayıları okunuyor, aradakiler silinmiş. İki sayı arasında 15 eşit bölme var. Kuyumcu bir kasa asınca gösterge 0'dan sonraki 9. çizgide duruyor.\n\n**Kasanın dinamometreye uyguladığı kuvvet kaç N'dir?**",
+   "secenekler": [
+    "4,5",
+    "9",
+    "12",
+    "18"
+   ],
+   "cevap": "D",
+   "cozum": "0 ile 30 N arası 15 eşit bölmedir; bir bölme 30 : 15 = 2 N'dir. Gösterge 9. çizgide olduğundan kuvvet 9 · 2 = 18 N'dir. 30'dan geriye 6 bölme gidilirse de 30 − 12 = 18 N bulunur.",
+   "celdiriciler": {
+    "A": "Bir bölmeyi 15 : 30 = 0,5 N bulur; bölme işlemini ters kurar.",
+    "B": "Çizgi sayısını doğrudan kuvvet olarak yazar; bir bölme 1 N değildir.",
+    "C": "Göstergeden 30'a kadar kalan 6 bölmeyi sayar: 6 · 2 = 12; bunu 30'dan çıkarmayı unutur."
+   },
+   "kurgu": "KG6"
+  },
+  {
+   "no": 35,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "tanim",
+   "zorluk": "kolay",
+   "baglam": false,
+   "kok": "Kuvvet, büyüklüğü ölçülebilen bir niceliktir.\n\n**Kuvvetin ölçüldüğü araç ve kuvvetin birimi hangisinde birlikte doğru verilmiştir?**",
+   "secenekler": [
+    "Dinamometre - kilogram (kg)",
+    "Eşit kollu terazi - Newton (N)",
+    "Dinamometre - Newton (N)",
+    "Termometre - derece (°C)"
+   ],
+   "cevap": "C",
+   "cozum": "Kuvvetin büyüklüğü dinamometreyle ölçülür ve Newton (N) birimiyle yazılır. Eşit kollu terazi kütleyi ölçer, kütlenin birimi kilogramdır. Termometre ise sıcaklığı ölçer.",
+   "celdiriciler": {
+    "A": "Aracı doğru bulur ama kütle birimini kuvvet birimi sanır.",
+    "B": "Birimi doğru bulur ama kütle ölçen aracı seçer.",
+    "D": "Sıcaklığın aracını ve birimini kuvvetinkiyle karıştırır."
+   },
+   "kurgu": "KG8"
+  },
+  {
+   "no": 36,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "gorus_degerlendirme",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Yeni gelen bir öğrenci, \"Kuvvet gözle görülmüyor; o zaman büyüklüğünü kimse bilemez.\" diyor. Sınıf arkadaşları, kuvvetin büyüklüğünün nasıl belirlendiğini anlatarak ona yanıt vermek istiyor.\n\n**Öğrenciye verilecek en uygun yanıt hangisidir?**",
+   "secenekler": [
+    "Kuvveti uygulayan kişiye ne kadar yorulduğu sorulur ve büyüklüğü çok ya da az diye yazılır.",
+    "Kuvvetin uygulandığı cismin boyuna bakılır ve büyüklüğü cm ile yazılır.",
+    "Kuvvetin uygulandığı süreye bakılır ve büyüklüğü saniye ile yazılır.",
+    "Kuvvetin dinamometredeki yayı ne kadar uzattığına bakılır ve büyüklüğü N ile yazılır."
+   ],
+   "cevap": "D",
+   "cozum": "Kuvvetin kendisi görülmez ama etkisi görülür. Dinamometrede kuvvet yayı uzatır; gösterge bu uzamayı N cinsinden bir sayıya çevirir. Böylece kuvvet, dinamometreyle ölçülen ve Newton ile yazılan bir büyüklük olarak tanımlanır.",
+   "celdiriciler": {
+    "A": "Kişiden kişiye değişen duyguyu ölçüm sanır; ölçüm için araç ve birim gerekir.",
+    "B": "Cismin uzunluğunu kuvvet sanır; cm uzunluk birimidir.",
+    "C": "Kuvvetin süresini büyüklüğü sanır; saniye zaman birimidir."
+   },
+   "kurgu": "KG9"
+  },
+  {
+   "no": 37,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "olumsuz_kok",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Bir ailenin pazar günü şöyle geçiyor: Anne salıncağı ileri doğru sallıyor, dede kuyudan ipe bağlı kovayı yukarı alıyor, çocuk uçurtmasının ipine asılıyor, baba halının ucundan tutup onu kendine doğru sürüklüyor.\n\n**Aile üyelerinden hangisinin uyguladığı kuvvet çekme <u>değildir</u>?**",
+   "secenekler": [
+    "Dedenin kovanın ipine uyguladığı",
+    "Annenin salıncağa uyguladığı",
+    "Çocuğun uçurtmanın ipine uyguladığı",
+    "Babanın halıya uyguladığı"
+   ],
+   "cevap": "B",
+   "cozum": "İtmede cisim, kuvveti uygulayandan uzaklaştırılır; çekmede ona doğru getirilir. Anne salıncağı kendinden uzağa, ileri doğru ittiği için onun kuvveti çekme değil itmedir. Kova, uçurtma ipi ve halı ise kuvveti uygulayan kişiye doğru çekilir.",
+   "celdiriciler": {
+    "A": "Yukarı doğru uygulanan kuvveti itme sanır; ip, dedeye doğru çekilmektedir.",
+    "C": "İpin havada olmasına bakar; çocuk ipi kendine doğru çekmektedir.",
+    "D": "Halının yerde kaymasını itme sanır; halı babaya doğru gelmektedir."
+   },
+   "kurgu": "KG8"
+  },
+  {
+   "no": 38,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "varsayim",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok": "Merakı bitmeyen Batu, bozuk bir dinamometrenin yayını çıkarıp yerine aynı boyda, uzamayan bir demir çubuk takıyor. Sonra kancaya önce bir anahtarlık, ardından dolu bir su şişesi asıyor.\n\n**Batu'nun ölçümlerinde gösterge nasıl davranır?**",
+   "secenekler": [
+    "İki ölçümde de sıfırın yanında kalır.",
+    "İki ölçümde de en alt çizgiye iner.",
+    "Anahtarlıkta şişedekinden daha aşağı iner.",
+    "Şişede anahtarlıktakinden daha aşağı iner."
+   ],
+   "cevap": "A",
+   "cozum": "Dinamometrede göstergeyi hareket ettiren, yayın uzamasıdır. Demir çubuk bu kuvvetlerle gözle görülür biçimde uzamadığı için gösterge iki ölçümde de yerinde kalır. Bu yüzden dinamometrede esnek bir yay kullanılır.",
+   "celdiriciler": {
+    "B": "Demirin sert olmasını büyük kuvvet sanır; uzamayan çubuk göstergeyi aşağı taşımaz.",
+    "C": "Küçük kuvvetin çubuğu daha çok uzatacağını sanır; çubuk ikisinde de uzamaz.",
+    "D": "Yaylı dinamometredeki davranışı bekler; burada uzayacak esnek parça yoktur."
+   },
+   "kurgu": "KG5"
+  },
+  {
+   "no": 39,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "kolay",
+   "baglam": true,
+   "kok": "Trafik müzesindeki bir panoda, bozulan arabayı iten iki kişinin fotoğrafı ve altında kuvvetle ilgili üç bilgi bulunuyor.\n\n**Panoda yazan**\nI. Kuvvetin bir büyüklüğü vardır.\nII. Kuvvetin bir yönü vardır.\nIII. Kuvvet yalnızca hareket eden cisimlere uygulanabilir.\n\n**bilgilerinden hangileri doğrudur?**",
+   "secenekler": [
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "cevap": "B",
+   "cozum": "I doğrudur; kuvvetin büyüklüğü dinamometreyle ölçülür. II doğrudur; kuvvet sağa, sola, yukarı ya da başka bir yöne doğru uygulanır. III yanlıştır; duran bir araba ya da duvar da itilebilir.",
+   "celdiriciler": {
+    "A": "Kuvvetin ölçülebilen bir büyüklüğü olduğunu unutur; I de doğrudur.",
+    "C": "Duran cisme kuvvet uygulanamayacağını sanır; duran araba da itilebilir.",
+    "D": "Üçüncü bilgiyi denetlemeden kabul eder; duran bir duvara da kuvvet uygulanabilir."
+   },
+   "kurgu": "KG18"
+  },
+  {
+   "no": 40,
+   "kazanim": "FB.5.2.1",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "öncüllü",
+   "tip": "oncullu",
+   "zorluk": "zor",
+   "baglam": true,
+   "kok": "Bir turizm firması, sınırı 20 N olan bir dinamometreyle çantaları denetliyor. Bir çanta asılınca gösterge en alt çizgiye dayanıyor. Görevli kayda \"Çantanın uyguladığı kuvvet tam 20 N'dir.\" yazıyor.\n\n**Bu ölçümle ilgili**\nI. Çantanın uyguladığı kuvvet 20 N'den büyük olabilir.\nII. Ölçüm, sınırı daha büyük bir dinamometreyle yinelenmelidir.\nIII. Çanta çıkarılınca göstergenin sıfıra dönüp dönmediğine bakılmalıdır.\n\n**değerlendirmelerinden hangileri uygundur?**",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -615,575 +1022,253 @@
     "I, II ve III"
    ],
    "cevap": "D",
-   "cozum": "Kuvvet hareket başlatır, durdurur, yön ve hız değiştirir, şekil değiştirir.",
+   "cozum": "I uygundur; gösterge en alttan öteye gidemediğinden kuvvet 20 N'den büyük olabilir. II uygundur; sınırı büyük bir dinamometre gerçek değeri gösterir. III uygundur; sınırı aşılan yay esnekliğini kaybetmiş olabilir, bu durumda boşken sıfırı göstermez.",
    "celdiriciler": {
-    "A": "II ve III de doğrudur.",
-    "B": "III de doğrudur.",
-    "C": "I de doğrudur."
-   }
-  },
-  {
-   "no": 27,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "kuvvet nitelikleri",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Görselde bir oyuncak arabaya aynı anda uygulanan K ve L kuvvetleri gösterilmiştir.\n\n**K ve L kuvvetleri ile ilgili aşağıdakilerden hangisi doğrudur?**",
-   "secenekler": [
-    "Büyüklükleri ve yönleri aynıdır.",
-    "Büyüklükleri eşit, yönleri zıttır.",
-    "K'nin büyüklüğü L'ninkinden fazladır.",
-    "İkisinin de yönü sağa doğrudur."
-   ],
-   "cevap": "B",
-   "cozum": "Oklar eşit uzunlukta ve zıt yönlüdür.",
-   "celdiriciler": {
-    "A": "Yönler zıttır.",
-    "C": "Oklar eşit uzunluktadır.",
-    "D": "L sola yönelir."
+    "A": "Kuşkuyu görür ama ne yapılacağını düşünmez; ölçüm yinelenmeli ve yay denetlenmelidir.",
+    "B": "Yayın zarar görmüş olabileceğini unutur; sınırı aşılan yay eski boyuna dönmeyebilir.",
+    "C": "Göstergenin dayandığı değeri kesin sonuç sanır; gösterge daha aşağı inemediği için kuvvet daha büyük olabilir."
    },
-   "gorsel": "gorseller/G20.png"
-  },
-  {
-   "no": 28,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Grafikte bir dinamometrenin yayına asılan cisimlerin ağırlığı ile yayın uzama miktarı arasındaki ilişki verilmiştir.\n\n**Grafiğe göre yaya 6 N ağırlığında bir cisim asıldığında yay kaç cm uzar?**",
-   "secenekler": [
-    "3",
-    "6",
-    "2",
-    "12"
-   ],
-   "cevap": "A",
-   "cozum": "6 N'de uzama 3 cm'dir.",
-   "celdiriciler": {
-    "B": "Ağırlık uzama sanılmış.",
-    "C": "Bir önceki değer okunmuş.",
-    "D": "İki katı alınmış."
-   },
-   "gorsel": "gorseller/G21.png"
-  },
-  {
-   "no": 29,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "eşitlik",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Görselde M ve N cisimleri özdeş dinamometrelere asılmıştır.\n\n**Buna göre aşağıdakilerden hangisi kesinlikle söylenebilir?**",
-   "secenekler": [
-    "M ve N cisimleri aynı maddeden yapılmıştır.",
-    "M ve N cisimlerinin hacimleri eşittir.",
-    "M cismi N'den daha büyük kuvvet uygular.",
-    "M ve N cisimlerinin dinamometreye uyguladığı kuvvetler eşittir."
-   ],
-   "cevap": "D",
-   "cozum": "İki dinamometre de 6 N gösteriyor; kuvvetler eşittir.",
-   "celdiriciler": {
-    "A": "Madde türü ölçümden anlaşılmaz.",
-    "B": "Hacim ölçümden anlaşılmaz.",
-    "C": "Değerler eşittir."
-   },
-   "gorsel": "gorseller/G22.png"
-  },
-  {
-   "no": 30,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "sınır aşımı",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Görseldeki dinamometre 0-10 N aralığında ölçüm yapar ve şu an 9 N göstermektedir. Öğrenci, cismin altına 5 N ağırlığında bir cisim daha asmak istiyor.\n\n**Öğretmenin öğrenciye vereceği en doğru uyarı aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Toplam 14 N olur, bu dinamometre ile rahatça ölçebilirsin.",
-    "Dinamometre ağırlığı ölçmez, kütleyi ölçer.",
-    "Toplam 14 N, ölçüm sınırını aşar; yay bozulabilir, daha büyük aralıklı dinamometre kullanmalısın.",
-    "İkinci cismi asarsan dinamometre daha az değer gösterir."
-   ],
-   "cevap": "C",
-   "cozum": "9 + 5 = 14 N > 10 N; sınır aşılır.",
-   "celdiriciler": {
-    "A": "Sınır 10 N'dir.",
-    "B": "Dinamometre kuvvet ölçer.",
-    "D": "Değer artar."
-   },
-   "gorsel": "gorseller/G25.png"
-  },
-  {
-   "no": 31,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "kuvvet nitelikleri",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Görselde yerde duran bir kutuya yukarı yönde F kuvveti uygulanmaktadır.\n\n**F kuvvetinin özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?**",
-   "secenekler": [
-    "Bir çekme kuvvetidir ve yönü yukarıdır.",
-    "Bir itme kuvvetidir ve yönü aşağıdır.",
-    "Kuvvetin yönü yoktur.",
-    "Kuvvetin büyüklüğü kg ile ölçülür."
-   ],
-   "cevap": "A",
-   "cozum": "Kutu yukarı doğru çekilmektedir.",
-   "celdiriciler": {
-    "B": "Ok yukarı yönlüdür.",
-    "C": "Kuvvetin yönü vardır.",
-    "D": "Birim N'dir."
-   },
-   "gorsel": "gorseller/G26.png"
-  },
-  {
-   "no": 32,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçüm okuma",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Bir öğrenci U cismini görseldeki dinamometreyle ölçtü. Sonra aynı cisimden özdeş bir tane daha alıp ikisini birlikte astı.\n\n**İkinci ölçümde dinamometrenin göstereceği değer ve yapılması gereken aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "12 N olur; ölçüm sınırı aşıldığı için daha büyük aralıklı dinamometre kullanılmalıdır.",
-    "12 N olur; aynı dinamometreyle güvenle ölçülür.",
-    "6 N olur; değişmez.",
-    "3 N olur; azalır."
-   ],
-   "cevap": "A",
-   "cozum": "6 + 6 = 12 N > 10 N.",
-   "celdiriciler": {
-    "B": "Sınır 10 N'dir.",
-    "C": "İki cisim daha fazla kuvvet uygular.",
-    "D": "Kuvvet artar."
-   },
-   "gorsel": "gorseller/G30.png"
-  },
-  {
-   "no": 33,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "etki belirleme",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Görselde tenis topu rakete çarpıp geri dönmektedir. Çarpma anında topun bir süre basıklaştığı da görülmüştür.\n\n**Raketin topa uyguladığı kuvvetin etkileri aşağıdakilerin hangisinde birlikte verilmiştir?**",
-   "secenekler": [
-    "Yalnızca durdurma",
-    "Yalnızca hareket başlatma",
-    "Hareketin yönünü değiştirme ve şekil değiştirme",
-    "Kütleyi artırma ve hacmi büyütme"
-   ],
-   "cevap": "C",
-   "cozum": "Top basıklaşmış (şekil) ve geri dönmüştür (yön).",
-   "celdiriciler": {
-    "A": "Top geri dönmüştür.",
-    "B": "Top zaten hareket ediyordu.",
-    "D": "Kütle değişmez."
-   },
-   "gorsel": "gorseller/G31.png"
-  },
-  {
-   "no": 34,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "ölçme yöntemi",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Deniz, dinamometreyle ölçüm yaparken dinamometreyi eğik tuttu ve cismi asar asmaz değeri okudu.\n\n**Deniz'in daha doğru ölçüm yapması için yapması gerekenler aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Dinamometreyi yatay tutmalıdır.",
-    "Dinamometreyi dik tutmalı ve gösterge durduktan sonra değeri okumalıdır.",
-    "Cismi sallayarak okumalıdır.",
-    "Değeri ölçümden önce okumalıdır."
-   ],
-   "cevap": "B",
-   "cozum": "Dinamometre dik tutulmalı, gösterge sabitlenince okunmalıdır.",
-   "celdiriciler": {
-    "A": "Yatay tutmak yanlış ölçüm verir.",
-    "C": "Sallamak değeri bozar.",
-    "D": "Ölçüm cisim asıldıktan sonra yapılır."
-   }
-  },
-  {
-   "no": 35,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "kavram tanımlama",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok": "Öğretmen, “Cisimleri itme ya da çekme etkisine ne ad verilir?” diye sordu.\n\n**Öğretmenin sorusunun cevabı aşağıdakilerden hangisidir?**",
-   "secenekler": [
-    "Kütle",
-    "Hacim",
-    "Sıcaklık",
-    "Kuvvet"
-   ],
-   "cevap": "D",
-   "cozum": "İtme ya da çekme etkisine kuvvet denir.",
-   "celdiriciler": {
-    "A": "Kütle madde miktarıdır.",
-    "B": "Hacim kapladığı yerdir.",
-    "C": "Sıcaklık farklı bir niceliktir."
-   }
-  },
-  {
-   "no": 36,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Bir öğrenci kuvvet ile ilgili şunları söylüyor:\n\nI. Kuvvet yalnızca cisimleri hareket ettirir.\nII. Kuvvetin büyüklüğü ve yönü vardır.\nIII. Kuvvetin büyüklüğü dinamometre ile ölçülür.\n\n**Öğrencinin söylediklerinden hangileri doğrudur?**",
-   "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "I ve III",
-    "II ve III"
-   ],
-   "cevap": "D",
-   "cozum": "Kuvvet hareket ettirmenin yanında durdurur, yön ve şekil değiştirir.",
-   "celdiriciler": {
-    "A": "I yanlıştır.",
-    "B": "I yanlıştır.",
-    "C": "I yanlıştır."
-   }
-  },
-  {
-   "no": 37,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "uzun şıklı yorum",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Bir öğrenci 0-10 N aralığında ölçüm yapan dinamometreyle bir sırt çantasını ölçmek istiyor. Çantayı astığında gösterge en alt çizgiye vurdu ve yay geri dönmedi.\n\n**Bu durumu ve öğrencinin yapması gerekeni en doğru açıklayan seçenek hangisidir?**",
-   "secenekler": [
-    "Çantanın uyguladığı kuvvet 10 N'den büyüktür; yay esnekliğini kaybetmiştir. Öğrenci daha büyük ölçüm aralıklı bir dinamometre kullanmalıdır.",
-    "Çanta çok hafiftir; dinamometre doğru ölçüm yapmıştır. Öğrenci aynı dinamometreyle ölçmeye devam etmelidir.",
-    "Dinamometre kütle ölçtüğü için çantayı ölçemez; öğrenci terazi kullanmalıdır.",
-    "Gösterge en altta olduğu için çanta tam 10 N'dir; yay bozulmamıştır."
-   ],
-   "cevap": "A",
-   "cozum": "Kuvvet ölçüm sınırını aşmış, yay bozulmuştur.",
-   "celdiriciler": {
-    "B": "Gösterge sınıra dayanmıştır.",
-    "C": "Dinamometre kuvvet ölçer.",
-    "D": "Yay geri dönmediyse bozulmuştur ve kuvvet sınırdan büyüktür."
-   }
-  },
-  {
-   "no": 38,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "uzun şıklı",
-   "tip": "uzun şıklı yorum",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Sınıfta dört öğrenci kuvvet ile ilgili birer cümle söyledi.\n\n**Hangi öğrencinin söylediği bilimsel olarak doğrudur?**",
-   "secenekler": [
-    "Kuvvetin büyüklüğünü belirtmek için sayı ve birim birlikte kullanılır; örneğin 15 N.",
-    "Kuvvetin yalnızca büyüklüğü vardır; hangi yöne uygulandığının önemi yoktur.",
-    "Dinamometrede bölme sayısı ne kadar fazlaysa cisim o kadar ağırdır.",
-    "Kuvvet bir cismin içinde saklanan madde miktarıdır ve kilogramla ölçülür."
-   ],
-   "cevap": "A",
-   "cozum": "Kuvvet sayı ve N birimiyle ifade edilir.",
-   "celdiriciler": {
-    "B": "Kuvvetin yönü vardır.",
-    "C": "Bölme sayısı ağırlığı göstermez.",
-    "D": "Bu kütlenin tanımıdır."
-   }
-  },
-  {
-   "no": 39,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "sayısal çıkarım",
-   "zorluk": "zor",
-   "baglam": true,
-   "kok": "Bir dinamometrenin 0-20 N arasında 40 eşit bölmesi vardır. Bir cisim asıldığında gösterge 0'dan itibaren 13. bölme çizgisinde durdu.\n\n**Cismin dinamometreye uyguladığı kuvvet kaç N'dir?**",
-   "secenekler": [
-    "13",
-    "6,5",
-    "26",
-    "3,25"
-   ],
-   "cevap": "B",
-   "cozum": "Bir bölme 20 ÷ 40 = 0,5 N; 13 × 0,5 = 6,5 N.",
-   "celdiriciler": {
-    "A": "Bölme sayısı değer sanılmış.",
-    "C": "Bölme değeri 2 alınmış.",
-    "D": "Bölme değeri 0,25 alınmış."
-   }
-  },
-  {
-   "no": 40,
-   "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "karar verme",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok": "Bir markette yaklaşık 30 N ağırlığındaki karpuzlar tartılacaktır. Elde 0-5 N, 0-10 N ve 0-50 N aralıklı üç dinamometre vardır.\n\n**Karpuzları ölçmek için hangi dinamometre kullanılmalıdır?**",
-   "secenekler": [
-    "0-50 N",
-    "0-5 N",
-    "0-10 N",
-    "Üçü de kullanılabilir."
-   ],
-   "cevap": "A",
-   "cozum": "30 N'yi yalnızca 0-50 N aralıklı dinamometre ölçebilir.",
-   "celdiriciler": {
-    "B": "Sınır aşılır.",
-    "C": "Sınır aşılır.",
-    "D": "Küçük olanlar bozulur."
-   }
+   "kurgu": "KG11"
   },
   {
    "no": 41,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "tahmin",
-   "zorluk": "orta",
+   "tip": "karsilastirma",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir dinamometreye 2 N'lik bir cisim asıldığında yay 1 cm uzuyor.\n\n**Aynı dinamometreye 8 N'lik bir cisim asılırsa yay yaklaşık kaç cm uzar? (Ölçüm sınırı aşılmamaktadır.)**",
+   "kok": "Bir akvaryumcu, içinde su bulunan kovayı dinamometreye asınca 9 N okuyor. Kovaya birbirinin aynısı 4 süs taşı bırakıyor ve kovadan su taşmıyor. Gösterge bu kez 17 N'yi gösteriyor.\n\n**Bir süs taşı, dinamometrenin gösterdiği değeri kaç N artırmıştır?**",
    "secenekler": [
-    "8",
-    "16",
+    "2",
     "4",
-    "2"
+    "4,25",
+    "8"
    ],
-   "cevap": "C",
-   "cozum": "Her 2 N için 1 cm; 8 N için 4 cm.",
+   "cevap": "A",
+   "cozum": "Taşlar konunca değer 9 N'den 17 N'ye çıkmıştır; artış 17 − 9 = 8 N'dir. Taşlar özdeş olduğundan bir taşın payı 8 : 4 = 2 N'dir. 17'yi doğrudan 4'e bölmek, kova ile suyun uyguladığı kuvveti de taşlara vermek olur.",
    "celdiriciler": {
-    "A": "Kuvvet uzama sanılmış.",
-    "B": "İki katı alınmış.",
-    "D": "Yarısı alınmış."
-   }
+    "B": "Taş sayısını kuvvet sanır; 4, kovaya bırakılan taşların sayısıdır.",
+    "C": "Kovanın ilk değerini çıkarmadan böler: 17 : 4 = 4,25.",
+    "D": "Dört taşın birlikte yaptığı artışı yazar, bir taş için bölmeyi unutur."
+   },
+   "kurgu": "KG6"
   },
   {
    "no": 42,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "neden-sonuç",
-   "zorluk": "orta",
+   "tip": "deney_tasarimi",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Dinamometrenin içinde esnek bir yay bulunur.\n\n**Dinamometrede yay kullanılmasının nedeni aşağıdakilerden hangisidir?**",
+   "kok": "Bir öğrenci, \"Yayın kalınlığı, uzama miktarını etkiler mi?\" sorusunu araştırıyor. Elinde aynı cins telden, farklı boy ve kalınlıkta yaylar ile 2 N ve 5 N'lik kuvvet uygulayan cisimler var. Adil bir deney için yalnız bir özelliği farklı iki düzenek kuracak.\n\n**Öğrenci hangi iki düzeneği karşılaştırmalıdır?**",
    "secenekler": [
-    "Yay, dinamometreyi daha ağır yapar.",
-    "Yay, uygulanan kuvvet arttıkça daha çok uzar ve kuvvet kaldırılınca eski hâline döner.",
-    "Yay, cismin kütlesini artırır.",
-    "Yay, kuvvet uygulanınca kısalır ve geri dönmez."
+    "10 cm'lik ince yay ve 20 cm'lik kalın yay; ikisinde de 2 N",
+    "10 cm'lik ince yay ve 10 cm'lik kalın yay; ikisinde de 2 N",
+    "10 cm'lik ince yayda 2 N, 10 cm'lik kalın yayda 5 N",
+    "10 cm'lik iki ince yay; birinde 2 N, ötekinde 5 N"
    ],
    "cevap": "B",
-   "cozum": "Esnek yayın uzaması kuvvetle orantılıdır ve yay eski hâline döner.",
+   "cozum": "Araştırılan özellik kalınlık olduğu için yalnız kalınlık farklı olmalı, yayın boyu ve uygulanan kuvvet aynı kalmalıdır. Bu koşulu, aynı boydaki ince ve kalın yaya 2 N uygulanan çift sağlar. Öteki çiftlerde ya başka bir özellik de değişir ya da kalınlık hiç değişmez.",
    "celdiriciler": {
-    "A": "Ağırlık amacıyla kullanılmaz.",
-    "C": "Kütle değişmez.",
-    "D": "Esnek yay geri döner."
-   }
+    "A": "Kalınlıkla birlikte yayın boyunu da değiştirir; uzama farkının nedeni anlaşılmaz.",
+    "C": "Kalınlıkla birlikte kuvveti de değiştirir; fark kuvvetten de gelebilir.",
+    "D": "Kuvvetin etkisini araştırır; yayların kalınlığı aynı olduğundan sorusuna yanıt alamaz."
+   },
+   "kurgu": "KG11"
   },
   {
    "no": 43,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "öncüllü",
-   "tip": "öncüllü yargı",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "neden_sonuc",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Dinamometre ile doğru ölçüm için şu kurallar veriliyor:\n\nI. Ölçümden önce gösterge sıfıra ayarlanmalıdır.\nII. Ölçülecek kuvvet ölçüm sınırını aşmamalıdır.\nIII. Dinamometre yatay tutulmalıdır.\n\n**Bu kurallardan hangileri doğrudur?**",
+   "kok": "Eski bir köyde halat çekme yarışını izleyen iki kişi, kazanan takımın kuvvetini farklı anlatıyor. Biri \"On boğa kadar güçlü çektiler.\", öteki \"Rüzgâr gibi çektiler.\" diyor. Köyün öğretmeni, kuvvetlerin her yerde aynı birimle yazılması gerektiğini söylüyor.\n\n**Öğretmenin bu görüşünün en güçlü gerekçesi hangisidir?**",
    "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "I ve III",
-    "II ve III"
+    "Ortak birim kullanılırsa farklı yerlerde ölçülen kuvvetler karşılaştırılabilir.",
+    "Ortak birim kullanılırsa uygulanan kuvvetin büyüklüğü kendiliğinden artar.",
+    "Ortak birim kullanılırsa kuvveti ölçmek için araca gerek kalmaz.",
+    "Ortak birim kullanılırsa bütün takımlar eşit kuvvet uygulamış sayılır."
    ],
-   "cevap": "B",
-   "cozum": "Sıfır ayarı ve sınırı aşmamak gerekir; dinamometre dik tutulur.",
+   "cevap": "A",
+   "cozum": "\"Boğa kadar\" ya da \"rüzgâr gibi\" sözleri herkese göre değişir; bunlarla iki yarış karşılaştırılamaz. Kuvvetler dinamometreyle ölçülüp Newton (N) ile yazılırsa başka yerdeki ölçümlerle karşılaştırılabilir. Birim, kuvvetin büyüklüğünü değiştirmez.",
    "celdiriciler": {
-    "A": "II de doğrudur.",
-    "C": "III yanlıştır.",
-    "D": "III yanlıştır."
-   }
+    "B": "Birimin kuvveti değiştirdiğini sanır; birim yalnız ölçümün nasıl yazılacağını belirler.",
+    "C": "Birim ile aracı karıştırır; Newton cinsinden değer yine dinamometreyle bulunur.",
+    "D": "Aynı birimin aynı değer demek olduğunu sanır; sayılar farklı olabilir."
+   },
+   "kurgu": "KG17"
   },
   {
    "no": 44,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "kuvvet nitelikleri",
-   "zorluk": "kolay",
+   "tip": "hipotez_sinama",
+   "zorluk": "zor",
    "baglam": true,
-   "kok": "Ali bir masayı sağa doğru 40 N büyüklüğünde kuvvetle itiyor.\n\n**Ali'nin uyguladığı kuvvetin büyüklüğü ve yönü aşağıdakilerin hangisinde doğru verilmiştir?**",
+   "kok": "Bir tartışmada Gamze, \"Bir cisme kuvvet uygulanırsa o cisim mutlaka harekete geçer.\" diyor. Arkadaşları, yanıldığını göstermek için günlük yaşamdan bir örnek arıyor.\n\n**Hangi örnek Gamze'nin düşüncesini çürütür?**",
    "secenekler": [
-    "40 kg, sağa",
-    "40 N, sola",
-    "40 N, sağa",
-    "40 m, yukarı"
+    "Kaleci, topa vurur ve top sahanın ortasına gider.",
+    "Çocuk duvarı bütün gücüyle iter, duvar yerinde durur.",
+    "Rüzgâr, duran yaprağı iter ve yaprak sürüklenir.",
+    "Market arabası, kimse dokunmadığı için yerinde durur."
    ],
-   "cevap": "C",
-   "cozum": "Büyüklük 40 N, yön sağadır.",
+   "cevap": "B",
+   "cozum": "Gamze'nin düşüncesini çürütmek için kuvvet uygulandığı hâlde hareket etmeyen bir cisim gerekir. Çocuk duvara kuvvet uygular ama duvar yerinden oynamaz. Top ve yaprak örnekleri düşünceye uyar; market arabası örneğinde ise itme ya da çekme yoktur.",
    "celdiriciler": {
-    "A": "Birim yanlıştır.",
-    "B": "Yön yanlıştır.",
-    "D": "Birim ve yön yanlıştır."
-   }
+    "A": "Kuvvetin harekete geçirdiği bir örnek verir; bu durum düşünceyle uyuşur.",
+    "C": "Yine harekete geçen bir cisim seçer; bu örnek düşünceyi destekler.",
+    "D": "Kuvvet uygulanmayan bir cismi seçer; düşünce, kuvvet uygulanan cisimlerle ilgilidir."
+   },
+   "kurgu": "KG10"
   },
   {
    "no": 45,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "ölçüm okuma",
-   "zorluk": "orta",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "eksik_bilgi",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Görseldeki dinamometreye bir cisim asılmış ve gösterge görseldeki gibi durmuştur. Öğrenci değeri “7 N” olarak kaydetti.\n\n**Öğrencinin kaydıyla ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Bir film setinde sahne sorumlusu, yardımcısına telsizle sesleniyor: \"Dekordaki kapıya 25 N'lik kuvvet uygula!\" Yardımcı, kapıyı itecek mi çekecek mi, hangi tarafa hareket ettirecek, bilemiyor.\n\n**Yardımcının işi doğru yapması için kuvvetle ilgili hangi bilgi eksiktir?**",
    "secenekler": [
-    "Doğrudur; gösterge 7 N'yi göstermektedir.",
-    "Yanlıştır; gösterge 3 N'yi göstermektedir.",
-    "Yanlıştır; gösterge 10 N'yi göstermektedir.",
-    "Yanlıştır; dinamometre kg cinsinden ölçer."
+    "Kuvvetin birimi",
+    "Kuvvetin büyüklüğü",
+    "Kuvvetin yönü",
+    "Kuvveti ölçen araç"
    ],
-   "cevap": "B",
-   "cozum": "Ölçek üstten sıfırdan başlar; gösterge 3 N'dedir. Öğrenci ölçeği alttan okumuştur.",
+   "cevap": "C",
+   "cozum": "Sahne sorumlusu kuvvetin büyüklüğünü (25) ve birimini (N) söylemiştir. Yardımcı ise kapıyı hangi tarafa hareket ettireceğini bilmemektedir. Kuvveti tam anlatmak için büyüklüğün yanında yönü de belirtilmelidir.",
    "celdiriciler": {
-    "A": "Gösterge yukarıdan 3. çizgidedir.",
-    "C": "10 ölçüm sınırıdır.",
-    "D": "Birim N'dir."
+    "A": "Cümlede N yazıldığını gözden kaçırır; birim verilmiştir.",
+    "B": "25 sayısının büyüklüğü bildirdiğini gözden kaçırır; büyüklük verilmiştir.",
+    "D": "Ölçme aracını, kuvvetin özelliği sanır; araç yazılsa da kapının ne tarafa gideceği bilinmez."
    },
-   "gorsel": "gorseller/G15.png"
+   "kurgu": "KG9"
   },
   {
    "no": 46,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "karar_verme",
    "zorluk": "zor",
    "baglam": true,
-   "kok": "Bir öğrenci boş sayılabilecek kadar hafif bir çantaya özdeş kitaplar koyup her seferinde çantayı dinamometreyle ölçtü ve sonuçları grafikte gösterdi.\n\n**Grafiğe göre çantada 5 kitap olsaydı ve öğrencinin elinde 0-20 N, 0-50 N aralıklı iki dinamometre bulunsaydı ölçüm sonucu ve seçilecek dinamometre ne olurdu?**",
+   "kok": "Bir gezi grubu, ölçüm sınırı 20 N olan dinamometreye bir file asıyor. Boş file 2 N'lik kuvvet uyguluyor. Fileye konacak her portakal paketi, okunan değeri 5 N artırıyor.\n\n**Dinamometrenin sınırı aşılmadan fileye en çok kaç paket konabilir?**",
    "secenekler": [
-    "30 N; 0-20 N aralıklı",
-    "24 N; 0-20 N aralıklı",
-    "36 N; 0-50 N aralıklı",
-    "30 N; 0-50 N aralıklı"
+    "2",
+    "3",
+    "4",
+    "10"
    ],
-   "cevap": "D",
-   "cozum": "Her kitap 6 N; 5 kitap 30 N. 0-20 N yetmez.",
+   "cevap": "B",
+   "cozum": "File 2 N uygular; paketler için 20 − 2 = 18 N kalır. 3 paket 3 · 5 = 15 N ekler, toplam 17 N olur ve sınır aşılmaz. 4 pakette toplam 22 N olur ve 20 N'lik sınır aşılır.",
    "celdiriciler": {
-    "A": "Sınır aşılır.",
-    "B": "Her kitap 6 N ekler.",
-    "C": "Bir kitap fazla eklenmiş."
+    "A": "İki pakette 12 N bulup durur; bir paket daha konunca 17 N olur ve sınır aşılmaz.",
+    "C": "Boş filenin 2 N'sini unutur: 20 : 5 = 4 bulur, oysa toplam 22 N olur.",
+    "D": "Paketin yerine filenin değerini kullanır: 20 : 2 = 10 bulur."
    },
-   "gorsel": "gorseller/G32.png"
+   "kurgu": "KG13"
   },
   {
    "no": 47,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "grafikli",
-   "tip": "grafik okuma",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "tanim",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Grafikte X ve Y yaylarına uygulanan kuvvet ile yayların uzama miktarları verilmiştir. Bu yaylardan biri dinamometre yapımında kullanılacaktır.\n\n**Daha küçük kuvvetleri daha kolay fark ettiren yay ve nedeni aşağıdakilerden hangisidir?**",
+   "kok": "Edebiyat ve fen öğretmenleri aynı sözcüğün iki ayrı anlamını konuşuyor. \"Kuvvet\" sözcüğü günlük dilde başka, fen dersinde başka anlamda kullanılabiliyor.\n\n**Hangi cümlede \"kuvvet\" fen dersindeki anlamıyla kullanılmıştır?**",
    "secenekler": [
-    "X; aynı kuvvette daha az uzar.",
-    "Y; aynı kuvvette daha çok uzar.",
-    "X; grafiği daha aşağıdadır.",
-    "İkisi aynıdır; aynı kuvvetler uygulanmıştır."
+    "Kapıyı açmak için kola küçük bir kuvvet uyguladı.",
+    "Dedemin hafızası bu yaşta bile çok kuvvetli.",
+    "Bu ilacın kuvveti ağrıyı hemen dindirdi.",
+    "Yazarın kalemi çok kuvvetli, herkes onu okuyor."
    ],
-   "cevap": "B",
-   "cozum": "Y yayı aynı kuvvette iki kat uzar; küçük kuvvet farkları daha belirgin görünür.",
+   "cevap": "A",
+   "cozum": "Fen dersinde kuvvet, bir cismi itme ya da çekmedir. Kapının kolu itilir ya da çekilir; bu etki dinamometreyle ölçülebilir. Hafıza, ilaç ve yazarlıkla ilgili cümlelerde ise \"güçlü, etkili\" anlamı vardır.",
    "celdiriciler": {
-    "A": "Az uzayan yay küçük kuvvetleri zor gösterir.",
-    "C": "Aşağıda olması daha az uzadığını gösterir.",
-    "D": "Uzamalar farklıdır."
+    "B": "İyi hatırlamayı kuvvet sanır; burada itme ya da çekme yoktur.",
+    "C": "İlacın etkisini kuvvet sanır; bir cisim itilip çekilmemektedir.",
+    "D": "Yazma becerisini kuvvet sanır; sözcük mecaz anlamdadır."
    },
-   "gorsel": "gorseller/G33.png"
+   "kurgu": "KG12"
   },
   {
    "no": 48,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "görselli",
-   "tip": "duyarlılık",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "bağlam",
+   "tip": "surec_siralama",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Görselde aynı K cismi iki farklı dinamometreyle ölçülmüştür. 1. dinamometrenin aralığı 0-5 N, 2. dinamometrenin aralığı 0-10 N'dir.\n\n**Ölçümlerle ilgili aşağıdakilerden hangisi doğrudur?**",
+   "kok": "Bir balıkçı teknesinde Tarık, ağa uygulanan kuvveti ölçüyor. Tekne sallandığı için gösterge sürekli oynuyor. Tarık arka arkaya üç değer okuyor: 24 N, 31 N ve 25 N. Hava durgunlaşınca iki ölçüm daha yapıyor ve ikisinde de 25 N okuyor.\n\n**Tarık defterine ne yazarsa ölçümünü en güvenilir biçimde bildirmiş olur?**",
    "secenekler": [
-    "İki ölçüm de doğrudur; dinamometre büyüdükçe cisim ağırlaşır.",
-    "Ölçümlerden biri hatalıdır; aynı cisim iki dinamometrede aynı değeri göstermelidir.",
-    "Ölçüm aralığı büyük olan dinamometre her zaman daha doğru ölçer.",
-    "K cisminin uyguladığı kuvvet 7,5 N'dir; iki değer toplanmalıdır."
+    "31 N; en büyük değer, kuvvetin en doğru ölçülen değeridir.",
+    "24 N; ilk okunan değer, sonrakilerden daha güvenilirdir.",
+    "25 N; gösterge durgunken yapılan ölçümler birbirini tutmuştur.",
+    "80 N; üç değerin toplamı, ağa uygulanan bütün kuvveti verir."
    ],
-   "cevap": "B",
-   "cozum": "1. dinamometre 2,5 N, 2. dinamometre 5 N gösteriyor; aynı cisim için farklı değer hatalı ölçümdür.",
+   "cevap": "C",
+   "cozum": "Değer, gösterge durduktan sonra okunmalıdır. Hava durgunken yapılan iki ölçüm de 25 N'dir ve birbirini tutar. 31 N, göstergenin oynadığı anda okunmuştur. Aynı kuvvet yinelenerek ölçüldüğü için değerler toplanmaz.",
    "celdiriciler": {
-    "A": "Cisim değişmez.",
-    "C": "Aralık doğruluğu belirlemez.",
-    "D": "Değerler toplanmaz."
+    "A": "Büyük sayıyı doğru sayar; bu değer tekne sallanırken okunmuştur ve ötekilere uymaz.",
+    "B": "İlk ölçümü üstün tutar; o sırada gösterge oynamaktaydı.",
+    "D": "Aynı kuvvetin yinelenen ölçümlerini toplar; ölçümü yinelemek kuvveti artırmaz."
    },
-   "gorsel": "gorseller/G34.png"
+   "kurgu": "KG15"
   },
   {
    "no": 49,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
-   "kalip": "bağlam",
-   "tip": "varsayım (olsaydı)",
-   "zorluk": "zor",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
+   "kalip": "uzun şıklı",
+   "tip": "arac_secimi",
+   "zorluk": "orta",
    "baglam": true,
-   "kok": "Bir öğrenci, “Dinamometrenin içindeki yay yerine uzamayan sert bir çubuk olsaydı ne olurdu?” diye sordu.\n\n**Bu sorunun en doğru cevabı aşağıdakilerden hangisidir?**",
+   "kok": "Bir fuarda iki dinamometre tanıtılıyor. Birincisi eczanelerde küçük kutuları, ikincisi limanlarda dolu çuvalları ölçmek için üretilmiş. Ziyaretçi, iki dinamometrenin içindeki yayların neden aynı olmadığını soruyor.\n\n**Firma görevlisinin vereceği doğru yanıt hangisidir?**",
    "secenekler": [
-    "Dinamometre daha hassas ölçüm yapardı.",
-    "Dinamometre kütleyi ölçmeye başlardı.",
-    "Gösterge her cisimde en alta inerdi.",
-    "Farklı kuvvetler göstergeyi hareket ettiremez, ölçüm yapılamazdı."
+    "Çuvallar büyük kuvvet uygular; limandakinin yayı daha ince yapılmıştır.",
+    "Kutular küçük kuvvet uygular; eczanedekinin yayı daha kalın yapılmıştır.",
+    "Çuvallar büyük kuvvet uygular; limandakinin yayı daha kalın yapılmıştır.",
+    "Kutular küçük yer kaplar; eczanedekinin yayı uzamayacak biçimde yapılmıştır."
    ],
-   "cevap": "D",
-   "cozum": "Dinamometre yayın uzamasıyla çalışır; uzamayan çubukta gösterge hareket etmez.",
+   "cevap": "C",
+   "cozum": "Dinamometrenin yayı, ölçülecek kuvvete göre seçilir. Dolu çuvalın uyguladığı büyük kuvvet için kalın, zor uzayan bir yay gerekir. Küçük kutular için ise küçük kuvvetle de belirgin uzayan ince bir yay uygundur.",
    "celdiriciler": {
-    "A": "Uzama olmadan ölçüm olmaz.",
-    "B": "Dinamometre kütle ölçmez.",
-    "C": "Çubuk uzamaz, gösterge kıpırdamaz."
-   }
+    "A": "İnce yayın daha dayanıklı olduğunu sanır; ince yay büyük kuvvette esnekliğini kaybedebilir.",
+    "B": "Kalın yayın küçük kuvvetle de kolay uzadığını sanır; gösterge neredeyse hiç oynamaz.",
+    "D": "Yayın uzamasını gereksiz sanır; uzamayan yayla hiçbir kuvvet ölçülemez."
+   },
+   "kurgu": "KG17"
   },
   {
    "no": 50,
    "kazanim": "FB.5.2.1",
-   "kaynak": "özgün (FeWrite, Maarif tarzı)",
+   "kaynak": "özgün (FeWrite, Maarif tarzı, v2)",
    "kalip": "bağlam",
-   "tip": "ilişki kurma",
-   "zorluk": "zor",
+   "tip": "temsil",
+   "zorluk": "kolay",
    "baglam": true,
-   "kok": "Bir dinamometreye 4 N'lik cisim asıldığında yay 2 cm, başka bir cisim asıldığında 5 cm uzadı.\n\n**İkinci cismin uyguladığı kuvvet kaç N'dir?**",
+   "kok": "Telefonda konuşan Defne, bahçedeki ölçümünü şöyle anlatıyor: \"Kovayı, on iki Newton büyüklüğünde bir kuvvetle yukarı doğru çektim.\" Arkadaşı bu ölçümü defterine en kısa biçimde yazmak istiyor.\n\n**Arkadaşının yazması gereken doğru not hangisidir?**",
    "secenekler": [
-    "10",
-    "5",
-    "8",
-    "20"
+    "12 kg, yukarı",
+    "12 N, aşağı",
+    "12 m, yukarı",
+    "12 N, yukarı"
    ],
-   "cevap": "A",
-   "cozum": "1 cm uzama 2 N'ye karşılık gelir; 5 cm için 10 N.",
+   "cevap": "D",
+   "cozum": "Defne kuvvetin büyüklüğünü on iki Newton, yönünü yukarı olarak bildirmiştir. Newton'un kısaltması N olduğundan kısa not \"12 N, yukarı\" olmalıdır. kg kütlenin, m uzunluğun birimidir.",
    "celdiriciler": {
-    "B": "Uzama kuvvet sanılmış.",
-    "C": "İki katı alınmış.",
-    "D": "Dört katı alınmış."
-   }
+    "A": "Newton yerine kütle birimini yazar; Newton'un kısaltması N'dir.",
+    "B": "Kovanın aşağıda durmasına bakar; kuvvet yukarı doğru uygulanmıştır.",
+    "C": "Kovanın çıktığı yolu düşünüp uzunluk birimi yazar; ölçülen, kuvvettir."
+   },
+   "kurgu": "KG7"
   }
  ]
 }

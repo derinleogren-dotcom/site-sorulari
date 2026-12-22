@@ -1,110 +1,773 @@
-KOD="FB.5.2.1"; AD="Kuvveti büyüklüğü ile operasyonel tanımlama"
-import sys,os; sys.path.insert(0,os.path.join(os.path.dirname(__file__),"../../_arac")); from ciz import *
-def etki_resim(tur):
+KOD="FB.5.2.1"; AD="Kuvveti büyüklüğü ile operasyonel tanımlayabilme"
+import sys,os,re; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../_arac"))
+from ciz import *
+from matplotlib.patches import FancyBboxPatch, Ellipse, Polygon, Arc
+_SIRA=["Yalnız I","Yalnız II","Yalnız III","I ve II","I ve III","II ve III","I, II ve III"]
+def _anahtar(v):
+    if v in _SIRA: return _SIRA.index(v)
+    m=re.search(r"\d[\d ]*(?:,\d+)?",v)
+    return float(m.group(0).replace(" ","").replace(",",".")) if m else v
+def Q(tip,kalip,kurgu,z,k,dogru,cel,coz,g=None,islev=None,sira=False,baglam=True):
+    """dogru: doğru şık; cel: [(çeldirici, gerekçe) x3]; sira=True: şıklar küçükten büyüğe / öncül sırasıyla sabit"""
+    c=[(dogru,None)]+list(cel)
+    if sira: c.sort(key=lambda t:_anahtar(t[0]))
+    d=dict(tip=tip,kalip=kalip,kurgu=kurgu,z=z,k=k.strip(),s=[a for a,_ in c],cel=[b for _,b in c],coz=coz,baglam=baglam)
+    if sira: d["sira"]=True; d["dogru"]=dogru
+    if g: d["g"]=g; d["islev"]=islev
+    return d
+def A(tip,z,k,p,g=None,islev=None):
+    d=dict(tip=tip,z=z,k=k.strip(),p=p)
+    if g: d["g"]=g; d["islev"]=islev
+    return d
+def tab(baslik,satir,gen=(5.4,2.2),fs=10.5,y=1.7,sol=False):
     def f(ax):
-        bos(ax,(0,10),(0,4))
-        if tur=="hamur":
-            ax.add_patch(Circle((2.5,1.5),.9,fc="#e9a",ec="k")); ok(ax,(2.5,3.7),(2.5,2.5)); ax.text(2.5,.2,"Önce",ha="center")
-            ax.add_patch(Rectangle((6.2,.9),2.6,.6,fc="#e9a",ec="k")); ax.text(7.5,.2,"Sonra",ha="center"); ok(ax,(7.5,3.3),(7.5,1.6))
-        elif tur=="top":
-            ax.add_patch(Circle((2,1),.5,fc="w",ec="k")); ok(ax,(2.6,1),(4.5,1)); ok(ax,(5.5,1),(8,3)); ax.add_patch(Circle((5,1),.35,fc="#f5c518",ec="k")); ax.text(5,.25,"raket",ha="center",fontsize=8)
-        elif tur=="kale":
-            ax.add_patch(Rectangle((7.5,.5),2,2.2,fc="none",ec="k",lw=2)); ax.add_patch(Circle((7.2,1),.35,fc="w",ec="k")); ax.add_patch(Rectangle((6.6,.5),.25,1.6,fc="#3a7",ec="k")); ok(ax,(2,1),(6.4,1)); ax.text(6.7,2.4,"kaleci",fontsize=8)
-        elif tur=="araba":
-            ax.add_patch(Rectangle((1,.8),2.4,.9,fc="#58c",ec="k")); ax.add_patch(Circle((1.6,.8),.3,fc="k")); ax.add_patch(Circle((2.8,.8),.3,fc="k")); ok(ax,(0,1.3),(.9,1.3),c="#c00"); ax.text(.4,1.6,"itme",fontsize=8,c="#c00"); ok(ax,(3.6,1.2),(7,1.2),c="#777"); ax.text(5,1.5,"hareket",fontsize=8)
-    return (f,(5,2))
+        ax.axis("off"); t=ax.table(cellText=satir,colLabels=baslik,loc="center",cellLoc="center")
+        t.auto_set_font_size(False); t.set_fontsize(fs); t.auto_set_column_width(list(range(len(baslik)))); t.scale(1,y)
+        for (i,j),c in t.get_celld().items():
+            if i==0 and any("\n" in str(b) for b in baslik): c.set_height(c.get_height()*1.55)
+            c.PAD=.06; c.set_edgecolor("#7a8a99")
+            if i==0: c.set_facecolor("#dbe8f5"); c.set_text_props(weight="bold")
+            elif j==0: c.set_text_props(weight="bold")
+    return (f,gen)
+def agac(kok,ust,alt,gen=(5.8,3.3)):
+    """Tanılayıcı dallanmış ağaç: kök D ise üst dal, Y ise alt dal; çıkışlar 1-4"""
+    def f(ax):
+        ax.set_xlim(0,11.6); ax.set_ylim(0,6.6); ax.axis("off")
+        def kt(x,y,t,w=3.7,h=1.5): ax.add_patch(FancyBboxPatch((x,y-h/2),w,h,boxstyle="round,pad=.05",fc="#eef5fb",ec="#35618e",lw=1.3)); ax.text(x+w/2,y,t,ha="center",va="center",fontsize=9.5)
+        kt(.1,3.3,kok); kt(5,5.0,ust); kt(5,1.6,alt)
+        for (x1,y1,x2,y2,h) in [(3.9,3.6,4.9,4.8,"D"),(3.9,3.0,4.9,1.8,"Y"),(8.8,5.2,9.9,5.8,"D"),(8.8,4.8,9.9,4.2,"Y"),(8.8,1.8,9.9,2.4,"D"),(8.8,1.4,9.9,.8,"Y")]:
+            ok(ax,(x1,y1),(x2,y2),c="#555"); ax.text((x1+x2)/2-.05,(y1+y2)/2+(.38 if y2>y1 else -.42),h,fontsize=10,weight="bold",ha="center",va="center")
+        for i,y in enumerate((5.8,4.2,2.4,.8)): ax.text(10,y,f"{i+1}. çıkış",fontsize=10,weight="bold",va="center")
+    return (f,gen)
+def _n(v): return f"{v:g}".replace(".",",")
+def _yaycik(ax,x,y0,y1,w=.16,n=9,lw=1.5,c="#444"):
+    t=np.linspace(0,1,n*2+1); xs=[x+(0 if i in(0,n*2) else w*(1 if i%2 else -1)) for i in range(n*2+1)]; ax.plot(xs,y0+(y1-y0)*t,c=c,lw=lw,solid_joinstyle="round")
+def dyn(ax,x,deger,maks,adim,yazi,yuk=None,ust="",H=5.0,fs=10,yukr="#e0a35c"):
+    """Dikey dinamometre: 0 üstte; adim: bir bölme, yazi: sayı yazılan aralık; yuk: asılan cismin harfi (None: boş)"""
+    ax.add_patch(FancyBboxPatch((x-.55,0),1.1,H+.9,boxstyle="round,pad=.05",fc="#f3f8fc",ec="#335",lw=1.4)); ax.plot([x,x],[H+.95,H+1.35],c="#335",lw=2); ax.add_patch(Circle((x,H+1.5),.16,fc="none",ec="#335",lw=2))
+    top=H+.1; y=lambda v: top-(H-.35)*v/maks
+    k=int(round(maks/adim)); m=int(round(yazi/adim))
+    for i in range(k+1):
+        b=i%m==0; ax.plot([x+.55-(.34 if b else .2),x+.55],[y(i*adim)]*2,c="k",lw=1.3 if b else .9)
+        if b: ax.text(x+.68,y(i*adim),_n(i*adim),fontsize=fs,va="center")
+    _yaycik(ax,x-.25,H+.75,y(deger),w=.13); ax.plot([x-.42,x+.42],[y(deger)]*2,c="#d11",lw=2.6,zorder=5)
+    ax.plot([x,x],[-.05,-.5],c="#335",lw=1.8); ax.text(x-.3,.12,"N",fontsize=fs,ha="center",weight="bold")
+    w=.42 if not yuk or len(yuk)<4 else .7
+    if yuk is not None: ax.add_patch(FancyBboxPatch((x-w,-1.4),2*w,.85,boxstyle="round,pad=.04",fc=yukr,ec="#333")); ax.text(x,-.98,yuk,ha="center",va="center",fontsize=fs+1,weight="bold")
+    else: ax.add_patch(Arc((x,-.62),.24,.24,theta1=180,theta2=90,ec="#335",lw=1.8))
+    if ust: ax.text(x+.1,H+1.95,ust,ha="center",fontsize=fs+1,weight="bold")
+def dynler(l,gen,ara=2.4,**kw):
+    def f(ax):
+        bos(ax,(-1.0,(len(l)-1)*ara+1.5),(-1.6,7.6 if any(len(d)>5 and d[5] for d in l) else 6.8))
+        for i,d in enumerate(l): dyn(ax,i*ara,*d,**kw)
+    return (f,gen)
+def yatay_dyn(deger=14):
+    def f(ax):
+        bos(ax,(-3.0,11.6),(-1.5,2.0)); ax.plot([-3,11.6],[-1.05,-1.05],c="#89a",lw=2)
+        ax.add_patch(Rectangle((-2.8,-1.0),2.2,1.7,fc="#c98d5a",ec="k")); ax.text(-1.7,-.15,"Sandık",ha="center",va="center",fontsize=10.5)
+        ax.plot([-.6,.3],[0,0],c="#555",lw=2); ax.add_patch(FancyBboxPatch((.4,-.5),9.4,1.0,boxstyle="round,pad=.05",fc="#f3f8fc",ec="#335",lw=1.4))
+        X=lambda v: 9.2-8.4*v/20
+        for i in range(21):
+            b=i%5==0; ax.plot([X(i)]*2,[.5,.5-(.4 if b else .22)],c="k",lw=1.2 if b else .8)
+            if b: ax.text(X(i),.75,_n(i),ha="center",fontsize=10.5)
+        ax.text(5,1.45,"N",ha="center",fontsize=10.5,weight="bold"); t=np.linspace(9.7,X(deger),25); ax.plot(t,-.25+.13*np.array([0]+[(-1)**i for i in range(23)]+[0]),c="#444",lw=1.4); ax.plot([X(deger)]*2,[-.42,.42],c="#d11",lw=2.6)
+        ok(ax,(9.95,0),(11.5,0),c="#1f4f9f")
+    return (f,(6,1.7))
+def olcek_yakin():
+    def f(ax):
+        bos(ax,(0,10.6),(-1.1,1.6)); ax.add_patch(Rectangle((.3,-.4),10,1.2,fc="#fbfbf3",ec="#335",lw=1.4)); X=lambda v:.8+(v-4)*2.25
+        for i in range(21):
+            v=4+i*.2; b=i%5==0; ax.plot([X(v)]*2,[.8,.8-(.55 if b else .3)],c="k",lw=1.4 if b else .9)
+            if b: ax.text(X(v),1.12,_n(v),ha="center",fontsize=12)
+        ax.add_patch(Polygon([(X(6.6),.35),(X(6.6)-.16,-.4),(X(6.6)+.16,-.4)],fc="#d11",ec="#900")); ax.text(5.3,-.85,"Kuvvet (N)",ha="center",fontsize=11)
+    return (f,(5.6,1.6))
+def _izgara(ax,w,h):
+    for i in range(w+1): ax.plot([i,i],[0,h],c="#d3dbe0",lw=.8,zorder=0)
+    for j in range(h+1): ax.plot([0,w],[j,j],c="#d3dbe0",lw=.8,zorder=0)
+def _okf(ax,a,b,t,c,dx=0,dy=.35): ax.add_patch(FancyArrowPatch(a,b,arrowstyle="-|>",mutation_scale=17,color=c,lw=2.6,shrinkA=0,shrinkB=0,zorder=4)); ax.text((a[0]+b[0])/2+dx,(a[1]+b[1])/2+dy,t,fontsize=12,weight="bold",color=c,ha="center",va="center")
+def dort_ok():
+    def f(ax):
+        bos(ax,(-.2,12.2),(-1.2,6.2)); _izgara(ax,12,6)
+        _okf(ax,(4,5),(1,5),"K","#1f4f9f"); _okf(ax,(6,5),(9,5),"L","#b03a2e"); _okf(ax,(10,4),(10,1),"M","#1e7d4f",dx=.45,dy=0); _okf(ax,(7,2),(2,2),"N","#7d3c98")
+        ax.add_patch(FancyArrowPatch((.0,-.55),(1,-.55),arrowstyle="<->",mutation_scale=9,color="k",shrinkA=0,shrinkB=0)); ax.text(1.3,-.55,"1 kare kenarı 5 N'yi gösterir.",fontsize=10.5,va="center")
+    return (f,(5.2,3.2))
+def kapak_grafik():
+    def f(ax):
+        ax.plot([0,1,2,3,4,5,6],[0,6,12,18,4,4,4],"-o",c="#b03a2e"); ax.set_xticks(range(7)); ax.set_yticks(range(0,21,2)); ax.grid(alpha=.35); ax.set_ylim(0,20)
+        ax.set_xlabel("Zaman (s)",fontsize=10.5); ax.set_ylabel("Uygulanan kuvvet (N)",fontsize=10.5); ax.spines[["top","right"]].set_visible(False)
+    return (f,(4.8,3.1))
+def iki_yay():
+    def f(ax):
+        ax.plot([0,10],[0,20],"-o",c="#1f4f9f",label="K yayı"); ax.plot([0,50],[0,20],"-s",c="#b03a2e",label="L yayı")
+        ax.axhline(20,c="#777",ls="--",lw=1); ax.text(51,20.6,"Güvenle uzayabileceği en büyük değer",fontsize=9,ha="right"); ax.set_xticks(range(0,51,5)); ax.set_yticks(range(0,21,4)); ax.set_ylim(0,23.5); ax.grid(alpha=.35)
+        ax.set_xlabel("Uygulanan kuvvet (N)",fontsize=10.5); ax.set_ylabel("Yayın uzaması (cm)",fontsize=10.5); ax.legend(fontsize=10,loc="lower right"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.4,3.2))
+def canta():
+    def f(ax):
+        x=["0","1","2","3"]; v=[4,7,10,13]; ax.bar(x,v,color="#e3a857",ec="#333",width=.5)
+        for i,q in enumerate(v): ax.text(i,q+.3,str(q),ha="center",fontsize=11,weight="bold")
+        ax.set_ylim(0,16); ax.set_yticks(range(0,17,2)); ax.set_xlabel("Çantadaki özdeş kitap sayısı",fontsize=10.5); ax.set_ylabel("Ölçülen kuvvet (N)",fontsize=10.5); ax.tick_params(labelsize=10.5); ax.spines[["top","right"]].set_visible(False)
+    return (f,(4.6,2.9))
+def cekmece():
+    def f(ax):
+        ad=["Ahşap","Metal","Plastik","Cam"]; v=[14,9,4,11]; ax.barh(ad[::-1],v[::-1],color=["#a3c6c4","#c9b458","#9fb4d0","#b98a63"],ec="#333",height=.55)
+        for i,q in enumerate(v[::-1]): ax.text(q+.25,i,f"{q} N",va="center",fontsize=11,weight="bold")
+        ax.set_xlim(0,17); ax.set_xlabel("Çekmeceyi açmak için gereken kuvvet (N)",fontsize=10.5); ax.tick_params(labelsize=10.5); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5,2.5))
+def kadran(v=36):
+    def f(ax):
+        bos(ax,(-1.5,1.5),(-2.15,1.6)); ax.add_patch(Circle((0,0),1.35,fc="#fbfbf3",ec="#335",lw=2.5)); A=lambda q: np.radians(220-260*q/60)
+        for i in range(31):
+            q=i*2; b=q%10==0; a=A(q); ax.plot([1.25*np.cos(a),(1.05 if b else 1.15)*np.cos(a)],[1.25*np.sin(a),(1.05 if b else 1.15)*np.sin(a)],c="k",lw=1.6 if b else .9)
+            if b: ax.text(.86*np.cos(a),.86*np.sin(a),str(q),ha="center",va="center",fontsize=11)
+        a=A(v); ax.plot([0,1.08*np.cos(a)],[0,1.08*np.sin(a)],c="#d11",lw=2.6); ax.add_patch(Circle((0,0),.08,fc="#333")); ax.text(0,-.62,"N",ha="center",fontsize=12,weight="bold")
+        ax.plot([0,0],[-1.35,-1.6],c="#335",lw=2.5); ax.add_patch(Arc((0,-1.78),.36,.36,theta1=170,theta2=90,ec="#335",lw=2.5))
+    return (f,(2.9,3.3))
+def notlar():
+    def f(ax):
+        bos(ax,(0,16),(-.1,5.0))
+        for i,(m,t,rk,yy) in enumerate([("P","Gösterge\ndurunca göz\nhizasından\noku.","#fff3a8",.2),("R","Uygun\ndinamometreyi\nseç.","#cdeac0",.0),("S","Cismi\nkancaya\nyavaşça as.","#ffd6d6",.25),("T","Boşken sıfırı\ngösterdiğini\ndenetle.","#cfe4fa",.05)]):
+            x=.1+i*4; ax.add_patch(Rectangle((x+.1,yy),3.7,4.3,fc=rk,ec="#777")); ax.add_patch(Circle((x+1.95,yy+4.15),.22,fc="#c0392b",ec="#711")); ax.text(x+1.95,yy+3.35,m,fontsize=13,weight="bold",ha="center",va="center"); ax.text(x+1.95,yy+1.55,t,fontsize=9.5,ha="center",va="center",linespacing=1.35)
+    return (f,(6,2.1))
+def labirent(kok,sol,sag):
+    def f(ax):
+        ax.set_xlim(0,12); ax.set_ylim(0,7.6); ax.axis("off")
+        def kt(x,y,t): ax.add_patch(Rectangle((x-2.55,y-.65),5.1,1.3,fc="#fdf3e3",ec="#8a5a2b",lw=1.6)); ax.text(x,y,t,ha="center",va="center",fontsize=9.5)
+        kt(6,6.8,kok); kt(3,4.0,sol); kt(9,4.0,sag)
+        for a,b,h,s in [((5,6.1),(3.2,4.75),"D",-1),((7,6.1),(8.8,4.75),"Y",1),((2.3,3.3),(1.5,1.35),"D",-1),((3.7,3.3),(4.5,1.35),"Y",1),((8.3,3.3),(7.5,1.35),"D",-1),((9.7,3.3),(10.5,1.35),"Y",1)]:
+            ok(ax,a,b,c="#8a5a2b"); ax.text((a[0]+b[0])/2+.38*s,(a[1]+b[1])/2+.1,h,fontsize=10.5,weight="bold",ha="center",va="center")
+        for i,x in enumerate((1.5,4.5,7.5,10.5)): ax.add_patch(Wedge((x,.45),.75,0,180,fc="#d9e7d0",ec="#4b7a3a")); ax.text(x,.05,f"{i+1}. çıkış",fontsize=10,weight="bold",ha="center")
+    return (f,(5,3.5))
+def oranli_ok():
+    def f(ax):
+        bos(ax,(-.2,13.2),(-.2,4.7)); _izgara(ax,13,4)
+        ax.add_patch(Rectangle((5,1),2,2,fc="#d9a45b",ec="k",zorder=3)); ax.text(6,2,"Dolap",ha="center",va="center",fontsize=11,zorder=5)
+        _okf(ax,(5,2),(3,2),"P","#1f4f9f"); _okf(ax,(7,1.0+.5),(10,1.5),"R","#b03a2e",dy=-.45); _okf(ax,(7,2.5),(13,2.5),"S","#1e7d4f")
+    return (f,(5.6,2.2))
+def tek_olcek():
+    def f(ax):
+        bos(ax,(-.7,10.9),(-1.0,1.7)); ax.add_patch(Rectangle((-.45,-.35),10.9,.8,fc="#fbfbf3",ec="#335",lw=1.3))
+        for i in range(11): ax.plot([i,i],[.45,.05],c="k",lw=1.2); ax.text(i,-.17,str(i),ha="center",va="center",fontsize=11)
+        for v,h,c in [(2,"K","#1f4f9f"),(5,"L","#b03a2e"),(6,"M","#1e7d4f"),(10,"P","#7d3c98")]: ax.add_patch(FancyArrowPatch((v,1.25),(v,.48),arrowstyle="-|>",mutation_scale=15,color=c,lw=2.2)); ax.text(v,1.45,h,ha="center",va="center",fontsize=12,weight="bold",color=c)
+        ax.text(5,-.75,"Kuvvet (N)",ha="center",fontsize=10.5)
+    return (f,(5.6,1.5))
+def yanlis_ok():
+    def f(ax):
+        bos(ax,(-.2,9.2),(-1.1,4.2)); _izgara(ax,9,4)
+        ax.add_patch(Rectangle((5,1),2,2,fc="#9fc3e6",ec="k",zorder=3)); ax.text(6,2,"Masa",ha="center",va="center",fontsize=11,zorder=5); _okf(ax,(5,2),(3,2),"F","#b03a2e")
+        ax.add_patch(FancyArrowPatch((0,-.55),(1,-.55),arrowstyle="<->",mutation_scale=9,color="k",shrinkA=0,shrinkB=0)); ax.text(1.3,-.55,"1 kare kenarı: 10 N",fontsize=10.5,va="center"); ax.text(8.6,-.55,"Doğu",fontsize=10.5,ha="right",va="center"); ax.add_patch(FancyArrowPatch((6.6,-.95),(8.8,-.95),arrowstyle="-|>",mutation_scale=11,color="k"))
+    return (f,(4.8,2.8))
+def kademe():
+    def f(ax):
+        x=[0,2,4,6,8]; ax.plot(x,[0,1.5,3,4.5,6],"-o",c="#1e7d4f"); ax.set_xticks(range(0,13,2)); ax.set_yticks(np.arange(0,9.1,1.5)); ax.set_yticklabels([_n(v) for v in np.arange(0,9.1,1.5)]); ax.set_xlim(0,12.5); ax.set_ylim(0,9.4); ax.grid(alpha=.35)
+        ax.set_xlabel("Asılan cismin uyguladığı kuvvet (N)",fontsize=10.5); ax.set_ylabel("Yayın uzaması (cm)",fontsize=10.5); ax.spines[["top","right"]].set_visible(False)
+    return (f,(4.8,3.1))
+def bos_ok():
+    def f(ax):
+        bos(ax,(-.2,14.2),(-1.2,5.2)); _izgara(ax,14,5)
+        ax.add_patch(Rectangle((6,1),2,2,fc="#c98d5a",ec="k",zorder=3)); ax.text(7,2,"Kızak",ha="center",va="center",fontsize=11,zorder=5); _okf(ax,(8,2),(12,2),"Bora","#1f4f9f")
+        ax.text(.1,-.65,"Bora'nın kuvveti 60 N'dir.",fontsize=10.5,va="center")
+    return (f,(5.4,2.6))
 CIZ={
- "G01":dinamolar([(6,10,1,"K","")]), "G02":dinamolar([(3,10,1,"X","1"),(8,10,1,"Y","2")]),
- "G03":dinamolar([(5,10,.5,"","")]), "G04":kuvvet_ok(oklar=[("→",3,"F₁"),("→",1.5,"F₂")]),
- "G05":etki_resim("hamur"), "G06":etki_resim("top"), "G07":etki_resim("kale"), "G08":etki_resim("araba"),
- "G09":dinamolar([(4,5,.5,"P",""),(4,20,2,"P","")]), "G10":dinamolar([(12,20,2,"R","")]),
- "G11":tablo(["Dinamometre","Ölçüm aralığı","Bir bölme"],[["1","0-5 N","0,5 N"],["2","0-10 N","1 N"],["3","0-50 N","5 N"]]),
- "G12":kuvvet_ok("sandık",oklar=[("←",3,"30 N")]), "G13":dinamolar([(2,10,1,"A","A"),(5,10,1,"B","B"),(9,10,1,"C","C")]),
- "G14":cubuk(["Silgi","Kalem kutusu","Su şişesi","Kitap"],[0.5,2,5,4],"Ölçülen kuvvet (N)",renk="#58c"),
- "G15":dinamolar([(3,10,1,"",""),],), "G16":kuvvet_ok("kutu",oklar=[("→",1,"5 N"),("→",2,"10 N"),("→",3,"15 N")]),
- "G17":tablo(["Uygulanan kuvvet (N)","Yayın uzama miktarı (cm)"],[["0","0"],["2","1"],["4","2"],["6","?"]],gen=(4.6,1.9)),
- "G18":dinamolar([(7,10,1,"K","")]), "G19":etki_resim("hamur"), "G20":kuvvet_ok("araba",oklar=[("→",3,"K"),("←",3,"L")]),
- "G21":cizgi([0,2,4,6,8],[[0,1,2,3,4]],["Yay"],"Asılan cismin ağırlığı (N)","Uzama (cm)",stil=("-o",)),
- "G22":dinamolar([(6,10,1,"M","1"),(6,10,1,"N","2")]), "G23":tablo(["Olay","Kuvvetin etkisi"],[["Kapıyı itmek","?"],["Yayı germek","?"],["Topa vurmak","?"]],gen=(4.6,1.6)),
- "G24":dinamolar([(0,10,1,None,"")]), "G25":dinamolar([(9,10,1,"Z","")]), "G26":kuvvet_ok("kutu",oklar=[("↑",3,"F")],zemin=True),
- "G27":tablo(["Öğrenci","Ölçüm sonucu"],[["Aras","5 kg"],["Bade","5 N"],["Cem","5 cm"],["Dila","5 m"]],gen=(4,1.9)),
- "G28":dinamolar([(1.5,5,.5,"S","")]), "G29":dinamolar([(4,10,1,"T","1"),(6,10,1,"T","2")]),
- "G30":dinamolar([(6,10,1,"U","")]), "G31":etki_resim("top"),
- "G32":cubuk(["1 kitap","2 kitap","3 kitap","4 kitap"],[6,12,18,24],"Çantanın uyguladığı kuvvet (N)",renk="#8a5"),
- "G33":cizgi([0,2,4,6,8],[[0,1,2,3,4],[0,2,4,6,8]],["X yayı","Y yayı"],"Uygulanan kuvvet (N)","Uzama (cm)"),
- "G34":dinamolar([(2.5,5,.5,"K","1"),(5,10,1,"K","2")]),
- "O1":dinamolar([(5,10,1,"K","1"),(8,10,1,"L","2")]),"O2":etki_resim("kale"),"O3":dinamolar([(15,20,2,"P","")]),
- "O4":tablo(["Dinamometre","Ölçüm aralığı","Bir bölme"],[["A","0-5 N","0,5 N"],["B","0-100 N","10 N"]],gen=(4.6,1.3)),
- "O5":kuvvet_ok("kutu",oklar=[("→",2,"20 N"),("←",1,"10 N")]),"O6":dinamolar([(0,10,1,None,"")]),
- "O7":cizgi([0,1,2,3,4],[[0,2,4,6,8]],["Yay"],"Asılan cismin ağırlığı (N)","Uzama (cm)",stil=("-o",)),
+"P02":yatay_dyn(14),"P04":olcek_yakin(),"P05":dort_ok(),
+"P06":tab(["Öğrenci","Deftere yazdığı kayıt"],[["Pelin","Uyguladığım kuvvet 8"],["Rıza","Uyguladığım kuvvet 8 g"],["Oya","Uyguladığım kuvvet 8 N"],["Sarp","Oya’dan fazla kuvvet uyguladım"]],gen=(4.8,2.2)),
+"P07":kapak_grafik(),
+"P09":dynler([(4,5,.5,1,"K"),(6,10,1,2,"L"),(10,50,5,10,"M")],(4.8,4.6)),
+"P10":dynler([(1,10,1,2,None,"Boş"),(6,10,1,2,"Kol","Takılı")],(3.6,4.8),ara=2.9),
+"P11":iki_yay(),
+"P12":tab(["Eşya","1. grup","2. grup","3. grup"],[["Kalemlik","2 N","2,5 N","2 N"],["Matara","6 N","9 N","6 N"],["Makas","1 N","1 N","1,5 N"],["Sözlük","12 N","12 N","12,5 N"]],gen=(4.4,2.2)),
+"P14":labirent("Dinamometre, sıcaklığı\nölçen bir araçtır.","Kuvvetin birimi\nmetredir.","Aynı ölçekte uzun ok,\ndaha büyük kuvveti gösterir."),
+"P15":canta(),
+"P17":dynler([(6,10,1,2,"Tahta"),(6,20,1,5,"Tahta")],(3.9,4.4),ara=2.9),
+"P18":tab(["Dinamometre","Ölçüm sınırı","Bir bölmenin değeri"],[["K","5 N","0,1 N"],["L","10 N","0,5 N"],["M","20 N","1 N"],["N","100 N","5 N"]],gen=(4.8,2.2)),
+"P20":cekmece(),"P21":kadran(36),"P23":notlar(),
+"P24":tab(["Yay","5 N uygulanınca\nuzama","20 N kaldırılınca\neski boyuna döndü mü?"],[["İnce","10 cm","Hayır"],["Orta","4 cm","Evet"],["Kalın","1 cm","Evet"]],gen=(5,2.2)),
+"P25":oranli_ok(),
+"P27":tab(["Meyve","Düşmemesi için\nen az kuvvet","Ezilmemesi için\nen çok kuvvet"],[["Çilek","1 N","4 N"],["Domates","3 N","8 N"],["Limon","2 N","20 N"]],gen=(4.8,2.2)),
+"P29":tek_olcek(),
+"P31":tab(["Cisim","Uzunluğu (cm)","Uyguladığı kuvvet (N)"],[["Kaşık","15","0,5"],["Çekiç","30","7"],["Strafor levha","60","1"],["Tahta kalas","90","25"]],gen=(4.9,2.2)),
+"P32":yanlis_ok(),
+"P34":tab(["Kapı","1. ölçüm","2. ölçüm","3. ölçüm"],[["Sınıf kapısı","12 N","12 N","13 N"],["Spor salonu kapısı","27 N","26 N","27 N"],["Kantin kapısı","8 N","15 N","8 N"]],gen=(5,1.9)),
+"P36":kademe(),"P39":bos_ok(),
+"P41":dynler([(3.5,5,.5,1,"Terlik")],(2.3,4.4),fs=10),
 }
-ONC=["Yalnız I","I ve II","I ve III","II ve III"]; ONC3=["Yalnız I","I ve II","II ve III","I, II ve III"]
-T=[]
-def t(**k): T.append(k)
-t(tip="ölçüm okuma",kalip="görselli",z="kolay",g="G01",k="Görselde bir cisim dinamometreye asılmıştır.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",s=["6","4","10","60"],cel=[None,"Gösterge 6'dadır.","10 ölçüm sınırıdır.","Bölme değeri 1 N'dir."],coz="Kırmızı gösterge 6 çizgisindedir: 6 N.")
-t(tip="ölçüm karşılaştırma",kalip="görselli",z="kolay",g="G02",k="Görselde X ve Y cisimleri özdeş dinamometrelere asılmıştır.\n\n**Buna göre aşağıdakilerden hangisi doğrudur?**",s=["Y'nin uyguladığı kuvvet X'inkinden 5 N fazladır.","X'in uyguladığı kuvvet Y'ninkinden büyüktür.","İki cismin uyguladığı kuvvet eşittir.","Y'nin uyguladığı kuvvet 3 N'dir."],cel=[None,"X 3 N, Y 8 N'dir.","Değerler farklıdır.","3 N X'e aittir."],coz="X: 3 N, Y: 8 N; fark 5 N.")
-t(tip="bölme değeri",kalip="görselli",z="orta",g="G03",k="Görseldeki dinamometrenin 0 ile 10 N arasında 20 eşit bölmesi vardır.\n\n**Bu dinamometrenin bir bölmesi kaç N'yi gösterir?**",s=["0,5","1","2","20"],cel=[None,"10 bölme sanılmış.","5 bölme sanılmış.","Bölme sayısı değer sanılmış."],coz="10 N ÷ 20 bölme = 0,5 N.")
-t(tip="ok uzunluğu",kalip="görselli",z="kolay",g="G04",k="Görselde bir kutuya uygulanan iki kuvvet oklarla gösterilmiştir. Okların uzunluğu kuvvetin büyüklüğüyle orantılıdır.\n\n**Buna göre aşağıdakilerden hangisi doğrudur?**",s=["F₁'in büyüklüğü F₂'ninkinin 2 katıdır.","F₂, F₁'den büyüktür.","İki kuvvetin yönü zıttır.","İki kuvvetin büyüklüğü eşittir."],cel=[None,"F₁ oku daha uzundur.","İkisi de sağa yönelir.","Oklar farklı uzunluktadır."],coz="F₁ oku F₂ okunun 2 katı uzunluktadır.")
-t(tip="etki belirleme",kalip="görselli",z="kolay",g="G05",k="Görselde bir oyun hamuruna yukarıdan kuvvet uygulanmadan önceki ve sonraki hâli verilmiştir.\n\n**Kuvvetin hamur üzerindeki etkisi aşağıdakilerden hangisidir?**",s=["Şeklini değiştirmiştir.","Hareketini başlatmıştır.","Yönünü değiştirmiştir.","Hızını artırmıştır."],cel=[None,"Hamur yerinde kalmıştır.","Hamur hareket etmemiştir.","Hız değişimi yoktur."],coz="Hamur ezilip yassılmıştır; kuvvet şekil değiştirmiştir.")
-t(tip="etki belirleme",kalip="görselli",z="orta",g="G06",k="Görselde bir tenis topunun rakete çarpmadan önceki ve sonraki hareket yönleri oklarla gösterilmiştir.\n\n**Raketin topa uyguladığı kuvvetin etkisi aşağıdakilerden hangisidir?**",s=["Topun hareket yönünü değiştirmiştir.","Topu durdurmuştur.","Topun şeklini kalıcı olarak değiştirmiştir.","Topa hiç etki etmemiştir."],cel=[None,"Top hareketine devam etmiştir.","Kalıcı şekil değişimi görülmüyor.","Yön değişmiştir."],coz="Top çarpmadan sonra başka yöne gitmiştir.")
-t(tip="etki belirleme",kalip="görselli",z="orta",g="G07",k="Görselde kaleye doğru giden top, kaleci tarafından tutulmaktadır.\n\n**Kalecinin topa uyguladığı kuvvetin etkisi aşağıdakilerden hangisidir?**",s=["Hareket eden topu durdurmuştur.","Duran topu harekete geçirmiştir.","Topun büyüklüğünü değiştirmiştir.","Topun rengini değiştirmiştir."],cel=[None,"Top zaten hareket ediyordu.","Büyüklük değişmez.","Renk kuvvetle değişmez."],coz="Kaleci topu tutarak durdurmuştur.")
-t(tip="etki belirleme",kalip="görselli",z="kolay",g="G08",k="Görselde duran bir oyuncak arabaya itme kuvveti uygulanmıştır.\n\n**Bu kuvvetin araba üzerindeki etkisi aşağıdakilerden hangisidir?**",s=["Duran arabayı harekete geçirmiştir.","Arabayı durdurmuştur.","Arabanın şeklini bozmuştur.","Arabanın kütlesini artırmıştır."],cel=[None,"Araba duruyordu.","Şekil değişmemiştir.","Kütle değişmez."],coz="İtme kuvveti duran arabayı harekete geçirmiştir.")
-t(tip="duyarlılık",kalip="görselli",z="zor",g="G09",k="Görselde aynı P cismi iki farklı dinamometreyle ölçülmüştür.\n\n**Hangi dinamometreyle yapılan ölçüm daha hassastır ve nedeni nedir?**",s=["Soldaki; çünkü bir bölmesi daha küçük değeri gösterir.","Sağdaki; çünkü ölçüm aralığı daha büyüktür.","İkisi de aynı hassaslıktadır; çünkü aynı cismi ölçmüşlerdir.","Sağdaki; çünkü göstergesi daha yukarıdadır."],cel=[None,"Büyük aralık hassaslığı artırmaz.","Bölme değerleri farklıdır.","Gösterge yeri hassaslığı göstermez."],coz="Soldaki 0,5 N, sağdaki 2 N bölmelidir; küçük bölmeli olan daha hassastır.")
-t(tip="ölçüm okuma",kalip="görselli",z="orta",g="G10",k="Görseldeki dinamometrenin ölçüm aralığı 0-20 N'dir.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",s=["12","6","14","10"],cel=[None,"Bölme değeri 1 alınmış.","Bir bölme fazla okunmuş.","Bir bölme eksik okunmuş."],coz="Her bölme 2 N'dir; gösterge 12 N'dedir.")
-t(tip="araç seçme",kalip="görselli",z="orta",g="G11",k="Tabloda üç dinamometrenin ölçüm aralıkları ve bir bölmesinin değeri verilmiştir. Bir öğrenci yaklaşık 3,5 N gelen bir kalem kutusunu en hassas biçimde ölçmek istiyor.\n\n**Öğrenci hangi dinamometreyi seçmelidir?**",s=["1","2","3","Hiçbiri"],cel=[None,"2 daha az hassastır.","3 en az hassastır.","1 uygundur."],coz="1 numara 0-5 N aralığında ve 0,5 N bölmelidir; 3,5 N'yi en hassas ölçer.")
-t(tip="kuvvet nitelikleri",kalip="görselli",z="orta",g="G12",k="Görselde bir sandığa uygulanan kuvvet okla gösterilmiştir.\n\n**Bu kuvvetle ilgili aşağıdakilerden hangisi doğrudur?**",s=["Büyüklüğü 30 N'dir ve sola doğrudur.","Büyüklüğü 30 kg'dır.","Yönü sağa doğrudur.","Kuvvetin yönü yoktur."],cel=[None,"Kuvvet birimi N'dir.","Ok sola yönelir.","Kuvvetin yönü vardır."],coz="Kuvvetin büyüklüğü (30 N) ve yönü (sola) vardır.")
-t(tip="sıralama",kalip="görselli",z="kolay",g="G13",k="Görselde A, B ve C cisimleri özdeş dinamometrelere asılmıştır.\n\n**Cisimlerin dinamometrelere uyguladığı kuvvetlerin büyükten küçüğe sıralanışı aşağıdakilerden hangisidir?**",s=["C, B, A","A, B, C","B, C, A","C, A, B"],cel=[None,"Sıra ters verilmiş.","C en büyüktür.","A en küçüktür."],coz="C: 9 N, B: 5 N, A: 2 N.")
-t(tip="grafik okuma",kalip="grafikli",z="orta",g="G14",k="Bir öğrenci bazı eşyaları dinamometreye asıp ölçtüğü kuvvetleri grafikte gösterdi.\n\n**Grafiğe göre aşağıdakilerden hangisi doğrudur?**",s=["Su şişesinin uyguladığı kuvvet, silginin uyguladığı kuvvetin 10 katıdır.","Kitap en büyük kuvveti uygulamıştır.","Kalem kutusu ile kitabın uyguladığı kuvvetler eşittir.","Silgi 5 N kuvvet uygulamıştır."],cel=[None,"En büyük su şişesidir.","2 N ve 4 N farklıdır.","Silgi 0,5 N'dir."],coz="5 ÷ 0,5 = 10.")
-t(tip="birim",kalip="bağlam",z="kolay",k="Fen bilimleri dersinde öğretmen, kuvvetin büyüklüğünün belirli bir birimle ifade edildiğini söyledi.\n\n**Kuvvetin birimi aşağıdakilerden hangisidir?**",s=["Newton (N)","Kilogram (kg)","Metre (m)","Litre (L)"],cel=[None,"Kütle birimidir.","Uzunluk birimidir.","Hacim birimidir."],coz="Kuvvet birimi Newton'dır (N).")
-t(tip="ölçüm hatası",kalip="görselli",z="zor",g="G24",k="Görseldeki dinamometreye henüz cisim asılmamıştır.\n\n**Bu dinamometre ile ilgili aşağıdakilerden hangisi doğrudur?**",s=["Gösterge sıfırda olduğu için ölçüme hazırdır.","Ölçüm yapılmadan önce göstergesi 10'a ayarlanmalıdır.","Bu dinamometre bozuktur, çünkü bir değer göstermiyor.","Bu dinamometre yalnızca kütle ölçer."],cel=[None,"Başlangıç sıfır olmalıdır.","Cisim asılmadığında sıfır göstermesi doğrudur.","Dinamometre kuvvet ölçer."],coz="Yüksüz dinamometre sıfırı göstermelidir; bu dinamometre hazırdır.")
-t(tip="ok karşılaştırma",kalip="görselli",z="orta",g="G16",k="Görselde bir kutuya farklı zamanlarda uygulanan üç kuvvet oklarla gösterilmiştir.\n\n**Kuvvetler ve okların uzunluğu ile ilgili aşağıdakilerden hangisi doğrudur?**",s=["Kuvvetin büyüklüğü arttıkça ok uzunluğu da artar.","Ok uzunluğu kuvvetin yönünü gösterir; büyüklüğünü göstermez.","Okların hepsi aynı büyüklükteki kuvveti gösterir.","Ok kısaldıkça kuvvet büyür."],cel=[None,"Ok uzunluğu büyüklüğü gösterir.","Uzunluklar farklıdır.","İlişki terstir."],coz="5 N, 10 N ve 15 N için oklar uzamaktadır.")
-t(tip="tablo tamamlama",kalip="görselli",z="orta",g="G17",k="Bir öğrenci bir yaya farklı büyüklükte kuvvetler uygulayıp yayın uzamasını tabloya yazdı.\n\n**Tablodaki soru işaretli yere yazılacak değer kaç cm'dir?**",s=["3","4","6","2"],cel=[None,"İki katı alınmış.","Kuvvet değeri yazılmış.","Önceki değer tekrar edilmiş."],coz="Her 2 N için 1 cm uzama; 6 N için 3 cm.")
-t(tip="öncüllü yargı",kalip="öncüllü",z="orta",sira=True,dogru="I ve III",k="Dinamometre ile ilgili şu bilgiler veriliyor:\n\nI. Kuvvetin büyüklüğünü ölçer.\nII. Ölçüm sınırından büyük kuvvetler de güvenle ölçülebilir.\nIII. İçinde esnek bir yay bulunur.\n\n**Bu bilgilerden hangileri doğrudur?**",s=ONC,cel=["III de doğrudur.","II yanlıştır.",None,"II yanlıştır."],coz="Dinamometre kuvvet ölçer ve içinde yay vardır; sınırı aşan kuvvet yayı bozar.")
-t(tip="hata bulma",kalip="görselli",z="orta",g="G27",k="Dört öğrenci aynı cismin dinamometre ile ölçüm sonucunu tablodaki gibi yazdı.\n\n**Hangi öğrenci ölçüm sonucunu doğru birimle yazmıştır?**",s=["Bade","Aras","Cem","Dila"],cel=[None,"kg kütle birimidir.","cm uzunluk birimidir.","m uzunluk birimidir."],coz="Dinamometre kuvvet ölçer; birimi N'dir.")
-t(tip="ölçüm okuma",kalip="görselli",z="orta",g="G28",k="Görseldeki dinamometrenin ölçüm aralığı 0-5 N ve bir bölmesi 0,5 N'dir.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",s=["1,5","3","1","2"],cel=[None,"Bölme sayısı değer sanılmış.","Bir bölme eksik okunmuş.","Bir bölme fazla okunmuş."],coz="Gösterge 3. bölmede: 3 × 0,5 = 1,5 N.")
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="G29",k="Görselde aynı T cismi iki farklı anda iki özdeş dinamometreyle ölçülmüştür. Öğretmen iki ölçümden birinde dinamometrenin sıfır ayarının yapılmadığını söyledi.\n\n**Bu durumda aşağıdakilerden hangisi söylenebilir?**",s=["Aynı cisim için iki farklı sonuç çıkması ölçümlerden birinin hatalı olduğunu gösterir.","Cismin ağırlığı ölçümler arasında değişmiştir.","İki ölçüm de doğrudur.","Dinamometreler kuvvet ölçmez."],cel=[None,"Aynı cisim aynı yerde değişmez.","Sonuçlar farklıdır.","Dinamometre kuvvet ölçer."],coz="Aynı cisim aynı yerde aynı değeri vermelidir; farklı değer hatalı ölçümü gösterir.")
-t(tip="tablo tamamlama",kalip="görselli",z="kolay",g="G23",k="Bir öğrenci üç olayda kuvvetin etkisini tabloya yazacaktır.\n\n**Tablodaki soru işaretli yerlere sırasıyla yazılması gerekenler aşağıdakilerden hangisidir?**",s=["Hareket başlatır, şekil değiştirir, hareketin yönünü ve hızını değiştirir","Şekil değiştirir, hareket başlatır, durdurur","Durdurur, durdurur, durdurur","Hareket başlatmaz, şekil değiştirmez, yön değiştirmez"],cel=[None,"Sıra karışmıştır.","Olaylar farklı etkiler gösterir.","Kuvvet bu olaylarda etki gösterir."],coz="Kapı hareket eder, yay şekil değiştirir, topun hareketi değişir.")
-t(tip="sınıflandırma",kalip="bağlam",z="kolay",k="Ece, bir kapıyı açarken kapıyı itti, bir çekmeceyi açarken çekmeceyi kendine doğru çekti.\n\n**Ece'nin uyguladığı kuvvetler ile ilgili aşağıdakilerden hangisi doğrudur?**",s=["Kapıya itme, çekmeceye çekme kuvveti uygulamıştır.","İkisine de itme kuvveti uygulamıştır.","İkisine de çekme kuvveti uygulamıştır.","Kapıya çekme, çekmeceye itme kuvveti uygulamıştır."],cel=[None,"Çekmece çekilmiştir.","Kapı itilmiştir.","Sıra ters verilmiştir."],coz="Kapı itilir, çekmece çekilir.")
-t(tip="ölçüm okuma",kalip="görselli",z="kolay",g="G18",k="Görselde K cismi dinamometreye asılmıştır.\n\n**Dinamometrenin gösterdiği değer kaç N'dir?**",s=["7","3","10","8"],cel=[None,"Gösterge ters okunmuş.","Ölçüm sınırı okunmuş.","Bir bölme fazla okunmuş."],coz="Gösterge 7 çizgisindedir.")
-t(tip="öncüllü yargı",kalip="öncüllü",z="kolay",sira=True,dogru="I, II ve III",k="Kuvvetin cisimler üzerindeki etkileri ile ilgili şunlar veriliyor:\n\nI. Duran cismi harekete geçirebilir.\nII. Hareket eden cismi durdurabilir.\nIII. Cismin şeklini değiştirebilir.\n\n**Bunlardan hangileri doğrudur?**",s=ONC3,cel=["II ve III de doğrudur.","III de doğrudur.","I de doğrudur.",None],coz="Kuvvet hareket başlatır, durdurur, yön ve hız değiştirir, şekil değiştirir.")
-t(tip="kuvvet nitelikleri",kalip="görselli",z="orta",g="G20",k="Görselde bir oyuncak arabaya aynı anda uygulanan K ve L kuvvetleri gösterilmiştir.\n\n**K ve L kuvvetleri ile ilgili aşağıdakilerden hangisi doğrudur?**",s=["Büyüklükleri eşit, yönleri zıttır.","Büyüklükleri ve yönleri aynıdır.","K'nin büyüklüğü L'ninkinden fazladır.","İkisinin de yönü sağa doğrudur."],cel=[None,"Yönler zıttır.","Oklar eşit uzunluktadır.","L sola yönelir."],coz="Oklar eşit uzunlukta ve zıt yönlüdür.")
-t(tip="grafik okuma",kalip="grafikli",z="orta",g="G21",k="Grafikte bir dinamometrenin yayına asılan cisimlerin ağırlığı ile yayın uzama miktarı arasındaki ilişki verilmiştir.\n\n**Grafiğe göre yaya 6 N ağırlığında bir cisim asıldığında yay kaç cm uzar?**",s=["3","6","2","12"],cel=[None,"Ağırlık uzama sanılmış.","Bir önceki değer okunmuş.","İki katı alınmış."],coz="6 N'de uzama 3 cm'dir.")
-t(tip="eşitlik",kalip="görselli",z="orta",g="G22",k="Görselde M ve N cisimleri özdeş dinamometrelere asılmıştır.\n\n**Buna göre aşağıdakilerden hangisi kesinlikle söylenebilir?**",s=["M ve N cisimlerinin dinamometreye uyguladığı kuvvetler eşittir.","M ve N cisimleri aynı maddeden yapılmıştır.","M ve N cisimlerinin hacimleri eşittir.","M cismi N'den daha büyük kuvvet uygular."],cel=[None,"Madde türü ölçümden anlaşılmaz.","Hacim ölçümden anlaşılmaz.","Değerler eşittir."],coz="İki dinamometre de 6 N gösteriyor; kuvvetler eşittir.")
-t(tip="sınır aşımı",kalip="görselli",z="zor",g="G25",k="Görseldeki dinamometre 0-10 N aralığında ölçüm yapar ve şu an 9 N göstermektedir. Öğrenci, cismin altına 5 N ağırlığında bir cisim daha asmak istiyor.\n\n**Öğretmenin öğrenciye vereceği en doğru uyarı aşağıdakilerden hangisidir?**",s=["Toplam 14 N, ölçüm sınırını aşar; yay bozulabilir, daha büyük aralıklı dinamometre kullanmalısın.","Toplam 14 N olur, bu dinamometre ile rahatça ölçebilirsin.","Dinamometre ağırlığı ölçmez, kütleyi ölçer.","İkinci cismi asarsan dinamometre daha az değer gösterir."],cel=[None,"Sınır 10 N'dir.","Dinamometre kuvvet ölçer.","Değer artar."],coz="9 + 5 = 14 N > 10 N; sınır aşılır.")
-t(tip="kuvvet nitelikleri",kalip="görselli",z="orta",g="G26",k="Görselde yerde duran bir kutuya yukarı yönde F kuvveti uygulanmaktadır.\n\n**F kuvvetinin özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?**",s=["Bir çekme kuvvetidir ve yönü yukarıdır.","Bir itme kuvvetidir ve yönü aşağıdır.","Kuvvetin yönü yoktur.","Kuvvetin büyüklüğü kg ile ölçülür."],cel=[None,"Ok yukarı yönlüdür.","Kuvvetin yönü vardır.","Birim N'dir."],coz="Kutu yukarı doğru çekilmektedir.")
-t(tip="ölçüm okuma",kalip="görselli",z="zor",g="G30",k="Bir öğrenci U cismini görseldeki dinamometreyle ölçtü. Sonra aynı cisimden özdeş bir tane daha alıp ikisini birlikte astı.\n\n**İkinci ölçümde dinamometrenin göstereceği değer ve yapılması gereken aşağıdakilerden hangisidir?**",s=["12 N olur; ölçüm sınırı aşıldığı için daha büyük aralıklı dinamometre kullanılmalıdır.","12 N olur; aynı dinamometreyle güvenle ölçülür.","6 N olur; değişmez.","3 N olur; azalır."],cel=[None,"Sınır 10 N'dir.","İki cisim daha fazla kuvvet uygular.","Kuvvet artar."],coz="6 + 6 = 12 N > 10 N.")
-t(tip="etki belirleme",kalip="görselli",z="orta",g="G31",k="Görselde tenis topu rakete çarpıp geri dönmektedir. Çarpma anında topun bir süre basıklaştığı da görülmüştür.\n\n**Raketin topa uyguladığı kuvvetin etkileri aşağıdakilerin hangisinde birlikte verilmiştir?**",s=["Hareketin yönünü değiştirme ve şekil değiştirme","Yalnızca durdurma","Yalnızca hareket başlatma","Kütleyi artırma ve hacmi büyütme"],cel=[None,"Top geri dönmüştür.","Top zaten hareket ediyordu.","Kütle değişmez."],coz="Top basıklaşmış (şekil) ve geri dönmüştür (yön).")
-t(tip="ölçme yöntemi",kalip="bağlam",z="orta",k="Deniz, dinamometreyle ölçüm yaparken dinamometreyi eğik tuttu ve cismi asar asmaz değeri okudu.\n\n**Deniz'in daha doğru ölçüm yapması için yapması gerekenler aşağıdakilerden hangisidir?**",s=["Dinamometreyi dik tutmalı ve gösterge durduktan sonra değeri okumalıdır.","Dinamometreyi yatay tutmalıdır.","Cismi sallayarak okumalıdır.","Değeri ölçümden önce okumalıdır."],cel=[None,"Yatay tutmak yanlış ölçüm verir.","Sallamak değeri bozar.","Ölçüm cisim asıldıktan sonra yapılır."],coz="Dinamometre dik tutulmalı, gösterge sabitlenince okunmalıdır.")
-t(tip="kavram tanımlama",kalip="bağlam",z="kolay",k="Öğretmen, “Cisimleri itme ya da çekme etkisine ne ad verilir?” diye sordu.\n\n**Öğretmenin sorusunun cevabı aşağıdakilerden hangisidir?**",s=["Kuvvet","Kütle","Hacim","Sıcaklık"],cel=[None,"Kütle madde miktarıdır.","Hacim kapladığı yerdir.","Sıcaklık farklı bir niceliktir."],coz="İtme ya da çekme etkisine kuvvet denir.")
-t(tip="öncüllü yargı",kalip="öncüllü",z="zor",sira=True,dogru="II ve III",k="Bir öğrenci kuvvet ile ilgili şunları söylüyor:\n\nI. Kuvvet yalnızca cisimleri hareket ettirir.\nII. Kuvvetin büyüklüğü ve yönü vardır.\nIII. Kuvvetin büyüklüğü dinamometre ile ölçülür.\n\n**Öğrencinin söylediklerinden hangileri doğrudur?**",s=ONC,cel=["I yanlıştır.","I yanlıştır.","I yanlıştır.",None],coz="Kuvvet hareket ettirmenin yanında durdurur, yön ve şekil değiştirir.")
-t(tip="uzun şıklı yorum",kalip="uzun şıklı",z="zor",k="Bir öğrenci 0-10 N aralığında ölçüm yapan dinamometreyle bir sırt çantasını ölçmek istiyor. Çantayı astığında gösterge en alt çizgiye vurdu ve yay geri dönmedi.\n\n**Bu durumu ve öğrencinin yapması gerekeni en doğru açıklayan seçenek hangisidir?**",s=["Çantanın uyguladığı kuvvet 10 N'den büyüktür; yay esnekliğini kaybetmiştir. Öğrenci daha büyük ölçüm aralıklı bir dinamometre kullanmalıdır.","Çanta çok hafiftir; dinamometre doğru ölçüm yapmıştır. Öğrenci aynı dinamometreyle ölçmeye devam etmelidir.","Dinamometre kütle ölçtüğü için çantayı ölçemez; öğrenci terazi kullanmalıdır.","Gösterge en altta olduğu için çanta tam 10 N'dir; yay bozulmamıştır."],cel=[None,"Gösterge sınıra dayanmıştır.","Dinamometre kuvvet ölçer.","Yay geri dönmediyse bozulmuştur ve kuvvet sınırdan büyüktür."],coz="Kuvvet ölçüm sınırını aşmış, yay bozulmuştur.")
-t(tip="uzun şıklı yorum",kalip="uzun şıklı",z="orta",k="Sınıfta dört öğrenci kuvvet ile ilgili birer cümle söyledi.\n\n**Hangi öğrencinin söylediği bilimsel olarak doğrudur?**",s=["Kuvvetin büyüklüğünü belirtmek için sayı ve birim birlikte kullanılır; örneğin 15 N.","Kuvvetin yalnızca büyüklüğü vardır; hangi yöne uygulandığının önemi yoktur.","Dinamometrede bölme sayısı ne kadar fazlaysa cisim o kadar ağırdır.","Kuvvet bir cismin içinde saklanan madde miktarıdır ve kilogramla ölçülür."],cel=[None,"Kuvvetin yönü vardır.","Bölme sayısı ağırlığı göstermez.","Bu kütlenin tanımıdır."],coz="Kuvvet sayı ve N birimiyle ifade edilir.")
-t(tip="sayısal çıkarım",kalip="bağlam",z="zor",k="Bir dinamometrenin 0-20 N arasında 40 eşit bölmesi vardır. Bir cisim asıldığında gösterge 0'dan itibaren 13. bölme çizgisinde durdu.\n\n**Cismin dinamometreye uyguladığı kuvvet kaç N'dir?**",s=["6,5","13","26","3,25"],cel=[None,"Bölme sayısı değer sanılmış.","Bölme değeri 2 alınmış.","Bölme değeri 0,25 alınmış."],coz="Bir bölme 20 ÷ 40 = 0,5 N; 13 × 0,5 = 6,5 N.")
-t(tip="karar verme",kalip="bağlam",z="orta",k="Bir markette yaklaşık 30 N ağırlığındaki karpuzlar tartılacaktır. Elde 0-5 N, 0-10 N ve 0-50 N aralıklı üç dinamometre vardır.\n\n**Karpuzları ölçmek için hangi dinamometre kullanılmalıdır?**",s=["0-50 N","0-5 N","0-10 N","Üçü de kullanılabilir."],cel=[None,"Sınır aşılır.","Sınır aşılır.","Küçük olanlar bozulur."],coz="30 N'yi yalnızca 0-50 N aralıklı dinamometre ölçebilir.")
-t(tip="tahmin",kalip="bağlam",z="orta",k="Bir dinamometreye 2 N'lik bir cisim asıldığında yay 1 cm uzuyor.\n\n**Aynı dinamometreye 8 N'lik bir cisim asılırsa yay yaklaşık kaç cm uzar? (Ölçüm sınırı aşılmamaktadır.)**",s=["4","8","16","2"],cel=[None,"Kuvvet uzama sanılmış.","İki katı alınmış.","Yarısı alınmış."],coz="Her 2 N için 1 cm; 8 N için 4 cm.")
-t(tip="neden-sonuç",kalip="bağlam",z="orta",k="Dinamometrenin içinde esnek bir yay bulunur.\n\n**Dinamometrede yay kullanılmasının nedeni aşağıdakilerden hangisidir?**",s=["Yay, uygulanan kuvvet arttıkça daha çok uzar ve kuvvet kaldırılınca eski hâline döner.","Yay, dinamometreyi daha ağır yapar.","Yay, cismin kütlesini artırır.","Yay, kuvvet uygulanınca kısalır ve geri dönmez."],cel=[None,"Ağırlık amacıyla kullanılmaz.","Kütle değişmez.","Esnek yay geri döner."],coz="Esnek yayın uzaması kuvvetle orantılıdır ve yay eski hâline döner.")
-t(tip="öncüllü yargı",kalip="öncüllü",z="orta",sira=True,dogru="I ve II",k="Dinamometre ile doğru ölçüm için şu kurallar veriliyor:\n\nI. Ölçümden önce gösterge sıfıra ayarlanmalıdır.\nII. Ölçülecek kuvvet ölçüm sınırını aşmamalıdır.\nIII. Dinamometre yatay tutulmalıdır.\n\n**Bu kurallardan hangileri doğrudur?**",s=ONC,cel=["II de doğrudur.",None,"III yanlıştır.","III yanlıştır."],coz="Sıfır ayarı ve sınırı aşmamak gerekir; dinamometre dik tutulur.")
-t(tip="kuvvet nitelikleri",kalip="bağlam",z="kolay",k="Ali bir masayı sağa doğru 40 N büyüklüğünde kuvvetle itiyor.\n\n**Ali'nin uyguladığı kuvvetin büyüklüğü ve yönü aşağıdakilerin hangisinde doğru verilmiştir?**",s=["40 N, sağa","40 kg, sağa","40 N, sola","40 m, yukarı"],cel=[None,"Birim yanlıştır.","Yön yanlıştır.","Birim ve yön yanlıştır."],coz="Büyüklük 40 N, yön sağadır.")
-t(tip="ölçüm okuma",kalip="görselli",z="orta",g="G15",k="Görseldeki dinamometreye bir cisim asılmış ve gösterge görseldeki gibi durmuştur. Öğrenci değeri “7 N” olarak kaydetti.\n\n**Öğrencinin kaydıyla ilgili aşağıdakilerden hangisi doğrudur?**",s=["Yanlıştır; gösterge 3 N'yi göstermektedir.","Doğrudur; gösterge 7 N'yi göstermektedir.","Yanlıştır; gösterge 10 N'yi göstermektedir.","Yanlıştır; dinamometre kg cinsinden ölçer."],cel=[None,"Gösterge yukarıdan 3. çizgidedir.","10 ölçüm sınırıdır.","Birim N'dir."],coz="Ölçek üstten sıfırdan başlar; gösterge 3 N'dedir. Öğrenci ölçeği alttan okumuştur.")
-t(tip="grafik okuma",kalip="grafikli",z="zor",g="G32",k="Bir öğrenci boş sayılabilecek kadar hafif bir çantaya özdeş kitaplar koyup her seferinde çantayı dinamometreyle ölçtü ve sonuçları grafikte gösterdi.\n\n**Grafiğe göre çantada 5 kitap olsaydı ve öğrencinin elinde 0-20 N, 0-50 N aralıklı iki dinamometre bulunsaydı ölçüm sonucu ve seçilecek dinamometre ne olurdu?**",s=["30 N; 0-50 N aralıklı","30 N; 0-20 N aralıklı","24 N; 0-20 N aralıklı","36 N; 0-50 N aralıklı"],cel=[None,"Sınır aşılır.","Her kitap 6 N ekler.","Bir kitap fazla eklenmiş."],coz="Her kitap 6 N; 5 kitap 30 N. 0-20 N yetmez.")
-t(tip="grafik okuma",kalip="grafikli",z="zor",g="G33",k="Grafikte X ve Y yaylarına uygulanan kuvvet ile yayların uzama miktarları verilmiştir. Bu yaylardan biri dinamometre yapımında kullanılacaktır.\n\n**Daha küçük kuvvetleri daha kolay fark ettiren yay ve nedeni aşağıdakilerden hangisidir?**",s=["Y; aynı kuvvette daha çok uzar.","X; aynı kuvvette daha az uzar.","X; grafiği daha aşağıdadır.","İkisi aynıdır; aynı kuvvetler uygulanmıştır."],cel=[None,"Az uzayan yay küçük kuvvetleri zor gösterir.","Aşağıda olması daha az uzadığını gösterir.","Uzamalar farklıdır."],coz="Y yayı aynı kuvvette iki kat uzar; küçük kuvvet farkları daha belirgin görünür.")
-t(tip="duyarlılık",kalip="görselli",z="zor",g="G34",k="Görselde aynı K cismi iki farklı dinamometreyle ölçülmüştür. 1. dinamometrenin aralığı 0-5 N, 2. dinamometrenin aralığı 0-10 N'dir.\n\n**Ölçümlerle ilgili aşağıdakilerden hangisi doğrudur?**",s=["Ölçümlerden biri hatalıdır; aynı cisim iki dinamometrede aynı değeri göstermelidir.","İki ölçüm de doğrudur; dinamometre büyüdükçe cisim ağırlaşır.","Ölçüm aralığı büyük olan dinamometre her zaman daha doğru ölçer.","K cisminin uyguladığı kuvvet 7,5 N'dir; iki değer toplanmalıdır."],cel=[None,"Cisim değişmez.","Aralık doğruluğu belirlemez.","Değerler toplanmaz."],coz="1. dinamometre 2,5 N, 2. dinamometre 5 N gösteriyor; aynı cisim için farklı değer hatalı ölçümdür.")
-t(tip="varsayım (olsaydı)",kalip="bağlam",z="zor",k="Bir öğrenci, “Dinamometrenin içindeki yay yerine uzamayan sert bir çubuk olsaydı ne olurdu?” diye sordu.\n\n**Bu sorunun en doğru cevabı aşağıdakilerden hangisidir?**",s=["Farklı kuvvetler göstergeyi hareket ettiremez, ölçüm yapılamazdı.","Dinamometre daha hassas ölçüm yapardı.","Dinamometre kütleyi ölçmeye başlardı.","Gösterge her cisimde en alta inerdi."],cel=[None,"Uzama olmadan ölçüm olmaz.","Dinamometre kütle ölçmez.","Çubuk uzamaz, gösterge kıpırdamaz."],coz="Dinamometre yayın uzamasıyla çalışır; uzamayan çubukta gösterge hareket etmez.")
-t(tip="ilişki kurma",kalip="bağlam",z="zor",k="Bir dinamometreye 4 N'lik cisim asıldığında yay 2 cm, başka bir cisim asıldığında 5 cm uzadı.\n\n**İkinci cismin uyguladığı kuvvet kaç N'dir?**",s=["10","5","8","20"],cel=[None,"Uzama kuvvet sanılmış.","İki katı alınmış.","Dört katı alınmış."],coz="1 cm uzama 2 N'ye karşılık gelir; 5 cm için 10 N.")
-O=[]
-def o(**k): O.append(k)
-o(tip="ölçüm okuma",z="kolay",g="O1",k="Görselde K ve L cisimleri özdeş dinamometrelere asılmıştır.",p=[("K ve L'nin dinamometrelere uyguladığı kuvvetleri yazınız.","K: 5 N, L: 8 N.",4,"Biri doğruysa 2 puan."),("İki kuvvet arasındaki farkı hesaplayınız.","8 − 5 = 3 N.",2,"Birim eksikse 1 puan.")])
-o(tip="etki",z="kolay",g="O2",k="Görselde kaleye doğru giden top kaleci tarafından tutulmaktadır.",p=[("Kalecinin topa uyguladığı kuvvetin etkisini yazınız.","Hareket eden topu durdurur.",2,"Kısmi puan yoktur."),("Kuvvetin cisimler üzerindeki diğer iki etkisine birer günlük yaşam örneği veriniz.","Örnek: Hamuru sıkmak (şekil değiştirme), duran topa vurmak (hareket başlatma), topa raketle vurmak (yön değiştirme).",4,"Bir etki ve örneği doğruysa 2 puan.")])
-o(tip="ölçüm okuma",z="orta",g="O3",k="Görseldeki dinamometrenin ölçüm aralığı 0-20 N'dir.",p=[("Dinamometrenin bir bölmesinin kaç N olduğunu yazınız.","2 N.",2,"Kısmi puan yoktur."),("Gösterilen değeri yazınız.","15 N.",2,"Kısmi puan yoktur."),("Aynı cisimden iki tane asılırsa ne olacağını açıklayınız.","30 N olur; ölçüm sınırı (20 N) aşılır, yay bozulabilir.",3,"Yalnız 30 N yazılırsa 1 puan.")])
-o(tip="araç seçme",z="orta",g="O4",k="Tabloda iki dinamometrenin özellikleri verilmiştir.",p=[("3 N'lik bir silgiyi ölçmek için hangisinin seçilmesi gerektiğini nedeniyle yazınız.","A; bölmesi küçük olduğu için daha hassas ölçer ve 3 N ölçüm aralığındadır.",4,"Doğru seçim, neden yoksa 2 puan."),("60 N'lik bir çantayı ölçmek için hangisinin seçilmesi gerektiğini nedeniyle yazınız.","B; A'nın ölçüm sınırı 5 N'dir, 60 N'yi ölçemez.",3,"Doğru seçim, neden yoksa 1 puan.")])
-o(tip="kuvvet okları",z="orta",g="O5",k="Görselde bir kutuya uygulanan iki kuvvet oklarla gösterilmiştir.",p=[("Kuvvetlerin büyüklüğünü ve yönünü yazınız.","20 N sağa, 10 N sola.",4,"Bir kuvvetin hem büyüklüğü hem yönü doğruysa 2 puan."),("Okların uzunluğu ile kuvvetlerin büyüklüğü arasındaki ilişkiyi yazınız.","Büyük kuvvet uzun okla gösterilir; 20 N'lik okun uzunluğu 10 N'lik okun iki katıdır.",3,"Yalnız “büyük kuvvet uzun ok” yazılırsa 2 puan.")])
-o(tip="ölçme kuralları",z="kolay",g="O6",k="Görseldeki dinamometreyle ölçüm yapılacaktır.",p=[("Ölçüme başlamadan önce kontrol edilmesi gereken şeyi yazınız.","Göstergenin sıfırda olması.",2,"Kısmi puan yoktur."),("Doğru ölçüm için iki kural daha yazınız.","Dik tutmak, ölçüm sınırını aşmamak, gösterge durunca okumak, göz hizasından okumak.",4,"Bir kural doğruysa 2 puan.")])
-o(tip="grafik",z="orta",g="O7",k="Grafikte bir yayın asılan cisimlerin ağırlığına göre uzaması verilmiştir.",p=[("3 N'lik cisim asıldığında yayın uzamasını yazınız.","6 cm.",2,"Kısmi puan yoktur."),("Yaya 5 N'lik cisim asılırsa yayın kaç cm uzayacağını tahmin ediniz ve nasıl bulduğunuzu açıklayınız.","10 cm; her 1 N için 2 cm uzama vardır.",4,"Sonuç doğru, açıklama yoksa 2 puan.")])
-o(tip="kavram",z="kolay",k="Kuvvet günlük yaşamda pek çok olayda görülür.",p=[("Kuvvetin tanımını yazınız.","Cisimlere uygulanan itme ya da çekme etkisi.",2,"Kısmi puan yoktur."),("Kuvvetin birimini ve ölçme aracını yazınız.","Newton (N), dinamometre.",4,"Biri doğruysa 2 puan.")])
-o(tip="hata düzeltme",z="orta",k="Bir öğrenci defterine “Dinamometre ile kalemimin kütlesini ölçtüm: 2 kg.” yazdı.",p=[("Cümledeki iki hatayı bulup düzeltiniz.","Dinamometre kütle değil kuvvet ölçer; birim kg değil N olmalıdır.",4,"Bir hata düzeltilirse 2 puan.")])
-o(tip="sayısal",z="zor",k="Bir dinamometrenin 0-10 N aralığında 20 eşit bölmesi vardır.",p=[("Bir bölmenin değerini hesaplayınız.","0,5 N.",2,"Kısmi puan yoktur."),("Gösterge 7. bölmede durursa ölçülen kuvveti hesaplayınız.","3,5 N.",2,"Kısmi puan yoktur."),("Bu dinamometreyle ölçülemeyecek bir kuvvet değeri örneği vererek nedenini yazınız.","Örnek: 15 N; ölçüm sınırı 10 N'dir.",3,"Örnek doğru, neden yoksa 1 puan.")])
-o(tip="kuvvet nitelikleri",z="orta",k="Ayşe bir dolabı sola doğru 50 N, Can ise aynı dolabı sağa doğru 50 N kuvvetle itiyor.",p=[("İki kuvvetin benzer ve farklı yönlerini yazınız.","Benzer: büyüklükleri eşittir (50 N). Farklı: yönleri zıttır.",4,"Yalnız biri doğruysa 2 puan."),("İki kuvveti eşit uzunlukta zıt yönlü oklarla çizileceğini açıklayınız.","Oklar aynı uzunlukta, biri sağa biri sola çizilir.",2,"Kısmi puan yoktur.")])
-o(tip="deney tasarımı",z="zor",k="Bir öğrenci bir sırt çantasına kitap ekledikçe çantanın uyguladığı kuvvetin nasıl değiştiğini incelemek istiyor.",p=[("Kullanması gereken ölçme aracını yazınız.","Dinamometre (uygun ölçüm aralıklı).",2,"Kısmi puan yoktur."),("Deneyde değiştirilen ve ölçülen nicelikleri yazınız.","Değiştirilen: kitap sayısı; ölçülen: kuvvet (N).",4,"Biri doğruysa 2 puan."),("Beklenen sonucu yazınız.","Kitap sayısı arttıkça ölçülen kuvvet artar.",2,"Kısmi puan yoktur.")])
-o(tip="yay",z="orta",k="Dinamometrenin içinde esnek bir yay bulunur.",p=[("Yayın esnek olmasının dinamometre için önemini yazınız.","Kuvvet kaldırılınca yay eski hâline döner; dinamometre tekrar kullanılabilir.",3,"Yalnız “eski hâline döner” yazılırsa 2 puan."),("Ölçüm sınırı aşılırsa yaya ne olacağını yazınız.","Yay esnekliğini kaybeder, kalıcı olarak uzar; dinamometre bozulur.",3,"Yalnız “bozulur” yazılırsa 1 puan.")])
-o(tip="sınıflandırma",z="kolay",k="Günlük yaşamda yapılan bazı işler: kapıyı açmak için kolu çekmek, alışveriş arabasını itmek, ipte çamaşır asmak için ipi germek, topa tekme atmak.",p=[("Bu işlerden itme kuvveti olanları yazınız.","Alışveriş arabasını itmek, topa tekme atmak.",3,"Biri doğruysa 1,5 puan."),("Bu işlerden çekme kuvveti olanları yazınız.","Kapı kolunu çekmek, ipi germek.",3,"Biri doğruysa 1,5 puan.")])
-o(tip="ölçme hatası",z="orta",k="İki öğrenci aynı kalem kutusunu ölçtü. Ece 4 N, Efe ise 5 N buldu. Efe'nin dinamometresi cisim asılmadan önce 1 N gösteriyordu.",p=[("Hangi ölçümün doğru olduğunu yazınız.","Ece'nin ölçümü (4 N).",2,"Kısmi puan yoktur."),("Efe'nin hatasını ve nasıl düzeltilmesi gerektiğini açıklayınız.","Sıfır ayarı yapılmamış; ölçüm öncesi gösterge sıfıra getirilmelidir (ya da sonuçtan 1 N çıkarılmalıdır).",4,"Hata doğru, düzeltme yoksa 2 puan.")])
+GEM={
+"P01":("""Four people moving house, in four equal panels in one row, each panel with one simple symbol in the upper left corner. Panel 1 (yellow STAR): a woman stands behind an armchair with both palms on its back and pushes it away from herself across the floor, body leaning forward. Panel 2 (green TRIANGLE): a man stands in front of a chest of drawers and pulls an open drawer towards his own body by its handle, body leaning slightly back. Panel 3 (red CIRCLE): a teenager walks away and drags a wheeled suitcase behind him by its long handle. Panel 4 (blue SQUARE): a girl stands behind a large cardboard box and slides it forward away from her with both hands on its rear side. Direction of movement is clear from the body posture. No arrows, no other people.""",[]),
+"P03":("""Three identical-size spring scales (tube-shaped force meters with a ring on top and a hook at the bottom) hanging side by side in front view, with the front of the tube cut away so that the coil spring inside is fully visible. All three springs have the same length, the same number of coils and the same steel colour, but the thickness of the spring wire is very different: LEFT one, with a yellow STAR on the ring, has a very THIN wire; MIDDLE one, with a red CIRCLE on the ring, has a MEDIUM wire; RIGHT one, with a green TRIANGLE on the ring, has a very THICK wire, about four times thicker than the left one. Nothing hangs on the hooks. The scale area is left completely blank without marks. No suitcase, no hands.""",[]),
+"P08":("""Four sports-magazine style photos in one row, each with one simple symbol in the upper left corner. Photo 1 (yellow STAR): a foot has just kicked a football that was resting on the grass; the ball starts moving, one arrow pointing away from the foot. Photo 2 (green TRIANGLE): a goalkeeper holds a ball firmly in both hands against the chest; an arrow in front of the hands points towards the goalkeeper, no arrow after the catch. Photo 3 (red CIRCLE): a tennis ball meets a racket; one arrow shows the ball coming towards the racket and another arrow shows it leaving in a different direction; the ball stays round. Photo 4 (blue SQUARE): a hand presses down on a ball of modelling clay on a table; beside it a faint outline shows its former round shape and now it is clearly flattened. All balls in photos 1-3 stay perfectly round.""",[]),
+"P13":("""Two panels showing the same small spring scale from the front, with the front of the tube cut away so that the coil spring is visible. LEFT panel (yellow STAR in the corner): the thin spring is tightly coiled and short, the red pointer attached to the lower end of the spring is at the very top of the blank scale area, the hook is empty. RIGHT panel (green TRIANGLE in the corner): the hook is also empty, but the same spring is permanently stretched, its coils are widely and unevenly open, and the red pointer stays far down near the bottom of the scale area. The scale body, ring and hook have identical size in both panels. In the background a blurred fish market. No fish and no crate on the hook, no numbers.""",[]),
+"P16":("""Straight top-down view of a village square. A square wooden crate in the exact centre with four ropes tied to the middle of its four sides. Four children each pull one rope away from the crate: one child on the LEFT side of the picture with a yellow STAR on the T-shirt, one at the TOP with a green TRIANGLE, one on the RIGHT with a red CIRCLE, one at the BOTTOM with a blue SQUARE. Every rope is tight and straight and exactly horizontal or vertical in the picture; every child leans back away from the crate. The crate does not move. No arrows, no other people.""",[]),
+"P19":("""Three close-up photos one below the other of two hands stretching the same flat red rubber band horizontally above a plain desk; the left hand is always at the same position. Photo with a yellow STAR: the band is stretched to a MEDIUM length, about twice its natural length. Photo with a green TRIANGLE: the band is hardly stretched, it is the SHORTEST. Photo with a red CIRCLE: the band is stretched very long, about four times its natural length, thin and tight, it is the LONGEST. Order from top to bottom: star, triangle, circle. The hands are correct with five fingers each. No ruler, no arrows.""",[]),
+"P22":("""Two panels side by side in a kitchen. In both panels an identical spring scale hangs from the same hook at the same height, upright, ring on top and hook at the bottom, and an identical red apple hangs from the scale by its stem. LEFT panel (yellow STAR in the corner): an older girl stands next to it, her hands are away from the apple, the apple hangs completely free; the red pointer is in the middle of the blank scale area. RIGHT panel (green TRIANGLE in the corner): a small boy holds his open palm under the apple and touches and supports it from below; the red pointer is clearly higher, near the top of the blank scale area. The scales have no numbers. No arrows.""",[]),
+"P26":("""A tidy scientific comparison chart with four rows and three columns, drawn without any text. Each row begins with a symbol and shows one strip of material hanging from a clamp in three moments: first column before the force, second column while a small metal weight pulls it down, third column after the weight has been removed. Row 1 (yellow STAR): a grey strip; it becomes longer with the weight and STAYS long after the weight is removed. Row 2 (green TRIANGLE): a coiled metal spring; it becomes clearly longer with the weight and RETURNS exactly to its first length. Row 3 (red CIRCLE): a brown wooden stick; its length is the same in all three moments. Row 4 (blue SQUARE): a paper strip; it is torn into two pieces with the weight and stays torn. All first-column lengths are equal. Thin horizontal guide lines help to compare lengths.""",[]),
+"P28":("""Side view of three identical round trampolines in a row in a gym, drawn at eye level so that the sagging of the elastic sheet below the frame is clearly visible. On each trampoline one athlete stands perfectly still in the middle. In front of each trampoline there is one symbol on the floor. First trampoline (yellow STAR): the sheet sags a MEDIUM amount. Second trampoline (green TRIANGLE): the sheet sags the MOST, almost touching the floor. Third trampoline (red CIRCLE): the sheet sags only a LITTLE. The three athletes have the same height and similar clothes, so their size does not give the answer. No arrows, no jumping, no numbers.""",[]),
+"P30":("""Two panels one above the other, both seen straight from above on a table. In each panel an identical yellow toy truck moves to the right, shown by a thin arrow in front of it, and a tube-shaped spring scale is hooked to its front bumper with a short string, held by a hand at the other end. UPPER panel (yellow STAR in the corner): the scale lies exactly in one straight line with the string and the direction of movement. LOWER panel (green TRIANGLE in the corner): the string goes straight to the right but the body of the scale is held turned at an angle of about 45 degrees to the string, so the metal rod with the hook is bent against the edge of the tube opening and rubs on it. The scale area is blank, without numbers. Correct hands with five fingers.""",[]),
+"P33":("""One large spring scale in front view, half cut away like a textbook diagram, hanging from a ring. Four parts are clearly visible and each has one coloured symbol next to it connected by a thin line: a yellow STAR points to the coil spring inside the tube, a green TRIANGLE points to the red pointer fixed to the lower end of the spring, a red CIRCLE points to the row of evenly spaced scale lines on the edge of the tube, a blue SQUARE points to the hook at the bottom. The scale lines have no numbers. Nothing hangs on the hook. Plain white background, no hands.""",[]),
+"P35":("""A boy measures a glass jar with a spring scale in a school laboratory, seen from the side. He holds the spring scale by its ring in his raised hand; the jar hangs from the hook on a string, but the bottom of the jar still rests on the table top, so the string is not tight. The boy's head is far below the pointer: he looks steeply upwards from below at the scale instead of at eye level, shown clearly by the position of his head. On the table there is also an open notebook with blank pages. The scale area has lines but no numbers. No arrows, no other people, correct hands.""",[]),
+"P37":("""A school corridor with a light glass door that opens by pulling. A girl holds a tube-shaped spring scale horizontally; its hook is attached to the door handle and she pulls the scale straight towards herself; the door is opened only a little. The door has THREE identical handles at the same height: one close to the hinges with a red CIRCLE beside it, one in the middle of the door with a green TRIANGLE beside it, one at the edge far from the hinges with a yellow STAR beside it. The hook is on the STAR handle. The hinges on the other side are clearly visible. The scale has no numbers. No other people, no arrows.""",[]),
+"P38":("""Upper row: three spring scales of the same body size with the tube cut away, showing the coil spring: the first with a yellow STAR has a very THICK spring wire, the second with a green TRIANGLE has a very THIN spring wire, the third with a red CIRCLE has a MEDIUM spring wire. Lower row, separate from the scales with a clear gap: three objects with their realistic sizes: a single pencil sharpener, a full school backpack, a large sack of potatoes. The order in the lower row is: backpack, potato sack, pencil sharpener. Nothing is connected, there are no lines between the scales and the objects. The scale areas are blank, no numbers.""",[]),
+"P40":("""A comic strip with four panels without speech bubbles, showing scenes from an ice hockey match with a black puck on ice, each panel with one symbol in the corner. Panel 1 (yellow STAR): the puck lies still, a player's stick touches it and it starts to slide, short motion lines behind the puck. Panel 2 (green TRIANGLE): the sliding puck hits a second player's stick and goes on in a clearly different direction, the bent path is shown by a dashed line. Panel 3 (red CIRCLE): the goalkeeper's big glove presses on the puck and it stands still, the dashed path ends under the glove. Panel 4 (blue SQUARE): after the match a coach squeezes an empty aluminium drink can in his hand and the can is crushed. No arrows, no numbers on the shirts.""",[]),
+"P42":("""A kitchen scene in front view: a white fridge door with two different round fridge magnets on it, side by side at the same height: a small magnet with a yellow STAR on it and a large magnet with a green TRIANGLE on it. Each magnet has a tiny metal ring on its front. A child pulls the STAR magnet straight away from the door with a tube-shaped spring scale hooked into its ring; the scale is horizontal and at right angles to the door, the magnet is still touching the door. The TRIANGLE magnet has nothing attached. The scale area is blank, without numbers. Correct hands with five fingers, no arrows.""",[]),
+"P43":("""A playground with two spring riders (animal seats on one big vertical coil spring each) in side view, both without riders. The left one, a yellow duck with a STAR sign on the ground, stands on a coil spring made of THIN wire. The right one, a green dinosaur with a TRIANGLE sign on the ground, stands on a coil spring of the same height made of very THICK wire. The two springs are clearly visible and their difference in wire thickness is obvious. The two seats have the same size. No people, no arrows, no other playground equipment.""",[]),
+}
+T=[
+Q("siniflandirma","görselli","KG8","kolay","""Bir taşınma günü evdekiler farklı işler yapıyor. Komşuları Hale, kimin itme, kimin çekme kuvveti uyguladığını anlamaya çalışıyor. Her kişinin üstünde bir işaret bulunuyor ve hepsi eşyaya elleriyle dokunuyor.
+
+**Çekme kuvveti uygulayan iki kişinin işaretleri hangileridir?**""",
+"Üçgen ve daire",[
+("Yıldız ve kare","İtme ile çekmeyi karıştırır; bu iki kişi eşyayı kendinden uzaklaştırmaktadır."),
+("Yıldız ve üçgen","Yalnız elin eşyaya değmesine bakar; yıldızlı kişi koltuğu önüne katıp itmektedir."),
+("Daire ve kare","Bavul çekmeyi doğru bulur ama kutuyu gövdesinden ileri süren kişiyi de çekiyor sanır.")],
+"Çekmede eşya, kuvveti uygulayan kişiye doğru gelir. Üçgenli kişi çekmeceyi kendine doğru açmakta, daireli kişi bavulu arkasından getirmektedir. Yıldızlı ve kareli kişiler ise eşyanın arkasında durup onu ileri itmektedir.",
+"P01","Kişilerin eşyaya göre duruşu ve hareketi yalnız görselde görülür."),
+
+Q("olcum_okuma","görselli","KG9","kolay","""Bir depo görevlisi, sandığı çekerken ne kadar kuvvet uyguladığını merak ediyor. Dinamometrenin kancasını sandığa takıp öteki ucundan tutuyor ve sandığı sabit bir hızla sağa doğru çekiyor.
+
+**Görevlinin uyguladığı kuvvetin büyüklüğü kaç N'dir?**""",
+"14",[
+("6","Bölmeleri sıfırdan değil 20'den geriye doğru sayar; 20 − 14 = 6 bulur."),
+("10","Göstergeye en yakın yazılı sayılardan küçüğünü yazar, aradaki dört bölmeyi saymaz."),
+("16","15'ten geriye bir bölme gitmek yerine ileriye bir bölme gider.")],
+"Ölçekte 10 ile 15 arasında 5 eşit bölme vardır; her bölme 1 N'dir. Kırmızı gösterge 10'dan 4 bölme sonradadır: 10 + 4 = 14. Kuvvetin büyüklüğü 14 N'dir; ölçek yatay dursa da okuma sıfırdan başlar.",
+"P02","Göstergenin yeri ve bölmeler yalnız dinamometrenin çiziminde görülür.",sira=True),
+
+Q("arac_secimi","görselli","KG8","orta","""Havaalanında görevli Selim, dolu bavulların tutamağına uygulanan kuvveti ölçecek. Önünde, içindeki yayı görünen üç dinamometre var. Yayların boyu ve cinsi aynı, yalnız kalınlıkları farklıdır.
+
+**Selim'in hangi dinamometreyi seçmesi uygundur ve bunun nedeni nedir?**""",
+"Üçgenli; kalın yay, büyük kuvvetle çekilince esnekliğini kolay kaybetmez.",[
+("Yıldızlı; ince yay, büyük kuvvetle çekilince daha az uzar ve bozulmaz.","İnce yayın zor uzadığını sanır; ince yay aynı kuvvetle daha çok uzar ve büyük kuvvette bozulabilir."),
+("Daireli; orta kalınlıktaki yay, her büyüklükteki kuvveti ölçmeye uygundur.","Tek dinamometrenin her kuvveti ölçeceğini sanır; yay, ölçülecek kuvvete göre seçilir."),
+("Yıldızlı; ince yay, bavulun uyguladığı kuvveti azaltıp ölçümü kolaylaştırır.","Yayın kuvveti azalttığını sanır; dinamometre kuvveti değiştirmez, yalnız ölçer.")],
+"Dolu bavul büyük bir kuvvet uygular. Büyük kuvvetler kalın yaylı dinamometreyle ölçülür; görselde en kalın yay üçgenli dinamometrededir. İnce yay büyük kuvvetle çok fazla uzar ve eski boyuna dönemeyebilir.",
+"P03","Yayların kalınlığı yalnız görselde görülür."),
+
+Q("olcum_okuma","görselli","KG9","orta","""Bir spor bilimci, sporcunun parmağıyla uyguladığı kuvveti ölçüyor. Dinamometrenin ölçeği uzun olduğu için yalnız göstergenin bulunduğu bölümün yakından fotoğrafını çekiyor.
+
+**Fotoğraftaki ölçeğe göre ölçülen kuvvet kaç N'dir?**""",
+"6,6",[
+("6,3","Her bölmeyi 0,1 N sanır; 6 ile 7 arası 10 değil 5 bölmeye ayrılmıştır."),
+("6,5","Göstergeyi iki sayının tam ortasında sanır; ortada bölme çizgisi yoktur."),
+("7,4","Bölmeleri 7'den geriye sayar ama bulduğu 0,4'ü 7'ye ekler.")],
+"6 ile 7 arasında 5 eşit bölme vardır; bir bölme 1 : 5 = 0,2 N'dir. Gösterge 6'dan sonraki 3. çizgidedir: 3 · 0,2 = 0,6. Ölçülen kuvvet 6 + 0,6 = 6,6 N'dir.",
+"P04","Bölme sayısı ve göstergenin yeri yalnız fotoğraftaki ölçekten okunur.",sira=True),
+
+Q("temsil","görselli","KG7","kolay","""Animasyon stüdyosunda bir çizer, bir geminin halatına uygulanan kuvveti okla gösterecek. Senaryoda kuvvetin 15 N büyüklüğünde ve sola doğru olduğu yazıyor. Çizer dört ok deniyor.
+
+**Senaryoya uyan ok hangisidir?**""",
+"K",[
+("L","Yalnız büyüklüğü denetler; L oku da 3 kare uzunluğundadır ama sağa doğrudur."),
+("M","Yalnız uzunluğa bakar; M oku 3 kare uzunluğunda ama aşağı doğrudur."),
+("N","Yalnız yönü denetler; N oku sola doğrudur ama 5 kare, yani 25 N'dir.")],
+"Bir kare kenarı 5 N'yi gösterdiğine göre 15 N'lik ok 15 : 5 = 3 kare uzunluğunda olmalıdır. Aynı zamanda sola bakmalıdır. İki koşulu birlikte sağlayan ok K'dir. L ve M'nin yönü, N'nin büyüklüğü uygun değildir.",
+"P05","Okların yönü, uzunluğu ve ölçeği yalnız çizimdedir.",sira=True),
+
+Q("kayit_denetleme","tablolu","KG9","kolay","""Dört öğrenci aynı dolabın kapağını dinamometreyle çekerek açıyor. Her öğrenci kapağı açarken uyguladığı kuvveti deftere farklı biçimde yazıyor. Öğretmen, kuvvetin büyüklüğünü birimiyle birlikte veren kaydı arıyor.
+
+**Öğretmenin aradığı kayıt kimindir?**""",
+"Oya",[
+("Pelin","Kuvvetin sayısını yeterli sayar; birim yazılmadığı için kayıt eksiktir."),
+("Rıza","Ölçümde gram kullanıldığını sanır; gram kuvvet birimi değildir."),
+("Sarp","Karşılaştırma yapan sözü ölçüm sanır; bu kayıtta sayı da birim de yoktur.")],
+"Kuvvetin büyüklüğü bir sayı ve Newton (N) birimiyle yazılır. Tabloda bu iki parçayı taşıyan kayıt Oya'nın \"8 N\" kaydıdır. Pelin birimi unutmuş, Rıza kuvvet birimi olmayan gramı kullanmış, Sarp ise ölçüm yerine yorum yazmıştır.",
+"P06","Öğrencilerin kayıtları yalnız tabloda yazılıdır."),
+
+Q("veri_yorumlama","grafikli","KG3","orta","""Bir mutfak aletleri şirketi, kavanoz açacağını deniyor. Açacağın kolunu çeken kuvvet her saniye ölçülüyor. Kapak açıldığı anda kolu çekmek birden kolaylaşıyor.
+
+**Grafiğe göre kapak hangi zaman aralığında ve en çok kaç N'lik kuvvet uygulandıktan sonra açılmıştır?**""",
+"3-4. saniyeler arasında, 18 N",[
+("0-1. saniyeler arasında, 6 N","İlk ölçümü açılma anı sanır; bu sırada kuvvet hâlâ artmaktadır."),
+("2-3. saniyeler arasında, 18 N","En büyük kuvveti doğru okur ama kolaylaşmanın 3. saniyeden sonra başladığını gözden kaçırır."),
+("4-5. saniyeler arasında, 4 N","Kuvvetin sabit kaldığı bölüme bakar; kapak o sırada çoktan açılmıştır.")],
+"Kuvvet 0'dan 3. saniyeye kadar artıp 18 N olur, sonra 4. saniyede 4 N'ye iner. Kolaylaşma 3. ve 4. saniyeler arasındadır; kapak bu aralıkta açılmıştır. Açılmadan önce uygulanan en büyük kuvvet 18 N'dir.",
+"P07","Kuvvetin zamanla nasıl değiştiği yalnız grafikte görülür."),
+
+Q("siniflandirma","görselli","KG12","kolay","""Bir spor dergisi, "Kuvvet neyi değiştirir?" başlıklı sayfaya dört fotoğraf koyacak. Fotoğraflardaki oklar, kuvvet uygulanmadan önceki ve uygulandıktan sonraki hareketi gösteriyor.
+
+**Hangi işaretli fotoğraf, kuvvetin cismin şeklini değiştirdiğini anlatmaktadır?**""",
+"Kare",[
+("Yıldız","Topun harekete geçmesini şekil değişimi sanır; topun biçimi aynı kalmıştır."),
+("Üçgen","Topun durdurulmasını şekil değişimi sanır; burada değişen yalnız harekettir."),
+("Daire","Topun yön değiştirmesini şekil değişimi sanır; topun biçimi bozulmamıştır.")],
+"Kare işaretli fotoğrafta elin sıktığı hamur yassılmıştır; kuvvet cismin şeklini değiştirmiştir. Yıldızlı fotoğrafta duran top harekete geçer, üçgenlide gelen top durur, dairelide topun yönü değişir.",
+"P08","Cisimlerin önceki ve sonraki durumu yalnız fotoğraflardadır."),
+
+Q("karsilastirma","görselli","KG1","zor","""Bir hayvan barınağında K, L ve M mama torbaları farklı dinamometrelere asılıyor. Gönüllü Ferhat, göstergesi en aşağıda duran dinamometredeki torbanın en büyük kuvveti uyguladığını düşünüyor.
+
+**Ölçeklere göre torbaların uyguladığı kuvvetler büyükten küçüğe nasıl sıralanır?**""",
+"M - L - K",[
+("K - L - M","Ferhat gibi yalnız göstergenin yüksekliğine bakar; ölçeklerdeki sayılar farklıdır."),
+("L - K - M","K ile L'yi doğru sıralar ama M'nin göstergesi yukarıda durduğu için onu en küçük sanır."),
+("M - K - L","M'nin en büyük olduğunu bulur ama K'nin göstergesi daha aşağıda diye K'yi L'den büyük sanır.")],
+"Her dinamometrenin kendi ölçeği okunur: K 4 N, L 6 N, M 10 N. Büyükten küçüğe sıra M, L, K'dir. Göstergenin aşağıda durması tek başına büyük kuvvet demek değildir, çünkü dinamometrelerin ölçüm sınırları farklıdır.",
+"P09","Ölçeklerin sınırları ve göstergelerin yeri yalnız çizimdedir."),
+
+Q("hata_bulma","görselli","KG6","zor","""Bir bisiklet tamircisi, fren kolunu çeken kuvveti ölçtükten sonra dinamometrenin boşken de sıfırı göstermediğini fark ediyor. Dinamometreyi boş durumda ve kola takılıyken gösteren iki çizim yapıyor.
+
+**Fren kolu gerçekte dinamometreye kaç N'lik kuvvet uygulamıştır?**""",
+"5",[
+("1","Boş dinamometrenin gösterdiği değeri yazar; bu değer ölçümdeki hatadır."),
+("6","İkinci çizimde okunan değeri doğru sayar, başlangıçtaki kaymayı hesaba katmaz."),
+("7","Kaymayı çıkarmak yerine ekler: 6 + 1 = 7.")],
+"Dinamometre boşken 1 N göstermektedir; bu yüzden her ölçümde değeri 1 N fazla gösterir. Kola takılıyken 6 N okunmuştur. Gerçek kuvvet 6 − 1 = 5 N'dir. Doğru ölçüm için önce sıfır ayarı yapılmalıydı.",
+"P10","Boş ve takılı durumda okunan değerler yalnız çizimlerdedir.",sira=True),
+
+Q("dy_dizisi","bağlam","KG10","orta","""Okul radyosunda "Fende bir dakika" bölümü için dört cümle hazırlanıyor: "Kuvvet, cisimleri itme ya da çekmedir." "Dinamometrenin içinde esnek bir yay bulunur." "Kuvvetin büyüklüğü gram ile yazılır." "Bir dinamometre her büyüklükteki kuvveti ölçebilir."
+
+**Cümleler sırayla doğru (D) ya da yanlış (Y) olarak işaretlenirse hangi dizi oluşur?**""",
+"D - D - Y - Y",[
+("D - Y - Y - D","Yayın esnek olması gerektiğini bilmez ve tek dinamometrenin yeteceğini sanır."),
+("D - D - D - Y","Gramı kuvvet birimi sanır; kuvvetin birimi Newton'dur (N)."),
+("Y - D - Y - D","Kuvveti yalnız çekme sanır ve dinamometrenin ölçüm sınırı olduğunu unutur.")],
+"İlk iki cümle doğrudur; itme ve çekme kuvvettir, dinamometre esnek yayla çalışır. Üçüncü cümle yanlıştır, birim Newton'dur (N). Dördüncü cümle de yanlıştır; her dinamometrenin bir ölçüm sınırı vardır."),
+
+Q("arac_secimi","grafikli","KG15","zor","""Bir atölye, uygulanan küçük kuvvet farklarını kolayca gösterecek bir dinamometre istiyor. Bu dinamometreyle en çok 8 N'lik kuvvetler ölçülecek. Atölyenin elinde K ve L yayları var.
+
+**Grafiğe göre hangi yay seçilmelidir ve bunun nedeni nedir?**""",
+"K; 8 N'de sınırı aşmaz ve her 1 N'de daha çok uzar.",[
+("K; 8 N'de sınırı aşmaz ve her 1 N'de daha az uzar.","Doğru yayı seçer ama gerekçesi terstir; K her 1 N'de 2 cm uzar, bu L'den çoktur."),
+("L; 8 N'de sınırı aşmaz ve her 1 N'de daha çok uzar.","Çizginin sağa doğru uzamasını çok uzama sanır; L 50 N'de ancak 20 cm uzar."),
+("L; 50 N'ye dayandığı için küçük farkları daha iyi gösterir.","Ölçüm sınırının büyük olmasını duyarlı ölçüm sanır; L'nin göstergesi küçük farklarda az oynar.")],
+"K yayı 10 N'de 20 cm uzar; her 1 N'de 2 cm eder. L yayı 50 N'de 20 cm uzar; her 1 N'de yarım santimetreden azdır. İki yay da 8 N'ye dayanır ama küçük kuvvet farkları K'de daha büyük uzama olarak görülür.",
+"P11","Yayların uzama miktarları ve sınırları yalnız grafiktedir."),
+
+Q("hata_bulma","tablolu","KG4","orta","""Üç grup aynı dört eşyayı, sınırları yeterli olan özdeş dinamometrelerle ölçüyor. Öğretmen, sonuçlardan birinin ötekilerle uyuşmadığını görüyor ve o ölçümün yinelenmesini istiyor.
+
+**Tabloya göre hangi ölçüm yinelenmelidir?**""",
+"2. grubun matara ölçümü",[
+("1. grubun kalemlik ölçümü","En küçük değerlerden birini hatalı sanır; kalemlik için üç grup da 2-2,5 N bulmuştur."),
+("3. grubun sözlük ölçümü","En büyük değeri hatalı sanır; sözlük için üç grup da 12 N'ye yakın değer bulmuştur."),
+("2. grubun makas ölçümü","Aynı sütundaki hatayı öteki satıra taşır; makas için üç değer birbirine yakındır.")],
+"Aynı eşyanın üç ölçümü birbirine yakın olmalıdır. Kalemlik 2 - 2,5 - 2, makas 1 - 1 - 1,5, sözlük 12 - 12 - 12,5 N'dir. Matarada iki grup 6 N bulmuşken 2. grup 9 N yazmıştır; bu ölçüm yinelenmelidir.",
+"P12","Grupların ölçüm sonuçları yalnız tabloda verilir."),
+
+Q("neden_sonuc","görselli","KG17","orta","""Balık halinde çalışan Cahit, ince yaylı küçük dinamometresine çok büyük bir balık kasası asıyor. Kasayı çıkardıktan sonra dinamometrenin boş hâline bakıyor. Yıldızlı görsel kasa asılmadan önceki, üçgenli görsel kasa çıkarıldıktan sonraki durumu gösteriyor.
+
+**Üçgenli görseldeki duruma yol açan olay aşağıdakilerden hangisidir?**""",
+"Kasanın uyguladığı kuvvet yayın sınırını aşmış, yay esnekliğini kaybetmiştir.",[
+("Kasanın uyguladığı kuvvet çok küçük kalmış, yay hiç uzamamıştır.","Yayın boyunun değiştiğini gözden kaçırır; yay, kasa çıkarıldıktan sonra bile uzundur."),
+("Kasa çıkarılınca yaya uygulanan kuvvet artmış, yay biraz daha uzamıştır.","Kasa yokken de kuvvetin sürdüğünü sanır; kasa çıkarılınca bu kuvvet ortadan kalkar."),
+("Yay eski boyuna dönmüş, yalnız göstergenin rengi değişmiştir.","İki görseli karşılaştırmaz; üçgenli görselde yayın sarımları açılmış, gösterge aşağıda kalmıştır.")],
+"Yıldızlı görselde yay sık sarımlıdır ve gösterge en üsttedir. Üçgenli görselde kasa olmadığı hâlde sarımlar açık, gösterge aşağıdadır. Yay esnek bir cisimdir ama sınırından büyük bir kuvvetle çekilirse eski boyuna dönemez. Bu dinamometre artık doğru ölçüm yapmaz.",
+"P13","Yayın önceki ve sonraki durumu yalnız iki görsel karşılaştırılarak anlaşılır."),
+
+Q("dallanmis_agac","görselli","KG8","orta","""Bir bilim merkezinin labirentinde ziyaretçiler, duvardaki ifade doğruysa "D", yanlışsa "Y" yolundan gidiyor. Ziyaretçi Leman her ifadede doğru kararı veriyor.
+
+**Leman labirentten hangi çıkışla ayrılır?**""",
+"3. çıkış",[
+("1. çıkış","Dinamometrenin sıcaklık ölçtüğünü doğru sayar; dinamometre kuvveti ölçer."),
+("2. çıkış","İlk ifadede yanılıp soldaki yola girer; ilk ifade yanlış olduğundan sağdaki yol izlenmelidir."),
+("4. çıkış","Sağdaki yolu doğru seçer ama ok uzunluğunun büyüklüğü gösterdiğini bilmediği için Y yoluna sapar.")],
+"İlk ifade yanlıştır; dinamometre sıcaklığı değil kuvvetin büyüklüğünü ölçer, Y yolu izlenir. Sağ kutudaki ifade doğrudur; aynı ölçekte çizilen oklardan uzun olanı daha büyük kuvveti gösterir. D yolu 3. çıkışa götürür.",
+"P14","Karar verilecek ifadeler yalnız labirent şemasında yazılıdır.",sira=True),
+
+Q("oruntu_tahmin","grafikli","KG14","zor","""Kütüphane kulübü, bir çantaya birer birer özdeş kitap koyuyor ve çantanın dinamometreye uyguladığı kuvveti her seferinde ölçüyor. Sonuçları grafikte gösteriyor. Kulüp, çantaya 6 kitap konunca da ölçüm yapmak istiyor.
+
+**6 kitap için beklenen kuvvet ve seçilmesi gereken dinamometre hangisidir?**""",
+"22 N; ölçüm sınırı 50 N olan",[
+("18 N; ölçüm sınırı 20 N olan","Yalnız kitapları hesaplar (6 · 3 = 18), boş çantanın uyguladığı 4 N'yi unutur."),
+("22 N; ölçüm sınırı 20 N olan","Kuvveti doğru bulur ama 22 N'nin 20 N sınırını aştığını denetlemez."),
+("26 N; ölçüm sınırı 50 N olan","3 kitaptaki 13 N'yi ikiye katlar; boş çantanın uyguladığı kuvveti iki kez saymış olur.")],
+"Grafikte boş çanta 4 N, her yeni kitap 3 N daha uygular: 4, 7, 10, 13. 6 kitap için 4 + 6 · 3 = 22 N beklenir. Bu değer 20 N sınırını aşar; ölçüm sınırı 50 N olan dinamometre seçilmelidir.",
+"P15","Boş çantanın ve her kitabın uyguladığı kuvvet yalnız grafikten bulunur."),
+
+Q("karsilastirma","görselli","KG2","kolay","""Bir köy şenliğinde dört çocuk, ortadaki sandığa bağlı halatları çekiyor. Yukarıdan çekilen fotoğrafta her çocuğun yanında bir işaret bulunuyor. Çocuklar halatı kendilerine doğru çekiyor.
+
+**Yıldızlı çocuğun uyguladığı kuvvetle zıt yönlü kuvveti hangi çocuk uygular?**""",
+"Daireli çocuk",[
+("Üçgenli çocuk","Yandaki çocuğu seçer; üçgenli çocuk sandığı yukarı doğru çekmektedir."),
+("Kareli çocuk","Zıt yönü yalnız farklı yön sanır; kareli çocuk aşağı doğru çekmektedir."),
+("Üçgenli ve kareli çocuklar","Birbirine zıt olan öteki iki çocuğu seçer; onlar yıldızlı çocuğa göre zıt yönde değildir.")],
+"Kuvvetin büyüklüğü gibi yönü de vardır. Yıldızlı çocuk sandığın solunda durup sola doğru çeker. Sandığın tam karşı tarafında, sağda duran daireli çocuk sağa doğru çeker; bu iki yön birbirine zıttır.",
+"P16","Çocukların sandığa göre yeri yalnız fotoğrafta görülür."),
+
+Q("gorus_degerlendirme","görselli","KG18","zor","""Bir marangoz, aynı tahtayı iki farklı dinamometreye asıyor. Çırağı, "Göstergeler farklı yükseklikte durduğuna göre tahta iki dinamometreye farklı kuvvet uyguluyor." diyor. Marangoz çırağına katılmıyor.
+
+**Marangozun görüşünü destekleyen açıklama hangisidir?**""",
+"İki gösterge de 6 N'yi gösteriyor; yükseklik farkı ölçeklerin farklı olmasındandır.",[
+("Göstergesi aşağıda duran dinamometre daha büyük ölçer; tahta ona 8 N uygulamıştır.","Ölçekteki sayıya bakmadan yüksekliği okur; gösterge iki ölçekte de 6 çizgisindedir."),
+("Ölçüm sınırı büyük olan dinamometre daha doğrudur; ötekinin sonucu sayılmaz.","Sınırı büyük olanın her zaman daha doğru ölçtüğünü sanır; 6 N iki dinamometrenin de sınırı içindedir."),
+("İki göstergenin ortası alınmalıdır; tahtanın uyguladığı kuvvet 15 N'dir.","Ölçüm sınırları olan 10 ile 20'nin ortasını alır; göstergelerin okunan değerini kullanmaz.")],
+"Sol ölçek 0-10 N, sağ ölçek 0-20 N arasındadır ve ikisinde de gösterge 6 N'dedir. Tahta aynı olduğundan uyguladığı kuvvet değişmez. Sınırı büyük olan ölçekte 6 çizgisi daha yukarıda olduğu için göstergeler farklı yükseklikte durur.",
+"P17","İki ölçeğin sınırı ve gösterdiği değer yalnız çizimde okunur."),
+
+Q("arac_secimi","tablolu","KG13","zor","""Bir oyuncak fabrikasında, tetiği çekmek için gereken kuvvetin 7,5 N olup olmadığı denetlenecek. Mühendis, bu kuvveti ölçüm sınırını aşmadan ve ölçekte tam bir çizgiye denk gelecek biçimde okumak istiyor.
+
+**Tablodaki dinamometrelerden hangisi bu iş için uygundur?**""",
+"L",[
+("K","En küçük bölmeli olanı seçer ama 7,5 N'nin 5 N sınırını aştığını gözden kaçırır."),
+("M","Sınırı yeterli bulur ama 1 N'lik bölmelerde 7,5 değerinin çizgiye denk gelmediğini atlar."),
+("N","Sınırı en büyük olanı en iyi sanır; 5 N'lik bölmelerde 7,5 iki çizginin arasında kalır.")],
+"K'nin ölçüm sınırı 5 N'dir, 7,5 N'yi ölçemez. M'nin çizgileri 7 ve 8'e, N'nin çizgileri 5 ve 10'a denk gelir; 7,5 arada kalır. L'nin sınırı 10 N, bir bölmesi 0,5 N'dir; 7,5 : 0,5 = 15. çizgiye tam denk gelir.",
+"P18","Dinamometrelerin sınırları ve bölme değerleri yalnız tabloda verilir.",sira=True),
+
+Q("karsilastirma","görselli","KG3","kolay","""Gökçe aynı paket lastiğini üç kez farklı kuvvetlerle çekiyor. Her çekişte lastiğin bir fotoğrafı alınıyor ve fotoğraflar işaretleniyor. Lastik kopmuyor ve bırakılınca eski boyuna dönüyor.
+
+**Fotoğraflara göre uygulanan kuvvetler büyükten küçüğe nasıl sıralanır?**""",
+"Daire - yıldız - üçgen",[
+("Yıldız - üçgen - daire","Fotoğrafların soldan sağa sırasını yazar, lastiğin boylarını karşılaştırmaz."),
+("Üçgen - yıldız - daire","Kısa kalan lastiğe daha büyük kuvvet uygulandığını sanır; ilişki terstir."),
+("Daire - üçgen - yıldız","En çok uzayanı doğru bulur ama kalan iki fotoğraftaki boyları karıştırır.")],
+"Esnek bir cisim, daha büyük kuvvetle çekilince daha çok uzar. Lastik en uzun daireli, en kısa üçgenli fotoğraftadır; yıldızlı fotoğrafta ikisinin arasındadır. Kuvvetler de büyükten küçüğe daire, yıldız, üçgen diye sıralanır.",
+"P19","Lastiğin üç durumdaki boyu yalnız fotoğraflarda görülür."),
+
+Q("karar_verme","grafikli","KG8","kolay","""Bir anaokulu, çocuklar için dolap alacak. Çekmeceler 10 N'den küçük bir kuvvetle açılabilmeli, ama kendiliğinden açılmaması için bu kuvvet 5 N'den büyük olmalıdır.
+
+**Grafiğe göre okul hangi dolabı almalıdır?**""",
+"Metal dolabı",[
+("Plastik dolabı","En kolay açılanı seçer; 4 N, istenen 5 N'den küçüktür ve çekmece kendiliğinden açılabilir."),
+("Cam dolabı","10 N'ye yakın değeri uygun sayar; 11 N, istenen sınırdan büyüktür."),
+("Ahşap dolabı","En büyük kuvveti en güvenli sanır; 14 N çocukların açması için fazladır.")],
+"Aranan değer 5 N'den büyük, 10 N'den küçük olmalıdır. Ahşap 14 N, cam 11 N ile üst sınırı aşar; plastik 4 N ile alt sınırın altındadır. Metal dolabın çekmecesi 9 N ile açılır ve iki koşulu da sağlar.",
+"P20","Çekmeceleri açan kuvvetler yalnız grafikte verilir."),
+
+Q("olcum_okuma","görselli","KG9","orta","""Bir tırmanış salonunda, ipi çeken sporcunun uyguladığı kuvvet, ibreli yuvarlak bir dinamometreyle ölçülüyor. Antrenör, ibrenin gösterdiği değeri çalışma defterine yazacak.
+
+**Antrenör deftere hangi değeri yazmalıdır?**""",
+"36 N",[
+("33 N","30'dan sonraki 3 çizgiyi 1'er N sayar; bir bölme 2 N'dir."),
+("34 N","30'dan sonra yalnız 2 bölme sayar; ibre üçüncü çizgidedir."),
+("44 N","Bölmeleri 40'tan geriye sayar ama bulduğu 4'ü çıkarmak yerine ekler.")],
+"30 ile 40 arasında 5 eşit bölme vardır; bir bölme 10 : 5 = 2 N'dir. İbre 30'dan sonraki 3. çizgidedir: 30 + 3 · 2 = 36 N. Her çizgiyi 1 N saymak yanlış sonuca götürür.",
+"P21","İbrenin yeri ve bölme sayısı yalnız çizimdeki kadranda görülür.",sira=True),
+
+Q("hata_bulma","görselli","KG11","orta","""İki kardeş, aynı elmanın dinamometreye uyguladığı kuvveti ölçüyor. Yıldızlı fotoğrafta ablanın, üçgenli fotoğrafta küçük kardeşin ölçümü görülüyor. Dinamometreler özdeş olduğu hâlde küçük kardeş daha küçük bir değer okuyor.
+
+**Küçük kardeşin daha küçük değer okumasının nedeni nedir?**""",
+"Elmayı ölçüm sırasında alttan eliyle desteklemesi",[
+("Dinamometreyi ölçüm sırasında ters çevirip tutması","Dinamometrelerin duruşuna bakmaz; iki fotoğrafta da kanca aşağıdadır."),
+("Elmayı kancaya sapından takıp serbest bırakması","Ablanın doğru yöntemini hata sanır; küçük kardeş elmayı serbest bırakmamıştır."),
+("Dinamometreyi ablasından daha yükseğe kaldırması","Yüksekliğin ölçümü değiştirdiğini sanır; fotoğraflarda yükseklikler aynıdır.")],
+"İki fotoğraf arasındaki tek fark, üçgenli fotoğrafta elmanın altında duran eldir. El elmayı yukarı doğru ittiğinden elma dinamometreyi daha az çeker ve daha küçük değer okunur. Doğru ölçümde cisim kancada serbest durmalıdır.",
+"P22","İki ölçümün farkı yalnız fotoğraflar karşılaştırılarak bulunur."),
+
+Q("surec_siralama","görselli","KG17","kolay","""Öğretmen, dinamometreyle ölçüm yapmanın dört adımını not kâğıtlarına yazıp mantar panoya karışık olarak tutturuyor. Sınıftan, notları doğru ölçüm sırasına koymasını istiyor.
+
+**Panodaki notların doğru sırası hangisidir?**""",
+"R - T - S - P",[
+("T - S - R - P","Cismi astıktan sonra dinamometre seçer; seçim, ölçülecek kuvvete göre en başta yapılır."),
+("R - S - T - P","Sıfırı cisim asılıyken denetler; sıfır denetimi dinamometre boşken yapılır."),
+("R - T - P - S","Cismi asmadan değer okur; gösterge ancak cisim asılınca hareket eder.")],
+"Önce ölçülecek kuvvete uygun dinamometre seçilir (R). Dinamometre boşken sıfırı gösterdiği denetlenir (T). Sonra cisim kancaya yavaşça asılır (S). Gösterge durunca göz hizasından değer okunur (P).",
+"P23","Adımların ne olduğu yalnız panodaki notlarda yazılıdır."),
+
+Q("oncullu","öncüllü","KG3","orta","""Bir yay fabrikası, aynı boyda ve aynı telden sarılmış ince, orta ve kalın üç yayı sınıyor. Her yaya önce 5 N, sonra 20 N kuvvet uygulanıyor. Ölçümler tabloya yazılıyor.
+
+**Tablodaki sonuçlara göre**
+I. 5 N'lik kuvvet en çok ince yayı uzatmıştır.
+II. Kalın yay, 20 N'lik kuvvette esnekliğini korumuştur.
+III. 20 N'lik kuvvetleri ölçmek için ince yay uygundur.
+
+**ifadelerinden hangileri doğrudur?**""",
+"I ve II",[
+("Yalnız I","Kalın yayın eski boyuna döndüğünü gösteren satırı okumaz; II de doğrudur."),
+("I ve III","Çok uzayan yayın her kuvvete uygun olduğunu sanır; ince yay 20 N'den sonra eski boyuna dönmemiştir."),
+("II ve III","5 N'deki uzamaları karşılaştırmaz; en büyük uzama 10 cm ile ince yaydadır.")],
+"I doğrudur; 5 N'de ince yay 10 cm, orta yay 4 cm, kalın yay 1 cm uzamıştır. II doğrudur; kalın yay 20 N kaldırılınca eski boyuna dönmüştür. III yanlıştır; ince yay 20 N'den sonra eski boyuna dönmediği için bu kuvveti ölçmeye uygun değildir.",
+"P24","Yayların uzaması ve eski boyuna dönüp dönmediği yalnız tabloda verilir.",sira=True),
+]
+T+=[
+Q("temsil","görselli","KG14","zor","""Bir ev eşyası firması, dolabı iten üç işçinin kuvvetlerini aynı ölçekle çizilen oklarla gösteriyor. Dinamometreyle yapılan ölçümde P kuvvetinin büyüklüğü 8 N bulunuyor.
+
+**Aynı ölçeğe göre R ve S kuvvetlerinin büyüklükleri hangisidir?**""",
+"R: 12 N, S: 24 N",[
+("R: 9 N, S: 12 N","Fazla olan her kareyi 1 N sayar: 8 + 1 = 9 ve 8 + 4 = 12 bulur."),
+("R: 3 N, S: 6 N","Okların kare sayısını doğrudan kuvvet olarak yazar; bir kare 1 N değildir."),
+("R: 16 N, S: 24 N","R okunu P'nin iki katı sanır; R oku 4 değil 3 kare uzunluğundadır.")],
+"P oku 2 kare uzunluğundadır ve 8 N'yi gösterir; bir kare 8 : 2 = 4 N'dir. R oku 3 kare olduğundan 3 · 4 = 12 N, S oku 6 kare olduğundan 6 · 4 = 24 N'dir.",
+"P25","Okların kaç kare uzunluğunda olduğu yalnız çizimden sayılır."),
+
+Q("model_benzetme","görselli","KG12","orta","""Kurtuluş, kuvveti ölçen bir alet için uygun malzeme arıyor. Dört malzemeye aynı süre kuvvet uyguluyor, sonra kuvveti kaldırıyor. Her satırda malzemenin önceki, kuvvet altındaki ve kuvvet kaldırıldıktan sonraki hâli görülüyor.
+
+**Kurtuluş, ölçme aletinde hangi işaretli malzemeyi kullanmalıdır?**""",
+"Üçgen; kuvvetle uzamış, kuvvet kalkınca eski boyuna dönmüştür.",[
+("Yıldız; kuvvetle uzamış, kuvvet kalkınca uzun hâlde kalmıştır.","Yalnız uzamayı yeterli sayar; eski hâline dönmeyen malzemeyle ikinci bir ölçüm yapılamaz."),
+("Daire; kuvvet altında da kuvvet kalkınca da boyu değişmemiştir.","Değişmeyen malzemeyi sağlam diye seçer; uzamayan malzeme kuvveti göstermez."),
+("Kare; kuvvet altında ikiye ayrılmış, kuvvet kalkınca ayrı kalmıştır.","Kopmayı uzama sanır; kopan malzeme ölçmede kullanılamaz.")],
+"Kuvvet ölçen alette malzeme, kuvvet uygulanınca belirgin biçimde uzamalı ve kuvvet kalkınca eski boyuna dönmelidir. Bu özellik esnekliktir ve üçgenli satırda görülür. Yıldızlı malzeme uzun kalmış, daireli hiç uzamamış, kareli kopmuştur.",
+"P26","Malzemelerin kuvvet kalkınca nasıl göründüğü yalnız görselde vardır."),
+
+Q("karar_verme","tablolu","KG13","zor","""Bir çiftlikte meyve toplayan robotun parmakları, tuttuğu meyveye ayarlanan büyüklükte kuvvet uyguluyor. Kuvvet küçük kalırsa meyve düşüyor, fazla olursa eziliyor. Çiftçi, tablodaki üç meyve için ayarı hiç değiştirmeden aynı kuvveti kullanmak istiyor.
+
+**Robotun ayarlanması gereken kuvvet kaç N olabilir?**""",
+"4",[
+("2","Yalnız limonun ve çileğin alt sınırına bakar; 2 N'de domates düşer."),
+("6","Domates ile limona uyar; 6 N, çileğin en çok 4 N olan sınırını aşar ve çilek ezilir."),
+("9","Yalnız limona uygun bir değer seçer; 9 N'de çilek de domates de ezilir.")],
+"Çilek için 1-4 N, domates için 3-8 N, limon için 2-20 N uygundur. Üçüne birden uyan kuvvet en az 3 N, en çok 4 N olmalıdır. Seçeneklerdeki değerlerden yalnız 4 N bu aralıktadır.",
+"P27","Meyvelerin alt ve üst kuvvet sınırları yalnız tabloda verilir.",sira=True),
+
+Q("karsilastirma","görselli","KG3","kolay","""Bir jimnastik salonunda üç sporcu, birbirinin aynısı üç trambolinin ortasında kımıldamadan duruyor. Trambolinlerin esnek örtüleri farklı miktarda çöküyor.
+
+**Örtüsüne en küçük kuvveti uygulayan sporcu hangi işaretli trambolindedir?**""",
+"Daireli trambolinde",[
+("Yıldızlı trambolinde","Soldaki ilk sporcuyu seçer; onun örtüsü daireli trambolindekinden daha çok çökmüştür."),
+("Üçgenli trambolinde","En çok çöken örtüye en küçük kuvvetin uygulandığını sanır; ilişki terstir."),
+("Yıldızlı ve daireli trambolinlerde","Yalnız üçgenli trambolinin farkını görür; kalan iki örtünün çökmesi eşit değildir.")],
+"Örtüler özdeş olduğu için daha büyük kuvvet örtüyü daha çok çökertir. Görselde en az çöken örtü daireli trambolindedir; oradaki sporcu en küçük kuvveti uygular. En büyük kuvvet ise üçgenli trambolindedir.",
+"P28","Örtülerin ne kadar çöktüğü yalnız görselde görülür."),
+
+Q("karsilastirma","görselli","KG1","orta","""Bir halı mağazasında dört rulonun dinamometreye uyguladığı kuvvet ölçülüyor. Görevli, dört sonucu aynı ölçeğin üzerine harflerle işaretliyor. Müşteri, uyguladıkları kuvvetlerin farkı 3 N olan iki ruloyu istiyor.
+
+**Müşterinin istediği iki rulo hangileridir?**""",
+"K ve L",[
+("L ve M","Yan yana duran işaretleri seçer; 6 − 5 = 1 N'dir."),
+("M ve P","İki işaret arasındaki boş çizgileri sayar ve 3 bulur; fark 10 − 6 = 4 N'dir."),
+("K ve M","2 ile 6'nın arasında kalan üç sayıyı sayar; oysa fark 6 − 2 = 4 N'dir.")],
+"Ölçekten K 2 N, L 5 N, M 6 N, P 10 N okunur. K ile L'nin farkı 5 − 2 = 3 N'dir. L ile M arasında 1 N, K ile M ve M ile P arasında 4 N fark vardır.",
+"P29","Ruloların kuvvet değerleri yalnız ölçekteki işaretlerden okunur."),
+
+Q("deney_tasarimi","görselli","KG11","orta","""İki öğrenci grubu, aynı oyuncak kamyonu masanın üzerinde çekerek uyguladıkları kuvveti ölçüyor. Kamyonlar okların gösterdiği yönde ilerliyor. Yıldızlı grubun göstergesi rahatça hareket ederken üçgenli grubun göstergesi gövdeye sürtünüp takılıyor.
+
+**Üçgenli grubun düzgün bir ölçüm yapması için neyi değiştirmesi gerekir?**""",
+"Dinamometreyi, kamyonu çektiği doğrultuda düz tutmalıdır.",[
+("Dinamometreyi, kamyonun yanına koyup kancasını boş bırakmalıdır.","Dinamometrenin kuvveti kendiliğinden ölçtüğünü sanır; kanca kamyona takılı olmalıdır."),
+("Dinamometrenin kancasını, kamyon yerine masaya takmalıdır.","Kuvvetin hangi cisme uygulandığını karıştırır; ölçülen, kamyonu çeken kuvvettir."),
+("Dinamometreyi, ölçüm sürerken sağa sola hızla sallamalıdır.","Sallamanın takılmayı çözeceğini sanır; gösterge sallanırken değer okunamaz.")],
+"Yıldızlı grubun dinamometresi kamyonun çekildiği doğrultudadır; yay düzgün uzar. Üçgenli grubun dinamometresi çekme yönüne göre eğri durduğundan yay gövdeye sürtünür ve gösterge takılır. Dinamometre, uygulanan kuvvetin doğrultusunda düz tutulmalıdır.",
+"P30","Dinamometrelerin çekme yönüne göre duruşu yalnız görselde görülür."),
+
+Q("hipotez_sinama","tablolu","KG10","zor","""Bir araştırma kulübünde Nehir, "Boyutu büyük olan cisim dinamometreye her zaman daha büyük kuvvet uygular." diyor. Kulüp dört cismin uzunluğunu ve dinamometreye uyguladığı kuvveti ölçüyor.
+
+**Hangi iki cismin karşılaştırılması Nehir'in görüşünü çürütür?**""",
+"Strafor levha ile çekiç",[
+("Kaşık ile çekiç","Uzun olan çekiç daha büyük kuvvet uygular; bu çift görüşle uyuşur, onu çürütmez."),
+("Strafor levha ile tahta kalas","Uzun olan kalas daha büyük kuvvet uygular; bu çift de görüşle uyuşur."),
+("Kaşık ile tahta kalas","En küçükle en büyüğü seçer; uzun olan kalas yine daha büyük kuvvet uygulamıştır.")],
+"\"Her zaman\" diyen bir görüşü tek bir ters örnek çürütür. Strafor levha 60 cm, çekiç 30 cm'dir; ama levha 1 N, çekiç 7 N uygular. Büyük olan cisim daha küçük kuvvet uyguladığı için görüş yanlıştır. Öteki çiftlerde uzun olan daha büyük kuvvet uygular.",
+"P31","Cisimlerin boyu ve uyguladıkları kuvvetler yalnız tabloda verilir."),
+
+Q("hata_bulma","görselli","KG4","orta","""Defterine "Masa, 30 N büyüklüğünde bir kuvvetle doğuya itiliyor." yazan Yonca, bu kuvveti kareli kâğıtta bir okla gösteriyor. Sıra arkadaşı, çizimin cümleye uymadığını söylüyor.
+
+**Yonca çizimini nasıl düzeltmelidir?**""",
+"Oku sağa çevirip 3 kare uzunluğunda çizmelidir.",[
+("Oku sağa çevirip 2 kare uzunluğunda çizmelidir.","Yalnız yönü düzeltir; 2 kare 20 N'yi gösterir."),
+("Okun yönünü koruyup 3 kare uzunluğunda çizmelidir.","Yalnız büyüklüğü düzeltir; ok hâlâ batıyı gösterir."),
+("Okun yönünü koruyup 30 kare uzunluğunda çizmelidir.","Bir kareyi 1 N sanır; çizimde bir kare kenarı 10 N'yi gösterir.")],
+"Ölçekte bir kare kenarı 10 N'dir; 30 N için ok 3 kare uzunluğunda olmalıdır. Doğu sağ taraftadır, ok ise sola doğru çizilmiştir. Yonca hem yönü sağa çevirmeli hem uzunluğu 2 kareden 3 kareye çıkarmalıdır.",
+"P32","Okun yönü, uzunluğu ve ölçek yalnız çizimde verilir."),
+
+Q("olcum_okuma","bağlam","KG6","zor","""Bir kuyumcunun eski dinamometresinde yalnız 0 ve 30 sayıları okunuyor, aradakiler silinmiş. İki sayı arasında 15 eşit bölme var. Kuyumcu bir kasa asınca gösterge 0'dan sonraki 9. çizgide duruyor.
+
+**Kasanın dinamometreye uyguladığı kuvvet kaç N'dir?**""",
+"18",[
+("4,5","Bir bölmeyi 15 : 30 = 0,5 N bulur; bölme işlemini ters kurar."),
+("9","Çizgi sayısını doğrudan kuvvet olarak yazar; bir bölme 1 N değildir."),
+("12","Göstergeden 30'a kadar kalan 6 bölmeyi sayar: 6 · 2 = 12; bunu 30'dan çıkarmayı unutur.")],
+"0 ile 30 N arası 15 eşit bölmedir; bir bölme 30 : 15 = 2 N'dir. Gösterge 9. çizgide olduğundan kuvvet 9 · 2 = 18 N'dir. 30'dan geriye 6 bölme gidilirse de 30 − 12 = 18 N bulunur.",sira=True),
+
+Q("tanim","bağlam","KG8","kolay","""Kuvvet, büyüklüğü ölçülebilen bir niceliktir.
+
+**Kuvvetin ölçüldüğü araç ve kuvvetin birimi hangisinde birlikte doğru verilmiştir?**""",
+"Dinamometre - Newton (N)",[
+("Dinamometre - kilogram (kg)","Aracı doğru bulur ama kütle birimini kuvvet birimi sanır."),
+("Eşit kollu terazi - Newton (N)","Birimi doğru bulur ama kütle ölçen aracı seçer."),
+("Termometre - derece (°C)","Sıcaklığın aracını ve birimini kuvvetinkiyle karıştırır.")],
+"Kuvvetin büyüklüğü dinamometreyle ölçülür ve Newton (N) birimiyle yazılır. Eşit kollu terazi kütleyi ölçer, kütlenin birimi kilogramdır. Termometre ise sıcaklığı ölçer.",baglam=False),
+
+Q("gorus_degerlendirme","uzun şıklı","KG9","orta","""Yeni gelen bir öğrenci, "Kuvvet gözle görülmüyor; o zaman büyüklüğünü kimse bilemez." diyor. Sınıf arkadaşları, kuvvetin büyüklüğünün nasıl belirlendiğini anlatarak ona yanıt vermek istiyor.
+
+**Öğrenciye verilecek en uygun yanıt hangisidir?**""",
+"Kuvvetin dinamometredeki yayı ne kadar uzattığına bakılır ve büyüklüğü N ile yazılır.",[
+("Kuvveti uygulayan kişiye ne kadar yorulduğu sorulur ve büyüklüğü çok ya da az diye yazılır.","Kişiden kişiye değişen duyguyu ölçüm sanır; ölçüm için araç ve birim gerekir."),
+("Kuvvetin uygulandığı cismin boyuna bakılır ve büyüklüğü cm ile yazılır.","Cismin uzunluğunu kuvvet sanır; cm uzunluk birimidir."),
+("Kuvvetin uygulandığı süreye bakılır ve büyüklüğü saniye ile yazılır.","Kuvvetin süresini büyüklüğü sanır; saniye zaman birimidir.")],
+"Kuvvetin kendisi görülmez ama etkisi görülür. Dinamometrede kuvvet yayı uzatır; gösterge bu uzamayı N cinsinden bir sayıya çevirir. Böylece kuvvet, dinamometreyle ölçülen ve Newton ile yazılan bir büyüklük olarak tanımlanır."),
+
+Q("olumsuz_kok","bağlam","KG8","kolay","""Bir ailenin pazar günü şöyle geçiyor: Anne salıncağı ileri doğru sallıyor, dede kuyudan ipe bağlı kovayı yukarı alıyor, çocuk uçurtmasının ipine asılıyor, baba halının ucundan tutup onu kendine doğru sürüklüyor.
+
+**Aile üyelerinden hangisinin uyguladığı kuvvet çekme <u>değildir</u>?**""",
+"Annenin salıncağa uyguladığı",[
+("Dedenin kovanın ipine uyguladığı","Yukarı doğru uygulanan kuvveti itme sanır; ip, dedeye doğru çekilmektedir."),
+("Çocuğun uçurtmanın ipine uyguladığı","İpin havada olmasına bakar; çocuk ipi kendine doğru çekmektedir."),
+("Babanın halıya uyguladığı","Halının yerde kaymasını itme sanır; halı babaya doğru gelmektedir.")],
+"İtmede cisim, kuvveti uygulayandan uzaklaştırılır; çekmede ona doğru getirilir. Anne salıncağı kendinden uzağa, ileri doğru ittiği için onun kuvveti çekme değil itmedir. Kova, uçurtma ipi ve halı ise kuvveti uygulayan kişiye doğru çekilir."),
+
+Q("varsayim","bağlam","KG5","orta","""Merakı bitmeyen Batu, bozuk bir dinamometrenin yayını çıkarıp yerine aynı boyda, uzamayan bir demir çubuk takıyor. Sonra kancaya önce bir anahtarlık, ardından dolu bir su şişesi asıyor.
+
+**Batu'nun ölçümlerinde gösterge nasıl davranır?**""",
+"İki ölçümde de sıfırın yanında kalır.",[
+("İki ölçümde de en alt çizgiye iner.","Demirin sert olmasını büyük kuvvet sanır; uzamayan çubuk göstergeyi aşağı taşımaz."),
+("Anahtarlıkta şişedekinden daha aşağı iner.","Küçük kuvvetin çubuğu daha çok uzatacağını sanır; çubuk ikisinde de uzamaz."),
+("Şişede anahtarlıktakinden daha aşağı iner.","Yaylı dinamometredeki davranışı bekler; burada uzayacak esnek parça yoktur.")],
+"Dinamometrede göstergeyi hareket ettiren, yayın uzamasıdır. Demir çubuk bu kuvvetlerle gözle görülür biçimde uzamadığı için gösterge iki ölçümde de yerinde kalır. Bu yüzden dinamometrede esnek bir yay kullanılır."),
+
+Q("oncullu","öncüllü","KG18","kolay","""Trafik müzesindeki bir panoda, bozulan arabayı iten iki kişinin fotoğrafı ve altında kuvvetle ilgili üç bilgi bulunuyor.
+
+**Panoda yazan**
+I. Kuvvetin bir büyüklüğü vardır.
+II. Kuvvetin bir yönü vardır.
+III. Kuvvet yalnızca hareket eden cisimlere uygulanabilir.
+
+**bilgilerinden hangileri doğrudur?**""",
+"I ve II",[
+("Yalnız II","Kuvvetin ölçülebilen bir büyüklüğü olduğunu unutur; I de doğrudur."),
+("I ve III","Duran cisme kuvvet uygulanamayacağını sanır; duran araba da itilebilir."),
+("I, II ve III","Üçüncü bilgiyi denetlemeden kabul eder; duran bir duvara da kuvvet uygulanabilir.")],
+"I doğrudur; kuvvetin büyüklüğü dinamometreyle ölçülür. II doğrudur; kuvvet sağa, sola, yukarı ya da başka bir yöne doğru uygulanır. III yanlıştır; duran bir araba ya da duvar da itilebilir.",sira=True),
+
+Q("oncullu","öncüllü","KG11","zor","""Bir turizm firması, sınırı 20 N olan bir dinamometreyle çantaları denetliyor. Bir çanta asılınca gösterge en alt çizgiye dayanıyor. Görevli kayda "Çantanın uyguladığı kuvvet tam 20 N'dir." yazıyor.
+
+**Bu ölçümle ilgili**
+I. Çantanın uyguladığı kuvvet 20 N'den büyük olabilir.
+II. Ölçüm, sınırı daha büyük bir dinamometreyle yinelenmelidir.
+III. Çanta çıkarılınca göstergenin sıfıra dönüp dönmediğine bakılmalıdır.
+
+**değerlendirmelerinden hangileri uygundur?**""",
+"I, II ve III",[
+("Yalnız I","Kuşkuyu görür ama ne yapılacağını düşünmez; ölçüm yinelenmeli ve yay denetlenmelidir."),
+("I ve II","Yayın zarar görmüş olabileceğini unutur; sınırı aşılan yay eski boyuna dönmeyebilir."),
+("II ve III","Göstergenin dayandığı değeri kesin sonuç sanır; gösterge daha aşağı inemediği için kuvvet daha büyük olabilir.")],
+"I uygundur; gösterge en alttan öteye gidemediğinden kuvvet 20 N'den büyük olabilir. II uygundur; sınırı büyük bir dinamometre gerçek değeri gösterir. III uygundur; sınırı aşılan yay esnekliğini kaybetmiş olabilir, bu durumda boşken sıfırı göstermez.",sira=True),
+
+Q("karsilastirma","bağlam","KG6","zor","""Bir akvaryumcu, içinde su bulunan kovayı dinamometreye asınca 9 N okuyor. Kovaya birbirinin aynısı 4 süs taşı bırakıyor ve kovadan su taşmıyor. Gösterge bu kez 17 N'yi gösteriyor.
+
+**Bir süs taşı, dinamometrenin gösterdiği değeri kaç N artırmıştır?**""",
+"2",[
+("4","Taş sayısını kuvvet sanır; 4, kovaya bırakılan taşların sayısıdır."),
+("4,25","Kovanın ilk değerini çıkarmadan böler: 17 : 4 = 4,25."),
+("8","Dört taşın birlikte yaptığı artışı yazar, bir taş için bölmeyi unutur.")],
+"Taşlar konunca değer 9 N'den 17 N'ye çıkmıştır; artış 17 − 9 = 8 N'dir. Taşlar özdeş olduğundan bir taşın payı 8 : 4 = 2 N'dir. 17'yi doğrudan 4'e bölmek, kova ile suyun uyguladığı kuvveti de taşlara vermek olur.",sira=True),
+
+Q("deney_tasarimi","bağlam","KG11","zor","""Bir öğrenci, "Yayın kalınlığı, uzama miktarını etkiler mi?" sorusunu araştırıyor. Elinde aynı cins telden, farklı boy ve kalınlıkta yaylar ile 2 N ve 5 N'lik kuvvet uygulayan cisimler var. Adil bir deney için yalnız bir özelliği farklı iki düzenek kuracak.
+
+**Öğrenci hangi iki düzeneği karşılaştırmalıdır?**""",
+"10 cm'lik ince yay ve 10 cm'lik kalın yay; ikisinde de 2 N",[
+("10 cm'lik ince yay ve 20 cm'lik kalın yay; ikisinde de 2 N","Kalınlıkla birlikte yayın boyunu da değiştirir; uzama farkının nedeni anlaşılmaz."),
+("10 cm'lik ince yayda 2 N, 10 cm'lik kalın yayda 5 N","Kalınlıkla birlikte kuvveti de değiştirir; fark kuvvetten de gelebilir."),
+("10 cm'lik iki ince yay; birinde 2 N, ötekinde 5 N","Kuvvetin etkisini araştırır; yayların kalınlığı aynı olduğundan sorusuna yanıt alamaz.")],
+"Araştırılan özellik kalınlık olduğu için yalnız kalınlık farklı olmalı, yayın boyu ve uygulanan kuvvet aynı kalmalıdır. Bu koşulu, aynı boydaki ince ve kalın yaya 2 N uygulanan çift sağlar. Öteki çiftlerde ya başka bir özellik de değişir ya da kalınlık hiç değişmez."),
+
+Q("neden_sonuc","uzun şıklı","KG17","zor","""Eski bir köyde halat çekme yarışını izleyen iki kişi, kazanan takımın kuvvetini farklı anlatıyor. Biri "On boğa kadar güçlü çektiler.", öteki "Rüzgâr gibi çektiler." diyor. Köyün öğretmeni, kuvvetlerin her yerde aynı birimle yazılması gerektiğini söylüyor.
+
+**Öğretmenin bu görüşünün en güçlü gerekçesi hangisidir?**""",
+"Ortak birim kullanılırsa farklı yerlerde ölçülen kuvvetler karşılaştırılabilir.",[
+("Ortak birim kullanılırsa uygulanan kuvvetin büyüklüğü kendiliğinden artar.","Birimin kuvveti değiştirdiğini sanır; birim yalnız ölçümün nasıl yazılacağını belirler."),
+("Ortak birim kullanılırsa kuvveti ölçmek için araca gerek kalmaz.","Birim ile aracı karıştırır; Newton cinsinden değer yine dinamometreyle bulunur."),
+("Ortak birim kullanılırsa bütün takımlar eşit kuvvet uygulamış sayılır.","Aynı birimin aynı değer demek olduğunu sanır; sayılar farklı olabilir.")],
+"\"Boğa kadar\" ya da \"rüzgâr gibi\" sözleri herkese göre değişir; bunlarla iki yarış karşılaştırılamaz. Kuvvetler dinamometreyle ölçülüp Newton (N) ile yazılırsa başka yerdeki ölçümlerle karşılaştırılabilir. Birim, kuvvetin büyüklüğünü değiştirmez."),
+
+Q("hipotez_sinama","bağlam","KG10","zor","""Bir tartışmada Gamze, "Bir cisme kuvvet uygulanırsa o cisim mutlaka harekete geçer." diyor. Arkadaşları, yanıldığını göstermek için günlük yaşamdan bir örnek arıyor.
+
+**Hangi örnek Gamze'nin düşüncesini çürütür?**""",
+"Çocuk duvarı bütün gücüyle iter, duvar yerinde durur.",[
+("Kaleci, topa vurur ve top sahanın ortasına gider.","Kuvvetin harekete geçirdiği bir örnek verir; bu durum düşünceyle uyuşur."),
+("Rüzgâr, duran yaprağı iter ve yaprak sürüklenir.","Yine harekete geçen bir cisim seçer; bu örnek düşünceyi destekler."),
+("Market arabası, kimse dokunmadığı için yerinde durur.","Kuvvet uygulanmayan bir cismi seçer; düşünce, kuvvet uygulanan cisimlerle ilgilidir.")],
+"Gamze'nin düşüncesini çürütmek için kuvvet uygulandığı hâlde hareket etmeyen bir cisim gerekir. Çocuk duvara kuvvet uygular ama duvar yerinden oynamaz. Top ve yaprak örnekleri düşünceye uyar; market arabası örneğinde ise itme ya da çekme yoktur."),
+
+Q("eksik_bilgi","bağlam","KG9","kolay","""Bir film setinde sahne sorumlusu, yardımcısına telsizle sesleniyor: "Dekordaki kapıya 25 N'lik kuvvet uygula!" Yardımcı, kapıyı itecek mi çekecek mi, hangi tarafa hareket ettirecek, bilemiyor.
+
+**Yardımcının işi doğru yapması için kuvvetle ilgili hangi bilgi eksiktir?**""",
+"Kuvvetin yönü",[
+("Kuvvetin birimi","Cümlede N yazıldığını gözden kaçırır; birim verilmiştir."),
+("Kuvvetin büyüklüğü","25 sayısının büyüklüğü bildirdiğini gözden kaçırır; büyüklük verilmiştir."),
+("Kuvveti ölçen araç","Ölçme aracını, kuvvetin özelliği sanır; araç yazılsa da kapının ne tarafa gideceği bilinmez.")],
+"Sahne sorumlusu kuvvetin büyüklüğünü (25) ve birimini (N) söylemiştir. Yardımcı ise kapıyı hangi tarafa hareket ettireceğini bilmemektedir. Kuvveti tam anlatmak için büyüklüğün yanında yönü de belirtilmelidir."),
+
+Q("karar_verme","bağlam","KG13","zor","""Bir gezi grubu, ölçüm sınırı 20 N olan dinamometreye bir file asıyor. Boş file 2 N'lik kuvvet uyguluyor. Fileye konacak her portakal paketi, okunan değeri 5 N artırıyor.
+
+**Dinamometrenin sınırı aşılmadan fileye en çok kaç paket konabilir?**""",
+"3",[
+("2","İki pakette 12 N bulup durur; bir paket daha konunca 17 N olur ve sınır aşılmaz."),
+("4","Boş filenin 2 N'sini unutur: 20 : 5 = 4 bulur, oysa toplam 22 N olur."),
+("10","Paketin yerine filenin değerini kullanır: 20 : 2 = 10 bulur.")],
+"File 2 N uygular; paketler için 20 − 2 = 18 N kalır. 3 paket 3 · 5 = 15 N ekler, toplam 17 N olur ve sınır aşılmaz. 4 pakette toplam 22 N olur ve 20 N'lik sınır aşılır.",sira=True),
+
+Q("tanim","bağlam","KG12","kolay","""Edebiyat ve fen öğretmenleri aynı sözcüğün iki ayrı anlamını konuşuyor. "Kuvvet" sözcüğü günlük dilde başka, fen dersinde başka anlamda kullanılabiliyor.
+
+**Hangi cümlede "kuvvet" fen dersindeki anlamıyla kullanılmıştır?**""",
+"Kapıyı açmak için kola küçük bir kuvvet uyguladı.",[
+("Dedemin hafızası bu yaşta bile çok kuvvetli.","İyi hatırlamayı kuvvet sanır; burada itme ya da çekme yoktur."),
+("Bu ilacın kuvveti ağrıyı hemen dindirdi.","İlacın etkisini kuvvet sanır; bir cisim itilip çekilmemektedir."),
+("Yazarın kalemi çok kuvvetli, herkes onu okuyor.","Yazma becerisini kuvvet sanır; sözcük mecaz anlamdadır.")],
+"Fen dersinde kuvvet, bir cismi itme ya da çekmedir. Kapının kolu itilir ya da çekilir; bu etki dinamometreyle ölçülebilir. Hafıza, ilaç ve yazarlıkla ilgili cümlelerde ise \"güçlü, etkili\" anlamı vardır."),
+
+Q("surec_siralama","bağlam","KG15","orta","""Bir balıkçı teknesinde Tarık, ağa uygulanan kuvveti ölçüyor. Tekne sallandığı için gösterge sürekli oynuyor. Tarık arka arkaya üç değer okuyor: 24 N, 31 N ve 25 N. Hava durgunlaşınca iki ölçüm daha yapıyor ve ikisinde de 25 N okuyor.
+
+**Tarık defterine ne yazarsa ölçümünü en güvenilir biçimde bildirmiş olur?**""",
+"25 N; gösterge durgunken yapılan ölçümler birbirini tutmuştur.",[
+("31 N; en büyük değer, kuvvetin en doğru ölçülen değeridir.","Büyük sayıyı doğru sayar; bu değer tekne sallanırken okunmuştur ve ötekilere uymaz."),
+("24 N; ilk okunan değer, sonrakilerden daha güvenilirdir.","İlk ölçümü üstün tutar; o sırada gösterge oynamaktaydı."),
+("80 N; üç değerin toplamı, ağa uygulanan bütün kuvveti verir.","Aynı kuvvetin yinelenen ölçümlerini toplar; ölçümü yinelemek kuvveti artırmaz.")],
+"Değer, gösterge durduktan sonra okunmalıdır. Hava durgunken yapılan iki ölçüm de 25 N'dir ve birbirini tutar. 31 N, göstergenin oynadığı anda okunmuştur. Aynı kuvvet yinelenerek ölçüldüğü için değerler toplanmaz."),
+
+Q("arac_secimi","uzun şıklı","KG17","orta","""Bir fuarda iki dinamometre tanıtılıyor. Birincisi eczanelerde küçük kutuları, ikincisi limanlarda dolu çuvalları ölçmek için üretilmiş. Ziyaretçi, iki dinamometrenin içindeki yayların neden aynı olmadığını soruyor.
+
+**Firma görevlisinin vereceği doğru yanıt hangisidir?**""",
+"Çuvallar büyük kuvvet uygular; limandakinin yayı daha kalın yapılmıştır.",[
+("Çuvallar büyük kuvvet uygular; limandakinin yayı daha ince yapılmıştır.","İnce yayın daha dayanıklı olduğunu sanır; ince yay büyük kuvvette esnekliğini kaybedebilir."),
+("Kutular küçük kuvvet uygular; eczanedekinin yayı daha kalın yapılmıştır.","Kalın yayın küçük kuvvetle de kolay uzadığını sanır; gösterge neredeyse hiç oynamaz."),
+("Kutular küçük yer kaplar; eczanedekinin yayı uzamayacak biçimde yapılmıştır.","Yayın uzamasını gereksiz sanır; uzamayan yayla hiçbir kuvvet ölçülemez.")],
+"Dinamometrenin yayı, ölçülecek kuvvete göre seçilir. Dolu çuvalın uyguladığı büyük kuvvet için kalın, zor uzayan bir yay gerekir. Küçük kutular için ise küçük kuvvetle de belirgin uzayan ince bir yay uygundur."),
+
+Q("temsil","bağlam","KG7","kolay","""Telefonda konuşan Defne, bahçedeki ölçümünü şöyle anlatıyor: "Kovayı, on iki Newton büyüklüğünde bir kuvvetle yukarı doğru çektim." Arkadaşı bu ölçümü defterine en kısa biçimde yazmak istiyor.
+
+**Arkadaşının yazması gereken doğru not hangisidir?**""",
+"12 N, yukarı",[
+("12 kg, yukarı","Newton yerine kütle birimini yazar; Newton'un kısaltması N'dir."),
+("12 N, aşağı","Kovanın aşağıda durmasına bakar; kuvvet yukarı doğru uygulanmıştır."),
+("12 m, yukarı","Kovanın çıktığı yolu düşünüp uzunluk birimi yazar; ölçülen, kuvvettir.")],
+"Defne kuvvetin büyüklüğünü on iki Newton, yönünü yukarı olarak bildirmiştir. Newton'un kısaltması N olduğundan kısa not \"12 N, yukarı\" olmalıdır. kg kütlenin, m uzunluğun birimidir."),
+]
+O=[
+A("belirle","kolay","""Bir fen öğretmeni, eskiyen bir dinamometrenin önünü keserek içini görünür duruma getiriyor. Dört parçanın yanına renkli işaretler koyuyor.""",[
+("**Yıldız ve üçgen işaretli parçaların adlarını belirleyiniz.**","Yıldız: yay. Üçgen: gösterge (ibre).",2,"Her doğru ad 1 puandır. Yay için \"yaylı tel\" kabul edilir; göstergeye \"ölçek\" diyen cevap almaz."),
+("**Kancaya bir cisim asıldığında bu iki parçada neler olacağını sırasıyla açıklayınız.**","Cisim kancayı çeker; esnek yay uzar. Yayın ucuna bağlı gösterge de aşağı iner ve ölçekte kuvvetin büyüklüğünü gösteren çizgide durur.",4,"Yayın uzadığını yazmak 2 puan, göstergenin yayla birlikte hareket edip ölçekte bir değer gösterdiğini yazmak 2 puandır. Yalnız \"değer artar\" diyen cevap 1 puan alır.")],
+"P33","Hangi işaretin hangi parçayı gösterdiği yalnız görselde görülür."),
+A("veriyi yorumla","orta","""Okulda tekerlekli sandalye kullanan bir öğrenci için kapıların kolay açılması isteniyor. Öğrenci meclisi, üç kapıyı açmak için gereken kuvveti dinamometreyle üçer kez ölçüyor.""",[
+("**En kolay ve en zor açılan kapıyı tablodaki değerleri kullanarak belirleyiniz.**","En kolay açılan kantin kapısı (iki ölçümde 8 N), en zor açılan spor salonu kapısıdır (yaklaşık 27 N).",3,"Her doğru kapı 1 puan, en az bir kapı için tablodan değer yazmak 1 puandır."),
+("**Yinelenmesi gereken ölçümü bulup nedenini açıklayınız.**","Kantin kapısının 2. ölçümü (15 N) yinelenmelidir. Aynı kapının öteki iki ölçümü 8 N'dir; 15 N bunlardan çok farklıdır.",4,"Ölçümü doğru bulmak 2 puan, aynı kapının öteki ölçümleriyle karşılaştırmak 2 puandır. Spor salonu kapısını yalnız en büyük değer olduğu için seçen cevap puan almaz.")],
+"P34","Kapıların ölçüm sonuçları yalnız tabloda verilir."),
+A("hatayı düzelt","orta","""Laboratuvarda çalışan bir öğrenci, cam kavanozun dinamometreye uyguladığı kuvveti ölçmeye çalışıyor. Öğretmeni, bu ölçümün doğru sonuç vermeyeceğini söylüyor.""",[
+("**Öğrencinin ölçüm sırasında yaptığı iki hatayı belirleyiniz.**","1) Kavanozun altı masaya değiyor, kavanoz serbest asılı değil. 2) Öğrenci ölçeğe göz hizasından değil, aşağıdan bakıyor.",4,"Her hata 2 puandır. Yalnız \"yanlış tutuyor\" ya da \"yanlış bakıyor\" gibi yeri belirtilmeyen cevap 1 puan alır."),
+("**Bu hatalardan birinin okunan değeri nasıl etkilediğini açıklayınız.**","Kavanoz masaya değdiği için masa kavanozu taşır, kavanoz dinamometreyi daha az çeker ve olduğundan küçük değer okunur. (Ya da: Aşağıdan bakınca gösterge yanlış çizginin karşısında görünür, yanlış değer okunur.)",3,"Nedeni yazıp değerin nasıl değiştiğini belirtmeyen cevap 2 puan; yalnız \"değer yanlış çıkar\" diyen cevap 1 puan alır.")],
+"P35","Kavanozun masaya değmesi ve bakış yönü yalnız görselde görülür."),
+A("tahmin et","orta","""Bir yay üreticisi, dinamometrelerde kullanacağı yaya farklı cisimler asıyor ve yayın uzamasını grafiğe işliyor. Yay, 12 N'ye kadar aynı düzenle uzamayı sürdürüyor.""",[
+("**4 N'lik kuvvetin yayı kaç santimetre uzattığını grafikten belirleyiniz.**","4 N'lik kuvvet yayı 3 cm uzatır.",1,"Kısmi puan yoktur; birimi yazılmayan \"3\" cevabı kabul edilir."),
+("**10 N'lik kuvvette yayın kaç santimetre uzayacağını, grafikteki düzeni göstererek tahmin ediniz.**","Her 2 N'de uzama 1,5 cm artmaktadır. 8 N'de 6 cm olduğuna göre 10 N'de 6 + 1,5 = 7,5 cm uzar.",4,"Her 2 N'de 1,5 cm artışı yazan cevap 2 puan; düzeni doğru kullanıp toplamada hata yapan cevap 3 puan alır. İşlemsiz \"7,5 cm\" cevabı 2 puandır."),
+("**Bu yaya 40 N'lik bir cisim asılmasının neden uygun olmayacağını açıklayınız.**","40 N, yayın 12 N olan sınırından çok büyüktür. Yay aşırı uzar, esnekliğini kaybeder ve eski boyuna dönmeyebilir; bundan sonraki ölçümler yanlış olur.",3,"Sınırın aşıldığını yazmak 1 puan, yayın eski boyuna dönemeyeceğini ya da bozulacağını yazmak 2 puandır.")],
+"P36","Kuvvet ile uzama arasındaki düzen yalnız grafikten okunur."),
+A("deney kur","zor","""İpek, okuldaki cam kapıyı aynı yükseklikteki üç tutamaktan da çekebileceğini görüyor. "Kapıyı hangi tutamaktan açmak için daha küçük kuvvet gerekir?" sorusunu dinamometreyle araştırmak istiyor.""",[
+("**İpek'in araştırma sorusuna yanıt verecek bir deneyi adım adım yazınız.**","Dinamometrenin sıfırı gösterdiği denetlenir. Kanca yıldızlı tutamağa takılır, dinamometre kapıya dik çekilir ve kapı hareket etmeye başladığı andaki değer yazılır. Aynı işlem üçgenli ve daireli tutamakta yinelenir. Değerler karşılaştırılır.",5,"Üç tutamakta da ölçüm yapılması 2 puan, kapının açılmaya başladığı değerin okunması 1 puan, sıfır denetimi 1 puan, sonuçların karşılaştırılması 1 puandır."),
+("**Ölçümlerin adil olması için aynı tutulması gereken iki özelliği yazınız.**","Aynı kapı kullanılmalı, dinamometre hep aynı yönde (kapıya dik) çekilmeli, kapı aynı kapalı konumdan başlamalı, aynı dinamometre kullanılmalıdır. (İkisi yeterlidir.)",2,"Her uygun özellik 1 puandır. \"Tutamak aynı kalmalı\" yazan cevap puan almaz, çünkü değiştirilen özellik tutamağın yeridir.")],
+"P37","Tutamakların menteşeye göre yeri yalnız görselde görülür."),
+A("iddiayı sına","orta","""Bir spor salonunda iki arkadaş konuşuyor.
+Çağan: "Ben ipi çekerken daha çok yoruldum, demek ki uyguladığım kuvvet seninkinden büyüktü."
+Beste: "Yorulmak ölçü olmaz. Kuvvetlerimizi karşılaştırmanın başka bir yolu var."
+Dinamometreyle ölçüm yapınca Çağan'ın 45 N, Beste'nin 60 N kuvvet uyguladığı görülüyor.""",[
+("**Çağan'ın düşüncesinin doğru olup olmadığını ölçüm sonuçlarını kullanarak değerlendiriniz.**","Doğru değildir. Beste 60 N, Çağan 45 N uygulamıştır; Beste'nin kuvveti 15 N daha büyüktür. Daha çok yorulmak daha büyük kuvvet uygulandığını göstermez.",4,"İki değeri karşılaştırıp Beste'nin kuvvetinin büyük olduğunu yazan cevap 2 puan; bunu \"yorulmak ölçü değildir\" düşüncesine bağlayan cevap 4 puan alır."),
+("**Kuvveti ölçerek belirtmenin yorgunlukla anlatmaya göre iki üstünlüğünü yazınız.**","Sonuç sayı ve birimle (N) yazılır, kişiden kişiye değişmez. Farklı kişilerin ya da farklı yerlerin ölçümleri karşılaştırılabilir, ölçüm yinelenip denetlenebilir. (İkisi yeterlidir.)",2,"Her üstünlük 1 puandır. \"Daha iyidir\", \"daha bilimseldir\" gibi açıklaması olmayan sözler puan almaz.")]),
+A("eşleştir ve gerekçelendir","orta","""Bir okulun fen odasında dış görünüşü aynı ama yayları farklı üç dinamometre var. Öğrenciler; okul çantası, patates çuvalı ve kalemtıraşın uyguladığı kuvvetleri ölçecek.""",[
+("**Her cisim için kullanılması gereken dinamometreyi işaretiyle belirleyiniz.**","Patates çuvalı: yıldızlı (en kalın yay). Okul çantası: daireli (orta kalınlıkta yay). Kalemtıraş: üçgenli (en ince yay).",3,"Her doğru eşleştirme 1 puandır."),
+("**Kalemtıraş yıldızlı dinamometreye asılsaydı ölçümde yaşanacak sorunu açıklayınız.**","Yıldızlı dinamometrenin yayı çok kalındır, küçük kuvvetle neredeyse hiç uzamaz. Gösterge sıfırın yanında kalır ve kalemtıraşın uyguladığı kuvvet okunamaz.",3,"Yayın uzamayacağını yazmak 2 puan, bu yüzden değerin okunamayacağını yazmak 1 puandır. \"Yay bozulur\" diyen cevap puan almaz.")],
+"P38","Yayların kalınlığı yalnız görselde görülür."),
+A("çizerek göster","zor","""Kar şenliğinde Bora ile Rana bir kızağı çekiyor. Bora'nın sağa doğru uyguladığı kuvvet, kareli kâğıtta bir okla gösterilmiştir. Rana kızağı ters yönde, 45 N'lik kuvvetle çekiyor.""",[
+("**Çizimde bir kare kenarının kaç N'yi gösterdiğini hesaplayınız.**","Bora'nın oku 4 kare uzunluğundadır ve 60 N'yi gösterir: 60 : 4 = 15 N.",2,"Okun 4 kare olduğunu yazan cevap 1 puan alır; bölmede hata yapan cevap 1 puandır."),
+("**Rana'nın kuvvetini gösteren okun uzunluğunu ve yönünü nedenleriyle belirtip kareli kâğıda çiziniz.**","45 : 15 = 3 olduğu için ok 3 kare uzunluğundadır. Rana ters yönde çektiği için ok sola doğrudur; kızağın sol kenarından başlayıp sola doğru 3 kare çizilir.",5,"Uzunluğu işlemle bulmak 2 puan, yönü sola olarak belirtmek 1 puan, oku kızaktan başlatıp doğru çizmek 2 puandır. Uzunluğu doğru, yönü sağa olan çizim 1 puan alır.")],
+"P39","Bora'nın okunun kaç kare olduğu yalnız çizimden sayılır."),
+A("tanımla","kolay","""Üçüncü sınıfa giden kardeşi, Esila'ya "Kuvvet ne demek, büyüklüğü nasıl anlaşılır?" diye soruyor. Esila, onun anlayacağı biçimde günlük yaşamdan örneklerle yanıt vermek istiyor.""",[
+("**Esila'nın yerine geçerek kuvvetin ne olduğunu bir itme, bir çekme örneğiyle açıklayınız.**","Kuvvet, bir cismi itme ya da çekmedir. Örneğin market arabasını ileri sürmek itme, çekmeceyi kendine doğru açmak çekmedir. (Başka uygun örnekler kabul edilir.)",4,"Tanım 2 puan, her uygun örnek 1 puandır. İki örneği de itme olan cevap örneklerden 1 puan alır."),
+("**Kuvvetin büyüklüğünün nasıl ölçülüp yazıldığını bir sayı örneği vererek anlatınız.**","Kuvvetin büyüklüğü dinamometreyle ölçülür ve Newton (N) birimiyle yazılır. Örneğin \"Çekmeceyi 6 N'lik kuvvetle açtım.\"",3,"Aracın adı 1 puan, birimin adı 1 puan, sayı ile birimi birlikte yazan örnek 1 puandır. Örnekte kg ya da g kullanan cevap örnek puanı alamaz.")]),
+A("sınıflandır","kolay","""Bir çizgi roman yarışmasına katılan Ayaz, buz hokeyi maçını dört karede anlatıyor. Her karede bir cisme kuvvet uygulanıyor ve cisim bundan farklı biçimde etkileniyor.""",[
+("**Yıldız, üçgen ve daire işaretli karelerde kuvvetin hokey diskini nasıl etkilediğini belirleyiniz.**","Yıldız: Duran disk harekete geçmiştir. Üçgen: Diskin hareket yönü değişmiştir. Daire: Hareket eden disk durmuştur.",3,"Her doğru etki 1 puandır. \"Kuvvet uygulanmış\" gibi etkisi yazılmayan cevap puan almaz."),
+("**Kare işaretli karedeki etkinin öteki üçünden farkını açıklayınız.**","Kare işaretli karede kuvvet kutuyu ezmiş, yani cismin şeklini değiştirmiştir. Öteki karelerde diskin şekli aynı kalmış, hareketi değişmiştir.",3,"Şekil değişimini yazmak 2 puan, öteki karelerde hareketin değiştiğini belirtmek 1 puandır.")],
+"P40","Cisimlerin her karede nasıl etkilendiği yalnız çizgi romanda görülür."),
+A("ölç ve hesapla","orta","""Bir ayakkabı mağazasında çalışan Ozan, bir terliği dinamometreye asıyor ve gösterge durunca ölçeğe bakıyor. Sonra aynı terlikten bir tane daha asmayı düşünüyor.""",[
+("**Dinamometrenin bir bölmesinin değerini ve terliğin uyguladığı kuvveti belirleyiniz.**","1 N'lik aralık 2 bölmeye ayrılmıştır; bir bölme 0,5 N'dir. Gösterge 3 ile 4'ün ortasındaki çizgidedir: 3,5 N.",4,"Bölme değeri 2 puan, okunan kuvvet 2 puandır. 3 N ya da 4 N yazan cevap okuma için 1 puan alır."),
+("**İkinci terliğin de aynı kancaya asılmasının uygun olup olmadığını işlem yaparak değerlendiriniz.**","Uygun değildir. İki terlik 3,5 + 3,5 = 7 N kuvvet uygular; dinamometrenin sınırı 5 N'dir. Sınırı aşılan yay bozulabilir.",4,"7 N'yi bulmak 2 puan, 5 N sınırıyla karşılaştırıp karar yazmak 2 puandır. Önceki alt soruda bulduğu değeri doğru toplayıp karar veren cevap tam puan alır.")],
+"P41","Ölçeğin bölmeleri, sınırı ve göstergenin yeri yalnız çizimdedir."),
+A("notu düzelt","kolay","""Doğa kampındaki bir öğrencinin günlüğünde şu not var: "Bugün dinamometreyle sırt çantamı ölçtüm. Dinamometre boşken 2 N gösteriyordu ama önemsemedim. Çantayı asınca 37 N okudum. Sonuç: Çantamın dinamometreye uyguladığı kuvvet 37 kg'dır." """,[
+("**Nottaki birim hatasını bulup düzeltiniz.**","Kuvvet kilogramla (kg) değil Newton ile (N) yazılır; sonuçta \"kg\" yerine \"N\" yazılmalıdır.",2,"Hatalı birimi göstermek 1 puan, yerine N yazmak 1 puandır."),
+("**Çantanın gerçekte uyguladığı kuvveti hesaplayıp ölçümden önce yapılması gereken işi yazınız.**","Dinamometre 2 N fazla göstermektedir: 37 − 2 = 35 N. Ölçümden önce dinamometrenin boşken sıfırı göstermesi sağlanmalı, yani sıfır ayarı yapılmalıdır.",4,"35 N sonucu 2 puan (39 N bulan cevap, kaymayı fark ettiği için 1 puan), sıfır ayarını yazmak 2 puandır.")]),
+A("deney tasarla","zor","""Buzdolabının kapısında biri küçük, biri büyük iki mıknatıs duruyor. Kuzenler "Büyük mıknatısı kapıdan ayırmak için daha büyük kuvvet gerekir." diyor ama bundan emin değiller.""",[
+("**Bu düşünceyi dinamometreyle sınayacak bir deneyi, yapılacak ölçümleri sırasıyla yazarak tasarlayınız.**","Dinamometrenin kancası yıldızlı mıknatısın halkasına takılır, dinamometre kapıya dik biçimde yavaşça çekilir ve mıknatıs ayrıldığı anda okunan en büyük değer yazılır. Üçgenli mıknatısla aynı işlem yapılır. Her ölçüm birkaç kez yinelenir.",5,"İki mıknatısın da aynı yolla çekilmesi 2 puan, ayrılma anındaki değerin okunması 2 puan, ölçümlerin yinelenmesi 1 puandır."),
+("**Kuzenlerin düşüncesinin yanlış olduğunu gösterecek bir ölçüm sonucu örneği veriniz.**","Örneğin yıldızlı (küçük) mıknatıs 9 N'de, üçgenli (büyük) mıknatıs 6 N'de ayrılırsa düşünce yanlıştır. (Küçük mıknatısın değerinin büyük ya da eşit olduğu her örnek kabul edilir.)",3,"Küçük mıknatıs için daha büyük değer yazıp birim kullanmayan cevap 2 puan; değer vermeden \"küçük mıknatıs daha zor ayrılırsa\" diyen cevap 2 puan alır.")],
+"P42","Mıknatısların büyüklüğü ve ölçümün nasıl yapıldığı yalnız görselde görülür."),
+A("yeni duruma uygula","zor","""Bir kargo merkezinin yönergesinde şunlar yazıyor: "Ölçülecek kuvveti bilmiyorsanız önce sınırı en büyük olan dinamometreyi kullanın. İlk sonucu gördükten sonra ölçümü, sınırı bu sonuca en yakın ama ondan büyük olan dinamometreyle yineleyin." Merkezde sınırları 10 N, 50 N ve 200 N olan üç dinamometre var.""",[
+("**Yönergenin ilk cümlesinin nedenini yayın esnekliğini düşünerek açıklayınız.**","Kuvvet bilinmediği için küçük sınırlı dinamometrenin sınırını aşabilir. Sınırı aşılan yay çok uzar, esnekliğini kaybeder ve eski boyuna dönmez. Sınırı en büyük olanla başlanırsa yay korunur.",3,"Sınırın aşılabileceğini yazmak 1 puan, yayın eski boyuna dönemeyeceğini yazmak 2 puandır."),
+("**İlk ölçümde yaklaşık 40 N okunan bir koli için ikinci ölçümde hangi dinamometrenin kullanılacağını gerekçesiyle belirleyiniz.**","Sınırı 50 N olan kullanılır. 10 N'lik dinamometrenin sınırı 40 N'den küçüktür. 200 N'lik olan ölçebilir ama 50 N'lik olan 40 N'ye en yakın ve daha büyük sınırlıdır; değer daha kolay okunur.",4,"50 N'yi seçmek 2 puan, 10 N'liğin neden uygun olmadığını yazmak 1 puan, 200 N'liğin neden seçilmediğini yazmak 1 puandır.")]),
+A("karar ver","orta","""Bir belediye, çocuk parkına yaylı iki oyuncak koyuyor. Oyuncaklardan biri küçük çocuklar, öteki yetişkinler için ayrılacak. Oyuncakların yayları aynı uzunlukta, tellerinin kalınlığı farklıdır.""",[
+("**Hangi oyuncağın yetişkinlere ayrılması gerektiğini, yayları karşılaştırarak belirleyiniz.**","Üçgenli oyuncak yetişkinlere ayrılmalıdır. Yayı daha kalındır; yetişkinin uyguladığı büyük kuvvette esnekliğini koruyabilir.",4,"Üçgenli oyuncağı seçmek 1 puan, yayının kalın olduğunu yazmak 1 puan, kalın yayın büyük kuvvete dayandığını açıklamak 2 puandır."),
+("**Küçük bir çocuğun kalın yaylı oyuncakta neden iyi sallanamayacağını açıklayınız.**","Küçük çocuk küçük bir kuvvet uygular. Kalın yay küçük kuvvetle çok az esnediği için oyuncak neredeyse hiç sallanmaz.",3,"Çocuğun uyguladığı kuvvetin küçük olduğunu yazmak 1 puan, kalın yayın az esneyeceğini yazmak 2 puandır.")],
+"P43","İki oyuncağın yay kalınlığı yalnız görselde görülür."),
+]

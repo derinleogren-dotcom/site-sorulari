@@ -54,40 +54,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, kütüphanede raftan aldığı kitabı henüz açmadı.",
+   "kok": "Tülin, kardeşinin tohum ektiği saksı için panoda bir konuşma kartı hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in kitabın konusuyla ilgili yapabileceği bir tahmini gerekçesiyle yazınız.",
-     "beklenen": "Örnek: Kapakta kale olduğu için kitap bir kalede geçen bir macerayı anlatıyor olabilir.",
-     "puan": 6
+     "kok": "<b>Tülin’in tahmininde düzeltilmesi gereken iki yönü yazınız.</b>",
+     "beklenen": "Tahmin bir ipucuna dayanmıyor (“canım öyle istiyor”). Ayrıca “kesinlikle” sözü tahmini kesin bilgi gibi gösteriyor. Kısmi puan: Yalnız bir yönü yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tahmin bir ipucuna dayanmıyor (“canım öyle istiyor”). Ayrıca “kesinlikle” sözü tahmini kesin bilgi gibi gösteriyor.",
+      "kismi": "Yalnız bir yönü yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Elif'in tahminini nasıl doğrulayabileceğini yazınız.",
-     "beklenen": "Kitabı okuyarak ya da arka kapaktaki tanıtım yazısına bakarak",
-     "puan": 6
+     "kok": "<b>Tülin’in konuşmasını, notundaki bilgiyi kullanarak iki cümleyle yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Paketin üstünde tohumun 7–10 günde çimlendiği yazıyor, bugün altıncı gün. Bence birkaç güne kadar filiz görebiliriz.” Kısmi puan: Bilgiyi kullanıp olasılık sözü kullanmayan cevap 4 puan; yalnız olasılık sözü ekleyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Paketin üstünde tohumun 7–10 günde çimlendiği yazıyor, bugün altıncı gün. Bence birkaç güne kadar filiz görebiliriz.”",
+      "kismi": "Bilgiyi kullanıp olasılık sözü kullanmayan cevap 4 puan; yalnız olasılık sözü ekleyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: Kapakta kale olduğu için kitap bir kalede geçen bir macerayı anlatıyor olabilir.; b) Kitabı okuyarak ya da arka kapaktaki tanıtım yazısına bakarak",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da tahmin 3, gerekçe 3; b 6 puan.",
-    "sifir": "Tahmin yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kütüphanede Elif'in elinde kapağında kale resmi olan bir kitap; düşünce balonunda kale ve kırmızı soru işareti.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K9_OYSS_02",
    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
    "no": 2,
-   "gorsel": "gorseller/T5_K9_V02.png"
+   "gorsel": "gorseller/T5_K9_OYSS_02_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "5-D sınıfındaki 20 öğrenci, öğretmenlerinin yarıda bıraktığı bir öykünün sonunu tahmin etti; öykünün sonu okununca tahminlerini değerlendirdiler.",
+   "kok": "Köy minibüsünün şoförü, bir haftadaki yolcu sayılarını grafikle göstermiştir. Pazar cuma günü kurulmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre tahmini tam olarak doğru çıkan ve çıkmayan öğrenci sayılarını yazınız.",
-     "beklenen": "Tam doğru: 9 · Tam doğru çıkmayan: 6 + 5 = 11",
-     "puan": 6
+     "kok": "<b>Yolcu sayısının en çok olduğu günü ve bunun olası nedenini yazınız.</b>",
+     "beklenen": "Cuma (18 yolcu). Pazar o gün kurulduğu için köylüler alışverişe gitmiş olabilir. Kısmi puan: Günü doğru yazıp nedeni açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Cuma (18 yolcu). Pazar o gün kurulduğu için köylüler alışverişe gitmiş olabilir.",
+      "kismi": "Günü doğru yazıp nedeni açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tahmini yanlış çıkan bir arkadaşınıza bir dahaki sefer için iki öneri yazınız.",
-     "beklenen": "Öyküdeki olayların sırasına dikkat etmek; kahramanların davranışlarından ipucu çıkarmak; başlığı göz önünde bulundurmak; birden çok ipucunu birlikte kullanmak (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Gelecek haftanın salı ve cuma günleri için birer tahmin cümlesi söyleyecekmiş gibi yazınız.</b>",
+     "beklenen": "Örnek: “Salı günü yine 7 yolcuya yakın olur sanırım. Cuma pazar kurulacağı için büyük olasılıkla minibüs dolar.” Kısmi puan: Her gün için veriye uygun ve olasılık bildiren cümle 3 puandır; olasılık sözü yoksa 2 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Salı günü yine 7 yolcuya yakın olur sanırım. Cuma pazar kurulacağı için büyük olasılıkla minibüs dolar.”",
+      "kismi": "Her gün için veriye uygun ve olasılık bildiren cümle 3 puandır; olasılık sözü yoksa 2 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Tam doğru: 9 · Tam doğru çıkmayan: 6 + 5 = 11; b) Öyküdeki olayların sırasına dikkat etmek; kahramanların davranışlarından ipucu çıkarmak; başlığı göz önünde bulundurmak; birden çok ipucunu birlikte kullanmak (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her sayı 3; b'de her öneri 3 puan.",
-    "sifir": "Grafik okunamamış, öneri yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-D sınıfında (20 öğrenci) öykü sonu tahmini (doğru 9, kısmen 6, yanlış 5)",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_K9_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
    "no": 3,
-   "gorsel": "gorseller/T5_K9_OYSS_03.png"
+   "gorsel": "gorseller/T5_K9_OYSS_03_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, okul bahçesinde gördüklerini arkadaşına gösteriyor.",
+   "kok": "Bir öykü saatinde anlatıcı, kitabı bu sayfada kapatmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Resimdeki bir gözlemi ve bu gözleme dayanan tahmini ayrı ayrı yazınız.",
-     "beklenen": "Gözlem: Kuşlar güneye uçuyor / yapraklar dökülüyor · Tahmin: Kış yaklaşıyor, kar yağacak.",
-     "puan": 5
+     "kok": "<b>Gemicinin gördüğü şeyle ilgili tahmininizi bir ipucuyla yazınız.</b>",
+     "beklenen": "Örnek: Kıyıya, bir köye yaklaşmışlardır; çünkü martılar görünmüş ya da odun kokusu gelmiştir. Kısmi puan: İpucu gösterilmeyen tahmin 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kıyıya, bir köye yaklaşmışlardır; çünkü martılar görünmüş ya da odun kokusu gelmiştir.",
+      "kismi": "İpucu gösterilmeyen tahmin 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Emre'nin bu tahmini sınıfta anlatırken kurabileceği iki cümle yazınız; cümlelerden birinde tahmin bildiren bir ifade kullanınız.",
-     "beklenen": "Örnek: Bugün okul yolunda kuşların toplu hâlde güneye uçtuğunu gördüm. Bence kış yaklaşıyor, yakında kar yağabilir.",
-     "puan": 6
+     "kok": "<b>Sonraki sayfada “Işık bir an yandı, sonra denizin üstünde yürümeye başladı.” yazdığını düşünerek tahmininizi sürdürünüz ya da değiştiriniz; nedenini açıklayınız.</b>",
+     "beklenen": "Örnek: “Işık yürüdüğüne göre kıyıdaki bir ev değil, başka bir kayığın feneri olabilir.” Tahmin, ışığın hareketiyle ilişkilendirilmelidir. Kısmi puan: Tahminini değiştirip nedenini yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Işık yürüdüğüne göre kıyıdaki bir ev değil, başka bir kayığın feneri olabilir.” Tahmin, ışığın hareketiyle ilişkilendirilmelidir.",
+      "kismi": "Tahminini değiştirip nedenini yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Gözlem: Kuşlar güneye uçuyor / yapraklar dökülüyor · Tahmin: Kış yaklaşıyor, kar yağacak.; b) Örnek: Bugün okul yolunda kuşların toplu hâlde güneye uçtuğunu gördüm. Bence kış yaklaşıyor, yakında kar yağabilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da gözlem 2, tahmin 3; b'de her cümle 3 puan.",
-    "sifir": "Gözlem-tahmin ayrımı yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Turuncu yapraklı sonbahar ağacının yanında Emre, gökyüzünde toplu uçan kuşları gösteriyor; düşünce balonunda kar taneleri.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K9_OYSS_04",
    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
    "no": 4,
-   "gorsel": "gorseller/T5_K9_V05.png"
+   "gorsel": "gorseller/T5_K9_OYSS_04_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda yakında bir \"Oyun ve Kitap Şenliği\" düzenlenecek. Şenliğin nasıl geçeceğini, sınıf arkadaşlarınıza yapacağınız kısa bir konuşmada tahmin edeceksiniz. Konuşmanızın metnini en az 7 cümleyle yazınız. Konuşmanızda en az üç tahminde bulununuz; her tahmininizi bir ipucuna ya da gerekçeye dayandırınız. Tahminlerinizi \"bence, sanırım, büyük olasılıkla\" gibi ifadelerle belirtiniz. Konuşmanızı, şenlikten sonra tahminlerinizi nasıl değerlendireceğinizi söyleyen bir cümleyle bitiriniz.",
+   "kok": "Yaşadığınız yerin on yıl sonra nasıl olacağını anlatan, sınıfta yapacağınız bir konuşmanın metnini yazınız. <b>Konuşmanızda en az üç tahminde bulununuz ve her tahmininizi bugün gördüğünüz bir ipucuna dayandırınız.</b> Tahminlerinizde “sanırım, bence, büyük olasılıkla” gibi sözler kullanınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Şenlikle ilgili en az üç gerekçeli tahmin; \"bence, sanırım\" gibi tahmin ifadeleri; tahminlerin nasıl değerlendirileceğini söyleyen bir sonuç; en az 7 cümlelik düzenli konuşma metni.",
+   "beklenen": "Dinleyiciye seslenen bir giriş; en az üç tahmin; her tahminin yanında bugünden bir ipucu (ör. “Her yıl yeni fidan dikiliyor, bu yüzden bence tepe ormana dönüşecek.”); olasılık bildiren sözler; kısa bir bitiş. Puanlama: tahminler 15, ipuçları 15, olasılık sözleri 9, konuşma düzeni ile yazım ve noktalama 14 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç tahmin 15; her tahminin gerekçesi 12; tahmin bildiren ifadeler 8; değerlendirme cümlesi 6; giriş-gelişme-sonuç düzeni 5; en az 7 cümle 3; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Her tahmin 5, ona bağlı her ipucu 5 puandır; olasılık sözü yalnız bir cümlede varsa o ölçütten 3 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K9_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

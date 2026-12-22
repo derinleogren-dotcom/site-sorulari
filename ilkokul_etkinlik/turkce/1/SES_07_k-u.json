@@ -9,59 +9,126 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Resimlerin adını söyle. Adı **k** sesiyle başlayanları boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/k/SES_k_A.png",
-    "gyuk": 46,
-    "genislik": "tam",
-    "cevap": "koli, kask, kedi"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Hangisinin adı **u** sesiyle başlıyor? Daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/u/SES_u_B1.png",
-    "gyuk": 26,
-    "genislik": "yarim",
-    "cevap": "uçak"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Hangisinin adı **u** sesiyle başlamıyor? Daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/u/SES_u_C.png",
-    "gyuk": 26,
-    "genislik": "yarim",
-    "cevap": "otobüs"
+    "ikon": "dinle",
+    "yonerge": "Adı **k** ile başlıyorsa kutuya **k** yaz. **u** ile başlıyorsa **u** yaz.",
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/a/SES_a_A.png",
+      "kirp": [
+       0.6667,
+       0.5,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "k"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/u/SES_u_C.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "u"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/t/SES_t_A.png",
+      "kirp": [
+       0.3333,
+       0.5,
+       0.6667,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "k"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/k/SES_k_A.png",
+      "kirp": [
+       0.6667,
+       0.5,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "k"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/u/SES_u_C.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/i/SES_i_A.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "u"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/m/SES_m_B1.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "k"
+     }
+    ],
+    "gyuk": 27,
+    "gsutun": 25,
+    "bos_en": 16,
+    "cevap": "k: koli, kask, kedi, kitap · u: uçak, uçurtma · otobüs ve elmanın kutusu boş kalır."
    },
    {
     "tip": "ogeler",
-    "ikon": "gozle",
-    "yonerge": "**k** ve **u** harflerini bul, daire içine al.",
+    "ikon": "yaz",
+    "yonerge": "**k** ve **u** harflerini bul, daire içine al. Sonra satıra yaz.",
     "ogeler": [
      "k",
      "u",
-     "k",
+     "K",
      "ü",
      "u",
      "t",
+     "U",
      "k",
-     "u",
      "l",
      "k"
     ],
-    "cevap": "k: 4 tane, u: 3 tane"
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "balon": "k K   u U"
+     }
+    ],
+    "cevap": "k: 3 tane, u: 2 tane. Yazıda harfin yönüne ve satıra oturmasına bakın."
    },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Harfleri örnekteki gibi satıra yaz. Yeşil noktadan başla, satırın içinde kal.",
-    "satir": 2,
-    "balon": "k K   u U",
-    "cevap": "Gözlem: harfin yazılış yönü ve satıra oturması."
-   }
-  ],
-  [
    {
     "tip": "tablo",
     "ikon": "oku",
@@ -84,116 +151,125 @@
       }
      ],
      [
-      "k + u + t + u",
+      "k + u + l + e",
       {
-       "cevap": "kutu"
+       "cevap": "kule"
       }
      ]
     ],
-    "satir_yuk": 10
+    "satir_yuk": 11
+   }
+  ],
+  [
+   {
+    "tip": "cizim",
+    "ikon": "ciz",
+    "yonerge": "Sınıfta adı **k** sesiyle başlayan üç eşya bul, kutuya koy. Burada kutunun içine çiz.",
+    "yuk": 52,
+    "cevap": "Ör. kalem, kitap, kutu, kalemtıraş, kâğıt",
+    "etiket": "k kutusu",
+    "rozet": "Topla"
    },
    {
-    "tip": "tablo",
-    "ikon": "dinle",
-    "yonerge": "Öğretmenin söylediği sözcüklerde **k** sesini nerede duydun? ✓ koy.",
-    "baslik": [
-     "Sözcük",
-     "Başta",
-     "Ortada",
-     "Sonda"
-    ],
+    "tip": "kutular",
+    "ikon": "dusun",
+    "yonerge": "Ela “kutu” yazmak istedi, bir harfi karıştı. Bul, doğrusunu yaz.",
     "satirlar": [
-     [
-      "1",
-      {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "2",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": "✓"
-      }
-     ],
-     [
-      "3",
-      {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ]
+     {
+      "degerler": [
+       "k",
+       "u",
+       "t",
+       "k"
+      ]
+     },
+     {
+      "degerler": [
+       {
+        "cevap": "k"
+       },
+       {
+        "cevap": "u"
+       },
+       {
+        "cevap": "t"
+       },
+       {
+        "cevap": "u"
+       }
+      ]
+     }
     ],
-    "satir_yuk": 8
+    "yan": true,
+    "cevap": "kutu: son harf k değil u olmalı."
    },
    {
     "tip": "metin",
     "ikon": "oku",
-    "yonerge": "Cümleleri oku. Birini aşağıya yaz; büyük harfle başla, nokta koy.",
-    "metin": "Utku kek al. Ela kutu tut.",
+    "yonerge": "Cümleleri oku. Birini aşağıya yaz.",
+    "metin": "Utku, kek al. Ela, kutu tut.",
     "alt": [
      {
       "tip": "yazi",
       "satir": 1
      }
     ],
-    "cevap": "Utku kek al."
+    "cevap": "Öğrencinin seçtiği cümle; büyük harfle başlar, noktayla biter."
    },
    {
     "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Ses oyunu",
+    "ikon": "konus",
+    "yonerge": "Kukla konuşuyor",
     "adimlar": [
-     "Öğretmenin sözcükler söyler. Sözcükte **k** sesini duyarsan ayağa kalk, duymazsan otur."
+     "Elini kukla yap. Öğretmenin sözcük söyleyince kuklan dinlesin.",
+     "**u** duyarsa “uuu” diye uzatsın, duymazsa sussun."
     ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: sesi sözcük içinde ayırt eder."
+    "cevap": "kutu, uçak, bulut: uuu · kedi, elma: susar",
+    "rozet": "Oyun"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "k-u sesini sözcüklerde duyabiliyorum.",
-  "k-u harfini doğru yazabiliyorum.",
-  "Öğrendiğim seslerle hece ve sözcük okuyabiliyorum."
+  "k ve u seslerini sözcüklerde duyabiliyorum.",
+  "k ve u harflerini doğru yazabiliyorum.",
+  "Yanlış yazılan harfi bulabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci k-u sesini sözcüklerde ayırt eder, harfini doğru yönde ve satır içinde yazar; öğrendiği seslerle hece, sözcük ve cümle okur.",
+  "amac": "Öğrenci k ve u seslerini ayırt eder, yazar; sözcük kurar, yanlış yazılmış harfi bulup düzeltir.",
   "materyal": [
-   "Boya kalemleri",
-   "Ses/harf kartları"
+   "Boş bir karton kutu",
+   "Kurşun kalem"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun.",
-   "Bu sayfa yıllık plandaki 9. hafta (k-u sesi) içindir.",
-   "Resim görevlerinde önce resimlerin adını sınıfça söyleyin; sesi uzatarak vurgulayın.",
-   "1. görevdeki resimler: koli, elma, kask, çanta, büyüteç, kedi.",
-   "Ses yeri tablosu için sözcükleri sırayla, sesi uzatarak söyleyin: kuş, ördek, kaplan.",
-   "Ek okuma sözcükleri (tahtaya yazın): kek, kale, kutu, Utku, kulak, kukla.",
-   "Harf yazımını önce havada, sonra tahtada, en son defterde çalıştırın."
+   "Bu sayfa yıllık plandaki 9. hafta (k ve u sesleri) içindir.",
+   "Yönergeleri siz okuyun; resimlerin adını önce sınıfça söyleyin.",
+   "1. görev resimleri: koli, uçak, kask, elma, kedi, otobüs, uçurtma, kitap.",
+   "Harfi önce havada, sonra tahtada gösterin; yazım yönünü siz modelleyin.",
+   "4. görevi üçer kişilik gruplarla yapın; eşyaların adını kutuya koymadan önce yüksek sesle söyletin.",
+   "5. görevde sözcüğü seslerini uzatarak iki kez söyleyin.",
+   "7. görev sözcükleri: kutu, kedi, uçak, bulut, elma."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "u ile ü harfini karıştırır.",
+    "soru": "Üstünde nokta var mı? “u” derken dudakların nerede?"
+   },
+   {
+    "yanilgi": "Resme başka ad verir (kask yerine başlık) ve ilk sesi şaşırır.",
+    "soru": "Bu eşyanın bir de k ile başlayan adı var, hangisi?"
+   }
+  ],
+  "kabul": [
+   "1. görevde kolinin adına “kutu” diyen öğrenci de doğru sesi bulur."
   ],
   "farklilastirma": {
-   "destek": "Harf kartını sırasına koyun; resimli görevlerde sözcüğü siz söyleyin, o sesi duyunca el kaldırsın.",
-   "zengin": "Adında k-u sesi olan yeni sözcükler bulup listesini yapsın."
+   "destek": "1. görevde önce yalnız k’leri, sonra yalnız u’ları bulsun.",
+   "zengin": "İçinde hem k hem u olan sözcükler söylesin (kutu, kule, kulak)."
   },
-  "olcme": "Sesi başta, ortada ve sonda ayırt edebiliyor mu? Harfi doğru yönde yazıyor mu? Hece birleştirmede takıldığı ses var mı?"
+  "olcme": "İki sesi aynı görevde ayırt ediyor mu? Topladığı eşyaların ilk sesi doğru mu? Hatalı harfi gösterebiliyor mu?"
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E3"
 }

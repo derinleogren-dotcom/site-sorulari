@@ -1,0 +1,32 @@
+def ip(L=(), h=112):
+    """0 ile 1 arasında gerili ip. L: [(değer, harf)]"""
+    X = lambda v: 50 + 500 * v; y = 40; o = "".join(K.dik(x - 5, 16, 10, 74, "#b08968", K.C, 2, 1.4) for x in (X(0), X(1))) + K.cz(X(0), y, X(1), y, "#8a5a33", 4)
+    for v, t in ((0, "0"), (.5, "0,5"), (1, "1")): o += (K.cz(X(v), y - 9, X(v), y + 9, K.C, 2) if v == .5 else "") + K.yaz(X(v), y + 68, t, 20, w=700)
+    for v, t in L: o += K.dik(X(v) - 3.5, y - 15, 7, 24, "#f59e0b", K.C, 2, 1.1) + K.dik(X(v) - 13, y + 9, 26, 28, "#fff", "#c0392b", 3, 1.6) + K.yaz(X(v), y + 30, t, 19, "#c0392b", w=700)
+    return K.svg(600, h, o)
+yum = lambda x, y, f: f'<path d="M{x} {y - 27}C{x + 17} {y - 27} {x + 22} {y + 2} {x + 21} {y + 8}C{x + 19} {y + 25} {x - 19} {y + 25} {x - 21} {y + 8}C{x - 22} {y + 2} {x - 17} {y - 27} {x} {y - 27}Z" fill="{f}" stroke="{K.C}" stroke-width="1.8"/>'
+B, H, V = "#ffffff", "#bf8250", "#9fd0ea"
+sepet = K.svg(330, 232, f'<path d="M36 128C40 -28 290 -28 294 128" fill="none" stroke="#8a5a33" stroke-width="9"/>' + "".join(yum(x, y, f) for x, y, f in [(96, 72, B), (143, 64, H), (190, 64, B), (237, 72, H), (62, 112, H), (106, 116, B), (150, 116, V), (194, 116, B), (238, 116, H), (278, 110, B)])
+  + f'<path d="M18 134H312L286 206Q283 214 272 214H58Q47 214 44 206Z" fill="#dcb887" stroke="{K.C}" stroke-width="2.2"/>' + "".join(K.cz(26 + 8 * i, 134 + 22 * i, 304 - 8 * i, 134 + 22 * i, "#a87c4a", 2) for i in (1, 2, 3)) + "".join(K.cz(x, 136, 165 + (x - 165) * .84, 212, "#a87c4a", 2) for x in range(50, 300, 23)))
+def etiketler(L):
+    o = K.cz(8, 16, 632, 16, "#8a5a33", 4)
+    for i, t in enumerate(L): x = 14 + i * 77.5; o += K.dik(x, 24, 70, 46, "#fffdf4", "#46566b", 5, 1.5) + K.dik(x + 31, 7, 8, 26, "#f59e0b", K.C, 2, 1.1) + K.yaz(x + 35, 58, t, 21, w=700)
+    return K.svg(640, 78, o)
+kr = lambda a, b: f'<span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.1;font-size:.95em"><span style="display:block;border-bottom:.25mm solid;padding:0 .8mm">{a}</span>{b}</span>'
+E = dict(kod="M.8.5.1.4", sinif=8, cikti="Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.", tur="Pekiştirme (konu bitince)", ad="Olasılık İpi", calisma="Bireysel, sonra ikili", sure="15 dakika",
+ amac="Olayları olasılıklarına göre 0 ile 1 arasındaki yerine asmak, olasılık olamayacak sayıları ayıklamak.",
+ giris="<p>Zehra, çiftlikteki kümesten her sabah yumurta toplar. Bugün sepetinde 10 yumurta vardır: 5 beyaz, 4 kahverengi, 1 mavi. Yumurtaların büyüklüğü aynıdır.</p><p>Zehra sepete bakmadan bir yumurta alacaktır. Siz de olabilecek olayları bir ipe mandalla asacaksınız. İpin bir ucu 0, öteki ucu 1'dir.</p>",
+ gorsel=sepet, gorsel_mm=70, kes=2,
+ gorevler=[
+  ("İPE AS", "Her olayın harfini ipte uygun yere asınız. İpin iki ucuna astığınız olayları neden oraya koyduğunuzu yazınız.", [("kart", [("A", "Beyaz yumurta alması"), ("B", "Mavi yumurta alması"), ("C", "Yeşil yumurta alması"), ("D", "Mavi olmayan bir yumurta alması"), ("E", "Beyaz, kahverengi ya da mavi yumurta alması"), ("F", "Kahverengi yumurta alması")]), ("svg", ip(h=124), 165), ("satir", 5)],
+   "<div style='width:150mm;margin:0 auto 1mm'>" + ip([(0, "C"), (.1, "B"), (.4, "F"), (.5, "A"), (.9, "D"), (1, "E")], 118).replace("<svg ", "<svg style='width:100%;height:auto;display:block' ") + "</div>C: Sepette yeşil yumurta yoktur, bu olay gerçekleşemez, olasılığı 0'dır. E: Sepetteki her yumurta bu üç renkten biridir, olay her zaman gerçekleşir, olasılığı 1'dir. B 0'a, D 1'e yakın; F ortanın biraz solunda, A tam ortadadır. Sıra doğruysa küçük yer kaymaları kabul edilir."),
+  ("MANDALLARI AYIKLA", "Bu sayılardan hangileri bir olayın olasılığı olabilir? Sayıları iki kutuya ayırıp ayırma nedeninizi yazınız.", [("svg", etiketler(["0,35", "6/5", "0", "−0,2", "3/8", "1,01", "1", "%80"]), 165), ("tablo", ["Olasılık olabilir", "Olasılık olamaz"], [[C("0 · 0,35 · 3/8 · %80 · 1"), C("−0,2 · 1,01 · 6/5")]], [1, 1], 15), ("metin", "Nedeni:"), ("satir", 2)], "Olasılık 0'dan küçük, 1'den büyük olamaz. −0,2 sıfırdan küçüktür; 1,01 ile 6/5 = 1,2 birden büyüktür. %80 = 0,8 aralıktadır. 0 ve 1 de olabilir."),
+  ("HATAYI DÜZELT", "Kardeşi Kerem, \"Sepette 5 beyaz yumurta var, öyleyse beyaz yumurta gelme olasılığı 5'tir.\" diyor. Bu sonucun neden olamayacağını açıklayınız, doğru değeri yazınız.", [("satir", 5)], f"Olasılık en çok 1 olabilir, 5 olamaz. Kerem yalnız istenen yumurtaları saymış, bütüne bakmamıştır. 10 eş yumurtanın 5'i beyazdır: {kr(5, 10)} = {kr(1, 2)} = 0,5."),
+  ("KENDİ MANDALIN", "İpin her bölümüne asılacak bir olay yazınız. Örneklerinizi arkadaşınızla değişip birbirinizinkini denetleyiniz.", [("tablo", ["İpteki yeri", "Benim olayım", "Arkadaşımın denetimi"], [["Tam 0", C("Bir zar atınca 8 gelmesi"), ""], ["0 ile 0,5 arası", C("Bir zar atınca 2 gelmesi"), ""], ["Tam 0,5", C("Para atınca tura gelmesi"), ""], ["0,5 ile 1 arası", C("Bir zar atınca 2'den büyük bir sayı gelmesi"), ""], ["Tam 1", C("Bir zar atınca 7'den küçük bir sayı gelmesi"), ""]], [1.2, 3.6, 1.8], 14.5)], "Yazılanlar örnektir. \"Yarın yağmur yağar.\" gibi değeri bilinmeyen olaylarda öğrenciden nasıl karar verdiğini anlatması istenir.")],
+ ogretmen=[("Dersteki yeri", "Olasılık değerinin 0 ile 1 arasında olduğu işlendikten sonra yapılır. Sayıyla hesap amaç değildir; olayın ipteki yeri ve gerekçesi önemlidir. \"İmkânsız olay\" ve \"kesin olay\" adlarını 1. görevin sonunda öğrenciye söyletiniz."),
+  ("Hazırlık", "İsterseniz sınıfa gerçek bir ip gerip uçlarına 0 ve 1 yazınız. Olay kartlarını mandalla öğrencilere astırınız."),
+  ("Uygulama", ["5 dk: 1. görev bireysel yapılır, sınıftaki ipte denetlenir.", "3 dk: 2. görev bireysel yapılır.", "3 dk: 3. görev bireysel yapılır.", "4 dk: 4. görevde ikili kâğıt değişir. Yetişmeyen satırlar evde tamamlanır."]),
+  ("Olası yanılgılar ve sorulacak soru", ["\"Olasılık 0 ya da 1 olamaz, arada olmalıdır.\" Sorunuz: Sepette hiç yeşil yumurta yokken yeşil gelme olasılığını nereye asarsın?", "\"%80, 1'den büyüktür.\" Sorunuz: %80'i ondalık yazınca kaç olur?", "D olayını B'nin yanına asar. Sorunuz: Mavi olmayan kaç yumurta var, 10'a mı yakın, 0'a mı?"]),
+  ("Destek", "İpi 10 eş aralığa böldürünüz. Öğrenci istenen yumurtaları sayıp o kadar aralık ilerlesin."),
+  ("Zenginleştirme", "B ile D'nin ipteki yerlerini toplasınlar (0,1 + 0,9 = 1). Sonra 10 yumurtalık sepeti, beyaz alma olasılığı 1'e çok yakın olacak ama 1 olmayacak biçimde değiştirsinler (9 beyaz, 1 başka renk)."),
+  ("Dayanak", "2018 programı M.8.5.1.4. Bağlam kurgudur.")])

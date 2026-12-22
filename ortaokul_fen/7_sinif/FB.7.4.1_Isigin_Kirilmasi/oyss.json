@@ -272,7 +272,7 @@
     },
     {
      "label": "b",
-     "kok": "Boş bardaktaki kaşığın düz görünmesi, kırık görünmenin nedeni hakkında ne söyler?",
+     "kok": "Boş bardaktaki kaşığın düz görünmesinden yararlanarak kırık görünmenin nedeni hakkında bir çıkarım yazınız.",
      "beklenen": "Kırık görünmenin nedeni bardağın camı değil çaydır (sıvıdır); ışık sıvıdan havaya geçmediğinde kaşık düz görünür.",
      "puan": 2,
      "oy_no": "6.2.",
@@ -291,84 +291,97 @@
    "kazanim": "FB.7.4.1",
    "kaynak": "özgün (FeWrite, OYSS tarzı, v2)",
    "tur": "açık uçlu",
-   "tip": "karsilastirma",
-   "zorluk": "orta",
-   "kok": "Bir camcı ustası, havadan gelen bir ışığı üst üste yapıştırılmış X ve Y adlı iki saydam levhadan geçiriyor ve ışığın izlediği yolu çiziyor.",
+   "tip": "cizim_yorumlama",
+   "zorluk": "zor",
+   "kok": "Cam ustası Nuri Bey, evlere taktığı çift camlı pencerenin kesitini çırağına çiziyor. İki camın arasında hava dolu bir boşluk var. Nuri Bey, dışarıdan eğik gelen ışığın yalnız ilk bölümünü çiziyor ve gerisini çırağından tamamlamasını istiyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hava, X ve Y ortamlarını yoğunluklarına göre büyükten küçüğe sıralayınız. Gerekçesini yazınız.",
-     "beklenen": "X > Y > Hava. Işık havadan X'e geçerken normale çok yaklaşmış, X'ten Y'ye geçerken normalden uzaklaşmıştır; ışının normalle yaptığı açı en küçük X'te, en büyük havadadır.",
+     "kok": "Işığın odaya ulaşana kadar geçeceği dört yüzeyin her birinde normale yaklaşacağını mı, normalden uzaklaşacağını mı sırasıyla yazınız.",
+     "beklenen": "1. camın dış yüzeyinde normale yaklaşır, 1. camdan boşluğa çıkarken uzaklaşır, 2. cama girerken yaklaşır, 2. camdan odaya çıkarken uzaklaşır.",
      "puan": 3,
      "oy_no": "7.1.",
      "puanlama": {
       "tam": "7.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "X > Y > Hava. Işık havadan X'e geçerken normale çok yaklaşmış, X'ten Y'ye geçerken normalden uzaklaşmıştır; ışının normalle yaptığı açı en küçük X'te, en büyük havadadır.",
-      "kismi": "Sıralamayı doğru verip gerekçe olarak yalnız bir ayırma yüzeyindeki davranışı kullanan cevap 2 puan; X'i en yoğun olarak bulup Y ile havayı karıştıran cevap 1 puan.",
+      "tam_cevap": "1. camın dış yüzeyinde normale yaklaşır, 1. camdan boşluğa çıkarken uzaklaşır, 2. cama girerken yaklaşır, 2. camdan odaya çıkarken uzaklaşır.",
+      "kismi": "Dört yüzeyden üçünü doğru yazan cevap 2 puan; yalnız ilk iki yüzeyi doğru yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Işık Y'den havaya eğik çıkarken nasıl kırılır? Açıklayınız.",
-     "beklenen": "Normalden uzaklaşarak kırılır; çünkü Y havadan daha yoğundur ve ışık çok yoğundan az yoğuna geçmektedir.",
+     "kok": "Boşluk, camla aynı yoğunlukta ve ışığı aynı biçimde kıran saydam bir sıvıyla doldurulsaydı ışığın kaç yüzeyde kırılacağını gerekçesiyle yazınız.",
+     "beklenen": "İki yüzeyde kırılırdı: havadan 1. cama girerken ve 2. camdan odaya çıkarken. Cam ile sıvı arasında fark olmadığı için aradaki iki yüzeyde ışık doğrultusunu korurdu.",
      "puan": 2,
      "oy_no": "7.2.",
      "puanlama": {
       "tam": "7.2. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Normalden uzaklaşarak kırılır; çünkü Y havadan daha yoğundur ve ışık çok yoğundan az yoğuna geçmektedir.",
-      "kismi": "\"Normalden uzaklaşır\" deyip yoğunluk ilişkisini gerekçe olarak yazmayan cevap 1 puan.",
+      "tam_cevap": "İki yüzeyde kırılırdı: havadan 1. cama girerken ve 2. camdan odaya çıkarken. Cam ile sıvı arasında fark olmadığı için aradaki iki yüzeyde ışık doğrultusunu korurdu.",
+      "kismi": "'İki' yazıp aradaki yüzeylerde neden kırılma olmadığını açıklamayan cevap 1 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Işık pencereye yüzeye dik olarak gelseydi izleyeceği yolu nedeniyle açıklayınız.",
+     "beklenen": "Işık dört yüzeyin hepsine dik ulaşır; dik gelen ışık doğrultu değiştirmediği için odaya düz bir çizgi boyunca geçerdi.",
+     "puan": 2,
+     "oy_no": "7.3.",
+     "puanlama": {
+      "tam": "7.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Işık dört yüzeyin hepsine dik ulaşır; dik gelen ışık doğrultu değiştirmediği için odaya düz bir çizgi boyunca geçerdi.",
+      "kismi": "Düz geçeceğini yazıp dik gelen ışığın kırılmadığını belirtmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/P38.png"
+   "gorsel": "gorseller/P74.png"
   },
   {
    "no": 8,
    "kazanim": "FB.7.4.1",
    "kaynak": "özgün (FeWrite, OYSS tarzı, v2)",
    "tur": "açık uçlu",
-   "tip": "deney_tasarimi",
+   "tip": "gozlem_yorumlama",
    "zorluk": "zor",
-   "kok": "Karartılmış bir sınıfta perdedeki küçük bir yarıktan giren güneş ışığı cam prizmadan geçiyor ve karşıdaki beyaz perdede renkli bir şerit oluşuyor. Öğrencilerden Ada, \"Bu renkleri prizmanın camı üretiyor.\" diyor.",
+   "kok": "Karartılmış bir sınıfta perdedeki küçük bir yarıktan giren güneş ışığı cam prizmadan geçiyor ve karşıdaki beyaz perdede renkli bir şerit oluşuyor. Öğrencilerden Ada, şeridin en üstündeki ve en altındaki rengi not edip düzenekte bazı değişiklikler yapmayı planlıyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "Perdede renkli şerit oluşmasının nedenini açıklayınız.",
-     "beklenen": "Güneş ışığı (beyaz ışık) farklı renklerdeki ışıkların karışımıdır. Prizmaya girip çıkarken her renk farklı miktarda kırıldığı için renkler birbirinden ayrılır ve perdede farklı yerlere düşer.",
-     "puan": 2,
+     "kok": "Şeridin en üstündeki ve en altındaki rengi yazınız. Işık prizmada aşağı doğru kırıldığına göre bu iki renkten hangisinin daha çok kırıldığını belirtiniz.",
+     "beklenen": "En üstte kırmızı, en altta mor vardır. Işık aşağı doğru kırıldığı için ilk doğrultusundan en çok ayrılan, en altta kalan mor ışıktır; en az kırılan kırmızıdır.",
+     "puan": 3,
      "oy_no": "8.1.",
      "puanlama": {
-      "tam": "8.1. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Güneş ışığı (beyaz ışık) farklı renklerdeki ışıkların karışımıdır. Prizmaya girip çıkarken her renk farklı miktarda kırıldığı için renkler birbirinden ayrılır ve perdede farklı yerlere düşer.",
-      "kismi": "Kırılmayı belirtip renklerin farklı miktarda kırıldığını ya da beyaz ışığın renklerin karışımı olduğunu yazmayan cevap 1 puan.",
+      "tam": "8.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "En üstte kırmızı, en altta mor vardır. Işık aşağı doğru kırıldığı için ilk doğrultusundan en çok ayrılan, en altta kalan mor ışıktır; en az kırılan kırmızıdır.",
+      "kismi": "Renkleri doğru yazıp kırılma miktarlarını ters sıralayan cevap 1 puan; mor ışığı seçip gerekçe göstermeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ada'nın düşüncesini sınamak için bir deney tasarlayınız. Kullanacağınız ışığı ve gözleyeceğiniz sonucu yazınız.",
-     "beklenen": "Prizmaya beyaz ışık yerine tek renkli bir ışık (örneğin kırmızı lazer) gönderilir. Prizma renk üretiyorsa perdede başka renkler de görülür; yalnız kırmızı bir nokta görülürse prizmanın renk üretmediği, yalnız ışığı kırdığı anlaşılır.",
-     "puan": 3,
+     "kok": "Perde prizmadan uzaklaştırıldığında renkli şeridin genişliğinde olacak değişimi nedeniyle yazınız.",
+     "beklenen": "Şerit genişler; çünkü renkler prizmadan farklı doğrultularda çıkar ve ilerledikçe aralarındaki uzaklık artar.",
+     "puan": 2,
      "oy_no": "8.2.",
      "puanlama": {
-      "tam": "8.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Prizmaya beyaz ışık yerine tek renkli bir ışık (örneğin kırmızı lazer) gönderilir. Prizma renk üretiyorsa perdede başka renkler de görülür; yalnız kırmızı bir nokta görülürse prizmanın renk üretmediği, yalnız ışığı kırdığı anlaşılır.",
-      "kismi": "Tek renkli ışık kullanmayı önerip beklenen sonucu ve bu sonucun nasıl yorumlanacağını yazmayan cevap 2 puan; yalnız \"başka bir ışıkla denerim\" diyen cevap 1 puan.",
+      "tam": "8.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Şerit genişler; çünkü renkler prizmadan farklı doğrultularda çıkar ve ilerledikçe aralarındaki uzaklık artar.",
+      "kismi": "'Genişler' yazıp renklerin farklı doğrultularda ilerlediğini belirtmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Doğada prizmaya benzer biçimde beyaz ışığı renklerine ayıran bir olay örneği yazınız ve prizmanın yerini neyin tuttuğunu belirtiniz.",
-     "beklenen": "Gökkuşağı; prizmanın yerini havadaki yağmur (su) damlaları tutar.",
+     "kok": "Ada, renkli ışıkları ters çevrilmiş özdeş bir prizmayla yeniden bir araya getiriyor. Perdede göreceği ışığın rengini gerekçesiyle tahmin ediniz.",
+     "beklenen": "Beyaz ışık görür. İkinci prizma, renkleri ters yönde kırarak yeniden birleştirir; bu durum beyaz ışığın bu renklerin karışımı olduğunu gösterir.",
      "puan": 2,
      "oy_no": "8.3.",
      "puanlama": {
       "tam": "8.3. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Gökkuşağı; prizmanın yerini havadaki yağmur (su) damlaları tutar.",
-      "kismi": "Gökkuşağını yazıp prizmanın yerini tutan su damlalarını belirtmeyen cevap 1 puan.",
+      "tam_cevap": "Beyaz ışık görür. İkinci prizma, renkleri ters yönde kırarak yeniden birleştirir; bu durum beyaz ışığın bu renklerin karışımı olduğunu gösterir.",
+      "kismi": "'Beyaz' yazıp renklerin birleşmesinden söz etmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -412,7 +425,7 @@
     },
     {
      "label": "c",
-     "kok": "Aynı düzenekte cam levha yerine aynı kalınlıkta su dolu ince duvarlı bir kap kullanılsaydı ışının kabın içindeki yolu nasıl değişirdi?",
+     "kok": "Aynı düzenekte cam levha yerine aynı kalınlıkta su dolu ince duvarlı bir kap kullanılması durumunda ışının kabın içindeki yolunun nasıl değişeceğini açıklayınız.",
      "beklenen": "Su camdan daha az yoğun olduğu için ışık girerken normale daha az yaklaşır; kabın içinde daha eğik ilerler ve kaymanın miktarı azalır.",
      "puan": 2,
      "oy_no": "9.3.",
@@ -469,51 +482,51 @@
    "kazanim": "FB.7.4.1",
    "kaynak": "özgün (FeWrite, OYSS tarzı, v2)",
    "tur": "açık uçlu",
-   "tip": "veri_yorumlama",
+   "tip": "grafik_yorumlama",
    "zorluk": "orta",
-   "kok": "Bir kimya laboratuvarında teknisyen, etiketi silinmiş saydam bir X sıvısını tanımak için ışığı havadan suya ve havadan X sıvısına aynı gelme açılarıyla gönderiyor. Her ölçümü yalnız bir kez yapıyor.",
+   "kok": "Sığ bir koyda batık arayan arkeologlar, deniz dibindeki tabaklara tekneden tam yukarıdan bakıyor. Her tabağın görünen derinliğini tahmin ediyor, ardından dalgıçlar gerçek derinliği ölçüyor. Sonuçlar bir grafikte toplanıyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "X sıvısı ile su arasında yoğunluk bakımından nasıl bir ilişki vardır? Tablodan iki veriyle açıklayınız.",
-     "beklenen": "X sudan daha yoğundur; örneğin 45°'de kırılma açısı X'te 28°, suda 32°; 60°'de X'te 35°, suda 41°'dir. Aynı gelişte ışık X'te normale daha çok yaklaşmıştır.",
-     "puan": 2,
+     "kok": "Gerçek derinlik ile görünen derinlik arasındaki ilişkiyi grafikteki iki veriyle açıklayınız.",
+     "beklenen": "Görünen derinlik her ölçümde gerçek derinliğin dörtte üçüdür; örneğin 2 m derinlikteki tabak 1,5 m, 3 m derinlikteki tabak 2,25 m derinlikte görünür.",
+     "puan": 3,
      "oy_no": "11.1.",
      "puanlama": {
-      "tam": "11.1. TAM PUAN (2 PUAN)",
-      "tam_cevap": "X sudan daha yoğundur; örneğin 45°'de kırılma açısı X'te 28°, suda 32°; 60°'de X'te 35°, suda 41°'dir. Aynı gelişte ışık X'te normale daha çok yaklaşmıştır.",
-      "kismi": "Doğru ilişkiyi yazıp yalnız bir veri kullanan cevap 1 puan.",
+      "tam": "11.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Görünen derinlik her ölçümde gerçek derinliğin dörtte üçüdür; örneğin 2 m derinlikteki tabak 1,5 m, 3 m derinlikteki tabak 2,25 m derinlikte görünür.",
+      "kismi": "'Tabaklar daha yakın görünür' yazıp bir veri kullanan cevap 2 puan; veri kullanmayan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Teknisyenin sonuçlarını daha güvenilir hâle getirmek için yapması gereken bir değişikliği gerekçesiyle yazınız.",
-     "beklenen": "Her gelme açısında ölçümü birkaç kez tekrarlayıp ortalama almalıdır; tek ölçümde açıölçeri okuma hatası sonucu etkileyebilir.",
+     "kok": "Ekip, 3 m derinlikte görünen bir vazoyu çıkaracak. Dalgıcın kaç metre dalması gerektiğini bulup hesabınızı gösteriniz.",
+     "beklenen": "Görünen derinlik gerçek derinliğin dörtte üçüdür: 3 ÷ 3 × 4 = 4. Dalgıç 4 metre dalmalıdır.",
      "puan": 2,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Her gelme açısında ölçümü birkaç kez tekrarlayıp ortalama almalıdır; tek ölçümde açıölçeri okuma hatası sonucu etkileyebilir.",
-      "kismi": "Tekrar ölçmeyi önerip gerekçesini yazmayan cevap 1 puan.",
+      "tam_cevap": "Görünen derinlik gerçek derinliğin dörtte üçüdür: 3 ÷ 3 × 4 = 4. Dalgıç 4 metre dalmalıdır.",
+      "kismi": "Oranı kullanıp işlemde hata yapan cevap 1 puan; 3 metrenin dörtte üçünü alıp 2,25 bulan cevaba puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Işık havadan X sıvısına 0°'lik gelme açısıyla gönderilseydi kırılma açısı ne olurdu? Nedenini yazınız.",
-     "beklenen": "0° olurdu; yüzeye dik gelen ışık doğrultusunu değiştirmeden geçer.",
+     "kok": "Tabakların olduğundan daha yakında görünmesinin nedenini ışığın izlediği yolla açıklayınız.",
+     "beklenen": "Tabaktan gelen ışık sudan havaya geçerken kırılır ve normalden uzaklaşır. Göz ışığın düz geldiğini varsaydığı için tabağı gerçek yerinden daha yukarıda görür.",
      "puan": 2,
      "oy_no": "11.3.",
      "puanlama": {
       "tam": "11.3. TAM PUAN (2 PUAN)",
-      "tam_cevap": "0° olurdu; yüzeye dik gelen ışık doğrultusunu değiştirmeden geçer.",
-      "kismi": "0° yazıp dik gelen ışığın kırılmadığını belirtmeyen cevap 1 puan; tablodaki eğilimden tahminle sıfırdan farklı bir değer yazan cevap 0 puan.",
+      "tam_cevap": "Tabaktan gelen ışık sudan havaya geçerken kırılır ve normalden uzaklaşır. Göz ışığın düz geldiğini varsaydığı için tabağı gerçek yerinden daha yukarıda görür.",
+      "kismi": "Yalnız 'ışık kırılır' yazıp göze ulaşan ışığın doğrultusundan söz etmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/P42.png"
+   "gorsel": "gorseller/P73.png"
   },
   {
    "no": 12,
@@ -577,7 +590,7 @@
     },
     {
      "label": "b",
-     "kok": "Hangi ölçümleri yapmalı ve sonucun beklenen biçimde çıktığını neye bakarak anlamalıdır?",
+     "kok": "Öğrencinin yapması gereken ölçümleri yazınız. Sonucun beklenen biçimde çıktığını gösterecek ölçütü belirtiniz.",
      "beklenen": "Gelme açısını (sudaki ışın ile normal arası) ve kırılma açısını (havadaki ışın ile normal arası) ölçmelidir. Kırılma açısı gelme açısından büyük çıkarsa ışığın normalden uzaklaştığı gösterilmiş olur.",
      "puan": 2,
      "oy_no": "13.2.",
@@ -590,7 +603,7 @@
     },
     {
      "label": "c",
-     "kok": "Lazer yüzeye dik tutulursa ne gözlenir? Bu gözlem gösteriye nasıl bir katkı sağlar?",
+     "kok": "Lazer yüzeye dik tutulduğunda gözlenecek sonucu yazınız. Bu gözlemin gösteriye katkısını açıklayınız.",
      "beklenen": "Işık kırılmadan, doğrultusunu koruyarak havaya çıkar. Bu, kırılmanın yalnız eğik gelişte olduğunu gösteren karşılaştırma (kontrol) gözlemi olur.",
      "puan": 2,
      "oy_no": "13.3.",
@@ -610,31 +623,44 @@
    "tur": "açık uçlu",
    "tip": "gorus_degerlendirme",
    "zorluk": "orta",
-   "kok": "Bir fen sınıfında su dolu bardaktaki kalemin kırık görünmesi tartışılıyor.\nSarp: \"Kalem suyun içinde gerçekten bükülüyor; sudan çıkarınca düzeliyor.\"\nİpek: \"Kalem bükülmüyor; kalemden gelen ışık sudan havaya geçerken kırıldığı için kırık görünüyor.\"",
+   "kok": "Akşamüstü bir mağazanın vitrinine bakan iki arkadaş, camda hem kendi görüntülerini hem de içerideki mankeni görüyor.\nSarp: \"Işık cama çarpınca ya tamamen geri döner ya da tamamen içeri geçer; ikisi birden olamaz.\"\nİpek: \"Işığın bir bölümü camdan yansır, bir bölümü kırılarak camın içine geçer.\"",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencinin görüşü bilimsel olarak doğrudur? Gerekçesiyle yazınız.",
-     "beklenen": "İpek'in görüşü doğrudur; kalemin biçimi değişmez, değişen kalemden gelen ışığın yoludur. Işık sudan havaya eğik geçerken normalden uzaklaşarak kırılır ve göz kalemin sudaki parçasını farklı yerde görür.",
-     "puan": 2,
+     "kok": "Hangi arkadaşın görüşünün bilimsel olarak doğru olduğunu, vitrinde görülenlerden birer kanıt göstererek açıklayınız.",
+     "beklenen": "İpek'in görüşü doğrudur. Arkadaşların camda kendilerini görmesi ışığın bir bölümünün yansıdığını, içerideki mankeni görmeleri ise ışığın camdan geçebildiğini gösterir.",
+     "puan": 3,
      "oy_no": "14.1.",
      "puanlama": {
-      "tam": "14.1. TAM PUAN (2 PUAN)",
-      "tam_cevap": "İpek'in görüşü doğrudur; kalemin biçimi değişmez, değişen kalemden gelen ışığın yoludur. Işık sudan havaya eğik geçerken normalden uzaklaşarak kırılır ve göz kalemin sudaki parçasını farklı yerde görür.",
-      "kismi": "İpek'i seçip gerekçeyi yalnız \"ışık kırılır\" diye veren cevap 1 puan.",
+      "tam": "14.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "İpek'in görüşü doğrudur. Arkadaşların camda kendilerini görmesi ışığın bir bölümünün yansıdığını, içerideki mankeni görmeleri ise ışığın camdan geçebildiğini gösterir.",
+      "kismi": "İpek'i seçip yalnız yansıma ya da yalnız geçiş için kanıt gösteren cevap 2 puan; kanıtsız cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sarp'ı ikna etmek için suya hiç dokunmadan yapılabilecek bir gözlem öneriniz ve bu gözlemin Sarp'ın görüşünü nasıl çürüttüğünü yazınız.",
-     "beklenen": "Bardağa farklı açılardan (örneğin tam yukarıdan ya da yandan) bakılması önerilir. Kalem gerçekten bükülmüş olsaydı her açıdan aynı biçimde bükük görünürdü; bakış açısı değişince kırık görünmenin değişmesi, olayın kalemde değil ışığın yolunda olduğunu gösterir.",
-     "puan": 3,
+     "kok": "Mankenden gelen ışığın camdan eğik geçerek göze ulaşırken iki cam yüzeyinde nasıl kırıldığını yazınız.",
+     "beklenen": "Havadan cama girerken normale yaklaşır, camdan havaya çıkarken normalden uzaklaşır.",
+     "puan": 2,
      "oy_no": "14.2.",
      "puanlama": {
-      "tam": "14.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Bardağa farklı açılardan (örneğin tam yukarıdan ya da yandan) bakılması önerilir. Kalem gerçekten bükülmüş olsaydı her açıdan aynı biçimde bükük görünürdü; bakış açısı değişince kırık görünmenin değişmesi, olayın kalemde değil ışığın yolunda olduğunu gösterir.",
-      "kismi": "Uygun bir gözlem önerip gözlemin sonucunu yorumlamayan cevap 2 puan; yalnız \"kalemi çıkarıp bakarım\" gibi suya dokunan bir öneri yapan cevap 1 puan.",
+      "tam": "14.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Havadan cama girerken normale yaklaşır, camdan havaya çıkarken normalden uzaklaşır.",
+      "kismi": "Yalnız bir yüzeydeki kırılmayı doğru yazan cevap 1 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Sarp'ın görüşünü sınamak için evde bir bardak su ve bir el feneriyle yapılabilecek bir gözlem öneriniz.",
+     "beklenen": "Karanlık odada fener ışığı su yüzeyine eğik gönderilir; hem duvarda ya da tavanda yansıyan ışık lekesi hem de suyun içinde ilerleyen ışık gözlenirse ışığın iki yola ayrıldığı anlaşılır.",
+     "puan": 2,
+     "oy_no": "14.3.",
+     "puanlama": {
+      "tam": "14.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Karanlık odada fener ışığı su yüzeyine eğik gönderilir; hem duvarda ya da tavanda yansıyan ışık lekesi hem de suyun içinde ilerleyen ışık gözlenirse ışığın iki yola ayrıldığı anlaşılır.",
+      "kismi": "Düzeneği yazıp hangi iki sonucun birlikte gözleneceğini belirtmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -647,31 +673,44 @@
    "tur": "açık uçlu",
    "tip": "model_benzetme",
    "zorluk": "orta",
-   "kok": "Bir ortaokulun bilim şenliğinde öğrenciler, bahçede gökkuşağı oluşturan bir gösteri hazırlayacak. Ellerinde bahçe hortumu, püskürtme başlığı ve güneşli bir öğleden sonra var.",
+   "kok": "Beyaz ışığın prizmada renklerine ayrılmasını canlandırmak isteyen öğrenciler okul bahçesinde bir oyun kuruyor. Kırmızı, yeşil ve mor formalı üç öğrenci asfaltta yan yana, aynı hızla yürüyüp kum havuzuna eğik olarak giriyor. Kuma girince kırmızı formalı az, yeşil formalı biraz daha çok, mor formalı en çok yavaşlıyor ve yön değiştirme miktarları da aynı sırayla artıyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "Gösteride izleyicilerin, Güneş'in ve su zerreciklerinin konumlarını nasıl ayarlamaları gerektiğini yazınız.",
-     "beklenen": "Güneş izleyicilerin arkasında kalmalı, su zerrecikleri ise izleyicilerin önüne doğru püskürtülmelidir; izleyiciler sırtları Güneş'e dönük olarak zerreciklere bakmalıdır.",
-     "puan": 2,
+     "kok": "Asfaltın, kum havuzunun ve formalı öğrencilerin ışık olayındaki karşılıklarını yazınız.",
+     "beklenen": "Asfalt havayı, kum havuzu prizmanın camını, formalı öğrenciler beyaz ışığı oluşturan renkleri temsil eder.",
+     "puan": 3,
      "oy_no": "15.1.",
      "puanlama": {
-      "tam": "15.1. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Güneş izleyicilerin arkasında kalmalı, su zerrecikleri ise izleyicilerin önüne doğru püskürtülmelidir; izleyiciler sırtları Güneş'e dönük olarak zerreciklere bakmalıdır.",
-      "kismi": "Güneş'in arkada, suyun önde olması gerektiğini yazıp yalnız birini doğru konumlandıran cevap 1 puan.",
+      "tam": "15.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Asfalt havayı, kum havuzu prizmanın camını, formalı öğrenciler beyaz ışığı oluşturan renkleri temsil eder.",
+      "kismi": "Her doğru eşleştirme 1 puandır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Gösteride su zerreciklerinin ve güneş ışığının gerçek gökkuşağındaki karşılıklarını yazınız ve olayı ışığın kırılmasıyla açıklayınız.",
-     "beklenen": "Su zerrecikleri yağmur damlalarının, güneş ışığı ise gökkuşağını oluşturan beyaz ışığın karşılığıdır. Güneş ışığı damlacıklara girip çıkarken kırılır; her renk farklı miktarda kırıldığı için renkler ayrılır ve renkli bir yay görülür.",
-     "puan": 3,
+     "kok": "Üç öğrenci de kumda eşit miktarda yavaşlayıp eşit miktarda yön değiştirseydi modelin göstereceği sonucu ışık olayıyla ilişkilendirerek açıklayınız.",
+     "beklenen": "Öğrenciler kumda da birlikte ilerlerdi. Bu, bütün renklerin eşit miktarda kırılması demektir; renkler birbirinden ayrılmaz ve renkli şerit oluşmazdı.",
+     "puan": 2,
      "oy_no": "15.2.",
      "puanlama": {
-      "tam": "15.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Su zerrecikleri yağmur damlalarının, güneş ışığı ise gökkuşağını oluşturan beyaz ışığın karşılığıdır. Güneş ışığı damlacıklara girip çıkarken kırılır; her renk farklı miktarda kırıldığı için renkler ayrılır ve renkli bir yay görülür.",
-      "kismi": "Karşılıkları doğru verip olayı kırılmayla açıklamayan cevap 2 puan; yalnız bir karşılığı doğru veren cevap 1 puan.",
+      "tam": "15.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Öğrenciler kumda da birlikte ilerlerdi. Bu, bütün renklerin eşit miktarda kırılması demektir; renkler birbirinden ayrılmaz ve renkli şerit oluşmazdı.",
+      "kismi": "Öğrencilerin ayrılmayacağını yazıp bunu renklerin ayrılmamasına bağlamayan cevap 1 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Modelin gerçek olayı tam olarak gösteremediği bir yönü yazınız.",
+     "beklenen": "Örnek: Prizmadan çıkan ışık ikinci yüzeyde bir kez daha kırılır, model yalnız girişi gösterir. Gerçekte üçten çok renk vardır ya da renkler ayrı ayrı değil karışık hâlde gelir cevapları da kabul edilir.",
+     "puan": 2,
+     "oy_no": "15.3.",
+     "puanlama": {
+      "tam": "15.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Örnek: Prizmadan çıkan ışık ikinci yüzeyde bir kez daha kırılır, model yalnız girişi gösterir. Gerçekte üçten çok renk vardır ya da renkler ayrı ayrı değil karışık hâlde gelir cevapları da kabul edilir.",
+      "kismi": "'Öğrenciler ışık değildir' gibi olayla ilişkilendirilmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }

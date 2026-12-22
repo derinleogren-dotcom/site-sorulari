@@ -51,43 +51,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "kitap",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesinde, voleybol finalini anlatan haberin bir bölümü aşağıdaki kupürde verilmiştir.",
+   "kok": "Radyoda dinlenen bir anının dökümünde iki söz koyu yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kupürdeki \"galibiyet\" sözcüğünün eş anlamlısını ve zıt anlamlısını yazınız.",
-     "beklenen": "Eş: zafer · Zıt: yenilgi (mağlubiyet)",
-     "puan": 6
+     "kok": "<b>Koyu yazılan iki sözün metindeki anlamını yazınız.</b>",
+     "beklenen": "Göz nuru dökmek: Bir işe çok emek vermek, dikkatle ve uzun süre çalışmak. Dört gözle beklemek: Çok istekle, sabırsızlıkla beklemek. Kısmi puan: Her doğru anlam 3 puandır; deyimi yalnız “çalışmak” ya da “beklemek” diye açıklayan cevap 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Göz nuru dökmek: Bir işe çok emek vermek, dikkatle ve uzun süre çalışmak. Dört gözle beklemek: Çok istekle, sabırsızlıkla beklemek.",
+      "kismi": "Her doğru anlam 3 puandır; deyimi yalnız “çalışmak” ya da “beklemek” diye açıklayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Azim\" sözcüğünün haberdeki anlamını açıklayıp bu sözcüğü kendi kurduğunuz bir cümlede kullanınız.",
-     "beklenen": "Anlam: bir işi başarmak için gösterilen kararlılık · Örnek: Azimle çalışan Ece, sonunda hedefine ulaştı.",
-     "puan": 6
+     "kok": "<b>Bu iki sözden birini, terzilikle ilgisi olmayan bir olayı anlatan cümlede kullanınız.</b>",
+     "beklenen": "Örnek: “Kuzenlerimin geleceği günü dört gözle bekliyorum.” / “Dedem bu maket gemiye aylarca göz nuru döktü.” Kısmi puan: Deyimi doğru anlamda kullanıp yine terzilikten söz eden cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kuzenlerimin geleceği günü dört gözle bekliyorum.” / “Dedem bu maket gemiye aylarca göz nuru döktü.”",
+      "kismi": "Deyimi doğru anlamda kullanıp yine terzilikten söz eden cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Eş: zafer · Zıt: yenilgi (mağlubiyet); b) Anlam: bir işi başarmak için gösterilen kararlılık · Örnek: Azimle çalışan Ece, sonunda hedefine ulaştı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her sözcük 3 puan; b'de anlam 2, uygun cümle 4 puan.",
-    "sifir": "Sözcük ilişkileri kurulamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul gazetesi kupürü kartı: 'Azimli Takım Kupayı Kaldırdı' başlığı; takım ilk seti kaybetti ama azimle çalıştı, galibiyet sonrası kaptan Zehra açıklama yaptı.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D17_OYSS_02",
    "ogrenme_ciktisi": "T.D.5.17. Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlediğinden söz varlığını geliştirme",
    "no": 2,
-   "gorsel": "gorseller/T5_D17_OYSS_02.png"
+   "gorsel": "gorseller/T5_D17_OYSS_02_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "5-F sınıfı, bir ay boyunca öğrendiği yeni sözcükleri hangi kaynaktan öğrendiğini grafikte göstermiştir.",
+   "kok": "Üç arkadaş, aynı deniz belgeselini dinleyip öğrendikleri sözleri türlerine göre saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre en çok ve en az yeni sözcük öğrenilen kaynağı sayılarıyla yazınız.",
-     "beklenen": "En çok: belgesel (9) · En az: söyleşi (3)",
-     "puan": 6
+     "kok": "<b>Toplamda en çok söz öğrenen kişiyi, işleminizi göstererek yazınız.</b>",
+     "beklenen": "Ada 5+4=9, Poyraz 7+3=10, Suna 2+6=8 söz öğrenmiştir. En çok söz öğrenen Poyraz'dır. Kısmi puan: Kişiyi doğru yazıp işlemi göstermeyen cevap 2, toplamlardan ikisini doğru bulan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ada 5+4=9, Poyraz 7+3=10, Suna 2+6=8 söz öğrenmiştir. En çok söz öğrenen Poyraz'dır.",
+      "kismi": "Kişiyi doğru yazıp işlemi göstermeyen cevap 2, toplamlardan ikisini doğru bulan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Öğrenilen sözcüklerin unutulmaması için iki öneri yazınız.",
-     "beklenen": "Sözcükleri konuşma ve yazılarda kullanmak; her gün birkaç sözcüğü tekrar etmek; sözcüklerle cümle kurmak; sınıf sözlüğüne örnek cümleyle yazmak (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Belgeselde “Dalgalar köpük köpük kıyıya vurdu, balıkçılar kürek çekmekten bitkin düştü.” cümlesi geçmektedir. Bu cümledeki ikilemeyi ve “bitkin” sözcüğünün eş ya da yakın anlamlısını yazınız.</b>",
+     "beklenen": "İkileme: köpük köpük. Bitkin: yorgun, çok yorulmuş, hâlsiz. Kısmi puan: İkisinden yalnız birini doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İkileme: köpük köpük. Bitkin: yorgun, çok yorulmuş, hâlsiz.",
+      "kismi": "İkisinden yalnız birini doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: belgesel (9) · En az: söyleşi (3); b) Sözcükleri konuşma ve yazılarda kullanmak; her gün birkaç sözcüğü tekrar etmek; sözcüklerle cümle kurmak; sınıf sözlüğüne örnek cümleyle yazmak (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her kaynak ve sayı 3 puan; b'de her öneri 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Yatay sütun grafik: 5-F yeni sözcük öğrenilen kaynak; belgesel 9, sesli kitap 7, radyo programı 4, söyleşi 3.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D17_OYSS_03",
    "ogrenme_ciktisi": "T.D.5.17. Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlediğinden söz varlığını geliştirme",
    "no": 3,
-   "gorsel": "gorseller/T5_D17_OYSS_03.png"
+   "gorsel": "gorseller/T5_D17_OYSS_03_v2.png",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir radyo kanalının trafik muhabiri sabah saatlerinde aşağıdaki anonsu yapmıştır.",
+   "kok": "Hayvanat parkının bakıcısı ile bir çocuğun konuşması dinlenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Anonstaki ikilemeyi ve iki deyimi bulup anlamlarını yazınız.",
-     "beklenen": "adım adım: çok yavaş · kulak tırmalamak: çok rahatsız etmek · sabrı taşmak: dayanamaz hâle gelmek",
-     "puan": 5
+     "kok": "<b>Çocuğun “kovuk” sözcüğünün anlamını hangi iki ipucundan çıkarabileceğini yazınız.</b>",
+     "beklenen": "Ağacın gövdesinde olması ve baykuşun içine girip saklanması; bu ipuçları kovuğun ağaçtaki oyuk olduğunu gösterir. Kısmi puan: Yalnız bir ipucu yazan cevap 3 puan alır; ipucu vermeden yalnız anlamı yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Ağacın gövdesinde olması ve baykuşun içine girip saklanması; bu ipuçları kovuğun ağaçtaki oyuk olduğunu gösterir.",
+      "kismi": "Yalnız bir ipucu yazan cevap 3 puan alır; ipucu vermeden yalnız anlamı yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Anonstaki \"kalabalık\" sözcüğünün zıt anlamlısını kullanarak bir cümle yazınız.",
-     "beklenen": "Örnek: Sabahın erken saatinde köprü yolu tenhaydı.",
-     "puan": 6
+     "kok": "<b>Konuşmadaki zıt anlamlı iki sözcüğü bulup bu sözcükleri birlikte kullandığınız bir cümle yazınız.</b>",
+     "beklenen": "Gündüz – gece. Örnek: “Bekçi gece çalışır, gündüz dinlenir.” Kısmi puan: Sözcükleri doğru bulan ama cümlede yalnız birini kullanan cevap 4, yalnız sözcükleri yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gündüz – gece. Örnek: “Bekçi gece çalışır, gündüz dinlenir.”",
+      "kismi": "Sözcükleri doğru bulan ama cümlede yalnız birini kullanan cevap 4, yalnız sözcükleri yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) adım adım: çok yavaş · kulak tırmalamak: çok rahatsız etmek · sabrı taşmak: dayanamaz hâle gelmek; b) Örnek: Sabahın erken saatinde köprü yolu tenhaydı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da ikileme 2, her deyim 1,5 puan; b'de zıt anlamlı 2, cümle 4 puan.",
-    "sifir": "Sözcükler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Trafik anonsu kartı: köprü yolu çok kalabalık, araçlar adım adım ilerliyor, korna sesleri kulak tırmalıyor, sürücülerin sabrı taşmak üzere.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D17_OYSS_04",
    "ogrenme_ciktisi": "T.D.5.17. Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlediğinden söz varlığını geliştirme",
    "no": 4,
-   "gorsel": "gorseller/T5_D17_OYSS_04.png"
+   "gorsel": "gorseller/T5_D17_OYSS_04_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dinlediğiniz ya da izlediğiniz bir bayram kutlamasını, bir maçı veya bir doğa belgeselini düşününüz. Bu içerikten öğrendiğiniz sözcükleri kullanarak en az 8 cümlelik bir yazı yazınız. Yazınızda konuyla ilgili en az beş tema sözcüğü, en az bir ikileme, bir eş anlamlı sözcük çifti ve bir zıt anlamlı sözcük çifti kullanınız; bunların altını çiziniz. Yazınıza bir başlık koyunuz.",
+   "kok": "Dinlediğiniz ya da izlediğiniz bir masalı, belgeseli veya öyküyü düşününüz. <b>Bu içerikten öğrendiğiniz sözcükleri kullanarak en az sekiz cümlelik bir anı ya da öykü yazınız.</b> Yazınızda bir ikileme, bir deyim, zıt anlamlı iki sözcük ve ilk kez orada duyduğunuz iki sözcük bulunsun. Bunların altını çiziniz; yazının altına yeni sözcüklerinizin anlamını, onu nasıl tahmin ettiğinizle birlikte yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Seçtiği içerikle ilgili en az beş tema sözcüğünü, bir ikilemeyi, bir eş anlamlı ve bir zıt anlamlı sözcük çiftini anlamlarına uygun kullanıp altlarını çizen, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Seçilen içerikle uyumlu, bütünlüğü olan bir yazı; altı çizili ikileme (ör. “sessiz sessiz”), deyim (ör. “kulak kesilmek”), zıt sözcükler (ör. “derin – sığ”) ve iki yeni sözcük. Açıklama örneği: “Heybe: iki gözlü torba. Atın sırtından iki yana sarktığı söylendiği için böyle düşündüm.”",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; beş tema sözcüğü 15; ikileme 6; eş anlamlı çift 6; zıt anlamlı çift 6; sözcüklerin anlamına uygun kullanımı 9; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Ölçütlerin tamamı: 53 puan. İkileme 6; deyim 8; zıt anlamlı sözcükler 6; iki yeni sözcüğün anlamı ve ipucu 16; olay bütünlüğü ve en az sekiz cümle 10; yazım ve noktalama 7.",
+    "kismi": "Anlamı yazılıp ipucu belirtilmeyen her yeni sözcük 4 puan alır; yanlış anlamda kullanılan deyim 3 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_D17_OYSS_05",
    "ogrenme_ciktisi": "T.D.5.17. Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · dinlediğinden söz varlığını geliştirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

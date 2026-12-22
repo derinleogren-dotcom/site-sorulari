@@ -16,6 +16,12 @@ def tbl(baslik,satir,gen=(6.0,2.0),gw=None,fs=9):
     W=gen[0]-.25; n=len(baslik); R=[list(map(str,baslik))]+[list(map(str,r)) for r in satir]
     if gw is None: gw=[min(max(max(len(r[j]) for r in R),5),34) for j in range(n)]
     cw=[W*g/sum(gw) for g in gw]; cpi=72/(fs*.62)
+    mn=[(max(len(w)*(1.12 if i==0 else 1) for i,r in enumerate(R) for w in r[j].split() or [""])+1)/cpi+.14 for j in range(n)]  # en uzun sözcük bölünmesin
+    if sum(mn)<W:
+        for _ in range(9):
+            ac=sum(max(0,m-c) for m,c in zip(mn,cw)); bol=sum(max(0,c-m) for m,c in zip(mn,cw))
+            if ac<1e-6: break
+            cw=[m if c<m else c-(c-m)/bol*ac for m,c in zip(mn,cw)]
     rows=[["\n".join(textwrap.wrap(c,max(4,int((cw[j]-.12)*cpi)))) or "" for j,c in enumerate(r)] for r in R]
     lh=fs*1.22/72; rh=[max(c.count("\n")+1 for c in r)*lh+.13 for r in rows]; H=sum(rh)
     def f(ax):
@@ -56,6 +62,41 @@ def cizgi_kirik(x,y,xl,yl,etiket=True,gen=(5.4,3.0)):
         ax.spines[["top","right"]].set_visible(False)
     return (f,gen)
 
+def anahtar():
+    """Üç sorulu organ tanıma anahtarı (P57)."""
+    def f(ax):
+        ax.set_xlim(0,12.4); ax.set_ylim(.3,6.6); ax.axis("off")
+        _kutu(ax,6.2,6.0,"Besin, organın içinden geçer mi?",fs=10)
+        _kutu(ax,2.9,4.2,"Salgısı enzim içerir mi?",w=14,fs=10); _kutu(ax,8.9,4.2,"Kimyasal sindirim olur mu?",w=17,fs=10)
+        _kutu(ax,7.3,2.55,"Sindirilmiş besinlerin çoğu burada mı emilir?",w=19,fs=10)
+        for a,b,t in [((5.0,5.7),(3.1,4.8),"Hayır"),((7.4,5.7),(8.8,4.8),"Evet"),((2.4,3.6),(1.2,1.1),"Evet"),((3.3,3.6),(4.0,1.1),"Hayır"),
+                      ((8.5,3.75),(7.7,3.2),"Evet"),((9.6,3.6),(11.3,1.1),"Hayır"),((6.4,1.9),(5.95,1.1),"Evet"),((8.1,1.9),(8.8,1.1),"Hayır")]: _ok(ax,a,b,t,fs=9)
+        for x,h in [(1.1,"P"),(4.1,"R"),(5.9,"S"),(8.9,"T"),(11.4,"U")]:
+            ax.text(x,.75,h,ha="center",va="center",fontsize=11,weight="bold",bbox=dict(boxstyle="circle,pad=.28",fc="#fff9c4",ec="#555"))
+    return (f,(6.2,3.5))
+def zincir():
+    """Boncuk zinciri modeli: başlangıç ve dört sonuç (P61)."""
+    from matplotlib.patches import Circle
+    def z(ax,x,y,n,c="#ef6c00",r=.125,ayr=False,bos=()):
+        if not ayr: ax.plot([x,x+(n-1)*.36],[y,y],c="#555",lw=2,zorder=1)
+        for i in range(n): ax.add_patch(Circle((x+i*.36,y),r,fc=c,ec="#333",lw=.9,zorder=2))
+    def f(ax):
+        ax.set_xlim(0,13.2); ax.set_ylim(0,3.5); ax.axis("off"); ax.set_aspect("equal")
+        def kt(x,ad): ax.add_patch(Rectangle((x,.15),2.45,2.6,fc="#fafafa",ec="#555",lw=1.1)); ax.text(x+1.22,3.0,ad,ha="center",fontsize=10,weight="bold")
+        kt(.05,"Başlangıç"); [z(ax,.68,y,4) for y in (.95,1.45,1.95)]
+        ax.annotate("",(3.05,1.45),(2.6,1.45),arrowprops=dict(arrowstyle="-|>",lw=1.6,color="#444"))
+        kt(3.1,"K"); z(ax,3.4,2.35,4); z(ax,4.05,1.45,4); z(ax,3.4,.55,4)
+        kt(5.65,"L"); [ax.add_patch(Circle((5.65+a,b),.125,fc="#ef6c00",ec="#333",lw=.9)) for a,b in [(.4,2.4),(1.1,2.3),(1.9,2.4),(.6,1.8),(1.45,1.75),(2.1,1.7),(.35,1.15),(1.05,1.2),(1.75,1.1),(.65,.5),(1.35,.55),(2.05,.5)]]
+        kt(8.2,"M"); z(ax,8.52,1.9,6); z(ax,8.52,1.0,6); ax.plot([10.32,10.32],[1.0,1.9],c="#555",lw=2,zorder=1)
+        kt(10.7,"N"); [z(ax,11.33,y,4,c="#8bc34a") for y in (.95,1.45,1.95)]
+    return (f,(6.6,1.85))
+def uc_tup():
+    def f(ax):
+        for y,c,m,h in [([10,6,3,1],"#1565c0","o","K"),([10,8,6,5],"#ef6c00","s","L"),([10,10,9,9],"#2e7d32","^","M")]:
+            ax.plot(range(4),y,c=c,marker=m,lw=2); ax.text(3.1,y[-1],h,va="center",fontsize=11,weight="bold",color=c)
+        ax.set_xticks(range(4)); ax.set_yticks(range(0,11,1)); ax.set_ylim(0,11); ax.set_xlim(-.1,3.3); ax.grid(alpha=.3)
+        ax.set_xlabel("Süre (saat)"); ax.set_ylabel("Kalan yumurta akı (g)"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.0,3.2))
 CIZ={}; GEM={}; T=[]; O=[]
 _KUL=set()
 def _yeni(g):
@@ -202,27 +243,34 @@ q("sınıflandırma","görselli","kolay",
 "L ile gösterilen karaciğer safra üretir. Safra ince bağırsağa dökülür ve yağları küçük damlacıklara ayırır; yağların yapısı değişmediği için bu fiziksel sindirimdir. 'M' çeldiricisi, safranın etki ettiği yer ile üretildiği yeri karıştıran öğrenciyi yakalar.")
 
 # 3
-CIZ["P03"]=tbl(["Organ","Fiziksel sindirim","Kimyasal sindirim","Emilim"],
- [["Ağız","Var","Var","Yok"],["Yemek borusu","Yok","Yok","Yok"],["Mide","Var","Var","Yok denecek kadar az"],
-  ["İnce bağırsak","Var","Var","Var (sindirilmiş besinler, su)"],["Kalın bağırsak","Yok","Yok","Var (su, mineraller)"]],gen=(6.0,2.5),gw=[14,12,12,22])
-q("veri yorumlama","görselli","orta",
-"Ece, ders kitabındaki bilgileri kullanarak sindirim kanalındaki organlarda gerçekleşen olayları tabloya işledi.\n\n**Ece'nin tablosundan hangi çıkarım yapılabilir?**",
-["Kimyasal sindirimin gerçekleştiği her organda fiziksel sindirim de gerçekleşir.",
- "Emilimin gerçekleştiği her organda kimyasal sindirim de gerçekleşir.",
- "Kimyasal sindirim ilk olarak midede başlar.",
- "Sindirim kanalındaki her organda en az bir sindirim türü gerçekleşir."],
-[None,"Kalın bağırsakta emilim vardır ama kimyasal sindirim yoktur.","Tabloya göre kimyasal sindirim ağızda başlar.",
- "Yemek borusu ve kalın bağırsakta sindirim gerçekleşmez."],
-"Tabloda kimyasal sindirimin gerçekleştiği organlar ağız, mide ve ince bağırsaktır; bu üç organda fiziksel sindirim de 'Var' olarak işaretlenmiştir. Kalın bağırsakta emilim olduğu hâlde sindirim olmadığı için 'emilim olan her organda kimyasal sindirim olur' çıkarımı yanlıştır. Son çeldirici, yemek borusunun lokmayı yalnızca ilettiğini gözden kaçıran öğrenciyi yakalar.")
+CIZ["P55"]=tbl(["Bölme","Bölmedeki düzenek","Eklenen sıvı"],[["K","Kasılıp gevşeyen torba","Proteinleri parçalayan asitli sıvı"],["L","Ezen ve öğüten plakalar","Nişastayı parçalayan sıvı"],["M","Suyu çeken geniş boru","Yok"],["N","Besin birimlerini geçiren uzun, kıvrımlı boru","Safra ve pankreas sıvısı"]],gen=(6.0,2.0),gw=[7,24,22],fs=10)
+q(tip='karar-tercih',
+  kalip='görselli',
+  z='orta',
+  k="Bir üniversite laboratuvarında, öğünler insan yerine 'yapay sindirim cihazı' ile inceleniyor. Öğün, cihazın bölmelerinden sindirim kanalındaki sırayla geçiyor; tabloda ise bölmeler karışık verilmiştir. Araştırmacı, nişastasının sindirimi başlamış, proteinlerinin sindirimi de başlamış ama yağları henüz sindirilmemiş bir örnek istiyor.\n\n**Örnek, hangi bölmenin çıkışından alınmalıdır?**",
+  s=['K', 'L', 'M', 'N'],
+  cel=[None, 'Nişastanın sindirilmeye başlamasını yeterli sanır; bu çıkışta proteinlerin sindirimi henüz başlamamıştır.', 'Son bölmede bütün sindirimin başladığını düşünür; buraya gelen öğünün yağları çoktan sindirilmiştir.', 'Pankreas sıvısının üç besine de etki ettiğini unutur; bu çıkışta yağların sindirimi de gerçekleşmiştir.'],
+  coz="Bölmelerin sırası L (ağız), K (mide), N (ince bağırsak) ve M (kalın bağırsak) biçimindedir. L'de nişastanın, K'de proteinlerin kimyasal sindirimi başlar. Yağlar N'de sindirildiği için istenen örnek K'nin çıkışından alınmalıdır.",
+  g='P55',
+  kurgu='KG8',
+  islev='Öğrenci bölmelerin sıvılarını ve hareketlerini yalnız görselden alır.',
+  sira=True,
+  dogru='K')
 
 # 4
-CIZ["P04"]=tupler([("1","Nişasta çözeltisi + tükürük","#e3f2fd"),("2","Nişasta çözeltisi + saf su","#e3f2fd"),("3","Saf su + saf su","#f5f5f5"),("4","Saf su + tükürük","#f5f5f5")])
-q("deney tasarımı","görselli","orta",
-"Defne, tükürüğün nişastayı kimyasal olarak sindirip sindirmediğini araştırıyor. Dört tüpü hazırladı; hepsini aynı sıcaklıkta 20 dakika bekletip ardından iyot çözeltisi ekleyecek. İyot, nişasta varsa koyu mavi renk verir.\n\n**Defne, tüplerden hangi ikisinin sonuçlarını karşılaştırmalıdır?**",
-["1 ve 2","1 ve 4","2 ve 3","3 ve 4"],
-[None,"4. tüpte nişasta yoktur; iki tüp arasında tükürükten başka nişasta da farklıdır.",
- "Bu iki tüpte de tükürük yoktur; tükürüğün etkisi görülemez.","Bu tüplerde nişasta yoktur; nişastanın sindirimi gözlenemez."],
-"Tükürüğün etkisini görmek için iki tüp arasında yalnız tükürüğün bulunup bulunmaması farklı olmalıdır. 1. ve 2. tüplerde aynı nişasta çözeltisi vardır; birine tükürük, diğerine aynı miktarda saf su eklenmiştir. 2. tüp kontrol tüpüdür. '1 ve 4' çeldiricisi, iki değişkeni birden değiştiren öğrenciyi yakalar.")
+CIZ["P63"]=tbl(["Tüp","Pankreas öz suyu","Sıcaklık","Çalkalama"],[["1","5 mL","37 °C","Yok"],["2","10 mL","37 °C","Yok"],["3","5 mL","20 °C","Var"],["4","10 mL","20 °C","Yok"]],gen=(5.4,1.8),fs=10)
+q(tip='deney tasarımı',
+  kalip='görselli',
+  z='orta',
+  k='Defne, pankreas öz suyunun yağları parçalama hızının sıcaklıktan etkilenip etkilenmediğini merak ediyor. Bütün tüplere aynı miktarda zeytinyağı koyup tabloda gösterilen dört düzeneği planlıyor.\n\n**Defne merak ettiği soruya cevap bulmak için hangi iki tüpü karşılaştırmalıdır?**',
+  s=['1 ve 2', '1 ve 3', '2 ve 4', '3 ve 4'],
+  cel=['Yalnız öz suyu miktarı değişen tüpleri seçer; bu iki tüpün sıcaklıkları aynıdır.', 'Sıcaklıkların farklı olmasını yeterli bulur; bu tüplerde çalkalama durumu da değişmiştir.', None, 'Sıcaklıkla birlikte öz suyu miktarı ve çalkalamanın da değiştiğini gözden kaçırır.'],
+  coz="Sıcaklığın etkisini görmek için yalnız sıcaklığın farklı, öbür koşulların aynı olduğu tüpler karşılaştırılır. 2 ve 4. tüplerde 10 mL öz suyu vardır ve ikisi de çalkalanmamaktadır; yalnız sıcaklıkları 37 °C ve 20 °C'dir.",
+  g='P63',
+  kurgu='KG11',
+  islev='Öğrenci tüplerin koşullarını yalnız görselden alır.',
+  sira=True,
+  dogru='2 ve 4')
 
 # 5
 # 5
@@ -238,16 +286,16 @@ q("neden-sonuç","görselli","kolay",
 "Daireyle gösterilen azı dişinin geniş ve tümsekli bir yüzeyi vardır; besinleri ezip öğütür. Besin küçük parçalara ayrılır ama yapısı değişmez; bu nedenle bu olay fiziksel sindirimdir. 'Kimyasal sindirim yapar' çeldiricisi, besinin parçalanmasını yapısının değişmesiyle karıştıran öğrenciyi yakalar.")
 
 # 6
-CIZ["P06"]=kanal(["Ağız","Yutak","Yemek borusu","Mide","Kalın bağırsak","İnce bağırsak","Anüs"],gen=(6.0,2.2))
-q("hata bulma","görselli","kolay",
-"Elif, bir lokma ekmeğin vücutta izlediği yolu akış şemasıyla gösterdi. Öğretmeni şemada bir hata olduğunu söyledi.\n\n**Elif'in akış şemasındaki hata hangisidir?**",
-["İnce bağırsak ile kalın bağırsağın sırası yer değiştirmiştir.",
- "Yemek borusu mideden sonra gelmelidir.",
- "Yutak, ağız ile yemek borusu arasında yer almamalıdır.",
- "Karaciğer, mide ile bağırsaklar arasına eklenmelidir."],
-[None,"Lokma yemek borusundan geçerek mideye ulaşır; yemek borusu mideden önce gelir.",
- "Yutak, ağız ile yemek borusu arasındaki ortak geçittir; yeri doğrudur.","Karaciğer yardımcı organdır; besinler karaciğerin içinden geçmez."],
-"Besin midede bulamaç hâline geldikten sonra önce ince bağırsağa, ardından kalın bağırsağa geçer ve artıklar anüsten atılır. Elif'in şemasında bu iki organın sırası ters yazılmıştır. 'Karaciğer eklenmelidir' çeldiricisi, yardımcı organları sindirim kanalının parçası sanan öğrenciyi yakalar.")
+q(tip='hata bulma',
+  kalip='bağlam',
+  z='orta',
+  k="Yutulabilen minik bir kapsül kamera, sindirim kanalında ilerlerken görüntü çekiyor. Elif, görüntüleri sırasıyla şöyle yorumluyor:\n1. görüntü: Kapsül, yemek borusunda kasların kasılıp gevşemesiyle ilerliyor.\n2. görüntü: Midede, besinle karışan mide öz suyunun içinde dönüyor.\n3. görüntü: Mideden çıkınca karaciğerin içinden geçerken safrayla kaplanıyor.\n4. görüntü: Karaciğerden ince bağırsağa geçiyor.\n\n**Elif'in yorumlarında ilk hata hangi görüntüdedir?**",
+  s=['1. görüntü', '2. görüntü', '3. görüntü', '4. görüntü'],
+  cel=['Lokmanın yalnız yer çekimiyle indiğini sanır; yemek borusunda iletimi kaslar sağlar.', 'Midede sıvı ve hareket olmadığını düşünür; mide kasları besini öz suyla karıştırır.', None, 'Hatalı sonucu görüp başladığı yeri kaçırır; bu yorum 3. görüntüdeki yanlışın devamıdır.'],
+  coz='Karaciğer sindirim kanalının parçası değil, yardımcı organdır; besinler ve kapsül içinden geçmez. Kapsül mideden doğrudan ince bağırsağa geçer, safra da oraya dökülür. Bu yüzden ilk hata 3. görüntünün yorumundadır.',
+  kurgu='KG4',
+  sira=True,
+  dogru='3. görüntü')
 
 # 7
 q("görüş değerlendirme","bağlam","orta",
@@ -258,26 +306,27 @@ q("görüş değerlendirme","bağlam","orta",
 "Mide kaslı bir organdır; kasılıp gevşeyerek besini parçalar ve mide öz suyuyla karıştırır. Bu fiziksel sindirimdir. Aynı sırada mide öz suyu proteinlerin kimyasal sindirimini başlatır. Bulamaç, iki sindirim türünün birlikte gerçekleşmesiyle oluşur. Emir'in görüşü, kimyasal sindirimin yalnız bağırsakta olduğunu sanan öğrenciyi yakalar.")
 
 # 8
-CIZ["P07"]=tbl(["Organ","Besinin kaldığı yaklaşık süre"],[["Ağız","5-30 saniye"],["Yemek borusu","yaklaşık 10 saniye"],["Mide","2-4 saat"],["İnce bağırsak","3-5 saat"],["Kalın bağırsak","10-30 saat"]],gen=(4.4,2.2))
-q("veri yorumlama","görselli","orta",
-"Yağmur, bir öğün yemeğin sindirim kanalındaki organlarda ne kadar süre kaldığını bir sağlık sitesinden bulup tabloya yazdı.\n\n**Tabloya göre besinin en uzun süre kaldığı organda hangi olay gerçekleşir?**",
-["Artıklardaki suyun ve minerallerin emilmesi","Proteinlerin kimyasal sindiriminin başlaması",
- "Nişastanın kimyasal sindiriminin başlaması","Besinlerin kimyasal sindiriminin tamamlanması"],
-[None,"Proteinlerin sindirimi midede başlar; mide en uzun süreli organ değildir.","Nişastanın sindirimi ağızda başlar; besin ağızda yalnız birkaç saniye kalır.",
- "Kimyasal sindirim ince bağırsakta tamamlanır; besin orada 3-5 saat kalır."],
-"Tabloya göre besin en uzun süre (10-30 saat) kalın bağırsakta kalır. Kalın bağırsakta kimyasal sindirim olmaz; sindirilemeyen artıklardaki su ve mineraller emilir, artıklar katılaşır. 'Kimyasal sindirimin tamamlanması' çeldiricisi, en uzun sürenin en önemli sindirim olayına ait olduğunu sanan öğrenciyi yakalar.")
+q(tip='model-benzetme',
+  kalip='bağlam',
+  z='orta',
+  k="Tavukların dişi yoktur. Yuttukları taneler, 'taşlık' denilen kaslı organda, tavuğun daha önce yuttuğu küçük taşların arasında ezilir. Ezilen tanelerin yapısı değişmez; yalnız parçaları küçülür.\n\n**Taşlıktaki küçük taşların yaptığı işi, insanda hangisi yapar?**",
+  s=['Azı dişleri', 'Mide öz suyu', 'Tükürük', 'Pankreas öz suyu'],
+  cel=[None, 'İşin yapıldığı yere bakarak mideyi düşünür; mide öz suyu besinin yapısını değiştirir, taşlar değiştirmez.', 'Ağızda olan her şeyi çiğneme sayar; tükürük nişastayı daha küçük birimlere ayırır, ezme yapmaz.', 'Parçalama sözünü yalnız kimyasal sindirim sanır; bu sıvı besinleri ezmez, yapılarını değiştirir.'],
+  coz='Taşlar taneleri ezip küçültür, yapılarını değiştirmez; bu fiziksel sindirimdir. İnsanda ezme ve öğütme işini azı dişleri yapar. Mide öz suyu, tükürük ve pankreas öz suyu ise kimyasal sindirimde görev alır.',
+  kurgu='KG12')
 
 # 9
-CIZ["P08"]=tbl(["Bekleme süresi","İyot eklenince görülen renk"],[["0. dakika","Koyu mavi"],["5. dakika","Mavi"],["10. dakika","Açık mavi"],["15. dakika","Renk değişmedi (iyodun sarımsı kahverengisi)"]],gen=(4.8,2.0),gw=[10,24])
-q("deney yorumlama","görselli","orta",
-"Alper, nişasta çözeltisine tükürük ekledi ve karışımdan beşer dakika arayla birkaç damla alıp iyot çözeltisiyle test etti. İyot, nişasta varsa koyu mavi renk verir.\n\n**Alper'in tablosundaki sonuçlara göre hangisi söylenebilir?**",
-["Tükürük nişastayı zamanla daha küçük birimlere ayırmış; 15. dakikada iyotla saptanacak nişasta kalmamıştır.",
- "Tükürük nişastanın tamamını ilk anda sindirmiştir.",
- "Nişasta miktarı zaman geçtikçe artmıştır.",
- "Renk değişimine nişastayı parçalayan iyot yol açmıştır."],
-[None,"0. dakikada renk koyu mavidir; nişastanın hepsi başlangıçta karışımdadır.","Mavi renk zamanla açılmıştır; bu nişastanın azaldığını gösterir.",
- "İyot yalnız nişastayı saptamak için kullanılır; nişastayı parçalamaz."],
-"Mavi renk 0. dakikadan 15. dakikaya doğru giderek açılmış, sonunda iyodun kendi rengi görülmüştür. Bu, karışımdaki nişastanın zamanla azaldığını gösterir. Tükürük nişastayı daha küçük birimlere ayırarak kimyasal sindirimini gerçekleştirmiştir. 'İlk anda sindirmiştir' çeldiricisi, kimyasal sindirimin zaman aldığını göz ardı eden öğrenciyi yakalar.")
+CIZ["P56"]=cubuk(["Glikoz\ntableti","Ekmek","Et"],[10,40,120],"Kana geçmeye başlama\nsüresi (dakika)")
+q(tip='veri yorumlama',
+  kalip='grafikli',
+  z='zor',
+  k='Bir dağcılık kulübünün eğitmeni, yorulan dağcılara neden ekmek yerine glikoz tableti verdiklerini anlatırken temsilî bir grafik gösteriyor. Glikoz, nişastanın sindirilmesiyle oluşan en küçük birimdir.\n\n**Grafikteki süre farkının nedeni hangisidir?**',
+  s=['Glikozun daha küçük birimlere ayrılmadan emilebilmesi', 'Glikozun mideye uğramadan ince bağırsağa ulaşabilmesi', 'Glikozun dişlerle ekmekten daha küçük parçalara ayrılması', 'Glikozun kimyasal sindiriminin tükürükle tamamlanması'],
+  cel=[None, 'Hızlı etki eden besinin organ atladığını sanır; tablet de yemek borusu ve mideden geçerek ince bağırsağa ulaşır.', 'Farkı yalnız çiğnemeyle açıklar; ekmek çok iyi çiğnense de nişastası kimyasal olarak sindirilmelidir.', 'Glikozun da sindirildiğini düşünür; glikoz zaten en küçük birim olduğu için kimyasal sindirime uğramaz.'],
+  coz='Ekmekteki nişasta ve etteki protein, kana geçmeden önce kimyasal sindirimle daha küçük birimlere ayrılmalıdır; bu zaman alır. Glikoz ise emilebilecek kadar küçük bir birimdir, bu nedenle ince bağırsağa ulaşınca doğrudan kana geçer.',
+  g='P56',
+  kurgu='KG3',
+  islev='Öğrenci besinlerin kana geçme sürelerini yalnız görselden alır.')
 
 # 10
 GEM["P09"]=("""Two side-by-side magnified, textbook-style cross-section diagrams of a piece of the inner wall of the small intestine, same scale and colours (soft pink tissue, thin red and blue blood vessels). Panel 1: the inner surface is covered with many tall, thin, finger-like projections (villi) standing close together, each with tiny red and blue blood vessels inside. Panel 2: the same piece of wall, but the finger-like projections are short, flattened and worn down, so the inner surface looks almost smooth; the blood vessels are still visible underneath. Plain white background. No text, letters or numbers; leave an empty band under the panels.""",["1. kesit (sağlıklı)","2. kesit"])
@@ -310,26 +359,24 @@ q("sınıflandırma","görselli","zor",
 # 13
 GEM["P11"]=("""Three equal panels in one row, side view, on a plain table. A long, soft, light-coloured fabric tube (like a thin stocking leg) lies horizontally, and a small orange ball is inside it, visible as a bulge. Two hands squeeze the tube tightly just behind the ball. Panel 1: the ball is near the left end of the tube, hands squeezing just to the left of the ball. Panel 2: the ball is in the middle of the tube, hands squeezing just to the left of it. Panel 3: the ball is near the right end of the tube, hands squeezing just to the left of it. The tube is otherwise relaxed. A thin arrow above each panel points to the right. No text, letters or numbers; leave an empty band under the panels.""",["1","2","3"])
 q("model-benzetme","görselli","orta",
-"Fen dersinde Ömer, içine top yerleştirdiği kumaş bir boruyu topun hemen arkasından sıkarak topu ileri itti. Modelin üç aşaması fotoğraflandı.\n\n**Fotoğraflardaki model, sindirim sisteminde hangi olayı açıklamak için kullanılmıştır?**",
+"Fen dersinde Ömer, içine top yerleştirdiği kumaş bir boruyu topun hemen arkasından sıkarak topu ileri itti. Modelin üç aşaması görselde gösterilmiştir.\n\n**Görsellerdeki model, sindirim sisteminde hangi olayı açıklamak için kullanılmıştır?**",
 ["Yemek borusu kaslarının sırayla kasılıp gevşeyerek lokmayı mideye doğru itmesi",
  "Lokmanın yalnızca yer çekimi etkisiyle mideye düşmesi",
  "Tükürüğün nişastayı daha küçük birimlere ayırması",
  "Sindirilmiş besinlerin ince bağırsak çeperinden kana geçmesi"],
 [None,"Modelde top yatay borudadır; ilerlemeyi yer çekimi değil, sıkıştırma sağlar.","Modelde bir sıvının besine etkisi yoktur; yalnız itme hareketi vardır.",
  "Modelde top borunun içinden çıkmaz; emilim gösterilmez."],
-"Modelde eller topun hemen arkasını sıkarak topu ileri iter; sıkılan bölge her aşamada topla birlikte ilerler. Yemek borusunun kasları da lokmanın arkasında sırayla kasılıp önünde gevşer ve lokmayı mideye iletir. Borunun yatay olması, ilerlemenin yer çekimine bağlı olmadığını vurgular. 'Yer çekimi' çeldiricisi, lokmanın mideye kendiliğinden düştüğünü sanan öğrenciyi yakalar.")
+"Modelde kumaş boru, topun hemen arkasından sıkılarak top ileri itilir; sıkılan bölge her aşamada topla birlikte ilerler. Yemek borusunun kasları da lokmanın arkasında sırayla kasılıp önünde gevşer ve lokmayı mideye iletir. Borunun yatay olması, ilerlemenin yer çekimine bağlı olmadığını vurgular. 'Yer çekimi' çeldiricisi, lokmanın mideye kendiliğinden düştüğünü sanan öğrenciyi yakalar.")
 
 # 14
-CIZ["P12"]=cubuk2(["Bütün kesme şeker","4 parçaya kırılmış şeker","Toz hâline getirilmiş şeker"],[180,95,30],"Çözünme süresi (s)",birim=" s",gen=(5.2,3.0))
-q("hipotez sınama","grafikli","orta",
-"Selin, 'Dişlerin besinleri küçük parçalara ayırması, sindirim sıvılarının besinlere etkisini hızlandırır.' hipotezini bir modelle sınadı. Eşit kütlede üç şeker örneğini, aynı sıcaklıktaki eşit miktarda suya koyup karıştırmadan çözünme sürelerini ölçtü.\n\n**Selin'in grafiği hipotez için ne göstermektedir?**",
-["Hipotezi destekler; şeker küçük parçalara ayrıldıkça suyla temas eden yüzey artmış ve çözünme süresi kısalmıştır.",
- "Hipotezi desteklemez; toz şeker en uzun sürede çözünmüştür.",
- "Hipotezi destekler; şekerin kütlesi parçalandıkça artmıştır.",
- "Hipotezi desteklemez; üç örneğin çözünme süresi birbirine eşittir."],
-[None,"Grafikte toz şeker 30 s ile en kısa sürede çözünmüştür.","Örneklerin kütlesi eşittir; parçalamak kütleyi değiştirmez.",
- "Süreler 180 s, 95 s ve 30 s'dir; eşit değildir."],
-"Grafikte bütün şeker 180 s, dört parçaya kırılmış şeker 95 s, toz şeker 30 s'de çözünmüştür. Şeker parçalandıkça suyla temas eden yüzey artmış ve çözünme hızlanmıştır. Benzer biçimde dişlerin ve mide kaslarının besini parçalaması, sindirim sıvılarının etki edeceği yüzeyi artırır; bu sonuç Selin'in hipotezini destekler. 'Kütle artmıştır' çeldiricisi, parçalanmayı madde miktarının artması sanan öğrenciyi yakalar.")
+q(tip='hipotez sınama',
+  kalip='bağlam',
+  z='orta',
+  k="Tıp müzesini gezen Selin, organ modellerine bakarken 'Besinlerin içinden geçmediği bir organın sindirime katkısı olamaz.' diyor. Müze rehberi, bir örneğin bu genellemeyi çürütmeye yettiğini söylüyor.\n\n**Rehberin verdiği örnek hangisi olabilir?**",
+  s=['Pankreasın salgısı, ince bağırsaktaki kimyasal sindirime katılır.', 'Yemek borusu lokmayı iletir ama kimyasal sindirim yapmaz.', 'Mide kasları, içindeki besini mide öz suyuyla karıştırır.', 'Akciğerlerden besin geçmez, sindirimde görevleri de yoktur.'],
+  cel=[None, 'Sindirim yapmayan organı karşı örnek sayar; yemek borusundan besin geçtiği için genelleme onu kapsamaz.', 'Sindirime katkısı olan herhangi bir organı yeterli bulur; mideden besin geçtiği için genelleme çürümez.', 'Genellemeye uyan örneği seçer; bu bilgi genellemeyi çürütmez, tersine onunla uyumludur.'],
+  coz='Genellemeyi çürütmek için besinlerin geçmediği ama sindirime katkısı olan bir organ gerekir. Pankreastan besin geçmez; ürettiği öz su ince bağırsağa dökülüp kimyasal sindirime katılır. Akciğer örneği ise genellemeyle uyumludur.',
+  kurgu='KG10')
 
 # 15
 CIZ["P13"]=kartlar([("K","Lokma, yemek borusu kaslarının itmesiyle ilerler."),("L","Besin ağızda çiğnenir ve tükürükle karışır."),
@@ -361,7 +408,7 @@ q("deney tasarımı","görselli","zor",
  "1 ve 2; 2. kapta yağın yapısının değişip yok olduğu gözlenir."],
 [None,"3. kapta yağ yoktur; deterjanın yağa etkisi görülemez.","2. ve 4. kaplar çalkalanma bakımından farklıdır; deterjanın etkisi ayrılamaz, ayrıca yağ yeni maddeye dönüşmez.",
  "Doğru kaplar seçilmiş ama beklenen gözlem hatalıdır; safra ve deterjan yağın yapısını değiştirmez."],
-"Deterjanın etkisini görmek için iki kap arasında yalnız deterjan farklı olmalıdır; 1. ve 2. kaplarda su, yağ miktarı ve çalkalama aynıdır. 2. kapta yağın çok sayıda küçük damlacığa ayrılması beklenir. Safra da yağları küçük damlacıklara ayırır; yağın yapısı değişmediği için bu fiziksel sindirimdir. Son çeldirici, doğru kapları seçip safrayı kimyasal sindirim yapan bir enzim sanan öğrenciyi yakalar.")
+"Deterjanın etkisini görmek için iki kap arasında yalnız deterjan farklı olmalıdır; 1. ve 2. kaplarda su, yağ miktarı ve çalkalama aynıdır. 2. kapta yağın çok sayıda küçük damlacığa ayrılması beklenir. Safra da yağları küçük damlacıklara ayırır; yağın yapısı değişmediği için bu fiziksel sindirimdir. D seçeneği, doğru kapları seçip safrayı kimyasal sindirim yapan bir enzim sanan öğrenciyi yakalar.")
 
 # 18
 CIZ["P16"]=tbl(["No","İfade","Batuhan'ın cevabı"],
@@ -384,19 +431,22 @@ q("neden-sonuç","uzun şıklı","zor",
  "Safra proteinleri sindirdiği için yağlı yemek yemek proteinlerin sindirimini engeller."],
 [None,"Safra kesesi enzim üretmez; karaciğerin ürettiği safrayı depolar.","Safra kesesi sindirim kanalının üzerinde değildir; besinlerin geçişini etkilemez.",
  "Safra proteinlere değil, yağlara etki eder."],
-"Safra karaciğerde üretilir, safra kesesinde depolanır ve yağlı bir yemekten sonra ince bağırsağa daha fazla miktarda boşaltılır. Kese alınınca bu depo kalmaz; safra az ve sürekli aktığı için çok yağlı bir öğünde yağları küçük damlacıklara ayıracak kadar safra bir anda sağlanamaz. Bu da yağların sindirimini zorlaştırır. İkinci seçenek, safra kesesini enzim üreten bir organ sanan öğrenciyi yakalar.")
+"Safra karaciğerde üretilir, safra kesesinde depolanır ve yağlı bir yemekten sonra ince bağırsağa daha fazla miktarda boşaltılır. Kese alınınca bu depo kalmaz; safra az ve sürekli aktığı için çok yağlı bir öğünde yağları küçük damlacıklara ayıracak kadar safra bir anda sağlanamaz. Bu da yağların sindirimini zorlaştırır. B seçeneği, safra kesesini enzim üreten bir organ sanan öğrenciyi yakalar.")
 
 # 20
-CIZ["P17"]=cubuk2(["Pürüzsüz plastik şerit","Düz pamuklu bez","İlmekli havlu"],[1,12,35],"Tutulan su (mL)",birim=" mL",renk="#26a69a",gen=(5.2,3.0))
-q("model-benzetme","grafikli","orta",
-"Cansu, ince bağırsak maketi için malzeme seçiyor. Aynı boyuttaki üç malzemeyi birer dakika suda bekletip çıkardı ve tuttukları su miktarını ölçtü.\n\n**Grafiğe göre ilmekli havlu, ince bağırsağın hangi özelliğini modellemek için en uygundur?**",
-["İç yüzeyindeki çok sayıda çıkıntının emilim yüzeyini artırması",
- "Kaslarının kasılıp gevşeyerek besini ileri itmesi",
- "Pankreas öz suyunu ve safrayı üretmesi",
- "Sindirilemeyen artıklardaki suyu emerek artıkları katılaştırması"],
-[None,"Grafik malzemelerin hareketini değil, tuttukları su miktarını karşılaştırır.","İnce bağırsak bu salgıları üretmez; pankreas ve karaciğer üretir.",
- "Artıkların katılaşması kalın bağırsağın görevidir."],
-"Aynı boyuttaki malzemelerden ilmekli havlu 35 mL ile en çok suyu tutmuştur; çünkü yüzeyindeki çok sayıda ilmek, suyla temas eden yüzeyi büyütür. İnce bağırsağın iç yüzeyindeki parmak biçimli çıkıntılar da emilim yüzeyini artırarak sindirilmiş besinlerin kana geçişini kolaylaştırır. Son çeldirici, ince ve kalın bağırsağın emilimdeki görevlerini karıştıran öğrenciyi yakalar.")
+CIZ["P57"]=tbl(["Bölüm","Parça büyüklüğü (giriş - çıkış)","Sindirilmemiş protein (giriş - çıkış)"],[["Ağız","20 mm - 5 mm","%100 - %100"],["Yemek borusu","5 mm - 5 mm","%100 - %100"],["Mide","5 mm - 1 mm","%100 - %85"],["İnce bağırsak","1 mm - 0,1 mm","%85 - %5"]],gen=(6.0,1.9),gw=[12,18,20],fs=10)
+q(tip='veri yorumlama',
+  kalip='görselli',
+  z='zor',
+  k='Beslenme araştırmacısı Cansu, bir et lokmasının sindirim kanalındaki değişimini izleyen temsilî bir tablo hazırladı. Her bölümün girişinde ve çıkışında, parçaların büyüklüğünü ve proteinlerin yüzde kaçının henüz sindirilmediğini yazdı.\n\n**Et, tablodaki hangi bölümde yalnız fiziksel sindirime uğramıştır?**',
+  s=['Ağız', 'Yemek borusu', 'Mide', 'İnce bağırsak'],
+  cel=[None, 'Protein yüzdesinin değişmemesini yeterli sanır; bu bölümde parça büyüklüğü de değişmemiştir.', 'Yalnız parçaların küçülmesine bakar; burada sindirilmemiş protein yüzdesi de azalmıştır.', 'Son bölümde parçaların çok küçüldüğünü görür; proteinlerin kimyasal sindirimini gözden kaçırır.'],
+  coz="Yalnız fiziksel sindirimde parçalar küçülür ama proteinler değişmez. Ağızda parçalar 20 mm'den 5 mm'ye inmiş, sindirilmemiş protein %100'de kalmıştır. Yemek borusunda ikisi de değişmemiş, mide ve ince bağırsakta ikisi de azalmıştır.",
+  g='P57',
+  kurgu='KG15',
+  islev='Öğrenci parça büyüklüğü ve protein değerlerini yalnız görselden alır.',
+  sira=True,
+  dogru='Ağız')
 
 # 21
 GEM["P18"]=("""Clean textbook-style schematic diagram of the organs that help digestion, front view, simple flat colours on a white background. A large brown liver at the top; a small green pear-shaped gallbladder tucked under the liver; a slim yellowish pancreas lying horizontally below; and the first C-shaped section of the pink small intestine (duodenum) curving around the head of the pancreas. A thin green duct runs from the liver and gallbladder down to the duodenum, and a thin yellow duct runs through the pancreas and joins the duodenum at the same point. Four small solid dark-grey geometric markers with thin leader lines: a star on the liver, a triangle on the gallbladder, a circle on the pancreas, a square on the C-shaped duodenum. No text, letters or numbers.""",[])
@@ -436,7 +486,7 @@ q("karşılaştırma","görselli","kolay",
 [None,"Yıldızla gösterilen ekmekteki nişastanın kimyasal sindirimi ağızda, tükürükle başlar.",
  "Daireyle gösterilen tereyağı bir yağdır; yağların kimyasal sindirimi ince bağırsakta başlar.",
  "Ağızda yalnız nişastanın kimyasal sindirimi başlar."],
-"Üçgenle gösterilen ızgara tavuk protein bakımından zengindir; proteinlerin kimyasal sindirimi midede, mide öz suyuyla başlar. Ekmekteki nişastanın kimyasal sindirimi ağızda, tereyağı gibi yağlarınki ise ince bağırsakta başlar. Son çeldirici, ağızdaki kimyasal sindirimin bütün besinler için geçerli olduğunu sanan öğrenciyi yakalar.")
+"Üçgenle gösterilen ızgara tavuk protein bakımından zengindir; proteinlerin kimyasal sindirimi midede, mide öz suyuyla başlar. Ekmekteki nişastanın kimyasal sindirimi ağızda, tereyağı gibi yağlarınki ise ince bağırsakta başlar. D seçeneği, ağızdaki kimyasal sindirimin bütün besinler için geçerli olduğunu sanan öğrenciyi yakalar.")
 
 # 25
 GEM["P21"]=("""Clean textbook-style side-view schematic diagram of a human head and neck, cut in half to show the inside (simple flat colours, not realistic, no skin texture). Show the mouth with the tongue and teeth, and three pinkish-beige salivary glands with thin ducts leading into the mouth: one large gland in front of and below the ear, one under the lower jaw, one under the tongue. Three small solid dark-grey geometric markers with thin leader lines: a star on the gland in front of the ear, a triangle on the gland under the jaw, a circle on the gland under the tongue. No text, letters or numbers.""",[])
@@ -464,7 +514,7 @@ q("deney tasarımı","görselli","kolay",
 ["İyot çözeltisi","Safra","Mide öz suyu","Zeytinyağı"],
 [None,"Safra yağları küçük damlacıklara ayırır; nişastanın varlığını göstermez.","Mide öz suyu nişastayı sindirmez ve renk değişimiyle nişastayı göstermez.",
  "Zeytinyağı bir besindir; nişastayı saptamaya yaramaz."],
-"Deneyde nişastanın sindirilip sindirilmediği, karışımda nişasta kalıp kalmadığına bakılarak anlaşılır. İyot çözeltisi nişastayla koyu mavi renk verir; bu yüzden nişastayı saptamak için gereklidir. Fotoğraftaki tezgâhta renkli bir çözelti yoktur. 'Mide öz suyu' çeldiricisi, sindirim sıvısıyla saptama maddesini karıştıran öğrenciyi yakalar.")
+"Deneyde nişastanın sindirilip sindirilmediği, karışımda nişasta kalıp kalmadığına bakılarak anlaşılır. İyot çözeltisi nişastayla koyu mavi renk verir; bu yüzden nişastayı saptamak için gereklidir. Görseldeki tezgâhta renkli bir çözelti yoktur. 'Mide öz suyu' çeldiricisi, sindirim sıvısıyla saptama maddesini karıştıran öğrenciyi yakalar.")
 
 # 28
 GEM["P24"]=("""Two identical glass test tubes standing side by side in a rack, front view, on a lab bench. Both tubes contain the same amount of the same clear, slightly cloudy liquid, filled to the same height. Tube 1 (left): one single whole cube of white bread is floating in the liquid. Tube 2 (right): the same amount of the same white bread, crumbled into many tiny crumbs, is spread through the liquid. A small digital thermometer stands in each tube showing a blank display. No text, letters or numbers; leave an empty band under the tubes.""",["1. tüp","2. tüp"])
@@ -494,35 +544,53 @@ q("model-benzetme","görselli","kolay",
 "Modelde çoraptan süzülen su, karışımı terk ederek kaba geçer; karışım koyulaşır. Kalın bağırsak da sindirilemeyen artıklardaki suyu ve mineralleri emer, artıklar katılaşır. Model kimyasal sindirimi değil, su emilimini gösterir. 'İnce bağırsak' çeldiricisi, bağırsaklardaki emilimin hep aynı türden olduğunu sanan öğrenciyi yakalar.")
 
 # 31
-q("kavram tanımlama","uzun şıklı","orta",
-"Fen öğretmeni, kavram haritası etkinliğinde 'enzim' kavramının tanımını sordu. Dört öğrenci tanımlarını kartlara yazdı.\n\n**Kartlardaki tanımlardan hangisi bilimsel olarak doğrudur?**",
-["Sindirim sıvılarında bulunan ve büyük besin moleküllerinin daha küçük yapı birimlerine ayrılmasını sağlayan maddelerdir.",
- "Besinleri dişler gibi ezip küçük parçalara ayıran ve böylece sindirimi hızlandıran yapılardır.",
- "Karaciğerde üretilen ve yağları küçük damlacıklara ayıran salgıdır.",
- "Sindirilmiş besinleri ince bağırsaktan kana taşıyan kılcal damarlardır."],
-[None,"Besinleri parçalara ayırmak fiziksel sindirimdir; enzimler kimyasal sindirimde görev alır.",
- "Bu, safranın tanımıdır; safra enzim içermez.","Kılcal damarlar emilimde görev alır; enzim değildir."],
-"Enzimler tükürük, mide öz suyu ve pankreas öz suyu gibi sindirim sıvılarında bulunur. Büyük besin moleküllerini daha küçük yapı birimlerine ayırarak kimyasal sindirimi gerçekleştirirler. İkinci tanım fiziksel sindirimi, üçüncü tanım ise safrayı anlatır. Safrayı enzim sanmak bu konudaki en yaygın kavram yanılgısıdır.")
+CIZ["P61"]=zincir()
+q(tip='model-benzetme',
+  kalip='görselli',
+  z='orta',
+  k='Fen öğretmeni, enzimlerin görevini anlatmak için boncuk zincirleri kullanıyor. Her zincir büyük bir besin molekülünü, zincirdeki her boncuk ise bu molekülü oluşturan küçük yapı birimini temsil ediyor. Dört öğrenci, zincirlerin son hâlini çiziyor.\n\n**Enzimlerin besinlere etkisini hangi çizim temsil eder?**',
+  s=['K', 'L', 'M', 'N'],
+  cel=['Fiziksel sindirimi seçer; zincirler birbirinden uzaklaşmış ama hiçbiri daha küçük birimlere ayrılmamıştır.', None, 'Kimyasal sindirimde birimlerin birleştiğini sanır; enzimler zinciri uzatmaz, birimlerine ayırır.', 'Yapı değişimini renk değişimi sanır; zincirler bütün kaldığı için birimlere ayrılma olmamıştır.'],
+  coz="Enzimler, büyük besin moleküllerinin daha küçük yapı birimlerine ayrılmasını sağlar. L'de zincirler tek tek boncuklara ayrılmıştır. K'de zincirler yalnız birbirinden uzaklaşmıştır; bu, besinin küçük parçalara bölündüğü fiziksel sindirime benzer.",
+  g='P61',
+  kurgu='KG7',
+  islev='Öğrenci zincirlerin son hâllerini yalnız görselden alır.',
+  sira=True,
+  dogru='L')
 
 # 32
-CIZ["P27"]=grid(["Ağız","Karaciğer","Yemek borusu","Pankreas","Mide","Yutak","İnce bağırsak","Kalın bağırsak","Anüs"])
-q("sınıflandırma","görselli","orta",
-"Sınıf panosundaki yapılandırılmış gridin hücrelerine sindirim sistemiyle ilgili yapılar yazılmıştır.\n\n**Griddeki yapılardan hangileri kimyasal sindirimin gerçekleştiği organlardır?**",
-["1, 5 ve 7","5 ve 7","1, 3, 5 ve 7","2, 4, 5 ve 7"],
-[None,"Nişastanın kimyasal sindirimi ağızda (1) başlar; ağız da bu gruptadır.","Yemek borusunda (3) sindirim gerçekleşmez.",
- "Karaciğer (2) ve pankreas (4) salgılarını ince bağırsağa gönderir; sindirim kendi içlerinde gerçekleşmez."],
-"Kimyasal sindirim ağızda (1) tükürükle başlar, midede (5) mide öz suyuyla sürer ve ince bağırsakta (7) pankreas öz suyu ile bağırsak öz suyuyla tamamlanır. Karaciğer ve pankreas yardımcı organlardır; ürettikleri salgılar ince bağırsakta etki eder. Son çeldirici, salgıyı üreten organ ile sindirimin gerçekleştiği organı karıştıran öğrenciyi yakalar.")
+CIZ["P58"]=anahtar()
+q(tip='sınıflandırma',
+  kalip='görselli',
+  z='zor',
+  k='Biyoloji kulübü, sindirimde görevli organları tanımak için sorularla ilerleyen bir anahtar hazırladı. Bir organ için sorular sırayla cevaplanıyor ve oklar izlenerek harflerden birine ulaşılıyor.\n\n**Karaciğer ve mide, sırasıyla hangi harflere ulaşır?**',
+  s=['R ve T', 'P ve T', 'R ve S', 'P ve U'],
+  cel=[None, 'Safranın enzim içerdiğini sanır; safra yağları damlacıklara ayırır ama enzim içermez.', 'Sindirilmiş besinlerin çoğunun midede emildiğini düşünür; bu olay ince bağırsakta gerçekleşir.', 'Safrayı enzimli sanır ve midede yalnız fiziksel sindirim olduğunu düşünür; iki organ da yanlış yere ulaşır.'],
+  coz="Karaciğerin içinden besin geçmez ve safra enzim içermez; R'ye ulaşılır. Mideden besin geçer, proteinlerin kimyasal sindirimi burada başlar, ancak sindirilmiş besinlerin çoğu ince bağırsakta emilir; T'ye ulaşılır.",
+  g='P58',
+  kurgu='KG14',
+  islev='Öğrenci anahtarın sorularını ve yollarını yalnız görselden alır.')
 
 # 33
-CIZ["P28"]=agac(["Nişastanın kimyasal sindirimi ağızda başlar.","Yemek borusunda kimyasal sindirim gerçekleşir.","Safra, yağları kimyasal olarak sindirir.",
-                 "Besinler karaciğerin içinden geçer.","Pankreas öz suyu ince bağırsağa dökülür.","Kalın bağırsakta su emilir.","Proteinlerin kimyasal sindirimi midede başlar."])
-q("dallanmış ağaç","görselli","zor",
-"Tanılayıcı dallanmış ağaç testinde öğrenci, ilk ifadeden başlayarak her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip oku izliyor.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["3","4","1","7"],
-[None,"Pankreas öz suyunun ince bağırsağa döküldüğü ifadesini yanlış sayan öğrenci 4. çıkışa ulaşır.",
- "Yemek borusunda kimyasal sindirim olduğunu düşünen ve karaciğerden besin geçtiğini sanan öğrenci 1. çıkışa ulaşır.",
- "Nişastanın sindiriminin ağızda başladığını bilmeyen öğrenci alt kola geçer."],
-"İlk ifade doğrudur (D): nişastanın kimyasal sindirimi ağızda başlar. İkinci ifade yanlıştır (Y): yemek borusunda sindirim olmaz. Bu koldan gelinen 'Pankreas öz suyu ince bağırsağa dökülür.' ifadesi doğrudur (D) ve öğrenci 3. çıkışa ulaşır. '4' çeldiricisi, pankreasın salgısını nereye gönderdiğini bilmeyen öğrenciyi yakalar.")
+CIZ["P28"]=agac(["Nişastanın kimyasal sindirimi ağızda başlar.",
+ "     ?     ",
+ "Safra, yağları kimyasal olarak sindirir.",
+ "Besinler karaciğerin içinden geçer.",
+ "Pankreas öz suyu ince bağırsağa dökülür.",
+ "Kalın bağırsakta su emilir.",
+ "Proteinlerin kimyasal sindirimi midede başlar."])
+q(tip="dallanmış ağaç",kalip="görselli",z="zor",kurgu="KG9",
+ k="Sindirim konulu kaçış oyununu tasarlayan Beren, ağaçtaki bir kutuyu henüz doldurmamış. Bütün kararları doğru olan oyuncunun 3. çıkıştaki kapıyı açmasını istiyor.\n\n**Beren boş kutuya hangi ifadeyi yazmalıdır?**",
+ s=["Besinler kana en çok mideden geçer.",
+ "Proteinlerin sindirimi ince bağırsakta tamamlanır.",
+ "Lokma, yemek borusunda kas hareketiyle ilerler.",
+ "Safra, karaciğerde üretilir."],
+ cel=[None,
+ "Bu ifade doğrudur; oyuncu D okuna sapar ve \"Besinler karaciğerin içinden geçer.\" kutusuna gider.",
+ "Yemek borusundaki kaslar lokmayı mideye iter; ifade doğru olduğu için yol 3. çıkışa gitmez.",
+ "Safrayı karaciğer üretir; ifade doğru olduğu için oyuncu üst kola geçer."],
+ coz="3. çıkışa varmak için ilk ifadede D, boş kutuda Y, pankreas ifadesinde D okunu izlemek gerekir. İlk ve son ifade gerçekten doğrudur; o hâlde boş kutudaki ifade yanlış olmalıdır. Besinlerin kana geçişi en çok ince bağırsakta olur; mideyi söyleyen ifade yanlıştır. Öteki üç ifade doğru olduğundan oyuncuyu üst kola götürür.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır.")
 
 # 34
 CIZ["P29"]=cizgi_kirik([0,1,2,3,4],[100,80,50,20,5],"Yemekten sonra geçen süre (saat)","Midedeki besin miktarı (%)",gen=(5.2,3.0))
@@ -537,17 +605,14 @@ q("neden-sonuç","grafikli","orta",
 "Grafikte midedeki besin miktarı 4 saatte %100'den %5'e inmiştir. Midede bulamaç hâline gelen besin, mide çıkışından kısım kısım ince bağırsağa geçer; miktar bu yüzden azalır. Kimyasal sindirim maddeyi yok etmez, yapısını değiştirir. 'Mide çeperinden emilir' çeldiricisi, emilimin ince bağırsakta olduğunu bilmeyen öğrenciyi yakalar.")
 
 # 35
-CIZ["P30"]=tbl(["Sindirim kanalı bölümü","Emilen başlıca maddeler"],[["Ağız","Emilim yok"],["Yemek borusu","Emilim yok"],["Mide","Yok denecek kadar az"],
- ["İnce bağırsak","Sindirilmiş besinler, su, mineraller, vitaminler"],["Kalın bağırsak","Su, mineraller, bazı vitaminler"]],gen=(5.4,2.3),gw=[16,30])
-q("hipotez sınama","görselli","zor",
-"Onur, 'Sindirim kanalında emilim yalnızca ince bağırsakta gerçekleşir.' hipotezini ileri sürdü. Hipotezini sınamak için ders kitabından bilgileri tabloya aktardı.\n\n**Tablodaki bilgiler Onur'un hipotezi için ne göstermektedir?**",
-["Hipotezi desteklemez; kalın bağırsakta da su ve mineraller emilmektedir.",
- "Hipotezi destekler; sindirilmiş besinler yalnız ince bağırsakta emilmektedir.",
- "Hipotezi desteklemez; ağızda da sindirilmiş besinler emilmektedir.",
- "Hipotezi destekler; kalın bağırsakta emilen su ve mineraller emilim sayılmaz."],
-[None,"Hipotez yalnız besinlerden değil, bütün emilimden söz etmektedir; kalın bağırsaktaki emilim hipotezi çürütür.",
- "Tabloya göre ağızda emilim yoktur.","Su ve minerallerin kana geçmesi de emilimdir."],
-"Onur'un hipotezi, emilimin ince bağırsak dışında hiçbir yerde gerçekleşmediğini öne sürer. Tabloda kalın bağırsakta su, mineraller ve bazı vitaminlerin emildiği görülmektedir. Bu bilgi hipotezle çeliştiği için hipotezi desteklemez. 'Sindirilmiş besinler yalnız ince bağırsakta emilir' çeldiricisi doğru bir bilgiye dayanır ama hipotezin kapsamını gözden kaçırır.")
+q(tip='hipotez sınama',
+  kalip='bağlam',
+  z='zor',
+  k="Doktor William Beaumont, 1800'lü yıllarda midesinde kapanmayan bir yara deliği olan hastasından mide öz suyu aldı. Sıvıyı küçük bir şişeye koyup içine et parçası ekledi ve şişeyi vücut sıcaklığında tuttu. Et, hiçbir kas hareketi olmadan saatler içinde çözülüp parçalandı.\n\n**Bu gözlem, hangi iddiaya kanıt olur?**",
+  s=['Mide öz suyu, eti kimyasal olarak sindirebilir.', 'Et, midede yalnız kasların ezmesiyle parçalanır.', 'Mide kaslarının hareketi, eti sindirmede işe yaramaz.', 'Etin kimyasal sindirimi ince bağırsakta başlar.'],
+  cel=[None, 'Midedeki sindirimi tamamen mekanik sanır; şişede kas olmadığı hâlde et parçalanmıştır.', 'Kanıtın sınırını aşar; gözlem kasların hiç katkısı olmadığını göstermez, çünkü kaslı ve kassız durum karşılaştırılmamıştır.', 'Mideyi yalnız bekleme yeri sanır; et, mideden alınan sıvının içinde parçalanmaya başlamıştır.'],
+  coz='Şişede kas yoktur; ete etki eden tek şey mide öz suyudur. Etin parçalanması, bu sıvının kimyasal sindirim yaptığını gösterir. Kasların işe yaramadığı söylenemez; çünkü deneyde kas hareketinin etkisi sınanmamıştır.',
+  kurgu='KG18')
 
 # 36
 CIZ["P31"]=tbl(["Organ","Görevi"],[["Ağız","Besinleri parçalar; nişastanın kimyasal sindirimini başlatır."],["Yemek borusu","Lokmayı mideye iletirken proteinlerin kimyasal sindirimini başlatır."],
@@ -560,40 +625,40 @@ q("hata bulma","görselli","orta",
 "Yemek borusu lokmayı kas hareketleriyle mideye iletir; yemek borusunda sindirim gerçekleşmez. Proteinlerin kimyasal sindirimi midede başlar. İpek, midenin görevini yemek borusuna da yazmıştır. 'Karaciğer' çeldiricisi, safranın kimyasal sindirim yaptığını düşünüp doğru satırı hatalı sanan öğrenciyi yakalar.")
 
 # 37
-CIZ["P32"]=tbl(["Özellik","İnce bağırsak","Kalın bağırsak"],[["Uzunluk","yaklaşık 6-7 m","yaklaşık 1,5 m"],["Çap","yaklaşık 2,5 cm","yaklaşık 6 cm"],
- ["İç yüzeydeki parmak biçimli çıkıntılar","Çok sayıda","Yok"],["Kimyasal sindirim","Tamamlanır","Gerçekleşmez"],["Emilen başlıca maddeler","Sindirilmiş besinler, su","Su, mineraller"]],gen=(6.0,2.5),gw=[22,18,18])
-q("karşılaştırma","görselli","kolay",
-"Damla, iki bağırsağı karşılaştırmak için ansiklopediden bulduğu bilgileri tabloya yazdı.\n\n**Tabloya göre iki organla ilgili hangi karşılaştırma doğrudur?**",
-["İnce bağırsak kalın bağırsaktan daha uzundur ama çapı daha küçüktür.",
- "Kalın bağırsak, adından da anlaşılacağı gibi daha uzun olan bağırsaktır.",
- "İki bağırsakta da kimyasal sindirim tamamlanır.",
- "Sindirilmiş besinlerin emilimi daha çok kalın bağırsakta gerçekleşir."],
-[None,"'Kalın' adı uzunluğu değil çapı anlatır; kalın bağırsak yaklaşık 1,5 m'dir.","Kalın bağırsakta kimyasal sindirim gerçekleşmez.",
- "Sindirilmiş besinler ince bağırsakta emilir; kalın bağırsakta su ve mineraller emilir."],
-"Tabloda ince bağırsağın uzunluğu yaklaşık 6-7 m, çapı yaklaşık 2,5 cm; kalın bağırsağın uzunluğu yaklaşık 1,5 m, çapı yaklaşık 6 cm'dir. Bağırsaklar adlarını uzunluklarından değil çaplarından alır. 'Kalın bağırsak daha uzundur' çeldiricisi, organın adını uzunluğuyla ilişkilendiren öğrenciyi yakalar.")
+CIZ["P59"]=tbl(["Bölüm","Gerçek uzunluk","Kesilen ip"],[["Yemek borusu","25 cm","5 cm"],["İnce bağırsak","600 cm","30 cm"],["Kalın bağırsak","150 cm","30 cm"]],gen=(5.0,1.5),fs=10)
+q(tip='hata bulma',
+  kalip='görselli',
+  z='orta',
+  k='Damla, sindirim kanalının bazı bölümlerini gerçek uzunluklarının beşte biri kadar uzunlukta iplerle modelledi. Kestiği iplerin uzunluklarını tabloya yazınca birinin ölçeğe uymadığını fark etti.\n\n**Hangi ip nasıl düzeltilmelidir?**',
+  s=['İnce bağırsağın ipi 120 cm olmalıdır.', 'Kalın bağırsağın ipi 120 cm olmalıdır.', 'Yemek borusunun ipi 10 cm olmalıdır.', 'İnce bağırsağın ipi 60 cm olmalıdır.'],
+  cel=[None, "Adına bakarak kalın bağırsağın daha uzun olduğunu sanır; 150 cm'nin beşte biri 30 cm'dir, bu ip doğrudur.", "Bölme işlemini yanlış yapar; 25 cm'nin beşte biri 5 cm'dir, bu ip de ölçeğe uygundur.", "Hatalı ipi bulur ama onda birini alır; ölçek beşte bir olduğu için 600 cm, 5'e bölünmelidir."],
+  coz="Ölçeğe göre ipler 25 : 5 = 5 cm, 600 : 5 = 120 cm ve 150 : 5 = 30 cm olmalıdır. İnce bağırsağın ipi 30 cm kesilmiştir. İnce bağırsak, adına rağmen kalın bağırsaktan daha uzundur; 'ince' sözü çapıyla ilgilidir.",
+  g='P59',
+  kurgu='KG12',
+  islev='Öğrenci gerçek uzunlukları ve ip uzunluklarını yalnız görselden alır.')
 
 # 38
-q("karar-tercih","uzun şıklı","kolay",
-"Can, sindirim sistemi maketinde karaciğeri temsil eden keçe parçasından çıkan bir pipeti, safranın döküldüğü yere bağlayacak. Pipetin nereye bağlanacağına ve bunun gerekçesine karar vermesi gerekiyor.\n\n**Can'ın vereceği en uygun karar hangisidir?**",
-["Pipeti ince bağırsağın başlangıcına bağlamalıdır; safra burada yağları küçük damlacıklara ayırır.",
- "Pipeti mideye bağlamalıdır; safra midede proteinlerin kimyasal sindirimini başlatır.",
- "Pipeti kalın bağırsağa bağlamalıdır; safra kalın bağırsakta suyun emilmesini sağlar.",
- "Pipeti yemek borusuna bağlamalıdır; safra lokmanın mideye kaymasını kolaylaştırır."],
-[None,"Proteinlerin kimyasal sindirimini mide öz suyu başlatır; safra mideye dökülmez.","Kalın bağırsakta su emilir ama bunu safra sağlamaz.",
- "Safra yemek borusuna dökülmez; lokmayı ileten yemek borusu kaslarıdır."],
-"Karaciğerin ürettiği safra, bir kanalla ince bağırsağın başlangıç bölümüne dökülür. Burada yağları küçük damlacıklara ayırarak fiziksel sindirimlerine yardım eder ve pankreas öz suyunun yağlara etki etmesini kolaylaştırır. Bu nedenle pipet ince bağırsağın başlangıcına bağlanmalıdır. 'Mideye bağlamalıdır' çeldiricisi, safrayı midede etki eden bir sindirim sıvısı sanan öğrenciyi yakalar.")
+q(tip='model-benzetme',
+  kalip='bağlam',
+  z='orta',
+  k='Can, mideyi çalışan bir çamaşır makinesine benzetiyor: Tamburun dönmesi mide kaslarının hareketine, deterjanlı su ise mide öz suyuna karşılık geliyor. Öğretmeni, benzetmenin yararlı olduğunu ama bir noktada gerçeğe uymadığını söylüyor.\n\n**Benzetme hangi yönüyle gerçeğe uymaz?**',
+  s=['Çamaşırın yapısı değişmez ama midede proteinler daha küçük birimlere ayrılır.', 'Makinede çamaşırlar karışır ama midede besinler hareketsiz bekler.', 'Makineye sıvı eklenir ama midede besinler sıvıyla karşılaşmaz.', 'Çamaşır makinede bir süre kalır ama besin mideden beklemeden geçer.'],
+  cel=[None, 'Midenin hareketsiz bir depo olduğunu sanır; mide kasları kasılıp gevşeyerek besini karıştırır.', 'Mide öz suyunu unutur; besinler midede bu sıvıyla karışarak bulamaç hâline gelir.', 'Mideyi yalnız geçiş yolu sanır; besinler midede birkaç saat kalabilir.'],
+  coz='Karıştırma, sıvı ekleme ve bir süre bekletme iki sistemde de vardır. Fark, kimyasal sindirimdedir: çamaşırın yapısı yıkanınca değişmez, mide öz suyu ise proteinleri daha küçük birimlere ayırır.',
+  kurgu='KG12')
 
 # 39
-CIZ["P33"]=gbar(["Ağız","Mide","İnce bağırsak"],[[20,0,80],[0,15,85],[0,0,100]],["Karbonhidrat","Protein","Yağ"],"Kimyasal sindirimin gerçekleştiği pay (%)")
-q("veri yorumlama","grafikli","zor",
-"Bir fen dergisinde, üç besin türünün kimyasal sindiriminin sindirim kanalındaki organlara göre dağılımını gösteren temsilî bir grafik yayımlandı.\n\n**Grafiğe göre hangi yargıya ulaşılır?**",
-["Üç besin türünün de kimyasal sindiriminin büyük kısmı ince bağırsakta gerçekleşir.",
- "Yağların kimyasal sindirimi midede başlar.",
- "Proteinlerin kimyasal sindirimi ağızda başlar.",
- "Karbonhidratların kimyasal sindirimi midede tamamlanır."],
-[None,"Grafikte yağların midedeki payı 0'dır; yağların kimyasal sindirimi ince bağırsakta gerçekleşir.",
- "Proteinlerin ağızdaki payı 0'dır; proteinlerin kimyasal sindirimi midede başlar.","Karbonhidratların midedeki payı 0, ince bağırsaktaki payı %80'dir."],
-"Grafikte ince bağırsaktaki paylar karbonhidratlar için %80, proteinler için %85, yağlar için %100'dür; üç besin türünün de kimyasal sindiriminin büyük kısmı ince bağırsakta gerçekleşir. Karbonhidratların sindirimi ağızda, proteinlerinki midede, yağlarınki ince bağırsakta başlar. 'Yağların sindirimi midede başlar' çeldiricisi, grafikteki 0 değerini gözden kaçıran öğrenciyi yakalar.")
+CIZ["P60"]=cubuk(["Yiyecek\nve içecek","Tükürük","Mide\nöz suyu","Safra","Pankreas\nöz suyu","Bağırsak\nöz suyu"],[2,1.5,2.5,.5,1.5,1],"Günlük miktar (L)")
+q(tip='veri yorumlama',
+  kalip='grafikli',
+  z='zor',
+  k='Bir doktor, bir günde sindirim kanalına giren sıvıların kaynaklarını temsilî bir grafikle gösteriyor. Aynı gün dışkıyla atılan su ise yalnız 0,1 litredir.\n\n**Bu iki bilgiden hangi sonuç çıkarılır?**',
+  s=['Kanala giren sıvının çoğu yeniden kana alınır.', 'Kanala giren sıvının çoğu yiyecek ve içeceklerden gelir.', 'Kanala giren sıvının çoğu dışkıyla vücuttan atılır.', 'Kanala en çok sıvıyı karaciğer ve pankreas verir.'],
+  cel=[None, 'Yalnız içilen suyu düşünür; yiyecek ve içecekler 9 litrenin 2 litresidir, kalanı sindirim salgılarıdır.', 'Kalın bağırsaktaki artıkları sıvı yolu sanır; dışkıyla 9 litreden yalnız 0,1 litre atılmaktadır.', 'Yardımcı organların çok salgı ürettiğini varsayar; safra ve pankreas öz suyu birlikte 2 litre, mide öz suyu tek başına 2,5 litredir.'],
+  coz='Grafikteki sıvılar toplanınca 2 + 1,5 + 2,5 + 0,5 + 1,5 + 1 = 9 litre eder. Dışkıyla yalnız 0,1 litre su atıldığına göre kalan 8,9 litre bağırsaklarda emilerek kana geçmiştir.',
+  g='P60',
+  kurgu='KG15',
+  islev='Öğrenci sıvı kaynaklarının miktarlarını yalnız görselden alır.')
 
 # 40
 GEM["P34"]=("""An astronaut in a blue flight suit floating weightlessly inside the cabin of a space station, upside down relative to the camera, eating from a small food pouch with a straw. Loose small objects (a pen, a spoon) float in the air nearby, showing there is no felt gravity. Cabin walls are covered with handrails and equipment panels without any readable writing. No text, letters or numbers.""",[])
@@ -619,14 +684,14 @@ q("hipotez sınama","bağlam","zor",
 "Ekmek ağızda uzun süre kaldığında tükürükteki enzim nişastayı daha küçük birimlere ayırmaya başlar; bu birimler tatlı tat verir. Kısa sürede bu değişim fark edilecek kadar gerçekleşmez. Tat değişimi besinin yapısının değiştiğini gösterdiği için bu olay kimyasal sindirimdir. 'Yalnız fiziksel sindirim' çeldiricisi, çiğneme ile tükürüğün etkisini birbirinden ayıramayan öğrenciyi yakalar.")
 
 # 42
-CIZ["P35"]=esles(["1. Ağız","2. Mide","3. İnce bağırsak","4. Kalın bağırsak"],
- ["a. Su ve minerallerin emilmesi","b. Nişastanın kimyasal sindiriminin başlaması","c. Proteinlerin kimyasal sindiriminin başlaması","d. Kimyasal sindirimin tamamlanması ve besin emilimi"])
-q("eşleştirme","görselli","kolay",
-"Çalışma kâğıdındaki eşleştirme etkinliğinde, sol sütundaki organların sağ sütundaki görevlerle eşleştirilmesi isteniyor.\n\n**Eşleştirmenin doğru yapılmış hâli hangisidir?**",
-["1-b, 2-c, 3-d, 4-a","1-c, 2-b, 3-d, 4-a","1-b, 2-c, 3-a, 4-d","1-b, 2-d, 3-c, 4-a"],
-[None,"Nişastanın sindirimi ağızda, proteinlerinki midede başlar; ikisi yer değiştirmiştir.",
- "Sindirilmiş besinler ince bağırsakta emilir; kalın bağırsak su ve mineralleri emer.","Kimyasal sindirim midede tamamlanmaz; ince bağırsakta tamamlanır."],
-"Ağızda tükürükle nişastanın kimyasal sindirimi başlar (1-b). Midede mide öz suyuyla proteinlerin kimyasal sindirimi başlar (2-c). İnce bağırsakta kimyasal sindirim tamamlanır ve sindirilmiş besinler emilir (3-d). Kalın bağırsakta su ve mineraller emilir (4-a). Üçüncü seçenek, iki bağırsağın emilimdeki görevlerini karıştıran öğrenciyi yakalar.")
+q(tip='neden-sonuç',
+  kalip='bağlam',
+  z='orta',
+  k='Kaza geçiren Mert Bey bir süre yutkunamayacağı için besinler ince bir tüple doğrudan midesine veriliyor. Midesi, bağırsakları, karaciğeri ve pankreası sağlıklı çalışıyor.\n\n**Hangi işlem, besin tüpe konmadan önce mutfakta yapılmalıdır?**',
+  s=['Besinin ezilip küçük parçalara ayrılması', 'Proteinlerin küçük birimlere ayrılması', 'Yağların safrayla damlacıklara ayrılması', 'Besindeki suyun tamamen uzaklaştırılması'],
+  cel=[None, 'Proteinlerin sindiriminin ağızda başladığını sanır; bu olay midede başlar ve hastanın midesi çalışmaktadır.', 'Safranın ağızda etki ettiğini düşünür; safra ince bağırsağa dökülür, bu aşama atlanmamıştır.', 'Suyun emilmesini hazırlık sanır; su bağırsaklarda emilir, sulu besin tüpten de kolay geçer.'],
+  coz='Besin ağza uğramadığı için dişlerin yaptığı parçalama atlanmaktadır; bu iş mutfakta, örneğin karıştırıcıyla yapılmalıdır. Mide, ince bağırsak ve yardımcı organlar çalıştığı için öbür olaylar vücutta gerçekleşir.',
+  kurgu='KG17')
 
 # 43
 CIZ["P36"]=coklu(["Ağız","Yemek borusu","Mide","İnce bağırsak"],[[100,80,80,0],[100,100,85,0],[100,100,100,0]],["X besini","Y besini","Z besini"],"Sindirim kanalı bölümü","Sindirilmeden kalan miktar (%)")
@@ -656,7 +721,7 @@ q("karşılaştırma","görselli","zor",
  "2. kesitteki çıkıntılar yağları küçük damlacıklara ayıran safrayı üretmeye uygundur."],
 [None,"Kas katmanları hareket sağlar, emilim yüzeyini artırmaz; görevler ters eşleştirilmiştir.",
  "Kas katmanları fiziksel sindirime, çıkıntılar emilime katkı sağlar.","Safra karaciğerde üretilir; bağırsak çıkıntıları safra üretmez."],
-"Mide çeperinde farklı yönlerde uzanan kalın kas katmanları vardır; bu kaslar kasılıp gevşeyerek besini karıştırır ve fiziksel sindirime katkı sağlar. İnce bağırsak çeperindeki çok sayıda parmak biçimli çıkıntı emilim yüzeyini artırır ve içlerindeki kılcal damarlar sindirilmiş besinleri kana alır. İkinci seçenek, yapı ile görevi ters eşleştiren öğrenciyi yakalar.")
+"Mide çeperinde farklı yönlerde uzanan kalın kas katmanları vardır; bu kaslar kasılıp gevşeyerek besini karıştırır ve fiziksel sindirime katkı sağlar. İnce bağırsak çeperindeki çok sayıda parmak biçimli çıkıntı emilim yüzeyini artırır ve içlerindeki kılcal damarlar sindirilmiş besinleri kana alır. B seçeneği, yapı ile görevi ters eşleştiren öğrenciyi yakalar.")
 
 # 46
 CIZ["P38"]=cizgi_kirik([1,2,3,4],[90,82,74,68],"Kalın bağırsaktaki ölçüm noktası (başlangıçtan sona)","Artıklardaki su oranı (%)",gen=(5.2,3.0))
@@ -666,7 +731,7 @@ q("varsayım","grafikli","orta",
  "Nişastanın ağızdaki sindirimi durur.","Sindirilmiş besinler ince bağırsakta emilemez."],
 [None,"Proteinlerin sindirimi midede başlar; kalın bağırsakla ilgisi yoktur.","Nişastanın sindirimi ağızda tükürükle başlar.",
  "Besin emilimi ince bağırsakta gerçekleşir; kalın bağırsağın görevi bunu etkilemez."],
-"Grafikte artıklardaki su oranı kalın bağırsağın başından sonuna %90'dan %68'e inmiştir; kalın bağırsak artıklardaki suyu emmektedir. Bu görev yapılamasaydı su emilemez, artıklar sulu kalır ve vücut gereğinden fazla su kaybederdi. Son çeldirici, ince ve kalın bağırsaktaki emilimi aynı olay sanan öğrenciyi yakalar.")
+"Grafikte artıklardaki su oranı kalın bağırsağın başından sonuna %90'dan %68'e inmiştir; kalın bağırsak artıklardaki suyu emmektedir. Bu görev yapılamasaydı su emilemez, artıklar sulu kalır ve vücut gereğinden fazla su kaybederdi. D seçeneği, ince ve kalın bağırsaktaki emilimi aynı olay sanan öğrenciyi yakalar.")
 
 # 47
 GEM["P39"]=("""Clean textbook-style schematic diagram, front view, simple flat colours on a white background: a slim yellowish pancreas lying horizontally, its main duct drawn as a thin yellow tube running through its length and joining the first C-shaped section of the pink small intestine (duodenum). Near the point where the duct joins the intestine, the duct is completely blocked by a small dark-grey round plug; the duct before the plug looks swollen. One small solid dark-grey star marker with a thin leader line points to the plug. No liver or stomach. No text, letters or numbers.""",[])
@@ -679,15 +744,14 @@ q("varsayım","görselli","zor",
 "Pankreas öz suyu, kanalla ince bağırsağa dökülür ve içerdiği enzimlerle karbonhidratların, proteinlerin ve yağların kimyasal sindiriminin ince bağırsakta tamamlanmasını sağlar. Kanal tıkanınca öz su ince bağırsağa ulaşamaz ve besinler tam sindirilemez. 'Midede proteinlerin sindirimi' çeldiricisi, pankreas öz suyunun mideye döküldüğünü sanan öğrenciyi yakalar.")
 
 # 48
-q("varsayım","bağlam","kolay",
-"Bir hastalık nedeniyle ince bağırsağının bir bölümü ameliyatla alınan Gizem Hanım'a, doktoru beslenmesine özellikle dikkat etmesini söyledi.\n\n**İnce bağırsağın bir bölümü alındığı için Gizem Hanım'ın hangi sorunla karşılaşması beklenir?**",
-["Besinlerin emileceği yüzey azaldığından besinlerden yeterince yararlanamama",
- "Nişastanın ağızda sindirilememesi",
- "Midede proteinlerin sindiriminin başlamaması",
- "Karaciğerin safra üretememesi"],
-[None,"Nişastanın sindirimi ağızda tükürükle başlar; ince bağırsaktan önce gerçekleşir.",
- "Proteinlerin sindirimi midede başlar; ameliyat mideyi etkilememiştir.","Safrayı karaciğer üretir; ince bağırsağın kısalması bunu etkilemez."],
-"Sindirilmiş besinlerin emilimi büyük ölçüde ince bağırsakta gerçekleşir. Bağırsağın bir bölümü alınınca emilim yüzeyi küçülür; besinlerin bir kısmı kana geçemeden kalın bağırsağa ulaşır ve vücut besinlerden yeterince yararlanamaz. Diğer seçeneklerdeki olaylar ince bağırsaktan önce ya da başka organlarda gerçekleşir.")
+q(tip='karar-tercih',
+  kalip='bağlam',
+  z='zor',
+  k='Bir ilaç ekibi iki bilgiye ulaştı: Yeni ilacın etkili olabilmesi için kana geçmesi gerekiyor ve ilaç, mide öz suyuyla karşılaşınca bozuluyor. Ekip, ilacı koruyacak bir kapsül kaplaması seçecek.\n\n**Kapsülün kaplaması hangi özellikte olmalıdır?**',
+  s=['Midede dağılmamalı, ince bağırsakta açılmalı', 'Ağızda tükürükle karışınca açılmalı', 'Mide öz suyuyla karşılaşınca açılmalı', 'Kalın bağırsaktan çıkana kadar kapalı kalmalı'],
+  cel=[None, 'Kapsülün erken açılmasını yararlı sanır; açıkta kalan ilaç mideye ulaşınca bozulur.', 'Emilimin midede olduğunu düşünür; ilaç midede açılırsa mide öz suyuyla bozulur.', 'İlacı korumayı yeterli bulur; hiç açılmayan kapsüldeki ilaç kana geçemez ve atılır.'],
+  coz='İlaç midede bozulduğu için kapsül mideden kapalı geçmelidir. Emilimin büyük kısmı ince bağırsakta gerçekleşir; kapsül burada açılırsa ilaç kana geçebilir. Hiç açılmayan kapsül ise ilacı korur ama etkisiz kalır.',
+  kurgu='KG8')
 
 # 49
 CIZ["P40"]=tbl(["Tüp","Besin","Eklenen sıvı","1 saat sonraki gözlem"],
@@ -701,41 +765,40 @@ q("deney yorumlama","görselli","zor",
  "Yumurta akı küpünün küçülmesi, yapısı değişmeyen fiziksel sindirimdir."],
 [None,"2. tüpte yumurta akı küpü değişmemiştir; tükürük proteini sindirmemiştir.","4. tüpte iyot koyu mavi renk vermiştir; mide öz suyu nişastayı sindirmemiştir.",
  "Tüpte kas hareketi ya da çalkalama yoktur; küçülme mide öz suyunun proteini sindirmesiyle olmuştur."],
-"Mide öz suyu yumurta akını sindirmiş (1) ama nişastayı sindirmemiştir (4). Tükürük nişastayı sindirmiş (3) ama yumurta akını sindirmemiştir (2). Her sıvı yalnız belirli bir besin türüne etki etmiştir. Son çeldirici, küçülmeyi parçalanmayla açıklayıp kimyasal değişimi gözden kaçıran öğrenciyi yakalar.")
+"Mide öz suyu yumurta akını sindirmiş (1) ama nişastayı sindirmemiştir (4). Tükürük nişastayı sindirmiş (3) ama yumurta akını sindirmemiştir (2). Her sıvı yalnız belirli bir besin türüne etki etmiştir. D seçeneği, küçülmeyi parçalanmayla açıklayıp kimyasal değişimi gözden kaçıran öğrenciyi yakalar.")
 
 # 50
-CIZ["P41"]=kartlar([("K","Yapıştırılan her organın yanına görevini anlatan etiketi yazmak"),("L","Taslağa göre kumaş ve kâğıt artıklarından organları kesip yapıştırmak"),
-                    ("M","Posteri sınıfa sunup arkadaşlarının sorularını yanıtlamak"),("N","Maket üzerinde organların şekil ve konumlarını inceleyip taslak çizmek")])
-q("süreç sıralama","görselli","kolay",
-"Esra, sindirim sistemi posteri performans görevi için yapacaklarını dört karta yazdı.\n\n**Esra'nın kartları hangi sırayla uygulaması gerekir?**",
-["N - L - K - M","L - N - K - M","N - K - L - M","N - L - M - K"],
-[None,"Organlar, maket incelenip taslak çizilmeden kesilip yapıştırılamaz.","Etiket, yapıştırılan organın yanına yazılır; organ önce yapıştırılmalıdır.",
- "Sunum, poster tamamlandıktan, etiketler yazıldıktan sonra yapılır."],
-"Esra önce maketi inceleyip organların şekil ve konumlarını taslağa aktarmalıdır (N). Ardından taslağa göre organları kumaş ve kâğıt artıklarından kesip yapıştırmalı (L), her organın yanına görevini yazmalıdır (K). En son posteri sınıfa sunmalıdır (M). 'N - K - L - M' çeldiricisi, kartlardaki 'yapıştırılan her organın' ifadesini gözden kaçıran öğrenciyi yakalar.")
+CIZ["P62"]=tbl(["Mısırın yenme biçimi","Sindirilmeden atılan nişasta","Sindirilmeden atılan kabuk"],[["Az çiğnenmiş","%30","%100"],["İyi çiğnenmiş","%5","%100"]],gen=(5.6,1.3),fs=10)
+q(tip='veri yorumlama',
+  kalip='görselli',
+  z='orta',
+  k='Esra, mısır yedikten sonra dışkıda mısır kabukları görülebildiğini okuyor. Bir araştırmadan alınan temsilî tabloda, iyi çiğnenen ve az çiğnenen mısırın iki bölümünün ne kadarının sindirilmeden atıldığı gösteriliyor.\n\n**Tablodaki sonuçları hangi açıklama karşılar?**',
+  s=['Çiğneme nişastanın sindirimini kolaylaştırır; kabuk ise iki durumda da sindirilemez.', 'Çiğneme hem nişastanın hem kabuğun kimyasal sindirimini hızlandırır.', 'Çiğnemenin sindirime etkisi yoktur; iki durumda da aynı miktarda nişasta atılır.', 'Çiğneme kabuğu sindirir; nişasta ise iki durumda da değişmeden atılır.'],
+  cel=[None, 'Çiğnemenin her maddeyi sindirilebilir yaptığını sanır; kabuk iki durumda da %100 atılmıştır.', "Yalnız kabuk sütununa bakar; atılan nişasta iyi çiğnemeyle %30'dan %5'e inmiştir.", 'Tablonun sütunlarını karıştırır; değişmeden atılan nişasta değil, kabuktur.'],
+  coz="İyi çiğnenen mısırda sindirilmeden atılan nişasta %30'dan %5'e inmiştir; parçalar küçülünce sindirim sıvıları nişastaya daha kolay ulaşır. Kabuk ise iki durumda da %100 atılmıştır; insandaki enzimler onu daha küçük birimlere ayıramaz.",
+  g='P62',
+  kurgu='KG3',
+  islev='Öğrenci atılan nişasta ve kabuk yüzdelerini yalnız görselden alır.')
 
 # ================================================================ OYSS
 # O1
 GEM["P42"]=("""A school laboratory bench seen from the front, neatly arranged: a rack with six clean empty glass test tubes; a glass beaker with a cloudy milky-white liquid; a small clean plastic cup; a small brown glass dropper bottle with a dropper cap; a warm-water bath (a clear plastic container of water) with a simple glass thermometer standing in it; a plastic measuring cylinder; an empty glass dropper; a stopwatch; a marker pen. No text, letters or numbers on any object.""",[])
 o("deney tasarımı","orta",
-"Fen kulübünden Volkan, 'Tükürük nişastayı kimyasal olarak sindirir mi?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler fotoğraflandı: beherde nişasta çözeltisi, kahverengi damlalıklı şişede iyot çözeltisi, plastik bardakta tükürük toplanacak.",
+"Fen kulübünden Volkan, 'Tükürük nişastayı kimyasal olarak sindirir mi?' sorusunu araştırmak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir: beherde nişasta çözeltisi, kahverengi damlalıklı şişede iyot çözeltisi, plastik bardakta tükürük toplanacak.",
 [("Volkan'ın araştırması için sınanabilir bir hipotez yazınız.","Tükürük eklenen nişasta çözeltisinde, bir süre sonra iyotla nişasta saptanmaz; tükürük nişastayı kimyasal olarak sindirir.",2,
   "Tükürük ile nişasta arasındaki ilişkiyi kuran ama sınanabilir biçimde yazılmamış (gözlenecek sonucu belirtmeyen) hipotez 1 puan alır."),
- ("Fotoğraftaki malzemeleri kullanarak deneyin adımlarını yazınız. Kontrol tüpünü ve sabit tutacağınız değişkenleri belirtiniz.","1) İki tüpe ölçü silindiriyle eşit miktarda nişasta çözeltisi koymak. 2) Birine tükürük, diğerine aynı miktarda su eklemek (su eklenen tüp kontrol tüpüdür). 3) İki tüpü aynı süre ılık su banyosunda bekletmek. 4) Süre sonunda iki tüpe de birkaç damla iyot ekleyip renkleri karşılaştırmak. Sabit: nişasta miktarı, sıvı miktarı, sıcaklık, bekleme süresi.",5,
+ ("Görseldeki malzemeleri kullanarak deneyin adımlarını yazınız. Kontrol tüpünü ve sabit tutulan değişkenleri de belirtiniz.","1) İki tüpe ölçü silindiriyle eşit miktarda nişasta çözeltisi koymak. 2) Birine tükürük, diğerine aynı miktarda su eklemek (su eklenen tüp kontrol tüpüdür). 3) İki tüpü aynı süre ılık su banyosunda bekletmek. 4) Süre sonunda iki tüpe de birkaç damla iyot ekleyip renkleri karşılaştırmak. Sabit: nişasta miktarı, sıvı miktarı, sıcaklık, bekleme süresi.",5,
   "Kontrol tüpü kurulmuş ama sabit değişkenlerden en az ikisi yazılmamışsa 3 puan; kontrol tüpü yoksa ve yalnız tükürüklü tüp test ediliyorsa 1 puan verilir."),
- ("Hipotez doğruysa iki tüpte hangi renkleri gözlemeyi beklersiniz? Nedenini açıklayınız.","Tükürüklü tüpte koyu mavi renk oluşmaz, çünkü nişasta sindirilmiştir; kontrol tüpünde koyu mavi renk oluşur, çünkü nişasta olduğu gibi durmaktadır.",3,
+ ("Hipotez doğruysa iki tüpte gözlenmesi beklenen renkleri nedenleriyle yazınız.","Tükürüklü tüpte koyu mavi renk oluşmaz, çünkü nişasta sindirilmiştir; kontrol tüpünde koyu mavi renk oluşur, çünkü nişasta olduğu gibi durmaktadır.",3,
   "İki tüpün rengini doğru yazıp nedenini açıklamayan 2 puan; yalnız bir tüpü doğru açıklayan 1 puan alır.")])
 
 # O2
-CIZ["P43"]=tbl(["Tüp","İçindekiler (eşit miktarlarda)","20 dakika sonra iyot eklenince"],[["1","Ekmek suyu + tükürük","Sarımsı kahverengi (iyodun rengi)"],
- ["2","Ekmek suyu + saf su","Koyu mavi"],["3","Saf su + tükürük","Sarımsı kahverengi (iyodun rengi)"]],gen=(6.0,1.9),gw=[4,24,26])
-o("deney yorumlama","orta",
-"Nazlı, ekmek suyu ile yaptığı deneyde üç tüpü aynı sıcaklıkta 20 dakika bekletti, sonra her tüpe iyot çözeltisi ekledi. İyot, nişasta varsa koyu mavi renk verir.",
-[("Tüplerden hangi ikisinin sonuçları tükürüğün nişastayı sindirdiğini gösterir? Açıklayınız.","1. ve 2. tüpler. İki tüpte de aynı ekmek suyu vardır; yalnız tükürük farklıdır. Tükürüklü 1. tüpte koyu mavi renk oluşmamış, 2. tüpte oluşmuştur; tükürük nişastayı sindirmiştir.",4,
-  "Doğru tüpleri seçip renk farkıyla gerekçelendirmeyen 2 puan; yalnız 1. tüpü yorumlayan 1 puan alır."),
- ("3. tüp deneye neden eklenmiş olabilir?","Tükürüğün kendisinin iyotla koyu mavi renk vermediğini, yani 1. tüpteki sonucun tükürüğün renginden kaynaklanmadığını göstermek için.",3,
-  "'Karşılaştırma için' deyip neyin kontrol edildiğini açıklamayan 1 puan alır."),
- ("Yutulan ekmekteki nişastanın kimyasal sindirimi sindirim kanalının hangi organında tamamlanır? Hangi salgı bu sindirime katılır?","İnce bağırsakta tamamlanır; pankreas öz suyu (ve bağırsak öz suyu) bu sindirime katılır.",3,
-  "Organı doğru yazıp salgıyı yazmayan 2 puan; organı mide yazan 0 puan alır.")])
+CIZ["P64"]=uc_tup()
+o(tip='deney yorumlama',
+  z='orta',
+  k='Nazlı, eşit kütlede üç yumurta akı küpünü üç ayrı tüpe koydu ve tüpleri vücut sıcaklığında tuttu. K tüpünde mide öz suyu var ve tüp sürekli çalkalanıyor; L tüpünde mide öz suyu var ama tüp hareketsiz; M tüpünde yalnız su var ve tüp çalkalanıyor. Küplerin kütlesini her saat ölçüp sonuçları grafiğe aktardı.',
+  p=[('Çalkalamanın etkisini gösteren iki tüpü, grafikten değer kullanarak belirleyiniz.', "K ve L tüpleri. İkisinde de mide öz suyu vardır, yalnız çalkalama farklıdır. 3 saat sonunda K'de 1 g, L'de 5 g yumurta akı kalmıştır.", 3, "Tüpleri doğru seçip grafikten değer yazmayan 2 puan; yalnız 'çalkalanan hızlıdır' diyen 1 puan alır."), ('Mide öz suyunun yumurta akına etkisini, K ve M tüplerini karşılaştırarak açıklayınız.', "İki tüp de çalkalanmıştır. Öz suyu bulunan K'de kütle 10 g'dan 1 g'a, yalnız su bulunan M'de 10 g'dan 9 g'a inmiştir. Mide öz suyu yumurta akındaki proteinleri kimyasal olarak sindirmiştir.", 4, "Değerleri doğru karşılaştırıp kimyasal sindirimi belirtmeyen 2 puan; 'öz su eritti' diyip değer kullanmayan 1 puan alır."), ('Bu sonuçlardan yararlanarak midede fiziksel ve kimyasal sindirimin birlikte gerçekleşmesinin yararını açıklayınız.', 'Mide kasları, çalkalama gibi besini öz suyla karıştırır. Öz su besinin her yerine ulaşınca proteinler daha kısa sürede sindirilir; en hızlı azalma ikisinin birlikte olduğu K tüpündedir.', 3, "Yalnız 'sindirim hızlanır' diyip kas hareketiyle öz suyun ilişkisini kurmayan 1 puan; ilişkiyi kurup grafikle desteklemeyen 2 puan alır.")],
+  g='P64')
 
 # O3
 GEM["P44"]=("""A student's model of the human digestive system made from coloured modelling clay on a white cardboard sheet, front view, simple and tidy, like a school project. A narrow red clay tube goes down from a clay mouth to a pink J-shaped clay stomach; a long thin yellow clay rope is coiled tightly in the middle (small intestine); a thicker brown clay rope frames the coils on three sides (large intestine); a large dark-red clay liver sits at the upper left, above the stomach; a slim light-orange clay pancreas lies just below the stomach. Five small solid dark-grey geometric markers with thin leader lines: a star on the red tube, a triangle on the pink stomach, a circle on the dark-red liver, a square on the light-orange pancreas, a diamond on the thin coiled yellow rope. No text, letters or numbers.""",[])
@@ -743,7 +806,7 @@ o("model-benzetme","kolay",
 "Rüzgar, oyun hamurundan bir sindirim sistemi modeli yaptı. Modeldeki beş yapı geometrik işaretlerle gösterilmiştir.",
 [("Yıldız, üçgen ve baklava ile gösterilen yapıların adlarını ve her birinde gerçekleşen bir olayı yazınız.","Yıldız: yemek borusu, lokmayı kas hareketleriyle mideye iletir. Üçgen: mide, besini karıştırır ve proteinlerin kimyasal sindirimini başlatır. Baklava: ince bağırsak, kimyasal sindirim tamamlanır ve sindirilmiş besinler emilir.",5,
   "Üç yapının adını doğru yazıp görevlerden yalnız birini doğru açıklayan 3 puan; yalnız adları doğru yazan 2 puan alır."),
- ("Daire ve kare ile gösterilen yapıları diğer üç yapıdan ayıran özellik nedir? Bu yapıların sindirime katkısını yazınız.","Daire (karaciğer) ve kare (pankreas) yardımcı organlardır; besinler içlerinden geçmez. Karaciğer safra üretir; safra yağları küçük damlacıklara ayırır. Pankreas, ince bağırsağa dökülen ve kimyasal sindirime katılan pankreas öz suyunu üretir.",5,
+ ("Daire ve kare ile gösterilen yapıları diğer üç yapıdan ayıran özelliği belirtiniz ve bu yapıların sindirime katkısını yazınız.","Daire (karaciğer) ve kare (pankreas) yardımcı organlardır; besinler içlerinden geçmez. Karaciğer safra üretir; safra yağları küçük damlacıklara ayırır. Pankreas, ince bağırsağa dökülen ve kimyasal sindirime katılan pankreas öz suyunu üretir.",5,
   "Besinlerin bu organlardan geçmediğini belirtip yalnız bir organın katkısını açıklayan 3 puan; safrayı enzim olarak açıklayan cevap en fazla 2 puan alır.")])
 
 # O4
@@ -752,9 +815,9 @@ o("süreç açıklama","orta",
 "Tolga, bir lokmanın vücuttaki yolunu akış şemasıyla gösterdi; bazı yapıların adlarını harflerle gizledi. Turuncu kutudaki salgılar kesikli okla gösterilen bölüme dökülmektedir.",
 [("K, L, M ve N ile gösterilen yapıların adlarını yazınız.","K: yutak, L: yemek borusu, M: ince bağırsak, N: kalın bağırsak.",4,
   "Bağırsakların sırasını ters yazan, diğerlerini doğru yazan 2 puan; yalnız iki harfi doğru yazan 1 puan alır."),
- ("Şemadaki yapılardan hangilerinde kimyasal sindirim gerçekleşir? Her biri için sindirimi başlayan ya da tamamlanan besin türünü yazınız.","Ağız: karbonhidratların (nişastanın) kimyasal sindirimi başlar. Mide: proteinlerin kimyasal sindirimi başlar. M (ince bağırsak): yağların sindirimi başlar, bütün besinlerin kimyasal sindirimi tamamlanır.",4,
+ ("Şemada kimyasal sindirimin gerçekleştiği yapıları, sindirimi orada başlayan ya da tamamlanan besin türleriyle birlikte yazınız.","Ağız: karbonhidratların (nişastanın) kimyasal sindirimi başlar. Mide: proteinlerin kimyasal sindirimi başlar. M (ince bağırsak): yağların sindirimi başlar, bütün besinlerin kimyasal sindirimi tamamlanır.",4,
   "Üç organı doğru seçip besin türlerinden birini eksik ya da yanlış yazan 3 puan; yalnız organları doğru seçen 2 puan alır."),
- ("Karaciğer ve pankreas salgılarının M bölümüne dökülmesinin nedeni nedir?","Besinlerin kimyasal sindirimi ince bağırsakta tamamlanır; pankreas öz suyu kimyasal sindirime, safra yağların fiziksel sindirimine burada katılır.",2,
+ ("Karaciğer ve pankreas salgılarının M bölümüne dökülmesinin nedenini açıklayınız.","Besinlerin kimyasal sindirimi ince bağırsakta tamamlanır; pankreas öz suyu kimyasal sindirime, safra yağların fiziksel sindirimine burada katılır.",2,
   "Yalnız 'sindirime yardım eder' diyen 1 puan alır.")])
 
 # O5
@@ -762,7 +825,7 @@ o("neden-sonuç","kolay",
 "Ali Dede'nin birkaç azı dişi eksik olduğu için yemeklerini iyi çiğneyemeden yutuyor. Son zamanlarda yemekten sonra midesinde ağırlık hissettiğini söylüyor.",
 [("Dişlerin sindirimdeki görevini ve bu görevin hangi sindirim türüne girdiğini yazınız.","Dişler besinleri kesip parçalar ve ezip öğütür; besinin yapısı değişmediği için bu fiziksel sindirimdir.",3,
   "Görevi doğru yazıp sindirim türünü yazmayan ya da kimyasal diyen 1 puan alır."),
- ("Besinlerin iyi çiğnenmemesi midedeki sindirimi nasıl etkiler? Açıklayınız.","Büyük parçaların sindirim sıvılarıyla temas eden yüzeyi küçüktür; mide öz suyu besinlere daha yavaş etki eder, mide kasları daha uzun çalışır ve besin midede daha uzun kalır.",4,
+ ("Besinlerin iyi çiğnenmemesinin midedeki sindirimi nasıl etkileyeceğini açıklayınız.","Büyük parçaların sindirim sıvılarıyla temas eden yüzeyi küçüktür; mide öz suyu besinlere daha yavaş etki eder, mide kasları daha uzun çalışır ve besin midede daha uzun kalır.",4,
   "Yüzey ya da sindirimin yavaşlaması fikrinden yalnız birini yazan 2 puan alır."),
  ("Ali Dede'ye sindirimini kolaylaştırmak için iki öneri yazınız.","Diş hekimine gidip eksik dişlerini tamamlatmak; besinleri küçük parçalar hâlinde ve yavaş yemek; yumuşak besinleri tercih etmek.",3,
   "Tek bir uygun öneri yazan 2 puan alır; sindirimle ilgisi olmayan öneri puan almaz.")])
@@ -771,20 +834,20 @@ o("neden-sonuç","kolay",
 CIZ["P46"]=cubuk2(["Mide","İnce bağırsak","Kalın bağırsak"],[3,5,20],"Besinin kaldığı süre (saat)",birim=" sa",renk="#8d6e63",gen=(5.0,2.9))
 o("veri yorumlama","orta",
 "Hande, bir öğün yemeğin mide ve bağırsaklarda kaldığı ortalama süreleri bir sağlık kaynağından bulup sütun grafiğine aktardı.",
-[("Grafiğe göre besin en uzun süre hangi organda kalmaktadır? Bu organda gerçekleşen olayı yazınız.","Kalın bağırsakta (20 saat). Kalın bağırsakta sindirilemeyen artıklardaki su ve mineraller emilir, artıklar katılaşır.",3,
+[("Grafiğe göre besinin en uzun süre kaldığı organı ve bu organda gerçekleşen olayı yazınız.","Kalın bağırsakta (20 saat). Kalın bağırsakta sindirilemeyen artıklardaki su ve mineraller emilir, artıklar katılaşır.",3,
   "Organı doğru bulup olayı 'sindirim' olarak yazan 1 puan alır."),
  ("Besinin ince bağırsakta 5 saat kalmasını, ince bağırsağın görevleriyle ilişkilendiriniz.","İnce bağırsakta karbonhidrat, protein ve yağların kimyasal sindirimi tamamlanır ve sindirilmiş besinler emilir. Bu olayların tamamlanması için besinin bir süre bağırsakta kalması gerekir.",4,
   "Sindirimin tamamlanmasından ya da emilimden yalnız birini yazan 2 puan alır."),
- ("Hande, grafiğe ağız ve yemek borusunu da eklemek istiyor. Bu iki organın sütunu grafikte nasıl görünür? Neden?","Çok kısa, neredeyse görünmez olur; besin ağızda yalnız birkaç saniye ile dakikalar arası, yemek borusunda yaklaşık 10 saniye kalır.",3,
+ ("Hande, grafiğe ağız ve yemek borusunu da eklemek istiyor. Bu iki sütunun grafikte nasıl görüneceğini nedeniyle yazınız.","Çok kısa, neredeyse görünmez olur; besin ağızda yalnız birkaç saniye ile dakikalar arası, yemek borusunda yaklaşık 10 saniye kalır.",3,
   "'Kısa olur' deyip gerekçe yazmayan 1 puan alır.")])
 
 # O7
 GEM["P47"]=("""A tidy classroom table with materials for a model experiment, seen from the front: three strips of material of exactly the same length and width laid side by side — a smooth clear plastic strip, a flat thin cotton cloth strip, and a thick looped terry-towel strip; three identical clear glass bowls each filled with the same amount of water; a plastic measuring cylinder; a kitchen timer; a pair of tweezers. No text, letters or numbers on any object.""",[])
 o("deney tasarımı","zor",
-"Sarp, 'İnce bağırsağın iç yüzeyindeki çok sayıda çıkıntı, emilimi artırır.' fikrini bir modelle sınamak istiyor. Kullanabileceği malzemeler fotoğraflandı: aynı boyutta plastik şerit, düz bez ve ilmekli havlu, eşit miktarda su bulunan üç kap, ölçü silindiri ve zamanlayıcı.",
-[("Modelde emilimin ölçüsü olarak neyi ölçebilirsiniz? Bağımsız ve bağımlı değişkeni yazınız.","Şeritlerin tuttuğu (emdiği) su miktarı ölçülür. Bağımsız değişken: şeridin yüzey yapısı (düz ya da ilmekli). Bağımlı değişken: şeridin tuttuğu su miktarı.",4,
+"Sarp, 'İnce bağırsağın iç yüzeyindeki çok sayıda çıkıntı, emilimi artırır.' fikrini bir modelle sınamak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir: aynı boyutta plastik şerit, düz bez ve ilmekli havlu, eşit miktarda su bulunan üç kap, ölçü silindiri ve zamanlayıcı.",
+[("Modelde emilimin ölçüsü olacak niceliği belirleyiniz ve deneyin bağımsız ile bağımlı değişkenini yazınız.","Şeritlerin tuttuğu (emdiği) su miktarı ölçülür. Bağımsız değişken: şeridin yüzey yapısı (düz ya da ilmekli). Bağımlı değişken: şeridin tuttuğu su miktarı.",4,
   "Ölçülecek niceliği doğru yazıp değişkenlerden birini yanlış yazan 2 puan alır."),
- ("Deneyin adımlarını yazınız. Hangi değişkenleri sabit tutacağınızı belirtiniz.","1) Şeritleri eşit miktarda su bulunan kaplara aynı anda batırmak. 2) Zamanlayıcıyla aynı süre (örneğin 1 dakika) bekletmek. 3) Şeritleri çıkarıp kaplarda kalan suyu ölçü silindiriyle ölçmek. 4) Tutulan suyu başlangıçtaki sudan çıkarak hesaplamak. Sabit: şerit boyutu, su miktarı, bekletme süresi.",4,
+ ("Deneyin adımlarını, sabit tutulan değişkenleri de belirterek yazınız.","1) Şeritleri eşit miktarda su bulunan kaplara aynı anda batırmak. 2) Zamanlayıcıyla aynı süre (örneğin 1 dakika) bekletmek. 3) Şeritleri çıkarıp kaplarda kalan suyu ölçü silindiriyle ölçmek. 4) Tutulan suyu başlangıçtaki sudan çıkararak hesaplamak. Sabit: şerit boyutu, su miktarı, bekletme süresi.",4,
   "Adımları yazıp sabit değişkenlerden yalnız birini yazan 3 puan; ölçüm adımı olmayan plan 1 puan alır."),
  ("Modelin ince bağırsağı temsil etmekteki bir sınırlılığını yazınız.","Havlu suyu yalnız tutar; ince bağırsaktaki gibi sindirilmiş besinleri kana aktarmaz. Ayrıca bağırsak çıkıntılarının içindeki kılcal damarlar modelde yoktur.",2,
   "Sınırlılığı yazıp ince bağırsakla karşılaştırmayan 1 puan alır.")])
@@ -805,9 +868,9 @@ o("süreç açıklama","orta",
 "Fen kitabındaki şema, yutma sırasında lokmanın ağızdan yemek borusuna geçişini göstermektedir. Şemadaki üç yapı geometrik işaretlerle gösterilmiştir.",
 [("Yıldız, üçgen ve daire ile gösterilen yapıların adlarını yazınız.","Yıldız: dil, üçgen: yutak, daire: yemek borusu.",3,
   "İki yapıyı doğru adlandıran 2 puan, bir yapıyı doğru adlandıran 1 puan alır."),
- ("Dilin lokma oluşumundaki görevini yazınız. Bu görev hangi sindirim türüne katkı sağlar?","Dil besini tükürükle karıştırır, lokma hâline getirir ve yutağa doğru iter. Besinin yapısı değişmediği için fiziksel sindirime katkı sağlar.",3,
+ ("Dilin lokma oluşumundaki görevini ve bu görevin hangi sindirim türüne katkı sağladığını yazınız.","Dil besini tükürükle karıştırır, lokma hâline getirir ve yutağa doğru iter. Besinin yapısı değişmediği için fiziksel sindirime katkı sağlar.",3,
   "Görevi doğru yazıp sindirim türünü kimyasal olarak belirten 1 puan alır."),
- ("Lokma daireyle gösterilen yapıda mideye nasıl ilerler? Bu yapıda kimyasal sindirim olur mu? Açıklayınız.","Yemek borusunun kasları lokmanın arkasında sırayla kasılıp önünde gevşeyerek lokmayı mideye iter. Yemek borusunda sindirim olmaz; yalnız iletim gerçekleşir.",4,
+ ("Daireyle gösterilen yapıda lokmanın mideye nasıl ilerlediğini ve burada kimyasal sindirim olup olmadığını açıklayınız.","Yemek borusunun kasları lokmanın arkasında sırayla kasılıp önünde gevşeyerek lokmayı mideye iter. Yemek borusunda sindirim olmaz; yalnız iletim gerçekleşir.",4,
   "İlerlemeyi yer çekimiyle açıklayan 1 puan; kas hareketini yazıp sindirim olmadığını belirtmeyen 3 puan alır.")])
 
 # O10
@@ -820,46 +883,42 @@ o("sınıflandırma","orta",
   "Üç salgıdan ikisini döküldüğü yer ve katkısıyla doğru yazan 4 puan; yalnız döküldükleri yerleri doğru yazan 2 puan alır.")])
 
 # O11
-o("neden-sonuç","zor",
-"Ahmet Bey, çok yağlı bir akşam yemeğinden sonra uzun süre midesinin şiştiğini ve hazımsızlık çektiğini söyledi. Doktoru, safra yolunda daralma olduğunu ve safranın bağırsağa yeterince ulaşamadığını belirledi.",
-[("Safra nerede üretilir, nereye dökülür ve yağların sindirimine nasıl yardım eder?","Safra karaciğerde üretilir (safra kesesinde depolanır) ve ince bağırsağa dökülür. Yağları küçük damlacıklara ayırarak yüzeylerini artırır; bu fiziksel sindirimdir.",4,
-  "Üretildiği ve döküldüğü yeri doğru yazıp etkisini açıklamayan 2 puan; safrayı enzim olarak açıklayan cevap en fazla 2 puan alır."),
- ("Safra bağırsağa yeterince ulaşamazsa yağların kimyasal sindirimi neden yavaşlar? Açıklayınız.","Yağlar büyük damlalar hâlinde kalır; pankreas öz suyundaki enzimlerin etki edeceği yüzey küçülür. Bu nedenle yağların kimyasal sindirimi yavaşlar.",4,
-  "Yağların damlacıklara ayrılamadığını yazıp enzimlerin etki yüzeyiyle ilişkilendirmeyen 2 puan alır."),
- ("Ahmet Bey'e beslenmesiyle ilgili bir öneri yazınız.","Tedavi sürecinde yağlı yemekleri azaltması, az ve sık yemesi.",2,
-  "Sindirimle ilgisi olmayan genel öneri (yalnız 'spor yapsın') 0 puan alır.")])
+o(tip='görüş değerlendirme',
+  z='orta',
+  k="Peynirli ve tereyağlı tost yiyen Ahmet, ekmeği uzun süre çiğneyince ağzında hafif bir tat değişikliği fark ediyor ve 'Tostun kimyasal sindirimi ağzımda bitti.' diyor. Tosttaki ekmek nişasta, peynir protein, tereyağı yağ bakımından zengindir.",
+  p=[('Tosttaki nişasta, protein ve yağın kimyasal sindiriminin başladığı organları yazınız.', 'Nişasta ağızda, protein midede, yağ ince bağırsakta kimyasal olarak sindirilmeye başlar.', 3, 'Her doğru besin-organ eşlemesi 1 puandır.'), ("Ahmet'in görüşünün doğru olup olmadığını iki gerekçeyle değerlendiriniz.", 'Doğru değildir. Ağızda yalnız nişastanın kimyasal sindirimi başlar, tamamlanmaz; protein ve yağın sindirimi ağızda başlamaz. Bütün besinlerin kimyasal sindirimi ince bağırsakta tamamlanır.', 4, "Görüşün yanlış olduğunu tek gerekçeyle açıklayan 2 puan; gerekçesiz 'yanlış' diyen 0 puan alır."), ('Tost sindirilirken içinden besin geçmediği hâlde sindirime yardım eden iki organın katkısını yazınız.', 'Karaciğer, tereyağındaki yağları küçük damlacıklara ayıran safrayı üretir. Pankreas, ince bağırsakta besinlerin kimyasal sindirimine katılan öz suyu üretir.', 3, 'Bir organın katkısını doğru yazan 2 puan; yalnız organ adlarını yazan 1 puan alır.')])
 
 # O12
-GEM["P51"]=("""Three equal panels in one row, each showing the same clear glass jar with a lid, half-filled with water, side view on a white table. Panel 1: a layer of yellow cooking oil floats on top of the water as one smooth, separate layer. Panel 2: the jar has just been shaken; the oil is broken into some large drops that are already rising back to form a layer on top. Panel 3: a few drops of dish soap were added before shaking; the liquid looks evenly cloudy, with the oil spread through the water as countless very tiny droplets and no separate oil layer. No text, letters or numbers; leave an empty band under the panels.""",["1. Su + yağ","2. Su + yağ, çalkalandı","3. Su + yağ + deterjan, çalkalandı"])
+GEM["P51"]=("""Three equal panels in one row, each showing the same clear glass jar with a lid, half-filled with water, side view on a white table. Panel 1: a layer of yellow cooking oil floats on top of the water as one smooth, separate layer. Panel 2: the jar has just been shaken; the oil is broken into some large drops that are already rising back to form a layer on top. Panel 3: a few drops of dish soap were added before shaking; the liquid looks evenly cloudy, with the oil spread through the water as countless very tiny droplets and no separate oil layer. No text, letters or numbers; leave an empty band under the panels.""",["1. Çalkalanmadı","2. Çalkalandı","3. Deterjan + çalkalandı"])
 o("model-benzetme","orta",
-"Fen kulübü, safranın yağlara etkisini modellemek için kavanozlarla bir etkinlik yaptı; modelde bulaşık deterjanı safranın yerine kullanıldı.",
-[("2. ve 3. kavanozdaki gözlemleri karşılaştırınız. Bu fark safranın hangi etkisini modellemektedir?","2. kavanozda yağ büyük damlalara ayrılıp yeniden üstte toplanmıştır; 3. kavanozda deterjan yağı çok küçük damlacıklara ayırmış, yağ su içinde dağılmıştır. Bu, safranın yağları küçük damlacıklara ayırmasını modeller.",4,
+"Fen kulübü, safranın yağlara etkisini modellemek için su ve sıvı yağ koydukları üç kavanozla bir etkinlik yaptı; modelde bulaşık deterjanı safranın yerine kullanıldı.",
+[("2. ve 3. kavanozdaki gözlemleri karşılaştırınız ve farkın safranın hangi etkisini modellediğini yazınız.","2. kavanozda yağ büyük damlalara ayrılıp yeniden üstte toplanmıştır; 3. kavanozda deterjan yağı çok küçük damlacıklara ayırmış, yağ su içinde dağılmıştır. Bu, safranın yağları küçük damlacıklara ayırmasını modeller.",4,
   "Gözlem farkını doğru yazıp safrayla ilişkilendirmeyen 2 puan alır."),
- ("Safranın yaptığı bu değişim fiziksel sindirim mi, kimyasal sindirim mi? Gerekçenizi yazınız.","Fiziksel sindirimdir; yağ yalnız küçük damlacıklara ayrılır, yapısı değişmez ve yeni madde oluşmaz.",3,
+ ("Safranın yaptığı bu değişimin hangi sindirim türü olduğunu gerekçesiyle yazınız.","Fiziksel sindirimdir; yağ yalnız küçük damlacıklara ayrılır, yapısı değişmez ve yeni madde oluşmaz.",3,
   "Doğru türü yazıp gerekçe vermeyen 1 puan alır."),
- ("Yağların küçük damlacıklara ayrılması, ince bağırsakta kimyasal sindirimi nasıl kolaylaştırır?","Damlacıklar küçüldükçe toplam yüzey artar; pankreas öz suyundaki enzimler yağlara daha geniş yüzeyden etki eder ve sindirim hızlanır.",3,
+ ("Yağların küçük damlacıklara ayrılması, ince bağırsakta kimyasal sindirimi nasıl kolaylaştırdığını açıklayınız.","Damlacıklar küçüldükçe toplam yüzey artar; pankreas öz suyundaki enzimler yağlara daha geniş yüzeyden etki eder ve sindirim hızlanır.",3,
   "'Kolaylaştırır' deyip yüzey ya da enzim ilişkisini kurmayan 1 puan alır.")])
 
 # O13
 CIZ["P52"]=coklu(["Ağız","Yemek borusu","Mide","İnce bağırsak (ilk bölüm)","İnce bağırsak (son bölüm)"],[[100,100,100,55,5],[100,100,100,90,60]],["Sağlıklı kişi","Safra yolu tıkalı kişi"],"Sindirim kanalı bölümü","Sindirilmeden kalan yağ (%)",gen=(6.0,3.2))
 o("veri yorumlama","zor",
 "Bir sağlık dergisinde, sağlıklı bir kişi ile safra yolu tıkalı bir kişinin sindirim kanalı boyunca sindirilmeden kalan yağ miktarını karşılaştıran temsilî bir grafik yayımlandı.",
-[("Grafiğe göre yağların kimyasal sindirimi hangi organda başlar? Grafikten kanıt gösteriniz.","İnce bağırsakta başlar; iki kişide de yağ miktarı ağız, yemek borusu ve midede %100'de kalmış, ilk kez ince bağırsakta azalmıştır.",3,
+[("Yağların kimyasal sindiriminin başladığı organı, grafikten kanıt göstererek yazınız.","İnce bağırsakta başlar; iki kişide de yağ miktarı ağız, yemek borusu ve midede %100'de kalmış, ilk kez ince bağırsakta azalmıştır.",3,
   "Organı doğru yazıp grafikten kanıt göstermeyen 1 puan alır."),
- ("İki kişinin ince bağırsağın son bölümündeki değerlerini karşılaştırınız. Farkın nedenini açıklayınız.","Sağlıklı kişide %5, safra yolu tıkalı kişide %60 yağ sindirilmeden kalmıştır. Safra bağırsağa ulaşmadığı için yağlar küçük damlacıklara ayrılamamış, enzimlerin etki yüzeyi küçük kalmış ve yağlar daha az sindirilmiştir.",5,
+ ("İki kişinin ince bağırsağın son bölümündeki değerlerini karşılaştırınız ve farkın nedenini açıklayınız.","Sağlıklı kişide %5, safra yolu tıkalı kişide %60 yağ sindirilmeden kalmıştır. Safra bağırsağa ulaşmadığı için yağlar küçük damlacıklara ayrılamamış, enzimlerin etki yüzeyi küçük kalmış ve yağlar daha az sindirilmiştir.",5,
   "Değerleri doğru karşılaştırıp nedeni yalnız 'safra yok' diye açıklayan 3 puan; safrayı yağları kimyasal sindiren madde olarak açıklayan cevap en fazla 2 puan alır."),
- ("Safra yolu tıkalı kişide yağların bir kısmı yine de sindirilmiştir. Bunu hangi salgı sağlamış olabilir?","Pankreas öz suyu; içerdiği enzimler yağları, damlacıklar büyük olsa da bir ölçüde sindirebilir.",2,
+ ("Safra yolu tıkalı kişide yağların bir kısmı yine de sindirilmiştir. Bunu sağlayan salgıyı gerekçesiyle yazınız.","Pankreas öz suyu; içerdiği enzimler yağları, damlacıklar büyük olsa da bir ölçüde sindirebilir.",2,
   "Salgıyı 'safra' olarak yazan 0 puan alır.")])
 
 # O14
 GEM["P53"]=("""A kitchen table with materials for a simple experiment, seen from the front: two identical round plain crackers on a small plate; a stone mortar and pestle; two identical clear glass cups each filled with the same amount of water; a digital kitchen stopwatch with a blank display; a teaspoon. No text, letters or numbers on any object.""",[])
 o("deney tasarımı","zor",
-"Ümran, 'Besinlerin dişlerle küçük parçalara ayrılması, sindirim sıvılarının besinlere etki etmesini hızlandırır.' hipotezini bir modelle sınamak istiyor. Kullanabileceği malzemeler fotoğraflandı: iki özdeş kraker, havan, eşit miktarda su bulunan iki bardak ve kronometre. Modelde su, sindirim sıvısının; krakerin suda dağılması ise sindirimin yerine kullanılacak.",
+"Ümran, 'Besinlerin dişlerle küçük parçalara ayrılması, sindirim sıvılarının besinlere etki etmesini hızlandırır.' hipotezini bir modelle sınamak istiyor. Kullanabileceği malzemeler görselde gösterilmiştir: iki özdeş kraker, havan, eşit miktarda su bulunan iki bardak ve kronometre. Modelde su, sindirim sıvısının; krakerin suda dağılması ise sindirimin yerine kullanılacak.",
 [("Deneyin bağımsız ve bağımlı değişkenini yazınız.","Bağımsız değişken: krakerin parçalanma durumu (bütün ya da havanda ezilmiş). Bağımlı değişken: krakerin suda tamamen dağılma süresi.",3,
   "İki değişkenden yalnız birini doğru yazan 1 puan; ikisini yer değiştirerek yazan 0 puan alır."),
- ("Fotoğraftaki malzemelerle deneyin adımlarını yazınız.","1) Krakerlerden birini havanda ezmek, diğerini bütün bırakmak. 2) İkisini aynı anda eşit miktarda su bulunan bardaklara koymak. 3) Kronometreyle her birinin suda tamamen dağılma süresini ölçmek. 4) Deneyi birkaç kez tekrarlayıp sonuçları tabloya yazmak.",4,
+ ("Görseldeki malzemelerle deneyin adımlarını yazınız.","1) Krakerlerden birini havanda ezmek, diğerini bütün bırakmak. 2) İkisini aynı anda eşit miktarda su bulunan bardaklara koymak. 3) Kronometreyle her birinin suda tamamen dağılma süresini ölçmek. 4) Deneyi birkaç kez tekrarlayıp sonuçları tabloya yazmak.",4,
   "Ezme, aynı anda koyma ve süre ölçme adımlarını yazıp tekrar ya da kayıt adımı olmayan plan 3 puan; süre ölçülmeyen plan 1 puan alır."),
- ("Hipotez doğruysa hangi sonucu beklersiniz? Bu sonucu dişlerin görevleriyle ilişkilendiriniz.","Ezilmiş kraker daha kısa sürede dağılır. Dişler besini parçalayarak sindirim sıvılarının etki ettiği yüzeyi artırır; bu da kimyasal sindirimi hızlandırır.",3,
+ ("Hipotez doğruysa beklenen sonucu yazınız ve bu sonucu dişlerin görevleriyle ilişkilendiriniz.","Ezilmiş kraker daha kısa sürede dağılır. Dişler besini parçalayarak sindirim sıvılarının etki ettiği yüzeyi artırır; bu da kimyasal sindirimi hızlandırır.",3,
   "Beklenen sonucu yazıp dişlerle ilişkilendirmeyen 1 puan alır.")])
 
 # O15
@@ -868,9 +927,9 @@ CIZ["P54"]=tbl(["Özellik","Mide","İnce bağırsak","Kalın bağırsak"],[["Fiz
  ["Besinin kaldığı süre","2-4 saat","3-5 saat","10-30 saat"]],gen=(6.0,2.4),gw=[13,17,20,13])
 o("karşılaştırma","zor",
 "Feyza, üç organı karşılaştırmak için kaynaklardan bulduğu bilgilerle bir tablo hazırladı.",
-[("Tabloya göre üç organdan hangisinin görevleri diğer ikisinden en çok farklıdır? Gerekçesiyle yazınız.","Kalın bağırsak; mide ve ince bağırsakta hem fiziksel hem kimyasal sindirim olur, kalın bağırsakta sindirim olmaz, yalnız su ve mineraller emilir.",3,
+[("Tabloya göre görevleri diğer ikisinden en çok farklı olan organı gerekçesiyle yazınız.","Kalın bağırsak; mide ve ince bağırsakta hem fiziksel hem kimyasal sindirim olur, kalın bağırsakta sindirim olmaz, yalnız su ve mineraller emilir.",3,
   "Kalın bağırsağı seçip gerekçede sindirim olmamasına değinmeyen 1 puan alır."),
- ("İnce bağırsağı 'sindirimin ve emilimin merkezi' olarak tanımlayan bir öğrenciye katılır mısınız? Tablodan iki kanıtla açıklayınız.","Katılırım. İnce bağırsakta tüm besinlerin kimyasal sindirimi tamamlanır ve sindirilmiş besinler emilir; ayrıca safra ile fiziksel sindirim de burada gerçekleşir.",4,
+ ("İnce bağırsağı 'sindirimin ve emilimin merkezi' olarak tanımlayan bir öğrencinin görüşünü tablodan iki kanıtla değerlendiriniz.","Katılırım. İnce bağırsakta tüm besinlerin kimyasal sindirimi tamamlanır ve sindirilmiş besinler emilir; ayrıca safra ile fiziksel sindirim de burada gerçekleşir.",4,
   "Katılıp yalnız bir kanıt gösteren 2 puan alır; kanıt göstermeyen cevap 0 puan alır."),
- ("Midede emilimin yok denecek kadar az olması, midenin görevleriyle nasıl açıklanır?","Midede besinler henüz tam sindirilmemiştir; mide besini karıştırıp proteinlerin sindirimini başlatır. Emilim, sindirim tamamlandıktan sonra ince bağırsakta gerçekleşir.",3,
+ ("Midede emilimin yok denecek kadar az olması, midenin görevleriyle ilişkilendirerek açıklayınız.","Midede besinler henüz tam sindirilmemiştir; mide besini karıştırıp proteinlerin sindirimini başlatır. Emilim, sindirim tamamlandıktan sonra ince bağırsakta gerçekleşir.",3,
   "Yalnız 'sindirim bitmemiştir' diyen 1 puan alır.")])

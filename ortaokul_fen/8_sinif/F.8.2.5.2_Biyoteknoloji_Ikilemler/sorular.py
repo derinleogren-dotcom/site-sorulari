@@ -251,13 +251,18 @@ CIZ["P09"]=agac(["Gen aktarılmış bir bitkinin poleni, akraba yabani bitkileri
                  "Gen tedavisinin riskleri tamamen ortadan kalkmıştır.","Klonlanmış hayvanlardan oluşan bir sürüde genetik çeşitlilik azdır.",
                  "Biyoteknoloji ürünlerinin uzun süreli etkileri araştırılmaya devam etmektedir.","Klonlanan bir kişi, kopyalandığı kişinin anılarını taşır.",
                  "Yerel tohumların saklanması biyolojik çeşitliliği korur."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Okan Bey, biyoteknolojinin yararlı ve zararlı yönleriyle ilgili öğrenmeleri yoklamak için bir tanılayıcı dallanmış ağaç hazırlamıştır. Öğrenciler ilk ifadeden başlayarak her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirip bir çıkışa ulaşacaktır.\n\n**İfadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["3","4","1","7"],
-[None,"Uzun süreli etkilerin araştırıldığını belirten ifade yanlış sayılmıştır; bu ifade doğrudur.",
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P09",kurgu="KG8",
+ k="Televizyondaki \"Bilim Masası\" programında izleyiciler, biyoteknolojiyle ilgili bir şemayı telefonlarından dolduruyor. Her ifadede doğruya D, yanlışa Y ile yanıt veriliyor; çekiliş hakkı yalnız hatasız yolun sonunda kazanılıyor.\n\n**Çekiliş hakkı kazanan izleyiciler hangi çıkıştadır?**",
+ s=["3",
+ "4",
+ "1",
+ "7"],
+ cel=[None,
+ "Uzun süreli etkilerin araştırıldığını belirten ifade yanlış sayılmıştır; bu ifade doğrudur.",
  "Besinlerle alınan genlerin insanın genlerine eklendiği sanılmıştır; besinlerdeki DNA sindirilir, bu ifade yanlıştır.",
  "İlk ifade yanlış sayılmıştır; polen akraba yabani bitkileri dölleyebilir, bu yüzden ilk ifade doğrudur."],
-"İlk ifade doğrudur (D): Polen akraba yabani bitkileri dölleyebilir. Öğrenci \"Besinlerle alınan genler, insanın vücut hücrelerinin genlerine eklenir.\" ifadesine gider; bu yanlıştır (Y), çünkü besinlerdeki DNA sindirilir. Ardından \"Biyoteknoloji ürünlerinin uzun süreli etkileri araştırılmaya devam etmektedir.\" ifadesine ulaşır; bu doğrudur (D) ve öğrenci 3. çıkışa varır. 1. çıkışa ulaşan öğrenci, besinlerle alınan genlerin insanın genlerine eklendiği yanılgısını taşıyor olabilir.","P09")
+ coz="İlk ifade doğrudur (D): Polen akraba yabani bitkileri dölleyebilir. Öğrenci \"Besinlerle alınan genler, insanın vücut hücrelerinin genlerine eklenir.\" ifadesine gider; bu yanlıştır (Y), çünkü besinlerdeki DNA sindirilir. Ardından \"Biyoteknoloji ürünlerinin uzun süreli etkileri araştırılmaya devam etmektedir.\" ifadesine ulaşır; bu doğrudur (D) ve öğrenci 3. çıkışa varır. 1. çıkışa ulaşan öğrenci, besinlerle alınan genlerin insanın genlerine eklendiği yanılgısını taşıyor olabilir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 10
 CIZ["P10"]=dy_tablo(["Biyoteknoloji uygulamalarının yararları ve olası zararları birlikte değerlendirilmelidir.","Bir ürünün doğal olmaması, onun zararlı olduğunu tek başına kanıtlar.",
                      "Gen aktarılmış ürünlerin etiketlenmesi tüketicinin seçim hakkıyla ilgilidir.","Kişilerin genetik test sonuçlarının gizli tutulması tartışılan konulardandır.",
@@ -284,7 +289,7 @@ q("olumsuz_kok","bağlam","kolay",
 CIZ["P12"]=cubuk2(["Atölyeden önce","Atölyeden sonra"],[[40,70],[60,55],[100,75]],["Yararlı buluyorum","Zararlı buluyorum","Kararsızım"],"Öğrenci sayısı",ylim=(0,120),gen=(5.4,3),leg="upper right")
 q("veri_yorumlama","grafikli","kolay",
 "Bir ortaokulda 200 öğrenciye \"Gen aktarılmış ürünler hakkında ne düşünüyorsunuz?\" sorusu soruluyor. Ardından öğrencilere biyoteknoloji atölyesi düzenleniyor ve aynı soru aynı öğrencilere yeniden soruluyor.\n\n**Grafikteki anket sonuçlarına göre hangi yargıya ulaşılabilir?**",
-["Atölyeden sonra kararsız öğrenci sayısı azalmış, ürünleri yararlı bulan öğrenci sayısı artmıştır.",
+["Atölyeden sonra kararsızlar azalmış, ürünleri yararlı bulanlar artmıştır.",
  "Atölyeden sonra bütün öğrencilerin görüşü değişmiştir.",
  "Atölyeden sonra öğrencilerin çoğu ürünleri zararlı bulmuştur.",
  "Anket, gen aktarılmış ürünlerin zararsız olduğunu kanıtlamıştır."],
@@ -334,15 +339,16 @@ q("karar_tasarim","görselli","orta",
 # 17
 GEM["P17"]=("""Simple, clean illustration: a row of five identical brass padlocks hanging side by side on a metal bar, all the same shape, size and keyhole. In front of them, a single brass key is shown inserted into the first padlock, which is open; the other four padlocks are also drawn open (shackles lifted), suggesting the same key opens all of them. Below, separated by a thin gap, a second row of five padlocks of clearly different shapes, colours and keyhole designs; the same key is held next to them but only one of them is open, the other four remain locked. Plain light background. No text, no numbers, no people.""",["1. sıra","2. sıra"])
 q("model_benzetme","görselli","kolay",
-"Biyoloji öğretmeni Saadet Hanım, klonlanmış hayvanlardan oluşan bir sürüyü fotoğraftaki asma kilitlere benzetiyor: \"Hastalık etkeni bir anahtar gibidir. 1. sıradaki kilitlerin hepsi aynı olduğu için tek bir anahtar hepsini açar.\"\n\n**Öğretmenin benzetmesi, klon sürüleriyle ilgili hangi durumu açıklamaktadır?**",
-["Genetik olarak aynı hayvanlardan biri bir hastalığa yakalanabiliyorsa hepsi yakalanabilir.",
- "Klonlanmış hayvanlar hastalıklara karşı normal hayvanlardan her zaman daha dayanıklıdır.",
- "Klonlanmış hayvanlar hiçbir hastalığa yakalanmaz.",
- "Genetik çeşitliliği yüksek bir sürüde bütün hayvanlar aynı anda hastalanır."],
-[None,"Benzetmede tek anahtarın bütün kilitleri açması anlatılmaktadır; bu, dayanıklılığı değil ortak zayıflığı gösterir.",
- "1. sıradaki kilitlerin hepsi açılmıştır; klonların hastalığa yakalanmadığı söylenemez.",
- "Farklı kilitlerden oluşan 2. sırada anahtar yalnız bir kilidi açmıştır; çeşitli sürüde hepsi aynı anda hastalanmaz."],
-"Benzetmede aynı kilitler genetik olarak aynı hayvanları, anahtar ise hastalık etkenini temsil eder. Klonlar genetik olarak aynı olduğu için bir hastalık etkeni birini etkileyebiliyorsa hepsini etkileyebilir. 2. sıradaki farklı kilitler ise genetik çeşitliliği olan bir sürüyü temsil eder; orada bazı bireyler hastalığa dayanıklı olabilir.","P17")
+"Biyoloji öğretmeni Saadet Hanım, klonlanmış ineklerden oluşan bir sürüyü 1. sıradaki asma kilitlere, bir hastalık etkenini de anahtara benzetiyor. Çiftçi, sürüyü bu hastalığa karşı daha güvenli kılmak için klonlardan bazılarını satıp yerine farklı ana babadan doğmuş inekler almayı düşünüyor.\n\n**Çiftçinin düşüncesi kilit modelinde hangi değişiklikle gösterilir?**",
+["1. sıradaki bazı kilitlerin yerine farklı kilitler asılmasıyla",
+ "1. sıraya aynı kilitten beş tane daha asılmasıyla",
+ "Aynı kilitleri açan anahtarlardan daha çok yapılmasıyla",
+ "1. sıradaki kilitlerin birbirinden uzağa asılmasıyla"],
+[None,"Aynı kilitten eklemek sürüyü yine klonlarla büyütür; aynı anahtar yeni kilitlerin hepsini de açar.",
+ "Anahtar hastalık etkenini temsil eder; anahtar sayısı artarsa hastalık etkeni çoğalır, sürü değişmez.",
+ "Kilitlerin uzaklaşması genetik yapıyı değiştirmez; kilitler aynı kaldıkça tek anahtar hepsini açar."],
+"Görselde aynı kilitlerin hepsini tek anahtar açmış, farklı kilitlerin bulunduğu sırada ise yalnız biri açılmıştır. Farklı ana babadan doğan inekler genetik olarak farklıdır; modelde bunlar farklı kilitlerdir. Sürüde çeşitlilik artınca bir hastalık etkeni bütün inekleri birden etkileyemez. B seçeneği sürüyü büyütür ama genetik çeşitliliği artırmaz.","P17",
+kurgu="KG7",islev="Öğrenci bir anahtarın aynı ve farklı kilitlerden kaçını açtığı bilgisini yalnız görselden alır.")
 # 18
 q("neden_sonuc","bağlam","kolay",
 "Günümüzde pek çok bölgede yalnız birkaç yüksek verimli buğday çeşidi ekilmekte, eskiden yetiştirilen yerel çeşitler tarlalardan kaybolmaktadır. Türkiye'de bu yerel çeşitlerin tohumları, özel sıcaklık ve nem koşullarındaki tohum gen bankalarında saklanıyor.\n\n**Yerel çeşitlerin tohumlarının saklanmasının en önemli nedeni hangisidir?**",
@@ -369,7 +375,7 @@ q("hata_bulma","bağlam","zor",
 CIZ["P20"]=cubuk2(["Normal mısır\npoleni","Gen aktarılmış\nmısır poleni","Polensiz\nşeker şurubu","Şurup +\nböcek ilacı"],[[92,91,93,35]],[""],"10 gün sonra yaşayan arı (%)",ylim=(0,110),gen=(5.6,3.1))
 q("deney_yorumlama","grafikli","orta",
 "Bir üniversitede eşit sayıda ve aynı yaştaki bal arıları dört kafese ayrılmıştır. Arılar 10 gün boyunca kafeslere göre farklı besinlerle beslenmiş, diğer bütün koşullar aynı tutulmuştur. 10. günün sonunda yaşayan arıların oranı grafikte gösterilmiştir (temsilî veriler).\n\n**Grafiğe göre bu deneyle ilgili hangi yorum yapılabilir?**",
-["Bu deney koşullarında gen aktarılmış mısır poleni arıların yaşama oranını belirgin biçimde düşürmemiştir.",
+["Bu deneyde gen aktarılmış polen, arıların yaşama oranını belirgin düşürmemiştir.",
  "Gen aktarılmış mısırın arılar dâhil hiçbir canlıya zararı yoktur.",
  "Böcek ilacı, arılar için gen aktarılmış polenden daha az zararlıdır.",
  "Arılar gen aktarılmış mısır polenini yemeyi reddetmiştir."],
@@ -511,17 +517,14 @@ q("deney_yorumlama","tablolu","zor",
 "Tabloda ilaçlanan normal tarlada bitki başına 3, ilaçlanmayan normal tarlada 12, gen aktarılmış mısır tarlasında 11 uğur böceği vardır. Böcek ilacı yararlı uğur böceklerini de azaltmıştır; gen aktarılmış mısır tarlasında ise sayı ilaçlanmayan tarlaya yakındır. Bu sonuç, ilaç kullanımının azalmasının yararlı böcekler açısından bir yarar olabileceğini gösterir; ancak yalnız bir canlı türü sayıldığı için bütün canlılar için genelleme yapılamaz.","P31")
 # 32
 q("olumsuz_kok","bağlam","kolay",
-"Klonlamanın savunucuları, bu yöntemin bazı alanlarda insanlara ve doğaya yarar sağlayabileceğini belirtmektedir. Eleştirenler ise klonlamanın bazı olası zararlarına dikkat çekmektedir.\n\n**Aşağıdakilerden hangisi klonlamanın savunulan yararlarından biri <u>değildir</u>?**",
-["Sürüdeki hayvanlar arasında genetik çeşitliliğin artması",
- "Nesli tükenmekte olan bir türün birey sayısının artırılması",
- "Süt verimi çok yüksek bir ineğin genetik kopyalarının elde edilmesi",
- "İlaç üreten gen aktarılmış bir hayvanın kopyalarının üretilmesi"],
-[None,"Az sayıda bireyi kalan türlerde klonlama, birey sayısını artırmak için savunulan bir yoldur.",
- "Yüksek verimli bir hayvanın aynısını elde etmek, klonlamanın hayvancılıktaki yararlarındandır.",
- "İlaç üreten bir hayvanın kopyalanması, ilacın daha çok üretilmesini sağlar."],
-"Klonlamayla elde edilen bireyler, kopyalanan bireyin genetik olarak aynısıdır. Bu nedenle klonlama sürüdeki genetik çeşitliliği artırmaz, tersine azaltır; bu durum eleştirilerin konusudur. Nesli tükenmekte olan türlerin korunması, yüksek verimli ya da ilaç üreten hayvanların kopyalanması ise klonlamanın savunulan yararlarıdır.")
+"Çok sevdiği yaşlı köpeği Karabaş'ı kaybetmek üzere olan Sinem, onu klonlatmayı düşünüyor. Ailesi, karar vermeden önce klonlamanın sağlayabileceklerini ve sorunlarını bir veteriner hekimle konuşmasını istiyor. Sinem görüşmeye giderken beklentilerini bir kâğıda yazıyor.\n\n**Sinem'in beklentilerinden hangisi gerçekçi <u>değildir</u>?**",
+["Doğacak yavrunun Karabaş'ın öğrendiği komutları bilmesi","Doğacak yavrunun tüy renginin Karabaş'ınkine çok benzemesi","Yavru doğana kadar birçok denemenin başarısız olabilmesi","Yavruyu karnında taşıyacak başka bir köpeğe gerek duyulması"],
+[None,"Klon, Karabaş'ın genetik kopyasıdır; tüy rengi genlerle ilgili olduğu için büyük benzerlik beklenir.",
+ "Klonlamada embriyoların çoğu gelişemez; başarısız denemeler klonlamanın tartışılan bir sorunudur.",
+ "Klon embriyo, bir taşıyıcı annenin rahminde gelişir; bu beklenti yöntemin gereğidir."],
+"Klonlama yalnız genetik yapıyı kopyalar. Komutlar yaşam boyunca öğrenilir, genlerle aktarılmaz; bu yüzden yavru onları bilmez, yeniden eğitilmesi gerekir. Benzer tüy rengi, başarısız denemeler ve taşıyıcı anne ise klonlamanın gerçekleriyle uyumludur. Bu bilgi, evcil hayvan klonlamanın beklenen yararı sağlayıp sağlamayacağı tartışmasında önemlidir.",kurgu="KG3")
 # 33
-GEM["P33"]=("""A television debate studio, front view. Four panelists sit behind a long curved desk, each with a microphone and an identical blank name plate (no writing); behind them a large screen shows an image of a corn cob next to a DNA double helix. A moderator stands at the side holding cue cards. Panelists from left to right: an older farmer in a cap, a young woman scientist in a lab coat, a middle-aged man in a suit, and an elderly woman with glasses. All faces neutral and attentive. Studio lights, soft blue background. No text, no numbers, no logos.""",["K","L","M","N"])
+GEM["P33"]=("""A television debate studio, front view. Four panelists sit behind a long curved desk, each with a microphone and an identical blank name plate (no writing); behind them a large screen shows an image of a corn cob next to a DNA double helix. A moderator stands at the side holding cue cards. Panelists from left to right: an older farmer in a cap, a young woman scientist in a lab coat, a middle-aged man in a suit, and an elderly woman with glasses. All faces neutral and attentive. Studio lights, soft blue background. No text, no numbers, no logos.""",["Sunucu","K","L","M","N"])
 q("gorus_degerlendirme","görselli","kolay",
 "Gen aktarılmış mısırla ilgili bir televizyon tartışmasında dört konuşmacı şunları söylüyor:\n\nK: \"Bu mısır bana doğal gelmiyor, o yüzden kesinlikle zararlıdır.\"\nL: \"On yıllık bir çalışmada bu mısırla beslenen hayvanlarda sağlık sorunu gözlenmedi; ancak insanlar için daha uzun süreli çalışmalar gerekiyor.\"\nM: \"Komşum bu mısırdan yaptığı ekmeği yedikten sonra hastalandı.\"\nN: \"Bu konuda araştırma yapan bütün bilim insanları yanılıyor.\"\n\n**Fotoğraftaki konuşmacılardan hangisinin görüşü bilimsel bir kanıta dayanmaktadır?**",
 ["L","K","M","N"],
@@ -542,7 +545,7 @@ q("hata_bulma","görselli","orta",
 [None,"Başarısız denemelerin hayvan refahı açısından tartışılması klonlamayla ilgilidir; ifade doğru yerdedir.",
  "İki uygulamanın da uzun süreli etkileri araştırılmaktadır; kesişimde olması doğrudur.",
  "Aynı çeşidin geniş alanda ekilmesi de bitkilerde tek tipliğe yol açar; bu kaygı iki uygulamaya da ortaktır."],
-"Gen aktarılmış bitkiler dairesindeki ifadeler (polenle gen geçişi, alerji) yalnız bu uygulamaya özgü kaygılardır. Kesişimdeki tek tiplik ve uzun süreli etkiler iki uygulama için de tartışılır; çok sayıda başarısız deneme ise klonlamaya özgüdür. \"Bitkiye böceklere karşı dayanıklılık kazandırılması\" ise bir kaygı değil, gen aktarımının amacı ve yararıdır; Tuana'nın hatası budur.","P34")
+"Gen aktarılmış bitkiler dairesindeki ifadeler (polenle gen geçişi, alerji) yalnız bu uygulamaya özgü kaygılardır. Kesişimdeki tek tiplik ve uzun süreli etkiler iki uygulama için de tartışılır; çok sayıda başarısız deneme ise klonlamaya özgüdür. \"Bitkiye böceklere karşı dayanıklılık kazandırılması\" ise klonlama dairesine yazılmıştır; oysa bu bir kaygı değil, gen aktarımının amacı ve yararıdır. Bu yüzden iki daireye de yazılmamalıdır.","P34")
 # 35
 GEM["P35"]=("""Close-up illustration of a cotton plant in a field with open white cotton bolls and green bolls. On different parts of the plant, several different small pests are clearly visible and drawn large enough to distinguish: a pinkish caterpillar boring into a green boll; a dense cluster of tiny green aphids on the underside of a leaf; several tiny white flies (whiteflies) on another leaf; a small brown plant bug on a stem. In the background, a farmer with a backpack sprayer stands at the field edge, sprayer lowered, looking at the plants. No text, no numbers, no labels.""",[])
 q("varsayim","görselli","orta",
@@ -557,7 +560,7 @@ q("varsayim","görselli","orta",
 "Fotoğrafta pamuk bitkisinde tırtılın yanında yaprak bitleri, beyaz sinekler ve bir böcek de görülmektedir. Aktarılan gen yalnız tırtıllara karşı koruyucu bir madde ürettirir. Rıza Bey hiç ilaç gerekmeyeceğini düşündüğüne göre, pamuğa zarar veren bütün canlıların bu maddeden etkilendiğini varsaymaktadır. Oysa diğer zararlılarla mücadele gerekebilir.","P35")
 # 36
 q("deney_tasarimi","bağlam","kolay",
-"Bir şirket, gen aktarılarak geliştirdiği domates çeşidinin normal domateslerden daha geç yumuşadığını, böylece daha az domatesin çöpe gittiğini iddia ediyor. Gıda mühendisliği öğrencisi Duygu, bu iddiayı sınamak için iki çeşidin oda sıcaklığında kaç günde yumuşadığını karşılaştıracaktır.\n\n**Duygu'nun deneyinde aşağıdakilerden hangisinin iki çeşit için de aynı tutulması gerekmez?**",
+"Bir şirket, gen aktarılarak geliştirdiği domates çeşidinin normal domateslerden daha geç yumuşadığını, böylece daha az domatesin çöpe gittiğini iddia ediyor. Gıda mühendisliği öğrencisi Duygu, bu iddiayı sınamak için iki çeşidin oda sıcaklığında kaç günde yumuşadığını karşılaştıracaktır.\n\n**Duygu'nun deneyinde aşağıdakilerden hangisinin iki çeşit için de aynı tutulması <u>gerekmez</u>?**",
 ["Domateslerin yumuşadığı gün sayısı","Domateslerin toplandığı olgunluk düzeyi",
  "Domateslerin bekletildiği ortamın sıcaklığı","Her çeşitten kullanılan domates sayısı"],
 [None,"Farklı olgunlukta toplanan domatesler farklı sürede yumuşar; olgunluk aynı tutulmalıdır.",
@@ -592,15 +595,13 @@ CIZ["P39"]=tab(["Uygulama","Kimin kararıyla uygulanır?","Uygulamanın etkileri
    [["Bir hastaya gen tedavisi uygulanması","Hasta ya da velisinin onayıyla","Çoğunlukla yalnız hastaya"],
     ["Açık tarlaya gen aktarılmış bitki ekilmesi","Tarla sahibinin kararıyla","Komşu tarlalara, arılara, yabani bitkilere ve tüketicilere"]],w=[20,18,24])
 q("karsilastirma","tablolu","orta",
-"Bir felsefe ve bilim söyleşisinde konuşmacı, iki biyoteknoloji uygulamasını kararı kimin verdiği ve etkilerin kimlere ulaşabileceği bakımından karşılaştıran bir tablo gösteriyor.\n\n**Tabloya göre iki uygulamanın karşılaştırılmasıyla ilgili hangisi söylenebilir?**",
-["Gen tedavisinde etkiler çoğunlukla kararı veren kişide kalır; açık tarlada ise etkiler kararı vermeyenlere de ulaşabilir.",
- "İki uygulamada da etkiler yalnız kararı veren kişiye ulaşır.",
- "Gen tedavisinin etkileri, açık tarlaya ekilen bitkilerinkinden daha çok canlıya ulaşır.",
- "Açık tarlaya bitki ekilmesi kararını tüketiciler ve arıcılar birlikte verir."],
-[None,"Tabloda açık tarlaya ekilen bitkinin etkilerinin komşu tarlalara, arılara ve tüketicilere ulaşabileceği yazılmıştır.",
- "Tabloya göre gen tedavisinin etkileri çoğunlukla yalnız hastaya ulaşır; tarladaki uygulamanınki ise birçok canlıya ulaşabilir.",
- "Tabloda kararın tarla sahibi tarafından verildiği yazılmıştır."],
-"Tabloda gen tedavisinin hastanın ya da velisinin onayıyla uygulandığı ve etkilerinin çoğunlukla yalnız hastaya ulaştığı görülmektedir. Açık tarlaya ekilen bitkiye ise tarla sahibi karar verir; ancak etkiler komşu tarlalara, arılara, yabani bitkilere ve tüketicilere ulaşabilir. Bu fark, tarladaki uygulamalarda kararların neden toplumsal düzenlemelerle de ele alındığını açıklar.","P39")
+"Bir bilim söyleşisinde konuşmacı Leman Hanım, iki biyoteknoloji uygulamasını tabloyla karşılaştırıyor. Ardından dinleyicilerden, etkilerin kararı veren kişiyle sınırlı kalıp kalmadığına bakarak yeni bir uygulamayı tablodaki örneklerden birine benzetmelerini istiyor.\n\n**Bu ölçüte göre hangi uygulama, tablodaki açık tarla örneğine daha çok benzer?**",
+["Genleri değiştirilmiş sivrisineklerin bir gölün çevresine bırakılması","Bir hastanın akciğer hücrelerine sağlam gen aktarılması","Yetişkin bir kişinin kendi isteğiyle genetik test yaptırması","Yanık bir hastaya kendi hücrelerinden üretilen derinin nakledilmesi"],
+[None,"Bu bir gen tedavisidir; tablodaki öteki örnekte olduğu gibi etkiler çoğunlukla hastayla sınırlı kalır.",
+ "Testi kişi kendisi için yaptırır; çevredeki öteki canlılara yayılan bir etkisi yoktur.",
+ "Nakledilen deri yalnız hastanın vücudunda kalır; komşulara ya da yabani canlılara ulaşmaz."],
+"Tabloda gen tedavisinin etkileri çoğunlukla hastada kalırken açık tarladaki bitkinin etkileri komşu tarlalara, arılara ve yabani bitkilere ulaşabilir. Doğaya bırakılan sivrisinekler de çoğalıp yayılabilir ve kararı vermeyen insanları, öteki canlıları etkileyebilir. Bu tür uygulamalarda kararın toplumla birlikte tartışılması gerekir. Diğer seçeneklerde etki kararı veren kişiyle sınırlıdır.","P39",
+kurgu="KG14",islev="Öğrenci iki uygulamanın etkilerinin kimlere ulaştığı bilgisini yalnız görselden alır.")
 # 40
 GEM["P40"]=("""Four square photo-style panels in a 2x2 grid, each clearly different. Panel 1: a hospital pharmacy shelf with small glass vials of clear medicine and an insulin pen, a stainless steel fermentation tank visible through a window behind. Panel 2: a rocky coastline after an oil spill with black oil on stones, and a worker spraying a liquid onto the rocks. Panel 3: a laundry room with a washing machine and a box of laundry detergent powder next to a pile of stained clothes. Panel 4: a farm field with tall green maize plants and healthy cobs, no visible pest damage. No text, no numbers, no logos, no labels on products.""",["1","2","3","4"])
 q("siniflandirma","görselli","kolay",
@@ -613,27 +614,25 @@ q("siniflandirma","görselli","kolay",
 "Gen aktarılmış bakterilerle ilaç üretimi hastalıkların tedavisine yöneliktir (sağlık). Petrolü parçalayan bakteriler kirlenen doğal ortamın temizlenmesini sağlar (çevre). Enzimli deterjan, fabrikalarda üretilen bir üründür (sanayi); böceklere dayanıklı mısır ise ürün verimini korur (tarım). Biyoteknoloji bu farklı alanlarda insanlara yarar sağlar.","P40")
 # 41
 GEM["P41"]=("""Two-panel illustration. Panel 1: in a rural Asian village, a small child sits at a low wooden table eating a bowl of plain white rice; the child's mother sits nearby; through the doorway, terraced rice paddies are visible. A small inset shows a child rubbing tired eyes in dim evening light. Panel 2: a scientist in a greenhouse holds two small bowls side by side: one of ordinary white rice grains and one of golden-yellow rice grains; young rice plants grow in trays behind. No text, no numbers, no labels.""",["Beyaz pirinç","Sarı pirinç"])
-q("neden_sonuc","görselli","kolay",
-"A vitamini eksikliği, gece görmede zorluğa ve hastalıklara karşı direncin azalmasına yol açar. Bu eksiklik özellikle temel besini beyaz pirinç olan bazı bölgelerde çocuklarda sık görülür. Bilim insanları, pirince havuçta da bulunan A vitamini öncülünü üretmesini sağlayan genler aktararak sarı renkli bir pirinç geliştirmiştir.\n\n**Fotoğraflardaki sarı pirincin geliştirilme amacı hangisidir?**",
-["Her gün yenen bir besine A vitamini öncülü kazandırmak",
- "Pirincin tencerede daha kısa sürede pişmesini sağlamak",
- "Pirinç bitkisini böceklere karşı dayanıklı hâle getirmek",
- "Pirincin rengini değiştirerek daha pahalıya satılmasını sağlamak"],
-[None,"Metinde pişme süresiyle ilgili bir bilgi yoktur; amaç vitamin eksikliğiyle mücadeledir.",
- "Aktarılan genler A vitamini öncülü ürettirir; böceklere karşı koruma sağlamaz.",
- "Sarı renk, A vitamini öncülünün kendisinden kaynaklanır; amaç renk değil, besin değeridir."],
-"Beyaz pirinçte A vitamini öncülü bulunmaz. Temel besini pirinç olan bölgelerde çocuklar başka kaynaklardan yeterli A vitamini alamadığında eksiklik görülür. Pirince aktarılan genler, tanelerde A vitamini öncülü üretilmesini sağlar ve pirinç sarı renk alır. Böylece insanlar alışkın oldukları besinle bu vitamini alabilir.","P41")
+q("deney_tasarimi","görselli","kolay",
+"A vitamini eksikliği gece görmeyi zorlaştırır. Temel besini pirinç olan bir köyde, A vitamini öncülü üreten gen aktarılmış pirincin çocuklara gerçekten yarar sağlayıp sağlamadığı araştırılacaktır. Araştırma ekibi, köydeki çocukları benzer özellikte iki gruba ayırıyor ve her gruba görseldeki pirinçlerden yalnız birini yedirecektir.\n\n**Ekip, pirincin yararı hakkında karar vermek için hangi veriyi toplamalıdır?**",
+["İki gruptaki çocukların altı ay sonraki kan A vitamini düzeyini","Yalnız sarı pirinç yiyen gruptaki çocukların boy uzunluğunu","İki gruptaki çocukların hangi pirincin rengini beğendiğini","Beyaz ve sarı pirinç tarlalarından alınan ürün miktarını"],
+[None,"Boy uzunluğu A vitamini eksikliğini göstermez; ayrıca beyaz pirinç yiyen grupla karşılaştırma yapılmamıştır.",
+ "Renk beğenisi pirincin yenip yenmeyeceğini etkileyebilir ama vitamin eksikliğinin azaldığını göstermez.",
+ "Ürün miktarı çiftçinin kazancıyla ilgilidir; çocukların sağlığındaki değişim hakkında bilgi vermez."],
+"Beklenen yarar, çocuklarda A vitamini eksikliğinin azalmasıdır. Bunu görmek için sarı pirinç yiyen grupla beyaz pirinç yiyen grubun kanındaki A vitamini düzeyi karşılaştırılmalıdır. Sarı pirinç yiyen grupta düzey belirgin biçimde yükselirse yarar verilerle desteklenmiş olur. B seçeneği hem yanlış özelliği ölçer hem de karşılaştırma grubunu dışarıda bırakır.","P41",
+kurgu="KG9",islev="Öğrenci gruplara verilecek iki pirinç türü bilgisini yalnız görselden alır.")
 # 42
 q("gorus_degerlendirme","bağlam","zor",
 "Bir öğrenci münazarada şu akıl yürütmeyi kullanıyor: \"Doğal olmayan her şey zararlıdır. Gen aktarılmış ürünler doğal değildir. Öyleyse gen aktarılmış ürünler zararlıdır.\"\n\n**Aşağıdakilerden hangisi bu akıl yürütmenin ilk cümlesinin yanlış olduğunu gösteren bir örnektir?**",
-["Doğada kendiliğinden yetişen bazı mantarların zehirli, laboratuvarda üretilen pek çok ilacın ise hayat kurtarıcı olması",
+["Laboratuvarda üretilen pek çok ilacın hastaların hayatını kurtarması",
  "Gen aktarılmış bazı ürünlerin uzun süreli etkilerinin hâlâ araştırılıyor olması",
  "Bazı tüketicilerin gen aktarılmış ürünleri satın almak istememesi",
  "Gen aktarılmış ürünlerin bazı ülkelerde satışının yasak olması"],
 [None,"Etkilerin araştırılıyor olması, doğal olmayan her şeyin zararlı olduğu fikrini çürütmez.",
  "Tüketici tercihleri bir görüştür; ilk cümlenin doğru ya da yanlış olduğunu göstermez.",
  "Yasaklar ülkelerin kararlarıdır; doğal olmayan her şeyin zararlı olduğunu ne kanıtlar ne de çürütür."],
-"Akıl yürütmenin ilk cümlesi \"doğal olmayan her şeyin zararlı\" olduğunu ileri sürmektedir. Bu genellemeyi çürütmek için doğal olup zararlı olan ya da doğal olmayıp yararlı olan örnekler gösterilmelidir. Zehirli mantarlar doğal ama zararlı, ilaçlar ise doğal olmayıp yararlıdır. Bu nedenle bir ürünün güvenli olup olmadığı \"doğal\" olup olmadığına göre değil, bilimsel araştırmalarla belirlenmelidir.")
+"Akıl yürütmenin ilk cümlesi \"doğal olmayan her şeyin zararlı\" olduğunu ileri sürmektedir. Bu genellemeyi çürütmek için doğal olmayan ama zararlı da olmayan bir örnek yeterlidir. Laboratuvarda üretilen ilaçlar doğal değildir ama hastalara yarar sağlar. Bu nedenle bir ürünün güvenli olup olmadığı \"doğal\" olup olmadığına göre değil, bilimsel araştırmalarla belirlenmelidir.")
 # 43
 CIZ["P43"]=cizgi2([2012,2014,2016,2018,2020,2022],[[0.5,1.5,4,12,26,40]],[""],"Yıl","Genetik test yaptıran kişi\nsayısı (milyon)",ylim=(0,45),gen=(5.6,3.1))
 q("veri_yorumlama","grafikli","orta",
@@ -699,7 +698,7 @@ CIZ["P48"]=diyalog([("Bora","İnsan klonlama birçok ülkede yasaklanmıştır; 
                     ("Melis","Bir insanın klonu, kopyalandığı kişiyle aynı yaşta, yetişkin olarak doğar."),
                     ("Arda","Hayvan klonlamada denemelerin çoğu başarısız olur; bu durum hayvan refahı açısından tartışılır.")])
 q("gorus_degerlendirme","görselli","kolay",
-"Okul gazetesinin klonlama dosyası için üç öğrenci görüşlerini yazmıştır.\n\n**Konuşma balonlarındaki görüşlerden hangisi bilimsel bir yanılgı içermektedir?**",
+"Okul gazetesi klonlama konusunda bir dosya hazırlıyor ve üç öğrencinin görüşüne yer veriyor. Gazetenin danışman öğretmeni, baskıdan önce görüşleri bilimsel doğruluk bakımından denetliyor.\n\n**Konuşma balonlarındaki görüşlerden hangisi bilimsel bir yanılgı içermektedir?**",
 ["Melis'in görüşü","Bora'nın görüşü","Arda'nın görüşü","Bora ve Arda'nın görüşleri"],
 [None,"Bora, insan klonlamanın yasaklanma gerekçesini doğru biçimde açıklamaktadır.",
  "Klonlama denemelerinin çoğunun başarısız olduğu bilinmektedir; Arda'nın görüşü doğrudur.",
@@ -708,15 +707,15 @@ q("gorus_degerlendirme","görselli","kolay",
 # 49
 GEM["P49"]=("""Laboratory bench illustration showing three identical clear glass jars side by side, each half-filled with seawater and sand, shown at two moments: the top row is the starting state and the bottom row is the state two weeks later (a small sun-and-moon cycle icon between the rows suggests time passing). Top row: all three jars have an equally thick black oil layer floating on the water. Bottom row: jar 1 still has a thick black oil layer; jar 2 has a thinner oil layer; jar 3 is almost clear with only a few small oil droplets. A pipette and a petri dish with bacterial colonies lie on the bench. No text, no numbers, no labels.""",["1","2","3"])
 q("deney_yorumlama","görselli","orta",
-"Bir laboratuvarda üç kavanoza eşit miktarda deniz suyu ve petrol konmuştur. 1. kavanoza bakteri eklenmemiş; 2. kavanoza petrolü parçalayabilen doğal bakteriler, 3. kavanoza ise petrolü daha hızlı parçalaması için gen aktarılmış bakteriler eklenmiştir. Kavanozların başlangıçta ve iki hafta sonraki görünüşü fotoğraftaki gibidir.\n\n**Bu sonuçlar ve gen aktarılmış bakterilerin denizde kullanılması hakkında hangi değerlendirme en uygundur?**",
+"Bir laboratuvarda üç kavanoza eşit miktarda deniz suyu ve petrol konmuştur. 1. kavanoza bakteri eklenmemiş; 2. kavanoza petrolü parçalayabilen doğal bakteriler, 3. kavanoza ise petrolü daha hızlı parçalaması için gen aktarılmış bakteriler eklenmiştir. Kavanozların başlangıçta ve iki hafta sonraki görünüşü görseldeki gibidir.\n\n**Bu sonuçlar ve gen aktarılmış bakterilerin denizde kullanılması hakkında hangi değerlendirme en uygundur?**",
 ["Petrolü en hızlı gen aktarılmış bakteriler parçalamıştır; ama denizdeki canlılara etkileri de araştırılmalıdır.",
  "Petrolü en hızlı gen aktarılmış bakteriler parçaladığına göre bakteriler hemen denize bırakılmalıdır.",
  "Petrolü doğal bakteriler, gen aktarılmış bakterilerden daha hızlı ve daha tam parçalamıştır.",
  "Bakteri eklenmeyen kavanozda da petrol iki hafta içinde tamamen kaybolmuştur."],
 [None,"Laboratuvar sonucu deniz ortamındaki diğer canlılar üzerindeki etkileri göstermez; araştırma yapılmadan karar verilmemelidir.",
- "Fotoğrafta 3. kavanozdaki petrol 2. kavanozdakinden çok daha azdır; gen aktarılmış bakteriler daha hızlıdır.",
+ "Görselde 3. kavanozdaki petrol 2. kavanozdakinden çok daha azdır; gen aktarılmış bakteriler daha hızlıdır.",
  "1. kavanozdaki petrol tabakası iki hafta sonra da kalındır."],
-"Fotoğrafta iki hafta sonra 1. kavanozda petrol tabakası hâlâ kalın, 2. kavanozda incelmiş, 3. kavanozda ise neredeyse yok olmuştur. Bu, gen aktarılmış bakterilerin laboratuvarda petrolü en hızlı parçaladığını gösterir. Ancak denizde başka canlılar ve farklı koşullar bulunur; bakterilerin bu canlılarla etkileşimi ve kontrolsüz çoğalıp çoğalmayacağı araştırılmadan doğaya bırakılmaları risk oluşturabilir.","P49")
+"Görselde iki hafta sonra 1. kavanozda petrol tabakası hâlâ kalın, 2. kavanozda incelmiş, 3. kavanozda ise neredeyse yok olmuştur. Bu, gen aktarılmış bakterilerin laboratuvarda petrolü en hızlı parçaladığını gösterir. Ancak denizde başka canlılar ve farklı koşullar bulunur; bakterilerin bu canlılarla etkileşimi ve kontrolsüz çoğalıp çoğalmayacağı araştırılmadan doğaya bırakılmaları risk oluşturabilir.","P49")
 # 50
 CIZ["P50"]=tab(["Özellik","Yerel tohum","Gen aktarılmış tohum"],
    [["Dekar başına ortalama verim","300 kg","420 kg"],["Sezon başına böcek ilacı gideri","Yüksek","Düşük"],
@@ -741,7 +740,7 @@ def o(tip,z,k,p,g=None):
 # O1 — deney tasarlatan
 GEM["P51"]=("""Classroom science setup on a wooden table: six identical clear plastic plant pots filled with dark moist soil, arranged in two rows of three. In each pot, a few young chickpea seedlings grow; on the soil surface of each pot, small pieces of dried plant leaves and stems are scattered (crop residue). Several pink earthworms are visible through the transparent sides of the pots, burrowing in the soil. Next to the pots: a measuring cylinder with water, a small digital scale, a ruler, and a pair of gloves. No text, no numbers, no labels.""",[])
 o("deney_tasarimi","zor",
-"Kuraklığa dayanıklılık geni aktarılmış bir nohut çeşidinin hasattan sonra tarlada kalan sap ve yaprakları toprağa karışmaktadır. Bir çevre kulübü, bu bitki artıklarının toprağın verimliliği için önemli olan solucanları etkileyip etkilemediğini araştırmak istiyor. Kulüp, fotoğraftaki malzemeleri hazırlamıştır.",
+"Kuraklığa dayanıklılık geni aktarılmış bir nohut çeşidinin hasattan sonra tarlada kalan sap ve yaprakları toprağa karışmaktadır. Bir çevre kulübü, bu bitki artıklarının toprağın verimliliği için önemli olan solucanları etkileyip etkilemediğini araştırmak istiyor. Kulüp, görseldeki malzemeleri hazırlamıştır. Görsel, saksıların genel görünüşünü gösterir; toprağa karıştırılacak artığın türünü ve miktarını siz belirleyeceksiniz.",
 [("Bu araştırma için sınanabilir bir hipotez yazınız.","Gen aktarılmış nohut artıkları karıştırılan topraktaki solucanların sayısı ve kütlesi, normal nohut artıkları karıştırılan topraktakinden farklı (daha az) olur.",2,
   "Bitki artığı ile solucanlar arasında ilişki kurup ölçülecek sonucu (sayı, kütle ya da hayatta kalma) belirtmeyen hipotez 1 puan."),
  ("Deneyin bağımsız değişkenini, bağımlı değişkenini ve en az iki kontrol edilen değişkenini yazınız.","Bağımsız: Toprağa karıştırılan bitki artığının türü (gen aktarılmış nohut / normal nohut / artık yok). Bağımlı: Belirli süre sonra yaşayan solucan sayısı ya da solucanların toplam kütlesi. Kontrol edilen: Toprak türü ve miktarı, su miktarı, sıcaklık, başlangıçtaki solucan sayısı ve büyüklüğü, artık miktarı.",3,
@@ -758,7 +757,7 @@ o("gorus_degerlendirme","orta",
   "Üç öğrenciden ikisini doğru sınıflandıran cevap 1 puan."),
  ("Metindeki dağ keçisi örneği, Tolga'nın görüşünü hangi yönüyle destekler? Açıklayınız.","Klonlanan yavru yalnız birkaç dakika yaşamıştır; klonlama denemelerinin çoğu başarısız olur. Ayrıca tek bir birey doğsa bile türün devam edebilmesi için eşlere ve uygun bir yaşam alanına ihtiyaç vardır.",2,
   "Yalnız yavrunun kısa yaşadığını yazıp bunu Tolga'nın görüşüyle ilişkilendirmeyen cevap 1 puan."),
- ("Sen bu tartışmada hangi görüşe yakınsın? Görüşünü en az bir yarar ve bir olası zararı birlikte değerlendirerek gerekçelendiriniz.","Örnek: Klonlama çalışmalarının bilimsel bilgi için sürdürülmesini ama nesli tükenmekte olan türlerin yaşam alanlarını korumanın öncelikli olmasını savunurum; çünkü klonlama bilgi sağlar ama başarı oranı düşüktür ve yaşam alanı yoksa klonlanan hayvan yaşayamaz.",3,
+ ("Bu tartışmada yakın olduğunuz görüşü, en az bir yararı ve bir olası zararı birlikte değerlendirerek gerekçelendiriniz.","Örnek: Klonlama çalışmalarının bilimsel bilgi için sürdürülmesini ama nesli tükenmekte olan türlerin yaşam alanlarını korumanın öncelikli olmasını savunurum; çünkü klonlama bilgi sağlar ama başarı oranı düşüktür ve yaşam alanı yoksa klonlanan hayvan yaşayamaz.",3,
   "Herhangi bir tarafı seçen ve hem bir yarar hem bir olası zarar belirterek gerekçelendiren cevap 3 puan; yalnız bir yönü (yalnız yarar ya da yalnız zarar) gerekçe gösteren cevap 2 puan; gerekçesiz taraf seçen cevap 1 puan.")],"P52")
 # O3
 CIZ["P53"]=cizgi2([2002,2004,2006,2008,2010],[[5,25,55,80,90],[40,32,20,12,10]],["Gen aktarılmış pamuk ekilen alan (%)","Böcek ilacından zehirlenen çiftçi sayısı (bin kişi)"],"Yıl","Değer",ylim=(0,115),gen=(5.6,3.2),leg="upper left")
@@ -787,11 +786,11 @@ o("karsilastirma","kolay",
 GEM["P55"]=("""Historical-style illustration set in mid-19th-century rural Ireland. Left half: a potato field where all the potato plants have blackened, wilted, collapsed leaves; a worried farming family in period clothing (shawl, cap) kneels and digs up potatoes that are dark and rotten. Right half: a close-up still life of a basket of potatoes that are all identical in shape, size and colour, beside one potato cut in half showing brown rotten flesh. Muted earthy colours, overcast sky. No text, no numbers.""",[])
 o("neden_sonuc","orta",
 "1845-1849 yılları arasında İrlanda'da patates bitkilerinin yapraklarını ve yumrularını çürüten bir hastalık yayıldı. O dönemde halkın temel besini olan patatesin büyük kısmı, yumrularından çoğaltılan tek bir çeşitti. Hastalık birkaç yıl içinde ülkedeki patates üretiminin büyük bölümünü yok etti ve büyük bir kıtlık yaşandı.",
-[("Patateslerin yumrularından çoğaltılmasının, bitkilerin genetik yapısı üzerindeki sonucu nedir?","Yumrularla çoğaltılan bitkiler, ana bitkinin genetik kopyasıdır; yani aynı çeşidin bütün patatesleri genetik olarak birbirinin aynısıdır.",2,
+[("Patateslerin yumrularından çoğaltılmasının, bitkilerin genetik yapısı bakımından nasıl bir sonuç doğurduğunu yazınız.","Yumrularla çoğaltılan bitkiler, ana bitkinin genetik kopyasıdır; yani aynı çeşidin bütün patatesleri genetik olarak birbirinin aynısıdır.",2,
   "\"Aynı olur\" deyip bunun genetik yapıyla ilişkisini kurmayan cevap 1 puan."),
  ("Hastalığın bu kadar hızlı ve geniş bir alanda etkili olmasının nedenini açıklayınız.","Bütün bitkiler genetik olarak aynı olduğu için hastalığa karşı hiçbirinde farklı bir dayanıklılık yoktu. Hastalık bir bitkiyi etkileyebildiğine göre hepsini etkileyebildi.",3,
   "Genetik çeşitliliğin azlığından söz edip hastalığın bütün bitkileri etkileyebilmesiyle ilişkilendirmeyen cevap 2 puan; yalnız \"hastalık bulaşıcıydı\" diyen cevap 1 puan."),
- ("Bu tarihî olaydan, günümüzde geniş alanlara tek bir gen aktarılmış ya da klonlanmış çeşit yetiştirilmesine ilişkin hangi ders çıkarılabilir?","Geniş alanlarda tek bir çeşit yetiştirmek genetik çeşitliliği azaltır ve yeni bir hastalık karşısında bütün üretimi tehlikeye atabilir. Bu nedenle farklı çeşitler birlikte yetiştirilmeli ve yerel çeşitler korunmalıdır.",2,
+ ("Bu tarihî olaydan, günümüzde geniş alanlara tek bir gen aktarılmış ya da klonlanmış çeşit yetiştirilmesi için çıkarılabilecek bir dersi, bir önlemle birlikte yazınız.","Geniş alanlarda tek bir çeşit yetiştirmek genetik çeşitliliği azaltır ve yeni bir hastalık karşısında bütün üretimi tehlikeye atabilir. Bu nedenle farklı çeşitler birlikte yetiştirilmeli ve yerel çeşitler korunmalıdır.",2,
   "Tek çeşidin riskini belirtip bir önlem önermeyen cevap 1 puan.")],"P55")
 # O6 — çözüm tasarımı
 CIZ["P56"]=tab(["No","Olası sorun"],[["1","Kafeslerdeki ağ yırtılırsa balıklar denize kaçabilir."],["2","Kaçan balıklar yabani balıklarla çiftleşirse aktarılan gen yabani topluluğa geçebilir."],
@@ -843,7 +842,7 @@ o("model_benzetme","orta",
 "Kuzey Kutbu'na yakın bir adada, dünyanın dört bir yanından toplanan bir milyondan fazla tohum örneği dağın içine oyulmuş, sürekli soğuk tutulan bir depoda saklanmaktadır. Bir gazeteci bu depoyu \"insanlığın tarım için yedek hard diski\" olarak tanımlamıştır.",
 [("Gazetecinin benzetmesindeki \"yedek hard disk\" ile tohum deposu arasındaki benzerliği açıklayınız.","Yedek hard disk, bilgisayardaki bilgiler kaybolursa geri yüklemek için saklanır. Tohum deposu da tarlalardaki bitki çeşitleri ve onların genleri kaybolursa yeniden ekmek için çeşitleri saklar.",2,
   "Yalnız \"saklar\" deyip kaybolan bilginin ya da çeşidin geri kazanılmasıyla ilişkilendirmeyen cevap 1 puan."),
- ("Tarlalarda tek tip yüksek verimli ya da gen aktarılmış çeşitlerin yaygınlaşması, bu deponun önemini neden artırır?","Tek tip çeşitler yayıldıkça yerel çeşitler ekilmez olur ve kaybolabilir. Bu çeşitlerin taşıdığı hastalığa, kuraklığa dayanıklılık gibi genler ancak depoda saklanırsa korunur.",3,
+ ("Tarlalarda tek tip yüksek verimli ya da gen aktarılmış çeşitlerin yaygınlaşması, bu deponun önemini neden artırdığını açıklayınız.","Tek tip çeşitler yayıldıkça yerel çeşitler ekilmez olur ve kaybolabilir. Bu çeşitlerin taşıdığı hastalığa, kuraklığa dayanıklılık gibi genler ancak depoda saklanırsa korunur.",3,
   "Yerel çeşitlerin kaybolduğunu belirtip taşıdıkları genlerin değerini açıklamayan cevap 2 puan; yalnız \"çeşitlilik azalır\" diyen cevap 1 puan."),
  ("Benzetmenin tohum deposunu tam olarak anlatamadığı bir yön yazınız.","Hard diskteki bilgi değişmeden kalır; tohumlar ise canlıdır, zamanla çimlenme yeteneklerini kaybedebilir ve belirli aralıklarla ekilip yenilenmeleri gerekir.",2,
   "Bir fark yazıp bunun tohumun canlı olmasıyla ilişkisini kurmayan cevap 1 puan.")],"P60")
@@ -853,14 +852,14 @@ o("karar_tasarim","zor",
 "Kerem'in ailesinde kalıtsal bir kalp hastalığı görülmektedir. Kerem genetik test yaptırmış ve bu hastalığa yatkınlık taşıdığını öğrenmiştir; ancak şu an sağlıklıdır. Kerem'in başvurduğu bir şirketin yöneticisi ve bir sigorta şirketi, test sonucunu öğrenmek istemektedir.",
 [("Kerem'in genetik test yaptırmasının ona sağlayabileceği bir yararı yazınız.","Hastalığa yatkın olduğunu erkenden öğrendiği için düzenli kontrol yaptırabilir, beslenme ve egzersiz gibi önlemler alabilir; böylece hastalık ortaya çıkarsa erken fark edilir.",2,
   "Yalnız \"hastalığını öğrenir\" yazıp bunun bir önleme ya da erken tanıya yol açtığını belirtmeyen cevap 1 puan."),
- ("Test sonucunun şirket yöneticisi ve sigorta şirketiyle paylaşılması Kerem için hangi olası zararları doğurabilir?","Şirket, ileride hastalanabileceği düşüncesiyle Kerem'i işe almayabilir. Sigorta şirketi ondan daha yüksek ücret isteyebilir ya da onu sigortalamayabilir. Bu durumlar ayrımcılığa ve özel bilgilerin kötüye kullanılmasına yol açar.",2,
+ ("Test sonucunun şirket yöneticisi ve sigorta şirketiyle paylaşılmasının Kerem için doğurabileceği iki olası zararı yazınız.","Şirket, ileride hastalanabileceği düşüncesiyle Kerem'i işe almayabilir. Sigorta şirketi ondan daha yüksek ücret isteyebilir ya da onu sigortalamayabilir. Bu durumlar ayrımcılığa ve özel bilgilerin kötüye kullanılmasına yol açar.",2,
   "Yalnız bir kurumla ilgili olası zararı yazan cevap 1 puan."),
  ("Genetik test sonuçlarının kimlerle paylaşılabileceğine ilişkin bir kural öneriniz ve önerinizi yarar ve zarar dengesine göre gerekçelendiriniz.","Örnek: Test sonuçları yalnız kişinin kendisi ve onun izin verdiği doktorlarla paylaşılmalı; işverenlerin ve sigorta şirketlerinin bu sonuçları istemesi yasaklanmalıdır. Böylece kişi testin sağlık yararından faydalanır, sonuçların ayrımcılık için kullanılması ise engellenir.",3,
   "Uygun bir kural önerip yalnız bir yönü (yalnız yarar ya da yalnız zarar) gerekçe gösteren cevap 2 puan; gerekçesiz kural yazan cevap 1 puan.")],"P61")
 # O12 — deney tasarlatan
 GEM["P62"]=("""Laboratory bench illustration: several identical small glass beakers filled with clear seawater, arranged in a row. In each beaker, many tiny water fleas (Daphnia, small transparent crustaceans) swim; a large circular magnified inset shows one water flea in detail with its transparent body and beating heart. Next to the beakers: a dropper bottle of oily liquid, a small flask with a cloudy bacterial culture, a magnifying glass, a stopwatch and a notebook. No text, no numbers, no labels.""",[])
 o("deney_tasarimi","orta",
-"Bir çevre şirketi, petrolü daha hızlı parçalaması için gen aktarılmış bir bakteri geliştirmiştir. Şirket bakteriyi denize bırakmadan önce, deniz besin zincirinin temelinde yer alan su pirelerinin bu bakteriden etkilenip etkilenmediğini araştırmak istiyor. Laboratuvarda fotoğraftaki malzemeler bulunmaktadır.",
+"Bir çevre şirketi, petrolü daha hızlı parçalaması için gen aktarılmış bir bakteri geliştirmiştir. Şirket bakteriyi denize bırakmadan önce, deniz besin zincirinin temelinde yer alan su pirelerinin bu bakteriden etkilenip etkilenmediğini araştırmak istiyor. Laboratuvarda görseldeki malzemeler bulunmaktadır.",
 [("Bu araştırmanın problem cümlesini ve hipotezini yazınız.","Problem: Gen aktarılmış bakteri su pirelerinin yaşama oranını etkiler mi? Hipotez: Gen aktarılmış bakteri eklenen deniz suyundaki su pirelerinin yaşama oranı, bakteri eklenmeyen sudakilerden düşük olur.",2,
   "Problem cümlesini ya da hipotezi doğru yazan, diğerini eksik bırakan cevap 1 puan."),
  ("Deney gruplarını ve kontrol grubunu tasarlayınız; her grupta neyin bulunacağını yazınız.","1. grup (kontrol): Deniz suyu + petrol + su pireleri. 2. grup: Deniz suyu + petrol + doğal (gen aktarılmamış) petrol parçalayan bakteri + su pireleri. 3. grup: Deniz suyu + petrol + gen aktarılmış bakteri + su pireleri. Her grupta su miktarı, petrol miktarı, su piresi sayısı ve sıcaklık aynıdır.",3,
@@ -869,13 +868,13 @@ o("deney_tasarimi","orta",
   "Ölçümü doğru yazıp sonucun nasıl yorumlanacağını açıklamayan cevap 1 puan.")],"P62")
 # O13 — çözüm tasarımı
 o("cozum_tasarimi","zor",
-"Bir ülke, petrole bağımlılığını azaltmak için mısırdan biyoyakıt üretmeyi planlıyor. Biyoyakıt fabrikaları çiftçilere iyi bir gelir sağlayacak; ancak uzmanlar, besin olarak kullanılan mısırın yakıta ayrılmasıyla mısır unu fiyatlarının artabileceği ve yoksul ailelerin besine ulaşmasının zorlaşabileceği uyarısında bulunuyor.",
-[("Bu planın bir çevresel yararını ve bir toplumsal olası zararını yazınız.","Çevresel yarar: Petrolden elde edilen yakıtların kullanımı azalır; biyoyakıt yenilenebilir bir kaynaktır. Toplumsal olası zarar: Besin olarak kullanılabilecek mısır yakıta ayrıldığı için mısır unu fiyatları artar, yoksul ailelerin besine erişimi zorlaşır.",2,
-  "Yalnız yararı ya da yalnız zararı doğru yazan cevap 1 puan."),
- ("Hem biyoyakıt üretimini sürdürmeyi hem de besin fiyatlarının artmasını önlemeyi amaçlayan iki çözüm öneriniz.","Örnek: 1) Biyoyakıt, mısır tanesi yerine mısırın sapı ve yaprakları, odun talaşı ya da besin atıkları gibi yenmeyen bitki artıklarından üretilir. 2) Biyoyakıt için ayrılacak tarım alanına bir sınır konur; besin üretimi için yeterli alan güvence altına alınır.",4,
-  "İki uygun çözüm yazıp birinin amaca nasıl hizmet ettiğini açıklamayan cevap 3 puan; tek uygun çözüm yazan cevap 2 puan; amaca uymayan ama ilgili bir öneri yazan cevap 1 puan."),
- ("Önerdiğiniz çözümlerden birinin uygulanıp uygulanmayacağına karar vermek için hangi verilerin toplanması gerektiğini yazınız.","Örnek: Bitki artıklarından ne kadar yakıt elde edilebileceği ve maliyeti; artıkların tarladan alınmasının toprak verimliliğini nasıl etkilediği; uygulamadan sonra mısır unu fiyatlarındaki değişim.",2,
-  "Tek bir uygun veri türü yazan cevap 1 puan.")])
+"Bir belediyenin laboratuvarında, plastiği besin olarak kullanıp parçalayabilen bir bakterinin genleri değiştirilerek daha hızlı çalışması sağlanıyor. Belediye başkanı bakterinin açık çöp alanına serpilmesini, laboratuvar sorumlusu ise yalnız kapalı tanklarda kullanılmasını öneriyor. Kentte su boruları, elektrik kablolarının kaplaması ve birçok araç parçası da plastikten yapılmıştır.",
+[("Açık alana serpme ile kapalı tankta kullanma önerilerini birer yarar ve birer olası sorun bakımından karşılaştırınız.","Açık alan: Çok çöpe kolayca ulaşır, tesis gerektirmez; ama bakteri yayılıp kullanılan boru ve kabloları da parçalayabilir, geri toplanamaz. Kapalı tank: Bakteri denetim altında kalır; ama çöpün taşınması ve tank kurulması masraflıdır, daha az çöp işlenir.",3,
+  "İki önerinin yarar ve sorunlarından üçünü yazan cevap 2 puan; ikisini yazan ya da yalnız bir öneriyi değerlendiren cevap 1 puan."),
+ ("Bakteri tanktan sızsa bile çevreye zarar vermemesi için iki önlem tasarlayınız.","Örnek: 1) Bakteri, yalnız tankta verilen özel bir besin olmadan yaşayamayacak biçimde geliştirilir. 2) Tanktan çıkan su ısıtılarak ya da süzülerek bakteriler yok edildikten sonra bırakılır.",3,
+  "İki önlem yazıp yalnız birinin zararı nasıl azaltacağını açıklayan cevap 2 puan; açıklamasız ya da tek önlem yazan cevap 1 puan."),
+ ("Tasarladığınız önlemlerden birinin işe yaradığını laboratuvarda nasıl sınayacağınızı yazınız.","Örnek: Bakteriler özel besin bulunan ve bulunmayan iki kaba konur, öteki koşullar aynı tutulur; birkaç gün sonra canlı bakteri sayıları karşılaştırılır. Özel besin bulunmayan kapta bakteri kalmazsa önlem işe yarıyordur.",2,
+  "Bir deneme önerip karşılaştırma yapılacak kabı ya da ölçülecek sonucu belirtmeyen cevap 1 puan.")])
 # O14
 CIZ["P64"]=cubuk2(["13-17 yaş","18-40 yaş","41 yaş ve üstü"],[[82,78,70],[22,15,8]],["Ciddi kalıtsal bir hastalığı tedavi etmek için","Göz rengi, boy gibi özellikleri seçmek için"],"Destekleyenlerin oranı (%)",ylim=(0,125),gen=(5.6,3.1),leg="upper right")
 o("veri_yorumlama","kolay",
@@ -887,12 +886,12 @@ o("veri_yorumlama","kolay",
  ("Grafikteki verilere dayanarak \"Gençler genetik müdahalelere daha açıktır.\" denilebilir mi? Gerekçelendiriniz.","Denilebilir; iki amaç için de destek oranı en yüksek 13-17 yaş grubunda, en düşük 41 yaş ve üstü grubundadır. Ancak bu yalnız bu ankete katılanlar için geçerlidir; daha geniş ve farklı örneklemlerle desteklenmelidir.",2,
   "Doğru yargıya varıp örneklem sınırlılığına değinmeyen ya da yalnız sınırlılığı yazan cevap 1 puan.")],"P64")
 # O15
-CIZ["P65"]=cubuk2(["1. hafta","2. hafta","3. hafta","4. hafta"],[[5,30,65,90],[4,10,18,22]],["Klonlanmış ineklerden oluşan sürü","Farklı ineklerden oluşan sürü"],"Hastalanan inek oranı (%)",ylim=(0,105),gen=(5.6,3.1),leg="upper left")
+CIZ["P65"]=cubuk2(["K köyü","L köyü"],[[40,38],[12,35]],["Birinci yıl (iki köyde de normal pamuk)","Beşinci yıl (K köyünde gen aktarılmış pamuk)"],"İlaç zehirlenmesi başvurusu (kişi)",ylim=(0,62),gen=(5.6,3.1),leg="upper center")
 o("deney_yorumlama","orta",
-"Aynı bölgedeki iki çiftlikte bulaşıcı bir sığır hastalığı ortaya çıkmıştır. Birinci çiftlikteki 50 inek, süt verimi çok yüksek tek bir ineğin klonlarıdır. İkinci çiftlikteki 50 inek ise farklı ana-babalardan doğmuştur. İki çiftlikte de bakım, beslenme ve veteriner kontrolü aynıdır (temsilî veriler).",
-[("Grafiğe göre dördüncü haftanın sonunda iki sürüde hastalanan inek oranlarını karşılaştırınız.","Klonlanmış sürüde ineklerin %90'ı, farklı ineklerden oluşan sürüde ise %22'si hastalanmıştır; klon sürüsünde oran yaklaşık dört kat fazladır.",2,
-  "Hangi sürüde daha çok hastalık olduğunu belirtip değerleri kullanmayan cevap 1 puan."),
- ("Klon sürüsünde hastalığın bu kadar yayılmasının nedenini açıklayınız.","Klonlanmış ineklerin hepsi genetik olarak aynıdır; hastalığa karşı hiçbirinde farklı bir dayanıklılık bulunmaz. Hastalık bir ineği etkileyebildiğine göre hepsini etkileyebilir. Farklı ineklerden oluşan sürüde ise genetik çeşitlilik olduğu için bazı inekler hastalığa dayanıklıdır.",3,
-  "Genetik aynılıktan söz edip çeşitli sürüdeki dayanıklılıkla karşılaştırmayan cevap 2 puan; yalnız \"klonlar zayıftır\" diyen cevap 1 puan."),
- ("Bir çiftçi, klonlamanın süt verimi yararını korurken bu riski azaltmak istiyor. Ona bir öneri sununuz.","Örnek: Sürünün tamamını tek bir ineğin klonlarından oluşturmak yerine yalnız bir kısmını klonlardan, kalanını farklı ana-babalardan gelen ineklerden oluşturmasını; ayrıca birkaç farklı yüksek verimli ineğin klonlarını kullanmasını öneririm.",2,
-  "Genetik çeşitliliği artırmaya yönelik ama uygulanabilir ayrıntı vermeyen öneri 1 puan.")],"P65")
+"Pamuk tarlalarında böcek ilacı püskürten işçilerde zehirlenme görülebilmektedir. K köyü, tırtıllara karşı koruyucu gen aktarılmış pamuğa geçiyor; aynı bölgedeki L köyü normal pamuk ekmeyi sürdürüyor. Köylerin sağlık ocağında görevli Dr. Aylin Hanım, ilaç zehirlenmesi başvurularını sayıyor (temsilî veriler).",
+[("İki köydeki başvuru sayısının birinci yıldan beşinci yıla nasıl değiştiğini grafikteki değerlerle karşılaştırınız.","K köyünde başvuru 40'tan 12'ye inmiş, 28 kişi azalmıştır; L köyünde 38'den 35'e inmiş, yalnız 3 kişi azalmıştır.",2,
+  "Yalnız bir köydeki değişimi değerlerle yazan ya da iki köyü değer kullanmadan karşılaştıran cevap 1 puan."),
+ ("Dr. Aylin Hanım yalnız K köyünü izleseydi ulaşacağı sonucun neden zayıf kalacağını açıklayınız.","Azalma, ilaçların değişmesi, işçilere verilen eğitim ya da hava koşulları gibi başka bir nedenden de kaynaklanabilirdi. L köyünde benzer bir azalma olmaması, K köyündeki azalmanın büyük olasılıkla gen aktarılmış pamukla daha az ilaç kullanılmasından kaynaklandığını gösterir.",3,
+  "L köyünün karşılaştırma için gerekli olduğunu yazıp başka bir olası neden belirtmeyen cevap 2 puan; yalnız \"daha çok veri gerekir\" diyen cevap 1 puan."),
+ ("Bir gazeteci bu grafiğe bakarak \"Gen aktarılmış pamuk her bakımdan yararlıdır.\" diye yazıyor. Grafiğin bilgi vermediği iki konuyu yazarak bu sözü değerlendiriniz.","Söz desteklenmez; grafik yalnız zehirlenme başvurularını gösterir. Tohumun çiftçiye maliyeti, yararlı böceklere etkisi, genin yabani akrabalara geçmesi ya da tırtılların zamanla direnç kazanması hakkında bilgi vermez.",2,
+  "Sözün desteklenmediğini yazıp yalnız bir konu belirten cevap 1 puan.")],"P65")

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, \"Okula servisle mi gelmeli, yürüyerek mi?\" sorusunu tartışan bir yazı hazırlamak için bu şemayı kullanmaya başlamıştır.",
+   "kok": "Cevdet, “Kasabamızın istasyonu” konulu yazısı için bu haritayı hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Defne'nin kullandığı şemanın adını ve bu şemanın hangi yazı amacına uygun olduğunu yazınız.",
-     "beklenen": "Venn şeması; iki durumu karşılaştırmaya (benzerlik ve farklılıkları göstermeye) uygundur.",
-     "puan": 6
+     "kok": "<b>Haritadaki dallardan yazının konusuyla en az ilgili olanı bulup gerekçenizi yazınız.</b>",
+     "beklenen": "“Uçak yolculuğu” dalı. Yazının konusu kasabanın istasyonudur; uçakta verilen yemek istasyonu ya da orada yaşananları anlatmaz. Kısmi puan: Yalnız dalın adını yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Uçak yolculuğu” dalı. Yazının konusu kasabanın istasyonudur; uçakta verilen yemek istasyonu ya da orada yaşananları anlatmaz.",
+      "kismi": "Yalnız dalın adını yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Şemadaki üç boş satırdan her birine uygun bir madde yazınız ve ortak alana yazdığınız maddenin neden orada olması gerektiğini açıklayınız.",
-     "beklenen": "Ör. servis: kalabalık yolda güvenlidir; yürüme: temiz hava alırız; ortak: arkadaşlarımızla birlikte geliriz. Ortak alana iki seçenek için de geçerli olan madde yazılır.",
-     "puan": 6
+     "kok": "<b>Kalan üç dalı kullanarak yazının bölümlerini uygun bir sıraya koyunuz ve bu sırayı seçme nedeninizi belirtiniz.</b>",
+     "beklenen": "Örnek: Eski günler – Son tren – Bugünkü hâli. Neden: İstasyonun geçmişten bugüne değişimi zaman sırasıyla izlenir. (Bugünden başlayıp geçmişe dönen, nedeni açıklanmış sıralamalar da kabul edilir.) Kısmi puan: Sıralamayı yapıp nedenini yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Eski günler – Son tren – Bugünkü hâli. Neden: İstasyonun geçmişten bugüne değişimi zaman sırasıyla izlenir. (Bugünden başlayıp geçmişe dönen, nedeni açıklanmış sıralamalar da kabul edilir.)",
+      "kismi": "Sıralamayı yapıp nedenini yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Venn şeması; iki durumu karşılaştırmaya (benzerlik ve farklılıkları göstermeye) uygundur.; b) Ör. servis: kalabalık yolda güvenlidir; yürüme: temiz hava alırız; ortak: arkadaşlarımızla birlikte geliriz. Ortak alana iki seçenek için de geçerli olan madde yazılır.",
-   "puanlama_anahtari": {
-    "tam": "a'da şemanın adı ve karşılaştırma amacı, b'de üç uygun madde ve ortak alan gerekçesi: 12 puan.",
-    "kismi": "a'da yalnız ad ya da yalnız amaç 3; b'de iki uygun madde ya da gerekçesiz üç madde 3.",
-    "sifir": "Şema tanınmamış, madde yazılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Venn şeması: \"Okul servisi\" ve \"Yürüyerek gelmek\"; sol: yağmurda ıslanmayız, her gün aynı saatte kalkar; ortak: okula zamanında ulaştırır; sağ: spor yapmış oluruz, ücret ödemeyiz; her bölümde bir boş satır.",
+    "tur": "ag",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y2_OYSS_01",
    "ogrenme_ciktisi": "T.Y.7.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · yazma strateji ve teknikleri",
    "no": 1,
-   "gorsel": "gorseller/T7_Y2_OYSS_01.png"
+   "gorsel": "gorseller/T7_Y2_OYSS_01_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,33 +100,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Ali beyin fırtınasıyla yirmi fikir buldu ama yazısına başlayamadı; fikirlerin hangisinin önemli olduğunu ve nasıl sıralanacağını bilmiyordu.\"",
+   "kok": "Bir okur, belediye otobüslerinin kalabalığı için gazeteye bir yazı göndermiştir. Editör, yazıyı bu notla geri çevirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin sorununu yazınız.",
-     "beklenen": "Fikirleri seçip düzenleyemedi",
-     "puan": 6
+     "kok": "<b>Editörün belirttiği iki sorunu kendi sözlerinizle yazınız.</b>",
+     "beklenen": "1: Yazıda aynı yakınma yinelenmekte, kanıt ya da örnek verilmemektedir. 2: Okurdan ya da belediyeden ne istendiği belli değildir; öneri yoktur. Kısmi puan: Her doğru sorun 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: Yazıda aynı yakınma yinelenmekte, kanıt ya da örnek verilmemektedir. 2: Okurdan ya da belediyeden ne istendiği belli değildir; öneri yoktur.",
+      "kismi": "Her doğru sorun 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ali'ye iki aşamalı bir çözüm önerisi yazınız.",
-     "beklenen": "Eleme/seçme ve plan/zihin haritasıyla düzenleme",
-     "puan": 6
+     "kok": "<b>Bu sorunları gidermek için, yazmadan önce uygulanacak iki hazırlık çalışması öneriniz.</b>",
+     "beklenen": "Örnek: Bir hafta boyunca aynı otobüste gözlem yapıp ayakta kalan yolcuları saymak; yolcularla görüşüp not tutmak; neden–sonuç–öneri şeması çizmek. Her çalışma sorunlardan birini gidermelidir. Kısmi puan: Her uygun çalışma 3 puandır; “Daha çok düşünmeli.” gibi genel öneri 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Bir hafta boyunca aynı otobüste gözlem yapıp ayakta kalan yolcuları saymak; yolcularla görüşüp not tutmak; neden–sonuç–öneri şeması çizmek. Her çalışma sorunlardan birini gidermelidir.",
+      "kismi": "Her uygun çalışma 3 puandır; “Daha çok düşünmeli.” gibi genel öneri 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Fikirleri seçip düzenleyemedi; b) Eleme/seçme ve plan/zihin haritasıyla düzenleme",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Sorun belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_Y2_OYSS_03",
    "ogrenme_ciktisi": "T.Y.7.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · yazma strateji ve teknikleri",
-   "no": 3
+   "no": 3,
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_Y2_OYSS_03_v2.png",
+   "cizim": {
+    "tur": "eposta",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -129,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, aynı konuyu yazan iki grubun yazılarını inceleyip sonuçları tabloya dönüştürmüştür.",
+   "kok": "Bir yazar, dört öyküsü için plana ayırdığı süreyi ve öyküyü baştan yazma sayısını not etmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi grubun yazılarının daha düzenli olduğunu tablodaki iki veriye dayanarak açıklayınız.",
-     "beklenen": "B grubu; paragraf sayısı daha fazla (4) ve konu dışı cümle daha az (1); fikirler alt başlıklara ayrılmış.",
-     "puan": 5
+     "kok": "<b>Plan süresi en az ve en fazla olan öyküleri karşılaştırarak plan süresi ile yeniden yazma sayısı arasındaki ilişkiyi açıklayınız.</b>",
+     "beklenen": "Plan süresi en az olan öykü en çok, en fazla olan öykü en az yeniden yazılmıştır; genel olarak süre arttıkça sayı azalmıştır. Örneğin “Sis”e 10 dakika ayrılmış, öykü 5 kez yazılmıştır; “Eşik”e 60 dakika ayrılmış, öykü 1 kez yazılmıştır. Kısmi puan: İlişkiyi doğru yazıp öykü karşılaştırması yapmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Plan süresi en az olan öykü en çok, en fazla olan öykü en az yeniden yazılmıştır; genel olarak süre arttıkça sayı azalmıştır. Örneğin “Sis”e 10 dakika ayrılmış, öykü 5 kez yazılmıştır; “Eşik”e 60 dakika ayrılmış, öykü 1 kez yazılmıştır.",
+      "kismi": "İlişkiyi doğru yazıp öykü karşılaştırması yapmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Plan yapmak zaman kaybıdır.\" diyen bir arkadaşınıza tablodan yararlanarak bir yanıt yazınız.",
-     "beklenen": "B grubu 10 dakika fazla harcamış ama konu dışı cümle sayısı 6'dan 1'e inmiş, puanı 62'den 81'e yükselmiştir; planlama zaman kaybı değil, kaliteyi artıran bir yatırımdır.",
-     "puan": 6
+     "kok": "<b>Yazarın “Köpük” öyküsündeki durumun bu ilişkiye uyup uymadığını gerekçesiyle değerlendiriniz.</b>",
+     "beklenen": "Uymaz. “Köpük”e 45 dakika plan yapılmasına karşın öykü 4 kez yeniden yazılmıştır; daha az plan yapılan “Tarla” 3 kez yazılmıştır. Demek ki plan süresi tek etken değildir; konunun zorluğu gibi başka nedenler de olabilir. Kısmi puan: “Uymaz.” deyip tablodan veri göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Uymaz. “Köpük”e 45 dakika plan yapılmasına karşın öykü 4 kez yeniden yazılmıştır; daha az plan yapılan “Tarla” 3 kez yazılmıştır. Demek ki plan süresi tek etken değildir; konunun zorluğu gibi başka nedenler de olabilir.",
+      "kismi": "“Uymaz.” deyip tablodan veri göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) B grubu; paragraf sayısı daha fazla (4) ve konu dışı cümle daha az (1); fikirler alt başlıklara ayrılmış.; b) B grubu 10 dakika fazla harcamış ama konu dışı cümle sayısı 6'dan 1'e inmiş, puanı 62'den 81'e yükselmiştir; planlama zaman kaybı değil, kaliteyi artıran bir yatırımdır.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru grup ve iki veri, b'de süre farkını da hesaba katan veriye dayalı yanıt: 11 puan.",
-    "kismi": "a'da tek veri 3; b'de veri kullanılmadan görüş bildirilmiş 3.",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: aynı konuyu yazan iki grup; A grubu plansız başladı, B grubu önce 10 dk zihin haritası yaptı. Toplam süre 40/50 dk, paragraf sayısı 2/4, konu dışı cümle 6/1, ortalama puan 62/81.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y2_OYSS_04",
    "ogrenme_ciktisi": "T.Y.7.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · yazma strateji ve teknikleri",
    "no": 4,
-   "gorsel": "gorseller/T7_Y2_OYSS_04.png"
+   "gorsel": "gorseller/T7_Y2_OYSS_04_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okulumuz Daha Yeşil Olabilir\" konulu bir yazı hazırlayacaksınız. Önce iki farklı hazırlık tekniği (ör. beyin fırtınası ve zihin haritası) uygulayıp çıktılarını gösteriniz. Ardından bu hazırlığa dayanarak en az 8 cümlelik yazınızı yazınız. Son olarak hangi tekniğin size daha çok yardımcı olduğunu ve nedenini açıklayınız.",
+   "kok": "Kasabanızdaki eski çınarın kesilip kesilmeyeceği tartışılmaktadır ve siz bu konuda gazeteye bir yazı göndereceksiniz. <b>Önce iki farklı hazırlık tekniği uygulayıp çıktılarını gösteriniz, sonra bu hazırlığa dayanan en az sekiz cümlelik yazınızı yazınız.</b> Yazının altına, hazırlıkta bulup yazıya almadığınız bir düşünceyi ve onu neden elediğinizi yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İki hazırlık tekniğinin çıktısı, buna dayalı en az 8 cümlelik yazı ve teknik değerlendirmesi.",
+   "beklenen": "Birbirinden farklı iki tekniğin görülebilir çıktısı (ör. beyin fırtınası listesi ile iki sütunlu “kesilsin / kesilmesin” çizelgesi); hazırlıktaki düşünceleri kullanan, görüşü ve dayanağı belli bir yazı; elenen düşüncenin konu, okur ya da amaçla ilgili gerekçesi. Puanlama: iki teknik 16 (her biri 8), hazırlıkla yazı arasındaki bağ 10, görüş ve destekler 13, eleme gerekçesi 8, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki tekniğin doğru uygulanması (her biri 8) 16; yazının hazırlığa dayanması 10; yazının niteliği (en az 8 cümle) 12; tekniğin değerlendirilmesi 7; yazım-noktalama 8.",
-    "sifir": "Hazırlık ve yazı yok."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Tekniğin yalnız adı yazılmış, çıktısı gösterilmemişse o teknikten 2 puan; elenen düşünce yazılıp nedeni açıklanmamışsa 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_Y2_OYSS_05",
    "ogrenme_ciktisi": "T.Y.7.2. Yazma strateji, yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · yazma strateji ve teknikleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

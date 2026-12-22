@@ -1,0 +1,26 @@
+const D0='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';const Q=require(D0+'kisi.js'),A=require(D0+'arkaplan.js'),cek=require('./cek.js');
+const{K,D,R,E,O,G,T,ln,rot,mir,koy,clip,S,rr,el,RS,ES,limb,ik,scal,kisi,parcalar,nokta}=Q;
+let un=0;const uz=s=>{if(typeof s!='string')return s;const p='n'+(++un)+'_';return s.replace(/id="([^"]+)"/g,(_,a)=>`id="${p}${a}"`).replace(/url\(#([^)]+)\)/g,(_,a)=>`url(#${p}${a})`)};
+const sar=m=>new Proxy(m,{get:(t,k)=>typeof t[k]=='function'?(...a)=>uz(t[k](...a)):t[k]});
+const Z=sar(cek('sahne_22/kod/z.js',['o']).o),Y4=sar(cek('sahne_24/kod/b4.js',['o']).o),M=sar(cek('s4a/nes.js',['M']).M),H5=sar(require(D0+'sahne_05/hay.js')),H2=sar(require(D0+'sahne_02/h.js')),V=sar(require(D0+'sahne_k07/o7.js')),K9=sar(require(D0+'sahne_k09/o.js')),K18=require(D0+'sahne_k18/o.js').N;
+const U=sar({...cek('sahne_k05/b2.js',['mikser','tabletY']),...cek('sahne_k07/a5.js',['gitar']),koyun:cek('sahne_k07/a3.js',['koyun']).koyun,...cek('sahne_k07/a4.js',['davul']),...cek('sahne_k11/o.js',['tablet','telKonus']),inek:cek('sahne_16/kod/m1.js',['inekSB']).inekSB,ayi:cek('sahne_k14/kod/s7.js',['ayi']).ayi,...cek('sahne_k05/b4.js',['deve']),...cek('sahne_k14/kod/s4.js',['pasta']),marti:cek('sahne_k14/kod/s5.js',['marti']).marti,cadir:cek('sahne_k16/b.js',['cadir']).cadir,kukla:cek('sahne_10/kod/b4.js',['kukla']).kukla,...cek('sahne_17/kod/b4.js',['balina']),...cek('sahne_k03/p4.js',['kulaklik']),tilki2:cek('sahne_23/b6.js',['tilki2']).tilki2,otobus:cek('sahne_k15/s3.js',['otobus']).otobus});
+const go=(x,y,a,b=a*.14)=>E(x,y,a,b,'#000',0,'opacity=".14"');
+const flip=(x,y,k,s)=>`<g transform="translate(${x},${y}) scale(${-k},${k})">${s}</g>`;
+const yan=V.yan,n3=['1. resim','2. resim','3. resim'];
+// ses yayları: x,y kaynak; a yön (0 sağ), r ilk yarıçap
+const ses=(x,y,a=0,n=3,r=18,d=14,c='#E0662F',w=5)=>rot(a,ln([...Array(n)].map((_,i)=>{const q=r+i*d,t=.62;return`M${q*Math.cos(t)},${-q*Math.sin(t)}A${q},${q} 0 0 1 ${q*Math.cos(t)},${q*Math.sin(t)}`}).join(''),w,c),x,y);
+const isin=(x,y,r0,r1,as,c='#3b3b3b',w=4)=>ln(as.map(a=>`M${x+r0*Math.cos(a/57.3)},${y+r0*Math.sin(a/57.3)}L${x+r1*Math.cos(a/57.3)},${y+r1*Math.sin(a/57.3)}`).join(''),w,c);
+const titre=(x,y,h,yon=1,c='#3b3b3b',w=4)=>ln(`M${x},${y}q${8*yon},${h/8} 0,${h/4}t0,${h/4}t0,${h/4}t0,${h/4}`,w,c);
+const kulakTut=o=>{const b=nokta(o).bas,s=o.s||1;return{...o,sol:{hedef:[b[0]-50*s,b[1]+10*s],aci:170,el:'acik'},sag:{hedef:[b[0]+50*s,b[1]+10*s],aci:-170,el:'acik'}}};
+const ter=(x,y,k=1)=>G(x,y,k,D('M0,-12Q-9,3 0,8Q9,3 0,-12Z','#8FCBEA',1.8));
+const pr=(o,ara='')=>{const p=parcalar(o);return p.arka+p.govde+p.bas+ara+p.kol};
+const kar=(w,h,n,sd=5,r0=3)=>{const r=A.rast(sd);let q='';for(let i=0;i<n;i++)q+=O(r()*w,r()*h,r0+r()*3,'#fff',1.2);return q};
+const defter=(k=1,ic='')=>G(0,0,k,RS(-46,-32,92,60,'#4F8FCB',4)+R(-42,-30,42,54,'#fff',2,2)+R(0,-30,42,54,'#fff',2,2)+ic);
+const hoparlor=(x,y,k=1,f='#4F8FCB')=>G(x,y,k,go(0,0,32,5)+RS(-28,-70,56,70,f,12)+O(0,-30,17,'#3b434b')+O(0,-30,7,'#8b949c',2)+O(0,-57,6,'#3b434b',2));
+const kitapE=(k=1,c='#D94B45')=>G(0,0,k,D('M-50,-26Q-26,-34 0,-24Q26,-34 50,-26V24Q26,16 0,26Q-26,16 -50,24Z',c)+ln('M0,-24V26',3)+ln('M-40,-16Q-24,-20 -12,-14M40,-16Q24,-20 12,-14',2.4,koy(c,1.3)));
+const nota=(x,y,k=1,c='#4F6FB5')=>G(x,y,k,E(-8,0,8,6,c,1.8)+E(16,-5,8,6,c,1.8)+ln('M-1,-1V-32L23,-37V-6',3.4));
+const minder=(x,y,a,f)=>go(x,y+4,a+8,12)+S(`M${x-a},${y-6}Q${x-a-8},${y-26} ${x-a+14},${y-26}H${x+a-14}Q${x+a+8},${y-26} ${x+a},${y-6}Q${x},${y+12} ${x-a},${y-6}Z`,f);
+const deniz=(w,y,h,f='#5FA9D4')=>R(-5,y,w+10,h-y+5,f,0,2.4);
+const dalga=(w,y0,y1,n,sd=3,c='#fff')=>{const r=A.rast(sd);let q='';for(let i=0;i<n;i++){const x=r()*w,y=y0+r()*(y1-y0);q+=ln(`M${x},${y}q10,-8 20,0t20,0`,2.6,c)}return q};
+module.exports={...Q,A,Q,Z,Y4,M,H5,H2,V,K9,K18,U,uz,go,flip,yan,n3,ses,isin,titre,kulakTut,ter,pr,kar,defter,hoparlor,kitapE,nota,minder,deniz,dalga,cek};
+module.exports.D=D;

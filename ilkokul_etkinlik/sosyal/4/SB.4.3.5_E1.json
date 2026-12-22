@@ -4,15 +4,17 @@
  "kod": "SB.4.3.5",
  "no": "01",
  "kazanim": "Yaşadığı yer ve çevresindeki yer şekilleri ve nüfus özellikleri hakkında çıkarımlarda bulunur",
- "baslik": "Yer Şekilleri ve Nüfus",
+ "baslik": "İnsanlar Nereye Yerleşir?",
+ "etk_sinifi": "E2",
  "sure": "2 ders saati",
- "bicim": "bireysel",
+ "bicim": "grup",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "eslestir",
-    "yonerge": "Yer şekillerini tanı. Her resmin altına adını yaz.",
+    "ikon": "grup",
+    "yonerge": "20 fasulye al; her biri bir aile. Aileleri dört yere yerleştir, sayılarını kutulara yaz.",
+    "rozet": "Fasulyelerle",
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V01.png",
@@ -20,18 +22,20 @@
        0.0,
        0.0,
        0.3333,
-       0.5
+       0.4
       ],
+      "etiket": "Dağ",
       "bos": true
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V01.png",
       "kirp": [
-       0.3333,
        0.0,
-       0.6667,
-       0.5
+       0.5,
+       0.3333,
+       0.9
       ],
+      "etiket": "Plato",
       "bos": true
      },
      {
@@ -40,28 +44,9 @@
        0.6667,
        0.0,
        1.0,
-       0.5
+       0.4
       ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V01.png",
-      "kirp": [
-       0.0,
-       0.5,
-       0.3333,
-       1.0
-      ],
-      "bos": true
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V01.png",
-      "kirp": [
-       0.3333,
-       0.5,
-       0.6667,
-       1.0
-      ],
+      "etiket": "Ova",
       "bos": true
      },
      {
@@ -70,164 +55,107 @@
        0.6667,
        0.5,
        1.0,
-       1.0
+       0.9
       ],
+      "etiket": "Kıyı",
       "bos": true
      }
     ],
-    "gsutun": 33,
-    "gyuk": 20.5,
-    "bos_en": 24,
-    "cevap": "Dağ, tepe, ova, plato, vadi, kıyı"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "İki yerleşimi karşılaştır. Nüfus neden ovada daha yoğun olabilir?",
-    "gorseller": [
+    "gsutun": 25,
+    "gyuk": 42,
+    "alt": [
      {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V03.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
+      "tip": "tablo",
+      "baslik": [
+       "",
+       "          Ev ve yol yapmak kolay mı?          ",
+       "   İnsanlar burada ne iş yapabilir?   "
       ],
-      "etiket": "Dağ yamacı"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V03.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "etiket": "Ova"
+      "satir_yuk": 12,
+      "satirlar": [
+       [
+        "Dağ",
+        {
+         "cevap": "Zor, eğimli"
+        },
+        {
+         "cevap": "Hayvancılık, ormancılık"
+        }
+       ],
+       [
+        "Plato",
+        {
+         "cevap": "Orta; yüksek ama düz"
+        },
+        {
+         "cevap": "Hayvancılık, tahıl"
+        }
+       ],
+       [
+        "Ova",
+        {
+         "cevap": "Kolay, düz"
+        },
+        {
+         "cevap": "Tarım"
+        }
+       ],
+       [
+        "Kıyı",
+        {
+         "cevap": "Kolay"
+        },
+        {
+         "cevap": "Balıkçılık, ticaret, turizm"
+        }
+       ]
+      ]
      }
     ],
-    "gsutun": 50,
-    "gyuk": 22.3,
-    "satir": 2,
-    "cevap": "Ova düz ve verimlidir; tarım, ev yapımı ve ulaşım kolaydır. Dağ yamacı eğimli ve ulaşımı zordur."
+    "cevap": "Fasulye dağılımı gruba özgüdür; toplam 20 olmalı ve tabloyla gerekçelendirilmeli."
    },
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Resimli grafiğe bak. Her simge 10 kişiyi gösteriyor. Köylerin nüfusunu yaz.",
-    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V07.png",
-    "gyuk": 26.0,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "on": "Dağ köyü:",
-        "degerler": [
-         {
-          "cevap": "30"
-         }
-        ]
-       },
-       {
-        "on": "Ova köyü:",
-        "degerler": [
-         {
-          "cevap": "70"
-         }
-        ]
-       },
-       {
-        "on": "Plato köyü:",
-        "degerler": [
-         {
-          "cevap": "50"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "cevap": "Dağ 3×10 = 30, ova 7×10 = 70, plato 5×10 = 50"
+    "yonerge": "Bu grafik bir bölgedeki dört yerleşimin nüfusunu (bin kişi) gösteriyor. Fasulyelerinle karşılaştır, ne fark ettiğini yaz.",
+    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V05.png",
+    "gyuk": 54,
+    "satir": 2,
+    "cevap": "Dağ 2, plato 4, ova 8, kıyı 12 bin. En az dağda, en çok kıyıda yaşanıyor."
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Türkiye haritasında noktalar nüfusu gösteriyor. Nokta büyüdükçe nüfus artıyor. En kalabalık üç şehri yaz. Bu şehirlerin ortak özelliği ne olabilir?",
-    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V04.png",
-    "gyuk": 25.9,
-    "satir": 2,
-    "cevap": "İstanbul, Ankara, İzmir. Sanayi, ticaret, iş olanakları ve ulaşım gelişmiş; çoğu kıyıda ya da düzlükte."
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "Yer şekli ile orada yaşayan insan sayısı arasında nasıl bir bağ var? Kuralını “çünkü” sözcüğünü kullanarak yaz.",
+    "rozet": "Kuralım",
+    "satir": 3,
+    "cevap": "Örnek: “Düz ve alçak yerlerde, kıyılarda genellikle daha çok insan yaşar; çünkü ulaşım, tarım ve iş bulmak kolaydır.”"
    },
    {
     "tip": "gorsel",
     "ikon": "dusun",
-    "yonerge": "Plato ve ovadaki geçim kaynaklarını karşılaştır. Yer şekli insanların işini nasıl etkiler?",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V09.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "etiket": "Plato"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V09.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "etiket": "Ova"
-     }
-    ],
-    "gsutun": 50,
-    "gyuk": 20.7,
+    "yonerge": "Kuralını iki şehirde sına: İstanbul ve Hakkâri’yi atlastan bul, haritadaki dairelerine bak. Kuralın tuttu mu?",
+    "rozet": "Büyük daire: çok nüfus",
+    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.5/SB.4.3.5_V04.png",
+    "gyuk": 58,
     "satir": 2,
-    "cevap": "Platoda otlaklar çok olduğu için hayvancılık, ovada düz ve verimli toprak olduğu için tarım yapılır."
-   },
-   {
-    "tip": "dy",
-    "ikon": "isaretle",
-    "yonerge": "Doğruysa D, yanlışsa Y.",
-    "ifadeler": [
-     {
-      "ifade": "Kıyılar ulaşım ve ticaret kolaylığı nedeniyle kalabalıktır.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Dağlık yerlerde nüfus her zaman çok yoğundur.",
-      "cevap": "Y"
-     },
-     {
-      "ifade": "Vadi, iki dağ arasında akarsuyun oluşturduğu çukur alandır.",
-      "cevap": "D"
-     }
-    ]
+    "cevap": "İstanbul kıyıda, dairesi en büyük. Hakkâri dağlık, dairesi küçük. Kural ikisinde de tutar."
    },
    {
     "tip": "tablo",
-    "ikon": "grup",
+    "ikon": "konus",
+    "yonerge": "Şimdi yaşadığın yere bak. Ailenle konuşup tabloyu doldur.",
     "rozet": "Ailemle",
-    "yonerge": "Yaşadığın yeri araştır. Tabloyu doldur.",
     "baslik": [
-     "Yaşadığım yer",
-     "Çevresindeki yer şekilleri",
-     "Nüfus (kalabalık / az)",
-     "Neden?"
+     " Çevremdeki yer şekilleri ",
+     "  Kalabalık mı, tenha mı?  ",
+     "Kuralıma uyuyor mu? Neden?"
     ],
-    "satir_yuk": 20,
+    "satir_yuk": 30,
     "satirlar": [
      [
-      {
-       "cevap": ""
-      },
       {
        "cevap": ""
       },
@@ -239,31 +167,45 @@
       }
      ]
     ],
-    "cevap": "Öğrenciye özgü."
+    "cevap": "Öğrenciye özgü. Uymuyorsa başka bir neden (iş yeri, üniversite, yol) aranır."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Yer şekillerini tanıyorum.",
-  "Yer şekli ile nüfus arasındaki ilişkiyi açıklayabiliyorum.",
-  "Yaşadığım yerin özelliklerinden çıkarım yapabiliyorum."
+  "Yer şekillerini birbirinden ayırt edebiliyorum.",
+  "Yer şekli ile nüfus arasındaki bağı açıklayabiliyorum.",
+  "Yaşadığım yer hakkında çıkarım yapabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci yaşadığı yer ve çevresindeki yer şekillerini ve nüfus özelliklerini tanır; aralarındaki ilişkiye dair çıkarımlar yapar.",
+  "amac": "Öğrenci dört yer şeklinin yaşam koşullarını karşılaştırarak yer şekli ile nüfus arasındaki ilişkiyi kendisi bulur ve yeni yerlerde sınar.",
   "materyal": [
-   "Türkiye fiziki haritası",
-   "Kil ya da hamur (yer şekli modeli için)"
+   "Grup başına 20 fasulye ya da düğme",
+   "Türkiye haritası ya da atlas"
   ],
   "uygulama": [
-   "Hamurla dağ, ova, plato modelleri yaparak başlayın.",
-   "3. görevde simge değerinin (10 kişi) önemine dikkat çekin.",
-   "4. görevde nüfusun yer şekli dışında iş olanaklarından da etkilendiğini sezdirin.",
-   "7. görevi eve gönderin."
+   "1. görevde platonun yüksekte ama üstü düz bir yer olduğunu gösterin. Dağıtım için doğru yanıt söylemeyin; gerekçe isteyin.",
+   "2. görevde her sütunun değerini okutun, sonra fasulye sayılarıyla sıralamayı karşılaştırın. Bölge örnek olarak kurgulanmıştır.",
+   "3. görevde kuralı grup yazsın, siz tamamlamayın.",
+   "4. görevde önce atlasta şehirleri buldurun.",
+   "5. görevden sonra Ankara’yı sorun: Kıyıda değil ama kalabalık. Kuralın “genellikle” geçerli olduğunu, iş olanaklarının da etkili olduğunu fark ettirin."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Dağlarda hiç kimse yaşamaz.",
+    "soru": "Grafikte dağ sütunu sıfır mı?"
+   },
+   {
+    "yanilgi": "Nüfusu yalnız yer şekli belirler.",
+    "soru": "Ankara kıyıda değil; insanlar oraya neden gitmiş olabilir?"
+   }
+  ],
+  "kabul": [
+   "Kuralda yalnız ulaşım, yalnız tarım ya da yalnız iş gerekçesinin yazılması."
   ],
   "farklilastirma": {
-   "destek": "1. görevde adları kelime kutusundan seçtirin.",
-   "zengin": "Öğrenci ilinin nüfusunun en yoğun olduğu ilçeyi araştırıp nedenini açıklasın."
+   "destek": "Yalnız dağ ve ovayı karşılaştırarak başlasın.",
+   "zengin": "Öğrenci haritada kuralına uymayan bir şehir bulup nedenini araştırsın."
   },
-  "olcme": "Öğrenci yer şekillerini tanıyor mu? Yer şekli, geçim ve nüfus arasında gerekçeli çıkarım yapabiliyor mu?"
+  "olcme": "Öğrenci kuralı verilerden mi çıkarıyor? “Çünkü” ile açıklıyor mu? Kuralın her yerde geçerli olmadığını fark ediyor mu?"
  }
 }

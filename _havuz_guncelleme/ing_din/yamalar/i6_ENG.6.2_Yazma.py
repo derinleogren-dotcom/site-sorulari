@@ -1,0 +1,120 @@
+# İngilizce 6 · ENG.6.2_Yazma
+def R(h, cd, ilke, veri, sonuc, **k): return dict(karar="onar", celdiriciler=dict(zip([x for x in "ABCD" if x != h], cd)), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def RS(s, ilke, veri, sonuc, **k): return dict(karar="onar", **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    k.setdefault("uyaran", "metin")
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, *parts, **k): return dict(karar="onar", kurgu=kg, parts=list(parts), **k)
+def ON(kg, alan, neden, kok, *parts, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=list(parts), **k)
+BT = []; BO = []
+T = {
+1: N("KG17", "sınıf raporuna hazırlık", "Şıkları ilgisiz sözcük listeleri (plaj, hastane, parti)",
+  "Ms Kaya gives Ece a writing task: <i>\"Write a short report with the title 'How Often Does 6B Revise?' Use real numbers from your class.\"</i> Ece has no information about her classmates' habits.\n\n**What does Ece need to do first?**",
+  sec("C", "Ask her classmates the question and note their answers.", [
+    ("Write the first sentence and guess the numbers.", "Yazmaya hemen başlar; görev gerçek sayı istiyor, tahmin değil."),
+    ("Draw a graph of the results for her report.", "Sonuçlar olmadan grafik çizilemeyeceğini düşünmez; bu sonraki adımdır."),
+    ("Check the spelling of the numbers in her report.", "Son denetim adımını başa alır; henüz yazılmış bir metin yoktur.")]),
+  "İlk adım, öteki bütün adımların dayandığı bilgiyi toplamaktır.", "Görev: real numbers; Ece'nin elinde bilgi yok → soru sor, yanıtları not et → grafik ve yazı → denetim.", "Ece önce arkadaşlarına sormalı ve yanıtları not etmelidir.", gorsel=None),
+2: RS(sec("A", "She checks her bag for the next day.", [("She has a snack in the kitchen.", "Metindeki ilk işi yazar; 'First, I have a snack' en baştadır."), ("She does her homework at her desk.", "Notlardan önce gelen işi yazar; ödev 'Then' ile daha önce söylenir."), ("She goes to bed for the night.", "Metinde olmayan bir iş ekler; rutinin sonunu kendi alışkanlığına göre tamamlar.")]),
+  "Sıra soruları, metindeki sıra sözcükleri izlenerek yanıtlanır.", "'I usually revise my notes … After that, I check my bag for the next day.'", "Notlardan sonra çantasını kontrol eder."),
+3: R("B", ["Sıra sözcüklerini bulur; 'because I want free time later' bölümünü atlar.", "'Finally' sözcüğünü hafta sonuyla ilişkilendirir; II'yi de denetlemez.", "Akşam etkinliklerini hafta sonu sanır; metin okul akşamını anlatır."],
+  "Metnin özellikleri, her madde için metinden bir kanıt bulunarak belirlenir.", "First, Then, After that, Finally var; 'because' var; 'weekend' yok.", "I ve II metnin özelliğidir, III değildir."),
+4: R("B", ["Cümleleri numara sırasıyla okur; 'Then' ile paragraf başlamaz.", "Notları ödevden önce koyar; şeritte ödev 4.30, okuma 8.00'dedir.", "'Finally' cümlesini sondan bir öncekine koyar; yatak son resimdir."],
+  "Paragraf, şeritteki saatlerin ve sıra sözcüklerinin sırasını izler.", "4.00 eve geliş (2) → 4.30 ödev (1) → 8.00 notlar (4) → 9.45 yatakta kitap (3).", "Doğru sıra 2 – 1 – 4 – 3'tür."),
+5: N("KG3", "eşli çalışma paragrafı", "Şıkları konu dışı (kedi, mavi çanta); yanıt stemde yazılı",
+  "Yusuf writes a paragraph about his study method. The last line is empty, and he needs a closing sentence for the whole paragraph.\n\n**Which sentence is the best ending?**",
+  sec("D", "Studying in pairs is an effective method for me.", [
+    ("Can is my best friend, and he lives near me.", "Can'ın adını konu sanır; paragraf arkadaşlığı değil yöntemi anlatır."),
+    ("Firstly, we choose a unit and open our books.", "Çalışmanın ilk adımını yazar; bu cümle sona uymaz."),
+    ("Studying alone in my room is a good method.", "Kapanış biçimini doğru seçer; içerik paragrafla çelişir.")]),
+  "Kapanış cümlesi, paragraftaki ayrıntıların gösterdiği genel düşünceyi söyler.", "İki kişi, karşılıklı soru, birbirine açıklama, yükselen notlar.", "Bu ayrıntılar eşli çalışmanın işe yaradığını gösterir.",
+  uyaran="belge", gorsel_islev="Paragrafın metni yalnız görseldedir.",
+  g=lambda y: F.belge(y, "How I Study English", "My friend Can and I study English twice a week. We ask each other questions about the unit. When I don't remember a word, Can explains it, and I do the same for him. Our marks are getting higher.\n____________________________________", ust="Yusuf's paragraph", renk="#3F7D5B", boy=42)),
+6: R("B", ["Büyük harfleri düzeltir; tarihte 2 yerine 2nd gerektiğini atlar.", "Sıra sayısını düzeltir; cümle başı ve ay adı küçük kalır.", "Harfleri ve sayıyı düzeltir; gün bildiren tarihte 'on' yerine 'in' yazar."],
+  "Cümle ve ay adı büyük harfle başlar, tarihte sıra sayısı ve 'on' kullanılır.", "Taslak: on the 2 of october we have a quiz → On, 2nd, October, virgül, nokta.", "Bütün düzeltmeleri içeren cümle B'dir."),
+7: N("KG7", "okul dergisi fotoğrafı", "Şıkları yalnız yer adına bakarak elenen laboratuvar sahnesi",
+  "Derya is writing captions for the school magazine. A caption is one sentence. It says what the people are doing in the photo and where they are. Derya has some notes about Photo 4.\n\n**Which caption is the best for Photo 4?**",
+  sec("D", "6C is collecting old paper in the school garden.", [
+    ("6C collects old paper in the garden every week.", "Alışkanlık anlatan zamanı seçer; altyazı fotoğraftaki anı anlatır."),
+    ("6C is collecting old paper in Room 12.", "Kâğıtların sonra götürüldüğü yeri fotoğrafın yeri sanır."),
+    ("6C is taking old paper to the recycling bin.", "Sonraki işi yazar; fotoğrafta kâğıt toplanıyor.")]),
+  "Altyazı, notlardaki kişi, iş ve yer bilgisini şimdiki zamanla tek cümlede birleştirir.", "Who: 6C; What: collect old paper; Where: school garden; geri kalanı fotoğraftan sonra.", "Doğru altyazı D'dir.",
+  uyaran="belge", gorsel_islev="Fotoğrafla ilgili notlar yalnız karttadır.",
+  g=lambda y: F.belge(y, "PHOTO 4", "Who?  6C\nWhat?  collect old paper\nWhere?  school garden\nAfter the photo:  take the paper to the recycling bin in Room 12", ust="Derya's notes", renk="#5B8C5A", boy=44)),
+8: RS(sec("A", "There are twenty-eight students, and we sit in groups of four.", [("It is a big and bright room, and it gets a lot of light.", "Konuyu tutturur; e-postada zaten verilen bilgiyi yineler."), ("My grandmother has a big house with a very nice garden.", "Yer betimlemesi yazar; konu sınıf değil başka bir yerdir."), ("See you soon, and please say hello to your family for me.", "Kapanış sözü yazar; sınıf hakkında bilgi eklemez.")]),
+  "Eklenecek cümle konuyla ilgili olmalı ve metinde bulunmayan yeni bir bilgi vermelidir.", "E-posta: 'my classroom. It's big and bright.' Eksik: öğrenci sayısı ve oturma düzeni.", "Yeni sınıf bilgisi veren cümle A'dır."),
+9: N("KG4", "paragrafta akışı bozan cümle", "Tek ilgisiz başlık tek bakışta görülüyor (büyükannemin bahçesi)",
+  "Selin writes a paragraph with the title \"Our Classroom Is Great for Group Work\". Her teacher says, \"One sentence isn't about your title.\"\n\n**Which sentence does Selin take out?**",
+  sec("C", "sentence 3", [
+    ("sentence 1", "Sayı bildiren cümleyi gereksiz sanır; masalar grup çalışmasını açıklar."),
+    ("sentence 2", "Eşyaların grup işinde kullanıldığını kaçırır; cümle konuyu destekler."),
+    ("sentence 4", "Son cümleyi fazlalık sanır; konuşmanın kolaylığı başlığı destekler.")]),
+  "Paragraftaki her cümle başlıktaki düşünceyi desteklemelidir.", "1 masalar, 2 ortak kullanılan eşyalar, 4 kolay konuşma; 3 okul servisinin saati.", "Başlıkla ilgisi olmayan cümle 3'tür.",
+  uyaran="belge", gorsel_islev="Paragrafın cümleleri yalnız görseldedir.",
+  g=lambda y: F.belge(y, "Our Classroom Is Great for Group Work", "(1) There are six big tables, and four students sit at each one.\n(2) Every table has a dictionary and a box of coloured pencils.\n(3) Our school bus leaves at ten past four every afternoon.\n(4) We sit near each other, so we can share our ideas easily.", ust="Selin's draft", renk="#C77B30", boy=40)),
+10: RS(sec("C", "Add words like first, then and finally.", [("Check the spelling of the words again.", "Tikli maddeyi yeniden önerir; yazım denetlenmiştir."), ("Put capital letters in the sentences.", "İlk maddenin işaretli olduğunu görmez."), ("Give the writing to the teacher now.", "Boş kutuyu fark etmez, listeyi tamamlanmış sanır.")]),
+  "Kontrol listesinde boş kalan madde yapılacak işi gösterir.", "capital letters [x], sequence words [ ], spelling [x].", "Can sıra sözcükleri (first, then, finally) eklemelidir."),
+11: RS(sec("B", "Hi Ayşe! The English homework is page 125, exercises 1–3. See you tomorrow!", [("Hi Ayşe! We have English homework for tomorrow. It is easy. See you tomorrow!", "Ödev olduğunu söyler; sayfa ve alıştırma bilgisi vermez."), ("Hi Ayşe! The English homework is exercises 1–3 in the book. See you tomorrow!", "Alıştırmaları yazar; sayfa numarası olmadan bulunamaz."), ("Hi Ayşe! The English lesson is on page 125, and it is fun. See you tomorrow!", "Sayfayı yazar; ödev ve alıştırma bilgisi yoktur.")]),
+  "Derse gelmeyen birine yazılan not, işi yapması için gereken bütün bilgiyi verir.", "Gerekenler: ders, sayfa, alıştırma numarası.", "Üçünü birden veren not B'dir."),
+12: RS(sec("A", "Most students prefer group work, and only four prefer working alone.", [("Most students prefer working alone, and only four prefer group work.", "Tablonun ilk ve son satırlarının yerini değiştirir."), ("Most students prefer pair work, and only ten prefer group work.", "10 sayısını grup çalışmasına bağlar; grup çalışması 16'dır."), ("Most students prefer group work, and only ten prefer working alone.", "İlk bölümü doğru yazar; tek çalışanlar 4, eşli çalışanlar 10'dur.")]),
+  "Rapor cümlesinin iki bölümü de tablodaki satırlarla denetlenir.", "group work 16, pair work 10, alone 4; toplam 30.", "En çok grup çalışması, en az tek çalışma seçilmiştir."),
+13: RS(sec("D", "the price of the tickets", [("the date of the event", "'15th November' satırını atlar; tarih davetiyede vardır."), ("the room of the event", "'Room 12' ifadesinin yer bildirdiğini görmez."), ("the time of the event", "'3.30 pm' bilgisini tarih satırıyla karıştırır; saat ayrı satırdadır.")]),
+  "Davetiyede bulunmayan bilgi, seçenekler satırlarla tek tek eşlenerek bulunur.", "Date: 15th November; Time: 3.30 pm; Place: Room 12. Ücretle ilgili satır yok.", "Davetiyede bilet fiyatı yoktur."),
+14: N("KG7", "okuma maratonu haberi", "Panodaki sayının aynısını bulma işi; öteki şıklar yalnız yer değiştirmiş rakamlar",
+  "Three classes are in a reading marathon. Yusuf is getting ready to write the news about it, and he reads the results.\n\n**Which sentence can Yusuf write in his news?**",
+  sec("A", "6B is first with four hundred and ten pages.", [
+    ("6B is first with four hundred and one pages.", "Sırayı doğru bulur; 410 sayısını 401 gibi yazar."),
+    ("6C is third with three hundred and eighty pages.", "Sayıyı doğru yazar; tablodaki son satırı üçüncü sıra sanır."),
+    ("6A is second with three hundred and twenty-five pages.", "Sayıyı doğru yazar; 325'in en küçük sayı olduğunu görmez.")]),
+  "Haber cümlesinde hem sıra hem de sözcükle yazılan sayı tabloya uymalıdır.", "410 > 380 > 325 → 6B birinci, 6C ikinci, 6A üçüncü.", "Tabloya uyan cümle 6B'nin 410 sayfayla birinci olduğudur.",
+  uyaran="tablo", gorsel_islev="Sınıfların okuduğu sayfa sayıları yalnız tablodadır.",
+  g=lambda y: K8.tablo(y, "READING MARATHON · RESULTS", ["Class", "Pages"], [["6A", "325"], ["6B", "410"], ["6C", "380"]], ilk_gen=0.4, renk="mor", H=560)),
+15: R("C", ["İki yerde de sayma sayısı kullanır; sınıf ve kat sıra bildirir.", "'Grade' için sıra sayısını doğru kullanır, 'floor' için unutur.", "'Floor' için sıra sayısını doğru kullanır, 'grade' için unutur."],
+  "Bir şeyin kaçıncı olduğunu söylerken sıra sayısı kullanılır.", "Tabela: 6th grade; işaretli pencere 2nd katta.", "sixth grade, second floor yazılır."),
+16: RS(sec("D", "More students need help with ideas than with punctuation.", [("More students need help with spelling than with ideas.", "9 ile 12'yi ters karşılaştırır; en uzun çubuk ideas'tır."), ("More students need help with punctuation than with spelling.", "En kısa çubuğu daha büyük sayar; 5, 9'dan küçüktür."), ("The same number of students need help with ideas and spelling.", "Yakın iki çubuğu eşit görür; 12 ile 9 farklıdır.")]),
+  "Karşılaştırma cümlesi, adı geçen iki çubuğun değerleriyle denetlenir.", "ideas 12, spelling 9, punctuation 5.", "12, 5'ten büyüktür; doğru sonuç D'dir."),
+17: RS(sec("C", "Join us! Read 10 pages a day, every day!", [("Join us! Read 100 pages a day, every day!", "Çağrıyı doğru yazar; 10 yerine 100 sayfa der."), ("Join us! Read 10 pages on Thursdays only!", "Buluşma gününü okuma günü sanır; hedef her gün içindir."), ("Join us! Read at home alone, 10 pages a day!", "Sayfayı doğru yazar; kulüp kütüphanede birlikte buluşur.")]),
+  "Slogan hem okuru çağırmalı hem de karttaki bilgilere uymalıdır.", "Goal: 10 pages a day; Thursday 3.30, school library.", "Hedefi doğru veren çağrı C'dir."),
+18: R("B", ["Harf sırasıyla dizer; 'Love, Ece' e-postanın sonunda yer alır.", "Hal hatır sorusunu asıl haberden sonra koyar.", "Hitaptan önce soru sorar; e-posta 'Hi Ayşe,' ile başlar."],
+  "Kısa e-posta hitap, hal hatır, asıl konu ve kapanış sırasıyla yazılır.", "(b) hitap → (d) hal hatır → (c) gezi haberi ve soru → (a) kapanış.", "Doğru sıra b – d – c – a'dır."),
+19: N("KG5", "geri bildirime göre düzeltme", "Şıklar arasında yalnız biri değerlendirme cümlesi; ötekiler ilgisiz",
+  "Kerem writes three sentences about his evening. Then he reads his teacher's comment and writes the sentences again.\n\n**Which is Kerem's new version?**",
+  sec("A", "Firstly, I do my homework. Then I check my bag. Finally, I read a book.", [
+    ("I do my homework, I check my bag, and I read a book in the evening.", "Cümleleri 'and' ile birleştirir; sırayı gösteren sözcük eklemez."),
+    ("Firstly, I do my homework. Then I have a snack. Finally, I read a book.", "Sıra sözcüklerini ekler; etkinliklerden birini değiştirir."),
+    ("I always do my homework. I usually check my bag. I often read a book.", "Sıra sözcüğü yerine sıklık zarfı ekler; bunlar sırayı göstermez.")]),
+  "Yeni metin, yorumdaki iki isteği birden karşılamalıdır.", "İstekler: sırayı gösteren sözcükler ekle; etkinlikleri değiştirme. Firstly – Then – Finally.", "İki isteğe uyan metin A'dır.",
+  uyaran="belge", gorsel_islev="İlk metin ve öğretmenin yorumu yalnız kâğıttadır.",
+  g=lambda y: F.belge(y, "My Evening", "I do my homework. I check my bag. I read a book.\n\nTEACHER:  Good start! Add words that show the order. Don't change your activities.", ust="Kerem", renk="#B5527A", boy=44)),
+20: N("KG8", "öğretmenden yardım isteme mesajı", "Şıkları ilgisiz (futbol, deniz); resme bakınca tek yanıt kalıyor",
+  "Naz wants to write a message to her English teacher, Ms Kaya. Her message must be polite, say what she needs help with and suggest a time.\n\n**Which message is the best?**",
+  sec("B", "Dear Ms Kaya, I need some help with vocabulary work. Are you free tomorrow at lunch break?", [
+    ("Ms Kaya, I can't do the vocabulary work. Come and help me tomorrow at lunch break!", "Konuyu ve zamanı yazar; öğretmene emir cümlesi kullanır."),
+    ("Dear Ms Kaya, I need some help with my work. Can you please help me with it one day?", "Kibar yazar; hangi konuda ve ne zaman yardım istediği belli değildir."),
+    ("Dear Ms Kaya, I need some help with vocabulary work. It is very difficult for me.", "Kibar yazar ve konuyu söyler; zaman önermeyi unutur.")]),
+  "En iyi mesaj, verilen üç ölçütün hepsini karşılayan mesajdır.", "Kibar hitap: Dear; konu: vocabulary work; zaman: tomorrow at lunch break.", "Üç ölçütü karşılayan mesaj B'dir.", gorsel=None),
+}
+O = {
+1: P("KG12",
+  ("Write a paragraph of four or five sentences about your favourite school day. Include the lessons and the activities.", "My favourite day is Wednesday. We have Science and Music on Wednesdays. In Science, we do experiments in groups. In Music, we sing together.", 6, (3, "Günü ve dersleri yazıp etkinlikleri anlatmayan ya da üçten az doğru cümle kuran cevap 3 puan alır.")),
+  ("Finish your paragraph: explain why this day is better for you than another day in the timetable.", "I like Wednesday more than Monday because I learn better when I do experiments.", 4, (2, "Neden yazıp başka bir günle karşılaştırmayan cevap 2 puan alır."))),
+2: P("KG12",
+  ("Write a reply to Ayşe. Say what you did in class and what the homework is.", "We did an experiment in Science today. The homework is page 230, exercises 1 and 2.", 4, (2, "İki bilgiden yalnız birini açık yazan cevap 2 puan alır.")),
+  ("Write the date of the next exam in words and suggest a way to study for it. Explain why it is useful.", "The exam is on the twelfth of December. Let's revise together because we can ask each other questions.", 4, (2, "Tarihi doğru yazıp öneri ya da neden eklemeyen cevap 2 puan alır."))),
+3: ON("KG12", "öğrenciler için çalışma rehberi", "Davetiyeden bilgi aktarma işi; yazma değil okuma ölçüyor, 13. testle aynı belge",
+  "6A is writing a guide with the title \"Study Better!\" for the fifth graders. Mert describes his study routine for the guide, and he needs some advice.",
+  ("Write an opening sentence for the guide. Say who it is for and why you are writing it.", "This guide is for fifth graders, and it helps them study better.", 2, (1, "Okuru ya da amacı eksik bırakan cevap 1 puan alır.")),
+  ("Write two suggestions for two different problems in Mert's routine.", "Study a little every day, not only before the exam. Put your phone in another room.", 4, (2, "Yalnız bir sorun için uygun öneri yazan cevap 2 puan alır.")),
+  ("Choose one of your suggestions and explain how it helps Mert.", "When his phone is in another room, he doesn't read messages, and he can focus on his work.", 2, (1, "\"It is good\" gibi nasıl yardım ettiğini açıklamayan cevap 1 puan alır.")),
+  uyaran="belge", gorsel_islev="Mert'in rutini ve sorunları yalnız karttadır.",
+  g=lambda y: F.belge(y, "My Study Routine", "–  I study only on the evening before the exam.\n–  My phone is on my desk, and I answer all the messages.\n–  I read the new words once, and I forget them the next day.\n–  I never take a break.", ust="Mert · 5A", renk="#3E7CB1", boy=42)),
+4: P("KG17",
+  ("Write four notes in order for your paragraph. Use first, then, after that and finally.", "First: have a snack / Then: do homework / After that: revise my notes / Finally: check my bag", 4, (2, "Dört işi yazıp sıra sözcüklerini kullanmayan ya da yalnız iki uygun not yazan cevap 2 puan alır.")),
+  ("Choose two notes next to each other. Explain why you do them in this order.", "I do my homework before I check my bag because I need to put my homework in the bag.", 2, (1, "İki işi yazıp sıranın nedenini açıklamayan cevap 1 puan alır."))),
+5: P("KG18",
+  ("Write one strength of your writing. Give an example from your paragraph.", "I used sequence words. For example, I wrote \"First, we go to the lab.\"", 3, (1, "Güçlü yönü yazıp paragraftan örnek vermeyen cevap 1 puan alır.")),
+  ("Write one goal for your next writing and explain how you can reach it.", "I want to make fewer spelling mistakes. I can check the difficult words in a dictionary.", 3, (1, "Hedefi yazıp ona nasıl ulaşacağını belirtmeyen cevap 1 puan alır."))),
+}

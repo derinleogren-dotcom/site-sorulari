@@ -21,21 +21,21 @@
    "kok": "Surprised that Elif is always online, Can sends her a question. The chat is on Elif's phone, and her answer is missing.\n\n**Which line completes the chat, according to Can's reaction?**",
    "secenekler": [
     "Every day, for about four hours.",
-    "Never. I don't have a computer.",
-    "I go online on my phone.",
-    "Yesterday at five."
+    "Only at weekends, for ten minutes.",
+    "On my phone, in my bedroom.",
+    "I went online yesterday at five."
    ],
    "cevap": "A",
-   "ilke": "How often → sıklık.",
-   "veri": "Sonraki satır 'Wow, that's a lot!'",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "'How often' sıklık sorar; yanıt, Can'ın şaşkınlığına da uymalıdır.",
+   "veri": "Can: 'Wow, that's a lot!'",
+   "sonuc": "Sık ve uzun kullanımı anlatan yanıt A'dır.",
    "celdiriciler": {
-    "B": "'That's a lot!' ile çelişir.",
-    "C": "Sıklık sorusuna yanıt değil.",
-    "D": "Alışkanlık değil."
+    "B": "Sıklık bildirir ama 'that's a lot' tepkisine uymaz.",
+    "C": "Neyle ve nerede bağlandığını söyler, sıklığı söylemez.",
+    "D": "Alışkanlık yerine geçmişte bir kez yaptığı işi anlatır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "ekran",
@@ -43,7 +43,8 @@
     "tarif": "Elif'in telefonunda Can sohbeti; Elif'in cevabı boş, Can 'Vay, çok fazla!' diyor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -58,22 +59,22 @@
    "kok_tipi": "olumlu",
    "kok": "Emre is writing an article about his classmates' online habits for the school newspaper, so he sends Defne a question. His question is missing on his phone.\n\n**Which question should Emre ask Defne?**",
    "secenekler": [
-    "How old are you?",
-    "Where is your computer?",
-    "Who is your best friend?",
+    "How often do you go online?",
+    "How long do you stay online?",
+    "What do you usually cook at home?",
     "What do you usually do online?"
    ],
    "cevap": "D",
-   "ilke": "Yanıttan soru.",
-   "veri": "'I usually watch cooking videos.'",
-   "sonuc": "Doğru soru.",
+   "ilke": "Eksik soru, gelen yanıtın verdiği bilgiden bulunur.",
+   "veri": "'I usually watch cooking videos. I love making cakes!'",
+   "sonuc": "Yanıt, çevrim içiyken yapılan işi anlatır; soru D'dir.",
    "celdiriciler": {
-    "A": "Yanıt etkinlik.",
-    "B": "Yanıt etkinlik.",
-    "C": "Yanıt etkinlik."
+    "A": "'Usually' sözcüğünü görüp sıklık sorulduğunu sanır.",
+    "B": "Süre sorar; yanıtta saat ya da dakika yok.",
+    "C": "'Cooking' ve 'cakes' sözcüklerine takılır, videoları atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/02.png",
    "cizim": {
     "tur": "ekran",
@@ -81,7 +82,8 @@
     "tarif": "Emre'nin telefonunda Defne sohbeti; Emre'nin sorusu boş, Defne yemek videoları izliyor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -102,16 +104,17 @@
     "Too long! Maybe five hours."
    ],
    "cevap": "C",
-   "ilke": "How long → süre.",
-   "veri": "Amaç yanıtı uyumsuz.",
-   "sonuc": "Uygunsuz yanıt.",
+   "ilke": "'How long' süre sorar; süre bildirmeyen yanıt uygun değildir.",
+   "veri": "'About two hours', 'thirty minutes', 'five hours' süre bildirir.",
+   "sonuc": "'I use it for my homework' amaç bildirir, bu yüzden uygun değildir.",
    "celdiriciler": {
-    "A": "Uygun.",
-    "B": "Uygun.",
-    "D": "Uygun."
+    "A": "'About' sözcüğünün yaklaşık süre bildirdiğini fark etmez.",
+    "B": "'Not long' ifadesini olumsuz yanıt sanıp uygun bulmaz.",
+    "D": "'Too long!' ünlemini soruyla ilgisiz bir yorum sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -128,20 +131,20 @@
    "secenekler": [
     "On Mondays. I spend about four hours online.",
     "On Saturdays. I spend about four hours online.",
-    "On Wednesdays. I never go online.",
+    "On Saturdays. I spend about three hours online.",
     "On Fridays. I spend about four hours online."
    ],
    "cevap": "B",
-   "ilke": "Grafiğe dayalı yanıt.",
-   "veri": "Pzt 1, Çar 2, Cum 3, Cmt 4.",
-   "sonuc": "Cumartesi.",
+   "ilke": "Grafikteki en yüksek sütun, en çok zaman harcanan günü gösterir.",
+   "veri": "Pazartesi 1, çarşamba 2, cuma 3, cumartesi 4 saat.",
+   "sonuc": "Kerem en çok cumartesi günü çevrim içidir.",
    "celdiriciler": {
-    "A": "Pazartesi 1.",
-    "C": "Çarşamba 2.",
-    "D": "Cuma 3."
+    "A": "Saati doğru okur, sütunları sağdan sola sayar.",
+    "C": "Günü doğru bulur, bir önceki sütunun saatini okur.",
+    "D": "Okul haftasının son gününü seçer; cuma 3 saattir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "grafik",
@@ -149,7 +152,8 @@
     "tarif": "Başlıklı günlük grafiği (saat): Pzt 1, Çrş 2, Cum 3, Cmt 4 (W1 tekrarından ayrıştı).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -162,32 +166,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The IT teacher made a table of three students' Internet habits. In the lesson, she asks:\n<i>Teacher:</i> Elif, do you play online games?\n\n**What does Elif say, according to the table?**",
+   "kok": "At dinner, Elif's mother asks her about her day. Elif looks at the report on her tablet and answers.\nMother: You had your tablet in your hand after school. What did you do on it?\n\n**What does Elif say, according to the report?**",
    "secenekler": [
-    "Yes, I play them every day.",
-    "No, and I never read e-books either.",
-    "Yes, and I make video calls too.",
-    "No, I never play them. But I read e-books."
+    "I mostly played games, but I had a short lesson too.",
+    "I mostly wrote messages because I didn't have any lessons.",
+    "I had lessons for ten minutes, and then I wrote messages.",
+    "I mostly had lessons. I played games for only ten minutes."
    ],
    "cevap": "D",
-   "ilke": "Tablodan yanıt.",
-   "veri": "Elif: oyun ✗, video ✗, e-kitap ✓.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "'Mostly' en uzun süreli iş için kullanılır.",
+   "veri": "Video lessons 80, messages 25, games 10 dakika.",
+   "sonuc": "Elif en çok ders izledi, yalnız on dakika oyun oynadı.",
    "celdiriciler": {
-    "A": "Oyun ✗.",
-    "B": "E-kitap ✓.",
-    "C": "Oyun ✗."
+    "A": "Süreleri ters satırlardan okur; oyun 10 dakikadır.",
+    "B": "Mesaj süresini en uzun sanır, ders satırını atlar.",
+    "C": "10 dakikayı oyun yerine derslere yazar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/05.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T05.png",
    "cizim": {
     "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Adlı tablo: Can oyun+görüntülü; Elif yalnız e-kitap; Emre oyun+e-kitap (R1/W1 tekrarından ayrıştı).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi iş için ne kadar süre harcandığı yalnız rapordadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "tabletin günlük raporu",
+   "gorsel_islev": "Hangi iş için ne kadar süre harcandığı yalnız rapordadır."
   },
   {
    "no": 6,
@@ -200,24 +207,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "For her English project, Zeynep prepares a survey about Internet habits and writes some questions:\nI. How often do you go online?\nII. What do you usually do on the Internet?\nIII. What's your favourite colour?\nIV. How long do you spend online at weekends?\n\n**Which questions should Zeynep use in her survey?**",
+   "kok": "Zeynep wants to learn about the TIME that her classmates spend online. She writes four questions for her survey:\nI. How long do you stay online on school days?\nII. What time do you go online and what time do you stop in the evening?\nIII. Which websites do you visit most often?\nIV. How many hours are you online at weekends?\n\n**Which questions help Zeynep?**",
    "secenekler": [
     "I, II and IV",
-    "I and III",
+    "I, III and IV",
     "II and III",
-    "III and IV"
+    "I, II, III and IV"
    ],
    "cevap": "A",
-   "ilke": "Konuya uygun sorular.",
-   "veri": "Renk ilgisiz.",
-   "sonuc": "I, II, IV.",
+   "ilke": "Anket sorusu, öğrenilmek istenen bilgiyi (zaman) vermelidir.",
+   "veri": "I ve IV süreyi doğrudan sorar; II başlangıç ve bitiş saatini sorar, süre bunlardan bulunur; III hangi sitelere girildiğini sorar.",
+   "sonuc": "Zeynep'e I, II ve IV yardım eder.",
    "celdiriciler": {
-    "B": "III ilgisiz.",
-    "C": "III ilgisiz.",
-    "D": "III ilgisiz."
+    "B": "'Most often' ifadesini zaman bilgisi sanır, başlama ve bitiş saatinin süreyi verdiğini atlar.",
+    "C": "'What time' sorusunu bulur, süre soran iki soruyu atlar.",
+    "D": "Dört soru da internetle ilgili olduğu için hepsini uygun sayar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "süre anketi hazırlama",
+   "gorsel": null
   },
   {
    "no": 7,
@@ -232,22 +243,22 @@
    "kok_tipi": "olumlu",
    "kok": "A student from another class interviews Ali for a survey. Ali has already filled in a survey card.\n<i>Interviewer:</i> Do you shop online?\n\n**What does Ali answer, according to his survey card?**",
    "secenekler": [
-    "Yes, I always shop online.",
+    "Yes, I shop online every day.",
     "Yes, about two hours a day.",
     "No, I never shop online.",
-    "I sometimes buy books online."
+    "No, I only play online games."
    ],
    "cevap": "C",
-   "ilke": "Karttan yanıt.",
+   "ilke": "Soru alışverişle ilgilidir; karttaki 'online shopping' satırı okunur.",
    "veri": "Online shopping: never.",
-   "sonuc": "Doğru yanıt.",
+   "sonuc": "Ali internetten hiç alışveriş yapmaz.",
    "celdiriciler": {
-    "A": "never.",
-    "B": "Süre değil; alışveriş yok.",
-    "D": "never."
+    "A": "Günde iki saat bilgisini alışveriş sıklığı sanır.",
+    "B": "'Hours online a day' satırını alışveriş süresi sanır.",
+    "D": "Alışverişi doğru okur, kartta olmayan bir etkinlik ekler."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/07.png",
    "cizim": {
     "tur": "belge",
@@ -255,7 +266,8 @@
     "tarif": "Ali'nin anket kartı: günde 2 saat, görüntülü arama, alışveriş asla.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -264,36 +276,39 @@
    "ogrenme_ciktisi": "E8.5.SI1 Students will be able to talk about their Internet habits.",
    "beceri": "grafikten yanıt",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep's tablet shows a chart of what she does online. Can sees it and asks:\n<i>Can:</i> What do you mostly do online, Zeynep?\n\n**Which is Zeynep's answer, according to the chart?**",
+   "kok": "A journalist writes about farmers who use the Internet. She shows Mr. Demir his own notes and asks:\nJournalist: Why do you go online before breakfast?\n\n**What does Mr. Demir answer, according to his notes?**",
    "secenekler": [
-    "I mostly play games.",
-    "I mostly read e-books.",
-    "I mostly chat with friends.",
-    "I never read e-books."
+    "To see the milk prices. Then I can sell my milk.",
+    "To see the weather. Then I can plan my work.",
+    "To call my son. He gets up early in Canada.",
+    "To read the news. I have breakfast at half past five."
    ],
    "cevap": "B",
-   "ilke": "Grafikten yanıt.",
-   "veri": "Okuma 60, oyun 25, sohbet 15.",
-   "sonuc": "E-kitap.",
+   "ilke": "'Before breakfast' notlarda sabah 5.30 satırına karşılık gelir.",
+   "veri": "5.30: check the weather, plan the day.",
+   "sonuc": "Mr. Demir hava durumuna bakıp işini planlıyor.",
    "celdiriciler": {
-    "A": "25%.",
-    "C": "15%.",
-    "D": "60%."
+    "A": "Öğle saatinde yaptığı işi sabaha taşır.",
+    "C": "Akşam yaptığı görüntülü aramayı sabah sanır.",
+    "D": "Saati kahvaltı saati sanır; notlarda haber okumak yok."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/08.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T08.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı pasta: e-kitap %60, oyun %25, sohbet %15.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi saatte ne yaptığı yalnız çiftçinin notlarındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "çiftçinin internet kullanımı",
+   "gorsel_islev": "Hangi saatte ne yaptığı yalnız çiftçinin notlarındadır."
   },
   {
    "no": 9,
@@ -314,16 +329,17 @@
     "I online usually go after school."
    ],
    "cevap": "A",
-   "ilke": "Sıklık zarfı fiilden önce.",
-   "veri": "usually + go.",
-   "sonuc": "Doğru cümle.",
+   "ilke": "Sıklık zarfı, özne ile asıl fiil arasına gelir.",
+   "veri": "I + usually + go online + after school.",
+   "sonuc": "Doğru sözcük sırası A'dadır.",
    "celdiriciler": {
-    "B": "Zarf yeri yanlış.",
-    "C": "Sıra yanlış.",
-    "D": "Sıra yanlış."
+    "B": "Zarfı fiilden sonra koyar; bu sıra yalnız 'be' fiiliyle kullanılır.",
+    "C": "'Go online' kalıbını bölüp 'online' sözcüğünü fiilden önce yazar.",
+    "D": "'Online' sözcüğünü zarf gibi öznenin yanına koyar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -338,30 +354,30 @@
    "kok_tipi": "olumlu",
    "kok": "Defne is walking in the park when she calls Emre. Emre doesn't have any social media accounts.\n\n**Which answer fits Emre in the phone call in the pictures?**",
    "secenekler": [
-    "Yes, I post photos every day.",
-    "Yes, I have three accounts.",
-    "I always comment on my friends' posts.",
+    "Yes, but I only have one account.",
+    "Sometimes. I comment on my friends' posts.",
+    "Not today. I posted a photo yesterday.",
     "Not really. I think it wastes my time."
    ],
    "cevap": "D",
-   "ilke": "Bilgiye uygun yanıt.",
-   "veri": "Hesap yok.",
-   "sonuc": "Kullanmıyor.",
+   "ilke": "Yanıt, Emre hakkında verilen bilgiyle çelişmemelidir.",
+   "veri": "'Emre doesn't have any social media accounts.'",
+   "sonuc": "Sosyal medya kullanmadığını nedeniyle söyleyen yanıt D'dir.",
    "celdiriciler": {
-    "A": "Hesabı yok.",
-    "B": "Hesabı yok.",
-    "C": "Hesabı yok."
+    "A": "'Not any' bilgisini 'az' diye yorumlar.",
+    "B": "Yorum yazmak için hesap gerektiğini düşünmez.",
+    "C": "Olumsuz başlar ama dün paylaşım yaptığını söyleyip bilgiyle çelişir."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/10.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T10.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Defne parkta, Emre odasında.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -376,22 +392,23 @@
    "kok_tipi": "olumlu",
    "kok": "In a class discussion about screen time, the teacher asks Kerem a question:\n<i>Teacher:</i> Do you think you spend too much time online, Kerem?\n\n**Which answer gives an opinion AND a reason?**",
    "secenekler": [
-    "Yes.",
+    "Yes, I think so, and my parents and my teachers think so too.",
     "Yes, I think so, because I sometimes forget to do my homework.",
-    "I have a new laptop at home.",
-    "My sister uses the Internet too."
+    "I go online because I have to do research for my homework.",
+    "I spend two hours online every day, and three at weekends."
    ],
    "cevap": "B",
-   "ilke": "Görüş + gerekçe.",
-   "veri": "because.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Görüş 'I think' ile, gerekçe 'because' ile verilir; ikisi birlikte aranır.",
+   "veri": "'Yes, I think so, because I sometimes forget to do my homework.'",
+   "sonuc": "Hem görüş hem gerekçe yalnız B'dedir.",
    "celdiriciler": {
-    "A": "Gerekçe yok.",
-    "C": "Görüş yok.",
-    "D": "Soruya yanıt değil."
+    "A": "Görüşü bulur; başkalarının aynı düşünmesini gerekçe sanır.",
+    "C": "'Because' sözcüğünü görür; çok zaman harcayıp harcamadığını söylemiyor.",
+    "D": "Süre bilgisini görüş sanır; değerlendirme ve neden yok."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -406,22 +423,22 @@
    "kok_tipi": "olumlu",
    "kok": "Elif and Can recorded their daily time online for a week, and the teacher shows their averages on a graph:\n<i>Teacher:</i> Who spends more time online?\n\n**Which is Can's correct answer, according to the graph?**",
    "secenekler": [
-    "I do. I spend twice as much time as Elif.",
-    "We spend the same time online.",
+    "I do. I spend twice as much time online as Elif.",
+    "We both do. We spend the same time online every day.",
     "Elif does. She spends twice as much time online as me.",
-    "Elif does. She spends one hour more than me."
+    "Elif does. She spends one hour more online than me."
    ],
    "cevap": "C",
-   "ilke": "Karşılaştırma.",
-   "veri": "Elif 4, Can 2.",
-   "sonuc": "Elif; iki katı.",
+   "ilke": "Karşılaştırma için iki sütun birbirine oranlanır.",
+   "veri": "Elif 4, Can 2 saat; 4 = 2 × 2.",
+   "sonuc": "Elif, Can'ın iki katı zaman harcıyor.",
    "celdiriciler": {
-    "A": "Can 2, Elif 4.",
-    "B": "4 ve 2.",
-    "D": "İki saat fark."
+    "A": "İki kat ilişkisini bulur, kişileri yer değiştirir.",
+    "B": "Farklı yükseklikteki iki sütunu eşit sanır.",
+    "D": "Farkı (4 − 2) yanlış hesaplar."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/12.png",
    "cizim": {
     "tur": "grafik",
@@ -429,7 +446,8 @@
     "tarif": "Başlıklı grafik: Elif 4 saat, Can 2 saat.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 13,
@@ -442,24 +460,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Two students prepared a short interview about Internet habits, but the lines got mixed up:\nI. About an hour. I play games with my cousin.\nII. Do you go online every day?\nIII. Yes, I do. Every evening.\nIV. How long do you stay online?\n\n**Which is the correct order of the conversation?**",
+   "kok": "Mert interviews a new student for the class magazine, but he forgets to write his questions:\n(1) ______\n\"Twice a day. Before school and after dinner.\"\n(2) ______\n\"My old laptop. The screen of my phone is broken.\"\n\n**Which questions did Mert ask?**",
    "secenekler": [
-    "IV – I – II – III",
-    "II – IV – III – I",
-    "III – II – I – IV",
-    "II – III – IV – I"
+    "(1) How long do you stay online?  (2) What do you use to go online?",
+    "(1) How often do you go online?  (2) Where do you usually go online?",
+    "(1) When did you go online?  (2) What happened to your phone?",
+    "(1) How often do you go online?  (2) What do you use to go online?"
    ],
    "cevap": "D",
-   "ilke": "Soru-yanıt akışı.",
-   "veri": "II→III, IV→I.",
-   "sonuc": "II – III – IV – I.",
+   "ilke": "Her soru, altındaki yanıtın verdiği bilgi türüne göre bulunur.",
+   "veri": "'Twice a day' sıklık; 'my old laptop' kullanılan araç.",
+   "sonuc": "Sorular 'How often' ve 'What do you use' ile başlar.",
    "celdiriciler": {
-    "A": "Önce 'every day?' sorusu mantıklı.",
-    "B": "Yanıtlar soruların hemen ardından.",
-    "C": "Yanıt sorudan önce olmaz."
+    "A": "'Twice a day' ifadesini süre sanır.",
+    "B": "Birinciyi bulur, 'laptop' yanıtını yer bilgisi sanır.",
+    "C": "Alışkanlığı geçmiş olay sanır, yanıttaki ek bilgiye soru yazar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "sınıf röportajının soruları",
+   "gorsel": null
   },
   {
    "no": 14,
@@ -474,30 +496,30 @@
    "kok_tipi": "olumlu",
    "kok": "For a project on older people and technology, a student visits Grandpa Hasan at home, and he talks about his Internet use.\n\n**How often does Grandpa Hasan use the Internet?**",
    "secenekler": [
-    "Every day",
+    "Once a day",
     "Once a week",
-    "Twice a day",
+    "Twice a week",
     "Never"
    ],
    "cevap": "B",
-   "ilke": "Sıklık ifadesi.",
-   "veri": "'only on Sundays'.",
-   "sonuc": "Haftada bir.",
+   "ilke": "Sıklık, 'only', 'once' gibi ifadelerden anlaşılır.",
+   "veri": "'I only check my e-mails on Sundays, once a week.'",
+   "sonuc": "Dede interneti haftada bir kullanıyor.",
    "celdiriciler": {
-    "A": "Haftada bir.",
-    "C": "Haftada bir.",
-    "D": "Kullanıyor."
+    "A": "'Once' sözcüğünü bulur, 'a week' ifadesini atlar.",
+    "C": "'E-mails' çoğulunu birden çok kullanım sanır.",
+    "D": "'I don't use the Internet much' cümlesini hiç kullanmıyor diye anlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/14.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T14.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Salonda dede ve bilgisayar; balonda haftada bir e-posta.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -506,36 +528,39 @@
    "ogrenme_ciktisi": "E8.5.SI1 Students will be able to talk about their Internet habits.",
    "beceri": "rutin anlatma",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf drew his evening online routine for a class project. A friend asks him:\n<i>Friend:</i> What do you do online at 6 p.m.?\n\n**Which is Yusuf's answer, according to the routine chart?**",
+   "kok": "Yusuf wrote down his daily time online in June and in October. His friend looks at the table and asks:\nFriend: Have your habits changed?\n\n**What does Yusuf answer, according to the table?**",
    "secenekler": [
-    "I watch videos.",
-    "I do my homework.",
-    "I chat with my friends.",
-    "I go to bed."
+    "Yes. I play less, and I watch more English videos now.",
+    "Yes. I play more, and I watch fewer English videos now.",
+    "Yes. I play less, and I write fewer messages now.",
+    "No. I spend the same time on the same things now."
    ],
    "cevap": "A",
-   "ilke": "Rutinden yanıt.",
-   "veri": "1 ödev, 2 video, 3 sohbet.",
-   "sonuc": "Video.",
+   "ilke": "Değişim, her satırdaki iki değer karşılaştırılarak söylenir.",
+   "veri": "Oyun 120 → 30, İngilizce video 10 → 60, mesaj 40 → 40.",
+   "sonuc": "Oyun azalmış, İngilizce videolar artmış.",
    "celdiriciler": {
-    "B": "5'te.",
-    "C": "7'de.",
-    "D": "Rutinde yok."
+    "B": "Haziran ile ekim sütunlarını yer değiştirir.",
+    "C": "Oyundaki azalmayı bulur, aynı kalan mesajları da azaldı sanır.",
+    "D": "Yalnız değişmeyen son satıra bakar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "şema",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Akşam rutini akışı: 17.00 ödev, 18.00 ? (kamera), 19.00 sohbet.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki ayın süreleri yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "yaz ve güz alışkanlıkları",
+   "gorsel_islev": "İki ayın süreleri yalnız tablodadır."
   },
   {
    "no": 16,
@@ -548,32 +573,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the school's 'My Online Hobby' video, Ece says:\n\"I use the Internet to learn how to cook. I watch recipes and cook soup for my family at the weekend.\"\n\n**Which of pictures A–D shows Ece's online habit?**",
+   "kok": "Mert talks about one of his habits:\nMert: I check my phone as soon as I open my eyes. I do it even before I say \"Good morning\" to my family.\n\n**Which friend has the SAME habit?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Can: Really? My phone stays in the kitchen until breakfast.",
+    "Ali: I see. I check my phone before I go to sleep.",
+    "Ece: Me too! My phone is the first thing I touch in the morning.",
+    "Naz: Me too! I say \"Good morning\" to my family first."
    ],
    "cevap": "C",
-   "ilke": "Alışkanlığın konusu.",
-   "veri": "Yemek tarifleri.",
-   "sonuc": "Çorba (C).",
+   "ilke": "Aynı alışkanlık, hem eylemin hem zamanın aynı olması demektir.",
+   "veri": "Mert: uyanır uyanmaz telefon. Ece: sabah ilk dokunduğu şey telefon.",
+   "sonuc": "Mert ile aynı alışkanlığı olan Ece'dir.",
    "celdiriciler": {
-    "A": "Müzik.",
-    "B": "Spor.",
-    "D": "Hayvanlar."
+    "A": "Sabah ve telefon sözcüklerini görür; Can telefona hemen bakmıyor.",
+    "B": "Aynı eylemi bulur, zamanın gece olduğunu atlar.",
+    "D": "'Me too' ifadesine güvenir; Naz önce ailesiyle konuşuyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/16.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: gitar, top, çorba, aslan.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "sabah telefon alışkanlığı"
   },
   {
    "no": 17,
@@ -589,21 +610,22 @@
    "kok": "A journalist from a children's magazine interviews students at the school gate:\n<i>Interviewer:</i> Can you tell me about your Internet habits?\n\n**Which is the best answer to the journalist?**",
    "secenekler": [
     "I go online every evening for an hour. I mostly do research for my homework.",
-    "My computer is grey, and it is on my desk.",
-    "The Internet was invented many years ago.",
-    "My brother's name is Mert, and he is twelve."
+    "I went online last night for an hour. I found a photo for my homework.",
+    "I have a fast computer in my room. My father bought it for my homework.",
+    "I think students should go online for an hour. It is good for homework."
    ],
    "cevap": "A",
-   "ilke": "Sıklık + süre + etkinlik.",
-   "veri": "Kişisel alışkanlık.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Alışkanlık sorusuna sıklık, süre ve etkinlik bilgisiyle yanıt verilir.",
+   "veri": "'Every evening for an hour … mostly do research for my homework.'",
+   "sonuc": "Üç bilgiyi de veren yanıt A'dır.",
    "celdiriciler": {
-    "B": "Alışkanlık değil.",
-    "C": "Kişisel değil.",
-    "D": "İlgisiz."
+    "B": "Alışkanlık yerine dün akşamki tek olayı anlatır.",
+    "C": "Bilgisayarını tanıtır, internette ne yaptığını söylemez.",
+    "D": "Kendi alışkanlığını değil genel bir öneriyi söyler."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -618,22 +640,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ali asks Elif about her online habits by message. Her answer is missing on Elif's phone.\n\n**Which line completes the chat, according to Ali's last message?**",
    "secenekler": [
-    "On my tablet.",
-    "Because I like it.",
-    "With my brother.",
+    "Before I do my homework.",
+    "Because I like watching videos.",
+    "On my tablet in the living room.",
     "After I finish my homework."
    ],
    "cevap": "D",
-   "ilke": "When → zaman.",
-   "veri": "Soru: When…?",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "'When' zaman sorar; yanıt, Ali'nin övdüğü bir alışkanlık olmalıdır.",
+   "veri": "Ali: 'When do you usually go online?' … 'That's a good habit!'",
+   "sonuc": "Önce ödevini bitirdiğini söyleyen yanıt D'dir.",
    "celdiriciler": {
-    "A": "'When' sorusu.",
-    "B": "'When' sorusu.",
-    "C": "'When' sorusu."
+    "A": "Zaman bildirir ama 'good habit' tepkisine uymaz.",
+    "B": "'When' sorusuna 'why' yanıtı verir.",
+    "C": "Zaman yerine araç ve yer söyler."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/18.png",
    "cizim": {
     "tur": "ekran",
@@ -641,7 +663,8 @@
     "tarif": "Elif'in telefonunda Ali sohbeti; Elif'in cevabı boş, Ali 'iyi bir alışkanlık' diyor.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -657,21 +680,22 @@
    "kok": "Kerem talks about his morning routine in an English speaking exam, but he makes a mistake:\n\"I am never go online before breakfast.\"\n\n**How should Kerem correct his sentence?**",
    "secenekler": [
     "I never going online before breakfast.",
-    "I am never going online before breakfast always.",
+    "I don't never go online before breakfast.",
     "I never go online before breakfast.",
-    "Never I go online before breakfast."
+    "I go never online before breakfast."
    ],
    "cevap": "C",
-   "ilke": "Geniş zaman + sıklık zarfı.",
-   "veri": "am gereksiz.",
-   "sonuc": "Doğru cümle.",
+   "ilke": "Geniş zamanda asıl fiil varken 'am' kullanılmaz; zarf fiilden önce gelir.",
+   "veri": "'I am never go' yapısında iki fiil var.",
+   "sonuc": "Doğru cümle: I never go online before breakfast.",
    "celdiriciler": {
-    "A": "Fiil hatalı.",
-    "B": "Hatalı ve gereksiz.",
-    "D": "Sıra hatalı."
+    "A": "'Am'i atar ama fiile gereksiz '-ing' ekler.",
+    "B": "'Never' zaten olumsuzken ikinci bir olumsuzluk ekler.",
+    "D": "'Am'i atar, zarfı fiilden sonraya koyar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -686,30 +710,30 @@
    "kok_tipi": "olumlu",
    "kok": "Can went online at 3 p.m. and stopped at 6 p.m. His mother calls him from the kitchen to ask about it.\n\n**What does Can answer in the pictures?**",
    "secenekler": [
-    "For thirty minutes, Mum.",
+    "For six hours, Mum. Sorry!",
     "For three hours, Mum. Sorry!",
-    "At three o'clock, Mum.",
-    "Every day, Mum."
+    "At three o'clock, Mum. Sorry!",
+    "Until six o'clock, Mum. Sorry!"
    ],
    "cevap": "B",
-   "ilke": "How long → süre.",
-   "veri": "3–6 = 3 saat.",
-   "sonuc": "Üç saat.",
+   "ilke": "Süre, başlangıç ve bitiş saatinin farkıdır; 'how long' süre sorar.",
+   "veri": "15.00'te başladı, 18.00'de bıraktı; 6 − 3 = 3.",
+   "sonuc": "Can üç saat çevrim içiydi.",
    "celdiriciler": {
-    "A": "3 saat.",
-    "C": "Süre sorusu.",
-    "D": "Sıklık değil."
+    "A": "Bitiş saatini süre sanır.",
+    "C": "Başlangıç saatini söyler; soru süreyi soruyor.",
+    "D": "Ne zaman bitirdiğini söyler, toplam süreyi vermez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/20.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T20.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Anne mutfakta, Can odasında.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   }
  ]
 }

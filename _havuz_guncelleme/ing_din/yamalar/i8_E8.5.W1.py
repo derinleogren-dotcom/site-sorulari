@@ -1,0 +1,97 @@
+# İngilizce 8 · E8.5.W1
+def N(kg, alan, neden, kok, harf, dogru, c, ilke, veri, sonuc, **k):
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **sec(harf, dogru, c), ilke=ilke, veri=veri, sonuc=sonuc, **({"gorsel": None} if "g" not in k else {}), **k)
+def X(ilke, veri, sonuc, cd=None, **k):
+    d = dict(karar="onar", ilke=ilke, veri=veri, sonuc=sonuc, **k)
+    if cd: d["celdiriciler"] = cd
+    return d
+BT = []; BO = []
+T = {
+1: X("Paragraftaki her bilgi karttaki satırla karşılaştırılır.", "Her gün, 2 saat, bilim videoları, oyun: never.", "Dört bilgiye de uyan paragraf A'dır.",
+  **sec("A", "I go online every day for about two hours. I usually watch science videos, but I never play online games.", [("I go online every day for about two hours. I usually play online games, but I never watch science videos.", "Sıklık ve süreyi doğru yazar, iki etkinliği yer değiştirir."), ("I go online twice a day for about an hour. I usually watch science videos, but I never play online games.", "'2 hours' bilgisini günde iki kez diye yorumlar."), ("I go online every day for about two hours. I usually watch science videos, and I sometimes play online games.", "Son satırdaki 'never' sözcüğünü 'sometimes' yapar.")])),
+2: X("Konu cümlesi, paragrafın bütününü kapsayan genel bir cümledir.", "Paragrafın konusu: Defne'nin internet alışkanlıkları.", "Bu konuyu tanıtan genel cümle D'dir.",
+  **sec("D", "I use the Internet a lot in my daily life.", [("After that, I send messages to my cousins.", "Konuya uygun ama 'after that' ile ortada olması gereken bir ayrıntıdır."), ("In short, I should spend less time online.", "Konuya uygun ama 'in short' ile biten bir sonuç cümlesidir."), ("The Internet started many years ago.", "İnternetten söz eder ama kişinin alışkanlığını tanıtmaz.")])),
+3: X("Eksik cümle, önceki saat bilgisine ve 'After that' ifadesine bağlanmalıdır.", "Önce: 'I go online every day after school.' Sonra: 'After that, I watch music videos…'", "Videodan önce yapılan işi anlatan cümle B'dir.",
+  **sec("B", "I usually do research for my homework.", [("I never go online on school days.", "'Every day after school' bilgisiyle çelişir."), ("In short, I like the Internet very much.", "Konuya uyar ama sonuç cümlesini paragrafın ortasına koyar."), ("Finally, I turn off my computer.", "'Finally' ile bitirir; ardından 'After that' geliyor.")])),
+4: N("KG8", "günün saatlerine göre kullanım", "gün gün 1-2-3-4 saat grafiği SI1'de aynen vardı",
+  "Ali wants to write about the time of day when he goes online. His tablet shows this graph.\n\n**Which sentence should Ali write, according to the graph?**",
+  "C", "I mostly go online after dinner.", [("I mostly go online before school.", "En kısa sütunu en uzun sanır; 5 dakikadır."), ("I never go online at lunchtime.", "Kısa sütunu hiç kullanmamak diye yorumlar; 10 dakika var."), ("I stay online for an hour in bed.", "Yatakta geçen 20 dakikayı akşamki süreyle karıştırır.")],
+  "'Mostly' en yüksek sütun için kullanılır.", "Okuldan önce 5, öğle 10, akşam yemeğinden sonra 90, yatakta 20 dakika.", "Ali en çok akşam yemeğinden sonra çevrim içidir.",
+  uyaran="grafik", gorsel_islev="Günün saatlerine göre süreler yalnız grafiktedir.",
+  g=lambda y: K8.cubuk(y, "Ali's time online today (minutes)", ["before school", "lunchtime", "after dinner", "in bed"], [5, 10, 90, 20], 100, 10, y_adi="Minutes")),
+5: N("KG7", "sıklık formu", "etiketsiz simgeli tik/çarpı tablosu; şıklar tek satıra bakınca eleniyordu",
+  "Emre filled in a form about his Internet habits. Now he is writing a sentence for his paragraph.\n\n**Which sentence is correct for Emre, according to the form?**",
+  "A", "I read e-books every night, but I never make video calls.", [("I play online games every night, and I rarely shop online.", "Alışverişi doğru okur, oyunun hafta sonu olduğunu atlar."), ("I make video calls at weekends, but I never shop online.", "Oyun ile görüntülü arama satırlarını karıştırır."), ("I rarely read e-books, but I play online games at weekends.", "Oyunu doğru okur, e-kitap ile alışverişin sıklığını karıştırır.")],
+  "Cümledeki iki bilginin ikisi de formla uyuşmalıdır.", "E-books: every night; video calls: never; games: at weekends; shopping: rarely.", "İki bilgisi de doğru olan cümle A'dır.",
+  uyaran="tablo", gorsel_islev="Etkinliklerin sıklığı yalnız formdadır.",
+  g=lambda y: K8.tablo(y, "Emre's Internet habits", ["", "How often?"], [["Read e-books", "every night"], ["Make video calls", "never"], ["Play online games", "at weekends"], ["Shop online", "rarely"]], ilk_gen=0.45, renk="mor", H=780)),
+6: N("KG7", "sıklık cümlelerini ayıklama", "amca Ankara'da yaşıyor maddesi okunmadan eleniyordu",
+  "Yusuf's teacher says, \"In your paragraph, tell us HOW OFTEN you do things online.\" Yusuf writes these sentences:\nI. I check the football news twice a week.\nII. I hardly ever shop online.\nIII. I have got two e-mail accounts.\nIV. I upload a photo once a month.\n\n**Which sentences say how often?**",
+  "D", "I, II and IV", [("I and IV", "Sayı ile verilen sıklıkları bulur, 'hardly ever' ifadesini tanımaz."), ("I, III and IV", "'Two e-mail accounts' ifadesindeki sayıyı sıklık sanır."), ("II and III", "'Hardly ever' ifadesini bulur, 'twice' ve 'once' sözcüklerini atlar.")],
+  "Sıklık, 'twice a week', 'hardly ever', 'once a month' gibi ifadelerle verilir.", "I, II ve IV'te sıklık ifadesi var; III hesap sayısını söylüyor.", "Sıklık bildiren cümleler I, II ve IV'tür."),
+7: X("Notların hepsi (iş, kişi, gün, süre) tek cümlede doğru yer almalıdır.", "chat / cousins / every Sunday / one hour.", "Dört notu da doğru kullanan cümle C'dir.",
+  **sec("C", "I chat with my cousins online every Sunday for an hour.", [("I chat with my cousins online every day for an hour.", "Üç notu doğru yazar, günü 'every day' yapar."), ("I chat with my cousins online every Sunday at one.", "'One hour' süresini saat bir diye anlar."), ("I play with my cousins online every Sunday for an hour.", "'Chat' yerine başka bir etkinlik yazar.")])),
+8: X("Sonuç cümlesi, anlatılan sorundan çıkarılan genel sonucu verir.", "'Sometimes I stay online until midnight, and I feel tired at school.'", "Daha az zaman geçirme kararı bu sonuçtur.",
+  **sec("B", "So, I think I need to spend less time online.", [("So, I think I need to go to bed after midnight.", "'So' ile başlar ama sorunu büyüten bir sonuç yazar."), ("First, I turn on my computer in my room.", "Giriş ya da sıralama cümlesini sona koyar."), ("For example, I chat with Ali and Naz.", "'For example' bir ayrıntı getirir, paragrafı bitirmez.")])),
+9: X("Birbirine ters düşen iki cümle 'However' ile bağlanır.", "Oyunları çok seviyor ↔ yalnız hafta sonu oynuyor.", "Doğru bağlaç 'However'dır.",
+  **sec("D", "However", [("Because", "İkinci cümledeki 'because' ile karıştırır; burada neden değil zıtlık var."), ("For example", "İkinci cümleyi oyun sevgisinin örneği sanır."), ("Therefore", "Zıtlık yerine sonuç kurar; çok sevmek az oynamaya yol açmaz.")])),
+10: X("Üçüncü adım 'my opinion'; cümle bir görüş bildirmelidir.", "1: how often, 2: what I do, 3: my opinion.", "'I think' ile görüş bildiren cümle B'dir.",
+  **sec("B", "I think the Internet is very useful, but we should use it carefully.", [("I usually go online every evening, but I don't stay for a long time.", "Birinci adımın (sıklık) cümlesini yazar."), ("I mostly watch cooking videos, but I sometimes play games, too.", "İkinci adımın (etkinlik) cümlesini yazar."), ("I read other people's opinions online, but I don't write comments.", "'Opinions' sözcüğünü görür; bu bir etkinliktir, görüş değildir.")])),
+11: X("Paragraf konu cümlesiyle başlar, zaman sırasıyla ilerler, 'Finally' ile biter.", "II konu; III sabah; IV okuldan sonra; I yatmadan önce.", "Doğru sıra II – III – IV – I'dir.",
+  dict(B="'Finally' ile başlayan cümleyi paragrafın başına koyar.", C="Sabahı anlatan cümleyi genel konu cümlesinden öne alır.", D="Okul sonrasını sabahtan önce yazar, zaman sırasını bozar.")),
+12: X("Yüzde 50 'half' sözcüğüyle anlatılır.", "Video %50, oyun %30, ödev %20.", "Zamanının yarısını video izleyerek geçiriyor.",
+  **sec("C", "I spend half of my online time watching videos.", [("I spend half of my online time playing games.", "'Half' ifadesini bulur, oyunun %30 olduğunu görmez."), ("I spend more time on homework than on games.", "%20 ile %30'u ters karşılaştırır."), ("I spend the same time on games and homework.", "Yakın büyüklükteki iki dilimi eşit sayar.")])),
+13: X("Geniş zamanda 'I' ile fiil yalın kullanılır; 'every day' önüne 'in' almaz.", "'I am spend' ve 'in every day' yanlıştır.", "İki yanlışı da düzelten cümle D'dir.",
+  **sec("D", "I spend two hours online every day.", [("I am spending two hours online in every day.", "Fiili '-ing' ile düzeltir, 'in every day' yanlışını bırakır."), ("I am spend two hours online every day.", "'In' sözcüğünü atar, 'am spend' yanlışını bırakır."), ("I spend two hours online in every day.", "Fiili düzeltir, 'in every day' yanlışını bırakır.")])),
+14: N("KG4", "kendiyle çelişen paragraf", "kız kardeşin kedisi cümlesi okunmadan eleniyordu",
+  "Can wants to say in his paragraph that he doesn't use the Internet much. His teacher tells him that one sentence says the opposite.\n\n**Which sentence should Can take out of his paragraph?**",
+  "A", "I watch films on my tablet all evening.", [("I check my messages for ten minutes after school.", "İnternet kullandığını söylediği için çelişki sanır; on dakika kısadır."), ("I never take my phone to my bedroom.", "'Phone' sözcüğüne takılır; bu cümle ana fikri destekliyor."), ("At weekends, I prefer to ride my bike.", "İnternetten söz etmediği için konu dışı sanır; başka tercihini gösterir.")],
+  "Paragraftaki her cümle ana fikri desteklemelidir.", "Ana fikir: 'I don't spend much time online.' Çelişen: 'all evening'.", "Bütün akşam film izlediğini söyleyen cümle çıkarılmalıdır.",
+  uyaran="metin", gorsel_islev="Cümlelerin bağlamı ve ana fikir yalnız sayfadadır.",
+  g=lambda y: K8.sayfa(y, "Me and the Internet · Can", "I don't spend much time online. I check my messages for ten minutes after school. I watch films on my tablet all evening. I never take my phone to my bedroom. At weekends, I prefer to ride my bike.", tur="not")),
+15: X("Sıklık zarfı fiilden önce gelir; 'chat' kişiyle birlikte 'with' alır.", "usually, chat, online sözcükleri bankada.", "Dil ve anlam bakımından doğru cümle B'dir.",
+  **sec("B", "I usually chat with my friends online.", [("I chat usually with my friends online.", "Sözcükleri doğru seçer, zarfı fiilden sonra koyar."), ("I usually chat my friends online.", "'Chat' fiilinden sonra 'with' kullanmayı unutur."), ("I never usually download with my friends.", "İki sıklık zarfını birlikte kullanır, 'download' neyi belirtmez.")])),
+16: N("KG9", "öğretmen notuna göre ekleme", "çorba–top–gitar–aslan resimleri dört birimde aynı",
+  "Ece gave her first draft to her teacher. The teacher wrote a comment under it.\n\n**Which sentence should Ece add to her paragraph?**",
+  "C", "On Saturdays, I make video calls with my cousins for an hour.", [("On Mondays, I do research for my science homework for an hour.", "Süre ve etkinlik yazar ama yine hafta içi bir gün seçer."), ("At weekends, I visit my cousins in the village with my family.", "Hafta sonunu yazar ama internet alışkanlığından söz etmez."), ("I think weekends are too short, and I feel tired on Mondays.", "'Weekends' sözcüğünü kullanır; bir görüş yazar, alışkanlık değil.")],
+  "Eklenecek cümle, öğretmenin istediği iki koşula birden uymalıdır.", "'You only wrote about weekdays. Add one online habit for the weekend.'", "Hafta sonu yapılan çevrim içi işi anlatan cümle C'dir.",
+  uyaran="belge", gorsel_islev="Öğretmenin ne istediği yalnız kâğıttaki yorumdadır.",
+  g=lambda y: K8.sayfa(y, "My Internet Habits · Ece", "I go online every day after school. I do my homework first. Then I listen to music for half an hour. On Fridays, I watch a film.\n\nTEACHER: Good start, Ece! But you only wrote about weekdays. Please add one online habit for the weekend.", tur="gunluk")),
+17: X("Birbirine eklenen iki etkinlik 'and' ile bağlanır, ortak özne yinelenmez.", "read the news + watch science videos.", "Doğru birleştirme B'dir.",
+  **sec("B", "I read the news and watch science videos online.", [("I read the news but watch science videos online.", "Aralarında zıtlık olmayan iki işi 'but' ile bağlar."), ("I read the news and watching science videos online.", "'And' ile bağlar, ikinci fiilin biçimini bozar."), ("I read the news because watch science videos online.", "Neden ilişkisi kurar ve özneyi unutur.")])),
+18: X("Paragrafta tam cümle ve geniş zaman kullanılır; özne yazan kişidir.", "Soru: 'When do you usually go online?' Yanıt: 'After I finish my homework.'", "Tam ve doğru cümle D'dir.",
+  **sec("D", "I usually go online after I finish my homework.", [("Usually after I finish my homework.", "Sohbet yanıtını aynen alır; ana cümlesi yoktur."), ("I usually finish my homework after I go online.", "'After' sözcüğünün bağlı olduğu işi değiştirip sırayı bozar."), ("I went online after I finished my homework.", "Alışkanlığı geçmişte bir kez olmuş gibi yazar.")])),
+19: X("İyi paragrafta konu cümlesi, ayrıntı ve sonuç bulunur; dil doğrudur.", "Her gün kullanım → ödev araştırması ve sohbet → görüş.", "Bu öğelerin hepsi A'dadır.",
+  **sec("A", "I use the Internet every day. I usually do research for school and sometimes chat with friends. I think it is useful, but I try not to stay online too long.", [
+    ("I use the Internet every day. My school is near my house, and I walk there with my friends. It is a big school, and I like my teachers a lot.", "Doğru başlar, ikinci cümlede konudan ayrılıp okulu anlatır."),
+    ("I using the Internet every day. I usually does research for school and sometimes chat friends. I think it useful, but I trying not to stay online.", "Düzeni iyidir ama fiillerin çoğu yanlış yazılmıştır."),
+    ("I think it is useful, but I try not to stay online too long. For example, chat. Every day. And sometimes research for school on the Internet.", "Sonuçla başlar, eksik cümlelerle devam eder.")])),
+20: N("KG15", "paragrafa başlık bulma", "T8 ile aynı iş (sonuç cümlesi); çeldiriciler konu dışıydı",
+  "Zeynep has finished her paragraph, but it doesn't have a title yet.\n\n**Which is the best title for Zeynep's paragraph?**",
+  "C", "My Second School: The Internet", [("My Favourite History Videos", "Yalnız bir ayrıntıyı (tarih videoları) başlık yapar."), ("How to Choose an English App", "'App' sözcüğünü bulur; paragraf uygulama seçmeyi anlatmıyor."), ("My Problems with the Internet", "Konuyu bulur ama paragrafta sorun değil yarar anlatılıyor.")],
+  "Başlık, paragraftaki bütün örnekleri kapsamalıdır.", "Tarih videoları, bilim yazıları, İngilizce sözcük uygulaması: hepsi öğrenme.", "Üçünü de kapsayan başlık C'dir.",
+  uyaran="metin", gorsel_islev="Paragraf yalnız sayfadadır.",
+  g=lambda y: K8.sayfa(y, "______________", "I use the Internet to learn. On weekdays, I watch short history videos before dinner. At weekends, I read science articles about animals. I also learn ten English words a day with an app. I don't need a bus to get to these lessons!", tur="blog")),
+}
+O = {
+1: dict(karar="onar", kurgu="KG17", parts=[
+  ("Complete Elif's sentence: \"I usually ____ online after school.\"", "I usually do my homework online after school.", 2, (1, "Uygun bir etkinlik yazıp fiilin biçimini yanlış kullanan cevap 1 puan alır.")),
+  ("Write TWO more sentences for Elif. Say how often she chats with friends and how long she stays online.", "I sometimes chat with my friends. I stay online for about an hour.", 3, (1, "Sıklık ve süreden yalnız birini yazan cevap 1 puan alır.")),
+  ("Write a title for her paragraph and explain why it is suitable.", "My Internet Habits, because she writes about what she does online every day.", 2, (1, "Uygun bir başlık yazıp nedenini açıklamayan cevap 1 puan alır."))]),
+2: dict(karar="onar", kurgu="KG15", parts=[
+  ("Write TWO sentences about what Can does most and least online.", "Can watches videos most: ten hours a week. He reads the news least: two hours a week.", 2, (1, "Yalnız en çok ya da yalnız en az yaptığı işi yazan cevap 1 puan alır.")),
+  ("Compare Can's time on games and homework in ONE sentence.", "He spends more time on games than on homework.", 2, (1, "İki süreyi yazıp karşılaştırma cümlesi kurmayan cevap 1 puan alır.")),
+  ("Write ONE piece of advice for Can with a reason.", "He should watch fewer videos because he needs more time for his homework.", 3, (1, "Öneri yazıp nedenini belirtmeyen cevap 1 puan alır."))]),
+3: dict(karar="onar", kurgu="KG7", parts=[
+  ("Turn the notes into a paragraph of at least FOUR sentences.", "I always check my messages after I wake up. I have online lessons on weekdays. I rarely play games. I have a video call with my grandma once a week.", 4, (2, "Notların en az ikisini doğru cümleye çeviren cevap 2 puan alır.")),
+  ("Write a concluding sentence for the paragraph. Give Zeynep's opinion.", "I think I use the Internet in a useful way.", 2, (1, "Bitiş cümlesi yazıp görüş bildirmeyen cevap 1 puan alır."))]),
+4: dict(karar="onar", kurgu="KG9", parts=[
+  ("Write what the problem is. Use the time on the phone in your answer.", "It is after midnight, but Kerem is still online. He doesn't sleep early.", 3, (1, "\"He is online\" yazıp geç saati belirtmeyen cevap 1 puan alır.")),
+  ("Write Kerem's reply. Promise TWO changes in his habits.", "You are right, Mum. I will turn off my phone at 10, and I will play games only at weekends.", 3, (1, "Yalnız bir değişiklik sözü yazan cevap 1 puan alır."))]),
+5: dict(karar="yenile", kurgu="KG4", baglam_alani="taslağı akıcı hale getirme", neden="gitar–sepet–bilgisayar resimleri L1, L2 ve SI2'de de aynı", gorsel=None, uyaran="metin",
+  kok="Defne's teacher reads her paragraph and says, \"Your ideas are good, but the sentences are too short. Join them with linkers.\"\n\"I like the Internet. I use it for my homework. I use it for music. I don't use it at night. It is bad for my sleep. My brother uses it at night. He is always tired in the morning.\"",
+  parts=[
+  ("Join the sentences about Defne. Use 'and' and 'because'.", "I use the Internet for my homework and for music. I don't use it at night because it is bad for my sleep.", 4, (2, "İki bağlaçtan yalnız birini doğru kullanan cevap 2 puan alır.")),
+  ("Join the sentences about her brother. Use 'so'.", "My brother uses it at night, so he is always tired in the morning.", 2, (1, "'So' kullanıp neden ile sonucu yer değiştiren cevap 1 puan alır.")),
+  ("Write a concluding sentence for the paragraph.", "In short, the Internet is useful, but we shouldn't use it at night.", 2, (1, "Paragrafla ilgili ama yeni bir ayrıntı ekleyen cümle 1 puan alır."))]),
+}

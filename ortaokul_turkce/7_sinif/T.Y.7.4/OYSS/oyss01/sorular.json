@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Arda, bir anı yazısına hazırlanırken çeşitli eşyalarını yazı kâğıdının çevresine yerleştirmiştir.",
+   "kok": "Zerrin, küçük kardeşine “Beş Taş” oyununu öğreten bir yönerge yazacaktır. Önce oyunla ilgili aklında olanları not etmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Masadaki üç malzemenin yazıya hangi ayrıntıları katabileceğini yazınız.",
-     "beklenen": "Bilet: tarih/yer · Fotoğraf: görünüm · Harita: güzergâh vb.",
-     "puan": 6
+     "kok": "<b>Yönergede kullanılması gereken üç notu numarasıyla yazıp nedenini açıklayınız.</b>",
+     "beklenen": "1, 3 ve 4. Bu notlar oyunun gereçlerini ve oynanış sırasını verir; oyunu bilmeyen biri ancak bunlarla oynayabilir. 2 ve 5 anı bilgisidir. Kısmi puan: Doğru seçilen her not 1, seçimi yönergenin amacına bağlayan neden 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1, 3 ve 4. Bu notlar oyunun gereçlerini ve oynanış sırasını verir; oyunu bilmeyen biri ancak bunlarla oynayabilir. 2 ve 5 anı bilgisidir.",
+      "kismi": "Doğru seçilen her not 1, seçimi yönergenin amacına bağlayan neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu malzemelerle yazılacak anı için bir giriş cümlesi yazınız.",
-     "beklenen": "Malzemelere dayanan giriş cümlesi",
-     "puan": 6
+     "kok": "<b>Kullanılmayan notlardan biriyle, oyunu anlatan bir anı yazısının iki cümlelik girişini yazınız.</b>",
+     "beklenen": "2. ya da 5. nottan yola çıkan, yaşantı bildiren iki cümle. Örnek: “Taşlarımı ninemin avlusundaki dereden seçerdim. En yuvarlağını hiç kimseye vermezdim.” Kısmi puan: Anı değil, yine yönerge biçiminde yazılan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2. ya da 5. nottan yola çıkan, yaşantı bildiren iki cümle. Örnek: “Taşlarımı ninemin avlusundaki dereden seçerdim. En yuvarlağını hiç kimseye vermezdim.”",
+      "kismi": "Anı değil, yine yönerge biçiminde yazılan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bilet: tarih/yer · Fotoğraf: görünüm · Harita: güzergâh vb.; b) Malzemelere dayanan giriş cümlesi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her malzeme 2; b 6.",
-    "sifir": "Malzemeler yorumlanmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Anı yazısı malzemeleri: bilet, fotoğraf, harita, kartpostal, taş.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y4_OYSS_01",
    "ogrenme_ciktisi": "T.Y.7.4. Yazılı üretim ve yazılı etkileşiminde ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-6. hafta · ön bilgiden yararlanma",
    "no": 1,
-   "gorsel": "gorseller/T7_Y4_V01.png"
+   "gorsel": "gorseller/T7_Y4_OYSS_01_v2.png",
+   "gorsel_islev": "Notlar yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Burcu, karıncalarla ilgili bir yazı hazırlamak için hem ansiklopediden hem de bahçede yaptığı gözlemden notlar almıştır.",
+   "kok": "Bir yazma etkinliğinde katılımcılardan, bu fotoğrafın çağrıştırdığı bir yaşantıyı ya da okudukları bir şeyi yazmaları istenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Gözlem notlarından birini ansiklopedi bilgilerinden biriyle eşleştirip aralarındaki ilişkiyi açıklayınız.",
-     "beklenen": "Yola geri dönen karınca ↔ koku izi bilgisi: karınca, arkadaşlarının bıraktığı koku izini bularak yoluna dönmüştür. (ya da kırıntı taşıma ↔ ağırlığının 50 katı)",
-     "puan": 6
+     "kok": "<b>Fotoğraftan iki ayrıntı seçip her birinin size neyi hatırlattığını yazınız.</b>",
+     "beklenen": "Örnek: Sobanın üstündeki portakal kabuğu, dedemin evindeki kokuyu hatırlattı. Buğulu cam, okuduğum bir öyküde cama ad yazan çocuğu hatırlattı. (Ayrıntıya bağlanan her yaşantı, okuma ya da izleme kabul edilir.) Kısmi puan: Fotoğraftan alınan her ayrıntı 1, onunla ilişkili her hatırlama 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Sobanın üstündeki portakal kabuğu, dedemin evindeki kokuyu hatırlattı. Buğulu cam, okuduğum bir öyküde cama ad yazan çocuğu hatırlattı. (Ayrıntıya bağlanan her yaşantı, okuma ya da izleme kabul edilir.)",
+      "kismi": "Fotoğraftan alınan her ayrıntı 1, onunla ilişkili her hatırlama 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki kaynaktan da yararlanan bir paragraf başlangıcı yazınız.",
-     "beklenen": "Ör. Geçen hafta bahçede, karıncaların kırıntıları tek sıra hâlinde taşıdığını gördüm; meğer bu küçük canlılar kendi ağırlıklarının elli katını taşıyabiliyormuş.",
-     "puan": 6
+     "kok": "<b>Bu hatırladıklarınızdan birini kullanarak üç cümlelik bir paragraf yazınız.</b>",
+     "beklenen": "Seçilen hatırlamayı en az bir somut ayrıntıyla (ses, koku, görüntü) anlatan üç cümle. Kısmi puan: Yalnız fotoğrafı betimleyen, hatırlama içermeyen paragraf 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Seçilen hatırlamayı en az bir somut ayrıntıyla (ses, koku, görüntü) anlatan üç cümle.",
+      "kismi": "Yalnız fotoğrafı betimleyen, hatırlama içermeyen paragraf 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yola geri dönen karınca ↔ koku izi bilgisi: karınca, arkadaşlarının bıraktığı koku izini bularak yoluna dönmüştür. (ya da kırıntı taşıma ↔ ağırlığının 50 katı); b) Ör. Geçen hafta bahçede, karıncaların kırıntıları tek sıra hâlinde taşıdığını gördüm; meğer bu küçük canlılar kendi ağırlıklarının elli katını taşıyabiliyormuş.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru eşleştirme ve açıklama, b'de iki kaynağı birleştiren başlangıç: 12 puan.",
-    "kismi": "a'da açıklamasız eşleştirme 3; b'de tek kaynak 3.",
-    "sifir": "Bilgi belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "İki not kartı: \"Ansiklopediden\" (karınca ağırlığının 50 katını taşır; koku iziyle yol bulur) ve \"Bahçe gözlemim · 15 Mayıs\" (kırıntıları tek sıra hâlinde taşıdılar; sıradan ayrılan karınca aynı yola geri döndü).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "elle SVG (cizimler/T7_Y4_OYSS_02.svg)"
    },
    "kod": "T7_Y4_OYSS_02",
    "ogrenme_ciktisi": "T.Y.7.4. Yazılı üretim ve yazılı etkileşiminde ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-6. hafta · ön bilgiden yararlanma",
    "no": 2,
-   "gorsel": "gorseller/T7_Y4_OYSS_02.png"
+   "gorsel": "gorseller/T7_Y4_OYSS_02_v2.png",
+   "gorsel_islev": "Çağrışım yapacak ayrıntılar yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,33 +105,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Elif'in mektup arkadaşı Selin, yaşadığı şehirdeki tarihî kaleyi anlatan bir mektup göndermiştir.\"",
+   "kok": "Cemre’ye, başka bir kentte yaşayan kuzeninden mesajlar gelmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in yanıtında kullanabileceği iki ön bilgi kaynağını yazınız.",
-     "beklenen": "Gezdiği bir kale (yaşantı), tarih dersinde öğrendikleri vb.",
-     "puan": 6
+     "kok": "<b>Kuzeninin iki sorununu ve her sorun için Cemre’nin yararlanabileceği bir ön bilgiyi yazınız.</b>",
+     "beklenen": "Sorun 1: Yeni okulda kimseyi tanımaması; ön bilgi: Cemre’nin yeni bir ortama girdiği gün yaşadıkları. Sorun 2: Kentte yolunu bulamaması; ön bilgi: harita kullanma bilgisi ya da kendi kaybolma deneyimi. Kısmi puan: Doğru yazılan her sorun 1, uygun her ön bilgi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sorun 1: Yeni okulda kimseyi tanımaması; ön bilgi: Cemre’nin yeni bir ortama girdiği gün yaşadıkları. Sorun 2: Kentte yolunu bulamaması; ön bilgi: harita kullanma bilgisi ya da kendi kaybolma deneyimi.",
+      "kismi": "Doğru yazılan her sorun 1, uygun her ön bilgi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ön bilgiye dayalı iki cümlelik bir yanıt yazınız.",
-     "beklenen": "Kendi deneyimiyle bağ kuran yanıt",
-     "puan": 6
+     "kok": "<b>Bu ön bilgilerden birini kullanarak kuzenine üç cümlelik bir yanıt yazınız.</b>",
+     "beklenen": "Kuzenin sorununa seslenen, bir deneyim ya da bilgi içeren ve öneriyle biten üç cümle. Örnek: “Kursa ilk gittiğimde ben de kapıda kalmıştım. Yanımdakine kalemini sordum, konuşma öyle başladı. Yarın sen de küçük bir soruyla başla.” Kısmi puan: Yalnız iyi dilek bildiren, deneyim ya da bilgi içermeyen yanıt 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kuzenin sorununa seslenen, bir deneyim ya da bilgi içeren ve öneriyle biten üç cümle. Örnek: “Kursa ilk gittiğimde ben de kapıda kalmıştım. Yanımdakine kalemini sordum, konuşma öyle başladı. Yarın sen de küçük bir soruyla başla.”",
+      "kismi": "Yalnız iyi dilek bildiren, deneyim ya da bilgi içermeyen yanıt 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Gezdiği bir kale (yaşantı), tarih dersinde öğrendikleri vb.; b) Kendi deneyimiyle bağ kuran yanıt",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yazılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_Y4_OYSS_03",
    "ogrenme_ciktisi": "T.Y.7.4. Yazılı üretim ve yazılı etkileşiminde ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-6. hafta · ön bilgiden yararlanma",
-   "no": 3
+   "no": 3,
+   "gorsel_islev": "Kuzenin sorunları yalnız mesajlardadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_Y4_OYSS_03_v2.png",
+   "cizim": {
+    "tur": "mesaj",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -129,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir sınıfta öğrencilerin yazmadan önce yaptıkları hazırlık ile yazı puanları karşılaştırılmıştır.",
+   "kok": "Bir dergi, “Deniz Fenerleri” konulu bilgi yazısını yazacak Serkan’a, 40 okurun bu konuda ne bildiğini göstermiştir. Serkan’ın amcası fener bekçisidir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En yüksek ve en düşük ortalama puan arasındaki farkı yazınız; grafikteki genel eğilimi bir cümleyle açıklayınız.",
-     "beklenen": "88 - 58 = 30 puan; hazırlık arttıkça (ön bilgiyi not almak, kaynağa bakmak) puan yükselmektedir.",
-     "puan": 5
+     "kok": "<b>Okurların en çok ve en az bildiği konuları yazınız; aradaki farkı bulunuz.</b>",
+     "beklenen": "En çok bilinen: Fenerin gemilere yol gösterdiği (36 kişi). En az bilinen: Her fenerin ışık aralığının farklı olduğu (4 kişi). Fark: 32 kişi. Kısmi puan: İki konuyu doğru yazan 3 puan, farkı doğru bulan 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "En çok bilinen: Fenerin gemilere yol gösterdiği (36 kişi). En az bilinen: Her fenerin ışık aralığının farklı olduğu (4 kişi). Fark: 32 kişi.",
+      "kismi": "İki konuyu doğru yazan 3 puan, farkı doğru bulan 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak \"Bildiklerimi zaten biliyorum, not almama gerek yok.\" diyen bir arkadaşınıza bir yanıt yazınız.",
-     "beklenen": "Ör. Yalnızca düşünenlerin ortalaması 66, not alanlarınki 79; bildiklerini yazıya dökmek onları düzenlemeni ve unutmamanı sağlar.",
-     "puan": 6
+     "kok": "<b>Serkan’ın yazısında hangi konuya ağırlık vermesi gerektiğini, grafiği ve amcasının işini kullanarak açıklayınız.</b>",
+     "beklenen": "Fenerlerin ışık aralığına (ya da bekçinin gününe) ağırlık vermelidir; çünkü okurların çok azı bunu bilmektedir ve Serkan bu bilgiyi amcasından doğrudan öğrenebilir. Kısmi puan: Yalnız grafiğe ya da yalnız amcasının işine dayanan gerekçe 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Fenerlerin ışık aralığına (ya da bekçinin gününe) ağırlık vermelidir; çünkü okurların çok azı bunu bilmektedir ve Serkan bu bilgiyi amcasından doğrudan öğrenebilir.",
+      "kismi": "Yalnız grafiğe ya da yalnız amcasının işine dayanan gerekçe 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 88 - 58 = 30 puan; hazırlık arttıkça (ön bilgiyi not almak, kaynağa bakmak) puan yükselmektedir.; b) Ör. Yalnızca düşünenlerin ortalaması 66, not alanlarınki 79; bildiklerini yazıya dökmek onları düzenlemeni ve unutmamanı sağlar.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru fark ve eğilim, b'de grafikteki sayılara dayanan yanıt: 11 puan.",
-    "kismi": "a'da yalnız fark 3; b'de veriye dayanmayan görüş 3.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: yazmadan önceki hazırlığa göre ortalama yazı puanı: hazırlık yok 58, yalnızca konuyu düşündü 66, bildiklerini not aldı 79, not aldı ve kaynağa baktı 88.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y4_OYSS_04",
    "ogrenme_ciktisi": "T.Y.7.4. Yazılı üretim ve yazılı etkileşiminde ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-6. hafta · ön bilgiden yararlanma",
    "no": 4,
-   "gorsel": "gorseller/T7_Y4_OYSS_04.png"
+   "gorsel": "gorseller/T7_Y4_OYSS_04_v2.png",
+   "gorsel_islev": "Okurların bildikleri yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Unutamadığım Bir Gün\" konulu bir yazı yazacaksınız. Yazmaya başlamadan önce bu günle ilgili hatırladıklarınızı (yer, kişiler, duygular, sesler, görüntüler) madde madde not alınız. Ardından bu notlardan yararlanarak en az 8 cümlelik yazınızı yazınız. Yazınızda en az bir yerde, o günü daha önce okuduğunuz ya da öğrendiğiniz bir bilgiyle ilişkilendiriniz.",
+   "kok": "“İlk Kez Başardığım Gün” konulu bir yazı yazacaksınız.\n\n<b>Yazmadan önce o günle ilgili en az beş not çıkarınız (yer, kişi, ses, koku, duygu); bu notlardan yararlanarak en az 8 cümlelik yazınızı yazınız.</b> Yazınızın bir yerinde o günü, okuduğunuz ya da öğrendiğiniz bir bilgiyle ilişkilendiriniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ön bilgi notları ve bunlara dayanan, bir okuma/öğrenmeyle ilişkilendirilmiş en az 8 cümlelik anı.",
+   "beklenen": "Beş ayrı türden kısa not; notların en az üçünün somut ayrıntıya dönüştüğü, en az 8 cümlelik bütünlüklü bir yazı; okunan ya da öğrenilen bir bilgiyle kurulan anlamlı bir ilişki (ör. bisiklette dengeyi kurarken fen dersindeki sürtünmenin hatırlanması). Puanlama: ön bilgi notları 10, notlardan yararlanma 12, somut ayrıntılar 8, okuma ya da öğrenmeyle ilişki 7, en az 8 cümlelik bütünlük 8, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ön bilgi notları 10; notlardan yararlanma 12; somut ayrıntılar 8; okuma/öğrenmeyle ilişki 7; en az 8 cümle 8; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Eksik her not için 2 puan düşülür; bilgi yazıya eklenmiş ama olayla ilişkisi kurulmamışsa ilişki ölçütünden 3 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_Y4_OYSS_05",
    "ogrenme_ciktisi": "T.Y.7.4. Yazılı üretim ve yazılı etkileşiminde ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-6. hafta · ön bilgiden yararlanma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

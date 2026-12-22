@@ -13,40 +13,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kuzey, ailesiyle Eminönü iskelesinde Kadıköy vapurunu beklerken aşağıdaki anonsu dinlemiştir.",
+   "kok": "Bir saat müzesinin sesli rehberi, 5. durakta ziyaretçilere bu kaydı dinletmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Anonsla ilgili \"ne, nereden, ne zaman, niçin\" sorularından üçünü yazıp anonsa göre cevaplayınız.",
-     "beklenen": "Ne? 15.00 Kadıköy seferi iptal edildi / Nereden? 3 numaralı iskeleden / Ne zaman? 15.20'de / Niçin? Fırtına nedeniyle (herhangi üçü, soru + doğru cevap)",
-     "puan": 6
+     "kok": "<b>“Saat neden vitrinde sırtı dönük duruyor?” sorusunu kayda dayanarak cevaplayınız.</b>",
+     "beklenen": "Çünkü saatin değeri kadranında değil, arkasına kazınan notlardadır; her usta onardığı günü oraya yazmıştır. (“Arkadaki onarım tarihleri görülsün diye” cevabı da kabul edilir.) Kısmi puan: Yalnız “Arkası görünsün diye.” yazıp arkada ne olduğunu belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Çünkü saatin değeri kadranında değil, arkasına kazınan notlardadır; her usta onardığı günü oraya yazmıştır. (“Arkadaki onarım tarihleri görülsün diye” cevabı da kabul edilir.)",
+      "kismi": "Yalnız “Arkası görünsün diye.” yazıp arkada ne olduğunu belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kuzey anonsu dikkatle dinlemeseydi ne olabilirdi? Anonstan bir bilgiyle açıklayınız.",
-     "beklenen": "İptal edilen vapuru bekler, 3 numaralı iskeleye gitmeyip 15.20 vapurunu kaçırabilirdi",
-     "puan": 6
+     "kok": "<b>Kayıttan, saatin uzun yıllar kullanıldığını gösteren iki kanıt yazınız.</b>",
+     "beklenen": "Dört ayrı onarım tarihinin bulunması; ilk onarım ile son onarım arasında 61 yıl olması ya da iki kuşaktan ustanın onarmış olması (ikisi yeterlidir). Kısmi puan: Her doğru kanıt 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Dört ayrı onarım tarihinin bulunması; ilk onarım ile son onarım arasında 61 yıl olması ya da iki kuşaktan ustanın onarmış olması (ikisi yeterlidir).",
+      "kismi": "Her doğru kanıt 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Üç soru-cevap; b) Olası sonuç + anonstan bilgi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her soru-cevap 2; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İskele anonsu metni kartı (vapur, sefer, saat, değişiklik).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_4_OYSS_01",
    "ogrenme_ciktisi": "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
    "hafta": "1. Tema · dinlediğine yönelik sorular",
    "no": 1,
-   "gorsel": "gorseller/T8_1_4_OYSS_01.png"
+   "gorsel": "gorseller/T8_1_4_OYSS_01_v2.png",
+   "baglam_alani": "müze sesli rehberi",
+   "gorsel_islev": "Kayıtta söylenenler yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +60,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni sınıfa aşağıdaki kısa metni dinletmiş, ardından sorular soracağını söylemiştir.",
+   "kok": "Muhtar, mahalle grubuna gönderdiği sesli mesajların anlaşılmadığını görünce dökümlerini de paylaşmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Metinle ilgili biri \"ne\", biri \"niçin\" sorusu olmak üzere iki soru yazıp metne göre cevaplayınız.",
-     "beklenen": "Ör. Ne? Deniz kaplumbağası yavruları denize ulaştı. / Niçin? Gönüllüler ışıkları kapattığı için yavrular ayın ışığına yönelebildi.",
-     "puan": 6
+     "kok": "<b>Fidan dikimine katılmak isteyen birinin nereye, ne zaman gideceğini ve yanına ne alacağını yazınız.</b>",
+     "beklenen": "Pazar günü saat 10.00’da (dokuz değil), değirmenin arkasındaki araziye gidecek; yanına eldiven alacaktır. Kısmi puan: Yer, zaman ve gerekli eşyanın her biri 2 puandır; ilk mesajdaki 9.00’u yazan cevap zamandan puan alamaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Pazar günü saat 10.00’da (dokuz değil), değirmenin arkasındaki araziye gidecek; yanına eldiven alacaktır.",
+      "kismi": "Yer, zaman ve gerekli eşyanın her biri 2 puandır; ilk mesajdaki 9.00’u yazan cevap zamandan puan alamaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu tür sorulara doğru cevap verebilmek için dinleme sırasında yapılması gereken iki şeyi yazınız.",
-     "beklenen": "Not almak, 5N1K'ye dikkat etmek, neden-sonuç bağlantılarını izlemek, dikkati dağıtan şeylerden uzak durmak",
-     "puan": 6
+     "kok": "<b>Muhtarın ikinci mesajı neden gönderdiğini, mesajdan bir kanıtla açıklayınız.</b>",
+     "beklenen": "İlk mesajdaki bilgileri düzeltmek ve yanlış anlaşılmayı önlemek için. Kanıt: “Yanlış söyledim”, “kürekler bizden” sözleri ya da saatin 10’a alınması. Kısmi puan: Nedeni doğru yazıp kanıt göstermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlk mesajdaki bilgileri düzeltmek ve yanlış anlaşılmayı önlemek için. Kanıt: “Yanlış söyledim”, “kürekler bizden” sözleri ya da saatin 10’a alınması.",
+      "kismi": "Nedeni doğru yazıp kanıt göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ne ve niçin sorusu + doğru cevaplar; b) İki dinleme davranışı",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her soru-cevap 3; b her davranış 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dinleme metni kartı: 'Kumdaki Ayak İzleri' kısa öyküsü.",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_4_OYSS_02",
    "ogrenme_ciktisi": "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
    "hafta": "1. Tema · dinlediğine yönelik sorular",
    "no": 2,
-   "gorsel": "gorseller/T8_1_4_OYSS_02.png"
+   "gorsel": "gorseller/T8_1_4_OYSS_02_v2.png",
+   "baglam_alani": "mahalle muhtarı",
+   "gorsel_islev": "Sesli mesajların dökümü yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +107,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, odasında telefonundan bir sesli kitap dinlemektedir. Dinlediği bölüm şöyledir:",
+   "kok": "Konuşma içermeyen bir animasyondan üç kare alınmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Bölüme göre \"Nine pidenin en güzel yerini neden Ali'ye verdi?\" sorusunu cevaplayınız.",
-     "beklenen": "Ali evin tekne kazıntısı (en küçük çocuğu) olduğu için",
-     "puan": 6
+     "kok": "<b>“Yaşlı kadın neden ağlamaktan vazgeçti?” sorusunu karelerdeki iki ayrıntıya dayanarak cevaplayınız.</b>",
+     "beklenen": "Kopan kolyesinin boncuklarını yanındaki genç adam ve biletçi tek tek toplamış, genç adam kolyeyi kendi ayakkabı bağına dizip ona vermiştir. (Boncukların toplanması ve ayakkabı bağının kullanılması yeterlidir.) Kısmi puan: Yalnız “Kolyesi onarıldığı için.” yazan cevap 3 puan, bir ayrıntı ekleyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kopan kolyesinin boncuklarını yanındaki genç adam ve biletçi tek tek toplamış, genç adam kolyeyi kendi ayakkabı bağına dizip ona vermiştir. (Boncukların toplanması ve ayakkabı bağının kullanılması yeterlidir.)",
+      "kismi": "Yalnız “Kolyesi onarıldığı için.” yazan cevap 3 puan, bir ayrıntı ekleyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Defne \"tekne kazıntısı\" sözünü anlamadıysa sesli kitabı dinlerken bu sorunu nasıl giderebilir? İki yol yazınız.",
-     "beklenen": "Bölümü geri sarıp yeniden dinlemek, bağlamdan tahmin etmek, sözlüğe bakmak, not alıp sonra sormak",
-     "puan": 6
+     "kok": "<b>Genç adamın hangi özelliğinin öne çıktığını, bunu gösteren davranışıyla birlikte yazınız.</b>",
+     "beklenen": "Özveri, yardımseverlik ya da çözüm üretme becerisi. Davranışı: kendi ayakkabı bağını çıkarıp boncukları ona dizmesi; ayakkabısının bağsız kalmasına aldırmaması. Kısmi puan: Özelliği doğru yazıp davranış göstermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Özveri, yardımseverlik ya da çözüm üretme becerisi. Davranışı: kendi ayakkabı bağını çıkarıp boncukları ona dizmesi; ayakkabısının bağsız kalmasına aldırmaması.",
+      "kismi": "Özelliği doğru yazıp davranış göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En küçük çocuk olduğu için; b) İki yol",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b her yol 3.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sesli kitap bölümünden alıntı kartı (bilinmeyen sözcük 'tekne kazıntısı' dâhil).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_1_4_OYSS_03",
    "ogrenme_ciktisi": "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
    "hafta": "1. Tema · dinlediğine yönelik sorular",
    "no": 3,
-   "gorsel": "gorseller/T8_1_4_OYSS_03.png"
+   "gorsel": "gorseller/T8_1_4_OYSS_03_v2.png",
+   "baglam_alani": "sessiz animasyon",
+   "gorsel_islev": "Olayın nedeni ve sonucu yalnız karelerden çıkarılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +154,46 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir Türkçe öğretmeni, aynı metni bir şubeye canlı anlatmış, diğer şubeye kayıttan dinletmiş; ardından iki şubeye de aynı soruları sormuştur.",
+   "kok": "Bir dağ istasyonundaki görevli, telsizle şu raporu vermiştir: “Kar kalınlığı pazartesiden beri artıyor. En büyük artış dün gece oldu. Kalınlık 90 santimetreyi geçince yolu kapatırız; bugünlük açık.” Grafik, görevlinin raporunu verdiği perşembe gününe kadarki ölçümleri göstermektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki şube arasındaki farkın en büyük olduğu soru türünü ve fark miktarını yazınız.",
-     "beklenen": "Niçin; 7 − 4 = 3",
-     "puan": 6
+     "kok": "<b>Görevlinin sözlerinden hangisinin grafikle uyuşmadığını, iki ölçüm değeri kullanarak açıklayınız.</b>",
+     "beklenen": "“En büyük artış dün gece oldu.” sözü uyuşmaz. Çarşambadan perşembeye artış 85 − 75 = 10 cm iken salıdan çarşambaya 75 − 45 = 30 cm’dir. Kısmi puan: Yanlış sözü bulup değer kullanmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“En büyük artış dün gece oldu.” sözü uyuşmaz. Çarşambadan perşembeye artış 85 − 75 = 10 cm iken salıdan çarşambaya 75 − 45 = 30 cm’dir.",
+      "kismi": "Yanlış sözü bulup değer kullanmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu farkın nedenine ilişkin bir yorum yapınız.",
-     "beklenen": "Canlı anlatımda göz teması, vurgu, soru sorma imkânı neden-sonuç ilişkisini anlamayı kolaylaştırır",
-     "puan": 6
+     "kok": "<b>Kar cuma günü perşembeki kadar artarsa yolun açık kalıp kalmayacağını, görevlinin kuralına dayanarak belirleyiniz.</b>",
+     "beklenen": "Perşembe artışı 10 cm’dir. Cuma kalınlık 95 cm olur; 90 cm’yi geçtiği için yol kapatılır. Kısmi puan: 95 cm’yi bulup yolun durumunu yazmayan ya da değeri göstermeden “kapanır” diyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Perşembe artışı 10 cm’dir. Cuma kalınlık 95 cm olur; 90 cm’yi geçtiği için yol kapatılır.",
+      "kismi": "95 cm’yi bulup yolun durumunu yazmayan ya da değeri göstermeden “kapanır” diyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
-   "puan": 11,
-   "beklenen": "a) Niçin, 3; b) Gerekçeli yorum",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a tür 3, miktar 3; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "puan": 12,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun: canlı anlatım ve kayıttan dinleme sonrası soru türlerine göre ortalama doğru (10 soruda) — kim 9/8, nerede 8/7, ne zaman 8/6, niçin 7/4.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T8_1_4_OYSS_04",
    "ogrenme_ciktisi": "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
    "hafta": "1. Tema · dinlediğine yönelik sorular",
    "no": 4,
-   "gorsel": "gorseller/T8_1_4_OYSS_04.png"
+   "gorsel": "gorseller/T8_1_4_OYSS_04_v2.png",
+   "baglam_alani": "dağ istasyonu",
+   "gorsel_islev": "Ölçümler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +201,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda bir yazarla söyleşi yapılacaktır. Söyleşiyi dinledikten sonra okul gazetesi için bir yazı hazırlayacaksınız. Söyleşide yazara sorulabilecek beş soruyu (kim, ne, nerede, ne zaman, niçin/nasıl türlerinden) yazınız; ardından bu sorulardan ikisine yazarın verebileceği cevapları tahmin ederek söyleşiyi dinleyen biri gibi kısa bir haber metni yazınız.",
+   "kok": "Bir radyo kanalı, “Benim Mesleğim” programında yok olmaya yüz tutmuş bir mesleğin ustasını ağırlamıştır. Programı dinlemiş gibi düşününüz. <b>Ustaya yöneltilen en az dört soruyu ve ustanın bunlara verdiği cevapları içeren bir söyleşi metni yazınız.</b> Sorulardan ikisi “neden” ya da “nasıl” sorusu olsun; metnin sonuna, programı dinleyen birinin söyleşiden çıkarması gereken sonucu iki cümleyle ekleyiniz.",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Farklı türde beş soru ve bunlara dayalı kısa haber metni.",
+   "puan": 52,
+   "beklenen": "Mesleği (kalaycılık, semercilik, sahaflık vb.) belli olan bir söyleşi. En az dört soru; ikisi neden/nasıl türünde. Her cevap kendi sorusunu karşılar ve somut ayrıntı taşır. Sondaki iki cümle, cevaplardan çıkan bir sonucu bildirir. Puanlama: sorular 14, soruya uygun ve ayrıntılı cevaplar 16, sonuç bölümü 12, söyleşi düzeni ile yazım ve noktalama 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Beş farklı türde soru (20); iki cevap (12); haber metninin tutarlılığı (14); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 52 puan.",
+    "kismi": "Dörtten az soruda her eksik soru için 3 puan düşülür; neden/nasıl sorusu yoksa soru ölçütünden en çok 8 puan verilir. Sonuç cümleleri söyleşide geçmeyen bir bilgiye dayanıyorsa o ölçütten 4 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_1_4_OYSS_05",
    "ogrenme_ciktisi": "T.8.1.4. Dinlediklerine/izlediklerine yönelik sorulara cevap verir.",
    "hafta": "1. Tema · dinlediğine yönelik sorular",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

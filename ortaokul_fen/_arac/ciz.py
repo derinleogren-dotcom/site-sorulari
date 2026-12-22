@@ -1228,3 +1228,133 @@ def kalem_bardak(et=None,su=True):
         if et: ax.text(0,-2.1,et,ha="center",fontsize=11,weight="bold")
         bos(ax,(-2.2,2.2),(-2.5,3.3))
     return (f,(2.2,2.6))
+
+# ---- dallanmış ağaç çeşitlendirmesi (22.12.2026): karar anahtarı, tablo, bilgi zinciri, çizelge ve şemalar
+def sm_sar(t,n):
+    import textwrap
+    return "\n".join(textwrap.fill(s,n,break_long_words=False) for s in str(t).split("\n"))
+def sm_anahtar(adimlar,son,gen=(6,4),n=30,m=20,basla=None):
+    """Ayırt etme anahtarı. adimlar: [(soru, sağa giden yanıt, sağdaki sonuç)]; aşağı inen ok öteki yanıttır. son: en alttaki sonuç."""
+    def f(ax):
+        k=len(adimlar); y0=0
+        if basla: ax.text(2.5,1.05,basla,ha="center",va="center",fontsize=10,weight="bold"); ax.annotate("",(2.5,.52),(2.5,.88),arrowprops=dict(arrowstyle="-|>",lw=1.4,color="#444"))
+        for i,(s,yan,sonuc) in enumerate(adimlar):
+            y=-i*1.75; bosk=s=="?"
+            ax.add_patch(matplotlib.patches.FancyBboxPatch((.15,y-.5),4.7,1.0,boxstyle="round,pad=.02,rounding_size=.12",fc="#fff9c4" if bosk else "#e3f2fd",ec="#1565c0",lw=1.3))
+            ax.text(2.5,y,sm_sar(s,n),ha="center",va="center",fontsize=16 if bosk else 10,weight="bold" if bosk else "normal")
+            ax.annotate("",(6.35,y),(4.9,y),arrowprops=dict(arrowstyle="-|>",lw=1.4,color="#444")); ax.text(5.6,y+.12,yan,ha="center",va="bottom",fontsize=10,weight="bold")
+            ax.add_patch(matplotlib.patches.FancyBboxPatch((6.4,y-.42),3.4,.84,boxstyle="round,pad=.02,rounding_size=.12",fc="#e8f5e9",ec="#2e7d32",lw=1.3))
+            ax.text(8.1,y,sm_sar(sonuc,m),ha="center",va="center",fontsize=10,weight="bold")
+            ax.annotate("",(2.5,y-1.22),(2.5,y-.53),arrowprops=dict(arrowstyle="-|>",lw=1.4,color="#444"))
+            ax.text(2.65,y-.87,"Hayır" if yan=="Evet" else "Evet",ha="left",va="center",fontsize=10,weight="bold")
+        y=-k*1.75
+        ax.add_patch(matplotlib.patches.FancyBboxPatch((.8,y-.42),3.4,.84,boxstyle="round,pad=.02,rounding_size=.12",fc="#e8f5e9",ec="#2e7d32",lw=1.3))
+        ax.text(2.5,y,sm_sar(son,m),ha="center",va="center",fontsize=10,weight="bold")
+        ax.set_xlim(0,9.95); ax.set_ylim(y-.55,1.3 if basla else .62); ax.axis("off")
+    return (f,gen)
+def sm_tablo(baslik,satir,gw,gen=(6,2.4),fs=9.5):
+    """Hücre metinleri sarılan tablo; gw: sütun genişlik oranları."""
+    def f(ax):
+        X=np.cumsum([0]+[g/sum(gw) for g in gw]); wr=[max(5,int(gen[0]*13.2*9/fs*g/sum(gw))-2) for g in gw]
+        rows=[[sm_sar(c,wr[j]) for j,c in enumerate(r)] for r in [baslik]+satir]; hs=[max(c.count("\n")+1 for c in r)+.8 for r in rows]; y=1
+        for i,r in enumerate(rows):
+            h=hs[i]/sum(hs)
+            for j,c in enumerate(r):
+                ax.add_patch(Rectangle((X[j],y-h),X[j+1]-X[j],h,fc="#dbe8f5" if i==0 else "white",ec="#555",lw=1))
+                ax.text((X[j]+X[j+1])/2,y-h/2,c,ha="center",va="center",fontsize=fs,weight="bold" if i==0 or j==0 else "normal")
+            y-=h
+        ax.set_xlim(-.005,1.005); ax.set_ylim(-.01,1.01); ax.axis("off")
+    return (f,gen)
+def sm_zincir(kartlar,gen=(6,5.2),n=62):
+    """Bir bilginin elden ele geçişi: [(kaynak, metin)] yukarıdan aşağıya."""
+    def f(ax):
+        for i,(ad,t) in enumerate(kartlar):
+            y=-i*1.5
+            ax.add_patch(Rectangle((0,y-.5),10,1.0,fc="white",ec="#555",lw=1.1)); ax.add_patch(Rectangle((0,y-.5),2.3,1.0,fc="#ffe0b2",ec="#555",lw=1.1))
+            ax.text(1.15,y,sm_sar(ad,13),ha="center",va="center",fontsize=9.5,weight="bold"); ax.text(6.15,y,sm_sar(t,n),ha="center",va="center",fontsize=9.5)
+            if i<len(kartlar)-1: ax.annotate("",(1.15,y-.98),(1.15,y-.53),arrowprops=dict(arrowstyle="-|>",lw=1.8,color="#444"))
+        ax.set_xlim(-.05,10.05); ax.set_ylim(-(len(kartlar)-1)*1.5-.55,.55); ax.axis("off")
+    return (f,gen)
+def sm_is_cizelgesi(satirlar,saatler,lejant,gen=(6.2,3.6)):
+    """Zaman çizelgesi. satirlar: [(ad,[(baş,bit,tür)])]; saatler: [(dakika,etiket)]; lejant: {tür:(ad,renk,tarama)}"""
+    def f(ax):
+        k=len(satirlar)
+        for i,(ad,isl) in enumerate(satirlar):
+            y=k-1-i
+            for j,(b,s,t) in enumerate(isl):
+                _,c,h=lejant[t]; ax.add_patch(Rectangle((b,y+(.02 if j%2==0 else -.34)),s-b,.32,fc=c,ec="#333",lw=1,hatch=h))
+            ax.axhline(y-.5,c="#bbb",lw=.8)
+        for d_,e in saatler: ax.axvline(d_,c="#ccc",lw=.8,ls=":",zorder=0)
+        ax.set_yticks(range(k)); ax.set_yticklabels([a for a,_ in satirlar][::-1],fontsize=11,weight="bold"); ax.set_xticks([a for a,_ in saatler]); ax.set_xticklabels([b for _,b in saatler],fontsize=9)
+        ax.set_xlim(saatler[0][0],saatler[-1][0]); ax.set_ylim(-.5,k-.5); ax.tick_params(length=0)
+        ax.legend(handles=[Rectangle((0,0),1,1,fc=c,ec="#333",hatch=h,label=a) for a,c,h in lejant.values()],loc="upper center",bbox_to_anchor=(.5,-.12),ncol=2,fontsize=9,frameon=False)
+    return (f,gen)
+def sm_arti_parca(parcalar,gen=(6.2,4.6)):
+    """Periyodik tablodan kesilmiş artı biçimli parçalar: [(ad,(üst,sol,orta,sağ,alt))]"""
+    def f(ax):
+        for i,(ad,(u,s,o_,r,a)) in enumerate(parcalar):
+            x,y=(i%2)*4.6,-(i//2)*3.7
+            for dx,dy,v in ((0,1,u),(-1,0,s),(0,0,o_),(1,0,r),(0,-1,a)):
+                ax.add_patch(Rectangle((x+dx-.5,y+dy-.5),1,1,fc="#fff9c4" if (dx,dy)==(0,0) else "white",ec="#333",lw=1.4)); ax.text(x+dx,y+dy,str(v),ha="center",va="center",fontsize=13,weight="bold")
+            ax.text(x-1.55,y+1.05,ad,fontsize=14,weight="bold",color="#1565c0",ha="center",va="center")
+        ax.set_xlim(-2,6.3); ax.set_ylim(-5.4,1.7); ax.set_aspect("equal"); ax.axis("off")
+    return (f,gen)
+def sm_ray(gen=(6,3.4)):
+    """Tren yolu kesiti: tekerlek, ray, geniş travers, taş dolgu."""
+    def f(ax):
+        r=np.random.RandomState(4)
+        ax.add_patch(Rectangle((-5.2,-2.3),10.4,1.35,fc="#e0e0e0",ec="none"))
+        for _ in range(230): ax.add_patch(matplotlib.patches.Ellipse((r.uniform(-5.1,5.1),r.uniform(-2.2,-1.05)),r.uniform(.25,.5),r.uniform(.18,.32),angle=r.uniform(0,180),fc=r.choice(["#9e9e9e","#bdbdbd","#8d8d8d"]),ec="#555",lw=.5))
+        ax.add_patch(Rectangle((-4.1,-.95),8.2,.55,fc="#a1887f",ec="#4e342e",lw=1.4))
+        for x in (-2,2):
+            ax.add_patch(matplotlib.patches.Polygon([(x-.6,-.4),(x+.6,-.4),(x+.55,-.25),(x+.12,-.18),(x+.12,.3),(x+.25,.36),(x+.25,.55),(x-.25,.55),(x-.25,.36),(x-.12,.3),(x-.12,-.18),(x-.55,-.25)],fc="#78909c",ec="#263238",lw=1.2))
+            ax.add_patch(Rectangle((x-.33,.56),.66,1.75,fc="#546e7a",ec="#263238",lw=1.2)); s_=1 if x<0 else -1; ax.add_patch(Rectangle((x+(.33 if x<0 else -.55),.32),.22,1.99,fc="#546e7a",ec="#263238",lw=1.2))
+        ax.add_patch(Rectangle((-1.45,1.35),2.9,.32,fc="#90a4ae",ec="#263238",lw=1.2))
+        for (x,y,t,tx,ty) in ((2.33,1.6,"Tekerlek",4.6,1.9),(2.25,.05,"Ray",4.6,.6),(3.9,-.65,"Travers",5.9,-.35),(4.7,-1.6,"Taş dolgu",6.2,-1.6)):
+            ax.annotate(t,(x,y),(tx,ty),fontsize=10.5,weight="bold",ha="left",va="center",arrowprops=dict(arrowstyle="-",lw=1.1,color="#333"))
+        ax.set_xlim(-5.3,8.3); ax.set_ylim(-2.4,2.5); ax.set_aspect("equal"); ax.axis("off")
+    return (f,gen)
+def sm_tanecik_sise(siseler,gen=(6.2,3.2)):
+    """Çözelti şişeleri ve içindeki tanecikler: [(ad,[(etiket,renk,adet)])]"""
+    def f(ax):
+        for i,(ad,tan) in enumerate(siseler):
+            x=i*3.1
+            ax.add_patch(matplotlib.patches.FancyBboxPatch((x+.1,0),2.4,3.0,boxstyle="round,pad=.02,rounding_size=.25",fc="#e1f5fe",ec="#333",lw=1.5)); ax.add_patch(Rectangle((x+.85,3.0),.9,.45,fc="white",ec="#333",lw=1.5)); ax.add_patch(Rectangle((x+.78,3.45),1.04,.25,fc="#90a4ae",ec="#333",lw=1.2))
+            yer=[(.65,.5),(1.85,.55),(.65,1.5),(1.9,1.5),(.7,2.5),(1.85,2.5)]; k=0; hepsi=[(e,c) for e,c,m in tan for _ in range(m)]; hepsi=hepsi[::2]+hepsi[1::2] if len(tan)>1 else hepsi
+            for (e,c),(px,py) in zip(hepsi,yer): ax.add_patch(Circle((x+px,py),.4,fc=c,ec="#333",lw=1)); ax.text(x+px,py,e,ha="center",va="center",fontsize=9 if len(e)<5 else 7,weight="bold")
+            ax.text(x+1.3,-.4,ad,ha="center",va="center",fontsize=13,weight="bold",color="#1565c0")
+        ax.set_xlim(-.1,3.1*len(siseler)-.4); ax.set_ylim(-.75,3.8); ax.set_aspect("equal"); ax.axis("off")
+    return (f,gen)
+def sm_yanma(gen=(6.2,3.0)):
+    """Bilinmeyen madde + oksijen → karbondioksit ve su (tanecik modeli)."""
+    def f(ax):
+        K,O_,H="#424242","#ef5350","white"
+        def d(x,y,r,c): ax.add_patch(Circle((x,y),r,fc=c,ec="#222",lw=1.1))
+        ax.add_patch(matplotlib.patches.FancyBboxPatch((0,.6),1.9,1.9,boxstyle="round,pad=.02,rounding_size=.2",fc="#fff9c4",ec="#333",lw=1.4)); ax.text(.95,1.55,"?",fontsize=24,weight="bold",ha="center",va="center"); ax.text(.95,.15,"Bilinmeyen\nmadde",ha="center",va="center",fontsize=9.5,weight="bold")
+        ax.text(2.4,1.55,"+",fontsize=18,weight="bold",ha="center",va="center")
+        for y in (2.36,1.84,1.32,.8): d(3.17,y,.23,O_); d(3.57,y,.23,O_)
+        ax.text(3.4,.15,"Havadaki\noksijen",ha="center",va="center",fontsize=9.5,weight="bold")
+        ax.annotate("",(5.35,1.5),(4.25,1.5),arrowprops=dict(arrowstyle="-|>",lw=2,color="#333")); ax.text(4.8,1.85,"yanma",ha="center",fontsize=9.5)
+        for y in (2.1,1.0): d(5.88,y,.23,O_); d(6.72,y,.23,O_); d(6.3,y,.28,K)
+        ax.text(6.3,.15,"1. ürün",ha="center",va="center",fontsize=9.5,weight="bold"); ax.text(7.45,1.55,"+",fontsize=18,weight="bold",ha="center",va="center")
+        for x,y in ((8.25,2.1),(9.35,2.1),(8.25,1.05),(9.35,1.05)): d(x-.24,y-.2,.17,H); d(x+.24,y-.2,.17,H); d(x,y,.23,O_)
+        ax.text(8.8,.15,"2. ürün",ha="center",va="center",fontsize=9.5,weight="bold")
+        for x,c,t in ((1.6,K,"Karbon atomu"),(4.4,O_,"Oksijen atomu"),(7.3,H,"Hidrojen atomu")): d(x,-.75,.17,c); ax.text(x+.3,-.75,t,va="center",fontsize=9.5)
+        ax.set_xlim(-.1,10); ax.set_ylim(-1.05,2.65); ax.set_aspect("equal"); ax.axis("off")
+    return (f,gen)
+def sm_kart(kartlar,gen=(6,2.6),n=30):
+    """2 sütunlu bilgi kartları: [(ad,metin)]"""
+    def f(ax):
+        for i,(ad,t) in enumerate(kartlar):
+            x,y=(i%2)*5,-(i//2)*1.35
+            ax.add_patch(Rectangle((x,y),4.8,1.15,fc="#fffde7",ec="#6d4c41",lw=1.2)); ax.add_patch(Rectangle((x,y),.7,1.15,fc="#ffcc80",ec="#6d4c41",lw=1.2))
+            ax.text(x+.35,y+.575,ad,ha="center",va="center",fontsize=13,weight="bold"); ax.text(x+2.75,y+.575,sm_sar(t,n),ha="center",va="center",fontsize=9.5)
+        ax.set_xlim(-.05,9.85); ax.set_ylim(-((len(kartlar)-1)//2)*1.35-.05,1.2); ax.axis("off")
+    return (f,gen)
+def sm_yatay(ad,de,yl,renk="#a1887f",gen=(6,3.4)):
+    """Yatay çubuk grafik; değerler çubuk ucunda."""
+    def f(ax):
+        y=range(len(ad))[::-1]; ax.barh(list(y),de,color=renk,ec="#333",height=.65); ax.set_yticks(list(y)); ax.set_yticklabels(ad,fontsize=10)
+        for a,b in zip(y,de): ax.text(b+max(de)*.015,a,str(b),va="center",fontsize=10,weight="bold")
+        ax.set_xlim(0,max(de)*1.1); ax.set_xlabel(yl,fontsize=10); ax.grid(axis="x",alpha=.35); ax.set_axisbelow(True); ax.spines[["top","right"]].set_visible(False)
+    return (f,gen)

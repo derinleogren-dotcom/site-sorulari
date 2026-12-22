@@ -67,11 +67,11 @@ def q(tip,kalip,z,k,s,cel,coz,g=None,**e):
 # 1
 q("kavram_tanima","bağlam","kolay",
 "Bir bilim insanı, Akdeniz kıyısındaki şehirlerin son 70 yıllık sıcaklık ve yağış kayıtlarını inceliyor; bu kayıtları geçmiş yüzyıllara ait doğal kanıtlarla karşılaştırarak bölgenin ikliminin nasıl değiştiğini araştırıyor.\n\n**Bu bilim insanının çalıştığı bilim dalı ve mesleğinin adı hangi seçenekte doğru verilmiştir?**",
-["İklim bilimi (klimatoloji), iklim bilimci (klimatolog)","Meteoroloji, meteorolog","Jeoloji, jeolog","Astronomi, astronom"],
+["İklim bilimi (klimatoloji), iklim bilimci (klimatolog)","Hava bilimi (meteoroloji), hava bilimci (meteorolog)","Yer bilimi (jeoloji), yer bilimci (jeolog)","Gök bilimi (astronomi), gök bilimci (astronom)"],
 [None,"Meteorolog kısa süreli hava olaylarını inceler ve yakın günler için tahmin yapar; 70 yıllık iklim değişimi iklim bilimcinin çalışma alanıdır.",
  "Jeolog yer kabuğunu, kayaçları ve yer şekillerini inceler; uzun yıllık sıcaklık ve yağış kayıtları onun temel konusu değildir.",
  "Astronom gök cisimlerini inceler; bir bölgenin iklimini araştırmaz."],
-"Uzun yıllar boyunca görülen hava olaylarının ortalamalarını ve bu ortalamalardaki değişimleri inceleyen bilim dalı iklim bilimidir (klimatoloji). Bu alanda çalışan uzmana iklim bilimci (klimatolog) denir. Meteorolog ise kısa süreli hava olaylarıyla ilgilenir.")
+"Uzun yıllar boyunca görülen hava olaylarının ortalamalarını ve bu ortalamalardaki değişimleri inceleyen bilim dalı iklim bilimidir (klimatoloji). Bu alanda çalışan uzmana iklim bilimci (klimatolog) denir. Meteorolog ise kısa süreli hava olaylarıyla ilgilenir.",kurgu="KG3")
 # 2
 GEM["P01"]=("""Four panels in a row, each showing a different scientific activity outdoors, natural colours, realistic. Panel 1: scientists in red polar suits on a vast white ice sheet pulling a long cylindrical ice core (clear ice with faint horizontal layers) out of a drilling rig. Panel 2: a researcher in a forest holding a freshly cut round tree trunk cross-section showing many clear concentric growth rings. Panel 3: a yellow ocean buoy with small instruments and a solar panel floating on a blue sea. Panel 4: two people on a grassy field releasing a large white weather balloon with a small instrument box hanging below. No text, no numbers.""",["1","2","3","4"])
 q("esleştirme","görselli","orta",
@@ -100,11 +100,11 @@ q("grafik_yorumlama","grafikli","kolay",
 CIZ["P03"]=halka_kesit([.6,.55,.5,.45,.42,.15,.4,.4,.38],isaret={4:"K"})
 q("cizim_yorumlama","görselli","orta",
 "2024 yılının sonbaharında kesilen bir ağacın gövde kesiti bir müzede sergileniyor. Ağacın her yıl bir halka oluşturduğu ve en dıştaki tam halkanın 2024 yılına ait olduğu biliniyor. Kesitteki K halkası diğerlerinden belirgin biçimde incedir.\n\n**Kesitteki K halkası hangi yılda oluşmuştur?**",
-["2021","2020","2022","2010"],
+["2021","2020","2022","2019"],
 [None,"Kabuk bir halka gibi sayılırsa K halkası bir yıl daha eski bulunur; kabuk yıllık halka değildir.",
  "En dıştaki halka 2024 olarak sayılmadan başlanırsa bir yıl eksik sayılır.",
- "Halkalar içten dışa doğru oluşur; sayım ağacın kesildiği yıldan, yani dıştan başlanarak yapılmalıdır."],
-"Halkalar içten dışa doğru her yıl bir tane oluşur; en dıştaki tam halka 2024'e aittir. Dıştan içe doğru sayıldığında 1. halka 2024, 2. halka 2023, 3. halka 2022, 4. halka 2021'dir. K halkası dıştan 4. halka olduğu için 2021'de oluşmuştur; incelmesi o yılın kurak geçtiğini düşündürür.","P03",sira=True,dogru="2021")
+ "Sayıma en içteki halkaya 2024 diyerek başlar; K içten 6. halka olduğu için 2024 − 5 = 2019 bulur. En yeni halka ise en dıştadır."],
+"Halkalar içten dışa doğru her yıl bir tane oluşur; en dıştaki tam halka 2024'e aittir. Dıştan içe doğru sayıldığında 1. halka 2024, 2. halka 2023, 3. halka 2022, 4. halka 2021'dir. K halkası dıştan 4. halka olduğu için 2021'de oluşmuştur; incelmesi o yılın kurak geçtiğini düşündürür.","P03",sira=True,dogru="2021",kurgu="KG6",islev="Öğrenci K halkasının dıştan kaçıncı halka olduğu bilgisini yalnız görselden alır.")
 # 5
 q("neden_sonuc","bağlam","kolay",
 "Dünya Meteoroloji Örgütü, ülkelerin iklim bilgilerini hazırlarken en az 30 yıllık ölçümlerin ortalamasını kullanmalarını önermektedir. Türkiye'de de şu anda 1991-2020 dönemine ait ortalamalar kullanılmaktadır.\n\n**İklim bilimcilerin en az 30 yıllık verilerle çalışmasının nedeni aşağıdakilerden hangisidir?**",
@@ -130,14 +130,14 @@ q("hata_bulma","görselli","orta",
  "Ağaç halkalarından geçmiş iklimi araştırmak iklim bilimcinin işidir; doğru bölgededir."],
 "Yarınki sis olasılığını hesaplamak, kısa süreli bir hava olayının tahminidir ve meteoroloğun işidir; bu ifade iklim bilimci bölgesine yanlış yazılmıştır. Günlük tahmin ve fırtına uyarısı meteoroloğa, ağaç halkalarını incelemek iklim bilimciye aittir. İstasyon ölçümlerini ise iki meslek de kullanır.","P04",sira=True,dogru="5")
 # 7
-CIZ["P05"]=tablo(["Ölçüm yılı","Buzulun uzunluğu (m)"],[["1950","1450"],["1970","1380"],["1990","1260"],["2010","1050"],["2020","920"]],gen=(3.6,2.0))
+CIZ["P72"]=tablo(["Kayıt","Ne ölçülmüş?","Hangi dönemde?"],[["K","Gölün buzla kaplı kaldığı gün sayısı","1975-2024, her kış"],["L","Göl kıyısında kış ortalama sıcaklığı","1975-2024, her kış"],["M","Göl kıyısında kış ortalama sıcaklığı","2022-2024, her kış"],["N","Gölde avlanan balık miktarı","1975-2024, her yıl"]],gen=(5.6,2.1))
 q("veri_yorumlama","tablolu","orta",
-"Doğu Anadolu'daki bir dağ buzulunun uzunluğu 1950'den beri belirli aralıklarla ölçülüyor. Ölçümler, buzulları inceleyen bir iklim bilimcinin çalışma raporunda bir tabloda veriliyor.\n\n**Tablodaki verilerle ilgili hangi yorum bir iklim bilimcinin yapabileceği en uygun yorumdur?**",
-["Buzul 70 yılda 530 m kısalmıştır; bu uzun süreli değişim bölgenin iklimindeki bir değişimin göstergesi olabilir.","Buzul 2020 yılında tek bir günde 130 m kısalmıştır.","Buzulun kısalması kısa süreli bir hava olayıdır; iklimle ilişkisi yoktur.","Tablo, buzulun önümüzdeki yıllarda yeniden uzayacağını göstermektedir."],
-[None,"Tablo yalnız belirli yıllardaki uzunlukları verir; kısalmanın bir günde olduğunu göstermez. 130 m, 2010-2020 arasındaki on yıllık farktır.",
- "Buzulun onlarca yıl boyunca sürekli kısalması kısa süreli bir olay değildir; uzun dönemli koşullarla ilgilidir.",
- "Tablodaki bütün ölçümler buzulun sürekli kısaldığını gösterir; uzayacağına ilişkin bir veri yoktur."],
-"Buzul 1950'de 1450 m, 2020'de 920 m'dir; 70 yılda 530 m kısalmıştır. Kısalma her ölçümde sürmüş ve 1990'dan sonra hızlanmıştır. Uzun yıllar boyunca süren bu değişim, iklim bilimcilerin iklim değişimini izlerken kullandığı kanıtlardan biridir.","P05")
+"Çıldır Gölü her kış buz tutar. Göl kıyısındaki köyde büyüyen klimatolog Aras, \"Kışlar ılıdıkça gölün buzla kaplı kaldığı süre uzun dönemde kısalıyor.\" düşüncesini sınamak istiyor. Köydeki arşivde dört ayrı kayıt buluyor.\n\n**Aras'ın düşüncesini sınayabilmek için hangi iki kaydı birlikte kullanması gerekir?**",
+["K ve L","K ve M","L ve N","M ve N"],
+[None,"Sıcaklığın gerektiğini görür ama M'nin yalnız üç kışı kapsadığını atlar; üç kışla uzun dönemli bir değişim sınanamaz.",
+ "İki uzun kaydı seçer ama N balık avını gösterir; gölün buzla kaplı kaldığı süre hakkında bilgi vermez.",
+ "Hem süresi kısa olan M'yi hem de buzla ilgisi olmayan N'yi seçer; düşüncenin iki parçası da sınanamaz."],
+"Düşüncede iki değişken vardır: kış sıcaklığı ve gölün buzla kaplı kaldığı süre. İkisi de uzun dönem için bilinmelidir. K buzlu gün sayısını, L kış sıcaklığını 1975-2024 arasındaki her kış için verir. M aynı sıcaklığı yalnız üç kış için, N ise konuyla ilgisi olmayan balık avını gösterir.","P72",kurgu="KG9",islev="Öğrenci kayıtların neyi ve hangi dönemi kapsadığı bilgisini yalnız görselden alır.")
 # 8
 q("olumsuz_kok","bağlam","kolay",
 "Bir üniversitenin iklim araştırmaları merkezinde çalışan klimatologlar, öğrencilere merkezin yaptığı çalışmaları tanıtıyor.\n\n**Aşağıdakilerden hangisi bu merkezdeki klimatologların çalışma alanına girmez?**",
@@ -150,11 +150,11 @@ q("olumsuz_kok","bağlam","kolay",
 GEM["P06"]=("""Two panels side by side showing the same mountain glacier valley from exactly the same viewpoint, natural colours, realistic. Panel 1 (an older-looking photograph with slightly faded colours, summer): a long, thick white glacier fills the valley and reaches down almost to a small rocky hill at the bottom of the picture. Panel 2 (a modern sharp photograph, summer, the same day of year): the same valley, but the glacier is much shorter and thinner, ending high up the valley; the lower valley is bare grey rock and gravel with a small meltwater lake. Same mountain peaks in both panels. No text, no numbers.""",["1980","2020"])
 q("gozlem_yorumlama","görselli","kolay",
 "Bir iklim bilimci, aynı dağ vadisinden aynı noktadan ve yılın aynı gününde çekilmiş iki fotoğrafı karşılaştırıyor. Birinci fotoğraf 1980'de, ikinci fotoğraf 2020'de çekilmiştir.\n\n**İki fotoğrafı inceleyen iklim bilimcinin ulaşabileceği en uygun sonuç hangisidir?**",
-["Buzul 40 yılda belirgin biçimde geri çekilmiştir; bu değişim uzun yıllık sıcaklık verileriyle birlikte incelenmelidir.","Buzul, ikinci fotoğrafın çekildiği gün yağan yağmur yüzünden erimiştir.","İki fotoğraf farklı mevsimlerde çekildiği için karşılaştırılamaz.","Buzulun küçülmesi bölgede bir hafta boyunca süren sıcak havanın sonucudur."],
+["Buzul 40 yılda geri çekilmiştir; nedeni uzun yıllık verilerle araştırılmalıdır.","Buzul, ikinci fotoğrafın çekildiği gün yağan yağmur yüzünden erimiştir.","İki fotoğraf farklı mevsimlerde çekildiği için karşılaştırılamaz.","Buzulun küçülmesi bölgede bir hafta boyunca süren sıcak havanın sonucudur."],
 [None,"Buzulun bu kadar küçülmesi tek günlük bir hava olayıyla açıklanamaz; onlarca yıl süren bir değişimdir.",
  "Fotoğraflar yılın aynı gününde çekilmiştir; mevsim farkı yoktur.",
  "Bir haftalık sıcak hava bir buzulu yüzlerce metre kısaltmaz; değişim uzun yıllar içinde olmuştur."],
-"Aynı yerden ve yılın aynı gününde çekilen fotoğraflar, buzulun 40 yılda belirgin biçimde küçüldüğünü gösterir. Bu kadar büyük bir değişim kısa süreli hava olaylarıyla değil, uzun dönemli koşullarla ilgilidir. İklim bilimci bu gözlemi bölgenin uzun yıllık sıcaklık ve kar yağışı verileriyle birlikte değerlendirir.","P06")
+"Aynı yerden ve yılın aynı gününde çekilen fotoğraflar, buzulun 40 yılda belirgin biçimde küçüldüğünü gösterir. Bu kadar büyük bir değişim kısa süreli hava olaylarıyla değil, uzun dönemli koşullarla ilgilidir. İklim bilimci bu gözlemi bölgenin uzun yıllık sıcaklık ve kar yağışı verileriyle birlikte değerlendirir.","P06",kurgu="KG3",islev="Öğrenci buzulun iki tarihteki uzunluğu bilgisini yalnız görselden alır.")
 # 10
 CIZ["P07"]=kartlar([("K","Uzun yıllara ait sıcaklık ve yağış verilerini toplar."),("L","Araştırma sorusunu belirler."),("M","Verilerin ortalamalarını ve değişimlerini hesaplar."),
                     ("N","Sonuçlarını bilimsel bir makaleyle paylaşır."),("P","Bulgularını diğer araştırmaların sonuçlarıyla karşılaştırır.")],sutun=3,gen=(6,2.4),sar=20,fs=8.3)
@@ -192,23 +192,28 @@ q("dy_dizisi","D-Y","orta",
  "Buz karotlarındaki kabarcıklar buzun oluştuğu dönemin havasını saklar; 3. ifade doğrudur."],
 "İklim bilimi bir bilim dalıdır (D). İklim küresel bir konu olduğu için iklim bilimciler farklı ülkelerin verilerini birlikte kullanır (Y). Buz karotlarındaki kabarcıklar geçmiş atmosferin örnekleridir (D). Ertesi günün hava tahmini meteoroloğun işidir (Y). İklim modelleri süper bilgisayarlarla çalıştırılır (D).")
 # 13
-CIZ["P09"]=agac(["İklim bilimine klimatoloji de denir.","İklim bilimci, uzun yıllara ait verileri inceler.","Meteorolog ile klimatolog aynı işi yapar.",
-                 "İklim bilimciler yalnız bugünkü ölçümleri kullanır.","Ağaç halkaları geçmiş iklim hakkında bilgi verir.",
-                 "Klimatolog, hafta sonu için yağmur uyarısı yayımlar.","Buz karotları yalnız bugünkü havayı gösterir."])
-q("dallanmis_agac","görselli","zor",
-"Bir fen öğretmeni, iklim bilimiyle ilgili bir dallanmış ağaç etkinliği hazırlıyor. Öğrenciler ilk ifadeden başlıyor; ifadeyi doğru bulurlarsa D, yanlış bulurlarsa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren öğrenci hangi çıkışa ulaşır?**",
-["2","1","3","4"],
-[None,"İklim bilimcilerin yalnız bugünkü ölçümleri kullandığını sanan öğrenci üçüncü kutuda D'yi seçer ve 1. çıkışa ulaşır.",
- "İklim bilimcinin uzun yıllık verileri incelediğini bilmeyen öğrenci ikinci kutuda Y'yi seçer; ağaç halkalarını doğru değerlendirirse 3. çıkışa ulaşır.",
- "İkinci kutuda Y'yi seçen ve ağaç halkalarının geçmiş iklim hakkında bilgi vermediğini sanan öğrenci 4. çıkışa ulaşır."],
-"İlk ifade doğrudur (D): iklim biliminin diğer adı klimatolojidir. D oku \"İklim bilimci, uzun yıllara ait verileri inceler.\" ifadesine gider; bu da doğrudur (D). Sonraki \"İklim bilimciler yalnız bugünkü ölçümleri kullanır.\" ifadesi yanlıştır; çünkü iklim bilimciler geçmiş yıllara ait kayıtları ve doğal kanıtları da kullanır. Y oku 2. çıkışa ulaşır.","P09",sira=True,dogru="2")
+CIZ["P09"]=sm_tablo(["Aday","Geçen yıl yaptığı iş","Kullandığı kayıt"],[["K","Kıyı kentleri için fırtına uyarısı yayımladı.","Son 6 saatin radar görüntüleri"],["L","Göl çevresinde yağışın yüzyıllar içindeki değişimini inceledi.","60 yıllık yağış ölçümleri ve göl tabanı çamuru"],["M","Bölgedeki depremlerin sıklığını araştırdı.","60 yıllık sarsıntı kayıtları"],["N","Havaalanı için iniş saatlerindeki sisi tahmin etti.","Bugünkü nem ve sıcaklık ölçümleri"]],[1,3.6,3.2],gen=(6.4,3.2))
+T.append(dict(tip="karar_tercih",kalip="tablolu",z="zor",g="P09",kurgu="KG8",
+ k="Bir araştırma enstitüsü iş ilanı veriyor: \"Bölgemizin yağış düzeninin uzun dönemde nasıl değiştiğini ortaya çıkaracak, ölçüm yapılmayan eski dönemleri de doğadaki izlerden inceleyecek bir uzman aranıyor.\" İlana dört kişi başvuruyor.\n\n**İlandaki işe en uygun aday hangisidir?**",
+ s=["K",
+ "L",
+ "M",
+ "N"],
+ cel=["Fırtına uyarısı kısa süreli hava olaylarıyla ilgilidir; bu iş meteorologların görevidir.",
+ None,
+ "Kayıtların 60 yıllık olması yeterli görülmüştür; oysa sarsıntılar iklimin değil deprem biliminin konusudur.",
+ "Sis tahmini bugünkü ölçümlerle yapılır; uzun dönemdeki yağış düzeni hakkında bilgi vermez."],
+ coz="İlandaki iş uzun dönemli yağış düzenini ve ölçüm öncesi dönemleri incelemeyi gerektirir; bu, iklim bilimcinin (klimatoloğun) işidir. L adayı hem 60 yıllık yağış ölçümlerini hem de göl tabanındaki çamurda kalan izleri kullanmıştır. K ve N kısa süreli hava olaylarıyla, M ise depremlerle çalışmıştır.",
+ islev="Öğrenci adayların işlerini ve kullandıkları kayıtları yalnız tablodan alır.",
+ sira=True,dogru="L"))
 # 14
 q("onculu","öncüllü","kolay",
-"Bir meslek tanıtım gününde öğrencilere bir iklim bilimcinin yaptığı çalışmalardan örnekler verilecek. Hazırlanan listede üç çalışma yer alıyor.\n\nI. Son 50 yılın sıcaklık verilerini önceki 50 yılınkilerle karşılaştırmak\nII. Buz karotlarından geçmiş binlerce yılın iklimini incelemek\nIII. Hafta sonu için kuvvetli yağış uyarısı yayımlamak\n\n**Listedeki çalışmalardan hangileri bir iklim bilimcinin çalışmasına örnektir?**",
-ONC,["II de iklim bilimcinin çalışmasıdır; buz karotları geçmiş iklimi araştırmak için kullanılır.",None,
- "III kısa süreli bir hava tahminidir; meteoroloğun işidir.",
- "I de iklim bilimcinin çalışmasıdır; ayrıca III meteoroloğun işidir."],
-"İklim bilimciler uzun yıllara ait verileri karşılaştırır (I) ve doğal kanıtlarla geçmiş iklimi araştırır (II). Hafta sonu için yağış uyarısı yayımlamak ise kısa süreli bir hava tahminidir ve meteorologlar tarafından yapılır (III).",sira=True,dogru="I ve II")
+"Selin'in evindeki duvar takviminde \"21 Mart'ta kar yağacak.\" gibi, neye dayandığı yazılmayan sözler var. Selin, klimatolojinin bu sözlerden farklı olarak bir bilim dalı sayılmasını sağlayan özellikleri araştırıp not alıyor.\n\nI. Sonuçlarını ölçümlere ve doğal kanıtlara dayandırması\nII. Yeni kanıtlar bulunduğunda açıklamalarını gözden geçirmesi\nIII. Gelecekteki her günün havasını önceden kesin olarak bildirmesi\n\n**Selin'in notlarından hangileri klimatolojinin bir bilim dalı olduğunu gösterir?**",
+["Yalnız I","I ve II","I ve III","I, II ve III"],
+["Kanıta dayanmayı doğru seçer ama bilimde açıklamaların yeni kanıtla değişebildiğini bilmez; II de bilimin özelliğidir.",None,
+ "Kesin konuşmayı bilimsellik sanır; hiçbir bilim dalı gelecekteki her günün havasını kesin olarak bildiremez.",
+ "Üç notu da kabul eder; III klimatolojinin konusu değildir, çünkü bu bilim dalı tek tek günleri değil uzun dönemi inceler."],
+"Bir çalışmayı bilim yapan, sonuçların kanıta dayanması (I) ve yeni kanıtla gözden geçirilebilmesidir (II). Klimatoloji de ölçümlerle, ağaç halkası ve buz karotu gibi kanıtlarla çalışır; yeni bulgularla açıklamalarını düzeltir. III yanlıştır: klimatoloji uzun dönemi inceler ve tek tek günlerin havasını kesin olarak bildiremez.",sira=True,dogru="I ve II",kurgu="KG8")
 # 15
 q("varsayim","bağlam","zor",
 "Toroslardaki 600 yaşında bir sedir ağacının halkalarını inceleyen iklim bilimci, 1400'lü yıllardan bu yana yaşanan kurak dönemleri belirliyor. Bunun için önce son 80 yılda hem ağaç halkalarının hem de meteoroloji istasyonunda ölçülen yağışın birlikte değiştiğini gösteriyor.\n\n**İklim bilimcinin geçmiş yüzyıllara ait sonuçlarının güvenilir olması için yaptığı varsayım aşağıdakilerden hangisidir?**",
@@ -392,11 +397,11 @@ q("hata_bulma","bağlam","kolay",
 # 30
 q("neden_sonuc","bağlam","kolay",
 "Uluslararası bir iklim projesinin ekibinde fizikçi, kimyager, biyolog, coğrafyacı, matematikçi ve bilgisayar mühendisi birlikte çalışıyor.\n\n**Bu ekibin farklı alanlardan uzmanlardan oluşmasının nedeni aşağıdakilerden hangisidir?**",
-["İklimi etkileyen atmosfer, okyanus, canlılar ve yeryüzü birlikte incelendiği için farklı bilgi ve becerilere ihtiyaç duyulması","Her uzmanın ekipte yalnız bir gün çalışabilmesi","İklim biliminin bağımsız bir bilim dalı olmaması","Ekipteki uzmanların her birinin farklı bir ülkenin havasını tahmin etmesi"],
-[None,"Ekibin çalışma süresiyle ilgili böyle bir kural yoktur; neden bilimseldir.",
+["İklimin atmosfer, okyanus, canlılar ve yeryüzüyle birlikte incelenmesi","Her uzmanın kendi ülkesinin iklimini tek başına araştırması","İklim biliminin bağımsız bir bilim dalı olmaması","Ekipteki uzmanların her birinin farklı bir ülkenin havasını tahmin etmesi"],
+[None,"Ekip ortak bir proje yürütür; iş ülkelere göre değil, uzmanların bilgi alanlarına göre paylaşılır.",
  "İklim bilimi (klimatoloji) bağımsız bir bilim dalıdır; birçok alandan yararlanması bunu değiştirmez.",
  "Ekip kısa süreli hava tahmini yapmaz; iklimi farklı yönleriyle birlikte inceler."],
-"İklim; atmosfer, okyanuslar, buzullar, canlılar ve yeryüzü arasındaki etkileşimlerle belirlenir. Bu nedenle iklim bilimi fizik, kimya, biyoloji, coğrafya, matematik ve bilgisayar bilimlerinden yararlanan bir bilim dalıdır. Ekip, iklimi bütün yönleriyle incelemek için farklı uzmanlardan oluşur.")
+"İklim; atmosfer, okyanuslar, buzullar, canlılar ve yeryüzü arasındaki etkileşimlerle belirlenir. Bu nedenle iklim bilimi fizik, kimya, biyoloji, coğrafya, matematik ve bilgisayar bilimlerinden yararlanan bir bilim dalıdır. Ekip, iklimi bütün yönleriyle incelemek için farklı uzmanlardan oluşur.",kurgu="KG17")
 # 31
 CIZ["P20"]=tablo(["İstasyon","Ölçüm yılları","Notlar"],[["K","1950-2020","Hep aynı yerde, kesintisiz"],["L","1950-2020","1985'te şehir merkezinden havaalanına taşınmış"],["M","1995-2020","Yeni kurulmuş"],["N","1950-1980","1980'de kapatılmış"]],gen=(5.6,2.0))
 q("karar_tercih","tablolu","zor",
@@ -411,7 +416,7 @@ def _p21(ax):
     s=["1. sınav","2. sınav","3. sınav","4. sınav","5. sınav","6. sınav","7. sınav","8. sınav"]; v=[72,85,64,90,78,70,88,77]
     ax.bar(range(8),v,color="#ce93d8",ec="#6a1b9a",width=.6); ax.axhline(np.mean(v),c="#333",ls="--",lw=1.2)
     ax.text(-.4,101,f"- - -  Yıl sonu ortalaması: {np.mean(v):g}",ha="left",fontsize=8.5)
-    for i,x in enumerate(v): ax.text(i,x+1,str(x),ha="center",fontsize=8.5)
+    for i,x in enumerate(v): ax.text(i,x+1.8,str(x),ha="center",va="bottom",fontsize=8.5,zorder=5,bbox=dict(fc="white",ec="none",pad=.2))
     ax.set_xticks(range(8)); ax.set_xticklabels(s,fontsize=7.5,rotation=30); ax.set_ylim(0,108); ax.set_ylabel("Not",fontsize=9); ax.spines[["top","right"]].set_visible(False)
 CIZ["P21"]=(_p21,(5.2,2.8))
 q("model_benzetme","görselli","orta",
@@ -479,16 +484,16 @@ ONC,["II de doğrudur; uydular yüksekten geniş alanları gözler.",None,
  "I de doğrudur; ayrıca şamandıra karada değil denizde ölçüm yapar."],
 "Otomatik istasyonlar, deniz şamandıraları ve uydular iklim araştırmalarında kullanılan verileri toplar (I). Uydular yüksekten Dünya'nın geniş bir bölümünü aynı anda gözleyebilir (II). Şamandıralar ise karada değil, açık denizlerde ölçüm yapar; III yanlıştır.","P25",sira=True,dogru="I ve II")
 # 38
-q("karar_tercih","uzun şıklı","zor",
-"Bir tarım kooperatifi, Karadeniz kıyısından daha iç kesimdeki bir bölgeye en az 40 yıl ürün verecek fındık bahçeleri kurmayı düşünüyor. Fındık, düzenli yağış alan ve kışları çok sert geçmeyen yerlerde iyi yetişir.\n\n**Kooperatifin karar verirken izlemesi gereken en uygun yol aşağıdakilerden hangisidir?**",
-["Bölgenin 30 yıllık sıcaklık ve yağış ortalamalarını, iklim bilimcilerin gelecek on yıllar için yaptığı tahminlerle birlikte değerlendirmek",
- "Bölgeye gidilen gün hava güneşli ve ılıksa bahçeleri hemen kurmaya karar vermek",
- "Gelecek ayın hava tahminine bakarak yağışlı görünüyorsa bahçeleri kurmak",
- "Geçen kış bölgede kar yağmadığı için kışların her zaman ılık geçeceğini kabul etmek"],
-[None,"Tek bir günün havası bölgenin iklimini göstermez; 40 yıllık bir yatırım için uzun yıllık veriler gerekir.",
- "Bir aylık tahmin kısa dönemli hava koşullarını yansıtır; bahçenin onlarca yıl boyunca karşılaşacağı koşulları göstermez.",
- "Tek bir kışın kar yağışsız geçmesi bir hava olayıdır; kışların her zaman ılık geçeceğini göstermez."],
-"Fındık bahçeleri onlarca yıl ürün vereceği için karar, bölgenin iklimine yani uzun yıllık ortalamalara dayanmalıdır. Ayrıca iklim değişebileceği için iklim bilimcilerin gelecek on yıllara ilişkin tahminleri de dikkate alınmalıdır. Tek bir gün, ay ya da kışa ait gözlemler hava olaylarını yansıtır.")
+q("kanit_secme","uzun şıklı","zor",
+"İç Anadolu'da kazı yapan arkeologlar, bir köyün yaklaşık 900 yıl önce birkaç yıl içinde terk edildiğini buluyor. Köyün uzun süren bir kuraklık yüzünden terk edildiğini düşünüyor ve kazı ekibine bir klimatolog çağırıyorlar.\n\n**Klimatoloğun bulacağı kanıtlardan hangisi bu düşünceyi en çok güçlendirir?**",
+["Köyün terk edildiği yıllarda oluşan ağaç halkalarının art arda dar olması; çünkü dar halkalar o yıllarda yağışın az olduğunu gösterir.",
+ "Bölgedeki istasyonun geçen yaz hiç yağış ölçmemesi; çünkü bir yerin bugünkü havası geçmişteki iklimini de olduğu gibi gösterir.",
+ "Köyün çevresinde 900 yaşından büyük ağaçların bulunması; çünkü ağaçlar yalnız kurak geçen yüzyıllarda uzun yaşayabilir.",
+ "Yakındaki gölün çamurunda bugün oluşan katmanın ince olması; çünkü ince katman köyün terk edildiği dönemi anlatır."],
+[None,"Tek bir yazın havasını 900 yıl önceki iklimin kanıtı sayar; bir mevsimlik ölçüm geçmiş yüzyılları göstermez.",
+ "Ağacın yaşını kuraklık kanıtı sanır; bilgiyi veren ağacın yaşı değil, o yıllarda oluşan halkaların genişliğidir.",
+ "Doğru kaynağa bakar ama yanlış katmanı okur; en üstteki katman bugüne aittir, köyün dönemi daha derindeki katmandadır."],
+"Düşünceyi güçlendirecek kanıt hem aynı döneme ait olmalı hem de yağış hakkında bilgi vermelidir. Terk edilme yıllarında oluşan ağaç halkaları iki koşulu da sağlar: art arda dar halkalar birkaç yıl süren kuraklığı gösterir. Geçen yazın ölçümü ve gölün bugünkü katmanı başka bir döneme aittir; ağacın yalnız yaşlı olması ise yağış bilgisi vermez.",kurgu="KG18")
 # 39
 def _p26(ax):
     y=np.arange(1880,2021); rng=np.random.default_rng(21)
@@ -514,23 +519,23 @@ def _p27(ax):
         ax.text(x,y,bas+"\n"+t,ha="center",va="center",fontsize=8.6 if t!="X" else 11,weight="bold" if t=="X" else "normal",bbox=dict(boxstyle="round,pad=.45",fc="#e3f2fd",ec="#1565c0"),zorder=3)
     ax.text(0,0,"İklim bilimi\n(klimatoloji)",ha="center",va="center",fontsize=11,weight="bold",bbox=dict(boxstyle="round,pad=.5",fc="#fff59d",ec="#f9a825",lw=1.5),zorder=4)
     ax.set_xlim(-5,5); ax.set_ylim(-2.1,2.1); ax.axis("off")
-CIZ["P27"]=(_p27,(6,2.6))
+GEM["P70"]=("""One panel: the empty work desk of a scientist seen from slightly above, natural colours, realistic, bright office. On the desk, clearly separated from each other: a clear cylindrical piece of glacier ice with faint horizontal layers lying in an insulated foam box; a flat round tree trunk slice with many visible growth rings; a tall glass jar holding a column of lake mud with distinct coloured layers; a magnifying glass; a small globe; a computer screen showing one single long wavy line that rises slowly from left to right on a plain background. No people, no name plate, no rock samples, no telescopes, no umbrellas, no sun or cloud icons, no readable text, no numbers, no letters.""",[])
 q("kavram_tanima","görselli","kolay",
-"Bir öğrenci, iklim bilimi konusunu özetlemek için bir kavram haritası hazırlıyor. Haritanın bir kutusuna yazacağı kavramı henüz bilmediği için X harfini koyuyor.\n\n**Kavram haritasında X yerine yazılması gereken kavram hangisidir?**",
-["İklim bilimci (klimatolog)","Meteorolog","Jeolog","Astronom"],
-[None,"Meteorolog kısa süreli hava olaylarını inceleyen ve hava tahmini yapan uzmandır.",
- "Jeolog yer kabuğunu ve kayaçları inceler.",
- "Astronom gök cisimlerini inceler."],
-"Kavram haritasının merkezinde iklim bilimi (klimatoloji) vardır ve X kutusu bu bilim dalının uzmanının adını ister. İklim bilimi alanında çalışan uzmanlara iklim bilimci ya da klimatolog denir.","P27")
+"Bilim merkezini gezen öğrenciler, \"Bu masada kim çalışıyor?\" adlı bir köşede boş bir çalışma masası görüyor. Masadaki eşyaların ortak yönünden yola çıkarak uzmanın kim olduğunu bulmaya çalışıyorlar.\n\n**Bu masada çalışan uzmanın unvanı aşağıdakilerden hangisidir?**",
+["Klimatolog","Meteorolog","Jeolog","Arkeolog"],
+[None,"İklim araştırmasını hava tahminiyle karıştırır; meteorolog buz ve ağaç örnekleriyle değil, o günlerin ölçümleriyle çalışır.",
+ "Katmanlı örnekleri kayaç katmanı sanır; masada kayaç değil, buz, ağaç halkası ve göl çamuru vardır.",
+ "Geçmişi araştıran her uzmanı arkeolog sanır; masada insanların yaptığı eşyalar değil, doğal iklim kanıtları vardır."],
+"Masadaki buz karotu, ağaç halkaları ve göl çamuru geçmişteki yağış ve sıcaklık koşullarını saklayan doğal kanıtlardır; ekrandaki uzun çizgi de uzun dönemli bir değişimi gösterir. Eşyaların ortak yönü iklimin uzun dönemde incelenmesidir. Bu alanda çalışan uzmana klimatolog (iklim bilimci) denir.","P70",kurgu="KG3",islev="Öğrenci uzmanın hangi kanıtlarla çalıştığı bilgisini yalnız görselden alır.")
 # 41
 GEM["P28"]=("""Two panels side by side, natural colours, realistic. Panel 1: an old, yellowed, hand-written weather logbook lying open on a wooden desk in an archive, with neat columns of faded ink handwriting (illegible, no readable words or numbers), a magnifying glass and a pair of cotton gloves next to it. Panel 2: a young researcher at a computer in a bright modern office typing values from a similar old logbook into a spreadsheet on the screen (the screen shows a grid of cells and a line chart, no readable text). No readable text, no numbers.""",[])
 q("neden_sonuc","görselli","orta",
 "Bir meteoroloji arşivinde, 1900'lü yılların başında elle tutulmuş hava gözlem defterleri bulunuyor. İklim bilimciler bu defterlerdeki ölçümleri tek tek bilgisayara aktarıyor.\n\n**İklim bilimcilerin bu zahmetli işi yapmalarının temel nedeni aşağıdakilerden hangisidir?**",
-["Ölçüm kayıtlarının kapsadığı süreyi uzatarak iklimdeki uzun dönemli değişimleri daha güvenilir biçimde incelemek","Yarınki hava tahminini daha hızlı yapabilmek","Eski defterlerin kâğıdını geri dönüşüme gönderebilmek","Geçmişte hangi gözlemcinin daha güzel yazı yazdığını belirlemek"],
+["Kayıtların süresini uzatıp uzun dönemli değişimleri inceleyebilmek","Yarınki hava tahminini daha hızlı yapabilmek","Günümüzdeki istasyonların ölçüm yapmasına gerek bırakmamak","Defterlerin tutulduğu yıllarda yapılan hava tahminlerini düzeltmek"],
 [None,"Yüz yıl önceki ölçümler yarının hava tahmininde kullanılmaz; uzun dönemli karşılaştırmalar için değerlidir.",
- "Arşiv belgeleri korunur; amaç verileri kullanılabilir hâle getirmektir.",
- "Defterlerdeki el yazısının biçimi iklim araştırmasının konusu değildir."],
-"İklimdeki değişimleri görmek için olabildiğince uzun süreyi kapsayan ölçüm kayıtlarına ihtiyaç vardır. Eski defterlerdeki ölçümler bilgisayara aktarıldığında veri dizileri yüz yıldan daha geriye uzar. Böylece iklim bilimciler bugünkü ortalamaları çok daha eski dönemlerle karşılaştırabilir.","P28")
+ "Eski kayıtlar bugünü kapsamaz; değişimi görmek için eski ve yeni ölçümler birlikte gerekir.",
+ "Geçmiş günler için yeniden tahmin yapılmaz; defterlerdeki ölçümler uzun dönemli karşılaştırma için aktarılır."],
+"İklimdeki değişimleri görmek için olabildiğince uzun süreyi kapsayan ölçüm kayıtlarına ihtiyaç vardır. Eski defterlerdeki ölçümler bilgisayara aktarıldığında veri dizileri yüz yıldan daha geriye uzar. Böylece iklim bilimciler bugünkü ortalamaları çok daha eski dönemlerle karşılaştırabilir.","P28",kurgu="KG17")
 # 42
 def _p29(ax):
     v=[4,6,11,15,19,24,28,27,22,16,10,6]
@@ -545,23 +550,23 @@ q("hata_bulma","görselli","orta",
  "Bir günün saatlik değerleri hava durumunu gösterir; iklimden daha da uzaklaşılır."],
 "Posterin başlığı iklimden söz ederken grafik yalnız 2023 yılına aittir; tek bir yılın değerleri o yılın hava koşullarını yansıtır ve olağan dışı olabilir. İklimi göstermek için en az 30 yıllık aylık ortalamalar kullanılmalıdır; bu ortalamaları iklim bilimciler meteoroloji kayıtlarından hesaplar.","P29")
 # 43
-CIZ["P30"]=tablo(["Çalışma","Kapsadığı süre","Alan"],[["1. Yarınki yağış tahmini","1 gün","Bir il"],["2. Akdeniz'de yağışın değişimi","Son 100 yıl","Akdeniz Bölgesi"],["3. Hafta sonu rüzgâr hızı tahmini","2 gün","Bir ilçe"],["4. Buz karotundan geçmiş sıcaklıklar","800 bin yıl","Antarktika"],["5. Bu akşam için fırtına uyarısı","6 saat","Bir kıyı şeridi"]],gen=(5.8,2.4))
+CIZ["P73"]=tablo(["Kaynak","Kapsadığı dönem","Ayırt edilebilen\nen kısa süre"],[["1. İstasyon defterleri","1930-2024","1 gün"],["2. Göl tabanı çamuru","Son 8000 yıl","Yaklaşık 100 yıl"],["3. Yaşlı ardıç ağacının halkaları","1650-2024","1 yıl"],["4. Arşivdeki hasat defterleri","1790-1840","1 yıl"],["5. Uydu görüntüleri","1979-2024","1 gün"]],gen=(6.6,2.7))
 q("siniflandirma","tablolu","orta",
-"Meteoroloji ve iklim alanında yürütülen beş çalışma, kapsadığı süre ve alanla birlikte bir tabloda listelenmiştir.\n\n**Tablodaki çalışmalardan hangileri iklim biliminin konusudur?**",
-["2 ve 4","1, 3 ve 5","1 ve 2","2, 4 ve 5"],
-[None,"Bu çalışmalar birkaç saat ile birkaç gün arasındaki hava olaylarıyla ilgilidir; meteorolojinin konusudur.",
- "1. çalışma bir günlük hava tahminidir; meteorolojinin konusudur.",
- "5. çalışma birkaç saatlik bir fırtına uyarısıdır; kısa süreli bir hava olayıyla ilgilidir."],
-"İklim bilimi uzun dönemleri ve bu dönemlerdeki değişimleri inceler. Akdeniz'de son 100 yılda yağışın değişimi (2) ve buz karotundan 800 bin yıllık sıcaklıklar (4) bu nedenle iklim biliminin konusudur. Birkaç saat ile birkaç günü kapsayan tahminler ve uyarılar (1, 3, 5) meteorolojinin konusudur.","P30",sira=True,dogru="2 ve 4")
+"Endonezya'daki Tambora Yanardağı 1815'te patladı; ertesi yıl birçok ülkede \"yazsız yıl\" olarak anıldı. İklim bilimci Defne, Anadolu'da 1816 yılının önceki yıllardan farklı geçip geçmediğini araştırmak için elindeki kaynakları bir tabloda topluyor.\n\n**Defne, 1816 yılını tek başına incelemek için tablodaki kaynaklardan hangilerini kullanabilir?**",
+["3 ve 4","2, 3 ve 4","1 ve 5","Yalnız 3"],
+[None,"1816'yı kapsayan bütün kaynakları seçer; göl çamurunda yaklaşık 100 yıl birbirinden ayrılamadığı için tek bir yıl incelenemez.",
+ "En ayrıntılı ölçümleri seçer; bu kaynaklar 1930 ve 1979'da başladığı için 1816 hakkında bilgi vermez.",
+ "Yalnız doğal kanıtları geçerli sayar; 1790-1840 arasındaki yıllık hasat defterleri de 1816'yı tek başına gösterir."],
+"Kaynağın iki koşulu birden sağlaması gerekir: 1816'yı kapsamalı ve yılları tek tek ayırt edebilmelidir. Ardıç halkaları (1650-2024) ve hasat defterleri (1790-1840) iki koşulu da sağlar. Göl çamuru dönemi kapsar ama ancak yaklaşık 100 yıllık dilimleri ayırır; istasyon ve uydu kayıtları ise 1816'dan çok sonra başlar.","P73",kurgu="KG8",islev="Öğrenci kaynakların kapsadığı dönem ve ayrıntı bilgisini yalnız görselden alır.")
 # 44
 GEM["P31"]=("""One panel: a school garden on a clear day with a small fenced automatic weather station: a white louvered instrument box on legs, a mast with a wind vane and cup anemometer, a cylindrical rain gauge and a small solar panel. Three middle-school students in casual clothes stand next to it; one reads the box, one writes in a notebook, one holds a tablet. School building in the background. Natural colours, realistic. No readable text, no numbers.""",[])
 q("deney_tasarimi","görselli","kolay",
 "Bir ortaokulun bahçesine otomatik bir hava istasyonu kuruluyor. Fen kulübü, topladığı verilerin yıllar sonra iklim bilimcilerin araştırmalarında kullanılabilmesini istiyor.\n\n**Kulübün izlemesi gereken en uygun veri toplama planı hangisidir?**",
-["Her gün aynı saatlerde, istasyonu yerinden oynatmadan ölçüm yapıp kayıtları yıllarca düzenli biçimde saklamak","İstasyonu her ay bahçenin farklı bir köşesine taşıyıp ölçüm yapmak","Yalnız hava güneşli olduğunda ölçüm yapıp yağmurlu günleri kaydetmemek","Bir hafta boyunca saat başı ölçüm yapıp sonra ölçümleri bırakmak"],
+["Her gün aynı saatte, istasyonu taşımadan ölçüm yapıp kayıtları yıllarca saklamak","İstasyonu her ay bahçenin farklı bir köşesine taşıyıp ölçüm yapmak","Yalnız hava güneşli olduğunda ölçüm yapıp yağmurlu günleri kaydetmemek","Bir hafta boyunca saat başı ölçüm yapıp sonra ölçümleri bırakmak"],
 [None,"İstasyonun yerinin değişmesi ölçümleri etkiler; farklar iklimden değil konumdan kaynaklanabilir.",
  "Yalnız güneşli günlerin kaydedilmesi ortalamaları yanıltır; bütün günler kaydedilmelidir.",
  "Bir haftalık yoğun ölçüm yalnız o haftanın havasını gösterir; iklim araştırmaları için uzun süreli kayıt gerekir."],
-"İklim araştırmalarında kullanılabilecek verilerin uzun yıllar boyunca, aynı yerde, aynı aletlerle ve aynı saatlerde düzenli olarak toplanması gerekir. Böylece zamanla görülen farkların ölçüm yönteminden değil, iklimdeki değişimden kaynaklandığından emin olunabilir.","P31")
+"İklim araştırmalarında kullanılabilecek verilerin uzun yıllar boyunca, aynı yerde, aynı aletlerle ve aynı saatlerde düzenli olarak toplanması gerekir. Böylece zamanla görülen farkların ölçüm yönteminden değil, iklimdeki değişimden kaynaklandığından emin olunabilir.","P31",kurgu="KG11")
 # 45
 q("varsayim","bağlam","zor",
 "İklim bilimciler bir iklim modelini gelecek için kullanmadan önce sınar: Modeli 1900 yılının koşullarıyla başlatır ve 1900-2020 arasında ölçülen sıcaklıkları ne kadar doğru hesapladığına bakarlar. Geçmişi doğru hesaplayan modelin gelecek tahminlerine daha çok güvenirler.\n\n**İklim bilimcilerin bu yaklaşımı aşağıdaki varsayımlardan hangisine dayanır?**",
@@ -585,7 +590,7 @@ q("karsilastirma","uzun şıklı","kolay",
 def _p32(ax):
     y=[str(i) for i in range(2015,2025)]; v=[380,520,410,470,300,560,440,390,500,430]
     ax.bar(y,v,color="#90caf9",ec="#1565c0",width=.6); ax.axhline(450,c="#c62828",ls="--",lw=1.4); ax.text(-.4,650,"- - -  30 yıllık ortalama: 450 mm",ha="left",fontsize=8.5,color="#c62828")
-    for i,x in enumerate(v): ax.text(i,x+8,str(x),ha="center",fontsize=8)
+    for i,x in enumerate(v): ax.text(i,x+12,str(x),ha="center",va="bottom",fontsize=8,zorder=5,bbox=dict(fc="white",ec="none",pad=.2))
     ax.set_ylim(0,690); ax.set_ylabel("Yıllık toplam yağış (mm)",fontsize=8.5); ax.tick_params(axis="x",labelsize=8.5); ax.spines[["top","right"]].set_visible(False)
 CIZ["P32"]=(_p32,(5.4,2.8))
 q("veri_yorumlama","grafikli","kolay",
@@ -618,14 +623,14 @@ def _p34(ax):
         ax.add_patch(Circle((.35,y),.28,fc="#ffe0b2",ec="#8d6e63")); ax.text(.35,y-.48,ad,ha="center",fontsize=9,weight="bold")
         ax.text(1.0,y,t,fontsize=8.8,va="center",bbox=dict(boxstyle="round,pad=.45",fc="#f3e5f5",ec="#6a1b9a"))
     ax.set_xlim(0,6.2); ax.set_ylim(-.8,2.5); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P34"]=(_p34,(4.6,2.6))
+GEM["P71"]=("""Three panels side by side, natural colours, realistic, the same type of small automatic weather station (white louvered box on a pole) placed in three different spots of the same town on the same sunny day. Panel 1: the station stands on a dark asphalt rooftop right next to several air-conditioner outdoor units blowing toward it. Panel 2: the station stands in the middle of a wide open flat grassy field, with a low fence around it and no buildings or trees nearby. Panel 3: the station stands under the dense branches of a large tree, pressed close to a stone wall, in deep shade. No people, no thermometers with visible readings, no readable text, no numbers, no letters.""",["1","2","3"])
 q("gorus_degerlendirme","görselli","kolay",
-"Meslekler haftasında fen öğretmeni öğrencilere \"Klimatolog kimdir?\" diye soruyor. Üç öğrencinin cevabı konuşma balonlarına yazılmıştır.\n\n**Hangi öğrencinin cevabı bilimsel olarak doğrudur?**",
-["Yalnız Onur","Yalnız Ece","Ece ve Onur","Onur ve Selin"],
-[None,"Yarınki yağmuru tahmin etmek meteoroloğun işidir; Ece iki mesleği karıştırmıştır.",
- "Onur'un cevabı doğrudur ama Ece'nin anlattığı iş meteoroloğa aittir.",
- "Klimatoloji sıcaklığın yanında yağış, rüzgâr, nem gibi bütün iklim öğelerini inceler; Selin'in cevabı yanlıştır."],
-"Klimatolog (iklim bilimci), uzun yıllara ait verileri inceleyerek bir yerin iklimini ve iklimdeki değişimleri araştıran uzmandır; Onur'un cevabı doğrudur. Yarının yağışını tahmin etmek meteoroloğun işidir. Klimatoloji yalnız sıcaklığı değil, yağış ve rüzgâr gibi bütün iklim öğelerini inceler.","P34",sira=True,dogru="Yalnız Onur")
+"Bir ilçede uzun yıllar iklim verisi toplamak için üç ayrı yere aynı model istasyon kurulmuş. Üç öğrenci istasyonların yerlerini inceleyip görüşünü söylüyor.\n\nEce: \"1. istasyon çevresindeki cihazlar yüzünden havayı olduğundan sıcak gösterebilir.\"\nOnur: \"2. istasyonun ölçümleri çevresindeki ısı kaynaklarından ve gölgeden daha az etkilenir.\"\nSelin: \"Üçü de aynı ilçede olduğu için kayıtları birbirinin yerine kullanılabilir.\"\n\n**Bir iklim bilimci hangi öğrencilerin görüşüne katılır?**",
+["Ece ve Onur","Yalnız Onur","Onur ve Selin","Ece ve Selin"],
+[None,"Açık alanı doğru değerlendirir ama klima cihazlarının ve koyu zeminin 1. istasyonu ısıttığını gözden kaçırır.",
+ "Aynı ilçede ölçülen sıcaklıkların her yerde eşit çıkacağını sanır; istasyonun çevresi ölçümü değiştirir.",
+ "1. istasyonun yanıltacağını kabul eder ama yine de kayıtların birbirinin yerine geçeceğini söyleyen Selin'e katılır; iki görüş çelişir."],
+"1. istasyon koyu zeminli bir çatıda, sıcak hava üfleyen cihazların yanındadır; sıcaklığı yüksek gösterebilir (Ece doğru). 2. istasyon açık bir çimenliktedir ve çevresinde ısı kaynağı ya da gölge yoktur (Onur doğru). 3. istasyon ağaç gölgesindedir. Yerleri farklı olduğu için ölçümleri birbirinin yerine kullanılamaz (Selin yanlış). İklim araştırmasında istasyonun yeri sonucu etkilememelidir.","P71",kurgu="KG11",islev="Öğrenci istasyonların çevresindeki koşullar bilgisini yalnız görselden alır.")
 # 50
 def _p35(ax):
     y=np.arange(1700,2001); rng=np.random.default_rng(8)
@@ -637,11 +642,11 @@ def _p35(ax):
 CIZ["P35"]=(_p35,(5.6,2.9))
 q("grafik_yorumlama","grafikli","zor",
 "Ağaç halkalarıyla çalışan bir iklim bilimci, bir bölgenin 1700-2000 yılları arasındaki yıllık yağışlarını hesaplıyor. Bölgedeki istasyon 1930'da kurulduğu için 1930-2000 arasında ölçülen yağışları da aynı grafikte gösteriyor.\n\n**İki çizginin 1930-2000 arasında birbirine çok yakın olması iklim bilimciye ne gösterir?**",
-["Ağaç halkalarından yapılan hesapların güvenilir olduğunu, bu yüzden ölçüm bulunmayan 1700-1930 dönemi için de kullanılabileceğini","1930'dan önce bölgede hiç yağış düşmediğini","İstasyonun 1930'dan önce de ölçüm yaptığını","Ağaç halkalarının yalnız 1930'dan sonra oluştuğunu"],
+["Halkalardan yapılan hesaplara 1930 öncesi için de güvenilebileceğini","1930'dan önce bölgede hiç yağış düşmediğini","İstasyonun 1930'dan önce de ölçüm yaptığını","Ağaç halkalarının yalnız 1930'dan sonra oluştuğunu"],
 [None,"Grafikte 1700-1930 arasında da yağış değerleri vardır; bu değerler ağaç halkalarından hesaplanmıştır.",
  "İstasyon 1930'da kurulmuştur; daha önceki değerler ölçüm değil, ağaç halkalarından yapılan hesaplamadır.",
  "Ağaçlar her yıl halka oluşturur; halkalar 1700'lerden beri vardır ve grafik bu halkalardan hesaplanmıştır."],
-"İki çizginin ölçüm yapılan dönemde (1930-2000) birbirine çok yakın olması, ağaç halkalarından yapılan hesapların gerçek ölçümlerle uyuştuğunu gösterir. Böylece iklim bilimci, istasyonun bulunmadığı 1700-1930 dönemi için de ağaç halkalarına güvenerek kurak ve yağışlı dönemleri, örneğin 1870'lerdeki kuraklığı belirleyebilir.","P35")
+"İki çizginin ölçüm yapılan dönemde (1930-2000) birbirine çok yakın olması, ağaç halkalarından yapılan hesapların gerçek ölçümlerle uyuştuğunu gösterir. Böylece iklim bilimci, istasyonun bulunmadığı 1700-1930 dönemi için de ağaç halkalarına güvenerek kurak ve yağışlı dönemleri, örneğin 1870'lerdeki kuraklığı belirleyebilir.","P35",kurgu="KG3",islev="Öğrenci iki yağış çizgisinin uyumu bilgisini yalnız görselden alır.")
 
 # ===================== OYSS =====================
 def o(tip,z,k,p,g=None):
@@ -654,19 +659,19 @@ o("deney_tasarimi","orta",
 "Bir köyde 2024 sonbaharında fırtınada devrilen yaşlı bir ceviz ağacının gövde kesiti okula getiriliyor. Fen kulübü, kesitteki X, Y ve Z ile gösterilen ince halkalardan yararlanarak köyün geçmişteki kurak yıllarını araştırmak istiyor. Köyün yakınındaki meteoroloji istasyonu 1990'dan beri yağış ölçmektedir.",
 [("X, Y ve Z halkalarının hangi yıllarda oluştuğunu nasıl belirleyeceklerini adım adım yazınız.","Ağaç 2024 sonbaharında devrildiği için en dıştaki tam halka 2024'e aittir. Kabuktan içe doğru halkalar tek tek sayılır: dıştan 2. halka (Z) 2023, 7. halka (Y) 2018, 12. halka (X) 2013 yılına aittir.",3,
   "Sayımın dıştan ve 2024'ten başlayacağını yazıp yıllardan en az ikisini doğru bulan cevap 2 puan; yalnız yöntemi doğru tarif eden cevap 1 puan."),
- ("İnce halkaların gerçekten kurak yılları gösterdiğini sınamak için hangi veriyi nasıl kullanmalıdırlar?","1990'dan sonraki halka genişlikleri, istasyonda aynı yıllarda ölçülen yıllık yağışlarla karşılaştırılır. İnce halkaların oluştuğu yıllarda (2013, 2018, 2023) yağışın da az olduğu görülürse halka genişliği ile yağış arasındaki ilişki doğrulanmış olur.",2,
+ ("İnce halkaların kurak yılları gösterip göstermediğini sınamak için hangi verinin nasıl kullanılacağını açıklayınız.","1990'dan sonraki halka genişlikleri, istasyonda aynı yıllarda ölçülen yıllık yağışlarla karşılaştırılır. İnce halkaların oluştuğu yıllarda (2013, 2018, 2023) yağışın da az olduğu görülürse halka genişliği ile yağış arasındaki ilişki doğrulanmış olur.",2,
   "İstasyon verisini kullanacağını yazıp aynı yıllarla nasıl karşılaştıracağını açıklamayan cevap 1 puan."),
- ("Araştırmanın güvenilirliğini artırmak için tek bir ağaç yerine ne yapılmalıdır? Nedenini yazınız.","Aynı bölgeden çok sayıda ağacın halkaları incelenmelidir. Tek bir ağacın halkası hastalık, böcek ya da gölgede kalma gibi ağaca özgü nedenlerle de incelebilir; birçok ağaçta aynı yılın halkası inceyse bunun nedeni büyük olasılıkla bölgesel bir kuraklıktır.",2,
+ ("Araştırmayı daha güvenilir yapmak için incelenen ağaç sayısının nasıl değiştirilmesi gerektiğini nedeniyle yazınız.","Aynı bölgeden çok sayıda ağacın halkaları incelenmelidir. Tek bir ağacın halkası hastalık, böcek ya da gölgede kalma gibi ağaca özgü nedenlerle de incelebilir; birçok ağaçta aynı yılın halkası inceyse bunun nedeni büyük olasılıkla bölgesel bir kuraklıktır.",2,
   "Daha çok ağaç incelenmesi gerektiğini yazıp nedenini açıklamayan cevap 1 puan.")],"P36")
 # O2
 CIZ["P37"]=tablo(["Ay","1961-1990 ortalaması (°C)","1991-2020 ortalaması (°C)"],[["Ocak","−0,4","0,3"],["Nisan","10,9","11,4"],["Temmuz","23,0","24,3"],["Ekim","12,7","13,1"]],gen=(6.4,1.9))
 o("veri_yorumlama","orta",
 "Ankara'daki bir istasyonun kayıtlarını inceleyen iklim bilimci, dört ayın iki farklı 30 yıllık dönemdeki ortalama sıcaklıklarını bir tabloda karşılaştırıyor.",
-[("Hangi ayda iki dönem arasındaki artış en fazladır? Artışın değerini yazınız.","Temmuz ayında; artış 24,3 − 23,0 = 1,3 °C'dir.",2,
+[("İki dönem arasındaki artışın en fazla olduğu ayı belirleyip artış değerini hesaplayınız.","Temmuz ayında; artış 24,3 − 23,0 = 1,3 °C'dir.",2,
   "Ayı doğru bulup artışı hesaplamayan ya da yanlış hesaplayan cevap 1 puan."),
  ("Bir öğrenci \"2023 Temmuz'u çok serin geçti, demek ki tablo yanlış.\" diyor. Bu düşünceyi değerlendiriniz.","Düşünce doğru değildir. Tek bir Temmuz ayının serin geçmesi kısa süreli bir hava durumudur; tablo ise 30'ar yıllık ortalamaları karşılaştırır. Tek bir ay 30 yıllık ortalamayı belirgin biçimde değiştirmez.",2,
   "Düşüncenin yanlış olduğunu yazıp gerekçede tek ay ile 30 yıllık ortalama farkını açıklamayan cevap 1 puan."),
- ("Tablodaki karşılaştırma neden bir meteorolog değil, bir iklim bilimci tarafından yapılmıştır?","Çünkü tablo uzun yıllara ait ortalamaları ve bu ortalamalardaki değişimi gösterir; bu iklim biliminin konusudur. Meteorolog ise kısa süreli hava olaylarını inceleyip hava tahmini yapar.",3,
+ ("Bu tabloyu hazırlamanın neden meteoroloğun değil, iklim bilimcinin işi olduğunu açıklayınız.","Çünkü tablo uzun yıllara ait ortalamaları ve bu ortalamalardaki değişimi gösterir; bu iklim biliminin konusudur. Meteorolog ise kısa süreli hava olaylarını inceleyip hava tahmini yapar.",3,
   "İklim bilimcinin uzun yıllık ortalamalarla çalıştığını yazıp meteorologla farkı belirtmeyen cevap 2 puan; yalnız \"iklimle ilgili\" diyen cevap 1 puan.")],"P37")
 # O3
 def _p38(ax):
@@ -677,7 +682,7 @@ def _p38(ax):
 CIZ["P38"]=(_p38,(5,2.9))
 o("grafik_yorumlama","zor",
 "Antarktika'da çalışan uluslararası bir iklim bilimi ekibi, 3000 m derinliğe kadar çıkardığı buz karotunun farklı derinliklerdeki yaşını katman sayımı ve başka yöntemlerle belirleyip bir grafikte gösteriyor.",
-[("2000 m derinlikteki buz yaklaşık kaç yıl önce oluşmuştur?","Yaklaşık 200 bin yıl önce; grafikte 2000 m derinlik 200 bin yıla karşılık gelir.",2,
+[("2000 m derinlikteki buzun yaklaşık kaç yıl önce oluştuğunu grafikten belirleyiniz.","Yaklaşık 200 bin yıl önce; grafikte 2000 m derinlik 200 bin yıla karşılık gelir.",2,
   "Değeri doğru okuyup birimini (bin yıl) yazmayan ya da \"200 yıl\" yazan cevap 1 puan."),
  ("Karotun ilk 500 metresi yaklaşık 20 bin yılı, son 500 metresi (2500-3000 m) ise yaklaşık 350 bin yılı kapsar. Bu farkın nedenini açıklayınız.","Derindeki eski katmanlar, üstlerinde biriken kalın buzun ağırlığıyla sıkışıp incelmiştir. Bu yüzden derinlerde aynı kalınlıktaki bir buz parçası çok daha fazla yıla ait katman içerir.",3,
   "Sıkışmadan söz edip katmanların incelmesiyle yıl sayısı arasındaki ilişkiyi kurmayan cevap 2 puan; yalnız \"derin buz daha eskidir\" diyen cevap 1 puan."),
@@ -725,9 +730,9 @@ o("model_benzetme","zor",
 "İklim bilimciler, iklim modellerini geçmişe uygulayarak sınar. Bir çalışmada 1900-2020 arasında ölçülen küresel sıcaklık değişimi, iki farklı modelin hesapladığı değerlerle karşılaştırılmıştır. Model 1 güneş etkinliği ve volkan patlamaları gibi doğal etkenlerin yanında insan etkinliklerinden kaynaklanan sera gazlarını da hesaba katmış, Model 2 yalnız doğal etkenleri kullanmıştır.",
 [("Hangi model ölçülen değişimi daha iyi canlandırmaktadır? Grafikten bir kanıtla açıklayınız.","Model 1. Özellikle 1970'ten sonra ölçülen sıcaklık artarken Model 1 de aynı artışı gösterir; Model 2 ise 1970'ten sonra neredeyse yatay kalır.",2,
   "Modeli doğru seçip grafikten kanıt göstermeyen cevap 1 puan."),
- ("İki model arasındaki fark, 1970'ten sonraki ısınmanın nedeni hakkında iklim bilimcilere ne düşündürür?","Yalnız doğal etkenlerle 1970 sonrası ısınma açıklanamamaktadır. İnsan etkinlikleriyle artan sera gazları eklendiğinde ölçümler canlandırılabildiği için bu ısınmada insan etkinliklerinin önemli bir payı olduğu düşünülür.",3,
+ ("İki model arasındaki farktan yararlanarak 1970'ten sonraki ısınmanın nedeni hakkında varılabilecek sonucu açıklayınız.","Yalnız doğal etkenlerle 1970 sonrası ısınma açıklanamamaktadır. İnsan etkinlikleriyle artan sera gazları eklendiğinde ölçümler canlandırılabildiği için bu ısınmada insan etkinliklerinin önemli bir payı olduğu düşünülür.",3,
   "Doğal etkenlerin yetmediğini yazıp insan etkinliklerinin payını belirtmeyen cevap 2 puan; yalnız \"modeller farklı\" diyen cevap 1 puan."),
- ("Model 1'in gelecek tahminlerine Model 2'ninkinden daha çok güvenilmesinin nedeni nedir?","Model 1 geçmişte ölçülen değişimi doğru canlandırmıştır; iklimi etkileyen süreçleri daha iyi temsil ettiği düşünüldüğü için gelecek tahminlerine de daha çok güvenilir.",2,
+ ("Gelecek tahminlerinde hangi modele daha çok güvenileceğini nedeniyle yazınız.","Model 1 geçmişte ölçülen değişimi doğru canlandırmıştır; iklimi etkileyen süreçleri daha iyi temsil ettiği düşünüldüğü için gelecek tahminlerine de daha çok güvenilir.",2,
   "Geçmişi doğru canlandırmasını gerekçe olarak yazıp bunu süreçleri iyi temsil etmesiyle ilişkilendirmeyen cevap 1 puan.")],"P41")
 # O7
 GEM["P42"]=("""Two panels side by side, each a satellite-style view from directly above of the same inland lake in a dry, brownish plain, same scale and framing. Panel 1 (older, year 1990): a large lake with deep blue water filling most of the picture, a small town at its edge, a few green fields. Panel 2 (recent, year 2020): the same lake shrunk to less than half of its area, with wide white salty dried shores where water used to be, and many more bright green circular and rectangular irrigated farm fields around it. Realistic colours. No text, no numbers, no labels.""",["1990","2020"])
@@ -735,16 +740,16 @@ o("gozlem_yorumlama","orta",
 "Bir iç bölgedeki gölün 1990 ve 2020 yıllarında aynı mevsimde çekilmiş uydu görüntüleri karşılaştırılıyor. İki görüntü aynı ölçektedir.",
 [("İki görüntü arasında göl ve çevresindeki değişimleri yazınız.","Gölün yüzölçümü yarıdan fazla küçülmüş, eski kıyılarda tuzlu kuru alanlar oluşmuştur. Gölün çevresindeki sulanan tarım alanları ise belirgin biçimde artmıştır.",2,
   "Değişimlerden yalnız birini yazan cevap 1 puan."),
- ("Bir öğrenci \"Göl yalnız iklim değiştiği için küçüldü.\" diyor. Bir iklim bilimci bu yargıyı neden hemen kabul etmez? Görüntüden bir kanıtla açıklayınız.","Görüntüde göl çevresindeki sulanan tarlalar çoğalmıştır; gölden ya da onu besleyen kaynaklardan sulama için su çekilmesi de gölü küçültebilir. Bu yüzden küçülmenin nedeni yalnız iklim olarak kabul edilemez; farklı etkenler birlikte incelenmelidir.",3,
+ ("Bir öğrenci \"Göl yalnız iklim değiştiği için küçüldü.\" diyor. Bu yargının görüntülerle kanıtlanıp kanıtlanmadığını, görüntüdeki bir ayrıntıyı kullanarak değerlendiriniz.","Görüntüde göl çevresindeki sulanan tarlalar çoğalmıştır; gölden ya da onu besleyen kaynaklardan sulama için su çekilmesi de gölü küçültebilir. Bu yüzden küçülmenin nedeni yalnız iklim olarak kabul edilemez; farklı etkenler birlikte incelenmelidir.",3,
   "Başka bir etkenin de olabileceğini yazıp görüntüdeki tarım alanlarını kanıt olarak kullanmayan cevap 2 puan; yalnız \"emin olamayız\" diyen cevap 1 puan."),
- ("İklimin göldeki küçülmeye etkisini araştırmak için iklim bilimci hangi verilere ihtiyaç duyar?","Bölgenin 1990-2020 dönemindeki yıllık yağış ve sıcaklık kayıtlarına (buharlaşmayı etkileyen sıcaklık artışı dâhil), bunların daha önceki 30 yıllık ortalamalarla karşılaştırılmasına ve tarımda kullanılan su miktarına ilişkin verilere ihtiyaç duyar.",2,
+ ("İklimin göldeki küçülmeye etkisini araştırmak için gereken en az iki veriyi yazınız.","Bölgenin 1990-2020 dönemindeki yıllık yağış ve sıcaklık kayıtlarına (buharlaşmayı etkileyen sıcaklık artışı dâhil), bunların daha önceki 30 yıllık ortalamalarla karşılaştırılmasına ve tarımda kullanılan su miktarına ilişkin verilere ihtiyaç duyar.",2,
   "Uzun yıllık yağış ya da sıcaklık verisinden yalnız birini yazan cevap 1 puan.")],"P42")
 # O8 — deney tasarlatan
 o("deney_tasarimi","zor",
 "Fen kulübü, buzullarda her yıl biriken kar katmanlarının bir \"iklim arşivi\" oluşturduğunu modellemek istiyor. Elinde şeffaf uzun bir bardak, un, kakao, bir kaşık, bir pipet ve bir cetvel var. Kulüp, \"yağışlı\" yıllarda daha kalın, \"kurak\" yıllarda daha ince katman dökecek.",
-[("Modelde un ve kakao katmanları neyi temsil eder? Bir \"yıl\" modelde nasıl gösterilmelidir?","Un ve kakao katmanları buzulda biriken kar katmanlarını temsil eder. Bir yıl, bir un ve bir kakao katmanından oluşan bir çiftle gösterilir (buz karotlarındaki açık-koyu yıllık katman çiftleri gibi).",2,
+[("Un ve kakao katmanlarının neyi temsil ettiğini ve bir \"yıl\"ın modelde nasıl gösterileceğini yazınız.","Un ve kakao katmanları buzulda biriken kar katmanlarını temsil eder. Bir yıl, bir un ve bir kakao katmanından oluşan bir çiftle gösterilir (buz karotlarındaki açık-koyu yıllık katman çiftleri gibi).",2,
   "Katmanların karı temsil ettiğini yazıp bir yılın katman çiftiyle gösterileceğini belirtmeyen cevap 1 puan."),
- ("Modeli kurduktan sonra pipeti bardağa dikey olarak batırıp çıkarıyorlar. Bu işlem gerçekte neyi temsil eder ve pipetteki örnekten \"hangi yılın kurak geçtiği\" nasıl bulunur?","Pipet, buzuldan karot çıkarılmasını temsil eder. Pipetteki katman çiftleri üstten (en genç yıl) aşağıya doğru sayılır; diğerlerinden belirgin biçimde ince olan çift kurak yılı gösterir.",3,
+ ("Öğrenciler pipeti bardağa dikey olarak batırıp çıkarıyor. Bu işlemin neyi temsil ettiğini ve pipetteki örnekten kurak yılın nasıl bulunacağını açıklayınız.","Pipet, buzuldan karot çıkarılmasını temsil eder. Pipetteki katman çiftleri üstten (en genç yıl) aşağıya doğru sayılır; diğerlerinden belirgin biçimde ince olan çift kurak yılı gösterir.",3,
   "Pipetin karotu temsil ettiğini yazıp okuma yönünü ya da ince katmanın anlamını açıklamayan cevap 2 puan; yalnız birini doğru yazan cevap 1 puan."),
  ("Modelin gerçek buzullardan farklı olduğu bir yönü yazınız.","Örneğin: Gerçek buzullarda katmanlar üstteki buzun ağırlığıyla zamanla sıkışıp incelir ve buza dönüşür; modelde bu sıkışma olmaz. Ya da gerçek buzda geçmiş havayı saklayan kabarcıklar vardır, modelde yoktur.",2,
   "Geçerli bir farkı yazıp açıklamayan cevap 1 puan.")])
@@ -752,7 +757,7 @@ o("deney_tasarimi","zor",
 GEM["P43"]=("""One panel: a remote polar research station on a vast flat white ice sheet under a pale blue sky: several connected modules on stilts, flags of several different countries (generic, no readable symbols) on poles outside, a drilling tent, snow vehicles, and a group of scientists in colourful polar suits working together carrying long boxes. Natural colours, realistic. No text, no numbers.""",[])
 o("neden_sonuc","orta",
 "Antarktika'daki bir araştırma istasyonunda farklı ülkelerden gelen iklim bilimciler birlikte buz karotu çıkarıyor. İstasyonda kış sıcaklıkları −60 °C'ye kadar düşüyor ve ulaşım yalnız yılın birkaç ayında mümkün oluyor.",
-[("İklim bilimcilerin bu zor koşullarda çalışmayı göze almalarının nedeni nedir?","Antarktika'daki buzullar yüz binlerce yıl boyunca kesintisiz biriken kar katmanlarından oluşur ve geçmiş havayı kabarcıklar içinde saklar. Bu kadar eski iklim kayıtlarına ulaşılabilecek yerler çok azdır.",3,
+[("İklim bilimcilerin bu zor koşullarda çalışmayı göze almalarının nedenini açıklayınız.","Antarktika'daki buzullar yüz binlerce yıl boyunca kesintisiz biriken kar katmanlarından oluşur ve geçmiş havayı kabarcıklar içinde saklar. Bu kadar eski iklim kayıtlarına ulaşılabilecek yerler çok azdır.",3,
   "Buzulların çok eski iklim kaydı sakladığını yazıp kabarcıklardan ya da kesintisiz katmanlardan söz etmeyen cevap 2 puan; yalnız \"bilgi edinmek için\" diyen cevap 1 puan."),
  ("Bu çalışmalarda farklı ülkelerden iklim bilimcilerin birlikte çalışmasının iki yararını yazınız.","İklim bütün Dünya'yı ilgilendirdiği için veriler paylaşılarak küresel bir resim elde edilir. Çok pahalı ve zor olan sondaj çalışmalarının maliyeti ve iş yükü paylaşılır; farklı uzmanlıklar bir araya gelir.",2,
   "Geçerli tek bir yarar yazan cevap 1 puan."),
@@ -769,21 +774,19 @@ o("gunluk_yasam","orta",
 "Bir büyükşehir belediyesi, 2050'li yıllara hazırlık için bir iklim bilimciden rapor istiyor. Raporda şehirde yılda ortalama kaç aşırı sıcak gün yaşandığı ve iklim modellerine göre gelecekte kaç gün yaşanabileceği gösterilmiştir.",
 [("Raporu bir meteorolog değil de iklim bilimci hazırlamıştır. Bunun nedenini açıklayınız.","Rapor 30 yıllık ortalamaları ve onlarca yıl sonrasına ait iklim modeli tahminlerini içerir; bunlar iklim bilimcinin çalışma alanıdır. Meteorolog ise birkaç günlük hava tahminleri yapar.",2,
   "İklim bilimcinin uzun dönemle çalıştığını yazıp meteorologla farkı belirtmeyen cevap 1 puan."),
- ("Grafikte gelecek için iki ayrı değer verilmesinin nedeni nedir?","Gelecekteki aşırı sıcak gün sayısı, insanların ne kadar sera gazı salacağına bağlıdır. İklim bilimciler bu yüzden farklı salım senaryoları için ayrı hesaplar yapar; salım düşük olursa artış daha az olur.",2,
+ ("Grafikte gelecek için iki ayrı değer verilmesinin nedenini açıklayınız.","Gelecekteki aşırı sıcak gün sayısı, insanların ne kadar sera gazı salacağına bağlıdır. İklim bilimciler bu yüzden farklı salım senaryoları için ayrı hesaplar yapar; salım düşük olursa artış daha az olur.",2,
   "Senaryolardan söz edip sera gazı salımıyla ilişkilendirmeyen cevap 1 puan."),
  ("Belediyenin bu rapora dayanarak alabileceği iki önlem öneriniz ve önerilerinizi raporla ilişkilendiriniz.","Örneğin: Aşırı sıcak gün sayısı 12'den 22-35'e çıkabileceği için parklara ve sokaklara daha çok ağaç dikilerek gölgelik alanlar oluşturulabilir; yaşlılar için serinleme merkezleri açılabilir; su kaynakları ve elektrik altyapısı artan talebe göre planlanabilir.",3,
   "İki geçerli önlemden birini raporla ilişkilendiren cevap 2 puan; ilişkilendirme olmadan iki önlem yazan cevap 1 puan.")],"P44")
 # O11
-CIZ["P45"]=kartlar([("1","Uçakların kalkışı için saatlik rüzgâr tahmini yapar."),("2","Mağara sarkıtlarındaki katmanlardan geçmiş yağışları araştırır."),("3","Gelecek hafta için don uyarısı yayımlar."),
-                    ("4","Son 100 yılda kar yağışlı gün sayısının değişimini inceler."),("5","Sıcaklık ve yağış ölçen istasyonların verilerini kullanır."),("6","Gelecek yüzyılın yağışlarını iklim modelleriyle hesaplar.")],sutun=3,gen=(6,2.5),sar=22,fs=8.3)
-o("siniflandirma","kolay",
-"Bir kariyer günü için hazırlanan kartlara iki mesleğe ait görevler yazılmıştır. Öğrencilerden kartları meteorolog ve iklim bilimci (klimatolog) başlıklı iki panoya asmaları isteniyor.",
-[("1, 2, 3, 4 ve 6 numaralı kartları uygun panolara ayırınız.","Meteorolog: 1 ve 3. İklim bilimci: 2, 4 ve 6.",2,
-  "Beş karttan dördünü doğru yerleştiren cevap 1 puan."),
- ("5 numaralı kart hangi panoya asılmalıdır? Gerekçesiyle yazınız.","İki panoya da asılabilir; istasyon verilerini meteorologlar güncel tahminler için, iklim bilimciler ise uzun yıllık ortalamaları hesaplamak için kullanır.",2,
-  "İki panoya da asılabileceğini yazıp gerekçeyi bir meslek için açıklayan cevap 1 puan."),
- ("Ayırmayı yaparken kullandığınız ölçütü yazınız.","İncelenen süre: Saatler, günler ya da haftalar içindeki hava olaylarıyla ilgilenen görevler meteoroloğa; onlarca, yüzlerce yıllık dönemlerle ilgilenen görevler iklim bilimciye aittir.",2,
-  "Ölçütü doğru adlandırıp açıklamayan cevap 1 puan.")],"P45")
+o("belge_yorumlama","kolay",
+"Bir okul gazetesinde, deniz tabanından alınan çamurla çalışan Aslı Demir ile yapılan röportaj yayımlanıyor: \"Çamurdaki çok küçük kabuklu canlıları türlerine göre sayıyorum. Bir tür soğuk suda, başka bir tür ılık suda çoğalır. İlk sonuçlarım, 4000 yıl önce denizin bugünkünden ılık olduğunu gösterdi. Başka bir ekip çalışmamı tekrarladı ve tarih hesabımda bir hata buldu; ben de makalemi düzelttim.\"",
+[("Aslı Demir'in çalıştığı bilim dalını ve unvanını röportajdan bir kanıt göstererek yazınız.","İklim bilimi (klimatoloji) alanında çalışır; unvanı iklim bilimcidir (klimatolog). 4000 yıl önceki deniz sıcaklığını, yani geçmişteki iklim koşullarını araştırması bunun kanıtıdır.",2,
+ "Bilim dalını ve unvanı doğru yazıp röportajdan kanıt göstermeyen cevap 1 puan; \"meteorolog\" yazan cevap puan almaz."),
+ ("Kabuklu canlı türlerini sayarak geçmişteki deniz sıcaklığına nasıl ulaşıldığını açıklayınız.","Bir tür soğuk suda, öteki ılık suda çoğalır. Eski bir çamur katmanında ılık suda yaşayan türün kabukları daha çoksa o katman oluşurken deniz daha ılıktı.",2,
+ "Türlerin farklı sıcaklıkları sevdiğini yazıp bunu katmandaki sayılarla ilişkilendirmeyen cevap 1 puan."),
+ ("Röportajda yapılan işin bilimsel olduğunu gösteren iki durumu belirleyiniz.","Sonuçlar sayım yapılarak elde edilen kanıta dayanır; çalışma başka bir ekip tarafından tekrarlanıp denetlenmiştir; hata bulununca sonuç düzeltilmiştir. (Bunlardan ikisi yeterlidir.)",2,
+ "Kanıta dayanma, tekrarlanma ve düzeltilme durumlarından yalnız birini yazan cevap 1 puan.")])
 # O12
 o("surec_siralama","orta",
 "Meteoroloji kurumundaki bir iklim bilimci, bir ilin \"1991-2020 iklim normallerini\" hesaplarken izlediği aşamaları anlatıyor. Aşamalar karışık olarak verilmiştir.\n\nK. Her ay için 30 yılın ortalaması hesaplanır.\nL. İlin istasyonlarında 1991-2020 arasında yapılan günlük ölçümler arşivden toplanır.\nM. Ortalamalar tablo ve grafiklerle yayımlanır.\nN. Hatalı ya da eksik ölçümler ayıklanır ve düzeltilir.",
@@ -791,7 +794,7 @@ o("surec_siralama","orta",
   "Yalnız iki aşamanın yerini karıştıran cevap 1 puan."),
  ("N aşaması atlanırsa hesaplanan iklim normalleri nasıl etkilenir? Bir örnekle açıklayınız.","Hatalı ölçümler ortalamaları yanıltır. Örneğin bozuk bir termometrenin bir ay boyunca 10 °C yüksek göstermesi o ayın 30 yıllık ortalamasını gerçekte olduğundan yüksek çıkarır.",3,
   "Ortalamanın yanılacağını yazıp örnek vermeyen cevap 2 puan; yalnız \"sonuç yanlış olur\" diyen cevap 1 puan."),
- ("Bu normaller yayımlandıktan sonra bir meteorolog bunları nasıl kullanabilir?","Meteorolog, örneğin \"Bugünkü sıcaklık mevsim normallerinin 5 °C üzerinde\" diyerek günlük hava durumunu iklim normalleriyle karşılaştırır.",2,
+ ("Bir meteoroloğun yayımlanan bu normalleri nasıl kullanabileceğini bir örnekle açıklayınız.","Meteorolog, örneğin \"Bugünkü sıcaklık mevsim normallerinin 5 °C üzerinde\" diyerek günlük hava durumunu iklim normalleriyle karşılaştırır.",2,
   "Kullanım alanını doğru yazıp karşılaştırma örneği vermeyen cevap 1 puan.")])
 # O13
 o("gorus_degerlendirme","orta",
@@ -800,25 +803,25 @@ o("gorus_degerlendirme","orta",
   "Lina'yı seçip gerekçe yazmayan cevap 1 puan."),
  ("Emir'in görüşündeki hatayı \"süre\" ve \"alan\" kavramlarını kullanarak açıklayınız.","Emir kısa bir süreye (bir hafta) ve dar bir alana (İstanbul) ait bir gözlemden, uzun bir süreyi (onlarca yıl) ve geniş bir alanı (bütün Dünya) kapsayan bir sonuç çıkarmaya çalışmıştır.",3,
   "Süre ya da alan kavramlarından yalnız birini doğru kullanan cevap 2 puan; yalnız \"kısa süre\" diyen cevap 1 puan."),
- ("Emir'in iddiasını bilimsel olarak sınamak isteyen bir iklim bilimci hangi verileri incelemelidir?","Dünyanın farklı yerlerindeki istasyonların, uyduların ve okyanus ölçümlerinin onlarca yıllık sıcaklık kayıtlarını inceleyip küresel ortalama sıcaklığın uzun dönemde nasıl değiştiğine bakmalıdır.",2,
+ ("Emir'in iddiasını bilimsel olarak sınamak için incelenmesi gereken verileri yazınız.","Dünyanın farklı yerlerindeki istasyonların, uyduların ve okyanus ölçümlerinin onlarca yıllık sıcaklık kayıtlarını inceleyip küresel ortalama sıcaklığın uzun dönemde nasıl değiştiğine bakmalıdır.",2,
   "Uzun yıllık veriyi önerip küresel ölçeği belirtmeyen ya da küresel ölçeği önerip süreyi belirtmeyen cevap 1 puan.")])
 # O14
 CIZ["P46"]=tablo(["Dönem","Ortalama ilk çiçeklenme tarihi","Şubat-Mart sıcaklığı (°C)"],
     [["1971-1980","15 Mart","7,8"],["1981-1990","12 Mart","8,1"],["1991-2000","8 Mart","8,6"],["2001-2010","3 Mart","9,2"],["2011-2020","26 Şubat","9,7"]],gen=(5.6,2.2))
 o("veri_yorumlama","zor",
 "Bir köyde çiftçilerin 50 yıldır tuttuğu badem çiçeklenme kayıtları, bir iklim bilimci tarafından köyün yakınındaki istasyonun sıcaklık ölçümleriyle karşılaştırılıyor. Her on yıllık dönemin ortalamaları bir tabloda verilmiştir.",
-[("Tablodaki iki değişken arasında nasıl bir ilişki vardır?","Şubat-Mart ortalama sıcaklığı arttıkça badem ağaçları daha erken çiçek açmıştır; 1971-1980'den 2011-2020'ye ortalama sıcaklık yaklaşık 1,9 °C artmış, çiçeklenme yaklaşık 17 gün öne çekilmiştir.",3,
+[("Tablodaki iki değişken arasındaki ilişkiyi tablodan sayılar kullanarak açıklayınız.","Şubat-Mart ortalama sıcaklığı arttıkça badem ağaçları daha erken çiçek açmıştır; 1971-1980'den 2011-2020'ye ortalama sıcaklık yaklaşık 1,9 °C artmış, çiçeklenme yaklaşık 17 gün öne çekilmiştir.",3,
   "İlişkiyi doğru yazıp tablodan sayısal destek vermeyen cevap 2 puan; yalnız \"çiçeklenme erkene kaydı\" diyen cevap 1 puan."),
- ("İklim bilimcinin çiftçilerin tuttuğu bu kayıtları değerli bulmasının nedeni nedir?","Canlıların yaşam olayları (çiçeklenme gibi) iklim koşullarından etkilenir; uzun yıllar boyunca düzenli tutulmuş bu kayıtlar, iklimdeki değişimin canlılara etkisini gösteren ve ölçümleri destekleyen bağımsız bir kanıttır.",2,
+ ("Çiftçilerin tuttuğu bu kayıtların iklim bilimci için neden değerli olduğunu açıklayınız.","Canlıların yaşam olayları (çiçeklenme gibi) iklim koşullarından etkilenir; uzun yıllar boyunca düzenli tutulmuş bu kayıtlar, iklimdeki değişimin canlılara etkisini gösteren ve ölçümleri destekleyen bağımsız bir kanıttır.",2,
   "Çiçeklenmenin iklimden etkilendiğini yazıp kayıtların uzun süreli olmasının önemini belirtmeyen cevap 1 puan."),
- ("Çiçeklenmenin erkene kaymasında sıcaklık dışında bir etken de olabilir mi? Bunu nasıl kontrol edersiniz?","Olabilir; örneğin zaman içinde daha erken çiçek açan yeni badem çeşitlerinin dikilmesi. Bunu kontrol etmek için 50 yıl boyunca aynı ağaçların ya da aynı çeşidin kayıtları ayrıca incelenebilir.",2,
+ ("Çiçeklenmeyi erkene kaydırabilecek, sıcaklık dışında bir etken yazıp bu etkenin nasıl kontrol edileceğini açıklayınız.","Olabilir; örneğin zaman içinde daha erken çiçek açan yeni badem çeşitlerinin dikilmesi. Bunu kontrol etmek için 50 yıl boyunca aynı ağaçların ya da aynı çeşidin kayıtları ayrıca incelenebilir.",2,
   "Geçerli başka bir etken yazıp nasıl kontrol edileceğini belirtmeyen cevap 1 puan.")],"P46")
 # O15 — çözüm/araştırma tasarlatan
 o("deney_tasarimi","zor",
 "Orta Anadolu'da 300 yıl önce yaşanmış olabilecek büyük kuraklıklar bir iklim bilimci tarafından araştırılacak. Bölgede ölçüm yapan en eski meteoroloji istasyonu 1930'da kurulmuştur. Bölgede 400 yaşını aşmış ardıç ağaçları, dibinde kalın çamur katmanları biriken bir göl ve eski dönemlere ait kıtlık kayıtlarının bulunduğu arşivler vardır.",
 [("İklim bilimcinin bu araştırmada kullanabileceği üç kanıt kaynağını ve her birinden hangi bilgiyi elde edeceğini yazınız.","Ağaç halkaları: Yıldan yıla yağış koşulları; ince halkalar kurak yılları gösterir. Göl çamuru katmanları ve polenler: Bitki örtüsünün ve göl düzeyinin değişimi; kurak dönemlerde kuraklığa dayanıklı bitkilerin polenleri artar. Arşiv kayıtları: Kıtlık, kuraklık ve kötü hasat yıllarına ilişkin yazılı tanıklıklar.",3,
   "İki kaynağı bilgisiyle doğru yazan cevap 2 puan; bir kaynağı bilgisiyle yazan cevap 1 puan."),
- ("Ağaç halkalarından elde edilen sonuçların güvenilir olup olmadığını nasıl sınamalıdır?","1930'dan sonraki halka genişliklerini istasyonda ölçülen yağışlarla karşılaştırmalıdır. İkisi birlikte değişiyorsa, halkalardan yapılan yağış tahminlerine istasyon öncesi dönem için de güvenilebilir.",2,
+ ("Ağaç halkalarından elde edilen sonuçların güvenilirliğinin nasıl sınanacağını açıklayınız.","1930'dan sonraki halka genişliklerini istasyonda ölçülen yağışlarla karşılaştırmalıdır. İkisi birlikte değişiyorsa, halkalardan yapılan yağış tahminlerine istasyon öncesi dönem için de güvenilebilir.",2,
   "İstasyon verisiyle karşılaştırmayı önerip hangi dönemde ve nasıl yapılacağını belirtmeyen cevap 1 puan."),
- ("Farklı kanıtlardan aynı sonuca ulaşmak araştırmaya ne kazandırır?","Bir kuraklık hem ince halkalarda, hem göl çamurundaki değişimlerde, hem de arşivdeki kıtlık kayıtlarında aynı yıllara denk geliyorsa sonuç çok daha güvenilir olur; tek bir kanıttaki hatanın yanıltma olasılığı azalır.",2,
+ ("Farklı kanıtlardan aynı sonuca ulaşmanın araştırmaya ne kazandırdığını açıklayınız.","Bir kuraklık hem ince halkalarda, hem göl çamurundaki değişimlerde, hem de arşivdeki kıtlık kayıtlarında aynı yıllara denk geliyorsa sonuç çok daha güvenilir olur; tek bir kanıttaki hatanın yanıltma olasılığı azalır.",2,
   "Güvenilirliğin arttığını yazıp nedenini açıklamayan cevap 1 puan.")])

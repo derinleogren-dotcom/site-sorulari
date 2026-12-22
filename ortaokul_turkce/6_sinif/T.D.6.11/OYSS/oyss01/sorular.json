@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mert, Cumhuriyet Bayramı hazırlıklarını anlatan bir video izlemiş ve videoda gördüğü ögeleri bir karta yazmıştır.",
+   "kok": "Leman, dağdaki kuş gözlemcisinin ses kaydını dinleyip adı geçenleri yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Karttaki ögeleri \"müzik aletleri\" ve \"süsleme malzemeleri\" olarak iki gruba ayırınız.",
-     "beklenen": "Müzik aletleri: davul, zurna, trampet · Süsleme malzemeleri: bayrak, flama, kâğıt fener",
-     "puan": 6
+     "kok": "<b>Listedekileri “canlılar” ve “eşyalar” diye iki gruba ayırınız.</b>",
+     "beklenen": "Canlılar: şahin, kekik, dağ keçisi. Eşyalar: dürbün, çadır, termos. (Kekik bir bitkidir, canlıdır.) Kısmi puan: Doğru gruba yazılan her sözcük 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Canlılar: şahin, kekik, dağ keçisi. Eşyalar: dürbün, çadır, termos. (Kekik bir bitkidir, canlıdır.)",
+      "kismi": "Doğru gruba yazılan her sözcük 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Her gruba videoda geçmeyen ama o gruba uyan birer öge ekleyerek ölçütünüzü açıklayınız.",
-     "beklenen": "Örnek: bağlama (çalınarak ses çıkarır) · balon (ortamı güzelleştirmek için kullanılır)",
-     "puan": 6
+     "kok": "<b>Canlıları da kendi içinde iki gruba ayırarak gruplara birer başlık veriniz.</b>",
+     "beklenen": "Örnek: Hayvanlar: şahin, dağ keçisi. Bitkiler: kekik. “Uçabilen – uçamayan” gibi tek ölçüte dayanan başka gruplamalar da kabul edilir. Kısmi puan: Doğru gruplama 3 puan, gruplara uygun başlık verme 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Hayvanlar: şahin, dağ keçisi. Bitkiler: kekik. “Uçabilen – uçamayan” gibi tek ölçüte dayanan başka gruplamalar da kabul edilir.",
+      "kismi": "Doğru gruplama 3 puan, gruplara uygun başlık verme 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Müzik aletleri: davul, zurna, trampet · Süsleme malzemeleri: bayrak, flama, kâğıt fener; b) Örnek: bağlama (çalınarak ses çıkarır) · balon (ortamı güzelleştirmek için kullanılır)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her yanlış öge −1); b 6 (tek grup 3).",
-    "sifir": "Gruplama yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Öge kartı: davul, bayrak, zurna, flama, trampet, kâğıt fener.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D11_OYSS_01",
    "ogrenme_ciktisi": "T.D.6.11. Dinlediğindeki/izlediğindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğindeki unsurları sınıflandırma",
    "no": 1,
-   "gorsel": "gorseller/T6_D11_OYSS_01.png"
+   "gorsel": "gorseller/T6_D11_OYSS_01_v2.png",
+   "gorsel_islev": "Gruplanacak sözcükler yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -92,84 +97,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Kağnılı Kadınlar\" belgeselini izleyen 24 öğrenciye en çok etkilendikleri bölüm sorulmuş, sonuçlar daire grafikte gösterilmiştir.",
+   "kok": "Selim, “Buhar Makinesinden Önce, Buhar Makinesinden Sonra” adlı sesli yayını dinleyip sözleri tabloya yerleştirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Bölümleri en çok etkilenilenden en aza doğru sıralayınız.",
-     "beklenen": "Karlı dağ geçidi (10), cephane teslimi (7), köyden çıkış (4), dönüş (3)",
-     "puan": 6
+     "kok": "<b>Tabloda yanlış sütuna yazılan sözü bularak neden yanlış olduğunu açıklayınız.</b>",
+     "beklenen": "“Suyun hızına bağlı çalışan değirmen” sözü “sonra” sütununda olmamalıdır; çünkü suyun akışıyla çalışan değirmen buhar makinesinden önceki yöntemdir. Kısmi puan: Yanlış sözü bulan 3 puan, nedenini açıklayan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Suyun hızına bağlı çalışan değirmen” sözü “sonra” sütununda olmamalıdır; çünkü suyun akışıyla çalışan değirmen buhar makinesinden önceki yöntemdir.",
+      "kismi": "Yanlış sözü bulan 3 puan, nedenini açıklayan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bölümleri \"yolculuk\" (çıkış ve geçit) ile \"varış ve dönüş\" diye iki gruba ayırıp her grubun toplamını yazınız.",
-     "beklenen": "Yolculuk: 4 + 10 = 14 · Varış ve dönüş: 7 + 3 = 10",
-     "puan": 6
+     "kok": "<b>“Sonra” sütununa uygun yeni bir söz yazarak hangi ortak özelliği taşıdığını belirtiniz.</b>",
+     "beklenen": "Örnek: “Pistonu buharla dönen matbaa” ya da “Buharla çalışan pamuk makinesi.” Ortak özellik: Gücünü insan, hayvan ya da akarsudan değil, buhardan almasıdır. Kısmi puan: Uygun söz 3 puan, ortak özellik 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Pistonu buharla dönen matbaa” ya da “Buharla çalışan pamuk makinesi.” Ortak özellik: Gücünü insan, hayvan ya da akarsudan değil, buhardan almasıdır.",
+      "kismi": "Uygun söz 3 puan, ortak özellik 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Karlı dağ geçidi (10), cephane teslimi (7), köyden çıkış (4), dönüş (3); b) Yolculuk: 4 + 10 = 14 · Varış ve dönüş: 7 + 3 = 10",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6 (tek grup 3).",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Daire grafik: Kağnılı Kadınlar, 24 öğrenci: köyden çıkış 4, karlı dağ geçidi 10, cephane teslimi 7, dönüş 3.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D11_OYSS_03",
    "ogrenme_ciktisi": "T.D.6.11. Dinlediğindeki/izlediğindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğindeki unsurları sınıflandırma",
    "no": 3,
-   "gorsel": "gorseller/T6_D11_OYSS_03.png"
+   "gorsel": "gorseller/T6_D11_OYSS_03_v2.png",
+   "gorsel_islev": "Sözlerin yerleştirildiği sütunlar yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğrenciler \"Bayrak ve Vatan\" konulu bir söyleşiyi dinledikten sonra yedi kartı incelemiştir.",
+   "kok": "Bir mahalle toplantısının ses kaydını dinleyen iki öğrenci, konuşulanları farklı biçimde gruplamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Vatan ve bağımsızlık kavramlarını çağrıştırmayan kartları yazınız.",
-     "beklenen": "Bilgisayar oyunu, dondurma",
-     "puan": 6
+     "kok": "<b>Hangi öğrencinin gruplamasında bir sözün iki gruba birden girebileceğini örnekle açıklayınız.</b>",
+     "beklenen": "Ceylan'ın gruplamasında. Örneğin bir kadının yaptığı öneri hem “kadınların söyledikleri” hem “öneriler” grubuna girer; çünkü iki ayrı ölçüt karıştırılmıştır. Kısmi puan: Öğrencinin adını yazıp örnek vermeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Ceylan'ın gruplamasında. Örneğin bir kadının yaptığı öneri hem “kadınların söyledikleri” hem “öneriler” grubuna girer; çünkü iki ayrı ölçüt karıştırılmıştır.",
+      "kismi": "Öğrencinin adını yazıp örnek vermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kalan kartları iki alt gruba ayırıp ölçütünüzü yazınız.",
-     "beklenen": "Yerler: şehitlik, Anıtkabir, Dumlupınar · Semboller: ay yıldızlı bayrak, İstiklal Marşı",
-     "puan": 6
+     "kok": "<b>Bu gruplamayı tek ölçüte göre düzelterek üç grup adı yazınız ve ölçütünüzü belirtiniz.</b>",
+     "beklenen": "Örnek: Ölçüt: Sözün amacı. Gruplar: öneriler, şikâyetler, sorular. Ya da ölçüt: Konuşanın yaşı; gruplar: çocuklar, gençler, yetişkinler. Kısmi puan: Tek ölçüte uyan her grup adı 1 puan, ölçütü yazma 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Ölçüt: Sözün amacı. Gruplar: öneriler, şikâyetler, sorular. Ya da ölçüt: Konuşanın yaşı; gruplar: çocuklar, gençler, yetişkinler.",
+      "kismi": "Tek ölçüte uyan her grup adı 1 puan, ölçütü yazma 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Bilgisayar oyunu, dondurma; b) Yerler: şehitlik, Anıtkabir, Dumlupınar · Semboller: ay yıldızlı bayrak, İstiklal Marşı",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (biri eksik 3); b 6 (ölçütsüz 3).",
-    "sifir": "Kartlar gruplanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Yedi kart: ay yıldızlı bayrak, şehitlik, İstiklal Marşı, bilgisayar oyunu, Anıtkabir, dondurma, Dumlupınar.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D11_OYSS_04",
    "ogrenme_ciktisi": "T.D.6.11. Dinlediğindeki/izlediğindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğindeki unsurları sınıflandırma",
    "no": 4,
-   "gorsel": "gorseller/T6_D11_OYSS_04.png"
+   "gorsel": "gorseller/T6_D11_OYSS_04_v2.png",
+   "gorsel_islev": "İki öğrencinin grupları yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Bağımsızlık Yolu\" temasında izlediğiniz ya da dinlediğiniz bir belgesel, film veya hikâyeyi düşününüz. İçerikte geçen kişileri, nesneleri ve duyguları belirleyip sınıflandıran bir yazı yazınız. Yazınızda en az iki ölçüt belirleyiniz, her ölçüte göre oluşturduğunuz grupları ve gruplara giren ögeleri açıklayınız. Yazınız en az 8 cümle olsun.",
+   "kok": "Bir gün boyunca çevrenizde duyduğunuz sesleri düşününüz. <b>En az dokuz sesi, belirlediğiniz tek bir ölçüte göre üç gruba ayırarak bir tablo yapınız; ardından “Günümün Sesleri” başlıklı iki paragraflık bir yazı yazınız.</b> Yazınızda ölçütünüzü açıklayınız ve hangi grubun gününüzde daha çok yer tuttuğunu nedeniyle belirtiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dinlenen/izlenen içerikteki ögeleri en az iki ölçüte göre gruplandırıp açıklayan en az 8 cümlelik yazı.",
+   "beklenen": "Tek ölçüte dayanan (sesin kaynağı, duyulduğu yer ya da zaman gibi) üç başlıklı tablo; doğru gruba yerleştirilmiş en az dokuz ses; ölçütün açıklandığı ve gruplardan birinin öne çıkarıldığı iki paragraf. Puanlama: ölçüt ve başlıklar 12, seslerin yerleştirilmesi 18, ölçütün açıklanması 8, öne çıkan grup ve nedeni 9, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İçeriğin tanıtılması 6; en az iki ölçüt (her biri 6) 12; grupların doğru oluşturulması 15; ögelerin açıklanması 10; en az 8 cümle 4; yazım-noktalama 6.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Doğru gruba yazılan her ses 2 puandır (en çok 18). Başlıklarda iki farklı ölçüt karıştırılmışsa ölçüt ve başlıklardan 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_D11_OYSS_05",
    "ogrenme_ciktisi": "T.D.6.11. Dinlediğindeki/izlediğindeki unsurları sınıflandırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğindeki unsurları sınıflandırma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

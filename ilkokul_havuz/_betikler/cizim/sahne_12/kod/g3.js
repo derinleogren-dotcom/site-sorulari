@@ -1,0 +1,4 @@
+const{kos,G,T,R}=require('./s.js');const H=require('./h_.js'),B=require('./o_.js');let q='',i=0;const ar={tv:[''],kitapDik:[120,160,'#4F8FCB',''],kitapYat:[120,30,'#D94B45'],kap:[''],boyaKap:['#4F8FCB'],portakal:[1],kase:[],sepet:[''],trafik:['yes'],monitor:[''],damla:[0,0],golge:[0,0,30],su:[80,60],masaU:[0,0,200,50],toprak:[100,60],dilim:[1],koza:[60,1],saksiT:['']};
+const kk={dino:.3,trafik:.45,aycicek:.7,kaktus:.8,tuy:.8,krono:.8,teleskopK:.8,mikroskop:.8,tv:.6,araba:.7,bastonB:.4,cetvelD:.6};
+for(const k in B){if(['dz','bitki'].includes(k)||!B[k])continue;const v=B[k](...(ar[k]||[]));const x=130+(i%8)*230,y=190+(i/8|0)*230;q+=G(x,y,kk[k]||.8,v)+T(x,y+28,k,16);i++}
+kos({_oo:()=>[1860,230*Math.ceil(i/8),R(0,0,1860,2500,'#eef6ea',0,0)+q],_h1:()=>[700,260,R(0,0,700,260,'#eef6ea',0,0)+G(180,200,1,H.kopekK({yelek:1}))+G(500,200,1,H.kopekB())]});

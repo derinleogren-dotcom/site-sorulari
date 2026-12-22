@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tiyatro kulübü, üç sahnelik kısa bir oyun yazmaktadır; ilk iki sahne hazırdır.",
+   "kok": "“Sis Düdüğü” adlı öykünün ilk iki bölümü bir kitap sayfasında yer almaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "1. ve 2. sahneyi öykünün bölümleriyle eşleştiriniz ve her eşleştirmeyi sahnedeki bir bilgiye dayanarak gerekçelendiriniz.",
-     "beklenen": "1. sahne serim: kişiler (Ayşe, Bora) ve durum (bilim fuarı, ortak maket) tanıtılır. 2. sahne düğüm: maketin kırılmasıyla sorun ve çatışma (suçlama, küslük) başlar.",
-     "puan": 6
+     "kok": "<b>Öykünün serim ve düğüm bölümlerinin hangi cümlelerle başladığını yazınız ve düğümdeki sorunu bir cümleyle belirtiniz.</b>",
+     "beklenen": "Serim “Hava tahmin merkezinde…” cümlesiyle, düğüm “O gece…” cümlesiyle başlar. Sorun: Sis basmışken balıkçı teknelerini uyaracak telsizin susması. Kısmi puan: Serimin başlangıcı 2 puan, düğümün başlangıcı 2 puan, sorun 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Serim “Hava tahmin merkezinde…” cümlesiyle, düğüm “O gece…” cümlesiyle başlar. Sorun: Sis basmışken balıkçı teknelerini uyaracak telsizin susması.",
+      "kismi": "Serimin başlangıcı 2 puan, düğümün başlangıcı 2 puan, sorun 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "3. sahneyi, 2. sahnedeki sorunu sonuçlandıran bir çözüm bölümü olarak iki-üç cümleyle yazınız.",
-     "beklenen": "Örn. Ertesi sabah Bora, kırık parçaları toplayıp Ayşe'nin kapısını çalar. İkisi özür dileyip maketi birlikte onarır ve fuarda \"Takım Ruhu\" ödülünü alırlar. (Hem maket sorunu hem küslük sonuçlanmalı.)",
-     "puan": 6
+     "kok": "<b>Bu öyküye, sorunu serimde verilen bir bilgiden yararlanarak gideren iki üç cümlelik bir çözüm yazınız.</b>",
+     "beklenen": "Serimdeki borazan kullanılarak teknelerin uyarılması. Örnek: “Feride borazanı aldı, balkona çıktı. Üç uzun, üç kısa üfledi. Az sonra limanda tek tek fener ışıkları belirdi.” Kısmi puan: Sorunu gideren ama serimdeki bilgiyi kullanmayan çözüm 3 puan alır. Yeni bir sorunla biten metin 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Serimdeki borazan kullanılarak teknelerin uyarılması. Örnek: “Feride borazanı aldı, balkona çıktı. Üç uzun, üç kısa üfledi. Az sonra limanda tek tek fener ışıkları belirdi.”",
+      "kismi": "Sorunu gideren ama serimdeki bilgiyi kullanmayan çözüm 3 puan alır. Yeni bir sorunla biten metin 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 serim, 2 düğüm, gerekçeli. b) Maket ve küslük sorununu sonuçlandıran çözüm.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki doğru eşleştirme ve gerekçe, b'de iki sorunu da sonuçlandıran çözüm: 12 puan.",
-    "kismi": "a: her sahne 3; b: maket 3 + küslük 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Üç sahne kartı: 1 Ayşe ve Bora aynı proje grubuna verilir; 2 maket düşüp kırılır, birbirlerini suçlarlar; 3 boş (?).",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O16_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O16_OYSS_01",
    "ogrenme_ciktisi": "T.O.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · metnin bölümleri",
    "no": 1,
-   "gorsel": "gorseller/T7_O16_OYSS_01.png"
+   "gorsel": "gorseller/T7_O16_OYSS_01_v2.png",
+   "gorsel_islev": "Öykünün bölümleri yalnız sayfadadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -97,33 +101,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okul bahçemizdeki ağaçlar her yaz kuruyordu. Nedenini araştırdığımızda sulama düzeninin olmadığını öğrendik. Sınıf olarak bir sulama takvimi hazırladık ve her gün iki öğrenci görev aldı. Bu yaz bahçemizdeki ağaçların hiçbiri kurumadı.\"",
+   "kok": "Ferda, “Kaybolan meslekler” konulu yazısını dört paragraf hâlinde planlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Metnin giriş, gelişme ve sonuç bölümlerini belirtiniz.",
-     "beklenen": "Giriş: 1. cümle · Gelişme: 2-3. cümle · Sonuç: 4. cümle",
-     "puan": 6
+     "kok": "<b>Plandaki hangi paragrafın yanlış bölümde yer aldığını bulunuz ve nedenini açıklayınız.</b>",
+     "beklenen": "2. paragraf. “Kısacası” sözüyle bütün yazıyı bir yargıya bağladığı için sonuç bölümünde, en sonda yer almalıdır; kalaycı ve semerci örneklerinden önce gelmesi doğru değildir. Kısmi puan: Paragrafı doğru bulan 3 puan, nedenini yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2. paragraf. “Kısacası” sözüyle bütün yazıyı bir yargıya bağladığı için sonuç bölümünde, en sonda yer almalıdır; kalaycı ve semerci örneklerinden önce gelmesi doğru değildir.",
+      "kismi": "Paragrafı doğru bulan 3 puan, nedenini yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Metnin sonuç bölümüne eklenebilecek bir yargı cümlesi yazınız.",
-     "beklenen": "Birlikte sorumluluk alınca sorunlar çözülür vb.",
-     "puan": 6
+     "kok": "<b>Ferda’nın girişinde sorduğu soruya bağlanan yeni bir gelişme paragrafı için iki cümle yazınız.</b>",
+     "beklenen": "Mesleklerin nereye gittiğini açıklayan, yeni bir meslek örneği ya da neden içeren cümleler. Örnek: “Saat tamircileri azaldı, çünkü insanlar saate telefondan bakıyor. Kalan birkaç usta, işini koleksiyoncular için sürdürüyor.” Kısmi puan: Yeni örnek ya da neden 3 puan, girişteki soruyla bağı 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Mesleklerin nereye gittiğini açıklayan, yeni bir meslek örneği ya da neden içeren cümleler. Örnek: “Saat tamircileri azaldı, çünkü insanlar saate telefondan bakıyor. Kalan birkaç usta, işini koleksiyoncular için sürdürüyor.”",
+      "kismi": "Yeni örnek ya da neden 3 puan, girişteki soruyla bağı 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Giriş: 1. cümle · Gelişme: 2-3. cümle · Sonuç: 4. cümle; b) Birlikte sorumluluk alınca sorunlar çözülür vb.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Bölümler belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_O16_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · metnin bölümleri",
-   "no": 3
+   "no": 3,
+   "gorsel_islev": "Yazının planı yalnız şemadadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_O16_OYSS_03_v2.png",
+   "cizim": {
+    "tur": "akis",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -131,41 +147,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okuma kulübü, \"Fırtınalı Gece\" öyküsünün sekiz paragrafının her birine 10 üzerinden gerilim puanı vermiştir.",
+   "kok": "Bir öykü kulübü, aynı uzunluktaki iki öykünün bölümlerinde kaçar cümle bulunduğunu saymış; sonuçları grafikle göstermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Öykünün doruk noktasının hangi paragrafta olduğunu ve çözüm bölümünün hangi paragrafta başladığını grafikteki değerlere dayanarak yazınız.",
-     "beklenen": "Doruk 6. paragraf (9 puan). Çözüm 7. paragrafta başlar; gerilim 9'dan 5'e düşer ve 8. paragrafta 2'ye iner.",
-     "puan": 6
+     "kok": "<b>Hangi öyküde sorunun daha geç ortaya çıktığını, grafikteki verilerle gerekçelendirerek yazınız.</b>",
+     "beklenen": "“Göl Evi” öyküsünde. Serimi 14 cümledir; sorun ancak 15. cümlede başlar. “Son Bilet”te ise serim 4 cümledir, sorun 5. cümlede başlar. Kısmi puan: Öyküyü doğru yazıp sayı kullanmayan cevap 2 puan, yalnız serim sayılarını karşılaştıran cevap 5 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Göl Evi” öyküsünde. Serimi 14 cümledir; sorun ancak 15. cümlede başlar. “Son Bilet”te ise serim 4 cümledir, sorun 5. cümlede başlar.",
+      "kismi": "Öyküyü doğru yazıp sayı kullanmayan cevap 2 puan, yalnız serim sayılarını karşılaştıran cevap 5 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bütün paragraflar 2 puan almış olsaydı bu durum öykünün yapısı ve okurun ilgisi hakkında ne gösterirdi? Açıklayınız.",
-     "beklenen": "Gerilim hiç yükselmediğine göre belirgin bir düğüm ve doruk yoktur; olay örgüsü düz kalır, okurun merakı ve ilgisi azalır.",
-     "puan": 6
+     "kok": "<b>“Göl Evi” öyküsünün yazarına, bölümlerin dengesini düzeltmesi için bir öneri yazınız ve önerinizin okura etkisini açıklayınız.</b>",
+     "beklenen": "Örnek: “Serimi beş altı cümleye indirip düğümü uzatabilirsiniz; böylece sorun erken başlar, okurun merakı daha uzun sürer.” Kısmi puan: Öneri 3 puan, okura etkisi 3 puandır. “Daha güzel yazmalı.” gibi bölümlere değinmeyen öneri puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Serimi beş altı cümleye indirip düğümü uzatabilirsiniz; böylece sorun erken başlar, okurun merakı daha uzun sürer.”",
+      "kismi": "Öneri 3 puan, okura etkisi 3 puandır. “Daha güzel yazmalı.” gibi bölümlere değinmeyen öneri puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
-   "puan": 11,
-   "beklenen": "a) Doruk 6; çözüm 7'de başlar. b) Düğüm/doruk yokluğu, ilginin azalması.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru paragraflar ve değerler, b'de yapı ve ilgi yorumu: 12 puan.",
-    "kismi": "a: doruk 3 + çözüm 3; b: yapı 3 + ilgi 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "puan": 12,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çizgi grafik: \"Fırtınalı Gece\" öyküsünde 8 paragrafın gerilim puanları 2, 3, 4, 6, 8, 9, 5, 2.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O16_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_O16_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · metnin bölümleri",
    "no": 4,
-   "gorsel": "gorseller/T7_O16_OYSS_04.png"
+   "gorsel": "gorseller/T7_O16_OYSS_04_v2.png",
+   "gorsel_islev": "Cümle sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -173,21 +193,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda yaşanabilecek bir olayı konu alan kısa bir öykü yazınız. Öykünüzde serim (yer, zaman, kişiler), düğüm (sorun ve gerilimin arttığı an) ve çözüm bölümleri belirgin olsun. Öykünüzün altına her bölümün hangi cümlelerle başlayıp bittiğini yazınız ve öykünüzün olay dağı şemasını çiziniz. Öykünüz en az 10 cümle olsun.",
+   "kok": "Bir eşyanın kaybolmasıyla başlayan kısa bir öykü yazınız. <b>Öykünüzde serim, düğüm ve çözüm bölümleri belirgin olsun; çözüm, serimde sözünü ettiğiniz bir ayrıntıya dayansın.</b> Öykünüz en az 10 cümle olsun. <b>Öykünün altına her bölümün ilk cümlesini yazınız ve gerilimin en yüksek olduğu cümleyi belirtiniz.</b>",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Serim, düğüm ve çözümü belirgin, en az 10 cümlelik öykü; bölüm sınırları ve olay dağı şeması.",
+   "puan": 52,
+   "beklenen": "Kişi, yer ve zamanı tanıtan serim; kayıp eşyayla başlayan ve gerilimi artan düğüm; serimdeki bir ayrıntıdan yararlanan çözüm. Örnek: Serimde kapı eşiğindeki aralıktan söz edilir, kaybolan yüzük sonunda o aralıkta bulunur. Altta üç bölümün ilk cümlesi ve doruk cümlesi doğru gösterilir.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Serim 8; düğüm ve doruk 10; çözüm 8; bölümlerin gösterilmesi 6; olay dağı şeması 6; en az 10 cümle 4; yazım-noktalama 8; özgünlük 3.",
-    "sifir": "Öykü yazılmamış."
+    "tam": "Serim (8), düğüm ve gerilim (11), serimdeki ayrıntıya dayanan çözüm (12), bölümlerin ve doruk cümlesinin doğru gösterilmesi (10), en az 10 cümle (4), yazım ve noktalama (7): 52 puan.",
+    "kismi": "Çözüm sorunu gideriyor ama serime dayanmıyorsa o ölçütten 6 puan; doğru gösterilen her bölüm 2,5, doruk cümlesi 2,5 puan; 7–9 cümlelik öyküye uzunluk ölçütünden 2 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T7_O16_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · metnin bölümleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

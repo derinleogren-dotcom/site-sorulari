@@ -51,43 +51,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Akşam haberlerinde sunucu, \"Dün akşam bastıran sağanak, şehrin bazı sokaklarını su altında bıraktı.\" diyor.",
+   "kok": "Bir haber kanalı, köyde kurulan gezici kütüphaneyi anlatacak haberin planını hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Fotoğrafın ve haber bandının işlevlerini yazınız.",
-     "beklenen": "Fotoğraf: olayı görüntüyle destekler · Haber bandı: haberin özetini yazıyla verir",
-     "puan": 6
+     "kok": "<b>Plandaki haritanın ve köylüyle konuşmanın habere ne kattığını birer cümleyle yazınız.</b>",
+     "beklenen": "Harita: Köyün nerede olduğunu gösterir. Köylüyle konuşma: Olayı yaşayan birinin duygu ve düşüncesini aktarır, haberi inandırıcı kılar. Kısmi puan: Her öge için doğru katkı 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Harita: Köyün nerede olduğunu gösterir. Köylüyle konuşma: Olayı yaşayan birinin duygu ve düşüncesini aktarır, haberi inandırıcı kılar.",
+      "kismi": "Her öge için doğru katkı 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu habere eklenebilecek bir çoklu ortam ögesi önerip katkısını yazınız.",
-     "beklenen": "Örnek: Sel bölgesini gösteren harita; olayın nerede yaşandığını gösterir.",
-     "puan": 6
+     "kok": "<b>Kütüphanenin kaç köye gittiğini ve kaç kitap taşıdığını izleyicinin aklında tutması için plana bir öge ekleyiniz ve nedenini açıklayınız.</b>",
+     "beklenen": "Örnek: Ekranda büyük rakamlı yazı ya da sayıları gösteren basit bir grafik. Duyulan sayılar çabuk unutulur; hem duyup hem görmek hatırlamayı kolaylaştırır. Kısmi puan: Uygun ögeyi yazan 3 puan, nedenini yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Ekranda büyük rakamlı yazı ya da sayıları gösteren basit bir grafik. Duyulan sayılar çabuk unutulur; hem duyup hem görmek hatırlamayı kolaylaştırır.",
+      "kismi": "Uygun ögeyi yazan 3 puan, nedenini yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Fotoğraf: olayı görüntüyle destekler · Haber bandı: haberin özetini yazıyla verir; b) Örnek: Sel bölgesini gösteren harita; olayın nerede yaşandığını gösterir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her işlev 3; b'de öge 3, katkı 3 puan.",
-    "sifir": "İşlevler açıklanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Haber bülteni: solda konuşan sunucu; sağ üstte pencerede su basmış sokak ve araba fotoğrafı; altta kırmızı haber bandı.",
+    "tur": "akis",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_D18_OYSS_02",
    "ogrenme_ciktisi": "T.D.5.18. Çoklu ortam ögelerine yönelik çözümleme yapabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlenen metinde çoklu ortam ögeleri",
    "no": 2,
-   "gorsel": "gorseller/T5_D18_V02.png"
+   "gorsel": "gorseller/T5_D18_OYSS_02_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulun tanıtım videosunu izleyen 30 veliye videoda en çok beğendikleri öge sorulmuş, sonuçlar grafikte gösterilmiştir.",
+   "kok": "Bir müzenin tanıtım videosu iki ayrı biçimde yayımlanmış; videoyu sonuna kadar izleyenlerin yüzdesi grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az beğenilen ögeyi sayılarıyla yazınız.",
-     "beklenen": "En çok: dron görüntüleri (11) · En az: altyazı (4)",
-     "puan": 6
+     "kok": "<b>Altyazı eklenince izlenme oranının telefonda ve bilgisayarda kaçar puan arttığını yazınız.</b>",
+     "beklenen": "Telefonda 32’den 71’e çıkmış, 39 puan artmıştır. Bilgisayarda 58’den 64’e çıkmış, 6 puan artmıştır. Kısmi puan: Her doğru sonuç 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Telefonda 32’den 71’e çıkmış, 39 puan artmıştır. Bilgisayarda 58’den 64’e çıkmış, 6 puan artmıştır.",
+      "kismi": "Her doğru sonuç 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Altyazı az beğenilse de videodan çıkarılmaması gerektiğini bir gerekçeyle açıklayınız.",
-     "beklenen": "Altyazı, işitme güçlüğü olanların ve sesi kapalı izleyenlerin içeriği anlamasını sağlar.",
-     "puan": 6
+     "kok": "<b>Altyazının telefonda daha çok işe yaramasının olası bir nedenini açıklayınız.</b>",
+     "beklenen": "Telefonla otobüs, sokak gibi gürültülü ya da sessiz olunması gereken yerlerde izlenir; ses çoğu zaman kapalıdır. Altyazı, sesi duymadan izlemeyi sağlar. Kısmi puan: “Altyazı yararlıdır.” gibi telefonla ilgi kurmayan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Telefonla otobüs, sokak gibi gürültülü ya da sessiz olunması gereken yerlerde izlenir; ses çoğu zaman kapalıdır. Altyazı, sesi duymadan izlemeyi sağlar.",
+      "kismi": "“Altyazı yararlıdır.” gibi telefonla ilgi kurmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: dron görüntüleri (11) · En az: altyazı (4); b) Altyazı, işitme güçlüğü olanların ve sesi kapalı izleyenlerin içeriği anlamasını sağlar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öge ve sayı 3 puan; b'de gerekçe 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Yatay sütun grafik: tanıtım videosunda en çok beğenilen öge; dron görüntüleri 11, müzik 8, öğrenci röportajları 7, altyazı 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D18_OYSS_03",
    "ogrenme_ciktisi": "T.D.5.18. Çoklu ortam ögelerine yönelik çözümleme yapabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlenen metinde çoklu ortam ögeleri",
    "no": 3,
-   "gorsel": "gorseller/T5_D18_OYSS_03.png"
+   "gorsel": "gorseller/T5_D18_OYSS_03_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Su tasarrufu haftasında okul koridorunda yazısız ve sessiz bir bilgi videosu oynatılıyor; videonun kareleri soldan sağa sırayla verilmiştir.",
+   "kok": "Bir öğrenci, “Fırtınada Uçurtma” adlı animasyonunun iki sahnesini planlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Videonun mesajını bir cümleyle yazınız.",
-     "beklenen": "Damlayan musluğu kapatarak suyu boşa harcamamalıyız.",
-     "puan": 5
+     "kok": "<b>2. sahnenin müziğinin görüntüyle uyumlu olup olmadığını nedeniyle yazınız.</b>",
+     "beklenen": "Uyumlu değildir. Görüntüde ip kopmakta ve çocuk korkmaktadır; neşeli ve yavaş müzik bu gerilimi yansıtmaz. Kısmi puan: “Uyumlu değildir.” yazıp neden belirtmeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Uyumlu değildir. Görüntüde ip kopmakta ve çocuk korkmaktadır; neşeli ve yavaş müzik bu gerilimi yansıtmaz.",
+      "kismi": "“Uyumlu değildir.” yazıp neden belirtmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu videoya bir öge daha eklemek isteseydiniz hangisini eklerdiniz? Nedenini yazınız.",
-     "beklenen": "Örnek: Kısa bir altyazı (\"Suyu boşa harcama!\"); mesajı pekiştirir. / Su sesi; damlamayı hissettirir.",
-     "puan": 6
+     "kok": "<b>2. sahne için uygun bir müzik ve bir ses efekti öneriniz; her birinin katkısını yazınız.</b>",
+     "beklenen": "Örnek: Hızlı ve gergin bir müzik, tehlike duygusunu artırır. Rüzgâr uğultusu ya da ipin kopma sesi, fırtınayı gerçek gibi hissettirir. Kısmi puan: Müzik ve katkısı 3 puan, ses efekti ve katkısı 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Hızlı ve gergin bir müzik, tehlike duygusunu artırır. Rüzgâr uğultusu ya da ipin kopma sesi, fırtınayı gerçek gibi hissettirir.",
+      "kismi": "Müzik ve katkısı 3 puan, ses efekti ve katkısı 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Damlayan musluğu kapatarak suyu boşa harcamamalıyız.; b) Örnek: Kısa bir altyazı (\"Suyu boşa harcama!\"); mesajı pekiştirir. / Su sesi; damlamayı hissettirir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b'de öge 3, neden 3 puan.",
-    "sifir": "Mesaj belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yazısız bilgi videosu: damlayan musluk → damla → dolu kova → kapalı musluk ve onay işareti; oklarla bağlı.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_D18_OYSS_04",
    "ogrenme_ciktisi": "T.D.5.18. Çoklu ortam ögelerine yönelik çözümleme yapabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlenen metinde çoklu ortam ögeleri",
    "no": 4,
-   "gorsel": "gorseller/T5_D18_V06.png"
+   "gorsel": "gorseller/T5_D18_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda \"Duygularımızı tanıyalım\" konulu bir dakikalık bir video hazırlayacağınızı düşününüz. Bu videoyu planlayan en az 8 cümlelik bir yazı yazınız. Yazınızda videoda kullanacağınız en az dört çoklu ortam ögesini (görüntü, ses, müzik, altyazı, simge, grafik vb.) ve her birinin videoya katkısını açıklayınız. Videonun sesi kapalı izlenirse de anlaşılması için ne yapacağınızı belirtiniz. Yazınıza bir başlık koyunuz.",
+   "kok": "Dedenizin ya da ninenizin çocukken oynadığı bir oyunu tanıtan bir dakikalık bir video hazırlayacağınızı düşününüz. <b>Videonuzu üç sahneye ayırarak anlatan en az 8 cümlelik bir plan yazınız.</b> Her sahnede kullanacağınız görüntüyü ve sesi belirtiniz; en az bir sahnede ekran yazısı kullanınız. Seçtiğiniz ögelerden ikisinin videoya katkısını açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Duygular konulu bir video için en az dört çoklu ortam ögesi seçip her birinin katkısını açıklayan; ses kapalıyken altyazı, simge ya da açık görüntülerle anlaşılmayı sağlayacağını belirten, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Oyunu tanıtan, sırası belli üç sahne; her sahne için bir görüntü ve bir ses (konuşma, müzik, efekt); en az bir ekran yazısı; iki ögenin katkısı (ör. “Eski fotoğraf, oyunun geçmişte oynandığını gösterir.”). Puanlama: üç sahne 15, görüntü ve sesler 12, ekran yazısı 6, iki ögenin katkısı 12, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; dört öge 12; her ögenin katkısı 16; ses kapalıyken anlaşılma önlemi 10; konuyla tutarlılık 4; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Her sahne 5 puandır. Bir sahnede yalnız görüntü ya da yalnız ses belirtilmişse o sahne için görüntü ve ses ölçütünden 2 puan; yalnız bir ögenin katkısı açıklanmışsa katkı ölçütünden 6 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_D18_OYSS_05",
    "ogrenme_ciktisi": "T.D.5.18. Çoklu ortam ögelerine yönelik çözümleme yapabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlenen metinde çoklu ortam ögeleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

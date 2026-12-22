@@ -12,41 +12,51 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T01",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
    "beceri": "soru seçme",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can and Elif are waiting for a nature programme in the living room. Elif's answer is in the speech bubble.\n\n**Which question does Can ask Elif?**",
+   "kok": "You have a new pen friend. You want to complete the card about her.\n\n**Which question do you need to ask Lin?**",
    "secenekler": [
-    "Where do you live?",
-    "Do you like documentaries?",
-    "What time is it?",
-    "How old are you?"
+    "Which sport do you like best?",
+    "What do you like watching on TV?",
+    "What is your favourite food?",
+    "How old are you, Lin?"
    ],
    "cevap": "B",
-   "ilke": "Cevaptaki 'Yes, I love them … learn about animals' bir tercih sorusuna (Do you like …?) verilen evet cevabıdır.",
-   "veri": "Elif: Yes, I love them. I learn a lot about animals.",
-   "sonuc": "Do you like documentaries? Cevap B.",
+   "ilke": "Gereken soru, kartta eksik olan bilgiyi sormalıdır.",
+   "veri": "Kartta yaş, yemek ve spor dolu; 'Favourite TV programme' satırı boştur.",
+   "sonuc": "Eksik bilgi televizyon tercihidir.",
    "celdiriciler": {
-    "A": "Yer sorusuna 'Yes' ile cevap verilmez.",
-    "C": "Saat sorusu değildir.",
-    "D": "Yaş sorusu değildir."
+    "A": "Tercih sorusu olduğu için seçer; spor bilgisi kartta vardır.",
+    "C": "Kartın dolu satırlarını denetlemez; yemek bilgisi vardır.",
+    "D": "Tanışma sorusu olduğu için seçer; yaş kartta yazılıdır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
-   "gorsel": "gorseller/T01.png",
+   "gorsel": "gorseller/v3_T01.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "mektup arkadaşı kartı",
+   "gorsel_islev": "Hangi bilginin eksik olduğu yalnız kartta görülür.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi bilginin eksik olduğu yalnız kartta görülür.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T02",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
@@ -58,63 +68,73 @@
    "kok": "Defne sends a message to her classmate Ali after school. Ali's reply is on Defne's phone.\n\n**Which question did Defne send?**",
    "secenekler": [
     "Which do you prefer, cartoons or sitcoms?",
-    "Do you watch TV every day?",
-    "How many hours do you sleep?",
-    "Who is your favourite actor?"
+    "How often do you watch cartoons at home?",
+    "Who is your favourite actor in sitcoms?",
+    "What time does your favourite sitcom start?"
    ],
    "cevap": "A",
    "ilke": "Cevaptaki iki program türü (sitcoms, cartoons) arasında seçim, 'Which do you prefer, … or …?' sorusunu gösterir.",
    "veri": "Ali: Sitcoms, definitely! I think cartoons are for little kids.",
    "sonuc": "Which do you prefer, cartoons or sitcoms? Cevap A.",
    "celdiriciler": {
-    "B": "Cevap sıklık bildirmiyor.",
-    "C": "Uyku süresi konuşulmuyor.",
-    "D": "Oyuncu adı verilmiyor."
+    "B": "Cevaptaki 'cartoons' sözcüğüne bakar; Ali sıklık bildirmez.",
+    "C": "'Sitcoms' sözcüğüne bakar; Ali bir oyuncu adı vermez.",
+    "D": "'Definitely' sözcüğünü saat bilgisi sanır; Ali saat söylemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
-   "gorsel": "gorseller/T02.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
+   "gorsel": "gorseller/v3_T02.png",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "gorsel_islev": "Ali'nin cevabı yalnız mesaj ekranındadır.",
+   "cizim": {
+    "tur": "mesajlaşma",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Ali'nin cevabı yalnız mesaj ekranındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T03",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
    "beceri": "soru seçme",
    "zorluk": "orta",
-   "uyaran": "mesajlaşma",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep and her new classmate Kerem are chatting online. Zeynep's answer tells the name and the type of a programme.\n\n**What is Kerem's missing question in the chat?**",
+   "kok": "A family arrives at a small hotel. There are two free rooms. Room 5 looks at the sea, but there is a noisy café under it. Room 9 looks at a car park, but it is very quiet.\n\n**Which question helps the receptionist choose the right room?**",
    "secenekler": [
-    "Do you like cartoons?",
-    "What's your favourite TV programme?",
-    "When do you watch TV?",
-    "What's on TV tonight?"
+    "Would you like to have dinner in the café tonight?",
+    "Would you rather have a sea view or a quiet room?",
+    "Do you usually travel by car or by train in summer?",
+    "How many days would you like to stay at our hotel?"
    ],
    "cevap": "B",
-   "ilke": "Cevap bir programın adını 'My favourite is …' kalıbıyla verir; soru favori programı sormalıdır.",
-   "veri": "Zeynep: My favourite is \"Who Knows?\". It's a quiz show. I never miss it.",
-   "sonuc": "What's your favourite TV programme? Cevap B.",
+   "ilke": "Seçtiren soru, iki seçeneğin farkını sorar.",
+   "veri": "Oda 5: deniz manzaralı ama gürültülü. Oda 9: manzarasız ama sessiz.",
+   "sonuc": "Aile manzarayı mı sessizliği mi tercih ettiğini söylerse oda belli olur.",
    "celdiriciler": {
-    "A": "Evet/hayır sorusudur; cevap Yes/No ile başlamazdı.",
-    "C": "Zaman sorulmuyor.",
-    "D": "Bu akşamki program sorulmuyor."
+    "A": "Metindeki kafe ayrıntısına takılır; akşam yemeği oda seçtirmez.",
+    "C": "Otopark bilgisini ulaşımla ilişkilendirir; odayla ilgisi yoktur.",
+    "D": "Otelde sorulan yaygın bir soruyu seçer; iki odayı ayırmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
-   "gorsel": "gorseller/T03.png",
+   "gorsel": null,
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "otel resepsiyonu"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T04",
    "tip": "Görselli · rehber",
    "kalip": "Görselli · rehber",
@@ -125,64 +145,76 @@
    "kok_tipi": "olumlu",
    "kok": "Ali and his friend Can are planning Saturday evening. Two programmes start at the same time on different channels, so Can can watch only one of them.\n\n**Which question should Ali ask Can, according to the Saturday TV guide?**",
    "secenekler": [
-    "Did you watch \"Wild Africa\" yesterday?",
-    "What time is \"Tom's Adventures\"?",
+    "Did you watch \"Who Knows?\" on TV1 last Saturday evening?",
+    "What time is \"Family Matters\" on Fun TV on Saturday?",
     "Would you rather watch \"Who Knows?\" or \"Family Matters\"?",
-    "Is \"News at Seven\" on Kids TV?"
+    "Would you rather watch \"Tom's Adventures\" or the news?"
    ],
    "cevap": "C",
    "ilke": "Rehberde aynı saatte başlayan iki program bulunur; tercih sorusu bu ikisi arasında 'Would you rather … or …?' ile sorulur.",
    "veri": "Rehber: 18.00 Tom's Adventures – cartoon · Kids TV; 19.00 News at Seven – the news · TV1; 20.00 Who Knows? – quiz show · TV1; 20.00 Family Matters – sitcom · Fun TV.",
    "sonuc": "Aynı saatteki iki program Who Knows? ve Family Matters. Cevap C.",
    "celdiriciler": {
-    "A": "Geçmiş zaman, tercih sormuyor.",
-    "B": "Saat bilgisi rehberde var; tercih sorusu değil.",
-    "D": "News at Seven Kids TV'de değil ve tercih sormuyor."
+    "A": "Program adı doğru diye seçer; geçmişi sorar, tercihi sormaz.",
+    "B": "Saat bilgisi rehberde vardır; seçim yaptıran bir soru değildir.",
+    "D": "Kalıp doğrudur ama bu iki program farklı saatlerdedir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T05",
    "tip": "Görselli · rehber",
    "kalip": "Görselli · rehber",
    "beceri": "soru",
    "zorluk": "kolay",
-   "uyaran": "TV rehberi",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem is reading the Sunday TV guide to his sister on the phone.\n\n**A:** <i>______</i>\n**B:** <i>It's at half past five. It's a documentary about lions and elephants.</i>\n\n**Which question does Kerem's sister (A) ask, according to the guide?**",
+   "kok": "Mr Polat's students practised short dialogues. In one of them, the answer doesn't match the question.\n\n**Which dialogue has the mistake?**",
    "secenekler": [
-    "What time is \"Who Knows?\" on?",
-    "What time is \"Wild Africa\" on?",
-    "What time is the news on?",
-    "What time is \"Family Matters\" on?"
+    "Dialogue 1",
+    "Dialogue 2",
+    "Dialogue 3",
+    "Dialogue 4"
    ],
    "cevap": "B",
-   "ilke": "Cevaptaki saat (half past five = 17.30) ve tür (documentary) rehberle eşleştirilir.",
-   "veri": "Rehber: 17.30 Wild Africa – documentary; 19.00 the news; 20.00 Who Knows? – quiz show; 21.00 Family Matters – sitcom.",
-   "sonuc": "17.30'daki belgesel Wild Africa. Cevap B.",
+   "ilke": "'Which … or …?' sorusuna 'Yes' ya da 'No' ile değil, seçeneklerden biriyle cevap verilir.",
+   "veri": "2: 'Which do you prefer, tea or lemonade?' 'Yes, please.'",
+   "sonuc": "İkinci konuşmada cevap soruya uymaz.",
    "celdiriciler": {
-    "A": "Who Knows? 20.00'de ve yarışma.",
-    "C": "Haberler 19.00'da.",
-    "D": "Family Matters 21.00'de ve komedi."
+    "A": "'No' ile başlayan cevabı uygunsuz sanır; 'Do' sorusuna uygundur.",
+    "C": "'I think' ifadesini görüş sorusunun cevabı sanır; mevsim adı verilmiştir.",
+    "D": "Sıklık cevabını saat cevabı bekleyerek yanlış sayar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
-   "gorsel": "gorseller/T05.png",
+   "gorsel": "gorseller/v3_T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "anlaşamayan konuşmalar",
+   "gorsel_islev": "Dört konuşma yalnız tabloda yazılıdır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Dört konuşma yalnız tabloda yazılıdır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T06",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -193,30 +225,32 @@
    "kok_tipi": "olumlu",
    "kok": "Ms Arslan asked each student in 7-C one question and showed the answers in a pie chart.\n\n**What was Ms Arslan's question, according to the pie chart?**",
    "secenekler": [
-    "How many hours do you watch TV?",
-    "When do you watch TV?",
-    "Do you have a TV at home?",
-    "What kind of TV programmes do you like best?"
+    "How many hours a day do you watch TV?",
+    "Which days of the week do you watch TV?",
+    "Who do you usually watch TV with at home?",
+    "What kind of programmes do you like best?"
    ],
    "cevap": "D",
    "ilke": "Grafikteki dilimler program türleridir; soru tür tercihini sormuş olmalıdır.",
    "veri": "Grafik: cartoons 6, documentaries 9, quiz shows 7, sitcoms 8 (students).",
    "sonuc": "What kind of TV programmes do you like best? Cevap D.",
    "celdiriciler": {
-    "A": "Grafikte saat yok.",
-    "B": "Grafikte zaman dilimi yok.",
-    "C": "Evet/hayır cevabı gösterilmiyor."
+    "A": "Öğrenci sayılarını saat sayısı sanır; dilimlerde tür adı vardır.",
+    "B": "Dilimlerin günleri gösterdiğini varsayar; grafikte gün adı yoktur.",
+    "C": "Sayıları birlikte izleyen kişiler sanır; dilimler program türüdür."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T07",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -237,16 +271,18 @@
    "veri": "Grafik: less than 1 hour 8; 1–2 hours 12; 3–4 hours 6; more than 4 hours 2.",
    "sonuc": "How many hours a day do you watch TV? Cevap A.",
    "celdiriciler": {
-    "B": "Program adı grafikte yok.",
-    "C": "Gün adları grafikte yok.",
-    "D": "Kitap–TV karşılaştırması yok."
+    "B": "Her ankette program adı sorulduğunu varsayar; çubuklarda ad yoktur.",
+    "C": "Çubuk etiketlerini gün sayısı sanır; etiketlerde 'hours' yazar.",
+    "D": "Sağlık projesi olduğu için kitap karşılaştırması bekler; grafikte kitap yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T07.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 8,
@@ -280,11 +316,12 @@
    "gorsel": "gorseller/T08.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T09",
    "tip": "Bağlam · soru",
    "kalip": "Bağlam · soru",
@@ -305,16 +342,17 @@
    "veri": "Grandpa: I think they're funny, but I prefer the news.",
    "sonuc": "What do you think about cartoons, Grandpa? Cevap A.",
    "celdiriciler": {
-    "B": "Cevap haber izleme nedenini anlatmıyor.",
-    "C": "Şu anki yayın sorulmuyor.",
-    "D": "Yer sorulmuyor."
+    "B": "Cevabın sonundaki 'the news' sözcüğüne bakar; Grandpa neden bildirmez.",
+    "C": "'They're' sözcüğünü şu anda olan bir şey sanır; yayın konuşulmaz.",
+    "D": "'Cartoons' sözcüğünü görür, soru sözcüğünün yer sorduğunu atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T09.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -348,79 +386,99 @@
    "gorsel": "gorseller/T10.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T11",
    "tip": "Bağlam · dil bilgisi",
    "kalip": "Bağlam · dil bilgisi",
    "beceri": "dil bilgisi",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre is writing a survey question about his friend's brother for his English homework.\n\n**Which of Emre's questions is grammatically correct?**",
+   "kok": "Emre made a small computer program. He writes a question for a friend, and the program changes it into a question about the friend's sister.\n\nNow he writes: <i>\"Why do you prefer winter?\"</i>\n\n**What does the program write?**",
    "secenekler": [
-    "Do your brother likes sports programmes?",
-    "Does your brother likes sports programmes?",
-    "Is your brother like sports programmes?",
-    "Does your brother like sports programmes?"
+    "Why do she prefer winter?",
+    "Why she prefers winter?",
+    "Why does she prefers winter?",
+    "Why does she prefer winter?"
    ],
    "cevap": "D",
-   "ilke": "3. tekil soru: Does + özne + V1.",
-   "veri": "Does … like.",
-   "sonuc": "İlk seçenek. Cevap D.",
+   "ilke": "Örneklerdeki kural: 'do you' yerine 'does she' gelir, fiil değişmez.",
+   "veri": "Do you enjoy → Does she enjoy; What do you collect → What does she collect.",
+   "sonuc": "Aynı kuralla 'Why does she prefer winter?' olur.",
    "celdiriciler": {
-    "A": "Does + V1.",
-    "B": "likes → like.",
-    "C": "Yardımcı fiil does."
+    "A": "'You' yerine 'she' koyar, 'do' sözcüğünü değiştirmez.",
+    "B": "Düz cümle sırası kurar; tablodaki 'does' sözcüğünü atlar.",
+    "C": "'Does' ekler ama '-s' takısını fiilde de bırakır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T11.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "soru makinesi",
+   "gorsel_islev": "Programın değiştirme kuralı yalnız örnek satırlardan çıkarılır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Programın değiştirme kuralı yalnız örnek satırlardan çıkarılır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T12",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
    "beceri": "öncül",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali is making a list of questions for his friends. He wants to learn only about their preferences.\n\nI. Which programmes do you like?\nII. Do you prefer documentaries or sitcoms?\nIII. Where is the remote control?\nIV. What kind of films does your sister like?\n\n**Which of Ali's questions ask about preferences?**",
+   "kok": "Robo is a toy dog. It understands English, but it can't speak. It barks once for \"yes\" and twice for \"no\".\n\n**Which question can Robo answer?**",
    "secenekler": [
-    "I, II and IV",
-    "I and III",
-    "II and III",
-    "III and IV"
+    "Do you like music, Robo?",
+    "What music do you like, Robo?",
+    "Do you prefer jazz or pop, Robo?",
+    "Why do you like this song, Robo?"
    ],
    "cevap": "A",
-   "ilke": "Tercih soruları seçilir.",
-   "veri": "III konum.",
-   "sonuc": "I, II, IV. Cevap A.",
+   "ilke": "Robo yalnız 'yes' ya da 'no' ile yanıtlanabilen soruya karşılık verebilir.",
+   "veri": "'What', 'Why' ve 'or' soruları sözcükle cevap ister.",
+   "sonuc": "Yalnız 'Do you like music, Robo?' evet/hayır sorusudur.",
    "celdiriciler": {
-    "B": "III tercih değil.",
-    "C": "III tercih değil.",
-    "D": "III tercih değil."
+    "B": "'Like' sözcüğünü yeterli görür; cevap için müzik adı gerekir.",
+    "C": "'Do' ile başladığı için seçer; 'or' iki seçenekten birini sorar.",
+    "D": "Tercih sorusu olduğu için seçer; neden havlayarak anlatılamaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T12.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "havlayan robot köpek",
+   "cizim": {
+    "tur": "metin",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T13",
    "tip": "Bağlam · cevap",
    "kalip": "Bağlam · cevap",
@@ -441,20 +499,22 @@
    "veri": "Oylama: Mum film ✓; Dad board game ✓; Kerem board game ✓; Zeynep film ✓.",
    "sonuc": "Kerem board game seçmiş: I'd rather play a board game. Cevap C.",
    "celdiriciler": {
-    "A": "'Yes, I would' iki seçenekli soruya uygun değil.",
-    "B": "Geçmiş zaman; soru tercih soruyor.",
-    "D": "Kanal sorulmuyor."
+    "A": "'Would' ile başlayan soruya kısa cevap verir; soru iki seçeneklidir.",
+    "B": "'Watch' sözcüğüne bakar, geçmiş zamanlı cevap verir.",
+    "D": "Film yayınını düşünür; kanal bilgisi sorulmamıştır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T13.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T14",
    "tip": "Görselli · diyalog",
    "kalip": "Görselli · diyalog",
@@ -465,64 +525,68 @@
    "kok_tipi": "olumlu",
    "kok": "Ali's cousin is visiting him. She asks about his TV habits, and Ali never watches soap operas because they are too long and slow for him.\n\n**What is Ali's answer to his cousin's question in the picture?**",
    "secenekler": [
-    "Yes, I am.",
-    "At eight o'clock.",
+    "Yes, I do. I never miss them.",
+    "Not really. They're too short.",
     "Not really. I find them boring.",
-    "On Channel 1."
+    "At eight o'clock on Channel 1."
    ],
    "cevap": "C",
    "ilke": "Do you like…? → tercih cevabı.",
    "veri": "Do you like soap operas?",
    "sonuc": "Not really… Cevap C.",
    "celdiriciler": {
-    "A": "Do sorusuna Yes, I do.",
-    "B": "Saat sorulmadı.",
-    "D": "Kanal sorulmadı."
+    "A": "Soru kalıbına uyar ama Ali'nin durumuyla çelişir.",
+    "B": "Olumsuz başlar ama nedeni ters verir; Ali uzun buluyor.",
+    "D": "Soru yayın saatini sormaz; tercih sorulmuştur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T14.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T15",
    "tip": "Bağlam · anket",
    "kalip": "Bağlam · anket",
    "beceri": "anket",
    "zorluk": "orta",
-   "uyaran": "anket tablosu",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Can asked his classmates some questions about their TV habits and wrote the answers in a table.\n\n**Which question did Can NOT ask, according to the table?**",
+   "kok": "The school canteen has a new soup. The cook wants to learn what students really think. She doesn't want her question to show her own opinion.\n\n**Which question should she ask?**",
    "secenekler": [
-    "How often do you watch TV?",
-    "What's your favourite colour?",
-    "What kind of programmes do you prefer?",
-    "Who do you watch TV with?"
+    "Why do you love our delicious new soup?",
+    "What do you think about our new soup?",
+    "Do you like the best soup in the town?",
+    "Don't you want our wonderful soup again?"
    ],
    "cevap": "B",
-   "ilke": "Tablonun sütun başlıkları Can'ın sorduğu soruları gösterir; tabloda karşılığı olmayan soru bulunur.",
-   "veri": "Tablo sütunları: How often? / Favourite kind / Who with?",
-   "sonuc": "Favori renk sorusu tabloda yok. Cevap B.",
+   "ilke": "Tarafsız bir anket sorusu övgü ya da yergi sözcüğü taşımaz.",
+   "veri": "'Delicious', 'the best' ve 'wonderful' aşçının kendi görüşünü gösterir.",
+   "sonuc": "Görüş belirtmeyen tek soru B seçeneğindedir.",
    "celdiriciler": {
-    "A": "'How often?' sütunu var.",
-    "C": "'Favourite kind' sütunu var.",
-    "D": "'Who with?' sütunu var."
+    "A": "'Why' sorusunu açık uçlu diye seçer; 'love' ve 'delicious' yönlendirir.",
+    "C": "'Do you like' kalıbına bakar; 'the best' aşçının görüşüdür.",
+    "D": "Kibar bulur; 'wonderful' sözcüğü cevabı önceden belirler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
-   "gorsel": "gorseller/T15.png",
+   "gorsel": null,
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG11",
+   "baglam_alani": "okul kantininin yeni çorbası"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T16",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -543,54 +607,59 @@
    "veri": "Kartlar: 1 Because I like learning new things. 2 Do you like documentaries, Elif? 3 Why? 4 Yes, I love them.",
    "sonuc": "2 – 4 – 3 – 1. Cevap D.",
    "celdiriciler": {
-    "A": "Why cevaptan sonra.",
-    "B": "Soru önce.",
-    "C": "Başlangıç soru 2."
+    "A": "'Why?' sorusunu cevaptan önce koyar; neyin nedeni belli olmaz.",
+    "B": "Cevapla başlar; ortada henüz soru yoktur.",
+    "C": "'Why?' ile başlar; konuşmanın konusu önce sorulmalıdır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T16.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T17",
    "tip": "Bağlam · soru",
    "kalip": "Bağlam · soru",
    "beceri": "üçüncü kişi",
    "zorluk": "zor",
-   "uyaran": "tablo",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Selin is interviewing her friend Burak for the school radio about his family's TV habits.\n\n**A:** <i>______</i>\n**B:** <i>My parents? They prefer the news. They never miss \"News at Seven\".</i>\n\n**Which question does Selin (A) ask?**",
+   "kok": "At a summer camp, Selin meets Burak. Burak says: <i>\"My brother isn't here. He prefers the mountains to the sea, so he is at my uncle's farm.\"</i> Selin wants to ask a question to show that she listened carefully.\n\n**What should Selin ask?**",
    "secenekler": [
-    "What do you prefer?",
-    "When do your parents go to work?",
-    "Do your parents like cartoons?",
-    "What kind of programmes do your parents prefer?"
+    "Does he prefer the sea or the mountains?",
+    "Why does he like swimming in the sea?",
+    "Is your brother here at the camp too?",
+    "What does he like doing in the mountains?"
    ],
    "cevap": "D",
-   "ilke": "Cevaptaki özne ve bilgi sorudan gelir.",
-   "veri": "parents, prefer the news.",
-   "sonuc": "İlk seçenek. Cevap D.",
+   "ilke": "İyi bir devam sorusu, söylenen bilgiyi tekrar sormaz ve onun üstüne yenisini ekler.",
+   "veri": "Burak: kardeşi dağları denize tercih ediyor ve şimdi çiftlikte.",
+   "sonuc": "Dağda ne yapmayı sevdiğini sormak yeni bilgi getirir.",
    "celdiriciler": {
-    "A": "Cevap ebeveynler.",
-    "B": "Cevap program.",
-    "C": "Cevap evet/hayır değil."
+    "A": "Konuya uygundur ama Burak bu bilgiyi zaten söyledi.",
+    "B": "'Prefer … to …' yapısını ters anlar; kardeşi denizi seçmez.",
+    "C": "'Isn't here' cümlesini duymamış gibi sorar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "yaz kampında tanışma"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T18",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -611,54 +680,59 @@
    "veri": "Tablo: Family Matters – Fun TV – 21.00 – sitcom; Who Knows? – TV1 – 20.00 – quiz show; Wild Africa – Nature TV – 17.30 – documentary; News at Seven – TV1 – 19.00 – the news.",
    "sonuc": "Sunucu (presenter) bilgisi yok. Cevap B.",
    "celdiriciler": {
-    "A": "Saat sütunu var.",
-    "C": "Kanal sütunu var.",
-    "D": "Tür sütunu var."
+    "A": "'Start' sözcüğünü tabloda bulamaz; bilgi Time sütunundadır.",
+    "C": "'Shows' sözcüğünü tabloda arar; bilgi Channel sütunundadır.",
+    "D": "Haberleri tür saymaz; Type sütununda 'the news' yazar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": "gorseller/T18.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_5_SI1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG9"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T19",
    "tip": "Bağlam · durum",
    "kalip": "Bağlam · durum",
    "beceri": "durum",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "You and your friend want to watch TV together tonight, and you want to learn your friend's choice first.\n\n**What do you say to your friend?**",
+   "kok": "You are buying a T-shirt for your cousin Arda. He is medium size, and he loves space. There are only two medium space T-shirts in the shop: a blue one and a green one. You phone your aunt.\n\n**What do you ask her?**",
    "secenekler": [
-    "What would you like to watch tonight?",
-    "What did you watch last night?",
-    "I don't like watching TV.",
-    "Turn off the TV, please."
+    "Does Arda prefer blue or green?",
+    "What size does Arda wear now?",
+    "Does Arda like space T-shirts?",
+    "What does Arda want for his birthday?"
    ],
    "cevap": "A",
-   "ilke": "Durumdan uygun soru.",
-   "veri": "tonight, choice.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Bilinenler elenir; karar için eksik kalan bilgi sorulur.",
+   "veri": "Beden: medium. Konu: space. Kalan fark: mavi ya da yeşil.",
+   "sonuc": "Sorulması gereken renk tercihidir.",
    "celdiriciler": {
-    "B": "Geçmiş.",
-    "C": "Soru değil.",
-    "D": "Rica."
+    "B": "Alışverişte sorulan ilk soruyu seçer; beden biliniyor.",
+    "C": "Tercih sorusu olduğu için seçer; uzayı sevdiği biliniyor.",
+    "D": "Hediye düşünür; tişört almaya zaten karar verilmiştir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "kuzene tişört"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_5SI1_T20",
    "tip": "Uzun şıklı",
    "kalip": "Uzun şıklı",
@@ -675,20 +749,22 @@
     "Does your cousin have a TV? What time does she get up? Does she prefer cartoons?"
    ],
    "cevap": "C",
-   "ilke": "Her soru tercih sorusu olmalı.",
-   "veri": "like, prefer, why.",
-   "sonuc": "İlk grup. Cevap C.",
+   "ilke": "Grubun her sorusu ayrı ayrı denetlenir: hepsi beğeni ya da seçim sormalıdır.",
+   "veri": "'Like watching', 'prefer cartoons or quiz shows', 'why … like': üçü de tercihle ilgilidir.",
+   "sonuc": "Bütün soruları tercih soran grup C'dir.",
    "celdiriciler": {
-    "A": "İlk iki soru tercih değil.",
-    "B": "İkinci soru tercih değil.",
-    "D": "İlk iki soru tercih değil."
+    "A": "Son soruya bakar; yaşadığı yer ve yaş tercih değildir.",
+    "B": "İlk ve son soruya bakar; geçen yaz sorusu tercih değildir.",
+    "D": "Son soruya bakar; kalkış saati bir tercih sormaz."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.5.SI1 Students will be able to ask questions about the preferences of other people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak"
+   "kaynak": "Program E7.5.SI1 · Students will be able to ask questions about the preferences of other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   }
  ]
 }

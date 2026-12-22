@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mert, gezisini blogunda yukarıdaki sayfayla anlattı.",
+   "kok": "Kübra, “Arı Oteli” yazısını okul sitesine koymadan önce sayfanın planını çıkarmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sayfada kullanılan çoklu ortam ögelerini yazınız.",
-     "beklenen": "Fotoğraf (Nemrut Dağı) ve video (gün doğumu)",
-     "puan": 4
+     "kok": "<b>Sayfadaki fotoğrafın ve grafiğin okura hangi bilgiyi vereceğini ayrı ayrı yazınız.</b>",
+     "beklenen": "Fotoğraf: arı otelinin nasıl göründüğünü, kamışların nasıl dizildiğini gösterir. Grafik: otele gelen arı sayısının aylara göre değişimini gösterir. Kısmi puan: Yalnız birinin verdiği bilgiyi doğru yazan cevap 2 puan alır; ögelerin yalnız adını yazan cevap puan almaz.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Fotoğraf: arı otelinin nasıl göründüğünü, kamışların nasıl dizildiğini gösterir. Grafik: otele gelen arı sayısının aylara göre değişimini gösterir.",
+      "kismi": "Yalnız birinin verdiği bilgiyi doğru yazan cevap 2 puan alır; ögelerin yalnız adını yazan cevap puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Mert'in yazısına ekleyebileceği bir öge daha yazınız ve bu ögenin işlevini açıklayınız.",
-     "beklenen": "Örnek: Harita; Nemrut Dağı'nın yerini ve zirveye giden yolu gösterir.",
-     "puan": 7
+     "kok": "<b>Üçüncü bölüm için uygun bir çoklu ortam ögesi öneriniz ve nedenini açıklayınız.</b>",
+     "beklenen": "Yapım basamaklarını gösteren numaralı çizimler, fotoğraf dizisi ya da video. Neden: Okur, kamışların nasıl kesilip dizildiğini basamak basamak görür. Kısmi puan: Uygun ögeyi yazıp nedenini açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yapım basamaklarını gösteren numaralı çizimler, fotoğraf dizisi ya da video. Neden: Okur, kamışların nasıl kesilip dizildiğini basamak basamak görür.",
+      "kismi": "Uygun ögeyi yazıp nedenini açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Fotoğraf (Nemrut Dağı) ve video (gün doğumu); b) Örnek: Harita; Nemrut Dağı'nın yerini ve zirveye giden yolu gösterir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da her öge 2; b'de öge 3, işlev 4 puan.",
-    "sifir": "Ögeler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Mert'in \"Nemrut Dağı'nda Gün Doğumu\" blog sayfası: yazı; sağda dağ fotoğrafı ve video",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y4_OYSS_01",
    "ogrenme_ciktisi": "T.Y.5.4. Yazısında çoklu ortam ögeleriyle içerik oluşturabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · çoklu ortam ögeleri",
    "no": 1,
-   "gorsel": "gorseller/T5_Y4_OYSS_01.png"
+   "gorsel": "gorseller/T5_Y4_OYSS_01_v2.png",
+   "gorsel_islev": "Bölümler ve ögeler yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "5-B sınıfının okul gazetesine yazdığı yazılarda kullanılan ögeler sayıldı.",
+   "kok": "Bilgehan, köyündeki leylekleri anlattığı yazıda şu cümleyi kurmuş ve yanına bir grafik koymuştur: “Köyümüzdeki leylek yuvaları her yıl artıyor.”",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az kullanılan ögeyi sayılarıyla yazınız.",
-     "beklenen": "En çok: fotoğraf (10) · En az: harita (2)",
-     "puan": 4
+     "kok": "<b>Bilgehan'ın cümlesinin grafikle uyuşup uyuşmadığını, grafikteki iki sayıyı kullanarak açıklayınız.</b>",
+     "beklenen": "Uyuşmaz. 2023'te 7 olan yuva sayısı 2024'te 5'e düşmüştür; bu yüzden “her yıl artıyor” denemez. Kısmi puan: Uyuşmadığını söyleyip sayı göstermeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Uyuşmaz. 2023'te 7 olan yuva sayısı 2024'te 5'e düşmüştür; bu yüzden “her yıl artıyor” denemez.",
+      "kismi": "Uyuşmadığını söyleyip sayı göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Harita kullanılması gereken bir gazete yazısı konusu önerip nedenini yazınız.",
-     "beklenen": "Örnek: \"Okul Gezimiz\"; gezi rotasını ve gidilen yerleri gösterir.",
-     "puan": 7
+     "kok": "<b>Bilgehan'ın cümlesinin yerine, grafiğe uygun iki cümle yazınız.</b>",
+     "beklenen": "Grafikteki verilere uyan iki cümle. Örnek: “En çok yuva 2025'te görüldü.” “2024'te yuva sayısı 7'den 5'e düştü.” Kısmi puan: Her doğru cümle 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Grafikteki verilere uyan iki cümle. Örnek: “En çok yuva 2025'te görüldü.” “2024'te yuva sayısı 7'den 5'e düştü.”",
+      "kismi": "Her doğru cümle 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) En çok: fotoğraf (10) · En az: harita (2); b) Örnek: \"Okul Gezimiz\"; gezi rotasını ve gidilen yerleri gösterir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 4; b'de konu 3, neden 4 puan.",
-    "sifir": "Grafik yorumlanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-B sınıfının okul gazetesi yazılarında kullandığı ögeler (fotoğraf 10, resim 7, video 4, harita 2)",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y4_OYSS_03",
    "ogrenme_ciktisi": "T.Y.5.4. Yazısında çoklu ortam ögeleriyle içerik oluşturabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · çoklu ortam ögeleri",
    "no": 3,
-   "gorsel": "gorseller/T5_Y4_OYSS_03.png"
+   "gorsel": "gorseller/T5_Y4_OYSS_03_v2.png",
+   "gorsel_islev": "Yuva sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,33 +146,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece'nin \"Mahallemizin Parkı\" yazısından: \"Parkımız mahallenin tam ortasında. Sabahları kuş sesleriyle uyanır, akşamları çocukların kahkahalarıyla dolar. Geçen yıl 20 olan ağaç sayısı bu yıl 35'e çıktı.\"",
+   "kok": "Aynı yazı, iki öğrenci tarafından iki ayrı sayfa olarak hazırlanmıştır. Yazıda, kasabanın yıkılıp yeniden yapılan saat kulesi anlatılmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yazıyı desteklemek için kullanılabilecek üç farklı öge yazınız; her birinin hangi cümleyle ilişkili olduğunu belirtiniz.",
-     "beklenen": "Harita/kroki → parkın yeri · Ses kaydı → kuş sesleri, kahkahalar · Grafik → ağaç sayısındaki artış (fotoğraf da kabul)",
-     "puan": 9
+     "kok": "<b>Hangi sayfanın okura daha çok bilgi vereceğini, iki sayfadan birer öge göstererek açıklayınız.</b>",
+     "beklenen": "2. sayfa. Eski ve yeni fotoğraf, kulenin nasıl değiştiğini; harita, kulenin yerini gösterir. 1. sayfadaki yıldız resimleri ve oyun müziği kuleyle ilgili bilgi vermez. Kısmi puan: Doğru sayfayı seçip yalnız bir sayfadan öge gösteren cevap 4 puan, yalnız sayfayı seçen cevap 2 puan alır.",
+     "puan": 7,
+     "puanlama": {
+      "tam_cevap": "2. sayfa. Eski ve yeni fotoğraf, kulenin nasıl değiştiğini; harita, kulenin yerini gösterir. 1. sayfadaki yıldız resimleri ve oyun müziği kuleyle ilgili bilgi vermez.",
+      "kismi": "Doğru sayfayı seçip yalnız bir sayfadan öge gösteren cevap 4 puan, yalnız sayfayı seçen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ögelerden birini yazının neresine yerleştireceğinizi açıklayınız.",
-     "beklenen": "Örnek: Grafiği ağaç sayısını anlatan cümlenin hemen altına koyarım.",
-     "puan": 4
+     "kok": "<b>1. sayfadaki ögelerden birinin yerine konuyla ilgili yeni bir öge yazınız ve okura ne kazandıracağını açıklayınız.</b>",
+     "beklenen": "Örnek: Oyun müziği yerine kulenin çan sesinin kaydı; okur kulenin sesini duyar. Yıldız resimleri yerine kulenin yapım yıllarını veren tablo; okur olayların sırasını görür. Kısmi puan: Konuyla ilgili öge yazıp katkısını açıklamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Oyun müziği yerine kulenin çan sesinin kaydı; okur kulenin sesini duyar. Yıldız resimleri yerine kulenin yapım yıllarını veren tablo; okur olayların sırasını görür.",
+      "kismi": "Konuyla ilgili öge yazıp katkısını açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 13,
-   "beklenen": "a) Harita/kroki → parkın yeri · Ses kaydı → kuş sesleri, kahkahalar · Grafik → ağaç sayısındaki artış (fotoğraf da kabul); b) Örnek: Grafiği ağaç sayısını anlatan cümlenin hemen altına koyarım.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 13 puan.",
-    "kismi": "a'da her öge ve ilişkisi 3; b 4 puan.",
-    "sifir": "Öge önerilememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T5_Y4_OYSS_04",
    "ogrenme_ciktisi": "T.Y.5.4. Yazısında çoklu ortam ögeleriyle içerik oluşturabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · çoklu ortam ögeleri",
-   "no": 4
+   "no": 4,
+   "gorsel_islev": "Sayfalarda kullanılan ögeler yalnız kartlardadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_Y4_OYSS_04_v2.png",
+   "cizim": {
+    "tur": "kartlar",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul sitesinde yayımlanmak üzere \"Okulumuzda Bir Gün\" başlıklı, en az 8 cümlelik bir yazı planlayıp yazınız. Yazınızda en az üç farklı çoklu ortam ögesine (fotoğraf, resim, tablo, grafik, harita, ses, video vb.) yer vereceğinizi belirtiniz. Her ögenin yazınızda nereye konacağını köşeli ayraç içinde gösteriniz [Örnek: (Fotoğraf: sabah töreni)] ve her ögenin işlevini bir cümleyle açıklayınız.",
+   "kok": "Çok sevdiğiniz bir yiyeceğin tarladan ya da mutfaktan sofraya gelişini, okul sitesinde yayımlanacak üç bölümlük bir yazıyla anlatınız. <b>Yazınızda üç farklı çoklu ortam ögesi kullanınız; her ögeyi koyacağınız yerde köşeli ayraçla gösteriniz ve altına okura ne kazandıracağını yazınız.</b> Örnek: [Video: hamurun açılışı].",
    "parts": [],
    "puan": 53,
-   "beklenen": "Okul gününü anlatan; örneğin sabah töreni fotoğrafı (destekleme), ders programı tablosu (bilgiyi düzenleme), teneffüs zili ses kaydı (yazıyla anlatılamayanı aktarma) gibi ögeleri ilgili cümlelerin yanına yerleştirip işlevlerini açıklayan, en az 8 cümlelik yazı.",
+   "beklenen": "Bir yiyeceğin yolculuğunu sırayla anlatan üç bölüm; birbirinden farklı üç öge (fotoğraf, çizim, harita, grafik, tablo, ses, video); her ögenin ilgili bölümde yer alması ve katkısının açıklanması. Puanlama: bölümlerin sırası ve içeriği 14, üç farklı öge 15, ögelerin yeri ve katkısı 15, yazım ile noktalama 9 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; konuya uygun içerik 8; en az üç farklı öge 12; ögelerin doğru yere yerleştirilmesi 9; her ögenin işlevinin açıklanması 12; en az 8 cümle 4; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Her farklı ve konuyla ilgili öge 5 puandır; ögenin yeri doğru ama katkısı açıklanmamışsa o öge için ayrılan 5 puanın 2'si verilir. Bölümlerden biri eksikse içerik ölçütünden 9 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_Y4_OYSS_05",
    "ogrenme_ciktisi": "T.Y.5.4. Yazısında çoklu ortam ögeleriyle içerik oluşturabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · çoklu ortam ögeleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

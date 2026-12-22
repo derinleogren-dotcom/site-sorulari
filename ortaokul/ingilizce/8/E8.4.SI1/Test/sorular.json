@@ -20,30 +20,30 @@
    "kok_tipi": "olumlu",
    "kok": "On Saturday, Kerem calls Elif's house, but Elif is at her grandmother's. Elif's mother answers the phone, and her speech bubble is empty.\n\n**Which sentence completes the phone call in the pictures?**",
    "secenekler": [
-    "Speaking. How are you, Kerem?",
-    "Hold on. I'll call her now.",
+    "Speaking. What can I do for you, Kerem?",
+    "Hold on, please. I'll get her for you.",
     "Sorry, you have the wrong number.",
     "Sorry, she's not at home. Can I take a message?"
    ],
    "cevap": "D",
-   "ilke": "Durum + uygun telefon yanıtı.",
-   "veri": "Elif yok → mesaj teklifi.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Aranan kişi yoksa telefonu açan bunu kibarca söyler ve mesaj almayı önerir.",
+   "veri": "Kerem Elif'i istiyor; Elif büyükannesinde.",
+   "sonuc": "Annenin yanıtı 'Sorry, she's not at home. Can I take a message?' olmalıdır.",
    "celdiriciler": {
-    "A": "Elif evde değil; annesi açtı.",
-    "B": "Elif evde değil.",
-    "C": "Doğru ev."
+    "A": "'Speaking' sözünü aranan kişinin kendisi söyler; açan annedir.",
+    "B": "Elif'in evde olduğunu varsayar; durum cümlesini atlar.",
+    "C": "Aranan kişinin orada olmamasını yanlış numara sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Kerem arıyor; Elif'in annesi yanıtlıyor (boş balon).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -58,30 +58,31 @@
    "kok_tipi": "olumlu",
    "kok": "Defne calls Mr. Ak's office, but he is in a meeting. The secretary's answer is in the second picture, and Defne's question is missing.\n\n**Which question completes the phone call in the pictures?**",
    "secenekler": [
-    "Can I speak to him now?",
+    "Can I speak to him for a minute, please?",
     "Can I leave a message for him, please?",
-    "What's your phone number?",
-    "Who's calling, please?"
+    "Can I take a message for him, please?",
+    "Can you tell me his number, please?"
    ],
    "cevap": "B",
-   "ilke": "Mesaj bırakma isteği.",
-   "veri": "Yanıt: 'Sure, go ahead.'",
-   "sonuc": "Doğru soru.",
+   "ilke": "Eksik soru, kendisinden sonra gelen yanıta uymalıdır.",
+   "veri": "Yanıt: 'Sure, go ahead. I'm writing it down.' Sekreter not almaya hazır.",
+   "sonuc": "Defne mesaj bırakıp bırakamayacağını sormuştur.",
    "celdiriciler": {
-    "A": "Toplantıda; zaten olmuyor.",
-    "C": "Sekreter sorar.",
-    "D": "Arayan sormaz."
+    "A": "Mr. Ak'ın toplantıda olduğunu ve sekreterin yazdığını atlar.",
+    "C": "'Take' ile 'leave' fiillerini karıştırır; mesajı alan sekreterdir.",
+    "D": "'Writing it down' ifadesini numara yazmak sanır; yazan sekreterdir."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Defne arıyor; sekreter not alıyor.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sekreterin yanıtı yalnız görüşmenin ikinci resmindedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Sekreterin yanıtı yalnız görüşmenin ikinci resmindedir."
   },
   {
    "no": 3,
@@ -96,22 +97,23 @@
    "kok_tipi": "olumlu",
    "kok": "Emre wants to go swimming early in the morning, so he phones the sports centre:\n<i>Emre:</i> Hello, is that Sports Centre?\n<i>Receptionist:</i> Yes. How can I help you?\n<i>Emre:</i> ______\n<i>Receptionist:</i> At 9 a.m. on weekdays.\n\n**Which question completes the conversation?**",
    "secenekler": [
-    "How much is the ticket?",
-    "Where is the sports centre?",
+    "How long is a lesson?",
+    "Which days are you closed?",
     "What time do you open?",
-    "Can I speak to the manager?"
+    "How much is a ticket?"
    ],
    "cevap": "C",
-   "ilke": "Yanıttan soruya.",
-   "veri": "'At 9 a.m.' → saat sorusu.",
-   "sonuc": "Doğru soru.",
+   "ilke": "Yanıttaki bilgi türü, sorunun ne sorduğunu gösterir.",
+   "veri": "Yanıt 'At 9 a.m. on weekdays' bir saat bildiriyor.",
+   "sonuc": "Emre açılış saatini sormuştur.",
    "celdiriciler": {
-    "A": "Yanıt saat.",
-    "B": "Yanıt yer değil.",
-    "D": "Yanıt saat."
+    "A": "Süre ile saati karıştırır; yanıt 'one hour' gibi olurdu.",
+    "B": "'On weekdays' bölümüne bakar, 'at 9 a.m.' bilgisini atlar.",
+    "D": "Yanıttaki 9 sayısını fiyat sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -132,24 +134,24 @@
     "You have the wrong number."
    ],
    "cevap": "A",
-   "ilke": "'Speak up' isteğine uygun tepki.",
-   "veri": "Sesi yükseltip kontrol eder.",
-   "sonuc": "Doğru tepki.",
+   "ilke": "'Could you speak up?' isteğine sesi yükseltip duyulup duyulmadığını sorarak karşılık verilir.",
+   "veri": "Ali otobüsün yanında; Zeynep onu duyamıyor.",
+   "sonuc": "Uygun yanıt 'Is this better? Can you hear me now?' sözüdür.",
    "celdiriciler": {
-    "B": "İlgisiz.",
-    "C": "Zeynep konuşuyor.",
-    "D": "İlgisiz."
+    "B": "'Could you…?' kalıbını yardım teklifi sanıp geri çevirir.",
+    "C": "Zeynep'in çağrılması gerektiğini düşünür; konuşan zaten odur.",
+    "D": "Duyulmama sorununu yanlış numara sorunu sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/04.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T04.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Zeynep odada; Ali şehirde otobüs yanında.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -166,20 +168,20 @@
    "secenekler": [
     "I talked for about fifteen minutes.",
     "I talked for about half an hour.",
-    "I didn't talk on Wednesday.",
+    "I talked for about an hour.",
     "I talked for about forty-five minutes."
    ],
    "cevap": "D",
-   "ilke": "Grafikten yanıt verme.",
-   "veri": "Pzt 30, Sal 15, Çar 45, Per 60.",
-   "sonuc": "45 dk.",
+   "ilke": "Soru çarşambayı sorar; grafikte o günün sütunu okunur.",
+   "veri": "Mon 30, Tue 15, Wed 45, Thu 60 dakika.",
+   "sonuc": "Çarşamba 45 dakika konuşmuştur.",
    "celdiriciler": {
-    "A": "Salı.",
-    "B": "Pazartesi.",
-    "C": "45 dk var."
+    "A": "Bir önceki günün, salının sütununu okur.",
+    "B": "Pazartesi sütununu okur; 'half an hour' 30 dakikadır.",
+    "C": "En yüksek sütunu seçer; o gün perşembedir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "grafik",
@@ -187,7 +189,8 @@
     "tarif": "Başlıklı grafik (dk): Mon 30, Tue 15, Wed 45, Thu 60.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 6,
@@ -208,16 +211,17 @@
     "III and IV"
    ],
    "cevap": "C",
-   "ilke": "Arayanın soruları.",
-   "veri": "'Hold on' telefonu açan söyler.",
-   "sonuc": "I, II, IV.",
+   "ilke": "Arayan bilgi ister; telefonu açan ise bekletme ve yönlendirme sözlerini söyler.",
+   "veri": "I kapanış saatini, II kitabı, IV fiyatı sorar; III hatta bekletme sözüdür.",
+   "sonuc": "Kerem I, II ve IV'ü sorabilir.",
    "celdiriciler": {
-    "A": "III dükkânın söyleyeceği.",
-    "B": "III dükkânın söyleyeceği.",
-    "D": "III dükkânın söyleyeceği."
+    "A": "'Hold on, please' cümlesini kibar olduğu için arayana da uygun görür.",
+    "B": "Kitap sorusunu bulur, III'ün soru bile olmadığını görmez.",
+    "D": "Fiyat sorusunu bulur, saat ve kitap sorularını atlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -233,29 +237,29 @@
    "kok": "To ask about a film, Defne calls the cinema, and the cinema worker's answer is missing in the pictures.\n\n**Which answer of the cinema worker completes the phone call?**",
    "secenekler": [
     "It starts at 7 p.m., and the tickets are 100 liras.",
-    "Sorry, she isn't here now.",
-    "Yes, I'd love to come with you.",
-    "I'm watching it at home now."
+    "It finishes at 9 p.m., and the tickets are 100 liras.",
+    "It starts at 7 p.m., and it's a very funny film.",
+    "It takes two hours, and the tickets are 100 liras."
    ],
    "cevap": "A",
-   "ilke": "İki soruya iki bilgi.",
-   "veri": "Saat + fiyat.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "İki bilgi soran kişiye iki bilgi içeren yanıt verilir.",
+   "veri": "Defne filmin saatini ve bilet fiyatını soruyor.",
+   "sonuc": "Saat ve fiyatı birlikte veren yanıt A'dır.",
    "celdiriciler": {
-    "B": "Kişi sorulmuyor.",
-    "C": "Davet değil.",
-    "D": "Sinema görevlisi."
+    "B": "Başlama saatini soran 'start' fiilini 'finish' ile karıştırır.",
+    "C": "İlk soruyu yanıtlar, fiyat sorusunu atlar.",
+    "D": "Başlama saati yerine filmin süresini verir."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/07.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T07.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Defne sinemayı arıyor.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -270,22 +274,22 @@
    "kok_tipi": "olumlu",
    "kok": "While Can was ordering a pizza by phone, his little brother wrote the call on a card, but one line is missing.\n\n**What does Can say in step 3 on the card?**",
    "secenekler": [
-    "Where do you live?",
+    "I'd like to book a table for two, please.",
     "I'd like to order a large pizza, please.",
-    "Can I speak to the chef?",
-    "Bye, see you later."
+    "I'd like to speak to the manager, please.",
+    "I'd like to know your address, please."
    ],
    "cevap": "B",
-   "ilke": "Akış tamamlama.",
-   "veri": "Sipariş → adres sorusu.",
-   "sonuc": "Sipariş cümlesi.",
+   "ilke": "Eksik satır, önceki soruya yanıt vermeli ve sonraki yanıta uymalıdır.",
+   "veri": "2: 'How can I help you?' 4: 'Sure. What's your address?'",
+   "sonuc": "Garsonun adres istemesi için Can sipariş vermiş olmalıdır.",
    "celdiriciler": {
-    "A": "Adresi garson soruyor.",
-    "C": "Yanıtla uyuşmuyor.",
-    "D": "Konuşma devam ediyor."
+    "A": "Sipariş ile rezervasyonu karıştırır; masa için adres sorulmaz.",
+    "C": "'Sure' yanıtına uyar ama ardından adres sorulmasını açıklamaz.",
+    "D": "Adresi soranın garson olduğunu görmez, rolleri değiştirir."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "belge",
@@ -293,7 +297,8 @@
     "tarif": "Pizza siparişi kartı: 1 Can, 2 garson, 3 Can (boş), 4 garson 'adresiniz?'.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -314,16 +319,17 @@
     "Who's calling, please? — Yes, I'm calling you."
    ],
    "cevap": "D",
-   "ilke": "'Who's calling?' isim ister.",
-   "veri": "Yanıt isim değil.",
-   "sonuc": "Uyumsuz çift.",
+   "ilke": "Soru ile yanıt aynı bilgi türünü taşımalıdır.",
+   "veri": "'Who's calling?' bir isim ister; verilen yanıt isim söylemiyor.",
+   "sonuc": "Uyumsuz çift D'dir; doğru yanıt 'It's Ece.' gibi olmalıdır.",
    "celdiriciler": {
-    "A": "Uygun.",
-    "B": "Uygun.",
-    "C": "Uygun."
+    "A": "'Yes, please' ile başlayan yanıtın mesaj bıraktığını görmez.",
+    "B": "'Out' sözcüğünün 'evde değil' anlamına geldiğini bilmez.",
+    "C": "Soruya soruyla karşılık verilemeyeceğini sanır; konuşan sesini denetliyor."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -336,32 +342,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On a Sunday morning, Can calls his grandfather in the village. Grandpa's answer is missing in the pictures.\n\n**What is Grandpa's best answer in the phone call?**",
+   "kok": "On a Sunday morning, Can calls his grandfather in the village:\nCan: Hi Grandpa! How are you?\nGrandpa: I've been in bed with a cold since Friday, but I feel better today.\nCan: ______\nGrandpa: Thank you, dear. Your aunt is here, so I've got everything.\n\n**Which sentence completes the phone call?**",
    "secenekler": [
-    "I'm fine, thanks. And you?",
-    "It's 0532 456 78 90.",
-    "Hold on, please.",
-    "Sorry, wrong number."
+    "I'm glad to hear that. Do you need any help?",
+    "Congratulations! You must be very proud.",
+    "I'm sorry to hear that. Can I speak to my aunt?",
+    "That's a pity. Are you coming to us on Friday?"
    ],
    "cevap": "A",
-   "ilke": "Hal hatır sorusuna yanıt.",
-   "veri": "'How are you?'",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Yanıt, hem önceki habere hem de kendisinden sonra gelen cümleye uymalıdır.",
+   "veri": "Haber: iyileşiyor. Sonraki cümle: 'I've got everything' → yardım sorulmuş.",
+   "sonuc": "Sevindiğini söyleyip yardım öneren cümle A'dır.",
    "celdiriciler": {
-    "B": "Numara sorulmadı.",
-    "C": "Hal soruldu.",
-    "D": "Torunu arıyor."
+    "B": "'Better' sözcüğünü başarı sanır; kutlanacak bir olay yok.",
+    "C": "Hastalığa üzülür; dedenin teşekkürü ve yanıtı bu soruya uymaz.",
+    "D": "'Friday' sözcüğünü gelecek bir plan sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/10.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Can odasında; dede köyde.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "hastalıktan kalkan dede"
   },
   {
    "no": 11,
@@ -382,16 +384,16 @@
     "Yes, we're open. What would you like to order this morning?"
    ],
    "cevap": "C",
-   "ilke": "Bilgiye göre olası yanıt.",
-   "veri": "11 a.m.–11 p.m., her gün.",
-   "sonuc": "Kapalı yanıtı.",
+   "ilke": "Karşılaşılacak yanıt, aranan saat ile çalışma saatleri karşılaştırılarak kestirilir.",
+   "veri": "Pazartesi 10.00'da arıyor; dükkân her gün 11.00–23.00 açık.",
+   "sonuc": "Dükkân henüz açılmamıştır; saat 11'de aramaları istenir.",
    "celdiriciler": {
-    "A": "Kapalı.",
-    "B": "Pazartesi açık.",
-    "D": "Saat 11'de açılıyor."
+    "A": "Siparişin verildiğini varsayar; Kerem daha yeni arıyor.",
+    "B": "Kapalı olduğunu bulur, 'Open every day' bilgisini atlar.",
+    "D": "Sabah olduğu için açık sanır; açılış saatini okumaz."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/11.png",
    "cizim": {
     "tur": "belge",
@@ -399,7 +401,8 @@
     "tarif": "Pizza dükkânı panosu: her gün 11.00–23.00 açık.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -412,32 +415,35 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif is planning a party. She calls her friends and writes their answers in a table (✓ = can bring, ✗ = can't bring). Then she calls Can again:\n<i>Elif:</i> Can, can you bring a present and a cake?\n\n**What does Can answer, according to the table?**",
+   "kok": "The dentist's secretary calls Elif: \"The dentist is free on Tuesday, Wednesday and Thursday at four. Can you come on Tuesday?\" Elif looks at her planner.\n\n**What is the best answer for Elif?**",
    "secenekler": [
-    "I can bring a cake, but I can't bring a present.",
-    "I can bring a present, but I can't bring a cake.",
-    "I can bring both of them.",
-    "I can't bring anything."
+    "Yes, that's fine. I'll be there on Tuesday.",
+    "I'm afraid I can't on Tuesday. Is Wednesday OK?",
+    "I'm afraid I can't on Tuesday. Is Thursday OK?",
+    "I'm afraid I can't on Wednesday. Is Tuesday OK?"
    ],
    "cevap": "B",
-   "ilke": "Tablodan yanıt kurma.",
-   "veri": "Can: hediye ✓, kek ✗, pizza ✓.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Uygun yanıt, iki takvimde de boş olan günü önermelidir.",
+   "veri": "Saat 4: salı gitar dersi, çarşamba boş, perşembe voleybol maçı.",
+   "sonuc": "Elif salıyı reddedip çarşambayı önermelidir.",
    "celdiriciler": {
-    "A": "Ters.",
-    "C": "Kek ✗.",
-    "D": "Hediye ✓."
+    "A": "Önerilen günü kabul eder, salı günkü gitar dersini görmez.",
+    "C": "Salıyı eler, perşembe günkü maçı gözden kaçırır.",
+    "D": "Ajandadaki boş gün ile dolu günü ters okur."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
     "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Adlı parti tablosu: Can hediye+pizza; Emre kek+pizza; Defne hediye+kek.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Elif'in hangi gün boş olduğu yalnız ajandadadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "dişçi randevusu ve ajanda",
+   "gorsel_islev": "Elif'in hangi gün boş olduğu yalnız ajandadadır."
   },
   {
    "no": 13,
@@ -450,24 +456,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mrs. Ay wrote down a phone call at a clinic for an English lesson, but the lines got mixed up:\nI. Sure. Is 4 p.m. OK?\nII. Hello, Dr. Ay's clinic.\nIII. Yes, that's fine. Thank you.\nIV. Hi, I'd like to make an appointment for tomorrow.\n\n**Which is the correct order of the lines?**",
+   "kok": "Mrs. Ay calls a clinic and leaves her phone number:\nMrs. Ay: My number is 0555 041 72 36.\nSecretary: Let me repeat it. 0555 041 72 63. Is that right?\n\n**What should Mrs. Ay say?**",
    "secenekler": [
-    "IV – II – I – III",
-    "II – I – IV – III",
-    "II – IV – I – III",
-    "II – IV – III – I"
+    "Yes, that's right. Thank you for your help.",
+    "No, sorry. The last two numbers are six three.",
+    "No, sorry. The last two numbers are three six.",
+    "No, sorry. It starts with zero five four five."
    ],
    "cevap": "C",
-   "ilke": "Randevu görüşmesi akışı.",
-   "veri": "Açılış → istek → öneri → kabul.",
-   "sonuc": "II – IV – I – III.",
+   "ilke": "Tekrarlanan bilgi, asıl bilgiyle parça parça karşılaştırılır.",
+   "veri": "Doğrusu …72 36; sekreter …72 63 diyor.",
+   "sonuc": "Son iki rakam 'three six' olarak düzeltilmelidir.",
    "celdiriciler": {
-    "A": "Önce açan konuşur.",
-    "B": "Saat istekten sonra.",
-    "D": "Teşekkür saatten sonra."
+    "A": "İki numarayı basamak basamak karşılaştırmaz, sondaki değişikliği kaçırır.",
+    "B": "Hatayı bulur ama sekreterin yanlış yazdığı sayıyı yineler.",
+    "D": "Yanlış olmayan baştaki rakamları düzeltmeye kalkar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "telefon numarası doğrulama",
+   "gorsel": null
   },
   {
    "no": 14,
@@ -482,30 +492,31 @@
    "kok_tipi": "olumlu",
    "kok": "From the park, Ali calls Defne, who is studying in the library. Ali's question is missing in the pictures.\n\n**Which question completes the phone call?**",
    "secenekler": [
-    "Hi Defne! Where were you born?",
-    "Hi Defne! Who's calling?",
-    "Hi Defne! How old are you?",
+    "Hi Defne! Where are you going?",
+    "Hi Defne! What do you study?",
+    "Hi Defne! How was the exam?",
     "Hi Defne! What are you doing?"
    ],
    "cevap": "D",
-   "ilke": "Yanıttan soruya.",
-   "veri": "'I'm studying…' → What are you doing?",
-   "sonuc": "Doğru soru.",
+   "ilke": "Yanıttaki zaman kipi ve bilgi, sorunun ne olduğunu gösterir.",
+   "veri": "Yanıt: 'I'm studying for the maths exam.' (şu an yapılan iş).",
+   "sonuc": "Soru 'What are you doing?' olmalıdır.",
    "celdiriciler": {
-    "A": "Yanıtla uyumsuz.",
-    "B": "Arayan sormaz.",
-    "C": "Yanıtla uyumsuz."
+    "A": "Şimdiki zamanı bulur, yanıtın yer bildirmediğini atlar.",
+    "B": "'Studying' sözcüğüne bakar; soru genel, yanıt şu anla ilgilidir.",
+    "C": "'Exam' sözcüğüne takılır; sınav daha yapılmamış."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/14.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T14.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Ali parkta, Defne kütüphanede.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Defne'nin yanıtı yalnız görüşmenin ikinci resmindedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Defne'nin yanıtı yalnız görüşmenin ikinci resmindedir."
   },
   {
    "no": 15,
@@ -518,32 +529,33 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre's class made a pie chart of why they make phone calls (boy = friends, book = homework, woman = family). His teacher calls him and asks: \"Why do most students in your class make phone calls?\"\n\n**Which answer is correct according to the chart?**",
+   "kok": "Emre's class made a pie chart of why they make phone calls. His teacher calls him and asks: \"Why do most students in your class make phone calls?\"\n\n**Which answer is correct according to the chart?**",
    "secenekler": [
     "Most of them call to ask about homework.",
     "Most of them call to chat with their friends.",
-    "Most of them call their family members.",
-    "Nobody in the class makes phone calls."
+    "Most of them call to talk to their families.",
+    "Half of them call to ask about homework."
    ],
    "cevap": "B",
-   "ilke": "Grafiğe dayalı yanıt.",
-   "veri": "Sohbet 50, ödev 30, aile 20.",
-   "sonuc": "Sohbet.",
+   "ilke": "'Most students' en büyük dilime karşılık gelir.",
+   "veri": "Arkadaş %55, ödev %30, aile %15; yarıdan çoğu arkadaşıyla konuşuyor.",
+   "sonuc": "Öğrencilerin çoğu arkadaşlarıyla konuşmak için arıyor.",
    "celdiriciler": {
-    "A": "30%.",
-    "C": "20%.",
-    "D": "Grafikle çelişir."
+    "A": "İkinci büyük dilimi (%30) en büyük sanır.",
+    "C": "En küçük dilimin (%15) rengini yanlış okur.",
+    "D": "Yarıya yakın dilimi bulur, onu ödev rengiyle eşler."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
     "tur": "grafik",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Arama nedenleri pasta: arkadaş 50, ödev 30, aile 20.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Arama nedenlerinin oranı yalnız daire grafiğindedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Arama nedenlerinin oranı yalnız daire grafiğindedir."
   },
   {
    "no": 16,
@@ -559,29 +571,30 @@
    "kok": "Looking for a book, Zeynep phones the library, and the librarian's answer is missing in the pictures.\n\n**Which answer completes the phone call?**",
    "secenekler": [
     "Yes, we do. You can borrow it for two weeks.",
-    "Yes, she does. Hold on, please.",
-    "No, I don't like reading.",
-    "It's on Monday at 5 p.m."
+    "Yes, she does. You can call her in two weeks.",
+    "Yes, we are. You can come before 6 p.m.",
+    "Yes, I did. I read it two weeks ago."
    ],
    "cevap": "A",
-   "ilke": "'Do you have…?' → Yes, we do.",
-   "veri": "Kitap sorusu.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "'Do you have…?' sorusuna kütüphane adına 'we' ile yanıt verilir.",
+   "veri": "Zeynep bir kitap soruyor; görevli hem yanıtlıyor hem ödünç süresini söylüyor.",
+   "sonuc": "Uygun yanıt 'Yes, we do. You can borrow it for two weeks.' cümlesidir.",
    "celdiriciler": {
-    "B": "Kişi sorulmadı.",
-    "C": "Görevli yanıtı değil.",
-    "D": "Soru kitap."
+    "B": "'The Little Prince' adını bir kişi sanır.",
+    "C": "Soruyu 'Are you open?' diye duyar; yardımcı fiile bakmaz.",
+    "D": "Soruyu görevlinin kitabı okuyup okumadığı sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/16.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T16.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Zeynep kütüphaneyi arıyor.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Zeynep'in sorusu yalnız görüşmenin ilk resmindedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Zeynep'in sorusu yalnız görüşmenin ilk resmindedir."
   },
   {
    "no": 17,
@@ -589,29 +602,33 @@
    "tip": "Kibar istek",
    "ogrenme_ciktisi": "E8.4.SI1 Students will be able to make a simple phone call asking and responding to questions.",
    "beceri": "kibar istek",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece calls Mr. Ateş's office because she wants to talk to him about a school project.\n\n**Which is the most polite way to ask?**",
+   "kok": "Ece calls Mr. Ateş's office about a school project:\nEce: Hello. Could I speak to Mr. Ateş, please?\nSecretary: He's on another line at the moment.\nEce has plenty of time, and she doesn't want to call again.\n\n**What should Ece say?**",
    "secenekler": [
-    "Give me Mr. Ateş now!",
-    "Mr. Ateş. Where?",
-    "I want Mr. Ateş.",
-    "Could I speak to Mr. Ateş, please?"
+    "That's OK. Can I call him back tomorrow?",
+    "I'm sorry. I've got the wrong number.",
+    "I'm sorry. When will he be in the office?",
+    "That's OK. Can I hold for a few minutes?"
    ],
    "cevap": "D",
-   "ilke": "Could I… please?",
-   "veri": "Kibarlık.",
-   "sonuc": "Doğru seçenek.",
+   "ilke": "'On another line' kişinin o anda başka bir telefonla konuştuğunu bildirir.",
+   "veri": "Müdür ofiste ama meşgul; Ece beklemek istiyor, yeniden aramak istemiyor.",
+   "sonuc": "Ece hatta bekleyip bekleyemeyeceğini sormalıdır.",
    "celdiriciler": {
-    "A": "Kaba.",
-    "B": "Eksik/kaba.",
-    "C": "Kibar değil."
+    "A": "Kibar yanıtı bulur, Ece'nin yeniden aramak istemediğini atlar.",
+    "B": "'Another line' ifadesini yanlış hatta düştüğü anlamında okur.",
+    "C": "Başka hatta konuşan müdürün ofis dışında olduğunu sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "meşgul müdür",
+   "gorsel": null
   },
   {
    "no": 18,
@@ -624,32 +641,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mrs. Arslan makes a phone call in the morning:\n\"Hello. I'd like to make an appointment with the doctor for my son. He has a terrible toothache.\"\n\n**Which of the places A–D is she calling?**",
+   "kok": "Can hears only his mother's side of a phone call:\n\"Hello. It's the washing machine again. … Yes, it makes a terrible noise, and it doesn't take any water. … No, you repaired it last month. … Tomorrow after five is fine. … Thank you.\"\n\n**Who is Can's mother talking to?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "a cleaning company",
+    "a noisy neighbour",
+    "a repair service",
+    "an electronics shop"
    ],
    "cevap": "C",
-   "ilke": "Doktor + randevu → hastane/klinik.",
-   "veri": "Diş ağrısı.",
-   "sonuc": "Hastane (C).",
+   "ilke": "Duyulmayan kişinin kim olduğu, duyulan yanıtlardaki ipuçlarından geriye gidilerek bulunur.",
+   "veri": "'It's the washing machine again', 'you repaired it last month', gelme saati.",
+   "sonuc": "Karşıdaki kişi onarım servisidir.",
    "celdiriciler": {
-    "A": "Market randevu vermez.",
-    "B": "Kütüphane ilgisiz.",
-    "D": "Okul ilgisiz."
+    "A": "'Washing' sözcüğünden temizlik şirketini çıkarır.",
+    "B": "'Terrible noise' ifadesini komşu şikâyeti sanır; ses makineden geliyor.",
+    "D": "Yeni makine alınacağını düşünür; 'you repaired it' ipucunu atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/18.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 mekân: market, kütüphane, hastane, sınıf.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "tek taraflı duyulan konuşma"
   },
   {
    "no": 19,
@@ -662,24 +675,25 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem has a piano lesson tomorrow, but Yusuf calls him with an invitation: \"Can you come to my house tomorrow? We can play computer games.\"\n\n**Which is the best answer for Kerem?**",
+   "kok": "Kerem has a piano lesson at ten tomorrow morning, but Yusuf calls him with an invitation: \"Can you come to my house at ten tomorrow morning? We can play computer games.\"\n\n**Which is the best answer for Kerem?**",
    "secenekler": [
-    "I'd love to, but I have a piano lesson tomorrow. How about Sunday?",
-    "Yes, of course! I'll come to your house tomorrow at ten.",
-    "I don't like you, so I won't come.",
-    "Hold on, please. Who's calling?"
+    "I'd love to, but I have a piano lesson then. How about Sunday afternoon?",
+    "I'd love to. I have a piano lesson then, but I can come at ten.",
+    "I'm sorry, but I don't like computer games. How about Sunday afternoon?",
+    "I'm sorry, but you have a piano lesson then. How about Sunday afternoon?"
    ],
    "cevap": "A",
-   "ilke": "Kibar ret + gerekçe + öneri.",
-   "veri": "Piyano dersi.",
-   "sonuc": "Doğru yanıt.",
+   "ilke": "Kibar ret üç parçadan oluşur: isteklilik, gerekçe, yeni öneri.",
+   "veri": "Kerem'in yarın saat onda piyano dersi var; Yusuf da yarın saat on için çağırıyor.",
+   "sonuc": "Üç parçayı da taşıyan yanıt A'dır.",
    "celdiriciler": {
-    "B": "Dersi var.",
-    "C": "Kaba.",
-    "D": "Yusuf kendini tanıttı."
+    "B": "Dersin de saat onda olduğunu ve iki işin çakıştığını hesaba katmaz.",
+    "C": "Reddetme kalıbını bulur, gerçek gerekçe yerine başka bir neden yazar.",
+    "D": "Dersi olan kişinin Yusuf olduğunu söyler, kişileri karıştırır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -694,22 +708,22 @@
    "kok_tipi": "olumlu",
    "kok": "Emre and Can are talking on the phone, but Emre has to end the call. Can's answer is missing in the pictures.\n\n**Which sentence completes the phone call?**",
    "secenekler": [
-    "Hello! Who's calling, please?",
+    "OK. Hold on. I'll get her for you.",
     "OK. Talk to you later. Bye!",
-    "Can I speak to Emre, please?",
-    "Speak up, please!"
+    "Sorry, she isn't here. Bye!",
+    "Hi! Thanks for calling me back."
    ],
    "cevap": "B",
-   "ilke": "Kapanış ifadesi.",
-   "veri": "Emre gitmesi gerektiğini söylüyor.",
-   "sonuc": "Kapanış.",
+   "ilke": "Karşıdaki kapatmak istediğinde anlayışla karşılanıp veda edilir.",
+   "veri": "Emre: 'I have to go now. My mum is calling me.'",
+   "sonuc": "Can'ın yanıtı 'OK. Talk to you later. Bye!' olmalıdır.",
    "celdiriciler": {
-    "A": "Açılış ifadesi.",
-    "C": "Zaten konuşuyor.",
-    "D": "Ses sorunu yok."
+    "A": "'My mum is calling' ifadesini annenin telefonda olduğu diye anlar.",
+    "C": "Emre'nin annesini aradığını sanır.",
+    "D": "'Calling' sözcüğüne bakıp görüşmenin başladığını düşünür."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/20.png",
    "cizim": {
     "tur": "resim",
@@ -717,7 +731,8 @@
     "tarif": "Emre salonda, Can parkta.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   }
  ]
 }

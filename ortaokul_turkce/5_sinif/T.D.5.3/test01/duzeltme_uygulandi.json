@@ -1,0 +1,648 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "pazar arabası",
+   "kok": "Buket, dinleyeceği sesli öykünün tanıtım sayfasını okumuştur.\n\n<b>Buket, öykünün içeriğiyle ilgili hangi tahminde bulunabilir?</b>",
+   "dogru": "Yokuştan kaçan bir tekerin başından geçenler anlatılacaktır.",
+   "yanlis": {
+    "Pazar arabalarının fabrikada nasıl üretildiği öğretilecektir.": "Başlıktaki arabaya bakıp bilgi veren bir yayın düşünür; sayfada türün öykü olduğu yazar.",
+    "Pazardan alışveriş yapmanın yararları tek tek sıralanacaktır.": "Pazar sözüne takılır; ilk cümlede alışverişten değil, kaçan tekerden söz edilmektedir.",
+    "Bir yarış arabasının kazandığı büyük kupa anlatılacaktır.": "Teker ve yokuştan hız düşünür; araba bir pazar arabasıdır, yarıştan söz edilmez."
+   },
+   "ilke": "İçerik tahmini; başlık, tür ve ilk cümle gibi ipuçları birleştirilerek yapılır.",
+   "sonuc": "Başlık bir tekerin kaçtığını söyler. Tür öyküdür, ilk cümlede teker yokuştan tek başına yuvarlanır. Bu üç ipucu, tekerin başından geçen olayların anlatılacağını düşündürür.",
+   "belge": {
+    "tur": "web",
+    "adres": "seslioyku.example",
+    "baslik": "Kaçak Teker",
+    "metin": [
+     "<b>Tür:</b> Öykü · <b>Süre:</b> 8 dakika",
+     "<b>İlk cümle:</b> “Pazar arabasının sol tekeri, o sabah yokuştan aşağı tek başına yuvarlanmaya karar verdi.”"
+    ]
+   },
+   "gorsel_islev": "Başlık, tür ve ilk cümle yalnız tanıtım sayfasındadır."
+  },
+  {
+   "no": 2,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "yaşlı çınar",
+   "kok": "Bu kare, izlenecek bir filmin tanıtımından alınmıştır.\n\n<b>Kareye göre filmde en çok hangisinin anlatılması beklenir?</b>",
+   "dogru": "Mahallelinin çınarı kesilmekten kurtarma çabası",
+   "yanlis": {
+    "Çocukların çınarın çevresinde oynadığı bir oyun": "El ele tutuşmayı oyun sanır; yüzler kaygılıdır, arkada iş makinesi beklemektedir.",
+    "Fırtınada devrilen bir ağacın kaldırılması": "İş makinesine bakar; çınar ayaktadır, devrilmiş bir ağaç görünmez.",
+    "Meydana dikilen genç bir fidanın büyümesi": "Ağacı görmekle yetinir; gövde çok kalındır, bu ağaç genç bir fidan olamaz."
+   },
+   "ilke": "Görüntüden tahmin yapılırken kişilerin yüzü, duruşu ve çevredeki nesneler birlikte yorumlanır.",
+   "sonuc": "Çınarın gövdesinde kırmızı bir işaret, arkasında iş makinesi vardır. İnsanlar el ele verip ağacın önünde durmaktadır, yüzleri kararlı ve kaygılıdır. Bu ayrıntılar ağacın korunmaya çalışıldığını gösterir.",
+   "istem": "Cinematic film still in a town square: a gigantic old plane tree with a big red painted X on its trunk. In front of it an elderly woman, a middle-aged man and four children hold hands forming a protective line around the trunk, with worried but determined faces. Behind the tree a yellow excavator waits with its arm raised, a worker in an orange vest stands beside it scratching his head. Cloudy sky. No text, no banners, no police.",
+   "gorsel_islev": "Çınarın tehlikede olduğu yalnız kareden anlaşılır."
+  },
+  {
+   "no": 3,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "kâğıt gemi",
+   "kok": "“On Parmak” adlı programın sunucusu yayını şöyle açar: “Bugün masada makas yok, yapıştırıcı yok. Bir kâğıdımız, bir de su dolu leğenimiz var.”\n\n<b>Bu sözlere göre programda ne yapılması beklenir?</b>",
+   "dogru": "Kâğıdın katlanarak suda yüzen bir gemiye dönüştürülmesi",
+   "yanlis": {
+    "Renkli kâğıtların kesilip bir tabloya yapıştırılması": "Kâğıt işini genel olarak düşünür; sunucu makas ve yapıştırıcı olmadığını söylemiştir.",
+    "Eski kâğıtların suda eritilip yeniden kâğıt yapılması": "Su ile kâğıdı birleştirir; programda yalnız bir kâğıt ve “on parmak” kullanılacaktır.",
+    "On parmakla bilgisayarda hızlı yazmanın öğretilmesi": "Yalnız programın adına bakar; masada bilgisayar değil, kâğıt ve leğen vardır."
+   },
+   "ilke": "Tahmin, konuşmacının var dediği ve yok dediği şeylere birlikte uymalıdır.",
+   "sonuc": "Makas ve yapıştırıcı yoksa kâğıt ancak elle katlanır. Su dolu leğen, yapılan şeyin yüzdürüleceğini düşündürür. Bu ipuçları kâğıttan bir gemiye götürür."
+  },
+  {
+   "no": 4,
+   "karar": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "sincap",
+   "kok": "Bir belgeselin bölüm adları yayın akışında verilmiş, son bölümün adı gizlenmiştir.\n\n<b>Son bölümün adı hangisi olabilir?</b>",
+   "dogru": "Depolar Açılıyor",
+   "yanlis": {
+    "Yaz Uykusu": "Dinlenme bölümünü sona yerleştirir; bölümler sonbahardan kışa ilerlemekte, yaz geride kalmaktadır.",
+    "Meşenin Çiçekleri": "Palamudun ağacını düşünür; çiçeklenme palamut toplanmadan çok önce olur.",
+    "Palamutlar Olgunlaşırken": "Palamut sözcüğüne bakar; bu ad ilk bölümden önce gelecek bir olayı bildirir."
+   },
+   "ilke": "Sıradaki içerik, önceki bölümlerin zaman ve olay sırası izlenerek tahmin edilir.",
+   "sonuc": "Sincap önce palamut toplar, sonra gizli yerlere saklar, ardından kar yağar. Karda yiyecek azalınca sakladıklarını çıkarması beklenir. “Depolar Açılıyor” bu sırayı tamamlar.",
+   "belge": {
+    "tur": "akis",
+    "baslik": "Sincabın Yılı",
+    "adimlar": [
+     [
+      "1. bölüm:",
+      "Palamut Avı"
+     ],
+     [
+      "2. bölüm:",
+      "Gizli Depolar"
+     ],
+     [
+      "3. bölüm:",
+      "İlk Kar"
+     ],
+     [
+      "4. bölüm:",
+      "?"
+     ]
+    ]
+   },
+   "gorsel_islev": "Bölüm adları ve sırası yalnız akıştadır."
+  },
+  {
+   "no": 5,
+   "karar": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "asansörde kalma",
+   "kok": "Bir radyo tiyatrosu <u>yalnız seslerle</u> başlamaktadır. İlk otuz saniyede duyulan sesler tabloda sıralanmıştır.\n\n<b>Bu seslere göre oyunun başında ne olmuş olabilir?</b>",
+   "dogru": "Asansör iki kat arasında durmuştur.",
+   "yanlis": {
+    "Bir otomobil benzini bitince yolda kalmıştır.": "Motor sesine takılır; çift kanatlı kapı ve düğme sesleri otomobile uymaz.",
+    "Bir evin kapısı içeriden kilitlenmiştir.": "Kapı ve “Kimse var mı?” sözünü birleştirir; motor uğultusu ile sarsıntıyı açıklayamaz.",
+    "Yolcular uçağın kalkmasını beklemektedir.": "Uğultu ve kemer düşünür; birden susan motor ile alarm zili kalkışı anlatmaz."
+   },
+   "ilke": "Seslerden tahmin yapılırken bütün sesleri birlikte açıklayan durum aranır.",
+   "sonuc": "Kapı kapanmış, motor uğuldamış, sarsıntıyla susmuş ve düğmelere art arda basılmıştır. Sonra alarm zili çalmıştır. Bütün sesleri birden açıklayan olay, asansörün durmasıdır.",
+   "belge": {
+    "tur": "tablo",
+    "baslik": "İlk otuz saniye",
+    "basliklar": [
+     "Saniye",
+     "Duyulan ses"
+    ],
+    "satirlar": [
+     [
+      "1–4",
+      "Çift kanatlı kapının kayarak kapanması"
+     ],
+     [
+      "5–12",
+      "Hafif bir motor uğultusu"
+     ],
+     [
+      "13",
+      "Sarsıntı ve sessizlik"
+     ],
+     [
+      "14–20",
+      "Art arda basılan düğmeler"
+     ],
+     [
+      "21–30",
+      "Alarm zili, “Kimse var mı?” sesi"
+     ]
+    ]
+   },
+   "gorsel_islev": "Seslerin sırası yalnız tablodadır."
+  },
+  {
+   "no": 6,
+   "karar": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "hamur yoğurma",
+   "kok": "“Hamur Uyanıyor: Mayanın Gizli Yolculuğu” adlı videoyu izlemeden önce dört kişi, başlıktaki sözlere bakarak tahminini yazmıştır.\n\n<b>Kimin tahmini, dayandığı sözle <u>desteklenmemektedir</u>?</b>",
+   "secenekler": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Uyanmayı yalnız insana özgü sanır; başlıkta hamurun kabarması uyanmaya benzetilmiş olabilir.",
+    "B": "Mayanın tanıtılmasını ayrıntı sayar; mayanın adı başlıkta açıkça geçmektedir.",
+    "C": "“Yolculuk” sözünü gerçek bir gezi sanır; söz, gözle görülmeyen değişimi anlatabilir."
+   },
+   "ilke": "Her tahmin, dayandığı ipucunun gerçekten düşündürdüğü bir içerik olmalıdır.",
+   "sonuc": "İlk üç tahmin başlıktaki uyanma, maya ve gizli yolculuk sözleriyle uyumludur. “Hamur” sözcüğü ise ekmeğin satış fiyatı hakkında bir ipucu vermez. Bu yüzden dördüncü tahmin desteksizdir.",
+   "belge": {
+    "tur": "yorum",
+    "baslik": "Sizce videoda ne var?",
+    "yorumlar": [
+     [
+      "Çiğdem",
+      "“Uyanıyor” dendiğine göre hamurun kabarması gösterilir."
+     ],
+     [
+      "Serkan",
+      "“Maya” dendiğine göre mayanın ne işe yaradığı anlatılır."
+     ],
+     [
+      "Meltem",
+      "“Gizli yolculuk” dendiğine göre hamurun içindeki değişim anlatılır."
+     ],
+     [
+      "Volkan",
+      "“Hamur” dendiğine göre ekmek fiyatları karşılaştırılır."
+     ]
+    ]
+   },
+   "gorsel_islev": "Tahminler ve dayanakları yalnız yorumlardadır."
+  },
+  {
+   "no": 7,
+   "karar": "yenile",
+   "kurgu": "KG12",
+   "baglam_alani": "fener alayı",
+   "kok": "Afiş, bir belgesel gösterimini duyurmaktadır.\n\n<b>Afişe göre belgeselde hangisinin bulunması beklenir?</b>",
+   "dogru": "Eski alaylara katılmış kişilerin anıları",
+   "yanlis": {
+    "Nehirlerdeki suyun azalmasının nedenleri": "“Nehir” sözünü gerçek anlamıyla alır; başlıkta sokaktan akan fenerler nehre benzetilmiştir.",
+    "Gelecek yılki alayın ayrıntılı programı": "Alayla ilgili her bilginin verileceğini sanır; afiş geçmiş doksan yılı anlatmaktadır.",
+    "Fener satan dükkânların adres listesi": "Fenerin eşya olmasına bakar; belgesel bir satış tanıtımı değil, bir öyküdür."
+   },
+   "ilke": "Başlıktaki benzetme gerçek anlamıyla alınmaz; alt başlık ve görsel bilgilerle birlikte yorumlanır.",
+   "sonuc": "“Işıktan Nehir” sokakta ilerleyen fenerleri anlatır. Alt başlıkta doksan yıllık öykü, satırlarda tanıklar ve eski fotoğraflar vardır. Bu yüzden geçmiş alaylara katılanların anıları beklenir.",
+   "belge": {
+    "tur": "afis",
+    "baslik": "IŞIKTAN NEHİR",
+    "alt": "Fener alayımızın doksan yıllık öyküsü",
+    "satirlar": [
+     "Yaşayan tanıklar",
+     "Sandıklardan çıkan fotoğraflar"
+    ],
+    "dip": "Belgesel gösterimi · Halkevi"
+   },
+   "gorsel_islev": "Belgeselle ilgili ipuçları yalnız afiştedir."
+  },
+  {
+   "no": 8,
+   "karar": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "yağmurluk",
+   "kok": "Radyoda “Sarı Yağmurluk” adlı bir öykü okunacaktır. Kadir önce, “Yağmurda okula giden bir çocuğun öyküsüdür.” diye düşünmüş; sonra sunucuyu dinleyince tahminini <u>değiştirmiştir</u>.\n\n<b>Kadir'in yeni tahmini hangisi olabilir?</b>",
+   "dogru": "Yıllar önce fenerde yaşamış birinin öyküsü anlatılacak.",
+   "yanlis": {
+    "Yağmurda ıslanan bir çocuğun okul yolu anlatılacak.": "İlk tahmini sürdürür; sunucunun fener ve otuz yıl bilgisini hesaba katmaz.",
+    "Yağmurluk diken bir terzinin bir günü anlatılacak.": "Yalnız yağmurluğa bakar; konuşmada dikilen değil, asılı duran bir yağmurluk vardır.",
+    "Deniz kıyısında yapılan neşeli bir tatil anlatılacak.": "Denizi tatille birleştirir; kimsenin dokunmadığı yağmurluk neşeli bir tatili düşündürmez."
+   },
+   "ilke": "Yeni bir ipucu gelince önceki tahmin gözden geçirilir ve ipuçlarının hepsine uyacak biçimde düzeltilir.",
+   "sonuc": "Sunucu, yağmurluğun otuz yıldır bir deniz fenerinin kapısında asılı olduğunu söyler. Kimsenin ona dokunmaması, sahibinin geçmişte kaldığını sezdirir. Yeni tahmin eskiden fenerde yaşamış birine yönelir.",
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Kadir",
+      "Yağmurluk, okul yolu… Konu belli!"
+     ],
+     [
+      "Sunucu",
+      "Bu yağmurluk otuz yıldır bir deniz fenerinin kapısında asılı."
+     ],
+     [
+      "Sunucu",
+      "Kimse ona dokunmaya kıyamıyor."
+     ],
+     [
+      "Kadir",
+      "Bir dakika, tahminimi değiştiriyorum."
+     ]
+    ]
+   },
+   "gorsel_islev": "Sunucunun verdiği yeni ipuçları yalnız görseldedir."
+  },
+  {
+   "no": 9,
+   "karar": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "köprü altı",
+   "kok": "“Köprünün Altındaki Kapı” filmini izlemeden önce dört öğrenci iki konuda tahminde bulunmuştur. Filmde kapıyı balıkçı bir kız bulmuş, kapı eski bir kütüphaneye açılmıştır.\n\n<b>Hangi öğrencinin <u>yalnız kişiyle ilgili</u> tahmini tutmuştur?</b>",
+   "secenekler": [
+    "Kuzey",
+    "Nehir",
+    "Tibet",
+    "Umay"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Bekçiyi köprüyle ilgili bulup doğru sayar; filmde kapıyı bekçi bulmamıştır.",
+    "B": "En başarılı tahmini seçer; Nehir hem kişiyi hem yeri bilmiştir, soru yalnız kişiyi sorar.",
+    "C": "Kütüphaneyi görünce seçer; Tibet yeri bilmiş ama kapıyı bir askerin bulacağını düşünmüştür."
+   },
+   "ilke": "Tahmin izledikten sonra parça parça denetlenir; bir bölümü tutup bir bölümü tutmayabilir.",
+   "sonuc": "Umay kapıyı balıkçı bir kızın bulacağını bilmiş ama bahçeye açılacağını söylemiştir. Nehir'in iki tahmini de, Tibet'in yalnız yer tahmini tutmuştur. Kuzey ise ikisini de bilememiştir.",
+   "belge": {
+    "tur": "tablo",
+    "baslik": "Film öncesi tahminler",
+    "basliklar": [
+     "Öğrenci",
+     "Kapıyı kim bulur?",
+     "Kapı nereye açılır?"
+    ],
+    "satirlar": [
+     [
+      "Kuzey",
+      "Bir bekçi",
+      "Su deposuna"
+     ],
+     [
+      "Nehir",
+      "Balıkçı bir kız",
+      "Eski bir kütüphaneye"
+     ],
+     [
+      "Tibet",
+      "Yaşlı bir asker",
+      "Eski bir kütüphaneye"
+     ],
+     [
+      "Umay",
+      "Balıkçı bir kız",
+      "Gizli bir bahçeye"
+     ]
+    ]
+   },
+   "gorsel_islev": "Öğrencilerin tahminleri yalnız tablodadır."
+  },
+  {
+   "no": 10,
+   "karar": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "çiftlik ziyareti",
+   "kok": "Bir çizgi film bu kareyle açılmaktadır.\n\n<b>Bu kareye göre filmden önceki gece ne olmuş olabilir?</b>",
+   "dogru": "Kümese bir tilki girmiştir.",
+   "yanlis": {
+    "Çiftçi kümesi temizlemiştir.": "Kapının açık olmasını temizliğe bağlar; kırık yumurta ve saçılan tüyler bunu desteklemez.",
+    "Tavuklar yeni bir kümese taşınmıştır.": "Tavukların görünmemesine bakar; izler ve kırık yumurta sakin bir taşınmayı göstermez.",
+    "Kümese su basmıştır.": "Dağınıklığı su baskınına bağlar; yer kurudur, toprakta belirgin pati izleri vardır."
+   },
+   "ilke": "Açılış karesindeki izler, görüntüden önce yaşanan olayı tahmin etmeye yardım eder.",
+   "sonuc": "Kapı aralıktır, yerde tüyler ve kırık bir yumurta vardır. Pati izleri kümesten ormana uzanmakta, çalının arasından kızıl bir kuyruk görünmektedir. İzlerin hepsi bir tilkiyi işaret eder.",
+   "istem": "Cartoon opening scene at dawn: a small wooden chicken coop in a farmyard, its door hanging half open. White feathers scattered on the ground, one broken egg by the door. A line of small paw prints in dry soil leads from the coop to bushes at the forest edge; the tip of a bushy orange-red tail with white end sticks out from the bushes. No chickens visible, no people, no text.",
+   "gorsel_islev": "Olayın izleri yalnız karede görülür."
+  },
+  {
+   "no": 11,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "telefon tamircisi",
+   "kok": "Yasemin, bilgileri bu kartta verilen bir programı dinleyecektir.\n\n<b>Karttaki bilgilerin <u>hepsine</u> uyan tahmin hangisidir?</b>",
+   "dogru": "Durmadan titreyen telefonlarla ilgili gülünç olaylar anlatılacak.",
+   "yanlis": {
+    "Depremde yapılması gerekenleri bir uzman ayrıntılarıyla anlatacak.": "Yalnız programın adına bakar; tür güldürüdür, konuk deprem uzmanı değil, tamircidir.",
+    "Telefonların nasıl onarıldığı bir ders gibi basamak basamak öğretilecek.": "Konuğun mesleğine bakar; kartta türün güldürü olduğu yazmaktadır.",
+    "Telefonsuz geçen eski günlerle ilgili hüzünlü anılar okunacak.": "Telefon konusunu tutturur ama türü atlar; hüzünlü anılar bir güldürü programına uymaz."
+   },
+   "ilke": "Tahmin yalnız başlığa değil, tür, konuk ve anahtar sözcükler gibi bütün ipuçlarına uymalıdır.",
+   "sonuc": "Ad deprem sözünü içerir ama cepte olduğu söylenir. Konuk telefon tamircisi, anahtar sözcükler titreşim ve bildirimdir; tür güldürüdür. Hepsine uyan içerik, titreyen telefonların gülünç olaylarıdır.",
+   "belge": {
+    "tur": "kunye",
+    "baslik": "Cebimdeki Deprem",
+    "alanlar": [
+     [
+      "Tür",
+      "Güldürü"
+     ],
+     [
+      "Konuk",
+      "Telefon tamircisi Şakir Usta"
+     ],
+     [
+      "Süre",
+      "25 dakika"
+     ],
+     [
+      "Anahtar sözler",
+      "titreşim, bildirim, sessiz mod"
+     ]
+    ]
+   },
+   "gorsel_islev": "Programın türü, konuğu ve anahtar sözleri yalnız karttadır."
+  },
+  {
+   "no": 12,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "film önerisi",
+   "kok": "Hazal, arkadaşının önerdiği filmi akşam izleyecektir.\n\n<b>Mesajlara göre Hazal filmle ilgili ne düşünebilir?</b>",
+   "dogru": "Bir köpekle sahibinin duygulu öyküsünü anlatıyor.",
+   "yanlis": {
+    "Köpeklerin nasıl eğitileceğini öğretiyor.": "Köpek sözüyle yetinir; bir eğitim filmi için mendil hazırlamaya gerek duyulmaz.",
+    "Köpeklerin yarıştığı eğlenceli bir gösteriyi sunuyor.": "Filmi eğlenceli sanır; “iki kez ağladım” sözü neşeli bir gösteriyi düşündürmez.",
+    "Evde kalan bir köpeğin yaptığı yaramazlıklara güldürüyor.": "Köpekli filmlerin komik olacağını düşünür; arkadaşı güldüğünü değil, ağladığını yazmıştır."
+   },
+   "ilke": "Bir filmi izleyen kişinin duygusunu anlatan sözler, filmin içeriği için ipucu verir.",
+   "sonuc": "Arkadaşı mendil hazırlamasını, iki kez ağladığını ve köpeğine sarılacağını yazmıştır. Ağlatan ve köpeğe sarılma isteği uyandıran film, bir köpekle insan arasındaki bağı anlatıyor olabilir.",
+   "belge": {
+    "tur": "mesaj",
+    "kisi": "Ceylin",
+    "mesajlar": [
+     [
+      "Ceylin",
+      "Bu akşam o filmi mutlaka izle!",
+      "18.10"
+     ],
+     [
+      "ben",
+      "Konusu ne?",
+      "18.11"
+     ],
+     [
+      "Ceylin",
+      "Söylemem. Mendil hazırla, ben iki kez ağladım.",
+      "18.12"
+     ],
+     [
+      "Ceylin",
+      "Bitince kendi köpeğine sımsıkı sarılacaksın.",
+      "18.12"
+     ]
+    ]
+   },
+   "gorsel_islev": "Filmle ilgili ipuçları yalnız mesajlardadır."
+  },
+  {
+   "no": 13,
+   "karar": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "film müziği",
+   "kok": "Bir dedektif filminde kahraman boş bir eve girerken müziğin yüksekliği grafikteki gibi değişmektedir.\n\n<b>Bu değişim, izleyiciye ne düşündürür?</b>",
+   "dogru": "Az sonra beklenmedik bir olay yaşanabilir.",
+   "yanlis": {
+    "Kahraman artık uykuya dalmış olabilir.": "Müziğin kısıldığını sanır; grafikte yükseklik her saniye artmaktadır.",
+    "Filmin sonuna gelinmiş, yazılar çıkıyor olabilir.": "Müziğin yükselmesini bitişe bağlar; kahraman eve daha yeni girmektedir.",
+    "Evde önemli hiçbir olay yaşanmayabilir.": "Evin boş olmasına bakar; giderek yükselen müzik, durumun değişeceğini sezdirir."
+   },
+   "ilke": "Film müziği de bir ipucudur; giderek yükselen müzik gerilimi artırır ve bir olayın habercisi olur.",
+   "sonuc": "Müzik 2'den 9'a kadar sürekli yükselmiştir. Sessiz ve boş bir evde yükselen müzik gerilim yaratır. İzleyici bu yüzden birazdan şaşırtıcı bir olay bekler.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "cizgi",
+    "baslik": "Müziğin yüksekliği (10 üzerinden)",
+    "etiketler": [
+     "1. sn",
+     "5. sn",
+     "10. sn",
+     "15. sn"
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       2,
+       3,
+       6,
+       9
+      ]
+     ]
+    ]
+   },
+   "uyaran": "grafik",
+   "gorsel_islev": "Müziğin değişimi yalnız grafiktedir."
+  },
+  {
+   "no": 14,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "tahmin denemesi",
+   "kok": "24 kişilik bir grup, aynı belgeselin konusunu üç kez tahmin etmiştir. Her denemede ipucu sayısı artırılmıştır.\n\n<b>Grafikten hangi sonuç çıkarılabilir?</b>",
+   "dogru": "İpucu arttıkça doğru tahmin yapanlar da artmıştır.",
+   "yanlis": {
+    "Yalnız başlığa bakanların çoğu doğru tahmin etmiştir.": "İlk sütunu yeterince büyük sanır; 24 kişiden 8'i, yani çoğunluktan azı doğru tahmin etmiştir.",
+    "Görsel eklenince doğru tahmin sayısı iki katına çıkmıştır.": "Artışı göz kararı değerlendirir; 8'in iki katı 16'dır, grafikte 15 vardır.",
+    "İlk cümleyi duymak, doğru tahmin sayısını azaltmıştır.": "Son iki sütunu ters okur; ilk cümle eklenince sayı 15'ten 21'e yükselmiştir."
+   },
+   "ilke": "Bir sonuç, grafikteki bütün değerlerle uyumluysa doğrudur.",
+   "sonuc": "Doğru tahmin yapanlar 8, 15 ve 21'dir. Her denemede yeni bir ipucu eklenmiş, sayı da yükselmiştir. Bu, ipuçlarının tahmini güçlendirdiğini gösterir.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "sutun",
+    "baslik": "Doğru tahmin yapan kişi sayısı",
+    "etiketler": [
+     "Başlık",
+     "Başlık + görsel",
+     "Başlık + görsel + ilk cümle"
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       8,
+       15,
+       21
+      ]
+     ]
+    ],
+    "eksen": "Kişi"
+   },
+   "uyaran": "grafik",
+   "gorsel_islev": "Denemelerin sonuçları yalnız grafiktedir."
+  },
+  {
+   "no": 15,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "guguklu saat",
+   "kok": "Dinlenecek sesli kitabın arka kapak yazısı verilmiştir.\n\n<b>Buna göre</b>\n\nI. Öyküde, kuşun neden ötmediği araştırılabilir.\nII. Büyükannenin bu olayla bir ilgisi çıkabilir.\nIII. Öykünün bir saat fabrikasında geçeceği kesindir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "Büyükannenin gülümsemesini sıradan sayar; herkes telaşlıyken gülümsemesi bir şey bildiğini sezdirir.",
+    "C": "Saat sözünden fabrikayı düşünür; olay bir evde geçmektedir ve “kesin” denecek bir ipucu yoktur.",
+    "D": "Gülümsemeyi fark eder ama öykünün asıl sorununu atlar, fabrikayı da dayanaksız biçimde ekler."
+   },
+   "ilke": "Tahmin bir olasılıktır; ipucuna dayanır ama “kesin” sözüyle bildirilmez.",
+   "sonuc": "I doğrudur: Yazının sorunu kuşun ötmemesidir. II doğrudur: Yalnız büyükanne gülümsemektedir. III yanlıştır: Yazıda ev halkı anlatılır, fabrikadan söz edilmez.",
+   "belge": {
+    "tur": "kitap",
+    "ust": "Arka kapak",
+    "baslik": "Susan Kuş",
+    "metin": [
+     "Duvar saatinin kuşu o sabah ötmedi. Evde herkes işe, okula geç kaldı. Babam ayakkabısını ararken annem çayı döktü.",
+     "Bir tek büyükannem pencerenin önünde gülümsüyordu."
+    ],
+    "sayfa": "Sesli kitap · 40 dakika"
+   },
+   "gorsel_islev": "Öyküyle ilgili ipuçları yalnız arka kapak yazısındadır."
+  },
+  {
+   "no": 16,
+   "karar": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "aynı ad, iki yayın",
+   "kok": "“Ay'ın Görünmeyen Yüzü” adını taşıyan iki ayrı yayın vardır.\n\n<b>Tanıtımlara göre bu iki yayının içeriğiyle ilgili hangi tahmin yapılabilir?</b>",
+   "dogru": "Birincisi gerçek bilgiler verecek, ikincisi hayalî bir olay anlatacaktır.",
+   "yanlis": {
+    "Adları aynı olduğu için ikisi de aynı bilgileri farklı seslerle verecektir.": "Yalnız ada bakar; türler, konuşan kişiler ve dinleyici yaşları farklıdır.",
+    "Birincisi bir masal okuyacak, ikincisi gök bilimle ilgili bir ders verecektir.": "Tanıtımların yerini karıştırır; masal olan ikinci yayındır.",
+    "İkisi de küçük çocukları uyutmak için hazırlanmış masallardan oluşacaktır.": "Gece ve Ay sözlerinden uyku düşünür; birinci yayında gözlemevi verileri konuşulacaktır."
+   },
+   "ilke": "Aynı başlık farklı içerik taşıyabilir; tür, konuşan kişi ve dinleyici bilgisi tahmini ayırır.",
+   "sonuc": "Birinci yayında bir gök bilimci gözlemevi fotoğraflarını yorumlayacaktır; bu gerçek bilgi verir. İkincisi, Ay'ın arkasında yaşayan bir ejderin masalıdır; hayal ürünüdür.",
+   "belge": {
+    "tur": "kartlar",
+    "numara": "1",
+    "kartlar": [
+     [
+      "Söyleşi · 10 yaş ve üstü",
+      "Gök bilimci Oya Tan, gözlemevinden gelen son fotoğrafları yorumluyor."
+     ],
+     [
+      "Müzikli masal · 4 yaş ve üstü",
+      "Ay'ın arkasında saklanan utangaç ejder, bir gece öne çıkmaya karar verir."
+     ]
+    ]
+   },
+   "gorsel_islev": "Yayınların türü ve tanıtımı yalnız kartlardadır."
+  },
+  {
+   "no": 17,
+   "karar": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "yanıltan başlık",
+   "kok": "Bir öğrenci, “Başlığı bilmek, içeriği doğru tahmin etmeye <u>her zaman</u> yeter.” demiştir.\n\n<b>Hangi yayın bu düşünceyi çürütür?</b>",
+   "dogru": "“Karıncalar” adlı belgesel, bir futbol takımını anlatmaktadır.",
+   "yanlis": {
+    "“Yanardağlar” adlı belgesel, lavların oluşumunu göstermektedir.": "Belgesel olmasına bakar; bu yayında başlık içeriği doğru bildirmiştir.",
+    "“Limonlu Kek” adlı video, bir kekin yapılışını göstermektedir.": "Farklı bir yayın türü arar; başlık ile içerik burada da örtüşmektedir.",
+    "“Keloğlan ile Dev” adlı masal, bir devle karşılaşmayı anlatmaktadır.": "Masalın hayal ürünü olmasını yeterli sayar; başlığa bakan kişi içeriği doğru tahmin ederdi."
+   },
+   "ilke": "“Her zaman” diyen bir düşünceyi, başlığın yanılttığı tek bir örnek çürütür.",
+   "sonuc": "“Karıncalar” başlığını gören kişi böcekleri düşünür. Oysa belgesel bir futbol takımını anlatmaktadır. Başlık burada tek başına yetmemiştir."
+  },
+  {
+   "no": 18,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "beyaz altın",
+   "kok": "İki arkadaş, izleyecekleri belgeselin konusunu tartışmaktadır.\n\n<b>Hangi bilgi, tartışmayı <u>sona erdirecek</u> en güçlü ipucudur?</b>",
+   "dogru": "Çekimlerin Tuz Gölü'nde yapıldığı",
+   "yanlis": {
+    "Belgeselin kırk dakika sürdüğü": "Yayınla ilgili her bilgiyi ipucu sayar; süre, konunun pamuk mu tuz mu olduğunu göstermez.",
+    "Yayının cumartesi akşamı olduğu": "Belgeseli kaçırmamayı düşünür; yayın günü içerik hakkında bilgi vermez.",
+    "Yönetmenin ikinci belgeseli olduğu": "Yönetmeni tanımanın yeteceğini sanır; ilk belgeselin konusu bile söylenmemiştir."
+   },
+   "ilke": "Güçlü ipucu, olasılıklardan birini destekleyip ötekini zayıflatan bilgidir.",
+   "sonuc": "Biri pamuk, öteki tuz demektedir; ikisi de beyazdır. Süre, gün ve yönetmen bilgisi iki tahmini de değiştirmez. Çekim yerinin Tuz Gölü olması tuz tahminini güçlendirir.",
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Sevgi",
+      "Adı “Beyaz Altın”. Kesin pamuğu anlatıyor."
+     ],
+     [
+      "Kerim",
+      "Bence tuz. O da beyaz, eskiden çok değerliymiş."
+     ],
+     [
+      "Sevgi",
+      "Bir ipucu daha bulmalıyız."
+     ]
+    ]
+   },
+   "gorsel_islev": "İki tahmin yalnız konuşmadadır."
+  },
+  {
+   "no": 19,
+   "karar": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "yeşil adam",
+   "kok": "Ufuk, dinlediği radyo öyküsüyle ilgili notlar almaktadır.\n\n<b>Ufuk, son duyduğu cümleden sonra tahminini nasıl düzeltmelidir?</b>",
+   "dogru": "“Yeşil adam, kılık değiştirmiş bir insan olabilir.”",
+   "yanlis": {
+    "“Yeşil adam, başka bir gezegenden yeni gelmiş olabilir.”": "İlk tahmini aynen sürdürür; fermuarlı giysiyi hesaba katmaz.",
+    "“Yeşil adam, çok bitki yediği için renk değiştirmiş olabilir.”": "Rengin nedenini arar; renk adamın derisinde değil, çıkardığı giysidedir.",
+    "“Öyküde yeşil adamdan başka hiç kimse olmayabilir.”": "Kişi sayısına yönelir; duyulan cümle adamın kim olduğuyla ilgili ipucu verir."
+   },
+   "ilke": "Dinlerken gelen yeni bilgi ilk tahminle çelişirse tahmin bu bilgiye göre düzeltilir.",
+   "sonuc": "Ufuk önce uzaylı düşünmüştür. Oysa yeşil adam giysisinin fermuarını açmıştır. Yeşil olan bir giysiyse içinde bir insan bulunabilir.",
+   "belge": {
+    "tur": "defter",
+    "baslik": "Dinleme notlarım",
+    "satirlar": [
+     "Başlık: Bahçedeki Yeşil Adam",
+     "İlk tahminim: Bir uzaylı öyküsü.",
+     "Duyduğum son cümle:",
+     "“Yeşil adam terini sildi ve",
+     "giysisinin fermuarını açtı.”"
+    ]
+   },
+   "gorsel_islev": "İlk tahmin ve yeni bilgi yalnız defterdedir."
+  },
+  {
+   "no": 20,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "tiyatro daveti",
+   "kok": "Bir tiyatro topluluğu, izleyicilerine oyundan önce e-posta göndermiştir.\n\n<b>Buna göre</b>\n\nI. İzleyiciler oyuna sesleriyle katılacaktır.\nII. Oyunda karanlık bir sahne bulunabilir.\nIII. Düdükler, orman seslerini canlandırmak için kullanılabilir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Düdüklerin dağıtılmasını görür; ışıkların sönmesi ile kuş sesi ipuçlarını değerlendirmez.",
+    "B": "Düdüklerin ne işe yarayacağını düşünmez; e-postada kuş sesi çıkardıkları yazmaktadır.",
+    "C": "Oyuncuları düşünüp izleyicinin katılmayacağını sanır; düdüğü çalacak olanlar izleyicilerdir."
+   },
+   "ilke": "Dinleme ya da izleme öncesinde verilen yönergeler de içerik için ipucu taşır.",
+   "sonuc": "I doğrudur: Düdükleri izleyiciler çalacaktır. II doğrudur: Işıkların söneceği an bildirilmiştir. III doğrudur: Oyunun adında orman vardır ve düdükler kuş sesi çıkarır.",
+   "belge": {
+    "tur": "eposta",
+    "kimden": "Çınaraltı Tiyatrosu",
+    "kime": "Değerli izleyicimiz",
+    "konu": "Orman Uyuyor mu? oyunumuz",
+    "metin": [
+     "Girişte size kuş sesi çıkaran bir düdük vereceğiz.",
+     "Işıklar sönünce içinizden ona kadar sayın, sonra düdüğünüzü çalın. Orman sizi bekliyor!"
+    ]
+   },
+   "gorsel_islev": "Oyunla ilgili ipuçları yalnız e-postadadır."
+  }
+ ]
+}

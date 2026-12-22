@@ -35,15 +35,15 @@
     "D": "Bilgi sorusu; 'Sure, why not?' bu soruya yanıt olamaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Sokakta iki bilet gösteren Defne ve Emre; iki balon.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -52,36 +52,39 @@
    "ogrenme_ciktisi": "E8.1.SI1 Students will be able to interact with reasonable ease in structured situations and short conversations involving accepting and refusing an offer/invitation, apologizing and making simple inquiries.",
    "beceri": "ikramı uygun biçimde yanıtlama",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "At Elif's house, Can has just had dinner and he is full, but he is a little thirsty. Elif's mother offers him something.\n\n**What is the best reply for Can in the empty speech bubble?**",
+   "kok": "Defne left something on the bus, and she goes to the lost property office. The officer asks her questions and fills in this form at the same time.\n\n**Which question does the officer still have to ask?**",
    "secenekler": [
-    "No, thank you. I'm full, but I'd love some juice.",
-    "Yes, please. It looks delicious.",
-    "Sorry, I can't come to your party.",
-    "No, I don't. I'm not hungry."
+    "When did you lose it?",
+    "What colour is it?",
+    "Where did you leave it?",
+    "What have you lost?"
    ],
    "cevap": "A",
-   "ilke": "İkramı kibarca reddederken teşekkür edilir; susadığı için meyve suyunu kabul etmesi bağlama uyar.",
-   "veri": "Annenin balonu: 'Would you like a piece of cake, Can?'; Can tok ama susamış.",
-   "sonuc": "Hem pastayı kibarca reddeden hem meyve suyunu isteyen yanıt doğrudur.",
+   "ilke": "Görevli, formda boş kalan bilgiyi sorar; soru sözcüğü boş satıra göre seçilir.",
+   "veri": "Dolu satırlar: eşya, renk, yer. Boş satır: gün ve saat.",
+   "sonuc": "Zaman bilgisi 'When did you lose it?' sorusuyla öğrenilir.",
    "celdiriciler": {
-    "B": "Kabul ediyor; Can'ın tok olduğu bilgisiyle çelişir.",
-    "C": "Davete ret kalıbı; ikram durumuna uymaz.",
-    "D": "'Would you like…?' sorusuna 'No, I don't' ile yanıt verilmez (yapı hatası)."
+    "B": "Renk satırının dolu olduğunu görmez.",
+    "C": "Yer satırında 42 numaralı otobüs yazıyor; bu bilgiyi atlar.",
+    "D": "Kaybolan eşyanın formun ilk satırında yazdığını kaçırır."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Salonda Elif'in annesi Can'a pasta ikram ediyor.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi bilginin eksik olduğu yalnız formdan görülür.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "kayıp eşya bürosu",
+   "gorsel_islev": "Hangi bilginin eksik olduğu yalnız formdan görülür."
   },
   {
    "no": 3,
@@ -94,7 +97,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The pictures I–IV show four short moments from Can's week. In picture III, Can is late for class.\na) Excuse me, where can I find books about animals?\nb) Thanks, I'd love to come!\nc) No, thanks. I don't eat pizza.\nd) I'm sorry I'm late, sir.\n\n**Which matching of the pictures and the sentences is correct?**",
+   "kok": "The pictures I–IV show four short moments. In picture III, the boy is late for class.\na) Excuse me, where can I find books about animals?\nb) Thanks, I'd love to come!\nc) No, thanks. I don't eat pizza.\nd) I'm sorry I'm late, sir.\n\n**Which matching of the pictures and the sentences is correct?**",
    "secenekler": [
     "I–c, II–b, III–d, IV–a",
     "I–b, II–c, III–a, IV–d",
@@ -102,24 +105,24 @@
     "I–b, II–c, III–d, IV–a"
    ],
    "cevap": "D",
-   "ilke": "Tik kabulü, çarpı reddi, öğretmen önündeki öğrenci özrü, kütüphanede gösterme bilgi istemeyi işaret eder.",
-   "veri": "I: tik + mutlu yüz; II: çarpı + pizza; III: Can öğretmenin karşısında; IV: Elif kütüphanede rafları gösteriyor.",
+   "ilke": "Resimdeki el hareketi ve yer, söylenecek sözü belirler: kabul, ret, özür ya da bilgi isteme.",
+   "veri": "I. resimde çocuk kartı okuyup başparmağını kaldırıyor (kabul), II. resimde kız elini kaldırıp pizzayı istemiyor (ret), III. resimde çocuk derse geç kalmış, IV. resimde kız kütüphaneciye soru soruyor.",
    "sonuc": "Doğru eşleştirme: I–b, II–c, III–d, IV–a.",
    "celdiriciler": {
-    "A": "Tik (kabul) ile çarpı (ret) işaretlerini karıştırma.",
-    "B": "Öğretmenle konuşan Can'ı bilgi soran, kütüphanedeki Elif'i özür dileyen sanma.",
-    "C": "Cümleleri sırasıyla eşleme; resimdeki işaretlere bakmama."
+    "A": "Daveti kabul eden çocukla pizzayı istemeyen kızı karıştırır.",
+    "B": "Kapıda bekleyen çocuğun bilgi sorduğunu, kütüphanedeki kızın özür dilediğini sanır.",
+    "C": "Cümleleri sırasıyla eşler; resimlerdeki el hareketlerine ve yerlere bakmaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/03.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: kabul, ikramı ret, özür, bilgi isteme.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -157,7 +160,8 @@
     "tarif": "Can–Elif mesaj ekranı; ilk ve son mesaj dolu, ortadaki dört boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 5,
@@ -166,36 +170,39 @@
    "ogrenme_ciktisi": "E8.1.SI1 Students will be able to interact with reasonable ease in structured situations and short conversations involving accepting and refusing an offer/invitation, apologizing and making simple inquiries.",
    "beceri": "ret gerekçesini resimden çıkarma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "For his birthday party on Friday evening, Emre invites Can and Defne. Both of them refuse, and their thought bubbles show why.\n\n**Which of the following shows their excuses correctly?**",
+   "kok": "In an English card game, each player has answer cards. Kerem can play only one card now, and it must be a good answer to both of the cards on the table.\n\n**Which card should Kerem play?**",
    "secenekler": [
-    "Can: \"I have a guitar lesson.\" / Defne: \"I have to finish my book.\"",
-    "Can: \"I have to finish my book.\" / Defne: \"I have a guitar lesson.\"",
-    "Can: \"I have a guitar lesson.\" / Defne: \"I'm going to the cinema.\"",
-    "Can: \"I have a football match.\" / Defne: \"I have to finish my book.\""
+    "No, thanks. I'm fine.",
+    "Yes, I'd love to go.",
+    "That's OK. Never mind.",
+    "Sure. What time is it?"
    ],
    "cevap": "A",
-   "ilke": "Ret gerekçesi her kişinin düşünce balonundaki plandır.",
-   "veri": "Can'ın balonunda gitar, Defne'ninkinde kitap var.",
-   "sonuc": "Can gitar dersini, Defne kitabını bitirmeyi gerekçe gösterir.",
+   "ilke": "Aynı yanıtın iki karta da uyması için iki cümlenin ortak işlevine bakılır.",
+   "veri": "I. kart yiyecek ikramı, II. kart yardım teklifidir; ikisi de teklif.",
+   "sonuc": "'No, thanks. I'm fine.' iki teklifi de kibarca geri çevirir.",
    "celdiriciler": {
-    "B": "Düşünce balonlarını karıştırma (gitar Can'ın, kitap Defne'nin).",
-    "C": "Defne'nin balonunda sinema değil kitap var.",
-    "D": "Can'ın balonunda top değil gitar var."
+    "B": "Tekliflerin bir yere davet olduğunu sanır; ikisinde de gidilecek yer yok.",
+    "C": "Bir özre verilen yanıtı, ikram ve yardım teklifine verir.",
+    "D": "Kabul sözüne bakar, zaman sorusunun iki teklife de uymadığını atlar."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/05.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T05.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Ortada davetiyeli Emre; Can (gitar) ve Defne (kitap) düşünce balonlu.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yanıtlanacak iki cümle yalnız kartlardadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "kart oyunu, tek yanıt",
+   "gorsel_islev": "Yanıtlanacak iki cümle yalnız kartlardadır."
   },
   {
    "no": 6,
@@ -210,30 +217,30 @@
    "kok_tipi": "olumlu",
    "kok": "At the grocery shop, Emre can't see what he needs. The shop assistant answers his question.\n\n**According to the shop assistant's answer, which question does Emre ask?**",
    "secenekler": [
-    "How much are the biscuits?",
-    "Excuse me, where can I find the biscuits?",
-    "Would you like some biscuits?",
-    "Do you like biscuits?"
+    "How much are these biscuits, please?",
+    "Where can I find the biscuits, please?",
+    "Would you like some of my biscuits?",
+    "Do you like these biscuits, sir?"
    ],
    "cevap": "B",
    "ilke": "Soru, yanıttaki bilgi türüne (yer) göre seçilir.",
    "veri": "Satıcının balonu: 'They're on the top shelf, next to the cereal.'",
    "sonuc": "Yer bildiren yanıta 'Where can I find…?' sorusu uyar.",
    "celdiriciler": {
-    "A": "Satıcı fiyat değil yer söylüyor.",
-    "C": "Bu bir ikram; müşteri satıcıya ikram etmez ve yanıt yer bildirir.",
-    "D": "Beğeni sorusu; yanıt 'Yes/No' olmalıydı."
+    "A": "Satıcı fiyat değil rafın yerini söylüyor; soru sözcüğünü yanlış eşler.",
+    "C": "İkram cümlesini müşterinin sorusu sanır; yanıt ise yer bildiriyor.",
+    "D": "Beğeni sorusuna 'Yes, I do' denir; yer bilgisi verilmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/06.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T06.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Markette Emre rafı gösteriyor, satıcı tezgâhta.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -258,20 +265,20 @@
    "veri": "Defne: 'Oh no! I'm so sorry, Elif. I spilled my juice on your notebook.'",
    "sonuc": "'Yes, please. I'd love some juice.' bir ikramı kabul etme kalıbıdır, özre yanıt olamaz.",
    "celdiriciler": {
-    "A": "Özrü kabul eden uygun yanıt.",
-    "B": "Özrü kabul eden uygun yanıt.",
-    "C": "Özrü kabul eden uygun yanıt."
+    "A": "Kaza olduğunu söyleyen avutucu yanıtı uygunsuz sanır.",
+    "B": "'I can dry it' sözünün özrü kabul edip çözüm sunduğunu görmez.",
+    "C": "'Never mind' kalıbının 'önemli değil' demek olduğunu bilmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/07.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T07.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Sınıfta devrilmiş meyve suyu, ıslak defter; üzgün Elif.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -284,7 +291,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The pictures I, II and III show how Ali invited Can to play basketball yesterday.\na) Sorry, Can. I'd love to, but I have an exam tomorrow.\nb) Would you like to play basketball this afternoon?\nc) Hmm... my maths exam is tomorrow.\n\n**Which order of the sentences matches pictures I, II and III?**",
+   "kok": "Pictures I, II and III show how Can invited Elif to play basketball yesterday.\na) Sorry, Can. I'd love to, but I have an exam tomorrow.\nb) Would you like to play basketball this afternoon?\nc) Hmm... my maths exam is tomorrow.\n\n**Which order of the sentences matches pictures I, II and III?**",
    "secenekler": [
     "a – c – b",
     "b – a – c",
@@ -296,12 +303,12 @@
    "veri": "I: Can mesaj yazıyor; II: Elif'in balonunda sınav kitapları; III: Elif ve çarpı işareti.",
    "sonuc": "Doğru sıra b – c – a.",
    "celdiriciler": {
-    "A": "Ret yanıtını davetten önceye koyma.",
-    "B": "Elif'in düşünmesi (II) ile yanıtı (III) yer değiştirmiş.",
-    "D": "Düşünce balonunu Can'ın mesajı sanma."
+    "A": "Elif'in ret yanıtını, davet gelmeden önceye yerleştirir.",
+    "B": "Elif'in düşündüğü an (II) ile yanıt verdiği anı (III) yer değiştirir.",
+    "D": "İlk resimde mesaj yazan Can'ı sınavını düşünen kişi sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "resim",
@@ -309,7 +316,8 @@
     "tarif": "3 panel: davet mesajı → düşünme → ret.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -347,7 +355,8 @@
     "tarif": "Can ve Defne'nin 5 günlük ikonlu planı; yalnız çarşamba ikisi için boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 10,
@@ -355,37 +364,40 @@
    "tip": "K9 Doğru/Yanlış dizisi",
    "ogrenme_ciktisi": "E8.1.SI1 Students will be able to interact with reasonable ease in structured situations and short conversations involving accepting and refusing an offer/invitation, apologizing and making simple inquiries.",
    "beceri": "resim + teklif yanıtı yorumlama",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre and Elif are walking in the park on a hot afternoon.\nI. Emre offers Elif something.\nII. Elif refuses the offer.\nIII. They are in a park.\n\n**Which of the following shows True (T) and False (F) for the sentences according to the picture?**",
+   "kok": "At the information desk of a museum, Mert says, \"Excuse me, I'd like to join a guided tour in English this afternoon. I'm here with my brother. He is seven years old.\" The officer looks at the tour list.\n\n**What is the officer's best answer?**",
    "secenekler": [
-    "T – T – T",
-    "F – F – T",
-    "T – F – F",
-    "T – F – T"
+    "Of course. You can join the ten o'clock tour together.",
+    "Of course. You can join the one o'clock tour together.",
+    "Of course. You can join the half past two tour together.",
+    "Of course. You can join the four o'clock tour together."
    ],
    "cevap": "D",
-   "ilke": "Tik işareti kabulü gösterir; arka plan parktır.",
-   "veri": "Emre: 'Would you like an ice cream, Elif?'; Elif'in yanında tik.",
-   "sonuc": "I doğru, II yanlış (kabul etti), III doğru.",
+   "ilke": "Danışma yanıtı üç koşulu birlikte sağlamalıdır: İngilizce, öğleden sonra, yedi yaş.",
+   "veri": "10.00 sabah; 13.00 Türkçe; 14.30 on yaş üstü; 16.00 İngilizce ve her yaş.",
+   "sonuc": "Uygun tur saat dörtteki turdur.",
    "celdiriciler": {
-    "A": "Tik işaretini ret sanma.",
-    "B": "Emre'nin teklif ettiğini gözden kaçırma.",
-    "C": "Bank, ağaçlar ve yolun parkı gösterdiğini görmeme."
+    "A": "Dil ve yaş uygundur ama tur sabahtır; 'this afternoon' koşulunu atlar.",
+    "B": "Saat ve yaşa bakar, turun Türkçe olduğunu görmez.",
+    "C": "Dil ve saate bakar, yedi yaşındaki kardeşin alınmadığını atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/10.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T10.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Parkta Emre dondurma teklif ediyor; Elif tik ile kabul.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Turların saati, dili ve yaş koşulu yalnız listededir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "müze turu danışması",
+   "gorsel_islev": "Turların saati, dili ve yaş koşulu yalnız listededir."
   },
   {
    "no": 11,
@@ -423,7 +435,8 @@
     "tarif": "Sınıfta Ms. Aydın ve adlı üç öğrenci; okunur balonlarda iki gerekçeli ret, bir kabul.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 12,
@@ -432,36 +445,39 @@
    "ogrenme_ciktisi": "E8.1.SI1 Students will be able to interact with reasonable ease in structured situations and short conversations involving accepting and refusing an offer/invitation, apologizing and making simple inquiries.",
    "beceri": "öneri-ret-karşı öneri izleme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif and Emre are planning to meet at the weekend.\n<i>Elif:</i> Would you like to meet this weekend?\n<i>Emre:</i> Sure! Let's play football. I'll bring my ball.\n<i>Elif:</i> Hmm, I'm not good at football. Besides, I need to study for my exam. How about a quiet place with lots of books?\n<i>Emre:</i> OK, good idea!\n\n**Which of the places in the pictures will they meet at?**",
+   "kok": "Ali invites Selin to go camping with his family at the weekend. Selin never writes \"yes\" or \"no\" in her answer, but Ali understands her.\n\n**What does Ali understand from Selin's answer?**",
    "secenekler": [
-    "the beach",
-    "the park",
-    "the football pitch",
-    "the library"
+    "She is accepting the invitation in a polite way.",
+    "She is asking for more information about the trip.",
+    "She is apologizing for something that she did.",
+    "She is refusing the invitation in a polite way."
    ],
    "cevap": "D",
-   "ilke": "Son karar, reddedilen öneri değil kabul edilen karşı öneridir.",
-   "veri": "Elif futbolu reddedip 'a quiet place with lots of books' öneriyor; Emre kabul ediyor.",
-   "sonuc": "Buluşma yeri kütüphane (D).",
+   "ilke": "Bir davet 'no' demeden de reddedilebilir; övgü + 'but' + olumsuz gerekçe + teşekkür rettir.",
+   "veri": "'Sounds exciting, but… I can't sleep outside and I'm afraid of insects. Thanks for thinking of me, anyway.'",
+   "sonuc": "Selin daveti kibarca geri çeviriyor.",
    "celdiriciler": {
-    "A": "Diyalogda deniz/sahil geçmiyor.",
-    "B": "Sessiz ve kitaplı yer istendi.",
-    "C": "Emre'nin ilk önerisi; Elif reddetti."
+    "A": "'It sounds exciting' sözünü kabul sayar, 'but' sonrasını okumaz.",
+    "B": "Böcek ve dışarıda uyuma sözlerini soru sanır; mesajda soru yoktur.",
+    "C": "'Anyway' ile biten teşekkürü bir hatanın özrü sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: sahil, park, futbol sahası, kütüphane.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Selin'in dolaylı yanıtı yalnız telefon ekranındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "dolaylı ret, kamp daveti",
+   "gorsel_islev": "Selin'in dolaylı yanıtı yalnız telefon ekranındadır."
   },
   {
    "no": 13,
@@ -470,36 +486,39 @@
    "ogrenme_ciktisi": "E8.1.SI1 Students will be able to interact with reasonable ease in structured situations and short conversations involving accepting and refusing an offer/invitation, apologizing and making simple inquiries.",
    "beceri": "duruma uygun ret",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Emre invites Can to a football match on Sunday. But Can's grandma is visiting them that day, and Can is thinking about the match.\n\n**Which of the following can <u>NOT</u> be Can's reply to Emre?**",
+   "kok": "Ms. Aydın puts this rule on the class board. Later that day, Can drops the class laptop and breaks its screen. It is a big mistake, and he goes to Ms. Aydın to apologize.\n\n**Which apology follows the rule on the board?**",
    "secenekler": [
-    "Sorry, I can't. My grandma is visiting us.",
-    "I wish I could, but I have to stay with my grandma.",
-    "Of course! I'll be at the stadium at 3 p.m.",
-    "Thanks for asking, but I'm with my family on Sunday."
+    "I'm so sorry. I feel really bad about it. Can you please forgive me?",
+    "It fell from my hands because the bag was open. I'll buy a new screen.",
+    "I'm so sorry. It fell from my hands. My family will pay for a new screen.",
+    "I'm so sorry. The bag was open, and it fell from my hands on the stairs."
    ],
    "cevap": "C",
-   "ilke": "Resimdeki üzgün yüz ve büyükanne, Can'ın maça gidemeyeceğini gösterir.",
-   "veri": "Düşünce balonu: futbol topu + üzgün yüz; Can büyükannesiyle.",
-   "sonuc": "Daveti kabul eden yanıt durumla çelişir.",
+   "ilke": "Kurala göre büyük hatada üç adım vardır: özür dile, açıkla, düzelt.",
+   "veri": "C: 'so sorry' (özür), 'it fell from my hands' (açıklama), 'will pay' (düzeltme).",
+   "sonuc": "Üç adımı da içeren özür C'dir.",
    "celdiriciler": {
-    "A": "Gerekçeli ret; uygun.",
-    "B": "Kibar ret; uygun.",
-    "D": "Teşekkür + ret; uygun."
+    "A": "Yalnız özür diler; büyük hatada gereken açıklama ve çözüm yok.",
+    "B": "Açıklama ve çözüm verir ama özür dilemeyi unutur.",
+    "D": "Özür diler ve açıklar, zararı nasıl gidereceğini söylemez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/13.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T13.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Can büyükannesiyle salonda; balonda top ve üzgün yüz.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Büyük hatada izlenecek adımlar yalnız panodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "özür dileme kuralı, kırılan bilgisayar",
+   "gorsel_islev": "Büyük hatada izlenecek adımlar yalnız panodadır."
   },
   {
    "no": 14,
@@ -512,7 +531,7 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In front of the school, Elif has bumped into Emre, and his books have fallen on the ground.\n\n**What does Elif most likely say in the empty speech bubble?**",
+   "kok": "In the school corridor, Elif has bumped into Emre, and his books have fallen on the ground.\n\n**What does Elif most likely say in the empty speech bubble?**",
    "secenekler": [
     "I'm so sorry! Let me help you pick them up.",
     "No problem. It wasn't my fault.",
@@ -524,20 +543,20 @@
    "veri": "Emre: 'Hey! My books!'; yere düşen kitaplar, eğilen Elif.",
    "sonuc": "Özür + yardım teklifi doğru yanıttır.",
    "celdiriciler": {
-    "B": "Özür yerine sorumluluğu reddetme; 'No problem' özre verilen yanıttır.",
-    "C": "Teklif; özür işlevi yok.",
-    "D": "Teşekkür; durumla ilgisiz."
+    "B": "Çarpan kişinin özür dileyeceğini atlar, özre verilen 'No problem' yanıtını seçer.",
+    "C": "'Books' sözcüğünü görüp ödünç verme teklifini uygun sanır.",
+    "D": "Yardım gören kişinin teşekkürünü çarpan kişiye söyletir."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/14.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T14.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Okul önünde yere düşen kitaplar, eğilen Elif.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -546,11 +565,11 @@
    "ogrenme_ciktisi": "E8.1.SI1 Students will be able to interact with reasonable ease in structured situations and short conversations involving accepting and refusing an offer/invitation, apologizing and making simple inquiries.",
    "beceri": "iki sohbeti karşılaştırma",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne sent the same message to Can and Elif. Her chat with Can went like this:\n<i>Defne:</i> Can, would you like to come to my house to study?\n<i>Can:</i> Sorry, I can't. I'm visiting my uncle today.\n<i>Defne:</i> No problem. Maybe next time.\nHer chat with Elif is on the screen.\nI. Defne invited both friends to the same activity.\nII. Can accepted the invitation.\nIII. Elif asked about the time.\n\n**Which of the statements are correct according to the two chats?**",
+   "kok": "Naz bought a pair of sports shoes on the Internet. She opens the box and then writes to the help desk of the shop.\nI. The shop apologizes for sending the wrong shoes.\nII. Naz wants the shop to give her money back.\nIII. Naz will get the blue shoes and give the red ones back on the same day.\n\n**Which of the statements are correct according to the chat?**",
    "secenekler": [
     "I only",
     "I and III",
@@ -558,24 +577,27 @@
     "I, II and III"
    ],
    "cevap": "B",
-   "ilke": "İki sohbet karşılaştırılır: aynı davet, farklı yanıtlar.",
-   "veri": "Can reddediyor (amcası); Elif 'Sure! What time?' diye soruyor.",
-   "sonuc": "I ve III doğru, II yanlış.",
+   "ilke": "Kim neyi öneriyor, kim neyi seçiyor soruları ayrı ayrı yanıtlanır.",
+   "veri": "Mağaza özür diliyor; Naz 'I'd like the blue shoes' diyor; mavi yarın gelecek, kırmızı aynı şoföre verilecek.",
+   "sonuc": "I ve III doğru; Naz para iadesi istemediği için II yanlış.",
    "celdiriciler": {
-    "A": "Elif'in 'What time?' sorusunu gözden kaçırma.",
-    "C": "Can'ın 'Sorry, I can't' yanıtını kabul sanma.",
-    "D": "Can'ın reddini görmeme."
+    "A": "Şoförün yarın hem getirip hem alacağını iki cümleyi birleştirip çıkaramaz.",
+    "C": "'Give your money back' önerisini Naz'ın isteği sanır, özrü de atlar.",
+    "D": "İki seçenekten birinin para iadesi olmasını Naz'ın seçimi sayar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Defne–Elif mesaj ekranı (4 mesaj).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Özür, öneri ve seçim yalnız sohbettedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "mağaza destek sohbeti",
+   "gorsel_islev": "Özür, öneri ve seçim yalnız sohbettedir."
   },
   {
    "no": 16,
@@ -613,7 +635,8 @@
     "tarif": "Başlıklı, eksen adlı sütun grafiği (portre + ad): Can 7, Elif 4, Emre 9, Defne 5.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 17,
@@ -643,7 +666,8 @@
     "D": "Geçmiş olay anlatıyor; davete yanıt vermiyor."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 2,
+   "duzeltme": "birak"
   },
   {
    "no": 18,
@@ -668,12 +692,13 @@
    "veri": "Dört soru-yanıt çifti.",
    "sonuc": "Öneriye 'Yes, I do' yanıtı yapıca uymaz.",
    "celdiriciler": {
-    "A": "İkrama uygun ret.",
-    "B": "Yes/No sorusuna uygun yanıt.",
-    "C": "İzin isteğine uygun yanıt."
+    "A": "Bir içecek ikramına verilen kibar reddi hatalı sanır.",
+    "B": "'Are you…?' sorusuna 'Yes, I am' yanıtının doğru olduğunu fark etmez.",
+    "C": "Ödünç isteme sorusuna 'here you are' denebileceğini bilmez."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -703,7 +728,8 @@
     "D": "(3) Ret kalıbı; 'I hope she is better' dileğine yanıt değil."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 2,
+   "duzeltme": "birak"
   },
   {
    "no": 20,
@@ -724,16 +750,17 @@
     "to refuse an invitation"
    ],
    "cevap": "C",
-   "ilke": "'Could you tell me…?' kibar bilgi isteme kalıbıdır.",
-   "veri": "Kapanış saatini soruyor.",
-   "sonuc": "Amaç bilgi istemek.",
+   "ilke": "'Could you tell me…?' kibarca bilgi isteme kalıbıdır; 'Excuse me' dikkat çekmek için söylenir.",
+   "veri": "Mert kütüphanenin kapanış saatini soruyor.",
+   "sonuc": "Konuşmanın amacı bilgi istemektir.",
    "celdiriciler": {
-    "A": "Kabul ifadesi yok.",
-    "B": "'Excuse me' burada dikkat çekme; özür değil.",
-    "D": "Davet yok."
+    "A": "'Could you' kalıbını bir teklifin yanıtı sanır.",
+    "B": "'Excuse me' sözünü özür dileme kalıbı olarak anlar.",
+    "D": "Görevliye yöneltilen soruyu bir daveti geri çevirme sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   }
  ]
 }

@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T01",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -29,24 +29,26 @@
     "At 10 a.m., we left the park."
    ],
    "cevap": "A",
-   "ilke": "Saat-olay eşleşmesi.",
-   "veri": "11 a.m. giraffes.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Rapor cümlesindeki saat ve olay çizelgede aynı satırda bulunmalıdır.",
+   "veri": "10.00 varış, 11.00 yaprak yiyen zürafalar, 13.00 uyuyan aslanlar, 15.00 film.",
+   "sonuc": "Saat 11.00 satırına uyan cümle A'dır.",
    "celdiriciler": {
-    "B": "Film 3 p.m.",
-    "C": "Uyuyorlardı.",
-    "D": "Vardılar."
+    "B": "Saati doğru okur ama 15.00'teki film satırını bu saate taşır.",
+    "C": "Aslanların avcı olduğunu bilir, çizelgedeki 'were sleeping' bilgisini okumaz.",
+    "D": "'Arrived' ile 'left' fiillerini karıştırır; 10.00 varış saatidir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen veri tablosu",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T02",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -67,54 +69,66 @@
    "veri": "Notlar: 09.30 the penguins were swimming; 11.00 the lions were sleeping; 12.30 the monkeys were eating bananas; 14.00 the bears were playing.",
    "sonuc": "Aslanlar uyuyordu: They were sleeping. Cevap D.",
    "celdiriciler": {
-    "A": "Şimdiki zamandır; ziyaret geçmişte.",
-    "B": "Muz yiyenler maymunlardı.",
-    "C": "Genel alışkanlık bildirir; soru o anı soruyor."
+    "A": "Eylemi doğru bulur ama geçmişteki ziyareti şimdiki zamanla anlatır.",
+    "B": "Çizelgede başka bir satırı okur; yemek yiyenler maymunlardır.",
+    "C": "Genel alışkanlığı anlatır; soru Emre'nin gördüğü anı sorar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T03",
    "tip": "Bağlam · geçmiş-şimdi",
    "kalip": "Bağlam · geçmiş-şimdi",
    "beceri": "zaman",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne is reporting on wolves in Türkiye for the school radio:\n\n<i>\"In the past, there ______ many wolves in our forests. Now there ______ only a few.\"</i>\n\n**Which words complete Defne's report?**",
+   "kok": "Defne's village cleaned the old pond and changed the place around it. She compares the year 2015 with today in a short talk.\n\n**Which sentence in Defne's report is correct?**",
    "secenekler": [
-    "are / were",
-    "was / is",
-    "were / are",
-    "were / were"
+    "There were twenty trees in 2015, but there are none now.",
+    "There were more ducks in 2015 than there are today.",
+    "There were no trees in 2015, but there are twenty now.",
+    "There was a lot of rubbish in 2015, and there still is."
    ],
    "cevap": "C",
-   "ilke": "In the past → were; Now → are.",
-   "veri": "geçmiş/şimdi.",
-   "sonuc": "were / are. Cevap C.",
+   "ilke": "Karşılaştırma cümlesinde geçmiş 'was / were', bugün 'is / are' ile verilir ve iki değer de tabloya uymalıdır.",
+   "veri": "2015: ağaç yok, 2 ördek, çok çöp. Bugün: 20 ağaç, 15 ördek, çöp yok.",
+   "sonuc": "Ağaçlarla ilgili iki bilgiyi de doğru veren cümle C'dir.",
    "celdiriciler": {
-    "A": "Zamanlar ters.",
-    "B": "Çoğul özne.",
-    "D": "Now → şimdiki zaman."
+    "A": "İki sütunun yerini değiştirir; ağaçlar sonradan dikilmiştir.",
+    "B": "Ördek satırını ters okur; 2015'te 2, bugün 15 ördek vardır.",
+    "D": "Geçmiş durumu bulur, 'Now' sütunundaki 'no' bilgisini atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T03.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "köy göletinin eski ve yeni hâli",
+   "gorsel_islev": "Göletin iki dönemdeki durumu yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Göletin iki dönemdeki durumu yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T04",
    "tip": "Görselli · grafik",
    "kalip": "Görselli · grafik",
@@ -135,20 +149,22 @@
    "veri": "Grafik: 1980 300; 2000 120; 2024 180.",
    "sonuc": "1980'de 300, bugün 180. Cevap A.",
    "celdiriciler": {
-    "B": "Değerler yer değiştirmiş.",
-    "C": "1980'den 2000'e düştü.",
-    "D": "2000'de 120 ayı vardı."
+    "B": "İki yılın değerlerini birbirinin yerine yazar; 300 geçmişe, 180 bugüne aittir.",
+    "C": "Son sütundaki artışı bütün döneme yayar; 2000'e kadar sayı düşmüştür.",
+    "D": "1980 sütununun değerini 2000 yılına yazar; 2000'de 120 ayı vardır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 5,
-   "surum": 3,
+   "surum": 4,
    "soru_kodu": "ING7_4SP2_T05",
    "tip": "Bağlam · haber",
    "kalip": "Bağlam · haber",
@@ -165,24 +181,25 @@
     "come / is"
    ],
    "cevap": "C",
-   "ilke": "Zaman ifadeleri fiil zamanını belirler.",
-   "veri": "Last week (past), Today (present).",
-   "sonuc": "came / is. Cevap C.",
+   "ilke": "Zaman ifadesi fiilin zamanını belirler; haberde iki ayrı zaman vardır.",
+   "veri": "'Last week' → came (geçmiş). 'Today' → is (şimdi).",
+   "sonuc": "Haber 'came / is' ile tamamlanır.",
    "celdiriciler": {
-    "A": "Zamanlar ters.",
-    "B": "Today → şimdiki.",
-    "D": "Last week → geçmiş."
+    "A": "'Last week' ve 'Today' ifadelerinin zamanlarını ters kullanır.",
+    "B": "İlk fiili doğru bulur, 'Today' için de geçmiş zamanı sürdürür.",
+    "D": "İkinci fiili doğru bulur, 'Last week' ile geniş zaman kullanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T05.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T06",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -203,20 +220,22 @@
    "veri": "Blog: Yesterday I visited the bird sanctuary. I saw storks. Storks fly to Africa in autumn. They come back in spring.",
    "sonuc": "I doğru, II yanlış (Afrika'ya göç ederler), III doğru. Cevap A.",
    "celdiriciler": {
-    "B": "III de doğrudur.",
-    "C": "II yanlıştır.",
-    "D": "II yanlış olduğu için hepsi doğru olamaz."
+    "B": "I'i doğru bulur, 'Storks fly to Africa' cümlesinin genel bilgi olduğunu görmez.",
+    "C": "III'ü doğru bulur, leyleklerin Afrika'ya gittiği cümleyi atlar.",
+    "D": "İki doğru öncülü bulur, II'deki 'always' sözcüğünü denetlemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG3"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T07",
    "tip": "Görselli · resim",
    "kalip": "Görselli · resim",
@@ -227,64 +246,76 @@
    "kok_tipi": "olumlu",
    "kok": "Ali shows two photos from his phone and tells his friend about his day at the zoo.\n\n**Which report is suitable, according to Ali's photos?**",
    "secenekler": [
-    "I see a lion every day.",
-    "I will see a penguin tomorrow.",
-    "I saw two lions and a tiger.",
-    "I saw an elephant and a giraffe. The giraffe was very tall."
+    "I see an elephant and a giraffe every day.",
+    "I will see an elephant tomorrow morning.",
+    "I saw a lion and a tiger near the gate.",
+    "I saw an elephant and a tall giraffe."
    ],
    "cevap": "D",
    "ilke": "Rapor geçmiş zamanda olmalı ve fotoğraflardaki hayvanlarla uyuşmalıdır.",
    "veri": "Fotoğraflar: 10.15 elephant; 10.40 giraffe (very tall).",
    "sonuc": "I saw an elephant and a giraffe. Cevap D.",
    "celdiriciler": {
-    "A": "Geniş zaman; ziyaret geçmişte.",
-    "B": "Gelecek zaman; penguen fotoğrafı yok.",
-    "C": "Fotoğraflarda aslan ve kaplan yok."
+    "A": "Hayvanları doğru bulur ama bir günlük geziyi alışkanlık gibi anlatır.",
+    "B": "Fotoğraftaki fili tanır, geçmiş geziyi gelecek zamanla anlatır.",
+    "C": "Zamanı doğru kullanır, fotoğraflarda olmayan hayvanları yazar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T07.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T08",
    "tip": "Bağlam · hata",
    "kalip": "Bağlam · hata",
    "beceri": "hata",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre wrote a report about his summer trip. His teacher says: <i>\"One sentence has a tense mistake.\"</i>\n\n(I) Last summer I went to Africa. (II) I see many zebras. (III) Zebras live in big groups. (IV) It was an amazing trip.\n\n**Which sentence has a mistake?**",
+   "kok": "Last night, a fox went into a restaurant garden. In the morning, the guard tells his boss: <i>\"A fox came through the gate at ten o'clock. It opened the kitchen door. It ate the chocolate cake, and it left at half past ten.\"</i> The boss checks the camera notes and says, \"One part of your report is wrong.\"\n\n**Which part is wrong?**",
    "secenekler": [
-    "I",
-    "II",
-    "III",
-    "IV"
+    "It came through the gate.",
+    "It opened the kitchen door.",
+    "It ate the chocolate cake.",
+    "It left at half past ten."
    ],
    "cevap": "B",
-   "ilke": "Geçmiş olay: saw.",
-   "veri": "'I see' yanlış.",
-   "sonuc": "II. Cevap B.",
+   "ilke": "Rapordaki her cümle kamera kaydındaki satırla karşılaştırılır.",
+   "veri": "22.00 kapıdan girdi; 22.10 mutfak kapısını rüzgâr açtı; 22.15 pastayı yedi; 22.30 gitti.",
+   "sonuc": "Mutfak kapısını tilki değil rüzgâr açmıştır.",
    "celdiriciler": {
-    "A": "went doğru.",
-    "C": "Genel gerçek; geniş zaman doğru.",
-    "D": "was doğru."
+    "A": "Kapı (gate) ile mutfak kapısını (door) karıştırır; tilki bahçeye kapıdan girmiştir.",
+    "C": "Tilkinin pasta yemeyeceğini düşünür; kamera notunda yediği yazar.",
+    "D": "'Half past ten' ifadesini 10.00 sanır; not 22.30'u gösterir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T08.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "restoranın gece kamerası",
+   "gorsel_islev": "Gerçekte ne olduğu yalnız kamera notlarındadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Gerçekte ne olduğu yalnız kamera notlarındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T09",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -295,30 +326,32 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem watched a documentary last night. Today he is reporting on it to the class, and he shows the programme's information screen.\n\n**Which report is correct, according to the information screen?**",
    "secenekler": [
-    "I watched a documentary about elephants. They ate meat.",
-    "I watch a documentary about elephants every day.",
-    "Elephants were the tallest animals.",
-    "I watched a documentary about elephants. They eat about 150 kg of food a day."
+    "I watched a film about elephants. They were the tallest animals.",
+    "I watch a film about elephants. They ate 150 kg of meat.",
+    "I watched a film about elephants. They live alone in Africa.",
+    "I watched a film about elephants. They eat a lot every day."
    ],
    "cevap": "D",
    "ilke": "Belgeseli izleme geçmiş zamanda, hayvanlarla ilgili genel bilgi geniş zamanda verilir; bilgi ekranla uyumlu olmalıdır.",
    "veri": "Ekran: Giants of Africa · elephants · eat about 150 kg of food a day · live in herds · the biggest land animals.",
    "sonuc": "I watched a documentary… They eat about 150 kg… Cevap D.",
    "celdiriciler": {
-    "A": "Filler et yemez; genel bilgi geçmiş zamanda verilmiş.",
-    "B": "Her gün izlemiyor; dün akşam izledi.",
-    "C": "Filler en büyük kara hayvanıdır, en uzun değil."
+    "A": "Genel bilgiyi geçmiş zamanla verir, 'biggest' ile 'tallest' sıfatını karıştırır.",
+    "B": "İki cümlenin zamanını ters kullanır; ekranda et bilgisi de yoktur.",
+    "C": "Zamanları doğru kullanır, ekrandaki 'live in herds' bilgisini atlar."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T09.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T10",
    "tip": "Bağlam · zaman ifadesi",
    "kalip": "Bağlam · zaman ifadesi",
@@ -335,24 +368,25 @@
     "yesterday"
    ],
    "cevap": "C",
-   "ilke": "nowadays = bugünlerde.",
-   "veri": "Şimdiki/genel durum.",
-   "sonuc": "nowadays. Cevap C.",
+   "ilke": "Geniş zaman bugünlerde süren durumları anlatır ve 'nowadays' gibi ifadelerle kullanılır.",
+   "veri": "last year, two days ago, yesterday geçmişi; nowadays bugünleri gösterir.",
+   "sonuc": "Ece pandaların bugünkü durumu için 'nowadays' kullanabilir.",
    "celdiriciler": {
-    "A": "Geçmiş.",
-    "B": "Geçmiş.",
-    "D": "Geçmiş."
+    "A": "'Year' sözcüğünü genel bir süre sanır; 'last year' geçmişi gösterir.",
+    "B": "'Two days' süresini şimdiyle ilişkilendirir; 'ago' geçmişi gösterir.",
+    "D": "En yakın günü bugün sayar; 'yesterday' geçmiş zaman ister."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T11",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -361,32 +395,42 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Class 7-B went to the bird sanctuary on Tuesday. The class report has a timetable.\n\n**What did the class do at the end of the trip, according to the timetable?**",
+   "kok": "Can wants to be a sports reporter, so he practises with the notes from an old match. A stork landed on the pitch in that match! He talks about minute 25 as if it is happening now.\n\n**What should Can say?**",
    "secenekler": [
-    "They arrived at the sanctuary.",
-    "They saw storks building nests.",
-    "They watched a film about flamingos.",
-    "They had lunch by the lake."
+    "The match started again, and the stork flew away.",
+    "The players are running, and the stork is landing.",
+    "The match stopped, and the stork is eating a fish.",
+    "The match stopped, and the stork is flying away."
    ],
    "cevap": "C",
-   "ilke": "'At the end' ifadesi tablodaki son saatle eşleştirilir.",
-   "veri": "09.00 arrived at the sanctuary; 10.00 saw storks building nests; 12.00 had lunch by the lake; 14.00 watched a film about flamingos.",
-   "sonuc": "Son etkinlik 14.00'te flamingo filmi. Cevap C.",
+   "ilke": "Şimdiki dakikadan önceki olay geçmiş zamanla, o anda süren olay 'is / are + -ing' ile anlatılır.",
+   "veri": "21: maç durdu. 24–25: leylek balığı yiyor. 26: uçacak. 27: maç yeniden başlayacak.",
+   "sonuc": "25. dakikada maç durmuştur ve leylek balık yemektedir.",
    "celdiriciler": {
-    "A": "Gezinin başındadır.",
-    "B": "Sabah 10.00'dadır.",
-    "D": "Öğle saatindedir."
+    "A": "27. dakikayı okur; bu olaylar henüz olmamıştır.",
+    "B": "20. dakikada olanları şimdi oluyormuş gibi anlatır.",
+    "D": "İlk bölümü doğru kurar, 26. dakikadaki uçuşu 25. dakikaya koyar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
-   "gorsel": "gorseller/T11.png",
+   "gorsel": "gorseller/v3_T11.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "sahaya inen leylek, canlı anlatım",
+   "gorsel_islev": "Olayların hangi dakikada olduğu yalnız notlardadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Olayların hangi dakikada olduğu yalnız notlardadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T12",
    "tip": "Bağlam · rapor",
    "kalip": "Bağlam · rapor",
@@ -403,24 +447,25 @@
     "All the deer died."
    ],
    "cevap": "A",
-   "ilke": "Geçmiş-şimdi karşılaştırma.",
-   "veri": "20 → 150.",
-   "sonuc": "Arttı. Cevap A.",
+   "ilke": "Değişim, geçmişteki sayı ile bugünkü sayı karşılaştırılarak anlatılır.",
+   "veri": "Korucu ve grafik: on yıl önce 20 geyik, şimdi 150 geyik.",
+   "sonuc": "Geyik sayısı artmıştır (it increased).",
    "celdiriciler": {
-    "B": "20 → 150.",
-    "C": "Değişti.",
-    "D": "150 var."
+    "B": "İki sütunu ters sırayla okur; 20 geçmişe, 150 bugüne aittir.",
+    "C": "'Protected' sözcüğünü 'aynı kaldı' diye yorumlar; sayı 20'den 150'ye çıkmıştır.",
+    "D": "'Only 20 deer' ifadesinden geyiklerin öldüğünü çıkarır; bugün 150 geyik vardır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T12.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T13",
    "tip": "Bağlam · neden",
    "kalip": "Bağlam · neden",
@@ -429,66 +474,72 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "After the meeting, the local newspaper writes about the ranger's report:\n\n<i>\"Ten years ago, there were only 20 deer in this forest. We protected them. Now there are 150 deer.\"</i>\n\n**Why are there more deer now, according to the report?**",
+   "kok": "Elif tells the class: <i>\"A fox visits our school garden at night.\"</i> Nobody has ever seen the fox, so her teacher asks, \"How do you know that?\"\n\n**Which answer supports Elif's report best?**",
    "secenekler": [
-    "Because people hunted them.",
-    "Because the rangers protected them.",
-    "Because the forest is smaller.",
-    "Because there were 20 deer."
+    "Foxes usually live in forests and hunt at night.",
+    "We found its footprints in the snow this morning.",
+    "Our garden is very quiet and dark at night.",
+    "I read a story about a fox last night."
    ],
    "cevap": "B",
-   "ilke": "Neden metinden çıkarılır.",
-   "veri": "'We protected them.'",
-   "sonuc": "Korundukları için. Cevap B.",
+   "ilke": "Bir olayın kanıtı, o yerde olduğunu gösteren somut bir izdir.",
+   "veri": "Karda bulunan ayak izleri tilkinin gece bahçede yürüdüğünü gösterir.",
+   "sonuc": "Elif'in raporunu en iyi destekleyen cümle ayak izleriyle ilgili olandır.",
    "celdiriciler": {
-    "A": "Metinde yok.",
-    "C": "Metinde yok.",
-    "D": "Neden değil."
+    "A": "Tilkilerle ilgili genel bilgi verir; okul bahçesine geldiğini göstermez.",
+    "C": "Tilkinin gelebileceği ortamı anlatır; gerçekten geldiğini kanıtlamaz.",
+    "D": "'Fox' ve 'night' sözcüklerini eşler; hikâye bahçeyle ilgili bir kanıt değildir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "bahçedeki ziyaretçi"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T14",
    "tip": "Görselli · olumsuz kök",
    "kalip": "Görselli · olumsuz kök",
    "beceri": "tutarlılık",
    "zorluk": "orta",
-   "uyaran": "not",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Kerem made notes on the class trip to the aquarium. Now he is writing his report.\n\n**Which sentence can Kerem NOT write in his report, according to his notes?**",
+   "kok": "Yusuf talks to an old man for the school magazine. The man says: <i>\"Thirty years ago, I worked at a circus. The elephants danced there every evening, and they weren't happy. Today I work at an elephant park. The elephants walk free, and nobody rides them.\"</i>\n\n**Which report is correct for the magazine?**",
    "secenekler": [
-    "We arrived at 10 a.m.",
-    "We saw sharks.",
-    "We watched a dolphin show.",
-    "We saw the penguins sleeping."
+    "He works at a circus every evening, and he visits an elephant park at weekends.",
+    "He worked at an elephant park in the past, but now he works at a circus.",
+    "He worked at a circus in the past, and now he rides elephants in a park.",
+    "He worked at a circus in the past, but now he works at an elephant park."
    ],
    "cevap": "D",
-   "ilke": "Olumsuz kökte her cümle notlarla karşılaştırılır; penguenler uyumuyor, yüzüyordu.",
-   "veri": "Notlar: 10.00 arrived; 10.30 saw sharks; 12.00 the penguins were swimming; 14.00 watched a dolphin show.",
-   "sonuc": "Penguenler yüzüyordu, uyumuyordu. Cevap D.",
+   "ilke": "'I' ile anlatılan bilgi 'he' ile yazılırken olayların zamanı değişmez.",
+   "veri": "Geçmiş: 'I worked at a circus'. Şimdi: 'I work at an elephant park'.",
+   "sonuc": "İki zamanı da doğru aktaran cümle D'dir.",
    "celdiriciler": {
-    "A": "10.00'da vardılar.",
-    "B": "10.30'da köpekbalıklarını gördüler.",
-    "C": "14.00'te yunus gösterisi izlediler."
+    "A": "'Worked' fiilindeki geçmiş zamanı görmez, iki işi de bugüne taşır.",
+    "B": "'Thirty years ago' ile 'today' bilgilerinin yerini değiştirir.",
+    "C": "Geçmişi doğru aktarır, 'nobody rides them' cümlesini ters anlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
-   "gorsel": "gorseller/T14.png",
+   "gorsel": null,
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "röportajı habere çevirme"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T15",
    "tip": "Bağlam · yapı",
    "kalip": "Bağlam · yapı",
@@ -497,32 +548,35 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf is writing a report about his visit to the monkey house:\n\n<i>\"When we arrived, the monkeys ______ bananas.\"</i>\n\n**Which verb form fills the blank correctly?**",
+   "kok": "Selin's report on the class trip has a missing sentence.\n\n<i>We arrived at the lake at nine o'clock to watch the birds. ______ So we sat in the bus and sang songs for an hour. Then the sky was blue again, and we saw hundreds of flamingos.</i>\n\n**Which sentence completes the report?**",
    "secenekler": [
-    "are eating",
-    "were eating",
-    "was eating",
-    "eat"
+    "It is raining heavily.",
+    "It was raining heavily.",
+    "The birds were beautiful.",
+    "The bus was very late."
    ],
    "cevap": "B",
-   "ilke": "Geçmişte devam eden: were + V-ing.",
-   "veri": "the monkeys (çoğul).",
-   "sonuc": "were eating. Cevap B.",
+   "ilke": "Eksik cümle hem geçmiş zamanda olmalı hem de sonraki 'So we sat in the bus' sonucunun nedenini vermelidir.",
+   "veri": "Otobüste beklediler; sonra gökyüzü yeniden mavi oldu → yağmur yağıyordu.",
+   "sonuc": "Nedeni ve zamanı doğru veren cümle B'dir.",
    "celdiriciler": {
-    "A": "Geçmiş.",
-    "C": "Çoğul.",
-    "D": "Geçmiş an."
+    "A": "Yağmur nedenini bulur ama geçmiş olayı şimdiki zamanla anlatır.",
+    "C": "Zamanı doğru seçer; bu cümle otobüste bekleme nedenini açıklamaz.",
+    "D": "Otobüsle ilgili bir neden düşünür; otobüs göle dokuzda varmıştır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "göl gezisi raporu"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T16",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -543,20 +597,22 @@
    "veri": "Grafik: panda 6; sea turtle 14; snow leopard 9; elephant 3.",
    "sonuc": "Deniz kaplumbağasına 14 oy. Cevap D.",
    "celdiriciler": {
-    "A": "En çok oy deniz kaplumbağasına.",
-    "B": "Dokuz oy kar leoparına.",
-    "C": "Fil 3 oy aldı."
+    "A": "Raporu ilk sütuna bakarak yazar; panda 6 oy, deniz kaplumbağası 14 oy almıştır.",
+    "B": "Kar leoparının 9 oyunu filin oyu sanır; fil 3 oy almıştır.",
+    "C": "En kısa sütunu sıfır sayar; file üç öğrenci oy vermiştir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T16.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T17",
    "tip": "Uzun şıklı · rapor",
    "kalip": "Uzun şıklı · rapor",
@@ -567,30 +623,32 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem made notes in his notebook on a trip to a national park. Now he wants to write a report.\n\n**Which report is the best, according to Kerem's notes?**",
    "secenekler": [
-    "Last Sunday I went to the national park. I saw two foxes. They were playing. Foxes usually live in forests.",
-    "Last Sunday I go to the park. I see two foxes.",
+    "Last Sunday I saw two foxes. They were playing.",
+    "Last Sunday I see two foxes. They are playing.",
     "Next Sunday I will see two foxes in the park.",
-    "Foxes were playing in the city every day."
+    "Last Sunday I saw two foxes. They were sleeping."
    ],
    "cevap": "A",
    "ilke": "Notlardaki geçmiş deneyim geçmiş zamanla, genel bilgi geniş zamanla yazılmalıdır.",
    "veri": "Notlar: Last Sunday – national park – saw two foxes – they were playing – foxes usually live in forests.",
    "sonuc": "A bütün bilgileri doğru zamanlarla verir.",
    "celdiriciler": {
-    "B": "Geçmiş deneyim geniş zamanla yazılmış.",
-    "C": "Gelecek zaman; olay geçti.",
-    "D": "Şehirde ve her gün değil."
+    "B": "Bilgileri doğru aktarır ama geçmiş geziyi geniş zamanla yazar.",
+    "C": "'Last' ile 'next' sözcüklerini karıştırır; gezi yapılmıştır.",
+    "D": "Zamanı doğru kullanır, notlardaki 'playing' bilgisini yanlış aktarır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": "gorseller/T17.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T18",
    "tip": "Bağlam · soru-cevap",
    "kalip": "Bağlam · soru-cevap",
@@ -601,30 +659,31 @@
    "kok_tipi": "olumlu",
    "kok": "After the nature club, the teacher asks Defne about owls.\n\n**Teacher:** What did you learn about owls?\n**Defne:** ______\n\n**Which answer is a good report?**",
    "secenekler": [
-    "I learn owls.",
-    "I learnt that owls hunt at night and sleep during the day.",
-    "Owls hunted at night yesterday only.",
-    "I don't like owls."
+    "I learn owls at the club every day.",
+    "I learnt that owls hunt at night.",
+    "I learnt that owls hunted only yesterday.",
+    "I like owls because they have big eyes."
    ],
    "cevap": "B",
-   "ilke": "Geçmiş (learnt) + genel gerçek (hunt).",
-   "veri": "Rapor.",
-   "sonuc": "İlk seçenek. Cevap B.",
+   "ilke": "Öğrenme olayı geçmişte olmuştur, öğrenilen bilgi ise hâlâ geçerli olduğu için geniş zamanda kalır.",
+   "veri": "'I learnt' (geçmiş) + 'owls hunt at night' (genel gerçek).",
+   "sonuc": "Defne'nin öğrendiği bilgiyi doğru aktaran cevap B'dir.",
    "celdiriciler": {
-    "A": "Eksik ve zaman hatalı.",
-    "C": "Genel gerçeği geçmişe bağlamış.",
-    "D": "Öğrendiğini raporlamıyor."
+    "A": "Kulübü hatırlar ama ne öğrendiğini söylemez, zamanı da yanlış kullanır.",
+    "C": "Genel gerçeği geçmişte bir kez olmuş bir olay gibi aktarır.",
+    "D": "Soru öğrendiğini sorar; bu cevap beğenisini anlatır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T19",
    "tip": "Bağlam · bağlaç",
    "kalip": "Bağlam · bağlaç",
@@ -633,62 +692,75 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The zoo website has a short report about two pandas:\n\n<i>\"The pandas were born in 2020, ______ now they are big and strong.\"</i>\n\n**Which word completes the report?**",
+   "kok": "Ali wrote this news for the class newspaper.\n\n<i>Last night, a bat flew into the school library. The librarian opened the windows and turned off the lights. Ten minutes later, the bat flew out. The library is open today as usual.</i>\n\n**Which headline is correct for Ali's news?**",
    "secenekler": [
-    "because",
-    "and",
-    "but",
-    "or"
+    "The School Library Is Closed Because of a Bat",
+    "A Bat Visited the School Library Last Night",
+    "Students Are Looking for a Bat in the Library",
+    "A Bat Lives in the School Library Now"
    ],
    "cevap": "B",
-   "ilke": "Ekleme: and.",
-   "veri": "Doğum + şimdiki durum.",
-   "sonuc": "and. Cevap B.",
+   "ilke": "Başlık olayı doğru zamanda ve haberdeki sonuçla çelişmeden vermelidir.",
+   "veri": "Dün gece girdi, on dakika sonra çıktı; kütüphane bugün açık.",
+   "sonuc": "Olayı geçmişte kalmış kısa bir ziyaret olarak veren başlık B'dir.",
    "celdiriciler": {
-    "A": "Neden-sonuç değil.",
-    "C": "Karşıtlık yok.",
-    "D": "Seçenek yok."
+    "A": "Olayın sonucunu tahmin eder; son cümle kütüphanenin açık olduğunu söyler.",
+    "C": "Yarasanın hâlâ içeride olduğunu sanır; on dakika sonra çıkmıştır.",
+    "D": "'Flew into' bilgisini kalıcı bir durum sanır, 'flew out' ifadesini atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "sınıf gazetesine başlık"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_T20",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
    "beceri": "rapor",
    "zorluk": "orta",
-   "uyaran": "TV sayfası",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali watched a programme about wolves last night. Today he is reporting on it, and he shows the programme page from the TV website.\n\n**Which report is correct, according to the programme page?**",
+   "kok": "Class 7-B watched some frog eggs in a tank and wrote notes. On Day 60, visitors come to the class, and Kerem reports on the project.\n\n**What does Kerem say to the visitors?**",
    "secenekler": [
-    "Last night wolves were sleeping alone.",
-    "Wolves eat leaves.",
-    "Last night I watched wolves on TV. They usually hunt at night and live in packs.",
-    "I watch wolves on TV last night."
+    "At first there were frogs, and now there are small eggs.",
+    "The tadpoles had legs on Day 10, and now they are eggs.",
+    "At first there were eggs, and now there are small frogs.",
+    "There are eggs now, and we will see tadpoles on Day 10."
    ],
    "cevap": "C",
-   "ilke": "Kişisel deneyim (watched) geçmiş zamanla, genel bilgiler geniş zamanla ve sayfadaki bilgilerle uyumlu verilir.",
-   "veri": "Sayfa: Wolves of the Mountains · last night 21.00 · Wolves usually hunt at night · They live in packs · They eat meat.",
-   "sonuc": "Last night I watched… They usually hunt at night and live in packs. Cevap C.",
+   "ilke": "Rapor ilk durumu geçmiş zamanla, bugünkü durumu geniş zamanla vermelidir.",
+   "veri": "1. gün yumurta, 10. gün iribaş, 40. gün arka bacaklar, 60. gün küçük kurbağalar.",
+   "sonuc": "Başlangıcı ve bugünü doğru anlatan cümle C'dir.",
    "celdiriciler": {
-    "A": "Kurtlar sürü hâlinde yaşar; geceleri avlanır.",
-    "B": "Kurtlar et yer.",
-    "D": "'last night' ile geçmiş zaman gerekir."
+    "A": "Olayların sırasını ters kurar; ilk gün yalnız yumurtalar vardır.",
+    "B": "Bacakların çıktığı günü karıştırır; 10. günde bacak yoktur.",
+    "D": "Projenin başındaymış gibi anlatır; bugün 60. gündür."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
-   "gorsel": "gorseller/T20.png",
+   "gorsel": "gorseller/v3_T20.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "sınıf akvaryumunda kurbağa",
+   "gorsel_islev": "Hangi gün neyin görüldüğü yalnız zaman çizelgesindedir.",
+   "cizim": {
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi gün neyin görüldüğü yalnız zaman çizelgesindedir.",
+    "durum": "cizildi"
+   }
   }
  ]
 }

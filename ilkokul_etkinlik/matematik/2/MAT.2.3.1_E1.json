@@ -3,64 +3,125 @@
  "sinif": 2,
  "kod": "MAT.2.3.1",
  "no": "01",
- "bicim": "bireysel",
+ "bicim": "grup",
  "sure": "2 ders saati",
  "kazanim": "Günlük yaşamda kullanılan nesneleri biçimsel özelliklerine göre geometrik cisim olarak sınıflandırabilme",
- "baslik": "Nesneler Hangi Cisme Benziyor?",
+ "baslik": "Yuvarlanır mı, Kayar mı?",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Nesnelere bak. Her nesnenin altındaki boşluğa benzediği cismin harfini yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.1/MAT.2.3.1_V02.png",
-    "gyuk": 56,
-    "alt": [
-     {
-      "tip": "ogeler",
-      "ogeler": [
-       "A · Küp",
-       "B · Küre",
-       "C · Silindir",
-       "D · Koni",
-       "E · Prizma",
-       "F · Piramit"
-      ]
-     }
-    ],
-    "cevap": "Zar A, futbol topu B, konserve C, dondurma külahı D, koli E, piramit maketi F, kamp çadırı E (üçgen prizma), pil C"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Rampadan hangisi yuvarlanıyor, hangisi kayıyor? Tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.1/MAT.2.3.1_V10.png",
-    "gyuk": 38,
+    "ikon": "deney",
+    "yonerge": "Bir defteri eğik tutup rampa yap. Nesneleri sırayla bırak, tabloyu doldur.",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.3.1/MAT.2.3.1_V10.png",
+    "gyuk": 48,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
        "Nesne",
-       "Yuvarlanır mı, kayar mı?",
-       "Neden?"
+       "Düz yüzü var mı?",
+       "Eğri yüzü var mı?",
+       "Yuvarlandı mı?"
       ],
       "satirlar": [
        [
         "Top",
         {
-         "cevap": "Yuvarlanır"
+         "cevap": "Yok"
         },
         {
-         "cevap": "Yüzeyi eğri"
+         "cevap": "Var"
+        },
+        {
+         "cevap": "Evet"
         }
        ],
        [
-        "Koli",
+        "Konserve kutusu (yan yatır)",
         {
-         "cevap": "Kayar"
+         "cevap": "Var"
         },
         {
-         "cevap": "Yüzeyleri düz"
+         "cevap": "Var"
+        },
+        {
+         "cevap": "Evet"
+        }
+       ],
+       [
+        "Karton kutu",
+        {
+         "cevap": "Var"
+        },
+        {
+         "cevap": "Yok"
+        },
+        {
+         "cevap": "Hayır"
+        }
+       ],
+       [
+        "Zar",
+        {
+         "cevap": "Var"
+        },
+        {
+         "cevap": "Yok"
+        },
+        {
+         "cevap": "Hayır"
+        }
+       ],
+       [
+        "Pil (yan yatır)",
+        {
+         "cevap": "Var"
+        },
+        {
+         "cevap": "Var"
+        },
+        {
+         "cevap": "Evet"
+        }
+       ]
+      ],
+      "satir_yuk": 10
+     }
+    ],
+    "cevap": "Top: yok, var, evet. Konserve ve pil: var, var, evet. Karton kutu ve zar: var, yok, hayır."
+   },
+   {
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "Tablodan bir kural çıkar: Bir nesnenin yuvarlanacağını nasıl anlarsın? Kuralını iki yeni nesnede sına.",
+    "satir": 2,
+    "cevap": "Eğri yüzü olan nesneler yuvarlanabilir; yalnız düz yüzleri olanlar yuvarlanmaz, kayar.",
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Yeni nesne",
+       "     Tahminim     ",
+       "Denedim, ne oldu?"
+      ],
+      "satirlar": [
+       [
+        "Huni ya da parti şapkası",
+        {
+         "cevap": "Yuvarlanır"
+        },
+        {
+         "cevap": "Dönerek yuvarlandı"
+        }
+       ],
+       [
+        "Silgi",
+        {
+         "cevap": "Yuvarlanmaz"
+        },
+        {
+         "cevap": "Kaydı ya da durdu"
         }
        ]
       ],
@@ -72,93 +133,87 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Nesneleri üç gruba ayır. Tablonun başlığına grubun adını, altına nesneleri yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.1/MAT.2.3.1_V09.png",
-    "gyuk": 40,
+    "ikon": "grup",
+    "yonerge": "Nesneleri biçimlerine göre üç gruba ayır. Her gruba benzediği cismin adını ver.",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.3.1/MAT.2.3.1_V09.png",
+    "kirp": [
+     0,
+     0.54,
+     1,
+     1
+    ],
+    "gyuk": 46,
     "alt": [
      {
       "tip": "siniflandir",
+      "yuk": 34,
       "gruplar": [
        {
-        "ad": "Küre",
-        "cevap": "futbol topu, plaj topu, balon"
+        "ad": "1. grup: ....................",
+        "cevap": "Küre: futbol topu, plaj topu, balon"
        },
        {
-        "ad": "Silindir",
-        "cevap": "konserve, pil, mum"
+        "ad": "2. grup: ....................",
+        "cevap": "Silindir: konserve kutusu, pil, mum"
        },
        {
-        "ad": "Prizma",
-        "cevap": "koli, kitap, zar"
+        "ad": "3. grup: ....................",
+        "cevap": "Prizma: koli, kitaplar, küp biçimli kutu"
        }
-      ],
-      "yuk": 20
+      ]
      }
-    ]
+    ],
+    "cevap": "Küre: futbol topu, plaj topu, balon. Silindir: konserve kutusu, pil, mum. Prizma: koli, kitaplar, küp biçimli kutu."
    },
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Kerem nesneleri gruplamış ama bir hata yapmış. Yanlış yerdeki nesneyi daire içine al ve nedenini yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.1/MAT.2.3.1_V07.png",
-    "gyuk": 34,
-    "satir": 1,
-    "cevap": "1. çemberdeki koni; koni silindir değildir (sivri ucu var)."
-   },
-   {
-    "tip": "tablo",
-    "ikon": "gozle",
-    "rozet": "Evde",
-    "yonerge": "Evinde bu cisimlere benzeyen birer nesne bul. Tabloya yaz.",
-    "satir_yuk": 10,
-    "baslik": [
-     "Küp",
-     "Küre",
-     "Silindir",
-     "Koni"
-    ],
-    "satirlar": [
-     [
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ]
-    ],
-    "cevap": "Örnek: zar, portakal, bardak, külah"
+    "ikon": "dusun",
+    "yonerge": "Kerem nesneleri çemberlere koydu ama bir nesne yanlış yerde. Hangisi, neden oraya ait değil?",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.3.1/MAT.2.3.1_V07.png",
+    "gyuk": 50,
+    "satir": 2,
+    "cevap": "1. çemberdeki turuncu koni. Ötekiler silindire benzer; koninin sivri bir ucu vardır, iki tabanı yoktur."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Nesnelerin hangi cisme benzediğini söylerim.",
+  "Nesnenin düz ve eğri yüzlerini bulurum.",
   "Nesneleri biçimlerine göre gruplarım.",
-  "Yuvarlanan ve kayan nesneleri ayırırım."
+  "Bir nesnenin neden o gruba girdiğini anlatırım."
  ],
  "ogretmen": {
-  "amac": "Öğrenci günlük yaşamdaki nesneleri küp, küre, silindir, koni, prizma ve piramit modellerine benzeterek sınıflandırır.",
+  "amac": "Öğrenci nesnelerin düz ve eğri yüzlerini deneyerek fark eder, yuvarlanma kuralını kendisi çıkarır ve nesneleri benzedikleri geometrik cisme göre sınıflandırır.",
   "materyal": [
-   "Geometrik cisim modelleri",
-   "Evden getirilen kutu, top, konserve gibi nesneler"
+   "Her gruba kalın kapaklı defter ya da karton rampa",
+   "Top, konserve kutusu, karton kutu, zar, bitmiş pil",
+   "Huni ya da parti şapkası, silgi"
   ],
   "uygulama": [
-   "Derse sınıftaki nesnelerle başlayın; modelleri masaya koyun.",
-   "1. görevde harfleri birlikte okuyun.",
-   "2. görevde gerçek bir top ve kutuyu eğik bir kitap üzerinden kaydırın.",
-   "4. görevde Kerem’in hatasını sözlü tartışın."
+   "Rampayı alçak tutturun; nesneler itilmeden bırakılsın. Konserve kutusunun ağzı kapalı ya da kenarı bantlı olsun.",
+   "1. görevde her nesneye önce dokundurun, sonra denetin.",
+   "2. görevde kuralı siz söylemeyin; grupların kurallarını tahtaya yazıp iki yeni nesnede sınatın.",
+   "3. görevde grup adını öğrenci koysun; “neden aynı grupta?” diye sorun.",
+   "4. görevi sözlü tartıştıktan sonra yazdırın."
   ],
+  "kabul": [
+   "3. görevde “toplar, kutular, borular” gibi günlük adlar, gruplar doğruysa kabul edilir; ardından cismin adı söyletilir.",
+   "Küp biçimli kutuyu “küp” diye ayrı söyleyen öğrencinin yanıtı da doğrudur; küp özel bir prizmadır."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Yuvarlanan her nesne küredir.",
+    "soru": "Konserve kutusu da yuvarlandı. Topta olmayan hangi yüzü var?"
+   },
+   {
+    "yanilgi": "Koni ile silindir aynıdır.",
+    "soru": "İkisini ayrı ayrı masaya dik koy. Üst taraflarında ne görüyorsun?"
+   }
+  ],
+  "olcme": "Gruplarken renge ya da büyüklüğe değil biçime bakıyor mu? Gerekçesinde düz yüz, eğri yüz ya da sivri uç sözlerini kullanıyor mu?",
   "farklilastirma": {
-   "destek": "Önce yalnız üç cisimle (küp, küre, silindir) çalışın; dokunarak yüzeyleri hissettirin.",
-   "zengin": "Öğrenci sınıfta her cisim için iki örnek bulup fotoğrafını çizsin."
-  },
-  "olcme": "Öğrenci küp ile prizmayı, silindir ile koniyi ayırt edebiliyor mu? Gerekçe olarak yüzeyleri (düz, eğri) kullanıyor mu?"
- }
+   "destek": "Yalnız top, konserve kutusu ve karton kutuyla çalıştırın; yüzleri elle yoklatıp “düz, eğri” dedirtin.",
+   "zengin": "Öğrenci hem kayan hem yuvarlanan bir nesne bulup hangi yüzü üzerinde ne yaptığını göstersin."
+  }
+ },
+ "etk_sinifi": "E2"
 }

@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, \"Yön bulma araçları\" konulu konuşmasında deniz fenerini anlatırken aşağıdaki cümleleri kullanmıştır.",
+   "kok": "Bir öğrenci, köydeki yel değirmenini tanıtacağı konuşmanın cümlelerini kartlara yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Numaralı kartlardaki cümlelerde kullanılan düşünceyi geliştirme yollarını yazınız.",
-     "beklenen": "1: Tanımlama; 2: Benzetme; 3: Sayısal verilerden yararlanma",
-     "puan": 6
+     "kok": "<b>Üç karttaki düşünceyi geliştirme yollarını, onları gösteren sözle birlikte yazınız.</b>",
+     "beklenen": "1: Benzetme (“kollarını açmış bir bekçi gibi”). 2: Sayısal verilerden yararlanma (“günde 200 kilo”, “bugün 0”). 3: Tanık gösterme (değirmenci Ziya Dede'nin sözü). Kısmi puan: Her doğru yol 1 puan, onu gösteren söz 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: Benzetme (“kollarını açmış bir bekçi gibi”). 2: Sayısal verilerden yararlanma (“günde 200 kilo”, “bugün 0”). 3: Tanık gösterme (değirmenci Ziya Dede'nin sözü).",
+      "kismi": "Her doğru yol 1 puan, onu gösteren söz 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "1. karttaki cümleyi örnek alarak \"pusula\" için bir tanım cümlesi yazınız.",
-     "beklenen": "Örn. Pusula, mıknatıslı iğnesi her zaman kuzeyi gösteren ve yön bulmaya yarayan bir araçtır.",
-     "puan": 6
+     "kok": "<b>Bu konuşmaya, yel değirmeni ile su değirmenini karşılaştıran bir cümle ekleyiniz.</b>",
+     "beklenen": "Örnek: “Yel değirmeni rüzgâr durunca susarken su değirmeni dere aktıkça döner.” (İki değirmeni aynı yönden ele alan başka cümleler de kabul edilir.) Kısmi puan: İki değirmeni anan ama aynı yönden karşılaştırmayan cümle 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yel değirmeni rüzgâr durunca susarken su değirmeni dere aktıkça döner.” (İki değirmeni aynı yönden ele alan başka cümleler de kabul edilir.)",
+      "kismi": "İki değirmeni anan ama aynı yönden karşılaştırmayan cümle 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 tanımlama, 2 benzetme, 3 sayısal veri. b) Pusulanın ne olduğunu belirleyici özelliğiyle açıklayan tanım cümlesi.",
-   "puanlama_anahtari": {
-    "tam": "a'da üç yol doğru, b'de doğru tanım: 12 puan.",
-    "kismi": "a: her doğru yol 2 puan; b: tanım 6 puan (yalnız işlevi söylerse 3).",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Deniz feneri hakkında üç numaralı cümle kartı (tanım, benzetme, sayısal veri).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_K21_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K21_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.21. Konuşmasında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "1. Tema · düşünceyi geliştirme yolları",
    "no": 1,
-   "gorsel": "gorseller/T7_K21_OYSS_01.png"
+   "gorsel": "gorseller/T7_K21_OYSS_01_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,41 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem, \"İletişim araçlarının dünü ve bugünü\" konulu konuşmasına hazırlanırken aşağıdaki tabloyu oluşturmuştur.",
+   "kok": "Leyla, “Pilli saat mi, kurmalı saat mi?” konulu konuşması için bu tabloyu hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kerem'in tablodaki bilgileri konuşmasına aktarırken kullanacağı düşünceyi geliştirme yolunu yazınız ve bu yolu seçmesinin nedenini açıklayınız.",
-     "beklenen": "Karşılaştırma; iki aracı aynı özelliklere göre yan yana koyup benzer ve farklı yönlerini gösteriyor.",
-     "puan": 6
+     "kok": "<b>Tablonun iki satırını kullanarak kurmalı saati savunan, karşılaştırmaya dayalı iki cümle yazınız.</b>",
+     "beklenen": "Örnek: “Pilli saat her yıl yeni pil isterken kurmalı saat yalnız elinizi ister.” “Pilli saatin bozulan parçası atılır, kurmalı saatinki onarılır.” Kısmi puan: Her doğru cümle 3 puandır; karşılaştırma içermeyen ama tabloya uygun cümle 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Pilli saat her yıl yeni pil isterken kurmalı saat yalnız elinizi ister.” “Pilli saatin bozulan parçası atılır, kurmalı saatinki onarılır.”",
+      "kismi": "Her doğru cümle 3 puandır; karşılaştırma içermeyen ama tabloya uygun cümle 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tablonun bir satırından yararlanarak mektup ile görüntülü aramayı karşılaştıran bir cümle yazınız.",
-     "beklenen": "Örn. Mektup birkaç günde ulaşırken görüntülü arama anında bağlantı kurar. / Mektup yıllar sonra yeniden okunabilirken görüntülü arama kaydedilmezse kaybolur.",
-     "puan": 6
+     "kok": "<b>Tabloda kurmalı saatin aleyhine olan bilgiyi bulup Leyla'nın bunu konuşmasında nasıl ele alabileceğini açıklayınız.</b>",
+     "beklenen": "Aleyhine olan bilgi: Günde bir dakika geri kalabilmesi. Leyla bunu gizlemeden söyleyip “Bir dakikalık farkı her sabah kurarken düzeltirsiniz.” gibi bir yanıtla karşılayabilir. Kısmi puan: Bilgiyi doğru bulup nasıl ele alınacağını yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Aleyhine olan bilgi: Günde bir dakika geri kalabilmesi. Leyla bunu gizlemeden söyleyip “Bir dakikalık farkı her sabah kurarken düzeltirsiniz.” gibi bir yanıtla karşılayabilir.",
+      "kismi": "Bilgiyi doğru bulup nasıl ele alınacağını yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Karşılaştırma; aynı ölçütlere göre iki araç yan yana. b) Tablodaki bir satıra dayalı karşılaştırma cümlesi.",
-   "puanlama_anahtari": {
-    "tam": "a'da yol ve gerekçe, b'de tabloyla uyumlu karşılaştırma cümlesi: 12 puan.",
-    "kismi": "a: yol 3 + gerekçe 3; b: karşılaştırma var ama tabloyla çelişiyorsa 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: mektup ve görüntülü arama; ulaşma süresi, karşı tarafın görebildikleri, saklanabilirlik.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K21_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K21_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.21. Konuşmasında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "1. Tema · düşünceyi geliştirme yolları",
    "no": 2,
-   "gorsel": "gorseller/T7_K21_OYSS_02.png"
+   "gorsel": "gorseller/T7_K21_OYSS_02_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -97,41 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, okuma alışkanlığı konuşmasından sonra çevre kulübü için aşağıdaki afişi hazırlamıştır.",
+   "kok": "Bu sahnedeki konuşmacı, “Eski eşyalar yeni işler görebilir.” düşüncesini savunmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Afişin ilk cümlesinde kullanılan düşünceyi geliştirme yolunu yazınız; neyin neye benzetildiğini belirtiniz.",
-     "beklenen": "Benzetme; ağaçlar akciğere benzetilmiştir.",
-     "puan": 6
+     "kok": "<b>Konuşmacının bu düşünceyi örneklemek için görselden kullanabileceği iki eşyayı ve yeni işlerini yazınız.</b>",
+     "beklenen": "Lastik çiçek saksısı olmuştur; merdiven kitaplık olarak kullanılmaktadır; çaydanlık kuş yuvası ya da kuş yemliği yapılmıştır. (İkisi yeterlidir.) Kısmi puan: Her doğru eşya 1 puan, yeni işi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Lastik çiçek saksısı olmuştur; merdiven kitaplık olarak kullanılmaktadır; çaydanlık kuş yuvası ya da kuş yemliği yapılmıştır. (İkisi yeterlidir.)",
+      "kismi": "Her doğru eşya 1 puan, yeni işi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu benzetmeyle anlatılmak istenen düşünceyi açıklayınız ve afişin ikinci cümlesinin bu düşünceyi nasıl sürdürdüğünü yazınız.",
-     "beklenen": "Akciğerin vücuda nefes sağlaması gibi ağaçlar da şehrin havasını temizler; ikinci cümle ağaç kesilince şehrin \"nefes alamayacağını\" söyleyerek benzetmeyi sürdürür.",
-     "puan": 6
+     "kok": "<b>Bu düşünceyi benzetmeyle geliştiren bir cümle yazıp neyi neye benzettiğinizi belirtiniz.</b>",
+     "beklenen": "Örnek: “Eski eşya, rol değiştiren bir oyuncu gibidir.” Eski eşya oyuncuya benzetilmiştir. (Düşünceyle uyumlu başka benzetmeler de kabul edilir.) Kısmi puan: Benzetme kurup benzeyen ile kendisine benzetileni belirtmeyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Eski eşya, rol değiştiren bir oyuncu gibidir.” Eski eşya oyuncuya benzetilmiştir. (Düşünceyle uyumlu başka benzetmeler de kabul edilir.)",
+      "kismi": "Benzetme kurup benzeyen ile kendisine benzetileni belirtmeyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Benzetme; ağaç → akciğer. b) Ağaçlar şehrin havasını temizler; ikinci cümle aynı benzetmeyle ağaç kesmenin zararını anlatır.",
-   "puanlama_anahtari": {
-    "tam": "a'da yol ve benzetme ögeleri, b'de anlam ve ilişki: 12 puan.",
-    "kismi": "a: yol 3 + ögeler 3; b: anlam 3 + ikinci cümleyle ilişki 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çevre kulübü afişi: \"Ağaçlar, şehrin akciğerleridir...\" metni.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_K21_OYSS_03.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K21_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.21. Konuşmasında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "1. Tema · düşünceyi geliştirme yolları",
    "no": 3,
-   "gorsel": "gorseller/T7_K21_OYSS_03.png"
+   "gorsel": "gorseller/T7_K21_OYSS_03_v2.png",
+   "gorsel_islev": "Örnekler yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf, geri dönüşüm konulu konuşmasında okulunda yapılan bir atık sayımının sonuçlarını kullanacaktır.",
+   "kok": "Bir fırıncı, “Küçük porsiyon, israfı azaltır.” düşüncesini kasabadaki toplantıda bu grafikle savunacaktır. Fırın, mart başında küçük ekmek satmaya başlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki en büyük iki dilimin adlarını ve bu iki atık türünün toplam yüzdesini yazınız.",
-     "beklenen": "Kâğıt (%45) ve plastik (%25); toplam %70.",
-     "puan": 6
+     "kok": "<b>Grafikteki değişimi, bu düşünceyi destekleyen sayısal verili bir cümleyle anlatınız.</b>",
+     "beklenen": "Örnek: “Küçük ekmeğe geçtiğimiz mart ayında bayat ekmek, şubattaki 60'tan 35'e indi; nisanda 20 oldu.” Kısmi puan: Yalnız azalmayı söyleyip sayı kullanmayan cümle 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Küçük ekmeğe geçtiğimiz mart ayında bayat ekmek, şubattaki 60'tan 35'e indi; nisanda 20 oldu.”",
+      "kismi": "Yalnız azalmayı söyleyip sayı kullanmayan cümle 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu verileri kullanarak geri dönüşüme çağıran, sayısal verilerden yararlanılmış bir cümle yazınız.",
-     "beklenen": "Örn. Okulumuzda atılan atıkların %70'i geri dönüştürülebilen kâğıt ve plastikten oluşuyor; geri dönüşüm kutularını kullanırsak çöpümüzün büyük bölümünü yeniden kazanabiliriz.",
-     "puan": 6
+     "kok": "<b>Bir dinleyici, “Belki de o aylarda daha az ekmek pişirdiniz.” demiştir. Fırıncının bu itirazı yanıtlamak için hangi bilgiyi vermesi gerektiğini açıklayınız.</b>",
+     "beklenen": "Dört ayda pişirilen toplam ekmek sayısını vermelidir. Üretim aynı kalmışsa azalmanın nedeni küçük ekmek olabilir; üretim azalmışsa grafik tek başına kanıt sayılmaz. Kısmi puan: Yalnız gereken bilgiyi yazıp nedenini açıklamayan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Dört ayda pişirilen toplam ekmek sayısını vermelidir. Üretim aynı kalmışsa azalmanın nedeni küçük ekmek olabilir; üretim azalmışsa grafik tek başına kanıt sayılmaz.",
+      "kismi": "Yalnız gereken bilgiyi yazıp nedenini açıklamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Kâğıt %45, plastik %25; toplam %70. b) Grafikteki sayıları kullanan çağrı cümlesi.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki dilim ve toplam, b'de veriyle desteklenmiş çağrı: 12 puan.",
-    "kismi": "a: dilimler 3 + toplam 3; b: sayı kullanılmış 3 + çağrı 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Etiketli pasta grafik: okulda bir haftada atılan atıklar — kâğıt %45, plastik %25, yemek artığı %20, cam %10.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K21_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K21_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.21. Konuşmasında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "1. Tema · düşünceyi geliştirme yolları",
    "no": 4,
-   "gorsel": "gorseller/T7_K21_OYSS_04.png"
+   "gorsel": "gorseller/T7_K21_OYSS_04_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta \"Spor yapmanın önemi\" konulu kısa bir konuşma yapacaksınız. Konuşmanızın metnini yazınız. Metninizde ana düşüncenizi belirtiniz ve bu düşünceyi en az dört farklı düşünceyi geliştirme yolu (tanımlama, örnekleme, karşılaştırma, tanık gösterme, sayısal veri, benzetme) kullanarak destekleyiniz; kullandığınız yolların adlarını cümlelerin sonunda ayraç içinde belirtiniz.",
+   "kok": "Belediye, kasabanızdaki eski sinemanın yıkılıp yıkılmaması konusunda halkı dinleyecektir. Size üç dakikalık konuşma hakkı verilmiştir. <b>Görüşünüzü açıklayan konuşma metnini yazınız; düşüncenizi en az dört farklı geliştirme yoluyla destekleyiniz.</b> Kullandığınız yolun adını ilgili cümlenin sonunda ayraç içinde belirtiniz. Sayısal veri ve tanık için kurmaca bilgi kullanabilirsiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ana düşünceyi en az dört geliştirme yoluyla destekleyen konuşma metni.",
+   "beklenen": "Açık bir görüş (yıkılsın ya da korunsun), dinleyiciye uygun seslenme, düşünceyi gerçekten destekleyen en az dört farklı yol (tanımlama, örnekleme, karşılaştırma, tanık gösterme, sayısal veri, benzetme), adların doğru yazılması ve çağrı içeren bir bitiş. Puanlama: görüş 8, dört yol 28 (her biri 7: uygun cümle 5, doğru ad 2), giriş ile bitiş 9, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ana düşünce (8); dört yol doğru kullanılmış (28); yolların doğru adlandırılması (10); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Yolun adı yanlış ama cümle uygunsa 5 puan; aynı yolun ikinci kez kullanılması ayrıca puanlanmaz; görüşle ilgisiz destek cümlesi 2 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_K21_OYSS_05",
    "ogrenme_ciktisi": "T.K.7.21. Konuşmasında düşünceyi geliştirme yollarını kullanabilme",
    "hafta": "1. Tema · düşünceyi geliştirme yolları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

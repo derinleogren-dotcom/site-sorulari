@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, beslenme dersinde yapacağı konuşma için masadaki besinleri üç sepete ayırmaya karar vermiştir.",
+   "kok": "Çağla, “Mahallemizin Sesleri” konulu konuşması için gün boyunca duyduğu sesleri not etmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Besinleri üç gruba ayırıp sepetlerin etiketlerini yazınız.",
-     "beklenen": "Meyveler: elma, muz, armut; sebzeler: sebze tabağı; tahıl-süt: ekmek, süt",
-     "puan": 6
+     "kok": "<b>Bu sesleri tek ölçüte göre iki ya da üç gruba ayırarak yazınız.</b>",
+     "beklenen": "Örnek: Doğa sesleri: yağmur, martı, ağustos böceği. İnsan sesi: simitçinin seslenişi. Araç sesleri: korna, tramvay zili. (Tek ölçütle kurulan, bütün sesleri kapsayan başka gruplar da kabul edilir.) Kısmi puan: Grupları doğru kurup seslerin birini ya da ikisini açıkta bırakan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Doğa sesleri: yağmur, martı, ağustos böceği. İnsan sesi: simitçinin seslenişi. Araç sesleri: korna, tramvay zili. (Tek ölçütle kurulan, bütün sesleri kapsayan başka gruplar da kabul edilir.)",
+      "kismi": "Grupları doğru kurup seslerin birini ya da ikisini açıkta bırakan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kullandığınız ölçütü ve neden seçtiğinizi açıklayınız.",
-     "beklenen": "Besin grubu; anlamlı ve tutarlı",
-     "puan": 6
+     "kok": "<b>Kullandığınız ölçütü dinleyicilere duyuracak bir konuşma cümlesi yazınız.</b>",
+     "beklenen": "Ölçütü ve grupları açıkça bildiren bir cümle. Örnek: “Mahallemizin seslerini kaynağına göre üçe ayırıyorum: doğadan, insandan ve araçlardan gelenler.” Kısmi puan: Yalnız grupları sayıp ölçütü belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ölçütü ve grupları açıkça bildiren bir cümle. Örnek: “Mahallemizin seslerini kaynağına göre üçe ayırıyorum: doğadan, insandan ve araçlardan gelenler.”",
+      "kismi": "Yalnız grupları sayıp ölçütü belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Meyveler: elma, muz, armut; sebzeler: sebze tabağı; tahıl-süt: ekmek, süt; b) Besin grubu; anlamlı ve tutarlı",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Besinleri üç sepete ayırma.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_K13_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · konuşmada sınıflandırma",
    "no": 1,
-   "gorsel": "gorseller/T7_K13_V01.png"
+   "gorsel": "gorseller/T7_K13_OYSS_01_v2.png",
+   "gorsel_islev": "Sınıflandırılacak sesler yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sağlıklı beslenme konulu konuşma yapacak olan İrem, sunumunda bir ağaç diyagramı kullanacaktır; üst kutuları henüz doldurmamıştır.",
+   "kok": "Eski eşya pazarında tezgâhını tanıtan satıcı, eşyaları gruplandırarak anlatmak istemektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Diyagramdaki soru işaretli kutuları doldurunuz.",
-     "beklenen": "En üst: Besinler; ikinci sıra: Meyveler, Sebzeler, Süt ürünleri.",
-     "puan": 6
+     "kok": "<b>Tezgâhtaki eşyaları tek ölçüte göre iki gruba ayırınız; ölçütünüzü belirtiniz.</b>",
+     "beklenen": "Örnek ölçüt: malzeme. Bakır olanlar: cezve, güğüm. Ahşap olanlar: kaşık, tarak, küçük sandık. (Kullanım yeri gibi tek ve tutarlı başka ölçütler de kabul edilir.) Kısmi puan: Ölçütü belirtmeden doğru gruplar kuran cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: malzeme. Bakır olanlar: cezve, güğüm. Ahşap olanlar: kaşık, tarak, küçük sandık. (Kullanım yeri gibi tek ve tutarlı başka ölçütler de kabul edilir.)",
+      "kismi": "Ölçütü belirtmeden doğru gruplar kuran cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Her dala yeni bir örnek ekleyiniz.",
-     "beklenen": "Örn. muz; domates/kabak; süt/ayran.",
-     "puan": 6
+     "kok": "<b>Satıcının bu gruplandırmayı kullanarak söyleyebileceği üç cümlelik bir tanıtım yazınız.</b>",
+     "beklenen": "Birinci cümlede grupları duyuran, sonraki iki cümlede her grubu tezgâhtan bir örnekle tanıtan metin. Kısmi puan: Grupları duyurmayan ya da gruplardan birini örneklemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci cümlede grupları duyuran, sonraki iki cümlede her grubu tezgâhtan bir örnekle tanıtan metin.",
+      "kismi": "Grupları duyurmayan ya da gruplardan birini örneklemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En üst: Besinler; ikinci sıra: Meyveler, Sebzeler, Süt ürünleri.; b) Örn. muz; domates/kabak; süt/ayran.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: 6 puan (eksik/gerekçesiz 3); b: 6 puan (eksik/gerekçesiz 3).",
-    "sifir": "Yanıt yok ya da görselle ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Ağaç diyagramı: kök ve ikinci sıra kutuları \"?\" ile boş; yapraklarda elma, armut / ıspanak, havuç / peynir, yoğurt.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K13_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · konuşmada sınıflandırma",
    "no": 2,
-   "gorsel": "gorseller/T7_K13_OYSS_02.png"
+   "gorsel": "gorseller/T7_K13_OYSS_02_v2.png",
+   "gorsel_islev": "Sınıflandırılacak eşyalar yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen kulübünün tanıtım gününde hayvanlar iki halkadan oluşan bir şemayla gösterilmiştir.",
+   "kok": "Barış, sporları tanıtacağı konuşması için bir tablo hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yunusun neden iki halkanın kesişiminde yer aldığını açıklayınız.",
-     "beklenen": "Yunus hem memelidir (yavrusunu emzirir, akciğerle solunum yapar) hem de suda yaşar.",
-     "puan": 6
+     "kok": "<b>Tablodaki iki hatayı, nedenlerini belirterek yazınız.</b>",
+     "beklenen": "Birinci hata: “Suda yapılanlar” grubu, sporcu sayısına göre kurulan öteki gruplarla aynı ölçüte dayanmaz. İkinci hata: Maraton takım sporu değildir, bireysel gruba yazılmalıdır. Kısmi puan: Her doğru hata 1,5, her doğru neden 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci hata: “Suda yapılanlar” grubu, sporcu sayısına göre kurulan öteki gruplarla aynı ölçüte dayanmaz. İkinci hata: Maraton takım sporu değildir, bireysel gruba yazılmalıdır.",
+      "kismi": "Her doğru hata 1,5, her doğru neden 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kesişime eklenebilecek başka bir hayvan yazınız ve gerekçelendiriniz.",
-     "beklenen": "Balina / fok: hem memelidir hem suda yaşar.",
-     "puan": 6
+     "kok": "<b>Tabloyu tek ölçüte göre yeniden düzenleyerek grupları ve sporları yazınız.</b>",
+     "beklenen": "Takım sporları: voleybol, hentbol. Bireysel sporlar: maraton, okçuluk, yüzme. (Yapıldığı yere göre “suda / karada” ayrımı da kabul edilir.) Kısmi puan: Ölçütü teke indirip bir sporu yanlış yerleştiren cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Takım sporları: voleybol, hentbol. Bireysel sporlar: maraton, okçuluk, yüzme. (Yapıldığı yere göre “suda / karada” ayrımı da kabul edilir.)",
+      "kismi": "Ölçütü teke indirip bir sporu yanlış yerleştiren cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yunus hem memelidir (yavrusunu emzirir, akciğerle solunum yapar) hem de suda yaşar.; b) Balina / fok: hem memelidir hem suda yaşar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: 6 puan (eksik/gerekçesiz 3); b: 6 puan (eksik/gerekçesiz 3).",
-    "sifir": "Yanıt yok ya da görselle ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Venn şeması: memeliler ve suda yaşayan hayvanlar; kesişimde yunus.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_K13_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · konuşmada sınıflandırma",
    "no": 3,
-   "gorsel": "gorseller/T7_K13_OYSS_03.png"
+   "gorsel": "gorseller/T7_K13_OYSS_03_v2.png",
+   "gorsel_islev": "Öğrencinin hatalı sınıflandırması yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "7/A sınıfındaki öğrencilere en sevdikleri kitap türü sorulmuştur; her öğrenci tek cevap vermiştir.",
+   "kok": "Doğa kampının görevlisi, gelenlerin ulaşım biçimini anlatacağı bir konuşma hazırlamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki verileri \"kurmaca\" ve \"bilgilendirici\" kitaplar olarak iki gruba ayırıp sayılarını yazınız.",
-     "beklenen": "Kurmaca: roman + hikâye + masal = 18; bilgilendirici: biyografi + ansiklopedi = 6.",
-     "puan": 5
+     "kok": "<b>Ulaşım biçimlerini “motorlu” ve “motorsuz” diye iki gruba ayırıp her gruptaki kişi sayısını yazınız.</b>",
+     "beklenen": "Motorlu: otobüs, tren, otomobil; 45 + 30 + 55 = 130 kişi. Motorsuz: bisiklet, yürüyerek; 12 + 8 = 20 kişi. Kısmi puan: Grupları doğru kuran 2 puan, her doğru toplam için 1,5 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Motorlu: otobüs, tren, otomobil; 45 + 30 + 55 = 130 kişi. Motorsuz: bisiklet, yürüyerek; 12 + 8 = 20 kişi.",
+      "kismi": "Grupları doğru kuran 2 puan, her doğru toplam için 1,5 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu verileri gruplandırmak için farklı bir sınıflandırma ölçütü önerip açıklayınız.",
-     "beklenen": "Örn. hacmine göre (uzun / kısa kitaplar), hedef okuruna göre vb.; ölçüt tutarlı ve kapsayıcı olmalı.",
-     "puan": 6
+     "kok": "<b>Aynı verileri başka bir ölçüte göre gruplandırınız ve bu gruplandırmayı duyuran bir konuşma cümlesi yazınız.</b>",
+     "beklenen": "Örnek ölçüt: Aracı başkalarıyla paylaşma. Toplu taşıma 75 (otobüs, tren), bireysel ulaşım 75 (otomobil, bisiklet, yürüyerek). Cümle: “Konuklarımızın yarısı toplu taşımayla, yarısı kendi olanağıyla geldi.” Kısmi puan: Yeni ölçütü ve grupları doğru yazan 4 puan, uygun konuşma cümlesi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: Aracı başkalarıyla paylaşma. Toplu taşıma 75 (otobüs, tren), bireysel ulaşım 75 (otomobil, bisiklet, yürüyerek). Cümle: “Konuklarımızın yarısı toplu taşımayla, yarısı kendi olanağıyla geldi.”",
+      "kismi": "Yeni ölçütü ve grupları doğru yazan 4 puan, uygun konuşma cümlesi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Kurmaca: roman + hikâye + masal = 18; bilgilendirici: biyografi + ansiklopedi = 6.; b) Örn. hacmine göre (uzun / kısa kitaplar), hedef okuruna göre vb.; ölçüt tutarlı ve kapsayıcı olmalı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a: her grup doğru 2–3 puan; b: ölçüt 3, açıklama 3.",
-    "sifir": "Yanıt yok ya da grafikle ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Etiketli sütun grafik: 7/A sınıfında en sevilen kitap türü (24 öğrenci).",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_K13_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · konuşmada sınıflandırma",
    "no": 4,
-   "gorsel": "gorseller/T7_K13_OYSS_04.png"
+   "gorsel": "gorseller/T7_K13_OYSS_04_v2.png",
+   "gorsel_islev": "Kişi sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta \"Enerji kaynakları\" konulu kısa bir bilgilendirici konuşma yapacaksınız. Konuşmanızın metnini sınıflandırma yaparak yazınız. Metninizde enerji kaynaklarını en az bir ölçüte göre gruplara ayırınız, her gruba en az iki örnek veriniz, kullandığınız ölçütü açıkça belirtiniz ve sınıflandırmanın dinleyiciye katkısını bir cümleyle vurgulayınız.",
+   "kok": "Mahalle evindeki bir buluşmada “Evimizde Biriken Eşyalar” konulu kısa bir konuşma yapacaksınız.\n\n<b>Eşyaları tek ölçüte göre en az üç gruba ayırdığınız konuşmanızın metnini yazınız.</b> Ölçütünüzü dinleyicilere açıkça duyurunuz ve her grup için iki örnek veriniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Enerji kaynaklarını tutarlı bir ölçütle gruplayıp örnekleyen konuşma metni.",
+   "beklenen": "Açıkça duyurulan tek ölçüt (ör. kullanılma sıklığı, taşıdığı anı, ne yapılacağı); bu ölçüte göre çakışmayan en az üç grup; her gruba iki örnek; dinleyiciye seslenen bir başlangıç ve toparlayan bir bitiş. Puanlama: ölçütün duyurulması 10, çakışmayan üç grup 14, örnekler 14, konuşma bütünlüğü 8, yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ölçütün belirtilmesi (10); doğru gruplar (14); her gruba iki örnek (14); tutarlılık (8); yazım (7).",
-    "sifir": "Metin yok."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Yalnız iki grup kurulmuşsa grup ölçütünden 8 puan; ölçüt duyurulmamış ama gruplardan anlaşılıyorsa ölçütten 4 puan; eksik her örnek için 2 puan düşülür.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_K13_OYSS_05",
    "ogrenme_ciktisi": "T.K.7.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · konuşmada sınıflandırma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

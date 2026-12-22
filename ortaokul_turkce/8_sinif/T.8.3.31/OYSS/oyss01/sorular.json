@@ -13,40 +13,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, internette bulduğu bir siteyi değerlendirmek için dört maddelik bir kontrol listesi hazırlamaktadır.",
+   "kok": "Bir alışveriş sayfasında ev tipi hava temizleyicisi tanıtılmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin kontrol listesine dört güvenilirlik sorusu yazınız.",
-     "beklenen": "Yazar, tarih, kaynak, karşılaştırma",
-     "puan": 8
+     "kok": "<b>Sayfadaki iddianın güvenilirliğini sorgulamak için dört soru yazınız; her soru sayfadaki bir ayrıntıyla ilgili olsun.</b>",
+     "beklenen": "Örnek: “Bilim insanları” kimlerdir, hangi kurumda çalışır? %99 oranı hangi deneyle, nerede ölçülmüş? “Binlerce kullanıcı” bilgisi nereden alınmış? Sayfayı ürünü satan firma mı hazırlamış? Kısmi puan: Sayfadaki bir ayrıntıya dayanan her soru 2 puan, “Bu doğru mu?” gibi genel soru 1 puan alır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Bilim insanları” kimlerdir, hangi kurumda çalışır? %99 oranı hangi deneyle, nerede ölçülmüş? “Binlerce kullanıcı” bilgisi nereden alınmış? Sayfayı ürünü satan firma mı hazırlamış?",
+      "kismi": "Sayfadaki bir ayrıntıya dayanan her soru 2 puan, “Bu doğru mu?” gibi genel soru 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu listeyi kullanmanın yararını açıklayınız.",
-     "beklenen": "Uygun",
-     "puan": 4
+     "kok": "<b>Sayfayı hazırlayanın amacının verdiği bilgiyi nasıl etkileyebileceğini açıklayınız.</b>",
+     "beklenen": "Amaç ürün satmaktır; bu yüzden yalnız olumlu bilgiler seçilmiş, eksik yönler ya da karşıt sonuçlar verilmemiş olabilir. Kısmi puan: Yalnız “Satmak istiyor.” yazıp bunun bilgiye etkisini belirtmeyen cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Amaç ürün satmaktır; bu yüzden yalnız olumlu bilgiler seçilmiş, eksik yönler ya da karşıt sonuçlar verilmemiş olabilir.",
+      "kismi": "Yalnız “Satmak istiyor.” yazıp bunun bilgiye etkisini belirtmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yazar, tarih, kaynak, karşılaştırma; b) Uygun",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kontrol listesi: masada dizüstü bilgisayarın ekranına büyüteçle bakan Ali; yanında dört satırlık, kutucukları boş kontrol listesi.",
+    "tur": "web",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_31_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.31. Bilgi kaynaklarının güvenilirliğini sorgular.",
    "hafta": "2. Tema · kaynakların güvenilirliği",
    "no": 1,
-   "gorsel": "gorseller/T8_3_31_V14.png"
+   "gorsel": "gorseller/T8_3_31_OYSS_01_v2.png",
+   "baglam_alani": "mucize filtre",
+   "gorsel_islev": "Sayfanın içeriği yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,41 +60,46 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, dört farklı internet sitesini yazar, kaynak ve güncellik bakımından değerlendiren bir tablo hazırlamıştır.",
+   "kok": "Bir öğrenci, 1912’de batan “Yıldız” adlı kurmaca geminin batış nedenini araştırmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki bilgilere göre güvenilirliği en çok sorgulanması gereken iki siteyi, tablodan birer gerekçe vererek yazınız.",
-     "beklenen": "C: yazarı takma ad, kaynak yok, 2016'dan beri güncellenmemiş. D: yazar yok, kaynak belirsiz (\"Uzmanlar söylüyor\" kim olduğunu belirtmez), tarih yok.",
-     "puan": 8
+     "kok": "<b>Kaynakları en güvenilirden en az güvenilire sıralayınız ve ilk ile son sıradaki için birer gerekçe yazınız.</b>",
+     "beklenen": "Kabul edilen sıra: 3, 1, 2, 4 (3 ile 1 yer değiştirebilir). İlk: Mahkeme tutanağı olaydan hemen sonra, tanıkların ifadesiyle hazırlanmıştır. Son: Dizi kurmacadır, olayları değiştirebilir. Kısmi puan: Doğru sıralama 4 puan, her gerekçe 2 puandır; yalnız ilk ve sonu doğru yazan sıralama 2 puan alır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Kabul edilen sıra: 3, 1, 2, 4 (3 ile 1 yer değiştirebilir). İlk: Mahkeme tutanağı olaydan hemen sonra, tanıkların ifadesiyle hazırlanmıştır. Son: Dizi kurmacadır, olayları değiştirebilir.",
+      "kismi": "Doğru sıralama 4 puan, her gerekçe 2 puandır; yalnız ilk ve sonu doğru yazan sıralama 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "D sitesindeki \"Uzmanlar söylüyor\" ifadesinin neden kaynak sayılamayacağını açıklayınız ve en güvenilir bulduğunuz siteyi gerekçesiyle yazınız.",
-     "beklenen": "Uzmanların kim olduğu, hangi çalışmaya dayandığı belli değildir; doğrulanamaz. En güvenilir: B (kurum adı, ölçüm verisi, en güncel) ya da A (uzman yazar, 15 bilimsel kaynak).",
-     "puan": 4
+     "kok": "<b>Kaptanın torunuyla yapılan söyleşinin hangi nedenle dikkatli kullanılması gerektiğini açıklayınız.</b>",
+     "beklenen": "Torun olaya tanık değildir, duyduklarını aktarır; ayrıca dedesini korumak isteyebilir. (İki nedenden biri yeterlidir.) Kısmi puan: Nedeni belirtmeden “Güvenilmez.” yazan cevap 1 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Torun olaya tanık değildir, duyduklarını aktarır; ayrıca dedesini korumak isteyebilir. (İki nedenden biri yeterlidir.)",
+      "kismi": "Nedeni belirtmeden “Güvenilmez.” yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) C: yazarı takma ad, kaynak yok, 2016'dan beri güncellenmemiş. D: yazar yok, kaynak belirsiz (\"Uzmanlar söylüyor\" kim olduğunu belirtmez), tarih yok.; b) Uzmanların kim olduğu, hangi çalışmaya dayandığı belli değildir; doğrulanamaz. En güvenilir: B (kurum adı, ölçüm verisi, en güncel) ya da A (uzman yazar, 15 bilimsel kaynak).",
-   "puanlama_anahtari": {
-    "tam": "a) C ve D, tablodan gerekçeleriyle (her biri 3 puan); b) belirsiz kaynak açıklaması 3 + gerekçeli seçim 3 puan: 12 puan.",
-    "kismi": "a) Gerekçesiz site 1 puan; b) yalnız seçim 2 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: dört site (üniversite, resmî kurum, kişisel blog, \"Şok Haber\") için yazar, kaynak ve son güncelleme bilgileri dolu.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_31_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_31_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.31. Bilgi kaynaklarının güvenilirliğini sorgular.",
    "hafta": "2. Tema · kaynakların güvenilirliği",
    "no": 2,
-   "gorsel": "gorseller/T8_3_31_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_31_OYSS_02_v2.png",
+   "baglam_alani": "batık gemi araştırması",
+   "gorsel_islev": "Kaynakların özellikleri yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -96,41 +107,46 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Duru, sosyal medyada çok beğeni almış bir paylaşımla karşılaşmış ve paylaşımı dikkatle incelemeye başlamıştır.",
+   "kok": "Bir balıkçı, “İnanılmaz! Boyumdan büyük balık yakaladım!” notuyla bir fotoğraf paylaşmıştır. Bu sahne, fotoğraf çekilirken yandan görülen durumu göstermektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Paylaşımın güvenilir olmadığını gösteren iki ipucunu paylaşımdan örnek vererek yazınız.",
-     "beklenen": "Bilim insanlarının adı ve araştırma belirtilmemiş (\"Araştırın!\"); paylaşan hesap bal satıyor, çıkar ilişkisi var; abartılı ve kesin ifade (\"%40\", büyük harf, ünlemler); beğeni sayısı kanıt gibi sunuluyor — bunlardan ikisi",
-     "puan": 6
+     "kok": "<b>Fotoğrafın yanıltıcı olmasını sağlayan yöntemi, sahnedeki iki ayrıntıyla açıklayınız.</b>",
+     "beklenen": "Balık merceğe çok yakın tutulmuş, balıkçı arkada kalmıştır; bu yüzden balık olduğundan büyük görünür. Ayrıntılar: çubuğun ucundaki küçük balık, balıkçının geride durması, telefonun balığın hemen önünde olması. Kısmi puan: Yöntemi doğru yazıp tek ayrıntı gösteren cevap 4 puan, ayrıntı göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Balık merceğe çok yakın tutulmuş, balıkçı arkada kalmıştır; bu yüzden balık olduğundan büyük görünür. Ayrıntılar: çubuğun ucundaki küçük balık, balıkçının geride durması, telefonun balığın hemen önünde olması.",
+      "kismi": "Yöntemi doğru yazıp tek ayrıntı gösteren cevap 4 puan, ayrıntı göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu paylaşımdaki bilgiyi doğrulamak için atılacak iki adımı yazınız.",
-     "beklenen": "Araştırmanın adını/yazarını resmî ya da bilimsel kaynaklarda aramak; sağlık kurumlarının sitelerine bakmak; bir uzmana (doktor) danışmak; birden çok güvenilir kaynağı karşılaştırmak — bunlardan ikisi",
-     "puan": 6
+     "kok": "<b>Paylaşımı yalnız internette gören birinin, doğruluğunu sınamak için yapabileceği iki şeyi yazınız.</b>",
+     "beklenen": "Örnek: Aynı balığın başka açıdan çekilmiş fotoğrafını istemek; balığın türünü bulup ulaşabileceği boyu güvenilir kaynaktan öğrenmek; görseli ters aramayla araştırmak; yanındaki kişilere sormak. Kısmi puan: Bilgiyi gerçekten sınayan her adım 3 puandır; “Yorumlara bakmak.” 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Aynı balığın başka açıdan çekilmiş fotoğrafını istemek; balığın türünü bulup ulaşabileceği boyu güvenilir kaynaktan öğrenmek; görseli ters aramayla araştırmak; yanındaki kişilere sormak.",
+      "kismi": "Bilgiyi gerçekten sınayan her adım 3 puandır; “Yorumlara bakmak.” 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bilim insanlarının adı ve araştırma belirtilmemiş (\"Araştırın!\"); paylaşan hesap bal satıyor, çıkar ilişkisi var; abartılı ve kesin ifade (\"%40\", büyük harf, ünlemler); beğeni sayısı kanıt gibi sunuluyor — bunlardan ikisi; b) Araştırmanın adını/yazarını resmî ya da bilimsel kaynaklarda aramak; sağlık kurumlarının sitelerine bakmak; bir uzmana (doktor) danışmak; birden çok güvenilir kaynağı karşılaştırmak — bunlardan ikisi",
-   "puanlama_anahtari": {
-    "tam": "a) İki ipucu ve örnekleri (her biri 3 puan); b) iki doğrulama adımı (her biri 3 puan): 12 puan.",
-    "kismi": "a) Örneksiz ipucu 1-2 puan; b) her adım 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sosyal medya paylaşımı (gerçek metin): \"Bilim insanları kanıtladı: bal yiyen çocukların zekâsı %40 artıyor!!!\" — bilim insanı adı yok, aynı hesap bal satıyor, 48 bin beğeni.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_31_OYSS_03.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_31_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.31. Bilgi kaynaklarının güvenilirliğini sorgular.",
    "hafta": "2. Tema · kaynakların güvenilirliği",
    "no": 3,
-   "gorsel": "gorseller/T8_3_31_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_31_OYSS_03_v2.png",
+   "baglam_alani": "dev balık fotoğrafı",
+   "gorsel_islev": "Fotoğrafın nasıl çekildiği yalnız sahnedeki ayrıntılardan anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -138,41 +154,46 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulda \"Paylaşmadan Önce Düşün\" atölyesi düzenlenmiş; öğrencilerin doğrulama alışkanlıkları atölyeden önce ve sonra ölçülerek grafikte gösterilmiştir.",
+   "kok": "Bir ilçede 200 kişiye, internette gördükleri haberi paylaşmadan önce hangi denetimi yaptıkları sorulmuştur. Aynı ilçede en çok paylaşılan on haberin yedisi yanlış çıkmıştır; bu haberlerin tümünün başlığı metniyle çelişmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre \"her zaman\" ve \"hiçbir zaman\" yanıtlarının atölyeden önceki ve sonraki oranlarını, değişim miktarlarıyla yazınız.",
-     "beklenen": "Her zaman: %15 → %45 (30 puan artış). Hiçbir zaman: %50 → %15 (35 puan azalma).",
-     "puan": 5
+     "kok": "<b>Yanlış haberlerin bu kadar çok yayılmasını, grafikteki bir oranla ilişkilendirerek açıklayınız.</b>",
+     "beklenen": "Katılanların %60’ı yalnız başlığı okuyup paylaşmaktadır. Yanlış haberlerde başlık ile metin çeliştiği için metni okumayanlar bunu fark etmez. Kısmi puan: Oranı doğru seçip başlık–metin çelişkisiyle ilişki kurmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Katılanların %60’ı yalnız başlığı okuyup paylaşmaktadır. Yanlış haberlerde başlık ile metin çeliştiği için metni okumayanlar bunu fark etmez.",
+      "kismi": "Oranı doğru seçip başlık–metin çelişkisiyle ilişki kurmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Atölyenin etkisini grafiğe dayanarak değerlendiriniz ve okulda hâlâ hiç doğrulama yapmayan öğrenciler için bir etkinlik öneriniz.",
-     "beklenen": "Atölye etkili olmuştur; hiç doğrulamayanlar üçte birinden azına düşmüştür. Öneri: haftalık \"yanlış haber avı\" yarışması, doğrulama kontrol listesi afişi vb.",
-     "puan": 6
+     "kok": "<b>Bu ilçedekilere, grafikteki en büyük eksikliği gideren ve uygulanabilir iki kural yazınız.</b>",
+     "beklenen": "Örnek: Haberin metnini sonuna kadar okumadan paylaşma. Haberi başka iki kaynakta aramadan iletme. Kurallar metni okuma ya da kaynağı denetleme alışkanlığına yönelik olmalıdır. Kısmi puan: Eksikliği gideren her kural 3 puandır; “Dikkatli ol.” gibi belirsiz kural 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Haberin metnini sonuna kadar okumadan paylaşma. Haberi başka iki kaynakta aramadan iletme. Kurallar metni okuma ya da kaynağı denetleme alışkanlığına yönelik olmalıdır.",
+      "kismi": "Eksikliği gideren her kural 3 puandır; “Dikkatli ol.” gibi belirsiz kural 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Her zaman: %15 → %45 (30 puan artış). Hiçbir zaman: %50 → %15 (35 puan azalma).; b) Atölye etkili olmuştur; hiç doğrulamayanlar üçte birinden azına düşmüştür. Öneri: haftalık \"yanlış haber avı\" yarışması, doğrulama kontrol listesi afişi vb.",
-   "puanlama_anahtari": {
-    "tam": "a) Dört oran ve iki değişim doğru 6 puan; b) veriye dayalı değerlendirme 3 + etkinlik 3 puan: 12 puan.",
-    "kismi": "a) Oranlar doğru, değişim yanlış 3 puan; b) yalnız etkinlik 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 4,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplanmış sütun grafiği (%): doğrulama alışkanlığı atölye öncesi/sonrası — her zaman 15/45, bazen 35/40, hiçbir zaman 50/15.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_31_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_31_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.31. Bilgi kaynaklarının güvenilirliğini sorgular.",
    "hafta": "2. Tema · kaynakların güvenilirliği",
    "no": 4,
-   "gorsel": "gorseller/T8_3_31_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_31_OYSS_04_v2.png",
+   "baglam_alani": "haber okuma alışkanlığı",
+   "gorsel_islev": "Oranlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -180,21 +201,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Her gün bir bardak kola içmek kemikleri güçlendirir!\" başlıklı, kaynağı belirsiz bir sosyal medya paylaşımı gördüğünüzü düşününüz. Bu bilginin güvenilirliğini nasıl sorgulayacağınızı adım adım anlatan bir yazı yazınız. Yazınızda en az dört sorgulama ölçütü kullanınız ve sonunda bilgiyi paylaşıp paylaşmayacağınıza gerekçesiyle karar veriniz.",
+   "kok": "Mahallenizdeki mesaj grubunda “Göletin suyu mavi ışık saçıyor, dokunan iyileşiyor!” diyen, altında bulanık bir fotoğraf bulunan bir ileti dolaşmaktadır. İletiyi yazan belli değildir; yüzlerce kişi beğenmiştir. <b>Gruptakilere, bu iletinin güvenilirliğini nasıl sorguladığınızı anlatan bir yazı yazınız.</b> Yazınızda en az dört ölçüt kullanınız, yetkili bir kaynağa nasıl ulaşacağınızı belirtiniz ve iletiyi paylaşıp paylaşmayacağınızı gerekçesiyle açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Kaynağı belirsiz bilgiyi dört ölçütle sorgulayan yazı.",
+   "beklenen": "Ölçütler: yazanın kimliği ve uzmanlığı, tarih, kanıt (fotoğrafın niteliği), amaç, başka bağımsız kaynaklar, beğeninin kanıt olmaması. Yetkili kaynak: belediye, il sağlık ya da çevre müdürlüğü, üniversite. Sonuç: Doğrulanmadan paylaşılmamalıdır; sağlıkla ilgili yanlış bilgi zarar verebilir. Puanlama: dört ölçüt 24, yetkili kaynak 9, gerekçeli karar 10, anlatım ile yazım ve noktalama 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Dört ölçüt (20); adımların düzeni (12); gerekçeli karar (12); yazım (9).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "İletideki bir ayrıntıya uygulanan her ölçüt 6, yalnız adı yazılan ölçüt 2 puandır. Kararını yazıp gerekçe göstermeyen cevap karar ölçütünden 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 140,
    "kod": "T8_3_31_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.31. Bilgi kaynaklarının güvenilirliğini sorgular.",
    "hafta": "2. Tema · kaynakların güvenilirliği",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

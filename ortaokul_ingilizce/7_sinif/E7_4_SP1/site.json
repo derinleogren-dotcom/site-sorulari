@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T01",
    "tip": "Görselli · öneri",
    "kalip": "Görselli · öneri",
@@ -24,29 +24,37 @@
    "kok": "At the zoo, Ali takes a sandwich out of his bag and walks towards the lion cage. His father sees the sign and stops him.\n\n**What can Ali's father say, according to the picture?**",
    "secenekler": [
     "You should feed the lion now.",
-    "Let's feed all the animals.",
+    "You shouldn't take photos here.",
     "You shouldn't feed the animals.",
-    "Why don't you go into the cage?"
+    "You should eat your lunch later."
    ],
    "cevap": "C",
-   "ilke": "Uyarı-öneri: shouldn't.",
-   "veri": "Hayvan beslemek yasak.",
-   "sonuc": "You shouldn't feed the animals. Cevap C.",
+   "ilke": "Yapılmaması gereken bir davranış için 'You shouldn't…' ile öneri verilir.",
+   "veri": "Tabelada yiyecek vermek yasak işareti var; Ali sandviçle aslana yürüyor.",
+   "sonuc": "Babası hayvanları beslememesini söyler.",
    "celdiriciler": {
-    "A": "Hayvanat bahçesinde yemlemek yasaktır.",
-    "B": "Uygun değil.",
-    "D": "Tehlikeli."
+    "A": "Çocuğun yapmak istediği işi öneri sanır; tabeladaki yasak işaretini okumaz.",
+    "B": "Yasak işaretini doğru görür ama fotoğrafla ilgili sanır; işarette yiyecek vardır.",
+    "D": "Sandviçi görüp öğle yemeğini düşünür; sorun yemeğin saati değil aslana verilmesidir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": "gorseller/T01.png",
-   "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
+   "gorsel": "gorseller/v3_T01.png",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15",
+   "gorsel_islev": "Yasak işareti yalnız tabeladadır.",
+   "cizim": {
+    "tur": "resim",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yasak işareti yalnız tabeladadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T02",
    "tip": "Bağlam · diyalog",
    "kalip": "Bağlam · diyalog",
@@ -67,54 +75,66 @@
    "veri": "Afiş: Saturday – City Zoo: meet the baby giraffes!; Sunday – Science Museum: closed; Sunday – Bird Park: 10.00 – 17.00.",
    "sonuc": "Zürafalar hayvanat bahçesinde: Why don't we go to the zoo? Cevap A.",
    "celdiriciler": {
-    "B": "Geçmiş bir olayı anlatır; öneri değildir.",
-    "C": "Soru sorar; öneri değildir.",
-    "D": "Bilgi verir; öneri değildir."
+    "B": "'Zoo' sözcüğünü görüp seçer; cümle geçmiş bir geziyi anlatır, öneri değildir.",
+    "C": "'Giraffes' sözcüğünü eşler; bu bir beğeni sorusudur, öneri değildir.",
+    "D": "Zürafa hakkında bilgi verir; hafta sonu için bir öneri sunmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T03",
    "tip": "Bağlam · yapı",
    "kalip": "Bağlam · yapı",
    "beceri": "öneri tanıma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In the English lesson, the teacher writes four sentences about documentaries on the board.\n\n**Which sentence is a suggestion?**",
+   "kok": "Three friends want to see some animals together at the weekend. Defne reads all the messages and makes a suggestion.\n\n**Which suggestion is good for everybody?**",
    "secenekler": [
-    "I watched a documentary yesterday.",
-    "Let's watch a documentary about wild animals.",
-    "Documentaries are interesting.",
-    "Do you watch documentaries?"
+    "Let's take a long walk in the forest on Saturday morning.",
+    "Let's visit the free Butterfly House on Sunday afternoon.",
+    "Let's go to the free Bird Park on Sunday morning.",
+    "Let's buy tickets for the big zoo on Sunday afternoon."
    ],
    "cevap": "B",
-   "ilke": "Öneri kalıpları: Let's, Why don't we, How about, You should.",
-   "veri": "Let's…",
-   "sonuc": "İlk seçenek. Cevap B.",
+   "ilke": "Uygun öneri üç arkadaşın yazdığı üç koşulu birlikte sağlamalıdır.",
+   "veri": "Cumartesi yağmur var; Ali'nin pazar sabahı maçı var; Can'ın parası yok. Kalan: pazar öğleden sonra, ücretsiz.",
+   "sonuc": "Herkese uyan öneri pazar öğleden sonra ücretsiz Kelebek Evi'dir.",
    "celdiriciler": {
-    "A": "Geçmiş anlatım.",
-    "C": "Görüş.",
-    "D": "Soru."
+    "A": "Parasız olduğu için seçer; cumartesi yağmur yağacağını atlar.",
+    "C": "Ücretsiz etkinliği bulur, Ali'nin pazar sabahı maçı olduğunu atlar.",
+    "D": "Gün ve saati doğru bulur, Can'ın parasının olmadığını hesaba katmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T03.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "grup sohbetinde hafta sonu planı",
+   "gorsel_islev": "Üç arkadaşın koşulları yalnız sohbet ekranındadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Üç arkadaşın koşulları yalnız sohbet ekranındadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T04",
    "tip": "Görselli · grafik",
    "kalip": "Görselli · grafik",
@@ -125,30 +145,32 @@
    "kok_tipi": "olumlu",
    "kok": "In the nature club, Mr Kaya shows a poster from the \"Save the Tigers\" campaign and asks: <i>\"What should we do?\"</i>\n\n**Which suggestion is the most suitable, according to the poster?**",
    "secenekler": [
-    "We should hunt more tigers.",
-    "We should cut down forests.",
-    "We shouldn't care about tigers.",
-    "We should protect tigers and their forests."
+    "We should plant bamboo in the forests of Asia.",
+    "We should keep all the wild tigers in city zoos.",
+    "We should count the tigers in the world again.",
+    "We should stop people from cutting down forests."
    ],
    "cevap": "D",
    "ilke": "Önerinin afişteki sorunlara (avlanma, ormanların kesilmesi) çözüm getirmesi gerekir.",
    "veri": "Afiş: Wild tigers today: about 4,500 · Problems: hunting, cutting down forests · Help: protect forests, stop hunting.",
-   "sonuc": "Kaplanları ve ormanlarını korumalıyız. Cevap D.",
+   "sonuc": "Ormanların kesilmesini durdurmak afişteki soruna çözüm getirir.",
    "celdiriciler": {
-    "A": "Avlanma sorunun kendisidir.",
-    "B": "Orman kesimi sorunun kendisidir.",
-    "C": "Kampanyanın amacına terstir."
+    "A": "Kaplanı pandayla karıştırır; afişte besin sorunu yoktur.",
+    "B": "Kaplanları korumayı düşünür ama afişteki orman ve avlanma sorununu çözmez.",
+    "C": "4500 sayısını sorun sanır; yeniden saymak kaplanları korumaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T05",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -169,20 +191,22 @@
    "veri": "Tabela: Please stay on the paths · Take your rubbish home · Quiet zone: animals are sleeping · Don't touch or feed the animals.",
    "sonuc": "I, II ve IV uygun; III uygun değil. Cevap B.",
    "celdiriciler": {
-    "A": "III tabeladaki 'Quiet zone' kuralına terstir.",
-    "C": "III uygun değildir.",
-    "D": "III uygun değildir."
+    "A": "I'i doğru bulur, III'ün 'Quiet zone' kuralına ters olduğunu görmez.",
+    "C": "'Take your rubbish home' ile II'yi eşler, gürültü önerisini de uygun sayar.",
+    "D": "Son iki öncülü seçer; hayvanlar uyurken gürültü yapmak uygun değildir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T05.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T06",
    "tip": "Bağlam · cevap",
    "kalip": "Bağlam · cevap",
@@ -203,54 +227,66 @@
    "veri": "Ajanda: Saturday 10.00 piano lesson, 15.00 free; Sunday all day: visit Grandma in Bursa.",
    "sonuc": "Pazar günü büyükannesini ziyaret ediyor; kibarca reddeder. Cevap B.",
    "celdiriciler": {
-    "A": "Pazar günü boş değil.",
-    "C": "Pazar günü gidemez.",
-    "D": "Pazar günü Bursa'dadır."
+    "A": "Cumartesi öğleden sonraki 'free' yazısını pazar için okur.",
+    "C": "Öneriyi beğendiği için kabul eder; ajandadaki pazar gününe bakmaz.",
+    "D": "Cumartesi 10.00'daki piyano dersinin saatini buluşma saati sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T07",
    "tip": "Bağlam · cevap",
    "kalip": "Bağlam · cevap",
    "beceri": "kabul",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On a nature walk by the lake, Kerem says: <i>\"Let's take some photos of the birds.\"</i>\n\n**Ali:** ______ I have my camera with me.\n\n**Which answer completes Ali's reply?**",
+   "kok": "Ece finds a baby bird under a tree in her garden. It isn't hurt, and it has got feathers. Her cat is watching from the window. Ece's brother opens a page on the internet and reads the advice.\n\n**What should her brother suggest?**",
    "secenekler": [
-    "Good idea!",
-    "No, thanks.",
-    "I'm sorry, I can't.",
-    "I don't like photos."
+    "Let's leave the bird here and keep the cat inside.",
+    "Let's take the bird to the animal doctor quickly.",
+    "Let's put the bird back into its nest in the tree.",
+    "Let's take the bird home and give it some milk."
    ],
    "cevap": "A",
-   "ilke": "Öneriyi kabul etme.",
-   "veri": "Kamera yanında.",
-   "sonuc": "Good idea! Cevap A.",
+   "ilke": "Kuşun iki özelliği (yaralı mı, tüyü var mı) sayfada aynı satırda bulunur.",
+   "veri": "Yaralı değil + tüyleri var → 3. satır: 'Leave it there. Keep your pets away.'",
+   "sonuc": "Kuşu bırakıp kediyi içeride tutmak gerekir.",
    "celdiriciler": {
-    "B": "Devamı kabul ediyor.",
-    "C": "Devamıyla çelişir.",
-    "D": "Devamıyla çelişir."
+    "B": "Yaralı kuşlar için olan satırı okur; Ece'nin kuşu yaralı değildir.",
+    "C": "Tüyü olmayan yavruların satırını okur; bu kuşun tüyleri vardır.",
+    "D": "Yardım etmek ister ama sayfada olmayan, kuşa uygun olmayan bir iş ekler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T07.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "yerde yavru kuş",
+   "gorsel_islev": "Hangi durumda ne yapılacağı yalnız sayfadaki tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi durumda ne yapılacağı yalnız sayfadaki tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T08",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -271,54 +307,66 @@
    "veri": "Afiş: Owl night walk · every Friday 21.00 – 23.00 · Pine Forest · Owls sleep in the day and hunt at night.",
    "sonuc": "Ormana gece gitmeli. Cevap A.",
    "celdiriciler": {
-    "B": "Öğle vakti baykuşlar uyur.",
-    "C": "Etkinlik ormandadır, sahilde değil.",
-    "D": "Zeynep'in isteğine ters bir öneridir."
+    "B": "'Noon' sözcüğünü 'gece' sanır; baykuşlar gündüz uyur.",
+    "C": "Hem yeri hem zamanı yanlış okur; yürüyüş Pine Forest'ta ve gecedir.",
+    "D": "'Sleep in the day' bilgisinden baykuş aranmaması gerektiğini çıkarır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T08.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T09",
    "tip": "Bağlam · olumsuz kök",
    "kalip": "Bağlam · olumsuz kök",
    "beceri": "öneri tanıma",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Defne is preparing a poster called \"Help Wild Animals\". She wants to put only suggestions on it.\n\n**Which sentence is NOT a suggestion?**",
+   "kok": "The students in the nature club voted for four ideas. Ms. Aydın says: <i>\"I can say yes to an idea with ten or more votes, but we have only got 500 liras.\"</i>\n\n**What will Ms. Aydın suggest?**",
    "secenekler": [
-    "Let's adopt a wild animal online.",
-    "Why don't we read about pandas?",
-    "You should visit the national park.",
-    "Elephants live in Africa and Asia."
+    "Let's adopt a snow leopard online.",
+    "Let's make houses for the birds.",
+    "Let's visit the new zoo together.",
+    "Let's plant flowers for the bees."
    ],
    "cevap": "D",
-   "ilke": "Bilgi cümlesi öneri değildir.",
-   "veri": "Genel bilgi.",
-   "sonuc": "İlk seçenek. Cevap D.",
+   "ilke": "Fikir iki ölçütü birlikte sağlamalıdır: en az 10 oy ve en çok 500 lira.",
+   "veri": "Leopar 14 oy, 900 lira; kuş evi 9 oy, 300 lira; hayvanat bahçesi 12 oy, 1500 lira; çiçek 11 oy, 400 lira.",
+   "sonuc": "İki koşulu da sağlayan fikir arılar için çiçek dikmektir.",
    "celdiriciler": {
-    "A": "Öneri.",
-    "B": "Öneri.",
-    "C": "Öneri."
+    "A": "En çok oy alan fikri seçer, fiyatının 500 lirayı geçtiğine bakmaz.",
+    "B": "En ucuz fikri seçer, oyunun ondan az olduğunu atlar.",
+    "C": "Oy koşulunu sağlar ama 1500 lira paralarına yetmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T09.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "doğa kulübü oylaması",
+   "gorsel_islev": "Fikirlerin oyları ve fiyatları yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Fikirlerin oyları ve fiyatları yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T10",
    "tip": "Görselli · resim",
    "kalip": "Görselli · resim",
@@ -329,30 +377,32 @@
    "kok_tipi": "olumlu",
    "kok": "On a forest trip, Yusuf sees some rubbish on the grass near a bin.\n\n**Which suggestion fits the picture?**",
    "secenekler": [
-    "We should leave more rubbish.",
-    "Let's have another picnic.",
-    "You shouldn't use bins.",
-    "We should put our rubbish in the bin."
+    "We should have our picnic near the bin.",
+    "We shouldn't bring a bin to the forest.",
+    "We shouldn't walk on the green grass.",
+    "We should put this rubbish in the bin."
    ],
    "cevap": "D",
-   "ilke": "Görseldeki sorun → çözüm önerisi.",
-   "veri": "Çöp sorunu.",
-   "sonuc": "Çöpü kutuya atmalıyız. Cevap D.",
+   "ilke": "Öneri, resimde görülen soruna çözüm getirmelidir.",
+   "veri": "Yerde paket ve kutu var, çöp kutusu hemen yanda duruyor.",
+   "sonuc": "Çöpleri kutuya atmayı öneren cümle uygundur.",
    "celdiriciler": {
-    "A": "Uygunsuz.",
-    "B": "Sorunu çözmüyor.",
-    "C": "Ters."
+    "A": "Çöp kutusunu ve otları görüp piknik yeri önerir; yerdeki çöp kalır.",
+    "B": "Sorunun kutudan kaynaklandığını sanır; kutu çözümün parçasıdır.",
+    "C": "Otla ilgili başka bir kural düşünür; resimdeki sorun çöptür."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T10.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T11",
    "tip": "Bağlam · boşluk",
    "kalip": "Bağlam · boşluk",
@@ -361,66 +411,79 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "At the aquarium, Elif says to her brother:\n\n<i>______ we watch the penguins? They are very funny!</i>\n\n**Which words complete Elif's suggestion?**",
+   "kok": "It is snowing, and everything is white. Elif looks out of the window and says to her family: <i>\"There are some small birds on our balcony. They are looking for food under the snow, but they can't find any.\"</i>\n\n**Which suggestion will help the birds?**",
    "secenekler": [
-    "Let's",
-    "Why don't",
-    "How about",
-    "You should"
+    "Why don't we close the curtains tonight?",
+    "Why don't we put some seeds on the balcony?",
+    "Why don't we take a photo of the birds?",
+    "Why don't we wait for the birds in spring?"
    ],
    "cevap": "B",
-   "ilke": "Why don't we + V1?",
-   "veri": "we watch.",
-   "sonuc": "Why don't. Cevap B.",
+   "ilke": "İyi bir öneri söylenen soruna doğrudan çözüm verir.",
+   "veri": "Sorun: 'They are looking for food … they can't find any.' Çözüm: balkona tohum koymak.",
+   "sonuc": "Kuşlara yardım eden öneri balkona tohum koymaktır.",
    "celdiriciler": {
-    "A": "'Let's we' olmaz.",
-    "C": "'How about we watch' yerine 'How about watching'.",
-    "D": "'You should we' olmaz."
+    "A": "Kuşları soğuktan korumayı düşünür; perde kapatmak yiyecek sağlamaz.",
+    "C": "Kuşlarla ilgili hoş bir öneri seçer ama yiyecek sorununu çözmez.",
+    "D": "Kuşların ilkbaharda geleceğini düşünür; kuşlar şu anda açtır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "karlı günde balkon"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T12",
    "tip": "Bağlam · how about",
    "kalip": "Bağlam · how about",
    "beceri": "yapı",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre is writing a message to his friends about the weekend. He wants to make a suggestion with \"How about\".\n\n**Which of Emre's sentences is correct?**",
+   "kok": "The Kaya family is on holiday in a hotel near a forest in India. There is a bowl of fruit on their balcony table, and the window is open. Then Mr. Kaya sees a notice on the door.\n\n**What should Mr. Kaya suggest?**",
    "secenekler": [
-    "How about visiting the bird sanctuary?",
-    "How about visit the bird sanctuary?",
-    "How about to visit the bird sanctuary?",
-    "How about we visited the bird sanctuary?"
+    "Let's take the fruit inside and close the window.",
+    "Let's leave some fruit on the table for the monkeys.",
+    "Let's put the fruit in our bags on the balcony.",
+    "Let's close the window and stay on the balcony."
    ],
    "cevap": "A",
-   "ilke": "How about + V-ing.",
-   "veri": "visiting.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "Uygun öneri nottaki iki uyarıyı da karşılamalıdır.",
+   "veri": "Notta: balkonda yiyecek bırakma; maymunlar çantaları ve pencereleri açar. Masada meyve var, pencere açık.",
+   "sonuc": "Meyveyi içeri alıp pencereyi kapatmak iki sorunu da çözer.",
    "celdiriciler": {
-    "B": "How about + V-ing.",
-    "C": "to kullanılmaz.",
-    "D": "Geçmiş zaman olmaz."
+    "B": "Maymunlara iyi davranmak ister; notta yiyecek bırakılmaması yazar.",
+    "C": "Meyveyi saklamayı düşünür; maymunlar çantaları da açar.",
+    "D": "Pencere bilgisini kullanır ama meyve balkonda kalır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T12.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "maymunların olduğu otel",
+   "gorsel_islev": "Maymunların ne yaptığı ve otelin uyarıları yalnız nottadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Maymunların ne yaptığı ve otelin uyarıları yalnız nottadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T13",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -441,20 +504,22 @@
    "veri": "Rehber: 10.00 Pandas: Bamboo Lovers; 11.00 Penguins on Ice; 12.00 Cheetah: The Fastest Runner; 13.00 Farm Friends.",
    "sonuc": "Hızlı hayvan çita, 12.00. Cevap C.",
    "celdiriciler": {
-    "A": "Pandalar hızlı değildir.",
-    "B": "Penguenler karada yavaştır.",
-    "D": "Çiftlik hayvanları programıdır."
+    "A": "İlk belgeseli seçer; pandalar hızlı hayvan değildir.",
+    "B": "Buzda kaymayı hız sanır; penguenler karada yavaş yürür.",
+    "D": "Listedeki son programı seçer; çiftlik hayvanları isteğe uymaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T13.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T14",
    "tip": "Uzun şıklı · bağlam",
    "kalip": "Uzun şıklı · bağlam",
@@ -465,64 +530,76 @@
    "kok_tipi": "olumlu",
    "kok": "Kerem writes to the advice page of a children's nature magazine:\n\n<i>\"I want to help wild animals, but I don't have much money and I'm only twelve.\"</i>\n\n**Which is the best suggestion for Kerem?**",
    "secenekler": [
-    "You can make posters about endangered animals and share them at school.",
-    "You should buy a big farm for wild animals.",
-    "You should go to Africa alone.",
-    "You shouldn't think about animals."
+    "You can make posters about wild animals for your school.",
+    "You can buy a farm for wild animals near your town.",
+    "You can work at a zoo in the evenings after school.",
+    "You can travel to Africa and help the rangers there."
    ],
    "cevap": "A",
-   "ilke": "Öneri kişinin koşullarına uygun olmalı.",
-   "veri": "Para yok, 12 yaşında.",
-   "sonuc": "Afiş yapmak. Cevap A.",
+   "ilke": "Öneri, mektubu yazanın bütün koşullarına uymalıdır.",
+   "veri": "Kerem'in çok parası yok ve on iki yaşında; afiş hazırlamak ucuzdur ve okulda yapılır.",
+   "sonuc": "İki koşula da uyan öneri afiş hazırlamaktır.",
    "celdiriciler": {
-    "B": "Parası yok.",
-    "C": "Çok küçük ve tehlikeli.",
-    "D": "Öneri değil."
+    "B": "Hayvanlara yer açmayı düşünür; Kerem'in fazla parası yoktur.",
+    "C": "İşe girmeyi önerir; Kerem yalnız on iki yaşındadır.",
+    "D": "Yardım etme isteğine bakar; yaş ve para koşulunu atlar."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T15",
    "tip": "Görselli · uyarı",
    "kalip": "Görselli · uyarı",
    "beceri": "güvenlik",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "At the zoo, Ali goes very close to the lion cage. His father calls him.\n\n**Which suggestion is the best for Ali's father, according to the picture?**",
+   "kok": "Kerem is making a poster for people who walk in the mountains. He writes four suggestions, and he adds a reason to each one. His teacher says, \"One suggestion doesn't match its reason.\"\n\n**Which suggestion should Kerem change?**",
    "secenekler": [
-    "You should climb over the fence.",
-    "Let's go into the cage.",
-    "You should stay behind the fence.",
-    "You shouldn't look at the animals."
+    "number 1",
+    "number 2",
+    "number 3",
+    "number 4"
    ],
    "cevap": "C",
-   "ilke": "Güvenlik önerisi.",
-   "veri": "Aslan bölümü.",
-   "sonuc": "Çitin arkasında kal. Cevap C.",
+   "ilke": "Her önerinin gerekçesi o davranışın neden yararlı olduğunu açıklamalıdır.",
+   "veri": "3: 'Walk at night' – 'Bears are active at night.' Bu gerekçe gece yürümemek için geçerlidir.",
+   "sonuc": "Kerem 3. öneriyi 'Don't walk at night' diye değiştirmelidir.",
    "celdiriciler": {
-    "A": "Tehlikeli.",
-    "B": "Tehlikeli.",
-    "D": "Anlamsız."
+    "A": "Ses çıkarmanın ayıyı çağıracağını düşünür; gerekçeye göre ayı uzaklaşır.",
+    "B": "Arabaya yiyecek koymayı garip bulur; koku gerekçesi öneriyi destekler.",
+    "D": "Kaçmayı güvenli sanır; ayılar daha hızlı olduğu için öneri doğrudur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": "gorseller/T15.png",
+   "gorsel": "gorseller/v3_T15.png",
    "gorsel_kaynak": "vektör kit (kütüphane parçası + kod)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "ayı güvenliği afişi",
+   "gorsel_islev": "Öneriler ve gerekçeleri yalnız afiştedir.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Öneriler ve gerekçeleri yalnız afiştedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T16",
    "tip": "Bağlam · neden",
    "kalip": "Bağlam · neden",
@@ -533,30 +610,32 @@
    "kok_tipi": "olumlu",
    "kok": "Elif read a fact sheet about elephants and is giving a short talk to her class: <i>\"We shouldn't buy things made from elephant tusks ______ .\"</i>\n\n**Which ending is the best reason, according to the fact sheet?**",
    "secenekler": [
-    "because elephants are grey",
-    "because tusks are cheap",
+    "because elephants are grey and very big",
+    "because tusks are very cheap today",
     "because people kill elephants for them",
-    "because we love shopping"
+    "because elephants can grow new tusks"
    ],
    "cevap": "C",
    "ilke": "Öneriye eklenen gerekçe bilgi kâğıdındaki 'Why are elephants in danger?' satırıyla uyumlu olmalıdır.",
    "veri": "Bilgi kâğıdı: Why are elephants in danger? People kill elephants for their tusks; people cut down their forests.",
    "sonuc": "İnsanlar dişleri için filleri öldürüyor. Cevap C.",
    "celdiriciler": {
-    "A": "Renk bir gerekçe değildir.",
-    "B": "Bilgi kâğıdında fiyat yok; ayrıca ucuzluk satın almama nedeni olamaz.",
-    "D": "Alışverişi sevmek öneriye ters düşer."
+    "A": "Fil hakkında doğru bir bilgi seçer; bu bilgi satın almama nedeni değildir.",
+    "B": "Fiyatla ilgili bir neden düşünür; bilgi kâğıdında fiyat yoktur.",
+    "D": "Dişlerin yeniden çıktığını sanır; bu, almamak için bir neden olmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T16.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG18"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T17",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -573,24 +652,26 @@
     "2 – 1 – 4 – 3"
    ],
    "cevap": "D",
-   "ilke": "Öneri → kabul/soru → ayrıntı → onay.",
-   "veri": "2→1→4→3.",
-   "sonuc": "2-1-4-3. Cevap D.",
+   "ilke": "Konuşma genel öneri, kabul ve soru, ayrıntı, saat sırasıyla ilerler.",
+   "veri": "2 (Let's watch a film) → 1 (Which one?) → 4 (The Lion King) → 3 (at eight).",
+   "sonuc": "Doğru sıra 2 – 1 – 4 – 3'tür.",
    "celdiriciler": {
-    "A": "Önce öneri gelir.",
-    "B": "'Which one?' sorusundan sonra film adı gelir.",
-    "C": "Önce genel öneri."
+    "A": "Satırları yazıldığı gibi bırakır; 'That's a good idea' bir öneriden sonra gelmelidir.",
+    "B": "Film adını kabul cümlesinden önce koyar; 'Which one?' sorusu cevapsız kalır.",
+    "C": "Film adını genel öneriden önce söyletir; konuşma doğal başlamaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T18",
    "tip": "Görselli · kart",
    "kalip": "Görselli · kart",
@@ -601,64 +682,76 @@
    "kok_tipi": "olumlu",
    "kok": "Can's class wants to help elephants. Their teacher shows them a card about a protection group.\n\n**Which suggestion is the most useful, according to the card?**",
    "secenekler": [
-    "Let's keep an elephant at school.",
-    "Let's collect money for an elephant protection group.",
-    "Let's give elephants chocolate.",
-    "Let's ride elephants."
+    "Let's keep a baby elephant at school.",
+    "Let's collect money for the rangers.",
+    "Let's send toys to the elephants.",
+    "Let's ride elephants on our trip."
    ],
    "cevap": "B",
    "ilke": "Öneri kartta grubun neye ihtiyaç duyduğuyla (para) ve hayvanın doğal yaşamına saygıyla uyumlu olmalıdır.",
    "veri": "Kart: Elephant Protection Group · works in Kenya · needs: money for rangers and water · Elephants are wild animals – not pets!",
    "sonuc": "Koruma grubu için para toplamak. Cevap B.",
    "celdiriciler": {
-    "A": "Kart filler evcil hayvan değil diyor.",
-    "C": "Çikolata fillere uygun yiyecek değildir.",
-    "D": "Fillere binmek onlara zarar verir; kartta önerilmez."
+    "A": "Fillere yardım etmeyi yanlış düşünür; kart fillerin evcil olmadığını söyler.",
+    "C": "Hediye vermeyi yardım sanır; grubun ihtiyacı para ve sudur.",
+    "D": "Fillerle vakit geçirmeyi yardım sanır; kart onların yaban hayvanı olduğunu yazar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T18.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T19",
    "tip": "Bağlam · kibar ret",
    "kalip": "Bağlam · kibar ret",
    "beceri": "ret",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep and Emre are planning the summer holiday.\n\n**Zeynep:** Why don't we go camping in the forest?\n**Emre:** ______ I'm afraid of wolves!\n\n**Which answer completes Emre's reply?**",
+   "kok": "It is 20 May. Zeynep and Emre are at the gate of a forest with their families.\n\nZeynep: Why don't we put our tents here tonight?\nEmre: Did you read the sign at the gate?\n\n**What does Emre mean?**",
    "secenekler": [
-    "Great idea!",
-    "Yes, why not?",
-    "Sure, let's go now.",
-    "I don't think so."
+    "We should come back in June.",
+    "We should stay near the baby deer.",
+    "We shouldn't walk in the forest.",
+    "We shouldn't camp here tonight."
    ],
    "cevap": "D",
-   "ilke": "Ret + gerekçe.",
-   "veri": "Kurtlardan korkuyor.",
-   "sonuc": "I don't think so. Cevap D.",
+   "ilke": "Emre soru sorarak tabeladaki kuralı hatırlatıyor; 20 Mayıs yasak tarihlerinin içindedir.",
+   "veri": "Tabela: 'No camping: 1 May – 30 June'; geyiklerin yavruları var; yürüyüş yolları açık.",
+   "sonuc": "Emre bu gece burada kamp yapılmaması gerektiğini söylemek istiyor.",
    "celdiriciler": {
-    "A": "Devamı reddediyor.",
-    "B": "Devamıyla çelişir.",
-    "C": "Devamıyla çelişir."
+    "A": "Yasağın hazirana kadar sürdüğünü görür, 30 Haziran'ı başlangıç sanır.",
+    "B": "Tabeladaki yavru geyikleri görmeye davet sanır; tabela uzak durmayı ister.",
+    "C": "'No camping' uyarısını yürüyüş yasağı diye okur; yollar açıktır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_T19.png",
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "kamp yasağı tabelası",
+   "gorsel_islev": "Yasağın tarihi ve nedeni yalnız tabeladadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Yasağın tarihi ve nedeni yalnız tabeladadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP1_T20",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -675,20 +768,22 @@
     "the natural history museum"
    ],
    "cevap": "C",
-   "ilke": "most popular = en yüksek çubuk.",
-   "veri": "safari park 14.",
-   "sonuc": "Safari parkı. Cevap C.",
+   "ilke": "'The most popular' en çok oyu alan demektir; grafikte en yüksek sütundur.",
+   "veri": "Safari parkı 14, akvaryum 9, kuş cenneti 5, müze 2 oy.",
+   "sonuc": "Mr Kaya safari parkına gitmeyi öneriyor.",
    "celdiriciler": {
-    "A": "İkinci sırada.",
-    "B": "Daha az oy.",
-    "D": "En az oy."
+    "A": "İkinci en yüksek sütunu seçer; akvaryum 9 oy almıştır.",
+    "B": "Grafikte üçüncü sıradaki yeri seçer; 5 oyu vardır.",
+    "D": "'Most' ile 'least' sözcüklerini karıştırır; müze 2 oy almıştır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.4.SP1 Students will be able to make simple suggestions.",
    "gorsel": "gorseller/T20.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak"
+   "kaynak": "Program E7.4.SP1 · Students will be able to make simple suggestions. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   }
  ]
 }

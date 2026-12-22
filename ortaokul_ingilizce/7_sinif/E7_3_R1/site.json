@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T01",
    "tip": "Bağlam · okuma",
    "kalip": "Bağlam · okuma",
@@ -30,23 +30,24 @@
    ],
    "cevap": "B",
    "ilke": "Tarih-olay eşleşmesi.",
-   "veri": "'graduated in 1969'.",
+   "veri": "Yazıda 'He studied medicine at İstanbul University and graduated in 1969' cümlesi vardır; 1977 doktora yılıdır.",
    "sonuc": "1969. Cevap B.",
    "celdiriciler": {
-    "A": "Doğum yılı.",
-    "C": "Doktora.",
-    "D": "Nobel."
+    "A": "Yazıdaki ilk yılı alır; 1946 doğduğu yıldır.",
+    "C": "Doktora yılını üniversiteden mezun olduğu yılla karıştırır.",
+    "D": "En çok bilinen yılı seçer; 2015 ödül yılıdır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T01.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T02",
    "tip": "Bağlam · isim",
    "kalip": "Bağlam · isim",
@@ -67,88 +68,105 @@
    "veri": "Kart: Nobel Prize in Chemistry 2015 · Tomas Lindahl (Sweden) · Paul Modrich (USA) · Aziz Sancar (Türkiye / USA).",
    "sonuc": "Ödülü paylaşanlar Tomas Lindahl ve Paul Modrich. Cevap A.",
    "celdiriciler": {
-    "B": "İstanbul Üniversitesi bir kurumdur.",
-    "C": "Savur ve Mardin yer adlarıdır.",
-    "D": "Kartta öğretmenlerinden söz edilmiyor."
+    "B": "Aziz Sancar'ın okuduğu kurumu kişi adı gibi alır.",
+    "C": "Doğduğu yerin adlarını kişi adı sanır.",
+    "D": "Kartta hiç geçmeyen öğretmenlerini kendisi ekler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T03",
-   "tip": "Görselli · olumsuz kök",
+   "tip": "Görselli · şişedeki mektup",
    "kalip": "Görselli · olumsuz kök",
    "beceri": "tarama",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "mektup",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Can reads a short text about Aziz Sancar for his homework:\n\n<i>Aziz Sancar was born in Savur, Mardin, in 1946. He studied medicine at İstanbul University and graduated in 1969. Then he went to the USA and got his PhD in 1977. In 2015, he won the Nobel Prize in Chemistry with two other scientists, Tomas Lindahl and Paul Modrich.</i>\n\n**Which information is NOT in the text?**",
+   "kok_tipi": "olumlu",
+   "kok": "Zehra found a bottle on the beach on 9 August 2019. There was a letter in it. Zehra wants to write to Tom, but first she calculates how old he was on the day she found the letter.\n\n**How old was Tom when Zehra found his letter?**",
    "secenekler": [
-    "his birthplace",
-    "his university",
-    "the name of his wife",
-    "the year of his PhD"
+    "10 years old",
+    "25 years old",
+    "35 years old",
+    "45 years old"
    ],
    "cevap": "C",
-   "ilke": "Metinde olmayan bilgi.",
-   "veri": "Eşinin adı yok.",
-   "sonuc": "Eşinin adı. Cevap C.",
+   "ilke": "İki tarih arasındaki süre, mektuptaki yaşa eklenir.",
+   "veri": "Mektup: 9 August 1994, 'I'm ten years old today'. Bulunma: 9 August 2019 → 25 yıl sonra.",
+   "sonuc": "10 + 25 = 35 yaşındaydı.",
    "celdiriciler": {
-    "A": "Savur, Mardin.",
-    "B": "İstanbul University.",
-    "D": "1977."
+    "A": "Mektubun yazıldığı gündeki yaşı bulunduğu günün yaşı sanır.",
+    "B": "İki tarih arasındaki yirmi beş yılı doğrudan yaş diye alır.",
+    "D": "Aradan geçen yılı yanlış sayar; on yıl fazla ekler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
-   "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "gorsel": "gorseller/v3_T03.png",
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "şişedeki mektup",
+   "gorsel_islev": "Mektubun tarihi ve Tom'un yaşı yalnız mektuptadır.",
+   "cizim": {
+    "tur": "mektup",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Mektubun tarihi ve Tom'un yaşı yalnız mektuptadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T04",
-   "tip": "Bağlam · okuma",
+   "tip": "Görselli · ikinci el kitapçı",
    "kalip": "Bağlam · okuma",
    "beceri": "ayrıntı",
-   "zorluk": "orta",
+   "zorluk": "zor",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The Maths club makes a table about the places in Cahit Arf's life. Under the table, they write: <i>\"His family moved to another city when he was a child.\"</i>\n\n**Where did Cahit Arf's family move, according to the table?**",
+   "kok": "Rüya collects old children's books. She writes to a second-hand bookshop: \"I'm looking for a book for my collection. It must be from before 1950, and it must have pictures. I already have all the books by Ada Wells.\" The bookseller checks this list.\n\n**Which book should the bookseller send to Rüya?**",
    "secenekler": [
-    "to Paris",
-    "to İzmir",
-    "to Thessaloniki",
-    "to Germany"
+    "The Blue Island",
+    "The Little Boat",
+    "Winter Stories",
+    "The Last Lamp"
    ],
    "cevap": "B",
-   "ilke": "Tablodaki 'when' sütunu çocukluk dönemini gösterir; o satırdaki şehir aranır.",
-   "veri": "Thessaloniki: born 1910 · İzmir: childhood · Paris: studied · Göttingen: PhD · İstanbul: professor.",
-   "sonuc": "Çocukken taşındıkları şehir İzmir. Cevap B.",
+   "ilke": "Mesajdaki üç koşul listedeki her kitaba uygulanır.",
+   "veri": "Koşullar: 1950'den önce, resimli, Ada Wells'in olmayan. The Little Boat: 1938, resimli, Jon Berg.",
+   "sonuc": "Üç koşula uyan tek kitap The Little Boat'tur.",
    "celdiriciler": {
-    "A": "Paris'te üniversitede okudu.",
-    "C": "Thessaloniki doğduğu şehirdir.",
-    "D": "Almanya'da doktora yaptı."
+    "A": "Tarihi ve resimleri uygun bulur, yazarının Ada Wells olduğunu görmez.",
+    "C": "Resimli ve başka yazardan ama 1950'den sonra çıkmıştır.",
+    "D": "Tarihi ve yazarı uygundur ama kitapta resim yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
-   "gorsel": "gorseller/T04.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "gorsel": "gorseller/v3_T04.png",
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "ikinci el kitapçı",
+   "gorsel_islev": "Kitapların yılı, yazarı ve resimleri yalnız listededir.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kitapların yılı, yazarı ve resimleri yalnız listededir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T05",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -169,20 +187,21 @@
    "veri": "Paris ve Almanya; İstanbul; 2009.",
    "sonuc": "I ve III. Cevap A.",
    "celdiriciler": {
-    "B": "III de doğru (1997 → 2009).",
-    "C": "Profesörlüğü İstanbul'da.",
-    "D": "II yanlış."
+    "B": "III. cümleyi yanlış sanır; ölüm 1997, banknot 2009 yılındadır.",
+    "C": "Profesörlüğü çocukluğunda yaşadığı İzmir'e yerleştirir; metin İstanbul der.",
+    "D": "Bütün yer adlarını doğru sayar, II'deki şehri denetlemez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T06",
    "tip": "Bağlam · tarih",
    "kalip": "Bağlam · tarih",
@@ -203,54 +222,56 @@
    "veri": "Born: 2 January 1943 · Died: 1 February 1999.",
    "sonuc": "1999 − 1943 = 56; 2 Ocak geçtiği için 56 yaşındaydı. Cevap A.",
    "celdiriciler": {
-    "B": "43 doğum yılının son iki hanesidir.",
-    "C": "Yanlış hesap (1999 − 1933).",
-    "D": "99 ölüm yılının son iki hanesidir."
+    "B": "Doğum yılının son iki rakamını yaş sanır.",
+    "C": "Çıkarma işleminde on yıl fazla sayar.",
+    "D": "Ölüm yılının son iki rakamını yaş sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T06.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T07",
-   "tip": "Bağlam · okuma",
+   "tip": "Bağlam · köprünün adı",
    "kalip": "Bağlam · okuma",
    "beceri": "zaman ifadesi",
    "zorluk": "kolay",
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A music website has a short biography of Barış Manço:\n\n<i>Barış Manço was born in İstanbul on 2 January 1943. He started his first band when he was in high school. Later, he became famous for his songs and his TV programme \"7'den 77'ye\". He travelled to many countries for the show. He died on 1 February 1999.</i>\n\n**When did Barış Manço start his first band, according to the biography?**",
+   "kok": "There is a short text on the wall of a village café:\n\n<i>In the winter of 1987, a storm broke our old bridge. The children couldn't go to school because the school was on the other side of the river. Mr Usta was a fisherman. Every day for two years, he took the children across the river in his boat. The new bridge opened in 1989, and we called it Usta Bridge.</i>\n\n**Why does the new bridge have Mr Usta's name?**",
    "secenekler": [
-    "in 1999",
-    "when he was in high school",
-    "when he was a baby",
-    "after his TV show"
+    "Because he broke the old bridge in 1987.",
+    "Because he helped the children go to school.",
+    "Because he built the new bridge in 1989.",
+    "Because he was the first teacher in the village."
    ],
    "cevap": "B",
-   "ilke": "Zaman ifadesi taranır.",
-   "veri": "'when he was in high school'.",
-   "sonuc": "Lisedeyken. Cevap B.",
+   "ilke": "Metinde olaylar neden–sonuç sırasıyla bağlanır.",
+   "veri": "Köprü yıkıldı → çocuklar okula gidemedi → Mr Usta iki yıl tekneyle taşıdı → köprüye adı verildi.",
+   "sonuc": "Adın nedeni çocukların okula gitmesine yardım etmesidir.",
    "celdiriciler": {
-    "A": "Ölüm yılı.",
-    "C": "Metinde yok.",
-    "D": "Önce lisede."
+    "A": "Köprüyü yıkanın fırtına olduğunu kaçırır.",
+    "C": "Köprünün açıldığı yılı görüp onu Mr Usta'nın yaptığını sanır.",
+    "D": "Okul sözcüğünden onun öğretmen olduğunu çıkarır; metinde balıkçıdır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "köprünün adı"
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T08",
    "tip": "Görselli · tablo",
    "kalip": "Görselli · tablo",
@@ -268,23 +289,24 @@
    ],
    "cevap": "D",
    "ilke": "Kart bilgisi ayrıntılı okunur.",
-   "veri": "22 March 1913, Bursa.",
+   "veri": "Yazıda 'born in Bursa on 22 March 1913' ve 'the first Turkish female military pilot' bilgileri vardır.",
    "sonuc": "Mart. Cevap D.",
    "celdiriciler": {
-    "A": "Bursa.",
-    "B": "Pilot.",
-    "C": "1913."
+    "A": "Havaalanının bulunduğu şehri doğum yeri sanır; doğum yeri Bursa'dır.",
+    "B": "Metinde geçmeyen bir meslek seçer; o bir pilottur.",
+    "C": "1913'ün son iki rakamının yerini değiştirip okur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T08.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T09",
    "tip": "Görselli · günlük",
    "kalip": "Görselli · günlük",
@@ -302,23 +324,24 @@
    ],
    "cevap": "B",
    "ilke": "İsim olaya göre taranır.",
-   "veri": "'My best friend Ece won…'",
+   "veri": "Günlükte 'My best friend Ece won the drawing competition!' yazar; öteki adlar başka olaylarla ilgilidir.",
    "sonuc": "Ece. Cevap B.",
    "celdiriciler": {
-    "A": "Yazar; kazanan Ece.",
-    "C": "Öğretmen.",
-    "D": "Akşam evine gidilen kişi."
+    "A": "Günlüğü yazan kişiyi yarışmayı kazanan sanır.",
+    "C": "Karneleri veren öğretmenin adını kazanan sanır.",
+    "D": "Akşam evine gidilen arkadaşın adını seçer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T10",
    "tip": "Bağlam · günlük",
    "kalip": "Bağlam · günlük",
@@ -339,54 +362,63 @@
    "veri": "09.00 karneler, 12.00 okul bahçesinde piknik, 15.00 resim yarışması sonucu, 19.00 Defne'nin evi.",
    "sonuc": "Öğlen piknik yaptılar. Cevap C.",
    "celdiriciler": {
-    "A": "Karneler sabah 09.00'da.",
-    "B": "Defne'nin evine akşam gitti.",
-    "D": "Ece yarış değil resim yarışması kazandı; saat 15.00."
+    "A": "Karnelerin verildiği 09.00 fotoğrafına bakar.",
+    "B": "Akşam 19.00 fotoğrafındaki olayı öğle saatine yerleştirir.",
+    "D": "15.00'teki resim yarışmasını hem yarış hem öğle olayı sanır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T10.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T11",
-   "tip": "Bağlam · tarih",
+   "tip": "Görselli · ilk konser haberi",
    "kalip": "Bağlam · tarih",
    "beceri": "tarih",
    "zorluk": "orta",
-   "uyaran": "belge",
+   "uyaran": "afiş",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep's diary page is on her desk.\n\n**When did Zeynep write the diary, according to the diary page?**",
+   "kok": "Mete's mother was in a school band. Mete finds the poster of their first concert and writes this for the school newspaper:\n\n<i>(I) The Red Stars gave their first concert on 14 May 2005. (II) The concert was in the school garden. (III) It started at half past seven in the evening. (IV) Nil Acar was the singer of the band.</i>\n\n**Which sentence does NOT match the poster?**",
    "secenekler": [
-    "on 26 July 2026",
-    "on 26 June 2026",
-    "on the first day of school",
-    "in the evening of 27 June"
+    "Sentence I",
+    "Sentence II",
+    "Sentence III",
+    "Sentence IV"
    ],
    "cevap": "B",
-   "ilke": "Günlük sayfasının başındaki tarih okunur; 'the last day of school' ifadesi ilk günle karıştırılmaz.",
-   "veri": "Sayfa: Dear Diary, Friday, 26 June 2026 – Today was the last day of school.",
-   "sonuc": "Günlük 26 Haziran 2026'da yazıldı. Cevap B.",
+   "ilke": "Haberdeki her cümle afişteki tarih, yer, saat ve ad bilgisiyle karşılaştırılır.",
+   "veri": "Afiş: 14 May 2005; 19.30; Town Theatre; Singer: Nil Acar. II. cümle 'school garden' der.",
+   "sonuc": "Yeri yanlış veren cümle II'dir.",
    "celdiriciler": {
-    "A": "Ay temmuz değil haziran.",
-    "C": "Okulun son günüdür, ilk günü değil.",
-    "D": "Tarih 27 değil 26 Haziran."
+    "A": "Afişteki tarih ile cümledeki tarihin aynı olduğunu görmez.",
+    "C": "'Half past seven' ile 19.30'un aynı saat olduğunu bilmez.",
+    "D": "Nil Acar'ın adının yanındaki 'singer' sözcüğünü görmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
-   "gorsel": "gorseller/T11.png",
-   "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "gorsel": "gorseller/v3_T11.png",
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "ilk konser haberi",
+   "gorsel_islev": "Konserin yeri, saati ve tarihi yalnız afiştedir.",
+   "cizim": {
+    "tur": "afiş",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Konserin yeri, saati ve tarihi yalnız afiştedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T12",
    "tip": "Grafikli",
    "kalip": "Grafikli",
@@ -404,23 +436,24 @@
    ],
    "cevap": "D",
    "ilke": "En yüksek değer 2025.",
-   "veri": "2025 → 45.",
+   "veri": "Haberde 2025 için sayı yoktur, 'the highest' yazar; grafikte en yüksek sütun 45'tir.",
    "sonuc": "45. Cevap D.",
    "celdiriciler": {
-    "A": "2024.",
-    "B": "2026.",
-    "C": "2023."
+    "A": "Haberde yazılı bir sayıyı alır; 35, 2024 yılına aittir.",
+    "B": "Haberin son cümlesindeki 2026 sayısını seçer.",
+    "C": "Grafiğin ilk sütununa bakar; o sütun 2023'tür."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T12.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T13",
    "tip": "Bağlam · isimler",
    "kalip": "Bağlam · isimler",
@@ -441,54 +474,63 @@
    "veri": "Grandpa: Mehmet Yılmaz · Grandma: Ayşe Hanım (married 1975) · Children: Murat, Selin, Kemal · Grandchild: Ahmet.",
    "sonuc": "Ayşe Hanım çocuğu değil, eşidir. Cevap C.",
    "celdiriciler": {
-    "A": "Murat çocukları satırında.",
-    "B": "Selin çocukları satırında.",
-    "D": "Kemal çocukları satırında."
+    "A": "Murat'ın 'Children' satırında olduğunu görmez.",
+    "B": "Selin'in 'Children' satırında olduğunu görmez.",
+    "D": "Kemal'in 'Children' satırında olduğunu görmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T13.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T14",
-   "tip": "Bağlam · hesap",
+   "tip": "Görselli · tarihsiz fotoğraf",
    "kalip": "Bağlam · hesap",
    "beceri": "hesap",
-   "zorluk": "orta",
-   "uyaran": "metin",
+   "zorluk": "zor",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ahmet's school project about his grandpa continues:\n\n<i>Mehmet Yılmaz was born in Rize in 1948. He worked as a fisherman for forty years. In 1975, he married Ayşe Hanım. They had three children: Murat, Selin and Kemal. He retired in 2008.</i>\n\n**When did Mehmet Yılmaz start working as a fisherman?**",
+   "kok": "The city archive has an old street photo, but there is no date on it. In the photo, you can see a tram, Bozkurt Bakery and a little girl, Emine. The archive worker makes these notes to find the date.\n\n**When did someone take this photo?**",
    "secenekler": [
-    "in 1948",
-    "in 1975",
-    "in 2008",
-    "in 1968"
+    "before 1958",
+    "between 1958 and 1960",
+    "after 1966",
+    "between 1960 and 1966"
    ],
    "cevap": "D",
-   "ilke": "2008 − 40 = 1968.",
-   "veri": "40 yıl çalıştı, 2008'de emekli.",
-   "sonuc": "1968. Cevap D.",
+   "ilke": "Fotoğraftaki üç ayrıntının aynı anda bulunabileceği yıllar aranır.",
+   "veri": "Fırın 1958'de açıldı, Emine 1960'ta doğdu, son tramvay 1966'da geçti.",
+   "sonuc": "Üçü birden yalnız 1960–1966 arasında olabilir.",
    "celdiriciler": {
-    "A": "Doğum.",
-    "B": "Evlilik.",
-    "C": "Emeklilik."
+    "A": "Fırının daha açılmadığı yılları seçer.",
+    "B": "Fırına bakar ama Emine'nin 1960'ta doğduğunu unutur.",
+    "C": "Tramvayın 1966'dan sonra o sokakta olmadığını atlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
-   "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "gorsel": "gorseller/v3_T14.png",
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "tarihsiz fotoğraf",
+   "gorsel_islev": "Olayların yılları yalnız arşiv notundadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "Olayların yılları yalnız arşiv notundadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T15",
    "tip": "Görselli · zaman çizelgesi",
    "kalip": "Görselli · zaman çizelgesi",
@@ -509,20 +551,21 @@
    "veri": "1962 Bursa'da doğdu; 1980 sanat okulu; 1987 ilk sergi; 1994 Roma'ya taşındı; 2010 müze açtı.",
    "sonuc": "1980 + 7 = 1987 → ilk sergi. Cevap D.",
    "celdiriciler": {
-    "A": "1962 doğum yılıdır.",
-    "B": "Roma 1994'te.",
-    "C": "Okulu bitirme yılı çizelgede yok."
+    "A": "Yedi yıl eklemeden çizelgenin ilk olayını seçer.",
+    "B": "1987 yerine bir sonraki olay olan 1994'ü okur.",
+    "C": "Okulun bittiğini kendisi ekler; çizelgede böyle bir olay yoktur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T15.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 16,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T16",
    "tip": "Bağlam · başlık",
    "kalip": "Bağlam · başlık",
@@ -534,97 +577,100 @@
    "kok": "Before 29 October, the school puts a new poster on the main board.\n\n**What is the poster mainly about?**",
    "secenekler": [
     "the start of the Turkish Republic",
-    "Atatürk's childhood",
-    "a famous sports event",
-    "Children's Day"
+    "the childhood of Atatürk",
+    "a famous sports event at school",
+    "Children's Day in Türkiye"
    ],
    "cevap": "A",
    "ilke": "Afişteki cümlelerin ortak konusu ana fikri verir.",
    "veri": "Afiş: 29 Ekim 1923'te Cumhuriyet kuruldu; Atatürk ilk Cumhurbaşkanı oldu; her yıl Cumhuriyet Bayramı kutlanır.",
    "sonuc": "Afiş Türkiye Cumhuriyeti'nin kuruluşunu anlatıyor. Cevap A.",
    "celdiriciler": {
-    "B": "Atatürk'ün çocukluğundan söz edilmiyor.",
-    "C": "Spor etkinliği yok.",
-    "D": "Çocuk Bayramı 23 Nisan'dır; afiş 29 Ekim'i anlatıyor."
+    "B": "Atatürk adını görür, afişte çocukluğundan söz edildiğini sanır.",
+    "C": "Tören duyurusunu bir spor etkinliği sanır.",
+    "D": "29 Ekim'i 23 Nisan'daki bayramla karıştırır."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T16.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T17",
-   "tip": "Bağlam · tarih",
+   "tip": "Bağlam · elli yaşında pilot",
    "kalip": "Bağlam · tarih",
    "beceri": "isim",
    "zorluk": "kolay",
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A history book for children has this short paragraph:\n\n<i>On 29 October 1923, the Republic of Türkiye was founded. Mustafa Kemal Atatürk became the first President.</i>\n\n**Who became the first President, according to the paragraph?**",
+   "kok": "A magazine has a short story about Nesrin Er:\n\n<i>Nesrin Er worked in a bank until 2005. In 2008, she became a pilot. Before that, she took flying lessons for two years. Four years after she became a pilot, she flew around the world with her daughter.</i>\n\n**Which order shows Nesrin's story correctly?**",
    "secenekler": [
-    "İsmet İnönü",
-    "Cahit Arf",
-    "Barış Manço",
-    "Mustafa Kemal Atatürk"
+    "2005: first lesson – 2008: became a pilot – 2012: flew around the world",
+    "2006: became a pilot – 2008: first lesson – 2012: flew around the world",
+    "2006: first lesson – 2008: became a pilot – 2009: flew around the world",
+    "2006: first lesson – 2008: became a pilot – 2012: flew around the world"
    ],
    "cevap": "D",
-   "ilke": "İsim metinden taranır.",
-   "veri": "'Mustafa Kemal Atatürk became the first President.'",
-   "sonuc": "Atatürk. Cevap D.",
+   "ilke": "Metindeki 'before that' ve 'four years after' ifadeleri 2008'e göre hesaplanır.",
+   "veri": "Pilot oldu: 2008. İki yıl ders: 2008 − 2 = 2006. Dünya turu: 2008 + 4 = 2012.",
+   "sonuc": "Üç olayı doğru yılla sıralayan D'dir.",
    "celdiriciler": {
-    "A": "Metinde geçmiyor.",
-    "B": "Matematikçi.",
-    "C": "Şarkıcı."
+    "A": "Bankadan ayrıldığı yılı ilk ders yılı sanır; ders iki yıl sürmüştür.",
+    "B": "'Before that' ifadesini kaçırıp ilk iki olayın yerini değiştirir.",
+    "C": "'Four years after' süresini bankadan ayrıldığı yıla ekler."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "elli yaşında pilot"
   },
   {
    "no": 18,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T18",
-   "tip": "Uzun şıklı · okuma",
+   "tip": "Bağlam · yarışmanın genç kazananları",
    "kalip": "Uzun şıklı · okuma",
    "beceri": "sıra",
    "zorluk": "zor",
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A music website has a short biography of Barış Manço:\n\n<i>Barış Manço was born in İstanbul on 2 January 1943. He started his first band when he was in high school. Later, he became famous for his songs and his TV programme \"7'den 77'ye\". He travelled to many countries for the show. He died on 1 February 1999.</i>\n\n**Which sentence is correct according to the biography?**",
+   "kok": "Bora reads this list on the website of the national spelling competition:\n\n<i>2021: Ada Kurt (born in 2010)\n2022: Can Er (born in 2009)\n2023: Su Ak (born in 2008)\n2024: Efe Ay (born in 2010)</i>\n\nBora says, \"I'm only eleven, so I can't win. Every winner was older than twelve.\" His sister reads the list again and says, \"No, you are wrong!\"\n\n**Which winner shows that Bora is wrong?**",
    "secenekler": [
-    "He became famous after he started a band in high school.",
-    "He started his TV show when he was in high school.",
-    "He was born in 1999 and died in 1943.",
-    "He never travelled for his TV programme."
+    "Ada Kurt",
+    "Can Er",
+    "Su Ak",
+    "Efe Ay"
    ],
    "cevap": "A",
-   "ilke": "Olay sırası: grup → ün → TV.",
-   "veri": "Önce grup, 'Later' ün.",
-   "sonuc": "İlk seçenek. Cevap A.",
+   "ilke": "'Every winner' diyen bir genellemeyi, koşula uymayan tek bir kişi çürütür.",
+   "veri": "Kazandıkları yaş: Ada 2021 − 2010 = 11; Can 13; Su 15; Efe 14.",
+   "sonuc": "On iki yaşından küçükken kazanan kişi Ada Kurt'tur.",
    "celdiriciler": {
-    "B": "Lisede grup kurdu, TV sonra.",
-    "C": "Tarihler ters.",
-    "D": "Birçok ülkeye gitti."
+    "B": "2022'den 2009'u çıkarmaz; o kişi on üç yaşındaydı.",
+    "C": "2023'ten 2008'i çıkarmaz; o kişi on beş yaşındaydı.",
+    "D": "Ada ile aynı yıl doğduğunu görür, 2024'te on dört yaşında olduğunu hesaplamaz."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "yarışmanın genç kazananları"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T19",
    "tip": "Bağlam · tarama",
    "kalip": "Bağlam · tarama",
@@ -642,53 +688,62 @@
    ],
    "cevap": "C",
    "ilke": "Konuşmacı ile konu ayırt edilir.",
-   "veri": "'Mr Demir's talk about Mimar Sinan'.",
+   "veri": "Davetiyede 'Speaker' satırında Mr Demir yazar; Mimar Sinan 'Talk' satırındaki konudur.",
    "sonuc": "Mr Demir. Cevap C.",
    "celdiriciler": {
-    "A": "Konuşmanın konusu.",
-    "B": "Dinleyiciler.",
-    "D": "Metinde yok."
+    "A": "Konuşmanın konusu olan kişiyi konuşmacı sanır.",
+    "B": "Konuşmayı dinleyecek kişileri konuşmacı sanır.",
+    "D": "Davetiyede hiç geçmeyen bir görevliyi seçer."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
    "gorsel": "gorseller/T19.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_3_R1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_3R1_T20",
-   "tip": "Bağlam · olumsuz kök",
+   "tip": "Görselli · okulun dünü ve bugünü",
    "kalip": "Bağlam · olumsuz kök",
    "beceri": "bilgi yeterliliği",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "web sayfası",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "The invitation for School History Day says:\n\n<i>School History Day – Come and listen to Mr Demir's talk about Mimar Sinan. Date: 21 November. Time: 10 a.m. Place: School Hall.</i>\n\n**Which question can NOT be answered with the invitation?**",
+   "kok_tipi": "olumlu",
+   "kok": "Asya finds an old school magazine from 1965. It says:\n\n<i>Our school has ninety students. Lessons start at nine o'clock. The students wear green uniforms. Our headteacher is Mr Oral.</i>\n\nThen Asya looks at the school's website from today.\n\n**What is still the same at Asya's school?**",
    "secenekler": [
-    "When is the talk?",
-    "Where is the talk?",
-    "How long is the talk?",
-    "What is the talk about?"
+    "the number of students",
+    "the start time of the lessons",
+    "the colour of the uniforms",
+    "the name of the headteacher"
    ],
    "cevap": "C",
-   "ilke": "Metinde olmayan bilgi.",
-   "veri": "Süre yok.",
-   "sonuc": "Süre. Cevap C.",
+   "ilke": "Dergideki her bilgi web sayfasındaki karşılığıyla eşleştirilir; değişmeyen aranır.",
+   "veri": "Öğrenci 90 → 620; saat 9.00 → 8.30; müdür Mr Oral → Ms Tunç; üniforma green → green.",
+   "sonuc": "Değişmeyen bilgi üniformanın rengidir.",
    "celdiriciler": {
-    "A": "21 November.",
-    "B": "School Hall.",
-    "D": "Mimar Sinan."
+    "A": "Doksan sayısının altı yüz yirmi olduğunu görmez.",
+    "B": "Derslerin dokuzda değil sekiz buçukta başladığını fark etmez.",
+    "D": "Mr Oral'ın adını bugünkü müdürün adıyla karşılaştırmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.3.R1 Students will be able to spot specific information about names and dates in past events in written texts.",
-   "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak"
+   "gorsel": "gorseller/v3_T20.png",
+   "kaynak": "Program E7.3.R1 · Students will be able to spot specific information about names and dates in past events in written texts. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "okulun dünü ve bugünü",
+   "gorsel_islev": "Okulun bugünkü bilgileri yalnız web sayfasındadır.",
+   "cizim": {
+    "tur": "web sayfası",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Okulun bugünkü bilgileri yalnız web sayfasındadır.",
+    "durum": "cizildi"
+   }
   }
  ]
 }

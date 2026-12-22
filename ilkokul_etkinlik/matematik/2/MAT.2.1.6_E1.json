@@ -3,41 +3,18 @@
  "sinif": 2,
  "kod": "MAT.2.1.6",
  "no": "11",
- "bicim": "bireysel",
+ "bicim": "ikili",
  "sure": "2 ders saati",
  "kazanim": "Bir çokluktaki ilişkilerden yararlanarak 50’ye kadar olan nesnelerin sayısını tahmin edebilme",
- "baslik": "Tahmin Et, Sonra Say",
+ "baslik": "Tahmin Avcıları",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "dusun",
-    "yonerge": "Küçük kavanozda 10 bilye var. Büyük kavanozda yaklaşık kaç bilye var?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V01.png",
-    "gyuk": 36,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         "10",
-         "20",
-         "40"
-        ],
-        "ok": false
-       }
-      ]
-     }
-    ],
-    "cevap": "Yaklaşık 40"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Halkanın içinde 10 yıldız var. Hepsi yaklaşık kaç tane? Tahmin et, sonra say.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V02.png",
-    "gyuk": 40,
+    "yonerge": "Halkanın içinde 10 yıldız var. Ona bakarak hepsini tahmin et, sonra yıldızları onar onar halkaya alıp say.",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V02.png",
+    "gyuk": 70,
     "alt": [
      {
       "tip": "kutular",
@@ -45,7 +22,7 @@
        {
         "degerler": [
          {
-          "cevap": ""
+          "cevap": "35-40"
          }
         ],
         "ok": false,
@@ -63,149 +40,154 @@
       ],
       "yan": true
      }
-    ]
+    ],
+    "cevap": "36 yıldız. 30 ile 40 arası tahminler yerindedir."
    },
    {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Üst rafta 10 kitap var. Kitaplıkta yaklaşık kaç kitap var?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V07.png",
-    "genislik": "yarim",
-    "gyuk": 40,
+    "tip": "adimlar",
+    "ikon": "deney",
+    "yonerge": "Deney: <u>Bir Avuç Kaç Tane?</u>",
+    "adimlar": [
+     "Fasulyelerden 10 tanesini ayır, yan yana koy.",
+     "Bir avuç fasulyeyi masaya yay. 10’luk gruba bakarak tahminini yaz.",
+     "Fasulyeleri say, aradaki farkı bul. Üç kez dene.",
+     "**Dikkat:** Fasulyeleri ağzına, burnuna, kulağına sokma."
+    ],
     "alt": [
      {
-      "tip": "kutular",
+      "tip": "tablo",
+      "baslik": [
+       "Deneme",
+       "Tahminim",
+       "Saydım",
+       "Fark"
+      ],
       "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "40"
-         }
-        ],
-        "ok": false
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Otoparkta yaklaşık kaç araba var?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V12.png",
-    "genislik": "yarim",
-    "gyuk": 40,
-    "alt": [
-     {
-      "tip": "kutular",
-      "satirlar": [
-       {
-        "degerler": [
-         {
-          "cevap": "34"
-         }
-        ],
-        "ok": false
-       }
-      ]
+       [
+        "1. deneme",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "2. deneme",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        "3. deneme",
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ]
+      ],
+      "satir_yuk": 11
      }
     ],
-    "cevap": "3 dolu sıra (30) + 4 = 34"
+    "cevap": "Sonuçlar öğrenciye göre değişir. Fark, büyük sayıdan küçük sayı çıkarılarak bulunur."
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangi tarafta daha çok nesne var? Görünüşe aldanma! Tahmin et, daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V13.png",
-    "gyuk": 34,
-    "cevap": "Sağdaki (30 küçük bilye)."
+    "tip": "yazi",
+    "ikon": "yaz",
+    "yonerge": "Deneyinin sonucunu yaz: Tahminlerin gittikçe yaklaştı mı? Seni yanıltan ne oldu?",
+    "satir": 3,
+    "cevap": "Örnek: Son denemede fark azaldı; çünkü kaç tane 10’luk grup olduğunu gözümle ayırdım. Üst üste duran fasulyeler beni yanılttı."
    },
    {
     "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Ok hangi sayıyı gösteriyor olabilir?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V11.png",
-    "gyuk": 24,
+    "ikon": "konus",
+    "yonerge": "Zeynep “Turuncular çok yer kaplıyor, demek ki daha çoklar.” diyor. Haklı mı? Sayarak kanıtla.",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.1.6/MAT.2.1.6_V13.png",
+    "gyuk": 66,
+    "satir": 2,
     "alt": [
      {
       "tip": "kutular",
       "satirlar": [
+       {
+        "degerler": [
+         {
+          "cevap": "20"
+         }
+        ],
+        "ok": false,
+        "on": "Turuncu:"
+       },
        {
         "degerler": [
          {
           "cevap": "30"
          }
         ],
-        "ok": false
+        "ok": false,
+        "on": "Mavi:"
        }
-      ]
+      ],
+      "yan": true
      }
     ],
-    "cevap": "Yaklaşık 30"
-   },
-   {
-    "tip": "tablo",
-    "baslik": [
-     "Ne sayıyoruz?",
-     "Tahminim",
-     "Saydım",
-     "Fark"
-    ],
-    "satirlar": [
-     [
-      "Sınıftaki sandalyeler",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "Bir avuç fasulye",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ]
-    ],
-    "satir_yuk": 11,
-    "ikon": "grup",
-    "rozet": "İkili",
-    "yonerge": "Tahmin et, sonra say. Farkı yaz.",
-    "cevap": "Sınıfa göre değişir."
+    "cevap": "Haklı değil. Turuncu 20, mavi 30 tane. Çok yer kaplamak, çok olmak demek değildir."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "10’luk bir öbekten yararlanarak tahmin ederim.",
-  "Tahminimi sayarak kontrol ederim.",
-  "Görünüşe aldanmadan tahmin ederim."
+  "10’luk bir gruba bakarak tahmin ederim.",
+  "Tahminimi sayarak denetlerim.",
+  "Beni yanıltan şeyi söylerim."
  ],
  "ogretmen": {
-  "amac": "Öğrenci 10’luk referans öbeği kullanarak 50’ye kadar çoklukları tahmin eder ve tahminini sayarak kontrol eder.",
+  "amac": "Öğrenci 10’luk bir gruptan yararlanarak 50’ye kadar nesneyi tahmin eder, sayarak denetler ve tahminini etkileyen nedenleri açıklar.",
   "materyal": [
-   "Fasulye, kavanoz"
+   "Her ikiliye 50 kadar iri kuru fasulye ya da düğme",
+   "Fasulye için kâse"
   ],
   "uygulama": [
-   "Tahmin sırasında saymayı engelleyin (süre verin).",
-   "1. görevde büyük kavanozun küçükten kaç kat olduğunu sorun.",
-   "5. görevde büyüklük ile sayının farklı olduğunu tartışın."
+   "Güvenlik: İri taneli malzeme kullanın; ağza, burna, kulağa sokulmamasını baştan söyleyin, bitince sayarak toplayın.",
+   "1. görevde tahmin için 10 saniye verin, sonra sayıma geçin.",
+   "2. görevde her denemede yeni bir avuç aldırın; avuç 50’yi geçerse bir kısmını bıraktırın.",
+   "3. görevde hata kaynağını (üst üste gelme, dağınıklık, iki kez sayma) konuşun.",
+   "4. görevde sayılan bilyelerin üstünü çizdirin."
   ],
+  "kabul": [
+   "1. görevde 30-40 arası bütün tahminler; önemli olan 10’luk gruba dayanmasıdır.",
+   "3. görevde “Yaklaşmadı, çünkü…” diye başlayan dürüst ve gerekçeli yanıtlar."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Çok yer kaplayan daha çoktur.",
+    "soru": "Bilyeleri birer birer eşleştir. Hangi renkten artan oluyor?"
+   },
+   {
+    "yanilgi": "Tahmin tam doğru olmalıdır; sayıp sonra tahmin yazar.",
+    "soru": "Tahminin 32, sonuç 35. Bu tahmin işine yarar mıydı?"
+   }
+  ],
+  "olcme": "3 düzey — Yeterli: 10’luk grubu kullanır, farkı doğru bulur, yanılma nedenini söyler. Gelişiyor: Tahmini yerindedir ama nasıl bulduğunu açıklayamaz. Desteklenmeli: Rastgele sayı söyler ya da sayarken nesne atlar.",
   "farklilastirma": {
-   "destek": "10’luk öbekleri somut nesnelerle oluşturup tahmin ettirin.",
-   "zengin": "Öğrenci bir sayfadaki kelime sayısını satır sayısından tahmin etsin."
-  },
-  "olcme": "Öğrenci referans öbeği kullanıyor mu? Tahmini ile sayı arasındaki fark azalıyor mu?"
- }
+   "destek": "10’luk grubu bir kapakla çevreleyin; öğrenci “Bundan kaç tane daha var?” sorusuyla 20-30 nesneyi tahmin etsin.",
+   "zengin": "Öğrenci bir kitap sayfasındaki satır sayısını önce 10 satırı kapatarak tahmin etsin, sonra saysın."
+  }
+ },
+ "etk_sinifi": "E4"
 }

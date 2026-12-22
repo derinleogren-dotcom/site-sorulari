@@ -1,0 +1,1 @@
+const fs=require('fs'),p=require('path');const B=process.cwd();for(const f of process.argv.slice(2)){try{const m=require(p.join(B,f));console.log('##',f,Object.entries(m).map(([k,v])=>typeof v=='function'?k+'/'+v.length:k).join(' ').slice(0,2600))}catch(e){console.log('##',f,'HATA',e.message.split('\n')[0])}}

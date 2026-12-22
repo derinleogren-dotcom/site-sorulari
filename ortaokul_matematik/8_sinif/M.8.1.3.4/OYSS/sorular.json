@@ -10,68 +10,72 @@
   {
    "no": 1,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K1 hatalı tablo/eşleştirmeyi düzelt",
+   "kurgu": "KG4",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "çeşme havuzu",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çarpım tablosunu bir öğrenci doldurmuştur. √2 satırına √5 ve √8, √3 satırına √5 ve √9, √6 satırına √8 ve √9 yazmıştır.",
+   "kok": "Bir seyahat dergisinde üç meydan çeşmesinin dikdörtgen havuzları için alan bilgileri yayımlanmıştır. Editör, alanları ölçülerle karşılaştırıyor.",
+   "ilke": "√a · √b = √(a · b).",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/001_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/001_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Öğrencinin yaptığı hatayı açıklayınız.",
-     "beklenen": "Kök içlerini çarpmak yerine toplamıştır.",
-     "puan": 3,
+     "kok": "**Alanı yanlış yayımlanan havuzu bulunuz.**",
+     "beklenen": "Aslanlı; √12 · √48 = √576 = 24 m²'dir, 60 değildir.",
+     "puan": 4,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kök içlerini çarpmak yerine toplamıştır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Kök içlerini çarpmak yerine toplamıştır»).",
+      "tam": "1.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Aslanlı; √12 · √48 = √576 = 24 m²'dir, 60 değildir.",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki havuzun alanını doğru hesaplayıp yanlışı belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tablonun boş hücrelerini doğru biçimde doldurunuz.",
-     "beklenen": "√2 satırı: √6, 2√3; √3 satırı: √6, 3√2; √6 satırı: 2√3, 3√2",
-     "puan": 4,
+     "kok": "**Dergideki yanlışın nasıl yapılmış olabileceğini açıklayınız.**",
+     "beklenen": "Çarpma yerine kök içleri toplanmış (12 + 48 = 60), karekök de alınmamıştır.",
+     "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√2 satırı: √6, 2√3; √3 satırı: √6, 3√2; √6 satırı: 2√3, 3√2",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («√2 satırı») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "1.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Çarpma yerine kök içleri toplanmış (12 + 48 = 60), karekök de alınmamıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Toplama yapılmış\" deyip 12 + 48 işlemini göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tabloda sonucu doğal sayı olan hücreleri yazınız.",
-     "beklenen": "√2 · √2 = 2, √3 · √3 = 3, √6 · √6 = 6",
+     "kok": "**Alanı 24 m² olan, ölçüleri kareköklü başka bir havuz önerisi yazınız.**",
+     "beklenen": "Örnek: √18 m × √32 m (18 · 32 = 576)",
      "puan": 3,
      "oy_no": "1.3.",
      "puanlama": {
       "tam": "1.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√2 · √2 = 2, √3 · √3 = 3, √6 · √6 = 6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√2 · √2 = 2, √3 · √3 = 3, √6 · √6 = 6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: √18 m × √32 m (18 · 32 = 576)",
+      "kismi": "KISMİ PUAN (1 PUAN): Kök içleri çarpımının 576 olması gerektiğini yazıp örnek vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Kök içlerini çarpmak yerine toplamıştır.; b) √2 satırı: √6, 2√3; √3 satırı: √6, 3√2; √6 satırı: 2√3, 3√2; c) √2 · √2 = 2, √3 · √3 = 3, √6 · √6 = 6",
-   "ilke": "√a · √b = √(ab).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G04.png",
-   "cizim": {
-    "tur": "tablo",
-    "tarif": "M8134_G04",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Aslanlı; √12 · √48 = √576 = 24 m²'dir, 60 değildir.; b) Çarpma yerine kök içleri toplanmış (12 + 48 = 60), karekök de alınmamıştır.; c) Örnek: √18 m × √32 m (18 · 32 = 576)"
   },
   {
    "no": 2,
@@ -81,55 +85,55 @@
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çarpım tablosunu bir öğrenci √2 satırında 2√3, 4, 2√6; √3 satırında 2√3, 2√6, 36 olarak doldurmuştur.",
+   "kok": "Bir öğrenci çarpım tablosunu soldan sağa √2 satırında 2√3, 4, 2√6; √3 satırında 2√3, 2√6, 36 olarak doldurmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı hücreleri bulunuz ve düzeltiniz.",
-     "beklenen": "√3 · √6 = √18 = 3√2 (2√3 değil); √3 · √12 = √36 = 6 (36 değil)",
+     "kok": "**Hatalı iki hücreyi düzeltiniz.**",
+     "beklenen": "√3 · √6 = √18 = 3√2 ve √3 · √12 = √36 = 6 olmalıdır.",
      "puan": 4,
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√3 · √6 = √18 = 3√2 (2√3 değil); √3 · √12 = √36 = 6 (36 değil)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√3 · √6 = √18 = 3√2 (2√3 değil); √3 · √12 = √36 = 6 (36…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "√3 · √6 = √18 = 3√2 ve √3 · √12 = √36 = 6 olmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalı hücrelerden yalnız birini düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "√3 · √12 hücresindeki hatanın nedenini açıklayınız.",
-     "beklenen": "Kök içlerini çarpıp karekökünü almamıştır.",
+     "kok": "**Öğrencinin √3 · √12 hücresinde hangi adımı atladığını açıklayınız.**",
+     "beklenen": "Kök içlerini çarpıp 36'yı bulmuş, karekökünü almamıştır.",
      "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kök içlerini çarpıp karekökünü almamıştır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Kök içlerini çarpıp karekökünü almamıştır»).",
+      "tam_cevap": "Kök içlerini çarpıp 36'yı bulmuş, karekökünü almamıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış çarpmış\" deyip atlanan adımı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tabloya √18 sütunu eklenirse √2 satırına ne yazılır?",
-     "beklenen": "√2 · √18 = √36 = 6",
+     "kok": "**Tabloya √18 sütunu eklenirse iki satıra yazılacak sayıları bulunuz.**",
+     "beklenen": "√2 · √18 = 6 ve √3 · √18 = √54 = 3√6",
      "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√2 · √18 = √36 = 6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√2 · √18 = √36 = 6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√2 · √18 = 6 ve √3 · √18 = √54 = 3√6",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir hücreyi doğru dolduran cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √3 · √6 = √18 = 3√2 (2√3 değil); √3 · √12 = √36 = 6 (36 değil); b) Kök içlerini çarpıp karekökünü almamıştır.; c) √2 · √18 = √36 = 6",
+   "beklenen": "a) √3 · √6 = √18 = 3√2 ve √3 · √12 = √36 = 6 olmalıdır.; b) Kök içlerini çarpıp 36'yı bulmuş, karekökünü almamıştır.; c) √2 · √18 = 6 ve √3 · √18 = √54 = 3√6",
    "ilke": "√a · √b = √(ab), sonra sadeleştirme.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G27.png",
    "cizim": {
     "tur": "tablo",
@@ -137,469 +141,474 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 3,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tablo/eşleştirmeyi düzelt",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
+   "zorluk": "kolay",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "çizgi roman",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki kartları bir öğrenci I-c, II-b, III-a, IV-d biçiminde eşleştirmiştir.",
+   "kok": "Bir çizgi roman kahramanı duvara √45 ÷ √5 = √40 yazar. Yardımcısı, sonucun hatalı olduğunu söyler.",
+   "ilke": "√a ÷ √b = √(a ÷ b).",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı eşleştirmeleri bulunuz ve düzeltiniz.",
-     "beklenen": "II-b ve IV-d hatalıdır. Doğrusu II-d (√36 = 6) ve IV-b (√49 = 7).",
-     "puan": 4,
+     "kok": "**Kahramanın yaptığı hatayı açıklayınız.**",
+     "beklenen": "Bölme yerine kök içlerini çıkarmıştır: 45 − 5 = 40.",
+     "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "II-b ve IV-d hatalıdır. Doğrusu II-d (√36 = 6) ve IV-b (√49 = 7).",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («II-b ve IV-d hatalıdır. Doğrusu II-d (√36 = 6) ve IV-b (√49…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "3.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Bölme yerine kök içlerini çıkarmıştır: 45 − 5 = 40.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Bölmeyi yanlış yapmış\" deyip çıkarmayı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru eşleştirmelerden birini işlemle gösteriniz.",
-     "beklenen": "I-c: √3 · √27 = √81 = 9 ya da III-a: √5 · √20 = √100 = 10",
+     "kok": "**İşlemin doğru sonucunu bulunuz.**",
+     "beklenen": "√(45 ÷ 5) = √9 = 3",
      "puan": 3,
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "I-c: √3 · √27 = √81 = 9 ya da III-a: √5 · √20 = √100 = 10",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («I-c») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "√(45 ÷ 5) = √9 = 3",
+      "kismi": "KISMİ PUAN (1 PUAN): √9 yazıp karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonucu 8 olan bir bölme işlemi kartı yazınız.",
-     "beklenen": "Örnek: √128 ÷ √2 = √64 = 8",
-     "puan": 3,
+     "kok": "**Kahramanın sonucunun neden mümkün olmadığını, √45'in yaklaşık değerini kullanarak açıklayınız.**",
+     "beklenen": "√45 yaklaşık 6,7'dir. √5 yaklaşık 2,2 ile bölünce 3 civarı olmalıdır; √40 ise 6'dan büyüktür.",
+     "puan": 4,
      "oy_no": "3.3.",
      "puanlama": {
-      "tam": "3.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: √128 ÷ √2 = √64 = 8",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√128 ÷ √2 = √64 = 8») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "3.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√45 yaklaşık 6,7'dir. √5 yaklaşık 2,2 ile bölünce 3 civarı olmalıdır; √40 ise 6'dan büyüktür.",
+      "kismi": "KISMİ PUAN (2 PUAN): √45 ile √40'ın yaklaşık değerlerini yazıp bölmeyle ilişkilendirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) II-b ve IV-d hatalıdır. Doğrusu II-d (√36 = 6) ve IV-b (√49 = 7).; b) I-c: √3 · √27 = √81 = 9 ya da III-a: √5 · √20 = √100 = 10; c) Örnek: √128 ÷ √2 = √64 = 8",
-   "ilke": "Her işlemin sonucu bulunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G26.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G26",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Bölme yerine kök içlerini çıkarmıştır: 45 − 5 = 40.; b) √(45 ÷ 5) = √9 = 3; c) √45 yaklaşık 6,7'dir. √5 yaklaşık 2,2 ile bölünce 3 civarı olmalıdır; √40 ise 6'dan büyüktür."
   },
   {
    "no": 4,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG1",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "yelpaze",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Elif'in 3√2 · 4√6 işlemi için yaptığı çözüm verilmiştir.",
+   "kok": "Yelpaze üreticisi, dikdörtgen ipek kumaşlardan en az fire verecek olanı seçmek için kumaşların alanlarını karşılaştırıyor.",
+   "ilke": "Alanlar tek kök altında yazılınca kök içleri karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/004_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/004_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in hatalı satırını bulunuz ve hatasını açıklayınız.",
-     "beklenen": "3. satır: 12 · 2√3'te 12 ile 2'yi çarpması gerekirken toplamıştır.",
+     "kok": "**Üç kumaşın alanını √n biçiminde bulunuz.**",
+     "beklenen": "Zambak √126, Orkide √130, Nergis √128 dm²",
      "puan": 4,
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3. satır: 12 · 2√3'te 12 ile 2'yi çarpması gerekirken toplamıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («3. satır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Zambak √126, Orkide √130, Nergis √128 dm²",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki alanı doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Çözümü doğru biçimde tamamlayınız.",
-     "beklenen": "12 · 2√3 = 24√3",
+     "kok": "**Kumaşları alanı küçük olandan büyük olana doğru sıralayınız.**",
+     "beklenen": "Zambak, Nergis, Orkide",
      "puan": 3,
      "oy_no": "4.2.",
      "puanlama": {
       "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12 · 2√3 = 24√3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 · 2√3 = 24√3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Zambak, Nergis, Orkide",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız en büyük ya da en küçük kumaşı doğru belirleyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Elif'in 1. satırda yaptığı işlemin kuralını yazınız.",
-     "beklenen": "Katsayılar kendi arasında, kök içleri kendi arasında çarpılır: a√b · c√d = ac√(bd).",
+     "kok": "**Alanı 11,5 dm²'den büyük bir kumaş bulunup bulunmadığını gerekçesiyle belirleyiniz.**",
+     "beklenen": "Yoktur; 11,5² = 132,25 ve en büyük alan √130'dur.",
      "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
       "tam": "4.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Katsayılar kendi arasında, kök içleri kendi arasında çarpılır: a√b · c√d = ac√(bd).",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Katsayılar kendi arasında, kök içleri kendi arasında çarpılır») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Yoktur; 11,5² = 132,25 ve en büyük alan √130'dur.",
+      "kismi": "KISMİ PUAN (1 PUAN): 11,5'in karesini alıp karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 3. satır: 12 · 2√3'te 12 ile 2'yi çarpması gerekirken toplamıştır.; b) 12 · 2√3 = 24√3; c) Katsayılar kendi arasında, kök içleri kendi arasında çarpılır: a√b · c√d = ac√(bd).",
-   "ilke": "Katsayılar ve kök içleri ayrı ayrı çarpılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G19.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G19",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Zambak √126, Orkide √130, Nergis √128 dm²; b) Zambak, Nergis, Orkide; c) Yoktur; 11,5² = 132,25 ve en büyük alan √130'dur."
   },
   {
    "no": 5,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG8",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "bez afiş",
    "kok_tipi": "olumlu",
-   "kok": "Görselde iki öğrencinin √6 · √6 işleminin sonucunu yazdığı defterleri verilmiştir.",
+   "kok": "Bir okul, bahçedeki dikdörtgen duvara bez afiş asacaktır. Afişin alanı en az 20 m² olmalı, ücreti ise 1100 TL'yi geçmemelidir.",
+   "ilke": "Önce alan bulunur, sonra ücret hesaplanır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/005_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/005_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı defteri bulunuz ve hatayı açıklayınız.",
-     "beklenen": "I. defter: √6 · √6 = √36'dır; öğrenci karekökü almamıştır.",
+     "kok": "**Üç afişin alanını hesaplayınız.**",
+     "beklenen": "A: √360 = 6√10 m², B: √400 = 20 m², C: √484 = 22 m²",
      "puan": 4,
      "oy_no": "5.1.",
      "puanlama": {
       "tam": "5.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "I. defter: √6 · √6 = √36'dır; öğrenci karekökü almamıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («I. defter») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "A: √360 = 6√10 m², B: √400 = 20 m², C: √484 = 22 m²",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki alanı doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru sonucu gerekçesiyle yazınız.",
-     "beklenen": "√36 = 6 (II. defter)",
-     "puan": 3,
+     "kok": "**İki koşula da uyan afişi belirleyiniz.**",
+     "beklenen": "B; alanı 20 m², ücreti 20 · 50 = 1000 TL'dir. C'nin ücreti 22 · 52 = 1144 TL'dir.",
+     "puan": 4,
      "oy_no": "5.2.",
      "puanlama": {
-      "tam": "5.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√36 = 6 (II. defter)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√36 = 6 (II. defter)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "5.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "B; alanı 20 m², ücreti 20 · 50 = 1000 TL'dir. C'nin ücreti 22 · 52 = 1144 TL'dir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız alan koşulunu denetleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "√11 · √11 işleminin sonucunu yazınız.",
-     "beklenen": "11",
-     "puan": 3,
+     "kok": "**A afişinin neden elendiğini açıklayınız.**",
+     "beklenen": "√360 < √400 = 20 olduğundan alanı 20 m²'den küçüktür.",
+     "puan": 2,
      "oy_no": "5.3.",
      "puanlama": {
-      "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "11",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "5.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "√360 < √400 = 20 olduğundan alanı 20 m²'den küçüktür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Küçük\" deyip karşılaştırmayı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) I. defter: √6 · √6 = √36'dır; öğrenci karekökü almamıştır.; b) √36 = 6 (II. defter); c) 11",
-   "ilke": "√a · √a = a.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G07.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G07",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) A: √360 = 6√10 m², B: √400 = 20 m², C: √484 = 22 m²; b) B; alanı 20 m², ücreti 20 · 50 = 1000 TL'dir. C'nin ücreti 22 · 52 = 1144 TL'dir.; c) √360 < √400 = 20 olduğundan alanı 20 m²'den küçüktür."
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "uyaran": "grafik",
-   "baglam": true,
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Grafikte dört çarpma işleminin sonuçları gösterilmiştir. Grafiği çizen öğrenci sütunlardan birini hatalı çizmiştir.",
+   "kok": "Üç arkadaş √3 · √3 · √3 · √3 işlemini tartışıyor.\nBeril: \"4√3 olur.\"\nTuna: \"√12 olur.\"\nEfe: \"9 olur.\"",
+   "ilke": "√a · √a = a.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı sütunu bulunuz ve doğru değerini yazınız.",
-     "beklenen": "√8 · √8 sütunu; doğru değer 8 (grafikte 16)",
+     "kok": "**Kimin haklı olduğunu işlemle gösteriniz.**",
+     "beklenen": "Efe; √3 · √3 = 3 ve 3 · 3 = 9'dur.",
      "puan": 4,
      "oy_no": "6.1.",
      "puanlama": {
       "tam": "6.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√8 · √8 sütunu; doğru değer 8 (grafikte 16)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√8 · √8 sütunu; doğru değer 8 (grafikte 16)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Efe; √3 · √3 = 3 ve 3 · 3 = 9'dur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Efe'yi seçip işlemi göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Öğrencinin hangi hatayı yapmış olabileceğini açıklayınız.",
-     "beklenen": "√8 · √8 = 8 yerine 8 · 2 = 16 yazmış ya da √8'i 4 sanıp karesini almıştır.",
-     "puan": 3,
+     "kok": "**Beril ile Tuna'nın aslında hangi işlemi düşündüğünü yazınız.**",
+     "beklenen": "Beril √3'ün 4 ile çarpımını, Tuna kök içlerinin toplamını düşünmüştür.",
+     "puan": 4,
      "oy_no": "6.2.",
      "puanlama": {
-      "tam": "6.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√8 · √8 = 8 yerine 8 · 2 = 16 yazmış ya da √8'i 4 sanıp karesini almıştır.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√8 · √8 = 8 yerine 8 · 2 = 16 yazmış ya da √8'i 4 sanıp…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Beril √3'ün 4 ile çarpımını, Tuna kök içlerinin toplamını düşünmüştür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir arkadaşın düşüncesini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Diğer sütunlardan birinin doğru olduğunu işlemle gösteriniz.",
-     "beklenen": "√2 · √18 = √36 = 6 ya da √3 · √27 = 9 ya da √5 · √20 = 10",
-     "puan": 3,
+     "kok": "**Aynı çarpıma bir √3 daha eklenirse sonucu bulunuz.**",
+     "beklenen": "9 · √3 = 9√3",
+     "puan": 2,
      "oy_no": "6.3.",
      "puanlama": {
-      "tam": "6.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√2 · √18 = √36 = 6 ya da √3 · √27 = 9 ya da √5 · √20 = 10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√2 · √18 = √36 = 6 ya da √3 · √27 = 9 ya da √5 · √20 = 10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "9 · √3 = 9√3",
+      "kismi": "KISMİ PUAN (1 PUAN): 9 · √3 yazmak yerine √243 bırakan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √8 · √8 sütunu; doğru değer 8 (grafikte 16); b) √8 · √8 = 8 yerine 8 · 2 = 16 yazmış ya da √8'i 4 sanıp karesini almıştır.; c) √2 · √18 = √36 = 6 ya da √3 · √27 = 9 ya da √5 · √20 = 10",
-   "ilke": "√a · √b = √(ab).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G20.png",
-   "cizim": {
-    "tur": "grafik",
-    "tarif": "M8134_G20",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Efe; √3 · √3 = 3 ve 3 · 3 = 9'dur.; b) Beril √3'ün 4 ile çarpımını, Tuna kök içlerinin toplamını düşünmüştür.; c) 9 · √3 = 9√3"
   },
   {
    "no": 7,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG14",
+   "zorluk": "zor",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "çarpım kuralı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde soldaki kartlarda çarpma işlemleri verilmiştir.",
+   "kok": "Cansu, √n · √(n · k²) biçimindeki çarpımları inceleyip tabloyu dolduruyor; n ve k doğal sayılardır.",
+   "ilke": "√n · √(n · k²) = √(n² · k²) = n · k.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/007_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/007_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Sonucu en büyük olan işlemi seçiniz ve gerekçelendiriniz.",
-     "beklenen": "3√2 · 2√2 = 6 · 2 = 12; diğerleri 10, 9, 7",
-     "puan": 4,
+     "kok": "**Tablonun son satırındaki sonucu bulunuz.**",
+     "beklenen": "√5 · √45 = √225 = 15",
+     "puan": 3,
      "oy_no": "7.1.",
      "puanlama": {
-      "tam": "7.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3√2 · 2√2 = 6 · 2 = 12; diğerleri 10, 9, 7",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («3√2 · 2√2 = 6 · 2 = 12») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "7.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√5 · √45 = √225 = 15",
+      "kismi": "KISMİ PUAN (1 PUAN): √225 yazıp karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sonucu tek sayı olan işlemleri seçiniz.",
-     "beklenen": "√3 · √27 = 9 ve √7 · √7 = 7",
-     "puan": 3,
+     "kok": "**Sonucu n ve k ile bulan kuralı yazınız.**",
+     "beklenen": "Sonuç n · k'dir (2 · 2 = 4, 3 · 2 = 6, 5 · 3 = 15).",
+     "puan": 4,
      "oy_no": "7.2.",
      "puanlama": {
-      "tam": "7.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√3 · √27 = 9 ve √7 · √7 = 7",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√3 · √27 = 9 ve √7 · √7 = 7») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "7.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Sonuç n · k'dir (2 · 2 = 4, 3 · 2 = 6, 5 · 3 = 15).",
+      "kismi": "KISMİ PUAN (2 PUAN): Kuralı sözle sezdirip n ve k ile yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonucu 12 olan, kartlarda olmayan bir çarpma işlemi yazınız.",
-     "beklenen": "Örnek: √3 · √48 ya da √2 · √72",
+     "kok": "**Bu kuralla sonucu 28 olan bir çarpım yazınız.**",
+     "beklenen": "Örnek: n = 7, k = 4 → √7 · √112",
      "puan": 3,
      "oy_no": "7.3.",
      "puanlama": {
       "tam": "7.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: √3 · √48 ya da √2 · √72",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√3 · √48 ya da √2 · √72») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: n = 7, k = 4 → √7 · √112",
+      "kismi": "KISMİ PUAN (1 PUAN): n · k = 28 yazıp çarpımı kurmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 3√2 · 2√2 = 6 · 2 = 12; diğerleri 10, 9, 7; b) √3 · √27 = 9 ve √7 · √7 = 7; c) Örnek: √3 · √48 ya da √2 · √72",
-   "ilke": "Her işlemin sonucu bulunur.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G06.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G06",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √5 · √45 = √225 = 15; b) Sonuç n · k'dir (2 · 2 = 4, 3 · 2 = 6, 5 · 3 = 15).; c) Örnek: n = 7, k = 4 → √7 · √112"
   },
   {
    "no": 8,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG12",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "kasa düğmeleri",
    "kok_tipi": "olumlu",
-   "kok": "Görselde K, L, M ve N kartlarında işlemler ve sayılar verilmiştir.",
+   "kok": "Bir kasada düğmeler, işlemlerin sonucu küçük olandan büyük olana doğru basılınca açılıyor. Düğmelerdeki işlemler tabloda verilmiştir.",
+   "ilke": "Sonuçlar √n biçiminde karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/008_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/008_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Değeri en küçük olan kartı seçiniz ve gerekçelendiriniz.",
-     "beklenen": "N: √40 ÷ √5 = √8; K = √10, L = √15, M = √12",
+     "kok": "**Dört işlemin sonucunu bulunuz.**",
+     "beklenen": "Kare √8 = 2√2, Üçgen √100 = 10, Yıldız √9 = 3, Daire √50 = 5√2",
      "puan": 4,
      "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "N: √40 ÷ √5 = √8; K = √10, L = √15, M = √12",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («N») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Kare √8 = 2√2, Üçgen √100 = 10, Yıldız √9 = 3, Daire √50 = 5√2",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki sonucu doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kartları küçükten büyüğe sıralayınız.",
-     "beklenen": "N, K, M, L",
+     "kok": "**Düğmelere basma sırasını yazınız.**",
+     "beklenen": "Kare, Yıldız, Daire, Üçgen",
      "puan": 3,
      "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "N, K, M, L",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («N, K, M, L») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Kare, Yıldız, Daire, Üçgen",
+      "kismi": "KISMİ PUAN (1 PUAN): İlk ya da son düğmeyi doğru yerleştiren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Değeri 4'e en yakın olan kartı seçiniz.",
-     "beklenen": "L: √15; 4 = √16",
+     "kok": "**Üçgen düğmesinin işlemini, sıranın başına geçecek bir bölme işlemiyle değiştiriniz.**",
+     "beklenen": "Örnek: √20 ÷ √5 = 2 (2 < √8)",
      "puan": 3,
      "oy_no": "8.3.",
      "puanlama": {
       "tam": "8.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "L: √15; 4 = √16",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («L – √15; 4 = √16») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: √20 ÷ √5 = 2 (2 < √8)",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir bölme yazıp √8'den küçük olduğunu göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) N: √40 ÷ √5 = √8; K = √10, L = √15, M = √12; b) N, K, M, L; c) L: √15; 4 = √16",
-   "ilke": "Değerler √n biçiminde karşılaştırılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G24.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G24",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Kare √8 = 2√2, Üçgen √100 = 10, Yıldız √9 = 3, Daire √50 = 5√2; b) Kare, Yıldız, Daire, Üçgen; c) Örnek: √20 ÷ √5 = 2 (2 < √8)"
   },
   {
    "no": 9,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG13",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "beş kart",
    "kok_tipi": "olumlu",
-   "kok": "Görselde altı kart verilmiştir. İki kart seçilip içindeki sayılar çarpılacaktır.",
+   "kok": "Üzerlerinde √2, √3, √6, √8 ve √12 yazan beş karttan ikisi seçilip çarpılacak ya da bölünecektir.",
+   "ilke": "Kök içlerinin çarpımı ya da bölümü tam kare olmalıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Çarpımı doğal sayı olan bütün kart ikililerini seçiniz.",
-     "beklenen": "√2 · √8 = 4, √2 · √18 = 6, √3 · √12 = 6, √8 · √18 = 12",
+     "kok": "**Çarpımı doğal sayı olan bütün kart ikililerini bulunuz.**",
+     "beklenen": "√2 · √8 = 4 ve √3 · √12 = 6",
      "puan": 4,
      "oy_no": "9.1.",
      "puanlama": {
       "tam": "9.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√2 · √8 = 4, √2 · √18 = 6, √3 · √12 = 6, √8 · √18 = 12",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√2 · √8 = 4, √2 · √18 = 6, √3 · √12 = 6, √8 · √18 = 12») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "√2 · √8 = 4 ve √3 · √12 = 6",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir ikiliyi bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "√6 kartının neden hiçbir kartla doğal sayı vermediğini açıklayınız.",
-     "beklenen": "√6 ile çarpımın tam kare olması için diğer kartta 6, 24, 54 gibi sayılar olmalıdır; kartlarda yoktur.",
+     "kok": "**Bölümü doğal sayı olan bütün kart ikililerini bulunuz.**",
+     "beklenen": "√8 ÷ √2 = 2 ve √12 ÷ √3 = 2",
      "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
       "tam": "9.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√6 ile çarpımın tam kare olması için diğer kartta 6, 24, 54 gibi sayılar olmalıdır; kartlarda yoktur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («√6 ile çarpımın tam kare olması için diğer kartta 6, 24, 54…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "√8 ÷ √2 = 2 ve √12 ÷ √3 = 2",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir ikiliyi bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "√6 kartıyla çarpımı doğal sayı olacak yeni bir kart yazınız.",
-     "beklenen": "Örnek: √24 (√144 = 12)",
+     "kok": "**√6 kartıyla çarpımı doğal sayı olacak yeni bir kart öneriniz.**",
+     "beklenen": "Örnek: √24 (√144 = 12) ya da √54",
      "puan": 3,
      "oy_no": "9.3.",
      "puanlama": {
       "tam": "9.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: √24 (√144 = 12)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√24 (√144 = 12)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: √24 (√144 = 12) ya da √54",
+      "kismi": "KISMİ PUAN (1 PUAN): 6 ile çarpımın tam kare olması gerektiğini yazıp kart önermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √2 · √8 = 4, √2 · √18 = 6, √3 · √12 = 6, √8 · √18 = 12; b) √6 ile çarpımın tam kare olması için diğer kartta 6, 24, 54 gibi sayılar olmalıdır; kartlarda yoktur.; c) Örnek: √24 (√144 = 12)",
-   "ilke": "√a · √b doğal sayı ise a · b tam karedir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G22.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G22",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √2 · √8 = 4 ve √3 · √12 = 6; b) √8 ÷ √2 = 2 ve √12 ÷ √3 = 2; c) Örnek: √24 (√144 = 12) ya da √54"
   },
   {
    "no": 10,
@@ -609,55 +618,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir kenar uzunluğu √6 birim olan üç kare yan yana konularak bir dikdörtgen oluşturulmuştur.",
+   "kok": "Kenarı √6 birim olan üç eş kare yan yana konularak bir dikdörtgen oluşturulmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dikdörtgenin alanını bulunuz.",
+     "kok": "**Dikdörtgenin alanını kenarlarını çarparak bulunuz.**",
      "beklenen": "3√6 · √6 = 18 birimkare",
      "puan": 3,
      "oy_no": "10.1.",
      "puanlama": {
       "tam": "10.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "3√6 · √6 = 18 birimkare",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3√6 · √6 = 18 birimkare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kenarları 3√6 ve √6 yazıp çarpımı bulamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Alanı 18 birimkare olan, kenarları kareköklü sayı olan 2 farklı dikdörtgen daha yazınız.",
-     "beklenen": "Örnek: √2 ve √162 (= 9√2); √3 ve √108 (= 6√3)",
+     "kok": "**Alanı yine 18 birimkare olan, kenarları kareköklü iki farklı dikdörtgen yazınız.**",
+     "beklenen": "Örnek: √2 ile √162; √3 ile √108 (kök içleri çarpımı 324 olmalı)",
      "puan": 4,
      "oy_no": "10.2.",
      "puanlama": {
       "tam": "10.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: √2 ve √162 (= 9√2); √3 ve √108 (= 6√3)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√2 ve √162 (= 9√2); √3 ve √108 (= 6√3)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: √2 ile √162; √3 ile √108 (kök içleri çarpımı 324 olmalı)",
+      "kismi": "KISMİ PUAN (2 PUAN): Koşula uyan yalnız bir dikdörtgen yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı karelerden 4 tanesiyle oluşturulabilecek bir dikdörtgenin kenarlarını ve alanını yazınız.",
-     "beklenen": "Örnek: 4√6 ve √6, alan 24; ya da 2√6 ve 2√6, alan 24",
+     "kok": "**Aynı karelerden 4 tanesiyle oluşturulan karenin kenarını ve alanını bulunuz.**",
+     "beklenen": "Kenar 2√6 birim, alan 24 birimkare",
      "puan": 3,
      "oy_no": "10.3.",
      "puanlama": {
       "tam": "10.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 4√6 ve √6, alan 24; ya da 2√6 ve 2√6, alan 24",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («4√6 ve √6, alan 24») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Kenar 2√6 birim, alan 24 birimkare",
+      "kismi": "KISMİ PUAN (1 PUAN): Kenar ya da alandan yalnız birini bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 3√6 · √6 = 18 birimkare; b) Örnek: √2 ve √162 (= 9√2); √3 ve √108 (= 6√3); c) Örnek: 4√6 ve √6, alan 24; ya da 2√6 ve 2√6, alan 24",
+   "beklenen": "a) 3√6 · √6 = 18 birimkare; b) Örnek: √2 ile √162; √3 ile √108 (kök içleri çarpımı 324 olmalı); c) Kenar 2√6 birim, alan 24 birimkare",
    "ilke": "Alan = kenarların çarpımı.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G31.png",
    "cizim": {
     "tur": "şema",
@@ -665,73 +674,70 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kare modeli",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki bulmacada A, B ve C eşitliklerindeki ■ yerine birer doğal sayı yazılacaktır.",
+   "kok": "Kareli kâğıtta alanı 12 birimkare olan bir kare ile alanı 3 birimkare olan bir kare düşünülüyor. Kenarları bu iki karenin kenarlarına eşit bir dikdörtgen tasarlanacaktır.",
+   "ilke": "Karenin kenarı alanının kareköküdür.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "A, B ve C'deki ■ sayılarını bulunuz.",
-     "beklenen": "A: 12, B: 2, C: 5",
-     "puan": 4,
+     "kok": "**İki karenin kenar uzunluklarını yazınız.**",
+     "beklenen": "√12 = 2√3 birim ve √3 birim",
+     "puan": 3,
      "oy_no": "11.1.",
      "puanlama": {
-      "tam": "11.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A: 12, B: 2, C: 5",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («A – 12, B – 2, C – 5») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "11.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√12 = 2√3 birim ve √3 birim",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir kenarı doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "■ yerine 2 gelecek biçimde 2 farklı eşitlik yazınız.",
-     "beklenen": "Örnek: √■ · √8 = 4; √18 ÷ √■ = 3",
+     "kok": "**Dikdörtgenin alanını bulunuz.**",
+     "beklenen": "√12 · √3 = √36 = 6 birimkare",
      "puan": 3,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: √■ · √8 = 4; √18 ÷ √■ = 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√■ · √8 = 4; √18 ÷ √■ = 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√12 · √3 = √36 = 6 birimkare",
+      "kismi": "KISMİ PUAN (1 PUAN): √36 yazıp karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "C'deki ■ sayısını nasıl bulduğunuzu açıklayınız.",
-     "beklenen": "√2 · √8 = √16 = 4; ■ · 4 = 20 → ■ = 5",
-     "puan": 3,
+     "kok": "**Dikdörtgenin, küçük kareden kaç tanesiyle kaplandığını çizerek gösteriniz.**",
+     "beklenen": "√12 ÷ √3 = 2; dikdörtgen yan yana 2 küçük kareden oluşur (2 · 3 = 6).",
+     "puan": 4,
      "oy_no": "11.3.",
      "puanlama": {
-      "tam": "11.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√2 · √8 = √16 = 4; ■ · 4 = 20 → ■ = 5",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («√2 · √8 = √16 = 4») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "11.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√12 ÷ √3 = 2; dikdörtgen yan yana 2 küçük kareden oluşur (2 · 3 = 6).",
+      "kismi": "KISMİ PUAN (2 PUAN): 2 kare bulup çizimde kenarları belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A: 12, B: 2, C: 5; b) Örnek: √■ · √8 = 4; √18 ÷ √■ = 3; c) √2 · √8 = √16 = 4; ■ · 4 = 20 → ■ = 5",
-   "ilke": "√a · √b = √(ab); √a ÷ √b = √(a ÷ b).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G32.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G32",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √12 = 2√3 birim ve √3 birim; b) √12 · √3 = √36 = 6 birimkare; c) √12 ÷ √3 = 2; dikdörtgen yan yana 2 küçük kareden oluşur (2 · 3 = 6)."
   },
   {
    "no": 12,
@@ -741,55 +747,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki terazinin sol kefesinde √50 : √2 işlemi bulunmaktadır.",
+   "kok": "Terazinin sol kefesinde √50 : √2 işlemi vardır. Kefeler, içlerindeki sayılar eşit olduğunda dengede kalıyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sağ kefeye yazılması gereken sayıyı bulunuz.",
+     "kok": "**Sağ kefeye yazılacak doğal sayıyı bulunuz.**",
      "beklenen": "√25 = 5",
      "puan": 3,
      "oy_no": "12.1.",
      "puanlama": {
       "tam": "12.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "√25 = 5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√25 = 5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): √25 yazıp karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sağ kefeye konulabilecek, sonucu 5 olan 3 farklı bölme işlemi yazınız.",
-     "beklenen": "Örnek: √75 ÷ √3, √100 ÷ √4, √125 ÷ √5",
+     "kok": "**Dengeyi bozmadan sol kefeye yazılabilecek iki farklı bölme işlemi üretiniz.**",
+     "beklenen": "Örnek: √75 : √3, √125 : √5",
      "puan": 4,
      "oy_no": "12.2.",
      "puanlama": {
       "tam": "12.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: √75 ÷ √3, √100 ÷ √4, √125 ÷ √5",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√75 ÷ √3, √100 ÷ √4, √125 ÷ √5») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: √75 : √3, √125 : √5",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir uygun bölme yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sol kefedeki işlem √50 · √2 olsaydı sağ kefeye hangi sayı yazılırdı?",
-     "beklenen": "√100 = 10",
+     "kok": "**Sol kefedeki bölme işareti çarpma olursa sağdaki sayının kaç katına çıkması gerektiğini bulunuz.**",
+     "beklenen": "√50 · √2 = 10; 10 ÷ 5 = 2 katına",
      "puan": 3,
      "oy_no": "12.3.",
      "puanlama": {
       "tam": "12.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√100 = 10",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√100 = 10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√50 · √2 = 10; 10 ÷ 5 = 2 katına",
+      "kismi": "KISMİ PUAN (1 PUAN): 10'u bulup 5 ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √25 = 5; b) Örnek: √75 ÷ √3, √100 ÷ √4, √125 ÷ √5; c) √100 = 10",
+   "beklenen": "a) √25 = 5; b) Örnek: √75 : √3, √125 : √5; c) √50 · √2 = 10; 10 ÷ 5 = 2 katına",
    "ilke": "√a ÷ √b = √(a ÷ b).",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G14.png",
    "cizim": {
     "tur": "şema",
@@ -797,73 +803,78 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 13,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "kurgu": "KG15",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "balık ağı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir boya hesabı kartı verilmiştir.",
+   "kok": "Bir balıkçı, dikdörtgen ağını dükkândan aldığı kartla onaracaktır. Ağın tamamına yeni ip geçirilecektir.",
+   "ilke": "√a · √b = √(a · b).",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/013_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/013_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Panonun alanını bulunuz.",
-     "beklenen": "2√6 · √6 = 12 m²",
+     "kok": "**Ağın alanını hesaplayınız.**",
+     "beklenen": "√108 · √12 = √1296 = 36 m²",
      "puan": 4,
      "oy_no": "13.1.",
      "puanlama": {
       "tam": "13.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2√6 · √6 = 12 m²",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («2√6 · √6 = 12 m²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "√108 · √12 = √1296 = 36 m²",
+      "kismi": "KISMİ PUAN (2 PUAN): √1296 yazıp karekökünü almayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Panonun ön yüzünü boyamak için kaç litre boya gerekir?",
-     "beklenen": "12 ÷ 3 = 4 L",
+     "kok": "**Gereken makara sayısını bulunuz.**",
+     "beklenen": "36 ÷ 8 = 4,5 → 5 makara",
      "puan": 3,
      "oy_no": "13.2.",
      "puanlama": {
       "tam": "13.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12 ÷ 3 = 4 L",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "36 ÷ 8 = 4,5 → 5 makara",
+      "kismi": "KISMİ PUAN (1 PUAN): 4,5 bulup yukarı yuvarlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Panonun kısa kenarı √6 m yerine √24 m olsaydı kaç litre boya gerekirdi?",
-     "beklenen": "2√6 · √24 = 2 · 12 = 24 m² → 8 L",
+     "kok": "**Ödenecek tutarı hesaplayınız.**",
+     "beklenen": "5 · 60 = 300 TL",
      "puan": 3,
      "oy_no": "13.3.",
      "puanlama": {
       "tam": "13.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2√6 · √24 = 2 · 12 = 24 m² → 8 L",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "5 · 60 = 300 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Tutarı 4,5 makara üzerinden hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2√6 · √6 = 12 m²; b) 12 ÷ 3 = 4 L; c) 2√6 · √24 = 2 · 12 = 24 m² → 8 L",
-   "ilke": "Alan = kenarların çarpımı.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G21.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G21",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √108 · √12 = √1296 = 36 m²; b) 36 ÷ 8 = 4,5 → 5 makara; c) 5 · 60 = 300 TL"
   },
   {
    "no": 14,
@@ -873,55 +884,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir halı satış kartı verilmiştir.",
+   "kok": "Halı mağazasında dikdörtgen bir halının satış kartı asılıdır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Halının alanını bulunuz.",
+     "kok": "**Halının alanını bulunuz.**",
      "beklenen": "√48 · √3 = √144 = 12 m²",
-     "puan": 4,
+     "puan": 3,
      "oy_no": "14.1.",
      "puanlama": {
-      "tam": "14.1. TAM PUAN (4 PUAN)",
+      "tam": "14.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "√48 · √3 = √144 = 12 m²",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√48 · √3 = √144 = 12 m²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): √144 yazıp karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Halının fiyatını bulunuz.",
+     "kok": "**Halının fiyatını hesaplayınız.**",
      "beklenen": "12 · 150 = 1800 TL",
      "puan": 3,
      "oy_no": "14.2.",
      "puanlama": {
       "tam": "14.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "12 · 150 = 1800 TL",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 · 150 = 1800 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yanlış bulduğu alanı 150 ile doğru çarpan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kenarları √50 m ve √2 m olan halı mı, görseldeki halı mı daha ucuzdur? Gerekçelendiriniz.",
-     "beklenen": "√50 · √2 = 10 m² → 1500 TL; bu halı daha ucuzdur.",
-     "puan": 3,
+     "kok": "**Aynı metrekare fiyatıyla satılan √50 m × √2 m ölçülerindeki halının kaç TL daha ucuz olduğunu bulunuz.**",
+     "beklenen": "√100 = 10 m² → 1500 TL; 300 TL daha ucuzdur.",
+     "puan": 4,
      "oy_no": "14.3.",
      "puanlama": {
-      "tam": "14.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√50 · √2 = 10 m² → 1500 TL; bu halı daha ucuzdur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («√50 · √2 = 10 m² → 1500 TL») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "14.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√100 = 10 m² → 1500 TL; 300 TL daha ucuzdur.",
+      "kismi": "KISMİ PUAN (2 PUAN): İkinci halının fiyatını bulup farkı yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √48 · √3 = √144 = 12 m²; b) 12 · 150 = 1800 TL; c) √50 · √2 = 10 m² → 1500 TL; bu halı daha ucuzdur.",
+   "beklenen": "a) √48 · √3 = √144 = 12 m²; b) 12 · 150 = 1800 TL; c) √100 = 10 m² → 1500 TL; 300 TL daha ucuzdur.",
    "ilke": "Alan = kenarların çarpımı.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G33.png",
    "cizim": {
     "tur": "şema",
@@ -929,469 +940,474 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "kurgu": "KG17",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "paraşüt",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir kitaplık ve raf bilgisi verilmiştir.",
+   "kok": "Bir paraşütçünün iniş hızı, kütlesinin kareköküyle doğru orantılıdır: hız = 0,5 · √m · √2 (m/s). m, donanımıyla birlikte kilogram cinsinden kütledir.",
+   "ilke": "√m · √2 = √(2m).",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Rafa en çok kaç kitap dizilebilir?",
-     "beklenen": "√72 ÷ √2 = √36 = 6",
+     "kok": "**m = 72 kg için iniş hızını bulunuz.**",
+     "beklenen": "0,5 · √72 · √2 = 0,5 · √144 = 6 m/s",
      "puan": 4,
      "oy_no": "15.1.",
      "puanlama": {
       "tam": "15.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√72 ÷ √2 = √36 = 6",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√72 ÷ √2 = √36 = 6») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "0,5 · √72 · √2 = 0,5 · √144 = 6 m/s",
+      "kismi": "KISMİ PUAN (2 PUAN): √72 · √2 = 12 bulup 0,5 ile çarpmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kalınlığı √8 dm olan klasörlerden en çok kaç tane dizilebilir?",
-     "beklenen": "√72 ÷ √8 = √9 = 3",
+     "kok": "**Güvenli hız 7 m/s olduğuna göre m = 98 kg'ın uygun olup olmadığını belirleyiniz.**",
+     "beklenen": "0,5 · √196 = 7 m/s; tam sınırdadır, uygundur.",
      "puan": 3,
      "oy_no": "15.2.",
      "puanlama": {
       "tam": "15.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√72 ÷ √8 = √9 = 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√72 ÷ √8 = √9 = 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "0,5 · √196 = 7 m/s; tam sınırdadır, uygundur.",
+      "kismi": "KISMİ PUAN (1 PUAN): 7 m/s bulup sınırla karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Rafa 12 kitap sığması için raf uzunluğu ne olmalıdır?",
-     "beklenen": "12 · √2 = √288 = 12√2 dm",
+     "kok": "**Kütle 4 katına çıkarsa hızın nasıl değişeceğini açıklayınız.**",
+     "beklenen": "√4 = 2 çarpanı gelir, hız 2 katına çıkar.",
      "puan": 3,
      "oy_no": "15.3.",
      "puanlama": {
       "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12 · √2 = √288 = 12√2 dm",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 · √2 = √288 = 12√2 dm») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√4 = 2 çarpanı gelir, hız 2 katına çıkar.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Artar\" deyip katını bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √72 ÷ √2 = √36 = 6; b) √72 ÷ √8 = √9 = 3; c) 12 · √2 = √288 = 12√2 dm",
-   "ilke": "Sayı = uzunluk ÷ kalınlık.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G29.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G29",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) 0,5 · √72 · √2 = 0,5 · √144 = 6 m/s; b) 0,5 · √196 = 7 m/s; tam sınırdadır, uygundur.; c) √4 = 2 çarpanı gelir, hız 2 katına çıkar."
   },
   {
    "no": 16,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "yağış kabı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Can'ın gönderdiği mesaj verilmiştir.",
+   "kok": "Bir meteoroloji istasyonunda kare biçimli üç yağış toplama kabının ağız alanları grafikte gösterilmiştir.",
+   "ilke": "Karenin kenarı alanının kareköküdür.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/016_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/016_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bahçenin diğer kenarını bulunuz.",
-     "beklenen": "30 = √900; √900 ÷ √15 = √60 = 2√15 m",
-     "puan": 4,
+     "kok": "**B kabının kenarının A kabının kenarının kaç katı olduğunu bulunuz.**",
+     "beklenen": "√45 ÷ √5 = √9 = 3 katı",
+     "puan": 3,
      "oy_no": "16.1.",
      "puanlama": {
-      "tam": "16.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "30 = √900; √900 ÷ √15 = √60 = 2√15 m",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («30 = √900; √900 ÷ √15 = √60 = 2√15 m») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam": "16.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√45 ÷ √5 = √9 = 3 katı",
+      "kismi": "KISMİ PUAN (1 PUAN): Bölmeyi kurup √9'un karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bulduğunuz sonucu kenarları çarparak kontrol ediniz.",
-     "beklenen": "√15 · 2√15 = 2 · 15 = 30",
-     "puan": 3,
+     "kok": "**Ağız kenarları A ve C'nin kenarları olan dikdörtgen kabın ağız alanını bulunuz.**",
+     "beklenen": "√5 · √80 = √400 = 20 dm²",
+     "puan": 4,
      "oy_no": "16.2.",
      "puanlama": {
-      "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√15 · 2√15 = 2 · 15 = 30",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√15 · 2√15 = 2 · 15 = 30») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "16.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√5 · √80 = √400 = 20 dm²",
+      "kismi": "KISMİ PUAN (2 PUAN): √400 yazıp karekökünü almayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bahçenin bir kenarı √10 m olsaydı diğer kenarı ne olurdu?",
-     "beklenen": "√900 ÷ √10 = √90 = 3√10 m",
+     "kok": "**C'nin kenarı, B'nin kenarının 2 katından küçük müdür? Gerekçelendirerek açıklayınız.**",
+     "beklenen": "Küçüktür; √80 ÷ √45 = 4√5 ÷ 3√5 = 4/3 < 2.",
      "puan": 3,
      "oy_no": "16.3.",
      "puanlama": {
       "tam": "16.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√900 ÷ √10 = √90 = 3√10 m",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√900 ÷ √10 = √90 = 3√10 m») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Küçüktür; √80 ÷ √45 = 4√5 ÷ 3√5 = 4/3 < 2.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Küçüktür\" deyip oranı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 30 = √900; √900 ÷ √15 = √60 = 2√15 m; b) √15 · 2√15 = 2 · 15 = 30; c) √900 ÷ √10 = √90 = 3√10 m",
-   "ilke": "Diğer kenar = alan ÷ bilinen kenar.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G40.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G40",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √45 ÷ √5 = √9 = 3 katı; b) √5 · √80 = √400 = 20 dm²; c) Küçüktür; √80 ÷ √45 = 4√5 ÷ 3√5 = 4/3 < 2."
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "oyss_kalip": "K9 kural verilen kodlama",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "mantar üretimi",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki noktalı zeminde 1 değerindeki noktadan başlanarak yol kodu kartındaki kurala göre ilerlenmektedir.",
+   "kok": "Bir mantar üreticisi dikdörtgen yetiştirme tepsileri kullanıyor. Tepsi ölçüsü metinde, verim bilgisi karttadır: Tepsinin kenarları √20 dm ve √45 dm'dir.",
+   "ilke": "√a · √b = √(a · b).",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/017_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/017_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kırmızı yol sonunda ? noktasındaki değeri bulunuz.",
-     "beklenen": "√2 · √2 · √3 · √3 = 2 · 3 = 6",
-     "puan": 4,
+     "kok": "**Bir tepsinin alanını bulunuz.**",
+     "beklenen": "√20 · √45 = √900 = 30 dm²",
+     "puan": 3,
      "oy_no": "17.1.",
      "puanlama": {
-      "tam": "17.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√2 · √2 · √3 · √3 = 2 · 3 = 6",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√2 · √2 · √3 · √3 = 2 · 3 = 6») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "17.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√20 · √45 = √900 = 30 dm²",
+      "kismi": "KISMİ PUAN (1 PUAN): √900 yazıp karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "1 adım sağa ve 1 adım yukarı gidilirse ulaşılan değeri bulunuz.",
-     "beklenen": "√2 · √3 = √6",
+     "kok": "**Bir tepsiden alınacak mantarın kütlesini hesaplayınız.**",
+     "beklenen": "30 · 200 = 6000 g = 6 kg",
      "puan": 3,
      "oy_no": "17.2.",
      "puanlama": {
       "tam": "17.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√2 · √3 = √6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√2 · √3 = √6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "30 · 200 = 6000 g = 6 kg",
+      "kismi": "KISMİ PUAN (1 PUAN): Alan ile verimi çarpmak yerine toplayan ya da çarpımı bitirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Değeri 12 olan bir noktaya ulaşmak için bir yol yazınız.",
-     "beklenen": "Örnek: 4 adım sağa, 2 adım yukarı (2 · 2 · 3 = 12)",
-     "puan": 3,
+     "kok": "**Siparişi karşılamak için gereken tepsi sayısını bulunuz.**",
+     "beklenen": "40 ÷ 6 = 6,66… → 7 tepsi",
+     "puan": 4,
      "oy_no": "17.3.",
      "puanlama": {
-      "tam": "17.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: 4 adım sağa, 2 adım yukarı (2 · 2 · 3 = 12)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 adım sağa, 2 adım yukarı (2 · 2 · 3 = 12)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "17.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "40 ÷ 6 = 6,66… → 7 tepsi",
+      "kismi": "KISMİ PUAN (2 PUAN): 40 ÷ 6 işlemini yapıp yukarı yuvarlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √2 · √2 · √3 · √3 = 2 · 3 = 6; b) √2 · √3 = √6; c) Örnek: 4 adım sağa, 2 adım yukarı (2 · 2 · 3 = 12)",
-   "ilke": "Her adım bir çarpmadır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G25.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G25",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √20 · √45 = √900 = 30 dm²; b) 30 · 200 = 6000 g = 6 kg; c) 40 ÷ 6 = 6,66… → 7 tepsi"
   },
   {
    "no": 18,
    "tur": "açık uçlu",
-   "oyss_kalip": "K9 kural verilen kodlama",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG12",
    "zorluk": "orta",
-   "uyaran": "tablo",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "renk kuralı",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda dört eşitlik verilmiştir. Doğru eşitlik için 1, yanlış eşitlik için 0 yazılarak yukarıdan aşağıya bir şifre oluşturulacaktır.",
+   "kok": "Bir matematik uygulaması, girilen çarpma işlemlerini karttaki kurala göre renklendiriyor.",
+   "ilke": "Çarpımın kök içi tam kare ise sonuç doğal sayıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/018_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/018_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Şifreyi bulunuz.",
-     "beklenen": "√5 · √5 = 5 (1), √12 ÷ √3 = 2 (1), 3√2 · 2√2 = 6√2 (0), √50 ÷ √2 = 5 (1) → 1101",
+     "kok": "**√6 · √6, √5 · √3 ve √8 · √18 işlemlerinin renklerini bulunuz.**",
+     "beklenen": "6 → mavi, √15 → gri, 12 → yeşil",
      "puan": 4,
      "oy_no": "18.1.",
      "puanlama": {
       "tam": "18.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√5 · √5 = 5 (1), √12 ÷ √3 = 2 (1), 3√2 · 2√2 = 6√2 (0), √50 ÷ √2 = 5 (1) → 1101",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√5 · √5 = 5 (1), √12 ÷ √3 = 2 (1), 3√2 · 2√2 = 6√2 (0), √50…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "6 → mavi, √15 → gri, 12 → yeşil",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki işlemin rengini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "0 yazılan eşitliği düzeltiniz.",
-     "beklenen": "3√2 · 2√2 = 12",
+     "kok": "**√2 ile çarpılınca yeşil olan bir kareköklü sayı yazınız.**",
+     "beklenen": "Örnek: √200 (√400 = 20) ya da √72 (12)",
      "puan": 3,
      "oy_no": "18.2.",
      "puanlama": {
       "tam": "18.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3√2 · 2√2 = 12",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3√2 · 2√2 = 12») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: √200 (√400 = 20) ya da √72 (12)",
+      "kismi": "KISMİ PUAN (1 PUAN): Çarpımı doğal sayı yapan ama 10'dan küçük bırakan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Şifresi 1010 olacak biçimde dört eşitlik yazınız.",
-     "beklenen": "Örnek: √2 · √8 = 4 (1), √18 ÷ √2 = 9 (0), √3 · √3 = 3 (1), √6 · √6 = 36 (0)",
+     "kok": "**√3 · √27 işleminin rengini, katsayılarından birini değiştirerek yeşile çeviriniz.**",
+     "beklenen": "√3 · √27 = 9 mavidir. Örnek: 2√3 · √27 = 18 yeşildir.",
      "puan": 3,
      "oy_no": "18.3.",
      "puanlama": {
       "tam": "18.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: √2 · √8 = 4 (1), √18 ÷ √2 = 9 (0), √3 · √3 = 3 (1), √6 · √6 = 36 (0)",
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 4 öğeden bir kısmını doğru yazan cevaba 1 puan verilir (beklenen öğeler «√2 · √8 = 4 (1), √18 ÷ √2 = 9 (0), √3 · √3 = 3 (1), √6 · √6 = 36 (0)»).",
+      "tam_cevap": "√3 · √27 = 9 mavidir. Örnek: 2√3 · √27 = 18 yeşildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): İşlemin sonucunu 9 bulup değişiklik yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √5 · √5 = 5 (1), √12 ÷ √3 = 2 (1), 3√2 · 2√2 = 6√2 (0), √50 ÷ √2 = 5 (1) → 1101; b) 3√2 · 2√2 = 12; c) Örnek: √2 · √8 = 4 (1), √18 ÷ √2 = 9 (0), √3 · √3 = 3 (1), √6 · √6 = 36 (0)",
-   "ilke": "Her eşitlik kontrol edilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G17.png",
-   "cizim": {
-    "tur": "tablo",
-    "tarif": "M8134_G17",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) 6 → mavi, √15 → gri, 12 → yeşil; b) Örnek: √200 (√400 = 20) ya da √72 (12); c) √3 · √27 = 9 mavidir. Örnek: 2√3 · √27 = 18 yeşildir."
   },
   {
    "no": 19,
    "tur": "açık uçlu",
-   "oyss_kalip": "K9 kural verilen kodlama",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG14",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "ışık gösterisi",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki ağaçta en üstteki kutudan başlanarak ilerlenmektedir. Eşitlik doğruysa D, yanlışsa Y yolundan devam edilir. İzlenen yolda her D için 1, her Y için 0 yazılarak bir kod oluşturulur.",
+   "kok": "Bir ışık gösterisinde her yeni ışığın parlaklığı, bir öncekinin aynı kareköklü sayıyla çarpılmasıyla bulunuyor. İlk dört ışığın değerleri tablodadır.",
+   "ilke": "Ardışık iki değerin bölümü çarpanı verir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/019_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/019_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ulaşılan çıkışı ve yolun kodunu bulunuz.",
-     "beklenen": "√3 · √12 = 6 (D, 1) → √20 ÷ √5 = 4 (Y, 0) → √45 ÷ √5 = 9 (Y, 0) → 4. çıkış, kod 100",
+     "kok": "**Çarpılan sayıyı bulunuz.**",
+     "beklenen": "√15 ÷ √3 = √5; 5√3 ÷ √15 = √75 ÷ √15 = √5",
      "puan": 4,
      "oy_no": "19.1.",
      "puanlama": {
       "tam": "19.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√3 · √12 = 6 (D, 1) → √20 ÷ √5 = 4 (Y, 0) → √45 ÷ √5 = 9 (Y, 0) → 4. çıkış, kod 100",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√3 · √12 = 6 (D, 1) → √20 ÷ √5 = 4 (Y, 0) → √45 ÷ √5 = 9…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "√15 ÷ √3 = √5; 5√3 ÷ √15 = √75 ÷ √15 = √5",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir adımı bölerek √5'i bulan, başka adımla denetlemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ağaçtaki yanlış eşitliklerden ikisini düzeltiniz.",
-     "beklenen": "√20 ÷ √5 = 2; √45 ÷ √5 = 3; √7 · √7 = 7",
+     "kok": "**4. ışığın değerini bulunuz.**",
+     "beklenen": "5√3 · √5 = 5√15",
      "puan": 3,
      "oy_no": "19.2.",
      "puanlama": {
       "tam": "19.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√20 ÷ √5 = 2; √45 ÷ √5 = 3; √7 · √7 = 7",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√20 ÷ √5 = 2; √45 ÷ √5 = 3; √7 · √7 = 7») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "5√3 · √5 = 5√15",
+      "kismi": "KISMİ PUAN (1 PUAN): 5√3 · √5 işlemini kurup sonucu yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu düzeltmeler yapılırsa hangi çıkışa ulaşılır ve kod ne olur?",
-     "beklenen": "D → D → 2√5 · √5 = 10 (D) → 1. çıkış, kod 111",
+     "kok": "**Değeri 25√3 olan ışığın kaçıncı ışık olduğunu bulunuz.**",
+     "beklenen": "5√15 · √5 = 5√75 = 25√3; 5. ışıktır.",
      "puan": 3,
      "oy_no": "19.3.",
      "puanlama": {
       "tam": "19.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "D → D → 2√5 · √5 = 10 (D) → 1. çıkış, kod 111",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («D → D → 2√5 · √5 = 10 (D) → 1. çıkış, kod 111») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "5√15 · √5 = 5√75 = 25√3; 5. ışıktır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir sonraki çarpımı kurup sadeleştiremeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √3 · √12 = 6 (D, 1) → √20 ÷ √5 = 4 (Y, 0) → √45 ÷ √5 = 9 (Y, 0) → 4. çıkış, kod 100; b) √20 ÷ √5 = 2; √45 ÷ √5 = 3; √7 · √7 = 7; c) D → D → 2√5 · √5 = 10 (D) → 1. çıkış, kod 111",
-   "ilke": "Her kutudaki eşitlik kontrol edilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G18.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G18",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √15 ÷ √3 = √5; 5√3 ÷ √15 = √75 ÷ √15 = √5; b) 5√3 · √5 = 5√15; c) 5√15 · √5 = 5√75 = 25√3; 5. ışıktır."
   },
   {
    "no": 20,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kanaviçe",
    "kok_tipi": "olumlu",
-   "kok": "Görselde alanı 16 cm² olan kare biçimli bir fotoğraf verilmiştir. Fotoğrafın kenarları her seferinde √2 ile çarpılarak büyütülmektedir.",
+   "kok": "Bir nakış ustası, kenarları √72 cm ve √32 cm olan dikdörtgen kanaviçe kumaşını boşluk ve fire olmadan eş karelere bölmek istiyor.",
+   "ilke": "a√b ÷ c√b = a ÷ c.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Alanı 200 cm²'yi geçmeyecek biçimde fotoğraf en çok kaç kez büyütülebilir?",
-     "beklenen": "16 → 32 → 64 → 128: 3 kez (bir kez daha büyütülürse 256 olur)",
-     "puan": 4,
+     "kok": "**İki kenarı a√b biçiminde yazınız.**",
+     "beklenen": "√72 = 6√2 cm ve √32 = 4√2 cm",
+     "puan": 3,
      "oy_no": "20.1.",
      "puanlama": {
-      "tam": "20.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "16 → 32 → 64 → 128: 3 kez (bir kez daha büyütülürse 256 olur)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («16 → 32 → 64 → 128 – 3 kez (bir kez daha büyütülürse 256…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "20.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√72 = 6√2 cm ve √32 = 4√2 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir kenarı doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Son fotoğrafın kenar uzunluğunu bulunuz.",
-     "beklenen": "4 · √2 · √2 · √2 = 8√2 cm (= √128)",
-     "puan": 3,
+     "kok": "**En az sayıda kare elde etmek için karenin kenarını bulunuz.**",
+     "beklenen": "6 ile 4'ün en büyük ortak böleni 2'dir; kenar 2√2 cm olur.",
+     "puan": 4,
      "oy_no": "20.2.",
      "puanlama": {
-      "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4 · √2 · √2 · √2 = 8√2 cm (= √128)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 · √2 · √2 · √2 = 8√2 cm (= √128)») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "20.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "6 ile 4'ün en büyük ortak böleni 2'dir; kenar 2√2 cm olur.",
+      "kismi": "KISMİ PUAN (2 PUAN): √2 cm gibi uygun ama en büyük olmayan bir kenar bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Her büyütmede alanın kaç katına çıktığını açıklayınız.",
-     "beklenen": "Kenar √2 ile çarpılınca alan √2 · √2 = 2 katına çıkar.",
+     "kok": "**Bu durumda elde edilecek kare sayısını hesaplayınız.**",
+     "beklenen": "6√2 ÷ 2√2 = 3 ve 4√2 ÷ 2√2 = 2 → 6 kare",
      "puan": 3,
      "oy_no": "20.3.",
      "puanlama": {
       "tam": "20.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kenar √2 ile çarpılınca alan √2 · √2 = 2 katına çıkar.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Kenar √2 ile çarpılınca alan √2 · √2 = 2 katına çıkar») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "6√2 ÷ 2√2 = 3 ve 4√2 ÷ 2√2 = 2 → 6 kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Kenarların yalnız birindeki kare sayısını bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 16 → 32 → 64 → 128: 3 kez (bir kez daha büyütülürse 256 olur); b) 4 · √2 · √2 · √2 = 8√2 cm (= √128); c) Kenar √2 ile çarpılınca alan √2 · √2 = 2 katına çıkar.",
-   "ilke": "Kenar √2 ile çarpılırsa alan 2 katına çıkar.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G13.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G13",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √72 = 6√2 cm ve √32 = 4√2 cm; b) 6 ile 4'ün en büyük ortak böleni 2'dir; kenar 2√2 cm olur.; c) 6√2 ÷ 2√2 = 3 ve 4√2 ÷ 2√2 = 2 → 6 kare"
   },
   {
    "no": 21,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG5",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "spor logosu",
    "kok_tipi": "olumlu",
-   "kok": "Görselde kenar uzunlukları 4√2 dm ve 3√2 dm olan dikdörtgen biçimli bir zemin verilmiştir. Zemin, kesilmeden kullanılan eş kare fayanslarla kaplanacaktır.",
+   "kok": "Bir spor markası, kare logonun kenarını her adımda √3 ile çarparak büyütüyor. Logonun ilk alanı 2 cm²'dir ve basılacağı bölümün alanı 200 cm²'dir.",
+   "ilke": "Kenar √3 ile çarpılınca alan 3 katına çıkar.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kenarı √2 dm olan fayanslarla kaç fayans gerekir?",
-     "beklenen": "24 ÷ 2 = 12 fayans",
+     "kok": "**İki adım sonra logonun kenarını bulunuz.**",
+     "beklenen": "√2 · √3 · √3 = 3√2 cm",
      "puan": 3,
      "oy_no": "21.1.",
      "puanlama": {
       "tam": "21.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "24 ÷ 2 = 12 fayans",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («24 ÷ 2 = 12 fayans») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√2 · √3 · √3 = 3√2 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir adım sonraki kenarı (√6 cm) bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "En az fayans kullanmak için fayansın kenarı en çok ne olabilir? Gerekçelendiriniz.",
-     "beklenen": "√2 dm; fayans kenarı iki kenarı da tam bölmelidir; 4√2 ve 3√2'yi tam bölen en büyük uzunluk √2'dir (4 ile 3'ün ortak böleni 1).",
+     "kok": "**Logonun en çok kaç adım büyütülebileceğini bulunuz.**",
+     "beklenen": "Alanlar 2, 6, 18, 54, 162, 486 → en çok 4 adım",
      "puan": 4,
      "oy_no": "21.2.",
      "puanlama": {
       "tam": "21.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√2 dm; fayans kenarı iki kenarı da tam bölmelidir; 4√2 ve 3√2'yi tam bölen en büyük uzunluk √2'dir (4 ile 3'ün ortak böleni 1).",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («√2 dm») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Alanlar 2, 6, 18, 54, 162, 486 → en çok 4 adım",
+      "kismi": "KISMİ PUAN (2 PUAN): Alanın her adımda 3 katına çıktığını yazıp adım sayısını yanlış bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kenarı 2√2 dm olan fayansın neden kullanılamayacağını gösteriniz.",
-     "beklenen": "3√2 ÷ 2√2 = 1,5; kenar boyunca tam sayıda fayans sığmaz.",
+     "kok": "**Son logonun kenarını a√b biçiminde yazınız.**",
+     "beklenen": "√162 = 9√2 cm",
      "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
       "tam": "21.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3√2 ÷ 2√2 = 1,5; kenar boyunca tam sayıda fayans sığmaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («3√2 ÷ 2√2 = 1,5») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "√162 = 9√2 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): √162 yazıp sadeleştirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 24 ÷ 2 = 12 fayans; b) √2 dm; fayans kenarı iki kenarı da tam bölmelidir; 4√2 ve 3√2'yi tam bölen en büyük uzunluk √2'dir (4 ile 3'ün ortak böleni 1).; c) 3√2 ÷ 2√2 = 1,5; kenar boyunca tam sayıda fayans sığmaz.",
-   "ilke": "Kenar uzunlukları fayans kenarına bölünür.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G38.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G38",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √2 · √3 · √3 = 3√2 cm; b) Alanlar 2, 6, 18, 54, 162, 486 → en çok 4 adım; c) √162 = 9√2 cm"
   },
   {
    "no": 22,
@@ -1401,55 +1417,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde alanları 8 cm² ve 32 cm² olan iki kare verilmiştir.",
+   "kok": "Alanları 8 cm² ve 32 cm² olan iki kare çizilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Büyük kareyi kaplamak için en az kaç küçük kare gerekir?",
-     "beklenen": "32 ÷ 8 = 4 (kenar oranı 4√2 ÷ 2√2 = 2)",
+     "kok": "**Büyük karenin kenarının küçük karenin kenarının kaç katı olduğunu bölme işlemiyle bulunuz.**",
+     "beklenen": "√32 ÷ √8 = √4 = 2",
      "puan": 3,
      "oy_no": "22.1.",
      "puanlama": {
       "tam": "22.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "32 ÷ 8 = 4 (kenar oranı 4√2 ÷ 2√2 = 2)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («32 ÷ 8 = 4 (kenar oranı 4√2 ÷ 2√2 = 2)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√32 ÷ √8 = √4 = 2",
+      "kismi": "KISMİ PUAN (1 PUAN): Bölmeyi kurup √4'ün karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Küçük karelerle oluşturulabilecek, alanı 200 cm²'yi geçmeyen en büyük karenin kenarını bulunuz.",
-     "beklenen": "n · n küçük kare: 8n² ≤ 200 → n = 5 → kenar 5 · 2√2 = 10√2 cm",
+     "kok": "**Küçük karelerle oluşturulabilecek, alanı 200 cm²'yi geçmeyen en büyük karenin kenarını bulunuz.**",
+     "beklenen": "n · n · 8 ≤ 200 → n = 5; kenar 5 · 2√2 = 10√2 cm",
      "puan": 4,
      "oy_no": "22.2.",
      "puanlama": {
       "tam": "22.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "n · n küçük kare: 8n² ≤ 200 → n = 5 → kenar 5 · 2√2 = 10√2 cm",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («n · n küçük kare – 8n² ≤ 200 → n = 5 → kenar 5 · 2√2 = 10√2…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "n · n · 8 ≤ 200 → n = 5; kenar 5 · 2√2 = 10√2 cm",
+      "kismi": "KISMİ PUAN (2 PUAN): Bir kenarda 5 küçük kare olduğunu bulup kenar uzunluğunu yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu kare için kaç küçük kare gerekir?",
-     "beklenen": "25",
+     "kok": "**Kenarları bu iki karenin kenarlarına eşit olan dikdörtgenin alanını bulunuz.**",
+     "beklenen": "√8 · √32 = √256 = 16 cm²",
      "puan": 3,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "25",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («25») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√8 · √32 = √256 = 16 cm²",
+      "kismi": "KISMİ PUAN (1 PUAN): √256 yazıp karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 32 ÷ 8 = 4 (kenar oranı 4√2 ÷ 2√2 = 2); b) n · n küçük kare: 8n² ≤ 200 → n = 5 → kenar 5 · 2√2 = 10√2 cm; c) 25",
+   "beklenen": "a) √32 ÷ √8 = √4 = 2; b) n · n · 8 ≤ 200 → n = 5; kenar 5 · 2√2 = 10√2 cm; c) √8 · √32 = √256 = 16 cm²",
    "ilke": "Kenar oranı √(alan oranı)'dır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G36.png",
    "cizim": {
     "tur": "şema",
@@ -1457,205 +1473,205 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 23,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG10",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Defne (solda) ve Zeynep'in (sağda) kareköklü sayılar için yazdığı kurallar verilmiştir.",
+   "kok": "Koray, \"İki kareköklü sayının çarpımı her zaman ikisinden de büyüktür.\" iddiasını sınamak için √1 ile √7 ve √2 ile √5 ikililerini deniyor.",
+   "ilke": "√1 = 1 ile çarpma sayıyı değiştirmez.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Defne'nin kuralını bir örnekle destekleyiniz.",
-     "beklenen": "Örnek: √4 · √9 = 2 · 3 = 6 = √36",
-     "puan": 4,
+     "kok": "**İki ikilinin çarpımını bulunuz.**",
+     "beklenen": "√1 · √7 = √7 ve √2 · √5 = √10",
+     "puan": 3,
      "oy_no": "23.1.",
      "puanlama": {
-      "tam": "23.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: √4 · √9 = 2 · 3 = 6 = √36",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√4 · √9 = 2 · 3 = 6 = √36») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "23.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√1 · √7 = √7 ve √2 · √5 = √10",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir çarpımı doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Zeynep'in kuralının yanlış olduğunu bir örnekle gösteriniz.",
-     "beklenen": "√9 + √16 = 7, √25 = 5",
-     "puan": 3,
+     "kok": "**Hangi ikilinin iddiayı çürüttüğünü açıklayınız.**",
+     "beklenen": "√1 ile √7; çarpım √7'ye eşittir, ondan büyük değildir.",
+     "puan": 4,
      "oy_no": "23.2.",
      "puanlama": {
-      "tam": "23.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√9 + √16 = 7, √25 = 5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√9 + √16 = 7, √25 = 5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "23.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√1 ile √7; çarpım √7'ye eşittir, ondan büyük değildir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Doğru ikiliyi seçip çarpımı sayılarla karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Defne'nin kuralına benzer bir bölme kuralı yazınız ve örnek veriniz.",
-     "beklenen": "√a ÷ √b = √(a ÷ b); örnek: √50 ÷ √2 = √25 = 5",
+     "kok": "**İddiayı, kök içindeki sayılara koşul koyarak doğru hâle getiriniz.**",
+     "beklenen": "Kök içindeki sayılar 1'den büyükse çarpım ikisinden de büyüktür.",
      "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
       "tam": "23.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√a ÷ √b = √(a ÷ b); örnek: √50 ÷ √2 = √25 = 5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√a ÷ √b = √(a ÷ b); örnek – √50 ÷ √2 = √25 = 5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Kök içindeki sayılar 1'den büyükse çarpım ikisinden de büyüktür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir koşul gerektiğini belirtip koşulu eksik yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: √4 · √9 = 2 · 3 = 6 = √36; b) √9 + √16 = 7, √25 = 5; c) √a ÷ √b = √(a ÷ b); örnek: √50 ÷ √2 = √25 = 5",
-   "ilke": "Çarpma ve bölmede kök içleri birleştirilir; toplamada birleştirilmez.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G37.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G37",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √1 · √7 = √7 ve √2 · √5 = √10; b) √1 ile √7; çarpım √7'ye eşittir, ondan büyük değildir.; c) Kök içindeki sayılar 1'den büyükse çarpım ikisinden de büyüktür."
   },
   {
    "no": 24,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG4",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "sınıf panosu",
    "kok_tipi": "olumlu",
-   "kok": "Görselde soldan sağa Ali, Elif ve Can'ın yaptığı işlemler verilmiştir. Öğretmen 'İki işlem doğru, biri yanlış.' demiştir.",
+   "kok": "Üç öğrenci √18 ÷ 3 işlemini yapmış, sonuçlarını sınıf panosuna asmıştır.",
+   "ilke": "Doğal sayı kök içine karesiyle alınır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/024_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/024_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Öğretmenin yorumunu destekleyiniz: hangi işlemler doğrudur?",
-     "beklenen": "Ali: √16 = 4 doğru; Can: 6√6 doğru",
+     "kok": "**Doğru sonucu bulan öğrenciyi belirleyiniz.**",
+     "beklenen": "Naz; 3 = √9 olduğundan √18 ÷ √9 = √2'dir.",
      "puan": 4,
      "oy_no": "24.1.",
      "puanlama": {
       "tam": "24.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Ali: √16 = 4 doğru; Can: 6√6 doğru",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Ali») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Naz; 3 = √9 olduğundan √18 ÷ √9 = √2'dir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Naz'ı seçip 3'ü kök içine almadan bırakan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yanlış işlemi bulunuz ve düzeltiniz.",
-     "beklenen": "Elif: √18 ÷ √2 = √9 = 3",
+     "kok": "**Mert'in hatasını açıklayınız.**",
+     "beklenen": "18'i 3'e bölüp √6 yazmıştır; 3 kök içine 9 olarak girmelidir.",
      "puan": 3,
      "oy_no": "24.2.",
      "puanlama": {
       "tam": "24.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Elif: √18 ÷ √2 = √9 = 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Elif – √18 ÷ √2 = √9 = 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "18'i 3'e bölüp √6 yazmıştır; 3 kök içine 9 olarak girmelidir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"3'ü yanlış almış\" deyip 9 olması gerektiğini yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Elif'in hatasının nedenini açıklayınız.",
-     "beklenen": "√9'un karekökünü almamış, 9 yazmıştır.",
+     "kok": "**Pelin'in sonucunun √18 ÷ 3'ün kaç katı olduğunu bulunuz.**",
+     "beklenen": "3√2 ÷ √2 = 3 katı",
      "puan": 3,
      "oy_no": "24.3.",
      "puanlama": {
       "tam": "24.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√9'un karekökünü almamış, 9 yazmıştır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («√9'un karekökünü almamış, 9 yazmıştır») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "3√2 ÷ √2 = 3 katı",
+      "kismi": "KISMİ PUAN (1 PUAN): 3√2'nin √18'e eşit olduğunu yazıp katını bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Ali: √16 = 4 doğru; Can: 6√6 doğru; b) Elif: √18 ÷ √2 = √9 = 3; c) √9'un karekökünü almamış, 9 yazmıştır.",
-   "ilke": "Her işlem kurallarla kontrol edilir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G16.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G16",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Naz; 3 = √9 olduğundan √18 ÷ √9 = √2'dir.; b) 18'i 3'e bölüp √6 yazmıştır; 3 kök içine 9 olarak girmelidir.; c) 3√2 ÷ √2 = 3 katı"
   },
   {
    "no": 25,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "kavanoz kapağı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde hastanede konuşan doktor (solda) ve Can (sağda) verilmiştir. Doktor 'Odanın zemini dikdörtgen biçimlidir; kenarları √18 m ve √8 m olduğundan alanı 12 m²'dir.' demiştir.",
+   "kok": "Fotoğraftaki eş kavanoz kapaklarının her biri, kenarı √3 dm olan kare biçimli bir bölmeye tam sığmaktadır. Kapaklar, bölmeleri yan yana olan dikdörtgen bir tepside taşınacaktır.",
+   "ilke": "a√b · c√b = a · c · b.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/M8134_O025.png",
+   "gorsel_istem": "Exactly 6 identical round metal jar lids lying flat and separated on a plain light table, seen from directly above, all fully visible, nothing else.",
    "parts": [
     {
      "label": "a",
-     "kok": "Doktorun yorumunu işlemle destekleyiniz.",
-     "beklenen": "√18 · √8 = √144 = 12 m²",
+     "kok": "**Fotoğraftaki kapakların bölmelerinin kaplayacağı toplam alanı bulunuz.**",
+     "beklenen": "6 kapak vardır; √3 · √3 = 3 dm², 6 · 3 = 18 dm²",
      "puan": 4,
      "oy_no": "25.1.",
      "puanlama": {
       "tam": "25.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√18 · √8 = √144 = 12 m²",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√18 · √8 = √144 = 12 m²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "6 kapak vardır; √3 · √3 = 3 dm², 6 · 3 = 18 dm²",
+      "kismi": "KISMİ PUAN (2 PUAN): Bir bölmenin alanını 3 dm² bulup kapak sayısıyla çarpmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Can 'Alan √26 m²'dir.' demiştir. Can'ın hatasını açıklayınız.",
-     "beklenen": "Kök içlerini çarpmak yerine toplamıştır.",
-     "puan": 3,
+     "kok": "**Bütün kapakların sığacağı iki farklı tepsinin kenar uzunluklarını yazınız.**",
+     "beklenen": "√3 dm × 6√3 dm ve 2√3 dm × 3√3 dm",
+     "puan": 4,
      "oy_no": "25.2.",
      "puanlama": {
-      "tam": "25.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kök içlerini çarpmak yerine toplamıştır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Kök içlerini çarpmak yerine toplamıştır»).",
+      "tam": "25.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√3 dm × 6√3 dm ve 2√3 dm × 3√3 dm",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir tepsi yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Zemine kenarı √2 m olan kare halılar serilecektir. Kaç halı gerekir?",
-     "beklenen": "12 ÷ 2 = 6 halı (√18 ÷ √2 = 3, √8 ÷ √2 = 2)",
-     "puan": 3,
+     "kok": "**Tepsilerden birinin alanını kenarlarını çarparak denetleyiniz.**",
+     "beklenen": "2√3 · 3√3 = 6 · 3 = 18 dm²",
+     "puan": 2,
      "oy_no": "25.3.",
      "puanlama": {
-      "tam": "25.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12 ÷ 2 = 6 halı (√18 ÷ √2 = 3, √8 ÷ √2 = 2)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 ÷ 2 = 6 halı (√18 ÷ √2 = 3, √8 ÷ √2 = 2)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "25.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2√3 · 3√3 = 6 · 3 = 18 dm²",
+      "kismi": "KISMİ PUAN (1 PUAN): Çarpmayı kurup sonucu yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √18 · √8 = √144 = 12 m²; b) Kök içlerini çarpmak yerine toplamıştır.; c) 12 ÷ 2 = 6 halı (√18 ÷ √2 = 3, √8 ÷ √2 = 2)",
-   "ilke": "Alan = kenarların çarpımı.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G39.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G39",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) 6 kapak vardır; √3 · √3 = 3 dm², 6 · 3 = 18 dm²; b) √3 dm × 6√3 dm ve 2√3 dm × 3√3 dm; c) 2√3 · 3√3 = 6 · 3 = 18 dm²"
   },
   {
    "no": 26,
@@ -1665,55 +1681,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde kenar uzunlukları √2 birim ve √8 birim olan bir dikdörtgen verilmiştir.",
+   "kok": "Kenarları √2 birim ve √8 birim olan bir dikdörtgen verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dikdörtgenin alanını bulunuz.",
-     "beklenen": "√16 = 4 birimkare",
-     "puan": 3,
+     "kok": "**Dikdörtgeni kenarı √2 birim olan eş karelere ayıran çizimi yapınız.**",
+     "beklenen": "√8 ÷ √2 = 2 olduğundan uzun kenar ikiye bölünür, 2 kare oluşur.",
+     "puan": 4,
      "oy_no": "26.1.",
      "puanlama": {
-      "tam": "26.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√16 = 4 birimkare",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√16 = 4 birimkare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "26.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√8 ÷ √2 = 2 olduğundan uzun kenar ikiye bölünür, 2 kare oluşur.",
+      "kismi": "KISMİ PUAN (2 PUAN): √8 ÷ √2 = 2 işlemini yapıp çizmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aynı alana sahip bir kare çiziniz ve kenarını yazınız.",
-     "beklenen": "Kenarı 2 birim olan kare",
-     "puan": 4,
+     "kok": "**Bu dikdörtgenle aynı alana sahip karenin kenarını bulunuz.**",
+     "beklenen": "Alan √16 = 4 birimkare, kenar 2 birimdir.",
+     "puan": 3,
      "oy_no": "26.2.",
      "puanlama": {
-      "tam": "26.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kenarı 2 birim olan kare",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "26.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Alan √16 = 4 birimkare, kenar 2 birimdir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Alanı bulup kareye geçmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu dikdörtgeni kenarı √2 birim olan karelere bölen çizimi yapınız. Kaç kare oluşur?",
-     "beklenen": "√8 ÷ √2 = 2 → 2 kare",
+     "kok": "**Dikdörtgenin iki kenarı da √3 ile çarpılırsa alanın kaç katına çıkacağını bulunuz.**",
+     "beklenen": "√3 · √3 = 3 katına (√6 · √24 = 12 birimkare)",
      "puan": 3,
      "oy_no": "26.3.",
      "puanlama": {
       "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√8 ÷ √2 = 2 → 2 kare",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "√3 · √3 = 3 katına (√6 · √24 = 12 birimkare)",
+      "kismi": "KISMİ PUAN (1 PUAN): Yeni kenarları yazıp alanları karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √16 = 4 birimkare; b) Kenarı 2 birim olan kare; c) √8 ÷ √2 = 2 → 2 kare",
+   "beklenen": "a) √8 ÷ √2 = 2 olduğundan uzun kenar ikiye bölünür, 2 kare oluşur.; b) Alan √16 = 4 birimkare, kenar 2 birimdir.; c) √3 · √3 = 3 katına (√6 · √24 = 12 birimkare)",
    "ilke": "Alan = kenarların çarpımı.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G01.png",
    "cizim": {
     "tur": "şema",
@@ -1721,7 +1737,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 27,
@@ -1731,55 +1748,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir kenar uzunluğu 2√3 birim olan bir kare verilmiştir.",
+   "kok": "Bir kenarı 2√3 birim olan kare verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Karenin alanını bulunuz.",
-     "beklenen": "(2√3)<sup>2</sup> = 12 birimkare",
+     "kok": "**Karenin alanını hesaplayınız.**",
+     "beklenen": "2√3 · 2√3 = 4 · 3 = 12 birimkare",
      "puan": 3,
      "oy_no": "27.1.",
      "puanlama": {
       "tam": "27.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(2√3)<sup>2</sup> = 12 birimkare",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(2√3)2 = 12 birimkare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2√3 · 2√3 = 4 · 3 = 12 birimkare",
+      "kismi": "KISMİ PUAN (1 PUAN): 4√9 yazıp √9'un karekökünü almayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kareyi kenarı √3 birim olan küçük karelere bölünüz. Kaç kare oluşur?",
-     "beklenen": "2 · 2 = 4 kare (her biri 3 birimkare)",
+     "kok": "**Alanı bu karenin alanına eşit, bir kenarı √3 birim olan dikdörtgenin öteki kenarını bulunuz.**",
+     "beklenen": "12 ÷ √3 = √144 ÷ √3 = √48 = 4√3 birim",
      "puan": 4,
      "oy_no": "27.2.",
      "puanlama": {
       "tam": "27.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2 · 2 = 4 kare (her biri 3 birimkare)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («2 · 2 = 4 kare (her biri 3 birimkare)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "12 ÷ √3 = √144 ÷ √3 = √48 = 4√3 birim",
+      "kismi": "KISMİ PUAN (2 PUAN): 12 ÷ √3 işlemini kurup 12'yi √144 diye yazan ama bitirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Alanı bu karenin alanına eşit, bir kenarı √3 birim olan dikdörtgeni çiziniz; diğer kenarı yazınız.",
-     "beklenen": "√144 ÷ √3 = √48 = 4√3 birim",
+     "kok": "**Dikdörtgeni, kareyi kesip parçaları birleştirerek nasıl elde edeceğinizi çizerek gösteriniz.**",
+     "beklenen": "Kare ortadan 2√3 × √3'lük iki parçaya kesilir; parçalar uç uca konunca 4√3 × √3 olur.",
      "puan": 3,
      "oy_no": "27.3.",
      "puanlama": {
       "tam": "27.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√144 ÷ √3 = √48 = 4√3 birim",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "Kare ortadan 2√3 × √3'lük iki parçaya kesilir; parçalar uç uca konunca 4√3 × √3 olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kareyi ikiye kesip parçaları birleştirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) (2√3)<sup>2</sup> = 12 birimkare; b) 2 · 2 = 4 kare (her biri 3 birimkare); c) √144 ÷ √3 = √48 = 4√3 birim",
+   "beklenen": "a) 2√3 · 2√3 = 4 · 3 = 12 birimkare; b) 12 ÷ √3 = √144 ÷ √3 = √48 = 4√3 birim; c) Kare ortadan 2√3 × √3'lük iki parçaya kesilir; parçalar uç uca konunca 4√3 × √3 olur.",
    "ilke": "(a√b)² = a² · b.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G03.png",
    "cizim": {
     "tur": "şema",
@@ -1787,73 +1804,78 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "oyss_kalip": "K14 model çizdir",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG1",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "gezi teknesi",
    "kok_tipi": "olumlu",
-   "kok": "Görselde alanı 5√3 cm² ve bir kenar uzunluğu √15 cm olan bir dikdörtgen verilmiştir (çizim ölçekli değildir).",
+   "kok": "İki gezi teknesinin dikdörtgen güvertelerine kare minderler serilecektir. Minderlerin bir kenarı √2 m'dir.",
+   "ilke": "√a ÷ √b = √(a ÷ b).",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/028_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/028_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Dikdörtgenin diğer kenarını bulunuz.",
-     "beklenen": "√75 ÷ √15 = √5 cm",
+     "kok": "**Her güverteye serilebilecek minder sayısını bulunuz.**",
+     "beklenen": "Martı: √32 ÷ √2 = 4 ve √18 ÷ √2 = 3 → 12; Yunus: √50 ÷ √2 = 5 ve √8 ÷ √2 = 2 → 10",
      "puan": 4,
      "oy_no": "28.1.",
      "puanlama": {
       "tam": "28.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "√75 ÷ √15 = √5 cm",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√75 ÷ √15 = √5 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Martı: √32 ÷ √2 = 4 ve √18 ÷ √2 = 3 → 12; Yunus: √50 ÷ √2 = 5 ve √8 ÷ √2 = 2 → 10",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir teknedeki minder sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kenar uzunluklarını doğru oranda gösteren bir dikdörtgen taslağı çiziniz ve hangi kenarın uzun olduğunu belirtiniz.",
-     "beklenen": "√15 kenarı √5 kenarının √3 katıdır (yaklaşık 1,7 katı); √15 uzun kenardır.",
+     "kok": "**Güvertesi büyük olan teknenin alanının kaç metrekare fazla olduğunu bulunuz.**",
+     "beklenen": "Martı 24 m², Yunus 20 m²; 4 m² fazladır.",
      "puan": 3,
      "oy_no": "28.2.",
      "puanlama": {
       "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√15 kenarı √5 kenarının √3 katıdır (yaklaşık 1,7 katı); √15 uzun kenardır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («√15 kenarı √5 kenarının √3 katıdır (yaklaşık 1,7 katı)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Martı 24 m², Yunus 20 m²; 4 m² fazladır.",
+      "kismi": "KISMİ PUAN (1 PUAN): İki alanı bulup farkı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı alanlı, bir kenarı √3 cm olan dikdörtgenin diğer kenarını bulunuz.",
-     "beklenen": "√75 ÷ √3 = √25 = 5 cm",
+     "kok": "**Yunus'un güvertesiyle aynı alana sahip karenin kenarını a√b biçiminde yazınız.**",
+     "beklenen": "√20 = 2√5 m",
      "puan": 3,
      "oy_no": "28.3.",
      "puanlama": {
       "tam": "28.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√75 ÷ √3 = √25 = 5 cm",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√75 ÷ √3 = √25 = 5 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "√20 = 2√5 m",
+      "kismi": "KISMİ PUAN (1 PUAN): √20 yazıp sadeleştirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √75 ÷ √15 = √5 cm; b) √15 kenarı √5 kenarının √3 katıdır (yaklaşık 1,7 katı); √15 uzun kenardır.; c) √75 ÷ √3 = √25 = 5 cm",
-   "ilke": "Kenar = alan ÷ bilinen kenar.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G28.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G28",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Martı: √32 ÷ √2 = 4 ve √18 ÷ √2 = 3 → 12; Yunus: √50 ÷ √2 = 5 ve √8 ÷ √2 = 2 → 10; b) Martı 24 m², Yunus 20 m²; 4 m² fazladır.; c) √20 = 2√5 m"
   },
   {
    "no": 29,
@@ -1863,55 +1885,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde dik kenarları √2 birim ve √6 birim olan bir dik üçgen verilmiştir.",
+   "kok": "Dik kenarları √2 birim ve √6 birim olan bir dik üçgen verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Üçgenin alanını bulunuz.",
+     "kok": "**Üçgenin alanını bulunuz.**",
      "beklenen": "√12 ÷ 2 = 2√3 ÷ 2 = √3 birimkare",
      "puan": 4,
      "oy_no": "29.1.",
      "puanlama": {
       "tam": "29.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "√12 ÷ 2 = 2√3 ÷ 2 = √3 birimkare",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («√12 ÷ 2 = 2√3 ÷ 2 = √3 birimkare») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): √2 · √6 = √12 bulup ikiye bölmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu üçgenden iki tanesiyle bir dikdörtgen oluşturan çizimi yapınız ve dikdörtgenin alanını yazınız.",
-     "beklenen": "Kenarları √2 ve √6 olan dikdörtgen; alan √12 = 2√3",
+     "kok": "**Bu üçgenden iki tanesiyle oluşturulan dikdörtgeni çiziniz.**",
+     "beklenen": "Kenarları √2 ve √6 birim olan dikdörtgen; üçgenler köşegen boyunca birleşir.",
      "puan": 3,
      "oy_no": "29.2.",
      "puanlama": {
       "tam": "29.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Kenarları √2 ve √6 olan dikdörtgen; alan √12 = 2√3",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "Kenarları √2 ve √6 birim olan dikdörtgen; üçgenler köşegen boyunca birleşir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Dikdörtgeni çizip kenar uzunluklarını yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dikdörtgenin uzun kenarı kısa kenarının kaç katıdır?",
-     "beklenen": "√6 ÷ √2 = √3",
+     "kok": "**Uzun dik kenarın kısa dik kenarın kaç katı olduğunu bulunuz.**",
+     "beklenen": "√6 ÷ √2 = √3 katı",
      "puan": 3,
      "oy_no": "29.3.",
      "puanlama": {
       "tam": "29.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√6 ÷ √2 = √3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√6 ÷ √2 = √3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√6 ÷ √2 = √3 katı",
+      "kismi": "KISMİ PUAN (1 PUAN): Sonucu 6 ÷ 2 = 3 yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √12 ÷ 2 = 2√3 ÷ 2 = √3 birimkare; b) Kenarları √2 ve √6 olan dikdörtgen; alan √12 = 2√3; c) √6 ÷ √2 = √3",
+   "beklenen": "a) √12 ÷ 2 = 2√3 ÷ 2 = √3 birimkare; b) Kenarları √2 ve √6 birim olan dikdörtgen; üçgenler köşegen boyunca birleşir.; c) √6 ÷ √2 = √3 katı",
    "ilke": "Dik üçgenin alanı dik kenarların çarpımının yarısıdır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G08.png",
    "cizim": {
     "tur": "şema",
@@ -1919,271 +1941,272 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 30,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki sayı doğrusunda 1'den başlanarak her sıçramada sayı √2 ile çarpılmaktadır.",
+   "kok": "√2 · √7, √60 ÷ √3 ve √45 ÷ √5 işlemlerinin sonuçları aynı sayı doğrusunda gösterilecektir.",
+   "ilke": "√n'nin yeri komşu tam karelerle bulunur.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "İşaretli noktaların altına değerlerini yazınız.",
-     "beklenen": "1, √2, 2, 2√2, 4",
+     "kok": "**Üç işlemin sonucunu √n biçiminde bulunuz.**",
+     "beklenen": "√14, √20 ve √9 = 3",
      "puan": 4,
      "oy_no": "30.1.",
      "puanlama": {
       "tam": "30.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1, √2, 2, 2√2, 4",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («1, √2, 2, 2√2, 4») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "√14, √20 ve √9 = 3",
+      "kismi": "KISMİ PUAN (2 PUAN): En az iki sonucu doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğal sayı olan noktaları daire içine alınız ve nedenini açıklayınız.",
-     "beklenen": "1, 2, 4; iki sıçramada sayı √2 · √2 = 2 ile çarpılır.",
-     "puan": 3,
+     "kok": "**Sonuçları 2 ile 5 arasını gösteren bir sayı doğrusuna yerleştiriniz.**",
+     "beklenen": "3 tam üstünde; √14 3 ile 4 arasında, 4'e yakın; √20 4 ile 5 arasında, yaklaşık ortada",
+     "puan": 4,
      "oy_no": "30.2.",
      "puanlama": {
-      "tam": "30.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1, 2, 4; iki sıçramada sayı √2 · √2 = 2 ile çarpılır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («1, 2, 4») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "30.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "3 tam üstünde; √14 3 ile 4 arasında, 4'e yakın; √20 4 ile 5 arasında, yaklaşık ortada",
+      "kismi": "KISMİ PUAN (2 PUAN): İki noktayı doğru aralığa yerleştiren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sıçramalara devam edilirse 8'e kaçıncı noktada ulaşılır?",
-     "beklenen": "4√2'den sonra 8: 7. nokta",
-     "puan": 3,
+     "kok": "**√14 ile √20 arasında kalan doğal sayıyı yazınız.**",
+     "beklenen": "4 (√16)",
+     "puan": 2,
      "oy_no": "30.3.",
      "puanlama": {
-      "tam": "30.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4√2'den sonra 8: 7. nokta",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4√2'den sonra 8 – 7. nokta») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "30.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "4 (√16)",
+      "kismi": "KISMİ PUAN (1 PUAN): √16 yazıp doğal sayıya çevirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1, √2, 2, 2√2, 4; b) 1, 2, 4; iki sıçramada sayı √2 · √2 = 2 ile çarpılır.; c) 4√2'den sonra 8: 7. nokta",
-   "ilke": "Her sıçrama √2 ile çarpmadır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G34.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G34",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √14, √20 ve √9 = 3; b) 3 tam üstünde; √14 3 ile 4 arasında, 4'e yakın; √20 4 ile 5 arasında, yaklaşık ortada; c) 4 (√16)"
   },
   {
    "no": 31,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG6",
+   "zorluk": "zor",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "teraryum",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki çarpım piramidinde her kutuya, altındaki iki kutudaki sayıların çarpımı yazılmaktadır.",
+   "kok": "Bir teraryum atölyesi kare tabanlı prizma biçiminde cam kutular yapıyor. Küçük kutunun ölçüleri karttadır.",
+   "ilke": "Hacim = taban alanı · yükseklik.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/031_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/031_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Piramidin boş kutularını doldurunuz.",
-     "beklenen": "Orta satır: 4 ve 2√6; en üst: 8√6",
+     "kok": "**Küçük kutunun yüksekliğini bulunuz.**",
+     "beklenen": "Taban √6 · √6 = 6 dm²; 12√2 ÷ 6 = 2√2 dm",
      "puan": 4,
      "oy_no": "31.1.",
      "puanlama": {
       "tam": "31.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Orta satır: 4 ve 2√6; en üst: 8√6",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Orta satır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Taban √6 · √6 = 6 dm²; 12√2 ÷ 6 = 2√2 dm",
+      "kismi": "KISMİ PUAN (2 PUAN): Taban alanını bulup bölmeyi bitirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "En üstteki sayıyı alt satırdaki sayılarla tek işlemde nasıl bulabileceğinizi gösteriniz.",
-     "beklenen": "√2 · √8 · √8 · √3 = √2 · 8 · √3 = 8√6",
+     "kok": "**Yüksekliği aynı kalıp taban kenarı √2 ile çarpılan kutunun hacmini bulunuz.**",
+     "beklenen": "Taban √12 · √12 = 12 dm²; 12 · 2√2 = 24√2 dm³",
      "puan": 3,
      "oy_no": "31.2.",
      "puanlama": {
       "tam": "31.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√2 · √8 · √8 · √3 = √2 · 8 · √3 = 8√6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√2 · √8 · √8 · √3 = √2 · 8 · √3 = 8√6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Taban √12 · √12 = 12 dm²; 12 · 2√2 = 24√2 dm³",
+      "kismi": "KISMİ PUAN (1 PUAN): Yeni taban alanını bulup hacme geçmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "En üstte 12√6 olması için alt satırın ortasına √8 yerine hangi sayı yazılmalıdır?",
-     "beklenen": "√2 · x · x · √3 = x² · √6 = 12√6 → x² = 12 → x = √12 (= 2√3)",
+     "kok": "**Hacmin kaç katına çıktığını taban alanıyla ilişkilendirerek açıklayınız.**",
+     "beklenen": "Taban alanı √2 · √2 = 2 katına çıktığı için hacim de 2 katına çıkar.",
      "puan": 3,
      "oy_no": "31.3.",
      "puanlama": {
       "tam": "31.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√2 · x · x · √3 = x² · √6 = 12√6 → x² = 12 → x = √12 (= 2√3)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√2 · x · x · √3 = x² · √6 = 12√6 → x² = 12 → x = √12 (= 2√3)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Taban alanı √2 · √2 = 2 katına çıktığı için hacim de 2 katına çıkar.",
+      "kismi": "KISMİ PUAN (1 PUAN): 2 katı bulup nedenini yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Orta satır: 4 ve 2√6; en üst: 8√6; b) √2 · √8 · √8 · √3 = √2 · 8 · √3 = 8√6; c) √2 · x · x · √3 = x² · √6 = 12√6 → x² = 12 → x = √12 (= 2√3)",
-   "ilke": "√a · √b = √(ab).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G12.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G12",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) Taban √6 · √6 = 6 dm²; 12√2 ÷ 6 = 2√2 dm; b) Taban √12 · √12 = 12 dm²; 12 · 2√2 = 24√2 dm³; c) Taban alanı √2 · √2 = 2 katına çıktığı için hacim de 2 katına çıkar."
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG2",
    "zorluk": "kolay",
-   "uyaran": "şema",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "ders videosu",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki akışta √6 sayısı önce √3 ile çarpılıp sonra √2'ye bölünmektedir.",
+   "kok": "Bir ders videosunda, kareköklü iki sayıyı çarpmanın \"önce sadeleştir\" yöntemi √48 · √27 örneğiyle anlatılıyor.",
+   "ilke": "a√b · c√b = a · c · b.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Akıştaki boş kutuları doldurunuz.",
-     "beklenen": "3√2 ve 3",
-     "puan": 4,
+     "kok": "**√48 ve √27 sayılarını kök içinde tam kare çarpan bırakmadan yazınız.**",
+     "beklenen": "4√3 ve 3√3",
+     "puan": 3,
      "oy_no": "32.1.",
      "puanlama": {
-      "tam": "32.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3√2 ve 3",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («3√2 ve 3») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "32.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4√3 ve 3√3",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ara sonucu en sade biçime getirdiğiniz adımı gösteriniz.",
-     "beklenen": "√18 = √(9 · 2) = 3√2",
-     "puan": 3,
+     "kok": "**Bu yazılışları kullanarak çarpımı bulunuz.**",
+     "beklenen": "4√3 · 3√3 = 12 · 3 = 36",
+     "puan": 4,
      "oy_no": "32.2.",
      "puanlama": {
-      "tam": "32.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√18 = √(9 · 2) = 3√2",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√18 = √(9 · 2) = 3√2») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "32.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "4√3 · 3√3 = 12 · 3 = 36",
+      "kismi": "KISMİ PUAN (2 PUAN): Katsayıları çarpıp √3 · √3 = 3 çarpanını kullanmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Akışın sonundaki 3'ü önce √2 ile çarpıp sonra √3'e bölen ters akışı yapınız; başa dönülür mü?",
-     "beklenen": "3 · √2 = 3√2; 3√2 ÷ √3 = √18 ÷ √3 = √6 → evet, başa dönülür.",
+     "kok": "**Yöntemi √98 · √50 işlemine uygulayınız.**",
+     "beklenen": "7√2 · 5√2 = 35 · 2 = 70",
      "puan": 3,
      "oy_no": "32.3.",
      "puanlama": {
       "tam": "32.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 · √2 = 3√2; 3√2 ÷ √3 = √18 ÷ √3 = √6 → evet, başa dönülür.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 · √2 = 3√2; 3√2 ÷ √3 = √18 ÷ √3 = √6 → evet, başa dönülür») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "7√2 · 5√2 = 35 · 2 = 70",
+      "kismi": "KISMİ PUAN (1 PUAN): 7√2 ve 5√2 yazıp çarpımı bitirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 3√2 ve 3; b) √18 = √(9 · 2) = 3√2; c) 3 · √2 = 3√2; 3√2 ÷ √3 = √18 ÷ √3 = √6 → evet, başa dönülür.",
-   "ilke": "Çarpma ve bölme birbirinin tersidir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G23.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G23",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) 4√3 ve 3√3; b) 4√3 · 3√3 = 12 · 3 = 36; c) 7√2 · 5√2 = 35 · 2 = 70"
   },
   {
    "no": 33,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
+   "surum": 3,
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K16 adım listesi",
-   "zorluk": "kolay",
-   "uyaran": "şema",
+   "kurgu": "KG2",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "çizim programı",
    "kok_tipi": "olumlu",
-   "kok": "Görselde bir bölme işlemi verilmiştir.",
+   "kok": "Bir mimarın çizim programı, seçilen iki uzunluğu ekranda bölerek \"kaç kat\" bilgisini gösteriyor. Programın ekranındaki üç satırdan ikisi boştur.",
+   "ilke": "√a ÷ √b = √(a ÷ b); katsayılar kendi arasında bölünür.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/033_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/033_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "İşlemin sonucunu bulunuz.",
-     "beklenen": "√48 ÷ √3 = √16 = 4",
-     "puan": 3,
+     "kok": "**Boş satırları doldurunuz.**",
+     "beklenen": "√63 ÷ √7 = 3; 6√10 ÷ 2√5 = 3√2",
+     "puan": 4,
      "oy_no": "33.1.",
      "puanlama": {
-      "tam": "33.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√48 ÷ √3 = √16 = 4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√48 ÷ √3 = √16 = 4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "33.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "√63 ÷ √7 = 3; 6√10 ÷ 2√5 = 3√2",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir satırı doğru dolduran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kareköklü iki sayıyı bölmenin adımlarını sırasıyla yazınız.",
-     "beklenen": "1) Kök içindeki sayılar birbirine bölünür. 2) Sonuç tek kök içine yazılır. 3) Mümkünse karekök alınır ya da sadeleştirilir.",
-     "puan": 4,
+     "kok": "**İlk satırdaki iki uzunluğun yeri değiştirilirse ekranda görünecek sonucu bulunuz.**",
+     "beklenen": "√5 ÷ √80 = √(1/16) = 1/4 ya da 4'ün tersi olan 0,25",
+     "puan": 3,
      "oy_no": "33.2.",
      "puanlama": {
-      "tam": "33.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) Kök içindeki sayılar birbirine bölünür. 2) Sonuç tek kök içine yazılır. 3) Mümkünse karekök alınır ya da sadeleştirilir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «1) Kök içindeki sayılar birbirine bölünür. 2) Sonuç tek kök içine…»).",
+      "tam": "33.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√5 ÷ √80 = √(1/16) = 1/4 ya da 4'ün tersi olan 0,25",
+      "kismi": "KISMİ PUAN (1 PUAN): Sonucun 1'den küçük olacağını yazıp değeri bulamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu adımlarla √90 ÷ √5 işlemini yapınız.",
-     "beklenen": "√18 = 3√2",
+     "kok": "**Sonucu 6 olan, iki kareköklü uzunluk seçiniz.**",
+     "beklenen": "Örnek: √72 ve √2 (√36 = 6)",
      "puan": 3,
      "oy_no": "33.3.",
      "puanlama": {
       "tam": "33.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√18 = 3√2",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√18 = 3√2») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: √72 ve √2 (√36 = 6)",
+      "kismi": "KISMİ PUAN (1 PUAN): Bölümün √36 olması gerektiğini yazıp uzunluk seçmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √48 ÷ √3 = √16 = 4; b) 1) Kök içindeki sayılar birbirine bölünür. 2) Sonuç tek kök içine yazılır. 3) Mümkünse karekök alınır ya da sadeleştirilir.; c) √18 = 3√2",
-   "ilke": "√a ÷ √b = √(a ÷ b).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G11.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8134_G11",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "beklenen": "a) √63 ÷ √7 = 3; 6√10 ÷ 2√5 = 3√2; b) √5 ÷ √80 = √(1/16) = 1/4 ya da 4'ün tersi olan 0,25; c) Örnek: √72 ve √2 (√36 = 6)"
   },
   {
    "no": 34,
@@ -2193,55 +2216,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki hesap makinesinin ekranında √75 ÷ √3 işlemi yazılmıştır.",
+   "kok": "Bir hesap makinesinin ekranında √75 ÷ √3 işlemi yazılıdır; sonuç henüz görünmemektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İşlemin sonucunu bulunuz.",
-     "beklenen": "√25 = 5",
-     "puan": 3,
+     "kok": "**İşlemi √75'i a√b biçiminde yazarak yapınız.**",
+     "beklenen": "5√3 ÷ √3 = 5",
+     "puan": 4,
      "oy_no": "34.1.",
      "puanlama": {
-      "tam": "34.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√25 = 5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√25 = 5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "34.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "5√3 ÷ √3 = 5",
+      "kismi": "KISMİ PUAN (2 PUAN): √75 = 5√3 yazıp bölmeyi yapmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aynı sonucu √75'i önce a√b biçimine getirerek bulmanın adımlarını yazınız.",
-     "beklenen": "1) √75 = 5√3. 2) 5√3 ÷ √3. 3) √3'ler sadeleşir, sonuç 5.",
-     "puan": 4,
+     "kok": "**İşlemi bir kez de kök içlerini bölerek yapıp iki sonucu karşılaştırınız.**",
+     "beklenen": "√(75 ÷ 3) = √25 = 5; sonuçlar aynıdır.",
+     "puan": 3,
      "oy_no": "34.2.",
      "puanlama": {
-      "tam": "34.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) √75 = 5√3. 2) 5√3 ÷ √3. 3) √3'ler sadeleşir, sonuç 5.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1) √75 = 5√3. 2) 5√3 ÷ √3. 3) √3'ler sadeleşir, sonuç 5») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "34.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "√(75 ÷ 3) = √25 = 5; sonuçlar aynıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): √25 yazıp karşılaştırma yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ekrandaki ÷ yerine · olsaydı sonuç ne olurdu?",
-     "beklenen": "√225 = 15",
+     "kok": "**Ekrandaki √3 yerine, sonucu 1 yapacak bir sayı yazınız.**",
+     "beklenen": "√75 (√75 ÷ √75 = 1)",
      "puan": 3,
      "oy_no": "34.3.",
      "puanlama": {
       "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√225 = 15",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√225 = 15») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "√75 (√75 ÷ √75 = 1)",
+      "kismi": "KISMİ PUAN (1 PUAN): 5√3 yazmadan yalnız \"aynı sayı\" diyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) √25 = 5; b) 1) √75 = 5√3. 2) 5√3 ÷ √3. 3) √3'ler sadeleşir, sonuç 5.; c) √225 = 15",
+   "beklenen": "a) 5√3 ÷ √3 = 5; b) √(75 ÷ 3) = √25 = 5; sonuçlar aynıdır.; c) √75 (√75 ÷ √75 = 1)",
    "ilke": "√a ÷ √b = √(a ÷ b).",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G35.png",
    "cizim": {
     "tur": "şema",
@@ -2249,7 +2272,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 35,
@@ -2259,55 +2283,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde alanı √60 birimkare ve bir kenar uzunluğu √5 birim olan bir dikdörtgen verilmiştir.",
+   "kok": "Alanı √60 birimkare olan dikdörtgenin bir kenarı √5 birimdir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Diğer kenarı bulmanın adımlarını sırasıyla yazınız.",
-     "beklenen": "1) Kenar = alan ÷ bilinen kenar. 2) √60 ÷ √5 = √12. 3) √12 = 2√3.",
+     "kok": "**Öteki kenarı a√b biçiminde bulunuz.**",
+     "beklenen": "√60 ÷ √5 = √12 = 2√3 birim",
      "puan": 4,
      "oy_no": "35.1.",
      "puanlama": {
       "tam": "35.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1) Kenar = alan ÷ bilinen kenar. 2) √60 ÷ √5 = √12. 3) √12 = 2√3.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1) Kenar = alan ÷ bilinen kenar. 2) √60 ÷ √5 = √12. 3) √12…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "√60 ÷ √5 = √12 = 2√3 birim",
+      "kismi": "KISMİ PUAN (2 PUAN): √12 yazıp sadeleştirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bulduğunuz sonucu çarpma ile kontrol ediniz.",
+     "kok": "**Bulduğunuz sonucu çarpma işlemiyle denetleyiniz.**",
      "beklenen": "√5 · 2√3 = 2√15 = √60",
      "puan": 3,
      "oy_no": "35.2.",
      "puanlama": {
       "tam": "35.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "√5 · 2√3 = 2√15 = √60",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√5 · 2√3 = 2√15 = √60») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 2√15 bulup √60 ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Alanı √60 birimkare, bir kenarı √3 birim olan dikdörtgenin diğer kenarını bulunuz.",
-     "beklenen": "√20 = 2√5",
+     "kok": "**Dikdörtgenin hangi kenarının daha uzun olduğunu gerekçesiyle yazınız.**",
+     "beklenen": "2√3 = √12 > √5 olduğundan bulunan kenar daha uzundur.",
      "puan": 3,
      "oy_no": "35.3.",
      "puanlama": {
       "tam": "35.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "√20 = 2√5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («√20 = 2√5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2√3 = √12 > √5 olduğundan bulunan kenar daha uzundur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Doğru kenarı seçip kök içlerini karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1) Kenar = alan ÷ bilinen kenar. 2) √60 ÷ √5 = √12. 3) √12 = 2√3.; b) √5 · 2√3 = 2√15 = √60; c) √20 = 2√5",
+   "beklenen": "a) √60 ÷ √5 = √12 = 2√3 birim; b) √5 · 2√3 = 2√15 = √60; c) 2√3 = √12 > √5 olduğundan bulunan kenar daha uzundur.",
    "ilke": "Kenar = alan ÷ bilinen kenar.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 1,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G05.png",
    "cizim": {
     "tur": "şema",
@@ -2315,7 +2339,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak"
+   "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }

@@ -17,36 +17,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir okulda öğrenciler aynı metni okumuş; okurken metne soru soranlarla sormayanların anlama testi sonuçları karşılaştırılmıştır.\n\n<b>Grafikteki sonuçlara dayanarak metne soru sormakla ilgili hangisi söylenebilir?</b>",
+   "kok": "Gazetedeki haberi okuyan Melis bir soru sormuş; arkadaşı ona “Parası olmayan da çay içebilsin diye.” cevabını vermiştir.\n\n<b>Melis’in haberle ilgili sorusu aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Dersin daha kısa sürmesini sağlar.",
-    "Metni daha iyi anlamaya katkı sağlar.",
-    "Okuma hızını düşürür.",
-    "Öğretmenin anlatımını gereksiz kılar."
+    "“Rüstem Usta tezgâha neden bir kavanoz koymuş?”",
+    "“Kavanoza fişleri en çok kimler bırakıyormuş?”",
+    "“Rüstem Usta bu kahveyi ne zaman açmış?”",
+    "“Kavanozdan bir fiş alan ne içebiliyormuş?”"
    ],
-   "cevap": "B",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Soru soranların ortalaması 85, sormayanların 62'dir.",
-   "sonuc": "Soru sormak anlamayı desteklemiştir.",
+   "cevap": "A",
+   "ilke": "Sorunun türü, cevabın bildirdiği bilgiyle (amaç, kişi, zaman, nesne) uyuşmalıdır.",
+   "sonuc": "“İçebilsin diye” sözü bir amaç bildirir. Amaç “neden” sorusuyla öğrenilir. Haberde bu amacı taşıyan iş, tezgâha kavanoz konmasıdır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Ders süresiyle ilgili veri yoktur.",
-    "C": "Okuma hızı ölçülmemiştir.",
-    "D": "Grafikte buna dair veri yoktur."
+    "B": "“Diye” ile kurulan cevabın amaç bildirdiğini görmez; “kimler” sorusunun cevabı bir kişi olmalıdır.",
+    "C": "Haberdeki kırk yıl bilgisine takılır; verilen cevapta zamanla ilgili bir söz yoktur.",
+    "D": "Cevaptaki “çay” sözcüğünü tek başına değerlendirir; söz çayın adını değil amacı bildirir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1 soru sormanın yararı",
-   "gorsel": "gorseller/T8_3_15_001.png",
+   "gorsel": "gorseller/T8_3_15_001_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafik: okurken metne soru soran ve sormayan öğrencilerin anlama testi ortalaması (85 ve 62).",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "no": 1,
    "kod": "T8_3_15_001",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG6",
+   "baglam_alani": "köy kahvesi",
+   "gorsel_islev": "Haberdeki bilgiler yalnız gazete kupüründedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -58,37 +60,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıftaki soru kartlarının her biri bir soru sözcüğünü simgelemektedir. Kerem'le ilgili cümle şöyledir:\n\n\"Kerem, ormanda kaybolan köpeğini akşama doğru eski değirmenin yanında buldu.\"\n\n<b>4 numaralı kartla bu cümleye sorulacak sorunun cevabı hangisidir?</b>",
+   "kok": "Öğretmen, öğrencilerinden metinle ilgili <u>cevabı açıkça yazılmamış ama metinden çıkarılabilen</u> bir soru sormalarını istemiştir.\n\n<b>Hangi soru öğretmenin isteğine uygundur?</b>",
    "secenekler": [
-    "Eski değirmenin yanında",
-    "Kerem",
-    "Akşama doğru",
-    "Köpeğini"
+    "Palyaço balığının derisini kaplayan madde nasıl bir maddedir?",
+    "Palyaço balığı mercan resifinde hangi canlının içinde yaşar?",
+    "Palyaço balığı mercan resifinde ortalama kaç yıl yaşayabilir?",
+    "Palyaço balığı şakayıktan uzaklaşınca neden tehlikeye düşer?"
    ],
-   "cevap": "C",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Ne zaman.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Çıkarım sorusunun cevabı metinde hazır durmaz, ama metindeki bilgiler birleştirilince bulunur.",
+   "sonuc": "Metne göre şakayığın yakıcı kolları öteki balıkları uzak tutar. Buradan, şakayıktan ayrılan balığın bu korumayı yitireceği çıkarılır. Cevap yazılı değildir ama dayanağı vardır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Kim.",
-    "A": "Nerede.",
-    "D": "Ne."
+    "A": "Metindeki bilgiyi sorar; derinin kaygan bir sıvıyla kaplı olduğu açıkça yazılıdır.",
+    "B": "İlk cümlenin tekrarını ister; balığın şakayık içinde yaşadığı doğrudan söylenmiştir.",
+    "C": "Metinde olmayan bilgiyi çıkarımla karıştırır; ömürle ilgili hiçbir ipucu verilmemiştir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K2 simge-soru-cevap",
-   "gorsel": "gorseller/T8_3_15_V02.png",
+   "gorsel": "gorseller/T8_3_15_002_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Altı soru kartı (yazısız): her kartta bir simge — kişi silueti (kim), kutu (ne), harita iğnesi (nerede), saat (ne zaman), dişli (nasıl), ampul (niçin); numaralar.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.15/T8_3_15_V02.png"
+    "cizen": "belge.py"
    },
    "no": 2,
    "kod": "T8_3_15_002",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG14",
+   "baglam_alani": "mercan resifi",
+   "gorsel_islev": "Metin yalnız kitap sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -100,36 +103,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Elif, okuduğu öyküyle ilgili bir not almış ve sorularını numaralı yapışkan notlara yazmıştır.\n\n<b>Elif'in yapışkan notlarındaki sorulardan hangisi çıkarım gerektirir?</b>",
+   "kok": "Mahalle dergisi için terzi Vahit Usta’yla söyleşi yapılacaktır. Söyleşiyi yapacak öğrenciler tanıtım yazısını okuyup soru ölçütlerini belirlemiştir.\n\n<b>Hangi soru ölçütlerin üçünü de karşılar?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "Makineniz varken hâlâ elde diktiğiniz bir parça size ne kattı?",
+    "Kunduracılar Çarşısı’ndaki bu atölyeyi hangi yıl açtınız?",
+    "Bunca yıldan sonra mesleğinizi ilk günkü gibi seviyor musunuz?",
+    "Kunduracılar Çarşısı’nda bugün kaç ayrı meslekten esnaf var?"
    ],
-   "cevap": "C",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "1, 2 ve 4'ün cevabı notta açıkça vardır.",
-   "sonuc": "3. soru, haksızlık ile vicdan azabı arasındaki ilişkiyi kurmayı gerektirir.",
+   "cevap": "A",
+   "ilke": "İyi bir söyleşi sorusu, okunan metinden yola çıkar ve metinde bulunmayanı anlattırır.",
+   "sonuc": "Elde dikilen parçayı soran soru evet ya da hayırla geçiştirilemez, cevabı yazıda yoktur ve ustanın yaşadığını anlatmasını sağlar. Ötekiler ölçütlerden birine takılır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Cevap notta yazılıdır: Ömer Seyfettin.",
-    "B": "Cevap notta yazılıdır: Ahmet.",
-    "D": "Cevap notta yazılıdır: Kaşağı."
+    "B": "Açık uçlu görünen bir bilgi sorusunu seçer; açılış yılı tanıtım yazısında verilmiştir.",
+    "C": "Kişisel olmasını yeterli bulur; soru tek sözcükle, “evet” diye geçiştirilebilir.",
+    "D": "Yazıda olmayan bilgiyi sorması yeter sanır; soru ustanın deneyimini anlattırmaz."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3 çıkarım sorusu",
-   "gorsel": "gorseller/T8_3_15_003.png",
+   "gorsel": "gorseller/T8_3_15_003_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kartlar: Elif'in öykü notu ve dört numaralı yapışkan nottaki soruları.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "no": 3,
    "kod": "T8_3_15_003",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG8",
+   "baglam_alani": "terzi atölyesi",
+   "gorsel_islev": "Tanıtım yazısı ve ölçütler yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -141,37 +146,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir okuma etkinliğinde öğrencilerin metne sorduğu sorular, soru sözcüğüne göre sayılmıştır.\n\n<b>Öğrencilerin en az sorduğu soru türü ve bunun gösterdiği eksiklik hangisidir?</b>",
+   "kok": "Bir romanın bölüm başı resmine bakan dört okur birer soru sormuştur.\n\n<b>Hangi okurun sorusunun cevabı bu resimde <u>bulunamaz</u>?</b>",
    "secenekler": [
-    "Ne; olayları belirlemede eksiklik",
-    "Niçin; neden-sonuç ilişkilerini sorgulamada eksiklik",
-    "Kim; kişileri tanımada eksiklik",
-    "Nerede; mekânı belirlemede eksiklik"
+    "“Kız, teknenin neresini onarıyor?”",
+    "“Kıza işinde hangi hayvan eşlik ediyor?”",
+    "“Tekne onarılırken hava nasıl?”",
+    "“Kız, tekneyi kaç gündür onarıyor?”"
    ],
-   "cevap": "B",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "6.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "D",
+   "ilke": "Bir soru sorulmadan önce, cevabının eldeki kaynakta bulunup bulunamayacağı düşünülür.",
+   "sonuc": "Resim tek bir anı gösterir. Onarılan yer, köpek ve hava görülebilir. İşin kaç gün sürdüğü ise bir süre bilgisidir ve bu resimden anlaşılamaz. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "22 en çok.",
-    "C": "18.",
-    "D": "10."
+    "A": "Onarımın yerini belirsiz bulur; kızın çekici gövdenin altındaki deliğin üzerindedir.",
+    "B": "Hayvanı süs sayıp atlar; kucağında halatla oturan köpek kızın yanındadır.",
+    "C": "Havanın anlatılmadığını düşünür; sisli deniz ve uçuşan atkı havayı göstermektedir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4 grafik en az",
-   "gorsel": "gorseller/T8_3_15_V04.png",
+   "gorsel": "gorseller/T8_3_15_004_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sütun grafiği: bir okuma etkinliğinde öğrencilerin metne sorduğu soruların türü (soru sayısı) — kim 18, ne 22, nerede 10, ne zaman 8, nasıl 12, niçin 6.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.15/T8_3_15_V04.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "no": 4,
    "kod": "T8_3_15_004",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG9",
+   "baglam_alani": "resimli roman",
+   "gorsel_islev": "Soruların cevapları yalnız resimde aranır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -183,36 +189,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okula konuk olacak yazarla yapılacak söyleşiden önce Defne, okul panosundaki afişi okumuştur.\n\n<b>Afişteki bilgilere göre Defne'nin yazarın eserini daha iyi anlamaya yönelik sorabileceği en uygun soru hangisidir?</b>",
+   "kok": "Bir bilim dergisinde şu cümle yer almıştır: “Uzay istasyonunda yetiştirilen marul, dünyadakinden daha lezzetli bulundu.” Dergiyi okuyanlar sorularını internet sayfasına yazmıştır.\n\n<b>Hangi soru, cümledeki iddianın dayanağını sorgulamaktadır?</b>",
    "secenekler": [
-    "En sevdiğiniz yemek nedir?",
-    "Hangi takımı tutuyorsunuz?",
-    "Öğrencilerinizden gelen mektuplar romandaki çocukların hikâyesini nasıl şekillendirdi?",
-    "Söyleşi saat kaçta bitecek?"
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
-   "cevap": "C",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Afişte romanın öğrencilerden gelen mektuplardan esinlendiği yazar.",
-   "sonuc": "C, afişteki bilgiyi eserin oluşumuyla ilişkilendirir.",
+   "cevap": "B",
+   "ilke": "Bir iddiayı sorgulayan soru, o sonuca nasıl ve hangi kanıtla varıldığını sorar.",
+   "sonuc": "İddia bir karşılaştırma yapar: “daha lezzetli”. Bunun geçerli olması, kaç kişinin tattığına ve iki marulun karşılaştırılıp karşılaştırılmadığına bağlıdır. İkinci soru tam olarak bunu sorar. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Eserle ilgisizdir.",
-    "B": "Eserle ilgisizdir.",
-    "D": "Düzenlemeyle ilgilidir, eseri anlamaya yönelik değildir."
+    "A": "Merak uyandıran her soruyu sorgulama sayar; büyüme süresi lezzet iddiasını sınamaz.",
+    "C": "Gelecekteki çalışmalara yönelir; hangi sebzelerin deneneceği bu iddiayı doğrulamaz.",
+    "D": "Marulun yenmesini kanıt sanır; yenme zamanı lezzetin nasıl ölçüldüğünü göstermez."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5 söyleşide soru",
-   "gorsel": "gorseller/T8_3_15_005.png",
+   "gorsel": "gorseller/T8_3_15_005_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Söyleşi afişi: yazarın hayatı ve romanının konusu.",
+    "tur": "yorum",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "no": 5,
    "kod": "T8_3_15_005",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG18",
+   "baglam_alani": "uzay istasyonu",
+   "gorsel_islev": "Okur soruları yalnız yorum bölümündedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -220,41 +228,42 @@
     "görselli",
     "çark"
    ],
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, okuma çarkını çevirip okun durduğu dilimdeki simgeye uygun bir soru soruyor. Okuduğu cümle şudur:\n\n\"Yağmur başlayınca öğrenciler okulun kapalı spor salonuna koştu.\"\n\n<b>Çark ampullü dilimde durursa Emre bu cümleye hangi soruyu sormalıdır?</b>",
+   "kok": "Muhabir, bir köyün üzüm hasadını gösteren grafiğe bakarak haberi için şu soruları yazmıştır:\n\nI. En az ürün hangi yıl alınmıştır?\nII. 2024 yılında ürün neden azalmıştır?\nIII. 2025’te ürün, bir önceki yıla göre kaç ton artmıştır?\n\n<b>Muhabir bu sorulardan hangilerinin cevabını yalnız grafiğe bakarak bulabilir?</b>",
    "secenekler": [
-    "Öğrenciler neden spor salonuna koştu?",
-    "Öğrenciler nereye koştu?",
-    "Kimler koştu?",
-    "Öğrenciler ne zaman koştu?"
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Niçin.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "C",
+   "ilke": "Grafik “ne kadar, ne zaman” sorularını cevaplar; “neden” sorusu başka bir kaynak ister.",
+   "sonuc": "I cevaplanır: En kısa sütun 2024’tür. III cevaplanır: 50 − 30 = 20 ton. II cevaplanamaz: Azalmanın don, hastalık ya da başka bir nedenle mi olduğu grafikte gösterilmez. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Nerede.",
-    "C": "Kim.",
-    "D": "Ne zaman."
+    "A": "Farkın grafikte yazmadığını düşünür; iki sütunun değeri çıkarılarak artış bulunabilir.",
+    "B": "Düşüşü görünce nedenini de gördüğünü sanır; grafik yalnız miktarı bildirir.",
+    "D": "Hesapla bulunan cevabı doğru görür ama düşüşün nedenini de grafikte var sayar."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K6 çark niçin",
-   "gorsel": "gorseller/T8_3_15_V06.png",
+   "gorsel": "gorseller/T8_3_15_006_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okuma çarkı: altı dilimli renkli çark, her dilimde simge (kişi, kutu, konum iğnesi, saat, dişli, ampul); ortada ok; yanında çarkı çeviren Emre.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.15/T8_3_15_V06.png"
+    "cizen": "belge.py"
    },
    "no": 6,
    "kod": "T8_3_15_006",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG9",
+   "baglam_alani": "bağ bozumu",
+   "gorsel_islev": "Yıllara göre ürün miktarı yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -266,36 +275,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Bir sınıfın okuma etkinliğinde sorduğu sorular, cevabın nerede bulunduğuna göre sınıflandırılmıştır.\n\n<b>Grafikteki dağılıma göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
+   "kok": "Bir öğrenci, çizgi roman kulübünü tanıtan metinden cevaplar seçmiş, sonra bu cevaplara uygun sorular yazmıştır.\n\n<b>Tablodaki hangi soru, karşısındaki cevaba göre yeniden yazılmalıdır?</b>",
    "secenekler": [
-    "Çıkarım soruları, metin dışı sorulardan fazladır.",
-    "Soruların yarısından fazlasının cevabı metinde açıkça bulunmaktadır.",
-    "Öğrencilerin sorularının çoğu okurun kendi bilgisini gerektirmektedir.",
-    "Metin dışı sorular en az orandadır."
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
-   "cevap": "C",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Metin dışı sorular yalnızca %15'tir.",
-   "sonuc": "C söylenemez.",
+   "cevap": "B",
+   "ilke": "Soru sözcüğü, cevabın bildirdiği bilgi türüne göre seçilir.",
+   "sonuc": "“Üç arkadaş tarafından” sözü kişi bildirir; “ne zaman” sorusuna cevap olamaz. Soru “Kulüp kimler tarafından kuruldu?” biçiminde yazılmalıdır. Öteki sorular cevaplarıyla uyumludur. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "%30 > %15; doğru.",
-    "B": "%55; doğru.",
-    "D": "%15 ile en azdır; doğru."
+    "A": "Kulübün bir matbaada toplanmasını tuhaf bulur; soru yer sormakta, cevap da yer bildirmektedir.",
+    "C": "Cevabın kısa olmasını yanlışlık sayar; “kaç adet” sorusunu sayı bildiren söz karşılar.",
+    "D": "Baykuşla gece arasındaki bağı göremez; “neden” sorusuna neden bildiren cevap verilmiştir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7 pasta olumsuz",
-   "gorsel": "gorseller/T8_3_15_007.png",
+   "gorsel": "gorseller/T8_3_15_007_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yüzde etiketli pasta grafik: soruların cevabının bulunduğu yer (metinde açıkça %55, çıkarım %30, metin dışı %15).",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "no": 7,
    "kod": "T8_3_15_007",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG4",
+   "baglam_alani": "çizgi roman kulübü",
+   "gorsel_islev": "Sorular ve cevaplar yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -307,37 +318,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, yeni aldığı masal kitabını okumaya başlamadan önce kapağını incelemektedir (1. panel).\n\n<b>Ali'nin kapağa bakarak okumadan önce sorabileceği en uygun soru hangisidir?</b>",
+   "kok": "“Dört Numara” şiirini okuyan öğrenciler, tartışmayı başlatacak bir soru aramaktadır.\n\n<b>Hangi soru, okuru şiirin iletisi üzerinde düşünmeye götürür?</b>",
    "secenekler": [
-    "Kitabın fiyatı ne kadar?",
-    "Kitabın kaç sayfa olduğunu kim saydı?",
-    "Bu masalda kurt kime ya da neye tehlike oluşturacak?",
-    "Matbaa ne zaman icat edildi?"
+    "Valizin unutulduğu peronun numarası acaba kaçtır?",
+    "Valizin içinde yazlık giysilerden başka neler vardır?",
+    "Otobüsün kalkış saati anonsta neden söylenmemiştir?",
+    "Bu telaşta unutulan gerçekten yalnız bir valiz midir?"
    ],
-   "cevap": "C",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Tahmin sorusu.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Şiirin iletisine götüren soru, görünen nesnenin neyi temsil ettiğini sorgular.",
+   "sonuc": "Şiirde herkes koşturmakta, adı söylenen kişiye bile kimse dönüp bakmamaktadır. Unutulan yalnız eşya değil, insanların birbirine gösterdiği ilgidir. Unutulanın ne olduğunu soran soru bu düşünceye açılır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "İlgisiz.",
-    "A": "İlgisiz.",
-    "D": "İlgisiz."
+    "A": "Şiirden bilgi bulmayı yeterli sayar; numara ilk dizede açıkça söylenmiştir.",
+    "B": "“Yaz” ve “deniz” sözlerini gerçek eşya sanır; dizede anılar sezdirilmektedir.",
+    "C": "Şiiri bir otogar haberi gibi okur; anonsta adı söylenen kişi ve ilgisizlik önemlidir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 okuma öncesi soru",
-   "gorsel": "gorseller/T8_3_15_V08.png",
+   "gorsel": "gorseller/T8_3_15_008_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: solda masal kitabının kapağında orman ve kurt; Ali kitabı okuyor, başının üstünde soru işareti / sağda kitabın iç sayfasında yol ve çam ağaçları.",
+    "tur": "siir",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.15/T8_3_15_V08.png"
+    "cizen": "belge.py"
    },
    "no": 8,
    "kod": "T8_3_15_008",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG3",
+   "baglam_alani": "otogar",
+   "gorsel_islev": "Şiir yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -349,26 +361,25 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, okul dergisindeki gezi yazısını okuyup üç soru hazırlamıştır.\n\nI. Kamp yeri nerededir?\nII. Yola ne zaman çıkılmıştır?\nIII. Kampa kaç kişi katılmıştır?\n\n<b>Zeynep'in sorularından hangilerinin cevabı dergideki yazıda vardır?</b>",
+   "kok": "“(I) Nur, her sabah tren penceresinden kendisine el sallayan adama karşılık veriyordu. (II) Adam hep aynı duvarın dibinde beklerdi. (III) Bir gün elinde bir fotoğraf gördü; fotoğraftaki kız Nur’a çok benziyordu. (IV) Ertesi sabah Nur o istasyonda indi.”\n\n<b>Hangi cümle metinden çıkarılırsa “Adam neden Nur’a el sallıyordu?” sorusunun cevabı bulunamaz?</b>",
    "secenekler": [
-    "I ve II",
-    "Yalnız I",
-    "I ve III",
-    "I, II ve III"
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
-   "cevap": "A",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Yazıda yer (Kaçkar Dağları) ve zaman (sabah erkenden) vardır; kişi sayısı yoktur.",
-   "sonuc": "I ve II.",
+   "cevap": "C",
+   "ilke": "Bir sorunun cevabı, metinde o nedeni sezdiren ayrıntıya dayanır; ayrıntı gidince soru cevapsız kalır.",
+   "sonuc": "Fotoğraftaki kızın Nur’a benzemesi, adamın onu bir yakınına benzettiğini sezdirir. Bu ayrıntı yalnız üçüncü cümlededir. Öteki cümleler yer, zaman ve sonucu verir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "II'nin cevabı da vardır.",
-    "C": "Kişi sayısı verilmemiştir.",
-    "D": "III'ün cevabı yoktur."
+    "A": "El sallamadan söz ettiği için ilk cümleyi seçer; bu cümle olayı bildirir, nedenini açıklamaz.",
+    "B": "Adamın bekleyişini neden sayar; her gün orada olması el sallamasını açıklamaz.",
+    "D": "Olayın sonucunu neden sanır; Nur’un inmesi merak ettiğini gösterir, cevabı vermez."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K9 öncüllü cevaplanabilirlik",
-   "gorsel": "gorseller/T8_3_15_009.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Okul dergisi kupürü: Kaçkar Dağları gezi yazısının ilk iki cümlesi.",
@@ -378,7 +389,10 @@
    "no": 9,
    "kod": "T8_3_15_009",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG5",
+   "baglam_alani": "banliyö treni",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -390,37 +404,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Okuma etkinliğinden önce ve sonra öğrencilerin sorduğu sorular türlerine göre sayılmıştır.\n\n<b>Etkinlikten sonra soru sayısı en çok hangi soru türünde artmıştır?</b>",
+   "kok": "Bir kutup kâşifinin günlüğünü okuyan iki arkadaş, metinle ilgili birer soru yazmıştır.\n\n<b>Bu iki soru arasındaki fark nedir?</b>",
    "secenekler": [
-    "Bilgi sorusu",
-    "Çıkarım sorusu",
-    "Değerlendirme sorusu",
-    "Hiçbirinde artış olmamıştır"
+    "İlki metinden bilgi bulmayı, ikincisi olay üzerine yorum yapmayı gerektirir.",
+    "İlki olay üzerine yorum yapmayı, ikincisi metinden bilgi bulmayı gerektirir.",
+    "İlki kâşifin amacını, ikincisi kampın bulunduğu yeri öğrenmeyi sağlar.",
+    "İlkinin cevabı evet ya da hayırdır, ikincisi uzun bir açıklama gerektirir."
    ],
-   "cevap": "B",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "8→18 (+10).",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "A",
+   "ilke": "Bilgi sorusu metindeki bir ayrıntıyı buldurur; “-seydi” ile kurulan soru düşünceyi metnin ötesine taşır.",
+   "sonuc": "Kampa varış zamanı günlükte yazılıdır, bulunup aktarılır. “Beklemeseydi ne olurdu?” sorusunun cevabı yazılı değildir; okur koşulları tartıp yorum yapar. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Azaldı.",
-    "C": "+8.",
-    "D": "Yanlış."
+    "B": "Soruların yerini karıştırır; varış tarihi günlükte yazılı bir bilgidir.",
+    "C": "Soruların konusuna yanlış bakar; “ne zaman” sözü amacı değil zamanı sorar.",
+    "D": "Uzunluğa göre ayırır; ilk sorunun cevabı evet ya da hayır değil, bir tarihtir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K10 gruplu artış",
-   "gorsel": "gorseller/T8_3_15_V11.png",
+   "gorsel": "gorseller/T8_3_15_010_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun: okuma etkinliğinden önce ve sonra öğrencilerin sorduğu soruların düzeyi (soru sayısı) — bilgi sorusu 30/22, çıkarım sorusu 8/18, değerlendirme sorusu 2/10.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.15/T8_3_15_V11.png"
+    "cizen": "belge.py"
    },
    "no": 10,
    "kod": "T8_3_15_010",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG1",
+   "baglam_alani": "kutup günlüğü",
+   "gorsel_islev": "İki soru yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -432,36 +447,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Can, okuduğu Dede Korkut hikâyesinden bir sayfayı babasına göstermektedir.\n\n<b>Can'ın bu sayfayla ilgili babasına sorabileceği sorulardan hangisi değerlendirme sorusudur?</b>",
+   "kok": "Yazı işleri müdürü, haberde bir bilginin eksik kaldığını belirterek muhabirden görgü tanıklarını yeniden aramasını istemiştir.\n\n<b>Muhabirin haberi tamamlamak için sorması gereken soru hangisidir?</b>",
    "secenekler": [
-    "Hikâyedeki kahramanın adı nedir?",
-    "Sence bir insanın ölüme meydan okuması doğru bir davranış mıdır?",
-    "Deli Dumrul köprüden geçmeyenlerden kaç akçe alırmış?",
-    "Deli Dumrul köprüyü nerenin üstüne kurmuş?"
+    "İki dağcı kanyonun neresinde bulunmuş?",
+    "İki dağcıyı saatler sonra kim bulmuş?",
+    "İki dağcı yolunu nasıl kaybetmiş?",
+    "İki dağcının sağlık durumu şu an nasıl?"
    ],
-   "cevap": "B",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "A, C ve D'nin cevabı sayfada yazılıdır.",
-   "sonuc": "B, okurdan bir yargıda bulunmasını ister.",
+   "cevap": "C",
+   "ilke": "Haber metni kim, ne, nerede, ne zaman, nasıl ve neden sorularıyla sınanır; cevapsız kalan soru eksikliği gösterir.",
+   "sonuc": "Haberde kişiler, yer, zaman, bulan kişi ve sağlık durumu vardır. Dağcıların nasıl kaybolduğu ise hiç anlatılmamıştır; muhabir bunu öğrenmelidir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Bilgi sorusudur.",
-    "C": "Bilgi sorusudur.",
-    "D": "Bilgi sorusudur."
+    "A": "Yerin belirsiz kaldığını düşünür; haberde eski sarnıcın yanında bulundukları yazılıdır.",
+    "B": "Kurtaranların anlatılmadığını sanır; onları köyün çobanı bulmuştur.",
+    "D": "Sağlık bilgisinin eksik olduğunu düşünür; ayakta tedavi edildikleri belirtilmiştir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K11 değerlendirme sorusu",
-   "gorsel": "gorseller/T8_3_15_011.png",
+   "gorsel": "gorseller/T8_3_15_011_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kitap sayfası: Deli Dumrul hikâyesinin kısa özeti.",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "no": 11,
    "kod": "T8_3_15_011",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG9",
+   "baglam_alani": "kanyonda arama",
+   "gorsel_islev": "Haberin içeriği yalnız gazete kupüründedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -473,26 +490,25 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Defne, gazetede okuduğu habere sorular hazırlamaktadır.\n\n<b>Defne'nin sorularından hangisinin cevabı haberde <u>yoktur</u>?</b>",
+   "kok": "Okuma çemberinde bir öğrenci “Cevabı evet ya da hayır olan sorular okuru hiç düşündürmez.” demiştir.\n\n<b>Romanla ilgili sorulardan hangisi bu görüşü çürütür?</b>",
    "secenekler": [
-    "Yangında kaç hektar alan zarar görmüştür?",
-    "Yangın nerede çıkmıştır?",
-    "Yangın ne zaman çıkmıştır?",
-    "Yangın neden hızla yayılmıştır?"
+    "Kahraman köyünden ayrılırken trene mi binmişti?",
+    "Kahramanın yıllarca sakladığı sırrı ilk kim öğrendi?",
+    "Kahraman sırrını en yakın dostundan niçin gizledi?",
+    "Kahraman sırrını baştan söyleseydi köyde kalabilir miydi?"
    ],
-   "cevap": "A",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Haberde yer, zaman ve neden vardır; zarar gören alan yoktur.",
-   "sonuc": "A.",
+   "cevap": "D",
+   "ilke": "Bir görüşü çürüten örnek, görüşteki koşulu taşımalı ama sonucu bozmalıdır.",
+   "sonuc": "Çürüten soru hem evet ya da hayırla cevaplanabilmeli hem de düşündürmelidir. “Kalabilir miydi?” sorusunu cevaplayan okur, kahramanın kararını ve köylülerin tavrını tartmak zorundadır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Muğla.",
-    "C": "Dün öğle saatlerinde.",
-    "D": "Sıcak hava ve rüzgâr."
+    "A": "Evet ya da hayırla cevaplanmasını yeterli bulur; cevap metinden hemen bulunur, görüşü destekler.",
+    "B": "Olay örgüsündeki önemine bakar; bu soru evet ya da hayır diye cevaplanamaz.",
+    "C": "Düşündürücü olduğu için seçer; “niçin” sorusu görüşün sözünü ettiği türden değildir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K12 olumsuz cevap yok",
-   "gorsel": "gorseller/T8_3_15_012.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Gazete kupürü: Muğla'daki orman yangını haberi.",
@@ -502,7 +518,10 @@
    "no": 12,
    "kod": "T8_3_15_012",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG10",
+   "baglam_alani": "okuma çemberi",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -514,37 +533,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir öğrencinin altı okuma oturumunda metne sorduğu soru sayısı kaydedilmiştir.\n\n<b>Bu kayda göre öğrencinin sorduğu soru sayısıyla ilgili hangisi doğrudur?</b>",
+   "kok": "Yazarlık atölyesinde bir günlük sayfası okunmuş; dinleyenlerden, anlatılanlarla çelişmeyen bir merak sorusu sormaları istenmiştir.\n\n<b>Hangi soru bu isteğe uygundur?</b>",
    "secenekler": [
-    "4. oturum dışında her oturumda bir öncekinden fazla soru sormuştur.",
-    "Her oturumda aynı sayıda soru sormuştur.",
-    "En çok soruyu ilk oturumda sormuştur.",
-    "Toplam 20 soru sormuştur."
+    "Kilidi içeriden çeviren kim?",
+    "Anahtarı kapıda kim unutmuş?",
+    "Yazar anahtarını nerede düşürmüş?",
+    "Komşusu yazarla niçin gelmemiş?"
    ],
    "cevap": "A",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "5→4 tek düşüş.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Bir soru, içinde sakladığı varsayım metinle uyuşuyorsa anlamlıdır.",
+   "sonuc": "Yazar anahtarı henüz kullanmamıştır, ama kilit dönmektedir. Demek ki kapıyı içeriden açan biri vardır. Öteki soruların varsayımları (unutulan ya da düşen anahtar, gelmeyen komşu) metinle çelişir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Değil.",
-    "C": "2.",
-    "D": "29."
+    "B": "Kilidin dönmesini unutulan anahtara bağlar; anahtar yazarın elindedir.",
+    "C": "Kapıda kalma durumunu anahtarın kaybına yorar; yazar anahtarı hâlâ tutmaktadır.",
+    "D": "Sayfada anılan komşunun gelmediğini sanır; komşu yazarın arkasında durmaktadır."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K13 çizgi eğilim",
-   "gorsel": "gorseller/T8_3_15_V14.png",
+   "gorsel": "gorseller/T8_3_15_013_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çizgi grafik: bir öğrencinin her okuma oturumunda metne sorduğu soru sayısı (6 oturum) — 2, 3, 5, 4, 7, 8.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/8/T.8.3.15/T8_3_15_V14.png"
+    "cizen": "belge.py"
    },
    "no": 13,
    "kod": "T8_3_15_013",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG3",
+   "baglam_alani": "günlükte gizem",
+   "gorsel_islev": "Olay yalnız günlük sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -552,33 +572,42 @@
     "metin",
     "açık soru"
    ],
-   "uyaran": "metin",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "<b>Aşağıdaki sorulardan hangisi açık ve metne yönelik iyi bir soru <u>değildir</u>?</b>",
+   "kok": "Bir dil kursunda, kursa gelme nedenlerini gösteren grafik üzerinde soru yazma çalışması yapılmıştır.\n\n<b>Aşağıdaki sorulardan hangisinin cevabı “Yolculuk”tur?</b>",
    "secenekler": [
-    "Metinde geçen 'umut' kelimesi hangi anlamda kullanılmıştır?",
-    "Öyküde kahraman neden köyünden ayrıldı?",
-    "Yazar bu şiirde hangi duyguyu öne çıkarmıştır?",
-    "Bu şey neydi ki?"
+    "Her on kursiyerden biri hangi nedenle gelmiştir?",
+    "Kursiyerlerin dörtte biri hangi nedenle gelmiştir?",
+    "En kalabalık kursiyer grubu hangi nedenle gelmiştir?",
+    "Merak edenlerin iki katı kursiyer hangi nedenle gelmiştir?"
    ],
-   "cevap": "D",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Belirsiz.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Cevabı belli bir soru yazarken yalnız o cevabı gösteren bir özellik seçilir.",
+   "sonuc": "Yolculuğun payı %25’tir; bu, bütünün dörtte biridir. Öteki sorular sırasıyla merak, iş ve sınav dilimlerini buldurur. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "İyi.",
-    "C": "İyi.",
-    "A": "İyi."
+    "A": "Oranı yanlış karşılaştırır; onda bir %10’dur ve merak dilimini gösterir.",
+    "C": "Yolculuğu ilk akla gelen neden sayar; en büyük dilim %45 ile iştir.",
+    "D": "İki katı hesabında yanılır; %10’un iki katı %20’dir ve sınavı gösterir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K14 belirsiz soru",
    "no": 14,
    "kod": "T8_3_15_014",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG6",
+   "baglam_alani": "dil kursu",
+   "gorsel_islev": "Oranlar yalnız grafiktedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_3_15_014_v2.png",
+   "cizim": {
+    "tur": "grafik",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "zor",
@@ -590,29 +619,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "\"Mimar Sinan, Edirne'deki Selimiye Camii'ni seksen yaşlarındayken tamamlamış ve bu eseri 'ustalık eserim' olarak nitelendirmiştir.\"\n\n<b>Bu metne \"Nerede?\" sorusu sorulursa cevabı hangisi olur?</b>",
+   "kok": "“Kırkıncı Metre” öyküsünü okuyan bir grup, tartışmada kullanmak üzere şu soruları yazmıştır:\n\nI. Fotoğrafçı kareyi silerek neyi korumak istemiştir?\nII. Fotoğrafçı batığın karesini hangi makineyle çekmiştir?\nIII. “Herkes görürse kimse göremez.” sözüyle ne anlatılmaktadır?\n\n<b>Bu sorulardan hangileri öykünün iletisini anlamaya yardımcı olur?</b>",
    "secenekler": [
-    "Ustalık eseri",
-    "Mimar Sinan",
-    "Seksen yaşlarında",
-    "Edirne"
+    "Yalnız I",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
    ],
-   "cevap": "D",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Yer.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "İletiye götüren sorular, kahramanın kararının nedenini ve sözlerinin anlamını araştırır.",
+   "sonuc": "I uygundur: Silme kararının altında batığı koruma isteği vardır. III uygundur: Söz, kalabalığın batığa zarar vereceğini anlatır. II yalnız teknik bir ayrıntıdır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Kim.",
-    "C": "Ne zaman.",
-    "A": "Ne."
+    "A": "Kahramanın sözünü süslü bir cümle sayıp atlar; bu söz öykünün düşüncesini taşımaktadır.",
+    "C": "Fotoğrafçılıkla ilgili her soruyu önemli bulur, silme davranışının amacını ise gözden kaçırır.",
+    "D": "Öyküyle ilgili olmayı yeterli sayar; makinenin türü iletiye hiçbir şey katmaz."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K15 soru-cevap eşleme",
    "no": 15,
    "kod": "T8_3_15_015",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG8",
+   "baglam_alani": "su altı fotoğrafçılığı",
+   "gorsel_islev": "Öykünün ilgili bölümü yalnız kitap sayfasındadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_3_15_015_v2.png",
+   "cizim": {
+    "tur": "kitap",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "kolay",
@@ -624,29 +662,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "\"Cevap: Çünkü arılar çiçeklerin tozlaşmasını sağlar.\"\n\n<b>Bu cevaba uygun soru hangisidir?</b>",
+   "kok": "Bir öykünün resmine bakan öğrencilerden, resimde gösterilen bir durumun nedenini sormaları istenmiştir.\n\n<b>Resimle çelişmeyen soru aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Arılar ne zaman bal yapar?",
-    "Arılar nerede yaşar?",
-    "Arılar neden doğa için önemlidir?",
-    "Arıları kim yetiştirir?"
+    "Kadınlar neden dolu testi taşıyor?",
+    "Yamaçtaki tarla neden kurumuş?",
+    "Adam neden çeşmeyi onarıyor?",
+    "Çeşmeden neden su akmıyor?"
    ],
-   "cevap": "C",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Neden.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "“Neden” sorusu sorulurken önce sorulan durumun gerçekten var olup olmadığına bakılır.",
+   "sonuc": "Çeşmenin musluğu kurudur ve kadınlar boş testilerle beklemektedir. Yukarıda bir adam suyu kendi tarlasına çevirmiştir. “Çeşmeden neden su akmıyor?” sorusu hem resme uygundur hem de cevabını orada bulur. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Nerede.",
-    "A": "Ne zaman.",
-    "D": "Kim."
+    "A": "Çeşme başındaki testilerin dolu olduğunu varsayar; testiler ters çevrilmiş, boştur.",
+    "B": "Susuzluğu her yere yayar; yamaçtaki tarla yeşil ve suludur.",
+    "C": "Küreği onarım aracı sanır; adam çeşmede değil, yukarıdaki arkın başındadır."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K16 cevaptan soru",
    "no": 16,
    "kod": "T8_3_15_016",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG17",
+   "baglam_alani": "köy çeşmesi",
+   "gorsel_islev": "Suyun neden akmadığı yalnız resimden anlaşılır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_3_15_016_v2.png",
+   "cizim": {
+    "tur": "sahne",
+    "durum": "cizildi",
+    "cizen": "Gemini/ChatGPT + belge.py"
+   }
   },
   {
    "zorluk": "orta",
@@ -658,29 +705,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "<b>Okuma sürecinde sorulan soruların doğru eşleştirmesi hangisidir?</b>",
+   "kok": "“Yolun Kıyısındaki Armut” öyküsüyle ilgili üç soru, önce metinde açıkça cevaplanandan başlayıp çıkarım sorusuyla sürecek ve okurun kendi değerlendirmesini isteyen soruyla bitecek biçimde sıralanacaktır.\n\n<b>Doğru sıralama aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Okumadan önce: Kahraman sonunda ne yaptı?",
-    "Okumadan önce: Metnin bana kattığı ders ne? / Okurken: Başlık ne düşündürüyor?",
-    "Okurken: Metnin bana kattığı ders ne? / Okuduktan sonra: Başlık ne düşündürüyor?",
-    "Okumadan önce: Başlık bana ne düşündürüyor? / Okurken: Kahraman bundan sonra ne yapacak? / Okuduktan sonra: Metnin bana kattığı ders ne?"
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "2 – 3 – 1",
+    "3 – 1 – 2"
    ],
-   "cevap": "D",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Süreç.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Sorular bilgi, çıkarım ve değerlendirme sırasıyla okuru metinden kendi düşüncesine taşır.",
+   "sonuc": "“Kim dikmişti?” sorusunun cevabı metindedir. Kuyunun kuruması ile yolcuların azalması arasındaki bağ çıkarımla kurulur. “Sence doğru mu?” sorusu değerlendirme ister. Sıra 2, 3, 1’dir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Sıra yanlış.",
-    "C": "Ters.",
-    "A": "Bilinemez."
+    "A": "Kart numarasına güvenip değerlendirme sorusunu başa alır; “sence” sözü okurun görüşünü ister.",
+    "B": "Bilgi sorusunu doğru yere koyar ama görüş bildirmeyi çıkarımla karıştırır.",
+    "D": "Çıkarım sorusunu metinde açıkça yazılı sayar; iki olay arasındaki bağı okur kurmalıdır."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K17 aşamaya göre soru",
    "no": 17,
    "kod": "T8_3_15_017",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG8",
+   "baglam_alani": "armut ağacı",
+   "gorsel_islev": "Sıralanacak sorular yalnız kartlardadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_3_15_017_v2.png",
+   "cizim": {
+    "tur": "kartlar",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "zor",
@@ -692,29 +748,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "\"Fatih Sultan Mehmet, İstanbul'u 1453 yılında fethetti.\"\n\nI. İstanbul'u kim fethetti?\nII. İstanbul hangi yıl fethedildi?\nIII. Fetih sırasında hava nasıldı?\n\n<b>Bu cümleye dayanarak cevaplanabilecek sorular hangileridir?</b>",
+   "kok": "Bir anı kitabını okuyan iki arkadaş, köprünün nasıl yıkıldığını tartışmaktadır.\n\n<b>Aslı’nın, Yiğit’in vardığı sonucu sınamak için sorması gereken soru hangisidir?</b>",
    "secenekler": [
-    "Yalnız II",
-    "I ve II",
-    "II ve III",
-    "I, II ve III"
+    "“Trenin o gece köprüden geçtiği saat kitapta yazıyor mu?”",
+    "“Trenden sonra köprüye zarar veren başka bir şey olmuş mu?”",
+    "“Köprünün yeniden yapılması kaç ay sürmüş?”",
+    "“Trende o gece bulunan yolcular köprünün yıkıldığını duymuş mu?”"
    ],
    "cevap": "B",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "III yok.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Art arda gelen iki olaydan ilki, ikincinin nedeni olmak zorunda değildir; bu, başka neden olasılığı sorularak sınanır.",
+   "sonuc": "Yiğit yalnız sıraya bakarak treni suçlamaktadır. Aradaki saatlerde sel, deprem gibi başka bir etken varsa sonucu geçersiz olur. Bu olasılığı araştıran soru çıkarımı sınar. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "I de.",
-    "C": "III yok.",
-    "D": "III yok."
+    "A": "Ayrıntı istemeyi sınama sayar; geçiş saati yıkımın nedenini göstermez.",
+    "C": "Yıkımdan sonrasını merak eder; onarım süresi ileri sürülen nedeni denetlemez.",
+    "D": "Tanık sorduğunu düşünür; yolcuların haberi duyması yıkımın nedenini kanıtlamaz."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K18 öncüllü cümle",
    "no": 18,
    "kod": "T8_3_15_018",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG18",
+   "baglam_alani": "köprü tartışması",
+   "gorsel_islev": "Konuşma yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_3_15_018_v2.png",
+   "cizim": {
+    "tur": "diyalog",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "kolay",
@@ -726,29 +791,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "<b>Bir bilgilendirici metni okuyan öğrencinin \"Bu bilgiye nereden ulaşılmış, kaynak güvenilir mi?\" diye sorması hangi amaca hizmet eder?</b>",
+   "kok": "Apartman yöneticisinin mesajını okuyan dört komşu birer soru sormuştur.\n\n<b>Hangi komşunun sorduğu sorunun cevabı mesajda zaten vardır?</b>",
    "secenekler": [
-    "Metni süslemeye",
-    "Metni ezberlemeye",
-    "Metnin uzunluğunu ölçmeye",
-    "Metni eleştirel bir gözle değerlendirmeye"
+    "Hulki: “Bizim kattaki duvarlar hangi renge boyanacak?”",
+    "Şermin: “Merdiven boyası toplam kaç gün sürecek?”",
+    "Perihan: “Bodruma girmem gerekse kimi aramalıyım?”",
+    "Rasim: “Boyacılar sabah saat kaçta işe başlayacak?”"
    ],
-   "cevap": "D",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Eleştirel.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Soru sormadan önce metin, sorulan bilgiyi başka sözlerle vermiş olabilir diye yeniden okunur.",
+   "sonuc": "Mesajda bodrumun anahtarının Selma Hanım’da olduğu yazılıdır; bodruma girecek kişi onu arar. Renk, süre ve başlama saati ise belirtilmemiştir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Değil.",
-    "C": "Değil.",
-    "A": "Değil."
+    "A": "“Boya” sözünü yeterli bulur; mesajda renk bilgisi verilmemiştir.",
+    "B": "Başlangıç gününü süre bilgisi sanır; işin ne zaman biteceği yazılmamıştır.",
+    "D": "Günün verilmesini saatin de verilmesi gibi düşünür; mesajda saat yoktur."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K19 eleştirel soru",
    "no": 19,
    "kod": "T8_3_15_019",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG15",
+   "baglam_alani": "apartman yönetimi",
+   "gorsel_islev": "Yöneticinin duyurusu yalnız mesajdadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T8_3_15_019_v2.png",
+   "cizim": {
+    "tur": "mesaj",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "orta",
@@ -760,29 +834,32 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "<b>Bir öyküyü okuduktan sonra arkadaşlarına soru hazırlayacak öğrenci için en uygun plan hangisidir?</b>",
+   "kok": "Kerem, dedesinin defterinde “1969: Köye elektrik geldi.” notunu okumuş ve ona “Eskiden hayat nasıldı?” diye sormuştur. Dedesi yalnız “Zordu.” demiştir. Kerem, ayrıntılı bir anı dinlemek için sorusunu deftere dayanarak değiştirecektir.\n\n<b>Kerem’in sorusu hangisi olmalıdır?</b>",
    "secenekler": [
-    "Öyküyle ilgisi olmayan genel kültür soruları hazırlamak",
-    "Yalnızca yazarın doğum tarihini sormak",
-    "Önce kim, ne, nerede, ne zaman gibi cevabı metinde bulunan sorular; ardından kahramanların davranışlarının nedenlerini sorgulayan çıkarım soruları; en sonda da okurun öyküyü kendi hayatıyla ilişkilendirmesini sağlayan değerlendirme soruları hazırlamak",
-    "Cevabı yalnızca evet ya da hayır olan tek bir soru sormak"
+    "Elektriğin yandığı ilk gece evde neler yaşadınız?",
+    "Köyünüze elektrik tam olarak hangi yılda geldi?",
+    "Elektrik gelince hayatınız daha mı kolay oldu?",
+    "Eskiden köyde geçen bütün günleriniz nasıldı?"
    ],
-   "cevap": "C",
-   "ilke": "Okur metni anlamak ve derinleştirmek için soru sorar: cevabı metinde açıkça bulunan bilgi soruları (5N1K), ipuçlarından çıkarım gerektiren sorular ve okurun kendi bilgi ve yaşantısıyla değerlendirme yaptığı metin dışı sorular. İyi bir soru açık, metinle ilgili ve amaca uygundur.",
-   "veri": "Düzeyli soru.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "A",
+   "ilke": "Belli bir âna odaklanan açık uçlu soru, geniş ve belirsiz sorudan daha ayrıntılı cevap getirir.",
+   "sonuc": "İlk soru çok geniş olduğu için tek sözcükle geçiştirilmiştir. Yeni soru defterdeki olayı belli bir geceye daraltır ve “neler yaşadınız” sözüyle anlatmaya çağırır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Dar.",
-    "A": "İlgisiz.",
-    "D": "Yetersiz."
+    "B": "Deftere bağlı kalmayı yeterli bulur; yıl zaten yazılıdır ve cevap tek sayıdır.",
+    "C": "Konuyu daraltır ama soru biçimini gözden kaçırır; dedesi “evet” deyip susabilir.",
+    "D": "Daha çok şey sorunca daha çok anlatılacağını sanır; soru ilkinden de geniştir."
    },
    "beceri": "metinle ilgili soru sorma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K20 soru planı",
    "no": 20,
    "kod": "T8_3_15_020",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
-   "hafta": "2. Tema · metinle ilgili soru sorma"
+   "hafta": "2. Tema · metinle ilgili soru sorma",
+   "kurgu": "KG5",
+   "baglam_alani": "dedenin defteri",
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

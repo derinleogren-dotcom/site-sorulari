@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çevre kulübü için hazırlanan tabloda öğretmen, yanlış sütuna konan bir atığı işaretlemiştir.",
+   "kok": "Tuz Gölü çevresindeki canlıları araştıran Asaf, bulduklarını tabloya yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablonun sınıflandırma ölçütünü ve hatalı yerleştirilen ögeyi doğru grubuyla birlikte yazınız.",
-     "beklenen": "Ölçüt: atığın yapıldığı malzeme · Reçel kavanozu cam grubuna taşınmalı",
-     "puan": 6
+     "kok": "<b>Asaf’ın kullandığı ölçütü ve yanlış gruba yazılan canlıyı, doğru grubuyla birlikte yazınız.</b>",
+     "beklenen": "Ölçüt: canlının türü (kuş, bitki, böcek; ya da “canlı çeşidi”). Yanlış yazılan: karınca; böcekler grubunda olmalıdır. Kısmi puan: Ölçüt 2 puan, yanlış yazılan canlı 2 puan, doğru grup 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ölçüt: canlının türü (kuş, bitki, böcek; ya da “canlı çeşidi”). Yanlış yazılan: karınca; böcekler grubunda olmalıdır.",
+      "kismi": "Ölçüt 2 puan, yanlış yazılan canlı 2 puan, doğru grup 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tabloyu bir sınıflandırma paragrafına dönüştürünüz.",
-     "beklenen": "Atıklar yapıldıkları malzemeye göre üç gruba ayrılır... (her grup örnekleriyle)",
-     "puan": 6
+     "kok": "<b>Düzelttiğiniz tabloyu, sınıflandırma anlatan iki cümleye dönüştürünüz.</b>",
+     "beklenen": "Örnek: “Göl çevresindeki canlılar türlerine göre üç grupta incelenebilir: kuşlar, bitkiler ve böcekler. Flamingo ile turna kuşlara, geven ile çoban yastığı bitkilere, kara çekirge ile karınca böceklere örnektir.” Kısmi puan: Ölçüt ve grup adlarını veren cümle 3 puan, örnekleri doğru gruplayan cümle 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Göl çevresindeki canlılar türlerine göre üç grupta incelenebilir: kuşlar, bitkiler ve böcekler. Flamingo ile turna kuşlara, geven ile çoban yastığı bitkilere, kara çekirge ile karınca böceklere örnektir.”",
+      "kismi": "Ölçüt ve grup adlarını veren cümle 3 puan, örnekleri doğru gruplayan cümle 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ölçüt: atığın yapıldığı malzeme · Reçel kavanozu cam grubuna taşınmalı; b) Atıklar yapıldıkları malzemeye göre üç gruba ayrılır... (her grup örnekleriyle)",
-   "puanlama_anahtari": {
-    "tam": "a'da ölçüt ve doğru düzeltme, b'de grup sayısı, ölçüt ve örnekleri içeren paragraf: 12 puan.",
-    "kismi": "a'da yalnız hatalı öge 3; b'de örneksiz paragraf 3.",
-    "sifir": "Tablo yorumlanmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: Ezgi'nin atık tablosu (kâğıt, plastik, cam); kâğıt sütunundaki \"reçel kavanozu\" öğretmen tarafından işaretlenmiş.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y10_OYSS_01",
    "ogrenme_ciktisi": "T.Y.7.10. Yazısında sınıflandırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · sınıflandırma",
    "no": 1,
-   "gorsel": "gorseller/T7_Y10_OYSS_01.png"
+   "gorsel": "gorseller/T7_Y10_OYSS_01_v2.png",
+   "gorsel_islev": "Canlıların gruplara dağılımı yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,33 +100,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Elif sporları şöyle sınıflandırdı: Takım sporları: futbol, voleybol, basketbol. Bireysel sporlar: yüzme, tenis, okçuluk. Su sporları: yüzme, kürek.\"",
+   "kok": "Berna, okul gazetesine yazacağı “Kapılar” yazısının planını göstermiş; arkadaşı Kuzey de plan için bir uyarı yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sınıflandırmadaki iki sorunu yazınız.",
-     "beklenen": "Karışık ölçüt; yüzme iki grupta",
-     "puan": 6
+     "kok": "<b>Kuzey’in uyarısının yerinde olup olmadığını, plandan bir örnekle gerekçelendirerek yazınız.</b>",
+     "beklenen": "Yerindedir. İlk iki grup kapının açılış biçimine, üçüncü grup rengine göredir; ölçüt karışmıştır. Örnek: Mavi bir sürgülü kapı hem ikinci hem üçüncü gruba girer. Kısmi puan: “Yerindedir.” deyip örnek vermeyen cevap 2 puan, ölçütün karıştığını açıklayan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yerindedir. İlk iki grup kapının açılış biçimine, üçüncü grup rengine göredir; ölçüt karışmıştır. Örnek: Mavi bir sürgülü kapı hem ikinci hem üçüncü gruba girer.",
+      "kismi": "“Yerindedir.” deyip örnek vermeyen cevap 2 puan, ölçütün karıştığını açıklayan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tek ölçüte göre yeniden sınıflandırınız.",
-     "beklenen": "Takım / bireysel",
-     "puan": 6
+     "kok": "<b>Planı tek ölçüte göre düzelterek üç grup adı yazınız ve gruplardan birini bir cümleyle açıklayınız.</b>",
+     "beklenen": "Örnek (açılış biçimine göre): kanatlı, sürgülü, döner kapılar. “Döner kapılar, bir eksen çevresinde dönerek içeri soğuk hava girmesini önler.” Kısmi puan: Aynı ölçüte göre yazılan her grup 1 puan, uygun açıklama 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek (açılış biçimine göre): kanatlı, sürgülü, döner kapılar. “Döner kapılar, bir eksen çevresinde dönerek içeri soğuk hava girmesini önler.”",
+      "kismi": "Aynı ölçüte göre yazılan her grup 1 puan, uygun açıklama 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Karışık ölçüt; yüzme iki grupta; b) Takım / bireysel",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Sorun belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_Y10_OYSS_03",
    "ogrenme_ciktisi": "T.Y.7.10. Yazısında sınıflandırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · sınıflandırma",
-   "no": 3
+   "no": 3,
+   "gorsel_islev": "Plan ve uyarı yalnız yazışmadadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_Y10_OYSS_03_v2.png",
+   "cizim": {
+    "tur": "mesaj",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
@@ -129,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen kulübü, okul bahçesindeki ağaçları türlerine göre sayıp daire grafiğe dökmüştür. Çam ve ladin iğne yapraklı; çınar ve akasya geniş yapraklı ağaçlardır.",
+   "kok": "Bir yayla evinin kilerindeki kavanozlar sayılmış, sonuçlar grafikle gösterilmiştir. Kilerde yalnız turşu, reçel, salça ve kurutulmuş meyve vardır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki ağaç türlerini çoktan aza doğru sıralayınız.",
-     "beklenen": "Çam, çınar, akasya, ladin",
-     "puan": 5
+     "kok": "<b>Kavanozları tatlarına göre tatlı ve tuzlu olmak üzere iki gruba ayırarak her gruptaki kavanoz sayısını yazınız.</b>",
+     "beklenen": "Tatlı: reçel 18 + kurutulmuş meyve 6 = 24 kavanoz. Tuzlu: turşu 14 + salça 10 = 24 kavanoz. Kısmi puan: Grupları doğru kuran cevap 3 puan, her doğru toplam 1 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Tatlı: reçel 18 + kurutulmuş meyve 6 = 24 kavanoz. Tuzlu: turşu 14 + salça 10 = 24 kavanoz.",
+      "kismi": "Grupları doğru kuran cevap 3 puan, her doğru toplam 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ağaçları yaprak biçimine göre iki gruba ayırarak grafiği bir sınıflandırma cümlesine dönüştürünüz.",
-     "beklenen": "Bahçedeki ağaçlar yaprak biçimine göre ikiye ayrılır: iğne yapraklılar (çam, ladin: %50) ve geniş yapraklılar (çınar, akasya: %50); iki grup eşittir.",
-     "puan": 6
+     "kok": "<b>Grafiği ve kurduğunuz grupları kullanarak kileri anlatan iki cümlelik bir sınıflandırma metni yazınız.</b>",
+     "beklenen": "Örnek: “Kilerdeki kavanozlar tatlarına göre tatlılar ve tuzlular diye ikiye ayrılır. İki grupta da 24’er kavanoz bulunur; tatlıların çoğunu reçel, tuzluların çoğunu turşu oluşturur.” Kısmi puan: Ölçüt ve grupları söyleyen cümle 3 puan, sayısal bilgiyi doğru kullanan cümle 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kilerdeki kavanozlar tatlarına göre tatlılar ve tuzlular diye ikiye ayrılır. İki grupta da 24’er kavanoz bulunur; tatlıların çoğunu reçel, tuzluların çoğunu turşu oluşturur.”",
+      "kismi": "Ölçüt ve grupları söyleyen cümle 3 puan, sayısal bilgiyi doğru kullanan cümle 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Çam, çınar, akasya, ladin; b) Bahçedeki ağaçlar yaprak biçimine göre ikiye ayrılır: iğne yapraklılar (çam, ladin: %50) ve geniş yapraklılar (çınar, akasya: %50); iki grup eşittir.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru sıra, b'de ölçüt, iki grup, örnekler ve oranlar: 11 puan.",
-    "kismi": "a 5; b'de oransız sınıflandırma 3.",
-    "sifir": "Grafik okunmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Daire grafik, lejantlı: okul bahçesindeki ağaçlar çam %35, çınar %30, akasya %20, ladin %15.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y10_OYSS_04",
    "ogrenme_ciktisi": "T.Y.7.10. Yazısında sınıflandırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · sınıflandırma",
    "no": 4,
-   "gorsel": "gorseller/T7_Y10_OYSS_04.png"
+   "gorsel": "gorseller/T7_Y10_OYSS_04_v2.png",
+   "gorsel_islev": "Kavanoz sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +192,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çevrenizdeki taşıtları, besinleri ya da oyunları konu alan bir sınıflandırma yazısı yazınız. Yazınızda tek ve açık bir ölçüt belirleyiniz, en az üç grup oluşturunuz ve her gruba en az iki örnek veriniz. Sınıflandırma ifadeleri kullanınız ve yazınızın altına sınıflandırmanızı bir ağaç diyagramıyla gösteriniz. Yazınız en az 8 cümle olsun.",
+   "kok": "Bir gün boyunca duyduğunuz sesleri konu alan bir sınıflandırma yazısı yazınız. <b>Seslerinizi tek ve açık bir ölçüte göre en az üç gruba ayırınız, her gruba en az iki örnek veriniz.</b> Yazınız en az 8 cümle olsun; yazının altına sınıflandırmanızı gösteren bir ağaç şeması çiziniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Tek ölçüte dayalı, en az üç gruplu, örnekli en az 8 cümlelik sınıflandırma yazısı ve ağaç diyagramı.",
+   "beklenen": "Tek ölçüt (ör. sesin kaynağı: insan, doğa, makine); örtüşmeyen en az üç grup; her grupta iki örnek; “-e göre … ayrılır, ilk grupta…” gibi ifadeler; yazıyla uyuşan şema. Örnek: “Duyduğum sesler kaynağına göre üçe ayrılıyor: insandan, doğadan ve makinelerden gelenler.”",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Tek ve açık ölçüt 8; en az üç grup 9; her gruba iki örnek 9; sınıflandırma ifadeleri 6; ağaç diyagramı 8; en az 8 cümle 5; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Tek ve açık ölçüt (8), en az üç grup (9), her gruba iki örnek (9), sınıflandırma ifadeleri (6), ağaç şeması (8), en az 8 cümle (5), yazım ve noktalama (8): 53 puan.",
+    "kismi": "Ölçüt karışmışsa ilk ölçütten 3 puan; her doğru grup 3 puan, her doğru örnek 1,5 puan; yazıyla uyuşmayan şema en çok 4 puan; 5–7 cümle 2 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_Y10_OYSS_05",
    "ogrenme_ciktisi": "T.Y.7.10. Yazısında sınıflandırma yapabilme",
    "hafta": "1. Tema · 1-6. hafta · sınıflandırma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

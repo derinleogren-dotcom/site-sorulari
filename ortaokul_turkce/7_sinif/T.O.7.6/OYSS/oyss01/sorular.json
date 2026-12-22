@@ -54,122 +54,137 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Arda, bir haftalık günlük ekran süresini grafiğe işlemiştir.",
+   "kok": "Bir kasabadaki kervansarayın onarımından önceki ve sonraki ziyaretçi sayıları grafikte verilmiştir. Onarım 2023 yılında tamamlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sınırın aşıldığı günleri ve haftalık toplam ekran süresini yazınız.",
-     "beklenen": "Pazartesi, çarşamba, cumartesi; 15 saat",
-     "puan": 6
+     "kok": "<b>Grafiğin ilettiği anlamı, iki sayı kullanarak bir cümleyle yazınız.</b>",
+     "beklenen": "Onarımdan sonra ziyaretçi sayısı büyük ölçüde artmıştır. Örnek: 2022’de 6 bin olan ziyaretçi, 2024’te 31 bine çıkmıştır. Kısmi puan: Artışı yazıp sayı kullanmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Onarımdan sonra ziyaretçi sayısı büyük ölçüde artmıştır. Örnek: 2022’de 6 bin olan ziyaretçi, 2024’te 31 bine çıkmıştır.",
+      "kismi": "Artışı yazıp sayı kullanmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğin iletisini yazıp Arda'ya bir öneri yazınız.",
-     "beklenen": "Ekran süresi düzensiz, bazı günler sınır aşılıyor; aşılan günlere sabit ekran saati koyması vb.",
-     "puan": 6
+     "kok": "<b>Bu grafiğe tek başına bakarak onarımın kasaba halkını mutlu ettiğinin söylenip söylenemeyeceğini açıklayınız.</b>",
+     "beklenen": "Söylenemez. Grafik yalnız ziyaretçi sayısını gösterir; halkın düşüncesi hakkında veri yoktur. Bunun için halka soru sorulması gerekir. Kısmi puan: “Söylenemez.” yazıp nedenini belirtmeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Söylenemez. Grafik yalnız ziyaretçi sayısını gösterir; halkın düşüncesi hakkında veri yoktur. Bunun için halka soru sorulması gerekir.",
+      "kismi": "“Söylenemez.” yazıp nedenini belirtmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Pazartesi, çarşamba, cumartesi; 15 saat; b) Ekran süresi düzensiz, bazı günler sınır aşılıyor; aşılan günlere sabit ekran saati koyması vb.",
-   "puanlama_anahtari": {
-    "tam": "a'da üç gün ve 15 saat, b'de grafiğe dayalı ileti ve öneri: 12 puan.",
-    "kismi": "a'da günler ya da toplam doğru 3; b'de yalnız öneri 3.",
-    "sifir": "Grafik okunmamış."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: Arda'nın bir haftalık günlük ekran süresi, 2 saatlik sınır çizgisiyle.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_O6_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.6. Görselle iletilen anlamı belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · görselle iletilen anlam",
    "no": 2,
-   "gorsel": "gorseller/T7_O6_OYSS_02.png"
+   "gorsel": "gorseller/T7_O6_OYSS_02_v2.png",
+   "gorsel_islev": "Ziyaretçi sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "afis",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesinin karikatür köşesinde Emre'nin bir gününü anlatan bu çizim yayımlanmıştır.",
+   "kok": "Bir buluş şenliğinin afişinde, sözlerden önce bu çizim dikkati çekmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Karikatürdeki kutuların ve Emre'nin hâlinin neyi simgelediğini yazınız.",
-     "beklenen": "Kutular: üstlenilen işler/sorumluluklar · Emre: her şeye evet demenin yükü",
-     "puan": 6
+     "kok": "<b>Çizimde birleştirilen iki nesneyi ve her birinin neyi simgelediğini yazınız.</b>",
+     "beklenen": "Ampul: fikir, buluş, düşünce. Filiz: büyüme, gelişme, doğa ya da yeni başlangıç. Kısmi puan: Her nesne 1, her uygun simge anlamı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ampul: fikir, buluş, düşünce. Filiz: büyüme, gelişme, doğa ya da yeni başlangıç.",
+      "kismi": "Her nesne 1, her uygun simge anlamı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Emre'nin konuşma balonu için bir söz yazınız.",
-     "beklenen": "İletiye uygun söz",
-     "puan": 6
+     "kok": "<b>Çizimin iletisini yansıtan, en çok altı sözcüklük bir afiş sözü yazınız ve sözünüzün çizimle bağını açıklayınız.</b>",
+     "beklenen": "Örnek: “Her büyük buluş küçük bir filizdir.” Ampuldeki fikir, saksıdaki filiz gibi bakım gördükçe büyür. Kısmi puan: Uygun söz 3, çizimle bağını açıklama 3 puandır; altı sözcüğü aşan söz 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Her büyük buluş küçük bir filizdir.” Ampuldeki fikir, saksıdaki filiz gibi bakım gördükçe büyür.",
+      "kismi": "Uygun söz 3, çizimle bağını açıklama 3 puandır; altı sözcüğü aşan söz 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kutular: üstlenilen işler/sorumluluklar · Emre: her şeye evet demenin yükü; b) İletiye uygun söz",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Simge yorumlanmamış."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sırtında üst üste kutularla eğilmiş, terli Emre; arkadaşları ona yeni kutular uzatıyor; boş konuşma balonu.",
+    "tur": "afis",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_O6_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.6. Görselle iletilen anlamı belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · görselle iletilen anlam",
    "no": 3,
-   "gorsel": "gorseller/T7_O6_V08.png"
+   "gorsel": "gorseller/T7_O6_OYSS_03_v2.png",
+   "gorsel_islev": "Birleştirilen nesneler yalnız afiştedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir fotoğraf sergisinde aynı sokağın eski yıllardaki (1. kare) ve bugünkü (2. kare) hâli yan yana konmuştur.",
+   "kok": "İki müze, aynı arkeolojik kazıyı tanıtmak için farklı fotoğraflar seçmiştir. Fotoğrafların içeriği kartlarda betimlenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki kare arasındaki değişen ve değişmeyen ögeleri yazınız.",
-     "beklenen": "Değişen: ev, yol, araç · Değişmeyen: çınar",
-     "puan": 5
+     "kok": "<b>Her fotoğrafın ziyaretçide uyandırmak istediği duyguyu yazınız.</b>",
+     "beklenen": "A Müzesi: hayranlık, görkem. B Müzesi: merak, emek duygusu ya da keşfetme heyecanı. Kısmi puan: İki duygudan yalnız birini doğru yazan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "A Müzesi: hayranlık, görkem. B Müzesi: merak, emek duygusu ya da keşfetme heyecanı.",
+      "kismi": "İki duygudan yalnız birini doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Çınar ağacının bu görselde neyi simgeliyor olabileceğini yazınız.",
-     "beklenen": "Örnek: Değişen zamana rağmen süren köklü değerleri/hatıraları",
-     "puan": 6
+     "kok": "<b>Çocuklara yönelik bir kazı atölyesi için hangi fotoğrafın seçilmesi gerektiğini iki ayrıntıyla gerekçelendiriniz.</b>",
+     "beklenen": "B Müzesinin fotoğrafı. İnsan eli, fırça ve yarısı toprakta kalmış çanak, çocuğa kendisinin de yapabileceği bir keşfi gösterir. A’daki kapalı vitrin yalnız uzaktan bakmaya yöneliktir. Kısmi puan: Seçimi doğru yapıp tek ayrıntı kullanan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "B Müzesinin fotoğrafı. İnsan eli, fırça ve yarısı toprakta kalmış çanak, çocuğa kendisinin de yapabileceği bir keşfi gösterir. A’daki kapalı vitrin yalnız uzaktan bakmaya yöneliktir.",
+      "kismi": "Seçimi doğru yapıp tek ayrıntı kullanan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Değişen: ev, yol, araç · Değişmeyen: çınar; b) Örnek: Değişen zamana rağmen süren köklü değerleri/hatıraları",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Değişim belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Aynı sokak iki kare: eskiden ahşap ev, taş yol, eskici arabası; bugün apartman, asfalt, kamyonet; iki karede aynı çınar.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_O6_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.6. Görselle iletilen anlamı belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · görselle iletilen anlam",
    "no": 4,
-   "gorsel": "gorseller/T7_O6_V11.png"
+   "gorsel": "gorseller/T7_O6_OYSS_04_v2.png",
+   "gorsel_islev": "Fotoğrafların betimlemeleri yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,24 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda \"Ekran Süresini Azaltalım\" kampanyası için bir afiş tasarlayacağınızı düşününüz. Afişinizde kullanacağınız görseli (kişiler, nesneler, renkler, simgeler) ayrıntılı olarak betimleyiniz ve her ögenin hangi anlamı iletmek için seçildiğini açıklayınız. Afişe yazacağınız kısa sloganı da ekleyiniz ve slogan ile görsel arasındaki ilişkiyi belirtiniz. Yazınız en az 8 cümle olsun.",
+   "kok": "Kasabanızdaki son gazete bayisinin kapanmasını konu alan, söz kullanılmayan bir karikatür çizeceksiniz. <b>Çizeceğiniz karikatürü ayrıntılı biçimde betimleyen ve nasıl anlaşılmasını istediğinizi açıklayan bir yazı yazınız.</b> Yazınızda en az üç çizim ögesini (kişi, nesne, renk, ışık, boyut, yüz ifadesi) neden seçtiğinizi ve karikatürün iletisini belirtiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ögeleri ve anlamları açıklanmış bir afiş görseli, slogan ve ikisi arasındaki ilişki (en az 8 cümle).",
+   "beklenen": "Sözsüz bir sahnenin göz önünde canlanacak biçimde betimlenmesi; en az üç ögenin her birine yüklenen anlam (ör. sönen tabela ışığı kapanışı, yere uzanan gölge geçmişi, dev telefon ekranı değişen alışkanlığı simgeler); bütün ögelerle uyumlu, tek cümlelik bir ileti. Puanlama: betimleme 14, üç ögenin gerekçesi 18, ileti ve ögelerle uyumu 12, düzen ile yazım ve noktalama 9 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Görselin ayrıntılı betimlenmesi 12; en az üç ögenin anlamının açıklanması (her biri 6) 18; slogan 6; slogan-görsel ilişkisi 6; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Gerekçesi açıklanan her öge 6 puandır; öge yalnız adıyla yazılmışsa 2 puan verilir. İleti yazılmış ama ögelerle bağı kurulmamışsa o ölçütten 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 120,
    "kod": "T7_O6_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.6. Görselle iletilen anlamı belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · görselle iletilen anlam",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "",
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

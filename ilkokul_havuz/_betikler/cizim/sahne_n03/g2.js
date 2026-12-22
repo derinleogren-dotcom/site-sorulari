@@ -1,0 +1,16 @@
+const B=require('./b.js');const{X,Q,R,kisi,nokta,YET,YAS,kon,G,parcalar}=B;const L={};
+const tk=(q,yer)=>q;
+L.g2=()=>{let q=R(0,0,1500,1100,'#fff');
+q+=kisi({x:180,y:330,s:.8,...YAS,durus:'uzunOtur',yon:1,eg:28,yakin:{hedef:[330,290]},uzak:{hedef:[345,285]},yuz:'aci',stil:'topuz',gozluk:1});
+q+=kisi({x:560,y:330,s:.8,...YAS,durus:'uzunOtur',yon:1,eg:18,diz:[[60,-60],[70,-70]],ayak:[[130,0],[120,0]],yakin:{hedef:[655,300]},uzak:{hedef:[665,300]},yuz:'aci'});
+const a={x:900,y:330,s:.8,durus:'bagdas',yuz:'aci'};q+=kisi({...a,sol:{hedef:[890,290]},sag:{hedef:[850,250],el:'kavra',aci:60,dirsek:'asagi'}});
+const b={x:1200,y:330,s:.8,durus:'dizOn',yuz:'aci'};q+=kisi(b);
+q+=kisi({x:150,y:720,s:.8,yuz:'aglayan',sol:{hedef:[132,440],el:'avuc',aci:180,dirsek:'asagi'},sag:{hedef:[168,440],el:'avuc',aci:180,dirsek:'asagi'}});
+q+=kisi({x:500,y:720,s:.8,durus:'uzunOtur',yon:1,yuz:'aci',yakin:{hedef:[560,660],el:'kavra'},uzak:{hedef:[570,660]}});
+q+=kisi({x:820,y:720,s:.7,durus:'diz',...YET,yon:-1,yakin:{hedef:[700,560],el:'tut'}});
+q+=kisi({x:1050,y:720,s:.7,durus:'bukul',yon:1,meslek:'polis'});q+=kisi({x:1300,y:720,s:.7,durus:'comel',yon:1,yuz:'aglayan',yakin:{hedef:[1340,560]}});
+q+=kisi({x:320,y:1080,s:.7,durus:'yat',yon:1,...YET,goz:'kapa',stil:'uzun',palto:'#5FA552'});
+q+=kon({x:680,y:1080,s:.6,...YET,durus:'otur',otur:126});q+=kon({x:900,y:1080,s:.6,govde:'yan',yon:1},1);q+=kon({x:1080,y:1080,s:.6,yon:-1,govde:'yan'},-1);
+q+=kisi({x:1250,y:1080,s:.6,yuz:'mutlu',durus:'otur',otur:20});
+return[1500,1100,q]};
+Q.baski(L,'/tmp/w/ciz/n03/dn');

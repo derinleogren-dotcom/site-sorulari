@@ -5,74 +5,106 @@
  "no": "19",
  "kazanim": "Ölçülebilir özelliklerini kullanarak maddeyi tanımlar.",
  "baslik": "Madde Nedir?",
- "sure": "1 ders saati",
- "bicim": "deney",
+ "sure": "2 ders saati",
+ "bicim": "grup",
+ "etk_sinifi": "E2",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
     "ikon": "deney",
-    "yonerge": "Çubuğun iki ucuna birer balon asıldı. Biri şişirilince çubuk resimdeki gibi eğildi. Bu deney hava hakkında ne gösterir?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V01.png",
-    "gyuk": 30,
-    "satir": 2,
-    "cevap": "Şişirilmiş balon daha ağır geldi. Havanın da kütlesi vardır."
+    "yonerge": "Havayla iki deney yap. Resimlere bakarak kur, ne gördüğünü ve ne anladığını yaz.",
+    "rozet": "Grup",
+    "gyuk": 44,
+    "gsutun": 50,
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V01.png",
+      "etiket": "1. Eş iki balondan biri şişirildi."
+     },
+     {
+      "yol": "gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V02.png",
+      "etiket": "2. Dibinde kâğıt olan bardak suya batırıldı."
+     }
+    ],
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Deney",
+       "Ne gördüm?",
+       "Hava hakkında ne anladım?"
+      ],
+      "satir_yuk": 16,
+      "satirlar": [
+       [
+        "1",
+        {
+         "cevap": "Şişirilen balonun tarafı aşağı indi."
+        },
+        {
+         "cevap": "Havanın kütlesi var."
+        }
+       ],
+       [
+        "2",
+        {
+         "cevap": "Kâğıt ıslanmadı."
+        },
+        {
+         "cevap": "Hava bardakta yer kaplıyor, suyu içeri almıyor."
+        }
+       ]
+      ]
+     }
+    ]
    },
    {
     "tip": "gorsel",
-    "ikon": "deney",
-    "yonerge": "Dibine kâğıt sıkıştırılmış bardak ters çevrilip suya bastırıldı. Kâğıt ıslanmadı. Neden?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V02.png",
-    "gyuk": 30,
-    "satir": 2,
-    "cevap": "Bardaktaki hava yer kapladığı için su içeri giremedi. Havanın da hacmi vardır."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Kütlesi olan ve yer kaplayan her şey maddedir. Kartlardan hangileri maddedir? Harflerini doğru kutuya yaz.",
-    "gyuk": 22,
+    "ikon": "gozle",
+    "yonerge": "Altı varlığı incele. Her satıra “evet” ya da “hayır” yaz.",
+    "gyuk": 28,
     "gsutun": 16.6,
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V03.png",
       "kirp": [
-       0,
-       0,
+       0.0,
+       0.0,
        0.3333,
        0.5
       ],
-      "etiket": "A"
+      "etiket": "Kitap"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V03.png",
       "kirp": [
        0.3333,
-       0,
+       0.0,
        0.6667,
        0.5
       ],
-      "etiket": "B"
+      "etiket": "Su"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V03.png",
       "kirp": [
        0.6667,
-       0,
-       1,
+       0.0,
+       1.0,
        0.5
       ],
-      "etiket": "C"
+      "etiket": "Balondaki hava"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V03.png",
       "kirp": [
-       0,
+       0.0,
        0.5,
        0.3333,
-       1
+       1.0
       ],
-      "etiket": "D"
+      "etiket": "Gölge"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V03.png",
@@ -80,110 +112,139 @@
        0.3333,
        0.5,
        0.6667,
-       1
+       1.0
       ],
-      "etiket": "E"
+      "etiket": "Işık"
      },
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V03.png",
       "kirp": [
        0.6667,
        0.5,
-       1,
-       1
+       1.0,
+       1.0
       ],
-      "etiket": "F"
+      "etiket": "Taş"
      }
     ],
-    "alt": [
-     {
-      "tip": "siniflandir",
-      "gruplar": [
-       {
-        "ad": "Maddedir",
-        "cevap": "A, B, C, F"
-       },
-       {
-        "ad": "Madde değildir",
-        "cevap": "D, E"
-       }
-      ],
-      "yuk": 10
-     }
-    ],
-    "cevap": "Madde: A kitap, B su, C balon (ve içindeki hava), F taş · Madde değil: D topun gölgesi, E fenerin ışığı (kütlesi yok, yer kaplamaz)"
-   }
-  ],
-  [
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Tabloda bazı cisimlerin kütleleri (sarı küp) ve hacimleri (mavi küp) var. Tabloyu incele ve soruları cevapla.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V07.png",
-    "gyuk": 36,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "Kütlesi en büyük",
-       "Hacmi en büyük",
-       "Kütlesi büyük ama hacmi küçük olan"
+       "",
+       "Kitap",
+       "Su",
+       "Hava",
+       "Gölge",
+       "Işık",
+       "Taş"
       ],
-      "satir_yuk": 10,
+      "satir_yuk": 12,
       "satirlar": [
        [
+        "Kütlesi var mı?",
         {
-         "cevap": "Taş (6)"
+         "cevap": "Evet"
         },
         {
-         "cevap": "Top (7)"
+         "cevap": "Evet"
         },
         {
-         "cevap": "Taş"
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Evet"
+        }
+       ],
+       [
+        "Yer kaplar mı?",
+        {
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Hayır"
+        },
+        {
+         "cevap": "Evet"
         }
        ]
       ]
      }
     ],
-    "cevap": "Kütlesi en büyük taş (6), hacmi en büyük top (7); taşın kütlesi büyük, hacmi küçük."
-   },
+    "cevap": "Kitap, su, hava ve taş: iki soruya da evet. Gölge ve ışık: iki soruya da hayır."
+   }
+  ],
+  [
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "İki öğrenci kalemin boyunu ölçüyor. Hangisi doğru ölçüyor? Neden?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V06.png",
-    "gyuk": 22,
-    "satir": 3,
-    "cevap": "Birincisi. Ölçüme cetvelin sıfır çizgisinden (başından) başlanmalıdır."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
+    "tip": "yazi",
     "ikon": "dusun",
-    "yonerge": "Ayşe balonu şişiriyor. Balon büyüdükçe hangi ölçülebilir özelliği artıyor?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V08.png",
-    "gyuk": 22,
-    "satir": 3,
-    "cevap": "Hacmi (kapladığı yer) artıyor; içine giren hava kadar kütlesi de artar."
+    "yonerge": "Kitap, su, hava ve taş birer <b>madde</b>; gölge ve ışık madde değil. Tablondan yararlanıp maddeyi tanımla.",
+    "satir": 2,
+    "cevap": "Kütlesi olan ve yer kaplayan (hacmi olan) her şey maddedir."
+   },
+   {
+    "tip": "tablo",
+    "ikon": "dusun",
+    "yonerge": "Tanımını iki yeni varlıkta sına. Kararının nedenini yaz.",
+    "satir_yuk": 14,
+    "baslik": [
+     "Varlık",
+     "Madde mi?",
+     "Nedeni"
+    ],
+    "satirlar": [
+     [
+      "Şişedeki kolonya",
+      {
+       "cevap": "Evet"
+      },
+      {
+       "cevap": "Kütlesi var, şişede yer kaplıyor."
+      }
+     ],
+     [
+      "Radyodan gelen ses",
+      {
+       "cevap": "Hayır"
+      },
+      {
+       "cevap": "Kütlesi yok, yer kaplamaz."
+      }
+     ]
+    ]
    },
    {
     "tip": "gorsel",
-    "ikon": "grup",
+    "ikon": "deney",
+    "yonerge": "Maddenin kimlik kartını hazırla! Bir cisim seç; ölçülerini bul, kartı doldur.",
     "rozet": "Grup",
-    "yonerge": "Maddenin kimlik kartı! Grubunuzla bir meyve ya da cisim seçin. Kütlesini terazide, hacmini taşırma kabında, boyunu cetvelle ölçüp kartı doldurun.",
     "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.2/F.4.4.2.2_V04.png",
-    "gyuk": 26,
+    "gyuk": 42,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "Maddenin adı",
+       "Cismin adı",
        "Kütlesi",
        "Hacmi",
        "Boyu"
       ],
-      "satir_yuk": 11,
+      "satir_yuk": 14,
       "satirlar": [
        [
         {
@@ -203,13 +264,21 @@
      }
     ],
     "cevap": "Ölçümlere göre değişir."
+   },
+   {
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Zeynep de aynı cismi anlattı. Bir başkası cismi bu sözlerden bulabilir mi? Zeynep’in tanımını düzelt.",
+    "balon": "Zeynep: “Çok güzel, kırmızı ve hafif bir şey.”",
+    "satir": 2,
+    "cevap": "Bulamaz; güzel ve hafif kişiden kişiye değişir. Örnek: Kütlesi 3 birim küp, hacmi 4 çentik, boyu 8 cm olan kırmızı bir elma."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Maddenin kütlesi olan ve yer kaplayan her şey olduğunu biliyorum.",
-  "Havanın da madde olduğunu deneyle gösterebiliyorum.",
-  "Bir maddeyi ölçülebilir özellikleriyle tanımlayabiliyorum."
+  "Havanın madde olduğunu deneyle gösterebiliyorum.",
+  "Maddeyi kendi cümlemle tanımlayabiliyorum.",
+  "Bir cismi ölçülebilir özellikleriyle anlatabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci kütle ve hacim gibi ölçülebilir özellikleri kullanarak maddeyi “kütlesi olan ve yer kaplayan her şey” olarak tanımlar.",
@@ -220,15 +289,39 @@
    "Meyve ya da küçük cisimler"
   ],
   "uygulama": [
-   "“Hava bir madde midir? Görmüyoruz ama...” diye merak uyandırın.",
-   "1-2. görevleri sınıfta gerçekten yapın.",
-   "3. görevde gölge ve ışığın kütlesi olmadığını, yer kaplamadığını tartışın.",
-   "7. görevde 4-5 kişilik gruplar ölçüm yapsın; kartları panoya asın."
+   "“Hava bir madde mi? Onu göremiyoruz ama…” diye merak uyandırın. Tanımı 3. göreve kadar söylemeyin.",
+   "1. görevde önce iki sönük balonla çubuğu dengeleyin, sonra birini iyice şişirin. Bardağı dik tutarak batırın.",
+   "2. görevde gölge ve ışık için “Tartabilir misin? Kutuya doldurabilir misin?” diye sorun.",
+   "3. görevde eksik tanımları arkadaşları tamamlasın.",
+   "4. görevde karar tanıma dayansın.",
+   "5. görevde hacim, ölçü kabındaki suyun yükselmesiyle ölçülür."
   ],
   "farklilastirma": {
    "destek": "Öğrenci önce bir nesneyi eline alıp “Ağırlığı var mı? Yer kaplıyor mu?” sorularıyla madde olup olmadığına karar versin.",
    "zengin": "Öğrenci aynı hacimli iki farklı maddenin kütlelerini ölçüp farkı açıklasın."
   },
-  "olcme": "Öğrenci havayı madde sayıyor mu? Gölge ve ışığı madde sanıyor mu? Ölçüm araçlarını doğru kullanıyor mu?"
+  "olcme": "Öğrenci tanımında kütle ve hacmi (yer kaplama) birlikte kullanıyor mu? Tanımını yeni varlıklarda doğru uyguluyor mu? Bir cismi ölçülerle anlatıyor mu?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Hava madde değildir, çünkü görünmez.",
+    "soru": "Şişirilen balonun olduğu taraf neden aşağı indi?"
+   },
+   {
+    "yanilgi": "Gördüğümüz her şey maddedir.",
+    "soru": "Gölgeni teraziye koyabilir misin?"
+   }
+  ],
+  "kabul": [
+   "Tanımda “hacim” yerine “yer kaplama”, “kütle” yerine “terazide tartılabilme”.",
+   "5. görevde gram ve mililitreyle verilen ölçüler."
+  ],
+  "cevaplar": [
+   "1: Şişirilen balonun tarafı aşağı indi. / Havanın kütlesi var. · 2: Kâğıt ıslanmadı. / Hava bardakta yer kaplıyor, suyu içeri almıyor.",
+   "Kitap, su, hava ve taş: iki soruya da evet. Gölge ve ışık: iki soruya da hayır.",
+   "Kütlesi olan ve yer kaplayan (hacmi olan) her şey maddedir.",
+   "Şişedeki kolonya: Evet / Kütlesi var, şişede yer kaplıyor. · Radyodan gelen ses: Hayır / Kütlesi yok, yer kaplamaz.",
+   "Ölçümlere göre değişir.",
+   "Bulamaz. Örnek: Kütlesi 3 birim küp, hacmi 4 çentik, boyu 8 cm olan kırmızı bir elma."
+  ]
  }
 }
