@@ -313,3 +313,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - Basım ve biçim denetimi: `_guncelleme/etkinlik.py`; yazım kuralları: `_guncelleme/BRIEF_ETKINLIK.md`.
 - Cevaplar yazanlarca kontrol edildi, 18 etkinlik ayrıca baştan sona okundu; bağımsız kör çözüm yapılmadı.
 - 5. sınıf 40, 6. sınıf 59 kazanıma da birer etkinlik yazıldı (toplam 225); bunların 6 tanesi baştan sona okundu.
+- Mert'in kararıyla görseller karma üretiliyor: 75 insansız sahne elle SVG çizildi (`cizimler/`, kurallar `_guncelleme/BRIEF_CIZIM.md`), insanlı 571 sahne Gemini/ChatGPT'den bekleniyor.
