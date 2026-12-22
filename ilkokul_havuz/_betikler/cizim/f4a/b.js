@@ -17,10 +17,10 @@ const lamba=(yan)=>'';
 h.calis('',()=>({
 'F.4.1.2.1':{
 O07:(()=>{const e=EL(600,240,270,185);let s=ln(e.yol(0,360)+'Z',4,'#5b6b8a')+gunes(600,240,58);[45,90,135,225,270,315].forEach(t=>{const[x,y]=e.p(t);s+=uc(x,y,e.yon(t),19,'#2F6BA3')});
- s+=dn(330,240,62,20,180)+dn(870,240,62,20,0)+etk(150,240,'1 Ocak',36,'#FCE9B8')+etk(1080,240,'1 Temmuz',36,'#FCE9B8');return[1220,480,s]})(),
+ s+=dn(330,240,62,20,0)+dn(870,240,62,20,180)+etk(150,240,'1 Ocak',36,'#FCE9B8')+etk(1080,240,'1 Temmuz',36,'#FCE9B8');return[1220,480,s]})(),
 O09:tablo({tem:'klip',bas:['Gezegen','Bir dönme (yaklaşık)','Bir dolanma (yaklaşık)'],w:[270,240,270],s:33,rh:112,hf:'#CFE3F5',sat:[[i(gz['Dünya'],'Dünya',1),'24 saat','365 gün'],[i(gz.Mars,'Mars',1),'25 saat','687 gün']]}),
 O12:kam(4,[105,15,-75,-165],1080),
-T02:(()=>{const e=EL(470,280,320,200);let s=`<path d="${e.yol(0,360)}Z" fill="none" stroke="#5b6b8a" stroke-width="3" stroke-dasharray="12 10"/>`+gunes(470,280,56)+ln(e.yol(15,154),11,'#C8453B');const[x,y]=e.p(157);s+=uc(x,y,e.yon(157),27,'#C8453B')+dn(790,280,56,20,0)+dn(150,280,56,20,180);
+T02:(()=>{const e=EL(470,280,320,200);let s=`<path d="${e.yol(0,360)}Z" fill="none" stroke="#5b6b8a" stroke-width="3" stroke-dasharray="12 10"/>`+gunes(470,280,56)+ln(e.yol(15,154),11,'#C8453B');const[x,y]=e.p(157);s+=uc(x,y,e.yon(157),27,'#C8453B')+dn(790,280,56,20,180)+dn(150,280,56,20,0);
  s+=T(884,293,'A',44)+T(56,293,'B',44);return[940,520,s]})(),
 T16:tablo({ad:'',tem:'kagit',zf:'#E6EDF5',bas:['Hareket','Bir turun süresi'],w:[340,400],s:35,rh:120,hf:'#FBE6A8',sat:[[i(donI(),'Dönme',.95),'yaklaşık 24 saat'],[i(dolI(),'Dolanma',.74),'yaklaşık 365 gün']]}),
 T19:tablo({bas:['Hareket','Nerenin çevresinde','Süresi','Sonucu'],w:[290,220,200,190],s:32,rh:118,hf:'#D9CFEA',sat:[[i(donI(),'Dönme',.9),'kendi ekseni','yaklaşık\n24 saat',{i:R(-74,-34,148,72,'#fff',8,4,'stroke-dasharray="11 8"'),k:1}],[i(dolI(),'Dolanma',.74),'Güneş','yaklaşık\n365 gün','bir yıl']]}),
