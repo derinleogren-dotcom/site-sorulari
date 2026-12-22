@@ -59,41 +59,45 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kütüphane haftası için hazırlanan \"Dünden Bugüne Okumak\" afişinde iki okuma aracı yan yana tanıtılmıştır.",
+   "kok": "Bir balıkçı barınağında sabahın erken saatinde çekilen bu kare, bir öyküye başlangıç olacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Afişteki bilgilerden yararlanarak kil tablet ile e-kitap okuyucuyu karşılaştıran bir cümle yazınız.",
-     "beklenen": "Örnek: E-kitap okuyucu, kil tabletten beş kat daha hafiftir ve binlerce kitap saklayabilir. (\"-den daha\", \"kadar\" gibi karşılaştırma yapısı ve afişten bir veri)",
-     "puan": 6
+     "kok": "<b>Gece havanın nasıl olduğunu, karedeki iki ayrıntıya dayanarak çıkarınız.</b>",
+     "beklenen": "Gece fırtına olmuştur. Ayrıntılar: ters dönmüş kayık, kıyıya savrulmuş kasalar ve yosunlar, yırtık tente, su birikintileri (ikisi yeterlidir). Kısmi puan: Çıkarım 2 puan, onu destekleyen her ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gece fırtına olmuştur. Ayrıntılar: ters dönmüş kayık, kıyıya savrulmuş kasalar ve yosunlar, yırtık tente, su birikintileri (ikisi yeterlidir).",
+      "kismi": "Çıkarım 2 puan, onu destekleyen her ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Afişe göre e-kitap okuyucunun bir sınırlılığını neden-sonuç ilişkisi kuran bir cümleyle yazınız.",
-     "beklenen": "Örnek: E-kitap okuyucu şarjla çalıştığı için şarjı bittiğinde okunamaz.",
-     "puan": 6
+     "kok": "<b>İhtiyar balıkçının ne hissettiğini ve bunun olası nedenini bir cümleyle yazınız.</b>",
+     "beklenen": "Örnek: “Kendi teknesi sağlam kaldığı için rahatlamış.” Duygu (rahatlama, şükür) ve nedeni (teknesinin zarar görmemesi) birlikte verilmelidir. Kısmi puan: Yalnız duyguyu ya da yalnız nedeni yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kendi teknesi sağlam kaldığı için rahatlamış.” Duygu (rahatlama, şükür) ve nedeni (teknesinin zarar görmemesi) birlikte verilmelidir.",
+      "kismi": "Yalnız duyguyu ya da yalnız nedeni yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: E-kitap okuyucu, kil tabletten beş kat daha hafiftir ve binlerce kitap saklayabilir. (\"-den daha\", \"kadar\" gibi karşılaştırma yapısı ve afişten bir veri); b) Örnek: E-kitap okuyucu şarjla çalıştığı için şarjı bittiğinde okunamaz.",
-   "puanlama_anahtari": {
-    "tam": "a) Afişten veri içeren doğru karşılaştırma cümlesi; b) şarj sınırlılığını \"-dığı için, -den, çünkü\" gibi neden bildiren yapıyla anlatan cümle: 12 puan.",
-    "kismi": "a) Veri içermeyen ama karşılaştırma yapısı doğru cümle 3 puan, tam doğru 6 puan; b) Sınırlılık doğru ama neden-sonuç yapısı yoksa 3 puan, tam doğru 6 puan.",
-    "sifir": "Yanıt yok ya da karşılaştırma/neden-sonuç kurulmamış."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "metin kartı",
-    "tarif": "Metin kartları: kütüphane haftası afişi — kil tablet ile e-kitap okuyucunun ağırlık, kapasite, dayanıklılık ve enerji özellikleri.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py",
-    "kaynak": "gorseller/T8_3_25_OYSS_02.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_25_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.25. Okudukları ile ilgili çıkarımlarda bulunur.",
    "hafta": "2. Tema · cümlede anlam ilişkileri",
    "no": 2,
-   "gorsel": "gorseller/T8_3_25_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_25_OYSS_02_v2.png",
+   "gorsel_islev": "Gecenin izleri ve balıkçının hâli yalnız karede görülür.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

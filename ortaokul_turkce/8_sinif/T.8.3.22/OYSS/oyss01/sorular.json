@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yerel gazetede, bir köy yolunun ulaşıma kapanmasıyla ilgili haber yayımlanmıştır.",
+   "kok": "Bir semt pazarının akşamki hâli fotoğraflanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haberdeki temel sorunu ve bu sorunun yol açtığı iki sonucu haberden kanıt göstererek yazınız.",
-     "beklenen": "Sorun: Toprak köy yolunun yağmurla çamura dönmesi. Sonuçlar: 18 öğrenci okula gidemiyor; yaşlı hastalar hastaneye ulaşamıyor.",
-     "puan": 6
+     "kok": "<b>Fotoğrafta görülen iki ayrı sorunu, her biri için bir ayrıntı göstererek yazınız.</b>",
+     "beklenen": "Yenebilir ürünlerin israf edilmesi: çöpün yanında sağlam sebze ve meyve yığını. Kaldırımın kapanması: kasaların yolu kapatması, bebek arabalı kişinin geçememesi. Kısmi puan: Her sorun 2, her doğru ayrıntı 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yenebilir ürünlerin israf edilmesi: çöpün yanında sağlam sebze ve meyve yığını. Kaldırımın kapanması: kasaların yolu kapatması, bebek arabalı kişinin geçememesi.",
+      "kismi": "Her sorun 2, her doğru ayrıntı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Biri hemen uygulanabilecek, biri kalıcı olmak üzere iki çözüm öneriniz.",
-     "beklenen": "Hemen: Öğrenciler için dört çeker araçla geçici taşıma. Kalıcı: Yolun asfaltlanması ya da su kanalları açılması.",
-     "puan": 6
+     "kok": "<b>Bu iki sorunu birlikte azaltacak tek bir çözüm öneriniz ve nasıl işleyeceğini açıklayınız.</b>",
+     "beklenen": "Örnek: Pazar kapanınca sağlam ürünler kasalarıyla belirli bir noktada toplanır, gönüllüler bunları aşevine ulaştırır; hem israf azalır hem kaldırım boşalır. Kısmi puan: Yalnız bir sorunu çözen öneri 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Pazar kapanınca sağlam ürünler kasalarıyla belirli bir noktada toplanır, gönüllüler bunları aşevine ulaştırır; hem israf azalır hem kaldırım boşalır.",
+      "kismi": "Yalnız bir sorunu çözen öneri 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sorun: Toprak köy yolunun yağmurla çamura dönmesi. Sonuçlar: 18 öğrenci okula gidemiyor; yaşlı hastalar hastaneye ulaşamıyor.; b) Hemen: Öğrenciler için dört çeker araçla geçici taşıma. Kalıcı: Yolun asfaltlanması ya da su kanalları açılması.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gazete haberi: yağmurlarla çamura dönen köy yolu; okula gidemeyen çocuklar, hastaneye ulaşamayan köylüler.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_22_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.22. Metinde ele alınan sorunlara farklı çözümler üretir.",
    "hafta": "2. Tema · sorun ve çözüm",
    "no": 2,
-   "gorsel": "gorseller/T8_3_22_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_22_OYSS_02_v2.png",
+   "gorsel_islev": "Yanıt için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
