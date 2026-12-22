@@ -32,14 +32,14 @@ def _gorsel(t, no, q, g, islev):
         q["uyaran"] = "görsel"; istem.append(dict(ad=ad + ".png", hedef=f"ortaokul_matematik/{S}_sinif/{kod}/{t}/gorseller/{ad}.png", istem=a[0], etiket=a[1] if len(a) > 1 else []))
         q["gorsel_istem"] = a[0]; return
     kw = a.pop() if a and isinstance(a[-1], dict) and a[-1].get("_kw") else {}; kw = {k: v for k, v in kw.items() if k != "_kw"}
-    s = getattr(cizim, tur)(*a, **kw); ad = f"gorseller/{no:03d}_{tur}.svg"; q["gorsel"] = ad; q["uyaran"] = {"tablo": "tablo", "belge": "belge"}.get(tur, "grafik")
+    s = getattr(cizim, tur)(*a, **kw); ad = f"gorseller/{no:03d}_{tur}.svg"; q["gorsel"] = ad; q["uyaran"] = {"tablo": "tablo", "belge": "belge", **dict.fromkeys(("sutun", "cizgi", "daire", "nokta", "yatay"), "grafik")}.get(tur, "model")
     q["cizim"] = {"tur": q["uyaran"], "tarif": ad, "etiketler": [], "sizdirma": "Cevabı veren işaret yok."}
     if YAZ: os.makedirs(f"{KL}/{t}/gorseller", exist_ok=True); open(f"{KL}/{t}/{ad}", "w").write(s)
 def G(tur, *a, **kw): return (tur, *a, dict(kw, _kw=1)) if kw else (tur, *a)
 def birak(*nos, t="test"):
     for n in nos: karar[t][n] = "birak"
 def _ortak(q, d):
-    q["ogrenme_ciktisi"] = CIKTI; q["duzeltme"] = d; q["surum"] = int(q.get("surum") or 1) + 1
+    q["ogrenme_ciktisi"] = q.get("ogrenme_ciktisi") or CIKTI; q["duzeltme"] = d; q["surum"] = int(q.get("surum") or 1) + 1
 def onar(no, **k):
     q = Q["test"][no]; karar["test"][no] = "onar"; _ortak(q, "onar"); 
     if "g" in k: _gorsel("test", no, q, k.pop("g"), k.pop("islev", ""))
@@ -60,7 +60,7 @@ def yeni(no, kg, zor, man, kok, s, c, ilke, sonuc, g=None, v="True", alan="", ve
     q = Q["test"][no]; karar["test"][no] = "yenile"
     for a in list(q):
         if a not in ("no", "soru_kodu", "ogrenme_ciktisi", "surum", "kaynak", "eski_no", "etiket", "bilesen"): del q[a]
-    _ortak(q, "yenile"); kal = [x for x in ("öncüllü" if man == "öncüllü" else "", "uzun şıklı" if man == "uzun" else "", "grafikli" if g and g[0] in ("sutun", "cizgi", "daire", "nokta") else "görselli" if g else "", "bağlam" if alan else "") if x]
+    _ortak(q, "yenile"); kal = [x for x in ("öncüllü" if man == "öncüllü" else "", "uzun şıklı" if man == "uzun" else "", "grafikli" if g and g[0] in ("sutun", "cizgi", "daire", "nokta", "yatay") else "görselli" if g else "", "bağlam" if alan else "") if x]
     q.update(mantik=MAN[man], kurgu=kg, kalip="+".join(kal), zorluk=KN[zor], baglam=bool(alan), baglam_alani=alan, kok_tipi="öncüllü" if man == "öncüllü" else "olumsuz" if "<u>" in kok else "olumlu", uyaran="metin", kok=kokay(kok), ilke=ilke, veri=veri, sonuc=sonuc)
     if bil: q["bilesen"] = bil
     if "etiket" in q: q["etiket"] = f"{S} · Matematik · {q['uyaran']} · {q['zorluk']} · {q['mantik']} · {kod}"
@@ -107,11 +107,11 @@ for i, q in enumerate(L):
 for t in D:
     eks = [n for n in Q[t] if n not in karar[t]]
     if eks: hata.append((t, "karar verilmemiş", eks))
-    gs = collections.Counter(q["gorsel"] for q in Q[t].values() if q.get("gorsel"))
+    gs = collections.Counter(str(q["gorsel"]) for q in Q[t].values() if q.get("gorsel"))
 allg = collections.defaultdict(list)
 for t in D:
     for n, q in Q[t].items():
-        if q.get("gorsel"): allg[q["gorsel"] if q["gorsel"][0] == "/" else t + q["gorsel"]].append((t, n))
+        if q.get("gorsel"): g = q["gorsel"]; b = [os.path.basename(z) for z in ([g] if isinstance(g, str) else g)]; [allg[z if z[0] == "M" else t + z].append((t, n)) for z in b]
 for g, l in allg.items():
     if len(l) > 1: hata.append(("GÖRSEL PAYLAŞIMI", g[-14:], l))
 import itertools

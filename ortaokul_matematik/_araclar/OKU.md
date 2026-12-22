@@ -17,7 +17,15 @@ Kural kaynağı: `/mnt/project-files/fewrite_motorlar/soru-yazim-motoru/SKILL.md
   Doğru şık hep ilk yazılır; araç sayıları ve öncülleri sıralar, ötekilerde harfi dengeler. `v` gerçek hesap olsun; "True" yalnız sözel soruda.
 - `oyeni(no, kalıp ailesi, zorluk, kok, [(görev, beklenen, puan, "2: bu soruya özel kısmi ölçüt" ya da None), …], ilke, görsel, bağlam, v, kurgu)`; `oonar(no, kok, parts)`.
 - Görsel: `G("tablo", başlıklar, satırlar)`, `G("sutun"|"cizgi", kategoriler, değerler ya da {seri: değerler}, "y adı", "x adı", deger=…)`, `G("daire", {ad: değer}, {ad: "dilim yazısı"})`, `G("nokta", [(ad, x, y)], "x adı", "y adı")`, `G("belge", başlık, [satır ya da (sol, sağ)], no=True)`.
-- Sahne/nesne görseli kodla çizilmez: `AI("İngilizce istem")`. İstem az ve sayılabilir nesne içerir; yazı, sayı ve harf istemez; cevabı sızdırmaz. Kazanım başına en çok 8.
+- Geometri ve modeller de kodla çizilir (Mert, 22 Aralık: "senin yapabileceğin çizimleri sen kendin yap"; ayrıntı `cizim.py` açıklamalarında): `G("sayidogru", a, b, bol, {"A": 0.75})`, `G("izgara", satır, sütun, {(1, 2): renk no}, yazi=…)`, `G("kesir", [("ad", parça, boyalı)], "serit"|"daire")`, `G("yatay", kategoriler, değerler, "eksen adı")`, `G("kartlar", [("I", "3/4"), …])`, `G("sekil", en, boy, [komutlar])` (çokgen, açı, dik açı, ölçü, çember, dilim, nokta, ok, yazı), `G("prizma", en, derinlik, yükseklik, "4 cm", …, birim=True)`.
+- `AI("İngilizce istem")` yalnız insanlı ya da ayrıntılı sahne için: az ve sayılabilir nesne; yazı, sayı ve harf yok; cevabı sızdırmaz. Kazanım başına en çok 4.
+- Çizimler birbirine benzemesin: aynı türü art arda kullanma, veri, biçim ve kuruluş farklı olsun. Her çizimi sorusuyla karşılaştır; ölçüler yazılanla orantılı olsun, cevap çizimden okunmasın (temsilîyse kökte söyle).
+
+## Ayrı çözücünün en çok bulduğu kusurlar (yazarken önle)
+- Sıralama, seçim ve "hangisi uygun" sorularında koşul tek cevaba indirmiyor (sınırda eşitlik, iki uygun aday, tekil soru–iki cevap). Koşulu kökte açık yaz.
+- Metin görselde olmayan bir şeyi söylüyor (üç ipucu denip iki satır; "doğruda verilmiştir" denip tablo; dört satır varken "iki pist").
+- Yaklaşık değer "yaklaşık" sözcüğü olmadan yazılıyor. Karşılaştırılan büyüklüklerin başlangıç noktası belirtilmiyor.
+- Çeldirici, doğru cevabın başka yazılışı oluyor ya da aynı hatayı iki şık da anlatıyor.
 
 ## Aracın görmediği, senin bakman gerekenler
 - Gerekçe gerçekten o şıkka götürüyor mu? Hatayı hesapla; uydurma gerekçe yazma.

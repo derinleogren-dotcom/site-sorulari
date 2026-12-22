@@ -1,4 +1,4 @@
-"""Cevapsız çözüm paketi: python3 korpaket.py KOD … → /tmp/kor/<KOD>.md (+ eski görsellerin kolajı). Cevap, çözüm ve gerekçe pakete girmez."""
+"""Cevapsız çözüm paketi (yalnız baştan yazılan sorular; hepsi için --tum): python3 korpaket.py KOD … → /tmp/kor/<KOD>.md (+ eski görsellerin kolajı). Cevap, çözüm ve gerekçe pakete girmez."""
 import json, re, os, sys, subprocess
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def duz(s): return re.sub(r"</?(b|u|br)[^>]*>", lambda m: "_" if m[1] == "u" else " ", re.sub(r"<sup>(.*?)</sup>", r"^(\1)", str(s)))
@@ -7,10 +7,11 @@ def svgmetin(f):
     sat = {}
     for y, x, t in L: sat.setdefault(round(y / 6), []).append((x, t))
     return " / ".join(" | ".join(t for _, t in sorted(v)) for _, v in sorted(sat.items()))
-for k in sys.argv[1:]:
+for k in [a for a in sys.argv[1:] if a[0] != "-"]:
     S = "8" if k.startswith("M.") else k.split(".")[1]; o = []; res = []
     for t in ("test", "OYSS"):
         for q in json.load(open(f"{R}/{S}_sinif/{k}/{t}/sorular.json"))["sorular"]:
+            if q.get("duzeltme") != "yenile" and "--tum" not in sys.argv: continue
             g = q.get("gorsel"); ek = ""
             if g:
                 f = g if g[0] == "/" else f"{R}/{S}_sinif/{k}/{t}/{g}"

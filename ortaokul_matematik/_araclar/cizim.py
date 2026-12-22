@@ -1,4 +1,4 @@
-"""Veri tablosu, veri grafiği ve belge kartı çizimleri (SVG). Sahne görselleri burada çizilmez (Gemini/ChatGPT)."""
+"""Tablo, grafik, belge kartı, geometri ve model çizimleri (SVG). İnsanlı ya da ayrıntılı sahneler burada çizilmez (Gemini/ChatGPT)."""
 import re, math, html
 K, M, A, Z, C = "#1e3a8a", "#2563eb", "#a9c1f7", "#e8efff", "#1f2a33"
 RENK = ["#2563eb", "#f59e0b", "#15936b", "#d9465f", "#7c5cc4", "#5b6b7a"]
@@ -45,13 +45,13 @@ def _eksen(ust, adim, y_ad, x_ad, W, H, alt=0):
     while v <= ust + 1e-9: o += cz(66, f(v), W - 16, f(v), C if v == alt else "#d5dbe3", 1.6 if v == alt else 1) + yaz(58, f(v) + 5, _bin(round(v, 6)), 15, a="end"); v += adim
     o += cz(66, 32, 66, f(alt), C, 1.6)
     return o + yaz(20, 22, y_ad, 15, K, "start", 700) + (yaz(W/2 + 25, H - 8, x_ad, 15, K, w=700) if x_ad else ""), f
-def _adim(m): 
+def _adim(m, tam=False): 
     for e in range(-2, 7):
         for c in (1, 2, 2.5, 5):
-            if m / (c * 10**e) <= 6: return c * 10**e
+            if m / (c * 10**e) <= 6 and not (tam and c * 10**e != int(c * 10**e)): return c * 10**e
 def sutun(kat, seri, y="", x="", deger=True, adim=None):
     if not isinstance(seri, dict): seri = {"": seri}
-    m = max(max(v) for v in seri.values()); ad = adim or _adim(m); ust = ad * math.ceil(m / ad - 1e-9); W, H = max(480, 90 + len(kat) * max(74, 40 * len(seri) + 26)), 330
+    m = max(max(v) for v in seri.values()); ad = adim or _adim(m, all(z == int(z) for v in seri.values() for z in v)); ust = ad * math.ceil(m / ad - 1e-9); W, H = max(480, 90 + len(kat) * max(74, 40 * len(seri) + 26)), 330
     o, f = _eksen(ust, ad, y, x, W, H); a = (W - 90) / len(kat); b = min(46, (a - 18) / len(seri))
     for i, k in enumerate(kat):
         c = 72 + a * (i + .5)
@@ -63,15 +63,18 @@ def sutun(kat, seri, y="", x="", deger=True, adim=None):
         xx = W - 20 - sum(en(n, 14) + 34 for n in seri)
         for j, n in enumerate(seri): o += dik(xx, 8, 14, 14, [M, A, "#f59e0b"][j]) + yaz(xx + 19, 20, n, 14, a="start"); xx += en(n, 14) + 34
     return svg(W, H, o)
+def _ek(f, seri, n, i):
+    """Değer etiketi: iki seri birbirine yakınsa alttaki noktanın etiketi noktanın altına yazılır."""
+    y = f(seri[n][i]); return 24 if any(0 < y - f(v[i]) < 34 or (v[i] == seri[n][i] and list(seri).index(m) < list(seri).index(n)) for m, v in seri.items() if m != n) else -10
 def cizgi(kat, seri, y="", x="", deger=False, adim=None, alt=0):
     if not isinstance(seri, dict): seri = {"": seri}
-    m = max(max(v) for v in seri.values()); ad = adim or _adim(m - alt); ust = alt + ad * math.ceil((m - alt) / ad - 1e-9); W, H = max(480, 90 + len(kat) * 72), 330
+    m = max(max(v) for v in seri.values()); ad = adim or _adim(m - alt, all(z == int(z) for v in seri.values() for z in v)); ust = alt + ad * math.ceil((m - alt) / ad - 1e-9); W, H = max(480, 90 + len(kat) * 72), 330
     o, f = _eksen(ust, ad, y, x, W, H, alt); a = (W - 100) / len(kat); X = [80 + a * (i + .5) for i in range(len(kat))]
     for i, k in enumerate(kat): o += cz(X[i], 40, X[i], f(alt), "#e6eaf0") + yaz(X[i], f(alt) + 20, k, 15)
     for j, (n, v) in enumerate(seri.items()):
         r = RENK[j]; d = "7 4" if j else ""
         for i in range(len(v) - 1): o += cz(X[i], f(v[i]), X[i+1], f(v[i+1]), r, 2.6, d)
-        for i, q in enumerate(v): o += (f'<circle cx="{X[i]:.1f}" cy="{f(q):.1f}" r="5" fill="{r}"/>' if not j else dik(X[i]-5, f(q)-5, 10, 10, r)) + (yaz(X[i], f(q) - 10, _bin(q), 15, w=700) if deger else "")
+        for i, q in enumerate(v): o += (f'<circle cx="{X[i]:.1f}" cy="{f(q):.1f}" r="5" fill="{r}"/>' if not j else dik(X[i]-5, f(q)-5, 10, 10, r)) + (yaz(X[i], f(q) + _ek(f, seri, n, i), _bin(q), 15, w=700) if deger else "")
     if len(seri) > 1:
         xx = W - 20 - sum(en(n, 14) + 40 for n in seri)
         for j, n in enumerate(seri): o += cz(xx, 15, xx + 20, 15, RENK[j], 3, "7 4" if j else "") + yaz(xx + 25, 20, n, 14, a="start"); xx += en(n, 14) + 40
@@ -108,3 +111,96 @@ def belge(bas, sat, no=False):
             for l in sar(s, W - 28 - sol, 17): o += yaz(sol, y + 18, l, 17, a="start"); y += 24
             y += 10
     return svg(W, y + 12, dik(6, 6, W - 12, y, "#fbfcff", "#8aa5e6", 10, 1.6) + dik(6, 6, W - 12, 46, Z, "#8aa5e6", 10, 1.6) + yaz(W/2, 36, bas, 19, K, w=700) + o)
+# ---- geometri ve modeller ----
+ACIK = ["#cfe0ff", "#ffe3b0", "#c9ecd9", "#f8cfd7", "#dfd6f5", "#dfe4ea"]
+def sayidogru(a, b, bol=1, nok=None, yazili=None, W=520):
+    """a..b arası sayı doğrusu; her birim `bol` eş parçaya bölünür. nok: {ad: değer}; yazili: altına sayısı yazılacak değerler (verilmezse tam sayılar; liste ya da {değer: "yazı"})."""
+    H = 110; X = lambda v: 40 + (W - 80) * (v - a) / (b - a); y = 62; o = cz(14, y, W - 14, y, C, 2)
+    for x, s in ((14, 1), (W - 14, -1)): o += f'<path d="M{x} {y}l{9*s} -5v10Z" fill="{C}"/>'
+    yz = yazili if isinstance(yazili, dict) else {v: _bin(v) for v in (yazili if yazili is not None else range(math.ceil(a), math.floor(b) + 1))}
+    for i in range(round((b - a) * bol) + 1): v = a + i / bol; t = abs(v - round(v)) < 1e-9; o += cz(X(v), y - (10 if t else 6), X(v), y + (10 if t else 6), C, 2 if t else 1.3)
+    for v, t in yz.items(): o += yaz(X(v), y + 32, t, 16)
+    for n, v in (nok or {}).items(): o += f'<circle cx="{X(v):.1f}" cy="{y}" r="6.5" fill="{M}"/>' + yaz(X(v), y - 18, n, 17, K, w=700)
+    return svg(W, H, o)
+def izgara(sat, sut, boya=None, kare=34, yazi=None):
+    """sat x sut birim kare; boya: {(satır, sütun): renk no} ya da [(satır, sütun)…]; yazi: {(satır, sütun): metin}. Sayma 1'den başlar, 1. satır üsttedir."""
+    b = boya if isinstance(boya, dict) else {k: 0 for k in boya or []}; o = ""
+    for i in range(1, sat + 1):
+        for j in range(1, sut + 1):
+            o += dik(12 + (j-1)*kare, 12 + (i-1)*kare, kare, kare, RENK[b[i, j]] if (i, j) in b else "#fff", "#7f8ea3", sw=1.1)
+            if yazi and (i, j) in yazi: o += yaz(12 + (j-.5)*kare, 18 + (i-.5)*kare, yazi[i, j], min(17, kare*.5), "#fff" if (i, j) in b else C, w=700)
+    return svg(24 + sut*kare, 24 + sat*kare, o)
+def kesir(modeller, tur="serit"):
+    """modeller: [(ad, parça, boyalı), …]; tur "serit" ya da "daire". Boyalı sayısı parçadan çoksa ikinci bütün de çizilir."""
+    o = ""; y = 14
+    if tur == "serit":
+        for k, (ad, p, b) in enumerate(modeller):
+            n = max(1, math.ceil(b / p)); x0 = 30 + max(en(m[0], 17) for m in modeller); g = (520 - x0 - 20 * n) / n
+            o += yaz(14, y + 27, ad, 17, a="start", w=700)
+            for t in range(n):
+                for i in range(p): o += dik(x0 + t * (g + 20) + i * g / p, y, g / p, 40, RENK[k % 6] if t * p + i < b else "#fff", "#46566b", sw=1.4)
+            y += 58
+        return svg(530, y, o)
+    x = 20
+    for k, (ad, p, b) in enumerate(modeller):
+        n = max(1, math.ceil(b / p)); x1 = x
+        for t in range(n):
+            cx, cy, r = x + 62, 76, 60; q = lambda i: (cx + r * math.sin(2*math.pi*i/p), cy - r * math.cos(2*math.pi*i/p))
+            for i in range(p):
+                (a1, b1), (a2, b2) = q(i), q(i + 1); d = RENK[k % 6] if t * p + i < b else "#fff"
+                o += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{d}" stroke="#46566b" stroke-width="1.4"/>' if p == 1 else f'<path d="M{cx} {cy}L{a1:.1f} {b1:.1f}A{r} {r} 0 {int(p<2)} 1 {a2:.1f} {b2:.1f}Z" fill="{d}" stroke="#46566b" stroke-width="1.4"/>'
+            x += 136
+        o += yaz((x1 + x - 12) / 2, 162, ad, 17, w=700); x += 14
+    return svg(x, 176, o)
+def yatay(kat, v, ad="", deger=True, adim=None):
+    """Yatay sütun grafiği."""
+    m = max(v); a = adim or _adim(m, all(z == int(z) for z in v)); u = a * math.ceil(m / a - 1e-9); L = 24 + max(en(k, 15) for k in kat); W = 520; H = 60 + 40 * len(kat); X = lambda z: L + (W - L - 40) * z / u; o = ""; t = 0
+    while t <= u + 1e-9: o += cz(X(t), 10, X(t), H - 46, C if t == 0 else "#d5dbe3") + yaz(X(t), H - 28, _bin(round(t, 6)), 15); t += a
+    for i, (k, z) in enumerate(zip(kat, v)): o += dik(L, 18 + 40*i, X(z) - L, 26, RENK[i % 6]) + yaz(L - 8, 37 + 40*i, k, 15, a="end") + (yaz(X(z) + 6, 37 + 40*i, _bin(z), 15, a="start", w=700) if deger else "")
+    return svg(W, H, o + yaz((L + W - 40) / 2, H - 6, ad, 15, K, w=700))
+def kartlar(L, renk=None, W=520):
+    """Yan yana sayı/ifade kartları: ["3/4", …] ya da [("I", "3/4"), …] (etiket kartın altına yazılır)."""
+    n = len(L); g = (W - 20 - 14 * (n - 1)) / n; e = isinstance(L[0], (tuple, list)); o = ""; b = min(24, *(g / max(1, len(_duz(z[1] if e else z))) / .6 for z in L))
+    for i, z in enumerate(L):
+        x = 10 + i * (g + 14); o += dik(x, 10, g, 64, ACIK[(renk or 0) % 6 if renk is not None else i % 6], "#46566b", 10, 1.4) + yaz(x + g/2, 50, z[1] if e else z, b, w=700)
+        if e: o += yaz(x + g/2, 98, z[0], 17, K, w=700)
+    return svg(W, 110 if e else 84, o)
+def sekil(W, H, P):
+    """Serbest geometri çizimi. P sıralı komut listesi (y aşağı doğru artar):
+    ("cokgen", [(x, y)…], renk no ya da None, [köşe adları])  ("cizgi", x1, y1, x2, y2, kesikli=0/1)  ("ok", x1, y1, x2, y2)
+    ("cember", cx, cy, r, renk no ya da None)  ("dilim", cx, cy, r, başlangıç°, bitiş°, renk no)  (açılar sağdan başlar, saat yönünün tersine artar)
+    ("aci", (köşe), (kol1), (kol2), "yazı")  ("dik", (köşe), (kol1), (kol2))  ("olcu", x1, y1, x2, y2, "6 cm", uzaklık)  ("nokta", x, y, "ad")  ("yazi", x, y, "metin", boyut)"""
+    o = ""; h = math.hypot
+    pol = lambda c, r, t: (c[0] + r * math.cos(math.radians(t)), c[1] - r * math.sin(math.radians(t)))
+    for k, *a in P:
+        if k == "cokgen":
+            N = a[0]; mx, my = sum(p[0] for p in N) / len(N), sum(p[1] for p in N) / len(N)
+            o += f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in N)}" fill="{ACIK[a[1]] if len(a) > 1 and a[1] is not None else "none"}" stroke="{C}" stroke-width="2" stroke-linejoin="round"/>'
+            for (x, y), n in zip(N, a[2] if len(a) > 2 else []): d = h(x - mx, y - my) or 1; o += yaz(x + 17 * (x - mx) / d, y + 6 + 17 * (y - my) / d, n, 17, w=700)
+        elif k == "cizgi": o += cz(*a[:4], C, 2, "6 5" if len(a) > 4 and a[4] else "")
+        elif k == "ok": x1, y1, x2, y2 = a; t = math.degrees(math.atan2(y2 - y1, x2 - x1)); o += cz(x1, y1, x2, y2, C, 2) + f'<path transform="translate({x2:.1f} {y2:.1f}) rotate({t:.1f})" d="M2 0l-12 -6v12Z" fill="{C}"/>'
+        elif k == "cember": o += f'<circle cx="{a[0]}" cy="{a[1]}" r="{a[2]}" fill="{ACIK[a[3]] if len(a) > 3 and a[3] is not None else "none"}" stroke="{C}" stroke-width="2"/>'
+        elif k == "dilim": c = a[:2]; (x1, y1), (x2, y2) = pol(c, a[2], a[3]), pol(c, a[2], a[4]); o += f'<path d="M{c[0]} {c[1]}L{x1:.1f} {y1:.1f}A{a[2]} {a[2]} 0 {int((a[4]-a[3]) % 360 > 180)} 0 {x2:.1f} {y2:.1f}Z" fill="{ACIK[a[5]]}" stroke="{C}" stroke-width="1.8"/>'
+        elif k in ("aci", "dik"):
+            c, p, q = a[:3]; t1, t2 = (math.degrees(math.atan2(c[1] - z[1], z[0] - c[0])) % 360 for z in (p, q))
+            if (t2 - t1) % 360 > 180: t1, t2 = t2, t1
+            f = (t2 - t1) % 360
+            if k == "dik": u, v = pol(c, 15, t1), pol(c, 15, t2); o += f'<path d="M{u[0]:.1f} {u[1]:.1f}L{u[0]+v[0]-c[0]:.1f} {u[1]+v[1]-c[1]:.1f}L{v[0]:.1f} {v[1]:.1f}" fill="none" stroke="{M}" stroke-width="2"/>'
+            else: r = 26; u, v = pol(c, r, t1), pol(c, r, t2); m = pol(c, r + 20 + (10 if f < 50 else 0), t1 + f/2); o += f'<path d="M{u[0]:.1f} {u[1]:.1f}A{r} {r} 0 0 0 {v[0]:.1f} {v[1]:.1f}" fill="none" stroke="{M}" stroke-width="2.2"/>' + yaz(m[0], m[1] + 6, a[3], 16, K, w=700)
+        elif k == "olcu": x1, y1, x2, y2, s = a[:5]; u = a[5] if len(a) > 5 else 16; d = h(x2 - x1, y2 - y1); o += yaz((x1 + x2)/2 + u * (y2 - y1)/d, (y1 + y2)/2 + 6 - u * (x2 - x1)/d, s, 17, w=700)
+        elif k == "nokta": o += f'<circle cx="{a[0]}" cy="{a[1]}" r="4.5" fill="{K}"/>' + yaz(a[0] + 9, a[1] - 9, a[2], 17, w=700, a="start")
+        elif k == "yazi": o += yaz(a[0], a[1], a[2], a[3] if len(a) > 3 else 17, w=700)
+        else: raise ValueError(k)
+    return svg(W, H, o)
+def prizma(a, b, c, ea="", eb="", ec="", birim=False, olcek=None, renk=0):
+    """Dikdörtgenler prizması/küp: a en (ön yüz), b derinlik, c yükseklik; e* kenar yazıları; birim=True ise birimküplere bölünür."""
+    k = olcek or min(300 / (a + b * .5), 210 / (c + b * .5)); d = b * k * .5 * .85; x, y = 50, 20 + d; w, h = a * k, c * k; o = ""
+    o += f'<polygon points="{x},{y} {x+d:.1f},{y-d:.1f} {x+w+d:.1f},{y-d:.1f} {x+w:.1f},{y}" fill="#eef4ff" stroke="{C}" stroke-width="2"/><polygon points="{x+w:.1f},{y} {x+w+d:.1f},{y-d:.1f} {x+w+d:.1f},{y+h-d:.1f} {x+w:.1f},{y+h:.1f}" fill="#b5c6e8" stroke="{C}" stroke-width="2"/>' + dik(x, y, w, h, ACIK[renk], C, sw=2)
+    if birim:
+        for i in range(1, a): o += cz(x+i*k, y, x+i*k, y+h, C, 1.1) + cz(x+i*k, y, x+i*k+d, y-d, C, 1.1)
+        for i in range(1, c): o += cz(x, y+i*k, x+w, y+i*k, C, 1.1) + cz(x+w, y+i*k, x+w+d, y+i*k-d, C, 1.1)
+        for i in range(1, b): e = d*i/b; o += cz(x+e, y-e, x+w+e, y-e, C, 1.1) + cz(x+w+e, y-e, x+w+e, y+h-e, C, 1.1)
+    if ea: o += yaz(x + w/2, y + h + 24, ea, 17, w=700)
+    if ec: o += yaz(x - 8, y + h/2 + 6, ec, 17, a="end", w=700)
+    if eb: o += yaz(x + w + d/2 + 10, y + h - d/2 + 18, eb, 17, a="start", w=700)
+    return svg(x + w + d + 80, y + h + 36, o)

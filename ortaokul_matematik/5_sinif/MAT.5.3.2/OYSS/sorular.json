@@ -10,118 +10,142 @@
   {
    "no": 1,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
+   "zorluk": "kolay",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "ölçüm çizelgesi",
    "kok_tipi": "olumlu",
-   "kok": "Kaan, cetvelle ölçtüğü [CD] için \"[CD]'nin uzunluğu 7 cm'dir.\" demiştir.",
-   "gorsel": "gorseller/M532_G01.png",
-   "uyaran": "şema",
+   "kok": "Mert, dört doğru parçasını cetvelle ölçüp sonuçları çizelgeye geçiriyor. Çizelgedeki uzunlukların bir bölümü hatalıdır.",
+   "ilke": "Uzunluk = bitiş sayısı − başlangıç sayısı.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/001_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/001_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kaan'ın söylediği doğru mudur? Gerekçenizi yazınız.",
-     "beklenen": "Yanlıştır; C 3'te, D 7'de olduğu için uzunluk 7 − 3 = 4 cm'dir. Kaan yalnız D'nin sayısını okumuştur.",
+     "kok": "**Uzunluğu hatalı yazılan parçaları bulup doğru uzunluklarını yazınız.**",
+     "beklenen": "[CD]: 10 − 4 = 6 cm; [EF]: 8 − 1 = 7 cm",
      "puan": 4,
      "oy_no": "1.1.",
      "puanlama": {
       "tam": "1.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yanlıştır; C 3'te, D 7'de olduğu için uzunluk 7 − 3 = 4 cm'dir. Kaan yalnız D'nin sayısını okumuştur.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Yanlıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "[CD]: 10 − 4 = 6 cm; [EF]: 8 − 1 = 7 cm",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir parçanın hatasını bulup düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "[AB] ile [CD]'nin uzunluklarını karşılaştırınız.",
-     "beklenen": "İkisi de 4 cm; eşittir.",
-     "puan": 3,
+     "kok": "**Mert'in [CD] ve [EF]'de yaptığı hataların nedenini ayrı ayrı açıklayınız.**",
+     "beklenen": "[CD]'de iki sayıyı toplamış, [EF]'de yalnız bitiş sayısını okumuştur.",
+     "puan": 4,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "İkisi de 4 cm; eşittir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («İkisi de 4 cm») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "1.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "[CD]'de iki sayıyı toplamış, [EF]'de yalnız bitiş sayısını okumuştur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Nedenlerden yalnız birini doğru açıklayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "[CD]'yi cetvelin 0'ından başlatarak ölçseydi D hangi sayının üzerine gelirdi?",
-     "beklenen": "4.",
-     "puan": 3,
+     "kok": "**Dört parçayı doğru uzunluklarına göre kısadan uzuna sıralayınız.**",
+     "beklenen": "[CD] ve [GH] (6 cm), sonra [AB] ve [EF] (7 cm)",
+     "puan": 2,
      "oy_no": "1.3.",
      "puanlama": {
-      "tam": "1.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "1.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "[CD] ve [GH] (6 cm), sonra [AB] ve [EF] (7 cm)",
+      "kismi": "KISMİ PUAN (1 PUAN): Eşit uzunlukları fark edip sırayı ters yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Yanlıştır; C 3'te, D 7'de olduğu için uzunluk 7 − 3 = 4 cm'dir. Kaan yalnız D'nin sayısını okumuştur.; b) İkisi de 4 cm; eşittir.; c) 4.",
-   "ilke": "Uzunluk iki ucun sayılarının farkıdır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) [CD]: 10 − 4 = 6 cm; [EF]: 8 − 1 = 7 cm; b) [CD]'de iki sayıyı toplamış, [EF]'de yalnız bitiş sayısını okumuştur.; c) [CD] ve [GH] (6 cm), sonra [AB] ve [EF] (7 cm)"
   },
   {
    "no": 2,
    "tur": "açık uçlu",
-   "puan": 10,
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K5 sınıflandır",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "kroki çizimi",
    "kok_tipi": "olumlu",
-   "kok": "Deniz, defterine üç şekil çizip altlarına sembollerini yazmıştır. Öğretmen sembollerden birinin hatalı olduğunu söylemiştir.",
-   "gorsel": "gorseller/M532_G02.png",
-   "uyaran": "şema",
+   "kok": "Bir harita öğrencisi, kareli kâğıda üç ayrı şekil çiziyor. Şekillerin başlangıç ve geçiş noktaları harflerle gösterilmiştir.",
+   "ilke": "Işın bir yönde, doğru iki yönde sınırsız uzar; doğru parçası uçlarında biter.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/002_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/002_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı sembolü bulunuz ve doğrusunu yazınız.",
-     "beklenen": "1 numaralı şeklin altındaki [LK hatalıdır; doğrusu [KL'dir.",
-     "puan": 4,
+     "kok": "**Üç şekli sembolleri ya da adlarıyla yazınız.**",
+     "beklenen": "[AB ışını, CD doğrusu, [EF] doğru parçası",
+     "puan": 3,
      "oy_no": "2.1.",
      "puanlama": {
-      "tam": "2.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 numaralı şeklin altındaki [LK hatalıdır; doğrusu [KL'dir.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 numaralı şeklin altındaki [LK hatalıdır; doğrusu [KL'dir») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "2.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "[AB ışını, CD doğrusu, [EF] doğru parçası",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç şekilden yalnız ikisini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı sembolün neden yanlış olduğunu açıklayınız.",
-     "beklenen": "Işın K noktasında başlıyor; ışının sembolünde başlangıç noktası önce yazılır.",
-     "puan": 3,
+     "kok": "**[AB ışını ile CD doğrusunun uzatıldığında kesişip kesişmeyeceğini nedeniyle belirleyiniz.**",
+     "beklenen": "Kesişir; ışın sağa doğru uzar ve sağdaki düşey CD doğrusuna ulaşır.",
+     "puan": 4,
      "oy_no": "2.2.",
      "puanlama": {
-      "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Işın K noktasında başlıyor; ışının sembolünde başlangıç noktası önce yazılır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Işın K noktasında başlıyor») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "2.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Kesişir; ışın sağa doğru uzar ve sağdaki düşey CD doğrusuna ulaşır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Kesişir\" yazıp ışının uzadığı yönü belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "3 numaralı şeklin uzunluğu ölçülebilir mi? Nedenini yazınız.",
-     "beklenen": "Ölçülemez; PR doğrusu iki yönde sınırsız uzar.",
+     "kok": "**[EF]'nin CD doğrusunu kesmemesinin nedenini açıklayınız.**",
+     "beklenen": "[EF] F noktasında biter, uçlarının ötesine uzamaz.",
      "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ölçülemez; PR doğrusu iki yönde sınırsız uzar.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Ölçülemez») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "[EF] F noktasında biter, uçlarının ötesine uzamaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız \"kısadır\" yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 1 numaralı şeklin altındaki [LK hatalıdır; doğrusu [KL'dir.; b) Işın K noktasında başlıyor; ışının sembolünde başlangıç noktası önce yazılır.; c) Ölçülemez; PR doğrusu iki yönde sınırsız uzar.",
-   "ilke": "Işının sembolünde başlangıç noktası önce yazılır; doğrunun uzunluğu yoktur.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) [AB ışını, CD doğrusu, [EF] doğru parçası; b) Kesişir; ışın sağa doğru uzar ve sağdaki düşey CD doğrusuna ulaşır.; c) [EF] F noktasında biter, uçlarının ötesine uzamaz."
   },
   {
    "no": 3,
@@ -131,55 +155,56 @@
    "oyss_kalip": "K14 model çizdir",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Her karesinin kenarı 1 birim olan kareli zeminde A, B ve C noktaları verilmiştir. A noktası bir parkı, B noktası bir okulu, C noktası bir kütüphaneyi göstermektedir.",
+   "kok": "Kareli zeminde A noktası parkı, B noktası okulu, C noktası kütüphaneyi gösteriyor. Her karenin kenarı 1 birimdir. Mahalle krokisine yeni çizimler eklenecektir.",
    "gorsel": "gorseller/O003.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Park ile okul arasındaki yolu [AB] olarak çiziniz ve uzunluğunu yazınız.",
-     "beklenen": "A'dan B'ye yatay doğru parçası; 6 birim.",
+     "kok": "**Park ile okul arasındaki yolu [AB] olarak çiziniz ve uzunluğunu yazınız.**",
+     "beklenen": "A ile B'yi birleştiren yatay doğru parçası; 6 birim",
      "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
       "tam": "3.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A'dan B'ye yatay doğru parçası; 6 birim.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "A ile B'yi birleştiren yatay doğru parçası; 6 birim",
+      "kismi": "KISMİ PUAN (1 PUAN): Parçayı doğru çizip uzunluğu 7 nokta sayarak yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kütüphaneden başlayıp okulun üzerinden geçen bir ışın çiziniz ve sembolünü yazınız.",
-     "beklenen": "C'de başlayıp B'den geçen, B'nin ötesine oklu çizgi; [CB.",
+     "kok": "**Kütüphaneden başlayıp okulun üzerinden geçen ışını çiziniz ve sembolünü yazınız.**",
+     "beklenen": "C'den başlayıp B'den geçen ve B'nin ötesinde ok bulunan çizgi; [CB",
      "puan": 4,
      "oy_no": "3.2.",
      "puanlama": {
       "tam": "3.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "C'de başlayıp B'den geçen, B'nin ötesine oklu çizgi; [CB.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («C'de başlayıp B'den geçen, B'nin ötesine oklu çizgi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "C'den başlayıp B'den geçen ve B'nin ötesinde ok bulunan çizgi; [CB",
+      "kismi": "KISMİ PUAN (2 PUAN): Çizimi doğru yapıp sembolü [BC yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "C noktasından [AB]'ye bir dikme çiziniz. Dikmenin [AB]'yi kestiği noktanın A'ya uzaklığını yazınız.",
-     "beklenen": "C'den aşağı düşey çizgi; ayak A'nın 2 birim sağında.",
+     "kok": "**C noktasından [AB]'ye dikme çizip dikmenin [AB]'yi kestiği noktanın A'ya uzaklığını yazınız.**",
+     "beklenen": "C'den aşağı düşey çizgi; kesim noktası A'nın 2 birim sağındadır.",
      "puan": 3,
      "oy_no": "3.3.",
      "puanlama": {
       "tam": "3.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C'den aşağı düşey çizgi; ayak A'nın 2 birim sağında.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "C'den aşağı düşey çizgi; kesim noktası A'nın 2 birim sağındadır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Dikmeyi doğru çizip uzaklığı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) A'dan B'ye yatay doğru parçası; 6 birim.; b) C'de başlayıp B'den geçen, B'nin ötesine oklu çizgi; [CB.; c) C'den aşağı düşey çizgi; ayak A'nın 2 birim sağında.",
+   "beklenen": "a) A ile B'yi birleştiren yatay doğru parçası; 6 birim; b) C'den başlayıp B'den geçen ve B'nin ötesinde ok bulunan çizgi; [CB; c) C'den aşağı düşey çizgi; kesim noktası A'nın 2 birim sağındadır.",
    "ilke": "Doğru parçası, ışın ve dikme araçlarla çizilir; kareli zeminde uzunluk kare sayısıdır.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -189,866 +214,1035 @@
    "oyss_kalip": "K16 araç adım listesi",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aşağıda, bir noktadan doğruya gönyeyle dikme çizme adımları karışık verilmiştir.\nI. Gönyenin diğer dik kenarı boyunca çizgi çizilir.\nII. Gönyenin dik kenarlarından biri doğrunun üzerine konur.\nIII. Gönye, diğer dik kenarı noktadan geçecek biçimde doğru boyunca kaydırılır.\nIV. Doğru ve doğru dışındaki nokta belirlenir.",
+   "kok": "Bir öğrenci grubu, doğru dışındaki bir noktadan o doğruya gönyeyle dikme çizme adımlarını kartlara yazmış, kartlar karışmıştır.\nI. Gönyenin diğer dik kenarı boyunca çizgi çizilir.\nII. Gönyenin dik kenarlarından biri doğrunun üzerine konur.\nIII. Gönye, diğer dik kenarı noktadan geçecek biçimde doğru boyunca kaydırılır.\nIV. Doğru ve doğru dışındaki nokta belirlenir.",
    "uyaran": "yok",
    "parts": [
     {
      "label": "a",
-     "kok": "Adımları doğru sıraya koyunuz.",
-     "beklenen": "IV - II - III - I.",
-     "puan": 4,
+     "kok": "**Kartları doğru sıraya koyunuz.**",
+     "beklenen": "IV - II - III - I",
+     "puan": 3,
      "oy_no": "4.1.",
      "puanlama": {
-      "tam": "4.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "IV - II - III - I.",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «IV - II - III - I»).",
+      "tam": "4.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "IV - II - III - I",
+      "kismi": "KISMİ PUAN (1 PUAN): IV ile başlayıp II ile III'ün yerini değiştiren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "III. adım yapılmazsa çizilen çizgi için ne söylenebilir? Açıklayınız.",
-     "beklenen": "Çizgi doğruya dik olur ama verilen noktadan geçmez; istenen dikme olmaz.",
-     "puan": 3,
+     "kok": "**III. adım atlanırsa çizilen çizginin nasıl olacağını açıklayınız.**",
+     "beklenen": "Çizgi doğruya dik olur ama verilen noktadan geçmez.",
+     "puan": 4,
      "oy_no": "4.2.",
      "puanlama": {
-      "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çizgi doğruya dik olur ama verilen noktadan geçmez; istenen dikme olmaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Çizgi doğruya dik olur ama verilen noktadan geçmez») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Çizgi doğruya dik olur ama verilen noktadan geçmez.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız \"dik olur\" ya da yalnız \"noktadan geçmez\" yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Gönyenin eğik kenarı doğrunun üzerine konursa ne olur? Açıklayınız.",
-     "beklenen": "Diğer kenarlar doğruyla 90° yapmaz; çizilen çizgi dikme olmaz.",
+     "kok": "**II. adımda gönyenin eğik kenarı doğruya konursa ne değişeceğini belirleyiniz.**",
+     "beklenen": "Diğer kenar doğruyla 90° yapmaz, çizilen çizgi dikme olmaz.",
      "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
       "tam": "4.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Diğer kenarlar doğruyla 90° yapmaz; çizilen çizgi dikme olmaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Diğer kenarlar doğruyla 90° yapmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Diğer kenar doğruyla 90° yapmaz, çizilen çizgi dikme olmaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış olur\" deyip 90°'lik açının bozulduğunu yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) IV - II - III - I.; b) Çizgi doğruya dik olur ama verilen noktadan geçmez; istenen dikme olmaz.; c) Diğer kenarlar doğruyla 90° yapmaz; çizilen çizgi dikme olmaz.",
+   "beklenen": "a) IV - II - III - I; b) Çizgi doğruya dik olur ama verilen noktadan geçmez.; c) Diğer kenar doğruyla 90° yapmaz, çizilen çizgi dikme olmaz.",
    "ilke": "Gönyede dik kenar doğruya oturtulur, diğer dik kenar noktadan geçirilip çizilir.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 5,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG15",
+   "zorluk": "kolay",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "dönme dolap",
    "kok_tipi": "olumlu",
-   "kok": "Melis, merkezi O olan bir çember çizmiş ve [AB] ile [OC]'yi çizmiştir.",
-   "gorsel": "gorseller/M532_G06.png",
-   "uyaran": "şema",
+   "kok": "Bir lunaparktaki dönme dolabın kabinleri, O merkezli çemberin üzerinde dönüyor. Yatay d çizgisi zemini gösteriyor; ölçüler çizimde yazılıdır.",
+   "ilke": "Çember üzerindeki noktalar merkeze yarıçap kadar uzaktır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/005_duzlem.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/005_duzlem.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Şekildeki yarıçapı yazınız.",
-     "beklenen": "[OC].",
+     "kok": "**Kabinlerin üzerinde döndüğü çemberin çapını hesaplayınız.**",
+     "beklenen": "2 × 9 = 18 m",
      "puan": 3,
      "oy_no": "5.1.",
      "puanlama": {
       "tam": "5.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "[OC].",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "2 × 9 = 18 m",
+      "kismi": "KISMİ PUAN (1 PUAN): 9 m'nin yarıçap olduğunu yazıp çapı bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Melis \"[AB] çemberin çapıdır.\" demiştir. Bu düşünce doğru mudur? Gerekçenizi yazınız.",
-     "beklenen": "Yanlıştır; [AB] merkezden (O'dan) geçmez. Çap merkezden geçer.",
+     "kok": "**Bir kabinin zeminden en çok kaç metre yükseğe çıktığını bulunuz.**",
+     "beklenen": "Merkez 11 m yüksekte, en üst nokta 9 m daha yukarıdadır: 11 + 9 = 20 m",
      "puan": 4,
      "oy_no": "5.2.",
      "puanlama": {
       "tam": "5.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yanlıştır; [AB] merkezden (O'dan) geçmez. Çap merkezden geçer.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Yanlıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Merkez 11 m yüksekte, en üst nokta 9 m daha yukarıdadır: 11 + 9 = 20 m",
+      "kismi": "KISMİ PUAN (2 PUAN): En üst noktayı şekilde gösterip 11 ile 18'i toplayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çembere bir çap çiziniz ve çapın uzunluğunun yarıçapla ilişkisini yazınız.",
-     "beklenen": "Merkezden geçen, çemberin iki noktasını birleştiren parça; çap = 2 × yarıçap.",
+     "kok": "**Bütün kabinlerin O'ya eşit uzaklıkta kalmasının nedenini açıklayınız.**",
+     "beklenen": "Çemberin üzerindeki bütün noktaların merkeze uzaklığı yarıçap kadardır.",
      "puan": 3,
      "oy_no": "5.3.",
      "puanlama": {
       "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Merkezden geçen, çemberin iki noktasını birleştiren parça; çap = 2 × yarıçap.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "Çemberin üzerindeki bütün noktaların merkeze uzaklığı yarıçap kadardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Aynı çemberdedirler\" deyip yarıçaptan söz etmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) [OC].; b) Yanlıştır; [AB] merkezden (O'dan) geçmez. Çap merkezden geçer.; c) Merkezden geçen, çemberin iki noktasını birleştiren parça; çap = 2 × yarıçap.",
-   "ilke": "Çap merkezden geçer; çap yarıçapın 2 katıdır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) 2 × 9 = 18 m; b) Merkez 11 m yüksekte, en üst nokta 9 m daha yukarıdadır: 11 + 9 = 20 m; c) Çemberin üzerindeki bütün noktaların merkeze uzaklığı yarıçap kadardır."
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "puan": 10,
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "oyss_kalip": "K16 araç adım listesi",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "park planı",
    "kok_tipi": "olumlu",
-   "kok": "Can'ın pergelle çember çizerken yaptığı dört işlem karışık sırayla numaralandırılmıştır.",
-   "gorsel": "gorseller/M532_G07.png",
-   "uyaran": "şema",
+   "kok": "Park mimarı üç yuvarlak havuzu plana pergelle çizecektir. Planda 1 m, 1 cm ile gösterilecektir. Havuzların gerçek çapları grafikte verilmiştir.",
+   "ilke": "Açıklık = çap ÷ 2.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/006_yatay.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/006_yatay.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "İşlemleri doğru sıraya koyunuz.",
-     "beklenen": "2 - 4 - 1 - 3.",
+     "kok": "**Her havuz için pergelin açıklığını bulunuz.**",
+     "beklenen": "Nilüfer 8 ÷ 2 = 4 cm, Kuğu 14 ÷ 2 = 7 cm, Balık 10 ÷ 2 = 5 cm",
      "puan": 4,
      "oy_no": "6.1.",
      "puanlama": {
       "tam": "6.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2 - 4 - 1 - 3.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («2 - 4 - 1 - 3») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Nilüfer 8 ÷ 2 = 4 cm, Kuğu 14 ÷ 2 = 7 cm, Balık 10 ÷ 2 = 5 cm",
+      "kismi": "KISMİ PUAN (2 PUAN): Çapları açıklık diye yazan ya da yalnız bir havuzu doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "2 numaralı işlemde pergelin açıklığı 3 cm'ye ayarlansaydı çizilen çemberin çapı kaç cm olurdu?",
-     "beklenen": "6 cm.",
+     "kok": "**Pergeli en çok 6 cm açılan mimarın hangi havuzu çizemeyeceğini nedeniyle belirleyiniz.**",
+     "beklenen": "Kuğu havuzunu çizemez; 7 cm'lik açıklık gerekir, 7 > 6.",
      "puan": 3,
      "oy_no": "6.2.",
      "puanlama": {
       "tam": "6.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "Kuğu havuzunu çizemez; 7 cm'lik açıklık gerekir, 7 > 6.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kuğu havuzunu yazıp gereken açıklığı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çizim sırasında pergelin açıklığı değişirse ne olur? Açıklayınız.",
-     "beklenen": "Çizgi merkeze eşit uzaklıkta olmaz; kapalı ve düzgün bir çember elde edilmez.",
+     "kok": "**Kuğu havuzunun bu pergelle çizilebilmesi için 1 m'nin kaç cm ile gösterilebileceğine bir örnek veriniz.**",
+     "beklenen": "Örnek: 1 m yarım santimetreyle gösterilirse çap 7 cm, açıklık 3,5 cm olur.",
      "puan": 3,
      "oy_no": "6.3.",
      "puanlama": {
       "tam": "6.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çizgi merkeze eşit uzaklıkta olmaz; kapalı ve düzgün bir çember elde edilmez.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Çizgi merkeze eşit uzaklıkta olmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: 1 m yarım santimetreyle gösterilirse çap 7 cm, açıklık 3,5 cm olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Ölçek küçültülmeli\" yazıp sayı vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 2 - 4 - 1 - 3.; b) 6 cm.; c) Çizgi merkeze eşit uzaklıkta olmaz; kapalı ve düzgün bir çember elde edilmez.",
-   "ilke": "Pergelle çember: açıklığı ayarla, iğneyi merkeze batır, döndür.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Nilüfer 8 ÷ 2 = 4 cm, Kuğu 14 ÷ 2 = 7 cm, Balık 10 ÷ 2 = 5 cm; b) Kuğu havuzunu çizemez; 7 cm'lik açıklık gerekir, 7 > 6.; c) Örnek: 1 m yarım santimetreyle gösterilirse çap 7 cm, açıklık 3,5 cm olur."
   },
   {
    "no": 7,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K6 araçla ölçme",
+   "kurgu": "KG4",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "açı ölçme",
    "kok_tipi": "olumlu",
-   "kok": "Arda (I), Berk (II) ve Cansu (III) bir açıyı ölçmek için açıölçerlerini görseldeki gibi yerleştirmiştir.",
-   "gorsel": "gorseller/M532_G09.png",
-   "uyaran": "şema",
+   "kok": "Sude, AOB açısını ölçmek için açıölçeri çizimdeki gibi yerleştiriyor ve [OB'nin açıölçer kenarını kestiği yerdeki sayıyı okuyor.",
+   "ilke": "Açıölçerin merkezi köşeye, 0 çizgisi bir kola oturtulur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/007_aciolcer.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/007_aciolcer.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencinin yerleşimi doğrudur?",
-     "beklenen": "III.",
-     "puan": 2,
+     "kok": "**Sude'nin yerleştirmede yaptığı hatayı belirleyiniz.**",
+     "beklenen": "Açıölçerin merkezi açının köşesi olan O noktasında değildir.",
+     "puan": 3,
      "oy_no": "7.1.",
      "puanlama": {
-      "tam": "7.1. TAM PUAN (2 PUAN)",
-      "tam_cevap": "III.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "7.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Açıölçerin merkezi açının köşesi olan O noktasında değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış yerde\" yazıp merkez ile köşeyi belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Diğer iki yerleşimdeki hataları ayrı ayrı yazınız.",
-     "beklenen": "I: merkez açının köşesinde değil; II: taban çizgisi açının kolunun üzerinde değil.",
+     "kok": "**Doğru ölçüm için yapılması gerekenleri sırayla yazınız.**",
+     "beklenen": "Merkez O'ya kaydırılır, 0 çizgisi [OA üzerinde tutulur, [OB'nin geçtiği sayı 0'ı [OA'da olan ölçekten okunur.",
      "puan": 4,
      "oy_no": "7.2.",
      "puanlama": {
       "tam": "7.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "I: merkez açının köşesinde değil; II: taban çizgisi açının kolunun üzerinde değil.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («I») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Merkez O'ya kaydırılır, 0 çizgisi [OA üzerinde tutulur, [OB'nin geçtiği sayı 0'ı [OA'da olan ölçekten okunur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Üç işlemden yalnız ikisini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bir açıyı açıölçerle ölçmenin adımlarını sırayla yazınız.",
-     "beklenen": "Merkezi köşeye koy, tabanı bir kola oturt, o kolun geçtiği 0'dan başlayan ölçekte diğer kolun geçtiği sayıyı oku.",
-     "puan": 4,
+     "kok": "**AOB açısının dar mı geniş mi olduğunu ölçmeden tahmin edip gerekçenizi yazınız.**",
+     "beklenen": "Dar açıdır; [OB, [OA'ya çizilecek dikmeden daha yatıktır.",
+     "puan": 3,
      "oy_no": "7.3.",
      "puanlama": {
-      "tam": "7.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Merkezi köşeye koy, tabanı bir kola oturt, o kolun geçtiği 0'dan başlayan ölçekte diğer kolun geçtiği sayıyı oku.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Merkezi köşeye koy, tabanı bir kola oturt, o kolun geçtiği 0'dan…») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam": "7.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Dar açıdır; [OB, [OA'ya çizilecek dikmeden daha yatıktır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Dar\" yazıp dik açıyla karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) III.; b) I: merkez açının köşesinde değil; II: taban çizgisi açının kolunun üzerinde değil.; c) Merkezi köşeye koy, tabanı bir kola oturt, o kolun geçtiği 0'dan başlayan ölçekte diğer kolun geçtiği sayıyı oku.",
-   "ilke": "Açıölçerin merkezi köşeye, tabanı bir kola konur.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 2,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Açıölçerin merkezi açının köşesi olan O noktasında değildir.; b) Merkez O'ya kaydırılır, 0 çizgisi [OA üzerinde tutulur, [OB'nin geçtiği sayı 0'ı [OA'da olan ölçekten okunur.; c) Dar açıdır; [OB, [OA'ya çizilecek dikmeden daha yatıktır."
   },
   {
    "no": 8,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K9 kural verilen desen",
+   "kurgu": "KG14",
+   "zorluk": "zor",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "çiçek yolu",
    "kok_tipi": "olumlu",
-   "kok": "Bora, kareli kâğıda A noktasından B noktasına çıkan bir merdiven çizmiştir. Her karenin kenarı 1 birimdir.",
-   "gorsel": "gorseller/M532_G10.png",
-   "uyaran": "şema",
+   "kok": "Bahçıvan, karşılıklı kolları eşit olan artı biçiminde çiçek yolları tasarlıyor. İlk üç tasarım kareli kâğıtta verilmiştir. Her karenin kenarı 1 birimdir.",
+   "ilke": "Toplam uzunluk = 4 × adım sayısı.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/008_panolar.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/008_panolar.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Merdivenin kuralını yazınız.",
-     "beklenen": "Her basamak 2 birim sağa, sonra 1 birim yukarı.",
+     "kok": "**Tasarımların kuralını yazınız.**",
+     "beklenen": "Her adımda merkezden çıkan dört kolun her biri 1 birim uzar; toplam uzunluk adım sayısının 4 katıdır.",
      "puan": 3,
      "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Her basamak 2 birim sağa, sonra 1 birim yukarı.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Her basamak 2 birim sağa, sonra 1 birim yukarı») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Her adımda merkezden çıkan dört kolun her biri 1 birim uzar; toplam uzunluk adım sayısının 4 katıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): 4, 8, 12 sayılarını yazıp kuralı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Merdiven aynı kuralla 5 basamağa çıkarılırsa toplam uzunluk kaç birim olur? İşlemlerinizi gösteriniz.",
-     "beklenen": "5 × (2 + 1) = 15 birim.",
-     "puan": 4,
+     "kok": "**7. adımdaki yolun toplam uzunluğunu hesaplayınız.**",
+     "beklenen": "4 × 7 = 28 birim",
+     "puan": 3,
      "oy_no": "8.2.",
      "puanlama": {
-      "tam": "8.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "5 × (2 + 1) = 15 birim.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («5 × (2 + 1) = 15 birim») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "8.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4 × 7 = 28 birim",
+      "kismi": "KISMİ PUAN (1 PUAN): Kol uzunluğunu 7 bulup dört kolla çarpmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bora her basamağın yatay parçasını 3 birim yapsaydı 3 basamaklı merdivenin toplam uzunluğu ne kadar artardı?",
-     "beklenen": "Her basamakta 1 birim, toplam 3 birim artar (9'dan 12'ye).",
-     "puan": 3,
+     "kok": "**36 birimlik kenar taşıyla kaçıncı adımın tasarlanabileceğini bulunuz ve yanıtınızı denetleyiniz.**",
+     "beklenen": "36 ÷ 4 = 9. adım; denetleme: 4 × 9 = 36",
+     "puan": 4,
      "oy_no": "8.3.",
      "puanlama": {
-      "tam": "8.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Her basamakta 1 birim, toplam 3 birim artar (9'dan 12'ye).",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Her basamakta 1 birim, toplam 3 birim artar (9'dan 12'ye)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "8.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "36 ÷ 4 = 9. adım; denetleme: 4 × 9 = 36",
+      "kismi": "KISMİ PUAN (2 PUAN): 9. adımı bulup denetlemeyi göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Her basamak 2 birim sağa, sonra 1 birim yukarı.; b) 5 × (2 + 1) = 15 birim.; c) Her basamakta 1 birim, toplam 3 birim artar (9'dan 12'ye).",
-   "ilke": "Desen kuralı belirlenir; toplam uzunluk basamak sayısı × basamak uzunluğudur.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Her adımda merkezden çıkan dört kolun her biri 1 birim uzar; toplam uzunluk adım sayısının 4 katıdır.; b) 4 × 7 = 28 birim; c) 36 ÷ 4 = 9. adım; denetleme: 4 × 9 = 36"
   },
   {
    "no": 9,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "kolay",
-   "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG16",
+   "zorluk": "zor",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "dere",
    "kok_tipi": "olumlu",
-   "kok": "Kareli kâğıtta d doğrusu ve d'nin üzerinde olmayan P, R ve S noktaları verilmiştir.",
-   "gorsel": "gorseller/M532_G13.png",
-   "uyaran": "şema",
+   "kok": "Kareli kâğıda çapraz çizilen d doğrusu bir dere yatağını, P ve R noktaları derenin iki yanındaki çadırları gösteriyor.",
+   "ilke": "Köşegen boyunca giden doğrunun dikmesi öteki köşegen yönündedir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/009_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/009_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "P, R ve S noktalarından d'ye dikmeler çiziniz.",
-     "beklenen": "Her noktadan d'ye düşey çizgiler; ayaklar K, L, M.",
+     "kok": "**P ve R noktalarından d doğrusuna dikmeler çizip kesim noktalarını işaretleyiniz.**",
+     "beklenen": "İki dikme de karelerin köşegeni boyunca d'ye ulaşır ve aynı noktada keser: (P'den 2 sağa 2 aşağı, R'den 2 sola 2 yukarı).",
      "puan": 4,
      "oy_no": "9.1.",
      "puanlama": {
       "tam": "9.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Her noktadan d'ye düşey çizgiler; ayaklar K, L, M.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam_cevap": "İki dikme de karelerin köşegeni boyunca d'ye ulaşır ve aynı noktada keser: (P'den 2 sağa 2 aşağı, R'den 2 sola 2 yukarı).",
+      "kismi": "KISMİ PUAN (2 PUAN): Dikmelerden yalnız birini doğru çizen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "d'ye en yakın nokta hangisidir? Nasıl karar verdiğinizi yazınız.",
-     "beklenen": "R; dikme uzunluğu en kısa (2 birim).",
+     "kok": "**İki çadırın dereye uzaklıklarını karşılaştırınız.**",
+     "beklenen": "Eşittir; iki dikme de ikişer kare köşegeni uzunluğundadır.",
      "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
       "tam": "9.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "R; dikme uzunluğu en kısa (2 birim).",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («R») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Eşittir; iki dikme de ikişer kare köşegeni uzunluğundadır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Eşittir\" yazıp dikmeleri dayanak göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dikmelerin birbirine göre durumunu yazınız.",
-     "beklenen": "Hepsi düşeydir, birbirine paraleldir.",
+     "kok": "**[PR]'nin d doğrusuna dik olup olmadığını nedeniyle açıklayınız.**",
+     "beklenen": "Diktir; iki dikme aynı noktada birleşip tek bir doğru parçası oluşturur.",
      "puan": 3,
      "oy_no": "9.3.",
      "puanlama": {
       "tam": "9.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hepsi düşeydir, birbirine paraleldir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Hepsi düşeydir, birbirine paraleldir») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Diktir; iki dikme aynı noktada birleşip tek bir doğru parçası oluşturur.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Diktir\" yazıp ortak kesim noktasını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Her noktadan d'ye düşey çizgiler; ayaklar K, L, M.; b) R; dikme uzunluğu en kısa (2 birim).; c) Hepsi düşeydir, birbirine paraleldir.",
-   "ilke": "Noktanın doğruya uzaklığı dikme boyunca ölçülür.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) İki dikme de karelerin köşegeni boyunca d'ye ulaşır ve aynı noktada keser: (P'den 2 sağa 2 aşağı, R'den 2 sola 2 yukarı).; b) Eşittir; iki dikme de ikişer kare köşegeni uzunluğundadır.; c) Diktir; iki dikme aynı noktada birleşip tek bir doğru parçası oluşturur."
   },
   {
    "no": 10,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG18",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "el feneri",
    "kok_tipi": "olumlu",
-   "kok": "Ece ve Can, AOB açısını açıölçerle ölçmüştür. Ece açının ölçüsünü 60°, Can 120° olarak bulmuştur.",
-   "gorsel": "gorseller/M532_G14.png",
-   "uyaran": "şema",
+   "kok": "Gece gökyüzünü izleyen iki arkadaş, el fenerinden çıkan ışığın hangi şekille gösterileceğini tartışıyor.",
+   "ilke": "Işının başlangıcı vardır, doğrunun ucu yoktur, doğru parçasının iki ucu bellidir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/010_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/010_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi öğrencinin ölçümü doğrudur?",
-     "beklenen": "Ece (60°).",
-     "puan": 3,
+     "kok": "**Ece ile Mert'in görüşlerinden hangisinin uygun olduğunu gerekçesiyle belirleyiniz.**",
+     "beklenen": "Mert'inki; ışık fenerde başlar ve tek yönde ilerler, bu bir ışındır.",
+     "puan": 4,
      "oy_no": "10.1.",
      "puanlama": {
-      "tam": "10.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Ece (60°).",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "10.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Mert'inki; ışık fenerde başlar ve tek yönde ilerler, bu bir ışındır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Mert'i seçip başlangıç noktasından ya da tek yönden söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Doğru ölçümün gerekçesini yazınız.",
-     "beklenen": "[OA soldaki 0'dan geçtiği için soldan başlayan (dış) ölçek okunur; bu ölçekte [OB 60'ı gösterir.",
+     "kok": "**Doğru modeline uygun bir yaşam örneği yazınız ve sınırlılığını belirtiniz.**",
+     "beklenen": "Örnek: Ufka iki yönde uzanan düz bir yol; gerçekte yolun bir sonu vardır, doğrunun yoktur.",
      "puan": 4,
      "oy_no": "10.2.",
      "puanlama": {
       "tam": "10.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "[OA soldaki 0'dan geçtiği için soldan başlayan (dış) ölçek okunur; bu ölçekte [OB 60'ı gösterir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («[OA soldaki 0'dan geçtiği için soldan başlayan (dış) ölçek…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: Ufka iki yönde uzanan düz bir yol; gerçekte yolun bir sonu vardır, doğrunun yoktur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Uygun örneği yazıp gerçekte sonlu oluşunu belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Can'ın okuduğu sayı ile doğru ölçü arasındaki ilişkiyi açıklayınız.",
-     "beklenen": "İki ölçekteki sayıların toplamı 180'dir: 180 − 60 = 120; Can öbür ölçeği okumuştur.",
-     "puan": 3,
+     "kok": "**Fener duvara tutulduğunda fenerden duvara kadar olan ışığın hangi şekille gösterileceğini yazınız.**",
+     "beklenen": "Doğru parçası; başlangıcı ve bitişi bellidir.",
+     "puan": 2,
      "oy_no": "10.3.",
      "puanlama": {
-      "tam": "10.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "İki ölçekteki sayıların toplamı 180'dir: 180 − 60 = 120; Can öbür ölçeği okumuştur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («İki ölçekteki sayıların toplamı 180'dir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "10.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Doğru parçası; başlangıcı ve bitişi bellidir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Doğru parçası yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Ece (60°).; b) [OA soldaki 0'dan geçtiği için soldan başlayan (dış) ölçek okunur; bu ölçekte [OB 60'ı gösterir.; c) İki ölçekteki sayıların toplamı 180'dir: 180 − 60 = 120; Can öbür ölçeği okumuştur.",
-   "ilke": "Kolun geçtiği 0'dan başlayan ölçek okunur.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Mert'inki; ışık fenerde başlar ve tek yönde ilerler, bu bir ışındır.; b) Örnek: Ufka iki yönde uzanan düz bir yol; gerçekte yolun bir sonu vardır, doğrunun yoktur.; c) Doğru parçası; başlangıcı ve bitişi bellidir."
   },
   {
    "no": 11,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG9",
+   "zorluk": "kolay",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "demir atölyesi",
    "kok_tipi": "olumlu",
-   "kok": "Tuğba, cetvelle ölçtüğü [ST] için defterine \"|ST| = 9 cm\" yazmıştır.",
-   "gorsel": "gorseller/M532_G17.png",
-   "uyaran": "şema",
+   "kok": "Atölyedeki çelik cetvelin 4'ten küçük bölümü kırılmıştır. Usta, bu cetvelle [PR] demir çubuğunu ölçüyor.",
+   "ilke": "Kırık cetvelde de uzunluk, iki ucun sayılarının farkıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/011_cetvel.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/011_cetvel.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tuğba'nın yazdığı doğru mudur? Gerekçenizi yazınız.",
-     "beklenen": "Yanlıştır; S 4'te, T 9'da: 9 − 4 = 5 cm.",
-     "puan": 4,
+     "kok": "**[PR]'nin uzunluğunu hesaplayınız.**",
+     "beklenen": "11 − 5 = 6 cm",
+     "puan": 3,
      "oy_no": "11.1.",
      "puanlama": {
-      "tam": "11.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yanlıştır; S 4'te, T 9'da: 9 − 4 = 5 cm.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Yanlıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "11.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "11 − 5 = 6 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): 11 − 4 = 7 işlemini yapıp cetvelin başını esas alan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tuğba [ST]'yi cetvelin 0'ından başlatarak ölçseydi T noktası hangi sayının üzerine gelirdi?",
-     "beklenen": "5.",
+     "kok": "**Bu cetvelin tek seferde ölçebileceği en büyük uzunluğu bulunuz.**",
+     "beklenen": "12 − 4 = 8 cm",
      "puan": 3,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "12 − 4 = 8 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): 12 cm yazıp kırık bölümü düşünmeyen ama farktan söz eden cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "[ST]'nin 2 katı uzunluğunda bir doğru parçası kaç cm olur?",
-     "beklenen": "10 cm.",
-     "puan": 3,
+     "kok": "**14 cm'lik bir çubuğun bu cetvelle nasıl ölçülebileceğini açıklayınız.**",
+     "beklenen": "Çubuk işaretlenerek iki parçada ölçülür; örneğin önce 8 cm, işaretten sonra 6 cm ölçülür ve toplanır.",
+     "puan": 4,
      "oy_no": "11.3.",
      "puanlama": {
-      "tam": "11.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "11.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Çubuk işaretlenerek iki parçada ölçülür; örneğin önce 8 cm, işaretten sonra 6 cm ölçülür ve toplanır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Parça parça ölçülür\" yazıp toplamı 14 cm yapan bir örnek vermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Yanlıştır; S 4'te, T 9'da: 9 − 4 = 5 cm.; b) 5.; c) 10 cm.",
-   "ilke": "Uzunluk iki ucun sayılarının farkıdır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) 11 − 5 = 6 cm; b) 12 − 4 = 8 cm; c) Çubuk işaretlenerek iki parçada ölçülür; örneğin önce 8 cm, işaretten sonra 6 cm ölçülür ve toplanır."
   },
   {
    "no": 12,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K1 hatalı tabloyu düzelt",
+   "kurgu": "KG4",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "sözlük köşesi",
    "kok_tipi": "olumlu",
-   "kok": "Murat, defterine üç şekil çizip altlarına sembollerini yazmıştır.",
-   "gorsel": "gorseller/M532_G18.png",
-   "uyaran": "şema",
+   "kok": "Sınıfın sözlük köşesine, anlatılan şekillerin sembolleri yazılıyor. Tabloya geçirilen sembollerden ikisi hatalıdır.",
+   "ilke": "Işında ilk harf başlangıç noktasıdır; doğru parçasında sıra önemli değildir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/012_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/012_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı yazılan sembolü bulunuz.",
-     "beklenen": "2 numaralı şeklin altındaki [CD.",
-     "puan": 3,
+     "kok": "**Hatalı sembolleri bulup doğrularını yazınız.**",
+     "beklenen": "1. satır [AB, 3. satır MN doğrusu olmalıdır.",
+     "puan": 4,
      "oy_no": "12.1.",
      "puanlama": {
-      "tam": "12.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2 numaralı şeklin altındaki [CD.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 numaralı şeklin altındaki [CD») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "12.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1. satır [AB, 3. satır MN doğrusu olmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalı iki satırdan yalnız birini bulup düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı sembolün doğrusunu yazınız ve nedenini açıklayınız.",
-     "beklenen": "CD doğrusu (üstünde ↔); şekil iki ucu oklu olduğu için doğrudur, ışın değildir.",
-     "puan": 4,
+     "kok": "**1. satırdaki yanlış sembolün hangi şekli gösterdiğini açıklayınız.**",
+     "beklenen": "[BA, B'den başlayıp A'dan geçen ışını gösterir; yönü terstir.",
+     "puan": 3,
      "oy_no": "12.2.",
      "puanlama": {
-      "tam": "12.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "CD doğrusu (üstünde ↔); şekil iki ucu oklu olduğu için doğrudur, ışın değildir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («CD doğrusu (üstünde ↔)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "12.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "[BA, B'den başlayıp A'dan geçen ışını gösterir; yönü terstir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Ters yazılmış\" deyip başlangıç noktasının B olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "3 numaralı şeklin başlangıç noktasını yazınız.",
-     "beklenen": "E.",
+     "kok": "**2. satırdaki şeklin sembolü [LK] yazılsaydı anlamın değişip değişmeyeceğini belirleyiniz.**",
+     "beklenen": "Değişmez; [KL] ile [LK] aynı iki uçlu doğru parçasıdır.",
      "puan": 3,
      "oy_no": "12.3.",
      "puanlama": {
       "tam": "12.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "E.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Değişmez; [KL] ile [LK] aynı iki uçlu doğru parçasıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişmez\" yazıp uçların aynı olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 2 numaralı şeklin altındaki [CD.; b) CD doğrusu (üstünde ↔); şekil iki ucu oklu olduğu için doğrudur, ışın değildir.; c) E.",
-   "ilke": "İki ucu oklu şekil doğrudur.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) 1. satır [AB, 3. satır MN doğrusu olmalıdır.; b) [BA, B'den başlayıp A'dan geçen ışını gösterir; yönü terstir.; c) Değişmez; [KL] ile [LK] aynı iki uçlu doğru parçasıdır."
   },
   {
    "no": 13,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K10 çok adımlı",
+   "kurgu": "KG8",
+   "zorluk": "zor",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "okul maketi",
    "kok_tipi": "olumlu",
-   "kok": "Pınar'ın kareli kâğıda çizdiği salyangoz motifi, uç uca eklenmiş yatay ve düşey doğru parçalarından oluşmaktadır. Her karenin kenarı 1 cm'dir.",
-   "gorsel": "gorseller/M532_G19.png",
-   "uyaran": "şema",
+   "kok": "Okul maketinin ön yüzü ince tahta çubuklarla yapılacaktır. Çizimdeki her düz çizgi tek çubuktur; her karenin kenarı 1 cm'dir.",
+   "ilke": "Yatay ve düşey parçalar kare sayılarak, eğik parçalar pergelle karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/013_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/013_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Motifteki doğru parçalarının uzunluklarını dıştan içe doğru yazınız.",
-     "beklenen": "4, 4, 3, 3, 2, 2, 1, 1 cm.",
+     "kok": "**Maketin ön yüzünde kaç çubuk kullanılacağını bulunuz.**",
+     "beklenen": "Taban, iki duvar, iki çatı kenarı ve kapının üç çubuğu: 8",
      "puan": 3,
      "oy_no": "13.1.",
      "puanlama": {
       "tam": "13.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4, 4, 3, 3, 2, 2, 1, 1 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («4, 4, 3, 3, 2, 2, 1, 1 cm») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Taban, iki duvar, iki çatı kenarı ve kapının üç çubuğu: 8",
+      "kismi": "KISMİ PUAN (1 PUAN): Kapının çubuklarını saymayıp 5 bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Motifi telden yapmak için en az kaç cm tel gerekir? İşlemlerinizi gösteriniz.",
-     "beklenen": "4 + 4 + 3 + 3 + 2 + 2 + 1 + 1 = 20 cm.",
+     "kok": "**Yatay ve düşey çubukların toplam uzunluğunu hesaplayınız.**",
+     "beklenen": "Taban 6, duvarlar 3 + 3, kapı 2 + 1 + 2: toplam 17 cm",
      "puan": 4,
      "oy_no": "13.2.",
      "puanlama": {
       "tam": "13.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4 + 4 + 3 + 3 + 2 + 2 + 1 + 1 = 20 cm.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («4 + 4 + 3 + 3 + 2 + 2 + 1 + 1 = 20 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Taban 6, duvarlar 3 + 3, kapı 2 + 1 + 2: toplam 17 cm",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız taban ile duvarları toplayıp 12 cm bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Pınar motifi dıştan 5, 5 uzunluğunda iki parça ekleyerek büyütürse tel uzunluğu ne olur?",
-     "beklenen": "20 + 10 = 30 cm.",
+     "kok": "**İki çatı çubuğunun eşit uzunlukta olduğunu cetvel kullanmadan gösteriniz.**",
+     "beklenen": "İkisi de yatayda 3, düşeyde 2 kare gider; pergelin açıklığı birine göre ayarlanıp öbürüne taşınarak da görülür.",
      "puan": 3,
      "oy_no": "13.3.",
      "puanlama": {
       "tam": "13.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "20 + 10 = 30 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («20 + 10 = 30 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "İkisi de yatayda 3, düşeyde 2 kare gider; pergelin açıklığı birine göre ayarlanıp öbürüne taşınarak da görülür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Eşit görünüyor\" yazıp kare sayma ya da pergel yolunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 4, 4, 3, 3, 2, 2, 1, 1 cm.; b) 4 + 4 + 3 + 3 + 2 + 2 + 1 + 1 = 20 cm.; c) 20 + 10 = 30 cm.",
-   "ilke": "Toplam uzunluk parçaların toplamıdır; motif kuralı korunur.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Taban, iki duvar, iki çatı kenarı ve kapının üç çubuğu: 8; b) Taban 6, duvarlar 3 + 3, kapı 2 + 1 + 2: toplam 17 cm; c) İkisi de yatayda 3, düşeyde 2 kare gider; pergelin açıklığı birine göre ayarlanıp öbürüne taşınarak da görülür."
   },
   {
    "no": 14,
    "tur": "açık uçlu",
-   "puan": 10,
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 belge okuma",
+   "kurgu": "KG17",
    "zorluk": "orta",
-   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "hata grafiği",
    "kok_tipi": "olumlu",
-   "kok": "İlayda ve Okan gönyeyle d doğrusuna birer dikme çizmiştir. İlayda'nın çizimi I'de, Okan'ın çizimi II'dedir. İlayda, \"Ben de gönye kullandım, benim çizimim de dikmedir.\" demiştir.",
-   "gorsel": "gorseller/M532_G21.png",
-   "uyaran": "şema",
+   "kok": "Matematik öğretmeni, çizim haftasında yapılan hataları sayıp grafiğe aktarıyor ve en sık görülen hatalar için uyarı hazırlıyor.",
+   "ilke": "Pergelin açıklığı sabit kalmalı, uzunluk iki sayının farkıyla bulunmalıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/014_yatay.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/014_yatay.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "İlayda'nın düşüncesine katılıyor musunuz? Gerekçenizi yazınız.",
-     "beklenen": "Hayır; gönyenin dik kenarı d'nin üzerine oturtulmamış, çizgi d ile 90° yapmıyor.",
+     "kok": "**En sık yapılan hatanın çizilen çemberi nasıl bozacağını açıklayınız.**",
+     "beklenen": "Açıklık kayınca noktaların merkeze uzaklığı değişir; çizgi başladığı yerde birleşmez, çember olmaz.",
      "puan": 4,
      "oy_no": "14.1.",
      "puanlama": {
       "tam": "14.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; gönyenin dik kenarı d'nin üzerine oturtulmamış, çizgi d ile 90° yapmıyor.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Açıklık kayınca noktaların merkeze uzaklığı değişir; çizgi başladığı yerde birleşmez, çember olmaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Çember bozulur\" yazıp merkeze uzaklığın değiştiğini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İlayda'nın çizimini nasıl düzelteceğini adım adım yazınız.",
-     "beklenen": "Gönyenin bir dik kenarını d'ye tam oturtmalı, diğer dik kenar boyunca çizmelidir.",
+     "kok": "**Cetvelin 1'inden başlayıp bitişte 5'i okuyan ve 5 cm yazan öğrencinin doğru sonucunu bulunuz.**",
+     "beklenen": "5 − 1 = 4 cm",
      "puan": 3,
      "oy_no": "14.2.",
      "puanlama": {
       "tam": "14.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Gönyenin bir dik kenarını d'ye tam oturtmalı, diğer dik kenar boyunca çizmelidir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Gönyenin bir dik kenarını d'ye tam oturtmalı, diğer dik kenar boyunca…») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "5 − 1 = 4 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): Farkı alması gerektiğini yazıp sonucu bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çizimin dikme olup olmadığını başka hangi araçla kontrol edebilir?",
-     "beklenen": "Açıölçerle: kesişme noktasında 90° olup olmadığına bakarak.",
+     "kok": "**Gönyenin doğrudan kaymasını önlemek için uygulanabilir bir öneri yazınız.**",
+     "beklenen": "Örnek: Gönyenin dik kenarı, doğru boyunca sabitlenen cetvele dayanır.",
      "puan": 3,
      "oy_no": "14.3.",
      "puanlama": {
       "tam": "14.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Açıölçerle: kesişme noktasında 90° olup olmadığına bakarak.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: Gönyenin dik kenarı, doğru boyunca sabitlenen cetvele dayanır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Dikkatli çizilmeli\" gibi genel bir öneri yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Hayır; gönyenin dik kenarı d'nin üzerine oturtulmamış, çizgi d ile 90° yapmıyor.; b) Gönyenin bir dik kenarını d'ye tam oturtmalı, diğer dik kenar boyunca çizmelidir.; c) Açıölçerle: kesişme noktasında 90° olup olmadığına bakarak.",
-   "ilke": "Dikme doğruyla 90° yapar.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Açıklık kayınca noktaların merkeze uzaklığı değişir; çizgi başladığı yerde birleşmez, çember olmaz.; b) 5 − 1 = 4 cm; c) Örnek: Gönyenin dik kenarı, doğru boyunca sabitlenen cetvele dayanır."
   },
   {
    "no": 15,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K6 araçla ölçme ve inşa",
+   "kurgu": "KG1",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "iki pergel",
    "kok_tipi": "olumlu",
-   "kok": "Hakan'ın pergelle çember çizme adımları numaralı kartlarda karışık verilmiştir.",
-   "gorsel": "gorseller/M532_G23.png",
-   "uyaran": "şema",
+   "kok": "I ve II numaralı pergeller cetvel üzerinde çizimdeki gibi açılıyor. İki pergelle, aynı O noktası merkez alınarak birer çember çizilecektir.",
+   "ilke": "Açıklık, iğne ile kalemin sayıları arasındaki farktır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/015_pergel.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/015_pergel.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Adımları doğru sıraya koyunuz.",
-     "beklenen": "3 - 1 - 4 - 2.",
+     "kok": "**İki çemberin yarıçaplarını bulunuz.**",
+     "beklenen": "I: 3 − 0 = 3 cm, II: 9 − 4 = 5 cm",
      "puan": 4,
      "oy_no": "15.1.",
      "puanlama": {
       "tam": "15.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3 - 1 - 4 - 2.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («3 - 1 - 4 - 2») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "I: 3 − 0 = 3 cm, II: 9 − 4 = 5 cm",
+      "kismi": "KISMİ PUAN (2 PUAN): II için 9 cm yazıp I'i doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "1 numaralı karttaki kırmızı nokta, çizilecek çemberin hangi parçası olur? Açıklayınız.",
-     "beklenen": "Çemberin merkezi; pergelin iğnesi bu noktaya batırılır.",
+     "kok": "**Çemberlerin çapları arasındaki farkı hesaplayınız.**",
+     "beklenen": "10 − 6 = 4 cm",
      "puan": 3,
      "oy_no": "15.2.",
      "puanlama": {
       "tam": "15.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çemberin merkezi; pergelin iğnesi bu noktaya batırılır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Çemberin merkezi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "10 − 6 = 4 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): Yarıçapların farkını (2 cm) yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "3 numaralı karttaki ayara göre çizilen çemberin çapı kaç cm'dir?",
-     "beklenen": "Açıklık 3 cm, çap 6 cm.",
+     "kok": "**O'ya 4 cm uzaktaki bir noktanın iki çembere göre yerini belirleyiniz.**",
+     "beklenen": "I. çemberin dışında, II. çemberin içindedir; 3 < 4 < 5.",
      "puan": 3,
      "oy_no": "15.3.",
      "puanlama": {
       "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Açıklık 3 cm, çap 6 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "I. çemberin dışında, II. çemberin içindedir; 3 < 4 < 5.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir çembere göre yerini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3 - 1 - 4 - 2.; b) Çemberin merkezi; pergelin iğnesi bu noktaya batırılır.; c) Açıklık 3 cm, çap 6 cm.",
-   "ilke": "Pergel açıklığı yarıçaptır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 2,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) I: 3 − 0 = 3 cm, II: 9 − 4 = 5 cm; b) 10 − 6 = 4 cm; c) I. çemberin dışında, II. çemberin içindedir; 3 < 4 < 5."
   },
   {
    "no": 16,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG7",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "geometri yazılımı",
    "kok_tipi": "olumlu",
-   "kok": "Doruk'un geometri yazılımındaki çizimi ekranda görülmektedir.",
-   "gorsel": "gorseller/M532_G24.png",
-   "uyaran": "şema",
+   "kok": "Ahmet, geometri yazılımında \"kedi yüzü\" taslağı için birkaç şekil çiziyor. Bıyıklar ışın, kulak kenarları doğru parçası, tabandaki çizgi doğrudur.",
+   "ilke": "Işının sembolünde önce başlangıç noktası yazılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/016_ekran.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/016_ekran.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ekrandaki ışını sembolle yazınız.",
-     "beklenen": "[KL.",
+     "kok": "**Ekrandaki ışınları sembolleriyle yazınız.**",
+     "beklenen": "[AB, [CD",
      "puan": 3,
      "oy_no": "16.1.",
      "puanlama": {
       "tam": "16.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "[KL.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "[AB, [CD",
+      "kismi": "KISMİ PUAN (1 PUAN): Işınlardan yalnız birini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ekrandaki doğru parçalarını sembolle yazınız.",
-     "beklenen": "[MN] ve [SY].",
-     "puan": 3,
+     "kok": "**Uzunluğu ölçülebilecek şekilleri belirtip nedenini yazınız.**",
+     "beklenen": "[KL] ve [LM] doğru parçaları (ve çemberin yarıçapı); iki uçları bellidir.",
+     "puan": 4,
      "oy_no": "16.2.",
      "puanlama": {
-      "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "[MN] ve [SY].",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («[MN] ve [SY]») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "16.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "[KL] ve [LM] doğru parçaları (ve çemberin yarıçapı); iki uçları bellidir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Doğru parçalarını yazıp nedenini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ekrandaki doğruyu adlandırınız ve uzunluğunun neden ölçülemediğini açıklayınız.",
-     "beklenen": "PR doğrusu; iki yönde sınırsız uzadığı için uzunluğu yoktur.",
-     "puan": 4,
+     "kok": "**Çemberin tam içine sığan en uzun doğru parçasının nasıl çizileceğini açıklayınız.**",
+     "beklenen": "O merkezinden geçip çemberin iki noktasını birleştiren çap çizilir.",
+     "puan": 3,
      "oy_no": "16.3.",
      "puanlama": {
-      "tam": "16.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "PR doğrusu; iki yönde sınırsız uzadığı için uzunluğu yoktur.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («PR doğrusu») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "16.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "O merkezinden geçip çemberin iki noktasını birleştiren çap çizilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Çap\" yazıp merkezden geçtiğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) [KL.; b) [MN] ve [SY].; c) PR doğrusu; iki yönde sınırsız uzadığı için uzunluğu yoktur.",
-   "ilke": "Doğru, ışın ve doğru parçası uç noktaları ve oklarıyla ayırt edilir.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) [AB, [CD; b) [KL] ve [LM] doğru parçaları (ve çemberin yarıçapı); iki uçları bellidir.; c) O merkezinden geçip çemberin iki noktasını birleştiren çap çizilir."
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "puan": 10,
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG4",
    "zorluk": "zor",
-   "oyss_kalip": "K4 seç + gerekçelendir",
-   "baglam": true,
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Kareli kâğıtta yatay [AB], düşey [CD] ve eğik [EF] çizilmiştir. Her karenin kenarı 1 birimdir. Hira, \"[EF]'nin uzunluğu 3 + 2 = 5 birimdir.\" demiştir.",
-   "gorsel": "gorseller/M532_G31.png",
-   "uyaran": "şema",
+   "kok": "Kareli kâğıtta [AB] ve [CD] çizilmiştir. Umut, \"[AB] 3 + 1 = 4 birim, [CD] de 2 + 2 = 4 birim olduğundan uzunlukları eşittir.\" diyor.",
+   "ilke": "Eğik parça, iki nokta arasındaki en kısa yoldur; uzunluğu cetvel ya da pergelle karşılaştırılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/017_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/017_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "[AB] ve [CD]'nin uzunluklarını yazınız.",
-     "beklenen": "[AB] 5 birim, [CD] 3 birim.",
-     "puan": 3,
+     "kok": "**Umut'un hesabındaki hatayı açıklayınız.**",
+     "beklenen": "Sağa ve yukarı gidişleri toplamıştır; eğik parçanın uzunluğu bu toplama eşit değildir, ondan kısadır.",
+     "puan": 4,
      "oy_no": "17.1.",
      "puanlama": {
-      "tam": "17.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "[AB] 5 birim, [CD] 3 birim.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («[AB] 5 birim, [CD] 3 birim») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "17.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Sağa ve yukarı gidişleri toplamıştır; eğik parçanın uzunluğu bu toplama eşit değildir, ondan kısadır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Eğik olduğu için olmaz\" yazıp toplamla ilişkisini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hira'nın düşüncesi doğru mudur? Gerekçenizi yazınız.",
-     "beklenen": "Yanlıştır; eğik parçanın uzunluğu kare kenarlarının toplamı değildir. E'den F'ye düz gidilir, sağa ve yukarı gidişlerin toplamından kısadır.",
+     "kok": "**İki parçayı pergelle nasıl karşılaştıracağınızı adım adım yazınız.**",
+     "beklenen": "Pergel A ile B arası kadar açılır, açıklık değişmeden iğne C'ye konur, kalemin D'ye göre yerine bakılır.",
      "puan": 4,
      "oy_no": "17.2.",
      "puanlama": {
       "tam": "17.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yanlıştır; eğik parçanın uzunluğu kare kenarlarının toplamı değildir. E'den F'ye düz gidilir, sağa ve yukarı gidişlerin toplamından kısadır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Yanlıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Pergel A ile B arası kadar açılır, açıklık değişmeden iğne C'ye konur, kalemin D'ye göre yerine bakılır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Pergeli açma adımını yazıp karşılaştırma adımını yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "[EF]'yi [CD] ile nasıl karşılaştırabilirsiniz? Bir araç önererek açıklayınız.",
-     "beklenen": "Pergeli [CD] kadar açıp E'ye batırırız; kalem ucu F'ye ulaşmaz, [EF] daha uzundur. (Ya da cetvelle ölçülür.)",
-     "puan": 3,
+     "kok": "**Pergel ya da cetvelle ölçerek hangi parçanın uzun olduğunu yazınız.**",
+     "beklenen": "[AB] daha uzundur.",
+     "puan": 2,
      "oy_no": "17.3.",
      "puanlama": {
-      "tam": "17.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Pergeli [CD] kadar açıp E'ye batırırız; kalem ucu F'ye ulaşmaz, [EF] daha uzundur. (Ya da cetvelle ölçülür.)",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Pergeli [CD] kadar açıp E'ye batırırız») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "17.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "[AB] daha uzundur.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) [AB] 5 birim, [CD] 3 birim.; b) Yanlıştır; eğik parçanın uzunluğu kare kenarlarının toplamı değildir. E'den F'ye düz gidilir, sağa ve yukarı gidişlerin toplamından kısadır.; c) Pergeli [CD] kadar açıp E'ye batırırız; kalem ucu F'ye ulaşmaz, [EF] daha uzundur. (Ya da cetvelle ölçülür.)",
-   "ilke": "Eğik parça kare sayarak ölçülmez; pergel ya da cetvelle karşılaştırılır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Sağa ve yukarı gidişleri toplamıştır; eğik parçanın uzunluğu bu toplama eşit değildir, ondan kısadır.; b) Pergel A ile B arası kadar açılır, açıklık değişmeden iğne C'ye konur, kalemin D'ye göre yerine bakılır.; c) [AB] daha uzundur."
   },
   {
    "no": 18,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "kolay",
-   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 çok adımlı",
+   "kurgu": "KG15",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "gözlem parkuru",
    "kok_tipi": "olumlu",
-   "kok": "Ucu kırık cetveliyle [PR]'yi ölçen Barış, \"[PR] 6 cm'dir.\" demiştir.",
-   "gorsel": "gorseller/M532_G32.png",
-   "uyaran": "şema",
+   "kok": "Kuş gözlem parkurunun krokisi cetvelin üzerine konmuştur. K giriş, L gözlem kulesi, M göl kıyısıdır. Krokide 1 cm, gerçekte 20 m'yi gösteriyor.",
+   "ilke": "Krokideki uzunluk iki sayının farkıdır; gerçek uzunluk ölçekle çarpılarak bulunur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/018_cetvel.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/018_cetvel.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Barış'ın söylediği doğru mudur? Gerekçenizi yazınız.",
-     "beklenen": "Yanlıştır; P 2'de, R 6'da; uzunluk 6 − 2 = 4 cm.",
-     "puan": 4,
+     "kok": "**Giriş ile kule arasındaki gerçek uzaklığı hesaplayınız.**",
+     "beklenen": "4 − 1 = 3 cm; 3 × 20 = 60 m",
+     "puan": 3,
      "oy_no": "18.1.",
      "puanlama": {
-      "tam": "18.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yanlıştır; P 2'de, R 6'da; uzunluk 6 − 2 = 4 cm.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Yanlıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "18.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4 − 1 = 3 cm; 3 × 20 = 60 m",
+      "kismi": "KISMİ PUAN (1 PUAN): 3 cm'yi bulup metreye çevirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kırık cetvelle ölçüm yaparken nelere dikkat edilmelidir?",
-     "beklenen": "Doğru parçasının bir ucu cetveldeki bir sayıya hizalanır, iki ucun sayılarının farkı alınır.",
-     "puan": 3,
+     "kok": "**Kule ile göl arasının, giriş ile kule arasından kaç metre uzun olduğunu bulunuz.**",
+     "beklenen": "9 − 4 = 5 cm, 100 m; 100 − 60 = 40 m",
+     "puan": 4,
      "oy_no": "18.2.",
      "puanlama": {
-      "tam": "18.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Doğru parçasının bir ucu cetveldeki bir sayıya hizalanır, iki ucun sayılarının farkı alınır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Doğru parçasının bir ucu cetveldeki bir sayıya hizalanır, iki ucun…») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "18.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "9 − 4 = 5 cm, 100 m; 100 − 60 = 40 m",
+      "kismi": "KISMİ PUAN (2 PUAN): 100 m'yi bulup farkı almayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "[PR]'nin 3 katı uzunluğundaki doğru parçası kaç cm olur?",
-     "beklenen": "12 cm.",
+     "kok": "**Tam yolun ortasına konacak bankın krokide hangi sayının hizasında olacağını belirleyiniz.**",
+     "beklenen": "K ile M arası 8 cm, yarısı 4 cm; 1 + 4 = 5",
      "puan": 3,
      "oy_no": "18.3.",
      "puanlama": {
       "tam": "18.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "K ile M arası 8 cm, yarısı 4 cm; 1 + 4 = 5",
+      "kismi": "KISMİ PUAN (1 PUAN): Yolun yarısını 4 cm bulup 4'ün hizası diyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Yanlıştır; P 2'de, R 6'da; uzunluk 6 − 2 = 4 cm.; b) Doğru parçasının bir ucu cetveldeki bir sayıya hizalanır, iki ucun sayılarının farkı alınır.; c) 12 cm.",
-   "ilke": "Uzunluk iki ucun sayılarının farkıdır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) 4 − 1 = 3 cm; 3 × 20 = 60 m; b) 9 − 4 = 5 cm, 100 m; 100 − 60 = 40 m; c) K ile M arası 8 cm, yarısı 4 cm; 1 + 4 = 5"
   },
   {
    "no": 19,
@@ -1058,55 +1252,56 @@
    "oyss_kalip": "K6 araçla ölçme ve inşa",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kareli zeminde d doğrusu ile d üzerinde olmayan A ve B noktaları verilmiştir. Bu noktalar iki çeşmeyi, d doğrusu bir sulama kanalını göstermektedir.",
+   "kok": "Kareli zemindeki A ve B noktaları iki çeşmeyi, d doğrusu bir sulama kanalını gösteriyor. Çeşmelerden kanala en kısa yoldan birer boru döşenecektir. Her karenin kenarı 1 birimdir.",
    "gorsel": "gorseller/O019.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "A ve B'den d'ye dikmeler çiziniz.",
-     "beklenen": "A ve B'den aşağı doğru düşey çizgiler.",
+     "kok": "**A ve B noktalarından d doğrusuna dikmeler çiziniz.**",
+     "beklenen": "A'dan ve B'den d'ye inen düşey iki çizgi",
      "puan": 3,
      "oy_no": "19.1.",
      "puanlama": {
       "tam": "19.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A ve B'den aşağı doğru düşey çizgiler.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "A'dan ve B'den d'ye inen düşey iki çizgi",
+      "kismi": "KISMİ PUAN (1 PUAN): Dikmelerden yalnız birini doğru çizen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi çeşme kanala daha yakındır? Kaç birim yakındır?",
-     "beklenen": "B; A 4 birim, B 2 birim uzakta: 2 birim daha yakın.",
+     "kok": "**Hangi çeşmenin borusunun kaç birim daha kısa olduğunu bulunuz.**",
+     "beklenen": "A'nın borusu 4, B'ninki 2 birimdir; B'ninki 4 − 2 = 2 birim daha kısadır.",
      "puan": 4,
      "oy_no": "19.2.",
      "puanlama": {
       "tam": "19.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "B; A 4 birim, B 2 birim uzakta: 2 birim daha yakın.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («B; A 4 birim, B 2 birim uzakta – 2 birim daha yakın») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "A'nın borusu 4, B'ninki 2 birimdir; B'ninki 4 − 2 = 2 birim daha kısadır.",
+      "kismi": "KISMİ PUAN (2 PUAN): İki boruyu 4 ve 2 birim bulup farkı yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki dikmenin d'yi kestiği noktalar arasındaki uzaklığı yazınız.",
-     "beklenen": "5 birim.",
+     "kok": "**Bir öğrenci A'dan d'ye eğik bir boru çizerse boru uzunluğunun nasıl değişeceğini açıklayınız.**",
+     "beklenen": "Uzar; bir noktadan doğruya en kısa parça dikmedir.",
      "puan": 3,
      "oy_no": "19.3.",
      "puanlama": {
       "tam": "19.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5 birim.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Uzar; bir noktadan doğruya en kısa parça dikmedir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Uzar\" yazıp dikmeyle karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) A ve B'den aşağı doğru düşey çizgiler.; b) B; A 4 birim, B 2 birim uzakta: 2 birim daha yakın.; c) 5 birim.",
+   "beklenen": "a) A'dan ve B'den d'ye inen düşey iki çizgi; b) A'nın borusu 4, B'ninki 2 birimdir; B'ninki 4 − 2 = 2 birim daha kısadır.; c) Uzar; bir noktadan doğruya en kısa parça dikmedir.",
    "ilke": "Noktadan doğruya uzaklık dikme boyunca ölçülür.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -1116,178 +1311,196 @@
    "oyss_kalip": "K14 model çizdir",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece, kareli zeminde K ve L noktalarını işaretlemiştir.",
+   "kok": "Ece, kareli zeminde K ve L noktalarını işaretliyor. Aynı iki noktayı kullanarak farklı şekiller çizecektir. Her karenin kenarı 1 birimdir.",
    "gorsel": "gorseller/O020.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "K ve L'den geçen doğruyu çiziniz ve sembolle gösteriniz.",
-     "beklenen": "K ve L'den geçen, iki ucu oklu çizgi; KL (üstünde ↔).",
-     "puan": 4,
+     "kok": "**K ve L'den geçen doğruyu çizip bu doğrunun iki farklı adını yazınız.**",
+     "beklenen": "İki ucu oklu çizgi; KL doğrusu ve LK doğrusu",
+     "puan": 3,
      "oy_no": "20.1.",
      "puanlama": {
-      "tam": "20.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "K ve L'den geçen, iki ucu oklu çizgi; KL (üstünde ↔).",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («K ve L'den geçen, iki ucu oklu çizgi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "20.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "İki ucu oklu çizgi; KL doğrusu ve LK doğrusu",
+      "kismi": "KISMİ PUAN (1 PUAN): Doğruyu çizip yalnız bir ad yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "L'de başlayıp K'den geçen ışını çiziniz ve sembolle gösteriniz.",
-     "beklenen": "L'den K yönüne, K'nin ötesine oklu çizgi; [LK.",
-     "puan": 3,
+     "kok": "**L'de başlayıp K'den geçen ışını çiziniz ve sembolle gösteriniz.**",
+     "beklenen": "L'den K'ye uzanan, K'nin ötesinde ok bulunan çizgi; [LK",
+     "puan": 4,
      "oy_no": "20.2.",
      "puanlama": {
-      "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "L'den K yönüne, K'nin ötesine oklu çizgi; [LK.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («L'den K yönüne, K'nin ötesine oklu çizgi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "20.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "L'den K'ye uzanan, K'nin ötesinde ok bulunan çizgi; [LK",
+      "kismi": "KISMİ PUAN (2 PUAN): Işını doğru çizip sembolü [KL yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "[KL]'nin uzunluğunu yazınız.",
-     "beklenen": "5 birim.",
+     "kok": "**Bu üç şekilden yalnız [KL]'nin ölçülebilmesinin nedenini uzunluğunu da yazarak açıklayınız.**",
+     "beklenen": "[KL]'nin iki ucu bellidir, 5 birimdir; doğru ve ışın sınırsız uzar.",
      "puan": 3,
      "oy_no": "20.3.",
      "puanlama": {
       "tam": "20.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5 birim.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "[KL]'nin iki ucu bellidir, 5 birimdir; doğru ve ışın sınırsız uzar.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız 5 birim yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) K ve L'den geçen, iki ucu oklu çizgi; KL (üstünde ↔).; b) L'den K yönüne, K'nin ötesine oklu çizgi; [LK.; c) 5 birim.",
+   "beklenen": "a) İki ucu oklu çizgi; KL doğrusu ve LK doğrusu; b) L'den K'ye uzanan, K'nin ötesinde ok bulunan çizgi; [LK; c) [KL]'nin iki ucu bellidir, 5 birimdir; doğru ve ışın sınırsız uzar.",
    "ilke": "Doğru, ışın ve doğru parçası farklı sembollerle gösterilir.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "orta",
-   "oyss_kalip": "K8 belge okuma",
-   "baglam": true,
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K14 model çizdir",
+   "kurgu": "KG2",
+   "zorluk": "kolay",
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Bir okulun izcilik kulübü, kamp haritası için bir açıklama kartı hazırlamıştır.",
-   "belge": {
-    "baslik": "Kamp alanı yol kartı",
-    "satirlar": [
-     "1. Nehir kenarındaki yol iki yönde de kamp alanının dışına uzanır.",
-     "2. Gözetleme kulesinden çıkan fener ışığı tek yönde uzanır.",
-     "3. Çadır ile mutfak arasındaki yol 40 m'dir."
-    ]
+   "kok": "Boş kâğıtta yalnız A ve B noktaları vardır. Aynı iki noktayla farklı şekiller çizilecek ve karşılaştırılacaktır.",
+   "ilke": "Doğru, zıt yönlü iki ışının birleşimi olarak düşünülebilir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/021_duzlem.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/021_duzlem.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "uyaran": "belge",
    "parts": [
     {
      "label": "a",
-     "kok": "Karttaki her yolun hangi geometrik şekille modelleneceğini yazınız.",
-     "beklenen": "1 doğru, 2 ışın, 3 doğru parçası.",
+     "kok": "**[AB]'yi kırmızı, [BA ışınını mavi kalemle çiziniz.**",
+     "beklenen": "Kırmızı: A ile B arası. Mavi: B'den başlayıp A'nın ötesinde okla biten çizgi",
      "puan": 4,
      "oy_no": "21.1.",
      "puanlama": {
       "tam": "21.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 doğru, 2 ışın, 3 doğru parçası.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («1 doğru, 2 ışın, 3 doğru parçası») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "Kırmızı: A ile B arası. Mavi: B'den başlayıp A'nın ötesinde okla biten çizgi",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir şekli doğru çizen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi yolun uzunluğu haritada ölçülebilir? Nedenini açıklayınız.",
-     "beklenen": "3. yol; iki ucu belli olduğu için doğru parçasıdır.",
+     "kok": "**İki şeklin ortak bölümünü adlandırınız.**",
+     "beklenen": "[AB] doğru parçasının tamamı ortaktır.",
      "puan": 3,
      "oy_no": "21.2.",
      "puanlama": {
       "tam": "21.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3. yol; iki ucu belli olduğu için doğru parçasıdır.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («3. yol») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "[AB] doğru parçasının tamamı ortaktır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız A ve B noktalarını yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "2. yolu harita üzerinde çizerken hangi noktadan başlarsınız? Açıklayınız.",
-     "beklenen": "Gözetleme kulesinden; ışının başlangıç noktası kuledir.",
+     "kok": "**[AB ile [BA ışınları birlikte çizildiğinde ortaya çıkan şekli açıklayınız.**",
+     "beklenen": "AB doğrusu oluşur; ışınlar iki zıt yönde sınırsız uzar.",
      "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
       "tam": "21.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Gözetleme kulesinden; ışının başlangıç noktası kuledir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Gözetleme kulesinden») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "AB doğrusu oluşur; ışınlar iki zıt yönde sınırsız uzar.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Doğru\" yazıp iki yönde uzamayı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 1 doğru, 2 ışın, 3 doğru parçası.; b) 3. yol; iki ucu belli olduğu için doğru parçasıdır.; c) Gözetleme kulesinden; ışının başlangıç noktası kuledir.",
-   "ilke": "İki yönde sınırsız: doğru; tek yönde: ışın; iki ucu belli: doğru parçası.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Kırmızı: A ile B arası. Mavi: B'den başlayıp A'nın ötesinde okla biten çizgi; b) [AB] doğru parçasının tamamı ortaktır.; c) AB doğrusu oluşur; ışınlar iki zıt yönde sınırsız uzar."
   },
   {
    "no": 22,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG5",
+   "zorluk": "zor",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "çim saha",
    "kok_tipi": "olumlu",
-   "kok": "Gizem, açıklığı 3 cm olan pergelle K ve L merkezli iki çember çizmiştir. Kardeşi Ozan, \"Sağdaki çember daha büyüktür.\" demiştir.",
-   "gorsel": "gorseller/M532_G12.png",
-   "uyaran": "şema",
+   "kok": "Çim sahada A ve B noktalarına birer fıskiye konacaktır. Her fıskiye, kendisi merkez olan bir çemberin içini sular. A fıskiyesinin suladığı bölge çizilmiştir; her karenin kenarı 1 m'dir.",
+   "ilke": "İki çember, merkezleri arasındaki uzaklık yarıçapların toplamına eşitse tek noktada değer.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/022_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/022_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ozan'ın düşüncesine katılıyor musunuz? Gerekçenizi yazınız.",
-     "beklenen": "Hayır; iki çember aynı açıklıkla çizildi, yarıçapları 3 cm ve eşittir.",
-     "puan": 4,
+     "kok": "**A fıskiyesinin suyunun ulaştığı en uzak mesafeyi ve sulanan çemberin çapını bulunuz.**",
+     "beklenen": "Yarıçap 3 m, çap 6 m",
+     "puan": 3,
      "oy_no": "22.1.",
      "puanlama": {
-      "tam": "22.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Hayır; iki çember aynı açıklıkla çizildi, yarıçapları 3 cm ve eşittir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "22.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yarıçap 3 m, çap 6 m",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız yarıçapı ya da yalnız çapı doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "İki çember birbirine değmiyorsa K ile L arasındaki uzaklık için ne söyleyebilirsiniz?",
-     "beklenen": "6 cm'den fazladır (3 + 3).",
-     "puan": 3,
+     "kok": "**B fıskiyesi de 3 m'ye su atarsa iki bölgenin birbirine değip değmeyeceğini hesaplayarak belirleyiniz.**",
+     "beklenen": "Değmez; A ile B arası 8 m, 3 + 3 = 6 m; arada 2 m kalır.",
+     "puan": 4,
      "oy_no": "22.2.",
      "puanlama": {
-      "tam": "22.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6 cm'den fazladır (3 + 3).",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 cm'den fazladır (3 + 3)») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "22.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Değmez; A ile B arası 8 m, 3 + 3 = 6 m; arada 2 m kalır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 8 m'yi bulup 6 m ile karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "L merkezli çemberden 2 kat büyük çapta bir çember için pergel açıklığı kaç cm olmalıdır?",
-     "beklenen": "Çap 12 cm, açıklık 6 cm.",
+     "kok": "**İki fıskiyenin yarıçapları eşit olacaksa bölgelerin tam değmesi için yarıçapın kaç m olacağını bulunuz.**",
+     "beklenen": "8 ÷ 2 = 4 m",
      "puan": 3,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Çap 12 cm, açıklık 6 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Çap 12 cm, açıklık 6 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "8 ÷ 2 = 4 m",
+      "kismi": "KISMİ PUAN (1 PUAN): Yarıçapların toplamının 8 m olması gerektiğini yazıp bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Hayır; iki çember aynı açıklıkla çizildi, yarıçapları 3 cm ve eşittir.; b) 6 cm'den fazladır (3 + 3).; c) Çap 12 cm, açıklık 6 cm.",
-   "ilke": "Pergel açıklığı yarıçaptır; çemberin büyüklüğünü yarıçap belirler.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) Yarıçap 3 m, çap 6 m; b) Değmez; A ile B arası 8 m, 3 + 3 = 6 m; arada 2 m kalır.; c) 8 ÷ 2 = 4 m"
   },
   {
    "no": 23,
@@ -1297,55 +1510,56 @@
    "oyss_kalip": "K6 araçla ölçme",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yasin, AOB açısını açıölçerle şekildeki gibi ölçmüştür.",
+   "kok": "Çatı ustası Yasin, planda gördüğü AOB açısını açıölçerle ölçüyor.",
    "gorsel": "gorseller/O023.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "AOB açısının ölçüsünü yazınız.",
-     "beklenen": "150°.",
+     "kok": "**AOB açısının ölçüsünü yazınız.**",
+     "beklenen": "150°",
      "puan": 3,
      "oy_no": "23.1.",
      "puanlama": {
       "tam": "23.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "150°.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "150°",
+      "kismi": "KISMİ PUAN (1 PUAN): Aynı çizgideki 30'u okuyan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ölçüyü hangi ölçekten okuduğunuzu ve nedenini yazınız.",
-     "beklenen": "[OA sağdaki 0'dan geçtiği için sağdan başlayan ölçek okunur.",
+     "kok": "**Ölçüyü hangi ölçekten okuduğunuzu nedeniyle açıklayınız.**",
+     "beklenen": "[OA sağdaki 0'dan geçtiği için sağdaki 0'dan başlayan ölçek okunur.",
      "puan": 4,
      "oy_no": "23.2.",
      "puanlama": {
       "tam": "23.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "[OA sağdaki 0'dan geçtiği için sağdan başlayan ölçek okunur.",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «[OA sağdaki 0'dan geçtiği için sağdan başlayan ölçek okunur»).",
+      "tam_cevap": "[OA sağdaki 0'dan geçtiği için sağdaki 0'dan başlayan ölçek okunur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Ölçeği doğru belirtip 0 çizgisinden söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "AOB açısını açı türüne göre sınıflandırınız.",
-     "beklenen": "Geniş açı (90°'den büyük, 180°'den küçük).",
+     "kok": "**Usta açıyı 60° küçültürse elde edilecek açının ölçüsünü ve türünü belirleyiniz.**",
+     "beklenen": "150 − 60 = 90°; dik açı",
      "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
       "tam": "23.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Geniş açı (90°'den büyük, 180°'den küçük).",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Geniş açı (90°'den büyük, 180°'den küçük)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "150 − 60 = 90°; dik açı",
+      "kismi": "KISMİ PUAN (1 PUAN): 90°'yi bulup türünü yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 150°.; b) [OA sağdaki 0'dan geçtiği için sağdan başlayan ölçek okunur.; c) Geniş açı (90°'den büyük, 180°'den küçük).",
+   "beklenen": "a) 150°; b) [OA sağdaki 0'dan geçtiği için sağdaki 0'dan başlayan ölçek okunur.; c) 150 − 60 = 90°; dik açı",
    "ilke": "Kolun geçtiği 0'dan başlayan ölçek okunur.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 24,
@@ -1355,55 +1569,56 @@
    "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Merkezi M olan bir çember ile K, L, N, P, R ve S noktaları verilmiştir.",
+   "kok": "M merkezli çember bir göletin kıyısını, K, L, N, P, R ve S noktaları ördeklerin yerlerini gösteriyor.",
    "gorsel": "gorseller/O024.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Çemberin üzerindeki noktaları yazınız.",
-     "beklenen": "K, L, N.",
+     "kok": "**Tam kıyıda, yani çemberin üzerinde bulunan ördekleri yazınız.**",
+     "beklenen": "K, L ve N",
      "puan": 3,
      "oy_no": "24.1.",
      "puanlama": {
       "tam": "24.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "K, L, N.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («K, L, N») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "K, L ve N",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç noktadan yalnız ikisini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Merkez dışında çemberin iç bölgesindeki noktayı yazınız.",
-     "beklenen": "P.",
-     "puan": 3,
+     "kok": "**P ile R'nin M'ye uzaklıklarını yarıçapla karşılaştırınız.**",
+     "beklenen": "P'nin uzaklığı yarıçaptan küçük, R'ninki büyüktür.",
+     "puan": 4,
      "oy_no": "24.2.",
      "puanlama": {
-      "tam": "24.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "P.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "24.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "P'nin uzaklığı yarıçaptan küçük, R'ninki büyüktür.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir noktayı doğru karşılaştıran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "R noktasının M'ye uzaklığını yarıçapla karşılaştırınız ve nedenini açıklayınız.",
-     "beklenen": "Yarıçaptan büyüktür; R çemberin dış bölgesindedir.",
-     "puan": 4,
+     "kok": "**[MK] ile [ML]'nin uzunluklarının eşit olup olmadığını nedeniyle belirleyiniz.**",
+     "beklenen": "Eşittir; ikisi de çemberin yarıçapıdır.",
+     "puan": 3,
      "oy_no": "24.3.",
      "puanlama": {
-      "tam": "24.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Yarıçaptan büyüktür; R çemberin dış bölgesindedir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Yarıçaptan büyüktür») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "24.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Eşittir; ikisi de çemberin yarıçapıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Eşittir\" yazıp yarıçaptan söz etmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) K, L, N.; b) P.; c) Yarıçaptan büyüktür; R çemberin dış bölgesindedir.",
+   "beklenen": "a) K, L ve N; b) P'nin uzaklığı yarıçaptan küçük, R'ninki büyüktür.; c) Eşittir; ikisi de çemberin yarıçapıdır.",
    "ilke": "Çember üzerindeki noktalar merkeze yarıçap kadar, iç bölgedekiler daha yakın, dış bölgedekiler daha uzaktır.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 2,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 3,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 25,
@@ -1413,54 +1628,55 @@
    "oyss_kalip": "K10 çok adımlı",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Gül, kareli kâğıda üçgen motiflerden oluşan bir kenar süsü çizmektedir. Her motif, kareli zeminde 2 kare uzunluğundaki yatay mavi taban ile tabanın uçlarından tepeye çıkan 2 eğik kırmızı kenardan oluşur. Her karenin kenarı 1 cm'dir.",
+   "kok": "Gül, kareli kâğıda yan yana üçgenlerden oluşan bir kenar süsü çiziyor. Her üçgenin 2 kare uzunluğunda yatay mavi tabanı ve tepede birleşen iki eğik kırmızı kenarı vardır. Üçgenler birbirine değmemektedir; her karenin kenarı 1 cm'dir.",
    "uyaran": "yok",
    "parts": [
     {
      "label": "a",
-     "kok": "Bir motifte kaç doğru parçası vardır?",
-     "beklenen": "3.",
-     "puan": 2,
+     "kok": "**Gül'ün 10 üçgen için çizeceği doğru parçası sayısını hesaplayınız.**",
+     "beklenen": "Bir üçgende 3 parça vardır; 10 × 3 = 30",
+     "puan": 3,
      "oy_no": "25.1.",
      "puanlama": {
-      "tam": "25.1. TAM PUAN (2 PUAN)",
-      "tam_cevap": "3.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "25.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Bir üçgende 3 parça vardır; 10 × 3 = 30",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir üçgendeki 3 parçayı bulup çarpmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Gül 10 motif çizerse kaç doğru parçası çizer? İşlemlerinizi gösteriniz.",
-     "beklenen": "10 × 3 = 30.",
-     "puan": 4,
+     "kok": "**10 üçgendeki mavi tabanların toplam uzunluğunu bulunuz.**",
+     "beklenen": "10 × 2 = 20 cm",
+     "puan": 3,
      "oy_no": "25.2.",
      "puanlama": {
-      "tam": "25.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "10 × 3 = 30.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («10 × 3 = 30») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "25.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "10 × 2 = 20 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): 2 cm'yi yazıp 10 üçgenle çarpmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "10 motifte mavi tabanların toplam uzunluğu kaç cm'dir? Kırmızı kenarların toplam uzunluğunu kare sayarak bulabilir miyiz? Açıklayınız.",
-     "beklenen": "10 × 2 = 20 cm; kırmızı kenarlar eğik olduğu için kare sayarak bulunamaz.",
+     "kok": "**Kırmızı kenarların uzunluğunun kare sayılarak bulunup bulunamayacağını açıklayınız.**",
+     "beklenen": "Bulunamaz; eğik kenar karelerin kenarıyla çakışmaz, cetvelle ölçülür.",
      "puan": 4,
      "oy_no": "25.3.",
      "puanlama": {
       "tam": "25.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "10 × 2 = 20 cm; kırmızı kenarlar eğik olduğu için kare sayarak bulunamaz.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («10 × 2 = 20 cm») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Bulunamaz; eğik kenar karelerin kenarıyla çakışmaz, cetvelle ölçülür.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Bulunamaz\" yazıp eğik oluşunu belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3.; b) 10 × 3 = 30.; c) 10 × 2 = 20 cm; kırmızı kenarlar eğik olduğu için kare sayarak bulunamaz.",
+   "beklenen": "a) Bir üçgende 3 parça vardır; 10 × 3 = 30; b) 10 × 2 = 20 cm; c) Bulunamaz; eğik kenar karelerin kenarıyla çakışmaz, cetvelle ölçülür.",
    "ilke": "Örüntüde motif başına parça sayısı sabittir; eğik parça kare sayarak ölçülmez.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 26,
@@ -1470,54 +1686,55 @@
    "oyss_kalip": "K16 araç adım listesi",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Gönyesi olmayan Seda, açıölçerle d doğrusu üzerindeki H noktasından dikme çizmek için aşağıdaki adımları yazmıştır. Adımlardan biri eksiktir.\nI. Açıölçerin merkezini H noktasına koydum.\nII. Açıölçerin 90 çizgisinin hizasına bir nokta koydum.\nIII. Bu noktayı H ile cetvelle birleştirdim.",
+   "kok": "Gönyesi olmayan Seda, d doğrusunun üzerindeki H noktasından açıölçerle dikme çiziyor. Yazdığı adımlardan biri eksiktir.\nI. Açıölçerin merkezini H noktasına koydum.\nII. Açıölçerin 90 çizgisinin hizasına bir nokta koydum.\nIII. Bu noktayı H ile cetvelle birleştirdim.",
    "uyaran": "yok",
    "parts": [
     {
      "label": "a",
-     "kok": "Seda'nın unuttuğu adımı yazınız ve nereye ekleneceğini belirtiniz.",
-     "beklenen": "\"Taban çizgisini d doğrusunun üzerine oturttum.\" I. adımdan sonra.",
+     "kok": "**Eksik adımı yazıp hangi adımdan sonra geleceğini belirtiniz.**",
+     "beklenen": "\"Açıölçerin taban çizgisini d doğrusunun üzerine oturttum.\"; I. adımdan sonra",
      "puan": 4,
      "oy_no": "26.1.",
      "puanlama": {
       "tam": "26.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "\"Taban çizgisini d doğrusunun üzerine oturttum.\" I. adımdan sonra.",
-      "kismi": "KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 2 puan verilir (tam puan için «\"Taban çizgisini d doğrusunun üzerine oturttum.\" I. adımdan sonra»).",
+      "tam_cevap": "\"Açıölçerin taban çizgisini d doğrusunun üzerine oturttum.\"; I. adımdan sonra",
+      "kismi": "KISMİ PUAN (2 PUAN): Adımı doğru yazıp yerini yanlış belirten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Unutulan adım yapılmazsa ne olur? Açıklayınız.",
-     "beklenen": "Açıölçer eğik durur; 90 çizgisi d'ye dik olmaz, çizilen çizgi dikme olmaz.",
-     "puan": 3,
+     "kok": "**Bu adım atlanırsa çizimin nasıl bozulacağını açıklayınız.**",
+     "beklenen": "Açıölçer eğik durabilir; 90 çizgisi d ile 90°'lik açı yapmaz, çizgi dikme olmaz.",
+     "puan": 4,
      "oy_no": "26.2.",
      "puanlama": {
-      "tam": "26.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Açıölçer eğik durur; 90 çizgisi d'ye dik olmaz, çizilen çizgi dikme olmaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Açıölçer eğik durur») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "26.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Açıölçer eğik durabilir; 90 çizgisi d ile 90°'lik açı yapmaz, çizgi dikme olmaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Dikme olmaz\" yazıp açıölçerin eğik durduğunu belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Seda'nın çizdiği dikme ile d doğrusu arasındaki açının ölçüsünü yazınız.",
-     "beklenen": "90°.",
-     "puan": 3,
+     "kok": "**Doğru çizilen dikmenin d ile oluşturduğu açının ölçüsünü yazınız.**",
+     "beklenen": "90°",
+     "puan": 2,
      "oy_no": "26.3.",
      "puanlama": {
-      "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "90°.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "26.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "90°",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) \"Taban çizgisini d doğrusunun üzerine oturttum.\" I. adımdan sonra.; b) Açıölçer eğik durur; 90 çizgisi d'ye dik olmaz, çizilen çizgi dikme olmaz.; c) 90°.",
+   "beklenen": "a) \"Açıölçerin taban çizgisini d doğrusunun üzerine oturttum.\"; I. adımdan sonra; b) Açıölçer eğik durabilir; 90 çizgisi d ile 90°'lik açı yapmaz, çizgi dikme olmaz.; c) 90°",
    "ilke": "Açıölçerin merkezi noktaya, tabanı doğruya konur; 90 çizgisi dikme doğrultusudur.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 27,
@@ -1527,197 +1744,196 @@
    "oyss_kalip": "K14 model çizdir",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kareli zeminde O noktası verilmiştir. Her karenin kenarı 1 cm'dir. Ali, O merkezli ve yarıçapı 3 cm olan bir çember çizecektir.",
+   "kok": "Ali, kareli zemindeki O noktasını merkez alarak yarıçapı 3 cm olan bir çember çizecektir. Her karenin kenarı 1 cm'dir.",
    "gorsel": "gorseller/O027.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Pergelin açıklığını kaç cm'ye ayarlamalıdır?",
-     "beklenen": "3 cm.",
-     "puan": 3,
+     "kok": "**Çemberi çiziniz ve üzerine, kareli zeminin köşelerine gelen üç nokta işaretleyiniz.**",
+     "beklenen": "O merkezli, 3 kare yarıçaplı çember; O'nun 3 kare sağı, solu, üstü ya da altındaki noktalardan üçü",
+     "puan": 4,
      "oy_no": "27.1.",
      "puanlama": {
-      "tam": "27.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "27.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "O merkezli, 3 kare yarıçaplı çember; O'nun 3 kare sağı, solu, üstü ya da altındaki noktalardan üçü",
+      "kismi": "KISMİ PUAN (2 PUAN): Çemberi doğru çizip noktaları işaretlemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "O noktasının 3 cm sağındaki noktayı A olarak işaretleyiniz ve [OA]'yı çiziniz. [OA] çemberin nesi olur?",
-     "beklenen": "A, O'nun 3 kare sağında; [OA] yarıçaptır.",
-     "puan": 4,
+     "kok": "**Çemberin çapını hesaplayınız.**",
+     "beklenen": "2 × 3 = 6 cm",
+     "puan": 2,
      "oy_no": "27.2.",
      "puanlama": {
-      "tam": "27.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A, O'nun 3 kare sağında; [OA] yarıçaptır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "27.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2 × 3 = 6 cm",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çemberin çapı kaç cm olur?",
-     "beklenen": "6 cm.",
-     "puan": 3,
+     "kok": "**O'nun 4 kare sağındaki noktanın çemberin neresinde olduğunu gerekçesiyle belirleyiniz.**",
+     "beklenen": "Dış bölgesindedir; 4 cm, 3 cm'lik yarıçaptan büyüktür.",
+     "puan": 4,
      "oy_no": "27.3.",
      "puanlama": {
-      "tam": "27.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "27.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Dış bölgesindedir; 4 cm, 3 cm'lik yarıçaptan büyüktür.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Dışındadır\" yazıp uzaklığı yarıçapla karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3 cm.; b) A, O'nun 3 kare sağında; [OA] yarıçaptır.; c) 6 cm.",
+   "beklenen": "a) O merkezli, 3 kare yarıçaplı çember; O'nun 3 kare sağı, solu, üstü ya da altındaki noktalardan üçü; b) 2 × 3 = 6 cm; c) Dış bölgesindedir; 4 cm, 3 cm'lik yarıçaptan büyüktür.",
    "ilke": "Pergel açıklığı yarıçaptır; çap yarıçapın 2 katıdır.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K4 seç + gerekçelendir",
+   "kurgu": "KG8",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "orman kampı",
    "kok_tipi": "olumlu",
-   "kok": "Üç öğrencinin çizdiği çemberlerle ilgili bilgiler tabloda verilmiştir.",
-   "tablo": {
-    "baslik": [
-     "Öğrenci",
-     "Bilgi"
-    ],
-    "satirlar": [
-     [
-      "Kaya",
-      "Pergel açıklığı 4 cm"
-     ],
-     [
-      "Lale",
-      "Çemberin çapı 6 cm"
-     ],
-     [
-      "Nur",
-      "Çemberin yarıçapı 5 cm"
-     ]
-    ]
+   "kok": "Kamp yeri K, orman yolunu gösteren d doğrusunun üzerindeki A, B ve C noktalarına birer patikayla bağlanmak isteniyor. Yalnız bir patika yapılacaktır; her karenin kenarı 10 m'dir.",
+   "ilke": "Noktanın doğruya uzaklığı dikmenin uzunluğudur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/028_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/028_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "uyaran": "tablo",
    "parts": [
     {
      "label": "a",
-     "kok": "Her çemberin yarıçapını yazınız.",
-     "beklenen": "Kaya 4 cm, Lale 3 cm, Nur 5 cm.",
+     "kok": "**En kısa patikayı seçip uzunluğunu bulunuz.**",
+     "beklenen": "[KB]; 4 kare, 40 m",
      "puan": 4,
      "oy_no": "28.1.",
      "puanlama": {
       "tam": "28.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Kaya 4 cm, Lale 3 cm, Nur 5 cm.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Kaya 4 cm, Lale 3 cm, Nur 5 cm») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "[KB]; 4 kare, 40 m",
+      "kismi": "KISMİ PUAN (2 PUAN): [KB]'yi seçip uzunluğu 4 yazan ya da metreye çevirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "En büyük çemberi çizen öğrenci kimdir? Gerekçenizi yazınız.",
-     "beklenen": "Nur; yarıçapı en büyük (5 cm).",
-     "puan": 3,
+     "kok": "**Seçiminizi ölçüm yapmadan nasıl gerekçelendireceğinizi açıklayınız.**",
+     "beklenen": "[KB], d'ye diktir; bir noktadan doğruya en kısa parça dikmedir.",
+     "puan": 4,
      "oy_no": "28.2.",
      "puanlama": {
-      "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Nur; yarıçapı en büyük (5 cm).",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Nur») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "28.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "[KB], d'ye diktir; bir noktadan doğruya en kısa parça dikmedir.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"En kısa görünüyor\" yazıp dikliği belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Lale'nin çemberiyle aynı büyüklükte çember çizmek için pergel açıklığı kaç cm olmalıdır?",
-     "beklenen": "3 cm.",
-     "puan": 3,
+     "kok": "**[KA] ile [KC]'nin eşit uzunlukta olmasının nedenini yazınız.**",
+     "beklenen": "A ile C, B'nin iki yanında eşit uzaklıktadır (3'er kare).",
+     "puan": 2,
      "oy_no": "28.3.",
      "puanlama": {
-      "tam": "28.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "28.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "A ile C, B'nin iki yanında eşit uzaklıktadır (3'er kare).",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Simetrik\" yazıp 3'er kareyi göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Kaya 4 cm, Lale 3 cm, Nur 5 cm.; b) Nur; yarıçapı en büyük (5 cm).; c) 3 cm.",
-   "ilke": "Çemberler yarıçaplarıyla karşılaştırılır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) [KB]; 4 kare, 40 m; b) [KB], d'ye diktir; bir noktadan doğruya en kısa parça dikmedir.; c) A ile C, B'nin iki yanında eşit uzaklıktadır (3'er kare)."
   },
   {
    "no": 29,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K2 öğrenci hatası + gerekçe",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Okan, d doğrusu dışındaki P noktasından d'ye dikme çizerken yaptıklarını not almıştır.",
-   "belge": {
-    "baslik": "Okan'ın çizim notları",
-    "satirlar": [
-     "1. Gönyenin dik kenarlarından birini d doğrusunun üzerine yerleştirdim.",
-     "2. Gönyeyi d üzerinde kaydırarak eğik kenarının P noktasından geçmesini sağladım.",
-     "3. Gönyenin eğik kenarı boyunca P'den d'ye bir çizgi çizdim."
-    ]
-   },
+   "kurgu": "KG4",
+   "zorluk": "zor",
    "uyaran": "belge",
+   "baglam": true,
+   "baglam_alani": "çember notu",
+   "kok_tipi": "olumlu",
+   "kok": "Okan, yarıçapı 6 cm olan bir çember çizmek istiyor ve yaptıklarını not alıyor. Notlarda iki hata vardır.",
+   "ilke": "Merkez sabit kalmalı, yarıçap pergelin açıklığından bulunmalıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/029_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/029_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Okan'ın notlarındaki hatalı adımları bulunuz.",
-     "beklenen": "2. ve 3. adım; gönyenin eğik kenarı kullanılmış.",
-     "puan": 4,
+     "kok": "**Hatalı iki adımı bulunuz.**",
+     "beklenen": "3. ve 4. adımlar",
+     "puan": 3,
      "oy_no": "29.1.",
      "puanlama": {
-      "tam": "29.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2. ve 3. adım; gönyenin eğik kenarı kullanılmış.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («2. ve 3. adım; gönyenin eğik kenarı kullanılmış») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "29.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3. ve 4. adımlar",
+      "kismi": "KISMİ PUAN (1 PUAN): Hatalı adımlardan yalnız birini bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı adımları düzelterek yeniden yazınız.",
-     "beklenen": "2. Gönyeyi d üzerinde kaydırarak diğer dik kenarının P'den geçmesini sağladım. 3. Bu dik kenar boyunca P'den d'ye çizdim.",
+     "kok": "**3. adımdaki hatanın çizimi nasıl etkileyeceğini açıklayınız.**",
+     "beklenen": "İğne kayınca merkez değişir; noktalar aynı noktaya eşit uzaklıkta kalmaz, çizgi kapanmaz.",
      "puan": 4,
      "oy_no": "29.2.",
      "puanlama": {
       "tam": "29.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2. Gönyeyi d üzerinde kaydırarak diğer dik kenarının P'den geçmesini sağladım. 3. Bu dik kenar boyunca P'den d'ye çizdim.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («2») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "İğne kayınca merkez değişir; noktalar aynı noktaya eşit uzaklıkta kalmaz, çizgi kapanmaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Çember bozulur\" yazıp merkezin değiştiğini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Okan'ın çizdiği çizgi ile d arasındaki açı için ne söylenebilir?",
-     "beklenen": "90° değildir; dikme olmaz.",
-     "puan": 2,
+     "kok": "**4. adımdaki bilgiyi hesap yaparak düzeltiniz.**",
+     "beklenen": "Açıklık 9 − 3 = 6 cm; yarıçap 6 cm, çap 12 cm",
+     "puan": 3,
      "oy_no": "29.3.",
      "puanlama": {
-      "tam": "29.3. TAM PUAN (2 PUAN)",
-      "tam_cevap": "90° değildir; dikme olmaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "29.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Açıklık 9 − 3 = 6 cm; yarıçap 6 cm, çap 12 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız açıklığı 6 cm bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 2. ve 3. adım; gönyenin eğik kenarı kullanılmış.; b) 2. Gönyeyi d üzerinde kaydırarak diğer dik kenarının P'den geçmesini sağladım. 3. Bu dik kenar boyunca P'den d'ye çizdim.; c) 90° değildir; dikme olmaz.",
-   "ilke": "Gönyenin dik kenarları kullanılır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) 3. ve 4. adımlar; b) İğne kayınca merkez değişir; noktalar aynı noktaya eşit uzaklıkta kalmaz, çizgi kapanmaz.; c) Açıklık 9 − 3 = 6 cm; yarıçap 6 cm, çap 12 cm"
   },
   {
    "no": 30,
@@ -1727,54 +1943,55 @@
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta \"Çizim deneyimlerimiz\" panosu hazırlanmaktadır. Zeynep ve Ali panoya kendi deneyimlerini yazacaktır.",
+   "kok": "5-C sınıfı, bir haftalık çizim çalışmalarından sonra \"Çizerken nelere dikkat ettik?\" panosu hazırlıyor. Panoya her araç için deneyime dayalı notlar yazılacaktır.",
    "uyaran": "yok",
    "parts": [
     {
      "label": "a",
-     "kok": "Pergelle çember çizerken dikkat edilmesi gereken İKİ durum yazınız.",
-     "beklenen": "Örnek: açıklık çizim boyunca değişmemeli; iğne merkezden kaymamalı.",
+     "kok": "**Pergelle çember çizerken dikkat edilecek iki durumu yazınız.**",
+     "beklenen": "Açıklık çizim boyunca değişmemeli; iğne merkezden kaymamalı. (Benzer doğru durumlar kabul edilir.)",
      "puan": 4,
      "oy_no": "30.1.",
      "puanlama": {
       "tam": "30.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: açıklık çizim boyunca değişmemeli; iğne merkezden kaymamalı.",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «açıklık çizim boyunca değişmemeli; iğne merkezden kaymamalı»).",
+      "tam_cevap": "Açıklık çizim boyunca değişmemeli; iğne merkezden kaymamalı. (Benzer doğru durumlar kabul edilir.)",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir durumu doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Cetvelle bir doğru parçasını ölçerken dikkat edilmesi gereken İKİ durum yazınız.",
-     "beklenen": "Örnek: bir uç cetvelin bir sayısıyla hizalanmalı; uzunluk iki ucun sayılarının farkıdır.",
-     "puan": 3,
+     "kok": "**Cetvelle doğru parçası ölçerken yapılabilecek bir hatayı ve düzeltmesini yazınız.**",
+     "beklenen": "Örnek: Parçayı 0 yerine 1'den başlatıp son sayıyı okumak; iki ucun farkını almak gerekir.",
+     "puan": 4,
      "oy_no": "30.2.",
      "puanlama": {
-      "tam": "30.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: bir uç cetvelin bir sayısıyla hizalanmalı; uzunluk iki ucun sayılarının farkıdır.",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «bir uç cetvelin bir sayısıyla hizalanmalı; uzunluk iki ucun sayılarının farkıdır»).",
+      "tam": "30.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: Parçayı 0 yerine 1'den başlatıp son sayıyı okumak; iki ucun farkını almak gerekir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatayı yazıp düzeltmesini belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bir ışının uzunluğunun neden ölçülemeyeceğini bir cümleyle açıklayınız.",
-     "beklenen": "Işın tek yönde sınırsız uzadığı için bitiş noktası yoktur.",
-     "puan": 3,
+     "kok": "**\"Işının uzunluğunu cetvelle ölçtüm.\" notunun panoya neden yazılamayacağını açıklayınız.**",
+     "beklenen": "Işın bir yönde sınırsız uzar, bitiş noktası olmadığından ölçülemez.",
+     "puan": 2,
      "oy_no": "30.3.",
      "puanlama": {
-      "tam": "30.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Işın tek yönde sınırsız uzadığı için bitiş noktası yoktur.",
-      "kismi": "KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Işın tek yönde sınırsız uzadığı için bitiş noktası yoktur»).",
+      "tam": "30.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Işın bir yönde sınırsız uzar, bitiş noktası olmadığından ölçülemez.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Ölçülemez\" yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Örnek: açıklık çizim boyunca değişmemeli; iğne merkezden kaymamalı.; b) Örnek: bir uç cetvelin bir sayısıyla hizalanmalı; uzunluk iki ucun sayılarının farkıdır.; c) Işın tek yönde sınırsız uzadığı için bitiş noktası yoktur.",
+   "beklenen": "a) Açıklık çizim boyunca değişmemeli; iğne merkezden kaymamalı. (Benzer doğru durumlar kabul edilir.); b) Örnek: Parçayı 0 yerine 1'den başlatıp son sayıyı okumak; iki ucun farkını almak gerekir.; c) Işın bir yönde sınırsız uzar, bitiş noktası olmadığından ölçülemez.",
    "ilke": "Çizim araçlarının doğru kullanımı ve kavramların özellikleri.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 2,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 3,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 31,
@@ -1784,113 +2001,126 @@
    "oyss_kalip": "K9 kural verilen desen",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Efe, kareli kâğıda K noktasından L noktasına inen bir merdiven çizmeye başlamıştır.",
+   "kok": "Efe, K noktasından L noktasına inen bir merdiven çizmeye başlıyor; merdiven aynı kuralla L'ye kadar tamamlanacaktır. Her karenin kenarı 1 birimdir.",
    "gorsel": "gorseller/O031.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Merdivenin kuralını yazınız ve merdiveni L noktasına kadar tamamlayınız.",
-     "beklenen": "Her basamak 3 birim sağa, 2 birim aşağı; bir basamak daha çizilir.",
-     "puan": 3,
+     "kok": "**Merdivenin kuralını yazıp L noktasına kadar tamamlayınız.**",
+     "beklenen": "Her basamakta 3 birim sağa, 2 birim aşağı; bir basamak daha çizilir.",
+     "puan": 4,
      "oy_no": "31.1.",
      "puanlama": {
-      "tam": "31.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Her basamak 3 birim sağa, 2 birim aşağı; bir basamak daha çizilir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Her basamak 3 birim sağa, 2 birim aşağı») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "31.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Her basamakta 3 birim sağa, 2 birim aşağı; bir basamak daha çizilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Kuralı doğru yazıp çizimi tamamlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tamamlanan merdivende kaç yatay, kaç düşey parça olur?",
-     "beklenen": "3 yatay, 3 düşey.",
+     "kok": "**Tamamlanan merdivenin toplam uzunluğunu hesaplayınız.**",
+     "beklenen": "3 × 3 + 3 × 2 = 15 birim",
      "puan": 3,
      "oy_no": "31.2.",
      "puanlama": {
       "tam": "31.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 yatay, 3 düşey.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 yatay, 3 düşey») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "3 × 3 + 3 × 2 = 15 birim",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız yatay (9) ya da düşey (6) parçaları toplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tamamlanan merdivenin toplam uzunluğunu bulunuz. İşlemlerinizi gösteriniz.",
-     "beklenen": "3 × 3 + 3 × 2 = 15 birim.",
-     "puan": 4,
+     "kok": "**K'den L'ye tek köşeli bir yol çizilseydi uzunluğunun değişip değişmeyeceğini açıklayınız.**",
+     "beklenen": "Değişmez; yine 9 birim yatay, 6 birim düşey gidilir.",
+     "puan": 3,
      "oy_no": "31.3.",
      "puanlama": {
-      "tam": "31.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3 × 3 + 3 × 2 = 15 birim.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («3 × 3 + 3 × 2 = 15 birim») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "31.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Değişmez; yine 9 birim yatay, 6 birim düşey gidilir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişmez\" yazıp 9 ve 6'yı göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Her basamak 3 birim sağa, 2 birim aşağı; bir basamak daha çizilir.; b) 3 yatay, 3 düşey.; c) 3 × 3 + 3 × 2 = 15 birim.",
+   "beklenen": "a) Her basamakta 3 birim sağa, 2 birim aşağı; bir basamak daha çizilir.; b) 3 × 3 + 3 × 2 = 15 birim; c) Değişmez; yine 9 birim yatay, 6 birim düşey gidilir.",
    "ilke": "Desen kuralı sürdürülür.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "kolay",
-   "oyss_kalip": "K6 araçla ölçme",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 çok adımlı",
+   "kurgu": "KG6",
+   "zorluk": "zor",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "maket köprü",
    "kok_tipi": "olumlu",
-   "kok": "Nisa, bir doğru parçasının uzunluğunu cetvelle ölçmüştür.",
-   "gorsel": "gorseller/O032.png",
-   "uyaran": "şema",
+   "kok": "Bir maket köprünün [AB] kirişi cetvelin üzerinde duruyor. Kirişin üzerine, |AC| uzunluğu |CB| uzunluğunun 2 katı olacak biçimde bir C noktası işaretlenecektir.",
+   "ilke": "Biri ötekinin 2 katıysa bütün 3 eş parçaya ayrılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/032_cetvel.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/032_cetvel.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "[MN]'nin uzunluğunu yazınız.",
-     "beklenen": "5 cm.",
-     "puan": 3,
+     "kok": "**C noktasının cetvelde hangi sayının hizasında olacağını bulunuz.**",
+     "beklenen": "12 cm, 3 eş parçaya ayrılır: 4 cm; |AC| = 8 cm, C 8'dedir.",
+     "puan": 4,
      "oy_no": "32.1.",
      "puanlama": {
-      "tam": "32.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5 cm.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "32.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "12 cm, 3 eş parçaya ayrılır: 4 cm; |AC| = 8 cm, C 8'dedir.",
+      "kismi": "KISMİ PUAN (2 PUAN): 12 ÷ 3 = 4'ü bulup C'yi 4'e koyan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ölçümü nasıl yaptığınızı açıklayınız.",
-     "beklenen": "M 4'te, N 9'da; 9 − 4 = 5.",
-     "puan": 4,
+     "kok": "**[AC]'nin tam ortasına konacak D noktasından B'ye uzaklığı hesaplayınız.**",
+     "beklenen": "D 4'tedir; 12 − 4 = 8 cm",
+     "puan": 3,
      "oy_no": "32.2.",
      "puanlama": {
-      "tam": "32.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "M 4'te, N 9'da; 9 − 4 = 5.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («M 4'te, N 9'da») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "32.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "D 4'tedir; 12 − 4 = 8 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): D'yi 4'te bulup B'ye uzaklığı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "[MN] ile aynı uzunlukta, cetvelin 2'sinden başlayan bir doğru parçasının diğer ucu hangi sayıya gelir?",
-     "beklenen": "7.",
+     "kok": "**|AC| = |DB| eşitliğinin doğru olup olmadığını belirleyiniz.**",
+     "beklenen": "Doğrudur; iki uzunluk da 8 cm'dir.",
      "puan": 3,
      "oy_no": "32.3.",
      "puanlama": {
       "tam": "32.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "7.",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "Doğrudur; iki uzunluk da 8 cm'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Doğrudur\" yazıp uzunlukları göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 5 cm.; b) M 4'te, N 9'da; 9 − 4 = 5.; c) 7.",
-   "ilke": "Uzunluk iki ucun sayılarının farkıdır.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) 12 cm, 3 eş parçaya ayrılır: 4 cm; |AC| = 8 cm, C 8'dedir.; b) D 4'tedir; 12 − 4 = 8 cm; c) Doğrudur; iki uzunluk da 8 cm'dir."
   },
   {
    "no": 33,
@@ -1900,113 +2130,126 @@
    "oyss_kalip": "K10 çok adımlı",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kareli kâğıtta k doğrusu bir köy yolunu, A, B, C, D noktaları dört evi göstermektedir. Her karenin kenarı 10 m'dir. Her evden yola dik bir kaldırım yapılacaktır.",
+   "kok": "Kareli kâğıtta k doğrusu bir köy yolunu, A, B, C ve D noktaları dört evi gösteriyor. Her evden yola dik bir kaldırım yapılacaktır. Her karenin kenarı 10 m'dir.",
    "gorsel": "gorseller/O033.png",
    "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Her evin yola uzaklığını metre olarak yazınız.",
-     "beklenen": "A 20 m, B 50 m, C 10 m, D 30 m.",
+     "kok": "**Her evin yola uzaklığını metre cinsinden bulunuz.**",
+     "beklenen": "A 20 m, B 50 m, C 10 m, D 30 m",
      "puan": 4,
      "oy_no": "33.1.",
      "puanlama": {
       "tam": "33.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "A 20 m, B 50 m, C 10 m, D 30 m.",
-      "kismi": "KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («A 20 m, B 50 m, C 10 m, D 30 m») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "tam_cevap": "A 20 m, B 50 m, C 10 m, D 30 m",
+      "kismi": "KISMİ PUAN (2 PUAN): Uzaklıkları kare sayısı olarak (2, 5, 1, 3) bırakan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kaldırımın metresi 200 TL ise bütün kaldırımlar için kaç TL ödenir? İşlemlerinizi gösteriniz.",
-     "beklenen": "110 m × 200 = 22 000 TL.",
+     "kok": "**Kaldırımın metresi 200 TL olduğuna göre toplam maliyeti hesaplayınız.**",
+     "beklenen": "20 + 50 + 10 + 30 = 110 m; 110 × 200 = 22 000 TL",
      "puan": 4,
      "oy_no": "33.2.",
      "puanlama": {
       "tam": "33.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "110 m × 200 = 22 000 TL.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («110 m × 200 = 22 000 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam_cevap": "20 + 50 + 10 + 30 = 110 m; 110 × 200 = 22 000 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Toplam uzunluğu 110 m bulup maliyeti hesaplamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "En uzun ve en kısa kaldırım arasındaki farkı yazınız.",
-     "beklenen": "50 − 10 = 40 m.",
+     "kok": "**D evinden yola 25 m uzunluğunda bir kaldırım yapılıp yapılamayacağını gerekçesiyle belirleyiniz.**",
+     "beklenen": "Yapılamaz; en kısa yol 30 m'lik dikmedir, 25 m daha kısadır.",
      "puan": 2,
      "oy_no": "33.3.",
      "puanlama": {
       "tam": "33.3. TAM PUAN (2 PUAN)",
-      "tam_cevap": "50 − 10 = 40 m.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («50 − 10 = 40 m») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "Yapılamaz; en kısa yol 30 m'lik dikmedir, 25 m daha kısadır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yapılamaz\" yazıp 30 m ile karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) A 20 m, B 50 m, C 10 m, D 30 m.; b) 110 m × 200 = 22 000 TL.; c) 50 − 10 = 40 m.",
+   "beklenen": "a) A 20 m, B 50 m, C 10 m, D 30 m; b) 20 + 50 + 10 + 30 = 110 m; 110 × 200 = 22 000 TL; c) Yapılamaz; en kısa yol 30 m'lik dikmedir, 25 m daha kısadır.",
    "ilke": "Noktadan doğruya uzaklık dikmedir.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 1,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 2,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 34,
    "tur": "açık uçlu",
-   "puan": 10,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+   "surum": 3,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K15 görsel üzerinde işaretle + açıkla",
+   "kurgu": "KG8",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "yönerge panosu",
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, \"K ve L'den geçen doğruyu çiziniz.\" demiş, dört öğrencinin çizimini panoya asmıştır.",
-   "gorsel": "gorseller/M532_G27.png",
-   "uyaran": "şema",
+   "kok": "Yönergede \"K'den başlayıp L'den geçen ışını çiziniz.\" yazıyor. Üç öğrencinin çizimi panoya asılmıştır.",
+   "ilke": "[KL ışını K'de başlar ve L yönünde sınırsız uzar.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/034_panolar.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/034_panolar.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi çizim istenen doğrudur?",
-     "beklenen": "2.",
-     "puan": 3,
+     "kok": "**Üç çizimin gösterdiği şekilleri sembolleri ya da adlarıyla yazınız.**",
+     "beklenen": "I: [LK ışını, II: [KL] doğru parçası, III: KL doğrusu",
+     "puan": 4,
      "oy_no": "34.1.",
      "puanlama": {
-      "tam": "34.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2.",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "34.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "I: [LK ışını, II: [KL] doğru parçası, III: KL doğrusu",
+      "kismi": "KISMİ PUAN (2 PUAN): Çizimlerden yalnız ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "1 ve 3 numaralı çizimlerin neyi gösterdiğini sembolle yazınız.",
-     "beklenen": "1: [KL]; 3: [KL.",
+     "kok": "**Çizimlerin hiçbirinin yönergeye uymadığını gerekçeleriyle gösteriniz.**",
+     "beklenen": "I L'den başlar; II L'de biter, uzamaz; III'ün başlangıç noktası yoktur.",
      "puan": 4,
      "oy_no": "34.2.",
      "puanlama": {
       "tam": "34.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1: [KL]; 3: [KL.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («1») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "I L'den başlar; II L'de biter, uzamaz; III'ün başlangıç noktası yoktur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız iki çizimin gerekçesini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "4 numaralı çizimin neden istenen doğru olmadığını açıklayınız.",
-     "beklenen": "Doğru çizilmiş ama K ve L'den değil L ve M'den geçiyor.",
-     "puan": 3,
+     "kok": "**I numaralı çizimde en az değişiklik yaparak istenen ışını elde ediniz.**",
+     "beklenen": "Ok K ucundan silinip L ucunun ötesine konur (ya da K ile L'nin yerleri değiştirilir).",
+     "puan": 2,
      "oy_no": "34.3.",
      "puanlama": {
-      "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Doğru çizilmiş ama K ve L'den değil L ve M'den geçiyor.",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Doğru çizilmiş ama K ve L'den değil L ve M'den geçiyor») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "34.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Ok K ucundan silinip L ucunun ötesine konur (ya da K ile L'nin yerleri değiştirilir).",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 2.; b) 1: [KL]; 3: [KL.; c) Doğru çizilmiş ama K ve L'den değil L ve M'den geçiyor.",
-   "ilke": "Doğru iki ucu oklu ve verilen noktalardan geçen çizgidir.",
-   "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 2,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "puan": 10,
+   "beklenen": "a) I: [LK ışını, II: [KL] doğru parçası, III: KL doğrusu; b) I L'den başlar; II L'de biter, uzamaz; III'ün başlangıç noktası yoktur.; c) Ok K ucundan silinip L ucunun ötesine konur (ya da K ile L'nin yerleri değiştirilir)."
   },
   {
    "no": 35,
@@ -2016,54 +2259,55 @@
    "oyss_kalip": "K4 seç + gerekçelendir",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne'nin okul bahçesinde iki ağacın arasına bir salıncak ipi gerilecektir. Emre, ağaçları A ve B noktalarıyla, ipi de bir çizimle modellemek istemektedir. Defne'nin önerisi [AB], Emre'nin önerisi AB doğrusudur.",
+   "kok": "Okul bahçesindeki iki ağacın arasına salıncak ipi gerilecektir. Ağaçlar A ve B noktalarıyla gösteriliyor. İpin modeli için Defne [AB]'yi, Emre AB doğrusunu öneriyor.",
    "uyaran": "yok",
    "parts": [
     {
      "label": "a",
-     "kok": "İpi modellemek için hangi öneri uygundur? Gerekçenizi yazınız.",
+     "kok": "**İpe uygun öneriyi seçip gerekçesini yazınız.**",
      "beklenen": "[AB]; ipin iki ucu ağaçlarda biter, uzunluğu ölçülebilir.",
      "puan": 4,
      "oy_no": "35.1.",
      "puanlama": {
       "tam": "35.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "[AB]; ipin iki ucu ağaçlarda biter, uzunluğu ölçülebilir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («[AB]») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): [AB]'yi seçip iki uçtan ya da ölçülebilmeden söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Diğer önerinin neden uygun olmadığını açıklayınız.",
-     "beklenen": "AB doğrusu iki yönde sınırsız uzar; ip ağaçların ötesine uzanmaz.",
+     "kok": "**Diğer önerinin ipi neden göstermediğini açıklayınız.**",
+     "beklenen": "AB doğrusu iki yönde sınırsız uzar; ip ağaçların ötesine geçmez.",
      "puan": 3,
      "oy_no": "35.2.",
      "puanlama": {
       "tam": "35.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "AB doğrusu iki yönde sınırsız uzar; ip ağaçların ötesine uzanmaz.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («AB doğrusu iki yönde sınırsız uzar») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "AB doğrusu iki yönde sınırsız uzar; ip ağaçların ötesine geçmez.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Doğru uzundur\" gibi sınırsız uzamayı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ağaçlar arası 6 m ise modelde 1 m'yi 1 cm ile gösteren Defne kaç cm'lik doğru parçası çizer?",
-     "beklenen": "6 cm.",
+     "kok": "**Ağaçların arası 6 m ise 1 m'nin 1 cm ile gösterildiği modelde [AB]'nin uzunluğunu bulunuz.**",
+     "beklenen": "6 × 1 = 6 cm",
      "puan": 3,
      "oy_no": "35.3.",
      "puanlama": {
       "tam": "35.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6 cm.",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 cm») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "6 × 1 = 6 cm",
+      "kismi": "KISMİ PUAN (1 PUAN): 6 yazıp birimi metre bırakan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) [AB]; ipin iki ucu ağaçlarda biter, uzunluğu ölçülebilir.; b) AB doğrusu iki yönde sınırsız uzar; ip ağaçların ötesine uzanmaz.; c) 6 cm.",
+   "beklenen": "a) [AB]; ipin iki ucu ağaçlarda biter, uzunluğu ölçülebilir.; b) AB doğrusu iki yönde sınırsız uzar; ip ağaçların ötesine geçmez.; c) 6 × 1 = 6 cm",
    "ilke": "Gerçek nesneleri modellerken uç noktaları olan nesneler doğru parçasıyla gösterilir.",
    "ogrenme_ciktisi": "MAT.5.3.2 Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
-   "surum": 2,
-   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak"
+   "surum": 3,
+   "kaynak": "Program MAT.5.3.2 · Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }
