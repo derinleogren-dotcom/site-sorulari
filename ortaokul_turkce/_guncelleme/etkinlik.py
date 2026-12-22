@@ -1,10 +1,12 @@
 """Maarif etkinlik sayfası basar: python3 etkinlik.py <etkinlik.json> ...
 Her JSON'un yanına <ad>_ogrenci.pdf ve <ad>_ogretmen.pdf yazar (A4, kör kopyada da okunur).
 Alanlar: no, ad, sinif, amac, cikti, sure, bicim, etiket, renk?, giris, uyaran?, gorevler[ ], olcek?, ogretmen{ad: metin|liste}
+dinleme? {baslik, metin[ ]}: metin yalnız öğretmen kâğıdında basılır.
+--denet: yalnız denetler ve sayfa sayılarını yazar.
 Görev: harf?, bilesen?, yonerge, uyaran? (belge.py türü; liste olabilir), sutun? (uyaranları yan yana dizer),
        satir? (yanıt çizgisi), tablo? {basliklar, satirlar, cevaplar, en?}, cevap (öğretmen kâğıdında kırmızı)
 tablo.satirlar içinde "" boş hücredir; tablo.cevaplar aynı ölçüde cevap hücreleridir."""
-import sys,os,json,subprocess,tempfile
+import sys,os,re,json,subprocess,tempfile
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import belge
 CSS='''@page{size:A4;margin:12mm 13mm 14mm}*{box-sizing:border-box}body{margin:0;font:10.6pt/1.42 Inter,"Noto Sans",sans-serif;color:#1c2126}
@@ -26,6 +28,8 @@ def yaz(d,og):
     def uy(u,s):
         u=u if isinstance(u,list) else [u]
         return f'<div class="u" style="grid-template-columns:repeat({s},1fr)">'+''.join(f'<div class="ic">{getattr(belge,"t_"+x["tur"])(x,*belge.R[x.get("renk",d.get("renk","mavi"))])}</div>' for x in u)+'</div>'
+    if d.get('dinleme'):
+        n=d['dinleme']; o+=f'<div class="ks"><b>Dinleme metni{" (yalnız öğretmende)" if og else ""}: {n["baslik"]}</b><br>'+(belge.P(n['metin']) if og else 'Bu metni öğretmeniniz iki kez okuyacaktır.')+'</div>'
     if d.get('uyaran'): o+=uy(d['uyaran'],d.get('sutun',1))
     for i,g in enumerate(d['gorevler']):
         o+='<div class="g">'+(f'<div class="b">{g["bilesen"]}</div>' if g.get('bilesen') else '')+f'<div class="y"><i>{i+1}</i><span>{g["yonerge"]}</span></div>'
@@ -44,10 +48,34 @@ def yaz(d,og):
         for h,m in d['ogretmen'].items(): o+=f'<h3>{h}</h3>'+(belge.P(m) if isinstance(m,str) else '<ul>'+''.join(f'<li>{x}</li>' for x in m)+'</ul>')
     return o
 JS='''const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();for(const[y,h]of JSON.parse(require('fs').readFileSync(process.argv[2]))){await p.setContent(h);await p.evaluate(()=>document.fonts.ready);await p.pdf({path:y,format:'A4',printBackground:true,margin:{top:'12mm',bottom:'14mm',left:'13mm',right:'13mm'},displayHeaderFooter:true,headerTemplate:'<span></span>',footerTemplate:'<div style="width:100%;text-align:center;font-size:8px;color:#555"><span class="pageNumber"></span> / <span class="totalPages"></span></div>'})}await b.close()})()'''
+def denetle(d):
+    h=[]; G=d['gorevler']; t=json.dumps(d,ensure_ascii=False); ES=re.search(r'ESınıf(\d)',d['etiket'])
+    if not 2<=len(G)<=6: h.append(f'görev sayısı {len(G)}')
+    for i,g in enumerate(G):
+        n=f'G{i+1}: '
+        if not g.get('cevap') and not g.get('tablo'): h.append(n+'cevap yok')
+        if not g.get('satir') and not g.get('tablo'): h.append(n+'yanıt alanı yok')
+        if g.get('satir',0)>8: h.append(n+'satır çok')
+        T=g.get('tablo')
+        if T:
+            k=len(T['basliklar'])
+            if len(T['satirlar'])!=len(T['cevaplar']) or any(len(r)!=k for r in T['satirlar']+T['cevaplar']) or (T.get('en') and len(T['en'])!=k): h.append(n+'tablo ölçüsü')
+            if any((not a)==(not b) for r,c in zip(T['satirlar'],T['cevaplar']) for a,b in zip(r,c)): h.append(n+'tablo: boş hücrenin cevabı yok ya da dolu hücreye cevap yazılmış')
+        if re.search(r'\bA\) |aşağıdakilerden hangisi',g['yonerge']): h.append(n+'çoktan seçmeli')
+    if ES and ES[1] in '456' and not d.get('olcek'): h.append('ölçek yok')
+    if 'Olası yanılgılar' not in d['ogretmen']: h.append('yanılgı yok')
+    if not (d.get('uyaran') or d.get('dinleme') or any(g.get('uyaran') for g in G)): h.append('uyaran yok')
+    if re.search(r'okul kulübü|bilim şenliği|aşağıdaki görsel',t.lower()): h.append('yasak bağlam/ifade')
+    return h
 if __name__=='__main__':
+    for f in [x for x in sys.argv[1:] if x.endswith('.json')]:
+        for x in denetle(json.load(open(f))): print('✗',os.path.basename(f),x)
+    if '--denet' in sys.argv: sys.exit()
     L=[]
     for f in sys.argv[1:]:
         d=json.load(open(f)); L+=[[os.path.abspath(f)[:-5]+s+'.pdf',yaz(d,o)] for s,o in (('_ogrenci',0),('_ogretmen',1))]
     with tempfile.TemporaryDirectory() as t:
         open(t+'/l.json','w').write(json.dumps(L)); open(t+'/c.js','w').write(JS)
-        r=subprocess.run(['node',t+'/c.js',t+'/l.json'],capture_output=True,text=True); print(r.stderr[-800:] or '\n'.join(x[0] for x in L))
+        r=subprocess.run(['node',t+'/c.js',t+'/l.json'],capture_output=True,text=True); print(r.stderr[-800:])
+    for y,_ in L:
+        n=int(re.search(r'Pages:\s*(\d+)',subprocess.run(['pdfinfo',y],capture_output=True,text=True).stdout)[1]); print(n,'sayfa',y+('  ✗ UZUN' if n>(3 if 'ogretmen' in y else 2) else ''))

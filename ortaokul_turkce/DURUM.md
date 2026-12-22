@@ -306,3 +306,10 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - 4.530 test sorusu cevap anahtarı görülmeden çözüldü: 1 uyuşmazlık. Uyuşmayan ve itiraz doğurabilecek 71 soru düzeltilip yeniden çözüldü. OYSS'nin açık uçlu soruları kör çözümden geçmedi.
 - 708 soru Gemini/ChatGPT sahnesi bekliyor (7-8: 387, 5-6: 321). Bu soruların yeni hâli setin `bekleyen.json` dosyasındadır; PDF'te sahne gelene kadar eski soru basılır. Uygulama: `SAHNE=<png klasörü> python3 _guncelleme/uygula.py --sahne .`
 - Maarif etkinlikleri: `etkinlik/<sınıf>/`, basım `_guncelleme/etkinlik.py`. İki örnek hazır, onaydan sonra çoğaltılacak.
+
+### Maarif etkinlikleri (22.12.2026)
+
+- 7. sınıf 62, 8. sınıf 64 olmak üzere 126 kazanımın her birine bir etkinlik yazıldı: `etkinlik/<sınıf>/<KAZANIM>_E1.json`, yanında öğrenci ve öğretmen PDF'i.
+- Basım ve biçim denetimi: `_guncelleme/etkinlik.py`; yazım kuralları: `_guncelleme/BRIEF_ETKINLIK.md`.
+- Cevaplar yazanlarca kontrol edildi, 18 etkinlik ayrıca baştan sona okundu; bağımsız kör çözüm yapılmadı.
+- 5 ve 6. sınıfın 99 kazanımı sırada.
